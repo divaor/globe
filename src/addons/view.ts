@@ -43,6 +43,9 @@ export class ViewShow {
   private deco: Deco | null = null;
   private savedStack: string[] | null = null;
   private storyOn = false;
+  /** A view in 3D (`space`) is on: its lock and its running time are to be let go after it. */
+  private spaceOn = false;
+  private leaveSpace() { this.spaceOn = false; this.h.around.now(); this.h.around.setLock('free'); }
 
   constructor(private h: ViewHost) {
     h.app.renderer.overlays.add((rc) => this.draw(rc));
@@ -60,6 +63,7 @@ export class ViewShow {
     this.deco = null;
     this.h.addons.worldFilters?.(null, []);
     if (this.storyOn) { this.h.addons.storyStep?.end(); this.storyOn = false; }
+    if (this.spaceOn) this.leaveSpace();
     space.closeOverlays();
     if (sky.isOpen) sky.close();
     if (space.active) await space.exit();
@@ -88,6 +92,8 @@ export class ViewShow {
     if (!full) space.closeOverlays();
     if (!v.sky && sky.isOpen) sky.close();
     if (!v.story && this.storyOn) { addons.storyStep?.end(); this.storyOn = false; }
+    // Out of a view in 3D: time back to now and the camera free, or the next place's flight would stay locked out there.
+    if (!v.space && this.spaceOn) this.leaveSpace();
     this.deco = null;
     if (v.sky) {
       if (space.active) await space.exit();
@@ -117,6 +123,7 @@ export class ViewShow {
       const body = (s.follow ? 'sun' : s.body ?? (world !== 'earth' ? world : 'earth')) as WorldId;
       if (body === 'earth') { if (space.active) await space.exit(); } else await space.enter(body, { bare: true });
       addons.record(live, { kind: 'world', id: body });
+      this.spaceOn = true;
       if (s.follow) around.setLock('follow', s.follow);
       else around.setLock(s.lock ?? 'ride');
       const idx = s.speed ? SPEED_IDS.indexOf(s.speed) : -1;

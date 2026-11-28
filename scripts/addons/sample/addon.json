@@ -1,0 +1,3148 @@
+{
+ "mundora": 1,
+ "id": "mundora-sample",
+ "version": "1.0.0",
+ "name": {
+  "en": "Sample: Voyager's Golden Record",
+  "es": "Ejemplo: El Disco de Oro de las Voyager"
+ },
+ "description": {
+  "en": "Follow the two Voyager probes from Florida past Jupiter, Saturn, Uranus and Neptune and out of the heliosphere, and listen to the Golden Record of Earth's sounds and music they carry. This is Mundora's sample add-on: it uses every kind of content a pack can have.",
+  "es": "Sigue a las dos sondas Voyager desde Florida, más allá de Júpiter, Saturno, Urano y Neptuno, hasta salir de la heliosfera, y escucha el Disco de Oro con los sonidos y la música de la Tierra que llevan. Es el complemento de ejemplo de Mundora: usa todos los tipos de contenido que puede tener un paquete."
+ },
+ "author": "Mundora",
+ "homepage": "https://github.com/divaor/globe/blob/main/docs/ADDONS.md",
+ "license": "CC BY 4.0",
+ "icon": "💿",
+ "color": "#d4a017",
+ "languages": [
+  "en",
+  "es"
+ ],
+ "update": "https://divaor.github.io/globe/data/addons/sample.zip",
+ "media": {
+  "wtc": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b6/Kimiko_Ishizaka_-_Bach_-_Well-Tempered_Clavier%2C_Book_1_-_01_Prelude_No._1_in_C_major%2C_BWV_846.ogg/Kimiko_Ishizaka_-_Bach_-_Well-Tempered_Clavier%2C_Book_1_-_01_Prelude_No._1_in_C_major%2C_BWV_846.ogg.mp3",
+   "by": "Kimiko Ishizaka, piano (2015)",
+   "license": "CC0",
+   "start": 0,
+   "end": 30,
+   "page": "https://commons.wikimedia.org/wiki/File:Kimiko_Ishizaka_-_Bach_-_Well-Tempered_Clavier%2C_Book_1_-_01_Prelude_No._1_in_C_major%2C_BWV_846.ogg",
+   "title": {
+    "en": "Bach: Prelude in C major, BWV 846 (The Well-Tempered Clavier, Book 1)",
+    "es": "Bach: Preludio en do mayor, BWV 846 (El clave bien temperado, libro 1)"
+   }
+  },
+  "fifth": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/5b/Ludwig_van_Beethoven_-_Symphonie_5_c-moll_-_1._Allegro_con_brio.ogg/Ludwig_van_Beethoven_-_Symphonie_5_c-moll_-_1._Allegro_con_brio.ogg.mp3",
+   "by": "Fulda Symphonic Orchestra, conducted by Simon Schindler (2002)",
+   "license": "EFF Open Audio License",
+   "start": 0,
+   "end": 25,
+   "page": "https://commons.wikimedia.org/wiki/File:Ludwig_van_Beethoven_-_Symphonie_5_c-moll_-_1._Allegro_con_brio.ogg",
+   "title": {
+    "en": "Beethoven: Symphony No. 5, first movement",
+    "es": "Beethoven: Sinfonía n.º 5, primer movimiento"
+   }
+  },
+  "gamelan": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/68/Gamelan_angka_1_Kraton_Ngayogyakarta.ogg/Gamelan_angka_1_Kraton_Ngayogyakarta.ogg.mp3",
+   "by": "Court musicians of the Kraton of Yogyakarta (2014)",
+   "license": "CC BY 4.0",
+   "start": 0,
+   "end": 30,
+   "page": "https://commons.wikimedia.org/wiki/File:Gamelan_angka_1_Kraton_Ngayogyakarta.ogg",
+   "title": {
+    "en": "Court gamelan of Yogyakarta, Java",
+    "es": "Gamelán de la corte de Yogyakarta, Java"
+   }
+  },
+  "siku": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/62/Registro_sonoro_del_Siku_-_Malta_-_Ira_-_Sonido_individual_de_cada_ca%C3%B1a.wav/Registro_sonoro_del_Siku_-_Malta_-_Ira_-_Sonido_individual_de_cada_ca%C3%B1a.wav.mp3",
+   "by": "Sikuris of Sangre Indomable de Azángaro (Puno, Peru); recording by Abel Christian Apaza Amanqui",
+   "license": "CC BY-SA 4.0",
+   "start": 0,
+   "end": 22,
+   "page": "https://commons.wikimedia.org/wiki/File:Registro_sonoro_del_Siku_-_Malta_-_Ira_-_Sonido_individual_de_cada_ca%C3%B1a.wav",
+   "title": {
+    "en": "The pipes of a siku, one by one",
+    "es": "Las cañas de un siku, una por una"
+   }
+  },
+  "guqin": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4f/PSLY_clip.ogg/PSLY_clip.ogg.mp3",
+   "by": "Charlie Huang, guqin (2006)",
+   "license": "CC BY-SA 3.0",
+   "start": 0,
+   "end": 30,
+   "page": "https://commons.wikimedia.org/wiki/File:PSLY_clip.ogg",
+   "title": {
+    "en": "Wild Geese Landing on the Sandbank, on the guqin",
+    "es": "Gansos salvajes posándose en la arena, en guqin"
+   }
+  },
+  "raga": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d5/Kiravani-L_Ramakrishnan.ogg/Kiravani-L_Ramakrishnan.ogg.mp3",
+   "by": "L. Ramakrishnan, veena (2004)",
+   "license": "CC0",
+   "start": 0,
+   "end": 30,
+   "page": "https://commons.wikimedia.org/wiki/File:Kiravani-L_Ramakrishnan.ogg",
+   "title": {
+    "en": "Raga Kiravani, on the veena",
+    "es": "Raga Kiravani, en vina"
+   }
+  },
+  "dippermouth": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e6/Dippermouth_Blues_-_KING_OLIVER'S_JAZZ_BAND.flac/Dippermouth_Blues_-_KING_OLIVER'S_JAZZ_BAND.flac.mp3",
+   "by": "King Oliver's Creole Jazz Band, with Louis Armstrong on cornet (1923)",
+   "license": "Public domain",
+   "start": 0,
+   "end": 30,
+   "page": "https://commons.wikimedia.org/wiki/File:Dippermouth_Blues_-_KING_OLIVER'S_JAZZ_BAND.flac",
+   "title": "Dippermouth Blues (1923)"
+  },
+  "chord": {
+   "src": "media/chord.wav",
+   "by": "Mundora",
+   "license": "CC0",
+   "title": {
+    "en": "A C major chord, made for this pack",
+    "es": "Un acorde de do mayor, hecho para este paquete"
+   }
+  },
+  "cover": {
+   "src": "media/golden-record.svg",
+   "by": "Mundora",
+   "license": "CC0",
+   "alt": {
+    "en": "A simple drawing after the Golden Record's cover: the record and its stylus, the pulsar map and the hydrogen atom",
+    "es": "Un dibujo sencillo inspirado en la cubierta del Disco de Oro: el disco y su aguja, el mapa de púlsares y el átomo de hidrógeno"
+   }
+  },
+  "jupiter-1994": {
+   "src": "commons:Jupiter showing SL9 impact sites.jpg",
+   "by": "Hubble Space Telescope Comet Team and NASA",
+   "license": "Public domain",
+   "alt": {
+    "en": "Jupiter in July 1994, with dark marks left by comet Shoemaker–Levy 9",
+    "es": "Júpiter en julio de 1994, con las manchas oscuras que dejó el cometa Shoemaker-Levy 9"
+   }
+  },
+  "mariachi": {
+   "src": "commons:Mariachi playing - Plaza Garibaldi - Mexico 2024.jpg",
+   "by": "José Luiz Bernardes Ribeiro",
+   "license": "CC BY-SA 4.0",
+   "alt": {
+    "en": "Mariachi musicians in Plaza Garibaldi, Mexico City, in 2024",
+    "es": "Mariachis en la plaza Garibaldi, Ciudad de México, en 2024"
+   }
+  },
+  "chuck-berry": {
+   "src": "commons:Chuck Berry circa 1958.jpg",
+   "by": "Pickwick Records",
+   "license": "Public domain",
+   "alt": {
+    "en": "Chuck Berry with his guitar, about 1958",
+    "es": "Chuck Berry con su guitarra, hacia 1958"
+   }
+  }
+ },
+ "categories": [
+  {
+   "id": "probe",
+   "name": {
+    "en": "Probe",
+    "es": "Sonda"
+   },
+   "icon": "🛰️",
+   "color": "#4dabf7"
+  },
+  {
+   "id": "flyby",
+   "name": {
+    "en": "Flyby",
+    "es": "Sobrevuelo"
+   },
+   "icon": "🪐",
+   "color": "#f59f00"
+  },
+  {
+   "id": "discovery",
+   "name": {
+    "en": "Discovery",
+    "es": "Descubrimiento"
+   },
+   "icon": "🔭",
+   "color": "#e64980"
+  },
+  {
+   "id": "record",
+   "name": {
+    "en": "The record",
+    "es": "El disco"
+   },
+   "icon": "💿",
+   "color": "#d4a017"
+  },
+  {
+   "id": "music",
+   "name": {
+    "en": "Music on the record",
+    "es": "Música del disco"
+   },
+   "icon": "🎵",
+   "color": "#7950f2"
+  },
+  {
+   "id": "person",
+   "name": {
+    "en": "Person",
+    "es": "Persona"
+   },
+   "icon": "👤",
+   "color": "#20c997"
+  },
+  {
+   "id": "ground",
+   "name": {
+    "en": "On the ground",
+    "es": "En tierra"
+   },
+   "icon": "📡",
+   "color": "#74c0fc"
+  }
+ ],
+ "eras": [
+  {
+   "id": "renaissance",
+   "name": {
+    "en": "Renaissance",
+    "es": "Renacimiento"
+   },
+   "start": 1400,
+   "end": 1600,
+   "color": "#2f9e44"
+  },
+  {
+   "id": "baroque",
+   "name": {
+    "en": "Baroque",
+    "es": "Barroco"
+   },
+   "start": 1600,
+   "end": 1750,
+   "color": "#d9480f"
+  },
+  {
+   "id": "classical",
+   "name": {
+    "en": "Classical",
+    "es": "Clasicismo"
+   },
+   "start": 1750,
+   "end": 1820,
+   "color": "#1c7ed6"
+  },
+  {
+   "id": "twentieth",
+   "name": {
+    "en": "20th century",
+    "es": "Siglo XX"
+   },
+   "start": 1900,
+   "end": 1977,
+   "color": "#ae3ec9"
+  },
+  {
+   "id": "launch",
+   "name": {
+    "en": "Launch",
+    "es": "Lanzamiento"
+   },
+   "start": 1977,
+   "end": 1979,
+   "icon": "🚀",
+   "text": {
+    "en": "Both probes left the Earth in August and September 1977.",
+    "es": "Las dos sondas partieron de la Tierra en agosto y septiembre de 1977."
+   }
+  },
+  {
+   "id": "jupiter",
+   "name": {
+    "en": "Jupiter",
+    "es": "Júpiter"
+   },
+   "start": 1979,
+   "end": 1980,
+   "icon": "🪐"
+  },
+  {
+   "id": "saturn",
+   "name": {
+    "en": "Saturn",
+    "es": "Saturno"
+   },
+   "start": 1980,
+   "end": 1982,
+   "icon": "🪐"
+  },
+  {
+   "id": "uranus",
+   "name": {
+    "en": "Uranus",
+    "es": "Urano"
+   },
+   "start": 1982,
+   "end": 1987,
+   "icon": "🪐"
+  },
+  {
+   "id": "neptune",
+   "name": {
+    "en": "Neptune",
+    "es": "Neptuno"
+   },
+   "start": 1987,
+   "end": 1990,
+   "icon": "🪐"
+  },
+  {
+   "id": "interstellar",
+   "name": {
+    "en": "Interstellar mission",
+    "es": "Misión interestelar"
+   },
+   "start": 1990,
+   "end": 2100,
+   "icon": "🌌",
+   "text": {
+    "en": "NASA's Voyager Interstellar Mission began on 1 January 1990, after the last planet.",
+    "es": "La Misión Interestelar Voyager de la NASA comenzó el 1 de enero de 1990, después del último planeta."
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "cape-canaveral",
+   "name": {
+    "en": "Cape Canaveral, Launch Complex 41",
+    "es": "Cabo Cañaveral, Complejo de Lanzamiento 41"
+   },
+   "at": [
+    -80.5831,
+    28.5833
+   ],
+   "zoom": 11,
+   "icon": "🚀"
+  },
+  {
+   "id": "jpl",
+   "name": {
+    "en": "Jet Propulsion Laboratory",
+    "es": "Laboratorio de Propulsión a Chorro"
+   },
+   "at": [
+    -118.1717,
+    34.2
+   ],
+   "zoom": 12,
+   "icon": "🎛️"
+  },
+  {
+   "id": "cornell",
+   "name": {
+    "en": "Cornell University",
+    "es": "Universidad Cornell"
+   },
+   "at": [
+    -76.4839,
+    42.4492
+   ],
+   "zoom": 12,
+   "icon": "🎓"
+  },
+  {
+   "id": "dsn-goldstone",
+   "name": {
+    "en": "Goldstone Deep Space Communications Complex",
+    "es": "Complejo de Comunicaciones del Espacio Profundo de Goldstone"
+   },
+   "at": [
+    -116.89,
+    35.4267
+   ],
+   "zoom": 10,
+   "icon": "📡"
+  },
+  {
+   "id": "dsn-madrid",
+   "name": {
+    "en": "Madrid Deep Space Communications Complex",
+    "es": "Complejo de Comunicaciones del Espacio Profundo de Madrid"
+   },
+   "at": [
+    -4.2497,
+    40.4292
+   ],
+   "zoom": 10,
+   "icon": "📡"
+  },
+  {
+   "id": "dsn-canberra",
+   "name": {
+    "en": "Canberra Deep Space Communication Complex",
+    "es": "Complejo de Comunicaciones del Espacio Profundo de Canberra"
+   },
+   "at": [
+    148.9813,
+    -35.4014
+   ],
+   "zoom": 10,
+   "icon": "📡"
+  },
+  {
+   "id": "vienna",
+   "name": {
+    "en": "Vienna",
+    "es": "Viena"
+   },
+   "at": [
+    16.3725,
+    48.2083
+   ],
+   "zoom": 10
+  },
+  {
+   "id": "pele",
+   "name": "Pele",
+   "at": [
+    104.72,
+    -18.71
+   ],
+   "world": "io",
+   "zoom": 3,
+   "icon": "🌋"
+  },
+  {
+   "id": "loki",
+   "name": "Loki",
+   "at": [
+    57.415,
+    18.4058
+   ],
+   "world": "io",
+   "zoom": 3,
+   "icon": "🌋"
+  },
+  {
+   "id": "prometheus",
+   "name": {
+    "en": "Prometheus",
+    "es": "Prometeo"
+   },
+   "at": [
+    -153.939,
+    -1.5244
+   ],
+   "world": "io",
+   "zoom": 3,
+   "icon": "🌋"
+  },
+  {
+   "id": "hili",
+   "name": "Hili",
+   "at": [
+    35,
+    -57
+   ],
+   "world": "triton",
+   "zoom": 3,
+   "icon": "💨"
+  },
+  {
+   "id": "mahilani",
+   "name": "Mahilani",
+   "at": [
+    -0.5,
+    -50.5
+   ],
+   "world": "triton",
+   "zoom": 3,
+   "icon": "💨"
+  }
+ ],
+ "items": [
+  {
+   "id": "voyager-2",
+   "name": "Voyager 2",
+   "cat": "probe",
+   "tags": [
+    "probe"
+   ],
+   "place": "cape-canaveral",
+   "country": "USA",
+   "date": "1977-08-20",
+   "text": {
+    "en": "Launched first, on 20 August 1977, Voyager 2 flew past Jupiter, Saturn, Uranus and Neptune. It is still the only spacecraft to have visited Uranus and Neptune, and in 2018 it reached interstellar space.",
+    "es": "Lanzada primero, el 20 de agosto de 1977, la Voyager 2 pasó junto a Júpiter, Saturno, Urano y Neptuno. Sigue siendo la única nave que ha visitado Urano y Neptuno, y en 2018 llegó al espacio interestelar."
+   },
+   "wiki": {
+    "en": "Voyager 2",
+    "es": "Voyager 2"
+   }
+  },
+  {
+   "id": "voyager-1",
+   "name": "Voyager 1",
+   "cat": "probe",
+   "tags": [
+    "probe"
+   ],
+   "place": "cape-canaveral",
+   "country": "USA",
+   "date": "1977-09-05",
+   "text": {
+    "en": "Launched on 5 September 1977, sixteen days after its twin, on a faster path that brought it to Jupiter first. It flew past Jupiter and Saturn, became the first spacecraft in interstellar space in 2012, and is the farthest object people have ever made.",
+    "es": "Lanzada el 5 de septiembre de 1977, dieciséis días después de su gemela, por una ruta más rápida que la llevó primero a Júpiter. Pasó junto a Júpiter y Saturno, en 2012 fue la primera nave en el espacio interestelar y es el objeto más lejano que ha fabricado la humanidad."
+   },
+   "wiki": {
+    "en": "Voyager 1",
+    "es": "Voyager 1"
+   }
+  },
+  {
+   "id": "v1-jupiter",
+   "name": {
+    "en": "Voyager 1 at Jupiter",
+    "es": "La Voyager 1 en Júpiter"
+   },
+   "cat": "flyby",
+   "world": "jupiter",
+   "date": "1979-03-05",
+   "text": {
+    "en": "Closest approach on 5 March 1979. Its pictures showed Jupiter's storms in motion, a faint ring around the planet and volcanoes erupting on its moon Io.",
+    "es": "Máximo acercamiento el 5 de marzo de 1979. Sus imágenes mostraron las tormentas de Júpiter en movimiento, un tenue anillo alrededor del planeta y volcanes en erupción en su luna Ío."
+   }
+  },
+  {
+   "id": "v2-jupiter",
+   "name": {
+    "en": "Voyager 2 at Jupiter",
+    "es": "La Voyager 2 en Júpiter"
+   },
+   "cat": "flyby",
+   "world": "jupiter",
+   "date": "1979-07-09",
+   "text": {
+    "en": "Closest approach on 9 July 1979, four months after its twin. It watched Io's volcanoes again and took close pictures of Europa, the icy moon.",
+    "es": "Máximo acercamiento el 9 de julio de 1979, cuatro meses después de su gemela. Volvió a observar los volcanes de Ío y tomó imágenes cercanas de Europa, la luna helada."
+   }
+  },
+  {
+   "id": "v1-saturn",
+   "name": {
+    "en": "Voyager 1 at Saturn and Titan",
+    "es": "La Voyager 1 en Saturno y Titán"
+   },
+   "cat": "flyby",
+   "world": "saturn",
+   "date": "1980-11-12",
+   "text": {
+    "en": "Voyager 1 passed Saturn on 12 November 1980. On the way in it flew close to Titan, Saturn's largest moon, and found it wrapped in a thick atmosphere, mostly nitrogen. That pass bent its path up out of the plane of the planets, so it would visit no other world.",
+    "es": "La Voyager 1 pasó junto a Saturno el 12 de noviembre de 1980. Al acercarse voló muy cerca de Titán, la luna más grande de Saturno, y descubrió que la envuelve una atmósfera densa, sobre todo de nitrógeno. Ese paso desvió su ruta hacia arriba, fuera del plano de los planetas, así que ya no visitaría ningún otro mundo."
+   }
+  },
+  {
+   "id": "v2-saturn",
+   "name": {
+    "en": "Voyager 2 at Saturn",
+    "es": "La Voyager 2 en Saturno"
+   },
+   "cat": "flyby",
+   "world": "saturn",
+   "date": "1981-08",
+   "text": {
+    "en": "Voyager 2 swept past Saturn in August 1981, and Saturn's gravity swung it on towards Uranus.",
+    "es": "La Voyager 2 pasó junto a Saturno en agosto de 1981, y la gravedad de Saturno la impulsó hacia Urano."
+   }
+  },
+  {
+   "id": "v2-uranus",
+   "name": {
+    "en": "Voyager 2 at Uranus",
+    "es": "La Voyager 2 en Urano"
+   },
+   "cat": "flyby",
+   "world": "uranus",
+   "date": "1986-01-24",
+   "text": {
+    "en": "On 24 January 1986 Voyager 2 made the first, and still the only, visit to Uranus. It found new moons and rings, and a magnetic field tilted far from the planet's spin axis.",
+    "es": "El 24 de enero de 1986 la Voyager 2 hizo la primera visita a Urano, que sigue siendo la única. Descubrió lunas y anillos nuevos, y un campo magnético muy inclinado respecto del eje de giro del planeta."
+   }
+  },
+  {
+   "id": "v2-neptune",
+   "name": {
+    "en": "Voyager 2 at Neptune",
+    "es": "La Voyager 2 en Neptuno"
+   },
+   "cat": "flyby",
+   "world": "neptune",
+   "date": "1989-08-25",
+   "text": {
+    "en": "On 25 August 1989 Voyager 2 passed about 5,000 km above Neptune's clouds, the closest pass of its whole journey. It found the Great Dark Spot, a storm as wide as the Earth, and the fastest winds measured on any planet.",
+    "es": "El 25 de agosto de 1989 la Voyager 2 pasó a unos 5000 km sobre las nubes de Neptuno, su paso más cercano de todo el viaje. Descubrió la Gran Mancha Oscura, una tormenta tan ancha como la Tierra, y los vientos más rápidos medidos en un planeta."
+   }
+  },
+  {
+   "id": "io-volcanoes",
+   "name": "Pele",
+   "cat": "discovery",
+   "icon": "🌋",
+   "tags": [
+    "io"
+   ],
+   "world": "io",
+   "place": "pele",
+   "date": "1979-03",
+   "text": {
+    "en": "In March 1979 Linda Morabito, a navigation engineer, saw a plume rising above the edge of Io in a Voyager 1 picture. It came from Pele, the first active volcano ever found beyond the Earth. Its plume rises about 300 km and rains sulphur in a red ring around it.",
+    "es": "En marzo de 1979 Linda Morabito, ingeniera de navegación, vio un penacho que se elevaba sobre el borde de Ío en una imagen de la Voyager 1. Salía de Pele, el primer volcán activo hallado fuera de la Tierra. Su penacho sube unos 300 km y deja caer azufre en un anillo rojo a su alrededor."
+   }
+  },
+  {
+   "id": "loki",
+   "name": "Loki",
+   "cat": "discovery",
+   "icon": "🌋",
+   "tags": [
+    "io"
+   ],
+   "world": "io",
+   "place": "loki",
+   "date": "1979-03",
+   "text": {
+    "en": "Voyager 1 also saw plumes rising from Loki, Io's most powerful volcano: a lake of lava about 200 km across.",
+    "es": "La Voyager 1 también vio penachos que salían de Loki, el volcán más poderoso de Ío: un lago de lava de unos 200 km."
+   }
+  },
+  {
+   "id": "jupiter-ring",
+   "name": {
+    "en": "Jupiter's ring",
+    "es": "El anillo de Júpiter"
+   },
+   "cat": "discovery",
+   "icon": "💍",
+   "world": "jupiter",
+   "date": "1979-03",
+   "text": {
+    "en": "Voyager 1 found a faint ring of dust around Jupiter, which nobody had seen before.",
+    "es": "La Voyager 1 descubrió un tenue anillo de polvo alrededor de Júpiter, que nadie había visto antes."
+   }
+  },
+  {
+   "id": "saturn-hexagon",
+   "name": {
+    "en": "Saturn's hexagon",
+    "es": "El hexágono de Saturno"
+   },
+   "cat": "discovery",
+   "icon": "⬡",
+   "world": "saturn",
+   "at": [
+    0,
+    78
+   ],
+   "date": "1981",
+   "text": {
+    "en": "A six-sided jet stream around Saturn's north pole, each side wider than the Earth. It was found in the Voyagers' pictures.",
+    "es": "Una corriente en chorro de seis lados alrededor del polo norte de Saturno, cada lado más ancho que la Tierra. Se descubrió en las imágenes de las Voyager."
+   }
+  },
+  {
+   "id": "great-dark-spot",
+   "name": {
+    "en": "The Great Dark Spot",
+    "es": "La Gran Mancha Oscura"
+   },
+   "cat": "discovery",
+   "icon": "🌀",
+   "world": "neptune",
+   "date": "1989-08",
+   "text": {
+    "en": "A storm about as wide as the Earth in Neptune's southern clouds, found by Voyager 2. When the Hubble Space Telescope looked in 1994, it was gone.",
+    "es": "Una tormenta casi tan ancha como la Tierra en las nubes del sur de Neptuno, descubierta por la Voyager 2. Cuando el telescopio espacial Hubble la buscó en 1994, ya no estaba."
+   }
+  },
+  {
+   "id": "triton-geysers",
+   "name": {
+    "en": "Geysers on Triton",
+    "es": "Géiseres en Tritón"
+   },
+   "cat": "discovery",
+   "icon": "💨",
+   "world": "triton",
+   "place": "hili",
+   "date": "1989-08-25",
+   "text": {
+    "en": "Dark plumes rising about 8 km above Triton's frozen surface, then blown sideways into streaks more than 100 km long. Voyager 2 saw them on its last close pass of any world.",
+    "es": "Penachos oscuros que suben unos 8 km sobre la superficie helada de Tritón y luego el viento los arrastra en franjas de más de 100 km. La Voyager 2 los vio en su último paso cercano junto a un mundo."
+   }
+  },
+  {
+   "id": "pale-blue-dot",
+   "name": {
+    "en": "The Pale Blue Dot",
+    "es": "Un punto azul pálido"
+   },
+   "cat": "discovery",
+   "icon": "📷",
+   "date": "1990-02-14",
+   "text": {
+    "en": "On 14 February 1990 Voyager 1 looked back and photographed the Earth from about 6 billion km away: a pale blue dot, smaller than a pixel. Carl Sagan, who had asked for the picture, later named a book after it.",
+    "es": "El 14 de febrero de 1990 la Voyager 1 miró atrás y fotografió la Tierra desde unos 6000 millones de km: un punto azul pálido, más pequeño que un píxel. Carl Sagan, que había pedido la foto, tituló después un libro con su nombre."
+   }
+  },
+  {
+   "id": "interstellar-1",
+   "name": {
+    "en": "Voyager 1 enters interstellar space",
+    "es": "La Voyager 1 entra en el espacio interestelar"
+   },
+   "cat": "discovery",
+   "icon": "🌌",
+   "date": "2012-08-25",
+   "text": {
+    "en": "On 25 August 2012 Voyager 1 crossed the heliopause, the edge of the bubble blown by the Sun's wind, about 120 times farther from the Sun than the Earth is.",
+    "es": "El 25 de agosto de 2012 la Voyager 1 cruzó la heliopausa, el borde de la burbuja que forma el viento del Sol, a unas 120 veces la distancia de la Tierra al Sol."
+   }
+  },
+  {
+   "id": "interstellar-2",
+   "name": {
+    "en": "Voyager 2 enters interstellar space",
+    "es": "La Voyager 2 entra en el espacio interestelar"
+   },
+   "cat": "discovery",
+   "icon": "🌌",
+   "date": "2018-11-05",
+   "text": {
+    "en": "On 5 November 2018 Voyager 2 crossed the heliopause too, about 119 times farther from the Sun than the Earth is.",
+    "es": "El 5 de noviembre de 2018 la Voyager 2 también cruzó la heliopausa, a unas 119 veces la distancia de la Tierra al Sol."
+   }
+  },
+  {
+   "id": "golden-record",
+   "name": {
+    "en": "The Golden Record",
+    "es": "El Disco de Oro"
+   },
+   "cat": "record",
+   "tags": [
+    "record"
+   ],
+   "place": "cornell",
+   "date": "1977",
+   "img": "@cover",
+   "text": {
+    "en": "A 30 cm gold-plated copper disc on each Voyager, with greetings in 55 languages, sounds of the Earth, 116 pictures and 90 minutes of music. A committee chaired by Carl Sagan, of Cornell University, chose what went on it.",
+    "es": "Un disco de cobre chapado en oro, de 30 cm, en cada Voyager, con saludos en 55 idiomas, sonidos de la Tierra, 116 imágenes y 90 minutos de música. Un comité presidido por Carl Sagan, de la Universidad Cornell, eligió su contenido."
+   },
+   "details": {
+    "en": "Its cover shows how to play it, at 16⅔ turns a minute, and a map of 14 pulsars that tells where the Sun is. Ann Druyan was its creative director. The picture is a simple drawing made for this pack, not the real cover.",
+    "es": "Su cubierta explica cómo reproducirlo, a 16⅔ vueltas por minuto, y trae un mapa de 14 púlsares que indica dónde está el Sol. Ann Druyan fue su directora creativa. La imagen es un dibujo sencillo hecho para este paquete, no la cubierta real."
+   },
+   "wiki": {
+    "en": "Voyager Golden Record",
+    "es": "Disco de oro de las Voyager"
+   }
+  },
+  {
+   "id": "brandenburg-2",
+   "name": {
+    "en": "Brandenburg Concerto No. 2",
+    "es": "Concierto de Brandeburgo n.º 2"
+   },
+   "cat": "music",
+   "tags": [
+    "record"
+   ],
+   "by": "bach",
+   "date": "1721",
+   "country": "DEU",
+   "text": {
+    "en": "Its first movement opens the record's music, played by the Munich Bach Orchestra under Karl Richter.",
+    "es": "Su primer movimiento abre la música del disco, interpretado por la Orquesta Bach de Múnich bajo la dirección de Karl Richter."
+   }
+  },
+  {
+   "id": "wtc",
+   "name": {
+    "en": "The Well-Tempered Clavier",
+    "es": "El clave bien temperado"
+   },
+   "cat": "music",
+   "tags": [
+    "record"
+   ],
+   "by": "bach",
+   "date": "1722",
+   "country": "DEU",
+   "audio": "@wtc",
+   "text": {
+    "en": "On the record: the Prelude and Fugue in C major from Book 2, played by Glenn Gould. The clip here is the Prelude in C major from Book 1, played by Kimiko Ishizaka: the same collection, not the record's recording.",
+    "es": "En el disco: el Preludio y fuga en do mayor del libro 2, tocado por Glenn Gould. El fragmento que se oye aquí es el Preludio en do mayor del libro 1, tocado por Kimiko Ishizaka: la misma colección, no la grabación del disco."
+   }
+  },
+  {
+   "id": "queen-of-night",
+   "name": {
+    "en": "The Queen of the Night's aria",
+    "es": "El aria de la Reina de la Noche"
+   },
+   "cat": "music",
+   "tags": [
+    "record"
+   ],
+   "by": "mozart",
+   "date": "1791-09-30",
+   "place": "vienna",
+   "country": "AUT",
+   "quote": "Der Hölle Rache kocht in meinem Herzen",
+   "text": {
+    "en": "“Der Hölle Rache”, from The Magic Flute, first performed in Vienna on 30 September 1791. On the record it is sung by Edda Moser.",
+    "es": "«Der Hölle Rache», de La flauta mágica, estrenada en Viena el 30 de septiembre de 1791. En el disco la canta Edda Moser."
+   }
+  },
+  {
+   "id": "fifth",
+   "name": {
+    "en": "Symphony No. 5",
+    "es": "Sinfonía n.º 5"
+   },
+   "cat": "music",
+   "tags": [
+    "record"
+   ],
+   "by": "beethoven",
+   "date": "1808-12-22",
+   "place": "vienna",
+   "country": "DEU",
+   "audio": "@fifth",
+   "text": {
+    "en": "Its first movement, with its famous four-note opening, is on the record, conducted by Otto Klemperer. The clip here is the same movement played by the Fulda Symphonic Orchestra: not the record's recording. It was first played in Vienna on 22 December 1808.",
+    "es": "Su primer movimiento, con su famoso comienzo de cuatro notas, está en el disco, dirigido por Otto Klemperer. El fragmento que se oye aquí es el mismo movimiento tocado por la Orquesta Sinfónica de Fulda: no la grabación del disco. Se estrenó en Viena el 22 de diciembre de 1808."
+   }
+  },
+  {
+   "id": "cavatina",
+   "name": {
+    "en": "Cavatina, String Quartet No. 13",
+    "es": "Cavatina del Cuarteto de cuerda n.º 13"
+   },
+   "cat": "music",
+   "tags": [
+    "record"
+   ],
+   "by": "beethoven",
+   "date": "1825",
+   "era": "classical",
+   "country": "DEU",
+   "text": {
+    "en": "The slow movement of one of Beethoven's last string quartets, played by the Budapest String Quartet. It is the last piece of music on the record.",
+    "es": "El movimiento lento de uno de los últimos cuartetos de cuerda de Beethoven, tocado por el Cuarteto de Budapest. Es la última pieza musical del disco."
+   }
+  },
+  {
+   "id": "rite",
+   "name": {
+    "en": "The Rite of Spring",
+    "es": "La consagración de la primavera"
+   },
+   "cat": "music",
+   "tags": [
+    "record"
+   ],
+   "by": "Igor Stravinsky",
+   "date": "1913-05-29",
+   "at": [
+    2.3022,
+    48.8658
+   ],
+   "country": "RUS",
+   "text": {
+    "en": "The “Sacrificial Dance” from Stravinsky's ballet, conducted on the record by the composer himself. Its first performance, at the Théâtre des Champs-Élysées in Paris on 29 May 1913, caused an uproar.",
+    "es": "La «Danza del sacrificio» del ballet de Stravinsky, dirigida en el disco por el propio compositor. Su estreno, en el Théâtre des Champs-Élysées de París el 29 de mayo de 1913, causó un escándalo."
+   }
+  },
+  {
+   "id": "fairie-round",
+   "name": "The Fairie Round",
+   "cat": "music",
+   "tags": [
+    "record"
+   ],
+   "by": "Anthony Holborne",
+   "date": "1599",
+   "country": "GBR",
+   "text": {
+    "en": "A lively dance by the English composer Anthony Holborne, published in 1599 and played on the record by David Munrow's Early Music Consort of London.",
+    "es": "Una danza alegre del compositor inglés Anthony Holborne, publicada en 1599 y tocada en el disco por el Early Music Consort of London de David Munrow."
+   }
+  },
+  {
+   "id": "johnny-b-goode",
+   "name": "Johnny B. Goode",
+   "cat": "music",
+   "tags": [
+    "record"
+   ],
+   "by": "chuck-berry",
+   "date": "1958",
+   "country": "USA",
+   "text": {
+    "en": "The only rock and roll song on the record, written and sung by Chuck Berry.",
+    "es": "La única canción de rock and roll del disco, escrita y cantada por Chuck Berry."
+   }
+  },
+  {
+   "id": "melancholy-blues",
+   "name": "Melancholy Blues",
+   "cat": "music",
+   "tags": [
+    "record"
+   ],
+   "by": "louis-armstrong",
+   "date": "1927",
+   "country": "USA",
+   "text": {
+    "en": "Recorded in 1927 by Louis Armstrong and His Hot Seven.",
+    "es": "Grabado en 1927 por Louis Armstrong y sus Hot Seven."
+   }
+  },
+  {
+   "id": "gamelan",
+   "name": {
+    "en": "Javanese court gamelan",
+    "es": "Gamelán de la corte de Java"
+   },
+   "cat": "music",
+   "tags": [
+    "record"
+   ],
+   "at": [
+    110.3644,
+    -7.8053
+   ],
+   "country": "IDN",
+   "audio": "@gamelan",
+   "text": {
+    "en": "On the record: “Kinds of Flowers” (Puspawarna), played by a court gamelan of Java. The clip is another piece, played in 2014 by the court musicians of the sultan's palace in Yogyakarta, where this pin is.",
+    "es": "En el disco: «Clases de flores» (Puspawarna), tocada por un gamelán de la corte de Java. El fragmento es otra pieza, tocada en 2014 por los músicos de la corte del palacio del sultán en Yogyakarta, donde está este marcador."
+   }
+  },
+  {
+   "id": "panpipes",
+   "name": {
+    "en": "Andean panpipes",
+    "es": "Zampoñas andinas"
+   },
+   "cat": "music",
+   "tags": [
+    "record"
+   ],
+   "country": "PER",
+   "audio": "@siku",
+   "text": {
+    "en": "The record has two pieces from Peru: one for panpipes and drum, and a wedding song. The clip plays each pipe of a siku, an Andean panpipe, in turn; it was recorded by players from Azángaro, in Puno.",
+    "es": "El disco tiene dos piezas de Perú: una de zampoñas y tambor, y un canto de boda. El fragmento hace sonar una por una las cañas de un siku, una zampoña andina; lo grabaron músicos de Azángaro, en Puno."
+   }
+  },
+  {
+   "id": "guqin",
+   "name": {
+    "en": "Chinese guqin",
+    "es": "Guqin chino"
+   },
+   "cat": "music",
+   "tags": [
+    "record"
+   ],
+   "country": "CHN",
+   "audio": "@guqin",
+   "text": {
+    "en": "On the record: “Flowing Streams”, played by Guan Pinghu on the guqin, a seven-string zither. The clip is another guqin piece, “Wild Geese Landing on the Sandbank”, played by Charlie Huang.",
+    "es": "En el disco: «Agua que fluye», tocada por Guan Pinghu en el guqin, una cítara de siete cuerdas. El fragmento es otra pieza para guqin, «Gansos salvajes posándose en la arena», tocada por Charlie Huang."
+   }
+  },
+  {
+   "id": "raga",
+   "name": {
+    "en": "Indian raga",
+    "es": "Raga de la India"
+   },
+   "cat": "music",
+   "tags": [
+    "record"
+   ],
+   "country": "IND",
+   "audio": "@raga",
+   "text": {
+    "en": "On the record: “Jaat Kahan Ho”, sung by Kesarbai Kerkar. The clip is a raga played on the veena by L. Ramakrishnan: the classical music of India, not the record's piece.",
+    "es": "En el disco: «Jaat Kahan Ho», cantada por Kesarbai Kerkar. El fragmento es un raga tocado en vina por L. Ramakrishnan: música clásica de la India, no la pieza del disco."
+   }
+  },
+  {
+   "id": "el-cascabel",
+   "name": "El Cascabel",
+   "cat": "music",
+   "tags": [
+    "record"
+   ],
+   "country": "MEX",
+   "img": "@mariachi",
+   "text": {
+    "en": "A Mexican song, played on the record by a mariachi band. The picture shows mariachis in Plaza Garibaldi, Mexico City, in 2024.",
+    "es": "Una canción mexicana, tocada en el disco por un mariachi. La foto muestra mariachis en la plaza Garibaldi de la Ciudad de México, en 2024."
+   }
+  },
+  {
+   "id": "carl-sagan",
+   "name": "Carl Sagan",
+   "cat": "person",
+   "date": "1934-11-09",
+   "end": "1996-12-20",
+   "at": [
+    -73.9442,
+    40.6782
+   ],
+   "country": "USA",
+   "text": {
+    "en": "An astronomer at Cornell University, born in Brooklyn. He chaired the committee that chose the Golden Record's contents, and asked for Voyager 1 to photograph the Earth from afar.",
+    "es": "Astrónomo de la Universidad Cornell, nacido en Brooklyn. Presidió el comité que eligió el contenido del Disco de Oro y pidió que la Voyager 1 fotografiara la Tierra desde lejos."
+   },
+   "wiki": {
+    "en": "Carl Sagan",
+    "es": "Carl Sagan"
+   }
+  },
+  {
+   "id": "linda-morabito",
+   "name": "Linda Morabito",
+   "cat": "person",
+   "place": "jpl",
+   "text": {
+    "en": "A navigation engineer on the Voyager team at the Jet Propulsion Laboratory. In March 1979, in a picture taken to steer Voyager 1, she spotted the plume of a volcano on Io.",
+    "es": "Ingeniera de navegación del equipo de las Voyager en el Laboratorio de Propulsión a Chorro. En marzo de 1979, en una imagen tomada para guiar a la Voyager 1, descubrió el penacho de un volcán en Ío."
+   }
+  },
+  {
+   "id": "bach",
+   "name": "Johann Sebastian Bach",
+   "aka": [
+    "Bach",
+    "J. S. Bach"
+   ],
+   "cat": "person",
+   "tags": [
+    "record"
+   ],
+   "date": "1685-03-31",
+   "end": "1750-07-28",
+   "at": [
+    10.3199,
+    50.9807
+   ],
+   "country": "DEU",
+   "text": {
+    "en": "Born in Eisenach, he spent his last 27 years in Leipzig. Three of his pieces are on the record, more than anyone else's.",
+    "es": "Nacido en Eisenach, pasó sus últimos 27 años en Leipzig. Tres de sus piezas están en el disco, más que de nadie."
+   },
+   "wiki": {
+    "en": "Johann Sebastian Bach",
+    "es": "Johann Sebastian Bach"
+   }
+  },
+  {
+   "id": "mozart",
+   "name": "Wolfgang Amadeus Mozart",
+   "aka": [
+    "Mozart"
+   ],
+   "cat": "person",
+   "tags": [
+    "record"
+   ],
+   "date": "1756-01-27",
+   "end": "1791-12-05",
+   "at": [
+    13.0433,
+    47.8
+   ],
+   "country": "AUT",
+   "text": {
+    "en": "Born in Salzburg, he wrote The Magic Flute in Vienna in the last year of his life.",
+    "es": "Nacido en Salzburgo, escribió La flauta mágica en Viena el último año de su vida."
+   },
+   "wiki": {
+    "en": "Wolfgang Amadeus Mozart",
+    "es": "Wolfgang Amadeus Mozart"
+   }
+  },
+  {
+   "id": "beethoven",
+   "name": "Ludwig van Beethoven",
+   "aka": [
+    "Beethoven"
+   ],
+   "cat": "person",
+   "tags": [
+    "record"
+   ],
+   "date": "1770-12",
+   "end": "1827-03-26",
+   "at": [
+    7.1017,
+    50.7374
+   ],
+   "country": "DEU",
+   "text": {
+    "en": "Born in Bonn, where he was baptised on 17 December 1770, he spent most of his life in Vienna. Two of his works are on the record.",
+    "es": "Nacido en Bonn, donde fue bautizado el 17 de diciembre de 1770, pasó la mayor parte de su vida en Viena. Dos de sus obras están en el disco."
+   },
+   "wiki": {
+    "en": "Ludwig van Beethoven",
+    "es": "Ludwig van Beethoven"
+   }
+  },
+  {
+   "id": "louis-armstrong",
+   "name": "Louis Armstrong",
+   "aka": [
+    "Armstrong",
+    "Satchmo"
+   ],
+   "cat": "person",
+   "tags": [
+    "record"
+   ],
+   "date": "1901-08-04",
+   "end": "1971-07-06",
+   "at": [
+    -90.0715,
+    29.9511
+   ],
+   "country": "USA",
+   "audio": "@dippermouth",
+   "text": {
+    "en": "A trumpeter and singer from New Orleans, one of the great makers of jazz. The record has his “Melancholy Blues” of 1927; the clip is “Dippermouth Blues” of 1923, with him on cornet in King Oliver's band.",
+    "es": "Trompetista y cantante de Nueva Orleans, uno de los grandes creadores del jazz. El disco tiene su «Melancholy Blues» de 1927; el fragmento es «Dippermouth Blues», de 1923, con él en la corneta en la banda de King Oliver."
+   },
+   "wiki": {
+    "en": "Louis Armstrong",
+    "es": "Louis Armstrong"
+   }
+  },
+  {
+   "id": "chuck-berry",
+   "name": "Chuck Berry",
+   "cat": "person",
+   "tags": [
+    "record"
+   ],
+   "date": "1926-10-18",
+   "end": "2017-03-18",
+   "at": [
+    -90.1994,
+    38.627
+   ],
+   "country": "USA",
+   "img": "@chuck-berry",
+   "text": {
+    "en": "A singer, songwriter and guitarist from St. Louis, one of the founders of rock and roll. His “Johnny B. Goode” came out in 1958.",
+    "es": "Cantante, compositor y guitarrista de San Luis, uno de los fundadores del rock and roll. Su «Johnny B. Goode» salió en 1958."
+   },
+   "wiki": {
+    "en": "Chuck Berry",
+    "es": "Chuck Berry"
+   }
+  }
+ ],
+ "quizzes": [
+  {
+   "id": "journey",
+   "name": {
+    "en": "Journey to the giants",
+    "es": "Viaje a los gigantes"
+   },
+   "icon": "🪐",
+   "desc": {
+    "en": "Launches, flybys and discoveries, from Florida to interstellar space",
+    "es": "Lanzamientos, sobrevuelos y descubrimientos, de Florida al espacio interestelar"
+   },
+   "count": 10,
+   "questions": [
+    {
+     "q": {
+      "en": "Which Voyager was launched first?",
+      "es": "¿Qué Voyager se lanzó primero?"
+     },
+     "answer": "Voyager 2",
+     "wrong": [
+      "Voyager 1"
+     ],
+     "note": {
+      "en": "Voyager 2 left on 20 August 1977 and Voyager 1 on 5 September; Voyager 1, on a faster path, reached Jupiter first.",
+      "es": "La Voyager 2 partió el 20 de agosto de 1977 y la Voyager 1 el 5 de septiembre; la Voyager 1, por una ruta más rápida, llegó primero a Júpiter."
+     },
+     "item": "voyager-2"
+    },
+    {
+     "type": "year",
+     "q": {
+      "en": "In which year did the two Voyagers leave the Earth?",
+      "es": "¿En qué año partieron de la Tierra las dos Voyager?"
+     },
+     "year": 1977,
+     "view": {
+      "place": "cape-canaveral",
+      "zoom": 6
+     },
+     "item": "voyager-1"
+    },
+    {
+     "type": "tap",
+     "q": {
+      "en": "Tap Cape Canaveral, where both Voyagers were launched.",
+      "es": "Toca Cabo Cañaveral, desde donde se lanzaron las dos Voyager."
+     },
+     "place": "cape-canaveral",
+     "km": 300,
+     "view": {
+      "at": [
+       -60,
+       22
+      ],
+      "zoom": 1.3
+     },
+     "after": {
+      "place": "cape-canaveral",
+      "zoom": 8
+     }
+    },
+    {
+     "type": "tap",
+     "world": "io",
+     "q": {
+      "en": "On Io, tap Pele: the volcano whose plume Voyager 1 caught in 1979. Look for its great red ring.",
+      "es": "En Ío, toca Pele: el volcán cuyo penacho captó la Voyager 1 en 1979. Busca su gran anillo rojo."
+     },
+     "place": "pele",
+     "km": 400,
+     "view": {
+      "world": "io",
+      "at": [
+       100,
+       -10
+      ],
+      "zoom": 1.2,
+      "bare": true
+     },
+     "after": {
+      "world": "io",
+      "place": "pele",
+      "zoom": 3,
+      "filters": [
+       "io-plumes"
+      ]
+     },
+     "item": "io-volcanoes"
+    },
+    {
+     "type": "truefalse",
+     "q": {
+      "en": "Voyager 2 is the only spacecraft that has visited Uranus and Neptune.",
+      "es": "La Voyager 2 es la única nave que ha visitado Urano y Neptuno."
+     },
+     "answer": true,
+     "after": {
+      "world": "neptune",
+      "zoom": 1.1
+     },
+     "item": "voyager-2"
+    },
+    {
+     "q": {
+      "en": "Which moon is this? Voyager 2 saw dark plumes rising from its icy south.",
+      "es": "¿Qué luna es esta? La Voyager 2 vio penachos oscuros que salían de su sur helado."
+     },
+     "view": {
+      "world": "triton",
+      "at": [
+       20,
+       -30
+      ],
+      "zoom": 1.2,
+      "bare": true
+     },
+     "answer": {
+      "en": "Triton",
+      "es": "Tritón"
+     },
+     "wrong": [
+      "Europa",
+      {
+       "en": "Titan",
+       "es": "Titán"
+      },
+      {
+       "en": "Callisto",
+       "es": "Calisto"
+      }
+     ],
+     "after": {
+      "world": "triton",
+      "place": "hili",
+      "zoom": 2
+     },
+     "item": "triton-geysers"
+    },
+    {
+     "q": {
+      "en": "Voyager 1 is heading away from the Sun towards this constellation. Which is it?",
+      "es": "La Voyager 1 se aleja del Sol hacia esta constelación. ¿Cuál es?"
+     },
+     "view": {
+      "sky": {
+       "target": "Oph",
+       "focus": "Oph",
+       "bare": true
+      }
+     },
+     "answer": {
+      "en": "Ophiuchus",
+      "es": "Ofiuco"
+     },
+     "wrong": [
+      {
+       "en": "Orion",
+       "es": "Orión"
+      },
+      {
+       "en": "Cygnus",
+       "es": "Cisne"
+      },
+      {
+       "en": "Scorpius",
+       "es": "Escorpio"
+      }
+     ],
+     "after": {
+      "sky": {
+       "target": "Oph"
+      }
+     }
+    },
+    {
+     "type": "order",
+     "q": {
+      "en": "Put Voyager 2's planets in the order it reached them.",
+      "es": "Ordena los planetas de la Voyager 2 según llegó a ellos."
+     },
+     "low": {
+      "en": "First",
+      "es": "Primero"
+     },
+     "high": {
+      "en": "Last",
+      "es": "Último"
+     },
+     "things": [
+      {
+       "text": {
+        "en": "Jupiter",
+        "es": "Júpiter"
+       },
+       "value": 1979
+      },
+      {
+       "text": {
+        "en": "Saturn",
+        "es": "Saturno"
+       },
+       "value": 1981
+      },
+      {
+       "text": {
+        "en": "Uranus",
+        "es": "Urano"
+       },
+       "value": 1986
+      },
+      {
+       "text": {
+        "en": "Neptune",
+        "es": "Neptuno"
+       },
+       "value": 1989
+      }
+     ]
+    },
+    {
+     "q": {
+      "en": "What did Voyager 1 photograph on 14 February 1990, from about 6 billion km away?",
+      "es": "¿Qué fotografió la Voyager 1 el 14 de febrero de 1990, a unos 6000 millones de km?"
+     },
+     "answer": {
+      "en": "The Earth, a pale blue dot",
+      "es": "La Tierra, un punto azul pálido"
+     },
+     "wrong": [
+      {
+       "en": "Pluto and Charon",
+       "es": "Plutón y Caronte"
+      },
+      {
+       "en": "The Andromeda Galaxy",
+       "es": "La galaxia de Andrómeda"
+      },
+      {
+       "en": "Halley's Comet",
+       "es": "El cometa Halley"
+      }
+     ],
+     "after": {
+      "space": {
+       "follow": "earth"
+      }
+     },
+     "item": "pale-blue-dot"
+    },
+    {
+     "type": "truefalse",
+     "q": {
+      "en": "Voyager 1 reached interstellar space before Voyager 2.",
+      "es": "La Voyager 1 llegó al espacio interestelar antes que la Voyager 2."
+     },
+     "answer": true,
+     "note": {
+      "en": "Voyager 1 crossed in August 2012, Voyager 2 in November 2018.",
+      "es": "La Voyager 1 cruzó en agosto de 2012 y la Voyager 2 en noviembre de 2018."
+     },
+     "after": {
+      "galaxy": "nearby"
+     },
+     "item": "interstellar-1"
+    },
+    {
+     "q": {
+      "en": "Voyager 1 flew close to which of Saturn's moons, a pass that sent it up out of the plane of the planets?",
+      "es": "¿Junto a qué luna de Saturno voló la Voyager 1, en un paso que la sacó del plano de los planetas?"
+     },
+     "view": {
+      "world": "saturn",
+      "zoom": 1.1
+     },
+     "answer": {
+      "en": "Titan",
+      "es": "Titán"
+     },
+     "wrong": [
+      {
+       "en": "Enceladus",
+       "es": "Encélado"
+      },
+      "Mimas",
+      {
+       "en": "Iapetus",
+       "es": "Jápeto"
+      }
+     ],
+     "after": {
+      "world": "titan",
+      "zoom": 1.1
+     },
+     "item": "v1-saturn"
+    },
+    {
+     "type": "year",
+     "q": {
+      "en": "In which year did Voyager 2 fly past Neptune?",
+      "es": "¿En qué año pasó la Voyager 2 junto a Neptuno?"
+     },
+     "year": 1989,
+     "view": {
+      "world": "neptune",
+      "zoom": 1.1
+     },
+     "item": "v2-neptune"
+    }
+   ],
+   "generate": [
+    {
+     "ask": "year",
+     "from": {
+      "cat": "flyby"
+     },
+     "count": 1,
+     "prompt": {
+      "en": "In which year? {name}",
+      "es": "¿En qué año? {name}"
+     }
+    },
+    {
+     "ask": "era",
+     "from": {
+      "cat": [
+       "flyby",
+       "discovery"
+      ]
+     },
+     "count": 1,
+     "prompt": {
+      "en": "Which part of the journey was this? {name}",
+      "es": "¿En qué parte del viaje ocurrió? {name}"
+     }
+    },
+    {
+     "ask": "order",
+     "from": {
+      "cat": [
+       "flyby",
+       "discovery"
+      ]
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "id": "record",
+   "name": {
+    "en": "The Golden Record",
+    "es": "El Disco de Oro"
+   },
+   "icon": "💿",
+   "desc": {
+    "en": "What the Voyagers carry: listen, and guess",
+    "es": "Lo que llevan las Voyager: escucha y adivina"
+   },
+   "count": 12,
+   "questions": [
+    {
+     "q": {
+      "en": "What is the Golden Record made of?",
+      "es": "¿De qué está hecho el Disco de Oro?"
+     },
+     "img": "@cover",
+     "answer": {
+      "en": "Gold-plated copper",
+      "es": "Cobre chapado en oro"
+     },
+     "wrong": [
+      {
+       "en": "Solid gold",
+       "es": "Oro macizo"
+      },
+      {
+       "en": "Gold-plated glass",
+       "es": "Vidrio chapado en oro"
+      },
+      {
+       "en": "Gold-coloured plastic",
+       "es": "Plástico dorado"
+      }
+     ],
+     "item": "golden-record"
+    },
+    {
+     "q": {
+      "en": "Who chaired the committee that chose what went on the record?",
+      "es": "¿Quién presidió el comité que eligió el contenido del disco?"
+     },
+     "answer": "Carl Sagan",
+     "wrong": [
+      "Neil Armstrong",
+      "Stephen Hawking",
+      "Edwin Hubble"
+     ],
+     "item": "carl-sagan"
+    },
+    {
+     "type": "truefalse",
+     "q": {
+      "en": "The record has greetings in 55 languages.",
+      "es": "El disco tiene saludos en 55 idiomas."
+     },
+     "answer": true,
+     "item": "golden-record"
+    },
+    {
+     "type": "tap",
+     "q": {
+      "en": "Tap the country of the panpipes and drum on the record.",
+      "es": "Toca el país de las zampoñas y el tambor del disco."
+     },
+     "country": "PER",
+     "item": "panpipes"
+    },
+    {
+     "type": "tap",
+     "q": {
+      "en": "Tap the country of “Tchakrulo”, the chorus on the record.",
+      "es": "Toca el país de «Tchakrulo», el coro del disco."
+     },
+     "country": "GEO"
+    },
+    {
+     "q": {
+      "en": "Which piece on the record is played by a mariachi, like these musicians?",
+      "es": "¿Qué pieza del disco toca un mariachi, como estos músicos?"
+     },
+     "img": "@mariachi",
+     "answer": "El Cascabel",
+     "wrong": [
+      "Tchakrulo",
+      "Johnny B. Goode",
+      "The Fairie Round"
+     ],
+     "item": "el-cascabel"
+    },
+    {
+     "q": {
+      "en": "Which rock and roll song is on the record?",
+      "es": "¿Qué canción de rock and roll está en el disco?"
+     },
+     "answer": "Johnny B. Goode",
+     "wrong": [
+      "Hound Dog",
+      "Rock Around the Clock",
+      "Tutti Frutti"
+     ],
+     "item": "johnny-b-goode"
+    },
+    {
+     "type": "truefalse",
+     "q": {
+      "en": "Only one of the two Voyagers carries a Golden Record.",
+      "es": "Solo una de las dos Voyager lleva un Disco de Oro."
+     },
+     "answer": false,
+     "note": {
+      "en": "Each Voyager carries its own copy.",
+      "es": "Cada Voyager lleva su propia copia."
+     }
+    },
+    {
+     "q": {
+      "en": "Which composer has the most pieces on the record?",
+      "es": "¿Qué compositor tiene más piezas en el disco?"
+     },
+     "answer": "Johann Sebastian Bach",
+     "wrong": [
+      "Ludwig van Beethoven",
+      "Wolfgang Amadeus Mozart",
+      "Igor Stravinsky"
+     ],
+     "note": {
+      "en": "Three by Bach and two by Beethoven; every other composer has one.",
+      "es": "Tres de Bach y dos de Beethoven; cada uno de los demás compositores tiene una."
+     },
+     "item": "bach"
+    },
+    {
+     "type": "order",
+     "q": {
+      "en": "Put these pieces on the record in order of date.",
+      "es": "Ordena estas piezas del disco por fecha."
+     },
+     "things": [
+      {
+       "text": "The Fairie Round",
+       "value": 1599
+      },
+      {
+       "text": {
+        "en": "Brandenburg Concerto No. 2",
+        "es": "Concierto de Brandeburgo n.º 2"
+       },
+       "value": 1721
+      },
+      {
+       "text": {
+        "en": "The Magic Flute",
+        "es": "La flauta mágica"
+       },
+       "value": 1791
+      },
+      {
+       "text": {
+        "en": "The Rite of Spring",
+        "es": "La consagración de la primavera"
+       },
+       "value": 1913
+      },
+      {
+       "text": "Johnny B. Goode",
+       "value": 1958
+      }
+     ]
+    },
+    {
+     "type": "year",
+     "q": {
+      "en": "In which year did The Rite of Spring cause an uproar at its first night in Paris?",
+      "es": "¿En qué año causó un escándalo el estreno de La consagración de la primavera en París?"
+     },
+     "year": 1913,
+     "view": {
+      "at": [
+       2.3022,
+       48.8658
+      ],
+      "zoom": 12
+     },
+     "item": "rite"
+    },
+    {
+     "q": {
+      "en": "At what speed is the record meant to be played?",
+      "es": "¿A qué velocidad debe girar el disco?"
+     },
+     "answer": {
+      "en": "16⅔ turns a minute",
+      "es": "16⅔ vueltas por minuto"
+     },
+     "wrong": [
+      {
+       "en": "33⅓ turns a minute",
+       "es": "33⅓ vueltas por minuto"
+      },
+      {
+       "en": "45 turns a minute",
+       "es": "45 vueltas por minuto"
+      },
+      {
+       "en": "78 turns a minute",
+       "es": "78 vueltas por minuto"
+      }
+     ],
+     "note": {
+      "en": "Half the speed of an ordinary long-playing record, so it holds more.",
+      "es": "La mitad de la velocidad de un disco de larga duración común, para que quepa más."
+     },
+     "item": "golden-record"
+    }
+   ],
+   "generate": [
+    {
+     "ask": "name",
+     "from": {
+      "cat": "music",
+      "has": [
+       "audio"
+      ]
+     },
+     "show": "audio",
+     "count": 2
+    },
+    {
+     "ask": "country",
+     "from": {
+      "cat": "music",
+      "has": [
+       "audio"
+      ]
+     },
+     "show": "audio",
+     "count": 1,
+     "prompt": {
+      "en": "Listen: which country is this music from?",
+      "es": "Escucha: ¿de qué país es esta música?"
+     }
+    },
+    {
+     "ask": "by",
+     "from": {
+      "cat": "music"
+     },
+     "count": 1
+    },
+    {
+     "ask": "era",
+     "from": {
+      "cat": "music"
+     },
+     "count": 1
+    },
+    {
+     "ask": "where",
+     "from": {
+      "cat": "person",
+      "tags": [
+       "record"
+      ]
+     },
+     "km": 400,
+     "count": 1,
+     "prompt": {
+      "en": "Where was {name} born? Tap it on the map.",
+      "es": "¿Dónde nació {name}? Tócalo en el mapa."
+     }
+    }
+   ]
+  }
+ ],
+ "dailies": [
+  {
+   "id": "daily",
+   "name": {
+    "en": "Voyager daily",
+    "es": "Voyager del día"
+   },
+   "icon": "🗓️",
+   "desc": {
+    "en": "Five questions a day from both quizzes, one of them to listen to",
+    "es": "Cinco preguntas al día de los dos concursos, una de ellas para escuchar"
+   },
+   "count": 5,
+   "quizzes": [
+    "journey",
+    "record"
+   ],
+   "generate": [
+    {
+     "ask": "name",
+     "from": {
+      "cat": "music",
+      "has": [
+       "audio"
+      ]
+     },
+     "show": "audio",
+     "count": 1
+    }
+   ]
+  }
+ ],
+ "tours": [
+  {
+   "id": "grand-tour",
+   "name": {
+    "en": "The Grand Tour",
+    "es": "El Gran Viaje"
+   },
+   "icon": "🛰️",
+   "desc": {
+    "en": "From Cape Canaveral past the four giant planets and out among the stars, with music from the record",
+    "es": "De Cabo Cañaveral a los cuatro planetas gigantes y hacia las estrellas, con música del disco"
+   },
+   "music": [
+    "@wtc",
+    "@gamelan"
+   ],
+   "volume": 0.4,
+   "stops": [
+    {
+     "title": {
+      "en": "Cape Canaveral, 1977",
+      "es": "Cabo Cañaveral, 1977"
+     },
+     "icon": "🚀",
+     "place": "cape-canaveral",
+     "zoom": 9,
+     "pins": [
+      "cape-canaveral"
+     ],
+     "sound": "@chord",
+     "img": "@cover",
+     "caption": {
+      "en": "The record's cover, simplified: a drawing made for this pack",
+      "es": "La cubierta del disco, simplificada: un dibujo hecho para este paquete"
+     },
+     "text": {
+      "en": "Two identical probes left Launch Complex 41 here on Titan-Centaur rockets: Voyager 2 on 20 August 1977 and Voyager 1 on 5 September. Each carries a Golden Record of the Earth's sounds and music. The chord you hear was made for this pack.",
+      "es": "Dos sondas idénticas partieron de aquí, del Complejo de Lanzamiento 41, en cohetes Titan-Centaur: la Voyager 2 el 20 de agosto de 1977 y la Voyager 1 el 5 de septiembre. Cada una lleva un Disco de Oro con los sonidos y la música de la Tierra. El acorde que se oye se hizo para este paquete."
+     },
+     "item": "voyager-2"
+    },
+    {
+     "title": {
+      "en": "A rare line-up",
+      "es": "Una alineación poco común"
+     },
+     "icon": "🪐",
+     "solar": {
+      "date": "1977-09-05",
+      "scale": "outer",
+      "speed": 365
+     },
+     "seconds": 14,
+     "text": {
+      "en": "In the late 1970s Jupiter, Saturn, Uranus and Neptune lined up in a way that happens about once every 176 years. A probe could swing past one giant and use its gravity to reach the next. Watch the planets move as the Voyagers head out.",
+      "es": "A fines de los años setenta, Júpiter, Saturno, Urano y Neptuno se alinearon de una forma que ocurre más o menos una vez cada 176 años. Una sonda podía pasar junto a un gigante y usar su gravedad para llegar al siguiente. Mira cómo se mueven los planetas mientras las Voyager se alejan."
+     }
+    },
+    {
+     "title": {
+      "en": "Jupiter, 1979",
+      "es": "Júpiter, 1979"
+     },
+     "icon": "🪐",
+     "world": "jupiter",
+     "zoom": 1.1,
+     "img": "@jupiter-1994",
+     "caption": {
+      "en": "Jupiter in July 1994, seen by the Hubble Space Telescope with the marks of a comet: not a Voyager picture",
+      "es": "Júpiter en julio de 1994, visto por el telescopio espacial Hubble con las marcas de un cometa: no es una foto de las Voyager"
+     },
+     "text": {
+      "en": "Voyager 1 flew past Jupiter on 5 March 1979 and Voyager 2 on 9 July. Their pictures showed the giant's storms in motion, and Voyager 1 found a faint ring around the planet that nobody had seen before.",
+      "es": "La Voyager 1 pasó junto a Júpiter el 5 de marzo de 1979 y la Voyager 2 el 9 de julio. Sus imágenes mostraron las tormentas del gigante en movimiento, y la Voyager 1 descubrió un tenue anillo alrededor del planeta que nadie había visto antes."
+     },
+     "item": "v1-jupiter"
+    },
+    {
+     "title": {
+      "en": "Io's volcanoes",
+      "es": "Los volcanes de Ío"
+     },
+     "icon": "🌋",
+     "place": "pele",
+     "zoom": 2.2,
+     "pins": [
+      "pele",
+      "loki"
+     ],
+     "filters": [
+      "io-plumes"
+     ],
+     "text": {
+      "en": "In March 1979 Linda Morabito, a navigation engineer, spotted a plume rising above the edge of Io in a Voyager 1 picture. It came from the volcano Pele: the first active volcano ever seen beyond the Earth. Pele's plume rises about 300 km and rains sulphur in a red ring around it.",
+      "es": "En marzo de 1979 Linda Morabito, ingeniera de navegación, vio un penacho que se elevaba sobre el borde de Ío en una imagen de la Voyager 1. Salía del volcán Pele: el primer volcán activo visto fuera de la Tierra. El penacho de Pele sube unos 300 km y deja caer azufre en un anillo rojo a su alrededor."
+     },
+     "item": "io-volcanoes"
+    },
+    {
+     "title": {
+      "en": "Titan, 1980",
+      "es": "Titán, 1980"
+     },
+     "icon": "🟠",
+     "world": "titan",
+     "zoom": 1.1,
+     "text": {
+      "en": "In November 1980 Voyager 1 flew close to Titan, Saturn's largest moon, and found a thick atmosphere, mostly nitrogen, hiding the ground under orange haze. The pass bent its path up and out of the plane of the planets: it would visit no other world.",
+      "es": "En noviembre de 1980 la Voyager 1 voló muy cerca de Titán, la luna más grande de Saturno, y descubrió una atmósfera densa, sobre todo de nitrógeno, que oculta el suelo bajo una bruma anaranjada. Ese paso desvió su ruta hacia arriba, fuera del plano de los planetas: ya no visitaría ningún otro mundo."
+     },
+     "item": "v1-saturn"
+    },
+    {
+     "title": {
+      "en": "Uranus, 1986",
+      "es": "Urano, 1986"
+     },
+     "icon": "🪐",
+     "world": "uranus",
+     "zoom": 1.1,
+     "text": {
+      "en": "On 24 January 1986 Voyager 2 became the first, and still the only, spacecraft to visit Uranus. Behind its almost featureless blue-green face it found new moons and rings, and a magnetic field tilted far from the planet's spin axis.",
+      "es": "El 24 de enero de 1986 la Voyager 2 fue la primera nave, y sigue siendo la única, en visitar Urano. Detrás de su cara verdeazulada casi sin rasgos descubrió lunas y anillos nuevos, y un campo magnético muy inclinado respecto del eje de giro del planeta."
+     },
+     "item": "v2-uranus"
+    },
+    {
+     "title": {
+      "en": "Neptune, 1989",
+      "es": "Neptuno, 1989"
+     },
+     "icon": "🔵",
+     "world": "neptune",
+     "zoom": 1.1,
+     "text": {
+      "en": "On 25 August 1989 Voyager 2 passed about 5,000 km above Neptune's clouds, the closest pass of its whole journey. It found a storm as wide as the Earth, the Great Dark Spot, and the fastest winds measured on any planet.",
+      "es": "El 25 de agosto de 1989 la Voyager 2 pasó a unos 5000 km sobre las nubes de Neptuno, su paso más cercano de todo el viaje. Descubrió una tormenta tan ancha como la Tierra, la Gran Mancha Oscura, y los vientos más rápidos medidos en un planeta."
+     },
+     "item": "v2-neptune"
+    },
+    {
+     "title": {
+      "en": "Triton's geysers",
+      "es": "Los géiseres de Tritón"
+     },
+     "icon": "💨",
+     "place": "hili",
+     "zoom": 2,
+     "pins": [
+      "hili",
+      "mahilani"
+     ],
+     "text": {
+      "en": "The same day Voyager 2 flew past Triton, Neptune's largest moon. Dark plumes rose about 8 km above its frozen surface and drifted sideways in thin winds, leaving streaks more than 100 km long. Triton goes round Neptune backwards, so it was probably captured.",
+      "es": "Ese mismo día la Voyager 2 pasó junto a Tritón, la luna más grande de Neptuno. Penachos oscuros subían unos 8 km sobre su superficie helada y un viento tenue los arrastraba de lado, dejando franjas de más de 100 km. Tritón gira alrededor de Neptuno al revés, así que probablemente fue capturada."
+     },
+     "item": "triton-geysers"
+    },
+    {
+     "title": {
+      "en": "The Pale Blue Dot",
+      "es": "Un punto azul pálido"
+     },
+     "icon": "📷",
+     "space": {
+      "follow": "earth",
+      "speed": "week"
+     },
+     "text": {
+      "en": "On 14 February 1990, at Carl Sagan's suggestion, Voyager 1 turned its camera back and photographed the planets from about 6 billion km away. The Earth was a pale blue dot, smaller than a pixel. Soon after, its cameras were switched off for good, to save power.",
+      "es": "El 14 de febrero de 1990, a propuesta de Carl Sagan, la Voyager 1 volvió su cámara hacia atrás y fotografió los planetas desde unos 6000 millones de km. La Tierra era un punto azul pálido, más pequeño que un píxel. Poco después apagaron sus cámaras para siempre, para ahorrar energía."
+     },
+     "item": "pale-blue-dot"
+    },
+    {
+     "title": {
+      "en": "Still calling home",
+      "es": "Todavía llaman a casa"
+     },
+     "icon": "📡",
+     "place": "dsn-canberra",
+     "zoom": 6,
+     "pins": [
+      "dsn-canberra"
+     ],
+     "filters": [
+      "dishes"
+     ],
+     "text": {
+      "en": "Great dishes near Canberra, near Madrid and at Goldstone in California, spaced around the globe, still listen to both probes. Voyager 2, now far south of the planets' plane, can be sent commands only from the big dish near Canberra. A signal from Voyager 1 now takes almost a day to arrive.",
+      "es": "Grandes antenas cerca de Canberra, cerca de Madrid y en Goldstone, California, repartidas alrededor del globo, todavía escuchan a las dos sondas. A la Voyager 2, ahora muy al sur del plano de los planetas, solo se le pueden enviar órdenes desde la gran antena cercana a Canberra. Una señal de la Voyager 1 tarda ya casi un día en llegar."
+     }
+    },
+    {
+     "title": {
+      "en": "Heading for Ophiuchus",
+      "es": "Rumbo a Ofiuco"
+     },
+     "icon": "✨",
+     "sky": {
+      "target": "Oph",
+      "fov": 70
+     },
+     "music": "@guqin",
+     "text": {
+      "en": "On 25 August 2012 Voyager 1 crossed the heliopause, where the Sun's wind gives way to the gas between the stars, and became the first spacecraft in interstellar space. Voyager 2 followed on 5 November 2018. Voyager 1 is moving away towards the constellation Ophiuchus.",
+      "es": "El 25 de agosto de 2012 la Voyager 1 cruzó la heliopausa, donde el viento del Sol cede ante el gas que hay entre las estrellas, y fue la primera nave en el espacio interestelar. La Voyager 2 la siguió el 5 de noviembre de 2018. La Voyager 1 se aleja hacia la constelación de Ofiuco."
+     },
+     "item": "interstellar-1"
+    },
+    {
+     "title": {
+      "en": "Among the stars",
+      "es": "Entre las estrellas"
+     },
+     "icon": "🌌",
+     "galaxy": "ross-248",
+     "text": {
+      "en": "The Voyagers will never stop. In about 40,000 years Voyager 2 will pass within 1.7 light-years of Ross 248, a small red star. Long after the probes fall silent, their Golden Records will still be carrying the Earth's music.",
+      "es": "Las Voyager nunca se detendrán. Dentro de unos 40 000 años la Voyager 2 pasará a 1,7 años luz de Ross 248, una pequeña estrella roja. Mucho después de que las sondas se apaguen, sus Discos de Oro seguirán llevando la música de la Tierra."
+     },
+     "item": "golden-record"
+    }
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "id": "two-voyagers",
+   "name": {
+    "en": "Two Voyagers",
+    "es": "Dos Voyager"
+   },
+   "icon": "🛰️",
+   "summary": {
+    "en": "Twin probes, two paths: from the launch pad to the giant planets and out among the stars",
+    "es": "Dos sondas gemelas, dos caminos: de la plataforma de lanzamiento a los planetas gigantes y hacia las estrellas"
+   },
+   "start": "1977",
+   "end": "2018",
+   "sides": [
+    {
+     "id": "voyager-1",
+     "name": "Voyager 1",
+     "color": "#4dabf7"
+    },
+    {
+     "id": "voyager-2",
+     "name": "Voyager 2",
+     "color": "#f76707"
+    }
+   ],
+   "steps": [
+    {
+     "date": "1977-08-20",
+     "title": {
+      "en": "Voyager 2 goes first",
+      "es": "La Voyager 2 sale primero"
+     },
+     "place": "cape-canaveral",
+     "zoom": 6,
+     "text": {
+      "en": "A Titan-Centaur rocket lifts Voyager 2 off Launch Complex 41 at Cape Canaveral and out over the Atlantic. Its path could take it past all four giant planets, if it lasted long enough.",
+      "es": "Un cohete Titan-Centaur eleva a la Voyager 2 desde el Complejo de Lanzamiento 41 de Cabo Cañaveral y sobre el Atlántico. Su ruta podría llevarla junto a los cuatro planetas gigantes, si duraba lo suficiente."
+     },
+     "areas": {
+      "voyager-2": {
+       "circle": {
+        "at": [
+         -80.5831,
+         28.5833
+        ],
+        "km": 150
+       }
+      }
+     },
+     "moves": [
+      {
+       "side": "voyager-2",
+       "by": "space",
+       "path": [
+        "cape-canaveral",
+        [
+         -72,
+         27.6
+        ],
+        [
+         -62,
+         26.2
+        ]
+       ],
+       "label": {
+        "en": "Lift-off",
+        "es": "Despegue"
+       },
+       "icon": "🚀"
+      }
+     ],
+     "events": [
+      {
+       "place": "cape-canaveral",
+       "date": "1977-08-20",
+       "icon": "🚀",
+       "title": {
+        "en": "Launch of Voyager 2",
+        "es": "Lanzamiento de la Voyager 2"
+       },
+       "text": {
+        "en": "The first of the twins leaves the Earth.",
+        "es": "La primera de las gemelas deja la Tierra."
+       }
+      }
+     ],
+     "show": [
+      "voyager-2"
+     ],
+     "audio": "@chord"
+    },
+    {
+     "date": "1977-09-05",
+     "title": {
+      "en": "Voyager 1 follows, faster",
+      "es": "La Voyager 1 la sigue, más rápida"
+     },
+     "place": "cape-canaveral",
+     "zoom": 6,
+     "text": {
+      "en": "Sixteen days later Voyager 1 lifts off from the same pad. Its faster path will bring it to Jupiter first, which is why it is number 1.",
+      "es": "Dieciséis días después la Voyager 1 despega desde la misma plataforma. Su ruta más rápida la llevará primero a Júpiter; por eso es la número 1."
+     },
+     "areas": {
+      "voyager-1": {
+       "circle": {
+        "at": [
+         -80.5831,
+         28.5833
+        ],
+        "km": 150
+       }
+      }
+     },
+     "moves": [
+      {
+       "side": "voyager-1",
+       "by": "space",
+       "path": [
+        "cape-canaveral",
+        [
+         -71,
+         29
+        ],
+        [
+         -60,
+         28.6
+        ]
+       ],
+       "label": {
+        "en": "Lift-off",
+        "es": "Despegue"
+       },
+       "icon": "🚀"
+      }
+     ],
+     "show": [
+      "voyager-1"
+     ],
+     "img": "@cover"
+    },
+    {
+     "date": "1979-03-05",
+     "title": {
+      "en": "Volcanoes on Io",
+      "es": "Volcanes en Ío"
+     },
+     "world": "io",
+     "place": "pele",
+     "zoom": 1.6,
+     "text": {
+      "en": "Voyager 1 sweeps past Jupiter. Days later a navigation picture shows a plume rising from Io: Pele, the first active volcano seen beyond the Earth. Loki and others are erupting too.",
+      "es": "La Voyager 1 pasa junto a Júpiter. Días después, una imagen de navegación muestra un penacho que sale de Ío: Pele, el primer volcán activo visto fuera de la Tierra. Loki y otros también están en erupción."
+     },
+     "events": [
+      {
+       "place": "prometheus",
+       "date": "1979-03",
+       "icon": "🌋",
+       "title": {
+        "en": "Prometheus",
+        "es": "Prometeo"
+       },
+       "text": {
+        "en": "Erupting when Voyager 1 passed, and still active when the Galileo probe arrived years later.",
+        "es": "Estaba en erupción cuando pasó la Voyager 1 y seguía activo cuando llegó la sonda Galileo, años después."
+       }
+      }
+     ],
+     "show": [
+      "io-volcanoes",
+      "loki"
+     ],
+     "audio": "@fifth"
+    },
+    {
+     "date": "1980-11",
+     "title": {
+      "en": "Titan turns Voyager 1 away",
+      "es": "Titán desvía a la Voyager 1"
+     },
+     "world": "titan",
+     "zoom": 1.1,
+     "text": {
+      "en": "Voyager 1 flies close to Titan and finds a thick nitrogen atmosphere. The pass flings it up out of the plane of the planets: its tour of the worlds is over, and its long journey to the stars begins.",
+      "es": "La Voyager 1 vuela muy cerca de Titán y descubre una densa atmósfera de nitrógeno. El paso la lanza fuera del plano de los planetas: termina su recorrido por los mundos y empieza su largo viaje hacia las estrellas."
+     }
+    },
+    {
+     "date": "1981-08",
+     "title": {
+      "en": "Voyager 2 at Saturn",
+      "es": "La Voyager 2 en Saturno"
+     },
+     "world": "saturn",
+     "at": [
+      0,
+      60
+     ],
+     "zoom": 1.3,
+     "text": {
+      "en": "Voyager 2 passes Saturn nine months after its twin, and Saturn's gravity swings it on towards Uranus. The Voyagers' pictures show a strange six-sided pattern of winds around the north pole.",
+      "es": "La Voyager 2 pasa junto a Saturno nueve meses después que su gemela, y la gravedad de Saturno la impulsa hacia Urano. Las imágenes de las Voyager muestran un extraño patrón de vientos de seis lados alrededor del polo norte."
+     },
+     "show": [
+      "saturn-hexagon"
+     ]
+    },
+    {
+     "date": "1986-01-24",
+     "title": {
+      "en": "Uranus, alone",
+      "es": "Urano, en solitario"
+     },
+     "world": "uranus",
+     "zoom": 1.1,
+     "text": {
+      "en": "Voyager 2 reaches Uranus: the first and only visit. It finds new moons and rings and a lopsided magnetic field.",
+      "es": "La Voyager 2 llega a Urano: la primera y única visita. Descubre lunas y anillos nuevos y un campo magnético torcido."
+     }
+    },
+    {
+     "date": "1989-08-25",
+     "title": {
+      "en": "Neptune and Triton",
+      "es": "Neptuno y Tritón"
+     },
+     "world": "triton",
+     "place": "hili",
+     "zoom": 1.6,
+     "text": {
+      "en": "Voyager 2 skims over Neptune and, the same day, passes Triton, where dark geysers rise from the ice. It is the last world either Voyager will visit.",
+      "es": "La Voyager 2 pasa rozando Neptuno y, ese mismo día, junto a Tritón, donde géiseres oscuros brotan del hielo. Es el último mundo que visitará una Voyager."
+     },
+     "events": [
+      {
+       "place": "mahilani",
+       "date": "1989-08-25",
+       "icon": "💨",
+       "title": "Mahilani",
+       "text": {
+        "en": "Another of Triton's dark plumes.",
+        "es": "Otro de los penachos oscuros de Tritón."
+       }
+      }
+     ],
+     "show": [
+      "triton-geysers"
+     ]
+    },
+    {
+     "date": "1990-02-14",
+     "title": {
+      "en": "A pale blue dot",
+      "es": "Un punto azul pálido"
+     },
+     "at": [
+      -40,
+      20
+     ],
+     "zoom": 1,
+     "text": {
+      "en": "From about 6 billion km away, Voyager 1 looks back and photographs the Earth: a pale blue dot, smaller than a pixel. Then its cameras are switched off for good.",
+      "es": "Desde unos 6000 millones de km, la Voyager 1 mira atrás y fotografía la Tierra: un punto azul pálido, más pequeño que un píxel. Después apagan sus cámaras para siempre."
+     }
+    },
+    {
+     "date": "2012-08-25",
+     "title": {
+      "en": "Voyager 1 leaves the Sun's bubble",
+      "es": "La Voyager 1 sale de la burbuja del Sol"
+     },
+     "at": [
+      -60,
+      20
+     ],
+     "zoom": 1.2,
+     "text": {
+      "en": "Voyager 1 crosses the heliopause and becomes the first spacecraft in interstellar space. North of the planets' plane, it can be heard from all three great listening sites.",
+      "es": "La Voyager 1 cruza la heliopausa y se convierte en la primera nave en el espacio interestelar. Al norte del plano de los planetas, se la puede oír desde los tres grandes centros de escucha."
+     },
+     "areas": {
+      "voyager-1": [
+       {
+        "circle": {
+         "at": [
+          -116.89,
+          35.4267
+         ],
+         "km": 300
+        }
+       },
+       {
+        "circle": {
+         "at": [
+          -4.2497,
+          40.4292
+         ],
+         "km": 300
+        }
+       },
+       {
+        "circle": {
+         "at": [
+          148.9813,
+          -35.4014
+         ],
+         "km": 300
+        }
+       }
+      ],
+      "voyager-2": null
+     },
+     "show": [
+      "voyager-1"
+     ]
+    },
+    {
+     "date": "2018-11-05",
+     "title": {
+      "en": "Voyager 2 follows",
+      "es": "La Voyager 2 la sigue"
+     },
+     "place": "dsn-canberra",
+     "zoom": 3,
+     "text": {
+      "en": "Voyager 2 crosses the heliopause too. Far south of the planets' plane, it can be sent commands only from the big dish near Canberra.",
+      "es": "La Voyager 2 también cruza la heliopausa. Muy al sur del plano de los planetas, solo se le pueden enviar órdenes desde la gran antena cercana a Canberra."
+     },
+     "areas": {
+      "voyager-2": {
+       "circle": {
+        "at": [
+         148.9813,
+         -35.4014
+        ],
+        "km": 300
+       }
+      }
+     },
+     "events": [
+      {
+       "place": "dsn-canberra",
+       "date": "2018-11-05",
+       "icon": "📡",
+       "title": {
+        "en": "The dish that speaks to Voyager 2",
+        "es": "La antena que le habla a la Voyager 2"
+       },
+       "text": {
+        "en": "Its 70 m dish is the only one that can send commands to Voyager 2.",
+        "es": "Su antena de 70 m es la única que puede enviar órdenes a la Voyager 2."
+       }
+      }
+     ],
+     "show": [
+      "voyager-2"
+     ],
+     "audio": "@guqin"
+    }
+   ]
+  }
+ ],
+ "fills": [
+  {
+   "id": "homelands",
+   "name": {
+    "en": "The record's homelands",
+    "es": "Los orígenes del disco"
+   },
+   "icon": "💿",
+   "desc": {
+    "en": "Find the countries whose music flies on the Golden Record",
+    "es": "Encuentra los países cuya música viaja en el Disco de Oro"
+   },
+   "prompt": {
+    "en": "Which country is this from? {name}",
+    "es": "¿De qué país es? {name}"
+   },
+   "targets": [
+    {
+     "country": "DEU",
+     "item": "brandenburg-2",
+     "clues": [
+      {
+       "en": "Its composer was born in Eisenach in 1685.",
+       "es": "Su compositor nació en Eisenach en 1685."
+      },
+      {
+       "en": "Beethoven was born there too, in Bonn.",
+       "es": "Beethoven también nació allí, en Bonn."
+      }
+     ]
+    },
+    {
+     "country": "AUT",
+     "item": "queen-of-night",
+     "clues": [
+      {
+       "en": "Its composer was born in Salzburg.",
+       "es": "Su compositor nació en Salzburgo."
+      },
+      {
+       "en": "Its capital is Vienna.",
+       "es": "Su capital es Viena."
+      }
+     ]
+    },
+    {
+     "country": "GBR",
+     "item": "fairie-round",
+     "clues": [
+      {
+       "en": "It was published in 1599, in Shakespeare's time.",
+       "es": "Se publicó en 1599, en tiempos de Shakespeare."
+      },
+      {
+       "en": "Its capital is London.",
+       "es": "Su capital es Londres."
+      }
+     ]
+    },
+    {
+     "country": "USA",
+     "item": "johnny-b-goode",
+     "clues": [
+      {
+       "en": "Chuck Berry came from St. Louis, Missouri.",
+       "es": "Chuck Berry era de San Luis, Misuri."
+      },
+      {
+       "en": "Its capital is Washington, D.C.",
+       "es": "Su capital es Washington D. C."
+      }
+     ]
+    },
+    {
+     "country": "USA",
+     "name": {
+      "en": "Night Chant",
+      "es": "Canto de la Noche"
+     },
+     "clues": [
+      {
+       "en": "A ceremonial song of the Navajo.",
+       "es": "Un canto ceremonial de los navajos."
+      },
+      {
+       "en": "The Navajo Nation lies in Arizona, New Mexico and Utah.",
+       "es": "La Nación Navajo está en Arizona, Nuevo México y Utah."
+      }
+     ]
+    },
+    {
+     "country": "MEX",
+     "item": "el-cascabel",
+     "clues": [
+      {
+       "en": "Played by a mariachi band.",
+       "es": "La toca un mariachi."
+      },
+      {
+       "en": "It lies just south of the United States.",
+       "es": "Está justo al sur de Estados Unidos."
+      }
+     ]
+    },
+    {
+     "country": "PER",
+     "item": "panpipes",
+     "clues": [
+      {
+       "en": "Panpipes of the Andes.",
+       "es": "Zampoñas de los Andes."
+      },
+      {
+       "en": "Its capital is Lima.",
+       "es": "Su capital es Lima."
+      }
+     ]
+    },
+    {
+     "country": "IDN",
+     "item": "gamelan",
+     "clues": [
+      {
+       "en": "Gongs and metallophones from the island of Java.",
+       "es": "Gongs y metalófonos de la isla de Java."
+      },
+      {
+       "en": "The largest country made of islands.",
+       "es": "El país de islas más grande del mundo."
+      }
+     ]
+    },
+    {
+     "country": "CHN",
+     "item": "guqin",
+     "clues": [
+      {
+       "en": "Played on a zither with seven strings.",
+       "es": "Se toca en una cítara de siete cuerdas."
+      },
+      {
+       "en": "Its capital is Beijing.",
+       "es": "Su capital es Pekín."
+      }
+     ]
+    },
+    {
+     "country": "IND",
+     "item": "raga",
+     "clues": [
+      {
+       "en": "On the record it is sung by Kesarbai Kerkar.",
+       "es": "En el disco la canta Kesarbai Kerkar."
+      },
+      {
+       "en": "Its capital is New Delhi.",
+       "es": "Su capital es Nueva Delhi."
+      }
+     ]
+    },
+    {
+     "country": "JPN",
+     "name": {
+      "en": "Tsuru no Sugomori (The Crane's Nest)",
+      "es": "Tsuru no Sugomori (El nido de la grulla)"
+     },
+     "clues": [
+      {
+       "en": "Played on the shakuhachi, a bamboo flute, by Goro Yamaguchi.",
+       "es": "La toca Goro Yamaguchi en el shakuhachi, una flauta de bambú."
+      },
+      {
+       "en": "Its capital is Tokyo.",
+       "es": "Su capital es Tokio."
+      }
+     ]
+    },
+    {
+     "country": "GEO",
+     "name": "Tchakrulo",
+     "clues": [
+      {
+       "en": "A chorus from the Caucasus.",
+       "es": "Un coro del Cáucaso."
+      },
+      {
+       "en": "Its capital is Tbilisi.",
+       "es": "Su capital es Tiflis."
+      }
+     ]
+    },
+    {
+     "country": "BGR",
+     "name": "Izlel je Delyo Hagdutin",
+     "clues": [
+      {
+       "en": "Sung by Valya Balkanska.",
+       "es": "La canta Valya Balkanska."
+      },
+      {
+       "en": "Its capital is Sofia.",
+       "es": "Su capital es Sofía."
+      }
+     ]
+    },
+    {
+     "country": "SEN",
+     "name": {
+      "en": "Percussion from West Africa",
+      "es": "Percusión de África occidental"
+     },
+     "clues": [
+      {
+       "en": "Its capital is Dakar.",
+       "es": "Su capital es Dakar."
+      }
+     ]
+    },
+    {
+     "country": "COD",
+     "name": {
+      "en": "A girls' initiation song",
+      "es": "Un canto de iniciación de niñas"
+     },
+     "clues": [
+      {
+       "en": "On the record its country is called Zaire, its name in 1977.",
+       "es": "En el disco su país se llama Zaire, su nombre en 1977."
+      },
+      {
+       "en": "Its capital is Kinshasa.",
+       "es": "Su capital es Kinsasa."
+      }
+     ]
+    },
+    {
+     "country": "AUS",
+     "name": {
+      "en": "Morning Star and Devil Bird",
+      "es": "Estrella de la Mañana y Pájaro Diablo"
+     },
+     "clues": [
+      {
+       "en": "Songs of the country's Aboriginal people.",
+       "es": "Cantos del pueblo aborigen del país."
+      },
+      {
+       "en": "Its capital, Canberra, has a dish that still talks to the Voyagers.",
+       "es": "Su capital, Canberra, tiene una antena que todavía habla con las Voyager."
+      }
+     ]
+    },
+    {
+     "country": "PNG",
+     "name": {
+      "en": "A men's house song",
+      "es": "Un canto de la casa de los hombres"
+     },
+     "clues": [
+      {
+       "en": "On the record its place is called New Guinea.",
+       "es": "En el disco su lugar se llama Nueva Guinea."
+      },
+      {
+       "en": "It shares its island with Indonesia.",
+       "es": "Comparte su isla con Indonesia."
+      }
+     ]
+    },
+    {
+     "country": "SLB",
+     "name": {
+      "en": "Panpipes from the Pacific",
+      "es": "Flautas de Pan del Pacífico"
+     },
+     "clues": [
+      {
+       "en": "An island country east of New Guinea.",
+       "es": "Un país de islas al este de Nueva Guinea."
+      },
+      {
+       "en": "Its capital is Honiara.",
+       "es": "Su capital es Honiara."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "decks": [
+  {
+   "id": "makers",
+   "name": {
+    "en": "Who made it?",
+    "es": "¿Quién la hizo?"
+   },
+   "icon": "🎼",
+   "desc": {
+    "en": "The record's music and the people who made it",
+    "es": "La música del disco y quienes la hicieron"
+   },
+   "generate": {
+    "from": {
+     "cat": "music"
+    },
+    "show": "name",
+    "ask": "by"
+   }
+  }
+ ],
+ "filters": [
+  {
+   "id": "record-map",
+   "type": "points",
+   "name": {
+    "en": "The record's music on the map",
+    "es": "La música del disco en el mapa"
+   },
+   "icon": "🎵",
+   "desc": {
+    "en": "Where the record's music was first played, and where its makers were born",
+    "es": "Dónde se estrenó la música del disco y dónde nacieron quienes la hicieron"
+   },
+   "items": {
+    "tags": [
+     "record"
+    ]
+   }
+  },
+  {
+   "id": "dishes",
+   "type": "points",
+   "name": {
+    "en": "The Voyagers' places on Earth",
+    "es": "Los lugares de las Voyager en la Tierra"
+   },
+   "icon": "📡",
+   "desc": {
+    "en": "The launch pad, the laboratory, the record's makers and the three great dishes that still listen",
+    "es": "La plataforma de lanzamiento, el laboratorio, los creadores del disco y las tres grandes antenas que todavía escuchan"
+   },
+   "points": [
+    {
+     "id": "cape",
+     "name": {
+      "en": "Launch Complex 41",
+      "es": "Complejo de Lanzamiento 41"
+     },
+     "place": "cape-canaveral",
+     "cat": "ground",
+     "icon": "🚀",
+     "date": "1977-08-20",
+     "text": {
+      "en": "Both Voyagers were launched from here on Titan-Centaur rockets, in August and September 1977.",
+      "es": "Las dos Voyager se lanzaron desde aquí en cohetes Titan-Centaur, en agosto y septiembre de 1977."
+     }
+    },
+    {
+     "id": "jpl",
+     "name": {
+      "en": "Jet Propulsion Laboratory",
+      "es": "Laboratorio de Propulsión a Chorro"
+     },
+     "place": "jpl",
+     "cat": "ground",
+     "icon": "🎛️",
+     "text": {
+      "en": "NASA's laboratory in Pasadena, California, which built the Voyagers and still flies them.",
+      "es": "El laboratorio de la NASA en Pasadena, California, que construyó las Voyager y todavía las dirige."
+     },
+     "item": "linda-morabito"
+    },
+    {
+     "id": "cornell",
+     "name": {
+      "en": "Cornell University",
+      "es": "Universidad Cornell"
+     },
+     "place": "cornell",
+     "cat": "ground",
+     "icon": "🎓",
+     "text": {
+      "en": "Carl Sagan, an astronomer here, led the choice of what went on the Golden Record.",
+      "es": "Carl Sagan, astrónomo de esta universidad, dirigió la elección del contenido del Disco de Oro."
+     }
+    },
+    {
+     "id": "goldstone",
+     "name": "Goldstone",
+     "place": "dsn-goldstone",
+     "cat": "ground",
+     "icon": "📡",
+     "text": {
+      "en": "In the Mojave Desert of California: one of the three sites of NASA's Deep Space Network, set about a third of the way round the world from each other so that one can always hear a probe.",
+      "es": "En el desierto de Mojave, California: uno de los tres centros de la Red de Espacio Profundo de la NASA, separados un tercio de vuelta al mundo entre sí para que siempre uno pueda oír a una sonda."
+     }
+    },
+    {
+     "id": "madrid",
+     "name": "Madrid",
+     "place": "dsn-madrid",
+     "cat": "ground",
+     "icon": "📡",
+     "text": {
+      "en": "Near Madrid, Spain: the Deep Space Network's site in Europe.",
+      "es": "Cerca de Madrid, España: el centro de la Red de Espacio Profundo en Europa."
+     }
+    },
+    {
+     "id": "canberra",
+     "name": "Canberra",
+     "place": "dsn-canberra",
+     "cat": "ground",
+     "icon": "📡",
+     "text": {
+      "en": "Near Canberra, Australia: its 70 m dish is the only one that can send commands to Voyager 2, far down in the southern sky.",
+      "es": "Cerca de Canberra, Australia: su antena de 70 m es la única que puede enviar órdenes a la Voyager 2, muy al sur en el cielo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "record-countries",
+   "type": "countries",
+   "name": {
+    "en": "Music on the record by homeland",
+    "es": "Música del disco por país de origen"
+   },
+   "icon": "💿",
+   "desc": {
+    "en": "The record's 27 pieces of music, by where their makers were born or where their tradition lives",
+    "es": "Las 27 piezas musicales del disco, según dónde nacieron quienes las hicieron o dónde vive su tradición"
+   },
+   "unit": {
+    "en": "pieces",
+    "es": "piezas"
+   },
+   "colors": [
+    "#ffe8a3",
+    "#c2410c"
+   ],
+   "scale": "linear",
+   "values": {
+    "DEU": 5,
+    "USA": 4,
+    "PER": 2,
+    "AUT": 1,
+    "GBR": 1,
+    "RUS": 1,
+    "MEX": 1,
+    "IDN": 1,
+    "SEN": 1,
+    "COD": 1,
+    "AUS": 1,
+    "PNG": 1,
+    "SLB": 1,
+    "JPN": 1,
+    "CHN": 1,
+    "IND": 1,
+    "GEO": 1,
+    "AZE": 1,
+    "BGR": 1
+   },
+   "credit": {
+    "en": "The Golden Record's list of music (NASA)",
+    "es": "La lista de música del Disco de Oro (NASA)"
+   }
+  },
+  {
+   "id": "routes",
+   "type": "lines",
+   "name": {
+    "en": "From every homeland to the launch pad",
+    "es": "De cada país de origen a la plataforma"
+   },
+   "icon": "〰️",
+   "desc": {
+    "en": "A line from each homeland of the record's music to Cape Canaveral, where both copies left the Earth. Each is named by its makers, its title or its homeland, in their own words.",
+    "es": "Una línea desde cada país de origen de la música del disco hasta Cabo Cañaveral, desde donde partieron las dos copias. Cada una lleva el nombre de sus creadores, su título o su tierra, en sus propias palabras."
+   },
+   "geojson": "media/routes.geojson",
+   "colorBy": "♪",
+   "nameBy": "name",
+   "categories": [
+    {
+     "id": "classical",
+     "name": {
+      "en": "Western classical music",
+      "es": "Música clásica occidental"
+     },
+     "icon": "🎼",
+     "color": "#7950f2"
+    },
+    {
+     "id": "jazz",
+     "name": {
+      "en": "Jazz, blues and rock and roll",
+      "es": "Jazz, blues y rock and roll"
+     },
+     "icon": "🎷",
+     "color": "#f76707"
+    },
+    {
+     "id": "traditional",
+     "name": {
+      "en": "Traditional music",
+      "es": "Música tradicional"
+     },
+     "icon": "🥁",
+     "color": "#12b886"
+    }
+   ],
+   "credit": "Mundora"
+  },
+  {
+   "id": "io-plumes",
+   "type": "points",
+   "world": "io",
+   "name": {
+    "en": "Plumes Voyager 1 saw on Io",
+    "es": "Penachos que vio la Voyager 1 en Ío"
+   },
+   "icon": "🌋",
+   "desc": {
+    "en": "Three of the volcanoes caught erupting in 1979",
+    "es": "Tres de los volcanes que se vieron en erupción en 1979"
+   },
+   "items": {
+    "tags": [
+     "io"
+    ]
+   },
+   "points": [
+    {
+     "id": "prometheus",
+     "name": {
+      "en": "Prometheus",
+      "es": "Prometeo"
+     },
+     "place": "prometheus",
+     "cat": "discovery",
+     "icon": "🌋",
+     "date": "1979",
+     "text": {
+      "en": "Nicknamed Io's Old Faithful: it was erupting when Voyager 1 passed in 1979 and was still active when the Galileo probe arrived years later.",
+      "es": "Apodado el Old Faithful de Ío: estaba en erupción cuando pasó la Voyager 1 en 1979 y seguía activo cuando llegó la sonda Galileo, años después."
+     }
+    }
+   ]
+  }
+ ],
+ "achievements": [
+  {
+   "id": "liftoff",
+   "name": {
+    "en": "Lift-off",
+    "es": "Despegue"
+   },
+   "icon": "🚀",
+   "how": {
+    "en": "Finish any quiz of this pack",
+    "es": "Termina cualquier concurso de este paquete"
+   },
+   "when": {
+    "quiz": "any"
+   }
+  },
+  {
+   "id": "golden-ears",
+   "name": {
+    "en": "Golden ears",
+    "es": "Oído de oro"
+   },
+   "icon": "🎧",
+   "how": {
+    "en": "Get every question right in “The Golden Record”",
+    "es": "Acierta todas las preguntas de «El Disco de Oro»"
+   },
+   "when": {
+    "quiz": "record",
+    "perfect": true
+   }
+  },
+  {
+   "id": "grand-tourist",
+   "name": {
+    "en": "Grand tourist",
+    "es": "Gran viajero"
+   },
+   "icon": "🧭",
+   "how": {
+    "en": "Follow “The Grand Tour” to its last stop",
+    "es": "Sigue «El Gran Viaje» hasta su última parada"
+   },
+   "when": {
+    "tour": "grand-tour"
+   }
+  },
+  {
+   "id": "six-worlds",
+   "name": {
+    "en": "Six worlds",
+    "es": "Seis mundos"
+   },
+   "icon": "🪐",
+   "how": {
+    "en": "Visit Jupiter, Io, Titan, Uranus, Neptune and Triton with this pack",
+    "es": "Visita Júpiter, Ío, Titán, Urano, Neptuno y Tritón con este paquete"
+   },
+   "when": {
+    "worlds": [
+     "jupiter",
+     "io",
+     "titan",
+     "uranus",
+     "neptune",
+     "triton"
+    ]
+   }
+  },
+  {
+   "id": "ground-control",
+   "name": {
+    "en": "Ground control",
+    "es": "Control de tierra"
+   },
+   "icon": "📡",
+   "how": {
+    "en": "Open every card of the filter “The Voyagers' places on Earth”",
+    "es": "Abre todas las tarjetas del filtro «Los lugares de las Voyager en la Tierra»"
+   },
+   "when": {
+    "seen": "dishes",
+    "count": "all"
+   }
+  },
+  {
+   "id": "every-homeland",
+   "name": {
+    "en": "Every homeland",
+    "es": "Todos los orígenes"
+   },
+   "icon": "🗺️",
+   "how": {
+    "en": "Find every country in “The record's homelands”",
+    "es": "Encuentra todos los países de «Los orígenes del disco»"
+   },
+   "when": {
+    "fill": "homelands"
+   }
+  },
+  {
+   "id": "daily-listener",
+   "name": {
+    "en": "Daily listener",
+    "es": "Oyente diario"
+   },
+   "icon": "📻",
+   "how": {
+    "en": "Play the “Voyager daily”",
+    "es": "Juega el «Voyager del día»"
+   },
+   "when": {
+    "daily": 1
+   },
+   "tiers": [
+    3,
+    10,
+    30
+   ]
+  },
+  {
+   "id": "side-by-side",
+   "name": {
+    "en": "Side by side",
+    "es": "Lado a lado"
+   },
+   "icon": "📖",
+   "how": {
+    "en": "Read “Two Voyagers” to its last step",
+    "es": "Lee «Dos Voyager» hasta su último paso"
+   },
+   "when": {
+    "story": "two-voyagers"
+   }
+  },
+  {
+   "id": "know-the-makers",
+   "name": {
+    "en": "Know the makers",
+    "es": "Conoce a los autores"
+   },
+   "icon": "🃏",
+   "how": {
+    "en": "Master every card of “Who made it?”",
+    "es": "Domina todas las tarjetas de «¿Quién la hizo?»"
+   },
+   "when": {
+    "deck": "makers",
+    "mastered": "all"
+   }
+  },
+  {
+   "id": "interstellar",
+   "name": {
+    "en": "Interstellar",
+    "es": "Interestelar"
+   },
+   "icon": "🌌",
+   "how": {
+    "en": "Earn Lift-off, Golden ears, Grand tourist, Six worlds, Ground control and Every homeland",
+    "es": "Consigue Despegue, Oído de oro, Gran viajero, Seis mundos, Control de tierra y Todos los orígenes"
+   },
+   "when": {
+    "achievements": [
+     "liftoff",
+     "golden-ears",
+     "grand-tourist",
+     "six-worlds",
+     "ground-control",
+     "every-homeland"
+    ]
+   },
+   "secret": true
+  }
+ ]
+}
