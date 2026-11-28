@@ -3,7 +3,8 @@
 // Run (three hearts, a combo, a power-up every 10 in a row) and Marathon (the whole deck; a miss starts it over).
 // Each question is asked on the globe: the country outlined with the rest dimmed, four of its cities as dots with
 // no names, flags among their look-alikes, a country to find on a map with no names. Every answer counts toward the
-// daily goal (20), whose streak is the Daily challenge's too; Your world (world.ts) paints what you know.
+// daily goal (20), whose streak is the Daily challenge's too; Your world (world.ts) paints what you know. Add-ons'
+// decks (v0.58.0, marked Custom) are played the same way (packs.ts), apart from the goal and the badges.
 import { Earth, Share2, Send, SkipForward, Pause, Play, Map as MapIcon, ChevronRight } from 'lucide';
 import type { App } from '../app/app';
 import type { Shell } from '../ui/shell';
@@ -19,16 +20,21 @@ import { WITH_FACTS, type StatesData } from '../fill/states-logic';
 import { shareText } from '../play/pin';
 import { countryIndex, type CountryIndex } from '../mydata/parse';
 import { recordMaster, recordFeat, dayKey, onReset, type Badge } from '../learn/progress';
-import { DECKS, ALL_DECKS, WORLD_DECKS, ORDERS, addDays, grade, step as stepOf, ordered, learnQueue, requeue, rng, shuffle, newRun, runAnswer, multiplier, marathonList, SKIP_AFTER, type DeckId, type WorldDeck, type Order, type Run, type Power, type Level } from './srs';
+import { DECKS, ALL_DECKS, WORLD_DECKS, ORDERS, isPackDeck, addDays, grade, step as stepOf, ordered, learnQueue, requeue, rng, shuffle, newRun, runAnswer, multiplier, marathonList, SKIP_AFTER, type DeckId, type WorldDeck, type Order, type Run, type Power, type Level } from './srs';
 import { inScope, question, flagNote, neighbours, typedRight, capDeck, stateDeck, statesIn, SCOPES, type Country, type DeckData, type Question, type Scope, type Place } from './decks';
-import { master, saveMaster, resetMaster, GOAL, type Speed } from './store';
+import { master, saveMaster, resetMaster, ensureDeck, GOAL, type Speed } from './store';
 import { loadDeck, levelOf, LEVEL_COLORS } from './data';
 import { yourWorldLayer, refreshYourWorld, WORLD_ID } from './world';
 import { appLocale, flagEmoji } from '../app/i18n';
 import { pickCountry } from '../play/pick';
 import { bell } from '../today/reminders';
 import { isNative } from '../native/platform';
-import { isExtra, outlinesDeck, citiesDeck, landmarksDeck, natureDeck, type ExtraDeck, type ExtraId } from './extra';
+import { isExtra, outlinesDeck, citiesDeck, landmarksDeck, natureDeck, type ExtraDeck, type ExtraId, type Ctx } from './extra';
+import { PackDecks, packDeckId } from './packs';
+import type { Addons, Live } from '../addons/addons';
+import { probes } from '../addons/progress';
+import { customTag } from '../addons/tag';
+import { ptx } from '../addons/text';
 
 type Mode = 'learn' | 'run' | 'marathon';
 type Done = 'end' | 'empty' | 'over' | 'miss' | 'won';
@@ -113,6 +119,10 @@ export class Master implements HostGame {
   private bar: HTMLElement | null = null;
   /** Opens the Learn menu's Quiz panel (main.ts), from the panel's link. */
   openQuiz: (() => void) | null = null;
+  /** The add-ons' decks (v0.58.0, set by usePacks), and the panel on screen (redrawn when a pack is turned on or off). */
+  private packs: PackDecks | null = null;
+  private ctx: Ctx;
+  private panelOn: { root: HTMLElement; draw: () => void } | null = null;
 
   constructor(private app: App, private shell: Shell, private host: PlayHost) {
     app.register([yourWorldLayer()]);
@@ -127,23 +137,62 @@ export class Master implements HostGame {
     });
     for (const ev of ['pointerup', 'pointercancel', 'pointerleave']) card.addEventListener(ev, () => { const s = this.s; if (s?.held) { s.held = false; this.resume(); } });
     document.addEventListener('keydown', (e) => this.key(e));
-    const ctx = {
+    const ctx = this.ctx = {
       app, countries: () => this.data, country: (id: string) => this.cname(id),
       matchCountry: (text: string) => this.idx?.match(text) ?? null,
       fit: (pts: [number, number][], max?: number) => this.fit(pts, max),
     };
-    for (const d of [outlinesDeck(ctx), citiesDeck(ctx), landmarksDeck(ctx), natureDeck(ctx)]) this.extras.set(d.id, d);
+    for (const d of [outlinesDeck(ctx), citiesDeck(ctx), landmarksDeck(ctx), natureDeck(ctx)]) this.extras.set(d.id as ExtraId, d);
   }
-  /** A deck of v0.39.0 (null for the others). */
-  private ext(deck: DeckId): ExtraDeck | null { return isExtra(deck) ? this.extras.get(deck)! : null; }
+  /** A deck of v0.39.0, or an add-on's (null for the others, and for an add-on's that is off or gone). */
+  private ext(deck: DeckId): ExtraDeck | null { return isExtra(deck) ? this.extras.get(deck)! : isPackDeck(deck) ? this.packs?.get(deck) ?? null : null; }
+
+  // ---- Add-ons' decks (v0.58.0)
+  /** Lists the enabled packs' decks in the panel, opens them from a pack's page, gives their pack's achievements the
+   *  cards mastered, and puts them away when their pack is turned off or removed. */
+  usePacks(addons: Addons) {
+    const packs = this.packs = new PackDecks(this.ctx, addons);
+    addons.open.deck = (live, id) => void this.openPack(live, id);
+    probes.deck = (pack, deck) => packs.mastered(pack, deck);
+    let lives = new Map(addons.live);
+    addons.onChange(() => {
+      // A pack changed (off, removed, updated): its cards are made again, and a game of one of its decks ends.
+      const gone = [...lives].filter(([id, l]) => addons.live.get(id) !== l).map(([id]) => id);
+      lives = new Map(addons.live);
+      for (const k of [...this.xcards.keys()]) if (isPackDeck(k)) this.xcards.delete(k);
+      const s = this.s;
+      if (s && isPackDeck(s.deck) && gone.some((id) => s.deck.startsWith(`addon:${id}:`))) void this.stop();
+      if (this.panelOn?.root.isConnected) void this.loadExtra(this.deckOf()).then(() => this.panelOn?.draw());
+    });
+  }
+  /** An add-on's deck, chosen in the panel. */
+  async openPack(live: Live, id: string) {
+    master().settings.deck = packDeckId(live.id, id);
+    saveMaster();
+    await this.openPanel();
+  }
+  /** The deck chosen, or Capitals while the add-on of the one chosen is off (the choice is kept for when it is back). */
+  private deckOf(): DeckId {
+    const d = master().settings.deck;
+    return isPackDeck(d) && !this.ext(d) ? 'capitals' : d;
+  }
+  /** A deck's icon and name (an add-on's from its pack). */
+  private deckText(deck: DeckId): { icon: string; name: string; pack?: string } {
+    const p = isPackDeck(deck) ? this.packs?.info(deck) : null;
+    if (p) return { icon: p.deck.icon ?? p.live.pack.icon ?? '🧩', name: ptx(p.deck.name), pack: ptx(p.live.pack.name) };
+    const t = DECK_TEXT[deck] ?? DECK_TEXT.capitals;
+    return { icon: t.icon, name: this.nm(t) };
+  }
   /** Big cities or Landmarks in hard mode (v0.39.1): every city of a million or more, every World Heritage site. */
   private hardOf(deck: DeckId) { return (deck === 'cities' || deck === 'landmarks') && !!master().settings.hard?.[deck]; }
   private xkey(deck: DeckId) { return this.hardOf(deck) ? `${deck}+hard` : deck; }
   /** Its cards (the countries' deck first: Outlines and Landmarks need it), in hard mode the wider set. */
-  private async loadExtra(deck: ExtraId): Promise<Country[] | null> {
+  private async loadExtra(deck: DeckId): Promise<Country[] | null> {
     await this.load();
+    const x = this.ext(deck);
+    if (!x) return null;
     const key = this.xkey(deck);
-    const got = this.xcards.get(key) ?? (await this.extras.get(deck)!.load(this.hardOf(deck)));
+    const got = this.xcards.get(key) ?? (await x.load(this.hardOf(deck)));
     if (got) this.xcards.set(key, got);
     return got;
   }
@@ -154,8 +203,9 @@ export class Master implements HostGame {
     this.idx ??= countryIndex(this.app.data.meta as never);
     return this.data;
   }
-  /** A country's name, or a state's ("MEX|MX-JAL": Jalisco). */
-  private name(id: string) {
+  /** A country's name, or a state's ("MEX|MX-JAL": Jalisco); an add-on deck's card's, given the deck. */
+  private name(id: string, deck?: DeckId) {
+    if (deck && isPackDeck(deck)) return this.ext(deck)?.name(id) ?? id;
     if (id.includes('|')) { const r = this.region(id); return r ? nm(r.n, r.es) : id.split('|')[1]; }
     // A big city, a landmark, a river or sea (v0.39.0).
     for (const k of ['cities', 'landmarks', 'nature'] as ExtraId[]) { const d = this.extras.get(k)!; if (d.has(id)) return d.name(id); }
@@ -181,6 +231,8 @@ export class Master implements HostGame {
     if (deck === 'states') return statesIn(this.sdeck ?? [], scope === 'world' ? 'all' : scope);
     // Outlines: the countries (and territories with that setting); the others, their cards of a continent.
     if (deck === 'outlines') return this.data ? inScope(this.data, 'countries', scope as Scope, master().settings.territories) : [];
+    // An add-on's deck: all its cards, whatever the region.
+    if (isPackDeck(deck)) return this.xcards.get(deck) ?? [];
     if (isExtra(deck)) return (this.xcards.get(this.xkey(deck)) ?? []).filter((c) => scope === 'world' || c.ct === scope);
     return this.data ? inScope(this.data, deck, scope as Scope, master().settings.territories) : [];
   }
@@ -198,7 +250,8 @@ export class Master implements HostGame {
     const st = master(), today = this.today();
     const n = st.goal.day === today ? Math.min(st.goal.n, GOAL) : 0;
     let due = 0;
-    for (const cards of Object.values(st.cards)) for (const c of Object.values(cards ?? {})) if (c && c.seen > 0 && c.due <= today) due++;
+    // (Not the add-ons' decks: they don't count toward the goal, and a pack turned off would leave them due for ever.)
+    for (const [deck, cards] of Object.entries(st.cards)) if (!isPackDeck(deck)) for (const c of Object.values(cards ?? {})) if (c && c.seen > 0 && c.due <= today) due++;
     const streak = st.days.streak && st.days.last >= addDays(today, -1) ? st.days.streak : 0;
     return { n, goal: GOAL, due, streak };
   }
@@ -245,16 +298,18 @@ export class Master implements HostGame {
     if (o.deck) set.deck = o.deck;
     if (o.scope) { if (set.deck === 'states') set.sscope = o.scope; else set.scope = o.scope as Scope; }
     saveMaster();
-    const deck = set.deck, scope = this.scopeOf(deck);
+    const deck = this.deckOf(), scope = this.scopeOf(deck);
+    ensureDeck(deck);
     const data = await this.load();
     const sdeck = deck === 'states' ? await this.loadStates() : null;
-    const xdeck = isExtra(deck) ? await this.loadExtra(deck) : null;
-    if (!data || (deck === 'states' && !sdeck) || (isExtra(deck) && !xdeck)) { this.shell.toast(L('Master the world needs its data; check your connection.', 'Domina el mundo necesita sus datos; revisa tu conexión.')); return; }
+    const xd = this.ext(deck);
+    const xdeck = xd ? await this.loadExtra(deck) : null;
+    if (!data || (deck === 'states' && !sdeck) || (xd && !xdeck)) { this.shell.toast(L('Master the world needs its data; check your connection.', 'Domina el mundo necesita sus datos; revisa tu conexión.')); return; }
     if (deck === 'states') await this.loadShapes(scope === 'all' ? WITH_FACTS : [scope]);
     const list = this.list(deck, scope);
     const allowed = new Map(list.map((c) => [c.id, c]));
     const r = rng((Date.now() ^ Math.floor(Math.random() * 1e9)) >>> 0);
-    const order = ordered(list.map((c) => ({ id: c.id, name: this.name(c.id), ct: c.ct, fame: c.fame, pop: c.pop })), set.order, Math.floor(Date.now() / 864e5));
+    const order = ordered(list.map((c) => ({ id: c.id, name: this.name(c.id, deck), ct: c.ct, fame: c.fame, pop: c.pop })), set.order, Math.floor(Date.now() / 864e5));
     const cards = st.cards[deck];
     let queue: string[];
     if (mode === 'learn') {
@@ -284,12 +339,13 @@ export class Master implements HostGame {
     if (!s) return;
     this.clearTimer();
     if (s.run && !s.done) this.endRun();
+    this.packs?.quiet();
     this.s = null;
     this.card.classList.remove('mw-card', 'mw-paused');
     this.putRegions();
     await this.host.leave(this);
   }
-  drop() { this.clearTimer(); if (this.s?.run && !this.s.done) this.endRun(); this.s = null; this.card.classList.remove('mw-card', 'mw-paused'); this.putRegions(); }
+  drop() { this.clearTimer(); if (this.s?.run && !this.s.done) this.endRun(); this.packs?.quiet(); this.s = null; this.card.classList.remove('mw-card', 'mw-paused'); this.putRegions(); }
   /** The state names as they were before the game. */
   private regions: boolean | null = null;
   private putRegions() { if (this.regions != null) { this.app.renderer.regionLabels = this.regions; this.regions = null; } }
@@ -476,8 +532,10 @@ export class Master implements HostGame {
     if (ok) s.stats.right++;
     if (g.mastered) s.stats.mastered.push(q.id);
     const badges: Badge[] = [];
-    if (g.comeback) { st.comebacks++; badges.push(...recordMaster({ days: st.days.best, comebacks: st.comebacks })); }
-    if (g.mastered) badges.push(...this.feats(s.deck, q.id));
+    // (An add-on's deck gives none of the app's badges, and doesn't count toward the goal.)
+    const pack = isPackDeck(s.deck);
+    if (g.comeback && !pack) { st.comebacks++; badges.push(...recordMaster({ days: st.days.best, comebacks: st.comebacks })); }
+    if (g.mastered && !pack) badges.push(...this.feats(s.deck, q.id));
     if (ok && s.deck === 'flags') badges.push(...this.pairs(q));
     // The mode's own count.
     if (s.mode === 'learn' && !ok && (s.again[q.id] ?? 0) < 2) { s.queue = requeue(s.queue, s.i, q.id); s.again[q.id] = (s.again[q.id] ?? 0) + 1; }
@@ -488,9 +546,11 @@ export class Master implements HostGame {
       if (ok) s.count++;
       m.record = Math.max(m.record, s.count);
     }
-    badges.push(...this.tally());
+    if (!pack) badges.push(...this.tally());
     saveMaster();
     refreshYourWorld(this.app);
+    // Its pack's achievements look again (cards mastered).
+    if (pack) { const live = this.packs?.info(s.deck)?.live; if (live) this.packs!.addons.record(live, { kind: 'deck' }); }
     s.ans = ans;
     this.sound(g.mastered ? 'star' : ok ? 'ok' : 'bad');
     if (badges.length) this.shell.toast(`${badges[0].icon} ${L('New badge', 'Nueva insignia')}: ${tx(badges[0])}`, 4000);
@@ -525,6 +585,7 @@ export class Master implements HostGame {
 
   /** Badges for a deck's continent, or all of it, mastered. */
   private feats(deck: DeckId, id: string): Badge[] {
+    if (isPackDeck(deck)) return [];
     const cards = master().cards[deck];
     const m = (c: Country) => !!cards[c.id]?.mastered;
     const got: Badge[] = [];
@@ -644,7 +705,7 @@ export class Master implements HostGame {
       m.record = Math.max(m.record, s.count);
       m.won = (m.won ?? 0) + 1;
       saveMaster();
-      if (s.scope === 'world') { const b = recordFeat('master-marathon'); if (b.length) this.shell.toast(`${b[0].icon} ${L('New badge', 'Nueva insignia')}: ${tx(b[0])}`, 4000); }
+      if (s.scope === 'world' && !isPackDeck(s.deck)) { const b = recordFeat('master-marathon'); if (b.length) this.shell.toast(`${b[0].icon} ${L('New badge', 'Nueva insignia')}: ${tx(b[0])}`, 4000); }
     }
     this.sound(how === 'won' || how === 'end' ? 'star' : 'bad');
     this.render();
@@ -689,10 +750,12 @@ export class Master implements HostGame {
     clear(this.card);
     this.bar = null;
     if (!s) return;
-    const dt = DECK_TEXT[s.deck], mt = MODE_TEXT[s.mode];
-    const title = `${dt.icon} ${this.nm(dt)}${this.hardOf(s.deck) ? ` · ${L('Hard', 'Difícil')}` : ''} · ${this.nm(mt)}`;
+    const dt = this.deckText(s.deck), mt = MODE_TEXT[s.mode];
+    const title = `${dt.icon} ${dt.name}${this.hardOf(s.deck) ? ` · ${L('Hard', 'Difícil')}` : ''} · ${this.nm(mt)}`;
     this.card.classList.add('mw-card');
-    this.card.append(this.host.head(title, { fold: s.fold, onFold: () => { s.fold = !s.fold; this.render(); }, onClose: () => void this.stop() }));
+    const head = this.host.head(title, { fold: s.fold, onFold: () => { s.fold = !s.fold; this.render(); }, onClose: () => void this.stop() });
+    if (dt.pack) head.querySelector('strong')?.append(' ', customTag(dt.pack));
+    this.card.append(head);
     if (s.done) { this.renderDone(); return; }
     const q = s.q!, c = s.allowed.get(q.id)!;
     this.card.append(this.status());
@@ -742,7 +805,7 @@ export class Master implements HostGame {
     for (const p of s.run!.powers) counts.set(p, (counts.get(p) ?? 0) + 1);
     for (const [p, n] of counts) {
       // (Fifty-fifty needs options to halve.)
-      const usable = p !== 'half' || (q.step !== 'type' && !(q.deck === 'countries' && q.step === 'tap') && !(isExtra(q.deck) && q.step !== 'pick'));
+      const usable = p !== 'half' || (q.step !== 'type' && !(q.deck === 'countries' && q.step === 'tap') && !(this.ext(q.deck) && q.step !== 'pick'));
       const b = h('button', { type: 'button', class: 'pill sm', 'data-power': p, disabled: !usable }, `${POWER_TEXT[p].icon} ${this.nm(POWER_TEXT[p])}${n > 1 ? ` ×${n}` : ''}`) as HTMLButtonElement;
       b.addEventListener('click', () => this.usePower(p));
       row.append(b);
@@ -757,7 +820,7 @@ export class Master implements HostGame {
     if (s.mode === 'learn') bits.push(`${Math.min(s.i + 1, s.queue.length)}/${s.queue.length}`);
     if (s.run) bits.push(`${'❤️'.repeat(Math.max(0, s.run.hearts))}${'🤍'.repeat(Math.max(0, 3 - s.run.hearts))}`, `⭐ ${fmtNumber(s.run.score)}`, ...(s.run.combo >= 2 ? [`🔥 ${s.run.combo} ×${multiplier(s.run.combo)}`] : []));
     if (s.mode === 'marathon') bits.push(L('{0} in a row of {1}', '{0} seguidos de {1}', s.count, s.queue.length), `🏆 ${st.marathon[s.deck].record}`);
-    bits.push(`🎯 ${Math.min(goal, GOAL)}/${GOAL}`);
+    if (!isPackDeck(s.deck)) bits.push(`🎯 ${Math.min(goal, GOAL)}/${GOAL}`);
     return h('div', { class: 'hop-stats mw-status', 'data-master': 'status' }, bits.join(' · '));
   }
 
@@ -843,7 +906,7 @@ export class Master implements HostGame {
   /** How a session ended: what was learned, what comes next. */
   private renderDone() {
     const s = this.s!, st = master();
-    const deckName = this.nm(DECK_TEXT[s.deck]);
+    const deckName = this.deckText(s.deck).name, pack = isPackDeck(s.deck);
     const actions = h('div', { class: 'result-actions' });
     const add = (label: string, fn: () => void, primary = false, attr = '') => {
       const b = h('button', { type: 'button', class: `pill${primary ? ' primary' : ''}`, 'data-master': attr }, label);
@@ -854,7 +917,9 @@ export class Master implements HostGame {
     let head = '';
     if (s.done === 'empty') {
       head = L('Nothing due today 🎉', 'Nada pendiente hoy 🎉');
-      lines.push(s.deck === 'states'
+      lines.push(pack
+        ? L('Every card you have met is resting until its next day. Come back tomorrow, or practise the shakiest ones now.', 'Cada tarjeta que has visto descansa hasta su próximo día. Vuelve mañana o practica ahora las menos seguras.')
+        : s.deck === 'states'
         ? L('Every state you have met is resting until its next day. Come back tomorrow, or practise the shakiest ones now.', 'Cada estado que has visto descansa hasta su próximo día. Vuelve mañana o practica ahora los menos seguros.')
         : L('Every country you have met is resting until its next day. Come back tomorrow, or practise the shakiest ones now.', 'Cada país que has visto descansa hasta su próximo día. Vuelve mañana o practica ahora los menos seguros.'));
       add(L('Practise', 'Practicar'), () => void this.start('learn', { more: true }), true, 'more');
@@ -862,7 +927,7 @@ export class Master implements HostGame {
       head = L('Done: {0} of {1} right', 'Hecho: {0} de {1} bien', s.stats.right, s.stats.asked);
       const tomorrow = addDays(this.today(), 1);
       const dueTomorrow = Object.values(st.cards[s.deck]).filter((c) => c && c.seen && c.due <= tomorrow).length;
-      if (s.stats.mastered.length) lines.push(`⭐ ${L('Mastered today: {0}', 'Dominados hoy: {0}', s.stats.mastered.map((id) => this.name(id)).join(', '))}`);
+      if (s.stats.mastered.length) lines.push(`⭐ ${L('Mastered today: {0}', 'Dominados hoy: {0}', s.stats.mastered.map((id) => this.name(id, s.deck)).join(', '))}`);
       lines.push(L('{0} will be back tomorrow.', '{0} volverán mañana.', dueTomorrow));
       add(L('Five more', 'Cinco más'), () => void this.start('learn', { more: true }), true, 'more');
     } else if (s.done === 'over') {
@@ -880,10 +945,10 @@ export class Master implements HostGame {
     }
     const goal = st.goal.day === this.today() ? st.goal.n : 0;
     const res = resultCard({ stars: s.done === 'end' && s.stats.asked ? (s.stats.right / s.stats.asked >= 0.9 ? 3 : s.stats.right / s.stats.asked >= 0.6 ? 2 : 1) : undefined,
-      headline: head, sub: `🎯 ${Math.min(goal, GOAL)}/${GOAL} ${L('today', 'hoy')}${st.days.streak && st.days.last >= addDays(this.today(), -1) ? ` · 🔥 ${st.days.streak}` : ''} · ${deckName}: ${this.counts(s.deck, s.deck === 'states' ? 'all' : 'world').mastered} ${L('mastered', 'dominados')}`, extra: lines.map((x) => h('div', { class: 'tool-hint' }, x)) });
+      headline: head, sub: `${pack ? '' : `🎯 ${Math.min(goal, GOAL)}/${GOAL} ${L('today', 'hoy')}${st.days.streak && st.days.last >= addDays(this.today(), -1) ? ` · 🔥 ${st.days.streak}` : ''} · `}${deckName}: ${this.counts(s.deck, s.deck === 'states' ? 'all' : 'world').mastered} ${L('mastered', 'dominados')}`, extra: lines.map((x) => h('div', { class: 'tool-hint' }, x)) });
     res.querySelector('.result-headline')?.setAttribute('data-master', 'done');
     this.card.append(res);
-    add(L('Share', 'Compartir'), () => void this.share(), false, 'share');
+    add(L('Share', 'Compartir'), () => void (pack ? this.sharePack(s.deck) : this.share()), false, 'share');
     const wd = s.deck;
     if ((WORLD_DECKS as DeckId[]).includes(wd)) add(L('Your world', 'Tu mundo'), () => void this.showWorld(wd as WorldDeck), false, 'world');
     add(L('Menu', 'Menú'), () => { void this.stop(); void this.openPanel(); }, false, 'menu');
@@ -999,14 +1064,17 @@ export class Master implements HostGame {
   // ---- The panel
   async openPanel() {
     const data = await this.load();
+    // An add-on's deck chosen: its pack, read from the device's storage at the start.
+    if (isPackDeck(master().settings.deck)) await this.packs?.addons.whenReady();
     // The State capitals deck's counts (its names and outlines wait for a game); a new deck's cards.
-    const cur = master().settings.deck;
+    const cur = this.deckOf();
     if (cur === 'states') await this.loadStates();
-    if (isExtra(cur)) await this.loadExtra(cur);
+    if (isExtra(cur) || isPackDeck(cur)) await this.loadExtra(cur);
     if (!data) { this.shell.toast(L('Master the world needs its data; check your connection.', 'Domina el mundo necesita sus datos; revisa tu conexión.')); return; }
     const root = h('div', { class: 'mw-panel' });
     const draw = () => { clear(root); root.append(...this.panel(draw)); };
     draw();
+    this.panelOn = { root, draw };
     this.shell.openPanel('master', L('Master the world', 'Domina el mundo'), root);
     this.warmFlags();
   }
@@ -1023,7 +1091,9 @@ export class Master implements HostGame {
   }
 
   private panel(redraw: () => void): HTMLElement[] {
-    const st = master(), set = st.settings, deck = set.deck, today = this.today();
+    const st = master(), set = st.settings, deck = this.deckOf(), today = this.today();
+    const pack = isPackDeck(deck);
+    if (pack) ensureDeck(deck);
     const save = () => { saveMaster(); redraw(); };
     const out: HTMLElement[] = [];
     // Today: the goal ring and the streak.
@@ -1051,7 +1121,7 @@ export class Master implements HostGame {
     });
     // Four decks: a longer name may take two lines on a phone.
     decks.classList.add('seg-wrap');
-    out.push(h('h3', { class: 'sec-title' }, L('Deck', 'Mazo')), decks);
+    out.push(h('h3', { class: 'sec-title' }, L('Deck', 'Mazo')), decks, ...this.packList(deck, redraw));
     const states = deck === 'states';
     if (states) out.push(h('p', { class: 'tool-hint', 'data-master': 'states-hint' }, L('The capitals of the states, provinces and regions of twelve countries, one country at a time or all together.', 'Las capitales de los estados, provincias y regiones de doce países, de uno en uno o todos juntos.')));
     // v0.39.0: what each new deck asks.
@@ -1061,8 +1131,8 @@ export class Master implements HostGame {
       landmarks: { en: '300 World Heritage sites, each with its picture: in which country is it?', es: '300 sitios del Patrimonio de la Humanidad, cada uno con su imagen: ¿en qué país está?' },
       nature: { en: 'The best-known rivers, lakes, mountain ranges, deserts, peaks, oceans and seas, drawn on the map: which is it?', es: 'Los ríos, lagos, cordilleras, desiertos, montañas, océanos y mares más conocidos, dibujados en el mapa: ¿cuál es?' },
     };
-    const xh = XHINT[deck];
-    if (xh) out.push(h('p', { class: 'tool-hint', 'data-master': 'deck-hint' }, tx(xh)));
+    const xh = pack ? ptx(this.packs?.info(deck)?.deck.desc) : tx(XHINT[deck]);
+    if (xh) out.push(h('p', { class: 'tool-hint', 'data-master': 'deck-hint' }, xh));
     // v0.39.1: hard mode, the wider set (the cards are the same: what is known stays known).
     if (deck === 'cities' || deck === 'landmarks') {
       const on = this.hardOf(deck);
@@ -1073,7 +1143,7 @@ export class Master implements HostGame {
       out.push(row);
     }
     // Its reminder (v0.37.1): one switch per deck.
-    const rb = bell(`master:${deck}`);
+    const rb = pack ? null : bell(`master:${deck}`);
     if (rb) out.push(rb);
     // Progress: the world, then each continent.
     const all = this.counts(deck, states ? 'all' : 'world');
@@ -1081,7 +1151,8 @@ export class Master implements HostGame {
       h('div', { class: 'mw-legend' }, ...(['mastered', 'known', 'learning', 'new'] as Level[]).map((l) => h('span', null, h('i', { class: `mw-dot mw-${l}` }), `${all[l]} ${tx(LEVEL_TEXT[l])}`)))));
     // Each continent; for State capitals, each country.
     const conts = h('div', { class: 'mw-conts' });
-    const rows: [string, string][] = states ? WITH_FACTS.map((a3) => [a3, this.cname(a3)]) : SCOPES.filter((x) => x !== 'world').map((sc) => [sc, tx(SCOPE_TEXT[sc])]);
+    // (An add-on's cards have no continent.)
+    const rows: [string, string][] = pack ? [] : states ? WITH_FACTS.map((a3) => [a3, this.cname(a3)]) : SCOPES.filter((x) => x !== 'world').map((sc) => [sc, tx(SCOPE_TEXT[sc])]);
     for (const [sc, label] of rows) {
       const c = this.counts(deck, sc);
       if (!c.total) continue;
@@ -1110,7 +1181,7 @@ export class Master implements HostGame {
       for (const a3 of WITH_FACTS) sel.append(h('option', { value: a3, selected: set.sscope === a3 }, `${flagEmoji(this.app.data.meta[a3]?.a2)} ${this.cname(a3)}`));
       sel.addEventListener('change', () => { set.sscope = sel.value; save(); });
       out.push(h('h3', { class: 'sec-title' }, L('Country', 'País')), sel);
-    } else {
+    } else if (!pack) {
       // The region.
       const chips = h('div', { class: 'chip-row', 'data-master': 'scope' });
       for (const sc of SCOPES) {
@@ -1132,9 +1203,9 @@ export class Master implements HostGame {
     for (const o of ORDERS) order.append(h('option', { value: o, selected: set.order === o }, states && o === 'continent' ? L('Country by country', 'País por país') : tx(ORDER_TEXT[o])));
     order.addEventListener('change', () => { set.order = order.value as Order; save(); });
     out.push(h('h3', { class: 'sec-title' }, L('Settings', 'Ajustes')),
-      h('label', { class: 'mw-field' }, h('span', null, states ? L('New states come in this order', 'Los estados nuevos llegan en este orden') : isExtra(deck) && deck !== 'outlines' ? L('New cards come in this order', 'Las tarjetas nuevas llegan en este orden') : L('New countries come in this order', 'Los países nuevos llegan en este orden')), order),
+      h('label', { class: 'mw-field' }, h('span', null, states ? L('New states come in this order', 'Los estados nuevos llegan en este orden') : (isExtra(deck) && deck !== 'outlines') || pack ? L('New cards come in this order', 'Las tarjetas nuevas llegan en este orden') : L('New countries come in this order', 'Los países nuevos llegan en este orden')), order),
       h('div', { class: 'mw-field' }, h('span', null, L('Pace after an answer', 'Ritmo tras responder')), segmented(set.speed, (['fast', 'normal', 'slow'] as Speed[]).map((v) => ({ value: v, label: tx(SPEED_TEXT[v]) })), (v) => { set.speed = v; saveMaster(); })),
-      h('div', { class: 'mw-row' }, toggle(set.typing, (v) => { set.typing = v; saveMaster(); }, states ? L('Type the answer once a state is well known', 'Escribir la respuesta cuando un estado ya se conoce bien') : isExtra(deck) && deck !== 'outlines' ? L('Type the answer once it is well known', 'Escribir la respuesta cuando ya se conoce bien') : L('Type the answer once a country is well known', 'Escribir la respuesta cuando un país ya se conoce bien'))),
+      h('div', { class: 'mw-row' }, toggle(set.typing, (v) => { set.typing = v; saveMaster(); }, states ? L('Type the answer once a state is well known', 'Escribir la respuesta cuando un estado ya se conoce bien') : (isExtra(deck) && deck !== 'outlines') || pack ? L('Type the answer once it is well known', 'Escribir la respuesta cuando ya se conoce bien') : L('Type the answer once a country is well known', 'Escribir la respuesta cuando un país ya se conoce bien'))),
       ...(!(WORLD_DECKS as DeckId[]).includes(deck) ? [] : [h('div', { class: 'mw-row' }, toggle(set.territories, (v) => { set.territories = v; save(); }, L('Add territories (Greenland, Puerto Rico, Hong Kong…)', 'Añadir territorios (Groenlandia, Puerto Rico, Hong Kong…)')))]),
       h('div', { class: 'mw-row' }, toggle(set.sound, (v) => { set.sound = v; saveMaster(); }, L('Sounds and buzz', 'Sonidos y vibración'))));
     // Share, and the other quizzes.
@@ -1143,7 +1214,9 @@ export class Master implements HostGame {
     const quiz = h('button', { type: 'button', class: 'pill sm' }, icon(MapIcon, 15), L('More quizzes', 'Más concursos'));
     quiz.addEventListener('click', () => this.openQuiz?.());
     out.push(h('div', { class: 'hop-actions mw-foot' }, share, ...(this.openQuiz ? [quiz] : [])),
-      h('p', { class: 'tool-hint' }, isExtra(deck) && deck !== 'outlines'
+      h('p', { class: 'tool-hint' }, pack
+        ? L('A deck of the add-on “{0}”. Its answers don’t count toward the daily goal.', 'Un mazo del complemento «{0}». Sus respuestas no cuentan para la meta diaria.', this.deckText(deck).pack ?? '')
+        : isExtra(deck) && deck !== 'outlines'
         ? tx(({ cities: { en: 'The travel guide\'s cities, the best known by how many Wikipedias write about them, a share for each continent.', es: 'Las ciudades de la guía de viaje, las más conocidas según cuántas Wikipedias escriben de ellas, una parte para cada continente.' }, landmarks: { en: 'UNESCO\'s World Heritage List, the best known with a picture (Wikimedia Commons; each picture\'s author and licence are shown with the answer).', es: 'La lista del Patrimonio de la Humanidad de la UNESCO, los más conocidos con imagen (Wikimedia Commons; con la respuesta se muestran el autor y la licencia de cada imagen).' }, nature: { en: 'Rivers, lakes, ranges, deserts and peaks from Natural Earth; oceans, seas, gulfs, bays, straits and channels from its marine areas.', es: 'Ríos, lagos, cordilleras, desiertos y montañas de Natural Earth; océanos, mares, golfos, bahías, estrechos y canales de sus áreas marinas.' } })[deck as 'cities' | 'landmarks' | 'nature'])
         : states
         ? L('Mexico, the United States, Brazil, Argentina, Colombia, Chile, Peru, Spain, Canada, Australia, Germany and India. A state that is a city of its own (Mexico City, Berlin…) has no capital to ask; where a capital is shared or moves with the seasons, it is explained.', 'México, Estados Unidos, Brasil, Argentina, Colombia, Chile, Perú, España, Canadá, Australia, Alemania y la India. Un estado que es una ciudad en sí mismo (Ciudad de México, Berlín…) no tiene capital que preguntar; si una capital se comparte o cambia con las estaciones, se explica.')
@@ -1151,7 +1224,32 @@ export class Master implements HostGame {
     return out;
   }
 
+  /** The add-ons' decks (v0.58.0), under the app's: each with its pack's name, the Custom mark and its cards mastered. */
+  private packList(deck: DeckId, redraw: () => void): HTMLElement[] {
+    const list = this.packs?.list() ?? [];
+    if (!list.length) return [];
+    const box = h('div', { class: 'mode-list mw-packs', 'data-master': 'packs' });
+    for (const p of list) {
+      const n = this.packs!.mastered(p.live.id, p.deck.id), pname = ptx(p.live.pack.name), on = p.id === deck;
+      // (A deck none of whose items has what it shows has nothing to play.)
+      if (!n.total) continue;
+      const b = h('button', { type: 'button', class: `mode-card${on ? ' on' : ''}`, 'aria-pressed': String(on), 'data-master-pack': p.id },
+        h('span', { class: 'mode-icon' }, p.deck.icon ?? p.live.pack.icon ?? '🧩'),
+        h('span', { class: 'mode-text' }, h('span', { class: 'mode-title' }, ptx(p.deck.name), customTag(pname)),
+          h('span', { class: 'mode-desc' }, `${pname} · ${L('{0} of {1} mastered', '{0} de {1} dominadas', n.mastered, n.total)}`)));
+      b.addEventListener('click', () => { master().settings.deck = p.id; saveMaster(); void this.loadExtra(p.id).then(redraw); });
+      box.append(b);
+    }
+    return box.childElementCount ? [h('h3', { class: 'sec-title' }, L('Custom', 'Personalizado')), box] : [];
+  }
+
   // ---- Sharing
+  /** An add-on's deck: its progress in words (the picture is the app's decks'). */
+  private async sharePack(deck: DeckId) {
+    const t = this.deckText(deck), c = this.counts(deck, 'world');
+    await shareText(this.shell, `🌍 ${L('Master the world', 'Domina el mundo')}\n${t.icon} ${t.name} (${t.pack ?? ''}): ${c.mastered}/${c.total} ${bar(c)}\n${location.origin}${location.pathname}`);
+  }
+
   /** A picture of your progress (or its words, where pictures can't be shared). */
   async share() {
     await this.load();

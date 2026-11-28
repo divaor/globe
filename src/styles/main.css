@@ -1803,3 +1803,13 @@ html.dt-cosmos .brand-name { color: #f2f5fa; text-shadow: 0 1px 6px rgba(0,0,0,.
 .addon-facts dd { margin: 0; font-weight: 600; }
 .addon-music.on, .tour-voice.on { color: var(--accent); }
 .addon-item .addons-head { margin-bottom: 6px; }
+
+/* Add-ons in Fill the map and Master the world (v0.58.0): a set's progress under its name, a pack's picture shown
+   whole (a portrait is not cropped), a quote asked about. */
+.fill-pack .mode-text { flex: 1; }
+.fill-pack-prog { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; align-items: center; margin-top: 4px; }
+.fill-pack-prog .mw-levels { height: 8px; }
+.mw-photo.pack-photo { object-fit: contain; }
+/* (A phone: the card leaves the map room for the tap, with a sound player and clues under the picture.) */
+@media (max-width: 600px) { .mw-photo.pack-photo { max-height: 140px; } }
+.mw-quote { margin: 8px 0 4px; padding: 8px 12px; border-left: 3px solid var(--accent); border-radius: var(--r-sm); background: var(--chip); font-size: var(--fs-md); font-style: italic; line-height: 1.4; }

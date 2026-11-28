@@ -50,5 +50,12 @@ export function master(): MasterState {
 export function saveMaster() { try { localStorage.setItem(MASTER_KEY, JSON.stringify(master())); } catch { /* private mode: kept for this visit */ } }
 /** Forget everything (Settings → Reset progress); the settings stay. */
 export function resetMaster() { const s = master().settings; cache = { ...fresh(), settings: s }; saveMaster(); }
+/** An add-on's deck (v0.58.0) has no place in the state until it is first played: its cards, best run, marathon. */
+export function ensureDeck(deck: DeckId) {
+  const st = master();
+  st.cards[deck] ??= {};
+  st.runs[deck] ??= { best: 0, combo: 0 };
+  st.marathon[deck] ??= { record: 0, inRow: {} };
+}
 /** For a backup brought back from another device (v0.31.2). */
 export function reloadMaster() { cache = null; }
