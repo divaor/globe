@@ -20,6 +20,7 @@ import { t, tx, lang, fmtNumber, fmtCompact, flagEmoji, L, dataLang, ordinal, fi
 import { keepAwake } from '../ui/wake';
 import { recordSeen } from '../learn/progress';
 import { h, icon, clear, englishNote } from '../ui/dom';
+import { zoomable } from '../ui/zoom';
 import { continentSwatch, mix } from '../engine/colors';
 import { loadPaleo, fmtLat, unitName, type PaleoWorld, type Unit } from './paleo';
 import { SCRIPT_FONT, loadGlyphs, registerScriptFonts, isVertical } from '../app/scriptFonts';
@@ -41,9 +42,10 @@ type Losses = { [side: string]: Range | Text | undefined; note?: Text };
 interface Battle { name: Text; at: Pt; date?: string; winner?: string; casualties?: Losses; result?: Text; details?: Text }
 /**
  * A route; on an old map each point moves with its plate (`pls`). Journeys: `by` how it went (a sea
- * route is dashed) and `icon`, the traveller, a ship or a caravan, drawn at its head as it goes.
+ * route is dashed) and `icon`, the traveller, a ship or a caravan, drawn at its head as it goes. Add-ons: `color`, its
+ * own colour rather than its side's; by `space`, dotted.
  */
-export interface Move { side: string; path: Pt[]; label?: Text; pls?: (string | null)[]; by?: 'sea' | 'land' | 'river' | 'ice' | 'air'; icon?: string }
+export interface Move { side: string; path: Pt[]; label?: Text; pls?: (string | null)[]; by?: 'sea' | 'land' | 'river' | 'ice' | 'air' | 'space'; icon?: string; color?: string }
 interface WarEvent { icon: string; text: Text; at?: Pt; date?: string; pl?: string }
 /** A marker of the stories other than wars: a person, work, site, dish, structure... */
 export interface Whs { ref: number; n: [string, string]; y: number; c: 'c' | 'n' | 'm'; d?: 1; x?: number; m?: number; into?: [string, string] }
@@ -70,6 +72,9 @@ export interface Item {
   sample?: Sample;
   /** A Wikimedia Commons file for the card, when the article has no picture of its own. */
   img?: string;
+  /** Add-ons: the card's picture as it is (the pack's own file, no Commons or Wikipedia lookup), its credit, and a
+   * page to read more. */
+  thumb?: string; credit?: string; link?: string;
   /** Music and dance: a clip of a free recording on Commons, played on the card and, with music on, with its step. */
   audio?: Clip;
   /** A World Heritage site: its UNESCO number, official names, year listed, category, in danger now, year removed. */
@@ -153,6 +158,9 @@ export interface Step {
   place?: Text; label?: Text; at?: Pt; lk?: string; age?: number; age0?: number; ageAbout?: boolean; about?: boolean; unsure?: Text;
   /** Two lives side by side: whose step it is (a side's id), and that their paths cross here. */
   who?: string; met?: boolean;
+  /** Add-ons: the step's own picture (shown in the bar and its details) and sound (played with music on). */
+  img?: { src: string; credit?: string; alt?: string };
+  audio?: Clip; audioTitle?: Text;
 }
 /** Lives on the map: when and where the person was born, when they died, their field, Wikidata id and Wikipedia articles. */
 export interface Life { born: string; died: string; field: string; qid: string; place: Text; at: Pt; bornAbout?: boolean; diedAbout?: boolean; wiki?: Text; unsure?: Text;
@@ -184,8 +192,10 @@ export type StoryKind = 'wars' | 'eras' | 'food' | 'structures' | 'people' | 'li
 /** A collection's icon and name (for lists outside Time travel, such as the travel guide's History here). */
 export const storyKind = (k: StoryKind) => ({ icon: KINDS[k].icon, name: KINDS[k].name });
 export const STORY_KINDS: StoryKind[] = ['wars', 'eras', 'food', 'structures', 'people', 'life', 'games', 'journeys', 'beliefs', 'writing', 'plagues', 'disasters', 'music', 'books', 'art', 'inventions', 'heritage', 'space', 'lives'];
+/** The collections, with the add-ons' Custom stories (v0.58.0): not in STORY_KINDS, its stories come from a StorySource. */
+export type CollectionKind = StoryKind | 'addons';
 /** `paleo`: its old steps are drawn on the continents of their age. `worlds`: its steps may happen on another world. */
-const KINDS: Record<StoryKind, { dir: string; hash: string; icon: string; name: Text; paleo?: boolean; worlds?: boolean }> = {
+const KINDS: Record<CollectionKind, { dir: string; hash: string; icon: string; name: Text; paleo?: boolean; worlds?: boolean }> = {
   wars: { dir: 'conflicts', hash: 'war', icon: '⚔️', name: { en: 'Wars and conquests', es: 'Guerras y conquistas' } },
   eras: { dir: 'eras', hash: 'eras', icon: '🎨', name: { en: 'Eras and ideas', es: 'Épocas e ideas' } },
   food: { dir: 'food', hash: 'food', icon: '🌾', name: { en: 'Food through time', es: 'La comida en el tiempo' } },
@@ -205,7 +215,25 @@ const KINDS: Record<StoryKind, { dir: string; hash: string; icon: string; name: 
   heritage: { dir: 'heritage', hash: 'heritage', icon: '🏛️', name: { en: 'World Heritage', es: 'Patrimonio de la Humanidad' } },
   space: { dir: 'space', hash: 'space', icon: '🚀', name: { en: 'Space exploration', es: 'Exploración espacial' }, worlds: true },
   lives: { dir: 'lives', hash: 'lives', icon: '👤', name: { en: 'Lives on the map', es: 'Vidas en el mapa' } },
+  addons: { dir: '', hash: 'addon-story', icon: '🧩', name: { en: 'Custom stories', es: 'Historias personalizadas' }, worlds: true },
 };
+/**
+ * Add-ons (v0.58.0): where a collection's stories come from when they are put together in the browser (the Custom
+ * stories of the packs that are on) rather than read from the data files: its own list, a story by id with its areas
+ * (a step's `control` is an index of them), and what it adds as the story plays.
+ */
+export interface StorySource {
+  /** Opens the list of stories (the Time travel entry, the bar's list button). */
+  pick: () => void;
+  /** A story ready to play and its areas (`id` of each: its index); null when there is no such story. */
+  load: (id: string) => Promise<{ c: Conflict; areas: Shape[] } | null>;
+  /** A step was shown (`guided`: under a tour's card). */
+  step?: (c: Conflict, i: number, guided: boolean) => void;
+  /** A mark after the story's name in the bar and on its cards (the Custom tag). */
+  mark?: (c: Conflict) => HTMLElement | null;
+  /** More at the end of a step's details (where the story comes from). */
+  details?: (c: Conflict, st: Step) => HTMLElement[];
+}
 /**
  * Lives on the map (set by lives/lives.ts): its own list of lives, two lives side by side ("a~b"), and what it adds
  * to a step's details and to a marker's card.
@@ -353,7 +381,7 @@ export function fmtWhen(d: string, eraHint = 1, short = false): string {
 }
 
 /** "1939–1945", "334–323 BC", "509 BC – AD 117". */
-function fmtYears(start: string, end: string): string {
+export function fmtYears(start: string, end: string): string {
   const y0 = Number(/^-?\d+/.exec(start)?.[0]), y1 = Number(/^-?\d+/.exec(end)?.[0]);
   // From deep time to our days: "245 million years ago – today".
   if (y0 < AGO) return y1 < AGO ? fmtAgoRange(y0, y1) : `${fmtAgo(y0)} – ${y1 >= 2000 ? t('storyToday') : fmtWhen(end, y0)}`;
@@ -463,15 +491,18 @@ export class StoryMode {
   private paleo: PaleoWorld | null = null;
   private units: Unit[] = [];
   readonly layer: LayerDef;
+  /** Add-ons: the stories are put together in the browser (the Custom stories), not read from the data files. */
+  source: StorySource | null = null;
 
-  constructor(private app: App, private shell: Shell, readonly kind: StoryKind = 'wars') {
+  constructor(private app: App, private shell: Shell, readonly kind: CollectionKind = 'wars') {
     const self = this;
     const k = KINDS[kind];
     this.layer = {
       id: kind === 'wars' ? 'wars' : `story-${kind}`, category: 'political', icon: k.icon, kind: 'fill', hidden: true, animated: true,
       name: k.name,
       desc: { en: 'Stories step by step.', es: 'Historias paso a paso.' },
-      credit: `${k.name.en}: Mundora (sources listed with each story); pictures: Wikipedia; historical borders: aourednik/historical-basemaps (GPL-3.0)${k.paleo ? '; continents of the past: Merdith et al. (2021) plate model (CC BY 4.0)' : ''}`,
+      credit: kind === 'addons' ? `${k.name.en}: add-ons (each pack credits its own texts and media); historical borders: aourednik/historical-basemaps (GPL-3.0)`
+        : `${k.name.en}: Mundora (sources listed with each story); pictures: Wikipedia; historical borders: aourednik/historical-basemaps (GPL-3.0)${k.paleo ? '; continents of the past: Merdith et al. (2021) plate model (CC BY 4.0)' : ''}`,
       drawFill(rc) { self.drawFill(rc); },
       drawOverlay(rc) { self.drawOverlay(rc); },
       labels(rc) { self.labels(rc); },
@@ -485,10 +516,13 @@ export class StoryMode {
   /** Life through time: old steps are drawn on the continents of their age. */
   private get paleoKind() { return !!KINDS[this.kind].paleo; }
   private get dir() { return KINDS[this.kind].dir; }
-  private tr(key: 'Title' | 'Intro') { return this.wars ? t(`wars${key}`) : t(`${this.kind}${key}`); }
+  private tr(key: 'Title' | 'Intro') {
+    if (this.kind === 'addons') return key === 'Title' ? L('Custom stories', 'Historias personalizadas') : '';
+    return this.wars ? t(`wars${key}`) : t(`${this.kind}${key}`);
+  }
 
   private async ensureIndex() {
-    if (!this.index.length) {
+    if (!this.index.length && !this.source) {
       const idx = await loadJSON<{ conflicts?: Entry[]; stories?: Entry[]; categories?: Cat[]; fields?: { id: string; name: Text; icon: string; color: string }[]; pairs?: { a: string; b: string }[] }>(`${this.dir}/index.json`);
       this.index = idx.conflicts ?? idx.stories ?? [];
       this.fields = idx.fields ?? []; this.pairs = idx.pairs ?? [];
@@ -505,6 +539,7 @@ export class StoryMode {
 
   /** The list of stories, by era (from the Time travel menu or the bar's list button). */
   async pick() {
+    if (this.source) return this.source.pick();
     await this.ensureIndex();
     // Lives on the map lists its lives by field, with a search box and two lives side by side.
     if (this.kind === 'lives' && livesHook.pick) return livesHook.pick();
@@ -544,6 +579,11 @@ export class StoryMode {
     if (this.kind === 'lives' && id.includes('~') && livesHook.openPair) return livesHook.openPair(id, at);
     this.shell.sheet.close();
     stopClip(300);
+    if (this.source) {
+      const got = await this.source.load(id);
+      if (!got) throw new Error(`no story ${id}`);
+      return this.play(got.c, got.areas, at, focus, guided, paused);
+    }
     await this.ensureIndex();
     const [c, topo] = await Promise.all([loadJSON<Conflict>(`${this.dir}/${id}.json`), loadJSON<Topology>(`${this.dir}/${id}-areas.json`)]);
     await this.play(c, topo, at, focus, guided, paused);
@@ -558,8 +598,9 @@ export class StoryMode {
   get story(): Conflict | null { return this.active ? this.c : null; }
   get sheet() { return this.sheetId; }
 
-  /** Plays a story that is already loaded (two lives side by side are put together in the browser; `topo` null: no areas). */
-  async play(c: Conflict, topo: Topology | null, at = 0, focus?: { name: string; at: Pt }, guided = false, paused = false) {
+  /** Plays a story that is already loaded (two lives side by side are put together in the browser; `topo` null: no
+   * areas; an add-on's story brings its areas as shapes). */
+  async play(c: Conflict, topo: Topology | Shape[] | null, at = 0, focus?: { name: string; at: Pt }, guided = false, paused = false) {
     this.shell.sheet.close();
     stopClip(300);
     await this.ensureIndex();
@@ -575,7 +616,8 @@ export class StoryMode {
     // Markers may show a script's letter (𐤀, Ꭰ...): fetch its font, then draw again.
     const letters = (c.items ?? []).map((it) => it.icon).join('');
     if (/[^\u0000-\u052f\u2000-\u2bff\ufe0f\u{1f000}-\u{1faff}]/u.test(letters)) void loadGlyphs(letters).then((ok) => { if (ok && this.c === c) this.app.renderer.requestRender(); });
-    this.areas = new Map(topo ? shapesFrom(topo, 'areas').map((s) => [Number(s.id), { ...s, ...labelPoint(s.feature) }]) : []);
+    const shapes = !topo ? [] : Array.isArray(topo) ? topo : shapesFrom(topo, 'areas');
+    this.areas = new Map(shapes.map((s) => [Number(s.id), { ...s, ...labelPoint(s.feature) }]));
     this.step = Math.max(0, Math.min(c.steps.length - 1, at)); this.prev = -1;
     this.textOpen = false;
     this.guided = guided;
@@ -740,6 +782,7 @@ export class StoryMode {
       const got = c.id.split('~').flatMap((id) => recordSeen('lives', id));
       if (got.length) this.shell.toast(`${got[0].icon} ${L('New badge: {0}', 'Nueva insignia: {0}', tx(got[0]))}`, 4000);
     }
+    this.source?.step?.(c, i, this.guided);
   }
 
   /**
@@ -774,18 +817,22 @@ export class StoryMode {
     this.renderBar();
   }
 
-  /** The first item the step shows that has a recording. */
-  private stepClip(): Item | undefined {
+  /** What the step plays: its own sound (an add-on's step), else the first item it shows that has a recording. */
+  private stepClip(): { audio: Clip; name: Text; it?: Item } | undefined {
     const c = this.c;
-    if (!c?.items) return undefined;
-    return (c.steps[this.step].show ?? []).map((k) => c.items![k]).find((it) => it.audio);
+    if (!c) return undefined;
+    const st = c.steps[this.step];
+    if (st.audio) return { audio: st.audio, name: st.audioTitle ?? st.title };
+    if (!c.items) return undefined;
+    const it = (st.show ?? []).map((k) => c.items![k]).find((x) => x.audio);
+    return it?.audio ? { audio: it.audio, name: it.name, it } : undefined;
   }
 
   /** With music on, the step plays its clip, softly; a step without one lets the clip playing go on to its end. */
   private music() {
     if (!musicOn() || !this.active) return;
-    const it = this.stepClip();
-    if (it?.audio) playClip(it.audio, { volume: 0.75, fadeIn: 700, title: tx(it.name), from: 'step' });
+    const sc = this.stepClip();
+    if (sc) playClip(sc.audio, { volume: 0.75, fadeIn: 700, title: tx(sc.name), from: 'step' });
   }
 
   /** Turns music with the story on or off (kept for the next visit). */
@@ -947,6 +994,8 @@ export class StoryMode {
   }
 
   private sideColor(id?: string) { return seaSafe(this.c?.sides.find((s) => s.id === id)?.color ?? '#59616b', this.app.renderer.theme.dark); }
+  /** A route's colour: its own (add-ons), else its side's. */
+  private moveColor(mv: Move) { return mv.color ? seaSafe(mv.color, this.app.renderer.theme.dark) : this.sideColor(mv.side); }
 
   // ---- Games of the world: the countries' colours, the arcs to the host, the teams
 
@@ -1153,15 +1202,15 @@ export class StoryMode {
     let run: Pt[] = [];
     for (const g of pts) { const p = rc.project(g[0], g[1]); if (p) run.push(p); else if (run.length) { runs.push(run); run = []; } }
     if (run.length) runs.push(run);
-    const col = this.sideColor(mv.side);
+    const col = this.moveColor(mv);
     ctx.save();
     ctx.globalAlpha *= alpha;
     ctx.lineCap = 'round'; ctx.lineJoin = 'round';
     for (const [w, s] of [[6, 'rgba(255,255,255,0.9)'], [3, col]] as const) {
       ctx.beginPath();
       for (const r of runs) { ctx.moveTo(r[0][0], r[0][1]); for (const p of r.slice(1)) ctx.lineTo(p[0], p[1]); }
-      // By sea, the coloured line is dashed (the white edge stays whole).
-      ctx.setLineDash(mv.by === 'sea' && w === 3 ? [9, 6] : []);
+      // By sea, the coloured line is dashed, and by space dotted (the white edge stays whole).
+      ctx.setLineDash(w === 3 && mv.by === 'sea' ? [9, 6] : w === 3 && mv.by === 'space' ? [1, 7] : []);
       ctx.strokeStyle = s; ctx.lineWidth = w; ctx.stroke();
     }
     ctx.setLineDash([]);
@@ -1203,10 +1252,10 @@ export class StoryMode {
     const { ctx } = rc;
     ctx.save();
     ctx.lineCap = 'round'; ctx.lineJoin = 'round';
-    for (const [w, s, a] of [[4, rc.theme.dark ? 'rgba(10,16,28,0.55)' : 'rgba(255,255,255,0.7)', 1], [2, this.sideColor(mv.side), 0.75]] as const) {
+    for (const [w, s, a] of [[4, rc.theme.dark ? 'rgba(10,16,28,0.55)' : 'rgba(255,255,255,0.7)', 1], [2, this.moveColor(mv), 0.75]] as const) {
       ctx.beginPath();
       for (const r of runs) { ctx.moveTo(r[0][0], r[0][1]); for (const p of r.slice(1)) ctx.lineTo(p[0], p[1]); }
-      ctx.setLineDash(mv.by === 'sea' && w === 2 ? [6, 5] : []);
+      ctx.setLineDash(w === 2 && mv.by === 'sea' ? [6, 5] : w === 2 && mv.by === 'space' ? [1, 5] : []);
       ctx.globalAlpha = a; ctx.strokeStyle = s; ctx.lineWidth = w; ctx.stroke();
     }
     ctx.restore();
@@ -1419,7 +1468,7 @@ export class StoryMode {
       const g = mid[mid.length - 1];
       const p = rc.project(g[0], g[1]);
       if (!p) return;
-      rc.labels.add({ text: tx(mv.label), x: p[0], y: p[1] - 12, priority: 700 - k, size: 11.5, weight: 700, italic: true, color: darker(this.sideColor(mv.side), 0.75), halo: rc.theme.labelHalo });
+      rc.labels.add({ text: tx(mv.label), x: p[0], y: p[1] - 12, priority: 700 - k, size: 11.5, weight: 700, italic: true, color: darker(this.moveColor(mv), 0.75), halo: rc.theme.labelHalo });
     });
     if (c.items) {
       const now = st.show ?? [];
@@ -1519,8 +1568,8 @@ export class StoryMode {
     const c = this.c;
     const cat = this.catOf(it.cat);
     const rows: { label: string; value: string; icon: string }[] = [];
-    // (A place to visit today, in Lives on the map, has no date of its own.)
-    if (!(it.cat === 'visit' && (c?.life || c?.lives))) rows.push({ label: it.life ? t('storyLived') : t('storyWhen'), value: itemWhen(it, c?.t0 ?? 1), icon: '📅' });
+    // (A place to visit today, in Lives on the map, has no date of its own; nor may an add-on's item.)
+    if (!(it.cat === 'visit' && (c?.life || c?.lives)) && it.date) rows.push({ label: it.life ? t('storyLived') : t('storyWhen'), value: itemWhen(it, c?.t0 ?? 1), icon: '📅' });
     if (it.place) rows.push({ label: t('storyWhere'), value: tx(it.place), icon: '📍' });
     const then = this.latThen(it);
     if (then) rows.push({ label: t('lifeLatThen'), value: then, icon: '🧭' });
@@ -1528,13 +1577,14 @@ export class StoryMode {
     if (it.status) rows.push({ label: t('storyStatus'), value: tx(it.status), icon: '🏷️' });
     for (const f of it.facts ?? []) rows.push({ label: tx(f.label), value: tx(f.value), icon: '⭐' });
     if (it.whs) rows.push(...whsRows(it.whs));
-    const notes = [tx(it.text)];
+    const notes = [tx(it.text)].filter(Boolean);
     if (it.by) notes.push(`${t('storyBy')}: ${tx(it.by)}`);
     if (it.why) notes.push(`${t('storyWhy')}: ${tx(it.why)}`);
     if (it.how) notes.push(`${t('storyHow')}: ${tx(it.how)}`);
     if (it.details) notes.push(tx(it.details));
     const links: { label: string; href?: string; onClick?: () => void }[] = it.wiki ? [{ label: t('wikipedia'), href: wikiUrl(it.wiki) }] : [];
     if (it.whs) links.push({ label: 'UNESCO', href: whsUrl(it.whs.ref) });
+    if (it.link) links.push({ label: L('Read more about it', 'Más información'), href: it.link });
     // A work of art: where it is now, and that city's art guide.
     const now = it.type === 'work' ? (it.id ? nowInHook.get?.(it.id) : null) : null;
     if (now) {
@@ -1547,13 +1597,19 @@ export class StoryMode {
     // A Games' host city: its medal table (or a World Cup's last four) under the facts.
     const g = it.type === 'games' ? c?.steps.find((st) => st.games && `games-${st.games.id}` === it.id)?.games : undefined;
     // Music: its clip; books: a line of it; scripts: a sample in their letters.
+    // (An add-on's sound may not come from Commons: its credit is the pack's, under it, with its picture's.)
+    const own = !!this.source;
     const extras = [
-      it.audio ? clipEl(it.audio, { title: tx(it.name) }) : null,
+      it.audio ? clipEl(it.audio, own ? { title: tx(it.name), credit: false } : { title: tx(it.name) }) : null,
       it.quote ? quoteEl(it.quote) : null,
       g ? this.standings(g, g.kind === 'wc' || g.kind === 'wwc' ? 4 : 10) : it.sample ? sampleEl(it.sample) : null,
+      own ? ownCredits(it) : null,
     ].filter((x): x is HTMLElement => !!x);
     const extra = extras.length > 1 ? h('div', { class: 'card-extras' }, ...extras) : extras[0] ?? null;
     this.shell.card.showCustom(it.icon, tx(it.name), sub, rows, links, notes, this.wikiThumb(it), extra);
+    // An add-on's story: the Custom mark after the card's subtitle.
+    const mark = c && this.source?.mark?.(c);
+    if (mark) this.shell.card.el.querySelector('.card-sub')?.append(' ', mark);
   }
 
   private wikiThumb(it: Omit<Item, 'first'>) { return itemThumb(it); }
@@ -1761,7 +1817,7 @@ export class StoryMode {
     }
     // Music with the story, for a story with recordings: off unless the reader turns it on.
     let music: HTMLButtonElement | null = null;
-    if (c.items?.some((it) => it.audio)) {
+    if (c.items?.some((it) => it.audio) || c.steps.some((st) => st.audio)) {
       music = h('button', { type: 'button', class: 'icon-btn wb-music', title: t('musicToggle'), 'aria-label': t('musicToggle') }, icon(Music, 18)) as HTMLButtonElement;
       music.addEventListener('click', () => this.setMusic(!musicOn()));
       tools.unshift(music);
@@ -1794,7 +1850,7 @@ export class StoryMode {
     this.bar = h('section', { class: `warbar glass${this.guided ? ' guided' : ''}`, 'aria-label': tx(c.name) },
       h('div', { class: 'wb-top' },
         play,
-        h('div', { class: 'wb-head' }, date, h('div', { class: 'wb-name' }, h('span', { class: 'wb-title-short' }, `${c.icon} ${tx(c.name)}`), count)),
+        h('div', { class: 'wb-head' }, date, h('div', { class: 'wb-name' }, h('span', { class: 'wb-title-short' }, `${c.icon} ${tx(c.name)}`), this.source?.mark?.(c) ?? null, count)),
         h('div', { class: 'wb-tools' }, ...tools)),
       title, text, meta, h('div', { class: 'wb-nav' }, prev, track, next));
     this.ui = { date, title, text, meta, play, track, count, music, voice };
@@ -1805,8 +1861,8 @@ export class StoryMode {
     this.offClip?.();
     this.offClip = onClip(() => {
       const chip = this.bar?.querySelector('.wb-now');
-      const it = this.stepClip();
-      if (chip && it?.audio) chip.classList.toggle('playing', clipPlaying(it.audio));
+      const sc = this.stepClip();
+      if (chip && sc) chip.classList.toggle('playing', clipPlaying(sc.audio));
     });
   }
 
@@ -1846,10 +1902,17 @@ export class StoryMode {
     this.voiceButton();
     // With music on: what the step plays (a tap opens its card).
     const sc = on ? this.stepClip() : undefined;
-    if (sc?.audio) {
+    if (sc) {
       const chip = h('button', { type: 'button', class: `wb-side wb-now${clipPlaying(sc.audio) ? ' playing' : ''}`, title: `${t('musicNow')}: ${tx(sc.name)}` }, h('b', { class: 'story-cat wb-note' }, '♪'), tx(sc.name));
-      chip.addEventListener('click', () => this.itemCard(sc));
+      chip.addEventListener('click', () => (sc.it ? this.itemCard(sc.it) : this.openDetails()));
       ui.meta.append(chip);
+    }
+    // An add-on step's picture: small, beside the chips (a tap opens the details, where it is large).
+    if (st.img) {
+      const pic = h('button', { type: 'button', class: 'wb-side wb-pic', title: t('warDetails'), 'aria-label': t('warDetails') },
+        h('img', { src: st.img.src, alt: st.img.alt ?? '', loading: 'lazy', onerror: (e: Event) => { (e.target as HTMLElement).closest('.wb-pic')?.remove(); } }));
+      pic.addEventListener('click', () => this.openDetails());
+      ui.meta.append(pic);
     }
     const age = this.ageChip(st);
     if (age) ui.meta.append(age);
@@ -1959,7 +2022,12 @@ export class StoryMode {
     if (!refresh && this.playing) { this.playing = false; this.renderBar(); }
     const st = c.steps[this.step];
     const body = h('div', { class: 'war-details' });
-    if (this.step === 0) body.append(h('p', { class: 'war-summary' }, tx(c.summary)));
+    // An add-on step's picture, large, with whose it is.
+    if (st.img) {
+      const img = h('img', { class: 'card-img', src: st.img.src, alt: st.img.alt ?? '', loading: 'lazy' }) as HTMLImageElement;
+      body.append(h('figure', { class: 'story-step-img' }, zoomable(img), st.img.credit ? h('figcaption', { class: 'muted small' }, `📷 ${st.img.credit}`) : null));
+    }
+    if (this.step === 0 && tx(c.summary)) body.append(h('p', { class: 'war-summary' }, tx(c.summary)));
     if (this.step === 0 && c.life?.unsure) body.append(h('p', { class: 'story-unsure' }, `❔ ${tx(c.life.unsure)}`));
     if (st.place) body.append(h('p', { class: 'muted small story-where' }, `📍 ${tx(st.place)}${st.age ? ` · ${ageText(st)}` : ''}`));
     // The bar's text first (it may have been cut there), then the longer notes.
@@ -1998,7 +2066,8 @@ export class StoryMode {
     }
     const lastFight = c.steps.reduce((k, s, i) => (s.aftermath ? k : i), 0);
     if (this.step >= lastFight) {
-      body.append(h('h3', { class: 'sec-title' }, this.wars ? `🏁 ${t('warOutcome')}` : `🌍 ${t('storyLegacy')}`), h('p', null, tx(c.outcome)));
+      // (An add-on's story has no outcome of its own.)
+      if (tx(c.outcome)) body.append(h('h3', { class: 'sec-title' }, this.wars ? `🏁 ${t('warOutcome')}` : `🌍 ${t('storyLegacy')}`), h('p', null, tx(c.outcome)));
       const total = c.casualties ? Object.entries(c.casualties).filter(([k, v]) => k !== 'note' && v != null) : [];
       if (total.length || c.casualtiesNote) {
         body.append(h('h3', { class: 'sec-title' }, `☠️ ${t('warHumanCost')}`));
@@ -2014,8 +2083,11 @@ export class StoryMode {
     }
     // Lives on the map: the person's Wikipedia article, where their works are now, another life beside this one.
     if (c.life || c.lives) body.append(...(livesHook.details?.(c, st) ?? []));
-    body.append(h('h3', { class: 'sec-title' }, `📚 ${t('warSources')}`),
-      h('ul', { class: 'war-sources' }, c.sources.map((s) => h('li', null, h('a', { href: s.url, target: '_blank', rel: 'noopener' }, s.title)))));
+    body.append(...(this.source?.details?.(c, st) ?? []));
+    if (c.sources.length) {
+      body.append(h('h3', { class: 'sec-title' }, `📚 ${t('warSources')}`),
+        h('ul', { class: 'war-sources' }, c.sources.map((s) => h('li', null, h('a', { href: s.url, target: '_blank', rel: 'noopener' }, s.title)))));
+    }
     const title = `${fmtWhen(st.date, c.t0)} · ${stepTitle(st)}`;
     if (refresh) {
       const el = this.shell.sheet.el.querySelector('.sheet-body');
@@ -2026,6 +2098,18 @@ export class StoryMode {
 }
 
 const yearOf = (d: string) => /^-?\d+/.exec(d)?.[0] ?? d;
+
+/** Whose an add-on item's picture and sound are ("📷 Name · CC BY 4.0 · ♪ Name · CC0 · its page"), or null. */
+function ownCredits(it: Omit<Item, 'first'>): HTMLElement | null {
+  const a = it.audio;
+  const pic = it.thumb && it.credit ? `📷 ${it.credit}` : '';
+  const snd = a ? [tx(a.by), a.license].filter(Boolean).join(' · ') : '';
+  let host = '';
+  try { host = a?.page ? new URL(a.page).hostname.replace(/^www\./, '') : ''; } catch { /* not an address */ }
+  if (!pic && !snd && !host) return null;
+  return h('p', { class: 'muted small card-credit' }, pic, pic && (snd || host) ? ' · ' : '', snd || host ? `♪ ${snd}` : '',
+    host ? [snd ? ' · ' : '', h('a', { href: a!.page, target: '_blank', rel: 'noopener' }, host)] : null);
+}
 /** Lives on the map: "aged 22", "aged 42–43" (a step dated by its year only), "aged about 30" (a birth not sure). */
 function ageText(st: Step): string {
   const n = st.age0 != null && st.age0 !== st.age ? `${st.age0}–${st.age}` : String(st.age);
@@ -2033,8 +2117,9 @@ function ageText(st: Step): string {
 }
 
 
-/** An item's picture: its own Commons file if it has one, else its article's. */
-export function itemThumb(it: { wiki?: Text; img?: string }): Promise<string | null> {
+/** An item's picture: an add-on's own file, its own Commons file if it has one, else its article's. */
+export function itemThumb(it: { wiki?: Text; img?: string; thumb?: string }): Promise<string | null> {
+  if (it.thumb) return Promise.resolve(it.thumb);
   if (it.img) return Promise.resolve(`https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(it.img.replace(/ /g, '_'))}?width=330`);
   return wikiThumb(it.wiki);
 }

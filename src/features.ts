@@ -252,7 +252,7 @@ export async function startFeatures(app: App, shell: Shell, shared: URLSearchPar
   progressExtras.push(() => addonProgress(addons));
   // Each feature shows the packs' content (marked Custom):
   // - stories in Time travel (a Custom collection)
-  //   [addons:stories]
+  void import('./addons/stories').then((m) => m.addonStories(app, shell, time, addons, shared), (e) => console.warn('add-on stories', e));
   // - Fill the map sets and Master the world decks
   fill.usePacks(addons);
   master.usePacks(addons);
