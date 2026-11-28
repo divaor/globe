@@ -687,6 +687,50 @@ It is the best way to tell a history: the spread of opera, a composer's travels,
 
 Today's countries are a good stand-in for old realms in broad strokes. For historical borders, draw GeoJSON (or polygons).
 
+### How a story plays
+
+**Cameras**
+- A step's `at` or `place` moves the camera there. Without `zoom`, it uses the place's zoom, else 4 on the Earth (about Europe), else 2.5 on other worlds.
+- A step with only `zoom` zooms where the camera is. A step with no camera keeps the map still; one that changes world without a camera shows the whole world.
+- The story's own `at`/`zoom` (default zoom 2) is used when the first step has none.
+- The app zooms out up to four times so a step's markers fit on screen.
+
+**A step's world:** its `world`, else its `place`'s world, else the story's `world`, else the Earth. Steps on another world show no areas (they come back on the next Earth step).
+
+**Areas**
+- Countries are joined into one shape with no inner borders.
+- Polygons and GeoJSON may wind either way and may have holes. GeoJSON may also be a file of the zip, an `@name` of the media table, or an https address.
+- Circles go up to 9,900 km; no shape may cover more than half the globe.
+- Each side's name is written on its area when there is room. A tap on an area names the side and the step.
+- Faint borders of the step's year are drawn under the areas, as in Mundora's own stories.
+
+**Moves**
+- Place ids that don't exist are dropped (at least two points must remain).
+- Colour: the move's `color`, else its side's, else the pack's.
+- `land`: solid, with an arrow; `sea`: dashed; `air`: solid; `space`: dotted. `icon` replaces the arrowhead; `label` shows halfway once it is drawn.
+- A move shows during its step and fades at the next.
+
+**Events and items**
+- Events are markers in an "Events" group (default icon 📜). Their date defaults to the step's. They stay as small dots in later steps.
+- `show` items are markers in their category's colour, with cards showing:
+  - name, category, dates, place or country, facts, text;
+  - "Who" (the maker), details, quote, the sound with its credit;
+  - "Read more about it" (`link`) and Wikipedia (`wiki`).
+- Pictures come from the pack; an item with no `img` but with `wiki` shows Wikipedia's picture.
+
+**Words, pictures, sound**
+- The bar shows three lines of `text` and "more"; `details` is in the Details panel.
+- `summary` is in the list and in the first step's Details, which also says the add-on and its author; the pack's `homepage` is given as its source.
+- A step's `img` is a thumbnail in the bar and large in Details.
+- With music on (♪), a step plays its `audio`, else the first shown item's or event's sound.
+- Playing by itself, a step lasts 5–13 seconds by its length, or as long as the voice reads.
+
+**Progress and links**
+- Reaching the last step counts the story as read (not when a tour shows the step). Each step on another world counts that world as visited.
+- Share gives a link `#addon-story=<pack id>.<story id>&step=<n>`. It opens on a device with the pack. With `&addon=<address>` too, it offers to install the pack first.
+
+**Not supported:** times of day in dates. Reading aloud in Portuguese, French or German reads the English text, as in Mundora's own stories.
+
 ---
 
 ## 13. Fill the map

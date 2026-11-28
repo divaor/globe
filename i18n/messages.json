@@ -1,6 +1,6 @@
 {
  "about": "The app's texts, by their English (scripts/i18n/extract.mjs). A language file, public/data/i18n/<lang>.json, maps each \"en\" (or \"key\", for a text with a context: the same English with another meaning) to its translation; \"es\" is the Spanish, for reference.",
- "count": 5113,
+ "count": 5123,
  "messages": [
   {
    "en": " (below sea level)",
@@ -1419,7 +1419,7 @@
    "en": "AD {0}",
    "es": "{0} d. C.",
    "where": [
-    "src/modes/stories.ts:337"
+    "src/modes/stories.ts:365"
    ]
   },
   {
@@ -3077,7 +3077,7 @@
    "where": [
     "src/app/i18n.ts:255",
     "src/learn/learn.ts:2566",
-    "src/modes/stories.ts:203"
+    "src/modes/stories.ts:213"
    ]
   },
   {
@@ -4197,7 +4197,7 @@
    "where": [
     "src/app/i18n.ts:252",
     "src/learn/learn.ts:2566",
-    "src/modes/stories.ts:202"
+    "src/modes/stories.ts:212"
    ]
   },
   {
@@ -5452,7 +5452,7 @@
    "en": "Close and go back to the list",
    "es": "Cerrar y volver a la lista",
    "where": [
-    "src/modes/stories.ts:1607"
+    "src/modes/stories.ts:1663"
    ]
   },
   {
@@ -6368,6 +6368,16 @@
    "es": "Filtros personalizados",
    "where": [
     "src/addons/worldfilters.ts:117"
+   ]
+  },
+  {
+   "en": "Custom stories",
+   "es": "Historias personalizadas",
+   "where": [
+    "src/addons/stories.ts:292",
+    "src/addons/stories.ts:336",
+    "src/modes/stories.ts:218",
+    "src/modes/stories.ts:520"
    ]
   },
   {
@@ -7999,7 +8009,7 @@
    "es": "Épocas e ideas",
    "where": [
     "src/app/i18n.ts:213",
-    "src/modes/stories.ts:190"
+    "src/modes/stories.ts:200"
    ]
   },
   {
@@ -8089,6 +8099,7 @@
    "en": "Events",
    "es": "Acontecimientos",
    "where": [
+    "src/addons/stories.ts:147",
     "src/app/i18n.ts:199"
    ]
   },
@@ -9252,7 +9263,7 @@
    "es": "La comida en el tiempo",
    "where": [
     "src/app/i18n.ts:216",
-    "src/modes/stories.ts:191"
+    "src/modes/stories.ts:201"
    ]
   },
   {
@@ -9613,7 +9624,7 @@
    "en": "From the Earth’s first days to today: moving continents, past life, ice ages, the asteroid, and could you breathe there?",
    "es": "Desde los primeros días de la Tierra hasta hoy: continentes en movimiento, vida del pasado, glaciaciones, el asteroide y ¿podrías respirar allí?",
    "where": [
-    "src/modes/index.ts:46"
+    "src/modes/index.ts:48"
    ]
   },
   {
@@ -9643,6 +9654,20 @@
    "es": "Desde el Sol, seguir a:",
    "where": [
     "src/space/around.ts:946"
+   ]
+  },
+  {
+   "en": "From the add-on “{0}”",
+   "es": "Del complemento «{0}»",
+   "where": [
+    "src/addons/stories.ts:325"
+   ]
+  },
+  {
+   "en": "From the add-on “{0}” by {1}",
+   "es": "Del complemento «{0}» de {1}",
+   "where": [
+    "src/addons/stories.ts:325"
    ]
   },
   {
@@ -9912,7 +9937,7 @@
    "where": [
     "src/app/i18n.ts:231",
     "src/learn/learn.ts:2566",
-    "src/modes/stories.ts:195"
+    "src/modes/stories.ts:205"
    ]
   },
   {
@@ -10312,7 +10337,7 @@
     "src/app/i18n.ts:219",
     "src/guide/guide.ts:573",
     "src/guide/guide.ts:744",
-    "src/modes/stories.ts:192",
+    "src/modes/stories.ts:202",
     "src/play/pin.ts:22"
    ]
   },
@@ -12425,7 +12450,7 @@
     "src/app/i18n.ts:258",
     "src/layers/packs/heritage.ts:472",
     "src/learn/learn.ts:2566",
-    "src/modes/stories.ts:204",
+    "src/modes/stories.ts:214",
     "src/play/pin.ts:24"
    ]
   },
@@ -12976,7 +13001,7 @@
    "where": [
     "src/app/i18n.ts:234",
     "src/learn/learn.ts:2566",
-    "src/modes/stories.ts:196"
+    "src/modes/stories.ts:206"
    ]
   },
   {
@@ -13854,7 +13879,7 @@
    "where": [
     "src/app/i18n.ts:221",
     "src/learn/learn.ts:2566",
-    "src/modes/stories.ts:194"
+    "src/modes/stories.ts:204"
    ]
   },
   {
@@ -14143,7 +14168,7 @@
    "es": "Vidas en el mapa",
    "where": [
     "src/app/i18n.ts:264",
-    "src/modes/stories.ts:207"
+    "src/modes/stories.ts:217"
    ]
   },
   {
@@ -15935,7 +15960,7 @@
    "where": [
     "src/app/i18n.ts:249",
     "src/learn/learn.ts:2566",
-    "src/modes/stories.ts:201"
+    "src/modes/stories.ts:211"
    ]
   },
   {
@@ -16343,7 +16368,7 @@
    "where": [
     "src/app/i18n.ts:246",
     "src/learn/learn.ts:2566",
-    "src/modes/stories.ts:200"
+    "src/modes/stories.ts:210"
    ]
   },
   {
@@ -16732,7 +16757,7 @@
     "src/green/cards.ts:64",
     "src/guide/guide.ts:155",
     "src/legacy/legacy.ts:200",
-    "src/modes/stories.ts:741"
+    "src/modes/stories.ts:783"
    ]
   },
   {
@@ -16903,6 +16928,13 @@
    "es": "Sin cuenta y sin anuncios. Lo que haces se queda en este dispositivo; para llevarlo a otro, usa Ajustes → Tus datos en otro dispositivo.",
    "where": [
     "src/ui/settings.ts:132"
+   ]
+  },
+  {
+   "en": "No add-on with stories is on. Add-ons are installed and turned on in Settings → Add-ons.",
+   "es": "No hay ningún complemento con historias activado. Los complementos se instalan y activan en Ajustes → Complementos.",
+   "where": [
+    "src/addons/stories.ts:274"
    ]
   },
   {
@@ -17600,7 +17632,7 @@
    "es": "Hoy en",
    "where": [
     "src/artguide/cards.ts:32",
-    "src/modes/stories.ts:1541"
+    "src/modes/stories.ts:1591"
    ]
   },
   {
@@ -19140,7 +19172,7 @@
    "es": "Pueblos y civilizaciones",
    "where": [
     "src/app/i18n.ts:317",
-    "src/modes/stories.ts:193"
+    "src/modes/stories.ts:203"
    ]
   },
   {
@@ -19578,7 +19610,7 @@
    "where": [
     "src/app/i18n.ts:243",
     "src/learn/learn.ts:2566",
-    "src/modes/stories.ts:199"
+    "src/modes/stories.ts:209"
    ]
   },
   {
@@ -20368,7 +20400,7 @@
     "src/addons/player.ts:560",
     "src/deeptime/deeptime.ts:1145",
     "src/learn/learn.ts:2698",
-    "src/modes/stories.ts:1733",
+    "src/modes/stories.ts:1789",
     "src/ui/ambient.ts:91"
    ]
   },
@@ -20405,6 +20437,13 @@
    "es": "Más",
    "where": [
     "src/guide/guide.ts:51"
+   ]
+  },
+  {
+   "en": "Read more about it",
+   "es": "Más información",
+   "where": [
+    "src/modes/stories.ts:1587"
    ]
   },
   {
@@ -20565,7 +20604,7 @@
    "where": [
     "src/app/i18n.ts:237",
     "src/learn/learn.ts:2566",
-    "src/modes/stories.ts:197"
+    "src/modes/stories.ts:207"
    ]
   },
   {
@@ -22866,7 +22905,7 @@
    "es": "Exploración espacial",
    "where": [
     "src/app/i18n.ts:289",
-    "src/modes/stories.ts:206"
+    "src/modes/stories.ts:216"
    ]
   },
   {
@@ -23256,7 +23295,7 @@
    "where": [
     "src/addons/player.ts:560",
     "src/learn/learn.ts:2698",
-    "src/modes/stories.ts:1733"
+    "src/modes/stories.ts:1789"
    ]
   },
   {
@@ -23275,10 +23314,24 @@
    ]
   },
   {
+   "en": "Stories from the add-ons that are on: made by other people (or by you), not by Mundora.",
+   "es": "Historias de los complementos activados: hechas por otras personas (o por ti), no por Mundora.",
+   "where": [
+    "src/addons/stories.ts:272"
+   ]
+  },
+  {
+   "en": "Stories from your add-ons: {0}",
+   "es": "Historias de tus complementos: {0}",
+   "where": [
+    "src/addons/stories.ts:337"
+   ]
+  },
+  {
    "en": "Stories step by step.",
    "es": "Historias paso a paso.",
    "where": [
-    "src/modes/stories.ts:473"
+    "src/modes/stories.ts:503"
    ]
   },
   {
@@ -26198,7 +26251,7 @@
    "where": [
     "src/artguide/cards.ts:38",
     "src/artguide/cards.ts:51",
-    "src/modes/stories.ts:1542"
+    "src/modes/stories.ts:1592"
    ]
   },
   {
@@ -28395,6 +28448,20 @@
    ]
   },
   {
+   "en": "This story could not be opened.",
+   "es": "No se pudo abrir esta historia.",
+   "where": [
+    "src/addons/stories.ts:332"
+   ]
+  },
+  {
+   "en": "This story is from an add-on that is not on this device.",
+   "es": "Esta historia es de un complemento que no está en este dispositivo.",
+   "where": [
+    "src/addons/stories.ts:371"
+   ]
+  },
+  {
    "en": "This table has no column of numbers or categories to show.",
    "es": "Esta tabla no tiene una columna de números o categorías para mostrar.",
    "where": [
@@ -30195,7 +30262,7 @@
    "es": "Guerras y conquistas",
    "where": [
     "src/app/i18n.ts:179",
-    "src/modes/stories.ts:189"
+    "src/modes/stories.ts:199"
    ]
   },
   {
@@ -32492,7 +32559,7 @@
    "where": [
     "src/app/i18n.ts:240",
     "src/learn/learn.ts:2566",
-    "src/modes/stories.ts:198"
+    "src/modes/stories.ts:208"
    ]
   },
   {
@@ -33428,7 +33495,7 @@
    "es": "h. ",
    "where": [
     "src/lives/lives.ts:25",
-    "src/modes/stories.ts:1820"
+    "src/modes/stories.ts:1876"
    ]
   },
   {
@@ -35064,6 +35131,13 @@
    ]
   },
   {
+   "en": "{0, plural, one {# step} other {# steps}}",
+   "es": "{0, plural, one {# paso} other {# pasos}}",
+   "where": [
+    "src/addons/stories.ts:285"
+   ]
+  },
+  {
    "en": "{0, plural, one {# step} other {# steps}} here",
    "es": "{0, plural, one {# paso} other {# pasos}} aquí",
    "where": [
@@ -36305,7 +36379,7 @@
    "es": "{0} a. C.",
    "where": [
     "src/legacy/legacy.ts:771",
-    "src/modes/stories.ts:337"
+    "src/modes/stories.ts:365"
    ]
   },
   {
@@ -36313,7 +36387,7 @@
    "es": "{0} a. C. – {1} d. C.",
    "where": [
     "src/legacy/legacy.ts:151",
-    "src/modes/stories.ts:361"
+    "src/modes/stories.ts:389"
    ]
   },
   {
@@ -36356,7 +36430,7 @@
    "es": "{0}–{1} a. C.",
    "where": [
     "src/legacy/legacy.ts:150",
-    "src/modes/stories.ts:360"
+    "src/modes/stories.ts:388"
    ]
   },
   {
