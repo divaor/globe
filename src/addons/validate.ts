@@ -58,8 +58,12 @@ export function checkPack(raw: unknown, ctx: CheckContext = {}): Checked {
     if (!known.length) { err(path, 'A text needs at least one language (en, es, pt, fr or de).'); return false; }
     for (const k of known) if (typeof x[k] !== 'string' || !(x[k] as string).trim()) err(`${path}.${k}`, 'Empty or not a string.');
     if (!known.includes('en')) warn(path, 'No English text: readers of other languages see the first one given.');
+    for (const l of claimed) if (!known.includes(l)) { const m = (missingLang[l] ??= { n: 0, first: path }); m.n++; }
     return true;
   };
+  // The languages the pack says it has: a text without one of them is counted (one warning per language, at the end).
+  const claimed = Array.isArray(p.languages) ? p.languages.filter((l) => (LANGS as readonly string[]).includes(l)) : [];
+  const missingLang: Record<string, { n: number; first: string }> = {};
   const textList = (x: unknown, path: string, min: number, max: number) => {
     if (!Array.isArray(x)) { err(path, `A list of ${min} to ${max} texts.`); return; }
     if (x.length < min || x.length > max) err(path, `Needs ${min} to ${max} texts (has ${x.length}).`);
@@ -600,6 +604,7 @@ export function checkPack(raw: unknown, ctx: CheckContext = {}): Checked {
     }
   });
 
+  for (const [l, m] of Object.entries(missingLang)) warn(m.first, `${m.n} text(s) have no "${l}", though "languages" lists it (the first is here).`);
   if (!quizzes.length && !fills.length && !decks.length && !tours.length && !stories.length && !filters.length && !dailies.length) warn('', 'This pack adds nothing to play or see (no quizzes, fills, decks, tours, stories, filters or dailies).');
   return { ok: !errors.length, errors, warnings, counts };
 }

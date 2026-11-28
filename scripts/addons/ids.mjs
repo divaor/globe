@@ -16,7 +16,7 @@ w('# Add-on ids: the reference');
 w();
 w('Every id an add-on can use, made from Mundora’s own data by `node scripts/addons/ids.mjs`. The guide is [ADDONS.md](ADDONS.md).');
 w();
-w('- [Worlds](#worlds) · [Landing sites](#landing-sites) · [Countries](#countries) · [Filters](#filters) · [Constellations](#constellations) · [Named stars](#named-stars) · [Deep-sky objects](#deep-sky-objects) · [Galaxy](#galaxy)');
+w('- [Worlds](#worlds) · [Landing sites](#landing-sites) · [Named places on other worlds](#named-places-on-other-worlds) · [Countries](#countries) · [Filters](#filters) · [Constellations](#constellations) · [Named stars](#named-stars) · [Deep-sky objects](#deep-sky-objects) · [Galaxy](#galaxy)');
 w();
 
 // Worlds: their ids and sizes (the radius sets how near a tap must be: 500 km on the Earth by default, the same share elsewhere).
@@ -34,8 +34,12 @@ w(row(['earth', 'The Earth', 'planet', 'sun', '6371', '500 km', 'yes']));
 for (const x of worlds) w(row([x.id, `${x.en} (${x.es})`, x.kind, x.parent || '—', x.radius, `${Math.round(500 * x.radius / 6371)} km`, heights.has(x.id) ? 'yes' : '']));
 w();
 const named = worlds.filter((x) => fs.existsSync(path.join(ROOT, `public/data/worlds/${x.id}-names.json`))).map((x) => x.id);
-w(`Places with names on their maps (IAU names, searchable in the app): ${named.join(', ')}.`);
+w(`Places with names on their maps (IAU names, searchable in the app): ${named.join(', ')}. The biggest of each are listed below ([Named places on other worlds](#named-places-on-other-worlds)); every one, with its point and size, is in \`public/data/worlds/<world>-names.json\` (rows of [longitude, latitude, name, type, size in km, …]).`);
 w();
+
+// The biggest named places of each world (IAU), with their points: for views, places and tap questions.
+const TYPES = Object.fromEntries([...worldsSrc.matchAll(/(\w\w): \{ en: '([^']+)'/g)].map((m) => [m[1], m[2]]));
+const namedRows = named.map((id) => [id, J(`public/data/worlds/${id}-names.json`).rows]);
 
 // Landing sites
 const landings = J('public/data/worlds/landings.json').landings;
@@ -47,6 +51,20 @@ w(row(['world', 'id', 'name', 'date', 'at [lon, lat]']));
 w(row(['---', '---', '---', '---', '---']));
 for (const l of landings.slice().sort((a, b) => a.world.localeCompare(b.world) || a.date.localeCompare(b.date))) w(row([l.world, l.id, l.name.en, l.date, `[${l.at[0]}, ${l.at[1]}]`]));
 w();
+
+w('## Named places on other worlds');
+w();
+w('The 25 biggest named places of each world (IAU names), with their points (east-positive longitude). Every named place is in `public/data/worlds/<world>-names.json`.');
+w();
+for (const [id, rows] of namedRows) {
+  const top = rows.slice().sort((a, b) => b[4] - a[4]).slice(0, 25);
+  w(`### ${worlds.find((x) => x.id === id)?.en ?? id} (\`${id}\`)`);
+  w();
+  w(row(['name', 'kind', 'size (km)', 'at [lon, lat]']));
+  w(row(['---', '---', '---:', '---']));
+  for (const r of top) w(row([r[2], TYPES[r[3]] ?? r[3], Math.round(r[4]), `[${r[0]}, ${r[1]}]`]));
+  w();
+}
 
 // Countries
 const meta = J('public/data/base/countries-meta.json');

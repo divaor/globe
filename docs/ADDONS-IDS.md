@@ -2,7 +2,7 @@
 
 Every id an add-on can use, made from Mundora’s own data by `node scripts/addons/ids.mjs`. The guide is [ADDONS.md](ADDONS.md).
 
-- [Worlds](#worlds) · [Landing sites](#landing-sites) · [Countries](#countries) · [Filters](#filters) · [Constellations](#constellations) · [Named stars](#named-stars) · [Deep-sky objects](#deep-sky-objects) · [Galaxy](#galaxy)
+- [Worlds](#worlds) · [Landing sites](#landing-sites) · [Named places on other worlds](#named-places-on-other-worlds) · [Countries](#countries) · [Filters](#filters) · [Constellations](#constellations) · [Named stars](#named-stars) · [Deep-sky objects](#deep-sky-objects) · [Galaxy](#galaxy)
 
 ## Worlds
 
@@ -32,7 +32,7 @@ Every id an add-on can use, made from Mundora’s own data by `node scripts/addo
 | pluto | Pluto (Plutón) | dwarf | sun | 1188.3 | 93 km |  |
 | charon | Charon (Caronte) | moon | pluto | 606 | 48 km |  |
 
-Places with names on their maps (IAU names, searchable in the app): mercury, venus, moon, mars, ceres, vesta, io, europa, ganymede, callisto, titan, enceladus, triton, pluto, charon.
+Places with names on their maps (IAU names, searchable in the app): mercury, venus, moon, mars, ceres, vesta, io, europa, ganymede, callisto, titan, enceladus, triton, pluto, charon. The biggest of each are listed below ([Named places on other worlds](#named-places-on-other-worlds)); every one, with its point and size, is in `public/data/worlds/<world>-names.json` (rows of [longitude, latitude, name, type, size in km, …]).
 
 ## Landing sites
 
@@ -123,6 +123,450 @@ The app’s own landing sites (with their place on their world), handy for views
 | venus | venera-14 | Venera 14 | 1982-03-05 | [-50, -13.25] |
 | venus | vega-1 | Vega 1 | 1985-06-11 | [177.8, 7.2] |
 | venus | vega-2 | Vega 2 | 1985-06-15 | [177.67, -7.14] |
+
+## Named places on other worlds
+
+The 25 biggest named places of each world (IAU names), with their points (east-positive longitude). Every named place is in `public/data/worlds/<world>-names.json`.
+
+### Mercury (`mercury`)
+
+| name | kind | size (km) | at [lon, lat] |
+| --- | --- | ---: | --- |
+| Borealis Planitia | Plain | 3450 | [32.6, 67.3] |
+| Stilbon Planitia | Plain | 1550 | [150.39, 57.54] |
+| Caloris Planitia | Plain | 1500 | [161.9848, 31.6525] |
+| Mearcair Planitia | Plain | 1175 | [132.1, 31.4] |
+| Sobkou Planitia | Plain | 1128 | [-128.0221, 39.0001] |
+| Apārangi Planitia | Plain | 1077 | [70.62, 6.7] |
+| Caloris Montes | Mountain | 1023 | [-174.1527, 31.4641] |
+| Meteor Rupēs | Scarp (a cliff) | 990 | [14.3, -47.7] |
+| Utaridi Planitia | Plain | 930 | [89.83, -65.5] |
+| Altair Rupes | Scarp (a cliff) | 896 | [173.5055, -70.4846] |
+| Volasiga Rupes | Scarp (a cliff) | 830 | [-146, -36.22] |
+| Enterprise Rupes | Scarp (a cliff) | 822 | [76.5353, -36.5405] |
+| Budh Planitia | Plain | 816 | [-150.4617, 19.5245] |
+| Papsukkal Planitia | Plain | 810 | [88.37, -16.25] |
+| Pettengill Dorsum | Ridge | 804 | [-9.96, 79] |
+| Grifo Rupes | Scarp (a cliff) | 783 | [5.38, 7.9] |
+| Tir Planitia | Plain | 754 | [-176.6853, -1.045] |
+| Catuilla Planum | Plateau | 735 | [114.22, -8.78] |
+| Rembrandt | Crater | 716 | [87.8657, -32.8916] |
+| Beagle Rupes | Scarp (a cliff) | 630 | [100.7572, -3.2243] |
+| Beethoven | Crater | 630 | [-124.2103, -20.8625] |
+| Turms Planitia | Plain | 622 | [9.19, -31.05] |
+| Paramour Rupes | Scarp (a cliff) | 616 | [147.4629, -0.0769] |
+| Lugus Planitia | Plain | 574 | [-98.66, -6.24] |
+| Suisei Planitia | Plain | 569 | [-147.8139, 60.8823] |
+
+### Venus (`venus`)
+
+| name | kind | size (km) | at [lon, lat] |
+| --- | --- | ---: | --- |
+| Parga Chasmata | Canyon | 11000 | [-105, -20] |
+| Aphrodite Terra | Highland | 10000 | [104.8, -5.8] |
+| Lada Terra | Highland | 8615 | [20, -62.5] |
+| Eistla Regio | Region | 8015 | [21.5, 10.5] |
+| Guinevere Planitia | Plain | 7520 | [-35, 21.9] |
+| Baltis Vallis | Valley | 6000 | [161.4, 37.3] |
+| Ishtar Terra | Highland | 5610 | [27.5, 70.4] |
+| Ovda Regio | Region | 5280 | [85.6, -2.8] |
+| Ganiki Planitia | Plain | 5160 | [-158, 40] |
+| Niobe Planitia | Plain | 5008 | [112.3, 21] |
+| Aino Planitia | Plain | 4985 | [94.5, -40.5] |
+| Helen Planitia | Plain | 4360 | [-96.1, -51.7] |
+| Sudenitsa Tesserae | Tessera (tiled, folded ground) | 4200 | [-90, 33] |
+| Ulfrun Regio | Region | 3954 | [-135, 27] |
+| Kawelu Planitia | Plain | 3910 | [-113.5, 32.8] |
+| Bereghinya Planitia | Plain | 3900 | [23.6, 28.6] |
+| Manatum Tessera | Tessera (tiled, folded ground) | 3800 | [64, -4] |
+| Hinemoa Planitia | Plain | 3700 | [-95, 5] |
+| Ganis Chasma | Canyon | 3700 | [-171, 18] |
+| Rusalka Planitia | Plain | 3600 | [170, 3] |
+| Sedna Planitia | Plain | 3570 | [-19.3, 42.7] |
+| Vedma Dorsa | Ridge | 3345 | [159, 42] |
+| Atla Regio | Region | 3200 | [-159.9, 9.2] |
+| Morrigan Linea | Line (a long streak) | 3200 | [-49, -54.5] |
+| Citlalpul Vallis | Valley | 3160 | [-173, -51.8] |
+
+### The Moon (`moon`)
+
+| name | kind | size (km) | at [lon, lat] |
+| --- | --- | ---: | --- |
+| Oceanus Procellarum | Oceanus (a vast lava plain) | 2592 | [-56.6774, 20.6714] |
+| Mare Frigoris | Mare (a "sea" of dark lava) | 1446 | [-0.0064, 57.5923] |
+| Mare Imbrium | Mare (a "sea" of dark lava) | 1146 | [-14.9086, 34.7244] |
+| Mare Australe | Mare (a "sea" of dark lava) | 997 | [91.9854, -47.7705] |
+| Montes Cordillera | Mountain | 964 | [-94.931, -19.4358] |
+| Mare Tranquillitatis | Mare (a "sea" of dark lava) | 876 | [30.8346, 8.3487] |
+| Mare Fecunditatis | Mare (a "sea" of dark lava) | 840 | [53.6691, -7.835] |
+| Mare Nubium | Mare (a "sea" of dark lava) | 715 | [-17.2872, -20.5894] |
+| Montes Rook | Mountain | 682 | [-94.9477, -19.4868] |
+| Mare Serenitatis | Mare (a "sea" of dark lava) | 674 | [18.3596, 27.2879] |
+| Vallis Snellius | Valley | 640 | [57.8382, -30.9262] |
+| Montes Apenninus | Mountain | 600 | [0.0253, 19.8714] |
+| Mare Crisium | Mare (a "sea" of dark lava) | 556 | [59.1037, 16.1774] |
+| Rupes Altai | Scarp (a cliff) | 545 | [23.124, -24.3176] |
+| Hertzsprung | Crater | 536 | [-128.6561, 1.3651] |
+| Apollo | Crater | 524 | [-151.4777, -35.6874] |
+| Mare Insularum | Mare (a "sea" of dark lava) | 512 | [-30.6402, 7.792] |
+| Vallis Rheita | Valley | 509 | [51.654, -42.5126] |
+| Vallis Planck | Valley | 503 | [126.1559, -57.2649] |
+| Catena Michelson (GIRD) | Crater chain | 451 | [-113.5812, -0.4422] |
+| Montes Caucasus | Mountain | 444 | [9.9311, 37.5188] |
+| Lacus Somniorum | Lacus (a small lava "lake") | 425 | [30.8046, 37.5622] |
+| Korolev | Crater | 423 | [-157.4082, -4.1913] |
+| Montes Jura | Mountain | 421 | [-36.111, 47.4935] |
+| Mare Humorum | Mare (a "sea" of dark lava) | 420 | [-38.5716, -24.4785] |
+
+### Mars (`mars`)
+
+| name | kind | size (km) | at [lon, lat] |
+| --- | --- | ---: | --- |
+| Terra Cimmeria | Highland | 5856 | [147.7458, -32.6795] |
+| Noachis Terra | Highland | 5519 | [-5.1567, -50.4072] |
+| Arabia Terra | Highland | 4852 | [5.7185, 21.249] |
+| Terra Sabaea | Highland | 4688 | [51.3035, 2.7188] |
+| Aonia Terra | Highland | 3874 | [-97.0453, -60.2034] |
+| Valles Marineris | Valley | 3761 | [-58.5877, -14.0059] |
+| Terra Sirenum | Highland | 3635 | [-154.1521, -39.4946] |
+| Utopia Planitia | Plain | 3560 | [117.5168, 46.7363] |
+| Acidalia Planitia | Plain | 3505 | [-20.74, 49.76] |
+| Promethei Terra | Highland | 3244 | [97.0044, -64.3701] |
+| Elysium Planitia | Plain | 3001 | [154.7372, 2.979] |
+| Phlegra Dorsa | Ridge | 2819 | [170.37, 25.08] |
+| Amazonis Planitia | Plain | 2809 | [-162.9128, 25.7461] |
+| Margaritifer Terra | Highland | 2733 | [-24.9223, -1.8497] |
+| Sirenum Fossae | Trough | 2731 | [-162.7382, -35.5739] |
+| Utopia Rupēs | Scarp (a cliff) | 2493 | [86.0326, 43.5326] |
+| Tyrrhena Terra | Highland | 2470 | [88.8357, -11.899] |
+| Tantalus Fossae | Trough | 2362 | [-96.087, 49.8345] |
+| Hellas Planitia | Plain | 2299 | [70.5025, -42.4301] |
+| Arcadia Planitia | Plain | 2245 | [-171.85, 49.02] |
+| Nepenthes Mensae | Mesa (a flat-topped hill) | 2176 | [119.4206, 9.1922] |
+| Tempe Fossae | Trough | 2116 | [-71.4002, 40.4186] |
+| Icaria Fossae | Trough | 2115 | [-125.1617, -48.0888] |
+| Alba Fossae | Trough | 2072 | [-106.8249, 49.3945] |
+| Tharsis Montes | Mountain | 2059 | [-112.5835, 1.5703] |
+
+### Ceres (`ceres`)
+
+| name | kind | size (km) | at [lon, lat] |
+| --- | --- | ---: | --- |
+| Vendimia Planitia | Plain | 750 | [135, 23] |
+| Samhain Catenae | Crater chain | 715 | [-107.1475, -2.7466] |
+| Hanami Planum | Plateau | 555 | [-130, 15] |
+| Uhola Catenae | Crater chain | 400 | [-73.34, -10.65] |
+| Homowo Regio | Region | 360 | [-110.22, 19.49] |
+| Kerwan | Crater | 280 | [123.9873, -10.7666] |
+| Junina Catenae | Crater chain | 263 | [-145.0569, 26.0486] |
+| Yalode | Crater | 260 | [-67.5176, -42.583] |
+| Urvara | Crater | 170 | [-110.7598, -45.6592] |
+| Nabanna Fossa | Trough | 168 | [-75.9463, 1.7139] |
+| Duginavi | Crater | 155 | [4.2891, 39.1992] |
+| Vinotonus | Crater | 140 | [95.1152, 43.0225] |
+| Coniraya | Crater | 135 | [65.729, 39.9023] |
+| Zadeni | Crater | 129 | [38.3379, -70.3564] |
+| Dantu | Crater | 126 | [138.2256, 24.3018] |
+| Mondamin | Crater | 126 | [-6, -62.24] |
+| Chaminuka | Crater | 122 | [131.2031, -58.5791] |
+| Ezinu | Crater | 116 | [-164.3027, 43.2422] |
+| Kirnis | Crater | 115 | [-95.7041, 4.8999] |
+| Meanderi | Crater | 103 | [-165.8101, -40.8032] |
+| Begbalel | Crater | 102 | [-34.6465, 17.71] |
+| Gerber Catena | Crater chain | 100 | [-144.501, -38.2983] |
+| Kumitoga | Crater | 96 | [178.8311, -10.0854] |
+| Pongal Catena | Crater chain | 96 | [-92.3379, -37.37] |
+| Occator | Crater | 92 | [-120.665, 19.8193] |
+
+### Vesta (`vesta`)
+
+| name | kind | size (km) | at [lon, lat] |
+| --- | --- | ---: | --- |
+| Divalia Fossae | Trough | 549 | [-163.7695, -9.0527] |
+| Rheasilvia | Crater | 450 | [86.3031, -71.9506] |
+| Veneneia | Crater | 400 | [-54.324, -47.9317] |
+| Saturnalia Fossae | Trough | 345 | [37.0547, 28.0512] |
+| Vestalia Terra | Highland | 336 | [33.4706, -3.7346] |
+| Feralia Planitia | Plain | 270 | [101.7137, 3.0324] |
+| Matronalia Rupes | Scarp (a cliff) | 210 | [-127.2398, -49.4165] |
+| Postumia | Crater | 196 | [33.7676, 33.8379] |
+| Albalonga Catena | Crater chain | 162 | [72.6131, -7.1666] |
+| Varronilla | Crater | 159 | [179.5781, 29.6191] |
+| Agonium Rupes | Scarp (a cliff) | 111 | [-43.9186, -53.4682] |
+| Caesonia | Crater | 104 | [-110.0654, 31.2012] |
+| Parentatio Rupes | Scarp (a cliff) | 99 | [107.587, -73.7465] |
+| Lavinium Dorsum | Ridge | 96 | [109.1523, 27.1538] |
+| Albana | Crater | 91 | [-159.3096, 76.6056] |
+| Neptunalia Dorsa | Ridge | 83 | [80.7451, -45.1431] |
+| Lupercalia Fossa | Trough | 82 | [-117.3955, 10.3271] |
+| Parilia Dorsa | Ridge | 80 | [123.8446, -56.7139] |
+| Robigalia Catena | Crater chain | 79 | [19.7842, -14.0405] |
+| Marcia | Crater | 68 | [-20.4521, 8.9786] |
+| Pomponia | Crater | 59 | [-97.4171, 70.2034] |
+| Caparronia | Crater | 53 | [-42.9706, 35.7089] |
+| Calpurnia | Crater | 50 | [-10.8988, 16.722] |
+| Brumalia Tholus | Small dome-shaped hill | 48 | [64.9925, -6.3067] |
+| Lepida | Crater | 43 | [96.7648, 16.7439] |
+
+### Io (`io`)
+
+| name | kind | size (km) | at [lon, lat] |
+| --- | --- | ---: | --- |
+| Colchis Regio | Region | 2860 | [151.5829, 2.4719] |
+| Media Regio | Region | 2628 | [-59.9034, 10.6237] |
+| Bosphorus Regio | Region | 1607 | [-120.5673, -2.3002] |
+| Tarsus Regio | Region | 1499 | [-53.4022, -36.6943] |
+| Illyrikon Regio | Region | 1001 | [-177.7733, -70.878] |
+| Nemea Planum | Plateau | 889 | [94.1766, -72.3327] |
+| Chalybes Regio | Region | 760 | [-84.6658, 56.8762] |
+| Bactria Regio | Region | 663 | [-123.5322, -48.2485] |
+| Mycenae Regio | Region | 594 | [-164.9531, -36.6024] |
+| Lerna Regio | Region | 581 | [67.9187, -61.8046] |
+| Dorian Montes | Mountain | 566 | [163.3123, -25.101] |
+| Cocytus Montes | Mountain | 542 | [28.33, 60.98] |
+| Boösaule Montes | Mountain | 540 | [90.8944, -3.7492] |
+| Dodona Planum | Plateau | 515 | [11.7665, -59.0708] |
+| Bulicame Regio | Region | 514 | [170.0601, 34.7918] |
+| Masubi | Volcanic vent | 509 | [-57.2952, -50.2862] |
+| Hi'iaka Montes | Mountain | 500 | [-81.9643, -4.6774] |
+| Masubi Fluctus | Lava flow | 500 | [-57.7672, -50.8887] |
+| Tung Yo Fluctus | Lava flow | 458 | [3.4938, -17.3172] |
+| Prometheus | Volcanic vent | 439 | [-153.939, -1.5244] |
+| Donar Fluctus | Lava flow | 436 | [173.0123, 20.2878] |
+| Zal Montes | Mountain | 436 | [-77.1757, 38.4294] |
+| Tohil Mons | Mountain | 433 | [-161.5655, -28.4214] |
+| Volund | Volcanic vent | 427 | [-171.751, 29.3311] |
+| Lyrcea Planum | Plateau | 425 | [90.5733, -41.9881] |
+
+### Europa (`europa`)
+
+| name | kind | size (km) | at [lon, lat] |
+| --- | --- | ---: | --- |
+| Cadmus Linea | Line (a long streak) | 3548 | [168.3, 38.7] |
+| Kennet Linea | Line (a long streak) | 3200 | [48, -41] |
+| Hyperenor Linea | Line (a long streak) | 2996 | [35.6, -12.1] |
+| Falga Regio | Region | 2500 | [150, 30] |
+| Balgatan Regio | Region | 2500 | [-30, -50] |
+| Belus Linea | Line (a long streak) | 2437 | [128.6, 9.3] |
+| Annwn Regio | Region | 2300 | [40, 20] |
+| Chthonius Linea | Line (a long streak) | 2180 | [55.8, -1.4] |
+| Minos Linea | Line (a long streak) | 2170 | [164.8, 47.2] |
+| Tectamus Linea | Line (a long streak) | 2096 | [160.8, 26.9] |
+| Udaeus Linea | Line (a long streak) | 2050 | [120.6, 48.6] |
+| Phineus Linea | Line (a long streak) | 2004 | [40.1, -29.8] |
+| Powys Regio | Region | 2000 | [-145, 0] |
+| Asterius Linea | Line (a long streak) | 1943 | [89.2, 14.9] |
+| Argadnel Regio | Region | 1900 | [151.5, -14.6] |
+| Butterdon Linea | Line (a long streak) | 1900 | [-0.1, -44.7] |
+| Tara Regio | Region | 1780 | [-75, -10] |
+| Dyfed Regio | Region | 1750 | [110, 10] |
+| Rhadamanthys Linea | Line (a long streak) | 1747 | [159.5, 19.3] |
+| Sharpitor Linea | Line (a long streak) | 1650 | [-171.7, 65.4] |
+| Phoenix Linea | Line (a long streak) | 1621 | [171.2, 16.6] |
+| Sparti Linea | Line (a long streak) | 1600 | [114.5, 59.3] |
+| Merrivale Linea | Line (a long streak) | 1600 | [60.5, -41] |
+| Adonis Linea | Line (a long streak) | 1560 | [-122.6, -61] |
+| Pelorus Linea | Line (a long streak) | 1535 | [171.7, -19.8] |
+
+### Ganymede (`ganymede`)
+
+| name | kind | size (km) | at [lon, lat] |
+| --- | --- | ---: | --- |
+| Mysia Sulci | Grooves | 5066 | [-7.8, -7] |
+| Marius Regio | Region | 4940 | [172.3, 2.5] |
+| Galileo Regio | Region | 4439 | [-127, 45] |
+| Melotte Regio | Region | 4100 | [115, -12] |
+| Nicholson Regio | Region | 3900 | [-6.4, -33.1] |
+| Arbela Sulcus | Grooves | 3850 | [-4, -34] |
+| Perrine Regio | Region | 3800 | [-28, 34] |
+| Lakhmu Fossae | Trough | 3700 | [-128, 50.4] |
+| Phrygia Sulcus | Grooves | 3700 | [-20.6, 12] |
+| Borsippa Sulcus | Grooves | 3300 | [0, -60] |
+| Sippar Sulcus | Grooves | 3260 | [-170.2, -19.9] |
+| Barnard Regio | Region | 3200 | [-11.6, -6.8] |
+| Babylon Sulci | Grooves | 3100 | [-95.5, -22.5] |
+| Mashu Sulcus | Grooves | 2960 | [150, 34] |
+| Zu Fossae | Trough | 2900 | [-150.5, 38.5] |
+| Bubastis Sulci | Grooves | 2730 | [135, -81] |
+| Shuruppak Sulcus | Grooves | 2730 | [128.25, -19.6183] |
+| Mummu Sulci | Grooves | 2680 | [-180, -39] |
+| Uruk Sulcus | Grooves | 2200 | [-160, 3.4] |
+| Xibalba Sulcus | Grooves | 2200 | [-71.1, 43] |
+| Hursag Sulcus | Grooves | 2183 | [111.5381, -9.4939] |
+| Sicyon Sulcus | Grooves | 2125 | [-15.3, 33.7] |
+| Apsu Sulci | Grooves | 1950 | [134.8, -37.5] |
+| Nineveh Sulcus | Grooves | 1700 | [-53, 23.2] |
+| Lagash Sulcus | Grooves | 1575 | [-164.0111, -8.9896] |
+
+### Callisto (`callisto`)
+
+| name | kind | size (km) | at [lon, lat] |
+| --- | --- | ---: | --- |
+| Valhalla | Giant ringed basin | 3000 | [-56, 14.7] |
+| Asgard | Giant ringed basin | 1400 | [-139.9, 32.2] |
+| Adlinda | Giant ringed basin | 840 | [-35.6, -48.5] |
+| Gipul Catena | Crater chain | 641 | [-54.2, 68.5] |
+| Utgard | Giant ringed basin | 610 | [-134, 45] |
+| Kol Facula | Bright spot | 390 | [77.3, 4.5] |
+| Gomul Catena | Crater chain | 343 | [-47.1, 35.5] |
+| Fimbulthul Catena | Crater chain | 287 | [-64.8, 8.2] |
+| Eikin Catena | Crater chain | 223 | [-15.5, -8.9] |
+| Heimdall | Crater | 210 | [3, -63.5] |
+| Lofn | Crater | 200 | [-22.3, -56.5] |
+| Svol Catena | Crater chain | 161 | [-37.2, 10.6] |
+| Gunntro Catena | Crater chain | 149 | [16.9, -19.5] |
+| Debegey | Crater | 125 | [-166.2, 10.2] |
+| Gloi | Crater | 115 | [115, 49] |
+| Nori | Crater | 114 | [16.4, 45.2] |
+| Geirvimul Catena | Crater chain | 113 | [12.8, 48.9] |
+| Igaluk | Crater | 112 | [44, 5.6] |
+| Grimr | Crater | 103 | [145.4, 41.5] |
+| Ilma | Crater | 102 | [-167.2, -29.9] |
+| Valfödr | Crater | 102 | [113, -1.3] |
+| Tornarsuk | Crater | 99 | [-127.6, 28.8] |
+| Alfr | Crater | 96 | [137.3, -9.9] |
+| Jalkr | Crater | 94 | [-82.7, -38.6] |
+| Skuld | Crater | 92 | [-37.9, 10] |
+
+### Titan (`titan`)
+
+| name | kind | size (km) | at [lon, lat] |
+| --- | --- | ---: | --- |
+| Xanadu | Light or dark marking | 3400 | [-100, -15] |
+| Caladan Planitia | Plain | 2800 | [134, 31] |
+| Paititi Terra | Highland | 2100 | [110.61, 20.22] |
+| Poritrin Planitia | Plain | 1900 | [-24, 48] |
+| Concordia Regio | Region | 1500 | [119, -20] |
+| Shiwanni Virgae | Streak | 1400 | [-32, -25] |
+| Tui Regio | Region | 1200 | [-124.9, -24.5] |
+| Kraken Mare | Mare (a "sea" of dark lava) | 1170 | [50, 68] |
+| Hetpet Regio | Region | 1080 | [68, -22] |
+| Hobal Virga | Streak | 1075 | [-166, -35] |
+| Yalaing Terra | Highland | 980 | [36, -19.5] |
+| Perkunas Virgae | Streak | 980 | [-162, -27] |
+| Garotman Terra | Highland | 970 | [12, -13.5] |
+| Ochumare Regio | Region | 939 | [11.9, 10.4] |
+| Echoriath Montes | Mountain | 930 | [146.2, -7.4] |
+| Uanui Virgae | Streak | 917 | [124.7, 45.2] |
+| Buzzell Planitia | Plain | 870 | [97.3, -66.3] |
+| Ahmakiq Undae | Dunes | 812 | [157.3, 2.22] |
+| Tollan Terra | Highland | 800 | [37.3, 6.4] |
+| Crete Facula | Bright spot | 680 | [-150.1, 9.4] |
+| Kalseru Virga | Streak | 630 | [-137, -36] |
+| Hotei Arcus | Arc | 600 | [-79, -28] |
+| Tlaloc Virgae | Streak | 600 | [152.2998, 23.7285] |
+| Nicobar Faculae | Bright spot | 575 | [-159, 2] |
+| Tsiipiya Terra | Highland | 573 | [19.8805, 2.8301] |
+
+### Enceladus (`enceladus`)
+
+| name | kind | size (km) | at [lon, lat] |
+| --- | --- | ---: | --- |
+| Samarkand Sulci | Grooves | 360 | [32.5, 30] |
+| Diyar Planitia | Plain | 325 | [108.05, -13.4] |
+| Harran Sulci | Grooves | 291 | [114.07, 26.39] |
+| Khorasan Fossa | Trough | 290 | [123.13, -19] |
+| Cashmere Sulci | Grooves | 260 | [63.94, -52.07] |
+| Daryabar Fossa | Trough | 200 | [-5.42, 9.65] |
+| Samaria Rupes | Scarp (a cliff) | 193 | [134.8704, 26.8616] |
+| Al-Yaman Sulci | Grooves | 178 | [168.2, 9.7] |
+| Baghdad Sulcus | Grooves | 176 | [129.46, -86.91] |
+| Makran Sulci | Grooves | 171 | [-135.8, -54.4] |
+| Isbanir Fossa | Trough | 170 | [1.74, 11.3] |
+| Sarandib Planitia | Plain | 165 | [48.18, 10.23] |
+| Cairo Sulcus | Grooves | 165 | [-154.48, -81.62] |
+| Anbar Fossae | Trough | 165 | [36.68, -8.76] |
+| Hamah Sulci | Grooves | 164 | [54, 27.26] |
+| Bishangarh Fossae | Trough | 163 | [134.2, -24] |
+| Labtayt Sulci | Grooves | 162 | [73.92, -27.69] |
+| Andalús Sulci | Grooves | 162 | [-79.1, 29.1] |
+| Euphrates Sulcus | Grooves | 155 | [83.93, -68] |
+| Láhej Sulci | Grooves | 150 | [58, -10.89] |
+| Damascus Sulcus | Grooves | 125 | [74.13, -80.59] |
+| Al-Medinah Sulci | Grooves | 118 | [1.4, -50.7] |
+| Sind Sulci | Grooves | 116 | [-107.3, -16.4] |
+| Fars Sulcus | Grooves | 112 | [69.86, -64.06] |
+| Alexandria Sulcus | Grooves | 111 | [-137.56, -75.63] |
+
+### Triton (`triton`)
+
+| name | kind | size (km) | at [lon, lat] |
+| --- | --- | ---: | --- |
+| Xuuch | Crater | 14 | [62.45, -6.43] |
+| Yara | Crater | 11 | [54.74, -6.14] |
+| Cay | Crater | 11 | [54.73, -6.15] |
+| Unga | Crater | 9 | [40.03, -1.08] |
+| Abatos Planum | Plateau | 0 | [58, -21.5] |
+| Bubembe Regio | Region | 0 | [-25, 18] |
+| Cipango Planum | Plateau | 0 | [34, 11.5] |
+| Medamothi Planum | Plateau | 0 | [69, 3.5] |
+| Monad Regio | Region | 0 | [37, 20] |
+| Ryugu Planitia | Plain | 0 | [27, -5] |
+| Sipapu Planitia | Plain | 0 | [36, -4] |
+| Ruach Planitia | Plain | 0 | [24, 28] |
+| Uhlanga Regio | Region | 0 | [-3, -37] |
+| Tuonela Planitia | Plain | 0 | [14.5, 34] |
+| Ravgga | Crater | 0 | [71.5, -3] |
+| Mazomba | Crater | 0 | [63.5, -18.5] |
+| Kasyapa Cavus | Hollow | 0 | [-2, 7.5] |
+| Amarum | Crater | 0 | [24.5, 26] |
+| Andvari | Crater | 0 | [34, 20.5] |
+| Akupara Maculae | Dark spot | 0 | [63, -27.5] |
+| Bheki Cavus | Hollow | 0 | [-52, 16] |
+| Apep Cavus | Hollow | 0 | [-58.5, 20] |
+| Awib Dorsa | Ridge | 0 | [80, -7] |
+| Boynne Sulci | Grooves | 0 | [-10, -13] |
+| Hili | Plume | 0 | [35, -57] |
+
+### Pluto (`pluto`)
+
+| name | kind | size (km) | at [lon, lat] |
+| --- | --- | ---: | --- |
+| Belton Regio | Region | 3255 | [91.42, -9.21] |
+| Tombaugh Regio | Region | 2300 | [-176.78, 7.62] |
+| Vega Terra | Highland | 1614 | [85.49, 33.96] |
+| Sputnik Planitia | Plain | 1492 | [178.69, 19.51] |
+| Lowell Regio | Region | 1215 | [-22, 86] |
+| Harrington Regio | Region | 1213 | [-77.46, -7.05] |
+| Viking Terra | Highland | 1171 | [150.97, 12.34] |
+| Hayabusa Terra | Highland | 1115 | [-130.12, 46.07] |
+| Tartarus Dorsa | Ridge | 850 | [-126.91, 8.5] |
+| Voyager Terra | Highland | 843 | [153.52, 60.08] |
+| Venera Terra | Highland | 742 | [117.62, 56.89] |
+| Safronov Regio | Region | 740 | [-150.51, -13.36] |
+| Lemminkäinen Vallis | Valley | 726 | [-121.27, 87.42] |
+| Virgil Fossae | Trough | 710 | [122.76, 5.23] |
+| Dumuzi Fossa | Trough | 619 | [127.9, 30.56] |
+| Inanna Fossa | Trough | 613 | [129.29, 33.05] |
+| Pioneer Terra | Highland | 598 | [-167.6, 56.58] |
+| Hermod Fossae | Trough | 592 | [119.34, -8.63] |
+| Djanggawul Fossae | Trough | 585 | [84.31, 41] |
+| Lunokhod Planitia | Plain | 557 | [109.57, 30.75] |
+| Piri Rupes | Scarp (a cliff) | 549 | [108.9, 27.13] |
+| Sleipnir Fossa | Trough | 508 | [-125.49, 23.7] |
+| Elcano Montes | Mountain | 488 | [143.7, -26.04] |
+| Rosetta Planitia | Plain | 480 | [157.22, -22.31] |
+| Väinämöinen Vallis | Valley | 438 | [70.81, 80.7] |
+
+### Charon (`charon`)
+
+| name | kind | size (km) | at [lon, lat] |
+| --- | --- | ---: | --- |
+| Neverland Regio | Region | 465 | [60, 85] |
+| McCaffrey Dorsum | Ridge | 420 | [-65.11, 74.28] |
+| Caleuche Chasma | Canyon | 400 | [-118.2, 72.5] |
+| Mandjet Chasma | Canyon | 385 | [-65.6, 4.8] |
+| Argo Chasma | Canyon | 355 | [80.4, 27.8] |
+| Dorothy | Crater | 261 | [40.58, 58.53] |
+| Butler Mons | Mountain | 91 | [38.74, -9.48] |
+| Pirx | Crater | 90 | [-103.7, 55.2] |
+| Clarke Montes | Mountain | 75 | [7.05, -5.12] |
+| Nemo | Crater | 44 | [-45.9, -15.7] |
+| Kubrick Mons | Mountain | 40 | [30.8, 3.6] |
+| Revati | Crater | 40 | [35.4, 20.7] |
+| Nasreddin | Crater | 30 | [-51.4, 25.5] |
+| Sadko | Crater | 28 | [-28.8, -16.1] |
+| Cora | Crater | 9 | [-8.28, 17.09] |
 
 ## Countries
 

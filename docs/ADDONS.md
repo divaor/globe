@@ -211,7 +211,7 @@ The object form adds the credit and, for sounds, the part to play:
 
 | field | type | meaning |
 |---|---|---|
-| `src` | string | one of the string forms above (not `@`) |
+| `src` | string | one of the string forms above; `"@name"` reuses a named media with this object's own `start`, `end`, `title` (its credit comes along) |
 | `by` | string | who made it (performer, photographer) |
 | `license` | string | "Public domain", "CC0", "CC BY 4.0", "CC BY-SA 3.0"… |
 | `page` | string | a page about it |
@@ -220,6 +220,8 @@ The object form adds the credit and, for sounds, the part to play:
 | `alt` | Text | a picture's description for screen readers |
 
 Credits are listed on the pack's page.
+
+**What can't be translated:** `facts` keys ("Symphonies"), GeoJSON property names and values, and ids. Write a fact that needs translating into `text`, and give a filter's areas `categories` with translated names (its `colorBy` property holds their ids).
 
 **Licensing rule:** share only what you made or what has a free licence, and always give `by` and `license` for others' work. "Found on Google" is not a licence.
 
@@ -304,7 +306,7 @@ The pack's catalogue: people, works, buildings, events, anything.
 | `cat` | category id | its category |
 | `tags` | list of words | free tags to choose items by (`"opera"`, `"piano"`) |
 | `icon` | emoji | |
-| `at` / `place` | point / place id | where it is or happened |
+| `at` / `place` | point / place id | where it is or happened (with `place`, the item is on the place's world; no need for `world`) |
 | `world` | world id | default `earth` |
 | `country` | alpha-3 | its country (for "Which country?" and decks) |
 | `date`, `end` | dates | when; a person's birth and death; a work's first and last year |
@@ -392,7 +394,7 @@ Each field:
 | `speed` | `hour`, `day`, `week`, `month`, `year`, `decade` | how fast time runs (per second); missing: paused |
 | `zoom` | number | how far out (smaller is farther) |
 
-Time in 3D starts from now.
+Time in 3D starts from now. With `follow`, the camera is on the Sun (it counts as visiting the Sun). When the next view is not a `space` one, the camera is freed and time goes back to now.
 
 **`sky`: the night sky:**
 
@@ -407,6 +409,8 @@ Time in 3D starts from now.
 | `ra`, `dec` | a direction in degrees, instead of a target |
 | `focus` | a constellation drawn alone |
 | `bare` | no names (quizzes) |
+
+A view's `filters` **replace** the filters on the map while the tour or quiz runs (the reader's own come back when it ends); a view without `filters` leaves them as they are.
 
 Moving between views is animated: the camera flies on the Earth and on each world. Going from one world to another, or to the sky, switches the view.
 
@@ -483,13 +487,14 @@ Without `options`, the app picks three plausible other years.
 - Default `km`: 500 on the Earth, the same share of the world elsewhere (266 km on Mars, 136 km on the Moon).
 - The map's names are hidden until the answer. Other worlds show no names or landing sites.
 - After the answer, a line shows how far the tap was.
+- Without a `view`, a tap question on the Earth starts where the camera is (after a question on Triton, facing wherever it was). Give it a `view` (a wide `at` and `zoom`) to start from a fair place. On another world, it starts from a random side.
 
 **order**: put 3–6 things in order of their `value`, lowest first.
 ```json
 { "type": "order", "q": "Who was born first?", "low": "Earliest", "high": "Latest",
   "things": [ { "text": "Bach", "value": 1685 }, { "text": "Mozart", "value": 1756 }, { "text": "Chopin", "value": 1810 } ] }
 ```
-Values must all differ.
+Values must all differ. A thing may have an `img` (a small picture on its button).
 
 ### "Guess the music", "Which constellation is this?", "Which world is this?"
 These are choice questions with a sound or a view:
@@ -542,7 +547,7 @@ With items in place, quizzes, dailies and decks can make questions themselves, n
 | `order` | "Put them in order of time, earliest first." | four items to order | `date` (4+) |
 | `fact:<key>` | "Which has more {fact}?" | two items | that fact as a number |
 
-Wrong choices come from other items of the query: give at least 4 different answers for 4 choices. The checker says when there are too few.
+Wrong choices come from the **other items of the same query** (`from`), not from all the pack's categories or eras: a question on music offers other pieces' eras, never a mission's. Give at least 4 different answers among those items for 4 choices; the checker says when there are too few.
 
 ---
 
@@ -560,6 +565,7 @@ The same questions for everyone on a day, new each day. Each is a line in **Toda
 
 | field | meaning |
 |---|---|
+| `name`, `desc`, `icon` | its line in Today and in the Quiz panel |
 | `count` | questions a day (default 5, at most 20) |
 | `quizzes` | the quizzes it draws from (default all the pack's) |
 | `generate` | more questions made from items (§9) |
@@ -628,7 +634,7 @@ It is the best way to tell a history: the spread of opera, a composer's travels,
 "stories": [
   {
     "id": "opera", "name": { "en": "The spread of opera", "es": "La expansión de la ópera" }, "icon": "🎭",
-    "summary": { "en": "From Florence to the world, 1600–1900", "es": "…" },
+    "summary": { "en": "From Florence to the world", "es": "De Florencia al mundo" },
     "start": "1600", "end": "1900",
     "sides": [
       { "id": "italian", "name": { "en": "Italian opera", "es": "Ópera italiana" }, "color": "#e03131" },
@@ -654,7 +660,7 @@ It is the best way to tell a history: the spread of opera, a composer's travels,
 
 | field | meaning |
 |---|---|
-| `start`, `end` | its span (dates) |
+| `start`, `end` | its span (dates; the list shows them, so the `summary` need not) |
 | `sides` | the sides, each with `id`, `name` and `color` (required) |
 | `at`, `zoom`, `world` | the first camera (default the first step's) |
 | `steps` | 1–300 steps, in date order |
@@ -729,6 +735,8 @@ Today's countries are a good stand-in for old realms in broad strokes. For histo
 - Reaching the last step counts the story as read (not when a tour shows the step). Each step on another world counts that world as visited.
 - Share gives a link `#addon-story=<pack id>.<story id>&step=<n>`. It opens on a device with the pack. With `&addon=<address>` too, it offers to install the pack first.
 
+**Steps on other worlds:** the step's pins, events and moves are drawn on its world (areas are Earth only).
+
 **Not supported:** times of day in dates. Reading aloud in Portuguese, French or German reads the English text, as in Mundora's own stories.
 
 ---
@@ -755,6 +763,7 @@ Countries to find one by one; each found one is coloured on the map, with 3, 2 o
 
 | field | meaning |
 |---|---|
+| `name`, `desc`, `icon` | its line in Fill the map |
 | `prompt` | the question, with `{name}` (default: "Where is {name}?" in the reader's language) |
 | `targets` | 1–1000 |
 
@@ -802,6 +811,8 @@ A card is mastered when it is right on three different days. Each deck appears i
     ] }
 ]
 ```
+
+A deck has `id`, `name`, and optionally `desc` and `icon` (its line in Master the world), then `cards` and/or `generate`.
 
 **A card:**
 
@@ -877,6 +888,7 @@ A filter shows something on the map, with its legend, and a card for what is tap
 
 | field | meaning |
 |---|---|
+| `name`, `desc`, `icon` | its card in the filters panel (and legend) |
 | `world` | the world it is on (default `earth`) |
 | `points` | each with `name`, `at`/`place`, and optionally `id`, `cat`, `icon`, `text`, `date`, `img`, `audio`, `link`, `item` (that item's card) |
 | `items` | an item query: its items with a place become points |
@@ -964,7 +976,7 @@ Badges earned by doing things with the pack. They are listed in Your progress un
 | `{"deck": "<id>", "mastered": 20}` | 20 cards of the deck mastered (`"all"`: the whole deck) |
 | `{"daily": 7}` | days of the pack's dailies played (counts) |
 | `{"streak": 5}` | days in a row (counts) |
-| `{"worlds": ["moon", "mars"]}` / `{"worlds": 5}` | these worlds (or this many) visited in the pack's tours, stories, quizzes and views |
+| `{"worlds": ["moon", "mars"]}` / `{"worlds": 5}` | these worlds (or this many) visited in the pack's tour stops, story steps, quiz questions and views: a view on a world, a tap question on it, and the body of a `space` view (the Sun, when following from it). The Earth, the sky and the galaxy don't count. |
 | `{"seen": "<points filter id>", "count": 10}` / `"count": "all"` | cards of a points filter opened (`"items"`: item cards) |
 | `{"plays": 20}` | quizzes, tours, stories and dailies of the pack finished (counts) |
 | `{"all": [ … ]}` / `{"any": [ … ]}` | several conditions |

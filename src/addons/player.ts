@@ -293,7 +293,8 @@ export class AddonPlayer {
       const n = picked.indexOf(k);
       const right = answered ? things.slice().sort((a, b) => a.value - b.value).indexOf(th) : -1;
       const b = h('button', { type: 'button', class: `pill quiz-opt addon-order-opt${n >= 0 ? ' on' : ''}${answered ? (right === n ? ' ok' : ' bad') : ''}`, 'data-addon-order': String(k) },
-        h('span', { class: 'addon-order-n' }, n >= 0 ? String(n + 1) : '·'), ` ${th.text}`, answered ? h('span', { class: 'muted small' }, ` · ${th.shown}`) : null) as HTMLButtonElement;
+        h('span', { class: 'addon-order-n' }, n >= 0 ? String(n + 1) : '·'),
+        th.img && this.quiz ? h('img', { class: 'addon-order-img', src: this.quiz.live.media.url(th.img, 120) ?? '', alt: '' }) : null, ` ${th.text}`, answered ? h('span', { class: 'muted small' }, ` · ${th.shown}`) : null) as HTMLButtonElement;
       if (!answered) b.addEventListener('click', () => {
         const at = picked.indexOf(k);
         cur.picked = at >= 0 ? picked.filter((x) => x !== k) : [...picked, k];
