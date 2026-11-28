@@ -117,13 +117,16 @@ uniform vec3 u_sun;
 uniform int u_shade;      // darken the night side
 // Detail mosaic: tiles x0..x0+nx-1, y0..y0+ny-1 of web-map zoom z (n = 2^z tiles across the world).
 uniform int u_dmode;      // 0 none, 1 picture, 2 shaded relief from heights, 3 elevation colours from heights,
-                          // 4 a sharper copy of the same picture (with its transparency) over the area it covers
+                          // 4 the map's tiles (v0.57.0): a sharper copy of the same picture, with its transparency,
+                          //   in an atlas of slots; where a tile is not in it, the base shows
+uniform sampler2D u_dslot;    // mode 4: for each tile of the block, its slot in the atlas (red + 256 × blue) and
+                              //   whether one holds it (green)
 uniform sampler2D u_det;
 uniform sampler2D u_dpal; // height -> colour (see heightU)
 uniform vec4 u_dbox;      // x0, y0, nx, ny
 uniform float u_dn;       // tiles round the world: 2^z (Mercator) or 2^(z+1) (a longitude/latitude grid)
 uniform int u_dgeo;       // 1: the tiles are a longitude/latitude grid (the other worlds), 0: Web Mercator
-uniform vec2 u_dsize;     // mosaic size in texels
+uniform vec2 u_dsize;     // mosaic size in texels (mode 4: the atlas's columns and rows of slots)
 uniform float u_zf;       // how much the shading exaggerates slopes
 out vec4 outColor;
 #define PI 3.141592653589793
@@ -177,10 +180,22 @@ void main() {
     float X = (lon / (2.0 * PI) + 0.5) * u_dn;
     float Y = u_dgeo == 1 ? (0.5 - lat / PI) * u_dn * 0.5 : (1.0 - log(tan(PI / 4.0 + latc / 2.0)) / PI) / 2.0 * u_dn;
     vec2 uv = vec2(mod(X - u_dbox.x, u_dn) / u_dbox.z, (Y - u_dbox.y) / u_dbox.w);
-    if (uv.x >= 0.0 && uv.x <= 1.0 && uv.y >= 0.0 && uv.y <= 1.0) {
-      if (u_dmode == 4) {
-        c = texture(u_det, uv);
-      } else if (u_dmode == 1) {
+    if (u_dmode == 4) {
+      // The block's tile under this point, the atlas slot that holds it (row by row), and the point inside it, kept
+      // half a texel from its edges so a slot never shows its neighbour's.
+      vec2 t = vec2(mod(X - u_dbox.x, u_dn), Y - u_dbox.y);
+      if (t.x < u_dbox.z && t.y >= 0.0 && t.y < u_dbox.w) {
+        ivec2 ti = ivec2(floor(t));
+        vec4 e = texelFetch(u_dslot, ti, 0);
+        if (e.g > 0.5) {
+          int i = int(e.r * 255.0 + 0.5) + 256 * int(e.b * 255.0 + 0.5);
+          int cols = int(u_dsize.x + 0.5);
+          vec2 f = clamp(t - floor(t), vec2(0.5 / 256.0), vec2(1.0 - 0.5 / 256.0));
+          c = textureLod(u_det, (vec2(float(i % cols), float(i / cols)) + f) / u_dsize, 0.0);
+        }
+      }
+    } else if (uv.x >= 0.0 && uv.x <= 1.0 && uv.y >= 0.0 && uv.y <= 1.0) {
+      if (u_dmode == 1) {
         vec4 dc = texture(u_det, uv);
         if (dc.a > 0.5) c = vec4(dc.rgb, 1.0);
       } else {
@@ -223,10 +238,14 @@ export interface RasterDetail {
   /** The tiles are a longitude/latitude grid (n columns, n/2 rows), not Web Mercator. */
   geo?: boolean;
   /**
-   * 1 picture, 2 shaded relief from heights, 3 elevation colours from heights, 4 a sharper copy of the draw's own
-   * picture (the map's close-up, v0.55.0: the whole colour and transparency come from it inside its box).
+   * 1 picture, 2 shaded relief from heights, 3 elevation colours from heights, 4 the map's tiles (v0.57.0): a sharper
+   * copy of the draw's own picture, its colour and transparency, wherever `index` says a tile is in the atlas.
    */
   mode: 1 | 2 | 3 | 4;
+  /** Mode 4: an nx × ny texture saying, for each tile of the block, which slot of the atlas holds it (if one does). */
+  index?: WebGLTexture;
+  /** Mode 4: the atlas's columns and rows of 256-texel slots. */
+  slots?: [number, number];
   /** Height palette (modes 2 and 3). */
   palette?: RasterPalette;
   /** Slope exaggeration of the shading. */
@@ -244,26 +263,38 @@ export interface RasterDraw {
 
 export class GLRaster {
   readonly gl: WebGL2RenderingContext;
-  private prog: WebGLProgram;
-  private vao: WebGLVertexArrayObject;
-  private buf: WebGLBuffer;
-  private ibuf: WebGLBuffer;
+  private prog!: WebGLProgram;
+  private vao!: WebGLVertexArrayObject;
+  private buf!: WebGLBuffer;
+  private ibuf!: WebGLBuffer;
   private count = 0;
   private meshKey = '';
   private loc: Record<string, WebGLUniformLocation | null> = {};
-  private dummyPal: RasterPalette;
+  private dummyPal!: RasterPalette;
   sun: [number, number, number] = [1, 0, 0];
 
   static create(canvas: HTMLCanvasElement): GLRaster | null {
     try {
       const gl = canvas.getContext('webgl2', { premultipliedAlpha: true, alpha: true, antialias: false, preserveDrawingBuffer: true });
       if (!gl) return null;
-      return new GLRaster(gl);
+      const r = new GLRaster(gl);
+      // The phone can take the GPU away (memory, the app in the background) and give it back (v0.57.0). Meanwhile
+      // nothing is drawn with it; given back, the program is built again and the owners make their textures again.
+      canvas.addEventListener('webglcontextlost', (e) => { e.preventDefault(); r.lost = true; r.onLost?.(); });
+      canvas.addEventListener('webglcontextrestored', () => {
+        try { r.setup(); r.lost = false; r.onRestored?.(); } catch (e) { console.warn('WebGL restore', e); }
+      });
+      return r;
     } catch (e) {
       console.warn('WebGL2 unavailable', e);
       return null;
     }
   }
+
+  /** The GPU was taken away: every texture is gone until `onRestored`. */
+  lost = false;
+  onLost?: () => void;
+  onRestored?: () => void;
 
   /** WebGL emulated on the CPU (no usable GPU): GPU motion would be slower than vectors there. */
   readonly software: boolean;
@@ -273,6 +304,13 @@ export class GLRaster {
     const dbg = gl.getExtension('WEBGL_debug_renderer_info');
     const name = String(dbg ? gl.getParameter(dbg.UNMASKED_RENDERER_WEBGL) : gl.getParameter(gl.RENDERER));
     this.software = /swiftshader|llvmpipe|softpipe|software|basic render/i.test(name);
+    this.setup();
+  }
+
+  /** The program, the mesh's buffers and the stand-in palette (again after the GPU is given back). */
+  private setup() {
+    const gl = this.gl;
+    this.meshKey = '';
     const sh = (type: number, src: string) => {
       const s = gl.createShader(type)!;
       gl.shaderSource(s, src); gl.compileShader(s);
@@ -287,7 +325,7 @@ export class GLRaster {
     if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) throw new Error(gl.getProgramInfoLog(prog) || 'link error');
     this.prog = prog;
     for (const n of ['u_pa', 'u_pb', 'u_t', 'u_fa', 'u_fb', 'u_zoom', 'u_translate', 'u_viewport', 'u_inv', 'u_clip',
-      'u_tex', 'u_pal', 'u_mode', 'u_opacity', 'u_sun', 'u_shade', 'u_dmode', 'u_det', 'u_dpal', 'u_dbox', 'u_dn', 'u_dgeo', 'u_dsize', 'u_zf']) this.loc[n] = gl.getUniformLocation(prog, n);
+      'u_tex', 'u_pal', 'u_mode', 'u_opacity', 'u_sun', 'u_shade', 'u_dmode', 'u_det', 'u_dpal', 'u_dbox', 'u_dn', 'u_dgeo', 'u_dsize', 'u_zf', 'u_dslot']) this.loc[n] = gl.getUniformLocation(prog, n);
     this.vao = gl.createVertexArray()!;
     this.buf = gl.createBuffer()!;
     this.ibuf = gl.createBuffer()!;
@@ -361,6 +399,44 @@ export class GLRaster {
     return { tex: into.tex, width: canvas.width, height: canvas.height };
   }
 
+  /** An empty RGBA texture of w × h for the map's tiles: no mipmaps, linear, its edges clamped (v0.57.0). */
+  atlas(w: number, h: number): WebGLTexture {
+    const gl = this.gl;
+    const tex = gl.createTexture()!;
+    gl.bindTexture(gl.TEXTURE_2D, tex);
+    gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, w, h, 0, gl.RGBA, gl.UNSIGNED_BYTE, null);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+    return tex;
+  }
+
+  /** A small RGBA texture of w × h made (or remade) from bytes, read texel by texel (no filtering). */
+  dataTexture(w: number, h: number, data: Uint8Array, into?: WebGLTexture | null): WebGLTexture {
+    const gl = this.gl;
+    const tex = into ?? gl.createTexture()!;
+    gl.bindTexture(gl.TEXTURE_2D, tex);
+    gl.pixelStorei(gl.UNPACK_ALIGNMENT, 1);
+    gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, w, h, 0, gl.RGBA, gl.UNSIGNED_BYTE, data);
+    gl.pixelStorei(gl.UNPACK_ALIGNMENT, 4);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.NEAREST);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.NEAREST);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+    return tex;
+  }
+
+  /** Puts a picture (a tile) into a texture at x, y. */
+  put(tex: WebGLTexture, x: number, y: number, img: TexImageSource) {
+    const gl = this.gl;
+    gl.bindTexture(gl.TEXTURE_2D, tex);
+    gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, false);
+    gl.texSubImage2D(gl.TEXTURE_2D, 0, x, y, gl.RGBA, gl.UNSIGNED_BYTE, img);
+  }
+
+  free(tex: WebGLTexture | null | undefined) { if (tex) this.gl.deleteTexture(tex); }
+
   get maxTextureSize(): number { return this.gl.getParameter(this.gl.MAX_TEXTURE_SIZE) as number; }
 
   async load(url: string): Promise<RasterTexture> {
@@ -426,6 +502,7 @@ export class GLRaster {
 
   render(view: View, draws: RasterDraw[]) {
     const gl = this.gl;
+    if (this.lost) return;
     const W = Math.round(view.w * view.dpr), H = Math.round(view.h * view.dpr);
     if (gl.canvas.width !== W || gl.canvas.height !== H) { gl.canvas.width = W; gl.canvas.height = H; }
     gl.viewport(0, 0, W, H);
@@ -460,6 +537,7 @@ export class GLRaster {
     gl.uniform1i(L.u_pal, 1);
     gl.uniform1i(L.u_det, 2);
     gl.uniform1i(L.u_dpal, 3);
+    gl.uniform1i(L.u_dslot, 4);
     for (const d of draws) {
       gl.activeTexture(gl.TEXTURE0);
       gl.bindTexture(gl.TEXTURE_2D, d.texture.tex);
@@ -472,11 +550,14 @@ export class GLRaster {
       gl.bindTexture(gl.TEXTURE_2D, det ? det.tex : this.dummyPal.tex);
       gl.activeTexture(gl.TEXTURE3);
       gl.bindTexture(gl.TEXTURE_2D, (det?.palette ?? this.dummyPal).tex);
+      gl.activeTexture(gl.TEXTURE4);
+      gl.bindTexture(gl.TEXTURE_2D, det?.index ?? this.dummyPal.tex);
       if (det) {
         gl.uniform4f(L.u_dbox, det.x0, det.y0, det.nx, det.ny);
         gl.uniform1f(L.u_dn, det.n);
         gl.uniform1i(L.u_dgeo, det.geo ? 1 : 0);
-        gl.uniform2f(L.u_dsize, det.nx * 256, det.ny * 256);
+        if (det.mode === 4) gl.uniform2f(L.u_dsize, det.slots![0], det.slots![1]);
+        else gl.uniform2f(L.u_dsize, det.nx * 256, det.ny * 256);
         gl.uniform1f(L.u_zf, det.zf);
       }
       gl.uniform1i(L.u_mode, d.mode ?? 0);
