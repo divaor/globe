@@ -3,6 +3,7 @@
 // ('atlas-addons:progress': in the backup, and in the apps' own copy of the data), by pack id, so removing a pack and
 // installing it again keeps what was earned.
 import type { Achievement, Condition, Pack, WorldId } from './format';
+import { pickItems } from './questions';
 
 export interface PackProgress {
   quizzes: Record<string, { plays: number; best: number; n: number; perfect: number; scores: number[] }>;
@@ -124,7 +125,11 @@ export function measure(pack: Pack, c: Condition, p = packProgress(pack.id), goa
     const have = (p.seen[c.seen] ?? []).length;
     if (c.count === 'all') {
       const f = pack.filters?.find((x) => x.id === c.seen);
-      return { have, goal: Math.max(1, c.seen === 'items' ? pack.items?.length ?? 0 : f?.points?.length ?? 0) };
+      // A points filter's pins: its own points, and the items it picks (on its world, with a place) not pinned already.
+      const pinned = new Set((f?.points ?? []).map((pt) => pt.item).filter(Boolean));
+      const world = f?.world ?? 'earth';
+      const picked = f?.items ? pickItems(pack, f.items).filter((it) => (it.at || it.place) && !pinned.has(it.id) && (it.world ?? (it.place ? pack.places?.find((pl) => pl.id === it.place)?.world : null) ?? 'earth') === world).length : 0;
+      return { have, goal: Math.max(1, c.seen === 'items' ? pack.items?.length ?? 0 : (f?.points?.length ?? 0) + picked) };
     }
     return { have, goal: g(c.count ?? 1) };
   }
