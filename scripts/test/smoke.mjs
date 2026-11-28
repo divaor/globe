@@ -136,7 +136,8 @@ async function open(opts, hash, via = browser) {
   await ctx.close();
 }
 
-// 4. Motion: lighter frames while moving, GPU world texture when forced on, sharp again after.
+// 4. Motion: frames from the GPU world texture while moving, at full resolution (v0.57.0); frames drawn as vectors
+// (GPU motion off) lighter while moving; sharp again after.
 {
   const { page, errors, ctx } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=20,15,1.3&lang=en');
   const r = await page.evaluate(async () => {
@@ -146,14 +147,21 @@ async function open(opts, hash, via = browser) {
     Object.defineProperty(ren.gl, 'software', { value: false, configurable: true });
     ren.requestRender();
     await new Promise((res) => setTimeout(res, 500));
-    ren.moving = true; ren.view.lon += 1; ren.requestRender();
-    await frames();
+    ren.moving = true;
+    for (let i = 0; i < 4; i++) { ren.view.lon += 1; ren.requestRender(); await frames(); }
     const moving = { dpr: ren.view.dpr, gpu: ren.gpuFrame, lod: ren.lod };
     ren.moving = false; ren.requestRender();
     await new Promise((res) => setTimeout(res, 600));
-    return { full, moving, after: { dpr: ren.view.dpr, gpu: ren.gpuFrame } };
+    ren.settings.gpuMotion = false;
+    ren.moving = true;
+    for (let i = 0; i < 4; i++) { ren.view.lon += 1; ren.requestRender(); await frames(); }
+    const vectors = { dpr: ren.view.dpr, gpu: ren.gpuFrame };
+    ren.moving = false; ren.settings.gpuMotion = true; ren.requestRender();
+    await new Promise((res) => setTimeout(res, 600));
+    return { full, moving, vectors, after: { dpr: ren.view.dpr, gpu: ren.gpuFrame } };
   });
-  check(r.moving.dpr < r.full && r.after.dpr === r.full, `fewer pixels while moving (${r.full} -> ${r.moving.dpr} -> ${r.after.dpr})`);
+  check(r.moving.gpu && r.moving.dpr === r.full && !r.vectors.gpu && r.vectors.dpr < r.full && r.after.dpr === r.full,
+    `while moving, frames from the GPU at full resolution (×${r.moving.dpr}), frames drawn as vectors with fewer pixels (×${r.vectors.dpr}); ×${r.after.dpr} again when still`);
   check(r.moving.gpu && !r.after.gpu, `GPU world texture while moving, vectors when still (${r.moving.gpu} / ${r.after.gpu})`);
   check(!errors.length, `no page errors in motion${errors.length ? ': ' + errors.join(' | ') : ''}`);
   await ctx.close();
@@ -7780,11 +7788,12 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await sn.ctx.close();
 }
 
-// 67. Zoomed in, the map moves on the GPU too (v0.55.0). Past web zoom 3.6 the world textures are too coarse, and each
-// moving frame was drawn as vectors (Regional languages over Central Asia: a few frames a second on a fast phone). Now
-// a close-up of the area around the view is painted after a stop (in strips, in idle time) and the GPU moves it: a
-// moving frame there comes from the GPU with the still frame's colours. A move far out of the area falls back to
-// vectors and paints a new close-up; zoomed well in, the same; zoomed out, the world texture again; still, vectors.
+// 67. Zoomed in, the map moves on the GPU from tiles (v0.57.0; close-ups from v0.55.0 to v0.56.1). Past the world
+// textures' sharpness, the moving map's picture is a grid of tiles painted at the screen's sharpness and kept: after a
+// stop they are painted in idle time (the view and a margin), and a moving frame comes from the GPU with the still
+// frame's colours, at the screen's full resolution (moving frames from the GPU are no longer drawn at a lower one). A
+// move far off them draws vectors at once (the switch Always on the GPU is off) while the missing tiles are painted, a
+// tile between frames, then the GPU again; zoomed well in, the same; zoomed out, the world texture; still, vectors.
 {
   const { page, errors, ctx } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political,regional-languages&c=66,38,5&lang=en');
   await page.waitForFunction(() => window.atlas?.app.layers.find((l) => l.def.id === 'regional-languages')?.ready, null, { timeout: 60000 }).catch(() => {});
@@ -7795,6 +7804,7 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
     // This browser draws WebGL without a GPU; the phones' path is the one checked here.
     Object.defineProperty(ren.gl, 'software', { value: false, configurable: true });
     const wait = (ms) => new Promise((res) => setTimeout(res, ms));
+    const frame = () => new Promise((res) => requestAnimationFrame(() => requestAnimationFrame(res)));
     // The mean colour of a small square around a place (solid regions: Iran, Turkmenistan, Russia, Balochistan).
     const px = (lon, lat) => {
       const p = v.project(lon, lat);
@@ -7804,45 +7814,49 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
       return m;
     };
     const pts = [[55, 32], [58.5, 39.5], [80, 60], [65, 27.5]];
-    ren.requestRender();
-    for (let i = 0; i < 80 && !(ren['close'].over.fit && !ren['close'].over.job); i++) { ren.requestRender(); await wait(100); }
-    const painted = !!ren['close'].over.fit;
+    const st = () => ren['tiles'].over?.stats();
+    const full = () => { const s = st(); return !!s?.block && s.exact === s.block.nx * s.block.ny; };
+    for (let i = 0; i < 100 && !full(); i++) { ren.requestRender(); await wait(100); }
+    const painted = st();
     const still = pts.map(([a, b]) => px(a, b));
     ren.moving = true;
-    for (let i = 0; i < 30 && !ren.gpuFrame; i++) { ren.requestRender(); await wait(100); }
-    const gpu = ren.gpuFrame, wz = v.webZoom;
+    for (let i = 0; i < 30 && !ren.gpuFrame; i++) { ren.requestRender(); await frame(); }
+    for (let i = 0; i < 5; i++) { ren.requestRender(); await frame(); }
+    const gpu = ren.gpuFrame, wz = v.webZoom, dpr = v.dpr, z = st().block.z;
     const moving = pts.map(([a, b]) => px(a, b));
-    // Far off the area: vectors at once, then a new close-up.
-    v.panBy(900, 0); ren.requestRender(); await wait(40);
+    // Far off the tiles: vectors at once, then (a tile between frames) the GPU again.
+    v.panBy(1500, 300); ren.requestRender(); await frame();
     const farAtOnce = ren.gpuFrame;
-    for (let i = 0; i < 60 && !ren.gpuFrame; i++) { ren.requestRender(); await wait(100); }
+    let farFrames = 0;
+    for (; farFrames < 300 && !ren.gpuFrame; farFrames++) { ren.requestRender(); await frame(); }
     const farLater = ren.gpuFrame;
-    // Three times closer: too blurry, painted again.
-    v.zoomAt(3, v.w / 2, v.h / 2); ren.requestRender(); await wait(40);
-    const inAtOnce = ren.gpuFrame;
-    for (let i = 0; i < 60 && !ren.gpuFrame; i++) { ren.requestRender(); await wait(100); }
+    // Three times closer: tiles of a finer level, the same.
+    v.zoomAt(3, v.w / 2, v.h / 2); ren.requestRender(); await frame();
+    const inAtOnce = ren.gpuFrame, zIn = st().block.z;
+    let inFrames = 0;
+    for (; inFrames < 300 && !ren.gpuFrame; inFrames++) { ren.requestRender(); await frame(); }
     const inLater = ren.gpuFrame;
     // Zoomed out: the world texture.
-    v.zoomAt(1 / 8, v.w / 2, v.h / 2); ren.requestRender(); await wait(300);
-    const out = { gpu: ren.gpuFrame, wz: v.webZoom };
+    v.zoomAt(1 / 12, v.w / 2, v.h / 2); ren.requestRender(); await wait(300);
+    const out = { gpu: ren.gpuFrame, wz: v.webZoom, tiles: !!ren['tileWork'] };
     ren.moving = false; ren.requestRender(); await wait(600);
-    return { painted, gpu, wz, still, moving, farAtOnce, farLater, inAtOnce, inLater, out, stillAfter: ren.gpuFrame };
+    return { painted, gpu, wz, dpr, z, still, moving, farAtOnce, farLater, farFrames, inAtOnce, inLater, inFrames, zIn, out, stillAfter: ren.gpuFrame, fullDpr: ren['fullDpr'] };
   });
   const worst = Math.max(...r.still.map((s, i) => Math.hypot(...s.map((x, k) => x - r.moving[i][k]))));
-  check(r.painted && r.gpu && r.wz >= 3.6 && worst < 40,
-    `zoomed in (web zoom ${r.wz.toFixed(1)}) on Regional languages, a close-up is painted after the stop and the map moves on the GPU with the still frame's colours (largest difference ${Math.round(worst)})`);
-  check(!r.farAtOnce && r.farLater && !r.inAtOnce && r.inLater && r.out.gpu && r.out.wz < 3.6 && !r.stillAfter,
-    `a move far out of the close-up, or well past its sharpness, draws vectors until a new one is painted, then the GPU again; zoomed out (${r.out.wz.toFixed(1)}) the world texture; still, vectors`);
-  check(!errors.length, `no page errors with close-ups${errors.length ? ': ' + errors.join(' | ') : ''}`);
+  check(r.painted?.exact > 20 && r.gpu && r.dpr === r.fullDpr && worst < 40,
+    `zoomed in (web zoom ${r.wz.toFixed(1)}) on Regional languages, ${r.painted?.exact} tiles of level ${r.z} are painted after the stop and the map moves on the GPU at full resolution (×${r.dpr}) with the still frame's colours (largest difference ${Math.round(worst)})`);
+  check(!r.farAtOnce && r.farLater && !r.inAtOnce && r.inLater && r.zIn > r.z && r.out.gpu && !r.out.tiles && !r.stillAfter,
+    `a move far off the tiles, or three times closer (level ${r.zIn}), draws vectors until its tiles are painted between frames (${r.farFrames} and ${r.inFrames} frames), then the GPU again; zoomed out (${r.out.wz.toFixed(1)}) the world texture; still, vectors`);
+  check(!errors.length, `no page errors with tiles${errors.length ? ': ' + errors.join(' | ') : ''}`);
   await ctx.close();
 }
 
-// 68. Always on the GPU while the Earth moves (v0.56.0, Settings, off unless turned on). Zoomed in, a moving frame fell
-// back to vectors whenever the close-up didn't cover the view, and painting a new one mid-move held frames up. With
-// the switch on, a move far off the close-up stays on the GPU at once (the close-up where it reaches, the world texture
-// around it), nothing is painted until the map stops, and then a close-up for where it stopped. Six more filters are
-// painted into the world textures (landforms, climate zones, vegetation zones, time zones, plates, animal realms),
-// so they move on the GPU too, with the still frame's colours.
+// 68. Always on the GPU while the Earth moves (v0.56.0, Settings, off unless turned on). With the switch on, a moving frame
+// zoomed in never falls back to vectors: where a tile is not painted yet, the world texture shows (v0.57.0: never the
+// sea's colour, as the corners of an old close-up could), and the tiles fill in while it moves, a tile between frames.
+// Checked frame by frame against vectors on a long pan and a pinch in and out. Six more filters are painted into the
+// world textures (landforms, climate zones, vegetation zones, time zones, plates, animal realms), so they move on the
+// GPU too, with the still frame's colours.
 {
   const { page, errors, ctx } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political,regional-languages&c=66,38,5&lang=en');
   const F = (fn, arg) => page.evaluate(fn, arg);
@@ -7866,31 +7880,43 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
     ren.settings.graticule = false;
     Object.defineProperty(ren.gl, 'software', { value: false, configurable: true });
     const wait = (ms) => new Promise((res) => setTimeout(res, ms));
-    const c = ren['close'].over;
-    for (let i = 0; i < 80 && !(c.fit && !c.job); i++) { ren.requestRender(); await wait(100); }
-    const first = c.fit;
-    ren.moving = true;
-    for (let i = 0; i < 30 && !ren.gpuFrame; i++) { ren.requestRender(); await wait(100); }
-    const gpu0 = ren.gpuFrame;
-    // Far off the close-up, then three times closer: on the GPU at once, for every frame, and nothing painted.
+    const frame = () => new Promise((res) => requestAnimationFrame(() => requestAnimationFrame(res)));
+    const st = () => ren['tiles'].over?.stats();
+    for (let i = 0; i < 100 && !(st()?.block && st().exact === st().block.nx * st().block.ny); i++) { ren.requestRender(); await wait(100); }
+    const fg = document.getElementById('fg').getContext('2d', { willReadFrequently: true });
+    const alphas = () => { const W = fg.canvas.width, H = fg.canvas.height, d = fg.getImageData(0, 0, W, H).data, out = []; for (let y = 6; y < H; y += 14) for (let x = 6; x < W; x += 14) out.push(d[(y * W + x) * 4 + 3]); return out; };
+    // Each frame on the GPU, against the same view drawn as vectors: no see-through point where the vectors have land.
     const frames = [];
-    v.panBy(900, 0); ren.requestRender(); await wait(40); frames.push(ren.gpuFrame);
-    for (let i = 0; i < 8; i++) { v.panBy(30, 10); ren.requestRender(); await wait(60); frames.push(ren.gpuFrame); }
-    v.zoomAt(3, v.w / 2, v.h / 2); ren.requestRender(); await wait(40); frames.push(ren.gpuFrame);
-    for (let i = 0; i < 8; i++) { v.panBy(-20, 5); ren.requestRender(); await wait(60); frames.push(ren.gpuFrame); }
-    await wait(600);
-    const paintedMoving = c.fit !== first || !!c.job || !!c.timer;
+    const step = async () => {
+      ren.requestRender(); await frame();
+      const gpu = ren.gpuFrame, a = alphas(), s = st();
+      // The same view as the still map draws it (moving vector frames use coarser coastlines).
+      ren.moving = false; ren.requestRender(); await frame();
+      const b = alphas();
+      ren.moving = true;
+      let holes = 0;
+      for (let i = 0; i < a.length; i++) if (b[i] > 200 && a[i] < 40) holes++;
+      frames.push({ gpu, holes, exact: s?.exact ?? 0, z: s?.block?.z });
+    };
+    ren.moving = true;
+    for (let i = 0; i < 24; i++) { v.panBy(-70, 10); await step(); }
+    for (let i = 0; i < 6; i++) { v.zoomAt(1.3, v.w / 2, v.h / 2); await step(); }
+    for (let i = 0; i < 8; i++) { v.zoomAt(0.75, v.w / 2, v.h / 2); await step(); }
     const wz = v.webZoom;
-    // Stopped: a still frame of vectors, then a close-up of where it stopped.
-    ren.moving = false; ren.requestRender(); await wait(300);
+    // Stopped: a still frame of vectors, and the tiles of where it stopped painted in idle time.
+    ren.moving = false; ren.requestRender();
+    for (let i = 0; i < 30 && ren.gpuFrame; i++) await wait(100);
     const still = ren.gpuFrame;
-    for (let i = 0; i < 80 && !(c.fit !== first && !c.job); i++) { ren.requestRender(); await wait(100); }
-    const covers = !!c.fit && c.fit !== first && ren['closeCovers'](c.fit);
-    return { gpu0, frames, paintedMoving, wz, still, covers };
+    for (let i = 0; i < 200 && !(st()?.block && st().exact === st().block.nx * st().block.ny); i++) await wait(100);
+    const after = st();
+    return { frames, wz, still, after: { exact: after?.exact, n: after?.block ? after.block.nx * after.block.ny : 0 } };
   });
-  check(r.gpu0 && r.frames.every(Boolean) && !r.paintedMoving && r.wz >= 3.6,
-    `zoomed in (web zoom ${r.wz.toFixed(1)}), a move far off the close-up and three times closer stays on the GPU in every frame (${r.frames.filter(Boolean).length}/${r.frames.length}), with nothing painted while it moves`);
-  check(!r.still && r.covers, 'when the map stops: a still frame of vectors, then a close-up of where it stopped');
+  const filledWhileMoving = r.frames.slice(1, 24).some((f, i) => f.exact > r.frames[i].exact);
+  // (A tiny island can be missing for a moment where a tile is not painted yet and the world texture shows: a few of
+  // the ~7,000 points looked at.)
+  check(r.frames.every((f) => f.gpu) && r.frames.every((f) => f.holes <= 5) && filledWhileMoving,
+    `zoomed in, a long pan and a pinch in and out stay on the GPU in every frame (${r.frames.filter((f) => f.gpu).length}/${r.frames.length}) with no part of the land see-through against the still map (worst ${Math.max(...r.frames.map((f) => f.holes))} points), the tiles filling in while it moves (levels ${[...new Set(r.frames.map((f) => f.z))].join(', ')})`);
+  check(!r.still && r.after.exact === r.after.n && r.after.n > 0, `when the map stops: a still frame of vectors, and the tiles of where it stopped painted (${r.after.exact} of ${r.after.n})`);
   // The six filters newly painted into the world textures move on the GPU with the still frame's colours.
   const fills = {};
   for (const id of ['landforms', 'koppen', 'vegetation', 'timezones', 'plates', 'realms']) {

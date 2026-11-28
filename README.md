@@ -150,6 +150,21 @@ A backup made as Atlas Globe still opens.
   Climate zones (Köppen), Vegetation zones, Time zones, Tectonic plates and Animal realms (the climate ones also draw
   only the areas in view). Still drawn as vectors while moving: Flags on the map, National colours and Day and night,
   whose pictures depend on the view or the time.
+- **Map tiles: sharp and smooth while it moves (v0.57.0):** zoomed in, the moving map's picture on the GPU was one
+  close-up of the area around the view, painted mid-move in strips that held frames up, and soft (frames while moving
+  were drawn at half the screen's sharpness). Worse, with Always on the GPU an old close-up kept serving after the
+  map had left its area, and its picture was a longitude/latitude box of which only a round area was painted: past
+  it, parts of the map turned to the sea's colour for a moment, only the names left. Now the picture is a grid of
+  **tiles**, as online maps do: squares of a longitude/latitude grid, painted once at the screen's sharpness (up to
+  two pixels a CSS pixel) and kept (192 of them), the GPU drawing the block around the view from one atlas texture
+  (256 slots, 64 MB; 64 on a phone with little memory), with a small index saying which slot holds which tile, so a
+  tile keeps its slot while it stays near and a move only puts the new ones in. A tile is drawn straight from the
+  shapes' degrees (a plain scaling, no projection point by point), about 1 to 3 ms on a laptop. They are painted one
+  between frames while the map moves and in idle time when it stops, around the view for the next move; a missing
+  one first shows its parent's quarter (zooming in) or its four children (zooming out), and else the world texture
+  under it, never the sea. Moving frames from the GPU are now drawn at the screen's full resolution (frames drawn as
+  vectors still at fewer pixels). The GPU taken away by the phone and given back is now survived: vectors
+  meanwhile, then the map's pictures and the filters drawn with the GPU (rainfall, imagery) are made again.
 - **v0.56.1 (two quiz fixes from the phone test):** Which came first? stopped at Check: the round put its four moments
   on the map, and moments of deep time have no place, so nothing after Check happened (no marks, no Next). Now they are
   checked and marked as in Put them in order, and Next goes on. And States and provinces asked for a state with its

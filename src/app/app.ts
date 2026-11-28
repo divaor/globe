@@ -84,6 +84,19 @@ export class App {
 
   constructor(readonly root: HTMLElement, canvases: { bg: HTMLCanvasElement; gl: HTMLCanvasElement; fg: HTMLCanvasElement }) {
     this.renderer = new Renderer(this.data, canvases.bg, canvases.gl, canvases.fg);
+    // The GPU given back after the phone took it away (v0.57.0): the filters drawn with it (rainfall, imagery...) load
+    // their pictures again, and the Satellite style's.
+    this.renderer.onGlRestored = () => {
+      for (const l of [...this.layers]) {
+        if (l.def.kind !== 'raster') continue;
+        const spec = { opacity: l.opacity, options: { ...l.options } };
+        this.deactivate(l.def.id, false);
+        void this.activate(l.def.id, spec);
+      }
+      this.satelliteBase = null;
+      void this.syncBaseImagery();
+      this.emit('layers');
+    };
     setLayerContext({
       data: this.data, gl: this.renderer.gl, lang: () => this.lang,
       requestRender: () => this.renderer.requestRender(),

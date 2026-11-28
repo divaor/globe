@@ -7,6 +7,7 @@ import type { Feature, Geometry } from 'geojson';
 import { View } from './view';
 import { GLRaster, type RasterDetail, type RasterDraw, type RasterTexture } from './gl';
 import { paintWorld } from './worldtex';
+import { MapTiles, TILE, blockFor, tileLevel, type ScreenBox, type TileBlock } from './maptiles';
 import { LabelEngine } from './labels';
 import { bboxNear, loadJSON, shapesFrom, type BaseLevel, type DataStore, type LOD, type Line, type Shape } from '../data/store';
 import type { LayerInstance, RenderCtx } from '../layers/types';
@@ -28,9 +29,8 @@ export interface RenderSettings {
   /** While the map moves, let the GPU draw it from a pre-painted world texture. */
   gpuMotion: boolean;
   /**
-   * Always on the GPU while the Earth's map moves (v0.56.0): zoomed in, never back to vectors while a close-up is
-   * painted. The last close-up (sharp where it reaches) and the world texture (softer) serve until the map stops, and
-   * close-ups are only painted then, so painting never holds up a moving frame.
+   * Always on the GPU while the Earth's map moves (v0.56.0): zoomed in, never back to vectors while a tile is missing
+   * (v0.57.0: the world texture shows there until it is painted).
    */
   gpuAlways: boolean;
 }
@@ -39,13 +39,6 @@ interface Physical { lakes: Shape[]; rivers: Shape<{ sr: number }>[]; glaciers: 
 
 /** The two GPU world textures: under the data grids and over them (see Renderer.planWorld). */
 type WorldSlot = 'under' | 'over';
-/**
- * The area a close-up holds (see Renderer.closeFit): a cap of angular radius R (radians) around the view's middle,
- * as a longitude/latitude box (degrees) of W × H picture pixels, `scale` pixels a radian.
- */
-interface CloseFit { center: [number, number]; R: number; lonC: number; lonHalf: number; lat0: number; lat1: number; scale: number; W: number; H: number }
-/** From this web zoom, moving frames need a close-up: the world textures are too coarse there. */
-const CLOSE_FROM = 3.6;
 const RAD = Math.PI / 180;
 /** What one world texture holds, and the key that says when it must be repainted. */
 interface WorldPart { land: boolean; layers: LayerInstance[]; top: boolean; lakeFill: string | null; key: string }
@@ -77,6 +70,8 @@ export class Renderer {
   /** Where the map's canvas is on the page (to turn a page element's place into the map's px). */
   canvasRect(): DOMRect { return this.fgCanvas.getBoundingClientRect(); }
   readonly gl: GLRaster | null;
+  /** Called when the GPU is given back after being taken away: the filters drawn with it make their textures again. */
+  onGlRestored?: () => void;
   private bg: CanvasRenderingContext2D;
   private fg: CanvasRenderingContext2D;
   private fx: CanvasRenderingContext2D | null = null;
@@ -153,6 +148,21 @@ export class Renderer {
     this.fg = fgCanvas.getContext('2d')!;
     this.view.wake = () => this.requestRender();
     this.gl = GLRaster.create(glCanvas);
+    // The GPU taken away and given back (v0.57.0): vectors meanwhile; then the map's textures are made again (the
+    // filters' own, such as rainfall, by onGlRestored).
+    if (this.gl) {
+      const drop = () => {
+        for (const slot of ['under', 'over'] as const) {
+          this.world[slot] = { tex: null, key: '', wanted: '', timer: 0 };
+          this.tiles[slot]?.reset();
+          this.tiles[slot] = null;
+        }
+        this.motionGpu = false;
+        this.requestRender();
+      };
+      this.gl.onLost = drop;
+      this.gl.onRestored = () => { drop(); this.onGlRestored?.(); };
+    }
     glCanvas.style.display = 'none'; // offscreen target, composited into the map canvas
     this.path = geoPath(this.view.projection, this.fg);
     this.fxCanvas = document.getElementById('fx') as HTMLCanvasElement | null;
@@ -188,15 +198,18 @@ export class Renderer {
 
   /** Pixel ratio for frames drawn while the map moves (a quarter of the pixels on a 2x screen). */
   private motionDpr() { return Math.min(this.fullDpr, 1); }
+  /** Whether the last frame while the map moved came from the GPU (its frames are drawn at full sharpness). */
+  private motionGpu = false;
 
   /**
-   * While you drag, pinch or fly, frames are drawn at a lower pixel ratio (sharp text is not needed
-   * mid-motion and the fill rate drops 4x); the full resolution returns 180 ms after it stops.
+   * While you drag, pinch or fly, frames drawn as vectors are drawn at a lower pixel ratio (sharp text is not needed
+   * mid-motion and the fill rate drops 4x); the full resolution returns 180 ms after it stops. Frames from the GPU
+   * keep the full resolution (v0.57.0): for it a pixel more or less costs next to nothing, and they were soft.
    */
   private adaptResolution(now: number) {
     const moving = this.moving || this.view.animating;
     if (moving) this.lastMotion = now;
-    const want = this.settings.motionResolution && this.fullDpr > 1.2 && (moving || now - this.lastMotion < 180);
+    const want = this.settings.motionResolution && this.fullDpr > 1.2 && !this.motionGpu && (moving || now - this.lastMotion < 180);
     if (want !== this.lowRes) {
       this.lowRes = want;
       this.applySize(this.view.w, this.view.h, want ? this.motionDpr() : this.fullDpr);
@@ -375,115 +388,164 @@ export class Renderer {
     over: { tex: null, key: '', wanted: '', timer: 0 },
   };
   /**
-   * Close-ups (v0.55.0). Zoomed in, the world textures are too coarse, and every moving frame was drawn as vectors (a
-   * filter like Regional languages, with its stripes and provinces, at a few frames a second on a fast phone). A
-   * close-up is the same picture of the area around the view only, at the screen's sharpness (worldtex.ts), laid over
-   * the world texture on the GPU (gl.ts, detail mode 4). It is painted when the map stops, for the next move, or as
-   * soon as a move leaves its area or zooms well past its sharpness; until it is there, frames are vectors as before.
+   * Map tiles (v0.57.0, tiles.ts). Zoomed in, past the world textures' sharpness, the moving map's picture is a grid of
+   * tiles painted once at the screen's sharpness and kept, a tile at a time between frames, as online maps do (it
+   * replaces the close-ups of v0.55.0: one big picture of the area around the view, painted mid-move in strips that held
+   * frames up, and whose corners past the area painted held nothing, so with Always on the GPU parts of the map could
+   * turn to the sea's colour for a moment). A tile not painted yet shows its parent's quarter or the world texture.
    */
-  private close: Record<WorldSlot, {
-    tex: RasterTexture | null; key: string; part: string; fit: CloseFit | null; wanted: string; timer: number;
-    job: { y: number; fit: CloseFit } | null; canvas?: HTMLCanvasElement;
-  }> = {
-    under: { tex: null, key: '', part: '', fit: null, wanted: '', timer: 0, job: null },
-    over: { tex: null, key: '', part: '', fit: null, wanted: '', timer: 0, job: null },
-  };
+  private tiles: Record<WorldSlot, MapTiles | null> = { under: null, over: null };
+  /** What the next tiles are painted for (set by each frame that uses them), and the pending painting task. */
+  private tileWork: { parts: Partial<Record<WorldSlot, WorldPart>> } | null = null;
+  private tileTask = 0;
 
-  /** The area a close-up would hold for the view as it is: around it with a margin, at the moving map's sharpness. */
-  private closeFit(): CloseFit | null {
-    const v = this.view;
-    if (!this.gl || v.morphing) return null;
-    const [lonC, latC] = v.center();
-    const R = Math.min(Math.PI / 2 + 0.3, v.visibleRadius() * 1.3 + 0.04);
-    const Rd = R / RAD;
-    const lat0 = Math.max(-90, latC - Rd), lat1 = Math.min(90, latC + Rd);
-    const lonHalf = Math.abs(latC) + Rd >= 89.5 ? 180 : Math.min(180, Math.asin(Math.min(1, Math.sin(R) / Math.cos(latC * RAD))) / RAD + 0.5);
-    // One picture pixel per pixel of the moving map, within what the GPU and the phone's memory allow.
+  /** Tiles are painted at the screen's pixels, up to two a CSS pixel. */
+  private tileDpr() { return Math.max(1, Math.min(this.fullDpr, 2)); }
+
+  private tilesOf(slot: WorldSlot): MapTiles {
     const mem = (navigator as Navigator & { deviceMemory?: number }).deviceMemory;
-    const cap = Math.min(mem !== undefined && mem <= 4 ? 2048 : 4096, this.gl.maxTextureSize);
-    const spanX = 2 * lonHalf * RAD, spanY = (lat1 - lat0) * RAD;
-    let scale = v.pxPerRadian * this.motionDpr();
-    if (Math.max(spanX, spanY) * scale > cap) scale = cap / Math.max(spanX, spanY);
-    return { center: [lonC, latC], R, lonC, lonHalf, lat0, lat1, scale, W: Math.max(16, Math.round(spanX * scale)), H: Math.max(16, Math.round(spanY * scale)) };
+    // The tiles under a data grid (rainfall, the satellite picture), only land, get the small atlas.
+    const small = (mem !== undefined && mem <= 4) || this.gl!.maxTextureSize < 4096 || slot === 'under';
+    return this.tiles[slot] ??= new MapTiles(this.gl!, small ? 96 : 192, small);
   }
 
-  /** Whether a close-up still serves the view: the view inside its area, at about its sharpness. */
-  private closeCovers(fit: CloseFit): boolean {
-    const now = this.closeFit();
-    if (!now) return false;
-    const ratio = fit.scale / now.scale;
-    return ratio > 0.7 && ratio < 2.6 && geoDistance(now.center, fit.center) + this.view.visibleRadius() <= fit.R + 1e-3;
-  }
-
-  /** The level of detail and the lakes a close-up is painted with (as the still map's), and the states' lines. */
-  private closeContent() {
-    const v = this.view;
-    const lod: LOD = v.webZoom >= 5.3 && this.settings.quality !== 'low' ? '10m' : '50m';
+  /** The level of detail, the lakes and the states' lines a tile of level z is painted with (as the still map's). */
+  private tileContent(z: number) {
+    const wz = this.tileWebZoom(z);
+    const lod: LOD = wz >= 5.3 && this.settings.quality !== 'low' ? '10m' : '50m';
     const level = this.data.best(lod);
     const phys = (level.lod === '10m' ? this.physical['10m'] : null) ?? this.physical['50m'];
-    const rg = this.baseMap && !this.worldStyle && mapView.regions && v.webZoom >= 2.6 ? regions() : null;
-    return { level, lakes: phys?.lakes ?? [], regions: rg ? { lines: rg.lines, style: this.theme.region } : null };
+    const rg = this.baseMap && !this.worldStyle && mapView.regions && wz >= 2.6 ? regions() : null;
+    return { level, lakes: phys?.lakes ?? [], regions: rg ? { lines: rg.lines, style: this.theme.region } : null, wz };
   }
 
-  /** What a close-up of this part holds, as a key: the part's own, the level of detail, the lakes and the states. */
-  private closeKey(p: WorldPart): string {
-    const c = this.closeContent();
-    return `${p.key}#${c.level.lod}#${c.lakes.length}#${c.regions ? `R${c.regions.lines.length}${this.theme.region}` : ''}`;
+  /** The web zoom at which a tile of level z is shown one tile pixel to a screen pixel. */
+  private tileWebZoom(z: number) {
+    const pxPerRadian = (TILE * 2 ** z) / Math.PI / this.tileDpr();
+    return Math.log2((2 * Math.PI * pxPerRadian) / 256);
   }
 
   /**
-   * Paints and uploads a close-up of the view as it will be then: soon after a stop, in the page's idle time; at once
-   * mid-move. It is painted in strips of 256 rows, each in a task of its own, so a touch waits at most for one strip.
-   * Always on the GPU (settings.gpuAlways), a strip waits while the map moves, and one for a place the map has left
-   * since is painted again for where it is.
+   * What the screen shows, in degrees, from points round its edges (a pole on screen: every longitude; the globe's
+   * edge on screen: a cap of the view's radius around its middle, as before).
    */
-  private scheduleClose(slot: WorldSlot, p: WorldPart, key: string, delay: number) {
-    const c = this.close[slot];
-    if (c.wanted === key && (c.timer || (c.job && this.closeCovers(c.job.fit)))) return;
-    c.wanted = key;
-    clearTimeout(c.timer);
-    c.job = null;
-    const later = (f: () => void) => (delay > 100 && 'requestIdleCallback' in window ? window.requestIdleCallback(f, { timeout: 300 }) : window.setTimeout(f, 0));
-    c.timer = window.setTimeout(() => {
-      c.timer = 0;
-      const fit = this.closeFit();
-      if (!this.gl || !this.lastRc || !fit || c.wanted !== key) return;
-      const v = this.view, rc = this.lastRc, theme = this.theme, highlight = this.highlight;
-      const content = this.closeContent();
-      const cv = c.canvas ?? (c.canvas = document.createElement('canvas'));
-      if (cv.width !== fit.W || cv.height !== fit.H) { cv.width = fit.W; cv.height = fit.H; }
-      const area = {
-        center: fit.center, R: fit.R, lonC: fit.lonC, lat1: fit.lat1, pxPerRadian: v.pxPerRadian, k: fit.scale / v.pxPerRadian, webZoom: v.webZoom,
-        borderWidth: theme.borderWidth * Math.max(0.6, Math.min(1.8, 0.55 + v.webZoom * 0.14)), regions: content.regions,
-      };
-      const job = { y: 0, fit };
-      c.job = job;
-      const strip = () => {
-        if (c.job !== job || c.wanted !== key || !this.gl) return;
-        if (this.settings.gpuAlways && (this.moving || this.view.animating)) { window.setTimeout(() => later(strip), 100); return; }
-        const y1 = Math.min(fit.H, job.y + 256);
-        paintWorld(cv, {
-          level: content.level, layers: p.layers, rc, theme, landBase: p.land, top: p.top, lakeFill: p.lakeFill,
-          highlight, lakes: content.lakes, area, rows: [job.y, y1],
-        });
-        job.y = y1;
-        if (job.y < fit.H) { later(strip); return; }
-        c.job = null;
-        c.tex = this.gl.upload(cv, c.tex);
-        c.key = key;
-        c.part = p.key;
-        c.fit = fit;
-        this.requestRender();
-      };
-      later(strip);
-    }, delay);
+  private screenBox(): ScreenBox {
+    const v = this.view, [lonC, latC] = v.center();
+    const cap = (): ScreenBox => {
+      const r = v.visibleRadius(), Rd = r / RAD;
+      const half = Math.abs(latC) + Rd >= 89.5 ? 180 : Math.min(180, Math.asin(Math.min(1, Math.sin(r) / Math.cos(latC * RAD))) / RAD);
+      return { w: lonC - half, e: lonC + half, s: latC - Rd, n: latC + Rd };
+    };
+    let w = 0, e = 0, s = 90, n = -90;
+    const N = 8;
+    for (let i = 0; i <= N; i++) for (const [x, y] of [[i / N, 0], [i / N, 1], [0, i / N], [1, i / N]]) {
+      const ll = v.projection.invert?.([x * v.w, v.mapTop + y * v.mapH]);
+      if (!ll || !isFinite(ll[0]) || !v.isVisible(ll[0], ll[1])) return cap();
+      const d = ((ll[0] - lonC + 540) % 360) - 180;
+      if (d < w) w = d; if (d > e) e = d;
+      if (ll[1] < s) s = ll[1]; if (ll[1] > n) n = ll[1];
+    }
+    const pole = (lat: number) => { const p = v.project(0, lat); return !!p && p[0] >= 0 && p[0] <= v.w && p[1] >= v.mapTop && p[1] <= v.mapTop + v.mapH; };
+    if (pole(90)) return { w: -180, e: 180, s, n: 90 };
+    if (pole(-90)) return { w: -180, e: 180, s: -90, n };
+    return { w: lonC + w, e: lonC + e, s, n };
   }
 
-  /** A close-up as a detail over its world texture: a longitude/latitude box of whole degrees (n = 360). */
-  private closeDetail(slot: WorldSlot): RasterDetail | null {
-    const c = this.close[slot], f = c.fit;
-    if (!c.tex || !f) return null;
-    return { tex: c.tex.tex, mode: 4, geo: true, n: 360, x0: f.lonC - f.lonHalf + 180, y0: 90 - f.lat1, nx: 2 * f.lonHalf, ny: f.lat1 - f.lat0, zf: 0 };
+  /** The screen as the last frame saw it (for the tiles' order and whether the ones on screen are all there). */
+  private screen: ScreenBox | null = null;
+
+  /** How near the screen a tile is: under 1 when it is on it (nearer its middle first), 1 and more when not. */
+  private tileNearness(z: number, x: number, y: number): number {
+    const D = 180 / 2 ** z, b = this.screen;
+    const c: [number, number] = [-180 + (x + 0.5) * D, 90 - (y + 0.5) * D];
+    const near = Math.min(0.99, geoDistance(c, this.view.center()) / Math.PI);
+    if (!b) return near;
+    const w = -180 + x * D, e = w + D, n = 90 - y * D, s = n - D;
+    if (n < b.s || s > b.n) return 1 + near;
+    if (b.e - b.w >= 360) return near;
+    // The tile's longitudes against the box's, a turn either way.
+    for (const k of [-360, 0, 360]) if (e + k >= b.w && w + k <= b.e) return near;
+    return 1 + near;
+  }
+
+  /** Paints tiles soon: one between frames while the map moves, as many as fit in idle time when it is still. */
+  private scheduleTiles() {
+    if (this.tileTask || !this.tileWork) return;
+    const moving = this.moving || this.view.animating;
+    const run = (deadline?: IdleDeadline) => {
+      this.tileTask = 0;
+      const work = this.tileWork;
+      if (!work || !this.gl || this.gl.lost || !this.lastRc) return;
+      const near = (z: number, x: number, y: number) => this.tileNearness(z, x, y);
+      let painted = 0, seen = false, more = false;
+      const t0 = performance.now();
+      for (;;) {
+        let next: { slot: WorldSlot; t: { x: number; y: number; d: number } } | null = null;
+        for (const slot of ['under', 'over'] as const) {
+          const p = work.parts[slot];
+          if (!p) continue;
+          const t = this.tilesOf(slot).todo(near)[0];
+          if (t && (!next || t.d < next.t.d)) next = { slot, t };
+        }
+        if (!next) break;
+        const busy = this.moving || this.view.animating;
+        // While the map moves, one tile between frames; still, until the idle time is used up.
+        if (painted && (busy || (deadline ? deadline.timeRemaining() < 6 : performance.now() - t0 > 12))) { more = true; break; }
+        this.paintTile(next.slot, work.parts[next.slot]!, next.t);
+        painted++;
+        if (next.t.d < 1) seen = true;
+      }
+      if (seen && (this.moving || this.view.animating)) this.requestRender();
+      if (more) this.scheduleTiles();
+    };
+    this.tileTask = moving || !('requestIdleCallback' in window) ? window.setTimeout(() => run(), 0) : window.requestIdleCallback(run, { timeout: 500 });
+  }
+
+  private paintTile(slot: WorldSlot, p: WorldPart, t: { x: number; y: number }) {
+    const tiles = this.tilesOf(slot), b = tiles.current;
+    if (!b || !this.lastRc) return;
+    const z = b.z, D = 180 / 2 ** z, k = this.tileDpr();
+    const content = this.tileContent(z);
+    const pxPerRadian = (TILE * 2 ** z) / Math.PI / k;
+    tiles.paint(t, (canvas) => paintWorld(canvas, {
+      level: content.level, layers: p.layers, rc: this.lastRc!, theme: this.theme, landBase: p.land, top: p.top, lakeFill: p.lakeFill,
+      highlight: this.highlight, lakes: content.lakes,
+      tile: {
+        lon0: -180 + t.x * D, lat1: 90 - t.y * D, deg: D, pxPerRadian, k, webZoom: content.wz,
+        borderWidth: this.theme.borderWidth * Math.max(0.6, Math.min(1.8, 0.55 + content.wz * 0.14)), regions: content.regions,
+      },
+    }), this.tileLod(z));
+  }
+
+  /** What a tile of level z is painted with now, as a key (a tile kept with less is painted again). */
+  private tileLod(z: number) {
+    const c = this.tileContent(z);
+    return `${c.level.lod}#${c.lakes.length}`;
+  }
+
+  /** What the tiles of a part show, as a key: the part's own and the states' lines. */
+  private tileKey(p: WorldPart) {
+    const rg = this.baseMap && !this.worldStyle && mapView.regions ? regions() : null;
+    return `${p.key}#${rg ? `R${rg.lines.length}${this.theme.region}` : ''}#${this.tileDpr()}`;
+  }
+
+  /** The block of tiles for the view (the one shown if it still holds the view, at about its sharpness). */
+  private tileBlock(tiles: MapTiles, zNeed: number): TileBlock | null {
+    const box = this.screen ?? this.screenBox();
+    const max = tiles.slotCount, cur = tiles.current;
+    if (cur && (cur.z === zNeed || cur.z === zNeed + 1)) {
+      const need = blockFor(cur.z, box, 0, max);
+      if (need) {
+        const NX = 2 ** (cur.z + 1);
+        const dx = (((need.x0 - cur.x0) % NX) + NX) % NX;
+        if (need.y0 >= cur.y0 && need.y0 + need.ny <= cur.y0 + cur.ny && (cur.nx >= NX || dx + need.nx <= cur.nx)) return cur;
+      }
+    }
+    for (let z = zNeed; z >= 0; z--) {
+      const b = blockFor(z, box, 1, max) ?? blockFor(z, box, 0, max);
+      if (b) return b;
+    }
+    return null;
   }
 
   /** Fill layers that can be baked: contiguous in the stack, coloured per country, not animated. */
@@ -661,10 +723,11 @@ export class Renderer {
 
     // GPU motion: while the map moves (zoomed out, where the textures are sharp enough), land, filter
     // colours, highlight, lakes and borders come from textures the GPU reprojects (see planWorld).
-    const plan = this.settings.gpuMotion && this.gl && !this.gl.software && this.baseMap ? this.planWorld(ready, landBase, opaqueBase) : null;
+    const plan = this.settings.gpuMotion && this.gl && !this.gl.software && !this.gl.lost && this.baseMap ? this.planWorld(ready, landBase, opaqueBase) : null;
     let gpu = false;
-    /** The close-ups each world texture is drawn with in a GPU frame. */
-    const closeUp: Record<WorldSlot, boolean> = { under: false, over: false };
+    /** The tiles each world texture is drawn with in a GPU frame (zoomed in). */
+    const detail: Record<WorldSlot, RasterDetail | null> = { under: null, over: null };
+    let tiled = false;
     if (plan) {
       let ready2 = true;
       for (const slot of ['under', 'over'] as const) {
@@ -675,29 +738,37 @@ export class Renderer {
         if (!w.tex || w.key !== p.key) ready2 = false;
       }
       const moving = this.moving || view.animating;
-      const always = this.settings.gpuAlways;
-      if (view.webZoom < CLOSE_FROM) gpu = moving && ready2;
-      else if (!view.morphing || always) {
-        // Zoomed in: the close-ups too, ready and covering the view (painted soon after a stop, at once mid-move).
-        // Always on the GPU: whatever close-up of the same content there is, the world texture around it, and new
-        // ones only once the map stops.
-        let covered = !view.morphing;
+      // Zoomed in past the world textures' sharpness: tiles (the level whose tiles match the screen's pixels).
+      const zNeed = tileLevel(view.pxPerRadian, this.tileDpr());
+      const worldW = this.worldCanvas?.width ?? 4096;
+      if (zNeed <= Math.log2(worldW / (2 * TILE))) gpu = moving && ready2;
+      else {
+        let covered = true;
+        this.screen = this.screenBox();
+        const parts: Partial<Record<WorldSlot, WorldPart>> = {};
         for (const slot of ['under', 'over'] as const) {
           const p = plan[slot];
           if (!p) continue;
-          const c = this.close[slot], key = this.closeKey(p);
-          // (Always on the GPU, one painted at another level of detail or before the lakes came will do.)
-          const exact = !!c.tex && !!c.fit && c.key === key;
-          closeUp[slot] = exact || (always && !!c.tex && !!c.fit && c.part === p.key);
-          if (exact && this.closeCovers(c.fit!)) continue;
-          covered = false;
-          if (!always || !moving) this.scheduleClose(slot, p, key, moving ? 90 : 250);
+          const tiles = this.tilesOf(slot);
+          tiles.setContent(this.tileKey(p));
+          const b = this.tileBlock(tiles, zNeed);
+          if (!b) { covered = false; continue; }
+          tiles.show(b, (z) => this.tileLod(z));
+          if (!tiles.covers((z, x, y) => this.tileNearness(z, x, y))) covered = false;
+          detail[slot] = tiles.detail();
+          parts[slot] = p;
         }
-        gpu = moving && ready2 && (covered || always);
+        this.tileWork = { parts };
+        this.scheduleTiles();
+        tiled = true;
+        // Always on the GPU: the world texture where a tile is missing; otherwise vectors until they are all there.
+        gpu = moving && ready2 && (covered || this.settings.gpuAlways);
       }
     }
+    if (!tiled) this.tileWork = null;
     this.gpuFrame = gpu;
-    if (!gpu) closeUp.under = closeUp.over = false;
+    if (this.moving || view.animating) this.motionGpu = gpu;
+    const tilesShown = gpu && tiled;
 
     if (landBase && !gpu) this.fillShapes(ctx, countries, th.land);
 
@@ -713,7 +784,7 @@ export class Renderer {
     };
     // In a GPU frame the fills are in the world textures: the 'under' one goes below every data
     // grid, the 'over' one above them all.
-    if (gpu && plan?.under) pending.push({ texture: this.world.under.tex!, opacity: 1, detail: closeUp.under ? this.closeDetail('under') : null });
+    if (gpu && plan?.under) pending.push({ texture: this.world.under.tex!, opacity: 1, detail: tilesShown ? detail.under : null });
     for (const l of ready) {
       if (l.def.kind === 'raster') {
         const d = l.def.raster?.(rc, l);
@@ -738,7 +809,7 @@ export class Renderer {
       }
       ctx.restore();
     }
-    if (gpu) pending.push({ texture: this.world.over.tex!, opacity: 1, detail: closeUp.over ? this.closeDetail('over') : null });
+    if (gpu) pending.push({ texture: this.world.over.tex!, opacity: 1, detail: tilesShown ? detail.over : null });
     flushRasters();
 
     // Highlight from the legend (dim everything else).
@@ -786,8 +857,8 @@ export class Renderer {
     ctx.strokeStyle = th.border; ctx.lineWidth = bw; ctx.stroke();
     }
 
-    // ---- states and provinces: thin dashed lines from country zoom on, fading in (in a close-up while it moves)
-    if (this.baseMap && !this.worldStyle && mapView.regions && !closeUp.over) {
+    // ---- states and provinces: thin dashed lines from country zoom on, fading in (in the tiles while it moves)
+    if (this.baseMap && !this.worldStyle && mapView.regions && !tilesShown) {
       const rg = regions();
       // The provinces (a large file) are read when the app is idle after the start (features.ts), or here if the map
       // zooms in before that.

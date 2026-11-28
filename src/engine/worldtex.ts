@@ -4,11 +4,13 @@
 // filling thousands of polygons on the CPU. The renderer uses it while the map moves and goes back
 // to sharp vectors as soon as it stops. With data grids (rainfall, imagery...) in the stack it is
 // painted in two parts, one under the grids (land) and one over them (lakes, borders...).
-// Zoomed in, the whole world at that sharpness would not fit on the GPU: a close-up (v0.55.0) is the same picture of
-// the area around the view only, at the screen's own sharpness, with the map's line widths, stripes, and states and
-// provinces (see Renderer.closeFit).
+// Zoomed in, the whole world at that sharpness would not fit on the GPU: the map is painted as tiles (v0.57.0, see
+// tiles.ts), squares of a longitude/latitude grid at the screen's own sharpness, with the map's line widths, stripes,
+// and states and provinces. A tile draws only what reaches it, straight from the shapes' degrees (no projection to
+// run point by point: it is a plain scaling), and the few shapes that wrap round a pole or across the date line with
+// d3 as before.
 import { geoEquirectangular, geoPath } from 'd3-geo';
-import { bboxNear, type BaseLevel, type Line, type Shape } from '../data/store';
+import type { BaseLevel, Line, Shape } from '../data/store';
 import type { LayerInstance, RenderCtx } from '../layers/types';
 import type { Theme } from '../app/theme';
 
@@ -22,51 +24,101 @@ export interface WorldPaint {
   lakeFill: string | null; // null: lake shores only (over satellite imagery)
   highlight: Set<string> | null;
   lakes: Shape[];
-  /** Only the area around the view, at the screen's sharpness (a close-up); the whole world when absent. */
-  area?: CloseArea;
-  /** Only these rows of the picture (a close-up is painted in strips, a few at a time, so a touch never waits long). */
-  rows?: [number, number];
+  /** One tile of the map (v0.57.0); the whole world when absent. */
+  tile?: TileArea;
 }
 
-/** The part of the world a close-up holds, and how it is drawn (see Renderer.closeFit). */
-export interface CloseArea {
-  /** The middle of the view (degrees) and the angular radius around it (radians) that the picture covers. */
-  center: [number, number];
-  R: number;
-  /** The longitude in the picture's middle, the latitudes of its top and bottom edges (degrees). */
-  lonC: number; lat1: number;
-  /** The map's own pixels per radian (CSS px), and picture pixels per map pixel. */
+/** The square of the world a tile holds, and how it is drawn (see tiles.ts). */
+export interface TileArea {
+  /** Its west and north edges and its side (degrees). */
+  lon0: number; lat1: number; deg: number;
+  /** The map's own pixels per radian at the tile's level (CSS px), and picture pixels per map pixel. */
   pxPerRadian: number; k: number;
   webZoom: number;
-  /** The still map's border width (CSS px). */
+  /** The still map's border width at that level (CSS px). */
   borderWidth: number;
   /** States and provinces (solid, as the moving map draws them); null when they are not shown. */
   regions: { lines: Line[]; style: string } | null;
+}
+
+type Pos = number[];
+/** A ring's (or line's) extent in degrees, and whether it jumps across the date line (or round a pole). */
+interface RingBox { w: number; s: number; e: number; n: number; wraps: boolean }
+const ringBoxes = new WeakMap<Pos[], RingBox>();
+function ringBox(r: Pos[]): RingBox {
+  let b = ringBoxes.get(r);
+  if (b) return b;
+  let w = 180, e = -180, s = 90, n = -90, wraps = false;
+  for (let i = 0; i < r.length; i++) {
+    const x = r[i][0], y = r[i][1];
+    if (x < w) w = x; if (x > e) e = x; if (y < s) s = y; if (y > n) n = y;
+    if (i && Math.abs(x - r[i - 1][0]) > 180) wraps = true;
+  }
+  b = { w, s, e, n, wraps };
+  ringBoxes.set(r, b);
+  return b;
+}
+
+/** Whether a shape's box (degrees, west > east across the date line) reaches a box. */
+function boxesMeet(b: Shape['bbox'], w: number, s: number, e: number, n: number): boolean {
+  if (b[3] < s || b[1] > n) return false;
+  return b[0] <= b[2] ? b[2] >= w && b[0] <= e : e >= b[0] || w <= b[2];
 }
 
 /** Paints the world into `canvas` (2:1, e.g. 4096×2048). */
 export function paintWorld(canvas: HTMLCanvasElement, o: WorldPaint) {
   const W = canvas.width, H = canvas.height;
   const ctx = canvas.getContext('2d')!;
-  const [y0, y1] = o.rows ?? [0, H];
   ctx.setTransform(1, 0, 0, 1, 0, 0);
-  ctx.clearRect(0, y0, W, y1 - y0);
+  ctx.clearRect(0, 0, W, H);
   ctx.save();
+  try { paint(ctx, W, H, o); } finally { ctx.restore(); }
+}
+
+function paint(ctx: CanvasRenderingContext2D, W: number, H: number, o: WorldPaint) {
   ctx.lineJoin = 'round'; ctx.lineCap = 'round';
-  const a = o.area;
-  // A close-up draws in the map's own pixels (k picture pixels each), so widths, stripes and dashes match the map's.
+  const a = o.tile;
+  // A tile draws in the map's own pixels (k picture pixels each), so widths, stripes and dashes match the map's.
   if (a) ctx.setTransform(a.k, 0, 0, a.k, 0, 0);
-  if (o.rows) { const k = a ? a.k : 1; ctx.beginPath(); ctx.rect(0, y0 / k, W / k, (y1 - y0) / k); ctx.clip(); }
-  // The latitudes of those rows (with a little room for line widths), for a close-up's strips.
-  const deg = a ? 180 / Math.PI / (a.pxPerRadian * a.k) : 0;
-  const north = a ? a.lat1 - (y0 - 8) * deg : 90, south = a ? a.lat1 - (y1 + 8) * deg : -90;
   const proj = a
-    ? geoEquirectangular().rotate([-a.lonC, 0]).scale(a.pxPerRadian).translate([W / a.k / 2, (a.lat1 * Math.PI / 180) * a.pxPerRadian])
-      .clipExtent([[-4, -4], [W / a.k + 4, H / a.k + 4]]).precision(0.3)
+    ? geoEquirectangular().rotate([-(a.lon0 + a.deg / 2), 0]).scale(a.pxPerRadian).translate([W / a.k / 2, (a.lat1 * Math.PI / 180) * a.pxPerRadian])
+      .clipExtent([[-8, -8], [W / a.k + 8, H / a.k + 8]]).precision(0.3)
     : geoEquirectangular().scale(W / (2 * Math.PI)).translate([W / 2, H / 2]).precision(0.3);
-  const path = geoPath(proj, ctx);
-  // A close-up only draws what is near its area.
-  const near = <T extends { bbox: Shape['bbox'] }>(xs: T[]): T[] => (a ? xs.filter((x) => x.bbox[3] >= south && x.bbox[1] <= north && bboxNear(x.bbox, a.center, a.R)) : xs);
+  const d3path = geoPath(proj, ctx);
+  // A tile's box with room for line widths (degrees), and its map pixels per degree.
+  const ppd = a ? (a.pxPerRadian * Math.PI) / 180 : 0;
+  const m = a ? 10 / ppd : 0;
+  const bw = a ? a.lon0 - m : -180, be = a ? a.lon0 + a.deg + m : 180, bs = a ? a.lat1 - a.deg - m : -90, bn = a ? a.lat1 + m : 90;
+  /** A ring or line, straight from its degrees; false when it needs d3 (it wraps). */
+  const ring = (r: Pos[], close: boolean): boolean => {
+    const b = ringBox(r);
+    if (b.wraps) return false;
+    if (b.e < bw || b.w > be || b.n < bs || b.s > bn) return true;
+    const x0 = a!.lon0, y0 = a!.lat1;
+    ctx.moveTo((r[0][0] - x0) * ppd, (y0 - r[0][1]) * ppd);
+    for (let i = 1; i < r.length; i++) ctx.lineTo((r[i][0] - x0) * ppd, (y0 - r[i][1]) * ppd);
+    if (close) ctx.closePath();
+    return true;
+  };
+  const rings = (rs: Pos[][], close: boolean) => rs.every((r) => ringBox(r).wraps === false) && (rs.forEach((r) => ring(r, close)), true);
+  type G = { type: string; coordinates?: unknown; geometry?: G; geometries?: G[]; features?: G[] };
+  /** The tile's path: a shape's rings as they are, or with d3 when one of them wraps. */
+  const fast = (g: G | null | undefined): void => {
+    if (!g) return;
+    switch (g.type) {
+      case 'Feature': fast(g.geometry); return;
+      case 'FeatureCollection': g.features!.forEach(fast); return;
+      case 'GeometryCollection': g.geometries!.forEach(fast); return;
+      case 'Polygon': if (!rings(g.coordinates as Pos[][], true)) d3path(g as never); return;
+      case 'MultiPolygon': for (const p of g.coordinates as Pos[][][]) if (!rings(p, true)) d3path({ type: 'Polygon', coordinates: p } as never); return;
+      case 'LineString': if (!ring(g.coordinates as Pos[], false)) d3path(g as never); return;
+      case 'MultiLineString': if (!rings(g.coordinates as Pos[][], false)) d3path(g as never); return;
+      default: d3path(g as never);
+    }
+  };
+  const path = (a ? Object.assign((g: unknown) => fast(g as G), d3path) : d3path) as typeof d3path;
+  // A tile only draws what reaches it.
+  const near = <T extends { bbox: Shape['bbox'] }>(xs: T[]): T[] => (a ? xs.filter((x) => boxesMeet(x.bbox, bw, bs, be, bn)) : xs);
   const fill = (shapes: Shape[], style: string) => {
     ctx.beginPath();
     for (const s of shapes) path(s.feature as never);
@@ -103,7 +155,7 @@ export function paintWorld(canvas: HTMLCanvasElement, o: WorldPaint) {
     for (const [color, list] of groups) fill(list, color);
     ctx.globalAlpha = 1;
   }
-  if (!o.top) { ctx.restore(); return; }
+  if (!o.top) return;
   if (o.highlight && o.highlight.size) fill(countries.filter((s) => !o.highlight!.has(s.id)), th.dark ? 'rgba(4,10,24,0.62)' : 'rgba(255,255,255,0.65)');
   const lakes = near(o.lakes);
   if (lakes.length) {
@@ -112,14 +164,14 @@ export function paintWorld(canvas: HTMLCanvasElement, o: WorldPaint) {
     if (o.lakeFill) { ctx.fillStyle = o.lakeFill; ctx.fill(); }
     ctx.lineWidth = a ? 0.5 : 0.8; ctx.strokeStyle = th.coast; ctx.stroke();
   }
-  // The still map's widths in a close-up; in the whole world, a pixel or a little more.
-  const lw = a ? a.borderWidth * 0.9 : Math.max(1, W / 3600), bw = a ? a.borderWidth : lw * 1.1;
+  // The still map's widths in a tile; in the whole world, a pixel or a little more.
+  const lw = a ? a.borderWidth * 0.9 : Math.max(1, W / 3600), bdw = a ? a.borderWidth : lw * 1.1;
   ctx.beginPath();
   for (const l of near(o.level.coast)) path(l.geometry);
   ctx.strokeStyle = th.coast; ctx.lineWidth = lw; ctx.stroke();
   ctx.beginPath();
   for (const l of near(o.level.borders)) path(l.geometry);
-  ctx.strokeStyle = th.border; ctx.lineWidth = bw; ctx.stroke();
+  ctx.strokeStyle = th.border; ctx.lineWidth = bdw; ctx.stroke();
   // States and provinces, solid as the moving map has always drawn them (Renderer.makeCtx): thin dashes fade away at
   // the moving map's sharpness.
   if (a?.regions) {
@@ -130,5 +182,4 @@ export function paintWorld(canvas: HTMLCanvasElement, o: WorldPaint) {
     ctx.strokeStyle = a.regions.style; ctx.lineWidth = Math.max(0.7, a.borderWidth * 0.9); ctx.stroke();
     ctx.restore();
   }
-  ctx.restore();
 }
