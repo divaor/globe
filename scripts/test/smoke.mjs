@@ -7950,6 +7950,230 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await ctx.close();
 }
 
+// 69. Add-ons (v0.58.0): a content pack made by anyone, installed from a file in Settings → Add-ons (the app shows what
+// it adds and its problems first), whatever it adds marked Custom: its quizzes (a choice, a tap on the Earth, a tap on
+// the Moon, things in order, questions made from its items with a sound), its daily challenge in Today, a guided tour
+// from the Earth to Mars, the sky and the solar system with its music, its story in Time travel, its Fill the map set,
+// its Master deck, its filters on the Earth and on Mars, its items in the search, and its achievements in Your
+// progress. Turned off, it is gone everywhere; removed, it is gone from the device. The sample pack installs from a
+// link (#addon=…).
+{
+  const pack = {
+    mundora: 1, id: 'smoke-pack', version: '1.0.0', name: { en: 'Smoke pack', es: 'Paquete de prueba' }, icon: '🎻', color: '#c2255c', languages: ['en', 'es'],
+    media: { aria: { src: 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=', by: 'Mundora', license: 'CC0', title: 'A tone' } },
+    categories: [{ id: 'person', name: 'Person', color: '#e64980', icon: '🎼' }, { id: 'work', name: 'Work', color: '#7048e8', icon: '🎵' }],
+    eras: [{ id: 'baroque', name: 'Baroque', start: 1600, end: 1750 }, { id: 'classical', name: 'Classical', start: 1750, end: 1820 }, { id: 'romantic', name: 'Romantic', start: 1820, end: 1910 }],
+    places: [{ id: 'vienna', name: 'Vienna', at: [16.37, 48.21], zoom: 8 }, { id: 'jezero', name: 'Jezero', at: [77.45, 18.44], world: 'mars', zoom: 6 }],
+    items: [
+      { id: 'bach', name: 'Johann Sebastian Bach', cat: 'person', date: '1685-03-31', end: '1750-07-28', country: 'DEU', at: [12.37, 51.34], aka: ['Bach'] },
+      { id: 'mozart', name: 'Wolfgang Amadeus Mozart', cat: 'person', date: '1756-01-27', end: '1791-12-05', country: 'AUT', place: 'vienna', aka: ['Mozart'] },
+      { id: 'beethoven', name: 'Ludwig van Beethoven', cat: 'person', date: '1770-12-16', country: 'DEU', at: [7.1, 50.73] },
+      { id: 'chopin', name: 'Frédéric Chopin', cat: 'person', date: '1810-03-01', country: 'POL', at: [20.33, 52.27] },
+      { id: 'w1', name: 'Goldberg Variations', cat: 'work', by: 'bach', date: '1741', audio: '@aria' },
+      { id: 'w2', name: 'Requiem', cat: 'work', by: 'mozart', date: '1791', audio: '@aria' },
+      { id: 'w3', name: 'Fifth Symphony', cat: 'work', by: 'beethoven', date: '1808', audio: '@aria' },
+      { id: 'w4', name: 'Nocturnes', cat: 'work', by: 'chopin', date: '1832', audio: '@aria' },
+    ],
+    quizzes: [
+      { id: 'basics', name: 'Basics', order: 'given', questions: [
+        { q: 'Who wrote the Goldberg Variations?', answer: 'Bach', wrong: ['Handel', 'Vivaldi', 'Telemann'], note: 'Published in 1741.' },
+        { type: 'tap', q: 'Tap Vienna.', place: 'vienna', km: 300 },
+        { type: 'tap', q: 'Where did Apollo 11 land?', world: 'moon', at: [23.47, 0.67], km: 150 },
+        { type: 'order', q: 'Who was born first?', things: [{ text: 'Bach', value: 1685 }, { text: 'Mozart', value: 1756 }, { text: 'Chopin', value: 1810 }] },
+      ] },
+      { id: 'listen', name: 'Guess the music', count: 4, generate: [{ ask: 'by', from: { cat: 'work' }, show: 'audio' }] },
+    ],
+    dailies: [{ id: 'day', name: 'Smoke daily', count: 3 }],
+    tours: [{ id: 'trip', name: 'A trip', music: '@aria', stops: [
+      { title: 'Vienna', text: 'A city of music.', place: 'vienna', pins: ['vienna'], highlight: ['AUT'] },
+      { title: 'Mars', text: 'Jezero crater.', world: 'mars', at: [77.45, 18.44], zoom: 5, filters: ['rovers'] },
+      { title: 'Orion', text: 'In the sky.', sky: { target: 'Ori' } },
+      { title: 'The planets', text: 'From above.', solar: { date: '1977-09-05', scale: 'outer' }, music: null },
+    ] }],
+    stories: [{ id: 'travels', name: 'Travels', start: '1762', end: '1791', sides: [{ id: 'm', name: 'Mozart', color: '#e03131' }], steps: [
+      { date: '1762', title: 'Salzburg', text: 'The child plays.', at: [13.04, 47.8], zoom: 5, areas: { m: 'AUT' }, show: ['mozart'] },
+      { date: '1791', title: 'Vienna', text: 'The Magic Flute.', place: 'vienna', areas: { m: ['AUT', { circle: { at: [14.4, 50.1], km: 150 } }] },
+        moves: [{ side: 'm', path: [[13.04, 47.8], 'vienna'], by: 'land' }], events: [{ place: 'vienna', title: 'A premiere' }] },
+    ] }],
+    fills: [{ id: 'homes', name: 'Homelands', targets: [{ country: 'POL', item: 'chopin', clues: ['Warsaw', 'Mazurkas'] }] }],
+    decks: [{ id: 'works', name: 'Who wrote it?', generate: { from: { cat: 'work' }, show: 'name', ask: 'by' } }],
+    filters: [
+      { id: 'births', name: 'Where they were born', type: 'points', items: { cat: 'person' } },
+      { id: 'counts', name: 'Composers per country', type: 'countries', values: { DEU: 2, AUT: 1, POL: 1 }, unit: 'people' },
+      { id: 'rovers', name: 'Rovers', type: 'points', world: 'mars', points: [{ name: 'Perseverance', at: [77.45, 18.44] }] },
+    ],
+    achievements: [
+      { id: 'first', name: 'First notes', icon: '🎵', how: 'Finish a quiz', when: { quiz: 'any' } },
+      { id: 'away', name: 'Far away', icon: '🚀', how: 'Visit the Moon and Mars', when: { worlds: ['moon', 'mars'] } },
+      { id: 'plays', name: 'Regular', icon: '🔁', how: 'Play', when: { plays: 1 }, tiers: [1, 3, 10] },
+      { id: 'all', name: 'Everything', icon: '👑', how: 'All the rest', when: { achievements: 'all' }, secret: true },
+    ],
+  };
+  const { page, errors, ctx } = await open({ viewport: { width: 1200, height: 860 } }, '#p=globe&c=10,45,3&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const wait = (ms) => page.waitForTimeout(ms);
+  // Install from a file: what it adds first, then installed and listed.
+  await F(() => window.__menu('^Add-ons$'));
+  await page.waitForSelector('[data-addons="from-file"]', { timeout: 10000 });
+  await page.setInputFiles('[data-addons="file"]', { name: 'smoke.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify(pack)) });
+  await page.waitForSelector('[data-addons="preview"]', { timeout: 10000 });
+  const preview = await F(() => ({ text: document.querySelector('[data-addons="preview"]').textContent, hosts: !!document.querySelector('[data-addons="hosts"]'), install: !!document.querySelector('[data-addons="install"]') }));
+  await page.click('[data-addons="install"]');
+  await page.waitForSelector('[data-addon="smoke-pack"]', { timeout: 10000 });
+  const installed = await F(() => ({ live: window.atlas.addons.packs().map((l) => l.id), tag: !!document.querySelector('[data-addon="smoke-pack"] .custom-tag') }));
+  check(preview.install && /2 quizzes/.test(preview.text) && /1 tour/.test(preview.text) && /4 achievements/.test(preview.text) && installed.live.includes('smoke-pack') && installed.tag,
+    `Settings → Add-ons: a pack from a file shows what it adds before installing (${preview.text.replace(/\s+/g, ' ').slice(0, 90)}…), then is installed, listed and marked Custom`);
+  // A bad pack shows its problems and does not install.
+  await page.setInputFiles('[data-addons="file"]', { name: 'bad.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify({ ...pack, id: 'bad-pack', items: [{ id: 'x', name: 'X', at: [48, 200] }] })) });
+  await page.waitForSelector('[data-addons="preview"] .addons-issues.err', { timeout: 10000 });
+  const bad = await F(() => ({ errs: document.querySelector('.addons-issues.err')?.textContent ?? '', install: !!document.querySelector('[data-addons="install"]') }));
+  check(!bad.install && /items\[0\]\.at/.test(bad.errs), `a pack with a mistake shows it with its place in the file and does not install (${bad.errs.slice(0, 80)})`);
+  // Its page: a button for everything it adds.
+  await page.click('[data-addon="smoke-pack"] [data-addons="details"]');
+  await page.waitForSelector('[data-addons="details"][data-addon="smoke-pack"]', { timeout: 10000 });
+  const opens = await F(() => [...document.querySelectorAll('[data-addon-open]')].map((b) => b.dataset.addonOpen.split(':')[0]));
+  check(['quiz', 'daily', 'tour', 'story', 'fill', 'deck', 'filter'].every((k) => opens.includes(k)), `the pack's page opens each thing it adds (${[...new Set(opens)].join(', ')})`);
+  await F(() => window.atlas.shell.sheet.close());
+
+  // Quizzes: in Learn → Quiz under Custom; a round of every kind of question, with taps on the Earth and the Moon.
+  await F(() => window.atlas.learn.openQuizMenu());
+  await wait(500);
+  const menu = await F(() => ({ quiz: !!document.querySelector('[data-addon-quiz="smoke-pack:basics"] .custom-tag'), daily: !!document.querySelector('[data-addon-daily="smoke-pack:day"]') }));
+  await page.click('[data-addon-quiz="smoke-pack:basics"]');
+  const tapAt = async (lon, lat) => { const p = await F(([lo, la]) => window.atlas.app.renderer.view.project(lo, la), [lon, lat]); if (p) await page.mouse.click(p[0], p[1]); };
+  const round = [];
+  for (let i = 0; i < 4; i++) {
+    await wait(i === 2 ? 2600 : 1600);
+    const q = await F(() => document.querySelector('.addon-card .quiz-q')?.textContent ?? '');
+    if (/Goldberg/.test(q)) await page.click('.addon-card [data-addon-opt="Bach"]');
+    else if (/Vienna/.test(q)) { await F(() => window.atlas.app.renderer.view.flyTo({ lon: 16.37, lat: 48.21, zoom: 4 }, 1)); await wait(500); await tapAt(16.5, 48.1); }
+    else if (/Apollo/.test(q)) { const w = await F(() => window.atlas.space.surface.id); round.push(w); await F(() => window.atlas.app.renderer.view.flyTo({ lon: 23.47, lat: 0.67, zoom: 2 }, 1)); await wait(600); await tapAt(23.5, 0.8); }
+    else if (/born first/.test(q)) for (const name of ['Bach', 'Mozart', 'Chopin']) await F((n) => [...document.querySelectorAll('.addon-card [data-addon-order]')].find((b) => b.textContent.includes(n))?.click(), name);
+    round.push(await F(() => document.querySelector('.addon-card [data-addon-fb]')?.dataset.addonFb ?? 'none'));
+    await page.click('.addon-card [data-addon-next]');
+  }
+  await wait(800);
+  const result = await F(() => ({ score: document.querySelector('.addon-card .result-score')?.textContent ?? '', p: JSON.parse(localStorage.getItem('atlas-addons:progress') || '{}')['smoke-pack'] }));
+  check(menu.quiz && menu.daily && round.filter((x) => x === 'ok').length === 4 && round.includes('moon') && result.score.startsWith('4') && result.p?.quizzes?.basics?.best === 4 && result.p.worlds.includes('moon') && result.p.badges.first,
+    `Learn → Quiz: Custom quizzes and the daily; a choice, a tap on the Earth, a tap on the Moon (shown with no names) and an order, all right (${round.join(', ')}), the result 4/4 kept, the Moon visited and an achievement earned`);
+  await page.click('.addon-card [data-addon-done]');
+  await wait(1500);
+  // Questions made from items: who made what you hear (its sound plays with the question).
+  await F(() => { const a = window.atlas.addons; a.open.quiz(a.live.get('smoke-pack'), 'listen'); });
+  await wait(1500);
+  const gen = await F(() => ({ q: document.querySelector('.addon-card .quiz-q')?.textContent ?? '', opts: document.querySelectorAll('.addon-card [data-addon-opt]').length, clip: !!document.querySelector('.addon-card .clip, .addon-card [class*="clip"]') }));
+  check(/Who made what you are hearing/.test(gen.q) && gen.opts === 4 && gen.clip, `questions made from the pack's items: "${gen.q}" with its sound and four makers to choose from`);
+  await F(() => document.querySelector('.addon-card .icon-btn[aria-label="Close"]')?.click());
+  await wait(1200);
+
+  // The daily challenge, a line in Today marked Custom; played, done.
+  await F(() => window.atlas.today.openPanel());
+  await wait(700);
+  const todayLine = await F(() => !!document.querySelector('[data-today-item="addon-smoke-pack-day"] .custom-tag'));
+  await page.click('[data-today-item="addon-smoke-pack-day"]');
+  for (let i = 0; i < 3; i++) {
+    await wait(1700);
+    if (await page.$('.addon-card [data-addon-opt]')) await page.click('.addon-card [data-addon-opt]');
+    else if (await page.$('.addon-card [data-addon-order]')) { const n = await F(() => document.querySelectorAll('.addon-card [data-addon-order]').length); for (let k = 0; k < n; k++) await page.click(`.addon-card [data-addon-order="${k}"]`); }
+    else if (await page.$('.addon-card [data-addon-skip]')) await page.click('.addon-card [data-addon-skip]');
+    await page.click('.addon-card [data-addon-next]');
+  }
+  await wait(800);
+  const daily = await F(() => ({ share: !!document.querySelector('.addon-card [data-addon-share]'), done: Object.keys(JSON.parse(localStorage.getItem('atlas-addons:progress') || '{}')['smoke-pack']?.dailies?.day ?? {}).length }));
+  check(todayLine && daily.share && daily.done === 1, 'Today: the pack\'s daily challenge, marked Custom, played to its result with a share button, kept for the day');
+  await F(() => document.querySelector('.addon-card [data-addon-done]')?.click());
+  await wait(1500);
+
+  // A tour: the Earth, Mars (with the pack's filter on it), the sky, the solar system; its music on, then off.
+  await F(() => { const a = window.atlas.addons; a.open.tour(a.live.get('smoke-pack'), 'trip'); });
+  const stops = [];
+  for (let i = 0; i < 4; i++) {
+    await wait(2600);
+    stops.push(await F(() => ({ title: document.querySelector('.addon-card .tool-head strong')?.textContent ?? '', mode: window.atlas.app.mode, world: window.atlas.space.surface.id, sky: window.atlas.sky.isOpen, orrery: document.documentElement.classList.contains('orrery-open'), music: document.querySelector('[data-addon-music]')?.dataset.addonMusic ?? null, rovers: [...document.querySelectorAll('[data-addon-filter]')].some((x) => x.querySelector('input')?.checked) })));
+    if (i < 3) await page.click('.addon-card [data-addon-tour-next]');
+  }
+  check(stops[0].mode === null && stops[1].world === 'mars' && stops[2].sky && stops[3].orrery && stops[0].music === 'on',
+    `a tour flies from Vienna to Mars, the sky and the solar system with its music (${stops.map((s) => `${s.title.replace(/^\S+\s/, '')}: ${s.world ?? (s.sky ? 'sky' : s.orrery ? 'solar system' : 'Earth')}`).join(' → ')})`);
+  await F(() => document.querySelector('.addon-card .icon-btn[aria-label="Close"]')?.click());
+  await wait(1500);
+
+  // Its story in Time travel's Custom stories: played to the end.
+  await F(() => { const a = window.atlas.addons; a.open.story(a.live.get('smoke-pack'), 'travels'); });
+  await wait(3500);
+  const st0 = await F(() => ({ mode: window.atlas.app.mode, hash: location.hash }));
+  await page.tap('[aria-label="Next step"]').catch(() => page.click('[aria-label="Next step"]'));
+  await wait(3500);
+  const st1 = await F(() => ({ hash: location.hash, p: JSON.parse(localStorage.getItem('atlas-addons:progress') || '{}')['smoke-pack']?.stories }));
+  check(st0.mode && /addon-story=smoke-pack\.travels/.test(st0.hash) && /step=2/.test(st1.hash) && st1.p?.travels >= 1,
+    `Time travel: the pack's story plays in Custom stories, its link written, read to its end (${st0.mode}, ${st1.hash.slice(0, 60)})`);
+  await F(async () => { const m = window.atlas.app.mode; if (m) await window.atlas.time.modes.find((x) => x.id === m)?.exit(); });
+  await wait(1000);
+
+  // Fill the map: its set, answered by tapping the country.
+  await F(() => { const a = window.atlas.addons; a.open.fill(a.live.get('smoke-pack'), 'homes'); });
+  await wait(2500);
+  await F(() => window.atlas.app.renderer.view.flyTo({ lon: 19.4, lat: 52, zoom: 4 }, 1));
+  await wait(800);
+  await tapAt(19.4, 52.0);
+  await wait(1200);
+  const fill = await F(() => JSON.parse(localStorage.getItem('atlas-addons:progress') || '{}')['smoke-pack']?.fills?.homes ?? {});
+  check(fill.POL === 3, `Fill the map: the pack's set, Poland found first time (${JSON.stringify(fill)})`);
+  await F(() => window.atlas.play.host.close());
+  await wait(1000);
+  // Master the world: its deck under Custom.
+  await F(() => { const a = window.atlas.addons; a.open.deck(a.live.get('smoke-pack'), 'works'); });
+  await wait(1500);
+  const deck = await F(() => ({ on: document.querySelector('[data-master-pack="addon:smoke-pack:works"]')?.getAttribute('aria-pressed'), tag: !!document.querySelector('[data-master-pack] .custom-tag') }));
+  check(deck.on === 'true' && deck.tag, 'Master the world: the pack\'s deck, marked Custom, chosen');
+  await F(() => window.atlas.shell.sheet.close());
+
+  // Filters: under Add-ons on the Earth, marked Custom; on Mars in its bar.
+  await F(() => window.atlas.shell.openFilters());
+  await wait(600);
+  const fl = await F(() => ({ n: [...document.querySelectorAll('.fcard')].filter((c) => c.querySelector('.custom-tag')).length }));
+  await F(() => { const a = window.atlas.addons; a.open.filter(a.live.get('smoke-pack'), 'births'); });
+  await wait(1500);
+  const births = await F(() => window.atlas.app.isActive('addon:smoke-pack:births'));
+  await F(() => { const a = window.atlas.addons; a.open.filter(a.live.get('smoke-pack'), 'rovers'); });
+  await wait(2500);
+  const mars = await F(() => ({ world: window.atlas.space.surface.id, row: [...document.querySelectorAll('[data-addon-filter]')].length }));
+  check(fl.n >= 2 && births && mars.world === 'mars' && mars.row >= 1, `filters: ${fl.n} under Add-ons marked Custom, one switched on; the Mars one in Mars's bar (${mars.row})`);
+  await F(() => window.atlas.space.exit());
+  await wait(1200);
+
+  // The search finds its items; Your progress lists its achievements.
+  const hits = await F(() => { const sb = window.atlas.shell.search; return sb.extra.flatMap((f) => f('chopin', (n) => (/chopin/i.test(n) ? 100 : 0))).map((h) => h.tag ?? ''); });
+  await F(() => window.atlas.learn.openProgress());
+  await wait(600);
+  const prog = await F(() => ({ chips: document.querySelectorAll('[data-addon-progress] .badge-chip').length, got: document.querySelectorAll('[data-addon-progress] .badge-chip.got').length, tag: !!document.querySelector('[data-addon-progress] .custom-tag') }));
+  check(hits.some((t) => /Smoke pack/.test(t)) && prog.chips === 6 && prog.got >= 3 && prog.tag, `search finds its items; Your progress lists its achievements (${prog.got} of ${prog.chips} earned, tiers shown apart), marked Custom`);
+  await F(() => window.atlas.shell.sheet.close());
+
+  // Turned off: gone from the quizzes and the filters; removed: gone from the device.
+  await F(() => window.atlas.addons.setEnabled('smoke-pack', false));
+  await wait(500);
+  await F(() => window.atlas.learn.openQuizMenu());
+  await wait(400);
+  const off = await F(() => ({ quiz: !!document.querySelector('[data-addon-quiz]'), filter: window.atlas.app.registry.has('addon:smoke-pack:births') }));
+  await F(() => window.atlas.addons.remove('smoke-pack'));
+  const gone = await F(async () => { const { allPacks } = { allPacks: null }; return window.atlas.addons.stored.length; });
+  check(!off.quiz && !off.filter && gone === 0, 'turned off, its quizzes and filters are gone; removed, it is gone from the device');
+  check(!errors.length, `no page errors, add-ons${errors.length ? ': ' + errors.join(' | ') : ''}`);
+  await ctx.close();
+}
+// 69b. The sample pack from a link: #addon=<address> shows it before installing; it installs whole.
+{
+  const { page, errors, ctx } = await open({ viewport: { width: 1000, height: 760 } }, `#addon=${encodeURIComponent(new URL('data/addons/sample.zip', url).href)}`);
+  await page.waitForSelector('[data-addons="preview"]', { timeout: 30000 }).catch(() => {});
+  const pv = await page.evaluate(() => ({ text: document.querySelector('[data-addons="preview"]')?.textContent ?? '', install: !!document.querySelector('[data-addons="install"]') }));
+  if (pv.install) await page.click('[data-addons="install"]');
+  await page.waitForTimeout(1500);
+  const live = await page.evaluate(() => window.atlas.addons.packs().map((l) => ({ id: l.id, q: l.pack.quizzes?.length ?? 0, t: l.pack.tours?.length ?? 0, s: l.pack.stories?.length ?? 0 })));
+  check(pv.install && live.some((l) => l.id === 'mundora-sample' && l.q && l.t && l.s), `a link #addon=… shows the sample pack before installing, and it installs (${pv.text.replace(/\s+/g, ' ').slice(0, 80)}…)`);
+  check(!errors.length, `no page errors, an add-on from a link${errors.length ? ': ' + errors.join(' | ') : ''}`);
+  await ctx.close();
+}
+
 await browser.close();
 console.log(failures.length ? `\n${failures.length} check(s) failed` : '\nall checks passed');
 process.exit(failures.length ? 1 : 0);

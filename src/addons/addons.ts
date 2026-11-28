@@ -139,7 +139,10 @@ export class Addons {
   async fetchUrl(url: string): Promise<Preview> {
     const fileName = decodeURIComponent(url.split(/[?#]/)[0].split('/').pop() || 'addon');
     const fail = (msg: string): Preview => ({ pack: null, files: new Map(), size: 0, fileName, url, replaces: null, checked: { ok: false, errors: [{ path: '', msg }], warnings: [], counts: {} }, failed: msg });
-    if (!/^https:\/\//.test(url)) return fail('Only https:// links can be installed.');
+    // https, or the app's own address (the sample pack, a local test server).
+    let own = false;
+    try { own = new URL(url, location.href).origin === location.origin; } catch { /* not an address */ }
+    if (!/^https:\/\//.test(url) && !own) return fail('Only https:// links can be installed.');
     let res: Response;
     try { res = await fetch(url, { credentials: 'omit', referrerPolicy: 'no-referrer' }); } catch { return fail('The link could not be reached (offline, or its site does not let other sites download it).'); }
     if (!res.ok) return fail(`The link answered ${res.status}.`);
