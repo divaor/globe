@@ -4,6 +4,7 @@
 import { ChevronDown, ChevronUp, X } from 'lucide';
 import { h, icon, clear, add, fillSelect } from './dom';
 import { t, tx, L, Lc } from '../app/i18n';
+import { customTag } from '../addons/tag';
 import type { App } from '../app/app';
 import type { Legend, LayerInstance, LegendItem, LegendPlayer } from '../layers/types';
 
@@ -74,7 +75,7 @@ export class LegendCard {
     clear(this.toggleBtn);
     const top = layers[0];
     add(this.toggleBtn,
-      h('span', { class: 'legend-title' }, top ? `${top.def.icon} ${tx(top.def.name)}` : t('legend')),
+      h('span', { class: 'legend-title' }, top ? `${top.def.icon} ${tx(top.def.name)}` : t('legend'), top?.def.custom != null ? customTag(top.def.custom) : null),
       layers.length > 1 ? h('span', { class: 'legend-more' }, `+${layers.length - 1}`) : null,
       icon(this.collapsed ? ChevronUp : ChevronDown, 16));
     clear(this.body);
@@ -85,7 +86,7 @@ export class LegendCard {
       const sec = h('section', { class: 'lg' });
       const name = tx(inst.def.name);
       // With one filter its name is already in the header; repeat it only to tell several apart.
-      if (layers.length > 1 || (lg.title && lg.title !== name)) sec.append(h('div', { class: 'lg-title' }, `${inst.def.icon} ${lg.title ?? name}`));
+      if (layers.length > 1 || (lg.title && lg.title !== name)) sec.append(h('div', { class: 'lg-title' }, `${inst.def.icon} ${lg.title ?? name}`, inst.def.custom != null && layers.length > 1 ? customTag(inst.def.custom) : null));
       const pickers = this.optionPickers(inst);
       if (pickers.length) sec.append(h('div', { class: 'lg-opts' }, pickers));
       sec.append(this.renderLegend(lg, inst.def.id, inst));

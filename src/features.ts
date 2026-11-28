@@ -255,7 +255,7 @@ export async function startFeatures(app: App, shell: Shell, shared: URLSearchPar
   // - Fill the map sets and Master the world decks
   //   [addons:fill-master]
   // - filters on the Earth and on the other worlds
-  //   [addons:filters]
+  void import('./addons/filters').then((m) => m.addonFilters(addons, app, shell, space, time));
   // - quizzes, tours, daily challenges, search
   //   [addons:learn]
   void addons.init();

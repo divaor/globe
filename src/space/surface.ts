@@ -52,6 +52,11 @@ export class WorldSurface {
   quiet = false;
   /** Quizzes: no names and no markers at all. */
   bare = false;
+  /**
+   * More drawn on the world, over its landings (v0.58.0: the add-ons' filters on other worlds), with its names; not
+   * in a quiz (`bare`) nor under a story (`quiet`).
+   */
+  readonly extras: { overlay?(rc: RenderCtx): void; labels?(rc: RenderCtx): void }[] = [];
   readonly layer: LayerDef;
   private tex = new Map<string, RasterTexture | 'loading' | 'failed'>();
   private mosaics = new Map<string, DetailMosaic>();
@@ -157,9 +162,15 @@ export class WorldSurface {
 
   private overlay(rc: RenderCtx) {
     this.spots = [];
-    if (!this.id || this.bare || this.quiet || !this.showLandings) return;
+    if (!this.id || this.bare || this.quiet) return;
     // Zoomed out to the world's neighbourhood (v0.50.0): the globe is small, its markers would hide it.
     if (rc.view.current.kind === 'globe' && rc.view.zoom < 0.5) return;
+    if (this.showLandings) this.landings(rc);
+    for (const e of this.extras) { rc.ctx.save(); e.overlay?.(rc); rc.ctx.restore(); }
+  }
+
+  /** The landing sites' markers, and the rovers' routes under them. */
+  private landings(rc: RenderCtx) {
     const { ctx, path } = rc;
     // Routes first, under the markers: a dark halo and a bright line.
     for (const l of this.here) {
@@ -198,6 +209,7 @@ export class WorldSurface {
     if (!this.quiet && this.showLandings) {
       for (const s of this.spots) labels.add({ text: tr(s.l.name), x: s.x, y: s.y, gap: 14, priority: 1500 + (s.l.kind === 'crewed' ? 200 : 0), size: 11.5, weight: 700, color: th.label, halo: th.labelHalo });
     }
+    if (!this.quiet) for (const e of this.extras) e.labels?.(rc);
     if (!this.showNames || !this.names) return;
     let n = 0;
     const max = this.quiet ? 40 : 260;
