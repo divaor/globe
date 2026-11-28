@@ -1,6 +1,6 @@
 // Add-ons (v0.58.0): each pack's achievements in Your progress, under the pack's name and marked Custom.
 import { h } from '../ui/dom';
-import { L, fmtNumber, appLocale } from '../app/i18n';
+import { L, Lc, fmtNumber, appLocale } from '../app/i18n';
 import type { Addons } from './addons';
 import { measure, packProgress, badgeKey } from './progress';
 import { customTag } from './tag';
@@ -23,7 +23,7 @@ export function addonProgress(addons: Addons): HTMLElement | null {
       return h('div', { class: `badge-chip${day ? ' got' : ''}`, title: hidden ? '' : ptx(a.how), 'data-addon-badge': `${p.id}:${badgeKey(a, tier)}` },
         h('span', { class: 'badge-icon', 'aria-hidden': 'true' }, hidden ? '❔' : a.icon),
         h('span', { class: 'badge-text' }, h('span', { class: 'badge-name' }, title),
-          h('span', { class: 'badge-how' }, day ? L('Earned on {0}', 'Obtenida el {0}', when) : `${hidden ? L('Secret', 'Secreto') : ptx(a.how)}${m.goal > 1 ? ` · ${fmtNumber(Math.min(m.have, m.goal))}/${fmtNumber(m.goal)}` : ''}`)));
+          h('span', { class: 'badge-how' }, day ? Lc('an achievement', 'Earned on {0}', 'Obtenido el {0}', when) : `${hidden ? L('Secret', 'Secreto') : ptx(a.how)}${m.goal > 1 ? ` · ${fmtNumber(Math.min(m.have, m.goal))}/${fmtNumber(m.goal)}` : ''}`)));
     });
     const got = Object.keys(pg.badges).length;
     box.append(h('h3', { class: 'sec-title', 'data-addon': p.id }, `${p.icon ?? '🧩'} ${name} `, customTag(name)),

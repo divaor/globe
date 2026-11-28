@@ -2,7 +2,7 @@
 // installing, turn packs on and off, open what each adds, share it, update it, remove it.
 import { Upload, Link2, Share2, Trash2, RefreshCw, Download, Sparkles } from 'lucide';
 import { h, icon, clear, add, toggle } from '../ui/dom';
-import { L, fmtNumber, appLocale } from '../app/i18n';
+import { L, Lc, fmtNumber, appLocale } from '../app/i18n';
 import { dataUrl } from '../data/store';
 import { isNative } from '../native/platform';
 import type { Shell } from '../ui/shell';
@@ -106,7 +106,7 @@ export class AddonsPanel {
     const list = h('div', { class: 'addons-list' });
     const packs = this.addons.stored.slice().sort((a, b) => a.installed - b.installed);
     if (packs.length) {
-      box.append(h('h3', { class: 'sec-title' }, L('Installed', 'Instalados')), list);
+      box.append(h('h3', { class: 'sec-title' }, Lc('add-ons on this device', 'Installed', 'Instalados')), list);
       for (const s of packs) list.append(this.row(s.id));
     } else box.append(h('p', { class: 'muted small addons-none' }, L('No add-ons yet.', 'Todavía no hay complementos.')));
     box.append(h('p', { class: 'muted small' }, L('Add-ons are made by other people: Mundora does not check what they say. Install only those you trust. Their pictures and sounds may load from other websites.', 'Los complementos los hacen otras personas: Mundora no revisa lo que dicen. Instala solo los que te den confianza. Sus imágenes y sonidos pueden cargarse desde otros sitios web.')));
@@ -229,7 +229,7 @@ export class AddonsPanel {
         const when = day ? new Date(`${day}T12:00:00`).toLocaleDateString(appLocale(), { dateStyle: 'medium' }) : null;
         return h('div', { class: `badge-chip${day ? ' got' : ''}`, 'data-addon-badge': badgeKey(a, tier) },
           h('span', { class: 'badge-icon', 'aria-hidden': 'true' }, hidden ? '❔' : a.icon),
-          h('span', { class: 'badge-text' }, h('span', { class: 'badge-name' }, title), h('span', { class: 'badge-how' }, day ? L('Earned on {0}', 'Obtenido el {0}', when) : `${hidden ? L('Secret', 'Secreto') : ptx(a.how)}${m.goal > 1 ? ` · ${fmtNumber(Math.min(m.have, m.goal))}/${fmtNumber(m.goal)}` : ''}`)));
+          h('span', { class: 'badge-text' }, h('span', { class: 'badge-name' }, title), h('span', { class: 'badge-how' }, day ? Lc('an achievement', 'Earned on {0}', 'Obtenido el {0}', when) : `${hidden ? L('Secret', 'Secreto') : ptx(a.how)}${m.goal > 1 ? ` · ${fmtNumber(Math.min(m.have, m.goal))}/${fmtNumber(m.goal)}` : ''}`)));
       });
       box.append(h('h3', { class: 'sec-title' }, L('Achievements', 'Logros')), h('div', { class: 'badge-list' }, ...rows));
     }

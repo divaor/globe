@@ -116,7 +116,7 @@ export class AddonPlayer {
       ask: (ask, show) => {
         const audio = show === 'audio';
         switch (ask) {
-          case 'name': return audio ? L('What are you hearing?', '¿Qué estás escuchando?') : show === 'img' ? L('What is this?', '¿Qué es esto?') : L('Which one is it?', '¿Cuál es?');
+          case 'name': return audio ? L('What are you hearing?', '¿Qué estás oyendo?') : show === 'img' ? L('What is this?', '¿Qué es esto?') : L('Which one is it?', '¿Cuál es?');
           case 'by': return audio ? L('Who made what you are hearing?', '¿Quién hizo lo que estás escuchando?') : L('Who made “{name}”?', '¿Quién hizo «{name}»?');
           case 'cat': return audio ? L('What kind is what you are hearing?', '¿De qué tipo es lo que estás escuchando?') : L('What kind is “{name}”?', '¿De qué tipo es «{name}»?');
           case 'era': return audio ? L('Which era is what you are hearing from?', '¿De qué época es lo que estás escuchando?') : L('Which era is “{name}” from?', '¿De qué época es «{name}»?');
@@ -227,8 +227,8 @@ export class AddonPlayer {
     const clip = live.media.clip(audio);
     if (clip) {
       // The sound is the question: no name on the player until the answer.
-      out.push(clipEl(clip, { title: L('Listen', 'Escucha'), credit: false }));
-      if (auto) playClip(clip, { volume: 0.85, fadeIn: 300, title: L('Listen', 'Escucha') });
+      out.push(clipEl(clip, { title: L('Listen', 'Escuchar'), credit: false }));
+      if (auto) playClip(clip, { volume: 0.85, fadeIn: 300, title: L('Listen', 'Escuchar') });
     }
     return out;
   }

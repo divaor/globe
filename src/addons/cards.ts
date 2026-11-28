@@ -1,7 +1,7 @@
 // Add-ons (v0.58.0): an item's card (a person, a work, a place of a pack): its picture, dates, era, maker, place,
 // words, quote, sound, facts and links, marked Custom. Quizzes, tours, search and Today open it.
 import { h, add } from '../ui/dom';
-import { L, appLocale, fmtNumber } from '../app/i18n';
+import { L, Lc, appLocale, fmtNumber } from '../app/i18n';
 import { clipEl } from '../ui/audio';
 import { zoomable } from '../ui/zoom';
 import type { Shell } from '../ui/shell';
@@ -52,7 +52,7 @@ export function itemEl(addons: Addons, live: Live, it: Item, countryName?: (iso3
     it.details ? h('p', { class: 'small' }, ptx(it.details)) : null,
     facts.length ? h('dl', { class: 'addon-facts' }, ...facts.flatMap(([k, v]) => [h('dt', null, k), h('dd', null, typeof v === 'number' ? fmtNumber(v) : v)])) : null,
     it.link || wiki ? h('p', { class: 'small addon-links' },
-      it.link ? h('a', { href: it.link, target: '_blank', rel: 'noopener' }, L('Read more', 'Leer más')) : null,
+      it.link ? h('a', { href: it.link, target: '_blank', rel: 'noopener' }, Lc('a link to a page about it', 'Read more', 'Leer más')) : null,
       it.link && wiki ? ' · ' : null,
       wiki ? h('a', { href: `https://${typeof it.wiki === 'object' && (it.wiki as Record<string, string>)[appLocale().slice(0, 2)] ? appLocale().slice(0, 2) : 'en'}.wikipedia.org/wiki/${encodeURIComponent(wiki.replace(/ /g, '_'))}`, target: '_blank', rel: 'noopener' }, 'Wikipedia') : null) : null);
   return box;

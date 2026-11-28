@@ -110,7 +110,7 @@ export function attachLearn(addons: Addons, x: LearnHost): AddonPlayer {
       }
       if (!hits.length) return null;
       const first = hits[0];
-      const el = x.today.line('addon-onthisday', first.it.icon ?? '📅', L('On this day in your add-ons', 'Un día como hoy en tus complementos'),
+      const el = x.today.line('addon-onthisday', first.it.icon ?? '📅', L('On this day in your add-ons', 'Tal día como hoy en tus complementos'),
         hits.slice(0, 3).map((x) => `${ptx(x.it.name)} (${fmtDate(x.end ? x.it.end : x.it.date)})`).join(' · '), false, () => {
           if (hits.length === 1) { openItem(addons, shell, first.live, first.it.id, { countryName, fly: (it) => fly(first.live, it) }); return; }
           const list = h('div', { class: 'mode-list' }, ...hits.map((x) => {
@@ -119,7 +119,7 @@ export function attachLearn(addons: Addons, x: LearnHost): AddonPlayer {
             b.addEventListener('click', () => openItem(addons, shell, x.live, x.it.id, { countryName, fly: (it) => fly(x.live, it) }));
             return b;
           }));
-          shell.openPanel('addon-otd', L('On this day', 'Un día como hoy'), list);
+          shell.openPanel('addon-otd', L('On this day', 'Tal día como hoy'), list);
         });
       return el;
     },
