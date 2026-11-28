@@ -58,6 +58,12 @@ export class Addons {
   onEarned: (live: Live, got: Earned[]) => void = () => {};
   /** How each feature opens a pack's content from the pack's page (set by the features as they load). */
   open: Partial<Record<'quiz' | 'tour' | 'story' | 'fill' | 'deck' | 'filter' | 'daily', (live: Live, id: string) => void>> = {};
+  /** Shows a step (from 0) of a pack's story under a tour's stop (set by the stories feature); `end` puts it away. */
+  storyStep: { show: (live: Live, id: string, step: number) => Promise<void>; end: () => void } | null = null;
+  /** Shows these filters of a pack on the world on screen, or none (set by the filters feature; tours' stops on other worlds). */
+  worldFilters: ((live: Live | null, ids: string[]) => void) | null = null;
+  /** A pack filter's layer id on the Earth (tours and quizzes switch them on by the pack's own ids). */
+  layerId(live: Live, id: string) { return `addon:${live.id}:${id}`; }
 
   constructor(private app: App) {}
 
