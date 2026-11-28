@@ -724,7 +724,15 @@ Countries to find one by one; each found one is coloured on the map, with 3, 2 o
 | `clues` | 1–6 clues, hardest first, one shown after each miss |
 | `note` | after the answer |
 
-Several targets can share a country: each is a question, and the country keeps its best stars. Three tries per target; then the answer is shown.
+How a set plays:
+- Each target is one question. Several targets can share a country: the country keeps its best stars.
+- Targets come in a random order. A set left half-way goes on where it was; once done, it offers to try again the ones shown, or to play it all again.
+- Three tries per target (3, 2, then 1 star; 0 when it is shown).
+  - The first two `clues` show after the first two misses; all of them show with the answer.
+  - With no clue left, the app's own hints follow (a neighbouring country, then a circle).
+- With `item`, the target takes the item's name, picture and sound unless it gives its own; `note` falls back to the item's `text`.
+- A sound gets a play button (it does not play by itself). Credits (`by`, `license`) show after the answer.
+- A target whose country the map does not know is left out.
 
 ---
 
@@ -764,6 +772,21 @@ A card is mastered when it is right on three different days. Each deck appears i
 | `country` | once known, the card is answered by tapping this country |
 | `note` | shown after the answer |
 
+How a deck plays:
+- **Steps:**
+  1. Pick among four.
+  2. After one right day: tap on the map (only cards with `country`, or `ask: "country"`; others are picked again).
+  3. After two right days: typed (when the reader has typing on).
+- **Typing** accepts every language of the answer and `aka` (generated decks: the item's, or its maker's, `aka`), with or without a part in brackets, ignoring accents, capitals and small typos.
+- **Mastered** means right on three different days, so a `{"deck": …, "mastered": …}` achievement takes three days at least.
+- **Wrong choices:**
+  - Without `wrong`, they are other cards' answers, drawn at random, so keep one kind of answer per deck: places with places, people with people.
+  - With `wrong`, three are drawn from it each time.
+  - Cards with the same answer share it, and no answer shows twice.
+- A card's sound plays as it shows (when Master's sounds are on). The lock screen shows the deck's name, not the answer.
+- Pack decks do not count toward Master's daily goal and its streak (those are the app's own), and they are not in Today's "to review".
+- A deck with no card it can ask is hidden.
+
 **`generate` (cards from items):**
 
 | field | values |
@@ -771,7 +794,12 @@ A card is mastered when it is right on three different days. Each deck appears i
 | `from` | an item query |
 | `show` | `audio`, `img`, `name`, `text`, `quote` |
 | `ask` | `name`, `by`, `country`, `era` |
-| `prompt` | optional |
+| `prompt` | optional; `{name}` and `{by}` |
+
+- `show` defaults to the best the item has: sound, then picture, then quote, then name (for `ask: "name"`: sound, picture, quote, then text). With `show` given, items without it are left out.
+- Items without what is asked (no `by`, an unknown country, no era) are left out.
+- After the answer, a line gives the item's name, maker and year, and its `text`.
+- `ask: "country"`: the wrong choices are other cards' countries, topped up with neighbouring countries.
 
 ---
 
