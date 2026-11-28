@@ -11,7 +11,7 @@ import type { Lang } from '../app/i18n';
 
 export type CategoryId =
   | 'political' | 'people' | 'nature' | 'climate' | 'earth' | 'economy' | 'culture' | 'flora' | 'fauna'
-  | 'imagery' | 'live' | 'fun' | 'mine';
+  | 'imagery' | 'live' | 'fun' | 'mine' | 'addons';
 
 export interface I18nText { en: string; es: string; /** For an English that means two things: what it means here (the language files' key). */ ctx?: string }
 
@@ -166,6 +166,8 @@ export interface LayerDef {
   compareKey?: string;
   /** Listed first in the Filters panel, in a section of its own. */
   featured?: boolean;
+  /** A filter of an add-on (v0.58.0): the pack's name, shown with the "Custom" mark on its card, row and legend. */
+  custom?: string;
   load?(ctx: LayerContext, inst: LayerInstance): Promise<void>;
   raster?(rc: RenderCtx, inst: LayerInstance): RasterDraw[] | null;
   countryColor?(id: string, inst: LayerInstance, rc: RenderCtx): string | null | undefined;

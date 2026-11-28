@@ -257,7 +257,7 @@ export async function startFeatures(app: App, shell: Shell, shared: URLSearchPar
   fill.usePacks(addons);
   master.usePacks(addons);
   // - filters on the Earth and on the other worlds
-  //   [addons:filters]
+  void import('./addons/filters').then((m) => m.addonFilters(addons, app, shell, space, time));
   // - quizzes, tours, daily challenges, search
   attachLearn(addons, { app, shell, space, around, sky, orrery, time, today, learn, play });
   void addons.init();

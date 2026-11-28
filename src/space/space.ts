@@ -46,6 +46,12 @@ export class Space {
   /** Set by the view around the globe (around.ts, v0.54.0): the camera in space (J2000) for the stars behind the
    *  globe, or null for the Earth as it is now. `lift`: how far above the globe's middle the view's middle is (px). */
   skyCamera: (() => { right: [number, number, number]; up: [number, number, number]; fwd: [number, number, number]; lift?: number; scale?: number } | null) | null = null;
+  /**
+   * The add-ons' filters on other worlds (v0.58.0, addons/worldfilters.ts): rows for the bar (null: none on this
+   * world), and taps on what they draw (true: a card opened).
+   */
+  readonly barRows: ((world: string) => HTMLElement | null)[] = [];
+  readonly taps: ((lon: number, lat: number, x: number, y: number) => boolean)[] = [];
   /** The full-screen views (solar system, sky, galaxy, elements): one at a time. */
   closers: { owner: object; close: () => void }[] = [];
   closeOverlays(except?: object) { for (const c of this.closers) if (c.owner !== except) c.close(); }
@@ -291,7 +297,8 @@ export class Space {
     if (w.names) chips.append(toggle(Tag, L('Names', 'Nombres'), this.surface.showNames, 'data-names', () => { this.surface.showNames = !this.surface.showNames; }));
     if (this.surface.here.length) chips.append(toggle(Rocket, `${L('Landings', 'Aterrizajes')} (${this.surface.here.length})`, this.surface.showLandings, 'data-landings', () => { this.surface.showLandings = !this.surface.showLandings; }));
     const note = w.note ? h('p', { class: 'wd-note muted small' }, tr(w.note)) : null;
-    this.bar = h('section', { class: 'worldbar glass', 'aria-label': tr(w.name) }, h('div', { class: 'wb-top' }, pick, tools), chips, note);
+    const rows = this.barRows.map((f) => f(w.id)).filter((x): x is HTMLElement => !!x);
+    this.bar = h('section', { class: 'worldbar glass', 'aria-label': tr(w.name) }, h('div', { class: 'wb-top' }, pick, tools), chips, ...rows, note);
     this.app.root.append(this.bar);
     // The map above the bar is what the camera frames.
     requestAnimationFrame(() => {
@@ -302,6 +309,9 @@ export class Space {
       this.app.renderer.requestRender();
     });
   }
+
+  /** The bar drawn again (what its rows show has changed). */
+  refreshBar() { if (this.bar) this.buildBar(); }
 
   // ---- facts ----------------------------------------------------------------------------------------
 
@@ -330,6 +340,8 @@ export class Space {
     const s = this.surface;
     // A quiz question: nothing to tap (a card would give the answer away).
     if (s.bare) return true;
+    // What an add-on's filter draws is over the landings: its taps come first.
+    if (!s.quiet) for (const f of this.taps) if (f(lon, lat, x, y)) return true;
     const ui = { card: (ic: string, title: string, sub: string, rows: InfoRow[], links?: { label: string; href?: string; onClick?: () => void }[], notes?: string[], image?: Promise<string | null>) => this.shell.card.showCustom(ic, title, sub, rows, links, notes, image) };
     const l = s.landingAt(x, y);
     if (l) { s.landingCard(l, ui); return true; }

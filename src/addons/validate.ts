@@ -16,7 +16,8 @@ const PACK_ID = /^[a-z0-9][a-z0-9-]{1,39}$/;
 const VERSION = /^\d+(\.\d+){0,3}([-+][0-9A-Za-z.-]+)?$/;
 const DATE = /^-?\d{1,6}(-\d{2}(-\d{2})?)?$/;
 const HEX = /^#[0-9a-fA-F]{6}$/;
-const FILE = /^[A-Za-z0-9_][A-Za-z0-9_./-]*\.[A-Za-z0-9]{2,5}$/;
+// (Extensions of up to 7 letters: ".geojson".)
+const FILE = /^[A-Za-z0-9_][A-Za-z0-9_./-]*\.[A-Za-z0-9]{2,7}$/;
 const MEDIA_EXT = /\.(mp3|m4a|aac|ogg|oga|opus|wav|webm|flac|jpg|jpeg|png|webp|gif|svg|avif|json|geojson)$/i;
 const ASKS = ['name', 'by', 'cat', 'era', 'country', 'year', 'where', 'order'];
 const SHOWS = ['audio', 'img', 'name', 'text', 'quote'];

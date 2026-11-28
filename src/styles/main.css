@@ -1771,6 +1771,13 @@ html.dt-cosmos .brand-name { color: #f2f5fa; text-shadow: 0 1px 6px rgba(0,0,0,.
 .custom-tag { display: inline-block; font-size: var(--fs-xs); font-weight: 800; letter-spacing: .04em; text-transform: uppercase; padding: 1px 6px; border-radius: var(--r-sm); background: rgba(190, 75, 219, .16); color: #be4bdb; border: 1px solid rgba(190, 75, 219, .45); vertical-align: 1px; line-height: 1.4; white-space: nowrap; }
 :root[data-theme="light"] .custom-tag { color: #9c36b5; }
 .mode-title .custom-tag, .fcard-name .custom-tag, .badge-name .custom-tag { margin-left: 6px; }
+/* The add-ons' filters (v0.58.0): the mark in a filter's row and legend, a card's foot, a world's custom filters. */
+.arow-name .custom-tag, .legend-title .custom-tag, .lg-title .custom-tag { margin-left: 6px; }
+.addon-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; margin: 10px 2px 0; font-size: var(--fs-xs); color: var(--muted); }
+.addon-card .item-clip { margin-top: 8px; }
+.wd-custom { margin-top: 8px; }
+.wd-custom-title { margin: 0 2px 4px; font-size: var(--fs-xs); font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+.wd-custom .chip .custom-tag { margin-left: 2px; }
 .addons.drop { outline: 2px dashed var(--accent); outline-offset: 4px; border-radius: var(--r-md); }
 .addons-link { display: flex; gap: 6px; margin: 8px 0; }
 .addons-url { flex: 1; min-width: 0; font-size: var(--fs-lg); padding: 6px 10px; border-radius: var(--r-md); border: 1px solid var(--line-strong); background: var(--chip); color: var(--text); }
