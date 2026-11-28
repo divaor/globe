@@ -1766,3 +1766,26 @@ html.dt-cosmos .brand-name { color: #f2f5fa; text-shadow: 0 1px 6px rgba(0,0,0,.
 .tonight .tn-legend i.day { background: #8fc0ec; } .tonight .tn-legend i.tw { background: #5a6fae; }
 .tonight .tn-legend i.night { background: #0a0e25; box-shadow: inset 0 0 0 1px var(--line); } .tonight .tn-legend i.moon { background: #ebebe1; }
 .tonight .tn-foot { margin-top: 8px; }
+
+/* Add-ons (v0.58.0): the Custom mark on everything a pack adds, and the add-ons panel. */
+.custom-tag { display: inline-block; font-size: var(--fs-xs); font-weight: 800; letter-spacing: .04em; text-transform: uppercase; padding: 1px 6px; border-radius: var(--r-sm); background: rgba(190, 75, 219, .16); color: #be4bdb; border: 1px solid rgba(190, 75, 219, .45); vertical-align: 1px; line-height: 1.4; white-space: nowrap; }
+:root[data-theme="light"] .custom-tag { color: #9c36b5; }
+.mode-title .custom-tag, .fcard-name .custom-tag, .badge-name .custom-tag { margin-left: 6px; }
+.addons.drop { outline: 2px dashed var(--accent); outline-offset: 4px; border-radius: var(--r-md); }
+.addons-link { display: flex; gap: 6px; margin: 8px 0; }
+.addons-url { flex: 1; min-width: 0; font-size: var(--fs-lg); padding: 6px 10px; border-radius: var(--r-md); border: 1px solid var(--line-strong); background: var(--chip); color: var(--text); }
+.addons-status:empty { display: none; }
+.addons-status { margin: 8px 0; }
+.addons-preview, .addons-row { padding: 10px 12px; border-radius: var(--r-md); border: 1px solid var(--line); background: var(--chip); margin: 6px 0; }
+.addons-preview p, .addons-row p { margin: 4px 0; }
+.addons-head { display: flex; align-items: center; gap: 10px; }
+.addons-icon { font-size: var(--icon-md); flex: none; }
+.addons-icon.big { font-size: var(--fs-2xl); }
+.addons-title { display: flex; flex-direction: column; min-width: 0; gap: 2px; }
+.addons-issues { margin: 4px 0 0; padding-left: 18px; font-size: var(--fs-sm); max-height: 220px; overflow: auto; }
+.addons-issues.err li { color: #e8590c; }
+.addons-issues code { font-size: var(--fs-xs); background: var(--chip-on); padding: 0 4px; border-radius: var(--r-xs); color: var(--text); }
+.addons-details details { margin: 6px 0; }
+.addons-credits ul { padding-left: 18px; margin: 4px 0; }
+.addons-switch { margin-right: auto; }
+.pill.danger { color: #e8590c; }
