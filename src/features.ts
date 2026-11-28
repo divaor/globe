@@ -54,6 +54,7 @@ import { backGesture } from './ui/backnav';
 import { Addons } from './addons/addons';
 import { AddonsPanel } from './addons/panel';
 import { addonProgress } from './addons/badges';
+import { attachLearn } from './addons/learn';
 import { progressExtras } from './learn/progress';
 
 
@@ -257,7 +258,7 @@ export async function startFeatures(app: App, shell: Shell, shared: URLSearchPar
   // - filters on the Earth and on the other worlds
   //   [addons:filters]
   // - quizzes, tours, daily challenges, search
-  //   [addons:learn]
+  attachLearn(addons, { app, shell, space, around, sky, orrery, time, today, learn, play });
   void addons.init();
   if (shared.get('addon')) setTimeout(() => void addonsPanel.fromLink(shared.get('addon')!), 600);
   const atlas = { app, shell, time, tools, learn, personal, compare, terrain, terrain3d, space, orrery, sky, tonight, around, galaxy, elements, myData, addons, hop, play, guide, art, lives, wild, plants, inside, deep, legacy, master, fill, onmap, today, reminders, i18n: { L, t, tx, nm }, outside: { fetch: outside, inatLoad, clientName } };

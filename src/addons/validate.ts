@@ -216,7 +216,7 @@ export function checkPack(raw: unknown, ctx: CheckContext = {}): Checked {
     if (g.label != null) text(g.label, `${path}.label`);
     num(g.count, `${path}.count`, 1, 100, true); num(g.km, `${path}.km`, 1, 20000);
     const pool = pick(g.from, `${path}.from`);
-    const need = ask === 'order' ? 4 : ask === 'where' ? 1 : ask.startsWith('fact:') ? 2 : 4;
+    const need = ask === 'order' ? 4 : ask === 'where' ? 1 : 2;
     const fits = pool.filter((x) => {
       if (ask === 'by') return x.by != null;
       if (ask === 'cat') return x.cat != null;
@@ -230,6 +230,7 @@ export function checkPack(raw: unknown, ctx: CheckContext = {}): Checked {
     if (g.show === 'audio' && !fits.some((x) => x.audio)) err(`${path}.show`, 'None of these items has "audio".');
     if (g.show === 'img' && !fits.some((x) => x.img)) err(`${path}.show`, 'None of these items has "img".');
     if (fits.length < need) err(path, `Only ${fits.length} item(s) fit "${ask}"${where ? ` in ${where}` : ''}: it needs at least ${need}.`);
+    else if (ask === 'name' && fits.length < 4) warn(path, `Only ${fits.length} items fit: questions will have fewer than four choices.`);
     if (['by', 'cat', 'era', 'country'].includes(ask)) {
       const answers = new Set(fits.map((x) => (ask === 'era' ? x.era ?? eras.find((e) => inEra(x, e.id as string))?.id : x[ask]) as string));
       if (answers.size < 2) err(path, `All these items have the same "${ask}": nothing to choose between.`);

@@ -255,6 +255,9 @@ export class Learn {
   orrery: { show: (jd: number, scale?: 'inner' | 'planets' | 'outer', speed?: number) => void } | null = null;
   /** Called before a quiz or a tour starts, so a map game (play/hop.ts, set in main.ts) leaves the map to it. */
   beforeStart: (() => void) | null = null;
+  /** Add-ons (v0.58.0): the packs' quizzes and tours, a Custom section at the top of the Quiz and Guided tours panels. */
+  extraQuizzes: (() => HTMLElement | null) | null = null;
+  extraTours: (() => HTMLElement | null) | null = null;
   /** Closes the quiz or tour on screen (a map game is starting). */
   async closeAll() { this.stopTour(); await this.stopQuiz(); }
   /** A quiz or a tour is on screen (the back button closes it). */
@@ -456,7 +459,7 @@ export class Learn {
     const list = h('div', { class: 'mode-list' }, ...table.slice(0, 5).map(card));
     const games = h('div', { class: 'mode-list' }, ...table.filter(([k]) => k === 'order' || k === 'deeporder' || k === 'detective').map(card));
     const list2 = h('div', { class: 'mode-list' }, ...table.slice(7).map(card));
-    this.shell.openPanel('quiz', L('Quiz', 'Concurso'), h('div', null, this.dailyCards(), h('h3', { class: 'sec-title' }, L('Region', 'Región')), regionRow, h('h3', { class: 'sec-title' }, L('Game', 'Juego')), list,
+    this.shell.openPanel('quiz', L('Quiz', 'Concurso'), h('div', null, this.dailyCards(), this.extraQuizzes?.() ?? '', h('h3', { class: 'sec-title' }, L('Region', 'Región')), regionRow, h('h3', { class: 'sec-title' }, L('Game', 'Juego')), list,
       h('h3', { class: 'sec-title' }, L('Games of time', 'Juegos del tiempo')), games,
       h('h3', { class: 'sec-title' }, L('History, culture, life, sport and travel', 'Historia, cultura, vida, deporte y viajes')), list2));
   }
@@ -2558,6 +2561,8 @@ export class Learn {
   // ---- Tours ----------------------------------------------------------------------------------
   private openTours() {
     const body = h('div');
+    const extra = this.extraTours?.();
+    if (extra) body.append(extra);
     const groups: [Tour['group'], string][] = [[undefined, L('Our planet', 'Nuestro planeta')], ['cities', L('Cities through time', 'Ciudades a través del tiempo')], ['history', L('History and culture', 'Historia y cultura')], ['life', L('Life through time', 'La vida en el tiempo')], ['games', L('Games of the world', 'Juegos del mundo')], ['journeys', L('Journeys and trade routes', 'Viajes y rutas comerciales')], ['beliefs', L('Religions and philosophies', 'Religiones y filosofías')], ['writing', L('Writing and languages', 'Escritura y lenguas')], ['plagues', L('Plagues and cures', 'Epidemias y curas')], ['disasters', L('Natural disasters', 'Desastres naturales')], ['music', L('Music and dance', 'Música y baile')], ['books', L('Books and writers', 'Libros y escritores')], ['art', L('Art of the world', 'Arte del mundo')], ['inventions', L('Inventions', 'Inventos')], ['heritage', L('World Heritage', 'Patrimonio de la Humanidad')], ['space', L('Beyond Earth', 'Más allá de la Tierra')], ['nature', L('Wild world', 'Mundo salvaje')]];
     for (const [group, title] of groups) {
       const list = h('div', { class: 'mode-list' });
