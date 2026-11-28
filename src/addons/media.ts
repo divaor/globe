@@ -48,6 +48,13 @@ export function commonsFile(file: string, width = 640) {
   };
 }
 
+/** The media types of a pack's files, by their extension. */
+const TYPES: Record<string, string> = {
+  svg: 'image/svg+xml', jpg: 'image/jpeg', jpeg: 'image/jpeg', png: 'image/png', webp: 'image/webp', gif: 'image/gif', avif: 'image/avif',
+  mp3: 'audio/mpeg', m4a: 'audio/mp4', aac: 'audio/aac', wav: 'audio/wav', ogg: 'audio/ogg', oga: 'audio/ogg', opus: 'audio/ogg', webm: 'audio/webm', flac: 'audio/flac',
+  json: 'application/json', geojson: 'application/geo+json',
+};
+
 /** The media of one installed pack: its zip's files and its table of named media. */
 export class PackMedia {
   private urls = new Map<string, string>();
@@ -80,7 +87,9 @@ export class PackMedia {
     if (known) return known;
     const blob = this.files.get(src);
     if (!blob) return null;
-    const u = URL.createObjectURL(blob);
+    // A zip's files come without a type; an SVG picture shows only with its own (other files are known by their bytes).
+    const type = blob.type || TYPES[src.slice(src.lastIndexOf('.') + 1).toLowerCase()] || '';
+    const u = URL.createObjectURL(type && type !== blob.type ? new Blob([blob], { type }) : blob);
     this.urls.set(src, u);
     return u;
   }
