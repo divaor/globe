@@ -510,8 +510,8 @@ export class App {
   }
 
   shareUrl(): string {
-    // A time-travel mode that keeps its own place in the address (a war and its step) shares that.
-    if (this.mode && /[#&](war|eras|food|structures|people|life|games|journeys|beliefs|writing|plagues|disasters|music|books|art|inventions|heritage|space|lives|world|deeptime)=/.test(location.hash)) return location.href;
+    // A time-travel mode that keeps its own place in the address (a war and its step, an add-on's story) shares that.
+    if (this.mode && /[#&](war|eras|food|structures|people|life|games|journeys|beliefs|writing|plagues|disasters|music|books|art|inventions|heritage|space|lives|world|deeptime|addon-story)=/.test(location.hash)) return location.href;
     return `${location.origin}${location.pathname}#${this.shareHash()}`;
   }
 

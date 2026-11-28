@@ -1771,6 +1771,17 @@ html.dt-cosmos .brand-name { color: #f2f5fa; text-shadow: 0 1px 6px rgba(0,0,0,.
 .custom-tag { display: inline-block; font-size: var(--fs-xs); font-weight: 800; letter-spacing: .04em; text-transform: uppercase; padding: 1px 6px; border-radius: var(--r-sm); background: rgba(190, 75, 219, .16); color: #be4bdb; border: 1px solid rgba(190, 75, 219, .45); vertical-align: 1px; line-height: 1.4; white-space: nowrap; }
 :root[data-theme="light"] .custom-tag { color: #9c36b5; }
 .mode-title .custom-tag, .fcard-name .custom-tag, .badge-name .custom-tag { margin-left: 6px; }
+/* Custom stories: the mark beside the story's name in its bar, a step's own picture (small in the bar, large in the
+   details), and whose picture a card shows. */
+.wb-name .custom-tag { flex: none; align-self: center; margin: 0 4px 0 6px; padding: 0 5px; }
+/* (A phone's bar has no room for it beside the name: the list, the cards and the details say it.) */
+@media (max-width: 720px) { .wb-name .custom-tag { display: none; } }
+.wb-pic { border: 0; background: none; padding: 0; cursor: pointer; line-height: 0; }
+.wb-pic img { height: 30px; width: auto; max-width: 56px; object-fit: cover; border-radius: var(--r-xs); border: 1px solid var(--line); }
+.story-step-img { margin: 0 0 10px; text-align: center; }
+.story-step-img figcaption { margin-top: 4px; }
+.card-credit { margin: 2px 0 6px; }
+.addon-story-from { margin-top: 14px; }
 .addons.drop { outline: 2px dashed var(--accent); outline-offset: 4px; border-radius: var(--r-md); }
 .addons-link { display: flex; gap: 6px; margin: 8px 0; }
 .addons-url { flex: 1; min-width: 0; font-size: var(--fs-lg); padding: 6px 10px; border-radius: var(--r-md); border: 1px solid var(--line-strong); background: var(--chip); color: var(--text); }
