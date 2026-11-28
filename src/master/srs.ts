@@ -4,7 +4,10 @@
 // on 3 different days. As it gets better known it is asked harder: picked from a list, then its dot tapped with no
 // list, then (if the reader wants) its name typed. No browser code: scripts/test/master.mjs checks it with Node.
 
-export type DeckId = 'capitals' | 'flags' | 'countries' | 'states' | 'outlines' | 'cities' | 'landmarks' | 'nature';
+export type DeckId = 'capitals' | 'flags' | 'countries' | 'states' | 'outlines' | 'cities' | 'landmarks' | 'nature' | PackDeckId;
+/** An add-on's deck (v0.58.0): "addon:<pack>:<deck>". Its cards are kept beside the app's decks' (none of ALL_DECKS). */
+export type PackDeckId = `addon:${string}`;
+export const isPackDeck = (d: string): d is PackDeckId => d.startsWith('addon:');
 /** The three decks of the world's countries (Your world's "all three" is the least known of them). */
 export type CountryDeck = 'capitals' | 'flags' | 'countries';
 export const DECKS: CountryDeck[] = ['capitals', 'flags', 'countries'];

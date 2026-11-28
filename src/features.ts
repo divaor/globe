@@ -253,7 +253,8 @@ export async function startFeatures(app: App, shell: Shell, shared: URLSearchPar
   // - stories in Time travel (a Custom collection)
   //   [addons:stories]
   // - Fill the map sets and Master the world decks
-  //   [addons:fill-master]
+  fill.usePacks(addons);
+  master.usePacks(addons);
   // - filters on the Earth and on the other worlds
   //   [addons:filters]
   // - quizzes, tours, daily challenges, search

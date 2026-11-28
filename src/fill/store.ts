@@ -15,6 +15,9 @@ export interface FillState {
   states: Record<string, Record<string, number>>;
   /** The country of the day: stars out of the most, a mark per state, which country and category. */
   stateDailies: Record<string, { s: number; n: number; m: string; a3: string; cat: StateCat }>;
+  /** Add-ons' sets (v0.58.0): "pack/set" → each target's stars, by its key ("POL|chopin"; see fill/packs.ts). The
+   *  add-on's own progress keeps each country's best, for its achievements. */
+  packs: Record<string, Record<string, number>>;
 }
 
 const fresh = (): FillState => ({
@@ -23,6 +26,7 @@ const fresh = (): FillState => ({
   settings: { cat: 'countries', scope: 'r:South America', theme: 'all', mode: 'world', a3: 'MEX', scat: 'names' },
   states: {},
   stateDailies: {},
+  packs: {},
 });
 
 let cache: FillState | null = null;
@@ -31,7 +35,7 @@ export function fillState(): FillState {
   const f = fresh();
   try {
     const s = JSON.parse(localStorage.getItem(FILL_KEY) || '{}') as Partial<FillState>;
-    cache = { ...f, ...s, maps: { ...f.maps, ...s.maps }, settings: { ...f.settings, ...s.settings }, dailies: { ...s.dailies }, states: { ...s.states }, stateDailies: { ...s.stateDailies } };
+    cache = { ...f, ...s, maps: { ...f.maps, ...s.maps }, settings: { ...f.settings, ...s.settings }, dailies: { ...s.dailies }, states: { ...s.states }, stateDailies: { ...s.stateDailies }, packs: { ...s.packs } };
   } catch { cache = f; }
   return cache!;
 }

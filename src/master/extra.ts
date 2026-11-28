@@ -20,7 +20,7 @@ import { mainBody } from '../play/outline';
 import { pickCountry } from '../play/pick';
 import { commons, commonsPage, commonsCredit } from '../artguide/data';
 import { neighbours, typedRight, type Country, type DeckData, type Question } from './decks';
-import { shuffle, type DeckId, type Step } from './srs';
+import { shuffle, type DeckId, type PackDeckId, type Step } from './srs';
 
 export type ExtraId = 'outlines' | 'cities' | 'landmarks' | 'nature';
 export const EXTRA_DECKS: ExtraId[] = ['outlines', 'cities', 'landmarks', 'nature'];
@@ -42,7 +42,8 @@ export interface Ctx {
 }
 
 export interface ExtraDeck {
-  id: ExtraId;
+  /** (v0.58.0: an add-on's deck too, master/packs.ts.) */
+  id: ExtraId | PackDeckId;
   /** Its cards, as countries are (id, continent, fame, people); `hard` (v0.39.1, Big cities and Landmarks): the
    *  wider set. */
   load(hard?: boolean): Promise<Country[] | null>;
