@@ -1,0 +1,2394 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://raw.githubusercontent.com/divaor/globe/main/docs/addon.schema.json",
+ "title": "Mundora add-on",
+ "description": "A content pack for Mundora (format 1). The guide: docs/ADDONS.md. Ids: docs/ADDONS-IDS.md. The app’s checker also checks references, files and question pools: node scripts/addons/check.mjs.",
+ "type": "object",
+ "required": [
+  "mundora",
+  "id",
+  "version",
+  "name"
+ ],
+ "additionalProperties": false,
+ "properties": {
+  "$schema": {
+   "type": "string"
+  },
+  "mundora": {
+   "description": "The format version.",
+   "const": 1
+  },
+  "id": {
+   "description": "2–40 lower-case letters, digits and dashes; unique.",
+   "type": "string",
+   "pattern": "^[a-z0-9][a-z0-9-]{1,39}$"
+  },
+  "version": {
+   "type": "string",
+   "pattern": "^\\d+(\\.\\d+){0,3}([-+][0-9A-Za-z.-]+)?$"
+  },
+  "name": {
+   "$ref": "#/$defs/Text"
+  },
+  "description": {
+   "$ref": "#/$defs/Text"
+  },
+  "author": {
+   "type": "string"
+  },
+  "homepage": {
+   "$ref": "#/$defs/Https"
+  },
+  "license": {
+   "type": "string"
+  },
+  "icon": {
+   "type": "string"
+  },
+  "color": {
+   "$ref": "#/$defs/Color"
+  },
+  "languages": {
+   "type": "array",
+   "items": {
+    "enum": [
+     "en",
+     "es",
+     "pt",
+     "fr",
+     "de"
+    ]
+   },
+   "minItems": 1
+  },
+  "update": {
+   "$ref": "#/$defs/Https"
+  },
+  "media": {
+   "type": "object",
+   "additionalProperties": {
+    "$ref": "#/$defs/Media"
+   }
+  },
+  "categories": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/Category"
+   }
+  },
+  "eras": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/Era"
+   }
+  },
+  "places": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/Place"
+   }
+  },
+  "items": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/Item"
+   }
+  },
+  "quizzes": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/Quiz"
+   }
+  },
+  "fills": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/Fill"
+   }
+  },
+  "decks": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/Deck"
+   }
+  },
+  "tours": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/Tour"
+   }
+  },
+  "stories": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/Story"
+   }
+  },
+  "filters": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/Filter"
+   }
+  },
+  "dailies": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/Daily"
+   }
+  },
+  "achievements": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/Achievement"
+   }
+  }
+ },
+ "$defs": {
+  "Id": {
+   "type": "string",
+   "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,79}$"
+  },
+  "Text": {
+   "description": "One string for every language, or {\"en\": …, \"es\": …, \"pt\": …, \"fr\": …, \"de\": …}.",
+   "oneOf": [
+    {
+     "type": "string",
+     "minLength": 1
+    },
+    {
+     "type": "object",
+     "propertyNames": {
+      "enum": [
+       "en",
+       "es",
+       "pt",
+       "fr",
+       "de"
+      ]
+     },
+     "additionalProperties": {
+      "type": "string",
+      "minLength": 1
+     },
+     "minProperties": 1
+    }
+   ]
+  },
+  "LonLat": {
+   "description": "[longitude, latitude] in degrees, east and north positive.",
+   "type": "array",
+   "prefixItems": [
+    {
+     "type": "number",
+     "minimum": -180,
+     "maximum": 180
+    },
+    {
+     "type": "number",
+     "minimum": -90,
+     "maximum": 90
+    }
+   ],
+   "minItems": 2,
+   "maxItems": 2
+  },
+  "World": {
+   "enum": [
+    "earth",
+    "sun",
+    "mercury",
+    "venus",
+    "moon",
+    "mars",
+    "ceres",
+    "vesta",
+    "jupiter",
+    "io",
+    "europa",
+    "ganymede",
+    "callisto",
+    "saturn",
+    "titan",
+    "enceladus",
+    "uranus",
+    "neptune",
+    "triton",
+    "pluto",
+    "charon"
+   ]
+  },
+  "Country": {
+   "description": "ISO 3166-1 alpha-3, capitals (docs/ADDONS-IDS.md#countries).",
+   "type": "string",
+   "pattern": "^[A-Z]{3}$"
+  },
+  "Date": {
+   "description": "\"YYYY\", \"YYYY-MM\" or \"YYYY-MM-DD\"; \"-500\" is 500 BC.",
+   "type": "string",
+   "pattern": "^-?\\d{1,6}(-\\d{2}(-\\d{2})?)?$"
+  },
+  "Color": {
+   "type": "string",
+   "pattern": "^#[0-9a-fA-F]{6}$"
+  },
+  "Https": {
+   "type": "string",
+   "pattern": "^https://"
+  },
+  "Media": {
+   "description": "\"media/x.mp3\" (a zip file), \"@name\" (the media table), \"https://…\", \"commons:File name.ext\", \"data:…\", or {\"src\": …, \"by\", \"license\", \"page\", \"start\", \"end\", \"title\", \"alt\"}.",
+   "oneOf": [
+    {
+     "type": "string",
+     "minLength": 1
+    },
+    {
+     "type": "object",
+     "properties": {
+      "src": {
+       "type": "string",
+       "minLength": 1
+      },
+      "by": {
+       "type": "string"
+      },
+      "license": {
+       "type": "string"
+      },
+      "page": {
+       "type": "string"
+      },
+      "start": {
+       "type": "number",
+       "minimum": 0
+      },
+      "end": {
+       "type": "number",
+       "minimum": 0
+      },
+      "alt": {
+       "$ref": "#/$defs/Text"
+      },
+      "title": {
+       "$ref": "#/$defs/Text"
+      }
+     },
+     "required": [
+      "src"
+     ],
+     "additionalProperties": false
+    }
+   ]
+  },
+  "Category": {
+   "type": "object",
+   "properties": {
+    "id": {
+     "$ref": "#/$defs/Id"
+    },
+    "name": {
+     "$ref": "#/$defs/Text"
+    },
+    "icon": {
+     "type": "string"
+    },
+    "color": {
+     "$ref": "#/$defs/Color"
+    }
+   },
+   "required": [
+    "id",
+    "name"
+   ],
+   "additionalProperties": false
+  },
+  "Era": {
+   "type": "object",
+   "properties": {
+    "id": {
+     "$ref": "#/$defs/Id"
+    },
+    "name": {
+     "$ref": "#/$defs/Text"
+    },
+    "start": {
+     "type": "number"
+    },
+    "end": {
+     "type": "number"
+    },
+    "icon": {
+     "type": "string"
+    },
+    "color": {
+     "$ref": "#/$defs/Color"
+    },
+    "text": {
+     "$ref": "#/$defs/Text"
+    }
+   },
+   "required": [
+    "id",
+    "name",
+    "start",
+    "end"
+   ],
+   "additionalProperties": false
+  },
+  "Place": {
+   "type": "object",
+   "properties": {
+    "id": {
+     "$ref": "#/$defs/Id"
+    },
+    "name": {
+     "$ref": "#/$defs/Text"
+    },
+    "at": {
+     "$ref": "#/$defs/LonLat"
+    },
+    "world": {
+     "$ref": "#/$defs/World"
+    },
+    "zoom": {
+     "type": "number",
+     "minimum": 0.5,
+     "maximum": 40
+    },
+    "icon": {
+     "type": "string"
+    },
+    "text": {
+     "$ref": "#/$defs/Text"
+    },
+    "img": {
+     "$ref": "#/$defs/Media"
+    }
+   },
+   "required": [
+    "id",
+    "name",
+    "at"
+   ],
+   "additionalProperties": false
+  },
+  "Item": {
+   "type": "object",
+   "properties": {
+    "id": {
+     "$ref": "#/$defs/Id"
+    },
+    "name": {
+     "$ref": "#/$defs/Text"
+    },
+    "cat": {
+     "$ref": "#/$defs/Id"
+    },
+    "tags": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "icon": {
+     "type": "string"
+    },
+    "at": {
+     "$ref": "#/$defs/LonLat"
+    },
+    "place": {
+     "$ref": "#/$defs/Id"
+    },
+    "world": {
+     "$ref": "#/$defs/World"
+    },
+    "country": {
+     "$ref": "#/$defs/Country"
+    },
+    "date": {
+     "$ref": "#/$defs/Date"
+    },
+    "end": {
+     "$ref": "#/$defs/Date"
+    },
+    "era": {
+     "$ref": "#/$defs/Id"
+    },
+    "by": {
+     "type": "string"
+    },
+    "text": {
+     "$ref": "#/$defs/Text"
+    },
+    "details": {
+     "$ref": "#/$defs/Text"
+    },
+    "quote": {
+     "$ref": "#/$defs/Text"
+    },
+    "img": {
+     "$ref": "#/$defs/Media"
+    },
+    "audio": {
+     "$ref": "#/$defs/Media"
+    },
+    "link": {
+     "$ref": "#/$defs/Https"
+    },
+    "wiki": {
+     "$ref": "#/$defs/Text"
+    },
+    "facts": {
+     "type": "object",
+     "additionalProperties": {
+      "type": [
+       "string",
+       "number"
+      ]
+     }
+    },
+    "aka": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    }
+   },
+   "required": [
+    "id",
+    "name"
+   ],
+   "additionalProperties": false
+  },
+  "ItemQuery": {
+   "type": "object",
+   "properties": {
+    "cat": {
+     "oneOf": [
+      {
+       "$ref": "#/$defs/Id"
+      },
+      {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/Id"
+       }
+      }
+     ]
+    },
+    "tags": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "era": {
+     "oneOf": [
+      {
+       "$ref": "#/$defs/Id"
+      },
+      {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/Id"
+       }
+      }
+     ]
+    },
+    "ids": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/Id"
+     }
+    },
+    "has": {
+     "type": "array",
+     "items": {
+      "enum": [
+       "audio",
+       "img",
+       "at",
+       "date",
+       "by",
+       "era",
+       "country",
+       "text",
+       "quote"
+      ]
+     }
+    }
+   },
+   "required": [],
+   "additionalProperties": false
+  },
+  "Generate": {
+   "type": "object",
+   "properties": {
+    "from": {
+     "$ref": "#/$defs/ItemQuery"
+    },
+    "ask": {
+     "anyOf": [
+      {
+       "enum": [
+        "name",
+        "by",
+        "cat",
+        "era",
+        "country",
+        "year",
+        "where",
+        "order"
+       ]
+      },
+      {
+       "type": "string",
+       "pattern": "^fact:.+"
+      }
+     ]
+    },
+    "show": {
+     "enum": [
+      "audio",
+      "img",
+      "name",
+      "text",
+      "quote"
+     ]
+    },
+    "prompt": {
+     "$ref": "#/$defs/Text"
+    },
+    "count": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 100
+    },
+    "km": {
+     "type": "number",
+     "minimum": 1
+    },
+    "label": {
+     "$ref": "#/$defs/Text"
+    }
+   },
+   "required": [
+    "ask"
+   ],
+   "additionalProperties": false
+  },
+  "View": {
+   "type": "object",
+   "properties": {
+    "world": {
+     "$ref": "#/$defs/World"
+    },
+    "at": {
+     "$ref": "#/$defs/LonLat"
+    },
+    "zoom": {
+     "type": "number",
+     "minimum": 0.5,
+     "maximum": 40
+    },
+    "place": {
+     "$ref": "#/$defs/Id"
+    },
+    "map": {
+     "enum": [
+      "photo",
+      "elev"
+     ]
+    },
+    "filters": {
+     "description": "The app’s filter ids (docs/ADDONS-IDS.md#filters) and this pack’s filter ids.",
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "highlight": {
+     "description": "Countries shaded (Earth).",
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/Country"
+     }
+    },
+    "color": {
+     "$ref": "#/$defs/Color"
+    },
+    "pins": {
+     "type": "array",
+     "items": {
+      "oneOf": [
+       {
+        "$ref": "#/$defs/Id"
+       },
+       {
+        "type": "object",
+        "properties": {
+         "at": {
+          "$ref": "#/$defs/LonLat"
+         },
+         "label": {
+          "$ref": "#/$defs/Text"
+         },
+         "icon": {
+          "type": "string"
+         }
+        },
+        "required": [
+         "at"
+        ],
+        "additionalProperties": false
+       }
+      ]
+     }
+    },
+    "route": {
+     "type": "array",
+     "items": {
+      "oneOf": [
+       {
+        "$ref": "#/$defs/Id"
+       },
+       {
+        "$ref": "#/$defs/LonLat"
+       }
+      ]
+     },
+     "minItems": 2
+    },
+    "bare": {
+     "type": "boolean"
+    },
+    "solar": {
+     "type": "object",
+     "properties": {
+      "date": {
+       "$ref": "#/$defs/Date"
+      },
+      "scale": {
+       "enum": [
+        "inner",
+        "planets",
+        "outer"
+       ]
+      },
+      "speed": {
+       "type": "number",
+       "minimum": 0
+      }
+     },
+     "required": [],
+     "additionalProperties": false
+    },
+    "space": {
+     "type": "object",
+     "properties": {
+      "body": {
+       "$ref": "#/$defs/World"
+      },
+      "follow": {
+       "enum": [
+        "mercury",
+        "venus",
+        "earth",
+        "mars",
+        "vesta",
+        "ceres",
+        "jupiter",
+        "saturn",
+        "uranus",
+        "neptune",
+        "pluto"
+       ]
+      },
+      "lock": {
+       "enum": [
+        "free",
+        "orbit",
+        "planet",
+        "sun",
+        "ride"
+       ]
+      },
+      "speed": {
+       "enum": [
+        "hour",
+        "day",
+        "week",
+        "month",
+        "year",
+        "decade"
+       ]
+      },
+      "zoom": {
+       "type": "number",
+       "minimum": 0.01,
+       "maximum": 40
+      }
+     },
+     "required": [],
+     "additionalProperties": false
+    },
+    "sky": {
+     "type": "object",
+     "properties": {
+      "target": {
+       "type": "string"
+      },
+      "star": {
+       "type": "string"
+      },
+      "place": {
+       "$ref": "#/$defs/LonLat"
+      },
+      "time": {
+       "type": "string",
+       "format": "date-time"
+      },
+      "fov": {
+       "type": "number",
+       "minimum": 1,
+       "maximum": 180
+      },
+      "frame": {
+       "enum": [
+        "horizon",
+        "celestial"
+       ]
+      },
+      "ra": {
+       "type": "number",
+       "minimum": 0,
+       "maximum": 360
+      },
+      "dec": {
+       "type": "number",
+       "minimum": -90,
+       "maximum": 90
+      },
+      "focus": {
+       "type": "string"
+      },
+      "bare": {
+       "type": "boolean"
+      }
+     },
+     "required": [],
+     "additionalProperties": false
+    },
+    "galaxy": {
+     "type": "string"
+    },
+    "story": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "$ref": "#/$defs/Id"
+      },
+      "step": {
+       "type": "integer",
+       "minimum": 1
+      }
+     },
+     "required": [
+      "id"
+     ],
+     "additionalProperties": false
+    }
+   },
+   "required": [],
+   "additionalProperties": false
+  },
+  "Question": {
+   "oneOf": [
+    {
+     "type": "object",
+     "properties": {
+      "type": {
+       "const": "choice"
+      },
+      "q": {
+       "$ref": "#/$defs/Text"
+      },
+      "img": {
+       "$ref": "#/$defs/Media"
+      },
+      "audio": {
+       "$ref": "#/$defs/Media"
+      },
+      "view": {
+       "$ref": "#/$defs/View"
+      },
+      "after": {
+       "$ref": "#/$defs/View"
+      },
+      "note": {
+       "$ref": "#/$defs/Text"
+      },
+      "item": {
+       "$ref": "#/$defs/Id"
+      },
+      "answer": {
+       "$ref": "#/$defs/Text"
+      },
+      "wrong": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/Text"
+       },
+       "minItems": 1,
+       "maxItems": 5
+      }
+     },
+     "required": [
+      "q",
+      "answer",
+      "wrong"
+     ],
+     "additionalProperties": false
+    },
+    {
+     "type": "object",
+     "properties": {
+      "type": {
+       "const": "truefalse"
+      },
+      "q": {
+       "$ref": "#/$defs/Text"
+      },
+      "img": {
+       "$ref": "#/$defs/Media"
+      },
+      "audio": {
+       "$ref": "#/$defs/Media"
+      },
+      "view": {
+       "$ref": "#/$defs/View"
+      },
+      "after": {
+       "$ref": "#/$defs/View"
+      },
+      "note": {
+       "$ref": "#/$defs/Text"
+      },
+      "item": {
+       "$ref": "#/$defs/Id"
+      },
+      "answer": {
+       "type": "boolean"
+      }
+     },
+     "required": [
+      "type",
+      "q",
+      "answer"
+     ],
+     "additionalProperties": false
+    },
+    {
+     "type": "object",
+     "properties": {
+      "type": {
+       "const": "tap"
+      },
+      "q": {
+       "$ref": "#/$defs/Text"
+      },
+      "img": {
+       "$ref": "#/$defs/Media"
+      },
+      "audio": {
+       "$ref": "#/$defs/Media"
+      },
+      "view": {
+       "$ref": "#/$defs/View"
+      },
+      "after": {
+       "$ref": "#/$defs/View"
+      },
+      "note": {
+       "$ref": "#/$defs/Text"
+      },
+      "item": {
+       "$ref": "#/$defs/Id"
+      },
+      "at": {
+       "$ref": "#/$defs/LonLat"
+      },
+      "place": {
+       "$ref": "#/$defs/Id"
+      },
+      "world": {
+       "$ref": "#/$defs/World"
+      },
+      "km": {
+       "type": "number",
+       "minimum": 1
+      },
+      "country": {
+       "$ref": "#/$defs/Country"
+      }
+     },
+     "required": [
+      "type",
+      "q"
+     ],
+     "additionalProperties": false
+    },
+    {
+     "type": "object",
+     "properties": {
+      "type": {
+       "const": "year"
+      },
+      "q": {
+       "$ref": "#/$defs/Text"
+      },
+      "img": {
+       "$ref": "#/$defs/Media"
+      },
+      "audio": {
+       "$ref": "#/$defs/Media"
+      },
+      "view": {
+       "$ref": "#/$defs/View"
+      },
+      "after": {
+       "$ref": "#/$defs/View"
+      },
+      "note": {
+       "$ref": "#/$defs/Text"
+      },
+      "item": {
+       "$ref": "#/$defs/Id"
+      },
+      "year": {
+       "type": "integer"
+      },
+      "options": {
+       "type": "array",
+       "items": {
+        "type": "integer"
+       },
+       "minItems": 2,
+       "maxItems": 6
+      }
+     },
+     "required": [
+      "type",
+      "q",
+      "year"
+     ],
+     "additionalProperties": false
+    },
+    {
+     "type": "object",
+     "properties": {
+      "type": {
+       "const": "order"
+      },
+      "q": {
+       "$ref": "#/$defs/Text"
+      },
+      "img": {
+       "$ref": "#/$defs/Media"
+      },
+      "audio": {
+       "$ref": "#/$defs/Media"
+      },
+      "view": {
+       "$ref": "#/$defs/View"
+      },
+      "after": {
+       "$ref": "#/$defs/View"
+      },
+      "note": {
+       "$ref": "#/$defs/Text"
+      },
+      "item": {
+       "$ref": "#/$defs/Id"
+      },
+      "things": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "text": {
+          "$ref": "#/$defs/Text"
+         },
+         "value": {
+          "type": "number"
+         },
+         "img": {
+          "$ref": "#/$defs/Media"
+         }
+        },
+        "required": [
+         "text",
+         "value"
+        ],
+        "additionalProperties": false
+       },
+       "minItems": 3,
+       "maxItems": 6
+      },
+      "low": {
+       "$ref": "#/$defs/Text"
+      },
+      "high": {
+       "$ref": "#/$defs/Text"
+      }
+     },
+     "required": [
+      "type",
+      "q",
+      "things"
+     ],
+     "additionalProperties": false
+    }
+   ]
+  },
+  "Quiz": {
+   "type": "object",
+   "properties": {
+    "id": {
+     "$ref": "#/$defs/Id"
+    },
+    "name": {
+     "$ref": "#/$defs/Text"
+    },
+    "desc": {
+     "$ref": "#/$defs/Text"
+    },
+    "icon": {
+     "type": "string"
+    },
+    "count": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 100
+    },
+    "order": {
+     "enum": [
+      "shuffle",
+      "given"
+     ]
+    },
+    "questions": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/Question"
+     }
+    },
+    "generate": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/Generate"
+     }
+    },
+    "world": {
+     "$ref": "#/$defs/World"
+    }
+   },
+   "required": [
+    "id",
+    "name"
+   ],
+   "additionalProperties": false
+  },
+  "Fill": {
+   "type": "object",
+   "properties": {
+    "id": {
+     "$ref": "#/$defs/Id"
+    },
+    "name": {
+     "$ref": "#/$defs/Text"
+    },
+    "desc": {
+     "$ref": "#/$defs/Text"
+    },
+    "icon": {
+     "type": "string"
+    },
+    "prompt": {
+     "$ref": "#/$defs/Text"
+    },
+    "targets": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "country": {
+        "$ref": "#/$defs/Country"
+       },
+       "name": {
+        "$ref": "#/$defs/Text"
+       },
+       "item": {
+        "$ref": "#/$defs/Id"
+       },
+       "img": {
+        "$ref": "#/$defs/Media"
+       },
+       "audio": {
+        "$ref": "#/$defs/Media"
+       },
+       "clues": {
+        "type": "array",
+        "items": {
+         "$ref": "#/$defs/Text"
+        },
+        "minItems": 1,
+        "maxItems": 6
+       },
+       "note": {
+        "$ref": "#/$defs/Text"
+       }
+      },
+      "required": [
+       "country"
+      ],
+      "additionalProperties": false
+     },
+     "minItems": 1
+    }
+   },
+   "required": [
+    "id",
+    "name",
+    "targets"
+   ],
+   "additionalProperties": false
+  },
+  "Deck": {
+   "type": "object",
+   "properties": {
+    "id": {
+     "$ref": "#/$defs/Id"
+    },
+    "name": {
+     "$ref": "#/$defs/Text"
+    },
+    "desc": {
+     "$ref": "#/$defs/Text"
+    },
+    "icon": {
+     "type": "string"
+    },
+    "cards": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "$ref": "#/$defs/Id"
+       },
+       "q": {
+        "$ref": "#/$defs/Text"
+       },
+       "img": {
+        "$ref": "#/$defs/Media"
+       },
+       "audio": {
+        "$ref": "#/$defs/Media"
+       },
+       "answer": {
+        "$ref": "#/$defs/Text"
+       },
+       "wrong": {
+        "type": "array",
+        "items": {
+         "$ref": "#/$defs/Text"
+        },
+        "minItems": 1,
+        "maxItems": 5
+       },
+       "aka": {
+        "type": "array",
+        "items": {
+         "type": "string"
+        }
+       },
+       "country": {
+        "$ref": "#/$defs/Country"
+       },
+       "note": {
+        "$ref": "#/$defs/Text"
+       }
+      },
+      "required": [
+       "id",
+       "q",
+       "answer"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "generate": {
+     "type": "object",
+     "properties": {
+      "from": {
+       "$ref": "#/$defs/ItemQuery"
+      },
+      "show": {
+       "enum": [
+        "audio",
+        "img",
+        "name",
+        "text",
+        "quote"
+       ]
+      },
+      "ask": {
+       "enum": [
+        "name",
+        "by",
+        "country",
+        "era"
+       ]
+      },
+      "prompt": {
+       "$ref": "#/$defs/Text"
+      }
+     },
+     "required": [
+      "ask"
+     ],
+     "additionalProperties": false
+    }
+   },
+   "required": [
+    "id",
+    "name"
+   ],
+   "additionalProperties": false
+  },
+  "Stop": {
+   "type": "object",
+   "properties": {
+    "world": {
+     "$ref": "#/$defs/World"
+    },
+    "at": {
+     "$ref": "#/$defs/LonLat"
+    },
+    "zoom": {
+     "type": "number",
+     "minimum": 0.5,
+     "maximum": 40
+    },
+    "place": {
+     "$ref": "#/$defs/Id"
+    },
+    "map": {
+     "enum": [
+      "photo",
+      "elev"
+     ]
+    },
+    "filters": {
+     "description": "The app’s filter ids (docs/ADDONS-IDS.md#filters) and this pack’s filter ids.",
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "highlight": {
+     "description": "Countries shaded (Earth).",
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/Country"
+     }
+    },
+    "color": {
+     "$ref": "#/$defs/Color"
+    },
+    "pins": {
+     "type": "array",
+     "items": {
+      "oneOf": [
+       {
+        "$ref": "#/$defs/Id"
+       },
+       {
+        "type": "object",
+        "properties": {
+         "at": {
+          "$ref": "#/$defs/LonLat"
+         },
+         "label": {
+          "$ref": "#/$defs/Text"
+         },
+         "icon": {
+          "type": "string"
+         }
+        },
+        "required": [
+         "at"
+        ],
+        "additionalProperties": false
+       }
+      ]
+     }
+    },
+    "route": {
+     "type": "array",
+     "items": {
+      "oneOf": [
+       {
+        "$ref": "#/$defs/Id"
+       },
+       {
+        "$ref": "#/$defs/LonLat"
+       }
+      ]
+     },
+     "minItems": 2
+    },
+    "bare": {
+     "type": "boolean"
+    },
+    "solar": {
+     "type": "object",
+     "properties": {
+      "date": {
+       "$ref": "#/$defs/Date"
+      },
+      "scale": {
+       "enum": [
+        "inner",
+        "planets",
+        "outer"
+       ]
+      },
+      "speed": {
+       "type": "number",
+       "minimum": 0
+      }
+     },
+     "required": [],
+     "additionalProperties": false
+    },
+    "space": {
+     "type": "object",
+     "properties": {
+      "body": {
+       "$ref": "#/$defs/World"
+      },
+      "follow": {
+       "enum": [
+        "mercury",
+        "venus",
+        "earth",
+        "mars",
+        "vesta",
+        "ceres",
+        "jupiter",
+        "saturn",
+        "uranus",
+        "neptune",
+        "pluto"
+       ]
+      },
+      "lock": {
+       "enum": [
+        "free",
+        "orbit",
+        "planet",
+        "sun",
+        "ride"
+       ]
+      },
+      "speed": {
+       "enum": [
+        "hour",
+        "day",
+        "week",
+        "month",
+        "year",
+        "decade"
+       ]
+      },
+      "zoom": {
+       "type": "number",
+       "minimum": 0.01,
+       "maximum": 40
+      }
+     },
+     "required": [],
+     "additionalProperties": false
+    },
+    "sky": {
+     "type": "object",
+     "properties": {
+      "target": {
+       "type": "string"
+      },
+      "star": {
+       "type": "string"
+      },
+      "place": {
+       "$ref": "#/$defs/LonLat"
+      },
+      "time": {
+       "type": "string",
+       "format": "date-time"
+      },
+      "fov": {
+       "type": "number",
+       "minimum": 1,
+       "maximum": 180
+      },
+      "frame": {
+       "enum": [
+        "horizon",
+        "celestial"
+       ]
+      },
+      "ra": {
+       "type": "number",
+       "minimum": 0,
+       "maximum": 360
+      },
+      "dec": {
+       "type": "number",
+       "minimum": -90,
+       "maximum": 90
+      },
+      "focus": {
+       "type": "string"
+      },
+      "bare": {
+       "type": "boolean"
+      }
+     },
+     "required": [],
+     "additionalProperties": false
+    },
+    "galaxy": {
+     "type": "string"
+    },
+    "story": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "$ref": "#/$defs/Id"
+      },
+      "step": {
+       "type": "integer",
+       "minimum": 1
+      }
+     },
+     "required": [
+      "id"
+     ],
+     "additionalProperties": false
+    },
+    "title": {
+     "$ref": "#/$defs/Text"
+    },
+    "text": {
+     "$ref": "#/$defs/Text"
+    },
+    "icon": {
+     "type": "string"
+    },
+    "img": {
+     "$ref": "#/$defs/Media"
+    },
+    "caption": {
+     "$ref": "#/$defs/Text"
+    },
+    "sound": {
+     "$ref": "#/$defs/Media"
+    },
+    "music": {
+     "oneOf": [
+      {
+       "type": "null"
+      },
+      {
+       "$ref": "#/$defs/Media"
+      },
+      {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/Media"
+       }
+      }
+     ]
+    },
+    "seconds": {
+     "type": "number",
+     "minimum": 2,
+     "maximum": 600
+    },
+    "item": {
+     "$ref": "#/$defs/Id"
+    }
+   },
+   "required": [
+    "title",
+    "text"
+   ],
+   "additionalProperties": false
+  },
+  "Tour": {
+   "type": "object",
+   "properties": {
+    "id": {
+     "$ref": "#/$defs/Id"
+    },
+    "name": {
+     "$ref": "#/$defs/Text"
+    },
+    "desc": {
+     "$ref": "#/$defs/Text"
+    },
+    "icon": {
+     "type": "string"
+    },
+    "music": {
+     "oneOf": [
+      {
+       "$ref": "#/$defs/Media"
+      },
+      {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/Media"
+       }
+      }
+     ]
+    },
+    "volume": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1
+    },
+    "stops": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/Stop"
+     },
+     "minItems": 1,
+     "maxItems": 200
+    }
+   },
+   "required": [
+    "id",
+    "name",
+    "stops"
+   ],
+   "additionalProperties": false
+  },
+  "AreaShape": {
+   "type": "object",
+   "properties": {
+    "countries": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/Country"
+     }
+    },
+    "geojson": {
+     "oneOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "object"
+      }
+     ]
+    },
+    "circle": {
+     "type": "object",
+     "properties": {
+      "at": {
+       "$ref": "#/$defs/LonLat"
+      },
+      "km": {
+       "type": "number",
+       "minimum": 1
+      }
+     },
+     "required": [
+      "at",
+      "km"
+     ],
+     "additionalProperties": false
+    },
+    "poly": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/LonLat"
+     },
+     "minItems": 3
+    }
+   },
+   "required": [],
+   "additionalProperties": false
+  },
+  "Area": {
+   "oneOf": [
+    {
+     "$ref": "#/$defs/Country"
+    },
+    {
+     "$ref": "#/$defs/AreaShape"
+    },
+    {
+     "type": "array",
+     "items": {
+      "oneOf": [
+       {
+        "$ref": "#/$defs/Country"
+       },
+       {
+        "$ref": "#/$defs/AreaShape"
+       }
+      ]
+     },
+     "minItems": 1
+    }
+   ]
+  },
+  "Story": {
+   "type": "object",
+   "properties": {
+    "id": {
+     "$ref": "#/$defs/Id"
+    },
+    "name": {
+     "$ref": "#/$defs/Text"
+    },
+    "summary": {
+     "$ref": "#/$defs/Text"
+    },
+    "icon": {
+     "type": "string"
+    },
+    "start": {
+     "$ref": "#/$defs/Date"
+    },
+    "end": {
+     "$ref": "#/$defs/Date"
+    },
+    "sides": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "$ref": "#/$defs/Id"
+       },
+       "name": {
+        "$ref": "#/$defs/Text"
+       },
+       "color": {
+        "$ref": "#/$defs/Color"
+       }
+      },
+      "required": [
+       "id",
+       "name",
+       "color"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "at": {
+     "$ref": "#/$defs/LonLat"
+    },
+    "zoom": {
+     "type": "number"
+    },
+    "world": {
+     "$ref": "#/$defs/World"
+    },
+    "steps": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "date": {
+        "$ref": "#/$defs/Date"
+       },
+       "title": {
+        "$ref": "#/$defs/Text"
+       },
+       "text": {
+        "$ref": "#/$defs/Text"
+       },
+       "details": {
+        "$ref": "#/$defs/Text"
+       },
+       "at": {
+        "$ref": "#/$defs/LonLat"
+       },
+       "zoom": {
+        "type": "number"
+       },
+       "place": {
+        "$ref": "#/$defs/Id"
+       },
+       "world": {
+        "$ref": "#/$defs/World"
+       },
+       "areas": {
+        "type": "object",
+        "additionalProperties": {
+         "oneOf": [
+          {
+           "type": "null"
+          },
+          {
+           "$ref": "#/$defs/Area"
+          }
+         ]
+        }
+       },
+       "moves": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "side": {
+           "$ref": "#/$defs/Id"
+          },
+          "color": {
+           "$ref": "#/$defs/Color"
+          },
+          "path": {
+           "type": "array",
+           "items": {
+            "oneOf": [
+             {
+              "$ref": "#/$defs/Id"
+             },
+             {
+              "$ref": "#/$defs/LonLat"
+             }
+            ]
+           },
+           "minItems": 2
+          },
+          "by": {
+           "enum": [
+            "land",
+            "sea",
+            "air",
+            "space"
+           ]
+          },
+          "label": {
+           "$ref": "#/$defs/Text"
+          },
+          "icon": {
+           "type": "string"
+          }
+         },
+         "required": [
+          "path"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "events": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "at": {
+           "$ref": "#/$defs/LonLat"
+          },
+          "place": {
+           "$ref": "#/$defs/Id"
+          },
+          "date": {
+           "$ref": "#/$defs/Date"
+          },
+          "title": {
+           "$ref": "#/$defs/Text"
+          },
+          "text": {
+           "$ref": "#/$defs/Text"
+          },
+          "icon": {
+           "type": "string"
+          },
+          "img": {
+           "$ref": "#/$defs/Media"
+          },
+          "audio": {
+           "$ref": "#/$defs/Media"
+          }
+         },
+         "required": [
+          "title"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "show": {
+        "type": "array",
+        "items": {
+         "$ref": "#/$defs/Id"
+        }
+       },
+       "img": {
+        "$ref": "#/$defs/Media"
+       },
+       "audio": {
+        "$ref": "#/$defs/Media"
+       }
+      },
+      "required": [
+       "date",
+       "title",
+       "text"
+      ],
+      "additionalProperties": false
+     },
+     "minItems": 1,
+     "maxItems": 300
+    }
+   },
+   "required": [
+    "id",
+    "name",
+    "start",
+    "end",
+    "steps"
+   ],
+   "additionalProperties": false
+  },
+  "Filter": {
+   "type": "object",
+   "properties": {
+    "id": {
+     "$ref": "#/$defs/Id"
+    },
+    "name": {
+     "$ref": "#/$defs/Text"
+    },
+    "desc": {
+     "$ref": "#/$defs/Text"
+    },
+    "icon": {
+     "type": "string"
+    },
+    "type": {
+     "enum": [
+      "points",
+      "countries",
+      "areas",
+      "lines"
+     ]
+    },
+    "world": {
+     "$ref": "#/$defs/World"
+    },
+    "points": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "$ref": "#/$defs/Id"
+       },
+       "name": {
+        "$ref": "#/$defs/Text"
+       },
+       "at": {
+        "$ref": "#/$defs/LonLat"
+       },
+       "place": {
+        "$ref": "#/$defs/Id"
+       },
+       "cat": {
+        "$ref": "#/$defs/Id"
+       },
+       "icon": {
+        "type": "string"
+       },
+       "text": {
+        "$ref": "#/$defs/Text"
+       },
+       "date": {
+        "$ref": "#/$defs/Date"
+       },
+       "img": {
+        "$ref": "#/$defs/Media"
+       },
+       "audio": {
+        "$ref": "#/$defs/Media"
+       },
+       "link": {
+        "$ref": "#/$defs/Https"
+       },
+       "item": {
+        "$ref": "#/$defs/Id"
+       }
+      },
+      "required": [],
+      "additionalProperties": false
+     }
+    },
+    "items": {
+     "$ref": "#/$defs/ItemQuery"
+    },
+    "values": {
+     "type": "object",
+     "propertyNames": {
+      "pattern": "^[A-Z]{3}$"
+     },
+     "additionalProperties": {
+      "type": [
+       "number",
+       "string"
+      ]
+     }
+    },
+    "unit": {
+     "$ref": "#/$defs/Text"
+    },
+    "colors": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/Color"
+     },
+     "minItems": 2,
+     "maxItems": 7
+    },
+    "scale": {
+     "enum": [
+      "linear",
+      "log",
+      "quantile"
+     ]
+    },
+    "geojson": {
+     "oneOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "object"
+      }
+     ]
+    },
+    "colorBy": {
+     "type": "string"
+    },
+    "nameBy": {
+     "type": "string"
+    },
+    "categories": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/Category"
+     }
+    },
+    "credit": {
+     "$ref": "#/$defs/Text"
+    }
+   },
+   "required": [
+    "id",
+    "name",
+    "type"
+   ],
+   "additionalProperties": false
+  },
+  "Daily": {
+   "type": "object",
+   "properties": {
+    "id": {
+     "$ref": "#/$defs/Id"
+    },
+    "name": {
+     "$ref": "#/$defs/Text"
+    },
+    "desc": {
+     "$ref": "#/$defs/Text"
+    },
+    "icon": {
+     "type": "string"
+    },
+    "count": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 20
+    },
+    "quizzes": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/Id"
+     }
+    },
+    "generate": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/Generate"
+     }
+    }
+   },
+   "required": [
+    "id",
+    "name"
+   ],
+   "additionalProperties": false
+  },
+  "Condition": {
+   "oneOf": [
+    {
+     "type": "object",
+     "properties": {
+      "quiz": {
+       "type": "string"
+      },
+      "score": {
+       "type": "integer",
+       "minimum": 0
+      },
+      "perfect": {
+       "type": "boolean"
+      },
+      "times": {
+       "type": "integer",
+       "minimum": 1
+      }
+     },
+     "required": [
+      "quiz"
+     ],
+     "additionalProperties": false
+    },
+    {
+     "type": "object",
+     "properties": {
+      "quizzes": {
+       "oneOf": [
+        {
+         "const": "all"
+        },
+        {
+         "type": "array",
+         "items": {
+          "$ref": "#/$defs/Id"
+         }
+        }
+       ]
+      },
+      "score": {
+       "type": "integer",
+       "minimum": 0
+      }
+     },
+     "required": [
+      "quizzes"
+     ],
+     "additionalProperties": false
+    },
+    {
+     "type": "object",
+     "properties": {
+      "tour": {
+       "type": "string"
+      },
+      "times": {
+       "type": "integer",
+       "minimum": 1
+      }
+     },
+     "required": [
+      "tour"
+     ],
+     "additionalProperties": false
+    },
+    {
+     "type": "object",
+     "properties": {
+      "tours": {
+       "oneOf": [
+        {
+         "const": "all"
+        },
+        {
+         "type": "array",
+         "items": {
+          "$ref": "#/$defs/Id"
+         }
+        }
+       ]
+      }
+     },
+     "required": [
+      "tours"
+     ],
+     "additionalProperties": false
+    },
+    {
+     "type": "object",
+     "properties": {
+      "story": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "story"
+     ],
+     "additionalProperties": false
+    },
+    {
+     "type": "object",
+     "properties": {
+      "stories": {
+       "oneOf": [
+        {
+         "const": "all"
+        },
+        {
+         "type": "array",
+         "items": {
+          "$ref": "#/$defs/Id"
+         }
+        }
+       ]
+      }
+     },
+     "required": [
+      "stories"
+     ],
+     "additionalProperties": false
+    },
+    {
+     "type": "object",
+     "properties": {
+      "fill": {
+       "$ref": "#/$defs/Id"
+      },
+      "stars": {
+       "type": "integer",
+       "minimum": 1,
+       "maximum": 3
+      }
+     },
+     "required": [
+      "fill"
+     ],
+     "additionalProperties": false
+    },
+    {
+     "type": "object",
+     "properties": {
+      "deck": {
+       "$ref": "#/$defs/Id"
+      },
+      "mastered": {
+       "oneOf": [
+        {
+         "type": "integer",
+         "minimum": 1
+        },
+        {
+         "const": "all"
+        }
+       ]
+      }
+     },
+     "required": [
+      "deck"
+     ],
+     "additionalProperties": false
+    },
+    {
+     "type": "object",
+     "properties": {
+      "daily": {
+       "type": "integer",
+       "minimum": 1
+      }
+     },
+     "required": [
+      "daily"
+     ],
+     "additionalProperties": false
+    },
+    {
+     "type": "object",
+     "properties": {
+      "streak": {
+       "type": "integer",
+       "minimum": 1
+      }
+     },
+     "required": [
+      "streak"
+     ],
+     "additionalProperties": false
+    },
+    {
+     "type": "object",
+     "properties": {
+      "worlds": {
+       "oneOf": [
+        {
+         "type": "array",
+         "items": {
+          "$ref": "#/$defs/World"
+         }
+        },
+        {
+         "type": "integer",
+         "minimum": 1
+        }
+       ]
+      }
+     },
+     "required": [
+      "worlds"
+     ],
+     "additionalProperties": false
+    },
+    {
+     "type": "object",
+     "properties": {
+      "seen": {
+       "type": "string"
+      },
+      "count": {
+       "oneOf": [
+        {
+         "type": "integer",
+         "minimum": 1
+        },
+        {
+         "const": "all"
+        }
+       ]
+      }
+     },
+     "required": [
+      "seen"
+     ],
+     "additionalProperties": false
+    },
+    {
+     "type": "object",
+     "properties": {
+      "plays": {
+       "type": "integer",
+       "minimum": 1
+      }
+     },
+     "required": [
+      "plays"
+     ],
+     "additionalProperties": false
+    },
+    {
+     "type": "object",
+     "properties": {
+      "all": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/Condition"
+       },
+       "minItems": 1
+      }
+     },
+     "required": [
+      "all"
+     ],
+     "additionalProperties": false
+    },
+    {
+     "type": "object",
+     "properties": {
+      "any": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/Condition"
+       },
+       "minItems": 1
+      }
+     },
+     "required": [
+      "any"
+     ],
+     "additionalProperties": false
+    },
+    {
+     "type": "object",
+     "properties": {
+      "achievements": {
+       "oneOf": [
+        {
+         "const": "all"
+        },
+        {
+         "type": "array",
+         "items": {
+          "$ref": "#/$defs/Id"
+         }
+        }
+       ]
+      }
+     },
+     "required": [
+      "achievements"
+     ],
+     "additionalProperties": false
+    }
+   ]
+  },
+  "Achievement": {
+   "type": "object",
+   "properties": {
+    "id": {
+     "$ref": "#/$defs/Id"
+    },
+    "name": {
+     "$ref": "#/$defs/Text"
+    },
+    "icon": {
+     "type": "string",
+     "minLength": 1
+    },
+    "how": {
+     "$ref": "#/$defs/Text"
+    },
+    "when": {
+     "$ref": "#/$defs/Condition"
+    },
+    "tiers": {
+     "type": "array",
+     "items": {
+      "type": "integer",
+      "minimum": 1
+     },
+     "minItems": 2,
+     "maxItems": 5
+    },
+    "secret": {
+     "type": "boolean"
+    }
+   },
+   "required": [
+    "id",
+    "name",
+    "icon",
+    "how",
+    "when"
+   ],
+   "additionalProperties": false
+  }
+ }
+}

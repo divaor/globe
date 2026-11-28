@@ -44,6 +44,9 @@ function mediaHosts(p: Pack): string[] {
   return [...hosts].sort();
 }
 
+/** The guide to making add-ons (docs/ADDONS.md in the open-source repository). */
+const GUIDE = 'https://github.com/divaor/globe/blob/main/docs/ADDONS.md';
+
 const fmtSize = (b: number) => (b > 1048576 ? `${fmtNumber(Math.round(b / 104857.6) / 10)} MB` : `${fmtNumber(Math.max(1, Math.round(b / 1024)))} KB`);
 
 export class AddonsPanel {
@@ -95,7 +98,8 @@ export class AddonsPanel {
     box.addEventListener('drop', (e) => { e.preventDefault(); box.classList.remove('drop'); const f = e.dataTransfer?.files?.[0]; if (f) void this.readAndShow(f, f.name, status); });
 
     add(box,
-      h('p', { class: 'muted small' }, L('Add quizzes, tours, stories, maps to fill, decks, filters, daily challenges and achievements made by other people, or made by you (the guide on Mundora’s site explains how, for people and for AI assistants). Everything an add-on adds is marked Custom.', 'Agrega concursos, visitas, historias, mapas para llenar, mazos, filtros, retos diarios y logros hechos por otras personas, o por ti (la guía en el sitio de Mundora explica cómo, para personas y para asistentes de IA). Todo lo que agrega un complemento está marcado como Personalizado.')),
+      h('p', { class: 'muted small' }, L('Add quizzes, tours, stories, maps to fill, decks, filters, daily challenges and achievements made by other people, or made by you. Everything an add-on adds is marked Custom.', 'Agrega concursos, visitas, historias, mapas para llenar, mazos, filtros, retos diarios y logros hechos por otras personas, o por ti. Todo lo que agrega un complemento está marcado como Personalizado.')),
+      h('p', { class: 'small' }, h('a', { href: GUIDE, target: '_blank', rel: 'noopener', 'data-addons': 'guide' }, L('How to make an add-on (a guide for people and AI assistants)', 'Cómo hacer un complemento (una guía para personas y asistentes de IA)'))),
       h('div', { class: 'tool-actions' }, fromFile, sample), input,
       h('div', { class: 'addons-link' }, url, fromLink),
       status);
