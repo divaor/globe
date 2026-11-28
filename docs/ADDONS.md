@@ -848,6 +848,34 @@ A filter shows something on the map, with its legend, and a card for what is tap
 
 A tour stop or question view switches filters on with `"filters": ["birthplaces"]`. Opening a point's card counts for `seen` achievements.
 
+**Where filters show.** With no `world` (or `"earth"`), a filter is in Map → Filters, under **Add-ons**, marked Custom (its legend and active row too). With another `world`, it is a switch in that world's bar (**Custom filters**). `points`, `areas` and `lines` can be on any world; `countries` is Earth only. A filter switched on stays on (saved on the device), and comes back when its pack loads.
+
+**points**
+- A point needs `at`, `place`, or `item` (it takes the item's place).
+- `items` picks items (all its conditions must hold) on the filter's world; an item pinned already by a point's `item` is not shown twice.
+- Icon: the point's, else the item's, else its category's, else the filter's, else 📍.
+- Colour: its category's. A category with no colour takes one from the app's palette. With no category, the pack's `color`.
+- Crowded pins spread apart from about city zoom.
+- Names show where they fit: always for up to 25 pins, from country zoom for up to 150, close up beyond.
+- Above 250 pins they are plain dots when zoomed out.
+- The card shows:
+  - picture, category, date (an item's `date`–`end`), place, era, maker, country;
+  - facts, text, details, quote, a sound player;
+  - "Learn more" (`link`), Wikipedia (`wiki`), credits and the filter's `credit`.
+- The search finds pins by their names in every language and by `aka`.
+
+**countries**
+- Numbers are coloured from `colors` (low to high). Without `colors`, a ramp of the pack's `color` is used, else yellow to blue.
+- `scale` defaults to `log` when the values span a factor of more than 60 (populations), else `linear`. Colours span the 2nd to the 98th percentile.
+- Short units (3 letters or fewer) show on the map's value labels; the value shows on the country's card; `credit` shows in the legend as its source.
+
+**areas and lines**
+- `geojson` is inline, a file of the zip, or an https address that lets other sites load it. A FeatureCollection is best (a Feature or a geometry also work). Polygons may wind either way.
+- `colorBy`: numbers (also numbers written as text) make a gradient; other text is a category id (an unknown one gets a palette colour and its text as its name). Without `colorBy`, the pack's colour.
+- Areas are filled at 70% with a stronger outline. Lines get a contrasting halo.
+- A tap inside an area opens its card (not the country's): titled by `nameBy`, else the feature's `name` or `title`, with up to 14 of its plain properties.
+- Keep GeoJSON simplified (a few MB at most): it is drawn every frame.
+
 ---
 
 ## 16. Achievements
@@ -1034,7 +1062,7 @@ The app shows the same before installing. A pack with errors does not install. W
 | cards in a deck | 3 000 |
 | targets in a fill | 1 000 |
 
-Phones keep everything installed; prefer packs under 50 MB.
+Phones keep everything installed; prefer packs under 50 MB. A points filter of 20 000 pins still draws smoothly; keep GeoJSON simplified (a few MB).
 
 ---
 
