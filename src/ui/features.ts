@@ -5,7 +5,7 @@ import {
   Luggage, Palette, PawPrint, Pickaxe, Waves, MonitorPlay, History, Orbit, Earth, CircleHelp, Compass, CalendarDays,
   Zap, Medal, Route, PaintBucket, MapPinned, Ruler, Scale, Scaling, ChartScatter, Upload, ImageDown, Monitor, Smartphone,
   Link, Settings, Info, Layers, Layers2, Globe, CalendarCheck, Telescope, GraduationCap, Gamepad2, Wrench, Share2, Bell, Sparkles,
-  Map as MapIcon, Mountain, Search, HardDriveDownload, Maximize, Landmark, Hourglass, MoonStar, Heart,
+  Map as MapIcon, Mountain, Search, HardDriveDownload, Maximize, Landmark, Hourglass, MoonStar, Heart, Puzzle,
   type IconNode,
 } from 'lucide';
 import { h, icon } from './dom';
@@ -71,6 +71,7 @@ export const FEATURES: Record<string, Feature> = {
   backup: { icon: HardDriveDownload, hue: 'me' },
   fullscreen: { icon: Maximize, hue: 'me' },
   donate: { icon: Heart, hue: 'me' },
+  addons: { icon: Puzzle, hue: 'me' },
 };
 
 /** A panel's feature, by its sheet id (the panels of a feature's own pages share its icon). */
@@ -83,6 +84,7 @@ const SHEETS: Record<string, string> = {
   time: 'time', 'story-browse': 'time', 'war-step': 'time', 'born-here': 'time', space: 'space',
   filters: 'filters', projection: 'projection', compare: 'compare-filters', mydata: 'mydata', 'terrain-save': 'filters',
   today: 'today', settings: 'settings', about: 'about', reminders: 'reminders',
+  addons: 'addons', addon: 'addons', 'addon-link': 'addons',
 };
 
 export function featureOfSheet(id: string): string | null { return SHEETS[id] ?? (FEATURES[id] ? id : null); }

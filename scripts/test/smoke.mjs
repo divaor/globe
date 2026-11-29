@@ -4755,7 +4755,7 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
 }
 
 // 35. One way around (v0.41.1), on a phone: five tabs (Map · Explore · Today · Learn · Play, Today in the middle), each
-// opening its list above itself; the button for you, top right (Settings, your data, Share, About); every entry within
+// opening its list above itself; the button for you, top right (Settings, your data, Add-ons, Share, About); every entry within
 // reach; the same tab, Escape or a tap on the globe closes a list; an entry opens its panel and lights its tab; zoom
 // and locate only; one bar above the map (the folded legend is the ⌃ on its filter's chip); a short screen scrolls
 // the longest list; in Spanish.
@@ -4807,7 +4807,7 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
     && ['map', 'explore', 'learn', 'play'].every((t) => seen[t].open && seen[t].tab === t && seen[t].fits && seen[t].above && seen[t].tiles && seen[t].lit.join() === t && seen[t].closedAgain)
     && L('map') === 'filters,projection,mapstyle,terrain3d,search,ruler,compare,truesize,compare-filters,mydata,export4k' && seen.map.seps.join() === 'Tools'
     && L('explore') === 'time,deeptime,bigbang,legacy,space,tonight,guide,art,nature,inside,deep,ambient' && L('learn') === 'master,quiz,tours,onthisday,progress' && L('play') === 'play,fill,onmap'
-    && seen.me.open && seen.me.under && seen.me.fits && /^settings,backup,share,export,exportphone,(fullscreen,)?(donate,)?about$/.test(L('me')),
+    && seen.me.open && seen.me.under && seen.me.fits && /^settings,backup,addons,share,export,exportphone,(fullscreen,)?(donate,)?about$/.test(L('me')),
     `five tabs (${tabs.map((t) => t.label).join(' · ')}), each list above its tab and on screen: Map ${L('map')} (${seen.map.seps}); Explore ${L('explore')}; Learn ${L('learn')}; Play ${L('play')}; top right ${L('me')}`);
   check(escClosed && reach.missing.length === 0 && outsideClosed && deep.open && !deep.menu && deep.lit.join() === 'explore' && zoom === 3,
     `every one of ${reach.n} entries in a list${reach.missing.length ? ` (missing: ${reach.missing.join(', ')})` : ''}; Escape and a tap on the globe close a list; Into the deep opens and lights Explore (${deep.lit}); zoom and locate only (${zoom} buttons)`);
