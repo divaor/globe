@@ -1,4 +1,4 @@
-// Checks add-ons (v0.58.0) with Node: the pack checker (src/addons/validate.ts) accepts a good pack and finds each
+// Checks add-ons (v0.58.0; music, groups and listening questions v0.59.0) with Node: the pack checker (src/addons/validate.ts) accepts a good pack and finds each
 // kind of mistake with its place; rounds of quizzes and dailies (src/addons/questions.ts) have the right length and
 // answers, the same daily questions for everyone on a day; achievements and their tiers (src/addons/progress.ts);
 // zips written and read back, and a zip made by the zip tool (src/addons/zip.ts); Commons addresses (MD5); and the
@@ -175,6 +175,25 @@ execFileSync('zip', ['-qr', path.join(tmp, 'p.zip'), 'pack'], { cwd: tmp });
 const z2 = await Z.readZip(new Blob([fs.readFileSync(path.join(tmp, 'p.zip'))]));
 check(z2.some((f) => f.path === 'pack/addon.json') && (await z2.find((f) => f.path === 'pack/media/tone.txt').blob.text()) === 'x'.repeat(5000), 'a zip made by the zip tool (deflated, in a folder)');
 fs.rmSync(tmp, { recursive: true });
+
+// ---- music, groups and listening questions (v0.59.0)
+const listen = { type: 'listen', q: 'Which one is Baroque?', answer: { text: 'Goldberg', audio: '@aria' }, wrong: [{ text: 'Other', audio: { src: '@aria', start: 30, end: 50 } }] };
+const v59 = bad((p) => {
+  p.quizzes[0].questions.push(listen); p.quizzes[0].music = ['@aria']; p.quizzes[0].volume = 0.3; p.quizzes[0].group = { en: 'Basics', es: 'Básico' };
+  p.fills[0].music = '@aria'; p.decks[0].music = '@aria'; p.decks[0].group = { en: 'Works', es: 'Obras' }; p.dailies[0].music = '@aria';
+  p.tours[0].group = { en: 'Trips', es: 'Viajes' }; p.tours[0].quiz = 'q1'; p.stories[0].group = { en: 'Lives', es: 'Vidas' };
+});
+check(v59.ok, `music, groups and a listening question pass (${v59.errors.map((e) => `${e.path}: ${e.msg}`).join('; ') || 'no errors'})`);
+check(has(bad((p) => { p.quizzes[0].music = '@nothing'; }), 'quizzes[0].music', 'No media'), 'a quiz’s music must exist');
+check(has(bad((p) => { p.fills[0].volume = 2; }), 'fills[0].volume'), 'a volume above 1');
+check(has(bad((p) => { p.tours[0].quiz = 'nope'; }), 'tours[0].quiz', 'No quiz'), 'a tour’s quiz must exist');
+check(has(bad((p) => { p.quizzes[0].questions.push({ ...listen, wrong: [] }); }), 'wrong', '1 to 3'), 'a listening question with no other sound');
+check(has(bad((p) => { p.quizzes[0].questions.push({ ...listen, answer: { text: 'X' } }); }), 'answer.audio', 'Missing audio'), 'a listening choice with no sound');
+const lr = Q.quizRound(good, { id: 'l', name: 'L', count: 1, questions: [listen] }, words, Q.seeded(3));
+check(lr.length === 1 && lr[0].kind === 'choice' && lr[0].options.length === 2 && lr[0].answer === 'Goldberg' && lr[0].sounds?.Goldberg === '@aria' && lr[0].sounds?.Other?.start === 30, 'a listening question becomes a choice with a sound for each answer');
+const T = await load('src/addons/text.ts');
+const gs = T.byGroup([{ id: 1 }, { id: 2, group: 'B' }, { id: 3, group: 'A' }, { id: 4 }, { id: 5, group: 'B' }]);
+check(gs.map((g) => `${g.name}:${g.xs.map((x) => x.id).join('')}`).join(' ') === ':14 B:25 A:3', 'lists split by their groups, in the order they first appear');
 
 // ---- Commons addresses
 const M = await load('src/addons/media.ts');

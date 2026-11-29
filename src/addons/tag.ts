@@ -8,3 +8,6 @@ export function customTag(pack?: string): HTMLElement {
   const title = pack ? L('Custom: from the add-on “{0}”', 'Personalizado: del complemento «{0}»', pack) : label;
   return h('span', { class: 'custom-tag', title, 'aria-label': title, 'data-custom': '' }, label);
 }
+
+/** A group's heading in a list of a pack's quizzes, tours, stories, sets or decks (v0.59.0). */
+export const groupHead = (name: string) => h('h4', { class: 'addon-group' }, name);

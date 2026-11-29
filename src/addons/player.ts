@@ -25,10 +25,9 @@ import { openItem } from './cards';
 import { customTag } from './tag';
 import { ptx } from './text';
 import type { ViewShow } from './view';
+import { soundtrack, musicWanted, MUSIC_KEY } from './soundtrack';
 
 const quizStars = (s: number, n: number) => (n && s / n >= 0.9 ? 3 : n && s / n >= 0.6 ? 2 : 1);
-const MUSIC_KEY = 'atlas-addons:music';
-const musicWanted = () => { try { return localStorage.getItem(MUSIC_KEY) !== '0'; } catch { return true; } };
 
 interface QuizRun {
   live: Live; title: string; icon: string; qs: RQ[]; i: number; score: number; answered: boolean; peek: boolean;
@@ -140,6 +139,7 @@ export class AddonPlayer {
     const qs = quizRound(live.pack, quiz, this.words(), seeded(hash(`${id}:${Date.now()}:${Math.random()}`)));
     if (!qs.length) { this.p.shell.toast(L('This quiz has no questions to ask.', 'Este concurso no tiene preguntas para hacer.')); await this.finishAll(); return; }
     this.quiz = { live, title: ptx(quiz.name), icon: quiz.icon ?? live.pack.icon ?? '🧩', qs, i: 0, score: 0, answered: false, peek: false, quiz, labels: null };
+    soundtrack.play(live, quiz.music, quiz.volume ?? 0.4);
     await this.prepare();
   }
 
@@ -154,6 +154,7 @@ export class AddonPlayer {
     const qs = dailyRound(live.pack, def, day, this.words());
     if (!qs.length) { this.p.shell.toast(L('This challenge has no questions to ask.', 'Este reto no tiene preguntas para hacer.')); await this.finishAll(); return; }
     this.quiz = { live, title: ptx(def.name), icon: def.icon ?? '🗓️', qs, i: 0, score: 0, answered: false, peek: false, daily: { def, day }, labels: null };
+    soundtrack.play(live, def.music, def.volume ?? 0.4);
     await this.prepare();
   }
 
@@ -217,7 +218,15 @@ export class AddonPlayer {
     peek.addEventListener('click', () => { q.peek = !q.peek; this.render(); });
     const close = h('button', { type: 'button', class: 'icon-btn sm', 'aria-label': t('close') }, icon(X, 16));
     close.addEventListener('click', () => void this.stopQuiz());
-    return h('div', { class: 'tool-head' }, h('strong', null, title), h('span', { class: 'quiz-score' }, score), peek, close);
+    // The quiz's music (v0.59.0), when it has some: the same switch as the tours'.
+    let music: HTMLElement | null = null;
+    if (soundtrack.has) {
+      const on = musicWanted();
+      const label = on ? L('Music off', 'Apagar la música') : L('Music on', 'Encender la música');
+      music = h('button', { type: 'button', class: `icon-btn sm addon-music${on ? ' on' : ''}`, title: label, 'aria-label': label, 'aria-pressed': String(on), 'data-addon-music': on ? 'on' : 'off' }, icon(Music, 16));
+      music.addEventListener('click', () => { soundtrack.setWanted(!on); this.render(); });
+    }
+    return h('div', { class: 'tool-head' }, h('strong', null, title), h('span', { class: 'quiz-score' }, score), peek, music, close);
   }
 
   private media(live: Live, img?: MediaRef, audio?: MediaRef, auto = false): HTMLElement[] {
@@ -255,7 +264,8 @@ export class AddonPlayer {
     for (const el of this.media(q.live, cur.img, cur.audio, !q.answered && q.i >= 0)) this.card.append(el);
     if (cur.quote) add(this.card, h('blockquote', { class: 'addon-quote' }, cur.quote));
     if (cur.text) add(this.card, h('p', { class: 'small' }, cur.text));
-    if (cur.kind === 'choice') {
+    if (cur.kind === 'choice' && cur.sounds) this.renderListen(cur, q.answered);
+    else if (cur.kind === 'choice') {
       const opts = h('div', { class: 'quiz-opts' });
       for (const o of cur.options ?? []) {
         const b = h('button', { type: 'button', class: 'pill quiz-opt', 'data-addon-opt': o }, o) as HTMLButtonElement;
@@ -283,6 +293,27 @@ export class AddonPlayer {
       actions.append(this.nextBtn());
       this.card.append(actions);
     }
+  }
+
+  /** A listening question (v0.59.0): each answer is a sound with its own player, named A, B, C… until answered. */
+  private renderListen(cur: RQ, answered: boolean) {
+    const q = this.quiz!;
+    const list = h('div', { class: 'addon-listen' });
+    (cur.options ?? []).forEach((o, i) => {
+      const letter = String.fromCharCode(65 + i);
+      const clip = q.live.media.clip(cur.sounds![o]);
+      const pick = h('button', { type: 'button', class: 'pill quiz-opt', 'data-addon-opt': o }, answered ? `${letter} · ${o}` : letter) as HTMLButtonElement;
+      if (answered) { pick.disabled = true; if (o === cur.answer) pick.classList.add('ok'); else if (o === cur.given) pick.classList.add('bad'); }
+      else pick.addEventListener('click', () => this.answerChoice(o));
+      const row = h('div', { class: 'addon-listen-row' }, pick);
+      if (clip) {
+        const el = clipEl(clip, { title: answered ? o : `${L('Listen', 'Escuchar')} ${letter}`, credit: false });
+        if (answered) { const cr = q.live.media.credit(cur.sounds![o]); if (cr) el.append(h('div', { class: 'clip-credit' }, `♪ ${cr}`)); }
+        row.append(el);
+      }
+      list.append(row);
+    });
+    this.card.append(list);
   }
 
   private renderOrder(cur: RQ, answered: boolean) {
@@ -417,6 +448,7 @@ export class AddonPlayer {
     const q = this.quiz;
     if (!q) return;
     this.quiz = null;
+    soundtrack.stop();
     const r = this.p.app.renderer;
     if (q.labels) r.settings.labels = { ...q.labels };
     await this.finishAll();
@@ -583,11 +615,20 @@ export class AddonPlayer {
       tr.fold || !img ? null : h('figure', { class: 'addon-fig' }, zoomable(h('img', { src: img, alt: ptx(live.media.resolve(s.img)?.alt) || ptx(s.title) }) as HTMLImageElement),
         s.caption || live.media.credit(s.img) ? h('figcaption', { class: 'muted small' }, [ptx(s.caption), live.media.credit(s.img)].filter(Boolean).join(' · ')) : null),
       tr.fold ? null : h('div', { class: 'tour-text' }, ...sentences(ptx(s.text)).map((x, k) => h('span', { class: 'tour-s', 'data-s': String(k) }, `${x} `))));
+    const actions: HTMLElement[] = [];
     if (!tr.fold && s.item && live.items.has(s.item)) {
       const more = h('button', { type: 'button', class: 'pill sm' }, L('More about it', 'Más sobre esto'));
       more.addEventListener('click', () => openItem(this.p.addons, this.p.shell, live, s.item!, { countryName: this.p.countryName }));
-      this.card.append(h('div', { class: 'tool-actions' }, more));
+      actions.push(more);
     }
+    // The tour's quiz (v0.59.0), at its last stop: "Test yourself".
+    const quizId = tr.tour.quiz;
+    if (!tr.fold && quizId && tr.i === tr.tour.stops.length - 1 && live.pack.quizzes?.some((z) => z.id === quizId)) {
+      const test = h('button', { type: 'button', class: 'pill sm primary', 'data-addon-tour-quiz': quizId }, '✅ ', L('Test yourself', 'Ponte a prueba'));
+      test.addEventListener('click', () => void this.startQuiz(live, quizId));
+      actions.push(test);
+    }
+    if (actions.length) this.card.append(h('div', { class: 'tool-actions' }, ...actions));
     this.card.classList.toggle('peek', tr.fold);
     this.card.hidden = false;
     requestAnimationFrame(() => this.inset());

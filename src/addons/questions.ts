@@ -12,6 +12,8 @@ export interface RQ {
   img?: MediaRef; audio?: MediaRef; quote?: string; text?: string; subject?: string;
   /** Choice: the answers to pick from and the right one. */
   options?: string[]; answer?: string;
+  /** Listen (v0.59.0): each answer's sound; the answers are named A, B, C… until the question is answered. */
+  sounds?: Record<string, MediaRef>;
   /** Tap: where (on which world), how near counts, or a country. */
   tap?: { at?: LonLat; world: WorldId; km: number; country?: string; label: string };
   /** Order: the things in the order shown; `low` and `high` name the ends. */
@@ -98,6 +100,14 @@ function fromQuestion(pack: Pack, x: Question, quiz: Quiz | null, w: Words, rand
     const c = x as Extract<Question, { answer: Text; wrong: Text[] }>;
     const answer = w.tr(c.answer);
     return { ...base, kind: 'choice', options: shuffle([answer, ...c.wrong.map((t) => w.tr(t))], rand), answer };
+  }
+  if (type === 'listen') {
+    const l = x as Extract<Question, { type: 'listen' }>;
+    const all = [l.answer, ...l.wrong];
+    const sounds: Record<string, MediaRef> = {};
+    for (const c of all) sounds[w.tr(c.text)] = c.audio;
+    const answer = w.tr(l.answer.text);
+    return { ...base, kind: 'choice', options: shuffle(Object.keys(sounds), rand), answer, sounds };
   }
   if (type === 'truefalse') {
     const t = x as Extract<Question, { type: 'truefalse' }>;

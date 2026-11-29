@@ -27,3 +27,18 @@ export function pall(t: Text | null | undefined): string[] {
   if (t == null) return [];
   return typeof t === 'string' ? [t] : Object.values(t).filter((x): x is string => typeof x === 'string');
 }
+
+/**
+ * A pack's list in the order of its `group` headings (v0.59.0): the ones with no group first, then each group where it
+ * first appears, with its heading's words ('' for no group).
+ */
+export function byGroup<T extends { group?: Text }>(xs: readonly T[]): { name: string; xs: T[] }[] {
+  const out: { name: string; xs: T[] }[] = [{ name: '', xs: [] }];
+  const at = new Map<string, number>([['', 0]]);
+  for (const x of xs) {
+    const g = ptx(x.group);
+    if (!at.has(g)) { at.set(g, out.length); out.push({ name: g, xs: [] }); }
+    out[at.get(g)!].xs.push(x);
+  }
+  return out.filter((g) => g.xs.length);
+}

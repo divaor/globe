@@ -31,9 +31,10 @@ import { bell } from '../today/reminders';
 import { FillStates } from './states';
 import { saveRun, loadRun, endRun } from '../play/runs';
 import { clipEl, clipPlaying, stopClip, type Clip } from '../ui/audio';
+import { soundtrack } from '../addons/soundtrack';
 import type { Addons, Live } from '../addons/addons';
-import { customTag } from '../addons/tag';
-import { ptx, pfill } from '../addons/text';
+import { customTag, groupHead } from '../addons/tag';
+import { ptx, pfill, byGroup } from '../addons/text';
 import { packSet, packTally, targetStars, countryStars, keepTarget, type PackSet, type PackTarget } from './packs';
 
 /** A sentence starts with a capital ("the world" → "The world"). */
@@ -262,6 +263,8 @@ export class FillMap implements HostGame {
       done: false, fold: false, timer: 0, r, again: new Set(o.retry || o.again ? todo.map((t) => t.country) : []), pk: ps,
     };
     this.frameScope();
+    // The set's music (v0.59.0) while it is played.
+    soundtrack.play(live, set.music, set.volume ?? 0.35);
     if (!todo.length) { this.s.done = true; this.render(); return; }
     this.ask();
   }
@@ -281,11 +284,12 @@ export class FillMap implements HostGame {
     if (!this.s) return;
     this.clearTimer();
     this.quiet();
+    if (this.s.pk) soundtrack.stop();
     this.s = null;
     this.putLabels();
     await this.host.leave(this);
   }
-  drop() { this.clearTimer(); this.quiet(); this.s = null; this.putLabels(); }
+  drop() { this.clearTimer(); this.quiet(); if (this.s?.pk) soundtrack.stop(); this.s = null; this.putLabels(); }
   private putLabels() { if (this.regionsLabels != null) { this.app.renderer.regionLabels = this.regionsLabels; this.regionsLabels = null; } }
   private clearTimer() { if (this.s?.timer) { clearTimeout(this.s.timer); this.s.timer = 0; } }
 
@@ -829,7 +833,8 @@ export class FillMap implements HostGame {
     const list = h('div', { class: 'mode-list fill-packs', 'data-fill': 'packs' });
     for (const live of packs) {
       const pname = ptx(live.pack.name);
-      for (const set of live.pack.fills!) {
+      for (const { set, head } of byGroup(live.pack.fills!).flatMap((g) => g.xs.map((x, k) => ({ set: x, head: k === 0 ? g.name : '' })))) {
+        if (head) list.append(groupHead(head));
         const ps = packSet(live, set, (c) => !!this.app.data.meta[c]);
         if (!ps.targets.length) continue;
         const x = packTally(ps);

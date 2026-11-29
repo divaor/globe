@@ -328,12 +328,29 @@ export function checkPack(raw: unknown, ctx: CheckContext = {}): Checked {
       }
       if (o.low != null) text(o.low, `${path}.low`);
       if (o.high != null) text(o.high, `${path}.high`);
-    } else err(`${path}.type`, `Unknown question type "${String(type)}" (choice, truefalse, tap, year or order).`);
+    } else if (type === 'listen') {
+      const l = q as { answer?: unknown; wrong?: unknown };
+      const choice = (c: unknown, cp: string) => {
+        if (!isObj(c)) { err(cp, 'A sound to pick: {"text": …, "audio": …}.'); return; }
+        text(c.text, `${cp}.text`); if (c.audio == null) err(`${cp}.audio`, 'Missing audio.'); else mediaRef(c.audio, `${cp}.audio`, 'audio');
+      };
+      choice(l.answer, `${path}.answer`);
+      if (!Array.isArray(l.wrong) || l.wrong.length < 1 || l.wrong.length > 3) err(`${path}.wrong`, 'Needs 1 to 3 other sounds.');
+      else l.wrong.forEach((c, k) => choice(c, `${path}.wrong[${k}]`));
+    } else err(`${path}.type`, `Unknown question type "${String(type)}" (choice, truefalse, tap, year, order or listen).`);
+  };
+  const playlist = (m: unknown, path: string) => { if (m == null) return; if (Array.isArray(m)) m.forEach((x, k) => mediaRef(x, `${path}[${k}]`, 'audio')); else mediaRef(m, path, 'audio'); };
+  /** Music and a group (v0.59.0), on quizzes, dailies, fills and decks (tours and stories: a group). */
+  const extras = (x: Record<string, unknown>, at: string, music = true) => {
+    if (x.group != null) text(x.group, `${at}.group`);
+    if (!music) return;
+    playlist(x.music, `${at}.music`); num(x.volume, `${at}.volume`, 0, 1);
   };
   const quizzes = list('quizzes', MAX.list);
   quizzes.forEach((z, i) => {
     const at = `quizzes[${i}]`;
     text(z.name, `${at}.name`); if (z.desc != null) text(z.desc, `${at}.desc`);
+    extras(z, at);
     num(z.count, `${at}.count`, 1, 100, true); world(z.world, `${at}.world`);
     if (z.order != null && z.order !== 'shuffle' && z.order !== 'given') err(`${at}.order`, '"shuffle" or "given".');
     const qs = z.questions, gs = z.generate;
@@ -353,6 +370,7 @@ export function checkPack(raw: unknown, ctx: CheckContext = {}): Checked {
   fills.forEach((f, i) => {
     const at = `fills[${i}]`;
     text(f.name, `${at}.name`); if (f.desc != null) text(f.desc, `${at}.desc`); if (f.prompt != null) text(f.prompt, `${at}.prompt`);
+    extras(f, at);
     if (!Array.isArray(f.targets) || !f.targets.length) { err(`${at}.targets`, 'A list of countries to find.'); return; }
     if (f.targets.length > MAX.targets) err(`${at}.targets`, `At most ${MAX.targets}.`);
     f.targets.forEach((t, k) => {
@@ -372,6 +390,7 @@ export function checkPack(raw: unknown, ctx: CheckContext = {}): Checked {
   decks.forEach((d, i) => {
     const at = `decks[${i}]`;
     text(d.name, `${at}.name`); if (d.desc != null) text(d.desc, `${at}.desc`);
+    extras(d, at);
     const cards = d.cards;
     if (cards == null && d.generate == null) { err(at, 'A deck needs "cards" or "generate".'); return; }
     if (cards != null) {
@@ -403,11 +422,12 @@ export function checkPack(raw: unknown, ctx: CheckContext = {}): Checked {
 
   // ---- tours and stories
   const tours = list('tours', MAX.list);
-  const playlist = (m: unknown, path: string) => { if (m == null) return; if (Array.isArray(m)) m.forEach((x, k) => mediaRef(x, `${path}[${k}]`, 'audio')); else mediaRef(m, path, 'audio'); };
   tours.forEach((t, i) => {
     const at = `tours[${i}]`;
     text(t.name, `${at}.name`); if (t.desc != null) text(t.desc, `${at}.desc`);
+    extras(t, at, false);
     playlist(t.music, `${at}.music`); num(t.volume, `${at}.volume`, 0, 1);
+    if (t.quiz != null && (typeof t.quiz !== 'string' || !quizIds.has(t.quiz))) err(`${at}.quiz`, `No quiz "${String(t.quiz)}" in "quizzes".`);
     if (!Array.isArray(t.stops) || !t.stops.length) { err(`${at}.stops`, 'A list of stops.'); return; }
     if (t.stops.length > MAX.stops) err(`${at}.stops`, `At most ${MAX.stops}.`);
     t.stops.forEach((s, k) => {
@@ -441,6 +461,7 @@ export function checkPack(raw: unknown, ctx: CheckContext = {}): Checked {
   stories.forEach((s, i) => {
     const at = `stories[${i}]`;
     text(s.name, `${at}.name`); if (s.summary != null) text(s.summary, `${at}.summary`);
+    extras(s, at, false);
     date(s.start, `${at}.start`, true); date(s.end, `${at}.end`, true);
     if (s.at != null) lonLat(s.at, `${at}.at`); num(s.zoom, `${at}.zoom`, 0.5, 40); world(s.world, `${at}.world`);
     const sides = Array.isArray(s.sides) ? s.sides.filter(isObj) : [];
@@ -555,6 +576,7 @@ export function checkPack(raw: unknown, ctx: CheckContext = {}): Checked {
   dailies.forEach((d, i) => {
     const at = `dailies[${i}]`;
     text(d.name, `${at}.name`); if (d.desc != null) text(d.desc, `${at}.desc`);
+    extras(d, at);
     num(d.count, `${at}.count`, 1, 20, true);
     if (d.quizzes != null) { if (!Array.isArray(d.quizzes)) err(`${at}.quizzes`, 'A list of quiz ids.'); else d.quizzes.forEach((q, k) => { if (!quizIds.has(q as string)) err(`${at}.quizzes[${k}]`, `No quiz "${String(q)}".`); }); }
     if (d.generate != null) { if (!Array.isArray(d.generate)) err(`${at}.generate`, 'A list of generators.'); else d.generate.forEach((g, k) => generate(g as Generate, `${at}.generate[${k}]`, `daily "${String(d.id)}"`)); }

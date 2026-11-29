@@ -22,6 +22,7 @@ import { countryIndex, type CountryIndex } from '../mydata/parse';
 import { recordMaster, recordFeat, dayKey, onReset, type Badge } from '../learn/progress';
 import { DECKS, ALL_DECKS, WORLD_DECKS, ORDERS, isPackDeck, addDays, grade, step as stepOf, ordered, learnQueue, requeue, rng, shuffle, newRun, runAnswer, multiplier, marathonList, SKIP_AFTER, type DeckId, type WorldDeck, type Order, type Run, type Power, type Level } from './srs';
 import { inScope, question, flagNote, neighbours, typedRight, capDeck, stateDeck, statesIn, SCOPES, type Country, type DeckData, type Question, type Scope, type Place } from './decks';
+import { soundtrack } from '../addons/soundtrack';
 import { master, saveMaster, resetMaster, ensureDeck, GOAL, type Speed } from './store';
 import { loadDeck, levelOf, LEVEL_COLORS } from './data';
 import { yourWorldLayer, refreshYourWorld, WORLD_ID } from './world';
@@ -33,7 +34,7 @@ import { isExtra, outlinesDeck, citiesDeck, landmarksDeck, natureDeck, type Extr
 import { PackDecks, packDeckId } from './packs';
 import type { Addons, Live } from '../addons/addons';
 import { probes } from '../addons/progress';
-import { customTag } from '../addons/tag';
+import { customTag, groupHead } from '../addons/tag';
 import { ptx } from '../addons/text';
 
 type Mode = 'learn' | 'run' | 'marathon';
@@ -331,6 +332,9 @@ export class Master implements HostGame {
       run: mode === 'run' ? newRun() : null, count: 0, stats: { asked: 0, right: 0, mastered: [] },
       done: queue.length ? null : 'empty', fold: false, paused: false, held: false, timer: 0, due: 0, left: 0, total: 0, r, rev: o.reverse ?? null,
     };
+    // An add-on's deck plays its music (v0.59.0) while it is studied.
+    const pk = isPackDeck(deck) ? this.packs?.info(deck) : null;
+    if (pk) soundtrack.play(pk.live, pk.deck.music, pk.deck.volume ?? 0.35); else soundtrack.stop();
     if (queue.length) this.ask(); else this.render();
   }
 
@@ -340,12 +344,13 @@ export class Master implements HostGame {
     this.clearTimer();
     if (s.run && !s.done) this.endRun();
     this.packs?.quiet();
+    soundtrack.stop();
     this.s = null;
     this.card.classList.remove('mw-card', 'mw-paused');
     this.putRegions();
     await this.host.leave(this);
   }
-  drop() { this.clearTimer(); if (this.s?.run && !this.s.done) this.endRun(); this.packs?.quiet(); this.s = null; this.card.classList.remove('mw-card', 'mw-paused'); this.putRegions(); }
+  drop() { this.clearTimer(); if (this.s?.run && !this.s.done) this.endRun(); this.packs?.quiet(); soundtrack.stop(); this.s = null; this.card.classList.remove('mw-card', 'mw-paused'); this.putRegions(); }
   /** The state names as they were before the game. */
   private regions: boolean | null = null;
   private putRegions() { if (this.regions != null) { this.app.renderer.regionLabels = this.regions; this.regions = null; } }
@@ -1229,8 +1234,13 @@ export class Master implements HostGame {
     const list = this.packs?.list() ?? [];
     if (!list.length) return [];
     const box = h('div', { class: 'mode-list mw-packs', 'data-master': 'packs' });
+    let last = '';
     for (const p of list) {
       const n = this.packs!.mastered(p.live.id, p.deck.id), pname = ptx(p.live.pack.name), on = p.id === deck;
+      // A group's heading (v0.59.0) where the pack's decks change group.
+      const g = ptx(p.deck.group);
+      if (g && g !== last && n.total) box.append(groupHead(g));
+      if (n.total) last = g;
       // (A deck none of whose items has what it shows has nothing to play.)
       if (!n.total) continue;
       const b = h('button', { type: 'button', class: `mode-card${on ? ' on' : ''}`, 'aria-pressed': String(on), 'data-master-pack': p.id },
