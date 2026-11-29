@@ -8196,6 +8196,91 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   check(!errors.length, `no page errors, add-ons${errors.length ? ': ' + errors.join(' | ') : ''}`);
   await ctx.close();
 }
+// 69c. Add-ons, music everywhere (v0.59.0): a pack's quizzes and tours listed under its groups' headings; a quiz with
+// its own music (a ♫ button turns it off and on, as in the tours) and a listening question: three sounds side by side,
+// named A, B, C until the answer, then with their words; a tour whose last stop offers its quiz, "Test yourself".
+{
+  const tone = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=';
+  const snd = (t) => ({ src: tone, by: 'Mundora', license: 'CC0', title: t });
+  const pack = {
+    mundora: 1, id: 'music-pack', version: '1.0.0', name: 'Music pack', icon: '🎶', languages: ['en'],
+    media: { a: snd('One'), b: snd('Two'), c: snd('Three') },
+    quizzes: [
+      { id: 'plain', name: 'Plain quiz', questions: [{ q: 'Two and two?', answer: 'Four', wrong: ['Five', 'Three'] }, { q: 'Three and three?', answer: 'Six', wrong: ['Five', 'Seven'] }] },
+      { id: 'ear', name: 'Ear training', group: 'Listening', music: '@a', volume: 0.3, order: 'given', questions: [
+        { type: 'listen', q: 'Which one is Baroque?', answer: { text: 'Bach', audio: '@a' }, wrong: [{ text: 'Chopin', audio: '@b' }, { text: 'Ravel', audio: '@c' }] },
+        { q: 'Who wrote the Goldberg Variations?', answer: 'Bach', wrong: ['Handel', 'Vivaldi'] },
+      ] },
+    ],
+    tours: [{ id: 'lesson', name: 'A lesson', group: 'Lessons', quiz: 'ear', stops: [
+      { title: 'Leipzig', text: 'Where Bach worked.', at: [12.37, 51.34], zoom: 4 },
+      { title: 'Paris', text: 'Where Chopin lived.', at: [2.35, 48.85], zoom: 4 },
+    ] }],
+  };
+  const { page, errors, ctx } = await open({ viewport: { width: 1200, height: 860 } }, '#p=globe&c=10,45,3&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const wait = (ms) => page.waitForTimeout(ms);
+  await F(() => window.__menu('^Add-ons$'));
+  await page.waitForSelector('[data-addons="from-file"]', { timeout: 10000 });
+  await page.setInputFiles('[data-addons="file"]', { name: 'music.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify(pack)) });
+  await page.waitForSelector('[data-addons="install"]', { timeout: 10000 });
+  await page.click('[data-addons="install"]');
+  await page.waitForSelector('[data-addon="music-pack"]', { timeout: 10000 });
+  await F(() => window.atlas.shell.sheet.close());
+  // Learn → Quiz: the grouped quiz under its heading, after the one with no group.
+  await F(() => window.atlas.learn.openQuizMenu());
+  await wait(500);
+  const qlist = await F(() => {
+    const head = [...document.querySelectorAll('.addon-group')].find((x) => x.textContent === 'Listening');
+    const ids = [...document.querySelectorAll('[data-addon-quiz^="music-pack:"]')].map((b) => b.dataset.addonQuiz);
+    return { head: !!head, after: head?.nextElementSibling?.dataset.addonQuiz ?? '', ids };
+  });
+  await page.click('[data-addon-quiz="music-pack:ear"]');
+  await wait(1600);
+  const q1 = await F(() => ({
+    q: document.querySelector('.addon-card .quiz-q')?.textContent ?? '',
+    music: document.querySelector('.addon-card [data-addon-music]')?.dataset.addonMusic ?? '',
+    rows: [...document.querySelectorAll('.addon-card .addon-listen-row')].map((r) => ({ label: r.querySelector('.quiz-opt')?.textContent ?? '', player: r.children.length > 1 })),
+  }));
+  await page.click('.addon-card [data-addon-opt="Bach"]');
+  await wait(500);
+  const q1a = await F(() => ({
+    fb: document.querySelector('.addon-card [data-addon-fb]')?.dataset.addonFb ?? '',
+    labels: [...document.querySelectorAll('.addon-card .addon-listen-row .quiz-opt')].map((b) => b.textContent),
+  }));
+  check(qlist.head && qlist.after === 'music-pack:ear' && qlist.ids[0] === 'music-pack:plain' && /Baroque/.test(q1.q) && q1.rows.length === 3 && q1.rows.every((r, k) => r.label === 'ABC'[k] && r.player)
+    && q1a.fb === 'ok' && q1a.labels.every((l) => /^[ABC] · (Bach|Chopin|Ravel)$/.test(l)),
+    `a pack's quizzes under their group ("Listening": ${qlist.ids.join(', ')}); a listening question: ${q1.rows.map((r) => r.label).join(' ')} each with a player, answered right, then ${q1a.labels.join(', ')}`);
+  // The quiz's music: its button turns it off, and on again (the tours' switch).
+  await page.click('.addon-card [data-addon-music]');
+  await wait(300);
+  const off = await F(() => ({ key: localStorage.getItem('atlas-addons:music'), btn: document.querySelector('.addon-card [data-addon-music]')?.dataset.addonMusic }));
+  await page.click('.addon-card [data-addon-music]');
+  await wait(300);
+  const on = await F(() => ({ key: localStorage.getItem('atlas-addons:music'), btn: document.querySelector('.addon-card [data-addon-music]')?.dataset.addonMusic }));
+  check(q1.music === 'on' && off.key === '0' && off.btn === 'off' && on.key === '1' && on.btn === 'on', `the quiz's music: a ♫ button (${q1.music}), turned off (${off.key}) and on again (${on.key})`);
+  await F(() => document.querySelector('.addon-card .icon-btn[aria-label="Close"]')?.click());
+  await wait(1200);
+  // Learn → Guided tours: the tour under its group; at its last stop, its quiz.
+  await F(() => window.atlas.learn.openTours());
+  await wait(500);
+  const tlist = await F(() => { const head = [...document.querySelectorAll('.addon-group')].find((x) => x.textContent === 'Lessons'); return { head: !!head, after: head?.nextElementSibling?.dataset.addonTour ?? '' }; });
+  await F(() => window.atlas.shell.sheet.close());
+  await F(() => { const a = window.atlas.addons; a.open.tour(a.live.get('music-pack'), 'lesson'); });
+  await wait(2200);
+  const first = await F(() => !!document.querySelector('.addon-card [data-addon-tour-quiz]'));
+  await page.click('.addon-card [data-addon-tour-next]');
+  await wait(2200);
+  const last = await F(() => document.querySelector('.addon-card [data-addon-tour-quiz]')?.dataset.addonTourQuiz ?? '');
+  if (last) await page.click('.addon-card [data-addon-tour-quiz]');
+  await wait(1600);
+  const started = await F(() => document.querySelector('.addon-card .quiz-q')?.textContent ?? '');
+  check(tlist.head && tlist.after === 'music-pack:lesson' && !first && last === 'ear' && /Baroque/.test(started),
+    `a pack's tours under their group ("Lessons"); "Test yourself" only at the last stop, and it starts the tour's quiz (${started})`);
+  check(!errors.length, `no page errors, music and listening${errors.length ? ': ' + errors.join(' | ') : ''}`);
+  await ctx.close();
+}
+
 // 69b. The sample pack from a link: #addon=<address> shows it before installing; it installs whole.
 {
   const { page, errors, ctx } = await open({ viewport: { width: 1000, height: 760 } }, `#addon=${encodeURIComponent(new URL('data/addons/sample.zip', url).href)}`);

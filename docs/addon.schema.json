@@ -1049,8 +1049,72 @@
       "things"
      ],
      "additionalProperties": false
+    },
+    {
+     "description": "Listen and pick (v0.59.0): 2 to 4 sounds named A, B, C, D until the answer.",
+     "type": "object",
+     "properties": {
+      "type": {
+       "const": "listen"
+      },
+      "q": {
+       "$ref": "#/$defs/Text"
+      },
+      "img": {
+       "$ref": "#/$defs/Media"
+      },
+      "audio": {
+       "$ref": "#/$defs/Media"
+      },
+      "view": {
+       "$ref": "#/$defs/View"
+      },
+      "after": {
+       "$ref": "#/$defs/View"
+      },
+      "note": {
+       "$ref": "#/$defs/Text"
+      },
+      "item": {
+       "$ref": "#/$defs/Id"
+      },
+      "answer": {
+       "$ref": "#/$defs/SoundChoice"
+      },
+      "wrong": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/SoundChoice"
+       },
+       "minItems": 1,
+       "maxItems": 3
+      }
+     },
+     "required": [
+      "type",
+      "q",
+      "answer",
+      "wrong"
+     ],
+     "additionalProperties": false
     }
    ]
+  },
+  "SoundChoice": {
+   "type": "object",
+   "properties": {
+    "text": {
+     "$ref": "#/$defs/Text"
+    },
+    "audio": {
+     "$ref": "#/$defs/Media"
+    }
+   },
+   "required": [
+    "text",
+    "audio"
+   ],
+   "additionalProperties": false
   },
   "Quiz": {
    "type": "object",
@@ -1066,6 +1130,29 @@
     },
     "icon": {
      "type": "string"
+    },
+    "music": {
+     "description": "Background music while it is played (v0.59.0).",
+     "oneOf": [
+      {
+       "$ref": "#/$defs/Media"
+      },
+      {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/Media"
+       }
+      }
+     ]
+    },
+    "volume": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1
+    },
+    "group": {
+     "description": "A heading it is listed under (v0.59.0).",
+     "$ref": "#/$defs/Text"
     },
     "count": {
      "type": "integer",
@@ -1114,6 +1201,29 @@
     },
     "icon": {
      "type": "string"
+    },
+    "music": {
+     "description": "Background music while it is played (v0.59.0).",
+     "oneOf": [
+      {
+       "$ref": "#/$defs/Media"
+      },
+      {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/Media"
+       }
+      }
+     ]
+    },
+    "volume": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1
+    },
+    "group": {
+     "description": "A heading it is listed under (v0.59.0).",
+     "$ref": "#/$defs/Text"
     },
     "prompt": {
      "$ref": "#/$defs/Text"
@@ -1179,6 +1289,29 @@
     },
     "icon": {
      "type": "string"
+    },
+    "music": {
+     "description": "Background music while it is played (v0.59.0).",
+     "oneOf": [
+      {
+       "$ref": "#/$defs/Media"
+      },
+      {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/Media"
+       }
+      }
+     ]
+    },
+    "volume": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1
+    },
+    "group": {
+     "description": "A heading it is listed under (v0.59.0).",
+     "$ref": "#/$defs/Text"
     },
     "cards": {
      "type": "array",
@@ -1553,6 +1686,10 @@
     "icon": {
      "type": "string"
     },
+    "group": {
+     "description": "A heading it is listed under (v0.59.0).",
+     "$ref": "#/$defs/Text"
+    },
     "music": {
      "oneOf": [
       {
@@ -1570,6 +1707,10 @@
      "type": "number",
      "minimum": 0,
      "maximum": 1
+    },
+    "quiz": {
+     "description": "A quiz of this pack offered at the last stop (v0.59.0).",
+     "$ref": "#/$defs/Id"
     },
     "stops": {
      "type": "array",
@@ -1672,6 +1813,10 @@
     },
     "icon": {
      "type": "string"
+    },
+    "group": {
+     "description": "A heading it is listed under (v0.59.0).",
+     "$ref": "#/$defs/Text"
     },
     "start": {
      "$ref": "#/$defs/Date"
@@ -2020,6 +2165,29 @@
     },
     "icon": {
      "type": "string"
+    },
+    "music": {
+     "description": "Background music while it is played (v0.59.0).",
+     "oneOf": [
+      {
+       "$ref": "#/$defs/Media"
+      },
+      {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/Media"
+       }
+      }
+     ]
+    },
+    "volume": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1
+    },
+    "group": {
+     "description": "A heading it is listed under (v0.59.0).",
+     "$ref": "#/$defs/Text"
     },
     "count": {
      "type": "integer",

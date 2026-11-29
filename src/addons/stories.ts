@@ -15,8 +15,8 @@ import type { App } from '../app/app';
 import type { Shell } from '../ui/shell';
 import type { Addons, Live } from './addons';
 import type { Area, LonLat, MediaRef, Story, StoryStep, Text as PackText, WorldId } from './format';
-import { ptx, pboth } from './text';
-import { customTag } from './tag';
+import { ptx, pboth, byGroup } from './text';
+import { customTag, groupHead } from './tag';
 
 type Text = { en: string; es: string };
 type Rings = Position[][];
@@ -276,7 +276,8 @@ export function addonStories(app: App, shell: Shell, time: TimeTravel, addons: A
     for (const lv of packs) {
       const name = ptx(lv.pack.name);
       wrap.append(h('h3', { class: 'sec-title', 'data-addon': lv.id }, `${lv.pack.icon ?? '🧩'} ${name} `, customTag(name)));
-      for (const s of lv.pack.stories ?? []) {
+      for (const { s, head } of byGroup(lv.pack.stories ?? []).flatMap((g) => g.xs.map((x, k) => ({ s: x, head: k === 0 ? g.name : '' })))) {
+        if (head) wrap.append(groupHead(head));
         const id = `${lv.id}.${s.id}`;
         const card = h('button', { type: 'button', class: `war-card${mode.story?.id === id ? ' on' : ''}`, 'data-war': id },
           h('span', { class: 'war-icon' }, s.icon ?? lv.pack.icon ?? '🧩'),

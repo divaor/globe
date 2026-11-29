@@ -165,6 +165,18 @@ A backup made as Atlas Globe still opens.
   under it, never the sea. Moving frames from the GPU are now drawn at the screen's full resolution (frames drawn as
   vectors still at fewer pixels). The GPU taken away by the phone and given back is now survived: vectors
   meanwhile, then the map's pictures and the filters drawn with the GPU (rainfall, imagery) are made again.
+- **Add-ons: music everywhere, listening questions, groups (v0.59.0):** made for a large classical-music pack (the
+  pack itself is shared on its own, not shipped with the app).
+  - **Background music** (`music`, `volume`) on a pack's quizzes, daily challenges, Fill the map sets and Master decks,
+    not only its tours: one soundtrack (src/addons/soundtrack.ts) that fades out and waits while a question's, a
+    target's or a card's own sound plays, and comes back after. The tours' music switch turns it off too; quizzes have
+    the same ♫ button.
+  - **Listening questions** (`"type": "listen"`): two to four sounds side by side, each with its own player, named A,
+    B, C, D until the answer, to compare music ("Which of these is Baroque?", "Which one is by Haydn?").
+  - **Groups** (`group`) put headings in a pack's lists of quizzes, tours, Custom stories, Fill the map sets and decks.
+  - **A tour's quiz** (`quiz`): its last stop offers "Test yourself".
+  - **The add-on kit** is built from the repository: `node scripts/addons/kit.mjs` writes the guide, the ids, the schema,
+    the standalone checker, the sample and the verified recordings, and zips them.
 - **Add-ons: anyone's content in Mundora (v0.58.0, Settings → Add-ons):**
   - **What they are.** An add-on is a content pack: one JSON file, or a zip of `addon.json` with its pictures and sounds. Anyone can make one, by hand or with an AI assistant, and share it as a file or a link (`#addon=<address>`). Everything a pack adds is marked **Custom**.
   - **Installing.** The app checks a pack before installing it and lists each problem with its place in the file. It shows what the pack adds and the websites its media come from. Packs are kept on the device (IndexedDB) and can be turned off, shared, updated from their address, or removed; achievements are kept after removal.
