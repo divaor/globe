@@ -30,7 +30,7 @@ import { pickCountry, isTiny } from '../play/pick';
 import { bell } from '../today/reminders';
 import { FillStates } from './states';
 import { saveRun, loadRun, endRun } from '../play/runs';
-import { clipEl, clipPlaying, stopClip, type Clip } from '../ui/audio';
+import { clipEl, clipPlaying, stopClip, playClip, type Clip } from '../ui/audio';
 import { soundtrack } from '../addons/soundtrack';
 import type { Addons, Live } from '../addons/addons';
 import { customTag, groupHead } from '../addons/tag';
@@ -339,6 +339,10 @@ export class FillMap implements HostGame {
     s.stats.asked++;
     this.render();
     this.app.renderer.requestRender();
+    // An add-on's target with a sound plays it as it is asked (v0.59.0), like a quiz's.
+    const t = s.pk ? s.cur?.t : undefined;
+    const clip = t ? s.pk!.live.media.clip(t.audio) : null;
+    if (clip) { this.clip = clip; playClip(clip, { volume: 0.9, fadeIn: 300, title: L('Listen', 'Escuchar') }); }
   }
 
   tap(g: [number, number] | null): boolean {
@@ -357,7 +361,8 @@ export class FillMap implements HostGame {
   private pickAt(g: [number, number]): string | null {
     const s = this.s!;
     // (An add-on's target may be in a country already filled by another one.)
-    return pickCountry(this.app, g, s.ids, (id) => this.filled(id) == null || (!!s.pk && id === s.cur?.id));
+    // (In an add-on's set any country may be the answer, filled or not: several composers can share one.)
+    return pickCountry(this.app, g, s.ids, (id) => this.filled(id) == null || !!s.pk);
   }
 
   /** A tap on a country (the tests call it too). */
@@ -366,7 +371,7 @@ export class FillMap implements HostGame {
     if (!s?.cur || s.ans || s.done) return;
     const cur = s.cur;
     const right = cur.ids ? cur.ids.includes(id) : id === cur.id;
-    if (!right && this.filled(id) != null && s.ids.includes(id)) {
+    if (!right && !s.pk && this.filled(id) != null && s.ids.includes(id)) {
       // Already coloured in: no harm done.
       s.note = L('{0} is already filled in.', '{0} ya tiene color.', this.name(id));
       s.flash = { id, at: performance.now() };

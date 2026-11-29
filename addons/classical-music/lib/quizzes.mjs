@@ -370,6 +370,28 @@ export function buildQuizzes(D, K, lessons, log) {
   push({ id: 'exam-master', group: 'Master exams', name: 'Grand master exam', icon: '🥇', desc: '30 of the hardest questions in the pack', count: 30, music: music.mixed },
     pool(['listen-piece-expert', 'listen-composer-expert', 'composers-who-expert', 'composers-teachers', 'works-catalogues', 'keys-expert', 'keys-signatures', 'modes-by-ear', 'q-terms-3', 'q-ear-3', 'q-eras-3', 'q-modes', 'terms-gen-3', 'era-styles']).slice(0, 2900));
 
+  // ---------------- The map after each answer ----------------
+  // Every question about a composer or a work ends on the map: where the work was written or first heard, or where
+  // the composer was born, with a pin.
+  const placeAfter = (id) => {
+    const it = K.workById.get(id);
+    if (it) {
+      const c = composerById.get(it.composer);
+      const ev = c?.life.find((e) => e.at && e.works.includes(it.id));
+      if (ev) return { at: ev.at, label: `${c.name}: ${ev.place || ev.title}, ${yearOf(ev.date)}`, icon: '🎵' };
+      if (it.premiere?.at) return { at: it.premiere.at, label: `First performed${it.premiere.place ? ` at ${it.premiere.place}` : ' here'}${it.premiere.date ? `, ${yearOf(it.premiere.date)}` : ''}`, icon: '🎟️' };
+      if (c?.birthAt) return { at: c.birthAt, label: `${c.name} was born in ${c.birthplace || 'this place'}`, icon: '🎼' };
+      return null;
+    }
+    const c = composerById.get(id);
+    return c?.birthAt ? { at: c.birthAt, label: `${c.name} was born in ${c.birthplace || 'this place'}`, icon: '🎼' } : null;
+  };
+  for (const z of quizzes) for (const x of z.questions ?? []) {
+    if (x.after || x.type === 'tap' || !x.item) continue;
+    const p = placeAfter(x.item);
+    if (p) x.after = { at: p.at, zoom: 6, pins: [{ at: p.at, label: p.label, icon: p.icon }] };
+  }
+
   // ---------------- Dailies ----------------
   const ids = new Set(quizzes.map((z) => z.id));
   const has = (xs) => xs.filter((x) => ids.has(x));
@@ -384,17 +406,27 @@ export function buildQuizzes(D, K, lessons, log) {
   return { quizzes, dailies };
 }
 
-/** Background playlists: whole recordings, chosen by era and kind. */
+/** Background playlists: whole recordings, chosen by era and kind, up to four pieces by a composer. */
 export function playlists(D, K) {
-  const ws = K.worksWithSound;
-  const pickN = (xs, n) => { const seen = new Set(); const out = []; for (const w of xs) { if (seen.has(w.composer) && out.length < n * 0.7) continue; seen.add(w.composer); out.push(K.trackOf(w)); if (out.length >= n) break; } return out.filter(Boolean); };
+  const ws = K.worksWithSound.filter((w) => K.trackOf(w));
+  const pickN = (xs, n) => {
+    const per = new Map(); const out = [];
+    for (const w of xs) { const k = per.get(w.composer) ?? 0; if (k >= 4) continue; per.set(w.composer, k + 1); out.push(K.trackOf(w)); if (out.length >= n) break; }
+    // Interleave composers so the same one does not play twice in a row.
+    return out.filter(Boolean);
+  };
   const sortFame = (xs) => xs.slice().sort((a, b) => a.level - b.level || (b.recs.length - a.recs.length));
   const era = {};
-  for (const e of ERAS) era[e.id] = pickN(sortFame(ws.filter((w) => w.era === e.id)), 12);
+  for (const e of ERAS) era[e.id] = pickN(sortFame(ws.filter((w) => w.era === e.id)), 40);
+  // Eras with few free recordings (after 1945): their own, then the nearest eras'.
+  for (const [i, e] of ERAS.entries()) if (era[e.id].length < 12) {
+    const near = ERAS.map((x, k) => ({ x, d: Math.abs(k - i) })).filter((y) => y.d > 0).sort((a, b) => a.d - b.d).flatMap((y) => era[y.x.id]);
+    era[e.id] = uniq([...era[e.id], ...near]).slice(0, 20);
+  }
   const calmGenres = new Set(['nocturne', 'prelude', 'character-piece', 'lute-song', 'chant', 'suite', 'partita', 'variations', 'piano-sonata', 'keyboard-sonata', 'prelude-fugue', 'serenade', 'string-quartet']);
-  const calm = pickN(sortFame(ws.filter((w) => calmGenres.has(w.genre))), 16);
-  const keyboard = pickN(sortFame(ws.filter((w) => ['keyboard-sonata', 'prelude-fugue', 'prelude', 'piano-sonata', 'variations', 'partita', 'suite', 'nocturne', 'etude'].includes(w.genre))), 16);
-  const classical = pickN(sortFame(ws.filter((w) => w.era === 'classical')), 14);
-  const mixed = pickN(sortFame(ws.filter((w) => w.level <= 2)).filter((_, i) => i % 2 === 0), 20);
+  const calm = pickN(sortFame(ws.filter((w) => calmGenres.has(w.genre))), 40);
+  const keyboard = pickN(sortFame(ws.filter((w) => ['keyboard-sonata', 'prelude-fugue', 'prelude', 'piano-sonata', 'variations', 'partita', 'suite', 'nocturne', 'etude'].includes(w.genre))), 40);
+  const classical = pickN(sortFame(ws.filter((w) => w.era === 'classical')), 40);
+  const mixed = pickN(shuffle(ws.filter((w) => w.level <= 2), rng(1791)), 60);
   return { era, calm: calm.length ? calm : mixed, keyboard: keyboard.length ? keyboard : mixed, classical: classical.length ? classical : mixed, mixed };
 }

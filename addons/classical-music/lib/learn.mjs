@@ -20,10 +20,10 @@ export function buildLessons(D, K, log) {
     seen.add(l.id);
     const groupName = GROUP_NAMES[l.group] ?? (l.group ? String(l.group) : 'Lessons');
     let musicList = (l.music ?? []).map((m) => (typeof m === 'string' ? K.exampleSound({ synth: m }, true) : K.exampleSound(m, true))).filter(Boolean);
-    if (musicList.length < 3) {
+    if (musicList.length < 12) {
       const eraId = ERAS.find((e) => fold(l.name).includes(fold(eraShort(e.id))) || l.id.includes(e.id))?.id;
       const extra = l.group === 'eras' && eraId ? music.era[eraId] : l.group === 'theory' || l.group === 'elements' ? music.keyboard : l.group === 'forms' ? music.classical : music.mixed;
-      musicList = uniq([...musicList, ...(extra ?? [])]).slice(0, 12);
+      musicList = uniq([...musicList, ...(extra ?? [])]).slice(0, 30);
     }
     const stops = [];
     for (const [k, pg] of l.pages.entries()) {

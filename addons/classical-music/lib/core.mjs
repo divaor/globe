@@ -66,15 +66,17 @@ export function buildCore(D, opts, log) {
   };
 
   /** A clip of a work for a question: its first recording, the part asked (start/end). */
+  // Recordings known to be shorter than 12 seconds (a sample, a fragment) are not used as clips or music.
+  const longEnough = (r) => !(r.duration && r.duration < 12);
   const clipOf = (w, k = 0) => {
-    const r = w?.recs?.[k];
+    const r = w?.recs?.filter(longEnough)[k];
     if (!r) return null;
     const [s, e] = Array.isArray(r.clip) && r.clip.length === 2 && r.clip[1] > r.clip[0] ? r.clip : [0, 30];
     const end = r.duration && e > r.duration ? Math.max(5, Math.floor(r.duration)) : e;
     return { src: `@${r.id}`, start: Math.max(0, s), end: Math.min(end, s + 40) };
   };
   /** A whole recording (background music). */
-  const trackOf = (w, k = 0) => (w?.recs?.[k] ? `@${w.recs[k].id}` : null);
+  const trackOf = (w, k = 0) => { const r = w?.recs?.filter(longEnough)[k]; return r ? `@${r.id}` : null; };
 
   // ---- resolving a work reference ({composer, work, catalog, movement}) from the learning files
   const normCat = (s) => fold(s).replace(/\b(no|nr|op|opus)\b/g, (m) => (m.startsWith('o') ? 'op' : 'no')).replace(/\s+/g, ' ');
@@ -239,7 +241,7 @@ export function buildCore(D, opts, log) {
 
   log.push(`recordings: ${recById.size} used (${unverified} unverified), ${skipped} skipped`);
   return { media, items, places, itemIds, workById, clipOf, trackOf, resolveWork, exampleSound, synth, cname, best, recInfo,
-    worksWithSound: works.filter((w) => w.recs.length), surname: (id) => surname(composerById.get(id)) };
+    worksWithSound: works.filter((w) => w.recs.some(longEnough)), surname: (id) => surname(composerById.get(id)) };
 }
 
 export { fullCatalog };

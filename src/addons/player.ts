@@ -25,7 +25,7 @@ import { openItem } from './cards';
 import { customTag } from './tag';
 import { ptx } from './text';
 import type { ViewShow } from './view';
-import { soundtrack, musicWanted, MUSIC_KEY } from './soundtrack';
+import { soundtrack, musicWanted, bgWanted, MUSIC_KEY } from './soundtrack';
 
 const quizStars = (s: number, n: number) => (n && s / n >= 0.9 ? 3 : n && s / n >= 0.6 ? 2 : 1);
 
@@ -221,7 +221,7 @@ export class AddonPlayer {
     // The quiz's music (v0.59.0), when it has some: the same switch as the tours'.
     let music: HTMLElement | null = null;
     if (soundtrack.has) {
-      const on = musicWanted();
+      const on = bgWanted();
       const label = on ? L('Music off', 'Apagar la música') : L('Music on', 'Encender la música');
       music = h('button', { type: 'button', class: `icon-btn sm addon-music${on ? ' on' : ''}`, title: label, 'aria-label': label, 'aria-pressed': String(on), 'data-addon-music': on ? 'on' : 'off' }, icon(Music, 16));
       music.addEventListener('click', () => { soundtrack.setWanted(!on); this.render(); });

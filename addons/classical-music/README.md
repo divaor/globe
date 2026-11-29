@@ -74,13 +74,23 @@ groups but refuses the listening questions.
 Where composers were born and died (by era), women composers, where works premiered, opera houses, halls and churches,
 musical cities, where instruments were born, composers per country, national schools, one filter per era.
 
+## Music
+- Background music plays under every guided tour, every Time-travel story, and the quizzes, decks and daily
+  challenges whose questions have no sounds of their own (theory, composers, works, keys, history…), from playlists of
+  20 to 80 recordings by era and kind. Quizzes, decks and maps to fill whose questions play clips have no background
+  music: the music is in the clips. Every answer about a composer or a work then shows its place on the map: where it
+  was written or first performed, or where the composer was born.
+- Readers turn the background music off in Settings → Add-ons (or with a quiz's ♫ button), apart from the tours' music.
+
 ## Sounds
 - **Recordings** come from Wikimedia Commons (public domain and free licences), played from Commons by the reader's
   device. Each is credited with its performer and licence from `data/recordings.json` (`tools/recordings.mjs`).
   Wikimedia rate-limited the network this pack was built on, so most recordings are not checked yet: those are
   credited "see the file page" with a link to it, and a few may have been deleted from Commons since the lists were
   made (they show "could not be played"). Run `node addons/classical-music/tools/recordings.mjs` from another network,
-  then `build.mjs --release`: every sound gets its performer and licence, and missing files are left out.
+  then `build.mjs --release`: every sound gets its performer and licence, and missing files are left out, as are
+  recordings shorter than 12 seconds as clips. Without the repository: `node addons/classical-music/tools/recordings.mjs
+  --export <folder>` writes a small kit (the script, files.json, a README) that runs anywhere with Node 18+.
 - **Examples made for the pack** (`media/synth/`, 170 files, CC0): modes, scales, intervals, chords, cadences,
   harmony, ornaments, rhythm, dynamics, articulation, textures, forms in miniature with exact timings (sonata form with
   its false recapitulation, rondo, fugue, ritornello…) and the instruments. Rendered from MIDI with the FluidR3 GM

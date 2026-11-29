@@ -28,6 +28,13 @@ const stories = buildStories(D, K, log);
 const fills = buildFills(D, K, log);
 const decks = buildDecks(D, K, log);
 const filters = buildFilters(D, K, log);
+// No background music where the questions, targets or cards play recordings: the music is in the clips.
+const hasSound = (q) => q.audio || q.type === 'listen';
+const soundy = new Set(quizzes.filter((z) => (z.questions ?? []).some(hasSound) || (z.generate ?? []).some((g) => g.show === 'audio' || g.from?.has?.includes('audio'))).map((z) => z.id));
+for (const z of quizzes) if (soundy.has(z.id)) { delete z.music; delete z.volume; }
+for (const d of dailies) if ((d.quizzes ?? []).some((id) => soundy.has(id))) { delete d.music; delete d.volume; }
+for (const f of fills) if (f.targets.some((t) => t.audio || K.items.find((i) => i.id === t.item)?.audio)) { delete f.music; delete f.volume; }
+for (const d of decks) if ((d.cards ?? []).some((c) => c.audio) || d.generate?.show === 'audio') { delete d.music; delete d.volume; }
 // Each lesson ends with its quiz ("Test yourself" at the last stop, Mundora 0.59).
 const quizIds = new Set(quizzes.map((z) => z.id));
 for (const t of tours) if (quizIds.has(`lq-${t.id}`)) t.quiz = `lq-${t.id}`;

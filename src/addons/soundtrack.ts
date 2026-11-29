@@ -1,16 +1,20 @@
 // Add-ons (v0.59.0): a pack's background music under its quizzes, daily challenges, Fill the map sets and Master
 // decks (`music`, like a tour's): one sound looped, or a list played in turn and round again, at the set's `volume`.
 // It fades out and waits while a question's, a target's or a card's own sound plays (two pieces at once would hide
-// the one asked about), and, in a quiz, until a question with sounds is answered; then it comes back. Readers turn it off with the same switch as the tours' music, which
-// stays off for every pack until turned on again.
+// the one asked about), and, in a quiz, until a question with sounds is answered; then it comes back. Readers turn it off with its switch, which
+// stays off for every pack until turned on again. It has its own switch, apart from the tours' music.
 import type { Live } from './addons';
 import type { MediaRef } from './format';
 import { onClip, clipPlaying } from '../ui/audio';
 
+/** The tours' music switch (the ♫ button of a tour, and Settings → Add-ons). */
 export const MUSIC_KEY = 'atlas-addons:music';
-/** The packs' music: on unless the reader turned it off (the tours' switch). */
 export const musicWanted = () => { try { return localStorage.getItem(MUSIC_KEY) !== '0'; } catch { return true; } };
 export const setMusicWanted = (on: boolean) => { try { localStorage.setItem(MUSIC_KEY, on ? '1' : '0'); } catch { /* not kept */ } };
+/** The background music of quizzes, sets and decks: its own switch (a quiz's ♫ button, and Settings → Add-ons). */
+export const BG_KEY = 'atlas-addons:bg-music';
+export const bgWanted = () => { try { return localStorage.getItem(BG_KEY) !== '0'; } catch { return true; } };
+const setBgWanted = (on: boolean) => { try { localStorage.setItem(BG_KEY, on ? '1' : '0'); } catch { /* not kept */ } };
 
 class Soundtrack {
   private el: HTMLAudioElement | null = null;
@@ -54,7 +58,7 @@ class Soundtrack {
 
   /** The reader's switch: on plays it (unless a sound is playing), off pauses it. */
   setWanted(on: boolean) {
-    setMusicWanted(on);
+    setBgWanted(on);
     if (on) this.resume(); else this.fadeTo(0, 300, () => this.el?.pause());
   }
 
@@ -65,7 +69,7 @@ class Soundtrack {
       if (!this.list.length) return;
       this.track = (this.track + 1) % this.list.length;
       a.src = this.list[this.track];
-      if (musicWanted() && !this.held) void a.play().catch(() => {});
+      if (bgWanted() && !this.held) void a.play().catch(() => {});
     });
     // A track that cannot be played (gone from its site): the next one.
     a.addEventListener('error', () => {
@@ -73,7 +77,7 @@ class Soundtrack {
       this.list.splice(this.track % this.list.length, 1);
       this.track %= this.list.length;
       a.src = this.list[this.track];
-      if (musicWanted() && !this.held) void a.play().catch(() => {});
+      if (bgWanted() && !this.held) void a.play().catch(() => {});
     });
     return a;
   }
@@ -99,7 +103,7 @@ class Soundtrack {
 
   private resume() {
     const a = this.el;
-    if (!a || !this.list.length || !musicWanted() || this.held) return;
+    if (!a || !this.list.length || !bgWanted() || this.held) return;
     if (a.paused) { a.volume = 0; void a.play().catch(() => {}); }
     this.fadeTo(this.volume, 900);
   }

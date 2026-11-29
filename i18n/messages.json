@@ -1,6 +1,6 @@
 {
  "about": "The app's texts, by their English (scripts/i18n/extract.mjs). A language file, public/data/i18n/<lang>.json, maps each \"en\" (or \"key\", for a text with a context: the same English with another meaning) to its translation; \"es\" is the Spanish, for reference.",
- "count": 5123,
+ "count": 5125,
  "messages": [
   {
    "en": " (below sea level)",
@@ -785,7 +785,7 @@
    "en": "A flag",
    "es": "Una bandera",
    "where": [
-    "src/fill/fill.ts:499",
+    "src/fill/fill.ts:504",
     "src/master/master.ts:769"
    ]
   },
@@ -1665,7 +1665,7 @@
    "en": "Achievements",
    "es": "Logros",
    "where": [
-    "src/addons/panel.ts:234"
+    "src/addons/panel.ts:239"
    ]
   },
   {
@@ -1742,7 +1742,7 @@
    "en": "Add quizzes, tours, stories, maps to fill, decks, filters, daily challenges and achievements made by other people, or made by you. Everything an add-on adds is marked Custom.",
    "es": "Agrega concursos, visitas, historias, mapas para llenar, mazos, filtros, retos diarios y logros hechos por otras personas, o por ti. Todo lo que agrega un complemento está marcado como Personalizado.",
    "where": [
-    "src/addons/panel.ts:101"
+    "src/addons/panel.ts:102"
    ]
   },
   {
@@ -1786,21 +1786,21 @@
    "en": "Add-on",
    "es": "Complemento",
    "where": [
-    "src/addons/panel.ts:311"
+    "src/addons/panel.ts:316"
    ]
   },
   {
    "en": "Add-on link",
    "es": "Enlace del complemento",
    "where": [
-    "src/addons/panel.ts:81"
+    "src/addons/panel.ts:82"
    ]
   },
   {
    "en": "Add-ons",
    "es": "Complementos",
    "where": [
-    "src/addons/panel.ts:68",
+    "src/addons/panel.ts:69",
     "src/features.ts:250",
     "src/features.ts:251",
     "src/ui/filters.ts:17"
@@ -1810,14 +1810,14 @@
    "en": "Add-ons are content packs made by other people: quizzes, tours, stories, maps to fill, decks, filters, daily challenges and achievements. Everything they add is marked Custom.",
    "es": "Los complementos son paquetes de contenido hechos por otras personas: concursos, visitas, historias, mapas para llenar, mazos, filtros, retos diarios y logros. Todo lo que agregan está marcado como Personalizado.",
    "where": [
-    "src/addons/panel.ts:61"
+    "src/addons/panel.ts:62"
    ]
   },
   {
    "en": "Add-ons are made by other people: Mundora does not check what they say. Install only those you trust. Their pictures and sounds may load from other websites.",
    "es": "Los complementos los hacen otras personas: Mundora no revisa lo que dicen. Instala solo los que te den confianza. Sus imágenes y sonidos pueden cargarse desde otros sitios web.",
    "where": [
-    "src/addons/panel.ts:112"
+    "src/addons/panel.ts:117"
    ]
   },
   {
@@ -2344,7 +2344,7 @@
    "en": "Also spoken in: {0}",
    "es": "También se habla en: {0}",
    "where": [
-    "src/fill/fill.ts:513"
+    "src/fill/fill.ts:518"
    ]
   },
   {
@@ -2400,7 +2400,7 @@
    "en": "An add-on for Mundora: {0}",
    "es": "Un complemento para Mundora: {0}",
    "where": [
-    "src/addons/panel.ts:294"
+    "src/addons/panel.ts:299"
    ]
   },
   {
@@ -3615,6 +3615,13 @@
    ]
   },
   {
+   "en": "Background music in the add-ons’ quizzes, maps to fill and decks",
+   "es": "Música de fondo en los concursos, mapas para llenar y mazos de los complementos",
+   "where": [
+    "src/addons/panel.ts:110"
+   ]
+  },
+  {
    "en": "Backup saved: {0}.",
    "es": "Respaldo guardado: {0}.",
    "where": [
@@ -4007,7 +4014,7 @@
    "en": "Best: {0}/{1}",
    "es": "Récord: {0}/{1}",
    "where": [
-    "src/addons/panel.ts:214"
+    "src/addons/panel.ts:219"
    ]
   },
   {
@@ -4874,7 +4881,7 @@
    "en": "Cancel",
    "es": "Cancelar",
    "where": [
-    "src/addons/panel.ts:170",
+    "src/addons/panel.ts:175",
     "src/app/backup.ts:132",
     "src/app/i18n.ts:279",
     "src/ui/terrain.ts:129"
@@ -5199,7 +5206,7 @@
    "en": "Check for updates",
    "es": "Buscar actualizaciones",
    "where": [
-    "src/addons/panel.ts:260"
+    "src/addons/panel.ts:265"
    ]
   },
   {
@@ -6180,7 +6187,7 @@
    "en": "Credits ({0})",
    "es": "Créditos ({0})",
    "where": [
-    "src/addons/panel.ts:246"
+    "src/addons/panel.ts:251"
    ]
   },
   {
@@ -6360,7 +6367,7 @@
     "src/addons/learn.ts:78",
     "src/addons/learn.ts:143",
     "src/addons/tag.ts:7",
-    "src/fill/fill.ts:851"
+    "src/fill/fill.ts:856"
    ]
   },
   {
@@ -6493,7 +6500,7 @@
    "en": "Daily challenges",
    "es": "Retos diarios",
    "where": [
-    "src/addons/panel.ts:215"
+    "src/addons/panel.ts:220"
    ]
   },
   {
@@ -7179,7 +7186,7 @@
    "es": "Hecho",
    "where": [
     "src/addons/player.ts:174",
-    "src/fill/fill.ts:872",
+    "src/fill/fill.ts:877",
     "src/fill/states.ts:554",
     "src/learn/learn.ts:477",
     "src/learn/learn.ts:499"
@@ -7203,7 +7210,7 @@
    "en": "Done: ★ {0} of {1}",
    "es": "Hecho: ★ {0} de {1}",
    "where": [
-    "src/fill/fill.ts:618",
+    "src/fill/fill.ts:623",
     "src/fill/states.ts:396"
    ]
   },
@@ -7253,8 +7260,8 @@
    "en": "Downloading…",
    "es": "Descargando…",
    "where": [
-    "src/addons/panel.ts:124",
-    "src/addons/panel.ts:312"
+    "src/addons/panel.ts:129",
+    "src/addons/panel.ts:317"
    ]
   },
   {
@@ -7454,7 +7461,7 @@
    "en": "Each country you find is painted in with its name: right at the first try ★★★, the second ★★, the third ★; after three misses it is shown in orange. Every answer counts toward Master the world's daily goal.",
    "es": "Cada país que encuentras se colorea con su nombre: a la primera ★★★, a la segunda ★★, a la tercera ★; tras tres fallos se muestra en naranja. Cada respuesta cuenta para la meta diaria de Domina el mundo.",
    "where": [
-    "src/fill/fill.ts:825"
+    "src/fill/fill.ts:830"
    ]
   },
   {
@@ -7894,7 +7901,7 @@
    "en": "Empty the {0} map ({1} filled)?",
    "es": "¿Vaciar el mapa de {0} ({1} coloreados)?",
    "where": [
-    "src/fill/fill.ts:820"
+    "src/fill/fill.ts:825"
    ]
   },
   {
@@ -8743,7 +8750,7 @@
    "en": "Fill it with",
    "es": "Llénalo con",
    "where": [
-    "src/fill/fill.ts:781"
+    "src/fill/fill.ts:786"
    ]
   },
   {
@@ -8757,11 +8764,11 @@
    "en": "Fill the map",
    "es": "Llena el mapa",
    "where": [
-    "src/addons/panel.ts:218",
+    "src/addons/panel.ts:223",
     "src/features.ts:118",
     "src/fill/fill.ts:130",
-    "src/fill/fill.ts:744",
-    "src/fill/fill.ts:887"
+    "src/fill/fill.ts:749",
+    "src/fill/fill.ts:892"
    ]
   },
   {
@@ -8770,7 +8777,7 @@
    "where": [
     "src/fill/fill.ts:200",
     "src/fill/fill.ts:248",
-    "src/fill/fill.ts:737"
+    "src/fill/fill.ts:742"
    ]
   },
   {
@@ -8827,7 +8834,7 @@
    "en": "Filled",
    "es": "Coloreados",
    "where": [
-    "src/fill/fill.ts:563",
+    "src/fill/fill.ts:568",
     "src/fill/states.ts:347"
    ]
   },
@@ -8863,7 +8870,7 @@
    "en": "Filters",
    "es": "Filtros",
    "where": [
-    "src/addons/panel.ts:220",
+    "src/addons/panel.ts:225",
     "src/app/i18n.ts:26"
    ]
   },
@@ -9319,14 +9326,14 @@
    "en": "Forget my progress",
    "es": "Olvidar mi progreso",
    "where": [
-    "src/addons/panel.ts:270"
+    "src/addons/panel.ts:275"
    ]
   },
   {
    "en": "Forget your scores and achievements in “{0}”?",
    "es": "¿Olvidar tus puntuaciones y logros en «{0}»?",
    "where": [
-    "src/addons/panel.ts:272"
+    "src/addons/panel.ts:277"
    ]
   },
   {
@@ -10507,7 +10514,7 @@
    "en": "Guided tours",
    "es": "Visitas guiadas",
    "where": [
-    "src/addons/panel.ts:216",
+    "src/addons/panel.ts:221",
     "src/learn/learn.ts:290",
     "src/learn/learn.ts:2579",
     "src/learn/progress.ts:367"
@@ -11190,7 +11197,7 @@
    "en": "How to make an add-on (a guide for people and AI assistants)",
    "es": "Cómo hacer un complemento (una guía para personas y asistentes de IA)",
    "where": [
-    "src/addons/panel.ts:102"
+    "src/addons/panel.ts:103"
    ]
   },
   {
@@ -12332,15 +12339,15 @@
    "en": "Install",
    "es": "Instalar",
    "where": [
-    "src/addons/panel.ts:82",
-    "src/addons/panel.ts:157"
+    "src/addons/panel.ts:83",
+    "src/addons/panel.ts:162"
    ]
   },
   {
    "en": "Install again",
    "es": "Instalar de nuevo",
    "where": [
-    "src/addons/panel.ts:157"
+    "src/addons/panel.ts:162"
    ]
   },
   {
@@ -12354,7 +12361,7 @@
    "en": "Install from a file",
    "es": "Instalar desde un archivo",
    "where": [
-    "src/addons/panel.ts:78"
+    "src/addons/panel.ts:79"
    ]
   },
   {
@@ -12368,7 +12375,7 @@
    "en": "Installed: {0}",
    "es": "Instalado: {0}",
    "where": [
-    "src/addons/panel.ts:164"
+    "src/addons/panel.ts:169"
    ]
   },
   {
@@ -12537,7 +12544,7 @@
    "en": "It borders {0}.",
    "es": "Limita con {0}.",
    "where": [
-    "src/fill/fill.ts:596"
+    "src/fill/fill.ts:601"
    ]
   },
   {
@@ -12551,7 +12558,7 @@
    "en": "It could not be installed: {0}",
    "es": "No se pudo instalar: {0}",
    "where": [
-    "src/addons/panel.ts:166"
+    "src/addons/panel.ts:171"
    ]
   },
   {
@@ -12593,7 +12600,7 @@
    "en": "It is in {0}.",
    "es": "Está en {0}.",
    "where": [
-    "src/fill/fill.ts:599",
+    "src/fill/fill.ts:604",
     "src/learn/learn.ts:2001",
     "src/play/outline.ts:115"
    ]
@@ -12602,7 +12609,7 @@
    "en": "It is inside the circle.",
    "es": "Está dentro del círculo.",
    "where": [
-    "src/fill/fill.ts:588",
+    "src/fill/fill.ts:593",
     "src/fill/states.ts:367"
    ]
   },
@@ -12624,7 +12631,7 @@
    "en": "It is {0}",
    "es": "Es {0}",
    "where": [
-    "src/fill/fill.ts:510",
+    "src/fill/fill.ts:515",
     "src/fill/states.ts:326"
    ]
   },
@@ -13985,7 +13992,7 @@
    "en": "Link copied",
    "es": "Enlace copiado",
    "where": [
-    "src/addons/panel.ts:295",
+    "src/addons/panel.ts:300",
     "src/app/i18n.ts:167",
     "src/ui/playlists.ts:293"
    ]
@@ -14053,6 +14060,7 @@
     "src/addons/player.ts:239",
     "src/addons/player.ts:240",
     "src/addons/player.ts:312",
+    "src/fill/fill.ts:345",
     "src/ui/audio.ts:203"
    ]
   },
@@ -14225,7 +14233,7 @@
    "en": "Loading…",
    "es": "Cargando…",
    "where": [
-    "src/addons/panel.ts:211",
+    "src/addons/panel.ts:216",
     "src/guide/guide.ts:452",
     "src/sky/tonight.ts:419",
     "src/ui/credits.ts:42",
@@ -14236,7 +14244,7 @@
    "en": "Loads pictures and sounds from: {0}",
    "es": "Carga imágenes y sonidos de: {0}",
    "where": [
-    "src/addons/panel.ts:147"
+    "src/addons/panel.ts:152"
    ]
   },
   {
@@ -14358,7 +14366,7 @@
    "en": "Look inside the circle.",
    "es": "Mira dentro del círculo.",
    "where": [
-    "src/fill/fill.ts:587"
+    "src/fill/fill.ts:592"
    ]
   },
   {
@@ -14712,7 +14720,7 @@
    "en": "Manage add-ons",
    "es": "Administrar complementos",
    "where": [
-    "src/addons/panel.ts:58"
+    "src/addons/panel.ts:59"
    ]
   },
   {
@@ -15043,10 +15051,10 @@
    "en": "Master the world",
    "es": "Domina el mundo",
    "where": [
-    "src/addons/panel.ts:219",
+    "src/addons/panel.ts:224",
     "src/features.ts:133",
     "src/features.ts:136",
-    "src/fill/fill.ts:822",
+    "src/fill/fill.ts:827",
     "src/learn/learn.ts:486"
    ]
   },
@@ -15310,8 +15318,8 @@
    "en": "Menu",
    "es": "Menú",
    "where": [
-    "src/fill/fill.ts:640",
-    "src/fill/fill.ts:666",
+    "src/fill/fill.ts:645",
+    "src/fill/fill.ts:671",
     "src/fill/states.ts:421",
     "src/master/master.ts:959",
     "src/onmap/onmap.ts:501"
@@ -15969,6 +15977,13 @@
    "es": "Música en Ueno, 1901",
    "where": [
     "src/learn/tours.ts:307"
+   ]
+  },
+  {
+   "en": "Music in the add-ons’ tours",
+   "es": "Música en las visitas de los complementos",
+   "where": [
+    "src/addons/panel.ts:109"
    ]
   },
   {
@@ -16745,7 +16760,7 @@
    "en": "New badge",
    "es": "Nueva insignia",
    "where": [
-    "src/fill/fill.ts:439",
+    "src/fill/fill.ts:444",
     "src/fill/states.ts:266",
     "src/learn/learn.ts:372",
     "src/master/master.ts:561",
@@ -16814,7 +16829,7 @@
     "src/addons/player.ts:344",
     "src/addons/player.ts:586",
     "src/deeptime/deeptime.ts:1143",
-    "src/fill/fill.ts:517",
+    "src/fill/fill.ts:522",
     "src/fill/states.ts:327"
    ]
   },
@@ -16865,7 +16880,7 @@
    "en": "Next: {0}",
    "es": "Siguiente: {0}",
    "where": [
-    "src/fill/fill.ts:633",
+    "src/fill/fill.ts:638",
     "src/fill/states.ts:414"
    ]
   },
@@ -16944,7 +16959,7 @@
    "en": "No add-ons yet.",
    "es": "Todavía no hay complementos.",
    "where": [
-    "src/addons/panel.ts:111"
+    "src/addons/panel.ts:116"
    ]
   },
   {
@@ -17580,7 +17595,7 @@
    "en": "Nothing to play or see.",
    "es": "Nada para jugar o ver.",
    "where": [
-    "src/addons/panel.ts:144"
+    "src/addons/panel.ts:149"
    ]
   },
   {
@@ -17893,7 +17908,7 @@
    "en": "On",
    "es": "Activado",
    "where": [
-    "src/addons/panel.ts:183"
+    "src/addons/panel.ts:188"
    ]
   },
   {
@@ -18307,7 +18322,7 @@
    "en": "One of them is in {0}.",
    "es": "Uno de ellos está en {0}.",
    "where": [
-    "src/fill/fill.ts:589"
+    "src/fill/fill.ts:594"
    ]
   },
   {
@@ -18454,7 +18469,7 @@
    "en": "Open",
    "es": "Abrir",
    "where": [
-    "src/addons/panel.ts:185"
+    "src/addons/panel.ts:190"
    ]
   },
   {
@@ -19819,7 +19834,7 @@
    "es": "Jugar otra vez",
    "where": [
     "src/addons/player.ts:439",
-    "src/fill/fill.ts:664",
+    "src/fill/fill.ts:669",
     "src/learn/learn.ts:2072",
     "src/master/master.ts:941",
     "src/master/master.ts:949"
@@ -20267,7 +20282,7 @@
    "en": "Quizzes",
    "es": "Concursos",
    "where": [
-    "src/addons/panel.ts:214"
+    "src/addons/panel.ts:219"
    ]
   },
   {
@@ -20474,7 +20489,7 @@
    "en": "Reading…",
    "es": "Leyendo…",
    "where": [
-    "src/addons/panel.ts:119",
+    "src/addons/panel.ts:124",
     "src/mydata/panel.ts:55"
    ]
   },
@@ -20560,8 +20575,8 @@
    "where": [
     "src/features.ts:141",
     "src/features.ts:181",
-    "src/fill/fill.ts:489",
-    "src/fill/fill.ts:871"
+    "src/fill/fill.ts:494",
+    "src/fill/fill.ts:876"
    ]
   },
   {
@@ -20709,7 +20724,7 @@
    "en": "Remove",
    "es": "Quitar",
    "where": [
-    "src/addons/panel.ts:276",
+    "src/addons/panel.ts:281",
     "src/app/i18n.ts:32",
     "src/guide/guide.ts:262",
     "src/ui/playlists.ts:288"
@@ -20719,7 +20734,7 @@
    "en": "Remove “{0}” from this device? Your achievements in it are kept.",
    "es": "¿Quitar «{0}» de este dispositivo? Tus logros en él se conservan.",
    "where": [
-    "src/addons/panel.ts:278"
+    "src/addons/panel.ts:283"
    ]
   },
   {
@@ -20734,7 +20749,7 @@
    "en": "Removed: {0}",
    "es": "Quitado: {0}",
    "where": [
-    "src/addons/panel.ts:280"
+    "src/addons/panel.ts:285"
    ]
   },
   {
@@ -21388,7 +21403,7 @@
    "en": "Save the file",
    "es": "Guardar el archivo",
    "where": [
-    "src/addons/panel.ts:250"
+    "src/addons/panel.ts:255"
    ]
   },
   {
@@ -21707,7 +21722,7 @@
    "es": "Secreto",
    "where": [
     "src/addons/badges.ts:26",
-    "src/addons/panel.ts:232"
+    "src/addons/panel.ts:237"
    ]
   },
   {
@@ -21961,11 +21976,11 @@
    "en": "Share",
    "es": "Compartir",
    "where": [
-    "src/addons/panel.ts:248",
+    "src/addons/panel.ts:253",
     "src/addons/player.ts:181",
     "src/addons/player.ts:436",
-    "src/fill/fill.ts:639",
-    "src/fill/fill.ts:665"
+    "src/fill/fill.ts:644",
+    "src/fill/fill.ts:670"
    ]
   },
   {
@@ -21994,7 +22009,7 @@
    "en": "Share this map",
    "es": "Compartir este mapa",
    "where": [
-    "src/fill/fill.ts:816"
+    "src/fill/fill.ts:821"
    ]
   },
   {
@@ -22146,7 +22161,7 @@
    "es": "Muéstramelo",
    "where": [
     "src/addons/player.ts:281",
-    "src/fill/fill.ts:526",
+    "src/fill/fill.ts:531",
     "src/fill/states.ts:336",
     "src/learn/learn.ts:808",
     "src/learn/learn.ts:1871"
@@ -22273,8 +22288,8 @@
    "en": "Shown: {0}",
    "es": "Mostrados: {0}",
    "where": [
-    "src/fill/fill.ts:624",
-    "src/fill/fill.ts:654",
+    "src/fill/fill.ts:629",
+    "src/fill/fill.ts:659",
     "src/fill/states.ts:403"
    ]
   },
@@ -23164,7 +23179,7 @@
    "en": "Start this map over",
    "es": "Empezar este mapa de nuevo",
    "where": [
-    "src/fill/fill.ts:818"
+    "src/fill/fill.ts:823"
    ]
   },
   {
@@ -23312,7 +23327,7 @@
    "en": "Stories",
    "es": "Historias",
    "where": [
-    "src/addons/panel.ts:217",
+    "src/addons/panel.ts:222",
     "src/ui/welcome.ts:74"
    ]
   },
@@ -23713,7 +23728,7 @@
    "en": "Tap a country where {0} is spoken",
    "es": "Toca un país donde se hable {1}",
    "where": [
-    "src/fill/fill.ts:576"
+    "src/fill/fill.ts:581"
    ]
   },
   {
@@ -23928,7 +23943,7 @@
    "en": "Tap the country of this flag",
    "es": "Toca el país de esta bandera",
    "where": [
-    "src/fill/fill.ts:572"
+    "src/fill/fill.ts:577"
    ]
   },
   {
@@ -23958,14 +23973,14 @@
    "en": "Tap the country whose capital is {0}",
    "es": "Toca el país cuya capital es {0}",
    "where": [
-    "src/fill/fill.ts:571"
+    "src/fill/fill.ts:576"
    ]
   },
   {
    "en": "Tap the country with the most people left",
    "es": "Toca el país más poblado que queda",
    "where": [
-    "src/fill/fill.ts:573"
+    "src/fill/fill.ts:578"
    ]
   },
   {
@@ -23979,7 +23994,7 @@
    "en": "Tap the largest country left",
    "es": "Toca el país más grande que queda",
    "where": [
-    "src/fill/fill.ts:574"
+    "src/fill/fill.ts:579"
    ]
   },
   {
@@ -24093,7 +24108,7 @@
    "en": "Tap {0}",
    "es": "Toca {0}",
    "where": [
-    "src/fill/fill.ts:570",
+    "src/fill/fill.ts:575",
     "src/fill/states.ts:353",
     "src/master/extra.ts:185",
     "src/master/master.ts:839"
@@ -24308,7 +24323,7 @@
    "en": "That is {0}.",
    "es": "Ese es {0}.",
    "where": [
-    "src/fill/fill.ts:381",
+    "src/fill/fill.ts:386",
     "src/fill/states.ts:233"
    ]
   },
@@ -27469,7 +27484,7 @@
    "en": "The sample could not be loaded; check your connection.",
    "es": "No se pudo cargar el ejemplo; revisa tu conexión.",
    "where": [
-    "src/addons/panel.ts:93"
+    "src/addons/panel.ts:94"
    ]
   },
   {
@@ -27942,7 +27957,7 @@
    "en": "The whole world",
    "es": "El mundo entero",
    "where": [
-    "src/fill/fill.ts:804"
+    "src/fill/fill.ts:809"
    ]
   },
   {
@@ -28180,7 +28195,7 @@
    "en": "This add-on",
    "es": "Este complemento",
    "where": [
-    "src/addons/panel.ts:283"
+    "src/addons/panel.ts:288"
    ]
   },
   {
@@ -28326,7 +28341,7 @@
    "en": "This is not a Mundora add-on.",
    "es": "Este no es un complemento de Mundora.",
    "where": [
-    "src/addons/panel.ts:135"
+    "src/addons/panel.ts:140"
    ]
   },
   {
@@ -28347,7 +28362,7 @@
    "en": "This is the latest version.",
    "es": "Esta es la versión más reciente.",
    "where": [
-    "src/addons/panel.ts:266"
+    "src/addons/panel.ts:271"
    ]
   },
   {
@@ -29066,7 +29081,7 @@
    "en": "Tries",
    "es": "Intentos",
    "where": [
-    "src/fill/fill.ts:525",
+    "src/fill/fill.ts:530",
     "src/fill/states.ts:335"
    ]
   },
@@ -29194,15 +29209,15 @@
    "en": "Try the sample add-on",
    "es": "Probar el complemento de ejemplo",
    "where": [
-    "src/addons/panel.ts:87"
+    "src/addons/panel.ts:88"
    ]
   },
   {
    "en": "Try the {0} shown again",
    "es": "Repetir los {0} mostrados",
    "where": [
-    "src/fill/fill.ts:636",
-    "src/fill/fill.ts:663",
+    "src/fill/fill.ts:641",
+    "src/fill/fill.ts:668",
     "src/fill/states.ts:417"
    ]
   },
@@ -29210,8 +29225,8 @@
    "en": "Try {0} again",
    "es": "Repetir {0}",
    "where": [
-    "src/fill/fill.ts:636",
-    "src/fill/fill.ts:663",
+    "src/fill/fill.ts:641",
+    "src/fill/fill.ts:668",
     "src/fill/states.ts:417"
    ]
   },
@@ -29750,7 +29765,7 @@
    "en": "Update to {0}",
    "es": "Actualizar a {0}",
    "where": [
-    "src/addons/panel.ts:157"
+    "src/addons/panel.ts:162"
    ]
   },
   {
@@ -30821,7 +30836,7 @@
    "en": "Where (tap to fill it)",
    "es": "Dónde (toca para llenarlo)",
    "where": [
-    "src/fill/fill.ts:814"
+    "src/fill/fill.ts:819"
    ]
   },
   {
@@ -31076,7 +31091,7 @@
    "en": "Where is {0}?",
    "es": "¿Dónde está {0}?",
    "where": [
-    "src/fill/fill.ts:568",
+    "src/fill/fill.ts:573",
     "src/learn/learn.ts:805",
     "src/learn/learn.ts:1825",
     "src/learn/learn.ts:1829",
@@ -31554,7 +31569,7 @@
    "en": "Which country is it? Tap it",
    "es": "¿Qué país es? Tócalo",
    "where": [
-    "src/fill/fill.ts:575"
+    "src/fill/fill.ts:580"
    ]
   },
   {
@@ -33221,7 +33236,7 @@
    "en": "Installed",
    "es": "Instalados",
    "where": [
-    "src/addons/panel.ts:109"
+    "src/addons/panel.ts:114"
    ]
   },
   {
@@ -33300,7 +33315,7 @@
    "es": "Obtenido el {0}",
    "where": [
     "src/addons/badges.ts:26",
-    "src/addons/panel.ts:232"
+    "src/addons/panel.ts:237"
    ]
   },
   {
@@ -33309,7 +33324,7 @@
    "en": "Found",
    "es": "Encontrados",
    "where": [
-    "src/fill/fill.ts:558"
+    "src/fill/fill.ts:563"
    ]
   },
   {
@@ -34638,7 +34653,7 @@
    "en": "the same for everyone today",
    "es": "la misma para todos hoy",
    "where": [
-    "src/fill/fill.ts:872"
+    "src/fill/fill.ts:877"
    ]
   },
   {
@@ -35008,14 +35023,14 @@
    "en": "{0, plural, one {# achievement} other {# achievements}}",
    "es": "{0, plural, one {# logro} other {# logros}}",
    "where": [
-    "src/addons/panel.ts:26"
+    "src/addons/panel.ts:27"
    ]
   },
   {
    "en": "{0, plural, one {# add-on installed} other {# add-ons installed}}",
    "es": "{0, plural, one {# complemento instalado} other {# complementos instalados}}",
    "where": [
-    "src/addons/panel.ts:62"
+    "src/addons/panel.ts:63"
    ]
   },
   {
@@ -35046,7 +35061,7 @@
    "en": "{0, plural, one {# daily challenge} other {# daily challenges}}",
    "es": "{0, plural, one {# reto diario} other {# retos diarios}}",
    "where": [
-    "src/addons/panel.ts:25"
+    "src/addons/panel.ts:26"
    ]
   },
   {
@@ -35064,14 +35079,14 @@
    "en": "{0, plural, one {# deck} other {# decks}}",
    "es": "{0, plural, one {# mazo} other {# mazos}}",
    "where": [
-    "src/addons/panel.ts:23"
+    "src/addons/panel.ts:24"
    ]
   },
   {
    "en": "{0, plural, one {# filter} other {# filters}}",
    "es": "{0, plural, one {# filtro} other {# filtros}}",
    "where": [
-    "src/addons/panel.ts:24"
+    "src/addons/panel.ts:25"
    ]
   },
   {
@@ -35101,7 +35116,7 @@
    "en": "{0, plural, one {# map to fill} other {# maps to fill}}",
    "es": "{0, plural, one {# mapa para llenar} other {# mapas para llenar}}",
    "where": [
-    "src/addons/panel.ts:22"
+    "src/addons/panel.ts:23"
    ]
   },
   {
@@ -35117,14 +35132,14 @@
    "en": "{0, plural, one {# problem stops it from installing} other {# problems stop it from installing}}",
    "es": "{0, plural, one {# problema impide instalarlo} other {# problemas impiden instalarlo}}",
    "where": [
-    "src/addons/panel.ts:153"
+    "src/addons/panel.ts:158"
    ]
   },
   {
    "en": "{0, plural, one {# quiz} other {# quizzes}}",
    "es": "{0, plural, one {# concurso} other {# concursos}}",
    "where": [
-    "src/addons/panel.ts:19"
+    "src/addons/panel.ts:20"
    ]
   },
   {
@@ -35152,14 +35167,14 @@
    "en": "{0, plural, one {# story} other {# stories}}",
    "es": "{0, plural, one {# historia} other {# historias}}",
    "where": [
-    "src/addons/panel.ts:21"
+    "src/addons/panel.ts:22"
    ]
   },
   {
    "en": "{0, plural, one {# tour} other {# tours}}",
    "es": "{0, plural, one {# visita} other {# visitas}}",
    "where": [
-    "src/addons/panel.ts:20"
+    "src/addons/panel.ts:21"
    ]
   },
   {
@@ -35173,7 +35188,7 @@
    "en": "{0, plural, one {# warning} other {# warnings}}",
    "es": "{0, plural, one {# aviso} other {# avisos}}",
    "where": [
-    "src/addons/panel.ts:154"
+    "src/addons/panel.ts:159"
    ]
   },
   {
@@ -35432,7 +35447,7 @@
    "en": "{0} countries",
    "es": "{0} países",
    "where": [
-    "src/addons/panel.ts:218",
+    "src/addons/panel.ts:223",
     "src/play/chain.ts:121"
    ]
   },
@@ -35609,7 +35624,7 @@
    "en": "{0} is already filled in.",
    "es": "{0} ya tiene color.",
    "where": [
-    "src/fill/fill.ts:371",
+    "src/fill/fill.ts:376",
     "src/fill/states.ts:223"
    ]
   },
@@ -35624,8 +35639,8 @@
    "en": "{0} is filled in!",
    "es": "¡Terminaste de colorear {1}!",
    "where": [
-    "src/fill/fill.ts:619",
-    "src/fill/fill.ts:650",
+    "src/fill/fill.ts:624",
+    "src/fill/fill.ts:655",
     "src/fill/states.ts:397"
    ]
   },
@@ -35758,7 +35773,7 @@
    "en": "{0} million people",
    "es": "{0} millones de personas",
    "where": [
-    "src/fill/fill.ts:606",
+    "src/fill/fill.ts:611",
     "src/fill/states.ts:381"
    ]
   },
@@ -35830,7 +35845,7 @@
    "en": "{0} more",
    "es": "{0} más",
    "where": [
-    "src/fill/fill.ts:594"
+    "src/fill/fill.ts:599"
    ]
   },
   {
@@ -35886,16 +35901,16 @@
    "en": "{0} of {1} filled",
    "es": "{0} de {1} coloreados",
    "where": [
-    "src/fill/fill.ts:795",
-    "src/fill/fill.ts:912"
+    "src/fill/fill.ts:800",
+    "src/fill/fill.ts:917"
    ]
   },
   {
    "en": "{0} of {1} found",
    "es": "{0} de {1} encontrados",
    "where": [
-    "src/fill/fill.ts:846",
-    "src/fill/fill.ts:898"
+    "src/fill/fill.ts:851",
+    "src/fill/fill.ts:903"
    ]
   },
   {
@@ -35917,8 +35932,8 @@
    "en": "{0} of {1} right at the first try",
    "es": "{0} de {1} acertados a la primera",
    "where": [
-    "src/fill/fill.ts:621",
-    "src/fill/fill.ts:651",
+    "src/fill/fill.ts:626",
+    "src/fill/fill.ts:656",
     "src/fill/states.ts:399"
    ]
   },
@@ -35926,7 +35941,7 @@
    "en": "{0} people",
    "es": "{0} habitantes",
    "where": [
-    "src/fill/fill.ts:606",
+    "src/fill/fill.ts:611",
     "src/fill/states.ts:381",
     "src/master/extra.ts:235"
    ]
@@ -36042,7 +36057,7 @@
    "en": "{0} stops",
    "es": "{0} paradas",
    "where": [
-    "src/addons/panel.ts:216"
+    "src/addons/panel.ts:221"
    ]
   },
   {
@@ -36246,8 +36261,8 @@
    "en": "{0}% first time",
    "es": "{0} % a la primera",
    "where": [
-    "src/fill/fill.ts:887",
-    "src/fill/fill.ts:912"
+    "src/fill/fill.ts:892",
+    "src/fill/fill.ts:917"
    ]
   },
   {
@@ -36268,7 +36283,7 @@
    "en": "{0}% right first time",
    "es": "{0} % a la primera",
    "where": [
-    "src/fill/fill.ts:795"
+    "src/fill/fill.ts:800"
    ]
   },
   {
@@ -36822,7 +36837,7 @@
    "en": "🌍 The world",
    "es": "🌍 El mundo",
    "where": [
-    "src/fill/fill.ts:763"
+    "src/fill/fill.ts:768"
    ]
   },
   {
@@ -36987,7 +37002,7 @@
    "en": "🧩 States",
    "es": "🧩 Estados",
    "where": [
-    "src/fill/fill.ts:763"
+    "src/fill/fill.ts:768"
    ]
   },
   {
