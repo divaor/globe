@@ -1,7 +1,7 @@
 // Builds the classical-music add-on for Mundora from data/ (composers, works, learning, places, stories, recordings)
 // and media/ (the examples rendered for it): dist/addon.json, dist/media/…, and dist/classical-music.zip, then checks it
 // with the app's own rules (scripts/addons/check.mjs).
-// Usage: node addons/classical-music/build.mjs [--release] [--verified-only] [--no-zip] [--data <folder>] [--out <folder>]
+// Usage: node addons/classical-music/build.mjs [--release] [--compat-0.58] [--verified-only] [--no-zip] [--data <folder>] [--out <folder>]
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
@@ -32,6 +32,14 @@ const filters = buildFilters(D, K, log);
 const quizIds = new Set(quizzes.map((z) => z.id));
 for (const t of tours) if (quizIds.has(`lq-${t.id}`)) t.quiz = `lq-${t.id}`;
 const P = { quizzes, tours, stories, fills, decks, filters, dailies };
+// --compat-0.58: a copy for Mundora 0.58, which has no listening questions (the music and groups it ignores).
+if (args.has('--compat-0.58')) {
+  for (const z of quizzes) if (z.questions) z.questions = z.questions.filter((q) => q.type !== 'listen');
+  const gone = new Set(quizzes.filter((z) => !z.questions?.length && !z.generate?.length).map((z) => z.id));
+  P.quizzes = quizzes.splice(0, quizzes.length, ...quizzes.filter((z) => !gone.has(z.id))) && quizzes;
+  for (const d of dailies) d.quizzes = d.quizzes.filter((id) => !gone.has(id));
+  for (const t of tours) if (t.quiz && gone.has(t.quiz)) delete t.quiz;
+}
 const achievements = buildAchievements(P);
 
 const version = JSON.parse(fs.readFileSync(path.join(HERE, 'version.json'), 'utf8')).version;
@@ -68,7 +76,7 @@ const pack = {
 if (fs.existsSync(path.join(HERE, 'update.txt'))) pack.update = fs.readFileSync(path.join(HERE, 'update.txt'), 'utf8').trim();
 
 // ---- write dist/
-const DIST = argv.includes('--out') ? path.resolve(argv[argv.indexOf('--out') + 1]) : path.join(HERE, 'dist');
+const DIST = args.has('--compat-0.58') && !argv.includes('--out') ? path.join(HERE, 'dist', 'compat-0.58') : argv.includes('--out') ? path.resolve(argv[argv.indexOf('--out') + 1]) : path.join(HERE, 'dist');
 fs.rmSync(DIST, { recursive: true, force: true });
 fs.mkdirSync(path.join(DIST, 'media/synth'), { recursive: true });
 const json = JSON.stringify(pack);
@@ -89,6 +97,9 @@ if (!args.has('--no-zip')) {
   try {
     execFileSync('node', [path.join(ROOT, 'scripts/addons/check.mjs'), zip], { stdio: 'inherit' });
     // The release: the zip readers install from (by link, from the repository) when the build is for one.
-    if (args.has('--release')) { fs.mkdirSync(path.join(HERE, 'release'), { recursive: true }); fs.copyFileSync(zip, path.join(HERE, 'release/classical-music.zip')); console.log('release/classical-music.zip updated'); }
+    if (args.has('--release')) {
+      const name = args.has('--compat-0.58') ? 'classical-music-mundora-0.58.zip' : 'classical-music.zip';
+      fs.mkdirSync(path.join(HERE, 'release'), { recursive: true }); fs.copyFileSync(zip, path.join(HERE, 'release', name)); console.log(`release/${name} updated`);
+    }
   } catch { process.exitCode = 1; }
 }

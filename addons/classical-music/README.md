@@ -8,7 +8,10 @@ music**.
 **Install:** Mundora → Settings → Add-ons → *Install from a file* → `release/classical-music.zip` (or build it with
 `node addons/classical-music/build.mjs --release`). Once this folder is on `main`, the link
 `https://divaor.github.io/globe/#addon=https%3A%2F%2Fraw.githubusercontent.com%2Fdivaor%2Fglobe%2Fmain%2Faddons%2Fclassical-music%2Frelease%2Fclassical-music.zip`
-installs it, and *Check for updates* follows the same address. It needs Mundora 0.59.0 or later for background music in quizzes, sets and
+installs it, and *Check for updates* follows the same address.
+`release/classical-music-mundora-0.58.zip` is the same pack for Mundora 0.58 (`build.mjs --compat-0.58 --release`): it
+leaves out the five "Compare by ear" quizzes, whose listening questions 0.58 does not know; 0.58 ignores the music and
+the groups. It needs Mundora 0.59.0 or later for background music in quizzes, sets and
 decks, for the listening (compare) questions and for the group headings. An older Mundora ignores the music and
 groups but refuses the listening questions.
 
