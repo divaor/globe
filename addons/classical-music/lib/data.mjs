@@ -113,7 +113,7 @@ export function loadCountries(root) {
   return m;
 }
 
-const LICENSE_OK = /^(public domain|pd\b|cc0|cc[- ]by(-sa)?[ -]\d|cc by(-sa)? \d|copyrighted free use|attribution|gfdl|fal|free art)/i;
+const LICENSE_OK = /^(public domain|pd\b|pdm|cc0|cc[- ]by(-sa)?[ -]\d|cc by(-sa)? \d|copyrighted free use|attribution|gfdl|fal|free art|e[ef]f oal|bsd)/i;
 const LICENSE_BAD = /\b(nc|nd|non[- ]?commercial|fair use|non-free)\b/i;
 
 /** A recording's credit from the Commons metadata, or null when the file is gone or not free. */
@@ -124,7 +124,8 @@ export function recordingInfo(meta, file) {
   const lic = (m.license || '').trim();
   if (!lic || LICENSE_BAD.test(lic) || !LICENSE_OK.test(lic)) return null;
   const by = plain(m.artist || '').replace(/^(Composer|Performer)s?:\s*/i, '').slice(0, 160);
-  return { file, verified: true, license: lic, by: by || 'Wikimedia Commons', duration: m.duration ?? null };
+  // EFF's Open Audio License, as Commons spells it sometimes.
+  return { file, verified: true, license: lic.replace(/^EEF /, 'EFF '), by: by || 'Wikimedia Commons', object: plain(m.object || ''), duration: m.duration ?? null };
 }
 
 /**

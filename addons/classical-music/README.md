@@ -85,12 +85,12 @@ musical cities, where instruments were born, composers per country, national sch
 ## Sounds
 - **Recordings** come from Wikimedia Commons (public domain and free licences), played from Commons by the reader's
   device. Each is credited with its performer and licence from `data/recordings.json` (`tools/recordings.mjs`).
-  Wikimedia rate-limited the network this pack was built on, so most recordings are not checked yet: those are
-  credited "see the file page" with a link to it, and a few may have been deleted from Commons since the lists were
-  made (they show "could not be played"). Run `node addons/classical-music/tools/recordings.mjs` from another network,
-  then `build.mjs --release`: every sound gets its performer and licence, and missing files are left out, as are
-  recordings shorter than 12 seconds as clips. Without the repository: `node addons/classical-music/tools/recordings.mjs
-  --export <folder>` writes a small kit (the script, files.json, a README) that runs anywhere with Node 18+.
+  All 2,697 recordings were checked on Commons on 2026-11-29: 6 had been deleted and are left out, and 35 shorter than
+  12 seconds are not used as clips. Where Commons names only the composer as the file's author (737 recordings), the
+  credit says the performer is on the file page. To check again (new works, or before a release), run
+  `node addons/classical-music/tools/recordings.mjs` (from a network Wikimedia does not rate-limit), then
+  `build.mjs --release`. Without the repository: `node addons/classical-music/tools/recordings.mjs --export <folder>`
+  writes a small kit (the script, files.json, a README) that runs anywhere with Node 18+.
 - **Examples made for the pack** (`media/synth/`, 170 files, CC0): modes, scales, intervals, chords, cadences,
   harmony, ornaments, rhythm, dynamics, articulation, textures, forms in miniature with exact timings (sonata form with
   its false recapitulation, rondo, fugue, ritornello…) and the instruments. Rendered from MIDI with the FluidR3 GM

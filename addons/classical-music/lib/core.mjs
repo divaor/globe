@@ -38,9 +38,11 @@ export function buildCore(D, opts, log) {
       unverified++;
     }
     const id = `r-${shortHash(file)}`;
+    // Commons sometimes names the composer as the file's author: then the credit says the performer is on the page.
+    const composerOnly = info.verified && composers.some((c) => fold(c.name) === fold(info.by));
     media[id] = {
       src: `commons:${file}`,
-      by: info.verified ? info.by : 'Wikimedia Commons contributors (see the file page)',
+      by: info.verified ? (composerOnly ? `${info.by} (composer); performer on the file page` : info.by) : 'Wikimedia Commons contributors (see the file page)',
       license: info.verified ? info.license : 'Free licence (see the file page)',
       page: `https://commons.wikimedia.org/wiki/File:${encodeURIComponent(file.replace(/ /g, '_'))}`,
       ...(title ? { title } : {}),
