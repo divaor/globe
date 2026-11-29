@@ -4755,7 +4755,7 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
 }
 
 // 35. One way around (v0.41.1), on a phone: five tabs (Map · Explore · Today · Learn · Play, Today in the middle), each
-// opening its list above itself; the button for you, top right (Settings, your data, Share, About); every entry within
+// opening its list above itself; the button for you, top right (Settings, your data, Add-ons, Share, About); every entry within
 // reach; the same tab, Escape or a tap on the globe closes a list; an entry opens its panel and lights its tab; zoom
 // and locate only; one bar above the map (the folded legend is the ⌃ on its filter's chip); a short screen scrolls
 // the longest list; in Spanish.
@@ -4807,7 +4807,7 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
     && ['map', 'explore', 'learn', 'play'].every((t) => seen[t].open && seen[t].tab === t && seen[t].fits && seen[t].above && seen[t].tiles && seen[t].lit.join() === t && seen[t].closedAgain)
     && L('map') === 'filters,projection,mapstyle,terrain3d,search,ruler,compare,truesize,compare-filters,mydata,export4k' && seen.map.seps.join() === 'Tools'
     && L('explore') === 'time,deeptime,bigbang,legacy,space,tonight,guide,art,nature,inside,deep,ambient' && L('learn') === 'master,quiz,tours,onthisday,progress' && L('play') === 'play,fill,onmap'
-    && seen.me.open && seen.me.under && seen.me.fits && /^settings,backup,share,export,exportphone,(fullscreen,)?(donate,)?about$/.test(L('me')),
+    && seen.me.open && seen.me.under && seen.me.fits && /^settings,backup,addons,share,export,exportphone,(fullscreen,)?(donate,)?about$/.test(L('me')),
     `five tabs (${tabs.map((t) => t.label).join(' · ')}), each list above its tab and on screen: Map ${L('map')} (${seen.map.seps}); Explore ${L('explore')}; Learn ${L('learn')}; Play ${L('play')}; top right ${L('me')}`);
   check(escClosed && reach.missing.length === 0 && outsideClosed && deep.open && !deep.menu && deep.lit.join() === 'explore' && zoom === 3,
     `every one of ${reach.n} entries in a list${reach.missing.length ? ` (missing: ${reach.missing.join(', ')})` : ''}; Escape and a tap on the globe close a list; Into the deep opens and lights Explore (${deep.lit}); zoom and locate only (${zoom} buttons)`);
@@ -6678,6 +6678,41 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   check(!errors.length, `Western Sahara: no page errors${errors.length ? ': ' + errors.join(' | ') : ''}`);
   await ctx.close();
 }
+// 56b. Countries whole (v0.58.1), on a phone. Natural Earth drew the north of Cyprus (with the UN buffer zone),
+// Somaliland and Baikonur apart from their countries; tapping them in a game was no country. Now the north of Cyprus,
+// the Karpas peninsula's tip and Nicosia are Cyprus, Hargeisa and Berbera are Somalia, Baikonur is Kazakhstan, at the
+// map's most detailed level and its least; the parts are not countries of their own anywhere (the countries' facts, the
+// city list, the states layer, where the north of Cyprus is a region of Cyprus), and Djibouti borders Somalia in the
+// map games.
+{
+  const { page, errors, ctx } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=33.6,35.2,40&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  await page.waitForTimeout(1500);
+  const P = { Kyrenia: [33.32, 35.33], Famagusta: [33.94, 35.12], Karpas: [34.3, 35.55], Nicosia: [33.36, 35.17], Hargeisa: [44.06, 9.56], Berbera: [45.0, 10.42], Baikonur: [63.31, 45.62] };
+  const at = await F((p) => Object.fromEntries(Object.entries(p).map(([n, q]) => [n, window.atlas.app.renderer.countryAt(q[0], q[1])])), P);
+  await F(() => window.atlas.app.renderer.view.flyTo({ zoom: 1.1 }, 1)); await page.waitForTimeout(1200);
+  const far = await F((p) => Object.fromEntries(Object.entries(p).map(([n, q]) => [n, window.atlas.app.renderer.countryAt(q[0], q[1])])), P);
+  const want = { Kyrenia: 'CYP', Famagusta: 'CYP', Karpas: 'CYP', Nicosia: 'CYP', Hargeisa: 'SOM', Berbera: 'SOM', Baikonur: 'KAZ' };
+  const near = Object.entries(want).every(([n, c]) => at[n] === c);
+  const parts = ['CYN', 'CNM', 'SOL', 'KAB'];
+  const meta = await (await fetch(`${url}data/base/countries-meta.json`)).json();
+  const cities = await (await fetch(`${url}data/base/cities.json`)).json();
+  const fi = Object.fromEntries(cities.fields.map((k, i) => [k, i]));
+  const town = (n) => cities.rows.find((r) => r[fi.name] === n);
+  const { feature } = require('topojson-client');
+  const { geoContains } = require('d3-geo');
+  const a1 = await (await fetch(`${url}data/base/admin1.json`)).json();
+  const kyreniaRegion = feature(a1, a1.objects.admin1).features.find((f) => geoContains(f, P.Kyrenia))?.properties;
+  const borders = await (await fetch(`${url}data/play/borders.json`)).json();
+  const pairs = new Set(borders.land.map((e) => `${e[0]}|${e[1]}`));
+  const ok = near && ['Kyrenia', 'Famagusta', 'Hargeisa'].every((n) => far[n] === want[n]) && parts.every((p) => !meta[p] && !borders.countries[p])
+    && town('Kyrenia')?.[fi.country] === 'CYP' && town('Hargeisa')?.[fi.country] === 'SOM' && town('Hargeisa')?.[fi.capital] !== 2
+    && kyreniaRegion?.a === 'CYP' && kyreniaRegion?.n === 'Northern Cyprus' && pairs.has('DJI|SOM') && !pairs.has('CYP|CYP');
+  check(ok, `countries whole: ${Object.entries(at).map(([n, c]) => `${n} ${c}`).join(', ')}; zoomed out ${['Kyrenia', 'Famagusta', 'Hargeisa'].map((n) => `${n} ${far[n]}`).join(', ')}; parts left: ${parts.filter((p) => meta[p] || borders.countries[p]).join(', ') || 'none'}; Kyrenia ${town('Kyrenia')?.[fi.country]}, Hargeisa ${town('Hargeisa')?.[fi.country]} (capital ${town('Hargeisa')?.[fi.capital]}); Kyrenia's region ${kyreniaRegion?.n} (${kyreniaRegion?.a}); Djibouti–Somalia ${pairs.has('DJI|SOM')}`);
+  check(!errors.length, `countries whole: no page errors${errors.length ? ': ' + errors.join(' | ') : ''}`);
+  await ctx.close();
+}
+
 // 57. Legacies of the past (v0.44.0), on a phone: Explore → Legacies opens the civilizations with their homelands
 // on the map; a civilization shows its legacies (a dot for each, lines of their journeys, its countries shaded); a
 // legacy shows its journey, who uses it today and its words; a country's card asks what it borrowed (lines from each

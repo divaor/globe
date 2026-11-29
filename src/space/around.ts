@@ -19,7 +19,7 @@
 import { geoRotation } from 'd3-geo';
 import { Orbit, Play, Pause, RotateCcw, Check } from 'lucide';
 import { julian, type V3 } from '../sky/astro';
-import { loadTex, drawDisc, renderWorld, type Tex } from '../sky/tonight-draw';
+import { loadTex, drawDisc, renderWorld, screenAxes, type Tex } from '../sky/tonight-draw';
 import { systemOf, axesOf, BODIES, PLANETS, inFrame, helio, sunOrbit, pathAround, lockFrame, lockCamera, lockAngles, orbitProgress, AU_KM, SUN_KM, type System, type Lock } from './system';
 import { worldById, tr, L, loadFacts, type Facts } from './worlds';
 import type { Space } from './space';
@@ -29,6 +29,10 @@ import type { RenderCtx } from '../layers/types';
 import { fmtNumber, appLocale, Lc } from '../app/i18n';
 import { h, icon, clear } from '../ui/dom';
 
+type DiscLook = Parameters<typeof drawDisc>[3];
+/** A world's kept picture: the way it was seen from (and which way was up), its radius in it, its size and pixels to
+ *  a CSS pixel, whether its map had come, the quarter of an hour, and when it was painted. */
+type Disc = { canvas: HTMLCanvasElement; dir: V3; up: V3; r: number; size: number; q: number; tex: number; stamp: number; at: number };
 type G = { w: number; h: number; cx: number; cy: number; R: number; lon: number; lat: number; top: number; bottom: number; zoom: number; fb: number; moving: boolean };
 interface Spot { id: string; x: number; y: number; r: number; hole?: number; go: () => void }
 interface Shown { id: string; x: number; y: number; z: number; r: number; on: boolean; seeThrough: boolean }
@@ -61,6 +65,9 @@ const ORBIT_EL = 35, FOLLOW_EL = 20, FOLLOW_AZ = 90;
 const RIDE_AZ = 180, RIDE_NEAREST = 1.45, RIDE_EL_MIN = 16;
 const dot3 = (a: V3, b: V3) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
 const RAD = Math.PI / 180;
+/** Seen from within half a degree of the same way, a world looks the same (its kept picture is used); while the view
+ *  moves or time runs, within a degree. */
+const COS_HALF_DEG = Math.cos(0.5 * RAD), COS_ONE_DEG = Math.cos(RAD);
 const vec = (p: [number, number]): V3 => [Math.cos(p[1] * RAD) * Math.cos(p[0] * RAD), Math.cos(p[1] * RAD) * Math.sin(p[0] * RAD), Math.sin(p[1] * RAD)];
 const wrap = (a: number) => ((((a + 180) % 360) + 360) % 360) - 180;
 const unit3 = (v: V3): V3 => { const l = Math.hypot(v[0], v[1], v[2]) || 1; return [v[0] / l, v[1] / l, v[2] / l]; };
@@ -75,7 +82,9 @@ export class Around {
   private sys: System | null = null;
   private alpha = 0;
   private tex = new Map<string, Tex | null>();
-  private discs = new Map<string, { key: string; canvas: HTMLCanvasElement }>();
+  /** Each world's last picture and how it was seen: kept while the view stays about the same (v0.58.1). */
+  private discs = new Map<string, Disc>();
+  private sharpen = 0;
   private big: { key: string; canvas: HTMLCanvasElement } | null = null;
   private wasOn = false;
   /** The camera's axes in the world's frame this frame (toward us, the screen's right, its up; roll included). */
@@ -488,32 +497,61 @@ export class Around {
 
   /** A world's disc with its own map, lit by the Sun, turned as it really is (and Saturn's rings). */
   private sphere(ctx: CanvasRenderingContext2D, g: G, id: string, x: number, y: number, r: number) {
+    this.disc(ctx, g, id, x, y, r, this.view(g, id));
+  }
+
+  /**
+   * A world's picture, drawn at (x, y) with `r` pixels to its radius. Painting one is slow (every pixel is a ray), so
+   * the last picture is kept and used again while the world looks about the same: seen from within half a degree of
+   * the same way (a degree while moving) and at about the same size (it is scaled), turned as the camera turns (it is
+   * rotated), at the same quarter of an hour. While the view moves or time runs, a new picture is painted at a lower resolution, and at
+   * most a few times a second; once all is still it is painted sharp again (v0.58.1: Saturn behind Enceladus, riding
+   * along, took the frame rate from 50 to 10 on a phone, painted again on every frame).
+   */
+  private disc(ctx: CanvasRenderingContext2D, g: G, id: string, x: number, y: number, r: number, v: DiscLook) {
     const sat = id === 'saturn';
+    const busy = g.moving || this.playing;
     const size = Math.ceil(r * (sat ? 2.4 : 1.04) * 2);
-    const { c, n } = this.cam();
-    const key = `${c.map((v) => v.toFixed(3)).join()}|${n.map((v) => v.toFixed(3)).join()}|${Math.round(r)}|${this.tex.get(id) ? 1 : 0}|${this.stamp()}`;
-    let d = this.discs.get(id);
-    if (!d || d.key !== key) {
+    // Much bigger than the screen: painted only where the screen shows it.
+    if (size > 2 * Math.max(g.w, g.h)) { this.giant(ctx, g, id, x, y, r, v); return; }
+    const sharp = Math.min(2, devicePixelRatio || 1, 2048 / Math.max(1, size));
+    const q = busy ? Math.min(1, sharp, 640 / Math.max(1, size)) : sharp;
+    const tex = this.tex.get(id) ? 1 : 0, stamp = this.stamp(), now = performance.now();
+    const d = this.discs.get(id);
+    const scale = d ? r / d.r : 1;
+    const same = !!d && d.tex === tex && dot3(d.dir, v.dir) > (busy ? COS_ONE_DEG : COS_HALF_DEG) && (busy
+      ? scale > 0.8 && scale < 1.25 && (d.stamp === stamp || now - d.at < 250)
+      : d.stamp === stamp && d.q >= q && Math.abs(scale - 1) < 0.02);
+    let disc = d;
+    if (!same || !disc) {
       const canvas = d?.canvas ?? document.createElement('canvas');
-      drawDisc(canvas, size, size, this.view(g, id), (2 * r) / size);
-      d = { key, canvas };
-      this.discs.set(id, d);
+      drawDisc(canvas, size, size, v, (2 * r) / size, q);
+      disc = { canvas, dir: v.dir, up: v.up, r, size, q, tex, stamp, at: now };
+      this.discs.set(id, disc);
+      // Painted rough while moving: painted sharp a moment after the view stops.
+      if (q < sharp) { clearTimeout(this.sharpen); this.sharpen = window.setTimeout(() => this.app.renderer.requestRender(), 180); }
     }
-    ctx.drawImage(d.canvas, x - size / 2, y - size / 2, size, size);
+    const s = disc.size * (r / disc.r);
+    // The camera turned about the line of sight since: the picture turns with it.
+    const was = screenAxes(disc.dir, disc.up).up, axes = screenAxes(v.dir, v.up);
+    const turn = Math.atan2(dot3(was, axes.right), dot3(was, axes.up));
+    if (Math.abs(turn) < 1e-3) { ctx.drawImage(disc.canvas, x - s / 2, y - s / 2, s, s); return; }
+    ctx.save(); ctx.translate(x, y); ctx.rotate(turn);
+    ctx.drawImage(disc.canvas, -s / 2, -s / 2, s, s);
+    ctx.restore();
   }
 
   /** A planet too big for a picture of its own (a moon's planet up close): drawn into the screen's pixels, at half
    *  the resolution while the globe moves or time runs. */
-  private giant(ctx: CanvasRenderingContext2D, g: G, id: string, x: number, y: number, r: number) {
+  private giant(ctx: CanvasRenderingContext2D, g: G, id: string, x: number, y: number, r: number, v: DiscLook = this.view(g, id)) {
     const k = (g.moving || this.playing ? 0.4 : 0.75) * Math.min(1.5, devicePixelRatio || 1);
-    const { c, n } = this.cam();
-    const key = `${id}|${Math.round(x)}|${Math.round(y)}|${Math.round(r)}|${k}|${c.map((v) => v.toFixed(3)).join()}|${n.map((v) => v.toFixed(3)).join()}|${this.tex.get(id) ? 1 : 0}|${this.stamp()}`;
+    const key = `${id}|${Math.round(x)}|${Math.round(y)}|${Math.round(r)}|${k}|${v.dir.map((a) => a.toFixed(3)).join()}|${v.up.map((a) => a.toFixed(3)).join()}|${this.tex.get(id) ? 1 : 0}|${this.stamp()}`;
     if (this.big?.key !== key) {
       const cv = this.big?.canvas ?? document.createElement('canvas');
       cv.width = Math.max(1, Math.round(g.w * k)); cv.height = Math.max(1, Math.round(g.h * k));
       const cx = cv.getContext('2d')!;
       const img = cx.createImageData(cv.width, cv.height);
-      renderWorld(img, x * k, y * k, r * k, this.view(g, id));
+      renderWorld(img, x * k, y * k, r * k, v);
       cx.putImageData(img, 0, 0);
       this.big = { key, canvas: cv };
     }
@@ -781,19 +819,9 @@ export class Around {
     return { right: toJ(e), up: toJ(n), fwd: toJ([-c[0], -c[1], -c[2]]) };
   }
 
-  /** A body's disc as seen from the riding camera (its own picture, kept while the view stays the same). */
+  /** A body's disc as seen from the riding camera (its own picture, kept while the view stays about the same). */
   private rideSphere(ctx: CanvasRenderingContext2D, g: G, id: string, x: number, y: number, r: number, from: { dir: V3; up: V3 }) {
-    const sat = id === 'saturn';
-    const size = Math.ceil(r * (sat ? 2.4 : 1.04) * 2);
-    const key = `ride|${from.dir.map((v) => v.toFixed(3)).join()}|${from.up.map((v) => v.toFixed(2)).join()}|${Math.round(r)}|${this.tex.get(id) ? 1 : 0}|${this.stamp()}`;
-    let d = this.discs.get(id);
-    if (!d || d.key !== key) {
-      const canvas = d?.canvas ?? document.createElement('canvas');
-      drawDisc(canvas, size, size, this.view(g, id, from), (2 * r) / size);
-      d = { key, canvas };
-      this.discs.set(id, d);
-    }
-    ctx.drawImage(d.canvas, x - size / 2, y - size / 2, size, size);
+    this.disc(ctx, g, id, x, y, r, this.view(g, id, from));
   }
 
   /** Something off the screen: an arrow at the edge the way it is, with its name. */

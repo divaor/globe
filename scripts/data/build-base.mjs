@@ -26,6 +26,7 @@ import { rewindTopology } from './winding.mjs';
 import { fixPlaces } from './ne-fixes.mjs';
 import { feature } from 'topojson-client';
 import { downloadUpdates, updateProvinces, provinceFinder, UPDATES } from './admin1-updates.mjs';
+import { wholeTopology, wholeMeta, wholeAdmin1, wholeCities } from './whole-countries.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const CACHE = path.join(ROOT, '.cache/ne');
@@ -189,6 +190,10 @@ async function countries() {
     const out = path.join(BASE, `countries-${res}.json`);
     await run(`-i "${file}" name=countries ${simplify} -o "${out}" format=topojson quantization=${q} id-field=id`);
     await westernSaharaIn(out, 'countries', q, 'id', (p) => p.id === 'ESH');
+    // Northern Cyprus, Somaliland and Baikonur drawn in their countries (v0.58.1, whole-countries.mjs).
+    const topo = await readJSON(out);
+    wholeTopology(topo);
+    await fs.writeFile(out, JSON.stringify(topo));
   }
   const fc = await readJSON(src('ne_10m_admin_0_countries'));
   const meta = {};
@@ -208,7 +213,7 @@ async function countries() {
       a2: p.ISO_A2_EH && p.ISO_A2_EH !== '-99' ? p.ISO_A2_EH : null, wd: p.WIKIDATAID,
     };
   }
-  await fs.writeFile(path.join(BASE, 'countries-meta.json'), JSON.stringify(meta));
+  await fs.writeFile(path.join(BASE, 'countries-meta.json'), JSON.stringify(wholeMeta(meta)));
   console.log('countries:', Object.keys(meta).length);
 }
 
@@ -261,6 +266,8 @@ async function cities() {
   // Most important first: lower min-zoom, then capitals, then population.
   rows.sort((a, b) => a[5] - b[5] || b[6] - a[6] || b[4] - a[4]);
   const out = { fields: ['lon', 'lat', 'name', 'name_es', 'pop', 'minZoom', 'capital', 'flags', 'country', 'tz', 'admin1'], rows };
+  // The towns of Northern Cyprus, Somaliland and Baikonur are their countries' (v0.58.1), in those regions.
+  wholeCities(out, { CYN: 'Northern Cyprus', SOL: 'Somaliland', KAB: 'Baikonur' });
   await fs.writeFile(path.join(BASE, 'cities.json'), JSON.stringify(out));
   console.log('cities:', rows.length);
 }
@@ -281,6 +288,10 @@ async function admin1() {
   // the countries whose divisions changed since Natural Earth's data get their current ones (v0.47.0), cut to the
   // outline their Natural Earth provinces have here, after simplification: no other shape moves.
   await westernSaharaIn(out, 'admin1', '1e5', 'a', (p) => p.a === 'ESH', updateProvinces);
+  // A part's one region (Northern Cyprus, Somaliland, Baikonur) is a region of its country (v0.58.1).
+  const topo = await readJSON(out);
+  wholeAdmin1(topo);
+  await fs.writeFile(out, JSON.stringify(topo));
 }
 
 const named = (p) => {

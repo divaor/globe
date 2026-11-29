@@ -191,6 +191,16 @@ A backup made as Atlas Globe still opens.
   - **Stories** play in the story engine: sides' areas (countries, circles, polygons, GeoJSON), moves by land, sea, air or space, events, items with cards, and steps on other worlds.
   - **The guide.** docs/ADDONS.md covers every field with examples, a section for AI assistants, and a plan for a big pack. docs/ADDONS-IDS.md lists every id: worlds, landing sites, countries, filters, constellations, stars, sky objects. docs/addon.schema.json is the format as a JSON Schema. `npm run addon:check -- <pack>` checks a pack as the app does.
   - **The sample.** "Voyager's Golden Record" (Settings → Add-ons → Try the sample add-on) uses every feature.
+- **v0.58.1 (two fixes from the phone test):**
+  - **Cyprus whole.** The north of Cyprus (with the Karpas peninsula) and the UN buffer zone were land of no country:
+    tapping them in Fill the map was not Cyprus. They are part of Cyprus now, Somaliland part of Somalia and Baikonur
+    part of Kazakhstan, as the UN and nearly every country count them (the British bases on Cyprus stay the United
+    Kingdom's). The map, the games, the city list, the states layer, the border graph (Djibouti borders Somalia), the
+    stories' areas, the animals' and plants' countries, the legacies and the travel guide were rebuilt with it.
+  - **A moon's planet up close stays smooth.** Riding along Enceladus with Saturn ahead dropped a phone from 50 frames a
+    second to 10: Saturn was painted again, pixel by pixel, on almost every frame. Its picture is now kept while it
+    looks about the same (turned and scaled as the camera turns), painted at a lower resolution while the view moves or
+    time plays and sharp again when all is still, and one much bigger than the screen is painted only where it shows.
 - **v0.56.1 (two quiz fixes from the phone test):** Which came first? stopped at Check: the round put its four moments
   on the map, and moments of deep time have no place, so nothing after Check happened (no marks, no Next). Now they are
   checked and marked as in Put them in order, and Next goes on. And States and provinces asked for a state with its
@@ -1040,6 +1050,15 @@ before. The cut is made after simplification, so no other shape moves. What is b
 the borders timeline's 2026 map (`build-history.mjs --keep-colours` on the recorded source commit: only
 `world_2026.json` changes), Put it on the map's places, the stories' areas that take in either, the animals' countries,
 the map games' capitals and the travel guide's Laayoune.
+**Countries whole** (v0.58.1). Natural Earth draws the north of Cyprus that Turkish Cypriots administer (recognised
+only by Türkiye) and the UN buffer zone, Somaliland and Baikonur apart from Cyprus, Somalia and Kazakhstan.
+`scripts/data/whole-countries.mjs` draws each in its country: the shapes are merged on the built topology (the drawn
+arcs are reused, so no other shape moves), the parts leave the countries' properties (their people counted in their
+country's), their regions in the states layer and their towns in the city list become their country's (Hargeisa a
+region's capital), and the files built from them follow (`npm run data:whole`; `check:data` fails if a part is named
+on its own anywhere). `build-base.mjs` does the same as it builds. A story's area may still name `CYN`, `SOL` or `KAB`:
+that region of the country. The British bases on Cyprus (Akrotiri, Dhekelia) stay the United Kingdom's, and the
+borders timeline keeps the Turkish Cypriot-administered area as it was drawn year by year.
 Time detective measures, for nine regions, which polities hold each borders map's land and how different two years
 look there (`scripts/data/history/detective.mjs`, `public/data/history/detective.json`); On this day lists the
 stories' dated steps and items by day (`scripts/data/build-onthisday.mjs`, `public/data/onthisday/`); and
