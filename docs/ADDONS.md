@@ -439,6 +439,9 @@ Moving between views is animated: the camera flies on the Earth and on each worl
 | `questions` | list | written by hand (below) |
 | `generate` | list | made from items each round (§9) |
 | `world` | world id | the world its tap questions are on, when they don't say |
+| `music` | media or list | background music while it plays (v0.59.0): one sound (looped) or a list played in turn; it fades out while a question's own sound plays, and comes back after |
+| `volume` | 0–1 | the music's loudness (default 0.4) |
+| `group` | Text | a heading it is listed under among the pack's quizzes (v0.59.0): `"Listening"`, `"Eras"` |
 
 A round:
 1. Generators with a `count` give that many questions.
@@ -495,6 +498,15 @@ Without `options`, the app picks three plausible other years.
   "things": [ { "text": "Bach", "value": 1685 }, { "text": "Mozart", "value": 1756 }, { "text": "Chopin", "value": 1810 } ] }
 ```
 Values must all differ. A thing may have an `img` (a small picture on its button).
+
+**listen** (v0.59.0): two to four sounds side by side, each with its own player, named A, B, C, D until the answer; then their words show. For questions that compare music: "Which of these is Baroque?", "Which one is by Haydn?", "Which is in a minor key?".
+```json
+{ "type": "listen", "q": "Which of these was written in the Baroque era?",
+  "answer": { "text": "Vivaldi: Spring", "audio": { "src": "@spring", "end": 30 } },
+  "wrong": [ { "text": "Brahms: Symphony No. 4", "audio": { "src": "@brahms4", "end": 30 } },
+             { "text": "Debussy: Clair de lune", "audio": { "src": "@clair", "end": 30 } } ] }
+```
+`answer` and each of the 1–3 `wrong` are `{ "text": Text, "audio": media }`.
 
 ### "Guess the music", "Which constellation is this?", "Which world is this?"
 These are choice questions with a sound or a view:
@@ -569,6 +581,7 @@ The same questions for everyone on a day, new each day. Each is a line in **Toda
 | `count` | questions a day (default 5, at most 20) |
 | `quizzes` | the quizzes it draws from (default all the pack's) |
 | `generate` | more questions made from items (§9) |
+| `music`, `volume` | background music while it plays (v0.59.0), as for quizzes |
 
 A day's questions are drawn by a seed made of the pack's id, the daily's id and the date. The reader's progress of each day is kept: one try a day.
 
@@ -603,6 +616,8 @@ A tour flies from stop to stop, on the Earth, other worlds, the solar system, th
 | `music` | the soundtrack: one sound (loops) or a list (played in turn, round again) |
 | `volume` | the music's loudness, 0–1 (default 0.5); it goes quieter while the voice reads or a stop's sound plays |
 | `stops` | 1–200 stops |
+| `group` | a heading it is listed under among the pack's tours (v0.59.0): `"Lessons: forms"` |
+| `quiz` | a quiz id of this pack: its last stop offers "Test yourself" (v0.59.0) |
 
 **A stop** is a view (§7) plus:
 
@@ -616,7 +631,7 @@ A tour flies from stop to stop, on the Earth, other worlds, the solar system, th
 | `seconds` | how long before the next stop when playing (default 9, or the reading time + a pause) |
 | `item` | an item whose card "More about it" opens |
 
-The tour plays by itself from its first stop (the reader can pause it, step through, fold the card, turn the voice and the music on or off). The last stop counts it as followed (for achievements). Readers can turn the music off; it stays off for every pack's tours until turned on again.
+The tour plays by itself from its first stop (the reader can pause it, step through, fold the card, turn the voice and the music on or off). The last stop counts it as followed (for achievements). Readers can turn the music off; it stays off for every pack's tours (and quizzes, sets and decks) until turned on again.
 
 ---
 
@@ -664,6 +679,7 @@ It is the best way to tell a history: the spread of opera, a composer's travels,
 | `sides` | the sides, each with `id`, `name` and `color` (required) |
 | `at`, `zoom`, `world` | the first camera (default the first step's) |
 | `steps` | 1–300 steps, in date order |
+| `group` | a heading it is listed under in Custom stories (v0.59.0): `"Biographies"` |
 
 **A step:**
 
@@ -766,6 +782,8 @@ Countries to find one by one; each found one is coloured on the map, with 3, 2 o
 | `name`, `desc`, `icon` | its line in Fill the map |
 | `prompt` | the question, with `{name}` (default: "Where is {name}?" in the reader's language) |
 | `targets` | 1–1000 |
+| `music`, `volume` | background music while the set is played (v0.59.0); it waits while a target's sound plays |
+| `group` | a heading it is listed under among the pack's sets (v0.59.0) |
 
 **A target:**
 
@@ -812,7 +830,7 @@ A card is mastered when it is right on three different days. Each deck appears i
 ]
 ```
 
-A deck has `id`, `name`, and optionally `desc` and `icon` (its line in Master the world), then `cards` and/or `generate`.
+A deck has `id`, `name`, and optionally `desc` and `icon` (its line in Master the world), then `cards` and/or `generate`. Since v0.59.0 it can also have `music` and `volume` (background music while it is studied; it waits while a card's sound plays) and `group` (a heading among the pack's decks).
 
 **A card:**
 
@@ -1035,6 +1053,8 @@ Quizzes can show the sky with `bare: true` (no names) and `focus` (one constella
 | a story step | `audio` | with music on (the story's ♪), like the app's stories |
 | a story event, a filter point | `audio` | on its card |
 | a Fill the map target, a deck card | `audio` | with the question |
+| a quiz, a daily, a Fill the map set, a deck | `music` | background music while it plays (v0.59.0), looped or in turn; it waits while the question's, target's or card's own sound plays; the same switch as the tours' music turns it off |
+| a listen question | each choice's `audio` | its own player, A, B, C, D (v0.59.0) |
 
 **Tips:**
 - Use `start` and `end` to play the best 15–30 seconds of a long recording.

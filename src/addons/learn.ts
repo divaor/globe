@@ -12,8 +12,8 @@ import { AddonPlayer } from './player';
 import { ViewShow, type ViewHost } from './view';
 import { openItem, fmtDate } from './cards';
 import { packProgress } from './progress';
-import { customTag } from './tag';
-import { ptx, pall } from './text';
+import { customTag, groupHead } from './tag';
+import { ptx, pall, byGroup } from './text';
 
 export interface LearnHost extends Omit<ViewHost, 'addons'> {
   shell: Shell;
@@ -55,19 +55,25 @@ export function attachLearn(addons: Addons, x: LearnHost): AddonPlayer {
         const l = player.dailyLine(live, d);
         cards.push(card(live, { 'data-addon-daily': `${live.id}:${d.id}` }, d.icon ?? '🗓️', ptx(d.name), `${l.desc} · ${ptx(live.pack.name)}`, () => void player.startDaily(live, d.id)));
       }
-      for (const q of live.pack.quizzes ?? []) {
-        const best = pg.quizzes[q.id];
-        cards.push(card(live, { 'data-addon-quiz': `${live.id}:${q.id}` }, q.icon ?? live.pack.icon ?? '🧩', ptx(q.name),
-          [ptx(q.desc), best ? `${L('Best', 'Récord')}: ${best.best}/${best.n}` : '', ptx(live.pack.name)].filter(Boolean).join(' · '), () => void player.startQuiz(live, q.id)));
+      for (const g of byGroup(live.pack.quizzes ?? [])) {
+        if (g.name) cards.push(groupHead(g.name));
+        for (const q of g.xs) {
+          const best = pg.quizzes[q.id];
+          cards.push(card(live, { 'data-addon-quiz': `${live.id}:${q.id}` }, q.icon ?? live.pack.icon ?? '🧩', ptx(q.name),
+            [ptx(q.desc), best ? `${L('Best', 'Récord')}: ${best.best}/${best.n}` : '', ptx(live.pack.name)].filter(Boolean).join(' · '), () => void player.startQuiz(live, q.id)));
+        }
       }
     }
     return cards.length ? h('div', { 'data-addon-section': 'quizzes' }, h('h3', { class: 'sec-title' }, L('Custom', 'Personalizado')), h('div', { class: 'mode-list' }, ...cards)) : null;
   };
   x.learn.extraTours = () => {
     const cards: HTMLElement[] = [];
-    for (const live of addons.packs()) for (const t of live.pack.tours ?? []) {
-      cards.push(card(live, { 'data-addon-tour': `${live.id}:${t.id}` }, t.icon ?? live.pack.icon ?? '🧭', ptx(t.name),
-        [ptx(t.desc), `${t.stops.length} ${L('stops', 'paradas')}`, ptx(live.pack.name)].filter(Boolean).join(' · '), () => void player.startTour(live, t.id)));
+    for (const live of addons.packs()) for (const g of byGroup(live.pack.tours ?? [])) {
+      if (g.name) cards.push(groupHead(g.name));
+      for (const t of g.xs) {
+        cards.push(card(live, { 'data-addon-tour': `${live.id}:${t.id}` }, t.icon ?? live.pack.icon ?? '🧭', ptx(t.name),
+          [ptx(t.desc), `${t.stops.length} ${L('stops', 'paradas')}`, ptx(live.pack.name)].filter(Boolean).join(' · '), () => void player.startTour(live, t.id)));
+      }
     }
     return cards.length ? h('div', { 'data-addon-section': 'tours' }, h('h3', { class: 'sec-title' }, L('Custom', 'Personalizado')), h('div', { class: 'mode-list' }, ...cards)) : null;
   };

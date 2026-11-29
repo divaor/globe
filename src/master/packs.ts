@@ -7,6 +7,7 @@
 import { h } from '../ui/dom';
 import { L } from '../app/i18n';
 import { clipEl, clipPlaying, playClip, stopClip, type Clip } from '../ui/audio';
+import { soundtrack } from '../addons/soundtrack';
 import { pickCountry } from '../play/pick';
 import type { Addons, Live } from '../addons/addons';
 import type { Deck, Item, ItemQuery, MediaRef, Text } from '../addons/format';
@@ -184,6 +185,8 @@ function packDeck(x: Ctx, live: Live, deck: Deck, id: PackDeckId, b: Built, soun
       }
       if (k.quote) box.append(h('blockquote', { class: 'mw-quote', 'data-master': 'quote' }, `“${ptx(k.quote)}”`));
       const clip = live.media.clip(k.audio);
+      // The deck's music (v0.59.0) waits while a card with a sound is unanswered.
+      soundtrack.hold(!answered && !!clip);
       if (clip) {
         // (Named after the deck while it asks: the phone's lock screen shows the name.)
         const el = clipEl(clip, { credit: false, title: answered ? ptx(live.media.resolve(k.audio)?.title) || k.label() : deckName() });
@@ -291,5 +294,5 @@ export class PackDecks {
     this.clip = next;
   }
   /** The game ended: its sound stops. */
-  quiet() { this.sound(null); }
+  quiet() { this.sound(null); soundtrack.hold(false); }
 }

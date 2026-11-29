@@ -1,0 +1,2456 @@
+[
+ {
+  "id": "lesson-melody-motif",
+  "name": "Melody and motif",
+  "icon": "🎵",
+  "group": "elements",
+  "level": 1,
+  "desc": "How a line of notes becomes a melody, and how a tiny motif can grow into a whole movement.",
+  "music": [
+   {
+    "composer": "bach",
+    "work": "Orchestral Suite No. 3 in D major",
+    "catalog": "BWV 1068",
+    "movement": 2
+   },
+   {
+    "composer": "mozart",
+    "work": "Eine kleine Nachtmusik",
+    "catalog": "K. 525",
+    "movement": 2
+   },
+   {
+    "composer": "dvorak",
+    "work": "Symphony No. 9 in E minor, 'From the New World'",
+    "catalog": "Op. 95",
+    "movement": 2
+   }
+  ],
+  "pages": [
+   {
+    "title": "A line in time",
+    "text": "A melody is a series of pitches that we hear as a single shape. It has a contour that rises and falls, moves by step or by leap, and spans a range. In the twelfth century Hildegard of Bingen wrote chants for her nuns at the Rupertsberg convent near Bingen whose lines soar through more than an octave in ecstatic arcs.",
+    "place": "Bingen am Rhein",
+    "at": [
+     7.8997,
+     49.9669
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "hildegard",
+     "work": "O virtus Sapientiae",
+     "listen": "A single voice traces a long, soaring line without accompaniment."
+    },
+    "term": "monophony"
+   },
+   {
+    "title": "Steps, leaps and intervals",
+    "text": "The distance between two notes is an interval. Around 1026 Guido of Arezzo taught singers to learn intervals with the syllables ut, re, mi, fa, sol, la, taken from a hymn whose lines each begin one step higher. A melody built mostly of steps sounds smooth; one full of leaps sounds bold.",
+    "place": "Arezzo",
+    "at": [
+     11.8797,
+     43.4633
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "scale-major",
+     "listen": "A melody made only of steps: the major scale."
+    },
+    "term": "interval"
+   },
+   {
+    "title": "Phrases: musical sentences",
+    "text": "Melodies are divided into phrases, like sentences divided by punctuation. Each phrase ends with a cadence, a resting point. Mozart's Eine kleine Nachtmusik, written in Vienna in 1787, opens with a bold rising phrase answered by a graceful falling one.",
+    "place": "Vienna",
+    "at": [
+     16.3725,
+     48.2083
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "mozart",
+     "work": "Eine kleine Nachtmusik",
+     "catalog": "K. 525",
+     "movement": 1,
+     "listen": "Hear the first phrase rise and the second phrase answer it."
+    },
+    "term": "phrase"
+   },
+   {
+    "title": "Question and answer",
+    "text": "Classical composers loved pairs of phrases: an antecedent that ends on an open half cadence, like a question, and a consequent that ends on a firm cadence, like an answer. Together they form a period. The gentle theme of Mozart's Sonata in A major K. 331, published in Vienna in 1784, is a model of this balance.",
+    "place": "Vienna",
+    "at": [
+     16.3725,
+     48.2083
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "mozart",
+     "work": "Piano Sonata No. 11 in A major",
+     "catalog": "K. 331",
+     "movement": 1,
+     "listen": "A four-bar question, then a four-bar answer."
+    },
+    "term": "period"
+   },
+   {
+    "title": "The motif: a musical seed",
+    "text": "A motif is the smallest recognisable idea, a few notes with a distinctive rhythm. At the Theater an der Wien on 22 December 1808 Beethoven premiered his Fifth Symphony, whose first movement grows almost entirely from four notes: short, short, short, long. The motif is passed between instruments, shrunk, stretched and piled up.",
+    "place": "Theater an der Wien, Vienna",
+    "at": [
+     16.3633,
+     48.1997
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "beethoven",
+     "work": "Symphony No. 5 in C minor",
+     "catalog": "Op. 67",
+     "movement": 1,
+     "listen": "Count the short-short-short-long motif as it runs through the orchestra."
+    },
+    "term": "motif"
+   },
+   {
+    "title": "Sequence: climbing the stairs",
+    "text": "A sequence repeats a melodic pattern starting on a higher or lower step each time. Vivaldi, who taught the girls of the Ospedale della Pietà in Venice, spun whole passages out of sequences, often following the circle of fifths. Rising sequences build excitement; falling ones relax.",
+    "place": "Ospedale della Pietà, Venice",
+    "at": [
+     12.3436,
+     45.4338
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "melodic-sequence",
+     "listen": "One figure repeated step by step."
+    },
+    "term": "sequence"
+   },
+   {
+    "title": "Turning a melody around",
+    "text": "A melody can be inverted (turned upside down), played backwards (retrograde), stretched (augmentation) or compressed (diminution). In 1747 at Sanssouci, Frederick the Great gave Bach a theme to improvise on; the resulting Musical Offering includes canons using inversion and even a crab canon played backwards.",
+    "place": "Sanssouci, Potsdam",
+    "at": [
+     13.0383,
+     52.4043
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "inversion",
+     "listen": "The motif, then the same motif upside down."
+    },
+    "term": "inversion"
+   },
+   {
+    "title": "Ornament and song",
+    "text": "Melodies can be decorated with trills, turns and runs. In Paris in the 1830s Chopin, who loved bel canto opera, wrote piano melodies that are ornamented like the arias of Bellini, with runs in tiny notes and a flexible rubato.",
+    "place": "Paris",
+    "at": [
+     2.3522,
+     48.8566
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "chopin",
+     "work": "Nocturne in E-flat major",
+     "catalog": "Op. 9 No. 2",
+     "listen": "A singing melody decorated with turns and runs."
+    },
+    "term": "embellishment"
+   },
+   {
+    "title": "Folk colours: the pentatonic",
+    "text": "Many folk melodies use only five notes, the pentatonic scale. In New York, Dvořák wrote his 'New World' Symphony, premiered at Carnegie Hall in December 1893; the famous cor anglais tune of the slow movement is pentatonic, which gives it a folk-like simplicity.",
+    "place": "Carnegie Hall, New York",
+    "at": [
+     -73.9799,
+     40.7651
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "dvorak",
+     "work": "Symphony No. 9 in E minor, 'From the New World'",
+     "catalog": "Op. 95",
+     "movement": 2,
+     "listen": "After the brass chords, listen for the cor anglais melody."
+    },
+    "term": "pentatonic-scale"
+   },
+   {
+    "title": "Melody as a character: the leitmotif",
+    "text": "Wagner attached short melodic motifs to characters, objects and ideas in his music dramas and transformed them as the story unfolds. The Ring cycle, first performed complete at his Festspielhaus in Bayreuth in 1876, begins with a rising horn arpeggio over a deep E-flat, the seed from which many later motifs grow.",
+    "place": "Festspielhaus, Bayreuth",
+    "at": [
+     11.5797,
+     49.9597
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "wagner",
+     "work": "Das Rheingold",
+     "catalog": "WWV 86A",
+     "movement": "Prelude",
+     "listen": "Horns enter one by one with a rising arpeggio over a low drone."
+    },
+    "term": "leitmotif"
+   }
+  ],
+  "quiz": [
+   {
+    "level": 1,
+    "type": "choice",
+    "q": "What is the smallest recognisable musical idea called?",
+    "answer": "A motif",
+    "wrong": [
+     "A phrase",
+     "A period",
+     "A cadence"
+    ],
+    "term": "motif"
+   },
+   {
+    "level": 1,
+    "type": "choice",
+    "q": "Which famous motif opens Beethoven's Fifth Symphony?",
+    "answer": "Short, short, short, long",
+    "wrong": [
+     "Long, short, long",
+     "Four equal long notes",
+     "A rising scale"
+    ],
+    "term": "motif"
+   },
+   {
+    "level": 1,
+    "type": "choice",
+    "q": "Where did Beethoven's Fifth Symphony premiere in 1808?",
+    "answer": "Theater an der Wien, Vienna",
+    "wrong": [
+     "Burgtheater, Vienna",
+     "Gewandhaus, Leipzig",
+     "Bonn Minster"
+    ],
+    "term": "motif"
+   },
+   {
+    "level": 1,
+    "type": "choice",
+    "q": "What ends a phrase?",
+    "answer": "A cadence",
+    "wrong": [
+     "A motif",
+     "A sequence",
+     "A trill"
+    ],
+    "term": "phrase"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "In a period, how does the antecedent usually end?",
+    "answer": "On a half cadence, like a question",
+    "wrong": [
+     "On a perfect cadence",
+     "On a fermata",
+     "In a new key"
+    ],
+    "term": "period"
+   },
+   {
+    "level": 1,
+    "type": "choice",
+    "q": "What is a sequence?",
+    "answer": "A pattern repeated higher or lower each time",
+    "wrong": [
+     "A melody played backwards",
+     "A long held note",
+     "A set of dances"
+    ],
+    "term": "sequence"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "What does melodic inversion do?",
+    "answer": "Turns the melody upside down",
+    "wrong": [
+     "Plays it backwards",
+     "Plays it slower",
+     "Moves it to the bass"
+    ],
+    "term": "inversion"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "Which king gave Bach the theme of the Musical Offering in 1747?",
+    "answer": "Frederick the Great",
+    "wrong": [
+     "Louis XIV",
+     "George II",
+     "Augustus the Strong"
+    ],
+    "term": "inversion"
+   },
+   {
+    "level": 1,
+    "type": "choice",
+    "q": "Who taught singers to learn intervals with ut, re, mi, fa, sol, la?",
+    "answer": "Guido of Arezzo",
+    "wrong": [
+     "Hildegard of Bingen",
+     "Pérotin",
+     "Palestrina"
+    ],
+    "term": "interval"
+   },
+   {
+    "level": 1,
+    "type": "choice",
+    "q": "How many notes does a pentatonic scale have?",
+    "answer": "Five",
+    "wrong": [
+     "Six",
+     "Seven",
+     "Eight"
+    ],
+    "term": "pentatonic-scale"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "Which instrument plays the famous tune of the Largo of Dvořák's 'New World' Symphony?",
+    "answer": "Cor anglais",
+    "wrong": [
+     "Flute",
+     "Clarinet",
+     "French horn"
+    ],
+    "term": "pentatonic-scale"
+   },
+   {
+    "level": 2,
+    "type": "truefalse",
+    "q": "A leitmotif is a recurring idea linked to a character or object.",
+    "answer": true,
+    "term": "leitmotif"
+   }
+  ]
+ },
+ {
+  "id": "lesson-harmony-chords",
+  "name": "Harmony: chords and cadences",
+  "icon": "🎹",
+  "group": "elements",
+  "level": 1,
+  "desc": "From the first parallel organum to triads, tonic and dominant, cadences and the pull of dissonance.",
+  "music": [
+   {
+    "composer": "pachelbel",
+    "work": "Canon and Gigue in D major"
+   },
+   {
+    "composer": "bach",
+    "work": "Cantata 'Herz und Mund und Tat und Leben'",
+    "catalog": "BWV 147"
+   },
+   {
+    "synth": "circle-of-fifths"
+   }
+  ],
+  "pages": [
+   {
+    "title": "Notes sounding together",
+    "text": "Harmony begins when notes sound at the same time. The earliest written Western harmony, described around 900, simply doubled a chant at the fifth or fourth. At Notre-Dame in Paris around 1200, Léonin and Pérotin wrote organum in which added voices dance over the long notes of the chant.",
+    "place": "Notre-Dame, Paris",
+    "at": [
+     2.3499,
+     48.853
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "organum",
+     "listen": "A chant with a second voice moving in parallel."
+    },
+    "term": "organum"
+   },
+   {
+    "title": "Sweet thirds and sixths",
+    "text": "Medieval theory counted only fifths, fourths and octaves as consonant. In the fifteenth century English composers such as John Dunstaple made thirds and sixths the heart of their sound, and Guillaume Du Fay, who spent his last decades at Cambrai Cathedral, used fauxbourdon, smooth chains of sixth-and-third chords.",
+    "place": "Cambrai",
+    "at": [
+     3.2353,
+     50.176
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "fauxbourdon",
+     "listen": "Parallel sixth-and-third chords."
+    },
+    "term": "fauxbourdon"
+   },
+   {
+    "title": "The triad",
+    "text": "A triad stacks two thirds: root, third and fifth. In Venice in 1558, Gioseffo Zarlino, later choirmaster of St Mark's, explained the major and minor triads as the basic harmonies of music. For the next three and a half centuries they were the building blocks of Western harmony.",
+    "place": "St Mark's Basilica, Venice",
+    "at": [
+     12.3397,
+     45.4345
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "chord-major",
+     "listen": "A major triad: root, third, fifth."
+    },
+    "term": "triad"
+   },
+   {
+    "title": "Major and minor",
+    "text": "Change one note, the third, and a bright major triad becomes a darker minor one. Schubert, in Vienna, was a master of turning the same melody from major to minor and back, so that a smile seems to cloud over.",
+    "place": "Vienna",
+    "at": [
+     16.3725,
+     48.2083
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "major-vs-minor",
+     "listen": "The same tune in major, then minor."
+    },
+    "term": "parallel-key"
+   },
+   {
+    "title": "Tonic and dominant",
+    "text": "In 1722 Jean-Philippe Rameau published his Treatise on Harmony in Paris, explaining chords by their roots. Two chords rule tonal music: the tonic (I), home, and the dominant (V), a fifth above, which pulls strongly back home. Adding a seventh to the dominant makes the pull even stronger.",
+    "place": "Paris",
+    "at": [
+     2.3522,
+     48.8566
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "chord-dominant-7th",
+     "listen": "A dominant seventh chord, longing to resolve."
+    },
+    "term": "dominant"
+   },
+   {
+    "title": "Cadences: musical punctuation",
+    "text": "A cadence ends a phrase. The perfect cadence, dominant to tonic, is a full stop. In Leipzig, Bach harmonised hundreds of Lutheran chorales, closing each line with a cadence, and students still learn harmony from them.",
+    "place": "Thomaskirche, Leipzig",
+    "at": [
+     12.3725,
+     51.3389
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "cadence-perfect",
+     "listen": "V to I: a full close."
+    },
+    "term": "perfect-cadence"
+   },
+   {
+    "title": "Commas and surprises",
+    "text": "An imperfect cadence stops on the dominant, like a comma or a question. An interrupted (deceptive) cadence leads us to expect the tonic but swerves to a minor chord instead, so the phrase must continue. Haydn and Mozart in Vienna used both to shape their phrases.",
+    "place": "Vienna",
+    "at": [
+     16.3725,
+     48.2083
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "cadence-interrupted",
+     "listen": "The final chord is not the one you expect."
+    },
+    "term": "interrupted-cadence"
+   },
+   {
+    "title": "The 'Amen' cadence",
+    "text": "The plagal cadence, subdominant to tonic (IV–I), is the 'Amen' of hymns. Handel's 'Hallelujah' chorus, first heard in Messiah in Dublin in 1742, ends with a broad plagal cadence on the final 'Hallelujah'.",
+    "place": "Dublin",
+    "at": [
+     -6.2603,
+     53.3498
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "cadence-plagal",
+     "listen": "IV to I: the Amen cadence."
+    },
+    "term": "plagal-cadence"
+   },
+   {
+    "title": "Tension and release",
+    "text": "Dissonance creates tension and resolution releases it. In a suspension, a note is held over into a new chord where it clashes, then falls by step. Pergolesi's Stabat Mater, written shortly before his death at Pozzuoli near Naples in 1736, opens with aching chains of suspensions.",
+    "place": "Pozzuoli",
+    "at": [
+     14.1206,
+     40.8228
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "pergolesi",
+     "work": "Stabat Mater",
+     "movement": 1,
+     "listen": "The two violin lines rub and resolve in a chain of suspensions."
+    },
+    "term": "suspension"
+   },
+   {
+    "title": "Harmony that moves: the circle of fifths",
+    "text": "Chords whose roots fall by fifths create a powerful sense of motion, and keys related by fifths are neighbours. Johann David Heinichen, Kapellmeister at the Dresden court, published a 'musical circle' of keys in 1728, an ancestor of the circle of fifths every student learns.",
+    "place": "Dresden",
+    "at": [
+     13.7373,
+     51.0504
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "circle-of-fifths",
+     "listen": "Chords moving around the circle of fifths."
+    },
+    "term": "circle-of-fifths"
+   }
+  ],
+  "quiz": [
+   {
+    "level": 1,
+    "type": "choice",
+    "q": "What is a triad?",
+    "answer": "A chord of root, third and fifth",
+    "wrong": [
+     "Any three-note melody",
+     "A chord of three fourths",
+     "Three chords in a row"
+    ],
+    "term": "triad"
+   },
+   {
+    "level": 1,
+    "type": "choice",
+    "q": "Which note changes when a major triad becomes minor?",
+    "answer": "The third",
+    "wrong": [
+     "The root",
+     "The fifth",
+     "The octave"
+    ],
+    "term": "triad"
+   },
+   {
+    "level": 1,
+    "type": "choice",
+    "q": "Which chord is home in a key?",
+    "answer": "The tonic",
+    "wrong": [
+     "The dominant",
+     "The subdominant",
+     "The diminished chord"
+    ],
+    "term": "tonic"
+   },
+   {
+    "level": 1,
+    "type": "choice",
+    "q": "Which cadence goes from dominant to tonic?",
+    "answer": "Perfect cadence",
+    "wrong": [
+     "Plagal cadence",
+     "Imperfect cadence",
+     "Interrupted cadence"
+    ],
+    "term": "perfect-cadence"
+   },
+   {
+    "level": 1,
+    "type": "choice",
+    "q": "Which cadence is called the 'Amen' cadence?",
+    "answer": "Plagal",
+    "wrong": [
+     "Perfect",
+     "Imperfect",
+     "Phrygian"
+    ],
+    "term": "plagal-cadence"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "Where does an imperfect cadence end?",
+    "answer": "On the dominant",
+    "wrong": [
+     "On the tonic",
+     "On the submediant",
+     "On the subdominant"
+    ],
+    "term": "imperfect-cadence"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "What happens in an interrupted cadence?",
+    "answer": "The dominant moves to an unexpected chord, usually vi",
+    "wrong": [
+     "The music stops suddenly",
+     "The tonic is repeated",
+     "The key changes to the dominant"
+    ],
+    "term": "interrupted-cadence"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "Who published the Treatise on Harmony in Paris in 1722?",
+    "answer": "Jean-Philippe Rameau",
+    "wrong": [
+     "Gioseffo Zarlino",
+     "Johann Joseph Fux",
+     "Hugo Riemann"
+    ],
+    "term": "functional-harmony"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "What are the three stages of a suspension?",
+    "answer": "Preparation, suspension, resolution",
+    "wrong": [
+     "Exposition, development, recapitulation",
+     "Subject, answer, episode",
+     "Antecedent, consequent, coda"
+    ],
+    "term": "suspension"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "Which intervals did English composers of the fifteenth century make central to their sound?",
+    "answer": "Thirds and sixths",
+    "wrong": [
+     "Fourths and fifths",
+     "Seconds and sevenths",
+     "Tritones"
+    ],
+    "term": "consonance"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "Where was Messiah, with its 'Hallelujah' chorus, first performed?",
+    "answer": "Dublin",
+    "wrong": [
+     "London",
+     "Halle",
+     "Hamburg"
+    ],
+    "term": "plagal-cadence"
+   },
+   {
+    "level": 1,
+    "type": "truefalse",
+    "q": "A dissonance usually resolves to a consonance.",
+    "answer": true,
+    "term": "resolution"
+   }
+  ]
+ },
+ {
+  "id": "lesson-rhythm-tempo",
+  "name": "Rhythm, meter and tempo",
+  "icon": "🥁",
+  "group": "elements",
+  "level": 1,
+  "desc": "Pulse, meter, syncopation and tempo, from Notre-Dame's rhythmic modes to Ravel's Boléro and Reich's phasing.",
+  "music": [
+   {
+    "composer": "beethoven",
+    "work": "Symphony No. 7 in A major",
+    "catalog": "Op. 92",
+    "movement": 2
+   },
+   {
+    "composer": "ravel",
+    "work": "Boléro"
+   },
+   {
+    "synth": "tempo-ladder"
+   }
+  ],
+  "pages": [
+   {
+    "title": "Rhythm written down",
+    "text": "For centuries chant was notated without exact rhythm. Around 1200 the singers of Notre-Dame in Paris began to write polyphony in repeating patterns of long and short notes, the rhythmic modes, so that several voices could keep together. Pérotin's Viderunt omnes dances in these patterns over the held chant.",
+    "place": "Notre-Dame, Paris",
+    "at": [
+     2.3499,
+     48.853
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "perotin",
+     "work": "Viderunt omnes",
+     "listen": "The upper voices bounce in long-short patterns over a held note."
+    },
+    "term": "organum"
+   },
+   {
+    "title": "Measured music and isorhythm",
+    "text": "In the fourteenth century the Ars nova gave composers new note values and time signs, the ancestors of our time signatures. Guillaume de Machaut, a canon of Reims Cathedral, built his Mass on isorhythm: a rhythmic pattern repeating in the lower voices like a hidden skeleton.",
+    "place": "Reims Cathedral",
+    "at": [
+     4.034,
+     49.2539
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "machaut",
+     "work": "Messe de Nostre Dame",
+     "movement": 1,
+     "listen": "Under the florid upper voices, the lower parts repeat a rhythmic pattern."
+    },
+    "term": "isorhythm"
+   },
+   {
+    "title": "Meter: counting in two, three and four",
+    "text": "Meter groups beats into bars of two, three or four. At Versailles, Lully composed minuets for Louis XIV, who danced them himself: an elegant dance in three beats to the bar. Marches go in two, waltzes and minuets in three.",
+    "place": "Versailles",
+    "at": [
+     2.1204,
+     48.8049
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "form-minuet-trio",
+     "listen": "Count one-two-three: a minuet in triple time."
+    },
+    "term": "simple-meter"
+   },
+   {
+    "title": "Compound time: the swing of three",
+    "text": "In compound meters such as 6/8 and 12/8 each beat divides into three, giving a lilting, rocking feel. The siciliano, a pastoral dance linked with Sicily, swings this way; Mozart wrote one in F-sharp minor for the slow movement of his Piano Concerto No. 23.",
+    "place": "Palermo",
+    "at": [
+     13.3615,
+     38.1157
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "mozart",
+     "work": "Piano Concerto No. 23 in A major",
+     "catalog": "K. 488",
+     "movement": 2,
+     "listen": "Feel the slow, rocking groups of three."
+    },
+    "term": "compound-meter"
+   },
+   {
+    "title": "Syncopation: off the beat",
+    "text": "Syncopation places accents where we do not expect them, on weak beats or between beats. The seventeen-year-old Mozart, back home in Salzburg in 1773, opened his Symphony No. 25 in G minor with restless syncopated strings.",
+    "place": "Salzburg",
+    "at": [
+     13.055,
+     47.8095
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "mozart",
+     "work": "Symphony No. 25 in G minor",
+     "catalog": "K. 183",
+     "movement": 1,
+     "listen": "The strings throb off the beat."
+    },
+    "term": "syncopation"
+   },
+   {
+    "title": "Hemiola: three becomes two",
+    "text": "A hemiola makes two bars of triple time feel like three bars of duple time. Baroque composers used it to slow into cadences; Brahms built whole themes on such ambiguities. His Third Symphony, premiered at the Musikverein in Vienna in 1883, sweeps across its bar lines from the start.",
+    "place": "Musikverein, Vienna",
+    "at": [
+     16.3725,
+     48.2005
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "brahms",
+     "work": "Symphony No. 3 in F major",
+     "catalog": "Op. 90",
+     "movement": 1,
+     "listen": "Feel how the theme seems to change meter."
+    },
+    "term": "hemiola"
+   },
+   {
+    "title": "Tempo: from largo to presto",
+    "text": "Tempo is the speed of the beat, traditionally shown by Italian words: largo, adagio, andante, moderato, allegro, presto. In 1815 Johann Nepomuk Maelzel patented his metronome, and Beethoven, in Vienna, soon added metronome marks to his symphonies to fix his tempos exactly.",
+    "place": "Vienna",
+    "at": [
+     16.3725,
+     48.2083
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "tempo-ladder",
+     "listen": "The same phrase at largo, adagio, andante, moderato, allegro and presto."
+    },
+    "term": "allegro"
+   },
+   {
+    "title": "Flexible time: rubato",
+    "text": "Rubato ('robbed time') lets a performer stretch some notes and hurry others. Chopin, the idol of Paris salons in the 1830s and 1840s, was famous for a rubato in which the melody floats freely while the accompaniment keeps its steady sway.",
+    "place": "Paris",
+    "at": [
+     2.3522,
+     48.8566
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "rubato",
+     "listen": "First strict, then with rubato."
+    },
+    "term": "rubato"
+   },
+   {
+    "title": "The power of repetition: ostinato",
+    "text": "An ostinato is a pattern repeated over and over. Ravel's Boléro, first danced at the Paris Opéra in 1928, repeats one snare-drum rhythm from start to finish while the orchestra grows around it.",
+    "place": "Palais Garnier, Paris",
+    "at": [
+     2.3317,
+     48.872
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "ravel",
+     "work": "Boléro",
+     "listen": "The snare drum's ostinato, almost inaudible at first."
+    },
+    "term": "ostinato"
+   },
+   {
+    "title": "Rhythm unleashed",
+    "text": "At the Théâtre des Champs-Élysées in 1913, Stravinsky's The Rite of Spring hammered its audience with irregular accents and constantly changing meters; the premiere famously ended in uproar. In 'The Augurs of Spring' a single dissonant chord is stamped out with accents on unpredictable beats.",
+    "place": "Théâtre des Champs-Élysées, Paris",
+    "at": [
+     2.302,
+     48.866
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "stravinsky",
+     "work": "The Rite of Spring",
+     "movement": "The Augurs of Spring",
+     "listen": "Try to predict the accents: you cannot."
+    },
+    "term": "accent"
+   },
+   {
+    "title": "Rhythm as process",
+    "text": "In New York in the 1960s and 1970s Steve Reich made rhythm itself the subject: patterns slowly drift out of phase or pulse for minutes while harmonies change. His Music for 18 Musicians was first performed in New York in 1976.",
+    "place": "New York",
+    "at": [
+     -74.006,
+     40.7128
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "reich",
+     "work": "Music for 18 Musicians",
+     "listen": "Pulsing patterns on pianos, marimbas and voices."
+    },
+    "term": "minimalism"
+   }
+  ],
+  "quiz": [
+   {
+    "level": 1,
+    "type": "choice",
+    "q": "What does meter do?",
+    "answer": "Groups beats into bars",
+    "wrong": [
+     "Sets the key",
+     "Measures loudness",
+     "Names the instruments"
+    ],
+    "term": "simple-meter"
+   },
+   {
+    "level": 1,
+    "type": "choice",
+    "q": "How many beats are in each bar of a minuet?",
+    "answer": "Three",
+    "wrong": [
+     "Two",
+     "Four",
+     "Six"
+    ],
+    "term": "minuet-and-trio"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "In compound meter, each beat divides into how many parts?",
+    "answer": "Three",
+    "wrong": [
+     "Two",
+     "Four",
+     "Five"
+    ],
+    "term": "compound-meter"
+   },
+   {
+    "level": 1,
+    "type": "choice",
+    "q": "What is syncopation?",
+    "answer": "Accents on weak beats or off the beat",
+    "wrong": [
+     "A gradual slowing down",
+     "Playing in unison",
+     "A repeated bass line"
+    ],
+    "term": "syncopation"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "What does a hemiola do?",
+    "answer": "Makes two bars of three feel like three bars of two",
+    "wrong": [
+     "Doubles the tempo",
+     "Halves the dynamics",
+     "Changes the key"
+    ],
+    "term": "hemiola"
+   },
+   {
+    "level": 1,
+    "type": "choice",
+    "q": "Which tempo is fastest?",
+    "answer": "Presto",
+    "wrong": [
+     "Andante",
+     "Adagio",
+     "Moderato"
+    ],
+    "term": "presto"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "Who patented the metronome in 1815?",
+    "answer": "Johann Nepomuk Maelzel",
+    "wrong": [
+     "Ludwig van Beethoven",
+     "Carl Czerny",
+     "Muzio Clementi"
+    ]
+   },
+   {
+    "level": 1,
+    "type": "choice",
+    "q": "What is rubato?",
+    "answer": "Flexible tempo for expression",
+    "wrong": [
+     "A very loud passage",
+     "A repeated rhythm",
+     "A type of drum"
+    ],
+    "term": "rubato"
+   },
+   {
+    "level": 1,
+    "type": "choice",
+    "q": "Which instrument plays the ostinato rhythm throughout Ravel's Boléro?",
+    "answer": "Snare drum",
+    "wrong": [
+     "Timpani",
+     "Cymbals",
+     "Triangle"
+    ],
+    "term": "ostinato"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "In which city did The Rite of Spring cause uproar at its 1913 premiere?",
+    "answer": "Paris",
+    "wrong": [
+     "Vienna",
+     "St Petersburg",
+     "London"
+    ],
+    "term": "primitivism"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "What were the repeating long-short patterns of Notre-Dame polyphony called?",
+    "answer": "Rhythmic modes",
+    "wrong": [
+     "Church modes",
+     "Isorhythms",
+     "Hemiolas"
+    ],
+    "term": "organum"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "What technique gives Machaut's Mass its hidden rhythmic skeleton?",
+    "answer": "Isorhythm",
+    "wrong": [
+     "Hemiola",
+     "Rubato",
+     "Syncopation"
+    ],
+    "term": "isorhythm"
+   },
+   {
+    "level": 1,
+    "type": "order",
+    "q": "Put these tempo marks in order, slowest first.",
+    "things": [
+     {
+      "text": "Largo",
+      "value": 1
+     },
+     {
+      "text": "Andante",
+      "value": 2
+     },
+     {
+      "text": "Allegro",
+      "value": 3
+     },
+     {
+      "text": "Presto",
+      "value": 4
+     }
+    ],
+    "term": "largo"
+   }
+  ]
+ },
+ {
+  "id": "lesson-texture",
+  "name": "Texture: one line to many",
+  "icon": "🧵",
+  "group": "elements",
+  "level": 1,
+  "desc": "Monophony, heterophony, polyphony, homophony and beyond: how musical lines are woven together.",
+  "music": [
+   {
+    "composer": "palestrina",
+    "work": "Missa Papae Marcelli"
+   },
+   {
+    "composer": "tallis",
+    "work": "Spem in alium"
+   },
+   {
+    "synth": "polyphony"
+   }
+  ],
+  "pages": [
+   {
+    "title": "One line: monophony",
+    "text": "Monophony is a single melodic line with no accompaniment. Gregorian chant, sung for centuries in monasteries, is the classic example; in the nineteenth century the monks of Solesmes Abbey in France led the scholarly revival of chant that shaped how it is sung today.",
+    "place": "Solesmes Abbey",
+    "at": [
+     -0.2994,
+     47.8522
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "monophony",
+     "listen": "A single unaccompanied line."
+    },
+    "term": "monophony"
+   },
+   {
+    "title": "One tune, many versions: heterophony",
+    "text": "In heterophony several performers play the same melody at once, each decorating it differently. It is central to Javanese and Balinese gamelan, to Arabic and Turkish music and to many folk traditions, and Britten borrowed it for his church parables in the 1960s.",
+    "place": "Yogyakarta, Java",
+    "at": [
+     110.3695,
+     -7.7956
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "heterophony",
+     "listen": "Simultaneous variants of the same tune."
+    },
+    "term": "heterophony"
+   },
+   {
+    "title": "The first polyphony",
+    "text": "Around 1200, at Notre-Dame in Paris, Pérotin composed organum for up to four voices: the chant held in long notes at the bottom while the upper voices weave rhythmic patterns above it. Viderunt omnes was probably sung there at Christmas in 1198.",
+    "place": "Notre-Dame, Paris",
+    "at": [
+     2.3499,
+     48.853
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "perotin",
+     "work": "Viderunt omnes",
+     "listen": "A long held note in the bass with three voices dancing above."
+    },
+    "term": "organum"
+   },
+   {
+    "title": "Voices in imitation",
+    "text": "Around 1500 composers began to build polyphony from imitation: each voice enters in turn with the same motif. Josquin des Prez, who sang in the papal chapel in Rome in the 1490s, began his motet Ave Maria... virgo serena with voices entering one after another.",
+    "place": "Sistine Chapel, Rome",
+    "at": [
+     12.4545,
+     41.9029
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "josquin",
+     "work": "Ave Maria... virgo serena",
+     "listen": "Each voice enters with the same rising phrase."
+    },
+    "term": "imitation"
+   },
+   {
+    "title": "All together: homophony",
+    "text": "In homophony the voices move together in chords, or one melody is accompanied by chords. The English Reformation demanded church music in English with clear words, and Thomas Tallis, a Gentleman of the Chapel Royal in London, wrote simple, chordal anthems such as 'If ye love me'.",
+    "place": "Chapel Royal, London",
+    "at": [
+     -0.1376,
+     51.5045
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "tallis",
+     "work": "If ye love me",
+     "listen": "Four voices move together so every word is clear."
+    },
+    "term": "homophony"
+   },
+   {
+    "title": "Choirs in dialogue",
+    "text": "At St Mark's Basilica in Venice, choirs and instruments placed in opposite galleries answered one another: the polychoral style called cori spezzati. Giovanni Gabrieli's Sonata pian' e forte of 1597 sets two groups against each other, soft and loud.",
+    "place": "St Mark's Basilica, Venice",
+    "at": [
+     12.3397,
+     45.4345
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "g-gabrieli",
+     "work": "Sonata pian' e forte",
+     "listen": "One group plays, then the other answers."
+    },
+    "term": "antiphony"
+   },
+   {
+    "title": "Counterpoint",
+    "text": "Counterpoint is the art of combining independent melodies. At Köthen, where he worked from 1717 to 1723, Bach wrote his two-part Inventions, in which a short motif is imitated between the hands, as lessons in playing and composing two independent lines.",
+    "place": "Köthen",
+    "at": [
+     11.9706,
+     51.7517
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "bach",
+     "work": "Two-Part Invention No. 1 in C major",
+     "catalog": "BWV 772",
+     "listen": "The right hand states a motif; the left hand imitates it."
+    },
+    "term": "counterpoint"
+   },
+   {
+    "title": "Melody and accompaniment",
+    "text": "The Classical style of Haydn and Mozart in Vienna favoured a clear melody over a simple accompaniment, often a broken-chord Alberti bass. The texture is homophonic, but transparent and full of movement.",
+    "place": "Vienna",
+    "at": [
+     16.3725,
+     48.2083
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "mozart",
+     "work": "Piano Sonata No. 16 in C major",
+     "catalog": "K. 545",
+     "movement": 1,
+     "listen": "A tune in the right hand over an Alberti bass in the left."
+    },
+    "term": "alberti-bass"
+   },
+   {
+    "title": "A round in the orchestra",
+    "text": "A canon is strict imitation, like a round. In the slow movement of his First Symphony, premiered in Budapest in 1889, Mahler turned the children's round 'Frère Jacques' into a funeral march in minor, begun by a muted solo double bass.",
+    "place": "Budapest",
+    "at": [
+     19.0402,
+     47.4979
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "mahler",
+     "work": "Symphony No. 1 in D major",
+     "movement": 3,
+     "listen": "The double bass starts the tune; other instruments enter in canon."
+    },
+    "term": "canon"
+   },
+   {
+    "title": "Melody of colours",
+    "text": "Schoenberg imagined a 'melody of tone colours' (Klangfarbenmelodie), where changing timbre itself carries the music. In 'Farben', the third of his Five Orchestral Pieces, first performed in London in 1912, a quiet chord shifts colour as it passes between instruments.",
+    "place": "Queen's Hall, London",
+    "at": [
+     -0.143,
+     51.518
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "schoenberg",
+     "work": "Five Pieces for Orchestra",
+     "catalog": "Op. 16",
+     "movement": 3,
+     "listen": "A slowly shifting chord, changing colour."
+    },
+    "term": "klangfarbenmelodie"
+   },
+   {
+    "title": "Texture as a cloud",
+    "text": "In the 1960s composers made texture itself the subject. Ligeti's Atmosphères, premiered at the Donaueschingen Festival in 1961, dissolves individual lines into huge, shimmering clusters, a technique he called micropolyphony.",
+    "place": "Donaueschingen",
+    "at": [
+     8.4936,
+     47.9533
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "ligeti",
+     "work": "Atmosphères",
+     "listen": "A vast soft cluster with no single line to follow."
+    },
+    "term": "cluster"
+   }
+  ],
+  "quiz": [
+   {
+    "level": 1,
+    "type": "choice",
+    "q": "What is monophony?",
+    "answer": "A single unaccompanied line",
+    "wrong": [
+     "Melody with chords",
+     "Several independent lines",
+     "Two groups alternating"
+    ],
+    "term": "monophony"
+   },
+   {
+    "level": 1,
+    "type": "choice",
+    "q": "What is homophony?",
+    "answer": "Voices moving together in chords, or melody with accompaniment",
+    "wrong": [
+     "One line alone",
+     "Independent lines",
+     "Variants of one melody at once"
+    ],
+    "term": "homophony"
+   },
+   {
+    "level": 1,
+    "type": "choice",
+    "q": "What is polyphony?",
+    "answer": "Several independent melodic lines at once",
+    "wrong": [
+     "Melody and chords",
+     "A drone",
+     "Unison singing"
+    ],
+    "term": "polyphony"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "What is heterophony?",
+    "answer": "Several simultaneous versions of the same tune",
+    "wrong": [
+     "Two keys at once",
+     "Chords in parallel",
+     "A melody over a drone"
+    ],
+    "term": "heterophony"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "In which abbey did the modern revival of Gregorian chant begin?",
+    "answer": "Solesmes",
+    "wrong": [
+     "St Gall",
+     "Cluny",
+     "Monte Cassino"
+    ],
+    "term": "monophony"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "Who composed the four-voice organum Viderunt omnes?",
+    "answer": "Pérotin",
+    "wrong": [
+     "Machaut",
+     "Josquin",
+     "Hildegard"
+    ],
+    "term": "organum"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "What is a canon?",
+    "answer": "Strict imitation, like a round",
+    "wrong": [
+     "A loud chord",
+     "A sacred song",
+     "A dance"
+    ],
+    "term": "canon"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "Which round did Mahler turn into a funeral march in his First Symphony?",
+    "answer": "Frère Jacques",
+    "wrong": [
+     "London's Burning",
+     "Sumer is icumen in",
+     "Row, Row, Row Your Boat"
+    ],
+    "term": "canon"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "Where did the polychoral style of cori spezzati flourish?",
+    "answer": "St Mark's Basilica, Venice",
+    "wrong": [
+     "Notre-Dame, Paris",
+     "St Paul's, London",
+     "Thomaskirche, Leipzig"
+    ],
+    "term": "cori-spezzati"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "Who coined the term Klangfarbenmelodie?",
+    "answer": "Arnold Schoenberg",
+    "wrong": [
+     "Anton Webern",
+     "Claude Debussy",
+     "György Ligeti"
+    ],
+    "term": "klangfarbenmelodie"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "Which Ligeti work dissolves lines into vast clusters?",
+    "answer": "Atmosphères",
+    "wrong": [
+     "Musica ricercata",
+     "Le Grand Macabre",
+     "Lux aeterna"
+    ],
+    "term": "cluster"
+   },
+   {
+    "level": 1,
+    "type": "truefalse",
+    "q": "Bach's Inventions are examples of two-part counterpoint.",
+    "answer": true,
+    "term": "counterpoint"
+   }
+  ]
+ },
+ {
+  "id": "lesson-dynamics-articulation",
+  "name": "Dynamics and articulation",
+  "icon": "🔊",
+  "group": "elements",
+  "level": 1,
+  "desc": "Loud and soft, smooth and detached: how composers learned to write down the shape of sound.",
+  "music": [
+   {
+    "composer": "haydn",
+    "work": "Symphony No. 94 in G major, 'Surprise'",
+    "catalog": "Hob. I:94",
+    "movement": 2
+   },
+   {
+    "composer": "g-gabrieli",
+    "work": "Sonata pian' e forte"
+   },
+   {
+    "composer": "mozart",
+    "work": "Eine kleine Nachtmusik",
+    "catalog": "K. 525",
+    "movement": 4
+   }
+  ],
+  "pages": [
+   {
+    "title": "The first written dynamics",
+    "text": "For centuries volume was left to performers. In 1597, at St Mark's in Venice, Giovanni Gabrieli published his Sonata pian' e forte, one of the first pieces to mark soft (piano) and loud (forte) in the score, for two groups of brass and strings.",
+    "place": "St Mark's Basilica, Venice",
+    "at": [
+     12.3397,
+     45.4345
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "g-gabrieli",
+     "work": "Sonata pian' e forte",
+     "listen": "The first group plays softly; both together will play loud."
+    },
+    "term": "piano-dynamic"
+   },
+   {
+    "title": "Loud and soft in blocks",
+    "text": "Baroque music often moves between loud and soft in sudden blocks rather than gradual swells: terraced dynamics. In Rome, Corelli's concerti grossi contrast a small group of soloists with the full orchestra, and echo effects repeat phrases softly.",
+    "place": "Rome",
+    "at": [
+     12.4964,
+     41.9028
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "terraced-dynamics",
+     "listen": "Loud blocks answered by soft echoes."
+    },
+    "term": "terraced-dynamics"
+   },
+   {
+    "title": "An instrument that plays soft and loud",
+    "text": "The harpsichord cannot change volume by touch. Around 1700 in Florence, Bartolomeo Cristofori built a keyboard with hammers that could play soft or loud depending on how hard the keys were struck: the 'pianoforte', soft-loud.",
+    "place": "Florence",
+    "at": [
+     11.2558,
+     43.7696
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "inst-piano",
+     "listen": "The piano can shape each note's volume by touch."
+    }
+   },
+   {
+    "title": "The Mannheim crescendo",
+    "text": "In the 1740s to 1770s the orchestra of the Elector Palatine at Mannheim, trained by Johann Stamitz, astonished visitors with long, disciplined crescendos and rapidly rising 'rockets'. The written crescendo became one of the great effects of the Classical orchestra.",
+    "place": "Mannheim",
+    "at": [
+     8.466,
+     49.4875
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "mannheim-steamroller",
+     "listen": "A long Mannheim-style crescendo."
+    },
+    "term": "crescendo"
+   },
+   {
+    "title": "The surprise",
+    "text": "In March 1792, at the Hanover Square Rooms in London, Haydn's Symphony No. 94 played a quiet tune, repeated it even more quietly, then crashed in with a fortissimo chord. Londoners nicknamed it the 'Surprise'.",
+    "place": "Hanover Square, London",
+    "at": [
+     -0.1446,
+     51.5136
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "haydn",
+     "work": "Symphony No. 94 in G major, 'Surprise'",
+     "catalog": "Hob. I:94",
+     "movement": 2,
+     "listen": "Quiet, quieter, then the crash."
+    },
+    "term": "subito"
+   },
+   {
+    "title": "Beethoven's accents",
+    "text": "Beethoven used sforzandos, sudden strong accents, to jolt the listener, often on weak beats. His 'Eroica' Symphony, first performed publicly at the Theater an der Wien in 1805, opens with two hammer-blow chords and is full of off-beat accents.",
+    "place": "Theater an der Wien, Vienna",
+    "at": [
+     16.3633,
+     48.1997
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "beethoven",
+     "work": "Symphony No. 3 in E-flat major, 'Eroica'",
+     "catalog": "Op. 55",
+     "movement": 1,
+     "listen": "Two hammer blows, then a theme that soon meets sharp accents."
+    },
+    "term": "sforzando"
+   },
+   {
+    "title": "At the edge of silence",
+    "text": "Romantic composers stretched dynamics to extremes. Tchaikovsky's 'Pathétique' Symphony, premiered in St Petersburg in October 1893, nine days before his death, begins in the darkest pianissimo and later asks the bassoon for pppppp.",
+    "place": "St Petersburg",
+    "at": [
+     30.3351,
+     59.9343
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "tchaikovsky",
+     "work": "Symphony No. 6 in B minor, 'Pathétique'",
+     "catalog": "Op. 74",
+     "movement": 1,
+     "listen": "A bassoon rises out of near silence over the double basses."
+    },
+    "term": "pianissimo"
+   },
+   {
+    "title": "Smooth and detached",
+    "text": "Articulation is how notes are joined or separated. Legato connects them smoothly; staccato makes them short and detached. In Haydn's 'Clock' Symphony, first heard in London in 1794, bassoons and plucked strings tick in staccato under a legato melody.",
+    "place": "London",
+    "at": [
+     -0.1276,
+     51.5072
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "haydn",
+     "work": "Symphony No. 101 in D major, 'The Clock'",
+     "catalog": "Hob. I:101",
+     "movement": 2,
+     "listen": "The ticking staccato accompaniment under the tune."
+    },
+    "term": "staccato"
+   },
+   {
+    "title": "Hammered accents",
+    "text": "Accents and marcato marks emphasise individual notes. In The Rite of Spring, first performed at the Théâtre des Champs-Élysées in 1913, Stravinsky placed violent accents on irregular beats, turning the orchestra into a giant drum.",
+    "place": "Théâtre des Champs-Élysées, Paris",
+    "at": [
+     2.302,
+     48.866
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "stravinsky",
+     "work": "The Rite of Spring",
+     "movement": "The Augurs of Spring",
+     "listen": "Accents fall where you least expect them."
+    },
+    "term": "accent"
+   },
+   {
+    "title": "A crescendo the length of a piece",
+    "text": "Ravel's Boléro, first danced at the Paris Opéra in 1928, is one enormous crescendo. The same two melodies repeat while the orchestration grows from a solo flute over a quiet snare drum to the full orchestra.",
+    "place": "Palais Garnier, Paris",
+    "at": [
+     2.3317,
+     48.872
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "ravel",
+     "work": "Boléro",
+     "listen": "It starts barely audible."
+    },
+    "term": "orchestration"
+   }
+  ],
+  "quiz": [
+   {
+    "level": 1,
+    "type": "choice",
+    "q": "What does 'forte' mean?",
+    "answer": "Loud",
+    "wrong": [
+     "Soft",
+     "Fast",
+     "Detached"
+    ],
+    "term": "forte"
+   },
+   {
+    "level": 1,
+    "type": "choice",
+    "q": "What does 'staccato' mean?",
+    "answer": "Short and detached",
+    "wrong": [
+     "Smooth and connected",
+     "Gradually louder",
+     "Very soft"
+    ],
+    "term": "staccato"
+   },
+   {
+    "level": 1,
+    "type": "choice",
+    "q": "What does 'legato' mean?",
+    "answer": "Smooth and connected",
+    "wrong": [
+     "Short and detached",
+     "Accented",
+     "Plucked"
+    ],
+    "term": "legato"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "Which composer's 1597 sonata was one of the first pieces to mark soft and loud?",
+    "answer": "Giovanni Gabrieli",
+    "wrong": [
+     "Claudio Monteverdi",
+     "Arcangelo Corelli",
+     "Heinrich Schütz"
+    ],
+    "term": "terraced-dynamics"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "What are terraced dynamics?",
+    "answer": "Sudden shifts between loud and soft blocks",
+    "wrong": [
+     "Gradual swells",
+     "Dynamics marked with numbers",
+     "Silence between phrases"
+    ],
+    "term": "terraced-dynamics"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "Who built the first pianoforte, around 1700 in Florence?",
+    "answer": "Bartolomeo Cristofori",
+    "wrong": [
+     "Antonio Stradivari",
+     "Johann Andreas Stein",
+     "Sébastien Érard"
+    ]
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "Which orchestra became famous for its crescendos in the mid-eighteenth century?",
+    "answer": "The Mannheim orchestra",
+    "wrong": [
+     "The Vienna Philharmonic",
+     "The Leipzig Gewandhaus",
+     "The Paris Opéra"
+    ],
+    "term": "crescendo"
+   },
+   {
+    "level": 1,
+    "type": "choice",
+    "q": "In which city was Haydn's 'Surprise' Symphony first performed?",
+    "answer": "London",
+    "wrong": [
+     "Vienna",
+     "Paris",
+     "Eszterháza"
+    ],
+    "term": "subito"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "What is a sforzando?",
+    "answer": "A sudden strong accent",
+    "wrong": [
+     "A gradual crescendo",
+     "A soft passage",
+     "A slide"
+    ],
+    "term": "sforzando"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "Which extreme dynamic does Tchaikovsky write for the bassoon in his 'Pathétique'?",
+    "answer": "pppppp",
+    "wrong": [
+     "ffff",
+     "sfz",
+     "mp"
+    ],
+    "term": "pianissimo"
+   },
+   {
+    "level": 1,
+    "type": "choice",
+    "q": "Which piece is one long crescendo over a repeated snare-drum rhythm?",
+    "answer": "Ravel's Boléro",
+    "wrong": [
+     "Debussy's La mer",
+     "Holst's Mars",
+     "Bach's Air"
+    ],
+    "term": "crescendo"
+   },
+   {
+    "level": 1,
+    "type": "order",
+    "q": "Put these dynamics in order from softest to loudest.",
+    "things": [
+     {
+      "text": "pp",
+      "value": 1
+     },
+     {
+      "text": "mp",
+      "value": 2
+     },
+     {
+      "text": "f",
+      "value": 3
+     },
+     {
+      "text": "ff",
+      "value": 4
+     }
+    ],
+    "term": "pianissimo"
+   }
+  ]
+ },
+ {
+  "id": "lesson-timbre-orchestra",
+  "name": "Timbre: the instruments of the orchestra",
+  "icon": "🎻",
+  "group": "elements",
+  "level": 1,
+  "desc": "Meet the strings, woodwinds, brass and percussion, where they were made and the music that made them famous.",
+  "music": [
+   {
+    "composer": "britten",
+    "work": "The Young Person's Guide to the Orchestra",
+    "catalog": "Op. 34"
+   },
+   {
+    "composer": "prokofiev",
+    "work": "Peter and the Wolf",
+    "catalog": "Op. 67"
+   },
+   {
+    "composer": "rimsky-korsakov",
+    "work": "Scheherazade",
+    "catalog": "Op. 35"
+   },
+   {
+    "synth": "orchestra-families"
+   }
+  ],
+  "pages": [
+   {
+    "title": "The violin, born in Cremona",
+    "text": "Timbre is the colour of a sound. The violin family took its classic form in sixteenth-century Cremona, where Andrea Amati built some of the earliest surviving violins; Antonio Stradivari and the Guarneri family later made the most prized instruments in the world there.",
+    "place": "Cremona",
+    "at": [
+     10.0227,
+     45.1336
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "inst-violin",
+     "listen": "The violin: the soprano of the string family."
+    }
+   },
+   {
+    "title": "The viola's dark voice",
+    "text": "The viola is a little larger than the violin and tuned a fifth lower, with a darker, veiled tone; it reads mainly in the alto clef. In the summer of 1893, in the Czech-speaking village of Spillville, Iowa, Dvořák wrote his 'American' Quartet, which opens with the viola singing the main theme.",
+    "place": "Spillville, Iowa",
+    "at": [
+     -91.9504,
+     43.2069
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "dvorak",
+     "work": "String Quartet No. 12 in F major, 'American'",
+     "catalog": "Op. 96",
+     "movement": 1,
+     "listen": "The viola sings the opening melody."
+    },
+    "term": "clef"
+   },
+   {
+    "title": "The cello and the low strings",
+    "text": "The cello is the tenor and bass voice of the strings, warm and singing; the double bass below it gives depth. Rossini opened the overture to William Tell, his last opera, premiered at the Paris Opéra in 1829, with a quiet dawn scene for five solo cellos.",
+    "place": "Paris",
+    "at": [
+     2.3522,
+     48.8566
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "rossini",
+     "work": "William Tell",
+     "movement": "Overture",
+     "listen": "Five cellos alone paint the sunrise."
+    }
+   },
+   {
+    "title": "The flute",
+    "text": "The flute has no reed: the player blows across a hole, producing a pure, airy tone. At Sanssouci in Potsdam, Frederick the Great played the flute nightly with his teacher Johann Joachim Quantz. Bach's Orchestral Suite No. 2 ends with the flute's famous Badinerie.",
+    "place": "Sanssouci, Potsdam",
+    "at": [
+     13.0383,
+     52.4043
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "bach",
+     "work": "Orchestral Suite No. 2 in B minor",
+     "catalog": "BWV 1067",
+     "movement": "Badinerie",
+     "listen": "The flute races through a playful dance."
+    }
+   },
+   {
+    "title": "The oboe",
+    "text": "The oboe is played with a double reed, which gives it a penetrating, plaintive tone; the whole orchestra tunes to its A. In the slow movement of his Fourth Symphony, premiered in Moscow in 1878, Tchaikovsky gave the oboe a melancholy solo over plucked strings.",
+    "place": "Moscow",
+    "at": [
+     37.6173,
+     55.7558
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "tchaikovsky",
+     "work": "Symphony No. 4 in F minor",
+     "catalog": "Op. 36",
+     "movement": 2,
+     "listen": "A sad oboe song over pizzicato strings."
+    },
+    "term": "andantino"
+   },
+   {
+    "title": "The clarinet",
+    "text": "The clarinet, with a single reed, was developed around 1700 in Nuremberg by the instrument maker Johann Christoph Denner from an older instrument, the chalumeau. Its smooth, round tone and wide range later inspired Mozart's Clarinet Concerto and Quintet.",
+    "place": "Nuremberg",
+    "at": [
+     11.0767,
+     49.4521
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "inst-clarinet",
+     "listen": "The clarinet's smooth, round tone."
+    }
+   },
+   {
+    "title": "The bassoon",
+    "text": "The bassoon is the bass of the woodwinds, a double-reed instrument with a long folded tube. At the Paris premiere of The Rite of Spring in 1913, the audience heard it begin the ballet alone in its highest, strained register, almost unrecognisable.",
+    "place": "Théâtre des Champs-Élysées, Paris",
+    "at": [
+     2.302,
+     48.866
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "stravinsky",
+     "work": "The Rite of Spring",
+     "movement": "Introduction",
+     "listen": "A solo bassoon, very high, plays a folk melody."
+    }
+   },
+   {
+    "title": "The horn",
+    "text": "The horn's mellow tone comes from its long conical tube. Natural horns could only play the notes of the harmonic series, until valves were patented in Berlin in 1818 by Heinrich Stölzel and Friedrich Blühmel. Schubert's 'Great' C major Symphony begins with two horns alone.",
+    "place": "Berlin",
+    "at": [
+     13.405,
+     52.52
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "schubert",
+     "work": "Symphony No. 9 in C major, 'Great'",
+     "catalog": "D. 944",
+     "movement": 1,
+     "listen": "Two horns in unison open the symphony."
+    },
+    "term": "harmonic-series"
+   },
+   {
+    "title": "The trumpet",
+    "text": "The trumpet is the brightest brass instrument. In Vienna in 1796 Haydn wrote his Trumpet Concerto for Anton Weidinger's new keyed trumpet, which could play melodies in the low register. Mahler, director of the Vienna Court Opera, opened his Fifth Symphony with a solo trumpet fanfare.",
+    "place": "Vienna",
+    "at": [
+     16.3725,
+     48.2083
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "mahler",
+     "work": "Symphony No. 5",
+     "movement": 1,
+     "listen": "A solo trumpet sounds a funeral fanfare."
+    }
+   },
+   {
+    "title": "Timpani",
+    "text": "Timpani are kettledrums tuned to definite pitches, traditionally paired with trumpets in festive music. Bach's Christmas Oratorio, first performed in Leipzig at Christmas 1734, opens with the timpani alone.",
+    "place": "Thomaskirche, Leipzig",
+    "at": [
+     12.3725,
+     51.3389
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "bach",
+     "work": "Christmas Oratorio",
+     "catalog": "BWV 248",
+     "movement": 1,
+     "listen": "Jauchzet, frohlocket: the timpani begin alone."
+    }
+   },
+   {
+    "title": "The celesta",
+    "text": "The celesta looks like a small piano but its hammers strike metal plates, producing a bell-like shimmer. Tchaikovsky discovered it in Paris and kept it secret until his ballet The Nutcracker was premiered at the Mariinsky Theatre in St Petersburg in 1892, where it became the voice of the Sugar Plum Fairy.",
+    "place": "Mariinsky Theatre, St Petersburg",
+    "at": [
+     30.2961,
+     59.9256
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "tchaikovsky",
+     "work": "The Nutcracker",
+     "catalog": "Op. 71",
+     "movement": "Dance of the Sugar Plum Fairy",
+     "listen": "The celesta's delicate tune after a pizzicato introduction."
+    }
+   },
+   {
+    "title": "The whole orchestra",
+    "text": "The modern orchestra groups instruments in four families: strings, woodwinds, brass and percussion. Britten's Young Person's Guide to the Orchestra, first performed in Liverpool in 1946, presents a theme by Purcell in the full orchestra, then takes the families and instruments one by one.",
+    "place": "Liverpool",
+    "at": [
+     -2.9916,
+     53.4084
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "britten",
+     "work": "The Young Person's Guide to the Orchestra",
+     "catalog": "Op. 34",
+     "listen": "The full orchestra states Purcell's theme."
+    },
+    "term": "orchestration"
+   }
+  ],
+  "quiz": [
+   {
+    "level": 1,
+    "type": "choice",
+    "q": "In which city did the violin family take its classic form?",
+    "answer": "Cremona",
+    "wrong": [
+     "Vienna",
+     "Paris",
+     "Nuremberg"
+    ]
+   },
+   {
+    "level": 1,
+    "type": "choice",
+    "q": "Which instrument opens Dvořák's 'American' Quartet with the main theme?",
+    "answer": "Viola",
+    "wrong": [
+     "Violin",
+     "Cello",
+     "Double bass"
+    ]
+   },
+   {
+    "level": 1,
+    "type": "choice",
+    "q": "Which instrument gives the A to which the orchestra tunes?",
+    "answer": "Oboe",
+    "wrong": [
+     "Flute",
+     "Violin",
+     "Trumpet"
+    ]
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "Who developed the clarinet around 1700 in Nuremberg?",
+    "answer": "Johann Christoph Denner",
+    "wrong": [
+     "Adolphe Sax",
+     "Antonio Stradivari",
+     "Theobald Böhm"
+    ]
+   },
+   {
+    "level": 1,
+    "type": "choice",
+    "q": "Which woodwind instrument begins The Rite of Spring?",
+    "answer": "Bassoon",
+    "wrong": [
+     "Oboe",
+     "Clarinet",
+     "Flute"
+    ]
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "Where were valves for brass instruments patented in 1818?",
+    "answer": "Berlin",
+    "wrong": [
+     "Vienna",
+     "Paris",
+     "London"
+    ],
+    "term": "harmonic-series"
+   },
+   {
+    "level": 1,
+    "type": "choice",
+    "q": "Which instrument plays the Sugar Plum Fairy's tune in The Nutcracker?",
+    "answer": "Celesta",
+    "wrong": [
+     "Glockenspiel",
+     "Harp",
+     "Piano"
+    ]
+   },
+   {
+    "level": 1,
+    "type": "choice",
+    "q": "Which instrument begins Bach's Christmas Oratorio alone?",
+    "answer": "Timpani",
+    "wrong": [
+     "Trumpet",
+     "Organ",
+     "Harpsichord"
+    ]
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "How many solo cellos open Rossini's William Tell Overture?",
+    "answer": "Five",
+    "wrong": [
+     "Two",
+     "Four",
+     "Eight"
+    ]
+   },
+   {
+    "level": 1,
+    "type": "choice",
+    "q": "Which are the four families of the orchestra?",
+    "answer": "Strings, woodwinds, brass, percussion",
+    "wrong": [
+     "Strings, keyboards, voices, drums",
+     "Bowed, plucked, blown, struck",
+     "High, middle, low, bass"
+    ],
+    "term": "orchestration"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "Whose theme is the basis of Britten's Young Person's Guide to the Orchestra?",
+    "answer": "Henry Purcell",
+    "wrong": [
+     "Handel",
+     "Thomas Tallis",
+     "Edward Elgar"
+    ],
+    "term": "orchestration"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "Which instrument does the double reed belong to?",
+    "answer": "Oboe",
+    "wrong": [
+     "Clarinet",
+     "Flute",
+     "Saxophone"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-notation",
+  "name": "Reading the score: notation basics",
+  "icon": "📜",
+  "group": "elements",
+  "level": 1,
+  "desc": "From neumes and Guido's staff to clefs, key and time signatures, figured bass, full scores and graphic notation.",
+  "music": [
+   {
+    "composer": "bach",
+    "work": "Prelude and Fugue in C major (Well-Tempered Clavier, Book 1)",
+    "catalog": "BWV 846"
+   },
+   {
+    "composer": "mozart",
+    "work": "Piano Sonata No. 16 in C major",
+    "catalog": "K. 545"
+   },
+   {
+    "synth": "scale-major"
+   }
+  ],
+  "pages": [
+   {
+    "title": "Neumes: notes as gestures",
+    "text": "The earliest chant notation, from the ninth and tenth centuries, used neumes: small signs written above the words that showed the rise and fall of the melody and its nuances, but not exact pitches. The abbey of St Gall preserves some of the finest early neumed manuscripts.",
+    "place": "Abbey of St Gall",
+    "at": [
+     9.3767,
+     47.4233
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "monophony",
+     "listen": "A chant line of the kind neumes were invented to record."
+    },
+    "term": "neumes"
+   },
+   {
+    "title": "Guido's staff",
+    "text": "Around 1026 Guido of Arezzo described a staff of lines a third apart, with letters at the start to fix the pitch, and taught singers the syllables ut, re, mi, fa, sol, la. For the first time a singer could read an unknown melody at sight. Our five-line staff descends from his system.",
+    "place": "Arezzo",
+    "at": [
+     11.8797,
+     43.4633
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "scale-major",
+     "listen": "A scale climbing the staff line, space, line, space."
+    },
+    "term": "staff"
+   },
+   {
+    "title": "Measuring rhythm",
+    "text": "From the thirteenth century, Parisian theorists developed mensural notation, in which the shape of a note shows its length. Philippe de Vitry's Ars nova around 1322 added new values and signs: a circle for perfect (triple) time and a half-circle for imperfect (duple) time, the origin of the C for common time.",
+    "place": "Paris",
+    "at": [
+     2.3522,
+     48.8566
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "machaut",
+     "work": "Messe de Nostre Dame",
+     "movement": 1,
+     "listen": "Fourteenth-century polyphony written in Ars nova notation."
+    },
+    "term": "time-signature"
+   },
+   {
+    "title": "Music in print",
+    "text": "In Venice in 1501 Ottaviano Petrucci printed the Harmonice musices odhecaton, the first collection of polyphonic music printed from movable type. Printing spread repertoire across Europe; his first book of motets in 1502 opened with Josquin's Ave Maria... virgo serena.",
+    "place": "Venice",
+    "at": [
+     12.3155,
+     45.4408
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "josquin",
+     "work": "Ave Maria... virgo serena",
+     "listen": "A motet that Petrucci's presses carried across Europe."
+    }
+   },
+   {
+    "title": "Clefs",
+    "text": "A clef fixes the pitches of the staff. The treble clef marks G, the bass clef F, and the movable C clef middle C; violas read the alto clef, and cellos, bassoons and trombones use the tenor clef for high passages. Leipzig, home of Breitkopf, a music publisher founded in 1719, became a capital of music printing.",
+    "place": "Leipzig",
+    "at": [
+     12.3731,
+     51.3397
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "inst-viola",
+     "listen": "The viola reads mainly in the alto clef."
+    },
+    "term": "clef"
+   },
+   {
+    "title": "Key signatures",
+    "text": "The sharps or flats at the start of each staff, the key signature, tell the player the key. At Köthen in 1722 Bach completed the first book of The Well-Tempered Clavier, a prelude and fugue in every major and minor key, and so in every key signature from none to seven sharps or flats.",
+    "place": "Köthen",
+    "at": [
+     11.9706,
+     51.7517
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "bach",
+     "work": "Prelude and Fugue in C major (Well-Tempered Clavier, Book 1)",
+     "catalog": "BWV 846",
+     "movement": 1,
+     "listen": "C major: no sharps or flats."
+    },
+    "term": "key-signature"
+   },
+   {
+    "title": "Bars and time signatures",
+    "text": "During the seventeenth century regular bar lines and time signatures became standard. French court dances, like the minuets Lully wrote for Louis XIV at Versailles, needed a clear pulse: three beats to a bar for the minuet, shown by 3 or 3/4.",
+    "place": "Versailles",
+    "at": [
+     2.1204,
+     48.8049
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "form-minuet-trio",
+     "listen": "Count the three beats of each bar."
+    },
+    "term": "time-signature"
+   },
+   {
+    "title": "Italian words and the metronome",
+    "text": "Italian became the international language of the score: allegro, andante, crescendo, staccato. In 1815 Maelzel patented his metronome, and composers could now give exact tempos, as Beethoven did in Vienna from 1817; 'M.M.' on a score stands for Maelzel's Metronome.",
+    "place": "Vienna",
+    "at": [
+     16.3725,
+     48.2083
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "tempo-ladder",
+     "listen": "The same phrase at six different tempo marks."
+    },
+    "term": "allegro"
+   },
+   {
+    "title": "Figured bass",
+    "text": "Baroque composers often wrote only the bass line with numbers under it, a figured bass, and the keyboard player improvised the harmony. The practice appeared around 1600, in the first operas and oratorios; Cavalieri's Rappresentatione di Anima, et di Corpo, performed in Rome in 1600, was printed with figures.",
+    "place": "Rome",
+    "at": [
+     12.4964,
+     41.9028
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "basso-continuo",
+     "listen": "Cello and harpsichord realise a figured bass."
+    },
+    "term": "figured-bass"
+   },
+   {
+    "title": "The full score",
+    "text": "A full score aligns every part vertically: woodwinds at the top, then brass, percussion, harp and keyboards, soloists and voices, and strings at the bottom. Berlioz, whose Treatise on Instrumentation appeared in Paris in 1844, was one of the great masters of writing for the modern orchestra.",
+    "place": "Paris",
+    "at": [
+     2.3522,
+     48.8566
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "orchestra-families",
+     "listen": "Woodwinds, brass, percussion and strings, as they appear in a score."
+    },
+    "term": "score"
+   },
+   {
+    "title": "Beyond notes",
+    "text": "In the twentieth century some composers replaced traditional notes with instructions, graphics or chance. John Cage's 4′33″, first performed at Woodstock, New York, in 1952, has a score that simply tells the performer not to play for three movements: the sounds of the room become the music.",
+    "place": "Woodstock, New York",
+    "at": [
+     -74.1182,
+     42.0409
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "cage",
+     "work": "4′33″",
+     "listen": "Listen to whatever sounds surround you."
+    },
+    "term": "aleatory"
+   }
+  ],
+  "quiz": [
+   {
+    "level": 1,
+    "type": "choice",
+    "q": "How many lines are in a modern staff?",
+    "answer": "Five",
+    "wrong": [
+     "Four",
+     "Six",
+     "Three"
+    ],
+    "term": "staff"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "What were the earliest signs used to write down chant?",
+    "answer": "Neumes",
+    "wrong": [
+     "Breves",
+     "Clefs",
+     "Tablature"
+    ],
+    "term": "neumes"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "Who described a staff of lines around 1026?",
+    "answer": "Guido of Arezzo",
+    "wrong": [
+     "Philippe de Vitry",
+     "Ottaviano Petrucci",
+     "Boethius"
+    ],
+    "term": "staff"
+   },
+   {
+    "level": 1,
+    "type": "choice",
+    "q": "Which clef marks the note G?",
+    "answer": "Treble clef",
+    "wrong": [
+     "Bass clef",
+     "Alto clef",
+     "Tenor clef"
+    ],
+    "term": "clef"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "Which instrument reads mainly in the alto clef?",
+    "answer": "Viola",
+    "wrong": [
+     "Violin",
+     "Double bass",
+     "Trumpet"
+    ],
+    "term": "clef"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "Who printed the first polyphonic music from movable type, in Venice in 1501?",
+    "answer": "Ottaviano Petrucci",
+    "wrong": [
+     "Johannes Gutenberg",
+     "Pierre Attaingnant",
+     "Breitkopf"
+    ]
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "What does a key signature show?",
+    "answer": "The sharps or flats used throughout, and hence the key",
+    "wrong": [
+     "The number of beats in a bar",
+     "The tempo",
+     "The composer"
+    ],
+    "term": "key-signature"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "Bach's Well-Tempered Clavier contains preludes and fugues in how many keys?",
+    "answer": "All 24 major and minor keys",
+    "wrong": [
+     "12 major keys",
+     "8 church modes",
+     "Only the white-note keys"
+    ],
+    "term": "well-temperament"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "What does 'M.M.' stand for on a score?",
+    "answer": "Maelzel's Metronome",
+    "wrong": [
+     "Mezzo marcato",
+     "Moderato molto",
+     "Main melody"
+    ]
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "What is figured bass?",
+    "answer": "A bass line with numbers showing the harmonies to improvise",
+    "wrong": [
+     "A bass line written in tablature",
+     "A drawing in a graphic score",
+     "A bass solo"
+    ],
+    "term": "figured-bass"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "Which family is printed at the bottom of a modern full score?",
+    "answer": "Strings",
+    "wrong": [
+     "Woodwinds",
+     "Brass",
+     "Percussion"
+    ],
+    "term": "score"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "Where was Cage's 4′33″ first performed?",
+    "answer": "Woodstock, New York",
+    "wrong": [
+     "Darmstadt",
+     "Paris",
+     "San Francisco"
+    ],
+    "term": "aleatory"
+   },
+   {
+    "level": 2,
+    "type": "order",
+    "q": "Put these notation milestones in order.",
+    "things": [
+     {
+      "text": "Neumes",
+      "value": 900
+     },
+     {
+      "text": "Guido's staff",
+      "value": 1026
+     },
+     {
+      "text": "Ars nova notation",
+      "value": 1322
+     },
+     {
+      "text": "Petrucci's printing",
+      "value": 1501
+     }
+    ],
+    "term": "neumes"
+   }
+  ]
+ }
+]

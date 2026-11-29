@@ -1,0 +1,3898 @@
+[
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Which mode is this?",
+  "answer": "Dorian",
+  "wrong": [
+   "Aeolian",
+   "Phrygian",
+   "Mixolydian"
+  ],
+  "term": "dorian",
+  "example": {
+   "synth": "mode-dorian"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Which mode is this?",
+  "answer": "Phrygian",
+  "wrong": [
+   "Dorian",
+   "Aeolian",
+   "Locrian"
+  ],
+  "term": "phrygian",
+  "example": {
+   "synth": "mode-phrygian"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Which mode is this?",
+  "answer": "Lydian",
+  "wrong": [
+   "Ionian",
+   "Mixolydian",
+   "Dorian"
+  ],
+  "term": "lydian",
+  "example": {
+   "synth": "mode-lydian"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Which mode is this?",
+  "answer": "Mixolydian",
+  "wrong": [
+   "Ionian",
+   "Lydian",
+   "Dorian"
+  ],
+  "term": "mixolydian",
+  "example": {
+   "synth": "mode-mixolydian"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Which mode is this?",
+  "answer": "Aeolian (natural minor)",
+  "wrong": [
+   "Dorian",
+   "Phrygian",
+   "Locrian"
+  ],
+  "term": "aeolian",
+  "example": {
+   "synth": "mode-aeolian"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Which mode is this?",
+  "answer": "Locrian",
+  "wrong": [
+   "Phrygian",
+   "Aeolian",
+   "Dorian"
+  ],
+  "term": "locrian",
+  "example": {
+   "synth": "mode-locrian"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Which scale is this?",
+  "answer": "Major scale",
+  "wrong": [
+   "Natural minor",
+   "Harmonic minor",
+   "Whole-tone scale"
+  ],
+  "term": "ionian",
+  "example": {
+   "synth": "scale-major"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Which scale is this?",
+  "answer": "Natural minor scale",
+  "wrong": [
+   "Major scale",
+   "Harmonic minor",
+   "Melodic minor"
+  ],
+  "term": "aeolian",
+  "example": {
+   "synth": "scale-natural-minor"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Which scale is this?",
+  "answer": "Harmonic minor scale",
+  "wrong": [
+   "Natural minor",
+   "Melodic minor",
+   "Major scale"
+  ],
+  "term": "harmonic-minor",
+  "example": {
+   "synth": "scale-harmonic-minor"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Which scale is this?",
+  "answer": "Melodic minor scale",
+  "wrong": [
+   "Harmonic minor",
+   "Natural minor",
+   "Dorian mode"
+  ],
+  "term": "melodic-minor",
+  "example": {
+   "synth": "scale-melodic-minor"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Which scale is this?",
+  "answer": "Chromatic scale",
+  "wrong": [
+   "Whole-tone scale",
+   "Octatonic scale",
+   "Major scale"
+  ],
+  "term": "chromaticism",
+  "example": {
+   "synth": "scale-chromatic"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Which scale is this?",
+  "answer": "Whole-tone scale",
+  "wrong": [
+   "Chromatic scale",
+   "Pentatonic scale",
+   "Octatonic scale"
+  ],
+  "term": "whole-tone-scale",
+  "example": {
+   "synth": "scale-whole-tone"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Which scale is this?",
+  "answer": "Pentatonic scale",
+  "wrong": [
+   "Whole-tone scale",
+   "Major scale",
+   "Chromatic scale"
+  ],
+  "term": "pentatonic-scale",
+  "example": {
+   "synth": "scale-pentatonic"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Which harmonic device do you hear?",
+  "answer": "Suspensions resolving downward (4–3)",
+  "wrong": [
+   "Parallel fifths",
+   "A Neapolitan chord",
+   "A pedal point"
+  ],
+  "term": "suspension",
+  "example": {
+   "synth": "suspension"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What happens in the bass?",
+  "answer": "One note is held while the chords above change (pedal point)",
+  "wrong": [
+   "The bass walks up and down by step",
+   "The bass repeats a four-bar pattern",
+   "The bass is silent"
+  ],
+  "term": "pedal-point",
+  "example": {
+   "synth": "pedal-point"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What do you hear?",
+  "answer": "A pattern repeated step by step lower (a sequence)",
+  "wrong": [
+   "A melody played backwards",
+   "A melody inverted",
+   "A canon at the octave"
+  ],
+  "term": "sequence",
+  "example": {
+   "synth": "sequence"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Where does this C major passage end up?",
+  "answer": "In G major, the dominant",
+  "wrong": [
+   "In F major, the subdominant",
+   "In C minor",
+   "In A-flat major"
+  ],
+  "term": "modulation",
+  "example": {
+   "synth": "modulation-dominant"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Where does this C major passage end up?",
+  "answer": "In A minor, the relative minor",
+  "wrong": [
+   "In C minor, the parallel minor",
+   "In G major",
+   "In E major"
+  ],
+  "term": "relative-key",
+  "example": {
+   "synth": "modulation-relative"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What do the chords in this example follow?",
+  "answer": "The circle of fifths",
+  "wrong": [
+   "A chromatic scale",
+   "A whole-tone scale",
+   "A pedal point"
+  ],
+  "term": "circle-of-fifths",
+  "example": {
+   "synth": "circle-of-fifths"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What kind of bass line do you hear?",
+  "answer": "A walking bass moving steadily by step",
+  "wrong": [
+   "An Alberti bass",
+   "A sustained drone",
+   "A ground bass in long notes"
+  ],
+  "term": "passing-note",
+  "example": {
+   "synth": "walking-bass"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What do you hear in the bass?",
+  "answer": "A repeating bass pattern under changing upper parts (ground bass)",
+  "wrong": [
+   "A walking bass",
+   "A single held note",
+   "An Alberti bass"
+  ],
+  "term": "ground-bass",
+  "example": {
+   "synth": "ground-bass"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Which Baroque texture is this: a violin over cello and harpsichord realising a figured bass?",
+  "answer": "Basso continuo",
+  "wrong": [
+   "String quartet",
+   "Concerto grosso tutti",
+   "Klangfarbenmelodie"
+  ],
+  "term": "basso-continuo",
+  "example": {
+   "synth": "basso-continuo"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What melodic device do you hear?",
+  "answer": "An appoggiatura: a leaning note resolving by step",
+  "wrong": [
+   "A trill",
+   "An acciaccatura",
+   "A glissando"
+  ],
+  "term": "appoggiatura",
+  "example": {
+   "synth": "appoggiatura"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What is the difference between the two chant melodies?",
+  "answer": "The first is Dorian, the second Phrygian",
+  "wrong": [
+   "The first is major, the second minor",
+   "The first is Lydian, the second Mixolydian",
+   "They are in the same mode"
+  ],
+  "term": "church-modes",
+  "example": {
+   "synth": "gregorian-modes"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "truefalse",
+  "q": "This interval is a perfect fifth.",
+  "answer": false,
+  "note": "It is a perfect fourth.",
+  "term": "interval",
+  "example": {
+   "synth": "interval-perfect-4th"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "truefalse",
+  "q": "This interval is a tritone.",
+  "answer": true,
+  "term": "tritone",
+  "example": {
+   "synth": "interval-tritone"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "truefalse",
+  "q": "This chord is augmented.",
+  "answer": false,
+  "note": "It is diminished: two minor thirds.",
+  "term": "triad",
+  "example": {
+   "synth": "chord-diminished"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "truefalse",
+  "q": "This phrase ends with a perfect cadence.",
+  "answer": false,
+  "note": "It ends on the dominant: an imperfect cadence.",
+  "term": "imperfect-cadence",
+  "example": {
+   "synth": "cadence-imperfect"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "truefalse",
+  "q": "This scale has no semitones.",
+  "answer": true,
+  "note": "It is the whole-tone scale.",
+  "term": "whole-tone-scale",
+  "example": {
+   "synth": "scale-whole-tone"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "truefalse",
+  "q": "This mode has a raised fourth degree compared with major.",
+  "answer": true,
+  "note": "It is the Lydian mode.",
+  "term": "lydian",
+  "example": {
+   "synth": "mode-lydian"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "truefalse",
+  "q": "This phrase ends with an interrupted cadence.",
+  "answer": true,
+  "note": "The dominant moves to the submediant instead of the tonic.",
+  "term": "interrupted-cadence",
+  "example": {
+   "synth": "cadence-interrupted"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "This minor scale has an augmented second near the top. Which is it?",
+  "answer": "Harmonic minor",
+  "wrong": [
+   "Natural minor",
+   "Melodic minor (ascending)",
+   "Dorian"
+  ],
+  "term": "harmonic-minor",
+  "example": {
+   "synth": "scale-harmonic-minor"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "How many different notes per octave does this scale use?",
+  "answer": "Five",
+  "wrong": [
+   "Six",
+   "Seven",
+   "Eight"
+  ],
+  "term": "pentatonic-scale",
+  "example": {
+   "synth": "scale-pentatonic"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "How many different notes does this scale use before reaching the octave?",
+  "answer": "Twelve",
+  "wrong": [
+   "Seven",
+   "Eight",
+   "Six"
+  ],
+  "term": "chromaticism",
+  "example": {
+   "synth": "scale-chromatic"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "truefalse",
+  "q": "This chord contains a tritone.",
+  "answer": true,
+  "note": "The third and seventh of a dominant seventh are a tritone apart.",
+  "term": "tritone",
+  "example": {
+   "synth": "chord-dominant-7th"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "truefalse",
+  "q": "This chord is a major seventh chord.",
+  "answer": false,
+  "note": "It is a dominant seventh: the seventh is minor.",
+  "term": "seventh-chord",
+  "example": {
+   "synth": "chord-dominant-7th"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "truefalse",
+  "q": "The two notes of this interval have the same letter name.",
+  "answer": true,
+  "note": "It is an octave.",
+  "term": "interval",
+  "example": {
+   "synth": "interval-octave"
+  }
+ },
+ {
+  "quiz": "ear-3",
+  "level": 3,
+  "type": "choice",
+  "q": "Which chromatic chord opens this progression before V and i?",
+  "answer": "Neapolitan sixth",
+  "wrong": [
+   "Italian sixth",
+   "German sixth",
+   "Diminished seventh"
+  ],
+  "term": "neapolitan-sixth",
+  "example": {
+   "synth": "chord-neapolitan"
+  }
+ },
+ {
+  "quiz": "ear-3",
+  "level": 3,
+  "type": "choice",
+  "q": "Which family of chords resolves outward to V in this example?",
+  "answer": "Augmented sixth chords",
+  "wrong": [
+   "Neapolitan chords",
+   "Diminished sevenths",
+   "Secondary dominants"
+  ],
+  "term": "augmented-sixth",
+  "example": {
+   "synth": "chord-augmented-6th"
+  }
+ },
+ {
+  "quiz": "ear-3",
+  "level": 3,
+  "type": "choice",
+  "q": "Which famous chord is this?",
+  "answer": "The Tristan chord",
+  "wrong": [
+   "The Petrushka chord",
+   "The mystic chord",
+   "A Neapolitan sixth"
+  ],
+  "term": "tristan-chord",
+  "example": {
+   "synth": "chord-tristan"
+  }
+ },
+ {
+  "quiz": "ear-3",
+  "level": 3,
+  "type": "choice",
+  "q": "What do you hear in this chord?",
+  "answer": "Two major triads a tritone apart (C and F-sharp)",
+  "wrong": [
+   "A diminished seventh",
+   "A whole-tone cluster",
+   "A dominant ninth"
+  ],
+  "note": "The 'Petrushka chord'.",
+  "term": "polytonality",
+  "example": {
+   "synth": "chord-petrushka"
+  }
+ },
+ {
+  "quiz": "ear-3",
+  "level": 3,
+  "type": "choice",
+  "q": "What harmonic technique does this example use?",
+  "answer": "Polytonality: two keys at once",
+  "wrong": [
+   "Atonality",
+   "Modal mixture",
+   "A pedal point"
+  ],
+  "term": "polytonality",
+  "example": {
+   "synth": "polytonality"
+  }
+ },
+ {
+  "quiz": "ear-3",
+  "level": 3,
+  "type": "choice",
+  "q": "How would you describe the harmony of this phrase?",
+  "answer": "Atonal: no key centre",
+  "wrong": [
+   "Strictly diatonic",
+   "Pentatonic",
+   "Modal (Dorian)"
+  ],
+  "term": "atonality",
+  "example": {
+   "synth": "atonality"
+  }
+ },
+ {
+  "quiz": "ear-3",
+  "level": 3,
+  "type": "choice",
+  "q": "In what order are the row forms presented?",
+  "answer": "Prime, inversion, retrograde, retrograde inversion",
+  "wrong": [
+   "Prime, retrograde, inversion, transposition",
+   "Inversion, prime, retrograde inversion, retrograde",
+   "Retrograde, prime, inversion, retrograde inversion"
+  ],
+  "term": "twelve-tone-row",
+  "example": {
+   "synth": "twelve-tone-row"
+  }
+ },
+ {
+  "quiz": "ear-3",
+  "level": 3,
+  "type": "choice",
+  "q": "Which scale underlies this harmony?",
+  "answer": "Whole-tone scale",
+  "wrong": [
+   "Octatonic scale",
+   "Pentatonic scale",
+   "Harmonic minor"
+  ],
+  "term": "whole-tone-scale",
+  "example": {
+   "synth": "whole-tone-harmony"
+  }
+ },
+ {
+  "quiz": "ear-3",
+  "level": 3,
+  "type": "choice",
+  "q": "What harmonic technique do you hear?",
+  "answer": "Planing: chords moving in parallel",
+  "wrong": [
+   "Contrary motion counterpoint",
+   "A ground bass",
+   "Functional V–I cadences"
+  ],
+  "term": "parallel-fifths",
+  "example": {
+   "synth": "parallel-chords"
+  }
+ },
+ {
+  "quiz": "ear-3",
+  "level": 3,
+  "type": "choice",
+  "q": "What happens to the melody in this example?",
+  "answer": "It passes from instrument to instrument",
+  "wrong": [
+   "It is played backwards",
+   "It is played in two keys",
+   "It stays in one instrument with a crescendo"
+  ],
+  "term": "klangfarbenmelodie",
+  "example": {
+   "synth": "klangfarbenmelodie"
+  }
+ },
+ {
+  "quiz": "ear-3",
+  "level": 3,
+  "type": "choice",
+  "q": "Which medieval technique do you hear?",
+  "answer": "Hocket: notes shared out between voices",
+  "wrong": [
+   "Organum",
+   "Fauxbourdon",
+   "Isorhythm"
+  ],
+  "term": "hocket",
+  "example": {
+   "synth": "hocket"
+  }
+ },
+ {
+  "quiz": "ear-3",
+  "level": 3,
+  "type": "choice",
+  "q": "Which medieval texture is this?",
+  "answer": "Parallel organum",
+  "wrong": [
+   "Fauxbourdon",
+   "Hocket",
+   "Discant clausula"
+  ],
+  "term": "organum",
+  "example": {
+   "synth": "organum"
+  }
+ },
+ {
+  "quiz": "ear-3",
+  "level": 3,
+  "type": "choice",
+  "q": "Which fifteenth-century texture do you hear?",
+  "answer": "Fauxbourdon: parallel six-three chords",
+  "wrong": [
+   "Parallel organum in fifths",
+   "Hocket",
+   "Cori spezzati"
+  ],
+  "term": "fauxbourdon",
+  "example": {
+   "synth": "fauxbourdon"
+  }
+ },
+ {
+  "quiz": "ear-3",
+  "level": 3,
+  "type": "choice",
+  "q": "What technique underlies this polyphony?",
+  "answer": "A cantus firmus in long notes",
+  "wrong": [
+   "A twelve-tone row",
+   "An Alberti bass",
+   "A walking bass"
+  ],
+  "term": "cantus-firmus",
+  "example": {
+   "synth": "cantus-firmus"
+  }
+ },
+ {
+  "quiz": "ear-3",
+  "level": 3,
+  "type": "choice",
+  "q": "How does this passage change key?",
+  "answer": "Abruptly, up a semitone",
+  "wrong": [
+   "Through a pivot chord to the dominant",
+   "To the relative minor",
+   "Through a diminished seventh"
+  ],
+  "term": "modulation",
+  "example": {
+   "synth": "modulation-abrupt"
+  }
+ },
+ {
+  "quiz": "ear-3",
+  "level": 3,
+  "type": "choice",
+  "q": "What makes this modulation possible?",
+  "answer": "An enharmonically respelled diminished seventh",
+  "wrong": [
+   "A common tonic chord",
+   "A Picardy third",
+   "A plagal cadence"
+  ],
+  "term": "enharmonic",
+  "example": {
+   "synth": "modulation-enharmonic"
+  }
+ },
+ {
+  "quiz": "ear-3",
+  "level": 3,
+  "type": "choice",
+  "q": "What harmonic device do you hear?",
+  "answer": "Tonicization: a chord briefly made to sound like a tonic",
+  "wrong": [
+   "A full modulation to a remote key",
+   "A Phrygian cadence",
+   "A drone"
+  ],
+  "term": "tonicization",
+  "example": {
+   "synth": "tonicization"
+  }
+ },
+ {
+  "quiz": "ear-3",
+  "level": 3,
+  "type": "choice",
+  "q": "What do you hear in the inner voice?",
+  "answer": "A chromatic line moving by semitones",
+  "wrong": [
+   "A pedal point",
+   "An Alberti bass",
+   "A pentatonic melody"
+  ],
+  "term": "chromaticism",
+  "example": {
+   "synth": "chromaticism"
+  }
+ },
+ {
+  "quiz": "ear-3",
+  "level": 3,
+  "type": "choice",
+  "q": "Which rhythmic device do you hear?",
+  "answer": "Polyrhythm: three against two",
+  "wrong": [
+   "Hemiola within one line",
+   "Dotted rhythm",
+   "Syncopated ties"
+  ],
+  "term": "polyrhythm",
+  "example": {
+   "synth": "polyrhythm"
+  }
+ },
+ {
+  "quiz": "ear-3",
+  "level": 3,
+  "type": "choice",
+  "q": "What rhythmic shift do you hear?",
+  "answer": "Hemiola: triple time briefly felt in two",
+  "wrong": [
+   "Accelerando",
+   "Polyrhythm four against three",
+   "Rubato"
+  ],
+  "term": "hemiola",
+  "example": {
+   "synth": "hemiola"
+  }
+ },
+ {
+  "quiz": "ear-3",
+  "level": 3,
+  "type": "choice",
+  "q": "Which sonority is this?",
+  "answer": "A tone cluster",
+  "wrong": [
+   "A quartal chord",
+   "A whole-tone chord",
+   "A dominant seventh"
+  ],
+  "term": "cluster",
+  "example": {
+   "synth": "chord-cluster"
+  }
+ },
+ {
+  "quiz": "ear-3",
+  "level": 3,
+  "type": "choice",
+  "q": "How is this chord built?",
+  "answer": "From stacked fourths",
+  "wrong": [
+   "From stacked thirds",
+   "From adjacent semitones",
+   "From two triads a tritone apart"
+  ],
+  "term": "quartal-harmony",
+  "example": {
+   "synth": "chord-quartal"
+  }
+ },
+ {
+  "quiz": "ear-3",
+  "level": 3,
+  "type": "choice",
+  "q": "Which symmetrical scale is this?",
+  "answer": "Octatonic (alternating semitones and tones)",
+  "wrong": [
+   "Whole-tone",
+   "Chromatic",
+   "Harmonic minor"
+  ],
+  "term": "octatonic-scale",
+  "example": {
+   "synth": "scale-octatonic"
+  }
+ },
+ {
+  "quiz": "ear-3",
+  "level": 3,
+  "type": "choice",
+  "q": "In this fugue, what happens at this point?",
+  "answer": "Stretto: entries overlap",
+  "wrong": [
+   "The subject is heard alone",
+   "An episode without the subject",
+   "A final cadence"
+  ],
+  "term": "stretto",
+  "example": {
+   "synth": "form-fugue",
+   "start": 27,
+   "end": 33
+  }
+ },
+ {
+  "quiz": "ear-3",
+  "level": 3,
+  "type": "choice",
+  "q": "In this fugue, what is this passage?",
+  "answer": "An episode developing fragments in sequence",
+  "wrong": [
+   "The exposition",
+   "A stretto",
+   "The final entry over a pedal"
+  ],
+  "term": "episode",
+  "example": {
+   "synth": "form-fugue",
+   "start": 15,
+   "end": 21
+  }
+ },
+ {
+  "quiz": "ear-3",
+  "level": 3,
+  "type": "choice",
+  "q": "In which key does this middle entry of the fugue appear?",
+  "answer": "A minor, the relative minor",
+  "wrong": [
+   "G major, the dominant",
+   "F major, the subdominant",
+   "C minor, the parallel minor"
+  ],
+  "term": "fugue",
+  "example": {
+   "synth": "form-fugue",
+   "start": 21,
+   "end": 27
+  }
+ },
+ {
+  "quiz": "ear-3",
+  "level": 3,
+  "type": "choice",
+  "q": "The first theme returns here, but in F major. What is this?",
+  "answer": "A false recapitulation",
+  "wrong": [
+   "The true recapitulation",
+   "The second subject",
+   "The coda"
+  ],
+  "term": "false-recapitulation",
+  "example": {
+   "synth": "form-sonata",
+   "start": 47,
+   "end": 58
+  }
+ },
+ {
+  "quiz": "ear-3",
+  "level": 3,
+  "type": "choice",
+  "q": "What is the function of this passage near the end of the development?",
+  "answer": "Retransition: preparing the return of the tonic",
+  "wrong": [
+   "Transition to the second key",
+   "Closing theme",
+   "Codetta"
+  ],
+  "term": "retransition",
+  "example": {
+   "synth": "form-sonata",
+   "start": 53,
+   "end": 58
+  }
+ },
+ {
+  "quiz": "ear-3",
+  "level": 3,
+  "type": "choice",
+  "q": "In the recapitulation, in which key does the second theme now appear?",
+  "answer": "C major, the tonic",
+  "wrong": [
+   "G major, the dominant",
+   "F major",
+   "A minor"
+  ],
+  "term": "recapitulation",
+  "example": {
+   "synth": "form-sonata",
+   "start": 72,
+   "end": 82
+  }
+ },
+ {
+  "quiz": "ear-3",
+  "level": 3,
+  "type": "choice",
+  "q": "In which key is this ritornello statement?",
+  "answer": "A minor",
+  "wrong": [
+   "C major",
+   "G major",
+   "F major"
+  ],
+  "term": "ritornello",
+  "example": {
+   "synth": "form-ritornello",
+   "start": 32,
+   "end": 38
+  }
+ },
+ {
+  "quiz": "ear-3",
+  "level": 3,
+  "type": "choice",
+  "q": "What orchestral effect of the Mannheim school do you hear?",
+  "answer": "A rapidly rising arpeggio (Mannheim rocket)",
+  "wrong": [
+   "A long crescendo over a pedal",
+   "A string tremolo",
+   "A sudden general pause"
+  ],
+  "term": "crescendo",
+  "example": {
+   "synth": "mannheim-rocket"
+  }
+ },
+ {
+  "quiz": "ear-3",
+  "level": 3,
+  "type": "choice",
+  "q": "What has happened to the motif in this example?",
+  "answer": "It is played upside down (inversion)",
+  "wrong": [
+   "It is played backwards",
+   "It is played in longer notes",
+   "It is played in another key only"
+  ],
+  "term": "inversion",
+  "example": {
+   "synth": "inversion"
+  }
+ },
+ {
+  "quiz": "ear-3",
+  "level": 3,
+  "type": "choice",
+  "q": "What has happened to the motif here?",
+  "answer": "It is played in longer note values (augmentation)",
+  "wrong": [
+   "It is played in shorter notes",
+   "It is played upside down",
+   "It is played backwards"
+  ],
+  "term": "augmentation",
+  "example": {
+   "synth": "augmentation"
+  }
+ },
+ {
+  "quiz": "ear-3",
+  "level": 3,
+  "type": "choice",
+  "q": "What has happened to the motif here?",
+  "answer": "It is played in shorter note values (diminution)",
+  "wrong": [
+   "It is played in longer notes",
+   "It is inverted",
+   "It is fragmented into a sequence"
+  ],
+  "term": "diminution",
+  "example": {
+   "synth": "diminution"
+  }
+ },
+ {
+  "quiz": "ear-3",
+  "level": 3,
+  "type": "choice",
+  "q": "What happens to the motif in this example?",
+  "answer": "It is fragmented and transformed (development)",
+  "wrong": [
+   "It is repeated unchanged",
+   "It is played in canon",
+   "It becomes a drone"
+  ],
+  "term": "development",
+  "example": {
+   "synth": "motif-development"
+  }
+ },
+ {
+  "quiz": "ear-3",
+  "level": 3,
+  "type": "truefalse",
+  "q": "This example ends with a plagal cadence.",
+  "answer": false,
+  "note": "The bass falls a semitone to the dominant: a Phrygian cadence.",
+  "term": "phrygian-cadence",
+  "example": {
+   "synth": "cadence-phrygian"
+  }
+ },
+ {
+  "quiz": "forms",
+  "level": 1,
+  "type": "choice",
+  "q": "Which form has two sections, A and B, each usually repeated?",
+  "answer": "Binary form",
+  "wrong": [
+   "Ternary form",
+   "Rondo",
+   "Sonata form"
+  ],
+  "term": "binary",
+  "example": {
+   "synth": "form-binary"
+  }
+ },
+ {
+  "quiz": "forms",
+  "level": 1,
+  "type": "choice",
+  "q": "Which form follows the pattern ABA?",
+  "answer": "Ternary form",
+  "wrong": [
+   "Binary form",
+   "Rondo",
+   "Strophic form"
+  ],
+  "term": "ternary",
+  "example": {
+   "synth": "form-ternary"
+  }
+ },
+ {
+  "quiz": "forms",
+  "level": 1,
+  "type": "choice",
+  "q": "Which form follows the pattern ABACA?",
+  "answer": "Rondo",
+  "wrong": [
+   "Ternary form",
+   "Binary form",
+   "Theme and variations"
+  ],
+  "term": "rondo",
+  "example": {
+   "synth": "form-rondo"
+  }
+ },
+ {
+  "quiz": "forms",
+  "level": 1,
+  "type": "choice",
+  "q": "What are the three main sections of sonata form?",
+  "answer": "Exposition, development, recapitulation",
+  "wrong": [
+   "Introduction, aria, coda",
+   "Subject, answer, episode",
+   "Minuet, trio, minuet"
+  ],
+  "term": "sonata-form"
+ },
+ {
+  "quiz": "forms",
+  "level": 2,
+  "type": "choice",
+  "q": "In a major-key sonata-form exposition, which key does the second subject usually use?",
+  "answer": "The dominant",
+  "wrong": [
+   "The subdominant",
+   "The parallel minor",
+   "The tonic"
+  ],
+  "term": "second-subject"
+ },
+ {
+  "quiz": "forms",
+  "level": 2,
+  "type": "choice",
+  "q": "In a minor-key sonata-form exposition, which key does the second subject usually use?",
+  "answer": "The relative major",
+  "wrong": [
+   "The dominant minor",
+   "The parallel major",
+   "The subdominant"
+  ],
+  "note": "Beethoven's Fifth moves from C minor to E-flat major.",
+  "term": "second-subject"
+ },
+ {
+  "quiz": "forms",
+  "level": 2,
+  "type": "choice",
+  "q": "In the recapitulation, in which key does the second subject return?",
+  "answer": "The tonic",
+  "wrong": [
+   "The dominant",
+   "The relative minor",
+   "A new, remote key"
+  ],
+  "term": "recapitulation"
+ },
+ {
+  "quiz": "forms",
+  "level": 2,
+  "type": "choice",
+  "q": "Which passage in the exposition usually modulates from the first to the second key?",
+  "answer": "The transition",
+  "wrong": [
+   "The coda",
+   "The closing theme",
+   "The retransition"
+  ],
+  "term": "transition"
+ },
+ {
+  "quiz": "forms",
+  "level": 2,
+  "type": "choice",
+  "q": "Which section of sonata form works themes through different keys?",
+  "answer": "The development",
+  "wrong": [
+   "The exposition",
+   "The recapitulation",
+   "The introduction"
+  ],
+  "term": "development"
+ },
+ {
+  "quiz": "forms",
+  "level": 2,
+  "type": "choice",
+  "q": "Who gave sonata form its name and textbook description in 1845?",
+  "answer": "Adolf Bernhard Marx",
+  "wrong": [
+   "Joseph Haydn",
+   "Carl Czerny",
+   "Heinrich Schenker"
+  ],
+  "term": "sonata-form"
+ },
+ {
+  "quiz": "forms",
+  "level": 1,
+  "type": "choice",
+  "q": "What is the overall shape of a minuet and trio?",
+  "answer": "Minuet, trio, minuet again",
+  "wrong": [
+   "Minuet, trio, coda",
+   "Trio, minuet, trio",
+   "Minuet, minuet, trio"
+  ],
+  "term": "minuet-and-trio",
+  "example": {
+   "synth": "form-minuet-trio"
+  }
+ },
+ {
+  "quiz": "forms",
+  "level": 2,
+  "type": "choice",
+  "q": "Which composer established the scherzo in place of the minuet?",
+  "answer": "Beethoven",
+  "wrong": [
+   "Bach",
+   "Vivaldi",
+   "Handel"
+  ],
+  "term": "scherzo"
+ },
+ {
+  "quiz": "forms",
+  "level": 1,
+  "type": "choice",
+  "q": "Schubert's Erlkönig, with new music for each part of the story, is...",
+  "answer": "Through-composed",
+  "wrong": [
+   "Strophic",
+   "In rondo form",
+   "In binary form"
+  ],
+  "term": "through-composed"
+ },
+ {
+  "quiz": "forms",
+  "level": 1,
+  "type": "choice",
+  "q": "A song in which every verse has the same music is...",
+  "answer": "Strophic",
+  "wrong": [
+   "Through-composed",
+   "Ternary",
+   "Cyclic"
+  ],
+  "term": "strophic",
+  "example": {
+   "synth": "form-strophic"
+  }
+ },
+ {
+  "quiz": "forms",
+  "level": 2,
+  "type": "choice",
+  "q": "Dido's lament 'When I am laid in earth' is built over a...",
+  "answer": "Ground bass",
+  "wrong": [
+   "Twelve-tone row",
+   "Walking bass",
+   "Alberti bass"
+  ],
+  "term": "ground-bass"
+ },
+ {
+  "quiz": "forms",
+  "level": 2,
+  "type": "choice",
+  "q": "Who wrote the Passacaglia and Fugue in C minor for organ, BWV 582?",
+  "answer": "Johann Sebastian Bach",
+  "wrong": [
+   "Dieterich Buxtehude",
+   "George Frideric Handel",
+   "Johann Pachelbel"
+  ],
+  "term": "passacaglia"
+ },
+ {
+  "quiz": "forms",
+  "level": 2,
+  "type": "choice",
+  "q": "The great Chaconne for solo violin ends which work?",
+  "answer": "Bach's Partita No. 2 in D minor",
+  "wrong": [
+   "Bach's Sonata No. 1 in G minor",
+   "Vivaldi's Four Seasons",
+   "Corelli's La Folia"
+  ],
+  "term": "chaconne"
+ },
+ {
+  "quiz": "forms",
+  "level": 2,
+  "type": "choice",
+  "q": "Which composer introduced the idée fixe?",
+  "answer": "Hector Berlioz",
+  "wrong": [
+   "Franz Liszt",
+   "Richard Wagner",
+   "César Franck"
+  ],
+  "note": "In the Symphonie fantastique, 1830.",
+  "term": "idee-fixe"
+ },
+ {
+  "quiz": "forms",
+  "level": 2,
+  "type": "choice",
+  "q": "Whose music dramas are built on leitmotifs?",
+  "answer": "Richard Wagner",
+  "wrong": [
+   "Giuseppe Verdi",
+   "Gioachino Rossini",
+   "Christoph Willibald Gluck"
+  ],
+  "term": "leitmotif"
+ },
+ {
+  "quiz": "forms",
+  "level": 3,
+  "type": "choice",
+  "q": "Which composer made thematic transformation his central technique?",
+  "answer": "Franz Liszt",
+  "wrong": [
+   "Johannes Brahms",
+   "Joseph Haydn",
+   "Antonio Vivaldi"
+  ],
+  "term": "thematic-transformation"
+ },
+ {
+  "quiz": "forms",
+  "level": 3,
+  "type": "choice",
+  "q": "Which composer made cyclic form a guiding principle in works such as his Symphony in D minor?",
+  "answer": "César Franck",
+  "wrong": [
+   "Felix Mendelssohn",
+   "Antonín Dvořák",
+   "Gioachino Rossini"
+  ],
+  "term": "cyclic-form"
+ },
+ {
+  "quiz": "forms",
+  "level": 3,
+  "type": "choice",
+  "q": "Which composer favoured arch form (ABCBA) in his Fourth and Fifth String Quartets?",
+  "answer": "Béla Bartók",
+  "wrong": [
+   "Dmitri Shostakovich",
+   "Ludwig van Beethoven",
+   "Claude Debussy"
+  ],
+  "term": "arch-form"
+ },
+ {
+  "quiz": "forms",
+  "level": 3,
+  "type": "choice",
+  "q": "In which genre is a double exposition normal?",
+  "answer": "The Classical concerto",
+  "wrong": [
+   "The string quartet",
+   "The piano sonata",
+   "The fugue"
+  ],
+  "term": "double-exposition"
+ },
+ {
+  "quiz": "forms",
+  "level": 2,
+  "type": "choice",
+  "q": "Which form alternates a recurring tutti with solo episodes in different keys?",
+  "answer": "Ritornello form",
+  "wrong": [
+   "Rondo",
+   "Binary form",
+   "Strophic form"
+  ],
+  "term": "ritornello",
+  "example": {
+   "synth": "form-ritornello"
+  }
+ },
+ {
+  "quiz": "forms",
+  "level": 1,
+  "type": "choice",
+  "q": "Mozart's K. 265 is a set of variations on which tune?",
+  "answer": "'Ah vous dirai-je, Maman' (Twinkle, Twinkle)",
+  "wrong": [
+   "'God Save the King'",
+   "'La Folia'",
+   "'Frère Jacques'"
+  ],
+  "term": "theme-and-variations"
+ },
+ {
+  "quiz": "forms",
+  "level": 2,
+  "type": "choice",
+  "q": "At which interval does the answer normally enter in a fugue?",
+  "answer": "The fifth",
+  "wrong": [
+   "The octave",
+   "The third",
+   "The second"
+  ],
+  "term": "answer"
+ },
+ {
+  "quiz": "forms",
+  "level": 1,
+  "type": "choice",
+  "q": "Which form do you hear?",
+  "answer": "Theme and variations",
+  "wrong": [
+   "Rondo",
+   "Binary form",
+   "Sonata form"
+  ],
+  "note": "Theme, ornamented variation, minor variation, triplet variation.",
+  "term": "theme-and-variations",
+  "example": {
+   "synth": "form-variations"
+  }
+ },
+ {
+  "quiz": "forms",
+  "level": 2,
+  "type": "choice",
+  "q": "Which form do you hear?",
+  "answer": "Fugue",
+  "wrong": [
+   "Canon",
+   "Rondo",
+   "Theme and variations"
+  ],
+  "term": "fugue",
+  "example": {
+   "synth": "form-fugue"
+  }
+ },
+ {
+  "quiz": "forms",
+  "level": 2,
+  "type": "choice",
+  "q": "Which form is this song?",
+  "answer": "Through-composed",
+  "wrong": [
+   "Strophic",
+   "Rondo",
+   "Binary"
+  ],
+  "term": "through-composed",
+  "example": {
+   "synth": "form-through-composed"
+  }
+ },
+ {
+  "quiz": "forms",
+  "level": 2,
+  "type": "choice",
+  "q": "Which part of the sonata form is this?",
+  "answer": "The exposition",
+  "wrong": [
+   "The development",
+   "The recapitulation",
+   "The coda"
+  ],
+  "term": "exposition",
+  "example": {
+   "synth": "form-sonata",
+   "start": 0,
+   "end": 33
+  }
+ },
+ {
+  "quiz": "forms",
+  "level": 2,
+  "type": "choice",
+  "q": "Which part of the sonata form is this?",
+  "answer": "The development",
+  "wrong": [
+   "The exposition",
+   "The coda",
+   "The introduction"
+  ],
+  "term": "development",
+  "example": {
+   "synth": "form-sonata",
+   "start": 33,
+   "end": 47
+  }
+ },
+ {
+  "quiz": "forms",
+  "level": 2,
+  "type": "choice",
+  "q": "Which part of the sonata form is this?",
+  "answer": "The coda",
+  "wrong": [
+   "The development",
+   "The transition",
+   "The exposition"
+  ],
+  "term": "coda",
+  "example": {
+   "synth": "form-sonata",
+   "start": 82
+  }
+ },
+ {
+  "quiz": "forms",
+  "level": 2,
+  "type": "choice",
+  "q": "Which section of the rondo is this?",
+  "answer": "The second episode, C",
+  "wrong": [
+   "The refrain, A",
+   "The first episode, B",
+   "The coda"
+  ],
+  "term": "episode",
+  "example": {
+   "synth": "form-rondo",
+   "start": 27,
+   "end": 36
+  }
+ },
+ {
+  "quiz": "forms",
+  "level": 2,
+  "type": "choice",
+  "q": "How has the theme changed in this variation?",
+  "answer": "It is in the minor",
+  "wrong": [
+   "It is in triplets",
+   "It is played backwards",
+   "It is unchanged"
+  ],
+  "term": "theme-and-variations",
+  "example": {
+   "synth": "form-variations",
+   "start": 24,
+   "end": 36
+  }
+ },
+ {
+  "quiz": "forms",
+  "level": 2,
+  "type": "choice",
+  "q": "Which section of the minuet and trio is this?",
+  "answer": "The trio",
+  "wrong": [
+   "The minuet",
+   "The coda",
+   "The introduction"
+  ],
+  "term": "trio",
+  "example": {
+   "synth": "form-minuet-trio",
+   "start": 20,
+   "end": 40
+  }
+ },
+ {
+  "quiz": "forms",
+  "level": 2,
+  "type": "truefalse",
+  "q": "In rounded binary form, the opening material returns at the end of the second section.",
+  "answer": true,
+  "term": "rounded-binary"
+ },
+ {
+  "quiz": "forms",
+  "level": 1,
+  "type": "truefalse",
+  "q": "A da capo aria follows the pattern ABA.",
+  "answer": true,
+  "term": "da-capo-aria"
+ },
+ {
+  "quiz": "forms",
+  "level": 2,
+  "type": "truefalse",
+  "q": "In a Classical exposition, the second subject is always in the tonic.",
+  "answer": false,
+  "note": "It is in a contrasting key, usually the dominant or relative major.",
+  "term": "second-subject"
+ },
+ {
+  "quiz": "forms",
+  "level": 1,
+  "type": "order",
+  "q": "Put the sections of a sonata-form movement in order.",
+  "things": [
+   {
+    "text": "Exposition",
+    "value": 1
+   },
+   {
+    "text": "Development",
+    "value": 2
+   },
+   {
+    "text": "Recapitulation",
+    "value": 3
+   },
+   {
+    "text": "Coda",
+    "value": 4
+   }
+  ],
+  "term": "sonata-form"
+ },
+ {
+  "quiz": "forms",
+  "level": 2,
+  "type": "order",
+  "q": "Put these events of the form-sonata example in time order.",
+  "things": [
+   {
+    "text": "Second theme in G",
+    "value": 1
+   },
+   {
+    "text": "Development begins",
+    "value": 2
+   },
+   {
+    "text": "False recapitulation in F",
+    "value": 3
+   },
+   {
+    "text": "Second theme returns in C",
+    "value": 4
+   }
+  ],
+  "term": "sonata-form"
+ },
+ {
+  "quiz": "forms",
+  "level": 2,
+  "type": "order",
+  "q": "Put these sections of a fugue in their usual order.",
+  "things": [
+   {
+    "text": "Subject alone",
+    "value": 1
+   },
+   {
+    "text": "Answer at the fifth",
+    "value": 2
+   },
+   {
+    "text": "Episode",
+    "value": 3
+   },
+   {
+    "text": "Final entry in the tonic",
+    "value": 4
+   }
+  ],
+  "term": "fugue"
+ },
+ {
+  "quiz": "keys",
+  "level": 2,
+  "type": "choice",
+  "q": "How many sharps are in the key signature of G major?",
+  "answer": "1",
+  "wrong": [
+   "2",
+   "0",
+   "3"
+  ],
+  "note": "F-sharp.",
+  "term": "key-g-major"
+ },
+ {
+  "quiz": "keys",
+  "level": 2,
+  "type": "choice",
+  "q": "How many sharps are in the key signature of D major?",
+  "answer": "2",
+  "wrong": [
+   "1",
+   "3",
+   "4"
+  ],
+  "note": "F-sharp and C-sharp.",
+  "term": "key-d-major"
+ },
+ {
+  "quiz": "keys",
+  "level": 2,
+  "type": "choice",
+  "q": "How many sharps are in the key signature of A major?",
+  "answer": "3",
+  "wrong": [
+   "2",
+   "4",
+   "5"
+  ],
+  "term": "key-a-major"
+ },
+ {
+  "quiz": "keys",
+  "level": 2,
+  "type": "choice",
+  "q": "How many sharps are in the key signature of E major?",
+  "answer": "4",
+  "wrong": [
+   "3",
+   "5",
+   "2"
+  ],
+  "term": "key-e-major"
+ },
+ {
+  "quiz": "keys",
+  "level": 3,
+  "type": "choice",
+  "q": "How many sharps are in the key signature of B major?",
+  "answer": "5",
+  "wrong": [
+   "4",
+   "6",
+   "3"
+  ],
+  "term": "key-b-major"
+ },
+ {
+  "quiz": "keys",
+  "level": 2,
+  "type": "choice",
+  "q": "How many flats are in the key signature of F major?",
+  "answer": "1",
+  "wrong": [
+   "2",
+   "0",
+   "3"
+  ],
+  "note": "B-flat.",
+  "term": "key-f-major"
+ },
+ {
+  "quiz": "keys",
+  "level": 2,
+  "type": "choice",
+  "q": "How many flats are in the key signature of B-flat major?",
+  "answer": "2",
+  "wrong": [
+   "1",
+   "3",
+   "4"
+  ],
+  "term": "key-b-flat-major"
+ },
+ {
+  "quiz": "keys",
+  "level": 2,
+  "type": "choice",
+  "q": "How many flats are in the key signature of E-flat major?",
+  "answer": "3",
+  "wrong": [
+   "2",
+   "4",
+   "1"
+  ],
+  "term": "key-e-flat-major"
+ },
+ {
+  "quiz": "keys",
+  "level": 2,
+  "type": "choice",
+  "q": "How many flats are in the key signature of A-flat major?",
+  "answer": "4",
+  "wrong": [
+   "3",
+   "5",
+   "2"
+  ],
+  "term": "key-a-flat-major"
+ },
+ {
+  "quiz": "keys",
+  "level": 3,
+  "type": "choice",
+  "q": "How many flats are in the key signature of D-flat major?",
+  "answer": "5",
+  "wrong": [
+   "4",
+   "6",
+   "3"
+  ],
+  "term": "key-d-flat-major"
+ },
+ {
+  "quiz": "keys",
+  "level": 2,
+  "type": "choice",
+  "q": "Which key signature does B minor have?",
+  "answer": "2 sharps",
+  "wrong": [
+   "2 flats",
+   "3 sharps",
+   "No sharps or flats"
+  ],
+  "note": "B minor is the relative of D major.",
+  "term": "key-b-minor"
+ },
+ {
+  "quiz": "keys",
+  "level": 2,
+  "type": "choice",
+  "q": "Which key signature does C minor have?",
+  "answer": "3 flats",
+  "wrong": [
+   "3 sharps",
+   "2 flats",
+   "No sharps or flats"
+  ],
+  "term": "key-c-minor"
+ },
+ {
+  "quiz": "keys",
+  "level": 2,
+  "type": "choice",
+  "q": "Which key signature does G minor have?",
+  "answer": "2 flats",
+  "wrong": [
+   "1 flat",
+   "2 sharps",
+   "3 flats"
+  ],
+  "term": "key-g-minor"
+ },
+ {
+  "quiz": "keys",
+  "level": 1,
+  "type": "choice",
+  "q": "Which major key has no sharps or flats?",
+  "answer": "C major",
+  "wrong": [
+   "G major",
+   "F major",
+   "A major"
+  ],
+  "term": "key-c-major"
+ },
+ {
+  "quiz": "keys",
+  "level": 2,
+  "type": "choice",
+  "q": "What is the relative minor of C major?",
+  "answer": "A minor",
+  "wrong": [
+   "C minor",
+   "E minor",
+   "D minor"
+  ],
+  "term": "relative-key"
+ },
+ {
+  "quiz": "keys",
+  "level": 2,
+  "type": "choice",
+  "q": "What is the relative minor of F major?",
+  "answer": "D minor",
+  "wrong": [
+   "F minor",
+   "A minor",
+   "C minor"
+  ],
+  "term": "key-f-major"
+ },
+ {
+  "quiz": "keys",
+  "level": 2,
+  "type": "choice",
+  "q": "What is the relative major of E minor?",
+  "answer": "G major",
+  "wrong": [
+   "E major",
+   "C major",
+   "D major"
+  ],
+  "term": "key-e-minor"
+ },
+ {
+  "quiz": "keys",
+  "level": 2,
+  "type": "choice",
+  "q": "What is the relative major of C minor?",
+  "answer": "E-flat major",
+  "wrong": [
+   "C major",
+   "A-flat major",
+   "G major"
+  ],
+  "term": "key-c-minor"
+ },
+ {
+  "quiz": "keys",
+  "level": 2,
+  "type": "choice",
+  "q": "What is the relative minor of D major?",
+  "answer": "B minor",
+  "wrong": [
+   "D minor",
+   "F-sharp minor",
+   "E minor"
+  ],
+  "term": "key-d-major"
+ },
+ {
+  "quiz": "keys",
+  "level": 2,
+  "type": "choice",
+  "q": "What is the parallel minor of A major?",
+  "answer": "A minor",
+  "wrong": [
+   "F-sharp minor",
+   "C-sharp minor",
+   "E minor"
+  ],
+  "term": "parallel-key"
+ },
+ {
+  "quiz": "keys",
+  "level": 2,
+  "type": "choice",
+  "q": "In what order are sharps added to key signatures?",
+  "answer": "F, C, G, D, A, E, B",
+  "wrong": [
+   "B, E, A, D, G, C, F",
+   "C, G, D, A, E, B, F",
+   "F, G, A, B, C, D, E"
+  ],
+  "term": "key-signature"
+ },
+ {
+  "quiz": "keys",
+  "level": 2,
+  "type": "choice",
+  "q": "In what order are flats added to key signatures?",
+  "answer": "B, E, A, D, G, C, F",
+  "wrong": [
+   "F, C, G, D, A, E, B",
+   "B, A, G, F, E, D, C",
+   "E, B, A, D, G, C, F"
+  ],
+  "term": "key-signature"
+ },
+ {
+  "quiz": "keys",
+  "level": 3,
+  "type": "choice",
+  "q": "Which key is the enharmonic equivalent of F-sharp major?",
+  "answer": "G-flat major",
+  "wrong": [
+   "G major",
+   "E-sharp major",
+   "F major"
+  ],
+  "term": "key-f-sharp-major"
+ },
+ {
+  "quiz": "keys",
+  "level": 2,
+  "type": "choice",
+  "q": "Going clockwise round the circle of fifths, which key follows D major?",
+  "answer": "A major",
+  "wrong": [
+   "G major",
+   "E major",
+   "B-flat major"
+  ],
+  "term": "circle-of-fifths"
+ },
+ {
+  "quiz": "keys",
+  "level": 1,
+  "type": "choice",
+  "q": "In which key is Beethoven's Fifth Symphony?",
+  "answer": "C minor",
+  "wrong": [
+   "C major",
+   "E-flat major",
+   "G minor"
+  ],
+  "term": "key-c-minor"
+ },
+ {
+  "quiz": "keys",
+  "level": 1,
+  "type": "choice",
+  "q": "In which key is Mozart's Symphony No. 40, K. 550?",
+  "answer": "G minor",
+  "wrong": [
+   "D minor",
+   "C minor",
+   "G major"
+  ],
+  "term": "key-g-minor"
+ },
+ {
+  "quiz": "keys",
+  "level": 2,
+  "type": "choice",
+  "q": "In which key is Bach's great Mass, BWV 232?",
+  "answer": "B minor",
+  "wrong": [
+   "D major",
+   "C minor",
+   "E minor"
+  ],
+  "term": "key-b-minor"
+ },
+ {
+  "quiz": "keys",
+  "level": 1,
+  "type": "choice",
+  "q": "In which key is Beethoven's 'Moonlight' Sonata?",
+  "answer": "C-sharp minor",
+  "wrong": [
+   "C minor",
+   "D-flat major",
+   "E minor"
+  ],
+  "term": "key-c-sharp-minor"
+ },
+ {
+  "quiz": "keys",
+  "level": 2,
+  "type": "choice",
+  "q": "In which key is Schubert's 'Unfinished' Symphony?",
+  "answer": "B minor",
+  "wrong": [
+   "C minor",
+   "E minor",
+   "D minor"
+  ],
+  "term": "key-b-minor"
+ },
+ {
+  "quiz": "keys",
+  "level": 2,
+  "type": "choice",
+  "q": "In which key is Dvořák's 'New World' Symphony?",
+  "answer": "E minor",
+  "wrong": [
+   "G minor",
+   "D major",
+   "E major"
+  ],
+  "term": "key-e-minor"
+ },
+ {
+  "quiz": "keys",
+  "level": 2,
+  "type": "choice",
+  "q": "In which key is Beethoven's 'Eroica' Symphony?",
+  "answer": "E-flat major",
+  "wrong": [
+   "C major",
+   "F major",
+   "D major"
+  ],
+  "term": "key-e-flat-major"
+ },
+ {
+  "quiz": "keys",
+  "level": 2,
+  "type": "choice",
+  "q": "In which key is Mozart's Requiem?",
+  "answer": "D minor",
+  "wrong": [
+   "C minor",
+   "G minor",
+   "B-flat minor"
+  ],
+  "term": "key-d-minor"
+ },
+ {
+  "quiz": "keys",
+  "level": 2,
+  "type": "choice",
+  "q": "In which key is Beethoven's Ninth Symphony?",
+  "answer": "D minor",
+  "wrong": [
+   "C minor",
+   "D major",
+   "E-flat major"
+  ],
+  "term": "key-d-minor"
+ },
+ {
+  "quiz": "keys",
+  "level": 2,
+  "type": "choice",
+  "q": "In which key is Tchaikovsky's 'Pathétique' Symphony?",
+  "answer": "B minor",
+  "wrong": [
+   "E minor",
+   "F minor",
+   "C-sharp minor"
+  ],
+  "term": "key-b-minor"
+ },
+ {
+  "quiz": "keys",
+  "level": 2,
+  "type": "choice",
+  "q": "In which key is Mendelssohn's Violin Concerto, Op. 64?",
+  "answer": "E minor",
+  "wrong": [
+   "D minor",
+   "G minor",
+   "A minor"
+  ],
+  "term": "key-e-minor"
+ },
+ {
+  "quiz": "keys",
+  "level": 2,
+  "type": "choice",
+  "q": "In which key is Grieg's Piano Concerto?",
+  "answer": "A minor",
+  "wrong": [
+   "E minor",
+   "C minor",
+   "D minor"
+  ],
+  "term": "key-a-minor"
+ },
+ {
+  "quiz": "keys",
+  "level": 2,
+  "type": "choice",
+  "q": "In which key is Beethoven's 'Pastoral' Symphony?",
+  "answer": "F major",
+  "wrong": [
+   "D major",
+   "G major",
+   "C major"
+  ],
+  "term": "key-f-major"
+ },
+ {
+  "quiz": "keys",
+  "level": 1,
+  "type": "choice",
+  "q": "In which key is Mozart's Eine kleine Nachtmusik?",
+  "answer": "G major",
+  "wrong": [
+   "C major",
+   "D major",
+   "F major"
+  ],
+  "term": "key-g-major"
+ },
+ {
+  "quiz": "keys",
+  "level": 3,
+  "type": "choice",
+  "q": "In which key is Haydn's 'Farewell' Symphony?",
+  "answer": "F-sharp minor",
+  "wrong": [
+   "F minor",
+   "G minor",
+   "C-sharp minor"
+  ],
+  "note": "A very rare key for an eighteenth-century symphony.",
+  "term": "key-f-sharp-minor"
+ },
+ {
+  "quiz": "keys",
+  "level": 3,
+  "type": "choice",
+  "q": "In which key is Debussy's 'Clair de lune'?",
+  "answer": "D-flat major",
+  "wrong": [
+   "C major",
+   "E-flat major",
+   "F-sharp major"
+  ],
+  "term": "key-d-flat-major"
+ },
+ {
+  "quiz": "keys",
+  "level": 2,
+  "type": "choice",
+  "q": "In which key is Beethoven's 'Emperor' Concerto?",
+  "answer": "E-flat major",
+  "wrong": [
+   "C major",
+   "D major",
+   "B-flat major"
+  ],
+  "term": "key-e-flat-major"
+ },
+ {
+  "quiz": "keys",
+  "level": 2,
+  "type": "choice",
+  "q": "In which key is Rachmaninoff's Piano Concerto No. 2?",
+  "answer": "C minor",
+  "wrong": [
+   "D minor",
+   "C-sharp minor",
+   "B-flat minor"
+  ],
+  "term": "key-c-minor"
+ },
+ {
+  "quiz": "keys",
+  "level": 2,
+  "type": "choice",
+  "q": "In which key is Bach's Toccata and Fugue, BWV 565?",
+  "answer": "D minor",
+  "wrong": [
+   "C minor",
+   "G minor",
+   "E minor"
+  ],
+  "term": "key-d-minor"
+ },
+ {
+  "quiz": "keys",
+  "level": 2,
+  "type": "choice",
+  "q": "In which key is Beethoven's 'Appassionata' Sonata?",
+  "answer": "F minor",
+  "wrong": [
+   "C minor",
+   "C-sharp minor",
+   "A minor"
+  ],
+  "term": "key-f-minor"
+ },
+ {
+  "quiz": "keys",
+  "level": 2,
+  "type": "choice",
+  "q": "In which key is Mozart's 'Jupiter' Symphony?",
+  "answer": "C major",
+  "wrong": [
+   "D major",
+   "G major",
+   "E-flat major"
+  ],
+  "term": "key-c-major"
+ },
+ {
+  "quiz": "keys",
+  "level": 3,
+  "type": "choice",
+  "q": "In which key is Chopin's 'Raindrop' Prelude, Op. 28 No. 15?",
+  "answer": "D-flat major",
+  "wrong": [
+   "C-sharp minor",
+   "A-flat major",
+   "E minor"
+  ],
+  "term": "key-d-flat-major"
+ },
+ {
+  "quiz": "keys",
+  "level": 2,
+  "type": "truefalse",
+  "q": "Relative keys share the same tonic.",
+  "answer": false,
+  "note": "Relative keys share a key signature; parallel keys share a tonic.",
+  "term": "relative-key"
+ },
+ {
+  "quiz": "keys",
+  "level": 2,
+  "type": "truefalse",
+  "q": "Brahms's First Symphony is in C minor.",
+  "answer": true,
+  "term": "key-c-minor"
+ },
+ {
+  "quiz": "keys",
+  "level": 2,
+  "type": "truefalse",
+  "q": "Beethoven's Seventh Symphony is in A major.",
+  "answer": true,
+  "term": "key-a-major"
+ },
+ {
+  "quiz": "keys",
+  "level": 2,
+  "type": "order",
+  "q": "Put these major keys in order of how many sharps they have, fewest first.",
+  "things": [
+   {
+    "text": "G major",
+    "value": 1
+   },
+   {
+    "text": "D major",
+    "value": 2
+   },
+   {
+    "text": "A major",
+    "value": 3
+   },
+   {
+    "text": "E major",
+    "value": 4
+   }
+  ],
+  "term": "circle-of-fifths"
+ },
+ {
+  "quiz": "keys",
+  "level": 2,
+  "type": "order",
+  "q": "Put these major keys in order of how many flats they have, fewest first.",
+  "things": [
+   {
+    "text": "F major",
+    "value": 1
+   },
+   {
+    "text": "B-flat major",
+    "value": 2
+   },
+   {
+    "text": "E-flat major",
+    "value": 3
+   },
+   {
+    "text": "A-flat major",
+    "value": 4
+   }
+  ],
+  "term": "circle-of-fifths"
+ },
+ {
+  "quiz": "modes",
+  "level": 2,
+  "type": "choice",
+  "q": "On the white keys of the piano, on which note does the Dorian mode start?",
+  "answer": "D",
+  "wrong": [
+   "E",
+   "F",
+   "G"
+  ],
+  "term": "dorian"
+ },
+ {
+  "quiz": "modes",
+  "level": 2,
+  "type": "choice",
+  "q": "On the white keys, on which note does the Phrygian mode start?",
+  "answer": "E",
+  "wrong": [
+   "D",
+   "F",
+   "B"
+  ],
+  "term": "phrygian"
+ },
+ {
+  "quiz": "modes",
+  "level": 2,
+  "type": "choice",
+  "q": "On the white keys, on which note does the Lydian mode start?",
+  "answer": "F",
+  "wrong": [
+   "G",
+   "E",
+   "C"
+  ],
+  "term": "lydian"
+ },
+ {
+  "quiz": "modes",
+  "level": 2,
+  "type": "choice",
+  "q": "On the white keys, on which note does the Mixolydian mode start?",
+  "answer": "G",
+  "wrong": [
+   "F",
+   "A",
+   "D"
+  ],
+  "term": "mixolydian"
+ },
+ {
+  "quiz": "modes",
+  "level": 2,
+  "type": "choice",
+  "q": "On the white keys, on which note does the Aeolian mode start?",
+  "answer": "A",
+  "wrong": [
+   "G",
+   "B",
+   "E"
+  ],
+  "term": "aeolian"
+ },
+ {
+  "quiz": "modes",
+  "level": 3,
+  "type": "choice",
+  "q": "On the white keys, on which note does the Locrian mode start?",
+  "answer": "B",
+  "wrong": [
+   "A",
+   "E",
+   "F"
+  ],
+  "term": "locrian"
+ },
+ {
+  "quiz": "modes",
+  "level": 2,
+  "type": "choice",
+  "q": "Which mode is like the natural minor but with a raised sixth?",
+  "answer": "Dorian",
+  "wrong": [
+   "Phrygian",
+   "Aeolian",
+   "Mixolydian"
+  ],
+  "term": "dorian"
+ },
+ {
+  "quiz": "modes",
+  "level": 2,
+  "type": "choice",
+  "q": "Which mode is like the natural minor but with a lowered second?",
+  "answer": "Phrygian",
+  "wrong": [
+   "Dorian",
+   "Locrian",
+   "Lydian"
+  ],
+  "term": "phrygian"
+ },
+ {
+  "quiz": "modes",
+  "level": 2,
+  "type": "choice",
+  "q": "Which mode is like the major scale but with a raised fourth?",
+  "answer": "Lydian",
+  "wrong": [
+   "Mixolydian",
+   "Ionian",
+   "Dorian"
+  ],
+  "term": "lydian"
+ },
+ {
+  "quiz": "modes",
+  "level": 2,
+  "type": "choice",
+  "q": "Which mode is like the major scale but with a lowered seventh?",
+  "answer": "Mixolydian",
+  "wrong": [
+   "Lydian",
+   "Dorian",
+   "Aeolian"
+  ],
+  "term": "mixolydian"
+ },
+ {
+  "quiz": "modes",
+  "level": 2,
+  "type": "choice",
+  "q": "Which mode is identical to the natural minor scale?",
+  "answer": "Aeolian",
+  "wrong": [
+   "Dorian",
+   "Phrygian",
+   "Locrian"
+  ],
+  "term": "aeolian"
+ },
+ {
+  "quiz": "modes",
+  "level": 2,
+  "type": "choice",
+  "q": "Which mode is identical to the major scale?",
+  "answer": "Ionian",
+  "wrong": [
+   "Lydian",
+   "Mixolydian",
+   "Dorian"
+  ],
+  "term": "ionian"
+ },
+ {
+  "quiz": "modes",
+  "level": 3,
+  "type": "choice",
+  "q": "Which mode has a diminished fifth above its final, so its tonic chord is diminished?",
+  "answer": "Locrian",
+  "wrong": [
+   "Phrygian",
+   "Lydian",
+   "Aeolian"
+  ],
+  "term": "locrian"
+ },
+ {
+  "quiz": "modes",
+  "level": 3,
+  "type": "choice",
+  "q": "Who added the Aeolian and Ionian modes to the system in his Dodecachordon (1547)?",
+  "answer": "Heinrich Glarean",
+  "wrong": [
+   "Guido of Arezzo",
+   "Gioseffo Zarlino",
+   "Boethius"
+  ],
+  "term": "church-modes"
+ },
+ {
+  "quiz": "modes",
+  "level": 2,
+  "type": "choice",
+  "q": "How many modes made up the medieval church-mode system?",
+  "answer": "Eight",
+  "wrong": [
+   "Seven",
+   "Twelve",
+   "Five"
+  ],
+  "term": "church-modes"
+ },
+ {
+  "quiz": "modes",
+  "level": 3,
+  "type": "choice",
+  "q": "What is the final of the Dorian mode?",
+  "answer": "D",
+  "wrong": [
+   "A",
+   "E",
+   "F"
+  ],
+  "term": "final"
+ },
+ {
+  "quiz": "modes",
+  "level": 3,
+  "type": "choice",
+  "q": "What is the reciting tone of the Dorian mode?",
+  "answer": "A",
+  "wrong": [
+   "D",
+   "C",
+   "F"
+  ],
+  "term": "reciting-tone"
+ },
+ {
+  "quiz": "modes",
+  "level": 3,
+  "type": "choice",
+  "q": "What is the reciting tone of the Phrygian mode?",
+  "answer": "C",
+  "wrong": [
+   "B",
+   "E",
+   "A"
+  ],
+  "note": "B was avoided, so C replaced it.",
+  "term": "reciting-tone"
+ },
+ {
+  "quiz": "modes",
+  "level": 3,
+  "type": "choice",
+  "q": "What does the prefix 'hypo-' indicate in names like Hypodorian?",
+  "answer": "A plagal mode lying lower, around the same final",
+  "wrong": [
+   "A mode a fifth higher",
+   "A transposed mode",
+   "A mode with a raised fourth"
+  ],
+  "term": "plagal-modes"
+ },
+ {
+  "quiz": "modes",
+  "level": 3,
+  "type": "choice",
+  "q": "What is the final of the Hypodorian mode?",
+  "answer": "D",
+  "wrong": [
+   "A",
+   "F",
+   "G"
+  ],
+  "note": "Plagal modes share the final of their authentic partner.",
+  "term": "plagal-modes"
+ },
+ {
+  "quiz": "modes",
+  "level": 3,
+  "type": "choice",
+  "q": "In which mode did Beethoven write the 'Heiliger Dankgesang' of his String Quartet Op. 132?",
+  "answer": "Lydian",
+  "wrong": [
+   "Dorian",
+   "Phrygian",
+   "Mixolydian"
+  ],
+  "term": "lydian"
+ },
+ {
+  "quiz": "modes",
+  "level": 3,
+  "type": "choice",
+  "q": "Vaughan Williams's Fantasia on a Theme by Thomas Tallis is based on a tune in which mode?",
+  "answer": "Phrygian",
+  "wrong": [
+   "Dorian",
+   "Lydian",
+   "Mixolydian"
+  ],
+  "term": "phrygian"
+ },
+ {
+  "quiz": "modes",
+  "level": 2,
+  "type": "choice",
+  "q": "In which mode is the English folk song 'Scarborough Fair' usually sung?",
+  "answer": "Dorian",
+  "wrong": [
+   "Lydian",
+   "Ionian",
+   "Locrian"
+  ],
+  "term": "dorian"
+ },
+ {
+  "quiz": "modes",
+  "level": 3,
+  "type": "choice",
+  "q": "What is Messiaen's first mode of limited transposition?",
+  "answer": "The whole-tone scale",
+  "wrong": [
+   "The octatonic scale",
+   "The chromatic scale",
+   "The pentatonic scale"
+  ],
+  "term": "modes-of-limited-transposition"
+ },
+ {
+  "quiz": "modes",
+  "level": 3,
+  "type": "choice",
+  "q": "What is Messiaen's second mode of limited transposition?",
+  "answer": "The octatonic scale",
+  "wrong": [
+   "The whole-tone scale",
+   "The Lydian mode",
+   "The harmonic minor"
+  ],
+  "term": "modes-of-limited-transposition"
+ },
+ {
+  "quiz": "modes",
+  "level": 2,
+  "type": "choice",
+  "q": "Which degree does the harmonic minor raise?",
+  "answer": "The seventh",
+  "wrong": [
+   "The sixth",
+   "The third",
+   "The fourth"
+  ],
+  "term": "harmonic-minor"
+ },
+ {
+  "quiz": "modes",
+  "level": 2,
+  "type": "choice",
+  "q": "Which degrees does the ascending melodic minor raise?",
+  "answer": "The sixth and seventh",
+  "wrong": [
+   "The third and seventh",
+   "Only the seventh",
+   "The second and sixth"
+  ],
+  "term": "melodic-minor"
+ },
+ {
+  "quiz": "modes",
+  "level": 3,
+  "type": "choice",
+  "q": "Which interval between the sixth and seventh degrees gives the harmonic minor its exotic sound?",
+  "answer": "An augmented second",
+  "wrong": [
+   "A diminished fifth",
+   "A minor second",
+   "A perfect fourth"
+  ],
+  "term": "harmonic-minor"
+ },
+ {
+  "quiz": "modes",
+  "level": 3,
+  "type": "choice",
+  "q": "A Phrygian scale with a major third is a hallmark of which music?",
+  "answer": "Flamenco",
+  "wrong": [
+   "Gregorian chant",
+   "Viennese waltz",
+   "Bavarian yodel"
+  ],
+  "term": "phrygian"
+ },
+ {
+  "quiz": "modes",
+  "level": 3,
+  "type": "choice",
+  "q": "The medieval mode names were borrowed from which source?",
+  "answer": "Ancient Greek music theory, applied inaccurately",
+  "wrong": [
+   "Latin psalm titles",
+   "The names of saints",
+   "Arabic maqam theory"
+  ],
+  "term": "church-modes"
+ },
+ {
+  "quiz": "modes",
+  "level": 2,
+  "type": "choice",
+  "q": "Which mode is heard in this example?",
+  "answer": "Phrygian",
+  "wrong": [
+   "Dorian",
+   "Aeolian",
+   "Lydian"
+  ],
+  "note": "Listen for the semitone just above the tonic.",
+  "term": "phrygian",
+  "example": {
+   "synth": "mode-phrygian"
+  }
+ },
+ {
+  "quiz": "modes",
+  "level": 2,
+  "type": "choice",
+  "q": "Which mode is heard in this example?",
+  "answer": "Mixolydian",
+  "wrong": [
+   "Ionian",
+   "Lydian",
+   "Aeolian"
+  ],
+  "note": "A major scale with a flattened seventh.",
+  "term": "mixolydian",
+  "example": {
+   "synth": "mode-mixolydian"
+  }
+ },
+ {
+  "quiz": "modes",
+  "level": 2,
+  "type": "choice",
+  "q": "Which mode is heard in this example?",
+  "answer": "Dorian",
+  "wrong": [
+   "Aeolian",
+   "Phrygian",
+   "Ionian"
+  ],
+  "note": "A minor mode with a bright sixth.",
+  "term": "dorian",
+  "example": {
+   "synth": "mode-dorian"
+  }
+ },
+ {
+  "quiz": "modes",
+  "level": 2,
+  "type": "truefalse",
+  "q": "The Mixolydian mode has a leading note a semitone below the tonic.",
+  "answer": false,
+  "note": "Its seventh is lowered, a whole tone below the tonic.",
+  "term": "mixolydian"
+ },
+ {
+  "quiz": "modes",
+  "level": 3,
+  "type": "truefalse",
+  "q": "The Locrian mode was widely used in Gregorian chant.",
+  "answer": false,
+  "note": "It was regarded as theoretical and avoided.",
+  "term": "locrian"
+ },
+ {
+  "quiz": "modes",
+  "level": 3,
+  "type": "order",
+  "q": "Put these modes in order from brightest to darkest.",
+  "things": [
+   {
+    "text": "Lydian",
+    "value": 1
+   },
+   {
+    "text": "Ionian",
+    "value": 2
+   },
+   {
+    "text": "Dorian",
+    "value": 3
+   },
+   {
+    "text": "Phrygian",
+    "value": 4
+   }
+  ],
+  "note": "Each step lowers one more degree.",
+  "term": "church-modes"
+ },
+ {
+  "quiz": "genres",
+  "level": 1,
+  "type": "choice",
+  "q": "In which city was opera born around 1600?",
+  "answer": "Florence",
+  "wrong": [
+   "Venice",
+   "Rome",
+   "Paris"
+  ],
+  "term": "opera"
+ },
+ {
+  "quiz": "genres",
+  "level": 2,
+  "type": "choice",
+  "q": "In which city did Monteverdi's L'Orfeo premiere in 1607?",
+  "answer": "Mantua",
+  "wrong": [
+   "Venice",
+   "Florence",
+   "Milan"
+  ],
+  "term": "opera"
+ },
+ {
+  "quiz": "genres",
+  "level": 2,
+  "type": "choice",
+  "q": "In which city did the first public opera house open in 1637?",
+  "answer": "Venice",
+  "wrong": [
+   "Naples",
+   "Paris",
+   "London"
+  ],
+  "term": "opera"
+ },
+ {
+  "quiz": "genres",
+  "level": 1,
+  "type": "choice",
+  "q": "Where was Handel's Messiah first performed in 1742?",
+  "answer": "Dublin",
+  "wrong": [
+   "London",
+   "Halle",
+   "Rome"
+  ],
+  "term": "oratorio"
+ },
+ {
+  "quiz": "genres",
+  "level": 2,
+  "type": "choice",
+  "q": "Where does the oratorio get its name?",
+  "answer": "From the Oratory of St Philip Neri in Rome",
+  "wrong": [
+   "From the Latin for 'prayer book'",
+   "From a Venetian theatre",
+   "From an English cathedral"
+  ],
+  "term": "oratorio"
+ },
+ {
+  "quiz": "genres",
+  "level": 2,
+  "type": "choice",
+  "q": "Which work is usually called the first song cycle?",
+  "answer": "Beethoven's An die ferne Geliebte",
+  "wrong": [
+   "Schubert's Winterreise",
+   "Schumann's Dichterliebe",
+   "Mahler's Kindertotenlieder"
+  ],
+  "term": "song-cycle"
+ },
+ {
+  "quiz": "genres",
+  "level": 2,
+  "type": "choice",
+  "q": "Who invented the piano nocturne?",
+  "answer": "John Field",
+  "wrong": [
+   "Frédéric Chopin",
+   "Franz Liszt",
+   "Robert Schumann"
+  ],
+  "term": "nocturne"
+ },
+ {
+  "quiz": "genres",
+  "level": 2,
+  "type": "choice",
+  "q": "Who coined the term 'symphonic poem'?",
+  "answer": "Franz Liszt",
+  "wrong": [
+   "Richard Strauss",
+   "Hector Berlioz",
+   "Bedřich Smetana"
+  ],
+  "term": "symphonic-poem"
+ },
+ {
+  "quiz": "genres",
+  "level": 2,
+  "type": "choice",
+  "q": "In a concerto grosso, what is the small group of soloists called?",
+  "answer": "The concertino",
+  "wrong": [
+   "The ripieno",
+   "The continuo",
+   "The tutti"
+  ],
+  "term": "concerto-grosso"
+ },
+ {
+  "quiz": "genres",
+  "level": 2,
+  "type": "choice",
+  "q": "How many players usually perform a Baroque trio sonata?",
+  "answer": "Four",
+  "wrong": [
+   "Three",
+   "Two",
+   "Six"
+  ],
+  "note": "Two melody instruments plus a continuo bass instrument and keyboard.",
+  "term": "trio-sonata"
+ },
+ {
+  "quiz": "genres",
+  "level": 2,
+  "type": "choice",
+  "q": "Which four dances form the core of the Baroque suite?",
+  "answer": "Allemande, courante, sarabande, gigue",
+  "wrong": [
+   "Minuet, waltz, polka, galop",
+   "Pavane, galliard, branle, volta",
+   "Polonaise, mazurka, waltz, march"
+  ],
+  "term": "suite"
+ },
+ {
+  "quiz": "genres",
+  "level": 2,
+  "type": "choice",
+  "q": "How many string quartets did Haydn write?",
+  "answer": "68",
+  "wrong": [
+   "24",
+   "104",
+   "16"
+  ],
+  "term": "string-quartet"
+ },
+ {
+  "quiz": "genres",
+  "level": 2,
+  "type": "choice",
+  "q": "Which of these is NOT part of the Mass Ordinary?",
+  "answer": "Dies irae",
+  "wrong": [
+   "Kyrie",
+   "Gloria",
+   "Agnus Dei"
+  ],
+  "note": "The Dies irae belongs to the Requiem.",
+  "term": "mass"
+ },
+ {
+  "quiz": "genres",
+  "level": 1,
+  "type": "choice",
+  "q": "What is a Singspiel?",
+  "answer": "A German opera with spoken dialogue",
+  "wrong": [
+   "An Italian serious opera",
+   "A sung Lutheran hymn",
+   "A French court ballet"
+  ],
+  "term": "singspiel"
+ },
+ {
+  "quiz": "genres",
+  "level": 2,
+  "type": "choice",
+  "q": "Which work is usually considered the first verismo opera?",
+  "answer": "Mascagni's Cavalleria rusticana",
+  "wrong": [
+   "Puccini's La bohème",
+   "Verdi's La traviata",
+   "Bizet's Carmen"
+  ],
+  "term": "verismo"
+ },
+ {
+  "quiz": "genres",
+  "level": 2,
+  "type": "choice",
+  "q": "Which composer created the Parisian operetta?",
+  "answer": "Jacques Offenbach",
+  "wrong": [
+   "Johann Strauss II",
+   "Arthur Sullivan",
+   "Franz Lehár"
+  ],
+  "term": "operetta"
+ },
+ {
+  "quiz": "genres",
+  "level": 2,
+  "type": "choice",
+  "q": "Zarzuela is the music theatre of which country?",
+  "answer": "Spain",
+  "wrong": [
+   "Italy",
+   "Portugal",
+   "Mexico only"
+  ],
+  "term": "zarzuela"
+ },
+ {
+  "quiz": "genres",
+  "level": 2,
+  "type": "choice",
+  "q": "In which city did Bach write and perform his St Matthew Passion?",
+  "answer": "Leipzig",
+  "wrong": [
+   "Weimar",
+   "Köthen",
+   "Berlin"
+  ],
+  "term": "passion"
+ },
+ {
+  "quiz": "genres",
+  "level": 3,
+  "type": "choice",
+  "q": "Who revived Bach's St Matthew Passion in Berlin in 1829?",
+  "answer": "Felix Mendelssohn",
+  "wrong": [
+   "Robert Schumann",
+   "Carl Maria von Weber",
+   "Johannes Brahms"
+  ],
+  "term": "passion"
+ },
+ {
+  "quiz": "genres",
+  "level": 1,
+  "type": "choice",
+  "q": "The chorale is the hymn of which church?",
+  "answer": "The Lutheran church",
+  "wrong": [
+   "The Catholic church",
+   "The Orthodox church",
+   "The Anglican church"
+  ],
+  "term": "chorale"
+ },
+ {
+  "quiz": "genres",
+  "level": 2,
+  "type": "choice",
+  "q": "What form does a da capo aria follow?",
+  "answer": "ABA",
+  "wrong": [
+   "AB",
+   "ABACA",
+   "AAB"
+  ],
+  "term": "da-capo-aria"
+ },
+ {
+  "quiz": "genres",
+  "level": 3,
+  "type": "choice",
+  "q": "What is a cabaletta?",
+  "answer": "The fast closing section of a bel canto aria",
+  "wrong": [
+   "A slow introduction",
+   "A short recitative",
+   "A comic duet"
+  ],
+  "term": "cabaletta"
+ },
+ {
+  "quiz": "genres",
+  "level": 2,
+  "type": "choice",
+  "q": "From which country does the mazurka come?",
+  "answer": "Poland",
+  "wrong": [
+   "Hungary",
+   "Austria",
+   "Russia"
+  ],
+  "term": "mazurka"
+ },
+ {
+  "quiz": "genres",
+  "level": 1,
+  "type": "choice",
+  "q": "With which city is the waltz most closely associated?",
+  "answer": "Vienna",
+  "wrong": [
+   "Paris",
+   "Warsaw",
+   "Prague"
+  ],
+  "term": "waltz"
+ },
+ {
+  "quiz": "genres",
+  "level": 2,
+  "type": "choice",
+  "q": "How many Ballades did Chopin write for piano?",
+  "answer": "Four",
+  "wrong": [
+   "Two",
+   "Twelve",
+   "Twenty-one"
+  ],
+  "term": "ballade"
+ },
+ {
+  "quiz": "genres",
+  "level": 2,
+  "type": "choice",
+  "q": "How many two-part Inventions did Bach write?",
+  "answer": "Fifteen",
+  "wrong": [
+   "Twelve",
+   "Twenty-four",
+   "Thirty"
+  ],
+  "term": "invention"
+ },
+ {
+  "quiz": "genres",
+  "level": 2,
+  "type": "choice",
+  "q": "What accompanies simple recitative (recitativo secco)?",
+  "answer": "Only the continuo",
+  "wrong": [
+   "The full orchestra",
+   "Unaccompanied chorus",
+   "Solo trumpet"
+  ],
+  "term": "recitative"
+ },
+ {
+  "quiz": "genres",
+  "level": 3,
+  "type": "choice",
+  "q": "Which critic defended absolute music in 'On the Musically Beautiful' (1854)?",
+  "answer": "Eduard Hanslick",
+  "wrong": [
+   "Richard Wagner",
+   "Robert Schumann",
+   "Hector Berlioz"
+  ],
+  "term": "absolute-music"
+ },
+ {
+  "quiz": "genres",
+  "level": 3,
+  "type": "choice",
+  "q": "How did the motet begin in thirteenth-century Paris?",
+  "answer": "Words were added to the upper voices of discant clausulae",
+  "wrong": [
+   "Monks set psalms in unison",
+   "Troubadours added harmony",
+   "Organists improvised on hymns"
+  ],
+  "term": "motet"
+ },
+ {
+  "quiz": "genres",
+  "level": 3,
+  "type": "choice",
+  "q": "Which 1588 anthology launched the English madrigal?",
+  "answer": "Musica transalpina",
+  "wrong": [
+   "The Triumphs of Oriana",
+   "The Fitzwilliam Virginal Book",
+   "Parthenia"
+  ],
+  "term": "madrigal"
+ },
+ {
+  "quiz": "genres",
+  "level": 1,
+  "type": "choice",
+  "q": "Which genre is a Mass for the dead?",
+  "answer": "Requiem",
+  "wrong": [
+   "Oratorio",
+   "Motet",
+   "Cantata"
+  ],
+  "term": "requiem"
+ },
+ {
+  "quiz": "genres",
+  "level": 2,
+  "type": "choice",
+  "q": "In which city did Stravinsky's ballet The Rite of Spring premiere in 1913?",
+  "answer": "Paris",
+  "wrong": [
+   "St Petersburg",
+   "Monte Carlo",
+   "London"
+  ],
+  "term": "ballet"
+ },
+ {
+  "quiz": "genres",
+  "level": 2,
+  "type": "choice",
+  "q": "What do 'sonata' and 'cantata' literally mean?",
+  "answer": "'Sounded' (played) and 'sung'",
+  "wrong": [
+   "'Fast' and 'slow'",
+   "'Solo' and 'choir'",
+   "'Sacred' and 'secular'"
+  ],
+  "term": "sonata"
+ },
+ {
+  "quiz": "genres",
+  "level": 2,
+  "type": "choice",
+  "q": "Which work is a famous example of incidental music?",
+  "answer": "Grieg's Peer Gynt",
+  "wrong": [
+   "Bach's Goldberg Variations",
+   "Chopin's Préludes",
+   "Haydn's Creation"
+  ],
+  "term": "incidental-music"
+ },
+ {
+  "quiz": "genres",
+  "level": 2,
+  "type": "truefalse",
+  "q": "Opera seria was based on comic stories of everyday people.",
+  "answer": false,
+  "note": "That was opera buffa; seria dealt with heroic and mythological subjects.",
+  "term": "opera-seria"
+ },
+ {
+  "quiz": "genres",
+  "level": 2,
+  "type": "truefalse",
+  "q": "A chorale prelude is an organ piece based on a hymn melody.",
+  "answer": true,
+  "term": "chorale-prelude"
+ },
+ {
+  "quiz": "genres",
+  "level": 2,
+  "type": "order",
+  "q": "Put these genres in order of when they first appeared.",
+  "things": [
+   {
+    "text": "Opera",
+    "value": 1600
+   },
+   {
+    "text": "Concerto grosso",
+    "value": 1680
+   },
+   {
+    "text": "Symphony",
+    "value": 1740
+   },
+   {
+    "text": "Symphonic poem",
+    "value": 1854
+   }
+  ],
+  "term": "symphony"
+ },
+ {
+  "quiz": "notation",
+  "level": 1,
+  "type": "choice",
+  "q": "How many lines make up a modern staff?",
+  "answer": "Five",
+  "wrong": [
+   "Four",
+   "Six",
+   "Three"
+  ],
+  "note": "Chant books still use four lines.",
+  "term": "staff"
+ },
+ {
+  "quiz": "notation",
+  "level": 1,
+  "type": "choice",
+  "q": "What is another name for the treble clef?",
+  "answer": "G clef",
+  "wrong": [
+   "F clef",
+   "C clef",
+   "Alto clef"
+  ],
+  "note": "It curls around the line for G.",
+  "term": "clef"
+ },
+ {
+  "quiz": "notation",
+  "level": 1,
+  "type": "choice",
+  "q": "What is another name for the bass clef?",
+  "answer": "F clef",
+  "wrong": [
+   "G clef",
+   "C clef",
+   "Tenor clef"
+  ],
+  "term": "clef"
+ },
+ {
+  "quiz": "notation",
+  "level": 2,
+  "type": "choice",
+  "q": "Which orchestral instrument reads mainly in the alto clef?",
+  "answer": "Viola",
+  "wrong": [
+   "Violin",
+   "Cello",
+   "Flute"
+  ],
+  "term": "clef"
+ },
+ {
+  "quiz": "notation",
+  "level": 2,
+  "type": "choice",
+  "q": "Which line of the staff does the treble clef curl around?",
+  "answer": "The second line from the bottom (G)",
+  "wrong": [
+   "The middle line (B)",
+   "The bottom line (E)",
+   "The top line (F)"
+  ],
+  "term": "clef"
+ },
+ {
+  "quiz": "notation",
+  "level": 1,
+  "type": "choice",
+  "q": "What does the time signature 3/4 mean?",
+  "answer": "Three crotchet (quarter-note) beats in each bar",
+  "wrong": [
+   "Three bars of four beats",
+   "Four beats with three accents",
+   "Three-quarters of the normal tempo"
+  ],
+  "term": "time-signature"
+ },
+ {
+  "quiz": "notation",
+  "level": 1,
+  "type": "choice",
+  "q": "What does the symbol C stand for as a time signature?",
+  "answer": "Common time, 4/4",
+  "wrong": [
+   "Cut time, 2/2",
+   "Compound time, 6/8",
+   "C major"
+  ],
+  "term": "time-signature"
+ },
+ {
+  "quiz": "notation",
+  "level": 2,
+  "type": "choice",
+  "q": "What does a C with a vertical line through it mean?",
+  "answer": "Alla breve: 2/2 time",
+  "wrong": [
+   "Common time: 4/4",
+   "Play in C minor",
+   "Cancel the repeat"
+  ],
+  "term": "alla-breve"
+ },
+ {
+  "quiz": "notation",
+  "level": 1,
+  "type": "choice",
+  "q": "What does a dot after a note do?",
+  "answer": "Adds half the note's value",
+  "wrong": [
+   "Doubles the note's value",
+   "Makes the note staccato",
+   "Raises the note a semitone"
+  ],
+  "note": "A dot above or below the note means staccato instead.",
+  "term": "dotted-rhythm"
+ },
+ {
+  "quiz": "notation",
+  "level": 1,
+  "type": "choice",
+  "q": "What does a sharp sign do?",
+  "answer": "Raises a note by a semitone",
+  "wrong": [
+   "Lowers a note by a semitone",
+   "Cancels a flat only",
+   "Makes a note louder"
+  ],
+  "term": "key-signature"
+ },
+ {
+  "quiz": "notation",
+  "level": 1,
+  "type": "choice",
+  "q": "What does a flat sign do?",
+  "answer": "Lowers a note by a semitone",
+  "wrong": [
+   "Raises a note by a semitone",
+   "Shortens the note",
+   "Lowers it by an octave"
+  ],
+  "term": "key-signature"
+ },
+ {
+  "quiz": "notation",
+  "level": 1,
+  "type": "choice",
+  "q": "What does a natural sign do?",
+  "answer": "Cancels a previous sharp or flat",
+  "wrong": [
+   "Raises the note",
+   "Makes the note natural-sounding",
+   "Repeats the note"
+  ],
+  "term": "key-signature"
+ },
+ {
+  "quiz": "notation",
+  "level": 2,
+  "type": "choice",
+  "q": "For how long does an accidental normally apply?",
+  "answer": "Until the end of the bar",
+  "wrong": [
+   "For one note only",
+   "For the rest of the piece",
+   "Until the next key signature"
+  ],
+  "term": "key-signature"
+ },
+ {
+  "quiz": "notation",
+  "level": 1,
+  "type": "choice",
+  "q": "How many crotchets (quarter notes) equal one semibreve (whole note)?",
+  "answer": "Four",
+  "wrong": [
+   "Two",
+   "Eight",
+   "Three"
+  ],
+  "term": "time-signature"
+ },
+ {
+  "quiz": "notation",
+  "level": 1,
+  "type": "choice",
+  "q": "How many quavers (eighth notes) equal one minim (half note)?",
+  "answer": "Four",
+  "wrong": [
+   "Two",
+   "Eight",
+   "Six"
+  ],
+  "term": "time-signature"
+ },
+ {
+  "quiz": "notation",
+  "level": 2,
+  "type": "choice",
+  "q": "What is a hemidemisemiquaver in American terms?",
+  "answer": "A sixty-fourth note",
+  "wrong": [
+   "A thirty-second note",
+   "A sixteenth note",
+   "A double whole note"
+  ],
+  "term": "time-signature"
+ },
+ {
+  "quiz": "notation",
+  "level": 1,
+  "type": "choice",
+  "q": "What do the letters D.C. mean?",
+  "answer": "Repeat from the beginning (da capo)",
+  "wrong": [
+   "Repeat from the sign",
+   "Decrescendo",
+   "Double the tempo"
+  ],
+  "term": "da-capo"
+ },
+ {
+  "quiz": "notation",
+  "level": 2,
+  "type": "choice",
+  "q": "What do the letters D.S. mean?",
+  "answer": "Repeat from the sign (dal segno)",
+  "wrong": [
+   "Repeat from the beginning",
+   "Diminuendo subito",
+   "Divide the section"
+  ],
+  "term": "dal-segno"
+ },
+ {
+  "quiz": "notation",
+  "level": 2,
+  "type": "choice",
+  "q": "What does '8va' written above notes mean?",
+  "answer": "Play an octave higher",
+  "wrong": [
+   "Play eight times",
+   "Play with eight players",
+   "Play eight bars of rest"
+  ],
+  "term": "staff"
+ },
+ {
+  "quiz": "notation",
+  "level": 2,
+  "type": "choice",
+  "q": "Who described a staff of lines for notating pitch around 1025–30?",
+  "answer": "Guido of Arezzo",
+  "wrong": [
+   "Boethius",
+   "Philippe de Vitry",
+   "Ottaviano Petrucci"
+  ],
+  "term": "staff"
+ },
+ {
+  "quiz": "notation",
+  "level": 2,
+  "type": "choice",
+  "q": "From which hymn did Guido take the syllables ut, re, mi, fa, sol, la?",
+  "answer": "'Ut queant laxis', a hymn to St John the Baptist",
+  "wrong": [
+   "'Dies irae'",
+   "'Ave maris stella'",
+   "'Veni Creator Spiritus'"
+  ],
+  "note": "Ut later became do in most countries.",
+  "term": "neumes"
+ },
+ {
+  "quiz": "notation",
+  "level": 2,
+  "type": "choice",
+  "q": "What were the earliest signs used to notate chant called?",
+  "answer": "Neumes",
+  "wrong": [
+   "Breves",
+   "Tablatures",
+   "Clefs"
+  ],
+  "term": "neumes"
+ },
+ {
+  "quiz": "notation",
+  "level": 3,
+  "type": "choice",
+  "q": "Who printed the first collection of polyphonic music from movable type, in Venice in 1501?",
+  "answer": "Ottaviano Petrucci",
+  "wrong": [
+   "Johannes Gutenberg",
+   "Pierre Attaingnant",
+   "Tielman Susato"
+  ],
+  "term": "score"
+ },
+ {
+  "quiz": "notation",
+  "level": 2,
+  "type": "choice",
+  "q": "In figured bass, what does a '6' under a bass note usually indicate?",
+  "answer": "A first-inversion chord",
+  "wrong": [
+   "A sixth chord in root position",
+   "Six beats",
+   "The sixth degree of the scale"
+  ],
+  "term": "figured-bass"
+ },
+ {
+  "quiz": "notation",
+  "level": 2,
+  "type": "choice",
+  "q": "What does 'M.M. ♩ = 60' mean?",
+  "answer": "Sixty crotchet beats per minute, by Maelzel's metronome",
+  "wrong": [
+   "Sixty bars in the movement",
+   "Play mezzo-forte for sixty bars",
+   "Sixty players"
+  ],
+  "note": "Maelzel patented his metronome in 1815."
+ },
+ {
+  "quiz": "notation",
+  "level": 2,
+  "type": "choice",
+  "q": "In a modern orchestral score, which family is printed at the top?",
+  "answer": "Woodwinds",
+  "wrong": [
+   "Strings",
+   "Brass",
+   "Percussion"
+  ],
+  "term": "score"
+ },
+ {
+  "quiz": "notation",
+  "level": 2,
+  "type": "choice",
+  "q": "In a modern orchestral score, which family is printed at the bottom?",
+  "answer": "Strings",
+  "wrong": [
+   "Woodwinds",
+   "Brass",
+   "Percussion"
+  ],
+  "term": "score"
+ },
+ {
+  "quiz": "notation",
+  "level": 2,
+  "type": "choice",
+  "q": "When a B-flat clarinet plays a written C, what pitch sounds?",
+  "answer": "B-flat",
+  "wrong": [
+   "C",
+   "D",
+   "E-flat"
+  ],
+  "term": "transposing-instrument"
+ },
+ {
+  "quiz": "notation",
+  "level": 2,
+  "type": "choice",
+  "q": "What are ledger lines?",
+  "answer": "Short lines extending the staff above or below",
+  "wrong": [
+   "Bar lines between measures",
+   "Lines connecting tied notes",
+   "Lines showing repeats"
+  ],
+  "term": "staff"
+ },
+ {
+  "quiz": "notation",
+  "level": 3,
+  "type": "choice",
+  "q": "What does tablature show instead of pitches?",
+  "answer": "Finger positions on the instrument",
+  "wrong": [
+   "The harmony as numbers",
+   "The text syllables",
+   "The dynamic levels"
+  ],
+  "note": "Used for lute, guitar and early keyboard music.",
+  "term": "score"
+ },
+ {
+  "quiz": "notation",
+  "level": 3,
+  "type": "choice",
+  "q": "What does graphic notation use?",
+  "answer": "Drawings and symbols instead of conventional notes",
+  "wrong": [
+   "Only numbers",
+   "Coloured staves",
+   "Tablature for strings"
+  ],
+  "note": "Used by Cage, Cardew and others.",
+  "term": "aleatory"
+ },
+ {
+  "quiz": "notation",
+  "level": 2,
+  "type": "choice",
+  "q": "What symbol marks a fermata?",
+  "answer": "A dot under an arch",
+  "wrong": [
+   "A wavy line",
+   "A small wedge",
+   "A circle with a cross"
+  ],
+  "term": "fermata"
+ },
+ {
+  "quiz": "notation",
+  "level": 1,
+  "type": "choice",
+  "q": "What does 'sfz' stand for?",
+  "answer": "Sforzando",
+  "wrong": [
+   "Sforzato fortissimo zero",
+   "Subito forte",
+   "Sul fondo"
+  ],
+  "term": "sforzando"
+ },
+ {
+  "quiz": "notation",
+  "level": 1,
+  "type": "truefalse",
+  "q": "A tie joins two notes of the same pitch.",
+  "answer": true,
+  "term": "tie"
+ },
+ {
+  "quiz": "notation",
+  "level": 1,
+  "type": "order",
+  "q": "Put these note values in order from longest to shortest.",
+  "things": [
+   {
+    "text": "Semibreve (whole note)",
+    "value": 1
+   },
+   {
+    "text": "Minim (half note)",
+    "value": 2
+   },
+   {
+    "text": "Crotchet (quarter note)",
+    "value": 3
+   },
+   {
+    "text": "Quaver (eighth note)",
+    "value": 4
+   }
+  ],
+  "term": "time-signature"
+ },
+ {
+  "quiz": "notation",
+  "level": 3,
+  "type": "order",
+  "q": "Put these milestones of notation in chronological order.",
+  "things": [
+   {
+    "text": "Neumes in chant manuscripts",
+    "value": 900
+   },
+   {
+    "text": "Guido's staff of lines",
+    "value": 1026
+   },
+   {
+    "text": "Petrucci's printed polyphony",
+    "value": 1501
+   },
+   {
+    "text": "Maelzel's metronome patented",
+    "value": 1815
+   }
+  ],
+  "term": "neumes"
+ }
+]

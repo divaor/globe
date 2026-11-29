@@ -1,0 +1,1277 @@
+[
+ {
+  "id": "c-major",
+  "name": "C major",
+  "mode": "major",
+  "signature": "no sharps or flats",
+  "sharps": 0,
+  "flats": 0,
+  "accidentals": [],
+  "scale": [
+   "C",
+   "D",
+   "E",
+   "F",
+   "G",
+   "A",
+   "B"
+  ],
+  "relative": "A minor",
+  "parallel": "C minor",
+  "character": "The 'white-note' key with no sharps or flats. Schubart (around 1784) heard it as completely pure, the key of innocence and simplicity. Because natural trumpets and timpani were often pitched in C, it was also a festive, ceremonial key for Classical composers: Mozart's Jupiter Symphony, Haydn's sunrise in The Creation and Beethoven's First Symphony all shine in C major.",
+  "examples": [
+   {
+    "composer": "mozart",
+    "work": "Symphony No. 41 in C major, 'Jupiter'",
+    "catalog": "K. 551",
+    "movement": 1,
+    "listen": "Bold unison chords answered by a gentle reply."
+   },
+   {
+    "composer": "bach",
+    "work": "Prelude and Fugue in C major (Well-Tempered Clavier, Book 1)",
+    "catalog": "BWV 846",
+    "movement": 1,
+    "listen": "Rippling broken chords, one harmony per bar."
+   },
+   {
+    "composer": "schubert",
+    "work": "Symphony No. 9 in C major, 'Great'",
+    "catalog": "D. 944",
+    "movement": 1,
+    "listen": "Two horns alone play a long, noble melody."
+   },
+   {
+    "composer": "mozart",
+    "work": "Piano Sonata No. 16 in C major",
+    "catalog": "K. 545",
+    "movement": 1,
+    "listen": "A simple tune over an Alberti bass."
+   }
+  ]
+ },
+ {
+  "id": "a-minor",
+  "name": "A minor",
+  "mode": "minor",
+  "signature": "no sharps or flats",
+  "sharps": 0,
+  "flats": 0,
+  "accidentals": [],
+  "scale": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F",
+   "G"
+  ],
+  "relative": "C major",
+  "parallel": "A major",
+  "character": "The relative minor of C major, also with no sharps or flats. Schubart described it as the key of pious womanliness and tenderness of character. Being easy to play on keyboard and strings, it is common in teaching pieces and in Romantic concertos, from Schumann's and Grieg's piano concertos to Paganini's famous 24th Caprice.",
+  "examples": [
+   {
+    "composer": "grieg",
+    "work": "Piano Concerto in A minor",
+    "catalog": "Op. 16",
+    "movement": 1,
+    "listen": "A timpani roll, then the piano tumbles down the keyboard in octaves."
+   },
+   {
+    "composer": "schumann",
+    "work": "Piano Concerto in A minor",
+    "catalog": "Op. 54",
+    "movement": 1,
+    "listen": "A sharp orchestral chord, cascading piano chords, then a plaintive oboe theme."
+   },
+   {
+    "composer": "bach",
+    "work": "Violin Concerto in A minor",
+    "catalog": "BWV 1041",
+    "movement": 1,
+    "listen": "The orchestra's energetic ritornello theme."
+   },
+   {
+    "composer": "beethoven",
+    "work": "Für Elise",
+    "catalog": "WoO 59",
+    "listen": "The famous rocking figure E–D-sharp–E in the right hand."
+   }
+  ]
+ },
+ {
+  "id": "g-major",
+  "name": "G major",
+  "mode": "major",
+  "signature": "1 sharp",
+  "sharps": 1,
+  "flats": 0,
+  "accidentals": [
+   "F-sharp"
+  ],
+  "scale": [
+   "G",
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F-sharp"
+  ],
+  "relative": "E minor",
+  "parallel": "G minor",
+  "character": "One sharp (F-sharp). Schubart heard in G major everything rustic, idyllic and lyrical, every calm and satisfied passion and every tender gratitude for friendship and faithful love. Bright and resonant on strings (the open G string), it is the key of much cheerful, outdoor music.",
+  "examples": [
+   {
+    "composer": "mozart",
+    "work": "Eine kleine Nachtmusik",
+    "catalog": "K. 525",
+    "movement": 1,
+    "listen": "A crisp rising arpeggio in unison."
+   },
+   {
+    "composer": "bach",
+    "work": "Brandenburg Concerto No. 3 in G major",
+    "catalog": "BWV 1048",
+    "movement": 1,
+    "listen": "Three groups of strings toss a lively motif back and forth."
+   },
+   {
+    "composer": "bach",
+    "work": "Cello Suite No. 1 in G major",
+    "catalog": "BWV 1007",
+    "movement": 1,
+    "listen": "Prelude: flowing broken chords on the solo cello."
+   },
+   {
+    "composer": "beethoven",
+    "work": "Piano Concerto No. 4 in G major",
+    "catalog": "Op. 58",
+    "movement": 1,
+    "listen": "Unusually, the piano begins alone with soft chords."
+   }
+  ]
+ },
+ {
+  "id": "e-minor",
+  "name": "E minor",
+  "mode": "minor",
+  "signature": "1 sharp",
+  "sharps": 1,
+  "flats": 0,
+  "accidentals": [
+   "F-sharp"
+  ],
+  "scale": [
+   "E",
+   "F-sharp",
+   "G",
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "relative": "G major",
+  "parallel": "E major",
+  "character": "One sharp (F-sharp). Schubart heard E minor as a naive, innocent declaration of love, a lament without grumbling, sighs with few tears. Mattheson found it pensive and sad. It became a favourite key of nineteenth-century violin concertos and symphonies.",
+  "examples": [
+   {
+    "composer": "mendelssohn",
+    "work": "Violin Concerto in E minor",
+    "catalog": "Op. 64",
+    "movement": 1,
+    "listen": "The soloist enters almost at once with a yearning melody over murmuring strings."
+   },
+   {
+    "composer": "dvorak",
+    "work": "Symphony No. 9 in E minor, 'From the New World'",
+    "catalog": "Op. 95",
+    "movement": 1,
+    "listen": "A quiet cello phrase in the slow introduction, then sudden loud outbursts."
+   },
+   {
+    "composer": "brahms",
+    "work": "Symphony No. 4 in E minor",
+    "catalog": "Op. 98",
+    "movement": 1,
+    "listen": "The violins sigh in falling thirds and rising sixths."
+   },
+   {
+    "composer": "chopin",
+    "work": "Prelude in E minor",
+    "catalog": "Op. 28 No. 4",
+    "listen": "A simple melody over slowly sinking chromatic chords."
+   }
+  ]
+ },
+ {
+  "id": "d-major",
+  "name": "D major",
+  "mode": "major",
+  "signature": "2 sharps",
+  "sharps": 2,
+  "flats": 0,
+  "accidentals": [
+   "F-sharp",
+   "C-sharp"
+  ],
+  "scale": [
+   "D",
+   "E",
+   "F-sharp",
+   "G",
+   "A",
+   "B",
+   "C-sharp"
+  ],
+  "relative": "B minor",
+  "parallel": "D minor",
+  "character": "Two sharps (F-sharp, C-sharp). For Schubart it was the key of triumph, hallelujahs, war cries and victory; Mattheson called it somewhat shrill and stubborn, suited to noise and joy. Baroque trumpets were often in D, and violins ring brilliantly on their open D and A strings, so festive choral works and many violin concertos are in D.",
+  "examples": [
+   {
+    "composer": "handel",
+    "work": "Messiah",
+    "catalog": "HWV 56",
+    "movement": "Hallelujah",
+    "listen": "Ringing 'Hallelujah' chords with trumpets and drums."
+   },
+   {
+    "composer": "beethoven",
+    "work": "Violin Concerto in D major",
+    "catalog": "Op. 61",
+    "movement": 1,
+    "listen": "Four soft timpani strokes, then a woodwind melody."
+   },
+   {
+    "composer": "brahms",
+    "work": "Violin Concerto in D major",
+    "catalog": "Op. 77",
+    "movement": 1,
+    "listen": "A broad orchestral theme in violas, cellos, bassoons and horns."
+   },
+   {
+    "composer": "tchaikovsky",
+    "work": "Violin Concerto in D major",
+    "catalog": "Op. 35",
+    "movement": 1,
+    "listen": "A gentle orchestral introduction prepares the soloist's entrance."
+   }
+  ]
+ },
+ {
+  "id": "b-minor",
+  "name": "B minor",
+  "mode": "minor",
+  "signature": "2 sharps",
+  "sharps": 2,
+  "flats": 0,
+  "accidentals": [
+   "F-sharp",
+   "C-sharp"
+  ],
+  "scale": [
+   "B",
+   "C-sharp",
+   "D",
+   "E",
+   "F-sharp",
+   "G",
+   "A"
+  ],
+  "relative": "D major",
+  "parallel": "B major",
+  "character": "Two sharps (F-sharp, C-sharp). Schubart heard it as the key of patience, calm awaiting of fate and submission to divine will; Mattheson called it bizarre, morose and melancholic. It is the key of several of the most monumental and tragic works in the repertoire.",
+  "examples": [
+   {
+    "composer": "bach",
+    "work": "Mass in B minor",
+    "catalog": "BWV 232",
+    "movement": 1,
+    "listen": "Kyrie: four bars of full choral cry, then a long fugal instrumental introduction."
+   },
+   {
+    "composer": "schubert",
+    "work": "Symphony No. 8 in B minor, 'Unfinished'",
+    "catalog": "D. 759",
+    "movement": 1,
+    "listen": "Cellos and basses alone, pianissimo."
+   },
+   {
+    "composer": "tchaikovsky",
+    "work": "Symphony No. 6 in B minor, 'Pathétique'",
+    "catalog": "Op. 74",
+    "movement": 1,
+    "listen": "A solo bassoon rises out of the darkness of divided double basses."
+   },
+   {
+    "composer": "dvorak",
+    "work": "Cello Concerto in B minor",
+    "catalog": "Op. 104",
+    "movement": 1,
+    "listen": "Clarinets quietly announce the main theme."
+   }
+  ]
+ },
+ {
+  "id": "a-major",
+  "name": "A major",
+  "mode": "major",
+  "signature": "3 sharps",
+  "sharps": 3,
+  "flats": 0,
+  "accidentals": [
+   "F-sharp",
+   "C-sharp",
+   "G-sharp"
+  ],
+  "scale": [
+   "A",
+   "B",
+   "C-sharp",
+   "D",
+   "E",
+   "F-sharp",
+   "G-sharp"
+  ],
+  "relative": "F-sharp minor",
+  "parallel": "A minor",
+  "character": "Three sharps (F-sharp, C-sharp, G-sharp). Schubart heard declarations of innocent love, contentment, hope of seeing the beloved again, youthful cheerfulness and trust in God. Bright on strings, it is also the key of Mozart's clarinet masterpieces, written for the clarinet in A.",
+  "examples": [
+   {
+    "composer": "beethoven",
+    "work": "Symphony No. 7 in A major",
+    "catalog": "Op. 92",
+    "movement": 1,
+    "listen": "A loud chord, then oboes and long rising scales in the slow introduction."
+   },
+   {
+    "composer": "mendelssohn",
+    "work": "Symphony No. 4 in A major, 'Italian'",
+    "catalog": "Op. 90",
+    "movement": 1,
+    "listen": "Pulsing woodwinds and a leaping, sunny violin theme."
+   },
+   {
+    "composer": "mozart",
+    "work": "Clarinet Concerto in A major",
+    "catalog": "K. 622",
+    "movement": 1,
+    "listen": "The strings present the gracious main theme before the clarinet enters."
+   },
+   {
+    "composer": "mozart",
+    "work": "Piano Sonata No. 11 in A major",
+    "catalog": "K. 331",
+    "movement": 1,
+    "listen": "A gentle theme in 6/8, the subject of variations."
+   }
+  ]
+ },
+ {
+  "id": "f-sharp-minor",
+  "name": "F-sharp minor",
+  "mode": "minor",
+  "signature": "3 sharps",
+  "sharps": 3,
+  "flats": 0,
+  "accidentals": [
+   "F-sharp",
+   "C-sharp",
+   "G-sharp"
+  ],
+  "scale": [
+   "F-sharp",
+   "G-sharp",
+   "A",
+   "B",
+   "C-sharp",
+   "D",
+   "E"
+  ],
+  "relative": "A major",
+  "parallel": "F-sharp major",
+  "character": "Three sharps (F-sharp, C-sharp, G-sharp). Schubart called it a gloomy key that tugs at passion like a dog biting a dress, with resentment and discontent as its language. It was rare in the eighteenth century because horns could hardly play in it, which makes Haydn's 'Farewell' Symphony all the more striking.",
+  "examples": [
+   {
+    "composer": "haydn",
+    "work": "Symphony No. 45 in F-sharp minor, 'Farewell'",
+    "catalog": "Hob. I:45",
+    "movement": 1,
+    "listen": "Agitated falling arpeggios in the violins over throbbing repeated notes."
+   },
+   {
+    "composer": "rachmaninoff",
+    "work": "Piano Concerto No. 1 in F-sharp minor",
+    "catalog": "Op. 1",
+    "movement": 1,
+    "listen": "A horn fanfare, then the piano crashes down in double octaves."
+   },
+   {
+    "composer": "mozart",
+    "work": "Piano Concerto No. 23 in A major",
+    "catalog": "K. 488",
+    "movement": 2,
+    "listen": "Adagio: the piano alone sings a sad siciliano in F-sharp minor, Mozart's only movement in this key."
+   }
+  ]
+ },
+ {
+  "id": "e-major",
+  "name": "E major",
+  "mode": "major",
+  "signature": "4 sharps",
+  "sharps": 4,
+  "flats": 0,
+  "accidentals": [
+   "F-sharp",
+   "C-sharp",
+   "G-sharp",
+   "D-sharp"
+  ],
+  "scale": [
+   "E",
+   "F-sharp",
+   "G-sharp",
+   "A",
+   "B",
+   "C-sharp",
+   "D-sharp"
+  ],
+  "relative": "C-sharp minor",
+  "parallel": "E minor",
+  "character": "Four sharps (F-sharp, C-sharp, G-sharp, D-sharp). Schubart heard noisy shouts of joy and laughing pleasure, not yet complete delight; Mattheson, by contrast, linked it to desperate, fatal sadness. On strings it is bright and radiant, as in Vivaldi's 'Spring'.",
+  "examples": [
+   {
+    "composer": "vivaldi",
+    "work": "Violin Concerto in E major, 'Spring' (The Four Seasons)",
+    "catalog": "RV 269",
+    "movement": 1,
+    "listen": "The full orchestra's cheerful ritornello, then birdsong trills."
+   },
+   {
+    "composer": "bach",
+    "work": "Violin Concerto in E major",
+    "catalog": "BWV 1042",
+    "movement": 1,
+    "listen": "Three strong notes outlining the E major chord open the ritornello."
+   },
+   {
+    "composer": "bach",
+    "work": "Partita No. 3 in E major for solo violin",
+    "catalog": "BWV 1006",
+    "movement": 1,
+    "listen": "Preludio: a cascade of brilliant running notes."
+   },
+   {
+    "composer": "chopin",
+    "work": "Étude in E major",
+    "catalog": "Op. 10 No. 3",
+    "listen": "A tender, singing melody."
+   }
+  ]
+ },
+ {
+  "id": "c-sharp-minor",
+  "name": "C-sharp minor",
+  "mode": "minor",
+  "signature": "4 sharps",
+  "sharps": 4,
+  "flats": 0,
+  "accidentals": [
+   "F-sharp",
+   "C-sharp",
+   "G-sharp",
+   "D-sharp"
+  ],
+  "scale": [
+   "C-sharp",
+   "D-sharp",
+   "E",
+   "F-sharp",
+   "G-sharp",
+   "A",
+   "B"
+  ],
+  "relative": "E major",
+  "parallel": "C-sharp major",
+  "character": "Four sharps (F-sharp, C-sharp, G-sharp, D-sharp). Schubart described penitential lamentation and intimate conversation with God, sighs of disappointed friendship and love. From Beethoven onward it became a key of brooding intensity.",
+  "examples": [
+   {
+    "composer": "beethoven",
+    "work": "Piano Sonata No. 14 in C-sharp minor, 'Moonlight'",
+    "catalog": "Op. 27 No. 2",
+    "movement": 1,
+    "listen": "Slow triplets under a quiet, dotted melody."
+   },
+   {
+    "composer": "beethoven",
+    "work": "String Quartet No. 14 in C-sharp minor",
+    "catalog": "Op. 131",
+    "movement": 1,
+    "listen": "A slow fugue begins in the first violin alone."
+   },
+   {
+    "composer": "chopin",
+    "work": "Fantaisie-Impromptu in C-sharp minor",
+    "catalog": "Op. 66",
+    "listen": "A sforzando G-sharp, rolling left hand, then racing right-hand runs."
+   },
+   {
+    "composer": "rachmaninoff",
+    "work": "Prelude in C-sharp minor",
+    "catalog": "Op. 3 No. 2",
+    "listen": "Three loud descending notes toll like bells."
+   }
+  ]
+ },
+ {
+  "id": "b-major",
+  "name": "B major",
+  "mode": "major",
+  "signature": "5 sharps",
+  "sharps": 5,
+  "flats": 0,
+  "accidentals": [
+   "F-sharp",
+   "C-sharp",
+   "G-sharp",
+   "D-sharp",
+   "A-sharp"
+  ],
+  "scale": [
+   "B",
+   "C-sharp",
+   "D-sharp",
+   "E",
+   "F-sharp",
+   "G-sharp",
+   "A-sharp"
+  ],
+  "relative": "G-sharp minor",
+  "parallel": "B minor",
+  "character": "Five sharps (F-sharp, C-sharp, G-sharp, D-sharp, A-sharp). Schubart heard it as strongly coloured, announcing wild passions in the most glaring colours: anger, rage, jealousy, fury and despair. Romantic composers used it for radiant transfiguration; Wagner's Tristan und Isolde ends on a B major chord.",
+  "examples": [
+   {
+    "composer": "brahms",
+    "work": "Piano Trio No. 1 in B major",
+    "catalog": "Op. 8",
+    "movement": 1,
+    "listen": "The piano begins a warm melody, soon joined by the cello."
+   },
+   {
+    "composer": "chopin",
+    "work": "Nocturne in B major",
+    "catalog": "Op. 9 No. 3",
+    "listen": "A light, graceful melody over a rocking accompaniment."
+   },
+   {
+    "composer": "bach",
+    "work": "Prelude and Fugue in B major (Well-Tempered Clavier, Book 1)",
+    "catalog": "BWV 868",
+    "movement": 1,
+    "listen": "A gentle, flowing prelude."
+   }
+  ]
+ },
+ {
+  "id": "g-sharp-minor",
+  "name": "G-sharp minor",
+  "mode": "minor",
+  "signature": "5 sharps",
+  "sharps": 5,
+  "flats": 0,
+  "accidentals": [
+   "F-sharp",
+   "C-sharp",
+   "G-sharp",
+   "D-sharp",
+   "A-sharp"
+  ],
+  "scale": [
+   "G-sharp",
+   "A-sharp",
+   "B",
+   "C-sharp",
+   "D-sharp",
+   "E",
+   "F-sharp"
+  ],
+  "relative": "B major",
+  "parallel": "G-sharp major",
+  "enharmonic": "A-flat minor",
+  "character": "Five sharps (F-sharp, C-sharp, G-sharp, D-sharp, A-sharp); its enharmonic twin A-flat minor has seven flats. Schubart, writing of A-flat minor, heard a grumbler whose heart is squeezed until it suffocates, wailing lament and difficult struggle. It is rare and mostly found in piano music.",
+  "examples": [
+   {
+    "composer": "liszt",
+    "work": "La campanella (Grandes études de Paganini No. 3)",
+    "catalog": "S. 141 No. 3",
+    "listen": "High repeated notes ring like a little bell."
+   },
+   {
+    "composer": "chopin",
+    "work": "Prelude in G-sharp minor",
+    "catalog": "Op. 28 No. 12",
+    "listen": "A breathless, driving presto."
+   },
+   {
+    "composer": "bach",
+    "work": "Prelude and Fugue in G-sharp minor (Well-Tempered Clavier, Book 1)",
+    "catalog": "BWV 863",
+    "movement": 1,
+    "listen": "A quiet, flowing prelude."
+   }
+  ]
+ },
+ {
+  "id": "f-sharp-major",
+  "name": "F-sharp major",
+  "mode": "major",
+  "signature": "6 sharps",
+  "sharps": 6,
+  "flats": 0,
+  "accidentals": [
+   "F-sharp",
+   "C-sharp",
+   "G-sharp",
+   "D-sharp",
+   "A-sharp",
+   "E-sharp"
+  ],
+  "scale": [
+   "F-sharp",
+   "G-sharp",
+   "A-sharp",
+   "B",
+   "C-sharp",
+   "D-sharp",
+   "E-sharp"
+  ],
+  "relative": "D-sharp minor",
+  "parallel": "F-sharp minor",
+  "enharmonic": "G-flat major",
+  "character": "Six sharps; its enharmonic twin G-flat major has six flats. Schubart heard triumph over difficulty, the free sigh of relief when obstacles are overcome. In unequal tunings it was a remote, highly coloured key; Romantic pianists loved its warmth under the hand on the black keys (Schubert's Impromptu D. 899 No. 3 and Chopin's 'Black Key' Étude are in G-flat).",
+  "examples": [
+   {
+    "composer": "chopin",
+    "work": "Barcarolle in F-sharp major",
+    "catalog": "Op. 60",
+    "listen": "Deep octaves, then a rocking boat-song rhythm in the left hand."
+   },
+   {
+    "composer": "beethoven",
+    "work": "Piano Sonata No. 24 in F-sharp major",
+    "catalog": "Op. 78",
+    "movement": 1,
+    "listen": "A short, tender Adagio introduction."
+   },
+   {
+    "composer": "chopin",
+    "work": "Nocturne in F-sharp major",
+    "catalog": "Op. 15 No. 2",
+    "listen": "A delicately ornamented melody."
+   },
+   {
+    "composer": "schubert",
+    "work": "Impromptu in G-flat major",
+    "catalog": "D. 899 No. 3",
+    "listen": "A long, serene melody over flowing triplets, in the enharmonic twin key."
+   }
+  ]
+ },
+ {
+  "id": "e-flat-minor",
+  "name": "E-flat minor",
+  "mode": "minor",
+  "signature": "6 flats",
+  "sharps": 0,
+  "flats": 6,
+  "accidentals": [
+   "B-flat",
+   "E-flat",
+   "A-flat",
+   "D-flat",
+   "G-flat",
+   "C-flat"
+  ],
+  "scale": [
+   "E-flat",
+   "F",
+   "G-flat",
+   "A-flat",
+   "B-flat",
+   "C-flat",
+   "D-flat"
+  ],
+  "relative": "G-flat major",
+  "parallel": "E-flat major",
+  "enharmonic": "D-sharp minor",
+  "character": "Six flats; its enharmonic twin D-sharp minor has six sharps. Schubart heard in D-sharp minor the soul's deepest distress, brooding despair and the blackest depression, writing that if ghosts could speak, their speech would approximate this key. It is one of the rarest keys in the repertoire.",
+  "examples": [
+   {
+    "composer": "bach",
+    "work": "Prelude and Fugue in E-flat minor (Well-Tempered Clavier, Book 1)",
+    "catalog": "BWV 853",
+    "movement": 1,
+    "listen": "A solemn, sarabande-like prelude over spread chords; the fugue is written in D-sharp minor."
+   },
+   {
+    "composer": "scriabin",
+    "work": "Étude in D-sharp minor",
+    "catalog": "Op. 8 No. 12",
+    "listen": "Pounding octaves and leaping chords in the enharmonic twin key."
+   },
+   {
+    "composer": "shostakovich",
+    "work": "String Quartet No. 15 in E-flat minor",
+    "catalog": "Op. 144",
+    "movement": 1,
+    "listen": "Elegy: a slow, bleak opening, the instruments entering one by one."
+   }
+  ]
+ },
+ {
+  "id": "d-flat-major",
+  "name": "D-flat major",
+  "mode": "major",
+  "signature": "5 flats",
+  "sharps": 0,
+  "flats": 5,
+  "accidentals": [
+   "B-flat",
+   "E-flat",
+   "A-flat",
+   "D-flat",
+   "G-flat"
+  ],
+  "scale": [
+   "D-flat",
+   "E-flat",
+   "F",
+   "G-flat",
+   "A-flat",
+   "B-flat",
+   "C"
+  ],
+  "relative": "B-flat minor",
+  "parallel": "C-sharp minor",
+  "enharmonic": "C-sharp major",
+  "character": "Five flats; its enharmonic twin C-sharp major has seven sharps. Schubart called it a leering key that cannot laugh but can smile. Romantic composers found it warm and velvety, especially on the piano, where it lies comfortably on the black keys.",
+  "examples": [
+   {
+    "composer": "debussy",
+    "work": "Suite bergamasque: Clair de lune",
+    "catalog": "L. 75",
+    "movement": 3,
+    "listen": "Soft, floating chords in a gently blurred rhythm."
+   },
+   {
+    "composer": "chopin",
+    "work": "Prelude in D-flat major, 'Raindrop'",
+    "catalog": "Op. 28 No. 15",
+    "listen": "A calm melody over a repeated A-flat like falling raindrops."
+   },
+   {
+    "composer": "chopin",
+    "work": "Waltz in D-flat major, 'Minute'",
+    "catalog": "Op. 64 No. 1",
+    "listen": "A whirling right-hand figure over a waltz bass."
+   },
+   {
+    "composer": "dvorak",
+    "work": "Symphony No. 9 in E minor, 'From the New World'",
+    "catalog": "Op. 95",
+    "movement": 2,
+    "listen": "Largo: after hushed brass chords, the cor anglais sings in D-flat major."
+   }
+  ]
+ },
+ {
+  "id": "b-flat-minor",
+  "name": "B-flat minor",
+  "mode": "minor",
+  "signature": "5 flats",
+  "sharps": 0,
+  "flats": 5,
+  "accidentals": [
+   "B-flat",
+   "E-flat",
+   "A-flat",
+   "D-flat",
+   "G-flat"
+  ],
+  "scale": [
+   "B-flat",
+   "C",
+   "D-flat",
+   "E-flat",
+   "F",
+   "G-flat",
+   "A-flat"
+  ],
+  "relative": "D-flat major",
+  "parallel": "B-flat major",
+  "character": "Five flats. Schubart described a quaint creature, often dressed in the garment of night, surly and mocking God and the world. It is a dark, heavy key, and the funeral march of Chopin's Second Sonata gave it a lasting association with mourning.",
+  "examples": [
+   {
+    "composer": "chopin",
+    "work": "Piano Sonata No. 2 in B-flat minor",
+    "catalog": "Op. 35",
+    "movement": 1,
+    "listen": "A grave four-bar introduction, then an agitated, breathless theme."
+   },
+   {
+    "composer": "tchaikovsky",
+    "work": "Piano Concerto No. 1 in B-flat minor",
+    "catalog": "Op. 23",
+    "movement": 1,
+    "listen": "A horn call and huge piano chords under the strings' great melody."
+   },
+   {
+    "composer": "barber",
+    "work": "Adagio for Strings",
+    "catalog": "Op. 11",
+    "listen": "A slow, stepwise melody over held chords."
+   },
+   {
+    "composer": "chopin",
+    "work": "Nocturne in B-flat minor",
+    "catalog": "Op. 9 No. 1",
+    "listen": "A melancholy melody over wide-spread arpeggios."
+   }
+  ]
+ },
+ {
+  "id": "a-flat-major",
+  "name": "A-flat major",
+  "mode": "major",
+  "signature": "4 flats",
+  "sharps": 0,
+  "flats": 4,
+  "accidentals": [
+   "B-flat",
+   "E-flat",
+   "A-flat",
+   "D-flat"
+  ],
+  "scale": [
+   "A-flat",
+   "B-flat",
+   "C",
+   "D-flat",
+   "E-flat",
+   "F",
+   "G"
+  ],
+  "relative": "F minor",
+  "parallel": "A-flat minor",
+  "character": "Four flats. Schubart, surprisingly, called it the key of the grave: death, putrefaction, judgment and eternity. Later composers heard warmth and nobility in it, and it is a favourite key for lyrical slow movements and heroic piano works.",
+  "examples": [
+   {
+    "composer": "chopin",
+    "work": "Polonaise in A-flat major, 'Heroic'",
+    "catalog": "Op. 53",
+    "listen": "A rising chromatic introduction, then the proud polonaise theme."
+   },
+   {
+    "composer": "beethoven",
+    "work": "Piano Sonata No. 31 in A-flat major",
+    "catalog": "Op. 110",
+    "movement": 1,
+    "listen": "A gentle, hymn-like opening marked 'con amabilità'."
+   },
+   {
+    "composer": "liszt",
+    "work": "Liebestraum No. 3",
+    "catalog": "S. 541 No. 3",
+    "listen": "A warm melody in the middle of the texture surrounded by flowing arpeggios."
+   },
+   {
+    "composer": "beethoven",
+    "work": "Piano Sonata No. 8 in C minor, 'Pathétique'",
+    "catalog": "Op. 13",
+    "movement": 2,
+    "listen": "Adagio cantabile: a calm, singing melody in A-flat major."
+   }
+  ]
+ },
+ {
+  "id": "f-minor",
+  "name": "F minor",
+  "mode": "minor",
+  "signature": "4 flats",
+  "sharps": 0,
+  "flats": 4,
+  "accidentals": [
+   "B-flat",
+   "E-flat",
+   "A-flat",
+   "D-flat"
+  ],
+  "scale": [
+   "F",
+   "G",
+   "A-flat",
+   "B-flat",
+   "C",
+   "D-flat",
+   "E-flat"
+  ],
+  "relative": "A-flat major",
+  "parallel": "F major",
+  "character": "Four flats. Schubart heard deep depression, funereal lament and longing for the grave; Mattheson found it mild yet deep and heavy, touched by despair. Composers used it for storms and passion, from Vivaldi's 'Winter' to Beethoven's Appassionata.",
+  "examples": [
+   {
+    "composer": "beethoven",
+    "work": "Piano Sonata No. 23 in F minor, 'Appassionata'",
+    "catalog": "Op. 57",
+    "movement": 1,
+    "listen": "A hushed arpeggio in octaves, two hands far apart, then a trill."
+   },
+   {
+    "composer": "vivaldi",
+    "work": "Violin Concerto in F minor, 'Winter' (The Four Seasons)",
+    "catalog": "RV 297",
+    "movement": 1,
+    "listen": "Shivering repeated notes pile up into icy dissonances."
+   },
+   {
+    "composer": "tchaikovsky",
+    "work": "Symphony No. 4 in F minor",
+    "catalog": "Op. 36",
+    "movement": 1,
+    "listen": "A blazing 'fate' fanfare in horns and bassoons."
+   },
+   {
+    "composer": "chopin",
+    "work": "Piano Concerto No. 2 in F minor",
+    "catalog": "Op. 21",
+    "movement": 1,
+    "listen": "A soft, lyrical orchestral introduction."
+   }
+  ]
+ },
+ {
+  "id": "e-flat-major",
+  "name": "E-flat major",
+  "mode": "major",
+  "signature": "3 flats",
+  "sharps": 0,
+  "flats": 3,
+  "accidentals": [
+   "B-flat",
+   "E-flat",
+   "A-flat"
+  ],
+  "scale": [
+   "E-flat",
+   "F",
+   "G",
+   "A-flat",
+   "B-flat",
+   "C",
+   "D"
+  ],
+  "relative": "C minor",
+  "parallel": "E-flat minor",
+  "character": "Three flats. Schubart called it the key of love, devotion and intimate conversation with God, its three flats symbolising the Trinity. Horns in E-flat sound rich and heroic, which suits Beethoven's Eroica and Emperor; in Mozart's Magic Flute the three flats and three chords carry Masonic symbolism.",
+  "examples": [
+   {
+    "composer": "beethoven",
+    "work": "Symphony No. 3 in E-flat major, 'Eroica'",
+    "catalog": "Op. 55",
+    "movement": 1,
+    "listen": "Two hammer-blow chords, then the cellos' theme."
+   },
+   {
+    "composer": "beethoven",
+    "work": "Piano Concerto No. 5 in E-flat major, 'Emperor'",
+    "catalog": "Op. 73",
+    "movement": 1,
+    "listen": "Three orchestral chords, each followed by a piano flourish."
+   },
+   {
+    "composer": "mozart",
+    "work": "The Magic Flute",
+    "catalog": "K. 620",
+    "movement": "Overture",
+    "listen": "Three solemn chords and a slow introduction, then a quick fugal theme."
+   },
+   {
+    "composer": "haydn",
+    "work": "Symphony No. 103 in E-flat major, 'Drumroll'",
+    "catalog": "Hob. I:103",
+    "movement": 1,
+    "listen": "A timpani roll opens the symphony."
+   }
+  ]
+ },
+ {
+  "id": "c-minor",
+  "name": "C minor",
+  "mode": "minor",
+  "signature": "3 flats",
+  "sharps": 0,
+  "flats": 3,
+  "accidentals": [
+   "B-flat",
+   "E-flat",
+   "A-flat"
+  ],
+  "scale": [
+   "C",
+   "D",
+   "E-flat",
+   "F",
+   "G",
+   "A-flat",
+   "B-flat"
+  ],
+  "relative": "E-flat major",
+  "parallel": "C major",
+  "character": "Three flats. Schubart heard a declaration of love and the lament of unhappy love. For Beethoven, however, C minor was the key of struggle and pathos: the Fifth Symphony, the Pathétique Sonata, the Third Piano Concerto and the Coriolan Overture, so that 'Beethoven's C minor mood' became a byword.",
+  "examples": [
+   {
+    "composer": "beethoven",
+    "work": "Symphony No. 5 in C minor",
+    "catalog": "Op. 67",
+    "movement": 1,
+    "listen": "The short-short-short-long motif, fortissimo."
+   },
+   {
+    "composer": "beethoven",
+    "work": "Piano Sonata No. 8 in C minor, 'Pathétique'",
+    "catalog": "Op. 13",
+    "movement": 1,
+    "listen": "A heavy fortepiano chord and dotted rhythms."
+   },
+   {
+    "composer": "mozart",
+    "work": "Piano Concerto No. 24 in C minor",
+    "catalog": "K. 491",
+    "movement": 1,
+    "listen": "A brooding chromatic theme in unison."
+   },
+   {
+    "composer": "rachmaninoff",
+    "work": "Piano Concerto No. 2 in C minor",
+    "catalog": "Op. 18",
+    "movement": 1,
+    "listen": "Tolling piano chords alone, growing louder."
+   }
+  ]
+ },
+ {
+  "id": "b-flat-major",
+  "name": "B-flat major",
+  "mode": "major",
+  "signature": "2 flats",
+  "sharps": 0,
+  "flats": 2,
+  "accidentals": [
+   "B-flat",
+   "E-flat"
+  ],
+  "scale": [
+   "B-flat",
+   "C",
+   "D",
+   "E-flat",
+   "F",
+   "G",
+   "A"
+  ],
+  "relative": "G minor",
+  "parallel": "B-flat minor",
+  "character": "Two flats. Schubart heard cheerful love, a clear conscience, hope and aspiration for a better world. Natural for wind instruments in B-flat, it is a warm, open key used for some of Beethoven's grandest chamber and piano works.",
+  "examples": [
+   {
+    "composer": "beethoven",
+    "work": "Piano Sonata No. 29 in B-flat major, 'Hammerklavier'",
+    "catalog": "Op. 106",
+    "movement": 1,
+    "listen": "A huge leaping chord gesture launches the sonata."
+   },
+   {
+    "composer": "beethoven",
+    "work": "Piano Trio in B-flat major, 'Archduke'",
+    "catalog": "Op. 97",
+    "movement": 1,
+    "listen": "The piano opens with a broad, noble theme."
+   },
+   {
+    "composer": "schubert",
+    "work": "Piano Sonata in B-flat major",
+    "catalog": "D. 960",
+    "movement": 1,
+    "listen": "A calm hymn-like theme, then a distant bass trill."
+   },
+   {
+    "composer": "brahms",
+    "work": "Piano Concerto No. 2 in B-flat major",
+    "catalog": "Op. 83",
+    "movement": 1,
+    "listen": "A solo horn calls and the piano answers."
+   }
+  ]
+ },
+ {
+  "id": "g-minor",
+  "name": "G minor",
+  "mode": "minor",
+  "signature": "2 flats",
+  "sharps": 0,
+  "flats": 2,
+  "accidentals": [
+   "B-flat",
+   "E-flat"
+  ],
+  "scale": [
+   "G",
+   "A",
+   "B-flat",
+   "C",
+   "D",
+   "E-flat",
+   "F"
+  ],
+  "relative": "B-flat major",
+  "parallel": "G major",
+  "character": "Two flats. Schubart heard discontent, uneasiness, worry over a failed plan, gnashing of teeth: resentment and dislike. For Mozart it was a key of restless, private anguish: his Symphonies No. 25 and No. 40, the String Quintet K. 516 and Pamina's lament in The Magic Flute.",
+  "examples": [
+   {
+    "composer": "mozart",
+    "work": "Symphony No. 40 in G minor",
+    "catalog": "K. 550",
+    "movement": 1,
+    "listen": "Murmuring violas, then the violins' sighing theme."
+   },
+   {
+    "composer": "mozart",
+    "work": "Symphony No. 25 in G minor",
+    "catalog": "K. 183",
+    "movement": 1,
+    "listen": "Agitated syncopated strings in unison."
+   },
+   {
+    "composer": "bach",
+    "work": "Fugue in G minor, 'Little'",
+    "catalog": "BWV 578",
+    "listen": "The fugue subject alone on the organ."
+   },
+   {
+    "composer": "bruch",
+    "work": "Violin Concerto No. 1 in G minor",
+    "catalog": "Op. 26",
+    "movement": 1,
+    "listen": "A timpani roll and woodwind chords, then the violin's free solo."
+   }
+  ]
+ },
+ {
+  "id": "f-major",
+  "name": "F major",
+  "mode": "major",
+  "signature": "1 flat",
+  "sharps": 0,
+  "flats": 1,
+  "accidentals": [
+   "B-flat"
+  ],
+  "scale": [
+   "F",
+   "G",
+   "A",
+   "B-flat",
+   "C",
+   "D",
+   "E"
+  ],
+  "relative": "D minor",
+  "parallel": "F minor",
+  "character": "One flat (B-flat). Schubart heard complaisance and calm; Mattheson praised F major as capable of expressing the most beautiful sentiments in the world. With horns in F it has a pastoral glow, as in Beethoven's Pastoral Symphony.",
+  "examples": [
+   {
+    "composer": "beethoven",
+    "work": "Symphony No. 6 in F major, 'Pastoral'",
+    "catalog": "Op. 68",
+    "movement": 1,
+    "listen": "A gentle country tune over a drone-like bass."
+   },
+   {
+    "composer": "bach",
+    "work": "Brandenburg Concerto No. 2 in F major",
+    "catalog": "BWV 1047",
+    "movement": 1,
+    "listen": "Trumpet, recorder, oboe and violin over the strings' bustling ritornello."
+   },
+   {
+    "composer": "dvorak",
+    "work": "String Quartet No. 12 in F major, 'American'",
+    "catalog": "Op. 96",
+    "movement": 1,
+    "listen": "The viola sings a pentatonic tune over shimmering strings."
+   },
+   {
+    "composer": "vivaldi",
+    "work": "Violin Concerto in F major, 'Autumn' (The Four Seasons)",
+    "catalog": "RV 293",
+    "movement": 1,
+    "listen": "A rustic dance of the harvest festival."
+   }
+  ]
+ },
+ {
+  "id": "d-minor",
+  "name": "D minor",
+  "mode": "minor",
+  "signature": "1 flat",
+  "sharps": 0,
+  "flats": 1,
+  "accidentals": [
+   "B-flat"
+  ],
+  "scale": [
+   "D",
+   "E",
+   "F",
+   "G",
+   "A",
+   "B-flat",
+   "C"
+  ],
+  "relative": "F major",
+  "parallel": "D major",
+  "character": "One flat (B-flat). Schubart heard melancholy womanliness and brooding spleen; Mattheson found it devout, calm and grand. For Mozart it was the key of death and the supernatural: the Requiem, the Commendatore in Don Giovanni and the stormy Piano Concerto No. 20. Beethoven's Ninth begins in D minor.",
+  "examples": [
+   {
+    "composer": "mozart",
+    "work": "Requiem in D minor",
+    "catalog": "K. 626",
+    "movement": 1,
+    "listen": "Introitus: bassoons and basset horns enter in sombre imitation."
+   },
+   {
+    "composer": "beethoven",
+    "work": "Symphony No. 9 in D minor",
+    "catalog": "Op. 125",
+    "movement": 1,
+    "listen": "Bare fifths and tremolo, out of which the theme crashes down."
+   },
+   {
+    "composer": "bach",
+    "work": "Toccata and Fugue in D minor",
+    "catalog": "BWV 565",
+    "movement": 1,
+    "listen": "An ornamented flourish and plunging run on the organ."
+   },
+   {
+    "composer": "bach",
+    "work": "Partita No. 2 in D minor for solo violin",
+    "catalog": "BWV 1004",
+    "movement": 5,
+    "listen": "Chaconne: solemn chords on the solo violin."
+   }
+  ]
+ }
+]
