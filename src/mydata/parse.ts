@@ -132,7 +132,7 @@ const ALIASES: Record<string, string[]> = {
   TWN: ['taiwan province of china', 'chinese taipei', 'taiwan'], XKX: ['kosovo', 'owid kos'], NLD: ['netherlands', 'holland', 'paises bajos'],
   STP: ['sao tome and principe'], BIH: ['bosnia', 'bosnia herzegovina'], TTO: ['trinidad', 'trinidad tobago'], ATG: ['antigua'],
   DOM: ['dominican rep'], CAF: ['central african rep', 'car'], ARE: ['uae', 'emiratos arabes'], SAU: ['ksa'], PNG: ['png'],
-  VIR: ['virgin islands us', 'us virgin islands'], VGB: ['british virgin islands', 'virgin islands british'], CYN: ['northern cyprus'],
+  VIR: ['virgin islands us', 'us virgin islands'], VGB: ['british virgin islands', 'virgin islands british'],
   MEX: ['mejico'], PER: ['peru'], BRA: ['brasil'], DEU: ['alemania'], ESP: ['espana'], JPN: ['japon'], CHN: ['china peoples republic of', 'peoples republic of china'],
 };
 
@@ -141,8 +141,9 @@ const GROUP = /\b(world|mundo|income|ingreso|countries|paises|region|union|ida|i
 
 /** Places that some files list on their own but this map draws as part of a country (France's overseas
  * departments, the Caribbean Netherlands...): set aside and named, not reported as unknown. */
-const PARTS = new Set(['GUF', 'GLP', 'MTQ', 'MYT', 'REU', 'BES', 'SJM', 'TKL', 'CXR', 'CCK', 'ANT']);
-const PART_NAMES = /^(french guiana|guyane|guayana francesa|guadeloupe|guadalupe|martinique|martinica|mayotte|reunion|bonaire sint eustatius and saba|caribbean netherlands|bonaire|channel islands|svalbard and jan mayen|svalbard|tokelau|christmas island|cocos keeling islands|netherlands antilles)$/;
+// (Since v0.58.1 also the north of Cyprus, Somaliland and Baikonur, drawn in Cyprus, Somalia and Kazakhstan.)
+const PARTS = new Set(['GUF', 'GLP', 'MTQ', 'MYT', 'REU', 'BES', 'SJM', 'TKL', 'CXR', 'CCK', 'ANT', 'CYN', 'SOL', 'KAB']);
+const PART_NAMES = /^(french guiana|guyane|guayana francesa|guadeloupe|guadalupe|martinique|martinica|mayotte|reunion|bonaire sint eustatius and saba|caribbean netherlands|bonaire|channel islands|svalbard and jan mayen|svalbard|tokelau|christmas island|cocos keeling islands|netherlands antilles|northern cyprus|turkish republic of northern cyprus|north cyprus|somaliland|baikonur)$/;
 
 export type CountryMatch = string | 'group' | 'part' | null;
 export interface CountryIndex { match(raw: string): CountryMatch; name(id: string, lang: 'en' | 'es'): string }

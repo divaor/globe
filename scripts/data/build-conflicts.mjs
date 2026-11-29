@@ -47,6 +47,7 @@ import { topology } from 'topojson-server';
 import { presimplify, simplify, sphericalTriangleArea } from 'topojson-simplify';
 import { geoArea, geoCircle, geoDistance, geoGraticule10, geoInterpolate, geoOrthographic, geoPath } from 'd3-geo';
 import { rewindTopology } from './winding.mjs';
+import { WHOLE } from './whole-countries.mjs';
 import { paleoMa, tooOld, plateFor, rotate, paleoLand, PALEO_YEARS } from './paleo-rot.mjs';
 import { attachGames, gamesIds, gamesSides } from './games/attach.mjs';
 import { expandLife, FIELDS as LIFE_FIELDS, PAIRS as LIFE_PAIRS, STEP_KINDS as LIFE_STEPS } from './lives/expand.mjs';
@@ -286,7 +287,8 @@ function landIn(mp, where) {
 
 /**
  * Resolves an area expression to a MultiPolygon.
- *   "DEU"                                   a country of today (see --list countries)
+ *   "DEU"                                   a country of today (see --list countries); "CYN", "SOL", "KAB": that
+ *                                           region of Cyprus, Somalia or Kazakhstan (Northern Cyprus, Somaliland, Baikonur)
  *   { "a1": "ESP", "names": [...] }          provinces/states of a country (or "except": [...], or all)
  *   { "hist": "Mongol Empire", "year": 1279 } a polity on a historical map (see --list hist 1279)
  *   { "poly": [[lon, lat], ...] }            a drawn polygon (its edges are great circles; with "dense": true
@@ -301,7 +303,14 @@ function landIn(mp, where) {
  *   [ area, area, ... ]                      union
  *   { "union": [...] }, { "and": [...] }, { "minus": [first, ...others] }
  */
+// Since v0.58.1 Northern Cyprus, Somaliland and Baikonur are drawn in their countries (whole-countries.mjs); a story
+// that names one means that land alone: its region of the country it is drawn in.
+const PART_REGION = { CYN: 'Northern Cyprus', SOL: 'Somaliland', KAB: 'Baikonur' };
+
 function resolve(expr, ctx, where) {
+  if (typeof expr === 'string' && PART_REGION[expr] && !loadCountries().has(expr)) {
+    return resolve({ a1: WHOLE[expr], names: [PART_REGION[expr]], now: true }, ctx, where);
+  }
   if (typeof expr === 'string') {
     const c = loadCountries().get(expr);
     if (!c) {

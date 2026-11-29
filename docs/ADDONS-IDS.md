@@ -594,7 +594,6 @@ ISO 3166-1 alpha-3 codes, in capitals: `"country"` of items, Fill the map target
 | AUT | Austria | Austria | EU |
 | AZE | Azerbaijan | Azerbaiyán | AS |
 | BHR | Bahrain | Baréin | AS |
-| KAB | Baikonur | Baikonur | AS |
 | BJN | Bajo Nuevo Bank | Bajo Nuevo | NA |
 | BGD | Bangladesh | Bangladés | AS |
 | BRB | Barbados | Barbados | NA |
@@ -784,7 +783,6 @@ ISO 3166-1 alpha-3 codes, in capitals: `"country"` of items, Fill the map target
 | SVN | Slovenia | Eslovenia | EU |
 | SLB | Solomon Islands | Islas Salomón | OC |
 | SOM | Somalia | Somalia | AF |
-| SOL | Somaliland | Somalilandia | AF |
 | ZAF | South Africa | Sudáfrica | AF |
 | SGS | South Georgia and the South Sandwich Islands | Islas Georgias del Sur y Sandwich del Sur | SS |
 | KOR | South Korea | Corea del Sur | AS |
@@ -808,7 +806,6 @@ ISO 3166-1 alpha-3 codes, in capitals: `"country"` of items, Fill the map target
 | TTO | Trinidad and Tobago | Trinidad y Tobago | NA |
 | TUN | Tunisia | Túnez | AF |
 | TUR | Turkey | Turquía | AS |
-| CYN | Turkish Republic of Northern Cyprus | República Turca del Norte de Chipre | AS |
 | TKM | Turkmenistan | Turkmenistán | AS |
 | TCA | Turks and Caicos Islands | Islas Turcas y Caicos | NA |
 | TUV | Tuvalu | Tuvalu | OC |
@@ -816,7 +813,6 @@ ISO 3166-1 alpha-3 codes, in capitals: `"country"` of items, Fill the map target
 | UKR | Ukraine | Ucrania | EU |
 | ARE | United Arab Emirates | Emiratos Árabes Unidos | AS |
 | GBR | United Kingdom | Reino Unido | EU |
-| CNM | United Nations Buffer Zone in Cyprus | Línea Verde | AS |
 | UMI | United States Minor Outlying Islands | Islas ultramarinas de Estados Unidos | NA |
 | USA | United States of America | Estados Unidos | NA |
 | VIR | United States Virgin Islands | Islas Vírgenes de los Estados Unidos | NA |

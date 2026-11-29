@@ -61,8 +61,9 @@ const smooth = (a: number, b: number, x: number) => { const t = Math.max(0, Math
  * Draws a world on a canvas, `hgt` CSS pixels tall, the world's radius filling `fill` of half the height (Saturn's
  * rings need room: its canvas is wider). Returns the screen axes (right, up) for placing moons beside it.
  */
-export function drawDisc(canvas: HTMLCanvasElement, w: number, hgt: number, v: DiscView, fill = 0.92): { right: V3; up: V3; px: number } {
-  const dpr = Math.min(2, devicePixelRatio || 1);
+export function drawDisc(canvas: HTMLCanvasElement, w: number, hgt: number, v: DiscView, fill = 0.92, scale?: number): { right: V3; up: V3; px: number } {
+  // `scale`: pixels to a CSS pixel (the screen's, at most 2, unless given: fewer while the view moves).
+  const dpr = scale ?? Math.min(2, devicePixelRatio || 1);
   const W = Math.max(1, Math.round(w * dpr)), Hh = Math.max(1, Math.round(hgt * dpr));
   if (canvas.width !== W || canvas.height !== Hh) { canvas.width = W; canvas.height = Hh; }
   canvas.style.width = `${w}px`; canvas.style.height = `${hgt}px`;
