@@ -249,7 +249,7 @@ export class AddonPlayer {
     this.card.hidden = false;
     this.card.classList.toggle('peek', q.peek);
     requestAnimationFrame(() => this.inset());
-    if (q.done) { this.renderResult(); return; }
+    if (q.done) { soundtrack.hold(false); this.renderResult(); return; }
     const cur = q.qs[q.i];
     add(this.card, this.head(`${q.icon} ${L('Question', 'Pregunta')} ${q.i + 1}/${q.qs.length}`, `⭐ ${q.score}`));
     const fb = q.answered ? q.fb : undefined;
@@ -261,6 +261,8 @@ export class AddonPlayer {
     add(this.card, h('div', { class: 'quiz-kind' }, q.title, ' ', customTag(ptx(q.live.pack.name))));
     add(this.card, h('div', { class: 'quiz-q' }, cur.q));
     if (cur.subject && !cur.q.includes(cur.subject.replace(/^\S+\s/, ''))) add(this.card, h('div', { class: 'quiz-item' }, cur.subject));
+    // The quiz's music waits while a question with its own sounds is unanswered (v0.59.0).
+    soundtrack.hold(!q.answered && !!(cur.audio || cur.sounds));
     for (const el of this.media(q.live, cur.img, cur.audio, !q.answered && q.i >= 0)) this.card.append(el);
     if (cur.quote) add(this.card, h('blockquote', { class: 'addon-quote' }, cur.quote));
     if (cur.text) add(this.card, h('p', { class: 'small' }, cur.text));

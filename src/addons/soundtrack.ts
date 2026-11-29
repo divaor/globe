@@ -1,7 +1,7 @@
 // Add-ons (v0.59.0): a pack's background music under its quizzes, daily challenges, Fill the map sets and Master
 // decks (`music`, like a tour's): one sound looped, or a list played in turn and round again, at the set's `volume`.
 // It fades out and waits while a question's, a target's or a card's own sound plays (two pieces at once would hide
-// the one asked about), and comes back after. Readers turn it off with the same switch as the tours' music, which
+// the one asked about), and, in a quiz, until a question with sounds is answered; then it comes back. Readers turn it off with the same switch as the tours' music, which
 // stays off for every pack until turned on again.
 import type { Live } from './addons';
 import type { MediaRef } from './format';
@@ -18,8 +18,9 @@ class Soundtrack {
   private track = 0;
   private volume = 0.4;
   private fade = 0;
-  /** A clip of the app's player (the question's sound) is playing: the music waits. */
+  /** A clip of the app's player (the question's sound) is playing, or a question with sounds waits for its answer: the music waits. */
   private held = false;
+  private pinned = false;
   private off: (() => void) | null = null;
 
   /** Plays a playlist (null or empty: stops). The same list playing goes on. */
@@ -35,7 +36,7 @@ class Soundtrack {
     a.loop = list.length === 1;
     a.src = list[0];
     this.off ??= onClip(() => this.follow());
-    this.held = clipPlaying();
+    this.held = clipPlaying() || this.pinned;
     if (!this.held) this.resume();
   }
 
@@ -43,6 +44,7 @@ class Soundtrack {
   stop() {
     clearInterval(this.fade); this.fade = 0;
     this.list = [];
+    this.pinned = false; this.held = false;
     this.off?.(); this.off = null;
     if (this.el) { this.el.pause(); this.el.removeAttribute('src'); this.el.load(); }
   }
@@ -76,13 +78,23 @@ class Soundtrack {
     return a;
   }
 
+  /**
+   * Keeps the music quiet while a question that has its own sounds waits for its answer (a listening question: the
+   * reader plays the sounds in any order), and lets it come back once answered.
+   */
+  hold(on: boolean) {
+    if (this.pinned === on) return;
+    this.pinned = on;
+    this.follow();
+  }
+
   /** The app's clip player changed: hold the music while a clip plays, bring it back after. */
   private follow() {
-    const now = clipPlaying();
+    const now = clipPlaying() || this.pinned;
     if (now === this.held) return;
     this.held = now;
     if (now) this.fadeTo(0, 400, () => this.el?.pause());
-    else window.setTimeout(() => { if (!this.held) this.resume(); }, 600);
+    else window.setTimeout(() => { if (!this.held) this.resume(); }, 900);
   }
 
   private resume() {

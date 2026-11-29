@@ -112,11 +112,11 @@ export function buildQuizzes(D, K, lessons, log) {
       if (others.length === 2) cmpGenre.push(q({ type: 'listen', q: `Which of these is a ${f.toLowerCase()}?`, answer: sound(w), wrong: others.map(sound), item: w.id }));
     }
   }
-  push({ id: 'compare-era', group: 'Compare by ear', name: 'Compare: which era?', icon: '⚖️', desc: 'Three recordings side by side: find the one from the era asked', count: 8 }, cmpEra);
-  push({ id: 'compare-composer', group: 'Compare by ear', name: 'Compare: which composer?', icon: '⚖️', desc: 'Three pieces from the same era: which one is by the composer asked?', count: 8 }, cmpComposer);
-  push({ id: 'compare-oldest', group: 'Compare by ear', name: 'Compare: which is oldest?', icon: '⚖️', desc: 'Three pieces from different centuries', count: 8 }, cmpOld);
-  push({ id: 'compare-minor', group: 'Compare by ear', name: 'Compare: which is minor?', icon: '⚖️', desc: 'One of three is in a minor key', count: 8 }, cmpMinor);
-  push({ id: 'compare-genre', group: 'Compare by ear', name: 'Compare: which genre?', icon: '⚖️', desc: 'Find the symphony, the opera, the mass…', count: 8 }, cmpGenre);
+  push({ id: 'compare-era', group: 'Compare by ear', name: 'Compare: which era?', icon: '⚖️', desc: 'Three recordings side by side: find the one from the era asked', count: 8, music: music.calm, volume: 0.25 }, cmpEra);
+  push({ id: 'compare-composer', group: 'Compare by ear', name: 'Compare: which composer?', icon: '⚖️', desc: 'Three pieces from the same era: which one is by the composer asked?', count: 8, music: music.calm, volume: 0.25 }, cmpComposer);
+  push({ id: 'compare-oldest', group: 'Compare by ear', name: 'Compare: which is oldest?', icon: '⚖️', desc: 'Three pieces from different centuries', count: 8, music: music.calm, volume: 0.25 }, cmpOld);
+  push({ id: 'compare-minor', group: 'Compare by ear', name: 'Compare: which is minor?', icon: '⚖️', desc: 'One of three is in a minor key', count: 8, music: music.calm, volume: 0.25 }, cmpMinor);
+  push({ id: 'compare-genre', group: 'Compare by ear', name: 'Compare: which genre?', icon: '⚖️', desc: 'Find the symphony, the opera, the mass…', count: 8, music: music.calm, volume: 0.25 }, cmpGenre);
 
   // Instruments by ear (synth instruments)
   const instQs = [];

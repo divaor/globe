@@ -108,7 +108,12 @@ export function buildCore(D, opts, log) {
     const w = resolveWork(ex);
     if (!w?.recs?.length) return null;
     let k = 0;
-    if (ex.movement != null) { const i = w.recs.findIndex((r) => r.movement === ex.movement); if (i >= 0) k = i; }
+    if (ex.movement != null) {
+      // A number ("movement": 2) or a section's name ("Hallelujah"): the recording of that part.
+      const m = ex.movement, f = typeof m === 'string' ? fold(m) : null;
+      const i = w.recs.findIndex((r) => (f ? fold(r.part ?? '').includes(f) : r.movement === m || new RegExp(`(^|\\D)${m}(\\D|$)`).test(r.part ?? '')));
+      if (i >= 0) k = i;
+    }
     return whole ? trackOf(w, k) : clipOf(w, k);
   };
 

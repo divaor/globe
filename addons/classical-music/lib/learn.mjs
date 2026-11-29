@@ -138,7 +138,15 @@ export function buildStories(D, K, log) {
     if (life.length < 5) continue;
     // The composer's recordings, best first, to play through the life.
     const ws = D.works.filter((w) => w.composer === c.id && w.recs.length).sort((a, b) => a.level - b.level || (yearOf(a.year) ?? 0) - (yearOf(b.year) ?? 0));
-    const tracks = ws.map((w) => ({ w, src: K.trackOf(w) })).filter((x) => x.src);
+    let tracks = ws.map((w) => ({ w, src: K.trackOf(w) })).filter((x) => x.src);
+    // No free recording of their own yet: music by their contemporaries (the player names each piece), and the story says so.
+    const borrowed = !tracks.length;
+    if (borrowed) {
+      const by = yearOf(c.born) ?? 1700;
+      tracks = K.worksWithSound.filter((w) => w.era === c.era && w.level <= 2 && !w.parent)
+        .map((w) => ({ w, d: Math.abs((yearOf(D.composerById.get(w.composer)?.born) ?? by) - by) })).sort((a, b) => a.d - b.d).slice(0, 8)
+        .map((x) => ({ w: x.w, src: K.trackOf(x.w) })).filter((x) => x.src);
+    }
     let ti = 0, lastAudio = -99;
     let prevAt = null;
     const steps = [];
@@ -163,7 +171,7 @@ export function buildStories(D, K, log) {
     }
     if (!steps.some((s) => s.audio) && tracks.length) steps[0].audio = tracks[0].src;
     stories.push({ id: `life-${c.id}`, group: `Biographies: ${eraShort(c.era)}`, name: c.name, icon: c.gender === 'f' ? '👩‍🎤' : '🎼',
-      summary: cap(c.text, 240), start: steps[0].date, end: steps[steps.length - 1].date,
+      summary: cap(borrowed && tracks.length ? `${c.text} (No free recording of ${c.name}'s music yet: the story plays music by contemporaries.)` : c.text, 300), start: steps[0].date, end: steps[steps.length - 1].date,
       sides: [{ id: 'life', name: c.name, color: eraColor(c.era) }], steps, _lvl: c.level, _y: yearOf(c.born) ?? 0 });
   }
   stories.sort((a, b) => ERAS.findIndex((e) => a.group.endsWith(eraShort(e.id))) - ERAS.findIndex((e) => b.group.endsWith(eraShort(e.id))) || a._y - b._y);
@@ -202,10 +210,10 @@ export function buildStories(D, K, log) {
     }).filter(Boolean).sort((a, b) => (yearOf(a.date) ?? 0) - (yearOf(b.date) ?? 0));
     if (!steps.length) continue;
     // Keep the music going: steps far from the last music get a track from their era.
-    let since = 99, rot = 0;
+    let since = 3, rot = 0;
     for (const st of steps) {
       if (st.audio) { since = 0; continue; }
-      if (++since >= 6) { const e = ERAS.find((x) => (yearOf(st.date) ?? 0) >= x.start && (yearOf(st.date) ?? 0) < x.end); const pl = music.era[e?.id] ?? []; if (pl.length) { st.audio = pl[rot++ % pl.length]; since = 0; } }
+      if (++since >= 4) { const e = ERAS.find((x) => (yearOf(st.date) ?? 0) >= x.start && (yearOf(st.date) ?? 0) < x.end); const pl = music.era[e?.id] ?? []; if (pl.length) { st.audio = pl[rot++ % pl.length]; since = 0; } }
     }
     stories.push({ id: `story-${slug(s.id)}`, group: 'Histories', name: cap(s.name, 60), icon: s.icon ?? '🎼', summary: cap(s.summary ?? '', 260), start: steps[0].date, end: steps[steps.length - 1].date, ...(sides.length ? { sides } : {}), steps });
   }

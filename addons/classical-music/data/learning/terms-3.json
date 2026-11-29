@@ -1,0 +1,3626 @@
+[
+ {
+  "id": "retransition",
+  "term": "Retransition",
+  "kind": "form-part",
+  "level": 3,
+  "short": "Passage at the end of the development preparing the return home",
+  "text": "The retransition is the passage at the end of a development that prepares the recapitulation, typically by dwelling on the dominant of the home key.",
+  "details": "A dominant pedal or repeated dominant harmony builds expectation so that the return of the first theme in the tonic sounds like an arrival. Beethoven made retransitions moments of suspense, as in the Eroica, where a horn enters with the theme before the rest of the orchestra has reached the tonic.",
+  "examples": [
+   {
+    "synth": "form-sonata",
+    "start": 53,
+    "end": 58,
+    "listen": "The retransition at 0:53 prepares the return of C major."
+   }
+  ],
+  "related": [
+   "development",
+   "recapitulation",
+   "pedal-point",
+   "dominant"
+  ],
+  "eras": [
+   "classical"
+  ]
+ },
+ {
+  "id": "double-exposition",
+  "term": "Double exposition",
+  "kind": "form-part",
+  "level": 3,
+  "short": "Concerto opening with orchestral then solo exposition",
+  "text": "A double exposition is the concerto form's opening: first the orchestra presents the themes, mostly in the tonic, then the soloist enters for a second, modulating exposition.",
+  "details": "Developed from Baroque ritornello form, the double exposition was perfected in Mozart's piano concertos. Beethoven varied it: his Fourth Piano Concerto opens with the piano alone and the Emperor with piano flourishes. Mendelssohn's Violin Concerto (1844) abandoned it, bringing the soloist in almost immediately.",
+  "examples": [
+   {
+    "composer": "mozart",
+    "work": "Piano Concerto No. 20 in D minor",
+    "catalog": "K. 466",
+    "movement": 1,
+    "listen": "The orchestra alone begins the first exposition; the piano waits for its own entrance."
+   },
+   {
+    "composer": "mendelssohn",
+    "work": "Violin Concerto in E minor",
+    "catalog": "Op. 64",
+    "movement": 1,
+    "listen": "No orchestral exposition: the soloist enters after a bar and a half."
+   }
+  ],
+  "related": [
+   "concerto",
+   "ritornello",
+   "exposition"
+  ],
+  "eras": [
+   "classical"
+  ]
+ },
+ {
+  "id": "ritornello",
+  "term": "Ritornello",
+  "aka": [
+   "ritornello form"
+  ],
+  "kind": "form-part",
+  "level": 2,
+  "short": "Recurring orchestral refrain in Baroque concertos and arias",
+  "text": "A ritornello is a recurring passage for the full ensemble; in ritornello form, statements of it in different keys alternate with solo episodes.",
+  "details": "In Vivaldi's concertos the opening tutti ritornello returns, often shortened, in related keys between the soloist's episodes, and finally in the tonic. The same principle shaped Baroque arias and Bach's concerto movements and was the ancestor of the Classical concerto's double exposition. In early opera, a ritornello was an instrumental refrain between sung strophes.",
+  "lang": "Italian: 'little return'",
+  "examples": [
+   {
+    "synth": "form-ritornello",
+    "listen": "Ritornello in C, solo, ritornello in G, solo, ritornello in A minor, solo, ritornello in C."
+   },
+   {
+    "composer": "vivaldi",
+    "work": "Violin Concerto in E major, 'Spring' (The Four Seasons)",
+    "catalog": "RV 269",
+    "movement": 1,
+    "listen": "The cheerful opening ritornello for full strings, which returns between the soloist's episodes."
+   }
+  ],
+  "related": [
+   "episode",
+   "concerto",
+   "tutti",
+   "refrain"
+  ],
+  "eras": [
+   "baroque"
+  ]
+ },
+ {
+  "id": "refrain",
+  "term": "Refrain",
+  "aka": [
+   "chorus",
+   "rondeau"
+  ],
+  "kind": "form-part",
+  "level": 1,
+  "short": "Recurring section returning between contrasting ones",
+  "text": "A refrain is a section of music, and often text, that returns regularly between other sections, like a chorus.",
+  "details": "Refrains structure medieval forms such as the rondeau, virelai and ballade, many songs and the instrumental rondo, whose recurring A section is a refrain. In the French Baroque rondeau, the refrain alternates with couplets.",
+  "examples": [
+   {
+    "synth": "form-rondo",
+    "start": 0,
+    "end": 9,
+    "listen": "The refrain (A) returns at 0:18 and 0:36."
+   }
+  ],
+  "related": [
+   "rondo",
+   "couplet",
+   "ritornello"
+  ],
+  "eras": [
+   "medieval",
+   "baroque"
+  ]
+ },
+ {
+  "id": "couplet",
+  "term": "Couplet",
+  "kind": "form-part",
+  "level": 3,
+  "short": "Episode between refrains in a French rondeau",
+  "text": "In the French Baroque rondeau, a couplet is one of the contrasting episodes that alternate with the recurring refrain.",
+  "details": "François Couperin's harpsichord rondeaux and Rameau's pieces are built as refrain, first couplet, refrain, second couplet, refrain and so on, with couplets usually exploring related keys. The Classical rondo took over the principle, calling them episodes. In French songs, couplet means a verse.",
+  "lang": "French: 'little verse'",
+  "examples": [
+   {
+    "synth": "form-rondo",
+    "start": 9,
+    "end": 18,
+    "listen": "The first episode, B, at 0:09."
+   }
+  ],
+  "related": [
+   "refrain",
+   "rondo",
+   "episode"
+  ],
+  "eras": [
+   "baroque"
+  ]
+ },
+ {
+  "id": "trio",
+  "term": "Trio",
+  "kind": "form-part",
+  "level": 1,
+  "short": "Contrasting middle section of a minuet, scherzo or march",
+  "text": "The trio is the contrasting middle section of a minuet, scherzo or march, after which the first section returns.",
+  "details": "The name comes from the Baroque practice, found in Lully, of scoring the middle dance for just three instruments, typically two oboes and bassoon. In the Classical minuet and trio, the trio is usually lighter or more rustic, often in a related key; afterward the minuet is repeated 'da capo', usually without repeats.",
+  "lang": "Italian: 'trio'",
+  "examples": [
+   {
+    "synth": "form-minuet-trio",
+    "start": 20,
+    "end": 40,
+    "listen": "The trio begins at 0:20."
+   },
+   {
+    "composer": "mozart",
+    "work": "Eine kleine Nachtmusik",
+    "catalog": "K. 525",
+    "movement": 3,
+    "listen": "Menuetto: a bright minuet; its gentler trio follows."
+   }
+  ],
+  "related": [
+   "minuet-and-trio",
+   "scherzo",
+   "da-capo"
+  ],
+  "eras": [
+   "baroque",
+   "classical"
+  ]
+ },
+ {
+  "id": "da-capo",
+  "term": "Da capo",
+  "aka": [
+   "D.C.",
+   "da capo al fine"
+  ],
+  "kind": "form-part",
+  "level": 1,
+  "short": "Repeat from the beginning",
+  "text": "Da capo (D.C.) means 'from the head': go back to the beginning and repeat, usually up to the word 'fine'.",
+  "details": "Da capo instructions save writing out repeats. 'Da capo al fine' means repeat from the start to the word fine (end); 'da capo al coda' means repeat and then jump to the coda. The da capo aria and the minuet and trio both depend on the instruction.",
+  "lang": "Italian: 'from the head'",
+  "examples": [
+   {
+    "synth": "form-minuet-trio",
+    "start": 40,
+    "listen": "At 0:40 the minuet returns da capo."
+   }
+  ],
+  "related": [
+   "dal-segno",
+   "da-capo-aria",
+   "minuet-and-trio",
+   "ternary"
+  ],
+  "eras": [
+   "baroque",
+   "classical"
+  ]
+ },
+ {
+  "id": "dal-segno",
+  "term": "Dal segno",
+  "aka": [
+   "D.S."
+  ],
+  "kind": "form-part",
+  "level": 2,
+  "short": "Repeat from the sign",
+  "text": "Dal segno (D.S.) means repeat from the sign, a stylised S crossed by a line and two dots, instead of from the beginning.",
+  "details": "It is used when a repeat should skip an introduction. 'Dal segno al fine' repeats from the sign to the word fine; 'dal segno al coda' repeats from the sign and then jumps to the coda, marked with a circle crossed by lines.",
+  "lang": "Italian: 'from the sign'",
+  "examples": [],
+  "related": [
+   "da-capo",
+   "coda"
+  ],
+  "eras": [
+   "baroque",
+   "classical"
+  ]
+ },
+ {
+  "id": "binary",
+  "term": "Binary form",
+  "aka": [
+   "AB form"
+  ],
+  "kind": "form",
+  "level": 1,
+  "short": "Two-part form: A and B, usually both repeated",
+  "text": "Binary form has two sections, A and B, each usually repeated (AABB).",
+  "details": "In a typical Baroque binary dance the A section moves from the tonic to the dominant (or relative major) and the B section travels back to the tonic, often starting with A's opening idea in the new key. Almost all Baroque suite movements and Domenico Scarlatti's 555 keyboard sonatas use it. Binary form was the seed from which sonata form grew.",
+  "examples": [
+   {
+    "synth": "form-binary",
+    "listen": "A at 0:00, B at 0:12."
+   }
+  ],
+  "related": [
+   "rounded-binary",
+   "ternary",
+   "suite",
+   "sonata-form"
+  ],
+  "eras": [
+   "baroque"
+  ]
+ },
+ {
+  "id": "rounded-binary",
+  "term": "Rounded binary form",
+  "kind": "form",
+  "level": 2,
+  "short": "Binary form whose second half brings back the opening",
+  "text": "Rounded binary form is a binary form in which the second section ends by returning to the opening material in the tonic: ||: A :||: B A' :||.",
+  "details": "It became the standard form for Classical minuets, trios and themes for variations. Its pattern of statement, departure and return in the tonic is a small-scale model of sonata form. The theme of the first movement of Mozart's Sonata K. 331 is rounded binary.",
+  "examples": [
+   {
+    "composer": "mozart",
+    "work": "Piano Sonata No. 11 in A major",
+    "catalog": "K. 331",
+    "movement": 1,
+    "listen": "The theme: a first phrase, a contrasting phrase, then the opening returns."
+   }
+  ],
+  "related": [
+   "binary",
+   "ternary",
+   "sonata-form",
+   "minuet-and-trio"
+  ],
+  "eras": [
+   "classical"
+  ]
+ },
+ {
+  "id": "ternary",
+  "term": "Ternary form",
+  "aka": [
+   "ABA form"
+  ],
+  "kind": "form",
+  "level": 1,
+  "short": "Three-part form: A, contrasting B, A again",
+  "text": "Ternary form has three sections, ABA: a first section, a contrasting middle and a return of the first.",
+  "details": "Unlike rounded binary, the A section of ternary form is complete in itself, ending in the tonic. The da capo aria, the minuet and trio and many nocturnes and character pieces are ternary. Chopin's 'Raindrop' Prelude sets a dark middle section in C-sharp minor between two calm sections in D-flat.",
+  "examples": [
+   {
+    "synth": "form-ternary",
+    "listen": "A at 0:00, B at 0:12, A at 0:24."
+   },
+   {
+    "composer": "chopin",
+    "work": "Prelude in D-flat major, 'Raindrop'",
+    "catalog": "Op. 28 No. 15",
+    "listen": "The calm A section, with its repeated A-flat; a darker middle section follows."
+   }
+  ],
+  "related": [
+   "binary",
+   "rounded-binary",
+   "da-capo-aria",
+   "minuet-and-trio"
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "rondo",
+  "term": "Rondo",
+  "aka": [
+   "rondeau"
+  ],
+  "kind": "form",
+  "level": 1,
+  "short": "A refrain alternating with contrasting episodes (ABACA)",
+  "text": "Rondo is a form in which a main theme (the refrain) returns repeatedly, alternating with contrasting episodes: ABACA or ABACABA.",
+  "details": "Rondo grew from the French rondeau and became the favourite form for lively Classical finales by Haydn, Mozart and Beethoven. Beethoven's 'Für Elise' is a small rondo (A B A C A). The sonata-rondo combines rondo with sonata form.",
+  "lang": "French rondeau: 'little round'",
+  "examples": [
+   {
+    "synth": "form-rondo",
+    "listen": "A at 0:00, B at 0:09, A at 0:18, C at 0:27, A at 0:36."
+   },
+   {
+    "composer": "beethoven",
+    "work": "Für Elise",
+    "catalog": "WoO 59",
+    "listen": "The famous refrain, which returns between two contrasting episodes."
+   }
+  ],
+  "related": [
+   "refrain",
+   "episode",
+   "sonata-rondo",
+   "couplet"
+  ],
+  "eras": [
+   "classical"
+  ]
+ },
+ {
+  "id": "sonata-form",
+  "term": "Sonata form",
+  "aka": [
+   "sonata-allegro form",
+   "first-movement form"
+  ],
+  "kind": "form",
+  "level": 1,
+  "short": "Exposition, development and recapitulation",
+  "text": "Sonata form is the principal form of Classical and Romantic first movements: an exposition with two key areas, a development and a recapitulation, sometimes framed by an introduction and coda.",
+  "details": "It grew in the mid-eighteenth century out of binary form and was perfected by Haydn, Mozart and Beethoven in Vienna; the name and the textbook description came later, from writers such as Reicha, Czerny and above all A. B. Marx (1845). Its drama is tonal: themes presented in two keys are reconciled in the tonic. It shaped symphonies, sonatas, quartets and concertos for 150 years.",
+  "examples": [
+   {
+    "synth": "form-sonata",
+    "listen": "A complete sonata form in 90 seconds, with exposition, development, false recapitulation, recapitulation and coda."
+   },
+   {
+    "composer": "mozart",
+    "work": "Piano Sonata No. 16 in C major",
+    "catalog": "K. 545",
+    "movement": 1,
+    "listen": "A compact sonata-form movement: the first subject opens over an Alberti bass."
+   }
+  ],
+  "related": [
+   "exposition",
+   "development",
+   "recapitulation",
+   "coda",
+   "sonata"
+  ],
+  "eras": [
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "sonata-rondo",
+  "term": "Sonata-rondo",
+  "kind": "form",
+  "level": 3,
+  "short": "Rondo whose episodes behave like sonata form",
+  "text": "Sonata-rondo is a hybrid form, ABACAB'A, in which the first episode returns in the tonic like a recapitulated second subject, and the central episode works like a development.",
+  "details": "Mozart and Beethoven used sonata-rondo for many finales, combining the rondo's tuneful returns with sonata form's tonal drama. The finale of Beethoven's Pathétique Sonata is a well-known example.",
+  "examples": [
+   {
+    "composer": "beethoven",
+    "work": "Piano Sonata No. 8 in C minor, 'Pathétique'",
+    "catalog": "Op. 13",
+    "movement": 3,
+    "listen": "Rondo: the refrain in C minor, which returns between episodes."
+   }
+  ],
+  "related": [
+   "rondo",
+   "sonata-form"
+  ],
+  "eras": [
+   "classical"
+  ]
+ },
+ {
+  "id": "theme-and-variations",
+  "term": "Theme and variations",
+  "aka": [
+   "variations"
+  ],
+  "kind": "form",
+  "level": 1,
+  "short": "A theme followed by a series of altered versions",
+  "text": "Theme and variations presents a theme and then a series of variations that alter it in melody, harmony, rhythm, texture or mode while keeping it recognisable.",
+  "details": "Variation is one of music's oldest procedures. Landmarks include Bach's Goldberg Variations (1741), Mozart's twelve variations on 'Ah vous dirai-je, Maman' (Twinkle, Twinkle), Haydn's 'Emperor' Quartet, Beethoven's Diabelli Variations and Brahms's Variations on a Theme by Haydn. Variations on a repeating bass are a separate family (ground bass, passacaglia, chaconne).",
+  "examples": [
+   {
+    "synth": "form-variations",
+    "listen": "Theme, ornamented variation, minor variation, triplet variation."
+   },
+   {
+    "composer": "mozart",
+    "work": "Twelve Variations on 'Ah vous dirai-je, Maman'",
+    "catalog": "K. 265",
+    "listen": "The simple theme everyone knows as 'Twinkle, Twinkle, Little Star'."
+   },
+   {
+    "composer": "haydn",
+    "work": "String Quartet in C major, 'Emperor'",
+    "catalog": "Op. 76 No. 3",
+    "movement": 2,
+    "listen": "The hymn theme, later given to each instrument in turn."
+   }
+  ],
+  "related": [
+   "ground-bass",
+   "passacaglia",
+   "chaconne",
+   "theme"
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "strophic",
+  "term": "Strophic form",
+  "aka": [
+   "modified strophic"
+  ],
+  "kind": "form",
+  "level": 1,
+  "short": "Every verse sung to the same music",
+  "text": "Strophic form sets every verse (strophe) of a poem to the same music, like a hymn or folk song.",
+  "details": "Strophic songs are simple and memorable; Schubert's 'Heidenröslein' sets each of Goethe's three verses to the same tune. In modified strophic form, the music changes for some verses, as in Schubert's 'Die Forelle', where the verse describing the trout's capture is set to new music.",
+  "lang": "Greek strophe: 'turning, verse'",
+  "examples": [
+   {
+    "synth": "form-strophic",
+    "listen": "One tune, three verses with the same music."
+   },
+   {
+    "composer": "schubert",
+    "work": "Heidenröslein",
+    "catalog": "D. 257",
+    "listen": "A simple folk-like tune; each verse uses the same music."
+   }
+  ],
+  "related": [
+   "through-composed",
+   "lied"
+  ],
+  "eras": [
+   "romantic"
+  ]
+ },
+ {
+  "id": "through-composed",
+  "term": "Through-composed",
+  "aka": [
+   "durchkomponiert"
+  ],
+  "kind": "form",
+  "level": 2,
+  "short": "Song with new music for each part of the text",
+  "text": "A through-composed song has new music for each section of the text instead of repeating music for each verse.",
+  "details": "Through-composition lets the music follow a narrative or dramatic text. Schubert's Erlkönig (1815) is the classic example: as the ride through the night grows more desperate, the music changes for the narrator, the father, the feverish child and the seductive Erlking.",
+  "lang": "German durchkomponiert",
+  "examples": [
+   {
+    "synth": "form-through-composed",
+    "listen": "A song that never repeats."
+   },
+   {
+    "composer": "schubert",
+    "work": "Erlkönig",
+    "catalog": "D. 328",
+    "listen": "Galloping piano triplets launch a song whose music changes with each speaker."
+   }
+  ],
+  "related": [
+   "strophic",
+   "lied"
+  ],
+  "eras": [
+   "romantic"
+  ]
+ },
+ {
+  "id": "ground-bass",
+  "term": "Ground bass",
+  "aka": [
+   "basso ostinato",
+   "ground"
+  ],
+  "kind": "form",
+  "level": 2,
+  "short": "A repeating bass line under changing upper parts",
+  "text": "A ground bass (basso ostinato) is a short bass line repeated many times while the upper parts vary above it.",
+  "details": "Ground basses were especially popular in seventeenth-century Italy and England. Purcell was a master: Dido's lament 'When I am laid in earth' unfolds over a descending chromatic ground, and Monteverdi's 'Lamento della ninfa' uses a descending tetrachord. The passacaglia and chaconne are ground-bass forms, and Pachelbel's Canon rests on one.",
+  "examples": [
+   {
+    "synth": "ground-bass"
+   },
+   {
+    "composer": "purcell",
+    "work": "Dido and Aeneas",
+    "catalog": "Z. 626",
+    "movement": "When I am laid in earth",
+    "listen": "The ground bass descends chromatically alone before Dido begins her lament."
+   }
+  ],
+  "related": [
+   "passacaglia",
+   "chaconne",
+   "ostinato",
+   "theme-and-variations"
+  ],
+  "eras": [
+   "baroque"
+  ]
+ },
+ {
+  "id": "passacaglia",
+  "term": "Passacaglia",
+  "aka": [
+   "passacaille",
+   "pasacalle"
+  ],
+  "kind": "form",
+  "level": 2,
+  "short": "Continuous variations over a repeated bass, usually triple time",
+  "text": "A passacaglia is a set of continuous variations over a repeated bass line or harmonic pattern, usually in slow triple time.",
+  "details": "It began as a Spanish guitar ritornello, the pasacalle, around 1600, and became a serious variation form in Italian, French and German Baroque music. Bach's Passacaglia in C minor for organ presents its eight-bar theme alone in the pedals, then builds twenty variations and a fugue. Twentieth-century examples include Webern's Passacaglia Op. 1 and Britten's operas.",
+  "lang": "Spanish pasacalle: 'walk the street'",
+  "examples": [
+   {
+    "composer": "bach",
+    "work": "Passacaglia and Fugue in C minor",
+    "catalog": "BWV 582",
+    "listen": "The eight-bar theme is stated alone in the organ pedals."
+   }
+  ],
+  "related": [
+   "chaconne",
+   "ground-bass",
+   "theme-and-variations"
+  ],
+  "eras": [
+   "baroque",
+   "modern"
+  ]
+ },
+ {
+  "id": "chaconne",
+  "term": "Chaconne",
+  "aka": [
+   "ciaccona",
+   "chacona"
+  ],
+  "kind": "form",
+  "level": 2,
+  "short": "Variations over a repeating chord progression in triple time",
+  "text": "A chaconne is a set of continuous variations over a repeated harmonic progression or bass, usually in triple time.",
+  "details": "The chacona was a lively, reputedly scandalous dance that reached Spain from the New World around 1600; it slowed into a stately variation form. Distinguishing it from the passacaglia is notoriously difficult. Bach's Chaconne for solo violin, the last movement of the Partita in D minor, is the most famous example; Brahms's Fourth Symphony ends with a chaconne-like set of thirty variations.",
+  "lang": "Spanish chacona",
+  "examples": [
+   {
+    "composer": "bach",
+    "work": "Partita No. 2 in D minor for solo violin",
+    "catalog": "BWV 1004",
+    "movement": 5,
+    "listen": "Chaconne: the theme, in solemn chords, outlines the repeating progression."
+   },
+   {
+    "composer": "brahms",
+    "work": "Symphony No. 4 in E minor",
+    "catalog": "Op. 98",
+    "movement": 4,
+    "listen": "The winds state the eight-chord theme that underpins thirty variations."
+   }
+  ],
+  "related": [
+   "passacaglia",
+   "ground-bass",
+   "theme-and-variations"
+  ],
+  "eras": [
+   "baroque",
+   "romantic"
+  ]
+ },
+ {
+  "id": "minuet-and-trio",
+  "term": "Minuet and trio",
+  "aka": [
+   "minuet",
+   "menuetto",
+   "menuet"
+  ],
+  "kind": "form",
+  "level": 1,
+  "short": "Courtly triple-time dance with contrasting trio, then repeat",
+  "text": "Minuet and trio is a ternary form (minuet, trio, minuet da capo) based on a graceful dance in triple time, each part usually in rounded binary form.",
+  "details": "The minuet was the dance of Louis XIV's court, and Lully introduced it into ballet and opera. It was the only Baroque dance to keep its place in the Classical symphony, sonata and quartet, usually as the third movement, until Beethoven replaced it with the faster scherzo.",
+  "lang": "French menu: 'small' (steps)",
+  "examples": [
+   {
+    "synth": "form-minuet-trio",
+    "listen": "Minuet 0:00, trio 0:20, minuet da capo 0:40."
+   },
+   {
+    "composer": "mozart",
+    "work": "Eine kleine Nachtmusik",
+    "catalog": "K. 525",
+    "movement": 3,
+    "listen": "Menuetto: a crisp courtly dance in three."
+   }
+  ],
+  "related": [
+   "trio",
+   "scherzo",
+   "rounded-binary",
+   "da-capo"
+  ],
+  "eras": [
+   "baroque",
+   "classical"
+  ]
+ },
+ {
+  "id": "scherzo",
+  "term": "Scherzo",
+  "aka": [
+   "scherzo and trio"
+  ],
+  "kind": "form",
+  "level": 1,
+  "short": "Fast, playful triple-time movement replacing the minuet",
+  "text": "A scherzo is a fast, energetic movement in triple time, usually with a trio, that replaced the minuet in symphonies and sonatas.",
+  "details": "Haydn labelled the minuets of his Op. 33 quartets (1781) 'scherzo', but Beethoven established the scherzo as a fast, often humorous or demonic movement; the scherzo of his Ninth opens with an octave leap and a timpani solo. Chopin wrote four large, independent scherzos for piano that are anything but jokes.",
+  "lang": "Italian: 'joke'",
+  "examples": [
+   {
+    "composer": "beethoven",
+    "work": "Symphony No. 9 in D minor",
+    "catalog": "Op. 125",
+    "movement": 2,
+    "listen": "Molto vivace: a falling octave motif, answered by a timpani solo, then a driving fugato."
+   },
+   {
+    "synth": "form-minuet-trio",
+    "listen": "The scherzo keeps the minuet's ternary shape, but much faster."
+   }
+  ],
+  "related": [
+   "minuet-and-trio",
+   "trio"
+  ],
+  "eras": [
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "cyclic-form",
+  "term": "Cyclic form",
+  "aka": [
+   "cyclic"
+  ],
+  "kind": "form",
+  "level": 2,
+  "short": "Themes recurring across several movements",
+  "text": "Cyclic form unifies a multi-movement work by bringing back themes from earlier movements in later ones, often transformed.",
+  "details": "Beethoven recalled the scherzo in the finale of his Fifth Symphony and reviewed the earlier movements at the start of the Ninth's finale. Berlioz's idée fixe and Liszt's thematic transformation pushed the idea further, and César Franck and his pupil d'Indy made cyclic form a principle, as in Franck's Symphony in D minor and Violin Sonata. Debussy's String Quartet is cyclic too.",
+  "examples": [
+   {
+    "composer": "debussy",
+    "work": "String Quartet in G minor",
+    "catalog": "Op. 10",
+    "movement": 1,
+    "listen": "The opening motto theme, which returns transformed in every movement."
+   },
+   {
+    "composer": "tchaikovsky",
+    "work": "Symphony No. 5 in E minor",
+    "catalog": "Op. 64",
+    "movement": 1,
+    "listen": "The clarinets' gloomy motto theme, which reappears in all four movements."
+   }
+  ],
+  "related": [
+   "idee-fixe",
+   "thematic-transformation",
+   "motto",
+   "leitmotif"
+  ],
+  "eras": [
+   "romantic"
+  ]
+ },
+ {
+  "id": "idee-fixe",
+  "term": "Idée fixe",
+  "kind": "form",
+  "level": 2,
+  "short": "Berlioz's recurring theme representing the beloved",
+  "text": "The idée fixe ('fixed idea', obsession) is the recurring melody representing the beloved in Berlioz's Symphonie fantastique (1830), transformed in each movement.",
+  "details": "Berlioz borrowed the term from psychology. The long, yearning melody appears in the first movement, waltzes in the ball scene, is interrupted by the guillotine's blow in the March to the Scaffold and becomes a grotesque jig in the Witches' Sabbath. It was a key forerunner of Liszt's thematic transformation and Wagner's leitmotif.",
+  "lang": "French: 'fixed idea'",
+  "examples": [],
+  "related": [
+   "cyclic-form",
+   "leitmotif",
+   "program-music",
+   "thematic-transformation"
+  ],
+  "eras": [
+   "romantic"
+  ]
+ },
+ {
+  "id": "leitmotif",
+  "term": "Leitmotif",
+  "aka": [
+   "Leitmotiv",
+   "leading motif"
+  ],
+  "kind": "form",
+  "level": 2,
+  "short": "Recurring musical idea linked to a character, object or idea",
+  "text": "A leitmotif is a short recurring musical idea associated with a person, object, place or idea in an opera or other dramatic work.",
+  "details": "Wagner made the leitmotif the basis of his music dramas, above all the Ring cycle, where dozens of motifs (the sword, Valhalla, the Rhine) are transformed and combined to comment on the drama. The term itself was popularised by Hans von Wolzogen in 1876. Puccini, Strauss and film composers from Korngold to John Williams adopted the technique.",
+  "lang": "German: 'leading motif'",
+  "examples": [
+   {
+    "composer": "puccini",
+    "work": "Tosca",
+    "movement": "Act 1",
+    "listen": "Three crashing chords: the motif of the villain Scarpia."
+   },
+   {
+    "composer": "wagner",
+    "work": "Tristan und Isolde",
+    "catalog": "WWV 90",
+    "movement": "Prelude",
+    "listen": "The opening rising phrase and Tristan chord form the motif of longing."
+   }
+  ],
+  "related": [
+   "idee-fixe",
+   "music-drama",
+   "motif",
+   "thematic-transformation"
+  ],
+  "eras": [
+   "romantic"
+  ]
+ },
+ {
+  "id": "thematic-transformation",
+  "term": "Thematic transformation",
+  "aka": [
+   "metamorphosis of themes"
+  ],
+  "kind": "form",
+  "level": 3,
+  "short": "Changing a theme's character while keeping its notes",
+  "text": "Thematic transformation alters a theme's character (rhythm, tempo, harmony, mood) while keeping its pitch outline, so one idea can play many roles.",
+  "details": "Liszt made it his central technique: his single-movement Piano Sonata in B minor and symphonic poems such as Les préludes derive whole works from a few themes transformed from menacing to lyrical to triumphant. Schubert anticipated it in his Wanderer Fantasy; Wagner, Franck and Strauss followed.",
+  "examples": [
+   {
+    "composer": "liszt",
+    "work": "Les préludes",
+    "catalog": "S. 97",
+    "listen": "A short rising three-note motif in the strings at the very start becomes the seed of every theme."
+   },
+   {
+    "synth": "motif-development",
+    "listen": "A motif transformed in rhythm and character."
+   }
+  ],
+  "related": [
+   "cyclic-form",
+   "idee-fixe",
+   "leitmotif",
+   "symphonic-poem"
+  ],
+  "eras": [
+   "romantic"
+  ]
+ },
+ {
+  "id": "arch-form",
+  "term": "Arch form",
+  "aka": [
+   "bridge form",
+   "palindrome"
+  ],
+  "kind": "form",
+  "level": 3,
+  "short": "Symmetrical form such as ABCBA",
+  "text": "Arch form is a symmetrical structure, such as ABCBA, in which sections or movements mirror each other around a central point.",
+  "details": "Bartók favoured it: his Fourth (1928) and Fifth (1934) String Quartets have five movements arranged symmetrically around a central slow movement or scherzo, and single movements are often arch-shaped too. Other composers, including Berg, used palindromic designs.",
+  "examples": [
+   {
+    "composer": "bartok",
+    "work": "String Quartet No. 4",
+    "catalog": "Sz. 91",
+    "movement": 1,
+    "listen": "The opening motifs, which return transformed in the fifth movement, mirroring the first."
+   }
+  ],
+  "related": [
+   "ternary",
+   "retrograde"
+  ],
+  "eras": [
+   "modern"
+  ]
+ },
+ {
+  "id": "motto",
+  "term": "Motto",
+  "aka": [
+   "motto theme",
+   "head motif"
+  ],
+  "kind": "form",
+  "level": 2,
+  "short": "Short recurring theme that unifies a work",
+  "text": "A motto is a short, distinctive theme heard at the start of a work that recurs in later movements or sections as a unifying signature.",
+  "details": "Tchaikovsky's Fifth Symphony opens with a gloomy motto in the clarinets that returns in each movement, triumphantly transformed in the finale. Brahms's Third Symphony uses the notes F–A-flat–F, said to stand for his personal motto 'frei aber froh' (free but happy). In the Renaissance, a 'motto' was a head motif shared by the movements of a Mass.",
+  "lang": "Italian: 'saying'",
+  "examples": [
+   {
+    "composer": "tchaikovsky",
+    "work": "Symphony No. 5 in E minor",
+    "catalog": "Op. 64",
+    "movement": 1,
+    "listen": "Two clarinets play the slow, funereal motto in their low register."
+   },
+   {
+    "composer": "brahms",
+    "work": "Symphony No. 3 in F major",
+    "catalog": "Op. 90",
+    "movement": 1,
+    "listen": "Loud wind chords whose top line spells the motto F–A-flat–F."
+   }
+  ],
+  "related": [
+   "cyclic-form",
+   "leitmotif",
+   "motif"
+  ],
+  "eras": [
+   "romantic"
+  ]
+ },
+ {
+  "id": "symphony",
+  "term": "Symphony",
+  "kind": "genre",
+  "level": 1,
+  "short": "Large orchestral work, usually in four movements",
+  "text": "A symphony is an extended work for orchestra, usually in four movements: a fast sonata-form movement, a slow movement, a minuet or scherzo and a fast finale.",
+  "details": "The symphony grew from the Italian opera overture in the 1730s and 1740s (Sammartini in Milan) and was shaped by the Mannheim orchestra and above all by Haydn, who wrote 104 numbered symphonies. Mozart and Beethoven made it the most prestigious instrumental genre; Beethoven's Ninth (1824) added voices. Brahms, Bruckner, Tchaikovsky, Dvořák, Mahler, Sibelius and Shostakovich carried it into the twentieth century.",
+  "lang": "Greek symphonia: 'sounding together'",
+  "examples": [
+   {
+    "composer": "beethoven",
+    "work": "Symphony No. 5 in C minor",
+    "catalog": "Op. 67",
+    "movement": 1,
+    "listen": "The most famous opening in the symphonic repertoire."
+   },
+   {
+    "composer": "haydn",
+    "work": "Symphony No. 94 in G major, 'Surprise'",
+    "catalog": "Hob. I:94",
+    "movement": 1,
+    "listen": "A gentle slow introduction before a lively Vivace."
+   }
+  ],
+  "related": [
+   "sonata-form",
+   "symphonic-poem"
+  ],
+  "eras": [
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "concerto",
+  "term": "Concerto",
+  "kind": "genre",
+  "level": 1,
+  "short": "Work for soloist and orchestra",
+  "text": "A concerto is a work for one or more soloists and orchestra, usually in three movements (fast, slow, fast).",
+  "details": "The solo concerto emerged in Italy around 1700 with Torelli and Vivaldi, who wrote around 500 concertos using ritornello form. Mozart's piano concertos perfected the Classical concerto with its double exposition and cadenza; the Romantic concerto (Beethoven, Mendelssohn, Chopin, Brahms, Tchaikovsky, Rachmaninoff) became a vehicle for virtuosos. The word suggests both agreement and contest.",
+  "lang": "Italian: 'concert, agreement'",
+  "examples": [
+   {
+    "composer": "vivaldi",
+    "work": "Violin Concerto in E major, 'Spring' (The Four Seasons)",
+    "catalog": "RV 269",
+    "movement": 1,
+    "listen": "The orchestra's ritornello, then the solo violin's birdsong."
+   },
+   {
+    "composer": "tchaikovsky",
+    "work": "Piano Concerto No. 1 in B-flat minor",
+    "catalog": "Op. 23",
+    "movement": 1,
+    "listen": "Horn calls and thunderous piano chords under a sweeping string theme."
+   }
+  ],
+  "related": [
+   "concerto-grosso",
+   "cadenza",
+   "ritornello",
+   "double-exposition"
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "concerto-grosso",
+  "term": "Concerto grosso",
+  "aka": [
+   "concertino",
+   "ripieno"
+  ],
+  "kind": "genre",
+  "level": 2,
+  "short": "Baroque concerto contrasting a small solo group with the full orchestra",
+  "text": "A concerto grosso contrasts a small group of soloists (the concertino) with the full string orchestra (the ripieno or tutti), over basso continuo.",
+  "details": "Corelli's twelve Concerti grossi Op. 6, published in 1714 after his death, were the classic model: the concertino of two violins and cello alternates with the ripieno. Handel's Op. 6 (1739) and Bach's Brandenburg Concertos are later masterpieces. The form faded after 1750 but was revived in the twentieth century by Bloch, Schnittke and others.",
+  "lang": "Italian: 'big concerto'",
+  "examples": [
+   {
+    "composer": "corelli",
+    "work": "Concerto Grosso in G minor, 'Christmas Concerto'",
+    "catalog": "Op. 6 No. 8",
+    "movement": 1,
+    "listen": "A brief chordal opening by the whole group, then a grave passage full of suspensions."
+   },
+   {
+    "composer": "bach",
+    "work": "Brandenburg Concerto No. 2 in F major",
+    "catalog": "BWV 1047",
+    "movement": 1,
+    "listen": "A concertino of trumpet, recorder, oboe and violin against the strings."
+   }
+  ],
+  "related": [
+   "concerto",
+   "tutti",
+   "soli",
+   "basso-continuo"
+  ],
+  "eras": [
+   "baroque"
+  ]
+ },
+ {
+  "id": "sonata",
+  "term": "Sonata",
+  "aka": [
+   "sonata da chiesa",
+   "sonata da camera"
+  ],
+  "kind": "genre",
+  "level": 1,
+  "short": "Instrumental work for one or a few players, in several movements",
+  "text": "A sonata is an instrumental composition, usually in three or four movements, for a solo instrument or a small group such as violin and piano.",
+  "details": "In the Baroque the sonata (a 'sounded' piece, as opposed to the sung cantata) came in two kinds: the sonata da chiesa (church sonata, slow-fast-slow-fast) and the sonata da camera (chamber sonata, a suite of dances). Domenico Scarlatti wrote 555 one-movement keyboard sonatas. The Classical sonata of Haydn, Mozart and Beethoven, usually with a sonata-form first movement, became the backbone of piano and chamber music.",
+  "lang": "Italian: 'sounded'",
+  "examples": [
+   {
+    "composer": "mozart",
+    "work": "Piano Sonata No. 16 in C major",
+    "catalog": "K. 545",
+    "movement": 1,
+    "listen": "A short, clear sonata-form opening movement."
+   },
+   {
+    "composer": "beethoven",
+    "work": "Piano Sonata No. 14 in C-sharp minor, 'Moonlight'",
+    "catalog": "Op. 27 No. 2",
+    "movement": 1,
+    "listen": "An unusual sonata that begins with a slow movement."
+   }
+  ],
+  "related": [
+   "sonata-form",
+   "trio-sonata",
+   "symphony"
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "trio-sonata",
+  "term": "Trio sonata",
+  "kind": "genre",
+  "level": 2,
+  "short": "Baroque sonata for two melody instruments and continuo",
+  "text": "A trio sonata is a Baroque chamber work in three parts, two melody instruments and basso continuo, usually played by four people.",
+  "details": "It was the most popular chamber genre of the Baroque. Corelli's four sets (Op. 1–4, 1681–94) were models across Europe; Purcell, Handel, Telemann and Bach wrote many. Bach's organ trio sonatas give all three parts to one player, and his Musical Offering contains a trio sonata for flute, violin and continuo.",
+  "examples": [
+   {
+    "synth": "basso-continuo",
+    "listen": "Two upper lines over a continuo bass make up the texture of a trio sonata."
+   }
+  ],
+  "related": [
+   "sonata",
+   "basso-continuo"
+  ],
+  "eras": [
+   "baroque"
+  ]
+ },
+ {
+  "id": "suite",
+  "term": "Suite",
+  "aka": [
+   "ordre"
+  ],
+  "kind": "genre",
+  "level": 1,
+  "short": "Set of contrasting dance movements",
+  "text": "A suite is a set of instrumental pieces, in the Baroque usually stylised dances in the same key.",
+  "details": "The standard Baroque core was allemande, courante, sarabande and gigue, often with a prelude and added 'galanteries' such as minuets, gavottes and bourrées. Bach's English and French Suites, cello suites and orchestral suites and Handel's Water Music are famous examples. Later suites gather movements from ballets or incidental music, such as Tchaikovsky's Nutcracker Suite and Grieg's Peer Gynt suites.",
+  "lang": "French: 'sequence'",
+  "examples": [
+   {
+    "composer": "bach",
+    "work": "Cello Suite No. 1 in G major",
+    "catalog": "BWV 1007",
+    "movement": 1,
+    "listen": "The Prelude that opens a suite of six dances."
+   },
+   {
+    "composer": "bach",
+    "work": "Orchestral Suite No. 3 in D major",
+    "catalog": "BWV 1068",
+    "movement": 2,
+    "listen": "Air: a serene melody over a walking bass."
+   }
+  ],
+  "related": [
+   "partita",
+   "overture",
+   "binary"
+  ],
+  "eras": [
+   "baroque",
+   "romantic"
+  ]
+ },
+ {
+  "id": "partita",
+  "term": "Partita",
+  "kind": "genre",
+  "level": 2,
+  "short": "Baroque suite or set of variations",
+  "text": "A partita is a Baroque instrumental suite; originally the word meant a variation, and early partitas were sets of variations.",
+  "details": "Bach used the name for his six keyboard partitas (published 1726–31 as Clavier-Übung I) and for three of his works for solo violin, including the Partita in D minor with its great Chaconne. Earlier, Frescobaldi wrote 'partite' as variations on bass patterns.",
+  "lang": "Italian: 'part, division'",
+  "examples": [
+   {
+    "composer": "bach",
+    "work": "Partita No. 2 in D minor for solo violin",
+    "catalog": "BWV 1004",
+    "movement": 1,
+    "listen": "Allemanda: the first dance of the partita."
+   }
+  ],
+  "related": [
+   "suite",
+   "chaconne"
+  ],
+  "eras": [
+   "baroque"
+  ]
+ },
+ {
+  "id": "overture",
+  "term": "Overture",
+  "aka": [
+   "French overture",
+   "Italian overture",
+   "sinfonia",
+   "concert overture"
+  ],
+  "kind": "genre",
+  "level": 1,
+  "short": "Orchestral introduction to an opera or a standalone concert piece",
+  "text": "An overture is an orchestral piece introducing an opera, oratorio or play; a concert overture is a standalone piece.",
+  "details": "Two Baroque types existed. The French overture, created by Lully, has a slow, stately opening with dotted rhythms followed by a fast fugal section. The Italian overture or sinfonia, associated with Alessandro Scarlatti, is fast–slow–fast and became the ancestor of the symphony. Mozart's and Rossini's overtures set the mood of their operas; Mendelssohn's Hebrides and Brahms's Academic Festival Overture are concert overtures.",
+  "lang": "French ouverture: 'opening'",
+  "examples": [
+   {
+    "synth": "dotted-rhythm",
+    "listen": "French-overture dotted rhythms."
+   },
+   {
+    "composer": "handel",
+    "work": "Messiah",
+    "catalog": "HWV 56",
+    "movement": "Overture",
+    "listen": "A French overture: a grave dotted opening, then a quick fugue."
+   },
+   {
+    "composer": "rossini",
+    "work": "William Tell",
+    "movement": "Overture",
+    "listen": "Five solo cellos begin a calm dawn scene."
+   }
+  ],
+  "related": [
+   "symphony",
+   "dotted-rhythm",
+   "symphonic-poem"
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "symphonic-poem",
+  "term": "Symphonic poem",
+  "aka": [
+   "tone poem",
+   "symphonische Dichtung"
+  ],
+  "kind": "genre",
+  "level": 2,
+  "short": "One-movement orchestral work telling a story or painting a scene",
+  "text": "A symphonic poem (tone poem) is a one-movement orchestral work inspired by a story, poem, painting or landscape.",
+  "details": "Liszt invented the term in the 1850s in Weimar and wrote thirteen, including Les préludes. Smetana's Má vlast (with Vltava), Saint-Saëns's Danse macabre, Richard Strauss's tone poems (Don Juan, Till Eulenspiegel, Also sprach Zarathustra), Sibelius's Finlandia and Dukas's The Sorcerer's Apprentice followed. Film music is its heir.",
+  "examples": [
+   {
+    "composer": "smetana",
+    "work": "Má vlast: Vltava",
+    "movement": 2,
+    "listen": "Two flutes ripple like the two springs that become the river."
+   },
+   {
+    "composer": "liszt",
+    "work": "Les préludes",
+    "catalog": "S. 97",
+    "listen": "Quiet questioning phrases in the strings open Liszt's best-known symphonic poem."
+   }
+  ],
+  "related": [
+   "program-music",
+   "thematic-transformation",
+   "overture"
+  ],
+  "eras": [
+   "romantic"
+  ]
+ },
+ {
+  "id": "program-music",
+  "term": "Program music",
+  "aka": [
+   "programme music"
+  ],
+  "kind": "genre",
+  "level": 2,
+  "short": "Instrumental music that tells a story or depicts something",
+  "text": "Program music is instrumental music that represents a story, scene, image or idea, often described in a title or written programme.",
+  "details": "Examples are old (Vivaldi's Four Seasons came with descriptive sonnets) but the term was coined by Liszt. Beethoven's Pastoral Symphony, Berlioz's Symphonie fantastique (1830), with its printed narrative, and the symphonic poem made programme music central to the Romantic debate. Its opposite is absolute music.",
+  "examples": [
+   {
+    "composer": "vivaldi",
+    "work": "Violin Concerto in F minor, 'Winter' (The Four Seasons)",
+    "catalog": "RV 297",
+    "movement": 1,
+    "listen": "Shivering repeated notes paint freezing cold."
+   },
+   {
+    "composer": "beethoven",
+    "work": "Symphony No. 6 in F major, 'Pastoral'",
+    "catalog": "Op. 68",
+    "movement": 1,
+    "listen": "'Awakening of cheerful feelings on arrival in the country'."
+   }
+  ],
+  "related": [
+   "absolute-music",
+   "symphonic-poem",
+   "idee-fixe"
+  ],
+  "eras": [
+   "baroque",
+   "romantic"
+  ]
+ },
+ {
+  "id": "absolute-music",
+  "term": "Absolute music",
+  "kind": "genre",
+  "level": 3,
+  "short": "Instrumental music with no story or extra-musical meaning",
+  "text": "Absolute music is instrumental music valued for its own sake, without a programme, text or extra-musical subject.",
+  "details": "The term was first used, critically, by Wagner in 1846; the critic Eduard Hanslick defended the ideal in On the Musically Beautiful (1854), arguing that music's content is 'tonally moving forms'. The resulting 'War of the Romantics' set Brahms and his supporters against the 'New German School' of Liszt and Wagner.",
+  "lang": "German absolute Musik",
+  "examples": [
+   {
+    "composer": "brahms",
+    "work": "Symphony No. 4 in E minor",
+    "catalog": "Op. 98",
+    "movement": 1,
+    "listen": "A symphony with no programme: pure musical argument from the first sighing phrase."
+   }
+  ],
+  "related": [
+   "program-music",
+   "symphony"
+  ],
+  "eras": [
+   "romantic"
+  ]
+ },
+ {
+  "id": "string-quartet",
+  "term": "String quartet",
+  "kind": "genre",
+  "level": 1,
+  "short": "Work for two violins, viola and cello",
+  "text": "A string quartet is a work for two violins, viola and cello, or the ensemble that plays it.",
+  "details": "Haydn, who wrote 68, established the genre from the 1750s and 1760s; his Op. 33 (1781) was advertised as written 'in a new and special way', with all four players sharing the material. Goethe called the quartet four rational people conversing. Mozart, Beethoven (whose late quartets are among the summits of music), Schubert, Bartók and Shostakovich wrote major cycles.",
+  "examples": [
+   {
+    "composer": "haydn",
+    "work": "String Quartet in C major, 'Emperor'",
+    "catalog": "Op. 76 No. 3",
+    "movement": 2,
+    "listen": "The four instruments share the variations on the hymn tune."
+   },
+   {
+    "composer": "dvorak",
+    "work": "String Quartet No. 12 in F major, 'American'",
+    "catalog": "Op. 96",
+    "movement": 1,
+    "listen": "The viola leads with the main theme."
+   }
+  ],
+  "related": [
+   "sonata-form",
+   "serenade",
+   "divertimento"
+  ],
+  "eras": [
+   "classical",
+   "romantic",
+   "modern"
+  ]
+ },
+ {
+  "id": "serenade",
+  "term": "Serenade",
+  "aka": [
+   "Serenata",
+   "cassation",
+   "Nachtmusik"
+  ],
+  "kind": "genre",
+  "level": 2,
+  "short": "Light multi-movement work for evening entertainment",
+  "text": "A serenade is a light, entertaining instrumental work in several movements, originally evening music performed outdoors.",
+  "details": "Eighteenth-century serenades, divertimenti and cassations accompanied celebrations, weddings and dinners, especially in Salzburg and Vienna. Mozart's 'Haffner' Serenade, his Gran Partita for thirteen winds and Eine kleine Nachtmusik are the best known; Brahms, Dvořák and Tchaikovsky wrote serenades for orchestra or strings. A vocal serenade is a love song sung under a window.",
+  "lang": "Italian sera: 'evening'",
+  "examples": [
+   {
+    "composer": "mozart",
+    "work": "Eine kleine Nachtmusik",
+    "catalog": "K. 525",
+    "movement": 1,
+    "listen": "A bright, compact serenade for strings."
+   },
+   {
+    "composer": "tchaikovsky",
+    "work": "Serenade for Strings in C major",
+    "catalog": "Op. 48",
+    "movement": 1,
+    "listen": "A rich, chorale-like slow introduction for full strings."
+   }
+  ],
+  "related": [
+   "divertimento",
+   "string-quartet"
+  ],
+  "eras": [
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "divertimento",
+  "term": "Divertimento",
+  "kind": "genre",
+  "level": 2,
+  "short": "Light, entertaining multi-movement piece",
+  "text": "A divertimento is a light, entertaining instrumental work, often for a small ensemble, in several movements.",
+  "details": "Divertimento was a flexible eighteenth-century label: Haydn called his early string quartets divertimenti, and Mozart wrote many for strings, winds or mixed groups for Salzburg occasions. The term overlaps with serenade and cassation. Bartók's Divertimento for strings (1939) revived the name.",
+  "lang": "Italian: 'amusement'",
+  "examples": [
+   {
+    "synth": "form-minuet-trio",
+    "listen": "Minuets were standard movements in divertimenti."
+   }
+  ],
+  "related": [
+   "serenade",
+   "string-quartet"
+  ],
+  "eras": [
+   "classical"
+  ]
+ },
+ {
+  "id": "opera",
+  "term": "Opera",
+  "kind": "genre",
+  "level": 1,
+  "short": "Drama set to music, staged and sung throughout",
+  "text": "An opera is a staged drama in which the words are mostly sung, with orchestra, costumes and scenery.",
+  "details": "Opera was born in Florence around 1600 from the Camerata's attempt to revive Greek drama: Peri's Euridice was performed there in 1600 and Monteverdi's L'Orfeo in Mantua in 1607. The first public opera house opened in Venice in 1637. Opera seria and buffa, French tragédie lyrique, German Singspiel, grand opera, Wagner's music dramas and verismo are among its many forms.",
+  "lang": "Italian: 'work'",
+  "examples": [
+   {
+    "composer": "monteverdi",
+    "work": "L'Orfeo",
+    "catalog": "SV 318",
+    "movement": "Toccata",
+    "listen": "The fanfare that opens one of the first great operas."
+   },
+   {
+    "composer": "mozart",
+    "work": "The Marriage of Figaro",
+    "catalog": "K. 492",
+    "movement": "Overture",
+    "listen": "Hushed, scurrying strings burst into a festive tutti."
+   }
+  ],
+  "related": [
+   "opera-seria",
+   "opera-buffa",
+   "recitative",
+   "aria",
+   "music-drama"
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "opera-seria",
+  "term": "Opera seria",
+  "aka": [
+   "dramma per musica"
+  ],
+  "kind": "genre",
+  "level": 2,
+  "short": "Serious eighteenth-century Italian opera on heroic subjects",
+  "text": "Opera seria is serious Italian opera of the eighteenth century on heroic, mythological or historical subjects, built of recitatives and da capo arias.",
+  "details": "Librettists such as Metastasio set the conventions: noble characters, a moral dilemma and a happy ending, with each aria expressing a single emotion. Castrati and prima donnas starred. Handel wrote some forty operas, many of them seria, for London; Hasse, Vivaldi and Mozart (Idomeneo, La clemenza di Tito) also contributed. Gluck's reforms challenged its conventions from the 1760s.",
+  "lang": "Italian: 'serious opera'",
+  "examples": [
+   {
+    "composer": "handel",
+    "work": "Rinaldo",
+    "catalog": "HWV 7",
+    "movement": "Lascia ch'io pianga",
+    "listen": "A slow sarabande-like aria, an example of opera seria's emotional set pieces."
+   }
+  ],
+  "related": [
+   "da-capo-aria",
+   "castrato",
+   "opera-buffa"
+  ],
+  "eras": [
+   "baroque"
+  ]
+ },
+ {
+  "id": "opera-buffa",
+  "term": "Opera buffa",
+  "aka": [
+   "dramma giocoso"
+  ],
+  "kind": "genre",
+  "level": 2,
+  "short": "Italian comic opera with everyday characters",
+  "text": "Opera buffa is Italian comic opera, with everyday characters, lively ensembles and often a satirical edge.",
+  "details": "It grew in Naples in the early eighteenth century; Pergolesi's intermezzo La serva padrona (1733) became a European hit and sparked the 'Querelle des Bouffons' in Paris in 1752. Mozart's collaborations with Da Ponte (The Marriage of Figaro, Don Giovanni, Così fan tutte), Rossini's Barber of Seville and Donizetti's Don Pasquale are the masterpieces. Ensemble finales were its great invention.",
+  "lang": "Italian: 'comic opera'",
+  "examples": [
+   {
+    "composer": "mozart",
+    "work": "The Marriage of Figaro",
+    "catalog": "K. 492",
+    "movement": "Overture",
+    "listen": "A fizzing, whispered start sets the comic pace."
+   },
+   {
+    "composer": "rossini",
+    "work": "The Barber of Seville",
+    "movement": "Overture",
+    "listen": "Sharp chords and a lyrical slow introduction before the sparkling allegro."
+   }
+  ],
+  "related": [
+   "opera-seria",
+   "ensemble-finale",
+   "recitative"
+  ],
+  "eras": [
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "singspiel",
+  "term": "Singspiel",
+  "kind": "genre",
+  "level": 2,
+  "short": "German opera with spoken dialogue",
+  "text": "A Singspiel is a German-language opera with spoken dialogue between the musical numbers.",
+  "details": "Popular in eighteenth-century Germany and Austria, it ranged from folk comedy to fairy tale. Mozart's The Abduction from the Seraglio (1782) and The Magic Flute (1791, Vienna) are the summits; Beethoven's Fidelio and Weber's Der Freischütz (1821) grew from the tradition. Operetta and the modern musical are its descendants.",
+  "lang": "German: 'sing-play'",
+  "examples": [
+   {
+    "composer": "mozart",
+    "work": "The Magic Flute",
+    "catalog": "K. 620",
+    "movement": "Overture",
+    "listen": "Three solemn chords open Mozart's great Singspiel."
+   }
+  ],
+  "related": [
+   "opera",
+   "operetta"
+  ],
+  "eras": [
+   "classical"
+  ]
+ },
+ {
+  "id": "grand-opera",
+  "term": "Grand opera",
+  "aka": [
+   "grand opéra"
+  ],
+  "kind": "genre",
+  "level": 3,
+  "short": "Spectacular five-act French historical opera of the 1830s–60s",
+  "text": "Grand opera is the spectacular style of the Paris Opéra in the 1830s to 1860s: usually five acts, historical subjects, large choruses, a ballet and lavish staging.",
+  "details": "Auber's La muette de Portici (1828) and Rossini's Guillaume Tell (1829) set the pattern, and Meyerbeer, with librettist Scribe, perfected it in Robert le diable (1831) and Les Huguenots (1836). Verdi's Don Carlos (1867) was written for Paris in the genre, and its scale influenced Wagner's early Rienzi.",
+  "examples": [
+   {
+    "composer": "rossini",
+    "work": "William Tell",
+    "movement": "Overture",
+    "listen": "The overture of the opera that helped launch French grand opera."
+   }
+  ],
+  "related": [
+   "opera",
+   "ballet"
+  ],
+  "eras": [
+   "romantic"
+  ]
+ },
+ {
+  "id": "music-drama",
+  "term": "Music drama",
+  "aka": [
+   "Gesamtkunstwerk",
+   "Musikdrama"
+  ],
+  "kind": "genre",
+  "level": 2,
+  "short": "Wagner's continuous, leitmotif-based fusion of music and drama",
+  "text": "Music drama is Wagner's ideal of opera as a total work of art (Gesamtkunstwerk), with continuous music, symphonic orchestra and leitmotifs instead of separate numbers.",
+  "details": "Wagner developed the idea in his writings around 1850 and realised it in Tristan und Isolde, Die Meistersinger, the four-opera Ring des Nibelungen (first complete cycle at Bayreuth in 1876) and Parsifal. He built his own Festspielhaus in Bayreuth, with a hidden orchestra pit, to perform them.",
+  "examples": [
+   {
+    "composer": "wagner",
+    "work": "Das Rheingold",
+    "catalog": "WWV 86A",
+    "movement": "Prelude",
+    "listen": "A single E-flat chord grows for over four minutes: the opening of the Ring."
+   },
+   {
+    "composer": "wagner",
+    "work": "Tristan und Isolde",
+    "catalog": "WWV 90",
+    "movement": "Prelude",
+    "listen": "Yearning chromatic phrases that never reach resolution."
+   }
+  ],
+  "related": [
+   "leitmotif",
+   "opera",
+   "tristan-chord"
+  ],
+  "eras": [
+   "romantic"
+  ]
+ },
+ {
+  "id": "operetta",
+  "term": "Operetta",
+  "aka": [
+   "light opera",
+   "opéra bouffe"
+  ],
+  "kind": "genre",
+  "level": 2,
+  "short": "Light opera with spoken dialogue, songs and dances",
+  "text": "Operetta is light opera with spoken dialogue, catchy songs and dances, often satirical or romantic.",
+  "details": "Offenbach created the Parisian operetta with Orphée aux enfers (1858), whose can-can became world-famous. Vienna followed with Johann Strauss II's Die Fledermaus (1874) and Lehár's The Merry Widow (1905); in London, Gilbert and Sullivan's comic operas were hugely popular. Operetta led directly to the Broadway musical.",
+  "lang": "Italian: 'little opera'",
+  "examples": [
+   {
+    "composer": "offenbach",
+    "work": "Orpheus in the Underworld",
+    "movement": "Overture",
+    "listen": "Part of the overture that ends with the famous can-can."
+   },
+   {
+    "composer": "strauss-j2",
+    "work": "Die Fledermaus",
+    "movement": "Overture",
+    "listen": "A brilliant medley of waltzes and tunes from the operetta."
+   }
+  ],
+  "related": [
+   "singspiel",
+   "zarzuela",
+   "waltz"
+  ],
+  "eras": [
+   "romantic"
+  ]
+ },
+ {
+  "id": "zarzuela",
+  "term": "Zarzuela",
+  "aka": [
+   "género chico"
+  ],
+  "kind": "genre",
+  "level": 3,
+  "short": "Spanish music theatre mixing speech, song and dance",
+  "text": "Zarzuela is a Spanish form of music theatre alternating spoken dialogue with songs, choruses and dances.",
+  "details": "It takes its name from the royal hunting lodge of La Zarzuela near Madrid, where such entertainments were staged in the seventeenth century, some with texts by Calderón. After a decline it revived in the mid-nineteenth century, and the one-act 'género chico' around 1900 flourished with popular Madrid characters. Zarzuela spread to Latin America and remains beloved in the Spanish-speaking world.",
+  "lang": "Spanish, after the Palacio de la Zarzuela",
+  "examples": [],
+  "related": [
+   "operetta",
+   "singspiel",
+   "nationalism"
+  ],
+  "eras": [
+   "baroque",
+   "romantic"
+  ]
+ },
+ {
+  "id": "oratorio",
+  "term": "Oratorio",
+  "kind": "genre",
+  "level": 1,
+  "short": "Large unstaged work on a sacred story for soloists, choir and orchestra",
+  "text": "An oratorio is a large-scale, usually sacred, dramatic work for soloists, chorus and orchestra, performed in concert without staging.",
+  "details": "It takes its name from the Oratory of St Philip Neri in Rome, where sacred musical dramas were performed in the early seventeenth century; Carissimi's Jephte is an early masterpiece. Handel created the English oratorio in London, including Messiah (first performed in Dublin in 1742); Haydn's The Creation (1798) and Mendelssohn's Elijah (1846) followed.",
+  "lang": "Italian: 'oratory'",
+  "examples": [
+   {
+    "composer": "handel",
+    "work": "Messiah",
+    "catalog": "HWV 56",
+    "movement": "Hallelujah",
+    "listen": "The famous chorus, alternating chords, unison and imitation."
+   },
+   {
+    "composer": "haydn",
+    "work": "The Creation",
+    "catalog": "Hob. XXI:2",
+    "movement": 1,
+    "listen": "The Representation of Chaos: a hushed unison C and wandering harmonies."
+   }
+  ],
+  "related": [
+   "passion",
+   "cantata",
+   "recitative",
+   "aria"
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "passion",
+  "term": "Passion",
+  "aka": [
+   "St Matthew Passion",
+   "St John Passion"
+  ],
+  "kind": "genre",
+  "level": 2,
+  "short": "Musical setting of the Gospel story of Christ's suffering and death",
+  "text": "A Passion is a setting of the Gospel account of the suffering and death of Christ, traditionally performed in Holy Week.",
+  "details": "Chanted Passions go back to the Middle Ages. Lutheran Germany developed the oratorio Passion, with an Evangelist narrating in recitative, the crowd (turba) as chorus, and reflective arias and chorales. Bach's St John Passion (1724) and St Matthew Passion (1727) in Leipzig are its summit; Mendelssohn's revival of the St Matthew in Berlin in 1829 launched the Bach revival. Penderecki's St Luke Passion (1966) is a modern landmark.",
+  "lang": "Latin passio: 'suffering'",
+  "examples": [
+   {
+    "composer": "bach",
+    "work": "St Matthew Passion",
+    "catalog": "BWV 244",
+    "movement": 1,
+    "listen": "Kommt, ihr Töchter: a vast lament in E minor over a pulsing bass, for two choirs and two orchestras."
+   },
+   {
+    "composer": "bach",
+    "work": "St John Passion",
+    "catalog": "BWV 245",
+    "movement": 1,
+    "listen": "Herr, unser Herrscher: restless strings and anguished woodwind suspensions."
+   }
+  ],
+  "related": [
+   "oratorio",
+   "chorale",
+   "recitative"
+  ],
+  "eras": [
+   "baroque"
+  ]
+ },
+ {
+  "id": "cantata",
+  "term": "Cantata",
+  "kind": "genre",
+  "level": 2,
+  "short": "Vocal work in several movements, sacred or secular",
+  "text": "A cantata is a vocal work in several movements (recitatives, arias, choruses) with instrumental accompaniment, sacred or secular.",
+  "details": "The Italian chamber cantata for solo voice and continuo flourished in the seventeenth century with Carissimi, Alessandro Scarlatti and Handel. In Lutheran Germany the church cantata was performed each Sunday; Bach wrote cycles of them in Leipzig, of which about 200 survive, including Wachet auf and the secular Coffee Cantata. 'Cantata' means 'sung', as opposed to 'sonata'.",
+  "lang": "Italian: 'sung'",
+  "examples": [
+   {
+    "composer": "bach",
+    "work": "Cantata 'Herz und Mund und Tat und Leben'",
+    "catalog": "BWV 147",
+    "movement": "Jesu, Joy of Man's Desiring",
+    "listen": "Flowing triplets in the strings and oboe surround the chorale melody."
+   }
+  ],
+  "related": [
+   "oratorio",
+   "chorale",
+   "aria",
+   "recitative"
+  ],
+  "eras": [
+   "baroque"
+  ]
+ },
+ {
+  "id": "mass",
+  "term": "Mass",
+  "aka": [
+   "Missa"
+  ],
+  "kind": "genre",
+  "level": 1,
+  "short": "Setting of the Ordinary of the Catholic liturgy",
+  "text": "A Mass is a musical setting of the fixed texts (the Ordinary) of the Catholic Eucharist: Kyrie, Gloria, Credo, Sanctus with Benedictus, and Agnus Dei.",
+  "details": "Machaut's Messe de Nostre Dame (around 1360s) is the earliest complete setting by a single known composer. Renaissance composers built cyclic Masses on a cantus firmus or a polyphonic model (parody Mass); Palestrina's Missa Papae Marcelli became legendary. Later landmarks include Bach's Mass in B minor, Haydn's late Masses, Beethoven's Missa solemnis and Bernstein's theatrical Mass.",
+  "lang": "Latin missa",
+  "examples": [
+   {
+    "composer": "machaut",
+    "work": "Messe de Nostre Dame",
+    "movement": 1,
+    "listen": "Kyrie: four voices in rich, angular fourteenth-century polyphony."
+   },
+   {
+    "composer": "bach",
+    "work": "Mass in B minor",
+    "catalog": "BWV 232",
+    "movement": 1,
+    "listen": "Kyrie: a mighty choral cry, then a long fugal introduction."
+   }
+  ],
+  "related": [
+   "requiem",
+   "motet",
+   "cantus-firmus"
+  ],
+  "eras": [
+   "medieval",
+   "renaissance",
+   "baroque",
+   "classical"
+  ]
+ },
+ {
+  "id": "requiem",
+  "term": "Requiem",
+  "aka": [
+   "Missa pro defunctis"
+  ],
+  "kind": "genre",
+  "level": 1,
+  "short": "Mass for the dead",
+  "text": "A requiem is a setting of the Mass for the dead, named after its first words, 'Requiem aeternam' (Eternal rest).",
+  "details": "Its texts include the Introit, Kyrie, the sequence 'Dies irae' (Day of wrath), Offertory, Sanctus, Agnus Dei and Communion. Ockeghem's is the earliest surviving polyphonic setting. Mozart's Requiem (1791), left unfinished at his death, Berlioz's, Verdi's (1874), Fauré's and Brahms's German Requiem (non-liturgical, on Bible texts) are famous; Britten's War Requiem (1962) combines the Latin text with Wilfred Owen's war poems.",
+  "lang": "Latin: 'rest'",
+  "examples": [
+   {
+    "composer": "mozart",
+    "work": "Requiem in D minor",
+    "catalog": "K. 626",
+    "movement": 1,
+    "listen": "Introitus: dark woodwinds in imitation over steady strings."
+   },
+   {
+    "composer": "verdi",
+    "work": "Messa da Requiem",
+    "movement": "Dies irae",
+    "listen": "Four colossal chords and thunderous bass drum strokes."
+   }
+  ],
+  "related": [
+   "mass"
+  ],
+  "eras": [
+   "renaissance",
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "motet",
+  "term": "Motet",
+  "kind": "genre",
+  "level": 2,
+  "short": "Polyphonic vocal composition, usually sacred, on a Latin text",
+  "text": "A motet is a polyphonic vocal composition, in the Renaissance usually a sacred Latin piece outside the Mass Ordinary.",
+  "details": "The motet began in thirteenth-century Paris when words (mots) were added to the upper voices of discant clausulae; medieval motets often combined different texts, even in different languages, over a chant tenor. Fourteenth-century motets used isorhythm. The Renaissance motet (Josquin, Palestrina, Lassus, Byrd) was imitative and expressive; Bach's German motets continue the tradition.",
+  "lang": "French mot: 'word'",
+  "examples": [
+   {
+    "composer": "josquin",
+    "work": "Ave Maria... virgo serena",
+    "listen": "Paired voices enter in imitation, a hallmark of the Renaissance motet."
+   },
+   {
+    "composer": "tallis",
+    "work": "Spem in alium",
+    "listen": "A forty-part motet whose voices enter one by one."
+   }
+  ],
+  "related": [
+   "mass",
+   "madrigal",
+   "isorhythm",
+   "discant"
+  ],
+  "eras": [
+   "medieval",
+   "renaissance"
+  ]
+ },
+ {
+  "id": "madrigal",
+  "term": "Madrigal",
+  "kind": "genre",
+  "level": 2,
+  "short": "Secular vocal piece for several voices, rich in word painting",
+  "text": "A madrigal is a secular vocal composition, typically for four to six unaccompanied voices, setting poetry with vivid word painting.",
+  "details": "The fourteenth-century Italian madrigal (Jacopo da Bologna, Landini) was distinct from the sixteenth-century madrigal, which began in Florence and Rome around 1530 with Arcadelt and Verdelot and reached extremes of expression with Marenzio, Gesualdo and Monteverdi. After Musica transalpina (1588) the English adopted it: Morley, Weelkes, Wilbye and The Triumphs of Oriana (1601).",
+  "lang": "Italian",
+  "examples": [
+   {
+    "composer": "weelkes",
+    "work": "As Vesta was from Latmos hill descending",
+    "listen": "Lines fall on 'descending' in a famous English madrigal."
+   },
+   {
+    "composer": "gesualdo",
+    "work": "Moro, lasso, al mio duolo",
+    "listen": "Shocking chromatic chords express the lover's agony."
+   }
+  ],
+  "related": [
+   "word-painting",
+   "motet",
+   "chanson"
+  ],
+  "eras": [
+   "medieval",
+   "renaissance"
+  ]
+ },
+ {
+  "id": "chanson",
+  "term": "Chanson",
+  "aka": [
+   "formes fixes",
+   "rondeau",
+   "virelai"
+  ],
+  "kind": "genre",
+  "level": 2,
+  "short": "French secular song, especially polyphonic songs of the Middle Ages and Renaissance",
+  "text": "A chanson is a French secular song; the term refers especially to the polyphonic songs of the fourteenth to sixteenth centuries.",
+  "details": "Machaut, Dufay and Binchois wrote chansons in the 'formes fixes' (ballade, rondeau, virelai). Around 1500 Josquin wrote imitative chansons, and the 'Parisian chanson' of Janequin and Sermisy was lighter and more homophonic; Janequin's La guerre imitates the sounds of battle. Later the word simply means song, from art song to popular song.",
+  "lang": "French: 'song'",
+  "examples": [
+   {
+    "composer": "janequin",
+    "work": "La guerre",
+    "listen": "Voices imitate drums, fanfares and battle cries."
+   }
+  ],
+  "related": [
+   "madrigal",
+   "lied",
+   "refrain"
+  ],
+  "eras": [
+   "medieval",
+   "renaissance"
+  ]
+ },
+ {
+  "id": "lied",
+  "term": "Lied",
+  "aka": [
+   "lieder",
+   "art song"
+  ],
+  "kind": "genre",
+  "level": 1,
+  "short": "German art song for voice and piano",
+  "text": "A lied (plural lieder) is a German art song for solo voice and piano, setting a poem of literary quality.",
+  "details": "The Romantic lied was born when Schubert, at seventeen, wrote Gretchen am Spinnrade (1814) to Goethe's words, with a piano part that depicts the spinning wheel and Gretchen's state of mind; he wrote about 600 songs. Schumann (whose 1840 was his 'year of song'), Brahms, Wolf, Mahler and Richard Strauss followed. Piano and voice are equal partners.",
+  "lang": "German: 'song'",
+  "examples": [
+   {
+    "composer": "schubert",
+    "work": "Gretchen am Spinnrade",
+    "catalog": "D. 118",
+    "listen": "The piano's circling figure imitates the spinning wheel."
+   },
+   {
+    "composer": "schubert",
+    "work": "Erlkönig",
+    "catalog": "D. 328",
+    "listen": "Galloping triplets in the piano drive a dramatic ballad."
+   }
+  ],
+  "related": [
+   "song-cycle",
+   "strophic",
+   "through-composed"
+  ],
+  "eras": [
+   "romantic"
+  ]
+ },
+ {
+  "id": "song-cycle",
+  "term": "Song cycle",
+  "aka": [
+   "Liederkreis",
+   "Liederzyklus"
+  ],
+  "kind": "genre",
+  "level": 2,
+  "short": "Group of songs forming a unified whole",
+  "text": "A song cycle is a group of songs, usually by one poet, designed to be performed together as a narrative or thematic whole.",
+  "details": "Beethoven's An die ferne Geliebte (1816) is usually called the first true song cycle. Schubert's Die schöne Müllerin and Winterreise (1827), Schumann's Dichterliebe and Frauenliebe und -leben (1840), Mahler's Kindertotenlieder and Britten's cycles are landmarks.",
+  "examples": [
+   {
+    "composer": "schubert",
+    "work": "Winterreise",
+    "catalog": "D. 911",
+    "movement": 1,
+    "listen": "Gute Nacht: a weary walking rhythm sets out on the winter journey."
+   }
+  ],
+  "related": [
+   "lied",
+   "strophic"
+  ],
+  "eras": [
+   "romantic"
+  ]
+ },
+ {
+  "id": "nocturne",
+  "term": "Nocturne",
+  "aka": [
+   "night piece",
+   "notturno"
+  ],
+  "kind": "genre",
+  "level": 1,
+  "short": "Dreamy night piece, usually for piano",
+  "text": "A nocturne is a dreamy, lyrical 'night piece', usually for piano, with a singing melody over a broken-chord accompaniment.",
+  "details": "The Irish pianist John Field invented the piano nocturne, publishing his first in 1812. Chopin made it his own in 21 nocturnes inspired by bel canto opera, with ornate melodies, rubato and rich pedalling. Fauré wrote thirteen; Debussy's orchestral Nocturnes use the word more loosely.",
+  "lang": "French: 'nocturnal'",
+  "examples": [
+   {
+    "composer": "chopin",
+    "work": "Nocturne in E-flat major",
+    "catalog": "Op. 9 No. 2",
+    "listen": "A singing, ornamented melody over a gentle left-hand rocking."
+   },
+   {
+    "composer": "field",
+    "work": "Nocturne No. 5 in B-flat major",
+    "listen": "A simple, songlike melody over a broken-chord accompaniment."
+   }
+  ],
+  "related": [
+   "rubato",
+   "character-piece",
+   "bel-canto"
+  ],
+  "eras": [
+   "romantic"
+  ]
+ },
+ {
+  "id": "etude",
+  "term": "Étude",
+  "aka": [
+   "study"
+  ],
+  "kind": "genre",
+  "level": 1,
+  "short": "Study piece focusing on a technical problem",
+  "text": "An étude (study) is a piece designed to develop a particular technique, such as octaves, arpeggios or repeated notes.",
+  "details": "Teachers like Czerny and Clementi wrote thousands of practice studies. Chopin's 27 études (Op. 10, Op. 25 and three without opus) turned the genre into concert poetry; Liszt's Transcendental Études, Debussy's twelve Études (1915) and Ligeti's piano études continued the line.",
+  "lang": "French: 'study'",
+  "examples": [
+   {
+    "composer": "chopin",
+    "work": "Étude in C minor, 'Revolutionary'",
+    "catalog": "Op. 10 No. 12",
+    "listen": "Stormy left-hand runs under defiant right-hand octaves."
+   },
+   {
+    "composer": "chopin",
+    "work": "Étude in G-flat major, 'Black Key'",
+    "catalog": "Op. 10 No. 5",
+    "listen": "The right hand dances on the black keys."
+   }
+  ],
+  "related": [
+   "prelude"
+  ],
+  "eras": [
+   "romantic",
+   "modern"
+  ]
+ },
+ {
+  "id": "prelude",
+  "term": "Prelude",
+  "aka": [
+   "praeludium",
+   "Vorspiel"
+  ],
+  "kind": "genre",
+  "level": 1,
+  "short": "Introductory piece, or a short independent piece",
+  "text": "A prelude is an introductory piece, such as one that precedes a fugue or suite, or a short independent piece in one mood.",
+  "details": "Preludes began as improvisations to test an instrument or set the key. Bach paired preludes and fugues in all 24 keys in The Well-Tempered Clavier; Chopin's 24 Préludes Op. 28 (1839) made independent miniatures through all keys, followed by Scriabin, Rachmaninoff and Debussy (two books, 1910 and 1913). Wagner called the orchestral introductions to his music dramas 'Vorspiel'.",
+  "lang": "Latin praeludium: 'played before'",
+  "examples": [
+   {
+    "composer": "chopin",
+    "work": "Prelude in E minor",
+    "catalog": "Op. 28 No. 4",
+    "listen": "A simple, grieving melody over slowly sinking chords."
+   },
+   {
+    "composer": "bach",
+    "work": "Prelude and Fugue in C major (Well-Tempered Clavier, Book 1)",
+    "catalog": "BWV 846",
+    "movement": 1,
+    "listen": "The famous arpeggiated prelude."
+   }
+  ],
+  "related": [
+   "fugue",
+   "etude",
+   "toccata"
+  ],
+  "eras": [
+   "baroque",
+   "romantic"
+  ]
+ },
+ {
+  "id": "toccata",
+  "term": "Toccata",
+  "kind": "genre",
+  "level": 2,
+  "short": "Virtuoso keyboard piece showing off the player's touch",
+  "text": "A toccata is a virtuoso keyboard piece, often free and improvisatory, with rapid runs and brilliant passagework.",
+  "details": "Merulo and Frescobaldi wrote toccatas for organ and harpsichord, alternating free and fugal sections; Buxtehude and Bach followed in the stylus phantasticus. Bach's Toccata and Fugue in D minor is the most famous. Later examples include Schumann's Toccata, Widor's Toccata from his Organ Symphony No. 5 and Prokofiev's Toccata.",
+  "lang": "Italian toccare: 'to touch'",
+  "examples": [
+   {
+    "composer": "bach",
+    "work": "Toccata and Fugue in D minor",
+    "catalog": "BWV 565",
+    "movement": 1,
+    "listen": "Dramatic flourishes and plunging runs on the organ."
+   }
+  ],
+  "related": [
+   "fantasia",
+   "prelude",
+   "fugue"
+  ],
+  "eras": [
+   "baroque",
+   "romantic"
+  ]
+ },
+ {
+  "id": "fantasia",
+  "term": "Fantasia",
+  "aka": [
+   "fantasy",
+   "fancy",
+   "fantaisie"
+  ],
+  "kind": "genre",
+  "level": 2,
+  "short": "Free, imaginative composition not bound by strict form",
+  "text": "A fantasia (fantasy) is a free, improvisatory composition that follows the composer's imagination rather than a set form.",
+  "details": "Renaissance fantasias for lute or viols were often imitative; English 'fancies' by Byrd, Gibbons and Purcell are classics. Bach's Chromatic Fantasia, C. P. E. Bach's free fantasias, Mozart's Fantasia in D minor, Schubert's Wanderer Fantasy, Chopin's Fantaisie and Vaughan Williams's Tallis Fantasia show the range.",
+  "lang": "Italian: 'imagination'",
+  "examples": [
+   {
+    "composer": "mozart",
+    "work": "Fantasia in D minor",
+    "catalog": "K. 397",
+    "listen": "Dark, rippling arpeggios in a free, improvisatory introduction."
+   }
+  ],
+  "related": [
+   "toccata",
+   "rhapsody",
+   "empfindsamkeit"
+  ],
+  "eras": [
+   "renaissance",
+   "baroque",
+   "romantic"
+  ]
+ },
+ {
+  "id": "invention",
+  "term": "Invention",
+  "aka": [
+   "sinfonia"
+  ],
+  "kind": "genre",
+  "level": 2,
+  "short": "Short contrapuntal keyboard piece developing a motif",
+  "text": "An invention is a short contrapuntal keyboard piece in which a single motif is developed by imitation between the parts.",
+  "details": "Bach wrote fifteen two-part Inventions and fifteen three-part Sinfonias (completed in 1723) as teaching pieces, intended, as he wrote, to teach good playing in two and three parts and to give a taste of composition. They remain staples of piano study.",
+  "lang": "Latin inventio: 'idea'",
+  "examples": [
+   {
+    "composer": "bach",
+    "work": "Two-Part Invention No. 1 in C major",
+    "catalog": "BWV 772",
+    "listen": "A short motif in the right hand is imitated by the left."
+   }
+  ],
+  "related": [
+   "counterpoint",
+   "imitation",
+   "fugue"
+  ],
+  "eras": [
+   "baroque"
+  ]
+ },
+ {
+  "id": "rhapsody",
+  "term": "Rhapsody",
+  "kind": "genre",
+  "level": 2,
+  "short": "Free, episodic one-movement work, often on folk or national themes",
+  "text": "A rhapsody is a free one-movement work with contrasting episodes of strong, improvisatory character, often based on folk or national melodies.",
+  "details": "Liszt's nineteen Hungarian Rhapsodies, built on the slow lassan and fast friska of Hungarian Romani music, made the genre famous. Brahms's Rhapsodies Op. 79, Rachmaninoff's Rhapsody on a Theme of Paganini (1934) and Gershwin's Rhapsody in Blue (1924, New York) give it other shapes.",
+  "lang": "Greek rhapsodos: 'reciter of epics'",
+  "examples": [
+   {
+    "composer": "liszt",
+    "work": "Hungarian Rhapsody No. 2",
+    "catalog": "S. 244 No. 2",
+    "listen": "A grand, declamatory slow introduction in the style of a Hungarian lassan."
+   },
+   {
+    "composer": "gershwin",
+    "work": "Rhapsody in Blue",
+    "listen": "A clarinet trill and glissando open a jazz-inflected rhapsody."
+   }
+  ],
+  "related": [
+   "fantasia",
+   "nationalism"
+  ],
+  "eras": [
+   "romantic",
+   "modern"
+  ]
+ },
+ {
+  "id": "impromptu",
+  "term": "Impromptu",
+  "kind": "genre",
+  "level": 2,
+  "short": "Piano character piece suggesting improvisation",
+  "text": "An impromptu is a piano character piece with the spontaneous feeling of an improvisation, though fully composed.",
+  "details": "The name became popular in the 1820s. Schubert's two sets of four Impromptus (D. 899 and D. 935, 1827) are the best known; Chopin wrote three Impromptus and the posthumously published Fantaisie-Impromptu.",
+  "lang": "French: 'unprepared'",
+  "examples": [
+   {
+    "composer": "schubert",
+    "work": "Impromptu in G-flat major",
+    "catalog": "D. 899 No. 3",
+    "listen": "A long, serene melody over flowing triplets."
+   },
+   {
+    "composer": "chopin",
+    "work": "Fantaisie-Impromptu in C-sharp minor",
+    "catalog": "Op. 66",
+    "listen": "Racing runs over rolling left-hand arpeggios."
+   }
+  ],
+  "related": [
+   "character-piece",
+   "nocturne"
+  ],
+  "eras": [
+   "romantic"
+  ]
+ },
+ {
+  "id": "ballade",
+  "term": "Ballade",
+  "aka": [
+   "ballad"
+  ],
+  "kind": "genre",
+  "level": 2,
+  "short": "Narrative instrumental piece, especially Chopin's four for piano",
+  "text": "A ballade is a dramatic, narrative piece; in piano music, especially Chopin's four Ballades, large single movements telling a story without words.",
+  "details": "Chopin's Ballades (1831–42) were the first instrumental works with the title, perhaps inspired by narrative poems such as those of Mickiewicz. Brahms, Liszt and Fauré followed. The word also names medieval French poetic forms (Machaut's ballades) and the Romantic narrative song (Loewe, Schubert).",
+  "lang": "French, from Latin ballare: 'to dance'",
+  "examples": [
+   {
+    "composer": "chopin",
+    "work": "Ballade No. 1 in G minor",
+    "catalog": "Op. 23",
+    "listen": "A slow, questioning introduction in octaves before the lilting first theme."
+   }
+  ],
+  "related": [
+   "character-piece",
+   "nocturne"
+  ],
+  "eras": [
+   "romantic"
+  ]
+ },
+ {
+  "id": "mazurka",
+  "term": "Mazurka",
+  "kind": "genre",
+  "level": 2,
+  "short": "Polish triple-time dance accenting the second or third beat",
+  "text": "A mazurka is a Polish folk dance in triple time, with strong accents falling on the second or third beat.",
+  "details": "The mazurka family (mazur, kujawiak, oberek) comes from Mazovia around Warsaw. Chopin wrote nearly sixty mazurkas, refining their folk drones, modal touches (including the raised fourth) and rhythmic quirks into intimate art. Later composers, including Szymanowski, followed.",
+  "lang": "Polish: 'from Mazovia'",
+  "examples": [
+   {
+    "composer": "chopin",
+    "work": "Mazurka in B-flat major",
+    "catalog": "Op. 7 No. 1",
+    "listen": "A bouncy dance with heavy accents on the weak beats."
+   }
+  ],
+  "related": [
+   "polonaise",
+   "waltz",
+   "nationalism"
+  ],
+  "eras": [
+   "romantic"
+  ]
+ },
+ {
+  "id": "polonaise",
+  "term": "Polonaise",
+  "aka": [
+   "polacca"
+  ],
+  "kind": "genre",
+  "level": 2,
+  "short": "Stately Polish processional dance in triple time",
+  "text": "A polonaise is a stately Polish processional dance in moderate triple time, with a characteristic rhythm and feminine cadences.",
+  "details": "Polonaises were danced at courts across Europe in the eighteenth century; Bach and Telemann wrote examples. Chopin turned the genre into heroic national statements, above all the 'Military' Polonaise in A major and the 'Heroic' Polonaise in A-flat major, Op. 53.",
+  "lang": "French: 'Polish'",
+  "examples": [
+   {
+    "composer": "chopin",
+    "work": "Polonaise in A-flat major, 'Heroic'",
+    "catalog": "Op. 53",
+    "listen": "A rising introduction, then the proud polonaise rhythm."
+   },
+   {
+    "composer": "chopin",
+    "work": "Polonaise in A major, 'Military'",
+    "catalog": "Op. 40 No. 1",
+    "listen": "Bold, march-like chords in the typical polonaise rhythm."
+   }
+  ],
+  "related": [
+   "mazurka",
+   "nationalism"
+  ],
+  "eras": [
+   "baroque",
+   "romantic"
+  ]
+ },
+ {
+  "id": "waltz",
+  "term": "Waltz",
+  "aka": [
+   "valse",
+   "Walzer"
+  ],
+  "kind": "genre",
+  "level": 1,
+  "short": "Dance in triple time with a strong first beat",
+  "text": "A waltz is a dance in triple time with a strong first beat and an oom-pah-pah accompaniment, danced by couples turning.",
+  "details": "The waltz grew out of the Austrian Ländler in the late eighteenth century and conquered Vienna, despite moralists' outrage at couples dancing in close hold. Joseph Lanner, Johann Strauss I and above all Johann Strauss II (The Blue Danube, 1867) made it the sound of the city. Chopin, Brahms, Tchaikovsky and Ravel (La valse) wrote concert waltzes.",
+  "lang": "German walzen: 'to turn'",
+  "examples": [
+   {
+    "composer": "strauss-j2",
+    "work": "The Blue Danube",
+    "catalog": "Op. 314",
+    "listen": "A shimmering string tremolo and a rising horn call introduce the waltz."
+   },
+   {
+    "composer": "chopin",
+    "work": "Waltz in D-flat major, 'Minute'",
+    "catalog": "Op. 64 No. 1",
+    "listen": "A spinning right-hand figure over a waltz bass."
+   }
+  ],
+  "related": [
+   "mazurka",
+   "operetta",
+   "simple-meter"
+  ],
+  "eras": [
+   "romantic"
+  ]
+ },
+ {
+  "id": "ballet",
+  "term": "Ballet",
+  "kind": "genre",
+  "level": 1,
+  "short": "Theatrical dance with music telling a story",
+  "text": "A ballet is a theatrical work in which a story or idea is told through dance and music, without words.",
+  "details": "Court ballet flourished in France; Louis XIV danced himself, and Lully composed ballets for him. The Romantic ballet (Adam's Giselle, 1841) led to Tchaikovsky's Swan Lake, The Sleeping Beauty and The Nutcracker. Diaghilev's Ballets Russes commissioned Stravinsky's Firebird, Petrushka and The Rite of Spring (Paris, 1913) and works by Ravel and Prokofiev.",
+  "lang": "Italian balletto: 'little dance'",
+  "examples": [
+   {
+    "composer": "tchaikovsky",
+    "work": "The Nutcracker",
+    "catalog": "Op. 71",
+    "movement": "Dance of the Sugar Plum Fairy",
+    "listen": "Plucked strings introduce the celesta's delicate tune."
+   },
+   {
+    "composer": "stravinsky",
+    "work": "The Rite of Spring",
+    "movement": "Introduction",
+    "listen": "A solo bassoon in its highest register plays a folk melody."
+   }
+  ],
+  "related": [
+   "opera",
+   "incidental-music",
+   "primitivism"
+  ],
+  "eras": [
+   "baroque",
+   "romantic",
+   "modern"
+  ]
+ },
+ {
+  "id": "incidental-music",
+  "term": "Incidental music",
+  "kind": "genre",
+  "level": 2,
+  "short": "Music written to accompany a play",
+  "text": "Incidental music is music written for a play: overtures, entr'actes, songs and background music.",
+  "details": "Famous examples include Beethoven's Egmont, Mendelssohn's A Midsummer Night's Dream (with the Wedding March), Grieg's Peer Gynt (1876), Bizet's L'Arlésienne and Sibelius's scores for the theatre. Many survive mainly as concert suites.",
+  "examples": [
+   {
+    "composer": "grieg",
+    "work": "Peer Gynt Suite No. 1",
+    "catalog": "Op. 46",
+    "movement": 1,
+    "listen": "Morning Mood: flute and oboe trade a pastoral melody."
+   },
+   {
+    "composer": "mendelssohn",
+    "work": "A Midsummer Night's Dream",
+    "catalog": "Op. 61",
+    "movement": "Wedding March",
+    "listen": "A trumpet fanfare launches the famous march."
+   }
+  ],
+  "related": [
+   "overture",
+   "suite",
+   "ballet"
+  ],
+  "eras": [
+   "romantic"
+  ]
+ },
+ {
+  "id": "recitative",
+  "term": "Recitative",
+  "aka": [
+   "recitativo secco",
+   "recitativo accompagnato"
+  ],
+  "kind": "genre",
+  "level": 1,
+  "short": "Speech-like singing that carries the plot",
+  "text": "Recitative is speech-like singing that follows the rhythm of the words and advances the plot in opera, oratorio and cantata.",
+  "details": "Recitative was invented by the Florentine creators of opera around 1600 as a 'speaking in song' (stile rappresentativo). In the eighteenth century, simple recitative (secco) was accompanied only by continuo, while accompanied recitative (accompagnato) used the orchestra for dramatic moments. Recitative leads into arias, where the action pauses for reflection.",
+  "lang": "Italian recitativo: 'recited'",
+  "examples": [
+   {
+    "composer": "handel",
+    "work": "Messiah",
+    "catalog": "HWV 56",
+    "movement": "Comfort ye",
+    "listen": "An accompanied recitative: the tenor declaims over gentle strings."
+   }
+  ],
+  "related": [
+   "aria",
+   "arioso",
+   "opera",
+   "syllabic"
+  ],
+  "eras": [
+   "baroque",
+   "classical"
+  ]
+ },
+ {
+  "id": "aria",
+  "term": "Aria",
+  "aka": [
+   "air",
+   "Arie"
+  ],
+  "kind": "genre",
+  "level": 1,
+  "short": "Lyrical song for solo voice in an opera or oratorio",
+  "text": "An aria is a lyrical, self-contained song for a solo voice in an opera, oratorio or cantata, usually expressing a character's feelings.",
+  "details": "Arias stop the action to dwell on an emotion, in contrast to recitative. Baroque arias were usually da capo arias; Mozart's arias became more varied and dramatic; nineteenth-century Italian opera favoured the two-part cantabile and cabaletta. Famous arias include 'Lascia ch'io pianga', 'Casta diva', 'Nessun dorma' and 'O mio babbino caro'.",
+  "lang": "Italian: 'air'",
+  "examples": [
+   {
+    "composer": "handel",
+    "work": "Rinaldo",
+    "catalog": "HWV 7",
+    "movement": "Lascia ch'io pianga",
+    "listen": "A slow, noble melody in triple time."
+   },
+   {
+    "composer": "bellini",
+    "work": "Norma",
+    "movement": "Casta diva",
+    "listen": "A long, floating bel canto melody introduced by the flute."
+   }
+  ],
+  "related": [
+   "recitative",
+   "da-capo-aria",
+   "arioso",
+   "cabaletta"
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "arioso",
+  "term": "Arioso",
+  "kind": "genre",
+  "level": 2,
+  "short": "Style between recitative and aria",
+  "text": "Arioso is a style of singing between recitative and aria: more lyrical and regular than recitative, but shorter and freer than an aria.",
+  "details": "Arioso passages often appear at the end of a recitative or as short reflective movements, as in Bach's Passions. The word can also mark an instrumental passage to be played in a singing style.",
+  "lang": "Italian: 'aria-like'",
+  "examples": [],
+  "related": [
+   "recitative",
+   "aria"
+  ],
+  "eras": [
+   "baroque"
+  ]
+ },
+ {
+  "id": "da-capo-aria",
+  "term": "Da capo aria",
+  "kind": "genre",
+  "level": 2,
+  "short": "Aria in ABA form, the repeat ornamented",
+  "text": "A da capo aria is a three-part aria (ABA): a first section, a contrasting middle section, then the first section repeated 'from the head', with improvised ornaments.",
+  "details": "It dominated opera seria and oratorio from about 1680 to 1760, in Alessandro Scarlatti, Handel, Vivaldi and Bach. Singers showed their artistry by decorating the return. Its static form was criticised by Gluck, whose reforms of the 1760s sought more dramatic continuity.",
+  "examples": [
+   {
+    "composer": "handel",
+    "work": "Rinaldo",
+    "catalog": "HWV 7",
+    "movement": "Lascia ch'io pianga",
+    "listen": "The A section; a contrasting middle follows before it returns."
+   },
+   {
+    "synth": "form-ternary",
+    "listen": "The ABA shape of a da capo aria."
+   }
+  ],
+  "related": [
+   "aria",
+   "ternary",
+   "da-capo",
+   "opera-seria",
+   "embellishment"
+  ],
+  "eras": [
+   "baroque"
+  ]
+ },
+ {
+  "id": "cabaletta",
+  "term": "Cabaletta",
+  "kind": "genre",
+  "level": 3,
+  "short": "Fast, brilliant final section of a bel canto aria",
+  "text": "A cabaletta is the fast, brilliant closing section of a two-part aria in nineteenth-century Italian opera, following a slow cantabile.",
+  "details": "The 'double aria' (cantabile, then a linking passage, then the cabaletta, usually repeated with ornaments) was standard in Rossini, Bellini, Donizetti and early Verdi. Violetta's 'Sempre libera' in La traviata and Manrico's 'Di quella pira' in Il trovatore are famous cabalettas.",
+  "lang": "Italian",
+  "examples": [],
+  "related": [
+   "aria",
+   "bel-canto"
+  ],
+  "eras": [
+   "romantic"
+  ]
+ },
+ {
+  "id": "ensemble-finale",
+  "term": "Ensemble finale",
+  "aka": [
+   "concertato finale"
+  ],
+  "kind": "genre",
+  "level": 3,
+  "short": "Continuous closing scene for many characters in an opera act",
+  "text": "An ensemble finale is the extended, continuous scene ending an act of a comic opera, in which more and more characters join, building to a lively climax.",
+  "details": "Developed in Italian opera buffa, it was brought to perfection by Mozart: the second-act finale of The Marriage of Figaro runs for about twenty minutes of continuous music, adding characters and plot twists while changing key and tempo. Rossini's finales whip up whirlwind crescendos of confusion.",
+  "examples": [],
+  "related": [
+   "opera-buffa",
+   "aria"
+  ],
+  "eras": [
+   "classical"
+  ]
+ },
+ {
+  "id": "chorale",
+  "term": "Chorale",
+  "aka": [
+   "hymn",
+   "Choral"
+  ],
+  "kind": "genre",
+  "level": 1,
+  "short": "Lutheran congregational hymn",
+  "text": "A chorale is a hymn of the Lutheran church, sung by the congregation, with a simple melody and often harmonised in four parts.",
+  "details": "Martin Luther wrote and adapted chorales so that congregations could sing in German; 'Ein feste Burg ist unser Gott' is his most famous. Bach harmonised hundreds of chorales in his cantatas and Passions, and these four-part settings are still models for students of harmony. Chorales also underpin chorale preludes and cantatas.",
+  "lang": "German Choral",
+  "examples": [
+   {
+    "synth": "homophony",
+    "listen": "A hymn-like four-part texture, as in a chorale."
+   },
+   {
+    "composer": "bach",
+    "work": "Cantata 'Herz und Mund und Tat und Leben'",
+    "catalog": "BWV 147",
+    "movement": "Jesu, Joy of Man's Desiring",
+    "listen": "A chorale melody framed by flowing triplets."
+   }
+  ],
+  "related": [
+   "chorale-prelude",
+   "cantata",
+   "homophony"
+  ],
+  "eras": [
+   "renaissance",
+   "baroque"
+  ]
+ },
+ {
+  "id": "chorale-prelude",
+  "term": "Chorale prelude",
+  "kind": "genre",
+  "level": 2,
+  "short": "Organ piece based on a chorale melody",
+  "text": "A chorale prelude is an organ piece based on a chorale melody, originally played to introduce the hymn in a Lutheran service.",
+  "details": "The chorale may appear as a cantus firmus in long notes, decorated, in canon or broken into motifs. Pachelbel, Buxtehude and Böhm wrote many; Bach's Orgelbüchlein and Schübler chorales are the summit. Brahms's Eleven Chorale Preludes Op. 122 (1896) were among his last works.",
+  "examples": [
+   {
+    "composer": "bach",
+    "work": "Wachet auf, ruft uns die Stimme",
+    "catalog": "BWV 645",
+    "listen": "A flowing melody above, while the chorale tune enters in long notes."
+   }
+  ],
+  "related": [
+   "chorale",
+   "cantus-firmus"
+  ],
+  "eras": [
+   "baroque"
+  ]
+ },
+ {
+  "id": "character-piece",
+  "term": "Character piece",
+  "aka": [
+   "miniature"
+  ],
+  "kind": "genre",
+  "level": 2,
+  "short": "Short instrumental piece expressing one mood or image",
+  "text": "A character piece is a short instrumental piece, usually for piano, expressing a single mood, scene or idea, often with an evocative title.",
+  "details": "Couperin's harpsichord pieces with titles like Les barricades mystérieuses anticipate it, but the genre belongs to the Romantic piano: Schubert's Impromptus, Mendelssohn's Songs without Words, Schumann's Kinderszenen and Carnaval, Chopin's nocturnes and Brahms's intermezzos.",
+  "examples": [
+   {
+    "composer": "schumann",
+    "work": "Kinderszenen",
+    "catalog": "Op. 15",
+    "movement": 7,
+    "listen": "Träumerei: a dreamy melody, one of the most famous character pieces."
+   }
+  ],
+  "related": [
+   "nocturne",
+   "impromptu",
+   "ballade"
+  ],
+  "eras": [
+   "romantic"
+  ]
+ },
+ {
+  "id": "historically-informed-performance",
+  "term": "Historically informed performance",
+  "aka": [
+   "HIP",
+   "early music movement",
+   "authentic performance"
+  ],
+  "kind": "performance",
+  "level": 2,
+  "short": "Performing early music as at the time it was written",
+  "text": "Historically informed performance (HIP) tries to perform music as it would have sounded in its own time, using period instruments, techniques and evidence from historical sources.",
+  "details": "Pioneers included Arnold Dolmetsch and the harpsichordist Wanda Landowska; from the 1950s and 1960s Nikolaus Harnoncourt's Concentus Musicus Wien, Gustav Leonhardt and Frans Brüggen, and later Christopher Hogwood, John Eliot Gardiner and William Christie made it mainstream. Performers study treatises by Quantz, C. P. E. Bach and Leopold Mozart for tempo, ornamentation, articulation and vibrato, and often tune lower, to A = 415 or 430. The movement now reaches Brahms and beyond.",
+  "examples": [
+   {
+    "composer": "bach",
+    "work": "Brandenburg Concerto No. 3 in G major",
+    "catalog": "BWV 1048",
+    "movement": 1,
+    "listen": "In period-instrument recordings, gut strings and light bowing give a lean, buoyant sound."
+   }
+  ],
+  "related": [
+   "period-instruments",
+   "concert-pitch",
+   "vibrato"
+  ],
+  "eras": [
+   "contemporary"
+  ]
+ },
+ {
+  "id": "period-instruments",
+  "term": "Period instruments",
+  "aka": [
+   "original instruments"
+  ],
+  "kind": "performance",
+  "level": 2,
+  "short": "Instruments of the composer's era, or faithful copies",
+  "text": "Period instruments are instruments built as they were in the composer's time, or copies of them, such as gut-strung violins, valveless horns and fortepianos.",
+  "details": "Older instruments sound different: gut strings are warmer and quieter, Baroque bows lighter, natural horns and trumpets brighter and more variable, early flutes woodier, and fortepianos lighter and clearer than modern grands. Using them changes balance, tempo and articulation, and has transformed how Bach, Handel, Mozart and Beethoven are heard.",
+  "examples": [
+   {
+    "composer": "bach",
+    "work": "Brandenburg Concerto No. 2 in F major",
+    "catalog": "BWV 1047",
+    "movement": 1,
+    "listen": "The high trumpet part was written for a natural trumpet without valves."
+   }
+  ],
+  "related": [
+   "historically-informed-performance"
+  ],
+  "eras": [
+   "contemporary"
+  ]
+ },
+ {
+  "id": "conductor",
+  "term": "Conductor",
+  "aka": [
+   "maestro",
+   "Kapellmeister"
+  ],
+  "kind": "performance",
+  "level": 1,
+  "short": "Leader who directs an ensemble's performance",
+  "text": "A conductor directs an orchestra, choir or opera performance, setting tempos, balancing the sound and shaping the interpretation.",
+  "details": "Before 1800 ensembles were usually led from the keyboard or the first violin; Lully beat time with a long staff and famously died of an infection after striking his foot with it in 1687. Baton conducting spread in the early nineteenth century with Spohr, Weber and Mendelssohn at the Leipzig Gewandhaus; Berlioz and Wagner wrote about the art, and Bülow, Mahler and Toscanini made the conductor a star.",
+  "examples": [],
+  "related": [
+   "concertmaster"
+  ],
+  "eras": [
+   "romantic",
+   "modern"
+  ]
+ },
+ {
+  "id": "concertmaster",
+  "term": "Concertmaster",
+  "aka": [
+   "leader",
+   "Konzertmeister"
+  ],
+  "kind": "performance",
+  "level": 2,
+  "short": "Principal first violinist who leads the orchestra",
+  "text": "The concertmaster (leader, in Britain) is the principal first violinist, who leads the strings, tunes the orchestra and plays the violin solos.",
+  "details": "Before the rise of the conductor the leading violinist often directed the orchestra. Today the concertmaster coordinates bowings, acts as a link between conductor and players and plays solos such as those in Rimsky-Korsakov's Scheherazade and Strauss's Ein Heldenleben. At the start of a concert, the oboe gives the A and the concertmaster leads the tuning.",
+  "examples": [
+   {
+    "composer": "rimsky-korsakov",
+    "work": "Scheherazade",
+    "catalog": "Op. 35",
+    "movement": 1,
+    "listen": "After the stern opening, the solo violin, played by the concertmaster, sings Scheherazade's theme over harp chords."
+   }
+  ],
+  "related": [
+   "conductor"
+  ],
+  "eras": [
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "urtext",
+  "term": "Urtext",
+  "kind": "performance",
+  "level": 3,
+  "short": "Edition reproducing the composer's original text",
+  "text": "An Urtext edition aims to present exactly what the composer wrote, based on autographs and first editions, without later editors' additions.",
+  "details": "Nineteenth-century editions often added fingerings, dynamics, phrasing and even altered notes. From the twentieth century, scholars and publishers such as G. Henle Verlag (founded 1948) issued Urtext editions with critical commentary. Since sources often disagree, every Urtext still involves editorial decisions.",
+  "lang": "German: 'original text'",
+  "examples": [],
+  "related": [
+   "historically-informed-performance",
+   "score"
+  ],
+  "eras": [
+   "contemporary"
+  ]
+ },
+ {
+  "id": "opus",
+  "term": "Opus",
+  "aka": [
+   "Op.",
+   "WoO",
+   "opus posthumous"
+  ],
+  "kind": "performance",
+  "level": 1,
+  "short": "Number given to a published work (Op.)",
+  "text": "Opus (Op.) followed by a number identifies a composition, usually in order of publication; several works may share one opus as Op. 10 No. 1, No. 2.",
+  "details": "Opus numbers were used by Italian publishers from the early seventeenth century and became widespread in the eighteenth and nineteenth centuries. They are not always chronological: publishers assigned them inconsistently, and works published after a composer's death receive posthumous numbers. Beethoven's works without opus number are catalogued as WoO (Werke ohne Opuszahl).",
+  "lang": "Latin: 'work'",
+  "examples": [],
+  "related": [
+   "catalogue-number"
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "catalogue-number",
+  "term": "Catalogue numbers",
+  "aka": [
+   "BWV",
+   "K.",
+   "Köchel",
+   "Hob.",
+   "D.",
+   "RV",
+   "HWV"
+  ],
+  "kind": "performance",
+  "level": 2,
+  "short": "Scholarly numbering of a composer's works (BWV, K., D.)",
+  "text": "Catalogue numbers identify a composer's works in a scholarly catalogue: BWV for Bach, K. for Mozart, Hob. for Haydn, D. for Schubert, RV for Vivaldi, HWV for Handel.",
+  "details": "Ludwig von Köchel published his Mozart catalogue in 1862 (K. or KV numbers, roughly chronological). Wolfgang Schmieder's Bach-Werke-Verzeichnis (1950) groups works by genre (cantatas first, so BWV 1 is a cantata). Otto Erich Deutsch catalogued Schubert (D.), Anthony van Hoboken Haydn (Hob., by genre and number, such as Hob. I:94 for the Surprise Symphony), Peter Ryom Vivaldi (RV) and the Händel-Werke-Verzeichnis Handel (HWV). Others include S. for Liszt, Kk. or K. for Domenico Scarlatti, Z. for Purcell and Sz. for Bartók.",
+  "examples": [],
+  "related": [
+   "opus"
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "program-note",
+  "term": "Program note",
+  "aka": [
+   "programme note"
+  ],
+  "kind": "performance",
+  "level": 2,
+  "short": "Written introduction to the music in a concert programme",
+  "text": "A program note is a short essay in a concert programme explaining a work's background, structure and points to listen for.",
+  "details": "Analytical programme notes became popular in nineteenth-century Britain; George Grove wrote influential ones for the Crystal Palace concerts in London. Good notes offer context and a listening guide without technical jargon. Composers sometimes wrote their own, as Berlioz did for the Symphonie fantastique.",
+  "examples": [],
+  "related": [
+   "program-music"
+  ],
+  "eras": [
+   "romantic",
+   "contemporary"
+  ]
+ },
+ {
+  "id": "schenkerian-analysis",
+  "term": "Schenkerian analysis",
+  "aka": [
+   "Ursatz",
+   "Urlinie"
+  ],
+  "kind": "analysis",
+  "level": 3,
+  "short": "Analysis revealing deep layers beneath a tonal piece's surface",
+  "text": "Schenkerian analysis, developed by Heinrich Schenker in Vienna, shows how a tonal piece elaborates a simple underlying structure through layers of increasing detail.",
+  "details": "Schenker (1868–1935) argued that great tonal works are prolongations of a fundamental structure (Ursatz): a descending melodic line (Urlinie) over a bass arpeggiation I–V–I. Foreground, middleground and background levels show how surface details grow from this background. His theories, published in works culminating in Der freie Satz (1935), became central to music theory in North America after 1945.",
+  "examples": [
+   {
+    "synth": "cadence-perfect",
+    "listen": "The background of every tonal piece, for Schenker, is a descending line over I–V–I."
+   }
+  ],
+  "related": [
+   "functional-harmony",
+   "set-theory",
+   "voice-leading"
+  ],
+  "eras": [
+   "modern",
+   "postwar"
+  ]
+ },
+ {
+  "id": "orchestration",
+  "term": "Orchestration",
+  "aka": [
+   "instrumentation"
+  ],
+  "kind": "performance",
+  "level": 2,
+  "short": "The art of writing for orchestral instruments",
+  "text": "Orchestration is the art of distributing music among the instruments of an orchestra, choosing colours, balances and combinations.",
+  "details": "Berlioz's Treatise on Instrumentation (1844) and Rimsky-Korsakov's Principles of Orchestration were landmarks; Mahler, Strauss, Debussy and Ravel were great orchestrators. Ravel's Boléro is an orchestration lesson in itself, and his arrangement of Mussorgsky's Pictures at an Exhibition (1922) is famous.",
+  "examples": [
+   {
+    "synth": "orchestra-families",
+    "listen": "Strings, woodwinds, brass and percussion in turn."
+   },
+   {
+    "composer": "ravel",
+    "work": "Boléro",
+    "listen": "One melody passed through ever-changing instrumental colours."
+   }
+  ],
+  "related": [
+   "klangfarbenmelodie",
+   "conductor"
+  ],
+  "eras": [
+   "romantic",
+   "modern"
+  ]
+ },
+ {
+  "id": "galant",
+  "term": "Galant style",
+  "aka": [
+   "style galant"
+  ],
+  "kind": "style",
+  "level": 2,
+  "short": "Light, elegant mid-eighteenth-century style",
+  "text": "The galant style (about 1720–1770) favoured light, elegant, tuneful music with clear periodic phrases and simple accompaniments, in reaction to Baroque counterpoint.",
+  "details": "It came from Italian opera and spread across Europe: Pergolesi, Hasse, Johann Christian Bach and the young Haydn and Mozart wrote in it. Melodies in short balanced phrases over Alberti basses or repeated notes, slow harmonic rhythm and a 'natural' taste define it. It led directly into the Classical style.",
+  "lang": "French: 'courtly, elegant'",
+  "examples": [
+   {
+    "synth": "alberti-bass",
+    "listen": "A simple tune over a broken-chord bass, typical of the galant."
+   },
+   {
+    "composer": "pergolesi",
+    "work": "La serva padrona",
+    "listen": "Light, witty music in short phrases from the famous Neapolitan intermezzo."
+   }
+  ],
+  "related": [
+   "empfindsamkeit",
+   "alberti-bass",
+   "opera-buffa"
+  ],
+  "eras": [
+   "classical"
+  ]
+ },
+ {
+  "id": "empfindsamkeit",
+  "term": "Empfindsamkeit",
+  "aka": [
+   "sensitive style"
+  ],
+  "kind": "style",
+  "level": 3,
+  "short": "North German 'sensitive style' of sudden emotional contrasts",
+  "text": "Empfindsamkeit ('sensitivity') is a mid-eighteenth-century North German style aiming at intimate, intense and rapidly changing emotions.",
+  "details": "Its chief exponent was Carl Philipp Emanuel Bach, in Berlin and Hamburg, whose keyboard sonatas and free fantasias are full of sighing appoggiaturas, surprising harmonies, dramatic pauses and abrupt changes of mood. His treatise on keyboard playing (1753) influenced Haydn, Mozart and Beethoven.",
+  "lang": "German: 'sensitivity'",
+  "examples": [
+   {
+    "composer": "cpe-bach",
+    "work": "Solfeggietto in C minor",
+    "listen": "Restless running figures divided between the hands."
+   }
+  ],
+  "related": [
+   "galant",
+   "sturm-und-drang",
+   "fantasia"
+  ],
+  "eras": [
+   "classical"
+  ]
+ },
+ {
+  "id": "sturm-und-drang",
+  "term": "Sturm und Drang",
+  "aka": [
+   "storm and stress"
+  ],
+  "kind": "style",
+  "level": 3,
+  "short": "Dramatic, passionate minor-key style of the late 1760s–1770s",
+  "text": "Sturm und Drang ('storm and stress') was a German literary movement of the 1770s whose name is applied to the dramatic, passionate, often minor-key music of the same period.",
+  "details": "Haydn's symphonies around 1768–72, such as No. 44 ('Trauer'), No. 45 ('Farewell') and No. 49 ('La passione'), and Mozart's 'little G minor' Symphony No. 25 (1773) show agitated syncopations, wide leaps, sudden dynamic contrasts and minor keys. The name comes from a 1776 play by Klinger.",
+  "lang": "German: 'storm and stress'",
+  "examples": [
+   {
+    "composer": "haydn",
+    "work": "Symphony No. 45 in F-sharp minor, 'Farewell'",
+    "catalog": "Hob. I:45",
+    "movement": 1,
+    "listen": "Furious falling arpeggios in a rare minor key."
+   },
+   {
+    "composer": "mozart",
+    "work": "Symphony No. 25 in G minor",
+    "catalog": "K. 183",
+    "movement": 1,
+    "listen": "Agitated syncopations in the strings."
+   }
+  ],
+  "related": [
+   "empfindsamkeit",
+   "syncopation"
+  ],
+  "eras": [
+   "classical"
+  ]
+ },
+ {
+  "id": "bel-canto",
+  "term": "Bel canto",
+  "kind": "style",
+  "level": 2,
+  "short": "Italian singing of beauty, agility and legato; and its opera",
+  "text": "Bel canto ('beautiful singing') is the Italian vocal ideal of smooth legato, beautiful tone and agile ornamentation, and the operatic style of Rossini, Bellini and Donizetti built on it.",
+  "details": "The singing technique has roots in Baroque and castrato traditions; the term is also used for Italian opera of roughly 1810–1840, with its long melodies, florid cadenzas and cantabile–cabaletta arias. Bellini's 'Casta diva' from Norma and Donizetti's Lucia di Lammermoor are classic examples. Chopin's piano melodies were inspired by it.",
+  "lang": "Italian: 'beautiful singing'",
+  "examples": [
+   {
+    "composer": "bellini",
+    "work": "Norma",
+    "movement": "Casta diva",
+    "listen": "A long, floating melody, first played by the flute, then sung."
+   },
+   {
+    "composer": "chopin",
+    "work": "Nocturne in E-flat major",
+    "catalog": "Op. 9 No. 2",
+    "listen": "A piano melody ornamented like a bel canto aria."
+   }
+  ],
+  "related": [
+   "coloratura",
+   "cabaletta",
+   "messa-di-voce",
+   "nocturne"
+  ],
+  "eras": [
+   "romantic"
+  ]
+ },
+ {
+  "id": "verismo",
+  "term": "Verismo",
+  "kind": "style",
+  "level": 2,
+  "short": "Realistic Italian opera of passion and violence among ordinary people",
+  "text": "Verismo ('realism') is a style of Italian opera from around 1890 portraying the passions and violence of ordinary people in contemporary settings.",
+  "details": "Inspired by the literary realism of Giovanni Verga, it began with Mascagni's Cavalleria rusticana (1890) and Leoncavallo's Pagliacci (1892), short, intense dramas of jealousy and murder. Puccini absorbed verismo elements in Tosca and Il tabarro, and Giordano and Cilea also contributed.",
+  "lang": "Italian: 'realism'",
+  "examples": [
+   {
+    "composer": "mascagni",
+    "work": "Cavalleria rusticana",
+    "movement": "Intermezzo",
+    "listen": "A calm, hymn-like string melody between the opera's violent scenes."
+   },
+   {
+    "composer": "leoncavallo",
+    "work": "Pagliacci",
+    "movement": "Vesti la giubba",
+    "listen": "The clown Canio's anguished aria before he must make the audience laugh."
+   }
+  ],
+  "related": [
+   "opera",
+   "aria"
+  ],
+  "eras": [
+   "romantic"
+  ]
+ },
+ {
+  "id": "impressionism",
+  "term": "Impressionism",
+  "aka": [
+   "impressionist"
+  ],
+  "kind": "style",
+  "level": 1,
+  "short": "Atmospheric French style of colour, suggestion and blurred harmony",
+  "text": "Impressionism, borrowed from painting, describes the music of Debussy, Ravel and others around 1890–1920: atmospheric, suggestive, rich in tone colour and floating harmony.",
+  "details": "Techniques include parallel chords (planing), whole-tone and pentatonic scales, modes, extended chords that do not resolve, delicate orchestral colours and pedal-blurred piano textures. Debussy disliked the label, preferring to call his aims symbolist. Prélude à l'après-midi d'un faune (1894) is often called the first impressionist masterpiece.",
+  "examples": [
+   {
+    "composer": "debussy",
+    "work": "Prélude à l'après-midi d'un faune",
+    "catalog": "L. 86",
+    "listen": "A languid solo flute melody slides chromatically, followed by harp and horns."
+   },
+   {
+    "synth": "parallel-chords",
+    "listen": "Planing: chords moving in parallel."
+   }
+  ],
+  "related": [
+   "whole-tone-scale",
+   "pentatonic-scale",
+   "parallel-fifths",
+   "expressionism"
+  ],
+  "eras": [
+   "modern"
+  ]
+ },
+ {
+  "id": "expressionism",
+  "term": "Expressionism",
+  "kind": "style",
+  "level": 2,
+  "short": "Intense, distorted style expressing inner anguish",
+  "text": "Expressionism is an early twentieth-century style, centred in Vienna and Germany, that expresses extreme inner states (anxiety, terror, ecstasy) through distortion, dissonance and atonality.",
+  "details": "Like expressionist painting (Kandinsky, Kokoschka; Schoenberg himself painted), it rejected beauty for truth of feeling. Schoenberg's monodrama Erwartung (1909) and Pierrot lunaire (1912), Berg's opera Wozzeck (premiered 1925) and early Webern are central works.",
+  "examples": [
+   {
+    "composer": "schoenberg",
+    "work": "Pierrot lunaire",
+    "catalog": "Op. 21",
+    "movement": 1,
+    "listen": "Moonstruck Sprechstimme over a nervous atonal chamber ensemble."
+   },
+   {
+    "synth": "atonality",
+    "listen": "A free atonal phrase."
+   }
+  ],
+  "related": [
+   "atonality",
+   "sprechstimme",
+   "second-viennese-school",
+   "impressionism"
+  ],
+  "eras": [
+   "modern"
+  ]
+ },
+ {
+  "id": "neoclassicism",
+  "term": "Neoclassicism",
+  "aka": [
+   "neo-classicism"
+  ],
+  "kind": "style",
+  "level": 2,
+  "short": "Twentieth-century return to Baroque and Classical forms and clarity",
+  "text": "Neoclassicism is a style of the period between the World Wars that returned to the forms, textures and clarity of eighteenth-century music, often with modern harmony and wit.",
+  "details": "Prokofiev's Classical Symphony (1917) is an early example, but Stravinsky led the movement with Pulcinella (1920, based on music attributed to Pergolesi), the Octet and the Symphony of Psalms. Hindemith, Poulenc, Ravel and the Parisian teacher Nadia Boulanger's students embraced it. The slogan was often 'back to Bach'.",
+  "examples": [
+   {
+    "composer": "prokofiev",
+    "work": "Symphony No. 1 in D major, 'Classical'",
+    "catalog": "Op. 25",
+    "movement": 1,
+    "listen": "A Haydn-like rocket of an opening, with cheeky modern harmonic twists."
+   }
+  ],
+  "related": [
+   "galant",
+   "primitivism",
+   "polytonality"
+  ],
+  "eras": [
+   "modern"
+  ]
+ },
+ {
+  "id": "primitivism",
+  "term": "Primitivism",
+  "kind": "style",
+  "level": 3,
+  "short": "Raw, rhythmic style evoking ancient or folk rituals",
+  "text": "Primitivism is an early twentieth-century style evoking imagined ancient or 'primitive' rites through driving rhythms, ostinatos, percussive dissonance and folk-like melodies.",
+  "details": "Stravinsky's The Rite of Spring (Paris, 1913), with its pagan sacrifice and stamping irregular accents, is the central work; its premiere provoked a near-riot. Bartók's Allegro barbaro (1911) and Prokofiev's Scythian Suite share the aesthetic, related to the fascination with non-European art in painting.",
+  "examples": [
+   {
+    "composer": "stravinsky",
+    "work": "The Rite of Spring",
+    "movement": "The Augurs of Spring",
+    "listen": "A stamping, dissonant chord with violent irregular accents."
+   },
+   {
+    "composer": "bartok",
+    "work": "Allegro barbaro",
+    "catalog": "Sz. 49",
+    "listen": "The piano hammered like a percussion instrument."
+   }
+  ],
+  "related": [
+   "accent",
+   "ostinato",
+   "polytonality",
+   "neoclassicism"
+  ],
+  "eras": [
+   "modern"
+  ]
+ },
+ {
+  "id": "serialism",
+  "term": "Serialism",
+  "aka": [
+   "total serialism",
+   "integral serialism",
+   "serial music"
+  ],
+  "kind": "style",
+  "level": 3,
+  "short": "Organising pitches, and later other parameters, by fixed series",
+  "text": "Serialism is a method of composition in which a fixed series (row) organises pitch and, in total serialism, durations, dynamics and articulations as well.",
+  "details": "It grew from Schoenberg's twelve-tone method and Webern's rigorous rows. After 1945 Messiaen's Mode de valeurs et d'intensités (1949), composed at Darmstadt, inspired Boulez (Structures I, 1952) and Stockhausen to serialise every parameter; in America Milton Babbitt had done so independently. Darmstadt's summer courses made serialism the avant-garde orthodoxy of the 1950s, until chance, texture music and minimalism challenged it.",
+  "examples": [
+   {
+    "synth": "twelve-tone-row"
+   },
+   {
+    "composer": "webern",
+    "work": "Symphony",
+    "catalog": "Op. 21",
+    "movement": 1,
+    "listen": "Sparse notes passed between instruments, built on a strictly symmetrical row."
+   }
+  ],
+  "related": [
+   "twelve-tone-row",
+   "aleatory",
+   "second-viennese-school"
+  ],
+  "eras": [
+   "modern",
+   "postwar"
+  ]
+ },
+ {
+  "id": "aleatory",
+  "term": "Aleatory music",
+  "aka": [
+   "chance music",
+   "indeterminacy",
+   "aleatoric"
+  ],
+  "kind": "style",
+  "level": 3,
+  "short": "Music in which elements are left to chance or choice",
+  "text": "Aleatory (chance) music leaves some elements of composition or performance to chance or to the performers' choice.",
+  "details": "John Cage used the I Ching to make compositional decisions in Music of Changes (1951) and created the silent 4'33\" (1952). In Europe, Boulez and Stockhausen (Klavierstück XI, 1956, whose fragments are played in any order) explored 'controlled chance', and Lutosławski's 'limited aleatorism', heard in Jeux vénitiens (1961), lets players play their parts unsynchronised within set limits. Graphic scores often leave interpretation open.",
+  "lang": "Latin alea: 'dice'",
+  "examples": [
+   {
+    "composer": "lutoslawski",
+    "work": "Jeux vénitiens",
+    "movement": 1,
+    "listen": "Instruments play their parts freely, not coordinated by a beat, creating a shimmering mass."
+   },
+   {
+    "composer": "riley",
+    "work": "In C",
+    "listen": "Players move through short patterns at their own pace over a pulse on C."
+   }
+  ],
+  "related": [
+   "serialism",
+   "minimalism"
+  ],
+  "eras": [
+   "postwar"
+  ]
+ },
+ {
+  "id": "minimalism",
+  "term": "Minimalism",
+  "aka": [
+   "minimal music",
+   "process music"
+  ],
+  "kind": "style",
+  "level": 2,
+  "short": "Music of repetition, steady pulse and gradual change",
+  "text": "Minimalism is a style that began in the United States in the 1960s, built on repetition of short patterns, a steady pulse, consonant harmony and very gradual change.",
+  "details": "La Monte Young's drones, Terry Riley's In C (1964), Steve Reich's phase pieces (It's Gonna Rain, Piano Phase) and Philip Glass's additive structures founded the style; John Adams, Arvo Pärt (holy minimalism) and Michael Nyman extended it. Its influence on rock, ambient and film music has been huge.",
+  "examples": [
+   {
+    "composer": "reich",
+    "work": "Music for 18 Musicians",
+    "listen": "Pulsing chords on pianos, marimbas and voices, slowly evolving."
+   },
+   {
+    "composer": "riley",
+    "work": "In C",
+    "listen": "A repeated high C pulse, with short patterns entering one by one."
+   },
+   {
+    "synth": "ostinato",
+    "listen": "A repeated pattern, the basic material of minimalism."
+   }
+  ],
+  "related": [
+   "ostinato",
+   "aleatory",
+   "spectralism"
+  ],
+  "eras": [
+   "postwar",
+   "contemporary"
+  ]
+ },
+ {
+  "id": "spectralism",
+  "term": "Spectralism",
+  "aka": [
+   "spectral music",
+   "spectral harmony"
+  ],
+  "kind": "style",
+  "level": 3,
+  "short": "Composing from the acoustic spectrum of sounds",
+  "text": "Spectralism is a compositional approach, begun in France in the 1970s, that builds harmony, timbre and form from computer analysis of the acoustic spectrum (overtones) of sounds.",
+  "details": "Gérard Grisey and Tristan Murail, founders of the Ensemble l'Itinéraire, were its leaders; Grisey's Partiels (1975) orchestrates the spectrum of a low trombone E, so that harmony and timbre merge. Spectral harmony uses chords derived from the harmonic series and its distortions. Kaija Saariaho, Jonathan Harvey and many others absorbed its ideas.",
+  "examples": [
+   {
+    "composer": "grisey",
+    "work": "Partiels",
+    "listen": "A low trombone E is answered by the ensemble playing its overtones, like a slowed-down resonance."
+   }
+  ],
+  "related": [
+   "harmonic-series",
+   "minimalism",
+   "cluster"
+  ],
+  "eras": [
+   "postwar",
+   "contemporary"
+  ]
+ },
+ {
+  "id": "musique-concrete",
+  "term": "Musique concrète",
+  "aka": [
+   "electroacoustic music",
+   "tape music"
+  ],
+  "kind": "style",
+  "level": 3,
+  "short": "Music made from recorded real-world sounds",
+  "text": "Musique concrète is music composed from recorded sounds (trains, voices, instruments, noises) transformed and assembled on tape.",
+  "details": "Pierre Schaeffer, an engineer at French radio in Paris, created it in 1948 with the Étude aux chemins de fer, built from railway recordings, and with Pierre Henry composed the Symphonie pour un homme seul (1950). It contrasted with the German elektronische Musik made from synthesised tones, and the two merged into electroacoustic music, leading to sampling.",
+  "lang": "French: 'concrete music'",
+  "examples": [
+   {
+    "composer": "schaeffer",
+    "work": "Étude aux chemins de fer",
+    "listen": "Recorded train sounds, whistles and rhythms of wheels on rails, edited into music."
+   }
+  ],
+  "related": [
+   "aleatory",
+   "spectralism"
+  ],
+  "eras": [
+   "postwar"
+  ]
+ },
+ {
+  "id": "nationalism",
+  "term": "Nationalism",
+  "aka": [
+   "national schools"
+  ],
+  "kind": "style",
+  "level": 2,
+  "short": "Music expressing national identity through folk elements",
+  "text": "Musical nationalism expresses national identity through folk songs and dances, national subjects, landscapes and languages.",
+  "details": "It became a force in the nineteenth century: Glinka in Russia, followed by 'The Five' (Balakirev, Cui, Borodin, Mussorgsky, Rimsky-Korsakov); Smetana and Dvořák in Bohemia; Grieg in Norway; Sibelius in Finland; Albéniz, Granados and Falla in Spain. In the twentieth century Bartók and Kodály collected thousands of folk songs scientifically from 1905 onward.",
+  "examples": [
+   {
+    "composer": "smetana",
+    "work": "Má vlast: Vltava",
+    "movement": 2,
+    "listen": "Two flutes ripple like springs: the start of a musical portrait of Bohemia's river."
+   },
+   {
+    "composer": "sibelius",
+    "work": "Finlandia",
+    "catalog": "Op. 26",
+    "listen": "Dark, menacing brass chords open Finland's musical anthem of resistance."
+   }
+  ],
+  "related": [
+   "pentatonic-scale",
+   "rhapsody",
+   "mazurka",
+   "polonaise"
+  ],
+  "eras": [
+   "romantic",
+   "modern"
+  ]
+ },
+ {
+  "id": "second-viennese-school",
+  "term": "Second Viennese School",
+  "aka": [
+   "Schoenberg school"
+  ],
+  "kind": "style",
+  "level": 3,
+  "short": "Schoenberg and his pupils Berg and Webern",
+  "text": "The Second Viennese School is the name given to Arnold Schoenberg and his pupils Alban Berg and Anton Webern, who led music from late Romanticism into atonality and the twelve-tone method.",
+  "details": "The name compares them with the 'first' Viennese school of Haydn, Mozart and Beethoven. Schoenberg's teaching in Vienna from around 1904 formed both pupils. Berg kept a Romantic warmth (Wozzeck, the Violin Concerto); Webern pursued extreme concision and symmetry, which made him the model for postwar serialists.",
+  "examples": [
+   {
+    "composer": "berg",
+    "work": "Violin Concerto",
+    "movement": 1,
+    "listen": "Gentle arpeggios on open-string fifths begin Berg's twelve-tone elegy."
+   },
+   {
+    "composer": "schoenberg",
+    "work": "Five Pieces for Orchestra",
+    "catalog": "Op. 16",
+    "movement": 3,
+    "listen": "Farben: a slowly changing chord of shifting orchestral colours."
+   }
+  ],
+  "related": [
+   "twelve-tone-row",
+   "atonality",
+   "expressionism",
+   "serialism"
+  ],
+  "eras": [
+   "modern"
+  ]
+ },
+ {
+  "id": "time-signature",
+  "term": "Time signature",
+  "aka": [
+   "meter signature",
+   "common time"
+  ],
+  "kind": "notation",
+  "level": 1,
+  "short": "Two numbers showing beats per bar and the beat's value",
+  "text": "A time signature, written as two stacked numbers at the start of a piece, shows how many beats are in each bar (top) and which note value gets one beat (bottom).",
+  "details": "3/4 means three crotchet (quarter-note) beats per bar; 6/8 means six quavers grouped in two dotted-crotchet beats. The symbol C stands for common time (4/4) and C with a vertical stroke for alla breve (2/2); both descend from medieval mensuration signs. Twentieth-century composers often change time signature frequently, as Stravinsky does in The Rite of Spring.",
+  "examples": [
+   {
+    "composer": "mussorgsky",
+    "work": "Pictures at an Exhibition",
+    "movement": "Promenade",
+    "listen": "The opening theme alternates bars of five and six beats."
+   },
+   {
+    "synth": "tempo-ladder",
+    "listen": "A steady four beats in a bar."
+   }
+  ],
+  "related": [
+   "simple-meter",
+   "compound-meter",
+   "alla-breve"
+  ],
+  "eras": [
+   "baroque",
+   "classical"
+  ]
+ },
+ {
+  "id": "clef",
+  "term": "Clef",
+  "aka": [
+   "treble clef",
+   "bass clef",
+   "alto clef",
+   "tenor clef",
+   "G clef",
+   "F clef",
+   "C clef"
+  ],
+  "kind": "notation",
+  "level": 1,
+  "short": "Symbol fixing the pitch of the staff lines",
+  "text": "A clef is a symbol at the start of a staff that fixes which pitches the lines and spaces represent.",
+  "details": "The treble (G) clef curls around the line for the G above middle C; the bass (F) clef marks F below middle C with its two dots; the C clef marks middle C and is used as the alto clef by violas and as the tenor clef by cellos, bassoons and trombones in high passages. Clefs grew from letters written at the start of lines in medieval manuscripts.",
+  "lang": "French: 'key'",
+  "examples": [
+   {
+    "synth": "inst-viola",
+    "listen": "The viola reads mainly in the alto clef."
+   }
+  ],
+  "related": [
+   "staff",
+   "transposing-instrument"
+  ],
+  "eras": [
+   "medieval",
+   "baroque"
+  ]
+ },
+ {
+  "id": "neumes",
+  "term": "Neumes",
+  "aka": [
+   "neume"
+  ],
+  "kind": "notation",
+  "level": 2,
+  "short": "Signs of early medieval chant notation",
+  "text": "Neumes are the signs used to notate plainchant from the ninth century, first as accents over the text showing melodic direction, later as square notes on a staff.",
+  "details": "Early neumes, as in the manuscripts of the abbey of St Gall, reminded singers of melodies they already knew but did not show exact pitches. Around 1025–30 Guido of Arezzo described a staff of lines spaced a third apart, which fixed pitch; square notation on four lines is still used for chant books today.",
+  "lang": "Greek pneuma: 'breath'",
+  "examples": [
+   {
+    "synth": "monophony",
+    "listen": "A single line of chant, the music neumes were invented to record."
+   }
+  ],
+  "related": [
+   "staff",
+   "monophony"
+  ],
+  "eras": [
+   "medieval"
+  ]
+ },
+ {
+  "id": "staff",
+  "term": "Staff",
+  "aka": [
+   "stave",
+   "grand staff",
+   "ledger line"
+  ],
+  "kind": "notation",
+  "level": 1,
+  "short": "Five horizontal lines on which notes are written",
+  "text": "The staff (stave) is the set of five horizontal lines and four spaces on which notes are written; their vertical position shows pitch.",
+  "details": "Guido of Arezzo described a staff of lines in the eleventh century; chant uses four lines, and five became standard for polyphony and instrumental music during the Renaissance. Ledger lines extend the staff above or below. Keyboard music uses a grand staff of two staves joined by a brace, treble above and bass below.",
+  "examples": [
+   {
+    "synth": "scale-major",
+    "listen": "A scale moves up the staff line, space, line, space."
+   }
+  ],
+  "related": [
+   "clef",
+   "neumes"
+  ],
+  "eras": [
+   "medieval",
+   "renaissance"
+  ]
+ },
+ {
+  "id": "score",
+  "term": "Score",
+  "aka": [
+   "full score",
+   "vocal score",
+   "partitura"
+  ],
+  "kind": "notation",
+  "level": 1,
+  "short": "Written music showing all the parts together",
+  "text": "A score shows all the parts of an ensemble piece aligned vertically, so the conductor or reader can see everything that happens at once.",
+  "details": "In a full orchestral score the instruments are listed from top to bottom by family: woodwinds, brass, percussion, harp and keyboards, soloists and voices, then strings. Vocal scores reduce the orchestra to a piano part; performers play from individual parts. Score-reading is a core skill for conductors and students.",
+  "examples": [
+   {
+    "synth": "orchestra-families",
+    "listen": "The families heard here appear in this order, top to bottom, in a modern score: woodwinds, brass, percussion, strings."
+   }
+  ],
+  "related": [
+   "orchestration",
+   "conductor",
+   "staff"
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "transposing-instrument",
+  "term": "Transposing instrument",
+  "kind": "notation",
+  "level": 2,
+  "short": "Instrument whose written notes sound at a different pitch",
+  "text": "A transposing instrument sounds at a different pitch from the one written: a clarinet in B-flat playing a written C sounds B-flat.",
+  "details": "The convention lets players use the same fingerings on instruments of different sizes. Clarinets (B-flat, A), horns (F), trumpets (B-flat, C, D), cor anglais (F) and saxophones transpose; the piccolo and double bass sound an octave higher and lower than written. In Classical scores natural horns and trumpets were written in C and crooked into the key of the piece.",
+  "examples": [
+   {
+    "synth": "inst-clarinet",
+    "listen": "Most clarinet music is written a tone higher than it sounds."
+   },
+   {
+    "synth": "inst-horn"
+   }
+  ],
+  "related": [
+   "transposition",
+   "clef",
+   "concert-pitch"
+  ],
+  "eras": [
+   "classical",
+   "romantic"
+  ]
+ }
+]
