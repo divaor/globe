@@ -321,6 +321,9 @@ const fmt = (n: number) => n.toLocaleString(appLocale());
 const fmtDay = (k: string) => { const [y, m, d] = k.split('-').map(Number); return new Date(y, m - 1, d).toLocaleDateString(appLocale(), { day: 'numeric', month: 'short', year: 'numeric' }); };
 
 /** The progress panel: each subject with its level, right answers and day streak; the daily challenge; tours; badges. */
+/** More sections at the end of Your progress (v0.58.0: each add-on's achievements, marked Custom). */
+export const progressExtras: (() => HTMLElement | null)[] = [];
+
 export function progressPanel(onReset: () => void): HTMLElement {
   const p = progress();
   const body = h('div', { class: 'progress' });
@@ -364,6 +367,7 @@ export function progressPanel(onReset: () => void): HTMLElement {
   body.append(h('h3', { class: 'sec-title' }, `🧭 ${L('Guided tours', 'Visitas guiadas')}`),
     h('div', { class: 'prog-row' }, `${fmt(p.tours.length)} ${L('of', 'de')} ${fmt(TOURS.length)} ${L('followed to the end', 'seguidas hasta el final')}`),
     h('div', { class: 'badge-list' }, ...BADGES.filter((b) => b.id.startsWith('tours-')).map(badge)));
+  for (const f of progressExtras) { const el = f(); if (el) body.append(el); }
   const reset = h('button', { type: 'button', class: 'pill sm' }, L('Start again from zero', 'Empezar de cero'));
   reset.addEventListener('click', () => {
     if (!confirm(L('Delete your progress, streaks and badges on this device?', '¿Borrar tu progreso, tus rachas y tus insignias en este dispositivo?'))) return;

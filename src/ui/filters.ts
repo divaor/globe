@@ -1,7 +1,8 @@
 // The Filters panel: active stack (opacity, options, order) + every available filter by category.
 import { ArrowUp, ArrowDown, X, Search, Check } from 'lucide';
 import { h, icon, toggle, slider, normalize, clear, fillSelect } from './dom';
-import { t, tx } from '../app/i18n';
+import { t, tx, L } from '../app/i18n';
+import { customTag } from '../addons/tag';
 import type { App } from '../app/app';
 import type { CategoryId, LayerDef, LayerInstance } from '../layers/types';
 
@@ -11,6 +12,9 @@ export const CATEGORY_ORDER: { id: CategoryId; icon: string }[] = [
   { id: 'earth', icon: '🌋' }, { id: 'economy', icon: '💹' }, { id: 'culture', icon: '🎭' },
   { id: 'fun', icon: '🎲' }, { id: 'imagery', icon: '🛰️' }, { id: 'live', icon: '📡' },
 ];
+
+/** A category's name (the add-ons' is not in the language files' table of categories). */
+const catName = (id: CategoryId) => (id === 'addons' ? L('Add-ons', 'Complementos') : t(`cat.${id}`));
 
 /** The panel, its search box (shown above the list so the list never scrolls under it) and cleanup. */
 export type FiltersPanel = HTMLElement & { bar: HTMLElement; dispose: () => void };
@@ -56,7 +60,7 @@ export function filtersPanel(app: App): FiltersPanel {
 
   const matches = (d: LayerDef) => {
     if (!query) return true;
-    const hay = normalize(`${d.name.en} ${d.name.es} ${d.desc.en} ${d.desc.es} ${d.keywords ?? ''} ${t(`cat.${d.category}`)}`);
+    const hay = normalize(`${d.name.en} ${d.name.es} ${d.desc.en} ${d.desc.es} ${d.keywords ?? ''} ${catName(d.category)}`);
     return query.split(/\s+/).every((w) => hay.includes(w));
   };
 
@@ -75,6 +79,15 @@ export function filtersPanel(app: App): FiltersPanel {
       const grid = h('div', { class: 'card-grid' });
       for (const d of defs) grid.append(filterCard(app, d, tap));
       list.append(h('section', { class: 'cat' }, h('h3', { class: 'cat-title' }, h('span', { class: 'cat-icon' }, cat.icon), t(`cat.${cat.id}`), h('span', { class: 'cat-count' }, String(defs.length))), grid));
+    }
+    // The add-ons' filters (v0.58.0), each marked Custom: before your own data.
+    {
+      const defs = [...app.registry.values()].filter((d) => !d.hidden && d.category === 'addons' && matches(d));
+      if (defs.length) {
+        const grid = h('div', { class: 'card-grid' });
+        for (const d of defs) grid.append(filterCard(app, d, tap));
+        list.append(h('section', { class: 'cat cat-addons' }, h('h3', { class: 'cat-title' }, h('span', { class: 'cat-icon' }, '🧩'), catName('addons'), h('span', { class: 'cat-count' }, String(defs.length))), grid));
+      }
     }
     // Your own data, at the end: your tables' filters, and a button to add one (also in More → Your data).
     {
@@ -139,7 +152,7 @@ function filterCard(app: App, d: LayerDef, onTap: (id: string) => void): HTMLEle
   const on = app.isActive(d.id);
   const card = h('button', { type: 'button', class: `fcard${on ? ' on' : ''}`, 'data-id': d.id, 'aria-pressed': String(on), title: tx(d.desc) },
     h('span', { class: 'fcard-icon' }, d.icon),
-    h('span', { class: 'fcard-text' }, h('span', { class: 'fcard-name' }, tx(d.name)), h('span', { class: 'fcard-desc' }, tx(d.desc))),
+    h('span', { class: 'fcard-text' }, h('span', { class: 'fcard-name' }, tx(d.name), d.custom != null ? customTag(d.custom) : null), h('span', { class: 'fcard-desc' }, tx(d.desc))),
     h('span', { class: 'fcard-check' }, icon(Check, 14)));
   card.addEventListener('click', () => onTap(d.id));
   return card;
@@ -151,7 +164,7 @@ function activeRow(app: App, inst: LayerInstance): HTMLElement {
   const row = h('div', { class: 'arow' },
     h('div', { class: 'arow-head' },
       h('span', { class: 'arow-icon' }, d.icon),
-      h('span', { class: 'arow-name' }, tx(d.name)),
+      h('span', { class: 'arow-name' }, tx(d.name), d.custom != null ? customTag(d.custom) : null),
       status,
       h('span', { class: 'arow-tools' },
         iconBtn(ArrowUp, 'Up', () => app.move(d.id, 1)),

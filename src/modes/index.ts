@@ -22,6 +22,8 @@ export interface Mode {
   tap?: (lon: number, lat: number, x?: number, y?: number) => boolean;
   /** Not listed in the Time travel panel (another world, opened from the Space panel). */
   hidden?: boolean;
+  /** A mark after its title in the Time travel panel (the add-ons' Custom tag). */
+  badge?: () => HTMLElement | null;
 }
 
 export class TimeTravel {
@@ -106,7 +108,7 @@ export class TimeTravel {
       const on = this.app.mode === m.id;
       const card = h('button', { type: 'button', class: `mode-card${on ? ' on' : ''}` },
         h('span', { class: 'mode-icon' }, m.icon),
-        h('span', { class: 'mode-text' }, h('span', { class: 'mode-title' }, m.title()), h('span', { class: 'mode-desc' }, m.desc())));
+        h('span', { class: 'mode-text' }, h('span', { class: 'mode-title' }, m.title(), m.badge?.() ?? null), h('span', { class: 'mode-desc' }, m.desc())));
       card.addEventListener('click', () => void (on ? m.exit() : this.enter(m.id)));
       list.append(card);
     }

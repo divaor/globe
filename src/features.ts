@@ -4,7 +4,7 @@ import type { Shell } from './ui/shell';
 import { playlistFromLink, MINE_ID } from './ui/playlists';
 import { MyData } from './mydata/mydata';
 import { myDataPanel } from './mydata/panel';
-import { Upload } from 'lucide';
+import { Upload, Puzzle } from 'lucide';
 import { t, tx, fmtNumber, lower, nm } from './app/i18n';
 import { L } from './play/host';
 import { gameDaily, dayKey } from './learn/progress';
@@ -51,9 +51,14 @@ import { DeepSea } from './ocean/deep';
 import { Legacies } from './legacy/legacy';
 import { shouldWelcome, showWelcome } from './ui/welcome';
 import { backGesture } from './ui/backnav';
+import { Addons } from './addons/addons';
+import { AddonsPanel } from './addons/panel';
+import { addonProgress } from './addons/badges';
+import { attachLearn } from './addons/learn';
+import { progressExtras } from './learn/progress';
 
 
-declare global { interface Window { atlas?: { app: App; shell: Shell; time: TimeTravel; tools: Tools; learn: Learn; personal: PersonalMaps; compare: Compare; terrain: TerrainUI; terrain3d: Terrain3D; space: Space; orrery: Orrery; sky: Sky; tonight: Tonight; around: Around; galaxy: Galaxy; elements: Elements; myData: MyData; hop: BorderHop; play: MapGames; guide: TravelGuide; art: ArtGuide; lives: Lives; wild: Wild; plants: Plants; inside: InsideEarth; deep: DeepSea; legacy: Legacies; master: Master; fill: FillMap; onmap: PutOnMap; today: Today; reminders: Reminders; i18n: { L: typeof L; t: typeof t; tx: typeof tx; nm: typeof nm } } } }
+declare global { interface Window { atlas?: { app: App; shell: Shell; time: TimeTravel; tools: Tools; learn: Learn; personal: PersonalMaps; compare: Compare; terrain: TerrainUI; terrain3d: Terrain3D; space: Space; orrery: Orrery; sky: Sky; tonight: Tonight; around: Around; galaxy: Galaxy; elements: Elements; myData: MyData; addons: Addons; hop: BorderHop; play: MapGames; guide: TravelGuide; art: ArtGuide; lives: Lives; wild: Wild; plants: Plants; inside: InsideEarth; deep: DeepSea; legacy: Legacies; master: Master; fill: FillMap; onmap: PutOnMap; today: Today; reminders: Reminders; i18n: { L: typeof L; t: typeof t; tx: typeof tx; nm: typeof nm } } } }
 
 type Native = typeof import('./native/boot') | null;
 
@@ -237,7 +242,27 @@ export async function startFeatures(app: App, shell: Shell, shared: URLSearchPar
   app.on('mydata', openMyData);
   shell.addMenu({ id: 'mydata', icon: Upload, label: () => t('cat.mine'), order: 40, group: 'map', onClick: openMyData });
   void myData.init();
-  const atlas = { app, shell, time, tools, learn, personal, compare, terrain, terrain3d, space, orrery, sky, tonight, around, galaxy, elements, myData, hop, play, guide, art, lives, wild, plants, inside, deep, legacy, master, fill, onmap, today, reminders, i18n: { L, t, tx, nm }, outside: { fetch: outside, inatLoad, clientName } };
+  // Add-ons (v0.58.0): content packs made by other people (or the reader), kept on this device; whatever they add is
+  // marked Custom. Settings → Add-ons installs, turns on and off, shares and removes them; #addon=<link> installs one.
+  const addons = new Addons(app);
+  const addonsPanel = new AddonsPanel(addons, shell);
+  addons.onEarned = (live, got) => shell.toast(`${L('New achievement', 'Nuevo logro')}: ${got.map((x) => `${x.a.icon} ${addons.text(x.a.name)}${x.tier ? ` ${['I', 'II', 'III', 'IV', 'V'][x.tier - 1]}` : ''}`).join(' · ')} (${addons.name(live)})`, 4500);
+  settingsExtras.push({ title: () => L('Add-ons', 'Complementos'), body: () => addonsPanel.settings() });
+  shell.addMenu({ id: 'addons', icon: Puzzle, label: () => L('Add-ons', 'Complementos'), order: 25, group: 'me', onClick: () => addonsPanel.open() });
+  progressExtras.push(() => addonProgress(addons));
+  // Each feature shows the packs' content (marked Custom):
+  // - stories in Time travel (a Custom collection)
+  void import('./addons/stories').then((m) => m.addonStories(app, shell, time, addons, shared), (e) => console.warn('add-on stories', e));
+  // - Fill the map sets and Master the world decks
+  fill.usePacks(addons);
+  master.usePacks(addons);
+  // - filters on the Earth and on the other worlds
+  void import('./addons/filters').then((m) => m.addonFilters(addons, app, shell, space, time));
+  // - quizzes, tours, daily challenges, search
+  attachLearn(addons, { app, shell, space, around, sky, orrery, time, today, learn, play });
+  void addons.init();
+  if (shared.get('addon')) setTimeout(() => void addonsPanel.fromLink(shared.get('addon')!), 600);
+  const atlas = { app, shell, time, tools, learn, personal, compare, terrain, terrain3d, space, orrery, sky, tonight, around, galaxy, elements, myData, addons, hop, play, guide, art, lives, wild, plants, inside, deep, legacy, master, fill, onmap, today, reminders, i18n: { L, t, tx, nm }, outside: { fetch: outside, inatLoad, clientName } };
   await Promise.all(Object.values(packs).map(async (load) => {
     try {
       const mod = (await load()) as { default?: (app: App, shell: Shell) => void | Promise<void> };

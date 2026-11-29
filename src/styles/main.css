@@ -1766,3 +1766,69 @@ html.dt-cosmos .brand-name { color: #f2f5fa; text-shadow: 0 1px 6px rgba(0,0,0,.
 .tonight .tn-legend i.day { background: #8fc0ec; } .tonight .tn-legend i.tw { background: #5a6fae; }
 .tonight .tn-legend i.night { background: #0a0e25; box-shadow: inset 0 0 0 1px var(--line); } .tonight .tn-legend i.moon { background: #ebebe1; }
 .tonight .tn-foot { margin-top: 8px; }
+
+/* Add-ons (v0.58.0): the Custom mark on everything a pack adds, and the add-ons panel. */
+.custom-tag { display: inline-block; font-size: var(--fs-xs); font-weight: 800; letter-spacing: .04em; text-transform: uppercase; padding: 1px 6px; border-radius: var(--r-sm); background: rgba(190, 75, 219, .16); color: #be4bdb; border: 1px solid rgba(190, 75, 219, .45); vertical-align: 1px; line-height: 1.4; white-space: nowrap; }
+:root[data-theme="light"] .custom-tag { color: #9c36b5; }
+.mode-title .custom-tag, .fcard-name .custom-tag, .badge-name .custom-tag { margin-left: 6px; }
+/* The add-ons' filters (v0.58.0): the mark in a filter's row and legend, a card's foot, a world's custom filters. */
+.arow-name .custom-tag, .legend-title .custom-tag, .lg-title .custom-tag { margin-left: 6px; }
+.addon-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; margin: 10px 2px 0; font-size: var(--fs-xs); color: var(--muted); }
+.addon-card .item-clip { margin-top: 8px; }
+.wd-custom { margin-top: 8px; }
+.wd-custom-title { margin: 0 2px 4px; font-size: var(--fs-xs); font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+.wd-custom .chip .custom-tag { margin-left: 2px; }
+/* Custom stories: the mark beside the story's name in its bar, a step's own picture (small in the bar, large in the
+   details), and whose picture a card shows. */
+.wb-name .custom-tag { flex: none; align-self: center; margin: 0 4px 0 6px; padding: 0 5px; }
+/* (A phone's bar has no room for it beside the name: the list, the cards and the details say it.) */
+@media (max-width: 720px) { .wb-name .custom-tag { display: none; } }
+.wb-pic { border: 0; background: none; padding: 0; cursor: pointer; line-height: 0; }
+.wb-pic img { height: 30px; width: auto; max-width: 56px; object-fit: cover; border-radius: var(--r-xs); border: 1px solid var(--line); }
+.story-step-img { margin: 0 0 10px; text-align: center; }
+.story-step-img figcaption { margin-top: 4px; }
+.card-credit { margin: 2px 0 6px; }
+.addon-story-from { margin-top: 14px; }
+.addons.drop { outline: 2px dashed var(--accent); outline-offset: 4px; border-radius: var(--r-md); }
+.addons-link { display: flex; gap: 6px; margin: 8px 0; }
+.addons-url { flex: 1; min-width: 0; font-size: var(--fs-lg); padding: 6px 10px; border-radius: var(--r-md); border: 1px solid var(--line-strong); background: var(--chip); color: var(--text); }
+.addons-status:empty { display: none; }
+.addons-status { margin: 8px 0; }
+.addons-preview, .addons-row { padding: 10px 12px; border-radius: var(--r-md); border: 1px solid var(--line); background: var(--chip); margin: 6px 0; }
+.addons-preview p, .addons-row p { margin: 4px 0; }
+.addons-head { display: flex; align-items: center; gap: 10px; }
+.addons-icon { font-size: var(--icon-md); flex: none; }
+.addons-icon.big { font-size: var(--fs-2xl); }
+.addons-title { display: flex; flex-direction: column; min-width: 0; gap: 2px; }
+.addons-issues { margin: 4px 0 0; padding-left: 18px; font-size: var(--fs-sm); max-height: 220px; overflow: auto; }
+.addons-issues.err li { color: #e8590c; }
+.addons-issues code { font-size: var(--fs-xs); background: var(--chip-on); padding: 0 4px; border-radius: var(--r-xs); color: var(--text); }
+.addons-details details { margin: 6px 0; }
+.addons-credits ul { padding-left: 18px; margin: 4px 0; }
+.addons-switch { margin-right: auto; }
+.pill.danger { color: #e8590c; }
+.addon-card .quiz-kind .custom-tag { margin-left: 4px; }
+.addon-q-img img, .addon-fig img { display: block; max-width: 100%; max-height: 220px; margin: 8px auto 4px; border-radius: var(--r-sm); object-fit: contain; }
+.addon-fig { margin: 6px 0; }
+.addon-fig figcaption { text-align: center; }
+.addon-quote { margin: 8px 0; padding: 6px 12px; border-left: 3px solid var(--accent); font-style: italic; font-size: var(--fs-md); }
+.addon-order { display: flex; flex-direction: column; gap: 6px; margin-top: 8px; }
+.addon-order-opt { justify-content: flex-start; text-align: left; }
+.addon-order-opt.on { border-color: var(--accent); }
+.addon-order-img { width: 36px; height: 36px; object-fit: cover; border-radius: var(--r-xs); margin-left: 6px; flex: none; }
+.addon-order-n { display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: var(--chip-on); font-weight: 800; font-size: var(--fs-xs); flex: none; }
+.addon-facts { display: grid; grid-template-columns: auto 1fr; gap: 2px 12px; font-size: var(--fs-sm); margin: 6px 0; }
+.addon-facts dt { color: var(--muted); }
+.addon-facts dd { margin: 0; font-weight: 600; }
+.addon-music.on, .tour-voice.on { color: var(--accent); }
+.addon-item .addons-head { margin-bottom: 6px; }
+
+/* Add-ons in Fill the map and Master the world (v0.58.0): a set's progress under its name, a pack's picture shown
+   whole (a portrait is not cropped), a quote asked about. */
+.fill-pack .mode-text { flex: 1; }
+.fill-pack-prog { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; align-items: center; margin-top: 4px; }
+.fill-pack-prog .mw-levels { height: 8px; }
+.mw-photo.pack-photo { object-fit: contain; }
+/* (A phone: the card leaves the map room for the tap, with a sound player and clues under the picture.) */
+@media (max-width: 600px) { .mw-photo.pack-photo { max-height: 140px; } }
+.mw-quote { margin: 8px 0 4px; padding: 8px 12px; border-left: 3px solid var(--accent); border-radius: var(--r-sm); background: var(--chip); font-size: var(--fs-md); font-style: italic; line-height: 1.4; }

@@ -31,7 +31,7 @@ export function deckCapital(id: string, lang: string): string | null {
 /** How well a country is known in a deck; for all three decks, the least known of the three. */
 export function levelOf(deckId: DeckId | 'all', id: string): Level {
   const cards = master().cards;
-  if (deckId !== 'all') return level(cards[deckId][id]);
+  if (deckId !== 'all') return level(cards[deckId]?.[id]);
   const order: Level[] = ['new', 'learning', 'known', 'mastered'];
   const ls = (['capitals', 'flags', 'countries'] as DeckId[]).filter((d) => d !== 'capitals' || deckCapital(id, 'en')).map((d) => level(cards[d][id]));
   if (ls.every((l) => l === 'new')) return 'new';

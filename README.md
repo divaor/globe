@@ -165,6 +165,22 @@ A backup made as Atlas Globe still opens.
   under it, never the sea. Moving frames from the GPU are now drawn at the screen's full resolution (frames drawn as
   vectors still at fewer pixels). The GPU taken away by the phone and given back is now survived: vectors
   meanwhile, then the map's pictures and the filters drawn with the GPU (rainfall, imagery) are made again.
+- **Add-ons: anyone's content in Mundora (v0.58.0, Settings → Add-ons):**
+  - **What they are.** An add-on is a content pack: one JSON file, or a zip of `addon.json` with its pictures and sounds. Anyone can make one, by hand or with an AI assistant, and share it as a file or a link (`#addon=<address>`). Everything a pack adds is marked **Custom**.
+  - **Installing.** The app checks a pack before installing it and lists each problem with its place in the file. It shows what the pack adds and the websites its media come from. Packs are kept on the device (IndexedDB) and can be turned off, shared, updated from their address, or removed; achievements are kept after removal.
+  - **What a pack can add, each where the app's own are:**
+    - quizzes, daily challenges (in Today) and guided tours (Learn);
+    - stories (Time travel → Custom stories);
+    - Fill the map sets and Master the world decks;
+    - filters on the Earth (Map → Filters → Add-ons) and on other worlds (in that world's bar);
+    - achievements with tiers (Your progress).
+
+    Its items and places are in the search, and those born or made on this day show in Today.
+  - **Quizzes:** choice, true or false, which year, put in order, and tap the place on the map, on the Earth or on another world, the map's names hidden. A question can show a picture, play a sound, or show another world, the night sky or the solar system. Questions can also be made from the pack's items each round: guess the music, who made it, which era, which country, which year, where, which came first, which has more.
+  - **Tours** fly between the Earth, the other worlds, the solar system (from above, or in 3D following a planet), the sky and the galaxy. They have pins, routes, shaded countries and the pack's filters. The soundtrack goes quieter while the voice reads; a stop can play a sound or change the music.
+  - **Stories** play in the story engine: sides' areas (countries, circles, polygons, GeoJSON), moves by land, sea, air or space, events, items with cards, and steps on other worlds.
+  - **The guide.** docs/ADDONS.md covers every field with examples, a section for AI assistants, and a plan for a big pack. docs/ADDONS-IDS.md lists every id: worlds, landing sites, countries, filters, constellations, stars, sky objects. docs/addon.schema.json is the format as a JSON Schema. `npm run addon:check -- <pack>` checks a pack as the app does.
+  - **The sample.** "Voyager's Golden Record" (Settings → Add-ons → Try the sample add-on) uses every feature.
 - **v0.56.1 (two quiz fixes from the phone test):** Which came first? stopped at Check: the round put its four moments
   on the map, and moments of deep time have no place, so nothing after Check happened (no marks, no Next). Now they are
   checked and marked as in Put them in order, and Next goes on. And States and provinces asked for a state with its
