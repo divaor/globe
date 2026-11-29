@@ -1832,3 +1832,13 @@ html.dt-cosmos .brand-name { color: #f2f5fa; text-shadow: 0 1px 6px rgba(0,0,0,.
 /* (A phone: the card leaves the map room for the tap, with a sound player and clues under the picture.) */
 @media (max-width: 600px) { .mw-photo.pack-photo { max-height: 140px; } }
 .mw-quote { margin: 8px 0 4px; padding: 8px 12px; border-left: 3px solid var(--accent); border-radius: var(--r-sm); background: var(--chip); font-size: var(--fs-md); font-style: italic; line-height: 1.4; }
+
+/* Add-ons (v0.59.0): a group's heading among a pack's quizzes, tours, stories, sets and decks. */
+.addon-group { margin: 10px 2px 2px; font-size: var(--fs-xs); font-weight: 700; letter-spacing: .04em; color: var(--muted); }
+.war-list .addon-group { margin: 12px 4px 4px; }
+/* A listening question (v0.59.0): each answer a sound with its player. */
+.addon-listen { display: flex; flex-direction: column; gap: var(--sp-2); margin-top: var(--sp-2); }
+.addon-listen-row { display: flex; align-items: center; gap: var(--sp-2); }
+.addon-listen-row > .quiz-opt { flex: 0 0 auto; min-width: 44px; justify-content: center; }
+.addon-listen-row > .quiz-opt:disabled { flex: 1 1 40%; }
+.addon-listen-row > .item-clip { flex: 1 1 auto; min-width: 0; margin: 0; }

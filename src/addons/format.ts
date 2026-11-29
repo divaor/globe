@@ -1,4 +1,4 @@
-// Add-ons (v0.58.0): the format of a content pack. A pack is one JSON object (addon.json), alone or in a .zip with
+// Add-ons (v0.58.0; music and groups v0.59.0): the format of a content pack. A pack is one JSON object (addon.json), alone or in a .zip with
 // its media files beside it. Everything a pack adds is marked "Custom" in the app. docs/ADDONS.md explains every
 // field with examples; docs/addon.schema.json is the same format as a JSON Schema; scripts/addons/check.mjs checks a
 // pack with the same rules as the app (src/addons/validate.ts).
@@ -193,7 +193,14 @@ export interface TapQuestion extends QuestionBase { type: 'tap'; at?: LonLat; pl
 export interface YearQuestion extends QuestionBase { type: 'year'; year: number; options?: number[] }
 /** Put 3 to 6 things in order of their `value` (a year, a size…), lowest first. */
 export interface OrderQuestion extends QuestionBase { type: 'order'; things: { text: Text; value: number; img?: MediaRef }[]; low?: Text; high?: Text }
-export type Question = ChoiceQuestion | TrueFalseQuestion | TapQuestion | YearQuestion | OrderQuestion;
+/** A sound to pick in a listening question, with its words (shown once answered). */
+export interface SoundChoice { text: Text; audio: MediaRef }
+/**
+ * Listen and pick (v0.59.0): 2 to 4 sounds side by side, named A, B, C, D until the answer ("Which of these is
+ * Baroque?", "Which one is by Haydn?"). `answer` is the right one, `wrong` the others (1 to 3).
+ */
+export interface ListenQuestion extends QuestionBase { type: 'listen'; answer: SoundChoice; wrong: SoundChoice[] }
+export type Question = ChoiceQuestion | TrueFalseQuestion | TapQuestion | YearQuestion | OrderQuestion | ListenQuestion;
 
 /** A quiz in Learn → Quiz (marked Custom): its own questions, questions made from items, or both. */
 export interface Quiz {
@@ -206,6 +213,14 @@ export interface Quiz {
   generate?: Generate[];
   /** The world its tap questions are on, when they don't say (default the Earth). */
   world?: WorldId;
+  /**
+   * Background music while it is played (v0.59.0): one sound (looped) or a list played in turn; it waits while a
+   * question's, target's or card's own sound plays. `volume` 0 to 1.
+   */
+  music?: MediaRef | MediaRef[];
+  volume?: number;
+  /** A heading it is listed under, among the pack's others (v0.59.0): "Listening", "Baroque". */
+  group?: Text;
 }
 
 // ---- Fill the map, Master the world ---------------------------------------------------------------
@@ -227,6 +242,14 @@ export interface Fill {
   /** The question's words; `{name}` is what is asked (default "Where is {name}?"… in the reader's language). */
   prompt?: Text;
   targets: FillTarget[];
+  /**
+   * Background music while it is played (v0.59.0): one sound (looped) or a list played in turn; it waits while a
+   * question's, target's or card's own sound plays. `volume` 0 to 1.
+   */
+  music?: MediaRef | MediaRef[];
+  volume?: number;
+  /** A heading it is listed under, among the pack's others (v0.59.0): "Listening", "Baroque". */
+  group?: Text;
 }
 
 /** A card of a Master deck: a question and its answer, picked among others, then typed. */
@@ -249,6 +272,14 @@ export interface Deck {
   cards?: Card[];
   /** Cards made from items: shown their `show`, the answer is their `ask` ("name", "by", "country" or "era"). */
   generate?: { from?: ItemQuery; show?: 'audio' | 'img' | 'name' | 'text' | 'quote'; ask: 'name' | 'by' | 'country' | 'era'; prompt?: Text };
+  /**
+   * Background music while it is played (v0.59.0): one sound (looped) or a list played in turn; it waits while a
+   * question's, target's or card's own sound plays. `volume` 0 to 1.
+   */
+  music?: MediaRef | MediaRef[];
+  volume?: number;
+  /** A heading it is listed under, among the pack's others (v0.59.0): "Listening", "Baroque". */
+  group?: Text;
 }
 
 // ---- Tours and stories ----------------------------------------------------------------------------
@@ -273,7 +304,11 @@ export interface Tour {
   music?: MediaRef | MediaRef[];
   /** The music's loudness, 0 to 1 (default 0.5). */
   volume?: number;
+  /** A quiz of this pack offered at the last stop, "Test yourself" (v0.59.0). */
+  quiz?: string;
   stops: Stop[];
+  /** A heading it is listed under, among the pack's others (v0.59.0): "Lessons: forms", "Biographies". */
+  group?: Text;
 }
 
 /**
@@ -322,6 +357,8 @@ export interface Story {
   /** The first camera (default: the first step's). */
   at?: LonLat; zoom?: number; world?: WorldId;
   steps: StoryStep[];
+  /** A heading it is listed under, among the pack's others (v0.59.0): "Lessons: forms", "Biographies". */
+  group?: Text;
 }
 
 // ---- Filters --------------------------------------------------------------------------------------
@@ -370,6 +407,14 @@ export interface Daily {
   /** The quizzes whose questions it draws from (default all of the pack's), and more made from items. */
   quizzes?: string[];
   generate?: Generate[];
+  /**
+   * Background music while it is played (v0.59.0): one sound (looped) or a list played in turn; it waits while a
+   * question's, target's or card's own sound plays. `volume` 0 to 1.
+   */
+  music?: MediaRef | MediaRef[];
+  volume?: number;
+  /** A heading it is listed under, among the pack's others (v0.59.0): "Listening", "Baroque". */
+  group?: Text;
 }
 
 /**
