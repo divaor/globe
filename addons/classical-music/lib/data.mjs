@@ -127,6 +127,17 @@ export function recordingInfo(meta, file) {
   return { file, verified: true, license: lic, by: by || 'Wikimedia Commons', duration: m.duration ?? null };
 }
 
+/**
+ * A work's era: the one its author gave, unless its date lies more than ten years outside it (Satie's 1888
+ * Gymnopédies are Romantic by date, whatever their composer's era); then the era of its date.
+ */
+function workEra(given, y) {
+  if (y == null) return given;
+  const e = ERAS.find((x) => x.id === given);
+  if (e && y >= e.start - 10 && y < e.end + 10) return given;
+  return eraOfYear(y) ?? given;
+}
+
 /** Everything the builders read, cleaned. */
 export function loadData(dir, root, log) {
   const countries = loadCountries(root);
@@ -177,7 +188,7 @@ export function loadData(dir, root, log) {
       year, yearStart: cleanDate(w.yearStart), yearApprox: !!w.yearApprox, premiere: pre && (pre.date || pre.at) ? pre : null,
       genre: GENRE_NAMES[w.genre] ? w.genre : 'other', forms: (w.forms ?? []).filter((f) => FORM_NAMES[f]),
       key: plain(w.key) || null, mode: plain(w.mode) || null, scoring: plain(w.scoring) || null, instruments: w.instruments ?? [],
-      era: era(w.era, `${w.id}.era`) ?? eraOfYear(yearOf(year)) ?? c.era, styles: (w.styles ?? []).filter((s) => STYLE_NAMES[s]),
+      era: workEra(era(w.era, `${w.id}.era`), yearOf(year)) ?? c.era, styles: (w.styles ?? []).filter((s) => STYLE_NAMES[s]),
       level: [1, 2, 3].includes(w.level) ? w.level : 2, text: plain(w.text), details: plain(w.details), listen: plain(w.listen) || null,
       movements: (w.movements ?? []).map(plain).filter(Boolean), parent: w.parent ?? null, tags: (w.tags ?? []).map(plain),
       wiki: plain(w.wiki) || null,
@@ -187,6 +198,7 @@ export function loadData(dir, root, log) {
   const workIds = new Set(works.map((w) => w.id));
   for (const w of works) if (w.parent && !workIds.has(w.parent)) { note(`work ${w.id}: no parent ${w.parent}`); w.parent = null; }
   for (const c of composers) for (const e of c.life) e.works = e.works.filter((x) => workIds.has(x));
+  setShortNames(composers, works);
 
   // ---- learning and places (kept close to their files; the builders read what they need)
   const L = (name) => readAll(path.join(dir, 'learning'), (f) => f.startsWith(name));
@@ -205,10 +217,37 @@ export function loadData(dir, root, log) {
 export const fullCatalog = (w) => (w.catalog ? `${w.name}, ${w.catalog}` : w.name);
 /** "Bach: Mass in B minor" */
 export const label = (w, composerById) => `${composerById.get(w.composer)?.name.split(' ').slice(-1)[0] ?? ''}: ${w.name}`;
-export const surname = (c) => {
-  const special = { 'Hildegard of Bingen': 'Hildegard', 'Guillaume de Machaut': 'Machaut', 'Josquin des Prez': 'Josquin', 'Orlande de Lassus': 'Lassus', 'Giovanni Pierluigi da Palestrina': 'Palestrina', 'Tomás Luis de Victoria': 'Victoria' };
-  if (special[c.name]) return special[c.name];
-  if (c.aka?.length) { const short = c.aka.filter((a) => !a.includes(' ') || a.length <= 14).sort((a, b) => a.length - b.length)[0]; if (short) return short; }
-  return c.name.split(' ').slice(-1)[0];
-};
+const SHORT = { 'Hildegard of Bingen': 'Hildegard', 'Josquin des Prez': 'Josquin', 'Guido of Arezzo': 'Guido', 'Henry VIII': 'Henry VIII',
+  'Alfonso X of Castile': 'Alfonso X', 'Leopold I, Holy Roman Emperor': 'Leopold I', 'Beatriz de Dia': 'Beatriz de Dia', 'Adam de la Halle': 'Adam de la Halle',
+  'Bernart de Ventadorn': 'Bernart de Ventadorn', 'Walther von der Vogelweide': 'Walther von der Vogelweide', 'Jacopo da Bologna': 'Jacopo da Bologna',
+  'Philippe de Vitry': 'Vitry', 'Juan del Encina': 'Encina', 'Luis de Milán': 'Milán', 'Antonio de Cabezón': 'Cabezón', 'Pierre de La Rue': 'La Rue' };
+let shortNames = null;
+/** A composer's short name for labels ("Beethoven", "C. P. E. Bach", "Fanny Mendelssohn"), unique in the pack. */
+export function surname(c) {
+  if (!c) return '';
+  return shortNames?.get(c.id) ?? c.name;
+}
+export function setShortNames(composers, works) {
+  const base = (c) => {
+    if (SHORT[c.name]) return SHORT[c.name];
+    const w = c.name.replace(/,.*$/, '').split(' ');
+    const last = w[w.length - 1];
+    return /^(I|II|III|IV)$/.test(last) ? w.slice(-2).join(' ') : last;
+  };
+  const n = new Map(); for (const w of works) n.set(w.composer, (n.get(w.composer) ?? 0) + 1);
+  const groups = new Map();
+  for (const c of composers) { const b = base(c); if (!groups.has(b)) groups.set(b, []); groups.get(b).push(c); }
+  shortNames = new Map();
+  for (const [b, cs] of groups) {
+    if (cs.length === 1) { shortNames.set(cs[0].id, b); continue; }
+    const sorted = cs.slice().sort((x, y) => x.level - y.level || (n.get(y.id) ?? 0) - (n.get(x.id) ?? 0));
+    const [a, second] = sorted;
+    const primary = a.level < second.level || (n.get(a.id) ?? 0) >= 2 * (n.get(second.id) ?? 0) ? a : null;
+    for (const c of cs) {
+      if (c === primary) { shortNames.set(c.id, b); continue; }
+      const initials = (c.aka ?? []).find((x) => x.endsWith(b) && /^([A-Z]\. ?)+/.test(x) && x.length <= 16);
+      shortNames.set(c.id, initials ?? c.name.replace(/,.*$/, ''));
+    }
+  }
+}
 export { fold };

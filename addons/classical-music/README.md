@@ -5,14 +5,28 @@ forms, theory, keys and modes, every great composer's life in Time travel with t
 a grand master exam, Fill the map, Master decks, map filters, and achievements that end with **Master of classical
 music**.
 
-**Install:** Mundora → Settings → Add-ons → *Install from a file* → `dist/classical-music.zip` (built by
-`node addons/classical-music/build.mjs`). It needs Mundora 0.59.0 or later for background music in quizzes, sets and
+**Install:** Mundora → Settings → Add-ons → *Install from a file* → `release/classical-music.zip` (or build it with
+`node addons/classical-music/build.mjs --release`). Once this folder is on `main`, the link
+`https://divaor.github.io/globe/#addon=https%3A%2F%2Fraw.githubusercontent.com%2Fdivaor%2Fglobe%2Fmain%2Faddons%2Fclassical-music%2Frelease%2Fclassical-music.zip`
+installs it, and *Check for updates* follows the same address. It needs Mundora 0.59.0 or later for background music in quizzes, sets and
 decks, for the listening (compare) questions and for the group headings. An older Mundora ignores the music and
 groups but refuses the listening questions.
 
 ## What is in it
 
 <!-- counts -->
+| | |
+|---|---|
+| Composers | **422** (Medieval 16, Renaissance 51, Baroque 80, Classical 50, Romantic 124, Modern 59, Postwar 27, Contemporary 15); 26 women |
+| Works | **2546**, 1002 with a recording to hear |
+| Recordings | 2697 from Wikimedia Commons, plus 169 examples made for the pack |
+| Learning cards | 349 terms, 49 forms and genres, 24 keys, 50 instruments, 130 venues, 55 musical cities |
+| Quizzes | 126 (31,506 questions) and 3 daily challenges |
+| Guided tours | 96: 57 lessons with 585 stops, plus city, venue, premiere and birthplace tours |
+| Time travel | 269 stories: 210 biographies, 49 histories of forms, 10 thematic histories |
+| Play | 14 Fill the map sets, 23 Master decks |
+| Map | 17 filters |
+| Achievements | 65, ending with the secret “Master of classical music” |
 
 ### Learn → Quiz (about 100 quizzes, in groups)
 - **Listening:** guess the piece (famous, then expert), who composed it (any era, then same era), which era, which
@@ -60,6 +74,10 @@ musical cities, where instruments were born, composers per country, national sch
 ## Sounds
 - **Recordings** come from Wikimedia Commons (public domain and free licences), played from Commons by the reader's
   device. Each is credited with its performer and licence from `data/recordings.json` (`tools/recordings.mjs`).
+  Wikimedia rate-limited the network this pack was built on, so most recordings are not checked yet: those are
+  credited "see the file page" with a link to it, and a few may have been deleted from Commons since the lists were
+  made (they show "could not be played"). Run `node addons/classical-music/tools/recordings.mjs` from another network,
+  then `build.mjs --release`: every sound gets its performer and licence, and missing files are left out.
 - **Examples made for the pack** (`media/synth/`, 170 files, CC0): modes, scales, intervals, chords, cadences,
   harmony, ornaments, rhythm, dynamics, articulation, textures, forms in miniature with exact timings (sonata form with
   its false recapitulation, rondo, fugue, ritornello…) and the instruments. Rendered from MIDI with the FluidR3 GM
@@ -76,7 +94,11 @@ data/recordings.json, data/synth-durations.json
 lib/              the builders (quizzes, lessons and tours, stories, fills, decks, filters, achievements)
 build.mjs         → dist/addon.json, dist/media/, dist/classical-music.zip, checked with scripts/addons/check.mjs
 ```
-`node addons/classical-music/build.mjs` (add `--verified-only` to leave out recordings not checked on Commons yet).
+`node addons/classical-music/build.mjs` (add `--verified-only` to leave out recordings not checked on Commons yet,
+`--release` to update `release/classical-music.zip`). `node addons/classical-music/tools/check-data.mjs` checks the
+data: every birth and death point inside its country (the app's own borders), life events in order, no duplicate works.
+The texts were written with an AI model from its own knowledge, told to leave out anything uncertain; facts shown as
+quiz answers (dates, places, keys, catalogue numbers) are worth a human look before a wide release.
 
 Levels: every composer and work has a level (1 the canon, 2 what a music lover knows, 3 specialist), used for the easy,
 expert and master versions of quizzes, decks and Fill the map.

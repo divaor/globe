@@ -2,7 +2,7 @@
 // their music, the thematic histories, and how each form was born and changed). Every tour has music, and every story
 // plays recordings as it goes (a clip goes on over the next steps until a step brings a new one).
 import { ERAS, eraName, eraShort } from './data.mjs';
-import { rng, shuffle, yearOf, plain, cap, slug, fold, uniq, okLonLat, round4, cleanDate } from './util.mjs';
+import { rng, shuffle, yearOf, plain, cap, slug, fold, uniq, okLonLat, round4, cleanDate, dateKey } from './util.mjs';
 import { playlists } from './quizzes.mjs';
 
 const km = (a, b) => { const R = 6371, t = Math.PI / 180; const dLat = (b[1] - a[1]) * t, dLon = (b[0] - a[0]) * t; const x = Math.sin(dLat / 2) ** 2 + Math.cos(a[1] * t) * Math.cos(b[1] * t) * Math.sin(dLon / 2) ** 2; return 2 * R * Math.asin(Math.sqrt(x)); };
@@ -128,13 +128,31 @@ export function buildTours(D, K, lessons, log) {
   return tours;
 }
 
+/**
+ * Keeps a story's music going: a step that comes four steps after the last one with music gets a recording from its
+ * era (the player names it), and so does the first step.
+ */
+function fillMusic(steps, music) {
+  let since = 3, rot = 0;
+  for (const st of steps) {
+    if (st.audio) { since = 0; continue; }
+    if (++since < 4) continue;
+    const y = yearOf(st.date) ?? 0;
+    const i = Math.max(0, ERAS.findIndex((x) => y >= x.start && y < x.end));
+    // The era of the step, else the nearest era with recordings.
+    const order = ERAS.map((e, k) => ({ e, d: Math.abs(k - i) })).sort((a, b) => a.d - b.d);
+    const pl = order.map((x) => music.era[x.e.id] ?? []).find((l) => l.length) ?? music.mixed;
+    if (pl.length) { st.audio = pl[rot++ % pl.length]; since = 0; }
+  }
+}
+
 export function buildStories(D, K, log) {
   const music = playlists(D, K);
   const stories = [];
   const eraColor = (id) => ERAS.find((e) => e.id === id)?.color ?? '#c2255c';
   // ---- biographies
   for (const c of D.composers) {
-    const life = c.life.filter((e) => e.date).slice().sort((a, b) => (yearOf(a.date) ?? 0) - (yearOf(b.date) ?? 0) || 0);
+    const life = c.life.filter((e) => e.date).map((e, i) => ({ e, i })).sort((a, b) => dateKey(a.e.date) - dateKey(b.e.date) || a.i - b.i).map((x) => x.e);
     if (life.length < 5) continue;
     // The composer's recordings, best first, to play through the life.
     const ws = D.works.filter((w) => w.composer === c.id && w.recs.length).sort((a, b) => a.level - b.level || (yearOf(a.year) ?? 0) - (yearOf(b.year) ?? 0));
@@ -170,6 +188,7 @@ export function buildStories(D, K, log) {
       if (at) prevAt = at;
     }
     if (!steps.some((s) => s.audio) && tracks.length) steps[0].audio = tracks[0].src;
+    fillMusic(steps, music);
     stories.push({ id: `life-${c.id}`, group: `Biographies: ${eraShort(c.era)}`, name: c.name, icon: c.gender === 'f' ? '👩‍🎤' : '🎼',
       summary: cap(borrowed && tracks.length ? `${c.text} (No free recording of ${c.name}'s music yet: the story plays music by contemporaries.)` : c.text, 300), start: steps[0].date, end: steps[steps.length - 1].date,
       sides: [{ id: 'life', name: c.name, color: eraColor(c.era) }], steps, _lvl: c.level, _y: yearOf(c.born) ?? 0 });
@@ -207,14 +226,9 @@ export function buildStories(D, K, log) {
       const w = st.music ? K.resolveWork(st.music) : null;
       if (w?.recs?.length) out.audio = K.trackOf(w);
       return out;
-    }).filter(Boolean).sort((a, b) => (yearOf(a.date) ?? 0) - (yearOf(b.date) ?? 0));
+    }).filter(Boolean).sort((a, b) => dateKey(a.date) - dateKey(b.date));
     if (!steps.length) continue;
-    // Keep the music going: steps far from the last music get a track from their era.
-    let since = 3, rot = 0;
-    for (const st of steps) {
-      if (st.audio) { since = 0; continue; }
-      if (++since >= 4) { const e = ERAS.find((x) => (yearOf(st.date) ?? 0) >= x.start && (yearOf(st.date) ?? 0) < x.end); const pl = music.era[e?.id] ?? []; if (pl.length) { st.audio = pl[rot++ % pl.length]; since = 0; } }
-    }
+    fillMusic(steps, music);
     stories.push({ id: `story-${slug(s.id)}`, group: 'Histories', name: cap(s.name, 60), icon: s.icon ?? '🎼', summary: cap(s.summary ?? '', 260), start: steps[0].date, end: steps[steps.length - 1].date, ...(sides.length ? { sides } : {}), steps });
   }
 
@@ -232,6 +246,7 @@ export function buildStories(D, K, log) {
       return st;
     });
     if (!steps.some((s) => s.audio)) { const ex = (f.examples ?? []).map((e) => K.exampleSound(e, true)).find(Boolean); if (ex) steps[0].audio = ex; }
+    fillMusic(steps, music);
     stories.push({ id: `form-${slug(f.id)}`, group: 'How forms evolved', name: `The life of the ${plain(f.name).toLowerCase()}`.replace(/^The life of the the /, 'The life of the '), icon: '📐',
       summary: cap(f.text ?? '', 240), start: steps[0].date, end: steps[steps.length - 1].date, sides: [{ id: 'form', name: plain(f.name), color: '#7048e8' }], steps });
   }

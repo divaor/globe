@@ -62,3 +62,10 @@ export function distractors(answer, pool, n, r, dist) {
 export function by(key) { return (a, b) => (a[key] < b[key] ? -1 : a[key] > b[key] ? 1 : 0); }
 export function groupBy(xs, f) { const m = new Map(); for (const x of xs) { const k = f(x); if (!m.has(k)) m.set(k, []); m.get(k).push(x); } return m; }
 export function uniq(xs) { return [...new Set(xs)]; }
+
+/** A date's place in time, months and days counted ("1688" before "1688-02-28"), for putting steps in order. */
+export function dateKey(d) {
+  const m = /^(-?\d{1,4})(?:-(\d{2}))?(?:-(\d{2}))?/.exec(String(d ?? ''));
+  if (!m) return 0;
+  return parseInt(m[1], 10) + (m[2] ? (parseInt(m[2], 10) - 1) / 12 : 0) + (m[3] ? (parseInt(m[3], 10) - 1) / 372 : 0);
+}

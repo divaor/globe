@@ -3,6 +3,7 @@ import { ERAS, eraName, eraShort, GENRE_NAMES } from './data.mjs';
 import { rng, shuffle, yearOf, plain, cap, slug, fold, uniq, okLonLat } from './util.mjs';
 import { playlists } from './quizzes.mjs';
 import { fits } from './core.mjs';
+import { KEY_IN, keyless } from './quizzes.mjs';
 
 export function buildFills(D, K, log) {
   const music = playlists(D, K);
@@ -52,9 +53,9 @@ export function buildDecks(D, K, log) {
   const decks = [];
   decks.push({ id: 'who-wrote', group: 'Works', name: 'Who wrote it?', icon: '✍️', desc: 'Masterpieces and their composers', music: music.mixed, generate: { from: { cat: 'work', tags: ['level-1'] }, show: 'name', ask: 'by' } });
   decks.push({ id: 'who-wrote-2', group: 'Works', name: 'Who wrote it? II', icon: '✍️', desc: 'The next five hundred works', music: music.mixed, generate: { from: { cat: 'work', tags: ['level-2'] }, show: 'name', ask: 'by' } });
-  decks.push({ id: 'name-that-tune', group: 'Listening', name: 'Name that piece', icon: '🎧', desc: 'Hear it, name it', generate: { from: { cat: 'work', has: ['audio'], tags: ['level-1'] }, show: 'audio', ask: 'name' } });
-  decks.push({ id: 'whose-music', group: 'Listening', name: 'Whose music is this?', icon: '🎧', desc: 'Hear it, name the composer', generate: { from: { cat: 'work', has: ['audio'] }, show: 'audio', ask: 'by' } });
-  decks.push({ id: 'which-era-ear', group: 'Listening', name: 'Which era is this?', icon: '🕰️', desc: 'Hear it, place it in time', generate: { from: { cat: 'work', has: ['audio'] }, show: 'audio', ask: 'era' } });
+  decks.push({ id: 'name-that-tune', group: 'Listening', name: 'Name that piece', icon: '🎧', desc: 'Hear it, name it', music: music.calm, volume: 0.2, generate: { from: { cat: 'work', has: ['audio'], tags: ['level-1'] }, show: 'audio', ask: 'name' } });
+  decks.push({ id: 'whose-music', group: 'Listening', name: 'Whose music is this?', icon: '🎧', desc: 'Hear it, name the composer', music: music.calm, volume: 0.2, generate: { from: { cat: 'work', has: ['audio'] }, show: 'audio', ask: 'by' } });
+  decks.push({ id: 'which-era-ear', group: 'Listening', name: 'Which era is this?', icon: '🕰️', desc: 'Hear it, place it in time', music: music.calm, volume: 0.2, generate: { from: { cat: 'work', has: ['audio'] }, show: 'audio', ask: 'era' } });
   decks.push({ id: 'composer-countries', group: 'Composers', name: 'Composers’ countries', icon: '🌍', desc: 'Pick, then tap, then type the country', music: music.mixed, generate: { from: { cat: 'composer', tags: ['level-1'] }, show: 'name', ask: 'country' } });
   decks.push({ id: 'composer-eras', group: 'Composers', name: 'Composers’ eras', icon: '🕰️', desc: 'Every composer in the pack and their era', music: music.mixed, generate: { from: { cat: 'composer' }, show: 'name', ask: 'era' } });
   // Terms, with their sounds
@@ -71,7 +72,7 @@ export function buildDecks(D, K, log) {
   // Keys of famous works
   const keyed = D.works.filter((w) => w.key && /\b(major|minor)\b/i.test(w.key) && w.level <= 2 && !w.parent);
   if (keyed.length >= 4) decks.push({ id: 'keys-of-works', group: 'Keys and modes (master)', name: 'Keys of famous works', icon: '🔑', desc: 'What key is it in?', music: music.keyboard, volume: 0.25,
-    cards: keyed.map((w) => ({ id: slug(w.id), q: `${K.cname(w.composer)}: ${w.name}${w.catalog ? `, ${w.catalog}` : ''}`, answer: w.key, ...(w.recs.length ? { audio: K.clipOf(w) } : {}) })) });
+    cards: keyed.filter((w) => !KEY_IN.test(keyless(w.name)) && !KEY_IN.test(w.catalog ?? '')).map((w) => ({ id: slug(w.id), q: `${K.cname(w.composer)}: ${keyless(w.name)}${w.catalog ? `, ${w.catalog}` : ''}`, answer: w.key, note: `${w.name}${w.nickname ? ` (“${w.nickname}”)` : ''}` })) });
   // Key signatures
   const ks = D.learning.keys.filter((k) => k.name && k.signature);
   if (ks.length >= 4) {
@@ -86,7 +87,7 @@ export function buildDecks(D, K, log) {
   decks.push({ id: 'modes', group: 'Keys and modes (master)', name: 'The modes', icon: '🎼', desc: 'Hear each mode and learn its colour', music: music.keyboard, volume: 0.2,
     cards: modes.map(([id, name, desc]) => ({ id, q: `${desc} (listen)`, answer: name, ...(K.synth(`mode-${id}`) ? { audio: `@s-mode-${id}` } : {}) })) });
   // Instruments by ear, forms by ear, chords and cadences by ear
-  const byEar = (id, name, icon, desc, list) => { const cards = list.filter(([sid]) => K.synth(sid)).map(([sid, ans]) => ({ id: sid, q: 'What do you hear?', answer: ans, audio: `@s-${sid}` })); if (cards.length >= 4) decks.push({ id, group: 'Ear training', name, icon, desc, cards }); };
+  const byEar = (id, name, icon, desc, list) => { const cards = list.filter(([sid]) => K.synth(sid)).map(([sid, ans]) => ({ id: sid, q: 'What do you hear?', answer: ans, audio: `@s-${sid}` })); if (cards.length >= 4) decks.push({ id, group: 'Ear training', name, icon, desc, music: music.keyboard, volume: 0.15, cards }); };
   byEar('instruments-ear', 'Instruments by ear', '🎺', 'The orchestra one instrument at a time', D.places.instruments.filter((i) => i.synth).map((i) => [i.synth, plain(i.name)]));
   byEar('cadences-ear', 'Cadences by ear', '🎵', 'Perfect, plagal, imperfect, interrupted, Picardy, Phrygian', [['cadence-perfect', 'Perfect (authentic) cadence'], ['cadence-plagal', 'Plagal cadence'], ['cadence-imperfect', 'Imperfect (half) cadence'], ['cadence-interrupted', 'Interrupted (deceptive) cadence'], ['cadence-picardy', 'Picardy third'], ['cadence-phrygian', 'Phrygian cadence']]);
   byEar('intervals-ear', 'Intervals by ear', '📏', 'From the minor second to the octave', [['interval-minor-2nd', 'Minor 2nd'], ['interval-major-2nd', 'Major 2nd'], ['interval-minor-3rd', 'Minor 3rd'], ['interval-major-3rd', 'Major 3rd'], ['interval-perfect-4th', 'Perfect 4th'], ['interval-tritone', 'Tritone'], ['interval-perfect-5th', 'Perfect 5th'], ['interval-minor-6th', 'Minor 6th'], ['interval-major-6th', 'Major 6th'], ['interval-minor-7th', 'Minor 7th'], ['interval-major-7th', 'Major 7th'], ['interval-octave', 'Octave']]);

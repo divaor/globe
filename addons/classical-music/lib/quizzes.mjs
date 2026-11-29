@@ -7,6 +7,9 @@ import { rng, shuffle, sample, distractors, yearOf, plain, cap, fold, uniq, slug
 import { fits } from './core.mjs';
 
 const MAX_Q = 2900;
+/** A key in a title ("in B-flat major", "E minor"): removed when the key is what is asked. */
+export const KEY_IN = /\b[A-G](-flat|-sharp|♭|♯)? (major|minor)\b/i;
+export const keyless = (s) => s.replace(/,? (in|en) [A-G](-flat|-sharp|♭|♯)? (major|minor)\b/gi, '').replace(/\s{2,}/g, ' ').trim();
 
 export function buildQuizzes(D, K, lessons, log) {
   const r = rng(1756);
@@ -75,11 +78,12 @@ export function buildQuizzes(D, K, lessons, log) {
   // Side-by-side comparisons (listen questions)
   const sound = (w) => ({ text: `${wlabel(w)}${w.year ? ` (${yearOf(w.year)})` : ''}`, audio: clipOf(w) });
   const cmpEra = [], cmpComposer = [], cmpOld = [], cmpMinor = [], cmpGenre = [];
-  const byEra = new Map(ERAS.map((e) => [e.id, audioWorks.filter((w) => w.era === e.id)]));
+  // Only dated works: the answer is the era of its date.
+  const byEra = new Map(ERAS.map((e) => [e.id, audioWorks.filter((w) => w.era === e.id && wy(w) != null)]));
   for (const e of ERAS) {
     const mine = byEra.get(e.id);
     for (const w of shuffle(mine, r).slice(0, 60)) {
-      const others = shuffle(audioWorks.filter((x) => x.era !== e.id && Math.abs(eraIdx(x.era) - eraIdx(e.id)) <= 2), r);
+      const others = shuffle(audioWorks.filter((x) => x.era !== e.id && wy(x) != null && Math.abs(eraIdx(x.era) - eraIdx(e.id)) <= 2), r);
       const wrong = []; const eras = new Set();
       for (const x of others) { if (eras.has(x.era)) continue; eras.add(x.era); wrong.push(x); if (wrong.length === 2) break; }
       if (wrong.length === 2) cmpEra.push(q({ type: 'listen', q: `Which of these was written in the ${eraShort(e.id)} era?`, answer: sound(w), wrong: wrong.map(sound), note: cap(w.text, 160), item: w.id }));
@@ -149,8 +153,9 @@ export function buildQuizzes(D, K, lessons, log) {
     composers.flatMap((c) => [whichByQ(c), c.level === 1 ? whichByQ(c) : null]));
   const bornQ = (c) => {
     if (!c.birthplace) return null;
-    const pool = composers.filter((x) => x.id !== c.id && x.birthplace).map((x) => ({ value: x.birthplace, y: cy(x) ?? 1700 }));
-    return choice(`Where was ${c.name} born?`, c.birthplace, distractors(c.birthplace, pool, 3, r, (x) => (x.value.includes(',') ? 0 : 1) + Math.abs((x.y ?? 0) - (cy(c) ?? 0)) / 50), { item: c.id, note: cap(c.text, 180),
+    // Wrong towns from the same country first, then from neighbours in time.
+    const pool = composers.filter((x) => x.id !== c.id && x.birthplace).map((x) => ({ value: x.birthplace, y: cy(x) ?? 1700, same: x.country === c.country }));
+    return choice(`Where was ${c.name} born?`, c.birthplace, distractors(c.birthplace, pool, 3, r, (x) => (x.same ? 0 : 3) + Math.abs((x.y ?? 0) - (cy(c) ?? 0)) / 100), { item: c.id, note: cap(c.text, 180),
       ...(c.birthAt ? { after: { at: c.birthAt, zoom: 6, pins: [{ at: c.birthAt, label: c.birthplace, icon: '🎼' }] } } : {}) });
   };
   push({ id: 'composers-born', group: 'Composers', name: 'Where were they born?', icon: '🏠', desc: 'Birthplaces: pick the town, then tap it on the map', count: 10, music: music.mixed,
@@ -249,15 +254,17 @@ export function buildQuizzes(D, K, lessons, log) {
   const allKeys = uniq(keyed.map((w) => w.key));
   const keyQ = (w) => {
     const mode = /minor/i.test(w.key) ? 'minor' : 'major';
+    const nm = keyless(named(w));
+    if (KEY_IN.test(nm) || KEY_IN.test(w.catalog ?? '')) return null;
     const pool = allKeys.filter((k) => k !== w.key && new RegExp(mode, 'i').test(k));
-    return choice(`In which key is ${cname(w.composer)}'s ${named(w)}${w.catalog ? ` (${w.catalog})` : ''}?`, w.key, shuffle(pool, r).slice(0, 3), { item: w.id, ...(w.recs.length ? { audio: clipOf(w) } : {}) });
+    return choice(`In which key is ${cname(w.composer)}'s ${nm}${w.catalog ? ` (${w.catalog})` : ''}?`, w.key, shuffle(pool, r).slice(0, 3), { item: w.id, note: `${w.name}: ${w.key}.` });
   };
   push({ id: 'keys-famous', group: 'Keys and modes (master)', name: 'Keys of famous works', icon: '🔑', desc: 'Beethoven 5 in C minor, the B minor Mass…', count: 10, music: music.keyboard },
     keyed.filter((w) => w.level === 1).map(keyQ));
   push({ id: 'keys-expert', group: 'Keys and modes (master)', name: 'Keys: expert', icon: '🗝️', desc: 'The keys of less famous works', count: 12, music: music.keyboard },
     keyed.filter((w) => w.level >= 2).map(keyQ));
   push({ id: 'keys-major-minor', group: 'Keys and modes (master)', name: 'Major or minor? (knowledge)', icon: '☯️', desc: 'Is it in a major or a minor key?', count: 12, music: music.keyboard },
-    keyed.map((w) => q({ q: `Is ${cname(w.composer)}'s ${named(w)} in a major or a minor key?`, answer: modeOf(w), wrong: [modeOf(w) === 'Major' ? 'Minor' : 'Major'], item: w.id, note: `It is in ${w.key}.` })));
+    keyed.filter((w) => !KEY_IN.test(keyless(named(w)))).map((w) => q({ q: `Is ${cname(w.composer)}'s ${keyless(named(w))} in a major or a minor key?`, answer: modeOf(w), wrong: [modeOf(w) === 'Major' ? 'Minor' : 'Major'], item: w.id, note: `It is in ${w.key}.` })));
   // Key signatures and relatives from keys.json
   const ksQs = [];
   const keyNames = D.learning.keys.map((k) => plain(k.name));

@@ -1,7 +1,7 @@
 // Builds the classical-music add-on for Mundora from data/ (composers, works, learning, places, stories, recordings)
 // and media/ (the examples rendered for it): dist/addon.json, dist/media/…, and dist/classical-music.zip, then checks it
 // with the app's own rules (scripts/addons/check.mjs).
-// Usage: node addons/classical-music/build.mjs [--verified-only] [--no-zip] [--data <folder>]
+// Usage: node addons/classical-music/build.mjs [--release] [--verified-only] [--no-zip] [--data <folder>] [--out <folder>]
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
@@ -86,6 +86,9 @@ if (!args.has('--no-zip')) {
   const zip = path.join(DIST, 'classical-music.zip');
   execFileSync('zip', ['-q', '-r', '-X', zip, 'addon.json', 'media'], { cwd: DIST });
   console.log(`zip: ${(fs.statSync(zip).size / 1048576).toFixed(1)} MB`);
-  try { execFileSync('node', [path.join(ROOT, 'scripts/addons/check.mjs'), zip], { stdio: 'inherit' }); }
-  catch { process.exitCode = 1; }
+  try {
+    execFileSync('node', [path.join(ROOT, 'scripts/addons/check.mjs'), zip], { stdio: 'inherit' });
+    // The release: the zip readers install from (by link, from the repository) when the build is for one.
+    if (args.has('--release')) { fs.mkdirSync(path.join(HERE, 'release'), { recursive: true }); fs.copyFileSync(zip, path.join(HERE, 'release/classical-music.zip')); console.log('release/classical-music.zip updated'); }
+  } catch { process.exitCode = 1; }
 }
