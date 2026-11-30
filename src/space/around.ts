@@ -17,7 +17,7 @@
 // (in front of the Sun when nearer). Names are drawn after every disc, so none goes under another body. While time
 // runs, the bar tells how far round its orbit the world (or the planet followed) has gone since today.
 import { geoRotation } from 'd3-geo';
-import { Orbit, Play, Pause, RotateCcw, Check } from 'lucide';
+import { Orbit, Play, Pause, RotateCcw, Check, X } from 'lucide';
 import { julian, type V3 } from '../sky/astro';
 import { loadTex, drawDisc, renderWorld, screenAxes, type Tex } from '../sky/tonight-draw';
 import { systemOf, axesOf, BODIES, PLANETS, inFrame, helio, sunOrbit, pathAround, lockFrame, lockCamera, lockAngles, orbitProgress, AU_KM, SUN_KM, type System, type Lock } from './system';
@@ -28,6 +28,7 @@ import type { Shell } from '../ui/shell';
 import type { RenderCtx } from '../layers/types';
 import { fmtNumber, appLocale, Lc } from '../app/i18n';
 import { h, icon, clear } from '../ui/dom';
+import { path as neoPath, geoAt, neoName, utc as neoUtc, LD_KM, type Approach } from '../sky/scope-neo';
 
 type DiscLook = Parameters<typeof drawDisc>[3];
 /** A world's kept picture: the way it was seen from (and which way was up), its radius in it, its size and pixels to
@@ -111,6 +112,8 @@ export class Around {
     sunlit: false,
     /** Steps the camera was held still in space while time ran (v0.60.1). */
     held: 0,
+    /** A flyby shown (v0.61.0): which, how far it is now (km), and where it and its closest point are on the screen. */
+    flyby: null as null | { id: string; km: number; x: number; y: number; ca: { x: number; y: number } | null; on: boolean },
   };
 
   // ---- time (v0.51.0): now, or a moment of its own while playing or paused --------------------------------------
@@ -118,6 +121,85 @@ export class Around {
   private playing = false;
   private speed = 1;
   private jd(): number { return this.sim ?? julian(new Date()); }
+
+  // ---- a close approach (v0.61.0) ------------------------------------------------------------------------------------
+  /** The asteroid whose flyby is shown round the Earth, its path (J2000 km from the Earth, by moment) and its span. */
+  private fly: { a: Approach; pts: { jd: number; r: V3 }[]; from: number; to: number } | null = null;
+
+  /**
+   * Shows an asteroid passing the Earth (from Tonight's sky): the Earth turning freely, zoomed out until the path fits,
+   * the clock set before closest approach and playing (an hour a second for the close ones), the path drawn with the
+   * asteroid on it, its distance in the bar, the closest point marked.
+   */
+  flyby(a: Approach) {
+    const ca = neoUtc(a.jd), d = a.au * AU_KM;
+    // Long enough to see it come and go: four times its closest distance and two of the Moon's, either side.
+    const half = Math.max(0.5, Math.min(6, (4 * d + 2 * LD_KM) / a.v / 86400));
+    const from = ca - half, to = ca + half;
+    this.fly = { a, pts: neoPath(a, from, to, 240), from, to };
+    this.setLock('free');
+    this.sim = from;
+    // Zoomed out until the path (and the Moon's orbit) fits, on the next frame (once the view around the globe has
+    // worked out how far out the zoom may go: Tonight's sky has just closed).
+    this.flyFar = Math.max(LD_KM * 1.05, ...this.fly.pts.map((p) => Math.hypot(...p.r)));
+    this.play(2 * half <= 3 ? 0 : 1);
+    this.renderUi();
+    this.app.renderer.requestRender();
+  }
+  private flyFar: number | null = null;
+  private fitFly() {
+    const g = this.g, view = this.app.renderer.view;
+    if (!g || this.flyFar == null || !this.enabled()) return;
+    const room = Math.max(60, Math.min(g.w / 2, (g.bottom - g.top) / 2) - 26);
+    view.flyTo({ zoom: Math.max(view.minZoom, room / ((this.flyFar / 6371) * g.fb)) }, 900);
+    this.flyFar = null;
+  }
+  endFlyby() { this.fly = null; this.flyFar = null; this.info.flyby = null; this.renderUi(); this.app.renderer.requestRender(); }
+
+  /** The flyby's path round the Earth: the stretch gone by brighter, the asteroid now, its closest point. */
+  private flyPath(ctx: CanvasRenderingContext2D, g: G, near: boolean) {
+    const f = this.fly, sys = this.sys;
+    if (!f || !sys || sys.me !== 'earth') return;
+    const jd = this.jd();
+    const at = (r: V3) => this.screen(g, inFrame(sys.axes, r).map((x) => x / sys.R) as V3);
+    const pts = f.pts.map((p) => ({ ...at(p.r), jd: p.jd }));
+    ctx.save();
+    ctx.lineWidth = 1.8;
+    for (let k = 1; k < pts.length; k++) {
+      const a = pts[k - 1], b = pts[k];
+      if ((a.z + b.z >= 0) !== near) continue;
+      const done = b.jd <= jd;
+      ctx.strokeStyle = done ? 'rgba(255,150,90,0.95)' : 'rgba(255,150,90,0.45)';
+      ctx.setLineDash(done ? [] : [5, 5]);
+      ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+    }
+    ctx.setLineDash([]);
+    if (!near) { ctx.restore(); return; }
+    // Its closest point.
+    const caR = geoAt(f.a, neoUtc(f.a.jd)), c = at(caR);
+    ctx.fillStyle = 'rgba(255,214,120,0.95)';
+    ctx.beginPath(); ctx.arc(c.x, c.y, 3.5, 0, Math.PI * 2); ctx.fill();
+    const caText = L('Closest: {0} km', 'Lo más cerca: {0} km', fmtNumber(Math.round(f.a.au * AU_KM / 100) * 100));
+    ctx.font = '600 11px system-ui, sans-serif'; ctx.textAlign = 'left';
+    ctx.lineWidth = 3; ctx.strokeStyle = 'rgba(2,6,16,0.8)'; ctx.strokeText(caText, c.x + 7, c.y + 14);
+    ctx.fillStyle = 'rgba(255,224,160,0.95)'; ctx.fillText(caText, c.x + 7, c.y + 14);
+    // The asteroid now.
+    let ref: { x: number; y: number } | null = null, km = 0;
+    if (jd >= f.from - 1 && jd <= f.to + 1) {
+      const r = geoAt(f.a, jd), q = at(r);
+      km = Math.hypot(...r);
+      ref = q;
+      ctx.fillStyle = '#ffb070'; ctx.strokeStyle = 'rgba(2,6,16,0.9)'; ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.arc(q.x, q.y, 5, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+      const name = neoName(f.a);
+      ctx.font = '700 12px system-ui, sans-serif'; ctx.textAlign = 'left';
+      ctx.lineWidth = 3; ctx.strokeStyle = 'rgba(2,6,16,0.85)'; ctx.strokeText(name, q.x + 9, q.y - 6);
+      ctx.fillStyle = '#ffd2a8'; ctx.fillText(name, q.x + 9, q.y - 6);
+    }
+    ctx.restore();
+    this.info.flyby = { id: f.a.id, km, x: ref?.x ?? NaN, y: ref?.y ?? NaN, ca: c.z >= 0 ? { x: c.x, y: c.y } : null, on: !!ref };
+    this.renderFly(km);
+  }
 
   // ---- the lock (v0.51.0) ----------------------------------------------------------------------------------------
   private lock: Lock = 'free';
@@ -346,6 +428,7 @@ export class Around {
   now() {
     this.pause();
     this.sim = null;
+    this.fly = null; this.info.flyby = null;
     this.renderUi();
     this.app.renderer.requestRender();
   }
@@ -391,6 +474,7 @@ export class Around {
     this.boxes = [];
     this.later = [];
     this.update(g);
+    if (this.flyFar != null) this.fitFly();
     if (this.info.world === 'saturn') this.rings(bg, g, false);
     if (this.info.world === 'sun') this.corona(bg, g);
     if (!this.alpha || !this.sys) { this.wasOn = false; return; }
@@ -461,6 +545,7 @@ export class Around {
       n++;
     }
     this.info.orbits = n;
+    this.flyPath(ctx, g, near);
     // Round the Sun: it fades in once the moons' orbits are all in view (nearer, it would be a line through the globe).
     const k = sys.me !== 'sun' && this.info.fitMoons > 0 ? Math.max(0, Math.min(1, Math.log(this.info.fitMoons / g.zoom) / Math.log(3))) : 0;
     if (k > 0) {
@@ -956,6 +1041,18 @@ export class Around {
   private playBtn!: HTMLButtonElement;
   private dateEl!: HTMLElement;
   private speedBtn!: HTMLButtonElement;
+  private flyEl!: HTMLElement;
+  private flyText!: HTMLElement;
+  private lastFly = '';
+  /** The flyby in the bar: its name and how far it is now. */
+  private renderFly(km: number) {
+    if (!this.flyEl) return;
+    this.flyEl.hidden = !this.fly;
+    if (!this.fly) return;
+    const name = neoName(this.fly.a);
+    const t = km ? L('{0}: {1} km away ({2}× the Moon’s distance)', '{0}: a {1} km ({2} veces la distancia a la Luna)', name, fmtNumber(Math.round(km / 100) * 100), fmtNumber(km / LD_KM, km < LD_KM ? 2 : 1)) : name;
+    if (t !== this.lastFly) { this.lastFly = t; this.flyText.textContent = t; }
+  }
   private nowBtn!: HTMLButtonElement;
   /** How far round its orbit (v0.54.0). */
   private orbitEl!: HTMLElement;
@@ -979,7 +1076,11 @@ export class Around {
     this.nowBtn = h('button', { type: 'button', class: 'chip around-now', 'data-around': 'now' }, icon(RotateCcw, 14), h('span', null, L('Now', 'Ahora'))) as HTMLButtonElement;
     this.nowBtn.addEventListener('click', () => this.now());
     this.orbitEl = h('div', { class: 'around-orbit', hidden: true, 'data-around': 'orbit', 'aria-live': 'off' });
-    this.bar = h('div', { class: 'around-bar glass', hidden: true, 'data-around': 'bar' }, this.playBtn, h('div', { class: 'around-mid' }, this.dateEl, this.speedBtn), this.nowBtn, this.orbitEl);
+    this.flyText = h('span', { class: 'around-fly-text' });
+    const flyEnd = h('button', { type: 'button', class: 'icon-btn sm', 'data-around': 'fly-end', 'aria-label': L('Close', 'Cerrar') }, icon(X, 14));
+    flyEnd.addEventListener('click', () => this.endFlyby());
+    this.flyEl = h('div', { class: 'around-fly', hidden: true, 'data-around': 'fly' }, h('span', null, '☄️'), this.flyText, flyEnd);
+    this.bar = h('div', { class: 'around-bar glass', hidden: true, 'data-around': 'bar' }, this.playBtn, h('div', { class: 'around-mid' }, this.dateEl, this.speedBtn), this.nowBtn, this.orbitEl, this.flyEl);
     root.append(this.menu, this.bar);
     this.renderUi();
   }
@@ -1043,6 +1144,7 @@ export class Around {
     this.lockBtn.setAttribute('aria-pressed', String(this.lock !== 'free'));
     this.lastDate = '';
     this.renderDate();
+    if (this.flyEl) this.flyEl.hidden = !this.fly;
   }
   private lastDate = '';
   private renderDate() {

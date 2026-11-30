@@ -95,6 +95,8 @@ export async function startFeatures(app: App, shell: Shell, shared: URLSearchPar
   shell.ambient.tour = tour;
   shell.ambient.tourPanel = (start) => tourSettingsPanel(app, start);
   around.enabled = () => !play.host.current && !learn.busy && (!app.ambient.on || tour.running) && !tonight.isOpen;
+  // An asteroid passing close (v0.61.0): Tonight's sky closes and the space view shows the flyby round the Earth.
+  tonight.onFlyby = (a) => around.flyby(a);
   const hop = play.hop;
   play.host.beforeStart = () => learn.closeAll();
   play.host.exitMode = async () => { await time.modes.find((m) => m.id === app.mode)?.exit(); };

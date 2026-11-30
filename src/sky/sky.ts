@@ -63,7 +63,13 @@ export interface SkyShow {
   focus?: string | null;
   /** Where the sky was opened from (an element's card): a button in the header goes back there. */
   back?: { label: string; go: () => void };
+  /** Something moving across the sky that no catalogue holds (an asteroid passing close): its path is drawn. */
+  track?: SkyTrack | null;
 }
+
+/** A moving thing's path (v0.61.0): seen from a place at a moment, its direction (J2000 unit vector) and distance (km),
+ *  between two moments (Julian Days), `mid` the moment it moves fastest (its closest approach). */
+export interface SkyTrack { id: string; name: string; from: number; to: number; mid: number; at(jd: number, lon: number, lat: number): { dir: V3; km: number } }
 
 export class Sky {
   private gl = SkyGL.get();
@@ -101,12 +107,15 @@ export class Sky {
   bare = false;
   focus: string | null = null;
   private picked: Pick | null = null;
+  private track: SkyTrack | null = null;
   private spots: { pick: Pick; x: number; y: number; r: number }[] = [];
   /** For tests: what is drawn. */
   info = { backdrop: 0, open: false, frames: 0, limit: 0, jd: 0, frame: 'horizon' as Frame, lat: 0, lon: 0, stars: 0, visible: [] as string[], sunAlt: 0, focus: null as string | null,
     /** The stars behind the globe: the way the camera looks among them (J2000), and whether the view around the globe
      *  set it (v0.54.0). */
-    back: null as null | { fwd: number[]; up: number[]; around: boolean } };
+    back: null as null | { fwd: number[]; up: number[]; around: boolean },
+    /** A track drawn (v0.61.0): whose, how many stretches of it, and where the thing is now on the screen. */
+    track: null as null | { id: string; segs: number; ticks: number; on: boolean; x: number; y: number; km: number } };
 
   constructor(private app: App, private shell: Shell, private space: Space) {
     space.openSky = () => this.open();
@@ -196,6 +205,8 @@ export class Sky {
     this.frame = s.frame ?? (s.center ? 'celestial' : first ? 'horizon' : this.frame);
     this.bare = !!s.bare;
     if (s.back) this.back = s.back; else if (first) this.back = null;
+    if (s.track !== undefined) this.track = s.track; else if (first) this.track = null;
+    if (!this.track) this.info.track = null;
     if (this.ui) { this.ui.backBtn.hidden = !this.back; this.ui.backBtn.textContent = this.back ? `← ${this.back.label}` : ''; }
     this.focus = s.focus ?? null;
     if (s.fov) this.fov = s.fov;
@@ -286,7 +297,7 @@ export class Sky {
     if (!this.el) return;
     cancelAnimationFrame(this.raf); this.raf = 0;
     this.el.remove(); this.el = null; this.ui = null;
-    this.playing = false; this.bare = false; this.focus = null;
+    this.playing = false; this.bare = false; this.focus = null; this.track = null; this.info.track = null;
     this.offAim?.(); this.offAim = null; this.follow = false;
     this.info.open = false;
     document.documentElement.classList.remove('orrery-open');
@@ -397,12 +408,19 @@ export class Sky {
     if (dp) { v = mul(g.P, dp.v); span = Math.max(1.2, ((dp.sz?.[0] ?? 6) / 60) * 3); }
     if (!v && target === 'moon') v = g.mo.eqDate;
     if (!v) v = g.ss.find((b) => b.id === target)?.eq ?? null;
+    const tk = !v && this.track?.id === target ? this.track : null;
+    if (tk) {
+      // A track: where it is now, the view wide enough for the way it moves in an hour either side.
+      const at = (jd: number) => tk.at(Math.max(tk.from, Math.min(tk.to, jd)), this.place.lon, this.place.lat).dir;
+      v = mul(g.P, at(this.jd));
+      span = Math.acos(Math.max(-1, Math.min(1, dot(at(this.jd - 1 / 24), at(this.jd + 1 / 24))))) / RAD;
+    }
     if (!v) return;
     if (this.frame === 'horizon') {
       const [alt, az] = altAz(v, g.hz);
       this.az = az; this.alt = Math.max(-5, Math.min(85, alt));
     } else { const [a, dd] = radec(mul(g.Pt, v)); this.ra0 = a; this.dec0 = dd; }
-    if (fit) this.fov = dp ? Math.max(1.5, Math.min(30, span * 2)) : Math.max(30, Math.min(120, span ? span * 1.6 : 50));
+    if (fit) this.fov = dp ? Math.max(1.5, Math.min(30, span * 2)) : tk ? Math.max(40, Math.min(110, span * 2.5)) : Math.max(30, Math.min(120, span ? span * 1.6 : 50));
   }
 
   // ---- drawing ----------------------------------------------------------------------------------------
@@ -679,6 +697,7 @@ export class Sky {
         ui.readout.textContent = `${L('Middle', 'Centro')}: ${this.frame === 'horizon' ? `${num(alt, 1)}° · ${L('azimuth', 'azimut')} ${num(az, 1)}° · ` : ''}RA ${fmtRA(ra)} · Dec ${fmtDec(de)} · ${L('{0}° across', '{0}° de ancho', num(this.fov, this.fov < 5 ? 1 : 0))}`;
       }
     }
+    if (this.track) this.drawTrack(ctx, g, P, up, onScreen, label);
     // The picked thing.
     if (this.picked) {
       const pv = this.pickDir(this.picked, g);
@@ -696,6 +715,62 @@ export class Sky {
       ui.input.value = `${String(dt.getFullYear()).padStart(4, '0')}-${pad(dt.getMonth() + 1)}-${pad(dt.getDate())}T${pad(dt.getHours())}:${pad(dt.getMinutes())}`;
     }
     Object.assign(this.info, { frames: this.info.frames + 1, jd: this.jd, lat: this.place.lat, lon: this.place.lon, stars: shown, visible, sunAlt: g.sunAlt, focus: this.focus, frame: this.frame });
+  }
+
+  /** A track across the sky among the stars: the stretch gone by solid, the rest dashed, the times on it (every 10
+   *  minutes to 12 hours, as far apart as it moves), and the thing now, named, with its distance. */
+  private drawTrack(ctx: CanvasRenderingContext2D, g: ReturnType<Sky['geo']>, P: (v: V3) => [number, number] | null, up: (v: V3) => boolean,
+    onScreen: (p: [number, number] | null, m?: number) => boolean, label: (text: string, x: number, y: number, font: string, color: string, align?: CanvasTextAlign, force?: boolean) => boolean) {
+    const tk = this.track!, { lon, lat } = this.place;
+    const where = (jd: number) => { const w = mul(g.P, tk.at(jd, lon, lat).dir); return up(w) ? P(w) : null; };
+    const n = 240, pts: { jd: number; p: [number, number] | null }[] = [];
+    for (let k = 0; k <= n; k++) {
+      const u = -1 + (2 * k) / n, jd = tk.mid + Math.sign(u) * u * u * (u < 0 ? tk.mid - tk.from : tk.to - tk.mid);
+      pts.push({ jd, p: where(jd) });
+    }
+    ctx.save();
+    ctx.lineWidth = 1.8;
+    let segs = 0;
+    for (let k = 1; k < pts.length; k++) {
+      const a = pts[k - 1].p, b = pts[k].p;
+      if (!a || !b || Math.hypot(b[0] - a[0], b[1] - a[1]) > 400) continue;
+      const done = pts[k].jd <= this.jd;
+      ctx.strokeStyle = done ? 'rgba(255,160,100,0.95)' : 'rgba(255,160,100,0.6)';
+      ctx.setLineDash(done ? [] : [6, 5]);
+      ctx.beginPath(); ctx.moveTo(a[0], a[1]); ctx.lineTo(b[0], b[1]); ctx.stroke();
+      segs++;
+    }
+    ctx.setLineDash([]);
+    // The times: a step so that marks fall some 50 px apart where it is now.
+    const now = Math.max(tk.from, Math.min(tk.to, this.jd));
+    const p0 = where(now - 1 / 48), p1 = where(now + 1 / 48);
+    const pxHour = p0 && p1 ? Math.hypot(p1[0] - p0[0], p1[1] - p0[1]) : 50;
+    const step = [1 / 144, 1 / 48, 1 / 24, 3 / 24, 6 / 24, 12 / 24].find((s) => pxHour * s * 24 >= 50) ?? 1;
+    let ticks = 0, last: [number, number] | null = null;
+    for (let t = Math.ceil(tk.from / step) * step; t <= tk.to && ticks < 200; t += step) {
+      const p = where(t);
+      if (!p || !onScreen(p) || (last && Math.hypot(p[0] - last[0], p[1] - last[1]) < 24)) continue;
+      last = p; ticks++;
+      ctx.fillStyle = 'rgba(255,200,150,0.95)';
+      ctx.beginPath(); ctx.arc(p[0], p[1], 2.5, 0, Math.PI * 2); ctx.fill();
+      const dt = new Date((t - 2440587.5) * 86400000);
+      label(dt.toLocaleTimeString(appLocale(), { hour: '2-digit', minute: '2-digit' }), p[0] + 6, p[1] + 9, '500 10.5px system-ui, sans-serif', 'rgba(255,214,170,0.9)');
+    }
+    // It now.
+    let on = false, x = NaN, y = NaN, km = 0;
+    if (this.jd >= tk.from && this.jd <= tk.to) {
+      const here = tk.at(this.jd, lon, lat), w = mul(g.P, here.dir), p = up(w) ? P(w) : null;
+      km = here.km;
+      if (p && onScreen(p, 0)) {
+        on = true; [x, y] = p;
+        ctx.fillStyle = '#ffb070'; ctx.strokeStyle = 'rgba(2,6,16,0.9)'; ctx.lineWidth = 2;
+        ctx.beginPath(); ctx.arc(x, y, 5, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+        ctx.strokeStyle = '#ffd479'; ctx.beginPath(); ctx.arc(x, y, 11, 0, Math.PI * 2); ctx.stroke();
+        label(`${tk.name} · ${L('{0} km', '{0} km', num(Math.round(km / 100) * 100))}`, x + 15, y - 2, '700 12px system-ui, sans-serif', '#ffd2a8', 'left', true);
+      }
+    }
+    ctx.restore();
+    this.info.track = { id: tk.id, segs, ticks, on, x, y, km: Math.round(km) };
   }
 
   private drawMoon(ctx: CanvasRenderingContext2D, x: number, y: number, r: number, phase: number, sunP: [number, number] | null) {

@@ -15,8 +15,10 @@ import { telescope, saveTelescope, myScope, PRESETS, presetScope, setRed, observ
 import { tr } from './data';
 import { BADGES, progress } from '../learn/progress';
 import { seenFor, moonCost, skyNote, KIND_NAME, sourceWords, type MySky } from './scope-yoursky';
+import type { SkyTrack } from './sky';
+import type { Approach } from './scope-neo';
 
-export type View = { k: 'main' } | { k: 'guide'; id: string } | { k: 'gear' } | { k: 'log' } | { k: 'events' } | { k: 'sky' };
+export type View = { k: 'main' } | { k: 'guide'; id: string } | { k: 'gear' } | { k: 'log' } | { k: 'events' } | { k: 'sky' } | { k: 'neo' };
 export interface Ctx {
   app: App; shell: Shell;
   place: { lon: number; lat: number; label: string };
@@ -28,7 +30,10 @@ export interface Ctx {
   go(v: View): void;
   /** Moves Tonight's sky to another place (a darker site). */
   setPlace(lon: number, lat: number): void;
-  inSky(target: string, jd?: number): void;
+  /** Shows something in the sky view at a moment; a track for something moving that no catalogue holds. */
+  inSky(target: string, jd?: number, track?: SkyTrack): void;
+  /** Watches an asteroid pass the Earth in the space view (Tonight's sky closes). */
+  flyby(a: Approach): void;
   toast(m: string, ms?: number): void;
   /** Called when the view is left (stops intervals and sensors). */
   onLeave(f: () => void): void;

@@ -3,7 +3,7 @@
 // reading); the towns' glow and which way it lies; the Moon and twilight through the night; how much more a moonless
 // night or a dark site would show; darker skies nearby; and how to set up for the sky there is. The sums are in
 // scope-sky.ts; the deep-sky list and the Find it guide take each object's sky from here (seenFor).
-import { Eye, Gauge, RotateCcw, MapPin } from 'lucide';
+import { Eye, Gauge, RotateCcw, MapPin, Map as MapIcon } from 'lucide';
 import { h, icon, clear } from '../ui/dom';
 import { L, fmtNumber, nm, appLocale } from '../app/i18n';
 import type { App } from '../app/app';
@@ -11,13 +11,14 @@ import { dot, type V3 } from './astro';
 import * as A from './tonight-astro';
 import type { SkyDark, Reach } from './scope-astro';
 import {
-  townGlow, measuredGlow, skyAt, seenAt, bestSeen, frameOf, moonLight, kindOf, bortleOf, sqmFromCount, toSqm,
+  townGlow, measuredGlow, skyAt, seenAt, bestSeen, frameOf, moonLight, kindOf, bortleOf, sqmFromCount, toSqm, distAz,
   SQM_OF, NATURAL, type Glow, type Town, type SkyMoment, type Seen,
 } from './scope-sky';
 import { telescope, skySpot, saveSkySpot, forgetSkySpot, myScope, setRed, type SkySpot } from './scope-store';
 import { loadScope, loadFaint, type Deep } from './scope-data';
 import { loadSky, tr } from './data';
 import { drawCount, drawSkyNight } from './scope-draw';
+import { loadGrid, type GridSample } from '../layers/rasterdata';
 import { type Ctx, IN_DIR, darkWindow, upTonight, reachOf, scopeName, upAt } from './scope-views';
 
 const RAD = Math.PI / 180;
@@ -63,6 +64,33 @@ function townsOf(app: App): Town[] {
   return towns;
 }
 
+// ---- the light pollution map (v0.61.0) ------------------------------------------------------------------------------
+// The same estimate as the globe's "Light pollution" filter (the towns' glow from 200,000 GeoNames places, fitted to
+// reference skies): Your sky reads it at the place, the towns of the globe's own list giving the glow's direction.
+let lp: GridSample | null = null;
+let lpAsked = false;
+const lpWaiting = new Set<() => void>();
+/** Calls back once the map has come (Tonight's sky draws again). */
+export function onSkyMap(f: () => void) { lpWaiting.add(f); }
+function askMap() {
+  if (lpAsked) return;
+  lpAsked = true;
+  void loadGrid('lightpollution.png').then((g) => { lp = g; for (const f of lpWaiting) f(); lpWaiting.clear(); }).catch(() => { lpAsked = false; });
+}
+const lpDecode = (v: number) => (v ? 21.95 + ((v - 1) / 254) * (15.0 - 21.95) : NATURAL);
+/** The map's sky overhead at a place (mag/arcsec²), between its four nearest points; null until the map has come. */
+export function mapSqm(lon: number, lat: number): number | null {
+  if (!lp) { askMap(); return null; }
+  const x = ((lon + 180) / 360) * lp.w - 0.5, y = ((90 - lat) / 180) * lp.h - 0.5;
+  const x0 = Math.floor(x), y0 = Math.floor(y), fx = x - x0, fy = y - y0;
+  let b = 0;
+  for (const [dy, wy] of [[0, 1 - fy], [1, fy]]) for (const [dx, wx] of [[0, 1 - fx], [1, fx]]) {
+    const yy = Math.max(0, Math.min(lp.h - 1, y0 + dy)), xx = (((x0 + dx) % lp.w) + lp.w) % lp.w;
+    b += 10 ** (-0.4 * (lpDecode(lp.data[yy * lp.w + xx]) - NATURAL)) * wx * wy;
+  }
+  return Math.min(NATURAL, toSqm(b));
+}
+
 let nightCache: { key: string; night: SkyMoment[] } | null = null;
 /** The night's moments: the horizon, the Sun's height, where the Moon is and how much light it gives. */
 function nightOf(n: Ctx['night'], p: { lon: number; lat: number }): SkyMoment[] {
@@ -82,12 +110,14 @@ export function momentAt(jd: number, p: { lon: number; lat: number }, sun?: numb
 let skyCache: { key: string; sky: MySky } | null = null;
 /** The reader's sky at a place tonight. */
 export function mySky(app: App, p: { lon: number; lat: number }, n: Ctx['night']): MySky {
-  const t = townsOf(app), spot = skySpot(p.lon, p.lat);
-  const key = `${p.lon},${p.lat},${n.w[0]}|${t.length}|${spot ? `${spot.sqm}@${spot.at}` : ''}`;
+  const t = townsOf(app), spot = skySpot(p.lon, p.lat), map = mapSqm(p.lon, p.lat);
+  const key = `${p.lon},${p.lat},${n.w[0]}|${t.length}|${map ?? ''}|${spot ? `${spot.sqm}@${spot.at}` : ''}`;
   if (skyCache?.key === key) return skyCache.sky;
-  const pending = !t.length;
-  const est: Glow = pending ? { art: Math.max(0, 10 ** (-0.4 * (SQM_OF.suburb - NATURAL)) - 1), domes: [], inside: null } : townGlow(t, p.lon, p.lat);
-  const glow = spot ? measuredGlow(est, spot.sqm) : est;
+  const pending = !t.length && map == null;
+  // The towns of the globe's list give the glow's directions; the light pollution map, how much of it there is.
+  const towns: Glow = t.length ? townGlow(t, p.lon, p.lat) : { art: Math.max(0, 10 ** (-0.4 * (SQM_OF.suburb - NATURAL)) - 1), domes: [], inside: null };
+  const est = map != null ? measuredGlow(towns, map) : towns;
+  const glow = spot ? measuredGlow(towns, spot.sqm) : est;
   const sqm = spot ? spot.sqm : Math.min(NATURAL, toSqm(1 + est.art));
   const zen = skyAt(glow, 90, 0, null, -90);
   const sky: MySky = { est, glow, sqm, nelm: zen.nelm, kind: kindOf(sqm), bortle: bortleOf(sqm), how: spot ? spot.how : 'estimate', spot, pending, night: nightOf(n, p), seen: new Map() };
@@ -100,7 +130,8 @@ export function mySky(app: App, p: { lon: number; lat: number }, n: Ctx['night']
 export function skyLightAt(app: App, jd: number, p: { lon: number; lat: number }): { nelm: number; bright: number; moon: number } | null {
   const t = townsOf(app);
   if (!t.length) return null;
-  const spot = skySpot(p.lon, p.lat), est = townGlow(t, p.lon, p.lat), glow = spot ? measuredGlow(est, spot.sqm) : est;
+  const spot = skySpot(p.lon, p.lat), towns = townGlow(t, p.lon, p.lat), map = mapSqm(p.lon, p.lat);
+  const glow = spot ? measuredGlow(towns, spot.sqm) : map != null ? measuredGlow(towns, map) : towns;
   const m = momentAt(jd, p);
   const z = skyAt(glow, 90, 0, m.moonLight > 0 ? { light: m.moonLight, sep: 90 - m.moonAlt } : null, m.sun);
   const b = z.parts.natural + z.parts.towns + z.parts.moon + z.parts.twilight;
@@ -141,6 +172,7 @@ export function sourceWords(s: MySky): string {
   const d = s.est.domes[0];
   if (s.est.inside) return L('Estimated from the towns around: you are inside the lights of {0}.', 'Estimado a partir de los pueblos y ciudades cercanos: estás dentro de las luces de {0}.', nm(s.est.inside.name, s.est.inside.es));
   if (d && d.b > 0.1) return L('Estimated from the towns around; the brightest glow is {0}, {1} km to the {2}.', 'Estimado a partir de los pueblos y ciudades cercanos; el mayor resplandor es {0}, a {1} km hacia {2}.', nm(d.name, d.es), fmtNumber(Math.round(d.km)), IN_DIR[A.compass8(d.az)]());
+  if (s.est.art > 0.25) return L('Estimated from the light of the towns around.', 'Estimado a partir de la luz de los pueblos y ciudades cercanos.');
   return L('Estimated from the towns around: none big enough to light your sky.', 'Estimado a partir de los pueblos y ciudades cercanos: ninguno lo bastante grande para iluminar tu cielo.');
 }
 /** "Suburban sky · Bortle 6 · 19.6 mag/arcsec² · stars to 5.2 overhead" */
@@ -205,7 +237,7 @@ export function skyBox(ctx: Ctx): HTMLElement {
   const s = ctx.sky;
   const more = h('button', { type: 'button', class: 'pill', 'data-tonight': 'your-sky' }, icon(Eye, 16), L('Measure your sky and set up for it', 'Mide tu cielo y prepárate para él'));
   more.addEventListener('click', () => ctx.go({ k: 'sky' }));
-  return h('div', { class: 'scope-yoursky', 'data-scope': 'sky-box' }, headLine(s), h('p', { class: 'muted small' }, sourceWords(s)), nightBox(ctx), more);
+  return h('div', { class: 'scope-yoursky', 'data-scope': 'sky-box' }, headLine(s), h('p', { class: 'muted small' }, sourceWords(s)), nightBox(ctx), h('div', { class: 'chip-row' }, more, mapButton(ctx)));
 }
 
 // ---- the page ---------------------------------------------------------------------------------------------------------
@@ -253,7 +285,7 @@ export function skyPage(ctx: Ctx, info: { skyTest: number; darker: number }): HT
   void reachCounts(ctx, reachBox);
 
   // ---- darker skies nearby
-  box.append(h('h3', { class: 'sec-title' }, L('Darker skies nearby', 'Cielos más oscuros cerca')), darker(ctx, info));
+  box.append(h('h3', { class: 'sec-title' }, L('Darker skies nearby', 'Cielos más oscuros cerca')), darker(ctx, info), mapButton(ctx));
 
   // ---- set up
   box.append(h('h3', { class: 'sec-title' }, L('Set up for this sky', 'Prepárate para este cielo')), tips(ctx));
@@ -348,6 +380,20 @@ async function reachCounts(ctx: Ctx, box: HTMLElement) {
   box.append(bar(L('Tonight from here', 'Esta noche desde aquí'), now, 'now'), bar(L('Here without the Moon', 'Aquí sin la Luna'), noMoon, 'no-moon'), bar(L('Under a truly dark sky', 'Bajo un cielo muy oscuro'), site, 'dark'));
 }
 
+/** The globe's light pollution map, around the place (the panel steps aside); again, it goes. */
+function mapButton(ctx: Ctx): HTMLElement {
+  const on = ctx.app.isActive('lightpollution');
+  const b = h('button', { type: 'button', class: `pill${on ? ' on' : ''}`, 'data-sky': 'map', 'aria-pressed': String(on) }, icon(MapIcon, 16), L('Light pollution map', 'Mapa de contaminación lumínica'));
+  b.addEventListener('click', () => {
+    if (ctx.app.isActive('lightpollution')) { ctx.app.deactivate('lightpollution'); b.classList.remove('on'); b.setAttribute('aria-pressed', 'false'); return; }
+    void ctx.app.activate('lightpollution');
+    ctx.app.flyTo(ctx.place.lon, ctx.place.lat, 14);
+    ctx.shell.sheet.close();
+    ctx.toast(L('The light pollution map: tap a place to see how dark its sky is.', 'El mapa de contaminación lumínica: toca un lugar para ver qué tan oscuro es su cielo.'), 4000);
+  });
+  return b;
+}
+
 /** The point km kilometres from a place toward a direction. */
 function toward(lon: number, lat: number, km: number, az: number): [number, number] {
   const d = km / 6371, b = az * RAD, p1 = lat * RAD, l1 = lon * RAD;
@@ -367,10 +413,12 @@ function darker(ctx: Ctx, info: { darker: number }): HTMLElement {
   const byKind = new Map<SkyDark, { lon: number; lat: number; km: number; az: number; sqm: number }>();
   for (const km of [10, 20, 30, 45, 60, 80, 100, 125, 150]) {
     for (let a = 0; a < 360; a += 22.5) {
-      const [lon, lat] = toward(p.lon, p.lat, km, a);
-      if (!ctx.app.renderer.countryAt(lon, lat)) continue;
-      const sqm = Math.min(NATURAL, toSqm(1 + townGlow(t, lon, lat).art)), k = kindOf(sqm);
-      if (rank(k) > rank(s.kind) && !byKind.has(k)) byKind.set(k, { lon, lat, km, az: a, sqm });
+      // On the tenth of a degree Tonight's sky moves to, so that the sky said is the sky found there.
+      const [lon0, lat0] = toward(p.lon, p.lat, km, a), lon = Math.round(lon0 * 10) / 10, lat = Math.round(lat0 * 10) / 10;
+      if ((lon === p.lon && lat === p.lat) || !ctx.app.renderer.countryAt(lon, lat)) continue;
+      const sqm = mapSqm(lon, lat) ?? Math.min(NATURAL, toSqm(1 + townGlow(t, lon, lat).art)), k = kindOf(sqm);
+      const da = distAz(p.lon, p.lat, lon, lat);
+      if (rank(k) > rank(s.kind) && !byKind.has(k)) byKind.set(k, { lon, lat, km: Math.round(da.km), az: da.az, sqm });
     }
     if (byKind.has('dark')) break;
   }

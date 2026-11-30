@@ -22,8 +22,11 @@ import type { Sky } from './sky';
 import { deepList, toolsRow, gearView, logView, type Ctx, type View } from './scope-views';
 import { guideView } from './scope-guide';
 import { eventsList, eventsView, terminatorBox, forecastBox } from './scope-extras';
+import { neoBox, neoView } from './scope-neoview';
+import type { Approach } from './scope-neo';
+import type { SkyTrack } from './sky';
 import { applyRed, telescope } from './scope-store';
-import { mySky, skyBox, skyPage, skyLightAt } from './scope-yoursky';
+import { mySky, skyBox, skyPage, skyLightAt, onSkyMap } from './scope-yoursky';
 
 interface Place { lon: number; lat: number; label: string; mine: boolean }
 /** Is a point inside a polygon or multipolygon of lon/lat rings, as drawn on a flat map (even-odd rule)? */
@@ -101,7 +104,7 @@ export class Tonight {
     jupiter: [] as { id: string; x: number; front: boolean }[], ring: 0, zone: '' as string, dark: null as null | [number, number],
     // v0.60.0: the page shown, the Find it guide's object, its star-hop's stars and live updates, the events, the
     // terminator's features, the forecast's state.
-    view: 'main' as string, guide: null as string | null, hop: 0, live: 0, events: 0, terminator: [] as string[], forecast: '',
+    view: 'main' as string, guide: null as string | null, hop: 0, live: 0, events: 0, neo: 0, terminator: [] as string[], forecast: '',
     // Your sky: its kind and reading here, star counts drawn, darker places found.
     sky: '' as string, sqm: 0, skyTest: 0, darker: 0 };
 
@@ -280,6 +283,9 @@ export class Tonight {
     const allEv = h('button', { type: 'button', class: 'pill', 'data-tonight': 'all-events' }, L('All coming events', 'Todos los próximos eventos'));
     allEv.addEventListener('click', () => this.go({ k: 'events' }));
     body.append(h('h3', { class: 'sec-title' }, L('Coming up in the sky', 'Próximamente en el cielo')), eventsList(ctx, 5, true, this.info), allEv);
+    const allNeo = h('button', { type: 'button', class: 'pill', 'data-tonight': 'all-neo' }, L('All asteroids passing close', 'Todos los asteroides que pasan cerca'));
+    allNeo.addEventListener('click', () => this.go({ k: 'neo' }));
+    body.append(h('h3', { class: 'sec-title' }, L('Asteroids passing close', 'Asteroides que pasan cerca')), neoBox(ctx, 3, this.info), allNeo);
     body.append(h('h3', { class: 'sec-title' }, L('How dark it gets', 'Qué tan oscuro se pone')), this.darkBox(n));
     body.append(h('h3', { class: 'sec-title' }, L('Clouds tonight', 'Nubes esta noche')), forecastBox(ctx, this.info));
     body.append(h('p', { class: 'muted small tn-foot' }, L('Worked out on your device for {0} ({1}, {2}). Times in {3}.', 'Calculado en tu dispositivo para {0} ({1}, {2}). Horas en {3}.',
@@ -296,13 +302,14 @@ export class Tonight {
     const back = h('button', { type: 'button', class: 'pill sm', 'data-tonight': 'back' }, `← ${L('Tonight’s sky', 'El cielo de esta noche')}`);
     back.addEventListener('click', () => this.go({ k: 'main' }));
     const v = this.view;
-    const title = v.k === 'guide' ? L('Find it', 'Encuéntralo') : v.k === 'gear' ? L('My telescope', 'Mi telescopio') : v.k === 'log' ? L('Observing log', 'Registro de observación') : v.k === 'sky' ? L('Your sky', 'Tu cielo') : L('Coming up in the sky', 'Próximamente en el cielo');
+    const title = v.k === 'guide' ? L('Find it', 'Encuéntralo') : v.k === 'gear' ? L('My telescope', 'Mi telescopio') : v.k === 'log' ? L('Observing log', 'Registro de observación') : v.k === 'sky' ? L('Your sky', 'Tu cielo') : v.k === 'neo' ? L('Asteroids passing close', 'Asteroides que pasan cerca') : L('Coming up in the sky', 'Próximamente en el cielo');
     this.shell.sheet.setTitle(title);
     body.append(h('div', { class: 'scope-back' }, back, h('span', { class: 'muted small' }, `📍 ${this.place!.label} · ${this.day(this.jd)}, ${this.time(this.jd)}`)));
     if (v.k === 'guide') body.append(guideView(ctx, v.id, this.info));
     else if (v.k === 'gear') body.append(gearView(ctx));
     else if (v.k === 'log') body.append(logView(ctx));
     else if (v.k === 'sky') body.append(skyPage(ctx, this.info));
+    else if (v.k === 'neo') body.append(neoView(ctx, this.info));
     else body.append(eventsView(ctx, this.info));
     const sb = body.closest('.sheet-body');
     if (sb) sb.scrollTop = 0;
@@ -321,14 +328,18 @@ export class Tonight {
     return {
       app: this.app, shell: this.shell, place: this.place!, jd: this.jd, live: this.live, night: n, sky: this.skyNow(n),
       time: (j) => this.time(j), day: (j) => this.day(j), fmt: (j, o) => this.fmt(j, o),
-      go: (v) => this.go(v), inSky: (t, at) => this.inSky(t, at), toast: (m, ms) => this.shell.toast(m, ms),
+      go: (v) => this.go(v), inSky: (t, at, track) => this.inSky(t, at, track), toast: (m, ms) => this.shell.toast(m, ms),
+      flyby: (a) => this.flyby(a),
       setPlace: (lon, lat) => { this.view = { k: 'main' }; this.setPlace(lon, lat); this.app.renderer.view.flyTo({ lon, lat }, 1200); },
       onLeave: (f) => { this.leave.push(f); },
     };
   }
 
   /** The sky here tonight (kept for the smoke test). */
+  private redraw = () => { if (this.body) this.render(); };
   private skyNow(n: Night) {
+    // The light pollution map comes a moment later: then the sky is worked out again.
+    onSkyMap(this.redraw);
     const s = mySky(this.app, this.place!, n);
     this.info.sky = s.kind; this.info.sqm = Math.round(s.sqm * 100) / 100;
     return s;
@@ -695,13 +706,23 @@ export class Tonight {
   // ---- the sky view, the globe ---------------------------------------------------------------------------------
 
   /** Shows something of tonight's in the full sky view, from the place, at its best moment. */
-  private inSky(target: string, at?: number) {
+  private inSky(target: string, at?: number, track?: SkyTrack) {
     const sky = this.skyView, p = this.place;
     if (!sky || !p) return;
     this.stopPlay();
     const jd = at ?? this.jd;
     this.shell.sheet.close();
-    sky.open({ frame: 'horizon', place: { lon: p.lon, lat: p.lat, label: p.label }, time: jd, target, back: { label: L('Tonight’s sky', 'El cielo de esta noche'), go: () => { sky.close(); void this.open(); } } });
+    sky.open({ frame: 'horizon', place: { lon: p.lon, lat: p.lat, label: p.label }, time: jd, target, track: track ?? null, back: { label: L('Tonight’s sky', 'El cielo de esta noche'), go: () => { sky.close(); void this.open(); } } });
+  }
+
+  /** Set by the app: shows an asteroid's flyby round the Earth in the space view. */
+  onFlyby: ((a: Approach) => void) | null = null;
+  /** Leaves tonight's sky for the space view, where an asteroid passes the Earth. */
+  private flyby(a: Approach) {
+    if (!this.onFlyby) return;
+    this.stopPlay();
+    this.shell.sheet.close();
+    this.onFlyby(a);
   }
 
   private tap(g: [number, number] | null): boolean {
