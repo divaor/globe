@@ -136,6 +136,7 @@ const KNOWN = [
   'mgs', 'galileo', 'voyager', 'cassini', 'dawn', 'new horizons', 'lola', 'mola', 'pds geosciences', 'cgi moon kit', 'standish',
   'small body database', 'd3 celestial', 'olaf frohn', 'xhip', 'kostjuk', 'davenhall', 'vizier', 'seds', 'stellarium', 'eso',
   'brunier', 'hurt', 'johnson', 'astronomical almanac', 'lieske', 'mallama',
+  'openngc|mattia verga', 'washington double star|us naval observatory', 'international meteor organization', 'astronomy engine|cosinekitty',
   // History and the cards' own sources.
   'historical basemaps', 'ourednik', 'thinkquest', 'unesco|world heritage list', 'slavevoyages|trans atlantic slave trade database',
   'unaids', 'fao', 'whoi', 'mbari', 'schmidt ocean institute', 'interridge', 'earth impact database', 'cnsa', 'isro', 'jaxa', 'esa',
