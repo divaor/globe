@@ -143,7 +143,7 @@
    "en": "1 full orbit since today",
    "es": "1 vuelta completa desde hoy",
    "where": [
-    "src/space/around.ts:1066"
+    "src/space/around.ts:1092"
    ]
   },
   {
@@ -7356,7 +7356,7 @@
    "en": "Day {0} of {1} since today · {2} to go",
    "es": "Día {0} de {1} desde hoy · faltan {2}",
    "where": [
-    "src/space/around.ts:1064"
+    "src/space/around.ts:1090"
    ]
   },
   {
@@ -10167,14 +10167,14 @@
    "en": "Follow the Earth",
    "es": "Seguir a la Tierra",
    "where": [
-    "src/space/around.ts:983"
+    "src/space/around.ts:1009"
    ]
   },
   {
    "en": "Follow the Sun",
    "es": "Seguir al Sol",
    "where": [
-    "src/space/around.ts:984"
+    "src/space/around.ts:1010"
    ]
   },
   {
@@ -10196,7 +10196,7 @@
    "en": "Follow {0}",
    "es": "Seguir a {0}",
    "where": [
-    "src/space/around.ts:983"
+    "src/space/around.ts:1009"
    ]
   },
   {
@@ -10622,7 +10622,7 @@
    "en": "From the Sun, follow:",
    "es": "Desde el Sol, seguir a:",
    "where": [
-    "src/space/around.ts:974"
+    "src/space/around.ts:1000"
    ]
   },
   {
@@ -13275,7 +13275,7 @@
    "en": "In {0} days: {1} of {2}",
    "es": "En días de {0}: {1} de {2}",
    "where": [
-    "src/space/around.ts:1065"
+    "src/space/around.ts:1091"
    ]
   },
   {
@@ -14303,14 +14303,14 @@
    "en": "Keep zooming out to see the moons on their real orbits; tap one to go there.",
    "es": "Sigue alejándote para ver las lunas en sus órbitas reales; toca una para ir allí.",
    "where": [
-    "src/space/around.ts:412"
+    "src/space/around.ts:436"
    ]
   },
   {
    "en": "Keep zooming out to see the planets on their real orbits; tap one to go there.",
    "es": "Sigue alejándote para ver los planetas en sus órbitas reales; toca uno para ir allí.",
    "where": [
-    "src/space/around.ts:411"
+    "src/space/around.ts:435"
    ]
   },
   {
@@ -15465,15 +15465,15 @@
    "en": "Lock the view",
    "es": "Fijar la vista",
    "where": [
-    "src/space/around.ts:941",
-    "src/space/around.ts:941"
+    "src/space/around.ts:967",
+    "src/space/around.ts:967"
    ]
   },
   {
    "en": "Lock to the orbit",
    "es": "Fijar a la órbita",
    "where": [
-    "src/space/around.ts:982"
+    "src/space/around.ts:1008"
    ]
   },
   {
@@ -19120,7 +19120,7 @@
     "src/sky/sky.ts:693",
     "src/sky/tonight.ts:348",
     "src/sky/tonight.ts:539",
-    "src/space/around.ts:953"
+    "src/space/around.ts:979"
    ]
   },
   {
@@ -20687,7 +20687,7 @@
     "src/addons/player.ts:588",
     "src/learn/learn.ts:2683",
     "src/master/master.ts:905",
-    "src/space/around.ts:1013",
+    "src/space/around.ts:1039",
     "src/ui/audio.ts:203"
    ]
   },
@@ -22567,21 +22567,21 @@
    "en": "Ride along, the Earth ahead",
    "es": "Ir detrás, con la Tierra adelante",
    "where": [
-    "src/space/around.ts:985"
+    "src/space/around.ts:1011"
    ]
   },
   {
    "en": "Ride along, the Sun ahead",
    "es": "Ir detrás, con el Sol adelante",
    "where": [
-    "src/space/around.ts:985"
+    "src/space/around.ts:1011"
    ]
   },
   {
    "en": "Ride along, {0} ahead",
    "es": "Ir detrás, con {0} adelante",
    "where": [
-    "src/space/around.ts:985"
+    "src/space/around.ts:1011"
    ]
   },
   {
@@ -26906,7 +26906,7 @@
    "es": "La Tierra",
    "where": [
     "src/deeptime/deeptime.ts:504",
-    "src/space/around.ts:854",
+    "src/space/around.ts:880",
     "src/space/tour.ts:90",
     "src/space/tour.ts:162"
    ]
@@ -27869,8 +27869,8 @@
    "es": "El Sol",
    "where": [
     "src/deeptime/deeptime.ts:672",
-    "src/space/around.ts:578",
-    "src/space/around.ts:719",
+    "src/space/around.ts:602",
+    "src/space/around.ts:743",
     "src/space/tour.ts:188",
     "src/space/worlds.ts:66"
    ]
@@ -31581,8 +31581,8 @@
    "en": "Turn freely",
    "es": "Girar libremente",
    "where": [
-    "src/space/around.ts:974",
-    "src/space/around.ts:981"
+    "src/space/around.ts:1000",
+    "src/space/around.ts:1007"
    ]
   },
   {
@@ -37788,7 +37788,7 @@
    "where": [
     "src/addons/player.ts:588",
     "src/learn/learn.ts:2683",
-    "src/space/around.ts:1013",
+    "src/space/around.ts:1039",
     "src/ui/legend.ts:135"
    ]
   },
@@ -38644,7 +38644,7 @@
    "en": "{0} full orbits since today",
    "es": "{0} vueltas completas desde hoy",
    "where": [
-    "src/space/around.ts:1066"
+    "src/space/around.ts:1092"
    ]
   },
   {
@@ -38781,7 +38781,7 @@
    "es": "{0} km",
    "where": [
     "src/learn/learn.ts:345",
-    "src/space/around.ts:856"
+    "src/space/around.ts:882"
    ]
   },
   {
@@ -38883,8 +38883,8 @@
    "en": "{0} million km",
    "es": "{0} millones de km",
    "where": [
-    "src/space/around.ts:856",
-    "src/space/around.ts:856"
+    "src/space/around.ts:882",
+    "src/space/around.ts:882"
    ]
   },
   {
@@ -39153,21 +39153,21 @@
    "en": "{0} round the Earth: {1}",
    "es": "{0} alrededor de la Tierra: {1}",
    "where": [
-    "src/space/around.ts:1062"
+    "src/space/around.ts:1088"
    ]
   },
   {
    "en": "{0} round the Sun: {1}",
    "es": "{0} alrededor del Sol: {1}",
    "where": [
-    "src/space/around.ts:1063"
+    "src/space/around.ts:1089"
    ]
   },
   {
    "en": "{0} round {1}: {2}",
    "es": "{0} alrededor de {1}: {2}",
    "where": [
-    "src/space/around.ts:1063"
+    "src/space/around.ts:1089"
    ]
   },
   {
