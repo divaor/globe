@@ -673,15 +673,58 @@
           "name": "d3-celestial",
           "by": "Olaf Frohn; stars from XHIP (Anderson & Francis 2012) with names after the IAU Working Group on Star Names, Kostjuk (2002) and Smith (1996); borders from Davenhall & Leggett (1989, VizieR); Messier places from SEDS; translations from Stellarium’s sky cultures",
           "what": {
-            "en": "The 5,000 stars, the constellations’ figures, borders and names, and where the Messier objects are.",
-            "es": "Las 5000 estrellas, las figuras, los límites y los nombres de las constelaciones, y dónde están los objetos Messier.",
-            "pt": "As 5.000 estrelas, as figuras, os limites e os nomes das constelações, e onde ficam os objetos Messier.",
-            "fr": "Les 5 000 étoiles, les figures, limites et noms des constellations, et la position des objets de Messier.",
-            "de": "Die 5.000 Sterne, Figuren, Grenzen und Namen der Sternbilder und wo die Messier-Objekte stehen."
+            "en": "The 5,000 stars, the constellations’ figures, borders and names, the Messier objects’ places, and the 36,000 fainter stars of the finder charts.",
+            "es": "Las 5000 estrellas, las figuras, límites y nombres de las constelaciones, dónde están los objetos Messier y las 36 000 estrellas de las cartas de búsqueda.",
+            "pt": "As 5.000 estrelas, as figuras, limites e nomes das constelações, onde ficam os objetos Messier e as 36.000 estrelas das cartas de busca.",
+            "fr": "Les 5 000 étoiles, les figures, limites et noms des constellations, les objets de Messier et les 36 000 étoiles des cartes de repérage.",
+            "de": "Die 5.000 Sterne, Figuren, Grenzen und Namen der Sternbilder, die Orte der Messier-Objekte und die 36.000 Sterne der Aufsuchkarten."
           },
           "licence": "BSD 3-Clause",
           "licenceUrl": "https://spdx.org/licenses/BSD-3-Clause.html",
           "url": "https://github.com/ofrohn/d3-celestial"
+        },
+        {
+          "id": "openngc",
+          "name": "OpenNGC",
+          "by": "Mattia Verga",
+          "what": {
+            "en": "The 2,600 galaxies, nebulae and clusters of Tonight’s sky: every Messier and Caldwell object and the brighter NGC and IC ones.",
+            "es": "Las 2600 galaxias, nebulosas y cúmulos de El cielo de esta noche: todos los objetos Messier y Caldwell y los NGC e IC más brillantes.",
+            "pt": "As 2.600 galáxias, nebulosas e aglomerados de O céu desta noite: todos os objetos Messier e Caldwell e os NGC e IC mais brilhantes.",
+            "fr": "Les 2 600 galaxies, nébuleuses et amas du Ciel de ce soir : tous les objets de Messier et de Caldwell et les NGC et IC les plus brillants.",
+            "de": "Die 2.600 Galaxien, Nebel und Sternhaufen von „Der Himmel heute Nacht“: alle Messier- und Caldwell-Objekte und die helleren NGC- und IC-Objekte."
+          },
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "url": "https://github.com/mattiaverga/OpenNGC"
+        },
+        {
+          "id": "wds",
+          "name": "Washington Double Star Catalog",
+          "by": "US Naval Observatory",
+          "what": {
+            "en": "The latest measures of the double stars: how far apart, at what angle and how bright.",
+            "es": "Las medidas más recientes de las estrellas dobles: qué tan separadas, en qué ángulo y qué tan brillantes.",
+            "pt": "As medidas mais recentes das estrelas duplas: a separação, o ângulo e o brilho.",
+            "fr": "Les dernières mesures des étoiles doubles : leur écart, leur angle et leur éclat.",
+            "de": "Die neuesten Messungen der Doppelsterne: Abstand, Winkel und Helligkeit."
+          },
+          "licence": "Public domain",
+          "url": "https://www.astro.gsu.edu/wds/"
+        },
+        {
+          "id": "imo",
+          "name": "International Meteor Organization",
+          "by": "Meteor Shower Calendar",
+          "what": {
+            "en": "When each meteor shower peaks, where its radiant is and how many meteors to expect.",
+            "es": "Cuándo llega al máximo cada lluvia de meteoros, dónde está su radiante y cuántos meteoros esperar.",
+            "pt": "Quando cada chuva de meteoros atinge o pico, onde fica seu radiante e quantos meteoros esperar.",
+            "fr": "Quand chaque pluie d’étoiles filantes atteint son pic, où est son radiant et combien en attendre.",
+            "de": "Wann jeder Meteorstrom sein Maximum hat, wo sein Radiant liegt und wie viele Meteore zu erwarten sind."
+          },
+          "licence": "Cited as a source",
+          "url": "https://www.imo.net/"
         },
         {
           "id": "eso-milky-way",
@@ -911,11 +954,11 @@
           "name": "Open-Meteo",
           "by": "Open-Meteo.com",
           "what": {
-            "en": "The temperature, sky and wind right now in about 120 capitals and big cities.",
-            "es": "La temperatura, el cielo y el viento en este momento en unas 120 capitales y grandes ciudades.",
-            "pt": "A temperatura, o céu e o vento agora em cerca de 120 capitais e grandes cidades.",
-            "fr": "La température, le ciel et le vent en ce moment dans environ 120 capitales et grandes villes.",
-            "de": "Temperatur, Himmel und Wind in diesem Moment in etwa 120 Hauptstädten und Großstädten."
+            "en": "The temperature, sky and wind right now in about 120 capitals and big cities. Tonight’s clouds, if you turn them on.",
+            "es": "La temperatura, el cielo y el viento en este momento en unas 120 capitales y grandes ciudades. Las nubes de esta noche, si las activas.",
+            "pt": "A temperatura, o céu e o vento agora em cerca de 120 capitais e grandes cidades. As nuvens desta noite, se você ativar.",
+            "fr": "La température, le ciel et le vent en ce moment dans environ 120 capitales et grandes villes. Les nuages de la nuit, si tu les actives.",
+            "de": "Temperatur, Himmel und Wind in diesem Moment in etwa 120 Hauptstädten und Großstädten. Die Wolken heute Nacht, wenn du sie einschaltest."
           },
           "licence": "CC BY 4.0",
           "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
@@ -1104,6 +1147,21 @@
           "licence": "MIT",
           "licenceUrl": "https://spdx.org/licenses/MIT.html",
           "url": "https://github.com/GoogleChrome/workbox"
+        },
+        {
+          "id": "astronomy-engine",
+          "name": "Astronomy Engine",
+          "by": "Don Cross",
+          "what": {
+            "en": "Works out the coming eclipses, the Moon passing planets and stars, oppositions and the meteor showers’ peaks.",
+            "es": "Calcula los próximos eclipses, la Luna junto a planetas y estrellas, las oposiciones y los máximos de las lluvias de meteoros.",
+            "pt": "Calcula os próximos eclipses, a Lua junto a planetas e estrelas, as oposições e os picos das chuvas de meteoros.",
+            "fr": "Calcule les prochaines éclipses, la Lune près des planètes et des étoiles, les oppositions et les pics des étoiles filantes.",
+            "de": "Berechnet die kommenden Finsternisse, den Mond bei Planeten und Sternen, Oppositionen und die Maxima der Meteorströme."
+          },
+          "licence": "MIT",
+          "licenceUrl": "https://spdx.org/licenses/MIT.html",
+          "url": "https://github.com/cosinekitty/astronomy"
         },
         {
           "id": "noto-fonts",

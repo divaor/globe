@@ -8325,6 +8325,211 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await ctx.close();
 }
 
+
+// 70. The telescope companion (v0.60.0), on a phone in Madrid on the night of 30 November 2026. Tonight's sky's
+// deep-sky list (2,600 objects: by kind, by what you observe with, tonight or up now, a search); the Find it guide for
+// M31 (where it is now, every second; a star-hop from a bright star and its chart turned three ways; its height
+// through the night; the eyepiece; the pointing table on round minutes); "I saw it" in the log, with the First light
+// badge and the Messier count; My telescope (a 200 mm Dobsonian: ×48 with the 25 mm); night-vision red light; the
+// coming events and the craters on the terminator; the cloud forecast only when allowed, asking with the place rounded
+// to a tenth of a degree (Open-Meteo answered by the test); the phone's compass steering to the target and its
+// correction; the sky view zoomed on NGC 891 with the telescope's circles, the middle's coordinates and "My sky"; Your sky
+// (Madrid's centre a city sky by the towns' estimate; what a moonless night and a dark site add; darker skies nearby
+// and planning from one; the sky set by hand, by a count of stars at night, and back to the estimate); Spanish.
+{
+  const tz = { ...devices['Pixel 7'], locale: 'en-GB', timezoneId: 'Europe/Madrid', permissions: ['accelerometer', 'gyroscope', 'magnetometer'] };
+  const sc = await open(tz, '#p=globe&l=political&c=-3.7,40.4,1.1&lang=en');
+  const p = sc.page;
+  const asked = [];
+  await p.route('**/api.open-meteo.com/**', (route) => {
+    asked.push(route.request().url());
+    const t0 = Date.parse('2026-11-30T12:00:00Z'), hours = 36, k = [...Array(hours).keys()];
+    const iso = (i) => new Date(t0 + i * 3600e3).toISOString().slice(0, 13) + ':00';
+    route.fulfill({ status: 200, contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: JSON.stringify({ hourly: {
+      time: k.map(iso), cloud_cover: k.map((i) => (i >= 10 && i <= 14 ? 5 : 80)), cloud_cover_low: k.map(() => 10), cloud_cover_high: k.map(() => 10),
+      relative_humidity_2m: k.map(() => 70), temperature_2m: k.map(() => 3), dew_point_2m: k.map(() => 2), wind_speed_10m: k.map(() => 2), wind_speed_250hPa: k.map(() => 15), visibility: k.map(() => 40000) } }) });
+  });
+  const jd = Date.parse('2026-11-30T21:30:00Z') / 86400000 + 2440587.5;
+  await p.evaluate((jd) => window.atlas.tonight.open({ lon: -3.7, lat: 40.42, label: 'Madrid', jd }), jd);
+  await p.waitForFunction(() => window.atlas.tonight.info.targets.length > 0, null, { timeout: 20000 }).catch(() => {});
+  await p.waitForTimeout(800);
+  const rows = () => p.evaluate(() => [...document.querySelectorAll('.scope-row')].map((r) => ({ id: r.dataset.target, desc: r.querySelector('.mode-desc')?.textContent ?? '' })));
+  const all = await rows();
+  await p.click('[data-scope-type="galaxy"]'); await p.waitForTimeout(300);
+  const gal = await rows();
+  await p.click('[data-scope-type="all"]'); await p.click('[data-scope-using="eye"]'); await p.waitForTimeout(300);
+  const eye = await rows();
+  await p.click('[data-scope-mode="now"]'); await p.waitForTimeout(300);
+  const now = await p.evaluate(() => [...document.querySelectorAll('.scope-when')].map((x) => x.textContent ?? ''));
+  await p.click('[data-scope-using="mine"]'); await p.click('[data-scope-mode="tonight"]');
+  await p.fill('[data-scope="search"]', 'NGC 891'); await p.waitForTimeout(300);
+  const found = await rows();
+  await p.fill('[data-scope="search"]', ''); await p.waitForTimeout(200);
+  check(all.length === 12 && all.some((r) => r.id === 'M31') && all.some((r) => r.id === 'M45') && gal.length >= 6 && gal.every((r) => /galax/i.test(r.desc))
+    && eye.some((r) => r.id === 'M45') && eye.length < 12 + 99 && now.length > 0 && now.every((x) => /^Now \d+° up/.test(x)) && found.some((r) => r.id === 'NGC 891'),
+    `the deep-sky list: ${all.map((r) => r.id).slice(0, 6).join(', ')}…; ${gal.length} galaxies; by eye ${eye.map((r) => r.id).slice(0, 5).join(', ')}…; up now "${now[0]}"; the search finds NGC 891`);
+  // Find it: M31.
+  await p.click('.scope-row[data-target="M31"]');
+  await p.waitForFunction(() => window.atlas.tonight.info.guide === 'M31' && window.atlas.tonight.info.hop > 0, null, { timeout: 20000 }).catch(() => {});
+  await p.waitForTimeout(600);
+  const live0 = await p.evaluate(() => window.atlas.tonight.info.live);
+  await p.waitForTimeout(2200);
+  const g = await p.evaluate(() => {
+    const c = document.querySelector('[data-guide="chart"]'), d = c?.getContext('2d')?.getImageData(0, 0, c.width, c.height).data;
+    let ink = 0; if (d) for (let k = 0; k < d.length; k += 16) if (d[k] + d[k + 1] + d[k + 2] > 300) ink++;
+    return { live: window.atlas.tonight.info.live, hop: window.atlas.tonight.info.hop, title: document.querySelector('.sheet-title-text')?.textContent ?? '', alt: document.querySelector('.scope-alt')?.textContent ?? '',
+      say: document.querySelector('.scope-say')?.textContent ?? '', coords: document.querySelector('.scope-coords')?.textContent ?? '', steps: [...document.querySelectorAll('.scope-steps li')].map((x) => x.textContent ?? ''), ink,
+      times: [...document.querySelectorAll('.scope-tr:not(.scope-th) span:first-child')].map((x) => x.textContent ?? '') };
+  });
+  check(g.title === 'Find it' && g.live >= live0 + 2 && /°/.test(g.alt) && /Face the (north|south|east|west)/.test(g.say) && /Right ascension 0h 4\dm/.test(g.coords) && /Declination \+41°/.test(g.coords)
+    && g.hop >= 2 && /^Start at \S/.test(g.steps[0]) && g.steps.some((x) => /Andromeda Galaxy is [\d.]+°/.test(x)) && g.ink > 40 && g.times.length > 10 && g.times.every((x) => /:[0-5][05]$/.test(x)),
+    `Find it for M31: ${g.alt} up, "${g.say}"; ${g.coords.slice(0, 60)}…; updated ${g.live - live0}× in 2 s; ${g.hop} stars: "${g.steps[0].slice(0, 60)}…"; the table every 5 min: ${g.times.slice(0, 3).join(', ')}…`);
+  // The chart turned three ways, and the table every minute.
+  await p.click('[data-chart="finder"]'); await p.waitForTimeout(250); const c1 = await p.evaluate(() => document.querySelector('[data-guide="chart"]').toDataURL().length);
+  await p.click('[data-chart="eyepiece"]'); await p.waitForTimeout(250); const c2 = await p.evaluate(() => document.querySelector('[data-guide="chart"]').toDataURL().length);
+  await p.click('[data-step="1"]'); await p.waitForTimeout(250);
+  const n1 = await p.evaluate(() => document.querySelectorAll('.scope-tr:not(.scope-th)').length);
+  check(c1 !== c2 && n1 > g.times.length * 3, `the chart in the finder and in the eyepiece differ; minute by minute: ${n1} rows`);
+  // I saw it: the log, the badge, the count.
+  await p.click('[data-guide="saw"]'); await p.click('[data-rating="3"]'); await p.fill('[data-guide="notes"]', 'Core and dust lane');
+  await p.click('[data-guide="save-log"]');
+  await p.waitForTimeout(600);
+  const logged = await p.evaluate(() => ({ toast: document.querySelector('.toast')?.textContent ?? '', log: JSON.parse(localStorage.getItem('atlas-globe:observing') || '{}'), prog: JSON.parse(localStorage.getItem('atlas-globe:progress') || '{}') }));
+  check(logged.log.log?.M31?.[0]?.notes === 'Core and dust lane' && logged.log.log.M31[0].rating === 3 && logged.prog.badges?.['sky-first'] && (logged.prog.seen?.sky ?? []).includes('m:31') && /First light/.test(logged.toast),
+    `"I saw it" logs M31 (★★★, notes kept) and earns ${logged.toast.replace(/\s+/g, ' ').slice(0, 60)}`);
+  // My telescope: a 200 mm Dobsonian.
+  await p.evaluate(() => window.atlas.tonight.go({ k: 'gear' }));
+  await p.waitForSelector('[data-gear="preset"]');
+  await p.selectOption('[data-gear="preset"]', 'd200'); await p.waitForTimeout(300);
+  const gear = await p.evaluate(() => ({ eps: [...document.querySelectorAll('.scope-ep-out')].map((x) => x.textContent ?? ''), scope: JSON.parse(localStorage.getItem('atlas-globe:telescope') || '{}').scope }));
+  check(gear.scope?.aperture === 200 && gear.scope.focal === 1200 && gear.eps.some((x) => /^×48 · 1\.0\d° of sky/.test(x)), `My telescope: a ${gear.scope?.aperture} mm f/${gear.scope?.focal / gear.scope?.aperture}; "${gear.eps[1]}"`);
+  // The log page.
+  await p.evaluate(() => window.atlas.tonight.go({ k: 'log' }));
+  await p.waitForSelector('[data-prog="messier"]', { timeout: 10000 }).catch(() => {});
+  const lg = await p.evaluate(() => ({ m: document.querySelector('[data-prog="messier"]')?.textContent ?? '', entries: document.querySelectorAll('.scope-entry').length, badge: document.querySelector('.scope-badge.on')?.textContent ?? '' }));
+  check(/1 \/ 110/.test(lg.m) && lg.entries === 1 && /First light/.test(lg.badge), `the observing log: Messier ${lg.m.replace(/\D+/g, ' ').trim()}, ${lg.entries} entry, "${lg.badge}"`);
+  // Your sky: the estimate in Tonight's sky.
+  await p.evaluate(() => window.atlas.tonight.go({ k: 'main' }));
+  await p.waitForSelector('[data-scope="sky-box"]', { timeout: 10000 }).catch(() => {});
+  await p.waitForTimeout(300);
+  const yb = await p.evaluate(() => {
+    const c = document.querySelector('[data-sky="night"]'), d = c?.getContext('2d')?.getImageData(0, 0, c.width, c.height).data;
+    let ink = 0; if (d) for (let k = 0; k < d.length; k += 16) if (d[k + 2] > 180 && d[k] < 200) ink++;
+    const i = window.atlas.tonight.info;
+    return { kind: i.sky, sqm: i.sqm, moonAlt: i.moonAlt, head: document.querySelector('[data-scope="sky-box"] .scope-skyhead')?.textContent ?? '', src: document.querySelector('[data-scope="sky-box"] > .muted')?.textContent ?? '',
+      lines: [...document.querySelectorAll('[data-scope="sky-box"] .scope-skybox p')].map((x) => x.textContent ?? ''), pill: document.querySelector('[data-tonight="sky"]')?.textContent ?? '', ink };
+  });
+  check(yb.kind === 'city' && yb.sqm < 18.6 && /^City sky · Bortle [89] · 1[78]\.\d mag\/arcsec² · stars to magnitude [34]\.\d overhead/.test(yb.head) && /inside the lights of Madrid/.test(yb.src) && yb.pill === 'City sky'
+    && yb.lines.some((x) => /^At \d+:\d\d: stars to magnitude \d\.\d overhead\./.test(x)) && yb.lines.some((x) => /^Darkest from /.test(x)) && (yb.moonAlt < 3 || yb.lines.some((x) => /The Moon makes the sky [\d.]+ times brighter/.test(x))) && yb.ink > 20,
+    `Your sky in Madrid's centre: "${yb.head}"; ${yb.src}; ${yb.lines.join(' ')}`);
+  // Its page: what a moonless night and a dark site add, darker skies, tips.
+  await p.click('[data-tonight="sky"]');
+  await p.waitForFunction(() => document.querySelectorAll('[data-reach]').length === 3, null, { timeout: 20000 }).catch(() => {});
+  const yp = await p.evaluate(() => ({ title: document.querySelector('.sheet-title-text')?.textContent ?? '', reach: [...document.querySelectorAll('[data-reach]')].map((x) => (x.querySelector('.muted')?.textContent ?? '').split(' / ').map(Number)),
+    darker: [...document.querySelectorAll('.scope-darker')].map((x) => x.textContent ?? ''), tips: [...document.querySelectorAll('[data-sky="tips"] li')].map((x) => x.textContent ?? ''), found: window.atlas.tonight.info.darker }));
+  const [rn, rm, rd] = yp.reach.map((x) => x[0]);
+  check(yp.title === 'Your sky' && yp.reach.length === 3 && rn <= rm && rm <= rd && rd > rn + 5 && yp.reach[0][1] > 40 && yp.found >= 1 && yp.darker.length >= 2 && yp.darker.every((x) => /^About \d+ km to the [a-z-]+: (Suburban sky \(Bortle [56]\)|Countryside sky \(Bortle [34]\)|Truly dark sky \(Bortle [12]\))\./.test(x))
+    && yp.tips.length >= 5 && yp.tips.some((x) => /shadow of a wall/.test(x)) && yp.tips.some((x) => /UHC or OIII/.test(x)),
+    `the Your sky page: Messier objects that show well ${rn}, without the Moon ${rm}, under a dark sky ${rd} of ${yp.reach[0][1]}; ${yp.darker.map((x) => x.replace('Plan from there', '')).join(' ')}; ${yp.tips.length} tips`);
+  // Set by hand, then back to the estimate.
+  await p.click('[data-sky-set="rural"]'); await p.waitForTimeout(300);
+  const set1 = await p.evaluate(() => ({ kind: window.atlas.tonight.info.sky, src: document.querySelector('[data-sky="source"]')?.textContent ?? '', skies: JSON.parse(localStorage.getItem('atlas-globe:telescope') || '{}').skies ?? [] }));
+  await p.click('[data-sky="estimate"]'); await p.waitForTimeout(300);
+  const set2 = await p.evaluate(() => ({ kind: window.atlas.tonight.info.sky, skies: JSON.parse(localStorage.getItem('atlas-globe:telescope') || '{}').skies ?? [] }));
+  check(set1.kind === 'rural' && /^Set by you on /.test(set1.src) && set1.skies.length === 1 && set1.skies[0].sqm === 20.8 && set1.skies[0].how === 'kind' && set2.kind === 'city' && set2.skies.length === 0,
+    `the sky set by hand for this place (${set1.kind}, kept as ${set1.skies[0]?.sqm}), then back to the estimate (${set2.kind})`);
+  // Plan from a darker place, then back to Madrid.
+  await p.click('[data-sky="go-darker"]'); await p.waitForTimeout(600);
+  const moved = await p.evaluate(() => ({ place: window.atlas.tonight.info.place, kind: window.atlas.tonight.info.sky, view: window.atlas.tonight.info.view }));
+  check(moved.view === 'main' && moved.place && Math.hypot(moved.place.lon + 3.7, moved.place.lat - 40.42) > 0.1 && moved.kind !== 'city', `"Plan from there" moves Tonight's sky to ${moved.place?.lon}, ${moved.place?.lat}: a ${moved.kind} sky`);
+  await p.evaluate((jd) => window.atlas.tonight.open({ lon: -3.7, lat: 40.42, label: 'Madrid', jd }), jd);
+  await p.waitForTimeout(500);
+  // Red light.
+  await p.evaluate(() => window.atlas.tonight.go({ k: 'main' }));
+  await p.click('[data-tonight="red"]'); await p.waitForTimeout(200);
+  const red = await p.evaluate(() => ({ on: document.documentElement.classList.contains('red-light'), layer: !!document.getElementById('red-light') && !document.getElementById('red-light').hidden }));
+  // What the eye sees: red where the panel's text is, black where the night is (not one red sheet).
+  const shot = await p.screenshot({ type: 'png' });
+  const redPx = await p.evaluate(async (b64) => {
+    const img = new Image(); img.src = `data:image/png;base64,${b64}`; await img.decode();
+    const c = document.createElement('canvas'); c.width = img.width; c.height = img.height; const x = c.getContext('2d'); x.drawImage(img, 0, 0);
+    const d = x.getImageData(0, 0, c.width, c.height).data; let dark = 0, red = 0, other = 0;
+    for (let k = 0; k < d.length; k += 16) { if (d[k] < 40 && d[k + 1] < 30) dark++; else if (d[k + 1] < 30 && d[k + 2] < 30) red++; else other++; }
+    return { dark, red, other };
+  }, shot.toString('base64'));
+  await p.click('[data-tonight="red"]'); await p.waitForTimeout(200);
+  const redOff = await p.evaluate(() => document.documentElement.classList.contains('red-light'));
+  check(red.on && red.layer && !redOff && redPx.dark > redPx.red * 0.2 && redPx.red > 0 && redPx.other < (redPx.dark + redPx.red) * 0.02,
+    `red light: only reds and darks on the screen (${redPx.red} red, ${redPx.dark} dark, ${redPx.other} other samples), and it goes again`);
+  // Events and the Moon's terminator.
+  await p.waitForFunction(() => window.atlas.tonight.info.events > 0, null, { timeout: 20000 }).catch(() => {});
+  const ev = await p.evaluate(() => ({ n: window.atlas.tonight.info.events, kinds: [...document.querySelectorAll('.scope-event')].map((x) => x.dataset.event), term: window.atlas.tonight.info.terminator }));
+  check(ev.n >= 3 && ev.kinds.includes('conjunction') && ev.term.length >= 6, `coming up: ${ev.kinds.join(', ')}; on the terminator: ${ev.term.slice(0, 4).join(', ')}…`);
+  // The forecast: nothing asked until allowed; then the place rounded.
+  const before = asked.length;
+  await p.click('[data-scope="forecast-on"]');
+  await p.waitForFunction(() => window.atlas.tonight.info.forecast === 'shown', null, { timeout: 15000 }).catch(() => {});
+  const fc = await p.evaluate(() => ({ state: window.atlas.tonight.info.forecast, bars: document.querySelectorAll('.scope-fc-h').length, text: document.querySelector('.scope-forecast')?.textContent ?? '' }));
+  check(before === 0 && asked.length === 1 && /latitude=40\.4&longitude=-3\.7&/.test(asked[0]) && fc.state === 'shown' && fc.bars > 5 && /Clearest: /.test(fc.text) && /Dew likely/.test(fc.text),
+    `the forecast asks only once allowed, for latitude 40.4, longitude −3.7: ${fc.bars} hours, "${(fc.text.match(/Clearest: [^.]+\./) ?? [''])[0]}"`);
+  // The phone points the way.
+  await p.evaluate(() => window.atlas.tonight.go({ k: 'guide', id: 'M31' }));
+  await p.waitForFunction(() => window.atlas.tonight.info.guide === 'M31', null, { timeout: 15000 }).catch(() => {});
+  await p.click('[data-guide="phone"]'); await p.waitForTimeout(300);
+  const aim = async (alt, az) => { for (let k = 0; k < 25; k++) await p.evaluate(([alt, az]) => window.dispatchEvent(Object.assign(new Event('deviceorientationabsolute'), { alpha: (360 - az) % 360, beta: 90 + alt, gamma: 0, absolute: true })), [alt, az]); await p.waitForTimeout(150); return p.evaluate(() => document.querySelector('[data-guide="steer"]')?.textContent ?? ''); };
+  const tgt = await p.evaluate(() => { const t = document.querySelector('.scope-alt')?.textContent, a = document.querySelector('.scope-az')?.textContent; return [parseFloat(t), parseFloat(a)]; });
+  const off = await aim(tgt[0] - 10, tgt[1] - 30), on = await aim(tgt[0], tgt[1]);
+  check(/turn right 3\d°/.test(off) && /raise 1\d°/.test(off) && /On target/.test(on), `pointing the phone 30° left and 10° low: "${off.slice(0, 40)}"; on it: "${on.slice(0, 30)}"`);
+  // The sky view zoomed on NGC 891, with the circles.
+  await p.evaluate(() => window.atlas.tonight.go({ k: 'guide', id: 'NGC 891' }));
+  await p.waitForFunction(() => window.atlas.tonight.info.guide === 'NGC 891', null, { timeout: 15000 }).catch(() => {});
+  await p.click('[data-guide="sky"]');
+  await p.waitForFunction(() => window.atlas.sky.info.open, null, { timeout: 15000 }).catch(() => {});
+  await p.waitForTimeout(1200);
+  await p.click('[data-sky="circles"]'); await p.waitForTimeout(500);
+  const sk = await p.evaluate(() => ({ readout: document.querySelector('[data-sky="readout"]')?.textContent ?? '' }));
+  check(/RA 2h 2[23]m/.test(sk.readout) && /Dec \+42° /.test(sk.readout) && /[0-9.]+° across/.test(sk.readout), `the sky view on NGC 891: "${sk.readout}"`);
+  // "My sky": the sky view shows only the stars Madrid's lights let through, under their glow.
+  const lim0 = await p.evaluate(() => window.atlas.sky.info.limit);
+  await p.click('[data-sky="real"]'); await p.waitForTimeout(400);
+  const lim1 = await p.evaluate(() => window.atlas.sky.info.limit);
+  await p.click('[data-sky="real"]'); await p.waitForTimeout(200);
+  check(lim0 >= 6 && lim1 < lim0 - 2, `"My sky" in the sky view from Madrid's centre: stars to magnitude ${lim1} instead of ${lim0}`);
+  // A count of stars, at night: eight charts of a pattern high up, fewer stars to more; the pick kept for the place.
+  await p.clock.setFixedTime(new Date('2026-11-30T21:30:00Z'));
+  await p.evaluate(() => window.atlas.sky.close());
+  await p.evaluate((jd) => window.atlas.tonight.open({ lon: -3.7, lat: 40.42, label: 'Madrid', jd }, { k: 'sky' }), jd);
+  await p.waitForSelector('[data-sky="count-open"]', { timeout: 10000 }).catch(() => {});
+  await p.click('[data-sky="count-open"]');
+  await p.waitForFunction(() => document.querySelectorAll('.scope-countpick').length === 8, null, { timeout: 15000 }).catch(() => {});
+  await p.waitForTimeout(400);
+  const cnt = await p.evaluate(() => {
+    const ink = (c) => { const d = c.getContext('2d').getImageData(0, 0, c.width, c.height).data; let n = 0; for (let k = 0; k < d.length; k += 4) if (d[k] > 150 && d[k + 2] > 150) n++; return n; };
+    const cs = [...document.querySelectorAll('.scope-countchart')];
+    return { n: cs.length, first: cs[0] ? ink(cs[0]) : 0, last: cs[7] ? ink(cs[7]) : 0, text: document.querySelector('[data-sky="count"] p')?.textContent ?? '', tests: window.atlas.tonight.info.skyTest };
+  });
+  await p.click('[data-count="5"]'); await p.waitForTimeout(400);
+  const counted = await p.evaluate(() => ({ kind: window.atlas.tonight.info.sky, sqm: window.atlas.tonight.info.sqm, src: document.querySelector('[data-sky="source"]')?.textContent ?? '', skies: JSON.parse(localStorage.getItem('atlas-globe:telescope') || '{}').skies ?? [] }));
+  check(cnt.n === 8 && cnt.tests >= 1 && cnt.last > cnt.first * 1.5 && /^Away from lights, .* Find \S/.test(cnt.text) && counted.skies[0]?.how === 'stars' && /^Counted by you with the stars on /.test(counted.src) && counted.sqm > 18.5 && counted.sqm < 21,
+    `a star count: ${cnt.n} charts (${cnt.first} → ${cnt.last} lit pixels); "${cnt.text.slice(0, 90)}…"; stars to 5 there make the sky ${counted.sqm} here (${counted.kind})`);
+  await p.clock.resume().catch(() => {});
+  check(!sc.errors.length, `the telescope companion: no page errors${sc.errors.length ? ': ' + sc.errors.join(' | ') : ''}`);
+  await sc.ctx.close();
+  // In Spanish.
+  const es = await open({ ...tz, locale: 'es-MX' }, '#p=globe&l=political&c=-3.7,40.4,1.1&lang=es');
+  await es.page.evaluate((jd) => window.atlas.tonight.open({ lon: -3.7, lat: 40.42, label: 'Madrid', jd }, { k: 'guide', id: 'M57' }), jd);
+  await es.page.waitForFunction(() => window.atlas.tonight.info.guide === 'M57', null, { timeout: 15000 }).catch(() => {});
+  await es.page.waitForTimeout(800);
+  const esT = await es.page.evaluate(() => ({ title: document.querySelector('.sheet-title-text')?.textContent ?? '', name: document.querySelector('.scope-name')?.textContent ?? '', say: document.querySelector('.scope-say')?.textContent ?? '' }));
+  check(esT.title === 'Encuéntralo' && /Anillo/.test(esT.name) && /Mira hacia|horizonte/.test(esT.say), `in Spanish: "${esT.title}", ${esT.name}; "${esT.say}"`);
+  await es.page.evaluate(() => window.atlas.tonight.go({ k: 'sky' }));
+  await es.page.waitForTimeout(500);
+  const esS = await es.page.evaluate(() => ({ title: document.querySelector('.sheet-title-text')?.textContent ?? '', head: document.querySelector('.scope-skyhead')?.textContent ?? '', src: document.querySelector('[data-sky="source"]')?.textContent ?? '' }));
+  check(esS.title === 'Tu cielo' && /^Cielo de ciudad · Bortle \d/.test(esS.head) && /luces de Madrid/.test(esS.src), `Tu cielo: "${esS.head}"; ${esS.src}`);
+  check(!es.errors.length, `the telescope companion in Spanish: no page errors${es.errors.length ? ': ' + es.errors.join(' | ') : ''}`);
+  await es.ctx.close();
+}
+
 await browser.close();
 console.log(failures.length ? `\n${failures.length} check(s) failed` : '\nall checks passed');
 process.exit(failures.length ? 1 : 0);

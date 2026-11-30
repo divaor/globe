@@ -48,7 +48,7 @@ export interface Progress {
   };
   /** v0.29.0: things seen around the app (masterpieces opened, lives followed to the end) and done once (a trip across
    * three continents). */
-  seen: { works: string[]; lives: string[]; animals: string[]; plants: string[]; legacies?: string[]; deeptime?: string[] };
+  seen: { works: string[]; lives: string[]; animals: string[]; plants: string[]; legacies?: string[]; deeptime?: string[]; sky?: string[] };
   feats: string[];
   /** v0.34.0 Master the world: the best run of days the daily goal was reached, and countries relearned after they
    * were forgotten (the rest of its badges are feats: a continent's capitals, every capital, the look-alike flags...). */
@@ -62,7 +62,7 @@ export function progress(): Progress {
   if (cache) return cache;
   try { cache = { ...empty(), ...JSON.parse(localStorage.getItem(KEY) || '{}') }; } catch { cache = empty(); }
   cache!.play = { ...emptyPlay(), ...cache!.play };
-  cache!.seen = { works: cache!.seen?.works ?? [], lives: cache!.seen?.lives ?? [], animals: cache!.seen?.animals ?? [], plants: cache!.seen?.plants ?? [], legacies: cache!.seen?.legacies ?? [], deeptime: cache!.seen?.deeptime ?? [] };
+  cache!.seen = { works: cache!.seen?.works ?? [], lives: cache!.seen?.lives ?? [], animals: cache!.seen?.animals ?? [], plants: cache!.seen?.plants ?? [], legacies: cache!.seen?.legacies ?? [], deeptime: cache!.seen?.deeptime ?? [], sky: cache!.seen?.sky ?? [] };
   cache!.feats ??= [];
   return cache!;
 }
@@ -87,6 +87,8 @@ export interface Badge { id: string; icon: string; en: string; es: string; how: 
 const CITY_TOURS = TOURS.filter((x) => x.group === 'cities').map((x) => x.en);
 /** Border hop's knowledge rounds (play/route.ts RULES). */
 const KNOWLEDGE_ROUNDS = 8;
+/** Sightings in the observing log of a kind (v0.60.0). */
+const skySeen = (p: Progress, pre: string) => (p.seen.sky ?? []).filter((k) => k.startsWith(pre)).length;
 export const BADGES: Badge[] = [
   ...(Object.keys(SUBJECTS) as Subject[]).flatMap((s): Badge[] => {
     const S = SUBJECTS[s];
@@ -141,6 +143,20 @@ export const BADGES: Badge[] = [
   { id: 'app-timetraveller', icon: '⏳', en: 'Time traveller', es: 'Viajero del tiempo', how: { en: 'Watch Deep time’s whole story', es: 'Mira toda la historia del tiempo profundo' }, goal: 1, have: (p) => ((p.seen.deeptime ?? []).includes('story:life') ? 1 : 0) },
   { id: 'app-stardust', icon: '🌌', en: 'Stardust', es: 'Polvo de estrellas', how: { en: 'Watch the story of the universe from the Big Bang', es: 'Mira la historia del universo desde el Big Bang' }, goal: 1, have: (p) => ((p.seen.deeptime ?? []).some((k) => k === 'story:cosmos' || k === 'story:all') ? 1 : 0) },
   { id: 'app-witness', icon: '☄️', en: 'Witness', es: 'Testigo', how: { en: 'See the asteroid that ended the dinosaurs strike', es: 'Mira impactar el asteroide que acabó con los dinosaurios' }, goal: 1, have: (p) => ((p.seen.deeptime ?? []).includes('impact:chicxulub') ? 1 : 0) },
+  // v0.60.0 The telescope companion: sightings logged in the observing log ("o:<id>" an object, "m:31" Messier,
+  // "c:14" Caldwell, "t:galaxy:<id>" by kind).
+  { id: 'sky-first', icon: '🔭', en: 'First light', es: 'Primera luz', how: { en: 'Log your first sighting in the observing log', es: 'Anota tu primera observación en el registro' }, goal: 1, have: (p) => skySeen(p, 'o:') },
+  { id: 'sky-10', icon: '✨', en: 'Stargazer', es: 'Observador de estrellas', how: { en: 'Log 10 sky objects', es: 'Anota 10 objetos del cielo' }, goal: 10, have: (p) => skySeen(p, 'o:') },
+  { id: 'sky-50', icon: '🌠', en: 'Deep-sky hunter', es: 'Cazador de cielo profundo', how: { en: 'Log 50 sky objects', es: 'Anota 50 objetos del cielo' }, goal: 50, have: (p) => skySeen(p, 'o:') },
+  { id: 'sky-m10', icon: '🅼', en: 'Messier: ten', es: 'Messier: diez', how: { en: 'See 10 Messier objects', es: 'Observa 10 objetos Messier' }, goal: 10, have: (p) => skySeen(p, 'm:') },
+  { id: 'sky-m50', icon: '🏅', en: 'Messier: fifty', es: 'Messier: cincuenta', how: { en: 'See 50 Messier objects', es: 'Observa 50 objetos Messier' }, goal: 50, have: (p) => skySeen(p, 'm:') },
+  { id: 'sky-m110', icon: '🏆', en: 'The whole Messier catalogue', es: 'Todo el catálogo Messier', how: { en: 'See all 110 Messier objects', es: 'Observa los 110 objetos Messier' }, goal: 110, have: (p) => skySeen(p, 'm:') },
+  { id: 'sky-c25', icon: '🧭', en: 'Caldwell: twenty-five', es: 'Caldwell: veinticinco', how: { en: 'See 25 Caldwell objects', es: 'Observa 25 objetos Caldwell' }, goal: 25, have: (p) => skySeen(p, 'c:') },
+  { id: 'sky-c109', icon: '👑', en: 'The whole Caldwell catalogue', es: 'Todo el catálogo Caldwell', how: { en: 'See all 109 Caldwell objects', es: 'Observa los 109 objetos Caldwell' }, goal: 109, have: (p) => skySeen(p, 'c:') },
+  { id: 'sky-galaxies', icon: '🌌', en: 'Island universes', es: 'Universos isla', how: { en: 'See 10 galaxies', es: 'Observa 10 galaxias' }, goal: 10, have: (p) => skySeen(p, 't:galaxy:') },
+  { id: 'sky-planetary', icon: '💫', en: 'Dying stars', es: 'Estrellas moribundas', how: { en: 'See 5 planetary nebulae', es: 'Observa 5 nebulosas planetarias' }, goal: 5, have: (p) => skySeen(p, 't:planetary:') },
+  { id: 'sky-globular', icon: '🔆', en: 'Ancient suns', es: 'Soles antiguos', how: { en: 'See 5 globular clusters', es: 'Observa 5 cúmulos globulares' }, goal: 5, have: (p) => skySeen(p, 't:globular:') },
+  { id: 'sky-doubles', icon: '👀', en: 'Seeing double', es: 'Viendo doble', how: { en: 'Split 10 double stars', es: 'Separa 10 estrellas dobles' }, goal: 10, have: (p) => skySeen(p, 't:double:') },
   // v0.33.0: a dive below 6,000 m (Into the deep).
   { id: 'app-diver', icon: '🤿', en: 'Diver', es: 'Buzo', how: { en: 'Dive below 6,000 m', es: 'Bucea a más de 6 000 m' }, goal: 1, have: (p) => Number(p.feats.includes('dive-6000')) },
   // v0.34.0 Master the world.
@@ -281,7 +297,7 @@ export function recordGame(game: string, o: { score: number; stars: number; feat
   return award();
 }
 /** Something seen around the app (a masterpiece's card, a life to its end): counted once. */
-export function recordSeen(kind: 'works' | 'lives' | 'animals' | 'plants' | 'legacies' | 'deeptime', id: string): Badge[] {
+export function recordSeen(kind: 'works' | 'lives' | 'animals' | 'plants' | 'legacies' | 'deeptime' | 'sky', id: string): Badge[] {
   const s = progress().seen;
   const list = (s[kind] ??= []);
   if (list.includes(id)) return [];
