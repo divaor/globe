@@ -10,6 +10,19 @@ const SIDEREAL = 360.98564736629; // degrees of sidereal time a day
 const clamp = (x: number, a: number, b: number) => Math.max(a, Math.min(b, x));
 export const angleBetween = (a: V3, b: V3) => Math.acos(clamp(dot(a, b), -1, 1)) / RAD;
 
+const pad2 = (n: number) => String(n).padStart(2, '0');
+/** 18h 53m 35s */
+export function fmtRA(deg: number): string {
+  let s = Math.round(((((deg % 360) + 360) % 360) / 15) * 3600);
+  if (s >= 86400) s -= 86400;
+  return `${Math.floor(s / 3600)}h ${pad2(Math.floor((s % 3600) / 60))}m ${pad2(s % 60)}s`;
+}
+/** +33° 01′ 45″ */
+export function fmtDec(deg: number): string {
+  const s = Math.round(Math.abs(deg) * 3600);
+  return `${deg < 0 ? '−' : '+'}${Math.floor(s / 3600)}° ${pad2(Math.floor((s % 3600) / 60))}′ ${pad2(s % 60)}″`;
+}
+
 /** Right ascension (0–360) and declination of a unit vector, degrees. */
 export function raDec(v: V3): [number, number] {
   let ra = Math.atan2(v[1], v[0]) / RAD;
@@ -72,10 +85,12 @@ export function passage(v: V3, jd: number, lon: number, lat: number, h0 = -0.566
 /** Altitude and azimuth every `stepMin` minutes from jd0 to jd1: a pointing table. */
 export function track(v: V3, jd0: number, jd1: number, lon: number, lat: number, stepMin: number): { jd: number; alt: number; az: number }[] {
   const out: { jd: number; alt: number; az: number }[] = [];
-  const step = stepMin / 1440;
-  // Start on a round minute of the step.
-  const first = Math.ceil((jd0 - 0.5) * 1440 / stepMin) * stepMin / 1440 + 0.5;
-  for (let jd = first; jd <= jd1 + 1e-9 && out.length < 1500; jd += step) {
+  // On round minutes of the step (counted in whole minutes, so the clock never reads a minute early), a third of a
+  // second past to be safe from rounding.
+  const m0 = Math.ceil(((jd0 - 0.5) * 1440) / stepMin - 1e-6) * stepMin;
+  for (let k = 0; out.length < 1500; k++) {
+    const jd = (m0 + k * stepMin) / 1440 + 0.5 + 0.3 / 86400;
+    if (jd > jd1 + 1e-9) break;
     const p = pointing(v, jd, lon, lat);
     out.push({ jd, alt: p.alt, az: p.az });
   }

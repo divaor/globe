@@ -13,6 +13,10 @@ import type { Space } from '../space/space';
 import type { InfoRow } from '../layers/types';
 import type { Hit } from '../ui/search';
 import { appLocale, dataLang, wikiHref } from '../app/i18n';
+import { loadScope, loadFaint, nameOf, catalogueOf, sizeOf, type ScopeData, type Deep, type Faint } from './scope-data';
+import { myScope, telescope } from './scope-store';
+import { finderSpec, trueField, NELM, fmtRA, fmtDec } from './scope-astro';
+import { startAim, onAim } from './scope-point';
 
 type Frame = 'horizon' | 'celestial';
 interface Place { lon: number; lat: number; label: string }
@@ -65,7 +69,7 @@ export class Sky {
   private gl = SkyGL.get();
   private data: SkyData | null = null;
   private el: HTMLElement | null = null;
-  private ui: { canvas: HTMLCanvasElement; place: HTMLElement; time: HTMLElement; play: HTMLButtonElement; input: HTMLInputElement; speeds: HTMLElement; chips: HTMLElement; backBtn: HTMLElement } | null = null;
+  private ui: { canvas: HTMLCanvasElement; place: HTMLElement; time: HTMLElement; play: HTMLButtonElement; input: HTMLInputElement; speeds: HTMLElement; chips: HTMLElement; backBtn: HTMLElement; readout: HTMLElement } | null = null;
   /** Where the sky was opened from, to go back there (kept until the sky closes). */
   private back: SkyShow['back'] | null = null;
   private raf = 0;
@@ -82,7 +86,15 @@ export class Sky {
   private ra0 = 0; private dec0 = 0;
   private fov = 110;
   // What is drawn.
-  opts = { lines: true, bounds: false, names: true, mw: true, daylight: true, ground: true };
+  opts = { lines: true, bounds: false, names: true, mw: true, daylight: true, ground: true, circles: false };
+  /** The telescope companion's catalogue (v0.60.0): the deep-sky objects drawn when zoomed in, and the stars to
+   *  magnitude 8 below 25°; the phone steering the view. */
+  private deep: ScopeData | null = null;
+  private faint: Faint[] | null = null;
+  private faintLoading = false;
+  private cardIds: Set<string> | null = null;
+  private offAim: (() => void) | null = null;
+  private follow = false;
   bare = false;
   focus: string | null = null;
   private picked: Pick | null = null;
@@ -190,11 +202,33 @@ export class Sky {
     // At first look south (the zodiac from the north; the Southern Cross and the Magellanic Clouds from the south), high
     // enough that the horizon sits near the bottom of the view.
     else if (first && !s.target) { this.az = 180; this.alt = this.startAlt(); }
+    // The deep-sky catalogue: for a target that is not one of the cards (NGC 891), and for zooming in.
+    if (s.target && !this.resolve(d, s.target)) await this.loadDeep();
+    else void this.loadDeep();
     if (s.target) this.lookAt(s.target, !s.fov);
     // A target is ringed and named (not in a quiz, which hides the names).
     this.picked = s.target && !s.bare ? this.resolve(d, s.target) : null;
     this.renderFoot();
     this.dirty();
+  }
+
+  private async loadDeep(): Promise<void> {
+    if (this.deep) return;
+    try { this.deep = await loadScope(); this.cardIds = new Set(this.deep.sky.objects.map((o) => o.id)); this.dirty(); } catch { /* the cards only */ }
+  }
+
+  /** A deep-sky object as the sky view's cards know them (its own card where it has one). */
+  private asObject(o: Deep): SkyObject {
+    return o.card ?? { id: o.id, name: { en: nameOf(o), es: nameOf(o) }, type: o.t === 'double' ? 'star' : o.t, con: o.con, ra: o.ra, dec: o.dec, mag: o.mag, v: o.v };
+  }
+
+  /** Follow the phone (v0.60.0): the view turns as the phone's back turns. */
+  private async toggleFollow() {
+    if (this.follow) { this.offAim?.(); this.offAim = null; this.follow = false; this.renderFoot(); return; }
+    if (!(await startAim())) { this.shell.toast(L('This device can’t tell which way it points (or the permission was refused).', 'Este dispositivo no puede saber hacia dónde apunta (o se negó el permiso).'), 3500); return; }
+    this.follow = true; this.frame = 'horizon';
+    this.offAim = onAim((a) => { if (!this.follow) return; this.az = a.az; this.alt = Math.max(-30, Math.min(89.5, a.alt)); this.dirty(); });
+    this.renderFoot();
   }
 
   /** The altitude to look at so that the horizon is a little above the bottom of the view. */
@@ -226,6 +260,8 @@ export class Sky {
     here.addEventListener('click', () => this.locate());
     const speeds = h('div', { class: 'chip-row orr-speeds sky-speeds' });
     const chips = h('div', { class: 'chip-row sky-chips' });
+    // What the middle of the view points at (v0.60.0), with the telescope's circles on.
+    const readout = h('div', { class: 'sky-readout small', 'data-sky': 'readout', hidden: true });
     // Back to where the sky was opened from (an element's card in the periodic table).
     const backBtn = h('button', { type: 'button', class: 'pill sm sky-back', hidden: true });
     backBtn.addEventListener('click', () => this.back?.go());
@@ -233,10 +269,10 @@ export class Sky {
       h('div', { class: 'orr-head glass' }, backBtn, h('strong', null, `✨ ${L('The sky', 'El cielo')}`), h('div', { class: 'sky-where' }, place, time), close),
       h('div', { class: 'orr-foot glass' },
         h('div', { class: 'orr-row' }, play, input, now, here),
-        speeds, chips,
+        speeds, chips, readout,
         h('div', { class: 'muted small' }, L('Drag to look around · pinch or scroll to zoom · tap a star, a constellation or a planet.', 'Arrastra para mirar alrededor · pellizca o usa la rueda para acercar · toca una estrella, una constelación o un planeta.'))));
     this.el = el;
-    this.ui = { canvas, place, time, play, input, speeds, chips, backBtn };
+    this.ui = { canvas, place, time, play, input, speeds, chips, backBtn, readout };
     document.documentElement.classList.add('orrery-open');
     this.app.root.append(el);
     this.bind(canvas);
@@ -248,6 +284,7 @@ export class Sky {
     cancelAnimationFrame(this.raf); this.raf = 0;
     this.el.remove(); this.el = null; this.ui = null;
     this.playing = false; this.bare = false; this.focus = null;
+    this.offAim?.(); this.offAim = null; this.follow = false;
     this.info.open = false;
     document.documentElement.classList.remove('orrery-open');
     window.removeEventListener('keydown', this.onKey);
@@ -299,6 +336,12 @@ export class Sky {
     }
     opt('mw', L('Milky Way', 'Vía Láctea'));
     if (this.frame === 'horizon') { opt('ground', L('Ground', 'Suelo')); opt('daylight', L('Daylight', 'Luz del día')); }
+    if (!this.bare) {
+      opt('circles', L('Telescope circles', 'Círculos del telescopio'));
+      const f = h('button', { type: 'button', class: `chip${this.follow ? ' on' : ''}`, 'data-sky': 'follow' }, `📱 ${L('Follow my phone', 'Seguir mi teléfono')}`);
+      f.addEventListener('click', () => void this.toggleFollow());
+      ui.chips.append(f);
+    }
     // Tonight's sky (v0.49.0): the Moon and the planets from this place tonight, in words and pictures.
     if (this.space.openTonight && !this.back) {
       const b = h('button', { type: 'button', class: 'chip', 'data-sky': 'tonight' }, `🌙 ${L('Tonight’s sky', 'El cielo de esta noche')}`);
@@ -346,6 +389,8 @@ export class Sky {
     if (star) v = mul(g.P, star.v);
     const obj = !v ? d.objects.find((o) => o.id === target) : null;
     if (obj?.v) v = mul(g.P, obj.v);
+    const dp = !v ? this.deep?.byId.get(target) : null;
+    if (dp) { v = mul(g.P, dp.v); span = Math.max(1.2, ((dp.sz?.[0] ?? 6) / 60) * 3); }
     if (!v && target === 'moon') v = g.mo.eqDate;
     if (!v) v = g.ss.find((b) => b.id === target)?.eq ?? null;
     if (!v) return;
@@ -353,7 +398,7 @@ export class Sky {
       const [alt, az] = altAz(v, g.hz);
       this.az = az; this.alt = Math.max(-5, Math.min(85, alt));
     } else { const [a, dd] = radec(mul(g.Pt, v)); this.ra0 = a; this.dec0 = dd; }
-    if (fit) this.fov = Math.max(30, Math.min(120, span ? span * 1.6 : 50));
+    if (fit) this.fov = dp ? Math.max(1.5, Math.min(30, span * 2)) : Math.max(30, Math.min(120, span ? span * 1.6 : 50));
   }
 
   // ---- drawing ----------------------------------------------------------------------------------------
@@ -397,7 +442,8 @@ export class Sky {
     gl.render({
       w: W, h: H, dpr, proj: 'stereo', scale: S, cx, cy, right: g.r, up: g.u, fwd: g.f, prec: g.P,
       zenith: this.frame === 'horizon' && (ground || this.opts.daylight) ? g.hz.zenith : null, sun: g.sun, sunAlt,
-      mw: this.opts.mw ? 0.9 : 0, stars: 1, magLimit,
+      // (The Milky Way's picture fades when zoomed in: below 10° its pixels would show.)
+      mw: this.opts.mw ? 0.9 * Math.min(1, Math.max(0, (this.fov - 4) / 8)) : 0, stars: 1, magLimit,
     });
     ctx.setTransform(1, 0, 0, 1, 0, 0);
     ctx.drawImage(gl.canvas, 0, 0);
@@ -506,6 +552,53 @@ export class Sky {
       if (this.opts.names && !this.bare && (o.famous || this.fov < 30 || isPick)) label(tr(o.name), p![0] + (isPick ? 14 : 7), p![1], isPick ? '700 12px system-ui, sans-serif' : '500 11px system-ui, sans-serif', isPick ? '#ffd479' : t.color, 'left', isPick);
       spots.push({ pick: { kind: 'object', obj: o }, x: p![0], y: p![1], r: 12 });
     }
+    // Zoomed in (v0.60.0): the stars to magnitude 8, and the whole deep-sky catalogue with its shapes.
+    if (this.fov < 25 && !this.faint && !this.faintLoading) { this.faintLoading = true; void loadFaint().then((f) => { this.faint = f; this.dirty(); }).catch(() => { this.faintLoading = false; }); }
+    const cosView = Math.cos(Math.min(85, this.fov * 0.75) * RAD);
+    if (this.fov < 25 && this.faint) {
+      const lim = Math.min(8, 6.5 + (25 - this.fov) / 8);
+      ctx.fillStyle = `rgba(225,232,255,${0.9 * fade + 0.1})`;
+      for (const st of this.faint) {
+        if (st.mag > lim) continue;
+        const w = P8(st.v);
+        if (dot(w, g.f) < cosView || !up(w)) continue;
+        const p = P(w);
+        if (!onScreen(p, 2)) continue;
+        ctx.globalAlpha = Math.max(0.35, Math.min(1, 1.6 - (st.mag - 6.5) * 0.45));
+        ctx.beginPath(); ctx.arc(p![0], p![1], Math.max(0.6, 1.5 - (st.mag - 6.5) * 0.45), 0, Math.PI * 2); ctx.fill();
+      }
+      ctx.globalAlpha = 1;
+    }
+    if (this.deep && this.fov < 40 && !this.bare) {
+      const magLim = 7 + ((40 - this.fov) / 40) * 6;
+      const kpx = RAD * S; // pixels per radian near the middle
+      for (const o of this.deep.deep) {
+        if (o.t === 'double' || (o.ref && this.cardIds?.has(o.ref))) continue;
+        if (o.mag != null ? o.mag > magLim && !o.m && !o.c : this.fov > 15 && !o.c) continue;
+        const w = P8(o.v);
+        if (dot(w, g.f) < cosView || !up(w)) continue;
+        const p = P(w);
+        if (!onScreen(p, 30)) continue;
+        const t = OBJECT_TYPES[o.t] ?? OBJECT_TYPES.other;
+        const a = ((o.sz?.[0] ?? 0) / 120) * kpx, b = ((o.sz?.[1] ?? o.sz?.[0] ?? 0) / 120) * kpx;
+        ctx.strokeStyle = t.color; ctx.globalAlpha = 0.8 * fade + 0.2; ctx.lineWidth = 1.1;
+        ctx.beginPath();
+        if (a > 5) {
+          // The long axis at its position angle: from the sky's north (of the day) toward the east.
+          const n: V3 = norm([-w[2] * w[0], -w[2] * w[1], 1 - w[2] * w[2]]);
+          const q = P([w[0] + n[0] * 0.001, w[1] + n[1] * 0.001, w[2] + n[2] * 0.001]);
+          const e = cross(n, w);
+          const qe = P([w[0] + e[0] * 0.001, w[1] + e[1] * 0.001, w[2] + e[2] * 0.001]);
+          const nAng = q ? Math.atan2(q[1] - p![1], q[0] - p![0]) : -Math.PI / 2;
+          const eAng = qe ? Math.atan2(qe[1] - p![1], qe[0] - p![0]) : 0;
+          const turn = ((eAng - nAng + 3 * Math.PI) % (2 * Math.PI)) - Math.PI > 0 ? 1 : -1;
+          ctx.ellipse(p![0], p![1], Math.max(b, 1.5), a, nAng + Math.PI / 2 + turn * ((o.sz?.[2] ?? 0) * RAD), 0, Math.PI * 2);
+        } else ctx.arc(p![0], p![1], 3.5, 0, Math.PI * 2);
+        ctx.stroke(); ctx.globalAlpha = 1;
+        if (this.opts.names && (this.fov < 12 || o.m || o.c)) label(o.m ? `M${o.m}` : o.c ? `C${o.c}` : o.n ? nameOf(o) : o.id, p![0] + Math.max(a * 0.7, 5) + 3, p![1], '500 10.5px system-ui, sans-serif', t.color);
+        spots.push({ pick: { kind: 'object', obj: this.asObject(o) }, x: p![0], y: p![1], r: Math.max(10, Math.min(30, a)) });
+      }
+    }
     // Stars: names of the bright ones, and spots to tap.
     let shown = 0;
     const named = this.fov < 40 ? 3.6 : this.fov < 70 ? 2.6 : 1.9;
@@ -545,6 +638,32 @@ export class Sky {
         const p = P(v);
         if (onScreen(p, -12)) label(tr(n), p![0], p![1] + 12, k % 2 ? '600 11px system-ui, sans-serif' : '800 14px system-ui, sans-serif', k % 2 ? 'rgba(220,230,250,0.7)' : '#ffd479', 'center', true);
       });
+    }
+    // The telescope's circles in the middle (a Telrad's rings, the finder's field, each eyepiece's), and what the middle
+    // points at.
+    if (this.opts.circles && !this.bare) {
+      const sc = myScope(), fs = finderSpec(sc.finder, NELM[sc.sky]);
+      const rings: { r: number; label: string; color: string; dash?: number[] }[] = [];
+      for (const r of fs.rings ?? []) rings.push({ r, label: `${r}°`, color: 'rgba(255,110,90,0.75)' });
+      if (!fs.rings && sc.finder !== 'none') rings.push({ r: fs.field, label: L('finder', 'buscador'), color: 'rgba(180,220,255,0.7)', dash: [6, 5] });
+      if (sc.optics !== 'eye') for (const e of sc.eyepieces.slice(0, 4)) rings.push({ r: trueField(sc, e), label: sc.optics === 'binoculars' ? `${e.f}×` : `${e.f} mm`, color: 'rgba(255,214,121,0.8)' });
+      for (const k of rings) {
+        const rad = 2 * Math.tan((k.r / 2) * RAD / 2) * S;
+        if (rad < 4 || rad > Math.max(W, H)) continue;
+        ctx.strokeStyle = k.color; ctx.lineWidth = 1.2; ctx.setLineDash(k.dash ?? []);
+        ctx.beginPath(); ctx.arc(cx, cy, rad, 0, Math.PI * 2); ctx.stroke(); ctx.setLineDash([]);
+        label(k.label, cx, cy - rad - 7, '600 10px system-ui, sans-serif', k.color, 'center', true);
+      }
+      ctx.strokeStyle = 'rgba(255,120,100,0.85)'; ctx.lineWidth = 1;
+      ctx.beginPath(); ctx.moveTo(cx - 8, cy); ctx.lineTo(cx - 3, cy); ctx.moveTo(cx + 3, cy); ctx.lineTo(cx + 8, cy); ctx.moveTo(cx, cy - 8); ctx.lineTo(cx, cy - 3); ctx.moveTo(cx, cy + 3); ctx.lineTo(cx, cy + 8); ctx.stroke();
+    }
+    if (ui.readout) {
+      ui.readout.hidden = !this.opts.circles || this.bare;
+      if (!ui.readout.hidden) {
+        const [ra, de] = radec(mul(g.Pt, g.f));
+        const [alt, az] = altAz(g.f, g.hz);
+        ui.readout.textContent = `${L('Middle', 'Centro')}: ${this.frame === 'horizon' ? `${num(alt, 1)}° · ${L('azimuth', 'azimut')} ${num(az, 1)}° · ` : ''}RA ${fmtRA(ra)} · Dec ${fmtDec(de)} · ${L('{0}° across', '{0}° de ancho', num(this.fov, this.fov < 5 ? 1 : 0))}`;
+      }
     }
     // The picked thing.
     if (this.picked) {
@@ -604,9 +723,9 @@ export class Sky {
     canvas.addEventListener('pointermove', (e) => {
       const p = pts.get(e.pointerId);
       if (!p) return;
-      if (pts.size === 1) this.dragBy(e.clientX - p.x, e.clientY - p.y);
+      if (pts.size === 1) { if (this.follow && Math.hypot(e.clientX - p.x0, e.clientY - p.y0) > 12) void this.toggleFollow(); this.dragBy(e.clientX - p.x, e.clientY - p.y); }
       p.x = e.clientX; p.y = e.clientY;
-      if (pts.size === 2 && pinch0 > 0) { const [a, b] = [...pts.values()]; this.fov = Math.max(8, Math.min(160, (fov0 * pinch0) / Math.max(1, Math.hypot(a.x - b.x, a.y - b.y)))); }
+      if (pts.size === 2 && pinch0 > 0) { const [a, b] = [...pts.values()]; this.fov = Math.max(0.5, Math.min(160, (fov0 * pinch0) / Math.max(1, Math.hypot(a.x - b.x, a.y - b.y)))); }
       this.dirty();
     });
     const upEv = (e: PointerEvent) => {
@@ -619,7 +738,7 @@ export class Sky {
     };
     canvas.addEventListener('pointerup', upEv);
     canvas.addEventListener('pointercancel', upEv);
-    canvas.addEventListener('wheel', (e) => { e.preventDefault(); this.fov = Math.max(8, Math.min(160, this.fov * Math.exp(e.deltaY * 0.0012))); this.dirty(); }, { passive: false });
+    canvas.addEventListener('wheel', (e) => { e.preventDefault(); this.fov = Math.max(0.5, Math.min(160, this.fov * Math.exp(e.deltaY * 0.0012))); this.dirty(); }, { passive: false });
     canvas.addEventListener('dblclick', () => { this.fov = innerWidth < 600 ? 95 : 110; this.dirty(); });
     new ResizeObserver(() => this.dirty()).observe(canvas);
   }
@@ -718,7 +837,18 @@ export class Sky {
       if (ob.ly) rows.push({ icon: '📏', label: L('Distance', 'Distancia'), value: `${num(ob.ly >= 1e6 ? ob.ly / 1e6 : ob.ly, ob.ly >= 1e6 ? 1 : 0)} ${ob.ly >= 1e6 ? L('million light-years', 'millones de años luz') : L('light-years', 'años luz')}` });
       if (ob.size) rows.push({ icon: '↔️', label: L('Size', 'Tamaño'), value: tr(ob.size) });
       if (con) rows.push({ icon: '✳️', label: L('Constellation', 'Constelación'), value: tr(con.name) });
-      if (/^M\d+$/.test(ob.id)) rows.push({ icon: '🏷️', label: L('Catalogue', 'Catálogo'), value: `Messier ${ob.id.slice(1)}` });
+      const dp = this.deep?.byId.get(ob.id) ?? this.deep?.deep.find((x) => x.ref === ob.id);
+      if (dp) {
+        const cat = catalogueOf(dp);
+        if (cat) rows.push({ icon: '🏷️', label: L('Catalogue', 'Catálogo'), value: cat });
+        if (dp.mag != null) rows.push({ icon: '✨', label: L('Brightness', 'Brillo'), value: `${L('magnitude', 'magnitud')} ${num(dp.mag, 1)}` });
+        if (!ob.size && dp.sz) rows.push({ icon: '↔️', label: L('Size on the sky', 'Tamaño en el cielo'), value: sizeOf(dp) });
+      } else if (/^M\d+$/.test(ob.id)) rows.push({ icon: '🏷️', label: L('Catalogue', 'Catálogo'), value: `Messier ${ob.id.slice(1)}` });
+      // The telescope companion: how to find it from here tonight.
+      if (dp && !o.galaxy && window.atlas?.tonight) {
+        const pl = this.place, jd = this.jd;
+        links.push({ label: `🔭 ${L('Find it with a telescope', 'Encuéntralo con un telescopio')}`, onClick: () => { this.close(); void window.atlas!.tonight.open({ lon: pl.lon, lat: pl.lat, label: pl.label || undefined, jd }, { k: 'guide', id: dp.id }); } });
+      }
       toSky(ob.id);
       if (!o.galaxy && this.space.openGalaxy && ob.ly && ob.ly < 4e6) links.push({ label: L('Where in the galaxy', 'Dónde está en la galaxia'), onClick: () => this.space.openGalaxy!(ob.id) });
       wiki(ob.wiki);
@@ -791,7 +921,8 @@ export class Sky {
   private resolve(d: SkyData, target: string): Pick | null {
     const con = d.cons.find((c) => c.id === target);
     const star = /^\d+$/.test(target) ? d.byHip.get(Number(target)) : undefined;
-    const obj = d.objects.find((x) => x.id === target);
+    const dp = this.deep?.byId.get(target);
+    const obj = d.objects.find((x) => x.id === target) ?? (dp ? this.asObject(dp) : undefined);
     return con ? { kind: 'con', con } : star ? { kind: 'star', star } : obj ? { kind: 'object', obj } : ['moon', 'sun', ...Object.keys(PLANET_LOOK)].includes(target) ? { kind: 'body', id: target } : null;
   }
 

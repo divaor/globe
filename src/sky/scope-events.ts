@@ -163,7 +163,7 @@ export function skyEvents(jd0: number, days: number, lon: number, lat: number, s
   // The meteor showers' peaks: the radiant's height in the dark hours of that night, and the Moon's light.
   for (const s of showers) {
     let t: number;
-    try { t = toJd(AE.SearchSunLongitude(s.peakSL, fromJd(jd0 - 1), 370)); } catch { continue; }
+    try { const at = AE.SearchSunLongitude(s.peakSL, fromJd(jd0 - 1), 370); if (!at) continue; t = toJd(at); } catch { continue; }
     if (t > jd1) continue;
     const best = bestNear(t, obs, (x) => altAt(null, x, obs, [s.ra / 15, s.dec]), 0.6, 10, -12);
     const lit = AE.Illumination(AE.Body.Moon, fromJd(best?.jd ?? t)).phase_fraction;

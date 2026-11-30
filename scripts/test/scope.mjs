@@ -55,7 +55,7 @@ for (const t of ['2026-12-01T18:00Z', '2027-06-15T23:30Z']) {
   check(high.rise > ps.rise && high.set < ps.set, `  above 30° from ${iso(high.rise)} to ${iso(high.set)}`);
   const tab = S.track(V, t0, t0 + 0.25, lon, lat, 15);
   check(tab.length === 24 || tab.length === 25, `a pointing table every 15 minutes for 6 hours: ${tab.length} rows`);
-  check(tab.every((r) => near((((r.jd - 0.5) * 1440) % 15 + 15) % 15, 0, 1e-4) || near((((r.jd - 0.5) * 1440) % 15 + 15) % 15, 15, 1e-4)), '  each row on a round quarter hour');
+  check(tab.every((r) => near((((r.jd - 0.5) * 1440) % 15 + 15) % 15, 0, 0.01)) && tab.every((r) => new Date((r.jd - 2440587.5) * 86400000).getUTCMinutes() % 15 === 0), '  each row on a round quarter hour (never a minute early on the clock)');
 }
 check(near(S.refraction(0) * 60, 29, 2) && near(S.refraction(45) * 60, 1, 0.1) && S.refraction(-3) === 0, `the air lifts a star on the horizon ${(S.refraction(0) * 60).toFixed(1)}′ and at 45° ${(S.refraction(45) * 60).toFixed(2)}′`);
 

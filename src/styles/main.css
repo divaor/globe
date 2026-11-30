@@ -1140,6 +1140,7 @@ html.has-game .chips, html.has-game .legend { display: none; }
 .sky-chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
 .sky-chips::-webkit-scrollbar { display: none; }
 .sky-chips .chip { flex: none; }
+.sky-readout { font-variant-numeric: tabular-nums; font-weight: var(--fw-semi); color: var(--text); }
 .sky-input { min-width: 0; }
 @media (max-width: 520px) { .sky .orr-foot .muted.small { display: none; } }
 /* Where the elements come from (sky/elements.ts): the periodic table, each square filled by origin. */
@@ -1766,6 +1767,95 @@ html.dt-cosmos .brand-name { color: #f2f5fa; text-shadow: 0 1px 6px rgba(0,0,0,.
 .tonight .tn-legend i.day { background: #8fc0ec; } .tonight .tn-legend i.tw { background: #5a6fae; }
 .tonight .tn-legend i.night { background: #0a0e25; box-shadow: inset 0 0 0 1px var(--line); } .tonight .tn-legend i.moon { background: #ebebe1; }
 .tonight .tn-foot { margin-top: 8px; }
+
+/* The telescope companion (v0.60.0): tools, the deep-sky list, the Find it guide, My telescope, the log, events, the
+   Moon's terminator, the forecast; and night-vision red light over the whole screen. */
+.tonight .scope-tools { flex-wrap: wrap; }
+.tonight .scope-back { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.tonight .scope-searchrow { display: flex; align-items: center; gap: 6px; padding: 0 10px; border-radius: var(--r-md); border: 1px solid var(--line); background: var(--chip); }
+.tonight .scope-search { flex: 1; min-width: 0; min-height: 40px; border: 0; background: none; color: var(--text); font: inherit; font-size: var(--fs-md); }
+.tonight .scope-search:focus { outline: none; }
+.tonight .scope-list { display: flex; flex-direction: column; gap: 8px; }
+.tonight .scope-types, .tonight .scope-using { flex-wrap: wrap; }
+.tonight .scope-row { display: flex; align-items: center; cursor: pointer; }
+.tonight .scope-row .mode-text { flex: 1; min-width: 0; }
+.tonight .scope-cat { font-size: var(--fs-xs); font-weight: var(--fw-medium); }
+.tonight .scope-when { color: var(--accent); }
+.tonight .scope-star { flex: none; }
+.tonight .scope-star.on { color: #ffc94a; }
+.tonight .scope-seen { margin-left: 6px; color: #52c487; font-weight: var(--fw-bold); }
+.tonight .scope-reach.r-easy { background: rgba(82, 196, 135, .2); }
+.tonight .scope-reach.r-fair { background: rgba(255, 201, 74, .2); }
+.tonight .scope-reach.r-hard { background: rgba(255, 140, 70, .22); }
+.tonight .scope-reach.r-beyond { background: rgba(230, 80, 80, .2); }
+.tonight .scope-head { display: flex; gap: var(--sp-3); align-items: center; }
+.tonight .scope-icon { font-size: var(--icon-xl); flex: none; }
+.tonight .scope-name { margin: 0; font-size: var(--fs-xl); }
+.tonight .scope-cat:not(span) { font-weight: var(--fw-semi); color: var(--muted); }
+.tonight .scope-saw { display: flex; flex-direction: column; gap: 6px; padding: 10px; border-radius: var(--r-md); border: 1px solid var(--line); background: var(--chip); }
+.tonight .scope-notes { font: inherit; font-size: var(--fs-md); color: var(--text); background: var(--bg); border: 1px solid var(--line); border-radius: var(--r-sm); padding: 8px; resize: vertical; }
+.tonight .scope-live { padding: 10px 12px; border-radius: var(--r-md); border: 1px solid var(--line-strong); background: var(--chip); display: flex; flex-direction: column; gap: 4px; }
+.tonight .scope-big { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 8px; }
+.tonight .scope-alt, .tonight .scope-az { font-size: var(--fs-2xl); font-weight: var(--fw-bold); font-variant-numeric: tabular-nums; }
+.tonight .scope-az { margin-left: 10px; }
+.tonight .scope-say { font-weight: var(--fw-semi); }
+.tonight .scope-coords { display: flex; flex-direction: column; gap: 2px; font-variant-numeric: tabular-nums; }
+.tonight .scope-steps { margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 6px; }
+.tonight .scope-chart-tabs { flex-wrap: wrap; margin-top: 6px; }
+.tonight .scope-chart, .tonight .scope-altcurve, .tonight .scope-moonmap { display: block; border-radius: var(--r-md); max-width: 100%; }
+.tonight .scope-view p { margin: 0 0 6px; }
+.tonight .scope-table { max-height: 260px; overflow-y: auto; border: 1px solid var(--line); border-radius: var(--r-sm); font-variant-numeric: tabular-nums; }
+.tonight .scope-tr { display: grid; grid-template-columns: 1.1fr 1fr 1fr 1.3fr; gap: 6px; padding: 4px 8px; font-size: var(--fs-sm); }
+.tonight .scope-tr:nth-child(even) { background: var(--chip); }
+.tonight .scope-th { position: sticky; top: 0; background: var(--glass-strong); font-weight: var(--fw-semi); }
+.tonight .scope-tr.below { opacity: .55; }
+.tonight .scope-tr.now { background: var(--chip-on); font-weight: var(--fw-bold); }
+.tonight .scope-phone { padding: 10px; border-radius: var(--r-md); border: 1px solid var(--line); background: var(--chip); }
+.tonight .scope-steerbox { display: flex; align-items: center; gap: 12px; }
+.tonight .scope-arrow { flex: none; }
+.tonight .scope-steer { font-size: var(--fs-lg); }
+.tonight .scope-gear { display: flex; flex-direction: column; gap: 10px; }
+.tonight .scope-form { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.tonight .scope-field { display: flex; flex-direction: column; gap: 3px; font-size: var(--fs-sm); color: var(--muted); }
+.tonight .scope-field.wide { grid-column: 1 / -1; }
+.tonight .scope-select, .tonight .scope-num { font: inherit; font-size: var(--fs-md); color: var(--text); background: var(--chip); border: 1px solid var(--line); border-radius: var(--r-sm); padding: 6px 8px; min-height: 40px; max-width: 100%; }
+.tonight .scope-num { width: 6.5em; }
+.tonight .scope-unit { display: inline-flex; align-items: center; gap: 6px; color: var(--text); }
+.tonight .scope-check { grid-column: 1 / -1; display: flex; gap: 8px; align-items: center; font-size: var(--fs-sm); }
+.tonight .scope-eps { display: flex; flex-direction: column; gap: 6px; }
+.tonight .scope-ep { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 8px; padding: 8px; border-radius: var(--r-sm); border: 1px solid var(--line); }
+.tonight .scope-ep-out { flex: 1 1 100%; font-size: var(--fs-sm); color: var(--accent); }
+.tonight .scope-facts p { margin: 0 0 4px; font-size: var(--fs-sm); }
+.tonight .scope-plan { margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 4px; }
+.tonight .linkish { border: 0; background: none; padding: 0; color: var(--accent); font: inherit; cursor: pointer; text-align: left; }
+.tonight .scope-prog { display: grid; grid-template-columns: 9em 1fr auto; align-items: center; gap: 8px; margin: 4px 0; font-size: var(--fs-sm); }
+.tonight .scope-bar { height: 8px; border-radius: var(--r-pill); background: var(--chip); overflow: hidden; }
+.tonight .scope-bar i { display: block; height: 100%; background: var(--accent-grad); }
+.tonight .scope-badges { display: flex; flex-wrap: wrap; gap: 6px; }
+.tonight .scope-badge { font-size: var(--fs-xs); padding: 3px 8px; border-radius: var(--r-pill); border: 1px solid var(--line); opacity: .55; }
+.tonight .scope-badge.on { opacity: 1; background: var(--chip-on); border-color: var(--accent); }
+.tonight .scope-entry { position: relative; padding: 8px 40px 8px 10px; border-radius: var(--r-sm); border: 1px solid var(--line); margin: 4px 0; }
+.tonight .scope-entry .icon-btn { position: absolute; top: 4px; right: 4px; }
+.tonight .scope-stars { color: #ffc94a; }
+.tonight .scope-events { display: flex; flex-direction: column; gap: 6px; }
+.tonight .scope-event { display: flex; gap: 10px; align-items: flex-start; padding: 8px 10px; border-radius: var(--r-md); border: 1px solid var(--line); background: var(--chip); }
+.tonight .scope-event.off { opacity: .6; }
+.tonight .scope-event-icon { font-size: var(--icon-md); flex: none; line-height: 1.2; }
+.tonight .scope-event-text { flex: 1; min-width: 0; }
+.tonight .scope-term { display: flex; flex-direction: column; gap: 6px; }
+.tonight .scope-features { margin: 0; padding-left: 18px; columns: 2; column-gap: 18px; }
+.tonight .scope-fc { display: flex; gap: 2px; align-items: flex-end; overflow-x: auto; padding-bottom: 4px; }
+.tonight .scope-fc-h { flex: 1 0 26px; display: flex; flex-direction: column; align-items: center; gap: 3px; font-size: var(--fs-xs); }
+.tonight .scope-fc-bar { width: 100%; height: 40px; display: flex; align-items: flex-end; background: rgba(82, 160, 255, .08); border-radius: var(--r-xs); overflow: hidden; }
+.tonight .scope-fc-bar i { display: block; width: 100%; background: #9aa8bf; }
+.tonight .scope-fc-dot { width: 9px; height: 9px; border-radius: var(--r-pill); }
+.tonight .scope-fc-dot.s0 { background: #e05a5a; } .tonight .scope-fc-dot.s1 { background: #ffc94a; } .tonight .scope-fc-dot.s2 { background: #52c487; }
+.tonight .scope-fc-legend { display: flex; gap: 12px; flex-wrap: wrap; }
+@media (max-width: 420px) { .tonight .scope-form { grid-template-columns: 1fr; } .tonight .scope-features { columns: 1; } }
+/* Night-vision red light: everything grey, then only its red kept, dimmed; the eyes stay used to the dark. */
+#red-light { position: fixed; inset: 0; z-index: 2147483000; pointer-events: none; -webkit-backdrop-filter: grayscale(1) brightness(.8); backdrop-filter: grayscale(1) brightness(.8); }
+#red-light > div { position: absolute; inset: 0; background: #d40000; mix-blend-mode: multiply; }
+#red-light[hidden] { display: none; }
 
 /* Add-ons (v0.58.0): the Custom mark on everything a pack adds, and the add-ons panel. */
 .custom-tag { display: inline-block; font-size: var(--fs-xs); font-weight: 800; letter-spacing: .04em; text-transform: uppercase; padding: 1px 6px; border-radius: var(--r-sm); background: rgba(190, 75, 219, .16); color: #be4bdb; border: 1px solid rgba(190, 75, 219, .45); vertical-align: 1px; line-height: 1.4; white-space: nowrap; }
