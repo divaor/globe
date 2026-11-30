@@ -7,11 +7,11 @@
 //   public/data/sky/doubles.json  showpiece double stars (researched: _doubles.json)
 //   public/data/sky/showers.json  the meteor showers (researched: _showers.json)
 // Sources: OpenNGC (Mattia Verga, CC BY-SA 4.0: NGC.csv and addendum.csv), d3-celestial (Olaf Frohn, BSD 3-clause:
-// stars.8.json, from XHIP), the common names' translations from Wikidata (CC0) through QLever, kept in _dsonames.json.
+// stars.8.json, from XHIP), the common names in Spanish written for the app (_dsonames.json; Portuguese, French and
+// German in i18n/data-<lang>.json).
 //
-//   NODE_USE_ENV_PROXY=1 node scripts/data/sky/build-deepsky.mjs <folder with NGC.csv, addendum.csv, stars.8.json> [--names]
+//   node scripts/data/sky/build-deepsky.mjs <folder with NGC.csv, addendum.csv, stars.8.json>
 //   node scripts/data/sky/build-deepsky.mjs --check     (validate the researched files and the outputs; no sources needed)
-// --names asks QLever for the common names' translations again (else _dsonames.json is used as it is).
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -100,21 +100,26 @@ for (const o of RO) {
 
 /** OpenNGC's common names as people write them: Greek letters, no leading "the", one capital style; a few that are not
  *  names to show (a catalogue's label, a part of something else) are left out. */
-const GREEK = { alf: 'α', bet: 'β', gam: 'γ', del: 'δ', eps: 'ε', zet: 'ζ', eta: 'η', the: 'θ', iot: 'ι', kap: 'κ', lam: 'λ', mu: 'μ', nu: 'ν', xi: 'ξ', omi: 'ο', pi: 'π', rho: 'ρ', sig: 'σ', tau: 'τ', ups: 'υ', phi: 'φ', chi: 'χ', psi: 'ψ', ome: 'ω' };
+const GREEK = { alf: 'α', bet: 'β', gam: 'γ', del: 'δ', eps: 'ε', zet: 'ζ', eta: 'η', tet: 'θ', iot: 'ι', kap: 'κ', lam: 'λ', mu: 'μ', nu: 'ν', xi: 'ξ', omi: 'ο', pi: 'π', rho: 'ρ', sig: 'σ', tau: 'τ', ups: 'υ', phi: 'φ', chi: 'χ', psi: 'ψ', ome: 'ω' };
 const DROP = new Set(['Browning', 'Gem A', 'Fornax B', 'Rosette B', 'Lower Sword', 'Upper Sword', 'Coalsack Cluster', 'Fornax Dwarf Cluster 3', 'Fourcade-Figueroa', 'Orion B']);
 function cleanName(n) {
   if (!n || DROP.has(n)) return '';
-  n = n.replace(/^(alf|bet|gam|del|eps|zet|eta|the|iot|kap|lam|mu|nu|xi|omi|pi|rho|sig|tau|ups|phi|chi|psi|ome) /, (_, g) => `${GREEK[g]} `);
-  n = n.replace(/^the /, '').replace(/ nebula$/, ' Nebula');
-  if (n === 'Guitar') n = 'Guitar Nebula';
+  // "the Running Man Nebula" (OpenNGC writes theta "tet", so "the" is only ever the article).
+  n = n.replace(/^the /, '').replace(/ nebula$/, ' Nebula').replace(/'/g, '’');
+  n = n.replace(/^(alf|bet|gam|del|eps|zet|eta|tet|iot|kap|lam|mu|nu|xi|omi|pi|rho|sig|tau|ups|phi|chi|psi|ome) /, (_, g) => `${GREEK[g]} `);
+  // NGC 3561, the Guitar, is a pair of galaxies (not the pulsar's Guitar Nebula).
+  if (n === 'Guitar') n = 'The Guitar';
   if (n === 'Eyes') n = 'The Eyes';
-  return n[0].toUpperCase() + n.slice(1);
+  // A Greek letter stays small (λ Cen Nebula); a word gets its capital.
+  return /^[a-z]/.test(n) ? n[0].toUpperCase() + n.slice(1) : n;
 }
 
 /** Caldwell objects whose card goes by another name, and the Double Cluster (OpenNGC: an association) as the pair of
  *  open clusters it is. */
 const ALIAS = { C14: 'NGC 869' };
 const RETYPE = { C14: ['open', 'double'] };
+
+const cardByName = new Map(RO.map((o) => [o.name.en.toLowerCase(), o]));
 
 let objects = [];
 if (!check) {
@@ -151,7 +156,12 @@ if (!check) {
     if (!keep) continue;
     const desig = /^(NGC|IC)\d/.test(r.Name) ? desigOf(r.Name) : r.NGC ? `NGC ${Number(r.NGC)}` : r.IC ? `IC ${Number(r.IC)}` : desigOf(r.Name);
     const id = m != null ? `M${m}` : /^(NGC|IC)\d/.test(r.Name) ? desig : c != null ? `C${c}` : desig;
-    const card = (m != null ? cardBy.get(`M${m}`) : null) ?? cardBy.get(id) ?? cardBy.get(desig) ?? (c != null ? cardBy.get(ALIAS[`C${c}`] ?? `C${c}`) : null);
+    // A card by any of its numbers, or by its name when OpenNGC lists it under another number (the Large Magellanic
+    // Cloud, the Eagle Nebula's gas as IC 4703) close by.
+    const byName = common ? cardByName.get(common.toLowerCase()) : undefined;
+    const ra0 = hms(r.RA), de0 = dms(r.Dec);
+    const near = byName && Math.acos(Math.min(1, Math.sin(de0 * Math.PI / 180) * Math.sin(byName.dec * Math.PI / 180) + Math.cos(de0 * Math.PI / 180) * Math.cos(byName.dec * Math.PI / 180) * Math.cos((ra0 - byName.ra) * Math.PI / 180))) * 180 / Math.PI < 3 ? byName : undefined;
+    const card = (m != null ? cardBy.get(`M${m}`) : null) ?? cardBy.get(id) ?? cardBy.get(desig) ?? (c != null ? cardBy.get(ALIAS[`C${c}`] ?? `C${c}`) : null) ?? near;
     const [t, k] = c != null && RETYPE[`C${c}`] ? RETYPE[`C${c}`] : [type, kind];
     const o = {
       id: card?.id ?? id, t, ...(k ? { k } : {}),
@@ -194,6 +204,7 @@ for (const o of objects) {
   if (!inSky(o.ra, o.dec)) fail(`deepsky.json ${o.id}: ra/dec`);
   if (o.ref && !RO.some((x) => x.id === o.ref)) fail(`deepsky.json ${o.id}: no card ${o.ref}`);
   if (o.n && !isText(o.n)) fail(`deepsky.json ${o.id}: name`);
+  if (o.n && (!NAMES.names[o.n.en]?.es || NAMES.names[o.n.en].es !== o.n.es)) fail(`deepsky.json ${o.id}: "${o.n.en}" has no Spanish name in _dsonames.json`);
 }
 if (objects.length < 2000 || objects.length > 4000) fail(`deepsky.json: ${objects.length} objects (expected 2,000–4,000)`);
 emit('deepsky.json', { source: 'OpenNGC (Mattia Verga, CC BY-SA 4.0), https://github.com/mattiaverga/OpenNGC; names in Spanish from Wikidata (CC0); tied to the cards of objects.json', objects });

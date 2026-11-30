@@ -14,7 +14,7 @@ import { loadScope, loadFaint, nameOf, catalogueOf, kindOf, iconOf, sizeOf, expe
 import { telescope, saveTelescope, myScope, onList, toggleList, logSeen, seenCount } from './scope-store';
 import { drawChart, frameFor, drawAltitude, drawSteer, type ChartStar, type ChartObj } from './scope-draw';
 import { startAim, onAim, calibrate, resetCalibration, steer, type Aim } from './scope-point';
-import { type Ctx, IN_DIR, REACH_WORD, conName, darkWindow, upTonight, nelmAt, reachOf, upAt, scopeName } from './scope-views';
+import { type Ctx, IN_DIR, SHORT_DIR, REACH_WORD, conName, darkWindow, upTonight, nelmAt, reachOf, upAt, scopeName } from './scope-views';
 
 const pad = (n: number) => String(n).padStart(2, '0');
 /** −2h 14m */
@@ -31,7 +31,7 @@ export function dirWord(screen: number): string {
 /** A distance on the sky by hand at arm's length: a finger is about 2°, three fingers 5°, a fist 10°. */
 export function handWord(deg: number): string {
   if (deg < 1.3) return L('less than a finger’s width', 'menos que el ancho de un dedo');
-  if (deg < 4) return L('about {0} fingers’ width', 'unos {0} dedos de ancho', Math.max(1, Math.round(deg / 2)));
+  if (deg < 4) return L('about {0, plural, one {a finger’s} other {# fingers’}} width', '{0, plural, one {un dedo} other {unos # dedos}} de ancho', Math.max(1, Math.round(deg / 2)));
   if (deg < 7.5) return L('about three fingers’ width', 'unos tres dedos de ancho');
   if (deg < 15) return L('about a fist', 'más o menos un puño');
   return L('about {0} fists', 'unos {0} puños', Math.round(deg / 10));
@@ -40,7 +40,7 @@ export function handWord(deg: number): string {
 const heightWord = (alt: number) => (alt >= 80 ? L('almost straight overhead', 'casi justo arriba')
   : alt >= 55 ? L('high up, about {0}° (two thirds of the way to overhead or more)', 'muy alto, a unos {0}° (dos tercios del camino hacia el cenit o más)', Math.round(alt / 5) * 5)
     : alt < 8 ? L('just above the horizon', 'justo sobre el horizonte')
-      : L('{0} fists above the horizon', '{0} puños sobre el horizonte', fmtNumber(Math.round(alt / 5) / 2, 1)));
+      : L('{0, plural, one {a fist} other {# fists}} above the horizon', '{0, plural, one {un puño} other {# puños}} sobre el horizonte', Math.max(1, Math.round(alt / 5) / 2)));
 
 export function guideView(ctx: Ctx, id: string, info: { guide: string | null; hop: number; live: number }): HTMLElement {
   const box = h('div', { class: 'scope-guide', 'data-guide': id });
@@ -121,10 +121,10 @@ function build(ctx: Ctx, d: ScopeData, o: Deep, box: HTMLElement, info: { guide:
     const q = pointing(o.v, jd, p.lon, p.lat);
     clear(big); clear(say); clear(coords);
     big.append(h('span', { class: 'scope-alt' }, `${fmtNumber(q.alt, 1)}°`), h('span', { class: 'muted small' }, L('up', 'de altura')),
-      h('span', { class: 'scope-az' }, `${fmtNumber(q.az, 1)}°`), h('span', { class: 'muted small' }, `${L('azimuth', 'azimut')} (${IN_DIR[A.compass8(q.az)]()})`));
+      h('span', { class: 'scope-az' }, `${fmtNumber(q.az, 1)}°`), h('span', { class: 'muted small' }, `${L('azimuth', 'azimut')} (${SHORT_DIR()[A.compass8(q.az)]})`));
     say.append(q.alt < 0
       ? L('Below the horizon now.', 'Ahora está bajo el horizonte.')
-      : L('Face the {0} and look {1}.', 'Mira hacia el {0} y levanta la vista {1}.', IN_DIR[A.compass8(q.az)](), heightWord(q.alt)));
+      : L('Face the {0} and look {1}.', 'Mira hacia {0} y levanta la vista {1}.', IN_DIR[A.compass8(q.az)](), heightWord(q.alt)));
     if (q.alt > 0 && q.alt < 15) say.append(' ', L('Low: the air blurs and dims it; it gets better higher up.', 'Bajo: el aire lo nubla y lo apaga; mejora más arriba.'));
     const eq = scope.mount === 'eq', goto = scope.mount === 'goto';
     coords.append(...[
@@ -187,7 +187,7 @@ function build(ctx: Ctx, d: ScopeData, o: Deep, box: HTMLElement, info: { guide:
 }
 
 function skyWord(s: string): string {
-  return s === 'city' ? L('city', 'de ciudad') : s === 'suburb' ? L('suburban', 'de las afueras') : s === 'rural' ? L('country', 'de campo') : L('truly dark', 'muy oscuro');
+  return s === 'city' ? L('city', 'de ciudad') : s === 'suburb' ? L('suburban', 'de las afueras') : s === 'rural' ? L('countryside', 'de campo') : L('truly dark', 'muy oscuro');
 }
 
 /** The star-hop: words, then a chart turned three ways. */
@@ -309,13 +309,13 @@ function minuteTable(ctx: Ctx, o: Deep, win: ReturnType<typeof upTonight>, info:
     }
     const [a, b] = range();
     rows = track(o.v, a, b, p.lon, p.lat, step);
-    table.append(h('div', { class: 'scope-tr scope-th', role: 'row' }, h('span', null, L('Time', 'Hora')), h('span', null, L('Altitude', 'Altura')), h('span', null, L('Azimuth', 'Azimut')), h('span', null, L('Toward', 'Hacia'))));
+    table.append(h('div', { class: 'scope-tr scope-th', role: 'row' }, h('span', null, L('Local time', 'Hora local')), h('span', null, L('Altitude', 'Altura')), h('span', null, L('Azimuth', 'Azimut')), h('span', null, L('Toward', 'Hacia'))));
     const now = Date.now() / 86400000 + 2440587.5;
     let cur: HTMLElement | null = null;
     for (const r of rows) {
       const isNow = Math.abs(r.jd - now) < step / 2880;
       const el = h('div', { class: `scope-tr${r.alt < 0 ? ' below' : ''}${isNow ? ' now' : ''}`, role: 'row' },
-        h('span', null, ctx.time(r.jd)), h('span', null, `${fmtNumber(r.alt, 1)}°`), h('span', null, `${fmtNumber(r.az, 1)}°`), h('span', null, IN_DIR[A.compass8(r.az)]()));
+        h('span', null, ctx.time(r.jd)), h('span', null, `${fmtNumber(r.alt, 1)}°`), h('span', null, `${fmtNumber(r.az, 1)}°`), h('span', null, SHORT_DIR()[A.compass8(r.az)]));
       if (isNow) cur = el;
       table.append(el);
     }
@@ -323,7 +323,7 @@ function minuteTable(ctx: Ctx, o: Deep, win: ReturnType<typeof upTonight>, info:
     info.live++;
   };
   copy.addEventListener('click', () => {
-    const text = [`${nameOf(o)} · ${ctx.place.label}`, ...rows.map((r) => `${ctx.time(r.jd)}\t${r.alt.toFixed(1)}°\t${r.az.toFixed(1)}°\t${IN_DIR[A.compass8(r.az)]()}`)].join('\n');
+    const text = [`${nameOf(o)} · ${ctx.place.label}`, ...rows.map((r) => `${ctx.time(r.jd)}\t${r.alt.toFixed(1)}°\t${r.az.toFixed(1)}°\t${SHORT_DIR()[A.compass8(r.az)]}`)].join('\n');
     void navigator.clipboard?.writeText(text).then(() => ctx.toast(L('Copied', 'Copiado'), 1200), () => {});
   });
   paint();
@@ -341,11 +341,13 @@ async function startPhone(ctx: Ctx, o: Deep, box: HTMLElement, btn: HTMLElement)
   const arrow = h('canvas', { class: 'scope-arrow', 'data-guide': 'arrow' }) as HTMLCanvasElement;
   const words = h('div', { class: 'scope-steer', 'data-guide': 'steer' });
   const p = ctx.place;
-  // Something bright to correct the compass on: the Moon if it is up, else the star-hop's kind of bright star, else the target.
-  const m = A.moonAt(Date.now() / 86400000 + 2440587.5, p.lon, p.lat);
+  // The moment the guide shows: now, or the time chosen in Tonight's sky.
+  const when = () => (ctx.live ? Date.now() / 86400000 + 2440587.5 : ctx.jd);
+  // Something bright to correct the compass on: the Moon if it is up, else the target itself.
+  const m = A.moonAt(when(), p.lon, p.lat);
   const cal = h('button', { type: 'button', class: 'pill', 'data-guide': 'calibrate' }, m.alt > 5 ? L('Point at the Moon and tap here', 'Apunta a la Luna y toca aquí') : L('Point at {0} and tap here', 'Apunta a {0} y toca aquí', nameOf(o)));
   cal.addEventListener('click', () => {
-    const jd = Date.now() / 86400000 + 2440587.5;
+    const jd = when();
     const tgt = m.alt > 5 ? A.moonAt(jd, p.lon, p.lat) : pointing(o.v, jd, p.lon, p.lat);
     if (calibrate(tgt.alt, tgt.az)) ctx.toast(L('Corrected: the arrow now allows for this phone’s compass.', 'Corregido: la flecha ahora tiene en cuenta la brújula de este teléfono.'), 2500);
   });
@@ -354,7 +356,7 @@ async function startPhone(ctx: Ctx, o: Deep, box: HTMLElement, btn: HTMLElement)
   box.append(h('p', { class: 'muted small' }, L('Hold the phone flat against the telescope’s tube, its back toward the sky, and follow the arrow. Phone compasses are rough: correct it on something bright first.', 'Sostén el teléfono plano contra el tubo del telescopio, con la parte de atrás hacia el cielo, y sigue la flecha. Las brújulas de los teléfonos son aproximadas: corrígela primero con algo brillante.')),
     h('div', { class: 'scope-steerbox' }, arrow, words), h('div', { class: 'chip-row' }, cal, reset));
   const off = onAim((a: Aim) => {
-    const jd = Date.now() / 86400000 + 2440587.5;
+    const jd = when();
     const q = pointing(o.v, jd, p.lon, p.lat);
     const s = steer(a, q);
     drawSteer(arrow, 120, s.turn, s.raise, s.off, telescope().red);

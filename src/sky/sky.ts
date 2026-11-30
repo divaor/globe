@@ -13,7 +13,7 @@ import type { Space } from '../space/space';
 import type { InfoRow } from '../layers/types';
 import type { Hit } from '../ui/search';
 import { appLocale, dataLang, wikiHref } from '../app/i18n';
-import { loadScope, loadFaint, nameOf, catalogueOf, sizeOf, type ScopeData, type Deep, type Faint } from './scope-data';
+import { loadScope, loadFaint, nameOf, catalogueOf, sizeOf, kindOf, iconOf, type ScopeData, type Deep, type Faint } from './scope-data';
 import { myScope, telescope } from './scope-store';
 import { finderSpec, trueField, NELM, fmtRA, fmtDec } from './scope-astro';
 import { startAim, onAim } from './scope-point';
@@ -901,6 +901,15 @@ export class Sky {
       if (sc <= 0) continue;
       const t = OBJECT_TYPES[o.type] ?? OBJECT_TYPES.other;
       out.push({ kind: 'place', lon: 0, lat: 0, label: tr(o.name), sub: `${tr(t.name)}${o.name.en !== o.id ? ` · ${o.id}` : ''}`, score: sc + (o.famous ? 4 : 0), icon: t.icon, pick: go(o.id, 30) });
+    }
+    // The telescope companion's catalogue (v0.60.0): NGC and IC numbers, Caldwell numbers, double stars and their names.
+    if (!this.deep) void this.loadDeep();
+    else for (const o of this.deep.deep) {
+      if (o.card) continue;
+      const cat = catalogueOf(o);
+      const sc = Math.max(score(o.id), cat ? score(cat) : 0, o.n ? Math.max(score(o.n.en), score(o.n.es)) : 0, o.dbl ? Math.max(score(o.dbl.name.en), score(o.dbl.desig)) : 0);
+      if (sc <= 0) continue;
+      out.push({ kind: 'place', lon: 0, lat: 0, label: nameOf(o), sub: `${kindOf(o)}${cat && cat !== nameOf(o) ? ` · ${cat}` : ''}`, score: sc - 1, icon: iconOf(o), pick: go(o.id, 6) });
     }
     return out;
   }

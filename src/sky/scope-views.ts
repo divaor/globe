@@ -30,8 +30,8 @@ export interface Ctx {
 }
 
 export const IN_DIR = [
-  () => L('north', 'norte'), () => L('north-east', 'noreste'), () => L('east', 'este'), () => L('south-east', 'sureste'),
-  () => L('south', 'sur'), () => L('south-west', 'suroeste'), () => L('west', 'oeste'), () => L('north-west', 'noroeste'),
+  () => L('north', 'el norte'), () => L('north-east', 'el noreste'), () => L('east', 'el este'), () => L('south-east', 'el sureste'),
+  () => L('south', 'el sur'), () => L('south-west', 'el suroeste'), () => L('west', 'el oeste'), () => L('north-west', 'el noroeste'),
 ];
 export const SHORT_DIR = () => [L('N', 'N'), L('NE', 'NE'), L('E', 'E'), L('SE', 'SE'), L('S', 'S'), L('SW', 'SO'), L('W', 'O'), L('NW', 'NO')];
 export const REACH_WORD: Record<Reach, () => string> = {
@@ -88,7 +88,7 @@ export function reachOf(o: Deep, aperture: number, nelm: number): Reach {
 }
 
 const TYPES: { id: string; label: () => string; has: (o: Deep) => boolean }[] = [
-  { id: 'all', label: () => L('All', 'Todo'), has: () => true },
+  { id: 'all', label: () => L('All', 'Todos'), has: () => true },
   { id: 'galaxy', label: () => L('Galaxies', 'Galaxias'), has: (o) => o.t === 'galaxy' },
   { id: 'nebula', label: () => L('Nebulae', 'Nebulosas'), has: (o) => o.t === 'nebula' || o.t === 'snr' || o.t === 'dark' },
   { id: 'cluster', label: () => L('Clusters', 'Cúmulos'), has: (o) => o.t === 'open' || o.t === 'globular' },
@@ -98,7 +98,7 @@ const TYPES: { id: string; label: () => string; has: (o: Deep) => boolean }[] = 
 const listState = { type: 'all', using: 'mine' as Using, mode: 'tonight' as 'tonight' | 'now', all: false, shown: 12, query: '' };
 
 /** "54° up in the south" */
-export const upAt = (alt: number, az: number) => (alt < 0 ? L('below the horizon', 'bajo el horizonte') : L('{0}° up in the {1}', '{0}° de altura en el {1}', Math.round(alt), IN_DIR[A.compass8(az)]()));
+export const upAt = (alt: number, az: number) => (alt < 0 ? L('below the horizon', 'bajo el horizonte') : L('{0}° up in the {1}', '{0}° de altura, hacia {1}', Math.round(alt), IN_DIR[A.compass8(az)]()));
 
 /** The list of what to see tonight (or now), with its filters and search. */
 export function deepList(ctx: Ctx, info: { targets: string[] }): HTMLElement {
@@ -234,7 +234,7 @@ export function scopeName(s: Scope, preset: string | null): string {
 // ---- My telescope -----------------------------------------------------------------------------------------------------
 
 const OPTICS: [Optics, () => string][] = [['eye', () => L('Eyes', 'Ojos')], ['binoculars', () => L('Binoculars', 'Binoculares')], ['refractor', () => L('Refractor (lenses)', 'Refractor (lentes)')], ['newton', () => L('Reflector or Dobsonian', 'Reflector o Dobson')], ['sct', () => L('Schmidt-Cassegrain or Maksutov', 'Schmidt-Cassegrain o Maksutov')]];
-const FINDERS: [Finder, () => string][] = [['none', () => L('None', 'Ninguno')], ['reddot', () => L('Red-dot finder', 'Buscador de punto rojo')], ['telrad', () => L('Telrad (three rings)', 'Telrad (tres anillos)')], ['finder6x30', () => L('6×30 finder scope', 'Buscador 6×30')], ['finder8x50', () => L('8×50 finder scope', 'Buscador 8×50')], ['raci9x50', () => L('9×50 right-angle finder', 'Buscador acodado 9×50')]];
+const FINDERS: [Finder, () => string][] = [['none', () => L('No finder', 'Sin buscador')], ['reddot', () => L('Red-dot finder', 'Buscador de punto rojo')], ['telrad', () => L('Telrad (three rings)', 'Telrad (tres anillos)')], ['finder6x30', () => L('6×30 finder scope', 'Buscador 6×30')], ['finder8x50', () => L('8×50 finder scope', 'Buscador 8×50')], ['raci9x50', () => L('9×50 right-angle finder', 'Buscador acodado 9×50')]];
 const MOUNTS: [Mount, () => string][] = [['altaz', () => L('Up-down and left-right (Dobsonian, alt-az)', 'Arriba-abajo e izquierda-derecha (Dobson, altazimutal)')], ['eq', () => L('Equatorial', 'Ecuatorial')], ['goto', () => L('GoTo (computerised)', 'GoTo (computarizada)')]];
 const SKIES: [SkyDark, () => string][] = [['city', () => L('City: only bright stars', 'Ciudad: solo estrellas brillantes')], ['suburb', () => L('Suburb: some stars, no Milky Way', 'Afueras: algunas estrellas, sin Vía Láctea')], ['rural', () => L('Countryside: the Milky Way shows', 'Campo: se ve la Vía Láctea')], ['dark', () => L('Truly dark: the Milky Way casts detail', 'Muy oscuro: la Vía Láctea muestra detalles')]];
 
@@ -314,7 +314,7 @@ export function gearView(ctx: Ctx): HTMLElement {
     facts.append(...lines.map((x) => h('p', null, x)));
   };
   paint();
-  const done = h('button', { type: 'button', class: 'pill on', 'data-gear': 'done' }, L('Done', 'Listo'));
+  const done = h('button', { type: 'button', class: 'pill on', 'data-gear': 'done' }, L('Done', 'Hecho'));
   done.addEventListener('click', () => { if (!telescope().scope) saveTelescope({ scope: s, preset }); ctx.go({ k: 'main' }); });
   box.append(h('p', { class: 'muted small' }, L('Tell the app what you observe with: lists, charts and advice follow it. Kept on this device.', 'Dile a la app con qué observas: las listas, las cartas y los consejos lo siguen. Se guarda en este dispositivo.')), form, eps, facts, done);
   return box;

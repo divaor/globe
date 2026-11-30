@@ -5,7 +5,7 @@
 // nebulae and galaxies to point a telescope at; and the dark hours. A slider moves through the night; a tap on the
 // globe moves the place; the globe shows where the Moon is overhead and the half of the Earth that can see it.
 import { MoonStar, LocateFixed, Play, Pause, Telescope, Sparkles } from 'lucide';
-import { geoCircle, geoContains } from 'd3-geo';
+import { geoCircle } from 'd3-geo';
 import { h, icon, clear } from '../ui/dom';
 import { L, appLocale, fmtNumber } from '../app/i18n';
 import { loadJSON, shapesFrom, type Shape } from '../data/store';
@@ -25,6 +25,13 @@ import { eventsList, eventsView, terminatorBox, forecastBox } from './scope-extr
 import { applyRed, telescope } from './scope-store';
 
 interface Place { lon: number; lat: number; label: string; mine: boolean }
+/** Is a point inside a polygon or multipolygon of lon/lat rings, as drawn on a flat map (even-odd rule)? */
+function containsFlat(g: { type: string; coordinates: number[][][] | number[][][][] } | null, x: number, y: number): boolean {
+  if (!g) return false;
+  const ring = (r: number[][]) => { let c = false; for (let i = 0, j = r.length - 1; i < r.length; j = i++) { const [xi, yi] = r[i], [xj, yj] = r[j]; if ((yi > y) !== (yj > y) && x < ((xj - xi) * (y - yi)) / (yj - yi) + xi) c = !c; } return c; };
+  const poly = (p: number[][][]) => ring(p[0]) && !p.slice(1).some(ring);
+  return g.type === 'Polygon' ? poly(g.coordinates as number[][][]) : g.type === 'MultiPolygon' ? (g.coordinates as number[][][][]).some(poly) : false;
+}
 const PLACE_KEY = 'atlas-globe:tonight-place';
 const SHEET = 'tonight';
 const MOON_ARCSEC = 1865; // the Moon's width to the eye, about 31′
@@ -167,7 +174,8 @@ export class Tonight {
     let z = Math.round(p.lon / 15);
     try {
       if (!this.zones) this.zones = shapesFrom<{ z: number }>(await loadJSON<Topology>('layers/timezones.json'), 'zones');
-      const hit = this.zones.find((s) => geoContains(s.feature as never, [p.lon, p.lat]));
+      // A flat test (v0.60.0): the layer's coarse shapes fool the sphere's (Madrid fell in UTC+0, Mexico City in −7).
+      const hit = this.zones.find((s) => containsFlat(s.feature.geometry as never, p.lon, p.lat));
       if (hit) z = hit.feature.properties.z;
     } catch { /* the offset from the longitude */ }
     // The place may have moved while the zones loaded.
@@ -180,7 +188,8 @@ export class Tonight {
     const z = this.zone.z, a = Math.abs(z), hh = Math.floor(a), mm = Math.round((a - hh) * 60);
     return `UTC${z < 0 ? '−' : '+'}${hh}${mm ? `:${String(mm).padStart(2, '0')}` : ''}`;
   }
-  private date(jd: number) { const ms = (jd - 2440587.5) * 86400000; return this.zone.device ? new Date(ms) : new Date(ms + this.zone.z * 3600000); }
+  // (To the nearest second: a Julian Day's rounding must not show 22:00 as 21:59.)
+  private date(jd: number) { const ms = Math.round((jd - 2440587.5) * 86400) * 1000; return this.zone.device ? new Date(ms) : new Date(ms + this.zone.z * 3600000); }
   private fmt(jd: number, o: Intl.DateTimeFormatOptions) { return new Intl.DateTimeFormat(appLocale(), { ...o, ...(this.zone.device ? {} : { timeZone: 'UTC' }) }).format(this.date(jd)); }
   private time(jd: number | null) { return jd == null ? '—' : this.fmt(jd, { hour: 'numeric', minute: '2-digit' }); }
   private day(jd: number) { return this.fmt(jd, { weekday: 'short', day: 'numeric', month: 'short' }); }
