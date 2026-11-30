@@ -20,6 +20,22 @@ positions (E. M. Standish), the Moon from the Astronomical Almanac's low-precisi
 (1977), planets' brightness after Mallama & Hilton (2018). `scripts/test/sky.mjs` checks them against the 2020 great
 conjunction, the 2024 eclipse and full moon, and the galactic centre.
 
+## The telescope companion (v0.60.0)
+
+`scripts/data/sky/build-deepsky.mjs` builds these from OpenNGC (`NGC.csv`, `addendum.csv`), d3-celestial's
+`stars.8.json` and the researched files in `scripts/data/sky/`.
+
+| File | What | Source |
+|---|---|---|
+| `deepsky.json` | 2,633 deep-sky objects: every Messier and Caldwell object, galaxies to magnitude 12.5, globular clusters to 12, open clusters to 10 or 10′ wide, planetary nebulae to 13, nebulae to 12 or 5′ wide, with size, position angle, surface brightness, Hubble type and catalogue numbers; tied to `objects.json`'s cards | OpenNGC (Mattia Verga, CC BY-SA 4.0), https://github.com/mattiaverga/OpenNGC; Spanish common names written for the app (`_dsonames.json`) |
+| `stars8.json` | 36,000 stars from magnitude 6.5 to 8 for finder charts and the sky view zoomed in | d3-celestial (BSD 3-clause), from XHIP |
+| `doubles.json` | 86 showpiece double and multiple stars: magnitudes, separation and position angle (latest measure), colours, the aperture that splits them, a note | the Washington Double Star Catalog (US Naval Observatory) and observers' notes (RASC Double Star Program, the Webb Deep-Sky Society and others), sources per star in `_doubles.json` |
+| `showers.json` | 20 meteor showers: activity, peak (solar longitude), radiant and its drift, ZHR, speed, parent | the International Meteor Organization's Meteor Shower Calendar (2027 working list) and others, sources per shower in `_showers.json` |
+
+Eclipses, conjunctions, oppositions, elongations, the showers' peak dates, supermoons and seasons are worked out on the
+device with astronomy-engine (Don Cross, MIT licence). `scripts/test/scope.mjs` checks the pointing and rise and set
+times against it, the 2 August 2027 eclipse from Madrid, the Perseids and the catalogue.
+
 ## The elements
 
 | File | What | Source |

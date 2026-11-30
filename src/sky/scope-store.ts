@@ -68,15 +68,17 @@ export const presetScope = (id: string): Scope => { const { id: _i, label: _l, .
  *  only the red of what is under it. */
 export function applyRed(on = telescope().red) {
   document.documentElement.classList.toggle('red-light', on);
-  let el = document.getElementById('red-light');
-  if (on && !el) {
-    el = document.createElement('div');
-    el.id = 'red-light';
-    el.setAttribute('aria-hidden', 'true');
-    el.append(document.createElement('div'));
-    document.body.append(el);
+  // Two layers side by side on the page (one inside the other would blend with nothing): grey, then red multiplied.
+  for (const id of ['red-light-grey', 'red-light']) {
+    let el = document.getElementById(id);
+    if (on && !el) {
+      el = document.createElement('div');
+      el.id = id;
+      el.setAttribute('aria-hidden', 'true');
+      document.body.append(el);
+    }
+    if (el) el.hidden = !on;
   }
-  if (el) el.hidden = !on;
 }
 export function setRed(on: boolean) { saveTelescope({ red: on }); applyRed(on); }
 

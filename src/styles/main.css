@@ -1853,9 +1853,10 @@ html.dt-cosmos .brand-name { color: #f2f5fa; text-shadow: 0 1px 6px rgba(0,0,0,.
 .tonight .scope-fc-legend { display: flex; gap: 12px; flex-wrap: wrap; }
 @media (max-width: 420px) { .tonight .scope-form { grid-template-columns: 1fr; } .tonight .scope-features { columns: 1; } }
 /* Night-vision red light: everything grey, then only its red kept, dimmed; the eyes stay used to the dark. */
-#red-light { position: fixed; inset: 0; z-index: 2147483000; pointer-events: none; -webkit-backdrop-filter: grayscale(1) brightness(.8); backdrop-filter: grayscale(1) brightness(.8); }
-#red-light > div { position: absolute; inset: 0; background: #d40000; mix-blend-mode: multiply; }
-#red-light[hidden] { display: none; }
+#red-light-grey, #red-light { position: fixed; inset: 0; pointer-events: none; }
+#red-light-grey { z-index: 2147483000; -webkit-backdrop-filter: grayscale(1) brightness(.8); backdrop-filter: grayscale(1) brightness(.8); }
+#red-light { z-index: 2147483001; background: #d40000; mix-blend-mode: multiply; }
+#red-light-grey[hidden], #red-light[hidden] { display: none; }
 
 /* Add-ons (v0.58.0): the Custom mark on everything a pack adds, and the add-ons panel. */
 .custom-tag { display: inline-block; font-size: var(--fs-xs); font-weight: 800; letter-spacing: .04em; text-transform: uppercase; padding: 1px 6px; border-radius: var(--r-sm); background: rgba(190, 75, 219, .16); color: #be4bdb; border: 1px solid rgba(190, 75, 219, .45); vertical-align: 1px; line-height: 1.4; white-space: nowrap; }

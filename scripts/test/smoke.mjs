@@ -8410,9 +8410,19 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await p.evaluate(() => window.atlas.tonight.go({ k: 'main' }));
   await p.click('[data-tonight="red"]'); await p.waitForTimeout(200);
   const red = await p.evaluate(() => ({ on: document.documentElement.classList.contains('red-light'), layer: !!document.getElementById('red-light') && !document.getElementById('red-light').hidden }));
+  // What the eye sees: red where the panel's text is, black where the night is (not one red sheet).
+  const shot = await p.screenshot({ type: 'png' });
+  const redPx = await p.evaluate(async (b64) => {
+    const img = new Image(); img.src = `data:image/png;base64,${b64}`; await img.decode();
+    const c = document.createElement('canvas'); c.width = img.width; c.height = img.height; const x = c.getContext('2d'); x.drawImage(img, 0, 0);
+    const d = x.getImageData(0, 0, c.width, c.height).data; let dark = 0, red = 0, other = 0;
+    for (let k = 0; k < d.length; k += 16) { if (d[k] < 40 && d[k + 1] < 30) dark++; else if (d[k + 1] < 30 && d[k + 2] < 30) red++; else other++; }
+    return { dark, red, other };
+  }, shot.toString('base64'));
   await p.click('[data-tonight="red"]'); await p.waitForTimeout(200);
   const redOff = await p.evaluate(() => document.documentElement.classList.contains('red-light'));
-  check(red.on && red.layer && !redOff, 'red light covers the screen and goes again');
+  check(red.on && red.layer && !redOff && redPx.dark > redPx.red * 0.2 && redPx.red > 0 && redPx.other < (redPx.dark + redPx.red) * 0.02,
+    `red light: only reds and darks on the screen (${redPx.red} red, ${redPx.dark} dark, ${redPx.other} other samples), and it goes again`);
   // Events and the Moon's terminator.
   await p.waitForFunction(() => window.atlas.tonight.info.events > 0, null, { timeout: 20000 }).catch(() => {});
   const ev = await p.evaluate(() => ({ n: window.atlas.tonight.info.events, kinds: [...document.querySelectorAll('.scope-event')].map((x) => x.dataset.event), term: window.atlas.tonight.info.terminator }));

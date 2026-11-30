@@ -180,6 +180,33 @@ A backup made as Atlas Globe still opens.
 - **v0.59.1 (a fix from the phone test):** a quiz question's clip that starts by itself now shows as playing. Its
   player was made before it was on the page and stopped listening at the first change, so it showed ▶ and 0:00
   while the clip played, and the first tap paused it; it now keeps listening until the next frame.
+- **The telescope companion (v0.60.0, Tonight's sky):** what else is up tonight besides the Moon and the planets,
+  and how to put a telescope on it.
+  - **Deep sky:** 2,600 galaxies, nebulae, clusters and planetary nebulae (every Messier and Caldwell object and the
+    brighter NGC and IC ones, from OpenNGC) and 86 showpiece double stars, listed by kind, by what you observe with
+    (your telescope, binoculars or your eyes) and how easy each is from your sky, tonight in the dark hours or up now,
+    with a search. ☆ adds one to tonight's plan.
+  - **Find it:** where an object is right now, every second (altitude and azimuth with the air's bending, right
+    ascension and declination of the day and of J2000, hour angle), when it rises, is highest and sets; a star-hop
+    from a bright star in steps you can follow by hand ("3.9° down and to the right, about two fingers' width") with
+    a chart drawn as the eye, the finder or the eyepiece shows the sky (upside down in a Newtonian, mirrored with a
+    diagonal), stars to magnitude 8 and the finder's and eyepiece's circles; its height through the night; the
+    eyepiece and filter to use and what to expect; a pointing table every 1, 5, 15 or 30 minutes; and **point with
+    your phone**: held against the tube, an arrow says which way to turn and how far to raise, after a correction on
+    the Moon or a bright star.
+  - **My telescope:** ten common instruments to start from (binoculars to an 8-inch Schmidt-Cassegrain), aperture,
+    focal length, eyepieces and Barlow, finder, mount, star diagonal and how dark the sky is; magnification, true
+    field, exit pupil and the faintest star follow.
+  - **Observing log:** tonight's plan in the best order, "I saw it" with how it looked and notes, the Messier and
+    Caldwell counts and 12 new badges (First light, the whole Messier catalogue…). Kept on the device and in backups.
+  - **Night-vision red light** over the whole screen; **coming up in the sky** (eclipses as seen from the place, the
+    Moon passing planets and bright stars, oppositions, Mercury's and Venus's best evenings and mornings, meteor
+    showers' peaks with the Moon's light, supermoons, equinoxes; astronomy-engine); **the Moon in a telescope** (the
+    craters, mountains and seas on tonight's terminator, named on the Moon); **clouds tonight**, hour by hour with the
+    air's steadiness, transparency and dew, from Open-Meteo only once allowed (the place rounded to about 10 km).
+  - **The sky view** zooms to half a degree with stars to magnitude 8, the whole catalogue drawn at its real size and
+    angle, the telescope's circles and the middle's coordinates, and can follow the phone. Also fixed: the place's
+    time zone in Tonight's sky (Madrid and Mexico City got the wrong one).
 - **Add-ons: anyone's content in Mundora (v0.58.0, Settings → Add-ons):**
   - **What they are.** An add-on is a content pack: one JSON file, or a zip of `addon.json` with its pictures and sounds. Anyone can make one, by hand or with an AI assistant, and share it as a file or a link (`#addon=<address>`). Everything a pack adds is marked **Custom**.
   - **Installing.** The app checks a pack before installing it and lists each problem with its place in the file. It shows what the pack adds and the websites its media come from. Packs are kept on the device (IndexedDB) and can be turned off, shared, updated from their address, or removed; achievements are kept after removal.
@@ -1247,7 +1274,10 @@ Leggett's boundaries), the Milky Way from ESO's panorama (ESO/S. Brunier, CC BY 
 artist's impression (NASA/JPL-Caltech/ESO/R. Hurt); the constellations', stars', deep-sky objects' and elements'
 cards are written from Wikipedia, NASA, ESA, ESO and the papers listed in each, the elements' origins after Johnson
 (2019), and the mining figures are the USGS Mineral Commodity Summaries 2026 (`scripts/data/sky/`,
-`public/data/sky/SOURCES.md`).
+`public/data/sky/SOURCES.md`). The telescope companion's deep-sky objects come from OpenNGC (Mattia Verga, CC BY-SA
+4.0), its fainter stars from d3-celestial, its double stars from the Washington Double Star Catalog with observers'
+notes, its meteor showers from the International Meteor Organization's calendar, and its eclipses and other events
+are worked out with astronomy-engine (Don Cross, MIT).
 The samples for "Your data" are Our World in Data's life expectancy (CC BY 4.0) and tables made from the app's own
 cities and World Heritage list (`scripts/data/samples/`, `public/data/samples/SOURCES.md`).
 The script samples use subsets of the Noto fonts (SIL Open Font License 1.1) and, for rare Chinese characters,
