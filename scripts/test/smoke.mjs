@@ -8198,18 +8198,29 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
 }
 // 69c. Add-ons, music everywhere (v0.59.0): a pack's quizzes and tours listed under its groups' headings; a quiz with
 // its own music (a ♫ button turns it off and on, as in the tours) and a listening question: three sounds side by side,
-// named A, B, C until the answer, then with their words; a tour whose last stop offers its quiz, "Test yourself".
+// named A, B, C until the answer, then with their words; a tour whose last stop offers its quiz, "Test yourself"; a
+// question whose clip starts by itself shows it playing (v0.59.1).
 {
   const tone = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=';
   const snd = (t) => ({ src: tone, by: 'Mundora', license: 'CC0', title: t });
+  // Seconds of quiet as a WAV (8 kHz, 8 bits): long enough to be playing while it is looked at.
+  const quiet = (secs) => {
+    const n = 8000 * secs, b = Buffer.alloc(44 + n, 0x80);
+    b.write('RIFF', 0); b.writeUInt32LE(36 + n, 4); b.write('WAVEfmt ', 8); b.writeUInt32LE(16, 16); b.writeUInt16LE(1, 20); b.writeUInt16LE(1, 22);
+    b.writeUInt32LE(8000, 24); b.writeUInt32LE(8000, 28); b.writeUInt16LE(1, 32); b.writeUInt16LE(8, 34); b.write('data', 36); b.writeUInt32LE(n, 40);
+    return b.toString('base64');
+  };
   const pack = {
     mundora: 1, id: 'music-pack', version: '1.0.0', name: 'Music pack', icon: '🎶', languages: ['en'],
-    media: { a: snd('One'), b: snd('Two'), c: snd('Three') },
+    media: { a: snd('One'), b: snd('Two'), c: snd('Three'), long: { ...snd('Four seconds'), src: `data:audio/wav;base64,${quiet(4)}` } },
     quizzes: [
       { id: 'plain', name: 'Plain quiz', questions: [{ q: 'Two and two?', answer: 'Four', wrong: ['Five', 'Three'] }, { q: 'Three and three?', answer: 'Six', wrong: ['Five', 'Seven'] }] },
       { id: 'ear', name: 'Ear training', group: 'Listening', music: '@a', volume: 0.3, order: 'given', questions: [
         { type: 'listen', q: 'Which one is Baroque?', answer: { text: 'Bach', audio: '@a' }, wrong: [{ text: 'Chopin', audio: '@b' }, { text: 'Ravel', audio: '@c' }] },
         { q: 'Who wrote the Goldberg Variations?', answer: 'Bach', wrong: ['Handel', 'Vivaldi'] },
+      ] },
+      { id: 'clip', name: 'Name that piece', group: 'Listening', questions: [
+        { q: 'Which piece is this?', audio: '@long', answer: 'The Goldberg Variations', wrong: ['The Four Seasons', 'Water Music'] },
       ] },
     ],
     tours: [{ id: 'lesson', name: 'A lesson', group: 'Lessons', quiz: 'ear', stops: [
@@ -8277,6 +8288,26 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   const started = await F(() => document.querySelector('.addon-card .quiz-q')?.textContent ?? '');
   check(tlist.head && tlist.after === 'music-pack:lesson' && !first && last === 'ear' && /Baroque/.test(started),
     `a pack's tours under their group ("Lessons"); "Test yourself" only at the last stop, and it starts the tour's quiz (${started})`);
+  await F(() => document.querySelector('.addon-card .icon-btn[aria-label="Close"]')?.click());
+  await wait(1200);
+  // A question whose clip starts by itself: its player shows it playing (Pause, the time running), not ▶ and 0:00
+  // (v0.59.1: the player was made before it was on the page and stopped listening), and a tap pauses it.
+  await F(() => window.atlas.learn.openQuizMenu());
+  await wait(500);
+  await page.click('[data-addon-quiz="music-pack:clip"]');
+  await wait(1800);
+  const clipOf = () => F(() => {
+    const w = document.querySelector('.addon-card .item-clip');
+    return { playing: !!w && (w.classList.contains('playing') || w.classList.contains('loading')), btn: w?.querySelector('.clip-play')?.getAttribute('aria-label') ?? '', time: w?.querySelector('.clip-time')?.textContent ?? '' };
+  });
+  const auto1 = await clipOf();
+  await wait(700);
+  const auto2 = await clipOf();
+  await page.click('.addon-card .clip-play');
+  await wait(300);
+  const paused = await clipOf();
+  check(auto1.playing && auto1.btn === 'Pause' && /^0:0[1-4] \/ 0:04$/.test(auto2.time) && auto2.time !== '0:00 / 0:04' && !paused.playing && paused.btn === 'Listen',
+    `a question's clip that starts by itself shows as playing (${auto1.btn}, ${auto1.time} → ${auto2.time}); a tap pauses it (${paused.btn})`);
   check(!errors.length, `no page errors, music and listening${errors.length ? ': ' + errors.join(' | ') : ''}`);
   await ctx.close();
 }
