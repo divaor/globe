@@ -177,6 +177,9 @@ A backup made as Atlas Globe still opens.
   - **A tour's quiz** (`quiz`): its last stop offers "Test yourself".
   - **The add-on kit** is built from the repository: `node scripts/addons/kit.mjs` writes the guide, the ids, the schema,
     the standalone checker, the sample and the verified recordings, and zips them.
+- **v0.59.1 (a fix from the phone test):** a quiz question's clip that starts by itself now shows as playing. Its
+  player was made before it was on the page and stopped listening at the first change, so it showed ▶ and 0:00
+  while the clip played, and the first tap paused it; it now keeps listening until the next frame.
 - **Add-ons: anyone's content in Mundora (v0.58.0, Settings → Add-ons):**
   - **What they are.** An add-on is a content pack: one JSON file, or a zip of `addon.json` with its pictures and sounds. Anyone can make one, by hand or with an AI assistant, and share it as a file or a link (`#addon=<address>`). Everything a pack adds is marked **Custom**.
   - **Installing.** The app checks a pack before installing it and lists each problem with its place in the file. It shows what the pack adds and the websites its media come from. Packs are kept on the device (IndexedDB) and can be turned off, shared, updated from their address, or removed; achievements are kept after removal.
