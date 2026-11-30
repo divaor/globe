@@ -214,7 +214,11 @@ export function clipEl(c: Clip, o: { title?: string; credit?: boolean } = {}): H
     else playClip(c, { title: o.title, from: 'card' });
     paint();
   });
-  const off = onClip(() => { if (!wrap.isConnected) { off(); cancelAnimationFrame(raf); return; } paint(); });
+  // A player is made before it is put on the page, and a quiz starts its clip in between: until the next frame a
+  // player not on the page yet keeps listening (it was not thrown away), then shows the clip playing (v0.59.0).
+  let settled = false;
+  requestAnimationFrame(() => { settled = true; if (wrap.isConnected) paint(); });
+  const off = onClip(() => { if (!wrap.isConnected) { if (settled) { off(); cancelAnimationFrame(raf); } return; } paint(); });
   paint();
   shown.set(wrap, c);
   return wrap;

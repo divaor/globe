@@ -175,6 +175,8 @@ A backup made as Atlas Globe still opens.
     B, C, D until the answer, to compare music ("Which of these is Baroque?", "Which one is by Haydn?").
   - **Groups** (`group`) put headings in a pack's lists of quizzes, tours, Custom stories, Fill the map sets and decks.
   - **A tour's quiz** (`quiz`): its last stop offers "Test yourself".
+  - **Fixed:** a quiz question's clip that starts by itself now shows as playing (its player stopped listening before
+    it was on the page, so it showed ▶ and 0:00 while the clip played, and the first tap paused it).
 - **Add-ons: anyone's content in Mundora (v0.58.0, Settings → Add-ons):**
   - **What they are.** An add-on is a content pack: one JSON file, or a zip of `addon.json` with its pictures and sounds. Anyone can make one, by hand or with an AI assistant, and share it as a file or a link (`#addon=<address>`). Everything a pack adds is marked **Custom**.
   - **Installing.** The app checks a pack before installing it and lists each problem with its place in the file. It shows what the pack adds and the websites its media come from. Packs are kept on the device (IndexedDB) and can be turned off, shared, updated from their address, or removed; achievements are kept after removal.
