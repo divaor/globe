@@ -8551,6 +8551,103 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await es.ctx.close();
 }
 
+// 71. Light pollution and asteroids passing close (v0.61.0), on a phone in Madrid on the night of 30 November 2026. The
+// Light pollution filter: Madrid's centre a city sky (Bortle 8 or 9), the Namib a truly dark one (Bortle 1); Your sky
+// reads the map (17.4–17.8 mag/arcsec² in Madrid) and its "Light pollution map" button turns the filter on and steps
+// aside. The asteroids: the next three in Tonight's sky; the page of all of them, those closer than the Moon (Apophis
+// among them) and those seen from Madrid; Apophis seen by eye on 13 April 2029; its path across the sky from Madrid with
+// the times on it and Apophis on it 39,000 km away; its flyby round the Earth in the space view (Tonight's sky closes,
+// the view zooms out, time plays, the distance in the bar comes down); the close ones among the coming events; Spanish.
+{
+  const tz = { ...devices['Pixel 7'], locale: 'en-GB', timezoneId: 'Europe/Madrid' };
+  const sc = await open(tz, '#p=globe&l=political&c=-3.7,40.4,1.1&lang=en');
+  const p = sc.page;
+  // The filter, and what a tap on it says.
+  await p.evaluate(() => window.atlas.app.setStack(['political', 'lightpollution']));
+  await p.waitForTimeout(2500);
+  const lp = await p.evaluate(() => {
+    const app = window.atlas.app, L = app.registry.get('lightpollution'), inst = app.instance('lightpollution');
+    const read = (lon, lat) => (L.pick(lon, lat, inst, 'en') ?? []).map((r) => `${r.label}: ${r.value}`).join(' | ');
+    return { on: app.isActive('lightpollution'), madrid: read(-3.70, 40.42), namib: read(15.3, -24.7) };
+  });
+  check(lp.on && /Bortle [89]/.test(lp.madrid) && /City sky|Inner-city|city/i.test(lp.madrid) && /Bortle 1/.test(lp.namib) && /mag\/arcsec²/.test(lp.madrid),
+    `the Light pollution filter: Madrid "${lp.madrid}"; the Namib "${lp.namib}"`);
+  await p.evaluate(() => window.atlas.app.setStack(['political']));
+  // Your sky reads the map, and its button turns the filter on.
+  const jd = Date.parse('2026-11-30T21:30:00Z') / 86400000 + 2440587.5;
+  await p.evaluate((jd) => window.atlas.tonight.open({ lon: -3.7, lat: 40.42, label: 'Madrid', jd }), jd);
+  await p.waitForFunction(() => window.atlas.tonight.info.sqm > 0 && window.atlas.tonight.info.neo > 0, null, { timeout: 20000 }).catch(() => {});
+  await p.waitForTimeout(800);
+  const ys = await p.evaluate(() => ({ sqm: window.atlas.tonight.info.sqm, kind: window.atlas.tonight.info.sky, neo: window.atlas.tonight.info.neo,
+    rows: [...document.querySelectorAll('[data-scope="neo"] [data-neo]')].map((r) => r.innerText.replace(/\s+/g, ' ')) }));
+  check(ys.sqm >= 17.2 && ys.sqm <= 18.0 && ys.kind === 'city', `Your sky in Madrid's centre from the map: ${ys.sqm} mag/arcsec², ${ys.kind}`);
+  check(ys.neo === 3 && ys.rows.length === 3 && ys.rows.every((r) => /\d{4}/.test(r) && /km/.test(r) && /across/.test(r) && /km\/s/.test(r)),
+    `the next asteroids passing close: ${ys.rows.map((r) => r.slice(0, 70)).join(' / ')}`);
+  await p.evaluate(() => window.atlas.tonight.go({ k: 'sky' }));
+  await p.waitForSelector('[data-scope="sky"] [data-sky="map"]', { timeout: 10000 }).catch(() => {});
+  await p.click('[data-scope="sky"] [data-sky="map"]');
+  await p.waitForTimeout(1500);
+  const mp = await p.evaluate(() => ({ on: window.atlas.app.isActive('lightpollution'), open: window.atlas.tonight.isOpen, toast: document.querySelector('.toast')?.textContent ?? '' }));
+  check(mp.on && !mp.open && /light pollution map/i.test(mp.toast), `"Light pollution map" turns the filter on and steps aside: "${mp.toast}"`);
+  await p.evaluate(() => window.atlas.app.setStack(['political']));
+  // All of them, closer than the Moon, seen from here.
+  await p.evaluate((jd) => window.atlas.tonight.open({ lon: -3.7, lat: 40.42, label: 'Madrid', jd }, { k: 'neo' }), jd);
+  await p.waitForFunction(() => document.querySelectorAll('[data-scope="neo-all"] [data-neo]').length > 0, null, { timeout: 20000 }).catch(() => {});
+  const all = await p.evaluate(() => ({ n: document.querySelectorAll('[data-scope="neo-all"] [data-neo]').length, more: !document.querySelector('[data-tonight="neo-more"]')?.hidden, title: document.querySelector('.sheet-title-text')?.textContent ?? '',
+    note: document.querySelector('.scope-eventsview > p')?.textContent ?? '' }));
+  await p.click('[data-show="moon"]'); await p.waitForTimeout(400);
+  const moon = await p.evaluate(() => [...document.querySelectorAll('[data-scope="neo-all"] [data-neo]')].map((r) => ({ id: r.dataset.neo, name: r.querySelector('strong')?.textContent ?? '', text: r.innerText.replace(/\s+/g, ' ') })));
+  await p.click('[data-show="seen"]'); await p.waitForTimeout(1500);
+  const seen = await p.evaluate(() => [...document.querySelectorAll('[data-scope="neo-all"] [data-neo]')].map((r) => r.innerText.replace(/\s+/g, ' ')));
+  const apo = moon.find((r) => r.id === '99942');
+  check(all.title === 'Asteroids passing close' && all.n === 40 && all.more && /None of these passes can hit the Earth/.test(all.note)
+    && moon.length >= 5 && moon.every((r) => /closer than the Moon/.test(r.text)) && !!apo && apo.name === 'Apophis'
+    && /2029/.test(apo.text) && /38,000 km/.test(apo.text) && /By eye from a dark place: magnitude 3/.test(apo.text)
+    && seen.length >= 5 && seen.every((r) => /^☄️ .* (By eye|With binoculars|With a small telescope)/.test(r)),
+    `all ${all.n} shown (more to come); closer than the Moon: ${moon.map((r) => r.name).join(', ')}; "${apo?.text.slice(0, 150)}…"; ${seen.length} seen from Madrid`);
+  // Its path across the sky from Madrid.
+  await p.click('[data-show="moon"]'); await p.waitForTimeout(400);
+  await p.click('[data-neo="99942"] [data-neo-act="sky"]');
+  await p.waitForFunction(() => window.atlas.sky.info.open && window.atlas.sky.info.track?.segs > 0, null, { timeout: 20000 }).catch(() => {});
+  await p.waitForTimeout(800);
+  const tr = await p.evaluate(() => ({ t: window.atlas.sky.info.track, jd: window.atlas.sky.info.jd, frame: window.atlas.sky.info.frame }));
+  check(tr.t?.id === 'neo:99942' && tr.t.segs > 40 && tr.t.ticks >= 3 && tr.t.on && Math.abs(tr.t.km - 39400) < 1500 && tr.frame === 'horizon' && Math.abs(tr.jd - 2462240.366) < 0.2,
+    `Apophis across Madrid's sky on 13 April 2029: ${tr.t?.segs} stretches, ${tr.t?.ticks} times marked, on screen at (${Math.round(tr.t?.x)}, ${Math.round(tr.t?.y)}), ${tr.t?.km?.toLocaleString('en')} km away`);
+  // Its flyby round the Earth.
+  await p.evaluate(() => window.atlas.sky.close());
+  await p.evaluate((jd) => window.atlas.tonight.open({ lon: -3.7, lat: 40.42, label: 'Madrid', jd }, { k: 'neo' }), jd);
+  await p.waitForFunction(() => document.querySelectorAll('[data-scope="neo-all"] [data-neo]').length > 0, null, { timeout: 20000 }).catch(() => {});
+  await p.click('[data-show="moon"]'); await p.waitForTimeout(400);
+  await p.click('[data-neo="99942"] [data-neo-act="flyby"]');
+  await p.waitForFunction(() => window.atlas.around.info.flyby?.on, null, { timeout: 20000 }).catch(() => {});
+  await p.waitForTimeout(1000);
+  const f0 = await p.evaluate(() => ({ f: window.atlas.around.info.flyby, playing: window.atlas.around.info.playing, open: window.atlas.tonight.isOpen, on: window.atlas.around.info.on, bar: document.querySelector('[data-around="fly"]')?.textContent ?? '' }));
+  await p.waitForTimeout(3000);
+  const f1 = await p.evaluate(() => ({ f: window.atlas.around.info.flyby, bar: document.querySelector('[data-around="fly"]')?.textContent ?? '' }));
+  check(!f0.open && f0.on && f0.playing && f0.f?.id === '99942' && f0.f.on && !!f0.f.ca && f1.f.km < f0.f.km - 5000 && /^☄️Apophis: [\d,]+ km away \([\d.]+× the Moon’s distance\)/.test(f1.bar),
+    `the flyby round the Earth: Tonight's sky closed, time plays, ${Math.round(f0.f?.km ?? 0).toLocaleString('en')} → ${Math.round(f1.f?.km ?? 0).toLocaleString('en')} km; the bar "${f1.bar}"`);
+  await p.click('[data-around="fly-end"]'); await p.waitForTimeout(300);
+  const gone = await p.evaluate(() => ({ f: window.atlas.around.info.flyby, hidden: document.querySelector('[data-around="fly"]')?.hidden }));
+  check(gone.f === null && gone.hidden, 'its ✕ ends the flyby');
+  // The close ones among the coming events.
+  await p.evaluate((jd) => window.atlas.tonight.open({ lon: -3.7, lat: 40.42, label: 'Madrid', jd }, { k: 'events' }), jd);
+  await p.waitForFunction(() => window.atlas.tonight.info.events > 0, null, { timeout: 30000 }).catch(() => {});
+  await p.waitForTimeout(500);
+  const ev = await p.evaluate(() => [...document.querySelectorAll('.scope-event[data-event="asteroid"]')].map((r) => r.innerText.replace(/\s+/g, ' ')));
+  check(ev.length >= 1 && ev.every((r) => /^☄️ Asteroid \S.* passes the Earth/.test(r)), `coming up: ${ev.map((r) => r.slice(0, 80)).join(' / ')}`);
+  check(!sc.errors.length, `light pollution and asteroids: no page errors${sc.errors.length ? ': ' + sc.errors.join(' | ') : ''}`);
+  await sc.ctx.close();
+  // In Spanish.
+  const es = await open({ ...tz, locale: 'es-MX' }, '#p=globe&l=political&c=-3.7,40.4,1.1&lang=es');
+  await es.page.evaluate((jd) => window.atlas.tonight.open({ lon: -3.7, lat: 40.42, label: 'Madrid', jd }, { k: 'neo' }), jd);
+  await es.page.waitForFunction(() => document.querySelectorAll('[data-scope="neo-all"] [data-neo]').length > 0, null, { timeout: 20000 }).catch(() => {});
+  await es.page.click('[data-show="moon"]'); await es.page.waitForTimeout(400);
+  const esT = await es.page.evaluate(() => ({ title: document.querySelector('.sheet-title-text')?.textContent ?? '', apo: document.querySelector('[data-neo="99942"]')?.innerText.replace(/\s+/g, ' ') ?? '' }));
+  check(esT.title === 'Asteroides que pasan cerca' && /más cerca que la Luna/.test(esT.apo) && /A simple vista desde un lugar oscuro/.test(esT.apo), `in Spanish: "${esT.title}"; "${esT.apo.slice(0, 120)}…"`);
+  check(!es.errors.length, `light pollution and asteroids in Spanish: no page errors${es.errors.length ? ': ' + es.errors.join(' | ') : ''}`);
+  await es.ctx.close();
+}
+
 await browser.close();
 console.log(failures.length ? `\n${failures.length} check(s) failed` : '\nall checks passed');
 process.exit(failures.length ? 1 : 0);

@@ -2,7 +2,7 @@
 // oppositions, Mercury and Venus at their best, meteor showers, supermoons, equinoxes) in words for the place; the
 // Moon through a telescope (the craters, mountains and seas on the line of sunrise or sunset tonight, named on the
 // Moon); and tonight's clouds, steadiness and dew from Open-Meteo, fetched only when the reader allows it.
-import { Sparkles, Cloud } from 'lucide';
+import { Sparkles, Cloud, Orbit } from 'lucide';
 import { h, icon, clear } from '../ui/dom';
 import { L, tx, fmtNumber } from '../app/i18n';
 import { loadJSON } from '../data/store';
@@ -14,6 +14,9 @@ import { telescope, saveTelescope } from './scope-store';
 import { drawDisc, type Tex } from './tonight-draw';
 import { type Ctx, darkWindow } from './scope-views';
 import type { SkyEvent } from './scope-events';
+import type { SkyTrack } from './sky';
+import { loadNeo, neoById, seenHere, easyToSee, trackOf, closeWords, seenWords } from './scope-neoview';
+import { utc, neoName, AU_KM, LD_KM, type Approach } from './scope-neo';
 
 // ---- coming up ----------------------------------------------------------------------------------------------------------
 
@@ -24,7 +27,7 @@ const BODY: Record<string, () => string> = {
   pollux: () => L('Pollux', 'Pólux'), M45: () => L('the Pleiades', 'las Pléyades'), M44: () => L('the Beehive Cluster', 'el cúmulo del Pesebre'),
 };
 const cap = (s: string) => s.charAt(0).toLocaleUpperCase() + s.slice(1);
-const ICON: Record<SkyEvent['kind'], string> = { 'lunar-eclipse': '🌘', 'solar-eclipse': '🌞', conjunction: '🤝', opposition: '🪐', elongation: '🌅', shower: '🌠', season: '🗓️', supermoon: '🌕' };
+const ICON: Record<SkyEvent['kind'], string> = { 'lunar-eclipse': '🌘', 'solar-eclipse': '🌞', conjunction: '🤝', opposition: '🪐', elongation: '🌅', shower: '🌠', season: '🗓️', supermoon: '🌕', asteroid: '☄️' };
 
 let cache: { key: string; events: SkyEvent[] } | null = null;
 /** The events from tonight for `days` days (eclipses for a year), worked out once per place and day. */
@@ -32,14 +35,24 @@ export async function eventsFor(ctx: Ctx, days = 120): Promise<SkyEvent[]> {
   const p = ctx.place;
   const key = `${p.lon},${p.lat},${Math.floor(ctx.night.w[0])},${days}`;
   if (cache?.key === key) return cache.events;
-  const [E, d] = await Promise.all([import('./scope-events'), loadScope()]);
+  const [E, d, neo] = await Promise.all([import('./scope-events'), loadScope(), loadNeo().catch(() => [] as Approach[])]);
   const events = E.skyEvents(ctx.night.w[0], days, p.lon, p.lat, d.showers.map((s) => ({ id: s.id, peakSL: s.peakSL, ra: s.ra, dec: s.dec, zhr: s.zhr })));
+  // Asteroids passing close (v0.61.0): those closer than the Moon, and those you can see from here.
+  const jd1 = ctx.night.w[0] + days;
+  for (const a of neo) {
+    const ca = utc(a.jd);
+    if (ca < ctx.night.w[0] || ca > jd1) continue;
+    const s = seenHere(ctx, a), near = a.au * AU_KM < LD_KM;
+    if (!near && !easyToSee(s)) continue;
+    events.push({ kind: 'asteroid', jd: ca, a: a.id, value: a.au * AU_KM, visible: easyToSee(s), best: easyToSee(s) ? s!.jd : undefined, alt: s?.alt });
+  }
+  events.sort((x, y) => x.jd - y.jd);
   cache = { key, events };
   return events;
 }
 
 /** An event in words: a title and a line of detail for the place. */
-export function eventWords(ctx: Ctx, e: SkyEvent, showers: ShowerInfo[]): { title: string; detail: string; target?: string } {
+export function eventWords(ctx: Ctx, e: SkyEvent, showers: ShowerInfo[]): { title: string; detail: string; target?: string; track?: SkyTrack; neo?: Approach } {
   const t = (jd: number | undefined) => (jd == null ? '—' : ctx.time(jd));
   switch (e.kind) {
     case 'lunar-eclipse': {
@@ -74,6 +87,11 @@ export function eventWords(ctx: Ctx, e: SkyEvent, showers: ShowerInfo[]): { titl
     }
     case 'supermoon':
       return { title: L('Supermoon', 'Superluna'), target: 'moon', detail: L('The full Moon only {0} km away: a little bigger and brighter.', 'La Luna llena a solo {0} km: un poco más grande y brillante.', fmtNumber(Math.round((e.value ?? 0) / 100) * 100)) };
+    case 'asteroid': {
+      const a = neoById(e.a);
+      if (!a) return { title: e.a, detail: '' };
+      return { title: L('Asteroid {0} passes the Earth', 'El asteroide {0} pasa junto a la Tierra', neoName(a)), detail: `${closeWords(a)}. ${seenWords(ctx, seenHere(ctx, a))}`, target: `neo:${a.id}`, track: trackOf(a), neo: a };
+    }
     case 'season': {
       const w = { march: L('March equinox', 'Equinoccio de marzo'), june: L('June solstice', 'Solsticio de junio'), september: L('September equinox', 'Equinoccio de septiembre'), december: L('December solstice', 'Solsticio de diciembre') }[e.a] ?? e.a;
       return { title: w, detail: ctx.place.lat >= 0 ? ({ march: L('Spring begins in the north.', 'Empieza la primavera en el norte.'), june: L('The longest day in the north.', 'El día más largo en el norte.'), september: L('Autumn begins in the north.', 'Empieza el otoño en el norte.'), december: L('The longest night in the north.', 'La noche más larga en el norte.') }[e.a] ?? '')
@@ -96,9 +114,14 @@ export function eventsList(ctx: Ctx, max: number, onlyVisible: boolean, info: { 
       const row = h('div', { class: `scope-event${e.visible ? '' : ' off'}`, 'data-event': e.kind },
         h('span', { class: 'scope-event-icon' }, ICON[e.kind]),
         h('div', { class: 'scope-event-text' }, h('div', null, h('strong', null, w.title), h('span', { class: 'muted small' }, ` · ${when}`)), h('div', { class: 'small' }, w.detail)));
+      if (w.neo) {
+        const f = h('button', { type: 'button', class: 'icon-btn sm', 'data-neo-act': 'flyby', 'aria-label': L('See the flyby', 'Ver el paso') }, icon(Orbit, 16));
+        f.addEventListener('click', () => ctx.flyby(w.neo!));
+        row.append(f);
+      }
       if (w.target && e.visible) {
         const b = h('button', { type: 'button', class: 'icon-btn sm', 'aria-label': L('See it in the sky', 'Verlo en el cielo') }, icon(Sparkles, 16));
-        b.addEventListener('click', () => ctx.inSky(w.target!, e.best ?? e.jd));
+        b.addEventListener('click', () => ctx.inSky(w.target!, e.best ?? e.jd, w.track));
         row.append(b);
       }
       box.append(row);

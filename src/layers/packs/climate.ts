@@ -2,8 +2,8 @@
 import { geoContains } from 'd3-geo';
 import type { Topology } from 'topojson-specification';
 import { loadJSON, shapesFrom, type Shape } from '../../data/store';
-import { lang, tx, L, Lc } from '../../app/i18n';
-import { paletteRaster, setDayNightProbe } from '../rasterdata';
+import { lang, tx, L, Lc, fmtNumber } from '../../app/i18n';
+import { paletteRaster, setDayNightProbe, decode, sampleGrid, type GridSample } from '../rasterdata';
 import type { App } from '../../app/app';
 import type { LayerDef, RenderCtx } from '../types';
 
@@ -162,6 +162,44 @@ const cityLights = paletteRaster({
   note: { en: 'Combine with “Day and night” and “Satellite” for a live night view.', es: 'Combínalo con «Día y noche» y «Satélite» para ver la noche en vivo.' },
 });
 
+// ---- Light pollution (v0.61.0) ---------------------------------------------------------------
+// How bright the night sky is overhead (mag/arcsec²), estimated from the light of 200,000 towns (Walker's law, as Your
+// sky in Tonight's sky works it out): painted on the Bortle scale, from truly dark (Bortle 1–2) to a city's centre.
+// Values: 0 natural, 1..255 for 21.95 down to 15.0 mag/arcsec² (scripts/data/rasters/build_lightpollution.py).
+const SKY_KIND: [number, () => string][] = [
+  [18.94, () => L('City sky', 'Cielo de ciudad')], [20.49, () => L('Suburban sky', 'Cielo de las afueras')],
+  [21.89, () => L('Countryside sky', 'Cielo de campo')], [99, () => L('Truly dark sky', 'Cielo muy oscuro')],
+];
+const BORTLE = [21.99, 21.89, 21.69, 20.49, 19.5, 18.94, 18.38, 17.8];
+const lightPollutionBase = paletteRaster({
+  id: 'lightpollution', category: 'people', icon: '🌃', file: 'lightpollution.png', defaultOpacity: 0.85, stackOrder: 6,
+  name: { en: 'Light pollution', es: 'Contaminación lumínica' },
+  desc: { en: 'How bright the night sky is overhead, from a city’s centre to a truly dark sky: where to go to see the stars.', es: 'Qué tan brillante es el cielo nocturno sobre tu cabeza, del centro de una ciudad a un cielo muy oscuro: adónde ir para ver las estrellas.' },
+  keywords: 'light pollution dark sky bortle stars stargazing telescope contaminacion luminica cielo oscuro estrellas telescopio',
+  credit: 'Towns © GeoNames (CC BY 4.0), modelled sky glow (Walker’s law)',
+  stops: [[0, '#1b2a6b55'], [0.04, '#2552b0b0'], [0.15, '#2f9e5a'], [0.21, '#86c443'], [0.3, '#ead53b'], [0.4, '#f39a2a'], [0.48, '#e2402f'], [0.58, '#d93a8f'], [0.75, '#f6c9e8'], [1, '#ffffff']],
+  legendStops: ['#1b2a6b', '#2f9e5a', '#ead53b', '#f39a2a', '#e2402f', '#d93a8f', '#ffffff'], min: 'Bortle 2', mid: 'Bortle 5', max: 'Bortle 9',
+  encoding: { kind: 'linear', min: 21.95, max: 15.0 }, unit: 'mag/arcsec²', digits: 1, pickLabel: { en: 'Night sky overhead', es: 'Cielo nocturno sobre tu cabeza' },
+  note: { en: 'An estimate from the towns’ light, not a satellite measurement. Tonight’s sky → Your sky works out your sky with the Moon.', es: 'Una estimación a partir de la luz de los pueblos y ciudades, no una medición satelital. El cielo de esta noche → Tu cielo calcula tu cielo con la Luna.' },
+});
+const lightPollution: typeof lightPollutionBase = {
+  ...lightPollutionBase,
+  pick(lon, lat, inst, lg) {
+    const rows = lightPollutionBase.pick!(lon, lat, inst, lg) ?? [];
+    const grid = inst.state.grid as GridSample | undefined;
+    if (!grid) return rows;
+    const v = sampleGrid(grid, lon, lat);
+    // 0: no town's light reaches here, a natural sky.
+    if (!v) return [{ label: L('Night sky overhead', 'Cielo nocturno sobre tu cabeza'), value: L('Natural: about {0} mag/arcsec²', 'Natural: unos {0} mag/arcseg²', fmtNumber(22, 1)), icon: '🌌' },
+      { label: L('Bortle {0}', 'Bortle {0}', 1), value: L('Truly dark sky', 'Cielo muy oscuro'), icon: '🔭' }];
+    if (!rows.length) return rows;
+    const sqm = decode(v, { kind: 'linear', min: 21.95, max: 15.0 });
+    const bortle = BORTLE.findIndex((x) => sqm >= x);
+    rows.push({ label: L('Bortle {0}', 'Bortle {0}', bortle < 0 ? 9 : bortle + 1), value: SKY_KIND.find(([s]) => sqm < s)![1](), icon: '🔭' });
+    return rows;
+  },
+};
+
 // ---- Animated winds --------------------------------------------------------------------------
 interface WindField { nx: number; ny: number; lon0: number; lat0: number; dx: number; dy: number; u: Float32Array; v: Float32Array }
 let windData: { months: Record<string, { u: number[]; v: number[] }>; nx: number; ny: number; lon0: number; lat0: number; dx: number; dy: number } | null = null;
@@ -273,6 +311,6 @@ const winds: LayerDef = {
 };
 
 export default function register(app: App) {
-  app.register([koppen, vegetation, temperature, precipitation, sst, winds, population, cityLights]);
+  app.register([koppen, vegetation, temperature, precipitation, sst, winds, population, cityLights, lightPollution]);
   setDayNightProbe(() => app.isActive('daynight'));
 }

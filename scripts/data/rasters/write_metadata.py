@@ -41,13 +41,23 @@ KOPPEN = {
     "attribution": "Köppen-Geiger classification after Kottek et al. (2006) and Rubel et al. (2017), colours after Beck et al. (2018)",
 }
 
+LIGHTPOLLUTION = {
+    "encoding": "gray-linear", "min": 21.95, "max": 15.0, "gamma": 1.0,
+    "units": "night-sky brightness overhead, mag/arcsec² (larger is darker)",
+    "decode": "v == 0: natural (22.0 or darker); else value = 21.95 + (v-1)/254 * (15.0 - 21.95)",
+    "period": "GeoNames cities500 snapshot (2024)",
+    "attribution": "Towns © GeoNames (geonames.org), CC BY 4.0; country income groups from Natural Earth (public domain)",
+    "note": "Modelled sky glow (Walker's law, fitted to reference skies within about 0.4 mag rms), not satellite data: scripts/data/rasters/build_lightpollution.py.",
+}
+
 STATIC = {
+    "lightpollution.png": LIGHTPOLLUTION,
     "bluemarble-4k.jpg": BMNG, "bluemarble-2k.jpg": BMNG,
     "relief-8k.jpg": RELIEF, "relief-4k.jpg": RELIEF,
     "etopo-4k.jpg": ETOPO,
 }
 ORDER = ["bluemarble-4k.jpg", "bluemarble-2k.jpg", "relief-8k.jpg", "relief-4k.jpg", "etopo-4k.jpg",
-         "population.png", "citylights.png", "sst.png", "temperature.png", "precipitation.png", "koppen.png"]
+         "population.png", "citylights.png", "lightpollution.png", "sst.png", "temperature.png", "precipitation.png", "koppen.png"]
 
 
 def main():

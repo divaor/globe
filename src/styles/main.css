@@ -210,6 +210,9 @@ html.map-light .brand-name { color: #1d2433; text-shadow: 0 0 6px rgba(255,255,2
 .around-orbit-head { font-size: var(--fs-sm); font-weight: 650; }
 .around-orbit-track { display: block; height: 5px; border-radius: var(--r-xs); background: var(--chip); overflow: hidden; }
 .around-orbit-fill { display: block; height: 100%; background: var(--accent-grad); }
+.around-fly { flex: 1 0 100%; display: flex; align-items: center; gap: 6px; padding: 0 2px 2px 4px; font-size: var(--fs-sm); font-weight: 600; }
+.around-fly[hidden] { display: none; }
+.around-fly-text { flex: 1; min-width: 0; }
 html.mode-world .around-bar { bottom: calc(var(--wd-h, 130px) + 96px + var(--safe-b)); }
 html.orrery-open .around-bar, html.orrery-open .around-menu, html.t3d-open .around-bar { visibility: hidden; }
 /* A message shows above the play bar, not over it. */

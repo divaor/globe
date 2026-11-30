@@ -4,7 +4,7 @@
 // astronomy-engine (Don Cross, MIT licence), loaded only when this list is opened. Checked by scripts/test/scope.mjs.
 import * as AE from 'astronomy-engine';
 
-export type EventKind = 'lunar-eclipse' | 'solar-eclipse' | 'conjunction' | 'opposition' | 'elongation' | 'shower' | 'season' | 'supermoon';
+export type EventKind = 'lunar-eclipse' | 'solar-eclipse' | 'conjunction' | 'opposition' | 'elongation' | 'shower' | 'season' | 'supermoon' | 'asteroid';
 export interface SkyEvent {
   kind: EventKind;
   /** The moment (Julian Day, UT): greatest eclipse, closest approach, the peak. */
@@ -13,7 +13,8 @@ export interface SkyEvent {
   a: string; b?: string;
   /** Eclipse: penumbral, partial, total, annular; elongation: morning or evening; season: the event. */
   sub?: string;
-  /** Degrees apart (conjunction), elongation (degrees), part of the Sun covered (0–1), ZHR, km away (supermoon). */
+  /** Degrees apart (conjunction), elongation (degrees), part of the Sun covered (0–1), ZHR, km away (supermoon,
+   *  asteroid: added by scope-extras.ts from neo.json, `a` its id). */
   value?: number;
   /** From the place: can it be seen, when best (jd) and how high (degrees) then. */
   visible: boolean; best?: number; alt?: number;

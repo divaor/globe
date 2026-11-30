@@ -1,6 +1,6 @@
 {
  "about": "The app's texts, by their English (scripts/i18n/extract.mjs). A language file, public/data/i18n/<lang>.json, maps each \"en\" (or \"key\", for a text with a context: the same English with another meaning) to its translation; \"es\" is the Spanish, for reference.",
- "count": 5577,
+ "count": 5611,
  "messages": [
   {
    "en": " (below sea level)",
@@ -135,7 +135,7 @@
    "es": "1 día/s",
    "where": [
     "src/sky/sky.ts:27",
-    "src/space/around.ts:53",
+    "src/space/around.ts:54",
     "src/space/orrery.ts:38"
    ]
   },
@@ -143,7 +143,7 @@
    "en": "1 full orbit since today",
    "es": "1 vuelta completa desde hoy",
    "where": [
-    "src/space/around.ts:1092"
+    "src/space/around.ts:1194"
    ]
   },
   {
@@ -151,7 +151,7 @@
    "es": "1 hora/s",
    "where": [
     "src/sky/sky.ts:26",
-    "src/space/around.ts:52"
+    "src/space/around.ts:53"
    ]
   },
   {
@@ -165,7 +165,7 @@
    "en": "1 month/s",
    "es": "1 mes/s",
    "where": [
-    "src/space/around.ts:55",
+    "src/space/around.ts:56",
     "src/space/orrery.ts:40"
    ]
   },
@@ -173,7 +173,7 @@
    "en": "1 week/s",
    "es": "1 semana/s",
    "where": [
-    "src/space/around.ts:54",
+    "src/space/around.ts:55",
     "src/space/orrery.ts:39"
    ]
   },
@@ -188,7 +188,7 @@
    "en": "1 year/s",
    "es": "1 año/s",
    "where": [
-    "src/space/around.ts:56",
+    "src/space/around.ts:57",
     "src/space/orrery.ts:41"
    ]
   },
@@ -231,7 +231,7 @@
    "en": "10 years/s",
    "es": "10 años/s",
    "where": [
-    "src/space/around.ts:57",
+    "src/space/around.ts:58",
     "src/space/orrery.ts:42"
    ]
   },
@@ -469,7 +469,7 @@
    "en": "6×30 finder scope",
    "es": "Buscador 6×30",
    "where": [
-    "src/sky/scope-views.ts:239"
+    "src/sky/scope-views.ts:244"
    ]
   },
   {
@@ -511,14 +511,14 @@
    "en": "8×50 finder scope",
    "es": "Buscador 8×50",
    "where": [
-    "src/sky/scope-views.ts:239"
+    "src/sky/scope-views.ts:244"
    ]
   },
   {
    "en": "9×50 right-angle finder",
    "es": "Buscador acodado 9×50",
    "where": [
-    "src/sky/scope-views.ts:239"
+    "src/sky/scope-views.ts:244"
    ]
   },
   {
@@ -602,7 +602,7 @@
    "en": "A UHC or OIII filter cuts the towns’ light and helps nebulae that glow (not galaxies or clusters).",
    "es": "Un filtro UHC u OIII corta la luz de las ciudades y ayuda con las nebulosas que brillan (no con galaxias ni cúmulos).",
    "where": [
-    "src/sky/scope-yoursky.ts:404"
+    "src/sky/scope-yoursky.ts:452"
    ]
   },
   {
@@ -644,7 +644,7 @@
    "en": "A bright Moon is up all through the dark hours: keep faint galaxies for the nights around the new moon ({0}).",
    "es": "Una Luna brillante está arriba durante todas las horas oscuras: deja las galaxias tenues para las noches cercanas a la luna nueva ({0}).",
    "where": [
-    "src/sky/scope-yoursky.ts:187"
+    "src/sky/scope-yoursky.ts:219"
    ]
   },
   {
@@ -854,14 +854,14 @@
    "en": "A faint blue dot: it needs a telescope and a star chart.",
    "es": "Un punto azul y tenue: necesita un telescopio y un mapa del cielo.",
    "where": [
-    "src/sky/tonight.ts:497"
+    "src/sky/tonight.ts:508"
    ]
   },
   {
    "en": "A faint blue-green dot: find it with a star chart and binoculars.",
    "es": "Un punto azul verdoso y tenue: búscalo con un mapa del cielo y binoculares.",
    "where": [
-    "src/sky/tonight.ts:496"
+    "src/sky/tonight.ts:507"
    ]
   },
   {
@@ -1159,7 +1159,7 @@
    "en": "A new region to fill in today",
    "es": "Una nueva región para colorear hoy",
    "where": [
-    "src/features.ts:183"
+    "src/features.ts:185"
    ]
   },
   {
@@ -1334,7 +1334,7 @@
    "en": "A sky meter reads between 15 and 22.5.",
    "es": "Un medidor de cielo marca entre 15 y 22.5.",
    "where": [
-    "src/sky/scope-yoursky.ts:238"
+    "src/sky/scope-yoursky.ts:270"
    ]
   },
   {
@@ -1369,7 +1369,7 @@
    "en": "A small orange disc: dark markings and a white polar cap show from ×150.",
    "es": "Un pequeño disco naranja: sus manchas oscuras y un casquete polar blanco se ven desde ×150.",
    "where": [
-    "src/sky/tonight.ts:493"
+    "src/sky/tonight.ts:504"
    ]
   },
   {
@@ -1425,7 +1425,7 @@
    "en": "A telescope",
    "es": "Un telescopio",
    "where": [
-    "src/sky/scope-views.ts:119"
+    "src/sky/scope-views.ts:124"
    ]
   },
   {
@@ -1847,7 +1847,7 @@
    "en": "About {0} km to the {1}: {2} (Bortle {3}).",
    "es": "A unos {0} km hacia {1}: {2} (Bortle {3}).",
    "where": [
-    "src/sky/scope-yoursky.ts:383"
+    "src/sky/scope-yoursky.ts:431"
    ]
   },
   {
@@ -1959,7 +1959,7 @@
    "en": "Add an eyepiece",
    "es": "Agregar un ocular",
    "where": [
-    "src/sky/scope-views.ts:296"
+    "src/sky/scope-views.ts:301"
    ]
   },
   {
@@ -2046,8 +2046,8 @@
    "es": "Complementos",
    "where": [
     "src/addons/panel.ts:68",
-    "src/features.ts:250",
-    "src/features.ts:251",
+    "src/features.ts:252",
+    "src/features.ts:253",
     "src/ui/filters.ts:17"
    ]
   },
@@ -2069,7 +2069,7 @@
    "en": "Added to your observing list",
    "es": "Agregado a tu lista de observación",
    "where": [
-    "src/sky/scope-views.ts:194"
+    "src/sky/scope-views.ts:199"
    ]
   },
   {
@@ -2243,14 +2243,14 @@
    "en": "Aim high and away from the glow of {0} (to the {1}): the sky is darkest overhead.",
    "es": "Apunta alto y lejos del resplandor de {0} (hacia {1}): el cielo es más oscuro sobre tu cabeza.",
    "where": [
-    "src/sky/scope-yoursky.ts:401"
+    "src/sky/scope-yoursky.ts:449"
    ]
   },
   {
    "en": "Aim high: the sky is darkest overhead.",
    "es": "Apunta alto: el cielo es más oscuro sobre tu cabeza.",
    "where": [
-    "src/sky/scope-yoursky.ts:402"
+    "src/sky/scope-yoursky.ts:450"
    ]
   },
   {
@@ -2292,7 +2292,7 @@
    "en": "Aldebaran",
    "es": "Aldebarán",
    "where": [
-    "src/sky/scope-extras.ts:23"
+    "src/sky/scope-extras.ts:26"
    ]
   },
   {
@@ -2339,7 +2339,7 @@
     "src/layers/packs/green.ts:385",
     "src/layers/packs/wild.ts:180",
     "src/layers/packs/wild.ts:284",
-    "src/sky/scope-views.ts:89"
+    "src/sky/scope-neoview.ts:115"
    ]
   },
   {
@@ -2365,10 +2365,17 @@
    ]
   },
   {
+   "en": "All asteroids passing close",
+   "es": "Todos los asteroides que pasan cerca",
+   "where": [
+    "src/sky/tonight.ts:286"
+   ]
+  },
+  {
    "en": "All at the same magnification, as in a telescope tonight",
    "es": "Todos al mismo aumento, como en un telescopio esta noche",
    "where": [
-    "src/sky/tonight.ts:481"
+    "src/sky/tonight.ts:492"
    ]
   },
   {
@@ -2382,7 +2389,7 @@
    "en": "All coming events",
    "es": "Todos los próximos eventos",
    "where": [
-    "src/sky/tonight.ts:280"
+    "src/sky/tonight.ts:283"
    ]
   },
   {
@@ -2417,7 +2424,7 @@
    "en": "All night",
    "es": "Toda la noche",
    "where": [
-    "src/sky/tonight.ts:455"
+    "src/sky/tonight.ts:466"
    ]
   },
   {
@@ -2438,7 +2445,7 @@
    "en": "All of time since the Big Bang in one year: where today falls",
    "es": "Todo el tiempo desde el Big Bang en un año: dónde cae hoy",
    "where": [
-    "src/features.ts:227"
+    "src/features.ts:229"
    ]
   },
   {
@@ -2726,10 +2733,17 @@
    ]
   },
   {
+   "en": "An estimate from the towns’ light, not a satellite measurement. Tonight’s sky → Your sky works out your sky with the Moon.",
+   "es": "Una estimación a partir de la luz de los pueblos y ciudades, no una medición satelital. El cielo de esta noche → Tu cielo calcula tu cielo con la Luna.",
+   "where": [
+    "src/layers/packs/climate.ts:183"
+   ]
+  },
+  {
    "en": "An estimate from the towns’ sizes: check roads, access and local lights before you go.",
    "es": "Una estimación a partir del tamaño de los pueblos y ciudades: revisa caminos, acceso y luces locales antes de ir.",
    "where": [
-    "src/sky/scope-yoursky.ts:385"
+    "src/sky/scope-yoursky.ts:433"
    ]
   },
   {
@@ -2883,7 +2897,7 @@
    "en": "Annular eclipse of the Sun (a ring of fire)",
    "es": "Eclipse anular de Sol (un anillo de fuego)",
    "where": [
-    "src/sky/scope-extras.ts:50"
+    "src/sky/scope-extras.ts:63"
    ]
   },
   {
@@ -2904,7 +2918,7 @@
    "en": "Another night",
    "es": "Otra noche",
    "where": [
-    "src/sky/tonight.ts:352"
+    "src/sky/tonight.ts:363"
    ]
   },
   {
@@ -2967,7 +2981,7 @@
    "en": "Antares",
    "es": "Antares",
    "where": [
-    "src/sky/scope-extras.ts:23"
+    "src/sky/scope-extras.ts:26"
    ]
   },
   {
@@ -3045,7 +3059,7 @@
    "en": "Aperture (mirror or lens)",
    "es": "Apertura (espejo o lente)",
    "where": [
-    "src/sky/scope-views.ts:270"
+    "src/sky/scope-views.ts:275"
    ]
   },
   {
@@ -3094,7 +3108,7 @@
    "en": "Apparent field",
    "es": "Campo aparente",
    "where": [
-    "src/sky/scope-views.ts:293"
+    "src/sky/scope-views.ts:298"
    ]
   },
   {
@@ -3497,7 +3511,7 @@
    "en": "As your eyes see the Moon now; in a telescope it may be upside down or mirrored. Sun’s colongitude {0}°.",
    "es": "Como tus ojos ven la Luna ahora; en un telescopio puede verse de cabeza o reflejada. Colongitud del Sol {0}°.",
    "where": [
-    "src/sky/scope-extras.ts:174"
+    "src/sky/scope-extras.ts:197"
    ]
   },
   {
@@ -3527,6 +3541,28 @@
    "es": "Asteroide",
    "where": [
     "src/space/space.ts:19"
+   ]
+  },
+  {
+   "en": "Asteroid {0} passes the Earth",
+   "es": "El asteroide {0} pasa junto a la Tierra",
+   "where": [
+    "src/sky/scope-extras.ts:93"
+   ]
+  },
+  {
+   "en": "Asteroids passing close",
+   "es": "Asteroides que pasan cerca",
+   "where": [
+    "src/sky/tonight.ts:288",
+    "src/sky/tonight.ts:305"
+   ]
+  },
+  {
+   "en": "Asteroids passing near the Earth until 2032, from NASA JPL: the closer ones of every size, the bigger ones farther out. Seen from {0}, worked out on your device. None of these passes can hit the Earth.",
+   "es": "Asteroides que pasan cerca de la Tierra hasta 2032, según el JPL de la NASA: los más cercanos de todos los tamaños y los más grandes también más lejos. Vistos desde {0}, calculado en tu dispositivo. Ninguno de estos pasos puede chocar con la Tierra.",
+   "where": [
+    "src/sky/scope-neoview.ts:125"
    ]
   },
   {
@@ -3618,7 +3654,7 @@
    "en": "At its highest",
    "es": "En lo más alto",
    "where": [
-    "src/sky/tonight.ts:392"
+    "src/sky/tonight.ts:403"
    ]
   },
   {
@@ -3632,7 +3668,7 @@
    "en": "At night",
    "es": "De noche",
    "where": [
-    "src/sky/tonight.ts:455"
+    "src/sky/tonight.ts:466"
    ]
   },
   {
@@ -3730,7 +3766,7 @@
    "en": "At {0}: stars to magnitude {1} overhead.",
    "es": "A las {0}: estrellas hasta magnitud {1} sobre tu cabeza.",
    "where": [
-    "src/sky/scope-yoursky.ts:171"
+    "src/sky/scope-yoursky.ts:203"
    ]
   },
   {
@@ -3829,14 +3865,14 @@
    "en": "Autumn begins in the north.",
    "es": "Empieza el otoño en el norte.",
    "where": [
-    "src/sky/scope-extras.ts:79"
+    "src/sky/scope-extras.ts:97"
    ]
   },
   {
    "en": "Autumn begins in the south.",
    "es": "Empieza el otoño en el sur.",
    "where": [
-    "src/sky/scope-extras.ts:80"
+    "src/sky/scope-extras.ts:98"
    ]
   },
   {
@@ -3892,7 +3928,7 @@
    "en": "Away from lights, give your eyes 15 minutes to adapt. Find {0}, {1}. Tap the chart that shows as many stars as you can see (the faintest from the corner of your eye).",
    "es": "Lejos de las luces, dale a tus ojos 15 minutos para adaptarse. Busca {0}, {1}. Toca la carta que muestra tantas estrellas como puedes ver (las más débiles, con el rabillo del ojo).",
    "where": [
-    "src/sky/scope-yoursky.ts:305"
+    "src/sky/scope-yoursky.ts:337"
    ]
   },
   {
@@ -3974,7 +4010,7 @@
    "en": "Back to the estimate",
    "es": "Volver a la estimación",
    "where": [
-    "src/sky/scope-yoursky.ts:241"
+    "src/sky/scope-yoursky.ts:273"
    ]
   },
   {
@@ -4080,7 +4116,7 @@
    "en": "Barlow lens (1 for none)",
    "es": "Lente Barlow (1 si no tienes)",
    "where": [
-    "src/sky/scope-views.ts:299"
+    "src/sky/scope-views.ts:304"
    ]
   },
   {
@@ -4094,7 +4130,7 @@
    "en": "Bars: cloud",
    "es": "Barras: nubes",
    "where": [
-    "src/sky/scope-extras.ts:243"
+    "src/sky/scope-extras.ts:266"
    ]
   },
   {
@@ -4181,7 +4217,7 @@
    "en": "Before dawn",
    "es": "Antes del amanecer",
    "where": [
-    "src/sky/tonight.ts:455"
+    "src/sky/tonight.ts:466"
    ]
   },
   {
@@ -4258,7 +4294,7 @@
    "en": "Below the horizon ({0}°), toward the {1}",
    "es": "Bajo el horizonte ({0}°), hacia {1}",
    "where": [
-    "src/sky/sky.ts:806"
+    "src/sky/sky.ts:881"
    ]
   },
   {
@@ -4360,7 +4396,7 @@
    "en": "Best at {0}, {1} · {2}–{3}",
    "es": "Mejor a las {0}, {1} · {2}–{3}",
    "where": [
-    "src/sky/scope-views.ts:175"
+    "src/sky/scope-views.ts:180"
    ]
   },
   {
@@ -4374,7 +4410,7 @@
    "en": "Best for faint galaxies and nebulae: {0} to {1}, dark and without the Moon.",
    "es": "Lo mejor para galaxias y nebulosas tenues: de {0} a {1}, oscuro y sin la Luna.",
    "where": [
-    "src/sky/tonight.ts:522"
+    "src/sky/tonight.ts:533"
    ]
   },
   {
@@ -4434,7 +4470,7 @@
    "en": "Best seen",
    "es": "Mejor época",
    "where": [
-    "src/sky/sky.ts:879"
+    "src/sky/sky.ts:954"
    ]
   },
   {
@@ -4455,7 +4491,7 @@
    "en": "Best under this sky: the Moon, the planets, double stars, bright clusters and the brighter planetary nebulae. Galaxies fade into the glow.",
    "es": "Lo mejor bajo este cielo: la Luna, los planetas, las estrellas dobles, los cúmulos brillantes y las nebulosas planetarias más brillantes. Las galaxias se pierden en el resplandor.",
    "where": [
-    "src/sky/scope-yoursky.ts:403"
+    "src/sky/scope-yoursky.ts:451"
    ]
   },
   {
@@ -4541,8 +4577,8 @@
    "en": "Binoculars",
    "es": "Binoculares",
    "where": [
-    "src/sky/scope-views.ts:119",
-    "src/sky/scope-views.ts:238"
+    "src/sky/scope-views.ts:124",
+    "src/sky/scope-views.ts:243"
    ]
   },
   {
@@ -4714,7 +4750,7 @@
    "en": "Borders",
    "es": "Límites",
    "where": [
-    "src/sky/sky.ts:338"
+    "src/sky/sky.ts:349"
    ]
   },
   {
@@ -4802,7 +4838,9 @@
    "en": "Bortle {0}",
    "es": "Bortle {0}",
    "where": [
-    "src/sky/scope-yoursky.ts:150"
+    "src/layers/packs/climate.ts:194",
+    "src/layers/packs/climate.ts:198",
+    "src/sky/scope-yoursky.ts:182"
    ]
   },
   {
@@ -4954,7 +4992,7 @@
    "en": "Bright",
    "es": "Brillante",
    "where": [
-    "src/sky/tonight.ts:67"
+    "src/sky/tonight.ts:70"
    ]
   },
   {
@@ -4968,16 +5006,16 @@
    "en": "Brightest star",
    "es": "Estrella más brillante",
    "where": [
-    "src/sky/sky.ts:878"
+    "src/sky/sky.ts:953"
    ]
   },
   {
    "en": "Brightness",
    "es": "Brillo",
    "where": [
-    "src/sky/sky.ts:822",
-    "src/sky/sky.ts:831",
-    "src/sky/sky.ts:858"
+    "src/sky/sky.ts:897",
+    "src/sky/sky.ts:906",
+    "src/sky/sky.ts:933"
    ]
   },
   {
@@ -5201,6 +5239,13 @@
    ]
   },
   {
+   "en": "By eye from a dark place",
+   "es": "A simple vista desde un lugar oscuro",
+   "where": [
+    "src/sky/scope-neoview.ts:58"
+   ]
+  },
+  {
    "en": "By land",
    "es": "Por tierra",
    "where": [
@@ -5232,7 +5277,7 @@
    "en": "By this estimate you are already under a truly dark sky.",
    "es": "Según esta estimación ya estás bajo un cielo muy oscuro.",
    "where": [
-    "src/sky/scope-yoursky.ts:365"
+    "src/sky/scope-yoursky.ts:411"
    ]
   },
   {
@@ -5295,7 +5340,7 @@
    "en": "Caldwell objects",
    "es": "Objetos Caldwell",
    "where": [
-    "src/sky/scope-views.ts:363"
+    "src/sky/scope-views.ts:368"
    ]
   },
   {
@@ -5323,7 +5368,7 @@
    "en": "Callisto",
    "es": "Calisto",
    "where": [
-    "src/sky/tonight.ts:60",
+    "src/sky/tonight.ts:63",
     "src/space/worlds.ts:135"
    ]
   },
@@ -5486,8 +5531,8 @@
    "en": "Catalogue",
    "es": "Catálogo",
    "where": [
-    "src/sky/sky.ts:857",
-    "src/sky/sky.ts:860"
+    "src/sky/sky.ts:932",
+    "src/sky/sky.ts:935"
    ]
   },
   {
@@ -5871,7 +5916,8 @@
    "en": "City sky",
    "es": "Cielo de ciudad",
    "where": [
-    "src/sky/scope-yoursky.ts:40"
+    "src/layers/packs/climate.ts:170",
+    "src/sky/scope-yoursky.ts:41"
    ]
   },
   {
@@ -5913,7 +5959,7 @@
    "en": "Clearest: {0} to {1}.",
    "es": "Más despejado: de {0} a {1}.",
    "where": [
-    "src/sky/scope-extras.ts:238"
+    "src/sky/scope-extras.ts:261"
    ]
   },
   {
@@ -5973,6 +6019,7 @@
     "src/app/i18n.ts:81",
     "src/guide/guide.ts:353",
     "src/guide/guide.ts:353",
+    "src/space/around.ts:1080",
     "src/ui/zoom.ts:32"
    ]
   },
@@ -6009,7 +6056,7 @@
    "en": "Close the sky",
    "es": "Cerrar el cielo",
    "where": [
-    "src/sky/sky.ts:250"
+    "src/sky/sky.ts:261"
    ]
   },
   {
@@ -6027,10 +6074,24 @@
    ]
   },
   {
+   "en": "Closer than the Moon",
+   "es": "Más cerca que la Luna",
+   "where": [
+    "src/sky/scope-neoview.ts:115"
+   ]
+  },
+  {
    "en": "Closest living relatives",
    "es": "Parientes vivos más cercanos",
    "where": [
     "src/deeptime/deeptime.ts:927"
+   ]
+  },
+  {
+   "en": "Closest: {0} km",
+   "es": "Lo más cerca: {0} km",
+   "where": [
+    "src/space/around.ts:182"
    ]
   },
   {
@@ -6044,21 +6105,21 @@
    "en": "Clouds tonight",
    "es": "Nubes esta noche",
    "where": [
-    "src/sky/tonight.ts:284"
+    "src/sky/tonight.ts:290"
    ]
   },
   {
    "en": "Clouds, steadiness of the air and dew hour by hour come from Open-Meteo. To ask for them the app sends your place, rounded to about 10 km; nothing else.",
    "es": "Las nubes, la estabilidad del aire y el rocío hora por hora vienen de Open-Meteo. Para pedirlos, la app envía tu lugar, redondeado a unos 10 km; nada más.",
    "where": [
-    "src/sky/scope-extras.ts:210"
+    "src/sky/scope-extras.ts:233"
    ]
   },
   {
    "en": "Cloudy most of the night.",
    "es": "Nublado la mayor parte de la noche.",
    "where": [
-    "src/sky/scope-extras.ts:238"
+    "src/sky/scope-extras.ts:261"
    ]
   },
   {
@@ -6079,7 +6140,7 @@
    "en": "Clusters",
    "es": "Cúmulos",
    "where": [
-    "src/sky/scope-views.ts:92"
+    "src/sky/scope-views.ts:97"
    ]
   },
   {
@@ -6171,7 +6232,7 @@
    "en": "Colour in the world, country by country",
    "es": "Colorea el mundo, país por país",
    "where": [
-    "src/features.ts:118"
+    "src/features.ts:120"
    ]
   },
   {
@@ -6228,7 +6289,7 @@
    "en": "Coming phases",
    "es": "Próximas fases",
    "where": [
-    "src/sky/tonight.ts:422"
+    "src/sky/tonight.ts:433"
    ]
   },
   {
@@ -6242,15 +6303,15 @@
    "en": "Coming up",
    "es": "Próximamente",
    "where": [
-    "src/sky/scope-views.ts:220"
+    "src/sky/scope-views.ts:225"
    ]
   },
   {
    "en": "Coming up in the sky",
    "es": "Próximamente en el cielo",
    "where": [
-    "src/sky/tonight.ts:282",
-    "src/sky/tonight.ts:299"
+    "src/sky/tonight.ts:285",
+    "src/sky/tonight.ts:305"
    ]
   },
   {
@@ -6325,10 +6386,10 @@
    "en": "Constellation",
    "es": "Constelación",
    "where": [
-    "src/sky/sky.ts:834",
-    "src/sky/sky.ts:853",
-    "src/sky/sky.ts:888",
-    "src/sky/sky.ts:902"
+    "src/sky/sky.ts:909",
+    "src/sky/sky.ts:928",
+    "src/sky/sky.ts:963",
+    "src/sky/sky.ts:977"
    ]
   },
   {
@@ -6434,8 +6495,8 @@
    "es": "Copiado",
    "where": [
     "src/sky/scope-guide.ts:350",
-    "src/sky/scope-views.ts:353",
-    "src/sky/scope-views.ts:390"
+    "src/sky/scope-views.ts:358",
+    "src/sky/scope-views.ts:395"
    ]
   },
   {
@@ -6464,7 +6525,7 @@
    "en": "Copy my log",
    "es": "Copiar mi registro",
    "where": [
-    "src/sky/scope-views.ts:387"
+    "src/sky/scope-views.ts:392"
    ]
   },
   {
@@ -6478,7 +6539,7 @@
    "en": "Copy the plan",
    "es": "Copiar el plan",
    "where": [
-    "src/sky/scope-views.ts:350"
+    "src/sky/scope-views.ts:355"
    ]
   },
   {
@@ -6643,7 +6704,7 @@
    "where": [
     "src/green/finder.ts:91",
     "src/legacy/legacy.ts:174",
-    "src/sky/tonight.ts:163",
+    "src/sky/tonight.ts:166",
     "src/wild/finder.ts:141"
    ]
   },
@@ -6651,42 +6712,50 @@
    "en": "Couldn’t get the forecast (no connection?).",
    "es": "No se pudo obtener el pronóstico (¿sin conexión?).",
    "where": [
-    "src/sky/scope-extras.ts:249"
+    "src/sky/scope-extras.ts:272"
+   ]
+  },
+  {
+   "en": "Couldn’t load the asteroids.",
+   "es": "No se pudieron cargar los asteroides.",
+   "where": [
+    "src/sky/scope-neoview.ts:92",
+    "src/sky/scope-neoview.ts:123"
    ]
   },
   {
    "en": "Couldn’t load the sky’s catalogue.",
    "es": "No se pudo cargar el catálogo del cielo.",
    "where": [
-    "src/sky/scope-views.ts:186"
+    "src/sky/scope-views.ts:191"
    ]
   },
   {
    "en": "Couldn’t work out the coming events.",
    "es": "No se pudieron calcular los próximos eventos.",
    "where": [
-    "src/sky/scope-extras.ts:106"
+    "src/sky/scope-extras.ts:129"
    ]
   },
   {
    "en": "Count when it is dark, with the Sun 12° or more below the horizon.",
    "es": "Cuenta cuando esté oscuro, con el Sol 12° o más bajo el horizonte.",
    "where": [
-    "src/sky/scope-yoursky.ts:281"
+    "src/sky/scope-yoursky.ts:313"
    ]
   },
   {
    "en": "Count when it is dark: from about {0}, when the Sun is 12° below the horizon.",
    "es": "Cuenta cuando esté oscuro: desde alrededor de las {0}, cuando el Sol esté 12° bajo el horizonte.",
    "where": [
-    "src/sky/scope-yoursky.ts:280"
+    "src/sky/scope-yoursky.ts:312"
    ]
   },
   {
    "en": "Counted by you with the stars on {0}.",
    "es": "Lo mediste tú con las estrellas el {0}.",
    "where": [
-    "src/sky/scope-yoursky.ts:138"
+    "src/sky/scope-yoursky.ts:169"
    ]
   },
   {
@@ -6700,7 +6769,7 @@
    "en": "Counting…",
    "es": "Contando…",
    "where": [
-    "src/sky/scope-yoursky.ts:251"
+    "src/sky/scope-yoursky.ts:283"
    ]
   },
   {
@@ -6764,8 +6833,8 @@
    "en": "Country of the day",
    "es": "País del día",
    "where": [
-    "src/features.ts:147",
-    "src/features.ts:186",
+    "src/features.ts:149",
+    "src/features.ts:188",
     "src/fill/states.ts:313",
     "src/fill/states.ts:553"
    ]
@@ -6788,7 +6857,8 @@
    "en": "Countryside sky",
    "es": "Cielo de campo",
    "where": [
-    "src/sky/scope-yoursky.ts:41"
+    "src/layers/packs/climate.ts:171",
+    "src/sky/scope-yoursky.ts:42"
    ]
   },
   {
@@ -7153,8 +7223,8 @@
    "en": "Daily challenge",
    "es": "Reto del día",
    "where": [
-    "src/features.ts:171",
     "src/features.ts:173",
+    "src/features.ts:175",
     "src/learn/learn.ts:475",
     "src/learn/learn.ts:498",
     "src/learn/learn.ts:500"
@@ -7243,7 +7313,7 @@
    "en": "Dark sites are colder and damp: bring warm clothes, and a dew shield keeps the lens or the corrector clear.",
    "es": "Los sitios oscuros son más fríos y húmedos: lleva ropa abrigada, y un parasol antirrocío mantiene despejada la lente o el corrector.",
    "where": [
-    "src/sky/scope-yoursky.ts:407"
+    "src/sky/scope-yoursky.ts:455"
    ]
   },
   {
@@ -7257,14 +7327,14 @@
    "en": "Darker skies nearby",
    "es": "Cielos más oscuros cerca",
    "where": [
-    "src/sky/scope-yoursky.ts:256"
+    "src/sky/scope-yoursky.ts:288"
    ]
   },
   {
    "en": "Darkest from {0} to {1}: stars to magnitude {2} overhead.",
    "es": "Lo más oscuro de {0} a {1}: estrellas hasta magnitud {2} sobre tu cabeza.",
    "where": [
-    "src/sky/scope-yoursky.ts:182"
+    "src/sky/scope-yoursky.ts:214"
    ]
   },
   {
@@ -7300,7 +7370,7 @@
    "en": "Date and time",
    "es": "Fecha y hora",
    "where": [
-    "src/sky/sky.ts:254"
+    "src/sky/sky.ts:265"
    ]
   },
   {
@@ -7321,7 +7391,7 @@
    "en": "Day",
    "es": "Día",
    "where": [
-    "src/sky/tonight.ts:525"
+    "src/sky/tonight.ts:536"
    ]
   },
   {
@@ -7356,14 +7426,14 @@
    "en": "Day {0} of {1} since today · {2} to go",
    "es": "Día {0} de {1} desde hoy · faltan {2}",
    "where": [
-    "src/space/around.ts:1090"
+    "src/space/around.ts:1192"
    ]
   },
   {
    "en": "Daylight",
    "es": "Luz del día",
    "where": [
-    "src/sky/sky.ts:341"
+    "src/sky/sky.ts:352"
    ]
   },
   {
@@ -7398,7 +7468,7 @@
    "en": "Dazzling",
    "es": "Deslumbrante",
    "where": [
-    "src/sky/tonight.ts:67"
+    "src/sky/tonight.ts:70"
    ]
   },
   {
@@ -7434,7 +7504,7 @@
    "en": "December solstice",
    "es": "Solsticio de diciembre",
    "where": [
-    "src/sky/scope-extras.ts:78"
+    "src/sky/scope-extras.ts:96"
    ]
   },
   {
@@ -7484,7 +7554,7 @@
    "en": "Deep sky: galaxies, nebulae, clusters",
    "es": "Cielo profundo: galaxias, nebulosas, cúmulos",
    "where": [
-    "src/sky/tonight.ts:279"
+    "src/sky/tonight.ts:282"
    ]
   },
   {
@@ -7636,7 +7706,7 @@
    "en": "Designation",
    "es": "Designación",
    "where": [
-    "src/sky/sky.ts:836"
+    "src/sky/sky.ts:911"
    ]
   },
   {
@@ -7714,7 +7784,7 @@
    "en": "Dew likely: cap the telescope when you stop, and keep the finder and eyepieces covered.",
    "es": "Probable rocío: tapa el telescopio cuando pares y mantén cubiertos el buscador y los oculares.",
    "where": [
-    "src/sky/scope-extras.ts:241"
+    "src/sky/scope-extras.ts:264"
    ]
   },
   {
@@ -7855,15 +7925,15 @@
    "where": [
     "src/sky/galaxy.ts:350",
     "src/sky/galaxy.ts:360",
-    "src/sky/sky.ts:832",
-    "src/sky/sky.ts:851"
+    "src/sky/sky.ts:907",
+    "src/sky/sky.ts:926"
    ]
   },
   {
    "en": "Distance: {0} km",
    "es": "Distancia: {0} km",
    "where": [
-    "src/sky/tonight.ts:557"
+    "src/sky/tonight.ts:568"
    ]
   },
   {
@@ -7952,7 +8022,7 @@
    "en": "Dots: steadiness, transparency",
    "es": "Puntos: estabilidad, transparencia",
    "where": [
-    "src/sky/scope-extras.ts:243"
+    "src/sky/scope-extras.ts:266"
    ]
   },
   {
@@ -7966,8 +8036,8 @@
    "en": "Double stars",
    "es": "Estrellas dobles",
    "where": [
-    "src/sky/scope-views.ts:94",
-    "src/sky/scope-views.ts:364"
+    "src/sky/scope-views.ts:99",
+    "src/sky/scope-views.ts:369"
    ]
   },
   {
@@ -7988,7 +8058,7 @@
    "en": "Down to {0}° tonight: dress warmly.",
    "es": "Hasta {0}° esta noche: abrígate.",
    "where": [
-    "src/sky/scope-extras.ts:242"
+    "src/sky/scope-extras.ts:265"
    ]
   },
   {
@@ -8031,7 +8101,7 @@
    "en": "Drag to look around · pinch or scroll to zoom · tap a star, a constellation or a planet.",
    "es": "Arrastra para mirar alrededor · pellizca o usa la rueda para acercar · toca una estrella, una constelación o un planeta.",
    "where": [
-    "src/sky/sky.ts:276"
+    "src/sky/sky.ts:287"
    ]
   },
   {
@@ -8172,10 +8242,10 @@
    "es": "E",
    "where": [
     "src/earth/inside.ts:279",
-    "src/sky/scope-views.ts:41",
+    "src/sky/scope-views.ts:46",
     "src/sky/sky.ts:42",
-    "src/sky/tonight.ts:65",
-    "src/sky/tonight.ts:143"
+    "src/sky/tonight.ts:68",
+    "src/sky/tonight.ts:146"
    ]
   },
   {
@@ -8445,14 +8515,14 @@
    "es": "Fácil",
    "where": [
     "src/play/hop.ts:33",
-    "src/sky/scope-views.ts:43"
+    "src/sky/scope-views.ts:48"
    ]
   },
   {
    "en": "Easy to see by eye",
    "es": "Fácil de ver a simple vista",
    "where": [
-    "src/sky/tonight.ts:68"
+    "src/sky/tonight.ts:71"
    ]
   },
   {
@@ -8558,7 +8628,7 @@
    "en": "Eight questions, the same for everyone today",
    "es": "Ocho preguntas, las mismas para todos hoy",
    "where": [
-    "src/features.ts:173",
+    "src/features.ts:175",
     "src/learn/learn.ts:478",
     "src/learn/learn.ts:499"
    ]
@@ -8772,7 +8842,7 @@
    "en": "Equatorial",
    "es": "Ecuatorial",
    "where": [
-    "src/sky/scope-views.ts:240"
+    "src/sky/scope-views.ts:245"
    ]
   },
   {
@@ -8840,32 +8910,39 @@
    ]
   },
   {
+   "en": "Estimated from the light of the towns around.",
+   "es": "Estimado a partir de la luz de los pueblos y ciudades cercanos.",
+   "where": [
+    "src/sky/scope-yoursky.ts:175"
+   ]
+  },
+  {
    "en": "Estimated from the towns around: none big enough to light your sky.",
    "es": "Estimado a partir de los pueblos y ciudades cercanos: ninguno lo bastante grande para iluminar tu cielo.",
    "where": [
-    "src/sky/scope-yoursky.ts:144"
+    "src/sky/scope-yoursky.ts:176"
    ]
   },
   {
    "en": "Estimated from the towns around: you are inside the lights of {0}.",
    "es": "Estimado a partir de los pueblos y ciudades cercanos: estás dentro de las luces de {0}.",
    "where": [
-    "src/sky/scope-yoursky.ts:142"
+    "src/sky/scope-yoursky.ts:173"
    ]
   },
   {
    "en": "Estimated from the towns around; the brightest glow is {0}, {1} km to the {2}.",
    "es": "Estimado a partir de los pueblos y ciudades cercanos; el mayor resplandor es {0}, a {1} km hacia {2}.",
    "where": [
-    "src/sky/scope-yoursky.ts:143"
+    "src/sky/scope-yoursky.ts:174"
    ]
   },
   {
    "en": "Estimating from the towns around…",
    "es": "Estimando a partir de los pueblos y ciudades cercanos…",
    "where": [
-    "src/sky/scope-yoursky.ts:137",
-    "src/sky/scope-yoursky.ts:363"
+    "src/sky/scope-yoursky.ts:168",
+    "src/sky/scope-yoursky.ts:409"
    ]
   },
   {
@@ -8887,7 +8964,7 @@
    "es": "Europa",
    "where": [
     "src/learn/tours.ts:822",
-    "src/sky/tonight.ts:60",
+    "src/sky/tonight.ts:63",
     "src/space/worlds.ts:125"
    ]
   },
@@ -9245,7 +9322,7 @@
    "en": "Explore the Moon",
    "es": "Explorar la Luna",
    "where": [
-    "src/sky/tonight.ts:397"
+    "src/sky/tonight.ts:408"
    ]
   },
   {
@@ -9309,21 +9386,21 @@
    "en": "Eyepieces",
    "es": "Oculares",
    "where": [
-    "src/sky/scope-views.ts:286"
+    "src/sky/scope-views.ts:291"
    ]
   },
   {
    "en": "Eyes",
    "es": "Ojos",
    "where": [
-    "src/sky/scope-views.ts:238"
+    "src/sky/scope-views.ts:243"
    ]
   },
   {
    "en": "Eyes only",
    "es": "Solo a simple vista",
    "where": [
-    "src/sky/scope-views.ts:119"
+    "src/sky/scope-views.ts:124"
    ]
   },
   {
@@ -9344,14 +9421,14 @@
    "en": "Facing north in the middle; south at both ends.",
    "es": "Mirando al norte en el centro; el sur en ambos extremos.",
    "where": [
-    "src/sky/tonight.ts:585"
+    "src/sky/tonight.ts:596"
    ]
   },
   {
    "en": "Facing south in the middle; north at both ends.",
    "es": "Mirando al sur en el centro; el norte en ambos extremos.",
    "where": [
-    "src/sky/tonight.ts:585"
+    "src/sky/tonight.ts:596"
    ]
   },
   {
@@ -9372,21 +9449,21 @@
    "en": "Faint: binoculars help",
    "es": "Tenue: ayudan unos binoculares",
    "where": [
-    "src/sky/tonight.ts:68"
+    "src/sky/tonight.ts:71"
    ]
   },
   {
    "en": "Faintest stars: about magnitude {0} (the eye alone: {1}).",
    "es": "Estrellas más débiles: cerca de magnitud {0} (a simple vista: {1}).",
    "where": [
-    "src/sky/scope-views.ts:304"
+    "src/sky/scope-views.ts:309"
    ]
   },
   {
    "en": "Fair",
    "es": "Asequible",
    "where": [
-    "src/sky/scope-views.ts:43"
+    "src/sky/scope-views.ts:48"
    ]
   },
   {
@@ -9564,7 +9641,7 @@
    "en": "Figures",
    "es": "Figuras",
    "where": [
-    "src/sky/sky.ts:336"
+    "src/sky/sky.ts:347"
    ]
   },
   {
@@ -9628,7 +9705,7 @@
    "es": "Llena el mapa",
    "where": [
     "src/addons/panel.ts:218",
-    "src/features.ts:118",
+    "src/features.ts:120",
     "src/fill/fill.ts:130",
     "src/fill/fill.ts:744",
     "src/fill/fill.ts:887"
@@ -9647,7 +9724,7 @@
    "en": "Fill the map: the region of the day",
    "es": "Llena el mapa: la región del día",
    "where": [
-    "src/features.ts:183"
+    "src/features.ts:185"
    ]
   },
   {
@@ -9676,7 +9753,7 @@
    "en": "Fill the states: the country of the day",
    "es": "Llena los estados: el país del día",
    "where": [
-    "src/features.ts:188"
+    "src/features.ts:190"
    ]
   },
   {
@@ -9804,28 +9881,28 @@
    "en": "Find an object",
    "es": "Busca un objeto",
    "where": [
-    "src/sky/scope-views.ts:107"
+    "src/sky/scope-views.ts:112"
    ]
   },
   {
    "en": "Find an object: M57, Ring, NGC 7000…",
    "es": "Busca un objeto: M57, Anillo, NGC 7000…",
    "where": [
-    "src/sky/scope-views.ts:107"
+    "src/sky/scope-views.ts:112"
    ]
   },
   {
    "en": "Find it",
    "es": "Encuéntralo",
    "where": [
-    "src/sky/tonight.ts:299"
+    "src/sky/tonight.ts:305"
    ]
   },
   {
    "en": "Find it with a telescope",
    "es": "Encuéntralo con un telescopio",
    "where": [
-    "src/sky/sky.ts:864"
+    "src/sky/sky.ts:939"
    ]
   },
   {
@@ -9846,7 +9923,7 @@
    "en": "Finder",
    "es": "Buscador",
    "where": [
-    "src/sky/scope-views.ts:274"
+    "src/sky/scope-views.ts:279"
    ]
   },
   {
@@ -9930,8 +10007,8 @@
    "en": "First quarter",
    "es": "Cuarto creciente",
    "where": [
-    "src/sky/tonight.ts:43",
-    "src/sky/tonight.ts:50"
+    "src/sky/tonight.ts:46",
+    "src/sky/tonight.ts:53"
    ]
   },
   {
@@ -10103,15 +10180,15 @@
    "en": "Focal length",
    "es": "Distancia focal",
    "where": [
-    "src/sky/scope-views.ts:271",
-    "src/sky/scope-views.ts:292"
+    "src/sky/scope-views.ts:276",
+    "src/sky/scope-views.ts:297"
    ]
   },
   {
    "en": "Focal ratio f/{0}.",
    "es": "Relación focal f/{0}.",
    "where": [
-    "src/sky/scope-views.ts:308"
+    "src/sky/scope-views.ts:313"
    ]
   },
   {
@@ -10160,21 +10237,21 @@
    "en": "Follow my phone",
    "es": "Seguir mi teléfono",
    "where": [
-    "src/sky/sky.ts:345"
+    "src/sky/sky.ts:356"
    ]
   },
   {
    "en": "Follow the Earth",
    "es": "Seguir a la Tierra",
    "where": [
-    "src/space/around.ts:1009"
+    "src/space/around.ts:1110"
    ]
   },
   {
    "en": "Follow the Sun",
    "es": "Seguir al Sol",
    "where": [
-    "src/space/around.ts:1010"
+    "src/space/around.ts:1111"
    ]
   },
   {
@@ -10196,7 +10273,7 @@
    "en": "Follow {0}",
    "es": "Seguir a {0}",
    "where": [
-    "src/space/around.ts:1009"
+    "src/space/around.ts:1110"
    ]
   },
   {
@@ -10520,7 +10597,7 @@
    "en": "From a place",
    "es": "Desde un lugar",
    "where": [
-    "src/sky/sky.ts:355"
+    "src/sky/sky.ts:366"
    ]
   },
   {
@@ -10534,7 +10611,7 @@
    "en": "From here {0}% of the Sun is covered: {1} to {2}, greatest at {3} with the Sun {4}° up.",
    "es": "Desde aquí se cubre el {0}% del Sol: de {1} a {2}, máximo a las {3} con el Sol a {4}° de altura.",
    "where": [
-    "src/sky/scope-extras.ts:51"
+    "src/sky/scope-extras.ts:64"
    ]
   },
   {
@@ -10584,8 +10661,8 @@
    "en": "From the Earth",
    "es": "De la Tierra",
    "where": [
-    "src/sky/sky.ts:821",
-    "src/sky/sky.ts:822",
+    "src/sky/sky.ts:896",
+    "src/sky/sky.ts:897",
     "src/space/orrery.ts:321"
    ]
   },
@@ -10622,7 +10699,7 @@
    "en": "From the Sun, follow:",
    "es": "Desde el Sol, seguir a:",
    "where": [
-    "src/space/around.ts:1000"
+    "src/space/around.ts:1101"
    ]
   },
   {
@@ -10720,8 +10797,8 @@
    "en": "Full moon",
    "es": "Luna llena",
    "where": [
-    "src/sky/tonight.ts:45",
-    "src/sky/tonight.ts:50"
+    "src/sky/tonight.ts:48",
+    "src/sky/tonight.ts:53"
    ]
   },
   {
@@ -10742,7 +10819,7 @@
    "en": "Fully dark from {0} to {1}.",
    "es": "Totalmente oscuro de {0} a {1}.",
    "where": [
-    "src/sky/tonight.ts:509"
+    "src/sky/tonight.ts:520"
    ]
   },
   {
@@ -10812,8 +10889,8 @@
    "es": "Galaxias",
    "where": [
     "src/deeptime/deeptime.ts:61",
-    "src/sky/scope-views.ts:90",
-    "src/sky/scope-views.ts:364"
+    "src/sky/scope-views.ts:95",
+    "src/sky/scope-views.ts:369"
    ]
   },
   {
@@ -10943,7 +11020,7 @@
    "en": "Ganymede",
    "es": "Ganimedes",
    "where": [
-    "src/sky/tonight.ts:60",
+    "src/sky/tonight.ts:63",
     "src/space/worlds.ts:130"
    ]
   },
@@ -11091,7 +11168,7 @@
    "en": "Give your eyes 20 to 30 minutes in the dark; one look at a white screen undoes it.",
    "es": "Dale a tus ojos de 20 a 30 minutos en la oscuridad; una mirada a una pantalla blanca lo deshace.",
    "where": [
-    "src/sky/scope-yoursky.ts:396"
+    "src/sky/scope-yoursky.ts:444"
    ]
   },
   {
@@ -11126,7 +11203,7 @@
    "en": "Globular clusters",
    "es": "Cúmulos globulares",
    "where": [
-    "src/sky/scope-views.ts:364"
+    "src/sky/scope-views.ts:369"
    ]
   },
   {
@@ -11183,7 +11260,7 @@
    "en": "GoTo (computerised)",
    "es": "GoTo (computarizada)",
    "where": [
-    "src/sky/scope-views.ts:240"
+    "src/sky/scope-views.ts:245"
    ]
   },
   {
@@ -11449,7 +11526,7 @@
    "en": "Ground",
    "es": "Suelo",
    "where": [
-    "src/sky/sky.ts:341"
+    "src/sky/sky.ts:352"
    ]
   },
   {
@@ -11631,7 +11708,7 @@
    "where": [
     "src/master/master.ts:759",
     "src/play/hop.ts:33",
-    "src/sky/scope-views.ts:43"
+    "src/sky/scope-views.ts:48"
    ]
   },
   {
@@ -11811,7 +11888,7 @@
    "en": "Here without the Moon",
    "es": "Aquí sin la Luna",
    "where": [
-    "src/sky/scope-yoursky.ts:348"
+    "src/sky/scope-yoursky.ts:380"
    ]
   },
   {
@@ -12138,10 +12215,17 @@
    ]
   },
   {
+   "en": "How bright the night sky is overhead, from a city’s centre to a truly dark sky: where to go to see the stars.",
+   "es": "Qué tan brillante es el cielo nocturno sobre tu cabeza, del centro de una ciudad a un cielo muy oscuro: adónde ir para ver las estrellas.",
+   "where": [
+    "src/layers/packs/climate.ts:177"
+   ]
+  },
+  {
    "en": "How dark it gets",
    "es": "Qué tan oscuro se pone",
    "where": [
-    "src/sky/tonight.ts:283"
+    "src/sky/tonight.ts:289"
    ]
   },
   {
@@ -12344,7 +12428,7 @@
    "en": "Hybrid eclipse of the Sun",
    "es": "Eclipse híbrido de Sol",
    "where": [
-    "src/sky/scope-extras.ts:50"
+    "src/sky/scope-extras.ts:63"
    ]
   },
   {
@@ -12400,7 +12484,7 @@
    "en": "I use a star diagonal (the eyepiece at a right angle)",
    "es": "Uso un diagonal (el ocular en ángulo recto)",
    "where": [
-    "src/sky/scope-views.ts:279"
+    "src/sky/scope-views.ts:284"
    ]
   },
   {
@@ -12915,7 +12999,7 @@
    "en": "In it",
    "es": "En ella",
    "where": [
-    "src/sky/sky.ts:885"
+    "src/sky/sky.ts:960"
    ]
   },
   {
@@ -13097,14 +13181,14 @@
    "en": "In the evening",
    "es": "Por la tarde y noche",
    "where": [
-    "src/sky/tonight.ts:455"
+    "src/sky/tonight.ts:466"
    ]
   },
   {
    "en": "In the evening sky after sunset, {0}° from the Sun.",
    "es": "En el cielo de la tarde tras la puesta del Sol, a {0}° del Sol.",
    "where": [
-    "src/sky/scope-extras.ts:66"
+    "src/sky/scope-extras.ts:79"
    ]
   },
   {
@@ -13161,7 +13245,7 @@
    "en": "In the morning sky before dawn, {0}° from the Sun.",
    "es": "En el cielo de la mañana antes del amanecer, a {0}° del Sol.",
    "where": [
-    "src/sky/scope-extras.ts:66"
+    "src/sky/scope-extras.ts:79"
    ]
   },
   {
@@ -13203,7 +13287,7 @@
    "en": "In the sky now",
    "es": "En el cielo ahora",
    "where": [
-    "src/sky/sky.ts:806"
+    "src/sky/sky.ts:881"
    ]
   },
   {
@@ -13275,7 +13359,7 @@
    "en": "In {0} days: {1} of {2}",
    "es": "En días de {0}: {1} de {2}",
    "where": [
-    "src/space/around.ts:1091"
+    "src/space/around.ts:1193"
    ]
   },
   {
@@ -13310,7 +13394,7 @@
    "en": "Include out of reach",
    "es": "Incluir fuera de alcance",
    "where": [
-    "src/sky/scope-views.ts:130"
+    "src/sky/scope-views.ts:135"
    ]
   },
   {
@@ -13572,7 +13656,7 @@
    "es": "Ío",
    "where": [
     "src/learn/tours.ts:821",
-    "src/sky/tonight.ts:60",
+    "src/sky/tonight.ts:63",
     "src/space/worlds.ts:120"
    ]
   },
@@ -13671,7 +13755,7 @@
    "en": "It doesn’t get dark enough tonight for the sky’s darkness to count.",
    "es": "Esta noche no oscurece lo suficiente para que cuente la oscuridad del cielo.",
    "where": [
-    "src/sky/scope-yoursky.ts:189"
+    "src/sky/scope-yoursky.ts:221"
    ]
   },
   {
@@ -13685,7 +13769,7 @@
    "en": "It has phases like the Moon: now {0}% lit.",
    "es": "Tiene fases como la Luna: ahora iluminado al {0}%.",
    "where": [
-    "src/sky/tonight.ts:492"
+    "src/sky/tonight.ts:503"
    ]
   },
   {
@@ -13819,7 +13903,7 @@
    "en": "It never gets fully dark tonight: the Sun stays less than 18° below the horizon.",
    "es": "Esta noche nunca oscurece del todo: el Sol no baja más de 18° bajo el horizonte.",
    "where": [
-    "src/sky/tonight.ts:510"
+    "src/sky/tonight.ts:521"
    ]
   },
   {
@@ -13941,7 +14025,7 @@
    "en": "Its cloud belts show from ×40, and its four big moons change places every night.",
    "es": "Sus bandas de nubes se ven desde ×40, y sus cuatro grandes lunas cambian de lugar cada noche.",
    "where": [
-    "src/sky/tonight.ts:494"
+    "src/sky/tonight.ts:505"
    ]
   },
   {
@@ -13984,7 +14068,7 @@
    "en": "Its radiant stays low from here: few meteors.",
    "es": "Su radiante queda bajo desde aquí: pocos meteoros.",
    "where": [
-    "src/sky/scope-extras.ts:73"
+    "src/sky/scope-extras.ts:86"
    ]
   },
   {
@@ -14199,7 +14283,7 @@
    "en": "June solstice",
    "es": "Solsticio de junio",
    "where": [
-    "src/sky/scope-extras.ts:78"
+    "src/sky/scope-extras.ts:96"
    ]
   },
   {
@@ -14215,9 +14299,9 @@
    "where": [
     "src/deeptime/deeptime.ts:504",
     "src/learn/tours.ts:820",
-    "src/sky/scope-extras.ts:22",
+    "src/sky/scope-extras.ts:25",
     "src/sky/sky.ts:33",
-    "src/sky/tonight.ts:55"
+    "src/sky/tonight.ts:58"
    ]
   },
   {
@@ -14232,7 +14316,7 @@
    "es": "Solo mis ojos",
    "where": [
     "src/sky/scope-store.ts:17",
-    "src/sky/scope-views.ts:231"
+    "src/sky/scope-views.ts:236"
    ]
   },
   {
@@ -14303,14 +14387,14 @@
    "en": "Keep zooming out to see the moons on their real orbits; tap one to go there.",
    "es": "Sigue alejándote para ver las lunas en sus órbitas reales; toca una para ir allí.",
    "where": [
-    "src/space/around.ts:436"
+    "src/space/around.ts:520"
    ]
   },
   {
    "en": "Keep zooming out to see the planets on their real orbits; tap one to go there.",
    "es": "Sigue alejándote para ver los planetas en sus órbitas reales; toca uno para ir allí.",
    "where": [
-    "src/space/around.ts:435"
+    "src/space/around.ts:519"
    ]
   },
   {
@@ -14345,7 +14429,7 @@
    "en": "Kept for {0}: {1}",
    "es": "Guardado para {0}: {1}",
    "where": [
-    "src/sky/scope-yoursky.ts:266"
+    "src/sky/scope-yoursky.ts:298"
    ]
   },
   {
@@ -14377,7 +14461,7 @@
     "src/deeptime/deeptime.ts:945",
     "src/green/cards.ts:88",
     "src/layers/packs/artmap.ts:109",
-    "src/sky/scope-views.ts:268"
+    "src/sky/scope-views.ts:273"
    ]
   },
   {
@@ -14736,8 +14820,8 @@
    "en": "Last quarter",
    "es": "Cuarto menguante",
    "where": [
-    "src/sky/tonight.ts:47",
-    "src/sky/tonight.ts:50"
+    "src/sky/tonight.ts:50",
+    "src/sky/tonight.ts:53"
    ]
   },
   {
@@ -14780,7 +14864,7 @@
    "en": "Latin name",
    "es": "Nombre en latín",
    "where": [
-    "src/sky/sky.ts:875"
+    "src/sky/sky.ts:950"
    ]
   },
   {
@@ -14914,7 +14998,7 @@
    "en": "Legacy of the day",
    "es": "Legado del día",
    "where": [
-    "src/features.ts:235"
+    "src/features.ts:237"
    ]
   },
   {
@@ -14964,7 +15048,7 @@
    "en": "Lens size",
    "es": "Tamaño de las lentes",
    "where": [
-    "src/sky/scope-views.ts:270"
+    "src/sky/scope-views.ts:275"
    ]
   },
   {
@@ -15101,6 +15185,20 @@
    "es": "Mancha clara u oscura",
    "where": [
     "src/space/worlds.ts:228"
+   ]
+  },
+  {
+   "en": "Light pollution",
+   "es": "Contaminación lumínica",
+   "where": [
+    "src/layers/packs/climate.ts:176"
+   ]
+  },
+  {
+   "en": "Light pollution map",
+   "es": "Mapa de contaminación lumínica",
+   "where": [
+    "src/sky/scope-yoursky.ts:386"
    ]
   },
   {
@@ -15308,7 +15406,7 @@
    "en": "Lit",
    "es": "Iluminada",
    "where": [
-    "src/sky/sky.ts:821"
+    "src/sky/sky.ts:896"
    ]
   },
   {
@@ -15403,7 +15501,7 @@
    "en": "Loading the forecast…",
    "es": "Cargando el pronóstico…",
    "where": [
-    "src/sky/scope-extras.ts:214"
+    "src/sky/scope-extras.ts:237"
    ]
   },
   {
@@ -15434,8 +15532,8 @@
     "src/addons/panel.ts:211",
     "src/guide/guide.ts:452",
     "src/sky/scope-guide.ts:49",
-    "src/sky/scope-views.ts:185",
-    "src/sky/scope-yoursky.ts:273"
+    "src/sky/scope-neoview.ts:85",
+    "src/sky/scope-neoview.ts:100"
    ]
   },
   {
@@ -15465,15 +15563,15 @@
    "en": "Lock the view",
    "es": "Fijar la vista",
    "where": [
-    "src/space/around.ts:967",
-    "src/space/around.ts:967"
+    "src/space/around.ts:1064",
+    "src/space/around.ts:1064"
    ]
   },
   {
    "en": "Lock to the orbit",
    "es": "Fijar a la órbita",
    "where": [
-    "src/space/around.ts:1008"
+    "src/space/around.ts:1109"
    ]
   },
   {
@@ -15593,7 +15691,7 @@
    "en": "Look low at {0}.",
    "es": "Búscalo bajo a las {0}.",
    "where": [
-    "src/sky/scope-extras.ts:66"
+    "src/sky/scope-extras.ts:79"
    ]
   },
   {
@@ -15663,7 +15761,7 @@
    "en": "Low objects look dimmer and blurred through more air: wait until they climb above 30°.",
    "es": "Los objetos bajos se ven más tenues y borrosos a través de más aire: espera a que suban por encima de 30°.",
    "where": [
-    "src/sky/scope-yoursky.ts:420"
+    "src/sky/scope-yoursky.ts:468"
    ]
   },
   {
@@ -15874,7 +15972,7 @@
    "en": "Magnification",
    "es": "Aumento",
    "where": [
-    "src/sky/scope-views.ts:284"
+    "src/sky/scope-views.ts:289"
    ]
   },
   {
@@ -16086,8 +16184,8 @@
    "en": "Map games",
    "es": "Juegos en el mapa",
    "where": [
-    "src/features.ts:196",
     "src/features.ts:198",
+    "src/features.ts:200",
     "src/learn/progress.ts:377",
     "src/play/hop.ts:88",
     "src/play/menu.ts:82"
@@ -16169,7 +16267,7 @@
    "en": "March equinox",
    "es": "Equinoccio de marzo",
    "where": [
-    "src/sky/scope-extras.ts:78"
+    "src/sky/scope-extras.ts:96"
    ]
   },
   {
@@ -16205,9 +16303,9 @@
    "es": "Marte",
    "where": [
     "src/deeptime/deeptime.ts:504",
-    "src/sky/scope-extras.ts:21",
+    "src/sky/scope-extras.ts:24",
     "src/sky/sky.ts:32",
-    "src/sky/tonight.ts:54",
+    "src/sky/tonight.ts:57",
     "src/space/orrery.ts:19"
    ]
   },
@@ -16307,8 +16405,8 @@
    "es": "Domina el mundo",
    "where": [
     "src/addons/panel.ts:219",
-    "src/features.ts:133",
-    "src/features.ts:136",
+    "src/features.ts:135",
+    "src/features.ts:138",
     "src/fill/fill.ts:822",
     "src/learn/learn.ts:486"
    ]
@@ -16460,14 +16558,14 @@
    "en": "Measure it with your eyes",
    "es": "Mídelo con tus ojos",
    "where": [
-    "src/sky/scope-yoursky.ts:234"
+    "src/sky/scope-yoursky.ts:266"
    ]
   },
   {
    "en": "Measure your sky and set up for it",
    "es": "Mide tu cielo y prepárate para él",
    "where": [
-    "src/sky/scope-yoursky.ts:206"
+    "src/sky/scope-yoursky.ts:238"
    ]
   },
   {
@@ -16607,9 +16705,9 @@
    "es": "Mercurio",
    "where": [
     "src/learn/tours.ts:814",
-    "src/sky/scope-extras.ts:21",
+    "src/sky/scope-extras.ts:24",
     "src/sky/sky.ts:30",
-    "src/sky/tonight.ts:52",
+    "src/sky/tonight.ts:55",
     "src/space/orrery.ts:16"
    ]
   },
@@ -16645,14 +16743,14 @@
    "en": "Messier objects",
    "es": "Objetos Messier",
    "where": [
-    "src/sky/scope-views.ts:363"
+    "src/sky/scope-views.ts:368"
    ]
   },
   {
    "en": "Messier objects up in the dark tonight that show well in: {0}",
    "es": "Objetos Messier arriba en la oscuridad esta noche que se ven bien con: {0}",
    "where": [
-    "src/sky/scope-yoursky.ts:345"
+    "src/sky/scope-yoursky.ts:377"
    ]
   },
   {
@@ -16743,7 +16841,7 @@
    "en": "Middle",
    "es": "Centro",
    "where": [
-    "src/sky/sky.ts:679"
+    "src/sky/sky.ts:697"
    ]
   },
   {
@@ -16800,7 +16898,7 @@
    "en": "Milky Way",
    "es": "Vía Láctea",
    "where": [
-    "src/sky/sky.ts:340"
+    "src/sky/sky.ts:351"
    ]
   },
   {
@@ -16968,7 +17066,7 @@
    "en": "Month",
    "es": "Mes",
    "where": [
-    "src/layers/packs/climate.ts:196",
+    "src/layers/packs/climate.ts:234",
     "src/layers/packs/fauna.ts:244",
     "src/layers/packs/green.ts:591",
     "src/layers/packs/green.ts:670",
@@ -16979,15 +17077,15 @@
    "en": "Monthly mean at 850 hPa (≈1.5 km).",
    "es": "Media mensual a 850 hPa (≈1,5 km).",
    "where": [
-    "src/layers/packs/climate.ts:260"
+    "src/layers/packs/climate.ts:298"
    ]
   },
   {
    "en": "Moon",
    "es": "Luna",
    "where": [
-    "src/sky/sky.ts:537",
-    "src/sky/tonight.ts:579",
+    "src/sky/sky.ts:555",
+    "src/sky/tonight.ts:590",
     "src/space/space.ts:19"
    ]
   },
@@ -17002,22 +17100,22 @@
    "en": "Moon phase",
    "es": "Fase de la luna",
    "where": [
-    "src/sky/tonight.ts:118"
+    "src/sky/tonight.ts:121"
    ]
   },
   {
    "en": "Moon up",
    "es": "Luna arriba",
    "where": [
-    "src/sky/scope-yoursky.ts:196",
-    "src/sky/tonight.ts:526"
+    "src/sky/scope-yoursky.ts:228",
+    "src/sky/tonight.ts:537"
    ]
   },
   {
    "en": "Moonrise",
    "es": "Salida de la luna",
    "where": [
-    "src/sky/tonight.ts:118"
+    "src/sky/tonight.ts:121"
    ]
   },
   {
@@ -17133,7 +17231,7 @@
    "en": "Most useful magnification: ×{0}; light gathered: {1} times the eye’s.",
    "es": "Aumento útil máximo: ×{0}; luz captada: {1} veces la del ojo.",
    "where": [
-    "src/sky/scope-views.ts:307"
+    "src/sky/scope-views.ts:312"
    ]
   },
   {
@@ -17154,7 +17252,7 @@
    "en": "Mount",
    "es": "Montura",
    "where": [
-    "src/sky/scope-views.ts:275"
+    "src/sky/scope-views.ts:280"
    ]
   },
   {
@@ -17374,7 +17472,7 @@
    "en": "My list ({0})",
    "es": "Mi lista ({0})",
    "where": [
-    "src/sky/scope-views.ts:218"
+    "src/sky/scope-views.ts:223"
    ]
   },
   {
@@ -17388,7 +17486,7 @@
    "en": "My observing list",
    "es": "Mi lista de observación",
    "where": [
-    "src/sky/scope-views.ts:193"
+    "src/sky/scope-views.ts:198"
    ]
   },
   {
@@ -17409,16 +17507,16 @@
    "en": "My sky",
    "es": "Mi cielo",
    "where": [
-    "src/sky/sky.ts:344"
+    "src/sky/sky.ts:355"
    ]
   },
   {
    "en": "My telescope",
    "es": "Mi telescopio",
    "where": [
-    "src/sky/scope-views.ts:119",
-    "src/sky/scope-views.ts:213",
-    "src/sky/tonight.ts:299"
+    "src/sky/scope-views.ts:124",
+    "src/sky/scope-views.ts:218",
+    "src/sky/tonight.ts:305"
    ]
   },
   {
@@ -17442,17 +17540,17 @@
    "es": "N",
    "where": [
     "src/earth/inside.ts:279",
-    "src/sky/scope-views.ts:41",
+    "src/sky/scope-views.ts:46",
     "src/sky/sky.ts:42",
-    "src/sky/tonight.ts:65",
-    "src/sky/tonight.ts:143"
+    "src/sky/tonight.ts:68",
+    "src/sky/tonight.ts:146"
    ]
   },
   {
    "en": "N,NE,E,SE,S,SW,W,NW",
    "es": "N,NE,E,SE,S,SO,O,NO",
    "where": [
-    "src/layers/packs/climate.ts:267"
+    "src/layers/packs/climate.ts:305"
    ]
   },
   {
@@ -17473,18 +17571,18 @@
    "en": "NE",
    "es": "NE",
    "where": [
-    "src/sky/scope-views.ts:41",
+    "src/sky/scope-views.ts:46",
     "src/sky/sky.ts:42",
-    "src/sky/tonight.ts:65"
+    "src/sky/tonight.ts:68"
    ]
   },
   {
    "en": "NW",
    "es": "NO",
    "where": [
-    "src/sky/scope-views.ts:41",
+    "src/sky/scope-views.ts:46",
     "src/sky/sky.ts:42",
-    "src/sky/tonight.ts:65"
+    "src/sky/tonight.ts:68"
    ]
   },
   {
@@ -17569,7 +17667,7 @@
     "src/fill/states.ts:513",
     "src/legacy/legacy.ts:65",
     "src/play/hop.ts:441",
-    "src/sky/sky.ts:337"
+    "src/sky/sky.ts:348"
    ]
   },
   {
@@ -17783,6 +17881,13 @@
    ]
   },
   {
+   "en": "Natural: about {0} mag/arcsec²",
+   "es": "Natural: unos {0} mag/arcseg²",
+   "where": [
+    "src/layers/packs/climate.ts:193"
+   ]
+  },
+  {
    "en": "Naturalist",
    "es": "Naturalista",
    "where": [
@@ -17975,15 +18080,15 @@
    "en": "Nebulae",
    "es": "Nebulosas",
    "where": [
-    "src/sky/scope-views.ts:91",
-    "src/sky/scope-views.ts:364"
+    "src/sky/scope-views.ts:96",
+    "src/sky/scope-views.ts:369"
    ]
   },
   {
    "en": "Needs a telescope",
    "es": "Necesita un telescopio",
    "where": [
-    "src/sky/tonight.ts:68"
+    "src/sky/tonight.ts:71"
    ]
   },
   {
@@ -18025,9 +18130,9 @@
    "en": "Neptune",
    "es": "Neptuno",
    "where": [
-    "src/sky/scope-extras.ts:22",
+    "src/sky/scope-extras.ts:25",
     "src/sky/sky.ts:36",
-    "src/sky/tonight.ts:58",
+    "src/sky/tonight.ts:61",
     "src/space/orrery.ts:24",
     "src/space/worlds.ts:159"
    ]
@@ -18064,7 +18169,7 @@
    "en": "Never look at the Sun without certified eclipse glasses or a solar filter.",
    "es": "Nunca mires al Sol sin lentes certificados para eclipses o un filtro solar.",
    "where": [
-    "src/sky/scope-extras.ts:51"
+    "src/sky/scope-extras.ts:64"
    ]
   },
   {
@@ -18134,7 +18239,7 @@
    "en": "New achievement",
    "es": "Nuevo logro",
    "where": [
-    "src/features.ts:249"
+    "src/features.ts:251"
    ]
   },
   {
@@ -18177,8 +18282,8 @@
    "en": "New moon",
    "es": "Luna nueva",
    "where": [
-    "src/sky/tonight.ts:41",
-    "src/sky/tonight.ts:50"
+    "src/sky/tonight.ts:44",
+    "src/sky/tonight.ts:53"
    ]
   },
   {
@@ -18269,7 +18374,15 @@
    "en": "Night",
    "es": "Noche",
    "where": [
-    "src/sky/tonight.ts:526"
+    "src/sky/tonight.ts:537"
+   ]
+  },
+  {
+   "en": "Night sky overhead",
+   "es": "Cielo nocturno sobre tu cabeza",
+   "where": [
+    "src/layers/packs/climate.ts:182",
+    "src/layers/packs/climate.ts:193"
    ]
   },
   {
@@ -18375,7 +18488,7 @@
    "en": "No bright Moon in the dark hours tonight: a good night for faint galaxies and nebulae.",
    "es": "Esta noche no hay Luna brillante en las horas oscuras: una buena noche para galaxias y nebulosas tenues.",
    "where": [
-    "src/sky/scope-yoursky.ts:418"
+    "src/sky/scope-yoursky.ts:466"
    ]
   },
   {
@@ -18439,7 +18552,7 @@
    "en": "No darker skies on land within 150 km by this estimate.",
    "es": "Según esta estimación, no hay cielos más oscuros en tierra a menos de 150 km.",
    "where": [
-    "src/sky/scope-yoursky.ts:378"
+    "src/sky/scope-yoursky.ts:426"
    ]
   },
   {
@@ -18453,7 +18566,7 @@
    "en": "No familiar pattern is high enough right now; try again later in the night.",
    "es": "Ahora no hay ninguna figura conocida lo bastante alta; vuelve a intentarlo más tarde en la noche.",
    "where": [
-    "src/sky/scope-yoursky.ts:298"
+    "src/sky/scope-yoursky.ts:330"
    ]
   },
   {
@@ -18467,14 +18580,14 @@
    "en": "No finder",
    "es": "Sin buscador",
    "where": [
-    "src/sky/scope-views.ts:239"
+    "src/sky/scope-views.ts:244"
    ]
   },
   {
    "en": "No forecast for tonight’s hours.",
    "es": "No hay pronóstico para las horas de esta noche.",
    "where": [
-    "src/sky/scope-extras.ts:226"
+    "src/sky/scope-extras.ts:249"
    ]
   },
   {
@@ -18655,6 +18768,13 @@
    ]
   },
   {
+   "en": "None bright enough to see from here before 2033.",
+   "es": "Ninguno lo bastante brillante para verlo desde aquí antes de 2033.",
+   "where": [
+    "src/sky/scope-neoview.ts:111"
+   ]
+  },
+  {
    "en": "None chosen yet.",
    "es": "Aún no elegiste ninguno.",
    "where": [
@@ -18666,6 +18786,14 @@
    "es": "Ninguna la atraviesa: una niebla brillante",
    "where": [
     "src/deeptime/deeptime.ts:632"
+   ]
+  },
+  {
+   "en": "None in the list from now on.",
+   "es": "Ninguno en la lista a partir de ahora.",
+   "where": [
+    "src/sky/scope-neoview.ts:90",
+    "src/sky/scope-neoview.ts:111"
    ]
   },
   {
@@ -18802,9 +18930,9 @@
    "en": "Northern sky",
    "es": "Cielo del norte",
    "where": [
-    "src/sky/sky.ts:331",
-    "src/sky/sky.ts:331",
-    "src/sky/sky.ts:332"
+    "src/sky/sky.ts:342",
+    "src/sky/sky.ts:342",
+    "src/sky/sky.ts:343"
    ]
   },
   {
@@ -18881,28 +19009,28 @@
    "en": "Not seen from here.",
    "es": "No se ve desde aquí.",
    "where": [
-    "src/sky/scope-extras.ts:54"
+    "src/sky/scope-extras.ts:67"
    ]
   },
   {
    "en": "Not seen from here: the Moon is below the horizon.",
    "es": "No se ve desde aquí: la Luna está bajo el horizonte.",
    "where": [
-    "src/sky/scope-extras.ts:47"
+    "src/sky/scope-extras.ts:60"
    ]
   },
   {
    "en": "Not seen from here; greatest near {0}.",
    "es": "No se ve desde aquí; máximo cerca de {0}.",
    "where": [
-    "src/sky/scope-extras.ts:53"
+    "src/sky/scope-extras.ts:66"
    ]
   },
   {
    "en": "Not seen from here; greatest over the ocean.",
    "es": "No se ve desde aquí; máximo sobre el océano.",
    "where": [
-    "src/sky/scope-extras.ts:54"
+    "src/sky/scope-extras.ts:67"
    ]
   },
   {
@@ -18923,21 +19051,28 @@
    "en": "Not tonight: below the horizon at night",
    "es": "Esta noche no: está bajo el horizonte de noche",
    "where": [
-    "src/sky/tonight.ts:459"
+    "src/sky/tonight.ts:470"
    ]
   },
   {
    "en": "Not tonight: the sky doesn’t get dark",
    "es": "Esta noche no: el cielo no oscurece",
    "where": [
-    "src/sky/tonight.ts:459"
+    "src/sky/tonight.ts:470"
    ]
   },
   {
    "en": "Not tonight: too close to the Sun",
    "es": "Esta noche no: está muy cerca del Sol",
    "where": [
-    "src/sky/tonight.ts:459"
+    "src/sky/tonight.ts:470"
+   ]
+  },
+  {
+   "en": "Not up in the dark from here.",
+   "es": "No está sobre el horizonte de noche desde aquí.",
+   "where": [
+    "src/sky/scope-neoview.ts:55"
    ]
   },
   {
@@ -19004,7 +19139,7 @@
    "en": "Nothing bright is up now.",
    "es": "Ahora no hay nada brillante arriba.",
    "where": [
-    "src/sky/tonight.ts:585"
+    "src/sky/tonight.ts:596"
    ]
   },
   {
@@ -19046,7 +19181,7 @@
    "en": "Nothing of this kind is in reach tonight.",
    "es": "Esta noche no hay nada de este tipo a tu alcance.",
    "where": [
-    "src/sky/scope-views.ts:172"
+    "src/sky/scope-views.ts:177"
    ]
   },
   {
@@ -19060,7 +19195,7 @@
    "en": "Nothing special in the coming weeks.",
    "es": "Nada especial en las próximas semanas.",
    "where": [
-    "src/sky/scope-extras.ts:92"
+    "src/sky/scope-extras.ts:110"
    ]
   },
   {
@@ -19074,14 +19209,14 @@
    "en": "Nothing with that name.",
    "es": "Nada con ese nombre.",
    "where": [
-    "src/sky/scope-views.ts:141"
+    "src/sky/scope-views.ts:146"
    ]
   },
   {
    "en": "Nothing yet: open an object and tap “I saw it”.",
    "es": "Nada todavía: abre un objeto y toca “Lo vi”.",
    "where": [
-    "src/sky/scope-views.ts:372"
+    "src/sky/scope-views.ts:377"
    ]
   },
   {
@@ -19116,19 +19251,19 @@
    "en": "Now",
    "es": "Ahora",
    "where": [
-    "src/sky/sky.ts:260",
-    "src/sky/sky.ts:693",
-    "src/sky/tonight.ts:348",
-    "src/sky/tonight.ts:539",
-    "src/space/around.ts:979"
+    "src/sky/sky.ts:271",
+    "src/sky/sky.ts:712",
+    "src/sky/tonight.ts:359",
+    "src/sky/tonight.ts:550",
+    "src/space/around.ts:1076"
    ]
   },
   {
    "en": "Now below the horizon",
    "es": "Ahora bajo el horizonte",
    "where": [
-    "src/sky/tonight.ts:556",
-    "src/sky/tonight.ts:570"
+    "src/sky/tonight.ts:567",
+    "src/sky/tonight.ts:581"
    ]
   },
   {
@@ -19150,9 +19285,9 @@
    "en": "Now {0}",
    "es": "Ahora {0}",
    "where": [
-    "src/sky/scope-views.ts:174",
-    "src/sky/tonight.ts:556",
-    "src/sky/tonight.ts:570"
+    "src/sky/scope-views.ts:179",
+    "src/sky/tonight.ts:567",
+    "src/sky/tonight.ts:581"
    ]
   },
   {
@@ -19187,8 +19322,8 @@
    "en": "Observing log",
    "es": "Registro de observación",
    "where": [
-    "src/sky/scope-views.ts:218",
-    "src/sky/tonight.ts:299"
+    "src/sky/scope-views.ts:223",
+    "src/sky/tonight.ts:305"
    ]
   },
   {
@@ -19780,7 +19915,7 @@
    "es": "Tal día como hoy",
    "where": [
     "src/addons/learn.ts:128",
-    "src/features.ts:164",
+    "src/features.ts:166",
     "src/learn/learn.ts:291",
     "src/learn/learn.ts:2867"
    ]
@@ -19936,7 +20071,7 @@
    "en": "Only bright stars; no Milky Way",
    "es": "Solo estrellas brillantes; sin Vía Láctea",
    "where": [
-    "src/sky/scope-yoursky.ts:46"
+    "src/sky/scope-yoursky.ts:47"
    ]
   },
   {
@@ -19979,6 +20114,13 @@
    "es": "Solo los de la vista",
    "where": [
     "src/ui/playlists.ts:243"
+   ]
+  },
+  {
+   "en": "Only with a big telescope",
+   "es": "Solo con un telescopio grande",
+   "where": [
+    "src/sky/scope-neoview.ts:58"
    ]
   },
   {
@@ -20027,7 +20169,7 @@
    "en": "Open clusters",
    "es": "Cúmulos abiertos",
    "where": [
-    "src/sky/scope-views.ts:364"
+    "src/sky/scope-views.ts:369"
    ]
   },
   {
@@ -20087,14 +20229,14 @@
    "en": "Opposite the Sun: up all night, at its closest and brightest. Highest at {0}.",
    "es": "Opuesto al Sol: arriba toda la noche, en su punto más cercano y brillante. En lo más alto a las {0}.",
    "where": [
-    "src/sky/scope-extras.ts:63"
+    "src/sky/scope-extras.ts:76"
    ]
   },
   {
    "en": "Or tap anywhere on the globe to see its sky.",
    "es": "O toca cualquier punto del globo para ver su cielo.",
    "where": [
-    "src/sky/tonight.ts:343"
+    "src/sky/tonight.ts:354"
    ]
   },
   {
@@ -20115,7 +20257,7 @@
    "en": "Origin",
    "es": "Origen",
    "where": [
-    "src/sky/sky.ts:881"
+    "src/sky/sky.ts:956"
    ]
   },
   {
@@ -20297,7 +20439,7 @@
    "en": "Out of reach",
    "es": "Fuera de alcance",
    "where": [
-    "src/sky/scope-views.ts:43"
+    "src/sky/scope-views.ts:48"
    ]
   },
   {
@@ -20641,14 +20783,14 @@
    "en": "Partial eclipse of the Moon",
    "es": "Eclipse parcial de Luna",
    "where": [
-    "src/sky/scope-extras.ts:46"
+    "src/sky/scope-extras.ts:59"
    ]
   },
   {
    "en": "Partial eclipse of the Sun",
    "es": "Eclipse parcial de Sol",
    "where": [
-    "src/sky/scope-extras.ts:50"
+    "src/sky/scope-extras.ts:63"
    ]
   },
   {
@@ -20687,7 +20829,7 @@
     "src/addons/player.ts:588",
     "src/learn/learn.ts:2683",
     "src/master/master.ts:905",
-    "src/space/around.ts:1039",
+    "src/space/around.ts:1140",
     "src/ui/audio.ts:203"
    ]
   },
@@ -20724,7 +20866,7 @@
    "en": "Penumbral eclipse of the Moon (a faint shading)",
    "es": "Eclipse penumbral de Luna (un sombreado tenue)",
    "where": [
-    "src/sky/scope-extras.ts:46"
+    "src/sky/scope-extras.ts:59"
    ]
   },
   {
@@ -20847,7 +20989,7 @@
    "en": "Phases of the Moon",
    "es": "Fases de la luna",
    "where": [
-    "src/sky/tonight.ts:118"
+    "src/sky/tonight.ts:121"
    ]
   },
   {
@@ -21241,7 +21383,7 @@
    "en": "Plan from there",
    "es": "Planear desde ahí",
    "where": [
-    "src/sky/scope-yoursky.ts:380"
+    "src/sky/scope-yoursky.ts:428"
    ]
   },
   {
@@ -21262,8 +21404,8 @@
    "en": "Planetary nebulae",
    "es": "Nebulosas planetarias",
    "where": [
-    "src/sky/scope-views.ts:93",
-    "src/sky/scope-views.ts:364"
+    "src/sky/scope-views.ts:98",
+    "src/sky/scope-views.ts:369"
    ]
   },
   {
@@ -21288,7 +21430,7 @@
    "en": "Planets tonight",
    "es": "Planetas esta noche",
    "where": [
-    "src/sky/tonight.ts:118"
+    "src/sky/tonight.ts:121"
    ]
   },
   {
@@ -21480,7 +21622,7 @@
    "en": "Play the night",
    "es": "Reproducir la noche",
    "where": [
-    "src/sky/tonight.ts:350"
+    "src/sky/tonight.ts:361"
    ]
   },
   {
@@ -21595,7 +21737,7 @@
    "en": "Pollux",
    "es": "Pólux",
    "where": [
-    "src/sky/scope-extras.ts:24"
+    "src/sky/scope-extras.ts:27"
    ]
   },
   {
@@ -21712,7 +21854,7 @@
    "en": "Prevailing winds about 1.5 km up: trade winds, westerlies and monsoons.",
    "es": "Vientos dominantes a unos 1,5 km de altura: alisios, oestes y monzones.",
    "where": [
-    "src/layers/packs/climate.ts:193"
+    "src/layers/packs/climate.ts:231"
    ]
   },
   {
@@ -21810,9 +21952,9 @@
    "en": "Put it on the map",
    "es": "Ponlo en el mapa",
    "where": [
-    "src/features.ts:119",
-    "src/features.ts:152",
-    "src/features.ts:191",
+    "src/features.ts:121",
+    "src/features.ts:154",
+    "src/features.ts:193",
     "src/onmap/onmap.ts:82",
     "src/onmap/onmap.ts:382"
    ]
@@ -21829,7 +21971,7 @@
    "en": "Put it on the map: today",
    "es": "Ponlo en el mapa: hoy",
    "where": [
-    "src/features.ts:193",
+    "src/features.ts:195",
     "src/onmap/onmap.ts:649"
    ]
   },
@@ -22177,21 +22319,21 @@
    "en": "Red light",
    "es": "Luz roja",
    "where": [
-    "src/sky/scope-views.ts:215"
+    "src/sky/scope-views.ts:220"
    ]
   },
   {
    "en": "Red light is on.",
    "es": "La luz roja está encendida.",
    "where": [
-    "src/sky/scope-yoursky.ts:394"
+    "src/sky/scope-yoursky.ts:442"
    ]
   },
   {
    "en": "Red-dot finder",
    "es": "Buscador de punto rojo",
    "where": [
-    "src/sky/scope-views.ts:239"
+    "src/sky/scope-views.ts:244"
    ]
   },
   {
@@ -22205,14 +22347,14 @@
    "en": "Reflector or Dobsonian",
    "es": "Reflector o Dobson",
    "where": [
-    "src/sky/scope-views.ts:238"
+    "src/sky/scope-views.ts:243"
    ]
   },
   {
    "en": "Refractor (lenses)",
    "es": "Refractor (lentes)",
    "where": [
-    "src/sky/scope-views.ts:238"
+    "src/sky/scope-views.ts:243"
    ]
   },
   {
@@ -22237,8 +22379,8 @@
    "en": "Region of the day",
    "es": "Región del día",
    "where": [
-    "src/features.ts:141",
-    "src/features.ts:181",
+    "src/features.ts:143",
+    "src/features.ts:183",
     "src/fill/fill.ts:489",
     "src/fill/fill.ts:871"
    ]
@@ -22255,7 +22397,7 @@
    "en": "Regulus",
    "es": "Régulo",
    "where": [
-    "src/sky/scope-extras.ts:23"
+    "src/sky/scope-extras.ts:26"
    ]
   },
   {
@@ -22322,42 +22464,42 @@
    "en": "Remind me of Put it on the map’s puzzle",
    "es": "Recuérdame el reto de Ponlo en el mapa",
    "where": [
-    "src/features.ts:192"
+    "src/features.ts:194"
    ]
   },
   {
    "en": "Remind me of the Daily challenge",
    "es": "Recuérdame el Reto del día",
    "where": [
-    "src/features.ts:172"
+    "src/features.ts:174"
    ]
   },
   {
    "en": "Remind me of the country of the day",
    "es": "Recuérdame el país del día",
    "where": [
-    "src/features.ts:187"
+    "src/features.ts:189"
    ]
   },
   {
    "en": "Remind me of the map games’ puzzles",
    "es": "Recuérdame los retos de los juegos en el mapa",
    "where": [
-    "src/features.ts:197"
+    "src/features.ts:199"
    ]
   },
   {
    "en": "Remind me of the region of the day",
    "es": "Recuérdame la región del día",
    "where": [
-    "src/features.ts:182"
+    "src/features.ts:184"
    ]
   },
   {
    "en": "Remind me to practise {0}",
    "es": "Recuérdame practicar {0}",
    "where": [
-    "src/features.ts:177"
+    "src/features.ts:179"
    ]
   },
   {
@@ -22373,7 +22515,7 @@
    "en": "Reminders",
    "es": "Recordatorios",
    "where": [
-    "src/features.ts:169",
+    "src/features.ts:171",
     "src/today/reminders.ts:375"
    ]
   },
@@ -22398,8 +22540,8 @@
     "src/addons/panel.ts:276",
     "src/app/i18n.ts:32",
     "src/guide/guide.ts:262",
-    "src/sky/scope-views.ts:289",
-    "src/sky/scope-views.ts:376"
+    "src/sky/scope-views.ts:294",
+    "src/sky/scope-views.ts:381"
    ]
   },
   {
@@ -22567,21 +22709,21 @@
    "en": "Ride along, the Earth ahead",
    "es": "Ir detrás, con la Tierra adelante",
    "where": [
-    "src/space/around.ts:1011"
+    "src/space/around.ts:1112"
    ]
   },
   {
    "en": "Ride along, the Sun ahead",
    "es": "Ir detrás, con el Sol adelante",
    "where": [
-    "src/space/around.ts:1011"
+    "src/space/around.ts:1112"
    ]
   },
   {
    "en": "Ride along, {0} ahead",
    "es": "Ir detrás, con {0} adelante",
    "where": [
-    "src/space/around.ts:1011"
+    "src/space/around.ts:1112"
    ]
   },
   {
@@ -22672,7 +22814,7 @@
    "en": "Rises",
    "es": "Sale",
    "where": [
-    "src/sky/tonight.ts:391"
+    "src/sky/tonight.ts:402"
    ]
   },
   {
@@ -22839,10 +22981,10 @@
    "es": "S",
    "where": [
     "src/earth/inside.ts:279",
-    "src/sky/scope-views.ts:41",
+    "src/sky/scope-views.ts:46",
     "src/sky/sky.ts:42",
-    "src/sky/tonight.ts:65",
-    "src/sky/tonight.ts:143"
+    "src/sky/tonight.ts:68",
+    "src/sky/tonight.ts:146"
    ]
   },
   {
@@ -22863,18 +23005,18 @@
    "en": "SE",
    "es": "SE",
    "where": [
-    "src/sky/scope-views.ts:41",
+    "src/sky/scope-views.ts:46",
     "src/sky/sky.ts:42",
-    "src/sky/tonight.ts:65"
+    "src/sky/tonight.ts:68"
    ]
   },
   {
    "en": "SW",
    "es": "SO",
    "where": [
-    "src/sky/scope-views.ts:41",
+    "src/sky/scope-views.ts:46",
     "src/sky/sky.ts:42",
-    "src/sky/tonight.ts:65"
+    "src/sky/tonight.ts:68"
    ]
   },
   {
@@ -23038,9 +23180,9 @@
    "es": "Saturno",
    "where": [
     "src/learn/tours.ts:824",
-    "src/sky/scope-extras.ts:22",
+    "src/sky/scope-extras.ts:25",
     "src/sky/sky.ts:34",
-    "src/sky/tonight.ts:56",
+    "src/sky/tonight.ts:59",
     "src/space/orrery.ts:22"
    ]
   },
@@ -23232,7 +23374,7 @@
    "en": "Schmidt-Cassegrain or Maksutov",
    "es": "Schmidt-Cassegrain o Maksutov",
    "where": [
-    "src/sky/scope-views.ts:238"
+    "src/sky/scope-views.ts:243"
    ]
   },
   {
@@ -23530,10 +23672,10 @@
    "es": "Verlo en el cielo",
    "where": [
     "src/sky/galaxy.ts:343",
-    "src/sky/scope-extras.ts:100",
+    "src/sky/scope-extras.ts:123",
     "src/sky/scope-guide.ts:152",
-    "src/sky/sky.ts:815",
-    "src/sky/tonight.ts:463"
+    "src/sky/scope-neoview.ts:76",
+    "src/sky/sky.ts:890"
    ]
   },
   {
@@ -23570,7 +23712,7 @@
    "en": "See the Moon in the sky",
    "es": "Ver la Luna en el cielo",
    "where": [
-    "src/sky/tonight.ts:395"
+    "src/sky/tonight.ts:406"
    ]
   },
   {
@@ -23592,6 +23734,14 @@
    "es": "Ver las familias en el mapa",
    "where": [
     "src/learn/learn.ts:2519"
+   ]
+  },
+  {
+   "en": "See the flyby",
+   "es": "Ver el paso",
+   "where": [
+    "src/sky/scope-extras.ts:118",
+    "src/sky/scope-neoview.ts:72"
    ]
   },
   {
@@ -23640,14 +23790,21 @@
    "en": "Seen",
    "es": "Observado",
    "where": [
-    "src/sky/scope-views.ts:200"
+    "src/sky/scope-views.ts:205"
+   ]
+  },
+  {
+   "en": "Seen from here",
+   "es": "Visibles desde aquí",
+   "where": [
+    "src/sky/scope-neoview.ts:115"
    ]
   },
   {
    "en": "Seen from here: {0} to {1}, greatest at {2}.",
    "es": "Visible desde aquí: de {0} a {1}, máximo a las {2}.",
    "where": [
-    "src/sky/scope-extras.ts:47"
+    "src/sky/scope-extras.ts:60"
    ]
   },
   {
@@ -23661,7 +23818,7 @@
    "en": "Seen whole from",
    "es": "Se ve completa desde",
    "where": [
-    "src/sky/sky.ts:880"
+    "src/sky/sky.ts:955"
    ]
   },
   {
@@ -23710,7 +23867,7 @@
    "en": "September equinox",
    "es": "Equinoccio de septiembre",
    "where": [
-    "src/sky/scope-extras.ts:78"
+    "src/sky/scope-extras.ts:96"
    ]
   },
   {
@@ -23724,28 +23881,28 @@
    "en": "Set by you on {0}.",
    "es": "Lo configuraste el {0}.",
    "where": [
-    "src/sky/scope-yoursky.ts:140"
+    "src/sky/scope-yoursky.ts:171"
    ]
   },
   {
    "en": "Set up for this sky",
    "es": "Prepárate para este cielo",
    "where": [
-    "src/sky/scope-yoursky.ts:259"
+    "src/sky/scope-yoursky.ts:291"
    ]
   },
   {
    "en": "Set up where no lamp shines on you: in the shadow of a wall, a tree or the house. A dark cloth over your head at the eyepiece helps.",
    "es": "Instálate donde ninguna lámpara te ilumine: a la sombra de una pared, un árbol o la casa. Un paño oscuro sobre la cabeza en el ocular ayuda.",
    "where": [
-    "src/sky/scope-yoursky.ts:399"
+    "src/sky/scope-yoursky.ts:447"
    ]
   },
   {
    "en": "Set your sky here",
    "es": "Configura tu cielo aquí",
    "where": [
-    "src/sky/scope-yoursky.ts:222"
+    "src/sky/scope-yoursky.ts:254"
    ]
   },
   {
@@ -23759,7 +23916,7 @@
    "en": "Sets",
    "es": "Se pone",
    "where": [
-    "src/sky/tonight.ts:393"
+    "src/sky/tonight.ts:404"
    ]
   },
   {
@@ -24012,10 +24169,17 @@
    ]
   },
   {
+   "en": "Show more",
+   "es": "Ver más",
+   "where": [
+    "src/sky/scope-neoview.ts:102"
+   ]
+  },
+  {
    "en": "Show more ({0} in all)",
    "es": "Mostrar más ({0} en total)",
    "where": [
-    "src/sky/scope-views.ts:179"
+    "src/sky/scope-views.ts:184"
    ]
   },
   {
@@ -24104,7 +24268,7 @@
    "en": "Show tonight’s clouds",
    "es": "Mostrar las nubes de esta noche",
    "where": [
-    "src/sky/scope-extras.ts:208"
+    "src/sky/scope-extras.ts:231"
    ]
   },
   {
@@ -24132,7 +24296,7 @@
    "en": "Show {0}",
    "es": "Ver {0}",
    "where": [
-    "src/sky/sky.ts:839"
+    "src/sky/sky.ts:914"
    ]
   },
   {
@@ -24352,21 +24516,21 @@
    "en": "Six places in {0} to put on the map",
    "es": "Seis lugares de {0} para poner en el mapa",
    "where": [
-    "src/features.ts:193"
+    "src/features.ts:195"
    ]
   },
   {
    "en": "Six places of a country to put on the map, Wordle style",
    "es": "Seis lugares de un país para poner en el mapa, al estilo Wordle",
    "where": [
-    "src/features.ts:119"
+    "src/features.ts:121"
    ]
   },
   {
    "en": "Six places to put on the map",
    "es": "Seis lugares para poner en el mapa",
    "where": [
-    "src/features.ts:193"
+    "src/features.ts:195"
    ]
   },
   {
@@ -24376,8 +24540,8 @@
     "src/app/i18n.ts:336",
     "src/deeptime/deeptime.ts:926",
     "src/sky/galaxy.ts:362",
-    "src/sky/sky.ts:852",
-    "src/sky/sky.ts:876"
+    "src/sky/sky.ts:927",
+    "src/sky/sky.ts:951"
    ]
   },
   {
@@ -24398,7 +24562,7 @@
    "en": "Size on the sky",
    "es": "Tamaño en el cielo",
    "where": [
-    "src/sky/sky.ts:859"
+    "src/sky/sky.ts:934"
    ]
   },
   {
@@ -24433,14 +24597,14 @@
    "en": "Sky meter reading",
    "es": "Lectura del medidor de cielo",
    "where": [
-    "src/sky/scope-yoursky.ts:236"
+    "src/sky/scope-yoursky.ts:268"
    ]
   },
   {
    "en": "Sky meter reading (mag/arcsec²)",
    "es": "Lectura del medidor de cielo (mag/arcseg²)",
    "where": [
-    "src/sky/scope-yoursky.ts:245"
+    "src/sky/scope-yoursky.ts:277"
    ]
   },
   {
@@ -24652,7 +24816,7 @@
    "en": "Some stars; the Milky Way hidden",
    "es": "Algunas estrellas; la Vía Láctea oculta",
    "where": [
-    "src/sky/scope-yoursky.ts:47"
+    "src/sky/scope-yoursky.ts:48"
    ]
   },
   {
@@ -24666,7 +24830,7 @@
    "en": "Something from the past that we still use today",
    "es": "Algo del pasado que todavía usamos hoy",
    "where": [
-    "src/features.ts:235"
+    "src/features.ts:237"
    ]
   },
   {
@@ -24771,9 +24935,9 @@
    "en": "Southern sky",
    "es": "Cielo del sur",
    "where": [
-    "src/sky/sky.ts:333",
-    "src/sky/sky.ts:333",
-    "src/sky/sky.ts:334"
+    "src/sky/sky.ts:344",
+    "src/sky/sky.ts:344",
+    "src/sky/sky.ts:345"
    ]
   },
   {
@@ -24897,7 +25061,7 @@
    "en": "Spica",
    "es": "Espiga",
    "where": [
-    "src/sky/scope-extras.ts:23"
+    "src/sky/scope-extras.ts:26"
    ]
   },
   {
@@ -24954,14 +25118,14 @@
    "en": "Spring begins in the north.",
    "es": "Empieza la primavera en el norte.",
    "where": [
-    "src/sky/scope-extras.ts:79"
+    "src/sky/scope-extras.ts:97"
    ]
   },
   {
    "en": "Spring begins in the south.",
    "es": "Empieza la primavera en el sur.",
    "where": [
-    "src/sky/scope-extras.ts:80"
+    "src/sky/scope-extras.ts:98"
    ]
   },
   {
@@ -25017,7 +25181,7 @@
    "en": "Stand where a building or a tree hides the Moon, and keep your targets far from it: the sky is brightest around it.",
    "es": "Colócate donde un edificio o un árbol tape la Luna, y mantén tus objetivos lejos de ella: el cielo es más brillante a su alrededor.",
    "where": [
-    "src/sky/scope-yoursky.ts:417"
+    "src/sky/scope-yoursky.ts:465"
    ]
   },
   {
@@ -25025,8 +25189,8 @@
    "es": "Estrella",
    "where": [
     "src/sky/data.ts:128",
-    "src/sky/sky.ts:843",
-    "src/sky/sky.ts:911"
+    "src/sky/sky.ts:918",
+    "src/sky/sky.ts:986"
    ]
   },
   {
@@ -25089,7 +25253,7 @@
    "en": "Stars to magnitude {0}",
    "es": "Estrellas hasta magnitud {0}",
    "where": [
-    "src/sky/scope-yoursky.ts:311"
+    "src/sky/scope-yoursky.ts:343"
    ]
   },
   {
@@ -25125,14 +25289,14 @@
    "en": "Start from",
    "es": "Empezar con",
    "where": [
-    "src/sky/scope-views.ts:263"
+    "src/sky/scope-views.ts:268"
    ]
   },
   {
    "en": "Start from a common one…",
    "es": "Empezar con uno común…",
    "where": [
-    "src/sky/scope-views.ts:264"
+    "src/sky/scope-views.ts:269"
    ]
   },
   {
@@ -25224,14 +25388,14 @@
    "en": "Steadiness of the air: {0} (for planets and double stars). Transparency: {1} (for galaxies and nebulae).",
    "es": "Estabilidad del aire: {0} (para planetas y estrellas dobles). Transparencia: {1} (para galaxias y nebulosas).",
    "where": [
-    "src/sky/scope-extras.ts:240"
+    "src/sky/scope-extras.ts:263"
    ]
   },
   {
    "en": "Steadiness: {0}",
    "es": "Estabilidad: {0}",
    "where": [
-    "src/sky/scope-extras.ts:232"
+    "src/sky/scope-extras.ts:255"
    ]
   },
   {
@@ -25302,7 +25466,7 @@
    "en": "Stop asking for the forecast",
    "es": "Dejar de pedir el pronóstico",
    "where": [
-    "src/sky/scope-extras.ts:246"
+    "src/sky/scope-extras.ts:269"
    ]
   },
   {
@@ -25467,7 +25631,8 @@
    "en": "Suburban sky",
    "es": "Cielo de las afueras",
    "where": [
-    "src/sky/scope-yoursky.ts:40"
+    "src/layers/packs/climate.ts:170",
+    "src/sky/scope-yoursky.ts:41"
    ]
   },
   {
@@ -25495,8 +25660,8 @@
    "en": "Sun",
    "es": "Sol",
    "where": [
-    "src/sky/sky.ts:548",
-    "src/sky/tonight.ts:578"
+    "src/sky/sky.ts:566",
+    "src/sky/tonight.ts:589"
    ]
   },
   {
@@ -25560,7 +25725,7 @@
    "en": "Sunset {0} · sunrise {1}",
    "es": "Puesta del sol {0} · salida del sol {1}",
    "where": [
-    "src/sky/tonight.ts:507"
+    "src/sky/tonight.ts:518"
    ]
   },
   {
@@ -25574,7 +25739,7 @@
    "en": "Supermoon",
    "es": "Superluna",
    "where": [
-    "src/sky/scope-extras.ts:76"
+    "src/sky/scope-extras.ts:89"
    ]
   },
   {
@@ -25662,14 +25827,14 @@
    "en": "Take the telescope out 30 to 60 minutes early, so its mirror or lens cools to the night air: the view stays sharp.",
    "es": "Saca el telescopio de 30 a 60 minutos antes, para que su espejo o lente se enfríe al aire de la noche: la imagen se mantiene nítida.",
    "where": [
-    "src/sky/scope-yoursky.ts:397"
+    "src/sky/scope-yoursky.ts:445"
    ]
   },
   {
    "en": "Taken off your list",
    "es": "Quitado de tu lista",
    "where": [
-    "src/sky/scope-views.ts:194"
+    "src/sky/scope-views.ts:199"
    ]
   },
   {
@@ -25955,7 +26120,7 @@
    "en": "Tap one to see it in the sky.",
    "es": "Toca uno para verlo en el cielo.",
    "where": [
-    "src/sky/tonight.ts:585"
+    "src/sky/tonight.ts:596"
    ]
   },
   {
@@ -26158,7 +26323,7 @@
    "en": "Tap ☆ on anything in the deep-sky list to plan your night here.",
    "es": "Toca ☆ en cualquier objeto de la lista de cielo profundo para planear tu noche aquí.",
    "where": [
-    "src/sky/scope-views.ts:337"
+    "src/sky/scope-views.ts:342"
    ]
   },
   {
@@ -26186,14 +26351,14 @@
    "en": "Telescope",
    "es": "Telescopio",
    "where": [
-    "src/sky/tonight.ts:118"
+    "src/sky/tonight.ts:121"
    ]
   },
   {
    "en": "Telescope circles",
    "es": "Círculos del telescopio",
    "where": [
-    "src/sky/sky.ts:343"
+    "src/sky/sky.ts:354"
    ]
   },
   {
@@ -26221,14 +26386,14 @@
    "en": "Tell the app what you observe with: lists, charts and advice follow it. Kept on this device.",
    "es": "Dile a la app con qué observas: las listas, las cartas y los consejos lo siguen. Se guarda en este dispositivo.",
    "where": [
-    "src/sky/scope-views.ts:322"
+    "src/sky/scope-views.ts:327"
    ]
   },
   {
    "en": "Telrad (three rings)",
    "es": "Telrad (tres anillos)",
    "where": [
-    "src/sky/scope-views.ts:239"
+    "src/sky/scope-views.ts:244"
    ]
   },
   {
@@ -26906,7 +27071,7 @@
    "es": "La Tierra",
    "where": [
     "src/deeptime/deeptime.ts:504",
-    "src/space/around.ts:880",
+    "src/space/around.ts:965",
     "src/space/tour.ts:90",
     "src/space/tour.ts:162"
    ]
@@ -27457,14 +27622,14 @@
    "en": "The Milky Way casts detail",
    "es": "La Vía Láctea muestra detalles",
    "where": [
-    "src/sky/scope-yoursky.ts:49"
+    "src/sky/scope-yoursky.ts:50"
    ]
   },
   {
    "en": "The Milky Way shows",
    "es": "Se ve la Vía Láctea",
    "where": [
-    "src/sky/scope-yoursky.ts:48"
+    "src/sky/scope-yoursky.ts:49"
    ]
   },
   {
@@ -27488,7 +27653,7 @@
     "src/deeptime/deeptime.ts:505",
     "src/deeptime/deeptime.ts:676",
     "src/learn/tours.ts:816",
-    "src/sky/tonight.ts:273",
+    "src/sky/tonight.ts:276",
     "src/space/worlds.ts:85"
    ]
   },
@@ -27496,21 +27661,21 @@
    "en": "The Moon ({0}% lit) is up through the dark hours: a night for the Moon and the planets.",
    "es": "La Luna (iluminada al {0}%) está arriba en las horas oscuras: una noche para la Luna y los planetas.",
    "where": [
-    "src/sky/tonight.ts:523"
+    "src/sky/tonight.ts:534"
    ]
   },
   {
    "en": "The Moon as it looks from {0}: {1}, {2}% lit",
    "es": "La Luna como se ve desde {0}: {1}, iluminada al {2}%",
    "where": [
-    "src/sky/tonight.ts:551"
+    "src/sky/tonight.ts:562"
    ]
   },
   {
    "en": "The Moon in a telescope",
    "es": "La Luna en un telescopio",
    "where": [
-    "src/sky/tonight.ts:275"
+    "src/sky/tonight.ts:278"
    ]
   },
   {
@@ -27524,28 +27689,28 @@
    "en": "The Moon is up: the app takes its light off, to keep your sky as it is without it.",
    "es": "La Luna está arriba: la app descuenta su luz, para guardar tu cielo como es sin ella.",
    "where": [
-    "src/sky/scope-yoursky.ts:320"
+    "src/sky/scope-yoursky.ts:352"
    ]
   },
   {
    "en": "The Moon makes the sky {0} times brighter.",
    "es": "La Luna hace el cielo {0} veces más brillante.",
    "where": [
-    "src/sky/scope-yoursky.ts:172"
+    "src/sky/scope-yoursky.ts:204"
    ]
   },
   {
    "en": "The Moon now, the planets and what to see tonight",
    "es": "La luna ahora, los planetas y qué ver esta noche",
    "where": [
-    "src/sky/tonight.ts:122"
+    "src/sky/tonight.ts:125"
    ]
   },
   {
    "en": "The Moon with tonight’s terminator features named",
    "es": "La Luna con los relieves del terminador de esta noche",
    "where": [
-    "src/sky/scope-extras.ts:140"
+    "src/sky/scope-extras.ts:163"
    ]
   },
   {
@@ -27869,8 +28034,8 @@
    "es": "El Sol",
    "where": [
     "src/deeptime/deeptime.ts:672",
-    "src/space/around.ts:602",
-    "src/space/around.ts:743",
+    "src/space/around.ts:687",
+    "src/space/around.ts:828",
     "src/space/tour.ts:188",
     "src/space/worlds.ts:66"
    ]
@@ -27900,14 +28065,14 @@
    "en": "The Sun doesn’t rise: the polar night.",
    "es": "El Sol no sale: la noche polar.",
    "where": [
-    "src/sky/tonight.ts:506"
+    "src/sky/tonight.ts:517"
    ]
   },
   {
    "en": "The Sun doesn’t set tonight: the midnight sun.",
    "es": "El Sol no se pone esta noche: el sol de medianoche.",
    "where": [
-    "src/sky/tonight.ts:505"
+    "src/sky/tonight.ts:516"
    ]
   },
   {
@@ -28188,7 +28353,7 @@
    "en": "The best detail is along the terminator, the line between day and night, where shadows are long. Tonight it crosses:",
    "es": "El mejor detalle está a lo largo del terminador, la línea entre el día y la noche, donde las sombras son largas. Esta noche cruza:",
    "where": [
-    "src/sky/scope-extras.ts:173"
+    "src/sky/scope-extras.ts:196"
    ]
   },
   {
@@ -28421,7 +28586,7 @@
    "en": "The coming months from {0}, worked out on your device; eclipses for the year ahead.",
    "es": "Los próximos meses desde {0}, calculados en tu dispositivo; los eclipses del año que viene.",
    "where": [
-    "src/sky/scope-extras.ts:112"
+    "src/sky/scope-extras.ts:135"
    ]
   },
   {
@@ -28631,15 +28796,15 @@
    "en": "The estimate can’t see small towns, nearby lamps or haze. If you know better, set it: it is kept for this place.",
    "es": "La estimación no ve pueblos pequeños, faroles cercanos ni bruma. Si lo sabes mejor, configúralo: se guarda para este lugar.",
    "where": [
-    "src/sky/scope-yoursky.ts:223"
+    "src/sky/scope-yoursky.ts:255"
    ]
   },
   {
    "en": "The faintest star overhead through the night",
    "es": "La estrella más débil sobre tu cabeza durante la noche",
    "where": [
-    "src/sky/scope-yoursky.ts:163",
-    "src/sky/scope-yoursky.ts:195"
+    "src/sky/scope-yoursky.ts:195",
+    "src/sky/scope-yoursky.ts:227"
    ]
   },
   {
@@ -28948,7 +29113,7 @@
    "en": "The full Moon only {0} km away: a little bigger and brighter.",
    "es": "La Luna llena a solo {0} km: un poco más grande y brillante.",
    "where": [
-    "src/sky/scope-extras.ts:76"
+    "src/sky/scope-extras.ts:89"
    ]
   },
   {
@@ -28997,7 +29162,7 @@
    "en": "The glow of {0}: low in the {1}, {2} km away",
    "es": "El resplandor de {0}: bajo, hacia {1}, a {2} km",
    "where": [
-    "src/sky/scope-yoursky.ts:219"
+    "src/sky/scope-yoursky.ts:251"
    ]
   },
   {
@@ -29204,6 +29369,13 @@
    ]
   },
   {
+   "en": "The light pollution map: tap a place to see how dark its sky is.",
+   "es": "El mapa de contaminación lumínica: toca un lugar para ver qué tan oscuro es su cielo.",
+   "where": [
+    "src/sky/scope-yoursky.ts:392"
+   ]
+  },
+  {
    "en": "The lighthouse stood on the island of Pharos, a name that still means “lighthouse” in many languages: faro in Spanish and Italian, phare in French.",
    "es": "El faro estaba en la isla de Faros, un nombre que aún significa «faro» en muchas lenguas: faro en español e italiano, phare en francés.",
    "where": [
@@ -29235,28 +29407,28 @@
    "en": "The longest day in the north.",
    "es": "El día más largo en el norte.",
    "where": [
-    "src/sky/scope-extras.ts:79"
+    "src/sky/scope-extras.ts:97"
    ]
   },
   {
    "en": "The longest day in the south.",
    "es": "El día más largo en el sur.",
    "where": [
-    "src/sky/scope-extras.ts:80"
+    "src/sky/scope-extras.ts:98"
    ]
   },
   {
    "en": "The longest night in the north.",
    "es": "La noche más larga en el norte.",
    "where": [
-    "src/sky/scope-extras.ts:79"
+    "src/sky/scope-extras.ts:97"
    ]
   },
   {
    "en": "The longest night in the south.",
    "es": "La noche más larga en el sur.",
    "where": [
-    "src/sky/scope-extras.ts:80"
+    "src/sky/scope-extras.ts:98"
    ]
   },
   {
@@ -29417,14 +29589,14 @@
    "en": "The next 30 nights",
    "es": "Las próximas 30 noches",
    "where": [
-    "src/sky/tonight.ts:423"
+    "src/sky/tonight.ts:434"
    ]
   },
   {
    "en": "The night sky",
    "es": "El cielo nocturno",
    "where": [
-    "src/sky/sky.ts:271",
+    "src/sky/sky.ts:282",
     "src/space/space.ts:154"
    ]
   },
@@ -29544,7 +29716,7 @@
    "en": "The planets tonight",
    "es": "Los planetas esta noche",
    "where": [
-    "src/sky/tonight.ts:277"
+    "src/sky/tonight.ts:280"
    ]
   },
   {
@@ -29650,7 +29822,7 @@
    "en": "The rings show from ×30. Now open {0}°.",
    "es": "Los anillos se ven desde ×30. Ahora abiertos {0}°.",
    "where": [
-    "src/sky/tonight.ts:495"
+    "src/sky/tonight.ts:506"
    ]
   },
   {
@@ -29826,7 +29998,7 @@
    "en": "The sky",
    "es": "El cielo",
    "where": [
-    "src/sky/sky.ts:272"
+    "src/sky/sky.ts:283"
    ]
   },
   {
@@ -29841,8 +30013,8 @@
    "es": "Esta noche el cielo no oscurece lo suficiente.",
    "where": [
     "src/sky/scope-guide.ts:123",
-    "src/sky/scope-views.ts:146",
-    "src/sky/scope-yoursky.ts:330"
+    "src/sky/scope-views.ts:151",
+    "src/sky/scope-yoursky.ts:362"
    ]
   },
   {
@@ -30110,8 +30282,8 @@
    "en": "The view in the eyepiece is upside down: charts can be turned to match.",
    "es": "La imagen en el ocular está de cabeza: las cartas se pueden girar para coincidir.",
    "where": [
-    "src/sky/scope-views.ts:311",
-    "src/sky/scope-views.ts:312"
+    "src/sky/scope-views.ts:316",
+    "src/sky/scope-views.ts:317"
    ]
   },
   {
@@ -30470,7 +30642,7 @@
    "es": "Este dispositivo no puede saber dónde estás.",
    "where": [
     "src/green/finder.ts:89",
-    "src/sky/tonight.ts:159",
+    "src/sky/tonight.ts:162",
     "src/wild/finder.ts:139"
    ]
   },
@@ -30479,7 +30651,7 @@
    "es": "Este dispositivo no puede saber hacia dónde apunta (o se negó el permiso).",
    "where": [
     "src/sky/scope-guide.ts:361",
-    "src/sky/sky.ts:231"
+    "src/sky/sky.ts:242"
    ]
   },
   {
@@ -30887,7 +31059,7 @@
    "en": "Time of night",
    "es": "Hora de la noche",
    "where": [
-    "src/sky/tonight.ts:366"
+    "src/sky/tonight.ts:377"
    ]
   },
   {
@@ -30951,7 +31123,7 @@
    "en": "Tiny and always near the Sun: look low in the twilight. Now {0}% lit.",
    "es": "Diminuto y siempre cerca del Sol: búscalo bajo, en el crepúsculo. Ahora iluminado al {0}%.",
    "where": [
-    "src/sky/tonight.ts:491"
+    "src/sky/tonight.ts:502"
    ]
   },
   {
@@ -31061,7 +31233,7 @@
    "en": "Today in deep time",
    "es": "Hoy en el tiempo profundo",
    "where": [
-    "src/features.ts:227"
+    "src/features.ts:229"
    ]
   },
   {
@@ -31131,7 +31303,7 @@
    "en": "Today’s goal: {0} of {1} answers",
    "es": "Meta de hoy: {0} de {1} respuestas",
    "where": [
-    "src/features.ts:134"
+    "src/features.ts:136"
    ]
   },
   {
@@ -31187,40 +31359,40 @@
    "en": "Tonight",
    "es": "Esta noche",
    "where": [
-    "src/sky/scope-views.ts:125"
+    "src/sky/scope-views.ts:130"
    ]
   },
   {
    "en": "Tonight from here",
    "es": "Esta noche desde aquí",
    "where": [
-    "src/sky/scope-yoursky.ts:348"
+    "src/sky/scope-yoursky.ts:380"
    ]
   },
   {
    "en": "Tonight’s plan",
    "es": "El plan de esta noche",
    "where": [
-    "src/sky/scope-views.ts:336",
-    "src/sky/scope-views.ts:353"
+    "src/sky/scope-views.ts:341",
+    "src/sky/scope-views.ts:358"
    ]
   },
   {
    "en": "Tonight’s sky",
    "es": "El cielo de esta noche",
    "where": [
-    "src/features.ts:231",
-    "src/sky/sky.ts:351",
-    "src/sky/tonight.ts:111",
-    "src/sky/tonight.ts:118",
-    "src/sky/tonight.ts:122"
+    "src/features.ts:233",
+    "src/sky/sky.ts:362",
+    "src/sky/tonight.ts:114",
+    "src/sky/tonight.ts:121",
+    "src/sky/tonight.ts:125"
    ]
   },
   {
    "en": "Tonight’s sky from {0}",
    "es": "El cielo de esta noche desde {0}",
    "where": [
-    "src/sky/tonight.ts:710"
+    "src/sky/tonight.ts:731"
    ]
   },
   {
@@ -31228,6 +31400,13 @@
    "es": "Demasiado tenue para este instrumento con este cielo: inténtalo desde un lugar más oscuro o con un telescopio más grande.",
    "where": [
     "src/sky/scope-data.ts:136"
+   ]
+  },
+  {
+   "en": "Too faint to see from here (magnitude {0}).",
+   "es": "Demasiado tenue para verlo desde aquí (magnitud {0}).",
+   "where": [
+    "src/sky/scope-neoview.ts:57"
    ]
   },
   {
@@ -31249,7 +31428,7 @@
    "en": "Too low to see well from here.",
    "es": "Demasiado bajo para verlo bien desde aquí.",
    "where": [
-    "src/sky/scope-extras.ts:66"
+    "src/sky/scope-extras.ts:79"
    ]
   },
   {
@@ -31306,14 +31485,14 @@
    "en": "Total eclipse of the Moon",
    "es": "Eclipse total de Luna",
    "where": [
-    "src/sky/scope-extras.ts:46"
+    "src/sky/scope-extras.ts:59"
    ]
   },
   {
    "en": "Total eclipse of the Sun",
    "es": "Eclipse total de Sol",
    "where": [
-    "src/sky/scope-extras.ts:50"
+    "src/sky/scope-extras.ts:63"
    ]
   },
   {
@@ -31355,7 +31534,7 @@
    "en": "Transparency: {0}",
    "es": "Transparencia: {0}",
    "where": [
-    "src/sky/scope-extras.ts:233"
+    "src/sky/scope-extras.ts:256"
    ]
   },
   {
@@ -31513,7 +31692,9 @@
    "en": "Truly dark sky",
    "es": "Cielo muy oscuro",
    "where": [
-    "src/sky/scope-yoursky.ts:41"
+    "src/layers/packs/climate.ts:171",
+    "src/layers/packs/climate.ts:194",
+    "src/sky/scope-yoursky.ts:42"
    ]
   },
   {
@@ -31581,8 +31762,8 @@
    "en": "Turn freely",
    "es": "Girar libremente",
    "where": [
-    "src/space/around.ts:1000",
-    "src/space/around.ts:1007"
+    "src/space/around.ts:1101",
+    "src/space/around.ts:1108"
    ]
   },
   {
@@ -31603,7 +31784,7 @@
    "en": "Turn on red light",
    "es": "Encender la luz roja",
    "where": [
-    "src/sky/scope-yoursky.ts:394"
+    "src/sky/scope-yoursky.ts:442"
    ]
   },
   {
@@ -31674,8 +31855,8 @@
    "en": "Twilight",
    "es": "Crepúsculo",
    "where": [
-    "src/sky/scope-yoursky.ts:196",
-    "src/sky/tonight.ts:525"
+    "src/sky/scope-yoursky.ts:228",
+    "src/sky/tonight.ts:536"
    ]
   },
   {
@@ -31954,7 +32135,7 @@
    "en": "Under a truly dark sky",
    "es": "Bajo un cielo muy oscuro",
    "where": [
-    "src/sky/scope-yoursky.ts:348"
+    "src/sky/scope-yoursky.ts:380"
    ]
   },
   {
@@ -32024,7 +32205,7 @@
    "en": "Under the sky here: {0}.",
    "es": "Bajo el cielo de aquí: {0}.",
    "where": [
-    "src/sky/scope-views.ts:317"
+    "src/sky/scope-views.ts:322"
    ]
   },
   {
@@ -32112,28 +32293,28 @@
    "en": "Up now",
    "es": "Arriba ahora",
    "where": [
-    "src/sky/scope-views.ts:125"
+    "src/sky/scope-views.ts:130"
    ]
   },
   {
    "en": "Up now: {0}.",
    "es": "Arriba ahora: {0}.",
    "where": [
-    "src/sky/tonight.ts:585"
+    "src/sky/tonight.ts:596"
    ]
   },
   {
    "en": "Up to {0} meteors an hour under a dark sky; the radiant is {1}° up at {2}; {3}.",
    "es": "Hasta {0} meteoros por hora con cielo oscuro; el radiante está a {1}° de altura a las {2}; {3}.",
    "where": [
-    "src/sky/scope-extras.ts:72"
+    "src/sky/scope-extras.ts:85"
    ]
   },
   {
    "en": "Up-down and left-right (Dobsonian, alt-az)",
    "es": "Arriba-abajo e izquierda-derecha (Dobson, altazimutal)",
    "where": [
-    "src/sky/scope-views.ts:240"
+    "src/sky/scope-views.ts:245"
    ]
   },
   {
@@ -32168,9 +32349,9 @@
    "en": "Uranus",
    "es": "Urano",
    "where": [
-    "src/sky/scope-extras.ts:22",
+    "src/sky/scope-extras.ts:25",
     "src/sky/sky.ts:35",
-    "src/sky/tonight.ts:57",
+    "src/sky/tonight.ts:60",
     "src/space/orrery.ts:23",
     "src/space/worlds.ts:154"
    ]
@@ -32207,16 +32388,16 @@
    "en": "Use my location",
    "es": "Usar mi ubicación",
    "where": [
-    "src/sky/sky.ts:247",
-    "src/sky/sky.ts:262",
-    "src/sky/tonight.ts:341"
+    "src/sky/sky.ts:258",
+    "src/sky/sky.ts:273",
+    "src/sky/tonight.ts:352"
    ]
   },
   {
    "en": "Use this reading",
    "es": "Usar esta lectura",
    "where": [
-    "src/sky/scope-yoursky.ts:237"
+    "src/sky/scope-yoursky.ts:269"
    ]
   },
   {
@@ -32295,9 +32476,9 @@
    "es": "Venus",
    "where": [
     "src/learn/tours.ts:815",
-    "src/sky/scope-extras.ts:21",
+    "src/sky/scope-extras.ts:24",
     "src/sky/sky.ts:31",
-    "src/sky/tonight.ts:53",
+    "src/sky/tonight.ts:56",
     "src/space/orrery.ts:17"
    ]
   },
@@ -32326,7 +32507,7 @@
    "en": "Very bright",
    "es": "Muy brillante",
    "where": [
-    "src/sky/tonight.ts:67"
+    "src/sky/tonight.ts:70"
    ]
   },
   {
@@ -32620,14 +32801,14 @@
    "en": "Waning crescent",
    "es": "Luna menguante",
    "where": [
-    "src/sky/tonight.ts:48"
+    "src/sky/tonight.ts:51"
    ]
   },
   {
    "en": "Waning gibbous",
    "es": "Gibosa menguante",
    "where": [
-    "src/sky/tonight.ts:46"
+    "src/sky/tonight.ts:49"
    ]
   },
   {
@@ -32734,14 +32915,14 @@
    "en": "Waxing crescent",
    "es": "Luna creciente",
    "where": [
-    "src/sky/tonight.ts:42"
+    "src/sky/tonight.ts:45"
    ]
   },
   {
    "en": "Waxing gibbous",
    "es": "Gibosa creciente",
    "where": [
-    "src/sky/tonight.ts:44"
+    "src/sky/tonight.ts:47"
    ]
   },
   {
@@ -32769,7 +32950,7 @@
    "en": "Weather data by Open-Meteo.com (CC BY 4.0). Steadiness and transparency are estimates from the winds and humidity.",
    "es": "Datos del tiempo de Open-Meteo.com (CC BY 4.0). La estabilidad y la transparencia son estimaciones a partir de los vientos y la humedad.",
    "where": [
-    "src/sky/scope-extras.ts:245"
+    "src/sky/scope-extras.ts:268"
    ]
   },
   {
@@ -32854,7 +33035,7 @@
    "en": "What I observe with",
    "es": "Con qué observo",
    "where": [
-    "src/sky/scope-views.ts:267"
+    "src/sky/scope-views.ts:272"
    ]
   },
   {
@@ -32899,7 +33080,7 @@
    "en": "What happened on this day: events, births and deaths",
    "es": "Lo que pasó un día como hoy: hechos, nacimientos y muertes",
    "where": [
-    "src/features.ts:164"
+    "src/features.ts:166"
    ]
   },
   {
@@ -32931,7 +33112,7 @@
    "where": [
     "src/sky/galaxy.ts:351",
     "src/sky/galaxy.ts:363",
-    "src/sky/sky.ts:833"
+    "src/sky/sky.ts:908"
    ]
   },
   {
@@ -33038,7 +33219,7 @@
    "en": "What you have seen",
    "es": "Lo que has observado",
    "where": [
-    "src/sky/scope-views.ts:370"
+    "src/sky/scope-views.ts:375"
    ]
   },
   {
@@ -33052,7 +33233,7 @@
    "en": "What your sky lets you see",
    "es": "Lo que tu cielo te deja ver",
    "where": [
-    "src/sky/scope-yoursky.ts:252"
+    "src/sky/scope-yoursky.ts:284"
    ]
   },
   {
@@ -33424,8 +33605,8 @@
    "en": "Where in the galaxy",
    "es": "Dónde está en la galaxia",
    "where": [
-    "src/sky/sky.ts:841",
-    "src/sky/sky.ts:867"
+    "src/sky/sky.ts:916",
+    "src/sky/sky.ts:942"
    ]
   },
   {
@@ -33698,7 +33879,7 @@
    "en": "Where to look",
    "es": "Hacia dónde mirar",
    "where": [
-    "src/sky/tonight.ts:276"
+    "src/sky/tonight.ts:279"
    ]
   },
   {
@@ -34705,7 +34886,7 @@
    "en": "Wind",
    "es": "Viento",
    "where": [
-    "src/layers/packs/climate.ts:271",
+    "src/layers/packs/climate.ts:309",
     "src/layers/packs/live.ts:206"
    ]
   },
@@ -34713,7 +34894,7 @@
    "en": "Wind speed",
    "es": "Velocidad del viento",
    "where": [
-    "src/layers/packs/climate.ts:260"
+    "src/layers/packs/climate.ts:298"
    ]
   },
   {
@@ -34727,7 +34908,7 @@
    "en": "Winds (animated)",
    "es": "Vientos (animados)",
    "where": [
-    "src/layers/packs/climate.ts:192"
+    "src/layers/packs/climate.ts:230"
    ]
   },
   {
@@ -34759,10 +34940,24 @@
    ]
   },
   {
+   "en": "With a small telescope",
+   "es": "Con un telescopio pequeño",
+   "where": [
+    "src/sky/scope-neoview.ts:58"
+   ]
+  },
+  {
    "en": "With all the land joined in Pangea, dinosaurs could walk almost anywhere: Plateosaurus lived in Germany and Coelophysis in New Mexico.",
    "es": "Con toda la tierra unida en Pangea, los dinosaurios podían llegar caminando casi a cualquier parte: Plateosaurus vivía en Alemania y Coelophysis en Nuevo México.",
    "where": [
     "src/learn/tours.ts:433"
+   ]
+  },
+  {
+   "en": "With binoculars",
+   "es": "Con binoculares",
+   "where": [
+    "src/sky/scope-neoview.ts:58"
    ]
   },
   {
@@ -34776,14 +34971,14 @@
    "en": "With the Moon up, look at the Moon itself, the planets, double stars and clusters; keep faint galaxies for when it is down.",
    "es": "Con la Luna arriba, mira la Luna misma, los planetas, las estrellas dobles y los cúmulos; deja las galaxias tenues para cuando no esté.",
    "where": [
-    "src/sky/scope-yoursky.ts:416"
+    "src/sky/scope-yoursky.ts:464"
    ]
   },
   {
    "en": "With the diagonal the view is mirrored: charts can be flipped to match.",
    "es": "Con el diagonal la imagen está reflejada: las cartas se pueden voltear para coincidir.",
    "where": [
-    "src/sky/scope-views.ts:312"
+    "src/sky/scope-views.ts:317"
    ]
   },
   {
@@ -34909,7 +35104,7 @@
    "en": "Worked out on your device for {0} ({1}, {2}). Times in {3}.",
    "es": "Calculado en tu dispositivo para {0} ({1}, {2}). Horas en {3}.",
    "where": [
-    "src/sky/tonight.ts:285"
+    "src/sky/tonight.ts:291"
    ]
   },
   {
@@ -34923,7 +35118,7 @@
    "en": "Working out the coming events…",
    "es": "Calculando los próximos eventos…",
    "where": [
-    "src/sky/scope-extras.ts:87"
+    "src/sky/scope-extras.ts:105"
    ]
   },
   {
@@ -35255,14 +35450,14 @@
    "en": "Your finder shows the sky as the eye sees it, with rings to aim.",
    "es": "Tu buscador muestra el cielo como lo ve el ojo, con anillos para apuntar.",
    "where": [
-    "src/sky/scope-views.ts:310"
+    "src/sky/scope-views.ts:315"
    ]
   },
   {
    "en": "Your finder shows {0}° of sky and stars to about magnitude {1}.",
    "es": "Tu buscador muestra {0}° de cielo y estrellas hasta magnitud {1}.",
    "where": [
-    "src/sky/scope-views.ts:310"
+    "src/sky/scope-views.ts:315"
    ]
   },
   {
@@ -35276,9 +35471,9 @@
    "en": "Your location",
    "es": "Tu ubicación",
    "where": [
-    "src/sky/sky.ts:307",
-    "src/sky/tonight.ts:134",
-    "src/sky/tonight.ts:149"
+    "src/sky/sky.ts:318",
+    "src/sky/tonight.ts:137",
+    "src/sky/tonight.ts:152"
    ]
   },
   {
@@ -35302,7 +35497,7 @@
     "src/learn/learn.ts:293",
     "src/learn/learn.ts:482",
     "src/learn/learn.ts:506",
-    "src/sky/scope-views.ts:360",
+    "src/sky/scope-views.ts:365",
     "src/today/today.ts:81"
    ]
   },
@@ -35325,36 +35520,36 @@
    "es": "Tu cielo",
    "where": [
     "src/sky/scope-guide.ts:212",
-    "src/sky/scope-views.ts:315",
-    "src/sky/tonight.ts:299"
+    "src/sky/scope-views.ts:320",
+    "src/sky/tonight.ts:305"
    ]
   },
   {
    "en": "Your sky here",
    "es": "Tu cielo aquí",
    "where": [
-    "src/sky/tonight.ts:278"
+    "src/sky/tonight.ts:281"
    ]
   },
   {
    "en": "Your sky meter’s reading on {0}.",
    "es": "La lectura de tu medidor de cielo el {0}.",
    "where": [
-    "src/sky/scope-yoursky.ts:139"
+    "src/sky/scope-yoursky.ts:170"
    ]
   },
   {
    "en": "Your sky shows the Milky Way: galaxies and faint nebulae are within reach. Start with the widest eyepiece and sweep slowly.",
    "es": "Tu cielo muestra la Vía Láctea: las galaxias y las nebulosas tenues están a tu alcance. Empieza con el ocular más amplio y recorre despacio.",
    "where": [
-    "src/sky/scope-yoursky.ts:406"
+    "src/sky/scope-yoursky.ts:454"
    ]
   },
   {
    "en": "Your sky tonight",
    "es": "Tu cielo esta noche",
    "where": [
-    "src/sky/scope-yoursky.ts:248"
+    "src/sky/scope-yoursky.ts:280"
    ]
   },
   {
@@ -35499,14 +35694,14 @@
    "en": "a 150 mm telescope",
    "es": "un telescopio de 150 mm",
    "where": [
-    "src/sky/scope-yoursky.ts:345"
+    "src/sky/scope-yoursky.ts:377"
    ]
   },
   {
    "en": "a bright Moon will hide the fainter ones",
    "es": "una Luna brillante ocultará las más tenues",
    "where": [
-    "src/sky/scope-extras.ts:70"
+    "src/sky/scope-extras.ts:83"
    ]
   },
   {
@@ -35585,7 +35780,7 @@
    "en": "a dark, moonless sky",
    "es": "un cielo oscuro, sin Luna",
    "where": [
-    "src/sky/scope-extras.ts:70"
+    "src/sky/scope-extras.ts:83"
    ]
   },
   {
@@ -35643,7 +35838,7 @@
    "en": "January",
    "es": "Enero",
    "where": [
-    "src/layers/packs/climate.ts:197"
+    "src/layers/packs/climate.ts:235"
    ]
   },
   {
@@ -35652,7 +35847,7 @@
    "en": "July",
    "es": "Julio",
    "where": [
-    "src/layers/packs/climate.ts:197"
+    "src/layers/packs/climate.ts:235"
    ]
   },
   {
@@ -35888,7 +36083,7 @@
    "es": "casi justo arriba",
    "where": [
     "src/sky/scope-guide.ts:42",
-    "src/sky/tonight.ts:71"
+    "src/sky/tonight.ts:74"
    ]
   },
   {
@@ -35949,14 +36144,14 @@
    "en": "anywhere north of {0}",
    "es": "cualquier lugar al norte de {0}",
    "where": [
-    "src/sky/sky.ts:972"
+    "src/sky/sky.ts:1047"
    ]
   },
   {
    "en": "anywhere south of {0}",
    "es": "cualquier lugar al sur de {0}",
    "where": [
-    "src/sky/sky.ts:973"
+    "src/sky/sky.ts:1048"
    ]
   },
   {
@@ -36007,7 +36202,7 @@
    "en": "au",
    "es": "ua",
    "where": [
-    "src/sky/sky.ts:822",
+    "src/sky/sky.ts:897",
     "src/space/orrery.ts:320",
     "src/space/orrery.ts:321"
    ]
@@ -36025,7 +36220,7 @@
    "es": "azimut",
    "where": [
     "src/sky/scope-guide.ts:129",
-    "src/sky/sky.ts:679"
+    "src/sky/sky.ts:697"
    ]
   },
   {
@@ -36046,15 +36241,15 @@
    "en": "bay",
    "es": "bahía",
    "where": [
-    "src/sky/scope-extras.ts:122"
+    "src/sky/scope-extras.ts:145"
    ]
   },
   {
    "en": "below the horizon",
    "es": "bajo el horizonte",
    "where": [
-    "src/sky/scope-views.ts:99",
-    "src/sky/tonight.ts:71"
+    "src/sky/scope-views.ts:104",
+    "src/sky/tonight.ts:74"
    ]
   },
   {
@@ -36077,14 +36272,14 @@
    "en": "best at {0}, {1}",
    "es": "mejor a las {0}, {1}",
    "where": [
-    "src/sky/scope-views.ts:345"
+    "src/sky/scope-views.ts:350"
    ]
   },
   {
    "en": "between {0} and {1}",
    "es": "entre {0} y {1}",
    "where": [
-    "src/sky/sky.ts:974"
+    "src/sky/sky.ts:1049"
    ]
   },
   {
@@ -36134,7 +36329,7 @@
    "en": "cape",
    "es": "cabo",
    "where": [
-    "src/sky/scope-extras.ts:122"
+    "src/sky/scope-extras.ts:145"
    ]
   },
   {
@@ -36169,7 +36364,7 @@
    "en": "chain of craters",
    "es": "cadena de cráteres",
    "where": [
-    "src/sky/scope-extras.ts:122"
+    "src/sky/scope-extras.ts:145"
    ]
   },
   {
@@ -36198,28 +36393,28 @@
    "en": "city",
    "es": "de ciudad",
    "where": [
-    "src/sky/scope-yoursky.ts:44"
+    "src/sky/scope-yoursky.ts:45"
    ]
   },
   {
    "en": "city sky",
    "es": "cielo de ciudad",
    "where": [
-    "src/sky/scope-yoursky.ts:191"
+    "src/sky/scope-yoursky.ts:223"
    ]
   },
   {
    "en": "close to us: a “supermoon”",
    "es": "cerca de nosotros: una “superluna”",
    "where": [
-    "src/sky/tonight.ts:557"
+    "src/sky/tonight.ts:568"
    ]
   },
   {
    "en": "clouds {0}%",
    "es": "nubes {0}%",
    "where": [
-    "src/sky/scope-extras.ts:229"
+    "src/sky/scope-extras.ts:252"
    ]
   },
   {
@@ -36249,21 +36444,21 @@
    "en": "countryside",
    "es": "de campo",
    "where": [
-    "src/sky/scope-yoursky.ts:44"
+    "src/sky/scope-yoursky.ts:45"
    ]
   },
   {
    "en": "countryside sky",
    "es": "cielo de campo",
    "where": [
-    "src/sky/scope-yoursky.ts:191"
+    "src/sky/scope-yoursky.ts:223"
    ]
   },
   {
    "en": "crater",
    "es": "cráter",
    "where": [
-    "src/sky/scope-extras.ts:121"
+    "src/sky/scope-extras.ts:144"
    ]
   },
   {
@@ -36401,7 +36596,7 @@
    "en": "east",
    "es": "el este",
    "where": [
-    "src/sky/scope-views.ts:38",
+    "src/sky/scope-views.ts:43",
     "src/sky/sky.ts:39"
    ]
   },
@@ -36441,14 +36636,14 @@
    "en": "fair",
    "es": "regular",
    "where": [
-    "src/sky/scope-extras.ts:227"
+    "src/sky/scope-extras.ts:250"
    ]
   },
   {
    "en": "far from us: it looks a little smaller",
    "es": "lejos de nosotros: se ve un poco más pequeña",
    "where": [
-    "src/sky/tonight.ts:557"
+    "src/sky/tonight.ts:568"
    ]
   },
   {
@@ -36458,7 +36653,7 @@
     "src/sky/scope-guide.ts:286",
     "src/sky/scope-guide.ts:288",
     "src/sky/scope-guide.ts:302",
-    "src/sky/sky.ts:662"
+    "src/sky/sky.ts:680"
    ]
   },
   {
@@ -36517,7 +36712,7 @@
    "en": "good",
    "es": "buena",
    "where": [
-    "src/sky/scope-extras.ts:227"
+    "src/sky/scope-extras.ts:250"
    ]
   },
   {
@@ -36573,56 +36768,56 @@
    "en": "in the east",
    "es": "en el este",
    "where": [
-    "src/sky/tonight.ts:62"
+    "src/sky/tonight.ts:65"
    ]
   },
   {
    "en": "in the north",
    "es": "en el norte",
    "where": [
-    "src/sky/tonight.ts:62"
+    "src/sky/tonight.ts:65"
    ]
   },
   {
    "en": "in the north-east",
    "es": "en el noreste",
    "where": [
-    "src/sky/tonight.ts:62"
+    "src/sky/tonight.ts:65"
    ]
   },
   {
    "en": "in the north-west",
    "es": "en el noroeste",
    "where": [
-    "src/sky/tonight.ts:63"
+    "src/sky/tonight.ts:66"
    ]
   },
   {
    "en": "in the south",
    "es": "en el sur",
    "where": [
-    "src/sky/tonight.ts:63"
+    "src/sky/tonight.ts:66"
    ]
   },
   {
    "en": "in the south-east",
    "es": "en el sureste",
    "where": [
-    "src/sky/tonight.ts:62"
+    "src/sky/tonight.ts:65"
    ]
   },
   {
    "en": "in the south-west",
    "es": "en el suroeste",
    "where": [
-    "src/sky/tonight.ts:63"
+    "src/sky/tonight.ts:66"
    ]
   },
   {
    "en": "in the west",
    "es": "en el oeste",
    "where": [
-    "src/sky/tonight.ts:63"
+    "src/sky/tonight.ts:66"
    ]
   },
   {
@@ -36637,7 +36832,7 @@
    "es": "en {0}",
    "where": [
     "src/sky/scope-guide.ts:90",
-    "src/sky/scope-views.ts:192"
+    "src/sky/scope-views.ts:197"
    ]
   },
   {
@@ -36723,7 +36918,7 @@
    "en": "lake",
    "es": "lago",
    "where": [
-    "src/sky/scope-extras.ts:122"
+    "src/sky/scope-extras.ts:145"
    ]
   },
   {
@@ -36768,8 +36963,8 @@
    "es": "años luz",
    "where": [
     "src/sky/galaxy.ts:38",
-    "src/sky/sky.ts:832",
-    "src/sky/sky.ts:851"
+    "src/sky/sky.ts:907",
+    "src/sky/sky.ts:926"
    ]
   },
   {
@@ -36791,7 +36986,7 @@
    "en": "low over the glow of {0}",
    "es": "bajo, sobre el resplandor de {0}",
    "where": [
-    "src/sky/scope-yoursky.ts:429"
+    "src/sky/scope-yoursky.ts:477"
    ]
   },
   {
@@ -36814,16 +37009,16 @@
    "en": "mag {0}",
    "es": "mag {0}",
    "where": [
-    "src/sky/scope-views.ts:192"
+    "src/sky/scope-views.ts:197"
    ]
   },
   {
    "en": "magnitude",
    "es": "magnitud",
    "where": [
-    "src/sky/sky.ts:822",
-    "src/sky/sky.ts:831",
-    "src/sky/sky.ts:858"
+    "src/sky/sky.ts:897",
+    "src/sky/sky.ts:906",
+    "src/sky/sky.ts:933"
    ]
   },
   {
@@ -36861,7 +37056,7 @@
    "en": "midnight",
    "es": "medianoche",
    "where": [
-    "src/sky/tonight.ts:372"
+    "src/sky/tonight.ts:383"
    ]
   },
   {
@@ -36882,7 +37077,7 @@
    "en": "million km",
    "es": "millones de km",
    "where": [
-    "src/sky/sky.ts:822",
+    "src/sky/sky.ts:897",
     "src/space/orrery.ts:320",
     "src/space/space.ts:368"
    ]
@@ -36892,7 +37087,7 @@
    "es": "millones de años luz",
    "where": [
     "src/sky/galaxy.ts:37",
-    "src/sky/sky.ts:851"
+    "src/sky/sky.ts:926"
    ]
   },
   {
@@ -36935,7 +37130,7 @@
    "en": "mountains",
    "es": "montañas",
    "where": [
-    "src/sky/scope-extras.ts:121"
+    "src/sky/scope-extras.ts:144"
    ]
   },
   {
@@ -37018,7 +37213,7 @@
    "en": "north",
    "es": "el norte",
    "where": [
-    "src/sky/scope-views.ts:38",
+    "src/sky/scope-views.ts:43",
     "src/sky/sky.ts:39"
    ]
   },
@@ -37026,7 +37221,7 @@
    "en": "north-east",
    "es": "el noreste",
    "where": [
-    "src/sky/scope-views.ts:38",
+    "src/sky/scope-views.ts:43",
     "src/sky/sky.ts:39"
    ]
   },
@@ -37034,7 +37229,7 @@
    "en": "north-west",
    "es": "el noroeste",
    "where": [
-    "src/sky/scope-views.ts:39",
+    "src/sky/scope-views.ts:44",
     "src/sky/sky.ts:40"
    ]
   },
@@ -37056,7 +37251,7 @@
    "en": "not up in the dark tonight",
    "es": "no está arriba en la oscuridad esta noche",
    "where": [
-    "src/sky/scope-views.ts:345"
+    "src/sky/scope-views.ts:350"
    ]
   },
   {
@@ -37070,7 +37265,7 @@
    "en": "ocean",
    "es": "océano",
    "where": [
-    "src/sky/scope-extras.ts:122"
+    "src/sky/scope-extras.ts:145"
    ]
   },
   {
@@ -37243,7 +37438,7 @@
    "en": "plain",
    "es": "llanura",
    "where": [
-    "src/sky/scope-extras.ts:122"
+    "src/sky/scope-extras.ts:145"
    ]
   },
   {
@@ -37275,7 +37470,7 @@
    "en": "poor",
    "es": "mala",
    "where": [
-    "src/sky/scope-extras.ts:227"
+    "src/sky/scope-extras.ts:250"
    ]
   },
   {
@@ -37324,7 +37519,7 @@
    "en": "ridge",
    "es": "cresta",
    "where": [
-    "src/sky/scope-extras.ts:122"
+    "src/sky/scope-extras.ts:145"
    ]
   },
   {
@@ -37349,7 +37544,7 @@
    "en": "rille",
    "es": "grieta",
    "where": [
-    "src/sky/scope-extras.ts:121"
+    "src/sky/scope-extras.ts:144"
    ]
   },
   {
@@ -37377,14 +37572,14 @@
    "en": "scarp",
    "es": "escarpe",
    "where": [
-    "src/sky/scope-extras.ts:122"
+    "src/sky/scope-extras.ts:145"
    ]
   },
   {
    "en": "sea",
    "es": "mar",
    "where": [
-    "src/sky/scope-extras.ts:121"
+    "src/sky/scope-extras.ts:144"
    ]
   },
   {
@@ -37419,21 +37614,21 @@
    "en": "so close that from some places the Moon covers it",
    "es": "tan cerca que desde algunos lugares la Luna lo tapa",
    "where": [
-    "src/sky/scope-extras.ts:59"
+    "src/sky/scope-extras.ts:72"
    ]
   },
   {
    "en": "some moonlight",
    "es": "algo de luz de Luna",
    "where": [
-    "src/sky/scope-extras.ts:70"
+    "src/sky/scope-extras.ts:83"
    ]
   },
   {
    "en": "south",
    "es": "el sur",
    "where": [
-    "src/sky/scope-views.ts:39",
+    "src/sky/scope-views.ts:44",
     "src/sky/sky.ts:40"
    ]
   },
@@ -37441,7 +37636,7 @@
    "en": "south-east",
    "es": "el sureste",
    "where": [
-    "src/sky/scope-views.ts:38",
+    "src/sky/scope-views.ts:43",
     "src/sky/sky.ts:39"
    ]
   },
@@ -37449,7 +37644,7 @@
    "en": "south-west",
    "es": "el suroeste",
    "where": [
-    "src/sky/scope-views.ts:39",
+    "src/sky/scope-views.ts:44",
     "src/sky/sky.ts:40"
    ]
   },
@@ -37464,7 +37659,7 @@
    "en": "stars to magnitude {0} overhead",
    "es": "estrellas hasta magnitud {0} sobre tu cabeza",
    "where": [
-    "src/sky/scope-yoursky.ts:152"
+    "src/sky/scope-yoursky.ts:184"
    ]
   },
   {
@@ -37516,21 +37711,21 @@
    "en": "suburban",
    "es": "de las afueras",
    "where": [
-    "src/sky/scope-yoursky.ts:44"
+    "src/sky/scope-yoursky.ts:45"
    ]
   },
   {
    "en": "sunrise",
    "es": "amanecer",
    "where": [
-    "src/sky/scope-extras.ts:172"
+    "src/sky/scope-extras.ts:195"
    ]
   },
   {
    "en": "sunset",
    "es": "atardecer",
    "where": [
-    "src/sky/scope-extras.ts:172"
+    "src/sky/scope-extras.ts:195"
    ]
   },
   {
@@ -37586,7 +37781,7 @@
    "en": "the Beehive Cluster",
    "es": "el cúmulo del Pesebre",
    "where": [
-    "src/sky/scope-extras.ts:24"
+    "src/sky/scope-extras.ts:27"
    ]
   },
   {
@@ -37600,14 +37795,14 @@
    "en": "the Moon",
    "es": "la Luna",
    "where": [
-    "src/sky/scope-extras.ts:21"
+    "src/sky/scope-extras.ts:24"
    ]
   },
   {
    "en": "the Moon makes it harder",
    "es": "la Luna lo dificulta",
    "where": [
-    "src/sky/scope-yoursky.ts:427"
+    "src/sky/scope-yoursky.ts:475"
    ]
   },
   {
@@ -37621,7 +37816,7 @@
    "en": "the Pleiades",
    "es": "las Pléyades",
    "where": [
-    "src/sky/scope-extras.ts:24"
+    "src/sky/scope-extras.ts:27"
    ]
   },
   {
@@ -37788,7 +37983,7 @@
    "where": [
     "src/addons/player.ts:588",
     "src/learn/learn.ts:2683",
-    "src/space/around.ts:1039",
+    "src/space/around.ts:1140",
     "src/ui/legend.ts:135"
    ]
   },
@@ -37796,7 +37991,7 @@
    "en": "to see: {0}",
    "es": "para ver: {0}",
    "where": [
-    "src/sky/tonight.ts:759"
+    "src/sky/tonight.ts:780"
    ]
   },
   {
@@ -37854,7 +38049,7 @@
    "en": "truly dark",
    "es": "muy oscuro",
    "where": [
-    "src/sky/scope-yoursky.ts:44"
+    "src/sky/scope-yoursky.ts:45"
    ]
   },
   {
@@ -37939,7 +38134,7 @@
    "en": "valley",
    "es": "valle",
    "where": [
-    "src/sky/scope-extras.ts:121"
+    "src/sky/scope-extras.ts:144"
    ]
   },
   {
@@ -37967,7 +38162,7 @@
    "en": "west",
    "es": "el oeste",
    "where": [
-    "src/sky/scope-views.ts:39",
+    "src/sky/scope-views.ts:44",
     "src/sky/sky.ts:40"
    ]
   },
@@ -37984,7 +38179,7 @@
    "en": "from",
    "es": "del",
    "where": [
-    "src/layers/packs/climate.ts:271"
+    "src/layers/packs/climate.ts:309"
    ]
   },
   {
@@ -38057,7 +38252,7 @@
    "en": "your device’s time",
    "es": "la hora de tu dispositivo",
    "where": [
-    "src/sky/tonight.ts:193"
+    "src/sky/tonight.ts:196"
    ]
   },
   {
@@ -38332,7 +38527,8 @@
    "en": "{0} across",
    "es": "{0} de lado a lado",
    "where": [
-    "src/sky/galaxy.ts:335"
+    "src/sky/galaxy.ts:335",
+    "src/sky/scope-neoview.ts:51"
    ]
   },
   {
@@ -38353,7 +38549,7 @@
    "en": "{0} and {1} meet",
    "es": "{0} y {1} se juntan",
    "where": [
-    "src/sky/scope-extras.ts:58"
+    "src/sky/scope-extras.ts:71"
    ]
   },
   {
@@ -38410,14 +38606,14 @@
    "en": "{0} at its farthest from the Sun",
    "es": "{0} en su máxima distancia del Sol",
    "where": [
-    "src/sky/scope-extras.ts:65"
+    "src/sky/scope-extras.ts:78"
    ]
   },
   {
    "en": "{0} at opposition",
    "es": "{0} en oposición",
    "where": [
-    "src/sky/scope-extras.ts:63"
+    "src/sky/scope-extras.ts:76"
    ]
   },
   {
@@ -38623,7 +38819,7 @@
    "en": "{0} evenings",
    "es": "las noches de {0}",
    "where": [
-    "src/sky/sky.ts:879"
+    "src/sky/sky.ts:954"
    ]
   },
   {
@@ -38644,7 +38840,7 @@
    "en": "{0} full orbits since today",
    "es": "{0} vueltas completas desde hoy",
    "where": [
-    "src/space/around.ts:1092"
+    "src/space/around.ts:1194"
    ]
   },
   {
@@ -38781,7 +38977,16 @@
    "es": "{0} km",
    "where": [
     "src/learn/learn.ts:345",
-    "src/space/around.ts:882"
+    "src/sky/scope-neoview.ts:50",
+    "src/sky/sky.ts:769",
+    "src/space/around.ts:967"
+   ]
+  },
+  {
+   "en": "{0} km ({1}× the Moon’s distance)",
+   "es": "{0} km ({1} veces la distancia a la Luna)",
+   "where": [
+    "src/sky/scope-neoview.ts:44"
    ]
   },
   {
@@ -38831,6 +39036,20 @@
    ]
   },
   {
+   "en": "{0} km/s",
+   "es": "{0} km/s",
+   "where": [
+    "src/sky/scope-neoview.ts:70"
+   ]
+  },
+  {
+   "en": "{0} km: closer than the Moon ({1}× its distance)",
+   "es": "{0} km: más cerca que la Luna ({1} veces su distancia)",
+   "where": [
+    "src/sky/scope-neoview.ts:43"
+   ]
+  },
+  {
    "en": "{0} light-years away",
    "es": "a {0} años luz",
    "where": [
@@ -38845,6 +39064,13 @@
    ]
   },
   {
+   "en": "{0} m",
+   "es": "{0} m",
+   "where": [
+    "src/sky/scope-neoview.ts:50"
+   ]
+  },
+  {
    "en": "{0} m below sea level",
    "es": "{0} m bajo el nivel del mar",
    "where": [
@@ -38855,7 +39081,7 @@
    "en": "{0} mag/arcsec²",
    "es": "{0} mag/arcseg²",
    "where": [
-    "src/sky/scope-yoursky.ts:151"
+    "src/sky/scope-yoursky.ts:183"
    ]
   },
   {
@@ -38883,8 +39109,15 @@
    "en": "{0} million km",
    "es": "{0} millones de km",
    "where": [
-    "src/space/around.ts:882",
-    "src/space/around.ts:882"
+    "src/space/around.ts:967",
+    "src/space/around.ts:967"
+   ]
+  },
+  {
+   "en": "{0} million km ({1}× the Moon’s distance)",
+   "es": "{0} millones de km ({1} veces la distancia a la Luna)",
+   "where": [
+    "src/sky/scope-neoview.ts:45"
    ]
   },
   {
@@ -38963,7 +39196,7 @@
    "en": "{0} mm telescope",
    "es": "Telescopio de {0} mm",
    "where": [
-    "src/sky/scope-views.ts:233"
+    "src/sky/scope-views.ts:238"
    ]
   },
   {
@@ -39080,21 +39313,21 @@
    "en": "{0} or fainter",
    "es": "{0} o más débiles",
    "where": [
-    "src/sky/scope-yoursky.ts:317"
+    "src/sky/scope-yoursky.ts:349"
    ]
   },
   {
    "en": "{0} passes {1}",
    "es": "{0} pasa junto a {1}",
    "where": [
-    "src/sky/scope-extras.ts:58"
+    "src/sky/scope-extras.ts:71"
    ]
   },
   {
    "en": "{0} peak",
    "es": "Máximo de las {0}",
    "where": [
-    "src/sky/scope-extras.ts:71"
+    "src/sky/scope-extras.ts:84"
    ]
   },
   {
@@ -39125,7 +39358,7 @@
    "en": "{0} puzzles today: {1}…",
    "es": "{0} retos hoy: {1}…",
    "where": [
-    "src/features.ts:198"
+    "src/features.ts:200"
    ]
   },
   {
@@ -39153,21 +39386,21 @@
    "en": "{0} round the Earth: {1}",
    "es": "{0} alrededor de la Tierra: {1}",
    "where": [
-    "src/space/around.ts:1088"
+    "src/space/around.ts:1190"
    ]
   },
   {
    "en": "{0} round the Sun: {1}",
    "es": "{0} alrededor del Sol: {1}",
    "where": [
-    "src/space/around.ts:1089"
+    "src/space/around.ts:1191"
    ]
   },
   {
    "en": "{0} round {1}: {2}",
    "es": "{0} alrededor de {1}: {2}",
    "where": [
-    "src/space/around.ts:1089"
+    "src/space/around.ts:1191"
    ]
   },
   {
@@ -39210,7 +39443,7 @@
    "en": "{0} square degrees, {1} of 88",
    "es": "{0} grados cuadrados, el {2}.º de 88",
    "where": [
-    "src/sky/sky.ts:876"
+    "src/sky/sky.ts:951"
    ]
   },
   {
@@ -39288,7 +39521,14 @@
    "en": "{0} to review",
    "es": "{0} por repasar",
    "where": [
-    "src/features.ts:134"
+    "src/features.ts:136"
+   ]
+  },
+  {
+   "en": "{0} to {1} across",
+   "es": "de {0} a {1} de ancho",
+   "where": [
+    "src/sky/scope-neoview.ts:51"
    ]
   },
   {
@@ -39429,7 +39669,7 @@
    "en": "{0}% lit · {1} days old",
    "es": "Iluminada al {0}% · {1} días de edad",
    "where": [
-    "src/sky/tonight.ts:555"
+    "src/sky/tonight.ts:566"
    ]
   },
   {
@@ -39464,7 +39704,7 @@
    "en": "{0}, {1}% lit",
    "es": "{0}, iluminada al {1}%",
    "where": [
-    "src/sky/tonight.ts:758"
+    "src/sky/tonight.ts:779"
    ]
   },
   {
@@ -39487,6 +39727,13 @@
    "where": [
     "src/green/cards.ts:122",
     "src/green/cards.ts:180"
+   ]
+  },
+  {
+   "en": "{0}: magnitude {1}, best on {2} at {3}, {4}° up toward {5}.",
+   "es": "{0}: magnitud {1}, mejor el {2} a las {3}, a {4}° de altura hacia {5}.",
+   "where": [
+    "src/sky/scope-neoview.ts:59"
    ]
   },
   {
@@ -39526,6 +39773,13 @@
    ]
   },
   {
+   "en": "{0}: {1} km away ({2}× the Moon’s distance)",
+   "es": "{0}: a {1} km ({2} veces la distancia a la Luna)",
+   "where": [
+    "src/space/around.ts:1053"
+   ]
+  },
+  {
    "en": "{0}: {1} sites",
    "es": "{0}: {1} sitios",
    "where": [
@@ -39536,21 +39790,21 @@
    "en": "{0}: {1} to {2} · best at {3}, {4}",
    "es": "{0}: de {1} a {2} · mejor a las {3}, {4}",
    "where": [
-    "src/sky/tonight.ts:456"
+    "src/sky/tonight.ts:467"
    ]
   },
   {
    "en": "{0}; best seen at {1}, {2}° up.",
    "es": "{0}; mejor a las {1}, a {2}° de altura.",
    "where": [
-    "src/sky/scope-extras.ts:60"
+    "src/sky/scope-extras.ts:73"
    ]
   },
   {
    "en": "{0}; not well placed from here.",
    "es": "{0}; no está bien situado desde aquí.",
    "where": [
-    "src/sky/scope-extras.ts:60"
+    "src/sky/scope-extras.ts:73"
    ]
   },
   {
@@ -39587,35 +39841,35 @@
    "en": "{0}° across",
    "es": "{0}° de ancho",
    "where": [
-    "src/sky/sky.ts:679"
+    "src/sky/sky.ts:697"
    ]
   },
   {
    "en": "{0}° apart",
    "es": "a {0}° de distancia",
    "where": [
-    "src/sky/scope-extras.ts:59"
+    "src/sky/scope-extras.ts:72"
    ]
   },
   {
    "en": "{0}° up in the {1}",
    "es": "{0}° de altura, hacia {1}",
    "where": [
-    "src/sky/scope-views.ts:99"
+    "src/sky/scope-views.ts:104"
    ]
   },
   {
    "en": "{0}° up {1}",
    "es": "{0}° de altura {1}",
    "where": [
-    "src/sky/tonight.ts:71"
+    "src/sky/tonight.ts:74"
    ]
   },
   {
    "en": "{0}° up, toward the {1}",
    "es": "A {0}° de altura, hacia {1}",
    "where": [
-    "src/sky/sky.ts:806"
+    "src/sky/sky.ts:881"
    ]
   },
   {
@@ -39643,7 +39897,7 @@
    "en": "{0}×{1} binoculars",
    "es": "Binoculares {0}×{1}",
    "where": [
-    "src/sky/scope-views.ts:232"
+    "src/sky/scope-views.ts:237"
    ]
   },
   {
@@ -39679,7 +39933,7 @@
    "en": "{0}″ wide: at ×{1} it looks as big as the Moon does to your eye.",
    "es": "{0}″ de ancho: a ×{1} se ve tan grande como la Luna a simple vista.",
    "where": [
-    "src/sky/tonight.ts:488"
+    "src/sky/tonight.ts:499"
    ]
   },
   {
@@ -39798,7 +40052,7 @@
    "en": "×{0} · {1}° of sky · exit pupil {2} mm",
    "es": "×{0} · {1}° de cielo · pupila de salida {2} mm",
    "where": [
-    "src/sky/scope-views.ts:294"
+    "src/sky/scope-views.ts:299"
    ]
   },
   {

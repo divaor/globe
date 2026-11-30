@@ -13,11 +13,11 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 const { rolldown } = await import('rolldown');
 const entry = path.join(ROOT, '.cache/scope-test-entry.ts');
 fs.mkdirSync(path.dirname(entry), { recursive: true });
-fs.writeFileSync(entry, "export * from '../src/sky/scope-astro';\nexport * as T from '../src/sky/tonight-astro';\nexport * as E from '../src/sky/scope-events';\nexport * as Y from '../src/sky/scope-sky';\nexport { vec } from '../src/sky/astro';\n");
+fs.writeFileSync(entry, "export * from '../src/sky/scope-astro';\nexport * as T from '../src/sky/tonight-astro';\nexport * as E from '../src/sky/scope-events';\nexport * as Y from '../src/sky/scope-sky';\nexport * as N from '../src/sky/scope-neo';\nexport { vec } from '../src/sky/astro';\n");
 const bundle = await rolldown({ input: entry, platform: 'neutral', logLevel: 'silent' });
 const { output } = await bundle.generate({ format: 'esm' });
 const S = await import(`data:text/javascript;base64,${Buffer.from(output[0].code).toString('base64')}`);
-const { T, E, Y } = S;
+const { T, E, Y, N } = S;
 
 let failed = 0;
 const check = (ok, msg) => { console.log(`${ok ? 'ok  ' : 'FAIL'} ${msg}`); if (!ok) failed++; };
@@ -179,6 +179,79 @@ check(near(east.compass, 90, 0.5), `a step east along the equator: toward ${east
   const set = night.find((x, k) => k && night[k - 1].moonAlt > 0 && x.moonAlt <= 0);
   const before = Y.seenAt(night[night.indexOf(set) - 6], m42, g);
   check(best && set && best.jd >= set.jd && best.nelm > before.nelm + 0.15, `M42 on the night of first quarter (${iso(fq.jd)}): the Moon sets ${set && iso(set.jd)} UTC; the darkest sky behind it at ${best && iso(best.jd)} (stars to ${best?.nelm.toFixed(1)}, an hour before moonset ${before.nelm.toFixed(1)})`);
+}
+
+// ---- the light pollution map (v0.61.0): the globe's filter and Your sky read it ------------------------------------
+{
+  const zlib = await import('node:zlib');
+  // An 8-bit grey PNG, unfiltered row by row.
+  const readGrey = (file) => {
+    const b = fs.readFileSync(file);
+    let w = 0, h = 0; const idat = [];
+    for (let o = 8; o < b.length;) {
+      const len = b.readUInt32BE(o), type = b.toString('latin1', o + 4, o + 8), d = b.subarray(o + 8, o + 8 + len);
+      if (type === 'IHDR') { w = d.readUInt32BE(0); h = d.readUInt32BE(4); if (d[8] !== 8 || d[9] !== 0) throw new Error('not 8-bit grey'); }
+      if (type === 'IDAT') idat.push(d);
+      o += 12 + len;
+    }
+    const raw = zlib.inflateSync(Buffer.concat(idat)), out = new Uint8Array(w * h);
+    for (let y = 0; y < h; y++) {
+      const f = raw[y * (w + 1)], row = raw.subarray(y * (w + 1) + 1, (y + 1) * (w + 1));
+      for (let x = 0; x < w; x++) {
+        const a = x ? out[y * w + x - 1] : 0, up = y ? out[(y - 1) * w + x] : 0, c = x && y ? out[(y - 1) * w + x - 1] : 0;
+        const p = a + up - c, pa = Math.abs(p - a), pb = Math.abs(p - up), pc = Math.abs(p - c);
+        const pred = f === 0 ? 0 : f === 1 ? a : f === 2 ? up : f === 3 ? (a + up) >> 1 : pa <= pb && pa <= pc ? a : pb <= pc ? up : c;
+        out[y * w + x] = (row[x] + pred) & 255;
+      }
+    }
+    return { w, h, data: out };
+  };
+  const g = readGrey(path.join(ROOT, 'public/data/raster/lightpollution.png'));
+  const dec = (v) => (v ? 21.95 + ((v - 1) / 254) * (15.0 - 21.95) : 22.0);
+  const at = (lon, lat) => dec(g.data[Math.floor(((90 - lat) / 180) * g.h) * g.w + (Math.floor(((lon + 180) / 360) * g.w) % g.w)]);
+  check(g.w === 4096 && g.h === 2048, `lightpollution.png: ${g.w}×${g.h}, ${((g.data.filter((v) => v).length / g.data.length) * 100).toFixed(1)}% of it lit`);
+  const sites = [['central Madrid', -3.70, 40.42, 17.8], ['the Sierra de Guadarrama', -3.9, 40.78, 20.4], ['London’s green belt', -0.1, 51.85, 19.8], ['central Paris', 2.35, 48.86, 17.6],
+    ['La Palma’s observatory', -17.89, 28.76, 21.9], ['Mexico City', -99.13, 19.43, 17.5], ['central Tokyo', 139.75, 35.68, 16.8], ['the Namib desert', 15.3, -24.7, 21.95]];
+  const off = sites.map(([n, lo, la, want]) => [n, at(lo, la), want]);
+  check(off.every(([, got, want]) => Math.abs(got - want) <= 0.8), `the map against the atlas: ${off.map(([n, got, want]) => `${n} ${got.toFixed(1)} (${want})`).join(', ')}`);
+  check(Y.kindOf(at(-3.70, 40.42)) === 'city' && Y.kindOf(at(-17.89, 28.76)) !== 'city' && Y.kindOf(at(15.3, -24.7)) === 'dark', 'a city in Madrid, no city on La Palma, a truly dark sky in the Namib');
+}
+
+// ---- close approaches (v0.61.0): the app's flyby against JPL Horizons, a day and three days either side -------------
+{
+  const neo = JSON.parse(fs.readFileSync(path.join(ROOT, 'public/data/sky/neo.json'), 'utf8')).approaches;
+  const chk = JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts/data/sky/_neo_check.json'), 'utf8')).objects;
+  for (const c of chk) {
+    const a = neo.find((x) => x.id === c.id);
+    const errs = c.states.filter((st) => Math.abs(st.jd - a.jd) > 1e-4).map((st) => {
+      const p = N.kepler(a.r, a.vel, (st.jd - a.jd) * 86400).r, d = Math.hypot(...st.r);
+      return { days: st.jd - a.jd, rel: Math.hypot(p[0] - st.r[0], p[1] - st.r[1], p[2] - st.r[2]) / d };
+    });
+    const worst = Math.max(...errs.map((e) => e.rel));
+    check(errs.length === 4 && worst < 0.02, `${a.name}: the flyby round the Earth within ${(worst * 100).toFixed(2)}% of Horizons 1 and 3 days either side (closest ${Math.round(a.au * N.AU_KM).toLocaleString('en')} km)`);
+  }
+  // Apophis on 13 April 2029: closest about 38,000 km, about magnitude 4 seen from the Earth's centre then (by eye from dark places).
+  const apo = neo.find((x) => x.id === '99942');
+  const ca = N.utc(apo.jd), r = N.geoAt(apo, ca), km = Math.hypot(...r);
+  const sun = T.sunDir(ca), mag = N.magnitude(apo, r, sun.dir, sun.au);
+  check(Math.abs(km - 38000) < 1500 && mag < 4.5 && mag > 2.5 && N.seenWith(mag) === 'eye', `Apophis passes ${Math.round(km).toLocaleString('en')} km from the Earth's centre on ${iso(ca)} UTC, magnitude ${mag.toFixed(1)}: by eye`);
+  const sz = N.sizeOf({ h: 22 }), pth = N.path(apo, ca - 2, ca + 2, 80);
+  check(sz.min > 0.1 && sz.max < 0.3 && pth.length >= 80 && Math.min(...pth.map((q) => Math.hypot(...q.r))) >= km - 1, `an H 22 asteroid is ${Math.round(sz.min * 1000)}–${Math.round(sz.max * 1000)} m across; Apophis's path ${pth.length} points, none nearer than closest approach`);
+  check(neo.length >= 200 && neo.every((x, i) => !i || x.jd >= neo[i - 1].jd), `neo.json: ${neo.length} close approaches in order`);
+  // None of these passes can hit the Earth: even at the near end of its 3-sigma range each stays above the atmosphere.
+  const lowest = Math.min(...neo.map((x) => x.auMin * N.AU_KM));
+  check(lowest > 6378 + 100, `every pass stays at least ${Math.round(lowest).toLocaleString('en')} km from the Earth's centre (3-sigma): none can hit`);
+  check(N.neoName({ name: '99942 Apophis (2004 MN4)' }) === 'Apophis' && N.neoName({ name: '5693 (1993 EA)' }) === '1993 EA' && N.neoName({ name: '2026 VE3' }) === '2026 VE3', 'short names: Apophis, 1993 EA, 2026 VE3');
+  // On 13 April 2029 Apophis is seen by eye first from Australia, before dawn there, then from Europe and Africa in the
+  // evening, near closest approach (NASA's account of the flyby).
+  const mad = N.seenFrom(apo, -3.70, 40.42), syd = N.seenFrom(apo, 151.21, -33.87);
+  check(!!mad && mad.with === 'eye' && Math.abs(mad.jd - ca) < 0.25 && mad.alt >= 15, `Apophis from Madrid: magnitude ${mad?.mag.toFixed(1)} at ${mad ? iso(mad.jd) : '—'}, ${Math.round(mad?.alt ?? 0)}° up, ${Math.round(mad?.km ?? 0).toLocaleString('en')} km away: by eye`);
+  check(!!syd && syd.with === 'eye' && syd.jd < mad.jd - 0.05, `Apophis from Sydney: magnitude ${syd?.mag.toFixed(1)} at ${syd ? iso(syd.jd) : '—'}, before dawn there and before Madrid sees it`);
+  const t0 = performance.now();
+  const seen = neo.map((x) => N.seenFrom(x, -3.70, 40.42));
+  const ms = performance.now() - t0, kinds = {};
+  for (const x of seen) { const k = x ? x.with : 'down'; kinds[k] = (kinds[k] ?? 0) + 1; }
+  check(ms < 4000, `seen from Madrid, all ${neo.length} in ${Math.round(ms)} ms: ${Object.entries(kinds).map(([k, n]) => `${k} ${n}`).join(', ')}`);
 }
 
 // ---- the deep-sky catalogue -----------------------------------------------------------------------------------------

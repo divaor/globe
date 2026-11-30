@@ -1,5 +1,8 @@
 {
-  "app": { "licence": "GPL-3.0-or-later", "url": "https://github.com/divaor/globe" },
+  "app": {
+    "licence": "GPL-3.0-or-later",
+    "url": "https://github.com/divaor/globe"
+  },
   "groups": [
     {
       "id": "maps",
@@ -39,11 +42,11 @@
           "name": "GeoNames",
           "by": "GeoNames and its contributors",
           "what": {
-            "en": "Where people live, for the population glow and the city lights, and the places and heights of many cities and towns.",
-            "es": "Dónde vive la gente, para el mapa de población y las luces de las ciudades, y la ubicación y altura de muchas ciudades y pueblos.",
-            "pt": "Onde as pessoas vivem, para o mapa de população e as luzes das cidades, e a posição e a altitude de muitas cidades.",
-            "fr": "Où vivent les gens, pour la carte de la population et les lumières des villes, et la position et l’altitude de nombreuses villes.",
-            "de": "Wo Menschen leben, für die Bevölkerungskarte und die Lichter der Städte, sowie Lage und Höhe vieler Städte und Orte."
+            "en": "Where people live, for the population glow, the city lights and the light pollution map, and the places and heights of many cities and towns.",
+            "es": "Dónde vive la gente, para los mapas de población, de las luces y de la contaminación lumínica, y la ubicación y altura de muchas ciudades y pueblos.",
+            "pt": "Onde as pessoas vivem, para o mapa de população, as luzes das cidades e o mapa de poluição luminosa, e a posição e a altitude de muitas cidades.",
+            "fr": "Où vivent les gens, pour les cartes de la population, des lumières des villes et de la pollution lumineuse, et la position et l’altitude de nombreuses villes.",
+            "de": "Wo Menschen leben, für die Bevölkerungskarte, die Lichter der Städte und die Karte der Lichtverschmutzung, sowie Lage und Höhe vieler Städte und Orte."
           },
           "licence": "CC BY 4.0",
           "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
@@ -657,13 +660,13 @@
         {
           "id": "jpl-ssd",
           "name": "JPL Solar System Dynamics",
-          "by": "NASA Jet Propulsion Laboratory: approximate planet positions (E. M. Standish) and the Small-Body Database; NASA’s planetary fact sheets",
+          "by": "NASA Jet Propulsion Laboratory: approximate planet positions (E. M. Standish), the Small-Body Database, its Close-Approach Data and Horizons; NASA’s planetary fact sheets",
           "what": {
-            "en": "Where the planets, dwarf planets and Halley’s Comet are on any date, and the worlds’ facts.",
-            "es": "Dónde están los planetas, los planetas enanos y el cometa Halley en cualquier fecha, y los datos de cada mundo.",
-            "pt": "Onde estão os planetas, os planetas anões e o cometa Halley em qualquer data, e os dados de cada mundo.",
-            "fr": "La position des planètes, des planètes naines et de la comète de Halley à toute date, et les données de chaque monde.",
-            "de": "Wo Planeten, Zwergplaneten und der Halleysche Komet an jedem Datum stehen, und die Daten jeder Welt."
+            "en": "Where the planets, dwarf planets and Halley’s Comet are on any date, the worlds’ facts, and the asteroids passing close to the Earth.",
+            "es": "Dónde están los planetas, los planetas enanos y el cometa Halley en cualquier fecha, los datos de cada mundo y los asteroides que pasan cerca de la Tierra.",
+            "pt": "Onde estão os planetas, os planetas anões e o cometa Halley em qualquer data, os dados de cada mundo e os asteroides que passam perto da Terra.",
+            "fr": "La position des planètes, des planètes naines et de la comète de Halley à toute date, les données de chaque monde et les astéroïdes qui frôlent la Terre.",
+            "de": "Wo Planeten, Zwergplaneten und der Halleysche Komet an jedem Datum stehen, die Daten jeder Welt und die Asteroiden, die nah an der Erde vorbeiziehen."
           },
           "licence": "Public domain",
           "url": "https://ssd.jpl.nasa.gov/"

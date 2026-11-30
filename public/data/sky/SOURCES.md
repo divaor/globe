@@ -62,3 +62,19 @@ Who mines each element is the "Natural resources: top producers" filter (`public
 world production shares from the USGS Mineral Commodity Summaries 2026 (2025 estimates), the World Nuclear Association
 (uranium) and the Kimberley Process (diamonds), sources per commodity in
 `scripts/data/attributes/minerals_usgs2026.json`.
+
+## Asteroids passing close (v0.61.0)
+
+`scripts/data/sky/build-neo.mjs` builds `neo.json` from two NASA JPL services, asked once at build time (they send no
+CORS headers, so the app could not ask them itself), and keeps their answers in `.cache/neo/`.
+
+| File | What | Source |
+|---|---|---|
+| `neo.json` | 261 close approaches by 247 asteroids from November 2026 to 2032: those within 0.00257 au (the Moon's distance) of any size, within 0.02 au to H 25, 0.05 au to H 22 and 0.2 au to H 17.5; the moment, the distance (nominal and 3-sigma), speed, absolute magnitude, measured size, and the asteroid's place and velocity from the Earth's centre at closest approach | NASA JPL Small-Body Database Close-Approach Data API and JPL Horizons (state vectors, geocentric ICRF, TDB), https://ssd.jpl.nasa.gov (public domain) |
+| `scripts/data/sky/_neo_check.json` | Horizons' places of Apophis, 153814 (2001 WN5) and 35396 (1997 XF11) a day and three days either side of closest approach, for `scripts/test/scope.mjs` | NASA JPL Horizons (public domain) |
+
+The app works out each flyby as a hyperbola round the Earth (Kepler's problem in universal variables, the Sun's pull
+left out): within 0.3% of Horizons three days either side for the three checked. Brightness by the H–G system
+(G = 0.15), size from H for an albedo of 0.05 to 0.25, the place seen from a spot on the Earth with the Earth's
+radius (close ones shift by degrees). Every pass keeps at least 11,700 km from the Earth's centre at the near end of its
+3-sigma range: none can hit.

@@ -230,6 +230,23 @@ A backup made as Atlas Globe still opens.
     angle (the stars from magnitude 6 to 6.5 no longer missing), the telescope's circles and the middle's
     coordinates, and can follow the phone. Also fixed: the place's
     time zone in Tonight's sky (Madrid and Mexico City got the wrong one).
+- **Light pollution and asteroids passing close (v0.61.0):**
+  - **Light pollution** (a globe filter under People, by City lights; also from Tonight's sky → Your sky, "Light
+    pollution map"): how bright the night sky is overhead on a clear, moonless night, coloured by the Bortle scale from a truly
+    dark sky to a city's centre; a tap reads the sky's brightness and its Bortle class. It is an estimate from every
+    GeoNames town of 500 people or more and Walker's law for a town's glow, fitted to reference sky brightnesses at 15
+    places round the world (within about a third of a magnitude), not a satellite picture. Your sky now starts from this map, then
+    from the towns around for which way the glow lies, and still from your own star count or sky meter when given.
+  - **Asteroids passing close** (Tonight's sky): the next ones and a page of all 261 passes until 2032 from NASA JPL,
+    all of them or only those closer than the Moon or those you can see from your place: how close (in km and in the
+    Moon's distance), how big, how fast, and whether you can see it, when, how high, which way and with what (the eye,
+    binoculars, a small or a big telescope). None of these passes can hit the Earth. **See the flyby** opens the space
+    view round the Earth zoomed out until the path fits, an hour a second, the path drawn with the stretch gone by
+    solid, the asteroid named and how far it is in the play bar, its closest point marked (Apophis on 13 April 2029
+    comes within 38,000 km, inside the ring of geostationary satellites). **See it in the sky** shows its path among
+    the stars from your place with the times along it and where it is now. The close ones are also among the coming
+    events. Worked out on the device from each asteroid's place and speed at closest approach (Kepler's problem round
+    the Earth, checked against JPL Horizons within 0.3% three days either side).
 - **Add-ons: anyone's content in Mundora (v0.58.0, Settings → Add-ons):**
   - **What they are.** An add-on is a content pack: one JSON file, or a zip of `addon.json` with its pictures and sounds. Anyone can make one, by hand or with an AI assistant, and share it as a file or a link (`#addon=<address>`). Everything a pack adds is marked **Custom**.
   - **Installing.** The app checks a pack before installing it and lists each problem with its place in the file. It shows what the pack adds and the websites its media come from. Packs are kept on the device (IndexedDB) and can be turned off, shared, updated from their address, or removed; achievements are kept after removal.
@@ -1300,7 +1317,9 @@ cards are written from Wikipedia, NASA, ESA, ESO and the papers listed in each, 
 `public/data/sky/SOURCES.md`). The telescope companion's deep-sky objects come from OpenNGC (Mattia Verga, CC BY-SA
 4.0), its fainter stars from d3-celestial, its double stars from the Washington Double Star Catalog with observers'
 notes, its meteor showers from the International Meteor Organization's calendar, and its eclipses and other events
-are worked out with astronomy-engine (Don Cross, MIT).
+are worked out with astronomy-engine (Don Cross, MIT). The asteroids passing close come from NASA JPL's Small-Body
+Database Close-Approach Data and Horizons (public domain, `scripts/data/sky/build-neo.mjs`); the light pollution map
+is worked out from GeoNames' towns and Natural Earth's countries (`scripts/data/rasters/build_lightpollution.py`).
 The samples for "Your data" are Our World in Data's life expectancy (CC BY 4.0) and tables made from the app's own
 cities and World Heritage list (`scripts/data/samples/`, `public/data/samples/SOURCES.md`).
 The script samples use subsets of the Noto fonts (SIL Open Font License 1.1) and, for rare Chinese characters,
