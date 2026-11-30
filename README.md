@@ -180,6 +180,10 @@ A backup made as Atlas Globe still opens.
 - **v0.59.1 (a fix from the phone test):** a quiz question's clip that starts by itself now shows as playing. Its
   player was made before it was on the page and stopped listening at the first change, so it showed ▶ and 0:00
   while the clip played, and the first tap paused it; it now keeps listening until the next frame.
+- **The solar system holds still while time plays (v0.60.1):** zoomed out to the planets and turning freely, the
+  camera keeps still in space and the world turns under it, so the planets move only along their orbits and the stars
+  stay put. Before, the camera turned with the world: on the Sun at a day a second the whole solar system swung round
+  the screen (once in 25 days of the Sun's turning), on the Earth once a second. Zoomed in, the map still holds still.
 - **The telescope companion (v0.60.0, Tonight's sky):** what else is up tonight besides the Moon and the planets,
   and how to put a telescope on it.
   - **Deep sky:** 2,600 galaxies, nebulae, clusters and planetary nebulae (every Messier and Caldwell object and the

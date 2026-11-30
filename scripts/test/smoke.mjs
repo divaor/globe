@@ -7749,6 +7749,27 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await at('fit');
   const s1 = await look();
   check(s1.orbits === 11 && s1.members.length === 11 && s1.members.filter((m) => m.on).length >= 9, `zoomed out, ${s1.members.length} planets and the like on ${s1.orbits} orbits round it (${s1.members.filter((m) => m.on).map((m) => m.id).join(', ')})`);
+  // Turning freely and zoomed out, time plays and the solar system holds still: the planets keep their places on the
+  // screen (they move only along their orbits) while the Sun turns under the camera. Zoomed in, the camera turns with
+  // the Sun and its map holds still. (v0.60.1: zoomed out, at a day a second, they wheeled round with the Sun's turning.)
+  const spots = () => q.evaluate(() => Object.fromEntries(window.atlas.around.info.members.filter((m) => m.on).map((m) => [m.id, [m.x, m.y]])));
+  const clock = () => q.evaluate(() => ({ jd: window.atlas.around.info.jd, held: window.atlas.around.info.held, lon: window.atlas.app.renderer.view.lon }));
+  const p0 = await spots(), k0 = await clock();
+  await q.evaluate(() => window.atlas.around.play(1)); await q.waitForTimeout(2000);
+  await q.evaluate(() => window.atlas.around.pause()); await q.waitForTimeout(400);
+  const p1 = await spots(), k1 = await clock();
+  const outer = ['jupiter', 'saturn', 'uranus', 'neptune'].filter((id) => p0[id] && p1[id]);
+  const moved = Math.max(0, ...outer.map((id) => Math.hypot(p1[id][0] - p0[id][0], p1[id][1] - p0[id][1])));
+  await q.evaluate(() => window.atlas.around.now()); await q.waitForTimeout(300);
+  await q.evaluate(() => { const v = window.atlas.app.renderer.view; v.flyTo({ zoom: 1.2 }, 1); window.atlas.app.renderer.requestRender(); }); await q.waitForTimeout(800);
+  const z0 = await clock();
+  await q.evaluate(() => window.atlas.around.play(1)); await q.waitForTimeout(1500);
+  await q.evaluate(() => window.atlas.around.pause()); await q.waitForTimeout(300);
+  const z1 = await clock();
+  await q.evaluate(() => window.atlas.around.now()); await q.waitForTimeout(300);
+  check(k1.jd - k0.jd > 1.5 && k1.held > 10 && outer.length >= 2 && moved < 4 && Math.abs(k1.lon - k0.lon) > 1 && z1.jd - z0.jd > 0.1 && z1.held === z0.held && Math.abs(z1.lon - z0.lon) < 1e-6,
+    `time plays zoomed out: ${(k1.jd - k0.jd).toFixed(1)} days on, ${outer.join(', ')} keep their places (${moved.toFixed(1)} px at most) as the Sun turns ${Math.abs(k1.lon - k0.lon).toFixed(1)}° under the camera; zoomed in, its map holds still as ${(z1.jd - z0.jd).toFixed(2)} days go by`);
+  await at('fit');
   await q.click('[data-around="lock"]'); await q.waitForTimeout(300);
   const menu = await q.$$eval('[data-lock]', (b) => b.map((x) => `${x.dataset.lock}${x.dataset.target ? ':' + x.dataset.target : ''}`));
   await q.click('[data-lock="follow"][data-target="mars"]'); await q.waitForTimeout(2200);

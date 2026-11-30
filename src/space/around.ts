@@ -109,6 +109,8 @@ export class Around {
     orbit: null as null | { id: string; laps: number; pct: number; day: number; period: number; left: number; local: number | null; localPeriod: number | null },
     /** The Sun's own look (v0.54.0): its edge darkened, its glow. */
     sunlit: false,
+    /** Steps the camera was held still in space while time ran (v0.60.1). */
+    held: 0,
   };
 
   // ---- time (v0.51.0): now, or a moment of its own while playing or paused --------------------------------------
@@ -294,12 +296,34 @@ export class Around {
 
   private tick = (dt: number): boolean => {
     if (!this.playing) return false;
-    let jd = this.jd() + (SPEEDS[this.speed].days * dt) / 1000;
+    const was = this.jd();
+    let jd = was + (SPEEDS[this.speed].days * dt) / 1000;
     if (jd > JD_MAX || jd < JD_MIN) { jd = Math.max(JD_MIN, Math.min(JD_MAX, jd)); this.pause(); }
     this.sim = jd;
+    if (this.holding()) this.holdInSpace(this.world()!, was, jd);
     this.renderDate();
     return this.playing;
   };
+  /** Turning freely with the solar system in view (v0.60.1): the camera keeps still in space while time runs, and the
+   *  world turns under it. Before, the camera turned with the world, so the planets, their orbits and the stars wheeled
+   *  round the screen with its turning: on the Sun once in 25 days, on the Earth once a day (at a day a second, a whole
+   *  turn every second). Zoomed in, the camera still turns with the world and its map holds still. */
+  private holding(): boolean {
+    const id = this.world();
+    return !!id && this.lock === 'free' && this.alpha > 0 && !!BODIES[id] && this.app.renderer.view.current.kind === 'globe' && !this.app.renderer.view.morphing;
+  }
+  private holdInSpace(id: string, jd0: number, jd1: number) {
+    const view = this.app.renderer.view;
+    const a0 = axesOf(id, jd0), a1 = axesOf(id, jd1);
+    const lo = view.lon * RAD, la = view.lat * RAD;
+    const c: V3 = [Math.cos(la) * Math.cos(lo), Math.cos(la) * Math.sin(lo), Math.sin(la)];
+    // Where the camera is in space, then where that is on the world now (a turn about its pole: the roll stays).
+    const C = [0, 1, 2].map((k) => c[0] * a0.X[k] + c[1] * a0.Y[k] + c[2] * a0.pole[k]) as V3;
+    const c1 = inFrame(a1, C);
+    view.lon = Math.atan2(c1[1], c1[0]) / RAD;
+    view.lat = Math.max(-89.9, Math.min(89.9, Math.asin(Math.max(-1, Math.min(1, c1[2]))) / RAD));
+    this.info.held++;
+  }
   play(speed = this.speed) {
     this.speed = Math.max(0, Math.min(SPEEDS.length - 1, speed));
     if (this.sim == null) this.sim = julian(new Date());
@@ -807,7 +831,9 @@ export class Around {
     const id = this.world();
     const view = this.app.renderer.view;
     if (!id || !BODIES[id] || view.current.kind !== 'globe' || view.morphing) return null;
-    const jd = this.lock === 'free' ? julian(new Date()) : this.jd();
+    // Free and zoomed in, the camera turns with the world: the stars are set by the real moment, so they keep still
+    // while time runs. Locked, riding, or held still in space with the solar system in view: at the moment shown.
+    const jd = this.lock === 'free' && !this.holding() ? julian(new Date()) : this.jd();
     if (this.riding()) {
       const r = this.rideAxes(id, jd);
       return { right: r.X, up: r.Y, fwd: r.F, lift: view.shiftY, scale: r.fpx };
