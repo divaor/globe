@@ -23,6 +23,7 @@ import { deepList, toolsRow, gearView, logView, type Ctx, type View } from './sc
 import { guideView } from './scope-guide';
 import { eventsList, eventsView, terminatorBox, forecastBox } from './scope-extras';
 import { applyRed, telescope } from './scope-store';
+import { mySky, skyBox, skyPage, skyLightAt } from './scope-yoursky';
 
 interface Place { lon: number; lat: number; label: string; mine: boolean }
 /** Is a point inside a polygon or multipolygon of lon/lat rings, as drawn on a flat map (even-odd rule)? */
@@ -85,8 +86,11 @@ export class Tonight {
   private playing = false;
   private raf = 0;
   private tick = 0;
-  /** Set by the features: the sky view, to see something of tonight's in it. */
-  skyView: Sky | null = null;
+  /** Set by the features: the sky view, to see something of tonight's in it; its "My sky" shows the sky at a place and
+   *  moment as the reader will see it (the towns' glow, the Moon). */
+  private sky_: Sky | null = null;
+  get skyView() { return this.sky_; }
+  set skyView(v: Sky | null) { this.sky_ = v; if (v) v.skyLight = (jd, lon, lat) => skyLightAt(this.app, jd, { lon, lat }); }
   /** What the panel shows (v0.60.0): tonight's sky, or one of the telescope companion's pages. */
   private view: View = { k: 'main' };
   /** Undone when the page changes: the Find it guide's clock, the phone's sensors. */
@@ -97,7 +101,9 @@ export class Tonight {
     jupiter: [] as { id: string; x: number; front: boolean }[], ring: 0, zone: '' as string, dark: null as null | [number, number],
     // v0.60.0: the page shown, the Find it guide's object, its star-hop's stars and live updates, the events, the
     // terminator's features, the forecast's state.
-    view: 'main' as string, guide: null as string | null, hop: 0, live: 0, events: 0, terminator: [] as string[], forecast: '' };
+    view: 'main' as string, guide: null as string | null, hop: 0, live: 0, events: 0, terminator: [] as string[], forecast: '',
+    // Your sky: its kind and reading here, star counts drawn, darker places found.
+    sky: '' as string, sqm: 0, skyTest: 0, darker: 0 };
 
   constructor(private app: App, private shell: Shell, private space: Space) {
     // Night-vision red light, as the reader left it.
@@ -269,6 +275,7 @@ export class Tonight {
     if (term) body.append(h('h3', { class: 'sec-title' }, L('The Moon in a telescope', 'La Luna en un telescopio')), term);
     body.append(h('h3', { class: 'sec-title' }, L('Where to look', 'Hacia dónde mirar')), this.lookBox());
     body.append(h('h3', { class: 'sec-title' }, L('The planets tonight', 'Los planetas esta noche')), this.planetsBox(n));
+    body.append(h('h3', { class: 'sec-title' }, L('Your sky here', 'Tu cielo aquí')), skyBox(ctx));
     body.append(h('h3', { class: 'sec-title' }, L('Deep sky: galaxies, nebulae, clusters', 'Cielo profundo: galaxias, nebulosas, cúmulos')), deepList(ctx, this.info));
     const allEv = h('button', { type: 'button', class: 'pill', 'data-tonight': 'all-events' }, L('All coming events', 'Todos los próximos eventos'));
     allEv.addEventListener('click', () => this.go({ k: 'events' }));
@@ -289,12 +296,13 @@ export class Tonight {
     const back = h('button', { type: 'button', class: 'pill sm', 'data-tonight': 'back' }, `← ${L('Tonight’s sky', 'El cielo de esta noche')}`);
     back.addEventListener('click', () => this.go({ k: 'main' }));
     const v = this.view;
-    const title = v.k === 'guide' ? L('Find it', 'Encuéntralo') : v.k === 'gear' ? L('My telescope', 'Mi telescopio') : v.k === 'log' ? L('Observing log', 'Registro de observación') : L('Coming up in the sky', 'Próximamente en el cielo');
+    const title = v.k === 'guide' ? L('Find it', 'Encuéntralo') : v.k === 'gear' ? L('My telescope', 'Mi telescopio') : v.k === 'log' ? L('Observing log', 'Registro de observación') : v.k === 'sky' ? L('Your sky', 'Tu cielo') : L('Coming up in the sky', 'Próximamente en el cielo');
     this.shell.sheet.setTitle(title);
     body.append(h('div', { class: 'scope-back' }, back, h('span', { class: 'muted small' }, `📍 ${this.place!.label} · ${this.day(this.jd)}, ${this.time(this.jd)}`)));
     if (v.k === 'guide') body.append(guideView(ctx, v.id, this.info));
     else if (v.k === 'gear') body.append(gearView(ctx));
     else if (v.k === 'log') body.append(logView(ctx));
+    else if (v.k === 'sky') body.append(skyPage(ctx, this.info));
     else body.append(eventsView(ctx, this.info));
     const sb = body.closest('.sheet-body');
     if (sb) sb.scrollTop = 0;
@@ -311,11 +319,19 @@ export class Tonight {
   /** What the companion's pages need of tonight's sky. */
   private ctx(n: Night): Ctx {
     return {
-      app: this.app, shell: this.shell, place: this.place!, jd: this.jd, live: this.live, night: n,
+      app: this.app, shell: this.shell, place: this.place!, jd: this.jd, live: this.live, night: n, sky: this.skyNow(n),
       time: (j) => this.time(j), day: (j) => this.day(j), fmt: (j, o) => this.fmt(j, o),
       go: (v) => this.go(v), inSky: (t, at) => this.inSky(t, at), toast: (m, ms) => this.shell.toast(m, ms),
+      setPlace: (lon, lat) => { this.view = { k: 'main' }; this.setPlace(lon, lat); this.app.renderer.view.flyTo({ lon, lat }, 1200); },
       onLeave: (f) => { this.leave.push(f); },
     };
+  }
+
+  /** The sky here tonight (kept for the smoke test). */
+  private skyNow(n: Night) {
+    const s = mySky(this.app, this.place!, n);
+    this.info.sky = s.kind; this.info.sqm = Math.round(s.sqm * 100) / 100;
+    return s;
   }
 
   private placeRow(): HTMLElement {

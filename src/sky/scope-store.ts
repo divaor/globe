@@ -1,10 +1,11 @@
 // The telescope companion's own things (v0.60.0), kept on this device and in backups: the reader's telescope (or
-// binoculars, or eyes) and its eyepieces, finder and sky; night-vision red light; the observing list (what to look at)
-// and the log (what was seen, when, with what, and notes); and the phone's pointing correction. The log's Messier and
-// Caldwell objects count toward badges (learn/progress.ts reads progress().seen.sky, which recordSky fills).
+// binoculars, or eyes) and its eyepieces and finder; the skies they set place by place; night-vision red light; the
+// observing list (what to look at) and the log (what was seen, when, with what, and notes); and the phone's pointing
+// correction. The log's Messier and Caldwell objects count toward badges (learn/progress.ts reads progress().seen.sky, which recordSky fills).
 import { L } from '../app/i18n';
 import { recordSeen, type Badge } from '../learn/progress';
 import type { Scope } from './scope-astro';
+import { distAz } from './scope-sky';
 
 const KEY = 'atlas-globe:telescope';
 const LOG = 'atlas-globe:observing';
@@ -13,16 +14,16 @@ export interface Preset extends Scope { id: string; label: () => string }
 const E = (f: number, afov = 52) => ({ f, afov });
 /** Common instruments, as sold (the reader can change every number). */
 export const PRESETS: Preset[] = [
-  { id: 'eye', label: () => L('Just my eyes', 'Solo mis ojos'), name: '', optics: 'eye', aperture: 7, focal: 17, eyepieces: [], barlow: 1, finder: 'none', mount: 'altaz', diagonal: false, sky: 'suburb' },
-  { id: 'bino', label: () => L('10×50 binoculars', 'Binoculares 10×50'), name: '', optics: 'binoculars', aperture: 50, focal: 0, eyepieces: [{ f: 10, afov: 65 }], barlow: 1, finder: 'none', mount: 'altaz', diagonal: false, sky: 'suburb' },
-  { id: 'r70', label: () => L('70 mm refractor (f/10)', 'Refractor de 70 mm (f/10)'), name: '', optics: 'refractor', aperture: 70, focal: 700, eyepieces: [E(25), E(10)], barlow: 2, finder: 'reddot', mount: 'altaz', diagonal: true, sky: 'suburb' },
-  { id: 'r80', label: () => L('80 mm short refractor (f/5)', 'Refractor corto de 80 mm (f/5)'), name: '', optics: 'refractor', aperture: 80, focal: 400, eyepieces: [E(25), E(10), E(6, 60)], barlow: 2, finder: 'reddot', mount: 'altaz', diagonal: true, sky: 'suburb' },
-  { id: 'n114', label: () => L('114 mm reflector (f/8)', 'Reflector de 114 mm (f/8)'), name: '', optics: 'newton', aperture: 114, focal: 900, eyepieces: [E(25), E(10)], barlow: 2, finder: 'reddot', mount: 'eq', diagonal: false, sky: 'suburb' },
-  { id: 'n130', label: () => L('130 mm reflector (f/5)', 'Reflector de 130 mm (f/5)'), name: '', optics: 'newton', aperture: 130, focal: 650, eyepieces: [E(25), E(10), E(6, 60)], barlow: 2, finder: 'reddot', mount: 'eq', diagonal: false, sky: 'suburb' },
-  { id: 'd150', label: () => L('150 mm Dobsonian (f/8)', 'Dobson de 150 mm (f/8)'), name: '', optics: 'newton', aperture: 150, focal: 1200, eyepieces: [E(25), E(10)], barlow: 2, finder: 'finder6x30', mount: 'altaz', diagonal: false, sky: 'suburb' },
-  { id: 'd200', label: () => L('200 mm Dobsonian (f/6)', 'Dobson de 200 mm (f/6)'), name: '', optics: 'newton', aperture: 200, focal: 1200, eyepieces: [E(30, 50), E(25), E(10), E(6, 60)], barlow: 2, finder: 'finder8x50', mount: 'altaz', diagonal: false, sky: 'suburb' },
-  { id: 'd250', label: () => L('250 mm Dobsonian (f/5)', 'Dobson de 250 mm (f/5)'), name: '', optics: 'newton', aperture: 254, focal: 1270, eyepieces: [E(30, 50), E(25), E(10), E(6, 60)], barlow: 2, finder: 'finder8x50', mount: 'altaz', diagonal: false, sky: 'suburb' },
-  { id: 'sct8', label: () => L('8-inch Schmidt-Cassegrain (f/10)', 'Schmidt-Cassegrain de 8 pulgadas (f/10)'), name: '', optics: 'sct', aperture: 203, focal: 2032, eyepieces: [E(40, 43), E(25), E(12, 60)], barlow: 1, finder: 'reddot', mount: 'goto', diagonal: true, sky: 'suburb' },
+  { id: 'eye', label: () => L('Just my eyes', 'Solo mis ojos'), name: '', optics: 'eye', aperture: 7, focal: 17, eyepieces: [], barlow: 1, finder: 'none', mount: 'altaz', diagonal: false },
+  { id: 'bino', label: () => L('10×50 binoculars', 'Binoculares 10×50'), name: '', optics: 'binoculars', aperture: 50, focal: 0, eyepieces: [{ f: 10, afov: 65 }], barlow: 1, finder: 'none', mount: 'altaz', diagonal: false },
+  { id: 'r70', label: () => L('70 mm refractor (f/10)', 'Refractor de 70 mm (f/10)'), name: '', optics: 'refractor', aperture: 70, focal: 700, eyepieces: [E(25), E(10)], barlow: 2, finder: 'reddot', mount: 'altaz', diagonal: true },
+  { id: 'r80', label: () => L('80 mm short refractor (f/5)', 'Refractor corto de 80 mm (f/5)'), name: '', optics: 'refractor', aperture: 80, focal: 400, eyepieces: [E(25), E(10), E(6, 60)], barlow: 2, finder: 'reddot', mount: 'altaz', diagonal: true },
+  { id: 'n114', label: () => L('114 mm reflector (f/8)', 'Reflector de 114 mm (f/8)'), name: '', optics: 'newton', aperture: 114, focal: 900, eyepieces: [E(25), E(10)], barlow: 2, finder: 'reddot', mount: 'eq', diagonal: false },
+  { id: 'n130', label: () => L('130 mm reflector (f/5)', 'Reflector de 130 mm (f/5)'), name: '', optics: 'newton', aperture: 130, focal: 650, eyepieces: [E(25), E(10), E(6, 60)], barlow: 2, finder: 'reddot', mount: 'eq', diagonal: false },
+  { id: 'd150', label: () => L('150 mm Dobsonian (f/8)', 'Dobson de 150 mm (f/8)'), name: '', optics: 'newton', aperture: 150, focal: 1200, eyepieces: [E(25), E(10)], barlow: 2, finder: 'finder6x30', mount: 'altaz', diagonal: false },
+  { id: 'd200', label: () => L('200 mm Dobsonian (f/6)', 'Dobson de 200 mm (f/6)'), name: '', optics: 'newton', aperture: 200, focal: 1200, eyepieces: [E(30, 50), E(25), E(10), E(6, 60)], barlow: 2, finder: 'finder8x50', mount: 'altaz', diagonal: false },
+  { id: 'd250', label: () => L('250 mm Dobsonian (f/5)', 'Dobson de 250 mm (f/5)'), name: '', optics: 'newton', aperture: 254, focal: 1270, eyepieces: [E(30, 50), E(25), E(10), E(6, 60)], barlow: 2, finder: 'finder8x50', mount: 'altaz', diagonal: false },
+  { id: 'sct8', label: () => L('8-inch Schmidt-Cassegrain (f/10)', 'Schmidt-Cassegrain de 8 pulgadas (f/10)'), name: '', optics: 'sct', aperture: 203, focal: 2032, eyepieces: [E(40, 43), E(25), E(12, 60)], barlow: 1, finder: 'reddot', mount: 'goto', diagonal: true },
 ];
 
 export interface TelescopeState {
@@ -36,8 +37,12 @@ export interface TelescopeState {
   forecast: boolean;
   /** The phone's compass and tilt, corrected on a known object (degrees to add). */
   aim: { az: number; alt: number };
+  /** The skies the reader set, place by place (home, a dark site…); elsewhere the sky is estimated. */
+  skies: SkySpot[];
 }
-const DEFAULT: TelescopeState = { scope: null, preset: null, red: false, chart: 'eye', forecast: false, aim: { az: 0, alt: 0 } };
+/** A sky the reader set for a place: picked from the four kinds, counted with the stars, or read with a sky meter. */
+export interface SkySpot { lon: number; lat: number; label: string; sqm: number; how: 'kind' | 'stars' | 'meter'; at: string }
+const DEFAULT: TelescopeState = { scope: null, preset: null, red: false, chart: 'eye', forecast: false, aim: { az: 0, alt: 0 }, skies: [] };
 
 let state: TelescopeState | null = null;
 export function telescope(): TelescopeState {
@@ -59,6 +64,22 @@ export function myScope(): Scope {
   if (s) return s;
   const { id: _i, label: _l, ...d } = PRESETS.find((p) => p.id === 'd150')!;
   return d;
+}
+/** How near (km) a place must be to a sky the reader set to use it. */
+const SPOT_KM = 15;
+/** The sky the reader set nearest a place, if one is close enough. */
+export function skySpot(lon: number, lat: number): SkySpot | null {
+  let best: SkySpot | null = null, bd = SPOT_KM;
+  for (const s of telescope().skies ?? []) { const d = distAz(lon, lat, s.lon, s.lat).km; if (d <= bd) { best = s; bd = d; } }
+  return best;
+}
+/** Keeps a sky for a place (instead of any set nearby), the twelve most recent. */
+export function saveSkySpot(s: SkySpot) {
+  const rest = (telescope().skies ?? []).filter((x) => distAz(s.lon, s.lat, x.lon, x.lat).km > SPOT_KM);
+  saveTelescope({ skies: [s, ...rest].slice(0, 12) });
+}
+export function forgetSkySpot(lon: number, lat: number) {
+  saveTelescope({ skies: (telescope().skies ?? []).filter((x) => distAz(lon, lat, x.lon, x.lat).km > SPOT_KM) });
 }
 export const presetScope = (id: string): Scope => { const { id: _i, label: _l, ...d } = PRESETS.find((p) => p.id === id)!; return JSON.parse(JSON.stringify(d)); };
 

@@ -86,7 +86,10 @@ export class Sky {
   private ra0 = 0; private dec0 = 0;
   private fov = 110;
   // What is drawn.
-  opts = { lines: true, bounds: false, names: true, mw: true, daylight: true, ground: true, circles: false };
+  opts = { lines: true, bounds: false, names: true, mw: true, daylight: true, ground: true, circles: false, real: false };
+  /** Your sky (v0.60.0, set by Tonight's sky): the faintest star overhead and how bright the sky is at a place and
+   *  moment (the towns' glow, the Moon, twilight), to show the sky as it will look there ("My sky"). */
+  skyLight: ((jd: number, lon: number, lat: number) => { nelm: number; bright: number; moon: number } | null) | null = null;
   /** The telescope companion's catalogue (v0.60.0): the deep-sky objects drawn when zoomed in, and the stars to
    *  magnitude 8 below 25°; the phone steering the view. */
   private deep: ScopeData | null = null;
@@ -100,7 +103,7 @@ export class Sky {
   private picked: Pick | null = null;
   private spots: { pick: Pick; x: number; y: number; r: number }[] = [];
   /** For tests: what is drawn. */
-  info = { backdrop: 0, open: false, frames: 0, jd: 0, frame: 'horizon' as Frame, lat: 0, lon: 0, stars: 0, visible: [] as string[], sunAlt: 0, focus: null as string | null,
+  info = { backdrop: 0, open: false, frames: 0, limit: 0, jd: 0, frame: 'horizon' as Frame, lat: 0, lon: 0, stars: 0, visible: [] as string[], sunAlt: 0, focus: null as string | null,
     /** The stars behind the globe: the way the camera looks among them (J2000), and whether the view around the globe
      *  set it (v0.54.0). */
     back: null as null | { fwd: number[]; up: number[]; around: boolean } };
@@ -338,6 +341,7 @@ export class Sky {
     if (this.frame === 'horizon') { opt('ground', L('Ground', 'Suelo')); opt('daylight', L('Daylight', 'Luz del día')); }
     if (!this.bare) {
       opt('circles', L('Telescope circles', 'Círculos del telescopio'));
+      if (this.frame === 'horizon' && this.skyLight) opt('real', L('My sky', 'Mi cielo'));
       const f = h('button', { type: 'button', class: `chip${this.follow ? ' on' : ''}`, 'data-sky': 'follow' }, `📱 ${L('Follow my phone', 'Seguir mi teléfono')}`);
       f.addEventListener('click', () => void this.toggleFollow());
       ui.chips.append(f);
@@ -438,15 +442,25 @@ export class Sky {
     const g = this.geo();
     const ground = this.frame === 'horizon' && this.opts.ground;
     const sunAlt = this.frame === 'horizon' && this.opts.daylight ? g.sunAlt : -90;
-    const magLimit = Math.min(6.5, 5.6 + Math.log2(110 / this.fov) * 0.6);
+    let magLimit = Math.min(6.5, 5.6 + Math.log2(110 / this.fov) * 0.6);
+    // My sky: as many stars as the sky there lets through, and its glow over them.
+    const real = this.opts.real && this.frame === 'horizon' && this.skyLight ? this.skyLight(this.jd, this.place.lon, this.place.lat) : null;
+    if (real) magLimit = Math.max(1, magLimit - Math.max(0, 6.6 - real.nelm));
+    this.info.limit = Math.round(magLimit * 10) / 10;
     gl.render({
       w: W, h: H, dpr, proj: 'stereo', scale: S, cx, cy, right: g.r, up: g.u, fwd: g.f, prec: g.P,
       zenith: this.frame === 'horizon' && (ground || this.opts.daylight) ? g.hz.zenith : null, sun: g.sun, sunAlt,
       // (The Milky Way's picture fades when zoomed in: below 10° its pixels would show.)
-      mw: this.opts.mw ? 0.9 * Math.min(1, Math.max(0, (this.fov - 4) / 8)) : 0, stars: 1, magLimit,
+      mw: this.opts.mw ? 0.9 * Math.min(1, Math.max(0, (this.fov - 4) / 8)) * (real ? Math.min(1, Math.max(0, (real.nelm - 4.8) / 1.5)) : 1) : 0, stars: 1, magLimit,
     });
     ctx.setTransform(1, 0, 0, 1, 0, 0);
     ctx.drawImage(gl.canvas, 0, 0);
+    if (real && real.bright > 1.3) {
+      // The sky's own light: orange from the towns, grey-blue from the Moon.
+      const m = Math.min(1, real.moon / real.bright);
+      ctx.fillStyle = `rgba(${Math.round(255 - 95 * m)},${Math.round(165 + 10 * m)},${Math.round(95 + 120 * m)},${Math.min(0.42, Math.log10(real.bright) * 0.2).toFixed(3)})`;
+      ctx.fillRect(0, 0, c.width, c.height);
+    }
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     // Projection of an equatorial-of-date direction.
     const up = (v: V3) => !ground || dot(v, g.hz.zenith) > -0.002;
@@ -556,7 +570,7 @@ export class Sky {
     if (this.fov < 25 && !this.faint && !this.faintLoading) { this.faintLoading = true; void loadFaint().then((f) => { this.faint = f; this.dirty(); }).catch(() => { this.faintLoading = false; }); }
     const cosView = Math.cos(Math.min(85, this.fov * 0.75) * RAD);
     if (this.fov < 25 && this.faint) {
-      const lim = Math.min(8, 6.5 + (25 - this.fov) / 8);
+      const lim = Math.min(8, 6.5 + (25 - this.fov) / 8) - (real ? Math.max(0, 6.6 - real.nelm) : 0);
       ctx.fillStyle = `rgba(225,232,255,${0.9 * fade + 0.1})`;
       for (const st of this.faint) {
         if (st.mag > lim) continue;
@@ -642,7 +656,7 @@ export class Sky {
     // The telescope's circles in the middle (a Telrad's rings, the finder's field, each eyepiece's), and what the middle
     // points at.
     if (this.opts.circles && !this.bare) {
-      const sc = myScope(), fs = finderSpec(sc.finder, NELM[sc.sky]);
+      const sc = myScope(), fs = finderSpec(sc.finder, NELM.suburb);
       const rings: { r: number; label: string; color: string; dash?: number[] }[] = [];
       for (const r of fs.rings ?? []) rings.push({ r, label: `${r}°`, color: 'rgba(255,110,90,0.75)' });
       if (!fs.rings && sc.finder !== 'none') rings.push({ r: fs.field, label: L('finder', 'buscador'), color: 'rgba(180,220,255,0.7)', dash: [6, 5] });

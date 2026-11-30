@@ -2,27 +2,32 @@
 // and double stars up tonight or now, by what the reader observes with), the tools row, My telescope, and the observing
 // list and log with its progress. The Find it guide is scope-guide.ts; events, the Moon's terminator and the forecast
 // are scope-extras.ts.
-import { Telescope, Star, ListChecks, Moon as MoonIcon, CalendarDays, Search as SearchIcon, Trash2 } from 'lucide';
+import { Telescope, Star, ListChecks, Moon as MoonIcon, CalendarDays, Search as SearchIcon, Trash2, Eye } from 'lucide';
 import { h, icon, clear } from '../ui/dom';
 import { L, tx, fmtNumber, appLocale } from '../app/i18n';
 import type { App } from '../app/app';
 import type { Shell } from '../ui/shell';
 import type { Samples, NightTimes } from './tonight-astro';
 import * as A from './tonight-astro';
-import { passage, pointing, reach, starLimit, NELM, magnification, trueField, exitPupil, maxUseful, finderSpec, type Reach, type Scope, type Optics, type Finder, type Mount, type SkyDark } from './scope-astro';
+import { passage, pointing, reach, starLimit, magnification, trueField, exitPupil, maxUseful, finderSpec, type Reach, type Scope, type Optics, type Finder, type Mount } from './scope-astro';
 import { loadScope, nameOf, catalogueOf, kindOf, iconOf, sizeOf, doubleReach, type Deep, type ScopeData } from './scope-data';
 import { telescope, saveTelescope, myScope, PRESETS, presetScope, setRed, observing, toggleList, onList, seenCount, removeLog } from './scope-store';
 import { tr } from './data';
 import { BADGES, progress } from '../learn/progress';
+import { seenFor, moonCost, skyNote, KIND_NAME, sourceWords, type MySky } from './scope-yoursky';
 
-export type View = { k: 'main' } | { k: 'guide'; id: string } | { k: 'gear' } | { k: 'log' } | { k: 'events' };
+export type View = { k: 'main' } | { k: 'guide'; id: string } | { k: 'gear' } | { k: 'log' } | { k: 'events' } | { k: 'sky' };
 export interface Ctx {
   app: App; shell: Shell;
   place: { lon: number; lat: number; label: string };
   jd: number; live: boolean;
   night: { w: [number, number]; s: Samples; times: NightTimes };
+  /** The sky here tonight: how dark, the towns' glow, the Moon through the night (scope-yoursky.ts). */
+  sky: MySky;
   time(jd: number | null): string; day(jd: number): string; fmt(jd: number, o: Intl.DateTimeFormatOptions): string;
   go(v: View): void;
+  /** Moves Tonight's sky to another place (a darker site). */
+  setPlace(lon: number, lat: number): void;
   inSky(target: string, jd?: number): void;
   toast(m: string, ms?: number): void;
   /** Called when the view is left (stops intervals and sensors). */
@@ -48,7 +53,7 @@ export function darkWindow(n: Ctx['night']): [number, number] | null {
   return a != null && b != null && b > a ? [a, b] : null;
 }
 
-export interface Tonightly { o: Deep; from: number; to: number; best: number; bestAlt: number; bestAz: number; reach: Reach; moon: number; score: number }
+export interface Tonightly { o: Deep; from: number; to: number; best: number; bestAlt: number; bestAz: number; reach: Reach; moon: number; score: number; note: string }
 const SIDEREAL_DAY = 0.99726957;
 
 /** When an object is high enough (20°, or 12° for one that never climbs higher than 25°) in the dark hours tonight. */
@@ -70,13 +75,6 @@ export function upTonight(o: Deep, dark: [number, number], p: { lon: number; lat
   let best = cands[0], bp = pointing(o.v, best, p.lon, p.lat);
   for (const c of cands.slice(1)) { const q = pointing(o.v, c, p.lon, p.lat); if (q.alt > bp.alt) { best = c; bp = q; } }
   return { from: Math.min(...segs.map((s) => s[0])), to: Math.max(...segs.map((s) => s[1])), best, bestAlt: bp.alt, bestAz: bp.az };
-}
-
-/** The sky's naked-eye limit tonight at a moment: the reader's sky, less what the Moon adds. */
-export function nelmAt(n: Ctx['night'], jd: number, sky = myScope().sky): number {
-  const k = Math.max(0, Math.min(n.s.t.length - 1, Math.round(((jd - n.s.t[0]) / (n.s.t[n.s.t.length - 1] - n.s.t[0])) * (n.s.t.length - 1))));
-  const moonUp = n.s.moon[k] > 0 ? n.s.lit[k] : 0;
-  return NELM[sky] - 1.6 * moonUp * Math.min(1, (n.s.moon[k] + 5) / 25);
 }
 
 /** The instrument a list is for: the reader's telescope, binoculars or the eye. */
@@ -141,7 +139,7 @@ export function deepList(ctx: Ctx, info: { targets: string[] }): HTMLElement {
       const qs = squash(query);
       const hits = data.deep.filter((o) => squash(o.id).includes(qs) || squash(catalogueOf(o)).includes(qs) || nameOf(o).toLowerCase().includes(query)).slice(0, 30);
       if (!hits.length) body.append(h('div', { class: 'muted small' }, L('Nothing with that name.', 'Nada con ese nombre.')));
-      for (const o of hits) body.append(row(ctx, data, o, reachOf(o, aperture, NELM[scope.sky]), ''));
+      for (const o of hits) body.append(row(ctx, data, o, reachOf(o, aperture, ctx.sky.nelm), ''));
       return;
     }
     const dark = darkWindow(ctx.night);
@@ -158,14 +156,16 @@ export function deepList(ctx: Ctx, info: { targets: string[] }): HTMLElement {
         w = { from: ctx.jd, to: ctx.jd, best: ctx.jd, bestAlt: pt.alt, bestAz: pt.az };
       } else w = upTonight(o, dark!, p);
       if (!w) continue;
-      const nelm = nelmAt(ctx.night, w.best, scope.sky);
-      const r = reachOf(o, aperture, nelm);
+      // The sky behind it at its best moment tonight (the Moon, the towns' glow, its height), or now.
+      const sk = seenFor(ctx, o, listState.mode === 'now' ? null : w);
+      if (listState.mode !== 'now') w = { ...w, best: sk.jd, bestAlt: sk.alt, bestAz: sk.az };
+      const r = reachOf(o, aperture, sk.nelm);
       if (r === 'beyond' && !listState.all) continue;
       const diffuse = ['galaxy', 'nebula', 'snr', 'dark'].includes(o.t);
-      const moon = NELM[scope.sky] - nelm;
+      const moon = moonCost(sk);
       const score = ({ easy: 3, fair: 2.2, hard: 0.8, beyond: -4 } as const)[r] + w.bestAlt / 30 + (o.card?.famous ? 2 : 0) + (o.m ? 1.2 : o.c ? 0.8 : o.dbl ? 0.6 : 0)
         + Math.min(4, (w.to - w.from) * 24) / 4 + (10 - (o.mag ?? 10)) * 0.12 - (diffuse ? moon * 0.9 : 0);
-      picks.push({ o, ...w, reach: r, moon, score });
+      picks.push({ o, ...w, reach: r, moon, score, note: skyNote(o, sk, ctx.sky) });
     }
     picks.sort((a, b) => b.score - a.score);
     info.targets = picks.slice(0, 12).map((x) => x.o.id);
@@ -173,7 +173,7 @@ export function deepList(ctx: Ctx, info: { targets: string[] }): HTMLElement {
     for (const x of picks.slice(0, listState.shown)) {
       const when = listState.mode === 'now' ? L('Now {0}', 'Ahora {0}', upAt(x.bestAlt, x.bestAz))
         : L('Best at {0}, {1} · {2}–{3}', 'Mejor a las {0}, {1} · {2}–{3}', ctx.time(x.best), upAt(x.bestAlt, x.bestAz), ctx.time(x.from), ctx.time(x.to));
-      body.append(row(ctx, data, x.o, x.reach, `${when}${x.moon > 0.8 && ['galaxy', 'nebula', 'snr'].includes(x.o.t) ? ` · ${L('the Moon makes it harder', 'la Luna lo dificulta')}` : ''}`));
+      body.append(row(ctx, data, x.o, x.reach, `${when}${x.note ? ` · ${x.note}` : ''}`));
     }
     if (picks.length > listState.shown) {
       const more = h('button', { type: 'button', class: 'pill', 'data-scope': 'more' }, L('Show more ({0} in all)', 'Mostrar más ({0} en total)', fmtNumber(picks.length)));
@@ -219,7 +219,9 @@ export function toolsRow(ctx: Ctx, onRed: () => void): HTMLElement {
   list.addEventListener('click', () => ctx.go({ k: 'log' }));
   const ev = h('button', { type: 'button', class: 'pill', 'data-tonight': 'events' }, icon(CalendarDays, 16), L('Coming up', 'Próximamente'));
   ev.addEventListener('click', () => ctx.go({ k: 'events' }));
-  return h('div', { class: 'chip-row scope-tools' }, gear, red, list, ev);
+  const sky = h('button', { type: 'button', class: 'pill', 'data-tonight': 'sky' }, icon(Eye, 16), KIND_NAME[ctx.sky.kind]());
+  sky.addEventListener('click', () => ctx.go({ k: 'sky' }));
+  return h('div', { class: 'chip-row scope-tools' }, gear, sky, red, list, ev);
 }
 
 export function scopeName(s: Scope, preset: string | null): string {
@@ -236,7 +238,6 @@ export function scopeName(s: Scope, preset: string | null): string {
 const OPTICS: [Optics, () => string][] = [['eye', () => L('Eyes', 'Ojos')], ['binoculars', () => L('Binoculars', 'Binoculares')], ['refractor', () => L('Refractor (lenses)', 'Refractor (lentes)')], ['newton', () => L('Reflector or Dobsonian', 'Reflector o Dobson')], ['sct', () => L('Schmidt-Cassegrain or Maksutov', 'Schmidt-Cassegrain o Maksutov')]];
 const FINDERS: [Finder, () => string][] = [['none', () => L('No finder', 'Sin buscador')], ['reddot', () => L('Red-dot finder', 'Buscador de punto rojo')], ['telrad', () => L('Telrad (three rings)', 'Telrad (tres anillos)')], ['finder6x30', () => L('6×30 finder scope', 'Buscador 6×30')], ['finder8x50', () => L('8×50 finder scope', 'Buscador 8×50')], ['raci9x50', () => L('9×50 right-angle finder', 'Buscador acodado 9×50')]];
 const MOUNTS: [Mount, () => string][] = [['altaz', () => L('Up-down and left-right (Dobsonian, alt-az)', 'Arriba-abajo e izquierda-derecha (Dobson, altazimutal)')], ['eq', () => L('Equatorial', 'Ecuatorial')], ['goto', () => L('GoTo (computerised)', 'GoTo (computarizada)')]];
-const SKIES: [SkyDark, () => string][] = [['city', () => L('City: only bright stars', 'Ciudad: solo estrellas brillantes')], ['suburb', () => L('Suburb: some stars, no Milky Way', 'Afueras: algunas estrellas, sin Vía Láctea')], ['rural', () => L('Countryside: the Milky Way shows', 'Campo: se ve la Vía Láctea')], ['dark', () => L('Truly dark: the Milky Way casts detail', 'Muy oscuro: la Vía Láctea muestra detalles')]];
 
 export function gearView(ctx: Ctx): HTMLElement {
   const box = h('div', { class: 'scope-gear', 'data-scope': 'gear' });
@@ -278,7 +279,6 @@ export function gearView(ctx: Ctx): HTMLElement {
         form.append(h('label', { class: 'scope-check' }, dg, L('I use a star diagonal (the eyepiece at a right angle)', 'Uso un diagonal (el ocular en ángulo recto)')));
       }
     }
-    form.append(sel(L('My sky', 'Mi cielo'), s.sky, SKIES, (v) => { s.sky = v; }, 'sky'));
     // Eyepieces (or the binoculars' magnification).
     if (s.optics === 'binoculars') {
       eps.append(numIn(L('Magnification', 'Aumento'), s.eyepieces[0]?.f ?? 10, (v) => { s.eyepieces = [{ f: v, afov: s.eyepieces[0]?.afov ?? 65 }]; }, 'bino-mag', '×'));
@@ -298,8 +298,8 @@ export function gearView(ctx: Ctx): HTMLElement {
       eps.append(add);
       eps.append(numIn(L('Barlow lens (1 for none)', 'Lente Barlow (1 si no tienes)'), s.barlow, (v) => { s.barlow = v; }, 'barlow', '×'));
     }
-    // What it all means.
-    const nelm = NELM[s.sky];
+    // What it all means, under the sky here.
+    const nelm = ctx.sky.nelm;
     const lines: string[] = [
       L('Faintest stars: about magnitude {0} (the eye alone: {1}).', 'Estrellas más débiles: cerca de magnitud {0} (a simple vista: {1}).', fmtNumber(starLimit(s.optics === 'eye' ? 7 : s.aperture, nelm), 1), fmtNumber(nelm, 1)),
     ];
@@ -312,6 +312,9 @@ export function gearView(ctx: Ctx): HTMLElement {
         : s.diagonal ? L('With the diagonal the view is mirrored: charts can be flipped to match.', 'Con el diagonal la imagen está reflejada: las cartas se pueden voltear para coincidir.') : L('The view in the eyepiece is upside down: charts can be turned to match.', 'La imagen en el ocular está de cabeza: las cartas se pueden girar para coincidir.'));
     }
     facts.append(...lines.map((x) => h('p', null, x)));
+    const where = h('button', { type: 'button', class: 'linkish', 'data-gear': 'sky' }, L('Your sky', 'Tu cielo'));
+    where.addEventListener('click', () => ctx.go({ k: 'sky' }));
+    facts.append(h('p', { class: 'muted small' }, L('Under the sky here: {0}.', 'Bajo el cielo de aquí: {0}.', KIND_NAME[ctx.sky.kind]()), ' ', sourceWords(ctx.sky), ' ', where));
   };
   paint();
   const done = h('button', { type: 'button', class: 'pill on', 'data-gear': 'done' }, L('Done', 'Hecho'));

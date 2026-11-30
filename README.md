@@ -195,8 +195,26 @@ A backup made as Atlas Globe still opens.
     your phone**: held against the tube, an arrow says which way to turn and how far to raise, after a correction on
     the Moon or a bright star.
   - **My telescope:** ten common instruments to start from (binoculars to an 8-inch Schmidt-Cassegrain), aperture,
-    focal length, eyepieces and Barlow, finder, mount, star diagonal and how dark the sky is; magnification, true
-    field, exit pupil and the faintest star follow.
+    focal length, eyepieces and Barlow, finder, mount and star diagonal; magnification, true field, exit pupil and
+    the faintest star follow.
+  - **Your sky:** how dark the sky is where you are and what that means tonight. It's estimated from the towns
+    around (their populations, by Walker's law, with less light per person in poorer countries; checked against a
+    world atlas of night-sky brightness): a city, suburban, countryside or truly dark sky, its Bortle class, a sky
+    meter reading and the faintest star overhead, and which way a city's glow lies.
+    - **Set it yourself**, place by place: pick the kind of sky, type a sky meter's reading, or **measure it with
+      your eyes**. Eight charts of a familiar pattern high up show stars down to fainter and fainter limits; pick
+      the one that looks like your sky, and the Moon's and twilight's light are taken off.
+    - **The Moon** (Krisciunas & Schaefer's model: its phase, height and distance from each object) and **twilight**
+      brighten the sky through the night. A chart shows the faintest star overhead hour by hour, with the darkest
+      stretch and when the Moon is up.
+    - The deep-sky list and Find it judge each object by **the sky behind it**: the Moon's light, a city's glow low
+      in its direction and its height. The best time can be after the Moon sets, and the guide says how much
+      brighter the Moon makes the sky there and how it looks once the Moon is down.
+    - How many Messier objects show well tonight from here, here without the Moon, and under a truly dark sky.
+    - **Darker skies nearby**, on land within 150 km, with "Plan from there".
+    - Tips for the real setup: dark adaptation and red light, cooling the telescope, shielding from lamps, aiming
+      away from the glow, which filters help, and what to observe with the Moon up.
+    - In the sky view, **My sky** shows only the stars that sky lets through, under its glow.
   - **Observing log:** tonight's plan in the best order, "I saw it" with how it looked and notes, the Messier and
     Caldwell counts and 12 new badges (First light, the whole Messier catalogue…). Kept on the device and in backups.
   - **Night-vision red light** over the whole screen; **coming up in the sky** (eclipses as seen from the place, the
@@ -205,7 +223,8 @@ A backup made as Atlas Globe still opens.
     craters, mountains and seas on tonight's terminator, named on the Moon); **clouds tonight**, hour by hour with the
     air's steadiness, transparency and dew, from Open-Meteo only once allowed (the place rounded to about 10 km).
   - **The sky view** zooms to half a degree with stars to magnitude 8, the whole catalogue drawn at its real size and
-    angle, the telescope's circles and the middle's coordinates, and can follow the phone. Also fixed: the place's
+    angle (the stars from magnitude 6 to 6.5 no longer missing), the telescope's circles and the middle's
+    coordinates, and can follow the phone. Also fixed: the place's
     time zone in Tonight's sky (Madrid and Mexico City got the wrong one).
 - **Add-ons: anyone's content in Mundora (v0.58.0, Settings → Add-ons):**
   - **What they are.** An add-on is a content pack: one JSON file, or a zip of `addon.json` with its pictures and sounds. Anyone can make one, by hand or with an AI assistant, and share it as a file or a link (`#addon=<address>`). Everything a pack adds is marked **Custom**.

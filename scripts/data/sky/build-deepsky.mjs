@@ -2,7 +2,7 @@
 //   public/data/sky/deepsky.json  about 2,600 deep-sky objects: every Messier and Caldwell object and the brighter NGC
 //                                 and IC galaxies, clusters and nebulae, with size, shape, brightness and surface
 //                                 brightness; tied to objects.json's cards where there is one (`ref`)
-//   public/data/sky/stars8.json   the stars from magnitude 6.5 to 8 (about 36,000) for finder charts and the sky view
+//   public/data/sky/stars8.json   the stars from magnitude 6 to 8 (about 40,000; stars.json has those to 6) for finder charts and the sky view
 //                                 zoomed in; the brighter ones are stars.json's
 //   public/data/sky/doubles.json  showpiece double stars (researched: _doubles.json)
 //   public/data/sky/showers.json  the meteor showers (researched: _showers.json)
@@ -217,7 +217,7 @@ if (!check) {
   let n = 0;
   for (const f of s8) {
     const mag = Number(f.properties.mag);
-    if (!(mag > 6.5 && mag <= 8)) continue;
+    if (!(mag > 6 && mag <= 8)) continue;
     let [ra, dec] = f.geometry.coordinates;
     if (ra < 0) ra += 360;
     const bv = Number(f.properties.bv);
@@ -225,7 +225,7 @@ if (!check) {
     n++;
   }
   if (n < 30000) fail(`stars8.json: only ${n} stars`);
-  emit('stars8.json', { source: 'd3-celestial (Olaf Frohn, BSD 3-clause), stars.8.json from XHIP (Anderson & Francis 2012)', note: 'ra×1000, dec×1000, mag×100, b−v×100 for each star, magnitude 6.5 to 8', stars: flat });
+  emit('stars8.json', { source: 'd3-celestial (Olaf Frohn, BSD 3-clause), stars.8.json from XHIP (Anderson & Francis 2012)', note: 'ra×1000, dec×1000, mag×100, b−v×100 for each star, magnitude 6 to 8', stars: flat });
 } else if (!fs.existsSync(path.join(OUT, 'stars8.json'))) fail('stars8.json is missing');
 
 if (errors.length) { for (const e of errors) console.error(`FAIL ${e}`); process.exit(1); }

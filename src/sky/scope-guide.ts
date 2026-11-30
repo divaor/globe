@@ -9,12 +9,14 @@ import { L, tx, fmtNumber } from '../app/i18n';
 import { starName } from './data';
 import type { V3 } from './astro';
 import * as A from './tonight-astro';
-import { fmtRA, fmtDec, pointing, passage, track, stepDir, starHop, finderSpec, viewFlip, bestEyepiece, filterFor, starLimit, NELM, angleBetween, type HopStar } from './scope-astro';
+import { fmtRA, fmtDec, pointing, passage, track, stepDir, starHop, finderSpec, viewFlip, bestEyepiece, filterFor, starLimit, angleBetween, type HopStar } from './scope-astro';
 import { loadScope, loadFaint, nameOf, catalogueOf, kindOf, iconOf, sizeOf, expect, type Deep, type ScopeData } from './scope-data';
 import { telescope, saveTelescope, myScope, onList, toggleList, logSeen, seenCount } from './scope-store';
 import { drawChart, frameFor, drawAltitude, drawSteer, type ChartStar, type ChartObj } from './scope-draw';
 import { startAim, onAim, calibrate, resetCalibration, steer, type Aim } from './scope-point';
-import { type Ctx, IN_DIR, SHORT_DIR, REACH_WORD, conName, darkWindow, upTonight, nelmAt, reachOf, upAt, scopeName } from './scope-views';
+import { type Ctx, IN_DIR, SHORT_DIR, REACH_WORD, conName, darkWindow, upTonight, reachOf, upAt, scopeName } from './scope-views';
+import { seenFor, moonCost, skyNote, skyWord } from './scope-yoursky';
+import { bestSeen } from './scope-sky';
 
 const pad = (n: number) => String(n).padStart(2, '0');
 /** −2h 14m */
@@ -59,8 +61,9 @@ function build(ctx: Ctx, d: ScopeData, o: Deep, box: HTMLElement, info: { guide:
   const p = ctx.place, scope = myScope(), t = telescope();
   const n = ctx.night, dark = darkWindow(n);
   const win = dark ? upTonight(o, dark, p) : null;
-  const atBest = win?.best ?? ctx.jd;
-  const nelm = nelmAt(n, atBest, scope.sky);
+  // The sky behind it at its best tonight: the Moon, the towns' glow and its height all count.
+  const seen = seenFor(ctx, o, win);
+  const nelm = seen.nelm;
   const r = reachOf(o, scope.aperture, nelm);
   const cat = catalogueOf(o), name = nameOf(o);
 
@@ -92,14 +95,13 @@ function build(ctx: Ctx, d: ScopeData, o: Deep, box: HTMLElement, info: { guide:
     h('div', { class: 'chip-row' }, star, sawBtn), sawForm);
   const reachLine = h('p', { class: `scope-reachline r-${r}`, 'data-guide': 'reach' },
     h('span', { class: `tn-how scope-reach r-${r}` }, REACH_WORD[r]()), ' ',
-    t.scope && scope.optics === 'eye' ? L('by eye under a {0} sky', 'a simple vista bajo un cielo {0}', skyWord(scope.sky))
-      : t.scope ? L('in your {0} under a {1} sky', 'con tu {0} bajo un cielo {1}', scopeName(scope, t.preset), skyWord(scope.sky))
-      : L('in a 150 mm telescope under a {0} sky', 'con un telescopio de 150 mm bajo un cielo {0}', skyWord(scope.sky)),
-    nelm < NELM[scope.sky] - 0.5 ? ` · ${L('the Moon brightens the sky', 'la Luna ilumina el cielo')}` : '', ' ');
+    t.scope && scope.optics === 'eye' ? L('by eye under a {0} sky', 'a simple vista bajo un cielo {0}', skyWord(ctx.sky.kind))
+      : t.scope ? L('in your {0} under a {1} sky', 'con tu {0} bajo un cielo {1}', scopeName(scope, t.preset), skyWord(ctx.sky.kind))
+      : L('in a 150 mm telescope under a {0} sky', 'con un telescopio de 150 mm bajo un cielo {0}', skyWord(ctx.sky.kind)), ' ');
   const change = h('button', { type: 'button', class: 'linkish', 'data-guide': 'gear' }, t.scope ? L('Change', 'Cambiar') : L('Set your telescope', 'Configura tu telescopio'));
   change.addEventListener('click', () => ctx.go({ k: 'gear' }));
   reachLine.append(change);
-  box.append(reachLine);
+  box.append(reachLine, skyLine(ctx, o, win, seen, r));
 
   // ---- where it is now (every second)
   const live = h('div', { class: 'scope-live', 'data-guide': 'live' });
@@ -115,7 +117,9 @@ function build(ctx: Ctx, d: ScopeData, o: Deep, box: HTMLElement, info: { guide:
         : L('Rises {0} · highest at {1} ({2}° up) · sets {3}', 'Sale {0} · en lo más alto a las {1} ({2}° de altura) · se pone {3}', ctx.time(pas.rise), ctx.time(pas.transit), Math.round(pas.transitAlt), ctx.time(pas.set)));
   box.append(timesLine);
   box.append(h('p', { class: 'small scope-best', 'data-guide': 'best' }, win
-    ? L('Best tonight: {0} to {1}, highest at {2}, {3}.', 'Lo mejor esta noche: de {0} a {1}, en lo más alto a las {2}, {3}.', ctx.time(win.from), ctx.time(win.to), ctx.time(win.best), upAt(win.bestAlt, win.bestAz))
+    ? Math.abs(seen.jd - win.best) > 25 / 1440
+      ? L('Best tonight: {0} to {1}; the darkest sky behind it at {2}, {3}.', 'Lo mejor esta noche: de {0} a {1}; el cielo más oscuro detrás a las {2}, {3}.', ctx.time(win.from), ctx.time(win.to), ctx.time(seen.jd), upAt(seen.alt, seen.az))
+      : L('Best tonight: {0} to {1}, highest at {2}, {3}.', 'Lo mejor esta noche: de {0} a {1}, en lo más alto a las {2}, {3}.', ctx.time(win.from), ctx.time(win.to), ctx.time(win.best), upAt(win.bestAlt, win.bestAz))
     : dark ? L('Not high enough in the dark hours tonight.', 'Esta noche no sube lo suficiente en las horas oscuras.') : L('The sky doesn’t get dark enough tonight.', 'Esta noche el cielo no oscurece lo suficiente.')));
   const nowPos = () => {
     const jd = ctx.live ? Date.now() / 86400000 + 2440587.5 : ctx.jd;
@@ -150,7 +154,7 @@ function build(ctx: Ctx, d: ScopeData, o: Deep, box: HTMLElement, info: { guide:
   // ---- the star-hop and its chart
   const hopBox = h('div', { class: 'scope-hop', 'data-guide': 'hop' }, h('div', { class: 'muted small' }, L('Working out a route…', 'Calculando una ruta…')));
   box.append(h('h3', { class: 'sec-title' }, L('Find it: a star-hop', 'Encuéntralo: de estrella en estrella')), hopBox);
-  void hopRoute(ctx, d, o, hopBox, info);
+  void hopRoute(ctx, d, o, hopBox, info, nelm);
 
   // ---- its height through the night
   const alt = h('canvas', { class: 'scope-altcurve', role: 'img', 'aria-label': L('Its height through the night', 'Su altura durante la noche') }) as HTMLCanvasElement;
@@ -187,14 +191,32 @@ function build(ctx: Ctx, d: ScopeData, o: Deep, box: HTMLElement, info: { guide:
   box.append(h('h3', { class: 'sec-title' }, L('Minute by minute', 'Minuto a minuto')), minuteTable(ctx, o, win, info));
 }
 
-function skyWord(s: string): string {
-  return s === 'city' ? L('city', 'de ciudad') : s === 'suburb' ? L('suburban', 'de las afueras') : s === 'rural' ? L('countryside', 'de campo') : L('truly dark', 'muy oscuro');
+/** The sky behind it: how bright at its best moment, what the Moon costs, and when it is better. */
+function skyLine(ctx: Ctx, o: Deep, win: ReturnType<typeof upTonight>, seen: ReturnType<typeof seenFor>, r: ReturnType<typeof reachOf>): HTMLElement {
+  const scope = myScope();
+  const parts: string[] = [L('The sky behind it at {0}: {1} mag/arcsec², stars to magnitude {2} there.', 'El cielo detrás a las {0}: {1} mag/arcseg², estrellas hasta magnitud {2} ahí.', ctx.time(seen.jd), fmtNumber(seen.sqm, 1), fmtNumber(seen.nelm, 1))];
+  if (moonCost(seen) > 0.3) {
+    parts.push(L('The Moon, {0}° away, makes it {1} times brighter.', 'La Luna, a {0}°, lo hace {1} veces más brillante.', Math.round(seen.moonSep), fmtNumber(1 + seen.moon, seen.moon < 9 ? 1 : 0)));
+    if (win) {
+      const dark = bestSeen(ctx.sky.night.filter((m) => m.moonLight === 0), o.v, ctx.sky.glow, win.from, win.to, 8);
+      const r2 = dark ? reachOf(o, scope.aperture, dark.nelm) : null;
+      if (dark && r2 !== r) parts.push(L('With the Moon down, at {0}: {1}.', 'Con la Luna abajo, a las {0}: {1}.', ctx.time(dark.jd), REACH_WORD[r2!]()));
+      else if (!dark) {
+        const nm0 = A.nextPhases(ctx.jd, 4).find((x) => x.k === 0);
+        if (nm0) parts.push(L('The Moon is up all the while it is well placed tonight: the nights around the new moon ({0}) are darker.', 'La Luna está arriba durante todo el tiempo en que se ve bien esta noche: las noches cercanas a la luna nueva ({0}) son más oscuras.', ctx.day(nm0.jd)));
+      }
+    }
+  }
+  const note = skyNote(o, seen, ctx.sky);
+  if (note && moonCost(seen) <= 0.8) parts.push(L('It is {0}: it looks better higher up.', 'Está {0}: se ve mejor más arriba.', note));
+  const more = h('button', { type: 'button', class: 'linkish', 'data-guide': 'your-sky' }, L('Your sky', 'Tu cielo'));
+  more.addEventListener('click', () => ctx.go({ k: 'sky' }));
+  return h('p', { class: 'small scope-skyline', 'data-guide': 'skyline' }, parts.join(' '), ' ', more);
 }
 
 /** The star-hop: words, then a chart turned three ways. */
-async function hopRoute(ctx: Ctx, d: ScopeData, o: Deep, box: HTMLElement, info: { hop: number }) {
+async function hopRoute(ctx: Ctx, d: ScopeData, o: Deep, box: HTMLElement, info: { hop: number }, nelm: number) {
   const scope = myScope(), t = telescope();
-  const nelm = NELM[scope.sky];
   const fs = finderSpec(scope.optics === 'binoculars' ? 'finder8x50' : scope.optics === 'eye' ? 'none' : scope.finder, nelm);
   const optical = !fs.rings && scope.finder !== 'none' && scope.optics !== 'eye';
   const faint = optical || scope.optics === 'binoculars' ? await loadFaint().catch(() => []) : [];

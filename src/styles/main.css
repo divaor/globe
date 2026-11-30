@@ -1831,6 +1831,27 @@ html.dt-cosmos .brand-name { color: #f2f5fa; text-shadow: 0 1px 6px rgba(0,0,0,.
 .tonight .scope-prog { display: grid; grid-template-columns: 9em 1fr auto; align-items: center; gap: 8px; margin: 4px 0; font-size: var(--fs-sm); }
 .tonight .scope-bar { height: 8px; border-radius: var(--r-pill); background: var(--chip); overflow: hidden; }
 .tonight .scope-bar i { display: block; height: 100%; background: var(--accent-grad); }
+/* Your sky (v0.60.0): how dark it is here, the night's darkness, the star count, darker places, tips. */
+.tonight .scope-skyhead { margin: 0 0 2px; }
+.tonight .scope-yoursky, .tonight .scope-skypage { display: flex; flex-direction: column; gap: 6px; }
+.tonight .scope-skyhead strong { font-size: var(--fs-lg); }
+.tonight .scope-skybox p { margin: 4px 0 0; }
+.tonight .scope-skynight { display: block; border-radius: var(--r-md); max-width: 100%; margin-top: 4px; }
+.tonight .scope-glows { margin: 0; padding-left: 20px; }
+.tonight .scope-kinds { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.tonight .scope-kind { text-align: left; font: inherit; color: var(--text); cursor: pointer; }
+.tonight .scope-kind.on { border-color: var(--accent); background: var(--chip-on); }
+.tonight .scope-count { padding: 10px; border-radius: var(--r-md); border: 1px solid var(--line); background: var(--chip); }
+.tonight .scope-count p { margin: 0 0 8px; }
+.tonight .scope-countgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; }
+.tonight .scope-countpick { padding: 0; border: 2px solid transparent; border-radius: var(--r-md); background: none; cursor: pointer; overflow: hidden; line-height: 0; }
+.tonight .scope-countpick:hover, .tonight .scope-countpick:focus-visible { border-color: var(--accent); }
+.tonight .scope-countchart { display: block; max-width: 100%; }
+.tonight .scope-meter { flex-direction: column; }
+.tonight .scope-darker { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; padding: 6px 0; font-size: var(--fs-sm); }
+.tonight .scope-tips { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; font-size: var(--fs-sm); }
+.tonight .scope-skyline { margin: 0; }
+@media (max-width: 380px) { .tonight .scope-kinds { grid-template-columns: 1fr; } }
 .tonight .scope-badges { display: flex; flex-wrap: wrap; gap: 6px; }
 .tonight .scope-badge { font-size: var(--fs-xs); padding: 3px 8px; border-radius: var(--r-pill); border: 1px solid var(--line); opacity: .55; }
 .tonight .scope-badge.on { opacity: 1; background: var(--chip-on); border-color: var(--accent); }

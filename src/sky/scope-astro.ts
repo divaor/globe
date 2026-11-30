@@ -112,11 +112,10 @@ export interface Scope {
   finder: Finder; mount: Mount;
   /** A star diagonal (refractors and Schmidt-Cassegrains): the view is mirrored. */
   diagonal: boolean;
-  sky: SkyDark;
 }
 
-/** The faintest star the eye sees overhead on a moonless night, by the sky. */
-export const NELM: Record<SkyDark, number> = { city: 4.2, suburb: 5.2, rural: 6.0, dark: 6.7 };
+/** The faintest star the eye sees overhead on a moonless night, by the sky (scope-sky.ts works it out for any sky). */
+export const NELM: Record<SkyDark, number> = { city: 4.2, suburb: 5.2, rural: 6.0, dark: 6.6 };
 
 export const magnification = (s: Scope, e: Eyepiece, barlow = 1) => (s.optics === 'binoculars' ? e.f : (s.focal * barlow) / e.f);
 /** The real field of view, degrees. */

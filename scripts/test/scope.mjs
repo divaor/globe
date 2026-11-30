@@ -1,7 +1,8 @@
 // Checks the telescope's sums (src/sky/scope-astro.ts, v0.60.0) with Node: where to point and when a star rises,
 // crosses the meridian and sets (against astronomy-engine, an independent library), the air's bending, what an
 // eyepiece gives, how hard a few well-known objects are, a star-hop to M13, which way a finder and an eyepiece turn
-// the view, the craters on the terminator at first quarter, and the deep-sky catalogue's shape.
+// the view, the craters on the terminator at first quarter, the sky's brightness (towns, the Moon, a star count; v0.60.0
+// Your sky) and the deep-sky catalogue's shape.
 // Usage: node scripts/test/scope.mjs
 import fs from 'node:fs';
 import path from 'node:path';
@@ -12,11 +13,11 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 const { rolldown } = await import('rolldown');
 const entry = path.join(ROOT, '.cache/scope-test-entry.ts');
 fs.mkdirSync(path.dirname(entry), { recursive: true });
-fs.writeFileSync(entry, "export * from '../src/sky/scope-astro';\nexport * as T from '../src/sky/tonight-astro';\nexport * as E from '../src/sky/scope-events';\nexport { vec } from '../src/sky/astro';\n");
+fs.writeFileSync(entry, "export * from '../src/sky/scope-astro';\nexport * as T from '../src/sky/tonight-astro';\nexport * as E from '../src/sky/scope-events';\nexport * as Y from '../src/sky/scope-sky';\nexport { vec } from '../src/sky/astro';\n");
 const bundle = await rolldown({ input: entry, platform: 'neutral', logLevel: 'silent' });
 const { output } = await bundle.generate({ format: 'esm' });
 const S = await import(`data:text/javascript;base64,${Buffer.from(output[0].code).toString('base64')}`);
-const { T, E } = S;
+const { T, E, Y } = S;
 
 let failed = 0;
 const check = (ok, msg) => { console.log(`${ok ? 'ok  ' : 'FAIL'} ${msg}`); if (!ok) failed++; };
@@ -126,6 +127,58 @@ check(near(east.compass, 90, 0.5), `a step east along the equator: toward ${east
   const later = E.skyEvents(jd('2028-01-01T00:00Z'), 30, lon, lat, []);
   const ann = later.find((e) => e.kind === 'solar-eclipse' && e.jd < jd('2028-02-01T00:00Z'));
   check(ann && ann.visible && ann.alt < 15, `the annular eclipse of 26 January 2028 is seen from Madrid low at sunset (${ann?.alt?.toFixed(0)}° up, ${Math.round((ann?.value ?? 0) * 100)}% covered)`);
+}
+
+// ---- your sky: the towns' glow, the Moon, a count of stars ------------------------------------------------------------
+{
+  // The four kinds of sky: a sky meter's reading and the eye's faintest star agree with the telescope sums' table.
+  for (const k of ['city', 'suburb', 'rural', 'dark']) check(near(Y.nelmFromSqm(Y.SQM_OF[k]), S.NELM[k], 0.06) && Y.kindOf(Y.SQM_OF[k]) === k, `a ${k} sky: ${Y.SQM_OF[k]} mag/arcsec², stars to ${Y.nelmFromSqm(Y.SQM_OF[k]).toFixed(2)} (the table: ${S.NELM[k]}), Bortle ${Y.bortleOf(Y.SQM_OF[k])}`);
+  check([21.95, 21.0, 19.0, 17.5].map(Y.bortleOf).join() === '2,4,6,9' && near(Y.sqmFromNelm(Y.nelmFromSqm(20.3)), 20.3, 1e-6), 'Bortle classes 2, 4, 6 and 9; the eye’s limit turns back into the reading');
+  // The Moon (Krisciunas & Schaefer): a full Moon 45° up brightens a dark sky overhead to about 18–19; a quarter
+  // Moon much less; a Moon below the horizon not at all.
+  const none = { art: 0, domes: [], inside: null };
+  const full = Y.skyAt(none, 90, 0, { light: Y.moonLight(45, 0), sep: 45 }, -90);
+  const quarter = Y.skyAt(none, 90, 0, { light: Y.moonLight(45, 90), sep: 45 }, -90);
+  const down = Y.skyAt(none, 90, 0, { light: Y.moonLight(-5, 0), sep: 95 }, -90);
+  check(full.sqm > 17.8 && full.sqm < 19.4 && quarter.sqm > 20.2 && quarter.sqm < 21.3 && near(down.sqm, Y.NATURAL, 0.01), `a dark sky overhead with the Moon 45° up: full ${full.sqm.toFixed(2)}, quarter ${quarter.sqm.toFixed(2)}, set ${down.sqm.toFixed(2)} mag/arcsec²`);
+  const close = Y.skyAt(none, 45, 0, { light: Y.moonLight(45, 0), sep: 10 }, -90), far = Y.skyAt(none, 45, 0, { light: Y.moonLight(45, 0), sep: 110 }, -90);
+  check(close.nelm < far.nelm - 1, `10° from a full Moon the eye sees to ${close.nelm.toFixed(1)}; 110° away to ${far.nelm.toFixed(1)}`);
+  const tw = [-18, -15, -12].map((h) => Y.skyAt(none, 90, 0, null, h).sqm);
+  check(near(tw[0], Y.NATURAL, 0.01) && tw[1] < 21 && tw[1] > 20 && tw[2] < 19 && tw[2] > 18, `twilight overhead: ${tw.map((x) => x.toFixed(1)).join(', ')} with the Sun 18°, 15° and 12° down`);
+  // The towns' glow, against a world atlas of sky brightness (Falchi et al. 2016), within about half a magnitude.
+  const meta = JSON.parse(fs.readFileSync(path.join(ROOT, 'public/data/base/countries-meta.json'), 'utf8'));
+  const LIGHT = { 1: 1, 2: 1, 3: 0.7, 4: 0.45, 5: 0.25 };
+  const c = JSON.parse(fs.readFileSync(path.join(ROOT, 'public/data/base/cities.json'), 'utf8')).rows;
+  const towns = c.filter((r) => r[4] > 0).map((r) => ({ lon: r[0], lat: r[1], name: r[2], es: r[3], pop: r[4], light: LIGHT[(meta[r[8]]?.inc ?? '')[0]] ?? 0.7 }));
+  const sites = [['central Madrid', -3.70, 40.42, 17.8, 'city'], ['the Sierra de Guadarrama', -3.9, 40.78, 20.4, null], ['London’s green belt', -0.1, 51.85, 19.8, 'suburb'],
+    ['La Palma’s observatory', -17.89, 28.76, 21.9, 'dark'], ['San Pedro de Atacama', -68.2, -22.9, 21.9, 'dark'], ['Mexico City', -99.13, 19.43, 17.5, 'city'], ['the Kansas plains', -99.5, 38.8, 21.7, null]];
+  for (const [name, lo, la, want, kind] of sites) {
+    const g = Y.townGlow(towns, lo, la), sqm = Y.toSqm(1 + g.art);
+    check(Math.abs(Math.min(Y.NATURAL, sqm) - want) < 0.65 && (!kind || Y.kindOf(sqm) === kind), `${name}: ${Math.min(Y.NATURAL, sqm).toFixed(2)} mag/arcsec² (atlas about ${want}), ${Y.kindOf(sqm)}${g.inside ? `, inside ${g.inside.name}` : g.domes[0] ? `, the glow of ${g.domes[0].name} ${g.domes[0].km.toFixed(0)} km away` : ''}`);
+  }
+  const g = Y.townGlow(towns, -3.9, 40.78);
+  const d = g.domes[0];
+  const toward = Y.skyAt(g, 15, d.az, null, -90), away = Y.skyAt(g, 15, (d.az + 180) % 360, null, -90), up = Y.skyAt(g, 90, 0, null, -90);
+  check(d.name === 'Madrid' && toward.sqm < away.sqm - 0.4 && up.sqm > away.sqm, `from the Sierra, Madrid’s glow lies to the ${d.az.toFixed(0)}°: 15° up toward it ${toward.sqm.toFixed(2)}, away ${away.sqm.toFixed(2)}, overhead ${up.sqm.toFixed(2)}`);
+  // A count of stars gives the sky back, with the Moon up or not.
+  const m = { light: Y.moonLight(30, 60), sep: 70 };
+  for (const moon of [null, m]) {
+    const seen = Y.skyAt(g, 60, 200, moon, -90);
+    const back = Y.sqmFromCount(seen.nelm, 60, 200, g, moon, -90);
+    check(near(back, Y.toSqm(1 + g.art), 0.05), `stars to ${seen.nelm.toFixed(2)} seen 60° up${moon ? ' under a gibbous Moon' : ''} give the sky back: ${back.toFixed(2)} (it is ${Y.toSqm(1 + g.art).toFixed(2)})`);
+  }
+  // The darkest moment behind the Orion Nebula on a night of first quarter from Madrid: after the Moon sets.
+  const fq = T.nextPhases(jd('2026-12-10T00:00Z'), 4).find((x) => x.k === 1);
+  const w = T.nightWindow(fq.jd + 0.2, lon), sm = T.sample(w[0], w[1], lon, lat, 10);
+  const night = sm.t.map((t, k) => {
+    const mo = T.moonAt(t, lon, lat), alpha = Math.acos(Math.max(-1, Math.min(1, 2 * mo.lit - 1))) * 180 / Math.PI;
+    return { jd: t, ...Y.frameOf(T.zenithJ2000(t, lon, lat)), sun: sm.sun[k], moonAlt: mo.alt, moonDir: mo.dir, moonLight: Y.moonLight(mo.alt, alpha) };
+  });
+  const m42 = S.vec(by('M42').ra, by('M42').dec);
+  const best = Y.bestSeen(night, m42, g, w[0], w[1], 10);
+  const set = night.find((x, k) => k && night[k - 1].moonAlt > 0 && x.moonAlt <= 0);
+  const before = Y.seenAt(night[night.indexOf(set) - 6], m42, g);
+  check(best && set && best.jd >= set.jd && best.nelm > before.nelm + 0.15, `M42 on the night of first quarter (${iso(fq.jd)}): the Moon sets ${set && iso(set.jd)} UTC; the darkest sky behind it at ${best && iso(best.jd)} (stars to ${best?.nelm.toFixed(1)}, an hour before moonset ${before.nelm.toFixed(1)})`);
 }
 
 // ---- the deep-sky catalogue -----------------------------------------------------------------------------------------

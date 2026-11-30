@@ -1,6 +1,7 @@
 // The telescope companion's pictures (v0.60.0): a finder chart (the stars to magnitude 8 around a target, the route of
 // a star-hop, circles for the finder and the eyepiece, turned as the eye, the finder or the eyepiece shows the sky),
-// the target's height through the night, and the arrow that steers a phone.
+// the target's height through the night, the arrow that steers a phone, and Your sky's star count and its night of
+// darkness.
 import { dot, cross, norm, bvColor, type V3 } from './astro';
 import { angleBetween } from './scope-astro';
 
@@ -149,11 +150,7 @@ export function drawAltitude(c: HTMLCanvasElement, w: number, hh: number, t: num
   ctx.fillStyle = red ? '#0a0303' : '#060a16'; ctx.fillRect(0, 0, w, hh);
   const n = t.length, X = (k: number) => (k / (n - 1)) * w, Y = (a: number) => hh - 14 - (Math.max(0, a) / 90) * (hh - 24);
   // Day, twilight, night.
-  for (let k = 0; k < n - 1; k++) {
-    const s = sun[k];
-    ctx.fillStyle = s > -0.8 ? (red ? 'rgba(120,30,20,0.35)' : 'rgba(90,140,220,0.30)') : s > -18 ? (red ? 'rgba(70,15,10,0.35)' : 'rgba(50,70,140,0.25)') : 'rgba(0,0,0,0)';
-    ctx.fillRect(X(k), 0, X(k + 1) - X(k) + 0.5, hh - 14);
-  }
+  shade(ctx, n, X, sun, hh - 14, red);
   // 30° and 60° lines.
   ctx.strokeStyle = red ? 'rgba(255,80,60,0.18)' : 'rgba(200,210,240,0.15)'; ctx.lineWidth = 1;
   for (const a of [30, 60]) { ctx.beginPath(); ctx.moveTo(0, Y(a)); ctx.lineTo(w, Y(a)); ctx.stroke(); }
@@ -173,6 +170,21 @@ export function drawAltitude(c: HTMLCanvasElement, w: number, hh: number, t: num
   for (let k = 0; k < n; k += Math.max(1, Math.round((n - 1) / 6))) ctx.fillText(label(t[k]), Math.min(w - 14, Math.max(14, X(k))), hh - 3);
 }
 
+/** Day and twilight behind a night's chart, one block per stretch (blocks side by side would overlap and stripe). */
+function shade(ctx: CanvasRenderingContext2D, n: number, X: (k: number) => number, sun: number[], h: number, red: boolean) {
+  const kind = (s: number) => (s > -0.8 ? 2 : s > -18 ? 1 : 0);
+  for (let k = 0; k < n - 1;) {
+    const c = kind(sun[k]);
+    let e = k + 1;
+    while (e < n - 1 && kind(sun[e]) === c) e++;
+    if (c) {
+      ctx.fillStyle = c === 2 ? (red ? 'rgba(120,30,20,0.35)' : 'rgba(90,140,220,0.30)') : (red ? 'rgba(70,15,10,0.35)' : 'rgba(50,70,140,0.25)');
+      ctx.fillRect(Math.round(X(k)), 0, Math.round(X(e)) - Math.round(X(k)), h);
+    }
+    k = e;
+  }
+}
+
 /** The arrow that tells a phone where to go: its angle (degrees, counter-clockwise from right) and length 0–1. */
 export function drawSteer(c: HTMLCanvasElement, size: number, turn: number, raise: number, off: number, red = false) {
   const dpr = Math.min(2, devicePixelRatio || 1);
@@ -190,4 +202,68 @@ export function drawSteer(c: HTMLCanvasElement, size: number, turn: number, rais
   ctx.beginPath(); ctx.moveTo(-len * 0.4, 0); ctx.lineTo(len, 0); ctx.stroke();
   ctx.beginPath(); ctx.moveTo(len + 6, 0); ctx.lineTo(len - 12, -12); ctx.lineTo(len - 12, 12); ctx.closePath(); ctx.fill();
   ctx.restore();
+}
+
+/** One chart of a star count (Your sky): a patch of sky as it is seen now (the zenith up), with the stars down to one
+ *  magnitude; the same sizes in every chart, so they differ only in how many stars show. */
+export function drawCount(c: HTMLCanvasElement, w: number, centre: V3, up: V3, fov: number, stars: ChartStar[], faintest: number, label: string, red = false) {
+  const dpr = Math.min(2, devicePixelRatio || 1);
+  c.width = Math.round(w * dpr); c.height = Math.round(w * dpr); c.style.width = `${w}px`; c.style.height = `${w}px`;
+  const ctx = c.getContext('2d')!;
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  ctx.fillStyle = red ? '#070202' : '#04060d'; ctx.fillRect(0, 0, w, w);
+  const f = norm(centre);
+  const u = norm([up[0] - dot(up, f) * f[0], up[1] - dot(up, f) * f[1], up[2] - dot(up, f) * f[2]]);
+  const r = cross(f, u);
+  const S = w / 2 / Math.tan(((fov / 2) * Math.PI) / 180);
+  for (const s of stars) {
+    if (s.mag > faintest) continue;
+    const z = dot(s.v, f);
+    if (z < 0.5) continue;
+    const x = w / 2 + (dot(s.v, r) * S) / z, y = w / 2 - (dot(s.v, u) * S) / z;
+    if (x < -4 || y < -4 || x > w + 4 || y > w + 4) continue;
+    ctx.fillStyle = red ? 'rgb(255,90,80)' : 'rgb(225,232,250)';
+    ctx.beginPath(); ctx.arc(x, y, Math.max(0.7, 0.5 * (7.3 - s.mag)), 0, Math.PI * 2); ctx.fill();
+  }
+  ctx.font = '700 12px system-ui, sans-serif'; ctx.textAlign = 'left';
+  ctx.fillStyle = red ? 'rgba(255,110,90,0.9)' : 'rgba(255,212,121,0.95)';
+  ctx.fillText(label, 7, w - 8);
+}
+
+/** The faintest star overhead through a night (Your sky): twilight shaded, the hours with the Moon up marked along the
+ *  bottom, the kinds of sky as lines, the moment marked. */
+export function drawSkyNight(c: HTMLCanvasElement, w: number, hh: number, t: number[], nelm: number[], sun: number[], moonUp: boolean[], now: number, label: (jd: number) => string, kinds: [number, string][], red = false) {
+  const dpr = Math.min(2, devicePixelRatio || 1);
+  c.width = Math.round(w * dpr); c.height = Math.round(hh * dpr); c.style.width = `${w}px`; c.style.height = `${hh}px`;
+  const ctx = c.getContext('2d')!;
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  ctx.fillStyle = red ? '#0a0303' : '#060a16'; ctx.fillRect(0, 0, w, hh);
+  const n = t.length, X = (k: number) => (k / (n - 1)) * w;
+  const lo = 2, hi = 7, Y = (m: number) => 6 + ((hi - Math.max(lo, Math.min(hi, m))) / (hi - lo)) * (hh - 26);
+  shade(ctx, n, X, sun, hh - 20, red);
+  // The Moon's hours, as one bar per stretch.
+  ctx.fillStyle = red ? 'rgba(255,140,120,0.55)' : 'rgba(235,235,215,0.6)';
+  for (let k = 0; k < n - 1; k++) {
+    if (!moonUp[k]) continue;
+    let e = k;
+    while (e < n - 1 && moonUp[e]) e++;
+    ctx.fillRect(Math.round(X(k)), hh - 19, Math.round(X(e)) - Math.round(X(k)), 4);
+    k = e;
+  }
+  ctx.font = '500 9px system-ui, sans-serif'; ctx.textAlign = 'right';
+  for (const [m, name] of kinds) {
+    ctx.strokeStyle = red ? 'rgba(255,80,60,0.18)' : 'rgba(200,210,240,0.15)'; ctx.lineWidth = 1;
+    ctx.beginPath(); ctx.moveTo(0, Y(m)); ctx.lineTo(w, Y(m)); ctx.stroke();
+    ctx.fillStyle = red ? 'rgba(255,90,70,0.6)' : 'rgba(200,210,240,0.55)';
+    ctx.fillText(name, w - 3, Y(m) - 2);
+  }
+  ctx.strokeStyle = red ? '#ff6a50' : '#8fd0ff'; ctx.lineWidth = 2;
+  ctx.beginPath();
+  let pen = false;
+  for (let k = 0; k < n; k++) { if (sun[k] > -0.8) { pen = false; continue; } if (pen) ctx.lineTo(X(k), Y(nelm[k])); else ctx.moveTo(X(k), Y(nelm[k])); pen = true; }
+  ctx.stroke();
+  const fr = (now - t[0]) / (t[n - 1] - t[0]);
+  if (fr >= 0 && fr <= 1) { ctx.strokeStyle = red ? '#ff9080' : '#ffffff'; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.moveTo(fr * w, 0); ctx.lineTo(fr * w, hh - 20); ctx.stroke(); }
+  ctx.fillStyle = red ? 'rgba(255,100,80,0.75)' : 'rgba(210,220,245,0.75)'; ctx.textAlign = 'center';
+  for (let k = 0; k < n; k += Math.max(1, Math.round((n - 1) / 6))) ctx.fillText(label(t[k]), Math.min(w - 14, Math.max(14, X(k))), hh - 4);
 }
