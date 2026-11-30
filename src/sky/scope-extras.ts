@@ -49,8 +49,9 @@ export function eventWords(ctx: Ctx, e: SkyEvent, showers: ShowerInfo[]): { titl
     case 'solar-eclipse': {
       const kind = e.sub === 'total' ? L('Total eclipse of the Sun', 'Eclipse total de Sol') : e.sub === 'annular' ? L('Annular eclipse of the Sun (a ring of fire)', 'Eclipse anular de Sol (un anillo de fuego)') : e.sub === 'hybrid' ? L('Hybrid eclipse of the Sun', 'Eclipse híbrido de Sol') : L('Partial eclipse of the Sun', 'Eclipse parcial de Sol');
       if (e.visible) return { title: kind, detail: `${L('From here {0}% of the Sun is covered: {1} to {2}, greatest at {3} with the Sun {4}° up.', 'Desde aquí se cubre el {0}% del Sol: de {1} a {2}, máximo a las {3} con el Sol a {4}° de altura.', Math.round((e.value ?? 0) * 100), t(e.from), t(e.to), t(e.jd), Math.round(e.alt ?? 0))} ${L('Never look at the Sun without certified eclipse glasses or a solar filter.', 'Nunca mires al Sol sin lentes certificados para eclipses o un filtro solar.')}` };
-      const where = e.at ? (() => { const id = ctx.app.renderer.countryAt(e.at[0], e.at[1]); return id ? ctx.app.data.name(id, ctx.app.lang) : L('over the ocean', 'sobre el océano'); })() : '';
-      return { title: kind, detail: L('Not seen from here; greatest {0}.', 'No se ve desde aquí; máximo {0}.', where ? L('near {0}', 'cerca de {0}', where) : '') };
+      const id = e.at ? ctx.app.renderer.countryAt(e.at[0], e.at[1]) : null;
+      return { title: kind, detail: id ? L('Not seen from here; greatest near {0}.', 'No se ve desde aquí; máximo cerca de {0}.', ctx.app.data.name(id, ctx.app.lang))
+        : e.at ? L('Not seen from here; greatest over the ocean.', 'No se ve desde aquí; máximo sobre el océano.') : L('Not seen from here.', 'No se ve desde aquí.') };
     }
     case 'conjunction': {
       const a = BODY[e.a]?.() ?? e.a, b = BODY[e.b ?? '']?.() ?? e.b ?? '';

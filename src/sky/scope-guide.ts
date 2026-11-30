@@ -92,7 +92,8 @@ function build(ctx: Ctx, d: ScopeData, o: Deep, box: HTMLElement, info: { guide:
     h('div', { class: 'chip-row' }, star, sawBtn), sawForm);
   const reachLine = h('p', { class: `scope-reachline r-${r}`, 'data-guide': 'reach' },
     h('span', { class: `tn-how scope-reach r-${r}` }, REACH_WORD[r]()), ' ',
-    t.scope ? L('in your {0} under a {1} sky', 'con tu {0} bajo un cielo {1}', scopeName(scope, t.preset).toLowerCase(), skyWord(scope.sky))
+    t.scope && scope.optics === 'eye' ? L('by eye under a {0} sky', 'a simple vista bajo un cielo {0}', skyWord(scope.sky))
+      : t.scope ? L('in your {0} under a {1} sky', 'con tu {0} bajo un cielo {1}', scopeName(scope, t.preset), skyWord(scope.sky))
       : L('in a 150 mm telescope under a {0} sky', 'con un telescopio de 150 mm bajo un cielo {0}', skyWord(scope.sky)),
     nelm < NELM[scope.sky] - 0.5 ? ` · ${L('the Moon brightens the sky', 'la Luna ilumina el cielo')}` : '', ' ');
   const change = h('button', { type: 'button', class: 'linkish', 'data-guide': 'gear' }, t.scope ? L('Change', 'Cambiar') : L('Set your telescope', 'Configura tu telescopio'));
