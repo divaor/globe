@@ -71,6 +71,7 @@ CORS headers, so the app could not ask them itself), and keeps their answers in 
 | File | What | Source |
 |---|---|---|
 | `neo.json` | 261 close approaches by 247 asteroids from November 2026 to 2032: those within 0.00257 au (the Moon's distance) of any size, within 0.02 au to H 25, 0.05 au to H 22 and 0.2 au to H 17.5; the moment, the distance (nominal and 3-sigma), speed, absolute magnitude, measured size, and the asteroid's place and velocity from the Earth's centre at closest approach | NASA JPL Small-Body Database Close-Approach Data API and JPL Horizons (state vectors, geocentric ICRF, TDB), https://ssd.jpl.nasa.gov (public domain) |
+| `neo.json` → `passes` (v0.62.0) | every pass within 0.05 au (7.5 million km) of each of those asteroids from 1900 to 2200: its moment, distance, and whether either is uncertain (a moment known to worse than a day, or a distance range over 1.5 times) | NASA JPL Small-Body Database Close-Approach Data API, asked per asteroid (public domain) |
 | `scripts/data/sky/_neo_check.json` | Horizons' places of Apophis, 153814 (2001 WN5) and 35396 (1997 XF11) a day and three days either side of closest approach, for `scripts/test/scope.mjs` | NASA JPL Horizons (public domain) |
 
 The app works out each flyby as a hyperbola round the Earth (Kepler's problem in universal variables, the Sun's pull

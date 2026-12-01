@@ -5,20 +5,17 @@
 import { Sparkles, Orbit } from 'lucide';
 import { h, icon, clear } from '../ui/dom';
 import { L, fmtNumber } from '../app/i18n';
-import { loadJSON } from '../data/store';
-import { utc, sizeOf, seenFrom, neoName, fromPlace, geoAt, AU_KM, LD_KM, type Approach, type Seen } from './scope-neo';
+import { utc, seenFrom, neoName, fromPlace, geoAt, AU_KM, LD_KM, type Approach, type Seen } from './scope-neo';
+import { loadNeoData, neoData, closeWords, sizeWords, historyWords } from './neo-words';
 import { zenithJ2000 } from './tonight-astro';
 import type { SkyTrack } from './sky';
 import { IN_DIR, type Ctx } from './scope-views';
 
-let all: Promise<Approach[]> | null = null;
-let loaded: Approach[] | null = null;
+export { closeWords, sizeWords };
 /** The close approaches (neo.json), loaded once. */
-export function loadNeo(): Promise<Approach[]> {
-  return (all ??= loadJSON<{ approaches: Approach[] }>('sky/neo.json').then((j) => (loaded = j.approaches)).catch((e) => { all = null; throw e; }));
-}
+export const loadNeo = (): Promise<Approach[]> => loadNeoData().then((d) => d.approaches);
 /** One approach by id, once loaded (for the events list). */
-export const neoById = (id: string) => loaded?.find((a) => a.id === id) ?? null;
+export const neoById = (id: string) => neoData()?.approaches.find((a) => a.id === id) ?? null;
 
 const seen = new Map<string, Seen | null>();
 /** When and how it is best seen from the place (worked out once per place). */
@@ -36,20 +33,6 @@ export function trackOf(a: Approach): SkyTrack {
   return { id: `neo:${a.id}`, name: neoName(a), from: mid - 3, to: mid + 3, mid, at: (jd, lon, lat) => fromPlace(geoAt(a, jd), zenithJ2000(jd, lon, lat)) };
 }
 
-const round = (km: number) => fmtNumber(km < 1e5 ? Math.round(km / 100) * 100 : Math.round(km / 1000) * 1000);
-/** How close: km, and against the Moon's distance. */
-export function closeWords(a: Approach): string {
-  const km = a.au * AU_KM, ld = km / LD_KM;
-  if (km < LD_KM) return L('{0} km: closer than the Moon ({1}× its distance)', '{0} km: más cerca que la Luna ({1} veces su distancia)', round(km), fmtNumber(ld, 2));
-  if (km < 1e6) return L('{0} km ({1}× the Moon’s distance)', '{0} km ({1} veces la distancia a la Luna)', round(km), fmtNumber(ld, 1));
-  return L('{0} million km ({1}× the Moon’s distance)', '{0} millones de km ({1} veces la distancia a la Luna)', fmtNumber(km / 1e6, 1), fmtNumber(ld, 0));
-}
-/** How big: measured, else a range from its brightness. */
-export function sizeWords(a: Approach): string {
-  const s = sizeOf(a);
-  const one = (km: number) => (km >= 1 ? L('{0} km', '{0} km', fmtNumber(km, km < 10 ? 1 : 0)) : L('{0} m', '{0} m', fmtNumber(km < 0.1 ? Math.round(km * 1000) : Math.round(km * 100) * 10)));
-  return s.known ? L('{0} across', '{0} de lado a lado', one(s.min)) : L('{0} to {1} across', 'de {0} a {1} de ancho', one(s.min), one(s.max));
-}
 /** Whether, when and with what it can be seen from here. */
 export function seenWords(ctx: Ctx, s: Seen | null): string {
   if (!s) return L('Not up in the dark from here.', 'No está sobre el horizonte de noche desde aquí.');
@@ -68,7 +51,8 @@ function row(ctx: Ctx, a: Approach): HTMLElement {
     h('div', { class: 'scope-event-text' },
       h('div', null, h('strong', null, neoName(a)), h('span', { class: 'muted small' }, ` · ${ctx.fmt(ca, { day: 'numeric', month: 'short', year: 'numeric' })}`)),
       h('div', { class: 'small' }, `${closeWords(a)} · ${sizeWords(a)} · ${L('{0} km/s', '{0} km/s', fmtNumber(a.v, 1))}`),
-      h('div', { class: 'small muted' }, seenWords(ctx, s))));
+      h('div', { class: 'small muted' }, seenWords(ctx, s)),
+      ...(() => { const hs = historyWords(a); return hs.length ? [h('div', { class: 'small muted', 'data-neo-hist': '' }, `🔁 ${hs.join(' · ')}`)] : []; })()));
   const fly = h('button', { type: 'button', class: 'icon-btn sm', 'data-neo-act': 'flyby', 'aria-label': L('See the flyby', 'Ver el paso') }, icon(Orbit, 16));
   fly.addEventListener('click', () => ctx.flyby(a));
   r.append(fly);
@@ -123,5 +107,6 @@ export function neoView(ctx: Ctx, info: { neo: number }): HTMLElement {
   void fill().catch(() => { clear(list); list.append(h('div', { class: 'muted small' }, L('Couldn’t load the asteroids.', 'No se pudieron cargar los asteroides.'))); });
   return h('div', { class: 'scope-eventsview' },
     h('p', { class: 'muted small' }, L('Asteroids passing near the Earth until 2032, from NASA JPL: the closer ones of every size, the bigger ones farther out. Seen from {0}, worked out on your device. None of these passes can hit the Earth.', 'Asteroides que pasan cerca de la Tierra hasta 2032, según el JPL de la NASA: los más cercanos de todos los tamaños y los más grandes también más lejos. Vistos desde {0}, calculado en tu dispositivo. Ninguno de estos pasos puede chocar con la Tierra.', ctx.place.label)),
+    h('p', { class: 'muted small' }, L('🔁 A close pass is one within 7.5 million km (19.5 times the Moon’s distance); JPL works out each asteroid’s from 1900 to 2200 from its orbit.', '🔁 Un paso cercano es uno a menos de 7,5 millones de km (19,5 veces la distancia a la Luna); el JPL calcula los de cada asteroide de 1900 a 2200 a partir de su órbita.')),
     chips, list, more);
 }

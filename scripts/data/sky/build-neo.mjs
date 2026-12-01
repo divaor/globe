@@ -11,6 +11,10 @@
 // from them (a hyperbola round the Earth, scope-neo.ts). For a few, Horizons' places 1 and 3 days either side go to
 // _neo_check.json for scripts/test/scope.mjs to check the app's flybys against.
 //
+// Their other passes (v0.62.0): for each asteroid, every pass within 0.05 au (19.5 times the Moon's distance) from 1900
+// to 2200, again from the Close-Approach Data API, so the app can say when it last came this close and when it comes
+// back (`passes`: per asteroid, [JD (TDB), au, 1 when the moment or the distance is uncertain]).
+//
 // The browsers can't ask JPL themselves (no CORS), so this runs before each release to keep the list fresh; small
 // rocks found days before they pass are missed until then.
 //   NODE_USE_ENV_PROXY=1 node scripts/data/sky/build-neo.mjs          fetch and write public/data/sky/neo.json
@@ -23,6 +27,9 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../.
 const OUT = path.join(ROOT, 'public/data/sky/neo.json');
 const CHECK = path.join(ROOT, 'scripts/data/sky/_neo_check.json');
 const CACHE = path.join(ROOT, '.cache/neo/horizons');
+const CAD_CACHE = path.join(ROOT, '.cache/neo/cad');
+/** Other passes: closer than this (au), between these years. */
+const PASS_AU = '0.05', PASS_FROM = '1900-01-01', PASS_TO = '2200-12-31';
 const UA = 'AtlasGlobe-research/1.0 (https://example.org)';
 const FROM = '2026-11-01', TO = '2032-12-31';
 const RULES = [['0.00257', '40'], ['0.02', '25'], ['0.05', '22'], ['0.2', '17.5']];
@@ -39,6 +46,16 @@ function checkFile() {
     if (Math.abs(km - ca) > Math.max(200, ca * 0.002)) fail(`${x.id}: Horizons ${km.toFixed(0)} km against ${ca.toFixed(0)} km`);
   }
   if (!a.some((x) => x.id === '99942' && x.name.includes('Apophis'))) fail('Apophis is missing');
+  const P = d.passes ?? {};
+  for (const id of new Set(a.map((x) => x.id))) {
+    const ps = P[id];
+    if (!Array.isArray(ps)) fail(`${id}: no passes`);
+    if (ps.some((p, i) => p.length !== 3 || !(p[0] > 2415000 && p[0] < 2525000) || !(p[1] > 0 && p[1] <= Number(PASS_AU)) || (i && p[0] <= ps[i - 1][0]))) fail(`${id}: bad passes`);
+  }
+  // Apophis: its 1998 pass, its 2029 one and its return in 2051 are among them (not 2036, which it misses by 0.3 au).
+  const ap = P['99942'] ?? [];
+  const near = (y) => ap.some((p) => Math.abs(p[0] - (2451545 + (y - 2000 + 0.29) * 365.25)) < 60);
+  if (![1998, 2029, 2051].every(near) || near(2036)) fail('Apophis: its 1998, 2029 and 2051 passes are not as JPL has them');
   if (a.some((x, i) => i && x.jd < a[i - 1].jd)) fail('not in order');
   console.log(`neo.json: ${a.length} close approaches by ${new Set(a.map((x) => x.id)).size} asteroids, ${d.from} to ${d.to} (built ${d.built})`);
 }
@@ -99,7 +116,33 @@ for (const o of list) {
   if (extra) check.push({ id: o.des, states: s });
   if (++n % 25 === 0) console.log(`  ${n} / ${list.length}`);
 }
+// ---- every asteroid's passes within 0.05 au, 1900 to 2200 (kept in .cache)
+fs.mkdirSync(CAD_CACHE, { recursive: true });
+/** The 1-sigma uncertainty of the moment in days, from CAD's "D_HH:MM" or "HH:MM" (or "< 00:01"). */
+const sigmaDays = (t) => {
+  const m = /(?:(\d+)_)?(\d+):(\d+)/.exec(String(t ?? ''));
+  return m ? Number(m[1] ?? 0) + Number(m[2]) / 24 + Number(m[3]) / 1440 : Infinity;
+};
+async function passesOf(des) {
+  const file = path.join(CAD_CACHE, `${des.replace(/[^\w]+/g, '_')}.json`);
+  if (fs.existsSync(file)) return JSON.parse(fs.readFileSync(file, 'utf8'));
+  const q = new URLSearchParams({ des, 'date-min': PASS_FROM, 'date-max': PASS_TO, 'dist-max': PASS_AU });
+  const d = JSON.parse(await get(`https://ssd-api.jpl.nasa.gov/cad.api?${q}`));
+  const out = (d.data ?? []).map((r) => Object.fromEntries(d.fields.map((f, i) => [f, r[i]])))
+    .map((o) => [Math.round(Number(o.jd) * 1e4) / 1e4, Number(Number(o.dist).toPrecision(4)), sigmaDays(o.t_sigma_f) >= 1 || Number(o.dist_max) > 1.5 * Number(o.dist_min) ? 1 : 0])
+    .sort((x, y) => x[0] - y[0]);
+  fs.writeFileSync(file, JSON.stringify(out));
+  await new Promise((res) => setTimeout(res, 300));
+  return out;
+}
+const passes = {};
+n = 0;
+for (const id of new Set(approaches.map((a) => a.id))) {
+  passes[id] = await passesOf(id);
+  if (++n % 25 === 0) console.log(`  passes: ${n}`);
+}
+
 const built = new Date().toISOString().slice(0, 10);
-fs.writeFileSync(OUT, JSON.stringify({ source: 'NASA/JPL SBDB Close-Approach Data API and Horizons (public domain), https://ssd.jpl.nasa.gov', note: 'r, vel: the asteroid seen from the Earth\'s centre at closest approach (ICRF, km, km/s); jd in TDB; au: nominal distance, auMin/auMax its 3-sigma range; h: absolute magnitude; km: diameter where measured', built, from: FROM, to: TO, approaches }) + '\n');
+fs.writeFileSync(OUT, JSON.stringify({ source: 'NASA/JPL SBDB Close-Approach Data API and Horizons (public domain), https://ssd.jpl.nasa.gov', note: 'r, vel: the asteroid seen from the Earth\'s centre at closest approach (ICRF, km, km/s); jd in TDB; au: nominal distance, auMin/auMax its 3-sigma range; h: absolute magnitude; km: diameter where measured; passes: every pass within 0.05 au from 1900 to 2200 per asteroid, [jd (TDB), au, 1 when uncertain]', built, from: FROM, to: TO, approaches, passes }) + '\n');
 fs.writeFileSync(CHECK, JSON.stringify({ note: 'JPL Horizons, geocentric ICRF km and km/s, TDB: for scripts/test/scope.mjs', built, objects: check }, null, 1) + '\n');
 checkFile();

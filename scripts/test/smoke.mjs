@@ -8658,8 +8658,18 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   const F = (fn, arg) => page.evaluate(fn, arg);
   const info = () => F(() => window.atlas.fill.info);
   await F(() => window.atlas.fill.start({ cat: 'countries', scope: 'r:Western Europe' }));
-  await page.waitForTimeout(2600);
-  const askFor = async (id) => { for (let k = 0; k < 12; k++) { const i = await info(); if (i.cur?.id === id) return true; await F(() => { const f = window.atlas.fill; f.answer(f.info.cur.id); f.next(); }); await page.waitForTimeout(150); } return false; };
+  await page.waitForFunction(() => window.atlas.fill.info.cur, null, { timeout: 30000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const askFor = async (id) => {
+    for (let k = 0; k < 12; k++) {
+      await page.waitForFunction(() => window.atlas.fill.info.cur, null, { timeout: 15000 }).catch(() => {});
+      const i = await info();
+      if (i.cur?.id === id) return true;
+      await F(() => { const f = window.atlas.fill; if (f.info.cur) { f.answer(f.info.cur.id); f.next(); } });
+      await page.waitForTimeout(150);
+    }
+    return false;
+  };
   // A point in Switzerland 18 px west of Liechtenstein's western edge, at its middle's height.
   const nearLie = () => F(() => {
     const app = window.atlas.app, v = app.renderer.view, r = app.renderer.canvasRect();
@@ -8710,6 +8720,72 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
     `the bar's ✕ puts it away (back to now); zoomed in and out again, it is back: "${back.date}"`);
   check(!errors.length, `the two fixes: no page errors${errors.length ? ': ' + errors.join(' | ') : ''}`);
   await ctx.close();
+}
+
+// 73. Asteroids round the Earth (v0.62.0), on a phone. Tonight's sky's list says each asteroid's other close passes
+// (within 7.5 million km, 1900 to 2200, from JPL): Apophis last passed on 14 April 1998 and comes back in April 2051;
+// one with no other close pass says nothing of the kind. In the space view round the Earth, at a moment near Apophis's
+// pass it is drawn on its way, named with how far it is; a tap shows its card (closest, size, speed, last and next
+// close passes, how many) and the card's "See the flyby" plays it. The bar's ☄️ lists the next ones from the moment
+// shown. In Spanish.
+{
+  const tz = { ...devices['Pixel 7'], locale: 'en-GB', timezoneId: 'Europe/Madrid' };
+  const sc = await open(tz, '#p=globe&l=political&c=-3.7,40.4,1.1&lang=en');
+  const p = sc.page;
+  const jd = Date.parse('2026-11-30T21:30:00Z') / 86400000 + 2440587.5;
+  await p.evaluate((jd) => window.atlas.tonight.open({ lon: -3.7, lat: 40.42, label: 'Madrid', jd }, { k: 'neo' }), jd);
+  await p.waitForFunction(() => document.querySelectorAll('[data-scope="neo-all"] [data-neo]').length > 0, null, { timeout: 20000 }).catch(() => {});
+  await p.click('[data-show="moon"]'); await p.waitForTimeout(400);
+  const lone = await p.evaluate(async () => {
+    const d = await (await fetch('data/sky/neo.json')).json();
+    const ids = new Set(d.approaches.map((a) => a.id));
+    return [...ids].filter((id) => d.passes[id].length === 0);
+  });
+  const rows = await p.evaluate(() => Object.fromEntries([...document.querySelectorAll('[data-scope="neo-all"] [data-neo]')].map((r) => [r.dataset.neo, r.querySelector('[data-neo-hist]')?.textContent ?? ''])));
+  await p.click('[data-show="all"]'); await p.waitForTimeout(400);
+  const allRows = await p.evaluate(() => Object.fromEntries([...document.querySelectorAll('[data-scope="neo-all"] [data-neo]')].map((r) => [r.dataset.neo, r.querySelector('[data-neo-hist]')?.textContent ?? null])));
+  const noHist = Object.keys(allRows).filter((id) => lone.includes(id));
+  check(/Last close pass: 14 Apr 1998, 3\.6 million km/.test(rows['99942']) && /Next close pass: 20 Apr 2051/.test(rows['99942']) && /It comes back: 8 close passes between 1900 and 2200/.test(rows['99942'])
+    && noHist.length >= 1 && noHist.every((id) => allRows[id] === null),
+    `Apophis: "${rows['99942']}"; ${noHist.length} listed with no other close pass, and no such line (${noHist.slice(0, 3).join(', ')})`);
+  await p.evaluate(() => window.atlas.shell.sheet.close());
+  // Round the Earth, half a day before Apophis's closest approach.
+  const at = await p.evaluate(async () => {
+    const a = window.atlas.around, d = await (await fetch('data/sky/neo.json')).json(), apo = d.approaches.find((x) => x.id === '99942');
+    a.pause(); a['sim'] = apo.jd - 69.184 / 86400 - 0.3; a.pause();
+    const v = window.atlas.app.renderer.view; v.flyTo({ zoom: 1.1 }, 1); window.atlas.app.renderer.requestRender();
+    return apo.jd;
+  });
+  await p.waitForTimeout(800);
+  for (let k = 0; k < 3; k++) { await p.evaluate(() => { const a = window.atlas.around, v = window.atlas.app.renderer.view; v.flyTo({ zoom: a.info.fitMoons }, 1); window.atlas.app.renderer.requestRender(); }); await p.waitForTimeout(800); }
+  await p.waitForFunction(() => window.atlas.around.info.neo.some((x) => x.id === '99942'), null, { timeout: 15000 }).catch(() => {});
+  const drawn = await p.evaluate(() => ({ neo: window.atlas.around.info.neo, world: window.atlas.around.info.world, btn: !document.querySelector('[data-around="neo"]')?.hidden }));
+  const ap = drawn.neo.find((x) => x.id === '99942');
+  if (ap) { const r = await p.evaluate(() => { const r = window.atlas.app.renderer.canvasRect(); return [r.left, r.top]; }); await p.touchscreen.tap(r[0] + ap.x, r[1] + ap.y); }
+  await p.waitForTimeout(700);
+  const card = await p.evaluate(() => ({ title: document.querySelector('.card-title')?.textContent ?? '', body: document.querySelector('.card-body')?.innerText.replace(/\n+/g, ' / ') ?? '' }));
+  check(drawn.world === 'earth' && drawn.btn && !!ap && card.title === 'Apophis' && /Closest/.test(card.body) && /Last close pass/.test(card.body) && /1998/.test(card.body) && /Next close pass/.test(card.body) && /2051/.test(card.body) && /Close passes, 1900 to 2200/.test(card.body),
+    `round the Earth half a day before: Apophis drawn at (${Math.round(ap?.x ?? 0)}, ${Math.round(ap?.y ?? 0)}); its card "${card.title}": ${card.body.slice(0, 160)}…`);
+  await p.evaluate(() => { const b = [...document.querySelectorAll('.card-body .card-actions button')].find((x) => /See the flyby/.test(x.textContent ?? '')); b?.click(); });
+  await p.waitForTimeout(1500);
+  const fly = await p.evaluate(() => window.atlas.around.info.flyby);
+  check(fly?.id === '99942', `the card's "See the flyby" plays it (${fly?.id}, ${Math.round(fly?.km ?? 0).toLocaleString('en')} km)`);
+  await p.click('[data-around="fly-end"]').catch(() => {});
+  await p.click('[data-around="neo"]'); await p.waitForTimeout(800);
+  const list = await p.evaluate(() => ({ ids: window.atlas.around.info.neoList, title: document.querySelector('.card-title')?.textContent ?? '', links: [...document.querySelectorAll('.card-body .card-actions button')].map((x) => x.textContent ?? '').filter((t) => t.startsWith('☄️')) }));
+  check(list.title === 'Asteroids passing close' && list.ids.length === 6 && list.links.length === 6 && list.links.every((t) => /^☄️ \S.* · .*\d{4} · /.test(t)),
+    `the bar's ☄️: ${list.ids.length} from the moment shown, "${list.links.slice(0, 2).join('" / "')}" …`);
+  check(!sc.errors.length, `asteroids round the Earth: no page errors${sc.errors.length ? ': ' + sc.errors.join(' | ') : ''}`);
+  await sc.ctx.close();
+  // In Spanish.
+  const es = await open({ ...tz, locale: 'es-MX' }, '#p=globe&l=political&c=-3.7,40.4,1.1&lang=es');
+  await es.page.evaluate((jd) => window.atlas.tonight.open({ lon: -3.7, lat: 40.42, label: 'Madrid', jd }, { k: 'neo' }), jd);
+  await es.page.waitForFunction(() => document.querySelectorAll('[data-scope="neo-all"] [data-neo]').length > 0, null, { timeout: 20000 }).catch(() => {});
+  await es.page.click('[data-show="moon"]'); await es.page.waitForTimeout(400);
+  const esH = await es.page.evaluate(() => document.querySelector('[data-neo="99942"] [data-neo-hist]')?.textContent ?? '');
+  check(/Último paso cercano: 14 abr 1998/.test(esH) && /Vuelve una y otra vez: 8 pasos cercanos/.test(esH), `en español: "${esH}"`);
+  check(!es.errors.length, `asteroids in Spanish: no page errors${es.errors.length ? ': ' + es.errors.join(' | ') : ''}`);
+  await es.ctx.close();
 }
 
 await browser.close();

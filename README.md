@@ -253,6 +253,15 @@ A backup made as Atlas Globe still opens.
   system's play bar has a ✕: back to now, and the bar is put away until the neighbourhood next comes into view (zoomed
   in and out again, or another world). Paused on one world and then looking at another, its orbit line stayed (on
   the Sun, "Mars round the Sun"): it is worked out again for each world.
+- **Asteroids round the Earth and their other passes (v0.62.0):** zoomed out round the Earth, every asteroid of the list
+  within its days either side of closest approach at the moment shown is drawn on its way, its path dashed, named with
+  how far it is; a tap shows its card (how far now, its closest approach, size, speed, and its other close passes), and
+  the card plays its flyby. The play bar's ☄️ Asteroids lists the next ones from the moment shown, a tap for a flyby,
+  and opens Tonight's sky's page of all of them. Each asteroid's other close passes (within 7.5 million km, 19.5 times
+  the Moon's distance) from 1900 to 2200 come from JPL: the last one and the next one, each only when there is one
+  ("about" when JPL's moment or distance for it is uncertain), and how many there are when it comes back again and
+  again. Apophis last came this close on 14 April 1998 and comes back on 20 April 2051; 73 of the 248 asteroids never
+  come this close otherwise, and say nothing of the kind.
 - **Add-ons: anyone's content in Mundora (v0.58.0, Settings → Add-ons):**
   - **What they are.** An add-on is a content pack: one JSON file, or a zip of `addon.json` with its pictures and sounds. Anyone can make one, by hand or with an AI assistant, and share it as a file or a link (`#addon=<address>`). Everything a pack adds is marked **Custom**.
   - **Installing.** The app checks a pack before installing it and lists each problem with its place in the file. It shows what the pack adds and the websites its media come from. Packs are kept on the device (IndexedDB) and can be turned off, shared, updated from their address, or removed; achievements are kept after removal.
@@ -1323,8 +1332,9 @@ cards are written from Wikipedia, NASA, ESA, ESO and the papers listed in each, 
 `public/data/sky/SOURCES.md`). The telescope companion's deep-sky objects come from OpenNGC (Mattia Verga, CC BY-SA
 4.0), its fainter stars from d3-celestial, its double stars from the Washington Double Star Catalog with observers'
 notes, its meteor showers from the International Meteor Organization's calendar, and its eclipses and other events
-are worked out with astronomy-engine (Don Cross, MIT). The asteroids passing close come from NASA JPL's Small-Body
-Database Close-Approach Data and Horizons (public domain, `scripts/data/sky/build-neo.mjs`); the light pollution map
+are worked out with astronomy-engine (Don Cross, MIT). The asteroids passing close, and each one's other close passes
+from 1900 to 2200, come from NASA JPL's Small-Body Database Close-Approach Data and Horizons (public domain,
+`scripts/data/sky/build-neo.mjs`); the light pollution map
 is worked out from GeoNames' towns and Natural Earth's countries (`scripts/data/rasters/build_lightpollution.py`).
 The samples for "Your data" are Our World in Data's life expectancy (CC BY 4.0) and tables made from the app's own
 cities and World Heritage list (`scripts/data/samples/`, `public/data/samples/SOURCES.md`).
