@@ -8658,8 +8658,18 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   const F = (fn, arg) => page.evaluate(fn, arg);
   const info = () => F(() => window.atlas.fill.info);
   await F(() => window.atlas.fill.start({ cat: 'countries', scope: 'r:Western Europe' }));
-  await page.waitForTimeout(2600);
-  const askFor = async (id) => { for (let k = 0; k < 12; k++) { const i = await info(); if (i.cur?.id === id) return true; await F(() => { const f = window.atlas.fill; f.answer(f.info.cur.id); f.next(); }); await page.waitForTimeout(150); } return false; };
+  await page.waitForFunction(() => window.atlas.fill.info.cur, null, { timeout: 30000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const askFor = async (id) => {
+    for (let k = 0; k < 12; k++) {
+      await page.waitForFunction(() => window.atlas.fill.info.cur, null, { timeout: 15000 }).catch(() => {});
+      const i = await info();
+      if (i.cur?.id === id) return true;
+      await F(() => { const f = window.atlas.fill; if (f.info.cur) { f.answer(f.info.cur.id); f.next(); } });
+      await page.waitForTimeout(150);
+    }
+    return false;
+  };
   // A point in Switzerland 18 px west of Liechtenstein's western edge, at its middle's height.
   const nearLie = () => F(() => {
     const app = window.atlas.app, v = app.renderer.view, r = app.renderer.canvasRect();
