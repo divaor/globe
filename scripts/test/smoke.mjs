@@ -8648,6 +8648,70 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await es.ctx.close();
 }
 
+// 72. Two fixes from the phone (v0.61.1). Fill the map's countries of Western Europe on a phone: a tap in Switzerland
+// 18 px from Liechtenstein is Switzerland (it was Liechtenstein: a tiny country won within 26 px even on a bigger one),
+// and a tap on Liechtenstein is still Liechtenstein. The solar system's bar: played on from Mars and paused, then on the
+// Sun it no longer says "Mars round the Sun"; its ✕ goes back to now and puts the bar away, and it comes back the next
+// time the neighbourhood comes into view.
+{
+  const { page, errors, ctx } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=8,47,1.4&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const info = () => F(() => window.atlas.fill.info);
+  await F(() => window.atlas.fill.start({ cat: 'countries', scope: 'r:Western Europe' }));
+  await page.waitForTimeout(2600);
+  const askFor = async (id) => { for (let k = 0; k < 12; k++) { const i = await info(); if (i.cur?.id === id) return true; await F(() => { const f = window.atlas.fill; f.answer(f.info.cur.id); f.next(); }); await page.waitForTimeout(150); } return false; };
+  // A point in Switzerland 18 px west of Liechtenstein's western edge, at its middle's height.
+  const nearLie = () => F(() => {
+    const app = window.atlas.app, v = app.renderer.view, r = app.renderer.canvasRect();
+    const geom = app.data.best('50m').byId.get('LIE').feature.geometry;
+    const ring = geom.type === 'Polygon' ? geom.coordinates[0] : geom.coordinates[0][0];
+    const ps = ring.map((q) => v.project(q[0], q[1])).filter(Boolean);
+    const x = Math.min(...ps.map((p) => p[0])) - 18, y = ps.reduce((t, p) => t + p[1], 0) / ps.length;
+    const g = v.invert(x, y), m = app.data.meta.LIE, c = v.project(m.lx, m.ly);
+    return { x: r.left + x, y: r.top + y, under: g ? app.renderer.countryAt(g[0], g[1]) : null, lie: c && [r.left + c[0], r.top + c[1]] };
+  });
+  const askedChe = await askFor('CHE');
+  const pt = await nearLie();
+  await page.touchscreen.tap(pt.x, pt.y);
+  await page.waitForTimeout(400);
+  const che = await info();
+  const askedLie = await askFor('LIE');
+  const pt2 = await nearLie();
+  await page.touchscreen.tap(pt2.lie[0], pt2.lie[1]);
+  await page.waitForTimeout(400);
+  const lie = await info();
+  check(askedChe && pt.under === 'CHE' && che.ans?.id === 'CHE' && che.ans.ok && askedLie && lie.ans?.id === 'LIE' && lie.ans.ok,
+    `a tap in Switzerland 18 px from Liechtenstein is ${che.ans?.id ?? '—'}; a tap on Liechtenstein is ${lie.ans?.id ?? '—'}`);
+  await F(() => window.atlas.fill.stop());
+  await F(() => window.atlas.shell.sheet.close());
+  // The solar system's bar.
+  const fit = async () => { for (let k = 0; k < 2; k++) { await F(() => { const a = window.atlas.around, v = window.atlas.app.renderer.view; v.flyTo({ zoom: a.info.fitMoons }, 1); window.atlas.app.renderer.requestRender(); }); await page.waitForTimeout(700); } };
+  const bar = () => F(() => ({ hidden: document.querySelector('[data-around="bar"]')?.hidden, closed: window.atlas.around.info.closed, world: window.atlas.around.info.world, date: document.querySelector('[data-around="date"]')?.textContent ?? '',
+    orbit: document.querySelector('[data-around="orbit"]:not([hidden])')?.innerText.replace(/\n/g, ' / ') ?? '', playing: window.atlas.around.info.playing }));
+  await F(() => window.atlas.space.enter('mars'));
+  await page.waitForFunction(() => window.atlas.space.surface.id === 'mars', null, { timeout: 20000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  await fit();
+  await F(() => window.atlas.around.play(2)); await page.waitForTimeout(1500); await F(() => window.atlas.around.pause()); await page.waitForTimeout(300);
+  const onMars = await bar();
+  await F(() => window.atlas.space.enter('sun'));
+  await page.waitForFunction(() => window.atlas.space.surface.id === 'sun' && window.atlas.around.info.world === 'sun', null, { timeout: 20000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  await fit();
+  const onSun = await bar();
+  check(/^Mars round the Sun: \d+%/.test(onMars.orbit) && !onMars.hidden && onSun.world === 'sun' && !onSun.hidden && onSun.orbit === '' && onSun.date === onMars.date,
+    `paused on Mars: "${onMars.orbit.slice(0, 40)}…"; then on the Sun at the same moment (${onSun.date}): no orbit line`);
+  await page.tap('[data-around="close"]'); await page.waitForTimeout(400);
+  const closed = await bar();
+  await F(() => { const v = window.atlas.app.renderer.view; v.flyTo({ zoom: 1.4 }, 1); window.atlas.app.renderer.requestRender(); }); await page.waitForTimeout(900);
+  await fit();
+  const back = await bar();
+  check(closed.hidden && closed.closed && !closed.playing && back.closed === false && !back.hidden && back.date === 'Now',
+    `the bar's ✕ puts it away (back to now); zoomed in and out again, it is back: "${back.date}"`);
+  check(!errors.length, `the two fixes: no page errors${errors.length ? ': ' + errors.join(' | ') : ''}`);
+  await ctx.close();
+}
+
 await browser.close();
 console.log(failures.length ? `\n${failures.length} check(s) failed` : '\nall checks passed');
 process.exit(failures.length ? 1 : 0);

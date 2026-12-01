@@ -114,6 +114,8 @@ export class Around {
     held: 0,
     /** A flyby shown (v0.61.0): which, how far it is now (km), and where it and its closest point are on the screen. */
     flyby: null as null | { id: string; km: number; x: number; y: number; ca: { x: number; y: number } | null; on: boolean },
+    /** The bar closed with its ✕ (v0.61.1), until the neighbourhood next comes into view, time plays or a lock is set. */
+    closed: false,
   };
 
   // ---- time (v0.51.0): now, or a moment of its own while playing or paused --------------------------------------
@@ -276,6 +278,7 @@ export class Around {
     if (id === 'sun' && lock !== 'free') lock = 'follow';
     if (id !== 'sun' && lock === 'follow') lock = 'ride';
     if (!id || view.current.kind !== 'globe') lock = 'free';
+    if (lock !== 'free') this.info.closed = false;
     this.lock = lock;
     if (lock === 'follow') this.target = target && PLANETS.includes(target) ? target : this.target ?? 'earth';
     this.set = null;
@@ -407,6 +410,7 @@ export class Around {
     this.info.held++;
   }
   play(speed = this.speed) {
+    this.info.closed = false;
     this.speed = Math.max(0, Math.min(SPEEDS.length - 1, speed));
     if (this.sim == null) this.sim = julian(new Date());
     this.playing = true;
@@ -423,6 +427,15 @@ export class Around {
   quiet() { this.hinted = true; }
   turn(deg: number) { if (this.lock !== 'free') { this.az = wrap(this.az + deg); this.app.renderer.requestRender(); } }
   dateText(): string { return this.dateEl?.textContent ?? ''; }
+
+  /** The bar's ✕ (v0.61.1): back to now, no flyby, and the bar out of the way until the neighbourhood next comes into
+   *  view (zoomed in and out again, or another world), time plays or a lock is set. */
+  closeBar() {
+    this.endFlyby();
+    this.now();
+    this.info.closed = true;
+    this.syncUi();
+  }
 
   /** Back to now, live. */
   now() {
@@ -506,7 +519,7 @@ export class Around {
       this.orbits(ctx, g, true);
       this.members(ctx, g, true);
       ctx.restore();
-      if (!this.wasOn) { this.wasOn = true; this.hint(); }
+      if (!this.wasOn) { this.wasOn = true; this.info.closed = false; this.hint(); }
     }
     this.info.frames++;
   }
@@ -1075,12 +1088,14 @@ export class Around {
     this.speedBtn.addEventListener('click', () => { this.speed = (this.speed + 1) % SPEEDS.length; if (!this.playing) this.play(); else this.renderUi(); });
     this.nowBtn = h('button', { type: 'button', class: 'chip around-now', 'data-around': 'now' }, icon(RotateCcw, 14), h('span', null, L('Now', 'Ahora'))) as HTMLButtonElement;
     this.nowBtn.addEventListener('click', () => this.now());
+    const closeBtn = h('button', { type: 'button', class: 'icon-btn sm around-close', 'data-around': 'close', 'aria-label': L('Close', 'Cerrar'), title: L('Close', 'Cerrar') }, icon(X, 16));
+    closeBtn.addEventListener('click', () => this.closeBar());
     this.orbitEl = h('div', { class: 'around-orbit', hidden: true, 'data-around': 'orbit', 'aria-live': 'off' });
     this.flyText = h('span', { class: 'around-fly-text' });
     const flyEnd = h('button', { type: 'button', class: 'icon-btn sm', 'data-around': 'fly-end', 'aria-label': L('Close', 'Cerrar') }, icon(X, 14));
     flyEnd.addEventListener('click', () => this.endFlyby());
     this.flyEl = h('div', { class: 'around-fly', hidden: true, 'data-around': 'fly' }, h('span', null, '☄️'), this.flyText, flyEnd);
-    this.bar = h('div', { class: 'around-bar glass', hidden: true, 'data-around': 'bar' }, this.playBtn, h('div', { class: 'around-mid' }, this.dateEl, this.speedBtn), this.nowBtn, this.orbitEl, this.flyEl);
+    this.bar = h('div', { class: 'around-bar glass', hidden: true, 'data-around': 'bar' }, this.playBtn, h('div', { class: 'around-mid' }, this.dateEl, this.speedBtn), this.nowBtn, closeBtn, this.orbitEl, this.flyEl);
     root.append(this.menu, this.bar);
     this.renderUi();
   }
@@ -1123,15 +1138,23 @@ export class Around {
   }
   private closeMenu() { this.menu.hidden = true; this.lockBtn.setAttribute('aria-expanded', 'false'); }
 
-  /** Shows the button and the bar while the neighbourhood shows (or while locked or playing). */
+  /** Shows the button and the bar while the neighbourhood shows (or while locked or playing); the bar not once closed
+   *  (v0.61.1). On another world the orbit's line is worked out again (v0.61.1: paused on Mars, then on the Sun, it
+   *  still said "Mars round the Sun"). */
   private syncUi() {
-    const show = !!this.world() && this.app.renderer.view.current.kind === 'globe' && (this.alpha > 0 || this.lock !== 'free' || this.playing);
-    if (show === this.shown) return;
-    this.shown = show;
-    this.lockBtn.hidden = !show;
-    this.bar.hidden = !show;
-    if (!show) this.closeMenu();
+    const id = this.world();
+    const show = !!id && this.app.renderer.view.current.kind === 'globe' && (this.alpha > 0 || this.lock !== 'free' || this.playing);
+    if (show !== this.shown) {
+      this.shown = show;
+      this.lockBtn.hidden = !show;
+      if (!show) this.closeMenu();
+    }
+    const bar = show && !this.info.closed;
+    if (bar !== this.barShown) { this.barShown = bar; this.bar.hidden = !bar; }
+    if ((id ?? '') !== this.barWorld) { this.barWorld = id ?? ''; this.lastOrbit = ''; this.renderOrbit(); }
   }
+  private barShown = false;
+  private barWorld = '';
 
   private renderUi() {
     if (!this.playBtn) return;

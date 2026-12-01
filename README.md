@@ -247,6 +247,12 @@ A backup made as Atlas Globe still opens.
     the stars from your place with the times along it and where it is now. The close ones are also among the coming
     events. Worked out on the device from each asteroid's place and speed at closest approach (Kepler's problem round
     the Earth, checked against JPL Horizons within 0.3% three days either side).
+- **v0.61.1 (two fixes from the phone test):** a tap in Switzerland near Liechtenstein was taken as Liechtenstein in
+  Master the world and Fill the map: a tiny country won any tap within 26 px of it, even on a bigger one. On a bigger
+  country a tiny one now wins only within 12 px (Fill the map rings them 9 px wide); in the sea, still 26. The solar
+  system's play bar has a ✕: back to now, and the bar is put away until the neighbourhood next comes into view (zoomed
+  in and out again, or another world). Paused on one world and then looking at another, its orbit line stayed (on
+  the Sun, "Mars round the Sun"): it is worked out again for each world.
 - **Add-ons: anyone's content in Mundora (v0.58.0, Settings → Add-ons):**
   - **What they are.** An add-on is a content pack: one JSON file, or a zip of `addon.json` with its pictures and sounds. Anyone can make one, by hand or with an AI assistant, and share it as a file or a link (`#addon=<address>`). Everything a pack adds is marked **Custom**.
   - **Installing.** The app checks a pack before installing it and lists each problem with its place in the file. It shows what the pack adds and the websites its media come from. Packs are kept on the device (IndexedDB) and can be turned off, shared, updated from their address, or removed; achievements are kept after removal.

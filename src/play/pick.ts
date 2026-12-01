@@ -1,12 +1,16 @@
 // Which country a tap means in a game where countries are tapped (Fill the map, Master the world's countries).
 // A tiny country is hard to hit: Vatican City sits inside Rome, and Tonga or Kiribati are a few islands spread over
 // the ocean. So a tiny country of the game wins when the tap is near it (its middle or any of its islands); then the
-// country under the tap; then, for a tap in the sea, the nearest country of the game within reach.
+// country under the tap; then, for a tap in the sea, the nearest country of the game within reach. On a bigger
+// country "near" is much nearer (v0.61.1): a tap in eastern Switzerland is Switzerland, not Liechtenstein beside it.
 import { geoArea } from 'd3-geo';
 import type { App } from '../app/app';
 
 /** Within this many pixels of a tiny country, or of a coast, a tap is meant for it. */
 const NEAR = 26;
+/** On a bigger country of the game, a tap is meant for a tiny one only this close to it (Fill the map rings them 9 px
+ *  wide), so the bigger country around or beside it can still be tapped. */
+const NEAR_ON_LAND = 12;
 const tinyCache = new Map<string, boolean>();
 
 /** A country too small to tap easily at most zooms: under ~1.2° across, or under 3,500 km² of land (islands). */
@@ -67,8 +71,10 @@ export function pickCountry(app: App, g: [number, number], ids: Iterable<string>
   const view = app.renderer.view;
   const tp = view.project(g[0], g[1]);
   const list = [...ids];
+  const under = app.renderer.countryAt(g[0], g[1]);
+  const onBig = !!under && list.includes(under) && !isTiny(app, under);
   if (tp) {
-    let best: string | null = null, bd = NEAR;
+    let best: string | null = null, bd = onBig ? NEAR_ON_LAND : NEAR;
     for (const id of list) {
       if (!isTiny(app, id) || !tiny(id)) continue;
       const d = screenDist(app, id, tp);
@@ -76,7 +82,6 @@ export function pickCountry(app: App, g: [number, number], ids: Iterable<string>
     }
     if (best) return best;
   }
-  const under = app.renderer.countryAt(g[0], g[1]);
   if (under && list.includes(under)) return under;
   if (tp) {
     // A tap in the sea (or on a country not in the game): the game's country whose coast is nearest, within reach.
