@@ -1,6 +1,6 @@
 {
  "about": "The app's texts, by their English (scripts/i18n/extract.mjs). A language file, public/data/i18n/<lang>.json, maps each \"en\" (or \"key\", for a text with a context: the same English with another meaning) to its translation; \"es\" is the Spanish, for reference.",
- "count": 5611,
+ "count": 5626,
  "messages": [
   {
    "en": " (below sea level)",
@@ -135,7 +135,7 @@
    "es": "1 día/s",
    "where": [
     "src/sky/sky.ts:27",
-    "src/space/around.ts:54",
+    "src/space/around.ts:60",
     "src/space/orrery.ts:38"
    ]
   },
@@ -143,7 +143,7 @@
    "en": "1 full orbit since today",
    "es": "1 vuelta completa desde hoy",
    "where": [
-    "src/space/around.ts:1217"
+    "src/space/around.ts:1315"
    ]
   },
   {
@@ -151,7 +151,7 @@
    "es": "1 hora/s",
    "where": [
     "src/sky/sky.ts:26",
-    "src/space/around.ts:53"
+    "src/space/around.ts:59"
    ]
   },
   {
@@ -165,7 +165,7 @@
    "en": "1 month/s",
    "es": "1 mes/s",
    "where": [
-    "src/space/around.ts:56",
+    "src/space/around.ts:62",
     "src/space/orrery.ts:40"
    ]
   },
@@ -173,7 +173,7 @@
    "en": "1 week/s",
    "es": "1 semana/s",
    "where": [
-    "src/space/around.ts:55",
+    "src/space/around.ts:61",
     "src/space/orrery.ts:39"
    ]
   },
@@ -188,7 +188,7 @@
    "en": "1 year/s",
    "es": "1 año/s",
    "where": [
-    "src/space/around.ts:57",
+    "src/space/around.ts:63",
     "src/space/orrery.ts:41"
    ]
   },
@@ -231,7 +231,7 @@
    "en": "10 years/s",
    "es": "10 años/s",
    "where": [
-    "src/space/around.ts:58",
+    "src/space/around.ts:64",
     "src/space/orrery.ts:42"
    ]
   },
@@ -697,6 +697,13 @@
    ]
   },
   {
+   "en": "A close pass is one within 7.5 million km (19.5 times the Moon’s distance). None of these passes can hit the Earth.",
+   "es": "Un paso cercano es uno a menos de 7,5 millones de km (19,5 veces la distancia a la Luna). Ninguno de estos pasos puede chocar con la Tierra.",
+   "where": [
+    "src/space/around.ts:282"
+   ]
+  },
+  {
    "en": "A coast redwood found in 2006 in California’s Redwood National Park is the tallest known living tree, about 116 m. Where it stands is kept secret, and since 2022 going there can bring a fine.",
    "es": "Una secuoya roja hallada en 2006 en el Parque Nacional Redwood, en California, es el árbol vivo más alto que se conoce: unos 116 m. Dónde está se mantiene en secreto y, desde 2022, ir allí puede costar una multa.",
    "where": [
@@ -1159,7 +1166,7 @@
    "en": "A new region to fill in today",
    "es": "Una nueva región para colorear hoy",
    "where": [
-    "src/features.ts:185"
+    "src/features.ts:187"
    ]
   },
   {
@@ -2046,8 +2053,8 @@
    "es": "Complementos",
    "where": [
     "src/addons/panel.ts:68",
-    "src/features.ts:252",
-    "src/features.ts:253",
+    "src/features.ts:254",
+    "src/features.ts:255",
     "src/ui/filters.ts:17"
    ]
   },
@@ -2339,7 +2346,7 @@
     "src/layers/packs/green.ts:385",
     "src/layers/packs/wild.ts:180",
     "src/layers/packs/wild.ts:284",
-    "src/sky/scope-neoview.ts:115"
+    "src/sky/scope-neoview.ts:99"
    ]
   },
   {
@@ -2368,7 +2375,9 @@
    "en": "All asteroids passing close",
    "es": "Todos los asteroides que pasan cerca",
    "where": [
-    "src/sky/tonight.ts:286"
+    "src/sky/tonight.ts:286",
+    "src/space/around.ts:280",
+    "src/space/around.ts:294"
    ]
   },
   {
@@ -2445,7 +2454,7 @@
    "en": "All of time since the Big Bang in one year: where today falls",
    "es": "Todo el tiempo desde el Big Bang en un año: dónde cae hoy",
    "where": [
-    "src/features.ts:229"
+    "src/features.ts:231"
    ]
   },
   {
@@ -3544,6 +3553,13 @@
    ]
   },
   {
+   "en": "Asteroid passing close",
+   "es": "Asteroide que pasa cerca",
+   "where": [
+    "src/space/around.ts:281"
+   ]
+  },
+  {
    "en": "Asteroid {0} passes the Earth",
    "es": "El asteroide {0} pasa junto a la Tierra",
    "where": [
@@ -3551,18 +3567,27 @@
    ]
   },
   {
+   "en": "Asteroids",
+   "es": "Asteroides",
+   "where": [
+    "src/space/around.ts:1187"
+   ]
+  },
+  {
    "en": "Asteroids passing close",
    "es": "Asteroides que pasan cerca",
    "where": [
     "src/sky/tonight.ts:288",
-    "src/sky/tonight.ts:305"
+    "src/sky/tonight.ts:305",
+    "src/space/around.ts:296",
+    "src/space/around.ts:1187"
    ]
   },
   {
    "en": "Asteroids passing near the Earth until 2032, from NASA JPL: the closer ones of every size, the bigger ones farther out. Seen from {0}, worked out on your device. None of these passes can hit the Earth.",
    "es": "Asteroides que pasan cerca de la Tierra hasta 2032, según el JPL de la NASA: los más cercanos de todos los tamaños y los más grandes también más lejos. Vistos desde {0}, calculado en tu dispositivo. Ninguno de estos pasos puede chocar con la Tierra.",
    "where": [
-    "src/sky/scope-neoview.ts:125"
+    "src/sky/scope-neoview.ts:109"
    ]
   },
   {
@@ -3746,6 +3771,13 @@
    "es": "En los primeros Juegos modernos, el aguador griego Spiridon Louis ganó el primer maratón olímpico entre ovaciones.",
    "where": [
     "src/learn/tours.ts:505"
+   ]
+  },
+  {
+   "en": "At the moment shown",
+   "es": "En el momento mostrado",
+   "where": [
+    "src/space/around.ts:269"
    ]
   },
   {
@@ -5242,7 +5274,7 @@
    "en": "By eye from a dark place",
    "es": "A simple vista desde un lugar oscuro",
    "where": [
-    "src/sky/scope-neoview.ts:58"
+    "src/sky/scope-neoview.ts:41"
    ]
   },
   {
@@ -6019,8 +6051,8 @@
     "src/app/i18n.ts:81",
     "src/guide/guide.ts:353",
     "src/guide/guide.ts:353",
-    "src/space/around.ts:1091",
-    "src/space/around.ts:1091"
+    "src/space/around.ts:1189",
+    "src/space/around.ts:1189"
    ]
   },
   {
@@ -6028,6 +6060,13 @@
    "es": "Cerrar y volver a la lista",
    "where": [
     "src/modes/stories.ts:1663"
+   ]
+  },
+  {
+   "en": "Close passes, 1900 to 2200",
+   "es": "Pasos cercanos, de 1900 a 2200",
+   "where": [
+    "src/space/around.ts:277"
    ]
   },
   {
@@ -6077,7 +6116,14 @@
    "en": "Closer than the Moon",
    "es": "Más cerca que la Luna",
    "where": [
-    "src/sky/scope-neoview.ts:115"
+    "src/sky/scope-neoview.ts:99"
+   ]
+  },
+  {
+   "en": "Closest",
+   "es": "Lo más cerca",
+   "where": [
+    "src/space/around.ts:270"
    ]
   },
   {
@@ -6091,7 +6137,7 @@
    "en": "Closest: {0} km",
    "es": "Lo más cerca: {0} km",
    "where": [
-    "src/space/around.ts:184"
+    "src/space/around.ts:191"
    ]
   },
   {
@@ -6232,7 +6278,7 @@
    "en": "Colour in the world, country by country",
    "es": "Colorea el mundo, país por país",
    "where": [
-    "src/features.ts:120"
+    "src/features.ts:122"
    ]
   },
   {
@@ -6719,8 +6765,9 @@
    "en": "Couldn’t load the asteroids.",
    "es": "No se pudieron cargar los asteroides.",
    "where": [
-    "src/sky/scope-neoview.ts:92",
-    "src/sky/scope-neoview.ts:123"
+    "src/sky/scope-neoview.ts:76",
+    "src/sky/scope-neoview.ts:107",
+    "src/space/around.ts:289"
    ]
   },
   {
@@ -6833,8 +6880,8 @@
    "en": "Country of the day",
    "es": "País del día",
    "where": [
-    "src/features.ts:149",
-    "src/features.ts:188",
+    "src/features.ts:151",
+    "src/features.ts:190",
     "src/fill/states.ts:313",
     "src/fill/states.ts:553"
    ]
@@ -7223,8 +7270,8 @@
    "en": "Daily challenge",
    "es": "Reto del día",
    "where": [
-    "src/features.ts:173",
     "src/features.ts:175",
+    "src/features.ts:177",
     "src/learn/learn.ts:475",
     "src/learn/learn.ts:498",
     "src/learn/learn.ts:500"
@@ -7426,7 +7473,7 @@
    "en": "Day {0} of {1} since today · {2} to go",
    "es": "Día {0} de {1} desde hoy · faltan {2}",
    "where": [
-    "src/space/around.ts:1215"
+    "src/space/around.ts:1313"
    ]
   },
   {
@@ -8628,7 +8675,7 @@
    "en": "Eight questions, the same for everyone today",
    "es": "Ocho preguntas, las mismas para todos hoy",
    "where": [
-    "src/features.ts:175",
+    "src/features.ts:177",
     "src/learn/learn.ts:478",
     "src/learn/learn.ts:499"
    ]
@@ -9705,7 +9752,7 @@
    "es": "Llena el mapa",
    "where": [
     "src/addons/panel.ts:218",
-    "src/features.ts:120",
+    "src/features.ts:122",
     "src/fill/fill.ts:130",
     "src/fill/fill.ts:744",
     "src/fill/fill.ts:887"
@@ -9724,7 +9771,7 @@
    "en": "Fill the map: the region of the day",
    "es": "Llena el mapa: la región del día",
    "where": [
-    "src/features.ts:185"
+    "src/features.ts:187"
    ]
   },
   {
@@ -9753,7 +9800,7 @@
    "en": "Fill the states: the country of the day",
    "es": "Llena los estados: el país del día",
    "where": [
-    "src/features.ts:190"
+    "src/features.ts:192"
    ]
   },
   {
@@ -10244,14 +10291,14 @@
    "en": "Follow the Earth",
    "es": "Seguir a la Tierra",
    "where": [
-    "src/space/around.ts:1125"
+    "src/space/around.ts:1223"
    ]
   },
   {
    "en": "Follow the Sun",
    "es": "Seguir al Sol",
    "where": [
-    "src/space/around.ts:1126"
+    "src/space/around.ts:1224"
    ]
   },
   {
@@ -10273,7 +10320,7 @@
    "en": "Follow {0}",
    "es": "Seguir a {0}",
    "where": [
-    "src/space/around.ts:1125"
+    "src/space/around.ts:1223"
    ]
   },
   {
@@ -10699,7 +10746,7 @@
    "en": "From the Sun, follow:",
    "es": "Desde el Sol, seguir a:",
    "where": [
-    "src/space/around.ts:1116"
+    "src/space/around.ts:1214"
    ]
   },
   {
@@ -13359,7 +13406,7 @@
    "en": "In {0} days: {1} of {2}",
    "es": "En días de {0}: {1} de {2}",
    "where": [
-    "src/space/around.ts:1216"
+    "src/space/around.ts:1314"
    ]
   },
   {
@@ -13742,6 +13789,13 @@
    "es": "Vino de: {0}.",
    "where": [
     "src/learn/learn.ts:1935"
+   ]
+  },
+  {
+   "en": "It comes back: {0} close passes between 1900 and 2200",
+   "es": "Vuelve una y otra vez: {0} pasos cercanos entre 1900 y 2200",
+   "where": [
+    "src/sky/neo-words.ts:70"
    ]
   },
   {
@@ -14387,14 +14441,14 @@
    "en": "Keep zooming out to see the moons on their real orbits; tap one to go there.",
    "es": "Sigue alejándote para ver las lunas en sus órbitas reales; toca una para ir allí.",
    "where": [
-    "src/space/around.ts:533"
+    "src/space/around.ts:627"
    ]
   },
   {
    "en": "Keep zooming out to see the planets on their real orbits; tap one to go there.",
    "es": "Sigue alejándote para ver los planetas en sus órbitas reales; toca uno para ir allí.",
    "where": [
-    "src/space/around.ts:532"
+    "src/space/around.ts:626"
    ]
   },
   {
@@ -14795,6 +14849,20 @@
    ]
   },
   {
+   "en": "Last close pass",
+   "es": "Último paso cercano",
+   "where": [
+    "src/space/around.ts:275"
+   ]
+  },
+  {
+   "en": "Last close pass: {0}",
+   "es": "Último paso cercano: {0}",
+   "where": [
+    "src/sky/neo-words.ts:68"
+   ]
+  },
+  {
    "en": "Last erupted 1500–1899",
    "es": "Última erupción 1500–1899",
    "where": [
@@ -14998,7 +15066,7 @@
    "en": "Legacy of the day",
    "es": "Legado del día",
    "where": [
-    "src/features.ts:237"
+    "src/features.ts:239"
    ]
   },
   {
@@ -15532,8 +15600,8 @@
     "src/addons/panel.ts:211",
     "src/guide/guide.ts:452",
     "src/sky/scope-guide.ts:49",
-    "src/sky/scope-neoview.ts:85",
-    "src/sky/scope-neoview.ts:100"
+    "src/sky/scope-neoview.ts:69",
+    "src/sky/scope-neoview.ts:84"
    ]
   },
   {
@@ -15563,15 +15631,15 @@
    "en": "Lock the view",
    "es": "Fijar la vista",
    "where": [
-    "src/space/around.ts:1077",
-    "src/space/around.ts:1077"
+    "src/space/around.ts:1173",
+    "src/space/around.ts:1173"
    ]
   },
   {
    "en": "Lock to the orbit",
    "es": "Fijar a la órbita",
    "where": [
-    "src/space/around.ts:1124"
+    "src/space/around.ts:1222"
    ]
   },
   {
@@ -16184,8 +16252,8 @@
    "en": "Map games",
    "es": "Juegos en el mapa",
    "where": [
-    "src/features.ts:198",
     "src/features.ts:200",
+    "src/features.ts:202",
     "src/learn/progress.ts:377",
     "src/play/hop.ts:88",
     "src/play/menu.ts:82"
@@ -16405,8 +16473,8 @@
    "es": "Domina el mundo",
    "where": [
     "src/addons/panel.ts:219",
-    "src/features.ts:135",
-    "src/features.ts:138",
+    "src/features.ts:137",
+    "src/features.ts:140",
     "src/fill/fill.ts:822",
     "src/learn/learn.ts:486"
    ]
@@ -18239,7 +18307,7 @@
    "en": "New achievement",
    "es": "Nuevo logro",
    "where": [
-    "src/features.ts:251"
+    "src/features.ts:253"
    ]
   },
   {
@@ -18317,6 +18385,20 @@
     "src/deeptime/deeptime.ts:1143",
     "src/fill/fill.ts:517",
     "src/fill/states.ts:327"
+   ]
+  },
+  {
+   "en": "Next close pass",
+   "es": "Próximo paso cercano",
+   "where": [
+    "src/space/around.ts:276"
+   ]
+  },
+  {
+   "en": "Next close pass: {0}",
+   "es": "Próximo paso cercano: {0}",
+   "where": [
+    "src/sky/neo-words.ts:69"
    ]
   },
   {
@@ -18771,7 +18853,7 @@
    "en": "None bright enough to see from here before 2033.",
    "es": "Ninguno lo bastante brillante para verlo desde aquí antes de 2033.",
    "where": [
-    "src/sky/scope-neoview.ts:111"
+    "src/sky/scope-neoview.ts:95"
    ]
   },
   {
@@ -18792,8 +18874,8 @@
    "en": "None in the list from now on.",
    "es": "Ninguno en la lista a partir de ahora.",
    "where": [
-    "src/sky/scope-neoview.ts:90",
-    "src/sky/scope-neoview.ts:111"
+    "src/sky/scope-neoview.ts:74",
+    "src/sky/scope-neoview.ts:95"
    ]
   },
   {
@@ -19072,7 +19154,7 @@
    "en": "Not up in the dark from here.",
    "es": "No está sobre el horizonte de noche desde aquí.",
    "where": [
-    "src/sky/scope-neoview.ts:55"
+    "src/sky/scope-neoview.ts:38"
    ]
   },
   {
@@ -19255,7 +19337,7 @@
     "src/sky/sky.ts:712",
     "src/sky/tonight.ts:359",
     "src/sky/tonight.ts:550",
-    "src/space/around.ts:1089"
+    "src/space/around.ts:1185"
    ]
   },
   {
@@ -19915,7 +19997,7 @@
    "es": "Tal día como hoy",
    "where": [
     "src/addons/learn.ts:128",
-    "src/features.ts:166",
+    "src/features.ts:168",
     "src/learn/learn.ts:291",
     "src/learn/learn.ts:2867"
    ]
@@ -20120,7 +20202,7 @@
    "en": "Only with a big telescope",
    "es": "Solo con un telescopio grande",
    "where": [
-    "src/sky/scope-neoview.ts:58"
+    "src/sky/scope-neoview.ts:41"
    ]
   },
   {
@@ -20829,7 +20911,7 @@
     "src/addons/player.ts:588",
     "src/learn/learn.ts:2683",
     "src/master/master.ts:905",
-    "src/space/around.ts:1163",
+    "src/space/around.ts:1261",
     "src/ui/audio.ts:203"
    ]
   },
@@ -21952,9 +22034,9 @@
    "en": "Put it on the map",
    "es": "Ponlo en el mapa",
    "where": [
-    "src/features.ts:121",
-    "src/features.ts:154",
-    "src/features.ts:193",
+    "src/features.ts:123",
+    "src/features.ts:156",
+    "src/features.ts:195",
     "src/onmap/onmap.ts:82",
     "src/onmap/onmap.ts:382"
    ]
@@ -21971,7 +22053,7 @@
    "en": "Put it on the map: today",
    "es": "Ponlo en el mapa: hoy",
    "where": [
-    "src/features.ts:195",
+    "src/features.ts:197",
     "src/onmap/onmap.ts:649"
    ]
   },
@@ -22379,8 +22461,8 @@
    "en": "Region of the day",
    "es": "Región del día",
    "where": [
-    "src/features.ts:143",
-    "src/features.ts:183",
+    "src/features.ts:145",
+    "src/features.ts:185",
     "src/fill/fill.ts:489",
     "src/fill/fill.ts:871"
    ]
@@ -22464,42 +22546,42 @@
    "en": "Remind me of Put it on the map’s puzzle",
    "es": "Recuérdame el reto de Ponlo en el mapa",
    "where": [
-    "src/features.ts:194"
+    "src/features.ts:196"
    ]
   },
   {
    "en": "Remind me of the Daily challenge",
    "es": "Recuérdame el Reto del día",
    "where": [
-    "src/features.ts:174"
+    "src/features.ts:176"
    ]
   },
   {
    "en": "Remind me of the country of the day",
    "es": "Recuérdame el país del día",
    "where": [
-    "src/features.ts:189"
+    "src/features.ts:191"
    ]
   },
   {
    "en": "Remind me of the map games’ puzzles",
    "es": "Recuérdame los retos de los juegos en el mapa",
    "where": [
-    "src/features.ts:199"
+    "src/features.ts:201"
    ]
   },
   {
    "en": "Remind me of the region of the day",
    "es": "Recuérdame la región del día",
    "where": [
-    "src/features.ts:184"
+    "src/features.ts:186"
    ]
   },
   {
    "en": "Remind me to practise {0}",
    "es": "Recuérdame practicar {0}",
    "where": [
-    "src/features.ts:179"
+    "src/features.ts:181"
    ]
   },
   {
@@ -22515,7 +22597,7 @@
    "en": "Reminders",
    "es": "Recordatorios",
    "where": [
-    "src/features.ts:171",
+    "src/features.ts:173",
     "src/today/reminders.ts:375"
    ]
   },
@@ -22709,21 +22791,21 @@
    "en": "Ride along, the Earth ahead",
    "es": "Ir detrás, con la Tierra adelante",
    "where": [
-    "src/space/around.ts:1127"
+    "src/space/around.ts:1225"
    ]
   },
   {
    "en": "Ride along, the Sun ahead",
    "es": "Ir detrás, con el Sol adelante",
    "where": [
-    "src/space/around.ts:1127"
+    "src/space/around.ts:1225"
    ]
   },
   {
    "en": "Ride along, {0} ahead",
    "es": "Ir detrás, con {0} adelante",
    "where": [
-    "src/space/around.ts:1127"
+    "src/space/around.ts:1225"
    ]
   },
   {
@@ -23674,7 +23756,7 @@
     "src/sky/galaxy.ts:343",
     "src/sky/scope-extras.ts:123",
     "src/sky/scope-guide.ts:152",
-    "src/sky/scope-neoview.ts:76",
+    "src/sky/scope-neoview.ts:60",
     "src/sky/sky.ts:890"
    ]
   },
@@ -23741,7 +23823,8 @@
    "es": "Ver el paso",
    "where": [
     "src/sky/scope-extras.ts:118",
-    "src/sky/scope-neoview.ts:72"
+    "src/sky/scope-neoview.ts:56",
+    "src/space/around.ts:279"
    ]
   },
   {
@@ -23797,7 +23880,7 @@
    "en": "Seen from here",
    "es": "Visibles desde aquí",
    "where": [
-    "src/sky/scope-neoview.ts:115"
+    "src/sky/scope-neoview.ts:99"
    ]
   },
   {
@@ -24172,7 +24255,7 @@
    "en": "Show more",
    "es": "Ver más",
    "where": [
-    "src/sky/scope-neoview.ts:102"
+    "src/sky/scope-neoview.ts:86"
    ]
   },
   {
@@ -24516,21 +24599,21 @@
    "en": "Six places in {0} to put on the map",
    "es": "Seis lugares de {0} para poner en el mapa",
    "where": [
-    "src/features.ts:195"
+    "src/features.ts:197"
    ]
   },
   {
    "en": "Six places of a country to put on the map, Wordle style",
    "es": "Seis lugares de un país para poner en el mapa, al estilo Wordle",
    "where": [
-    "src/features.ts:121"
+    "src/features.ts:123"
    ]
   },
   {
    "en": "Six places to put on the map",
    "es": "Seis lugares para poner en el mapa",
    "where": [
-    "src/features.ts:195"
+    "src/features.ts:197"
    ]
   },
   {
@@ -24830,7 +24913,7 @@
    "en": "Something from the past that we still use today",
    "es": "Algo del pasado que todavía usamos hoy",
    "where": [
-    "src/features.ts:237"
+    "src/features.ts:239"
    ]
   },
   {
@@ -25053,6 +25136,7 @@
    "es": "Velocidad",
    "where": [
     "src/app/i18n.ts:172",
+    "src/space/around.ts:272",
     "src/ui/legend.ts:147",
     "src/ui/settings.ts:182"
    ]
@@ -26124,6 +26208,13 @@
    ]
   },
   {
+   "en": "Tap one to watch it pass the Earth. None of these passes can hit the Earth.",
+   "es": "Toca uno para verlo pasar junto a la Tierra. Ninguno de estos pasos puede chocar con la Tierra.",
+   "where": [
+    "src/space/around.ts:297"
+   ]
+  },
+  {
    "en": "Tap the answer’s country on the map.",
    "es": "Toca en el mapa el país de la respuesta.",
    "where": [
@@ -27071,7 +27162,7 @@
    "es": "La Tierra",
    "where": [
     "src/deeptime/deeptime.ts:504",
-    "src/space/around.ts:978",
+    "src/space/around.ts:1073",
     "src/space/tour.ts:90",
     "src/space/tour.ts:162"
    ]
@@ -28034,8 +28125,8 @@
    "es": "El Sol",
    "where": [
     "src/deeptime/deeptime.ts:672",
-    "src/space/around.ts:700",
-    "src/space/around.ts:841",
+    "src/space/around.ts:795",
+    "src/space/around.ts:936",
     "src/space/tour.ts:188",
     "src/space/worlds.ts:66"
    ]
@@ -31233,7 +31324,7 @@
    "en": "Today in deep time",
    "es": "Hoy en el tiempo profundo",
    "where": [
-    "src/features.ts:229"
+    "src/features.ts:231"
    ]
   },
   {
@@ -31303,7 +31394,7 @@
    "en": "Today’s goal: {0} of {1} answers",
    "es": "Meta de hoy: {0} de {1} respuestas",
    "where": [
-    "src/features.ts:136"
+    "src/features.ts:138"
    ]
   },
   {
@@ -31381,7 +31472,7 @@
    "en": "Tonight’s sky",
    "es": "El cielo de esta noche",
    "where": [
-    "src/features.ts:233",
+    "src/features.ts:235",
     "src/sky/sky.ts:362",
     "src/sky/tonight.ts:114",
     "src/sky/tonight.ts:121",
@@ -31406,7 +31497,7 @@
    "en": "Too faint to see from here (magnitude {0}).",
    "es": "Demasiado tenue para verlo desde aquí (magnitud {0}).",
    "where": [
-    "src/sky/scope-neoview.ts:57"
+    "src/sky/scope-neoview.ts:40"
    ]
   },
   {
@@ -31762,8 +31853,8 @@
    "en": "Turn freely",
    "es": "Girar libremente",
    "where": [
-    "src/space/around.ts:1116",
-    "src/space/around.ts:1123"
+    "src/space/around.ts:1214",
+    "src/space/around.ts:1221"
    ]
   },
   {
@@ -33080,7 +33171,7 @@
    "en": "What happened on this day: events, births and deaths",
    "es": "Lo que pasó un día como hoy: hechos, nacimientos y muertes",
    "where": [
-    "src/features.ts:166"
+    "src/features.ts:168"
    ]
   },
   {
@@ -34943,7 +35034,7 @@
    "en": "With a small telescope",
    "es": "Con un telescopio pequeño",
    "where": [
-    "src/sky/scope-neoview.ts:58"
+    "src/sky/scope-neoview.ts:41"
    ]
   },
   {
@@ -34957,7 +35048,7 @@
    "en": "With binoculars",
    "es": "Con binoculares",
    "where": [
-    "src/sky/scope-neoview.ts:58"
+    "src/sky/scope-neoview.ts:41"
    ]
   },
   {
@@ -35781,6 +35872,24 @@
    "es": "un cielo oscuro, sin Luna",
    "where": [
     "src/sky/scope-extras.ts:83"
+   ]
+  },
+  {
+   "ctx": "a date",
+   "key": "a date\u0004From {0}",
+   "en": "From {0}",
+   "es": "Desde el {0}",
+   "where": [
+    "src/space/around.ts:296"
+   ]
+  },
+  {
+   "ctx": "a date",
+   "key": "a date\u0004about {0}",
+   "en": "about {0}",
+   "es": "hacia el {0}",
+   "where": [
+    "src/sky/neo-words.ts:59"
    ]
   },
   {
@@ -37983,7 +38092,7 @@
    "where": [
     "src/addons/player.ts:588",
     "src/learn/learn.ts:2683",
-    "src/space/around.ts:1163",
+    "src/space/around.ts:1261",
     "src/ui/legend.ts:135"
    ]
   },
@@ -38528,7 +38637,7 @@
    "es": "{0} de lado a lado",
    "where": [
     "src/sky/galaxy.ts:335",
-    "src/sky/scope-neoview.ts:51"
+    "src/sky/neo-words.ts:41"
    ]
   },
   {
@@ -38840,7 +38949,7 @@
    "en": "{0} full orbits since today",
    "es": "{0} vueltas completas desde hoy",
    "where": [
-    "src/space/around.ts:1217"
+    "src/space/around.ts:1315"
    ]
   },
   {
@@ -38977,16 +39086,17 @@
    "es": "{0} km",
    "where": [
     "src/learn/learn.ts:345",
-    "src/sky/scope-neoview.ts:50",
+    "src/sky/neo-words.ts:28",
+    "src/sky/neo-words.ts:40",
     "src/sky/sky.ts:769",
-    "src/space/around.ts:980"
+    "src/space/around.ts:1075"
    ]
   },
   {
    "en": "{0} km ({1}× the Moon’s distance)",
    "es": "{0} km ({1} veces la distancia a la Luna)",
    "where": [
-    "src/sky/scope-neoview.ts:44"
+    "src/sky/neo-words.ts:34"
    ]
   },
   {
@@ -39039,14 +39149,15 @@
    "en": "{0} km/s",
    "es": "{0} km/s",
    "where": [
-    "src/sky/scope-neoview.ts:70"
+    "src/sky/scope-neoview.ts:53",
+    "src/space/around.ts:272"
    ]
   },
   {
    "en": "{0} km: closer than the Moon ({1}× its distance)",
    "es": "{0} km: más cerca que la Luna ({1} veces su distancia)",
    "where": [
-    "src/sky/scope-neoview.ts:43"
+    "src/sky/neo-words.ts:33"
    ]
   },
   {
@@ -39067,7 +39178,7 @@
    "en": "{0} m",
    "es": "{0} m",
    "where": [
-    "src/sky/scope-neoview.ts:50"
+    "src/sky/neo-words.ts:40"
    ]
   },
   {
@@ -39109,15 +39220,16 @@
    "en": "{0} million km",
    "es": "{0} millones de km",
    "where": [
-    "src/space/around.ts:980",
-    "src/space/around.ts:980"
+    "src/sky/neo-words.ts:28",
+    "src/space/around.ts:1075",
+    "src/space/around.ts:1075"
    ]
   },
   {
    "en": "{0} million km ({1}× the Moon’s distance)",
    "es": "{0} millones de km ({1} veces la distancia a la Luna)",
    "where": [
-    "src/sky/scope-neoview.ts:45"
+    "src/sky/neo-words.ts:35"
    ]
   },
   {
@@ -39358,7 +39470,7 @@
    "en": "{0} puzzles today: {1}…",
    "es": "{0} retos hoy: {1}…",
    "where": [
-    "src/features.ts:200"
+    "src/features.ts:202"
    ]
   },
   {
@@ -39386,21 +39498,21 @@
    "en": "{0} round the Earth: {1}",
    "es": "{0} alrededor de la Tierra: {1}",
    "where": [
-    "src/space/around.ts:1213"
+    "src/space/around.ts:1311"
    ]
   },
   {
    "en": "{0} round the Sun: {1}",
    "es": "{0} alrededor del Sol: {1}",
    "where": [
-    "src/space/around.ts:1214"
+    "src/space/around.ts:1312"
    ]
   },
   {
    "en": "{0} round {1}: {2}",
    "es": "{0} alrededor de {1}: {2}",
    "where": [
-    "src/space/around.ts:1214"
+    "src/space/around.ts:1312"
    ]
   },
   {
@@ -39521,14 +39633,14 @@
    "en": "{0} to review",
    "es": "{0} por repasar",
    "where": [
-    "src/features.ts:136"
+    "src/features.ts:138"
    ]
   },
   {
    "en": "{0} to {1} across",
    "es": "de {0} a {1} de ancho",
    "where": [
-    "src/sky/scope-neoview.ts:51"
+    "src/sky/neo-words.ts:41"
    ]
   },
   {
@@ -39733,7 +39845,7 @@
    "en": "{0}: magnitude {1}, best on {2} at {3}, {4}° up toward {5}.",
    "es": "{0}: magnitud {1}, mejor el {2} a las {3}, a {4}° de altura hacia {5}.",
    "where": [
-    "src/sky/scope-neoview.ts:59"
+    "src/sky/scope-neoview.ts:42"
    ]
   },
   {
@@ -39776,7 +39888,7 @@
    "en": "{0}: {1} km away ({2}× the Moon’s distance)",
    "es": "{0}: a {1} km ({2} veces la distancia a la Luna)",
    "where": [
-    "src/space/around.ts:1066"
+    "src/space/around.ts:1161"
    ]
   },
   {
@@ -40407,6 +40519,13 @@
    "where": [
     "src/ui/settings.ts:54",
     "src/ui/settings.ts:69"
+   ]
+  },
+  {
+   "en": "🔁 A close pass is one within 7.5 million km (19.5 times the Moon’s distance); JPL works out each asteroid’s from 1900 to 2200 from its orbit.",
+   "es": "🔁 Un paso cercano es uno a menos de 7,5 millones de km (19,5 veces la distancia a la Luna); el JPL calcula los de cada asteroide de 1900 a 2200 a partir de su órbita.",
+   "where": [
+    "src/sky/scope-neoview.ts:110"
    ]
   },
   {

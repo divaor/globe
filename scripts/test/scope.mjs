@@ -247,6 +247,16 @@ check(near(east.compass, 90, 0.5), `a step east along the equator: toward ${east
   const mad = N.seenFrom(apo, -3.70, 40.42), syd = N.seenFrom(apo, 151.21, -33.87);
   check(!!mad && mad.with === 'eye' && Math.abs(mad.jd - ca) < 0.25 && mad.alt >= 15, `Apophis from Madrid: magnitude ${mad?.mag.toFixed(1)} at ${mad ? iso(mad.jd) : '—'}, ${Math.round(mad?.alt ?? 0)}° up, ${Math.round(mad?.km ?? 0).toLocaleString('en')} km away: by eye`);
   check(!!syd && syd.with === 'eye' && syd.jd < mad.jd - 0.05, `Apophis from Sydney: magnitude ${syd?.mag.toFixed(1)} at ${syd ? iso(syd.jd) : '—'}, before dawn there and before Madrid sees it`);
+  // Its other close passes (v0.62.0), from JPL: Apophis came within 0.05 au in 1998 and comes back in 2051 (not in 2036,
+  // the year once feared); a third of the asteroids never come this close otherwise.
+  const P = JSON.parse(fs.readFileSync(path.join(ROOT, 'public/data/sky/neo.json'), 'utf8')).passes;
+  const day = (jd) => iso(N.utc(jd)).slice(0, 10);
+  const ap = P['99942'], before = ap.filter((q) => q[0] < apo.jd - 2), after = ap.filter((q) => q[0] > apo.jd + 2);
+  const last = before[before.length - 1], next = after[0];
+  check(day(last[0]) === '1998-04-14' && Math.abs(last[1] - 0.0244) < 0.0005 && day(next[0]).startsWith('2051-04') && !ap.some((q) => day(q[0]).startsWith('2036')) && ap.length >= 6,
+    `Apophis's close passes: last before 2029 on ${day(last[0])} at ${last[1]} au, next in ${day(next[0])}; ${ap.length} from 1900 to 2200, none in 2036`);
+  const ids = [...new Set(neo.map((x) => x.id))], lone = ids.filter((id) => P[id].filter((q) => !neo.some((x) => x.id === id && Math.abs(x.jd - q[0]) < 2)).length === 0);
+  check(ids.every((id) => Array.isArray(P[id])) && lone.length > 10 && lone.length < ids.length / 2, `${ids.length} asteroids' passes; ${lone.length} have no other close pass from 1900 to 2200`);
   const t0 = performance.now();
   const seen = neo.map((x) => N.seenFrom(x, -3.70, 40.42));
   const ms = performance.now() - t0, kinds = {};

@@ -97,6 +97,8 @@ export async function startFeatures(app: App, shell: Shell, shared: URLSearchPar
   around.enabled = () => !play.host.current && !learn.busy && (!app.ambient.on || tour.running) && !tonight.isOpen;
   // An asteroid passing close (v0.61.0): Tonight's sky closes and the space view shows the flyby round the Earth.
   tonight.onFlyby = (a) => around.flyby(a);
+  // From the space view round the Earth (v0.62.0): all the asteroids passing close, in Tonight's sky.
+  around.onNeoList = () => void tonight.open(undefined, { k: 'neo' });
   const hop = play.hop;
   play.host.beforeStart = () => learn.closeAll();
   play.host.exitMode = async () => { await time.modes.find((m) => m.id === app.mode)?.exit(); };
