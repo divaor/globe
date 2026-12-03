@@ -10,7 +10,9 @@ through QLever, the University of Freiburg's public copy of Wikidata (https://ql
     node scripts/test/companies.mjs                                               # the quizzes and the real data
 
 `--fetch` writes `wikidata-companies.json` (the snapshot, about 6 MB, kept in the repository so that the build needs no
-network). The answers are cached by the list of companies they were asked for: a change to the list asks again.
+network). The answers are cached by the list of companies they were asked for: a change to the list asks again. The
+mirror answers some batches of 2,500 with a server error and their halves without one; such a batch is asked again in
+halves, down to about 150 items.
 
 ## Which companies
 

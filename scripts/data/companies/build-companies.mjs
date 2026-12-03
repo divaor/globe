@@ -22,7 +22,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
-import { ask, askFor, val, qidOf, point, yearOf } from '../lives/wdqs.mjs';
+import { ask, val, qidOf, point, yearOf } from '../lives/wdqs.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../..');
 const HERE = path.join(ROOT, 'scripts/data/companies');
@@ -74,18 +74,18 @@ const GENERIC = new Set(['Q4830453', 'Q6881511', 'Q783794', 'Q43229', 'Q167037']
 
 /** A short fingerprint of a list: a list that has changed is asked again instead of read from an old answer. */
 const tag = (list) => crypto.createHash('sha1').update([...new Set(list)].sort().join(' ')).digest('hex').slice(0, 8);
-const askMany = (name, variable, ids, select, body, size = 2500) => askFor(CACHE, `${name}-${tag(ids)}`, variable, ids, select, body, size);
 /**
- * Like askMany (the same batches, kept under the same names), but a batch the mirror fails on is asked again in two
- * halves, and so on: it answers some batches of names in every language ("mul") with a server error, and each of
- * their halves.
+ * The same question for a list of items, 2,500 at a time, each answer kept under `name-<fingerprint of the list>-NN`.
+ * The mirror answers some batches with a server error and each of their halves without one (names in every language,
+ * headquarters), so a batch it fails on is asked again in two halves, and so on down to 150 items or so: below that,
+ * the mirror is down and the fetch stops.
  */
-const askSplit = async (name, variable, ids, select, body, size = 2500) => {
-  const list = [...new Set(ids)].filter((q) => typeof q === 'string' && /^Q\d+$/.test(q));
+const askMany = async (name, variable, ids, select, body, size = 2500) => {
+  const list = [...new Set(ids)].filter((q) => typeof q === 'string' && (/^Q\d+$/.test(q) || /^<[^<>\s"]+>$/.test(q)));
   const one = async (key, part) => {
-    const rows = await ask(CACHE, key, `SELECT ${select} WHERE { VALUES ?${variable} { ${part.map((q) => `wd:${q}`).join(' ')} } ${body} }`, { optional: true, tries: 2 });
+    const values = part.map((q) => (/^Q\d+$/.test(q) ? `wd:${q}` : q)).join(' ');
+    const rows = await ask(CACHE, key, `SELECT ${select} WHERE { VALUES ?${variable} { ${values} } ${body} }`, { optional: part.length >= 300, tries: 2 });
     if (rows) return rows;
-    if (part.length <= 1) throw new Error(`no answer to "${key}"`);
     const h = part.length >> 1;
     return [...await one(`${key}a`, part.slice(0, h)), ...await one(`${key}b`, part.slice(h))];
   };
@@ -193,7 +193,7 @@ async function fetchAll() {
   const q = (name, select, body, size) => askMany(name, 'c', all, select, body, size);
   const labels = async (name, v, list, kind) => {
     const out = new Map();
-    for (const lang of ['en', 'es', 'mul']) for (const b of await askSplit(`${name}-${lang}`, v, list, `?${v} ?l`, `?${v} ${kind} ?l . FILTER(LANG(?l) = "${lang}")`)) {
+    for (const lang of ['en', 'es', 'mul']) for (const b of await askMany(`${name}-${lang}`, v, list, `?${v} ?l`, `?${v} ${kind} ?l . FILTER(LANG(?l) = "${lang}")`)) {
       const x = qidOf(val(b, v));
       (out.get(x) ?? out.set(x, {}).get(x))[lang] = val(b, 'l');
     }
