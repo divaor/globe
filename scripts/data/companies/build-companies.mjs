@@ -428,13 +428,20 @@ export async function build() {
   for (const c of raw.companies) { const seen = new Set(); c.owners = c.owners.map(([o, sh]) => [o, shareOf(sh)]).filter(([o]) => !seen.has(o) && seen.add(o)); }
   const rows = new Map();
   for (const c of raw.companies) {
-    // Its country: its headquarters' when that is one of its countries (or its only one), else its first.
+    // Its country: its headquarters' when that is one of its countries (or its only one).
     const hqs = c.hq.map((h) => ({ h, ...raw.places[h] })).filter((p) => p.at);
     // (Wikidata gives Tesla Israel alone, its headquarters in Austin: the headquarters' country wins when its
     // countries don't include it and its headquarters agree on one.)
     const hqCountries = [...new Set(hqs.map((p) => p.country).filter(Boolean))];
     let country = c.countries.find((k) => hqs.some((p) => p.country === k)) ?? (hqCountries.length === 1 ? hqCountries[0] : null) ?? (c.countries.length === 1 ? c.countries[0] : null);
-    if (!country) country = hqs.map((p) => inside(p.at)).find((k) => k && c.countries.includes(k)) ?? [...c.countries].sort()[0];
+    // With several countries and no headquarters to choose by: the one its headquarters' point or its own point falls
+    // in, else its parent's (Carrefour: France and Belgium, its own point near Paris, Carrefour Group French).
+    if (!country) {
+      const at = c.at ? inside(c.at) : null;
+      const up = c.parents.map((p) => raw.owners[p]?.country).filter(Boolean);
+      country = hqs.map((p) => inside(p.at)).find((k) => k && c.countries.includes(k)) ?? (at && c.countries.includes(at) ? at : null)
+        ?? c.countries.find((k) => up.includes(k)) ?? [...c.countries].sort()[0];
+    }
     // Its place: its headquarters' town in that country, else its own point there (a factory, a seat), else the capital.
     let place = null;
     const hq = hqs.find((p) => (p.country ?? inside(p.at)) === country);
@@ -558,6 +565,8 @@ const KNOWN = [
   ['Q163327', 'Mondragon Corporation: Spanish, a co-operative', (r) => r[7] === 'ESP' && r[11] === 'c'],
   // Wikidata gives IKEA no country and no headquarters: its country of origin.
   ['Q54078', 'IKEA: Swedish, shops and consumer goods', (r) => r[7] === 'SWE' && SECTORS[r[10]] === 'consumer'],
+  // France and Belgium on Wikidata, no headquarters: its own point is near Paris.
+  ['Q217599', 'Carrefour: French', (r) => r[7] === 'FRA'],
 ];
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
