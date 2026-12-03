@@ -66,6 +66,24 @@ const GENERIC = new Set(['Q4830453', 'Q6881511', 'Q783794', 'Q43229', 'Q167037']
 /** A short fingerprint of a list: a list that has changed is asked again instead of read from an old answer. */
 const tag = (list) => crypto.createHash('sha1').update([...new Set(list)].sort().join(' ')).digest('hex').slice(0, 8);
 const askMany = (name, variable, ids, select, body, size = 2500) => askFor(CACHE, `${name}-${tag(ids)}`, variable, ids, select, body, size);
+/**
+ * Like askMany (the same batches, kept under the same names), but a batch the mirror fails on is asked again in two
+ * halves, and so on: it answers some batches of names in every language ("mul") with a server error, and each of
+ * their halves.
+ */
+const askSplit = async (name, variable, ids, select, body, size = 2500) => {
+  const list = [...new Set(ids)].filter((q) => typeof q === 'string' && /^Q\d+$/.test(q));
+  const one = async (key, part) => {
+    const rows = await ask(CACHE, key, `SELECT ${select} WHERE { VALUES ?${variable} { ${part.map((q) => `wd:${q}`).join(' ')} } ${body} }`, { optional: true, tries: 2 });
+    if (rows) return rows;
+    if (part.length <= 1) throw new Error(`no answer to "${key}"`);
+    const h = part.length >> 1;
+    return [...await one(`${key}a`, part.slice(0, h)), ...await one(`${key}b`, part.slice(h))];
+  };
+  const rows = [];
+  for (let i = 0; i < list.length; i += size) rows.push(...await one(`${name}-${tag(ids)}-${String(i / size).padStart(2, '0')}`, list.slice(i, i + size)));
+  return rows;
+};
 const langOf = (b, k) => b[k]?.['xml:lang'];
 const qn = (q) => Number(String(q).slice(1));
 const push = (m, k, v) => (m.get(k) ?? m.set(k, []).get(k)).push(v);
@@ -160,8 +178,7 @@ async function fetchAll() {
   const q = (name, select, body, size) => askMany(name, 'c', all, select, body, size);
   const labels = async (name, v, list, kind) => {
     const out = new Map();
-    // The names in every language ("mul") in fewer at a time: the mirror fails on 2,500 at once.
-    for (const lang of ['en', 'es', 'mul']) for (const b of await askMany(lang === 'mul' ? `${name}-mul1k` : `${name}-${lang}`, v, list, `?${v} ?l`, `?${v} ${kind} ?l . FILTER(LANG(?l) = "${lang}")`, lang === 'mul' ? 1000 : 2500)) {
+    for (const lang of ['en', 'es', 'mul']) for (const b of await askSplit(`${name}-${lang}`, v, list, `?${v} ?l`, `?${v} ${kind} ?l . FILTER(LANG(?l) = "${lang}")`)) {
       const x = qidOf(val(b, v));
       (out.get(x) ?? out.set(x, {}).get(x))[lang] = val(b, 'l');
     }
