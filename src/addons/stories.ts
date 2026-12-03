@@ -17,6 +17,7 @@ import type { Addons, Live } from './addons';
 import type { Area, LonLat, MediaRef, Story, StoryStep, Text as PackText, WorldId } from './format';
 import { ptx, pboth, byGroup } from './text';
 import { customTag, groupHead } from './tag';
+import { packFold } from '../ui/fold';
 
 type Text = { en: string; es: string };
 type Rings = Position[][];
@@ -273,11 +274,14 @@ export function addonStories(app: App, shell: Shell, time: TimeTravel, addons: A
     const packs = withStories();
     if (!packs.length) wrap.append(h('p', { class: 'muted' }, L('No add-on with stories is on. Add-ons are installed and turned on in Settings → Add-ons.', 'No hay ningún complemento con historias activado. Los complementos se instalan y activan en Ajustes → Complementos.')));
     const dark = app.renderer.theme.dark;
+    // Each pack's stories in a group of its own that folds (v0.63.0).
     for (const lv of packs) {
       const name = ptx(lv.pack.name);
-      wrap.append(h('h3', { class: 'sec-title', 'data-addon': lv.id }, `${lv.pack.icon ?? '🧩'} ${name} `, customTag(name)));
+      const list = h('div', { class: 'war-list', 'data-addon': lv.id });
+      wrap.append(packFold('stories', { id: lv.id, name, icon: lv.pack.icon }, packs.length, [list],
+        L('{0, plural, one {# story} other {# stories}}', '{0, plural, one {# historia} other {# historias}}', lv.pack.stories!.length), { open: !!mode.story?.id.startsWith(`${lv.id}.`) }));
       for (const { s, head } of byGroup(lv.pack.stories ?? []).flatMap((g) => g.xs.map((x, k) => ({ s: x, head: k === 0 ? g.name : '' })))) {
-        if (head) wrap.append(groupHead(head));
+        if (head) list.append(groupHead(head));
         const id = `${lv.id}.${s.id}`;
         const card = h('button', { type: 'button', class: `war-card${mode.story?.id === id ? ' on' : ''}`, 'data-war': id },
           h('span', { class: 'war-icon' }, s.icon ?? lv.pack.icon ?? '🧩'),
@@ -287,7 +291,7 @@ export function addonStories(app: App, shell: Shell, time: TimeTravel, addons: A
             s.summary ? h('span', { class: 'war-sum' }, ptx(s.summary)) : null,
             s.sides?.length ? h('span', { class: 'war-sides' }, s.sides.map((d) => h('span', { class: 'war-side' }, h('i', { style: { background: seaSafe(d.color, dark) } }), ptx(d.name)))) : null));
         card.addEventListener('click', () => void open(id));
-        wrap.append(card);
+        list.append(card);
       }
     }
     shell.openPanel(mode.sheet, L('Custom stories', 'Historias personalizadas'), wrap);

@@ -1,6 +1,6 @@
 {
  "about": "The app's texts, by their English (scripts/i18n/extract.mjs). A language file, public/data/i18n/<lang>.json, maps each \"en\" (or \"key\", for a text with a context: the same English with another meaning) to its translation; \"es\" is the Spanish, for reference.",
- "count": 5626,
+ "count": 5640,
  "messages": [
   {
    "en": " (below sea level)",
@@ -99,7 +99,7 @@
    "en": ".",
    "es": ",",
    "where": [
-    "src/learn/learn.ts:1674"
+    "src/learn/learn.ts:1679"
    ]
   },
   {
@@ -210,7 +210,7 @@
    "en": "10 questions",
    "es": "10 preguntas",
    "where": [
-    "src/learn/learn.ts:686"
+    "src/learn/learn.ts:691"
    ]
   },
   {
@@ -361,7 +361,7 @@
    "en": "300 World Heritage sites, each with its picture: in which country is it?",
    "es": "300 sitios del Patrimonio de la Humanidad, cada uno con su imagen: ¿en qué país está?",
    "where": [
-    "src/master/master.ts:1136"
+    "src/master/master.ts:1237"
    ]
   },
   {
@@ -658,7 +658,7 @@
    "en": "A cave, a mine, a trench, a wreck, a dive: which of two goes deeper?",
    "es": "Una cueva, una mina, una fosa, un naufragio, un buceo: ¿cuál de dos llega más hondo?",
    "where": [
-    "src/learn/learn.ts:417"
+    "src/learn/learn.ts:419"
    ]
   },
   {
@@ -742,7 +742,7 @@
    "en": "A constellation’s stars and figure, with no names: which one is it?",
    "es": "Las estrellas y la figura de una constelación, sin nombres: ¿cuál es?",
    "where": [
-    "src/learn/learn.ts:426"
+    "src/learn/learn.ts:428"
    ]
   },
   {
@@ -777,7 +777,7 @@
    "en": "A country's shape alone: which country? Then find it on a map with no names.",
    "es": "La silueta de un país, sola: ¿cuál es? Luego encuéntralo en un mapa sin nombres.",
    "where": [
-    "src/master/master.ts:1134"
+    "src/master/master.ts:1235"
    ]
   },
   {
@@ -819,7 +819,7 @@
    "en": "A deck of the add-on “{0}”. Its answers don’t count toward the daily goal.",
    "es": "Un mazo del complemento «{0}». Sus respuestas no cuentan para la meta diaria.",
    "where": [
-    "src/master/master.ts:1223"
+    "src/master/master.ts:1328"
    ]
   },
   {
@@ -889,14 +889,14 @@
    "en": "A famous line in its own language: which book or poem is it from?",
    "es": "Una frase famosa en su propia lengua: ¿de qué libro o poema es?",
    "where": [
-    "src/learn/learn.ts:410"
+    "src/learn/learn.ts:412"
    ]
   },
   {
    "en": "A few new {0} today, toward your goal of {1}",
    "es": "{2, select, f {Unas cuantas {0} nuevas} other {Unos cuantos {0} nuevos}} hoy, para tu meta de {1}",
    "where": [
-    "src/master/master.ts:275"
+    "src/master/master.ts:288"
    ]
   },
   {
@@ -925,8 +925,8 @@
    "en": "A flag",
    "es": "Una bandera",
    "where": [
-    "src/fill/fill.ts:499",
-    "src/master/master.ts:769"
+    "src/fill/fill.ts:500",
+    "src/master/master.ts:782"
    ]
   },
   {
@@ -1010,7 +1010,7 @@
    "en": "A heart",
    "es": "Un corazón",
    "where": [
-    "src/master/master.ts:77"
+    "src/master/master.ts:89"
    ]
   },
   {
@@ -1080,14 +1080,14 @@
    "en": "A map of old borders with no names on it: when is it from?",
    "es": "Un mapa de fronteras antiguas sin nombres: ¿de cuándo es?",
    "where": [
-    "src/learn/learn.ts:395"
+    "src/learn/learn.ts:397"
    ]
   },
   {
    "en": "A masterpiece: which museum holds it today?",
    "es": "Una obra maestra: ¿qué museo la tiene hoy?",
    "where": [
-    "src/learn/learn.ts:413"
+    "src/learn/learn.ts:415"
    ]
   },
   {
@@ -1136,7 +1136,7 @@
    "en": "A national dish",
    "es": "Un plato nacional",
    "where": [
-    "src/fill/fill.ts:84"
+    "src/fill/fill.ts:85"
    ]
   },
   {
@@ -1151,15 +1151,15 @@
    "es": "Mañana hay un reto nuevo",
    "where": [
     "src/addons/player.ts:183",
-    "src/addons/player.ts:445",
-    "src/learn/learn.ts:2098"
+    "src/addons/player.ts:446",
+    "src/learn/learn.ts:2104"
    ]
   },
   {
    "en": "A new challenge tomorrow.",
    "es": "Mañana hay un reto nuevo.",
    "where": [
-    "src/learn/learn.ts:1609"
+    "src/learn/learn.ts:1614"
    ]
   },
   {
@@ -1208,14 +1208,14 @@
    "en": "A photo of a plant: tap a place on the globe where it grows wild.",
    "es": "La foto de una planta: toca en el globo un lugar donde crece silvestre.",
    "where": [
-    "src/learn/learn.ts:416"
+    "src/learn/learn.ts:418"
    ]
   },
   {
    "en": "A photo of an animal: tap a place on the globe where it lives in the wild.",
    "es": "La foto de un animal: toca en el globo un lugar donde vive en libertad.",
    "where": [
-    "src/learn/learn.ts:414"
+    "src/learn/learn.ts:416"
    ]
   },
   {
@@ -1229,14 +1229,14 @@
    "en": "A pin under the sea: is it the Mariana Trench, the Mid-Atlantic Ridge or the Hawaiian–Emperor chain?",
    "es": "Un alfiler bajo el mar: ¿es la fosa de las Marianas, la dorsal mesoatlántica o la cadena Hawái-Emperador?",
    "where": [
-    "src/learn/learn.ts:420"
+    "src/learn/learn.ts:422"
    ]
   },
   {
    "en": "A planet, a moon or a dwarf planet turns on the globe, with no names: which one is it?",
    "es": "Un planeta, una luna o un planeta enano gira en el globo, sin nombres: ¿cuál es?",
    "where": [
-    "src/learn/learn.ts:424"
+    "src/learn/learn.ts:426"
    ]
   },
   {
@@ -1397,7 +1397,7 @@
    "en": "A spot on the Moon or Mars: which mission landed there?",
    "es": "Un punto en la Luna o en Marte: ¿qué misión aterrizó allí?",
    "where": [
-    "src/learn/learn.ts:425"
+    "src/learn/learn.ts:427"
    ]
   },
   {
@@ -1488,7 +1488,7 @@
    "en": "A to Z",
    "es": "De la A a la Z",
    "where": [
-    "src/master/master.ts:68"
+    "src/master/master.ts:80"
    ]
   },
   {
@@ -1558,7 +1558,7 @@
    "en": "A weak link",
    "es": "Una relación débil",
    "where": [
-    "src/learn/learn.ts:2353"
+    "src/learn/learn.ts:2359"
    ]
   },
   {
@@ -1600,7 +1600,7 @@
    "en": "A word or a few letters in one of the world’s scripts: which script is it?",
    "es": "Una palabra o unas letras en una de las escrituras del mundo: ¿cuál es?",
    "where": [
-    "src/learn/learn.ts:407"
+    "src/learn/learn.ts:409"
    ]
   },
   {
@@ -1889,7 +1889,7 @@
    "en": "Abyss (4 000–6 000 m)",
    "es": "Abismo (4 000–6 000 m)",
    "where": [
-    "src/learn/learn.ts:1466"
+    "src/learn/learn.ts:1471"
    ]
   },
   {
@@ -1924,7 +1924,7 @@
    "en": "Across the countries of the world, how are these two linked?",
    "es": "En los países del mundo, ¿cómo se relacionan estos dos?",
    "where": [
-    "src/learn/learn.ts:2379"
+    "src/learn/learn.ts:2385"
    ]
   },
   {
@@ -1994,7 +1994,7 @@
    "en": "Add territories (Greenland, Puerto Rico, Hong Kong…)",
    "es": "Añadir territorios (Groenlandia, Puerto Rico, Hong Kong…)",
    "where": [
-    "src/master/master.ts:1214"
+    "src/master/master.ts:1267"
    ]
   },
   {
@@ -2055,7 +2055,7 @@
     "src/addons/panel.ts:68",
     "src/features.ts:254",
     "src/features.ts:255",
-    "src/ui/filters.ts:17"
+    "src/ui/filters.ts:18"
    ]
   },
   {
@@ -2084,7 +2084,7 @@
    "es": "África",
    "where": [
     "src/app/i18n.ts:102",
-    "src/master/master.ts:60",
+    "src/master/master.ts:72",
     "src/play/hop.ts:32",
     "src/play/names.ts:23",
     "src/play/outline.ts:22"
@@ -2416,6 +2416,13 @@
    ]
   },
   {
+   "en": "All decks",
+   "es": "Todos los mazos",
+   "where": [
+    "src/master/master.ts:1228"
+   ]
+  },
+  {
    "en": "All depths",
    "es": "Todas",
    "where": [
@@ -2447,7 +2454,7 @@
    "en": "All of them",
    "es": "Todos",
    "where": [
-    "src/learn/learn.ts:686"
+    "src/learn/learn.ts:691"
    ]
   },
   {
@@ -2533,7 +2540,7 @@
    "en": "All twelve countries",
    "es": "Los doce países",
    "where": [
-    "src/master/master.ts:1185"
+    "src/master/master.ts:1247"
    ]
   },
   {
@@ -2556,7 +2563,7 @@
    "en": "All {0} in a row; a miss starts over · record {1}",
    "es": "Los {0} seguidos; un error y vuelta a empezar · récord {1}",
    "where": [
-    "src/master/master.ts:1181"
+    "src/master/master.ts:1284"
    ]
   },
   {
@@ -2640,7 +2647,7 @@
    "en": "Also spoken in: {0}",
    "es": "También se habla en: {0}",
    "where": [
-    "src/fill/fill.ts:513"
+    "src/fill/fill.ts:514"
    ]
   },
   {
@@ -2717,7 +2724,7 @@
    "en": "An animal of the sea: does it live in the sunlit zone, the twilight, the midnight zone, the abyss or the trenches?",
    "es": "Un animal del mar: ¿vive en la zona iluminada, la penumbra, la zona de medianoche, el abismo o las fosas?",
    "where": [
-    "src/learn/learn.ts:421"
+    "src/learn/learn.ts:423"
    ]
   },
   {
@@ -3420,7 +3427,7 @@
    "en": "Art expert! 🎨",
    "es": "¡Experto en arte! 🎨",
    "where": [
-    "src/learn/learn.ts:2067"
+    "src/learn/learn.ts:2073"
    ]
   },
   {
@@ -3442,7 +3449,7 @@
    "es": "Arte del mundo",
    "where": [
     "src/app/i18n.ts:255",
-    "src/learn/learn.ts:2566",
+    "src/learn/learn.ts:2572",
     "src/modes/stories.ts:213"
    ]
   },
@@ -3528,7 +3535,7 @@
    "es": "Asia",
    "where": [
     "src/app/i18n.ts:101",
-    "src/master/master.ts:60",
+    "src/master/master.ts:72",
     "src/play/hop.ts:32",
     "src/play/names.ts:23",
     "src/play/outline.ts:22"
@@ -3988,7 +3995,7 @@
    "en": "BC",
    "es": "a. C.",
    "where": [
-    "src/learn/learn.ts:2878",
+    "src/learn/learn.ts:2885",
     "src/space/orrery.ts:55"
    ]
   },
@@ -4057,7 +4064,7 @@
    "es": "Volver al concurso",
    "where": [
     "src/addons/player.ts:215",
-    "src/learn/learn.ts:1786"
+    "src/learn/learn.ts:1791"
    ]
   },
   {
@@ -4099,7 +4106,7 @@
    "en": "Balanced: the best known first, a lesser known every fourth",
    "es": "Equilibrado: los más conocidos primero, uno menos conocido cada cuatro",
    "where": [
-    "src/master/master.ts:64"
+    "src/master/master.ts:76"
    ]
   },
   {
@@ -4417,9 +4424,9 @@
    "en": "Best",
    "es": "Récord",
    "where": [
-    "src/addons/learn.ts:63",
-    "src/learn/learn.ts:454",
-    "src/learn/learn.ts:683",
+    "src/addons/learn.ts:70",
+    "src/learn/learn.ts:456",
+    "src/learn/learn.ts:688",
     "src/play/hop.ts:115",
     "src/play/hop.ts:122"
    ]
@@ -4435,7 +4442,7 @@
    "en": "Best combo {0} · {1} questions · your best run {2}",
    "es": "Mejor combo {0} · {1} preguntas · tu mejor racha {2}",
    "where": [
-    "src/master/master.ts:940"
+    "src/master/master.ts:953"
    ]
   },
   {
@@ -4558,7 +4565,7 @@
    "en": "Beyond Earth",
    "es": "Más allá de la Tierra",
    "where": [
-    "src/learn/learn.ts:2566",
+    "src/learn/learn.ts:2572",
     "src/space/space.ts:189"
    ]
   },
@@ -4588,7 +4595,7 @@
    "en": "Big cities",
    "es": "Grandes ciudades",
    "where": [
-    "src/master/master.ts:50"
+    "src/master/master.ts:51"
    ]
   },
   {
@@ -4727,7 +4734,7 @@
    "es": "Libros y escritores",
    "where": [
     "src/app/i18n.ts:252",
-    "src/learn/learn.ts:2566",
+    "src/learn/learn.ts:2572",
     "src/modes/stories.ts:212"
    ]
   },
@@ -4742,7 +4749,7 @@
    "en": "Bookworm! 📚",
    "es": "¡Ratón de biblioteca! 📚",
    "where": [
-    "src/learn/learn.ts:2067"
+    "src/learn/learn.ts:2073"
    ]
   },
   {
@@ -4827,7 +4834,7 @@
    "en": "Born here",
    "es": "Nació aquí",
    "where": [
-    "src/fill/fill.ts:86"
+    "src/fill/fill.ts:87"
    ]
   },
   {
@@ -5461,7 +5468,7 @@
    "es": "Capital",
    "where": [
     "src/app/i18n.ts:83",
-    "src/fill/fill.ts:86"
+    "src/fill/fill.ts:87"
    ]
   },
   {
@@ -5476,10 +5483,10 @@
    "es": "Capitales",
    "where": [
     "src/app/i18n.ts:53",
-    "src/fill/fill.ts:45",
+    "src/fill/fill.ts:46",
     "src/fill/states.ts:27",
-    "src/learn/learn.ts:390",
-    "src/master/master.ts:44"
+    "src/learn/learn.ts:392",
+    "src/master/master.ts:45"
    ]
   },
   {
@@ -5773,9 +5780,9 @@
    "en": "Check",
    "es": "Comprobar",
    "where": [
-    "src/learn/learn.ts:1547",
-    "src/learn/learn.ts:2193",
-    "src/master/master.ts:779",
+    "src/learn/learn.ts:1552",
+    "src/learn/learn.ts:2199",
+    "src/master/master.ts:792",
     "src/onmap/onmap.ts:407"
    ]
   },
@@ -5797,7 +5804,7 @@
    "en": "Cherry blossom in Kyoto, the wildebeest crossing the Mara…: pick the best month to see it.",
    "es": "Los cerezos en flor de Kioto, los ñus cruzando el Mara…: elige el mejor mes para verlo.",
    "where": [
-    "src/learn/learn.ts:419"
+    "src/learn/learn.ts:421"
    ]
   },
   {
@@ -5850,6 +5857,13 @@
    ]
   },
   {
+   "en": "Choose a deck",
+   "es": "Elige un mazo",
+   "where": [
+    "src/master/master.ts:1181"
+   ]
+  },
+  {
    "en": "Choose a world",
    "es": "Elegir un mundo",
    "where": [
@@ -5874,7 +5888,7 @@
    "en": "Chosen by Wikipedia",
    "es": "Elegidos por Wikipedia",
    "where": [
-    "src/learn/learn.ts:2866"
+    "src/learn/learn.ts:2873"
    ]
   },
   {
@@ -5910,7 +5924,6 @@
    "es": "Ciudades",
    "where": [
     "src/app/i18n.ts:54",
-    "src/master/master.ts:50",
     "src/onmap/onmap.ts:43"
    ]
   },
@@ -5925,7 +5938,7 @@
    "en": "Cities through time",
    "es": "Ciudades a través del tiempo",
    "where": [
-    "src/learn/learn.ts:2566"
+    "src/learn/learn.ts:2572"
    ]
   },
   {
@@ -6179,7 +6192,7 @@
    "en": "Clues",
    "es": "Pistas",
    "where": [
-    "src/fill/fill.ts:49"
+    "src/fill/fill.ts:50"
    ]
   },
   {
@@ -6449,7 +6462,7 @@
    "en": "Continent by continent",
    "es": "Continente por continente",
    "where": [
-    "src/master/master.ts:67"
+    "src/master/master.ts:79"
    ]
   },
   {
@@ -6549,7 +6562,7 @@
    "en": "Copied: paste it anywhere",
    "es": "Copiado: pégalo donde quieras",
    "where": [
-    "src/learn/learn.ts:1623"
+    "src/learn/learn.ts:1628"
    ]
   },
   {
@@ -6606,56 +6619,56 @@
    "en": "Correct!",
    "es": "¡Correcto!",
    "where": [
-    "src/addons/player.ts:367",
-    "src/addons/player.ts:395",
-    "src/addons/player.ts:406"
+    "src/addons/player.ts:368",
+    "src/addons/player.ts:396",
+    "src/addons/player.ts:407"
    ]
   },
   {
    "en": "Correct! ",
    "es": "¡Correcto! ",
    "where": [
-    "src/learn/learn.ts:1003",
-    "src/learn/learn.ts:1010",
-    "src/learn/learn.ts:1085",
+    "src/learn/learn.ts:1008",
+    "src/learn/learn.ts:1015",
     "src/learn/learn.ts:1090",
-    "src/learn/learn.ts:1757"
+    "src/learn/learn.ts:1095",
+    "src/learn/learn.ts:1762"
    ]
   },
   {
    "en": "Correct! All four in order.",
    "es": "¡Correcto! Los cuatro en orden.",
    "where": [
-    "src/learn/learn.ts:2226"
+    "src/learn/learn.ts:2232"
    ]
   },
   {
    "en": "Correct! It came from: {0}.",
    "es": "¡Correcto! Vino de: {0}.",
    "where": [
-    "src/learn/learn.ts:1935"
+    "src/learn/learn.ts:1941"
    ]
   },
   {
    "en": "Correct! That's {0}.",
    "es": "¡Correcto! Es {0}.",
    "where": [
-    "src/learn/learn.ts:790",
-    "src/learn/learn.ts:2027"
+    "src/learn/learn.ts:795",
+    "src/learn/learn.ts:2033"
    ]
   },
   {
    "en": "Correct! {0} {1}",
    "es": "¡Correcto! {0} {1}",
    "where": [
-    "src/learn/learn.ts:2013"
+    "src/learn/learn.ts:2019"
    ]
   },
   {
    "en": "Correct! {0}.",
    "es": "¡Correcto! {0}.",
    "where": [
-    "src/learn/learn.ts:1956"
+    "src/learn/learn.ts:1962"
    ]
   },
   {
@@ -6824,9 +6837,9 @@
    "es": "Países",
    "where": [
     "src/app/i18n.ts:52",
-    "src/fill/fill.ts:44",
+    "src/fill/fill.ts:45",
     "src/layers/packs/heritage.ts:312",
-    "src/master/master.ts:46",
+    "src/master/master.ts:47",
     "src/master/world.ts:18"
    ]
   },
@@ -6835,6 +6848,13 @@
    "es": "Los países se dibujan con sus fronteras de hoy: un equipo del pasado (la Unión Soviética, Yugoslavia) colorea todos los países que hoy lo forman. Toca un país para ver su resultado.",
    "where": [
     "src/app/i18n.ts:316"
+   ]
+  },
+  {
+   "en": "Countries by their shape alone",
+   "es": "Los países solo por su silueta",
+   "where": [
+    "src/master/master.ts:61"
    ]
   },
   {
@@ -6848,7 +6868,7 @@
    "en": "Countries, capitals, flags, cities, landmarks and more, learned for good: a little each day",
    "es": "Países, capitales, banderas, ciudades, monumentos y más, aprendidos para siempre: un poco cada día",
    "where": [
-    "src/learn/learn.ts:487"
+    "src/learn/learn.ts:492"
    ]
   },
   {
@@ -6866,7 +6886,7 @@
    "en": "Country by country",
    "es": "País por país",
    "where": [
-    "src/master/master.ts:1208"
+    "src/master/master.ts:1308"
    ]
   },
   {
@@ -7081,7 +7101,7 @@
    "en": "Culture",
    "es": "Cultura",
    "where": [
-    "src/fill/fill.ts:52"
+    "src/fill/fill.ts:53"
    ]
   },
   {
@@ -7144,11 +7164,8 @@
    "en": "Custom",
    "es": "Personalizado",
    "where": [
-    "src/addons/learn.ts:67",
-    "src/addons/learn.ts:78",
-    "src/addons/learn.ts:143",
-    "src/addons/tag.ts:7",
-    "src/fill/fill.ts:851"
+    "src/addons/learn.ts:155",
+    "src/addons/tag.ts:7"
    ]
   },
   {
@@ -7162,8 +7179,8 @@
    "en": "Custom stories",
    "es": "Historias personalizadas",
    "where": [
-    "src/addons/stories.ts:293",
-    "src/addons/stories.ts:337",
+    "src/addons/stories.ts:297",
+    "src/addons/stories.ts:341",
     "src/modes/stories.ts:218",
     "src/modes/stories.ts:520"
    ]
@@ -7272,9 +7289,9 @@
    "where": [
     "src/features.ts:175",
     "src/features.ts:177",
-    "src/learn/learn.ts:475",
-    "src/learn/learn.ts:498",
-    "src/learn/learn.ts:500"
+    "src/learn/learn.ts:480",
+    "src/learn/learn.ts:503",
+    "src/learn/learn.ts:505"
    ]
   },
   {
@@ -7288,14 +7305,14 @@
    "en": "Daily goal reached 🎯",
    "es": "Meta diaria cumplida 🎯",
    "where": [
-    "src/master/master.ts:1112"
+    "src/master/master.ts:1146"
    ]
   },
   {
    "en": "Daily goal reached: {0} answers",
    "es": "Meta diaria cumplida: {0} respuestas",
    "where": [
-    "src/master/master.ts:587"
+    "src/master/master.ts:600"
    ]
   },
   {
@@ -7402,7 +7419,7 @@
    "en": "Data master! 📊",
    "es": "¡Maestro de los datos! 📊",
    "where": [
-    "src/learn/learn.ts:2067"
+    "src/learn/learn.ts:2073"
    ]
   },
   {
@@ -7565,7 +7582,6 @@
    "en": "Deck",
    "es": "Mazo",
    "where": [
-    "src/master/master.ts:1129",
     "src/master/world.ts:34"
    ]
   },
@@ -7587,7 +7603,7 @@
    "en": "Deep digger! ⛏️",
    "es": "¡Gran excavador! ⛏️",
    "where": [
-    "src/learn/learn.ts:2067"
+    "src/learn/learn.ts:2073"
    ]
   },
   {
@@ -7918,7 +7934,7 @@
    "en": "Disaster expert! 🌋",
    "es": "¡Experto en desastres! 🌋",
    "where": [
-    "src/learn/learn.ts:2067"
+    "src/learn/learn.ts:2073"
    ]
   },
   {
@@ -7942,7 +7958,7 @@
    "en": "Disease detective! 🔬",
    "es": "¡Detective de epidemias! 🔬",
    "where": [
-    "src/learn/learn.ts:2067"
+    "src/learn/learn.ts:2073"
    ]
   },
   {
@@ -7963,7 +7979,7 @@
    "en": "Dishes of the world",
    "es": "Platos del mundo",
    "where": [
-    "src/learn/learn.ts:398"
+    "src/learn/learn.ts:400"
    ]
   },
   {
@@ -8015,7 +8031,7 @@
    "en": "Do two facts about countries go together? Guess, then see the scatter plot.",
    "es": "¿Van juntos dos datos de los países? Adivina y luego mira el diagrama de dispersión.",
    "where": [
-    "src/learn/learn.ts:428"
+    "src/learn/learn.ts:430"
    ]
   },
   {
@@ -8030,10 +8046,10 @@
    "es": "Hecho",
    "where": [
     "src/addons/player.ts:174",
-    "src/fill/fill.ts:872",
+    "src/fill/fill.ts:884",
     "src/fill/states.ts:554",
-    "src/learn/learn.ts:477",
-    "src/learn/learn.ts:499"
+    "src/learn/learn.ts:482",
+    "src/learn/learn.ts:504"
    ]
   },
   {
@@ -8047,14 +8063,14 @@
    "en": "Done: {0} of {1} right",
    "es": "Hecho: {0} de {1} bien",
    "where": [
-    "src/master/master.ts:932"
+    "src/master/master.ts:945"
    ]
   },
   {
    "en": "Done: ★ {0} of {1}",
    "es": "Hecho: ★ {0} de {1}",
    "where": [
-    "src/fill/fill.ts:618",
+    "src/fill/fill.ts:619",
     "src/fill/states.ts:396"
    ]
   },
@@ -8098,7 +8114,7 @@
    "en": "Down to the core",
    "es": "Hasta el núcleo",
    "where": [
-    "src/learn/learn.ts:418"
+    "src/learn/learn.ts:420"
    ]
   },
   {
@@ -8141,7 +8157,7 @@
    "en": "Drag the sky to look around it.",
    "es": "Arrastra el cielo para mirar alrededor.",
    "where": [
-    "src/learn/learn.ts:1061"
+    "src/learn/learn.ts:1066"
    ]
   },
   {
@@ -8320,7 +8336,7 @@
    "en": "Each colour is a state, an empire or a people of the time. Their names appear when you answer.",
    "es": "Cada color es un Estado, un imperio o un pueblo de la época. Sus nombres aparecen cuando respondes.",
    "where": [
-    "src/learn/learn.ts:2275"
+    "src/learn/learn.ts:2281"
    ]
   },
   {
@@ -8341,7 +8357,7 @@
    "en": "Each country you find is painted in with its name: right at the first try ★★★, the second ★★, the third ★; after three misses it is shown in orange. Every answer counts toward Master the world's daily goal.",
    "es": "Cada país que encuentras se colorea con su nombre: a la primera ★★★, a la segunda ★★, a la tercera ★; tras tres fallos se muestra en naranja. Cada respuesta cuenta para la meta diaria de Domina el mundo.",
    "where": [
-    "src/fill/fill.ts:825"
+    "src/fill/fill.ts:834"
    ]
   },
   {
@@ -8676,8 +8692,8 @@
    "es": "Ocho preguntas, las mismas para todos hoy",
    "where": [
     "src/features.ts:177",
-    "src/learn/learn.ts:478",
-    "src/learn/learn.ts:499"
+    "src/learn/learn.ts:483",
+    "src/learn/learn.ts:504"
    ]
   },
   {
@@ -8789,7 +8805,7 @@
    "en": "Empty the {0} map ({1} filled)?",
    "es": "¿Vaciar el mapa de {0} ({1} coloreados)?",
    "where": [
-    "src/fill/fill.ts:820"
+    "src/fill/fill.ts:829"
    ]
   },
   {
@@ -9021,7 +9037,7 @@
    "where": [
     "src/app/i18n.ts:100",
     "src/learn/tours.ts:91",
-    "src/master/master.ts:60",
+    "src/master/master.ts:72",
     "src/play/hop.ts:32",
     "src/play/names.ts:23"
    ]
@@ -9044,7 +9060,7 @@
    "en": "Events",
    "es": "Acontecimientos",
    "where": [
-    "src/addons/stories.ts:147",
+    "src/addons/stories.ts:148",
     "src/app/i18n.ts:199"
    ]
   },
@@ -9052,7 +9068,7 @@
    "en": "Events from Wikipedia (CC BY-SA).",
    "es": "Acontecimientos de Wikipedia (CC BY-SA).",
    "where": [
-    "src/learn/learn.ts:2931"
+    "src/learn/learn.ts:2938"
    ]
   },
   {
@@ -9122,7 +9138,7 @@
    "en": "Every card you have met is resting until its next day. Come back tomorrow, or practise the shakiest ones now.",
    "es": "Cada tarjeta que has visto descansa hasta su próximo día. Vuelve mañana o practica ahora las menos seguras.",
    "where": [
-    "src/master/master.ts:926"
+    "src/master/master.ts:939"
    ]
   },
   {
@@ -9151,6 +9167,13 @@
    "es": "Todos los países de un continente, nombrados",
    "where": [
     "src/learn/progress.ts:119"
+   ]
+  },
+  {
+   "en": "Every country on the map",
+   "es": "Cada país en el mapa",
+   "where": [
+    "src/master/master.ts:59"
    ]
   },
   {
@@ -9213,7 +9236,7 @@
    "en": "Every country you have met is resting until its next day. Come back tomorrow, or practise the shakiest ones now.",
    "es": "Cada país que has visto descansa hasta su próximo día. Vuelve mañana o practica ahora los menos seguros.",
    "where": [
-    "src/master/master.ts:929"
+    "src/master/master.ts:942"
    ]
   },
   {
@@ -9290,7 +9313,7 @@
    "en": "Every state you have met is resting until its next day. Come back tomorrow, or practise the shakiest ones now.",
    "es": "Cada estado que has visto descansa hasta su próximo día. Vuelve mañana o practica ahora los menos seguros.",
    "where": [
-    "src/master/master.ts:928"
+    "src/master/master.ts:941"
    ]
   },
   {
@@ -9595,7 +9618,7 @@
    "en": "Fast",
    "es": "Rápido",
    "where": [
-    "src/master/master.ts:71"
+    "src/master/master.ts:83"
    ]
   },
   {
@@ -9681,7 +9704,7 @@
    "en": "Fifty-fifty",
    "es": "Cincuenta y cincuenta",
    "where": [
-    "src/master/master.ts:76"
+    "src/master/master.ts:88"
    ]
   },
   {
@@ -9737,7 +9760,7 @@
    "en": "Fill it with",
    "es": "Llénalo con",
    "where": [
-    "src/fill/fill.ts:781"
+    "src/fill/fill.ts:790"
    ]
   },
   {
@@ -9753,18 +9776,18 @@
    "where": [
     "src/addons/panel.ts:218",
     "src/features.ts:122",
-    "src/fill/fill.ts:130",
-    "src/fill/fill.ts:744",
-    "src/fill/fill.ts:887"
+    "src/fill/fill.ts:131",
+    "src/fill/fill.ts:745",
+    "src/fill/fill.ts:899"
    ]
   },
   {
    "en": "Fill the map needs its data; check your connection.",
    "es": "Llena el mapa necesita sus datos; revisa tu conexión.",
    "where": [
-    "src/fill/fill.ts:200",
-    "src/fill/fill.ts:248",
-    "src/fill/fill.ts:737"
+    "src/fill/fill.ts:201",
+    "src/fill/fill.ts:249",
+    "src/fill/fill.ts:738"
    ]
   },
   {
@@ -9821,7 +9844,7 @@
    "en": "Filled",
    "es": "Coloreados",
    "where": [
-    "src/fill/fill.ts:563",
+    "src/fill/fill.ts:564",
     "src/fill/states.ts:347"
    ]
   },
@@ -9963,7 +9986,7 @@
    "en": "Find the country",
    "es": "Encuentra el país",
    "where": [
-    "src/learn/learn.ts:388"
+    "src/learn/learn.ts:390"
    ]
   },
   {
@@ -10098,7 +10121,7 @@
    "en": "Five more",
    "es": "Cinco más",
    "where": [
-    "src/master/master.ts:937"
+    "src/master/master.ts:950"
    ]
   },
   {
@@ -10140,7 +10163,7 @@
    "en": "Flag",
    "es": "Bandera",
    "where": [
-    "src/master/master.ts:788"
+    "src/master/master.ts:801"
    ]
   },
   {
@@ -10154,9 +10177,9 @@
    "en": "Flags",
    "es": "Banderas",
    "where": [
-    "src/fill/fill.ts:46",
-    "src/learn/learn.ts:389",
-    "src/master/master.ts:45",
+    "src/fill/fill.ts:47",
+    "src/learn/learn.ts:391",
+    "src/master/master.ts:46",
     "src/master/world.ts:17"
    ]
   },
@@ -10475,21 +10498,21 @@
    "en": "Four moments of deep time, such as the first fish, the asteroid and the first flowers: put them in order, oldest first.",
    "es": "Cuatro momentos del tiempo profundo, como los primeros peces, el asteroide y las primeras flores: ordénalos, del más antiguo al más reciente.",
    "where": [
-    "src/learn/learn.ts:393"
+    "src/learn/learn.ts:395"
    ]
   },
   {
    "en": "Four things from the stories, such as a temple, an invention and a painting: put them in time, oldest first.",
    "es": "Cuatro cosas de las historias, como un templo, un invento y una pintura: ordénalas en el tiempo, de la más antigua a la más reciente.",
    "where": [
-    "src/learn/learn.ts:394"
+    "src/learn/learn.ts:396"
    ]
   },
   {
    "en": "Four things under our feet, from a metro station to the inner core: put them in order, shallowest first.",
    "es": "Cuatro cosas bajo nuestros pies, de una estación de metro al núcleo interno: ordénalas de la menos a la más profunda.",
    "where": [
-    "src/learn/learn.ts:418"
+    "src/learn/learn.ts:420"
    ]
   },
   {
@@ -10753,14 +10776,14 @@
    "en": "From the add-on “{0}”",
    "es": "Del complemento «{0}»",
    "where": [
-    "src/addons/stories.ts:326"
+    "src/addons/stories.ts:330"
    ]
   },
   {
    "en": "From the add-on “{0}” by {1}",
    "es": "Del complemento «{0}» de {1}",
    "where": [
-    "src/addons/stories.ts:326"
+    "src/addons/stories.ts:330"
    ]
   },
   {
@@ -10802,7 +10825,7 @@
    "en": "From which period are its fossils?",
    "es": "¿De qué periodo son sus fósiles?",
    "where": [
-    "src/learn/learn.ts:1691"
+    "src/learn/learn.ts:1696"
    ]
   },
   {
@@ -11007,7 +11030,7 @@
    "en": "Game",
    "es": "Juego",
    "where": [
-    "src/learn/learn.ts:462",
+    "src/learn/learn.ts:464",
     "src/play/host.ts:158"
    ]
   },
@@ -11031,7 +11054,7 @@
    "es": "Juegos del mundo",
    "where": [
     "src/app/i18n.ts:231",
-    "src/learn/learn.ts:2566",
+    "src/learn/learn.ts:2572",
     "src/modes/stories.ts:205"
    ]
   },
@@ -11039,7 +11062,7 @@
    "en": "Games of time",
    "es": "Juegos del tiempo",
    "where": [
-    "src/learn/learn.ts:463"
+    "src/learn/learn.ts:465"
    ]
   },
   {
@@ -11131,7 +11154,7 @@
    "en": "Geography master! 🏆",
    "es": "¡Maestro de la geografía! 🏆",
    "where": [
-    "src/learn/learn.ts:2067"
+    "src/learn/learn.ts:2073"
    ]
   },
   {
@@ -11279,7 +11302,7 @@
    "es": "Continuar",
    "where": [
     "src/fill/states.ts:533",
-    "src/master/master.ts:905"
+    "src/master/master.ts:918"
    ]
   },
   {
@@ -11342,7 +11365,7 @@
    "en": "Gold, carbon, iron...: which cosmic process made most of it?",
    "es": "El oro, el carbono, el hierro...: ¿qué proceso del cosmos formó la mayor parte?",
    "where": [
-    "src/learn/learn.ts:427"
+    "src/learn/learn.ts:429"
    ]
   },
   {
@@ -11363,7 +11386,7 @@
    "en": "Golden ears! 🎧",
    "es": "¡Oído de oro! 🎧",
    "where": [
-    "src/learn/learn.ts:2067"
+    "src/learn/learn.ts:2073"
    ]
   },
   {
@@ -11428,8 +11451,8 @@
    "en": "Great job! 🌍",
    "es": "¡Muy bien! 🌍",
    "where": [
-    "src/addons/player.ts:443",
-    "src/learn/learn.ts:2068"
+    "src/addons/player.ts:444",
+    "src/learn/learn.ts:2074"
    ]
   },
   {
@@ -11517,7 +11540,7 @@
    "en": "Green thumb! 🌿",
    "es": "¡Mano verde! 🌿",
    "where": [
-    "src/learn/learn.ts:2067"
+    "src/learn/learn.ts:2073"
    ]
   },
   {
@@ -11637,7 +11660,7 @@
    "en": "Guess the link",
    "es": "Adivina la relación",
    "where": [
-    "src/learn/learn.ts:428"
+    "src/learn/learn.ts:430"
    ]
   },
   {
@@ -11645,8 +11668,8 @@
    "es": "Visitas guiadas",
    "where": [
     "src/addons/panel.ts:216",
-    "src/learn/learn.ts:290",
-    "src/learn/learn.ts:2579",
+    "src/learn/learn.ts:292",
+    "src/learn/learn.ts:2585",
     "src/learn/progress.ts:383"
    ]
   },
@@ -11753,7 +11776,7 @@
    "en": "Hard",
    "es": "Difícil",
    "where": [
-    "src/master/master.ts:759",
+    "src/master/master.ts:772",
     "src/play/hop.ts:33",
     "src/sky/scope-views.ts:48"
    ]
@@ -11762,14 +11785,14 @@
    "en": "Hard: every World Heritage site with a picture",
    "es": "Difícil: todos los sitios del Patrimonio de la Humanidad con imagen",
    "where": [
-    "src/master/master.ts:1146"
+    "src/master/master.ts:1264"
    ]
   },
   {
    "en": "Hard: every city of a million people or more",
    "es": "Difícil: todas las ciudades de un millón de habitantes o más",
    "where": [
-    "src/master/master.ts:1145"
+    "src/master/master.ts:1263"
    ]
   },
   {
@@ -11865,7 +11888,7 @@
    "en": "Heir of the ages! 🏺",
    "es": "¡Heredero de los siglos! 🏺",
    "where": [
-    "src/learn/learn.ts:2067"
+    "src/learn/learn.ts:2073"
    ]
   },
   {
@@ -11928,7 +11951,7 @@
    "en": "Here is {0}.",
    "es": "Aquí está {0}.",
    "where": [
-    "src/learn/learn.ts:2027"
+    "src/learn/learn.ts:2033"
    ]
   },
   {
@@ -11942,7 +11965,7 @@
    "en": "Heritage explorer! 🏛️",
    "es": "¡Explorador del patrimonio! 🏛️",
    "where": [
-    "src/learn/learn.ts:2067"
+    "src/learn/learn.ts:2073"
    ]
   },
   {
@@ -11963,8 +11986,8 @@
    "en": "Hide the text",
    "es": "Ocultar el texto",
    "where": [
-    "src/addons/player.ts:610",
-    "src/learn/learn.ts:2689"
+    "src/addons/player.ts:612",
+    "src/learn/learn.ts:2696"
    ]
   },
   {
@@ -12016,7 +12039,7 @@
    "en": "Highest point",
    "es": "Punto más alto",
    "where": [
-    "src/fill/fill.ts:84",
+    "src/fill/fill.ts:85",
     "src/layers/packs/facts.ts:415",
     "src/tools/tools.ts:169"
    ]
@@ -12110,7 +12133,7 @@
    "en": "History and culture",
    "es": "Historia y cultura",
    "where": [
-    "src/learn/learn.ts:2566"
+    "src/learn/learn.ts:2572"
    ]
   },
   {
@@ -12124,14 +12147,14 @@
    "en": "History master! 🏆",
    "es": "¡Maestro de la historia! 🏆",
    "where": [
-    "src/learn/learn.ts:2067"
+    "src/learn/learn.ts:2073"
    ]
   },
   {
    "en": "History, culture, life, sport and travel",
    "es": "Historia, cultura, vida, deporte y viajes",
    "where": [
-    "src/learn/learn.ts:464"
+    "src/learn/learn.ts:466"
    ]
   },
   {
@@ -12286,7 +12309,7 @@
    "en": "How deep?",
    "es": "¿Qué tan hondo?",
    "where": [
-    "src/learn/learn.ts:417"
+    "src/learn/learn.ts:419"
    ]
   },
   {
@@ -12440,7 +12463,7 @@
    "en": "Hungarian, Swahili, Malagasy...: which family does each language belong to?",
    "es": "Húngaro, suajili, malgache...: ¿a qué familia pertenece cada lengua?",
    "where": [
-    "src/learn/learn.ts:408"
+    "src/learn/learn.ts:410"
    ]
   },
   {
@@ -13341,7 +13364,7 @@
    "en": "In the stories",
    "es": "En las historias",
    "where": [
-    "src/learn/learn.ts:2865"
+    "src/learn/learn.ts:2872"
    ]
   },
   {
@@ -13362,7 +13385,7 @@
    "en": "In which period did it live?",
    "es": "¿En qué periodo vivió?",
    "where": [
-    "src/learn/learn.ts:1691"
+    "src/learn/learn.ts:1696"
    ]
   },
   {
@@ -13679,7 +13702,7 @@
    "where": [
     "src/app/i18n.ts:258",
     "src/layers/packs/heritage.ts:472",
-    "src/learn/learn.ts:2566",
+    "src/learn/learn.ts:2572",
     "src/modes/stories.ts:214",
     "src/play/pin.ts:24"
    ]
@@ -13695,7 +13718,7 @@
    "en": "Inventive mind! 💡",
    "es": "¡Mente inventiva! 💡",
    "where": [
-    "src/learn/learn.ts:2067"
+    "src/learn/learn.ts:2073"
    ]
   },
   {
@@ -13781,14 +13804,14 @@
    "en": "It borders {0}.",
    "es": "Limita con {0}.",
    "where": [
-    "src/fill/fill.ts:596"
+    "src/fill/fill.ts:597"
    ]
   },
   {
    "en": "It came from: {0}.",
    "es": "Vino de: {0}.",
    "where": [
-    "src/learn/learn.ts:1935"
+    "src/learn/learn.ts:1941"
    ]
   },
   {
@@ -13830,14 +13853,14 @@
    "en": "It is also the biggest of the four.",
    "es": "También es la más grande de las cuatro.",
    "where": [
-    "src/master/master.ts:886"
+    "src/master/master.ts:899"
    ]
   },
   {
    "en": "It is best in {0}. ",
    "es": "Su mejor mes es {1}. ",
    "where": [
-    "src/learn/learn.ts:1987"
+    "src/learn/learn.ts:1993"
    ]
   },
   {
@@ -13851,8 +13874,8 @@
    "en": "It is in {0}.",
    "es": "Está en {0}.",
    "where": [
-    "src/fill/fill.ts:599",
-    "src/learn/learn.ts:2001",
+    "src/fill/fill.ts:600",
+    "src/learn/learn.ts:2007",
     "src/play/outline.ts:115"
    ]
   },
@@ -13860,7 +13883,7 @@
    "en": "It is inside the circle.",
    "es": "Está dentro del círculo.",
    "where": [
-    "src/fill/fill.ts:588",
+    "src/fill/fill.ts:589",
     "src/fill/states.ts:367"
    ]
   },
@@ -13875,21 +13898,21 @@
    "en": "It is the capital of {0}.",
    "es": "Es la capital de {0}.",
    "where": [
-    "src/master/master.ts:873"
+    "src/master/master.ts:886"
    ]
   },
   {
    "en": "It is the flag of {0}.",
    "es": "Es la bandera de {0}.",
    "where": [
-    "src/master/master.ts:874"
+    "src/master/master.ts:887"
    ]
   },
   {
    "en": "It is {0}",
    "es": "Es {0}",
    "where": [
-    "src/fill/fill.ts:510",
+    "src/fill/fill.ts:511",
     "src/fill/states.ts:326"
    ]
   },
@@ -13906,8 +13929,8 @@
    "where": [
     "src/master/extra.ts:120",
     "src/master/extra.ts:495",
-    "src/master/master.ts:873",
-    "src/master/master.ts:875",
+    "src/master/master.ts:886",
+    "src/master/master.ts:888",
     "src/master/packs.ts:236"
    ]
   },
@@ -13922,21 +13945,21 @@
    "en": "It is: ",
    "es": "Es: ",
    "where": [
-    "src/learn/learn.ts:1974"
+    "src/learn/learn.ts:1980"
    ]
   },
   {
    "en": "It is: {0}.",
    "es": "Es: {0}.",
    "where": [
-    "src/addons/player.ts:367"
+    "src/addons/player.ts:368"
    ]
   },
   {
    "en": "It is: {0}. ",
    "es": "Es: {0}. ",
    "where": [
-    "src/learn/learn.ts:1941"
+    "src/learn/learn.ts:1947"
    ]
   },
   {
@@ -13978,9 +14001,9 @@
    "en": "It was ",
    "es": "Era ",
    "where": [
-    "src/learn/learn.ts:1003",
-    "src/learn/learn.ts:1010",
-    "src/learn/learn.ts:1085"
+    "src/learn/learn.ts:1008",
+    "src/learn/learn.ts:1015",
+    "src/learn/learn.ts:1090"
    ]
   },
   {
@@ -13994,8 +14017,8 @@
    "en": "It was {0}.",
    "es": "Era {0}.",
    "where": [
-    "src/learn/learn.ts:1956",
-    "src/learn/learn.ts:2014",
+    "src/learn/learn.ts:1962",
+    "src/learn/learn.ts:2020",
     "src/play/lifeguess.ts:176",
     "src/play/outline.ts:211"
    ]
@@ -14004,15 +14027,15 @@
    "en": "It was: ",
    "es": "Era: ",
    "where": [
-    "src/learn/learn.ts:1975",
-    "src/learn/learn.ts:1976"
+    "src/learn/learn.ts:1981",
+    "src/learn/learn.ts:1982"
    ]
   },
   {
    "en": "It was: {0}. ",
    "es": "Era: {0}. ",
    "where": [
-    "src/learn/learn.ts:1967"
+    "src/learn/learn.ts:1973"
    ]
   },
   {
@@ -14301,7 +14324,7 @@
    "es": "Viajes y rutas comerciales",
    "where": [
     "src/app/i18n.ts:234",
-    "src/learn/learn.ts:2566",
+    "src/learn/learn.ts:2572",
     "src/modes/stories.ts:206"
    ]
   },
@@ -14426,8 +14449,8 @@
    "en": "Keep exploring! 🧭",
    "es": "¡Sigue explorando! 🧭",
    "where": [
-    "src/addons/player.ts:443",
-    "src/learn/learn.ts:2068"
+    "src/addons/player.ts:444",
+    "src/learn/learn.ts:2074"
    ]
   },
   {
@@ -14747,7 +14770,7 @@
    "en": "Landmarks",
    "es": "Maravillas",
    "where": [
-    "src/master/master.ts:51"
+    "src/master/master.ts:52"
    ]
   },
   {
@@ -14778,7 +14801,7 @@
    "en": "Language master! 🗣️",
    "es": "¡Maestro de las lenguas! 🗣️",
    "where": [
-    "src/learn/learn.ts:2067"
+    "src/learn/learn.ts:2073"
    ]
   },
   {
@@ -14793,7 +14816,7 @@
    "es": "Idiomas",
    "where": [
     "src/app/i18n.ts:88",
-    "src/fill/fill.ts:50",
+    "src/fill/fill.ts:51",
     "src/guide/guide.ts:605",
     "src/layers/packs/facts.ts:81"
    ]
@@ -14830,7 +14853,7 @@
    "en": "Largest first",
    "es": "Más grandes primero",
    "where": [
-    "src/fill/fill.ts:48",
+    "src/fill/fill.ts:49",
     "src/fill/states.ts:29"
    ]
   },
@@ -14982,7 +15005,7 @@
    "es": "Aprender",
    "where": [
     "src/app/i18n.ts:39",
-    "src/master/master.ts:55"
+    "src/master/master.ts:67"
    ]
   },
   {
@@ -15229,7 +15252,7 @@
    "es": "La vida en el tiempo",
    "where": [
     "src/app/i18n.ts:221",
-    "src/learn/learn.ts:2566",
+    "src/learn/learn.ts:2572",
     "src/modes/stories.ts:204"
    ]
   },
@@ -15417,7 +15440,7 @@
    "where": [
     "src/addons/player.ts:239",
     "src/addons/player.ts:240",
-    "src/addons/player.ts:312",
+    "src/addons/player.ts:313",
     "src/ui/audio.ts:203"
    ]
   },
@@ -15432,7 +15455,7 @@
    "en": "Listen to a short clip of an instrument, a piece or a style of music, and name it.",
    "es": "Escucha un fragmento de un instrumento, una obra o un estilo musical, y di cuál es.",
    "where": [
-    "src/learn/learn.ts:409"
+    "src/learn/learn.ts:411"
    ]
   },
   {
@@ -15481,7 +15504,7 @@
    "en": "Little or no link",
    "es": "Casi ninguna relación",
    "where": [
-    "src/learn/learn.ts:2354"
+    "src/learn/learn.ts:2360"
    ]
   },
   {
@@ -15738,21 +15761,21 @@
    "en": "Look at a masterpiece and pick the artist who made it.",
    "es": "Mira una obra maestra y elige al artista que la hizo.",
    "where": [
-    "src/learn/learn.ts:411"
+    "src/learn/learn.ts:413"
    ]
   },
   {
    "en": "Look at a picture of a World Heritage site and name it.",
    "es": "Mira la foto de un sitio del Patrimonio Mundial y di cuál es.",
    "where": [
-    "src/learn/learn.ts:412"
+    "src/learn/learn.ts:414"
    ]
   },
   {
    "en": "Look inside the circle.",
    "es": "Mira dentro del círculo.",
    "where": [
-    "src/fill/fill.ts:587"
+    "src/fill/fill.ts:588"
    ]
   },
   {
@@ -15864,7 +15887,7 @@
    "en": "Lowest point",
    "es": "Punto más bajo",
    "where": [
-    "src/fill/fill.ts:87"
+    "src/fill/fill.ts:88"
    ]
   },
   {
@@ -15973,6 +15996,13 @@
    ]
   },
   {
+   "en": "Made by Mundora",
+   "es": "Hecho por Mundora",
+   "where": [
+    "src/ui/fold.ts:53"
+   ]
+  },
+  {
    "en": "Made by people",
    "es": "Hecho por personas",
    "where": [
@@ -16076,7 +16106,7 @@
    "en": "Main export",
    "es": "Principal exportación",
    "where": [
-    "src/fill/fill.ts:85"
+    "src/fill/fill.ts:86"
    ]
   },
   {
@@ -16243,7 +16273,7 @@
    "where": [
     "src/addons/player.ts:217",
     "src/compare/compare.ts:342",
-    "src/learn/learn.ts:1788",
+    "src/learn/learn.ts:1793",
     "src/play/host.ts:158",
     "src/ui/mapstyle.ts:10"
    ]
@@ -16307,7 +16337,7 @@
    "es": "Maratón",
    "where": [
     "src/learn/progress.ts:187",
-    "src/master/master.ts:57"
+    "src/master/master.ts:69"
    ]
   },
   {
@@ -16430,7 +16460,7 @@
    "en": "Master detective! 🕵️",
    "es": "¡Gran detective! 🕵️",
    "where": [
-    "src/learn/learn.ts:2067"
+    "src/learn/learn.ts:2073"
    ]
   },
   {
@@ -16475,16 +16505,16 @@
     "src/addons/panel.ts:219",
     "src/features.ts:137",
     "src/features.ts:140",
-    "src/fill/fill.ts:822",
-    "src/learn/learn.ts:486"
+    "src/fill/fill.ts:831",
+    "src/learn/learn.ts:491"
    ]
   },
   {
    "en": "Master the world needs its data; check your connection.",
    "es": "Domina el mundo necesita sus datos; revisa tu conexión.",
    "where": [
-    "src/master/master.ts:308",
-    "src/master/master.ts:1078"
+    "src/master/master.ts:321",
+    "src/master/master.ts:1096"
    ]
   },
   {
@@ -16498,7 +16528,7 @@
    "en": "Mastered today: {0}",
    "es": "Dominados hoy: {0}",
    "where": [
-    "src/master/master.ts:935"
+    "src/master/master.ts:948"
    ]
   },
   {
@@ -16527,49 +16557,49 @@
    "en": "Match finds, works and rulers to their civilization.",
    "es": "Relaciona hallazgos, obras y gobernantes con su civilización.",
    "where": [
-    "src/learn/learn.ts:400"
+    "src/learn/learn.ts:402"
    ]
   },
   {
    "en": "Match fossils and ancient animals to their geologic period.",
    "es": "Relaciona fósiles y animales antiguos con su periodo geológico.",
    "where": [
-    "src/learn/learn.ts:401"
+    "src/learn/learn.ts:403"
    ]
   },
   {
    "en": "Match people, works and inventions to their era.",
    "es": "Relaciona personas, obras e inventos con su época.",
    "where": [
-    "src/learn/learn.ts:399"
+    "src/learn/learn.ts:401"
    ]
   },
   {
    "en": "Match places, people and discoveries to the epidemic they belong to: the Black Death, smallpox, cholera, the 1918 flu...",
    "es": "Relaciona lugares, personas y descubrimientos con la epidemia a la que pertenecen: la peste negra, la viruela, el cólera, la gripe de 1918...",
    "where": [
-    "src/learn/learn.ts:405"
+    "src/learn/learn.ts:407"
    ]
   },
   {
    "en": "Match places, people and goods to the great journey or trade route they belong to.",
    "es": "Relaciona lugares, personas y mercancías con el gran viaje o la ruta comercial a la que pertenecen.",
    "where": [
-    "src/learn/learn.ts:403"
+    "src/learn/learn.ts:405"
    ]
   },
   {
    "en": "Match sacred places, texts and teachers to the faith or school of thought they belong to.",
    "es": "Relaciona lugares sagrados, textos y maestros con la religión o la escuela de pensamiento a la que pertenecen.",
    "where": [
-    "src/learn/learn.ts:404"
+    "src/learn/learn.ts:406"
    ]
   },
   {
    "en": "Match towns, witnesses and discoveries to the eruption, earthquake or tsunami they belong to.",
    "es": "Relaciona pueblos, testigos y descubrimientos con la erupción, el terremoto o el tsunami al que pertenecen.",
    "where": [
-    "src/learn/learn.ts:406"
+    "src/learn/learn.ts:408"
    ]
   },
   {
@@ -16640,7 +16670,7 @@
    "en": "Measured down from the ground, or from the sea’s surface for trenches, wrecks and dives.",
    "es": "Medido desde el suelo, o desde la superficie del mar para fosas, naufragios y buceos.",
    "where": [
-    "src/learn/learn.ts:1853"
+    "src/learn/learn.ts:1859"
    ]
   },
   {
@@ -16753,10 +16783,10 @@
    "en": "Menu",
    "es": "Menú",
    "where": [
-    "src/fill/fill.ts:640",
-    "src/fill/fill.ts:666",
+    "src/fill/fill.ts:641",
+    "src/fill/fill.ts:667",
     "src/fill/states.ts:421",
-    "src/master/master.ts:959",
+    "src/master/master.ts:972",
     "src/onmap/onmap.ts:501"
    ]
   },
@@ -16874,7 +16904,7 @@
    "en": "Mexico, the United States, Brazil, Argentina, Colombia, Chile, Peru, Spain, Canada, Australia, Germany and India. A state that is a city of its own (Mexico City, Berlin…) has no capital to ask; where a capital is shared or moves with the seasons, it is explained.",
    "es": "México, Estados Unidos, Brasil, Argentina, Colombia, Chile, Perú, España, Canadá, Australia, Alemania y la India. Un estado que es una ciudad en sí mismo (Ciudad de México, Berlín…) no tiene capital que preguntar; si una capital se comparte o cambia con las estaciones, se explica.",
    "where": [
-    "src/master/master.ts:1227"
+    "src/master/master.ts:1332"
    ]
   },
   {
@@ -16938,7 +16968,7 @@
    "en": "Midnight zone (1 000–4 000 m)",
    "es": "Zona de medianoche (1 000–4 000 m)",
    "where": [
-    "src/learn/learn.ts:1466"
+    "src/learn/learn.ts:1471"
    ]
   },
   {
@@ -17209,8 +17239,8 @@
    "en": "More about it",
    "es": "Más sobre esto",
    "where": [
-    "src/addons/player.ts:291",
-    "src/addons/player.ts:622"
+    "src/addons/player.ts:292",
+    "src/addons/player.ts:624"
    ]
   },
   {
@@ -17249,7 +17279,8 @@
    "en": "More quizzes",
    "es": "Más concursos",
    "where": [
-    "src/master/master.ts:1219"
+    "src/master/master.ts:1185",
+    "src/master/master.ts:1324"
    ]
   },
   {
@@ -17291,7 +17322,7 @@
    "en": "Most people first",
    "es": "Más poblados primero",
    "where": [
-    "src/fill/fill.ts:47",
+    "src/fill/fill.ts:48",
     "src/fill/states.ts:28"
    ]
   },
@@ -17406,7 +17437,7 @@
    "en": "Mundora · Daily challenge",
    "es": "Mundora · Reto del día",
    "where": [
-    "src/learn/learn.ts:1619"
+    "src/learn/learn.ts:1624"
    ]
   },
   {
@@ -17474,7 +17505,7 @@
    "es": "Música y baile",
    "where": [
     "src/app/i18n.ts:249",
-    "src/learn/learn.ts:2566",
+    "src/learn/learn.ts:2572",
     "src/modes/stories.ts:211"
    ]
   },
@@ -17490,7 +17521,7 @@
    "es": "Apagar la música",
    "where": [
     "src/addons/player.ts:225",
-    "src/addons/player.ts:604"
+    "src/addons/player.ts:606"
    ]
   },
   {
@@ -17498,7 +17529,7 @@
    "es": "Encender la música",
    "where": [
     "src/addons/player.ts:225",
-    "src/addons/player.ts:604"
+    "src/addons/player.ts:606"
    ]
   },
   {
@@ -17700,7 +17731,7 @@
    "en": "Name the sea feature",
    "es": "Nombra la forma submarina",
    "where": [
-    "src/learn/learn.ts:420"
+    "src/learn/learn.ts:422"
    ]
   },
   {
@@ -17841,7 +17872,7 @@
    "en": "National animal",
    "es": "Animal nacional",
    "where": [
-    "src/fill/fill.ts:84"
+    "src/fill/fill.ts:85"
    ]
   },
   {
@@ -17862,7 +17893,7 @@
    "en": "National flower or tree",
    "es": "Flor o árbol nacional",
    "where": [
-    "src/fill/fill.ts:87"
+    "src/fill/fill.ts:88"
    ]
   },
   {
@@ -17916,7 +17947,7 @@
    "es": "Desastres naturales",
    "where": [
     "src/app/i18n.ts:246",
-    "src/learn/learn.ts:2566",
+    "src/learn/learn.ts:2572",
     "src/modes/stories.ts:210"
    ]
   },
@@ -17966,18 +17997,18 @@
    "en": "Nature",
    "es": "Naturaleza",
    "where": [
-    "src/fill/fill.ts:52",
+    "src/fill/fill.ts:53",
     "src/green/finder.ts:122",
-    "src/master/master.ts:52",
     "src/onmap/onmap.ts:43",
-    "src/ui/credits.ts:15"
+    "src/ui/credits.ts:15",
+    "src/wild/finder.ts:87"
    ]
   },
   {
    "en": "Nature expert! 🐾",
    "es": "¡Experto en naturaleza! 🐾",
    "where": [
-    "src/learn/learn.ts:2067"
+    "src/learn/learn.ts:2073"
    ]
   },
   {
@@ -18163,14 +18194,14 @@
    "en": "Needs an internet connection ({0}).",
    "es": "Necesita conexión a internet ({0}).",
    "where": [
-    "src/learn/learn.ts:2935"
+    "src/learn/learn.ts:2942"
    ]
   },
   {
    "en": "Needs an internet connection.",
    "es": "Necesita conexión a internet.",
    "where": [
-    "src/learn/learn.ts:2934"
+    "src/learn/learn.ts:2941"
    ]
   },
   {
@@ -18314,11 +18345,11 @@
    "en": "New badge",
    "es": "Nueva insignia",
    "where": [
-    "src/fill/fill.ts:439",
+    "src/fill/fill.ts:440",
     "src/fill/states.ts:266",
-    "src/learn/learn.ts:372",
-    "src/master/master.ts:561",
-    "src/master/master.ts:713"
+    "src/learn/learn.ts:374",
+    "src/master/master.ts:574",
+    "src/master/master.ts:726"
    ]
   },
   {
@@ -18336,14 +18367,14 @@
    "en": "New cards come in this order",
    "es": "Las tarjetas nuevas llegan en este orden",
    "where": [
-    "src/master/master.ts:1211"
+    "src/master/master.ts:1314"
    ]
   },
   {
    "en": "New countries come in this order",
    "es": "Los países nuevos llegan en este orden",
    "where": [
-    "src/master/master.ts:1211"
+    "src/master/master.ts:1314"
    ]
   },
   {
@@ -18358,15 +18389,15 @@
    "en": "New personal best!",
    "es": "¡Nuevo récord personal!",
    "where": [
-    "src/addons/player.ts:445",
-    "src/learn/learn.ts:2079"
+    "src/addons/player.ts:446",
+    "src/learn/learn.ts:2085"
    ]
   },
   {
    "en": "New states come in this order",
    "es": "Los estados nuevos llegan en este orden",
    "where": [
-    "src/master/master.ts:1211"
+    "src/master/master.ts:1314"
    ]
   },
   {
@@ -18380,10 +18411,10 @@
    "en": "Next",
    "es": "Siguiente",
    "where": [
-    "src/addons/player.ts:344",
-    "src/addons/player.ts:586",
+    "src/addons/player.ts:345",
+    "src/addons/player.ts:588",
     "src/deeptime/deeptime.ts:1143",
-    "src/fill/fill.ts:517",
+    "src/fill/fill.ts:518",
     "src/fill/states.ts:327"
    ]
   },
@@ -18448,7 +18479,7 @@
    "en": "Next: {0}",
    "es": "Siguiente: {0}",
    "where": [
-    "src/fill/fill.ts:633",
+    "src/fill/fill.ts:634",
     "src/fill/states.ts:414"
    ]
   },
@@ -18528,7 +18559,7 @@
    "en": "No add-on with stories is on. Add-ons are installed and turned on in Settings → Add-ons.",
    "es": "No hay ningún complemento con historias activado. Los complementos se instalan y activan en Ajustes → Complementos.",
    "where": [
-    "src/addons/stories.ts:274"
+    "src/addons/stories.ts:275"
    ]
   },
   {
@@ -18542,7 +18573,7 @@
    "en": "No answer",
    "es": "Sin respuesta",
    "where": [
-    "src/addons/player.ts:393"
+    "src/addons/player.ts:394"
    ]
   },
   {
@@ -18953,7 +18984,7 @@
    "es": "Normal",
    "where": [
     "src/guide/export.ts:22",
-    "src/master/master.ts:71"
+    "src/master/master.ts:83"
    ]
   },
   {
@@ -18976,7 +19007,7 @@
    "en": "North and Central America",
    "es": "Norte y Centroamérica",
    "where": [
-    "src/master/master.ts:61",
+    "src/master/master.ts:73",
     "src/play/names.ts:23"
    ]
   },
@@ -19084,7 +19115,7 @@
    "en": "Not quite. ",
    "es": "No exactamente. ",
    "where": [
-    "src/learn/learn.ts:1090"
+    "src/learn/learn.ts:1095"
    ]
   },
   {
@@ -19119,7 +19150,7 @@
    "en": "Not there.",
    "es": "No es ahí.",
    "where": [
-    "src/addons/player.ts:395"
+    "src/addons/player.ts:396"
    ]
   },
   {
@@ -19235,14 +19266,14 @@
    "en": "Nothing due today 🎉",
    "es": "Nada pendiente hoy 🎉",
    "where": [
-    "src/master/master.ts:924"
+    "src/master/master.ts:937"
    ]
   },
   {
    "en": "Nothing due today: practise the shakiest ones.",
    "es": "Nada para hoy: practica los menos seguros.",
    "where": [
-    "src/master/master.ts:1179"
+    "src/master/master.ts:1282"
    ]
   },
   {
@@ -19426,7 +19457,7 @@
    "en": "Ocean explorer! 🌊",
    "es": "¡Explorador del océano! 🌊",
    "where": [
-    "src/learn/learn.ts:2067"
+    "src/learn/learn.ts:2073"
    ]
   },
   {
@@ -19455,7 +19486,7 @@
    "es": "Oceanía",
    "where": [
     "src/app/i18n.ts:105",
-    "src/master/master.ts:61",
+    "src/master/master.ts:73",
     "src/play/names.ts:23",
     "src/play/outline.ts:22"
    ]
@@ -19506,14 +19537,14 @@
    "en": "Official in {0}",
    "es": "Oficial en {0}",
    "where": [
-    "src/learn/learn.ts:2493"
+    "src/learn/learn.ts:2499"
    ]
   },
   {
    "en": "Official in {0} and {1} more",
    "es": "Oficial en {0} y {1} más",
    "where": [
-    "src/learn/learn.ts:2492"
+    "src/learn/learn.ts:2498"
    ]
   },
   {
@@ -19577,7 +19608,7 @@
    "en": "Oldest first:",
    "es": "Del más antiguo al más reciente:",
    "where": [
-    "src/learn/learn.ts:2168"
+    "src/learn/learn.ts:2174"
    ]
   },
   {
@@ -19996,17 +20027,17 @@
    "en": "On this day",
    "es": "Tal día como hoy",
    "where": [
-    "src/addons/learn.ts:128",
+    "src/addons/learn.ts:140",
     "src/features.ts:168",
-    "src/learn/learn.ts:291",
-    "src/learn/learn.ts:2867"
+    "src/learn/learn.ts:293",
+    "src/learn/learn.ts:2874"
    ]
   },
   {
    "en": "On this day in your add-ons",
    "es": "Tal día como hoy en tus complementos",
    "where": [
-    "src/addons/learn.ts:119"
+    "src/addons/learn.ts:131"
    ]
   },
   {
@@ -20055,7 +20086,7 @@
    "en": "One of them is in {0}.",
    "es": "Uno de ellos está en {0}.",
    "where": [
-    "src/fill/fill.ts:589"
+    "src/fill/fill.ts:590"
    ]
   },
   {
@@ -20325,7 +20356,14 @@
    "en": "Order",
    "es": "Orden",
    "where": [
-    "src/master/master.ts:1207"
+    "src/master/master.ts:1307"
+   ]
+  },
+  {
+   "en": "Order, pace, typing, sounds and reminder",
+   "es": "Orden, ritmo, escritura, sonidos y recordatorio",
+   "where": [
+    "src/master/master.ts:1313"
    ]
   },
   {
@@ -20470,7 +20508,7 @@
    "en": "Our planet",
    "es": "Nuestro planeta",
    "where": [
-    "src/learn/learn.ts:2566"
+    "src/learn/learn.ts:2572"
    ]
   },
   {
@@ -20514,7 +20552,7 @@
    "en": "Out of hearts: {0} points",
    "es": "Sin corazones: {0} puntos",
    "where": [
-    "src/master/master.ts:939"
+    "src/master/master.ts:952"
    ]
   },
   {
@@ -20568,7 +20606,7 @@
    "en": "Outlines",
    "es": "Siluetas",
    "where": [
-    "src/master/master.ts:49",
+    "src/master/master.ts:50",
     "src/master/world.ts:19"
    ]
   },
@@ -20647,7 +20685,7 @@
    "en": "Pace after an answer",
    "es": "Ritmo tras responder",
    "where": [
-    "src/master/master.ts:1212"
+    "src/master/master.ts:1315"
    ]
   },
   {
@@ -20773,7 +20811,7 @@
    "en": "Paper, algebra, the 365-day year, the tomato…: which past civilization gave it to us?",
    "es": "El papel, el álgebra, el año de 365 días, el tomate…: ¿qué civilización del pasado nos lo dio?",
    "where": [
-    "src/learn/learn.ts:422"
+    "src/learn/learn.ts:424"
    ]
   },
   {
@@ -20908,9 +20946,9 @@
    "en": "Pause",
    "es": "Pausa",
    "where": [
-    "src/addons/player.ts:588",
-    "src/learn/learn.ts:2683",
-    "src/master/master.ts:905",
+    "src/addons/player.ts:590",
+    "src/learn/learn.ts:2690",
+    "src/master/master.ts:918",
     "src/space/around.ts:1261",
     "src/ui/audio.ts:203"
    ]
@@ -20933,7 +20971,7 @@
    "en": "Peek",
    "es": "Espiar",
    "where": [
-    "src/master/master.ts:78"
+    "src/master/master.ts:90"
    ]
   },
   {
@@ -20955,7 +20993,7 @@
    "en": "People",
    "es": "Personas",
    "where": [
-    "src/fill/fill.ts:52",
+    "src/fill/fill.ts:53",
     "src/guide/guide.ts:50"
    ]
   },
@@ -21275,14 +21313,14 @@
    "en": "Pick the right capital city.",
    "es": "Elige la capital correcta.",
    "where": [
-    "src/learn/learn.ts:390"
+    "src/learn/learn.ts:392"
    ]
   },
   {
    "en": "Pick the year it was built, made or first recorded.",
    "es": "Elige el año en que se construyó, se hizo o aparece por primera vez.",
    "where": [
-    "src/learn/learn.ts:397"
+    "src/learn/learn.ts:399"
    ]
   },
   {
@@ -21430,7 +21468,7 @@
    "es": "Epidemias y curas",
    "where": [
     "src/app/i18n.ts:243",
-    "src/learn/learn.ts:2566",
+    "src/learn/learn.ts:2572",
     "src/modes/stories.ts:209"
    ]
   },
@@ -21635,7 +21673,7 @@
    "where": [
     "src/app/i18n.ts:40",
     "src/fill/states.ts:533",
-    "src/master/master.ts:1178",
+    "src/master/master.ts:1281",
     "src/onmap/onmap.ts:617",
     "src/play/menu.ts:175"
    ]
@@ -21651,11 +21689,11 @@
    "en": "Play again",
    "es": "Jugar otra vez",
    "where": [
-    "src/addons/player.ts:439",
-    "src/fill/fill.ts:664",
-    "src/learn/learn.ts:2072",
-    "src/master/master.ts:941",
-    "src/master/master.ts:949"
+    "src/addons/player.ts:440",
+    "src/fill/fill.ts:665",
+    "src/learn/learn.ts:2078",
+    "src/master/master.ts:954",
+    "src/master/master.ts:962"
    ]
   },
   {
@@ -21886,7 +21924,7 @@
    "en": "Practise",
    "es": "Practicar",
    "where": [
-    "src/master/master.ts:930"
+    "src/master/master.ts:943"
    ]
   },
   {
@@ -21922,7 +21960,7 @@
    "en": "Press and hold the card to pause.",
    "es": "Mantén pulsada la tarjeta para pausar.",
    "where": [
-    "src/master/master.ts:907"
+    "src/master/master.ts:920"
    ]
   },
   {
@@ -21943,7 +21981,7 @@
    "en": "Previous",
    "es": "Anterior",
    "where": [
-    "src/addons/player.ts:585"
+    "src/addons/player.ts:587"
    ]
   },
   {
@@ -22061,7 +22099,7 @@
    "en": "Put them in order",
    "es": "Ordénalos en el tiempo",
    "where": [
-    "src/learn/learn.ts:394"
+    "src/learn/learn.ts:396"
    ]
   },
   {
@@ -22075,14 +22113,14 @@
    "en": "Put them in order: tap the oldest first.",
    "es": "Ordénalos: toca primero el más antiguo.",
    "where": [
-    "src/learn/learn.ts:2168"
+    "src/learn/learn.ts:2174"
    ]
   },
   {
    "en": "Put them in order: tap the shallowest first.",
    "es": "Ordénalas: toca primero la menos profunda.",
    "where": [
-    "src/learn/learn.ts:1524"
+    "src/learn/learn.ts:1529"
    ]
   },
   {
@@ -22110,8 +22148,8 @@
    "en": "Question",
    "es": "Pregunta",
    "where": [
-    "src/addons/player.ts:254",
-    "src/learn/learn.ts:1820"
+    "src/addons/player.ts:255",
+    "src/learn/learn.ts:1826"
    ]
   },
   {
@@ -22119,9 +22157,9 @@
    "es": "Concurso",
    "where": [
     "src/addons/player.ts:217",
-    "src/learn/learn.ts:289",
-    "src/learn/learn.ts:462",
-    "src/learn/learn.ts:1788"
+    "src/learn/learn.ts:291",
+    "src/learn/learn.ts:469",
+    "src/learn/learn.ts:1793"
    ]
   },
   {
@@ -22198,7 +22236,7 @@
    "en": "Random",
    "es": "Al azar",
    "where": [
-    "src/master/master.ts:69"
+    "src/master/master.ts:81"
    ]
   },
   {
@@ -22247,7 +22285,7 @@
    "en": "Reach the goal to start a streak (it keeps the Daily challenge’s too).",
    "es": "Cumple la meta para empezar una racha (también cuenta para el Reto del día).",
    "where": [
-    "src/master/master.ts:1113"
+    "src/master/master.ts:1147"
    ]
   },
   {
@@ -22261,9 +22299,9 @@
    "en": "Read aloud",
    "es": "Leer en voz alta",
    "where": [
-    "src/addons/player.ts:595",
+    "src/addons/player.ts:597",
     "src/deeptime/deeptime.ts:1145",
-    "src/learn/learn.ts:2698",
+    "src/learn/learn.ts:2705",
     "src/modes/stories.ts:1789",
     "src/ui/ambient.ts:91"
    ]
@@ -22452,8 +22490,8 @@
    "where": [
     "src/app/i18n.ts:87",
     "src/layers/packs/regional.ts:234",
-    "src/learn/learn.ts:462",
-    "src/master/master.ts:1197",
+    "src/learn/learn.ts:464",
+    "src/master/master.ts:1258",
     "src/mydata/mydata.ts:264"
    ]
   },
@@ -22463,8 +22501,8 @@
    "where": [
     "src/features.ts:145",
     "src/features.ts:185",
-    "src/fill/fill.ts:489",
-    "src/fill/fill.ts:871"
+    "src/fill/fill.ts:490",
+    "src/fill/fill.ts:883"
    ]
   },
   {
@@ -22516,7 +22554,7 @@
    "es": "Religiones y filosofías",
    "where": [
     "src/app/i18n.ts:237",
-    "src/learn/learn.ts:2566",
+    "src/learn/learn.ts:2572",
     "src/modes/stories.ts:207"
    ]
   },
@@ -22717,10 +22755,10 @@
    "en": "Result",
    "es": "Resultado",
    "where": [
-    "src/addons/player.ts:428",
+    "src/addons/player.ts:429",
     "src/app/i18n.ts:204",
     "src/app/i18n.ts:308",
-    "src/learn/learn.ts:2070",
+    "src/learn/learn.ts:2076",
     "src/play/hilo.ts:169"
    ]
   },
@@ -22826,14 +22864,14 @@
    "en": "Right where it grows! ",
    "es": "¡Justo donde crece! ",
    "where": [
-    "src/learn/learn.ts:1756"
+    "src/learn/learn.ts:1761"
    ]
   },
   {
    "en": "Right where it lives! ",
    "es": "¡Justo donde vive! ",
    "where": [
-    "src/learn/learn.ts:1761"
+    "src/learn/learn.ts:1766"
    ]
   },
   {
@@ -22936,10 +22974,17 @@
    ]
   },
   {
+   "en": "Rivers, lakes, mountains, deserts, oceans and seas",
+   "es": "Ríos, lagos, montañas, desiertos, océanos y mares",
+   "where": [
+    "src/master/master.ts:64"
+   ]
+  },
+  {
    "en": "Rivers, lakes, ranges, deserts and peaks from Natural Earth; oceans, seas, gulfs, bays, straits and channels from its marine areas.",
    "es": "Ríos, lagos, cordilleras, desiertos y montañas de Natural Earth; océanos, mares, golfos, bahías, estrechos y canales de sus áreas marinas.",
    "where": [
-    "src/master/master.ts:1225"
+    "src/master/master.ts:1330"
    ]
   },
   {
@@ -22947,7 +22992,7 @@
    "es": "Ríos, montañas y mares",
    "where": [
     "src/learn/progress.ts:184",
-    "src/master/master.ts:52"
+    "src/master/master.ts:53"
    ]
   },
   {
@@ -23047,7 +23092,7 @@
    "en": "Run",
    "es": "Racha",
    "where": [
-    "src/master/master.ts:56",
+    "src/master/master.ts:68",
     "src/play/hilo.ts:169"
    ]
   },
@@ -23764,7 +23809,7 @@
    "en": "See it in the story",
    "es": "Verlo en la historia",
    "where": [
-    "src/learn/learn.ts:1911"
+    "src/learn/learn.ts:1917"
    ]
   },
   {
@@ -23772,22 +23817,22 @@
    "es": "Verlo en el mapa",
    "where": [
     "src/addons/cards.ts:67",
-    "src/learn/learn.ts:2392"
+    "src/learn/learn.ts:2398"
    ]
   },
   {
    "en": "See it on the timeline",
    "es": "Verlo en la línea de tiempo",
    "where": [
-    "src/learn/learn.ts:2287"
+    "src/learn/learn.ts:2293"
    ]
   },
   {
    "en": "See result",
    "es": "Ver resultado",
    "where": [
-    "src/addons/player.ts:344",
-    "src/learn/learn.ts:1797"
+    "src/addons/player.ts:345",
+    "src/learn/learn.ts:1802"
    ]
   },
   {
@@ -23815,7 +23860,7 @@
    "en": "See the families on the map",
    "es": "Ver las familias en el mapa",
    "where": [
-    "src/learn/learn.ts:2519"
+    "src/learn/learn.ts:2525"
    ]
   },
   {
@@ -23833,7 +23878,7 @@
    "where": [
     "src/addons/player.ts:215",
     "src/compare/compare.ts:340",
-    "src/learn/learn.ts:1786",
+    "src/learn/learn.ts:1791",
     "src/play/host.ts:156"
    ]
   },
@@ -24008,7 +24053,7 @@
    "where": [
     "src/app/i18n.ts:46",
     "src/layers/imagery.ts:89",
-    "src/master/master.ts:1210",
+    "src/master/master.ts:1313",
     "src/ui/playlists.ts:304"
    ]
   },
@@ -24053,7 +24098,7 @@
    "en": "Shallowest first:",
    "es": "De la menos a la más profunda:",
    "where": [
-    "src/learn/learn.ts:1524"
+    "src/learn/learn.ts:1529"
    ]
   },
   {
@@ -24062,9 +24107,9 @@
    "where": [
     "src/addons/panel.ts:248",
     "src/addons/player.ts:181",
-    "src/addons/player.ts:436",
-    "src/fill/fill.ts:639",
-    "src/fill/fill.ts:665"
+    "src/addons/player.ts:437",
+    "src/fill/fill.ts:640",
+    "src/fill/fill.ts:666"
    ]
   },
   {
@@ -24093,7 +24138,7 @@
    "en": "Share this map",
    "es": "Compartir este mapa",
    "where": [
-    "src/fill/fill.ts:816"
+    "src/fill/fill.ts:825"
    ]
   },
   {
@@ -24107,7 +24152,8 @@
    "en": "Share your progress",
    "es": "Compartir tu progreso",
    "where": [
-    "src/master/master.ts:1217"
+    "src/master/master.ts:1183",
+    "src/master/master.ts:1322"
    ]
   },
   {
@@ -24244,11 +24290,11 @@
    "en": "Show me",
    "es": "Muéstramelo",
    "where": [
-    "src/addons/player.ts:281",
-    "src/fill/fill.ts:526",
+    "src/addons/player.ts:282",
+    "src/fill/fill.ts:527",
     "src/fill/states.ts:336",
-    "src/learn/learn.ts:808",
-    "src/learn/learn.ts:1871"
+    "src/learn/learn.ts:813",
+    "src/learn/learn.ts:1877"
    ]
   },
   {
@@ -24343,8 +24389,8 @@
    "en": "Show the text",
    "es": "Mostrar el texto",
    "where": [
-    "src/addons/player.ts:610",
-    "src/learn/learn.ts:2689"
+    "src/addons/player.ts:612",
+    "src/learn/learn.ts:2696"
    ]
   },
   {
@@ -24393,8 +24439,8 @@
    "en": "Shown: {0}",
    "es": "Mostrados: {0}",
    "where": [
-    "src/fill/fill.ts:624",
-    "src/fill/fill.ts:654",
+    "src/fill/fill.ts:625",
+    "src/fill/fill.ts:655",
     "src/fill/states.ts:403"
    ]
   },
@@ -24701,7 +24747,7 @@
    "en": "Slow",
    "es": "Lento",
    "where": [
-    "src/master/master.ts:71"
+    "src/master/master.ts:83"
    ]
   },
   {
@@ -24757,7 +24803,7 @@
    "en": "Smoking does not lengthen life: in richer countries, where people live longer, more adults also smoke. A third factor, wealth, links the two.",
    "es": "Fumar no alarga la vida: en los países más ricos, donde se vive más, también fuman más adultos. Un tercer factor, la riqueza, une a ambos.",
    "where": [
-    "src/learn/learn.ts:198"
+    "src/learn/learn.ts:199"
    ]
   },
   {
@@ -24927,7 +24973,7 @@
    "en": "Something we still use today.",
    "es": "Algo que todavía usamos hoy.",
    "where": [
-    "src/learn/learn.ts:1855"
+    "src/learn/learn.ts:1861"
    ]
   },
   {
@@ -24962,7 +25008,7 @@
    "en": "Sounds and buzz",
    "es": "Sonidos y vibración",
    "where": [
-    "src/master/master.ts:1215"
+    "src/master/master.ts:1317"
    ]
   },
   {
@@ -25001,7 +25047,7 @@
    "es": "América del Sur",
    "where": [
     "src/app/i18n.ts:104",
-    "src/master/master.ts:61",
+    "src/master/master.ts:73",
     "src/play/hop.ts:32",
     "src/play/names.ts:23",
     "src/play/outline.ts:22"
@@ -25063,7 +25109,7 @@
    "en": "Space explorer! 🚀",
    "es": "¡Explorador del espacio! 🚀",
    "where": [
-    "src/learn/learn.ts:2067"
+    "src/learn/learn.ts:2073"
    ]
   },
   {
@@ -25181,7 +25227,7 @@
    "en": "Sports master! 🏆",
    "es": "¡Maestro del deporte! 🏆",
    "where": [
-    "src/learn/learn.ts:2067"
+    "src/learn/learn.ts:2073"
    ]
   },
   {
@@ -25295,7 +25341,7 @@
    "en": "Star gazer! ✨",
    "es": "¡Observador de estrellas! ✨",
    "where": [
-    "src/learn/learn.ts:2067"
+    "src/learn/learn.ts:2073"
    ]
   },
   {
@@ -25351,8 +25397,8 @@
    "en": "Start again",
    "es": "Empezar de nuevo",
    "where": [
-    "src/addons/player.ts:588",
-    "src/learn/learn.ts:2683"
+    "src/addons/player.ts:590",
+    "src/learn/learn.ts:2690"
    ]
   },
   {
@@ -25387,7 +25433,7 @@
    "en": "Start learning the {0}: a few each day",
    "es": "Empieza a aprender {1, select, f {las {0}: unas cuantas} other {los {0}: unos cuantos}} cada día",
    "where": [
-    "src/master/master.ts:276"
+    "src/master/master.ts:289"
    ]
   },
   {
@@ -25395,9 +25441,9 @@
    "es": "Empezar de nuevo",
    "where": [
     "src/fill/states.ts:535",
-    "src/learn/learn.ts:1545",
-    "src/learn/learn.ts:2191",
-    "src/master/master.ts:945"
+    "src/learn/learn.ts:1550",
+    "src/learn/learn.ts:2197",
+    "src/master/master.ts:958"
    ]
   },
   {
@@ -25411,7 +25457,7 @@
    "en": "Start this map over",
    "es": "Empezar este mapa de nuevo",
    "where": [
-    "src/fill/fill.ts:818"
+    "src/fill/fill.ts:827"
    ]
   },
   {
@@ -25427,7 +25473,7 @@
    "es": "Capitales de estados",
    "where": [
     "src/learn/progress.ts:197",
-    "src/master/master.ts:47"
+    "src/master/master.ts:48"
    ]
   },
   {
@@ -25438,18 +25484,11 @@
    ]
   },
   {
-   "en": "States",
-   "es": "Estados",
-   "where": [
-    "src/master/master.ts:47"
-   ]
-  },
-  {
    "en": "States and provinces",
    "es": "Estados y provincias",
    "where": [
-    "src/learn/learn.ts:391",
-    "src/learn/learn.ts:713",
+    "src/learn/learn.ts:393",
+    "src/learn/learn.ts:718",
     "src/ui/mapstyle.ts:75"
    ]
   },
@@ -25564,8 +25603,8 @@
    "en": "Stop reading aloud",
    "es": "Dejar de leer en voz alta",
    "where": [
-    "src/addons/player.ts:595",
-    "src/learn/learn.ts:2698",
+    "src/addons/player.ts:597",
+    "src/learn/learn.ts:2705",
     "src/modes/stories.ts:1789"
    ]
   },
@@ -25588,14 +25627,14 @@
    "en": "Stories from the add-ons that are on: made by other people (or by you), not by Mundora.",
    "es": "Historias de los complementos activados: hechas por otras personas (o por ti), no por Mundora.",
    "where": [
-    "src/addons/stories.ts:272"
+    "src/addons/stories.ts:273"
    ]
   },
   {
    "en": "Stories from your add-ons: {0}",
    "es": "Historias de tus complementos: {0}",
    "where": [
-    "src/addons/stories.ts:338"
+    "src/addons/stories.ts:342"
    ]
   },
   {
@@ -25609,7 +25648,7 @@
    "en": "Stories, lives and guides are in English for now: they will come in your language step by step.",
    "es": "Las historias, las vidas y las guías están en inglés por ahora: llegarán a tu idioma poco a poco.",
    "where": [
-    "src/ui/dom.ts:101"
+    "src/ui/dom.ts:110"
    ]
   },
   {
@@ -25665,7 +25704,7 @@
    "en": "Streaks and badges for each subject · {0} of {1} badges",
    "es": "Rachas e insignias por tema · {0} de {1} insignias",
    "where": [
-    "src/learn/learn.ts:483"
+    "src/learn/learn.ts:488"
    ]
   },
   {
@@ -25686,14 +25725,14 @@
    "en": "Strong: one rises, the other falls",
    "es": "Fuerte: uno sube y el otro baja",
    "where": [
-    "src/learn/learn.ts:2355"
+    "src/learn/learn.ts:2361"
    ]
   },
   {
    "en": "Strong: they rise together",
    "es": "Fuerte: suben juntos",
    "where": [
-    "src/learn/learn.ts:2352"
+    "src/learn/learn.ts:2358"
    ]
   },
   {
@@ -25773,7 +25812,7 @@
    "en": "Sunlit zone (0–200 m)",
    "es": "Zona iluminada (0–200 m)",
    "where": [
-    "src/learn/learn.ts:1466"
+    "src/learn/learn.ts:1471"
    ]
   },
   {
@@ -25816,7 +25855,7 @@
    "en": "Superb! 🏆",
    "es": "¡Excelente! 🏆",
    "where": [
-    "src/addons/player.ts:443"
+    "src/addons/player.ts:444"
    ]
   },
   {
@@ -25974,7 +26013,7 @@
    "en": "Tap a colour on the map to see its name.",
    "es": "Toca un color en el mapa para ver su nombre.",
    "where": [
-    "src/learn/learn.ts:2295"
+    "src/learn/learn.ts:2301"
    ]
   },
   {
@@ -26010,7 +26049,7 @@
    "en": "Tap a country where {0} is spoken",
    "es": "Toca un país donde se hable {1}",
    "where": [
-    "src/fill/fill.ts:576"
+    "src/fill/fill.ts:577"
    ]
   },
   {
@@ -26038,8 +26077,8 @@
    "en": "Tap a numbered one to take it back.",
    "es": "Toca uno con número para quitarlo.",
    "where": [
-    "src/learn/learn.ts:1559",
-    "src/learn/learn.ts:2196"
+    "src/learn/learn.ts:1564",
+    "src/learn/learn.ts:2202"
    ]
   },
   {
@@ -26053,14 +26092,14 @@
    "en": "Tap a place where it grows wild (within 300 km of its range to score).",
    "es": "Toca un lugar donde crece silvestre (a menos de 300 km de su área para puntuar).",
    "where": [
-    "src/learn/learn.ts:1907"
+    "src/learn/learn.ts:1913"
    ]
   },
   {
    "en": "Tap a place where it lives (within 300 km of its range to score).",
    "es": "Toca un lugar donde vive (a menos de 300 km de su área para puntuar).",
    "where": [
-    "src/learn/learn.ts:1907"
+    "src/learn/learn.ts:1913"
    ]
   },
   {
@@ -26145,7 +26184,7 @@
    "en": "Tap it on the globe (labels hidden).",
    "es": "Tócalo en el globo (sin etiquetas).",
    "where": [
-    "src/learn/learn.ts:388"
+    "src/learn/learn.ts:390"
    ]
   },
   {
@@ -26154,14 +26193,14 @@
    "where": [
     "src/master/extra.ts:125",
     "src/master/extra.ts:507",
-    "src/master/master.ts:795"
+    "src/master/master.ts:808"
    ]
   },
   {
    "en": "Tap it on the map. You can move and zoom the map.",
    "es": "Tócalo en el mapa. Puedes mover y acercar el mapa.",
    "where": [
-    "src/learn/learn.ts:810"
+    "src/learn/learn.ts:815"
    ]
   },
   {
@@ -26169,14 +26208,14 @@
    "es": "Toca su punto en el mapa.",
    "where": [
     "src/master/extra.ts:240",
-    "src/master/master.ts:795"
+    "src/master/master.ts:808"
    ]
   },
   {
    "en": "Tap on the globe where a monument, a work, a dish or a fossil comes from.",
    "es": "Toca en el globo de dónde es un monumento, una obra, un plato o un fósil.",
    "where": [
-    "src/learn/learn.ts:396"
+    "src/learn/learn.ts:398"
    ]
   },
   {
@@ -26225,14 +26264,14 @@
    "en": "Tap the capital of {0}",
    "es": "Toca la capital de {0}",
    "where": [
-    "src/master/master.ts:837"
+    "src/master/master.ts:850"
    ]
   },
   {
    "en": "Tap the country of this flag",
    "es": "Toca el país de esta bandera",
    "where": [
-    "src/fill/fill.ts:572"
+    "src/fill/fill.ts:573"
    ]
   },
   {
@@ -26246,14 +26285,14 @@
    "en": "Tap the country on the globe.",
    "es": "Toca el país en el globo.",
    "where": [
-    "src/learn/learn.ts:1873"
+    "src/learn/learn.ts:1879"
    ]
   },
   {
    "en": "Tap the country on the map.",
    "es": "Toca el país en el mapa.",
    "where": [
-    "src/addons/player.ts:283",
+    "src/addons/player.ts:284",
     "src/master/extra.ts:343",
     "src/master/packs.ts:251"
    ]
@@ -26262,14 +26301,14 @@
    "en": "Tap the country whose capital is {0}",
    "es": "Toca el país cuya capital es {0}",
    "where": [
-    "src/fill/fill.ts:571"
+    "src/fill/fill.ts:572"
    ]
   },
   {
    "en": "Tap the country with the most people left",
    "es": "Toca el país más poblado que queda",
    "where": [
-    "src/fill/fill.ts:573"
+    "src/fill/fill.ts:574"
    ]
   },
   {
@@ -26283,7 +26322,7 @@
    "en": "Tap the largest country left",
    "es": "Toca el país más grande que queda",
    "where": [
-    "src/fill/fill.ts:574"
+    "src/fill/fill.ts:575"
    ]
   },
   {
@@ -26320,14 +26359,14 @@
    "en": "Tap the place on the globe (within 500 km to score).",
    "es": "Toca el lugar en el globo (a menos de 500 km para puntuar).",
    "where": [
-    "src/learn/learn.ts:1907"
+    "src/learn/learn.ts:1913"
    ]
   },
   {
    "en": "Tap the place on the map.",
    "es": "Toca el lugar en el mapa.",
    "where": [
-    "src/addons/player.ts:283"
+    "src/addons/player.ts:284"
    ]
   },
   {
@@ -26341,7 +26380,7 @@
    "en": "Tap the state or province in the United States, Mexico, Canada and 45 more countries.",
    "es": "Toca el estado o la provincia en Estados Unidos, México, Canadá y 45 países más.",
    "where": [
-    "src/learn/learn.ts:391"
+    "src/learn/learn.ts:393"
    ]
   },
   {
@@ -26397,10 +26436,10 @@
    "en": "Tap {0}",
    "es": "Toca {0}",
    "where": [
-    "src/fill/fill.ts:570",
+    "src/fill/fill.ts:571",
     "src/fill/states.ts:353",
     "src/master/extra.ts:185",
-    "src/master/master.ts:839"
+    "src/master/master.ts:852"
    ]
   },
   {
@@ -26610,7 +26649,7 @@
    "en": "Test yourself",
    "es": "Ponte a prueba",
    "where": [
-    "src/addons/player.ts:629",
+    "src/addons/player.ts:631",
     "src/legacy/legacy.ts:313"
    ]
   },
@@ -26632,14 +26671,14 @@
    "en": "That is the flag of {0}.",
    "es": "Esa es la bandera de {0}.",
    "where": [
-    "src/master/master.ts:874"
+    "src/master/master.ts:887"
    ]
   },
   {
    "en": "That is {0}.",
    "es": "Ese es {0}.",
    "where": [
-    "src/fill/fill.ts:381",
+    "src/fill/fill.ts:382",
     "src/fill/states.ts:233"
    ]
   },
@@ -26662,7 +26701,7 @@
    "en": "That is {0}. {1} is outlined.",
    "es": "Ese es {0}. {1} está marcado.",
    "where": [
-    "src/master/master.ts:875"
+    "src/master/master.ts:888"
    ]
   },
   {
@@ -26697,7 +26736,7 @@
    "en": "The 193 UN members plus Vatican City and Palestine. Where a country has two seats of government, the official capital is the answer and the other is explained.",
    "es": "Los 193 miembros de la ONU más Ciudad del Vaticano y Palestina. Si un país tiene dos sedes de gobierno, la respuesta es la capital oficial y se explica la otra.",
    "where": [
-    "src/master/master.ts:1228"
+    "src/master/master.ts:1333"
    ]
   },
   {
@@ -26711,7 +26750,7 @@
    "en": "The 250 best-known cities on a map with no names: which city is this dot? Then tap it among its neighbours.",
    "es": "Las 250 ciudades más conocidas en un mapa sin nombres: ¿qué ciudad es este punto? Luego tócala entre sus vecinas.",
    "where": [
-    "src/master/master.ts:1135"
+    "src/master/master.ts:1236"
    ]
   },
   {
@@ -28451,7 +28490,7 @@
    "en": "The best known first",
    "es": "Los más conocidos primero",
    "where": [
-    "src/master/master.ts:65"
+    "src/master/master.ts:77"
    ]
   },
   {
@@ -28483,10 +28522,17 @@
    ]
   },
   {
+   "en": "The best-known cities on a map with no names",
+   "es": "Las ciudades más conocidas en un mapa sin nombres",
+   "where": [
+    "src/master/master.ts:62"
+   ]
+  },
+  {
    "en": "The best-known rivers, lakes, mountain ranges, deserts, peaks, oceans and seas, drawn on the map: which is it?",
    "es": "Los ríos, lagos, cordilleras, desiertos, montañas, océanos y mares más conocidos, dibujados en el mapa: ¿cuál es?",
    "where": [
-    "src/master/master.ts:1137"
+    "src/master/master.ts:1238"
    ]
   },
   {
@@ -28553,6 +28599,13 @@
    ]
   },
   {
+   "en": "The capital of every country",
+   "es": "La capital de cada país",
+   "where": [
+    "src/master/master.ts:57"
+   ]
+  },
+  {
    "en": "The capital of the First Emperor, who united China in 221 BC. His tomb and its Terracotta Army lie not far to the east.",
    "es": "La capital del Primer Emperador, que unificó China en el 221 a. C. Su tumba y su ejército de terracota están no muy lejos, al este.",
    "where": [
@@ -28577,14 +28630,21 @@
    "en": "The capital of {0} is {1}.",
    "es": "La capital de {0} es {1}.",
    "where": [
-    "src/learn/learn.ts:2014"
+    "src/learn/learn.ts:2020"
+   ]
+  },
+  {
+   "en": "The capitals of states and provinces in twelve countries",
+   "es": "Las capitales de estados y provincias de doce países",
+   "where": [
+    "src/master/master.ts:60"
    ]
   },
   {
    "en": "The capitals of the states, provinces and regions of twelve countries, one country at a time or all together.",
    "es": "Las capitales de los estados, provincias y regiones de doce países, de uno en uno o todos juntos.",
    "where": [
-    "src/master/master.ts:1131"
+    "src/master/master.ts:1232"
    ]
   },
   {
@@ -28761,14 +28821,14 @@
    "en": "The day after",
    "es": "El día siguiente",
    "where": [
-    "src/learn/learn.ts:2858"
+    "src/learn/learn.ts:2865"
    ]
   },
   {
    "en": "The day before",
    "es": "El día anterior",
    "where": [
-    "src/learn/learn.ts:2856"
+    "src/learn/learn.ts:2863"
    ]
   },
   {
@@ -29173,10 +29233,17 @@
    ]
   },
   {
+   "en": "The flag of every country",
+   "es": "La bandera de cada país",
+   "where": [
+    "src/master/master.ts:58"
+   ]
+  },
+  {
    "en": "The flag of {0}",
    "es": "La bandera de {0}",
    "where": [
-    "src/master/master.ts:874"
+    "src/master/master.ts:887"
    ]
   },
   {
@@ -29232,14 +29299,14 @@
    "en": "The globe flies to a place: which of four animals lives there?",
    "es": "El globo vuela a un lugar: ¿cuál de cuatro animales vive allí?",
    "where": [
-    "src/learn/learn.ts:415"
+    "src/learn/learn.ts:417"
    ]
   },
   {
    "en": "The globe shows the place.",
    "es": "El globo muestra el lugar.",
    "where": [
-    "src/learn/learn.ts:1852"
+    "src/learn/learn.ts:1858"
    ]
   },
   {
@@ -29603,7 +29670,7 @@
    "en": "The most people first",
    "es": "Los más poblados primero",
    "where": [
-    "src/master/master.ts:66"
+    "src/master/master.ts:78"
    ]
   },
   {
@@ -29624,7 +29691,7 @@
    "en": "The names are hidden: tap each state or province on the map. You can move and zoom the map.",
    "es": "Los nombres están ocultos: toca cada estado o provincia en el mapa. Puedes mover y acercar el mapa.",
    "where": [
-    "src/learn/learn.ts:679"
+    "src/learn/learn.ts:684"
    ]
   },
   {
@@ -29758,7 +29825,7 @@
    "en": "The order: {0}.",
    "es": "El orden: {0}.",
    "where": [
-    "src/addons/player.ts:406"
+    "src/addons/player.ts:407"
    ]
   },
   {
@@ -30149,14 +30216,14 @@
    "en": "The stories need a connection the first time.",
    "es": "Las historias necesitan conexión la primera vez.",
    "where": [
-    "src/learn/learn.ts:2883"
+    "src/learn/learn.ts:2890"
    ]
   },
   {
    "en": "The stories tell nothing of this day yet.",
    "es": "Las historias aún no cuentan nada de este día.",
    "where": [
-    "src/learn/learn.ts:2884"
+    "src/learn/learn.ts:2891"
    ]
   },
   {
@@ -30254,7 +30321,7 @@
    "en": "The telephone, paper, the World Wide Web...: pick who invented it.",
    "es": "El teléfono, el papel, la World Wide Web...: elige quién lo inventó.",
    "where": [
-    "src/learn/learn.ts:423"
+    "src/learn/learn.ts:425"
    ]
   },
   {
@@ -30296,7 +30363,7 @@
    "en": "The travel guide's cities, the best known by how many Wikipedias write about them, a share for each continent.",
    "es": "Las ciudades de la guía de viaje, las más conocidas según cuántas Wikipedias escriben de ellas, una parte para cada continente.",
    "where": [
-    "src/master/master.ts:1225"
+    "src/master/master.ts:1330"
    ]
   },
   {
@@ -30317,7 +30384,7 @@
    "en": "The trenches (below 6 000 m)",
    "es": "Las fosas (más de 6 000 m)",
    "where": [
-    "src/learn/learn.ts:1466"
+    "src/learn/learn.ts:1471"
    ]
   },
   {
@@ -30431,7 +30498,7 @@
    "en": "The whole deck, no mistake! 🏆",
    "es": "¡El mazo entero, sin un error! 🏆",
    "where": [
-    "src/master/master.ts:947"
+    "src/master/master.ts:960"
    ]
   },
   {
@@ -30445,7 +30512,7 @@
    "en": "The whole world",
    "es": "El mundo entero",
    "where": [
-    "src/fill/fill.ts:804"
+    "src/fill/fill.ts:813"
    ]
   },
   {
@@ -30494,7 +30561,7 @@
    "en": "The world in {0}",
    "es": "El mundo en {0}",
    "where": [
-    "src/learn/learn.ts:2294"
+    "src/learn/learn.ts:2300"
    ]
   },
   {
@@ -30802,7 +30869,7 @@
    "en": "This game needs its maps; check your connection.",
    "es": "Este juego necesita sus mapas; revisa tu conexión.",
    "where": [
-    "src/learn/learn.ts:521"
+    "src/learn/learn.ts:526"
    ]
   },
   {
@@ -30894,7 +30961,7 @@
    "en": "This quiz could not load its questions; try again in a moment.",
    "es": "Este concurso no pudo cargar sus preguntas; vuelve a intentarlo en un momento.",
    "where": [
-    "src/learn/learn.ts:1807"
+    "src/learn/learn.ts:1812"
    ]
   },
   {
@@ -30908,58 +30975,58 @@
    "en": "This quiz needs its map data; check your connection.",
    "es": "Este concurso necesita sus datos de mapa; revisa tu conexión.",
    "where": [
-    "src/learn/learn.ts:673",
-    "src/learn/learn.ts:723"
+    "src/learn/learn.ts:678",
+    "src/learn/learn.ts:728"
    ]
   },
   {
    "en": "This quiz needs the animal data; check your connection.",
    "es": "Este concurso necesita los datos de animales; revisa tu conexión.",
    "where": [
-    "src/learn/learn.ts:521"
+    "src/learn/learn.ts:526"
    ]
   },
   {
    "en": "This quiz needs the art guide; check your connection.",
    "es": "Este concurso necesita la guía de arte; revisa tu conexión.",
    "where": [
-    "src/learn/learn.ts:521"
+    "src/learn/learn.ts:526"
    ]
   },
   {
    "en": "This quiz needs the border data; check your connection.",
    "es": "Este concurso necesita los datos de fronteras; revisa tu conexión.",
    "where": [
-    "src/learn/learn.ts:521"
+    "src/learn/learn.ts:526"
    ]
   },
   {
    "en": "This quiz needs the country data; check your connection.",
    "es": "Este concurso necesita los datos de los países; revisa tu conexión.",
    "where": [
-    "src/learn/learn.ts:2325",
-    "src/learn/learn.ts:2422"
+    "src/learn/learn.ts:2331",
+    "src/learn/learn.ts:2428"
    ]
   },
   {
    "en": "This quiz needs the legacies; check your connection.",
    "es": "Este concurso necesita los legados; revisa tu conexión.",
    "where": [
-    "src/learn/learn.ts:521"
+    "src/learn/learn.ts:526"
    ]
   },
   {
    "en": "This quiz needs the plant data; check your connection.",
    "es": "Este concurso necesita los datos de plantas; revisa tu conexión.",
    "where": [
-    "src/learn/learn.ts:521"
+    "src/learn/learn.ts:526"
    ]
   },
   {
    "en": "This quiz needs the story collections; check your connection.",
    "es": "Este concurso necesita las colecciones de historias; revisa tu conexión.",
    "where": [
-    "src/learn/learn.ts:650"
+    "src/learn/learn.ts:655"
    ]
   },
   {
@@ -30980,14 +31047,14 @@
    "en": "This story could not be opened.",
    "es": "No se pudo abrir esta historia.",
    "where": [
-    "src/addons/stories.ts:333"
+    "src/addons/stories.ts:337"
    ]
   },
   {
    "en": "This story is from an add-on that is not on this device.",
    "es": "Esta historia es de un complemento que no está en este dispositivo.",
    "where": [
-    "src/addons/stories.ts:372"
+    "src/addons/stories.ts:376"
    ]
   },
   {
@@ -31043,7 +31110,7 @@
    "en": "Three hearts, a combo, a power-up every 10 in a row · best {0}",
    "es": "Tres corazones, un combo y un poder cada 10 seguidos · récord {0}",
    "where": [
-    "src/master/master.ts:1180"
+    "src/master/master.ts:1283"
    ]
   },
   {
@@ -31129,7 +31196,7 @@
    "en": "Time detective",
    "es": "Detective del tiempo",
    "where": [
-    "src/learn/learn.ts:395"
+    "src/learn/learn.ts:397"
    ]
   },
   {
@@ -31143,7 +31210,7 @@
    "en": "Time keeper! ⏳",
    "es": "¡Guardián del tiempo! ⏳",
    "where": [
-    "src/learn/learn.ts:2067"
+    "src/learn/learn.ts:2073"
    ]
   },
   {
@@ -31373,7 +31440,7 @@
    "en": "Today: {0} of {1} answers",
    "es": "Hoy: {0} de {1} respuestas",
    "where": [
-    "src/master/master.ts:1112"
+    "src/master/master.ts:1146"
    ]
   },
   {
@@ -31662,7 +31729,7 @@
    "en": "Tries",
    "es": "Intentos",
    "where": [
-    "src/fill/fill.ts:525",
+    "src/fill/fill.ts:526",
     "src/fill/states.ts:335"
    ]
   },
@@ -31806,8 +31873,8 @@
    "en": "Try the {0} shown again",
    "es": "Repetir los {0} mostrados",
    "where": [
-    "src/fill/fill.ts:636",
-    "src/fill/fill.ts:663",
+    "src/fill/fill.ts:637",
+    "src/fill/fill.ts:664",
     "src/fill/states.ts:417"
    ]
   },
@@ -31815,8 +31882,8 @@
    "en": "Try {0} again",
    "es": "Repetir {0}",
    "where": [
-    "src/fill/fill.ts:636",
-    "src/fill/fill.ts:663",
+    "src/fill/fill.ts:637",
+    "src/fill/fill.ts:664",
     "src/fill/states.ts:417"
    ]
   },
@@ -31896,7 +31963,7 @@
    "en": "Turn the globe to look around.",
    "es": "Gira el globo para mirar.",
    "where": [
-    "src/learn/learn.ts:982"
+    "src/learn/learn.ts:987"
    ]
   },
   {
@@ -31961,7 +32028,7 @@
    "en": "Twilight zone (200–1 000 m)",
    "es": "Penumbra (200–1 000 m)",
    "where": [
-    "src/learn/learn.ts:1466"
+    "src/learn/learn.ts:1471"
    ]
   },
   {
@@ -31989,7 +32056,7 @@
    "en": "Two countries that do not touch, and one country between them: which one do you cross?",
    "es": "Dos países que no se tocan y un país entre ellos: ¿cuál cruzas?",
    "where": [
-    "src/learn/learn.ts:392"
+    "src/learn/learn.ts:394"
    ]
   },
   {
@@ -32067,35 +32134,35 @@
    "en": "Type the answer once a country is well known",
    "es": "Escribir la respuesta cuando un país ya se conoce bien",
    "where": [
-    "src/master/master.ts:1213"
+    "src/master/master.ts:1316"
    ]
   },
   {
    "en": "Type the answer once a state is well known",
    "es": "Escribir la respuesta cuando un estado ya se conoce bien",
    "where": [
-    "src/master/master.ts:1213"
+    "src/master/master.ts:1316"
    ]
   },
   {
    "en": "Type the answer once it is well known",
    "es": "Escribir la respuesta cuando ya se conoce bien",
    "where": [
-    "src/master/master.ts:1213"
+    "src/master/master.ts:1316"
    ]
   },
   {
    "en": "Type the capital of {0}",
    "es": "Escribe la capital de {0}",
    "where": [
-    "src/master/master.ts:837"
+    "src/master/master.ts:850"
    ]
   },
   {
    "en": "Type the capital…",
    "es": "Escribe la capital…",
    "where": [
-    "src/master/master.ts:778"
+    "src/master/master.ts:791"
    ]
   },
   {
@@ -32111,7 +32178,7 @@
    "where": [
     "src/master/extra.ts:123",
     "src/master/extra.ts:341",
-    "src/master/master.ts:778",
+    "src/master/master.ts:791",
     "src/master/packs.ts:248",
     "src/play/outline.ts:219"
    ]
@@ -32163,7 +32230,7 @@
    "en": "UNESCO's World Heritage List, the best known with a picture (Wikimedia Commons; each picture's author and licence are shown with the answer).",
    "es": "La lista del Patrimonio de la Humanidad de la UNESCO, los más conocidos con imagen (Wikimedia Commons; con la respuesta se muestran el autor y la licencia de cada imagen).",
    "where": [
-    "src/master/master.ts:1225"
+    "src/master/master.ts:1330"
    ]
   },
   {
@@ -32349,7 +32416,7 @@
    "en": "United States",
    "es": "Estados Unidos",
    "where": [
-    "src/master/master.ts:245"
+    "src/master/master.ts:258"
    ]
   },
   {
@@ -33141,8 +33208,8 @@
    "es": "¿Qué estás oyendo?",
    "where": [
     "src/addons/player.ts:118",
-    "src/learn/learn.ts:409",
-    "src/learn/learn.ts:1707"
+    "src/learn/learn.ts:411",
+    "src/learn/learn.ts:1712"
    ]
   },
   {
@@ -33178,8 +33245,8 @@
    "en": "What is the capital of {0}?",
    "es": "¿Cuál es la capital de {0}?",
    "where": [
-    "src/learn/learn.ts:1849",
-    "src/master/master.ts:837"
+    "src/learn/learn.ts:1855",
+    "src/master/master.ts:850"
    ]
   },
   {
@@ -33194,7 +33261,7 @@
    "en": "What is under the pin?",
    "es": "¿Qué hay bajo el alfiler?",
    "where": [
-    "src/learn/learn.ts:1458"
+    "src/learn/learn.ts:1463"
    ]
   },
   {
@@ -33307,6 +33374,13 @@
    ]
   },
   {
+   "en": "What to practise",
+   "es": "Qué practicar",
+   "where": [
+    "src/master/master.ts:1268"
+   ]
+  },
+  {
    "en": "What you have seen",
    "es": "Lo que has observado",
    "where": [
@@ -33357,29 +33431,29 @@
    "en": "When did it happen?",
    "es": "¿Cuándo ocurrió?",
    "where": [
-    "src/learn/learn.ts:1699"
+    "src/learn/learn.ts:1704"
    ]
   },
   {
    "en": "When is it?",
    "es": "¿Cuándo es?",
    "where": [
-    "src/learn/learn.ts:419"
+    "src/learn/learn.ts:421"
    ]
   },
   {
    "en": "When is the best month to see it?",
    "es": "¿Cuál es el mejor mes para verlo?",
    "where": [
-    "src/learn/learn.ts:1858"
+    "src/learn/learn.ts:1864"
    ]
   },
   {
    "en": "When is this map from?",
    "es": "¿De cuándo es este mapa?",
    "where": [
-    "src/learn/learn.ts:1830",
-    "src/learn/learn.ts:2273"
+    "src/learn/learn.ts:1836",
+    "src/learn/learn.ts:2279"
    ]
   },
   {
@@ -33452,49 +33526,49 @@
    "en": "When was it built?",
    "es": "¿Cuándo se construyó?",
    "where": [
-    "src/learn/learn.ts:1699"
+    "src/learn/learn.ts:1704"
    ]
   },
   {
    "en": "When was it completed?",
    "es": "¿Cuándo se terminó?",
    "where": [
-    "src/learn/learn.ts:1699"
+    "src/learn/learn.ts:1704"
    ]
   },
   {
    "en": "When was it first recorded?",
    "es": "¿Cuándo aparece por primera vez?",
    "where": [
-    "src/learn/learn.ts:1699"
+    "src/learn/learn.ts:1704"
    ]
   },
   {
    "en": "When was it invented?",
    "es": "¿Cuándo se inventó?",
    "where": [
-    "src/learn/learn.ts:1699"
+    "src/learn/learn.ts:1704"
    ]
   },
   {
    "en": "When was it made?",
    "es": "¿Cuándo se hizo?",
    "where": [
-    "src/learn/learn.ts:1699"
+    "src/learn/learn.ts:1704"
    ]
   },
   {
    "en": "When was it written?",
    "es": "¿Cuándo se escribió?",
    "where": [
-    "src/learn/learn.ts:1697"
+    "src/learn/learn.ts:1702"
    ]
   },
   {
    "en": "When was it?",
    "es": "¿Cuándo fue?",
    "where": [
-    "src/learn/learn.ts:397"
+    "src/learn/learn.ts:399"
    ]
   },
   {
@@ -33519,7 +33593,7 @@
    "en": "Where (tap to fill it)",
    "es": "Dónde (toca para llenarlo)",
    "where": [
-    "src/fill/fill.ts:814"
+    "src/fill/fill.ts:823"
    ]
   },
   {
@@ -33583,7 +33657,7 @@
    "en": "Where did this happen?",
    "es": "¿Dónde ocurrió?",
    "where": [
-    "src/learn/learn.ts:1698"
+    "src/learn/learn.ts:1703"
    ]
   },
   {
@@ -33619,63 +33693,63 @@
    "es": "¿Dónde crece?",
    "where": [
     "src/green/finder.ts:120",
-    "src/learn/learn.ts:416"
+    "src/learn/learn.ts:418"
    ]
   },
   {
    "en": "Where does it live most often?",
    "es": "¿Dónde vive más a menudo?",
    "where": [
-    "src/learn/learn.ts:1478"
+    "src/learn/learn.ts:1483"
    ]
   },
   {
    "en": "Where does it live?",
    "es": "¿Dónde vive?",
    "where": [
-    "src/learn/learn.ts:414"
+    "src/learn/learn.ts:416"
    ]
   },
   {
    "en": "Where does this animal live in the wild?",
    "es": "¿Dónde vive este animal en libertad?",
    "where": [
-    "src/learn/learn.ts:1681"
+    "src/learn/learn.ts:1686"
    ]
   },
   {
    "en": "Where does this dish come from?",
    "es": "¿De dónde es este plato?",
    "where": [
-    "src/learn/learn.ts:1698"
+    "src/learn/learn.ts:1703"
    ]
   },
   {
    "en": "Where does this drink come from?",
    "es": "¿De dónde es esta bebida?",
    "where": [
-    "src/learn/learn.ts:1686"
+    "src/learn/learn.ts:1691"
    ]
   },
   {
    "en": "Where does this instrument come from?",
    "es": "¿De dónde es este instrumento?",
    "where": [
-    "src/learn/learn.ts:1696"
+    "src/learn/learn.ts:1701"
    ]
   },
   {
    "en": "Where does this plant grow wild?",
    "es": "¿Dónde crece silvestre esta planta?",
    "where": [
-    "src/learn/learn.ts:1682"
+    "src/learn/learn.ts:1687"
    ]
   },
   {
    "en": "Where does this spice or sauce come from?",
    "es": "¿De dónde es esta especia o salsa?",
    "where": [
-    "src/learn/learn.ts:1687"
+    "src/learn/learn.ts:1692"
    ]
   },
   {
@@ -33704,14 +33778,14 @@
    "en": "Where in the world is this?",
    "es": "¿Dónde está?",
    "where": [
-    "src/learn/learn.ts:1698"
+    "src/learn/learn.ts:1703"
    ]
   },
   {
    "en": "Where in the world?",
    "es": "¿Dónde está?",
    "where": [
-    "src/learn/learn.ts:396"
+    "src/learn/learn.ts:398"
    ]
   },
   {
@@ -33774,11 +33848,11 @@
    "en": "Where is {0}?",
    "es": "¿Dónde está {0}?",
    "where": [
-    "src/fill/fill.ts:568",
-    "src/learn/learn.ts:805",
-    "src/learn/learn.ts:1825",
-    "src/learn/learn.ts:1829",
-    "src/learn/learn.ts:1846"
+    "src/fill/fill.ts:569",
+    "src/learn/learn.ts:810",
+    "src/learn/learn.ts:1831",
+    "src/learn/learn.ts:1835",
+    "src/learn/learn.ts:1852"
    ]
   },
   {
@@ -33984,70 +34058,70 @@
    "en": "Where was most of this element made?",
    "es": "¿Dónde se formó la mayor parte de este elemento?",
    "where": [
-    "src/learn/learn.ts:1064"
+    "src/learn/learn.ts:1069"
    ]
   },
   {
    "en": "Where was this World Cup’s final played?",
    "es": "¿Dónde se jugó la final de este Mundial?",
    "where": [
-    "src/learn/learn.ts:1694"
+    "src/learn/learn.ts:1699"
    ]
   },
   {
    "en": "Where was this animal first tamed?",
    "es": "¿Dónde se domesticó primero este animal?",
    "where": [
-    "src/learn/learn.ts:1690"
+    "src/learn/learn.ts:1695"
    ]
   },
   {
    "en": "Where was this civilization centred?",
    "es": "¿Dónde tenía su centro esta civilización?",
    "where": [
-    "src/learn/learn.ts:1698"
+    "src/learn/learn.ts:1703"
    ]
   },
   {
    "en": "Where was this element made?",
    "es": "¿Dónde se formó este elemento?",
    "where": [
-    "src/learn/learn.ts:427"
+    "src/learn/learn.ts:429"
    ]
   },
   {
    "en": "Where was this found?",
    "es": "¿Dónde se encontró?",
    "where": [
-    "src/learn/learn.ts:1698"
+    "src/learn/learn.ts:1703"
    ]
   },
   {
    "en": "Where was this invented?",
    "es": "¿Dónde se inventó?",
    "where": [
-    "src/learn/learn.ts:1698"
+    "src/learn/learn.ts:1703"
    ]
   },
   {
    "en": "Where was this made?",
    "es": "¿Dónde se hizo?",
    "where": [
-    "src/learn/learn.ts:1698"
+    "src/learn/learn.ts:1703"
    ]
   },
   {
    "en": "Where was this style born?",
    "es": "¿Dónde nació este estilo?",
    "where": [
-    "src/learn/learn.ts:1695"
+    "src/learn/learn.ts:1700"
    ]
   },
   {
    "en": "Where were these Games held?",
    "es": "¿Dónde se celebraron estos Juegos?",
    "where": [
-    "src/learn/learn.ts:1694"
+    "src/learn/learn.ts:1699"
    ]
   },
   {
@@ -34096,14 +34170,14 @@
    "en": "Which World Heritage site is this?",
    "es": "¿Qué sitio del Patrimonio Mundial es este?",
    "where": [
-    "src/learn/learn.ts:1710"
+    "src/learn/learn.ts:1715"
    ]
   },
   {
    "en": "Which World Heritage site?",
    "es": "¿Qué sitio del Patrimonio Mundial?",
    "where": [
-    "src/learn/learn.ts:412"
+    "src/learn/learn.ts:414"
    ]
   },
   {
@@ -34124,21 +34198,21 @@
    "en": "Which book is it from?",
    "es": "¿De qué libro es?",
    "where": [
-    "src/learn/learn.ts:410"
+    "src/learn/learn.ts:412"
    ]
   },
   {
    "en": "Which book or poem is this line from?",
    "es": "¿De qué libro o poema es esta frase?",
    "where": [
-    "src/learn/learn.ts:1708"
+    "src/learn/learn.ts:1713"
    ]
   },
   {
    "en": "Which came first?",
    "es": "¿Qué fue primero?",
    "where": [
-    "src/learn/learn.ts:393"
+    "src/learn/learn.ts:395"
    ]
   },
   {
@@ -34166,65 +34240,65 @@
    "en": "Which civilization does this belong to?",
    "es": "¿A qué civilización pertenece?",
    "where": [
-    "src/learn/learn.ts:1701"
+    "src/learn/learn.ts:1706"
    ]
   },
   {
    "en": "Which civilization?",
    "es": "¿Qué civilización?",
    "where": [
-    "src/learn/learn.ts:400"
+    "src/learn/learn.ts:402"
    ]
   },
   {
    "en": "Which constellation is this?",
    "es": "¿Qué constelación es esta?",
    "where": [
-    "src/learn/learn.ts:1060"
+    "src/learn/learn.ts:1065"
    ]
   },
   {
    "en": "Which constellation?",
    "es": "¿Qué constelación?",
    "where": [
-    "src/learn/learn.ts:426"
+    "src/learn/learn.ts:428"
    ]
   },
   {
    "en": "Which country do you cross from {0} to {1}?",
    "es": "¿Qué país cruzas para ir de {0} a {1}?",
    "where": [
-    "src/learn/learn.ts:1231"
+    "src/learn/learn.ts:1236"
    ]
   },
   {
    "en": "Which country does this dish come from?",
    "es": "¿De qué país es este plato?",
    "where": [
-    "src/learn/learn.ts:398",
-    "src/learn/learn.ts:1700"
+    "src/learn/learn.ts:400",
+    "src/learn/learn.ts:1705"
    ]
   },
   {
    "en": "Which country does this drink come from?",
    "es": "¿De qué país es esta bebida?",
    "where": [
-    "src/learn/learn.ts:1688"
+    "src/learn/learn.ts:1693"
    ]
   },
   {
    "en": "Which country does this spice or sauce come from?",
    "es": "¿De qué país es esta especia o salsa?",
    "where": [
-    "src/learn/learn.ts:1689"
+    "src/learn/learn.ts:1694"
    ]
   },
   {
    "en": "Which country has this flag?",
    "es": "¿De qué país es esta bandera?",
    "where": [
-    "src/learn/learn.ts:389",
-    "src/learn/learn.ts:1847"
+    "src/learn/learn.ts:391",
+    "src/learn/learn.ts:1853"
    ]
   },
   {
@@ -34245,7 +34319,7 @@
    "en": "Which country in between?",
    "es": "¿Qué país hay en medio?",
    "where": [
-    "src/learn/learn.ts:392"
+    "src/learn/learn.ts:394"
    ]
   },
   {
@@ -34259,14 +34333,14 @@
    "en": "Which country is it? Tap it",
    "es": "¿Qué país es? Tócalo",
    "where": [
-    "src/fill/fill.ts:575"
+    "src/fill/fill.ts:576"
    ]
   },
   {
    "en": "Which country is this?",
    "es": "¿Qué país es este?",
    "where": [
-    "src/master/master.ts:839",
+    "src/master/master.ts:852",
     "src/play/outline.ts:205"
    ]
   },
@@ -34274,7 +34348,7 @@
    "en": "Which country is this? Type its name.",
    "es": "¿Qué país es este? Escribe su nombre.",
    "where": [
-    "src/master/master.ts:839"
+    "src/master/master.ts:852"
    ]
   },
   {
@@ -34309,14 +34383,14 @@
    "en": "Which disaster is it part of?",
    "es": "¿De qué desastre forma parte?",
    "where": [
-    "src/learn/learn.ts:1705"
+    "src/learn/learn.ts:1710"
    ]
   },
   {
    "en": "Which disaster?",
    "es": "¿Qué desastre?",
    "where": [
-    "src/learn/learn.ts:406"
+    "src/learn/learn.ts:408"
    ]
   },
   {
@@ -34330,21 +34404,21 @@
    "en": "Which epidemic is it part of?",
    "es": "¿De qué epidemia forma parte?",
    "where": [
-    "src/learn/learn.ts:1704"
+    "src/learn/learn.ts:1709"
    ]
   },
   {
    "en": "Which epidemic?",
    "es": "¿Qué epidemia?",
    "where": [
-    "src/learn/learn.ts:405"
+    "src/learn/learn.ts:407"
    ]
   },
   {
    "en": "Which era does this belong to?",
    "es": "¿A qué época pertenece?",
    "where": [
-    "src/learn/learn.ts:1712"
+    "src/learn/learn.ts:1717"
    ]
   },
   {
@@ -34379,29 +34453,29 @@
    "en": "Which era?",
    "es": "¿Qué época?",
    "where": [
-    "src/learn/learn.ts:399"
+    "src/learn/learn.ts:401"
    ]
   },
   {
    "en": "Which faith or school of thought does it belong to?",
    "es": "¿A qué religión o escuela de pensamiento pertenece?",
    "where": [
-    "src/learn/learn.ts:1703"
+    "src/learn/learn.ts:1708"
    ]
   },
   {
    "en": "Which faith?",
    "es": "¿Qué religión?",
    "where": [
-    "src/learn/learn.ts:404"
+    "src/learn/learn.ts:406"
    ]
   },
   {
    "en": "Which goes deeper?",
    "es": "¿Cuál llega más hondo?",
    "where": [
-    "src/learn/learn.ts:1853",
-    "src/learn/learn.ts:2119"
+    "src/learn/learn.ts:1859",
+    "src/learn/learn.ts:2125"
    ]
   },
   {
@@ -34485,7 +34559,7 @@
    "en": "Which instrument are you hearing?",
    "es": "¿Qué instrumento estás oyendo?",
    "where": [
-    "src/learn/learn.ts:1707"
+    "src/learn/learn.ts:1712"
    ]
   },
   {
@@ -34513,7 +34587,7 @@
    "en": "Which is the flag of {0}?",
    "es": "¿Cuál es la bandera de {0}?",
    "where": [
-    "src/master/master.ts:838"
+    "src/master/master.ts:851"
    ]
   },
   {
@@ -34527,14 +34601,14 @@
    "en": "Which journey or trade route is it from?",
    "es": "¿De qué viaje o ruta comercial es?",
    "where": [
-    "src/learn/learn.ts:1702"
+    "src/learn/learn.ts:1707"
    ]
   },
   {
    "en": "Which journey?",
    "es": "¿Qué viaje?",
    "where": [
-    "src/learn/learn.ts:403"
+    "src/learn/learn.ts:405"
    ]
   },
   {
@@ -34548,14 +34622,14 @@
    "en": "Which language family does it belong to?",
    "es": "¿A qué familia de lenguas pertenece?",
    "where": [
-    "src/learn/learn.ts:2508"
+    "src/learn/learn.ts:2514"
    ]
   },
   {
    "en": "Which language family?",
    "es": "¿Qué familia de lenguas?",
    "where": [
-    "src/learn/learn.ts:408"
+    "src/learn/learn.ts:410"
    ]
   },
   {
@@ -34583,15 +34657,15 @@
    "en": "Which museum is it in?",
    "es": "¿En qué museo está?",
    "where": [
-    "src/learn/learn.ts:413",
-    "src/learn/learn.ts:1308"
+    "src/learn/learn.ts:415",
+    "src/learn/learn.ts:1313"
    ]
   },
   {
    "en": "Which nation topped the medal table?",
    "es": "¿Qué país encabezó el medallero?",
    "where": [
-    "src/learn/learn.ts:1693"
+    "src/learn/learn.ts:1698"
    ]
   },
   {
@@ -34605,14 +34679,14 @@
    "en": "Which ocean zone?",
    "es": "¿Qué zona del océano?",
    "where": [
-    "src/learn/learn.ts:421"
+    "src/learn/learn.ts:423"
    ]
   },
   {
    "en": "Which of these animals lives here, in the wild?",
    "es": "¿Cuál de estos animales vive aquí, en libertad?",
    "where": [
-    "src/learn/learn.ts:1852"
+    "src/learn/learn.ts:1858"
    ]
   },
   {
@@ -34633,14 +34707,14 @@
    "en": "Which period?",
    "es": "¿Qué periodo?",
    "where": [
-    "src/learn/learn.ts:401"
+    "src/learn/learn.ts:403"
    ]
   },
   {
    "en": "Which piece are you hearing?",
    "es": "¿Qué obra estás oyendo?",
    "where": [
-    "src/learn/learn.ts:1707"
+    "src/learn/learn.ts:1712"
    ]
   },
   {
@@ -34661,14 +34735,14 @@
    "en": "Which script is this?",
    "es": "¿Qué escritura es esta?",
    "where": [
-    "src/learn/learn.ts:1706"
+    "src/learn/learn.ts:1711"
    ]
   },
   {
    "en": "Which script?",
    "es": "¿Qué escritura?",
    "where": [
-    "src/learn/learn.ts:407"
+    "src/learn/learn.ts:409"
    ]
   },
   {
@@ -34689,15 +34763,15 @@
    "en": "Which style of music is this?",
    "es": "¿Qué estilo de música es este?",
    "where": [
-    "src/learn/learn.ts:1707"
+    "src/learn/learn.ts:1712"
    ]
   },
   {
    "en": "Which world is this?",
    "es": "¿Qué mundo es este?",
    "where": [
-    "src/learn/learn.ts:424",
-    "src/learn/learn.ts:979"
+    "src/learn/learn.ts:426",
+    "src/learn/learn.ts:984"
    ]
   },
   {
@@ -34726,8 +34800,8 @@
    "en": "Who gave us this?",
    "es": "¿Quién nos dio esto?",
    "where": [
-    "src/learn/learn.ts:422",
-    "src/learn/learn.ts:1855",
+    "src/learn/learn.ts:424",
+    "src/learn/learn.ts:1861",
     "src/legacy/legacy.ts:311"
    ]
   },
@@ -34735,36 +34809,36 @@
    "en": "Who invented it?",
    "es": "¿Quién lo inventó?",
    "where": [
-    "src/learn/learn.ts:423",
-    "src/learn/learn.ts:1711"
+    "src/learn/learn.ts:425",
+    "src/learn/learn.ts:1716"
    ]
   },
   {
    "en": "Who landed here, on {0}?",
    "es": "¿Quién aterrizó aquí, en {0}?",
    "where": [
-    "src/learn/learn.ts:980"
+    "src/learn/learn.ts:985"
    ]
   },
   {
    "en": "Who landed here?",
    "es": "¿Quién aterrizó aquí?",
    "where": [
-    "src/learn/learn.ts:425"
+    "src/learn/learn.ts:427"
    ]
   },
   {
    "en": "Who lives here?",
    "es": "¿Quién vive aquí?",
    "where": [
-    "src/learn/learn.ts:415"
+    "src/learn/learn.ts:417"
    ]
   },
   {
    "en": "Who made it?",
    "es": "¿Quién lo hizo?",
    "where": [
-    "src/learn/learn.ts:411",
+    "src/learn/learn.ts:413",
     "src/master/packs.ts:78"
    ]
   },
@@ -34772,7 +34846,7 @@
    "en": "Who made this?",
    "es": "¿Quién hizo esta obra?",
    "where": [
-    "src/learn/learn.ts:1709"
+    "src/learn/learn.ts:1714"
    ]
   },
   {
@@ -34835,28 +34909,28 @@
    "en": "Who won this World Cup?",
    "es": "¿Quién ganó este Mundial?",
    "where": [
-    "src/learn/learn.ts:1693"
+    "src/learn/learn.ts:1698"
    ]
   },
   {
    "en": "Who won?",
    "es": "¿Quién ganó?",
    "where": [
-    "src/learn/learn.ts:402"
+    "src/learn/learn.ts:404"
    ]
   },
   {
    "en": "Whose flag is this?",
    "es": "¿De quién es esta bandera?",
    "where": [
-    "src/master/master.ts:838"
+    "src/master/master.ts:851"
    ]
   },
   {
    "en": "Whose flag is this? Type the country.",
    "es": "¿De quién es esta bandera? Escribe el país.",
    "where": [
-    "src/master/master.ts:838"
+    "src/master/master.ts:851"
    ]
   },
   {
@@ -34942,7 +35016,7 @@
    "en": "Wild world",
    "es": "Mundo salvaje",
    "where": [
-    "src/learn/learn.ts:2566"
+    "src/learn/learn.ts:2572"
    ]
   },
   {
@@ -35216,8 +35290,8 @@
    "en": "World",
    "es": "Mundo",
    "where": [
-    "src/learn/learn.ts:439",
-    "src/master/master.ts:60",
+    "src/learn/learn.ts:441",
+    "src/master/master.ts:72",
     "src/play/hop.ts:32"
    ]
   },
@@ -35232,7 +35306,7 @@
    "en": "World Cup champions, and the countries that topped each Olympics’ medal table.",
    "es": "Los campeones del Mundial y los países que encabezaron el medallero de cada Olimpiada.",
    "where": [
-    "src/learn/learn.ts:402"
+    "src/learn/learn.ts:404"
    ]
   },
   {
@@ -35248,7 +35322,7 @@
    "where": [
     "src/app/i18n.ts:261",
     "src/app/i18n.ts:338",
-    "src/fill/fill.ts:86",
+    "src/fill/fill.ts:87",
     "src/guide/guide.ts:743",
     "src/layers/packs/heritage.ts:327"
    ]
@@ -35281,6 +35355,13 @@
     "src/layers/packs/heritage.ts:154",
     "src/layers/packs/heritage.ts:274",
     "src/layers/packs/heritage.ts:277"
+   ]
+  },
+  {
+   "en": "World Heritage sites from a picture",
+   "es": "Sitios del Patrimonio de la Humanidad a partir de una imagen",
+   "where": [
+    "src/master/master.ts:63"
    ]
   },
   {
@@ -35323,7 +35404,7 @@
    "es": "Escritura y lenguas",
    "where": [
     "src/app/i18n.ts:240",
-    "src/learn/learn.ts:2566",
+    "src/learn/learn.ts:2572",
     "src/modes/stories.ts:208"
    ]
   },
@@ -35447,36 +35528,36 @@
    "en": "You tapped {0}, {1} km away.",
    "es": "Tocaste {0}, a {1} km.",
    "where": [
-    "src/learn/learn.ts:2031"
+    "src/learn/learn.ts:2037"
    ]
   },
   {
    "en": "You tapped {0}. {1} is in yellow, {2} km away.",
    "es": "Tocaste {0}. {1} está en amarillo, a {2} km.",
    "where": [
-    "src/learn/learn.ts:793"
+    "src/learn/learn.ts:798"
    ]
   },
   {
    "en": "You were {0} km away.",
    "es": "Estabas a {0} km.",
    "where": [
-    "src/addons/player.ts:395"
+    "src/addons/player.ts:396"
    ]
   },
   {
    "en": "You wrote “{0}”.",
    "es": "Escribiste «{0}».",
    "where": [
-    "src/master/master.ts:871",
-    "src/master/master.ts:873"
+    "src/master/master.ts:884",
+    "src/master/master.ts:886"
    ]
   },
   {
    "en": "Your answer",
    "es": "Tu respuesta",
    "where": [
-    "src/master/master.ts:778"
+    "src/master/master.ts:791"
    ]
   },
   {
@@ -35585,25 +35666,25 @@
    "en": "Your progress",
    "es": "Tu progreso",
    "where": [
-    "src/learn/learn.ts:293",
-    "src/learn/learn.ts:482",
-    "src/learn/learn.ts:506",
-    "src/sky/scope-views.ts:365",
-    "src/today/today.ts:81"
+    "src/learn/learn.ts:295",
+    "src/learn/learn.ts:487",
+    "src/learn/learn.ts:511",
+    "src/master/master.ts:1288",
+    "src/sky/scope-views.ts:365"
    ]
   },
   {
    "en": "Your record: {0} of {1}. {2, select, states {States} other {Countries}} right {3} times in a row are skipped next time.",
    "es": "Tu récord: {0} de {1}. Los {4} acertados {3} veces seguidas se saltan la próxima vez.",
    "where": [
-    "src/master/master.ts:944"
+    "src/master/master.ts:957"
    ]
   },
   {
    "en": "Your review · Master the world",
    "es": "Tu repaso · Domina el mundo",
    "where": [
-    "src/learn/learn.ts:1835"
+    "src/learn/learn.ts:1841"
    ]
   },
   {
@@ -35662,7 +35743,7 @@
    "en": "Your world",
    "es": "Tu mundo",
    "where": [
-    "src/master/master.ts:958",
+    "src/master/master.ts:971",
     "src/master/world.ts:31",
     "src/master/world.ts:52",
     "src/master/world.ts:60"
@@ -35672,7 +35753,7 @@
    "en": "Your world: each country coloured by how well you know it",
    "es": "Tu mundo: cada país coloreado según lo bien que lo conoces",
    "where": [
-    "src/master/master.ts:1203"
+    "src/master/master.ts:1303"
    ]
   },
   {
@@ -35801,9 +35882,9 @@
    "en": "Done",
    "es": "Terminar",
    "where": [
-    "src/addons/player.ts:431",
-    "src/learn/learn.ts:2074",
-    "src/learn/learn.ts:2090"
+    "src/addons/player.ts:432",
+    "src/learn/learn.ts:2080",
+    "src/learn/learn.ts:2096"
    ]
   },
   {
@@ -35839,7 +35920,7 @@
    "en": "Language",
    "es": "Lengua",
    "where": [
-    "src/fill/fill.ts:85"
+    "src/fill/fill.ts:86"
    ]
   },
   {
@@ -35848,7 +35929,7 @@
    "en": "Languages",
    "es": "Lenguas",
    "where": [
-    "src/fill/fill.ts:85"
+    "src/fill/fill.ts:86"
    ]
   },
   {
@@ -35963,7 +36044,7 @@
    "en": "a new one tomorrow",
    "es": "mañana hay otro",
    "where": [
-    "src/learn/learn.ts:477"
+    "src/learn/learn.ts:482"
    ]
   },
   {
@@ -36120,7 +36201,7 @@
    "en": "add",
    "es": "agregar",
    "where": [
-    "src/ui/filters.ts:95"
+    "src/ui/filters.ts:103"
    ]
   },
   {
@@ -36166,7 +36247,7 @@
    "en": "All",
    "es": "Todas",
    "where": [
-    "src/fill/fill.ts:52"
+    "src/fill/fill.ts:53"
    ]
   },
   {
@@ -36218,7 +36299,7 @@
    "en": "Found",
    "es": "Encontrados",
    "where": [
-    "src/fill/fill.ts:558"
+    "src/fill/fill.ts:559"
    ]
   },
   {
@@ -36304,7 +36385,7 @@
    "en": "atomic number",
    "es": "número atómico",
    "where": [
-    "src/learn/learn.ts:1065"
+    "src/learn/learn.ts:1070"
    ]
   },
   {
@@ -36374,7 +36455,7 @@
    "where": [
     "src/learn/progress.ts:362",
     "src/learn/progress.ts:373",
-    "src/master/master.ts:1113"
+    "src/master/master.ts:1147"
    ]
   },
   {
@@ -36538,8 +36619,8 @@
    "es": "países",
    "where": [
     "src/compare/compare.ts:40",
-    "src/learn/learn.ts:2397",
-    "src/master/master.ts:243"
+    "src/learn/learn.ts:2403",
+    "src/master/master.ts:256"
    ]
   },
   {
@@ -36792,7 +36873,7 @@
    "en": "Correct! All four in order.",
    "es": "¡Correcto! Las cuatro en orden.",
    "where": [
-    "src/learn/learn.ts:1556"
+    "src/learn/learn.ts:1561"
    ]
   },
   {
@@ -36971,7 +37052,7 @@
    "en": "it grows wild in the green squares",
    "es": "crece silvestre en los cuadros verdes",
    "where": [
-    "src/learn/learn.ts:1757"
+    "src/learn/learn.ts:1762"
    ]
   },
   {
@@ -36992,7 +37073,7 @@
    "en": "it lives in the orange squares",
    "es": "vive en los cuadros naranjas",
    "where": [
-    "src/learn/learn.ts:1762"
+    "src/learn/learn.ts:1767"
    ]
   },
   {
@@ -37020,7 +37101,7 @@
    "en": "known",
    "es": "conocidos",
    "where": [
-    "src/master/master.ts:74"
+    "src/master/master.ts:86"
    ]
   },
   {
@@ -37050,7 +37131,7 @@
    "en": "learning",
    "es": "aprendiendo",
    "where": [
-    "src/master/master.ts:74"
+    "src/master/master.ts:86"
    ]
   },
   {
@@ -37143,8 +37224,8 @@
    "en": "mastered",
    "es": "dominados",
    "where": [
-    "src/master/master.ts:74",
-    "src/master/master.ts:953"
+    "src/master/master.ts:86",
+    "src/master/master.ts:966"
    ]
   },
   {
@@ -37295,11 +37376,11 @@
    "en": "no answer",
    "es": "sin respuesta",
    "where": [
-    "src/learn/learn.ts:789",
-    "src/learn/learn.ts:1015",
-    "src/learn/learn.ts:1096",
-    "src/learn/learn.ts:1751",
-    "src/learn/learn.ts:2024"
+    "src/learn/learn.ts:794",
+    "src/learn/learn.ts:1020",
+    "src/learn/learn.ts:1101",
+    "src/learn/learn.ts:1756",
+    "src/learn/learn.ts:2030"
    ]
   },
   {
@@ -37420,7 +37501,7 @@
    "en": "on the list since {0}",
    "es": "en la lista desde {0}",
    "where": [
-    "src/learn/learn.ts:1976"
+    "src/learn/learn.ts:1982"
    ]
   },
   {
@@ -37635,11 +37716,11 @@
    "en": "right",
    "es": "correcto",
    "where": [
-    "src/learn/learn.ts:823",
-    "src/learn/learn.ts:1019",
-    "src/learn/learn.ts:1100",
-    "src/learn/learn.ts:2139",
-    "src/learn/learn.ts:2252"
+    "src/learn/learn.ts:828",
+    "src/learn/learn.ts:1024",
+    "src/learn/learn.ts:1105",
+    "src/learn/learn.ts:2145",
+    "src/learn/learn.ts:2258"
    ]
   },
   {
@@ -37716,7 +37797,7 @@
    "en": "since {0} million years ago",
    "es": "desde hace {0} millones de años",
    "where": [
-    "src/learn/learn.ts:1675"
+    "src/learn/learn.ts:1680"
    ]
   },
   {
@@ -37775,7 +37856,7 @@
    "en": "states",
    "es": "estados",
    "where": [
-    "src/master/master.ts:243"
+    "src/master/master.ts:256"
    ]
   },
   {
@@ -37798,8 +37879,8 @@
    "en": "stops",
    "es": "paradas",
    "where": [
-    "src/addons/learn.ts:75",
-    "src/learn/learn.ts:2573"
+    "src/addons/learn.ts:85",
+    "src/learn/learn.ts:2579"
    ]
   },
   {
@@ -37941,7 +38022,7 @@
    "en": "the same for everyone today",
    "es": "la misma para todos hoy",
    "where": [
-    "src/fill/fill.ts:872"
+    "src/fill/fill.ts:884"
    ]
   },
   {
@@ -38030,7 +38111,7 @@
    "en": "the world",
    "es": "el mundo",
    "where": [
-    "src/fill/fill.ts:177"
+    "src/fill/fill.ts:178"
    ]
   },
   {
@@ -38081,7 +38162,7 @@
    "en": "to meet",
    "es": "por conocer",
    "where": [
-    "src/master/master.ts:74"
+    "src/master/master.ts:86"
    ]
   },
   {
@@ -38090,8 +38171,8 @@
    "en": "Play",
    "es": "Reproducir",
    "where": [
-    "src/addons/player.ts:588",
-    "src/learn/learn.ts:2683",
+    "src/addons/player.ts:590",
+    "src/learn/learn.ts:2690",
     "src/space/around.ts:1261",
     "src/ui/legend.ts:135"
    ]
@@ -38123,7 +38204,7 @@
    "where": [
     "src/app/i18n.ts:230",
     "src/deeptime/deeptime.ts:341",
-    "src/master/master.ts:953"
+    "src/master/master.ts:966"
    ]
   },
   {
@@ -38309,11 +38390,11 @@
    "en": "wrong",
    "es": "incorrecto",
    "where": [
-    "src/learn/learn.ts:823",
-    "src/learn/learn.ts:1019",
-    "src/learn/learn.ts:1100",
-    "src/learn/learn.ts:2139",
-    "src/learn/learn.ts:2252"
+    "src/learn/learn.ts:828",
+    "src/learn/learn.ts:1024",
+    "src/learn/learn.ts:1105",
+    "src/learn/learn.ts:2145",
+    "src/learn/learn.ts:2258"
    ]
   },
   {
@@ -38328,33 +38409,33 @@
    "en": "you said",
    "es": "dijiste",
    "where": [
-    "src/addons/player.ts:442"
+    "src/addons/player.ts:443"
    ]
   },
   {
    "en": "you said {0}",
    "es": "dijiste {0}",
    "where": [
-    "src/learn/learn.ts:1015",
-    "src/learn/learn.ts:1096",
-    "src/learn/learn.ts:2116",
-    "src/learn/learn.ts:2123",
-    "src/learn/learn.ts:2251"
+    "src/learn/learn.ts:1020",
+    "src/learn/learn.ts:1101",
+    "src/learn/learn.ts:2122",
+    "src/learn/learn.ts:2129",
+    "src/learn/learn.ts:2257"
    ]
   },
   {
    "en": "you: {0}",
    "es": "tú: {0}",
    "where": [
-    "src/learn/learn.ts:1533",
-    "src/learn/learn.ts:2185"
+    "src/learn/learn.ts:1538",
+    "src/learn/learn.ts:2191"
    ]
   },
   {
    "en": "your data csv",
    "es": "tus datos csv",
    "where": [
-    "src/ui/filters.ts:95"
+    "src/ui/filters.ts:103"
    ]
   },
   {
@@ -38434,10 +38515,10 @@
    "en": "{0, plural, one {# day} other {# days}} in a row",
    "es": "{0, plural, one {# día seguido} other {# días seguidos}}",
    "where": [
-    "src/learn/learn.ts:154",
-    "src/master/master.ts:1113",
-    "src/master/master.ts:1275",
-    "src/master/master.ts:1318",
+    "src/learn/learn.ts:155",
+    "src/master/master.ts:1147",
+    "src/master/master.ts:1356",
+    "src/master/master.ts:1399",
     "src/today/today.ts:86"
    ]
   },
@@ -38445,14 +38526,17 @@
    "en": "{0, plural, one {# deck} other {# decks}}",
    "es": "{0, plural, one {# mazo} other {# mazos}}",
    "where": [
-    "src/addons/panel.ts:23"
+    "src/addons/panel.ts:23",
+    "src/master/master.ts:1180",
+    "src/master/master.ts:1216"
    ]
   },
   {
    "en": "{0, plural, one {# filter} other {# filters}}",
    "es": "{0, plural, one {# filtro} other {# filtros}}",
    "where": [
-    "src/addons/panel.ts:24"
+    "src/addons/panel.ts:24",
+    "src/ui/filters.ts:95"
    ]
   },
   {
@@ -38482,7 +38566,8 @@
    "en": "{0, plural, one {# map to fill} other {# maps to fill}}",
    "es": "{0, plural, one {# mapa para llenar} other {# mapas para llenar}}",
    "where": [
-    "src/addons/panel.ts:22"
+    "src/addons/panel.ts:22",
+    "src/fill/fill.ts:861"
    ]
   },
   {
@@ -38505,7 +38590,9 @@
    "en": "{0, plural, one {# quiz} other {# quizzes}}",
    "es": "{0, plural, one {# concurso} other {# concursos}}",
    "where": [
-    "src/addons/panel.ts:19"
+    "src/addons/learn.ts:74",
+    "src/addons/panel.ts:19",
+    "src/learn/learn.ts:469"
    ]
   },
   {
@@ -38519,7 +38606,7 @@
    "en": "{0, plural, one {# step} other {# steps}}",
    "es": "{0, plural, one {# paso} other {# pasos}}",
    "where": [
-    "src/addons/stories.ts:286"
+    "src/addons/stories.ts:290"
    ]
   },
   {
@@ -38533,14 +38620,17 @@
    "en": "{0, plural, one {# story} other {# stories}}",
    "es": "{0, plural, one {# historia} other {# historias}}",
    "where": [
-    "src/addons/panel.ts:21"
+    "src/addons/panel.ts:21",
+    "src/addons/stories.ts:282"
    ]
   },
   {
    "en": "{0, plural, one {# tour} other {# tours}}",
    "es": "{0, plural, one {# visita} other {# visitas}}",
    "where": [
-    "src/addons/panel.ts:20"
+    "src/addons/learn.ts:89",
+    "src/addons/panel.ts:20",
+    "src/learn/learn.ts:2585"
    ]
   },
   {
@@ -38736,7 +38826,7 @@
    "en": "{0} below sea level",
    "es": "{0} bajo el nivel del mar",
    "where": [
-    "src/learn/learn.ts:1445"
+    "src/learn/learn.ts:1450"
    ]
   },
   {
@@ -38911,10 +39001,17 @@
    ]
   },
   {
+   "en": "{0} due today",
+   "es": "{0} para hoy",
+   "where": [
+    "src/master/master.ts:1171"
+   ]
+  },
+  {
    "en": "{0} due today · {1} new. Each comes back just before you would forget it; right on 3 different days and it is mastered.",
    "es": "{0} para hoy · {1} nuevos. Cada uno vuelve justo antes de que lo olvides; bien en 3 días distintos y queda dominado.",
    "where": [
-    "src/master/master.ts:1179"
+    "src/master/master.ts:1282"
    ]
   },
   {
@@ -38998,21 +39095,21 @@
    "en": "{0} in a row of {1}",
    "es": "{0} seguidos de {1}",
    "where": [
-    "src/master/master.ts:827"
+    "src/master/master.ts:840"
    ]
   },
   {
    "en": "{0} in a row.",
    "es": "{0} seguidos.",
    "where": [
-    "src/master/master.ts:948"
+    "src/master/master.ts:961"
    ]
   },
   {
    "en": "{0} in a row: back to the start",
    "es": "{0} seguidos: vuelta al principio",
    "where": [
-    "src/master/master.ts:943"
+    "src/master/master.ts:956"
    ]
   },
   {
@@ -39026,7 +39123,7 @@
    "en": "{0} is already filled in.",
    "es": "{0} ya tiene color.",
    "where": [
-    "src/fill/fill.ts:371",
+    "src/fill/fill.ts:372",
     "src/fill/states.ts:223"
    ]
   },
@@ -39041,8 +39138,8 @@
    "en": "{0} is filled in!",
    "es": "¡Terminaste de colorear {1}!",
    "where": [
-    "src/fill/fill.ts:619",
-    "src/fill/fill.ts:650",
+    "src/fill/fill.ts:620",
+    "src/fill/fill.ts:651",
     "src/fill/states.ts:397"
    ]
   },
@@ -39050,7 +39147,7 @@
    "en": "{0} is in yellow.",
    "es": "{0} está en amarillo.",
    "where": [
-    "src/learn/learn.ts:790"
+    "src/learn/learn.ts:795"
    ]
   },
   {
@@ -39064,14 +39161,14 @@
    "en": "{0} is the biggest of the four.",
    "es": "{0} es la más grande de las cuatro.",
    "where": [
-    "src/master/master.ts:886"
+    "src/master/master.ts:899"
    ]
   },
   {
    "en": "{0} is the capital of…",
    "es": "{0} es la capital de…",
    "where": [
-    "src/master/master.ts:836"
+    "src/master/master.ts:849"
    ]
   },
   {
@@ -39085,7 +39182,7 @@
    "en": "{0} km",
    "es": "{0} km",
    "where": [
-    "src/learn/learn.ts:345",
+    "src/learn/learn.ts:347",
     "src/sky/neo-words.ts:28",
     "src/sky/neo-words.ts:40",
     "src/sky/sky.ts:769",
@@ -39110,32 +39207,32 @@
    "en": "{0} km away",
    "es": "a {0} km",
    "where": [
-    "src/addons/player.ts:393",
-    "src/addons/player.ts:395",
-    "src/addons/player.ts:442",
+    "src/addons/player.ts:394",
+    "src/addons/player.ts:396",
+    "src/addons/player.ts:443",
     "src/deeptime/deeptime.ts:676",
-    "src/learn/learn.ts:1751"
+    "src/learn/learn.ts:1756"
    ]
   },
   {
    "en": "{0} km away. ",
    "es": "A {0} km. ",
    "where": [
-    "src/learn/learn.ts:1754"
+    "src/learn/learn.ts:1759"
    ]
   },
   {
    "en": "{0} km from where it grows. ",
    "es": "A {0} km de donde crece. ",
    "where": [
-    "src/learn/learn.ts:1756"
+    "src/learn/learn.ts:1761"
    ]
   },
   {
    "en": "{0} km from where it lives. ",
    "es": "A {0} km de donde vive. ",
    "where": [
-    "src/learn/learn.ts:1761"
+    "src/learn/learn.ts:1766"
    ]
   },
   {
@@ -39171,7 +39268,7 @@
    "en": "{0} lives here: its range is in orange.",
    "es": "{0} vive aquí: su área está en naranja.",
    "where": [
-    "src/learn/learn.ts:1994"
+    "src/learn/learn.ts:2000"
    ]
   },
   {
@@ -39185,7 +39282,7 @@
    "en": "{0} m below sea level",
    "es": "{0} m bajo el nivel del mar",
    "where": [
-    "src/fill/fill.ts:100"
+    "src/fill/fill.ts:101"
    ]
   },
   {
@@ -39207,6 +39304,13 @@
    "es": "{0} mapas",
    "where": [
     "src/modes/history.ts:197"
+   ]
+  },
+  {
+   "en": "{0} mastered",
+   "es": "{0} dominados",
+   "where": [
+    "src/master/master.ts:1171"
    ]
   },
   {
@@ -39236,7 +39340,7 @@
    "en": "{0} million people",
    "es": "{0} millones de personas",
    "where": [
-    "src/fill/fill.ts:606",
+    "src/fill/fill.ts:607",
     "src/fill/states.ts:381"
    ]
   },
@@ -39322,7 +39426,7 @@
    "en": "{0} more",
    "es": "{0} más",
    "where": [
-    "src/fill/fill.ts:594"
+    "src/fill/fill.ts:595"
    ]
   },
   {
@@ -39385,39 +39489,39 @@
    "en": "{0} of {1} filled",
    "es": "{0} de {1} coloreados",
    "where": [
-    "src/fill/fill.ts:795",
-    "src/fill/fill.ts:912"
+    "src/fill/fill.ts:804",
+    "src/fill/fill.ts:924"
    ]
   },
   {
    "en": "{0} of {1} found",
    "es": "{0} de {1} encontrados",
    "where": [
-    "src/fill/fill.ts:846",
-    "src/fill/fill.ts:898"
+    "src/fill/fill.ts:857",
+    "src/fill/fill.ts:910"
    ]
   },
   {
    "en": "{0} of {1} in the right place.",
    "es": "{0} de {1} en su lugar.",
    "where": [
-    "src/learn/learn.ts:1556",
-    "src/learn/learn.ts:2226"
+    "src/learn/learn.ts:1561",
+    "src/learn/learn.ts:2232"
    ]
   },
   {
    "en": "{0} of {1} mastered",
    "es": "{0} de {1} dominadas",
    "where": [
-    "src/master/master.ts:1249"
+    "src/master/master.ts:1212"
    ]
   },
   {
    "en": "{0} of {1} right at the first try",
    "es": "{0} de {1} acertados a la primera",
    "where": [
-    "src/fill/fill.ts:621",
-    "src/fill/fill.ts:651",
+    "src/fill/fill.ts:622",
+    "src/fill/fill.ts:652",
     "src/fill/states.ts:399"
    ]
   },
@@ -39446,7 +39550,7 @@
    "en": "{0} people",
    "es": "{0} habitantes",
    "where": [
-    "src/fill/fill.ts:606",
+    "src/fill/fill.ts:607",
     "src/fill/states.ts:381",
     "src/master/extra.ts:235"
    ]
@@ -39548,7 +39652,7 @@
    "en": "{0} skipped (right {1} times running)",
    "es": "{0} saltados (bien {1} veces seguidas)",
    "where": [
-    "src/master/master.ts:1181"
+    "src/master/master.ts:1284"
    ]
   },
   {
@@ -39691,7 +39795,7 @@
    "en": "{0} will be back tomorrow.",
    "es": "{0} volverán mañana.",
    "where": [
-    "src/master/master.ts:936"
+    "src/master/master.ts:949"
    ]
   },
   {
@@ -39752,14 +39856,14 @@
    "en": "{0} {1} to review today",
    "es": "{0} {1} por repasar hoy",
    "where": [
-    "src/master/master.ts:274"
+    "src/master/master.ts:287"
    ]
   },
   {
    "en": "{0} · the capital of {1}",
    "es": "{0} · la capital de {1}",
    "where": [
-    "src/master/master.ts:873"
+    "src/master/master.ts:886"
    ]
   },
   {
@@ -39773,8 +39877,8 @@
    "en": "{0}% first time",
    "es": "{0} % a la primera",
    "where": [
-    "src/fill/fill.ts:887",
-    "src/fill/fill.ts:912"
+    "src/fill/fill.ts:899",
+    "src/fill/fill.ts:924"
    ]
   },
   {
@@ -39795,7 +39899,7 @@
    "en": "{0}% right first time",
    "es": "{0} % a la primera",
    "where": [
-    "src/fill/fill.ts:795"
+    "src/fill/fill.ts:804"
    ]
   },
   {
@@ -39809,7 +39913,7 @@
    "en": "{0}, the capital of {1}.",
    "es": "{0}, la capital de {1}.",
    "where": [
-    "src/master/master.ts:872"
+    "src/master/master.ts:885"
    ]
   },
   {
@@ -39823,7 +39927,7 @@
    "en": "{0}: a language of the {1} family{2, select, none {} other {, like {2}}}.",
    "es": "{0}: una lengua de la familia {1}{2, select, none {} other {, como {2}}}.",
    "where": [
-    "src/learn/learn.ts:2481"
+    "src/learn/learn.ts:2487"
    ]
   },
   {
@@ -39852,7 +39956,7 @@
    "en": "{0}: most often about {1} down, from {2} to {3}. {4}",
    "es": "{0}: casi siempre a unos {1}, de {2} a {3}. {4}",
    "where": [
-    "src/learn/learn.ts:1479"
+    "src/learn/learn.ts:1484"
    ]
   },
   {
@@ -40016,7 +40120,7 @@
    "en": "{0}–{1} million years ago",
    "es": "hace {0}–{1} millones de años",
    "where": [
-    "src/learn/learn.ts:1675"
+    "src/learn/learn.ts:1680"
    ]
   },
   {
@@ -40405,7 +40509,7 @@
    "en": "⭐ Mastered: right on three different days.",
    "es": "⭐ Dominado: bien en tres días distintos.",
    "where": [
-    "src/master/master.ts:877"
+    "src/master/master.ts:890"
    ]
   },
   {
@@ -40426,7 +40530,7 @@
    "en": "🌍 The world",
    "es": "🌍 El mundo",
    "where": [
-    "src/fill/fill.ts:763"
+    "src/fill/fill.ts:773"
    ]
   },
   {
@@ -40532,7 +40636,7 @@
    "en": "🔄 Back again: mastered once more!",
    "es": "🔄 ¡De vuelta: dominado otra vez!",
    "where": [
-    "src/master/master.ts:877"
+    "src/master/master.ts:890"
    ]
   },
   {
@@ -40598,7 +40702,7 @@
    "en": "🧩 States",
    "es": "🧩 Estados",
    "where": [
-    "src/fill/fill.ts:763"
+    "src/fill/fill.ts:773"
    ]
   },
   {

@@ -13,12 +13,13 @@ import { ViewShow, type ViewHost } from './view';
 import { openItem, fmtDate } from './cards';
 import { packProgress } from './progress';
 import { customTag, groupHead } from './tag';
+import { packFold } from '../ui/fold';
 import { ptx, pall, byGroup } from './text';
 
 export interface LearnHost extends Omit<ViewHost, 'addons'> {
   shell: Shell;
   today: Today;
-  learn: { extraQuizzes: (() => HTMLElement | null) | null; extraTours: (() => HTMLElement | null) | null; closeAll: () => Promise<void>; beforeStart: (() => void) | null };
+  learn: { extraQuizzes: (() => HTMLElement[]) | null; extraTours: (() => HTMLElement[]) | null; closeAll: () => Promise<void>; beforeStart: (() => void) | null };
   play: { host: { close: () => Promise<void> | void; beforeStart: (() => Promise<void> | void) | null } };
 }
 
@@ -41,41 +42,52 @@ export function attachLearn(addons: Addons, x: LearnHost): AddonPlayer {
   addons.open.tour = (live, id) => void player.startTour(live, id);
   addons.open.daily = (live, id) => void player.startDaily(live, id);
 
-  const card = (live: Live, attrs: Record<string, string>, ic: string, title: string, desc: string, go: () => void) => {
+  // (Inside its pack's group, whose heading has the pack's name and the Custom mark, a card needs neither.)
+  const card = (attrs: Record<string, string>, ic: string, title: string, desc: string, go: () => void) => {
     const c = h('button', { type: 'button', class: 'mode-card', ...attrs }, h('span', { class: 'mode-icon' }, ic),
-      h('span', { class: 'mode-text' }, h('span', { class: 'mode-title' }, title, customTag(ptx(live.pack.name))), h('span', { class: 'mode-desc' }, desc)));
+      h('span', { class: 'mode-text' }, h('span', { class: 'mode-title' }, title), desc ? h('span', { class: 'mode-desc' }, desc) : null));
     c.addEventListener('click', () => { shell.sheet.close(); go(); });
     return c;
   };
+  const pack = (live: Live) => ({ id: live.id, name: ptx(live.pack.name), icon: live.pack.icon });
+  // Each pack's quizzes and daily challenges in a group of its own that folds (v0.63.0; one Custom section for all
+  // the packs before, at the top of the panel).
   x.learn.extraQuizzes = () => {
-    const cards: HTMLElement[] = [];
-    for (const live of addons.packs()) {
-      const pg = packProgress(live.id);
+    const lives = addons.packs().filter((l) => l.pack.dailies?.length || l.pack.quizzes?.length);
+    return lives.map((live) => {
+      const pg = packProgress(live.id), cards: HTMLElement[] = [];
       for (const d of live.pack.dailies ?? []) {
         const l = player.dailyLine(live, d);
-        cards.push(card(live, { 'data-addon-daily': `${live.id}:${d.id}` }, d.icon ?? '🗓️', ptx(d.name), `${l.desc} · ${ptx(live.pack.name)}`, () => void player.startDaily(live, d.id)));
+        cards.push(card({ 'data-addon-daily': `${live.id}:${d.id}` }, d.icon ?? '🗓️', ptx(d.name), l.desc, () => void player.startDaily(live, d.id)));
       }
+      let n = 0;
       for (const g of byGroup(live.pack.quizzes ?? [])) {
         if (g.name) cards.push(groupHead(g.name));
         for (const q of g.xs) {
+          n++;
           const best = pg.quizzes[q.id];
-          cards.push(card(live, { 'data-addon-quiz': `${live.id}:${q.id}` }, q.icon ?? live.pack.icon ?? '🧩', ptx(q.name),
-            [ptx(q.desc), best ? `${L('Best', 'Récord')}: ${best.best}/${best.n}` : '', ptx(live.pack.name)].filter(Boolean).join(' · '), () => void player.startQuiz(live, q.id)));
+          cards.push(card({ 'data-addon-quiz': `${live.id}:${q.id}` }, q.icon ?? live.pack.icon ?? '🧩', ptx(q.name),
+            [ptx(q.desc), best ? `${L('Best', 'Récord')}: ${best.best}/${best.n}` : ''].filter(Boolean).join(' · '), () => void player.startQuiz(live, q.id)));
         }
       }
-    }
-    return cards.length ? h('div', { 'data-addon-section': 'quizzes' }, h('h3', { class: 'sec-title' }, L('Custom', 'Personalizado')), h('div', { class: 'mode-list' }, ...cards)) : null;
+      return packFold('quiz', pack(live), lives.length, [h('div', { class: 'mode-list', 'data-addon-section': 'quizzes' }, ...cards)],
+        L('{0, plural, one {# quiz} other {# quizzes}}', '{0, plural, one {# concurso} other {# concursos}}', n));
+    });
   };
   x.learn.extraTours = () => {
-    const cards: HTMLElement[] = [];
-    for (const live of addons.packs()) for (const g of byGroup(live.pack.tours ?? [])) {
-      if (g.name) cards.push(groupHead(g.name));
-      for (const t of g.xs) {
-        cards.push(card(live, { 'data-addon-tour': `${live.id}:${t.id}` }, t.icon ?? live.pack.icon ?? '🧭', ptx(t.name),
-          [ptx(t.desc), `${t.stops.length} ${L('stops', 'paradas')}`, ptx(live.pack.name)].filter(Boolean).join(' · '), () => void player.startTour(live, t.id)));
+    const lives = addons.packs().filter((l) => l.pack.tours?.length);
+    return lives.map((live) => {
+      const cards: HTMLElement[] = [];
+      for (const g of byGroup(live.pack.tours ?? [])) {
+        if (g.name) cards.push(groupHead(g.name));
+        for (const t of g.xs) {
+          cards.push(card({ 'data-addon-tour': `${live.id}:${t.id}` }, t.icon ?? live.pack.icon ?? '🧭', ptx(t.name),
+            [ptx(t.desc), `${t.stops.length} ${L('stops', 'paradas')}`].filter(Boolean).join(' · '), () => void player.startTour(live, t.id)));
+        }
       }
-    }
-    return cards.length ? h('div', { 'data-addon-section': 'tours' }, h('h3', { class: 'sec-title' }, L('Custom', 'Personalizado')), h('div', { class: 'mode-list' }, ...cards)) : null;
+      return packFold('tours', pack(live), lives.length, [h('div', { class: 'mode-list', 'data-addon-section': 'tours' }, ...cards)],
+        L('{0, plural, one {# tour} other {# tours}}', '{0, plural, one {# visita} other {# visitas}}', live.pack.tours!.length));
+    });
   };
 
   // Today: each pack daily is a line (added as packs come; a pack turned off has none).

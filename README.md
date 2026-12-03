@@ -262,6 +262,19 @@ A backup made as Atlas Globe still opens.
   ("about" when JPL's moment or distance for it is uncertain), and how many there are when it comes back again and
   again. Apophis last came this close on 14 April 1998 and comes back on 20 April 2051; 73 of the 248 asteroids never
   come this close otherwise, and say nothing of the kind.
+- **Easier menus (v0.63.0):**
+  - **Quiz cards scroll.** A question or a result with a lot of text (long notes, ten long questions in the result)
+    scrolls inside its card, so Next, Done and Play again can always be reached; each new question starts at its top.
+  - **Master the world in two steps.** With nothing played yet, it opens on its decks: eight cards, each saying what it
+    asks ("The capital of every country"), with how far along it is once begun. A deck opens its own page, in order:
+    what to practise (State capitals' country, the regions, Hard, territories), then Learn, Run and Marathon, then the
+    progress (continents, Your world), with order, pace, typing, sounds and the reminder folded away under ⚙️ Settings.
+    "‹ All decks" goes back. The panel opens where it was left.
+  - **Add-ons fold by pack.** In Master the world, Fill the map, Quiz, Guided tours, Custom stories and the filters,
+    Mundora's own content sits under 🌍 Mundora and each pack's under its own heading (its icon, name, Custom mark and
+    how many). A menu's only pack starts open; with several, each starts folded (in Master, the one of the deck being
+    played starts open). Opened or folded, a heading stays so on the device; a filter search opens the packs it finds
+    something in.
 - **Add-ons: anyone's content in Mundora (v0.58.0, Settings → Add-ons):**
   - **What they are.** An add-on is a content pack: one JSON file, or a zip of `addon.json` with its pictures and sounds. Anyone can make one, by hand or with an AI assistant, and share it as a file or a link (`#addon=<address>`). Everything a pack adds is marked **Custom**.
   - **Installing.** The app checks a pack before installing it and lists each problem with its place in the file. It shows what the pack adds and the websites its media come from. Packs are kept on the device (IndexedDB) and can be turned off, shared, updated from their address, or removed; achievements are kept after removal.

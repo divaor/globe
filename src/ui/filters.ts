@@ -3,6 +3,7 @@ import { ArrowUp, ArrowDown, X, Search, Check } from 'lucide';
 import { h, icon, toggle, slider, normalize, clear, fillSelect } from './dom';
 import { t, tx, L } from '../app/i18n';
 import { customTag } from '../addons/tag';
+import { packFold } from './fold';
 import type { App } from '../app/app';
 import type { CategoryId, LayerDef, LayerInstance } from '../layers/types';
 
@@ -80,13 +81,20 @@ export function filtersPanel(app: App): FiltersPanel {
       for (const d of defs) grid.append(filterCard(app, d, tap));
       list.append(h('section', { class: 'cat' }, h('h3', { class: 'cat-title' }, h('span', { class: 'cat-icon' }, cat.icon), t(`cat.${cat.id}`), h('span', { class: 'cat-count' }, String(defs.length))), grid));
     }
-    // The add-ons' filters (v0.58.0), each marked Custom: before your own data.
+    // The add-ons' filters (v0.58.0), each marked Custom: before your own data. Each pack's in a group of its own that
+    // folds (v0.63.0); all open while searching.
     {
       const defs = [...app.registry.values()].filter((d) => !d.hidden && d.category === 'addons' && matches(d));
       if (defs.length) {
-        const grid = h('div', { class: 'card-grid' });
-        for (const d of defs) grid.append(filterCard(app, d, tap));
-        list.append(h('section', { class: 'cat cat-addons' }, h('h3', { class: 'cat-title' }, h('span', { class: 'cat-icon' }, '🧩'), catName('addons'), h('span', { class: 'cat-count' }, String(defs.length))), grid));
+        const packs = new Map<string, LayerDef[]>();
+        for (const d of defs) { const k = d.id.split(':')[1] ?? ''; packs.set(k, [...(packs.get(k) ?? []), d]); }
+        const sec = h('section', { class: 'cat cat-addons' }, h('h3', { class: 'cat-title' }, h('span', { class: 'cat-icon' }, '🧩'), catName('addons'), h('span', { class: 'cat-count' }, String(defs.length))));
+        for (const [id, ds] of packs) {
+          const grid = h('div', { class: 'card-grid' });
+          for (const d of ds) grid.append(filterCard(app, d, tap));
+          sec.append(packFold('filters', { id, name: ds[0].custom ?? id }, packs.size, [grid], L('{0, plural, one {# filter} other {# filters}}', '{0, plural, one {# filtro} other {# filtros}}', ds.length), { force: !!query }));
+        }
+        list.append(sec);
       }
     }
     // Your own data, at the end: your tables' filters, and a button to add one (also in More → Your data).

@@ -45,6 +45,11 @@ const MENU_HELPER = () => {
     if (document.querySelector('.menu').hidden || sh['menuGroup'] !== it.group) sh.openTab(it.group);
     document.querySelector(`.menu [data-menu="${it.id}"]`)?.click();
   };
+  // Master the world (v0.63.0): window.__deck(id) chooses a deck as a person would, on the list of decks (back to it
+  // first from a deck's page; the deck's page follows once its cards are in); window.__decks() goes to that list and
+  // reads the names on it.
+  window.__deck = (id) => { document.querySelector('[data-master="all-decks"]')?.click(); document.querySelector(`[data-master-deck="${id}"]`)?.click(); };
+  window.__decks = () => { document.querySelector('[data-master="all-decks"]')?.click(); return [...document.querySelectorAll('[data-master-deck] .mode-title')].map((x) => x.textContent); };
 };
 
 async function open(opts, hash, via = browser) {
@@ -4915,10 +4920,11 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
   await page.waitForTimeout(1200);
   const panel = await M(() => ({
     open: !!document.querySelector('.mw-panel'), today: document.querySelector('[data-master="today"]')?.textContent ?? '',
-    decks: [...document.querySelectorAll('[data-master="deck"] .seg-btn')].map((b) => b.textContent), legend: document.querySelector('.mw-legend')?.textContent ?? '',
+    legend: document.querySelector('.mw-legend')?.textContent ?? '', page: document.querySelector('.mw-panel')?.dataset.page,
     conts: [...document.querySelectorAll('.mw-cont')].map((r) => r.textContent), modes: [...document.querySelectorAll('[data-master^="mode-"]')].map((b) => b.dataset.master),
+    decks: window.__decks(),
   }));
-  check(inMenu && panel.open && /0 of 20/.test(panel.today) && panel.decks.length === 8 && /13 mastered/.test(panel.legend) && panel.conts.length === 6 && panel.conts.some((c) => /Oceania.*13\/14/.test(c)) && panel.modes.length === 3,
+  check(inMenu && panel.open && panel.page === 'deck' && /0 of 20/.test(panel.today) && panel.decks.length === 8 && /13 mastered/.test(panel.legend) && panel.conts.length === 6 && panel.conts.some((c) => /Oceania.*13\/14/.test(c)) && panel.modes.length === 3,
     `Master the world from More → Learn: the panel (${panel.today.trim()}; ${panel.decks.join(' / ')}; ${panel.legend}; ${panel.conts.find((c) => /Oceania/.test(c))}; ${panel.modes.join(', ')})`);
   // Learn, South America: Brazil (known: tapped), Argentina (new), Colombia (well known: typed), Bolivia (new)…
   await M(() => window.atlas.master.start('learn', { scope: 'SA', reverse: false }));
@@ -5060,7 +5066,7 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
   await page.waitForFunction(() => window.atlas && (document.getElementById('splash')?.classList.contains('hide') ?? true), null, { timeout: 60000 });
   await M(() => window.atlas.master.openPanel());
   await page.waitForTimeout(800);
-  const esPanel = await M(() => ({ title: document.querySelector('.sheet:not([hidden]) h2, .sheet:not([hidden]) .sheet-title')?.textContent ?? '', decks: [...document.querySelectorAll('[data-master="deck"] .seg-btn')].map((b) => b.textContent).join(' / '), learn: document.querySelector('[data-master="mode-learn"] .mode-title')?.textContent }));
+  const esPanel = await M(() => ({ title: document.querySelector('.sheet:not([hidden]) h2, .sheet:not([hidden]) .sheet-title')?.textContent ?? '', learn: document.querySelector('[data-master="mode-learn"] .mode-title')?.textContent, decks: window.__decks().join(' / ') }));
   await M(() => window.atlas.master.start('learn', { deck: 'capitals', scope: 'world' }));
   await page.waitForTimeout(1500);
   const esQ = await M(() => document.querySelector('[data-master="question"]')?.textContent ?? '');
@@ -5744,17 +5750,17 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
   const F = (fn, arg) => page.evaluate(fn, arg);
   await F(() => window.atlas.master.openPanel());
   await page.waitForTimeout(1200);
-  await page.tap('[data-master="deck"] .seg-btn:nth-child(4)');
+  await page.tap('[data-master-deck="states"]');
   await page.waitForTimeout(1500);
   const p0 = await F(() => ({
-    decks: [...document.querySelectorAll('[data-master="deck"] .seg-btn')].map((b) => b.textContent).join(' / '), hint: !!document.querySelector('[data-master="states-hint"]'),
+    decks: document.querySelector('[data-master="deck-title"]')?.textContent ?? '', hint: !!document.querySelector('[data-master="states-hint"]'),
     bell: !!document.querySelector('[data-remind="master:states"]'), rows: [...document.querySelectorAll('.mw-cont')].map((r) => `${r.dataset.scope}:${r.querySelector('.mw-cont-n')?.textContent}`),
     scope: document.querySelector('[data-master="sscope"]')?.value, n: document.querySelectorAll('[data-master="sscope"] option').length,
     world: /Your world/.test(document.querySelector('.mw-panel')?.textContent ?? ''), terr: /territories/.test(document.querySelector('.mw-panel')?.textContent ?? ''),
     order: [...document.querySelectorAll('[data-master="order"] option')].find((o) => o.value === 'continent')?.textContent,
     learn: document.querySelector('[data-master="mode-learn"] .mode-desc')?.textContent ?? '',
   }));
-  check(/📍 States( |$)/.test(p0.decks) && p0.hint && p0.bell && p0.rows.length === 12 && p0.rows[0] === 'MEX:0/31' && p0.rows.includes('CHL:0/16') && p0.scope === 'MEX' && p0.n === 13 && !p0.world && !p0.terr && p0.order === 'Country by country' && /0 due today · 5 new/.test(p0.learn),
+  check(/📍State capitals/.test(p0.decks) && p0.hint && p0.bell && p0.rows.length === 12 && p0.rows[0] === 'MEX:0/31' && p0.rows.includes('CHL:0/16') && p0.scope === 'MEX' && p0.n === 13 && !p0.world && !p0.terr && p0.order === 'Country by country' && /0 due today · 5 new/.test(p0.learn),
     `the State capitals deck: ${p0.decks}; progress by country (${p0.rows.slice(0, 3).join(', ')}…); Mexico of ${p0.n} choices; its 🔔; "${p0.order}"; no Your world or territories`);
   // Learn in Chile.
   await page.selectOption('[data-master="sscope"]', 'CHL');
@@ -5821,13 +5827,13 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
   const es = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&lang=es');
   await es.page.evaluate(() => window.atlas.master.openPanel());
   await es.page.waitForTimeout(1200);
-  await es.page.tap('[data-master="deck"] .seg-btn:nth-child(4)');
+  await es.page.tap('[data-master-deck="states"]');
   await es.page.waitForTimeout(1200);
-  const esd = await es.page.evaluate(() => [...document.querySelectorAll('[data-master="deck"] .seg-btn')].map((b) => b.textContent).join(' / '));
+  const esd = await es.page.evaluate(() => document.querySelector('[data-master="deck-title"]')?.textContent ?? '');
   await es.page.evaluate(() => window.atlas.master.start('learn', { deck: 'states', scope: 'ARG' }));
   await es.page.waitForTimeout(2500);
   const esq = await es.page.evaluate(() => ({ prompt: document.querySelector('[data-master="question"]')?.textContent ?? '', id: window.atlas.master.info?.q.id ?? '', title: document.querySelector('.play-card .tool-head strong')?.textContent ?? '' }));
-  check(/📍 Estados( |$)/.test(esd) && /^¿Cuál es la capital de \S/.test(esq.prompt) && esq.id.startsWith('ARG|') && /Capitales de estados/.test(esq.title), `en español: ${esd}; "${esq.prompt}" (${esq.title})`);
+  check(/📍Capitales de estados/.test(esd) && /^¿Cuál es la capital de \S/.test(esq.prompt) && esq.id.startsWith('ARG|') && /Capitales de estados/.test(esq.title), `en español: ${esd}; "${esq.prompt}" (${esq.title})`);
   await es.ctx.close();
 }
 
@@ -5843,14 +5849,16 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
   const F = (fn, arg) => page.evaluate(fn, arg);
   await F(() => window.atlas.master.openPanel());
   await page.waitForTimeout(1200);
-  const decks = await F(() => [...document.querySelectorAll('[data-master="deck"] .seg-btn')].map((b) => b.textContent));
-  await page.tap('[data-master="deck"] .seg-btn:nth-child(5)');
+  const decks = await F(() => window.__decks());
+  await page.tap('[data-master-deck="outlines"]');
   await page.waitForTimeout(1200);
   const po = await F(() => ({ hint: document.querySelector('[data-master="deck-hint"]')?.textContent ?? '', world: /Your world/.test(document.querySelector('.mw-panel')?.textContent ?? ''), bell: !!document.querySelector('[data-remind="master:outlines"]'), conts: document.querySelectorAll('.mw-cont').length }));
-  await page.tap('[data-master="deck"] .seg-btn:nth-child(6)');
+  await page.tap('[data-master="all-decks"]');
+  await page.waitForTimeout(400);
+  await page.tap('[data-master-deck="cities"]');
   await page.waitForTimeout(1500);
   const pc = await F(() => ({ hint: document.querySelector('[data-master="deck-hint"]')?.textContent ?? '', world: /Your world/.test(document.querySelector('.mw-panel')?.textContent ?? ''), terr: /territories/.test(document.querySelector('.mw-panel')?.textContent ?? ''), bell: !!document.querySelector('[data-remind="master:cities"]'), legend: document.querySelector('.mw-legend')?.textContent ?? '' }));
-  check(decks.length === 8 && /Outlines/.test(decks[4]) && /Cities/.test(decks[5]) && /Landmarks/.test(decks[6]) && /Nature/.test(decks[7]) && /shape/.test(po.hint) && po.world && po.bell && po.conts === 6
+  check(decks.length === 8 && /Outlines/.test(decks[4]) && /Big cities/.test(decks[5]) && /Landmarks/.test(decks[6]) && /Rivers/.test(decks[7]) && /shape/.test(po.hint) && po.world && po.bell && po.conts === 6
     && /250 best-known cities/.test(pc.hint) && !pc.world && !pc.terr && pc.bell && /250 to meet/.test(pc.legend),
     `the panel's eight decks (${decks.join(' / ')}); Outlines with Your world and its 🔔; Big cities: "${pc.hint.slice(0, 60)}…", ${pc.legend.match(/\d+ to meet/)?.[0]}, no Your world`);
   // A question of each.
@@ -5943,13 +5951,15 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
   const legend = () => F(() => document.querySelector('.mw-legend')?.textContent ?? '');
   await F(() => window.atlas.master.openPanel());
   await page.waitForTimeout(1200);
-  await page.tap('[data-master="deck"] .seg-btn:nth-child(6)');
+  await page.tap('[data-master-deck="cities"]');
   await page.waitForTimeout(1500);
   const c0 = { legend: await legend(), sw: await F(() => ({ has: !!document.querySelector('[data-master="hard"]'), on: document.querySelector('[data-master="hard"] .switch-input')?.checked, label: document.querySelector('[data-master="hard"] .switch-label')?.textContent ?? '' })) };
   await page.tap('[data-master="hard"] .switch');
   await page.waitForTimeout(2000);
   const c1 = await legend();
-  await page.tap('[data-master="deck"] .seg-btn:nth-child(7)');
+  await page.tap('[data-master="all-decks"]');
+  await page.waitForTimeout(400);
+  await page.tap('[data-master-deck="landmarks"]');
   await page.waitForTimeout(1500);
   const l0 = await legend();
   await page.tap('[data-master="hard"] .switch');
@@ -6049,11 +6059,13 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
   check(res && res.stars === res.want && res.rows === 5 && /ok/.test(res.marks) && /near|miss/.test(res.marks) && res.again && res.share && res.h >= 44,
     `the result card: ${res?.stars}★ of ${res?.want}, ${res?.score} points, 5 rows (${res?.marks}), Share and Play again ${res?.h}px tall`);
   await F(() => window.atlas.play.pin.stop?.());
-  // Master the world's decks: each emoji over its name.
+  // Master the world's decks (v0.63.0): eight cards, each emoji beside its name, each easy to tap, all inside the panel.
   await F(() => window.atlas.master.openPanel());
   await page.waitForTimeout(1200);
-  const decks = await F(() => [...document.querySelectorAll('[data-master="deck"] .seg-btn')].map((b) => { const i = b.querySelector('.seg-ic')?.getBoundingClientRect(), l = b.querySelector('.seg-label')?.getBoundingClientRect(); return i && l ? Math.round(l.top - i.bottom) : null; }));
-  check(decks.length === 8 && decks.every((g) => g !== null && g >= -1 && g < 12), `the eight decks, each emoji over its name (gaps ${decks.join(', ')} px)`);
+  await F(() => window.__decks());
+  await page.waitForTimeout(300);
+  const decks = await F(() => [...document.querySelectorAll('[data-master-deck]')].map((b) => { const r = b.getBoundingClientRect(), i = b.querySelector('.mode-icon')?.getBoundingClientRect(), l = b.querySelector('.mode-title')?.getBoundingClientRect(); return i && l ? { h: Math.round(r.height), gap: Math.round(l.left - i.right), w: r.right <= innerWidth + 1 && r.left >= -1 } : null; }));
+  check(decks.length === 8 && decks.every((d) => d && d.h >= 44 && d.gap >= 0 && d.gap < 24 && d.w), `the eight decks as cards, each emoji beside its name (${decks.map((d) => d && `${d.h}px/${d.gap}`).join(', ')})`);
   await F(() => window.atlas.shell.sheet.close());
   // The hover label (a mouse over a country) goes when a card opens.
   await F(() => { const r = window.atlas.app.renderer; r.view.flyTo({ lon: 2.5, lat: 46.5, zoom: 3 }, 0); r.requestRender(); });
@@ -8091,10 +8103,11 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   check(['quiz', 'daily', 'tour', 'story', 'fill', 'deck', 'filter'].every((k) => opens.includes(k)), `the pack's page opens each thing it adds (${[...new Set(opens)].join(', ')})`);
   await F(() => window.atlas.shell.sheet.close());
 
-  // Quizzes: in Learn → Quiz under Custom; a round of every kind of question, with taps on the Earth and the Moon.
+  // Quizzes: in Learn → Quiz under the pack's heading, marked Custom (v0.63.0: open, the only pack); a round of every
+  // kind of question, with taps on the Earth and the Moon.
   await F(() => window.atlas.learn.openQuizMenu());
   await wait(500);
-  const menu = await F(() => ({ quiz: !!document.querySelector('[data-addon-quiz="smoke-pack:basics"] .custom-tag'), daily: !!document.querySelector('[data-addon-daily="smoke-pack:day"]') }));
+  const menu = await F(() => { const f = document.querySelector('[data-fold="quiz:pack:smoke-pack"]'); return { quiz: !!f?.open && !!f.querySelector('.fold-head .custom-tag') && !!f.querySelector('[data-addon-quiz="smoke-pack:basics"]'), daily: !!f?.querySelector('[data-addon-daily="smoke-pack:day"]') }; });
   await page.click('[data-addon-quiz="smoke-pack:basics"]');
   const tapAt = async (lon, lat) => { const p = await F(([lo, la]) => window.atlas.app.renderer.view.project(lo, la), [lon, lat]); if (p) await page.mouse.click(p[0], p[1]); };
   const round = [];
@@ -8176,11 +8189,12 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   check(fill.POL === 3, `Fill the map: the pack's set, Poland found first time (${JSON.stringify(fill)})`);
   await F(() => window.atlas.play.host.close());
   await wait(1000);
-  // Master the world: its deck under Custom.
+  // Master the world: its deck's page, marked Custom; on the list of decks, chosen under the pack's heading.
   await F(() => { const a = window.atlas.addons; a.open.deck(a.live.get('smoke-pack'), 'works'); });
   await wait(1500);
-  const deck = await F(() => ({ on: document.querySelector('[data-master-pack="addon:smoke-pack:works"]')?.getAttribute('aria-pressed'), tag: !!document.querySelector('[data-master-pack] .custom-tag') }));
-  check(deck.on === 'true' && deck.tag, 'Master the world: the pack\'s deck, marked Custom, chosen');
+  const deck = await F(() => ({ page: document.querySelector('.mw-panel')?.dataset.page, tag: !!document.querySelector('[data-master="deck-title"] .custom-tag'), list: window.__decks().length,
+    on: document.querySelector('[data-master-pack="addon:smoke-pack:works"]')?.getAttribute('aria-pressed'), fold: !!document.querySelector('[data-fold="master:pack:smoke-pack"]')?.open, ftag: !!document.querySelector('[data-fold="master:pack:smoke-pack"] .fold-head .custom-tag') }));
+  check(deck.page === 'deck' && deck.tag && deck.list === 8 && deck.on === 'true' && deck.fold && deck.ftag, `Master the world: the pack's deck, marked Custom, on its page; chosen on the list, under the pack's heading (${JSON.stringify(deck)})`);
   await F(() => window.atlas.shell.sheet.close());
 
   // Filters: under Add-ons on the Earth, marked Custom; on Mars in its bar.
@@ -8785,6 +8799,151 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   const esH = await es.page.evaluate(() => document.querySelector('[data-neo="99942"] [data-neo-hist]')?.textContent ?? '');
   check(/Último paso cercano: 14 abr 1998/.test(esH) && /Vuelve una y otra vez: 8 pasos cercanos/.test(esH), `en español: "${esH}"`);
   check(!es.errors.length, `asteroids in Spanish: no page errors${es.errors.length ? ': ' + es.errors.join(' | ') : ''}`);
+  await es.ctx.close();
+}
+
+// 74. Easier menus (v0.63.0), on a phone. Master the world opens on its decks with nothing played yet: eight cards,
+// each saying what it asks; a deck's page puts what to practise first (State capitals' country before Learn, Run and
+// Marathon; Capitals' regions and territories too), then Play, then the progress, with the settings folded away (and
+// remembered open once opened); "All decks" goes back. With two add-on packs, each menu (Master, Fill the map, Quiz,
+// Guided tours) has Mundora's part open and each pack's folded under its name, marked Custom; a pack opened is
+// remembered. A pack quiz of ten long questions: the card scrolls, each new question from its top, and the result's
+// Done can be reached. In Spanish.
+{
+  const mk = (id, name, icon, n) => ({
+    mundora: 1, id, version: '1.0.0', name: { en: name, es: `${name} ES` }, icon, languages: ['en', 'es'],
+    categories: [{ id: 'person', name: 'Person', color: '#e64980' }, { id: 'work', name: 'Work', color: '#7048e8' }],
+    items: [
+      { id: 'bach', name: 'Bach', cat: 'person', country: 'DEU', at: [12.37, 51.34] }, { id: 'mozart', name: 'Mozart', cat: 'person', country: 'AUT', at: [16.37, 48.21] },
+      { id: 'chopin', name: 'Chopin', cat: 'person', country: 'POL', at: [20.33, 52.27] }, { id: 'liszt', name: 'Liszt', cat: 'person', country: 'HUN', at: [19.04, 47.5] },
+      { id: 'w1', name: 'Goldberg Variations', cat: 'work', by: 'bach' }, { id: 'w2', name: 'Requiem', cat: 'work', by: 'mozart' },
+      { id: 'w3', name: 'Nocturnes', cat: 'work', by: 'chopin' }, { id: 'w4', name: 'Hungarian Rhapsodies', cat: 'work', by: 'liszt' },
+    ],
+    quizzes: [{ id: 'long', name: `${name} quiz`, questions: Array.from({ length: n }, (_, i) => ({ q: `Question ${i + 1}: which composer, born in a small town and known across Europe for a long life of music, wrote the Goldberg Variations?`, answer: 'Bach', wrong: ['Handel', 'Vivaldi', 'Telemann'], note: 'A long note about the piece and its composer. '.repeat(40) })) }],
+    tours: [{ id: 'trip', name: `${name} tour`, stops: [{ title: 'Vienna', text: 'A city of music.', at: [16.37, 48.21] }] }],
+    fills: [{ id: 'homes', name: 'Homelands', targets: [{ country: 'POL', item: 'chopin' }, { country: 'AUT', item: 'mozart' }] }],
+    decks: [{ id: 'works', name: 'Who wrote it?', generate: { from: { cat: 'work' }, show: 'name', ask: 'by' } }],
+  });
+  const { page, errors, ctx } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const wait = (ms) => page.waitForTimeout(ms);
+  const folds = () => F(() => Object.fromEntries([...document.querySelectorAll('.sheet:not([hidden]) .fold')].map((d) => [d.dataset.fold, d.open])));
+  const before = (a, b) => F(([a, b]) => { const x = document.querySelector(a), y = document.querySelector(b); return !!x && !!y && !!(x.compareDocumentPosition(y) & Node.DOCUMENT_POSITION_FOLLOWING); }, [a, b]);
+  // Master: the decks first.
+  await F(() => window.atlas.master.openPanel());
+  await wait(1200);
+  const list = await F(() => ({ page: document.querySelector('.mw-panel')?.dataset.page, title: [...document.querySelectorAll('.mw-panel .sec-title')].map((x) => x.textContent).join(),
+    cards: [...document.querySelectorAll('[data-master-deck]')].map((b) => `${b.dataset.masterDeck}: ${b.querySelector('.mode-desc')?.textContent ?? ''}`), folds: document.querySelectorAll('.mw-panel .fold').length }));
+  check(list.page === 'decks' && /Choose a deck/.test(list.title) && list.cards.length === 8 && /capitals: The capital of every country/.test(list.cards[0]) && /states: The capitals of states/.test(list.cards[3]) && list.folds === 0,
+    `Master the world, nothing played: "${list.title}", ${list.cards.length} decks, each saying what it asks ("${list.cards[0]}")`);
+  // State capitals: the country first, then Play, then the progress; the settings folded.
+  await page.tap('[data-master-deck="states"]');
+  await wait(1500);
+  const st = await F(() => ({ page: document.querySelector('.mw-panel')?.dataset.page, title: document.querySelector('[data-master="deck-title"]')?.textContent ?? '', secs: [...document.querySelectorAll('.mw-panel .sec-title')].map((x) => x.textContent),
+    settings: document.querySelector('[data-fold="master:settings"]')?.open, order: !!document.querySelector('[data-fold="master:settings"] [data-master="order"]') }));
+  const stOrder = [await before('[data-master="all-decks"]', '[data-master="deck-title"]'), await before('[data-master="deck-title"]', '[data-master="sscope"]'), await before('[data-master="sscope"]', '[data-master="mode-learn"]'),
+    await before('[data-master="mode-marathon"]', '[data-master="progress"]'), await before('[data-master="progress"]', '[data-fold="master:settings"]')];
+  check(st.page === 'deck' && /State capitals/.test(st.title) && st.secs.join('|') === 'What to practise|Play|Your progress' && stOrder.every(Boolean) && st.settings === false && st.order,
+    `State capitals' page: ${st.secs.join(' → ')}; the country before Learn (${stOrder.join(',')}); the settings folded`);
+  // Back to the decks, then Capitals: the regions and territories before Play.
+  await page.tap('[data-master="all-decks"]');
+  await wait(400);
+  const back = await F(() => ({ page: document.querySelector('.mw-panel')?.dataset.page, top: document.querySelector('.mw-panel').closest('.sheet-body')?.scrollTop ?? -1 }));
+  await page.tap('[data-master-deck="capitals"]');
+  await wait(1200);
+  const capOrder = [await before('[data-master="scope"]', '[data-master="mode-learn"]'), await before('[data-master="territories"]', '[data-master="mode-learn"]'), await before('[data-master="progress"]', '[data-master="your-world"]')];
+  check(back.page === 'decks' && back.top === 0 && capOrder.every(Boolean), `"All decks" goes back to the top of the list; Capitals: regions and territories before Play, Your world with the progress (${capOrder.join(',')})`);
+  // The settings, opened: remembered.
+  await page.tap('[data-fold="master:settings"] > summary');
+  await wait(300);
+  await F(() => window.atlas.shell.sheet.close());
+  await wait(300);
+  await F(() => window.atlas.master.openPanel());
+  await wait(1200);
+  const kept = await F(() => ({ page: document.querySelector('.mw-panel')?.dataset.page, open: document.querySelector('[data-fold="master:settings"]')?.open, saved: JSON.parse(localStorage.getItem('atlas-globe:folds') || '{}')['master:settings'] }));
+  check(kept.page === 'deck' && kept.open === true && kept.saved === true, `the settings opened stay open (${JSON.stringify(kept)})`);
+  await F(() => window.atlas.shell.sheet.close());
+  // Two packs.
+  for (const p of [mk('pack-a', 'Composers A', '🎻', 10), mk('pack-b', 'Composers B', '🎺', 2)]) {
+    await F(async (p) => { const a = window.atlas.addons; const pv = await a.read(new Blob([JSON.stringify(p)], { type: 'application/json' }), `${p.id}.json`); if (!pv.pack) throw new Error(JSON.stringify(pv.checked?.errors)); await a.install(pv); }, p).catch((e) => console.log(`note: install ${p.id}: ${e.message}`));
+  }
+  await F(() => window.atlas.master.openPanel());
+  await wait(1200);
+  // (The panel opens where it was left: Capitals' page, scrolled down to the settings; "All decks" is above.)
+  await F(() => window.__decks());
+  await wait(500);
+  const mf = await folds();
+  const mHead = await F(() => ({ tag: !!document.querySelector('[data-fold="master:pack:pack-a"] .fold-head .custom-tag'), name: document.querySelector('[data-fold="master:pack:pack-a"] .fold-title')?.textContent ?? '', sub: document.querySelector('[data-fold="master:pack:pack-a"] .fold-sub')?.textContent ?? '', mundora: document.querySelector('[data-fold="master:mundora"] [data-master-deck="capitals"]') !== null }));
+  await page.tap('[data-fold="master:pack:pack-b"] > summary');
+  await wait(300);
+  const mOpen = await F(() => { const r = document.querySelector('[data-fold="master:pack:pack-b"] [data-master-pack]')?.getBoundingClientRect(); return !!r && r.height > 0; });
+  await F(() => window.atlas.shell.sheet.close());
+  await wait(300);
+  await F(() => window.atlas.master.openPanel());
+  await wait(1200);
+  // (The panel opens where it was left: the list of decks.)
+  await F(() => window.__decks());
+  await wait(500);
+  const mf2 = await folds();
+  check(mf['master:mundora'] === true && mf['master:pack:pack-a'] === false && mf['master:pack:pack-b'] === false && mHead.tag && /Composers A/.test(mHead.name) && /1 deck/.test(mHead.sub) && mHead.mundora && mOpen && mf2['master:pack:pack-b'] === true && mf2['master:pack:pack-a'] === false,
+    `Master with two packs: Mundora's decks open, each pack folded under its name (“${mHead.name}”, ${mHead.sub}); Composers B opened and remembered (${JSON.stringify(mf2)})`);
+  await F(() => window.atlas.shell.sheet.close());
+  // Fill the map, Quiz, Guided tours.
+  await F(() => window.atlas.fill.openPanel());
+  await wait(1500);
+  const ff = await folds();
+  const fIn = await F(() => !!document.querySelector('[data-fold="fill:pack:pack-a"] [data-fill="packs"]') && !!document.querySelector('[data-fold="fill:mundora"] [data-fill="mode"]'));
+  await F(() => window.atlas.shell.sheet.close());
+  await F(() => window.atlas.learn.openQuizMenu());
+  await wait(800);
+  const qf = await folds();
+  const qIn = await F(() => !!document.querySelector('[data-fold="quiz:pack:pack-a"] [data-addon-quiz="pack-a:long"]') && !!document.querySelector('[data-fold="quiz:pack:pack-a"] .fold-head .custom-tag'));
+  await F(() => window.atlas.shell.sheet.close());
+  await F(() => window.atlas.learn.openTours());
+  await wait(800);
+  const tf = await folds();
+  await F(() => window.atlas.shell.sheet.close());
+  check(ff['fill:mundora'] && ff['fill:pack:pack-a'] === false && ff['fill:pack:pack-b'] === false && fIn && qf['quiz:mundora'] && qf['quiz:pack:pack-a'] === false && qIn && tf['tours:mundora'] && tf['tours:pack:pack-b'] === false,
+    `Fill the map, Quiz and Guided tours: Mundora's part open, each pack folded (${Object.keys(ff).length}, ${Object.keys(qf).length} and ${Object.keys(tf).length} groups)`);
+  // A pack quiz of ten long questions.
+  await F(() => window.atlas.learn.openQuizMenu());
+  await wait(800);
+  await page.tap('[data-fold="quiz:pack:pack-a"] > summary');
+  await wait(300);
+  await page.tap('[data-addon-quiz="pack-a:long"]');
+  await page.waitForSelector('[data-addon-player]:not([hidden]) [data-addon-opt]', { timeout: 15000 });
+  const card = () => F(() => { const c = document.querySelector('[data-addon-player]'); return { sh: c.scrollHeight, ch: c.clientHeight, top: c.scrollTop }; });
+  let first = null, reset = null;
+  for (let i = 0; i < 10; i++) {
+    await F(() => document.querySelector('[data-addon-player] [data-addon-opt]')?.click());
+    await wait(250);
+    if (i === 0) { first = await card(); await F(() => { const c = document.querySelector('[data-addon-player]'); c.scrollTop = c.scrollHeight; }); await wait(150); first.down = (await card()).top; }
+    await F(() => [...document.querySelectorAll('[data-addon-player] .tool-actions button')].find((b) => /Next|See result/.test(b.textContent))?.click());
+    await wait(350);
+    if (i === 0) reset = (await card()).top;
+  }
+  await wait(500);
+  const res = await F(() => { const c = document.querySelector('[data-addon-player]'); return { head: c.querySelector('.tool-head')?.textContent ?? '', rows: c.querySelectorAll('.result-row').length, sh: c.scrollHeight, ch: c.clientHeight, oy: getComputedStyle(c).overflowY, bottom: Math.round(c.getBoundingClientRect().bottom) }; });
+  await F(() => { const c = document.querySelector('[data-addon-player]'); c.scrollTop = c.scrollHeight; });
+  await wait(300);
+  const done = await F(() => { const c = document.querySelector('[data-addon-player]'), d = c.querySelector('[data-addon-done]')?.getBoundingClientRect(), r = c.getBoundingClientRect(); return { top: c.scrollTop, in: !!d && d.top >= r.top && d.bottom <= r.bottom + 1 && d.bottom <= innerHeight }; });
+  check(first.sh > first.ch && first.down > 0 && reset === 0 && /Result \d+\/10/.test(res.head) && res.rows === 10 && res.oy === 'auto' && res.sh > res.ch && res.bottom <= (await F(() => innerHeight)) && done.top > 0 && done.in,
+    `a pack quiz of ten long questions: the answered card scrolls (${first.ch} of ${first.sh}px), the next starts at its top (${reset}); "${res.head}": ${res.rows} rows in ${res.ch} of ${res.sh}px, scrolled ${done.top}px to Done`);
+  await F(() => document.querySelector('[data-addon-done]')?.click());
+  await wait(800);
+  check(!errors.length, `no page errors in the menus${errors.length ? ': ' + errors.join(' | ') : ''}`);
+  await ctx.close();
+  // In Spanish.
+  const es = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&lang=es');
+  await es.page.evaluate(() => window.atlas.master.openPanel());
+  await es.page.waitForTimeout(1200);
+  const esl = await es.page.evaluate(() => ({ title: [...document.querySelectorAll('.mw-panel .sec-title')].map((x) => x.textContent).join(), first: document.querySelector('[data-master-deck] .mode-desc')?.textContent ?? '' }));
+  await es.page.tap('[data-master-deck="states"]');
+  await es.page.waitForTimeout(1500);
+  const esd = await es.page.evaluate(() => ({ back: document.querySelector('[data-master="all-decks"]')?.textContent ?? '', secs: [...document.querySelectorAll('.mw-panel .sec-title')].map((x) => x.textContent).join(' · '), set: document.querySelector('[data-fold="master:settings"] .fold-title')?.textContent ?? '' }));
+  check(/Elige un mazo/.test(esl.title) && esl.first === 'La capital de cada país' && /Todos los mazos/.test(esd.back) && esd.secs === 'Qué practicar · Jugar · Tu progreso' && /Ajustes|Configuración/.test(esd.set),
+    `en español: "${esl.title}" ("${esl.first}"); "${esd.back.trim()}", ${esd.secs}, ${esd.set}`);
+  check(!es.errors.length, `menus in Spanish: no page errors${es.errors.length ? ': ' + es.errors.join(' | ') : ''}`);
   await es.ctx.close();
 }
 

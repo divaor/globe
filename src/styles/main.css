@@ -559,6 +559,9 @@ html.mode-time .legend { bottom: calc(232px + var(--safe-b)); }
 
 /* ---------- learn and personal */
 .learn-card { position: absolute; top: calc(66px + var(--safe-t)); left: 50%; transform: translateX(-50%); width: min(520px, calc(100vw - 24px)); border-radius: var(--r-lg); padding: var(--sp-3) var(--sp-4) var(--sp-4); z-index: 4; }
+/* A long card (a result with every question and its answer, a long question) scrolls inside the window (v0.63.0); it
+   reached past the bottom of a phone's screen before, its last rows and buttons out of reach. */
+.learn-card { max-height: calc(100dvh - 170px - var(--safe-t) - var(--safe-b)); overflow-y: auto; overscroll-behavior: contain; }
 .quiz-score { margin-left: auto; margin-right: 6px; font-weight: 800; }
 .quiz-q { font-size: var(--fs-xl); font-weight: 800; margin-top: 6px; line-height: 1.3; }
 .quiz-flag { display: block; width: 140px; height: 105px; object-fit: cover; margin: 10px 0 4px; border-radius: var(--r-sm); box-shadow: 0 0 0 1px var(--line-strong); }
@@ -879,7 +882,8 @@ html.ambient .guide-back { display: none; }
 .learn-card.peek { padding-bottom: 10px; }
 .quiz-peek-q { margin-top: 6px; font-weight: 700; font-size: var(--fs-md); }
 /* The result: every question, right or wrong, with a small picture. */
-.quiz-sum { display: flex; flex-direction: column; gap: 6px; margin-top: 10px; max-height: min(46vh, 430px); overflow-y: auto; overscroll-behavior: contain; }
+/* (The card scrolls as a whole, v0.63.0: no list scrolling inside it.) */
+.quiz-sum { display: flex; flex-direction: column; gap: 6px; margin-top: 10px; }
 .quiz-sum-row { display: flex; align-items: center; gap: 10px; padding: 6px 8px; border-radius: var(--r-md); border: 1px solid var(--line); background: var(--chip); color: inherit; font: inherit; text-align: left; cursor: pointer; }
 .quiz-sum-row.ok { border-color: rgba(32, 201, 151, .55); }
 .quiz-sum-row.bad { border-color: rgba(255, 107, 107, .55); }
@@ -1492,6 +1496,14 @@ textarea.trip-input { resize: vertical; }
 .mw-field { display: flex; flex-direction: column; gap: 6px; margin: 8px 0 12px; font-size: var(--fs-sm); color: var(--muted); }
 .mw-select { width: 100%; }
 .mw-foot { margin-top: 16px; }
+/* v0.63.0: the list of decks (each opens its page) and a deck's page: the way back, its name. */
+.mw-deck-card .mw-deck-go { margin-left: auto; color: var(--muted); }
+.mw-deck-card .mode-text { flex: 1; min-width: 0; }
+.mw-back { gap: 4px; margin-top: 2px; }
+.mw-deck-title { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-2); margin: var(--sp-3) 2px var(--sp-1); font-size: var(--fs-xl); font-weight: var(--fw-bold); line-height: 1.25; }
+.mw-deck-title .custom-tag { font-size: var(--fs-xs); }
+.mw-deck-icon { font-size: var(--icon-md); line-height: 1; }
+.mw-panel .mw-today + .mw-progress { margin-top: var(--sp-3); }
 .mw-card { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
 .mw-card input { -webkit-user-select: text; user-select: text; }
 .quiz-opts.mw-flags { grid-template-columns: 1fr 1fr; }
@@ -1953,6 +1965,21 @@ html.dt-cosmos .brand-name { color: #f2f5fa; text-shadow: 0 1px 6px rgba(0,0,0,.
 /* Add-ons (v0.59.0): a group's heading among a pack's quizzes, tours, stories, sets and decks. */
 .addon-group { margin: 10px 2px 2px; font-size: var(--fs-xs); font-weight: 700; letter-spacing: .04em; color: var(--muted); }
 .war-list .addon-group { margin: 12px 4px 4px; }
+/* Folding groups (v0.63.0, ui/fold.ts): Mundora's part of a menu, each add-on pack's, a menu's settings. */
+.fold { margin-top: var(--sp-3); }
+.fold + .fold { margin-top: var(--sp-2); }
+.fold-head { display: flex; align-items: center; gap: var(--sp-3); min-height: 48px; padding: var(--sp-2) var(--sp-3); border-radius: var(--r-md); border: 1px solid var(--line); background: var(--chip); color: var(--text); cursor: pointer; list-style: none; -webkit-user-select: none; user-select: none; }
+.fold-head::-webkit-details-marker { display: none; }
+.fold-head:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.fold-icon { font-size: var(--icon-md); flex: none; line-height: 1; }
+.fold-text { display: flex; flex-direction: column; gap: 2px; min-width: 0; flex: 1; }
+.fold-title { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: var(--fs-md); font-weight: var(--fw-bold); }
+.fold-sub { font-size: var(--fs-xs); color: var(--muted); }
+.fold-chev { flex: none; color: var(--muted); transition: transform .15s; }
+.fold:not([open]) .fold-chev { transform: rotate(-90deg); }
+.fold-body { padding: var(--sp-2) 0 var(--sp-1); }
+.fold-body > .sec-title:first-child { margin-top: 4px; }
+@media (prefers-reduced-motion: reduce) { .fold-chev { transition: none; } }
 /* A listening question (v0.59.0): each answer a sound with its player. */
 .addon-listen { display: flex; flex-direction: column; gap: var(--sp-2); margin-top: var(--sp-2); }
 .addon-listen-row { display: flex; align-items: center; gap: var(--sp-2); }

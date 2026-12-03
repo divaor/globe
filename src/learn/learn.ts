@@ -5,7 +5,8 @@ import { keepAwake } from '../ui/wake';
 import { geoDistance, geoInterpolate } from 'd3-geo';
 import { resultCard } from '../ui/result';
 import { ftile } from '../ui/features';
-import { h, icon, clear, add } from '../ui/dom';
+import { h, icon, clear, add, topWhenNew } from '../ui/dom';
+import { mundoraFold } from '../ui/fold';
 import { t, tx, lang, flagEmoji, fmtNumber, L, dataLang, Lc, nm as nameIn, fileLang, appLocale, webLang, lower } from '../app/i18n';
 import { dataUrl, loadJSON } from '../data/store';
 import { zoomable } from '../ui/zoom';
@@ -256,8 +257,9 @@ export class Learn {
   /** Called before a quiz or a tour starts, so a map game (play/hop.ts, set in main.ts) leaves the map to it. */
   beforeStart: (() => void) | null = null;
   /** Add-ons (v0.58.0): the packs' quizzes and tours, a Custom section at the top of the Quiz and Guided tours panels. */
-  extraQuizzes: (() => HTMLElement | null) | null = null;
-  extraTours: (() => HTMLElement | null) | null = null;
+  /** The add-ons' quizzes and tours (v0.58.0): each pack's group (v0.63.0). */
+  extraQuizzes: (() => HTMLElement[]) | null = null;
+  extraTours: (() => HTMLElement[]) | null = null;
   /** Closes the quiz or tour on screen (a map game is starting). */
   async closeAll() { this.stopTour(); await this.stopQuiz(); }
   /** A quiz or a tour is on screen (the back button closes it). */
@@ -459,9 +461,12 @@ export class Learn {
     const list = h('div', { class: 'mode-list' }, ...table.slice(0, 5).map(card));
     const games = h('div', { class: 'mode-list' }, ...table.filter(([k]) => k === 'order' || k === 'deeporder' || k === 'detective').map(card));
     const list2 = h('div', { class: 'mode-list' }, ...table.slice(7).map(card));
-    this.shell.openPanel('quiz', L('Quiz', 'Concurso'), h('div', null, this.dailyCards(), this.extraQuizzes?.() ?? '', h('h3', { class: 'sec-title' }, L('Region', 'Región')), regionRow, h('h3', { class: 'sec-title' }, L('Game', 'Juego')), list,
+    const mine = [h('h3', { class: 'sec-title' }, L('Region', 'Región')), regionRow, h('h3', { class: 'sec-title' }, L('Game', 'Juego')), list,
       h('h3', { class: 'sec-title' }, L('Games of time', 'Juegos del tiempo')), games,
-      h('h3', { class: 'sec-title' }, L('History, culture, life, sport and travel', 'Historia, cultura, vida, deporte y viajes')), list2));
+      h('h3', { class: 'sec-title' }, L('History, culture, life, sport and travel', 'Historia, cultura, vida, deporte y viajes')), list2];
+    // The add-ons' quizzes (v0.58.0): each pack's group after Mundora's, which folds too (v0.63.0).
+    const packs = this.extraQuizzes?.() ?? [];
+    this.shell.openPanel('quiz', L('Quiz', 'Concurso'), h('div', null, this.dailyCards(), ...(packs.length ? [mundoraFold('quiz', mine, L('{0, plural, one {# quiz} other {# quizzes}}', '{0, plural, one {# concurso} other {# concursos}}', table.length)), ...packs] : mine)));
   }
 
   /** The top of the Quiz panel: today's challenge (or how it went) and your progress. */
@@ -1814,6 +1819,7 @@ export class Learn {
     clear(this.card);
     this.card.classList.toggle('peek', q.peek);
     this.card.hidden = false;
+    topWhenNew(this.card, `quiz:${q.i}:${q.done ? 'done' : ''}:${q.peek ? 'peek' : ''}`);
     requestAnimationFrame(() => this.syncInset());
     if (q.done) { this.renderResult(); return; }
     const kind = this.qk();
@@ -2561,8 +2567,8 @@ export class Learn {
   // ---- Tours ----------------------------------------------------------------------------------
   private openTours() {
     const body = h('div');
-    const extra = this.extraTours?.();
-    if (extra) body.append(extra);
+    // The add-ons' tours (v0.58.0): each pack's group after Mundora's, which folds too (v0.63.0).
+    const packs = this.extraTours?.() ?? [];
     const groups: [Tour['group'], string][] = [[undefined, L('Our planet', 'Nuestro planeta')], ['cities', L('Cities through time', 'Ciudades a través del tiempo')], ['history', L('History and culture', 'Historia y cultura')], ['life', L('Life through time', 'La vida en el tiempo')], ['games', L('Games of the world', 'Juegos del mundo')], ['journeys', L('Journeys and trade routes', 'Viajes y rutas comerciales')], ['beliefs', L('Religions and philosophies', 'Religiones y filosofías')], ['writing', L('Writing and languages', 'Escritura y lenguas')], ['plagues', L('Plagues and cures', 'Epidemias y curas')], ['disasters', L('Natural disasters', 'Desastres naturales')], ['music', L('Music and dance', 'Música y baile')], ['books', L('Books and writers', 'Libros y escritores')], ['art', L('Art of the world', 'Arte del mundo')], ['inventions', L('Inventions', 'Inventos')], ['heritage', L('World Heritage', 'Patrimonio de la Humanidad')], ['space', L('Beyond Earth', 'Más allá de la Tierra')], ['nature', L('Wild world', 'Mundo salvaje')]];
     for (const [group, title] of groups) {
       const list = h('div', { class: 'mode-list' });
@@ -2576,7 +2582,7 @@ export class Learn {
       }
       body.append(h('h3', { class: 'sec-title' }, title), list);
     }
-    this.shell.openPanel('tours', L('Guided tours', 'Visitas guiadas'), body);
+    this.shell.openPanel('tours', L('Guided tours', 'Visitas guiadas'), packs.length ? h('div', null, mundoraFold('tours', [body], L('{0, plural, one {# tour} other {# tours}}', '{0, plural, one {# visita} other {# visitas}}', TOURS.length)), ...packs) : body);
   }
 
   /** Starts a guided tour (also from the travel guide's city tours). */
@@ -2674,6 +2680,7 @@ export class Learn {
     keepAwake('tour', tr.auto || narrationOn());
     const s = tr.steps[tr.i];
     clear(this.card);
+    topWhenNew(this.card, `tour:${tr.i}`);
     const prev = h('button', { type: 'button', class: 'icon-btn sm', 'aria-label': 'Previous' }, icon(ChevronLeft, 18));
     prev.addEventListener('click', () => { if (tr.i > 0) { tr.i--; void this.showStep(); } });
     const next = h('button', { type: 'button', class: 'icon-btn sm', 'aria-label': 'Next' }, icon(ChevronRight, 18));
