@@ -1,4 +1,4 @@
-// Companies of the world (v0.64.0): where the world's companies are based, when they were founded, what they do, who
+// Companies of the world (v0.64.0, v0.64.1): where the world's companies are based, when they were founded, what they do, who
 // owns them and what they own, from Wikidata (CC0), in two files.
 //
 //   node scripts/data/companies/build-companies.mjs --fetch   asks Wikidata (answers kept in .cache/companies) and
@@ -7,8 +7,9 @@
 //   node scripts/data/companies/build-companies.mjs --check   in check:data: fails if those files are out of date, or a
 //                                                             known company is missing or wrong
 //
-// Which companies: businesses on Wikidata (P31/P279* business) that still exist (no P576), with a country (P17)
-// that is one of today's, and articles in FLOOR Wikipedias or more; not schools, places, clubs, events, ships,
+// Which companies: businesses on Wikidata (P31/P279* business) that still exist (no P576), with a country that is one
+// of today's (P17; with none, their headquarters', their country of origin or the one they were founded in), and
+// articles in FLOOR Wikipedias or more; not schools, places, clubs, events, ships,
 // agencies of a government or criminal groups (ALWAYS), nor brands alone (BRAND); a building, a website, a shop or a
 // charity only when Wikidata also says what kind of business it is (isCompany).
 // companies.json, loaded first: the world's best known (articles in MIN Wikipedias or more, picked to keep the list
@@ -76,14 +77,31 @@ const META = read(path.join(ROOT, 'public/data/base/countries-meta.json'));
 const BY_WD = new Map(Object.entries(META).filter(([, m]) => m.wd).map(([k, m]) => [m.wd, k]));
 
 async function fetchAll() {
-  // ---- 1. Candidates: businesses that still exist, with a country, in FLOOR Wikipedias or more.
+  // ---- 1. Candidates: businesses that still exist, in FLOOR Wikipedias or more, with a country (P17); or, with none,
+  // with headquarters (P159), a country of origin (P495) or a place where they were founded (P740): Wikidata gives
+  // IKEA no country and no headquarters, only Sweden as its country of origin.
   const cands = await ask(CACHE, `cands-${FLOOR}-all`, `SELECT ?c ?sl WHERE { ?c wikibase:sitelinks ?sl . FILTER(?sl >= ${FLOOR}) ?c wdt:P31/wdt:P279* wd:Q4830453 . FILTER EXISTS { ?c wdt:P17 ?k } FILTER NOT EXISTS { ?c wdt:P576 ?e } }`);
-  const sl = new Map(cands.map((b) => [qidOf(val(b, 'c')), Number(val(b, 'sl'))]).filter(([q]) => q));
+  const elseCands = await ask(CACHE, `cands-${FLOOR}-no-country`, `SELECT ?c ?sl WHERE { ?c wikibase:sitelinks ?sl . FILTER(?sl >= ${FLOOR}) ?c wdt:P31/wdt:P279* wd:Q4830453 . FILTER NOT EXISTS { ?c wdt:P17 ?k } FILTER NOT EXISTS { ?c wdt:P576 ?e } FILTER EXISTS { { ?c wdt:P159 ?h } UNION { ?c wdt:P495 ?o } UNION { ?c wdt:P740 ?f } } }`);
+  const sl = new Map([...cands, ...elseCands].map((b) => [qidOf(val(b, 'c')), Number(val(b, 'sl'))]).filter(([q]) => q));
+  const withCountry = [...new Set(cands.map((b) => qidOf(val(b, 'c'))).filter(Boolean))];
+  const without = [...new Set(elseCands.map((b) => qidOf(val(b, 'c'))).filter((q) => q && !withCountry.includes(q)))];
   const ids = [...sl.keys()];
+  // Each list asked on its own, so that the answers for the first are kept from before.
+  const askBoth = async (name, select, body) => [...await askMany(name, 'c', withCountry, select, body), ...await askMany(name, 'c', without, select, body)];
   const kinds = new Map(), ctys = new Map(), parents = new Map();
-  for (const b of await askMany('kind', 'c', ids, '?c ?t', '?c wdt:P31 ?t .')) push(kinds, qidOf(val(b, 'c')), qidOf(val(b, 't')));
-  for (const b of await askMany('country', 'c', ids, '?c ?k', '?c wdt:P17 ?k .')) { const k = BY_WD.get(qidOf(val(b, 'k'))); if (k) push(ctys, qidOf(val(b, 'c')), k); }
-  for (const b of await askMany('parent', 'c', ids, '?c ?p', '?c wdt:P749 ?p .')) push(parents, qidOf(val(b, 'c')), qidOf(val(b, 'p')));
+  for (const b of await askBoth('kind', '?c ?t', '?c wdt:P31 ?t .')) push(kinds, qidOf(val(b, 'c')), qidOf(val(b, 't')));
+  for (const b of await askMany('country', 'c', withCountry, '?c ?k', '?c wdt:P17 ?k .')) { const k = BY_WD.get(qidOf(val(b, 'k'))); if (k) push(ctys, qidOf(val(b, 'c')), k); }
+  // With no country: its headquarters' country, else its country of origin, else the country it was founded in.
+  const elseCty = new Map();
+  for (const b of await askMany('country-else', 'c', without, '?c ?k ?how', '{ ?c wdt:P159/wdt:P17 ?k . BIND(1 AS ?how) } UNION { ?c wdt:P495 ?k . BIND(2 AS ?how) } UNION { ?c wdt:P740/wdt:P17 ?k . BIND(3 AS ?how) } UNION { ?c wdt:P740 ?k . BIND(3 AS ?how) }')) {
+    const c = qidOf(val(b, 'c')), k = BY_WD.get(qidOf(val(b, 'k'))), how = Number(val(b, 'how'));
+    if (!c || !k) continue;
+    const was = elseCty.get(c);
+    if (!was || how < was[0]) elseCty.set(c, [how, [k]]);
+    else if (how === was[0] && !was[1].includes(k)) was[1].push(k);
+  }
+  for (const [c, [, ks]] of elseCty) for (const k of ks.sort()) push(ctys, c, k);
+  for (const b of await askBoth('parent', '?c ?p', '?c wdt:P749 ?p .')) push(parents, qidOf(val(b, 'c')), qidOf(val(b, 'p')));
   const brandKinds = new Set((await ask(CACHE, 'brand-kinds', `SELECT DISTINCT ?t WHERE { VALUES ?r { ${Object.keys(BRAND).map((q) => `wd:${q}`).join(' ')} } ?t wdt:P279* ?r . }`)).map((b) => qidOf(val(b, 't'))));
   // Kinds of business (to tell a company that is also a brand from a brand alone), and the kinds that are not
   // companies (HARD) each kind falls under.
@@ -108,7 +126,7 @@ async function fetchAll() {
     return !roots.length || biz.some((k) => !GENERIC.has(k));
   };
   const ok = ids.filter((q) => ctys.has(q) && isCompany(q));
-  console.log(`candidates: ${ids.length}; companies with one of today's countries: ${ok.length}`);
+  console.log(`candidates: ${ids.length} (${without.length} with no country of their own, ${elseCty.size} given one); companies with one of today's countries: ${ok.length}`);
 
   // ---- 2. The world's list: the lowest number of Wikipedias that keeps it near TARGET.
   const by = new Map();
@@ -521,6 +539,8 @@ const KNOWN = [
   ['Q775031', 'Grupo Bimbo: Mexican, food', (r) => r[7] === 'MEX' && SECTORS[r[10]] === 'food'],
   ['Q6496310', 'Banco Santander: Spanish, finance, listed', (r) => r[7] === 'ESP' && SECTORS[r[10]] === 'finance' && r[11] === 'l'],
   ['Q163327', 'Mondragon Corporation: Spanish, a co-operative', (r) => r[7] === 'ESP' && r[11] === 'c'],
+  // Wikidata gives IKEA no country and no headquarters: its country of origin.
+  ['Q54078', 'IKEA: Swedish, shops and consumer goods', (r) => r[7] === 'SWE' && SECTORS[r[10]] === 'consumer'],
 ];
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {

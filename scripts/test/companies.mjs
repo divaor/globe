@@ -91,8 +91,10 @@ if (fs.existsSync(path.join(ROOT, OUT))) {
   is('Q775031', 'Grupo Bimbo', (c) => c.country === 'MEX' && c.sector === 'food', 'Mexican, food');
   is('Q6496310', 'Banco Santander', (c) => c.country === 'ESP' && c.sector === 'finance' && c.own === 'listed', 'Spanish bank, listed');
   is('Q163327', 'Mondragon Corporation', (c) => c.country === 'ESP' && c.own === 'coop', 'a co-operative');
+  // Wikidata gives IKEA no country and no headquarters, only its country of origin.
+  is('Q54078', 'IKEA', (c) => c.country === 'SWE' && c.sector === 'consumer', 'Swedish, shops and consumer goods');
   // Well known all over the world, each of them in the lists.
-  const famous = { Q38076: "McDonald's", Q483551: 'Walmart', Q3884: 'Amazon', Q95: 'Google', Q312: 'Apple', Q2283: 'Microsoft', Q20718: 'Samsung Electronics', Q478214: 'Tesla', Q3295867: 'The Coca-Cola Company' };
+  const famous = { Q38076: "McDonald's", Q483551: 'Walmart', Q3884: 'Amazon', Q95: 'Google', Q312: 'Apple', Q2283: 'Microsoft', Q20718: 'Samsung Electronics', Q478214: 'Tesla', Q3295867: 'The Coca-Cola Company', Q54078: 'IKEA', Q191615: 'Pizza Hut', Q509349: 'Decathlon' };
   const missing = Object.entries(famous).filter(([q]) => !r.byId.has(q)).map(([, n]) => n);
   check(!missing.length, `the world's best known are in: ${Object.values(famous).join(', ')}${missing.length ? ` (missing: ${missing.join(', ')})` : ''}`);
   const byOwn = (o) => r.companies.filter((c) => c.own === o).length;
