@@ -160,7 +160,8 @@ async function fetchAll() {
   const q = (name, select, body, size) => askMany(name, 'c', all, select, body, size);
   const labels = async (name, v, list, kind) => {
     const out = new Map();
-    for (const lang of ['en', 'es', 'mul']) for (const b of await askMany(`${name}-${lang}`, v, list, `?${v} ?l`, `?${v} ${kind} ?l . FILTER(LANG(?l) = "${lang}")`)) {
+    // The names in every language ("mul") in fewer at a time: the mirror fails on 2,500 at once.
+    for (const lang of ['en', 'es', 'mul']) for (const b of await askMany(lang === 'mul' ? `${name}-mul1k` : `${name}-${lang}`, v, list, `?${v} ?l`, `?${v} ${kind} ?l . FILTER(LANG(?l) = "${lang}")`, lang === 'mul' ? 1000 : 2500)) {
       const x = qidOf(val(b, v));
       (out.get(x) ?? out.set(x, {}).get(x))[lang] = val(b, 'l');
     }
