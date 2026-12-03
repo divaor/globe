@@ -1,4 +1,4 @@
-# Companies of the world (v0.64.0)
+# Companies of the world (v0.64.0, v0.64.1)
 
 `build-companies.mjs` builds `public/data/companies/companies.json` and `more.json` from Wikidata (CC0), asked
 through QLever, the University of Freiburg's public copy of Wikidata (https://qlever.dev/wikidata).
@@ -15,10 +15,13 @@ network). The answers are cached by the list of companies they were asked for: a
 ## Which companies
 
 - **A business that still exists:** an item that is a business (P31/P279\* Q4830453) with no dissolution date
-  (P576), a country (P17) that is one of today's, and articles in 4 Wikipedias or more (54,809 candidates; 29,765 with
+  (P576), a country that is one of today's (P17; for one with no country of its own, see below), and articles in 4
+  Wikipedias or more (54,809 candidates; 29,765 with
   one of today's countries).
 - **Not a company:** an item that is also a school, a place, a club, an event, a ship, a government agency, an
-  international organisation or a criminal group is left out (`ALWAYS`), and so is a brand alone (`BRAND`). A
+  international organisation or a criminal group is left out (`ALWAYS`), and so is a brand alone: a brand, a
+  trademark or an imprint is not a kind of business. A restaurant or store chain is, though Wikidata files it under
+  brand too: IKEA, Pizza Hut, Starbucks, Burger King, Aldi, 7-Eleven are kinds of chain and nothing else. A
   building, a website, a shop or a charity is kept only when Wikidata also gives a business kind that is not one of
   the general ones (`isCompany`): McDonald's (a restaurant chain), Walmart, Pemex (a gas-station chain) and Amazon are
   in; Gmail, YouTube and Google Maps (services of a company) are not. Descriptions that say what it is not
@@ -37,6 +40,9 @@ network). The answers are cached by the list of companies they were asked for: a
 - **Its country:** the country of its headquarters (P159) when that is one of its countries (P17); else the
   headquarters' country when they agree on one (Wikidata gives Tesla Israel alone, its headquarters in Austin); else
   its only country; else the country its headquarters' point falls in.
+- **With no country of its own** (no P17): its headquarters' country; else its country of origin (P495); else the
+  country of the place it was founded in (P740). Wikidata gives IKEA no country and no headquarters, only Sweden as
+  its country of origin; Pizza Hut only Wichita, where it was founded.
 - **Its place:** its headquarters' town in that country, with its coordinates or those of the place it lies in (P131,
   up to three steps up); else its own point (P625), snapped to the nearest town of the app's cities within 30 km;
   else its country's capital, named after the country ("Japan: companies whose town Wikidata does not give"). 10,193

@@ -9,9 +9,9 @@
 //
 // Which companies: businesses on Wikidata (P31/P279* business) that still exist (no P576), with a country that is one
 // of today's (P17; with none, their headquarters', their country of origin or the one they were founded in), and
-// articles in FLOOR Wikipedias or more; not schools, places, clubs, events, ships,
-// agencies of a government or criminal groups (ALWAYS), nor brands alone (BRAND); a building, a website, a shop or a
-// charity only when Wikidata also says what kind of business it is (isCompany).
+// articles in FLOOR Wikipedias or more; not schools, places, clubs, events, ships, agencies of a government or
+// criminal groups (ALWAYS), nor brands alone (a brand is not a business; a restaurant or store chain is); a building, a
+// website, a shop or a charity only when Wikidata also says what kind of business it is (isCompany).
 // companies.json, loaded first: the world's best known (articles in MIN Wikipedias or more, picked to keep the list
 // near TARGET), and every company above them in a chain of owners (P749 parent organization).
 // more.json, loaded after it: each country's own best known below the world's list, down to FLOOR Wikipedias and up to
@@ -62,8 +62,6 @@ const ALWAYS = new Set(['Q2385804', 'Q7075', 'Q33506', 'Q486972', 'Q56061', 'Q32
   'Q105758271', 'Q18536800']);
 /** Kinds that say only that it is a business (or an organisation), not what kind. */
 const GENERIC = new Set(['Q4830453', 'Q6881511', 'Q783794', 'Q43229', 'Q167037']);
-/** Brands, trademarks and imprints: left out when the item is nothing else that is a business. */
-const BRAND = { Q431289: 'brand', Q167270: 'trademark', Q2608849: 'imprint' };
 
 /** A short fingerprint of a list: a list that has changed is asked again instead of read from an old answer. */
 const tag = (list) => crypto.createHash('sha1').update([...new Set(list)].sort().join(' ')).digest('hex').slice(0, 8);
@@ -102,8 +100,7 @@ async function fetchAll() {
   }
   for (const [c, [, ks]] of elseCty) for (const k of ks.sort()) push(ctys, c, k);
   for (const b of await askBoth('parent', '?c ?p', '?c wdt:P749 ?p .')) push(parents, qidOf(val(b, 'c')), qidOf(val(b, 'p')));
-  const brandKinds = new Set((await ask(CACHE, 'brand-kinds', `SELECT DISTINCT ?t WHERE { VALUES ?r { ${Object.keys(BRAND).map((q) => `wd:${q}`).join(' ')} } ?t wdt:P279* ?r . }`)).map((b) => qidOf(val(b, 't'))));
-  // Kinds of business (to tell a company that is also a brand from a brand alone), and the kinds that are not
+  // Kinds of business (to tell a company, a chain among them, from a brand alone), and the kinds that are not
   // companies (HARD) each kind falls under.
   const allKinds = [...new Set([...kinds.values()].flat())].filter(Boolean);
   const bizKinds = new Set((await askMany('biz-kinds', 't', allKinds, '?t', '?t wdt:P279* wd:Q4830453 .')).map((b) => qidOf(val(b, 't'))));
@@ -121,7 +118,9 @@ async function fetchAll() {
     const ks = kinds.get(q) ?? [];
     const roots = ks.flatMap((k) => hardOf.get(k) ?? []);
     if (roots.some((r) => ALWAYS.has(r))) return false;
-    const biz = ks.filter((k) => bizKinds.has(k) && !brandKinds.has(k));
+    // A chain (restaurant chain, store chain) is both a business and a brand on Wikidata: it is a business (IKEA, Pizza
+    // Hut, Starbucks). A brand alone, whose kinds are brands and not businesses, is not.
+    const biz = ks.filter((k) => bizKinds.has(k));
     if (!biz.length) return false;
     return !roots.length || biz.some((k) => !GENERIC.has(k));
   };

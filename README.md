@@ -1207,7 +1207,9 @@ people known for a crime are left out. Portraits are read live from Wikidata and
 **Companies of the world** (`scripts/data/companies/build-companies.mjs` builds `public/data/companies/`; how each
 company is chosen, placed and sorted into a sector, an owner and a reach is in `scripts/data/companies/README.md`):
 businesses on Wikidata (CC0, through the QLever SPARQL service of the University of Freiburg) that still exist, with
-a country of today, and not schools, places, agencies, brands alone or a company's services. In `companies.json`,
+a country of today (or, with none, their headquarters', their country of origin or the one they were founded in:
+IKEA), and not schools, places, agencies, brands alone or a company's services; a restaurant or store chain counts as
+a business. In `companies.json`,
 those with articles in 16 Wikipedias or more and every company above them in a chain of owners; in `more.json`, loaded
 after it, each country's own best known down to 4 Wikipedias, up to a share scaled to the size of its economy. No logos.
 
