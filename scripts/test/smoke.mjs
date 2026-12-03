@@ -8947,6 +8947,119 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await es.ctx.close();
 }
 
+// 75. Companies of the world (v0.64.0), on a phone. The filter's legend counts the companies by sector (more than
+// 10,000 once the second file has joined), by who owns them, how far they reach and when they were founded; only the
+// state-owned ones when asked. A tap on a town in Japan with several companies lists them, and a tap on one opens its
+// card. The search finds Toyota (Japanese, 1937, worldwide) and SEAT, whose card says it belongs to the Volkswagen
+// Group; a tap there opens the group's card, which lists the companies it owns, SEAT among them. The three quizzes
+// ask four options each. In Spanish, the legend and a card.
+{
+  const { page, errors, ctx } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=137,36,3.4&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const wait = (ms) => page.waitForTimeout(ms);
+  const cardText = () => F(() => document.querySelector('.country-card:not([hidden])')?.innerText ?? '');
+  const legend = () => F(() => { const l = window.atlas.app.instance('companies'); const g = l.def.legend(l); return { title: g.title, items: g.items.map((i) => i.label) }; });
+  await F(() => window.atlas.app.activate('companies'));
+  // The second file joins in the background: more than 10,000 companies then.
+  await page.waitForFunction(() => { const l = window.atlas.app.instance('companies'); return !!l && /^1\d([.,]\d)?\s?K/.test(l.def.legend(l).title); }, null, { timeout: 45000 }).catch(() => {});
+  const bySector = await legend();
+  const opt = async (k, v) => { await F(([k, v]) => window.atlas.app.setOption('companies', k, v), [k, v]); await wait(250); return legend(); };
+  const byOwn = await opt('color', 'own'), byReach = await opt('color', 'reach'), byYear = await opt('color', 'founded');
+  await opt('color', 'sector');
+  const state = await opt('own', 'state');
+  await opt('own', 'all');
+  const n = (t) => { const m = /([\d.,]+)\s?(K?)/.exec(t); return m ? parseFloat(m[1].replace(',', '.')) * (m[2] ? 1000 : 1) : 0; };
+  check(n(bySector.title) >= 10000 && bySector.items.length >= 11 && bySector.items.some((x) => /Banks and finance/.test(x)) && bySector.items.some((x) => /Vehicles/.test(x)),
+    `the legend: "${bySector.title}" in ${bySector.items.length} sectors (${bySector.items.slice(0, 3).join(', ')}…)`);
+  check(['Listed', 'Privately held', 'State-owned', 'Co-operative', 'Part of a group'].every((w) => byOwn.items.some((x) => x.includes(w))) && byReach.items.length === 5 && byReach.items.some((x) => /Worldwide/.test(x)) && byYear.items.length >= 5,
+    `colour by owner (${byOwn.items.join(', ')}), reach (${byReach.items.length}) and founding (${byYear.items.length})`);
+  check(n(state.title) > 300 && n(state.title) < n(bySector.title) / 3, `only the state-owned: "${state.title}"`);
+
+  // A town in Japan with several companies: its list, and one company's card.
+  await F(() => { const r = window.atlas.app.renderer; r.view.flyTo({ lon: 139.75, lat: 35.68, zoom: 5.2 }, 0); r.requestRender(); });
+  await wait(1500);
+  const spot = await F(() => {
+    const v = window.atlas.app.renderer.view, rect = window.atlas.app.renderer.canvasRect();
+    const p = (window.atlas.app.instance('companies').state.crowd?.placed ?? []).filter((x) => x.x > 40 && x.x < v.w - 40 && x.y > 120 && x.y < v.h - 260 && x.it[0].country === 'JPN' && x.it[1].length >= 3).sort((a, b) => b.it[1].length - a.it[1].length)[0];
+    return p && { x: rect.left + p.x, y: rect.top + p.y, place: p.it[0].name[0], n: p.it[1].length };
+  });
+  if (spot) await page.touchscreen.tap(spot.x, spot.y);
+  await page.waitForSelector('.co-panel [data-co]', { timeout: 8000 }).catch(() => {});
+  await wait(400);
+  const town = await F(() => ({ open: window.atlas.shell.sheet.isOpen('companies'), place: document.querySelector('.co-panel')?.dataset.place, rows: [...document.querySelectorAll('.co-panel [data-co] .guide-item-title')].map((x) => x.textContent), where: document.querySelector('.co-panel .born-where')?.textContent ?? '' }));
+  await page.tap('.co-panel [data-co]');
+  await page.waitForSelector('.country-card:not([hidden]) .co-group', { timeout: 8000 }).catch(() => {});
+  await wait(500);
+  const first = await cardText();
+  check(!!spot && town.open && town.place === spot.place && town.rows.length >= 3 && /Japan/.test(town.where) && first.includes(town.rows[0]) && /Based in/.test(first) && /Sector/.test(first) && /Ownership/.test(first) && /Reach \(estimated\)/.test(first),
+    `a tap on ${spot?.place} (${spot?.n} companies): ${town.rows.slice(0, 3).join(', ')}…; ${town.rows[0]}'s card`);
+
+  // The search box: Toyota, then SEAT and its group.
+  const find = async (q, re, label) => {
+    await F(() => { window.atlas.shell.card.hide(); window.atlas.shell.sheet.close(); window.atlas.shell.search.open(); });
+    await wait(400);
+    await page.keyboard.type(q);
+    await wait(1200);
+    const hits = await F(() => [...document.querySelectorAll('.search-results [role="option"]')].map((e) => e.textContent));
+    await F(([re, label]) => [...document.querySelectorAll('.search-results [role="option"]')].find((e) => (label ? e.querySelector('.si-label')?.textContent === label : true) && new RegExp(re).test(e.textContent))?.click(), [re, label]);
+    await page.waitForSelector('.country-card:not([hidden]) .co-group', { timeout: 8000 }).catch(() => {});
+    await wait(800);
+    return { hits, card: await cardText() };
+  };
+  const toyota = await find('Toyota', 'Toyota(?! Industries| Tsusho| Boshoku).*1937');
+  check(/Founded\s+1937/.test(toyota.card) && /Based in\s+Toyota, Japan/.test(toyota.card) && /Vehicles and aerospace/.test(toyota.card) && /Worldwide/.test(toyota.card),
+    `the search finds Toyota (${toyota.hits.slice(0, 2).join(' | ').slice(0, 120)}): ${toyota.card.replace(/\s+/g, ' ').slice(0, 160)}`);
+  const seat = await find('SEAT', 'Spanish', 'SEAT');
+  const grp = await F(() => ({ up: [...document.querySelectorAll('.country-card:not([hidden]) .co-group [data-co]')].map((b) => b.dataset.co), secs: [...document.querySelectorAll('.country-card:not([hidden]) .co-sec')].map((x) => x.textContent) }));
+  check(/Belongs to/.test(grp.secs.join()) && grp.up.includes('Q156578') && /Spain/.test(seat.card) && /Part of Volkswagen Group|part of Volkswagen Group/i.test(seat.card),
+    `SEAT's card: ${grp.secs.join(' / ')} (${grp.up.join(', ')})`);
+  await F(() => document.querySelector('.country-card:not([hidden]) .co-group [data-co="Q156578"]')?.click());
+  await page.waitForFunction(() => /Volkswagen Group/.test(document.querySelector('.country-card:not([hidden]) .card-title')?.textContent ?? ''), null, { timeout: 8000 }).catch(() => {});
+  await wait(800);
+  const vw = await F(() => ({ title: document.querySelector('.country-card:not([hidden]) .card-title')?.textContent ?? '', text: document.querySelector('.country-card:not([hidden])')?.innerText ?? '', kids: [...document.querySelectorAll('.country-card:not([hidden]) .co-group [data-co]')].map((b) => b.dataset.co) }));
+  check(vw.title === 'Volkswagen Group' && /Owns \d+ compan/.test(vw.text) && vw.kids.includes('Q188217') && vw.kids.length >= 5 && /Germany/.test(vw.text),
+    `the Volkswagen Group's card lists ${vw.kids.length} companies it owns, SEAT among them`);
+  await F(() => window.atlas.shell.card.hide());
+
+  // The quizzes: four options each, and an answer.
+  const quiz = async (k) => {
+    await F((k) => window.atlas.learn['startQuiz'](k, 'world'), k);
+    await page.waitForSelector('.learn-card:not([hidden]) .quiz-opt', { timeout: 30000 }).catch(() => {});
+    const q = await F(() => ({ head: document.querySelector('.learn-card .tool-head')?.textContent ?? '', q: document.querySelector('.learn-card .quiz-q')?.textContent ?? '', item: document.querySelector('.learn-card .quiz-item')?.textContent ?? '', opts: [...document.querySelectorAll('.learn-card .quiz-opt')].map((b) => b.textContent) }));
+    await F(() => document.querySelector('.learn-card .quiz-opt')?.click());
+    await wait(500);
+    q.fb = await F(() => document.querySelector('.learn-card .quiz-fb')?.textContent ?? '');
+    await F(() => window.atlas.learn['stopQuiz']());
+    await wait(300);
+    return q;
+  };
+  const qf = await quiz('cofrom'), qo = await quiz('coold'), qw = await quiz('coowner');
+  const four = (q) => q.opts.length === 4 && new Set(q.opts).size === 4 && /1\/10/.test(q.head) && q.fb.length > 10;
+  check(four(qf) && /Where is this company from/.test(qf.q) && !!qf.item, `quiz "cofrom": ${qf.item} (${qf.opts.join(' / ')}) → ${qf.fb.slice(0, 80)}`);
+  check(four(qo) && /oldest/.test(qo.q), `quiz "coold": ${qo.opts.join(' / ')} → ${qo.fb.slice(0, 80)}`);
+  check(four(qw) && /Who owns it/.test(qw.q) && !!qw.item, `quiz "coowner": ${qw.item} (${qw.opts.join(' / ')}) → ${qw.fb.slice(0, 80)}`);
+  check(!errors.length, `companies: no page errors${errors.length ? ': ' + errors.join(' | ') : ''}`);
+  await ctx.close();
+
+  // In Spanish.
+  const es = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&lang=es');
+  await es.page.evaluate(() => window.atlas.app.activate('companies'));
+  await es.page.waitForFunction(() => { const l = window.atlas.app.instance('companies'); return !!l && l.def.legend(l).items.length >= 8; }, null, { timeout: 30000 }).catch(() => {});
+  const esl = await es.page.evaluate(() => { const l = window.atlas.app.instance('companies'); const g = l.def.legend(l); return { title: g.title, items: g.items.map((i) => i.label) }; });
+  await es.page.evaluate(() => window.atlas.shell.search.open());
+  await es.page.waitForTimeout(400);
+  await es.page.keyboard.type('Bimbo');
+  await es.page.waitForTimeout(1200);
+  await es.page.evaluate(() => [...document.querySelectorAll('.search-results [role="option"]')].find((e) => /Bimbo/.test(e.textContent))?.click());
+  await es.page.waitForSelector('.country-card:not([hidden]) .co-group', { timeout: 8000 }).catch(() => {});
+  await es.page.waitForTimeout(800);
+  const bimbo = await es.page.evaluate(() => document.querySelector('.country-card:not([hidden])')?.innerText ?? '');
+  check(/empresas/.test(esl.title) && esl.items.some((x) => /Bancos y finanzas/.test(x)) && /Con sede en\s+.*México/.test(bimbo) && /Fundada\s+19\d\d/.test(bimbo) && /Propiedad/.test(bimbo) && /Alcance \(estimado\)/.test(bimbo) && /Alimentos y bebidas/.test(bimbo),
+    `en español: "${esl.title}"; ${bimbo.replace(/\s+/g, ' ').slice(0, 160)}`);
+  check(!es.errors.length, `companies in Spanish: no page errors${es.errors.length ? ': ' + es.errors.join(' | ') : ''}`);
+  await es.ctx.close();
+}
+
 await browser.close();
 console.log(failures.length ? `\n${failures.length} check(s) failed` : '\nall checks passed');
 process.exit(failures.length ? 1 : 0);

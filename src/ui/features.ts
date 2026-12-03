@@ -82,7 +82,7 @@ const SHEETS: Record<string, string> = {
   'wild-best': 'nature', 'wild-relatives': 'nature', 'green-best': 'nature', 'green-relatives': 'nature', 'green-whats-on': 'nature',
   inside: 'inside', slice: 'inside', deep: 'deep', screensaver: 'ambient',
   time: 'time', 'story-browse': 'time', 'war-step': 'time', 'born-here': 'time', space: 'space',
-  filters: 'filters', projection: 'projection', compare: 'compare-filters', mydata: 'mydata', 'terrain-save': 'filters',
+  companies: 'filters', filters: 'filters', projection: 'projection', compare: 'compare-filters', mydata: 'mydata', 'terrain-save': 'filters',
   today: 'today', settings: 'settings', about: 'about', reminders: 'reminders',
   addons: 'addons', addon: 'addons', 'addon-link': 'addons',
 };

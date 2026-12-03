@@ -1375,6 +1375,11 @@ textarea.trip-input { resize: vertical; }
 .ms-note { margin: 6px 2px 0; }
 .born-where { margin: 0 0 4px; font-weight: 600; }
 
+/* Companies of the world (v0.64.0): who owns the company and what it owns, under its card. */
+.co-group { display: flex; flex-direction: column; gap: 4px; margin-top: var(--sp-2); }
+.co-sec { margin: var(--sp-2) 2px 0; font-weight: 650; }
+.co-group .guide-list { gap: 4px; }
+
 /* Search (v0.29.0): where a result comes from, and the recent searches. */
 .si-tag { display: block; font-size: var(--fs-xs); color: var(--accent); margin-top: 1px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .search-group { font-size: var(--fs-xs); font-weight: 650; text-transform: uppercase; letter-spacing: .04em; padding: 8px 12px 4px; }
