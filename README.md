@@ -275,8 +275,8 @@ A backup made as Atlas Globe still opens.
     how many). A menu's only pack starts open; with several, each starts folded (in Master, the one of the deck being
     played starts open). Opened or folded, a heading stays so on the device; a filter search opens the packs it finds
     something in.
-- **Companies of the world (v0.64.0, v0.64.1, Map → Filters → Culture):** where 11,382 companies of 204 countries are
-  based, from Wikidata: the world's best known (4,901, loaded first) and each country's own (6,481, in the
+- **Companies of the world (v0.64.0, v0.64.1, Map → Filters → Culture):** where 11,358 companies of 204 countries are
+  based, from Wikidata: the world's best known (4,880, loaded first) and each country's own (6,478, in the
   background). A dot is a town, in the colour of its best-known company's sector, bigger for more companies; colour by
   sector, by who owns it, by how far it reaches or by when it was founded, and show only one sector, one kind of owner
   or one reach.

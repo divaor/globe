@@ -18,7 +18,7 @@ halves, down to about 150 items.
 
 - **A business that still exists:** an item that is a business (P31/P279\* Q4830453) with no dissolution date (P576),
   a country that is one of today's (P17; for one with no country of its own, see below), and articles in 4 Wikipedias
-  or more (57,815 candidates; 33,385 with one of today's countries).
+  or more (57,815 candidates; 33,285 with one of today's countries).
 - **Not a company:** an item that is also a school, a place, a club, an event, a ship, a government agency, an
   international organisation or a criminal group is left out (`ALWAYS`), and so is a brand alone: a brand, a
   trademark or an imprint is not a kind of business. A restaurant or store chain is, though Wikidata files it under
@@ -28,13 +28,13 @@ halves, down to about 150 items.
   in; Gmail, YouTube and Google Maps (services of a company) are not. Descriptions that say what it is not
   (`NOT_DESC`: university, museum, "building or structure", "service developed by"…, unless they also say company,
   bank, airline…) and names or descriptions of crime, political parties and the stage (`NEVER`) are left out too.
-- **`companies.json`, loaded first:** the world's best known, 4,724 with articles in 16 Wikipedias or more (the floor
+- **`companies.json`, loaded first:** the world's best known, 4,702 with articles in 16 Wikipedias or more (the floor
   is picked to keep the list near 5,000), and every company above them in a chain of owners (P749 parent
-  organization), however well known, less those that are not companies: 4,901 in all.
+  organization), however well known, less those that are not companies: 4,880 in all.
 - **`more.json`, loaded after it:** each country's own best known below that, down to 4 Wikipedias, up to a share
   scaled to the size of its economy (12 companies and 2.5 more for each square root of a billion dollars of GDP, up
-  to 400: the United States 378, Mexico 102, Iceland 25), with their owners too: 6,481 in all. 11,382 companies of 204
-  countries; in both files, the United States 1,645, Japan 636, Spain 191, Mexico 113, Nigeria 69, Iceland 31.
+  to 400: the United States 378, Mexico 102, Iceland 25), with their owners too: 6,478 in all. 11,358 companies of 204
+  countries; in both files, the United States 1,639, Japan 635, Spain 191, Mexico 112, Nigeria 69, Iceland 31.
 
 ## Where it is based
 
@@ -50,8 +50,8 @@ halves, down to about 150 items.
   kind of business it is (IKEA is a furniture store chain) and stays.
 - **Its place:** its headquarters' town in that country, with its coordinates or those of the place it lies in (P131,
   up to three steps up); else its own point (P625), snapped to the nearest town of the app's cities within 30 km;
-  else its country's capital, named after the country ("Japan: companies whose town Wikidata does not give"). 10,623
-  of the 11,382 have their own town.
+  else its country's capital, named after the country ("Japan: companies whose town Wikidata does not give"). 10,608
+  of the 11,358 have their own town.
 
 ## What it does: the sector
 
@@ -97,9 +97,9 @@ what it is ("multinational", "multinacional", "local", "regional bank"…) and h
   it works in is within its country.
 - **National:** the rest.
 
-In all: worldwide 355, international 947, regional 1,377, national 8,583, local 120.
+In all: worldwide 352, international 943, regional 1,376, national 8,567, local 120.
 
-Ownership in all: listed 2,594, privately held 5,603, state-owned 925, co-operative or mutual 35, part of a group 2,225.
+Ownership in all: listed 2,595, privately held 5,585, state-owned 926, co-operative or mutual 35, part of a group 2,217.
 
 ## The files
 
