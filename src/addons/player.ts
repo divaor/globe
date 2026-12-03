@@ -5,7 +5,7 @@
 // the map at a time.
 import { X, ChevronLeft, ChevronRight, ChevronDown, ChevronUp, Play, Pause, RotateCcw, Map as MapIcon, Volume2, VolumeX, Music } from 'lucide';
 import { geoDistance } from 'd3-geo';
-import { h, icon, clear, add } from '../ui/dom';
+import { h, icon, clear, add, topWhenNew } from '../ui/dom';
 import { L, Lc, t, lang, fmtNumber, fileLang, appLocale } from '../app/i18n';
 import { clipEl, stopClip, playClip, duckMusic } from '../ui/audio';
 import { canSpeak, narrationOn, setNarrationOn, speak, stopSpeaking, sentences } from '../ui/narrator';
@@ -248,6 +248,7 @@ export class AddonPlayer {
     clear(this.card);
     this.card.hidden = false;
     this.card.classList.toggle('peek', q.peek);
+    topWhenNew(this.card, `quiz:${q.i}:${q.done ? 'done' : ''}:${q.peek ? 'peek' : ''}`);
     requestAnimationFrame(() => this.inset());
     if (q.done) { soundtrack.hold(false); this.renderResult(); return; }
     const cur = q.qs[q.i];
@@ -577,6 +578,7 @@ export class AddonPlayer {
     const s = tr.tour.stops[tr.i];
     const live = tr.live;
     clear(this.card);
+    topWhenNew(this.card, `tour:${tr.i}`);
     const btn = (ic: Parameters<typeof icon>[0], label: string, f: () => void, cls = '', attrs: Record<string, string> = {}) => {
       const b = h('button', { type: 'button', class: `icon-btn sm ${cls}`, title: label, 'aria-label': label, ...attrs }, icon(ic, 16));
       b.addEventListener('click', f);

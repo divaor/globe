@@ -5,7 +5,7 @@
 // no names, flags among their look-alikes, a country to find on a map with no names. Every answer counts toward the
 // daily goal (20), whose streak is the Daily challenge's too; Your world (world.ts) paints what you know. Add-ons'
 // decks (v0.58.0, marked Custom) are played the same way (packs.ts), apart from the goal and the badges.
-import { Earth, Share2, Send, SkipForward, Pause, Play, Map as MapIcon, ChevronRight } from 'lucide';
+import { Earth, Share2, Send, SkipForward, Pause, Play, Map as MapIcon, ChevronRight, ChevronLeft } from 'lucide';
 import type { App } from '../app/app';
 import type { Shell } from '../ui/shell';
 import type { RenderCtx } from '../layers/types';
@@ -36,20 +36,32 @@ import type { Addons, Live } from '../addons/addons';
 import { probes } from '../addons/progress';
 import { customTag, groupHead } from '../addons/tag';
 import { ptx } from '../addons/text';
+import { fold, mundoraFold, packFold } from '../ui/fold';
 
 type Mode = 'learn' | 'run' | 'marathon';
 type Done = 'end' | 'empty' | 'over' | 'miss' | 'won';
 
-const DECK_TEXT: Record<DeckId, { icon: string; en: string; es: string; short?: { en: string; es: string } }> = {
+const DECK_TEXT: Record<DeckId, { icon: string; en: string; es: string }> = {
   capitals: { icon: '🏛️', en: 'Capitals', es: 'Capitales' },
   flags: { icon: '🏳️', en: 'Flags', es: 'Banderas' },
   countries: { icon: '🗺️', en: 'Countries', es: 'Países' },
-  states: { icon: '📍', en: 'State capitals', es: 'Capitales de estados', short: { en: 'States', es: 'Estados' } },
+  states: { icon: '📍', en: 'State capitals', es: 'Capitales de estados' },
   // v0.39.0
   outlines: { icon: '🖼️', en: 'Outlines', es: 'Siluetas' },
-  cities: { icon: '🏙️', en: 'Big cities', es: 'Grandes ciudades', short: { en: 'Cities', es: 'Ciudades' } },
+  cities: { icon: '🏙️', en: 'Big cities', es: 'Grandes ciudades' },
   landmarks: { icon: '🏰', en: 'Landmarks', es: 'Maravillas' },
-  nature: { icon: '🏞️', en: 'Rivers, mountains and seas', es: 'Ríos, montañas y mares', short: { en: 'Nature', es: 'Naturaleza' } },
+  nature: { icon: '🏞️', en: 'Rivers, mountains and seas', es: 'Ríos, montañas y mares' },
+};
+/** What each deck asks, in a line, in the list of decks (v0.63.0). */
+const DECK_DESC: Record<DeckId, { en: string; es: string }> = {
+  capitals: { en: 'The capital of every country', es: 'La capital de cada país' },
+  flags: { en: 'The flag of every country', es: 'La bandera de cada país' },
+  countries: { en: 'Every country on the map', es: 'Cada país en el mapa' },
+  states: { en: 'The capitals of states and provinces in twelve countries', es: 'Las capitales de estados y provincias de doce países' },
+  outlines: { en: 'Countries by their shape alone', es: 'Los países solo por su silueta' },
+  cities: { en: 'The best-known cities on a map with no names', es: 'Las ciudades más conocidas en un mapa sin nombres' },
+  landmarks: { en: 'World Heritage sites from a picture', es: 'Sitios del Patrimonio de la Humanidad a partir de una imagen' },
+  nature: { en: 'Rivers, lakes, mountains, deserts, oceans and seas', es: 'Ríos, lagos, montañas, desiertos, océanos y mares' },
 };
 const MODE_TEXT: Record<Mode, { icon: string; en: string; es: string }> = {
   learn: { icon: '📚', en: 'Learn', es: 'Aprender' },
@@ -170,6 +182,7 @@ export class Master implements HostGame {
   async openPack(live: Live, id: string) {
     master().settings.deck = packDeckId(live.id, id);
     saveMaster();
+    this.page = 'deck';
     await this.openPanel();
   }
   /** The deck chosen, or Capitals while the add-on of the one chosen is off (the choice is kept for when it is back). */
@@ -1066,22 +1079,47 @@ export class Master implements HostGame {
     this.app.resetView();
   }
 
-  // ---- The panel
+  // ---- The panel (v0.63.0: two pages)
+  // The decks to choose from: Mundora's, and each add-on pack's in a group of its own that folds. Then the chosen deck's
+  // page, in the order it is used: what to practise (a region, a country), the ways to play, the progress, and the
+  // settings folded away. Before, all eight decks, the add-ons' decks and every option were one long page, and the
+  // options under the add-ons' decks were not always the deck's.
+  /** The page shown: the decks the first time, then the deck last chosen. */
+  private page: 'decks' | 'deck' | null = null;
+
   async openPanel() {
     const data = await this.load();
     // An add-on's deck chosen: its pack, read from the device's storage at the start.
     if (isPackDeck(master().settings.deck)) await this.packs?.addons.whenReady();
-    // The State capitals deck's counts (its names and outlines wait for a game); a new deck's cards.
-    const cur = this.deckOf();
-    if (cur === 'states') await this.loadStates();
-    if (isExtra(cur) || isPackDeck(cur)) await this.loadExtra(cur);
+    this.page ??= Object.values(master().cards).some((cs) => Object.values(cs ?? {}).some((c) => c?.seen)) ? 'deck' : 'decks';
+    if (this.page === 'deck') await this.prepare(this.deckOf());
     if (!data) { this.shell.toast(L('Master the world needs its data; check your connection.', 'Domina el mundo necesita sus datos; revisa tu conexión.')); return; }
     const root = h('div', { class: 'mw-panel' });
-    const draw = () => { clear(root); root.append(...this.panel(draw)); };
+    const draw = () => { clear(root); root.dataset.page = this.page ?? 'decks'; root.append(...(this.page === 'decks' ? this.deckList(draw) : this.deckPage(draw))); };
     draw();
     this.panelOn = { root, draw };
     this.shell.openPanel('master', L('Master the world', 'Domina el mundo'), root);
     this.warmFlags();
+  }
+
+  /** What a deck's page needs first: State capitals' counts (their names and outlines wait for a game), a newer
+   *  deck's or an add-on's cards. */
+  private async prepare(deck: DeckId) {
+    if (deck === 'states') await this.loadStates();
+    if (isExtra(deck) || isPackDeck(deck)) await this.loadExtra(deck);
+  }
+  /** Goes to a page of the panel, at its top. */
+  private goTo(page: 'decks' | 'deck', redraw: () => void) {
+    this.page = page;
+    redraw();
+    const body = this.panelOn?.root.closest('.sheet-body');
+    if (body) body.scrollTop = 0;
+  }
+  /** A deck chosen in the list: its page. */
+  private pickDeck(deck: DeckId, redraw: () => void) {
+    master().settings.deck = deck;
+    saveMaster();
+    void this.prepare(deck).then(() => this.goTo('deck', redraw));
   }
 
   private warmed = false;
@@ -1095,39 +1133,102 @@ export class Master implements HostGame {
     setTimeout(() => { for (let k = 0; k < 3; k++) void go(); }, 3000);
   }
 
-  private panel(redraw: () => void): HTMLElement[] {
-    const st = master(), set = st.settings, deck = this.deckOf(), today = this.today();
-    const pack = isPackDeck(deck);
-    if (pack) ensureDeck(deck);
-    const save = () => { saveMaster(); redraw(); };
-    const out: HTMLElement[] = [];
-    // Today: the goal ring and the streak.
+  /** Today: the goal ring and the streak (every deck counts). */
+  private todayRow(): HTMLElement {
+    const st = master(), today = this.today();
     const n = st.goal.day === today ? Math.min(st.goal.n, GOAL) : 0;
     const live = st.days.last >= addDays(today, -1) ? st.days.streak : 0;
     const ring = h('span', { class: 'mw-ring', 'aria-hidden': 'true' });
     const C = 2 * Math.PI * 22;
     ring.innerHTML = `<svg viewBox="0 0 52 52" width="52" height="52"><circle cx="26" cy="26" r="22" fill="none" stroke="var(--line-strong)" stroke-width="6"/><circle cx="26" cy="26" r="22" fill="none" stroke="${n >= GOAL ? '#27ae60' : 'var(--accent)'}" stroke-width="6" stroke-linecap="round" stroke-dasharray="${((C * n) / GOAL).toFixed(1)} ${C.toFixed(1)}" transform="rotate(-90 26 26)"/></svg><b>${n >= GOAL ? '✓' : n}</b>`;
-    out.push(h('div', { class: 'mw-today', 'data-master': 'today' }, ring,
+    return h('div', { class: 'mw-today', 'data-master': 'today' }, ring,
       h('div', { class: 'mw-today-text' },
         h('strong', null, n >= GOAL ? L('Daily goal reached 🎯', 'Meta diaria cumplida 🎯') : L('Today: {0} of {1} answers', 'Hoy: {0} de {1} respuestas', n, GOAL)),
-        h('span', null, live ? `🔥 ${L('{0, plural, one {# day} other {# days}} in a row', '{0, plural, one {# día seguido} other {# días seguidos}}', live)}${st.days.best > live ? ` · ${L('best', 'récord')} ${st.days.best}` : ''}` : L('Reach the goal to start a streak (it keeps the Daily challenge’s too).', 'Cumple la meta para empezar una racha (también cuenta para el Reto del día).')))));
-    // The deck.
-    const decks = segmented(deck, ALL_DECKS.map((d) => { const t = DECK_TEXT[d]; return { value: d, label: `${t.icon} ${t.short ? tx(t.short) : this.nm(t)}` }; }), (v) => {
-      set.deck = v; saveMaster();
-      if (v === 'states') void this.loadStates().then(redraw);
-      else if (isExtra(v)) void this.loadExtra(v).then(redraw);
-      else redraw();
+        h('span', null, live ? `🔥 ${L('{0, plural, one {# day} other {# days}} in a row', '{0, plural, one {# día seguido} other {# días seguidos}}', live)}${st.days.best > live ? ` · ${L('best', 'récord')} ${st.days.best}` : ''}` : L('Reach the goal to start a streak (it keeps the Daily challenge’s too).', 'Cumple la meta para empezar una racha (también cuenta para el Reto del día).'))));
+  }
+
+  /** One deck in the list: its icon, name and what it asks, how far along it is; the deck chosen is marked. */
+  private deckCard(id: DeckId, ic: string, name: string, lines: string[], tag: HTMLElement | null, redraw: () => void, attrs: Record<string, string>): HTMLElement {
+    const on = id === this.deckOf();
+    const b = h('button', { type: 'button', class: `mode-card mw-deck-card${on ? ' on' : ''}`, 'aria-pressed': String(on), ...attrs },
+      h('span', { class: 'mode-icon' }, ic),
+      h('span', { class: 'mode-text' }, h('span', { class: 'mode-title' }, name, tag), ...lines.filter(Boolean).map((l) => h('span', { class: 'mode-desc' }, l))),
+      icon(ChevronRight, 18, 'ic mw-deck-go'));
+    b.addEventListener('click', () => this.pickDeck(id, redraw));
+    return b;
+  }
+  /** How far along one of Mundora's decks is: mastered, and due today (once begun). */
+  private begun(deck: DeckId): string {
+    const cards = master().cards[deck] ?? {}, today = this.today();
+    let seen = 0, done = 0, due = 0;
+    for (const [id, c] of Object.entries(cards)) {
+      if (!c?.seen) continue;
+      seen++;
+      if (levelOf(deck, id) === 'mastered') done++;
+      if (c.due <= today) due++;
+    }
+    if (!seen) return '';
+    return [L('{0} mastered', '{0} dominados', done), due ? L('{0} due today', '{0} para hoy', due) : ''].filter(Boolean).join(' · ');
+  }
+
+  /** The first page: the decks. */
+  private deckList(redraw: () => void): HTMLElement[] {
+    const out: HTMLElement[] = [this.todayRow()];
+    const mine = h('div', { class: 'mode-list', 'data-master': 'decks' },
+      ...ALL_DECKS.map((d) => { const t = DECK_TEXT[d]; return this.deckCard(d, t.icon, this.nm(t), [tx(DECK_DESC[d]), this.begun(d)], null, redraw, { 'data-master-deck': d }); }));
+    const packs = this.packGroups(redraw);
+    if (packs.length) out.push(mundoraFold('master', [mine], L('{0, plural, one {# deck} other {# decks}}', '{0, plural, one {# mazo} other {# mazos}}', ALL_DECKS.length)), ...packs);
+    else out.push(h('h3', { class: 'sec-title' }, L('Choose a deck', 'Elige un mazo')), mine);
+    // Share, and the other quizzes.
+    const share = h('button', { type: 'button', class: 'pill sm', 'data-master': 'share' }, icon(Share2, 15), L('Share your progress', 'Compartir tu progreso'));
+    share.addEventListener('click', () => void this.share());
+    const quiz = h('button', { type: 'button', class: 'pill sm' }, icon(MapIcon, 15), L('More quizzes', 'Más concursos'));
+    quiz.addEventListener('click', () => this.openQuiz?.());
+    out.push(h('div', { class: 'hop-actions mw-foot' }, share, ...(this.openQuiz ? [quiz] : [])));
+    return out;
+  }
+
+  /** The add-ons' decks (v0.58.0): each pack's in a group of its own (v0.63.0), with its pack's icon, name and Custom
+   *  mark, each deck with its cards mastered. The pack of the deck chosen starts open. */
+  private packGroups(redraw: () => void): HTMLElement[] {
+    const byPack = new Map<string, { live: Live; decks: ReturnType<PackDecks['list']> }>();
+    for (const p of this.packs?.list() ?? []) {
+      // (A deck none of whose items has what it shows has nothing to play.)
+      if (!this.packs!.mastered(p.live.id, p.deck.id).total) continue;
+      const e = byPack.get(p.live.id) ?? { live: p.live, decks: [] };
+      e.decks.push(p);
+      byPack.set(p.live.id, e);
+    }
+    const cur = this.deckOf();
+    return [...byPack.values()].map(({ live, decks }) => {
+      const body: HTMLElement[] = [];
+      let last = '';
+      for (const p of decks) {
+        // A group's heading (v0.59.0) where the pack's decks change group.
+        const g = ptx(p.deck.group);
+        if (g && g !== last) body.push(groupHead(g));
+        last = g;
+        const n = this.packs!.mastered(live.id, p.deck.id);
+        body.push(this.deckCard(p.id, p.deck.icon ?? live.pack.icon ?? '🧩', ptx(p.deck.name), [ptx(p.deck.desc), L('{0} of {1} mastered', '{0} de {1} dominadas', n.mastered, n.total)], null, redraw, { 'data-master-pack': p.id }));
+      }
+      const name = ptx(live.pack.name);
+      return packFold('master', { id: live.id, name, icon: live.pack.icon }, byPack.size, [h('div', { class: 'mode-list mw-packs', 'data-master': 'packs' }, ...body)],
+        L('{0, plural, one {# deck} other {# decks}}', '{0, plural, one {# mazo} other {# mazos}}', decks.length), { open: decks.some((p) => p.id === cur) });
     });
-    decks.dataset.master = 'deck';
-    // Each deck: its emoji over its name, the same in all eight (v0.40.0; long names wrapped differently before).
-    decks.querySelectorAll<HTMLElement>('.seg-btn').forEach((b) => {
-      const [ic, ...rest] = (b.textContent ?? '').split(' ');
-      b.replaceChildren(h('span', { class: 'seg-ic', 'aria-hidden': 'true' }, ic), ' ', h('span', { class: 'seg-label' }, rest.join(' ')));
-    });
-    // Four decks: a longer name may take two lines on a phone.
-    decks.classList.add('seg-wrap');
-    out.push(h('h3', { class: 'sec-title' }, L('Deck', 'Mazo')), decks, ...this.packList(deck, redraw));
-    const states = deck === 'states';
+  }
+
+  /** The second page: the deck chosen, in the order it is used. */
+  private deckPage(redraw: () => void): HTMLElement[] {
+    const st = master(), set = st.settings, deck = this.deckOf(), today = this.today();
+    const pack = isPackDeck(deck), states = deck === 'states', world = (WORLD_DECKS as DeckId[]).includes(deck);
+    if (pack) ensureDeck(deck);
+    const save = () => { saveMaster(); redraw(); };
+    const out: HTMLElement[] = [];
+    // The way back to the decks, and the deck: its name and what it asks.
+    const back = h('button', { type: 'button', class: 'pill sm mw-back', 'data-master': 'all-decks' }, icon(ChevronLeft, 16), L('All decks', 'Todos los mazos'));
+    back.addEventListener('click', () => this.goTo('decks', redraw));
+    const t = this.deckText(deck);
+    out.push(back, h('h3', { class: 'mw-deck-title', 'data-master': 'deck-title' }, h('span', { class: 'mw-deck-icon', 'aria-hidden': 'true' }, t.icon), h('span', null, t.name), pack ? customTag(t.pack) : null));
     if (states) out.push(h('p', { class: 'tool-hint', 'data-master': 'states-hint' }, L('The capitals of the states, provinces and regions of twelve countries, one country at a time or all together.', 'Las capitales de los estados, provincias y regiones de doce países, de uno en uno o todos juntos.')));
     // v0.39.0: what each new deck asks.
     const XHINT: Partial<Record<DeckId, { en: string; es: string }>> = {
@@ -1138,33 +1239,35 @@ export class Master implements HostGame {
     };
     const xh = pack ? ptx(this.packs?.info(deck)?.deck.desc) : tx(XHINT[deck]);
     if (xh) out.push(h('p', { class: 'tool-hint', 'data-master': 'deck-hint' }, xh));
+
+    // What to practise: the region (for State capitals, the country), the harder set, the territories.
+    const practise: HTMLElement[] = [];
+    if (states) {
+      const sel = h('select', { class: 'select mw-select', 'aria-label': L('Country', 'País'), 'data-master': 'sscope' }) as HTMLSelectElement;
+      sel.append(h('option', { value: 'all', selected: set.sscope === 'all' }, L('All twelve countries', 'Los doce países')));
+      for (const a3 of WITH_FACTS) sel.append(h('option', { value: a3, selected: set.sscope === a3 }, `${flagEmoji(this.app.data.meta[a3]?.a2)} ${this.cname(a3)}`));
+      sel.addEventListener('change', () => { set.sscope = sel.value; save(); });
+      practise.push(h('label', { class: 'mw-field' }, h('span', null, L('Country', 'País')), sel));
+    } else if (!pack) {
+      const chips = h('div', { class: 'chip-row', 'data-master': 'scope' });
+      for (const sc of SCOPES) {
+        const b = h('button', { type: 'button', class: `chip${set.scope === sc ? ' on' : ''}`, 'data-scope': sc }, tx(SCOPE_TEXT[sc]));
+        b.addEventListener('click', () => { set.scope = sc; save(); });
+        chips.append(b);
+      }
+      practise.push(h('div', { class: 'mw-field' }, h('span', null, L('Region', 'Región')), chips));
+    }
     // v0.39.1: hard mode, the wider set (the cards are the same: what is known stays known).
     if (deck === 'cities' || deck === 'landmarks') {
-      const on = this.hardOf(deck);
       const label = deck === 'cities'
         ? L('Hard: every city of a million people or more', 'Difícil: todas las ciudades de un millón de habitantes o más')
         : L('Hard: every World Heritage site with a picture', 'Difícil: todos los sitios del Patrimonio de la Humanidad con imagen');
-      const row = h('div', { class: 'mw-row', 'data-master': 'hard' }, toggle(on, (v) => { set.hard = { ...set.hard, [deck]: v }; saveMaster(); void this.loadExtra(deck).then(redraw); }, label));
-      out.push(row);
+      practise.push(h('div', { class: 'mw-row', 'data-master': 'hard' }, toggle(this.hardOf(deck), (v) => { set.hard = { ...set.hard, [deck]: v }; saveMaster(); void this.loadExtra(deck).then(redraw); }, label)));
     }
-    // Its reminder (v0.37.1): one switch per deck.
-    const rb = pack ? null : bell(`master:${deck}`);
-    if (rb) out.push(rb);
-    // Progress: the world, then each continent.
-    const all = this.counts(deck, states ? 'all' : 'world');
-    out.push(h('div', { class: 'mw-progress', 'data-master': 'progress' }, this.levelBar(all),
-      h('div', { class: 'mw-legend' }, ...(['mastered', 'known', 'learning', 'new'] as Level[]).map((l) => h('span', null, h('i', { class: `mw-dot mw-${l}` }), `${all[l]} ${tx(LEVEL_TEXT[l])}`)))));
-    // Each continent; for State capitals, each country.
-    const conts = h('div', { class: 'mw-conts' });
-    // (An add-on's cards have no continent.)
-    const rows: [string, string][] = pack ? [] : states ? WITH_FACTS.map((a3) => [a3, this.cname(a3)]) : SCOPES.filter((x) => x !== 'world').map((sc) => [sc, tx(SCOPE_TEXT[sc])]);
-    for (const [sc, label] of rows) {
-      const c = this.counts(deck, sc);
-      if (!c.total) continue;
-      conts.append(h('div', { class: 'mw-cont', 'data-scope': sc }, h('span', { class: 'mw-cont-name' }, label), this.levelBar(c), h('span', { class: 'mw-cont-n' }, `${c.mastered}/${c.total}`)));
-    }
-    out.push(conts);
-    // The modes.
+    if (world || deck === 'outlines') practise.push(h('div', { class: 'mw-row', 'data-master': 'territories' }, toggle(set.territories, (v) => { set.territories = v; save(); }, L('Add territories (Greenland, Puerto Rico, Hong Kong…)', 'Añadir territorios (Groenlandia, Puerto Rico, Hong Kong…)'))));
+    if (practise.length) out.push(h('h3', { class: 'sec-title' }, L('What to practise', 'Qué practicar')), ...practise);
+
+    // The ways to play.
     const ids = this.list(deck, this.scopeOf(deck)).map((c) => c.id);
     const lq = learnQueue(ids, st.cards[deck], today);
     const mode = (m: Mode, desc: string) => {
@@ -1179,43 +1282,45 @@ export class Master implements HostGame {
       mode('learn', lq.queue.length ? L('{0} due today · {1} new. Each comes back just before you would forget it; right on 3 different days and it is mastered.', '{0} para hoy · {1} nuevos. Cada uno vuelve justo antes de que lo olvides; bien en 3 días distintos y queda dominado.', lq.due.length, lq.fresh.length) : L('Nothing due today: practise the shakiest ones.', 'Nada para hoy: practica los menos seguros.')),
       mode('run', L('Three hearts, a combo, a power-up every 10 in a row · best {0}', 'Tres corazones, un combo y un poder cada 10 seguidos · récord {0}', fmtNumber(st.runs[deck].best))),
       mode('marathon', `${L('All {0} in a row; a miss starts over · record {1}', 'Los {0} seguidos; un error y vuelta a empezar · récord {1}', left, mar.record)}${left < ids.length ? ` · ${L('{0} skipped (right {1} times running)', '{0} saltados (bien {1} veces seguidas)', ids.length - left, SKIP_AFTER)}` : ''}`)));
-    if (states) {
-      // The country (or all twelve).
-      const sel = h('select', { class: 'select mw-select', 'aria-label': L('Country', 'País'), 'data-master': 'sscope' }) as HTMLSelectElement;
-      sel.append(h('option', { value: 'all', selected: set.sscope === 'all' }, L('All twelve countries', 'Los doce países')));
-      for (const a3 of WITH_FACTS) sel.append(h('option', { value: a3, selected: set.sscope === a3 }, `${flagEmoji(this.app.data.meta[a3]?.a2)} ${this.cname(a3)}`));
-      sel.addEventListener('change', () => { set.sscope = sel.value; save(); });
-      out.push(h('h3', { class: 'sec-title' }, L('Country', 'País')), sel);
-    } else if (!pack) {
-      // The region.
-      const chips = h('div', { class: 'chip-row', 'data-master': 'scope' });
-      for (const sc of SCOPES) {
-        const b = h('button', { type: 'button', class: `chip${set.scope === sc ? ' on' : ''}`, 'data-scope': sc }, tx(SCOPE_TEXT[sc]));
-        b.addEventListener('click', () => { set.scope = sc; save(); });
-        chips.append(b);
-      }
-      out.push(h('h3', { class: 'sec-title' }, L('Region', 'Región')), chips);
-      // Your world (the decks of countries).
-      if ((WORLD_DECKS as DeckId[]).includes(deck)) {
-        const on = this.app.layers.some((l) => l.def.id === WORLD_ID);
-        const wd = deck as WorldDeck;
-        out.push(h('h3', { class: 'sec-title' }, L('On the map', 'En el mapa')),
-          h('div', { class: 'mw-row' }, toggle(on, (v) => { if (v) void this.showWorld(wd); else { this.app.deactivate(WORLD_ID); redraw(); } }, L('Your world: each country coloured by how well you know it', 'Tu mundo: cada país coloreado según lo bien que lo conoces'))));
-      }
+
+    // The progress: today's goal, the deck's, each continent's (for State capitals, each country's); Your world.
+    const all = this.counts(deck, states ? 'all' : 'world');
+    out.push(h('h3', { class: 'sec-title' }, L('Your progress', 'Tu progreso')), this.todayRow(),
+      h('div', { class: 'mw-progress', 'data-master': 'progress' }, this.levelBar(all),
+        h('div', { class: 'mw-legend' }, ...(['mastered', 'known', 'learning', 'new'] as Level[]).map((l) => h('span', null, h('i', { class: `mw-dot mw-${l}` }), `${all[l]} ${tx(LEVEL_TEXT[l])}`)))));
+    const conts = h('div', { class: 'mw-conts' });
+    // (An add-on's cards have no continent.)
+    const rows: [string, string][] = pack ? [] : states ? WITH_FACTS.map((a3) => [a3, this.cname(a3)]) : SCOPES.filter((x) => x !== 'world').map((sc) => [sc, tx(SCOPE_TEXT[sc])]);
+    for (const [sc, label] of rows) {
+      const c = this.counts(deck, sc);
+      if (!c.total) continue;
+      conts.append(h('div', { class: 'mw-cont', 'data-scope': sc }, h('span', { class: 'mw-cont-name' }, label), this.levelBar(c), h('span', { class: 'mw-cont-n' }, `${c.mastered}/${c.total}`)));
     }
-    // Settings.
+    if (conts.childElementCount) out.push(conts);
+    // Your world (the decks of countries): each country coloured on the map.
+    if (world) {
+      const on = this.app.layers.some((l) => l.def.id === WORLD_ID);
+      out.push(h('div', { class: 'mw-row', 'data-master': 'your-world' }, toggle(on, (v) => { if (v) void this.showWorld(deck as WorldDeck); else { this.app.deactivate(WORLD_ID); redraw(); } }, L('Your world: each country coloured by how well you know it', 'Tu mundo: cada país coloreado según lo bien que lo conoces'))));
+    }
+
+    // The settings, folded away: the order new cards come in, the pace, typing, sounds, the deck's reminder.
     const order = h('select', { class: 'select mw-select', 'aria-label': L('Order', 'Orden'), 'data-master': 'order' }) as HTMLSelectElement;
     for (const o of ORDERS) order.append(h('option', { value: o, selected: set.order === o }, states && o === 'continent' ? L('Country by country', 'País por país') : tx(ORDER_TEXT[o])));
     order.addEventListener('change', () => { set.order = order.value as Order; save(); });
-    out.push(h('h3', { class: 'sec-title' }, L('Settings', 'Ajustes')),
-      h('label', { class: 'mw-field' }, h('span', null, states ? L('New states come in this order', 'Los estados nuevos llegan en este orden') : (isExtra(deck) && deck !== 'outlines') || pack ? L('New cards come in this order', 'Las tarjetas nuevas llegan en este orden') : L('New countries come in this order', 'Los países nuevos llegan en este orden')), order),
+    const other = (isExtra(deck) && deck !== 'outlines') || pack;
+    // Its reminder (v0.37.1): one switch per deck.
+    const rb = pack ? null : bell(`master:${deck}`);
+    out.push(fold({ id: 'master:settings', icon: '⚙️', title: L('Settings', 'Ajustes'), sub: L('Order, pace, typing, sounds and reminder', 'Orden, ritmo, escritura, sonidos y recordatorio'), open: false, body: [
+      h('label', { class: 'mw-field' }, h('span', null, states ? L('New states come in this order', 'Los estados nuevos llegan en este orden') : other ? L('New cards come in this order', 'Las tarjetas nuevas llegan en este orden') : L('New countries come in this order', 'Los países nuevos llegan en este orden')), order),
       h('div', { class: 'mw-field' }, h('span', null, L('Pace after an answer', 'Ritmo tras responder')), segmented(set.speed, (['fast', 'normal', 'slow'] as Speed[]).map((v) => ({ value: v, label: tx(SPEED_TEXT[v]) })), (v) => { set.speed = v; saveMaster(); })),
-      h('div', { class: 'mw-row' }, toggle(set.typing, (v) => { set.typing = v; saveMaster(); }, states ? L('Type the answer once a state is well known', 'Escribir la respuesta cuando un estado ya se conoce bien') : (isExtra(deck) && deck !== 'outlines') || pack ? L('Type the answer once it is well known', 'Escribir la respuesta cuando ya se conoce bien') : L('Type the answer once a country is well known', 'Escribir la respuesta cuando un país ya se conoce bien'))),
-      ...(!(WORLD_DECKS as DeckId[]).includes(deck) ? [] : [h('div', { class: 'mw-row' }, toggle(set.territories, (v) => { set.territories = v; save(); }, L('Add territories (Greenland, Puerto Rico, Hong Kong…)', 'Añadir territorios (Groenlandia, Puerto Rico, Hong Kong…)')))]),
-      h('div', { class: 'mw-row' }, toggle(set.sound, (v) => { set.sound = v; saveMaster(); }, L('Sounds and buzz', 'Sonidos y vibración'))));
-    // Share, and the other quizzes.
+      h('div', { class: 'mw-row' }, toggle(set.typing, (v) => { set.typing = v; saveMaster(); }, states ? L('Type the answer once a state is well known', 'Escribir la respuesta cuando un estado ya se conoce bien') : other ? L('Type the answer once it is well known', 'Escribir la respuesta cuando ya se conoce bien') : L('Type the answer once a country is well known', 'Escribir la respuesta cuando un país ya se conoce bien'))),
+      h('div', { class: 'mw-row' }, toggle(set.sound, (v) => { set.sound = v; saveMaster(); }, L('Sounds and buzz', 'Sonidos y vibración'))),
+      rb,
+    ] }));
+
+    // Share, and the other quizzes; where the deck comes from.
     const share = h('button', { type: 'button', class: 'pill sm', 'data-master': 'share' }, icon(Share2, 15), L('Share your progress', 'Compartir tu progreso'));
-    share.addEventListener('click', () => void this.share());
+    share.addEventListener('click', () => void (pack ? this.sharePack(deck) : this.share()));
     const quiz = h('button', { type: 'button', class: 'pill sm' }, icon(MapIcon, 15), L('More quizzes', 'Más concursos'));
     quiz.addEventListener('click', () => this.openQuiz?.());
     out.push(h('div', { class: 'hop-actions mw-foot' }, share, ...(this.openQuiz ? [quiz] : [])),
@@ -1227,30 +1332,6 @@ export class Master implements HostGame {
         ? L('Mexico, the United States, Brazil, Argentina, Colombia, Chile, Peru, Spain, Canada, Australia, Germany and India. A state that is a city of its own (Mexico City, Berlin…) has no capital to ask; where a capital is shared or moves with the seasons, it is explained.', 'México, Estados Unidos, Brasil, Argentina, Colombia, Chile, Perú, España, Canadá, Australia, Alemania y la India. Un estado que es una ciudad en sí mismo (Ciudad de México, Berlín…) no tiene capital que preguntar; si una capital se comparte o cambia con las estaciones, se explica.')
         : L('The 193 UN members plus Vatican City and Palestine. Where a country has two seats of government, the official capital is the answer and the other is explained.', 'Los 193 miembros de la ONU más Ciudad del Vaticano y Palestina. Si un país tiene dos sedes de gobierno, la respuesta es la capital oficial y se explica la otra.')));
     return out;
-  }
-
-  /** The add-ons' decks (v0.58.0), under the app's: each with its pack's name, the Custom mark and its cards mastered. */
-  private packList(deck: DeckId, redraw: () => void): HTMLElement[] {
-    const list = this.packs?.list() ?? [];
-    if (!list.length) return [];
-    const box = h('div', { class: 'mode-list mw-packs', 'data-master': 'packs' });
-    let last = '';
-    for (const p of list) {
-      const n = this.packs!.mastered(p.live.id, p.deck.id), pname = ptx(p.live.pack.name), on = p.id === deck;
-      // A group's heading (v0.59.0) where the pack's decks change group.
-      const g = ptx(p.deck.group);
-      if (g && g !== last && n.total) box.append(groupHead(g));
-      if (n.total) last = g;
-      // (A deck none of whose items has what it shows has nothing to play.)
-      if (!n.total) continue;
-      const b = h('button', { type: 'button', class: `mode-card${on ? ' on' : ''}`, 'aria-pressed': String(on), 'data-master-pack': p.id },
-        h('span', { class: 'mode-icon' }, p.deck.icon ?? p.live.pack.icon ?? '🧩'),
-        h('span', { class: 'mode-text' }, h('span', { class: 'mode-title' }, ptx(p.deck.name), customTag(pname)),
-          h('span', { class: 'mode-desc' }, `${pname} · ${L('{0} of {1} mastered', '{0} de {1} dominadas', n.mastered, n.total)}`)));
-      b.addEventListener('click', () => { master().settings.deck = p.id; saveMaster(); void this.loadExtra(p.id).then(redraw); });
-      box.append(b);
-    }
-    return box.childElementCount ? [h('h3', { class: 'sec-title' }, L('Custom', 'Personalizado')), box] : [];
   }
 
   // ---- Sharing

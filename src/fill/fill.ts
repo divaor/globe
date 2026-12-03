@@ -34,6 +34,7 @@ import { clipEl, clipPlaying, stopClip, type Clip } from '../ui/audio';
 import { soundtrack } from '../addons/soundtrack';
 import type { Addons, Live } from '../addons/addons';
 import { customTag, groupHead } from '../addons/tag';
+import { mundoraFold, packFold } from '../ui/fold';
 import { ptx, pfill, byGroup } from '../addons/text';
 import { packSet, packTally, targetStars, countryStars, keepTarget, type PackSet, type PackTarget } from './packs';
 
@@ -756,7 +757,16 @@ export class FillMap implements HostGame {
     return h('div', { class: 'mw-levels fill-bar' }, h('span', { class: 'mw-seg mw-mastered', style: `width:${w(x.three)}` }), h('span', { class: 'mw-seg fill-some', style: `width:${w(x.n - x.three - x.zero)}` }), h('span', { class: 'mw-seg mw-learning', style: `width:${w(x.zero)}` }));
   }
 
+  /** The panel: Mundora's maps (the world, and a country's states); and when add-ons bring maps to fill (v0.58.0),
+   *  Mundora's and each pack's in a group of its own that folds (v0.63.0), so that none of them comes between the
+   *  others' parts. */
   private panel(redraw: () => void): HTMLElement[] {
+    const mine = this.mundoraPanel(redraw);
+    const packs = this.packFolds();
+    return packs.length ? [mundoraFold('fill', mine), ...packs] : mine;
+  }
+
+  private mundoraPanel(redraw: () => void): HTMLElement[] {
     const st = fillState(), set = st.settings, cat = set.cat;
     const out: HTMLElement[] = [];
     // The world, or one country's states (v0.38.0).
@@ -770,7 +780,6 @@ export class FillMap implements HostGame {
     out.push(this.dailyCard());
     const b = bell('fill');
     if (b) out.push(b);
-    out.push(...this.packSection());
     // The category.
     const chips = h('div', { class: 'chip-row', 'data-fill': 'cats' });
     for (const c of CATS) {
@@ -826,29 +835,32 @@ export class FillMap implements HostGame {
     return out;
   }
 
-  /** The add-ons' sets (v0.58.0): each with its pack's name, the Custom mark, and how far it is. */
-  private packSection(): HTMLElement[] {
+  /** The add-ons' sets (v0.58.0): each pack's in a group of its own (v0.63.0), each set with how far it is. */
+  private packFolds(): HTMLElement[] {
     const packs = (this.addons?.packs() ?? []).filter((l) => l.pack.fills?.length);
-    if (!packs.length) return [];
-    const list = h('div', { class: 'mode-list fill-packs', 'data-fill': 'packs' });
+    const out: HTMLElement[] = [];
     for (const live of packs) {
       const pname = ptx(live.pack.name);
+      const list = h('div', { class: 'mode-list fill-packs', 'data-fill': 'packs' });
+      let n = 0;
       for (const { set, head } of byGroup(live.pack.fills!).flatMap((g) => g.xs.map((x, k) => ({ set: x, head: k === 0 ? g.name : '' })))) {
         if (head) list.append(groupHead(head));
         const ps = packSet(live, set, (c) => !!this.app.data.meta[c]);
         if (!ps.targets.length) continue;
+        n++;
         const x = packTally(ps);
         const b = h('button', { type: 'button', class: `mode-card fill-pack${x.n === x.total ? ' full' : ''}`, 'data-fill-pack': `${live.id}:${set.id}` },
           h('span', { class: 'mode-icon' }, set.icon ?? live.pack.icon ?? '🧩'),
           h('span', { class: 'mode-text' },
-            h('span', { class: 'mode-title' }, ptx(set.name), customTag(pname)),
-            h('span', { class: 'mode-desc' }, [pname, ptx(set.desc)].filter(Boolean).join(' · ')),
+            h('span', { class: 'mode-title' }, ptx(set.name)),
+            set.desc ? h('span', { class: 'mode-desc' }, ptx(set.desc)) : null,
             h('span', { class: 'fill-pack-prog' }, this.bar(x), h('span', { class: 'mw-cont-n' }, `${L('{0} of {1} found', '{0} de {1} encontrados', x.n, x.total)} · ★ ${x.stars}/${x.total * 3}`))));
         b.addEventListener('click', () => void this.startPack(live, set.id));
         list.append(b);
       }
+      if (n) out.push(packFold('fill', { id: live.id, name: pname, icon: live.pack.icon }, packs.length, [list], L('{0, plural, one {# map to fill} other {# maps to fill}}', '{0, plural, one {# mapa para llenar} other {# mapas para llenar}}', n)));
     }
-    return list.childElementCount ? [h('h3', { class: 'sec-title' }, L('Custom', 'Personalizado')), list] : [];
+    return out;
   }
 
   /** A day's region and category, for its reminder (v0.37.1), or null before the data is here. */
