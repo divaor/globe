@@ -3826,7 +3826,7 @@
    "en": "At the top of the group",
    "es": "A la cabeza del grupo",
    "where": [
-    "src/companies/companies.ts:127"
+    "src/companies/companies.ts:128"
    ]
   },
   {
@@ -4389,7 +4389,7 @@
    "en": "Belongs to",
    "es": "Pertenece a",
    "where": [
-    "src/companies/companies.ts:126"
+    "src/companies/companies.ts:127"
    ]
   },
   {
@@ -8905,7 +8905,7 @@
    "en": "Employees",
    "es": "Empleados",
    "where": [
-    "src/companies/companies.ts:119"
+    "src/companies/companies.ts:120"
    ]
   },
   {
@@ -13735,13 +13735,6 @@
    "es": "Inspirado por Atenas, Boston organizó un maratón el Día de los Patriotas. Se ha celebrado cada año desde entonces: es el más antiguo del mundo.",
    "where": [
     "src/learn/tours.ts:506"
-   ]
-  },
-  {
-   "en": "Instagram, Seat, Jaguar…: which company owns each one?",
-   "es": "Instagram, Seat, Jaguar…: ¿qué empresa es dueña de cada una?",
-   "where": [
-    "src/learn/learn.ts:432"
    ]
   },
   {
@@ -20834,14 +20827,14 @@
    "en": "Owned by",
    "es": "Sus dueños",
    "where": [
-    "src/companies/companies.ts:117"
+    "src/companies/companies.ts:118"
    ]
   },
   {
    "en": "Ownership",
    "es": "Propiedad",
    "where": [
-    "src/companies/companies.ts:115"
+    "src/companies/companies.ts:116"
    ]
   },
   {
@@ -21130,7 +21123,7 @@
    "en": "Part of {0}",
    "es": "Parte de {0}",
    "where": [
-    "src/companies/companies.ts:114"
+    "src/companies/companies.ts:115"
    ]
   },
   {
@@ -22519,7 +22512,7 @@
    "en": "Reach (estimated)",
    "es": "Alcance (estimado)",
    "where": [
-    "src/companies/companies.ts:118"
+    "src/companies/companies.ts:119"
    ]
   },
   {
@@ -23397,6 +23390,13 @@
     "src/sky/scope-views.ts:46",
     "src/sky/sky.ts:42",
     "src/sky/tonight.ts:68"
+   ]
+  },
+  {
+   "en": "SEAT, Pixar, KFC…: which company owns each one?",
+   "es": "SEAT, Pixar, KFC…: ¿qué empresa es dueña de cada una?",
+   "where": [
+    "src/learn/learn.ts:432"
    ]
   },
   {
@@ -26040,7 +26040,7 @@
    "en": "Subsidiaries",
    "es": "Filiales",
    "where": [
-    "src/companies/companies.ts:120"
+    "src/companies/companies.ts:121"
    ]
   },
   {
@@ -33939,13 +33939,6 @@
    ]
   },
   {
-   "en": "Where 14,000 companies are based, the world’s best known and each country’s own: when they were founded, what they do, who owns them (listed, private, state-owned, co-operative) and what they own. Tap a place for its companies.",
-   "es": "Dónde tienen su sede 14 000 empresas, las más conocidas del mundo y las de cada país: cuándo se fundaron, a qué se dedican, de quién son (en bolsa, privadas, estatales, cooperativas) y qué empresas tienen. Toca un lugar para ver sus empresas.",
-   "where": [
-    "src/layers/packs/companies.ts:98"
-   ]
-  },
-  {
    "en": "Where 35,000 well-known people were born, the world’s best known and each country’s own: scientists, writers, artists, musicians, leaders and athletes. Tap a place for its people.",
    "es": "Dónde nacieron 35 000 personas conocidas, las más conocidas del mundo y las de cada país: científicos, escritores, artistas, músicos, líderes y deportistas. Toca un lugar para ver a su gente.",
    "where": [
@@ -34281,6 +34274,13 @@
    "es": "Dónde se cultivó por primera vez",
    "where": [
     "src/green/cards.ts:75"
+   ]
+  },
+  {
+   "en": "Where more than 10,000 companies are based, the world’s best known and each country’s own: when they were founded, what they do, who owns them (listed, private, state-owned, co-operative) and what they own. Tap a place for its companies.",
+   "es": "Dónde tienen su sede más de 10 000 empresas, las más conocidas del mundo y las de cada país: cuándo se fundaron, a qué se dedican, de quién son (en bolsa, privadas, estatales, cooperativas) y qué empresas tienen. Toca un lugar para ver sus empresas.",
+   "where": [
+    "src/layers/packs/companies.ts:98"
    ]
   },
   {
@@ -37962,7 +37962,7 @@
    "en": "part of {0}",
    "es": "parte de {0}",
    "where": [
-    "src/companies/companies.ts:115"
+    "src/companies/companies.ts:116"
    ]
   },
   {
@@ -39098,7 +39098,7 @@
    "en": "{0, plural, one {Owns # company on the map} other {Owns # companies on the map}}",
    "es": "{0, plural, one {Es dueña de # empresa del mapa} other {Es dueña de # empresas del mapa}}",
    "where": [
-    "src/companies/companies.ts:131"
+    "src/companies/companies.ts:132"
    ]
   },
   {
@@ -40004,14 +40004,14 @@
    "en": "{0} on Wikidata",
    "es": "{0} en Wikidata",
    "where": [
-    "src/companies/companies.ts:120"
+    "src/companies/companies.ts:121"
    ]
   },
   {
    "en": "{0} on Wikidata, {1} on the map",
    "es": "{0} en Wikidata, {1} en el mapa",
    "where": [
-    "src/companies/companies.ts:120"
+    "src/companies/companies.ts:121"
    ]
   },
   {
@@ -40870,7 +40870,7 @@
    "en": "…and {0} more.",
    "es": "…y {0} más.",
    "where": [
-    "src/companies/companies.ts:133",
+    "src/companies/companies.ts:134",
     "src/layers/packs/born.ts:84",
     "src/layers/packs/companies.ts:206"
    ]

@@ -21,11 +21,12 @@ const check = (ok, msg) => { console.log(`${ok ? 'ok  ' : 'FAIL'} ${msg}`); if (
 /** mulberry32: the same questions from the same seed. */
 const seeded = (seed) => { let a = seed >>> 0; return () => { a = (a + 0x6d2b79f5) >>> 0; let x = a; x = Math.imul(x ^ (x >>> 15), x | 1); x ^= x + Math.imul(x ^ (x >>> 7), x | 61); return ((x ^ (x >>> 14)) >>> 0) / 4294967296; }; };
 
-// ---- A small made-up world: 12 countries in three parts, 40 companies, some owned by others.
+// ---- A small made-up world: 12 countries in three parts, 40 companies, some owned by others. Their names (N00 Corp,
+// N01 Corp…) share no first word, which would give an owner away in Who owns it?
 const S = ['finance', 'tech', 'media', 'vehicles', 'transport', 'energy', 'industry', 'consumer', 'food', 'health', 'services', 'other'];
 const countries = ['AAA', 'AAB', 'AAC', 'AAD', 'BBA', 'BBB', 'BBC', 'BBD', 'CCA', 'CCB', 'CCC', 'CCD'];
 const places = countries.map((c, i) => [`Town ${c}`, 0, i * 10, i, c, 1]);
-const row = (i, o = {}) => [`Q${1000 + i}`, o.sl ?? 30 + i, o.name ?? `Company ${i}`, 0, 0, 0, o.place ?? i % 12, countries[o.place ?? i % 12], o.founded === undefined ? 1800 + i * 7 : o.founded, 0, o.sector ?? i % 12, o.own ?? 'p', 'n', o.parent ?? 0, 0, 0, 0, 0, 0, 0];
+const row = (i, o = {}) => [`Q${1000 + i}`, o.sl ?? 30 + i, o.name ?? `N${String(i).padStart(2, '0')} Corp`, 0, 0, 0, o.place ?? i % 12, countries[o.place ?? i % 12], o.founded === undefined ? 1800 + i * 7 : o.founded, 0, o.sector ?? i % 12, o.own ?? 'p', 'n', o.parent ?? 0, 0, 0, 0, 0, 0, 0];
 const first = { places, rows: [] };
 for (let i = 0; i < 30; i++) first.rows.push(row(i, i >= 20 && i < 26 ? { parent: `Q${1000 + i - 20}`, own: 'g' } : {}));
 first.rows.push(row(30, { name: 'Bank of Country AAA', place: 0 }));
@@ -43,7 +44,7 @@ const c31 = d.byId.get('Q1031'), c1 = d.byId.get('Q1001');
 check(c31.place === c1.place && c31.parent === c1, 'a company of the second file joins its owner and its town in the first');
 check(c1.kids.includes(c31) && c1.kids.includes(d.byId.get('Q1021')), `an owner knows its subsidiaries in both files (${c1.kids.map((k) => k.id).join(', ')})`);
 check(G.chainOf(c31).map((x) => x.id).join() === 'Q1001' && G.topOf(c31) === c1, 'a chain of owners, and the one at the top');
-check(d.byId.get('Q1036').place.name[1] === 'Pueblo' && !d.byId.get('Q1036').place.exact, 'a place with a Spanish name, not exact (the country\'s)');
+check(d.byId.get('Q1037').place.name[1] === 'Pueblo' && !d.byId.get('Q1037').place.exact, 'a place with a Spanish name, not exact (the country\'s)');
 check(G.periodOf(1799) === 'old' && G.periodOf(1946) === 'postwar' && G.periodOf(2024) === 'new' && G.periodOf(null) === null, 'founding periods');
 
 // Where is it from?
@@ -78,19 +79,25 @@ if (fs.existsSync(path.join(ROOT, OUT))) {
   check(n1 > 4000 && r.companies.length > 10000, `the real lists: ${n1} companies first, ${r.companies.length} in all`);
   const countriesSeen = new Set(r.companies.map((c) => c.country));
   check(countriesSeen.size >= 170, `companies of ${countriesSeen.size} countries`);
-  const find = (name) => r.companies.find((c) => c.name[0] === name);
-  const is = (name, test, msg) => { const c = find(name); check(!!c && test(c), `${name}: ${msg}${c ? ` (${c.country}, ${c.place.name[0]}, ${c.founded}, ${c.sector}, ${c.own}, ${c.reach}${c.parent ? `, part of ${c.parent.name[0]}` : ''})` : ' (missing)'}`); };
-  is('Toyota', (c) => c.country === 'JPN' && c.founded === 1937 && c.sector === 'vehicles' && c.reach === 'global', 'Japanese, 1937, vehicles, worldwide');
-  is('Nestlé', (c) => c.country === 'CHE' && c.sector === 'food' && c.own === 'listed', 'Swiss, food, listed');
-  is('Pemex', (c) => c.country === 'MEX' && c.own === 'state' && c.sector === 'energy', 'Mexican, state-owned, energy');
-  is('Saudi Aramco', (c) => c.country === 'SAU' && c.own === 'state', 'Saudi, state-owned');
-  is('Instagram', (c) => c.parent?.name[0] === 'Meta Platforms' && c.sector === 'tech', 'owned by Meta Platforms');
-  is('SEAT', (c) => c.country === 'ESP' && G.chainOf(c).some((x) => x.name[0] === 'Volkswagen Group'), 'Spanish, in the Volkswagen Group');
-  is('Grupo Bimbo', (c) => c.country === 'MEX' && c.sector === 'food', 'Mexican, food');
-  is('Banco Santander', (c) => c.country === 'ESP' && c.sector === 'finance' && c.own === 'listed', 'Spanish bank, listed');
-  is('Mondragon Corporation', (c) => c.country === 'ESP' && c.own === 'coop', 'a co-operative');
+  const is = (id, label, test, msg) => { const c = r.byId.get(id); check(!!c && test(c), `${label}: ${msg}${c ? ` (${c.name[0]}: ${c.country}, ${c.place.name[0]}, ${c.founded}, ${c.sector}, ${c.own}, ${c.reach}${c.parent ? `, part of ${c.parent.name[0]}` : ''})` : ' (missing)'}`); };
+  is('Q53268', 'Toyota', (c) => c.country === 'JPN' && c.founded === 1937 && c.sector === 'vehicles' && c.reach === 'global', 'Japanese, 1937, vehicles, worldwide');
+  is('Q160746', 'Nestlé', (c) => c.country === 'CHE' && c.sector === 'food' && c.own === 'listed', 'Swiss, food, listed');
+  is('Q871308', 'Pemex', (c) => c.country === 'MEX' && c.own === 'state' && c.sector === 'energy', 'Mexican, state-owned, energy');
+  is('Q679322', 'Saudi Aramco', (c) => c.country === 'SAU' && c.own === 'state' && c.sector === 'energy', 'Saudi, state-owned, energy');
+  is('Q380', 'Meta Platforms', (c) => c.country === 'USA' && c.sector === 'tech' && c.reach === 'global', 'American, tech, worldwide');
+  is('Q188217', 'SEAT', (c) => c.country === 'ESP' && G.chainOf(c).some((x) => x.id === 'Q156578'), 'Spanish, in the Volkswagen Group');
+  is('Q23317', 'Audi', (c) => c.country === 'DEU' && c.sector === 'vehicles' && c.parent?.id === 'Q156578', 'German, vehicles, owned by the Volkswagen Group');
+  is('Q156578', 'Volkswagen Group', (c) => c.kids.length >= 5 && G.groupOf(c).some((x) => x.id === 'Q188217'), 'owns SEAT and more on the map');
+  is('Q775031', 'Grupo Bimbo', (c) => c.country === 'MEX' && c.sector === 'food', 'Mexican, food');
+  is('Q6496310', 'Banco Santander', (c) => c.country === 'ESP' && c.sector === 'finance' && c.own === 'listed', 'Spanish bank, listed');
+  is('Q163327', 'Mondragon Corporation', (c) => c.country === 'ESP' && c.own === 'coop', 'a co-operative');
+  // Well known all over the world, each of them in the lists.
+  const famous = { Q38076: "McDonald's", Q483551: 'Walmart', Q3884: 'Amazon', Q95: 'Google', Q312: 'Apple', Q2283: 'Microsoft', Q20718: 'Samsung Electronics', Q478214: 'Tesla', Q3295867: 'The Coca-Cola Company' };
+  const missing = Object.entries(famous).filter(([q]) => !r.byId.has(q)).map(([, n]) => n);
+  check(!missing.length, `the world's best known are in: ${Object.values(famous).join(', ')}${missing.length ? ` (missing: ${missing.join(', ')})` : ''}`);
   const byOwn = (o) => r.companies.filter((c) => c.own === o).length;
-  check(['listed', 'private', 'state', 'coop', 'group'].every((o) => byOwn(o) > 50), `every kind of owner: ${['listed', 'private', 'state', 'coop', 'group'].map((o) => `${o} ${byOwn(o)}`).join(', ')}`);
+  // Co-operatives are few among the best-known companies (Crédit Agricole, Rabobank, Migros, Arla, Fonterra, Mondragon…).
+  check(['listed', 'private', 'state', 'coop', 'group'].every((o) => byOwn(o) > (o === 'coop' ? 25 : 50)), `every kind of owner: ${['listed', 'private', 'state', 'coop', 'group'].map((o) => `${o} ${byOwn(o)}`).join(', ')}`);
   const byReach = (o) => r.companies.filter((c) => c.reach === o).length;
   check(['global', 'international', 'regional', 'national', 'local'].every((o) => byReach(o) > 50), `every reach: ${['global', 'international', 'regional', 'national', 'local'].map((o) => `${o} ${byReach(o)}`).join(', ')}`);
   const other = r.companies.filter((c) => c.sector === 'other').length;

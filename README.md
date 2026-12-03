@@ -275,6 +275,22 @@ A backup made as Atlas Globe still opens.
     how many). A menu's only pack starts open; with several, each starts folded (in Master, the one of the deck being
     played starts open). Opened or folded, a heading stays so on the device; a filter search opens the packs it finds
     something in.
+- **Companies of the world (v0.64.0, Map → Filters → Culture):** where 10,955 companies of 203 countries are based,
+  from Wikidata: the world's best known (4,648, loaded first) and each country's own (6,307, in the background). A dot
+  is a town, in the colour of its best-known company's sector, bigger for more companies; colour by sector, by who owns
+  it, by how far it reaches or by when it was founded, and show only one sector, one kind of owner or one reach.
+  - **Who owns it:** listed on a stock exchange, privately held, state-owned (Pemex, Saudi Aramco, Equinor),
+    co-operative or mutual (Crédit Agricole, Migros, Mondragon), or part of a group (SEAT in the Volkswagen Group).
+  - **How far it reaches** (an estimate from where it works and where its subsidiaries are): worldwide, international,
+    regional (a few countries), national or local.
+  - **A tap** on a town lists its companies, the best known first; a company's card says where it is based, when it was
+    founded, its sector and industry, who owns it (with the owners' shares), its reach, employees and subsidiaries,
+    lists the companies above it and those it owns (each a tap away), and draws them on the map: red lines up to its
+    owners, blue dashed lines down to what it owns. Search finds the companies and the towns they are based in.
+  - **Three quizzes** (Learn → Quiz): Where is this company from? (four countries, three of the same part of the world;
+    a name that gives its country away is never asked), Which company is the oldest? (four founded years apart) and
+    Who owns it? (SEAT, Pixar, KFC…: four owners, none of the wrong ones owning it further up).
+  - No logos: a company's picture is its headquarters, a shop or a product, with its licence.
 - **Add-ons: anyone's content in Mundora (v0.58.0, Settings → Add-ons):**
   - **What they are.** An add-on is a content pack: one JSON file, or a zip of `addon.json` with its pictures and sounds. Anyone can make one, by hand or with an AI assistant, and share it as a file or a link (`#addon=<address>`). Everything a pack adds is marked **Custom**.
   - **Installing.** The app checks a pack before installing it and lists each problem with its place in the file. It shows what the pack adds and the websites its media come from. Packs are kept on the device (IndexedDB) and can be turned off, shared, updated from their address, or removed; achievements are kept after removal.
@@ -1187,6 +1203,13 @@ down to 8 Wikipedias and up to a share scaled to its population (35 people and 2
 Mexico 366). A birthplace with no coordinates takes those of the place it lies in (Coyoacán, Mexico City's). With
 their places of birth and death, from Wikidata (CC0) through the QLever SPARQL service of the University of Freiburg;
 people known for a crime are left out. Portraits are read live from Wikidata and Wikimedia Commons, with their licences.
+
+**Companies of the world** (`scripts/data/companies/build-companies.mjs` builds `public/data/companies/`; how each
+company is chosen, placed and sorted into a sector, an owner and a reach is in `scripts/data/companies/README.md`):
+businesses on Wikidata (CC0, through the QLever SPARQL service of the University of Freiburg) that still exist, with
+a country of today, and not schools, places, agencies, brands alone or a company's services. In `companies.json`,
+those with articles in 16 Wikipedias or more and every company above them in a chain of owners; in `more.json`, loaded
+after it, each country's own best known down to 4 Wikipedias, up to a share scaled to the size of its economy. No logos.
 
 **Wild world** (`scripts/data/wild/`: `fetch-wild.mjs` asks once and keeps the answers in `.cache/wild`;
 `build-wild.mjs` builds `public/data/wild/` with no network). The animals: species on Wikidata (CC0, through QLever)

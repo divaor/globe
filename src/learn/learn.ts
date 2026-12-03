@@ -429,7 +429,7 @@ export class Learn {
       ['inventor', '💡', L('Who invented it?', '¿Quién lo inventó?'), L('The telephone, paper, the World Wide Web...: pick who invented it.', 'El teléfono, el papel, la World Wide Web...: elige quién lo inventó.')],
       ['cofrom', '🏢', L('Where is this company from?', '¿De dónde es esta empresa?'), L('Toyota, Nestlé, Samsung, Bimbo…: which country is each company from?', 'Toyota, Nestlé, Samsung, Bimbo…: ¿de qué país es cada empresa?')],
       ['coold', '🗓️', L('Which company is the oldest?', '¿Qué empresa es la más antigua?'), L('Four companies: which one was founded first?', 'Cuatro empresas: ¿cuál se fundó primero?')],
-      ['coowner', '🧩', L('Who owns it?', '¿De quién es?'), L('Instagram, Seat, Jaguar…: which company owns each one?', 'Instagram, Seat, Jaguar…: ¿qué empresa es dueña de cada una?')],
+      ['coowner', '🧩', L('Who owns it?', '¿De quién es?'), L('SEAT, Pixar, KFC…: which company owns each one?', 'SEAT, Pixar, KFC…: ¿qué empresa es dueña de cada una?')],
       ['world', '🪐', L('Which world is this?', '¿Qué mundo es este?'), L('A planet, a moon or a dwarf planet turns on the globe, with no names: which one is it?', 'Un planeta, una luna o un planeta enano gira en el globo, sin nombres: ¿cuál es?')],
       ['landed', '🚀', L('Who landed here?', '¿Quién aterrizó aquí?'), L('A spot on the Moon or Mars: which mission landed there?', 'Un punto en la Luna o en Marte: ¿qué misión aterrizó allí?')],
       ['constellation', '✳️', L('Which constellation?', '¿Qué constelación?'), L('A constellation\u2019s stars and figure, with no names: which one is it?', 'Las estrellas y la figura de una constelación, sin nombres: ¿cuál es?')],

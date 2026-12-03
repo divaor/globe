@@ -111,8 +111,9 @@ export function companyCard(card: CardFn, c: Company, x: CompanyLinks) {
   const ind = nameIn(c.industry[0], c.industry[1]);
   rows.push({ label: L('Sector', 'Sector'), value: ind && ind.toLowerCase() !== sectorName(c.sector).toLowerCase() ? `${sectorName(c.sector)} · ${ind}` : sectorName(c.sector), icon: s.icon });
   const top = topOf(c);
-  const own = c.own === 'group' && c.parent ? L('Part of {0}', 'Parte de {0}', nm(top)) : ownName(c.own);
-  rows.push({ label: L('Ownership', 'Propiedad'), value: c.own !== 'group' && c.parent ? `${own} · ${L('part of {0}', 'parte de {0}', nm(top))}` : own, icon: OWN[c.own].icon });
+  // Its own owner here (SEAT: part of the Volkswagen Group); the whole chain up to the top is listed under the card.
+  const own = c.own === 'group' && c.parent ? L('Part of {0}', 'Parte de {0}', nm(c.parent)) : ownName(c.own);
+  rows.push({ label: L('Ownership', 'Propiedad'), value: c.own !== 'group' && c.parent ? `${own} · ${L('part of {0}', 'parte de {0}', nm(c.parent))}` : own, icon: OWN[c.own].icon });
   const others = c.owners.filter((o) => o.id !== c.parentId);
   if (others.length) rows.push({ label: L('Owned by', 'Sus dueños'), value: others.slice(0, 3).map(ownerText).join(' · '), icon: '🔑' });
   rows.push({ label: L('Reach (estimated)', 'Alcance (estimado)'), value: reachName(c.reach), icon: REACH[c.reach].icon });

@@ -8,8 +8,9 @@
 //                                                             known company is missing or wrong
 //
 // Which companies: businesses on Wikidata (P31/P279* business) that still exist (no P576), with a country (P17)
-// that is one of today's, and articles in FLOOR Wikipedias or more; not schools, places, buildings, events, ships,
-// websites, brands alone, charities, agencies of a government or criminal groups (HARD, BRAND).
+// that is one of today's, and articles in FLOOR Wikipedias or more; not schools, places, clubs, events, ships,
+// agencies of a government or criminal groups (ALWAYS), nor brands alone (BRAND); a building, a website, a shop or a
+// charity only when Wikidata also says what kind of business it is (isCompany).
 // companies.json, loaded first: the world's best known (articles in MIN Wikipedias or more, picked to keep the list
 // near TARGET), and every company above them in a chain of owners (P749 parent organization).
 // more.json, loaded after it: each country's own best known below the world's list, down to FLOOR Wikipedias and up to
@@ -54,6 +55,12 @@ const HARD = {
   Q1328899: 'standards organization', Q7278: 'political party', Q188913: 'plantation', Q131596: 'farm', Q820477: 'mine', Q15081032: 'historical motorcycle manufacturer',
   Q105758271: 'multilateral development bank', Q24040733: 'mixed martial arts organization', Q18536800: 'mixed martial arts event',
 };
+/** Of HARD, the kinds that are never a company on the map, whatever else the item is. */
+const ALWAYS = new Set(['Q2385804', 'Q7075', 'Q33506', 'Q486972', 'Q56061', 'Q327333', 'Q31855', 'Q11446', 'Q623109', 'Q847017', 'Q12973014', 'Q955824',
+  'Q66344', 'Q30941437', 'Q1656682', 'Q16510064', 'Q17149090', 'Q21234891', 'Q11812394', 'Q742421', 'Q20819922', 'Q3982337', 'Q829080', 'Q1328899', 'Q7278',
+  'Q105758271', 'Q18536800']);
+/** Kinds that say only that it is a business (or an organisation), not what kind. */
+const GENERIC = new Set(['Q4830453', 'Q6881511', 'Q783794', 'Q43229', 'Q167037']);
 /** Brands, trademarks and imprints: left out when the item is nothing else that is a business. */
 const BRAND = { Q431289: 'brand', Q167270: 'trademark', Q2608849: 'imprint' };
 
@@ -69,9 +76,8 @@ const META = read(path.join(ROOT, 'public/data/base/countries-meta.json'));
 const BY_WD = new Map(Object.entries(META).filter(([, m]) => m.wd).map(([k, m]) => [m.wd, k]));
 
 async function fetchAll() {
-  // ---- 1. Candidates: businesses that still exist, with a country, in FLOOR Wikipedias or more, minus what is not a company.
-  const ex = Object.keys(HARD).map((q) => `wd:${q}`).join(' ');
-  const cands = await ask(CACHE, `cands-${FLOOR}-${tag(Object.keys(HARD))}`, `SELECT ?c ?sl WHERE { ?c wikibase:sitelinks ?sl . FILTER(?sl >= ${FLOOR}) ?c wdt:P31/wdt:P279* wd:Q4830453 . FILTER EXISTS { ?c wdt:P17 ?k } FILTER NOT EXISTS { ?c wdt:P576 ?e } FILTER NOT EXISTS { ?c wdt:P31/wdt:P279* ?x . VALUES ?x { ${ex} } } }`);
+  // ---- 1. Candidates: businesses that still exist, with a country, in FLOOR Wikipedias or more.
+  const cands = await ask(CACHE, `cands-${FLOOR}-all`, `SELECT ?c ?sl WHERE { ?c wikibase:sitelinks ?sl . FILTER(?sl >= ${FLOOR}) ?c wdt:P31/wdt:P279* wd:Q4830453 . FILTER EXISTS { ?c wdt:P17 ?k } FILTER NOT EXISTS { ?c wdt:P576 ?e } }`);
   const sl = new Map(cands.map((b) => [qidOf(val(b, 'c')), Number(val(b, 'sl'))]).filter(([q]) => q));
   const ids = [...sl.keys()];
   const kinds = new Map(), ctys = new Map(), parents = new Map();
@@ -79,12 +85,27 @@ async function fetchAll() {
   for (const b of await askMany('country', 'c', ids, '?c ?k', '?c wdt:P17 ?k .')) { const k = BY_WD.get(qidOf(val(b, 'k'))); if (k) push(ctys, qidOf(val(b, 'c')), k); }
   for (const b of await askMany('parent', 'c', ids, '?c ?p', '?c wdt:P749 ?p .')) push(parents, qidOf(val(b, 'c')), qidOf(val(b, 'p')));
   const brandKinds = new Set((await ask(CACHE, 'brand-kinds', `SELECT DISTINCT ?t WHERE { VALUES ?r { ${Object.keys(BRAND).map((q) => `wd:${q}`).join(' ')} } ?t wdt:P279* ?r . }`)).map((b) => qidOf(val(b, 't'))));
-  // Kinds of business (to tell a company that is also a brand from a brand alone).
+  // Kinds of business (to tell a company that is also a brand from a brand alone), and the kinds that are not
+  // companies (HARD) each kind falls under.
   const allKinds = [...new Set([...kinds.values()].flat())].filter(Boolean);
   const bizKinds = new Set((await askMany('biz-kinds', 't', allKinds, '?t', '?t wdt:P279* wd:Q4830453 .')).map((b) => qidOf(val(b, 't'))));
+  const hardOf = new Map();
+  for (const b of await askMany(`hard-kinds-${tag(Object.keys(HARD))}`, 't', allKinds, '?t ?r', `?t wdt:P279* ?r . VALUES ?r { ${Object.keys(HARD).map((x) => `wd:${x}`).join(' ')} }`, 1000)) push(hardOf, qidOf(val(b, 't')), qidOf(val(b, 'r')));
+  /**
+   * A company: a business, and not a brand alone. Something that is also a school, a town, a club, an agency, a
+   * party, a gang, a ship, an event, a museum or a stage company (ALWAYS) never is. Something that is also a building,
+   * a website, a shop, a restaurant, a hotel, a channel, a newspaper, a charity (the other HARD kinds) is one only when
+   * Wikidata also says what kind of business it is ("state-owned enterprise", "restaurant chain", "technology
+   * company"), not just "business": Pemex is a state-owned enterprise and a chain of petrol stations; a hotel that is
+   * only "a business" is left out.
+   */
   const isCompany = (q) => {
     const ks = kinds.get(q) ?? [];
-    return ks.some((k) => bizKinds.has(k) && !brandKinds.has(k));
+    const roots = ks.flatMap((k) => hardOf.get(k) ?? []);
+    if (roots.some((r) => ALWAYS.has(r))) return false;
+    const biz = ks.filter((k) => bizKinds.has(k) && !brandKinds.has(k));
+    if (!biz.length) return false;
+    return !roots.length || biz.some((k) => !GENERIC.has(k));
   };
   const ok = ids.filter((q) => ctys.has(q) && isCompany(q));
   console.log(`candidates: ${ids.length}; companies with one of today's countries: ${ok.length}`);
@@ -134,7 +155,7 @@ async function fetchAll() {
   const own = await q('own-at', '?c ?p', '?c wdt:P625 ?p .');
   const founded = await q('founded', '?c ?t ?pr', '?c p:P571 ?st . ?st wikibase:rank ?rk . FILTER(?rk != wikibase:DeprecatedRank) ?st psv:P571 ?v . ?v wikibase:timeValue ?t ; wikibase:timePrecision ?pr .');
   const industry = await q('industry', '?c ?i', '?c wdt:P452 ?i .');
-  const owners = await q('owner', '?c ?o ?share', '?c p:P127 ?st . ?st ps:P127 ?o . FILTER NOT EXISTS { ?st pq:P582 ?end } OPTIONAL { ?st pq:P1107 ?share }');
+  const owners = await q('owner-dated', '?c ?o ?share ?when', '?c p:P127 ?st . ?st ps:P127 ?o . FILTER NOT EXISTS { ?st pq:P582 ?end } OPTIONAL { ?st pq:P1107 ?share } OPTIONAL { ?st pq:P585 ?when }');
   const parent = await q('parent', '?c ?p', '?c p:P749 ?st . ?st ps:P749 ?p . FILTER NOT EXISTS { ?st pq:P582 ?end }');
   const subs = await q('subs', '?c ?s ?k', '{ ?s wdt:P749 ?c } UNION { ?c wdt:P355 ?s } FILTER NOT EXISTS { ?s wdt:P576 ?e } OPTIONAL { ?s wdt:P17 ?k }', 1000);
   const listed = await q('listed', '?c ?x', '?c p:P414 ?st . ?st ps:P414 ?x . FILTER NOT EXISTS { ?st pq:P582 ?end }');
@@ -193,7 +214,9 @@ async function fetchAll() {
   const hqOf = by1(hq, 'c', 'h'), ownAt = by1(own, 'c', 'p', (b) => point(val(b, 'p'), 3));
   const fOf = by1(founded, 'c', 't', (b) => [yearOf(val(b, 't')), Number(val(b, 'pr'))]);
   const iOf = by1(industry, 'c', 'i'), pOf = by1(parent, 'c', 'p'), xOf = by1(listed, 'c', 'x'), aOf = by1(area, 'c', 'a');
-  const oOf = by1(owners, 'c', 'o', (b) => [qidOf(val(b, 'o')), val(b, 'share') != null ? Math.round(Number(val(b, 'share')) * 1000) / 1000 : null]);
+  // Each owner once, with its latest share (statements dated with P585; an undated one counts as the oldest).
+  const oDated = by1(owners, 'c', 'o', (b) => [qidOf(val(b, 'o')), shareOf(val(b, 'share')), (val(b, 'when') ?? '').slice(0, 10)]);
+  const oOf = new Map([...oDated].map(([c, xs]) => [c, [...new Map(xs.sort((a, b) => a[2].localeCompare(b[2]) || (a[1] ?? -1) - (b[1] ?? -1)).map((x) => [x[0], x])).values()].map(([o, sh]) => [o, sh])]));
   // Their subsidiaries anywhere on Wikidata (P355, or P749 the other way): how many, and in which countries.
   const subSets = new Map();
   for (const b of subs) {
@@ -263,34 +286,59 @@ const AREA_KINDS = {
 
 // ---- The build: the snapshot, read into the two files the app loads.
 
+/** Owned by its members: co-operatives, mutuals, credit unions, building societies. */
+const COOP = /co-?operative|\bcoop\b|\bmutual\b|mutual (?:insurance|society|bank|company)|credit union|building society|raiffeisen|caisse|cooperativa|genossenschaft/;
+/** A description that says the state owns it ("Saudi Arabian state-owned petroleum company", "empresa estatal"), not
+ *  that it once did. */
+const STATE_DESC = /(?<!formerly |former |previously |once )\b(?:state|government)[- ]owned\b|\bstate enterprise\b|\bnational oil company\b|\bparaestatal\b|\bempresa (?:estatal|pública)\b/;
+const WAS_STATE = /\bprivati[sz]ed\b|\bformerly state|\bformer state/;
+/** An owner whose name says it is a state, whatever Wikidata calls it ("Public Investment Fund", "Government of Norway"). */
+const STATE_NAME = /\bgovernment\b|\bministry\b|\bstate council\b|\bsasac\b|sovereign|public investment fund|\btemasek\b|\bkhazanah\b|\bmubadala\b|\btreasury\b|^(?:republic|kingdom|state|federation|commonwealth) of\b/i;
+/** A share 0–1: some statements give it in per cent ("9.98" for BAIC's 9.98% of Mercedes-Benz Group). */
+const shareOf = (v) => { if (v == null || v === '') return null; const x = Number(v); return !Number.isFinite(x) || x < 0 || x > 100 ? null : Math.round((x > 1 ? x / 100 : x) * 1000) / 1000; };
+/** Owners that are not someone: its own shares bought back ("treasury stock"). */
+const NOT_OWNERS = new Set(['Q1516464']);
+
 /** The sectors, in the order the files number them (src/companies/logic.ts SECTORS). */
 const SECTORS = ['finance', 'tech', 'media', 'vehicles', 'transport', 'energy', 'industry', 'consumer', 'food', 'health', 'services', 'other'];
 /**
- * A company's sector, read from words: its industries on Wikidata and every industry above them, then what kind of
- * thing it is, then its description. The first rule that matches the first words that match anything wins, so the
- * narrower rules come first ("automotive industry" is vehicles, not industry; "financial services" is finance).
+ * A company's sector, read from words: its description first ("German automobile manufacturer"), then what kind of
+ * thing Wikidata says it is ("airline", "bank"), then its industries and every industry above them (Wikidata's
+ * industries are often a broad class: "activities of holding companies" for BMW). The strong rules are tried on every
+ * text before the weak ones ("conglomerate", "manufacturer", "services"), and among the strong ones the first that
+ * matches wins, so the narrower come first ("car rental" is transport, not vehicles; "financial services" is finance).
  */
 const SECTOR_RULES = [
-  ['health', /pharma|biotech|health ?care|medical|medicine|hospital|\bdrugs?\b|life science|diagnostic|vaccine|clinic|dental|optic/],
-  ['finance', /\bbank|financ|insur|reinsur|invest|asset management|stock exchange|securities|credit|payment|fintech|private equity|venture capital|brokerage|mortgage|fund manage|wealth management|money transfer|sovereign wealth/],
-  ['vehicles', /automo|automobile|\bcars?\b|vehicle|motorcycle|\btrucks?\b|aerospace|aircraft|helicopter|spacecraft|rocket|\btyres?\b|\btires?\b|shipbuild|shipyard|locomotive|rolling stock|bicycle|\bauto parts|motor company/],
-  ['transport', /airline|airport|railway|railroad|rail transport|\brail\b|shipping|logistic|transport|courier|parcel|delivery|freight|\bport\b|ports|\bbus\b|coach|trucking|travel|tourism|cruise|postal|\bpost\b|maritime|ferry|taxi|ride-?hailing|car rental|toll road|metro|subway/],
-  ['energy', /\boil\b|petroleum|natural gas|\bgas\b|energy|electric utility|electricity|electric power|power generation|power station|power company|mining|\bmines?\b|\bminer\b|\bcoal\b|nuclear|renewable|solar|wind power|wind turbine|hydroelectric|utilit|gold|copper|uranium|iron ore|diamond|lithium|nickel|aluminium|aluminum|refin/],
-  ['media', /media|publish|\bfilm|movie|cinema|television|\btv\b|broadcast|\bmusic|record label|entertainment|newspaper|news agency|\bnews\b|advertis|animation|video game|game developer|game publisher|gaming|gambling|casino|lottery|betting|anime|\bmanga|comics|book|radio|streaming/],
-  ['tech', /software|technolog|internet|telecom|telephon|computer|semiconductor|electronic|information technology|\bit services|it service|mobile|smartphone|e-?commerce|online|\bweb|digital|cloud|artificial intelligence|cybersecurity|data processing|search engine|social network|wireless|cable|satellite|microchip|integrated circuit|robotics/],
-  ['food', /\bfood|beverage|drink|brew|\bbeers?\b|\bwine|winery|distill|spirits|whisk|vodka|tequila|\brum\b|dairy|\bmilk|bakery|bread|confection|chocolate|candy|sweets|snack|coffee|\btea\b|restaurant|fast[ -]food|catering|tobacco|cigar|agricultur|agribusiness|\bmeat|poultry|seafood|soft drink|bottled water|\bsugar|fishing|\bfarm|\bgrain|flour|\brice\b|fruit|juice|cereal|ice cream|cocoa|palm oil|livestock|fertili[sz]/],
-  ['consumer', /retail|supermarket|hypermarket|department store|convenience store|grocery|clothing|clothes|fashion|apparel|garment|footwear|shoe|cosmetic|beauty|perfume|fragrance|luxury|jewel|\btoys?\b|furniture|household|consumer goods|consumer products|personal care|sporting goods|sportswear|\bwatch|\bshops?\b|stores?\b|chain store|home appliance|appliance|wholesal|mail order|duty[ -]free|eyewear|hygiene|detergent|cleaning products/],
-  ['industry', /manufactur|industr|construction|engineering|chemical|\bsteel|\bmetal|machinery|machine tool|conglomerate|cement|concrete|building materials|materials|\bpaper|pulp|packaging|textile|defen[cs]e|\barms\b|weapon|firearm|ammunition|real estate|property|propert|\bglass|plastic|rubber|electrical equipment|equipment|tools|instrument|forestry|timber|lumber|infrastructure|developer|housing|heavy|shipbuild|printing/],
-  ['services', /consult|accounting|account|professional services|law firm|\blegal|staffing|recruit|employment agency|outsourc|security service|private security|business services|audit|marketing|market research|rating agency|credit rating|human resources|facility management|cleaning services|waste management|waste|recycling|water supply|education|training|certification|inspection|testing|holding|service/],
+  ['industry', /agricultural machinery|farm machinery|tractor|chainsaw|packaging|power tools?|industrial gas/],
+  ['transport', /car rental|car hire|car sharing|ride-?hailing|airline|air transport|aviation|\bairports?\b|railway|railroad|rail transport|\brail\b|shipping|logistic|transport|courier|parcel|delivery|freight|\bports?\b|port operator|\bbus\b|trucking|travel|touris|cruise|postal|maritime|ferry|ferries|\btaxi|toll road|hotel|hospitality|\bresorts?\b|flag carrier|carrier airline/],
+  ['health', /pharma|biotech|health ?care|medical|medicine|\bhospitals?\b|\bdrugs?\b|drugstore|life science|diagnostic|vaccine|clinic|dental|healthcare/],
+  ['finance', /\bbank|financ|insur|reinsur|invest|asset management|stock exchange|futures exchange|exchange operator|bourse|securities|\bcredit|payment|fintech|crypto|private equity|venture capital|brokerage|mortgage|\bfunds?\b|wealth management|money transfer/],
+  ['vehicles', /automo|automobile|automaker|\bcars?\b|vehicle|motorcycle|\btrucks?\b|aerospace|aircraft|helicopter|spacecraft|spaceflight|\brockets?\b|\btyres?\b|\btires?\b|shipbuild|shipyard|locomotive|rolling stock|bicycle|auto parts|motor company|car brand|car maker|\bmotors?\b/],
+  ['energy', /\boil\b|petroleum|natural gas|\bgas\b|energy|electric utility|electricity|electric power|power generation|power station|power company|transmission system|mining|\bmines?\b|\bminer\b|\bcoal\b|nuclear|renewable|solar|wind power|wind turbine|hydroelectric|\butilit(?:y|ies)\b|\bgold\b|copper|uranium|iron ore|diamond|lithium|nickel|alumin(?:i)?um|refiner/],
+  ['media', /media|publish|\bfilms?\b|film studio|movie|cinema|television|\btv\b|broadcast|\bmusic\b|record label|record company|entertainment|newspaper|news agency|\bnews\b|advertis|animation|video game|game developer|game publisher|gaming|gambling|casino|lottery|betting|\banime|\bmanga|comics|\bbooks?\b|\bradio\b|streaming|talent agency|\bpress\b|magazine|motion picture|theme park|amusement park|marine (?:mammal )?park|circus|wrestling|\bsports? (?:company|group|programming|network|channel|entertainment)/],
+  ['tech', /software|technolog|internet|telecom|telephon|computer|semiconductor|electronic|information technology|\bit services|it service|\bmobile|smartphone|e-?commerce|online|\bweb\b|website|digital|cloud|artificial intelligence|cybersecurity|data processing|search engine|social network|wireless|satellite|microchip|integrated circuit|robotics|\bapps?\b/],
+  ['food', /\bfoods?\b|beverage|drinks?\b|\bbrew|\bbeers?\b|\bwine|winery|distill|spirits|whisk|vodka|tequila|\brum\b|dairy|\bmilk|bakery|\bbread|confection|chocolat|candy|sweets|snack|coffee|\btea\b|restaurant|fast[ -]food|catering|tobacco|cigar|agricultur|agribusiness|\bmeat|poultry|seafood|soft drink|bottled water|\bsugar|fishing|\bfarm|\bgrain|flour|\brice\b|\bfruit|juice|cereal|ice cream|cocoa|palm oil|livestock|fertili[sz]|liqueur|liquor|cider|\bsake\b|soju|mezcal|\bgin\b|champagne|bottler/],
+  ['consumer', /retail|supermarket|hypermarket|department store|convenience store|grocery|clothing|clothes|fashion|apparel|garment|footwear|\bshoes?\b|sportswear|sporting goods|sports equipment|cosmetic|beauty|perfume|fragrance|luxury|jewel|\btoys?\b|furniture|household|consumer goods|consumer products|personal care|\bwatch(?:es|maker)?\b|\bshops?\b|\bstores?\b|chain store|home appliance|appliance|wholesal|mail order|duty[ -]free|eyewear|hygiene|detergent|musical instrument|guitar|piano|athletic|sports industry|multi-level marketing|direct selling|mouthwash|toothpaste|\bsoap|razor|\blocks?\b|bookstore|bookshop/],
+  ['industry', /construction|chemical|\bsteel|\bmetals?\b|metallurg|machinery|machine tool|cement|concrete|building materials|\bmaterials\b|\bpaper\b|\bpulp\b|packaging|textile|defen[cs]e|\barms\b|weapon|firearm|ammunition|military|real estate|property|properties|\bglass\b|plastic|rubber|electrical equipment|\bequipment\b|\btools?\b|instrument|optic|camera|forestry|timber|lumber|infrastructure|housing|shipbuilding|printing|architect|space industry|elevator/],
+  ['services', /consult|accounting|professional services|law firm|\blegal\b|staffing|recruit|employment agency|outsourc|security services|private security|security company|business services|\baudit|marketing|market research|rating agency|credit rating|human resources|facility management|cleaning services|waste management|\bwaste\b|recycling|water supply|education|training|certification|inspection|analytics/],
+  ['industry', /conglomerate|chaebol|keiretsu|zaibatsu/],
+];
+const WEAK_RULES = [
+  ['industry', /conglomerate|manufactur|industr|engineering|keiretsu|chaebol|\bmaker\b|producer|factory/],
+  ['services', /holding|service|head offices|management|agency/],
 ];
 const sectorFrom = (texts) => {
-  for (const t of texts) {
-    if (!t) continue;
-    const s = t.toLowerCase();
-    for (const [k, re] of SECTOR_RULES) if (re.test(s)) return k;
-  }
+  const ts = texts.filter(Boolean).map((t) => t.toLowerCase().replace(/social media/g, 'social network'));
+  for (const rules of [SECTOR_RULES, WEAK_RULES]) for (const t of ts) for (const [k, re] of rules) if (re.test(t)) return k;
   return 'other';
 };
+/** Kinds of thing (P31) on the list that are not companies, whatever else Wikidata says they are. */
+const NOT_KINDS = new Set(['Q484652', 'Q15925165', 'Q1345691', 'Q5266746', 'Q4086495', 'Q31728', 'Q47728', 'Q1047437', 'Q17004679', 'Q245065', 'Q3918', 'Q1664720']);
+/** Descriptions that say it is not a company (when nothing else in them says it is one). */
+const NOT_DESC = /\b(?:cultural institution|federation representing|building or structure|(?:service|website|software|app) (?:developed|operated|run|owned) by|university|college|school|theatre|theater|national committee|ministry|government agency|united nations|intergovernmental|international organi[sz]ation|non-?profit|charity|charitable|foundation|trade union|labor union|museum|library|festival|sports club|football club|fitness|religious|church|military unit|police|incubator|accelerator|think tank|research institute|learned society|association)\b/;
+/** Names and descriptions that say it is not a company, whatever else they say: crime, politics, the stage. */
+const NEVER = /\bcartels?\b|cártel|drug traffick|narcotr|criminal|\bmafia\b|terroris|^politics of|(?:democratic|republican|socialist|communist|labour|labor|political) party|\bballet\b|\bopera\b|orchestra|\bchoir\b|dance company/i;
+const IS_COMPANY = /compan|corporat|manufactur|\bfirm\b|\bbank|airline|enterprise|business|publish|\bbrand|\bmaker|producer|retailer|operator|conglomerate|\bgroup\b|\bchain\b|studio|\blabel\b|carrier|provider|developer|\bstate corporation|\bplc\b|\bltd\b|\binc\b/;
 
 /** The year it was founded: the earliest statement; known to the year (precision 9) or only to its decade or century. */
 const NOW = new Date().getUTCFullYear();
@@ -337,15 +385,20 @@ export async function build() {
 
   const kindWords = (c) => c.kinds.map((k) => raw.kindNames[k]).filter(Boolean);
   const kindUp = (c) => new Set(c.kinds.flatMap((k) => (raw.kindUp[k] ?? []).map((u) => OWN_KINDS[u])));
-  const stateOwner = (o) => (raw.ownerKinds[o] ?? []).some((t) => (raw.ownerKindUp[t] ?? []).length);
+  const stateOwner = (o) => !NOT_OWNERS.has(o) && ((raw.ownerKinds[o] ?? []).some((t) => (raw.ownerKindUp[t] ?? []).length) || STATE_NAME.test(raw.owners[o]?.name?.en ?? ''));
   const areaIs = (a) => new Set((raw.areaKinds[a] ?? []).flatMap((t) => (raw.areaKindUp[t] ?? []).map((u) => AREA_KINDS[u])));
 
   // ---- Each company, in the words the app reads.
+  // Shares 0–1, each owner once.
+  for (const c of raw.companies) { const seen = new Set(); c.owners = c.owners.map(([o, sh]) => [o, shareOf(sh)]).filter(([o]) => !seen.has(o) && seen.add(o)); }
   const rows = new Map();
   for (const c of raw.companies) {
     // Its country: its headquarters' when that is one of its countries (or its only one), else its first.
     const hqs = c.hq.map((h) => ({ h, ...raw.places[h] })).filter((p) => p.at);
-    let country = c.countries.find((k) => hqs.some((p) => p.country === k)) ?? (c.countries.length === 1 ? c.countries[0] : null);
+    // (Wikidata gives Tesla Israel alone, its headquarters in Austin: the headquarters' country wins when its
+    // countries don't include it and its headquarters agree on one.)
+    const hqCountries = [...new Set(hqs.map((p) => p.country).filter(Boolean))];
+    let country = c.countries.find((k) => hqs.some((p) => p.country === k)) ?? (hqCountries.length === 1 ? hqCountries[0] : null) ?? (c.countries.length === 1 ? c.countries[0] : null);
     if (!country) country = hqs.map((p) => inside(p.at)).find((k) => k && c.countries.includes(k)) ?? [...c.countries].sort()[0];
     // Its place: its headquarters' town in that country, else its own point there (a factory, a seat), else the capital.
     let place = null;
@@ -365,12 +418,12 @@ export async function build() {
     const name = nameOf(c.name);
     if (!name[0] || /^Q\d+$/.test(name[0])) continue;
     const desc = [c.desc.en || c.desc.mul || '', c.desc.es || ''];
-    const inds = c.industry.map((i) => ({ i, name: nameOf(raw.industries[i]?.name), up: (raw.industryUp[i] ?? []).map((u) => raw.industryUpNames[u]).filter(Boolean) }));
-    // The industry named on the card: the one its sector was read from, else its first.
-    let sector = 'other', industry = inds[0] ?? null;
-    for (const x of inds) { const s = sectorFrom([x.name[0]]); if (s !== 'other') { sector = s; industry = x; break; } }
-    if (sector === 'other') for (const x of inds) { const s = sectorFrom(x.up); if (s !== 'other') { sector = s; industry = x; break; } }
-    if (sector === 'other') sector = sectorFrom([...kindWords(c), desc[0]]);
+    if (c.kinds.some((k) => NOT_KINDS.has(k)) || NEVER.test(`${name[0]} | ${desc[0]}`) || (NOT_DESC.test(desc[0].toLowerCase()) && !IS_COMPANY.test(desc[0].toLowerCase()))) continue;
+    const inds = c.industry.map((i) => ({ i, name: nameOf(raw.industries[i]?.name), up: (raw.industryUp[i] ?? []).filter((u) => u !== i).map((u) => raw.industryUpNames[u]).filter(Boolean) }));
+    const sector = sectorFrom([desc[0], ...kindWords(c), ...inds.map((x) => x.name[0]), ...inds.flatMap((x) => x.up), name[0]]);
+    // The industry named on the card: the first that says the same sector, else none (Wikidata's "International
+    // Standard Industrial Classification" under Microsoft says nothing).
+    const industry = inds.find((x) => sectorFrom([x.name[0]]) === sector) ?? null;
     rows.set(c.id, { c, country, place, founded, approx, name, desc, sector, industry: industry ? industry.name : ['', ''] });
   }
 
@@ -381,10 +434,14 @@ export async function build() {
     const ks = kindUp(c);
     const stateShare = c.owners.filter(([o]) => stateOwner(o));
     const listed = c.listed.length > 0;
-    const stateHeld = ks.has('state') || stateShare.some(([, s]) => s != null && s >= 0.5) || (!listed && stateShare.some(([, s]) => s == null));
+    const said = `${r.desc[0]} ${r.desc[1]}`.toLowerCase();
+    const stateHeld = ks.has('state') || stateShare.some(([, s]) => s != null && s >= 0.5) || (!listed && stateShare.some(([, s]) => s == null)) || (STATE_DESC.test(said) && !WAS_STATE.test(said));
     r.parent = parentOf(c);
-    r.listed = listed || ks.has('listed');
-    r.own = stateHeld ? 's' : r.listed ? 'l' : ks.has('coop') ? 'c' : r.parent || c.parents.length || ks.has('subsidiary') ? 'g' : 'p';
+    // Wikidata calls many a subsidiary a "public company" (a company limited by shares): that says it is listed only
+    // when nothing owns it.
+    r.listed = listed || (ks.has('listed') && !r.parent && !c.parents.length && !ks.has('subsidiary'));
+    const coop = ks.has('coop') || COOP.test(`${kindWords(c).join(' ')} ${r.desc[0]} ${r.desc[1]}`.toLowerCase());
+    r.own = stateHeld ? 's' : coop ? 'c' : r.listed ? 'l' : r.parent || c.parents.length || ks.has('subsidiary') ? 'g' : 'p';
   }
   // What a state's company owns is the state's too.
   for (let changed = true; changed;) {
@@ -394,13 +451,13 @@ export async function build() {
 
   // ---- How far it reaches: an estimate from where it works (P2541), where its subsidiaries are, what it is, and how
   // many Wikipedias write about it.
-  const MULTI = /multinational|transnational|global|worldwide|international/;
+  const MULTI = /multinational|transnational|global|worldwide|international|multinacional|transnacional|mundial|internacional/;
   const LOCAL = /\blocal\b|regional (?:bank|airline|company|carrier|newspaper|utility)|municipal|city-owned|savings bank|cooperative bank|credit union|\bcounty\b|provincial|state-owned .* of the state of/;
   for (const r of rows.values()) {
     const { c, country } = r;
     const areas = c.area.map((a) => ({ a, is: areaIs(a), in: raw.areaCountries[a] ?? [] }));
     const abroad = new Set([...c.subs[1], ...areas.flatMap((x) => (x.is.has('country') ? [x.a] : x.in))].map((k) => BY_WD.get(k) ?? k).filter((k) => k !== country && META[k]));
-    const words = `${kindWords(c).join(' ')} ${r.desc[0]}`.toLowerCase();
+    const words = `${kindWords(c).join(' ')} ${r.desc[0]} ${r.desc[1]}`.toLowerCase();
     const world = areas.some((x) => x.is.has('world'));
     const multi = kindUp(c).has('multinational') || MULTI.test(words);
     let reach;
@@ -429,7 +486,7 @@ export async function build() {
   const rowOf = (r, t) => {
     const { c } = r;
     // Other owners: those of P127 besides the company above it, and a parent company that is not in the lists.
-    const owners = c.owners.filter(([o]) => o !== r.parent && o !== c.id).map(([o, s]) => ownerRow(o, s));
+    const owners = c.owners.filter(([o, s]) => o !== r.parent && o !== c.id && !NOT_OWNERS.has(o) && (s == null || s >= 0.05)).map(([o, s]) => ownerRow(o, s));
     if (!r.parent) for (const p of c.parents) if (!c.owners.some(([o]) => o === p)) owners.unshift(ownerRow(p, null));
     const os = owners.filter(Boolean).slice(0, 3);
     const what = r.desc[0].length > 90 ? '' : r.desc[0], whatEs = r.desc[1].length > 90 ? '' : r.desc[1];
@@ -456,13 +513,14 @@ const KNOWN = [
   // [Wikidata id, what, test]
   ['Q53268', 'Toyota: Japanese, 1937, vehicles, worldwide', (r) => r[7] === 'JPN' && r[8] === 1937 && SECTORS[r[10]] === 'vehicles' && r[12] === 'g'],
   ['Q160746', 'Nestlé: Swiss, food, listed', (r) => r[7] === 'CHE' && SECTORS[r[10]] === 'food' && r[11] === 'l'],
-  ['Q1061198', 'Pemex: Mexican, state-owned, energy', (r) => r[7] === 'MEX' && r[11] === 's' && SECTORS[r[10]] === 'energy'],
-  ['Q209089', 'Saudi Aramco: Saudi, state-owned', (r) => r[7] === 'SAU' && r[11] === 's'],
-  ['Q209330', 'Instagram: tech, part of Meta Platforms', (r) => r[13] === 'Q380' && SECTORS[r[10]] === 'tech'],
-  ['Q188217', 'SEAT: Spanish', (r) => r[7] === 'ESP'],
-  ['Q1546196', 'Grupo Bimbo: Mexican, food', (r) => r[7] === 'MEX' && SECTORS[r[10]] === 'food'],
-  ['Q319845', 'Banco Santander: Spanish, finance, listed', (r) => r[7] === 'ESP' && SECTORS[r[10]] === 'finance' && r[11] === 'l'],
-  ['Q1352543', 'Mondragon Corporation: Spanish, a co-operative', (r) => r[7] === 'ESP' && r[11] === 'c'],
+  ['Q871308', 'Pemex: Mexican, state-owned, energy', (r) => r[7] === 'MEX' && r[11] === 's' && SECTORS[r[10]] === 'energy'],
+  ['Q679322', 'Saudi Aramco: Saudi, state-owned, energy', (r) => r[7] === 'SAU' && r[11] === 's' && SECTORS[r[10]] === 'energy'],
+  ['Q380', 'Meta Platforms: American, tech, worldwide', (r) => r[7] === 'USA' && SECTORS[r[10]] === 'tech' && r[12] === 'g'],
+  ['Q188217', 'SEAT: Spanish, in the Volkswagen Group', (r) => r[7] === 'ESP' && r[13] === 'Q156578'],
+  ['Q23317', 'Audi: German, vehicles, in the Volkswagen Group', (r) => r[7] === 'DEU' && SECTORS[r[10]] === 'vehicles' && r[13] === 'Q156578'],
+  ['Q775031', 'Grupo Bimbo: Mexican, food', (r) => r[7] === 'MEX' && SECTORS[r[10]] === 'food'],
+  ['Q6496310', 'Banco Santander: Spanish, finance, listed', (r) => r[7] === 'ESP' && SECTORS[r[10]] === 'finance' && r[11] === 'l'],
+  ['Q163327', 'Mondragon Corporation: Spanish, a co-operative', (r) => r[7] === 'ESP' && r[11] === 'c'],
 ];
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {

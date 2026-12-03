@@ -1,4 +1,4 @@
-// Companies of the world (v0.64.0): where about 14,000 companies are based, from Wikidata (public/data/companies):
+// Companies of the world (v0.64.0): where more than 10,000 companies are based, from Wikidata (public/data/companies):
 // the world's best known first, each country's own after them, in the background. A dot is a town with companies
 // based there, coloured by its best-known company's sector (or who owns it, how far it reaches, when it was founded)
 // and bigger the more companies; a tap lists them. A company's card draws lines to the companies that own it and to
@@ -95,7 +95,7 @@ const allChoice = (en: string, es: string) => ({ value: 'all', label: { en, es }
 export const companiesLayer: LayerDef = {
   id: 'companies', category: 'culture', icon: '🏢', kind: 'overlay', stackOrder: 4,
   name: { en: 'Companies of the world', es: 'Empresas del mundo' },
-  desc: { en: 'Where 14,000 companies are based, the world’s best known and each country’s own: when they were founded, what they do, who owns them (listed, private, state-owned, co-operative) and what they own. Tap a place for its companies.', es: 'Dónde tienen su sede 14 000 empresas, las más conocidas del mundo y las de cada país: cuándo se fundaron, a qué se dedican, de quién son (en bolsa, privadas, estatales, cooperativas) y qué empresas tienen. Toca un lugar para ver sus empresas.' },
+  desc: { en: 'Where more than 10,000 companies are based, the world’s best known and each country’s own: when they were founded, what they do, who owns them (listed, private, state-owned, co-operative) and what they own. Tap a place for its companies.', es: 'Dónde tienen su sede más de 10 000 empresas, las más conocidas del mundo y las de cada país: cuándo se fundaron, a qué se dedican, de quién son (en bolsa, privadas, estatales, cooperativas) y qué empresas tienen. Toca un lugar para ver sus empresas.' },
   keywords: 'company companies business brand corporation firm headquarters founded owner subsidiary parent listed stock state owned private multinational empresa empresas negocio marca corporacion sede fundada dueño filial matriz bolsa estatal privada multinacional',
   credit: 'Wikidata (CC0)',
   options: [
