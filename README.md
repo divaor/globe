@@ -275,10 +275,11 @@ A backup made as Atlas Globe still opens.
     how many). A menu's only pack starts open; with several, each starts folded (in Master, the one of the deck being
     played starts open). Opened or folded, a heading stays so on the device; a filter search opens the packs it finds
     something in.
-- **Companies of the world (v0.64.0, Map → Filters → Culture):** where 10,955 companies of 203 countries are based,
-  from Wikidata: the world's best known (4,648, loaded first) and each country's own (6,307, in the background). A dot
-  is a town, in the colour of its best-known company's sector, bigger for more companies; colour by sector, by who owns
-  it, by how far it reaches or by when it was founded, and show only one sector, one kind of owner or one reach.
+- **Companies of the world (v0.64.0, v0.64.1, Map → Filters → Culture):** where 11,358 companies of 204 countries are
+  based, from Wikidata: the world's best known (4,880, loaded first) and each country's own (6,478, in the
+  background). A dot is a town, in the colour of its best-known company's sector, bigger for more companies; colour by
+  sector, by who owns it, by how far it reaches or by when it was founded, and show only one sector, one kind of owner
+  or one reach.
   - **Who owns it:** listed on a stock exchange, privately held, state-owned (Pemex, Saudi Aramco, Equinor),
     co-operative or mutual (Crédit Agricole, Migros, Mondragon), or part of a group (SEAT in the Volkswagen Group).
   - **How far it reaches** (an estimate from where it works and where its subsidiaries are): worldwide, international,
@@ -1207,9 +1208,11 @@ people known for a crime are left out. Portraits are read live from Wikidata and
 **Companies of the world** (`scripts/data/companies/build-companies.mjs` builds `public/data/companies/`; how each
 company is chosen, placed and sorted into a sector, an owner and a reach is in `scripts/data/companies/README.md`):
 businesses on Wikidata (CC0, through the QLever SPARQL service of the University of Freiburg) that still exist, with
-a country of today, and not schools, places, agencies, brands alone or a company's services. In `companies.json`,
-those with articles in 16 Wikipedias or more and every company above them in a chain of owners; in `more.json`, loaded
-after it, each country's own best known down to 4 Wikipedias, up to a share scaled to the size of its economy. No logos.
+a country of today (or, with none, their headquarters', their country of origin or the one they were founded in:
+IKEA), and not schools, places, agencies, brands alone or a company's services (Gmail, Facebook, Redmi); a restaurant
+or store chain counts as a business. In `companies.json`, those with articles in 16 Wikipedias or more and every
+company above them in a chain of owners; in `more.json`, loaded after it, each country's own best known down to 4
+Wikipedias, up to a share scaled to the size of its economy. No logos.
 
 **Wild world** (`scripts/data/wild/`: `fetch-wild.mjs` asks once and keeps the answers in `.cache/wild`;
 `build-wild.mjs` builds `public/data/wild/` with no network). The animals: species on Wikidata (CC0, through QLever)
