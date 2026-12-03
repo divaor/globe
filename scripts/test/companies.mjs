@@ -97,6 +97,10 @@ if (fs.existsSync(path.join(ROOT, OUT))) {
   const famous = { Q38076: "McDonald's", Q483551: 'Walmart', Q3884: 'Amazon', Q95: 'Google', Q312: 'Apple', Q2283: 'Microsoft', Q20718: 'Samsung Electronics', Q478214: 'Tesla', Q3295867: 'The Coca-Cola Company', Q54078: 'IKEA', Q191615: 'Pizza Hut', Q509349: 'Decathlon', Q37158: 'Starbucks', Q177054: 'Burger King' };
   const missing = Object.entries(famous).filter(([q]) => !r.byId.has(q)).map(([, n]) => n);
   check(!missing.length, `the world's best known are in: ${Object.values(famous).join(', ')}${missing.length ? ` (missing: ${missing.join(', ')})` : ''}`);
+  // Services of a company, and brands with no country of their own, are not companies.
+  const not = { Q9366: 'Gmail', Q866: 'YouTube', Q355: 'Facebook', Q79576: 'Google Play', Q150248: 'Metacritic', Q15954223: 'Redmi' };
+  const wrong = Object.entries(not).filter(([q]) => r.byId.has(q)).map(([, n]) => n);
+  check(!wrong.length, `services and brands alone are not: ${Object.values(not).join(', ')}${wrong.length ? ` (in: ${wrong.join(', ')})` : ''}`);
   const byOwn = (o) => r.companies.filter((c) => c.own === o).length;
   // Co-operatives are few among the best-known companies (Crédit Agricole, Rabobank, Migros, Arla, Fonterra, Mondragon…).
   check(['listed', 'private', 'state', 'coop', 'group'].every((o) => byOwn(o) > (o === 'coop' ? 25 : 50)), `every kind of owner: ${['listed', 'private', 'state', 'coop', 'group'].map((o) => `${o} ${byOwn(o)}`).join(', ')}`);

@@ -14,10 +14,9 @@ network). The answers are cached by the list of companies they were asked for: a
 
 ## Which companies
 
-- **A business that still exists:** an item that is a business (P31/P279\* Q4830453) with no dissolution date
-  (P576), a country that is one of today's (P17; for one with no country of its own, see below), and articles in 4
-  Wikipedias or more (54,809 candidates; 29,765 with
-  one of today's countries).
+- **A business that still exists:** an item that is a business (P31/P279\* Q4830453) with no dissolution date (P576),
+  a country that is one of today's (P17; for one with no country of its own, see below), and articles in 4 Wikipedias
+  or more (57,815 candidates; 33,385 with one of today's countries).
 - **Not a company:** an item that is also a school, a place, a club, an event, a ship, a government agency, an
   international organisation or a criminal group is left out (`ALWAYS`), and so is a brand alone: a brand, a
   trademark or an imprint is not a kind of business. A restaurant or store chain is, though Wikidata files it under
@@ -27,13 +26,13 @@ network). The answers are cached by the list of companies they were asked for: a
   in; Gmail, YouTube and Google Maps (services of a company) are not. Descriptions that say what it is not
   (`NOT_DESC`: university, museum, "building or structure", "service developed by"…, unless they also say company,
   bank, airline…) and names or descriptions of crime, political parties and the stage (`NEVER`) are left out too.
-- **`companies.json`, loaded first:** the world's best known, 4,707 with articles in 16 Wikipedias or more (the floor
+- **`companies.json`, loaded first:** the world's best known, 4,724 with articles in 16 Wikipedias or more (the floor
   is picked to keep the list near 5,000), and every company above them in a chain of owners (P749 parent
-  organization), however well known: 4,648 in all.
+  organization), however well known, less those that are not companies: 4,901 in all.
 - **`more.json`, loaded after it:** each country's own best known below that, down to 4 Wikipedias, up to a share
   scaled to the size of its economy (12 companies and 2.5 more for each square root of a billion dollars of GDP, up
-  to 400: the United States 378, Mexico 102, Iceland 25), with their owners too: 6,307 in all. 10,955 companies of 203
-  countries; in both files, the United States 1,573, Japan 629, Spain 186, Mexico 106, Nigeria 69, Iceland 28.
+  to 400: the United States 378, Mexico 102, Iceland 25), with their owners too: 6,481 in all. 11,382 companies of 204
+  countries; in both files, the United States 1,645, Japan 636, Spain 191, Mexico 113, Nigeria 69, Iceland 31.
 
 ## Where it is based
 
@@ -42,11 +41,15 @@ network). The answers are cached by the list of companies they were asked for: a
   its only country; else the country its headquarters' point falls in.
 - **With no country of its own** (no P17): its headquarters' country; else its country of origin (P495); else the
   country of the place it was founded in (P740). Wikidata gives IKEA no country and no headquarters, only Sweden as
-  its country of origin; Pizza Hut only Wichita, where it was founded.
+  its country of origin; Pizza Hut only Wichita, where it was founded. Wikidata leaves out the country of a service, a
+  publication or a brand far more often than a company's, so one with no country of its own is left out when it is
+  also a website, an online service, a channel, a periodical or a charity (`NO_COUNTRY_NOT`: Facebook, Telegram,
+  Google Play, Metacritic), or a brand that says only that it is a business (Redmi, Durex, Axe). A chain says what
+  kind of business it is (IKEA is a furniture store chain) and stays.
 - **Its place:** its headquarters' town in that country, with its coordinates or those of the place it lies in (P131,
   up to three steps up); else its own point (P625), snapped to the nearest town of the app's cities within 30 km;
-  else its country's capital, named after the country ("Japan: companies whose town Wikidata does not give"). 10,193
-  of the 10,955 have their own town.
+  else its country's capital, named after the country ("Japan: companies whose town Wikidata does not give"). 10,623
+  of the 11,382 have their own town.
 
 ## What it does: the sector
 
@@ -68,7 +71,7 @@ In this order (`own`):
    "empresa estatal") and not that it was privatised. What a state-owned company owns is the state's too.
 2. **Co-operative or mutual:** its kind, or its description (co-operative, mutual, credit union, building society,
    Raiffeisen, Genossenschaft…): Crédit Agricole, Rabobank, Migros, Arla, Fonterra, Mondragon. They are few among the
-   best known (31).
+   best known (35).
 3. **Listed:** on a stock exchange now (P414 with no end date); or a "public company" (P31 Q891723) that nothing owns
    (Wikidata calls many a subsidiary a public company: SEAT is part of a group, not listed).
 4. **Part of a group:** another company owns it (P749, or a subsidiary kind).
@@ -92,7 +95,9 @@ what it is ("multinational", "multinacional", "local", "regional bank"…) and h
   it works in is within its country.
 - **National:** the rest.
 
-In all: worldwide 331, international 873, regional 1,344, national 8,282, local 125.
+In all: worldwide 355, international 947, regional 1,377, national 8,583, local 120.
+
+Ownership in all: listed 2,594, privately held 5,603, state-owned 925, co-operative or mutual 35, part of a group 2,225.
 
 ## The files
 
@@ -105,10 +110,11 @@ be owned by companies of either.
 `--check` (in `npm run check:data`) fails when the files are not what the snapshot builds, or when one of a few
 well-known companies is missing or wrong (Toyota: Japanese, 1937, vehicles, worldwide; Nestlé; Pemex and Saudi Aramco,
 state-owned; Meta Platforms; SEAT and Audi in the Volkswagen Group; Grupo Bimbo; Banco Santander; Mondragon, a
-co-operative). `scripts/test/companies.mjs` checks the joins and the three quizzes on a small made-up world, then the
-real data: the same companies, the world's best known (McDonald's, Walmart, Amazon, Google, Apple, Microsoft, Samsung
-Electronics, Tesla, The Coca-Cola Company), every kind of owner and reach, few without a sector, and ten questions for
-each quiz from the first file.
+co-operative; IKEA, Swedish, which Wikidata gives no country; Carrefour, French, which it gives France and Belgium).
+`scripts/test/companies.mjs` checks the joins and the three quizzes on a small made-up world, then the real data: the
+same companies, the world's best known (McDonald's, Walmart, Amazon, Google, Apple, Microsoft, Samsung Electronics,
+Tesla, The Coca-Cola Company, and the chains: IKEA, Pizza Hut, Starbucks, Burger King, Decathlon), every kind of owner
+and reach, few without a sector, and ten questions for each quiz from the first file.
 
 ## No logos
 

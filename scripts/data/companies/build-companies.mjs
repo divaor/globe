@@ -11,7 +11,8 @@
 // of today's (P17; with none, their headquarters', their country of origin or the one they were founded in), and
 // articles in FLOOR Wikipedias or more; not schools, places, clubs, events, ships, agencies of a government or
 // criminal groups (ALWAYS), nor brands alone (a brand is not a business; a restaurant or store chain is); a building, a
-// website, a shop or a charity only when Wikidata also says what kind of business it is (isCompany).
+// website, a shop or a charity only when Wikidata also says what kind of business it is (isCompany); with no country
+// of its own, not a website, a channel or a periodical at all, nor a brand that is only "a business" (NO_COUNTRY_NOT).
 // companies.json, loaded first: the world's best known (articles in MIN Wikipedias or more, picked to keep the list
 // near TARGET), and every company above them in a chain of owners (P749 parent organization).
 // more.json, loaded after it: each country's own best known below the world's list, down to FLOOR Wikipedias and up to
@@ -60,6 +61,14 @@ const HARD = {
 const ALWAYS = new Set(['Q2385804', 'Q7075', 'Q33506', 'Q486972', 'Q56061', 'Q327333', 'Q31855', 'Q11446', 'Q623109', 'Q847017', 'Q12973014', 'Q955824',
   'Q66344', 'Q30941437', 'Q1656682', 'Q16510064', 'Q17149090', 'Q21234891', 'Q11812394', 'Q742421', 'Q20819922', 'Q3982337', 'Q829080', 'Q1328899', 'Q7278',
   'Q105758271', 'Q18536800']);
+/**
+ * With no country of its own: Wikidata leaves out the country of a service, a publication or a brand far more often
+ * than a company's, so an item with none that is also one of these is left out, whatever kind of business it says it
+ * is (Facebook, Telegram, Google Play, Metacritic; Vice, the magazine).
+ */
+const NO_COUNTRY_NOT = new Set(['Q35127', 'Q19967801', 'Q1616075', 'Q14350', 'Q2001305', 'Q11032', 'Q41298', 'Q1002697', 'Q163740']);
+/** Brands, trademarks and imprints. */
+const BRAND = { Q431289: 'brand', Q167270: 'trademark', Q2608849: 'imprint' };
 /** Kinds that say only that it is a business (or an organisation), not what kind. */
 const GENERIC = new Set(['Q4830453', 'Q6881511', 'Q783794', 'Q43229', 'Q167037']);
 
@@ -123,6 +132,8 @@ async function fetchAll() {
   const allKinds = [...new Set([...kinds.values()].flat())].filter(Boolean);
   const bizKinds = new Set((await askMany('biz-kinds', 't', allKinds, '?t', '?t wdt:P279* wd:Q4830453 .')).map((b) => qidOf(val(b, 't'))));
   const hardOf = new Map();
+  const brandKinds = new Set((await ask(CACHE, 'brand-kinds', `SELECT DISTINCT ?t WHERE { VALUES ?r { ${Object.keys(BRAND).map((q) => `wd:${q}`).join(' ')} } ?t wdt:P279* ?r . }`)).map((b) => qidOf(val(b, 't'))));
+  const noCountry = new Set(without);
   for (const b of await askMany(`hard-kinds-${tag(Object.keys(HARD))}`, 't', allKinds, '?t ?r', `?t wdt:P279* ?r . VALUES ?r { ${Object.keys(HARD).map((x) => `wd:${x}`).join(' ')} }`, 1000)) push(hardOf, qidOf(val(b, 't')), qidOf(val(b, 'r')));
   /**
    * A company: a business, and not a brand alone. Something that is also a school, a town, a club, an agency, a
@@ -140,6 +151,10 @@ async function fetchAll() {
     // Hut, Starbucks). A brand alone, whose kinds are brands and not businesses, is not.
     const biz = ks.filter((k) => bizKinds.has(k));
     if (!biz.length) return false;
+    // With no country of its own, not a service or a publication (Facebook, Google Play), nor a brand that says only
+    // that it is a business (Redmi, Durex, Axe): a chain says what kind (IKEA, a furniture store chain).
+    if (noCountry.has(q) && (roots.some((r) => NO_COUNTRY_NOT.has(r))
+      || (ks.some((k) => brandKinds.has(k) && !bizKinds.has(k)) && biz.every((k) => GENERIC.has(k))))) return false;
     return !roots.length || biz.some((k) => !GENERIC.has(k));
   };
   const ok = ids.filter((q) => ctys.has(q) && isCompany(q));
