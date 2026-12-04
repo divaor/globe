@@ -9066,6 +9066,8 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
 // ice sheets in the legend, the sea 100 m lower in The world then. Life then at 66 million years ago draws its fossil
 // dots, and a tap opens one's card; the deep past's legend offers "What lived then". Volcanoes in 1815 are those
 // erupting then, Tambora among them; World Heritage in 1990 counts that year's list. ✕ comes back to today. In Spanish.
+// v0.66.0: Population's numbers of the date (the world's in the legend, Spain's in a tap, the countries' on the map) and
+// the Filters panel's marks (🕰️ for the filters with data for the date, "Only these").
 {
   const { page, errors, ctx } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&when=1492&c=-4,40,2.2&lang=en');
   const F = (fn, arg) => page.evaluate(fn, arg);
@@ -9102,6 +9104,27 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   const esp = await F(() => window.atlas.app.instance('fact-population').state.cache?.vals?.ESP ?? 0);
   const popChip = (await chips()).find((c) => /Population/.test(c)) ?? '';
   check(/Population · 1492/.test(pop.title) && /HYDE/.test(pop.note) && esp > 4e6 && esp < 12e6 && !/today|not yet/i.test(popChip), `Population in 1492: "${pop.title}", Spain ${Math.round(esp / 1e5) / 10} million; chip "${popChip}"`);
+  const sp2 = await F(() => { const r = window.atlas.app.renderer, p = r.view.project(-4, 40), rect = r.canvasRect(); return p && { x: rect.left + p[0], y: rect.top + p[1] }; });
+  if (sp2) await page.touchscreen.tap(sp2.x, sp2.y);
+  await page.waitForSelector('.country-card:not([hidden])', { timeout: 8000 }).catch(() => {});
+  await wait(500);
+  const popCard = await F(() => document.querySelector('.country-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '');
+  await F(() => window.atlas.shell.card.hide());
+  await wait(800);
+  const popTotal = await F(() => { if (document.querySelector('.legend-body')?.hidden) document.querySelector('.legend-toggle')?.click(); return document.querySelector('.legend .lg-total')?.textContent ?? ''; });
+  const nums = await F(() => window.atlas.app.renderer.labels.drawn.filter((d) => /^\d[\d.,]*\s?[KMk]?$/.test(d.text)).map((d) => d.text));
+  check(/World: about \d+ million/.test(popTotal) && /Castil/.test(popCard) && /People then, within today’s borders about [\d.]+ million/.test(popCard) && nums.length >= 2 && /🕰️/.test(popChip),
+    `Population's numbers in 1492: "${popTotal}"; a tap: ${popCard.slice(0, 140)}; on the map ${nums.slice(0, 6).join(', ')}`);
+  await F(() => window.atlas.shell.openFilters());
+  await wait(800);
+  const fl = await F(() => ({ note: document.querySelector('.then-note')?.textContent ?? '', pop: document.querySelector('.fcard[data-id="fact-population"] .tmark')?.dataset.st, today: document.querySelectorAll('.fcard .tmark[data-st="today"]').length }));
+  await F(() => document.querySelector('.then-note .chip')?.click());
+  await wait(300);
+  const only = await F(() => [...document.querySelectorAll('.fcard')].map((c) => c.querySelector('.tmark')?.dataset.st ?? '-'));
+  await F(() => document.querySelector('.then-note .chip')?.click());
+  await F(() => window.atlas.shell.sheet.close());
+  check(/\d+ filters have data for 1492/.test(fl.note) && fl.pop === 'then' && fl.today > 50 && only.length > 5 && only.every((x) => x === 'then'),
+    `the Filters panel in 1492: "${fl.note}"; Population ${fl.pop}, ${fl.today} marked today; Only these: ${only.length}${only.every((x) => x === 'then') ? '' : ` (${only.join(',')})`}`);
   await F(() => window.atlas.app.deactivate('fact-population'));
   await F(() => window.atlas.app.activate('companies'));
   await setWhen(-500);

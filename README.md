@@ -304,6 +304,13 @@ A backup made as Atlas Globe still opens.
       Hotspots and island chains (the volcanoes built by then), Shipwrecks (those sunk by then) and Drain the oceans
       (the sea level of the date in place of its slider, from 798,000 years ago);
     - the filters whose data has no dates (languages, climate, animals of today…) show today, marked "today".
+  - **Which filters have data for the date, and their numbers (v0.66.0):** at a past date the Filters panel says how
+    many filters have data for it, marks each with 🕰️ and the date (their description becomes what they show then),
+    "today" or "from {the date their data starts}", and "Only these" lists just the ones with data; the chips and the
+    active filters carry the same marks. Population gives its numbers of the date: the world's in its legend ("World:
+    about 500 million" in 1492), each of today's countries' on the map under the names of the time ("6.4M Spain"), in
+    the pointer's label, and in a tap's card ("People then, within today's borders: about 6.4 million", estimates to
+    two figures). A tap's card at a date lists the other filters' values too, those that show today marked "(today)".
 - **Companies of the world (v0.64.0, v0.64.1, Map → Filters → Culture):** where 11,358 companies of 204 countries are
   based, from Wikidata: the world's best known (4,880, loaded first) and each country's own (6,478, in the
   background). A dot is a town, in the colour of its best-known company's sector, bigger for more companies; colour by

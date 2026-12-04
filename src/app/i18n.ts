@@ -636,6 +636,11 @@ export function fmtCompact(v: number): string {
   return new Intl.NumberFormat(locale(), { notation: 'compact', maximumFractionDigits: 1 }).format(v);
 }
 
+/** A big number in words: "6.4 million", "1.2 billion" (v0.66.0). */
+export function fmtCompactLong(v: number): string {
+  return new Intl.NumberFormat(locale(), { notation: 'compact', compactDisplay: 'long', maximumFractionDigits: 1 }).format(v);
+}
+
 export function fmtMoney(v: number): string {
   return new Intl.NumberFormat(locale(), { style: 'currency', currency: 'USD', notation: v >= 1e9 ? 'compact' : 'standard', maximumFractionDigits: v >= 1e9 ? 1 : 0 }).format(v);
 }
