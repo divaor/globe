@@ -1387,7 +1387,7 @@ textarea.trip-input { resize: vertical; }
 .art-journey { margin-top: 10px; }
 .art-journey-title { margin: 6px 2px 6px; font-size: var(--fs-sm); font-weight: 700; }
 .art-journey-steps { list-style: none; margin: 0; padding: 0 0 0 4px; border-left: 2px solid rgba(245,197,66,0.55); }
-.art-journey-step { display: flex; gap: 8px; align-items: flex-start; padding: 4px 6px 5px 6px; margin-left: -1px; border-radius: 8px; font-size: var(--fs-sm); line-height: 1.4; }
+.art-journey-step { display: flex; gap: 8px; align-items: flex-start; padding: 4px 6px 5px 6px; margin-left: -1px; border-radius: var(--r-sm); font-size: var(--fs-sm); line-height: 1.4; }
 .art-journey-step.unsure .art-journey-head { font-style: italic; }
 .art-journey-step.now { background: color-mix(in srgb, var(--accent) 16%, transparent); }
 .art-journey-step[data-what="lost"] .art-journey-icon { filter: grayscale(0.3); }
@@ -1397,7 +1397,7 @@ textarea.trip-input { resize: vertical; }
 .art-journey .linklike, .art-journey-place { background: none; border: 0; padding: 0; margin: 0; color: var(--accent); font: inherit; cursor: pointer; text-align: left; }
 /* A place's works, each a button that opens it with its journey. */
 .art-works-list { display: flex; flex-direction: column; gap: 2px; margin-top: 6px; }
-.art-works-item { display: flex; gap: 8px; align-items: center; min-height: 40px; padding: 4px 6px; border: 0; border-radius: 8px; background: none; color: inherit; font: inherit; text-align: left; }
+.art-works-item { display: flex; gap: 8px; align-items: center; min-height: 40px; padding: 4px 6px; border: 0; border-radius: var(--r-sm); background: none; color: inherit; font: inherit; text-align: left; }
 button.art-works-item { cursor: pointer; }
 button.art-works-item:hover, button.art-works-item:focus-visible { background: color-mix(in srgb, var(--accent) 12%, transparent); }
 .art-works-icon { flex: none; width: 20px; text-align: center; }
