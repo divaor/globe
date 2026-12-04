@@ -1,10 +1,13 @@
 import { politicalColor, continentSwatch } from '../engine/colors';
 import { t, tx, L } from '../app/i18n';
 import { LC } from './context';
-import type { LayerDef } from './types';
+import type { LayerDef, Legend } from './types';
 import { mapView } from '../engine/style';
 
 const ORDER = ['AS', 'AF', 'EU', 'NA', 'SA', 'OC', 'AN'];
+
+/** At a past date the Time machine paints that date's Earth in this filter's place, and says what its colours are. */
+export const politicalThen: { legend: (() => Legend | null) | null } = { legend: null };
 
 /** The default filter: every country its own colour, colour family = continent. */
 export const political: LayerDef = {
@@ -20,12 +23,16 @@ export const political: LayerDef = {
   },
   keywords: 'countries borders nations continents países fronteras naciones continentes',
   credit: 'Natural Earth (public domain)',
+  // At a past date the Time machine draws that date's borders in its place (then/machine.ts).
+  then: { what: { en: 'The borders of the date', es: 'Las fronteras de la fecha' }, from: -123000 },
   countryColor(id, _inst, rc) {
     const m = LC.data.meta[id];
     if (!m) return null;
     return politicalColor(m.ct, m.mc, id, rc.theme.dark);
   },
   legend(_inst, lng) {
+    const then = LC.when() != null ? politicalThen.legend?.() : null;
+    if (then) return then;
     // In the Map and Satellite styles the countries are not coloured: say so, and where the colours are.
     if (mapView.style !== 'atlas') {
       return {

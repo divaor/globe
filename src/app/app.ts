@@ -9,6 +9,7 @@ import { THEMES } from './theme';
 import { detectLang, detectSpanish, setLang, setSpanish, setPseudo, setMessages, setNames, isLang, FILE_LANGS, t, L, type Lang, type Spanish } from './i18n';
 import { loadJSON } from '../data/store';
 import { setLayerContext } from '../layers/context';
+import { toParam, fromParam } from '../then/when';
 import { tiles, prefs as terrainPrefs } from '../engine/tiles';
 import { DETAIL_LAYERS, satellite } from '../layers/imagery';
 import { mapView, styledTheme, MAP_STYLES, type MapStyle } from '../engine/style';
@@ -44,6 +45,8 @@ interface Saved {
   view?: { style?: MapStyle; regions?: boolean; regionNames?: boolean };
   /** Saved by v0.43.2 or later: the names a game left off by mistake have been put back once (see restore()). */
   namesBack?: boolean;
+  /** The Time machine's date (v0.65.0) as in a link ("1492", "-500", "66ma"); none: today. */
+  when?: string;
 }
 
 /** What a game or quiz borrowed from the map (v0.43.2): the names it hid, the filters it put away. */
@@ -81,6 +84,8 @@ export class App {
   private saveTimer = 0;
   /** Modes such as 'timeline' or 'pangea' take over the map; null = normal exploring. */
   mode: string | null = null;
+  /** The Time machine's date (v0.65.0, then/when.ts): a year, negative BC; null for today. */
+  when: number | null = null;
 
   constructor(readonly root: HTMLElement, canvases: { bg: HTMLCanvasElement; gl: HTMLCanvasElement; fg: HTMLCanvasElement }) {
     this.renderer = new Renderer(this.data, canvases.bg, canvases.gl, canvases.fg);
@@ -101,6 +106,7 @@ export class App {
       data: this.data, gl: this.renderer.gl, lang: () => this.lang,
       requestRender: () => this.renderer.requestRender(),
       notify: () => this.emit('legend'),
+      when: () => this.when,
     });
     this.interaction = new Interaction(canvases.fg, this.renderer, {
       onTap: (x, y) => this.emit('tap', x, y),
@@ -173,6 +179,21 @@ export class App {
     this.renderer.requestRender();
   }
 
+  /**
+   * Sets the Time machine's date (v0.65.0): the whole Earth at that year (null: today). Filters that follow the date
+   * hear of it (onWhen) before the next frame.
+   */
+  setWhen(y: number | null) {
+    if (y === this.when) return;
+    this.when = y;
+    this.renderer.when = y;
+    for (const l of this.layers) if (l.ready) l.def.onWhen?.(l);
+    this.emit('when', y);
+    this.emit('legend');
+    this.renderer.requestRender();
+    this.save();
+  }
+
   // ---- filters ----------------------------------------------------------------------------
   async activate(id: string, spec?: Partial<ActiveSpec>) {
     const def = this.registry.get(id);
@@ -198,7 +219,7 @@ export class App {
     this.renderer.requestRender();
     if (def.load) {
       try {
-        await def.load({ data: this.data, gl: this.renderer.gl, lang: () => this.lang, requestRender: () => this.renderer.requestRender() }, inst);
+        await def.load({ data: this.data, gl: this.renderer.gl, lang: () => this.lang, requestRender: () => this.renderer.requestRender(), when: () => this.when }, inst);
         inst.ready = true;
       } catch (e) {
         console.error(`filter ${id}`, e);
@@ -396,7 +417,7 @@ export class App {
     if (!inst) {
       inst = this.satelliteBase = { def: satellite, opacity: 1, options: {}, ready: false, state: {} };
       try {
-        await satellite.load!({ data: this.data, gl: r.gl, lang: () => this.lang, requestRender: () => r.requestRender() }, inst);
+        await satellite.load!({ data: this.data, gl: r.gl, lang: () => this.lang, requestRender: () => r.requestRender(), when: () => this.when }, inst);
         inst.ready = true;
       } catch (e) {
         console.error('satellite style', e);
@@ -482,6 +503,7 @@ export class App {
       ambient: { speed: this.ambient.speed, cycle: this.ambient.cycle, clock: this.ambient.clock, playlist: this.ambient.playlist, secs: this.ambient.secs, voice: this.ambient.narrate, names: this.ambient.names, tour: this.ambient.tour },
       camera: r.view.camera(),
       view: { ...mapView },
+      when: toParam(this.when) ?? undefined,
     };
   }
 
@@ -506,6 +528,7 @@ export class App {
     if (s.view?.style && s.view.style !== 'atlas') p.set('m', s.view.style);
     if (s.view?.regions === false) p.set('st', '0');
     else if (s.view?.regionNames === false) p.set('sn', '0');
+    if (s.when) p.set('when', s.when);
     return p.toString();
   }
 
@@ -541,8 +564,9 @@ export class App {
         es: hash.get('lang') === 'es-ES' ? 'spain' : hash.get('lang') === 'es' ? 'latam' : saved.es,
         camera: c.length === 3 && c.every(isFinite) ? { lon: c[0], lat: c[1], zoom: c[2] } : saved.camera,
         view: { style: (hash.get('m') as MapStyle) ?? 'atlas', regions: hash.get('st') !== '0', regionNames: hash.get('sn') !== '0' },
+        when: hash.get('when') ?? undefined,
       };
-    }
+    } else if (hash.get('when')) saved = { ...saved, when: hash.get('when')! };
     const r = this.renderer;
     // The language: a share link's, or the one picked in Settings, or the phone's (v0.35.0). A language saved before
     // v0.35.0 counts as picked when it is not the phone's.
@@ -580,6 +604,9 @@ export class App {
     if (saved.ambient?.cycle && saved.ambient.playlist === undefined) this.ambient.playlist = 'planet';
     if (saved.projection && PROJECTIONS[saved.projection]) r.view.setProjection(saved.projection, false);
     if (saved.camera) Object.assign(r.view, saved.camera);
+    // The Time machine's date: a link's, or the one the app was left at.
+    this.when = fromParam(saved.when) ?? null;
+    r.when = this.when;
     return saved;
   }
 }

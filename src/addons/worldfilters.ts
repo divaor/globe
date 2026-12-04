@@ -70,7 +70,7 @@ export class WorldFilters {
     if (s.loading || s.inst.ready || !s.built.def.load) return;
     s.loading = true;
     const app = this.app;
-    void s.built.def.load({ data: app.data, gl: app.renderer.gl, lang: () => app.lang, requestRender: () => app.renderer.requestRender() }, s.inst)
+    void s.built.def.load({ data: app.data, gl: app.renderer.gl, lang: () => app.lang, requestRender: () => app.renderer.requestRender(), when: () => app.when }, s.inst)
       .then(() => { s.inst.ready = true; }, (e) => { console.warn('add-on filter', s.key, e); s.inst.error = String((e as Error)?.message ?? e); })
       .finally(() => { s.loading = false; app.renderer.requestRender(); });
   }

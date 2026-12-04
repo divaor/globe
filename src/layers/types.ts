@@ -69,6 +69,8 @@ export interface LayerContext {
   requestRender: () => void;
   /** Tell the UI that a filter's data changed (legend, card). */
   notify?: () => void;
+  /** The Time machine's date (v0.65.0, then/when.ts): a year, negative BC; null for today. */
+  when: () => number | null;
 }
 
 export interface RenderCtx {
@@ -78,6 +80,8 @@ export interface RenderCtx {
   theme: Theme;
   lang: Lang;
   now: number;
+  /** The Time machine's date (v0.65.0): a year, negative BC; null for today. */
+  when: number | null;
   lod: LOD;
   level: BaseLevel;
   moving: boolean;
@@ -194,6 +198,13 @@ export interface LayerDef {
   /** A tap on something the filter draws (a site, a marker): open its card and return true; else false. */
   tap?(lon: number, lat: number, inst: LayerInstance, ui: LayerTapUi): boolean;
   onOptionsChanged?(inst: LayerInstance): void;
+  /**
+   * The filter shows the Time machine's date (v0.65.0): what it shows at a past date, and from when its data reaches
+   * (a year; null: as far back as the Earth). Filters without it show today at any date, with a "today" mark.
+   */
+  then?: { what: I18nText; from?: number | null };
+  /** The Time machine's date changed (LC.when()): rebuild what depends on it. */
+  onWhen?(inst: LayerInstance): void;
   /** Called when the filter is turned off (stop timers, polling...). */
   onDeactivate?(inst: LayerInstance): void;
 }

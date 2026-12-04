@@ -48,6 +48,27 @@ interface Marine { lon: number; lat: number; name: string; es: string | null; ki
 export type Ticker = (dt: number, now: number) => boolean;
 export type Overlay = (rc: RenderCtx) => void;
 
+/**
+ * The Earth at a past date (the Time machine, then/machine.ts, v0.65.0): drawn in place of today's land, borders,
+ * coasts and names, under and over the filters that are on.
+ */
+export interface EraPainter {
+  /** Whether it draws now (a date is set and nothing else holds the map). */
+  on(): boolean;
+  /** Data grids under everything (land the sea left dry). */
+  rasters?(rc: RenderCtx): RasterDraw[];
+  /** The sea, the land and the polities of the date, under the filters. */
+  under(rc: RenderCtx): void;
+  /** Over the filters: ice, the date's coasts and borders. */
+  over(rc: RenderCtx): void;
+  /** The date's names. */
+  labels(rc: RenderCtx): void;
+  /** Whether a filter is drawn at the date (the Political map is the date's own; some filters need today's land). */
+  shows(l: LayerInstance): boolean;
+  /** Whether today's lakes and rivers still fit the land of the date. */
+  todayWater(): boolean;
+}
+
 export class Renderer {
   readonly view = new View();
   readonly labels = new LabelEngine();
@@ -104,6 +125,12 @@ export class Renderer {
   highlight: Set<string> | null = null;
   /** Draw today's countries (land, borders, labels). Time-travel modes switch it off. */
   baseMap = true;
+  /** The Time machine's date (then/when.ts; null: today), given to filters in RenderCtx.when. */
+  when: number | null = null;
+  /** The Time machine's Earth at that date (null, or off: today's map). */
+  era: EraPainter | null = null;
+  /** The era painter, when it draws this frame (only on the Earth's own map, not in a mode or on another world). */
+  private eraNow(): EraPainter | null { return this.baseMap && !this.worldStyle && this.era?.on() ? this.era : null; }
   /** The satellite picture under every filter in the Satellite map style (see engine/style.ts); set by the app. */
   baseImagery: LayerInstance | null = null;
   /** Another world on the globe (see space/): no ocean, its own haze (or none). Null: the Earth. */
@@ -326,8 +353,9 @@ export class Renderer {
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     ctx.clearRect(0, 0, w, h);
     const rc: RenderCtx = { ...base, ctx, path: this.fxPath, now, moving: this.moving || this.view.animating };
+    const era = this.eraNow();
     for (const l of this.layers) {
-      if (!l.ready || !l.def.drawFx) continue;
+      if (!l.ready || !l.def.drawFx || (era && !era.shows(l))) continue;
       ctx.save(); ctx.globalAlpha = l.opacity;
       l.def.drawFx(rc, l, dt);
       ctx.restore();
@@ -626,7 +654,7 @@ export class Renderer {
     const path = this.path;
     const ctx = this.fg;
     return {
-      ctx, path, view, theme: this.theme, lang: this.lang, now, lod: level.lod, level,
+      ctx, path, view, theme: this.theme, lang: this.lang, now, lod: level.lod, level, when: this.when,
       moving: this.moving || view.animating, labels: this.labels, dpr: view.dpr, webZoom: view.webZoom,
       center, radius,
       visibleShapes: <T extends { bbox: [number, number, number, number] }>(shapes: T[]) => shapes.filter((s) => bboxNear(s.bbox, center, radius)),
@@ -711,19 +739,22 @@ export class Renderer {
     const countries = rc.visibleShapes(level.countries);
     // The map style (engine/style.ts): the Political map's colours only in Atlas; in Satellite, the picture goes
     // under every filter (unless one is already at the bottom).
-    const style = this.baseMap && !this.worldStyle ? mapView.style : 'atlas';
-    let ready = this.layers.filter((l) => l.ready && !(style !== 'atlas' && l.def.id === 'political'));
+    // At a past date (the Time machine) the Earth of that date is the map: always the Atlas look, and only the filters
+    // that can be shown then.
+    const era = this.eraNow();
+    const style = this.baseMap && !this.worldStyle && !era ? mapView.style : 'atlas';
+    let ready = this.layers.filter((l) => l.ready && !(style !== 'atlas' && l.def.id === 'political') && (!era || era.shows(l)));
     const base = this.baseImagery;
     if (style === 'satellite' && base?.ready && !(ready[0]?.def.kind === 'raster' && ready[0].def.group === 'imagery')) ready = [base, ...ready];
     const bottom = ready[0];
     const opaqueBase = !!bottom && bottom.def.kind === 'raster' && bottom.def.group === 'imagery' && bottom.opacity > 0.9 && !!this.gl;
     // The grey land is pointless under a filter that paints every country opaquely (political map).
     const coveredBase = !!bottom && bottom.def.coversLand === true && bottom.opacity > 0.99;
-    const landBase = !opaqueBase && !coveredBase && this.baseMap;
+    const landBase = !opaqueBase && !coveredBase && this.baseMap && !era;
 
     // GPU motion: while the map moves (zoomed out, where the textures are sharp enough), land, filter
     // colours, highlight, lakes and borders come from textures the GPU reprojects (see planWorld).
-    const plan = this.settings.gpuMotion && this.gl && !this.gl.software && !this.gl.lost && this.baseMap ? this.planWorld(ready, landBase, opaqueBase) : null;
+    const plan = this.settings.gpuMotion && this.gl && !this.gl.software && !this.gl.lost && this.baseMap && !era ? this.planWorld(ready, landBase, opaqueBase) : null;
     let gpu = false;
     /** The tiles each world texture is drawn with in a GPU frame (zoomed in). */
     const detail: Record<WorldSlot, RasterDetail | null> = { under: null, over: null };
@@ -785,6 +816,13 @@ export class Renderer {
     // In a GPU frame the fills are in the world textures: the 'under' one goes below every data
     // grid, the 'over' one above them all.
     if (gpu && plan?.under) pending.push({ texture: this.world.under.tex!, opacity: 1, detail: tilesShown ? detail.under : null });
+    // The Earth at the date: land the sea left dry (a grid), then its sea, land and polities.
+    if (era) {
+      const r = era.rasters?.(rc);
+      if (r?.length) pending.push(...r);
+      flushRasters();
+      ctx.save(); era.under(rc); ctx.restore();
+    }
     for (const l of ready) {
       if (l.def.kind === 'raster') {
         const d = l.def.raster?.(rc, l);
@@ -821,7 +859,7 @@ export class Renderer {
     const physLod = level.lod === '10m' ? '10m' : '50m';
     this.ensurePhysical('50m');
     if (physLod === '10m') this.ensurePhysical('10m');
-    const phys = this.baseMap ? this.physical[physLod] ?? this.physical['50m'] : undefined;
+    const phys = this.baseMap && (!era || era.todayWater()) ? this.physical[physLod] ?? this.physical['50m'] : undefined;
     if (phys && !gpu) {
       const lakes = rc.visibleShapes(phys.lakes);
       if (lakes.length) {
@@ -848,7 +886,8 @@ export class Renderer {
 
     // ---- borders and coastlines
     const bw = th.borderWidth * Math.max(0.6, Math.min(1.8, 0.55 + view.webZoom * 0.14));
-    if (this.baseMap && !gpu) {
+    if (era) { ctx.save(); era.over(rc); ctx.restore(); }
+    else if (this.baseMap && !gpu) {
     ctx.beginPath();
     for (const l of rc.visibleLines(level.coast)) path(l.geometry);
     ctx.strokeStyle = th.coast; ctx.lineWidth = bw * 0.9; ctx.stroke();
@@ -858,7 +897,7 @@ export class Renderer {
     }
 
     // ---- states and provinces: thin dashed lines from country zoom on, fading in (in the tiles while it moves)
-    if (this.baseMap && !this.worldStyle && mapView.regions && !tilesShown) {
+    if (this.baseMap && !this.worldStyle && !era && mapView.regions && !tilesShown) {
       const rg = regions();
       // The provinces (a large file) are read when the app is idle after the start (features.ts), or here if the map
       // zooms in before that.
@@ -882,7 +921,7 @@ export class Renderer {
 
     // ---- overlays from filters and tools
     for (const l of this.layers) {
-      if (!l.ready || !l.def.drawOverlay) continue;
+      if (!l.ready || !l.def.drawOverlay || (era && !era.shows(l))) continue;
       ctx.save(); ctx.globalAlpha = l.opacity;
       l.def.drawOverlay(rc, l);
       ctx.restore();
@@ -891,7 +930,7 @@ export class Renderer {
 
     // ---- selection (not on another world, which has no countries)
     for (const [id, strong] of [[this.hover, false], [this.selection, true]] as const) {
-      if (!id || this.worldStyle) continue;
+      if (!id || this.worldStyle || era) continue;
       const s = level.byId.get(id);
       if (!s) continue;
       const p = this.countryPath(s);
@@ -932,8 +971,9 @@ export class Renderer {
     // Zoomed out past the usual end (v0.52.0), the globe is a small ball in space: the map's own names (oceans,
     // countries, cities) would be bigger than it, so they wait until it is near again.
     const small = this.view.current.kind === 'globe' && this.view.zoom < this.view.minZoomUsual * 0.9;
-    if (this.baseMap && !small) this.baseLabels(rc);
-    if (this.layerLabels) for (const l of this.layers) if (l.ready && l.def.labels) l.def.labels(rc, l);
+    if (era) { if (!small) era.labels(rc); }
+    else if (this.baseMap && !small) this.baseLabels(rc);
+    if (this.layerLabels) for (const l of this.layers) if (l.ready && l.def.labels && (!era || era.shows(l))) l.def.labels(rc, l);
     for (const f of this.keepOut) for (const b of f()) this.labels.reserve(b[0], b[1], b[2], b[3]);
     this.labels.draw(ctx);
     // A name is fading in: one more frame.
