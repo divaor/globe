@@ -24,7 +24,7 @@ export const political: LayerDef = {
   keywords: 'countries borders nations continents países fronteras naciones continentes',
   credit: 'Natural Earth (public domain)',
   // At a past date the Time machine draws that date's borders in its place (then/machine.ts).
-  then: { what: { en: 'The borders of the date', es: 'Las fronteras de la fecha' }, from: -123000 },
+  then: { what: { en: 'The Earth of the date: its borders, ice and coasts, or its continents', es: 'La Tierra de la fecha: sus fronteras, hielo y costas, o sus continentes' } },
   countryColor(id, _inst, rc) {
     const m = LC.data.meta[id];
     if (!m) return null;

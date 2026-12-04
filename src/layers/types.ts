@@ -199,10 +199,12 @@ export interface LayerDef {
   tap?(lon: number, lat: number, inst: LayerInstance, ui: LayerTapUi): boolean;
   onOptionsChanged?(inst: LayerInstance): void;
   /**
-   * The filter shows the Time machine's date (v0.65.0): what it shows at a past date, and from when its data reaches
-   * (a year; null: as far back as the Earth). Filters without it show today at any date, with a "today" mark.
+   * The filter shows the Time machine's date (v0.65.0): what it shows at a past date, and the oldest date it has
+   * anything for (a historical year; before it the filter is not drawn and its chip says "not yet"; none: any date).
+   * Filters without it show today at any date, with a "today" mark; before the ice ages they are not drawn. `hide`:
+   * options that only mean something today ("Erupted since 1900"), left out of the legend at a past date.
    */
-  then?: { what: I18nText; from?: number | null };
+  then?: { what: I18nText; from?: number | null; hide?: string[] };
   /** The Time machine's date changed (LC.when()): rebuild what depends on it. */
   onWhen?(inst: LayerInstance): void;
   /** Called when the filter is turned off (stop timers, polling...). */

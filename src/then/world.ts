@@ -111,3 +111,26 @@ export function timesSince(then: number | null, now: number | null): number | nu
   if (then == null || now == null || then <= 0) return null;
   return now / then;
 }
+
+/** People per country (then/population.json): `years` astronomical, values per year (null: none). */
+export interface PopThen { years: number[]; c: Record<string, (number | null)[]> }
+
+/**
+ * The people in each country at a historical year, between the data's years on a curve (the same share a year). Before
+ * a country's first number: nothing; after the last year: its numbers.
+ */
+export function populationIn(d: PopThen, y: number): Record<string, number | null> {
+  const x = astro(y), ys = d.years;
+  let i = ys.findIndex((v) => v > x);
+  if (i < 0) i = ys.length;
+  const out: Record<string, number | null> = {};
+  for (const [id, vals] of Object.entries(d.c)) {
+    const a = i > 0 ? vals[i - 1] : null, b = i < ys.length ? vals[i] : null;
+    if (a == null) { out[id] = null; continue; }
+    if (i >= ys.length) { out[id] = a; continue; }
+    if (b == null) { out[id] = null; continue; }
+    const f = (x - ys[i - 1]) / (ys[i] - ys[i - 1]);
+    out[id] = a > 0 && b > 0 ? a * (b / a) ** f : a + (b - a) * f;
+  }
+  return out;
+}

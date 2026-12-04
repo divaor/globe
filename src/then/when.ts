@@ -121,7 +121,7 @@ const STOP_LIST: Stop[] = [
   { ...ya(2.6e6), en: 'The ice ages begin', es: 'Empiezan las glaciaciones' },
   { ...ya(300e3), en: 'The first Homo sapiens', es: 'Los primeros Homo sapiens' },
   { y: -123000, en: 'A warm time between ice ages', es: 'Un período cálido entre glaciaciones' },
-  { ...ya(70e3), en: 'Out of Africa', es: 'La salida de África' },
+  { ...ya(70e3), en: 'Out of Africa', es: 'Fuera de África' },
   { ...ya(40e3), en: 'The last Neanderthals, cave art', es: 'Los últimos neandertales, el arte rupestre' },
   { ...ya(21e3), en: 'The coldest point of the last ice age', es: 'El momento más frío de la última glaciación' },
   { y: -10000, en: 'The end of the ice age', es: 'El fin de la glaciación' },

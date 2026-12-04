@@ -5,6 +5,7 @@ import { ChevronDown, ChevronUp, X } from 'lucide';
 import { h, icon, clear, add, fillSelect } from './dom';
 import { t, tx, L, Lc } from '../app/i18n';
 import { customTag } from '../addons/tag';
+import { dateText } from '../then/filters';
 import type { App } from '../app/app';
 import type { Legend, LayerInstance, LegendItem, LegendPlayer } from '../layers/types';
 
@@ -61,6 +62,14 @@ export class LegendCard {
 
   get open() { return !this.collapsed; }
 
+  /** At a date before a filter has anything (its then.from), the same words for every filter: it starts later. */
+  private notYet(inst: LayerInstance): Legend | null {
+    const y = this.app.renderer.whenShown, from = inst.def.then?.from;
+    if (y == null || from == null || y >= from) return null;
+    return { kind: 'categories', items: [],
+      note: L('Nothing this far back: the oldest is from {0}. Move the date forward to see it.', 'Nada de una fecha tan lejana: lo más antiguo es de {0}. Adelanta la fecha para verlo.', dateText(from)) };
+  }
+
   render() {
     if (this.holding) { this.dirty = true; return; }
     const focused = document.activeElement;
@@ -70,7 +79,7 @@ export class LegendCard {
     // Folded, the legend is its filter's chip (one bar above the map, v0.41.1); its own header shows where the chips
     // are hidden (time travel, a quiz, the compact strip on a phone).
     this.el.classList.toggle('collapsed', this.collapsed);
-    const legends = layers.map((inst) => ({ inst, lg: inst.def.legend!(inst, this.app.lang) }));
+    const legends = layers.map((inst) => { const early = this.notYet(inst); return { inst, early: !!early, lg: early ?? inst.def.legend!(inst, this.app.lang) }; });
     this.syncHighlight(legends);
     clear(this.toggleBtn);
     const top = layers[0];
@@ -81,13 +90,14 @@ export class LegendCard {
     clear(this.body);
     this.body.hidden = this.collapsed;
     if (this.collapsed) return;
-    for (const { inst, lg } of legends) {
+    for (const { inst, lg, early } of legends) {
       if (!lg) continue;
       const sec = h('section', { class: 'lg' });
       const name = tx(inst.def.name);
       // With one filter its name is already in the header; repeat it only to tell several apart.
       if (layers.length > 1 || (lg.title && lg.title !== name)) sec.append(h('div', { class: 'lg-title' }, `${inst.def.icon} ${lg.title ?? name}`, inst.def.custom != null && layers.length > 1 ? customTag(inst.def.custom) : null));
-      const pickers = this.optionPickers(inst);
+      // Nothing to choose from before the filter starts: just the note.
+      const pickers = early ? [] : this.optionPickers(inst);
       if (pickers.length) sec.append(h('div', { class: 'lg-opts' }, pickers));
       sec.append(this.renderLegend(lg, inst.def.id, inst));
       if (lg.player) sec.append(this.player(inst.def.id, lg.player));
@@ -176,8 +186,10 @@ export class LegendCard {
   /** A filter's select options (organisation, resource, month...) as compact pickers. */
   private optionPickers(inst: LayerInstance): HTMLElement[] {
     const out: HTMLElement[] = [];
+    const past = this.app.renderer.whenShown != null;
     for (const o of inst.def.options ?? []) {
       if (o.type !== 'select' || o.choices.length < 2) continue;
+      if (past && inst.def.then?.hide?.includes(o.id)) continue;
       const sel = h('select', { class: 'lg-select', 'aria-label': tx(o.label) }) as HTMLSelectElement;
       fillSelect(sel, o.choices.map((c) => ({ value: c.value, label: `${c.icon ? c.icon + ' ' : ''}${tx(c.label)}`, group: c.group ? tx(c.group) : undefined })));
       sel.value = String(inst.options[o.id] ?? o.default);

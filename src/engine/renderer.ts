@@ -131,6 +131,8 @@ export class Renderer {
   era: EraPainter | null = null;
   /** The era painter, when it draws this frame (only on the Earth's own map, not in a mode or on another world). */
   private eraNow(): EraPainter | null { return this.baseMap && !this.worldStyle && this.era?.on() ? this.era : null; }
+  /** The date the map shows (v0.65.0): the Time machine's, while its Earth is drawn; null for today. Filters read this. */
+  get whenShown(): number | null { return this.when != null && this.eraNow() ? this.when : null; }
   /** The satellite picture under every filter in the Satellite map style (see engine/style.ts); set by the app. */
   baseImagery: LayerInstance | null = null;
   /** Another world on the globe (see space/): no ocean, its own haze (or none). Null: the Earth. */
@@ -654,7 +656,7 @@ export class Renderer {
     const path = this.path;
     const ctx = this.fg;
     return {
-      ctx, path, view, theme: this.theme, lang: this.lang, now, lod: level.lod, level, when: this.when,
+      ctx, path, view, theme: this.theme, lang: this.lang, now, lod: level.lod, level, when: this.whenShown,
       moving: this.moving || view.animating, labels: this.labels, dpr: view.dpr, webZoom: view.webZoom,
       center, radius,
       visibleShapes: <T extends { bbox: [number, number, number, number] }>(shapes: T[]) => shapes.filter((s) => bboxNear(s.bbox, center, radius)),

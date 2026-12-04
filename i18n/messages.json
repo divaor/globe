@@ -1,6 +1,6 @@
 {
  "about": "The app's texts, by their English (scripts/i18n/extract.mjs). A language file, public/data/i18n/<lang>.json, maps each \"en\" (or \"key\", for a text with a context: the same English with another meaning) to its translation; \"es\" is the Spanish, for reference.",
- "count": 5708,
+ "count": 5919,
  "messages": [
   {
    "en": " (below sea level)",
@@ -84,7 +84,7 @@
    "es": "+{0} más",
    "where": [
     "src/addons/filters.ts:512",
-    "src/layers/choropleth.ts:174",
+    "src/layers/choropleth.ts:184",
     "src/legacy/legacy.ts:534"
    ]
   },
@@ -181,7 +181,7 @@
    "en": "1 year a second",
    "es": "1 año por segundo",
    "where": [
-    "src/layers/packs/heritage.ts:246"
+    "src/layers/packs/heritage.ts:272"
    ]
   },
   {
@@ -243,6 +243,13 @@
    ]
   },
   {
+   "en": "1066, 500 BC, 21,000 years ago, 66 Ma…",
+   "es": "1066, 500 a. C., hace 21 000 años, 66 Ma…",
+   "where": [
+    "src/then/machine.ts:500"
+   ]
+  },
+  {
    "en": "10{0} seconds after the Big Bang",
    "es": "10{0} segundos después del Big Bang",
    "where": [
@@ -295,8 +302,8 @@
    "en": "1500–1800",
    "es": "1500–1800",
    "where": [
-    "src/layers/packs/born.ts:25",
-    "src/layers/packs/heritage.ts:345"
+    "src/layers/packs/born.ts:27",
+    "src/layers/packs/heritage.ts:378"
    ]
   },
   {
@@ -318,8 +325,8 @@
    "es": "1800–1900",
    "where": [
     "src/artguide/data.ts:100",
-    "src/layers/packs/born.ts:26",
-    "src/layers/packs/heritage.ts:346"
+    "src/layers/packs/born.ts:28",
+    "src/layers/packs/heritage.ts:379"
    ]
   },
   {
@@ -340,14 +347,14 @@
    "en": "1900–1950",
    "es": "1900–1950",
    "where": [
-    "src/layers/packs/born.ts:27"
+    "src/layers/packs/born.ts:29"
    ]
   },
   {
    "en": "1900–2000",
    "es": "1900–2000",
    "where": [
-    "src/layers/packs/heritage.ts:347"
+    "src/layers/packs/heritage.ts:380"
    ]
   },
   {
@@ -433,7 +440,7 @@
    "en": "46 alliances and organisations, from the UN, NATO and the EU to BRICS, OPEC, ASEAN, the African Union, Mercosur and the Commonwealth. Pick one, or compare two.",
    "es": "46 alianzas y organizaciones, de la ONU, la OTAN y la UE a los BRICS, la OPEP, la ASEAN, la Unión Africana, Mercosur y la Commonwealth. Elige una o compara dos.",
    "where": [
-    "src/layers/packs/facts.ts:457"
+    "src/layers/packs/facts.ts:461"
    ]
   },
   {
@@ -447,7 +454,7 @@
    "en": "5.5 and more",
    "es": "5,5 o más",
    "where": [
-    "src/layers/packs/inside.ts:62"
+    "src/layers/packs/inside.ts:73"
    ]
   },
   {
@@ -461,15 +468,15 @@
    "en": "500–1500",
    "es": "500–1500",
    "where": [
-    "src/layers/packs/born.ts:24",
-    "src/layers/packs/heritage.ts:344"
+    "src/layers/packs/born.ts:26",
+    "src/layers/packs/heritage.ts:377"
    ]
   },
   {
    "en": "6.5 and more",
    "es": "6,5 o más",
    "where": [
-    "src/layers/packs/inside.ts:62"
+    "src/layers/packs/inside.ts:73"
    ]
   },
   {
@@ -504,7 +511,7 @@
    "en": "7.5 and more",
    "es": "7,5 o más",
    "where": [
-    "src/layers/packs/inside.ts:62"
+    "src/layers/packs/inside.ts:73"
    ]
   },
   {
@@ -532,7 +539,7 @@
    "en": "846 ecoregions, each with its own mix of plants and animals, in 14 biomes: from the Amazon’s moist forests to the Namib’s fog desert. Tap one for what lives there.",
    "es": "846 ecorregiones, cada una con su propia mezcla de plantas y animales, en 14 biomas: de los bosques húmedos del Amazonas al desierto de niebla del Namib. Toca una para ver qué vive allí.",
    "where": [
-    "src/layers/packs/green.ts:486"
+    "src/layers/packs/green.ts:522"
    ]
   },
   {
@@ -812,7 +819,7 @@
    "en": "A dashed ring: kept secret to protect it, drawn at its park. Trees from Wikidata; the record holders checked by hand.",
    "es": "Anillo punteado: se mantiene en secreto para protegerlo y se dibuja en su parque. Árboles de Wikidata; los récords, revisados a mano.",
    "where": [
-    "src/layers/packs/green.ts:420"
+    "src/layers/packs/green.ts:455"
    ]
   },
   {
@@ -868,14 +875,14 @@
    "en": "A dot is a place, in the colour of its best-known person; bigger, more people. Zoom in for more places, and tap one for its people. The world’s best known (articles in 48 Wikipedias or more), each country’s own (8 or more) and everyone the app features elsewhere.",
    "es": "Un punto es un lugar, del color de su persona más conocida; más grande, más personas. Acerca el mapa para ver más lugares, y toca uno para ver a su gente. Las más conocidas del mundo (con artículos en 48 Wikipedias o más), las de cada país (8 o más) y todas las que la app presenta en otras partes.",
    "where": [
-    "src/layers/packs/born.ts:131"
+    "src/layers/packs/born.ts:149"
    ]
   },
   {
    "en": "A dot is a town, in the colour of its best-known company; bigger, more companies. Zoom in for more, and tap one for its companies. The world’s best known and each country’s own, from Wikidata.",
    "es": "Un punto es una ciudad, del color de su empresa más conocida; más grande, más empresas. Acerca el mapa para ver más, y toca una para ver sus empresas. Las más conocidas del mundo y las de cada país, según Wikidata.",
    "where": [
-    "src/layers/packs/companies.ts:150"
+    "src/layers/packs/companies.ts:155"
    ]
   },
   {
@@ -938,7 +945,7 @@
    "en": "A few sightings",
    "es": "Pocos avistamientos",
    "where": [
-    "src/layers/packs/green.ts:256",
+    "src/layers/packs/green.ts:258",
     "src/layers/packs/wild.ts:206"
    ]
   },
@@ -953,7 +960,7 @@
    "en": "A first",
    "es": "Un primero",
    "where": [
-    "src/deeptime/deeptime.ts:952"
+    "src/deeptime/deeptime.ts:1008"
    ]
   },
   {
@@ -1056,10 +1063,17 @@
    ]
   },
   {
+   "en": "A hotspot",
+   "es": "Un punto caliente",
+   "where": [
+    "src/layers/packs/inside.ts:285"
+   ]
+  },
+  {
    "en": "A hotspot today",
    "es": "Un punto caliente hoy",
    "where": [
-    "src/layers/packs/inside.ts:224"
+    "src/layers/packs/inside.ts:295"
    ]
   },
   {
@@ -1067,6 +1081,13 @@
    "es": "Un viaje de la historia",
    "where": [
     "src/play/tour.ts:26"
+   ]
+  },
+  {
+   "en": "A kind of life, where its fossils were found",
+   "es": "Una forma de vida, donde se hallaron sus fósiles",
+   "where": [
+    "src/then/life.ts:60"
    ]
   },
   {
@@ -1164,7 +1185,7 @@
    "en": "A museum: how many of them it holds",
    "es": "Un museo: cuántas tiene",
    "where": [
-    "src/layers/packs/artmap.ts:136"
+    "src/layers/packs/artmap.ts:147"
    ]
   },
   {
@@ -1198,10 +1219,17 @@
    ]
   },
   {
+   "en": "A new millennium",
+   "es": "Un nuevo milenio",
+   "where": [
+    "src/then/when.ts:156"
+   ]
+  },
+  {
    "en": "A new region to fill in today",
    "es": "Una nueva región para colorear hoy",
    "where": [
-    "src/features.ts:187"
+    "src/features.ts:192"
    ]
   },
   {
@@ -1355,7 +1383,7 @@
    "en": "A shallow quake, in the crust or the top of the mantle: the kind that does most damage.",
    "es": "Un sismo somero, en la corteza o en lo alto del manto: el tipo que más daños causa.",
    "where": [
-    "src/layers/packs/inside.ts:137"
+    "src/layers/packs/inside.ts:154"
    ]
   },
   {
@@ -1383,7 +1411,7 @@
    "en": "A slice through the Earth",
    "es": "Un corte de la Tierra",
    "where": [
-    "src/layers/packs/inside.ts:182"
+    "src/layers/packs/inside.ts:200"
    ]
   },
   {
@@ -1436,6 +1464,13 @@
    ]
   },
   {
+   "en": "A state or people of the time",
+   "es": "Un estado o pueblo de la época",
+   "where": [
+    "src/then/machine.ts:533"
+   ]
+  },
+  {
    "en": "A stolen boat led to a fight with Hawaiians, and on 14 February 1779 Cook was killed at Kealakekua Bay.",
    "es": "El robo de un bote provocó una pelea con los hawaianos, y el 14 de febrero de 1779 Cook murió en la bahía de Kealakekua.",
    "where": [
@@ -1481,7 +1516,7 @@
    "en": "A thick ring: at its best this month. Tap one for when and how to see it.",
    "es": "Anillo grueso: en su mejor momento este mes. Toca uno para ver cuándo y cómo verlo.",
    "where": [
-    "src/layers/packs/green.ts:703"
+    "src/layers/packs/green.ts:739"
    ]
   },
   {
@@ -1583,6 +1618,13 @@
    ]
   },
   {
+   "en": "A warm time between ice ages",
+   "es": "Un período cálido entre glaciaciones",
+   "where": [
+    "src/then/when.ts:123"
+   ]
+  },
+  {
    "en": "A wave in the air, 2022",
    "es": "Una onda en el aire, 2022",
    "where": [
@@ -1649,7 +1691,7 @@
    "en": "A year goes by in 24 seconds (2024). Pick a month to stop. Greener: more leaves, from NASA’s MODIS vegetation index.",
    "es": "Un año pasa en 24 segundos (2024). Elige un mes para detenerte. Más verde: más hojas, según el índice de vegetación MODIS de la NASA.",
    "where": [
-    "src/layers/packs/green.ts:620"
+    "src/layers/packs/green.ts:656"
    ]
   },
   {
@@ -1678,7 +1720,8 @@
    "en": "AD {0}",
    "es": "{0} d. C.",
    "where": [
-    "src/layers/packs/heritage.ts:359"
+    "src/layers/packs/heritage.ts:392",
+    "src/then/filters.ts:13"
    ]
   },
   {
@@ -1721,14 +1764,14 @@
    "en": "About 1,000 shipwrecks: the Titanic, the Endurance, the Mary Rose, the Antikythera wreck, the San José, and the deepest ever found, 6,865 m down.",
    "es": "Cerca de 1 000 naufragios: el Titanic, el Endurance, el Mary Rose, el naufragio de Anticitera, el San José y el más profundo jamás hallado, a 6 865 m.",
    "where": [
-    "src/layers/packs/ocean.ts:366"
+    "src/layers/packs/ocean.ts:436"
    ]
   },
   {
    "en": "About 1,300 botanical gardens and arboretums around the world, from Padua (1545) to today.",
    "es": "Unos 1300 jardines botánicos y arboretos de todo el mundo, desde Padua (1545) hasta hoy.",
    "where": [
-    "src/layers/packs/green.ts:317"
+    "src/layers/packs/green.ts:324"
    ]
   },
   {
@@ -1749,7 +1792,7 @@
    "en": "About 150 of nature’s spectacles and when to see them: cherry blossom, deserts in flower, autumn forests, the great herds and the firefly nights. Pick a month.",
    "es": "Unos 150 espectáculos de la naturaleza y cuándo verlos: cerezos en flor, desiertos floridos, bosques de otoño, las grandes manadas y las noches de luciérnagas. Elige un mes.",
    "where": [
-    "src/layers/packs/green.ts:667"
+    "src/layers/packs/green.ts:703"
    ]
   },
   {
@@ -1805,7 +1848,7 @@
    "en": "About 300 plants, each where it grows wild: trees, flowers, cacti, carnivorous plants and the wild forms of our food. Tap one for its card, when it flowers and the best places to see it.",
    "es": "Unas 300 plantas, cada una donde crece silvestre: árboles, flores, cactus, plantas carnívoras y las formas silvestres de nuestros alimentos. Toca una para ver su ficha, cuándo florece y los mejores lugares para verla.",
    "where": [
-    "src/layers/packs/green.ts:225"
+    "src/layers/packs/green.ts:227"
    ]
   },
   {
@@ -1868,7 +1911,7 @@
    "en": "About 60 crops where people first grew them, and how they spread: wheat in the Fertile Crescent, maize in Mexico, potatoes in the Andes, rice on the Yangtze, coffee in Ethiopia.",
    "es": "Unos 60 cultivos donde se cultivaron por primera vez y cómo se extendieron: el trigo en el Creciente Fértil, el maíz en México, la papa en los Andes, el arroz en el Yangtsé, el café en Etiopía.",
    "where": [
-    "src/layers/packs/green.ts:776"
+    "src/layers/packs/green.ts:819"
    ]
   },
   {
@@ -1883,6 +1926,13 @@
    "es": "Sobre este mundo",
    "where": [
     "src/space/space.ts:283"
+   ]
+  },
+  {
+   "en": "About today's",
+   "es": "Casi como hoy",
+   "where": [
+    "src/then/machine.ts:601"
    ]
   },
   {
@@ -1980,7 +2030,7 @@
    "en": "Active",
    "es": "Activo",
    "where": [
-    "src/layers/packs/earth.ts:289"
+    "src/layers/packs/earth.ts:379"
    ]
   },
   {
@@ -2088,8 +2138,8 @@
    "es": "Complementos",
    "where": [
     "src/addons/panel.ts:68",
-    "src/features.ts:254",
-    "src/features.ts:255",
+    "src/features.ts:259",
+    "src/features.ts:260",
     "src/ui/filters.ts:18"
    ]
   },
@@ -2175,6 +2225,13 @@
    ]
   },
   {
+   "en": "After Rome",
+   "es": "Después de Roma",
+   "where": [
+    "src/then/when.ts:139"
+   ]
+  },
+  {
    "en": "After an explosion, a rush of water and magma carries their raft up a volcanic chimney, and they are thrown out on Stromboli, in Italy, thousands of kilometres from Iceland. The real Stromboli has erupted almost without pause for at least 2,000 years, throwing out small bursts of lava every 10 to 20 minutes; sailors call it the Lighthouse of the Mediterranean.",
    "es": "Tras una explosión, una corriente de agua y magma empuja su balsa por una chimenea volcánica y los arroja en Stromboli, en Italia, a miles de kilómetros de Islandia. El Stromboli real ha estado en erupción casi sin pausa durante al menos 2 000 años y lanza pequeñas explosiones de lava cada 10 a 20 minutos; los marinos lo llaman el faro del Mediterráneo.",
    "where": [
@@ -2186,6 +2243,20 @@
    "es": "Tras cuatro años de ocupación alemana, París se sublevó en agosto de 1944. Entraron tropas francesas y estadounidenses, y la ciudad quedó libre el 25 de agosto.",
    "where": [
     "src/learn/tours.ts:115"
+   ]
+  },
+  {
+   "en": "After the Black Death",
+   "es": "Después de la peste negra",
+   "where": [
+    "src/then/when.ts:144"
+   ]
+  },
+  {
+   "en": "After the Cold War",
+   "es": "Después de la Guerra Fría",
+   "where": [
+    "src/then/when.ts:155"
    ]
   },
   {
@@ -2207,6 +2278,13 @@
    "es": "Tras la Revolución, Diego Rivera, José Clemente Orozco y David Alfaro Siqueiros pintaron la historia de México en muros públicos. La Casa Azul de Frida Kahlo está en Coyoacán.",
    "where": [
     "src/learn/tours.ts:158"
+   ]
+  },
+  {
+   "en": "After the Thirty Years’ War",
+   "es": "Después de la guerra de los Treinta Años",
+   "where": [
+    "src/then/when.ts:147"
    ]
   },
   {
@@ -2256,14 +2334,15 @@
    "es": "Edad",
    "where": [
     "src/green/cards.ts:111",
-    "src/layers/packs/inside.ts:382"
+    "src/layers/packs/inside.ts:306",
+    "src/layers/packs/inside.ts:553"
    ]
   },
   {
    "en": "Age of sail (1500–1850)",
    "es": "Era de la vela (1500–1850)",
    "where": [
-    "src/layers/packs/ocean.ts:349"
+    "src/layers/packs/ocean.ts:400"
    ]
   },
   {
@@ -2271,7 +2350,7 @@
    "es": "Edad del universo",
    "where": [
     "src/deeptime/deeptime.ts:635",
-    "src/deeptime/deeptime.ts:944"
+    "src/deeptime/deeptime.ts:1000"
    ]
   },
   {
@@ -2345,6 +2424,13 @@
    ]
   },
   {
+   "en": "Alexander’s empire",
+   "es": "El imperio de Alejandro",
+   "where": [
+    "src/then/when.ts:135"
+   ]
+  },
+  {
    "en": "Alexandria",
    "es": "Alejandría",
    "where": [
@@ -2370,15 +2456,15 @@
    "en": "Alkaline (Lost City)",
    "es": "Alcalinas (Ciudad Perdida)",
    "where": [
-    "src/layers/packs/ocean.ts:337"
+    "src/layers/packs/ocean.ts:388"
    ]
   },
   {
    "en": "All",
    "es": "Todos",
    "where": [
-    "src/layers/packs/green.ts:321",
-    "src/layers/packs/green.ts:385",
+    "src/layers/packs/green.ts:330",
+    "src/layers/packs/green.ts:417",
     "src/layers/packs/wild.ts:180",
     "src/layers/packs/wild.ts:284",
     "src/sky/scope-neoview.ts:99"
@@ -2388,14 +2474,14 @@
    "en": "All 1,214",
    "es": "Los 1214",
    "where": [
-    "src/layers/packs/earth.ts:229"
+    "src/layers/packs/earth.ts:276"
    ]
   },
   {
    "en": "All ages",
    "es": "Todas las épocas",
    "where": [
-    "src/layers/packs/heritage.ts:342"
+    "src/layers/packs/heritage.ts:375"
    ]
   },
   {
@@ -2426,7 +2512,7 @@
    "en": "All biomes",
    "es": "Todos los biomas",
    "where": [
-    "src/layers/packs/green.ts:496"
+    "src/layers/packs/green.ts:532"
    ]
   },
   {
@@ -2447,7 +2533,7 @@
    "en": "All crops",
    "es": "Todos los cultivos",
    "where": [
-    "src/layers/packs/green.ts:819"
+    "src/layers/packs/green.ts:866"
    ]
   },
   {
@@ -2461,14 +2547,14 @@
    "en": "All depths",
    "es": "Todas",
    "where": [
-    "src/layers/packs/inside.ts:60"
+    "src/layers/packs/inside.ts:71"
    ]
   },
   {
    "en": "All fields",
    "es": "Todos los campos",
    "where": [
-    "src/layers/packs/heritage.ts:386"
+    "src/layers/packs/heritage.ts:438"
    ]
   },
   {
@@ -2496,7 +2582,7 @@
    "en": "All of time since the Big Bang in one year: where today falls",
    "es": "Todo el tiempo desde el Big Bang en un año: dónde cae hoy",
    "where": [
-    "src/features.ts:231"
+    "src/features.ts:236"
    ]
   },
   {
@@ -2517,15 +2603,15 @@
    "en": "All plants",
    "es": "Todas las plantas",
    "where": [
-    "src/layers/packs/green.ts:229",
-    "src/layers/packs/green.ts:262"
+    "src/layers/packs/green.ts:231",
+    "src/layers/packs/green.ts:264"
    ]
   },
   {
    "en": "All sites",
    "es": "Todos los sitios",
    "where": [
-    "src/layers/packs/heritage.ts:160"
+    "src/layers/packs/heritage.ts:178"
    ]
   },
   {
@@ -2582,7 +2668,7 @@
    "en": "All wrecks",
    "es": "Todos",
    "where": [
-    "src/layers/packs/ocean.ts:369"
+    "src/layers/packs/ocean.ts:441"
    ]
   },
   {
@@ -2590,8 +2676,8 @@
    "es": "Todo el año (en marcha)",
    "where": [
     "src/layers/packs/fauna.ts:245",
-    "src/layers/packs/green.ts:592",
-    "src/layers/packs/ocean.ts:446"
+    "src/layers/packs/green.ts:628",
+    "src/layers/packs/ocean.ts:533"
    ]
   },
   {
@@ -2619,7 +2705,7 @@
    "en": "Alliances and organisations",
    "es": "Alianzas y organizaciones",
    "where": [
-    "src/layers/packs/facts.ts:456"
+    "src/layers/packs/facts.ts:460"
    ]
   },
   {
@@ -2829,7 +2915,7 @@
    "en": "An intermediate-depth quake: inside a plate going down under another one.",
    "es": "Un sismo de profundidad intermedia: dentro de una placa que se hunde bajo otra.",
    "where": [
-    "src/layers/packs/inside.ts:136"
+    "src/layers/packs/inside.ts:153"
    ]
   },
   {
@@ -2857,14 +2943,15 @@
    "en": "Ancient",
    "es": "Antigüedad",
    "where": [
-    "src/modes/history.ts:35"
+    "src/modes/history.ts:35",
+    "src/then/when.ts:192"
    ]
   },
   {
    "en": "Ancient (before 1500)",
    "es": "Antiguos (antes de 1500)",
    "where": [
-    "src/layers/packs/ocean.ts:348"
+    "src/layers/packs/ocean.ts:399"
    ]
   },
   {
@@ -3029,6 +3116,13 @@
    ]
   },
   {
+   "en": "Antarctica freezes",
+   "es": "La Antártida se congela",
+   "where": [
+    "src/then/when.ts:119"
+   ]
+  },
+  {
    "en": "Antares",
    "es": "Antares",
    "where": [
@@ -3068,7 +3162,7 @@
    "es": "Cualquier época",
    "where": [
     "src/artguide/data.ts:95",
-    "src/layers/packs/born.ts:22"
+    "src/layers/packs/born.ts:24"
    ]
   },
   {
@@ -3166,14 +3260,14 @@
    "en": "Appeared",
    "es": "Aparecen",
    "where": [
-    "src/modes/history.ts:343"
+    "src/modes/history.ts:393"
    ]
   },
   {
    "en": "Approx. area",
    "es": "Superficie aprox.",
    "where": [
-    "src/modes/history.ts:309"
+    "src/modes/history.ts:351"
    ]
   },
   {
@@ -3243,8 +3337,8 @@
    "en": "Arboretums",
    "es": "Arboretos",
    "where": [
-    "src/layers/packs/green.ts:323",
-    "src/layers/packs/green.ts:352"
+    "src/layers/packs/green.ts:332",
+    "src/layers/packs/green.ts:363"
    ]
   },
   {
@@ -3307,7 +3401,7 @@
    "en": "Architectural styles",
    "es": "Estilos arquitectónicos",
    "where": [
-    "src/layers/packs/artmap.ts:189"
+    "src/layers/packs/artmap.ts:202"
    ]
   },
   {
@@ -3430,7 +3524,7 @@
    "en": "Arrows show which way each part of a plate moves: the longer, the faster (NNR-MORVEL56, from 1 to about 10 cm a year). Tap a plate for how fast that place moves.",
    "es": "Las flechas muestran hacia dónde se mueve cada parte de una placa: cuanto más larga, más rápido (NNR-MORVEL56, de 1 a unos 10 cm al año). Toca una placa para ver cuánto se mueve ese lugar.",
    "where": [
-    "src/layers/packs/earth.ts:126"
+    "src/layers/packs/earth.ts:129"
    ]
   },
   {
@@ -3476,7 +3570,7 @@
    "en": "Art museums",
    "es": "Museos de arte",
    "where": [
-    "src/layers/packs/artmap.ts:30"
+    "src/layers/packs/artmap.ts:32"
    ]
   },
   {
@@ -3694,6 +3788,13 @@
    "es": "En Tendaguru, Tanzania, vivía Giraffatitan, primo de Brachiosaurus: los continentes apenas empezaban a separarse.",
    "where": [
     "src/learn/tours.ts:436"
+   ]
+  },
+  {
+   "en": "At a past date only the impact craters made by then and the mines opened by then: the caves, geysers and hot springs have no dates here.",
+   "es": "En una fecha pasada solo se ven los cráteres de impacto formados hasta entonces y las minas abiertas hasta entonces: las cuevas, los géiseres y las aguas termales no tienen fechas aquí.",
+   "where": [
+    "src/layers/packs/inside.ts:527"
    ]
   },
   {
@@ -3981,7 +4082,8 @@
    "en": "Average temperature",
    "es": "Temperatura media",
    "where": [
-    "src/deeptime/deeptime.ts:670"
+    "src/deeptime/deeptime.ts:670",
+    "src/then/machine.ts:614"
    ]
   },
   {
@@ -4061,7 +4163,7 @@
    "es": "Volver",
    "where": [
     "src/app/i18n.ts:37",
-    "src/deeptime/deeptime.ts:1142",
+    "src/deeptime/deeptime.ts:1199",
     "src/legacy/legacy.ts:231",
     "src/ui/welcome.ts:83"
    ]
@@ -4110,10 +4212,20 @@
    ]
   },
   {
+   "en": "Back to today",
+   "es": "Volver a hoy",
+   "where": [
+    "src/then/machine.ts:354",
+    "src/then/machine.ts:354",
+    "src/then/machine.ts:402",
+    "src/then/machine.ts:402"
+   ]
+  },
+  {
    "en": "Back to today’s list",
    "es": "Volver a la lista de hoy",
    "where": [
-    "src/layers/packs/heritage.ts:242"
+    "src/layers/packs/heritage.ts:268"
    ]
   },
   {
@@ -4190,7 +4302,7 @@
    "en": "Bare",
    "es": "Sin plantas",
    "where": [
-    "src/layers/packs/green.ts:619"
+    "src/layers/packs/green.ts:655"
    ]
   },
   {
@@ -4304,8 +4416,8 @@
    "es": "Antes de 500",
    "where": [
     "src/artguide/data.ts:96",
-    "src/layers/packs/born.ts:23",
-    "src/layers/packs/heritage.ts:343"
+    "src/layers/packs/born.ts:25",
+    "src/layers/packs/heritage.ts:376"
    ]
   },
   {
@@ -4554,7 +4666,7 @@
    "en": "Best parks to see it",
    "es": "Mejores parques para verla",
    "where": [
-    "src/layers/packs/green.ts:257"
+    "src/layers/packs/green.ts:259"
    ]
   },
   {
@@ -4672,7 +4784,7 @@
    "en": "Bigger: more visitors a year",
    "es": "Más grande: más visitantes al año",
    "where": [
-    "src/layers/packs/artmap.ts:56"
+    "src/layers/packs/artmap.ts:58"
    ]
   },
   {
@@ -4710,7 +4822,7 @@
    "where": [
     "src/green/cards.ts:133",
     "src/layers/packs/climate.ts:97",
-    "src/layers/packs/green.ts:490"
+    "src/layers/packs/green.ts:526"
    ]
   },
   {
@@ -4739,7 +4851,7 @@
    "en": "Black and white smokers",
    "es": "Fumarolas negras y blancas",
    "where": [
-    "src/layers/packs/ocean.ts:337"
+    "src/layers/packs/ocean.ts:388"
    ]
   },
   {
@@ -4852,7 +4964,7 @@
    "en": "Border precision",
    "es": "Precisión de la frontera",
    "where": [
-    "src/modes/history.ts:310"
+    "src/modes/history.ts:352"
    ]
   },
   {
@@ -4860,6 +4972,15 @@
    "es": "Límites",
    "where": [
     "src/sky/sky.ts:349"
+   ]
+  },
+  {
+   "en": "Borders as of {0}",
+   "es": "Fronteras de {0}",
+   "where": [
+    "src/then/machine.ts:325",
+    "src/then/machine.ts:530",
+    "src/then/machine.ts:565"
    ]
   },
   {
@@ -4932,7 +5053,7 @@
    "en": "Born in {0}",
    "es": "Nacieron en {0}",
    "where": [
-    "src/layers/packs/born.ts:187",
+    "src/layers/packs/born.ts:205",
     "src/lives/lives.ts:174"
    ]
   },
@@ -4987,23 +5108,23 @@
     "src/green/cards.ts:88",
     "src/green/finder.ts:193",
     "src/guide/export.ts:19",
-    "src/layers/packs/green.ts:199"
+    "src/layers/packs/green.ts:201"
    ]
   },
   {
    "en": "Botanical gardens",
    "es": "Jardines botánicos",
    "where": [
-    "src/layers/packs/green.ts:316",
-    "src/layers/packs/green.ts:322",
-    "src/layers/packs/green.ts:352"
+    "src/layers/packs/green.ts:323",
+    "src/layers/packs/green.ts:331",
+    "src/layers/packs/green.ts:363"
    ]
   },
   {
    "en": "Botanical gardens where it grows wild",
    "es": "Jardines botánicos donde crece silvestre",
    "where": [
-    "src/layers/packs/green.ts:258"
+    "src/layers/packs/green.ts:260"
    ]
   },
   {
@@ -5066,7 +5187,7 @@
    "en": "Branch",
    "es": "Rama",
    "where": [
-    "src/layers/packs/facts.ts:88"
+    "src/layers/packs/facts.ts:92"
    ]
   },
   {
@@ -5146,6 +5267,13 @@
    "es": "Broad Street, Londres, 1854",
    "where": [
     "src/learn/tours.ts:646"
+   ]
+  },
+  {
+   "en": "Bronze Age kingdoms",
+   "es": "Los reinos de la Edad del Bronce",
+   "where": [
+    "src/then/when.ts:131"
    ]
   },
   {
@@ -5248,10 +5376,17 @@
    ]
   },
   {
+   "en": "Buildings Wikidata gives a style and a start date for. Tap one for its architect.",
+   "es": "Edificios con un estilo y una fecha de inicio en Wikidata. Toca uno para ver su arquitecto.",
+   "where": [
+    "src/layers/packs/artmap.ts:236"
+   ]
+  },
+  {
    "en": "Buildings Wikidata gives a style for. Tap one for its architect.",
    "es": "Edificios con un estilo en Wikidata. Toca uno para ver su arquitecto.",
    "where": [
-    "src/layers/packs/artmap.ts:219"
+    "src/layers/packs/artmap.ts:235"
    ]
   },
   {
@@ -5358,7 +5493,7 @@
    "en": "By depth",
    "es": "Por profundidad",
    "where": [
-    "src/layers/packs/ocean.ts:74"
+    "src/layers/packs/ocean.ts:77"
    ]
   },
   {
@@ -5407,7 +5542,7 @@
    "en": "By zone",
    "es": "Por zona",
    "where": [
-    "src/layers/packs/ocean.ts:74"
+    "src/layers/packs/ocean.ts:77"
    ]
   },
   {
@@ -5428,7 +5563,7 @@
    "en": "C (Europlug) fits most E, F, J, K and L sockets too.",
    "es": "El C (europeo) también entra en la mayoría de tomas E, F, J, K y L.",
    "where": [
-    "src/layers/packs/facts.ts:214"
+    "src/layers/packs/facts.ts:218"
    ]
   },
   {
@@ -5439,10 +5574,25 @@
    ]
   },
   {
+   "en": "CO₂ in the air",
+   "es": "CO₂ en el aire",
+   "where": [
+    "src/then/machine.ts:599",
+    "src/then/machine.ts:613"
+   ]
+  },
+  {
    "en": "CO₂ per person",
    "es": "CO₂ por persona",
    "where": [
     "src/tools/tools.ts:166"
+   ]
+  },
+  {
+   "en": "CO₂ {0} ppm",
+   "es": "CO₂ {0} ppm",
+   "where": [
+    "src/then/machine.ts:624"
    ]
   },
   {
@@ -5663,8 +5813,8 @@
    "es": "Tipo",
    "where": [
     "src/addons/filters.ts:243",
-    "src/layers/packs/heritage.ts:168",
-    "src/layers/packs/heritage.ts:311"
+    "src/layers/packs/heritage.ts:186",
+    "src/layers/packs/heritage.ts:344"
    ]
   },
   {
@@ -5692,7 +5842,14 @@
    "en": "Caves",
    "es": "Cuevas",
    "where": [
-    "src/layers/packs/inside.ts:314"
+    "src/layers/packs/inside.ts:450"
+   ]
+  },
+  {
+   "en": "Cenozoic",
+   "es": "Cenozoico",
+   "where": [
+    "src/then/when.ts:189"
    ]
   },
   {
@@ -5729,7 +5886,7 @@
    "en": "Certainty",
    "es": "Certeza",
    "where": [
-    "src/deeptime/deeptime.ts:946"
+    "src/deeptime/deeptime.ts:1002"
    ]
   },
   {
@@ -5808,6 +5965,13 @@
    "es": "Chapultepec, 1847",
    "where": [
     "src/learn/tours.ts:157"
+   ]
+  },
+  {
+   "en": "Charlemagne",
+   "es": "Carlomagno",
+   "where": [
+    "src/then/when.ts:140"
    ]
   },
   {
@@ -6081,7 +6245,7 @@
    "en": "Clear, poor water",
    "es": "Agua clara y pobre",
    "where": [
-    "src/layers/packs/ocean.ts:480"
+    "src/layers/packs/ocean.ts:567"
    ]
   },
   {
@@ -6227,7 +6391,7 @@
    "en": "Closest living relatives",
    "es": "Parientes vivos más cercanos",
    "where": [
-    "src/deeptime/deeptime.ts:927"
+    "src/deeptime/deeptime.ts:982"
    ]
   },
   {
@@ -6325,14 +6489,14 @@
    "en": "Cold current",
    "es": "Corriente fría",
    "where": [
-    "src/layers/packs/earth.ts:433"
+    "src/layers/packs/earth.ts:537"
    ]
   },
   {
    "en": "Cold seeps",
    "es": "Emanaciones frías",
    "where": [
-    "src/layers/packs/ocean.ts:337"
+    "src/layers/packs/ocean.ts:388"
    ]
   },
   {
@@ -6353,7 +6517,7 @@
    "en": "Colour",
    "es": "Color",
    "where": [
-    "src/layers/packs/ocean.ts:73"
+    "src/layers/packs/ocean.ts:76"
    ]
   },
   {
@@ -6367,9 +6531,9 @@
    "en": "Colour by",
    "es": "Colorear por",
    "where": [
-    "src/layers/packs/companies.ts:102",
-    "src/layers/packs/green.ts:489",
-    "src/layers/packs/heritage.ts:167"
+    "src/layers/packs/companies.ts:107",
+    "src/layers/packs/green.ts:525",
+    "src/layers/packs/heritage.ts:185"
    ]
   },
   {
@@ -6383,7 +6547,7 @@
    "en": "Colour in the world, country by country",
    "es": "Colorea el mundo, país por país",
    "where": [
-    "src/features.ts:122"
+    "src/features.ts:127"
    ]
   },
   {
@@ -6397,7 +6561,7 @@
    "en": "Colours",
    "es": "Colores",
    "where": [
-    "src/layers/packs/facts.ts:390",
+    "src/layers/packs/facts.ts:394",
     "src/mydata/panel.ts:129"
    ]
   },
@@ -6406,6 +6570,13 @@
    "es": "Colores: {0}.",
    "where": [
     "src/sky/scope-data.ts:133"
+   ]
+  },
+  {
+   "en": "Columbus reaches the Americas",
+   "es": "Colón llega a América",
+   "where": [
+    "src/then/when.ts:145"
    ]
   },
   {
@@ -6469,7 +6640,7 @@
    "en": "Companies of the world",
    "es": "Empresas del mundo",
    "where": [
-    "src/layers/packs/companies.ts:97",
+    "src/layers/packs/companies.ts:101",
     "src/learn/learn.ts:476"
    ]
   },
@@ -6503,14 +6674,14 @@
    "en": "Compare with",
    "es": "Comparar con",
    "where": [
-    "src/layers/packs/facts.ts:142"
+    "src/layers/packs/facts.ts:146"
    ]
   },
   {
    "en": "Compare with…",
    "es": "Comparar con…",
    "where": [
-    "src/ui/legend.ts:98"
+    "src/ui/legend.ts:107"
    ]
   },
   {
@@ -6576,7 +6747,7 @@
    "en": "Continent today",
    "es": "Continente actual",
    "where": [
-    "src/modes/paleo.ts:268"
+    "src/modes/paleo.ts:280"
    ]
   },
   {
@@ -6590,21 +6761,21 @@
    "en": "Continental collision",
    "es": "Colisión continental",
    "where": [
-    "src/layers/packs/earth.ts:21"
+    "src/layers/packs/earth.ts:24"
    ]
   },
   {
    "en": "Continental rift",
    "es": "Rift continental",
    "where": [
-    "src/layers/packs/earth.ts:18"
+    "src/layers/packs/earth.ts:21"
    ]
   },
   {
    "en": "Continental transform fault",
    "es": "Falla transformante continental",
    "where": [
-    "src/layers/packs/earth.ts:23"
+    "src/layers/packs/earth.ts:26"
    ]
   },
   {
@@ -6938,7 +7109,7 @@
    "where": [
     "src/app/i18n.ts:52",
     "src/fill/fill.ts:45",
-    "src/layers/packs/heritage.ts:312",
+    "src/layers/packs/heritage.ts:345",
     "src/master/master.ts:47",
     "src/master/world.ts:18"
    ]
@@ -7000,8 +7171,8 @@
    "en": "Country of the day",
    "es": "País del día",
    "where": [
-    "src/features.ts:151",
-    "src/features.ts:190",
+    "src/features.ts:156",
+    "src/features.ts:195",
     "src/fill/states.ts:313",
     "src/fill/states.ts:553"
    ]
@@ -7071,6 +7242,13 @@
    ]
   },
   {
+   "en": "Craters and mines by {0}",
+   "es": "Cráteres y minas hasta {0}",
+   "where": [
+    "src/layers/packs/inside.ts:525"
+   ]
+  },
+  {
    "en": "Credit groups",
    "es": "Grupos de créditos",
    "where": [
@@ -7102,7 +7280,7 @@
    "en": "Criteria",
    "es": "Criterios",
    "where": [
-    "src/layers/packs/heritage.ts:313"
+    "src/layers/packs/heritage.ts:346"
    ]
   },
   {
@@ -7179,22 +7357,22 @@
    "en": "Cultural",
    "es": "Culturales",
    "where": [
-    "src/layers/packs/heritage.ts:77",
-    "src/layers/packs/heritage.ts:161"
+    "src/layers/packs/heritage.ts:79",
+    "src/layers/packs/heritage.ts:179"
    ]
   },
   {
    "en": "Cultural and natural site",
    "es": "Sitio cultural y natural",
    "where": [
-    "src/layers/packs/heritage.ts:76"
+    "src/layers/packs/heritage.ts:78"
    ]
   },
   {
    "en": "Cultural site",
    "es": "Sitio cultural",
    "where": [
-    "src/layers/packs/heritage.ts:77"
+    "src/layers/packs/heritage.ts:79"
    ]
   },
   {
@@ -7387,8 +7565,8 @@
    "en": "Daily challenge",
    "es": "Reto del día",
    "where": [
-    "src/features.ts:175",
-    "src/features.ts:177",
+    "src/features.ts:180",
+    "src/features.ts:182",
     "src/learn/learn.ts:490",
     "src/learn/learn.ts:513",
     "src/learn/learn.ts:515"
@@ -7653,7 +7831,7 @@
    "en": "Debated",
    "es": "Debatido",
    "where": [
-    "src/deeptime/deeptime.ts:946",
+    "src/deeptime/deeptime.ts:1002",
     "src/legacy/legacy.ts:73"
    ]
   },
@@ -7696,7 +7874,7 @@
    "en": "Deep (300–700 km)",
    "es": "Profundos (300–700 km)",
    "where": [
-    "src/layers/packs/inside.ts:38"
+    "src/layers/packs/inside.ts:45"
    ]
   },
   {
@@ -7728,15 +7906,15 @@
     "src/deeptime/deeptime.ts:216",
     "src/deeptime/deeptime.ts:335",
     "src/deeptime/deeptime.ts:458",
-    "src/deeptime/deeptime.ts:1226"
+    "src/deeptime/deeptime.ts:1283"
    ]
   },
   {
    "en": "Deep time · {0}",
    "es": "Tiempo profundo · {0}",
    "where": [
-    "src/deeptime/deeptime.ts:1173",
-    "src/deeptime/deeptime.ts:1177"
+    "src/deeptime/deeptime.ts:1230",
+    "src/deeptime/deeptime.ts:1234"
    ]
   },
   {
@@ -7757,7 +7935,7 @@
    "en": "Deepest point near here",
    "es": "Lo más hondo cerca de aquí",
    "where": [
-    "src/layers/packs/ocean.ts:102"
+    "src/layers/packs/ocean.ts:105"
    ]
   },
   {
@@ -7836,11 +8014,11 @@
    "en": "Depth",
    "es": "Profundidad",
    "where": [
-    "src/layers/packs/inside.ts:60",
-    "src/layers/packs/inside.ts:132",
-    "src/layers/packs/inside.ts:379",
+    "src/layers/packs/inside.ts:71",
+    "src/layers/packs/inside.ts:149",
+    "src/layers/packs/inside.ts:550",
     "src/layers/packs/live.ts:134",
-    "src/layers/packs/ocean.ts:262"
+    "src/layers/packs/ocean.ts:313"
    ]
   },
   {
@@ -7954,7 +8132,7 @@
    "en": "Diameter",
    "es": "Diámetro",
    "where": [
-    "src/layers/packs/inside.ts:381",
+    "src/layers/packs/inside.ts:552",
     "src/space/space.ts:360"
    ]
   },
@@ -7984,7 +8162,7 @@
    "en": "Died in {0}",
    "es": "Murieron en {0}",
    "where": [
-    "src/layers/packs/born.ts:187",
+    "src/layers/packs/born.ts:205",
     "src/lives/lives.ts:175"
    ]
   },
@@ -8017,6 +8195,13 @@
    ]
   },
   {
+   "en": "Dinosaurs everywhere",
+   "es": "Dinosaurios por todas partes",
+   "where": [
+    "src/then/when.ts:116"
+   ]
+  },
+  {
    "en": "Directions are as your eyes see the sky right now, facing it with the ground below. The sky turns, so they change through the night.",
    "es": "Las direcciones son como tus ojos ven el cielo ahora mismo, de frente y con el suelo abajo. El cielo gira, así que cambian durante la noche.",
    "where": [
@@ -8027,7 +8212,7 @@
    "en": "Disappeared",
    "es": "Desaparecen",
    "where": [
-    "src/modes/history.ts:344"
+    "src/modes/history.ts:394"
    ]
   },
   {
@@ -8048,8 +8233,8 @@
    "en": "Discovered",
    "es": "Descubrimiento",
    "where": [
-    "src/layers/packs/ocean.ts:274",
-    "src/layers/packs/ocean.ts:331",
+    "src/layers/packs/ocean.ts:325",
+    "src/layers/packs/ocean.ts:382",
     "src/sky/elements.ts:194",
     "src/space/space.ts:372"
    ]
@@ -8178,7 +8363,7 @@
    "en": "Dormant or historic",
    "es": "Dormido o histórico",
    "where": [
-    "src/layers/packs/earth.ts:289"
+    "src/layers/packs/earth.ts:379"
    ]
   },
   {
@@ -8254,6 +8439,13 @@
    ]
   },
   {
+   "en": "Drag back in time, or step through the important dates",
+   "es": "Arrastra hacia el pasado o recorre las fechas importantes",
+   "where": [
+    "src/then/machine.ts:558"
+   ]
+  },
+  {
    "en": "Drag the sky to look around it.",
    "es": "Arrastra el cielo para mirar alrededor.",
    "where": [
@@ -8285,14 +8477,14 @@
    "en": "Drain the oceans",
    "es": "Vaciar los océanos",
    "where": [
-    "src/layers/packs/ocean.ts:136"
+    "src/layers/packs/ocean.ts:161"
    ]
   },
   {
    "en": "Draw a slice",
    "es": "Trazar un corte",
    "where": [
-    "src/layers/packs/inside.ts:121"
+    "src/layers/packs/inside.ts:137"
    ]
   },
   {
@@ -8328,6 +8520,13 @@
    "es": "Lecho de lago seco",
    "where": [
     "src/space/worlds.ts:232"
+   ]
+  },
+  {
+   "en": "Dry land, under the sea today ({0} m deep)",
+   "es": "Tierra firme, hoy bajo el mar ({0} m de profundidad)",
+   "where": [
+    "src/then/machine.ts:335"
    ]
   },
   {
@@ -8450,7 +8649,7 @@
    "en": "Each country striped with its national colours.",
    "es": "Cada país a rayas con sus colores nacionales.",
    "where": [
-    "src/layers/packs/facts.ts:372"
+    "src/layers/packs/facts.ts:376"
    ]
   },
   {
@@ -8464,14 +8663,14 @@
    "en": "Each ecoregion",
    "es": "Cada ecorregión",
    "where": [
-    "src/layers/packs/green.ts:491"
+    "src/layers/packs/green.ts:527"
    ]
   },
   {
    "en": "Each ecoregion in its own colour from RESOLVE’s map. Tap one for what lives there.",
    "es": "Cada ecorregión con su propio color del mapa de RESOLVE. Toca una para ver qué vive allí.",
    "where": [
-    "src/layers/packs/green.ts:550"
+    "src/layers/packs/green.ts:586"
    ]
   },
   {
@@ -8492,7 +8691,7 @@
    "en": "Each plant where people have seen it growing wild. Zoomed out, the best known of each area; zoom in for more. From GBIF sightings shared under open licences.",
    "es": "Cada planta donde se ha visto creciendo silvestre. De lejos, la más conocida de cada zona; acerca el mapa para ver más. A partir de avistamientos de GBIF compartidos con licencias abiertas.",
    "where": [
-    "src/layers/packs/green.ts:280"
+    "src/layers/packs/green.ts:282"
    ]
   },
   {
@@ -8520,7 +8719,7 @@
    "en": "Each with the best-known work there. Tap one for its works.",
    "es": "Cada uno con la obra más conocida que tiene. Toca uno para ver sus obras.",
    "where": [
-    "src/layers/packs/artmap.ts:137"
+    "src/layers/packs/artmap.ts:148"
    ]
   },
   {
@@ -8532,10 +8731,18 @@
    ]
   },
   {
+   "en": "Earlier stop",
+   "es": "Parada anterior",
+   "where": [
+    "src/then/machine.ts:387",
+    "src/then/machine.ts:387"
+   ]
+  },
+  {
    "en": "Earlier, or not known",
    "es": "Antes, o no se sabe",
    "where": [
-    "src/layers/packs/earth.ts:217"
+    "src/layers/packs/earth.ts:220"
    ]
   },
   {
@@ -8549,7 +8756,8 @@
    "en": "Early modern",
    "es": "Edad Moderna",
    "where": [
-    "src/modes/history.ts:37"
+    "src/modes/history.ts:37",
+    "src/then/when.ts:194"
    ]
   },
   {
@@ -8642,14 +8850,21 @@
    "en": "Earthquakes by depth",
    "es": "Terremotos por profundidad",
    "where": [
-    "src/layers/packs/inside.ts:55"
+    "src/layers/packs/inside.ts:64"
+   ]
+  },
+  {
+   "en": "Earthquakes of {0}, by depth",
+   "es": "Terremotos de {0}, por profundidad",
+   "where": [
+    "src/layers/packs/inside.ts:134"
    ]
   },
   {
    "en": "Earthquakes since 1970, by depth",
    "es": "Terremotos desde 1970, por profundidad",
    "where": [
-    "src/layers/packs/inside.ts:117"
+    "src/layers/packs/inside.ts:134"
    ]
   },
   {
@@ -8670,7 +8885,7 @@
    "en": "East of true north",
    "es": "Al este del norte verdadero",
    "where": [
-    "src/layers/packs/inside.ts:289"
+    "src/layers/packs/inside.ts:411"
    ]
   },
   {
@@ -8721,14 +8936,14 @@
    "en": "Ecoregions",
    "es": "Ecorregiones",
    "where": [
-    "src/layers/packs/green.ts:485"
+    "src/layers/packs/green.ts:521"
    ]
   },
   {
    "en": "Ecoregions by biome",
    "es": "Ecorregiones por bioma",
    "where": [
-    "src/layers/packs/green.ts:547"
+    "src/layers/packs/green.ts:583"
    ]
   },
   {
@@ -8767,6 +8982,13 @@
    ]
   },
   {
+   "en": "Egypt’s New Kingdom",
+   "es": "El Imperio Nuevo de Egipto",
+   "where": [
+    "src/then/when.ts:132"
+   ]
+  },
+  {
    "en": "Egypt’s New Kingdom has broken up, the Zhou have overthrown the Shang in China, and Phoenician cities trade across the Mediterranean.",
    "es": "El Reino Nuevo de Egipto se ha fragmentado, los Zhou han derrocado a los Shang en China y las ciudades fenicias comercian por el Mediterráneo.",
    "where": [
@@ -8791,7 +9013,7 @@
    "en": "Eight questions, the same for everyone today",
    "es": "Ocho preguntas, las mismas para todos hoy",
    "where": [
-    "src/features.ts:177",
+    "src/features.ts:182",
     "src/learn/learn.ts:493",
     "src/learn/learn.ts:514"
    ]
@@ -8800,7 +9022,7 @@
    "en": "Electricity",
    "es": "Electricidad",
    "where": [
-    "src/layers/packs/facts.ts:421"
+    "src/layers/packs/facts.ts:425"
    ]
   },
   {
@@ -8899,6 +9121,13 @@
    "es": "Los pingüinos emperador crían sobre el hielo marino en el oscuro invierno antártico. Mientras las hembras se alimentan en el mar, cada macho mantiene el huevo caliente sobre sus patas durante unos dos meses.",
    "where": [
     "src/learn/tours.ts:889"
+   ]
+  },
+  {
+   "en": "Empires across the oceans",
+   "es": "Imperios a través de los océanos",
+   "where": [
+    "src/then/when.ts:146"
    ]
   },
   {
@@ -9069,21 +9298,63 @@
    "en": "Erupted since 1900",
    "es": "Con erupciones desde 1900",
    "where": [
-    "src/layers/packs/earth.ts:230"
+    "src/layers/packs/earth.ts:277"
    ]
   },
   {
    "en": "Erupted since 2000",
    "es": "Con erupciones desde 2000",
    "where": [
-    "src/layers/packs/earth.ts:214"
+    "src/layers/packs/earth.ts:217"
+   ]
+  },
+  {
+   "en": "Erupting (bigger: a bigger eruption)",
+   "es": "En erupción (más grande: una erupción mayor)",
+   "where": [
+    "src/layers/packs/earth.ts:371"
+   ]
+  },
+  {
+   "en": "Erupting then",
+   "es": "En erupción entonces",
+   "where": [
+    "src/layers/packs/inside.ts:273"
+   ]
+  },
+  {
+   "en": "Erupting then · {0}",
+   "es": "En erupción entonces · {0}",
+   "where": [
+    "src/layers/packs/inside.ts:287"
+   ]
+  },
+  {
+   "en": "Eruption",
+   "es": "Erupción",
+   "where": [
+    "src/layers/packs/earth.ts:408"
+   ]
+  },
+  {
+   "en": "Eruptions under way that year, from the Smithsonian’s list of the last 12,000 years. Tap one for its dates and size.",
+   "es": "Erupciones en curso ese año, de la lista del Smithsonian de los últimos 12 000 años. Toca una para ver sus fechas y su tamaño.",
+   "where": [
+    "src/layers/packs/earth.ts:375"
+   ]
+  },
+  {
+   "en": "Eruptions within {0} years of the date, from the Smithsonian’s list of the last 12,000 years; older dates come mostly from radiocarbon and can be off by decades or centuries.",
+   "es": "Erupciones a menos de {0} años de la fecha, de la lista del Smithsonian de los últimos 12 000 años; las fechas antiguas vienen sobre todo del radiocarbono y pueden errar por décadas o siglos.",
+   "where": [
+    "src/layers/packs/earth.ts:376"
    ]
   },
   {
    "en": "Erupts about every",
    "es": "Erupciona más o menos cada",
    "where": [
-    "src/layers/packs/inside.ts:383"
+    "src/layers/packs/inside.ts:554"
    ]
   },
   {
@@ -9273,7 +9544,7 @@
    "en": "Every combination",
    "es": "Todas las combinaciones",
    "where": [
-    "src/layers/packs/facts.ts:194"
+    "src/layers/packs/facts.ts:198"
    ]
   },
   {
@@ -9336,14 +9607,14 @@
    "en": "Every country painted with its own flag.",
    "es": "Cada país pintado con su propia bandera.",
    "where": [
-    "src/layers/packs/facts.ts:342"
+    "src/layers/packs/facts.ts:346"
    ]
   },
   {
    "en": "Every country with its own colour; the colour family shows the continent.",
    "es": "Cada país con su propio color; la familia de color indica el continente.",
    "where": [
-    "src/layers/political.ts:17"
+    "src/layers/political.ts:20"
    ]
   },
   {
@@ -9371,7 +9642,7 @@
    "en": "Every earthquake of magnitude 5.5 or more since 1970, about 27,000, coloured by how deep it started: shallow under ridges and faults, down to 700 km under the trenches. Draw a slice to see them from the side.",
    "es": "Todos los terremotos de magnitud 5,5 o más desde 1970, unos 27 000, coloreados según la profundidad a la que empezaron: someros bajo dorsales y fallas, hasta 700 km bajo las fosas. Traza un corte para verlos de lado.",
    "where": [
-    "src/layers/packs/inside.ts:56"
+    "src/layers/packs/inside.ts:65"
    ]
   },
   {
@@ -9413,7 +9684,7 @@
    "en": "Every site on UNESCO’s World Heritage List, by category and year listed, with the sites in danger.",
    "es": "Todos los sitios de la Lista del Patrimonio Mundial de la UNESCO, por tipo y año de inscripción, con los sitios en peligro.",
    "where": [
-    "src/layers/packs/heritage.ts:155"
+    "src/layers/packs/heritage.ts:171"
    ]
   },
   {
@@ -9448,14 +9719,14 @@
    "en": "Everyone",
    "es": "Todos",
    "where": [
-    "src/layers/packs/born.ts:95"
+    "src/layers/packs/born.ts:110"
    ]
   },
   {
    "en": "Everything",
    "es": "Todo",
    "where": [
-    "src/layers/packs/inside.ts:327",
+    "src/layers/packs/inside.ts:492",
     "src/onmap/onmap.ts:43"
    ]
   },
@@ -9661,7 +9932,7 @@
    "en": "Fallen or gone",
    "es": "Caídos o desaparecidos",
    "where": [
-    "src/layers/packs/green.ts:418"
+    "src/layers/packs/green.ts:453"
    ]
   },
   {
@@ -9703,7 +9974,7 @@
    "en": "Famous trees",
    "es": "Árboles famosos",
    "where": [
-    "src/layers/packs/green.ts:380",
+    "src/layers/packs/green.ts:410",
     "src/play/pin.ts:27"
    ]
   },
@@ -9802,8 +10073,8 @@
    "en": "Field",
    "es": "Campo",
    "where": [
-    "src/layers/packs/born.ts:95",
-    "src/layers/packs/heritage.ts:385",
+    "src/layers/packs/born.ts:110",
+    "src/layers/packs/heritage.ts:437",
     "src/lives/born.ts:150"
    ]
   },
@@ -9889,7 +10160,7 @@
    "es": "Llena el mapa",
    "where": [
     "src/addons/panel.ts:218",
-    "src/features.ts:122",
+    "src/features.ts:127",
     "src/fill/fill.ts:131",
     "src/fill/fill.ts:745",
     "src/fill/fill.ts:899"
@@ -9908,7 +10179,7 @@
    "en": "Fill the map: the region of the day",
    "es": "Llena el mapa: la región del día",
    "where": [
-    "src/features.ts:187"
+    "src/features.ts:192"
    ]
   },
   {
@@ -9937,7 +10208,7 @@
    "en": "Fill the states: the country of the day",
    "es": "Llena los estados: el país del día",
    "where": [
-    "src/features.ts:192"
+    "src/features.ts:197"
    ]
   },
   {
@@ -10142,7 +10413,7 @@
    "en": "First World War",
    "es": "Primera Guerra Mundial",
    "where": [
-    "src/layers/packs/ocean.ts:351"
+    "src/layers/packs/ocean.ts:402"
    ]
   },
   {
@@ -10163,7 +10434,7 @@
    "en": "First grown about {0}",
    "es": "Primer cultivo hacia {0}",
    "where": [
-    "src/layers/packs/green.ts:818"
+    "src/layers/packs/green.ts:865"
    ]
   },
   {
@@ -10222,6 +10493,13 @@
    "where": [
     "src/wild/data.ts:38",
     "src/wild/finder.ts:60"
+   ]
+  },
+  {
+   "en": "Fish walk onto land",
+   "es": "Los peces salen a tierra",
+   "where": [
+    "src/then/when.ts:111"
    ]
   },
   {
@@ -10301,7 +10579,7 @@
    "en": "Flags on the map",
    "es": "Banderas en el mapa",
    "where": [
-    "src/layers/packs/facts.ts:341"
+    "src/layers/packs/facts.ts:345"
    ]
   },
   {
@@ -10379,7 +10657,7 @@
    "en": "Fold the legend",
    "es": "Ocultar la leyenda",
    "where": [
-    "src/ui/shell.ts:241"
+    "src/ui/shell.ts:254"
    ]
   },
   {
@@ -10563,7 +10841,7 @@
    "en": "Formerly",
    "es": "Antes",
    "where": [
-    "src/modes/history.ts:305"
+    "src/modes/history.ts:347"
    ]
   },
   {
@@ -10577,14 +10855,14 @@
    "en": "Fossils found at",
    "es": "Fósiles hallados en",
    "where": [
-    "src/deeptime/deeptime.ts:921"
+    "src/deeptime/deeptime.ts:976"
    ]
   },
   {
    "en": "Found",
    "es": "Hallado",
    "where": [
-    "src/layers/packs/ocean.ts:360"
+    "src/layers/packs/ocean.ts:411"
    ]
   },
   {
@@ -10739,14 +11017,14 @@
    "en": "From Wikidata.",
    "es": "De Wikidata.",
    "where": [
-    "src/layers/packs/ocean.ts:409"
+    "src/layers/packs/ocean.ts:480"
    ]
   },
   {
    "en": "From Wikidata. A garden’s card lists the plants of ours that grow wild around it.",
    "es": "De Wikidata. La ficha de cada jardín enumera las plantas nuestras que crecen silvestres a su alrededor.",
    "where": [
-    "src/layers/packs/green.ts:354"
+    "src/layers/packs/green.ts:365"
    ]
   },
   {
@@ -10852,7 +11130,7 @@
    "es": "Desde el Big Bang",
    "where": [
     "src/deeptime/deeptime.ts:68",
-    "src/deeptime/deeptime.ts:1227"
+    "src/deeptime/deeptime.ts:1284"
    ]
   },
   {
@@ -10950,6 +11228,13 @@
    ]
   },
   {
+   "en": "From the {0} hotspot",
+   "es": "Del punto caliente de {0}",
+   "where": [
+    "src/layers/packs/inside.ts:305"
+   ]
+  },
+  {
    "en": "From which period are its fossils?",
    "es": "¿De qué periodo son sus fósiles?",
    "where": [
@@ -10974,7 +11259,7 @@
    "en": "From {0} to today",
    "es": "Desde {0} hasta hoy",
    "where": [
-    "src/deeptime/deeptime.ts:913"
+    "src/deeptime/deeptime.ts:968"
    ]
   },
   {
@@ -11240,7 +11525,7 @@
    "en": "Garbage patch (approximate area)",
    "es": "Isla de basura (zona aproximada)",
    "where": [
-    "src/layers/packs/ocean.ts:558"
+    "src/layers/packs/ocean.ts:645"
    ]
   },
   {
@@ -11317,7 +11602,7 @@
    "en": "Geysers",
    "es": "Géiseres",
    "where": [
-    "src/layers/packs/inside.ts:315"
+    "src/layers/packs/inside.ts:451"
    ]
   },
   {
@@ -11437,14 +11722,15 @@
    "en": "Go to its time",
    "es": "Ir a su época",
    "where": [
-    "src/deeptime/deeptime.ts:931"
+    "src/deeptime/deeptime.ts:987"
    ]
   },
   {
    "en": "Go to that moment",
    "es": "Ir a ese momento",
    "where": [
-    "src/deeptime/deeptime.ts:957"
+    "src/deeptime/deeptime.ts:1013",
+    "src/deeptime/deeptime.ts:1014"
    ]
   },
   {
@@ -11529,6 +11815,13 @@
    "es": "Desaparecidos (en los últimos 500 años)",
    "where": [
     "src/layers/packs/wild.ts:182"
+   ]
+  },
+  {
+   "en": "Gone today",
+   "es": "Hoy desaparecidos",
+   "where": [
+    "src/layers/packs/green.ts:453"
    ]
   },
   {
@@ -11675,14 +11968,21 @@
    "en": "Greener and redder: more plankton, from the chlorophyll NASA’s MODIS sees (2024). Blank: cloud, sea ice or the polar night.",
    "es": "Más verde y rojo: más plancton, según la clorofila que ve MODIS de la NASA (2024). En blanco: nubes, hielo marino o la noche polar.",
    "where": [
-    "src/layers/packs/ocean.ts:482"
+    "src/layers/packs/ocean.ts:569"
    ]
   },
   {
    "en": "Greener: more leaves, from NASA’s MODIS vegetation index (2024). Blank: no reading (snow, cloud, the polar night).",
    "es": "Más verde: más hojas, según el índice de vegetación MODIS de la NASA (2024). En blanco: sin lectura (nieve, nubes, la noche polar).",
    "where": [
-    "src/layers/packs/green.ts:621"
+    "src/layers/packs/green.ts:657"
+   ]
+  },
+  {
+   "en": "Greenland and Antarctica, about as today",
+   "es": "Groenlandia y la Antártida, más o menos como hoy",
+   "where": [
+    "src/then/machine.ts:183"
    ]
   },
   {
@@ -11703,7 +12003,7 @@
    "en": "Grew",
    "es": "Crecen",
    "where": [
-    "src/modes/history.ts:345"
+    "src/modes/history.ts:395"
    ]
   },
   {
@@ -11896,8 +12196,8 @@
    "en": "Happening around now",
    "es": "Sucediendo por estas fechas",
    "where": [
-    "src/deeptime/deeptime.ts:977",
-    "src/deeptime/deeptime.ts:1026"
+    "src/deeptime/deeptime.ts:1034",
+    "src/deeptime/deeptime.ts:1083"
    ]
   },
   {
@@ -11992,9 +12292,9 @@
    "where": [
     "src/green/cards.ts:112",
     "src/green/data.ts:127",
-    "src/layers/packs/earth.ts:317",
-    "src/layers/packs/earth.ts:327",
-    "src/layers/packs/inside.ts:380"
+    "src/layers/packs/earth.ts:421",
+    "src/layers/packs/earth.ts:431",
+    "src/layers/packs/inside.ts:551"
    ]
   },
   {
@@ -12118,6 +12418,14 @@
    ]
   },
   {
+   "en": "Hide the bar (the date stays)",
+   "es": "Ocultar la barra (la fecha se mantiene)",
+   "where": [
+    "src/then/machine.ts:400",
+    "src/then/machine.ts:400"
+   ]
+  },
+  {
    "en": "Hide the text",
    "es": "Ocultar el texto",
    "where": [
@@ -12175,7 +12483,7 @@
    "es": "Punto más alto",
    "where": [
     "src/fill/fill.ts:85",
-    "src/layers/packs/facts.ts:415",
+    "src/layers/packs/facts.ts:419",
     "src/tools/tools.ts:169"
    ]
   },
@@ -12190,7 +12498,7 @@
    "en": "Highlight",
    "es": "Resaltar",
    "where": [
-    "src/layers/packs/green.ts:495"
+    "src/layers/packs/green.ts:531"
    ]
   },
   {
@@ -12366,14 +12674,14 @@
    "en": "Hot springs",
    "es": "Aguas termales",
    "where": [
-    "src/layers/packs/inside.ts:316"
+    "src/layers/packs/inside.ts:452"
    ]
   },
   {
    "en": "Hot springs on the sea floor: black smokers at 400 °C, Lost City’s white towers, cold seeps, and the life that lives on their chemistry instead of sunlight.",
    "es": "Manantiales calientes en el fondo del mar: fumarolas negras a 400 °C, las torres blancas de la Ciudad Perdida, emanaciones frías y la vida que se alimenta de su química en lugar de la luz del sol.",
    "where": [
-    "src/layers/packs/ocean.ts:308"
+    "src/layers/packs/ocean.ts:359"
    ]
   },
   {
@@ -12384,17 +12692,24 @@
    ]
   },
   {
+   "en": "Hotspot volcanoes by {0}",
+   "es": "Volcanes de puntos calientes hasta {0}",
+   "where": [
+    "src/layers/packs/inside.ts:283"
+   ]
+  },
+  {
    "en": "Hotspots and island chains",
    "es": "Puntos calientes y cadenas de islas",
    "where": [
-    "src/layers/packs/inside.ts:193"
+    "src/layers/packs/inside.ts:234"
    ]
   },
   {
    "en": "Hotspots and the chains they built",
    "es": "Puntos calientes y las cadenas que formaron",
    "where": [
-    "src/layers/packs/inside.ts:223"
+    "src/layers/packs/inside.ts:294"
    ]
   },
   {
@@ -12458,21 +12773,28 @@
    "en": "How far a company reaches is an estimate from Wikidata: the countries it works in and those of its subsidiaries. A dot is a town, in the colour of its best-known company; bigger, more companies.",
    "es": "El alcance de una empresa es una estimación a partir de Wikidata: los países donde trabaja y los de sus filiales. Un punto es una ciudad, del color de su empresa más conocida; más grande, más empresas.",
    "where": [
-    "src/layers/packs/companies.ts:148"
+    "src/layers/packs/companies.ts:153"
+   ]
+  },
+  {
+   "en": "How far it has moved since",
+   "es": "Cuánto se ha movido desde entonces",
+   "where": [
+    "src/layers/packs/inside.ts:431"
    ]
   },
   {
    "en": "How far it reaches",
    "es": "Hasta dónde llega",
    "where": [
-    "src/layers/packs/companies.ts:104"
+    "src/layers/packs/companies.ts:109"
    ]
   },
   {
    "en": "How green the land is, month by month, from NASA satellites: spring sweeps north in April and May, then south in October. The planet breathing in and out.",
    "es": "Qué tan verde está la tierra mes a mes, según satélites de la NASA: la primavera sube al norte en abril y mayo, y baja al sur en octubre. El planeta inhalando y exhalando.",
    "where": [
-    "src/layers/packs/green.ts:588"
+    "src/layers/packs/green.ts:624"
    ]
   },
   {
@@ -12486,7 +12808,7 @@
    "en": "How it got its name: {0}",
    "es": "Cómo recibió su nombre (en inglés): {0}",
    "where": [
-    "src/layers/packs/ocean.ts:275"
+    "src/layers/packs/ocean.ts:326"
    ]
   },
   {
@@ -12500,7 +12822,7 @@
    "en": "How much of each ecoregion is protected",
    "es": "Cuánto de cada ecorregión está protegido",
    "where": [
-    "src/layers/packs/green.ts:541"
+    "src/layers/packs/green.ts:577"
    ]
   },
   {
@@ -12514,14 +12836,14 @@
    "en": "How protected",
    "es": "Cuánto está protegida",
    "where": [
-    "src/layers/packs/green.ts:492"
+    "src/layers/packs/green.ts:528"
    ]
   },
   {
    "en": "How they move",
    "es": "Cómo se mueven",
    "where": [
-    "src/layers/packs/earth.ts:65"
+    "src/layers/packs/earth.ts:68"
    ]
   },
   {
@@ -12675,14 +12997,14 @@
    "en": "Hydrothermal vent",
    "es": "Fuente hidrotermal",
    "where": [
-    "src/layers/packs/ocean.ts:329"
+    "src/layers/packs/ocean.ts:380"
    ]
   },
   {
    "en": "Hydrothermal vents",
    "es": "Fuentes hidrotermales",
    "where": [
-    "src/layers/packs/ocean.ts:307"
+    "src/layers/packs/ocean.ts:358"
    ]
   },
   {
@@ -12749,6 +13071,13 @@
    ]
   },
   {
+   "en": "Ice ages",
+   "es": "Glaciaciones",
+   "where": [
+    "src/then/when.ts:190"
+   ]
+  },
+  {
    "en": "Ice can hide a wreck as well as depth. In November 1915 the pack ice of the Weddell Sea crushed Ernest Shackleton's Endurance, and she sank to 3,008 m under a sea that is often covered in thick ice. In 2022 the Endurance22 expedition sent underwater robots down from the icebreaker S.A. Agulhas II. On 5 March they found her upright and well preserved, with her name still clear on the stern.",
    "es": "El hielo puede esconder un naufragio tanto como la profundidad. En noviembre de 1915 el hielo marino del mar de Weddell aplastó el Endurance de Ernest Shackleton, que se hundió hasta 3 008 m bajo un mar a menudo cubierto de hielo grueso. En 2022 la expedición Endurance22 envió robots submarinos desde el rompehielos S.A. Agulhas II. El 5 de marzo lo encontraron erguido y bien conservado, con su nombre todavía legible en la popa.",
    "where": [
@@ -12760,6 +13089,21 @@
    "es": "Hielo sobre Gondwana",
    "where": [
     "src/learn/tours.ts:447"
+   ]
+  },
+  {
+   "en": "Ice sheet",
+   "es": "Capa de hielo",
+   "where": [
+    "src/then/machine.ts:535",
+    "src/then/machine.ts:540"
+   ]
+  },
+  {
+   "en": "Ice sheets",
+   "es": "Capas de hielo",
+   "where": [
+    "src/then/machine.ts:602"
    ]
   },
   {
@@ -12851,7 +13195,7 @@
    "en": "Impact craters",
    "es": "Cráteres de impacto",
    "where": [
-    "src/layers/packs/inside.ts:317"
+    "src/layers/packs/inside.ts:453"
    ]
   },
   {
@@ -13208,10 +13552,10 @@
    "en": "In danger",
    "es": "En peligro",
    "where": [
-    "src/layers/packs/heritage.ts:164",
-    "src/layers/packs/heritage.ts:267",
-    "src/layers/packs/heritage.ts:279",
-    "src/layers/packs/heritage.ts:317"
+    "src/layers/packs/heritage.ts:182",
+    "src/layers/packs/heritage.ts:296",
+    "src/layers/packs/heritage.ts:312",
+    "src/layers/packs/heritage.ts:350"
    ]
   },
   {
@@ -13232,7 +13576,7 @@
    "en": "In rivers, lakes and on shores",
    "es": "En ríos, lagos y costas",
    "where": [
-    "src/deeptime/deeptime.ts:989"
+    "src/deeptime/deeptime.ts:1046"
    ]
   },
   {
@@ -13330,7 +13674,7 @@
    "en": "In the Map style the countries are in one colour. For a colour per country, choose Atlas in Map → Map style and states.",
    "es": "En el estilo Mapa, los países van en un solo color. Para un color por país, elige Atlas en Mapa → Estilo del mapa y estados.",
    "where": [
-    "src/layers/political.ts:34"
+    "src/layers/political.ts:41"
    ]
   },
   {
@@ -13472,6 +13816,13 @@
    "es": "En el fangoso Solent, frente a Portsmouth, el buque de guerra Mary Rose de Enrique VIII se hundió el 19 de julio de 1545, a la vista del rey, durante una batalla contra una flota francesa. El sedimento cubrió pronto casi la mitad del casco, y con él miles de objetos, desde arcos largos hasta las pertenencias de la tripulación. Los buzos confirmaron el sitio en 1971, y el 11 de octubre de 1982 el casco salió del mar. Hoy se exhibe en Portsmouth, cerca de donde se hundió.",
    "where": [
     "src/learn/tours.ts:74"
+   ]
+  },
+  {
+   "en": "In the museums that hold them today, each with its best-known work. Works with no known date are left out. Tap one for its works.",
+   "es": "En los museos que las tienen hoy, cada uno con su obra más conocida. No se muestran las obras sin fecha conocida. Toca uno para ver sus obras.",
+   "where": [
+    "src/layers/packs/artmap.ts:149"
    ]
   },
   {
@@ -13784,7 +14135,7 @@
    "en": "Interactive world map. Drag to rotate, pinch or scroll to zoom, tap a country for details.",
    "es": "Mapa del mundo interactivo. Arrastra para girarlo, pellizca o desplázate para acercarte y toca un país para ver sus datos.",
    "where": [
-    "src/app/app.ts:298"
+    "src/app/app.ts:319"
    ]
   },
   {
@@ -13799,7 +14150,7 @@
    "en": "Intermediate (70–300 km)",
    "es": "Intermedios (70–300 km)",
    "where": [
-    "src/layers/packs/inside.ts:37"
+    "src/layers/packs/inside.ts:44"
    ]
   },
   {
@@ -13849,7 +14200,7 @@
    "en": "Invented by",
    "es": "Inventado por",
    "where": [
-    "src/layers/packs/heritage.ts:464"
+    "src/layers/packs/heritage.ts:522"
    ]
   },
   {
@@ -13864,7 +14215,7 @@
    "es": "Inventos",
    "where": [
     "src/app/i18n.ts:258",
-    "src/layers/packs/heritage.ts:472",
+    "src/layers/packs/heritage.ts:530",
     "src/learn/learn.ts:2630",
     "src/modes/stories.ts:214",
     "src/play/pin.ts:24"
@@ -13874,7 +14225,7 @@
    "en": "Inventions where they were made, from stone tools to the smartphone, by field and age.",
    "es": "Los inventos donde se hicieron, de las herramientas de piedra al teléfono inteligente, por campo y época.",
    "where": [
-    "src/layers/packs/heritage.ts:380"
+    "src/layers/packs/heritage.ts:430"
    ]
   },
   {
@@ -13953,7 +14304,7 @@
    "en": "It ate",
    "es": "Comía",
    "where": [
-    "src/deeptime/deeptime.ts:923"
+    "src/deeptime/deeptime.ts:978"
    ]
   },
   {
@@ -14136,7 +14487,7 @@
    "en": "It moves",
    "es": "Se mueve",
    "where": [
-    "src/layers/packs/earth.ts:140"
+    "src/layers/packs/earth.ts:143"
    ]
   },
   {
@@ -14235,8 +14586,8 @@
    "where": [
     "src/green/finder.ts:179",
     "src/layers/packs/fauna.ts:232",
-    "src/layers/packs/green.ts:263",
-    "src/layers/packs/green.ts:819",
+    "src/layers/packs/green.ts:265",
+    "src/layers/packs/green.ts:866",
     "src/layers/packs/wild.ts:213"
    ]
   },
@@ -14258,7 +14609,7 @@
    "en": "Its closest relatives among our plants (order {0}).",
    "es": "Sus parientes más cercanos entre nuestras plantas (orden {0}).",
    "where": [
-    "src/layers/packs/green.ts:214"
+    "src/layers/packs/green.ts:216"
    ]
   },
   {
@@ -14316,7 +14667,7 @@
    "es": "Sus parientes",
    "where": [
     "src/green/cards.ts:74",
-    "src/layers/packs/green.ts:219",
+    "src/layers/packs/green.ts:221",
     "src/layers/packs/wild.ts:167",
     "src/wild/cards.ts:70"
    ]
@@ -14346,7 +14697,7 @@
    "en": "Its volcanoes, older and older (Ma: millions of years)",
    "es": "Sus volcanes, cada vez más viejos (Ma: millones de años)",
    "where": [
-    "src/layers/packs/inside.ts:224"
+    "src/layers/packs/inside.ts:295"
    ]
   },
   {
@@ -14479,7 +14830,7 @@
    "en": "Journeys",
    "es": "Viajes",
    "where": [
-    "src/layers/packs/green.ts:779"
+    "src/layers/packs/green.ts:824"
    ]
   },
   {
@@ -14648,14 +14999,14 @@
    "en": "Kelp forest",
    "es": "Bosque de kelp",
    "where": [
-    "src/layers/packs/ocean.ts:521"
+    "src/layers/packs/ocean.ts:608"
    ]
   },
   {
    "en": "Kelp forests · {0}",
    "es": "Bosques de kelp · {0}",
    "where": [
-    "src/layers/packs/ocean.ts:528"
+    "src/layers/packs/ocean.ts:615"
    ]
   },
   {
@@ -14698,9 +15049,9 @@
    "es": "Tipo",
    "where": [
     "src/artguide/cards.ts:33",
-    "src/deeptime/deeptime.ts:945",
+    "src/deeptime/deeptime.ts:1001",
     "src/green/cards.ts:88",
-    "src/layers/packs/artmap.ts:109",
+    "src/layers/packs/artmap.ts:118",
     "src/sky/scope-views.ts:273"
    ]
   },
@@ -14772,6 +15123,13 @@
    "es": "Conocido",
    "where": [
     "src/master/world.ts:23"
+   ]
+  },
+  {
+   "en": "Known to have erupted by then",
+   "es": "Con erupciones conocidas hasta entonces",
+   "where": [
+    "src/layers/packs/earth.ts:372"
    ]
   },
   {
@@ -14880,6 +15238,13 @@
    ]
   },
   {
+   "en": "Land",
+   "es": "Tierra",
+   "where": [
+    "src/then/machine.ts:541"
+   ]
+  },
+  {
    "en": "Land heights and the sea floor (ETOPO1); sharper as you zoom in.",
    "es": "Alturas del terreno y el fondo marino (ETOPO1); más nítidas al acercarte.",
    "where": [
@@ -14890,14 +15255,21 @@
    "en": "Land under the sea",
    "es": "Tierra bajo el mar",
    "where": [
-    "src/layers/packs/ocean.ts:194"
+    "src/layers/packs/ocean.ts:245"
+   ]
+  },
+  {
+   "en": "Land under the sea then",
+   "es": "Tierra bajo el mar entonces",
+   "where": [
+    "src/layers/packs/ocean.ts:236"
    ]
   },
   {
    "en": "Land under the sea · {0} big cities",
    "es": "Tierra bajo el mar · {0} grandes ciudades",
    "where": [
-    "src/layers/packs/ocean.ts:194"
+    "src/layers/packs/ocean.ts:245"
    ]
   },
   {
@@ -14937,6 +15309,13 @@
    ]
   },
   {
+   "en": "Lands of other humans",
+   "es": "Tierras de otros humanos",
+   "where": [
+    "src/then/machine.ts:542"
+   ]
+  },
+  {
    "en": "Landslide",
    "es": "Deslizamiento",
    "where": [
@@ -14948,7 +15327,7 @@
    "es": "Idioma",
    "where": [
     "src/app/i18n.ts:47",
-    "src/layers/packs/facts.ts:94",
+    "src/layers/packs/facts.ts:98",
     "src/ui/welcome.ts:37",
     "src/ui/welcome.ts:46"
    ]
@@ -14957,7 +15336,7 @@
    "en": "Language family",
    "es": "Familia lingüística",
    "where": [
-    "src/layers/packs/facts.ts:87"
+    "src/layers/packs/facts.ts:91"
    ]
   },
   {
@@ -14981,7 +15360,7 @@
     "src/app/i18n.ts:88",
     "src/fill/fill.ts:51",
     "src/guide/guide.ts:605",
-    "src/layers/packs/facts.ts:81"
+    "src/layers/packs/facts.ts:85"
    ]
   },
   {
@@ -15052,22 +15431,22 @@
    "en": "Last erupted 1500–1899",
    "es": "Última erupción 1500–1899",
    "where": [
-    "src/layers/packs/earth.ts:216"
+    "src/layers/packs/earth.ts:219"
    ]
   },
   {
    "en": "Last erupted 1900–1999",
    "es": "Última erupción 1900–1999",
    "where": [
-    "src/layers/packs/earth.ts:215"
+    "src/layers/packs/earth.ts:218"
    ]
   },
   {
    "en": "Last eruption",
    "es": "Última erupción",
    "where": [
-    "src/layers/packs/earth.ts:319",
-    "src/layers/packs/earth.ts:329"
+    "src/layers/packs/earth.ts:423",
+    "src/layers/packs/earth.ts:433"
    ]
   },
   {
@@ -15098,6 +15477,14 @@
    "where": [
     "src/guide/guide.ts:262",
     "src/guide/guide.ts:488"
+   ]
+  },
+  {
+   "en": "Later stop",
+   "es": "Parada siguiente",
+   "where": [
+    "src/then/machine.ts:388",
+    "src/then/machine.ts:388"
    ]
   },
   {
@@ -15210,7 +15597,7 @@
    "en": "Left: where you started the line. Down: depth. Dots: the earthquakes, coloured by depth, bigger when stronger.",
    "es": "Izquierda: donde empezaste la línea. Abajo: profundidad. Puntos: los terremotos, coloreados por profundidad, más grandes cuanto más fuertes.",
    "where": [
-    "src/layers/packs/inside.ts:185"
+    "src/layers/packs/inside.ts:204"
    ]
   },
   {
@@ -15252,7 +15639,7 @@
    "en": "Legacy of the day",
    "es": "Legado del día",
    "where": [
-    "src/features.ts:239"
+    "src/features.ts:244"
    ]
   },
   {
@@ -15294,8 +15681,15 @@
    "en": "Length",
    "es": "Longitud",
    "where": [
-    "src/layers/packs/inside.ts:378",
+    "src/layers/packs/inside.ts:549",
     "src/wild/data.ts:100"
+   ]
+  },
+  {
+   "en": "Length of a day",
+   "es": "Duración de un día",
+   "where": [
+    "src/then/machine.ts:616"
    ]
   },
   {
@@ -15351,7 +15745,7 @@
    "en": "Let the water go: the continental shelves, the Ice Age land bridges at −120 m, the mid-ocean ridges and at last the trenches. Or raise the sea up to +70 m, if all the ice melted.",
    "es": "Deja ir el agua: las plataformas continentales, los puentes de tierra de la Edad de Hielo a −120 m, las dorsales oceánicas y al final las fosas. O sube el mar hasta +70 m, si se derritiera todo el hielo.",
    "where": [
-    "src/layers/packs/ocean.ts:137"
+    "src/layers/packs/ocean.ts:162"
    ]
   },
   {
@@ -15408,6 +15802,21 @@
    "es": "La vida en el hielo",
    "where": [
     "src/learn/tours.ts:884"
+   ]
+  },
+  {
+   "en": "Life then",
+   "es": "La vida de entonces",
+   "where": [
+    "src/then/life.ts:22",
+    "src/then/life.ts:43"
+   ]
+  },
+  {
+   "en": "Life then: {0}",
+   "es": "La vida de entonces: {0}",
+   "where": [
+    "src/then/life.ts:55"
    ]
   },
   {
@@ -15573,7 +15982,7 @@
    "en": "Listed",
    "es": "Inscrito",
    "where": [
-    "src/layers/packs/heritage.ts:310"
+    "src/layers/packs/heritage.ts:343"
    ]
   },
   {
@@ -15608,7 +16017,7 @@
    "en": "Listed: its shares are traded on a stock exchange. State-owned: a state or a government owns most of it, or a state-owned company does. Part of a group: another company owns it. A dot is a town, in the colour of its best-known company.",
    "es": "En bolsa: sus acciones se compran y venden en una bolsa de valores. Estatal: un Estado o un gobierno es su dueño principal, o lo es una empresa estatal. Parte de un grupo: otra empresa es su dueña. Un punto es una ciudad, del color de su empresa más conocida.",
    "where": [
-    "src/layers/packs/companies.ts:149"
+    "src/layers/packs/companies.ts:154"
    ]
   },
   {
@@ -15703,7 +16112,7 @@
    "es": "Vivió",
    "where": [
     "src/app/i18n.ts:347",
-    "src/deeptime/deeptime.ts:920"
+    "src/deeptime/deeptime.ts:975"
    ]
   },
   {
@@ -16127,7 +16536,7 @@
    "en": "Lush",
    "es": "Exuberante",
    "where": [
-    "src/layers/packs/green.ts:619"
+    "src/layers/packs/green.ts:655"
    ]
   },
   {
@@ -16247,7 +16656,7 @@
    "en": "Magnetic declination",
    "es": "Declinación magnética",
    "where": [
-    "src/layers/packs/inside.ts:303"
+    "src/layers/packs/inside.ts:439"
    ]
   },
   {
@@ -16261,8 +16670,8 @@
    "en": "Magnitude",
    "es": "Magnitud",
    "where": [
-    "src/layers/packs/inside.ts:61",
-    "src/layers/packs/inside.ts:133"
+    "src/layers/packs/inside.ts:72",
+    "src/layers/packs/inside.ts:150"
    ]
   },
   {
@@ -16297,7 +16706,7 @@
    "en": "Main language",
    "es": "Lengua principal",
    "where": [
-    "src/layers/packs/facts.ts:86",
+    "src/layers/packs/facts.ts:90",
     "src/layers/packs/regional.ts:240"
    ]
   },
@@ -16305,7 +16714,7 @@
    "en": "Main language, language families and branches of every country.",
    "es": "Lengua principal, familias y ramas lingüísticas de cada país.",
    "where": [
-    "src/layers/packs/facts.ts:82"
+    "src/layers/packs/facts.ts:86"
    ]
   },
   {
@@ -16370,28 +16779,28 @@
    "es": "Manglares",
    "where": [
     "src/green/data.ts:159",
-    "src/layers/packs/ocean.ts:524"
+    "src/layers/packs/ocean.ts:611"
    ]
   },
   {
    "en": "Mangroves and kelp forests",
    "es": "Manglares y bosques de kelp",
    "where": [
-    "src/layers/packs/ocean.ts:495"
+    "src/layers/packs/ocean.ts:582"
    ]
   },
   {
    "en": "Mangroves grow where the sea meets the land in the warm tropics: their roots shelter young fish and hold the coast against storms.",
    "es": "Los manglares crecen donde el mar se encuentra con la tierra en los trópicos cálidos: sus raíces protegen a los peces jóvenes y sostienen la costa ante las tormentas.",
    "where": [
-    "src/layers/packs/ocean.ts:524"
+    "src/layers/packs/ocean.ts:611"
    ]
   },
   {
    "en": "Mangroves · {0} ecoregions",
    "es": "Manglares · {0} ecorregiones",
    "where": [
-    "src/layers/packs/ocean.ts:528"
+    "src/layers/packs/ocean.ts:615"
    ]
   },
   {
@@ -16433,7 +16842,7 @@
    "en": "Mantle hotspot",
    "es": "Punto caliente del manto",
    "where": [
-    "src/layers/packs/inside.ts:232"
+    "src/layers/packs/inside.ts:313"
    ]
   },
   {
@@ -16447,7 +16856,7 @@
    "en": "Many sightings",
    "es": "Muchos avistamientos",
    "where": [
-    "src/layers/packs/green.ts:255",
+    "src/layers/packs/green.ts:257",
     "src/layers/packs/wild.ts:205"
    ]
   },
@@ -16466,8 +16875,8 @@
    "en": "Map games",
    "es": "Juegos en el mapa",
    "where": [
-    "src/features.ts:200",
-    "src/features.ts:202",
+    "src/features.ts:205",
+    "src/features.ts:207",
     "src/learn/progress.ts:377",
     "src/play/hop.ts:88",
     "src/play/menu.ts:82"
@@ -16687,8 +17096,8 @@
    "es": "Domina el mundo",
    "where": [
     "src/addons/panel.ts:219",
-    "src/features.ts:137",
-    "src/features.ts:140",
+    "src/features.ts:142",
+    "src/features.ts:145",
     "src/fill/fill.ts:831",
     "src/learn/learn.ts:501"
    ]
@@ -16719,7 +17128,7 @@
    "en": "Masterpieces",
    "es": "Obras maestras",
    "where": [
-    "src/layers/packs/artmap.ts:104",
+    "src/layers/packs/artmap.ts:111",
     "src/play/pin.ts:25"
    ]
   },
@@ -16946,7 +17355,7 @@
    "en": "Member of",
    "es": "Miembro de",
    "where": [
-    "src/layers/packs/facts.ts:458"
+    "src/layers/packs/facts.ts:462"
    ]
   },
   {
@@ -17019,6 +17428,13 @@
    "es": "Mesa (una colina de cima plana)",
    "where": [
     "src/space/worlds.ts:219"
+   ]
+  },
+  {
+   "en": "Mesozoic",
+   "es": "Mesozoico",
+   "where": [
+    "src/then/when.ts:188"
    ]
   },
   {
@@ -17138,7 +17554,8 @@
    "es": "Edad Media",
    "where": [
     "src/app/i18n.ts:189",
-    "src/modes/history.ts:36"
+    "src/modes/history.ts:36",
+    "src/then/when.ts:193"
    ]
   },
   {
@@ -17215,7 +17632,7 @@
    "en": "Mines",
    "es": "Minas",
    "where": [
-    "src/layers/packs/inside.ts:318"
+    "src/layers/packs/inside.ts:454"
    ]
   },
   {
@@ -17243,14 +17660,14 @@
    "en": "Mixed",
    "es": "Mixtos",
    "where": [
-    "src/layers/packs/heritage.ts:163"
+    "src/layers/packs/heritage.ts:181"
    ]
   },
   {
    "en": "Mixed (cultural and natural)",
    "es": "Mixtos (culturales y naturales)",
    "where": [
-    "src/layers/packs/heritage.ts:76"
+    "src/layers/packs/heritage.ts:78"
    ]
   },
   {
@@ -17264,7 +17681,8 @@
    "en": "Modern",
    "es": "Edad Contemporánea",
    "where": [
-    "src/modes/history.ts:38"
+    "src/modes/history.ts:38",
+    "src/then/when.ts:195"
    ]
   },
   {
@@ -17357,9 +17775,9 @@
    "where": [
     "src/layers/packs/climate.ts:234",
     "src/layers/packs/fauna.ts:244",
-    "src/layers/packs/green.ts:591",
-    "src/layers/packs/green.ts:670",
-    "src/layers/packs/ocean.ts:446"
+    "src/layers/packs/green.ts:627",
+    "src/layers/packs/green.ts:706",
+    "src/layers/packs/ocean.ts:533"
    ]
   },
   {
@@ -18077,14 +18495,14 @@
    "en": "National animals",
    "es": "Animales nacionales",
    "where": [
-    "src/layers/packs/facts.ts:291"
+    "src/layers/packs/facts.ts:295"
    ]
   },
   {
    "en": "National colours",
    "es": "Colores nacionales",
    "where": [
-    "src/layers/packs/facts.ts:371"
+    "src/layers/packs/facts.ts:375"
    ]
   },
   {
@@ -18099,7 +18517,7 @@
    "es": "Parque nacional",
    "where": [
     "src/green/finder.ts:193",
-    "src/layers/packs/green.ts:199",
+    "src/layers/packs/green.ts:201",
     "src/onmap/onmap.ts:40",
     "src/wild/cards.ts:82"
    ]
@@ -18129,8 +18547,8 @@
    "en": "Natural",
    "es": "Naturales",
    "where": [
-    "src/layers/packs/heritage.ts:75",
-    "src/layers/packs/heritage.ts:162"
+    "src/layers/packs/heritage.ts:77",
+    "src/layers/packs/heritage.ts:180"
    ]
   },
   {
@@ -18153,21 +18571,21 @@
    "en": "Natural resources",
    "es": "Recursos naturales",
    "where": [
-    "src/layers/packs/facts.ts:464"
+    "src/layers/packs/facts.ts:468"
    ]
   },
   {
    "en": "Natural resources: top producers",
    "es": "Recursos naturales: mayores productores",
    "where": [
-    "src/layers/packs/facts.ts:245"
+    "src/layers/packs/facts.ts:249"
    ]
   },
   {
    "en": "Natural site",
    "es": "Sitio natural",
    "where": [
-    "src/layers/packs/heritage.ts:75"
+    "src/layers/packs/heritage.ts:77"
    ]
   },
   {
@@ -18221,7 +18639,7 @@
    "es": "Reserva natural",
    "where": [
     "src/green/finder.ts:193",
-    "src/layers/packs/green.ts:199",
+    "src/layers/packs/green.ts:201",
     "src/wild/cards.ts:82"
    ]
   },
@@ -18243,7 +18661,7 @@
    "en": "Nature’s calendar",
    "es": "Calendario de la naturaleza",
    "where": [
-    "src/layers/packs/green.ts:666"
+    "src/layers/packs/green.ts:702"
    ]
   },
   {
@@ -18257,7 +18675,7 @@
    "en": "Nature’s calendar · {0}",
    "es": "Calendario de la naturaleza · {0}",
    "where": [
-    "src/layers/packs/green.ts:701"
+    "src/layers/packs/green.ts:737"
    ]
   },
   {
@@ -18328,7 +18746,7 @@
    "en": "Nearby boundary",
    "es": "Borde cercano",
    "where": [
-    "src/layers/packs/earth.ts:143"
+    "src/layers/packs/earth.ts:146"
    ]
   },
   {
@@ -18536,7 +18954,7 @@
    "en": "New achievement",
    "es": "Nuevo logro",
    "where": [
-    "src/features.ts:253"
+    "src/features.ts:258"
    ]
   },
   {
@@ -18611,7 +19029,7 @@
    "where": [
     "src/addons/player.ts:345",
     "src/addons/player.ts:588",
-    "src/deeptime/deeptime.ts:1143",
+    "src/deeptime/deeptime.ts:1200",
     "src/fill/fill.ts:518",
     "src/fill/states.ts:327"
    ]
@@ -18729,7 +19147,7 @@
    "es": "No",
    "where": [
     "src/compare/model.ts:101",
-    "src/layers/packs/facts.ts:62"
+    "src/layers/packs/facts.ts:66"
    ]
   },
   {
@@ -18792,7 +19210,7 @@
    "en": "No big changes.",
    "es": "Sin cambios grandes.",
    "where": [
-    "src/modes/history.ts:356"
+    "src/modes/history.ts:406"
    ]
   },
   {
@@ -18912,14 +19330,14 @@
    "en": "No life yet that we know of.",
    "es": "Aún no hay vida que conozcamos.",
    "where": [
-    "src/deeptime/deeptime.ts:994"
+    "src/deeptime/deeptime.ts:1051"
    ]
   },
   {
    "en": "No life yet: there is no Earth.",
    "es": "Aún no hay vida: no existe la Tierra.",
    "where": [
-    "src/deeptime/deeptime.ts:1021"
+    "src/deeptime/deeptime.ts:1078"
    ]
   },
   {
@@ -18934,6 +19352,13 @@
    "es": "Fin de la pena de muerte, 1786",
    "where": [
     "src/learn/tours.ts:218"
+   ]
+  },
+  {
+   "en": "No one knows where the land was this long ago",
+   "es": "Nadie sabe dónde estaba la tierra hace tanto tiempo",
+   "where": [
+    "src/then/machine.ts:316"
    ]
   },
   {
@@ -18961,7 +19386,7 @@
    "en": "No park or garden of ours lies in its range.",
    "es": "Ningún parque o jardín de los nuestros está en su área.",
    "where": [
-    "src/layers/packs/green.ts:204"
+    "src/layers/packs/green.ts:206"
    ]
   },
   {
@@ -19043,6 +19468,13 @@
    ]
   },
   {
+   "en": "No state or people on the map",
+   "es": "Sin estado ni pueblo en el mapa",
+   "where": [
+    "src/then/machine.ts:534"
+   ]
+  },
+  {
    "en": "No tour found here; try another place.",
    "es": "No hay vuelta aquí; prueba otro lugar.",
    "where": [
@@ -19074,7 +19506,7 @@
    "en": "None",
    "es": "Ninguna",
    "where": [
-    "src/layers/packs/facts.ts:166",
+    "src/layers/packs/facts.ts:170",
     "src/layers/packs/regional.ts:247"
    ]
   },
@@ -19118,7 +19550,7 @@
    "en": "None of its relatives is among our plants.",
    "es": "Ninguno de sus parientes está entre nuestras plantas.",
    "where": [
-    "src/layers/packs/green.ts:217"
+    "src/layers/packs/green.ts:219"
    ]
   },
   {
@@ -19220,7 +19652,7 @@
    "en": "North magnetic pole",
    "es": "Polo norte magnético",
    "where": [
-    "src/layers/packs/inside.ts:277"
+    "src/layers/packs/inside.ts:342"
    ]
   },
   {
@@ -19411,7 +19843,7 @@
    "en": "Notable buildings coloured by style, from Gothic cathedrals to Art Nouveau and today’s towers, with their architects.",
    "es": "Edificios destacados coloreados por estilo, de las catedrales góticas al art nouveau y las torres de hoy, con sus arquitectos.",
    "where": [
-    "src/layers/packs/artmap.ts:190"
+    "src/layers/packs/artmap.ts:203"
    ]
   },
   {
@@ -19443,7 +19875,7 @@
    "en": "Nothing",
    "es": "Nada",
    "where": [
-    "src/layers/packs/facts.ts:143"
+    "src/layers/packs/facts.ts:147"
    ]
   },
   {
@@ -19510,10 +19942,24 @@
    ]
   },
   {
+   "en": "Nothing this far back: the oldest is from {0}. Move the date forward to see it.",
+   "es": "Nada de una fecha tan lejana: lo más antiguo es de {0}. Adelanta la fecha para verlo.",
+   "where": [
+    "src/ui/legend.ts:70"
+   ]
+  },
+  {
    "en": "Nothing to play or see.",
    "es": "Nada para jugar o ver.",
    "where": [
     "src/addons/panel.ts:144"
+   ]
+  },
+  {
+   "en": "Nothing we know of lived then.",
+   "es": "No sabemos de nada que viviera entonces.",
+   "where": [
+    "src/then/life.ts:58"
    ]
   },
   {
@@ -19641,14 +20087,14 @@
    "en": "Ocean convergent",
    "es": "Convergente oceánica",
    "where": [
-    "src/layers/packs/earth.ts:20"
+    "src/layers/packs/earth.ts:23"
    ]
   },
   {
    "en": "Ocean currents",
    "es": "Corrientes oceánicas",
    "where": [
-    "src/layers/packs/earth.ts:386"
+    "src/layers/packs/earth.ts:490"
    ]
   },
   {
@@ -19662,21 +20108,21 @@
    "en": "Ocean garbage patches",
    "es": "Islas de basura del océano",
    "where": [
-    "src/layers/packs/ocean.ts:536"
+    "src/layers/packs/ocean.ts:623"
    ]
   },
   {
    "en": "Ocean ridge (spreading)",
    "es": "Dorsal oceánica (divergente)",
    "where": [
-    "src/layers/packs/earth.ts:17"
+    "src/layers/packs/earth.ts:20"
    ]
   },
   {
    "en": "Ocean transform fault",
    "es": "Falla transformante oceánica",
    "where": [
-    "src/layers/packs/earth.ts:22"
+    "src/layers/packs/earth.ts:25"
    ]
   },
   {
@@ -19799,7 +20245,7 @@
    "en": "Oldest dated volcano of its chain",
    "es": "Volcán fechado más viejo de su cadena",
    "where": [
-    "src/layers/packs/inside.ts:233"
+    "src/layers/packs/inside.ts:314"
    ]
   },
   {
@@ -20101,14 +20547,14 @@
    "en": "On the cosmic calendar, today is {0}: the Earth has not formed yet",
    "es": "En el calendario cósmico, hoy es {0}: la Tierra aún no se ha formado",
    "where": [
-    "src/deeptime/deeptime.ts:1193"
+    "src/deeptime/deeptime.ts:1250"
    ]
   },
   {
    "en": "On the cosmic calendar, today is {0}: {1}",
    "es": "En el calendario cósmico, hoy es {0}: {1}",
    "where": [
-    "src/deeptime/deeptime.ts:1194"
+    "src/deeptime/deeptime.ts:1251"
    ]
   },
   {
@@ -20116,6 +20562,13 @@
    "es": "En el borde del desierto, al oeste del actual El Cairo, tres faraones construyeron las pirámides de Guiza entre el 2600 y el 2500 a. C. aproximadamente, con la Gran Esfinge al lado.",
    "where": [
     "src/learn/tours.ts:172"
+   ]
+  },
+  {
+   "en": "On the eve of the First World War",
+   "es": "En vísperas de la Primera Guerra Mundial",
+   "where": [
+    "src/then/when.ts:152"
    ]
   },
   {
@@ -20182,7 +20635,7 @@
    "en": "On the maps",
    "es": "En los mapas",
    "where": [
-    "src/modes/history.ts:308"
+    "src/modes/history.ts:350"
    ]
   },
   {
@@ -20197,7 +20650,7 @@
    "es": "En la costa",
    "where": [
     "src/deeptime/deeptime.ts:115",
-    "src/layers/packs/ocean.ts:359"
+    "src/layers/packs/ocean.ts:410"
    ]
   },
   {
@@ -20226,7 +20679,7 @@
    "es": "Tal día como hoy",
    "where": [
     "src/addons/learn.ts:140",
-    "src/features.ts:168",
+    "src/features.ts:173",
     "src/learn/learn.ts:297",
     "src/learn/learn.ts:2932"
    ]
@@ -20375,7 +20828,7 @@
    "en": "Only about a quarter of the sea floor has been mapped in detail by ships (Seabed 2030); the rest is known from satellites, a few kilometres at a time.",
    "es": "Solo cerca de una cuarta parte del fondo marino se ha cartografiado en detalle con barcos (Seabed 2030); el resto se conoce por satélites, unos kilómetros a la vez.",
    "where": [
-    "src/layers/packs/ocean.ts:108"
+    "src/layers/packs/ocean.ts:111"
    ]
   },
   {
@@ -20389,7 +20842,7 @@
    "en": "Only microbes, too small to see.",
    "es": "Solo microbios, demasiado pequeños para verlos.",
    "where": [
-    "src/deeptime/deeptime.ts:994"
+    "src/deeptime/deeptime.ts:1051"
    ]
   },
   {
@@ -20407,6 +20860,13 @@
    ]
   },
   {
+   "en": "Only the gardens whose founding year Wikidata knows. A garden’s card lists the plants of ours that grow wild around it.",
+   "es": "Solo los jardines cuyo año de fundación conoce Wikidata. La ficha de cada jardín enumera las plantas nuestras que crecen silvestres a su alrededor.",
+   "where": [
+    "src/layers/packs/green.ts:366"
+   ]
+  },
+  {
    "en": "Only the inner core",
    "es": "Solo el núcleo interno",
    "where": [
@@ -20421,10 +20881,31 @@
    ]
   },
   {
+   "en": "Only the trees whose age or planting year is known. A dashed ring: kept secret to protect it, drawn at its park.",
+   "es": "Solo los árboles cuya edad o año de plantación se conoce. Anillo punteado: se mantiene en secreto para protegerlo y se dibuja en su parque.",
+   "where": [
+    "src/layers/packs/green.ts:456"
+   ]
+  },
+  {
    "en": "Only the view’s",
    "es": "Solo los de la vista",
    "where": [
     "src/ui/playlists.ts:243"
+   ]
+  },
+  {
+   "en": "Only the volcanoes built by then: the younger ones come later. Zoom in for the ages.",
+   "es": "Solo los volcanes formados hasta entonces: los más jóvenes llegan después. Acércate para ver las edades.",
+   "where": [
+    "src/layers/packs/inside.ts:289"
+   ]
+  },
+  {
+   "en": "Only the wrecks whose year is known (the grey ones from Wikidata seldom have one); a white ring marks those that sank around then.",
+   "es": "Solo los naufragios de año conocido (los grises de Wikidata casi nunca lo tienen); un anillo blanco marca los que se hundieron por entonces.",
+   "where": [
+    "src/layers/packs/ocean.ts:504"
    ]
   },
   {
@@ -20470,6 +20951,13 @@
    ]
   },
   {
+   "en": "Open Deep time here",
+   "es": "Abrir el tiempo profundo aquí",
+   "where": [
+    "src/then/machine.ts:641"
+   ]
+  },
+  {
    "en": "Open cluster",
    "es": "Cúmulo abierto",
    "where": [
@@ -20487,10 +20975,10 @@
    "en": "Open its story",
    "es": "Abrir su historia",
    "where": [
-    "src/deeptime/deeptime.ts:932",
-    "src/deeptime/deeptime.ts:958",
+    "src/deeptime/deeptime.ts:988",
+    "src/deeptime/deeptime.ts:1015",
     "src/green/cards.ts:200",
-    "src/layers/packs/heritage.ts:469",
+    "src/layers/packs/heritage.ts:527",
     "src/wild/cards.ts:71"
    ]
   },
@@ -20505,7 +20993,7 @@
    "en": "Open water",
    "es": "Agua abierta",
    "where": [
-    "src/layers/packs/ocean.ts:480"
+    "src/layers/packs/ocean.ts:567"
    ]
   },
   {
@@ -20513,6 +21001,13 @@
    "es": "Islas oceánicas",
    "where": [
     "src/app/i18n.ts:107"
+   ]
+  },
+  {
+   "en": "Opened",
+   "es": "Apertura",
+   "where": [
+    "src/layers/packs/inside.ts:555"
    ]
   },
   {
@@ -20568,7 +21063,7 @@
    "en": "Organisation",
    "es": "Organización",
    "where": [
-    "src/layers/packs/facts.ts:458"
+    "src/layers/packs/facts.ts:462"
    ]
   },
   {
@@ -20607,7 +21102,7 @@
    "es": "Otras combinaciones",
    "where": [
     "src/compare/compare.ts:182",
-    "src/layers/packs/facts.ts:209"
+    "src/layers/packs/facts.ts:213"
    ]
   },
   {
@@ -20697,6 +21192,13 @@
    ]
   },
   {
+   "en": "Our line splits from the chimpanzees",
+   "es": "Nuestro linaje se separa de los chimpancés",
+   "where": [
+    "src/then/when.ts:120"
+   ]
+  },
+  {
    "en": "Our neighbourhood",
    "es": "Nuestro vecindario",
    "where": [
@@ -20744,7 +21246,8 @@
    "es": "Fuera de África",
    "where": [
     "src/learn/tours.ts:404",
-    "src/learn/tours.ts:409"
+    "src/learn/tours.ts:409",
+    "src/then/when.ts:124"
    ]
   },
   {
@@ -20810,10 +21313,31 @@
    ]
   },
   {
+   "en": "Over North America and northern Europe, besides Greenland and Antarctica",
+   "es": "Sobre América del Norte y el norte de Europa, además de Groenlandia y la Antártida",
+   "where": [
+    "src/then/machine.ts:180"
+   ]
+  },
+  {
+   "en": "Over North America, besides Greenland and Antarctica",
+   "es": "Sobre América del Norte, además de Groenlandia y la Antártida",
+   "where": [
+    "src/then/machine.ts:181"
+   ]
+  },
+  {
    "en": "Over Paranal, in Chile’s Atacama Desert, one of the darkest skies on Earth, the Southern Cross shines in the south. Its long bar points toward the south celestial pole.",
    "es": "Sobre Paranal, en el desierto de Atacama, en Chile, uno de los cielos más oscuros de la Tierra, brilla al sur la Cruz del Sur. Su brazo largo apunta hacia el polo sur celeste.",
    "where": [
     "src/learn/tours.ts:857"
+   ]
+  },
+  {
+   "en": "Over northern Europe, besides Greenland and Antarctica",
+   "es": "Sobre el norte de Europa, además de Groenlandia y la Antártida",
+   "where": [
+    "src/then/machine.ts:182"
    ]
   },
   {
@@ -20845,10 +21369,24 @@
    ]
   },
   {
+   "en": "Oxygen fills the air",
+   "es": "El oxígeno llena el aire",
+   "where": [
+    "src/then/when.ts:106"
+   ]
+  },
+  {
    "en": "Oxygen from exploding giants",
    "es": "Oxígeno de gigantes que estallan",
    "where": [
     "src/learn/tours.ts:849"
+   ]
+  },
+  {
+   "en": "Oxygen in the air",
+   "es": "Oxígeno en el aire",
+   "where": [
+    "src/then/machine.ts:612"
    ]
   },
   {
@@ -20951,6 +21489,13 @@
    ]
   },
   {
+   "en": "Paleozoic",
+   "es": "Paleozoico",
+   "where": [
+    "src/then/when.ts:187"
+   ]
+  },
+  {
    "en": "Paleozoic (539–252 million years ago)",
    "es": "Paleozoico (hace 539–252 millones de años)",
    "where": [
@@ -20990,6 +21535,13 @@
    "es": "Pangea",
    "where": [
     "src/learn/tours.ts:101"
+   ]
+  },
+  {
+   "en": "Pangea starts to split",
+   "es": "Pangea empieza a dividirse",
+   "where": [
+    "src/then/when.ts:114"
    ]
   },
   {
@@ -21101,7 +21653,7 @@
    "en": "Parks, reserves and botanical gardens where {0} grows wild, those where people have shared the most sightings first. The numbers match the stars on the map (gardens in pink).",
    "es": "Parques, reservas y jardines botánicos donde {1} crece silvestre, primero aquellos donde más avistamientos se han compartido. Los números coinciden con las estrellas del mapa (jardines en rosa).",
    "where": [
-    "src/layers/packs/green.ts:196"
+    "src/layers/packs/green.ts:198"
    ]
   },
   {
@@ -21109,7 +21661,7 @@
    "es": "Parte de",
    "where": [
     "src/app/i18n.ts:95",
-    "src/modes/history.ts:307"
+    "src/modes/history.ts:349"
    ]
   },
   {
@@ -21177,7 +21729,7 @@
     "src/learn/learn.ts:2748",
     "src/master/master.ts:918",
     "src/space/around.ts:1261",
-    "src/ui/audio.ts:203"
+    "src/then/machine.ts:582"
    ]
   },
   {
@@ -21229,6 +21781,20 @@
    "es": "Atenas está habitada desde hace al menos 5000 años; hacia el 1400 a. C. una fortaleza micénica coronaba la Acrópolis. Según el mito, la ciudad debe su nombre a Atenea, pero los estudiosos creen que fue al revés.",
    "where": [
     "src/learn/tours.ts:197"
+   ]
+  },
+  {
+   "en": "People in the world",
+   "es": "Personas en el mundo",
+   "where": [
+    "src/then/machine.ts:598"
+   ]
+  },
+  {
+   "en": "People living then within each of today’s borders. Before 1800 these are a model’s estimates (HYDE), not counts.",
+   "es": "La gente que vivía entonces dentro de las fronteras de cada país de hoy. Antes de 1800 son estimaciones de un modelo (HYDE), no censos.",
+   "where": [
+    "src/then/population.ts:25"
    ]
   },
   {
@@ -21300,8 +21866,8 @@
    "en": "Period",
    "es": "Época",
    "where": [
-    "src/layers/packs/artmap.ts:110",
-    "src/layers/packs/heritage.ts:384"
+    "src/layers/packs/artmap.ts:119",
+    "src/layers/packs/heritage.ts:436"
    ]
   },
   {
@@ -21309,6 +21875,13 @@
    "es": "Persépolis",
    "where": [
     "src/learn/tours.ts:425"
+   ]
+  },
+  {
+   "en": "Persia, Greece and China’s states",
+   "es": "Persia, Grecia y los estados de China",
+   "where": [
+    "src/then/when.ts:134"
    ]
   },
   {
@@ -21383,6 +21956,13 @@
    ]
   },
   {
+   "en": "Pick a date in the past with the time bar to see what lived then.",
+   "es": "Elige una fecha del pasado con la barra del tiempo para ver lo que vivía entonces.",
+   "where": [
+    "src/then/life.ts:44"
+   ]
+  },
+  {
    "en": "Pick a life to follow it on the map. Each step is a place and a date, with the age they were, and the way from the last place is drawn. Tap a marker for its card, and \"Details\" for more.",
    "es": "Elige una vida para seguirla en el mapa. Cada paso es un lugar y una fecha, con la edad que tenía, y se dibuja el camino desde el lugar anterior. Toca un marcador para ver su ficha, y «Detalles» para saber más.",
    "where": [
@@ -21393,7 +21973,7 @@
    "en": "Pick a natural resource and see every country that has it, or compare two.",
    "es": "Elige un recurso natural y mira todos los países que lo tienen, o compara dos.",
    "where": [
-    "src/layers/packs/facts.ts:463"
+    "src/layers/packs/facts.ts:467"
    ]
   },
   {
@@ -21784,21 +22364,21 @@
    "en": "Plankton",
    "es": "Plancton",
    "where": [
-    "src/layers/packs/ocean.ts:478"
+    "src/layers/packs/ocean.ts:565"
    ]
   },
   {
    "en": "Plankton (chlorophyll)",
    "es": "Plancton (clorofila)",
    "where": [
-    "src/layers/packs/ocean.ts:445"
+    "src/layers/packs/ocean.ts:532"
    ]
   },
   {
    "en": "Plankton, the start of the sea’s food chain, blooming month by month from NASA’s satellites: the North Atlantic’s spring bloom, the upwelling off Peru and Namibia that feeds the whales. And the sea ice growing and melting through the year.",
    "es": "El plancton, el inicio de la cadena alimentaria del mar, floreciendo mes a mes según los satélites de la NASA: la floración de primavera del Atlántico Norte, el afloramiento frente a Perú y Namibia que alimenta a las ballenas. Y el hielo marino creciendo y derritiéndose a lo largo del año.",
    "where": [
-    "src/layers/packs/ocean.ts:441"
+    "src/layers/packs/ocean.ts:528"
    ]
   },
   {
@@ -21827,7 +22407,7 @@
    "en": "Plants and algae",
    "es": "Plantas y algas",
    "where": [
-    "src/deeptime/deeptime.ts:992"
+    "src/deeptime/deeptime.ts:1049"
    ]
   },
   {
@@ -21855,14 +22435,14 @@
    "en": "Plants of the world",
    "es": "Plantas del mundo",
    "where": [
-    "src/layers/packs/green.ts:224"
+    "src/layers/packs/green.ts:226"
    ]
   },
   {
    "en": "Plate",
    "es": "Placa",
    "where": [
-    "src/layers/packs/earth.ts:138"
+    "src/layers/packs/earth.ts:141"
    ]
   },
   {
@@ -21876,7 +22456,7 @@
    "en": "Plate boundaries",
    "es": "Bordes de placa",
    "where": [
-    "src/layers/packs/earth.ts:125"
+    "src/layers/packs/earth.ts:128"
    ]
   },
   {
@@ -21980,6 +22560,14 @@
    ]
   },
   {
+   "en": "Play through the stops",
+   "es": "Recorrer las paradas",
+   "where": [
+    "src/then/machine.ts:389",
+    "src/then/machine.ts:582"
+   ]
+  },
+  {
    "en": "Played {0} · solved {1} · at the first check {2}",
    "es": "Jugados {0} · resueltos {1} · a la primera {2}",
    "where": [
@@ -21997,7 +22585,7 @@
    "en": "Plug types",
    "es": "Tipos de enchufe",
    "where": [
-    "src/layers/packs/facts.ts:189"
+    "src/layers/packs/facts.ts:193"
    ]
   },
   {
@@ -22005,7 +22593,7 @@
    "es": "Enchufes",
    "where": [
     "src/guide/guide.ts:609",
-    "src/layers/packs/facts.ts:228"
+    "src/layers/packs/facts.ts:232"
    ]
   },
   {
@@ -22019,7 +22607,7 @@
    "en": "Plumes of hot rock rising through the mantle, and the chains of volcanoes they built as the plates slid over them: Hawaii, Yellowstone, Iceland, Réunion, the Galápagos. The older the volcano, the farther from the hotspot.",
    "es": "Columnas de roca caliente que suben por el manto, y las cadenas de volcanes que formaron mientras las placas se deslizaban encima: Hawái, Yellowstone, Islandia, Reunión, Galápagos. Cuanto más viejo el volcán, más lejos del punto caliente.",
    "where": [
-    "src/layers/packs/inside.ts:194"
+    "src/layers/packs/inside.ts:235"
    ]
   },
   {
@@ -22077,7 +22665,7 @@
    "en": "Political map",
    "es": "Mapa político",
    "where": [
-    "src/layers/political.ts:16"
+    "src/layers/political.ts:19"
    ]
   },
   {
@@ -22129,7 +22717,7 @@
    "en": "Position then",
    "es": "Posición entonces",
    "where": [
-    "src/modes/paleo.ts:269"
+    "src/modes/paleo.ts:281"
    ]
   },
   {
@@ -22162,6 +22750,13 @@
    ]
   },
   {
+   "en": "Precambrian",
+   "es": "Precámbrico",
+   "where": [
+    "src/then/when.ts:186"
+   ]
+  },
+  {
    "en": "Precambrian (until 539 million years ago)",
    "es": "Precámbrico (hasta hace 539 millones de años)",
    "where": [
@@ -22173,7 +22768,8 @@
    "es": "Prehistoria",
    "where": [
     "src/app/i18n.ts:187",
-    "src/modes/history.ts:34"
+    "src/modes/history.ts:34",
+    "src/then/when.ts:191"
    ]
   },
   {
@@ -22306,9 +22902,9 @@
    "en": "Put it on the map",
    "es": "Ponlo en el mapa",
    "where": [
-    "src/features.ts:123",
-    "src/features.ts:156",
-    "src/features.ts:195",
+    "src/features.ts:128",
+    "src/features.ts:161",
+    "src/features.ts:200",
     "src/onmap/onmap.ts:82",
     "src/onmap/onmap.ts:382"
    ]
@@ -22325,7 +22921,7 @@
    "en": "Put it on the map: today",
    "es": "Ponlo en el mapa: hoy",
    "where": [
-    "src/features.ts:197",
+    "src/features.ts:202",
     "src/onmap/onmap.ts:649"
    ]
   },
@@ -22505,7 +23101,7 @@
    "en": "Reach",
    "es": "Alcance",
    "where": [
-    "src/layers/packs/companies.ts:107"
+    "src/layers/packs/companies.ts:112"
    ]
   },
   {
@@ -22548,7 +23144,7 @@
    "es": "Leer en voz alta",
    "where": [
     "src/addons/player.ts:597",
-    "src/deeptime/deeptime.ts:1145",
+    "src/deeptime/deeptime.ts:1202",
     "src/learn/learn.ts:2763",
     "src/modes/stories.ts:1789",
     "src/ui/ambient.ts:91"
@@ -22658,14 +23254,14 @@
    "en": "Record holders",
    "es": "Récords",
    "where": [
-    "src/layers/packs/green.ts:386"
+    "src/layers/packs/green.ts:418"
    ]
   },
   {
    "en": "Record holders ({0})",
    "es": "Récords ({0})",
    "where": [
-    "src/layers/packs/green.ts:417"
+    "src/layers/packs/green.ts:451"
    ]
   },
   {
@@ -22747,8 +23343,8 @@
    "en": "Region of the day",
    "es": "Región del día",
    "where": [
-    "src/features.ts:145",
-    "src/features.ts:185",
+    "src/features.ts:150",
+    "src/features.ts:190",
     "src/fill/fill.ts:490",
     "src/fill/fill.ts:883"
    ]
@@ -22817,8 +23413,8 @@
    "en": "Remarkable trees",
    "es": "Árboles notables",
    "where": [
-    "src/layers/packs/green.ts:387",
-    "src/layers/packs/green.ts:418"
+    "src/layers/packs/green.ts:419",
+    "src/layers/packs/green.ts:452"
    ]
   },
   {
@@ -22839,42 +23435,42 @@
    "en": "Remind me of Put it on the map’s puzzle",
    "es": "Recuérdame el reto de Ponlo en el mapa",
    "where": [
-    "src/features.ts:196"
+    "src/features.ts:201"
    ]
   },
   {
    "en": "Remind me of the Daily challenge",
    "es": "Recuérdame el Reto del día",
    "where": [
-    "src/features.ts:176"
+    "src/features.ts:181"
    ]
   },
   {
    "en": "Remind me of the country of the day",
    "es": "Recuérdame el país del día",
    "where": [
-    "src/features.ts:191"
+    "src/features.ts:196"
    ]
   },
   {
    "en": "Remind me of the map games’ puzzles",
    "es": "Recuérdame los retos de los juegos en el mapa",
    "where": [
-    "src/features.ts:201"
+    "src/features.ts:206"
    ]
   },
   {
    "en": "Remind me of the region of the day",
    "es": "Recuérdame la región del día",
    "where": [
-    "src/features.ts:186"
+    "src/features.ts:191"
    ]
   },
   {
    "en": "Remind me to practise {0}",
    "es": "Recuérdame practicar {0}",
    "where": [
-    "src/features.ts:181"
+    "src/features.ts:186"
    ]
   },
   {
@@ -22890,7 +23486,7 @@
    "en": "Reminders",
    "es": "Recordatorios",
    "where": [
-    "src/features.ts:173",
+    "src/features.ts:178",
     "src/today/reminders.ts:375"
    ]
   },
@@ -22930,8 +23526,15 @@
    "en": "Removed from the list",
    "es": "Retirados de la lista",
    "where": [
-    "src/layers/packs/heritage.ts:165",
-    "src/layers/packs/heritage.ts:251"
+    "src/layers/packs/heritage.ts:183",
+    "src/layers/packs/heritage.ts:279"
+   ]
+  },
+  {
+   "en": "Removed from the list by {0}",
+   "es": "Retirados de la lista hasta {0}",
+   "where": [
+    "src/layers/packs/heritage.ts:276"
    ]
   },
   {
@@ -22952,7 +23555,7 @@
    "en": "Renamed",
    "es": "Cambian de nombre",
    "where": [
-    "src/modes/history.ts:354"
+    "src/modes/history.ts:404"
    ]
   },
   {
@@ -23002,8 +23605,8 @@
    "en": "Resource",
    "es": "Recurso",
    "where": [
-    "src/layers/packs/facts.ts:249",
-    "src/layers/packs/facts.ts:464"
+    "src/layers/packs/facts.ts:253",
+    "src/layers/packs/facts.ts:468"
    ]
   },
   {
@@ -23070,7 +23673,7 @@
    "en": "Rich in plankton",
    "es": "Rica en plancton",
    "where": [
-    "src/layers/packs/ocean.ts:480"
+    "src/layers/packs/ocean.ts:567"
    ]
   },
   {
@@ -23155,6 +23758,13 @@
    "es": "Rima (un canal largo y estrecho)",
    "where": [
     "src/space/worlds.ts:214"
+   ]
+  },
+  {
+   "en": "Ringed: new at the time ({0})",
+   "es": "Con anillo: nuevos en ese momento ({0})",
+   "where": [
+    "src/layers/packs/heritage.ts:489"
    ]
   },
   {
@@ -23279,6 +23889,13 @@
    ]
   },
   {
+   "en": "Rodinia, a supercontinent",
+   "es": "Rodinia, un supercontinente",
+   "where": [
+    "src/then/when.ts:107"
+   ]
+  },
+  {
    "en": "Rome",
    "es": "Roma",
    "where": [
@@ -23290,6 +23907,13 @@
    "es": "Roma 1960",
    "where": [
     "src/learn/tours.ts:464"
+   ]
+  },
+  {
+   "en": "Rome at its largest",
+   "es": "Roma en su máxima extensión",
+   "where": [
+    "src/then/when.ts:137"
    ]
   },
   {
@@ -23311,6 +23935,13 @@
    "es": "Roma acaba de vencer a Cartago en la segunda guerra púnica, la dinastía Han acaba de unificar China y los Maurya aún gobiernan casi toda la India.",
    "where": [
     "src/learn/detective.ts:22"
+   ]
+  },
+  {
+   "en": "Rome splits in two",
+   "es": "Roma se divide en dos",
+   "where": [
+    "src/then/when.ts:138"
    ]
   },
   {
@@ -23496,8 +24127,22 @@
    "en": "Sank",
    "es": "Se hundió",
    "where": [
-    "src/layers/packs/ocean.ts:358",
-    "src/layers/packs/ocean.ts:407"
+    "src/layers/packs/ocean.ts:409",
+    "src/layers/packs/ocean.ts:478"
+   ]
+  },
+  {
+   "en": "Sank around then",
+   "es": "Se hundió por entonces",
+   "where": [
+    "src/layers/packs/ocean.ts:464"
+   ]
+  },
+  {
+   "en": "Sank around then · {0}",
+   "es": "Se hundieron por entonces · {0}",
+   "where": [
+    "src/layers/packs/ocean.ts:502"
    ]
   },
   {
@@ -23749,7 +24394,7 @@
    "en": "Schematic paths.",
    "es": "Trazado esquemático.",
    "where": [
-    "src/layers/packs/earth.ts:433"
+    "src/layers/packs/earth.ts:537"
    ]
   },
   {
@@ -23835,17 +24480,39 @@
    ]
   },
   {
+   "en": "Sea",
+   "es": "Mar",
+   "where": [
+    "src/then/machine.ts:316",
+    "src/then/machine.ts:336"
+   ]
+  },
+  {
+   "en": "Sea as today",
+   "es": "Mar como hoy",
+   "where": [
+    "src/then/machine.ts:567"
+   ]
+  },
+  {
    "en": "Sea floor here",
    "es": "Fondo aquí",
    "where": [
-    "src/layers/packs/ocean.ts:273"
+    "src/layers/packs/ocean.ts:324"
    ]
   },
   {
    "en": "Sea floor left dry",
    "es": "Fondo marino que queda seco",
    "where": [
-    "src/layers/packs/ocean.ts:194"
+    "src/layers/packs/ocean.ts:245"
+   ]
+  },
+  {
+   "en": "Sea floor that was dry land",
+   "es": "Fondo marino que era tierra firme",
+   "where": [
+    "src/layers/packs/ocean.ts:236"
    ]
   },
   {
@@ -23859,8 +24526,8 @@
    "en": "Sea ice",
    "es": "Hielo marino",
    "where": [
-    "src/layers/packs/ocean.ts:445",
-    "src/layers/packs/ocean.ts:478"
+    "src/layers/packs/ocean.ts:532",
+    "src/layers/packs/ocean.ts:565"
    ]
   },
   {
@@ -23868,14 +24535,37 @@
    "es": "Nivel del mar",
    "where": [
     "src/deeptime/deeptime.ts:677",
-    "src/layers/packs/ocean.ts:140"
+    "src/layers/packs/ocean.ts:165",
+    "src/then/machine.ts:338"
+   ]
+  },
+  {
+   "en": "Sea level against today",
+   "es": "Nivel del mar respecto de hoy",
+   "where": [
+    "src/then/machine.ts:601",
+    "src/then/machine.ts:615"
    ]
   },
   {
    "en": "Sea level {0}{1}",
    "es": "Nivel del mar {0}{1}",
    "where": [
-    "src/layers/packs/ocean.ts:193"
+    "src/layers/packs/ocean.ts:244"
+   ]
+  },
+  {
+   "en": "Sea level {0}{1} · {2}",
+   "es": "Nivel del mar {0}{1} · {2}",
+   "where": [
+    "src/layers/packs/ocean.ts:235"
+   ]
+  },
+  {
+   "en": "Sea level · {0}",
+   "es": "Nivel del mar · {0}",
+   "where": [
+    "src/layers/packs/ocean.ts:233"
    ]
   },
   {
@@ -23884,6 +24574,20 @@
    "where": [
     "src/layers/packs/climate.ts:133",
     "src/layers/packs/climate.ts:138"
+   ]
+  },
+  {
+   "en": "Sea {0} m higher",
+   "es": "Mar {0} m más alto",
+   "where": [
+    "src/then/machine.ts:567"
+   ]
+  },
+  {
+   "en": "Sea {0} m lower",
+   "es": "Mar {0} m más bajo",
+   "where": [
+    "src/then/machine.ts:567"
    ]
   },
   {
@@ -23953,7 +24657,7 @@
    "en": "Second World War",
    "es": "Segunda Guerra Mundial",
    "where": [
-    "src/layers/packs/ocean.ts:352"
+    "src/layers/packs/ocean.ts:403"
    ]
   },
   {
@@ -23977,8 +24681,8 @@
    "es": "Sector",
    "where": [
     "src/companies/companies.ts:112",
-    "src/layers/packs/companies.ts:103",
-    "src/layers/packs/companies.ts:105"
+    "src/layers/packs/companies.ts:108",
+    "src/layers/packs/companies.ts:110"
    ]
   },
   {
@@ -24277,6 +24981,13 @@
    ]
   },
   {
+   "en": "Set a date on the bar to see the world then.",
+   "es": "Elige una fecha en la barra para ver el mundo de entonces.",
+   "where": [
+    "src/then/machine.ts:627"
+   ]
+  },
+  {
    "en": "Set by you on {0}.",
    "es": "Lo configuraste el {0}.",
    "where": [
@@ -24332,9 +25043,9 @@
    "en": "Settings and more",
    "es": "Ajustes y más",
    "where": [
-    "src/ui/shell.ts:200",
-    "src/ui/shell.ts:200",
-    "src/ui/shell.ts:310"
+    "src/ui/shell.ts:201",
+    "src/ui/shell.ts:201",
+    "src/ui/shell.ts:325"
    ]
   },
   {
@@ -24362,7 +25073,7 @@
    "en": "Shallow (0–70 km)",
    "es": "Someros (0–70 km)",
    "where": [
-    "src/layers/packs/inside.ts:36"
+    "src/layers/packs/inside.ts:43"
    ]
   },
   {
@@ -24394,15 +25105,15 @@
    "en": "Share of all time since the Big Bang that came after this moment: {0}%.",
    "es": "Parte de todo el tiempo desde el Big Bang que vino después de este momento: {0}%.",
    "where": [
-    "src/deeptime/deeptime.ts:1007",
-    "src/deeptime/deeptime.ts:1035"
+    "src/deeptime/deeptime.ts:1064",
+    "src/deeptime/deeptime.ts:1092"
    ]
   },
   {
    "en": "Share of world production",
    "es": "Parte de la producción mundial",
    "where": [
-    "src/layers/packs/facts.ts:251"
+    "src/layers/packs/facts.ts:255"
    ]
   },
   {
@@ -24487,14 +25198,14 @@
    "en": "Shipwreck",
    "es": "Naufragio",
    "where": [
-    "src/layers/packs/ocean.ts:406"
+    "src/layers/packs/ocean.ts:477"
    ]
   },
   {
    "en": "Shipwrecks",
    "es": "Naufragios",
    "where": [
-    "src/layers/packs/ocean.ts:365"
+    "src/layers/packs/ocean.ts:435"
    ]
   },
   {
@@ -24529,11 +25240,11 @@
    "en": "Show",
    "es": "Mostrar",
    "where": [
-    "src/layers/packs/born.ts:97",
-    "src/layers/packs/earth.ts:228",
-    "src/layers/packs/facts.ts:85",
-    "src/layers/packs/facts.ts:193",
-    "src/layers/packs/green.ts:229"
+    "src/layers/packs/born.ts:112",
+    "src/layers/packs/earth.ts:275",
+    "src/layers/packs/facts.ts:89",
+    "src/layers/packs/facts.ts:197",
+    "src/layers/packs/green.ts:231"
    ]
   },
   {
@@ -24653,7 +25364,7 @@
    "en": "Show the legend",
    "es": "Mostrar la leyenda",
    "where": [
-    "src/ui/shell.ts:241"
+    "src/ui/shell.ts:254"
    ]
   },
   {
@@ -24726,7 +25437,7 @@
    "en": "Shrank",
    "es": "Se reducen",
    "where": [
-    "src/modes/history.ts:346"
+    "src/modes/history.ts:396"
    ]
   },
   {
@@ -24839,14 +25550,14 @@
    "en": "Since 1946",
    "es": "Desde 1946",
    "where": [
-    "src/layers/packs/ocean.ts:353"
+    "src/layers/packs/ocean.ts:404"
    ]
   },
   {
    "en": "Since 1950",
    "es": "Desde 1950",
    "where": [
-    "src/layers/packs/born.ts:28"
+    "src/layers/packs/born.ts:30"
    ]
   },
   {
@@ -24861,7 +25572,7 @@
    "es": "Desde 2000",
    "where": [
     "src/companies/companies.ts:53",
-    "src/layers/packs/heritage.ts:348"
+    "src/layers/packs/heritage.ts:381"
    ]
   },
   {
@@ -24872,10 +25583,17 @@
    ]
   },
   {
+   "en": "Since then:",
+   "es": "Desde entonces:",
+   "where": [
+    "src/then/machine.ts:631"
+   ]
+  },
+  {
    "en": "Since {0}",
    "es": "Desde {0}",
    "where": [
-    "src/layers/packs/heritage.ts:465"
+    "src/layers/packs/heritage.ts:523"
    ]
   },
   {
@@ -24910,7 +25628,7 @@
    "en": "Sites taken off the list, and the years they were on it.",
    "es": "Sitios retirados de la lista y los años en que estuvieron en ella.",
    "where": [
-    "src/layers/packs/heritage.ts:259"
+    "src/layers/packs/heritage.ts:288"
    ]
   },
   {
@@ -24924,21 +25642,21 @@
    "en": "Six places in {0} to put on the map",
    "es": "Seis lugares de {0} para poner en el mapa",
    "where": [
-    "src/features.ts:197"
+    "src/features.ts:202"
    ]
   },
   {
    "en": "Six places of a country to put on the map, Wordle style",
    "es": "Seis lugares de un país para poner en el mapa, al estilo Wordle",
    "where": [
-    "src/features.ts:123"
+    "src/features.ts:128"
    ]
   },
   {
    "en": "Six places to put on the map",
    "es": "Seis lugares para poner en el mapa",
    "where": [
-    "src/features.ts:197"
+    "src/features.ts:202"
    ]
   },
   {
@@ -24946,10 +25664,10 @@
    "es": "Tamaño",
    "where": [
     "src/app/i18n.ts:336",
-    "src/deeptime/deeptime.ts:926",
+    "src/deeptime/deeptime.ts:981",
+    "src/layers/packs/earth.ts:409",
     "src/sky/galaxy.ts:362",
-    "src/sky/sky.ts:927",
-    "src/sky/sky.ts:951"
+    "src/sky/sky.ts:927"
    ]
   },
   {
@@ -25100,6 +25818,13 @@
    ]
   },
   {
+   "en": "Snowball Earth",
+   "es": "La Tierra bola de nieve",
+   "where": [
+    "src/then/when.ts:108"
+   ]
+  },
+  {
    "en": "Snæfellsjökull: the shadow of Scartaris",
    "es": "Snæfellsjökull: la sombra del Scartaris",
    "where": [
@@ -25154,7 +25879,7 @@
    "en": "Solid ice",
    "es": "Hielo compacto",
    "where": [
-    "src/layers/packs/ocean.ts:480"
+    "src/layers/packs/ocean.ts:567"
    ]
   },
   {
@@ -25238,7 +25963,14 @@
    "en": "Something from the past that we still use today",
    "es": "Algo del pasado que todavía usamos hoy",
    "where": [
-    "src/features.ts:239"
+    "src/features.ts:244"
+   ]
+  },
+  {
+   "en": "Something happening then",
+   "es": "Algo que pasaba entonces",
+   "where": [
+    "src/then/life.ts:61"
    ]
   },
   {
@@ -25322,6 +26054,13 @@
    ]
   },
   {
+   "en": "Sources: Our World in Data (HYDE, Gapminder, UN), NOAA ice cores and Mauna Loa, HadCRUT5, Kaufman et al. 2020, Spratt and Lisiecki 2016.",
+   "es": "Fuentes: Our World in Data (HYDE, Gapminder, ONU), núcleos de hielo y Mauna Loa de la NOAA, HadCRUT5, Kaufman et al. 2020, Spratt y Lisiecki 2016.",
+   "where": [
+    "src/then/machine.ts:646"
+   ]
+  },
+  {
    "en": "South America",
    "es": "América del Sur",
    "where": [
@@ -25336,7 +26075,7 @@
    "en": "South magnetic pole",
    "es": "Polo sur magnético",
    "where": [
-    "src/layers/packs/inside.ts:277"
+    "src/layers/packs/inside.ts:342"
    ]
   },
   {
@@ -25462,7 +26201,7 @@
    "where": [
     "src/app/i18n.ts:172",
     "src/space/around.ts:272",
-    "src/ui/legend.ts:147",
+    "src/ui/legend.ts:156",
     "src/ui/settings.ts:182"
    ]
   },
@@ -25541,7 +26280,7 @@
    "en": "Squares of about 150 km where people have shared sightings of it growing wild since 1970 (GBIF, open-licence records; no garden plants). Darker: more sightings, which also means more people looking.",
    "es": "Cuadros de unos 150 km donde se han compartido avistamientos de ella creciendo silvestre desde 1970 (GBIF, registros con licencia abierta; sin plantas de jardín). Más oscuro: más avistamientos, lo que también significa más gente observando.",
    "where": [
-    "src/layers/packs/green.ts:260"
+    "src/layers/packs/green.ts:262"
    ]
   },
   {
@@ -25759,7 +26498,7 @@
    "en": "State or province",
    "es": "Estado o provincia",
    "where": [
-    "src/ui/shell.ts:470"
+    "src/ui/shell.ts:488"
    ]
   },
   {
@@ -25782,7 +26521,7 @@
    "en": "Status",
    "es": "Estado",
    "where": [
-    "src/layers/packs/green.ts:230",
+    "src/layers/packs/green.ts:232",
     "src/layers/packs/wild.ts:179"
    ]
   },
@@ -25811,7 +26550,7 @@
    "en": "Steam (1850–1914)",
    "es": "Vapor (1850–1914)",
    "where": [
-    "src/layers/packs/ocean.ts:350"
+    "src/layers/packs/ocean.ts:401"
    ]
   },
   {
@@ -25867,7 +26606,7 @@
    "en": "Stop",
    "es": "Detener",
    "where": [
-    "src/deeptime/deeptime.ts:1144",
+    "src/deeptime/deeptime.ts:1201",
     "src/ui/audio.ts:256"
    ]
   },
@@ -26022,18 +26761,32 @@
    ]
   },
   {
+   "en": "Struck around then",
+   "es": "Impacto de esa época",
+   "where": [
+    "src/layers/packs/inside.ts:514"
+   ]
+  },
+  {
+   "en": "Struck around then · {0}",
+   "es": "Impacto de esa época · {0}",
+   "where": [
+    "src/layers/packs/inside.ts:526"
+   ]
+  },
+  {
    "en": "Style",
    "es": "Estilo",
    "where": [
     "src/artguide/cards.ts:60",
-    "src/layers/packs/artmap.ts:193"
+    "src/layers/packs/artmap.ts:208"
    ]
   },
   {
    "en": "Subduction zone",
    "es": "Zona de subducción",
    "where": [
-    "src/layers/packs/earth.ts:19"
+    "src/layers/packs/earth.ts:22"
    ]
   },
   {
@@ -26349,7 +27102,7 @@
    "en": "Tap a crop for when and where it was first grown, and its journey around the world. Turn on Journeys to see them all.",
    "es": "Toca un cultivo para ver cuándo y dónde se cultivó por primera vez, y su viaje por el mundo. Activa Viajes para verlos todos.",
    "where": [
-    "src/layers/packs/green.ts:825"
+    "src/layers/packs/green.ts:872"
    ]
   },
   {
@@ -26379,6 +27132,20 @@
    "es": "Toca un marcador para ver su ficha.",
    "where": [
     "src/addons/filters.ts:341"
+   ]
+  },
+  {
+   "en": "Tap a place for what it was like then.",
+   "es": "Toca un lugar para ver cómo era entonces.",
+   "where": [
+    "src/then/machine.ts:546"
+   ]
+  },
+  {
+   "en": "Tap a place for who held it. Old borders are approximate.",
+   "es": "Toca un lugar para ver quién lo tenía. Las fronteras antiguas son aproximadas.",
+   "where": [
+    "src/then/machine.ts:531"
    ]
   },
   {
@@ -26420,7 +27187,7 @@
    "en": "Tap an ecoregion for its plants and animals.",
    "es": "Toca una ecorregión para ver sus plantas y animales.",
    "where": [
-    "src/layers/packs/green.ts:550"
+    "src/layers/packs/green.ts:586"
    ]
   },
   {
@@ -26441,7 +27208,7 @@
    "en": "Tap anywhere for how far a compass there points from true north.",
    "es": "Toca cualquier lugar para ver cuánto se aparta una brújula del norte verdadero.",
    "where": [
-    "src/layers/packs/inside.ts:294"
+    "src/layers/packs/inside.ts:416"
    ]
   },
   {
@@ -26515,7 +27282,7 @@
    "en": "Tap one for its best-known works and the city’s art guide. Close up, museums that overlap move apart.",
    "es": "Toca uno para ver sus obras más conocidas y la guía de arte de la ciudad. De cerca, los museos que se enciman se separan.",
    "where": [
-    "src/layers/packs/artmap.ts:57"
+    "src/layers/packs/artmap.ts:59"
    ]
   },
   {
@@ -26722,7 +27489,7 @@
    "en": "Tap where the slice starts, then where it ends (across Japan, the Andes or Tonga).",
    "es": "Toca donde empieza el corte y luego donde termina (a través de Japón, los Andes o Tonga).",
    "where": [
-    "src/layers/packs/inside.ts:145"
+    "src/layers/packs/inside.ts:162"
    ]
   },
   {
@@ -26774,7 +27541,7 @@
    "en": "Tectonic plates",
    "es": "Placas tectónicas",
    "where": [
-    "src/layers/packs/earth.ts:61"
+    "src/layers/packs/earth.ts:64"
    ]
   },
   {
@@ -26866,6 +27633,13 @@
    "es": "Temperatura",
    "where": [
     "src/space/space.ts:370"
+   ]
+  },
+  {
+   "en": "Temperature against 1850–1900",
+   "es": "Temperatura respecto de 1850–1900",
+   "where": [
+    "src/then/machine.ts:600"
    ]
   },
   {
@@ -26968,6 +27742,13 @@
    ]
   },
   {
+   "en": "That is not a date I can read. Try 1066, 500 BC, 21,000 years ago or 66 Ma.",
+   "es": "No entiendo esa fecha. Prueba con 1066, 500 a. C., hace 21 000 años o 66 Ma.",
+   "where": [
+    "src/then/machine.ts:507"
+   ]
+  },
+  {
    "en": "That is the flag of {0}.",
    "es": "Esa es la bandera de {0}.",
    "where": [
@@ -27015,7 +27796,7 @@
    "en": "The 1,214 volcanoes that have erupted in the last 10,000 years (Smithsonian), coloured by their last eruption; 53 famous ones named. Three in four ring the Pacific.",
    "es": "Los 1214 volcanes que han hecho erupción en los últimos 10 000 años (Smithsonian), coloreados por su última erupción; 53 famosos con nombre. Tres de cada cuatro rodean el Pacífico.",
    "where": [
-    "src/layers/packs/earth.ts:225"
+    "src/layers/packs/earth.ts:271"
    ]
   },
   {
@@ -27071,14 +27852,14 @@
    "en": "The 53 famous ones",
    "es": "Los 53 famosos",
    "where": [
-    "src/layers/packs/earth.ts:231"
+    "src/layers/packs/earth.ts:278"
    ]
   },
   {
    "en": "The 54 plates of the Earth’s crust and how their edges move: ridges, trenches and faults.",
    "es": "Las 54 placas de la corteza y cómo se mueven sus bordes: dorsales, fosas y fallas.",
    "where": [
-    "src/layers/packs/earth.ts:62"
+    "src/layers/packs/earth.ts:65"
    ]
   },
   {
@@ -27183,7 +27964,7 @@
    "en": "The Arctic ice is smallest in September and largest in March; the Antarctic’s the other way round (2024).",
    "es": "El hielo del Ártico es mínimo en septiembre y máximo en marzo; el de la Antártida, al revés (2024).",
    "where": [
-    "src/layers/packs/ocean.ts:481"
+    "src/layers/packs/ocean.ts:568"
    ]
   },
   {
@@ -27419,6 +28200,13 @@
    ]
   },
   {
+   "en": "The Cambrian explosion",
+   "es": "La explosión cámbrica",
+   "where": [
+    "src/then/when.ts:109"
+   ]
+  },
+  {
    "en": "The Carina Nebula",
    "es": "La Nebulosa de Carina",
    "where": [
@@ -27468,6 +28256,13 @@
    ]
   },
   {
+   "en": "The Congress of Vienna",
+   "es": "El Congreso de Viena",
+   "where": [
+    "src/then/when.ts:150"
+   ]
+  },
+  {
    "en": "The Congress of Vienna, 1815",
    "es": "El Congreso de Viena, 1815",
    "where": [
@@ -27479,6 +28274,13 @@
    "es": "El Coricancha",
    "where": [
     "src/learn/tours.ts:317"
+   ]
+  },
+  {
+   "en": "The Crusades",
+   "es": "Las Cruzadas",
+   "where": [
+    "src/then/when.ts:142"
    ]
   },
   {
@@ -27521,6 +28323,13 @@
    ]
   },
   {
+   "en": "The Earth forms",
+   "es": "Se forma la Tierra",
+   "where": [
+    "src/then/when.ts:103"
+   ]
+  },
+  {
    "en": "The Earth from its first days to today.",
    "es": "La Tierra desde sus primeros días hasta hoy.",
    "where": [
@@ -27532,6 +28341,13 @@
    "es": "La Tierra desde sus primeros días hasta hoy: continentes en movimiento, vida del pasado, glaciaciones, el asteroide.",
    "where": [
     "src/deeptime/deeptime.ts:447"
+   ]
+  },
+  {
+   "en": "The Earth of the date: its borders, ice and coasts, or its continents",
+   "es": "La Tierra de la fecha: sus fronteras, hielo y costas, o sus continentes",
+   "where": [
+    "src/layers/political.ts:27"
    ]
   },
   {
@@ -27671,7 +28487,8 @@
    "en": "The Great Dying",
    "es": "La Gran Mortandad",
    "where": [
-    "src/learn/tours.ts:450"
+    "src/learn/tours.ts:450",
+    "src/then/when.ts:113"
    ]
   },
   {
@@ -27812,6 +28629,13 @@
    "es": "Llegan los irlandeses, 1847",
    "where": [
     "src/learn/tours.ts:184"
+   ]
+  },
+  {
+   "en": "The Iron Age",
+   "es": "La Edad del Hierro",
+   "where": [
+    "src/then/when.ts:133"
    ]
   },
   {
@@ -28067,6 +28891,13 @@
    "es": "La Gioconda llega a Francia",
    "where": [
     "src/learn/tours.ts:107"
+   ]
+  },
+  {
+   "en": "The Mongol Empire at its largest",
+   "es": "El Imperio mongol en su máxima extensión",
+   "where": [
+    "src/then/when.ts:143"
    ]
   },
   {
@@ -28379,7 +29210,7 @@
    "en": "The Satellite style shows the Earth from space. For a colour per country, choose Atlas in Map → Map style and states.",
    "es": "En el estilo Satélite se ve la Tierra desde el espacio. Para un color por país, elige Atlas en Mapa → Estilo del mapa y estados.",
    "where": [
-    "src/layers/political.ts:35"
+    "src/layers/political.ts:42"
    ]
   },
   {
@@ -28703,6 +29534,27 @@
    ]
   },
   {
+   "en": "The age of empires",
+   "es": "La era de los imperios",
+   "where": [
+    "src/then/when.ts:151"
+   ]
+  },
+  {
+   "en": "The age of kings",
+   "es": "La época de los reyes",
+   "where": [
+    "src/then/when.ts:148"
+   ]
+  },
+  {
+   "en": "The age of revolutions",
+   "es": "La era de las revoluciones",
+   "where": [
+    "src/then/when.ts:149"
+   ]
+  },
+  {
    "en": "The air is richer in oxygen than today: fires burn fiercely.",
    "es": "El aire tiene más oxígeno que hoy: los incendios arden con furia.",
    "where": [
@@ -28769,7 +29621,8 @@
    "en": "The asteroid",
    "es": "El asteroide",
    "where": [
-    "src/learn/tours.ts:453"
+    "src/learn/tours.ts:453",
+    "src/then/when.ts:117"
    ]
   },
   {
@@ -28846,7 +29699,7 @@
    "en": "The big triangles are 53 famous volcanoes. Tap one for its type, height and last eruption.",
    "es": "Los triángulos grandes son 53 volcanes famosos. Toca uno para ver su tipo, altura y última erupción.",
    "where": [
-    "src/layers/packs/earth.ts:293"
+    "src/layers/packs/earth.ts:383"
    ]
   },
   {
@@ -28867,14 +29720,14 @@
    "en": "The breathing planet",
    "es": "El planeta que respira",
    "where": [
-    "src/layers/packs/green.ts:587"
+    "src/layers/packs/green.ts:623"
    ]
   },
   {
    "en": "The breathing planet · {0}",
    "es": "El planeta que respira · {0}",
    "where": [
-    "src/layers/packs/green.ts:618"
+    "src/layers/packs/green.ts:654"
    ]
   },
   {
@@ -28882,6 +29735,13 @@
    "es": "El brigadeiro, 1945",
    "where": [
     "src/learn/tours.ts:347"
+   ]
+  },
+  {
+   "en": "The buildings begun by then",
+   "es": "Los edificios empezados hasta entonces",
+   "where": [
+    "src/layers/packs/artmap.ts:207"
    ]
   },
   {
@@ -29020,6 +29880,13 @@
    ]
   },
   {
+   "en": "The coal forests",
+   "es": "Los bosques del carbón",
+   "where": [
+    "src/then/when.ts:112"
+   ]
+  },
+  {
    "en": "The code and fonts it is built with",
    "es": "El código y las tipografías con que está hecha",
    "where": [
@@ -29034,10 +29901,24 @@
    ]
   },
   {
+   "en": "The coldest point of the last ice age",
+   "es": "El momento más frío de la última glaciación",
+   "where": [
+    "src/then/when.ts:126"
+   ]
+  },
+  {
    "en": "The coming months from {0}, worked out on your device; eclipses for the year ahead.",
    "es": "Los próximos meses desde {0}, calculados en tu dispositivo; los eclipses del año que viene.",
    "where": [
     "src/sky/scope-extras.ts:135"
+   ]
+  },
+  {
+   "en": "The companies founded by then",
+   "es": "Las empresas fundadas hasta entonces",
+   "where": [
+    "src/layers/packs/companies.ts:105"
    ]
   },
   {
@@ -29052,6 +29933,20 @@
    "es": "La brújula en el mar",
    "where": [
     "src/learn/tours.ts:779"
+   ]
+  },
+  {
+   "en": "The compass needles are only for today (the World Magnetic Model 2025): at a past date the map shows just where the magnetic poles were.",
+   "es": "Las agujas de brújula son solo para hoy (el Modelo Magnético Mundial 2025): en una fecha pasada el mapa muestra solo dónde estaban los polos magnéticos.",
+   "where": [
+    "src/layers/packs/inside.ts:405"
+   ]
+  },
+  {
+   "en": "The continents where they were then, with their seas. Tap the land for what lived there; Deep time tells the whole story.",
+   "es": "Los continentes donde estaban entonces, con sus mares. Toca la tierra para ver qué vivía allí; Tiempo profundo cuenta toda la historia.",
+   "where": [
+    "src/then/machine.ts:526"
    ]
   },
   {
@@ -29076,10 +29971,24 @@
    ]
   },
   {
+   "en": "The craters made and the mines opened by then",
+   "es": "Los cráteres formados y las minas abiertas hasta entonces",
+   "where": [
+    "src/layers/packs/inside.ts:490"
+   ]
+  },
+  {
    "en": "The credits could not load. Try again with a connection.",
    "es": "No se pudieron cargar los créditos. Vuelve a intentarlo con conexión.",
    "where": [
     "src/ui/credits.ts:67"
+   ]
+  },
+  {
+   "en": "The crops grown by then, and how far they had spread",
+   "es": "Los cultivos que ya se cultivaban entonces y hasta dónde habían llegado",
+   "where": [
+    "src/layers/packs/green.ts:823"
    ]
   },
   {
@@ -29149,7 +30058,7 @@
    "en": "The deepest start about 700 km down, inside plates that sink into the mantle under Tonga, Japan and South America. The bigger the dot, the stronger the quake.",
    "es": "Los más profundos empiezan a unos 700 km, dentro de placas que se hunden en el manto bajo Tonga, Japón y Sudamérica. Cuanto más grande el punto, más fuerte el sismo.",
    "where": [
-    "src/layers/packs/inside.ts:119"
+    "src/layers/packs/inside.ts:131"
    ]
   },
   {
@@ -29163,7 +30072,7 @@
    "en": "The deepest: {0}",
    "es": "El más profundo: {0}",
    "where": [
-    "src/layers/packs/ocean.ts:418"
+    "src/layers/packs/ocean.ts:488"
    ]
   },
   {
@@ -29195,6 +30104,13 @@
    ]
   },
   {
+   "en": "The earthquakes of that year",
+   "es": "Los terremotos de ese año",
+   "where": [
+    "src/layers/packs/inside.ts:69"
+   ]
+  },
+  {
    "en": "The eight biogeographic realms of Wallace: where animal families live, plus the Wallace Line.",
    "es": "Las ocho regiones biogeográficas de Wallace y la línea de Wallace.",
    "where": [
@@ -29223,10 +30139,31 @@
    ]
   },
   {
+   "en": "The end of the Second World War",
+   "es": "El fin de la Segunda Guerra Mundial",
+   "where": [
+    "src/then/when.ts:153"
+   ]
+  },
+  {
    "en": "The end of the armoured fish",
    "es": "El fin de los peces acorazados",
    "where": [
     "src/learn/tours.ts:449"
+   ]
+  },
+  {
+   "en": "The end of the empires",
+   "es": "El fin de los imperios",
+   "where": [
+    "src/then/when.ts:154"
+   ]
+  },
+  {
+   "en": "The end of the ice age",
+   "es": "El fin de la glaciación",
+   "where": [
+    "src/then/when.ts:127"
    ]
   },
   {
@@ -29290,14 +30227,21 @@
    "en": "The famous ones",
    "es": "Los famosos",
    "where": [
-    "src/layers/packs/ocean.ts:369"
+    "src/layers/packs/ocean.ts:441"
    ]
   },
   {
    "en": "The famous ones are bigger; zoom in for the rest.",
    "es": "Los famosos son más grandes; acércate para ver el resto.",
    "where": [
-    "src/layers/packs/inside.ts:357"
+    "src/layers/packs/inside.ts:522"
+   ]
+  },
+  {
+   "en": "The famous trees already growing then",
+   "es": "Los árboles famosos que ya crecían entonces",
+   "where": [
+    "src/layers/packs/green.ts:415"
    ]
   },
   {
@@ -29357,6 +30301,13 @@
    ]
   },
   {
+   "en": "The first Homo sapiens",
+   "es": "Los primeros Homo sapiens",
+   "where": [
+    "src/then/when.ts:122"
+   ]
+  },
+  {
    "en": "The first Lunar Roving Vehicle carried David Scott and James Irwin along Hadley Rille, at the foot of the Apennine mountains.",
    "es": "El primer vehículo lunar llevó a David Scott y James Irwin junto a la Rima Hadley, al pie de los montes Apeninos.",
    "where": [
@@ -29406,10 +30357,24 @@
    ]
   },
   {
+   "en": "The first birds",
+   "es": "Las primeras aves",
+   "where": [
+    "src/then/when.ts:115"
+   ]
+  },
+  {
    "en": "The first café, 1685",
    "es": "El primer café, 1685",
    "where": [
     "src/learn/tours.ts:250"
+   ]
+  },
+  {
+   "en": "The first cities and writing",
+   "es": "Las primeras ciudades y la escritura",
+   "where": [
+    "src/then/when.ts:130"
    ]
   },
   {
@@ -29434,10 +30399,31 @@
    ]
   },
   {
+   "en": "The first farmers",
+   "es": "Los primeros agricultores",
+   "where": [
+    "src/then/when.ts:128"
+   ]
+  },
+  {
    "en": "The first final decided on penalties: after 0–0, Roberto Baggio shot over the bar and Brazil won a fourth title.",
    "es": "La primera final decidida por penales: tras el 0-0, Roberto Baggio la mandó por encima del travesaño y Brasil ganó su cuarto título.",
    "where": [
     "src/learn/tours.ts:483"
+   ]
+  },
+  {
+   "en": "The first life",
+   "es": "La primera vida",
+   "where": [
+    "src/then/when.ts:105"
+   ]
+  },
+  {
+   "en": "The first mass extinction",
+   "es": "La primera extinción masiva",
+   "where": [
+    "src/then/when.ts:110"
    ]
   },
   {
@@ -29459,6 +30445,13 @@
    "es": "Los primeros Juegos modernos, 1896",
    "where": [
     "src/learn/tours.ts:205"
+   ]
+  },
+  {
+   "en": "The first oceans",
+   "es": "Los primeros océanos",
+   "where": [
+    "src/then/when.ts:104"
    ]
   },
   {
@@ -29501,21 +30494,21 @@
    "en": "The first time in Earth’s history",
    "es": "La primera vez en la historia de la Tierra",
    "where": [
-    "src/deeptime/deeptime.ts:949"
+    "src/deeptime/deeptime.ts:1005"
    ]
   },
   {
    "en": "The first time in the solar system’s history",
    "es": "La primera vez en la historia del sistema solar",
    "where": [
-    "src/deeptime/deeptime.ts:950"
+    "src/deeptime/deeptime.ts:1006"
    ]
   },
   {
    "en": "The first time in the universe’s history",
    "es": "La primera vez en la historia del universo",
    "where": [
-    "src/deeptime/deeptime.ts:951"
+    "src/deeptime/deeptime.ts:1007"
    ]
   },
   {
@@ -29557,7 +30550,7 @@
    "en": "The forests of the coast: mangroves in warm shallow seas, and the great kelp forests of cold rich water, from California to Tasmania.",
    "es": "Los bosques de la costa: los manglares en mares cálidos y poco profundos, y los grandes bosques de kelp de aguas frías y ricas, de California a Tasmania.",
    "where": [
-    "src/layers/packs/ocean.ts:496"
+    "src/layers/packs/ocean.ts:583"
    ]
   },
   {
@@ -29586,6 +30579,13 @@
    "es": "El gamelán de Java",
    "where": [
     "src/learn/tours.ts:720"
+   ]
+  },
+  {
+   "en": "The gardens founded by then",
+   "es": "Los jardines fundados hasta entonces",
+   "where": [
+    "src/layers/packs/green.ts:328"
    ]
   },
   {
@@ -29669,7 +30669,7 @@
    "en": "The great warm and cold surface currents, flowing in real time.",
    "es": "Las grandes corrientes cálidas y frías de superficie, fluyendo en vivo.",
    "where": [
-    "src/layers/packs/earth.ts:387"
+    "src/layers/packs/earth.ts:491"
    ]
   },
   {
@@ -29750,6 +30750,13 @@
    ]
   },
   {
+   "en": "The hottest world",
+   "es": "El mundo más caluroso",
+   "where": [
+    "src/then/when.ts:118"
+   ]
+  },
+  {
    "en": "The iPhone, 2007",
    "es": "El iPhone, 2007",
    "where": [
@@ -29757,10 +30764,24 @@
    ]
   },
   {
+   "en": "The ice ages begin",
+   "es": "Empiezan las glaciaciones",
+   "where": [
+    "src/then/when.ts:121"
+   ]
+  },
+  {
    "en": "The ice giants. Uranus spins tipped on its side; Neptune, the farthest planet, has winds of over 2,000 km/h.",
    "es": "Los gigantes helados. Urano gira tumbado de costado; Neptuno, el planeta más lejano, tiene vientos de más de 2000 km/h.",
    "where": [
     "src/learn/tours.ts:827"
+   ]
+  },
+  {
+   "en": "The inventions made by then, with the ones new at the time ringed",
+   "es": "Los inventos hechos hasta entonces, con anillo los que eran nuevos en ese momento",
+   "where": [
+    "src/layers/packs/heritage.ts:434"
    ]
   },
   {
@@ -29796,6 +30817,13 @@
    "es": "El mayor desierto cálido: en algunos lugares solo llueve una vez en varios años.",
    "where": [
     "src/learn/tours.ts:85"
+   ]
+  },
+  {
+   "en": "The last Neanderthals, cave art",
+   "es": "Los últimos neandertales, el arte rupestre",
+   "where": [
+    "src/then/when.ts:125"
    ]
   },
   {
@@ -29851,14 +30879,14 @@
    "en": "The living ocean",
    "es": "El océano vivo",
    "where": [
-    "src/layers/packs/ocean.ts:440"
+    "src/layers/packs/ocean.ts:527"
    ]
   },
   {
    "en": "The longest and deepest caves, geysers and hot springs, the craters left by asteroids (Chicxulub, Vredefort, Meteor Crater) and famous mines from Wieliczka to Mponeng.",
    "es": "Las cuevas más largas y profundas, géiseres y aguas termales, los cráteres que dejaron asteroides (Chicxulub, Vredefort, el Cráter del Meteoro) y minas famosas, de Wieliczka a Mponeng.",
    "where": [
-    "src/layers/packs/inside.ts:323"
+    "src/layers/packs/inside.ts:486"
    ]
   },
   {
@@ -29900,21 +30928,35 @@
    "en": "The magnetic Earth",
    "es": "La Tierra magnética",
    "where": [
-    "src/layers/packs/inside.ts:244"
+    "src/layers/packs/inside.ts:345"
    ]
   },
   {
    "en": "The magnetic field changes every year; this is the World Magnetic Model for today.",
    "es": "El campo magnético cambia cada año; este es el Modelo Magnético Mundial para hoy.",
    "where": [
-    "src/layers/packs/inside.ts:305"
+    "src/layers/packs/inside.ts:441"
+   ]
+  },
+  {
+   "en": "The magnetic poles in {0}",
+   "es": "Los polos magnéticos en {0}",
+   "where": [
+    "src/layers/packs/inside.ts:403"
    ]
   },
   {
    "en": "The magnetic poles since 1590",
    "es": "Los polos magnéticos desde 1590",
    "where": [
-    "src/layers/packs/inside.ts:292"
+    "src/layers/packs/inside.ts:414"
+   ]
+  },
+  {
+   "en": "The magnetic poles wander as the molten iron of the outer core flows.",
+   "es": "Los polos magnéticos se desplazan a medida que fluye el hierro fundido del núcleo externo.",
+   "where": [
+    "src/layers/packs/inside.ts:432"
    ]
   },
   {
@@ -29984,7 +31026,7 @@
    "en": "The museums of the art guide, sized by visitors a year; a tap shows their best-known works.",
    "es": "Los museos de la guía de arte, por visitantes al año; un toque muestra sus obras más conocidas.",
    "where": [
-    "src/layers/packs/artmap.ts:31"
+    "src/layers/packs/artmap.ts:33"
    ]
   },
   {
@@ -29998,7 +31040,7 @@
    "en": "The names of the sea floor: the Mariana Trench, the Mid-Atlantic Ridge, the Emperor Seamounts and 5,000 more, from GEBCO’s gazetteer of undersea feature names.",
    "es": "Los nombres del fondo del mar: la fosa de las Marianas, la dorsal mesoatlántica, los montes submarinos del Emperador y 5 000 más, del nomenclátor de formas submarinas de GEBCO.",
    "where": [
-    "src/layers/packs/ocean.ts:224"
+    "src/layers/packs/ocean.ts:275"
    ]
   },
   {
@@ -30012,7 +31054,7 @@
    "en": "The national animal of each country, shown with its emoji.",
    "es": "El animal nacional de cada país, con su emoji.",
    "where": [
-    "src/layers/packs/facts.ts:292"
+    "src/layers/packs/facts.ts:296"
    ]
   },
   {
@@ -30069,7 +31111,7 @@
    "en": "The oceans coloured by how deep they are: the sunlit shelves, the twilight and midnight zones, the abyss and the trenches. Tap the sea for its depth. From NOAA’s ETOPO 2022.",
    "es": "Los océanos coloreados según su profundidad: las plataformas iluminadas, las zonas de penumbra y de medianoche, el abismo y las fosas. Toca el mar para ver su profundidad. Del ETOPO 2022 de la NOAA.",
    "where": [
-    "src/layers/packs/ocean.ts:70"
+    "src/layers/packs/ocean.ts:73"
    ]
   },
   {
@@ -30146,7 +31188,7 @@
    "en": "The other biomes",
    "es": "Los demás biomas",
    "where": [
-    "src/layers/packs/green.ts:549"
+    "src/layers/packs/green.ts:585"
    ]
   },
   {
@@ -30154,6 +31196,20 @@
    "es": "El laúd árabe llega a Córdoba",
    "where": [
     "src/learn/tours.ts:721"
+   ]
+  },
+  {
+   "en": "The people alive then, where they were born",
+   "es": "Las personas que vivían entonces, donde nacieron",
+   "where": [
+    "src/layers/packs/born.ts:108"
+   ]
+  },
+  {
+   "en": "The people living then in each of today’s countries",
+   "es": "La gente que vivía entonces en cada país de hoy",
+   "where": [
+    "src/then/population.ts:24"
    ]
   },
   {
@@ -30195,7 +31251,7 @@
    "en": "The plate moves over the plume like paper over a candle: a line of burns, the oldest farthest away. Zoom in for the ages.",
    "es": "La placa se mueve sobre la pluma como un papel sobre una vela: una línea de quemaduras, la más vieja la más lejana. Acércate para ver las edades.",
    "where": [
-    "src/layers/packs/inside.ts:225"
+    "src/layers/packs/inside.ts:296"
    ]
   },
   {
@@ -30279,7 +31335,7 @@
    "en": "The ring shows its IUCN Red List category.",
    "es": "El anillo muestra su categoría en la Lista Roja de la UICN.",
    "where": [
-    "src/layers/packs/green.ts:272",
+    "src/layers/packs/green.ts:274",
     "src/layers/packs/wild.ts:230"
    ]
   },
@@ -30333,18 +31389,25 @@
    ]
   },
   {
+   "en": "The sea about where it is today.",
+   "es": "El mar más o menos donde está hoy.",
+   "where": [
+    "src/layers/packs/ocean.ts:138"
+   ]
+  },
+  {
    "en": "The sea floor by depth",
    "es": "El fondo del mar por profundidad",
    "where": [
-    "src/layers/packs/ocean.ts:69",
-    "src/layers/packs/ocean.ts:110"
+    "src/layers/packs/ocean.ts:72",
+    "src/layers/packs/ocean.ts:113"
    ]
   },
   {
    "en": "The sea floor by zone",
    "es": "El fondo del mar por zona",
    "where": [
-    "src/layers/packs/ocean.ts:111"
+    "src/layers/packs/ocean.ts:114"
    ]
   },
   {
@@ -30362,6 +31425,20 @@
    ]
   },
   {
+   "en": "The sea level is not known this far back.",
+   "es": "El nivel del mar no se conoce tan atrás.",
+   "where": [
+    "src/layers/packs/ocean.ts:233"
+   ]
+  },
+  {
+   "en": "The sea level of the date",
+   "es": "El nivel del mar de esa fecha",
+   "where": [
+    "src/layers/packs/ocean.ts:169"
+   ]
+  },
+  {
    "en": "The sea takes over, 1453",
    "es": "El mar toma el relevo, 1453",
    "where": [
@@ -30369,45 +31446,59 @@
    ]
   },
   {
+   "en": "The sea was {0} m lower: the land past the dashed line was dry.",
+   "es": "El mar estaba {0} m más bajo: la tierra más allá de la línea discontinua estaba seca.",
+   "where": [
+    "src/then/machine.ts:545"
+   ]
+  },
+  {
    "en": "The sea where it is today.",
    "es": "El mar donde está hoy.",
    "where": [
-    "src/layers/packs/ocean.ts:126"
+    "src/layers/packs/ocean.ts:129"
+   ]
+  },
+  {
+   "en": "The sea {0} higher than today: the land that low was under water.",
+   "es": "El mar {0} más alto que hoy: la tierra así de baja estaba bajo el agua.",
+   "where": [
+    "src/layers/packs/ocean.ts:137"
    ]
   },
   {
    "en": "The sea {0} higher: the land that low goes under. Elevation only, not a flood forecast.",
    "es": "El mar {0} más alto: la tierra así de baja queda bajo el agua. Solo la altura, no un pronóstico de inundación.",
    "where": [
-    "src/layers/packs/ocean.ts:125"
+    "src/layers/packs/ocean.ts:128"
    ]
   },
   {
    "en": "The sea {0} lower. At about −120 m, as in the last Ice Age, Asia and America join at Beringia, Britain at Doggerland, Borneo and Java at Sundaland, Australia and New Guinea at Sahul.",
    "es": "El mar {0} más bajo. A unos −120 m, como en la última glaciación, Asia y América se unen en Beringia, Gran Bretaña en Doggerland, Borneo y Java en Sondalandia, Australia y Nueva Guinea en Sahul.",
    "where": [
-    "src/layers/packs/ocean.ts:127"
+    "src/layers/packs/ocean.ts:130"
    ]
   },
   {
    "en": "The sea {0} lower: only the trenches still hold water.",
    "es": "El mar {0} más bajo: solo las fosas conservan agua.",
    "where": [
-    "src/layers/packs/ocean.ts:130"
+    "src/layers/packs/ocean.ts:133"
    ]
   },
   {
    "en": "The sea {0} lower: the continental shelves are dry; the oceans shrink to their basins.",
    "es": "El mar {0} más bajo: las plataformas continentales quedan secas; los océanos se encogen a sus cuencas.",
    "where": [
-    "src/layers/packs/ocean.ts:128"
+    "src/layers/packs/ocean.ts:131"
    ]
   },
   {
    "en": "The sea {0} lower: the mid-ocean ridges rise out of the water like mountain ranges.",
    "es": "El mar {0} más bajo: las dorsales oceánicas salen del agua como cordilleras.",
    "where": [
-    "src/layers/packs/ocean.ts:129"
+    "src/layers/packs/ocean.ts:132"
    ]
   },
   {
@@ -30453,10 +31544,24 @@
    ]
   },
   {
+   "en": "The sites on UNESCO’s list in {0}. Ringed in red: in danger then. Tap a site for its card.",
+   "es": "Los sitios de la lista de la UNESCO en {0}. Con anillo rojo: en peligro en ese momento. Toca un sitio para ver su ficha.",
+   "where": [
+    "src/layers/packs/heritage.ts:281"
+   ]
+  },
+  {
    "en": "The sites on the list in each year. Drag to any year, or change the speed.",
    "es": "Los sitios de la lista en cada año. Arrastra hasta cualquier año o cambia la velocidad.",
    "where": [
-    "src/layers/packs/heritage.ts:253"
+    "src/layers/packs/heritage.ts:282"
+   ]
+  },
+  {
+   "en": "The sites on the list in that year, and those in danger then",
+   "es": "Los sitios de la lista en ese año y los que estaban en peligro",
+   "where": [
+    "src/layers/packs/heritage.ts:175"
    ]
   },
   {
@@ -30621,7 +31726,7 @@
    "en": "The tallest, oldest, widest and best-loved trees: Hyperion, Methuselah, General Sherman, the Árbol del Tule, the Bodhi tree and hundreds more.",
    "es": "Los árboles más altos, viejos, anchos y queridos: Hyperion, Matusalén, el General Sherman, el Árbol del Tule, el árbol Bodhi y cientos más.",
    "where": [
-    "src/layers/packs/green.ts:381"
+    "src/layers/packs/green.ts:411"
    ]
   },
   {
@@ -30726,14 +31831,14 @@
    "en": "The universe then",
    "es": "El universo entonces",
    "where": [
-    "src/deeptime/deeptime.ts:1022"
+    "src/deeptime/deeptime.ts:1079"
    ]
   },
   {
    "en": "The universe’s age, temperature and size: the Planck satellite’s 2018 results.",
    "es": "La edad, la temperatura y el tamaño del universo: los resultados de 2018 del satélite Planck.",
    "where": [
-    "src/deeptime/deeptime.ts:1036"
+    "src/deeptime/deeptime.ts:1093"
    ]
   },
   {
@@ -30749,6 +31854,20 @@
    "where": [
     "src/sky/scope-views.ts:316",
     "src/sky/scope-views.ts:317"
+   ]
+  },
+  {
+   "en": "The volcanoes built by then",
+   "es": "Los volcanes formados hasta entonces",
+   "where": [
+    "src/layers/packs/inside.ts:239"
+   ]
+  },
+  {
+   "en": "The volcanoes erupting at the date",
+   "es": "Los volcanes en erupción en la fecha",
+   "where": [
+    "src/layers/packs/earth.ts:274"
    ]
   },
   {
@@ -30858,6 +31977,13 @@
    ]
   },
   {
+   "en": "The works made by then, in the museums that hold them today",
+   "es": "Las obras hechas hasta entonces, en los museos que las tienen hoy",
+   "where": [
+    "src/layers/packs/artmap.ts:116"
+   ]
+  },
+  {
    "en": "The world filled",
    "es": "El mundo coloreado",
    "where": [
@@ -30872,6 +31998,21 @@
    ]
   },
   {
+   "en": "The world then",
+   "es": "El mundo entonces",
+   "where": [
+    "src/then/machine.ts:396",
+    "src/then/machine.ts:396"
+   ]
+  },
+  {
+   "en": "The world today",
+   "es": "El mundo hoy",
+   "where": [
+    "src/then/machine.ts:647"
+   ]
+  },
+  {
    "en": "The world today, with 193 members of the United Nations. The newest country is South Sudan, independent since 2011.",
    "es": "El mundo de hoy, con 193 miembros de las Naciones Unidas. El país más nuevo es Sudán del Sur, independiente desde 2011.",
    "where": [
@@ -30879,10 +32020,17 @@
    ]
   },
   {
+   "en": "The world: {0}",
+   "es": "El mundo: {0}",
+   "where": [
+    "src/then/machine.ts:647"
+   ]
+  },
+  {
    "en": "The world’s best-known paintings, sculptures and treasures where they hang today, by kind and period.",
    "es": "Las pinturas, esculturas y tesoros más conocidos del mundo donde se exhiben hoy, por tipo y época.",
    "where": [
-    "src/layers/packs/artmap.ts:105"
+    "src/layers/packs/artmap.ts:112"
    ]
   },
   {
@@ -30890,6 +32038,27 @@
    "es": "El primer cereal del mundo",
    "where": [
     "src/learn/tours.ts:402"
+   ]
+  },
+  {
+   "en": "The wrecks on the sea floor by then",
+   "es": "Los naufragios en el fondo del mar hasta entonces",
+   "where": [
+    "src/layers/packs/ocean.ts:440"
+   ]
+  },
+  {
+   "en": "The year 1",
+   "es": "El año 1",
+   "where": [
+    "src/then/when.ts:136"
+   ]
+  },
+  {
+   "en": "The year 1000",
+   "es": "El año 1000",
+   "where": [
+    "src/then/when.ts:141"
    ]
   },
   {
@@ -30963,10 +32132,27 @@
    ]
   },
   {
+   "en": "Their paths from {0} to {1}",
+   "es": "Sus recorridos de {0} a {1}",
+   "where": [
+    "src/layers/packs/inside.ts:404"
+   ]
+  },
+  {
    "en": "Theme",
    "es": "Tema",
    "where": [
     "src/app/i18n.ts:48"
+   ]
+  },
+  {
+   "en": "Then",
+   "es": "Entonces",
+   "where": [
+    "src/then/machine.ts:317",
+    "src/then/machine.ts:332",
+    "src/then/machine.ts:335",
+    "src/then/machine.ts:336"
    ]
   },
   {
@@ -31092,7 +32278,7 @@
    "en": "This deep, rock should be too hot to break: deep earthquakes happen inside cold plates sinking into the mantle.",
    "es": "A esta profundidad la roca debería estar demasiado caliente para romperse: los sismos profundos ocurren dentro de placas frías que se hunden en el manto.",
    "where": [
-    "src/layers/packs/inside.ts:135"
+    "src/layers/packs/inside.ts:152"
    ]
   },
   {
@@ -31148,6 +32334,13 @@
    ]
   },
   {
+   "en": "This far back the map does not know where the plumes were: it shows the volcanoes on the continents built by then, carried by their plates.",
+   "es": "Tan atrás, el mapa no sabe dónde estaban las plumas: muestra los volcanes de los continentes formados hasta entonces, llevados por sus placas.",
+   "where": [
+    "src/layers/packs/inside.ts:290"
+   ]
+  },
+  {
    "en": "This file has no rows.",
    "es": "Este archivo no tiene filas.",
    "where": [
@@ -31159,6 +32352,20 @@
    "es": "Este archivo se modificó después de guardarlo: tu viaje, lugares, listas y ajustes se recuperan, pero no sus insignias, rachas ni puntuaciones (este dispositivo conserva las suyas).",
    "where": [
     "src/app/backup.ts:143"
+   ]
+  },
+  {
+   "en": "This filter has nothing this far back",
+   "es": "Este filtro no tiene nada de una fecha tan lejana",
+   "where": [
+    "src/ui/shell.ts:257"
+   ]
+  },
+  {
+   "en": "This filter shows today, not the date",
+   "es": "Este filtro muestra el presente, no la fecha",
+   "where": [
+    "src/ui/shell.ts:256"
    ]
   },
   {
@@ -31225,7 +32432,7 @@
    "en": "This is the first map.",
    "es": "Este es el primer mapa.",
    "where": [
-    "src/modes/history.ts:324"
+    "src/modes/history.ts:374"
    ]
   },
   {
@@ -31236,11 +32443,18 @@
    ]
   },
   {
+   "en": "This is the sea level of the date; back at today, you can set it yourself.",
+   "es": "Es el nivel del mar de esa fecha; de vuelta en hoy, puedes elegirlo tú.",
+   "where": [
+    "src/layers/packs/ocean.ts:237"
+   ]
+  },
+  {
    "en": "This month",
    "es": "Este mes",
    "where": [
     "src/green/finder.ts:83",
-    "src/layers/packs/green.ts:671"
+    "src/layers/packs/green.ts:707"
    ]
   },
   {
@@ -31262,6 +32476,13 @@
    "es": "Este teléfono despierta a Mundora en segundo plano de vez en cuando, así que el recordatorio llega hacia tu hora, cuando el teléfono decide.",
    "where": [
     "src/today/reminders.ts:371"
+   ]
+  },
+  {
+   "en": "This place, then",
+   "es": "Este lugar, entonces",
+   "where": [
+    "src/then/machine.ts:340"
    ]
   },
   {
@@ -31403,7 +32624,7 @@
    "en": "Threatened (vulnerable, endangered, critically)",
    "es": "Amenazadas (vulnerables, en peligro, en peligro crítico)",
    "where": [
-    "src/layers/packs/green.ts:232"
+    "src/layers/packs/green.ts:234"
    ]
   },
   {
@@ -31525,6 +32746,21 @@
    "es": "¡Guardián del tiempo! ⏳",
    "where": [
     "src/learn/learn.ts:2131"
+   ]
+  },
+  {
+   "en": "Time machine",
+   "es": "Máquina del tiempo",
+   "where": [
+    "src/then/machine.ts:405",
+    "src/then/machine.ts:418"
+   ]
+  },
+  {
+   "en": "Time machine: the whole Earth at a date",
+   "es": "Máquina del tiempo: toda la Tierra en una fecha",
+   "where": [
+    "src/then/machine.ts:349"
    ]
   },
   {
@@ -31705,21 +32941,21 @@
    "en": "Today in deep time",
    "es": "Hoy en el tiempo profundo",
    "where": [
-    "src/features.ts:231"
+    "src/features.ts:236"
    ]
   },
   {
    "en": "Today it is",
    "es": "Hoy es",
    "where": [
-    "src/modes/paleo.ts:267"
+    "src/modes/paleo.ts:279"
    ]
   },
   {
    "en": "Today it lies at",
    "es": "Hoy está en",
    "where": [
-    "src/modes/paleo.ts:270"
+    "src/modes/paleo.ts:282"
    ]
   },
   {
@@ -31741,6 +32977,13 @@
    "es": "Hoy las especies desaparecen mucho más rápido que el ritmo natural. Algunos científicos dicen que ya empezó una sexta gran extinción; otros, que aún podemos evitarla.",
    "where": [
     "src/learn/tours.ts:456"
+   ]
+  },
+  {
+   "en": "Today's coast",
+   "es": "La costa de hoy",
+   "where": [
+    "src/then/machine.ts:543"
    ]
   },
   {
@@ -31775,7 +33018,7 @@
    "en": "Today’s goal: {0} of {1} answers",
    "es": "Meta de hoy: {0} de {1} respuestas",
    "where": [
-    "src/features.ts:138"
+    "src/features.ts:143"
    ]
   },
   {
@@ -31853,7 +33096,7 @@
    "en": "Tonight’s sky",
    "es": "El cielo de esta noche",
    "where": [
-    "src/features.ts:235",
+    "src/features.ts:240",
     "src/sky/sky.ts:362",
     "src/sky/tonight.ts:114",
     "src/sky/tonight.ts:121",
@@ -31928,7 +33171,7 @@
    "en": "Top producers",
    "es": "Mayores productores",
    "where": [
-    "src/layers/packs/facts.ts:279"
+    "src/layers/packs/facts.ts:283"
    ]
   },
   {
@@ -32426,8 +33669,18 @@
    "en": "Type",
    "es": "Tipo",
    "where": [
-    "src/layers/packs/earth.ts:320",
-    "src/layers/packs/earth.ts:328"
+    "src/layers/packs/earth.ts:410",
+    "src/layers/packs/earth.ts:424",
+    "src/layers/packs/earth.ts:432"
+   ]
+  },
+  {
+   "en": "Type a date",
+   "es": "Escribir una fecha",
+   "where": [
+    "src/then/machine.ts:398",
+    "src/then/machine.ts:398",
+    "src/then/machine.ts:500"
    ]
   },
   {
@@ -32565,7 +33818,7 @@
    "en": "UNESCO’s list after its July 2026 session. Ringed in red: in danger. Tap a site for its card.",
    "es": "La lista de la UNESCO tras su sesión de julio de 2026. Con anillo rojo: en peligro. Toca un sitio para ver su ficha.",
    "where": [
-    "src/layers/packs/heritage.ts:254"
+    "src/layers/packs/heritage.ts:283"
    ]
   },
   {
@@ -32593,7 +33846,7 @@
    "en": "Under",
    "es": "Bajo",
    "where": [
-    "src/modes/history.ts:306"
+    "src/modes/history.ts:348"
    ]
   },
   {
@@ -32681,6 +33934,13 @@
    ]
   },
   {
+   "en": "Under the ice sheet",
+   "es": "Bajo la capa de hielo",
+   "where": [
+    "src/then/machine.ts:332"
+   ]
+  },
+  {
    "en": "Under the ice, 1958",
    "es": "Bajo el hielo, 1958",
    "where": [
@@ -32712,23 +33972,23 @@
    "en": "Underground wonders",
    "es": "Maravillas subterráneas",
    "where": [
-    "src/layers/packs/inside.ts:322",
-    "src/layers/packs/inside.ts:355"
+    "src/layers/packs/inside.ts:485",
+    "src/layers/packs/inside.ts:522"
    ]
   },
   {
    "en": "Undersea feature",
    "es": "Forma submarina",
    "where": [
-    "src/layers/packs/ocean.ts:261",
-    "src/layers/packs/ocean.ts:291"
+    "src/layers/packs/ocean.ts:312",
+    "src/layers/packs/ocean.ts:342"
    ]
   },
   {
    "en": "Undersea mountains and trenches",
    "es": "Montañas y fosas submarinas",
    "where": [
-    "src/layers/packs/ocean.ts:223"
+    "src/layers/packs/ocean.ts:274"
    ]
   },
   {
@@ -33088,6 +34348,13 @@
    ]
   },
   {
+   "en": "Villages and copper",
+   "es": "Aldeas y cobre",
+   "where": [
+    "src/then/when.ts:129"
+   ]
+  },
+  {
    "en": "Violins of Cremona",
    "es": "Los violines de Cremona",
    "where": [
@@ -33154,7 +34421,7 @@
    "en": "Visitors not known",
    "es": "Visitantes desconocidos",
    "where": [
-    "src/layers/packs/artmap.ts:56"
+    "src/layers/packs/artmap.ts:58"
    ]
   },
   {
@@ -33191,22 +34458,23 @@
    "es": "Volcán",
    "where": [
     "src/layers/landforms.ts:113",
-    "src/layers/packs/earth.ts:316",
-    "src/layers/packs/earth.ts:325"
+    "src/layers/packs/earth.ts:407",
+    "src/layers/packs/earth.ts:420",
+    "src/layers/packs/earth.ts:429"
    ]
   },
   {
    "en": "Volcanoes",
    "es": "Volcanes",
    "where": [
-    "src/layers/packs/earth.ts:224"
+    "src/layers/packs/earth.ts:270"
    ]
   },
   {
    "en": "Volcanoes by their last eruption",
    "es": "Volcanes por su última erupción",
    "where": [
-    "src/layers/packs/earth.ts:291"
+    "src/layers/packs/earth.ts:381"
    ]
   },
   {
@@ -33243,9 +34511,9 @@
    "where": [
     "src/earth/inside.ts:241",
     "src/earth/inside.ts:279",
-    "src/layers/packs/inside.ts:131",
-    "src/layers/packs/inside.ts:302",
-    "src/layers/packs/ocean.ts:100"
+    "src/layers/packs/inside.ts:148",
+    "src/layers/packs/inside.ts:341",
+    "src/layers/packs/ocean.ts:103"
    ]
   },
   {
@@ -33323,7 +34591,7 @@
    "en": "Warm current",
    "es": "Corriente cálida",
    "where": [
-    "src/layers/packs/earth.ts:433"
+    "src/layers/packs/earth.ts:537"
    ]
   },
   {
@@ -33352,7 +34620,7 @@
    "en": "Was in danger",
    "es": "Estuvo en peligro",
    "where": [
-    "src/layers/packs/heritage.ts:317"
+    "src/layers/packs/heritage.ts:350"
    ]
   },
   {
@@ -33374,6 +34642,13 @@
    "es": "Mira toda la historia del tiempo profundo",
    "where": [
     "src/learn/progress.ts:143"
+   ]
+  },
+  {
+   "en": "Watch the borders change from here",
+   "es": "Ver cambiar las fronteras desde aquí",
+   "where": [
+    "src/then/machine.ts:636"
    ]
   },
   {
@@ -33506,7 +34781,7 @@
    "en": "West of true north",
    "es": "Al oeste del norte verdadero",
    "where": [
-    "src/layers/packs/inside.ts:290"
+    "src/layers/packs/inside.ts:412"
    ]
   },
   {
@@ -33573,7 +34848,7 @@
    "en": "What happened on this day: events, births and deaths",
    "es": "Lo que pasó un día como hoy: hechos, nacimientos y muertes",
    "where": [
-    "src/features.ts:168"
+    "src/features.ts:173"
    ]
   },
   {
@@ -33637,11 +34912,26 @@
    ]
   },
   {
+   "en": "What lived at the date you pick with the time bar: dinosaurs, mammoths, the first fish, the dodo… at the places their fossils were found, and what was happening then. Tap one for its story.",
+   "es": "Lo que vivía en la fecha que elijas con la barra del tiempo: dinosaurios, mamuts, los primeros peces, el dodo… en los lugares donde se hallaron sus fósiles, y lo que pasaba entonces. Toca uno para conocer su historia.",
+   "where": [
+    "src/then/life.ts:23"
+   ]
+  },
+  {
+   "en": "What lived at the date, at its fossil sites",
+   "es": "Lo que vivía en la fecha, en sus sitios fósiles",
+   "where": [
+    "src/then/life.ts:29"
+   ]
+  },
+  {
    "en": "What lived then",
    "es": "Qué vivía entonces",
    "where": [
     "src/deeptime/deeptime.ts:365",
-    "src/deeptime/deeptime.ts:1010"
+    "src/deeptime/deeptime.ts:1067",
+    "src/then/machine.ts:553"
    ]
   },
   {
@@ -33677,7 +34967,7 @@
    "en": "What there was then",
    "es": "Qué había entonces",
    "where": [
-    "src/deeptime/deeptime.ts:1037"
+    "src/deeptime/deeptime.ts:1094"
    ]
   },
   {
@@ -33741,14 +35031,14 @@
    "es": "Qué hay en {0}",
    "where": [
     "src/green/finder.ts:81",
-    "src/layers/packs/green.ts:661"
+    "src/layers/packs/green.ts:697"
    ]
   },
   {
    "en": "What’s on this month",
    "es": "Qué hay este mes",
    "where": [
-    "src/layers/packs/green.ts:707"
+    "src/layers/packs/green.ts:743"
    ]
   },
   {
@@ -33757,9 +35047,9 @@
    "where": [
     "src/addons/filters.ts:245",
     "src/app/i18n.ts:331",
-    "src/deeptime/deeptime.ts:943",
+    "src/deeptime/deeptime.ts:999",
     "src/green/cards.ts:173",
-    "src/layers/packs/heritage.ts:462"
+    "src/layers/packs/heritage.ts:520"
    ]
   },
   {
@@ -33832,7 +35122,7 @@
    "en": "When it was founded",
    "es": "Cuándo se fundó",
    "where": [
-    "src/layers/packs/companies.ts:104"
+    "src/layers/packs/companies.ts:109"
    ]
   },
   {
@@ -33942,22 +35232,22 @@
    "en": "Where 35,000 well-known people were born, the world’s best known and each country’s own: scientists, writers, artists, musicians, leaders and athletes. Tap a place for its people.",
    "es": "Dónde nacieron 35 000 personas conocidas, las más conocidas del mundo y las de cada país: científicos, escritores, artistas, músicos, líderes y deportistas. Toca un lugar para ver a su gente.",
    "where": [
-    "src/layers/packs/born.ts:91"
+    "src/layers/packs/born.ts:104"
    ]
   },
   {
    "en": "Where a compass points",
    "es": "Hacia dónde apunta una brújula",
    "where": [
-    "src/layers/packs/inside.ts:287",
-    "src/layers/packs/inside.ts:302"
+    "src/layers/packs/inside.ts:409",
+    "src/layers/packs/inside.ts:438"
    ]
   },
   {
    "en": "Where a compass points (the World Magnetic Model 2025), and how the magnetic poles have wandered since 1590: the north pole has crossed the Arctic from Canada towards Siberia.",
    "es": "Hacia dónde apunta una brújula (el Modelo Magnético Mundial 2025) y cómo se han movido los polos magnéticos desde 1590: el polo norte cruzó el Ártico de Canadá hacia Siberia.",
    "where": [
-    "src/layers/packs/inside.ts:245"
+    "src/layers/packs/inside.ts:346"
    ]
   },
   {
@@ -34098,14 +35388,14 @@
    "en": "Where each was made or first shown. Tap one for its card and its story.",
    "es": "Dónde se hizo o se mostró cada uno. Toca uno para ver su ficha y su historia.",
    "where": [
-    "src/layers/packs/heritage.ts:434"
+    "src/layers/packs/heritage.ts:492"
    ]
   },
   {
    "en": "Where floating plastic gathers (approximate)",
    "es": "Donde se junta el plástico flotante (aproximado)",
    "where": [
-    "src/layers/packs/ocean.ts:561"
+    "src/layers/packs/ocean.ts:648"
    ]
   },
   {
@@ -34141,7 +35431,7 @@
    "en": "Where is it found?",
    "es": "¿Dónde se encuentra?",
    "where": [
-    "src/layers/packs/facts.ts:462"
+    "src/layers/packs/facts.ts:466"
    ]
   },
   {
@@ -34241,10 +35531,17 @@
    ]
   },
   {
+   "en": "Where it is today",
+   "es": "Dónde está hoy",
+   "where": [
+    "src/layers/packs/inside.ts:430"
+   ]
+  },
+  {
    "en": "Where it lived",
    "es": "Dónde vivía",
    "where": [
-    "src/deeptime/deeptime.ts:922",
+    "src/deeptime/deeptime.ts:977",
     "src/wild/cards.ts:67"
    ]
   },
@@ -34260,6 +35557,13 @@
    "es": "Dónde está se mantiene en secreto para protegerlo, así que el mapa muestra su parque.",
    "where": [
     "src/green/cards.ts:119"
+   ]
+  },
+  {
+   "en": "Where it was",
+   "es": "Dónde estaba",
+   "where": [
+    "src/layers/packs/inside.ts:429"
    ]
   },
   {
@@ -34280,7 +35584,7 @@
    "en": "Where more than 10,000 companies are based, the world’s best known and each country’s own: when they were founded, what they do, who owns them (listed, private, state-owned, co-operative) and what they own. Tap a place for its companies.",
    "es": "Dónde tienen su sede más de 10 000 empresas, las más conocidas del mundo y las de cada país: cuándo se fundaron, a qué se dedican, de quién son (en bolsa, privadas, estatales, cooperativas) y qué empresas tienen. Toca un lugar para ver sus empresas.",
    "where": [
-    "src/layers/packs/companies.ts:98"
+    "src/layers/packs/companies.ts:102"
    ]
   },
   {
@@ -34294,7 +35598,7 @@
    "en": "Where our food first grew",
    "es": "Dónde se cultivaron nuestros alimentos",
    "where": [
-    "src/layers/packs/green.ts:775"
+    "src/layers/packs/green.ts:818"
    ]
   },
   {
@@ -34335,10 +35639,17 @@
    ]
   },
   {
+   "en": "Where the magnetic poles were",
+   "es": "Dónde estaban los polos magnéticos",
+   "where": [
+    "src/layers/packs/inside.ts:350"
+   ]
+  },
+  {
    "en": "Where the ocean’s currents gather floating plastic, in the five great gyres. Not islands: mostly tiny pieces spread through the water, over areas known only roughly.",
    "es": "Donde las corrientes del océano juntan el plástico flotante, en los cinco grandes giros. No son islas: sobre todo pedacitos repartidos en el agua, en zonas que se conocen solo a grandes rasgos.",
    "where": [
-    "src/layers/packs/ocean.ts:537"
+    "src/layers/packs/ocean.ts:624"
    ]
   },
   {
@@ -34352,7 +35663,7 @@
    "en": "Where the vital signs come from",
    "es": "De dónde salen los signos vitales",
    "where": [
-    "src/deeptime/deeptime.ts:1008"
+    "src/deeptime/deeptime.ts:1065"
    ]
   },
   {
@@ -34373,21 +35684,21 @@
    "en": "Where they died",
    "es": "Dónde murieron",
    "where": [
-    "src/layers/packs/born.ts:97"
+    "src/layers/packs/born.ts:112"
    ]
   },
   {
    "en": "Where they were born",
    "es": "Dónde nacieron",
    "where": [
-    "src/layers/packs/born.ts:97"
+    "src/layers/packs/born.ts:112"
    ]
   },
   {
    "en": "Where things were invented",
    "es": "Dónde se inventaron las cosas",
    "where": [
-    "src/layers/packs/heritage.ts:379"
+    "src/layers/packs/heritage.ts:429"
    ]
   },
   {
@@ -34510,17 +35821,31 @@
    ]
   },
   {
+   "en": "Where {0} people alive in {1} were born",
+   "es": "Dónde nacieron {0} personas que vivían en {1}",
+   "where": [
+    "src/layers/packs/born.ts:145"
+   ]
+  },
+  {
    "en": "Where {0} people died",
    "es": "Dónde murieron {0} personas",
    "where": [
-    "src/layers/packs/born.ts:129"
+    "src/layers/packs/born.ts:143"
+   ]
+  },
+  {
+   "en": "Where {0} people had died by {1}",
+   "es": "Dónde habían muerto {0} personas hasta {1}",
+   "where": [
+    "src/layers/packs/born.ts:144"
    ]
   },
   {
    "en": "Where {0} people were born",
    "es": "Dónde nacieron {0} personas",
    "where": [
-    "src/layers/packs/born.ts:129"
+    "src/layers/packs/born.ts:143"
    ]
   },
   {
@@ -35092,7 +36417,7 @@
    "en": "Which plugs and sockets each country uses (types A to O): what adapter to pack.",
    "es": "Qué enchufes y tomas usa cada país (tipos A a O): qué adaptador llevar.",
    "where": [
-    "src/layers/packs/facts.ts:190"
+    "src/layers/packs/facts.ts:194"
    ]
   },
   {
@@ -35199,6 +36524,13 @@
    ]
   },
   {
+   "en": "Who lived here",
+   "es": "Quién vivía aquí",
+   "where": [
+    "src/then/machine.ts:329"
+   ]
+  },
+  {
    "en": "Who lives here?",
    "es": "¿Quién vive aquí?",
    "where": [
@@ -35252,8 +36584,8 @@
    "en": "Who owns it",
    "es": "De quién es",
    "where": [
-    "src/layers/packs/companies.ts:103",
-    "src/layers/packs/companies.ts:106"
+    "src/layers/packs/companies.ts:108",
+    "src/layers/packs/companies.ts:111"
    ]
   },
   {
@@ -35268,7 +36600,7 @@
    "en": "Who produces the world’s oil, gas, coal, gold, lithium, cobalt, rare earths, diamonds and more.",
    "es": "Quién produce el petróleo, gas, carbón, oro, litio, cobalto, tierras raras, diamantes y más del mundo.",
    "where": [
-    "src/layers/packs/facts.ts:246"
+    "src/layers/packs/facts.ts:250"
    ]
   },
   {
@@ -35289,7 +36621,7 @@
    "en": "Who was born here?",
    "es": "¿Quién nació aquí?",
    "where": [
-    "src/layers/packs/born.ts:90"
+    "src/layers/packs/born.ts:103"
    ]
   },
   {
@@ -35544,7 +36876,7 @@
    "en": "Within 2° of true north",
    "es": "A menos de 2° del norte verdadero",
    "where": [
-    "src/layers/packs/inside.ts:291"
+    "src/layers/packs/inside.ts:413"
    ]
   },
   {
@@ -35711,7 +37043,7 @@
     "src/app/i18n.ts:338",
     "src/fill/fill.ts:87",
     "src/guide/guide.ts:743",
-    "src/layers/packs/heritage.ts:327"
+    "src/layers/packs/heritage.ts:360"
    ]
   },
   {
@@ -35739,9 +37071,8 @@
    "en": "World Heritage sites",
    "es": "Sitios del Patrimonio de la Humanidad",
    "where": [
-    "src/layers/packs/heritage.ts:154",
-    "src/layers/packs/heritage.ts:274",
-    "src/layers/packs/heritage.ts:277"
+    "src/layers/packs/heritage.ts:170",
+    "src/layers/packs/heritage.ts:306"
    ]
   },
   {
@@ -35756,6 +37087,13 @@
    "es": "Sitios del Patrimonio Mundial en cada estado de México (regiones)",
    "where": [
     "src/mydata/panel.ts:17"
+   ]
+  },
+  {
+   "en": "World Heritage sites in {0}",
+   "es": "Sitios del Patrimonio de la Humanidad en {0}",
+   "where": [
+    "src/layers/packs/heritage.ts:306"
    ]
   },
   {
@@ -35849,14 +37187,14 @@
    "es": "Año",
    "where": [
     "src/mydata/mydata.ts:155",
-    "src/ui/legend.ts:140"
+    "src/ui/legend.ts:149"
    ]
   },
   {
    "en": "Year listed",
    "es": "Año de inscripción",
    "where": [
-    "src/layers/packs/heritage.ts:169"
+    "src/layers/packs/heritage.ts:187"
    ]
   },
   {
@@ -35872,7 +37210,7 @@
    "where": [
     "src/compare/model.ts:101",
     "src/deeptime/deeptime.ts:679",
-    "src/layers/packs/facts.ts:62",
+    "src/layers/packs/facts.ts:66",
     "src/wild/cards.ts:90"
    ]
   },
@@ -36204,7 +37542,7 @@
    "en": "Zone",
    "es": "Zona",
    "where": [
-    "src/layers/packs/ocean.ts:101"
+    "src/layers/packs/ocean.ts:104"
    ]
   },
   {
@@ -36389,7 +37727,7 @@
    "en": "Born",
    "es": "Nacidos",
    "where": [
-    "src/layers/packs/born.ts:96"
+    "src/layers/packs/born.ts:111"
    ]
   },
   {
@@ -36458,7 +37796,7 @@
    "where": [
     "src/green/cards.ts:73",
     "src/green/finder.ts:202",
-    "src/layers/packs/green.ts:206"
+    "src/layers/packs/green.ts:208"
    ]
   },
   {
@@ -36577,6 +37915,7 @@
    "es": "hacia {0}",
    "where": [
     "src/companies/companies.ts:63",
+    "src/layers/packs/earth.ts:263",
     "src/legacy/legacy.ts:157"
    ]
   },
@@ -36669,7 +38008,7 @@
    "en": "All",
    "es": "Todas",
    "where": [
-    "src/layers/packs/green.ts:231"
+    "src/layers/packs/green.ts:233"
    ]
   },
   {
@@ -36710,7 +38049,7 @@
    "en": "an island or ocean plateau",
    "es": "una isla o meseta oceánica",
    "where": [
-    "src/modes/paleo.ts:267"
+    "src/modes/paleo.ts:279"
    ]
   },
   {
@@ -36752,7 +38091,7 @@
    "en": "approximate",
    "es": "aproximada",
    "where": [
-    "src/modes/history.ts:310"
+    "src/modes/history.ts:352"
    ]
   },
   {
@@ -36768,7 +38107,7 @@
    "en": "at its best",
    "es": "en su mejor momento",
    "where": [
-    "src/layers/packs/green.ts:656"
+    "src/layers/packs/green.ts:692"
    ]
   },
   {
@@ -36901,7 +38240,7 @@
    "en": "buildings and architects",
    "es": "edificios y arquitectos",
    "where": [
-    "src/layers/packs/artmap.ts:228"
+    "src/layers/packs/artmap.ts:245"
    ]
   },
   {
@@ -36958,7 +38297,7 @@
    "en": "caves, geysers, craters and mines",
    "es": "cuevas, géiseres, cráteres y minas",
    "where": [
-    "src/layers/packs/inside.ts:360"
+    "src/layers/packs/inside.ts:530"
    ]
   },
   {
@@ -37022,7 +38361,7 @@
    "en": "companies based there",
    "es": "empresas con sede allí",
    "where": [
-    "src/layers/packs/companies.ts:165"
+    "src/layers/packs/companies.ts:170"
    ]
   },
   {
@@ -37073,7 +38412,7 @@
    "en": "crops",
    "es": "cultivos",
    "where": [
-    "src/layers/packs/green.ts:835"
+    "src/layers/packs/green.ts:882"
    ]
   },
   {
@@ -37165,7 +38504,7 @@
    "en": "east",
    "es": "al este",
    "where": [
-    "src/layers/packs/inside.ts:301"
+    "src/layers/packs/inside.ts:437"
    ]
   },
   {
@@ -37174,7 +38513,7 @@
    "en": "west",
    "es": "al oeste",
    "where": [
-    "src/layers/packs/inside.ts:301"
+    "src/layers/packs/inside.ts:437"
    ]
   },
   {
@@ -37219,7 +38558,7 @@
    "en": "ecoregions",
    "es": "ecorregiones",
    "where": [
-    "src/layers/packs/green.ts:559"
+    "src/layers/packs/green.ts:595"
    ]
   },
   {
@@ -37268,7 +38607,7 @@
    "en": "first grown",
    "es": "primer cultivo",
    "where": [
-    "src/layers/packs/green.ts:838"
+    "src/layers/packs/green.ts:885"
    ]
   },
   {
@@ -37313,7 +38652,7 @@
    "en": "gardens",
    "es": "jardines",
    "where": [
-    "src/layers/packs/green.ts:363"
+    "src/layers/packs/green.ts:375"
    ]
   },
   {
@@ -37371,6 +38710,24 @@
    "es": "con un telescopio de 150 mm bajo un cielo {0}",
    "where": [
     "src/sky/scope-guide.ts:100"
+   ]
+  },
+  {
+   "ctx": "in a sentence",
+   "key": "in a sentence\u0004{0} billion years ago",
+   "en": "{0} billion years ago",
+   "es": "hace {0} mil millones de años",
+   "where": [
+    "src/then/filters.ts:17"
+   ]
+  },
+  {
+   "ctx": "in a sentence",
+   "key": "in a sentence\u0004{0} million years ago",
+   "en": "{0} million years ago",
+   "es": "hace {0} millones de años",
+   "where": [
+    "src/then/filters.ts:16"
    ]
   },
   {
@@ -37464,7 +38821,7 @@
    "en": "inventions",
    "es": "inventos",
    "where": [
-    "src/layers/packs/heritage.ts:444"
+    "src/layers/packs/heritage.ts:502"
    ]
   },
   {
@@ -37506,7 +38863,14 @@
    "en": "its journey",
    "es": "su viaje",
    "where": [
-    "src/layers/packs/green.ts:817"
+    "src/layers/packs/green.ts:864"
+   ]
+  },
+  {
+   "en": "its journey by {0}",
+   "es": "su viaje hasta {0}",
+   "where": [
+    "src/layers/packs/green.ts:864"
    ]
   },
   {
@@ -37611,7 +38975,7 @@
    "en": "World Heritage sites",
    "es": "sitios del Patrimonio de la Humanidad",
    "where": [
-    "src/layers/packs/heritage.ts:289"
+    "src/layers/packs/heritage.ts:322"
    ]
   },
   {
@@ -37710,8 +39074,9 @@
    "en": "million years",
    "es": "millones de años",
    "where": [
-    "src/layers/packs/inside.ts:233",
-    "src/layers/packs/inside.ts:382"
+    "src/layers/packs/inside.ts:306",
+    "src/layers/packs/inside.ts:314",
+    "src/layers/packs/inside.ts:553"
    ]
   },
   {
@@ -37732,7 +39097,7 @@
    "en": "moderate",
    "es": "moderada",
    "where": [
-    "src/modes/history.ts:310"
+    "src/modes/history.ts:352"
    ]
   },
   {
@@ -37753,7 +39118,7 @@
    "en": "museums",
    "es": "museos",
    "where": [
-    "src/layers/packs/artmap.ts:65"
+    "src/layers/packs/artmap.ts:67"
    ]
   },
   {
@@ -37860,7 +39225,7 @@
    "en": "not known",
    "es": "no se sabe",
    "where": [
-    "src/layers/packs/earth.ts:220"
+    "src/layers/packs/earth.ts:223"
    ]
   },
   {
@@ -37868,6 +39233,13 @@
    "es": "no está arriba en la oscuridad esta noche",
    "where": [
     "src/sky/scope-views.ts:350"
+   ]
+  },
+  {
+   "en": "not yet",
+   "es": "aún no",
+   "where": [
+    "src/ui/shell.ts:257"
    ]
   },
   {
@@ -37984,7 +39356,7 @@
    "en": "people born there",
    "es": "personas nacidas allí",
    "where": [
-    "src/layers/packs/born.ts:142"
+    "src/layers/packs/born.ts:160"
    ]
   },
   {
@@ -38068,14 +39440,14 @@
    "en": "plants",
    "es": "plantas",
    "where": [
-    "src/layers/packs/green.ts:291"
+    "src/layers/packs/green.ts:293"
    ]
   },
   {
    "en": "plugs",
    "es": "enchufes",
    "where": [
-    "src/layers/packs/facts.ts:421"
+    "src/layers/packs/facts.ts:425"
    ]
   },
   {
@@ -38128,7 +39500,7 @@
    "en": "recognised",
    "es": "reconocida",
    "where": [
-    "src/modes/history.ts:310"
+    "src/modes/history.ts:352"
    ]
   },
   {
@@ -38216,14 +39588,14 @@
    "en": "shipwrecks",
    "es": "naufragios",
    "where": [
-    "src/layers/packs/ocean.ts:421"
+    "src/layers/packs/ocean.ts:508"
    ]
   },
   {
    "en": "since {0}",
    "es": "desde {0}",
    "where": [
-    "src/layers/packs/heritage.ts:316"
+    "src/layers/packs/heritage.ts:349"
    ]
   },
   {
@@ -38231,6 +39603,13 @@
    "es": "desde hace {0} millones de años",
    "where": [
     "src/learn/learn.ts:1732"
+   ]
+  },
+  {
+   "en": "size {0} of 8 (VEI)",
+   "es": "tamaño {0} de 8 (IEV)",
+   "where": [
+    "src/layers/packs/earth.ts:265"
    ]
   },
   {
@@ -38275,7 +39654,7 @@
    "en": "spectacles",
    "es": "espectáculos",
    "where": [
-    "src/layers/packs/green.ts:717"
+    "src/layers/packs/green.ts:753"
    ]
   },
   {
@@ -38607,7 +39986,7 @@
     "src/addons/player.ts:590",
     "src/learn/learn.ts:2748",
     "src/space/around.ts:1261",
-    "src/ui/legend.ts:135"
+    "src/ui/legend.ts:144"
    ]
   },
   {
@@ -38637,7 +40016,8 @@
    "where": [
     "src/app/i18n.ts:230",
     "src/deeptime/deeptime.ts:341",
-    "src/master/master.ts:966"
+    "src/master/master.ts:966",
+    "src/ui/shell.ts:256"
    ]
   },
   {
@@ -38658,7 +40038,7 @@
    "en": "trees",
    "es": "árboles",
    "where": [
-    "src/layers/packs/green.ts:429"
+    "src/layers/packs/green.ts:465"
    ]
   },
   {
@@ -38701,14 +40081,14 @@
    "es": "tipo",
    "where": [
     "src/guide/guide.ts:609",
-    "src/layers/packs/facts.ts:228"
+    "src/layers/packs/facts.ts:232"
    ]
   },
   {
    "en": "undersea features",
    "es": "formas submarinas",
    "where": [
-    "src/layers/packs/ocean.ts:281"
+    "src/layers/packs/ocean.ts:332"
    ]
   },
   {
@@ -38771,7 +40151,7 @@
    "en": "volcanoes",
    "es": "volcanes",
    "where": [
-    "src/layers/packs/earth.ts:297"
+    "src/layers/packs/earth.ts:387"
    ]
   },
   {
@@ -38816,7 +40196,7 @@
    "en": "works and artists",
    "es": "obras y artistas",
    "where": [
-    "src/layers/packs/artmap.ts:146"
+    "src/layers/packs/artmap.ts:158"
    ]
   },
   {
@@ -38835,7 +40215,7 @@
    "es": "años",
    "where": [
     "src/compare/compare.ts:264",
-    "src/layers/packs/facts.ts:411"
+    "src/layers/packs/facts.ts:415"
    ]
   },
   {
@@ -38889,7 +40269,7 @@
    "en": "yr",
    "es": "año",
    "where": [
-    "src/layers/packs/earth.ts:143"
+    "src/layers/packs/earth.ts:146"
    ]
   },
   {
@@ -38924,7 +40304,7 @@
    "en": "{0, plural, one {# company} other {# companies}}: {1}",
    "es": "{0, plural, one {# empresa} other {# empresas}}: {1}",
    "where": [
-    "src/layers/packs/companies.ts:186"
+    "src/layers/packs/companies.ts:191"
    ]
   },
   {
@@ -38934,7 +40314,7 @@
     "src/addons/filters.ts:372",
     "src/legacy/legacy.ts:414",
     "src/mydata/mydata.ts:374",
-    "src/ui/legend.ts:198"
+    "src/ui/legend.ts:209"
    ]
   },
   {
@@ -38969,6 +40349,13 @@
     "src/addons/panel.ts:23",
     "src/master/master.ts:1180",
     "src/master/master.ts:1216"
+   ]
+  },
+  {
+   "en": "{0, plural, one {# earthquake} other {# earthquakes}} of {1} within 150 km of your line, seen from the side, down to 700 km.",
+   "es": "{0, plural, one {# terremoto} other {# terremotos}} de {1} a menos de 150 km de tu línea, vistos de lado, hasta 700 km.",
+   "where": [
+    "src/layers/packs/inside.ts:202"
    ]
   },
   {
@@ -39081,6 +40468,13 @@
    ]
   },
   {
+   "en": "{0, plural, one {# volcano} other {# volcanoes}} built by then",
+   "es": "{0, plural, one {# volcán formado} other {# volcanes formados}} hasta entonces",
+   "where": [
+    "src/layers/packs/inside.ts:286"
+   ]
+  },
+  {
    "en": "{0, plural, one {# warning} other {# warnings}}",
    "es": "{0, plural, one {# aviso} other {# avisos}}",
    "where": [
@@ -39091,7 +40485,14 @@
    "en": "{0, plural, one {# well-known person} other {# well-known people}}: {1}",
    "es": "{0, plural, one {# persona conocida} other {# personas conocidas}}: {1}",
    "where": [
-    "src/layers/packs/born.ts:173"
+    "src/layers/packs/born.ts:191"
+   ]
+  },
+  {
+   "en": "{0, plural, one {# wreck} other {# wrecks}} on the sea floor by {1}",
+   "es": "{0, plural, one {# naufragio} other {# naufragios}} en el fondo del mar hasta {1}",
+   "where": [
+    "src/layers/packs/ocean.ts:498"
    ]
   },
   {
@@ -39151,15 +40552,22 @@
    "en": "{0} BCE",
    "es": "{0} a. C.",
    "where": [
-    "src/layers/packs/earth.ts:220",
-    "src/layers/packs/ocean.ts:358"
+    "src/layers/packs/earth.ts:223",
+    "src/layers/packs/ocean.ts:409"
    ]
   },
   {
    "en": "{0} World Heritage sites",
    "es": "{0} sitios del Patrimonio Mundial",
    "where": [
-    "src/layers/packs/heritage.ts:252"
+    "src/layers/packs/heritage.ts:280"
+   ]
+  },
+  {
+   "en": "{0} World Heritage sites in {1}",
+   "es": "{0} sitios del Patrimonio Mundial en {1}",
+   "where": [
+    "src/layers/packs/heritage.ts:277"
    ]
   },
   {
@@ -39188,7 +40596,7 @@
    "en": "{0} and its family, {1}, among our plants.",
    "es": "{0} y su familia, {1}, entre nuestras plantas.",
    "where": [
-    "src/layers/packs/green.ts:214"
+    "src/layers/packs/green.ts:216"
    ]
   },
   {
@@ -39238,14 +40646,14 @@
    "en": "{0} are deeper than 300 km: they trace a plate sinking into the mantle.",
    "es": "{0} están a más de 300 km: dibujan una placa que se hunde en el manto.",
    "where": [
-    "src/layers/packs/inside.ts:183"
+    "src/layers/packs/inside.ts:202"
    ]
   },
   {
    "en": "{0} art museums",
    "es": "{0} museos de arte",
    "where": [
-    "src/layers/packs/artmap.ts:55"
+    "src/layers/packs/artmap.ts:57"
    ]
   },
   {
@@ -39291,6 +40699,13 @@
    ]
   },
   {
+   "en": "{0} billion",
+   "es": "{0} mil millones",
+   "where": [
+    "src/then/machine.ts:598"
+   ]
+  },
+  {
    "en": "{0} billion years",
    "es": "{0} mil millones de años",
    "where": [
@@ -39327,10 +40742,17 @@
    ]
   },
   {
+   "en": "{0} buildings begun by {1}, by style",
+   "es": "{0} edificios empezados hasta {1}, por estilo",
+   "where": [
+    "src/layers/packs/artmap.ts:233"
+   ]
+  },
+  {
    "en": "{0} buildings by style",
    "es": "{0} edificios por estilo",
    "where": [
-    "src/layers/packs/artmap.ts:217"
+    "src/layers/packs/artmap.ts:233"
    ]
   },
   {
@@ -39351,7 +40773,7 @@
    "en": "{0} buildings: the trail",
    "es": "{0} edificios: el recorrido",
    "where": [
-    "src/layers/packs/artmap.ts:247"
+    "src/layers/packs/artmap.ts:264"
    ]
   },
   {
@@ -39386,28 +40808,35 @@
    "en": "{0} cm a year to the {1}",
    "es": "{0} cm al año hacia {1}",
    "where": [
-    "src/layers/packs/earth.ts:140"
+    "src/layers/packs/earth.ts:143"
    ]
   },
   {
    "en": "{0} companies",
    "es": "{0} empresas",
    "where": [
-    "src/layers/packs/companies.ts:152"
+    "src/layers/packs/companies.ts:157"
    ]
   },
   {
    "en": "{0} companies based here, the best known first. Tap one for its card.",
    "es": "{0} empresas con sede aquí, las más conocidas primero. Toca una para ver su ficha.",
    "where": [
-    "src/layers/packs/companies.ts:203"
+    "src/layers/packs/companies.ts:208"
+   ]
+  },
+  {
+   "en": "{0} companies founded by {1}",
+   "es": "{0} empresas fundadas hasta {1}",
+   "where": [
+    "src/layers/packs/companies.ts:157"
    ]
   },
   {
    "en": "{0} companies of this country whose town Wikidata does not give, the best known first.",
    "es": "{0} empresas de este país cuya ciudad no da Wikidata, las más conocidas primero.",
    "where": [
-    "src/layers/packs/companies.ts:204"
+    "src/layers/packs/companies.ts:209"
    ]
   },
   {
@@ -39440,10 +40869,17 @@
    ]
   },
   {
+   "en": "{0} crops already grown in {1}, where they were first grown",
+   "es": "{0} cultivos que ya se cultivaban en {1}, donde se cultivaron por primera vez",
+   "where": [
+    "src/layers/packs/green.ts:870"
+   ]
+  },
+  {
    "en": "{0} crops where they were first grown",
    "es": "{0} cultivos donde se cultivaron por primera vez",
    "where": [
-    "src/layers/packs/green.ts:823"
+    "src/layers/packs/green.ts:870"
    ]
   },
   {
@@ -39457,7 +40893,7 @@
    "en": "{0} deep",
    "es": "{0} de profundidad",
    "where": [
-    "src/layers/packs/ocean.ts:100"
+    "src/layers/packs/ocean.ts:103"
    ]
   },
   {
@@ -39493,7 +40929,7 @@
    "en": "{0} earthquakes within 150 km of your line, seen from the side, down to 700 km.",
    "es": "{0} terremotos a menos de 150 km de tu línea, vistos de lado, hasta 700 km.",
    "where": [
-    "src/layers/packs/inside.ts:183"
+    "src/layers/packs/inside.ts:201"
    ]
   },
   {
@@ -39507,14 +40943,21 @@
    "en": "{0} famous trees",
    "es": "{0} árboles famosos",
    "where": [
-    "src/layers/packs/green.ts:415"
+    "src/layers/packs/green.ts:449"
+   ]
+  },
+  {
+   "en": "{0} famous trees growing in {1}",
+   "es": "{0} árboles famosos que crecían en {1}",
+   "where": [
+    "src/layers/packs/green.ts:449"
    ]
   },
   {
    "en": "{0} famous wrecks with their stories, and {1} more from Wikidata (the grey dots).",
    "es": "{0} naufragios famosos con su historia y {1} más de Wikidata (los puntos grises).",
    "where": [
-    "src/layers/packs/ocean.ts:417"
+    "src/layers/packs/ocean.ts:492"
    ]
   },
   {
@@ -39528,7 +40971,14 @@
    "en": "{0} gardens",
    "es": "{0} jardines",
    "where": [
-    "src/layers/packs/green.ts:351"
+    "src/layers/packs/green.ts:362"
+   ]
+  },
+  {
+   "en": "{0} gardens founded by {1}",
+   "es": "{0} jardines fundados hasta {1}",
+   "where": [
+    "src/layers/packs/green.ts:362"
    ]
   },
   {
@@ -39591,7 +41041,14 @@
    "en": "{0} inventions",
    "es": "{0} inventos",
    "where": [
-    "src/layers/packs/heritage.ts:432"
+    "src/layers/packs/heritage.ts:487"
+   ]
+  },
+  {
+   "en": "{0} inventions made by {1}",
+   "es": "{0} inventos hechos hasta {1}",
+   "where": [
+    "src/layers/packs/heritage.ts:487"
    ]
   },
   {
@@ -39651,6 +41108,13 @@
    "es": "{0} está {1} desde ahí.",
    "where": [
     "src/sky/scope-guide.ts:253"
+   ]
+  },
+  {
+   "en": "{0} kinds of life and {1} happenings. Tap one for its story.",
+   "es": "{0} formas de vida y {1} sucesos. Toca uno para conocer su historia.",
+   "where": [
+    "src/then/life.ts:57"
    ]
   },
   {
@@ -39754,6 +41218,13 @@
    ]
   },
   {
+   "en": "{0} m against today",
+   "es": "{0} m respecto de hoy",
+   "where": [
+    "src/then/machine.ts:338"
+   ]
+  },
+  {
    "en": "{0} m below sea level",
    "es": "{0} m bajo el nivel del mar",
    "where": [
@@ -39792,7 +41263,21 @@
    "en": "{0} masterpieces",
    "es": "{0} obras maestras",
    "where": [
-    "src/layers/packs/artmap.ts:136"
+    "src/layers/packs/artmap.ts:146"
+   ]
+  },
+  {
+   "en": "{0} masterpieces made by {1}",
+   "es": "{0} obras maestras hechas hasta {1}",
+   "where": [
+    "src/layers/packs/artmap.ts:146"
+   ]
+  },
+  {
+   "en": "{0} million",
+   "es": "{0} millones",
+   "where": [
+    "src/then/machine.ts:598"
    ]
   },
   {
@@ -39915,7 +41400,7 @@
    "en": "{0} of nature’s spectacles in {1}, the nearest to the middle of the map first.",
    "es": "{0} espectáculos de la naturaleza en {1}, primero los más cercanos al centro del mapa.",
    "where": [
-    "src/layers/packs/green.ts:652"
+    "src/layers/packs/green.ts:688"
    ]
   },
   {
@@ -39936,7 +41421,7 @@
    "en": "{0} of them more than 7,000 years ago",
    "es": "{0} de ellos hace más de 7000 años",
    "where": [
-    "src/layers/packs/green.ts:824"
+    "src/layers/packs/green.ts:871"
    ]
   },
   {
@@ -40056,14 +41541,21 @@
    "en": "{0} plants where they grow",
    "es": "{0} plantas donde crecen",
    "where": [
-    "src/layers/packs/green.ts:278"
+    "src/layers/packs/green.ts:280"
+   ]
+  },
+  {
+   "en": "{0} polities as of {1}",
+   "es": "{0} entidades políticas en {1}",
+   "where": [
+    "src/then/machine.ts:606"
    ]
   },
   {
    "en": "{0} puzzles today: {1}…",
    "es": "{0} retos hoy: {1}…",
    "where": [
-    "src/features.ts:202"
+    "src/features.ts:207"
    ]
   },
   {
@@ -40191,7 +41683,7 @@
    "en": "{0} threatened plants",
    "es": "{0} plantas amenazadas",
    "where": [
-    "src/layers/packs/green.ts:270"
+    "src/layers/packs/green.ts:272"
    ]
   },
   {
@@ -40199,6 +41691,13 @@
    "es": "{0} mosaicos, unos {2}.",
    "where": [
     "src/ui/terrain.ts:102"
+   ]
+  },
+  {
+   "en": "{0} times as many people",
+   "es": "{0} veces más personas",
+   "where": [
+    "src/then/machine.ts:623"
    ]
   },
   {
@@ -40226,7 +41725,7 @@
    "en": "{0} to review",
    "es": "{0} por repasar",
    "where": [
-    "src/features.ts:138"
+    "src/features.ts:143"
    ]
   },
   {
@@ -40247,7 +41746,7 @@
    "en": "{0} tonnes",
    "es": "{0} toneladas",
    "where": [
-    "src/deeptime/deeptime.ts:925"
+    "src/deeptime/deeptime.ts:980"
    ]
   },
   {
@@ -40261,7 +41760,7 @@
    "en": "{0} vent fields. Tap one for how deep it is and what lives there.",
    "es": "{0} campos de fuentes. Toca uno para ver su profundidad y qué vive allí.",
    "where": [
-    "src/layers/packs/ocean.ts:338"
+    "src/layers/packs/ocean.ts:389"
    ]
   },
   {
@@ -40270,14 +41769,21 @@
    "where": [
     "src/artguide/artguide.ts:241",
     "src/guide/guide.ts:588",
-    "src/layers/packs/artmap.ts:73"
+    "src/layers/packs/artmap.ts:75"
+   ]
+  },
+  {
+   "en": "{0} volcanoes erupting around {1}",
+   "es": "{0} volcanes en erupción hacia {1}",
+   "where": [
+    "src/layers/packs/earth.ts:369"
    ]
   },
   {
    "en": "{0} well-known people, the best known first. Tap one for their card.",
    "es": "{0} personas conocidas, las más conocidas primero. Toca una para ver su ficha.",
    "where": [
-    "src/layers/packs/born.ts:194"
+    "src/layers/packs/born.ts:212"
    ]
   },
   {
@@ -40292,7 +41798,7 @@
    "es": "{0} obras",
    "where": [
     "src/artguide/artguide.ts:186",
-    "src/layers/packs/artmap.ts:73"
+    "src/layers/packs/artmap.ts:75"
    ]
   },
   {
@@ -40306,7 +41812,7 @@
    "en": "{0} works in {1} museums: the trail",
    "es": "{0} obras en {1} museos: el recorrido",
    "where": [
-    "src/layers/packs/artmap.ts:165"
+    "src/layers/packs/artmap.ts:177"
    ]
   },
   {
@@ -40322,7 +41828,7 @@
    "en": "{0} years a second",
    "es": "{0} años por segundo",
    "where": [
-    "src/layers/packs/heritage.ts:246"
+    "src/layers/packs/heritage.ts:272"
    ]
   },
   {
@@ -40336,9 +41842,10 @@
    "en": "{0} years ago",
    "es": "hace {0} años",
    "where": [
-    "src/layers/packs/heritage.ts:357",
+    "src/layers/packs/heritage.ts:390",
     "src/sky/galaxy.ts:353",
-    "src/sky/galaxy.ts:361"
+    "src/sky/galaxy.ts:361",
+    "src/then/filters.ts:15"
    ]
   },
   {
@@ -40346,6 +41853,20 @@
    "es": "{0} {1} por repasar hoy",
    "where": [
     "src/master/master.ts:287"
+   ]
+  },
+  {
+   "en": "{0} °C cooler",
+   "es": "{0} °C más frío",
+   "where": [
+    "src/then/machine.ts:625"
+   ]
+  },
+  {
+   "en": "{0} °C warmer",
+   "es": "{0} °C más cálido",
+   "where": [
+    "src/then/machine.ts:625"
    ]
   },
   {
@@ -40452,7 +41973,7 @@
    "en": "{0}: the guide",
    "es": "{0}: la guía",
    "where": [
-    "src/layers/packs/born.ts:198",
+    "src/layers/packs/born.ts:216",
     "src/lives/born.ts:154"
    ]
   },
@@ -40467,7 +41988,7 @@
    "en": "{0}: where it grows",
    "es": "{0}: dónde crece",
    "where": [
-    "src/layers/packs/green.ts:253"
+    "src/layers/packs/green.ts:255"
    ]
   },
   {
@@ -40488,7 +42009,7 @@
    "en": "{0}: {1} sites",
    "es": "{0}: {1} sitios",
    "where": [
-    "src/layers/packs/heritage.ts:250"
+    "src/layers/packs/heritage.ts:278"
    ]
   },
   {
@@ -40516,14 +42037,14 @@
    "en": "{0}; part of another site since {1}",
    "es": "{0}; parte de otro sitio desde {1}",
    "where": [
-    "src/layers/packs/heritage.ts:310"
+    "src/layers/packs/heritage.ts:343"
    ]
   },
   {
    "en": "{0}; removed from the list in {1}",
    "es": "{0}; retirado de la lista en {1}",
    "where": [
-    "src/layers/packs/heritage.ts:310"
+    "src/layers/packs/heritage.ts:343"
    ]
   },
   {
@@ -40581,7 +42102,7 @@
    "en": "{0}° {1} of true north",
    "es": "{0}° {1} del norte verdadero",
    "where": [
-    "src/layers/packs/inside.ts:303"
+    "src/layers/packs/inside.ts:439"
    ]
   },
   {
@@ -40595,7 +42116,7 @@
    "en": "{0}× speed",
    "es": "velocidad {0}×",
    "where": [
-    "src/layers/packs/ocean.ts:199"
+    "src/layers/packs/ocean.ts:250"
    ]
   },
   {
@@ -40849,7 +42370,7 @@
    "en": "“Half protected”: at least half of it is protected land. “Imperiled”: little natural land left to save (RESOLVE, Nature Needs Half).",
    "es": "“Protegida en la mitad”: al menos la mitad es tierra protegida. “En peligro”: queda poca tierra natural que salvar (RESOLVE, Nature Needs Half).",
    "where": [
-    "src/layers/packs/green.ts:543"
+    "src/layers/packs/green.ts:579"
    ]
   },
   {
@@ -40871,8 +42392,8 @@
    "es": "…y {0} más.",
    "where": [
     "src/companies/companies.ts:134",
-    "src/layers/packs/born.ts:84",
-    "src/layers/packs/companies.ts:206"
+    "src/layers/packs/born.ts:97",
+    "src/layers/packs/companies.ts:211"
    ]
   },
   {
@@ -40894,8 +42415,8 @@
    "es": "▶ Reproducir el año",
    "where": [
     "src/layers/packs/fauna.ts:294",
-    "src/layers/packs/green.ts:625",
-    "src/layers/packs/ocean.ts:485"
+    "src/layers/packs/green.ts:661",
+    "src/layers/packs/ocean.ts:572"
    ]
   },
   {
@@ -40916,7 +42437,7 @@
    "en": "▶ Watch the list grow",
    "es": "▶ Ver crecer la lista",
    "where": [
-    "src/layers/packs/heritage.ts:241"
+    "src/layers/packs/heritage.ts:267"
    ]
   },
   {
@@ -40937,21 +42458,21 @@
    "en": "⚓ Shipwreck",
    "es": "⚓ Naufragio",
    "where": [
-    "src/layers/packs/ocean.ts:429"
+    "src/layers/packs/ocean.ts:516"
    ]
   },
   {
    "en": "⚓ The deepest wreck found: {0} m",
    "es": "⚓ El naufragio más profundo hallado: {0} m",
    "where": [
-    "src/layers/packs/ocean.ts:427"
+    "src/layers/packs/ocean.ts:514"
    ]
   },
   {
    "en": "⚓ {0} m down",
    "es": "⚓ A {0} m",
    "where": [
-    "src/layers/packs/ocean.ts:427"
+    "src/layers/packs/ocean.ts:514"
    ]
   },
   {
@@ -40993,7 +42514,7 @@
    "en": "⬇️ The deepest place in the ocean: {0} m",
    "es": "⬇️ El lugar más profundo del océano: {0} m",
    "where": [
-    "src/layers/packs/ocean.ts:288"
+    "src/layers/packs/ocean.ts:339"
    ]
   },
   {
@@ -41007,14 +42528,14 @@
    "en": "🇪🇺 Europe",
    "es": "🇪🇺 Europa",
    "where": [
-    "src/layers/packs/facts.ts:449"
+    "src/layers/packs/facts.ts:453"
    ]
   },
   {
    "en": "🌍 Africa",
    "es": "🌍 África",
    "where": [
-    "src/layers/packs/facts.ts:451"
+    "src/layers/packs/facts.ts:455"
    ]
   },
   {
@@ -41035,35 +42556,35 @@
    "en": "🌎 Americas",
    "es": "🌎 América",
    "where": [
-    "src/layers/packs/facts.ts:450"
+    "src/layers/packs/facts.ts:454"
    ]
   },
   {
    "en": "🌏 Asia and Pacific",
    "es": "🌏 Asia y Pacífico",
    "where": [
-    "src/layers/packs/facts.ts:453"
+    "src/layers/packs/facts.ts:457"
    ]
   },
   {
    "en": "🌐 Worldwide",
    "es": "🌐 Mundiales",
    "where": [
-    "src/layers/packs/facts.ts:446"
+    "src/layers/packs/facts.ts:450"
    ]
   },
   {
    "en": "🏔️ Eurasia",
    "es": "🏔️ Eurasia",
    "where": [
-    "src/layers/packs/facts.ts:454"
+    "src/layers/packs/facts.ts:458"
    ]
   },
   {
    "en": "💼 Economic clubs",
    "es": "💼 Clubes económicos",
    "where": [
-    "src/layers/packs/facts.ts:447"
+    "src/layers/packs/facts.ts:451"
    ]
   },
   {
@@ -41155,7 +42676,7 @@
    "en": "🕌 Middle East",
    "es": "🕌 Oriente Medio",
    "where": [
-    "src/layers/packs/facts.ts:452"
+    "src/layers/packs/facts.ts:456"
    ]
   },
   {
@@ -41169,24 +42690,24 @@
    "en": "🛡️ Military and security",
    "es": "🛡️ Militares y de seguridad",
    "where": [
-    "src/layers/packs/facts.ts:448"
+    "src/layers/packs/facts.ts:452"
    ]
   },
   {
    "en": "🤿 Dive here",
    "es": "🤿 Bucear aquí",
    "where": [
-    "src/layers/packs/ocean.ts:103",
-    "src/layers/packs/ocean.ts:263",
-    "src/layers/packs/ocean.ts:275",
-    "src/layers/packs/ocean.ts:332"
+    "src/layers/packs/ocean.ts:106",
+    "src/layers/packs/ocean.ts:314",
+    "src/layers/packs/ocean.ts:326",
+    "src/layers/packs/ocean.ts:383"
    ]
   },
   {
    "en": "🤿 Dive to it",
    "es": "🤿 Bucear hasta él",
    "where": [
-    "src/layers/packs/ocean.ts:361"
+    "src/layers/packs/ocean.ts:412"
    ]
   },
   {

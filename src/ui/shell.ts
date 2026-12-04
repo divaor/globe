@@ -244,7 +244,7 @@ export class Shell {
     const lead = this.chipLead?.();
     if (lead) this.chips.append(lead);
     // At a past date, a filter that cannot show it says it shows today.
-    const past = this.app.when != null;
+    const past = this.app.renderer.whenShown != null;
     let lgChip = false;
     for (const inst of [...this.app.layers].reverse()) {
       if (inst.def.hidden) continue;
@@ -253,7 +253,8 @@ export class Shell {
       const open = this.legend.open;
       const main = h('button', { type: 'button', class: 'fchip-main', title: withLegend ? (open ? L('Fold the legend', 'Ocultar la leyenda') : L('Show the legend', 'Mostrar la leyenda')) : tx(inst.def.desc), 'aria-expanded': withLegend ? String(open) : undefined, 'data-legend': withLegend ? '' : undefined },
         h('span', { class: 'fchip-icon' }, inst.def.icon), h('span', { class: 'fchip-name' }, tx(inst.def.name)),
-        past && !inst.def.then ? h('span', { class: 'fchip-today', title: L('This filter shows today, not the date', 'Este filtro muestra el presente, no la fecha') }, L('today', 'hoy')) : null,
+        past && !inst.def.then ? h('span', { class: 'fchip-today', title: L('This filter shows today, not the date', 'Este filtro muestra el presente, no la fecha') }, L('today', 'hoy'))
+          : past && inst.def.then?.from != null && this.app.renderer.whenShown! < inst.def.then.from ? h('span', { class: 'fchip-today', title: L('This filter has nothing this far back', 'Este filtro no tiene nada de una fecha tan lejana') }, L('not yet', 'aún no')) : null,
         withLegend ? h('span', { class: 'fchip-lg', 'aria-hidden': 'true' }, icon(open ? ChevronDown : ChevronUp, 15)) : null);
       const chip = h('div', { class: `fchip glass${inst.ready ? '' : ' loading'}${inst.error ? ' error' : ''}${withLegend && open ? ' on' : ''}` },
         main, h('button', { type: 'button', class: 'fchip-x', 'aria-label': t('remove'), title: t('remove') }, icon(X, 14)));

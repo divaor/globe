@@ -25,24 +25,15 @@ import type { App } from '../app/app';
 import type { Shell } from '../ui/shell';
 import type { TimeTravel } from '../modes';
 import type { EraPainter } from '../engine/renderer';
-import type { InfoRow, LayerInstance, Legend, LegendItem, RenderCtx } from '../layers/types';
+import type { InfoRow, LayerInstance, Legend, LegendAction, LegendItem, RenderCtx } from '../layers/types';
 import { politicalThen } from '../layers/political';
 import type { RasterTexture } from '../engine/gl';
+import { dateText, dateTitle, thenPlace } from './filters';
+import { lifeThen, LIFE_THEN } from './life';
+export { dateText };
 
 // ---- Dates in words --------------------------------------------------------------------------------------------------
 
-/** A date as the bar and the chip say it: "1492", "500 BC", "21,000 years ago", "66 million years ago". */
-export function dateText(y: number | null): string {
-  const p = partsOf(y);
-  switch (p.k) {
-    case 'today': return L('Today', 'Hoy');
-    case 'ad': return p.n < 100 ? L('AD {0}', '{0} d. C.', p.n) : String(p.n);
-    case 'bc': return L('{0} BC', '{0} a. C.', fmtNumber(p.n));
-    case 'ka': return L('{0} years ago', 'hace {0} años', fmtNumber(p.n));
-    case 'ma': return L('{0} million years ago', 'hace {0} millones de años', fmtNumber(p.n, p.n < 10 ? 1 : 0));
-    case 'ga': return L('{0} billion years ago', 'hace {0} mil millones de años', fmtNumber(p.n, Number.isInteger(p.n * 10) ? 1 : 2));
-  }
-}
 /** A short form for the bar's marks ("66 Ma", "500 BC"). */
 function shortText(y: number): string {
   const p = partsOf(y);
@@ -96,7 +87,11 @@ export class TimeMachine {
     shell.placeTaps.push((x, y, g) => this.tap(x, y, g[0], g[1]));
     // Deep time's cards ("Go to its time") move the Time machine when Deep time is not open.
     time.deep.outside = { ma: () => (this.app.when == null ? 0 : maOf(this.app.when)), go: (ma) => this.set(yearOfMa(ma)) };
-    app.on('when', () => { this.render(); if (this.app.when != null) void this.prepare(); });
+    app.on('when', () => {
+      // A date set from elsewhere (a legend's button, a card's "Go to its time"): the bar shows where in time we are.
+      if (this.app.when != null) { void this.prepare(); if (!this.bar && !this.blocked()) this.open(); }
+      this.render();
+    });
     app.on('lang', () => { if (this.bar) this.build(); });
     // A mode takes the whole map: the bar steps aside and comes back after.
     app.on('mode', (m) => {
@@ -108,6 +103,8 @@ export class TimeMachine {
     // Opened at a past date (a link, or where it was left): the bar says where in time the Earth is.
     if (app.when != null) { void this.prepare(); setTimeout(() => { if (this.app.when != null) this.open(); }, 0); }
     politicalThen.legend = () => this.legend();
+    thenPlace.at = (lon, lat) => this.placeAt(lon, lat);
+    app.register([lifeThen(app, time.deep)]);
   }
 
   /** Whether the Earth of the date is drawn now. */
@@ -119,6 +116,16 @@ export class TimeMachine {
 
   get age(): Age { return this.app.when == null ? 'history' : ageOf(this.app.when); }
   get ma(): number { return this.app.when == null ? 0 : maOf(this.app.when); }
+
+  /** Where a place of today was at the date the map shows (then/filters.ts thenPlace). */
+  private placeAt(lon: number, lat: number): [number, number] | null {
+    const y = this.app.renderer.whenShown;
+    if (y == null || ageOf(y) !== 'deep') return [lon, lat];
+    const w = this.time.deep.paleo, ma = maOf(y);
+    if (!w || ma > PALEO_MAX_MA) return null;
+    const pl = w.plateOf(lon, lat);
+    return pl ? w.rotate(lon, lat, pl, ma) : null;
+  }
 
   /** Sets the date (null: today). */
   set(y: number | null) {
@@ -184,6 +191,9 @@ export class TimeMachine {
   private shows(l: LayerInstance): boolean {
     if (l.def.id === 'political') return false;
     if (l.def.hidden) return true;
+    // A filter whose data does not reach that far back has nothing to show.
+    const from = l.def.then?.from;
+    if (from != null && this.app.when! < from) return false;
     // Before the ice ages the land is not today's: only the filters that know such dates.
     return this.age !== 'deep' || !!l.def.then;
   }
@@ -302,7 +312,6 @@ export class TimeMachine {
     const when = this.app.when!;
     if (this.age === 'deep') {
       const deep = this.time.deep;
-      if (deep.tapLife(x, y)) return true;
       const rows = deep.placeRows(lon, lat, this.ma);
       const none = this.ma <= PALEO_MAX_MA ? L('Sea', 'Mar') : L('No one knows where the land was this long ago', 'Nadie sabe dónde estaba la tierra hace tanto tiempo');
       card('🌋', dateText(when), deep.captionOfMa(this.ma), rows ?? [{ icon: '🌊', label: L('Then', 'Entonces'), value: none }]);
@@ -513,7 +522,7 @@ export class TimeMachine {
     const w = this.app.when;
     if (w == null || !this.on()) return null;
     if (this.age === 'deep') {
-      return { kind: 'html', html: '', title: dateText(w),
+      return { kind: 'html', html: '', title: dateTitle(w), actions: this.lifeAction(),
         note: L('The continents where they were then, with their seas. Tap the land for what lived there; Deep time tells the whole story.', 'Los continentes donde estaban entonces, con sus mares. Toca la tierra para ver qué vivía allí; Tiempo profundo cuenta toda la historia.') };
     }
     const my = this.mapYear();
@@ -535,7 +544,13 @@ export class TimeMachine {
     const note = sea != null && sea < -2
       ? L('The sea was {0} m lower: the land past the dashed line was dry.', 'El mar estaba {0} m más bajo: la tierra más allá de la línea discontinua estaba seca.', fmtNumber(Math.round(-sea)))
       : L('Tap a place for what it was like then.', 'Toca un lugar para ver cómo era entonces.');
-    return { kind: 'categories', title: dateText(w), note, items };
+    return { kind: 'categories', title: dateTitle(w), note, items, actions: this.lifeAction() };
+  }
+
+  /** The legend's "What lived then" button, while Life then is off. */
+  private lifeAction(): LegendAction[] | undefined {
+    if (this.app.isActive(LIFE_THEN)) return undefined;
+    return [{ icon: '🦕', label: L('What lived then', 'Qué vivía entonces'), onClick: () => { void this.app.activate(LIFE_THEN); } }];
   }
 
   private caption(): string {
@@ -558,7 +573,7 @@ export class TimeMachine {
     this.shell.refreshChips();
     const p = this.barParts;
     if (!p) return;
-    p.year.textContent = dateText(this.app.when);
+    p.year.textContent = dateTitle(this.app.when);
     p.sub.textContent = this.caption();
     p.thumb.style.left = `${posOf(this.app.when) * 100}%`;
     p.track.setAttribute('aria-valuetext', dateText(this.app.when));

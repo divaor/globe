@@ -12,6 +12,9 @@ import { fmtNumber, lang, tx, txs, nm, monthName as calMonth, fileLang } from '.
 import { L } from '../../play/host';
 import { LC } from '../context';
 import { loadDepths, heightAt, seaDepthAt, zoneOf, ZONES, oceanAt, OCEAN_NAMES, depths, type Depths } from '../../ocean/depth';
+import { begunBy, dateText, happeningAt, thenKey, thenYear } from '../../then/filters';
+import { ageOf, fromAstro } from '../../then/when';
+import { seriesAt, type WorldData } from '../../then/world';
 
 let APP: App | null = null;
 let GL: import('../../engine/gl').GLRaster | null = null;
@@ -129,7 +132,29 @@ function levelWords(lv: number): string {
   if (lv > -6000) return L('The sea {0} lower: the mid-ocean ridges rise out of the water like mountain ranges.', 'El mar {0} más bajo: las dorsales oceánicas salen del agua como cordilleras.', m(-lv));
   return L('The sea {0} lower: only the trenches still hold water.', 'El mar {0} más bajo: solo las fosas conservan agua.', m(-lv));
 }
-let levelTex: RasterTexture | null = null, levelDrawn = NaN, levelAt = 0;
+/** In words, the sea level of a past date (the Time machine). */
+function pastWords(lv: number): string {
+  if (lv > 0.5) return L('The sea {0} higher than today: the land that low was under water.', 'El mar {0} más alto que hoy: la tierra así de baja estaba bajo el agua.', m(lv));
+  if (lv > -0.5) return L('The sea about where it is today.', 'El mar más o menos donde está hoy.');
+  return levelWords(lv);
+}
+let levelTex: RasterTexture | null = null, levelDrawn = NaN, levelAt = 0, levelKey = '';
+/** The sea level through time (then/world.json), for the Time machine's dates; read the first time one is shown. */
+let world: WorldData | null = null, worldLoad: Promise<void> | null = null;
+/**
+ * At a past date (the Time machine): the sea level of the date in whole metres against today, or NaN while it is not
+ * known (being read, or older than the data). Today: null, and the filter shows its own level.
+ */
+function levelThen(): number | null {
+  const y = thenYear();
+  if (y == null) return null;
+  if (!world) {
+    worldLoad ??= loadJSON<WorldData>('then/world.json').then((w) => { world = w; LC.requestRender(); LC.notify?.(); }, () => undefined);
+    return NaN;
+  }
+  const v = ageOf(y) === 'deep' ? null : seriesAt(world, 'sea', y);
+  return v == null ? NaN : Math.round(v);
+}
 export const drainOceans: LayerDef = {
   id: 'sealevel', category: 'earth', icon: '🫗', kind: 'raster', defaultOpacity: 1,
   animated: (inst) => !!inst.state.playing,
@@ -138,6 +163,10 @@ export const drainOceans: LayerDef = {
   keywords: 'drain oceans sea level rise ice age land bridge beringia doggerland flood vaciar oceanos nivel del mar glaciacion puente de tierra inundacion',
   credit: 'NOAA NCEI: ETOPO 2022 (public domain); city heights from their surveys (scripts/data/ocean/curated/places.json)',
   options: [{ id: 'level', label: { en: 'Sea level', es: 'Nivel del mar' }, type: 'select', default: '-120', choices: LEVELS.map((v) => ({ value: String(v), label: { en: `${v > 0 ? '+' : v < 0 ? '−' : ''}${fmtNumber(Math.abs(v))} m`, es: `${v > 0 ? '+' : v < 0 ? '−' : ''}${fmtNumber(Math.abs(v))} m` } })) }],
+  // At a past date, the sea level of the date (then/world.json, whose first point is 798,000 years ago) instead of the
+  // slider: the Time machine paints the dry shelf of the time too, but not the land a higher sea covered (as about
+  // 400,000 years ago), nor the depth of what the lower sea left dry, nor the level in numbers.
+  then: { what: { en: 'The sea level of the date', es: 'El nivel del mar de esa fecha' }, from: fromAstro(1950 - 798000) },
   async load(ctx, inst) {
     if (!ctx.gl) throw new Error('WebGL2 is needed for this filter');
     GL = ctx.gl;
@@ -145,19 +174,29 @@ export const drainOceans: LayerDef = {
     inst.state.t = tOfLevel(Number(inst.options.level ?? -120));
   },
   onOptionsChanged(inst) { inst.state.playing = false; inst.state.t = tOfLevel(Number(inst.options.level ?? -120)); LC.requestRender(); LC.notify?.(); },
+  onWhen(inst) { inst.state.playing = false; LC.requestRender(); },
   raster(rc, inst) {
     if (!depths || !GL) return null;
     const now = rc.now;
-    if (inst.state.playing) {
-      const last = (inst.state.last as number) ?? now;
-      inst.state.t = Math.min(LEVELS.length - 1, (inst.state.t as number) + ((now - last) / 1000) * ((inst.state.speed as number) ?? 1));
-      if ((inst.state.t as number) >= LEVELS.length - 1) { inst.state.playing = false; LC.notify?.(); }
+    const then = levelThen();
+    let lv: number;
+    if (then != null) {
+      // At a past date (the Time machine): the level of the date, not the slider's.
+      if (!Number.isFinite(then)) return null;
+      lv = then;
+    } else {
+      if (inst.state.playing) {
+        const last = (inst.state.last as number) ?? now;
+        inst.state.t = Math.min(LEVELS.length - 1, (inst.state.t as number) + ((now - last) / 1000) * ((inst.state.speed as number) ?? 1));
+        if ((inst.state.t as number) >= LEVELS.length - 1) { inst.state.playing = false; LC.notify?.(); }
+      }
+      inst.state.last = now;
+      lv = levelOfT(inst.state.t as number ?? 8);
+      inst.state.level = lv;
     }
-    inst.state.last = now;
-    const lv = levelOfT(inst.state.t as number ?? 8);
-    inst.state.level = lv;
-    // A new picture when the level has moved enough (at most ten times a second while it plays).
-    if (!levelTex || (Math.abs(lv - levelDrawn) > Math.max(1, Math.abs(lv) * 0.01) && now - levelAt > 90)) {
+    // A new picture when the level has moved enough (at most ten times a second while it plays; at once for a new date).
+    const key = then == null ? 'slider' : thenKey();
+    if (!levelTex || (Math.abs(lv - levelDrawn) > Math.max(1, Math.abs(lv) * 0.01) && (key !== levelKey || now - levelAt > 90))) {
       const sea = '#1c5fb3', sand = '#d9c48b', deep = '#6b5a3a';
       const canvas = paint(depths, (mean) => {
         if (lv < 0) {
@@ -168,12 +207,14 @@ export const drainOceans: LayerDef = {
         return mean >= 0 && mean < lv ? abgr(sea, 215) : null;
       });
       levelTex = GL.upload(canvas, levelTex);
-      levelDrawn = lv; levelAt = now;
+      levelDrawn = lv; levelAt = now; levelKey = key;
       LC.notify?.();
     }
     return levelTex ? [{ texture: levelTex, opacity: inst.opacity }] : null;
   },
   labels(rc, inst) {
+    // At a past date the Time machine names the land bridges itself, and today's cities were not there.
+    if (thenYear() != null) return;
     const lv = (inst.state.level as number) ?? -120;
     if (lv <= -100 && lv > -1500) for (const [en, es2, lon, lat] of BRIDGES) {
       const p = rc.project(lon, lat);
@@ -186,6 +227,16 @@ export const drainOceans: LayerDef = {
     }
   },
   legend(inst) {
+    const y = thenYear(), then = levelThen();
+    if (y != null && then != null) {
+      // At a past date (the Time machine): the sea level of the date, without the slider.
+      if (!Number.isFinite(then)) return { kind: 'categories', title: L('Sea level · {0}', 'Nivel del mar · {0}', dateText(y)), items: [], note: world ? L('The sea level is not known this far back.', 'El nivel del mar no se conoce tan atrás.') : undefined };
+      return {
+        kind: 'categories', title: L('Sea level {0}{1} · {2}', 'Nivel del mar {0}{1} · {2}', then > 0 ? '+' : then < 0 ? '−' : '', m(Math.abs(then)), dateText(y)),
+        items: then < 0 ? [{ color: '#d9c48b', label: L('Sea floor that was dry land', 'Fondo marino que era tierra firme') }] : then > 0 ? [{ color: '#1c5fb3', label: L('Land under the sea then', 'Tierra bajo el mar entonces') }] : [],
+        note: `${pastWords(then)} ${L('This is the sea level of the date; back at today, you can set it yourself.', 'Es el nivel del mar de esa fecha; de vuelta en hoy, puedes elegirlo tú.')}`,
+      };
+    }
     const t = (inst.state.t as number) ?? tOfLevel(Number(inst.options.level ?? -120));
     const lv = levelOfT(t);
     const under = lv > 0.5 ? (places?.rise ?? []).filter((c) => c.elev_m < lv).length : 0;
@@ -360,48 +411,68 @@ function wreckCard(ui: { card: LayerTapUi['card'] }, w: Wreck) {
     ...(w.found ? [{ label: L('Found', 'Hallado'), value: String(w.found), icon: '🔭' }] : []),
   ], w.depth_m > 30 ? [{ label: L('🤿 Dive to it', '🤿 Bucear hasta él'), onClick: () => void window.atlas?.deep.diveAt(w.lon, w.lat) }] : [], [T(w.text)]);
 }
+let wreckMemo: { key: string; famous: Wreck[]; more: More[] } | null = null;
+/**
+ * The wrecks the filter shows: those of its option and, at a past date (the Time machine), those that had sunk by then
+ * (the grey ones from Wikidata mostly have no year, so they are left out then).
+ */
+function wrecksShown(inst: LayerInstance): { famous: Wreck[]; more: More[] } {
+  const want = String(inst.options.era ?? 'all'), y = thenYear();
+  const key = `${want}|${wrecks.length}|${moreWrecks.length}|${thenKey(y)}`;
+  if (wreckMemo?.key !== key) {
+    wreckMemo = {
+      key,
+      famous: wrecks.filter((w) => (want === 'all' || want === 'famous' || w.era === want) && begunBy(w.year, y)),
+      more: want === 'all' ? moreWrecks.filter((w) => begunBy(w.y, y)) : [],
+    };
+  }
+  return wreckMemo;
+}
+/** Whether a wreck sank around the date. */
+const sinking = (w: Wreck, y: number | null) => y != null && happeningAt(w.year, null, y);
 export const wrecksLayer: LayerDef = {
   id: 'wrecks', category: 'culture', icon: '⚓', kind: 'overlay', stackOrder: 4,
   name: { en: 'Shipwrecks', es: 'Naufragios' },
   desc: { en: 'About 1,000 shipwrecks: the Titanic, the Endurance, the Mary Rose, the Antikythera wreck, the San José, and the deepest ever found, 6,865 m down.', es: 'Cerca de 1 000 naufragios: el Titanic, el Endurance, el Mary Rose, el naufragio de Anticitera, el San José y el más profundo jamás hallado, a 6 865 m.' },
   keywords: 'shipwreck wreck titanic endurance galleon sunk ship naufragio pecio galeon barco hundido',
   credit: 'Famous wrecks curated from sources (scripts/data/ocean/curated/wrecks.json); others from Wikidata (CC0)',
+  // The oldest wreck in ocean/wrecks.json: the Uluburun ship, about 1300 BC.
+  then: { what: { en: 'The wrecks on the sea floor by then', es: 'Los naufragios en el fondo del mar hasta entonces' }, from: -1300 },
   options: [{ id: 'era', label: { en: 'Show', es: 'Mostrar' }, type: 'select', default: 'all', choices: [{ value: 'all', label: { en: 'All wrecks', es: 'Todos' } }, { value: 'famous', label: { en: 'The famous ones', es: 'Los famosos' } }, ...ERAS.map((e) => ({ value: e.id, label: { en: e.en, es: e.es } }))] }],
   async load() { if (!wrecks.length) { const j = await loadJSON<{ wrecks: Wreck[]; more: More[] }>('ocean/wrecks.json'); wrecks = j.wrecks; moreWrecks = j.more; } },
   onOptionsChanged() { LC.requestRender(); LC.notify?.(); },
   drawOverlay(rc, inst) {
-    const want = String(inst.options.era ?? 'all'), { ctx } = rc;
-    if (want === 'all' && rc.webZoom >= 2.5) for (const w of moreWrecks) {
+    const { famous, more } = wrecksShown(inst), y = thenYear(), { ctx } = rc;
+    if (rc.webZoom >= 2.5) for (const w of more) {
       const p = rc.project(w.at[0], w.at[1]);
       if (!p) continue;
       ctx.beginPath(); ctx.arc(p[0], p[1], 2.6, 0, Math.PI * 2); ctx.fillStyle = 'rgba(200,210,230,0.8)'; ctx.fill();
     }
-    for (const w of wrecks) {
-      if (want !== 'all' && want !== 'famous' && w.era !== want) continue;
+    for (const w of famous) {
       const p = rc.project(w.lon, w.lat);
       if (!p) continue;
+      // Sinking around the date: a white ring.
+      if (sinking(w, y)) { ctx.beginPath(); ctx.arc(p[0], p[1], 9, 0, Math.PI * 2); ctx.lineWidth = 2.5; ctx.strokeStyle = 'rgba(255,255,255,0.95)'; ctx.stroke(); }
       ctx.beginPath(); ctx.arc(p[0], p[1], 5, 0, Math.PI * 2);
       ctx.fillStyle = ERAS.find((e) => e.id === w.era)?.color ?? '#fff'; ctx.fill(); ctx.lineWidth = 1.5; ctx.strokeStyle = 'rgba(0,0,0,0.6)'; ctx.stroke();
     }
   },
   labels(rc, inst) {
-    const want = String(inst.options.era ?? 'all');
-    for (const w of wrecks) {
-      if (want !== 'all' && want !== 'famous' && w.era !== want) continue;
+    const { famous, more } = wrecksShown(inst), y = thenYear();
+    for (const w of famous) {
       const p = rc.project(w.lon, w.lat);
-      if (p) rc.labels.add({ text: `⚓ ${T(w.name)}`, x: p[0], y: p[1], gap: 7, priority: 560 + Math.min(200, w.depth_m / 40), size: 10.5, weight: 650, color: rc.theme.label, halo: rc.theme.labelHalo });
+      if (p) rc.labels.add({ text: `⚓ ${T(w.name)}`, sub: sinking(w, y) ? L('Sank around then', 'Se hundió por entonces') : undefined, x: p[0], y: p[1], gap: 7, priority: 560 + Math.min(200, w.depth_m / 40), size: 10.5, weight: 650, color: rc.theme.label, halo: rc.theme.labelHalo });
     }
-    if (want === 'all' && rc.webZoom >= 5) for (const w of moreWrecks) {
+    if (rc.webZoom >= 5) for (const w of more) {
       const p = rc.project(w.at[0], w.at[1]);
       if (p) rc.labels.add({ text: nm(w.n[0], w.n[1]), x: p[0], y: p[1], gap: 5, priority: 200, size: 9.5, weight: 600, color: rc.theme.label, halo: rc.theme.labelHalo });
     }
   },
   tap(_lon, _lat, inst, ui) {
-    const want = String(inst.options.era ?? 'all');
-    const w = pickNear(wrecks.filter((x) => want === 'all' || want === 'famous' || x.era === want), (x) => [x.lon, x.lat], ui, 14);
+    const { famous, more } = wrecksShown(inst);
+    const w = pickNear(famous, (x) => [x.lon, x.lat], ui, 14);
     if (w) { wreckCard(ui, w); return true; }
-    if (want !== 'all') return false;
-    const o = pickNear(moreWrecks, (x) => x.at, ui, 10);
+    const o = pickNear(more, (x) => x.at, ui, 10);
     if (!o) return false;
     ui.card('⚓', nm(o.n[0], o.n[1]), L('Shipwreck', 'Naufragio'), [
       ...(o.y ? [{ label: L('Sank', 'Se hundió'), value: String(o.y), icon: '📅' }] : []),
@@ -410,12 +481,28 @@ export const wrecksLayer: LayerDef = {
     return true;
   },
   legend(inst) {
-    const want = String(inst.options.era ?? 'all');
-    const deepest = [...wrecks].sort((a, b) => b.depth_m - a.depth_m)[0];
+    const want = String(inst.options.era ?? 'all'), y = thenYear();
+    // At a past date (the Time machine): the wrecks that had sunk by then.
+    const sunk = y == null ? wrecks : wrecks.filter((w) => begunBy(w.year, y));
+    const deepest = [...sunk].sort((a, b) => b.depth_m - a.depth_m)[0];
+    const actions = deepest ? [{ label: L('The deepest: {0}', 'El más profundo: {0}', T(deepest.name)), icon: '⬇️', onClick: () => { APP?.flyTo(deepest.lon, deepest.lat, 6); wreckCard({ card: (...a) => SHELL?.card.showCustom(...a) }, deepest); } }] : [];
+    if (y == null) {
+      return {
+        kind: 'categories', items: ERAS.map((e) => ({ color: e.color, label: `${tx(e)} · ${wrecks.filter((w) => w.era === e.id).length}`, shape: 'dot' as const })),
+        note: want === 'all' ? L('{0} famous wrecks with their stories, and {1} more from Wikidata (the grey dots).', '{0} naufragios famosos con su historia y {1} más de Wikidata (los puntos grises).', wrecks.length, fmtNumber(moreWrecks.length)) : undefined,
+        actions,
+      };
+    }
+    const more = moreWrecks.filter((w) => begunBy(w.y, y)).length, fresh = sunk.filter((w) => sinking(w, y)).length;
     return {
-      kind: 'categories', items: ERAS.map((e) => ({ color: e.color, label: `${tx(e)} · ${wrecks.filter((w) => w.era === e.id).length}`, shape: 'dot' as const })),
-      note: want === 'all' ? L('{0} famous wrecks with their stories, and {1} more from Wikidata (the grey dots).', '{0} naufragios famosos con su historia y {1} más de Wikidata (los puntos grises).', wrecks.length, fmtNumber(moreWrecks.length)) : undefined,
-      actions: deepest ? [{ label: L('The deepest: {0}', 'El más profundo: {0}', T(deepest.name)), icon: '⬇️', onClick: () => { APP?.flyTo(deepest.lon, deepest.lat, 6); wreckCard({ card: (...a) => SHELL?.card.showCustom(...a) }, deepest); } }] : [],
+      kind: 'categories', title: L('{0, plural, one {# wreck} other {# wrecks}} on the sea floor by {1}', '{0, plural, one {# naufragio} other {# naufragios}} en el fondo del mar hasta {1}', sunk.length + more, dateText(y)),
+      items: [
+        ...ERAS.map((e) => [e, sunk.filter((w) => w.era === e.id).length] as const).filter(([, n]) => n > 0)
+          .map(([e, n]) => ({ color: e.color, label: `${tx(e)} · ${n}`, shape: 'dot' as const })),
+        ...(fresh ? [{ color: '#ffffff', label: L('Sank around then · {0}', 'Se hundieron por entonces · {0}', fresh), shape: 'dot' as const }] : []),
+      ],
+      note: L('Only the wrecks whose year is known (the grey ones from Wikidata seldom have one); a white ring marks those that sank around then.', 'Solo los naufragios de año conocido (los grises de Wikidata casi nunca lo tienen); un anillo blanco marca los que se hundieron por entonces.'),
+      actions,
     };
   },
   searchHint: { en: 'shipwrecks', es: 'naufragios' },

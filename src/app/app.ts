@@ -106,7 +106,7 @@ export class App {
       data: this.data, gl: this.renderer.gl, lang: () => this.lang,
       requestRender: () => this.renderer.requestRender(),
       notify: () => this.emit('legend'),
-      when: () => this.when,
+      when: () => this.renderer.whenShown,
     });
     this.interaction = new Interaction(canvases.fg, this.renderer, {
       onTap: (x, y) => this.emit('tap', x, y),
@@ -219,7 +219,7 @@ export class App {
     this.renderer.requestRender();
     if (def.load) {
       try {
-        await def.load({ data: this.data, gl: this.renderer.gl, lang: () => this.lang, requestRender: () => this.renderer.requestRender(), when: () => this.when }, inst);
+        await def.load({ data: this.data, gl: this.renderer.gl, lang: () => this.lang, requestRender: () => this.renderer.requestRender(), when: () => this.renderer.whenShown }, inst);
         inst.ready = true;
       } catch (e) {
         console.error(`filter ${id}`, e);
@@ -417,7 +417,7 @@ export class App {
     if (!inst) {
       inst = this.satelliteBase = { def: satellite, opacity: 1, options: {}, ready: false, state: {} };
       try {
-        await satellite.load!({ data: this.data, gl: r.gl, lang: () => this.lang, requestRender: () => r.requestRender(), when: () => this.when }, inst);
+        await satellite.load!({ data: this.data, gl: r.gl, lang: () => this.lang, requestRender: () => r.requestRender(), when: () => this.renderer.whenShown }, inst);
         inst.ready = true;
       } catch (e) {
         console.error('satellite style', e);

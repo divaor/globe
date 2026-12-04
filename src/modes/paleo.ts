@@ -148,6 +148,18 @@ export class PaleoWorld {
     return lonLat(m[0] * x + m[1] * y + m[2] * z, m[3] * x + m[4] * y + m[5] * z, m[6] * x + m[7] * y + m[8] * z);
   }
 
+  private plates = new Map<string, string | null>();
+  /** The plate a present-day point rides on (null: on none of the model's continents or shelves); kept once asked. */
+  plateOf(lon: number, lat: number): string | null {
+    const k = `${lon.toFixed(2)},${lat.toFixed(2)}`;
+    let p = this.plates.get(k);
+    if (p !== undefined) return p;
+    p = null;
+    for (const s of [...this.pieces, ...this.shelves]) if (this.visible(s, 0) && geoContains(s.geom as never, [lon, lat])) { p = s.p; break; }
+    this.plates.set(k, p);
+    return p;
+  }
+
   /** Streams rotated geometry straight into the projection (no per-frame GeoJSON objects). */
   private stream(stream: GeoStream, m: number[], piece: Piece, polygons: boolean) {
     const emit = (a: Float64Array) => {

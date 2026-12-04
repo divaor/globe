@@ -4,6 +4,7 @@ import { categorical, samplePalette } from '../engine/colors';
 import { fmtCompact, fmtNumber, t, tx, L } from '../app/i18n';
 import { LC } from './context';
 import type { CategoryId, I18nText, LayerDef, Legend, LegendItem, LayerOptionDef, LayerInstance } from './types';
+import { dateText, thenKey, thenYear } from '../then/filters';
 
 interface Common {
   id: string;
@@ -18,6 +19,12 @@ interface Common {
   options?: LayerOptionDef[];
   note?: I18nText;
   defaultOpacity?: number;
+  /** Follows the Time machine's date (v0.65.0, LayerDef.then): values() reads LC.when(). */
+  then?: LayerDef['then'];
+  /** The legend's note at a past date (instead of `note`). */
+  thenNote?: I18nText;
+  /** More that the values depend on (data still loading...), for the cache. */
+  cacheKey?: () => string;
 }
 
 export interface NumericSpec extends Common {
@@ -44,7 +51,10 @@ export interface CategoricalSpec extends Common {
   listInCard?: boolean;
 }
 
-const optKey = (inst: LayerInstance) => JSON.stringify(inst.options);
+const optKey = (inst: LayerInstance, spec?: Common) => JSON.stringify(inst.options) + (spec?.then ? `|${thenKey()}` : '') + (spec?.cacheKey ? `|${spec.cacheKey()}` : '');
+/** A legend's title, with the date when the filter shows a past one. */
+const titleOf = (spec: Common & { label?: I18nText }) => { const y = spec.then ? thenYear() : null; return y == null ? tx(spec.label ?? spec.name) : `${tx(spec.label ?? spec.name)} · ${dateText(y)}`; };
+const noteOf = (spec: Common) => (spec.then && thenYear() != null && spec.thenNote ? tx(spec.thenNote) : spec.note ? tx(spec.note) : undefined);
 
 function quantile(sorted: number[], q: number) {
   if (!sorted.length) return 0;
@@ -55,7 +65,7 @@ function quantile(sorted: number[], q: number) {
 export function numericLayer(spec: NumericSpec): LayerDef {
   type Cache = { key: string; vals: Record<string, number>; lo: number; hi: number; sorted: number[] };
   const cache = (inst: LayerInstance): Cache => {
-    const key = optKey(inst);
+    const key = optKey(inst, spec);
     let c = inst.state.cache as Cache | undefined;
     if (c && c.key === key) return c;
     const raw = spec.values(inst);
@@ -82,7 +92,7 @@ export function numericLayer(spec: NumericSpec): LayerDef {
   };
   const fmt = (v: number) => (spec.format ? spec.format(v) : Math.abs(v) >= 1e5 ? fmtCompact(v) : fmtNumber(v, Math.abs(v) < 10 ? 1 : 0));
   return {
-    id: spec.id, category: spec.category, icon: spec.icon, name: spec.name, desc: spec.desc,
+    id: spec.id, category: spec.category, icon: spec.icon, name: spec.name, desc: spec.desc, then: spec.then,
     keywords: spec.keywords, credit: spec.credit, kind: 'fill', options: spec.options,
     defaultOpacity: spec.defaultOpacity,
     load: spec.load ? async () => { await spec.load!(); } : undefined,
@@ -97,8 +107,8 @@ export function numericLayer(spec: NumericSpec): LayerDef {
       const unit = spec.unit ? ` ${tx(spec.unit)}` : '';
       const mid = spec.scale === 'quantile' ? quantile(c.sorted, 0.5) : spec.scale === 'log' ? Math.sqrt(c.lo * c.hi) : (c.lo + c.hi) / 2;
       return {
-        kind: 'gradient', title: tx(spec.label ?? spec.name), stops: spec.palette,
-        min: fmt(c.lo) + unit, max: fmt(c.hi) + unit, mid: fmt(mid), note: spec.note ? tx(spec.note) : undefined,
+        kind: 'gradient', title: titleOf(spec), stops: spec.palette,
+        min: fmt(c.lo) + unit, max: fmt(c.hi) + unit, mid: fmt(mid), note: noteOf(spec),
       };
     },
     info(id, inst) {
@@ -122,7 +132,7 @@ export function categoricalLayer(spec: CategoricalSpec): LayerDef {
   const orderOf = (inst: LayerInstance) => (typeof spec.order === 'function' ? spec.order(inst) : spec.order);
   type Cache = { key: string; vals: Record<string, string[]>; colors: Record<string, string>; counts: Map<string, number> };
   const cache = (inst: LayerInstance): Cache => {
-    const key = optKey(inst);
+    const key = optKey(inst, spec);
     let c = inst.state.cache as Cache | undefined;
     if (c && c.key === key) return c;
     const raw = spec.values(inst);
@@ -150,7 +160,7 @@ export function categoricalLayer(spec: CategoricalSpec): LayerDef {
     return info ? tx(info) : k;
   };
   return {
-    id: spec.id, category: spec.category, icon: spec.icon, name: spec.name, desc: spec.desc,
+    id: spec.id, category: spec.category, icon: spec.icon, name: spec.name, desc: spec.desc, then: spec.then,
     keywords: spec.keywords, credit: spec.credit, kind: 'fill', options: spec.options,
     defaultOpacity: spec.defaultOpacity,
     load: spec.load ? async () => { await spec.load!(); } : undefined,

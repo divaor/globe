@@ -12,7 +12,11 @@ const { rolldown } = await import('rolldown');
 async function load(file) {
   const bundle = await rolldown({ input: path.join(ROOT, file), platform: 'neutral', logLevel: 'silent' });
   const { output } = await bundle.generate({ format: 'esm' });
-  return import(`data:text/javascript;base64,${Buffer.from(output[0].code).toString('base64')}`);
+  // (Written into the project so the packages it still imports resolve from node_modules.)
+  const out = path.join(ROOT, '.cache', `test-then-${path.basename(file, '.ts')}.mjs`);
+  fs.mkdirSync(path.dirname(out), { recursive: true });
+  fs.writeFileSync(out, output[0].code);
+  return import(`${out}?${Date.now()}`);
 }
 const W = await load('src/then/when.ts');
 
@@ -125,6 +129,30 @@ if (fs.existsSync(path.join(ROOT, 'src/then/world.ts'))) {
     check(co2 > 260 && co2 < 290, `CO₂ in 1700 ≈ ${Math.round(co2)} ppm`);
   } else console.log('skip world.json not built');
 } else console.log('skip src/then/world.ts not written yet');
+
+// ---- What filters use to follow the date (src/then/filters.ts) and the people per country (src/then/population.ts).
+{
+  const F = await load('src/then/filters.ts');
+  check(F.begunBy(1900, null) && F.begunBy(1900, 1950) && !F.begunBy(1900, 1850) && !F.begunBy(null, 1950), 'begun by: today everything; at a date only what had started (and nothing undated)');
+  check(F.aliveAt(1800, null, null) && !F.aliveAt(1800, 1900, null) && F.aliveAt(1800, 1900, 1850) && !F.aliveAt(1800, 1900, 1950) && !F.aliveAt(1800, 1900, 1700), 'alive at: from its start to its end');
+  check(F.windowOf(1815, NOW) === 1 && F.windowOf(1000, NOW) === 10 && F.windowOf(-5000, NOW) === 50 && near(F.windowOf(W.yearOfAgo(1e6, NOW), NOW), 2e4), 'how near counts as "then": a year, a decade, 50 years, a fiftieth of the time ago');
+  check(F.happeningAt(1815, null, 1815) && !F.happeningAt(1815, null, 1817) && F.happeningAt(1810, 1820, 1815) && F.happeningAt(-4000, null, -3970), 'happening at: a moment within the window, or a span around the date');
+  const Pw = await load('src/then/world.ts');
+  const d = { years: [W.astro(-1000), W.astro(1), 1000, 2000], c: { A: [null, 100, 400, 1600], B: [10, 20, 40, 80] } };
+  const p1 = Pw.populationIn(d, -500), p2 = Pw.populationIn(d, 500), p3 = Pw.populationIn(d, 2026), p0 = Pw.populationIn(d, -2000);
+  check(p1.A === null && near(p1.B, 10 * 2 ** 0.5, 0.01), 'people: none before a country’s first number; on a curve between two');
+  check(near(p2.A, 200, 0.6) && near(p2.B, 20 * 2 ** (499 / 999), 0.01), 'people in AD 500: half-way on the curve');
+  check(p3.A === 1600 && p3.B === 80 && p0.A === null && p0.B === null, 'people after the last year: its numbers; before the first: none');
+  const popFile = path.join(ROOT, 'public/data/then/population.json');
+  if (fs.existsSync(popFile)) {
+    const real = JSON.parse(fs.readFileSync(popFile, 'utf8'));
+    const at = (y) => Pw.populationIn(real, y);
+    const esp = at(1492).ESP, chn = at(1492).CHN, ind2000 = at(2000).IND;
+    check(esp > 4e6 && esp < 12e6, `Spain in 1492 ≈ ${Math.round(esp / 1e5) / 10} million`);
+    check(chn > 60e6 && chn < 200e6, `China in 1492 ≈ ${Math.round(chn / 1e6)} million`);
+    check(ind2000 > 900e6 && ind2000 < 1.2e9, `India in 2000 ≈ ${Math.round(ind2000 / 1e6)} million`);
+  } else console.log('skip population.json not built');
+}
 
 console.log(failed ? `\n${failed} check(s) failed` : '\nall checks passed');
 process.exit(failed ? 1 : 0);
