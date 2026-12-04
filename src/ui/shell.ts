@@ -129,6 +129,7 @@ export class Shell {
     this.renderTop();
     this.renderChips();
     app.on('layers', () => { this.renderChips(); this.renderDock(); });
+    app.on('when', () => this.renderChips());
     app.on('legend', () => this.renderChips());
     app.on('projection', () => this.renderDock());
     app.on('lang', () => { this.renderTop(); this.renderDock(); this.renderChips(); this.reopenSheet(); });
@@ -230,8 +231,20 @@ export class Shell {
    * The one bar above the map (v0.41.1): a chip per filter on, the top one with a legend carrying the legend's ⌃ (its
    * name opens and folds the legend; the others' open the Filters panel), and + Add filters.
    */
+  /** The first chip of the bar (the Time machine's date, v0.65.0). */
+  chipLead: (() => HTMLElement | null) | null = null;
+  /** The Time machine's hover label (v0.65.0): undefined when it is not on (today's country is named), null for none. */
+  eraHover: ((x: number, y: number, g: [number, number] | null) => { title: string; sub?: string } | null | undefined) | null = null;
+
+  /** Redraws the bar above the map (after something its chips show changed). */
+  refreshChips() { this.renderChips(); }
+
   private renderChips() {
     clear(this.chips);
+    const lead = this.chipLead?.();
+    if (lead) this.chips.append(lead);
+    // At a past date, a filter that cannot show it says it shows today.
+    const past = this.app.renderer.whenShown != null;
     let lgChip = false;
     for (const inst of [...this.app.layers].reverse()) {
       if (inst.def.hidden) continue;
@@ -240,6 +253,8 @@ export class Shell {
       const open = this.legend.open;
       const main = h('button', { type: 'button', class: 'fchip-main', title: withLegend ? (open ? L('Fold the legend', 'Ocultar la leyenda') : L('Show the legend', 'Mostrar la leyenda')) : tx(inst.def.desc), 'aria-expanded': withLegend ? String(open) : undefined, 'data-legend': withLegend ? '' : undefined },
         h('span', { class: 'fchip-icon' }, inst.def.icon), h('span', { class: 'fchip-name' }, tx(inst.def.name)),
+        past && !inst.def.then ? h('span', { class: 'fchip-today', title: L('This filter shows today, not the date', 'Este filtro muestra el presente, no la fecha') }, L('today', 'hoy'))
+          : past && inst.def.then?.from != null && this.app.renderer.whenShown! < inst.def.then.from ? h('span', { class: 'fchip-today', title: L('This filter has nothing this far back', 'Este filtro no tiene nada de una fecha tan lejana') }, L('not yet', 'aún no')) : null,
         withLegend ? h('span', { class: 'fchip-lg', 'aria-hidden': 'true' }, icon(open ? ChevronDown : ChevronUp, 15)) : null);
       const chip = h('div', { class: `fchip glass${inst.ready ? '' : ' loading'}${inst.error ? ' error' : ''}${withLegend && open ? ' on' : ''}` },
         main, h('button', { type: 'button', class: 'fchip-x', 'aria-label': t('remove'), title: t('remove') }, icon(X, 14)));
@@ -446,6 +461,8 @@ export class Shell {
 
   /** Tools (ruler, true size...) can claim taps; return true to stop the default selection. */
   tapHandlers: ((x: number, y: number, lonlat: [number, number] | null) => boolean)[] = [];
+  /** Taps no filter's marker took, before today's countries are picked (the Time machine's "This place, then"). */
+  placeTaps: ((x: number, y: number, lonlat: [number, number]) => boolean)[] = [];
 
   private onTap(x: number, y: number) {
     this.closeMenu();
@@ -462,6 +479,7 @@ export class Shell {
       if (!l.ready || !l.def.tap) continue;
       if (l.def.tap(g[0], g[1], l, ui)) { if (this.sheet.isOpen() && matchMedia('(max-width: 720px)').matches) this.sheet.close(); return; }
     }
+    for (const fn of this.placeTaps) if (fn(x, y, g)) return;
     const id = this.app.renderer.countryAt(g[0], g[1]);
     const picks = this.app.pickAt(g[0], g[1]).map((p) => ({ title: tx(p.def.name), rows: p.rows }));
     // With the states and provinces on, the card says which one was tapped.
@@ -485,6 +503,17 @@ export class Shell {
     if (x < 0 || r.moving || r.worldStyle || document.documentElement.classList.contains('has-game')) {
       this.tooltip.hidden = true;
       if (this.hoverId) { this.hoverId = null; r.hover = null; r.requestRender(); }
+      return;
+    }
+    // At a past date (the Time machine) today's countries are not on the map: it names what was there then, if anything.
+    const era = this.eraHover?.(x, y, r.view.invert(x, y));
+    if (era !== undefined) {
+      if (this.hoverId) { this.hoverId = null; r.hover = null; r.requestRender(); }
+      if (!era) { this.tooltip.hidden = true; return; }
+      clear(this.tooltip);
+      add(this.tooltip, h('strong', null, era.title), era.sub ? h('span', { class: 'tt-sub' }, era.sub) : null);
+      this.tooltip.style.transform = `translate(${Math.round(x + 14)}px, ${Math.round(y + 12)}px)`;
+      this.tooltip.hidden = false;
       return;
     }
     const id = r.pickCountry(x, y);

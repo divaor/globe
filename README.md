@@ -275,6 +275,35 @@ A backup made as Atlas Globe still opens.
     how many). A menu's only pack starts open; with several, each starts folded (in Master, the one of the deck being
     played starts open). Opened or folded, a heading stays so on the device; a filter search opens the packs it finds
     something in.
+- **Time machine: the whole Earth at a date (v0.65.0, the 🕰️ chip before the filters):** one date for the whole app,
+  from today back to the Earth's birth, and the filters that have dates follow it. A link keeps the date (`#when=1492`,
+  `#when=-500`, `#when=21ka`, `#when=66ma`, `#when=2.4ga`).
+  - **The bar:** drag through bands (Precambrian to Modern), step or play through 54 important dates (The asteroid,
+    The coldest point of the last ice age, The first cities and writing, Columbus reaches the Americas…), or type a
+    date in any of the five languages ("1492", "500 BC", "21,000 years ago", "66 Ma"). Hide it and the date stays; ✕
+    comes back to today.
+  - **The Earth of the date:** from 10,000 BC the border map of the time (states and peoples, a tap for who held a
+    place and what it is today); in the ice ages the ice sheets of North America and Europe, the land the lower sea
+    left dry, with Beringia, Doggerland, Sundaland and Sahul named and today's coast dashed; before 2.6 million years
+    ago Deep time's planet, its continents where they were. The political legend says what the colours mean.
+  - **The world then** (🌍 in the bar): people, CO₂, temperature, sea level and ice sheets at the date.
+  - **Filters that follow the date** (their chip says what they show then; one with nothing that far back says "not
+    yet" and its legend from when it has anything; one with no dates says "today" and, before the ice ages, is not
+    drawn):
+    - Population (each of today's countries, back to 10,000 BC; before 1800 HYDE's estimates);
+    - Volcanoes (those erupting at the date, sized by the eruption; the last 57,000 years);
+    - Life then (new, Fauna): the life of the date where its fossils were found, carried with the plates, from
+      stromatolites to the dodo, and what was happening; a tap opens its story. The deep-past and ice-age legends have
+      a "What lived then" button;
+    - Companies (founded by then), Masterpieces (made by then), Architecture (buildings begun by then), World Heritage
+      (the list in that year, those in danger then), Inventions (made by then, the new ones ringed), Who was born here
+      (the people alive then), Botanical gardens (founded by then), Famous trees (growing then) and Where our food
+      first grew (crops grown by then, their journeys so far);
+    - Earthquakes by depth (those of that year, from 1970), The magnetic Earth (where the poles were, from 1590, and
+      their paths), Underground wonders (craters made and mines opened by then; a crater striking then ringed),
+      Hotspots and island chains (the volcanoes built by then), Shipwrecks (those sunk by then) and Drain the oceans
+      (the sea level of the date in place of its slider, from 798,000 years ago);
+    - the filters whose data has no dates (languages, climate, animals of today…) show today, marked "today".
 - **Companies of the world (v0.64.0, v0.64.1, Map → Filters → Culture):** where 11,358 companies of 204 countries are
   based, from Wikidata: the world's best known (4,880, loaded first) and each country's own (6,478, in the
   background). A dot is a town, in the colour of its best-known company's sector, bigger for more companies; colour by

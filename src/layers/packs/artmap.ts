@@ -11,6 +11,7 @@ import type { LayerDef, LayerHit, LayerInstance, RenderCtx } from '../types';
 import { crowdOf, type Placed } from '../crowd';
 import { loadArt, loadArch, nm, KINDS, PERIODS, type ArtData, type ArchData, type Work, type Museum, type Building } from '../../artguide/data';
 import { museumCard, buildingCard, workCard } from '../../artguide/cards';
+import { begunBy, dateText, thenKey, thenYear } from '../../then/filters';
 
 let APP: App | null = null;
 let art: ArtData | null = null;
@@ -19,6 +20,7 @@ const cityName = (id: string | null) => (id ? (window.atlas?.guide.cityLabel(id)
 const openCity = (tab: string) => (city: string) => APP?.emit('open-guide', city, tab);
 
 // ---- Art museums ------------------------------------------------------------------------------------------------
+// (No founding years in the data: at a past date the Time machine shows today's museums, marked "today".)
 const museumR = (m: Museum, z: number) => Math.max(4, Math.min(18, (m.visitors ? 3 + Math.sqrt(m.visitors / 1e6) * 5 : 4) * Math.min(1.6, 0.8 + z * 0.08)));
 /** The zoom from which a city's museums move apart (and the buildings, which are many more: closer). */
 const MUSEUMS_APART = 6, BUILDINGS_APART = 8.5;
@@ -80,17 +82,22 @@ export const artMuseums: LayerDef = {
 
 // ---- Masterpieces ---------------------------------------------------------------------------------------------------
 let worksMemo: { key: string; list: [Museum, Work[]][] } | null = null;
-const worksKey = (inst: LayerInstance) => `${inst.options.kind ?? 'all'}|${inst.options.period ?? 'all'}`;
-/** The museums with works of the kind and period chosen, each with those works (the same list until the choice changes). */
+const worksKey = (inst: LayerInstance, when = thenYear()) => `${inst.options.kind ?? 'all'}|${inst.options.period ?? 'all'}|${thenKey(when)}`;
+/**
+ * The museums with works of the kind and period chosen, each with those works (the same list until the choice or the
+ * date changes). At a past date (the Time machine), the works made by then, in the museums that hold them today.
+ */
 function shownWorks(inst: LayerInstance): [Museum, Work[]][] {
   if (!art) return [];
-  const key = worksKey(inst);
+  const when = thenYear();
+  const key = worksKey(inst, when);
   if (worksMemo?.key === key) return worksMemo.list;
   const out = new Map<Museum, Work[]>();
   const kind = String(inst.options.kind ?? 'all'), per = PERIODS.find((p) => p[0] === inst.options.period) ?? PERIODS[0];
   for (const w of art.works) {
     if (kind !== 'all' && w.kind !== kind) continue;
     if (per[0] !== 'all' && (w.year == null || w.year < per[2] || w.year >= per[3])) continue;
+    if (!begunBy(w.year, when)) continue;
     (out.get(w.museum) ?? out.set(w.museum, []).get(w.museum)!).push(w);
   }
   worksMemo = { key, list: [...out] };
@@ -105,6 +112,8 @@ export const masterpieces: LayerDef = {
   desc: { en: 'The world’s best-known paintings, sculptures and treasures where they hang today, by kind and period.', es: 'Las pinturas, esculturas y tesoros más conocidos del mundo donde se exhiben hoy, por tipo y época.' },
   keywords: 'masterpieces paintings sculpture art works mona lisa where museum obras maestras pinturas escultura',
   credit: 'Wikidata (CC0)',
+  // (The oldest dated work: the Antrea Net, about 9310 BC.)
+  then: { what: { en: 'The works made by then, in the museums that hold them today', es: 'Las obras hechas hasta entonces, en los museos que las tienen hoy' }, from: -9310 },
   options: [
     { id: 'kind', label: { en: 'Kind', es: 'Tipo' }, type: 'select', default: 'all', choices: KINDS.map(([value, label, icon]) => ({ value, label, icon })) },
     { id: 'period', label: { en: 'Period', es: 'Época' }, type: 'select', default: 'all', choices: PERIODS.map(([value, label]) => ({ value, label })) },
@@ -133,8 +142,11 @@ export const masterpieces: LayerDef = {
   },
   legend(inst) {
     const n = shownWorks(inst).reduce((s, x) => s + x[1].length, 0);
-    return { kind: 'categories', title: L('{0} masterpieces', '{0} obras maestras', n), items: [{ color: '#f5c542', label: L('A museum: how many of them it holds', 'Un museo: cuántas tiene') }],
-      note: L('Each with the best-known work there. Tap one for its works.', 'Cada uno con la obra más conocida que tiene. Toca uno para ver sus obras.') };
+    const when = thenYear();
+    return { kind: 'categories', title: when == null ? L('{0} masterpieces', '{0} obras maestras', n) : L('{0} masterpieces made by {1}', '{0} obras maestras hechas hasta {1}', n, dateText(when)),
+      items: [{ color: '#f5c542', label: L('A museum: how many of them it holds', 'Un museo: cuántas tiene') }],
+      note: when == null ? L('Each with the best-known work there. Tap one for its works.', 'Cada uno con la obra más conocida que tiene. Toca uno para ver sus obras.')
+        : L('In the museums that hold them today, each with its best-known work. Works with no known date are left out. Tap one for its works.', 'En los museos que las tienen hoy, cada uno con su obra más conocida. No se muestran las obras sin fecha conocida. Toca uno para ver sus obras.') };
   },
   tap(_lon, _lat, inst, ui) {
     const hit = crowdOf<[Museum, Work[]]>(inst, MUSEUMS_APART).pick(ui);
@@ -175,14 +187,15 @@ const STYLE_CHOICES = [['all', 'Every style', 'Todos los estilos'], ['ancient', 
   ['asian', 'Asian traditions', 'Tradiciones asiáticas'], ['romanesque', 'Romanesque', 'Románica'], ['gothic', 'Gothic', 'Gótica'], ['renaissance', 'Renaissance', 'Renacentista'], ['baroque', 'Baroque', 'Barroca'],
   ['neoclassical', 'Neoclassical', 'Neoclásica'], ['revival', 'Revivals and eclecticism', 'Historicismo y eclecticismo'], ['nouveau', 'Art Nouveau', 'Art nouveau y modernismo'], ['deco', 'Art Deco', 'Art déco'],
   ['modern', 'Modern', 'Moderna'], ['contemporary', 'Contemporary', 'Contemporánea']];
+/** The buildings of the style chosen; at a past date (the Time machine), those begun by then. */
 function shownBuildings(inst: LayerInstance) {
-  const st = String(inst.options.style ?? 'all');
-  return (arch?.buildings ?? []).filter((b) => b.style && (st === 'all' || b.style.key === st));
+  const st = String(inst.options.style ?? 'all'), when = thenYear();
+  return (arch?.buildings ?? []).filter((b) => b.style && (st === 'all' || b.style.key === st) && begunBy(b.year, when));
 }
 /** This frame's building dots; the better-known building keeps its place. */
 function buildingDots(rc: RenderCtx, inst: LayerInstance): Placed<Building>[] {
   const r = Math.max(3, Math.min(7, 2 + rc.webZoom * 0.6));
-  return crowdOf<Building>(inst, BUILDINGS_APART).place(rc, () => shownBuildings(inst), (b) => b.at, () => r, (b) => 1 + b.sl, String(inst.options.style ?? 'all'));
+  return crowdOf<Building>(inst, BUILDINGS_APART).place(rc, () => shownBuildings(inst), (b) => b.at, () => r, (b) => 1 + b.sl, `${inst.options.style ?? 'all'}|${thenKey()}`);
 }
 export const architecture: LayerDef = {
   id: 'architecture', category: 'culture', icon: '📐', kind: 'overlay', stackOrder: 4,
@@ -190,6 +203,8 @@ export const architecture: LayerDef = {
   desc: { en: 'Notable buildings coloured by style, from Gothic cathedrals to Art Nouveau and today’s towers, with their architects.', es: 'Edificios destacados coloreados por estilo, de las catedrales góticas al art nouveau y las torres de hoy, con sus arquitectos.' },
   keywords: 'architecture architect buildings style gothic baroque art nouveau modern gaudi arquitectura arquitecto edificios estilo gotico barroco',
   credit: 'Wikidata (CC0)',
+  // (Wikidata's start of a building; no end dates. The oldest: about 4000 BC.)
+  then: { what: { en: 'The buildings begun by then', es: 'Los edificios empezados hasta entonces' }, from: -3999 },
   options: [{ id: 'style', label: { en: 'Style', es: 'Estilo' }, type: 'select', default: 'all', choices: STYLE_CHOICES.map(([value, en, sp]) => ({ value, label: { en, es: sp } })) }],
   async load() { arch ??= await loadArch(); },
   onOptionsChanged() { LC.requestRender(); },
@@ -214,9 +229,11 @@ export const architecture: LayerDef = {
   legend(inst) {
     const shown = shownBuildings(inst);
     const used = (arch?.styles ?? []).filter((s) => shown.some((b) => b.style?.key === s.key));
-    return { kind: 'categories', title: L('{0} buildings by style', '{0} edificios por estilo', shown.length),
+    const when = thenYear();
+    return { kind: 'categories', title: when == null ? L('{0} buildings by style', '{0} edificios por estilo', shown.length) : L('{0} buildings begun by {1}, by style', '{0} edificios empezados hasta {1}, por estilo', shown.length, dateText(when)),
       items: used.map((s) => ({ color: s.color, label: `${nm(s)} (${fmtCompact(shown.filter((b) => b.style?.key === s.key).length)})` })),
-      note: L('Buildings Wikidata gives a style for. Tap one for its architect.', 'Edificios con un estilo en Wikidata. Toca uno para ver su arquitecto.') };
+      note: when == null ? L('Buildings Wikidata gives a style for. Tap one for its architect.', 'Edificios con un estilo en Wikidata. Toca uno para ver su arquitecto.')
+        : L('Buildings Wikidata gives a style and a start date for. Tap one for its architect.', 'Edificios con un estilo y una fecha de inicio en Wikidata. Toca uno para ver su arquitecto.') };
   },
   tap(_lon, _lat, inst, ui) {
     const b = crowdOf<Building>(inst, BUILDINGS_APART).pick(ui, 14);

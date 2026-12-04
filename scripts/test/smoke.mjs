@@ -9060,6 +9060,123 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await es.ctx.close();
 }
 
+// 76. The whole Earth at a date (v0.65.0), on a phone. A link to 1492 opens the time bar there; the political map is
+// the border map of 1492 (Castile in Spain) and its legend says so. The bar steps to the stop before. Population follows
+// the date (Spain in 1492 a few million, a tag-free chip) and Companies says "not yet" in 500 BC. 21,000 years ago:
+// ice sheets in the legend, the sea 100 m lower in The world then. Life then at 66 million years ago draws its fossil
+// dots, and a tap opens one's card; the deep past's legend offers "What lived then". Volcanoes in 1815 are those
+// erupting then, Tambora among them; World Heritage in 1990 counts that year's list. ✕ comes back to today. In Spanish.
+{
+  const { page, errors, ctx } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&when=1492&c=-4,40,2.2&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const wait = (ms) => page.waitForTimeout(ms);
+  const leg = (id) => F((id) => { const l = window.atlas.app.instance(id); const g = l && l.def.legend(l); return g ? { title: g.title ?? '', note: g.note ?? '', items: (g.items ?? []).map((i) => i.label), actions: (g.actions ?? []).map((a) => a.label) } : null; }, id);
+  const chips = () => F(() => [...document.querySelectorAll('.fchip')].map((c) => c.innerText.replace(/\s+/g, ' ').trim()));
+  const setWhen = async (y) => { await F((y) => window.atlas.app.setWhen(y), y); await wait(1500); };
+  // A time ago as a historical year (no year 0), as the app counts it from this year.
+  const ago = (a) => { const x = new Date().getFullYear() - a; return x > 0 ? x : x - 1; };
+  await page.waitForFunction(() => window.atlas.then.info?.loaded, null, { timeout: 20000 }).catch(() => {});
+  await wait(1500);
+  const bar = await F(() => ({ open: !!document.querySelector('[data-then=bar]'), date: document.querySelector('[data-then=date]')?.textContent, sub: document.querySelector('[data-then=sub]')?.textContent }));
+  const pol = await leg('political');
+  check(bar.open && bar.date === '1492' && /Columbus/.test(bar.sub ?? '') && /Borders as of 1492/.test(pol.title) && pol.items.some((x) => /state or people of the time/.test(x)),
+    `a link to 1492: the bar (${bar.date}, "${bar.sub}"), the legend "${pol.title}"`);
+  const sp = await F(() => { const r = window.atlas.app.renderer, p = r.view.project(-4, 40), rect = r.canvasRect(); return p && { x: rect.left + p[0], y: rect.top + p[1] }; });
+  if (sp) await page.touchscreen.tap(sp.x, sp.y);
+  await page.waitForSelector('.country-card:not([hidden])', { timeout: 8000 }).catch(() => {});
+  await wait(500);
+  const castile = await F(() => document.querySelector('.country-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '');
+  check(/Castil/.test(castile) && /Spain/.test(castile), `a tap in Spain in 1492: ${castile.slice(0, 120)}`);
+  await F(() => window.atlas.shell.card.hide());
+  await page.tap('.tm-prev');
+  await wait(800);
+  const prev = await F(() => window.atlas.app.when);
+  check(prev === 1400, `one stop back: ${prev}`);
+
+  // Population and Companies at a date.
+  await setWhen(1492);
+  await F(() => window.atlas.app.activate('fact-population'));
+  await page.waitForFunction(() => { const l = window.atlas.app.instance('fact-population'); return !!l && /1492/.test(l.def.legend(l)?.title ?? ''); }, null, { timeout: 20000 }).catch(() => {});
+  await wait(800);
+  const pop = await leg('fact-population');
+  const esp = await F(() => window.atlas.app.instance('fact-population').state.cache?.vals?.ESP ?? 0);
+  const popChip = (await chips()).find((c) => /Population/.test(c)) ?? '';
+  check(/Population · 1492/.test(pop.title) && /HYDE/.test(pop.note) && esp > 4e6 && esp < 12e6 && !/today|not yet/i.test(popChip), `Population in 1492: "${pop.title}", Spain ${Math.round(esp / 1e5) / 10} million; chip "${popChip}"`);
+  await F(() => window.atlas.app.deactivate('fact-population'));
+  await F(() => window.atlas.app.activate('companies'));
+  await setWhen(-500);
+  const coChip = (await chips()).find((c) => /Companies/.test(c)) ?? '';
+  // Its legend: the shared "nothing this far back" note, no option pickers.
+  const coLeg = await F(() => { if (document.querySelector('.legend-body')?.hidden) document.querySelector('.legend-toggle')?.click();
+    const sec = [...document.querySelectorAll('.legend .lg')].find((x) => /Companies/.test(x.innerText) || x.querySelector('.lg-note')?.textContent.includes('Nothing this far back'));
+    return { note: sec?.querySelector('.lg-note')?.textContent ?? '', opts: !!sec?.querySelector('.lg-opts') }; });
+  check(/not yet/i.test(coChip) && /Nothing this far back/.test(coLeg.note) && !coLeg.opts, `Companies in 500 BC: "${coChip}"; legend "${coLeg.note.slice(0, 60)}"${coLeg.opts ? ' WITH option pickers' : ''}`);
+  await F(() => window.atlas.app.deactivate('companies'));
+
+  // 21,000 years ago: the ice, and The world then.
+  await setWhen(ago(21000));
+  const ice = await leg('political');
+  await page.tap('[data-then=world]');
+  await page.waitForSelector('[data-then=world-panel]', { timeout: 8000 }).catch(() => {});
+  await wait(500);
+  const world = await F(() => document.querySelector('[data-then=world-panel]')?.innerText.replace(/\s+/g, ' ') ?? '');
+  await F(() => window.atlas.shell.sheet.close());
+  check(ice.items.some((x) => /Ice sheet/.test(x)) && ice.items.some((x) => /Today's coast/.test(x)) && /lower/.test(ice.note) && /Sea level\s*-1[0-3]\d m|−1[0-3]\d m/.test(world),
+    `21,000 years ago: ${ice.items.join(', ')}; ${ice.note.slice(0, 60)}; ${world.slice(0, 160)}`);
+  check(ice.actions.some((a) => /What lived then/.test(a)), `the ice age's legend offers ${ice.actions.join(', ')}`);
+
+  // 66 million years ago: Life then.
+  await setWhen(ago(66e6));
+  await F(() => window.atlas.app.activate('life-then'));
+  await page.waitForFunction(() => window.atlas.time.deep.hits.length > 3, null, { timeout: 20000 }).catch(() => {});
+  await wait(800);
+  const life = await leg('life-then');
+  const dot = await F(() => { const r = window.atlas.app.renderer, rect = r.canvasRect(), v = r.view; const h = window.atlas.time.deep.hits.find((x) => x.x > 30 && x.x < v.w - 30 && x.y > 140 && x.y < v.h - 260); return h && { x: rect.left + h.x, y: rect.top + h.y, n: window.atlas.time.deep.hits.length }; });
+  if (dot) await page.touchscreen.tap(dot.x, dot.y);
+  await page.waitForSelector('.country-card:not([hidden])', { timeout: 8000 }).catch(() => {});
+  await wait(500);
+  const fossil = await F(() => document.querySelector('.country-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '');
+  check(/Life then: 66 million years ago/.test(life.title) && /\d+ kinds of life/.test(life.note) && !!dot && /Lived|Fossils found|When/.test(fossil),
+    `Life then at 66 million years ago: "${life.title}", ${life.note.slice(0, 50)}; ${dot?.n} dots; a tap: ${fossil.slice(0, 100)}`);
+  await F(() => { window.atlas.shell.card.hide(); window.atlas.app.deactivate('life-then'); });
+
+  // Volcanoes in 1815, World Heritage in 1990.
+  await F(() => window.atlas.app.activate('volcanoes'));
+  await setWhen(1815);
+  await page.waitForFunction(() => { const l = window.atlas.app.instance('volcanoes'); return !!l && /erupting/.test(l.def.legend(l)?.title ?? ''); }, null, { timeout: 20000 }).catch(() => {});
+  const vol = await leg('volcanoes');
+  const tambora = await F(() => [...document.querySelectorAll('.legend select')].length);
+  check(/^\d+ volcanoes erupting around 1815/.test(vol.title) && tambora === 0, `Volcanoes in 1815: "${vol.title}" (no "Show" picker at a date)`);
+  await F(() => window.atlas.app.deactivate('volcanoes'));
+  await F(() => window.atlas.app.activate('heritage'));
+  await setWhen(1990);
+  await page.waitForFunction(() => { const l = window.atlas.app.instance('heritage'); return !!l && /1990/.test(l.def.legend(l)?.title ?? ''); }, null, { timeout: 20000 }).catch(() => {});
+  const whs = await leg('heritage');
+  const n = Number((/^([\d,]+)/.exec(whs.title)?.[1] ?? '0').replace(/,/g, ''));
+  check(/World Heritage sites in 1990/.test(whs.title) && n > 250 && n < 400, `World Heritage in 1990: "${whs.title}"`);
+  await F(() => window.atlas.app.deactivate('heritage'));
+
+  // Back to today.
+  await page.tap('[data-then=today]');
+  await wait(800);
+  const back = await F(() => ({ when: window.atlas.app.when, bar: !!document.querySelector('[data-then=bar]'), title: (() => { const l = window.atlas.app.instance('political'); return l.def.legend(l)?.title ?? ''; })() }));
+  check(back.when === null && !back.bar && !/Borders as of/.test(back.title), `✕: today again (legend "${back.title}")`);
+  check(!errors.length, `time machine: no page errors${errors.length ? ': ' + errors.join(' | ') : ''}`);
+  await ctx.close();
+
+  // In Spanish.
+  const es = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&when=1492&lang=es');
+  await es.page.waitForFunction(() => window.atlas.then.info?.loaded, null, { timeout: 20000 }).catch(() => {});
+  await es.page.waitForTimeout(1500);
+  const esl = await es.page.evaluate(() => { const l = window.atlas.app.instance('political'); return l.def.legend(l)?.title ?? ''; });
+  await es.page.evaluate(() => window.atlas.app.setWhen(-500));
+  await es.page.waitForTimeout(1200);
+  const esd = await es.page.evaluate(() => document.querySelector('[data-then=date]')?.textContent);
+  check(/Fronteras de 1492/.test(esl) && esd === '500 a. C.', `en español: "${esl}", "${esd}"`);
+  check(!es.errors.length, `time machine in Spanish: no page errors${es.errors.length ? ': ' + es.errors.join(' | ') : ''}`);
+  await es.ctx.close();
+}
+
 await browser.close();
 console.log(failures.length ? `\n${failures.length} check(s) failed` : '\nall checks passed');
 process.exit(failures.length ? 1 : 0);

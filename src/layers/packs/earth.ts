@@ -6,6 +6,9 @@ import { oklch } from '../../engine/colors';
 import { lang, fmtNumber, L, tx, txs, nm } from '../../app/i18n';
 import type { App } from '../../app/app';
 import type { LayerDef, LayerHit, RenderCtx } from '../types';
+import { LC } from '../context';
+import { dateText, happeningAt, thenKey, thenYear, windowOf } from '../../then/filters';
+import { fromAstro } from '../../then/when';
 
 // ---- Tectonic plates -------------------------------------------------------------------------
 interface PlateP { c: string; n: string }
@@ -219,12 +222,56 @@ const ERUPTED = [
 const eraOf = (y: number | null) => ERUPTED.findIndex((e) => (y ?? -1e9) >= e.min);
 const yearText = (y: number | null) => (y == null ? (L('not known', 'no se sabe')) : y < 0 ? (L('{0} BCE', '{0} a. C.', fmtNumber(-y))) : String(y));
 
+// ---- At a past date (the Time machine, v0.65.0): the volcanoes erupting then -------------------------------------------
+/** The eruptions of the last 12,000 years (then/eruptions.json): volcano → [name, lon, lat]; [volcano, start, end, VEI]. */
+interface Eruptions { v: Record<string, [string, number, number]>; e: [number, number, number | null, number | null][] }
+let eruptions: Eruptions | null = null;
+let eruptionsLoading = false;
+function loadEruptions() {
+  if (eruptions || eruptionsLoading) return;
+  eruptionsLoading = true;
+  loadJSON<Eruptions>('then/eruptions.json').then((d) => { eruptions = d; LC.requestRender(); LC.notify?.(); }, () => { eruptionsLoading = false; });
+}
+interface Erupting { num: number; name: string; lon: number; lat: number; from: number; to: number | null; vei: number | null }
+let thenMemo: { key: string; erupting: Erupting[]; known: Set<number> } | null = null;
+/** At the date: the volcanoes erupting then (the biggest eruption of each) and those known to have erupted by then. */
+function volcanoesThen(): { erupting: Erupting[]; known: Set<number> } | null {
+  const y = thenYear();
+  if (y == null) return null;
+  if (!eruptions) { loadEruptions(); return { erupting: [], known: new Set() }; }
+  const key = thenKey(y);
+  if (thenMemo?.key === key) return thenMemo;
+  const best = new Map<number, Erupting>(), known = new Set<number>();
+  for (const [num, sx, ex, vei] of eruptions.e) {
+    const from = fromAstro(sx), to = ex == null ? null : fromAstro(ex);
+    if (from <= y) known.add(num);
+    if (!happeningAt(from, to, y)) continue;
+    const v = eruptions.v[num];
+    if (!v) continue;
+    const prev = best.get(num);
+    if (!prev || (vei ?? -1) > (prev.vei ?? -1)) best.set(num, { num, name: v[0], lon: v[1], lat: v[2], from, to, vei });
+  }
+  thenMemo = { key, erupting: [...best.values()].sort((a, b) => (b.vei ?? 0) - (a.vei ?? 0)), known };
+  return thenMemo;
+}
+/** "1812–1815", "about 5,640 BC". */
+const spanText = (e: Erupting) => {
+  const one = (y: number) => (y < 1500 ? Math.round(y) : Math.floor(y));
+  const a = one(e.from), b = e.to == null ? a : one(e.to);
+  const t = (n: number) => (n <= 0 ? L('{0} BC', '{0} a. C.', fmtNumber(1 - n)) : String(n));
+  const txt = a === b ? t(a) : `${t(a)}–${t(b)}`;
+  return e.from < 1500 ? L('about {0}', 'hacia {0}', txt) : txt;
+};
+const veiText = (v: number | null) => (v == null ? null : L('size {0} of 8 (VEI)', 'tamaño {0} de 8 (IEV)', v));
+const ERUPTING_COLOUR = '#ff3b1f';
+
 const volcanoes: LayerDef = {
   id: 'volcanoes', category: 'earth', icon: '🌋', kind: 'overlay', stackOrder: 3,
   name: { en: 'Volcanoes', es: 'Volcanes' },
   desc: { en: 'The 1,214 volcanoes that have erupted in the last 10,000 years (Smithsonian), coloured by their last eruption; 53 famous ones named. Three in four ring the Pacific.', es: 'Los 1214 volcanes que han hecho erupción en los últimos 10 000 años (Smithsonian), coloreados por su última erupción; 53 famosos con nombre. Tres de cada cuatro rodean el Pacífico.' },
   keywords: 'volcano eruption lava ring of fire smithsonian volcan erupcion anillo de fuego cinturon',
   credit: 'Global Volcanism Program, Smithsonian Institution: Volcanoes of the World (v5)',
+  then: { what: { en: 'The volcanoes erupting at the date', es: 'Los volcanes en erupción en la fecha' }, from: -55500, hide: ['show'] },
   options: [{ id: 'show', label: { en: 'Show', es: 'Mostrar' }, type: 'select', default: 'all', choices: [
     { value: 'all', label: { en: 'All 1,214', es: 'Los 1214' } },
     { value: 'recent', label: { en: 'Erupted since 1900', es: 'Con erupciones desde 1900' } },
@@ -235,6 +282,26 @@ const volcanoes: LayerDef = {
     const { ctx } = rc;
     const show = String(inst.options.show ?? 'all');
     const tri = (x: number, y: number, r: number) => { ctx.moveTo(x, y - r * 1.25); ctx.lineTo(x + r, y + r * 0.8); ctx.lineTo(x - r, y + r * 0.8); ctx.closePath(); };
+    const then = volcanoesThen();
+    if (then) {
+      // At a past date: faint, the volcanoes known to have erupted by then; bright and glowing, those erupting.
+      const r0 = Math.max(2, Math.min(3.6, 1.3 + rc.webZoom * 0.4));
+      ctx.beginPath();
+      for (const v of gvp) { if (!then.known.has(v.id)) continue; const pt = rc.project(v.lon, v.lat); if (pt) tri(pt[0], pt[1], r0); }
+      ctx.fillStyle = rc.theme.dark ? 'rgba(176,137,104,0.55)' : 'rgba(140,100,70,0.45)'; ctx.fill();
+      for (const e of [...then.erupting].reverse()) {
+        const pt = rc.project(e.lon, e.lat);
+        if (!pt) continue;
+        const r = 4 + Math.min(5, (e.vei ?? 1) * 0.9);
+        const g = ctx.createRadialGradient(pt[0], pt[1] - r, 0, pt[0], pt[1] - r, r * 3);
+        g.addColorStop(0, 'rgba(255,120,40,0.6)'); g.addColorStop(1, 'rgba(255,80,20,0)');
+        ctx.fillStyle = g; ctx.beginPath(); ctx.arc(pt[0], pt[1] - r, r * 3, 0, Math.PI * 2); ctx.fill();
+        ctx.beginPath(); tri(pt[0], pt[1], r);
+        ctx.fillStyle = ERUPTING_COLOUR; ctx.fill();
+        ctx.lineWidth = 1.2; ctx.strokeStyle = rc.theme.dark ? 'rgba(0,0,0,0.7)' : 'rgba(255,255,255,0.9)'; ctx.stroke();
+      }
+      return;
+    }
     // The Smithsonian's, small, by era (oldest first).
     if (show !== 'famous') {
       const r = Math.max(2.4, Math.min(4.5, 1.6 + rc.webZoom * 0.5));
@@ -268,6 +335,15 @@ const volcanoes: LayerDef = {
     }
   },
   labels(rc, inst) {
+    const then = volcanoesThen();
+    if (then) {
+      for (const e of then.erupting) {
+        const pt = rc.project(e.lon, e.lat);
+        if (!pt) continue;
+        rc.labels.add({ text: e.name, sub: spanText(e), x: pt[0] + 7, y: pt[1], align: 'left', priority: 600 + (e.vei ?? 0) * 40, size: 10.5, weight: 650, color: rc.theme.dark ? '#ffd8c2' : '#7a2e0e', halo: rc.theme.labelHalo });
+      }
+      return;
+    }
     // A view of its own (an ambient playlist's) names just a few, by their English names, at any zoom.
     const named = inst.options.named ? new Set(String(inst.options.named).split(',')) : null;
     if (rc.webZoom < 3.4 && !named) return;
@@ -286,6 +362,20 @@ const volcanoes: LayerDef = {
   },
   legend(inst) {
     const show = String(inst.options.show ?? 'all');
+    const then = volcanoesThen(), y = thenYear();
+    if (then && y != null) {
+      const w = windowOf(y);
+      return {
+        kind: 'categories', title: L('{0} volcanoes erupting around {1}', '{0} volcanes en erupción hacia {1}', fmtNumber(then.erupting.length), dateText(y)),
+        items: [
+          { color: ERUPTING_COLOUR, label: L('Erupting (bigger: a bigger eruption)', 'En erupción (más grande: una erupción mayor)'), shape: 'dot' },
+          { color: '#b08968', label: L('Known to have erupted by then', 'Con erupciones conocidas hasta entonces'), shape: 'dot' },
+        ],
+        note: w <= 1
+          ? L('Eruptions under way that year, from the Smithsonian’s list of the last 12,000 years. Tap one for its dates and size.', 'Erupciones en curso ese año, de la lista del Smithsonian de los últimos 12 000 años. Toca una para ver sus fechas y su tamaño.')
+          : L('Eruptions within {0} years of the date, from the Smithsonian’s list of the last 12,000 years; older dates come mostly from radiocarbon and can be off by decades or centuries.', 'Erupciones a menos de {0} años de la fecha, de la lista del Smithsonian de los últimos 12 000 años; las fechas antiguas vienen sobre todo del radiocarbono y pueden errar por décadas o siglos.', fmtNumber(Math.round(w))),
+      };
+    }
     if (show === 'famous') return { kind: 'categories', items: [{ color: '#ff4b2b', label: L('Active', 'Activo'), shape: 'dot' }, { color: '#ff9f68', label: L('Dormant or historic', 'Dormido o histórico'), shape: 'dot' }] };
     return {
       kind: 'categories', title: L('Volcanoes by their last eruption', 'Volcanes por su última erupción'),
@@ -306,6 +396,20 @@ const volcanoes: LayerDef = {
     return out.sort((a, b) => b.score - a.score).slice(0, 6);
   },
   pick(lon, lat) {
+    const then = volcanoesThen();
+    if (then) {
+      let e: Erupting | null = null, ed = 0.04;
+      for (const x of then.erupting) { const d = geoDistance([lon, lat], [x.lon, x.lat]); if (d < ed) { ed = d; e = x; } }
+      if (!e) return null;
+      const g = gvp.find((v) => v.id === e!.num);
+      const size = veiText(e.vei);
+      return [
+        { label: L('Volcano', 'Volcán'), value: e.name, icon: '🌋' },
+        { label: L('Eruption', 'Erupción'), value: spanText(e) },
+        ...(size ? [{ label: L('Size', 'Tamaño'), value: size }] : []),
+        ...(g ? [{ label: L('Country', 'País'), value: g.c }, { label: L('Type', 'Tipo'), value: g.t }] : []),
+      ];
+    }
     let best: (typeof VOLCANOES)[number] | null = null, bd = 0.035;
     for (const v of VOLCANOES) { const d = geoDistance([lon, lat], [v[1], v[2]]); if (d < bd) { bd = d; best = v; } }
     let g: Gvp | null = null, gd = best ? bd : 0.02;

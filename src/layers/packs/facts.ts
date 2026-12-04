@@ -4,6 +4,7 @@
 import { categorical } from '../../engine/colors';
 import { CURATED, P } from '../factsCurated';
 import { loadJSON, dataUrl } from '../../data/store';
+import { populationThen } from '../../then/population';
 import { lang, fmtNumber, fmtCompact, fmtMoney, tx, t, L, nm, fileLang, appLocale } from '../../app/i18n';
 import { categoricalLayer, numericLayer, type CategoryInfo } from '../choropleth';
 import { LC } from '../context';
@@ -50,10 +51,13 @@ function fieldLayerDef(key: string, f: Field): LayerDef | null {
   if (f.type === 'number') {
     const unit = { en: f.unit ?? '', es: f.unit_es ?? f.unit ?? '' };
     const big = (v: number) => (Math.abs(v) >= 1e5 ? fmtCompact(v) : fmtNumber(v, Math.abs(v) < 10 && !Number.isInteger(v) ? 1 : 0));
+    // Population follows the Time machine's date (v0.65.0): the people of each of today's countries back to 10,000 BC.
+    const then = key === 'population' ? { ...populationThen(values(key) as () => Record<string, number | null>), credit: `${credit(f)}; at a past date Our World in Data (HYDE, Gapminder, UN; CC BY 4.0)` } : {};
     return numericLayer({
       ...base, note: undefined, values: values(key), palette: c.palette ?? (f.higherIs === 'bad' ? P.ylorrd : f.higherIs === 'good' ? P.viridis : P.plasma),
       scale: c.scale ?? (f.scale === 'log' ? 'log' : 'linear'), unit: unit.en.length < 22 ? unit : undefined, format: big,
       label: { en: f.label_en, es: f.label_es },
+      ...then,
     });
   }
   if (f.type === 'boolean') {

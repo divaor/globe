@@ -694,12 +694,61 @@ export class DeepTime {
   }
 
   private drawPlanet(rc: RenderCtx) {
+    if (!this.active || this.scene?.visible) return;
+    this.paintPlanet(rc, this.ma, this.plain);
+  }
+
+  // ---- For the Time machine (then/machine.ts, v0.65.0): the planet at any age without the mode ---------------------
+
+  /** Loads the plate model and the data (once). */
+  async prepare(): Promise<void> {
+    const [world] = await Promise.all([this.world ? Promise.resolve(this.world) : loadPaleo(this.app), this.load()]);
+    this.world = world;
+  }
+  /** Whether prepare() is done. */
+  get prepared() { return !!this.world && !!this.data; }
+  /** The plate model (after prepare()). */
+  get paleo(): PaleoWorld | null { return this.world; }
+  /** The vital signs at an age (after prepare()). */
+  vitals(ma: number): Vitals | null { return this.data ? vitalsAt(this.data, ma) : null; }
+  /** The species alive and the events under way at an age, as the mode shows them. */
+  lifeAt(ma: number): { species: Species[]; events: DEvent[] } {
+    if (!this.data) return { species: [], events: [] };
+    return { species: aliveAt(this.species, ma), events: eventsAt(this.data.events, ma, this.window(ma)) };
+  }
+  /** Where a present-day place carried by its plate was at an age. */
+  placeThen(at: Pt, pl: string | undefined, ma: number): Pt { return this.place(at, pl, ma); }
+  /** The period's name and what was happening ("Cretaceous · The asteroid"). */
+  captionOfMa(ma: number): string { return this.data ? this.captionFor(ma) : ''; }
+  /**
+   * Out of the mode, the Time machine's age and how to go to another (the cards' "Go to its time"); set by
+   * then/machine.ts.
+   */
+  outside: { ma: () => number; go: (ma: number) => void } | null = null;
+  private nowMa() { return this.active ? this.ma : this.outside?.ma() ?? this.ma; }
+  private goMa(ma: number) { if (this.active) this.setMa(ma); else this.outside?.go(ma); }
+  /** The species and events at an age, as dots to tap (Life then), and an asteroid striking. */
+  paintLife(rc: RenderCtx, ma: number) { this.hits = []; if (this.data) { this.marksAt(rc, ma); this.drawImpacts(rc); } }
+  /** A tap on one of paintLife's dots (true when it took it). */
+  tapLife(x: number, y: number): boolean {
+    let best: (typeof this.hits)[number] | null = null, bd = Infinity;
+    for (const ht of this.hits) { const dd = Math.hypot(ht.x - x, ht.y - y); if (dd <= ht.r && dd < bd) { bd = dd; best = ht; } }
+    if (best) { best.go(); return true; }
+    return false;
+  }
+  /** What a place was at an age on the plate model (its rows), or null. */
+  placeRows(lon: number, lat: number, ma: number): InfoRow[] | null {
+    return this.world && ma <= PALEO_MAX_MA ? this.world.tapRows(lon, lat, ma, this.app) : null;
+  }
+
+  /** The planet at an age: its sea, land (moving continents, or an impression before), ice caps, haze, eruptions. */
+  paintPlanet(rc: RenderCtx, ma: number, plain = false) {
     const w = this.world, d = this.data;
-    if (!w || !d || !this.active || this.scene?.visible) return;
+    if (!w || !d) return;
     const { ctx, path } = rc;
-    const ma = this.ma, dark = rc.theme.dark;
+    const dark = rc.theme.dark;
     const v = vitalsAt(d, ma);
-    const lk = this.plain ? null : look(ma, v);
+    const lk = plain ? null : look(ma, v);
     // The sea.
     ctx.beginPath(); path({ type: 'Sphere' });
     ctx.fillStyle = lk ? (dark ? mixColour(lk.sea, '#000000', 0.35) : lk.sea) : (dark ? '#123a5a' : '#bcdcf0');
@@ -732,7 +781,7 @@ export class DeepTime {
     const t = rc.now / 1000;
     for (const e of d.events) {
       if (e.kind !== 'volcano' || !e.at || !(ma <= e.ma + 0.3 && ma >= (e.to ?? e.ma) - 0.3)) continue;
-      const c = this.place(e.at, e.pl);
+      const c = this.place(e.at, e.pl, ma);
       const r = Math.max(1.5, (e.r ?? 300) / 111.2);
       ctx.save();
       ctx.globalAlpha *= 0.55 + 0.25 * Math.sin(t * 3 + e.ma);
@@ -818,16 +867,23 @@ export class DeepTime {
   }
 
   private drawMarks(rc: RenderCtx) {
+    if (!this.active) return;
     this.hits = [];
     const d = this.data;
-    if (!this.active || !d || this.plain || this.scene?.visible) return;
-    const ma = this.ma, zoom = this.app.renderer.view.zoom;
+    if (!d || this.plain || this.scene?.visible) return;
+    this.marksAt(rc, this.ma);
+    this.drawImpacts(rc);
+  }
+
+  private marksAt(rc: RenderCtx, ma: number) {
+    const d = this.data!;
+    const zoom = this.app.renderer.view.zoom;
     // Past species at their fossil sites (the first site; all of them when zoomed in).
     for (const s of aliveAt(this.species, ma)) {
       const g = this.groupOf(s.group);
       const sites = zoom >= 3 ? s.sites : s.sites.slice(0, 1);
       for (const site of sites) {
-        const at = this.place(site.at, site.pl);
+        const at = this.place(site.at, site.pl, ma);
         const p = this.dot(rc, at, s.icon, g?.color ?? '#888888', 10, () => this.showSpecies(s));
         if (p && zoom >= 2.2) rc.labels.add({ text: tx(s.common ?? s.name), x: p[0], y: p[1], gap: 14, avoid: [[p[0] - 10, p[1] - 10, p[0] + 10, p[1] + 10]], own: [p[0] - 10, p[1] - 10, p[0] + 10, p[1] + 10], priority: 2600, size: 11, weight: 600, color: rc.theme.dark ? '#f2f5fa' : '#1b2433', halo: rc.theme.dark ? 'rgba(10,20,35,0.85)' : 'rgba(255,255,255,0.9)' });
       }
@@ -836,7 +892,7 @@ export class DeepTime {
     const t = rc.now / 1000;
     for (const e of eventsAt(d.events, ma, this.window(ma))) {
       if (!e.at) continue;
-      const at = this.place(e.at, e.pl);
+      const at = this.place(e.at, e.pl, ma);
       const k = d.kinds.find((x) => x.id === e.kind);
       if (e.first) {
         const p = rc.project(at[0], at[1]);
@@ -845,7 +901,6 @@ export class DeepTime {
       const p = this.dot(rc, at, k?.icon ?? '•', k?.color ?? '#555555', 12, () => this.showEvent(e));
       if (p) rc.labels.add({ text: tx(e.name), x: p[0], y: p[1], gap: 16, avoid: [[p[0] - 12, p[1] - 12, p[0] + 12, p[1] + 12]], own: [p[0] - 12, p[1] - 12, p[0] + 12, p[1] + 12], priority: 3200, size: 12, weight: 700, color: rc.theme.dark ? '#ffffff' : '#1b2433', halo: rc.theme.dark ? 'rgba(10,20,35,0.85)' : 'rgba(255,255,255,0.92)' });
     }
-    this.drawImpacts(rc);
   }
 
   /** An asteroid strike: the rock streaks in, a flash, shock rings, debris round the globe, then the world dims. */
@@ -928,11 +983,12 @@ export class DeepTime {
     const links: { label: string; href?: string; onClick?: () => void }[] = [];
     const href = wikiHref(s.wiki);
     if (href) links.push({ label: 'Wikipedia', href });
-    if (!(this.ma <= s.from && this.ma >= s.to)) links.push({ label: L('Go to its time', 'Ir a su época'), onClick: () => this.setMa((s.from + s.to) / 2) });
+    const cur = this.nowMa();
+    if (!(cur <= s.from && cur >= s.to)) links.push({ label: L('Go to its time', 'Ir a su época'), onClick: () => this.goMa((s.from + s.to) / 2) });
     if (s.story) links.push({ label: L('Open its story', 'Abrir su historia'), onClick: () => void this.exit().then(() => this.app.emit('open-story', 'life', s.story![0], s.story![1])) });
     this.shell.card.showCustom(s.icon, tx(s.common ?? s.name), [s.common ? tx(s.name) : '', g ? tx(g.name) : ''].filter(Boolean).join(' · '), rows, links, [tx(s.text)], wikiThumb(s.wiki));
     recordSeen('deeptime', s.id);
-    if (fly) { const at = this.place(s.sites[0].at, s.sites[0].pl); this.app.flyTo(at[0], at[1], 3); }
+    if (fly) { const at = this.place(s.sites[0].at, s.sites[0].pl, cur); this.app.flyTo(at[0], at[1], 3); }
   }
 
   showEvent(e: DEvent, fly = false) {
@@ -954,12 +1010,13 @@ export class DeepTime {
     const links: { label: string; href?: string; onClick?: () => void }[] = [];
     const href = wikiHref(e.wiki);
     if (href) links.push({ label: 'Wikipedia', href });
-    if (Math.abs(posOfT(te, this.scale, this.chapter) - posOfT(this.t, this.scale, this.chapter)) > 0.004 || (this.chapter === 'earth' && cosmic)) links.push({ label: L('Go to that moment', 'Ir a ese momento'), onClick: () => this.setT(te) });
+    if (!this.active) { if (!cosmic && Math.abs(this.nowMa() - e.ma) > this.window(e.ma)) links.push({ label: L('Go to that moment', 'Ir a ese momento'), onClick: () => this.goMa(e.ma) }); }
+    else if (Math.abs(posOfT(te, this.scale, this.chapter) - posOfT(this.t, this.scale, this.chapter)) > 0.004 || (this.chapter === 'earth' && cosmic)) links.push({ label: L('Go to that moment', 'Ir a ese momento'), onClick: () => this.setT(te) });
     if (e.story) links.push({ label: L('Open its story', 'Abrir su historia'), onClick: () => void this.exit().then(() => this.app.emit('open-story', 'life', e.story![0], e.story![1])) });
     this.shell.card.showCustom(k?.icon ?? '•', tx(e.name), whenText(te), rows, links, [tx(e.text)], e.wiki ? wikiThumb(e.wiki) : undefined);
     if (cosmic) recordSeen('deeptime', `cosmos:${e.id}`);
     if (fly && e.at) { const at = this.place(e.at, e.pl, e.ma); this.app.flyTo(at[0], at[1], 2.5); }
-    if (e.kind === 'impact' && Math.abs(this.ma - e.ma) < 1) this.impact(e);
+    if (e.kind === 'impact' && Math.abs(this.nowMa() - e.ma) < 1) this.impact(e);
   }
 
   /** What lived then: the eras, the vital signs, what is happening, and every species alive, by where they lived. */

@@ -13,14 +13,14 @@ import { h, clear } from '../ui/dom';
 import { TimeBar } from '../ui/timebar';
 import type { App } from '../app/app';
 import type { Shell } from '../ui/shell';
-import type { LayerDef, RenderCtx } from '../layers/types';
+import type { LayerDef, RenderCtx, InfoRow } from '../layers/types';
 
 interface Snap { year: number; file: string; label_en: string; label_es: string; features: number }
 // d / ds: current English / Spanish name (present-day map, where the entity's name is the 2010 one),
 // rn: name before an official rename since the previous map.
-interface HP { n?: string; s?: string; p?: string; pr: number; c?: number; d?: string; ds?: string; rn?: string; rns?: string }
-interface HShape extends Shape<HP> { area: number; lp: [number, number] }
-interface Loaded { shapes: HShape[]; borders: Line[]; coast: Line[] }
+export interface HP { n?: string; s?: string; p?: string; pr: number; c?: number; d?: string; ds?: string; rn?: string; rns?: string }
+export interface HShape extends Shape<HP> { area: number; lp: [number, number] }
+export interface Loaded { shapes: HShape[]; borders: Line[]; coast: Line[] }
 interface Change { from: number; to: number; appeared: string[]; disappeared: string[]; grew: [string, number][]; shrank: [string, number][]; renamed?: string[][] }
 
 /** The name to show for a polity: today's name on the present-day map, else the historical one. */
@@ -241,42 +241,65 @@ export class HistoryMode {
   }
 
   private draw(rc: RenderCtx) {
-    const { ctx, path } = rc;
     const i0 = Math.floor(this.pos);
     const blend = smooth(0.55, 1, this.pos - i0);
     const layers: [number, number][] = [[i0, 1]];
     if (blend > 0 && i0 + 1 < this.snaps.length) layers.push([i0 + 1, blend]);
-    const base = ctx.globalAlpha;
-    const unclaimed = rc.theme.dark ? '#6b7682' : '#d9d2c3';
+    const base = rc.ctx.globalAlpha;
     for (const [i, a] of layers) {
       const l = this.loaded.get(i);
       if (!l) continue;
-      ctx.globalAlpha = base * a;
-      const by = new Map<string, HShape[]>();
-      for (const s of rc.visibleShapes(l.shapes)) {
-        const c = s.feature.properties.c;
-        const col = s.feature.properties.n && c !== undefined ? COLORS[c % COLORS.length] : unclaimed;
-        let g = by.get(col); if (!g) by.set(col, (g = [])); g.push(s);
-      }
-      for (const [col, list] of by) {
-        ctx.beginPath();
-        for (const s of list) path(s.feature as never);
-        ctx.fillStyle = col; ctx.fill();
-      }
+      rc.ctx.globalAlpha = base * a;
+      this.paintFills(rc, l);
+      this.paintLines(rc, l);
+    }
+    rc.ctx.globalAlpha = base;
+  }
+
+  /** A map's polities, each in its colour (land no one held in grey, unless `claimedOnly`). */
+  paintFills(rc: RenderCtx, l: Loaded, o: { alpha?: number; claimedOnly?: boolean } = {}) {
+    const { ctx, path } = rc;
+    const alpha = o.alpha ?? 1;
+    const unclaimed = rc.theme.dark ? '#6b7682' : '#d9d2c3';
+    const by = new Map<string, HShape[]>();
+    for (const s of rc.visibleShapes(l.shapes)) {
+      if (o.claimedOnly && !s.feature.properties.n) continue;
+      const c = s.feature.properties.c;
+      const col = s.feature.properties.n && c !== undefined ? COLORS[c % COLORS.length] : unclaimed;
+      let g = by.get(col); if (!g) by.set(col, (g = [])); g.push(s);
+    }
+    ctx.save();
+    ctx.globalAlpha *= alpha;
+    for (const [col, list] of by) {
+      ctx.beginPath();
+      for (const s of list) path(s.feature as never);
+      ctx.fillStyle = col; ctx.fill();
+    }
+    ctx.restore();
+  }
+
+  /** A map's coasts and borders. */
+  paintLines(rc: RenderCtx, l: Loaded, o: { coast?: boolean; width?: number } = {}) {
+    const { ctx, path } = rc;
+    const k = o.width ?? 1;
+    if (o.coast !== false) {
       ctx.beginPath();
       for (const ln of rc.visibleLines(l.coast)) path(ln.geometry);
-      ctx.strokeStyle = rc.theme.coast; ctx.lineWidth = 0.7; ctx.stroke();
-      ctx.beginPath();
-      for (const ln of rc.visibleLines(l.borders)) path(ln.geometry);
-      ctx.strokeStyle = rc.theme.border; ctx.lineWidth = 0.9; ctx.stroke();
+      ctx.strokeStyle = rc.theme.coast; ctx.lineWidth = 0.7 * k; ctx.stroke();
     }
-    ctx.globalAlpha = base;
+    ctx.beginPath();
+    for (const ln of rc.visibleLines(l.borders)) path(ln.geometry);
+    ctx.strokeStyle = rc.theme.border; ctx.lineWidth = 0.9 * k; ctx.stroke();
   }
 
   private labels(rc: RenderCtx) {
     if (this.hideNames) return;
     const l = this.loaded.get(this.dominant());
-    if (!l) return;
+    if (l) this.paintLabels(rc, l);
+  }
+
+  /** A map's polity names, the big ones first. */
+  paintLabels(rc: RenderCtx, l: Loaded, o: { italic?: boolean } = {}) {
     const pxr = rc.view.pxPerRadian;
     for (const s of l.shapes) {
       if (!s.feature.properties.n) continue;
@@ -287,21 +310,40 @@ export class HistoryMode {
       if (!pt) continue;
       rc.labels.add({
         text: n, x: pt[0], y: pt[1], priority: 500 + Math.min(400, px), size: Math.max(9.5, Math.min(17, 8 + px / 40)),
-        weight: 700, caps: px > 160, color: rc.theme.label, halo: rc.theme.labelHalo,
+        weight: 700, caps: px > 160, italic: o.italic, color: rc.theme.label, halo: rc.theme.labelHalo,
       });
     }
   }
 
-  /** Info about the polity under a tapped point (called by the shell in this mode). */
-  tap(lon: number, lat: number): boolean {
-    const l = this.loaded.get(this.dominant());
-    if (!l) return true;
-    const hit = l.shapes.find((s) => s.feature.properties.n && geoContains(s.feature as never, [lon, lat]));
-    if (!hit) { this.shell.card.hide(); return true; }
+  // ---- For the Time machine (then/machine.ts, v0.65.0): one year's map under and over the filters, its cards -------
+
+  /** The years of the border maps, oldest first. */
+  async mapYears(): Promise<number[]> { await this.ensureIndex(); return this.snaps.map((s) => s.year); }
+  /** A year's map, or null while it loads (it starts loading). */
+  mapOf(year: number): Loaded | null {
+    const i = this.snaps.findIndex((s) => s.year === year);
+    if (i < 0) return null;
+    // Out of the mode the Time machine's map is the one to keep (older ones are let go first).
+    if (!this.active && !this.quiz) this.pos = i;
+    const l = this.loaded.get(i);
+    if (!l) void this.load(i).catch(() => {});
+    return l ?? null;
+  }
+  /** The map's label ("1492", "123,000 BC"). */
+  mapLabel(year: number): string { const i = this.snaps.findIndex((s) => s.year === year); return i < 0 ? String(year) : this.label(i); }
+  /** The polity at a place on a map (null on the sea or land no one held). */
+  polityAt(l: Loaded, lon: number, lat: number): HShape | null {
+    return l.shapes.find((s) => s.feature.properties.n && geoContains(s.feature as never, [lon, lat])) ?? null;
+  }
+  /** The polity's name as the map shows it. */
+  polityName(s: HShape): string { return nameOf(s.feature.properties); }
+  /** Opens a polity's card (`sub`: the map it is from). */
+  showPolity(hit: HShape, sub: string, extra: InfoRow[] = []) {
     const p = hit.feature.properties;
     const e = this.entities[p.n!];
     const yl = (y: number) => (y < 0 ? (L('{0} BC', '{0} a. C.', fmtNumber(-y))) : String(y));
     const rows = [
+      ...extra,
       ...(p.rn ? [{ label: L('Formerly', 'Antes'), value: nm(p.rn, p.rns), icon: '✏️' }] : []),
       ...(p.s ? [{ label: L('Under', 'Bajo'), value: p.s, icon: '👑' }] : []),
       ...(p.p ? [{ label: L('Part of', 'Parte de'), value: p.p, icon: '🧩' }] : []),
@@ -310,8 +352,16 @@ export class HistoryMode {
       { label: L('Border precision', 'Precisión de la frontera'), value: [L('approximate', 'aproximada'), L('moderate', 'moderada'), L('recognised', 'reconocida')][Math.max(0, Math.min(2, (p.pr || 1) - 1))], icon: '📏' },
     ];
     const name = nameOf(p);
-    const wiki = wikiSearch(name);
-    this.shell.card.showCustom('🏛️', name, this.label(this.dominant()), rows, [{ label: t('wikipedia'), href: wiki }]);
+    this.shell.card.showCustom('🏛️', name, sub, rows, [{ label: t('wikipedia'), href: wikiSearch(name) }]);
+  }
+
+  /** Info about the polity under a tapped point (called by the shell in this mode). */
+  tap(lon: number, lat: number): boolean {
+    const l = this.loaded.get(this.dominant());
+    if (!l) return true;
+    const hit = this.polityAt(l, lon, lat);
+    if (!hit) { this.shell.card.hide(); return true; }
+    this.showPolity(hit, this.label(this.dominant()));
     return true;
   }
 

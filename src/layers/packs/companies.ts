@@ -14,6 +14,7 @@ import { loadCompanies, loadCompaniesAll, onCompaniesMore, companyCard, list, nm
 import { SECTORS, OWNS, REACHES, PERIODS, periodOf, chainOf, groupOf, type Own, type Reach } from '../../companies/logic';
 import { creditEl } from '../../artguide/cards';
 import { regionAt, regionType, regionName } from '../../engine/regions';
+import { begunBy, dateText, thenKey, thenYear } from '../../then/filters';
 
 let APP: App | null = null;
 let SHELL: Shell | null = null;
@@ -44,13 +45,16 @@ let memo: { key: string; places: Map<CoPlace, Company[]>; dots: Dot[] } | null =
 /** The places on the map with the filter's options: each with its companies, the best known first. */
 function shown(inst: LayerInstance): Map<CoPlace, Company[]> {
   const sector = String(inst.options.sector ?? 'all'), own = String(inst.options.own ?? 'all'), reach = String(inst.options.reach ?? 'all');
-  const key = `${sector}|${own}|${reach}|${data?.version ?? 0}`;
+  // At a past date (the Time machine): the companies founded by then.
+  const when = thenYear();
+  const key = `${sector}|${own}|${reach}|${data?.version ?? 0}|${thenKey(when)}`;
   if (memo?.key === key) return memo.places;
   const places = new Map<CoPlace, Company[]>();
   for (const c of data?.companies ?? []) {
     if (sector !== 'all' && c.sector !== sector) continue;
     if (own !== 'all' && c.own !== own) continue;
     if (reach !== 'all' && c.reach !== reach) continue;
+    if (!begunBy(c.founded, when)) continue;
     (places.get(c.place) ?? places.set(c.place, []).get(c.place)!).push(c);
   }
   memo = { key, places, dots: [...places] };
@@ -98,6 +102,7 @@ export const companiesLayer: LayerDef = {
   desc: { en: 'Where more than 10,000 companies are based, the world’s best known and each country’s own: when they were founded, what they do, who owns them (listed, private, state-owned, co-operative) and what they own. Tap a place for its companies.', es: 'Dónde tienen su sede más de 10 000 empresas, las más conocidas del mundo y las de cada país: cuándo se fundaron, a qué se dedican, de quién son (en bolsa, privadas, estatales, cooperativas) y qué empresas tienen. Toca un lugar para ver sus empresas.' },
   keywords: 'company companies business brand corporation firm headquarters founded owner subsidiary parent listed stock state owned private multinational empresa empresas negocio marca corporacion sede fundada dueño filial matriz bolsa estatal privada multinacional',
   credit: 'Wikidata (CC0)',
+  then: { what: { en: 'The companies founded by then', es: 'Las empresas fundadas hasta entonces' }, from: 500 },
   options: [
     { id: 'color', label: { en: 'Colour by', es: 'Colorear por' }, type: 'select', default: 'sector', choices: [
       { value: 'sector', label: { en: 'Sector', es: 'Sector' } }, { value: 'own', label: { en: 'Who owns it', es: 'De quién es' } },
@@ -149,7 +154,7 @@ export const companiesLayer: LayerDef = {
       : by === 'own' ? L('Listed: its shares are traded on a stock exchange. State-owned: a state or a government owns most of it, or a state-owned company does. Part of a group: another company owns it. A dot is a town, in the colour of its best-known company.', 'En bolsa: sus acciones se compran y venden en una bolsa de valores. Estatal: un Estado o un gobierno es su dueño principal, o lo es una empresa estatal. Parte de un grupo: otra empresa es su dueña. Un punto es una ciudad, del color de su empresa más conocida.')
         : L('A dot is a town, in the colour of its best-known company; bigger, more companies. Zoom in for more, and tap one for its companies. The world’s best known and each country’s own, from Wikidata.', 'Un punto es una ciudad, del color de su empresa más conocida; más grande, más empresas. Acerca el mapa para ver más, y toca una para ver sus empresas. Las más conocidas del mundo y las de cada país, según Wikidata.');
     return {
-      kind: 'categories', title: L('{0} companies', '{0} empresas', fmtCompact(total)),
+      kind: 'categories', title: thenYear() == null ? L('{0} companies', '{0} empresas', fmtCompact(total)) : L('{0} companies founded by {1}', '{0} empresas fundadas hasta {1}', fmtCompact(total), dateText(thenYear())),
       items: items.filter(([k]) => n.get(k)).map(([k, color, label]) => ({ color, label: `${label} (${fmtCompact(n.get(k)!)})`, shape: 'dot' as const })),
       note,
     };

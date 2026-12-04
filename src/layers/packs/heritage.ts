@@ -17,6 +17,8 @@ import { crowdOf, type Placed } from '../crowd';
 import { planLink } from '../../guide/plan';
 import { appLocale } from '../../app/i18n';
 import { outside } from '../../data/outside';
+import { begunBy, dateText, happeningAt, thenKey, thenPlace, thenYear } from '../../then/filters';
+import { fromAstro, yearOfAgo } from '../../then/when';
 
 let APP: App | null = null;
 
@@ -98,16 +100,30 @@ function playYear(inst: LayerInstance): number | null {
   const y = timeline(inst).year;
   return y == null ? null : Math.min(LAST, Math.floor(y));
 }
-/** The sites shown now: by the "Show" choice, and up to the year playing. */
+/** The Time machine's date as a year of the list (before 1978 there was none), else null (today). */
+function thenListYear(): number | null {
+  const y = thenYear();
+  return y == null ? null : Math.min(LAST, Math.floor(y));
+}
+/**
+ * The year of the list shown: the Time machine's date (which then wins over the timeline), else the year playing on
+ * the timeline, else null (today's list).
+ */
+function listYear(inst: LayerInstance): number | null {
+  return thenListYear() ?? playYear(inst);
+}
+/** The sites shown now: by the "Show" choice, and up to the year of the list. */
 function visible(inst: LayerInstance): Site[] {
   if (!doc) return [];
   const show = String(inst.options.show ?? 'all');
-  const year = playYear(inst);
+  const year = listYear(inst);
   // A view of its own (an ambient playlist's) shows just a few sites, by their numbers on the list.
   const pick = inst.options.pick ? new Set(String(inst.options.pick).split(',').map(Number)) : null;
   if (pick) return byPop.filter((s) => pick.has(s.ref));
   return byPop.filter((s) => {
     const left = gone(s);
+    // (At a year, "Removed from the list": the sites taken off it by then.)
+    if (year != null && show === 'removed') return left != null && left <= year;
     if (year != null) return s.y <= year && (left == null || left > year) && (show === 'all' || show === s.c || (show === 'danger' && inDanger(s, year)));
     if (show === 'removed') return left != null;
     if (left != null) return false;
@@ -146,8 +162,8 @@ const SITES_APART = 7;
 const siteR = (z: number) => Math.max(2.4, Math.min(7, 1.6 + z * 1.1));
 /** This frame's dots (a site in danger takes the room of its ring); the better-known site keeps its place. */
 function siteDots(rc: RenderCtx, inst: LayerInstance): Placed<Site>[] {
-  const r = siteR(rc.webZoom), year = playYear(inst) ?? LAST;
-  return crowdOf<Site>(inst, SITES_APART).place(rc, () => visible(inst), (s) => s.at, (s) => (inDanger(s, year) ? r + 3 : r), (s) => 1 + s.pop, `${inst.options.show ?? 'all'}|${playYear(inst) ?? ''}|${inst.options.pick ?? ''}`);
+  const r = siteR(rc.webZoom), year = listYear(inst) ?? LAST;
+  return crowdOf<Site>(inst, SITES_APART).place(rc, () => visible(inst), (s) => s.at, (s) => (inDanger(s, year) ? r + 3 : r), (s) => 1 + s.pop, `${inst.options.show ?? 'all'}|${playYear(inst) ?? ''}|${inst.options.pick ?? ''}|${thenKey()}`);
 }
 export const heritage: LayerDef = {
   id: 'heritage', category: 'culture', icon: '🏛️', kind: 'overlay', stackOrder: 4,
@@ -155,6 +171,8 @@ export const heritage: LayerDef = {
   desc: { en: 'Every site on UNESCO’s World Heritage List, by category and year listed, with the sites in danger.', es: 'Todos los sitios de la Lista del Patrimonio Mundial de la UNESCO, por tipo y año de inscripción, con los sitios en peligro.' },
   keywords: 'unesco world heritage site sites monuments wonders danger patrimonio humanidad mundial sitios monumentos peligro unesco',
   credit: 'UNESCO World Heritage List (July 2026), via Wikipedia and Wikidata (CC0)',
+  // (The list began in 1978; the data has when each site was listed, in danger and removed, not when it was built.)
+  then: { what: { en: 'The sites on the list in that year, and those in danger then', es: 'Los sitios de la lista en ese año y los que estaban en peligro' }, from: FIRST },
   options: [
     { id: 'show', label: { en: 'Show', es: 'Mostrar' }, type: 'select', default: 'all', choices: [
       { value: 'all', label: { en: 'All sites', es: 'Todos los sitios' }, icon: '🏛️' },
@@ -181,6 +199,8 @@ export const heritage: LayerDef = {
     if (!doc) return;
     const { ctx } = rc;
     const st = timeline(inst);
+    // At a past date the Time machine's date is the list's year: the timeline steps aside.
+    if (thenYear() != null && st.year != null) { st.year = null; st.playing = false; LC.notify?.(); }
     if (st.playing && st.year != null) {
       // (A frame after a long wait, the tab hidden, moves on by a quarter of a second at most.)
       const now = performance.now();
@@ -189,13 +209,16 @@ export const heritage: LayerDef = {
       // It stops at today's list, still on the timeline, until it is played again or left.
       if (st.year >= LAST) { st.playing = false; LC.notify?.(); }
     }
-    const year = playYear(inst);
-    if (year != null && year !== st.last) { st.last = year; LC.notify?.(); }
-    if (year == null) st.last = -1;
+    const played = playYear(inst);
+    if (played != null && played !== st.last) { st.last = played; LC.notify?.(); }
+    if (played == null) st.last = -1;
+    const year = listYear(inst);
     const byYear = inst.options.colour === 'year';
     const r = siteR(rc.webZoom);
     const edge = rc.theme.dark ? 'rgba(0,0,0,0.65)' : 'rgba(255,255,255,0.95)';
-    const colour = (s: Site) => (gone(s) != null && year == null ? '#9aa0a6' : byYear ? yearColor(s.y) : CAT_COLOR[s.c]);
+    // Grey rings: the sites that had left the list by the year shown (today: all that have).
+    const left = (s: Site) => { const g = gone(s); return g != null && (year == null || g <= year); };
+    const colour = (s: Site) => (left(s) ? '#9aa0a6' : byYear ? yearColor(s.y) : CAT_COLOR[s.c]);
     const dots = siteDots(rc, inst);
     crowdOf<Site>(inst, SITES_APART).leaders(rc, colour);
     const danger: [number, number][] = [];
@@ -203,7 +226,7 @@ export const heritage: LayerDef = {
       const s = d.it;
       ctx.beginPath();
       ctx.arc(d.x, d.y, r, 0, Math.PI * 2);
-      if (gone(s) != null && year == null) {
+      if (left(s)) {
         ctx.strokeStyle = '#9aa0a6'; ctx.lineWidth = 2; ctx.stroke();
         continue;
       }
@@ -233,30 +256,36 @@ export const heritage: LayerDef = {
   },
   legend(inst): Legend | null {
     if (!doc) return null;
-    const year = playYear(inst);
+    // (Before 1978 the legend says the list had not begun: ui/legend.ts, from then.from.)
+    const past = thenListYear();
+    const year = listYear(inst);
     const sites = visible(inst);
     const count = (f: (s: Site) => boolean) => sites.filter(f).length;
     const st = timeline(inst);
-    const actions = year == null
+    // (At a past date the Time machine moves through the years: no timeline of its own.)
+    const actions = past != null ? undefined : year == null
       ? [{ label: L('▶ Watch the list grow', '▶ Ver crecer la lista'), onClick: () => togglePlay(inst), primary: true }]
       : [{ label: L('Back to today’s list', 'Volver a la lista de hoy'), onClick: () => leaveTimeline(inst) }];
-    const player: LegendPlayer | undefined = year == null ? undefined : {
+    const player: LegendPlayer | undefined = year == null || past != null ? undefined : {
       min: FIRST, max: LAST, value: year, playing: st.playing, speeds: SPEEDS, speed: st.speed,
       label: (v) => String(v),
       speedLabel: (v) => { const n = v.toLocaleString(appLocale()); return v === 1 ? L('1 year a second', '1 año por segundo') : L('{0} years a second', '{0} años por segundo', n); },
       onToggle: () => togglePlay(inst), onSeek: (v) => seek(inst, v), onSpeed: (v) => { st.speed = v; },
     };
-    const title = year != null
-      ? L('{0}: {1} sites', '{0}: {1} sitios', year, fmtNumber(sites.length))
-      : String(inst.options.show) === 'removed' ? L('Removed from the list', 'Retirados de la lista')
+    const removed = String(inst.options.show) === 'removed';
+    const title = removed && year != null ? L('Removed from the list by {0}', 'Retirados de la lista hasta {0}', year)
+      : past != null ? L('{0} World Heritage sites in {1}', '{0} sitios del Patrimonio Mundial en {1}', fmtNumber(sites.length), year)
+      : year != null ? L('{0}: {1} sites', '{0}: {1} sitios', year, fmtNumber(sites.length))
+      : removed ? L('Removed from the list', 'Retirados de la lista')
       : L('{0} World Heritage sites', '{0} sitios del Patrimonio Mundial', fmtNumber(sites.length));
-    const note = year != null ? L('The sites on the list in each year. Drag to any year, or change the speed.', 'Los sitios de la lista en cada año. Arrastra hasta cualquier año o cambia la velocidad.')
+    const note = past != null ? L('The sites on UNESCO’s list in {0}. Ringed in red: in danger then. Tap a site for its card.', 'Los sitios de la lista de la UNESCO en {0}. Con anillo rojo: en peligro en ese momento. Toca un sitio para ver su ficha.', year)
+      : year != null ? L('The sites on the list in each year. Drag to any year, or change the speed.', 'Los sitios de la lista en cada año. Arrastra hasta cualquier año o cambia la velocidad.')
       : L('UNESCO’s list after its July 2026 session. Ringed in red: in danger. Tap a site for its card.', 'La lista de la UNESCO tras su sesión de julio de 2026. Con anillo rojo: en peligro. Toca un sitio para ver su ficha.');
     if (inst.options.colour === 'year') {
       return { kind: 'gradient', title, stops: SEQUENTIAL.plasma.slice(1), min: String(FIRST), max: String(LAST), note, actions, player };
     }
-    if (String(inst.options.show) === 'removed' && year == null) {
-      return { kind: 'categories', title, items: sites.map((s) => ({ color: '#9aa0a6', label: `${siteName(s)} (${s.y}–${gone(s)})`, shape: 'dot' as const })), note: L('Sites taken off the list, and the years they were on it.', 'Sitios retirados de la lista y los años en que estuvieron en ella.'), actions };
+    if (removed) {
+      return { kind: 'categories', title, items: sites.map((s) => ({ color: '#9aa0a6', label: `${siteName(s)} (${s.y}–${gone(s)})`, shape: 'dot' as const })), note: L('Sites taken off the list, and the years they were on it.', 'Sitios retirados de la lista y los años en que estuvieron en ella.'), actions, player };
     }
     return {
       kind: 'categories', title, note, actions, player,
@@ -270,12 +299,16 @@ export const heritage: LayerDef = {
   },
   info(countryId) {
     if (!doc) return null;
-    const mine = doc.sites.filter((s) => gone(s) == null && s.cc.includes(countryId));
-    if (!mine.length) return [{ label: L('World Heritage sites', 'Sitios del Patrimonio de la Humanidad'), value: '0', icon: '🏛️' }];
+    // At a past date: the country's sites on the list in that year (none before 1978).
+    const year = thenListYear();
+    if (year != null && year < FIRST) return null;
+    const mine = doc.sites.filter((s) => s.cc.includes(countryId) && (year == null ? gone(s) == null : s.y <= year && (gone(s) == null || gone(s)! > year)));
+    const label = year == null ? L('World Heritage sites', 'Sitios del Patrimonio de la Humanidad') : L('World Heritage sites in {0}', 'Sitios del Patrimonio de la Humanidad en {0}', year);
+    if (!mine.length) return [{ label, value: '0', icon: '🏛️' }];
     const by = (c: Site['c']) => mine.filter((s) => s.c === c).length;
     const parts = (['c', 'n', 'm'] as const).filter((c) => by(c)).map((c) => `${by(c)} ${catName(c, true).toLowerCase().replace(/ \(.*\)/, '')}`);
-    const rows: InfoRow[] = [{ label: L('World Heritage sites', 'Sitios del Patrimonio de la Humanidad'), value: `${mine.length} (${parts.join(', ')})`, icon: '🏛️' }];
-    const dz = mine.filter((s) => inDanger(s));
+    const rows: InfoRow[] = [{ label, value: `${mine.length} (${parts.join(', ')})`, icon: '🏛️' }];
+    const dz = mine.filter((s) => inDanger(s, year ?? LAST));
     if (dz.length) rows.push({ label: L('In danger', 'En peligro'), value: dz.map(siteName).join(', '), icon: '⚠️' });
     return rows;
   },
@@ -359,12 +392,29 @@ function when(it: Invention): string {
   if (y < 1000) return L('AD {0}', '{0} d. C.', y);
   return String(y);
 }
+/**
+ * The year an invention was made, as the Time machine counts (then/when.ts): its date read as when() reads it (a date
+ * before 10,000 BC is a time ago: "-3300000" is 3.3 million years ago; "-36" is 36 BC).
+ */
+function madeIn(it: Invention): number {
+  const y = Number.parseInt(it.date, 10);
+  if (!Number.isFinite(y)) return fromAstro(Math.floor(it.t));
+  return y < -10000 ? yearOfAgo(-y) : y;
+}
+const made = new Map<Invention, number>();
+const madeOf = (it: Invention) => made.get(it) ?? made.set(it, madeIn(it)).get(it)!;
+/** The inventions of the period and field chosen; at a past date (the Time machine), those made by then. */
 function shownInventions(inst: LayerInstance): Invention[] {
   const age = AGES.find((a) => a.value === inst.options.age) ?? AGES[0];
-  const cat = String(inst.options.field ?? 'all');
+  const cat = String(inst.options.field ?? 'all'), when = thenYear();
   return inventions.filter((it) => (it.type === 'invention' || it.type == null) && it.cat !== 'inventor' && it.cat !== 'lab' && it.cat !== 'event'
-    && it.t >= age.from && it.t < age.to && (cat === 'all' || it.cat === cat));
+    && it.t >= age.from && it.t < age.to && (cat === 'all' || it.cat === cat) && begunBy(madeOf(it), when));
 }
+/** At a past date, an invention new at the time (made within windowOf of the date): ringed, and named first. */
+const newThen = (it: Invention) => happeningAt(madeOf(it), null, thenYear());
+/** Where an invention's place was at the date (in the deep past its continent has moved), or null: not drawn. */
+const whereThen = (it: Invention) => thenPlace.at(it.at[0], it.at[1]);
+const NEW_RING = '#ffd43b';
 
 /** The zoom from which inventions that overlap move apart (their markers are big: a city's would cover a country from far). */
 const INVENTIONS_APART = 7.5;
@@ -372,7 +422,7 @@ const inventionSize = (z: number) => Math.max(15, Math.min(30, 11 + z * 3));
 /** This frame's markers. */
 const inventionDots = (rc: RenderCtx, inst: LayerInstance): Placed<Invention>[] => {
   const r = inventionSize(rc.webZoom) * 0.5;
-  return crowdOf<Invention>(inst, INVENTIONS_APART).place(rc, () => shownInventions(inst), (it) => it.at, () => r, undefined, `${inst.options.age ?? 'all'}|${inst.options.field ?? 'all'}`);
+  return crowdOf<Invention>(inst, INVENTIONS_APART).place(rc, () => shownInventions(inst).filter((it) => whereThen(it)), (it) => whereThen(it)!, () => r, (it) => (newThen(it) ? 2 * r : r), `${inst.options.age ?? 'all'}|${inst.options.field ?? 'all'}|${thenKey()}`);
 };
 export const inventionsMap: LayerDef = {
   id: 'inventions', category: 'culture', icon: '💡', kind: 'overlay', stackOrder: 4,
@@ -380,6 +430,8 @@ export const inventionsMap: LayerDef = {
   desc: { en: 'Inventions where they were made, from stone tools to the smartphone, by field and age.', es: 'Los inventos donde se hicieron, de las herramientas de piedra al teléfono inteligente, por campo y época.' },
   keywords: 'inventions inventors invention technology history inventos inventores tecnologia historia',
   credit: 'The Inventions stories of Time travel (Wikipedia)',
+  // (The oldest: the first stone tools, 3.3 million years ago.)
+  then: { what: { en: 'The inventions made by then, with the ones new at the time ringed', es: 'Los inventos hechos hasta entonces, con anillo los que eran nuevos en ese momento' }, from: yearOfAgo(3.3e6) },
   options: [
     { id: 'age', label: { en: 'Period', es: 'Época' }, type: 'select', default: 'all', choices: AGES.map((a) => ({ value: a.value, label: a.label })) },
     { id: 'field', label: { en: 'Field', es: 'Campo' }, type: 'select', default: 'all', choices: [
@@ -399,6 +451,7 @@ export const inventionsMap: LayerDef = {
       loadJSON<{ categories?: Cat[] }>('inventions/index.json').catch(() => ({ categories: [] as Cat[] })),
     ]);
     inventions = items.items;
+    made.clear();
     invCats = new Map((index.categories ?? []).map((c) => [c.id, c]));
   },
   onOptionsChanged() { LC.requestRender(); },
@@ -411,6 +464,7 @@ export const inventionsMap: LayerDef = {
     const dots = inventionDots(rc, inst);
     crowdOf<Invention>(inst, INVENTIONS_APART).leaders(rc, colour);
     for (const d of dots) {
+      if (newThen(d.it)) { ctx.beginPath(); ctx.arc(d.x, d.y, size * 0.5 + 3.5, 0, Math.PI * 2); ctx.strokeStyle = NEW_RING; ctx.lineWidth = 3; ctx.stroke(); }
       ctx.beginPath(); ctx.arc(d.x, d.y, size * 0.5, 0, Math.PI * 2);
       ctx.fillStyle = rc.theme.dark ? 'rgba(10,20,40,0.72)' : 'rgba(255,255,255,0.85)'; ctx.fill();
       ctx.strokeStyle = colour(d.it); ctx.lineWidth = 2; ctx.stroke();
@@ -422,15 +476,19 @@ export const inventionsMap: LayerDef = {
     const size = inventionSize(rc.webZoom);
     const crowd = crowdOf<Invention>(inst, INVENTIONS_APART);
     for (const d of inventionDots(rc, inst)) {
-      crowd.name(rc, d, { text: tx2(d.it.name), sub: when(d.it), priority: 600, size: 10.5, weight: 700, color: rc.theme.label, halo: rc.theme.labelHalo }, size * 0.8);
+      crowd.name(rc, d, { text: tx2(d.it.name), sub: when(d.it), priority: newThen(d.it) ? 700 : 600, size: 10.5, weight: 700, color: rc.theme.label, halo: rc.theme.labelHalo }, size * 0.8);
     }
   },
   legend(inst) {
-    const n = shownInventions(inst).length;
-    const used = [...new Set(shownInventions(inst).map((it) => it.cat))].map((c) => invCats.get(c)).filter((c): c is Cat => !!c);
+    const shown = shownInventions(inst), n = shown.length, y = thenYear();
+    const used = [...new Set(shown.map((it) => it.cat))].map((c) => invCats.get(c)).filter((c): c is Cat => !!c);
+    const fresh = y == null ? 0 : shown.filter(newThen).length;
     return {
-      kind: 'categories', title: L('{0} inventions', '{0} inventos', n),
-      items: used.map((c) => ({ color: c.color, label: tx2(c.name), icon: c.icon, shape: 'emoji' as const })),
+      kind: 'categories', title: y == null ? L('{0} inventions', '{0} inventos', n) : L('{0} inventions made by {1}', '{0} inventos hechos hasta {1}', n, dateText(y)),
+      items: [
+        ...(fresh ? [{ color: NEW_RING, label: L('Ringed: new at the time ({0})', 'Con anillo: nuevos en ese momento ({0})', fresh), shape: 'dot' as const }] : []),
+        ...used.map((c) => ({ color: c.color, label: tx2(c.name), icon: c.icon, shape: 'emoji' as const })),
+      ],
       note: L('Where each was made or first shown. Tap one for its card and its story.', 'Dónde se hizo o se mostró cada uno. Toca uno para ver su ficha y su historia.'),
     };
   },

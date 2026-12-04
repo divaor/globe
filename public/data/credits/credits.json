@@ -580,6 +580,65 @@
           },
           "licence": "Free to use with citation",
           "url": "https://doi.org/10.3354/cr021001"
+        },
+        {
+          "id": "noaa-paleoclimatology",
+          "name": "World Data Service for Paleoclimatology",
+          "by": "NOAA NCEI; ice cores (Bereiter et al. 2015, EPICA Dome C), Temp12k (Kaufman et al. 2020), Spratt and Lisiecki (2016)",
+          "what": {
+            "en": "The air’s carbon dioxide, the planet’s temperature and the sea level of the last 800,000 years, for the Time machine.",
+            "es": "El dióxido de carbono del aire, la temperatura del planeta y el nivel del mar de los últimos 800 000 años, para la Máquina del tiempo.",
+            "pt": "O dióxido de carbono do ar, a temperatura do planeta e o nível do mar dos últimos 800.000 anos, para a Máquina do tempo.",
+            "fr": "Le dioxyde de carbone de l’air, la température de la planète et le niveau de la mer des 800 000 dernières années, pour la machine à remonter le temps.",
+            "de": "Das Kohlendioxid der Luft, die Temperatur des Planeten und der Meeresspiegel der letzten 800.000 Jahre, für die Zeitmaschine."
+          },
+          "licence": "Public domain",
+          "url": "https://www.ncei.noaa.gov/products/paleoclimatology"
+        },
+        {
+          "id": "hadcrut5",
+          "name": "HadCRUT5",
+          "by": "Met Office Hadley Centre and the Climatic Research Unit, University of East Anglia",
+          "what": {
+            "en": "The world’s temperature year by year since 1850, for the Time machine.",
+            "es": "La temperatura del mundo año por año desde 1850, para la Máquina del tiempo.",
+            "pt": "A temperatura do mundo ano a ano desde 1850, para a Máquina do tempo.",
+            "fr": "La température du monde année après année depuis 1850, pour la machine à remonter le temps.",
+            "de": "Die Temperatur der Welt Jahr für Jahr seit 1850, für die Zeitmaschine."
+          },
+          "licence": "OGL v3.0",
+          "licenceUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+          "url": "https://www.metoffice.gov.uk/hadobs/hadcrut5/"
+        },
+        {
+          "id": "nrcan-deglaciation",
+          "name": "Vegetation History, Glaciated North America",
+          "by": "Natural Resources Canada, after Dyke (2004); contains information licensed under the Open Government Licence – Canada",
+          "what": {
+            "en": "How the ice sheets over North America shrank after the last Ice Age, for the Time machine.",
+            "es": "Cómo se redujeron las capas de hielo de América del Norte después de la última glaciación, para la Máquina del tiempo.",
+            "pt": "Como os mantos de gelo da América do Norte diminuíram depois da última glaciação, para a Máquina do tempo.",
+            "fr": "Comment les calottes glaciaires d’Amérique du Nord ont reculé après la dernière glaciation, pour la machine à remonter le temps.",
+            "de": "Wie die Eisschilde Nordamerikas nach der letzten Eiszeit schrumpften, für die Zeitmaschine."
+          },
+          "licence": "OGL – Canada",
+          "licenceUrl": "https://open.canada.ca/en/open-government-licence-canada",
+          "url": "https://ftp.geogratis.gc.ca/pub/nrcan_rncan/vector/geology/veg-history/"
+        },
+        {
+          "id": "dated-1",
+          "name": "DATED-1: the last Eurasian ice sheets",
+          "by": "Hughes, Gyllencreutz, Lohne, Mangerud and Svendsen (2016), on PANGAEA",
+          "what": {
+            "en": "How the ice sheets over Britain, Ireland and Scandinavia grew and melted in the last Ice Age, for the Time machine.",
+            "es": "Cómo crecieron y se derritieron las capas de hielo de Gran Bretaña, Irlanda y Escandinavia en la última glaciación, para la Máquina del tiempo.",
+            "pt": "Como os mantos de gelo da Grã-Bretanha, da Irlanda e da Escandinávia cresceram e derreteram na última glaciação, para a Máquina do tempo.",
+            "fr": "Comment les glaces de Grande-Bretagne, d’Irlande et de Scandinavie ont grandi puis fondu à la dernière glaciation, pour la machine à remonter le temps.",
+            "de": "Wie die Eisschilde über Britannien, Irland und Skandinavien in der letzten Eiszeit wuchsen und schmolzen, für die Zeitmaschine."
+          },
+          "licence": "CC BY 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "url": "https://doi.org/10.1594/PANGAEA.848117"
         }
       ]
     },

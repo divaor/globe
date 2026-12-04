@@ -36,7 +36,7 @@ const OPTIONAL = ['by', 'licenceUrl'];
 const MAX = 160;
 /** Licences the screen shows, in the short form; those before the break have a licence text to link to. */
 const WITH_TEXT = ['CC0', 'CC BY 4.0', 'CC BY-SA 4.0', 'CC BY-IGO 3.0', 'CC0 and CC BY 4.0', 'Public domain and CC BY-SA 4.0', 'ODbL 1.0',
-  'ODC-By 1.0', 'GPL-3.0', 'MIT', 'ISC', 'BSD 3-Clause', 'OFL 1.1', 'Unicode License v3', 'Each file’s own licence', 'Each photo’s own licence'];
+  'ODC-By 1.0', 'CC BY 3.0', 'OGL v3.0', 'OGL – Canada', 'GPL-3.0', 'MIT', 'ISC', 'BSD 3-Clause', 'OFL 1.1', 'Unicode License v3', 'Each file’s own licence', 'Each photo’s own licence'];
 const LICENCES = [...WITH_TEXT, 'Public domain', 'Free to use', 'Free to use with attribution', 'Free to use with citation', 'Cited as a source'];
 
 // ---- The app.
@@ -130,6 +130,7 @@ const KNOWN = [
   'paleobiology database', 'planck', 'fixsen', 'gough', 'connelly', 'kruijer', 'dauphas', 'wang et al', 'era interim', 'ecmwf',
   'dee', 'gpcp', 'adler', 'huffman', 'ersst', 'huang', 'koppen', 'kottek', 'rubel', 'beck', 'koppen climate lookup', 'cru cl',
   'climatic research unit', 'university of east anglia', 'new et al|new m',
+  'hadcrut|met office', 'temp12k|kaufman', 'epica', 'spratt|lisiecki', 'natural resources canada|nrcan|dyke', 'dated 1|hughes', 'paleoclimatology',
   // Space.
   'solar system treks|trek', 'astrogeology', 'planetary nomenclature', 'iau', 'solar system scope', 'jhuapl', 'carnegie',
   'arizona state university', 'dlr', 'space science institute', 'swri', 'gsfc', 'jpl', 'messenger', 'magellan', 'lro', 'viking',

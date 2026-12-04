@@ -539,6 +539,23 @@ html.mode-time .legend { bottom: calc(232px + var(--safe-b)); }
 .tb-handle::after { content: ''; position: absolute; left: 2px; top: 0; border: 6px solid transparent; border-top: 8px solid var(--accent); }
 .tb-thumb { position: absolute; top: 50%; width: 22px; height: 22px; margin: -11px 0 0 -11px; border-radius: 50%; background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,.45), 0 0 0 4px rgba(63,208,224,.45); cursor: grab; touch-action: none; z-index: 2; }
 .tb-range { display: flex; justify-content: space-between; font-size: var(--fs-xs); color: var(--muted); padding: 0 6px; }
+/* The Time machine (v0.65.0): its date chip leads the bar of chips; its bar sits over the tabs, the chips and the
+   legend above it. A filter that cannot show the date says "today". */
+.tm-chip.on { border-color: var(--accent); }
+.tm-chip.on .fchip-name { color: var(--accent); }
+.fchip-today { font-size: var(--fs-xs); font-weight: 700; color: var(--muted); border: 1px solid var(--line-strong); border-radius: var(--r-xs); padding: 0 4px; margin-left: 2px; text-transform: uppercase; letter-spacing: .03em; }
+.tm-bar .tb-top { gap: 6px; }
+.tm-bar .tb-track { height: 34px; margin-bottom: 18px; }
+.tm-bar .tb-band span { top: 4px; transform: none; font-size: var(--fs-xs); line-height: 1; }
+.tm-bar .tb-step { top: auto; bottom: 4px; width: 2px; height: 8px; margin: 0 0 0 -1px; background: rgba(255,255,255,.8); }
+.tm-input { width: 100%; height: 40px; font-size: var(--fs-md); }
+/* The date's caption may take two lines (on phones it would be cut short on one). */
+.tm-bar .tb-sub { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; line-height: 1.25; }
+html.has-tm .chips { bottom: calc(92px + var(--tm-h, 110px) + var(--safe-b)); }
+html.has-tm .legend { bottom: calc(96px + var(--tm-h, 110px) + 44px + var(--safe-b)); }
+.tm-rows { display: grid; gap: var(--sp-2); }
+.tm-rows .grow { flex: 1; min-width: 0; }
+.tm-since { font-weight: 600; margin: var(--sp-3) 0; }
 .changes .chip { color: var(--text); }
 
 /* ---------- tools */
@@ -701,6 +718,10 @@ html.mode-time.mode-story .zoombar { bottom: calc(var(--wb-h, 200px) + 96px + va
   .tb-list-label, .tb-speed { display: none; }
   html.mode-time .legend { display: none; }
   html.mode-time .zoombar { bottom: calc(232px + var(--safe-b)); }
+  html.has-tm .chips { bottom: calc(84px + var(--tm-h, 110px) + var(--safe-b)); }
+  html.has-tm .legend, html.has-tm .zoombar { bottom: calc(128px + var(--tm-h, 110px) + var(--safe-b)); }
+  .tm-bar .tb-tools .pill .tb-list-label { display: none; }
+  .tm-bar .icon-btn { width: 34px; height: 34px; }
   .card-grid { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 380px) {
