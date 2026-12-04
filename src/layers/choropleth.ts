@@ -1,7 +1,7 @@
 // Helpers that turn "a value per country" into a complete filter (colours, legend, card rows).
 // Most data filters are one call to numericLayer() or categoricalLayer().
 import { categorical, samplePalette } from '../engine/colors';
-import { fmtCompact, fmtNumber, t, tx, L } from '../app/i18n';
+import { fmtCompact, fmtCompactLong, fmtNumber, t, tx, L } from '../app/i18n';
 import { LC } from './context';
 import type { CategoryId, I18nText, LayerDef, Legend, LegendItem, LayerOptionDef, LayerInstance } from './types';
 import { dateText, thenKey, thenYear } from '../then/filters';
@@ -36,6 +36,12 @@ export interface NumericSpec extends Common {
   /** Fixed domain instead of the 2nd–98th percentile. */
   domain?: [number, number];
   label?: I18nText; // label of the value in the country card (default: name)
+  /** The card's label for a value of a past date (default: the label and the date). */
+  thenLabel?: I18nText;
+  /** How a value of a past date reads in the card and the total (an estimate: "about 6.4 million"). */
+  thenFormat?: (v: number) => string;
+  /** The legend says what all the values add up to, with this label ("World: 8.1 billion"). */
+  total?: I18nText;
 }
 
 export interface CategoryInfo { en: string; es: string; color?: string; icon?: string }
@@ -55,6 +61,13 @@ const optKey = (inst: LayerInstance, spec?: Common) => JSON.stringify(inst.optio
 /** A legend's title, with the date when the filter shows a past one. */
 const titleOf = (spec: Common & { label?: I18nText }) => { const y = spec.then ? thenYear() : null; return y == null ? tx(spec.label ?? spec.name) : `${tx(spec.label ?? spec.name)} · ${dateText(y)}`; };
 const noteOf = (spec: Common) => (spec.then && thenYear() != null && spec.thenNote ? tx(spec.thenNote) : spec.note ? tx(spec.note) : undefined);
+
+/** A number to so many significant figures (1,234,567 to 2: 1,200,000). */
+function roundTo(v: number, figures: number): number {
+  if (!v) return v;
+  const k = 10 ** (Math.floor(Math.log10(Math.abs(v))) - figures + 1);
+  return Math.round(v / k) * k;
+}
 
 function quantile(sorted: number[], q: number) {
   if (!sorted.length) return 0;
@@ -90,6 +103,8 @@ export function numericLayer(spec: NumericSpec): LayerDef {
       default: return (v - c.lo) / (c.hi - c.lo);
     }
   };
+  /** The past date the filter shows (null: today, or a filter that shows today at any date). */
+  const past = () => (spec.then ? thenYear() : null);
   const fmt = (v: number) => (spec.format ? spec.format(v) : Math.abs(v) >= 1e5 ? fmtCompact(v) : fmtNumber(v, Math.abs(v) < 10 ? 1 : 0));
   return {
     id: spec.id, category: spec.category, icon: spec.icon, name: spec.name, desc: spec.desc, then: spec.then,
@@ -106,20 +121,31 @@ export function numericLayer(spec: NumericSpec): LayerDef {
       const c = cache(inst);
       const unit = spec.unit ? ` ${tx(spec.unit)}` : '';
       const mid = spec.scale === 'quantile' ? quantile(c.sorted, 0.5) : spec.scale === 'log' ? Math.sqrt(c.lo * c.hi) : (c.lo + c.hi) / 2;
+      // What they add up to (v0.66.0), at a past date as the estimate it is.
+      let total: string | undefined;
+      if (spec.total && c.sorted.length) {
+        const sum = c.sorted.reduce((a, b) => a + b, 0);
+        total = `${tx(spec.total)}: ${past() && spec.thenFormat ? spec.thenFormat(sum) : Math.abs(sum) >= 1e6 ? fmtCompactLong(sum) : fmt(sum)}`;
+      }
       return {
         kind: 'gradient', title: titleOf(spec), stops: spec.palette,
-        min: fmt(c.lo) + unit, max: fmt(c.hi) + unit, mid: fmt(mid), note: noteOf(spec),
+        min: fmt(c.lo) + unit, max: fmt(c.hi) + unit, mid: fmt(mid), note: noteOf(spec), total,
       };
     },
     info(id, inst) {
       const c = cache(inst);
       const v = c.vals[id];
-      return [{ label: tx(spec.label ?? spec.name), value: v === undefined ? t('noData') : fmt(v) + (spec.unit ? ` ${tx(spec.unit)}` : '') }];
+      // At a past date the row says so (v0.66.0): "Population then, within today's borders: about 6.4 million".
+      const y = past();
+      const label = y == null ? tx(spec.label ?? spec.name) : spec.thenLabel ? tx(spec.thenLabel) : `${tx(spec.label ?? spec.name)} · ${dateText(y)}`;
+      return [{ label, value: v === undefined ? t('noData') : y != null && spec.thenFormat ? spec.thenFormat(v) : fmt(v) + (spec.unit ? ` ${tx(spec.unit)}` : '') }];
     },
     valueLabel(id, inst) {
       const c = cache(inst);
-      const v = c.vals[id] ?? (LC.data.meta[id]?.iso ? c.vals[LC.data.meta[id].iso!] : undefined);
+      let v = c.vals[id] ?? (LC.data.meta[id]?.iso ? c.vals[LC.data.meta[id].iso!] : undefined);
       if (v === undefined) return null;
+      // A past date's estimate (thenFormat) to two figures: "85,000", not "85,402".
+      if (spec.thenFormat && past() != null) v = roundTo(v, 2);
       // Short units ride along ("83%", "14 °C"); long ones ("children per woman") are in the legend.
       const u = spec.unit ? tx(spec.unit) : '';
       return u && u.length <= 3 ? `${fmt(v)}${u === '%' ? '' : ' '}${u}` : fmt(v);

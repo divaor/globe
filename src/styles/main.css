@@ -415,6 +415,7 @@ a.cr-lic { color: var(--accent); }
 .lg-emoji, .lg-icon { font-family: "Atlas Scripts", var(--font); }
 .lg-bar { height: 12px; border-radius: var(--r-sm); }
 .lg-ticks { display: flex; justify-content: space-between; font-size: var(--fs-xs); color: var(--muted); margin-top: 4px; gap: 6px; }
+.lg-total { font-size: var(--fs-sm); font-weight: 700; margin: 0 0 6px; }
 .lg-note { font-size: var(--fs-xs); color: var(--muted); margin-top: 6px; line-height: 1.35; }
 .lg-html .lg-row { font-size: var(--fs-sm); margin: 2px 0; }
 
@@ -543,7 +544,15 @@ html.mode-time .legend { bottom: calc(232px + var(--safe-b)); }
    legend above it. A filter that cannot show the date says "today". */
 .tm-chip.on { border-color: var(--accent); }
 .tm-chip.on .fchip-name { color: var(--accent); }
-.fchip-today { font-size: var(--fs-xs); font-weight: 700; color: var(--muted); border: 1px solid var(--line-strong); border-radius: var(--r-xs); padding: 0 4px; margin-left: 2px; text-transform: uppercase; letter-spacing: .03em; }
+.tmark { font-size: var(--fs-xs); font-weight: 700; color: var(--muted); border: 1px solid var(--line-strong); border-radius: var(--r-xs); padding: 0 4px; margin-left: 2px; text-transform: uppercase; letter-spacing: .03em; white-space: nowrap; }
+/* v0.66.0: the same mark says which filters have data for the date (🕰️), in the chips, the Filters list and its stack. */
+.tmark.then { color: var(--accent); border-color: var(--accent); text-transform: none; letter-spacing: 0; }
+.fchip .tmark.then { border: 0; padding: 0; }
+.fcard-name .tmark, .arow-name .tmark { display: inline-block; margin-left: 6px; font-weight: 600; text-transform: none; letter-spacing: 0; vertical-align: 1px; }
+.fcard.then-no { opacity: .62; }
+.fcard.then-no.on { opacity: 1; }
+.then-note { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; justify-content: space-between; margin: 4px 0 12px; padding: 10px 12px; border-radius: var(--r-md); border: 1px solid var(--accent); background: var(--chip); font-size: var(--fs-sm); }
+.then-note p { margin: 0; flex: 1 1 200px; }
 .tm-bar .tb-top { gap: 6px; }
 .tm-bar .tb-track { height: 34px; margin-bottom: 18px; }
 .tm-bar .tb-band span { top: 4px; transform: none; font-size: var(--fs-xs); line-height: 1; }

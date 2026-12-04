@@ -28,7 +28,7 @@ import type { EraPainter } from '../engine/renderer';
 import type { InfoRow, LayerInstance, Legend, LegendAction, LegendItem, RenderCtx } from '../layers/types';
 import { politicalThen } from '../layers/political';
 import type { RasterTexture } from '../engine/gl';
-import { dateText, dateTitle, thenPlace } from './filters';
+import { dateText, dateTitle, dateStatus, thenPlace } from './filters';
 import { lifeThen, LIFE_THEN } from './life';
 export { dateText };
 
@@ -276,6 +276,7 @@ export class TimeMachine {
     }
     const map = this.map();
     if (map) this.time.history.paintLabels(rc, map, { italic: this.age !== 'history' });
+    this.valueLabels(rc);
     const sea = this.sea();
     if (sea != null) for (const [en, es, lon, lat, below] of BRIDGES) {
       if (sea > below) continue;
@@ -284,7 +285,57 @@ export class TimeMachine {
     }
   }
 
+  /**
+   * The top filter that follows the date, its value of the date by each of today's countries (v0.66.0): "6.4M" over
+   * "Mexico" for Population in 1492, just below the point, so a name of the time there (Castille) keeps its place above.
+   * The names of the time win where they meet.
+   */
+  private valueLabels(rc: RenderCtx) {
+    const r = this.app.renderer, set = r.settings.labels;
+    if (!set.values) return;
+    const layer = this.valueLayer();
+    if (!layer) return;
+    const wz = rc.view.webZoom, meta = this.app.data.meta;
+    for (const s of rc.visibleShapes(rc.level.countries)) {
+      const m = meta[s.id];
+      if (!m || wz < m.ml - 0.6) continue;
+      const v = layer.def.valueLabel!(s.id, layer);
+      if (!v) continue;
+      const p = rc.project(m.lx, m.ly);
+      if (!p) continue;
+      rc.labels.add({
+        text: v, x: p[0], y: p[1] + 22, priority: 420 - m.lr * 30, size: Math.max(10, Math.min(14, 12.5 - m.lr * 0.6 + (wz - 3) * 0.8)), weight: 700,
+        color: rc.theme.label, halo: rc.theme.labelHalo, sub: nm(m.sn ?? m.n, m.ses ?? m.es), subSize: 9.5, subColor: rc.theme.labelMuted,
+      });
+    }
+  }
+
+  /** The top filter on that has values of the date to show by country (Population), if any. */
+  private valueLayer(): LayerInstance | undefined {
+    const y = this.app.renderer.whenShown;
+    return [...this.app.layers].reverse().find((l) => l.ready && !l.def.hidden && l.def.id !== 'political' && l.def.valueLabel && dateStatus(l.def, y) === 'then');
+  }
+
   // ---- Taps: what a place was then ------------------------------------------------------------------------------------
+
+  /**
+   * What the filters on say about today's country under the tap (v0.66.0): those that follow the date, their values of
+   * the date ("People then, within today's borders: about 6.4 million"); those that show today, theirs, marked so.
+   */
+  private filterRows(lon: number, lat: number): InfoRow[] {
+    const id = this.app.renderer.countryAt(lon, lat);
+    if (!id) return [];
+    const y = this.app.renderer.whenShown, rows: InfoRow[] = [];
+    for (const inst of [...this.app.layers].reverse()) {
+      if (!inst.ready || inst.def.hidden || !inst.def.info || inst.def.id === 'political') continue;
+      const st = dateStatus(inst.def, y);
+      if (st !== 'then' && st !== 'today') continue;
+      for (const row of inst.def.info(id, inst, this.app.lang) ?? []) {
+        rows.push({ ...row, icon: row.icon ?? inst.def.icon, label: st === 'today' ? L('{0} (today)', '{0} (hoy)', row.label) : row.label });
+      }
+    }
+    return rows;
+  }
 
   private todayRow(lon: number, lat: number): InfoRow[] {
     const id = this.app.renderer.countryAt(lon, lat);
@@ -300,7 +351,11 @@ export class TimeMachine {
     const hit = map ? this.time.history.polityAt(map, g[0], g[1]) : null;
     if (!hit) return null;
     const today = this.todayRow(g[0], g[1])[0];
-    return { title: this.time.history.polityName(hit), sub: today ? `${today.label}: ${today.value}` : undefined };
+    // The top filter's value of the date for today's country under the pointer (v0.66.0).
+    const layer = this.valueLayer(), id = layer ? this.app.renderer.countryAt(g[0], g[1]) : null;
+    const v = layer && id ? layer.def.valueLabel!(id, layer) : null;
+    const sub = [today ? `${today.label}: ${today.value}` : '', v ? `${layer!.def.icon} ${v}` : ''].filter(Boolean).join(' · ');
+    return { title: this.time.history.polityName(hit), sub: sub || undefined };
   }
 
   private tap(x: number, y: number, lon: number, lat: number): boolean {
@@ -314,12 +369,12 @@ export class TimeMachine {
       const deep = this.time.deep;
       const rows = deep.placeRows(lon, lat, this.ma);
       const none = this.ma <= PALEO_MAX_MA ? L('Sea', 'Mar') : L('No one knows where the land was this long ago', 'Nadie sabe dónde estaba la tierra hace tanto tiempo');
-      card('🌋', dateText(when), deep.captionOfMa(this.ma), rows ?? [{ icon: '🌊', label: L('Then', 'Entonces'), value: none }]);
+      card('🌋', dateTitle(when), deep.captionOfMa(this.ma), rows ?? [{ icon: '🌊', label: L('Then', 'Entonces'), value: none }]);
       return true;
     }
     const map = this.map();
     const hit = map ? this.time.history.polityAt(map, lon, lat) : null;
-    const today = this.todayRow(lon, lat);
+    const today = [...this.todayRow(lon, lat), ...this.filterRows(lon, lat)];
     const mapY = this.mapYear();
     if (hit && this.age === 'history') {
       this.time.history.showPolity(hit, L('Borders as of {0}', 'Fronteras de {0}', this.time.history.mapLabel(mapY!)), today);
@@ -337,7 +392,7 @@ export class TimeMachine {
     }
     if (sea != null && Math.abs(sea) >= 1) rows.push({ icon: '📏', label: L('Sea level', 'Nivel del mar'), value: L('{0} m against today', '{0} m respecto de hoy', `${sea > 0 ? '+' : '−'}${fmtNumber(Math.abs(sea))}`) });
     if (!rows.length && !today.length) return false;
-    card('🕰️', dateText(when), L('This place, then', 'Este lugar, entonces'), [...rows, ...today]);
+    card('🕰️', dateTitle(when), L('This place, then', 'Este lugar, entonces'), [...rows, ...today]);
     return true;
   }
 

@@ -48,7 +48,8 @@ interface LegendBase { title?: string; note?: string; actions?: LegendAction[]; 
 
 export type Legend = LegendBase & (
   | { kind: 'categories'; items: LegendItem[] }
-  | { kind: 'gradient'; stops: string[]; min: string; max: string; mid?: string }
+  /** `total`: the sum, in words, above the bar ("World: 8.1 billion"). */
+  | { kind: 'gradient'; stops: string[]; min: string; max: string; mid?: string; total?: string }
   | { kind: 'html'; html: string }
   /**
    * Two filters at once: a 3 × 3 grid, filter A across (low to high) and filter B up. `cells[a + 3 * b]`

@@ -1,6 +1,6 @@
 {
  "about": "The app's texts, by their English (scripts/i18n/extract.mjs). A language file, public/data/i18n/<lang>.json, maps each \"en\" (or \"key\", for a text with a context: the same English with another meaning) to its translation; \"es\" is the Spanish, for reference.",
- "count": 5919,
+ "count": 5928,
  "messages": [
   {
    "en": " (below sea level)",
@@ -84,7 +84,7 @@
    "es": "+{0} más",
    "where": [
     "src/addons/filters.ts:512",
-    "src/layers/choropleth.ts:184",
+    "src/layers/choropleth.ts:210",
     "src/legacy/legacy.ts:534"
    ]
   },
@@ -246,7 +246,7 @@
    "en": "1066, 500 BC, 21,000 years ago, 66 Ma…",
    "es": "1066, 500 a. C., hace 21 000 años, 66 Ma…",
    "where": [
-    "src/then/machine.ts:500"
+    "src/then/machine.ts:555"
    ]
   },
   {
@@ -1467,7 +1467,7 @@
    "en": "A state or people of the time",
    "es": "Un estado o pueblo de la época",
    "where": [
-    "src/then/machine.ts:533"
+    "src/then/machine.ts:588"
    ]
   },
   {
@@ -1721,7 +1721,7 @@
    "es": "{0} d. C.",
    "where": [
     "src/layers/packs/heritage.ts:392",
-    "src/then/filters.ts:13"
+    "src/then/filters.ts:14"
    ]
   },
   {
@@ -1932,7 +1932,7 @@
    "en": "About today's",
    "es": "Casi como hoy",
    "where": [
-    "src/then/machine.ts:601"
+    "src/then/machine.ts:656"
    ]
   },
   {
@@ -2140,7 +2140,7 @@
     "src/addons/panel.ts:68",
     "src/features.ts:259",
     "src/features.ts:260",
-    "src/ui/filters.ts:18"
+    "src/ui/filters.ts:19"
    ]
   },
   {
@@ -4083,7 +4083,7 @@
    "es": "Temperatura media",
    "where": [
     "src/deeptime/deeptime.ts:670",
-    "src/then/machine.ts:614"
+    "src/then/machine.ts:669"
    ]
   },
   {
@@ -4215,10 +4215,10 @@
    "en": "Back to today",
    "es": "Volver a hoy",
    "where": [
-    "src/then/machine.ts:354",
-    "src/then/machine.ts:354",
-    "src/then/machine.ts:402",
-    "src/then/machine.ts:402"
+    "src/then/machine.ts:409",
+    "src/then/machine.ts:409",
+    "src/then/machine.ts:457",
+    "src/then/machine.ts:457"
    ]
   },
   {
@@ -4978,9 +4978,9 @@
    "en": "Borders as of {0}",
    "es": "Fronteras de {0}",
    "where": [
-    "src/then/machine.ts:325",
-    "src/then/machine.ts:530",
-    "src/then/machine.ts:565"
+    "src/then/machine.ts:380",
+    "src/then/machine.ts:585",
+    "src/then/machine.ts:620"
    ]
   },
   {
@@ -5577,8 +5577,8 @@
    "en": "CO₂ in the air",
    "es": "CO₂ en el aire",
    "where": [
-    "src/then/machine.ts:599",
-    "src/then/machine.ts:613"
+    "src/then/machine.ts:654",
+    "src/then/machine.ts:668"
    ]
   },
   {
@@ -5592,7 +5592,7 @@
    "en": "CO₂ {0} ppm",
    "es": "CO₂ {0} ppm",
    "where": [
-    "src/then/machine.ts:624"
+    "src/then/machine.ts:679"
    ]
   },
   {
@@ -8442,7 +8442,7 @@
    "en": "Drag back in time, or step through the important dates",
    "es": "Arrastra hacia el pasado o recorre las fechas importantes",
    "where": [
-    "src/then/machine.ts:558"
+    "src/then/machine.ts:613"
    ]
   },
   {
@@ -8526,7 +8526,7 @@
    "en": "Dry land, under the sea today ({0} m deep)",
    "es": "Tierra firme, hoy bajo el mar ({0} m de profundidad)",
    "where": [
-    "src/then/machine.ts:335"
+    "src/then/machine.ts:390"
    ]
   },
   {
@@ -8734,8 +8734,8 @@
    "en": "Earlier stop",
    "es": "Parada anterior",
    "where": [
-    "src/then/machine.ts:387",
-    "src/then/machine.ts:387"
+    "src/then/machine.ts:442",
+    "src/then/machine.ts:442"
    ]
   },
   {
@@ -12421,8 +12421,8 @@
    "en": "Hide the bar (the date stays)",
    "es": "Ocultar la barra (la fecha se mantiene)",
    "where": [
-    "src/then/machine.ts:400",
-    "src/then/machine.ts:400"
+    "src/then/machine.ts:455",
+    "src/then/machine.ts:455"
    ]
   },
   {
@@ -13095,15 +13095,15 @@
    "en": "Ice sheet",
    "es": "Capa de hielo",
    "where": [
-    "src/then/machine.ts:535",
-    "src/then/machine.ts:540"
+    "src/then/machine.ts:590",
+    "src/then/machine.ts:595"
    ]
   },
   {
    "en": "Ice sheets",
    "es": "Capas de hielo",
    "where": [
-    "src/then/machine.ts:602"
+    "src/then/machine.ts:657"
    ]
   },
   {
@@ -15241,7 +15241,7 @@
    "en": "Land",
    "es": "Tierra",
    "where": [
-    "src/then/machine.ts:541"
+    "src/then/machine.ts:596"
    ]
   },
   {
@@ -15312,7 +15312,7 @@
    "en": "Lands of other humans",
    "es": "Tierras de otros humanos",
    "where": [
-    "src/then/machine.ts:542"
+    "src/then/machine.ts:597"
    ]
   },
   {
@@ -15483,8 +15483,8 @@
    "en": "Later stop",
    "es": "Parada siguiente",
    "where": [
-    "src/then/machine.ts:388",
-    "src/then/machine.ts:388"
+    "src/then/machine.ts:443",
+    "src/then/machine.ts:443"
    ]
   },
   {
@@ -15689,7 +15689,7 @@
    "en": "Length of a day",
    "es": "Duración de un día",
    "where": [
-    "src/then/machine.ts:616"
+    "src/then/machine.ts:671"
    ]
   },
   {
@@ -19358,7 +19358,7 @@
    "en": "No one knows where the land was this long ago",
    "es": "Nadie sabe dónde estaba la tierra hace tanto tiempo",
    "where": [
-    "src/then/machine.ts:316"
+    "src/then/machine.ts:371"
    ]
   },
   {
@@ -19471,7 +19471,7 @@
    "en": "No state or people on the map",
    "es": "Sin estado ni pueblo en el mapa",
    "where": [
-    "src/then/machine.ts:534"
+    "src/then/machine.ts:589"
    ]
   },
   {
@@ -20909,6 +20909,13 @@
    ]
   },
   {
+   "en": "Only these",
+   "es": "Solo estos",
+   "where": [
+    "src/ui/filters.ts:98"
+   ]
+  },
+  {
    "en": "Only with a big telescope",
    "es": "Solo con un telescopio grande",
    "where": [
@@ -20954,7 +20961,7 @@
    "en": "Open Deep time here",
    "es": "Abrir el tiempo profundo aquí",
    "where": [
-    "src/then/machine.ts:641"
+    "src/then/machine.ts:696"
    ]
   },
   {
@@ -21386,7 +21393,7 @@
    "en": "Oxygen in the air",
    "es": "Oxígeno en el aire",
    "where": [
-    "src/then/machine.ts:612"
+    "src/then/machine.ts:667"
    ]
   },
   {
@@ -21729,7 +21736,7 @@
     "src/learn/learn.ts:2748",
     "src/master/master.ts:918",
     "src/space/around.ts:1261",
-    "src/then/machine.ts:582"
+    "src/then/machine.ts:637"
    ]
   },
   {
@@ -21787,14 +21794,14 @@
    "en": "People in the world",
    "es": "Personas en el mundo",
    "where": [
-    "src/then/machine.ts:598"
+    "src/then/machine.ts:653"
    ]
   },
   {
    "en": "People living then within each of today’s borders. Before 1800 these are a model’s estimates (HYDE), not counts.",
    "es": "La gente que vivía entonces dentro de las fronteras de cada país de hoy. Antes de 1800 son estimaciones de un modelo (HYDE), no censos.",
    "where": [
-    "src/then/population.ts:25"
+    "src/then/population.ts:32"
    ]
   },
   {
@@ -21803,6 +21810,13 @@
    "where": [
     "src/layers/packs/climate.ts:149",
     "src/tools/tools.ts:159"
+   ]
+  },
+  {
+   "en": "People then, within today’s borders",
+   "es": "Población de entonces, dentro de las fronteras de hoy",
+   "where": [
+    "src/then/population.ts:35"
    ]
   },
   {
@@ -22563,8 +22577,8 @@
    "en": "Play through the stops",
    "es": "Recorrer las paradas",
    "where": [
-    "src/then/machine.ts:389",
-    "src/then/machine.ts:582"
+    "src/then/machine.ts:444",
+    "src/then/machine.ts:637"
    ]
   },
   {
@@ -24483,15 +24497,15 @@
    "en": "Sea",
    "es": "Mar",
    "where": [
-    "src/then/machine.ts:316",
-    "src/then/machine.ts:336"
+    "src/then/machine.ts:371",
+    "src/then/machine.ts:391"
    ]
   },
   {
    "en": "Sea as today",
    "es": "Mar como hoy",
    "where": [
-    "src/then/machine.ts:567"
+    "src/then/machine.ts:622"
    ]
   },
   {
@@ -24536,15 +24550,15 @@
    "where": [
     "src/deeptime/deeptime.ts:677",
     "src/layers/packs/ocean.ts:165",
-    "src/then/machine.ts:338"
+    "src/then/machine.ts:393"
    ]
   },
   {
    "en": "Sea level against today",
    "es": "Nivel del mar respecto de hoy",
    "where": [
-    "src/then/machine.ts:601",
-    "src/then/machine.ts:615"
+    "src/then/machine.ts:656",
+    "src/then/machine.ts:670"
    ]
   },
   {
@@ -24580,14 +24594,14 @@
    "en": "Sea {0} m higher",
    "es": "Mar {0} m más alto",
    "where": [
-    "src/then/machine.ts:567"
+    "src/then/machine.ts:622"
    ]
   },
   {
    "en": "Sea {0} m lower",
    "es": "Mar {0} m más bajo",
    "where": [
-    "src/then/machine.ts:567"
+    "src/then/machine.ts:622"
    ]
   },
   {
@@ -24984,7 +24998,7 @@
    "en": "Set a date on the bar to see the world then.",
    "es": "Elige una fecha en la barra para ver el mundo de entonces.",
    "where": [
-    "src/then/machine.ts:627"
+    "src/then/machine.ts:682"
    ]
   },
   {
@@ -25045,7 +25059,7 @@
    "where": [
     "src/ui/shell.ts:201",
     "src/ui/shell.ts:201",
-    "src/ui/shell.ts:325"
+    "src/ui/shell.ts:324"
    ]
   },
   {
@@ -25434,6 +25448,13 @@
    ]
   },
   {
+   "en": "Shows {0}: {1}",
+   "es": "Muestra {0}: {1}",
+   "where": [
+    "src/ui/filters.ts:38"
+   ]
+  },
+  {
    "en": "Shrank",
    "es": "Se reducen",
    "where": [
@@ -25586,7 +25607,7 @@
    "en": "Since then:",
    "es": "Desde entonces:",
    "where": [
-    "src/then/machine.ts:631"
+    "src/then/machine.ts:686"
    ]
   },
   {
@@ -26057,7 +26078,7 @@
    "en": "Sources: Our World in Data (HYDE, Gapminder, UN), NOAA ice cores and Mauna Loa, HadCRUT5, Kaufman et al. 2020, Spratt and Lisiecki 2016.",
    "es": "Fuentes: Our World in Data (HYDE, Gapminder, ONU), núcleos de hielo y Mauna Loa de la NOAA, HadCRUT5, Kaufman et al. 2020, Spratt y Lisiecki 2016.",
    "where": [
-    "src/then/machine.ts:646"
+    "src/then/machine.ts:701"
    ]
   },
   {
@@ -26498,7 +26519,7 @@
    "en": "State or province",
    "es": "Estado o provincia",
    "where": [
-    "src/ui/shell.ts:488"
+    "src/ui/shell.ts:487"
    ]
   },
   {
@@ -27138,14 +27159,14 @@
    "en": "Tap a place for what it was like then.",
    "es": "Toca un lugar para ver cómo era entonces.",
    "where": [
-    "src/then/machine.ts:546"
+    "src/then/machine.ts:601"
    ]
   },
   {
    "en": "Tap a place for who held it. Old borders are approximate.",
    "es": "Toca un lugar para ver quién lo tenía. Las fronteras antiguas son aproximadas.",
    "where": [
-    "src/then/machine.ts:531"
+    "src/then/machine.ts:586"
    ]
   },
   {
@@ -27639,7 +27660,7 @@
    "en": "Temperature against 1850–1900",
    "es": "Temperatura respecto de 1850–1900",
    "where": [
-    "src/then/machine.ts:600"
+    "src/then/machine.ts:655"
    ]
   },
   {
@@ -27745,7 +27766,7 @@
    "en": "That is not a date I can read. Try 1066, 500 BC, 21,000 years ago or 66 Ma.",
    "es": "No entiendo esa fecha. Prueba con 1066, 500 a. C., hace 21 000 años o 66 Ma.",
    "where": [
-    "src/then/machine.ts:507"
+    "src/then/machine.ts:562"
    ]
   },
   {
@@ -29946,7 +29967,7 @@
    "en": "The continents where they were then, with their seas. Tap the land for what lived there; Deep time tells the whole story.",
    "es": "Los continentes donde estaban entonces, con sus mares. Toca la tierra para ver qué vivía allí; Tiempo profundo cuenta toda la historia.",
    "where": [
-    "src/then/machine.ts:526"
+    "src/then/machine.ts:581"
    ]
   },
   {
@@ -31192,6 +31213,20 @@
    ]
   },
   {
+   "en": "The others have nothing this far back.",
+   "es": "Los demás no tienen nada de una fecha tan lejana.",
+   "where": [
+    "src/ui/filters.ts:102"
+   ]
+  },
+  {
+   "en": "The others show today.",
+   "es": "Los demás muestran el presente.",
+   "where": [
+    "src/ui/filters.ts:102"
+   ]
+  },
+  {
    "en": "The oud reaches Córdoba",
    "es": "El laúd árabe llega a Córdoba",
    "where": [
@@ -31209,7 +31244,7 @@
    "en": "The people living then in each of today’s countries",
    "es": "La gente que vivía entonces en cada país de hoy",
    "where": [
-    "src/then/population.ts:24"
+    "src/then/population.ts:31"
    ]
   },
   {
@@ -31449,7 +31484,7 @@
    "en": "The sea was {0} m lower: the land past the dashed line was dry.",
    "es": "El mar estaba {0} m más bajo: la tierra más allá de la línea discontinua estaba seca.",
    "where": [
-    "src/then/machine.ts:545"
+    "src/then/machine.ts:600"
    ]
   },
   {
@@ -32001,15 +32036,15 @@
    "en": "The world then",
    "es": "El mundo entonces",
    "where": [
-    "src/then/machine.ts:396",
-    "src/then/machine.ts:396"
+    "src/then/machine.ts:451",
+    "src/then/machine.ts:451"
    ]
   },
   {
    "en": "The world today",
    "es": "El mundo hoy",
    "where": [
-    "src/then/machine.ts:647"
+    "src/then/machine.ts:702"
    ]
   },
   {
@@ -32023,7 +32058,7 @@
    "en": "The world: {0}",
    "es": "El mundo: {0}",
    "where": [
-    "src/then/machine.ts:647"
+    "src/then/machine.ts:702"
    ]
   },
   {
@@ -32149,10 +32184,10 @@
    "en": "Then",
    "es": "Entonces",
    "where": [
-    "src/then/machine.ts:317",
-    "src/then/machine.ts:332",
-    "src/then/machine.ts:335",
-    "src/then/machine.ts:336"
+    "src/then/machine.ts:372",
+    "src/then/machine.ts:387",
+    "src/then/machine.ts:390",
+    "src/then/machine.ts:391"
    ]
   },
   {
@@ -32358,14 +32393,14 @@
    "en": "This filter has nothing this far back",
    "es": "Este filtro no tiene nada de una fecha tan lejana",
    "where": [
-    "src/ui/shell.ts:257"
+    "src/ui/filters.ts:42"
    ]
   },
   {
    "en": "This filter shows today, not the date",
    "es": "Este filtro muestra el presente, no la fecha",
    "where": [
-    "src/ui/shell.ts:256"
+    "src/ui/filters.ts:40"
    ]
   },
   {
@@ -32482,7 +32517,7 @@
    "en": "This place, then",
    "es": "Este lugar, entonces",
    "where": [
-    "src/then/machine.ts:340"
+    "src/then/machine.ts:395"
    ]
   },
   {
@@ -32752,15 +32787,15 @@
    "en": "Time machine",
    "es": "Máquina del tiempo",
    "where": [
-    "src/then/machine.ts:405",
-    "src/then/machine.ts:418"
+    "src/then/machine.ts:460",
+    "src/then/machine.ts:473"
    ]
   },
   {
    "en": "Time machine: the whole Earth at a date",
    "es": "Máquina del tiempo: toda la Tierra en una fecha",
    "where": [
-    "src/then/machine.ts:349"
+    "src/then/machine.ts:404"
    ]
   },
   {
@@ -32983,7 +33018,7 @@
    "en": "Today's coast",
    "es": "La costa de hoy",
    "where": [
-    "src/then/machine.ts:543"
+    "src/then/machine.ts:598"
    ]
   },
   {
@@ -33678,9 +33713,9 @@
    "en": "Type a date",
    "es": "Escribir una fecha",
    "where": [
-    "src/then/machine.ts:398",
-    "src/then/machine.ts:398",
-    "src/then/machine.ts:500"
+    "src/then/machine.ts:453",
+    "src/then/machine.ts:453",
+    "src/then/machine.ts:555"
    ]
   },
   {
@@ -33937,7 +33972,7 @@
    "en": "Under the ice sheet",
    "es": "Bajo la capa de hielo",
    "where": [
-    "src/then/machine.ts:332"
+    "src/then/machine.ts:387"
    ]
   },
   {
@@ -34648,7 +34683,7 @@
    "en": "Watch the borders change from here",
    "es": "Ver cambiar las fronteras desde aquí",
    "where": [
-    "src/then/machine.ts:636"
+    "src/then/machine.ts:691"
    ]
   },
   {
@@ -34931,7 +34966,7 @@
    "where": [
     "src/deeptime/deeptime.ts:365",
     "src/deeptime/deeptime.ts:1067",
-    "src/then/machine.ts:553"
+    "src/then/machine.ts:608"
    ]
   },
   {
@@ -36527,7 +36562,7 @@
    "en": "Who lived here",
    "es": "Quién vivía aquí",
    "where": [
-    "src/then/machine.ts:329"
+    "src/then/machine.ts:384"
    ]
   },
   {
@@ -37011,7 +37046,8 @@
    "where": [
     "src/learn/learn.ts:448",
     "src/master/master.ts:72",
-    "src/play/hop.ts:32"
+    "src/play/hop.ts:32",
+    "src/then/population.ts:37"
    ]
   },
   {
@@ -37789,6 +37825,15 @@
    ]
   },
   {
+   "ctx": "a number",
+   "key": "a number\u0004about {0}",
+   "en": "about {0}",
+   "es": "unos {0}",
+   "where": [
+    "src/then/population.ts:25"
+   ]
+  },
+  {
    "ctx": "a plant",
    "key": "a plant\u0004Best places to see it",
    "en": "Best places to see it",
@@ -37944,7 +37989,7 @@
    "en": "add",
    "es": "agregar",
    "where": [
-    "src/ui/filters.ts:103"
+    "src/ui/filters.ts:138"
    ]
   },
   {
@@ -38649,6 +38694,13 @@
    ]
   },
   {
+   "en": "from {0}",
+   "es": "desde {0}",
+   "where": [
+    "src/ui/filters.ts:43"
+   ]
+  },
+  {
    "en": "gardens",
    "es": "jardines",
    "where": [
@@ -38718,7 +38770,7 @@
    "en": "{0} billion years ago",
    "es": "hace {0} mil millones de años",
    "where": [
-    "src/then/filters.ts:17"
+    "src/then/filters.ts:18"
    ]
   },
   {
@@ -38727,7 +38779,7 @@
    "en": "{0} million years ago",
    "es": "hace {0} millones de años",
    "where": [
-    "src/then/filters.ts:16"
+    "src/then/filters.ts:17"
    ]
   },
   {
@@ -39239,7 +39291,7 @@
    "en": "not yet",
    "es": "aún no",
    "where": [
-    "src/ui/shell.ts:257"
+    "src/ui/filters.ts:43"
    ]
   },
   {
@@ -40017,7 +40069,7 @@
     "src/app/i18n.ts:230",
     "src/deeptime/deeptime.ts:341",
     "src/master/master.ts:966",
-    "src/ui/shell.ts:256"
+    "src/ui/filters.ts:40"
    ]
   },
   {
@@ -40248,7 +40300,7 @@
    "en": "your data csv",
    "es": "tus datos csv",
    "where": [
-    "src/ui/filters.ts:103"
+    "src/ui/filters.ts:138"
    ]
   },
   {
@@ -40359,11 +40411,18 @@
    ]
   },
   {
+   "en": "{0, plural, one {# filter has} other {# filters have}} data for {1} (🕰️).",
+   "es": "{0, plural, one {# filtro tiene} other {# filtros tienen}} datos de {1} (🕰️).",
+   "where": [
+    "src/ui/filters.ts:101"
+   ]
+  },
+  {
    "en": "{0, plural, one {# filter} other {# filters}}",
    "es": "{0, plural, one {# filtro} other {# filtros}}",
    "where": [
     "src/addons/panel.ts:24",
-    "src/ui/filters.ts:95"
+    "src/ui/filters.ts:130"
    ]
   },
   {
@@ -40528,6 +40587,13 @@
    "es": "{0} (mejor en {1})",
    "where": [
     "src/green/cards.ts:167"
+   ]
+  },
+  {
+   "en": "{0} (today)",
+   "es": "{0} (hoy)",
+   "where": [
+    "src/then/machine.ts:334"
    ]
   },
   {
@@ -40702,7 +40768,7 @@
    "en": "{0} billion",
    "es": "{0} mil millones",
    "where": [
-    "src/then/machine.ts:598"
+    "src/then/machine.ts:653"
    ]
   },
   {
@@ -41221,7 +41287,7 @@
    "en": "{0} m against today",
    "es": "{0} m respecto de hoy",
    "where": [
-    "src/then/machine.ts:338"
+    "src/then/machine.ts:393"
    ]
   },
   {
@@ -41277,7 +41343,7 @@
    "en": "{0} million",
    "es": "{0} millones",
    "where": [
-    "src/then/machine.ts:598"
+    "src/then/machine.ts:653"
    ]
   },
   {
@@ -41548,7 +41614,7 @@
    "en": "{0} polities as of {1}",
    "es": "{0} entidades políticas en {1}",
    "where": [
-    "src/then/machine.ts:606"
+    "src/then/machine.ts:661"
    ]
   },
   {
@@ -41697,7 +41763,7 @@
    "en": "{0} times as many people",
    "es": "{0} veces más personas",
    "where": [
-    "src/then/machine.ts:623"
+    "src/then/machine.ts:678"
    ]
   },
   {
@@ -41845,7 +41911,7 @@
     "src/layers/packs/heritage.ts:390",
     "src/sky/galaxy.ts:353",
     "src/sky/galaxy.ts:361",
-    "src/then/filters.ts:15"
+    "src/then/filters.ts:16"
    ]
   },
   {
@@ -41859,14 +41925,14 @@
    "en": "{0} °C cooler",
    "es": "{0} °C más frío",
    "where": [
-    "src/then/machine.ts:625"
+    "src/then/machine.ts:680"
    ]
   },
   {
    "en": "{0} °C warmer",
    "es": "{0} °C más cálido",
    "where": [
-    "src/then/machine.ts:625"
+    "src/then/machine.ts:680"
    ]
   },
   {

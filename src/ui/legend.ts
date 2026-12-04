@@ -215,6 +215,7 @@ export class LegendCard {
   private renderLegend(lg: Legend, layerId: string, inst: LayerInstance): HTMLElement {
     if (lg.kind === 'gradient') {
       return h('div', { class: 'lg-grad' },
+        lg.total ? h('div', { class: 'lg-total' }, lg.total) : null,
         h('div', { class: 'lg-bar', style: { background: `linear-gradient(90deg, ${lg.stops.join(',')})` } }),
         h('div', { class: 'lg-ticks' }, h('span', null, lg.min), lg.mid ? h('span', null, lg.mid) : null, h('span', null, lg.max)));
     }

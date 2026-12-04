@@ -3,7 +3,8 @@
 // (negative BC, fractions in the deep past; then/when.ts). These helpers keep every filter saying it the same way.
 import { L, Lc, fmtNumber } from '../app/i18n';
 import { LC } from '../layers/context';
-import { partsOf, bucketOf, agoOf, thisYear } from './when';
+import { partsOf, bucketOf, agoOf, thisYear, ageOf } from './when';
+import type { LayerDef } from '../layers/types';
 
 /** A date in words: "Today", "1492", "500 BC", "21,000 years ago", "66 million years ago". */
 export function dateText(y: number | null): string {
@@ -30,6 +31,19 @@ export function dateTitle(y: number | null): string {
  * Time machine fills this in (then/machine.ts).
  */
 export const thenPlace: { at: (lon: number, lat: number) => [number, number] | null } = { at: (lon, lat) => [lon, lat] };
+
+/**
+ * What a filter shows at the date the map shows (v0.66.0), for the marks in the Filters panel and the chips: its data
+ * of the date ('then'), today's ('today'), or nothing, because its data starts later ('early') or because before the
+ * ice ages a filter that knows no dates is not drawn ('none'). Null today, and for tools (Compare two filters).
+ */
+export type DateStatus = 'then' | 'today' | 'early' | 'none';
+export function dateStatus(def: Pick<LayerDef, 'then' | 'id' | 'featured'>, y: number | null = LC.when()): DateStatus | null {
+  // A tool that works with the other filters (Compare two filters) shows what they show.
+  if (y == null || def.featured) return null;
+  if (def.then) return def.then.from != null && y < def.then.from ? 'early' : 'then';
+  return ageOf(y) === 'deep' ? 'none' : 'today';
+}
 
 /** The date the map shows (null: today). */
 export const thenYear = (): number | null => LC.when();
