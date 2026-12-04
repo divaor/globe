@@ -1,6 +1,6 @@
 {
  "about": "The app's texts, by their English (scripts/i18n/extract.mjs). A language file, public/data/i18n/<lang>.json, maps each \"en\" (or \"key\", for a text with a context: the same English with another meaning) to its translation; \"es\" is the Spanish, for reference.",
- "count": 5928,
+ "count": 5997,
  "messages": [
   {
    "en": " (below sea level)",
@@ -246,7 +246,7 @@
    "en": "1066, 500 BC, 21,000 years ago, 66 Ma…",
    "es": "1066, 500 a. C., hace 21 000 años, 66 Ma…",
    "where": [
-    "src/then/machine.ts:555"
+    "src/then/machine.ts:596"
    ]
   },
   {
@@ -721,7 +721,7 @@
    "en": "A city’s year of weather: pin where it is.",
    "es": "El clima de una ciudad a lo largo del año: ponle un pin.",
    "where": [
-    "src/play/menu.ts:34"
+    "src/play/menu.ts:35"
    ]
   },
   {
@@ -805,7 +805,7 @@
    "en": "A country filled",
    "es": "Un país coloreado",
    "where": [
-    "src/learn/progress.ts:196"
+    "src/learn/progress.ts:198"
    ]
   },
   {
@@ -1101,7 +1101,7 @@
    "en": "A legacy from 20 different civilizations",
    "es": "Un legado de 20 civilizaciones distintas",
    "where": [
-    "src/learn/progress.ts:140"
+    "src/learn/progress.ts:142"
    ]
   },
   {
@@ -1115,7 +1115,7 @@
    "en": "A life’s places, one by one: whose are they?",
    "es": "Los lugares de una vida, uno a uno: ¿de quién son?",
    "where": [
-    "src/play/menu.ts:37"
+    "src/play/menu.ts:38"
    ]
   },
   {
@@ -1164,7 +1164,7 @@
    "en": "A month of learning",
    "es": "Un mes aprendiendo",
    "where": [
-    "src/learn/progress.ts:189"
+    "src/learn/progress.ts:191"
    ]
   },
   {
@@ -1185,7 +1185,7 @@
    "en": "A museum: how many of them it holds",
    "es": "Un museo: cuántas tiene",
    "where": [
-    "src/layers/packs/artmap.ts:147"
+    "src/layers/packs/artmap.ts:206"
    ]
   },
   {
@@ -1229,7 +1229,7 @@
    "en": "A new region to fill in today",
    "es": "Una nueva región para colorear hoy",
    "where": [
-    "src/features.ts:192"
+    "src/features.ts:193"
    ]
   },
   {
@@ -1293,6 +1293,13 @@
    "es": "Un alfiler bajo el mar: ¿es la fosa de las Marianas, la dorsal mesoatlántica o la cadena Hawái-Emperador?",
    "where": [
     "src/learn/learn.ts:426"
+   ]
+  },
+  {
+   "en": "A place: how many were made or found there",
+   "es": "Un lugar: cuántas se hicieron o hallaron allí",
+   "where": [
+    "src/layers/packs/artmap.ts:201"
    ]
   },
   {
@@ -1467,7 +1474,7 @@
    "en": "A state or people of the time",
    "es": "Un estado o pueblo de la época",
    "where": [
-    "src/then/machine.ts:588"
+    "src/then/machine.ts:629"
    ]
   },
   {
@@ -1586,7 +1593,7 @@
    "en": "A travel guide trip across three continents",
    "es": "Un viaje de la guía por tres continentes",
    "where": [
-    "src/learn/progress.ts:131"
+    "src/learn/progress.ts:133"
    ]
   },
   {
@@ -1649,21 +1656,21 @@
    "en": "A week of learning",
    "es": "Una semana aprendiendo",
    "where": [
-    "src/learn/progress.ts:188"
+    "src/learn/progress.ts:190"
    ]
   },
   {
    "en": "A week of routes",
    "es": "Una semana de rutas",
    "where": [
-    "src/learn/progress.ts:204"
+    "src/learn/progress.ts:206"
    ]
   },
   {
    "en": "A week on the map",
    "es": "Una semana en el mapa",
    "where": [
-    "src/learn/progress.ts:202"
+    "src/learn/progress.ts:204"
    ]
   },
   {
@@ -1685,6 +1692,13 @@
    "es": "Un mundo de sobrevivientes",
    "where": [
     "src/learn/tours.ts:451"
+   ]
+  },
+  {
+   "en": "A year from 1900 to {0}",
+   "es": "Un año de 1900 a {0}",
+   "where": [
+    "src/then/machine.ts:778"
    ]
   },
   {
@@ -1932,7 +1946,7 @@
    "en": "About today's",
    "es": "Casi como hoy",
    "where": [
-    "src/then/machine.ts:656"
+    "src/then/machine.ts:707"
    ]
   },
   {
@@ -2086,7 +2100,7 @@
    "en": "Add this view",
    "es": "Agregar esta vista",
    "where": [
-    "src/ui/playlists.ts:274"
+    "src/ui/playlists.ts:298"
    ]
   },
   {
@@ -2138,8 +2152,8 @@
    "es": "Complementos",
    "where": [
     "src/addons/panel.ts:68",
-    "src/features.ts:259",
     "src/features.ts:260",
+    "src/features.ts:261",
     "src/ui/filters.ts:19"
    ]
   },
@@ -2568,7 +2582,7 @@
    "en": "All of World Heritage",
    "es": "Todo el Patrimonio de la Humanidad",
    "where": [
-    "src/learn/progress.ts:183"
+    "src/learn/progress.ts:185"
    ]
   },
   {
@@ -2582,14 +2596,14 @@
    "en": "All of time since the Big Bang in one year: where today falls",
    "es": "Todo el tiempo desde el Big Bang en un año: dónde cae hoy",
    "where": [
-    "src/features.ts:236"
+    "src/features.ts:237"
    ]
   },
   {
    "en": "All our ancestors",
    "es": "Todos nuestros antepasados",
    "where": [
-    "src/learn/progress.ts:140"
+    "src/learn/progress.ts:142"
    ]
   },
   {
@@ -2817,7 +2831,7 @@
    "en": "Among them",
    "es": "Entre ellas",
    "where": [
-    "src/artguide/cards.ts:54"
+    "src/artguide/cards.ts:84"
    ]
   },
   {
@@ -2859,7 +2873,7 @@
    "en": "An artist or an architect…",
    "es": "Un artista o un arquitecto…",
    "where": [
-    "src/artguide/artguide.ts:100"
+    "src/artguide/artguide.ts:115"
    ]
   },
   {
@@ -2958,7 +2972,7 @@
    "en": "Ancient suns",
    "es": "Soles antiguos",
    "where": [
-    "src/learn/progress.ts:158"
+    "src/learn/progress.ts:160"
    ]
   },
   {
@@ -3380,28 +3394,28 @@
    "en": "Architect",
    "es": "Arquitecto",
    "where": [
-    "src/artguide/cards.ts:59"
+    "src/artguide/cards.ts:97"
    ]
   },
   {
    "en": "Architect trails",
    "es": "Rutas de arquitectos",
    "where": [
-    "src/artguide/artguide.ts:122"
+    "src/artguide/artguide.ts:137"
    ]
   },
   {
    "en": "Architects",
    "es": "Arquitectos",
    "where": [
-    "src/artguide/cards.ts:59"
+    "src/artguide/cards.ts:97"
    ]
   },
   {
    "en": "Architectural styles",
    "es": "Estilos arquitectónicos",
    "where": [
-    "src/layers/packs/artmap.ts:202"
+    "src/layers/packs/artmap.ts:267"
    ]
   },
   {
@@ -3482,7 +3496,7 @@
    "en": "Around the app",
    "es": "Por la app",
    "where": [
-    "src/learn/progress.ts:380"
+    "src/learn/progress.ts:382"
    ]
   },
   {
@@ -3539,9 +3553,9 @@
    "en": "Art and architecture",
    "es": "Arte y arquitectura",
    "where": [
-    "src/artguide/artguide.ts:31",
-    "src/artguide/artguide.ts:126",
-    "src/artguide/artguide.ts:142",
+    "src/artguide/artguide.ts:36",
+    "src/artguide/artguide.ts:141",
+    "src/artguide/artguide.ts:157",
     "src/lives/born.ts:33"
    ]
   },
@@ -3549,7 +3563,7 @@
    "en": "Art and architecture needs its data; check your connection.",
    "es": "Arte y arquitectura necesita sus datos; revisa tu conexión.",
    "where": [
-    "src/artguide/artguide.ts:87"
+    "src/artguide/artguide.ts:102"
    ]
   },
   {
@@ -3570,7 +3584,7 @@
    "en": "Art museums",
    "es": "Museos de arte",
    "where": [
-    "src/layers/packs/artmap.ts:32"
+    "src/layers/packs/artmap.ts:36"
    ]
   },
   {
@@ -3593,14 +3607,14 @@
    "en": "Artist",
    "es": "Artista",
    "where": [
-    "src/artguide/artguide.ts:232"
+    "src/artguide/artguide.ts:247"
    ]
   },
   {
    "en": "Artist trails",
    "es": "Rutas de artistas",
    "where": [
-    "src/artguide/artguide.ts:122"
+    "src/artguide/artguide.ts:137"
    ]
   },
   {
@@ -3906,7 +3920,7 @@
    "en": "At the first check",
    "es": "A la primera",
    "where": [
-    "src/learn/progress.ts:201"
+    "src/learn/progress.ts:203"
    ]
   },
   {
@@ -4083,7 +4097,7 @@
    "es": "Temperatura media",
    "where": [
     "src/deeptime/deeptime.ts:670",
-    "src/then/machine.ts:669"
+    "src/then/machine.ts:722"
    ]
   },
   {
@@ -4215,10 +4229,10 @@
    "en": "Back to today",
    "es": "Volver a hoy",
    "where": [
-    "src/then/machine.ts:409",
-    "src/then/machine.ts:409",
-    "src/then/machine.ts:457",
-    "src/then/machine.ts:457"
+    "src/then/machine.ts:436",
+    "src/then/machine.ts:436",
+    "src/then/machine.ts:487",
+    "src/then/machine.ts:487"
    ]
   },
   {
@@ -4232,7 +4246,8 @@
    "en": "Back to {0}",
    "es": "Volver a {0}",
    "where": [
-    "src/guide/guide.ts:344"
+    "src/guide/guide.ts:344",
+    "src/then/machine.ts:680"
    ]
   },
   {
@@ -4719,7 +4734,7 @@
    "en": "Best-known works here",
    "es": "Obras más conocidas aquí",
    "where": [
-    "src/artguide/cards.ts:46"
+    "src/artguide/cards.ts:64"
    ]
   },
   {
@@ -4784,7 +4799,7 @@
    "en": "Bigger: more visitors a year",
    "es": "Más grande: más visitantes al año",
    "where": [
-    "src/layers/packs/artmap.ts:58"
+    "src/layers/packs/artmap.ts:62"
    ]
   },
   {
@@ -4813,7 +4828,7 @@
    "en": "Biographer",
    "es": "Biógrafo",
    "where": [
-    "src/learn/progress.ts:133"
+    "src/learn/progress.ts:135"
    ]
   },
   {
@@ -4940,7 +4955,7 @@
    "where": [
     "src/play/chain.ts:116",
     "src/play/chain.ts:125",
-    "src/play/menu.ts:31"
+    "src/play/menu.ts:32"
    ]
   },
   {
@@ -4950,7 +4965,7 @@
     "src/play/hop.ts:140",
     "src/play/hop.ts:380",
     "src/play/hop.ts:402",
-    "src/play/menu.ts:26"
+    "src/play/menu.ts:27"
    ]
   },
   {
@@ -4978,9 +4993,10 @@
    "en": "Borders as of {0}",
    "es": "Fronteras de {0}",
    "where": [
-    "src/then/machine.ts:380",
-    "src/then/machine.ts:585",
-    "src/then/machine.ts:620"
+    "src/play/whenguess.ts:164",
+    "src/then/machine.ts:407",
+    "src/then/machine.ts:626",
+    "src/then/machine.ts:662"
    ]
   },
   {
@@ -5131,7 +5147,7 @@
    "en": "Botanist",
    "es": "Botánico",
    "where": [
-    "src/learn/progress.ts:137"
+    "src/learn/progress.ts:139"
    ]
   },
   {
@@ -5379,14 +5395,14 @@
    "en": "Buildings Wikidata gives a style and a start date for. Tap one for its architect.",
    "es": "Edificios con un estilo y una fecha de inicio en Wikidata. Toca uno para ver su arquitecto.",
    "where": [
-    "src/layers/packs/artmap.ts:236"
+    "src/layers/packs/artmap.ts:301"
    ]
   },
   {
    "en": "Buildings Wikidata gives a style for. Tap one for its architect.",
    "es": "Edificios con un estilo en Wikidata. Toca uno para ver su arquitecto.",
    "where": [
-    "src/layers/packs/artmap.ts:235"
+    "src/layers/packs/artmap.ts:300"
    ]
   },
   {
@@ -5400,7 +5416,7 @@
    "en": "Built",
    "es": "Construido",
    "where": [
-    "src/artguide/cards.ts:61",
+    "src/artguide/cards.ts:99",
     "src/onmap/onmap.ts:43"
    ]
   },
@@ -5458,7 +5474,7 @@
    "es": "De",
    "where": [
     "src/addons/filters.ts:254",
-    "src/artguide/cards.ts:30"
+    "src/artguide/cards.ts:42"
    ]
   },
   {
@@ -5577,8 +5593,8 @@
    "en": "CO₂ in the air",
    "es": "CO₂ en el aire",
    "where": [
-    "src/then/machine.ts:654",
-    "src/then/machine.ts:668"
+    "src/then/machine.ts:705",
+    "src/then/machine.ts:721"
    ]
   },
   {
@@ -5592,7 +5608,7 @@
    "en": "CO₂ {0} ppm",
    "es": "CO₂ {0} ppm",
    "where": [
-    "src/then/machine.ts:679"
+    "src/then/machine.ts:732"
    ]
   },
   {
@@ -5620,7 +5636,7 @@
    "en": "Caldwell: twenty-five",
    "es": "Caldwell: veinticinco",
    "where": [
-    "src/learn/progress.ts:154"
+    "src/learn/progress.ts:156"
    ]
   },
   {
@@ -5780,6 +5796,13 @@
    ]
   },
   {
+   "en": "Carried off",
+   "es": "Llevada",
+   "where": [
+    "src/artguide/journeys.ts:110"
+   ]
+  },
+  {
    "en": "Cartagena: the richest wreck",
    "es": "Cartagena: el naufragio más rico",
    "where": [
@@ -5790,7 +5813,7 @@
    "en": "Cartographer",
    "es": "Cartógrafo",
    "where": [
-    "src/learn/progress.ts:129"
+    "src/learn/progress.ts:131"
    ]
   },
   {
@@ -6193,8 +6216,8 @@
    "en": "City",
    "es": "Ciudad",
    "where": [
-    "src/artguide/cards.ts:44",
     "src/artguide/cards.ts:62",
+    "src/artguide/cards.ts:100",
     "src/onmap/onmap.ts:38"
    ]
   },
@@ -6280,7 +6303,7 @@
    "en": "Climate detective",
    "es": "Detective del clima",
    "where": [
-    "src/play/menu.ts:34",
+    "src/play/menu.ts:35",
     "src/play/rounds.ts:289"
    ]
   },
@@ -6371,6 +6394,13 @@
    "es": "Cerrar la tabla",
    "where": [
     "src/sky/elements.ts:93"
+   ]
+  },
+  {
+   "en": "Close: it was {0}. {1} points.",
+   "es": "Cerca: era {0}. {1} puntos.",
+   "where": [
+    "src/play/whenguess.ts:206"
    ]
   },
   {
@@ -6547,7 +6577,7 @@
    "en": "Colour in the world, country by country",
    "es": "Colorea el mundo, país por país",
    "where": [
-    "src/features.ts:127"
+    "src/features.ts:128"
    ]
   },
   {
@@ -6597,7 +6627,7 @@
    "en": "Comeback",
    "es": "Remontada",
    "where": [
-    "src/learn/progress.ts:203"
+    "src/learn/progress.ts:205"
    ]
   },
   {
@@ -6740,7 +6770,7 @@
    "en": "Continent filled",
    "es": "Continente coloreado",
    "where": [
-    "src/learn/progress.ts:191"
+    "src/learn/progress.ts:193"
    ]
   },
   {
@@ -6841,7 +6871,8 @@
    "es": "Copiado: pégalo donde quieras.",
    "where": [
     "src/play/hop.ts:391",
-    "src/play/pin.ts:202"
+    "src/play/pin.ts:202",
+    "src/then/machine.ts:798"
    ]
   },
   {
@@ -6862,7 +6893,7 @@
    "en": "Copy the link:",
    "es": "Copia el enlace:",
    "where": [
-    "src/ui/playlists.ts:293"
+    "src/ui/playlists.ts:317"
    ]
   },
   {
@@ -7171,8 +7202,8 @@
    "en": "Country of the day",
    "es": "País del día",
    "where": [
-    "src/features.ts:156",
-    "src/features.ts:195",
+    "src/features.ts:157",
+    "src/features.ts:196",
     "src/fill/states.ts:313",
     "src/fill/states.ts:553"
    ]
@@ -7393,7 +7424,7 @@
    "en": "Curator",
    "es": "Curador",
    "where": [
-    "src/learn/progress.ts:132"
+    "src/learn/progress.ts:134"
    ]
   },
   {
@@ -7513,6 +7544,13 @@
    ]
   },
   {
+   "en": "Daily Guess the date",
+   "es": "Adivina la fecha del día",
+   "where": [
+    "src/play/whenguess.ts:171"
+   ]
+  },
+  {
    "en": "Daily Higher or lower",
    "es": "Más o menos del día",
    "where": [
@@ -7565,8 +7603,8 @@
    "en": "Daily challenge",
    "es": "Reto del día",
    "where": [
-    "src/features.ts:180",
-    "src/features.ts:182",
+    "src/features.ts:181",
+    "src/features.ts:183",
     "src/learn/learn.ts:490",
     "src/learn/learn.ts:513",
     "src/learn/learn.ts:515"
@@ -7921,7 +7959,7 @@
    "en": "Deep-sky hunter",
    "es": "Cazador de cielo profundo",
    "where": [
-    "src/learn/progress.ts:150"
+    "src/learn/progress.ts:152"
    ]
   },
   {
@@ -7958,7 +7996,7 @@
    "en": "Delete your progress, streaks and badges on this device?",
    "es": "¿Borrar tu progreso, tus rachas y tus insignias en este dispositivo?",
    "where": [
-    "src/learn/progress.ts:389"
+    "src/learn/progress.ts:391"
    ]
   },
   {
@@ -8288,7 +8326,7 @@
    "en": "Dive below 6,000 m",
    "es": "Bucea a más de 6 000 m",
    "where": [
-    "src/learn/progress.ts:161"
+    "src/learn/progress.ts:163"
    ]
   },
   {
@@ -8309,7 +8347,7 @@
    "en": "Diver",
    "es": "Buzo",
    "where": [
-    "src/learn/progress.ts:161"
+    "src/learn/progress.ts:163"
    ]
   },
   {
@@ -8392,7 +8430,7 @@
    "en": "Down",
    "es": "Bajar",
    "where": [
-    "src/ui/playlists.ts:287"
+    "src/ui/playlists.ts:311"
    ]
   },
   {
@@ -8442,7 +8480,7 @@
    "en": "Drag back in time, or step through the important dates",
    "es": "Arrastra hacia el pasado o recorre las fechas importantes",
    "where": [
-    "src/then/machine.ts:613"
+    "src/then/machine.ts:655"
    ]
   },
   {
@@ -8505,7 +8543,7 @@
    "en": "Drop a pin where a place is: the closer, the more points.",
    "es": "Pon un pin donde está un lugar: cuanto más cerca, más puntos.",
    "where": [
-    "src/play/menu.ts:27"
+    "src/play/menu.ts:28"
    ]
   },
   {
@@ -8526,7 +8564,7 @@
    "en": "Dry land, under the sea today ({0} m deep)",
    "es": "Tierra firme, hoy bajo el mar ({0} m de profundidad)",
    "where": [
-    "src/then/machine.ts:390"
+    "src/then/machine.ts:417"
    ]
   },
   {
@@ -8596,7 +8634,7 @@
    "en": "Dying stars",
    "es": "Estrellas moribundas",
    "where": [
-    "src/learn/progress.ts:157"
+    "src/learn/progress.ts:159"
    ]
   },
   {
@@ -8716,10 +8754,10 @@
    ]
   },
   {
-   "en": "Each with the best-known work there. Tap one for its works.",
-   "es": "Cada uno con la obra más conocida que tiene. Toca uno para ver sus obras.",
+   "en": "Each with the best-known work there. Tap one for its works, and a work for its journey: a line from where it was made or found to the museum.",
+   "es": "Cada uno con la obra más conocida que tiene. Toca uno para ver sus obras, y una obra para ver su recorrido: una línea desde donde se hizo o se halló hasta el museo.",
    "where": [
-    "src/layers/packs/artmap.ts:148"
+    "src/layers/packs/artmap.ts:207"
    ]
   },
   {
@@ -8734,8 +8772,8 @@
    "en": "Earlier stop",
    "es": "Parada anterior",
    "where": [
-    "src/then/machine.ts:442",
-    "src/then/machine.ts:442"
+    "src/then/machine.ts:469",
+    "src/then/machine.ts:469"
    ]
   },
   {
@@ -8771,7 +8809,7 @@
    "en": "Earned on {0}",
    "es": "Obtenida el {0}",
    "where": [
-    "src/learn/progress.ts:352"
+    "src/learn/progress.ts:354"
    ]
   },
   {
@@ -9013,7 +9051,7 @@
    "en": "Eight questions, the same for everyone today",
    "es": "Ocho preguntas, las mismas para todos hoy",
    "where": [
-    "src/features.ts:182",
+    "src/features.ts:183",
     "src/learn/learn.ts:493",
     "src/learn/learn.ts:514"
    ]
@@ -9495,7 +9533,7 @@
    "en": "Every artist",
    "es": "Todos los artistas",
    "where": [
-    "src/artguide/artguide.ts:232"
+    "src/artguide/artguide.ts:247"
    ]
   },
   {
@@ -9509,14 +9547,14 @@
    "en": "Every big city",
    "es": "Todas las grandes ciudades",
    "where": [
-    "src/learn/progress.ts:180"
+    "src/learn/progress.ts:182"
    ]
   },
   {
    "en": "Every capital",
    "es": "Todas las capitales",
    "where": [
-    "src/learn/progress.ts:167"
+    "src/learn/progress.ts:169"
    ]
   },
   {
@@ -9537,7 +9575,7 @@
    "en": "Every city of a million",
    "es": "Todas las ciudades del millón",
    "where": [
-    "src/learn/progress.ts:182"
+    "src/learn/progress.ts:184"
    ]
   },
   {
@@ -9628,7 +9666,7 @@
    "en": "Every country, capital or neighbour, against the clock.",
    "es": "Todos los países, capitales o vecinos, contra el reloj.",
    "where": [
-    "src/play/menu.ts:30"
+    "src/play/menu.ts:31"
    ]
   },
   {
@@ -9636,6 +9674,13 @@
    "es": "Todos los alunizajes tripulados fueron en la cara de la Luna que mira hacia nosotros, para poder hablar con la Tierra. Toca un marcador para ver su misión.",
    "where": [
     "src/learn/tours.ts:833"
+   ]
+  },
+  {
+   "en": "Every date right in Guess the date, without the names",
+   "es": "Todas las fechas bien en Adivina la fecha, sin los nombres",
+   "where": [
+    "src/learn/progress.ts:130"
    ]
   },
   {
@@ -9656,14 +9701,14 @@
    "en": "Every landmark",
    "es": "Todas las maravillas",
    "where": [
-    "src/learn/progress.ts:181"
+    "src/learn/progress.ts:183"
    ]
   },
   {
    "en": "Every map",
    "es": "Todos los mapas",
    "where": [
-    "src/learn/progress.ts:194"
+    "src/learn/progress.ts:196"
    ]
   },
   {
@@ -9677,7 +9722,7 @@
    "en": "Every outline",
    "es": "Todas las siluetas",
    "where": [
-    "src/learn/progress.ts:179"
+    "src/learn/progress.ts:181"
    ]
   },
   {
@@ -9691,7 +9736,7 @@
    "en": "Every state capital",
    "es": "Todas las capitales de estados",
    "where": [
-    "src/learn/progress.ts:177"
+    "src/learn/progress.ts:179"
    ]
   },
   {
@@ -9712,7 +9757,7 @@
    "en": "Every style",
    "es": "Todos los estilos",
    "where": [
-    "src/artguide/artguide.ts:259"
+    "src/artguide/artguide.ts:274"
    ]
   },
   {
@@ -9805,7 +9850,7 @@
    "en": "Explorer’s log",
    "es": "Bitácora del explorador",
    "where": [
-    "src/play/menu.ts:35",
+    "src/play/menu.ts:36",
     "src/play/rounds.ts:337"
    ]
   },
@@ -10103,42 +10148,42 @@
    "en": "Fill a continent with every country right at the first try",
    "es": "Colorea un continente acertando cada país a la primera",
    "where": [
-    "src/learn/progress.ts:192"
+    "src/learn/progress.ts:194"
    ]
   },
   {
    "en": "Fill a country by its states' capitals",
    "es": "Colorea un país por las capitales de sus estados",
    "where": [
-    "src/learn/progress.ts:197"
+    "src/learn/progress.ts:199"
    ]
   },
   {
    "en": "Fill a country with every state right at the first try",
    "es": "Colorea un país acertando cada estado a la primera",
    "where": [
-    "src/learn/progress.ts:198"
+    "src/learn/progress.ts:200"
    ]
   },
   {
    "en": "Fill a whole continent in Fill the map",
    "es": "Colorea un continente entero en Llena el mapa",
    "where": [
-    "src/learn/progress.ts:191"
+    "src/learn/progress.ts:193"
    ]
   },
   {
    "en": "Fill all twelve countries by their states' capitals",
    "es": "Colorea los doce países por las capitales de sus estados",
    "where": [
-    "src/learn/progress.ts:199"
+    "src/learn/progress.ts:201"
    ]
   },
   {
    "en": "Fill every state or province of a country in Fill the states",
    "es": "Colorea cada estado o provincia de un país en Llena los estados",
    "where": [
-    "src/learn/progress.ts:196"
+    "src/learn/progress.ts:198"
    ]
   },
   {
@@ -10160,7 +10205,7 @@
    "es": "Llena el mapa",
    "where": [
     "src/addons/panel.ts:218",
-    "src/features.ts:127",
+    "src/features.ts:128",
     "src/fill/fill.ts:131",
     "src/fill/fill.ts:745",
     "src/fill/fill.ts:899"
@@ -10179,7 +10224,7 @@
    "en": "Fill the map: the region of the day",
    "es": "Llena el mapa: la región del día",
    "where": [
-    "src/features.ts:192"
+    "src/features.ts:193"
    ]
   },
   {
@@ -10208,21 +10253,21 @@
    "en": "Fill the states: the country of the day",
    "es": "Llena los estados: el país del día",
    "where": [
-    "src/features.ts:197"
+    "src/features.ts:198"
    ]
   },
   {
    "en": "Fill the whole world in every category of Fill the map",
    "es": "Colorea el mundo entero en cada categoría de Llena el mapa",
    "where": [
-    "src/learn/progress.ts:194"
+    "src/learn/progress.ts:196"
    ]
   },
   {
    "en": "Fill the whole world in one category of Fill the map",
    "es": "Colorea el mundo entero en una categoría de Llena el mapa",
    "where": [
-    "src/learn/progress.ts:193"
+    "src/learn/progress.ts:195"
    ]
   },
   {
@@ -10294,14 +10339,14 @@
    "en": "Find 25 animals",
    "es": "Encuentra 25 animales",
    "where": [
-    "src/learn/progress.ts:135"
+    "src/learn/progress.ts:137"
    ]
   },
   {
    "en": "Find 25 plants",
    "es": "Encuentra 25 plantas",
    "where": [
-    "src/learn/progress.ts:137"
+    "src/learn/progress.ts:139"
    ]
   },
   {
@@ -10448,7 +10493,7 @@
    "en": "First light",
    "es": "Primera luz",
    "where": [
-    "src/learn/progress.ts:148"
+    "src/learn/progress.ts:150"
    ]
   },
   {
@@ -10562,7 +10607,7 @@
    "en": "Flag spotter",
    "es": "Ojo para las banderas",
    "where": [
-    "src/learn/progress.ts:185"
+    "src/learn/progress.ts:187"
    ]
   },
   {
@@ -10671,7 +10716,7 @@
    "en": "Follow 10 lives to their last step",
    "es": "Sigue 10 vidas hasta su último paso",
    "where": [
-    "src/learn/progress.ts:133"
+    "src/learn/progress.ts:135"
    ]
   },
   {
@@ -10685,7 +10730,7 @@
    "en": "Follow a journey by pinning each next stop.",
    "es": "Sigue un viaje poniendo un pin en cada parada.",
    "where": [
-    "src/play/menu.ts:35"
+    "src/play/menu.ts:36"
    ]
   },
   {
@@ -10824,6 +10869,13 @@
    ]
   },
   {
+   "en": "Forget my year",
+   "es": "Olvidar mi año",
+   "where": [
+    "src/then/machine.ts:803"
+   ]
+  },
+  {
    "en": "Forget the correction",
    "es": "Olvidar la corrección",
    "where": [
@@ -10848,7 +10900,7 @@
    "en": "Fossil hunter",
    "es": "Cazador de fósiles",
    "where": [
-    "src/learn/progress.ts:142"
+    "src/learn/progress.ts:144"
    ]
   },
   {
@@ -10863,6 +10915,13 @@
    "es": "Hallado",
    "where": [
     "src/layers/packs/ocean.ts:411"
+   ]
+  },
+  {
+   "en": "Found at",
+   "es": "Hallada en",
+   "where": [
+    "src/artguide/cards.ts:44"
    ]
   },
   {
@@ -11045,7 +11104,14 @@
    "en": "From Wikidata: buildings that name their architect, the best known first. Explore → Art and architecture has each architect’s trail.",
    "es": "De Wikidata: edificios que nombran a su arquitecto, los más conocidos primero. Explorar → Arte y arquitectura tiene la ruta de cada arquitecto.",
    "where": [
-    "src/artguide/artguide.ts:268"
+    "src/artguide/artguide.ts:283"
+   ]
+  },
+  {
+   "en": "From Wikidata: where it was made or found and the collections it has been in, with their dates when known.",
+   "es": "De Wikidata: dónde se hizo o se halló y las colecciones en que ha estado, con sus fechas cuando se conocen.",
+   "where": [
+    "src/artguide/journeys.ts:165"
    ]
   },
   {
@@ -11084,6 +11150,13 @@
    ]
   },
   {
+   "en": "From each work’s journey. Tap a place for its works.",
+   "es": "Según el recorrido de cada obra. Toca un lugar para ver sus obras.",
+   "where": [
+    "src/layers/packs/artmap.ts:213"
+   ]
+  },
+  {
    "en": "From here {0}% of the Sun is covered: {1} to {2}, greatest at {3} with the Sun {4}° up.",
    "es": "Desde aquí se cubre el {0}% del Sol: de {1} a {2}, máximo a las {3} con el Sol a {4}° de altura.",
    "where": [
@@ -11108,7 +11181,7 @@
    "en": "From one country to a far one across land borders.",
    "es": "De un país a otro lejano cruzando fronteras terrestres.",
    "where": [
-    "src/play/menu.ts:26"
+    "src/play/menu.ts:27"
    ]
   },
   {
@@ -11245,7 +11318,7 @@
    "en": "From world to world, following each round the Sun or its planet.",
    "es": "De un mundo a otro, siguiendo a cada uno alrededor del Sol o de su planeta.",
    "where": [
-    "src/ui/playlists.ts:268"
+    "src/ui/playlists.ts:292"
    ]
   },
   {
@@ -11451,7 +11524,7 @@
    "en": "Games",
    "es": "Juegos",
    "where": [
-    "src/play/menu.ts:129",
+    "src/play/menu.ts:133",
     "src/ui/welcome.ts:73"
    ]
   },
@@ -11482,7 +11555,7 @@
    "en": "Games you play on the map, scored against the best result the app can find. A new puzzle of each game every day, the same for everyone.",
    "es": "Juegos en el mapa, puntuados frente al mejor resultado que encuentra la app. Cada día, un nuevo reto de cada juego, el mismo para todos.",
    "where": [
-    "src/play/menu.ts:127"
+    "src/play/menu.ts:131"
    ]
   },
   {
@@ -11672,7 +11745,7 @@
    "en": "Globetrotter",
    "es": "Trotamundos",
    "where": [
-    "src/learn/progress.ts:205"
+    "src/learn/progress.ts:207"
    ]
   },
   {
@@ -11828,7 +11901,7 @@
    "en": "Good neighbour",
    "es": "Buen vecino",
    "where": [
-    "src/learn/progress.ts:186"
+    "src/learn/progress.ts:188"
    ]
   },
   {
@@ -11849,7 +11922,7 @@
    "en": "Grand tour",
    "es": "Gran vuelta",
    "where": [
-    "src/play/menu.ts:29",
+    "src/play/menu.ts:30",
     "src/play/tour.ts:225",
     "src/play/tour.ts:260"
    ]
@@ -11982,7 +12055,7 @@
    "en": "Greenland and Antarctica, about as today",
    "es": "Groenlandia y la Antártida, más o menos como hoy",
    "where": [
-    "src/then/machine.ts:183"
+    "src/then/machine.ts:209"
    ]
   },
   {
@@ -12081,7 +12154,16 @@
    "en": "Guess a country from its shape.",
    "es": "Adivina un país por su forma.",
    "where": [
-    "src/play/menu.ts:32"
+    "src/play/menu.ts:33"
+   ]
+  },
+  {
+   "en": "Guess the date",
+   "es": "Adivina la fecha",
+   "where": [
+    "src/play/menu.ts:39",
+    "src/play/whenguess.ts:171",
+    "src/play/whenguess.ts:180"
    ]
   },
   {
@@ -12098,7 +12180,7 @@
     "src/addons/panel.ts:216",
     "src/learn/learn.ts:296",
     "src/learn/learn.ts:2643",
-    "src/learn/progress.ts:383"
+    "src/learn/progress.ts:385"
    ]
   },
   {
@@ -12227,14 +12309,14 @@
    "en": "Hard: no names at all, not even the seas",
    "es": "Difícil: ningún nombre, ni siquiera los mares",
    "where": [
-    "src/play/menu.ts:161"
+    "src/play/menu.ts:165"
    ]
   },
   {
    "en": "Hard: the shapes are turned",
    "es": "Difícil: las siluetas están giradas",
    "where": [
-    "src/play/menu.ts:172"
+    "src/play/menu.ts:176"
    ]
   },
   {
@@ -12316,7 +12398,7 @@
    "en": "Heir of the ages",
    "es": "Heredero de los siglos",
    "where": [
-    "src/learn/progress.ts:139"
+    "src/learn/progress.ts:141"
    ]
   },
   {
@@ -12390,6 +12472,13 @@
    ]
   },
   {
+   "en": "Here then",
+   "es": "Aquí entonces",
+   "where": [
+    "src/layers/packs/artmap.ts:142"
+   ]
+  },
+  {
    "en": "Here without the Moon",
    "es": "Aquí sin la Luna",
    "where": [
@@ -12421,8 +12510,8 @@
    "en": "Hide the bar (the date stays)",
    "es": "Ocultar la barra (la fecha se mantiene)",
    "where": [
-    "src/then/machine.ts:455",
-    "src/then/machine.ts:455"
+    "src/then/machine.ts:485",
+    "src/then/machine.ts:485"
    ]
   },
   {
@@ -12468,7 +12557,7 @@
    "where": [
     "src/play/hilo.ts:169",
     "src/play/hilo.ts:175",
-    "src/play/menu.ts:28"
+    "src/play/menu.ts:29"
    ]
   },
   {
@@ -12731,7 +12820,7 @@
    "es": "Cómo",
    "where": [
     "src/app/i18n.ts:335",
-    "src/play/menu.ts:164"
+    "src/play/menu.ts:168"
    ]
   },
   {
@@ -13095,15 +13184,15 @@
    "en": "Ice sheet",
    "es": "Capa de hielo",
    "where": [
-    "src/then/machine.ts:590",
-    "src/then/machine.ts:595"
+    "src/then/machine.ts:631",
+    "src/then/machine.ts:636"
    ]
   },
   {
    "en": "Ice sheets",
    "es": "Capas de hielo",
    "where": [
-    "src/then/machine.ts:657"
+    "src/then/machine.ts:708"
    ]
   },
   {
@@ -13798,6 +13887,20 @@
    ]
   },
   {
+   "en": "In the ground here, not yet found",
+   "es": "Bajo tierra aquí, aún sin encontrar",
+   "where": [
+    "src/layers/packs/artmap.ts:142"
+   ]
+  },
+  {
+   "en": "In the ground, not yet found ({0})",
+   "es": "Bajo tierra, aún sin encontrar ({0})",
+   "where": [
+    "src/layers/packs/artmap.ts:210"
+   ]
+  },
+  {
    "en": "In the last days of the Cretaceous, Tyrannosaurus rex hunted Triceratops in what are now Montana and the Dakotas.",
    "es": "En los últimos días del Cretácico, el Tyrannosaurus rex cazaba Triceratops en lo que hoy son Montana y las Dakotas.",
    "where": [
@@ -13819,10 +13922,10 @@
    ]
   },
   {
-   "en": "In the museums that hold them today, each with its best-known work. Works with no known date are left out. Tap one for its works.",
-   "es": "En los museos que las tienen hoy, cada uno con su obra más conocida. No se muestran las obras sin fecha conocida. Toca uno para ver sus obras.",
+   "en": "In the museum",
+   "es": "En el museo",
    "where": [
-    "src/layers/packs/artmap.ts:149"
+    "src/artguide/journeys.ts:112"
    ]
   },
   {
@@ -13936,7 +14039,35 @@
    "en": "In {0} you can see {1} of the world’s best-known works, in {2} museums.",
    "es": "En {0} puedes ver {1} de las obras más conocidas del mundo, en {2} museos.",
    "where": [
-    "src/artguide/artguide.ts:217"
+    "src/artguide/artguide.ts:232"
+   ]
+  },
+  {
+   "en": "In {0}: not known (last known: {1})",
+   "es": "En {0}: no se sabe (lo último conocido: {1})",
+   "where": [
+    "src/artguide/journeys.ts:134"
+   ]
+  },
+  {
+   "en": "In {0}: not made yet",
+   "es": "En {0}: aún no estaba hecha",
+   "where": [
+    "src/artguide/journeys.ts:131"
+   ]
+  },
+  {
+   "en": "In {0}: not yet found ({1})",
+   "es": "En {0}: aún sin encontrar ({1})",
+   "where": [
+    "src/artguide/journeys.ts:132"
+   ]
+  },
+  {
+   "en": "In {0}: {1}",
+   "es": "En {0}: {1}",
+   "where": [
+    "src/artguide/journeys.ts:133"
    ]
   },
   {
@@ -14135,7 +14266,7 @@
    "en": "Interactive world map. Drag to rotate, pinch or scroll to zoom, tap a country for details.",
    "es": "Mapa del mundo interactivo. Arrastra para girarlo, pellizca o desplázate para acercarte y toca un país para ver sus datos.",
    "where": [
-    "src/app/app.ts:319"
+    "src/app/app.ts:321"
    ]
   },
   {
@@ -14283,7 +14414,7 @@
    "en": "Island universes",
    "es": "Universos isla",
    "where": [
-    "src/learn/progress.ts:156"
+    "src/learn/progress.ts:158"
    ]
   },
   {
@@ -14534,7 +14665,8 @@
     "src/learn/learn.ts:2020",
     "src/learn/learn.ts:2078",
     "src/play/lifeguess.ts:176",
-    "src/play/outline.ts:211"
+    "src/play/outline.ts:211",
+    "src/play/whenguess.ts:206"
    ]
   },
   {
@@ -14632,6 +14764,13 @@
    "es": "Su altura, 634 m, puede leerse mu-sa-shi, el antiguo nombre de esta región. Domina el Gran Tokio, con 33 millones de habitantes, la tercera área metropolitana más poblada del mundo.",
    "where": [
     "src/learn/tours.ts:311"
+   ]
+  },
+  {
+   "en": "Its journey",
+   "es": "Su recorrido",
+   "where": [
+    "src/artguide/journeys.ts:150"
    ]
   },
   {
@@ -14914,7 +15053,7 @@
    "en": "Just my filters",
    "es": "Solo mis filtros",
    "where": [
-    "src/ui/playlists.ts:266"
+    "src/ui/playlists.ts:290"
    ]
   },
   {
@@ -15010,6 +15149,13 @@
    ]
   },
   {
+   "en": "Kept",
+   "es": "Guardada",
+   "where": [
+    "src/artguide/journeys.ts:107"
+   ]
+  },
+  {
    "en": "Kept alive",
    "es": "Preservado",
    "where": [
@@ -15031,6 +15177,13 @@
    ]
   },
   {
+   "en": "Kept safe",
+   "es": "Puesta a salvo",
+   "where": [
+    "src/artguide/journeys.ts:111"
+   ]
+  },
+  {
    "en": "Khanbaliq",
    "es": "Janbalic",
    "where": [
@@ -15048,10 +15201,10 @@
    "en": "Kind",
    "es": "Tipo",
    "where": [
-    "src/artguide/cards.ts:33",
+    "src/artguide/cards.ts:48",
     "src/deeptime/deeptime.ts:1001",
     "src/green/cards.ts:88",
-    "src/layers/packs/artmap.ts:118",
+    "src/layers/packs/artmap.ts:160",
     "src/sky/scope-views.ts:273"
    ]
   },
@@ -15241,7 +15394,7 @@
    "en": "Land",
    "es": "Tierra",
    "where": [
-    "src/then/machine.ts:596"
+    "src/then/machine.ts:637"
    ]
   },
   {
@@ -15312,7 +15465,7 @@
    "en": "Lands of other humans",
    "es": "Tierras de otros humanos",
    "where": [
-    "src/then/machine.ts:597"
+    "src/then/machine.ts:638"
    ]
   },
   {
@@ -15450,6 +15603,13 @@
    ]
   },
   {
+   "en": "Last known here",
+   "es": "Vistas aquí por última vez",
+   "where": [
+    "src/layers/packs/artmap.ts:142"
+   ]
+  },
+  {
    "en": "Last quarter",
    "es": "Cuarto menguante",
    "where": [
@@ -15483,8 +15643,8 @@
    "en": "Later stop",
    "es": "Parada siguiente",
    "where": [
-    "src/then/machine.ts:443",
-    "src/then/machine.ts:443"
+    "src/then/machine.ts:470",
+    "src/then/machine.ts:470"
    ]
   },
   {
@@ -15639,7 +15799,7 @@
    "en": "Legacy of the day",
    "es": "Legado del día",
    "where": [
-    "src/features.ts:244"
+    "src/features.ts:245"
    ]
   },
   {
@@ -15689,7 +15849,7 @@
    "en": "Length of a day",
    "es": "Duración de un día",
    "where": [
-    "src/then/machine.ts:671"
+    "src/then/machine.ts:724"
    ]
   },
   {
@@ -15947,7 +16107,7 @@
    "where": [
     "src/addons/panel.ts:295",
     "src/app/i18n.ts:167",
-    "src/ui/playlists.ts:293"
+    "src/ui/playlists.ts:317"
    ]
   },
   {
@@ -16262,21 +16422,21 @@
    "en": "Log 10 sky objects",
    "es": "Anota 10 objetos del cielo",
    "where": [
-    "src/learn/progress.ts:149"
+    "src/learn/progress.ts:151"
    ]
   },
   {
    "en": "Log 50 sky objects",
    "es": "Anota 50 objetos del cielo",
    "where": [
-    "src/learn/progress.ts:150"
+    "src/learn/progress.ts:152"
    ]
   },
   {
    "en": "Log your first sighting in the observing log",
    "es": "Anota tu primera observación en el registro",
    "where": [
-    "src/learn/progress.ts:148"
+    "src/learn/progress.ts:150"
    ]
   },
   {
@@ -16404,6 +16564,13 @@
    "es": "Perdido y reconstruido",
    "where": [
     "src/learn/tours.ts:765"
+   ]
+  },
+  {
+   "en": "Lost, not yet found",
+   "es": "Perdida, aún sin encontrar",
+   "where": [
+    "src/artguide/journeys.ts:108"
    ]
   },
   {
@@ -16585,7 +16752,8 @@
    "en": "Made",
    "es": "Hecha",
    "where": [
-    "src/artguide/cards.ts:31"
+    "src/artguide/cards.ts:45",
+    "src/artguide/journeys.ts:106"
    ]
   },
   {
@@ -16611,10 +16779,24 @@
    ]
   },
   {
+   "en": "Made in",
+   "es": "Hecha en",
+   "where": [
+    "src/artguide/cards.ts:44"
+   ]
+  },
+  {
    "en": "Made of star stuff",
    "es": "Hechos de estrellas",
    "where": [
     "src/learn/tours.ts:854"
+   ]
+  },
+  {
+   "en": "Made or found here",
+   "es": "Hechas o halladas aquí",
+   "where": [
+    "src/layers/packs/artmap.ts:142"
    ]
   },
   {
@@ -16875,11 +17057,11 @@
    "en": "Map games",
    "es": "Juegos en el mapa",
    "where": [
-    "src/features.ts:205",
-    "src/features.ts:207",
-    "src/learn/progress.ts:377",
+    "src/features.ts:206",
+    "src/features.ts:208",
+    "src/learn/progress.ts:379",
     "src/play/hop.ts:88",
-    "src/play/menu.ts:82"
+    "src/play/menu.ts:86"
    ]
   },
   {
@@ -16929,7 +17111,7 @@
    "en": "Marathon",
    "es": "Maratón",
    "where": [
-    "src/learn/progress.ts:187",
+    "src/learn/progress.ts:189",
     "src/master/master.ts:69"
    ]
   },
@@ -17025,28 +17207,28 @@
    "en": "Master Big cities in hard mode: every city of a million people or more",
    "es": "Domina Grandes ciudades en modo difícil: todas las ciudades de un millón de habitantes o más",
    "where": [
-    "src/learn/progress.ts:182"
+    "src/learn/progress.ts:184"
    ]
   },
   {
    "en": "Master Landmarks in hard mode: every World Heritage site with a picture",
    "es": "Domina Maravillas en modo difícil: todos los sitios del Patrimonio de la Humanidad con imagen",
    "where": [
-    "src/learn/progress.ts:183"
+    "src/learn/progress.ts:185"
    ]
   },
   {
    "en": "Master all 250 big cities on the map",
    "es": "Domina las 250 grandes ciudades en el mapa",
    "where": [
-    "src/learn/progress.ts:180"
+    "src/learn/progress.ts:182"
    ]
   },
   {
    "en": "Master all 300 landmarks",
    "es": "Domina las 300 maravillas",
    "where": [
-    "src/learn/progress.ts:181"
+    "src/learn/progress.ts:183"
    ]
   },
   {
@@ -17060,35 +17242,35 @@
    "en": "Master every capital of the world",
    "es": "Domina todas las capitales del mundo",
    "where": [
-    "src/learn/progress.ts:167"
+    "src/learn/progress.ts:169"
    ]
   },
   {
    "en": "Master every country among its neighbours",
    "es": "Domina todos los países entre sus vecinos",
    "where": [
-    "src/learn/progress.ts:186"
+    "src/learn/progress.ts:188"
    ]
   },
   {
    "en": "Master every country by its outline",
    "es": "Domina cada país por su silueta",
    "where": [
-    "src/learn/progress.ts:179"
+    "src/learn/progress.ts:181"
    ]
   },
   {
    "en": "Master every river, mountain and sea of the deck",
    "es": "Domina cada río, montaña y mar del mazo",
    "where": [
-    "src/learn/progress.ts:184"
+    "src/learn/progress.ts:186"
    ]
   },
   {
    "en": "Master the state capitals of all twelve countries",
    "es": "Domina las capitales de los estados de los doce países",
    "where": [
-    "src/learn/progress.ts:177"
+    "src/learn/progress.ts:179"
    ]
   },
   {
@@ -17096,8 +17278,8 @@
    "es": "Domina el mundo",
    "where": [
     "src/addons/panel.ts:219",
-    "src/features.ts:142",
-    "src/features.ts:145",
+    "src/features.ts:143",
+    "src/features.ts:146",
     "src/fill/fill.ts:831",
     "src/learn/learn.ts:501"
    ]
@@ -17128,7 +17310,8 @@
    "en": "Masterpieces",
    "es": "Obras maestras",
    "where": [
-    "src/layers/packs/artmap.ts:111",
+    "src/layers/packs/artmap.ts:145",
+    "src/layers/packs/artmap.ts:150",
     "src/play/pin.ts:25"
    ]
   },
@@ -17462,14 +17645,14 @@
    "en": "Messier: fifty",
    "es": "Messier: cincuenta",
    "where": [
-    "src/learn/progress.ts:152"
+    "src/learn/progress.ts:154"
    ]
   },
   {
    "en": "Messier: ten",
    "es": "Messier: diez",
    "where": [
-    "src/learn/progress.ts:151"
+    "src/learn/progress.ts:153"
    ]
   },
   {
@@ -18081,7 +18264,7 @@
    "en": "Museum hop",
    "es": "De museo en museo",
    "where": [
-    "src/play/menu.ts:33",
+    "src/play/menu.ts:34",
     "src/play/tour.ts:224",
     "src/play/tour.ts:260"
    ]
@@ -18208,7 +18391,7 @@
    "en": "My playlist",
    "es": "Mi lista",
    "where": [
-    "src/ui/playlists.ts:296"
+    "src/ui/playlists.ts:320"
    ]
   },
   {
@@ -18348,7 +18531,7 @@
    "es": "Nómbralos todos",
    "where": [
     "src/learn/progress.ts:119",
-    "src/play/menu.ts:30",
+    "src/play/menu.ts:31",
     "src/play/names.ts:167",
     "src/play/names.ts:176"
    ]
@@ -18389,7 +18572,14 @@
    "en": "Names on the map",
    "es": "Nombres en el mapa",
    "where": [
-    "src/ui/playlists.ts:241"
+    "src/ui/playlists.ts:265"
+   ]
+  },
+  {
+   "en": "Names shown",
+   "es": "Nombres visibles",
+   "where": [
+    "src/play/whenguess.ts:197"
    ]
   },
   {
@@ -18606,7 +18796,7 @@
    "en": "Naturalist",
    "es": "Naturalista",
    "where": [
-    "src/learn/progress.ts:135"
+    "src/learn/progress.ts:137"
    ]
   },
   {
@@ -18824,7 +19014,7 @@
    "en": "Neighbour after neighbour, never the same twice, in 90 seconds.",
    "es": "Vecino tras vecino, sin repetir, en 90 segundos.",
    "where": [
-    "src/play/menu.ts:31"
+    "src/play/menu.ts:32"
    ]
   },
   {
@@ -18954,7 +19144,7 @@
    "en": "New achievement",
    "es": "Nuevo logro",
    "where": [
-    "src/features.ts:258"
+    "src/features.ts:259"
    ]
   },
   {
@@ -18972,7 +19162,7 @@
    "en": "New badge: {0}",
    "es": "Nueva insignia: {0}",
    "where": [
-    "src/artguide/cards.ts:27",
+    "src/artguide/cards.ts:36",
     "src/green/cards.ts:64",
     "src/guide/guide.ts:155",
     "src/legacy/legacy.ts:200",
@@ -19046,6 +19236,13 @@
    "es": "Próximo paso cercano: {0}",
    "where": [
     "src/sky/neo-words.ts:69"
+   ]
+  },
+  {
+   "en": "Next date",
+   "es": "Siguiente fecha",
+   "where": [
+    "src/play/whenguess.ts:209"
    ]
   },
   {
@@ -19196,14 +19393,14 @@
    "en": "No architect by that name in the guide.",
    "es": "Ningún arquitecto con ese nombre en la guía.",
    "where": [
-    "src/artguide/artguide.ts:119"
+    "src/artguide/artguide.ts:134"
    ]
   },
   {
    "en": "No artist by that name in the guide.",
    "es": "Ningún artista con ese nombre en la guía.",
    "where": [
-    "src/artguide/artguide.ts:118"
+    "src/artguide/artguide.ts:133"
    ]
   },
   {
@@ -19358,7 +19555,7 @@
    "en": "No one knows where the land was this long ago",
    "es": "Nadie sabe dónde estaba la tierra hace tanto tiempo",
    "where": [
-    "src/then/machine.ts:371"
+    "src/then/machine.ts:398"
    ]
   },
   {
@@ -19471,7 +19668,7 @@
    "en": "No state or people on the map",
    "es": "Sin estado ni pueblo en el mapa",
    "where": [
-    "src/then/machine.ts:589"
+    "src/then/machine.ts:630"
    ]
   },
   {
@@ -19592,7 +19789,7 @@
    "en": "None of {0}’s museums is among the {1} of the art guide; Museums lists them all.",
    "es": "Ninguno de los museos de {0} está entre los {1} de la guía de arte; Museos los muestra todos.",
    "where": [
-    "src/artguide/artguide.ts:212"
+    "src/artguide/artguide.ts:227"
    ]
   },
   {
@@ -19600,6 +19797,13 @@
    "es": "Ninguna todavía.",
    "where": [
     "src/ui/terrain.ts:157"
+   ]
+  },
+  {
+   "en": "None: the nearest bright one, {0}, was {1}° away",
+   "es": "Ninguna: la brillante más cercana, {0}, estaba a {1}°",
+   "where": [
+    "src/then/extras.ts:55"
    ]
   },
   {
@@ -19704,6 +19908,13 @@
    "es": "No en {0}",
    "where": [
     "src/legacy/legacy.ts:401"
+   ]
+  },
+  {
+   "en": "Not known: at the last place known ({0})",
+   "es": "No se sabe: en el último lugar conocido ({0})",
+   "where": [
+    "src/layers/packs/artmap.ts:211"
    ]
   },
   {
@@ -19843,7 +20054,7 @@
    "en": "Notable buildings coloured by style, from Gothic cathedrals to Art Nouveau and today’s towers, with their architects.",
    "es": "Edificios destacados coloreados por estilo, de las catedrales góticas al art nouveau y las torres de hoy, con sus arquitectos.",
    "where": [
-    "src/layers/packs/artmap.ts:203"
+    "src/layers/packs/artmap.ts:268"
    ]
   },
   {
@@ -19917,7 +20128,7 @@
    "en": "Nothing matches those filters here.",
    "es": "Nada coincide con esos filtros aquí.",
    "where": [
-    "src/artguide/artguide.ts:245"
+    "src/artguide/artguide.ts:260"
    ]
   },
   {
@@ -20027,7 +20238,7 @@
    "en": "Now in",
    "es": "Hoy en",
    "where": [
-    "src/artguide/cards.ts:32",
+    "src/artguide/cards.ts:47",
     "src/modes/stories.ts:1591"
    ]
   },
@@ -20195,7 +20406,7 @@
    "en": "Official site",
    "es": "Sitio oficial",
    "where": [
-    "src/artguide/cards.ts:50",
+    "src/artguide/cards.ts:68",
     "src/guide/guide.ts:592"
    ]
   },
@@ -20604,10 +20815,10 @@
    "es": "En el mapa",
    "where": [
     "src/app/i18n.ts:323",
-    "src/artguide/artguide.ts:98",
+    "src/artguide/artguide.ts:113",
     "src/green/finder.ts:78",
     "src/guide/guide.ts:432",
-    "src/learn/progress.ts:200"
+    "src/learn/progress.ts:202"
    ]
   },
   {
@@ -20679,7 +20890,7 @@
    "es": "Tal día como hoy",
    "where": [
     "src/addons/learn.ts:140",
-    "src/features.ts:173",
+    "src/features.ts:174",
     "src/learn/learn.ts:297",
     "src/learn/learn.ts:2932"
    ]
@@ -20891,7 +21102,7 @@
    "en": "Only the view’s",
    "es": "Solo los de la vista",
    "where": [
-    "src/ui/playlists.ts:243"
+    "src/ui/playlists.ts:267"
    ]
   },
   {
@@ -20940,28 +21151,28 @@
    "en": "Open 30 past species in Deep time",
    "es": "Abre 30 especies del pasado en el tiempo profundo",
    "where": [
-    "src/learn/progress.ts:142"
+    "src/learn/progress.ts:144"
    ]
   },
   {
    "en": "Open 40 legacies of the past",
    "es": "Abre 40 legados del pasado",
    "where": [
-    "src/learn/progress.ts:139"
+    "src/learn/progress.ts:141"
    ]
   },
   {
    "en": "Open 50 masterpieces",
    "es": "Abre 50 obras maestras",
    "where": [
-    "src/learn/progress.ts:132"
+    "src/learn/progress.ts:134"
    ]
   },
   {
    "en": "Open Deep time here",
    "es": "Abrir el tiempo profundo aquí",
    "where": [
-    "src/then/machine.ts:696"
+    "src/then/machine.ts:755"
    ]
   },
   {
@@ -21277,7 +21488,8 @@
    "where": [
     "src/play/lifeguess.ts:147",
     "src/play/pin.ts:145",
-    "src/play/rounds.ts:158"
+    "src/play/rounds.ts:158",
+    "src/play/whenguess.ts:176"
    ]
   },
   {
@@ -21306,7 +21518,7 @@
    "en": "Outline",
    "es": "Silueta",
    "where": [
-    "src/play/menu.ts:32",
+    "src/play/menu.ts:33",
     "src/play/outline.ts:191",
     "src/play/outline.ts:198"
    ]
@@ -21323,14 +21535,14 @@
    "en": "Over North America and northern Europe, besides Greenland and Antarctica",
    "es": "Sobre América del Norte y el norte de Europa, además de Groenlandia y la Antártida",
    "where": [
-    "src/then/machine.ts:180"
+    "src/then/machine.ts:206"
    ]
   },
   {
    "en": "Over North America, besides Greenland and Antarctica",
    "es": "Sobre América del Norte, además de Groenlandia y la Antártida",
    "where": [
-    "src/then/machine.ts:181"
+    "src/then/machine.ts:207"
    ]
   },
   {
@@ -21344,7 +21556,7 @@
    "en": "Over northern Europe, besides Greenland and Antarctica",
    "es": "Sobre el norte de Europa, además de Groenlandia y la Antártida",
    "where": [
-    "src/then/machine.ts:182"
+    "src/then/machine.ts:208"
    ]
   },
   {
@@ -21393,7 +21605,7 @@
    "en": "Oxygen in the air",
    "es": "Oxígeno en el aire",
    "where": [
-    "src/then/machine.ts:667"
+    "src/then/machine.ts:720"
    ]
   },
   {
@@ -21465,6 +21677,13 @@
    "es": "Pagado sobre todo por católicos brasileños, tardó nueve años en construirse: una estructura de hormigón revestida de piedra jabón, con un rostro del escultor rumano Gheorghe Leonida. Se inauguró el 12 de octubre de 1931.",
    "where": [
     "src/learn/tours.ts:346"
+   ]
+  },
+  {
+   "en": "Painted",
+   "es": "Pintada",
+   "where": [
+    "src/artguide/journeys.ts:106"
    ]
   },
   {
@@ -21736,7 +21955,7 @@
     "src/learn/learn.ts:2748",
     "src/master/master.ts:918",
     "src/space/around.ts:1261",
-    "src/then/machine.ts:637"
+    "src/then/machine.ts:679"
    ]
   },
   {
@@ -21780,7 +21999,8 @@
    "es": "Personas",
    "where": [
     "src/fill/fill.ts:53",
-    "src/guide/guide.ts:50"
+    "src/guide/guide.ts:50",
+    "src/then/machine.ts:790"
    ]
   },
   {
@@ -21794,7 +22014,7 @@
    "en": "People in the world",
    "es": "Personas en el mundo",
    "where": [
-    "src/then/machine.ts:653"
+    "src/then/machine.ts:704"
    ]
   },
   {
@@ -21845,14 +22065,14 @@
    "en": "Perfect continent",
    "es": "Continente perfecto",
    "where": [
-    "src/learn/progress.ts:192"
+    "src/learn/progress.ts:194"
    ]
   },
   {
    "en": "Perfect country",
    "es": "País perfecto",
    "where": [
-    "src/learn/progress.ts:198"
+    "src/learn/progress.ts:200"
    ]
   },
   {
@@ -21880,7 +22100,7 @@
    "en": "Period",
    "es": "Época",
    "where": [
-    "src/layers/packs/artmap.ts:119",
+    "src/layers/packs/artmap.ts:161",
     "src/layers/packs/heritage.ts:436"
    ]
   },
@@ -22176,7 +22396,7 @@
    "en": "Picture: Wikimedia Commons",
    "es": "Imagen: Wikimedia Commons",
    "where": [
-    "src/artguide/cards.ts:16",
+    "src/artguide/cards.ts:18",
     "src/master/extra.ts:296"
    ]
   },
@@ -22184,7 +22404,7 @@
    "en": "Picture: {0}{1} · Wikimedia Commons",
    "es": "Imagen: {0}{1} · Wikimedia Commons",
    "where": [
-    "src/artguide/cards.ts:19"
+    "src/artguide/cards.ts:21"
    ]
   },
   {
@@ -22205,7 +22425,7 @@
    "en": "Pin it",
    "es": "Pon el pin",
    "where": [
-    "src/play/menu.ts:27",
+    "src/play/menu.ts:28",
     "src/play/pin.ts:138",
     "src/play/pin.ts:148"
    ]
@@ -22266,7 +22486,7 @@
    "where": [
     "src/layers/timezones.ts:97",
     "src/legacy/legacy.ts:66",
-    "src/play/menu.ts:160",
+    "src/play/menu.ts:164",
     "src/ui/search.ts:86"
    ]
   },
@@ -22305,7 +22525,7 @@
    "en": "Plan a trip",
    "es": "Planear un viaje",
    "where": [
-    "src/artguide/artguide.ts:149",
+    "src/artguide/artguide.ts:164",
     "src/green/cards.ts:100",
     "src/green/cards.ts:123",
     "src/green/cards.ts:182",
@@ -22362,9 +22582,9 @@
    "en": "Planets and moons",
    "es": "Planetas y lunas",
    "where": [
-    "src/ui/ambient.ts:255",
-    "src/ui/playlists.ts:268",
-    "src/ui/playlists.ts:271"
+    "src/ui/ambient.ts:260",
+    "src/ui/playlists.ts:292",
+    "src/ui/playlists.ts:295"
    ]
   },
   {
@@ -22496,7 +22716,7 @@
     "src/fill/states.ts:533",
     "src/master/master.ts:1281",
     "src/onmap/onmap.ts:617",
-    "src/play/menu.ts:175"
+    "src/play/menu.ts:179"
    ]
   },
   {
@@ -22528,7 +22748,7 @@
    "en": "Play my playlist",
    "es": "Reproducir mi lista",
    "where": [
-    "src/ui/playlists.ts:299"
+    "src/ui/playlists.ts:323"
    ]
   },
   {
@@ -22577,8 +22797,8 @@
    "en": "Play through the stops",
    "es": "Recorrer las paradas",
    "where": [
-    "src/then/machine.ts:444",
-    "src/then/machine.ts:637"
+    "src/then/machine.ts:471",
+    "src/then/machine.ts:679"
    ]
   },
   {
@@ -22666,6 +22886,13 @@
    "es": "Oso polar · Churchill",
    "where": [
     "src/learn/tours.ts:886"
+   ]
+  },
+  {
+   "en": "Pole star",
+   "es": "Estrella polar",
+   "where": [
+    "src/then/machine.ts:715"
    ]
   },
   {
@@ -22895,7 +23122,7 @@
    "en": "Put all six on the map at the first check",
    "es": "Coloca los seis en el mapa a la primera",
    "where": [
-    "src/learn/progress.ts:201"
+    "src/learn/progress.ts:203"
    ]
   },
   {
@@ -22916,9 +23143,9 @@
    "en": "Put it on the map",
    "es": "Ponlo en el mapa",
    "where": [
-    "src/features.ts:128",
-    "src/features.ts:161",
-    "src/features.ts:200",
+    "src/features.ts:129",
+    "src/features.ts:162",
+    "src/features.ts:201",
     "src/onmap/onmap.ts:82",
     "src/onmap/onmap.ts:382"
    ]
@@ -22935,7 +23162,7 @@
    "en": "Put it on the map: today",
    "es": "Ponlo en el mapa: hoy",
    "where": [
-    "src/features.ts:202",
+    "src/features.ts:203",
     "src/onmap/onmap.ts:649"
    ]
   },
@@ -23129,14 +23356,14 @@
    "en": "Reach the daily goal 30 days in a row",
    "es": "Cumple la meta diaria 30 días seguidos",
    "where": [
-    "src/learn/progress.ts:189"
+    "src/learn/progress.ts:191"
    ]
   },
   {
    "en": "Reach the daily goal 7 days in a row",
    "es": "Cumple la meta diaria 7 días seguidos",
    "where": [
-    "src/learn/progress.ts:188"
+    "src/learn/progress.ts:190"
    ]
   },
   {
@@ -23161,7 +23388,7 @@
     "src/deeptime/deeptime.ts:1202",
     "src/learn/learn.ts:2763",
     "src/modes/stories.ts:1789",
-    "src/ui/ambient.ts:91"
+    "src/ui/ambient.ts:93"
    ]
   },
   {
@@ -23175,7 +23402,7 @@
    "en": "Read each view aloud",
    "es": "Leer cada vista en voz alta",
    "where": [
-    "src/ui/playlists.ts:310"
+    "src/ui/playlists.ts:334"
    ]
   },
   {
@@ -23218,6 +23445,13 @@
    "es": "Leer en voz alta las visitas guiadas y las historias",
    "where": [
     "src/ui/settings.ts:169"
+   ]
+  },
+  {
+   "en": "Reader of borders",
+   "es": "Lector de fronteras",
+   "where": [
+    "src/learn/progress.ts:130"
    ]
   },
   {
@@ -23357,8 +23591,8 @@
    "en": "Region of the day",
    "es": "Región del día",
    "where": [
-    "src/features.ts:150",
-    "src/features.ts:190",
+    "src/features.ts:151",
+    "src/features.ts:191",
     "src/fill/fill.ts:490",
     "src/fill/fill.ts:883"
    ]
@@ -23396,7 +23630,7 @@
    "en": "Relearn 20 countries you had forgotten",
    "es": "Vuelve a aprender 20 países que habías olvidado",
    "where": [
-    "src/learn/progress.ts:203"
+    "src/learn/progress.ts:205"
    ]
   },
   {
@@ -23449,42 +23683,42 @@
    "en": "Remind me of Put it on the map’s puzzle",
    "es": "Recuérdame el reto de Ponlo en el mapa",
    "where": [
-    "src/features.ts:201"
+    "src/features.ts:202"
    ]
   },
   {
    "en": "Remind me of the Daily challenge",
    "es": "Recuérdame el Reto del día",
    "where": [
-    "src/features.ts:181"
+    "src/features.ts:182"
    ]
   },
   {
    "en": "Remind me of the country of the day",
    "es": "Recuérdame el país del día",
    "where": [
-    "src/features.ts:196"
+    "src/features.ts:197"
    ]
   },
   {
    "en": "Remind me of the map games’ puzzles",
    "es": "Recuérdame los retos de los juegos en el mapa",
    "where": [
-    "src/features.ts:206"
+    "src/features.ts:207"
    ]
   },
   {
    "en": "Remind me of the region of the day",
    "es": "Recuérdame la región del día",
    "where": [
-    "src/features.ts:191"
+    "src/features.ts:192"
    ]
   },
   {
    "en": "Remind me to practise {0}",
    "es": "Recuérdame practicar {0}",
    "where": [
-    "src/features.ts:186"
+    "src/features.ts:187"
    ]
   },
   {
@@ -23500,7 +23734,7 @@
    "en": "Reminders",
    "es": "Recordatorios",
    "where": [
-    "src/features.ts:178",
+    "src/features.ts:179",
     "src/today/reminders.ts:375"
    ]
   },
@@ -23764,7 +23998,8 @@
    "en": "Right: {0} points.",
    "es": "¡Correcto! {0} puntos.",
    "where": [
-    "src/play/lifeguess.ts:176"
+    "src/play/lifeguess.ts:176",
+    "src/play/whenguess.ts:206"
    ]
   },
   {
@@ -23870,7 +24105,7 @@
    "en": "Rivers, mountains and seas",
    "es": "Ríos, montañas y mares",
    "where": [
-    "src/learn/progress.ts:184",
+    "src/learn/progress.ts:186",
     "src/master/master.ts:53"
    ]
   },
@@ -23970,8 +24205,8 @@
    "es": "Velocidad de giro",
    "where": [
     "src/app/i18n.ts:70",
-    "src/ui/playlists.ts:307",
-    "src/ui/playlists.ts:307"
+    "src/ui/playlists.ts:331",
+    "src/ui/playlists.ts:331"
    ]
   },
   {
@@ -24497,15 +24732,15 @@
    "en": "Sea",
    "es": "Mar",
    "where": [
-    "src/then/machine.ts:371",
-    "src/then/machine.ts:391"
+    "src/then/machine.ts:398",
+    "src/then/machine.ts:418"
    ]
   },
   {
    "en": "Sea as today",
    "es": "Mar como hoy",
    "where": [
-    "src/then/machine.ts:622"
+    "src/then/machine.ts:664"
    ]
   },
   {
@@ -24550,15 +24785,15 @@
    "where": [
     "src/deeptime/deeptime.ts:677",
     "src/layers/packs/ocean.ts:165",
-    "src/then/machine.ts:393"
+    "src/then/machine.ts:420"
    ]
   },
   {
    "en": "Sea level against today",
    "es": "Nivel del mar respecto de hoy",
    "where": [
-    "src/then/machine.ts:656",
-    "src/then/machine.ts:670"
+    "src/then/machine.ts:707",
+    "src/then/machine.ts:723"
    ]
   },
   {
@@ -24594,14 +24829,14 @@
    "en": "Sea {0} m higher",
    "es": "Mar {0} m más alto",
    "where": [
-    "src/then/machine.ts:622"
+    "src/then/machine.ts:664"
    ]
   },
   {
    "en": "Sea {0} m lower",
    "es": "Mar {0} m más bajo",
    "where": [
-    "src/then/machine.ts:622"
+    "src/then/machine.ts:664"
    ]
   },
   {
@@ -24622,7 +24857,7 @@
    "en": "Search artists and architects",
    "es": "Buscar artistas y arquitectos",
    "where": [
-    "src/artguide/artguide.ts:100"
+    "src/artguide/artguide.ts:115"
    ]
   },
   {
@@ -24678,8 +24913,8 @@
    "en": "Seconds on each view: ",
    "es": "Segundos en cada vista: ",
    "where": [
-    "src/ui/playlists.ts:305",
-    "src/ui/playlists.ts:306"
+    "src/ui/playlists.ts:329",
+    "src/ui/playlists.ts:330"
    ]
   },
   {
@@ -24717,56 +24952,56 @@
    "en": "See 10 Messier objects",
    "es": "Observa 10 objetos Messier",
    "where": [
-    "src/learn/progress.ts:151"
+    "src/learn/progress.ts:153"
    ]
   },
   {
    "en": "See 10 galaxies",
    "es": "Observa 10 galaxias",
    "where": [
-    "src/learn/progress.ts:156"
+    "src/learn/progress.ts:158"
    ]
   },
   {
    "en": "See 25 Caldwell objects",
    "es": "Observa 25 objetos Caldwell",
    "where": [
-    "src/learn/progress.ts:154"
+    "src/learn/progress.ts:156"
    ]
   },
   {
    "en": "See 5 globular clusters",
    "es": "Observa 5 cúmulos globulares",
    "where": [
-    "src/learn/progress.ts:158"
+    "src/learn/progress.ts:160"
    ]
   },
   {
    "en": "See 5 planetary nebulae",
    "es": "Observa 5 nebulosas planetarias",
    "where": [
-    "src/learn/progress.ts:157"
+    "src/learn/progress.ts:159"
    ]
   },
   {
    "en": "See 50 Messier objects",
    "es": "Observa 50 objetos Messier",
    "where": [
-    "src/learn/progress.ts:152"
+    "src/learn/progress.ts:154"
    ]
   },
   {
    "en": "See all 109 Caldwell objects",
    "es": "Observa los 109 objetos Caldwell",
    "where": [
-    "src/learn/progress.ts:155"
+    "src/learn/progress.ts:157"
    ]
   },
   {
    "en": "See all 110 Messier objects",
    "es": "Observa los 110 objetos Messier",
    "where": [
-    "src/learn/progress.ts:153"
+    "src/learn/progress.ts:155"
    ]
   },
   {
@@ -24780,7 +25015,14 @@
    "en": "See five masterpieces travelling as little as you can.",
    "es": "Ve cinco obras maestras viajando lo menos posible.",
    "where": [
-    "src/play/menu.ts:33"
+    "src/play/menu.ts:34"
+   ]
+  },
+  {
+   "en": "See it",
+   "es": "Verlo",
+   "where": [
+    "src/then/machine.ts:775"
    ]
   },
   {
@@ -24835,7 +25077,7 @@
    "en": "See the asteroid that ended the dinosaurs strike",
    "es": "Mira impactar el asteroide que acabó con los dinosaurios",
    "where": [
-    "src/learn/progress.ts:145"
+    "src/learn/progress.ts:147"
    ]
   },
   {
@@ -24900,7 +25142,7 @@
    "en": "Seeing double",
    "es": "Viendo doble",
    "where": [
-    "src/learn/progress.ts:159"
+    "src/learn/progress.ts:161"
    ]
   },
   {
@@ -24998,7 +25240,7 @@
    "en": "Set a date on the bar to see the world then.",
    "es": "Elige una fecha en la barra para ver el mundo de entonces.",
    "where": [
-    "src/then/machine.ts:682"
+    "src/then/machine.ts:735"
    ]
   },
   {
@@ -25050,7 +25292,7 @@
     "src/app/i18n.ts:46",
     "src/layers/imagery.ts:89",
     "src/master/master.ts:1313",
-    "src/ui/playlists.ts:304"
+    "src/ui/playlists.ts:328"
    ]
   },
   {
@@ -25254,11 +25496,11 @@
    "en": "Show",
    "es": "Mostrar",
    "where": [
+    "src/layers/packs/artmap.ts:157",
     "src/layers/packs/born.ts:112",
     "src/layers/packs/earth.ts:275",
     "src/layers/packs/facts.ts:89",
-    "src/layers/packs/facts.ts:197",
-    "src/layers/packs/green.ts:231"
+    "src/layers/packs/facts.ts:197"
    ]
   },
   {
@@ -25318,10 +25560,10 @@
    "en": "Show on the map",
    "es": "Ver en el mapa",
    "where": [
-    "src/artguide/artguide.ts:147",
-    "src/artguide/cards.ts:35",
-    "src/artguide/cards.ts:48",
-    "src/artguide/cards.ts:64",
+    "src/artguide/artguide.ts:162",
+    "src/artguide/cards.ts:50",
+    "src/artguide/cards.ts:66",
+    "src/artguide/cards.ts:102",
     "src/guide/guide.ts:281"
    ]
   },
@@ -25364,7 +25606,7 @@
    "en": "Show the clock",
    "es": "Mostrar el reloj",
    "where": [
-    "src/ui/playlists.ts:311"
+    "src/ui/playlists.ts:335"
    ]
   },
   {
@@ -25379,6 +25621,13 @@
    "es": "Mostrar la leyenda",
    "where": [
     "src/ui/shell.ts:254"
+   ]
+  },
+  {
+   "en": "Show the names (−400)",
+   "es": "Mostrar los nombres (−400)",
+   "where": [
+    "src/play/whenguess.ts:197"
    ]
   },
   {
@@ -25607,7 +25856,14 @@
    "en": "Since then:",
    "es": "Desde entonces:",
    "where": [
-    "src/then/machine.ts:686"
+    "src/then/machine.ts:739"
+   ]
+  },
+  {
+   "en": "Since you were born:",
+   "es": "Desde que naciste:",
+   "where": [
+    "src/then/machine.ts:739"
    ]
   },
   {
@@ -25663,21 +25919,21 @@
    "en": "Six places in {0} to put on the map",
    "es": "Seis lugares de {0} para poner en el mapa",
    "where": [
-    "src/features.ts:202"
+    "src/features.ts:203"
    ]
   },
   {
    "en": "Six places of a country to put on the map, Wordle style",
    "es": "Seis lugares de un país para poner en el mapa, al estilo Wordle",
    "where": [
-    "src/features.ts:128"
+    "src/features.ts:129"
    ]
   },
   {
    "en": "Six places to put on the map",
    "es": "Seis lugares para poner en el mapa",
    "where": [
-    "src/features.ts:202"
+    "src/features.ts:203"
    ]
   },
   {
@@ -25914,14 +26170,14 @@
    "en": "Solve a Put it on the map puzzle",
    "es": "Resuelve un reto de Ponlo en el mapa",
    "where": [
-    "src/learn/progress.ts:200"
+    "src/learn/progress.ts:202"
    ]
   },
   {
    "en": "Solve seven puzzles of the day in Put it on the map",
    "es": "Resuelve siete retos del día en Ponlo en el mapa",
    "where": [
-    "src/learn/progress.ts:202"
+    "src/learn/progress.ts:204"
    ]
   },
   {
@@ -25984,7 +26240,7 @@
    "en": "Something from the past that we still use today",
    "es": "Algo del pasado que todavía usamos hoy",
    "where": [
-    "src/features.ts:244"
+    "src/features.ts:245"
    ]
   },
   {
@@ -26078,7 +26334,7 @@
    "en": "Sources: Our World in Data (HYDE, Gapminder, UN), NOAA ice cores and Mauna Loa, HadCRUT5, Kaufman et al. 2020, Spratt and Lisiecki 2016.",
    "es": "Fuentes: Our World in Data (HYDE, Gapminder, ONU), núcleos de hielo y Mauna Loa de la NOAA, HadCRUT5, Kaufman et al. 2020, Spratt y Lisiecki 2016.",
    "where": [
-    "src/then/machine.ts:701"
+    "src/then/machine.ts:762"
    ]
   },
   {
@@ -26251,7 +26507,7 @@
    "en": "Split 10 double stars",
    "es": "Separa 10 estrellas dobles",
    "where": [
-    "src/learn/progress.ts:159"
+    "src/learn/progress.ts:161"
    ]
   },
   {
@@ -26387,14 +26643,14 @@
    "en": "Stardust",
    "es": "Polvo de estrellas",
    "where": [
-    "src/learn/progress.ts:144"
+    "src/learn/progress.ts:146"
    ]
   },
   {
    "en": "Stargazer",
    "es": "Observador de estrellas",
    "where": [
-    "src/learn/progress.ts:149"
+    "src/learn/progress.ts:151"
    ]
   },
   {
@@ -26444,7 +26700,7 @@
    "en": "Start again from zero",
    "es": "Empezar de cero",
    "where": [
-    "src/learn/progress.ts:387"
+    "src/learn/progress.ts:389"
    ]
   },
   {
@@ -26511,7 +26767,7 @@
    "en": "State capitals",
    "es": "Capitales de estados",
    "where": [
-    "src/learn/progress.ts:197",
+    "src/learn/progress.ts:199",
     "src/master/master.ts:48"
    ]
   },
@@ -26743,7 +26999,7 @@
    "en": "Streak",
    "es": "Racha",
    "where": [
-    "src/learn/progress.ts:362"
+    "src/learn/progress.ts:364"
    ]
   },
   {
@@ -26799,8 +27055,8 @@
    "en": "Style",
    "es": "Estilo",
    "where": [
-    "src/artguide/cards.ts:60",
-    "src/layers/packs/artmap.ts:208"
+    "src/artguide/cards.ts:98",
+    "src/layers/packs/artmap.ts:273"
    ]
   },
   {
@@ -26900,7 +27156,7 @@
    "en": "Sunrise race",
    "es": "Carrera del amanecer",
    "where": [
-    "src/play/menu.ts:36",
+    "src/play/menu.ts:37",
     "src/play/rounds.ts:390"
    ]
   },
@@ -26995,8 +27251,8 @@
    "en": "Take it off the map",
    "es": "Quitarlo del mapa",
    "where": [
-    "src/artguide/artguide.ts:309",
-    "src/artguide/artguide.ts:309"
+    "src/artguide/artguide.ts:324",
+    "src/artguide/artguide.ts:324"
    ]
   },
   {
@@ -27159,14 +27415,14 @@
    "en": "Tap a place for what it was like then.",
    "es": "Toca un lugar para ver cómo era entonces.",
    "where": [
-    "src/then/machine.ts:601"
+    "src/then/machine.ts:642"
    ]
   },
   {
    "en": "Tap a place for who held it. Old borders are approximate.",
    "es": "Toca un lugar para ver quién lo tenía. Las fronteras antiguas son aproximadas.",
    "where": [
-    "src/then/machine.ts:586"
+    "src/then/machine.ts:627"
    ]
   },
   {
@@ -27303,7 +27559,14 @@
    "en": "Tap one for its best-known works and the city’s art guide. Close up, museums that overlap move apart.",
    "es": "Toca uno para ver sus obras más conocidas y la guía de arte de la ciudad. De cerca, los museos que se enciman se separan.",
    "where": [
-    "src/layers/packs/artmap.ts:59"
+    "src/layers/packs/artmap.ts:63"
+   ]
+  },
+  {
+   "en": "Tap one for its works and lines to the museums that hold them now.",
+   "es": "Toca uno para ver sus obras y líneas a los museos que las tienen hoy.",
+   "where": [
+    "src/layers/packs/artmap.ts:202"
    ]
   },
   {
@@ -27597,7 +27860,7 @@
    "en": "Tell every look-alike flag apart",
    "es": "Distingue todas las banderas parecidas",
    "where": [
-    "src/learn/progress.ts:185"
+    "src/learn/progress.ts:187"
    ]
   },
   {
@@ -27660,7 +27923,7 @@
    "en": "Temperature against 1850–1900",
    "es": "Temperatura respecto de 1850–1900",
    "where": [
-    "src/then/machine.ts:655"
+    "src/then/machine.ts:706"
    ]
   },
   {
@@ -27766,7 +28029,7 @@
    "en": "That is not a date I can read. Try 1066, 500 BC, 21,000 years ago or 66 Ma.",
    "es": "No entiendo esa fecha. Prueba con 1066, 500 a. C., hace 21 000 años o 66 Ma.",
    "where": [
-    "src/then/machine.ts:562"
+    "src/then/machine.ts:603"
    ]
   },
   {
@@ -29628,14 +29891,14 @@
    "en": "The architecture guide could not be loaded.",
    "es": "No se pudo cargar la guía de arquitectura.",
    "where": [
-    "src/artguide/artguide.ts:252"
+    "src/artguide/artguide.ts:267"
    ]
   },
   {
    "en": "The art guide could not be loaded.",
    "es": "No se pudo cargar la guía de arte.",
    "where": [
-    "src/artguide/artguide.ts:210"
+    "src/artguide/artguide.ts:225"
    ]
   },
   {
@@ -29713,7 +29976,7 @@
    "en": "The best-known works first (by how many Wikipedias write about them). Tap one for its card and picture.",
    "es": "Las obras más conocidas primero (según cuántas Wikipedias escriben sobre ellas). Toca una para ver su ficha y su imagen.",
    "where": [
-    "src/artguide/artguide.ts:246"
+    "src/artguide/artguide.ts:261"
    ]
   },
   {
@@ -29762,7 +30025,7 @@
    "en": "The buildings begun by then",
    "es": "Los edificios empezados hasta entonces",
    "where": [
-    "src/layers/packs/artmap.ts:207"
+    "src/layers/packs/artmap.ts:272"
    ]
   },
   {
@@ -29888,8 +30151,8 @@
    "en": "The city’s art guide",
    "es": "Guía de arte de la ciudad",
    "where": [
-    "src/artguide/cards.ts:38",
-    "src/artguide/cards.ts:51",
+    "src/artguide/cards.ts:53",
+    "src/artguide/cards.ts:69",
     "src/modes/stories.ts:1592"
    ]
   },
@@ -29897,7 +30160,7 @@
    "en": "The city’s guide",
    "es": "Guía de la ciudad",
    "where": [
-    "src/artguide/cards.ts:66"
+    "src/artguide/cards.ts:104"
    ]
   },
   {
@@ -29967,7 +30230,7 @@
    "en": "The continents where they were then, with their seas. Tap the land for what lived there; Deep time tells the whole story.",
    "es": "Los continentes donde estaban entonces, con sus mares. Toca la tierra para ver qué vivía allí; Tiempo profundo cuenta toda la historia.",
    "where": [
-    "src/then/machine.ts:581"
+    "src/then/machine.ts:622"
    ]
   },
   {
@@ -30030,7 +30293,7 @@
    "en": "The daily route 7 days in a row",
    "es": "La ruta del día 7 días seguidos",
    "where": [
-    "src/learn/progress.ts:204"
+    "src/learn/progress.ts:206"
    ]
   },
   {
@@ -30617,6 +30880,13 @@
    ]
   },
   {
+   "en": "The globe at a hidden date: when were the borders like this?",
+   "es": "El globo en una fecha oculta: ¿cuándo eran así las fronteras?",
+   "where": [
+    "src/play/menu.ts:39"
+   ]
+  },
+  {
    "en": "The globe flies to a place: which of four animals lives there?",
    "es": "El globo vuela a un lugar: ¿cuál de cuatro animales vive allí?",
    "where": [
@@ -30634,7 +30904,7 @@
    "en": "The globe turns with the filters you have on.",
    "es": "El globo gira con los filtros que tienes puestos.",
    "where": [
-    "src/ui/playlists.ts:266"
+    "src/ui/playlists.ts:290"
    ]
   },
   {
@@ -31047,7 +31317,7 @@
    "en": "The museums of the art guide, sized by visitors a year; a tap shows their best-known works.",
    "es": "Los museos de la guía de arte, por visitantes al año; un toque muestra sus obras más conocidas.",
    "where": [
-    "src/layers/packs/artmap.ts:33"
+    "src/layers/packs/artmap.ts:37"
    ]
   },
   {
@@ -31484,7 +31754,7 @@
    "en": "The sea was {0} m lower: the land past the dashed line was dry.",
    "es": "El mar estaba {0} m más bajo: la tierra más allá de la línea discontinua estaba seca.",
    "where": [
-    "src/then/machine.ts:600"
+    "src/then/machine.ts:641"
    ]
   },
   {
@@ -31620,6 +31890,20 @@
     "src/sky/scope-guide.ts:123",
     "src/sky/scope-views.ts:151",
     "src/sky/scope-yoursky.ts:362"
+   ]
+  },
+  {
+   "en": "The sky that night",
+   "es": "El cielo esa noche",
+   "where": [
+    "src/then/machine.ts:750"
+   ]
+  },
+  {
+   "en": "The sky that night: the Moon and the planets where they were, the stars turned by the slow wobble of the Earth’s axis (their own drift over the centuries is not shown).",
+   "es": "El cielo esa noche: la Luna y los planetas donde estaban, las estrellas giradas por el lento bamboleo del eje de la Tierra (no se muestra su propia deriva a lo largo de los siglos).",
+   "where": [
+    "src/then/machine.ts:760"
    ]
   },
   {
@@ -31937,7 +32221,7 @@
    "en": "The whole Caldwell catalogue",
    "es": "Todo el catálogo Caldwell",
    "where": [
-    "src/learn/progress.ts:155"
+    "src/learn/progress.ts:157"
    ]
   },
   {
@@ -31952,7 +32236,7 @@
    "en": "The whole Messier catalogue",
    "es": "Todo el catálogo Messier",
    "where": [
-    "src/learn/progress.ts:153"
+    "src/learn/progress.ts:155"
    ]
   },
   {
@@ -31987,7 +32271,7 @@
    "en": "The whole world in a marathon, without a mistake",
    "es": "El mundo entero en un maratón, sin un error",
    "where": [
-    "src/learn/progress.ts:187"
+    "src/learn/progress.ts:189"
    ]
   },
   {
@@ -32012,17 +32296,10 @@
    ]
   },
   {
-   "en": "The works made by then, in the museums that hold them today",
-   "es": "Las obras hechas hasta entonces, en los museos que las tienen hoy",
-   "where": [
-    "src/layers/packs/artmap.ts:116"
-   ]
-  },
-  {
    "en": "The world filled",
    "es": "El mundo coloreado",
    "where": [
-    "src/learn/progress.ts:193"
+    "src/learn/progress.ts:195"
    ]
   },
   {
@@ -32033,18 +32310,33 @@
    ]
   },
   {
+   "en": "The world in {0}, the year you were born",
+   "es": "El mundo en {0}, el año en que naciste",
+   "where": [
+    "src/then/machine.ts:763"
+   ]
+  },
+  {
+   "en": "The world the year I was born, {0}",
+   "es": "El mundo el año en que nací, {0}",
+   "where": [
+    "src/then/machine.ts:787"
+   ]
+  },
+  {
    "en": "The world then",
    "es": "El mundo entonces",
    "where": [
-    "src/then/machine.ts:451",
-    "src/then/machine.ts:451"
+    "src/then/machine.ts:478",
+    "src/then/machine.ts:478",
+    "src/then/machine.ts:819"
    ]
   },
   {
    "en": "The world today",
    "es": "El mundo hoy",
    "where": [
-    "src/then/machine.ts:702"
+    "src/then/machine.ts:763"
    ]
   },
   {
@@ -32055,17 +32347,24 @@
    ]
   },
   {
-   "en": "The world: {0}",
-   "es": "El mundo: {0}",
+   "en": "The world when you were born",
+   "es": "El mundo cuando naciste",
    "where": [
-    "src/then/machine.ts:702"
+    "src/then/machine.ts:784"
    ]
   },
   {
-   "en": "The world’s best-known paintings, sculptures and treasures where they hang today, by kind and period.",
-   "es": "Las pinturas, esculturas y tesoros más conocidos del mundo donde se exhiben hoy, por tipo y época.",
+   "en": "The world: {0}",
+   "es": "El mundo: {0}",
    "where": [
-    "src/layers/packs/artmap.ts:112"
+    "src/then/machine.ts:763"
+   ]
+  },
+  {
+   "en": "The world’s best-known paintings, sculptures and treasures where they hang today, or where they were made or found; a tap shows each one’s journey.",
+   "es": "Las pinturas, esculturas y tesoros más conocidos del mundo donde se exhiben hoy, o donde se hicieron o se hallaron; un toque muestra el recorrido de cada uno.",
+   "where": [
+    "src/layers/packs/artmap.ts:151"
    ]
   },
   {
@@ -32101,6 +32400,13 @@
    "es": "El año sin verano",
    "where": [
     "src/learn/tours.ts:665"
+   ]
+  },
+  {
+   "en": "The year you were born",
+   "es": "El año en que naciste",
+   "where": [
+    "src/then/machine.ts:773"
    ]
   },
   {
@@ -32184,10 +32490,25 @@
    "en": "Then",
    "es": "Entonces",
    "where": [
-    "src/then/machine.ts:372",
-    "src/then/machine.ts:387",
-    "src/then/machine.ts:390",
-    "src/then/machine.ts:391"
+    "src/artguide/cards.ts:46",
+    "src/then/machine.ts:399",
+    "src/then/machine.ts:414",
+    "src/then/machine.ts:417",
+    "src/then/machine.ts:418"
+   ]
+  },
+  {
+   "en": "Then and now: see today",
+   "es": "Antes y ahora: ver hoy",
+   "where": [
+    "src/then/machine.ts:680"
+   ]
+  },
+  {
+   "en": "Then and now: ⇄ goes back to {0}",
+   "es": "Antes y ahora: ⇄ vuelve a {0}",
+   "where": [
+    "src/then/machine.ts:654"
    ]
   },
   {
@@ -32216,6 +32537,13 @@
    "es": "Aún no hay Tierra: nada que pisar y nada de aire que respirar.",
    "where": [
     "src/deeptime/deeptime.ts:49"
+   ]
+  },
+  {
+   "en": "There then ({0})",
+   "es": "Allí entonces ({0})",
+   "where": [
+    "src/layers/packs/artmap.ts:209"
    ]
   },
   {
@@ -32418,7 +32746,9 @@
    "en": "This game needs its maps; check your connection.",
    "es": "Este juego necesita sus mapas; revisa tu conexión.",
    "where": [
-    "src/learn/learn.ts:536"
+    "src/learn/learn.ts:536",
+    "src/play/whenguess.ts:52",
+    "src/play/whenguess.ts:71"
    ]
   },
   {
@@ -32517,7 +32847,7 @@
    "en": "This place, then",
    "es": "Este lugar, entonces",
    "where": [
-    "src/then/machine.ts:395"
+    "src/then/machine.ts:422"
    ]
   },
   {
@@ -32687,14 +33017,14 @@
    "en": "Three stars in every map game",
    "es": "Tres estrellas en todos los juegos en el mapa",
    "where": [
-    "src/learn/progress.ts:129"
+    "src/learn/progress.ts:131"
    ]
   },
   {
    "en": "Three-continent trip",
    "es": "Viaje por tres continentes",
    "where": [
-    "src/learn/progress.ts:131"
+    "src/learn/progress.ts:133"
    ]
   },
   {
@@ -32787,15 +33117,15 @@
    "en": "Time machine",
    "es": "Máquina del tiempo",
    "where": [
-    "src/then/machine.ts:460",
-    "src/then/machine.ts:473"
+    "src/then/machine.ts:490",
+    "src/then/machine.ts:503"
    ]
   },
   {
    "en": "Time machine: the whole Earth at a date",
    "es": "Máquina del tiempo: toda la Tierra en una fecha",
    "where": [
-    "src/then/machine.ts:404"
+    "src/then/machine.ts:431"
    ]
   },
   {
@@ -32831,7 +33161,7 @@
    "en": "Time traveller",
    "es": "Viajero del tiempo",
    "where": [
-    "src/learn/progress.ts:143"
+    "src/learn/progress.ts:145"
    ]
   },
   {
@@ -32976,7 +33306,7 @@
    "en": "Today in deep time",
    "es": "Hoy en el tiempo profundo",
    "where": [
-    "src/features.ts:236"
+    "src/features.ts:237"
    ]
   },
   {
@@ -33018,7 +33348,7 @@
    "en": "Today's coast",
    "es": "La costa de hoy",
    "where": [
-    "src/then/machine.ts:598"
+    "src/then/machine.ts:639"
    ]
   },
   {
@@ -33053,7 +33383,7 @@
    "en": "Today’s goal: {0} of {1} answers",
    "es": "Meta de hoy: {0} de {1} respuestas",
    "where": [
-    "src/features.ts:143"
+    "src/features.ts:144"
    ]
   },
   {
@@ -33131,7 +33461,7 @@
    "en": "Tonight’s sky",
    "es": "El cielo de esta noche",
    "where": [
-    "src/features.ts:240",
+    "src/features.ts:241",
     "src/sky/sky.ts:362",
     "src/sky/tonight.ts:114",
     "src/sky/tonight.ts:121",
@@ -33541,7 +33871,7 @@
    "en": "Turn on filters, move the globe to a place, and add it. Your playlist is kept in this browser.",
    "es": "Pon filtros, mueve el globo a un lugar y agrégalo. Tu lista se guarda en este navegador.",
    "where": [
-    "src/ui/playlists.ts:297"
+    "src/ui/playlists.ts:321"
    ]
   },
   {
@@ -33559,6 +33889,13 @@
    ]
   },
   {
+   "en": "Turn the globe and look at the borders, then pick a date.",
+   "es": "Gira el globo y mira las fronteras; luego elige una fecha.",
+   "where": [
+    "src/play/whenguess.ts:191"
+   ]
+  },
+  {
    "en": "Turn the globe so that the ground is on screen.",
    "es": "Gira el globo para que se vea el suelo.",
    "where": [
@@ -33570,6 +33907,13 @@
    "es": "Gira el globo para mirar.",
    "where": [
     "src/learn/learn.ts:997"
+   ]
+  },
+  {
+   "en": "Turn the globe: where are the continents?",
+   "es": "Gira el globo: ¿dónde están los continentes?",
+   "where": [
+    "src/play/whenguess.ts:191"
    ]
   },
   {
@@ -33605,7 +33949,7 @@
    "en": "Twelve countries",
    "es": "Doce países",
    "where": [
-    "src/learn/progress.ts:199"
+    "src/learn/progress.ts:201"
    ]
   },
   {
@@ -33713,9 +34057,9 @@
    "en": "Type a date",
    "es": "Escribir una fecha",
    "where": [
-    "src/then/machine.ts:453",
-    "src/then/machine.ts:453",
-    "src/then/machine.ts:555"
+    "src/then/machine.ts:483",
+    "src/then/machine.ts:483",
+    "src/then/machine.ts:596"
    ]
   },
   {
@@ -33972,7 +34316,7 @@
    "en": "Under the ice sheet",
    "es": "Bajo la capa de hielo",
    "where": [
-    "src/then/machine.ts:387"
+    "src/then/machine.ts:414"
    ]
   },
   {
@@ -34060,7 +34404,7 @@
    "en": "Up",
    "es": "Subir",
    "where": [
-    "src/ui/playlists.ts:287"
+    "src/ui/playlists.ts:311"
    ]
   },
   {
@@ -34365,7 +34709,7 @@
    "en": "View added to your playlist",
    "es": "Vista agregada a tu lista",
    "where": [
-    "src/ui/playlists.ts:279"
+    "src/ui/playlists.ts:303"
    ]
   },
   {
@@ -34435,7 +34779,7 @@
    "en": "Visit six cities in the shortest way.",
    "es": "Visita seis ciudades por el camino más corto.",
    "where": [
-    "src/play/menu.ts:29"
+    "src/play/menu.ts:30"
    ]
   },
   {
@@ -34449,14 +34793,14 @@
    "en": "Visitors",
    "es": "Visitantes",
    "where": [
-    "src/artguide/cards.ts:45"
+    "src/artguide/cards.ts:63"
    ]
   },
   {
    "en": "Visitors not known",
    "es": "Visitantes desconocidos",
    "where": [
-    "src/layers/packs/artmap.ts:58"
+    "src/layers/packs/artmap.ts:62"
    ]
   },
   {
@@ -34637,6 +34981,13 @@
    ]
   },
   {
+   "en": "Warming",
+   "es": "Calentamiento",
+   "where": [
+    "src/then/machine.ts:792"
+   ]
+  },
+  {
    "en": "Wars and conquests",
    "es": "Guerras y conquistas",
    "where": [
@@ -34676,14 +35027,14 @@
    "en": "Watch Deep time’s whole story",
    "es": "Mira toda la historia del tiempo profundo",
    "where": [
-    "src/learn/progress.ts:143"
+    "src/learn/progress.ts:145"
    ]
   },
   {
    "en": "Watch the borders change from here",
    "es": "Ver cambiar las fronteras desde aquí",
    "where": [
-    "src/then/machine.ts:691"
+    "src/then/machine.ts:744"
    ]
   },
   {
@@ -34697,7 +35048,7 @@
    "en": "Watch the story of the universe from the Big Bang",
    "es": "Mira la historia del universo desde el Big Bang",
    "where": [
-    "src/learn/progress.ts:144"
+    "src/learn/progress.ts:146"
    ]
   },
   {
@@ -34830,7 +35181,7 @@
    "en": "What",
    "es": "Qué",
    "where": [
-    "src/play/menu.ts:168",
+    "src/play/menu.ts:172",
     "src/space/surface.ts:262"
    ]
   },
@@ -34883,7 +35234,7 @@
    "en": "What happened on this day: events, births and deaths",
    "es": "Lo que pasó un día como hoy: hechos, nacimientos y muertes",
    "where": [
-    "src/features.ts:173"
+    "src/features.ts:174"
    ]
   },
   {
@@ -34966,7 +35317,7 @@
    "where": [
     "src/deeptime/deeptime.ts:365",
     "src/deeptime/deeptime.ts:1067",
-    "src/then/machine.ts:608"
+    "src/then/machine.ts:649"
    ]
   },
   {
@@ -35239,6 +35590,20 @@
    ]
   },
   {
+   "en": "When were the borders like this?",
+   "es": "¿Cuándo eran así las fronteras?",
+   "where": [
+    "src/play/whenguess.ts:188"
+   ]
+  },
+  {
+   "en": "When were the continents like this?",
+   "es": "¿Cuándo estaban así los continentes?",
+   "where": [
+    "src/play/whenguess.ts:188"
+   ]
+  },
+  {
    "en": "Where",
    "es": "Dónde",
    "where": [
@@ -35253,7 +35618,7 @@
    "en": "Where (countries and capitals)",
    "es": "Dónde (países y capitales)",
    "where": [
-    "src/play/menu.ts:169"
+    "src/play/menu.ts:173"
    ]
   },
   {
@@ -35494,7 +35859,7 @@
    "en": "Where is the sun rising right now? Setting? Noon?",
    "es": "¿Dónde sale el sol ahora mismo? ¿Dónde se pone? ¿Dónde es mediodía?",
    "where": [
-    "src/play/menu.ts:36"
+    "src/play/menu.ts:37"
    ]
   },
   {
@@ -35616,6 +35981,20 @@
    ]
   },
   {
+   "en": "Where it was isn’t known",
+   "es": "No se sabe dónde estaba",
+   "where": [
+    "src/artguide/journeys.ts:113"
+   ]
+  },
+  {
+   "en": "Where it was made and how it reached the museum isn’t recorded here yet.",
+   "es": "Aquí aún no consta dónde se hizo ni cómo llegó al museo.",
+   "where": [
+    "src/artguide/journeys.ts:146"
+   ]
+  },
+  {
    "en": "Where more than 10,000 companies are based, the world’s best known and each country’s own: when they were founded, what they do, who owns them (listed, private, state-owned, co-operative) and what they own. Tap a place for its companies.",
    "es": "Dónde tienen su sede más de 10 000 empresas, las más conocidas del mundo y las de cada país: cuándo se fundaron, a qué se dedican, de quién son (en bolsa, privadas, estatales, cooperativas) y qué empresas tienen. Toca un lugar para ver sus empresas.",
    "where": [
@@ -35702,6 +36081,13 @@
    ]
   },
   {
+   "en": "Where the works made by then were at that date: in the ground, a palace, a church or a museum",
+   "es": "Dónde estaban entonces las obras ya hechas: bajo tierra, en un palacio, una iglesia o un museo",
+   "where": [
+    "src/layers/packs/artmap.ts:155"
+   ]
+  },
+  {
    "en": "Where the world’s faiths and schools of thought began and how they spread, told neutrally: Hinduism, Buddhism, Judaism, Christianity, Islam, Sikhism, the ways of East Asia, African faiths in the Americas and the first philosophers.",
    "es": "Dónde nacieron las religiones y las escuelas de pensamiento del mundo y cómo se extendieron, contado con neutralidad: el hinduismo, el budismo, el judaísmo, el cristianismo, el islam, el sijismo, las tradiciones de Asia oriental, las religiones africanas en América y los primeros filósofos.",
    "where": [
@@ -35716,6 +36102,13 @@
    ]
   },
   {
+   "en": "Where they are (or were at the date)",
+   "es": "Dónde están (o estaban en la fecha)",
+   "where": [
+    "src/layers/packs/artmap.ts:158"
+   ]
+  },
+  {
    "en": "Where they died",
    "es": "Dónde murieron",
    "where": [
@@ -35727,6 +36120,13 @@
    "es": "Dónde nacieron",
    "where": [
     "src/layers/packs/born.ts:112"
+   ]
+  },
+  {
+   "en": "Where they were made or found",
+   "es": "Dónde se hicieron o hallaron",
+   "where": [
+    "src/layers/packs/artmap.ts:159"
    ]
   },
   {
@@ -36360,7 +36760,7 @@
    "en": "Which masterpieces and buildings you can see in which city: {0} best-known works in {1} museums, and {2} buildings with their architects and styles (from Wikidata).",
    "es": "Qué obras maestras y edificios puedes ver en qué ciudad: {0} obras muy conocidas en {1} museos y {2} edificios con sus arquitectos y estilos (de Wikidata).",
    "where": [
-    "src/artguide/artguide.ts:90"
+    "src/artguide/artguide.ts:105"
    ]
   },
   {
@@ -36424,7 +36824,7 @@
    "en": "Which of two countries has more…? Keep the run going.",
    "es": "¿Cuál de dos países tiene más…? Mantén la racha.",
    "where": [
-    "src/play/menu.ts:28"
+    "src/play/menu.ts:29"
    ]
   },
   {
@@ -36562,7 +36962,7 @@
    "en": "Who lived here",
    "es": "Quién vivía aquí",
    "where": [
-    "src/then/machine.ts:384"
+    "src/then/machine.ts:411"
    ]
   },
   {
@@ -36693,7 +37093,7 @@
    "where": [
     "src/play/lifeguess.ts:143",
     "src/play/lifeguess.ts:152",
-    "src/play/menu.ts:37"
+    "src/play/menu.ts:38"
    ]
   },
   {
@@ -36735,7 +37135,7 @@
    "en": "Wikidata names no architect for {0}’s best-known buildings.",
    "es": "Wikidata no nombra arquitectos para los edificios más conocidos de {0}.",
    "where": [
-    "src/artguide/artguide.ts:254"
+    "src/artguide/artguide.ts:269"
    ]
   },
   {
@@ -36960,7 +37360,7 @@
    "en": "Witness",
    "es": "Testigo",
    "where": [
-    "src/learn/progress.ts:145"
+    "src/learn/progress.ts:147"
    ]
   },
   {
@@ -37184,6 +37584,13 @@
    ]
   },
   {
+   "en": "Written for Mundora from the museums’ and historians’ accounts.",
+   "es": "Escrito para Mundora a partir de los relatos de los museos y los historiadores.",
+   "where": [
+    "src/artguide/journeys.ts:164"
+   ]
+  },
+  {
    "en": "Wuhan, 2019",
    "es": "Wuhan, 2019",
    "where": [
@@ -37223,6 +37630,7 @@
    "es": "Año",
    "where": [
     "src/mydata/mydata.ts:155",
+    "src/then/machine.ts:773",
     "src/ui/legend.ts:150"
    ]
   },
@@ -37522,6 +37930,13 @@
    "es": "Tu mundo: cada país coloreado según lo bien que lo conoces",
    "where": [
     "src/master/master.ts:1303"
+   ]
+  },
+  {
+   "en": "Your year stays on this device.",
+   "es": "Tu año se queda en este dispositivo.",
+   "where": [
+    "src/then/machine.ts:805"
    ]
   },
   {
@@ -37919,6 +38334,24 @@
    ]
   },
   {
+   "ctx": "a work of art",
+   "key": "a work of art\u0004Found",
+   "en": "Found",
+   "es": "Hallada",
+   "where": [
+    "src/artguide/journeys.ts:109"
+   ]
+  },
+  {
+   "ctx": "a year",
+   "key": "a year\u0004about {0}",
+   "en": "about {0}",
+   "es": "hacia {0}",
+   "where": [
+    "src/artguide/journeys.ts:119"
+   ]
+  },
+  {
    "en": "about",
    "es": "unas",
    "where": [
@@ -38115,7 +38548,7 @@
    "en": "animals found",
    "es": "animales encontrados",
    "where": [
-    "src/learn/progress.ts:381"
+    "src/learn/progress.ts:383"
    ]
   },
   {
@@ -38248,8 +38681,8 @@
    "en": "best",
    "es": "récord",
    "where": [
-    "src/learn/progress.ts:362",
-    "src/learn/progress.ts:373",
+    "src/learn/progress.ts:364",
+    "src/learn/progress.ts:375",
     "src/master/master.ts:1147"
    ]
   },
@@ -38285,7 +38718,7 @@
    "en": "buildings and architects",
    "es": "edificios y arquitectos",
    "where": [
-    "src/layers/packs/artmap.ts:245"
+    "src/layers/packs/artmap.ts:310"
    ]
   },
   {
@@ -38485,7 +38918,7 @@
    "en": "daily route",
    "es": "ruta del día",
    "where": [
-    "src/learn/progress.ts:378"
+    "src/learn/progress.ts:380"
    ]
   },
   {
@@ -38500,7 +38933,7 @@
    "en": "day in a row",
    "es": "día seguido",
    "where": [
-    "src/learn/progress.ts:373"
+    "src/learn/progress.ts:375"
    ]
   },
   {
@@ -38515,7 +38948,7 @@
    "en": "days in a row",
    "es": "días seguidos",
    "where": [
-    "src/learn/progress.ts:373"
+    "src/learn/progress.ts:375"
    ]
   },
   {
@@ -38659,7 +39092,7 @@
    "en": "followed to the end",
    "es": "seguidas hasta el final",
    "where": [
-    "src/learn/progress.ts:384"
+    "src/learn/progress.ts:386"
    ]
   },
   {
@@ -38667,6 +39100,13 @@
    "es": "por rapidez",
    "where": [
     "src/play/hop.ts:448"
+   ]
+  },
+  {
+   "en": "found at {0}, {1}",
+   "es": "hallada en {0}, {1}",
+   "where": [
+    "src/artguide/cards.ts:74"
    ]
   },
   {
@@ -38970,6 +39410,13 @@
    ]
   },
   {
+   "en": "last place known",
+   "es": "último lugar conocido",
+   "where": [
+    "src/layers/packs/artmap.ts:135"
+   ]
+  },
+  {
    "en": "learning",
    "es": "aprendiendo",
    "where": [
@@ -39011,7 +39458,7 @@
    "en": "lives followed to the end",
    "es": "vidas seguidas hasta el final",
    "where": [
-    "src/learn/progress.ts:381"
+    "src/learn/progress.ts:383"
    ]
   },
   {
@@ -39035,6 +39482,13 @@
    "es": "baja {0}°",
    "where": [
     "src/sky/scope-guide.ts:389"
+   ]
+  },
+  {
+   "en": "made in {0}, {1}",
+   "es": "hecha en {0}, {1}",
+   "where": [
+    "src/artguide/cards.ts:74"
    ]
   },
   {
@@ -39074,7 +39528,7 @@
    "en": "masterpieces opened",
    "es": "obras maestras abiertas",
    "where": [
-    "src/learn/progress.ts:381"
+    "src/learn/progress.ts:383"
    ]
   },
   {
@@ -39170,7 +39624,7 @@
    "en": "museums",
    "es": "museos",
    "where": [
-    "src/layers/packs/artmap.ts:67"
+    "src/layers/packs/artmap.ts:71"
    ]
   },
   {
@@ -39212,7 +39666,7 @@
    "en": "next medal at",
    "es": "próxima medalla con",
    "where": [
-    "src/learn/progress.ts:372"
+    "src/learn/progress.ts:374"
    ]
   },
   {
@@ -39232,7 +39686,7 @@
    "en": "None",
    "es": "Ninguno",
    "where": [
-    "src/ui/playlists.ts:245"
+    "src/ui/playlists.ts:269"
    ]
   },
   {
@@ -39295,6 +39749,21 @@
    ]
   },
   {
+   "en": "not yet found",
+   "es": "aún sin encontrar",
+   "where": [
+    "src/layers/packs/artmap.ts:134",
+    "src/layers/packs/artmap.ts:192"
+   ]
+  },
+  {
+   "en": "now in {0}",
+   "es": "hoy en {0}",
+   "where": [
+    "src/layers/packs/artmap.ts:132"
+   ]
+  },
+  {
    "en": "numbers",
    "es": "números",
    "where": [
@@ -39314,7 +39783,7 @@
    "where": [
     "src/compare/compare.ts:283",
     "src/compare/compare.ts:297",
-    "src/learn/progress.ts:384"
+    "src/learn/progress.ts:386"
    ]
   },
   {
@@ -39521,17 +39990,24 @@
    ]
   },
   {
+   "en": "probably",
+   "es": "probablemente",
+   "where": [
+    "src/artguide/journeys.ts:124"
+   ]
+  },
+  {
    "en": "quiz played",
    "es": "concurso jugado",
    "where": [
-    "src/learn/progress.ts:373"
+    "src/learn/progress.ts:375"
    ]
   },
   {
    "en": "quizzes played",
    "es": "concursos jugados",
    "where": [
-    "src/learn/progress.ts:373"
+    "src/learn/progress.ts:375"
    ]
   },
   {
@@ -39584,7 +40060,7 @@
    "en": "right answers",
    "es": "respuestas correctas",
    "where": [
-    "src/learn/progress.ts:372"
+    "src/learn/progress.ts:374"
    ]
   },
   {
@@ -39598,14 +40074,14 @@
    "en": "route finished",
    "es": "ruta terminada",
    "where": [
-    "src/learn/progress.ts:378"
+    "src/learn/progress.ts:380"
    ]
   },
   {
    "en": "routes finished",
    "es": "rutas terminadas",
    "where": [
-    "src/learn/progress.ts:378"
+    "src/learn/progress.ts:380"
    ]
   },
   {
@@ -39729,7 +40205,7 @@
    "en": "Reading aloud",
    "es": "Leyendo en voz alta",
    "where": [
-    "src/ui/ambient.ts:91"
+    "src/ui/ambient.ts:93"
    ]
   },
   {
@@ -40248,7 +40724,7 @@
    "en": "works and artists",
    "es": "obras y artistas",
    "where": [
-    "src/layers/packs/artmap.ts:158"
+    "src/layers/packs/artmap.ts:223"
    ]
   },
   {
@@ -40523,7 +40999,7 @@
    "en": "{0, plural, one {# view} other {# views}}",
    "es": "{0, plural, one {# vista} other {# vistas}}",
    "where": [
-    "src/ui/playlists.ts:299"
+    "src/ui/playlists.ts:323"
    ]
   },
   {
@@ -40593,7 +41069,7 @@
    "en": "{0} (today)",
    "es": "{0} (hoy)",
    "where": [
-    "src/then/machine.ts:334"
+    "src/then/machine.ts:361"
    ]
   },
   {
@@ -40640,7 +41116,7 @@
    "en": "{0} a year",
    "es": "{0} al año",
    "where": [
-    "src/artguide/cards.ts:45"
+    "src/artguide/cards.ts:63"
    ]
   },
   {
@@ -40719,7 +41195,7 @@
    "en": "{0} art museums",
    "es": "{0} museos de arte",
    "where": [
-    "src/layers/packs/artmap.ts:57"
+    "src/layers/packs/artmap.ts:61"
    ]
   },
   {
@@ -40761,14 +41237,14 @@
    "en": "{0} best-known works in {1} museums in {2} cities.",
    "es": "{0} obras muy conocidas en {1} museos de {2} ciudades.",
    "where": [
-    "src/artguide/artguide.ts:181"
+    "src/artguide/artguide.ts:196"
    ]
   },
   {
    "en": "{0} billion",
    "es": "{0} mil millones",
    "where": [
-    "src/then/machine.ts:653"
+    "src/then/machine.ts:698"
    ]
   },
   {
@@ -40811,35 +41287,35 @@
    "en": "{0} buildings begun by {1}, by style",
    "es": "{0} edificios empezados hasta {1}, por estilo",
    "where": [
-    "src/layers/packs/artmap.ts:233"
+    "src/layers/packs/artmap.ts:298"
    ]
   },
   {
    "en": "{0} buildings by style",
    "es": "{0} edificios por estilo",
    "where": [
-    "src/layers/packs/artmap.ts:233"
+    "src/layers/packs/artmap.ts:298"
    ]
   },
   {
    "en": "{0} buildings in {1} places",
    "es": "{0} edificios en {1} lugares",
    "where": [
-    "src/artguide/artguide.ts:116"
+    "src/artguide/artguide.ts:131"
    ]
   },
   {
    "en": "{0} buildings.",
    "es": "{0} edificios.",
    "where": [
-    "src/artguide/artguide.ts:199"
+    "src/artguide/artguide.ts:214"
    ]
   },
   {
    "en": "{0} buildings: the trail",
    "es": "{0} edificios: el recorrido",
    "where": [
-    "src/layers/packs/artmap.ts:264"
+    "src/layers/packs/artmap.ts:329"
    ]
   },
   {
@@ -40867,7 +41343,7 @@
    "en": "{0} cities and {1} places added to your trip.",
    "es": "{0} ciudades y {1} lugares agregados a tu viaje.",
    "where": [
-    "src/artguide/artguide.ts:163"
+    "src/artguide/artguide.ts:178"
    ]
   },
   {
@@ -41287,7 +41763,7 @@
    "en": "{0} m against today",
    "es": "{0} m respecto de hoy",
    "where": [
-    "src/then/machine.ts:393"
+    "src/then/machine.ts:420"
    ]
   },
   {
@@ -41329,21 +41805,28 @@
    "en": "{0} masterpieces",
    "es": "{0} obras maestras",
    "where": [
-    "src/layers/packs/artmap.ts:146"
+    "src/layers/packs/artmap.ts:205"
    ]
   },
   {
-   "en": "{0} masterpieces made by {1}",
-   "es": "{0} obras maestras hechas hasta {1}",
+   "en": "{0} masterpieces made by {1}, where they were then",
+   "es": "{0} obras maestras hechas hasta {1}, donde estaban entonces",
    "where": [
-    "src/layers/packs/artmap.ts:146"
+    "src/layers/packs/artmap.ts:212"
+   ]
+  },
+  {
+   "en": "{0} masterpieces, where they were made or found",
+   "es": "{0} obras maestras, donde se hicieron o hallaron",
+   "where": [
+    "src/layers/packs/artmap.ts:200"
    ]
   },
   {
    "en": "{0} million",
    "es": "{0} millones",
    "where": [
-    "src/then/machine.ts:653"
+    "src/then/machine.ts:698"
    ]
   },
   {
@@ -41456,10 +41939,17 @@
    ]
   },
   {
+   "en": "{0} more made by then: where they were isn’t recorded.",
+   "es": "{0} más hechas hasta entonces: no consta dónde estaban.",
+   "where": [
+    "src/layers/packs/artmap.ts:213"
+   ]
+  },
+  {
    "en": "{0} notable buildings in {1}, with their architects and styles.",
    "es": "{0} edificios destacados en {1}, con sus arquitectos y estilos.",
    "where": [
-    "src/artguide/artguide.ts:257"
+    "src/artguide/artguide.ts:272"
    ]
   },
   {
@@ -41501,7 +41991,7 @@
    "en": "{0} of {1} badges. Saved only on this device.",
    "es": "{0} de {1} insignias. Guardado solo en este dispositivo.",
    "where": [
-    "src/learn/progress.ts:394"
+    "src/learn/progress.ts:396"
    ]
   },
   {
@@ -41573,6 +42063,13 @@
    ]
   },
   {
+   "en": "{0} others: where they were made isn’t recorded.",
+   "es": "{0} más: no consta dónde se hicieron.",
+   "where": [
+    "src/layers/packs/artmap.ts:202"
+   ]
+  },
+  {
    "en": "{0} passes {1}",
    "es": "{0} pasa junto a {1}",
    "where": [
@@ -41614,14 +42111,14 @@
    "en": "{0} polities as of {1}",
    "es": "{0} entidades políticas en {1}",
    "where": [
-    "src/then/machine.ts:661"
+    "src/then/machine.ts:712"
    ]
   },
   {
    "en": "{0} puzzles today: {1}…",
    "es": "{0} retos hoy: {1}…",
    "where": [
-    "src/features.ts:207"
+    "src/features.ts:208"
    ]
   },
   {
@@ -41763,7 +42260,7 @@
    "en": "{0} times as many people",
    "es": "{0} veces más personas",
    "where": [
-    "src/then/machine.ts:678"
+    "src/then/machine.ts:731"
    ]
   },
   {
@@ -41791,7 +42288,7 @@
    "en": "{0} to review",
    "es": "{0} por repasar",
    "where": [
-    "src/features.ts:143"
+    "src/features.ts:144"
    ]
   },
   {
@@ -41833,9 +42330,9 @@
    "en": "{0} visitors a year",
    "es": "{0} visitantes al año",
    "where": [
-    "src/artguide/artguide.ts:241",
+    "src/artguide/artguide.ts:256",
     "src/guide/guide.ts:588",
-    "src/layers/packs/artmap.ts:75"
+    "src/layers/packs/artmap.ts:79"
    ]
   },
   {
@@ -41863,22 +42360,22 @@
    "en": "{0} works",
    "es": "{0} obras",
    "where": [
-    "src/artguide/artguide.ts:186",
-    "src/layers/packs/artmap.ts:75"
+    "src/artguide/artguide.ts:201",
+    "src/layers/packs/artmap.ts:79"
    ]
   },
   {
    "en": "{0} works in {1} museums",
    "es": "{0} obras en {1} museos",
    "where": [
-    "src/artguide/artguide.ts:110"
+    "src/artguide/artguide.ts:125"
    ]
   },
   {
    "en": "{0} works in {1} museums: the trail",
    "es": "{0} obras en {1} museos: el recorrido",
    "where": [
-    "src/layers/packs/artmap.ts:177"
+    "src/layers/packs/artmap.ts:242"
    ]
   },
   {
@@ -41925,14 +42422,14 @@
    "en": "{0} °C cooler",
    "es": "{0} °C más frío",
    "where": [
-    "src/then/machine.ts:680"
+    "src/then/machine.ts:733"
    ]
   },
   {
    "en": "{0} °C warmer",
    "es": "{0} °C más cálido",
    "where": [
-    "src/then/machine.ts:680"
+    "src/then/machine.ts:733"
    ]
   },
   {
@@ -41997,6 +42494,13 @@
    "es": "{0}, iluminada al {1}%",
    "where": [
     "src/sky/tonight.ts:779"
+   ]
+  },
+  {
+   "en": "{0}, {1}° from the pole",
+   "es": "{0}, a {1}° del polo",
+   "where": [
+    "src/then/extras.ts:55"
    ]
   },
   {

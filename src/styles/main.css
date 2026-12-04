@@ -563,8 +563,18 @@ html.mode-time .legend { bottom: calc(232px + var(--safe-b)); }
 html.has-tm .chips { bottom: calc(92px + var(--tm-h, 110px) + var(--safe-b)); }
 html.has-tm .legend { bottom: calc(96px + var(--tm-h, 110px) + 44px + var(--safe-b)); }
 .tm-rows { display: grid; gap: var(--sp-2); }
-.tm-rows .grow { flex: 1; min-width: 0; }
+.tm-rows .grow { flex: 1 1 auto; min-width: 5.5em; }
+/* A long value ("Greenland and Antarctica, about as today") wraps beside its label, never over it. */
+.tm-rows .result-row > strong { flex: 0 1 auto; min-width: 0; text-align: right; overflow-wrap: anywhere; }
 .tm-since { font-weight: 600; margin: var(--sp-3) 0; }
+/* v0.67.0: Then and now, the year you were born. */
+.tm-flip.on { background: var(--accent-grad); color: #fff; }
+.tm-flip:disabled { opacity: .4; }
+.tm-born { margin-top: var(--sp-4); }
+.tm-born-row { display: flex; gap: var(--sp-2); align-items: center; }
+.tm-born-input { width: 8em; height: 40px; font-size: var(--fs-md); }
+.tm-born-card { display: grid; gap: var(--sp-1); margin-top: var(--sp-3); padding: var(--sp-3); border-radius: var(--r-md); background: var(--chip); font-weight: var(--fw-semi); }
+.tm-born .linklike { background: none; border: 0; padding: 0; color: var(--accent); font: inherit; cursor: pointer; text-decoration: underline; }
 .changes .chip { color: var(--text); }
 
 /* ---------- tools */
@@ -707,6 +717,9 @@ html.mode-time.mode-story .zoombar { bottom: calc(var(--wb-h, 200px) + 96px + va
   .sheet.sized { height: var(--sheet-h); max-height: none; }
   .country-card { left: 8px; right: 8px; top: auto; bottom: calc(80px + var(--safe-b)); width: auto; max-height: 52vh; z-index: 3; }
   .country-card.compact { max-height: none; }
+  /* With the time bar open, a card sits above it, not under it (v0.67.0). */
+  html.has-tm .country-card { bottom: calc(86px + var(--tm-h, 110px) + var(--safe-b)); max-height: max(180px, calc(100dvh - var(--tm-h, 110px) - 170px - var(--safe-t) - var(--safe-b))); }
+  html.has-tm .country-card.compact { max-height: none; }
   /* Inside the Earth and Into the deep leave the globe above their panel: a card opened there (an animal tapped in the
      dive column, a place on the map) sits just above the panel, never over it, however tall the reader made it. */
   html:not(.mode-story):has(.sheet[data-sheet='inside']:not([hidden]), .sheet[data-sheet='deep']:not([hidden])) .country-card {
@@ -1369,6 +1382,27 @@ textarea.trip-input { resize: vertical; }
 .art-dot { display: inline-block; width: 10px; height: 10px; border-radius: var(--r-xs); margin-right: 2px; }
 .art-credit { font-size: var(--fs-xs); }
 .art-credit a { color: var(--muted); }
+.art-work-extra, .art-museum-extra { display: flex; flex-direction: column; gap: 4px; }
+/* A work's journey (v0.67.0): one line per step, the step of the Time machine's date marked. */
+.art-journey { margin-top: 10px; }
+.art-journey-title { margin: 6px 2px 6px; font-size: var(--fs-sm); font-weight: 700; }
+.art-journey-steps { list-style: none; margin: 0; padding: 0 0 0 4px; border-left: 2px solid rgba(245,197,66,0.55); }
+.art-journey-step { display: flex; gap: 8px; align-items: flex-start; padding: 4px 6px 5px 6px; margin-left: -1px; border-radius: 8px; font-size: var(--fs-sm); line-height: 1.4; }
+.art-journey-step.unsure .art-journey-head { font-style: italic; }
+.art-journey-step.now { background: color-mix(in srgb, var(--accent) 16%, transparent); }
+.art-journey-step[data-what="lost"] .art-journey-icon { filter: grayscale(0.3); }
+.art-journey-icon { flex: none; width: 20px; text-align: center; }
+.art-journey-body { min-width: 0; }
+.art-journey-note { color: var(--muted); font-size: var(--fs-xs); margin-top: 1px; }
+.art-journey .linklike, .art-journey-place { background: none; border: 0; padding: 0; margin: 0; color: var(--accent); font: inherit; cursor: pointer; text-align: left; }
+/* A place's works, each a button that opens it with its journey. */
+.art-works-list { display: flex; flex-direction: column; gap: 2px; margin-top: 6px; }
+.art-works-item { display: flex; gap: 8px; align-items: center; min-height: 40px; padding: 4px 6px; border: 0; border-radius: 8px; background: none; color: inherit; font: inherit; text-align: left; }
+button.art-works-item { cursor: pointer; }
+button.art-works-item:hover, button.art-works-item:focus-visible { background: color-mix(in srgb, var(--accent) 12%, transparent); }
+.art-works-icon { flex: none; width: 20px; text-align: center; }
+.art-works-text { display: flex; flex-direction: column; min-width: 0; font-size: var(--fs-sm); line-height: 1.3; }
+.art-works-text small { color: var(--muted); font-size: var(--fs-xs); }
 
 /* Lives on the map (v0.28.0): the list of lives, the place and age of a step, what is not certain. */
 .lives-search-box { display: flex; align-items: center; gap: 8px; height: 40px; padding: 0 12px; border-radius: var(--r-md); border: 1px solid var(--line-strong); background: var(--chip); color: var(--muted); }

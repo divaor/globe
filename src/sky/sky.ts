@@ -709,7 +709,7 @@ export class Sky {
     const dt = new Date((this.jd - 2440587.5) * 86400000);
     ui.place.textContent = `📍 ${this.place.label ? `${this.place.label} · ` : ''}${fmtLat(this.place.lat)}`;
     ui.place.title = `${fmtLat(this.place.lat)}, ${fmtLon(this.place.lon)}`;
-    ui.time.textContent = this.live ? `${L('Now', 'Ahora')} · ${dt.toLocaleTimeString(appLocale(), { hour: '2-digit', minute: '2-digit' })}` : dt.toLocaleString(appLocale(), { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' });
+    ui.time.textContent = this.live ? `${L('Now', 'Ahora')} · ${dt.toLocaleTimeString(appLocale(), { hour: '2-digit', minute: '2-digit' })}` : dt.toLocaleString(appLocale(), { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit', ...(dt.getFullYear() < 1 ? { era: 'short' as const } : {}) });
     if (document.activeElement !== ui.input && dt.getFullYear() > 0 && dt.getFullYear() < 10000) {
       const pad = (n: number) => String(n).padStart(2, '0');
       ui.input.value = `${String(dt.getFullYear()).padStart(4, '0')}-${pad(dt.getMonth() + 1)}-${pad(dt.getDate())}T${pad(dt.getHours())}:${pad(dt.getMinutes())}`;

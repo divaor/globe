@@ -16,6 +16,7 @@ import { BorderChain } from './chain';
 import { Outline } from './outline';
 import { ClimateDetective, ExplorersLog, SunriseRace } from './rounds';
 import { WhoseLife } from './lifeguess';
+import { GuessTheDate } from './whenguess';
 import { starText } from './score';
 import { GAMES, type GameId } from './logic';
 import { gameDaily, progress, dayKey } from '../learn/progress';
@@ -35,6 +36,7 @@ const GAME_TEXT: Record<GameId, { icon: string; en: string; es: string; desc: { 
   explorer: { icon: '🧭', en: 'Explorer’s log', es: 'Bitácora del explorador', desc: { en: 'Follow a journey by pinning each next stop.', es: 'Sigue un viaje poniendo un pin en cada parada.' } },
   sunrise: { icon: '🌅', en: 'Sunrise race', es: 'Carrera del amanecer', desc: { en: 'Where is the sun rising right now? Setting? Noon?', es: '¿Dónde sale el sol ahora mismo? ¿Dónde se pone? ¿Dónde es mediodía?' } },
   lives: { icon: '👤', en: 'Whose life is this?', es: '¿De quién es esta vida?', desc: { en: 'A life’s places, one by one: whose are they?', es: 'Los lugares de una vida, uno a uno: ¿de quién son?' } },
+  when: { icon: '🕰️', en: 'Guess the date', es: 'Adivina la fecha', desc: { en: 'The globe at a hidden date: when were the borders like this?', es: 'El globo en una fecha oculta: ¿cuándo eran así las fronteras?' } },
 };
 
 export class MapGames {
@@ -51,6 +53,7 @@ export class MapGames {
   readonly explorer: ExplorersLog;
   readonly sunrise: SunriseRace;
   readonly lives: WhoseLife;
+  readonly when: GuessTheDate;
   /** More cards for Today and the games list (Fill the map's region of the day, v0.35.0). */
   extraToday: (() => Promise<HTMLElement | null>)[] = [];
   /** More games in the list (v0.37.0: Fill the map and Put it on the map, with their own panels). */
@@ -75,9 +78,10 @@ export class MapGames {
     this.explorer = new ExplorersLog(app, shell, this.host);
     this.sunrise = new SunriseRace(app, shell, this.host);
     this.lives = new WhoseLife(app, shell, this.host);
+    this.when = new GuessTheDate(app, shell, this.host);
     const back = () => void this.openMenu();
     const borders = () => this.hop.borders();
-    for (const g of [this.hop, this.pin, this.hilo, this.tour, this.names, this.chain, this.outline, this.museum, this.climate, this.explorer, this.sunrise, this.lives]) g.back = back;
+    for (const g of [this.hop, this.pin, this.hilo, this.tour, this.names, this.chain, this.outline, this.museum, this.climate, this.explorer, this.sunrise, this.lives, this.when]) g.back = back;
     for (const g of [this.tour, this.names, this.chain, this.outline]) g.borders = borders;
     shell.addMenu({ id: 'play', icon: Route, label: () => L('Map games', 'Juegos en el mapa'), order: 28.4, group: 'play', onClick: () => void this.openMenu() });
   }
@@ -136,7 +140,7 @@ export class MapGames {
     if (g === 'hilo') { void this.hilo.start(); return; }
     if (g === 'chain') { void this.chain.start(); return; }
     // The v0.29.0 games have no choices: straight to the game.
-    if (g === 'museum' || g === 'climate' || g === 'explorer' || g === 'sunrise' || g === 'lives') { void this[g].start(); return; }
+    if (g === 'museum' || g === 'climate' || g === 'explorer' || g === 'sunrise' || g === 'lives' || g === 'when') { void this[g].start(); return; }
     const T = GAME_TEXT[g];
     const body = h('div', { class: 'play-menu' });
     const backB = h('button', { type: 'button', class: 'pill sm', 'data-play': 'back' }, icon(ChevronLeft, 15), L('Map games', 'Juegos en el mapa'));

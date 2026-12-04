@@ -5,7 +5,7 @@
 // A chip at the start of the bar above the map shows the date and opens the bar: one scale from the Earth's first days
 // to today with the important dates on it (then/when.ts), ‹ › to step through them, ▶ to play them, a typed date, ✕
 // back to today. Taps say what a place was then; "The world in …" gives the numbers of the time.
-import { ChevronLeft, ChevronRight, Play, Pause, X, Globe2, Keyboard, ChevronDown } from 'lucide';
+import { ChevronLeft, ChevronRight, Play, Pause, X, Globe2, Keyboard, ChevronDown, ArrowLeftRight, Share2 } from 'lucide';
 import { geoContains } from 'd3-geo';
 import { feature } from 'topojson-client';
 import type { Topology, GeometryCollection } from 'topojson-specification';
@@ -30,6 +30,7 @@ import { politicalThen } from '../layers/political';
 import type { RasterTexture } from '../engine/gl';
 import { dateText, dateTitle, dateStatus, thenPlace } from './filters';
 import { lifeThen, LIFE_THEN } from './life';
+import { bornYear, keepBorn, skyReaches, nightOf, poleText, poleStar } from './extras';
 export { dateText };
 
 // ---- Dates in words --------------------------------------------------------------------------------------------------
@@ -55,7 +56,7 @@ const abgr = (hex: string, a = 255) => { const n = parseInt(hex.slice(1), 16); r
 
 export class TimeMachine {
   private bar: HTMLElement | null = null;
-  private barParts: { year: HTMLElement; sub: HTMLElement; thumb: HTMLElement; track: HTMLElement; play: HTMLButtonElement; title: HTMLElement } | null = null;
+  private barParts: { year: HTMLElement; sub: HTMLElement; thumb: HTMLElement; track: HTMLElement; play: HTMLButtonElement; title: HTMLElement; flip: HTMLButtonElement } | null = null;
   /** The bar was open when a mode took the map (it comes back after). */
   private barWas = false;
   private mapYears: number[] = [];
@@ -66,8 +67,15 @@ export class TimeMachine {
   private shelfKey = '';
   private playTimer = 0;
   private dragging = false;
+  /** Guess the date (v0.67.0): while a round plays the date shows nowhere (bar, chip, legend, the names of the time,
+   *  the places' cards); `names` once the player has asked for the names. */
+  secret: { names: boolean } | null = null;
+  /** Then and now (v0.67.0): the date left for a look at today, to go back to. */
+  private flipped: number | null = null;
   /** Something else holds the map (a game, a quiz or tour, the screensaver): the Earth of today then. */
   blocked: () => boolean = () => false;
+  /** While this is true the bar does not open by itself (the screensaver plays a date, v0.67.0). */
+  quiet: () => boolean = () => false;
   readonly painter: EraPainter;
 
   constructor(private app: App, private shell: Shell, private time: TimeTravel) {
@@ -88,8 +96,9 @@ export class TimeMachine {
     // Deep time's cards ("Go to its time") move the Time machine when Deep time is not open.
     time.deep.outside = { ma: () => (this.app.when == null ? 0 : maOf(this.app.when)), go: (ma) => this.set(yearOfMa(ma)) };
     app.on('when', () => {
+      if (this.app.when != null) this.flipped = null;
       // A date set from elsewhere (a legend's button, a card's "Go to its time"): the bar shows where in time we are.
-      if (this.app.when != null) { void this.prepare(); if (!this.bar && !this.blocked()) this.open(); }
+      if (this.app.when != null) { void this.prepare(); if (!this.bar && !this.blocked() && !this.quiet() && !this.secret) this.open(); }
       this.render();
     });
     app.on('lang', () => { if (this.bar) this.build(); });
@@ -107,9 +116,11 @@ export class TimeMachine {
     app.register([lifeThen(app, time.deep)]);
   }
 
-  /** Whether the Earth of the date is drawn now. */
+  /** Whether the Earth of the date is drawn now (in a game only for Guess the date's hidden date). */
   on(): boolean {
-    if (this.app.when == null || this.app.mode || this.blocked()) return false;
+    if (this.app.when == null || this.app.mode) return false;
+    if (this.secret) return true;
+    if (this.blocked()) return false;
     const c = document.documentElement.classList;
     return !c.contains('has-game') && !c.contains('has-quiz');
   }
@@ -129,8 +140,23 @@ export class TimeMachine {
 
   /** Sets the date (null: today). */
   set(y: number | null) {
+    this.flipped = null;
     this.app.setWhen(y);
   }
+
+  /** Hides the date for Guess the date, or shows it again (null). */
+  hide(s: { names: boolean } | null) {
+    this.secret = s;
+    if (s) { this.stop(); this.close(); }
+    this.shell.refreshChips();
+    this.app.emit('legend');
+    this.app.renderer.requestRender();
+  }
+
+  /** The years of the border maps (for Guess the date). */
+  async borderYears(): Promise<number[]> { await this.prepare(); return this.mapYears; }
+  /** The border map a date shows, as its label ("1492"), or null. */
+  borderLabel(y: number): string | null { const m = mapYearFor(this.mapYears, y); return m == null ? null : this.time.history.mapLabel(m); }
 
   /** Loads what the past dates need: the border maps' years, the world's numbers, the ice, Deep time's planet. */
   prepare(): Promise<void> {
@@ -269,6 +295,7 @@ export class TimeMachine {
   }
 
   private labels(rc: RenderCtx) {
+    if (this.secret && !this.secret.names) return;
     if (this.age === 'deep') {
       const w = this.time.deep.paleo;
       if (w && this.ma <= PALEO_MAX_MA) w.labels(rc, this.ma, { big: 1500, small: 900 });
@@ -346,7 +373,7 @@ export class TimeMachine {
   /** What the pointer is over at the date: the polity of the time, on the border maps. */
   private hover(g: [number, number] | null): { title: string; sub?: string } | null | undefined {
     if (!this.on()) return undefined;
-    if (!g || this.age === 'deep') return null;
+    if (!g || this.age === 'deep' || (this.secret && !this.secret.names)) return null;
     const map = this.map();
     const hit = map ? this.time.history.polityAt(map, g[0], g[1]) : null;
     if (!hit) return null;
@@ -359,7 +386,7 @@ export class TimeMachine {
   }
 
   private tap(x: number, y: number, lon: number, lat: number): boolean {
-    if (!this.on()) return false;
+    if (!this.on() || this.secret) return false;
     const card = (ic: string, title: string, sub: string, rows: InfoRow[], links: { label: string; onClick: () => void }[] = []) => {
       this.app.select(null);
       this.shell.card.showCustom(ic, title, sub, rows, links);
@@ -399,7 +426,7 @@ export class TimeMachine {
   // ---- The chip and the bar ---------------------------------------------------------------------------------------------
 
   private chip(): HTMLElement | null {
-    if (this.app.mode) return null;
+    if (this.app.mode || this.secret) return null;
     const w = this.app.when;
     const main = h('button', { type: 'button', class: 'fchip-main', 'aria-expanded': String(!!this.bar), title: L('Time machine: the whole Earth at a date', 'Máquina del tiempo: toda la Tierra en una fecha') },
       h('span', { class: 'fchip-icon' }, '🕰️'), h('span', { class: 'fchip-name' }, dateText(w)));
@@ -450,6 +477,9 @@ export class TimeMachine {
     const title = h('div', { class: 'tb-title' }, year, sub);
     const worldBtn = h('button', { type: 'button', class: 'pill sm', title: L('The world then', 'El mundo entonces'), 'data-then': 'world' }, icon(Globe2, 16), h('span', { class: 'tb-list-label' }, L('The world then', 'El mundo entonces')));
     worldBtn.addEventListener('click', () => this.openWorld());
+    // Then and now (v0.67.0): today and back to the date, at a tap.
+    const flip = h('button', { type: 'button', class: 'icon-btn tm-flip', 'data-then': 'flip' }, icon(ArrowLeftRight, 18)) as HTMLButtonElement;
+    flip.addEventListener('click', () => this.flip());
     const typeBtn = h('button', { type: 'button', class: 'icon-btn', title: L('Type a date', 'Escribir una fecha'), 'aria-label': L('Type a date', 'Escribir una fecha'), 'data-then': 'type' }, icon(Keyboard, 18));
     typeBtn.addEventListener('click', () => this.typeDate());
     const hide = h('button', { type: 'button', class: 'icon-btn', title: L('Hide the bar (the date stays)', 'Ocultar la barra (la fecha se mantiene)'), 'aria-label': L('Hide the bar (the date stays)', 'Ocultar la barra (la fecha se mantiene)') }, icon(ChevronDown, 18));
@@ -471,9 +501,9 @@ export class TimeMachine {
     this.bindTrack(track);
 
     this.bar = h('section', { class: 'timebar tm-bar glass', 'aria-label': L('Time machine', 'Máquina del tiempo'), 'data-then': 'bar' },
-      h('div', { class: 'tb-top' }, prev, play, next, title, h('div', { class: 'tb-tools' }, worldBtn, typeBtn, hide, today)),
+      h('div', { class: 'tb-top' }, prev, play, next, title, h('div', { class: 'tb-tools' }, worldBtn, flip, typeBtn, hide, today)),
       track);
-    this.barParts = { year, sub, thumb, track, play, title };
+    this.barParts = { year, sub, thumb, track, play, title, flip };
     this.app.root.append(this.bar);
     document.documentElement.classList.add('has-tm');
     this.render();
@@ -516,6 +546,17 @@ export class TimeMachine {
       if (e.key === 'ArrowLeft') { this.step(-1); e.preventDefault(); }
       if (e.key === ' ') { if (this.playTimer) this.stop(); else this.play(); e.preventDefault(); }
     });
+  }
+
+  /** Then and now (v0.67.0): from the date to today, and back to the date. */
+  flip() {
+    this.stop();
+    if (this.flipped != null) { const y = this.flipped; this.flipped = null; this.app.setWhen(y); return; }
+    const w = this.app.when;
+    if (w == null) return;
+    this.app.setWhen(null);
+    this.flipped = w;
+    this.render();
   }
 
   /** To the next stop towards today (1) or the past (−1). */
@@ -575,7 +616,7 @@ export class TimeMachine {
   /** The political map's legend at a past date: what the colours of that Earth mean (layers/political.ts). */
   legend(): Legend | null {
     const w = this.app.when;
-    if (w == null || !this.on()) return null;
+    if (w == null || !this.on() || this.secret) return null;
     if (this.age === 'deep') {
       return { kind: 'html', html: '', title: dateTitle(w), actions: this.lifeAction(),
         note: L('The continents where they were then, with their seas. Tap the land for what lived there; Deep time tells the whole story.', 'Los continentes donde estaban entonces, con sus mares. Toca la tierra para ver qué vivía allí; Tiempo profundo cuenta toda la historia.') };
@@ -610,6 +651,7 @@ export class TimeMachine {
 
   private caption(): string {
     const w = this.app.when;
+    if (w == null && this.flipped != null) return L('Then and now: ⇄ goes back to {0}', 'Antes y ahora: ⇄ vuelve a {0}', dateText(this.flipped));
     if (w == null) return L('Drag back in time, or step through the important dates', 'Arrastra hacia el pasado o recorre las fechas importantes');
     const parts: string[] = [];
     const s = stopAt(w);
@@ -635,6 +677,11 @@ export class TimeMachine {
     clear(p.play);
     p.play.append(icon(this.playTimer ? Pause : Play, 22));
     p.play.setAttribute('aria-label', this.playTimer ? L('Pause', 'Pausa') : L('Play through the stops', 'Recorrer las paradas'));
+    const fl = this.flipped != null ? L('Back to {0}', 'Volver a {0}', dateText(this.flipped)) : L('Then and now: see today', 'Antes y ahora: ver hoy');
+    p.flip.title = fl;
+    p.flip.setAttribute('aria-label', fl);
+    p.flip.disabled = this.app.when == null && this.flipped == null;
+    p.flip.classList.toggle('on', this.flipped != null);
     if (this.shell.sheet.isOpen('then')) this.openWorld(true);
   }
 
@@ -648,11 +695,15 @@ export class TimeMachine {
     const rows: [string, string, string][] = [];
     const now = thisYear();
     const at = (id: 'pop' | 'co2' | 'temp' | 'sea', y: number | null) => (wd ? seriesAt(wd, id, y ?? now) : null);
+    const popText = (pop: number) => (pop >= 1e9 ? L('{0} billion', '{0} mil millones', fmtNumber(pop / 1e9, 2)) : L('{0} million', '{0} millones', fmtNumber(pop / 1e6, pop < 10e6 ? 1 : 0)));
+    const tempText = (temp: number) => { const t1 = Math.round(temp * 10) / 10; return `${t1 > 0 ? '+' : t1 < 0 ? '−' : ''}${fmtNumber(Math.abs(t1), 1)} °C`; };
+    // The year you were born (v0.67.0): kept on this device only.
+    const born = bornYear(), isBorn = w != null && born === w;
     if (this.age !== 'deep') {
       const pop = at('pop', w), co2 = at('co2', w), temp = at('temp', w), sea = at('sea', w);
-      if (pop != null) rows.push(['👥', L('People in the world', 'Personas en el mundo'), pop >= 1e9 ? L('{0} billion', '{0} mil millones', fmtNumber(pop / 1e9, 2)) : L('{0} million', '{0} millones', fmtNumber(pop / 1e6, pop < 10e6 ? 1 : 0))]);
+      if (pop != null) rows.push(['👥', L('People in the world', 'Personas en el mundo'), popText(pop)]);
       if (co2 != null) rows.push(['🫧', L('CO₂ in the air', 'CO₂ en el aire'), `${fmtNumber(co2)} ppm`]);
-      if (temp != null) { const t1 = Math.round(temp * 10) / 10; rows.push(['🌡️', L('Temperature against 1850–1900', 'Temperatura respecto de 1850–1900'), `${t1 > 0 ? '+' : t1 < 0 ? '−' : ''}${fmtNumber(Math.abs(t1), 1)} °C`]); }
+      if (temp != null) rows.push(['🌡️', L('Temperature against 1850–1900', 'Temperatura respecto de 1850–1900'), tempText(temp)]);
       if (sea != null) { const m = Math.round(sea); rows.push(['🌊', L('Sea level against today', 'Nivel del mar respecto de hoy'), m === 0 ? L("About today's", 'Casi como hoy') : `${m > 0 ? '+' : '−'}${fmtNumber(Math.abs(m))} m`]); }
       rows.push(['🧊', L('Ice sheets', 'Capas de hielo'), this.iceText()]);
       const map = this.map(), my = this.mapYear();
@@ -660,6 +711,8 @@ export class TimeMachine {
         const n = new Set(map.shapes.filter((s) => s.feature.properties.n).map((s) => s.feature.properties.n)).size;
         rows.push(['🗺️', L('On the map', 'En el mapa'), L('{0} polities as of {1}', '{0} entidades políticas en {1}', n, this.time.history.mapLabel(my))]);
       }
+      // The sky then (v0.67.0): the bright star nearest the north pole of the sky.
+      if (w != null && skyReaches(w)) rows.push(['⭐', L('Pole star', 'Estrella polar'), poleText(w)]);
     } else {
       const v = this.time.deep.vitals(Math.min(this.ma, 4540));
       if (v) {
@@ -683,7 +736,7 @@ export class TimeMachine {
     const list = h('div', { class: 'tm-rows' });
     for (const [ic, label, value] of rows) list.append(h('div', { class: 'result-row' }, h('span', null, ic), h('span', { class: 'grow' }, label), h('strong', null, value)));
     body.append(list);
-    if (since.length) body.append(h('p', { class: 'tm-since' }, `${L('Since then:', 'Desde entonces:')} ${since.join(' · ')}`));
+    if (since.length) body.append(h('p', { class: 'tm-since' }, `${isBorn ? L('Since you were born:', 'Desde que naciste:') : L('Since then:', 'Desde entonces:')} ${since.join(' · ')}`));
     // The modes that show more of the time.
     const acts = h('div', { class: 'chip-row' });
     const my = this.mapYear();
@@ -692,20 +745,82 @@ export class TimeMachine {
       b.addEventListener('click', () => { this.shell.sheet.close(); void this.time.enter('history').then(() => this.time.history.enter(my)); });
       acts.append(b);
     }
+    // The sky then (v0.67.0): this night in that year, from where the globe looks.
+    if (w != null && skyReaches(w)) {
+      const b = h('button', { type: 'button', class: 'chip', 'data-then': 'sky' }, `🌌 ${L('The sky that night', 'El cielo esa noche')}`);
+      b.addEventListener('click', () => this.skyThen(w));
+      acts.append(b);
+    }
     if (w != null && this.age !== 'history') {
       const b = h('button', { type: 'button', class: 'chip' }, `⏳ ${L('Open Deep time here', 'Abrir el tiempo profundo aquí')}`);
       b.addEventListener('click', () => { this.shell.sheet.close(); void this.time.deep.enter(Math.max(0.0001, this.ma)); });
       acts.append(b);
     }
     if (acts.childElementCount) body.append(acts);
+    if (w != null && skyReaches(w) && w < 1600) body.append(h('p', { class: 'muted small' }, L('The sky that night: the Moon and the planets where they were, the stars turned by the slow wobble of the Earth’s axis (their own drift over the centuries is not shown).', 'El cielo esa noche: la Luna y los planetas donde estaban, las estrellas giradas por el lento bamboleo del eje de la Tierra (no se muestra su propia deriva a lo largo de los siglos).')));
+    body.append(this.bornBox(born, isBorn, popText, tempText));
     if (wd?.about && this.age !== 'deep') body.append(h('p', { class: 'muted small' }, L('Sources: Our World in Data (HYDE, Gapminder, UN), NOAA ice cores and Mauna Loa, HadCRUT5, Kaufman et al. 2020, Spratt and Lisiecki 2016.', 'Fuentes: Our World in Data (HYDE, Gapminder, ONU), núcleos de hielo y Mauna Loa de la NOAA, HadCRUT5, Kaufman et al. 2020, Spratt y Lisiecki 2016.')));
-    const title = w == null ? L('The world today', 'El mundo hoy') : L('The world: {0}', 'El mundo: {0}', dateText(w));
+    const title = w == null ? L('The world today', 'El mundo hoy') : isBorn ? L('The world in {0}, the year you were born', 'El mundo en {0}, el año en que naciste', dateText(w)) : L('The world: {0}', 'El mundo: {0}', dateText(w));
     if (refresh) { const el = this.shell.sheet.el.querySelector('.sheet-body'); if (el) { clear(el); el.append(body); } this.shell.sheet.setTitle(title); }
     else this.shell.openPanel('then', title, body);
   }
 
+  /** The world when you were born (v0.67.0): a year (kept on this device) that sets the date; at that date, a card to share
+   *  with that year's numbers against today's. */
+  private bornBox(born: number | null, isBorn: boolean, popText: (v: number) => string, tempText: (v: number) => string): HTMLElement {
+    const now = thisYear();
+    const box = h('div', { class: 'tm-born', 'data-then': 'born' });
+    const input = h('input', { class: 'input tm-born-input', type: 'number', inputmode: 'numeric', min: '1900', max: String(now), placeholder: L('Year', 'Año'), 'aria-label': L('The year you were born', 'El año en que naciste') }) as HTMLInputElement;
+    if (born) input.value = String(born);
+    const go = h('button', { type: 'button', class: 'pill sm primary', 'data-then': 'born-go' }, L('See it', 'Verlo'));
+    go.addEventListener('click', () => {
+      const y = Number(input.value);
+      if (!Number.isInteger(y) || y < 1900 || y > now) { this.shell.toast(L('A year from 1900 to {0}', 'Un año de 1900 a {0}', now)); input.focus(); return; }
+      keepBorn(y);
+      this.stop();
+      if (this.app.when === y) this.openWorld(true); else this.set(y);
+    });
+    input.addEventListener('keydown', (e) => { if (e.key === 'Enter') go.click(); });
+    box.append(h('h3', { class: 'sec-title' }, `🎂 ${L('The world when you were born', 'El mundo cuando naciste')}`), h('div', { class: 'tm-born-row' }, input, go));
+    if (isBorn && this.world) {
+      const wd = this.world, y = born!;
+      const lines = [`🎂 ${L('The world the year I was born, {0}', 'El mundo el año en que nací, {0}', dateText(y))}`];
+      const pair = (id: 'pop' | 'co2' | 'temp', f: (v: number) => string) => { const a = seriesAt(wd, id, y), b = seriesAt(wd, id, now); return a != null && b != null ? `${f(a)} → ${f(b)}` : null; };
+      const pop = pair('pop', popText), co2 = pair('co2', (v) => `${fmtNumber(v)} ppm`), temp = pair('temp', tempText);
+      if (pop) lines.push(`👥 ${L('People', 'Personas')}: ${pop}`);
+      if (co2) lines.push(`🫧 CO₂: ${co2}`);
+      if (temp) lines.push(`🌡️ ${L('Warming', 'Calentamiento')}: ${temp}`);
+      const share = h('button', { type: 'button', class: 'pill sm', 'data-then': 'born-share' }, icon(Share2, 15), L('Share', 'Compartir'));
+      share.addEventListener('click', async () => {
+        const text = `${lines.join('\n')}\n${this.app.shareUrl()}`;
+        try {
+          if (navigator.share) await navigator.share({ text });
+          else { await navigator.clipboard.writeText(text); this.shell.toast(L('Copied: paste it anywhere.', 'Copiado: pégalo donde quieras.')); }
+        } catch { /* cancelled */ }
+      });
+      box.append(h('div', { class: 'tm-born-card' }, ...lines.slice(1).map((t) => h('div', null, t)), h('div', { class: 'settings-actions' }, share)));
+    }
+    const forget = h('button', { type: 'button', class: 'linklike small', 'data-then': 'born-forget' }, L('Forget my year', 'Olvidar mi año'));
+    forget.addEventListener('click', () => { keepBorn(null); input.value = ''; this.openWorld(true); });
+    box.append(h('p', { class: 'muted small' }, L('Your year stays on this device.', 'Tu año se queda en este dispositivo.'), born ? ' ' : '', born ? forget : ''));
+    return box;
+  }
+
+  /** The sky then (v0.67.0): Tonight's sky's view of this night in that year, from where the globe looks, towards the pole. */
+  skyThen(y: number) {
+    const sky = window.atlas?.sky;
+    if (!sky || !skyReaches(y)) return;
+    const [lon, lat] = this.app.renderer.view.center();
+    this.shell.sheet.close();
+    // North of the equator, towards the pole star of the time (ringed and named); south of it, towards the south.
+    const pole = poleStar(y);
+    sky.open({ frame: 'horizon', place: { lon, lat }, time: nightOf(y, lon), fov: 100,
+      ...(lat >= 5 && pole.deg < 12 ? { target: String(pole.hip) } : { look: { az: lat >= 0 ? 0 : 180, alt: Math.max(15, Math.min(70, Math.abs(lat))) } }),
+      back: { label: L('The world then', 'El mundo entonces'), go: () => { sky.close(); this.openWorld(); } } });
+  }
+
   /** For tests and the smoke run. */
   get info() {
-    return { when: this.app.when, age: this.age, on: this.on(), open: !!this.bar, playing: !!this.playTimer, mapYear: this.mapYear(), sea: this.sea(), ice: this.iceNow().length, loaded: !!this.world, deep: this.time.deep.prepared, dragging: this.dragging, ago: this.app.when == null ? 0 : agoOf(this.app.when) };
+    return { when: this.app.when, flipped: this.flipped, secret: !!this.secret, age: this.age, on: this.on(), open: !!this.bar, playing: !!this.playTimer, mapYear: this.mapYear(), sea: this.sea(), ice: this.iceNow().length, loaded: !!this.world, deep: this.time.deep.prepared, dragging: this.dragging, ago: this.app.when == null ? 0 : agoOf(this.app.when) };
   }
 }

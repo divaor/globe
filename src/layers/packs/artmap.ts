@@ -7,17 +7,21 @@
 import { lang, fmtCompact, L } from '../../app/i18n';
 import { LC } from '../context';
 import type { App } from '../../app/app';
-import type { LayerDef, LayerHit, LayerInstance, RenderCtx } from '../types';
+import type { LayerDef, LayerHit, LayerInstance, LayerTapUi, RenderCtx } from '../types';
 import { crowdOf, type Placed } from '../crowd';
-import { loadArt, loadArch, nm, KINDS, PERIODS, type ArtData, type ArchData, type Work, type Museum, type Building } from '../../artguide/data';
-import { museumCard, buildingCard, workCard } from '../../artguide/cards';
-import { begunBy, dateText, thenKey, thenYear } from '../../then/filters';
+import { loadArt, loadArch, nm, yearText, KINDS, PERIODS, type ArtData, type ArchData, type Work, type Museum, type Building } from '../../artguide/data';
+import { museumCard, buildingCard, workCard, worksList } from '../../artguide/cards';
+import { loadJourneys, journeysLoaded, journeyOf, startOf, whereAt, placeOf, stepYear, setFocus } from '../../artguide/journeys';
+import { begunBy, dateText, dateTitle, thenKey, thenYear } from '../../then/filters';
+import { h } from '../../ui/dom';
 
 let APP: App | null = null;
 let art: ArtData | null = null;
 let arch: ArchData | null = null;
 const cityName = (id: string | null) => (id ? (window.atlas?.guide.cityLabel(id) ?? null) : null);
 const openCity = (tab: string) => (city: string) => APP?.emit('open-guide', city, tab);
+/** A work of a museum's card: its own card with its journey, the globe turned to show it. */
+const openWork = (ui: LayerTapUi) => (w: Work) => { const a = window.atlas?.art; if (a) void a.openWork(w, ui.card); else workCard(ui.card, w, cityName(w.museum.city), openCity('art')); };
 
 // ---- Art museums ------------------------------------------------------------------------------------------------
 // (No founding years in the data: at a past date the Time machine shows today's museums, marked "today".)
@@ -61,7 +65,7 @@ export const artMuseums: LayerDef = {
   tap(_lon, _lat, inst, ui) {
     const m = crowdOf<Museum>(inst, MUSEUMS_APART).pick(ui);
     if (!m || !art) return false;
-    museumCard(ui.card, m, art.byMuseum.get(m.id) ?? [], cityName(m.city), openCity('art'));
+    museumCard(ui.card, m, art.byMuseum.get(m.id) ?? [], cityName(m.city), openCity('art'), undefined, openWork(ui));
     return true;
   },
   searchHint: { en: 'museums', es: 'museos' },
@@ -74,84 +78,145 @@ export const artMuseums: LayerDef = {
       const works = art!.byMuseum.get(m.id) ?? [];
       out.push({ label: nm(m), sub: [cityName(m.city), m.visitors ? L('{0} visitors a year', '{0} visitantes al año', fmtCompact(m.visitors)) : null, works.length ? L('{0} works', '{0} obras', works.length) : null].filter(Boolean).join(' · '),
         icon: '🏛️', lon: m.at[0], lat: m.at[1], score: s + Math.min(10, m.sl / 30), wz: 13, dot: m,
-        open: (ui) => museumCard(ui.card, m, works, cityName(m.city), openCity('art')) });
+        open: (ui) => museumCard(ui.card, m, works, cityName(m.city), openCity('art'), undefined, openWork(ui)) });
     }
     return out.sort((a, b) => b.score - a.score).slice(0, 8);
   },
 };
 
 // ---- Masterpieces ---------------------------------------------------------------------------------------------------
-let worksMemo: { key: string; list: [Museum, Work[]][] } | null = null;
-const worksKey = (inst: LayerInstance, when = thenYear()) => `${inst.options.kind ?? 'all'}|${inst.options.period ?? 'all'}|${thenKey(when)}`;
-/**
- * The museums with works of the kind and period chosen, each with those works (the same list until the choice or the
- * date changes). At a past date (the Time machine), the works made by then, in the museums that hold them today.
- */
-function shownWorks(inst: LayerInstance): [Museum, Work[]][] {
-  if (!art) return [];
-  const when = thenYear();
-  const key = worksKey(inst, when);
-  if (worksMemo?.key === key) return worksMemo.list;
-  const out = new Map<Museum, Work[]>();
+// A dot is a place and the works there: today, a museum and the works it holds; "where they were made" (v0.67.0), the
+// place each work was made or found; at a past date (the Time machine), where each work was then, from its journey
+// (artguide/journeys.ts): there, still in the ground ("not yet found"), or not known (at the last place known).
+type Spot = { at: [number, number]; place: string; state: 'there' | 'lost' | 'unsure' | 'origin'; works: Work[]; museum: Museum | null };
+let worksMemo: { key: string; spots: Spot[]; unplaced: number } | null = null;
+const worksKey = (inst: LayerInstance, when = thenYear()) => `${inst.options.kind ?? 'all'}|${inst.options.period ?? 'all'}|${inst.options.show ?? 'where'}|${thenKey(when)}|${journeysLoaded() ? 1 : 0}`;
+/** The works of the kind and period chosen (and, at a past date, made by then). */
+function chosenWorks(inst: LayerInstance, when: number | null): Work[] {
   const kind = String(inst.options.kind ?? 'all'), per = PERIODS.find((p) => p[0] === inst.options.period) ?? PERIODS[0];
-  for (const w of art.works) {
-    if (kind !== 'all' && w.kind !== kind) continue;
-    if (per[0] !== 'all' && (w.year == null || w.year < per[2] || w.year >= per[3])) continue;
-    if (!begunBy(w.year, when)) continue;
-    (out.get(w.museum) ?? out.set(w.museum, []).get(w.museum)!).push(w);
-  }
-  worksMemo = { key, list: [...out] };
-  return worksMemo.list;
+  return (art?.works ?? []).filter((w) => (kind === 'all' || w.kind === kind) && (per[0] === 'all' || (w.year != null && w.year >= per[2] && w.year < per[3])) && begunBy(journeyOf(w.id)?.steps[0]?.y ?? w.year, when));
 }
-/** This frame's dots: a museum and its works that the filter shows. */
-const workDots = (rc: RenderCtx, inst: LayerInstance): Placed<[Museum, Work[]]>[] =>
-  crowdOf<[Museum, Work[]]>(inst, MUSEUMS_APART).place(rc, () => shownWorks(inst), (x) => x[0].at, (x) => Math.max(7, Math.min(16, 5 + Math.sqrt(x[1].length) * 2.4)), undefined, worksKey(inst));
+/** The places the filter shows, each with its works, the best known first (the same list until a choice or the date changes). */
+function shownWorks(inst: LayerInstance): { spots: Spot[]; unplaced: number } {
+  if (!art) return { spots: [], unplaced: 0 };
+  const when = thenYear(), key = worksKey(inst, when);
+  if (worksMemo?.key === key) return worksMemo;
+  const spots = new Map<string, Spot>();
+  let unplaced = 0;
+  const add = (k: string, at: [number, number], place: string, state: Spot['state'], w: Work, museum: Museum | null = null) =>
+    (spots.get(k) ?? spots.set(k, { at, place, state, works: [], museum }).get(k)!).works.push(w);
+  const origins = inst.options.show === 'origin';
+  for (const w of chosenWorks(inst, when)) {
+    if (origins) {
+      const o = startOf(journeyOf(w.id));
+      if (o) add(`o${o.at![0].toFixed(2)},${o.at![1].toFixed(2)}`, o.at!, placeOf(o), 'origin', w); else unplaced++;
+    } else if (when == null) add(w.museum.id, w.museum.at, nm(w.museum), 'there', w, w.museum);
+    else {
+      const where = whereAt(w, journeyOf(w.id), when);
+      const st = where.state, step = where.step;
+      if (!step?.at || (st !== 'there' && st !== 'lost' && st !== 'unsure')) { unplaced++; continue; }
+      add(`${st}${step.at[0].toFixed(2)},${step.at[1].toFixed(2)}`, step.at, placeOf(step), st, w);
+    }
+  }
+  for (const sp of spots.values()) sp.works.sort((x, y) => y.sl - x.sl);
+  worksMemo = { key, spots: [...spots.values()], unplaced };
+  return worksMemo;
+}
+const ORIGIN = '#ff8f3f';
+/** This frame's dots. */
+const workDots = (rc: RenderCtx, inst: LayerInstance): Placed<Spot>[] =>
+  crowdOf<Spot>(inst, MUSEUMS_APART).place(rc, () => shownWorks(inst).spots, (x) => x.at, (x) => Math.max(7, Math.min(16, 5 + Math.sqrt(x.works.length) * 2.4)), (x) => 1 + x.works[0].sl, worksKey(inst));
+/** What a work's line in a place's card says: where it is now, or at a date, how it was there. */
+function spotSub(sp: Spot, when: number | null) {
+  return (w: Work) => {
+    const now = L('now in {0}', 'hoy en {0}', nm(w.museum));
+    if (sp.state === 'origin') { const o = startOf(journeyOf(w.id)); return [o ? stepYear(o) : '', now].filter(Boolean).join(' · '); }
+    if (sp.state === 'lost') return `${L('not yet found', 'aún sin encontrar')} · ${now}`;
+    if (sp.state === 'unsure') return `${L('last place known', 'último lugar conocido')} · ${now}`;
+    return when == null ? (w.year != null ? yearText(w.year) : '') : now;
+  };
+}
+/** A place's card: its works (each opens with its journey), and lines from the place to where they are now. */
+function spotCard(ui: LayerTapUi, sp: Spot) {
+  const when = thenYear();
+  const title = sp.state === 'origin' ? L('Made or found here', 'Hechas o halladas aquí') : sp.state === 'lost' ? L('In the ground here, not yet found', 'Bajo tierra aquí, aún sin encontrar') : sp.state === 'unsure' ? L('Last known here', 'Vistas aquí por última vez') : L('Here then', 'Aquí entonces');
+  const extra = h('div', { class: 'art-museum-extra' }, worksList(sp.works.slice(0, 20), openWork(ui), spotSub(sp, when)));
+  const rows = [{ label: title, value: String(sp.works.length), icon: sp.state === 'lost' ? '⛏️' : sp.state === 'origin' ? '🎨' : '🖼️' }];
+  ui.card(sp.state === 'origin' ? '🎨' : '🖼️', sp.place, when != null && sp.state !== 'origin' ? dateTitle(when) : L('Masterpieces', 'Obras maestras'), rows, [], [], undefined, extra);
+  setFocus({ kind: 'origin', at: sp.at, works: sp.works, el: extra });
+}
 export const masterpieces: LayerDef = {
   id: 'masterpieces', category: 'culture', icon: '🖼️', kind: 'overlay', stackOrder: 4,
   name: { en: 'Masterpieces', es: 'Obras maestras' },
-  desc: { en: 'The world’s best-known paintings, sculptures and treasures where they hang today, by kind and period.', es: 'Las pinturas, esculturas y tesoros más conocidos del mundo donde se exhiben hoy, por tipo y época.' },
-  keywords: 'masterpieces paintings sculpture art works mona lisa where museum obras maestras pinturas escultura',
+  desc: { en: 'The world’s best-known paintings, sculptures and treasures where they hang today, or where they were made or found; a tap shows each one’s journey.', es: 'Las pinturas, esculturas y tesoros más conocidos del mundo donde se exhiben hoy, o donde se hicieron o se hallaron; un toque muestra el recorrido de cada uno.' },
+  keywords: 'masterpieces paintings sculpture art works mona lisa where museum origin journey provenance found looted obras maestras pinturas escultura origen recorrido hallada saqueada',
   credit: 'Wikidata (CC0)',
   // (The oldest dated work: the Antrea Net, about 9310 BC.)
-  then: { what: { en: 'The works made by then, in the museums that hold them today', es: 'Las obras hechas hasta entonces, en los museos que las tienen hoy' }, from: -9310 },
+  then: { what: { en: 'Where the works made by then were at that date: in the ground, a palace, a church or a museum', es: 'Dónde estaban entonces las obras ya hechas: bajo tierra, en un palacio, una iglesia o un museo' }, from: -9310 },
   options: [
+    { id: 'show', label: { en: 'Show', es: 'Mostrar' }, type: 'select', default: 'where', choices: [
+      { value: 'where', label: { en: 'Where they are (or were at the date)', es: 'Dónde están (o estaban en la fecha)' }, icon: '🏛️' },
+      { value: 'origin', label: { en: 'Where they were made or found', es: 'Dónde se hicieron o hallaron' }, icon: '🎨' }] },
     { id: 'kind', label: { en: 'Kind', es: 'Tipo' }, type: 'select', default: 'all', choices: KINDS.map(([value, label, icon]) => ({ value, label, icon })) },
     { id: 'period', label: { en: 'Period', es: 'Época' }, type: 'select', default: 'all', choices: PERIODS.map(([value, label]) => ({ value, label })) },
   ],
-  async load() { art ??= await loadArt(); },
+  async load() { art ??= await loadArt(); await loadJourneys(); },
   onOptionsChanged() { LC.requestRender(); },
   drawOverlay(rc, inst) {
     const { ctx } = rc;
-    const crowd = crowdOf<[Museum, Work[]]>(inst, MUSEUMS_APART);
+    const crowd = crowdOf<Spot>(inst, MUSEUMS_APART);
     const dots = workDots(rc, inst);
-    crowd.leaders(rc, () => '#f5c542');
+    crowd.leaders(rc, (sp) => (sp.state === 'origin' ? ORIGIN : '#f5c542'));
     ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
     for (const p of dots) {
+      const sp = p.it, color = sp.state === 'origin' ? ORIGIN : '#f5c542';
+      ctx.save();
       ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-      ctx.fillStyle = '#f5c542'; ctx.fill(); ctx.lineWidth = 2; ctx.strokeStyle = 'rgba(0,0,0,0.55)'; ctx.stroke();
-      ctx.fillStyle = '#1b1b1b'; ctx.font = '800 10.5px system-ui, sans-serif'; ctx.fillText(String(p.it[1].length), p.x, p.y + 0.5);
+      if (sp.state === 'lost') {
+        ctx.fillStyle = 'rgba(20,20,20,0.55)'; ctx.fill(); ctx.setLineDash([3, 2.5]); ctx.lineWidth = 2.6; ctx.strokeStyle = color; ctx.stroke(); ctx.setLineDash([]);
+        ctx.fillStyle = color;
+      } else {
+        if (sp.state === 'unsure') ctx.globalAlpha *= 0.5;
+        ctx.fillStyle = color; ctx.fill(); ctx.lineWidth = 2; ctx.strokeStyle = 'rgba(0,0,0,0.55)'; ctx.stroke();
+        ctx.fillStyle = '#1b1b1b';
+      }
+      ctx.font = '800 10.5px system-ui, sans-serif'; ctx.fillText(String(sp.works.length), p.x, p.y + 0.5);
+      ctx.restore();
     }
   },
   labels(rc, inst) {
     if (rc.webZoom < 2.5) return;
-    const crowd = crowdOf<[Museum, Work[]]>(inst, MUSEUMS_APART);
+    const crowd = crowdOf<Spot>(inst, MUSEUMS_APART);
     for (const p of workDots(rc, inst)) {
-      const [m, ws] = p.it;
-      crowd.name(rc, p, { text: nm(ws[0]), sub: nm(m), priority: 400 + Math.min(300, ws[0].sl), size: 10.5, weight: 700, color: rc.theme.label, halo: rc.theme.labelHalo });
+      const sp = p.it;
+      crowd.name(rc, p, { text: nm(sp.works[0]), sub: sp.state === 'lost' ? `${sp.place} · ${L('not yet found', 'aún sin encontrar')}` : sp.place, priority: 400 + Math.min(300, sp.works[0].sl), size: 10.5, weight: 700, color: rc.theme.label, halo: rc.theme.labelHalo });
     }
   },
   legend(inst) {
-    const n = shownWorks(inst).reduce((s, x) => s + x[1].length, 0);
+    const { spots, unplaced } = shownWorks(inst);
+    const n = spots.reduce((s, x) => s + x.works.length, 0), count = (st: Spot['state']) => spots.filter((x) => x.state === st).reduce((s, x) => s + x.works.length, 0);
     const when = thenYear();
-    return { kind: 'categories', title: when == null ? L('{0} masterpieces', '{0} obras maestras', n) : L('{0} masterpieces made by {1}', '{0} obras maestras hechas hasta {1}', n, dateText(when)),
-      items: [{ color: '#f5c542', label: L('A museum: how many of them it holds', 'Un museo: cuántas tiene') }],
-      note: when == null ? L('Each with the best-known work there. Tap one for its works.', 'Cada uno con la obra más conocida que tiene. Toca uno para ver sus obras.')
-        : L('In the museums that hold them today, each with its best-known work. Works with no known date are left out. Tap one for its works.', 'En los museos que las tienen hoy, cada uno con su obra más conocida. No se muestran las obras sin fecha conocida. Toca uno para ver sus obras.') };
+    if (inst.options.show === 'origin') {
+      return { kind: 'categories', title: L('{0} masterpieces, where they were made or found', '{0} obras maestras, donde se hicieron o hallaron', n),
+        items: [{ color: ORIGIN, label: L('A place: how many were made or found there', 'Un lugar: cuántas se hicieron o hallaron allí') }],
+        note: `${L('Tap one for its works and lines to the museums that hold them now.', 'Toca uno para ver sus obras y líneas a los museos que las tienen hoy.')}${unplaced ? ` ${L('{0} others: where they were made isn’t recorded.', '{0} más: no consta dónde se hicieron.', unplaced)}` : ''}` };
+    }
+    if (when == null) {
+      return { kind: 'categories', title: L('{0} masterpieces', '{0} obras maestras', n),
+        items: [{ color: '#f5c542', label: L('A museum: how many of them it holds', 'Un museo: cuántas tiene') }],
+        note: L('Each with the best-known work there. Tap one for its works, and a work for its journey: a line from where it was made or found to the museum.', 'Cada uno con la obra más conocida que tiene. Toca uno para ver sus obras, y una obra para ver su recorrido: una línea desde donde se hizo o se halló hasta el museo.') };
+    }
+    const items = [{ color: '#f5c542', label: L('There then ({0})', 'Allí entonces ({0})', count('there')) }];
+    if (count('lost')) items.push({ color: 'rgba(20,20,20,0.55)', label: L('In the ground, not yet found ({0})', 'Bajo tierra, aún sin encontrar ({0})', count('lost')) });
+    if (count('unsure')) items.push({ color: 'rgba(245,197,66,0.5)', label: L('Not known: at the last place known ({0})', 'No se sabe: en el último lugar conocido ({0})', count('unsure')) });
+    return { kind: 'categories', title: L('{0} masterpieces made by {1}, where they were then', '{0} obras maestras hechas hasta {1}, donde estaban entonces', n, dateText(when)), items,
+      note: `${L('From each work’s journey. Tap a place for its works.', 'Según el recorrido de cada obra. Toca un lugar para ver sus obras.')}${unplaced ? ` ${L('{0} more made by then: where they were isn’t recorded.', '{0} más hechas hasta entonces: no consta dónde estaban.', unplaced)}` : ''}` };
   },
   tap(_lon, _lat, inst, ui) {
-    const hit = crowdOf<[Museum, Work[]]>(inst, MUSEUMS_APART).pick(ui);
-    if (!hit) return false;
-    museumCard(ui.card, hit[0], hit[1], cityName(hit[0].city), openCity('art'));
+    const sp = crowdOf<Spot>(inst, MUSEUMS_APART).pick(ui);
+    if (!sp) return false;
+    if (sp.museum && thenYear() == null && inst.options.show !== 'origin') museumCard(ui.card, sp.museum, art?.byMuseum.get(sp.museum.id) ?? sp.works, cityName(sp.museum.city), openCity('art'), undefined, openWork(ui));
+    else spotCard(ui, sp);
     return true;
   },
   // Works by their title ("Las Meninas", "girl pearl earring") and artists ("Velázquez": their trail).
@@ -165,7 +230,7 @@ export const masterpieces: LayerDef = {
       if (s <= 0) continue;
       out.push({ label: nm(w), sub: [w.artist ? nm(w.artist) : null, w.year != null ? String(w.year) : null, `${nm(w.museum)}${cityName(w.museum.city) ? `, ${cityName(w.museum.city)}` : ''}`].filter(Boolean).join(' · '),
         icon: '🖼️', lon: w.museum.at[0], lat: w.museum.at[1], score: s + Math.min(18, w.sl / 8), wz: 13, dot: w.museum,
-        prepare: (i) => { if (!shownWorks(i).some((x) => x[1].includes(w))) { APP?.setOption(i.def.id, 'kind', 'all'); APP?.setOption(i.def.id, 'period', 'all'); } },
+        prepare: (i) => { for (const [k, v] of [['kind', 'all'], ['period', 'all'], ['show', 'where']]) if (i.options[k] !== v) APP?.setOption(i.def.id, k, v); },
         open: (ui) => workCard(ui.card, w, cityName(w.museum.city), openCity('art')) });
     }
     for (const a of art.artists) {

@@ -2283,7 +2283,7 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
   await page.evaluate(() => window.atlas.play.openMenu());
   await page.waitForSelector('[data-daily]', { timeout: 15000 }).catch(() => {});
   const panel = await page.evaluate(() => ({ daily: [...document.querySelectorAll('[data-daily]')].map((b) => b.dataset.daily), games: [...document.querySelectorAll('[data-game-open]')].map((b) => b.dataset.gameOpen), head: [...document.querySelectorAll('.sheet .sec-title')].map((x) => x.textContent).join(' | ') }));
-  check(panel.daily.length === 12 && panel.games.join() === 'hop,pin,hilo,tour,names,chain,outline,museum,climate,explorer,sunrise,lives,fill,onmap' && /Today · 0\/12/.test(panel.head) && /Games · 14/.test(panel.head), `Map games: ${panel.head}; ${panel.games.join(', ')}`);
+  check(panel.daily.length === 13 && panel.games.join() === 'hop,pin,hilo,tour,names,chain,outline,museum,climate,explorer,sunrise,lives,when,fill,onmap' && /Today · 0\/13/.test(panel.head) && /Games · 15/.test(panel.head), `Map games: ${panel.head}; ${panel.games.join(', ')}`);
 
   // Pin it: its own panel, then a real tap and four pins on the spot.
   await page.click('[data-game-open="pin"]');
@@ -2453,7 +2453,7 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
   await page.evaluate(() => window.atlas.play.openMenu());
   await page.waitForTimeout(600);
   const kept = await page.evaluate(() => ({ chain: document.querySelector('[data-daily="chain"]')?.className ?? '', text: document.querySelector('[data-daily="chain"]')?.textContent ?? '', head: [...document.querySelectorAll('.sheet .sec-title')][0]?.textContent ?? '', p: JSON.parse(localStorage.getItem('atlas-globe:progress') || '{}').play }));
-  check(JSON.stringify(day1) === JSON.stringify(day2) && /done/.test(kept.chain) && /Done: \d+/.test(kept.text) && /Today · 1\/12/.test(kept.head) && kept.p.games.pin >= 1 && kept.p.games.chain >= 2,
+  check(JSON.stringify(day1) === JSON.stringify(day2) && /done/.test(kept.chain) && /Done: \d+/.test(kept.text) && /Today · 1\/13/.test(kept.head) && kept.p.games.pin >= 1 && kept.p.games.chain >= 2,
     `today's puzzles are the same in a second browser (pin ${day1.pin}; ${day1.hilo}; outlines ${day1.outline}); the daily chain is kept: "${kept.text.slice(0, 50)}", ${kept.head}`);
 
   // The panel and the progress in Spanish.
@@ -2461,7 +2461,7 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
   await page.evaluate(() => window.atlas.play.openMenu());
   await page.waitForTimeout(500);
   const esPanel = await page.evaluate(() => ({ title: document.querySelector('.sheet .sheet-title, .sheet h2')?.textContent ?? '', games: [...document.querySelectorAll('[data-game-open] .mode-title')].map((x) => x.textContent) }));
-  check(/Juegos en el mapa/.test(esPanel.title) && esPanel.games.join() === 'Salto de fronteras,Pon el pin,Más o menos,Gran vuelta,Nómbralos todos,Cadena de fronteras,Silueta,De museo en museo,Detective del clima,Bitácora del explorador,Carrera del amanecer,¿De quién es esta vida?,Llena el mapa,Ponlo en el mapa', `en español: ${esPanel.games.join(', ')}`);
+  check(/Juegos en el mapa/.test(esPanel.title) && esPanel.games.join() === 'Salto de fronteras,Pon el pin,Más o menos,Gran vuelta,Nómbralos todos,Cadena de fronteras,Silueta,De museo en museo,Detective del clima,Bitácora del explorador,Carrera del amanecer,¿De quién es esta vida?,Adivina la fecha,Llena el mapa,Ponlo en el mapa', `en español: ${esPanel.games.join(', ')}`);
   await page.evaluate(() => window.atlas.app.setLang('en'));
   await page.evaluate(() => window.atlas.shell.sheet.close());
 
@@ -5419,7 +5419,7 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
 }
 
 // 40. Today (v0.37.0), on a phone: every daily in one place. The bottom bar has Today (with a dot while something is
-// left today) among Filters, Globe, Time, Space and More. Its panel: today's date, "0 of 17 done" (16 before v0.38.0's
+// left today) among Filters, Globe, Time, Space and More. Its panel: today's date, "0 of 18 done" (17 before v0.67.0, 16 before v0.38.0's
 // country of the day), the Daily
 // challenge, Master the world's goal, Fill the map's region of the day, Put it on the map's puzzle of the day, the 12
 // map games' puzzles as tiles, On this day. A map game's puzzle played from its tile and the region of the day filled
@@ -5443,7 +5443,7 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
     share: !document.querySelector('[data-today="share"]')?.disabled,
   }));
   let t = await read();
-  check(t.open && /0 of 17 done/.test(t.head) && t.main.join() === 'daily,master,fill,states,onmap' && t.tiles.length === 12 && t.tiles.every((x) => !x.done) && t.read && !t.share,
+  check(t.open && /0 of 18 done/.test(t.head) && t.main.join() === 'daily,master,fill,states,onmap' && t.tiles.length === 13 && t.tiles.every((x) => !x.done) && t.read && !t.share,
     `Today: "${t.head.replace(/Share my day.*/, '').trim()}"; ${t.main.join(', ')}; ${t.tiles.length} map games; On this day; Share my day waits for something done`);
   // A map game's puzzle from its tile: Climate detective, a pin on each city.
   await page.tap('[data-today-item="game-climate"]');
@@ -5471,9 +5471,9 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
   const fillDone = await F(() => document.querySelector('[data-today-item="fill"]')?.classList.contains('done'));
   const dot = await F(() => !!document.querySelector('[data-dock="today"] .dock-dot'));
   const text = await F(() => window.atlas.today.shareText());
-  check(climateDay && climate?.done && /✓/.test(climate.mark) && fillDone && /2 of 17 done/.test(t.head) && t.share && dot
-    && /2\/17/.test(text) && /Region of the day: ★ \d+\/\d+/.test(text) && /🎮 \S+ \d/.test(text),
-    `played from Today${[climateDay, climate?.done, fillDone, t.share, dot].every(Boolean) ? '' : ` (${JSON.stringify({ climateDay, tile: climate?.done, fillDone, share: t.share, dot })})`}: Climate detective (${climate?.mark}) and the region of the day, both ticked; "${t.head.replace(/Share my day.*/, '').trim()}"; the dot stays (15 left); Share my day: "${text.split('\n').slice(0, 3).join(' / ')}"`);
+  check(climateDay && climate?.done && /✓/.test(climate.mark) && fillDone && /2 of 18 done/.test(t.head) && t.share && dot
+    && /2\/18/.test(text) && /Region of the day: ★ \d+\/\d+/.test(text) && /🎮 \S+ \d/.test(text),
+    `played from Today${[climateDay, climate?.done, fillDone, t.share, dot].every(Boolean) ? '' : ` (${JSON.stringify({ climateDay, tile: climate?.done, fillDone, share: t.share, dot })})`}: Climate detective (${climate?.mark}) and the region of the day, both ticked; "${t.head.replace(/Share my day.*/, '').trim()}"; the dot stays (16 left); Share my day: "${text.split('\n').slice(0, 3).join(' / ')}"`);
   // On this day opens from its card; Your progress from the head.
   await page.tap('[data-today-item="onthisday"]');
   await page.waitForTimeout(1500);
@@ -5490,7 +5490,7 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
   await F(() => window.atlas.play.openMenu());
   await page.waitForTimeout(1500);
   const games = await F(() => [...document.querySelectorAll('[data-game-open]')].map((x) => x.dataset.gameOpen));
-  check(otd && prog && games.length === 14 && games.includes('fill') && games.includes('onmap'), `On this day and Your progress open from Today; the Map games panel lists all ${games.length} games (with Fill the map and Put it on the map)`);
+  check(otd && prog && games.length === 15 && games.includes('fill') && games.includes('onmap'), `On this day and Your progress open from Today; the Map games panel lists all ${games.length} games (with Fill the map and Put it on the map)`);
   check(!errors.length, `no page errors in Today's checks${errors.length ? ': ' + errors.join(' | ') : ''}`);
   // In Spanish.
   await page.goto(url + '?r=40#p=globe&l=political&lang=es', { waitUntil: 'networkidle', timeout: 45000 }).catch(() => {});
@@ -5499,7 +5499,7 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
   await page.tap('[data-dock="today"]');
   await page.waitForTimeout(2500);
   const es = await F(() => ({ title: document.querySelector('.sheet:not([hidden]) .sheet-title')?.textContent ?? '', head: document.querySelector('[data-today="head"]')?.textContent ?? '', secs: [...document.querySelectorAll('.today-panel .sec-title')].map((x) => x.textContent), dock: document.querySelector('[data-dock="today"]')?.textContent ?? '' }));
-  check(es.title === 'Hoy' && es.dock === 'Hoy' && /2 de 17 hechos/.test(es.head) && /^[A-ZÁÉÍÓÚ]/.test(es.head) && !/ De /.test(es.head) && es.secs.some((x) => /Los retos de hoy/.test(x)) && es.secs.some((x) => /Juegos en el mapa · 1\/12/.test(x)),
+  check(es.title === 'Hoy' && es.dock === 'Hoy' && /2 de 18 hechos/.test(es.head) && /^[A-ZÁÉÍÓÚ]/.test(es.head) && !/ De /.test(es.head) && es.secs.some((x) => /Los retos de hoy/.test(x)) && es.secs.some((x) => /Juegos en el mapa · 1\/13/.test(x)),
     `en español: ${es.title}; "${es.head.replace(/Compartir mi día.*/, '').trim()}"; ${es.secs.join(' / ')}`);
   await ctx.close();
 }
@@ -9198,6 +9198,129 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   check(/Fronteras de 1492/.test(esl) && esd === '500 a. C.', `en español: "${esl}", "${esd}"`);
   check(!es.errors.length, `time machine in Spanish: no page errors${es.errors.length ? ': ' + es.errors.join(' | ') : ''}`);
   await es.ctx.close();
+}
+
+// 77. Masterpieces' journeys and playing with time (v0.67.0), on a phone. In the year 1000 the Rosetta Stone lies
+// forgotten in the Nile Delta: a tap near Sais lists it as not yet found, and its card says so ("Then"), shows where it
+// was found and when, and its journey (found 1799, in the British Museum from 1802), drawn on the map; the card sits
+// above the time bar. Today, "Where they were made or found" puts it back at Rashid, with lines to the museum. The world
+// then in 1492: the pole star of the time and the sky that night; the year you were born (1985: then and now, share,
+// forget); Then and now (⇄) goes to today and back; the sky of 2800 BC has its date in BC. Guess the date, the daily:
+// the names and the time bar hidden, five rounds, the date put back after. The Through time playlist dates the globe.
+{
+  const { page, errors, ctx } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political,masterpieces&when=1000&c=30,31,3&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const wait = (ms) => page.waitForTimeout(ms);
+  const tapAt = async (lon, lat) => { const sp = await F(([lon, lat]) => { const r = window.atlas.app.renderer, p = r.view.project(lon, lat), rect = r.canvasRect(); return p && { x: rect.left + p[0], y: rect.top + p[1] }; }, [lon, lat]); if (sp) await page.touchscreen.tap(sp.x, sp.y); return !!sp; };
+  const cardText = () => F(() => document.querySelector('.country-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '');
+  await page.waitForFunction(() => window.atlas.then.info?.loaded && window.atlas.art, null, { timeout: 20000 }).catch(() => {});
+  await wait(3500);
+  await tapAt(30.77, 30.96);
+  await page.waitForSelector('.country-card:not([hidden]) .art-works-item', { timeout: 8000 }).catch(() => {});
+  const spot = await cardText();
+  await F(() => document.querySelector('.country-card:not([hidden]) .art-works-item')?.click());
+  await page.waitForFunction(() => window.atlas.art.info.focus?.kind === 'work', null, { timeout: 8000 }).catch(() => {});
+  await wait(800);
+  const work = await cardText();
+  const steps = await F(() => [...document.querySelectorAll('.country-card:not([hidden]) [data-journey] li')].map((x) => x.innerText.replace(/\s+/g, ' ')));
+  const focus = await F(() => window.atlas.art.info.focus);
+  const fit = await F(() => { const c = document.querySelector('.country-card:not([hidden])')?.getBoundingClientRect(), b = document.querySelector('[data-then=bar]')?.getBoundingClientRect(); return c && b ? Math.round(b.top - c.bottom) : null; });
+  check(/not yet found/i.test(spot) && /Rosetta Stone/.test(work) && /Found at Fort Julien, Rashid \(Rosetta\) · 1799/.test(work) && /In 1000: not yet found/.test(work)
+    && steps.some((s) => /1799 · Found/.test(s)) && steps.some((s) => /1802 · In the museum: British Museum/.test(s)) && focus?.id === 'Q48584' && focus.n >= 5 && fit != null && fit >= 0,
+    `the Rosetta Stone in 1000: "${spot.slice(0, 80)}"; its card ${work.slice(0, 150)}; journey ${steps.length} steps (${steps.map((s) => s.slice(0, 30)).join(' | ')}); drawn ${JSON.stringify(focus)}; ${fit}px above the time bar`);
+  await F(() => window.atlas.shell.card.hide());
+  await page.tap('[data-then=today]');
+  await wait(800);
+  await F(() => window.atlas.app.setOption('masterpieces', 'show', 'origin'));
+  await wait(1500);
+  await tapAt(30.39, 31.44);
+  await page.waitForSelector('.country-card:not([hidden]) .art-works-item', { timeout: 8000 }).catch(() => {});
+  await wait(500);
+  const origin = await cardText();
+  const ofocus = await F(() => window.atlas.art.info.focus);
+  check(/Made or found here/.test(origin) && /Rosetta Stone/.test(origin) && ofocus?.kind === 'origin' && ofocus.n >= 1, `today, where they were made or found: ${origin.slice(0, 120)}; lines ${JSON.stringify(ofocus)}`);
+  await F(() => { window.atlas.shell.card.hide(); window.atlas.app.deactivate('masterpieces'); });
+
+  // The world then in 1492: the pole star, the sky that night, the year you were born.
+  await F(() => window.atlas.then.set(1492));
+  await wait(1200);
+  await F(() => window.atlas.then.openWorld());
+  await page.waitForSelector('[data-then=world-panel]', { timeout: 8000 }).catch(() => {});
+  await wait(500);
+  const w1 = await F(() => ({ rows: [...document.querySelectorAll('.tm-rows .result-row')].map((r) => r.innerText.replace(/\s+/g, ' ')), sky: !!document.querySelector('[data-then=sky]'), born: !!document.querySelector('.tm-born-input') }));
+  const poleRow = w1.rows.find((r) => /Pole star/.test(r)) ?? '';
+  check(/Polaris, 3° from the pole/.test(poleRow) && w1.sky && w1.born, `The world then in 1492: "${poleRow}", the sky ${w1.sky}, the year you were born ${w1.born}`);
+  await page.fill('.tm-born-input', '1985');
+  await page.tap('[data-then=born-go]');
+  await page.waitForSelector('.tm-born-card', { timeout: 8000 }).catch(() => {});
+  await wait(800);
+  const born = await F(() => ({ when: window.atlas.app.when, title: document.querySelector('.sheet:not([hidden]) .sheet-title, .sheet:not([hidden]) h2')?.textContent ?? '', card: document.querySelector('.tm-born-card')?.innerText.replace(/\s+/g, ' ') ?? '', share: !!document.querySelector('[data-then=born-share]'), kept: localStorage.getItem('atlas-born') }));
+  check(born.when === 1985 && /the year you were born/.test(born.title) && /People: .*billion → .*billion/.test(born.card) && /CO₂/.test(born.card) && born.share && born.kept === '1985',
+    `born in 1985: "${born.title}"; ${born.card.slice(0, 140)}`);
+  await page.tap('[data-then=born-forget]');
+  await wait(400);
+  const forgot = await F(() => localStorage.getItem('atlas-born'));
+  check(forgot == null, `"Forget my year" forgets it (${forgot})`);
+  await F(() => window.atlas.shell.sheet.close());
+  await wait(500);
+
+  // Then and now.
+  await page.tap('[data-then=flip]');
+  await wait(800);
+  const f1 = await F(() => ({ when: window.atlas.app.when, flipped: window.atlas.then.info.flipped, sub: document.querySelector('[data-then=sub]')?.textContent ?? '' }));
+  await page.tap('[data-then=flip]');
+  await wait(800);
+  const f2 = await F(() => ({ when: window.atlas.app.when, flipped: window.atlas.then.info.flipped }));
+  check(f1.when == null && f1.flipped === 1985 && /goes back to 1985/.test(f1.sub) && f2.when === 1985 && f2.flipped == null, `Then and now: ${JSON.stringify(f1)}, back ${JSON.stringify(f2)}`);
+
+  // The sky of 2800 BC, from Egypt.
+  await F(() => { window.atlas.then.set(-2800); window.atlas.app.renderer.view.flyTo({ lon: 31, lat: 30, zoom: 2 }, 10); });
+  await wait(1000);
+  await F(() => window.atlas.then.skyThen(-2800));
+  await page.waitForFunction(() => window.atlas.sky.info.open, null, { timeout: 15000 }).catch(() => {});
+  await wait(1500);
+  const sky = await F(() => ({ open: window.atlas.sky.info.open, time: document.querySelector('.sky-time')?.textContent ?? '' }));
+  check(sky.open && /2800 BC/.test(sky.time), `the sky that night in 2800 BC: "${sky.time}"`);
+  await F(() => window.atlas.sky.close());
+  await wait(800);
+
+  // Guess the date, today's.
+  await F(() => window.atlas.then.set(1700));
+  await wait(800);
+  await F(() => window.atlas.play.when.start({ day: '2026-12-04' }));
+  await page.waitForFunction(() => window.atlas.play.when.info?.round, null, { timeout: 15000 }).catch(() => {});
+  await wait(1500);
+  const g1 = await F(() => ({ secret: window.atlas.then.info.secret, bar: !!document.querySelector('[data-then=bar]'), chip: !!document.querySelector('.tm-chip'), title: document.querySelector('.play-card')?.innerText.split('\n')[0] ?? '', hash: location.hash.includes('when=1700') }));
+  const picks = [];
+  for (let k = 0; k < 5; k++) {
+    const r = await F(() => window.atlas.play.when.info.round);
+    if (!r) break;
+    if (k === 1) { await F(() => document.querySelector('.play-card [data-game="names"]')?.click()); await wait(300); }
+    const right = r.choices.indexOf(r.y);
+    await F((y) => document.querySelector(`.play-card [data-when="${y}"]`)?.click(), r.choices[k === 2 ? (right + 1) % 4 : right]);
+    await wait(400);
+    picks.push(`${r.deep ? 'deep ' : ''}${r.y}`);
+    await F(() => document.querySelector('.play-card [data-game="next"]')?.click());
+    await wait(1200);
+  }
+  const g2 = await F(() => window.atlas.play.when.info);
+  check(g1.secret && !g1.bar && !g1.chip && /Daily Guess the date · 1\/5/.test(g1.title) && g1.hash && picks.length === 5 && /^deep/.test(picks[4]) && [3600, 3850].includes(g2?.done?.score) && g2.done.stars >= 2,
+    `Guess the date (daily): "${g1.title}", names and bar hidden ${g1.secret && !g1.bar && !g1.chip}; rounds ${picks.join(', ')}; ${g2?.done?.score} points, ${g2?.done?.stars}★`);
+  await F(() => window.atlas.play.when.stop());
+  await wait(1500);
+  const g3 = await F(() => ({ when: window.atlas.app.when, secret: window.atlas.then.info.secret, bar: !!document.querySelector('[data-then=bar]') }));
+  check(g3.when === 1700 && !g3.secret && g3.bar, `after the game: the date back at ${g3.when}, the bar ${g3.bar}`);
+
+  // Through time: the screensaver dates the globe, and gives the date back.
+  await F(() => { window.atlas.app.ambient.secs = 15; window.atlas.app.ambient.narrate = false; window.atlas.shell.ambient.start('through-time'); });
+  await wait(3000);
+  const a1 = await F(() => ({ when: window.atlas.app.when, on: window.atlas.then.info.on, bar: !!document.querySelector('[data-then=bar]')?.checkVisibility({ opacityProperty: true }) }));
+  await F(() => window.atlas.shell.ambient.stop());
+  await wait(1500);
+  const a2 = await F(() => window.atlas.app.when);
+  check(a1.when === 1945 && a1.on && !a1.bar && a2 === 1700, `Through time: starts at ${a1.when} (drawn ${a1.on}, no bar ${!a1.bar}); after, ${a2}`);
+  check(!errors.length, `journeys and playing with time: no page errors${errors.length ? ': ' + errors.join(' | ') : ''}`);
+  await ctx.close();
 }
 
 await browser.close();

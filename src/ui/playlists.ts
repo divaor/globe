@@ -7,6 +7,7 @@ import type { App, AmbientNames } from '../app/app';
 import type { I18nText } from '../layers/types';
 import type { ProjectionId } from '../engine/projections';
 import { canSpeak } from './narrator';
+import { yearOfAgo } from '../then/when';
 
 export interface PlayItem {
   /** The filters, bottom first, and their options. */
@@ -21,6 +22,8 @@ export interface PlayItem {
   say?: I18nText;
   /** Inside the Earth (v0.32.0): the globe cut open, to scale, peeled down to a layer. */
   cut?: { peel?: number; focus?: string };
+  /** Through time (v0.67.0): the Time machine's date for this view (BC negative; the deep past as a year that long ago). */
+  when?: number;
 }
 export interface Playlist { id: string; icon: string; name: I18nText; desc: I18nText; items: PlayItem[] }
 
@@ -164,6 +167,27 @@ export const PLAYLISTS: Playlist[] = [
     ],
   },
 ];
+
+// Through time (v0.67.0): from today back to the Earth's first days, a stop at a time, each with the borders, ice and
+// seas or continents of its date (the Time machine draws them).
+const ago = (a: number) => yearOfAgo(a);
+PLAYLISTS.push({
+  id: 'through-time', icon: '🕰️', name: T('Through time', 'A través del tiempo'), desc: T('Back from today to the Earth’s first days, a date at a time.', 'De hoy hasta los primeros días de la Tierra, una fecha a la vez.'),
+  items: [
+    { stack: ['political'], when: 1945, fly: [15, 45, 1.6], title: T('1945: the end of the Second World War', '1945: el fin de la Segunda Guerra Mundial'), say: T('1945. The war is over in Europe and Asia. Germany is split into zones, and much of Africa and Asia is still ruled from Europe.', '1945. La guerra terminó en Europa y Asia. Alemania está dividida en zonas, y gran parte de África y Asia todavía se gobierna desde Europa.') },
+    { stack: ['political'], when: 1914, fly: [20, 20, 1.2], title: T('1914: the age of empires', '1914: la era de los imperios'), say: T('1914, on the eve of the First World War. Britain, France and other empires share out most of Africa; Austria-Hungary and the Ottoman Empire still stand.', '1914, en vísperas de la Primera Guerra Mundial. Gran Bretaña, Francia y otros imperios se reparten casi toda África; Austria-Hungría y el Imperio otomano todavía existen.') },
+    { stack: ['political'], when: 1783, fly: [-80, 30, 1.4], title: T('1783: a new country', '1783: un país nuevo'), say: T('1783. The thirteen colonies have won their independence: the United States reaches from the Atlantic to the Mississippi, between British Canada and Spanish lands that stretch to California.', '1783. Las trece colonias ganaron su independencia: Estados Unidos va del Atlántico al Misisipi, entre el Canadá británico y las tierras españolas que llegan hasta California.') },
+    { stack: ['political'], when: 1492, fly: [-40, 25, 1.2], title: T('1492: two worlds meet', '1492: dos mundos se encuentran'), say: T('1492. Columbus crosses the Atlantic. The Aztec and Inca empires rule in the Americas, and Granada, the last Muslim kingdom in Spain, falls.', '1492. Colón cruza el Atlántico. Los imperios azteca e inca gobiernan en América, y cae Granada, el último reino musulmán de España.') },
+    { stack: ['political'], when: 1279, fly: [80, 42, 1.3], title: T('1279: the Mongol Empire', '1279: el Imperio mongol'), say: T('1279. The Mongol Empire, the largest unbroken empire there has ever been, now shared among Genghis Khan’s grandsons, reaches from Korea to the edge of Europe, and Kublai Khan has just taken the whole of China.', '1279. El Imperio mongol, el imperio continuo más grande que haya existido, ahora repartido entre los nietos de Gengis Kan, va de Corea al borde de Europa, y Kublai Kan acaba de conquistar toda China.') },
+    { stack: ['political'], when: 100, fly: [20, 38, 1.6], title: T('AD 100: Rome', 'Año 100: Roma'), say: T('AD 100. The Roman Empire rings the Mediterranean, from Britain to Egypt. Far to the east, the Han dynasty rules China.', 'Año 100. El Imperio romano rodea el Mediterráneo, de Britania a Egipto. Muy al este, la dinastía Han gobierna China.') },
+    { stack: ['political'], when: -323, fly: [45, 32, 1.6], title: T('323 BC: Alexander', '323 a. C.: Alejandro'), say: T('323 BC. Alexander the Great dies in Babylon. In eleven years his army has marched from Greece to Egypt and the edge of India.', '323 a. C. Alejandro Magno muere en Babilonia. En once años su ejército marchó de Grecia a Egipto y al borde de la India.') },
+    { stack: ['political'], when: -3000, fly: [38, 30, 1.8], title: T('3000 BC: the first cities', '3000 a. C.: las primeras ciudades'), say: T('3000 BC. Along the Nile and between the Tigris and the Euphrates rise the first cities and the first writing. The Sahara is drying, but still greener than today.', '3000 a. C. A orillas del Nilo y entre el Tigris y el Éufrates surgen las primeras ciudades y la primera escritura. El Sahara se está secando, pero todavía es más verde que hoy.') },
+    { stack: ['political'], when: ago(21000), fly: [-100, 55, 1.2], title: T('21,000 years ago: the ice age', 'Hace 21 000 años: la glaciación'), say: T('21,000 years ago, the coldest point of the last ice age. Ice two or three kilometres thick covers Canada and northern Europe, and the sea is 120 metres lower.', 'Hace 21 000 años, el momento más frío de la última glaciación. Hielo de dos o tres kilómetros de espesor cubre Canadá y el norte de Europa, y el mar está 120 metros más bajo.') },
+    { stack: ['political'], when: ago(66e6), fly: [-90, 20, 1.3], title: T('66 million years ago: the asteroid', 'Hace 66 millones de años: el asteroide'), say: T('66 million years ago. An asteroid ten kilometres wide strikes the Yucatán, and the age of the dinosaurs ends. The Atlantic is still young and narrow.', 'Hace 66 millones de años. Un asteroide de diez kilómetros de ancho cae en Yucatán y termina la era de los dinosaurios. El Atlántico todavía es joven y estrecho.') },
+    { stack: ['political'], when: ago(252e6), fly: [10, 0, 1], title: T('252 million years ago: Pangea', 'Hace 252 millones de años: Pangea'), say: T('252 million years ago. All the land is one supercontinent, Pangea, in one great ocean. The Great Dying wipes out most life in the sea.', 'Hace 252 millones de años. Toda la tierra es un solo supercontinente, Pangea, en un gran océano. La Gran Mortandad acaba con casi toda la vida del mar.') },
+    { stack: ['political'], when: ago(520e6), fly: [30, -20, 1], title: T('520 million years ago: life explodes', 'Hace 520 millones de años: estalla la vida'), say: T('520 million years ago, the Cambrian explosion. Animals with shells and eyes fill the seas; no plant or animal lives on land yet.', 'Hace 520 millones de años, la explosión cámbrica. Animales con conchas y ojos llenan los mares; todavía no vive ninguna planta ni animal en tierra firme.') },
+  ],
+});
 
 // ---- The reader's playlist ------------------------------------------------------------------------
 const KEY = 'atlas-playlist';
