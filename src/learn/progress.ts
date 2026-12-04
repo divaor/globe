@@ -126,6 +126,8 @@ export const BADGES: Badge[] = [
   { id: 'play-explorer', icon: '🧭', en: 'Navigator', es: 'Navegante', how: { en: 'Every stop of an Explorer’s log within 500 km', es: 'Todas las paradas de una Bitácora a menos de 500 km' }, goal: 1, have: (p) => Number(p.play.feats.includes('explorer-500')) },
   { id: 'play-sunrise', icon: '🌅', en: 'Dawn chaser', es: 'Cazador del alba', how: { en: 'The sunrise within 100 km', es: 'El amanecer a menos de 100 km' }, goal: 1, have: (p) => Number(p.play.feats.includes('sunrise-100')) },
   { id: 'play-lives', icon: '👤', en: 'Know them by their places', es: 'Por sus lugares los conocerás', how: { en: 'A life guessed from its first place', es: 'Una vida adivinada con su primer lugar' }, goal: 1, have: (p) => Number(p.play.feats.includes('life-first')) },
+  // v0.67.0: Guess the date.
+  { id: 'play-when', icon: '🕰️', en: 'Reader of borders', es: 'Lector de fronteras', how: { en: 'Every date right in Guess the date, without the names', es: 'Todas las fechas bien en Adivina la fecha, sin los nombres' }, goal: 1, have: (p) => Number(p.play.feats.includes('when-all')) },
   { id: 'play-cartographer', icon: '🏅', en: 'Cartographer', es: 'Cartógrafo', how: { en: 'Three stars in every map game', es: 'Tres estrellas en todos los juegos en el mapa' }, goal: GAMES.length, have: (p) => GAMES.filter((g) => (p.play.stars[g] ?? 0) >= 3 || (g === 'hop' && p.play.perfect > 0)).length },
   // Around the app.
   { id: 'app-trip', icon: '🧳', en: 'Three-continent trip', es: 'Viaje por tres continentes', how: { en: 'A travel guide trip across three continents', es: 'Un viaje de la guía por tres continentes' }, goal: 1, have: (p) => Number(p.feats.includes('trip-3cont')) },

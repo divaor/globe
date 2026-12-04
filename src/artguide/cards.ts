@@ -7,6 +7,8 @@ import { lang, fmtCompact, L, tx } from '../app/i18n';
 import type { InfoRow } from '../layers/types';
 import { nm, yearText, commons, commonsPage, commonsCredit, wikiOf, kindIcon, KINDS, museumPlace, workWhy, buildingPlace, type Work, type Building, type Museum } from './data';
 import { planLink } from '../guide/plan';
+import { LC } from '../layers/context';
+import { loadJourneys, journeysLoaded, journeyOf, journeyEl, whereAt, whereText, beginning, placeOf, setFocus, stepYear, probably, type Journey } from './journeys';
 
 export type CardFn = (icon: string, title: string, sub: string, rows: InfoRow[], links?: { label: string; href?: string; onClick?: () => void }[], notes?: string[], image?: Promise<string | null>, extra?: HTMLElement | null) => void;
 
@@ -21,14 +23,27 @@ export function creditEl(file: string | null): HTMLElement | null {
   return p;
 }
 
+/** When it was made: from its journey when written by hand (Wikidata's year is at times that of a lost original, or
+ * wrong: the Last Judgment as 1600), else Wikidata's. */
+function madeYear(w: Work, j: Journey | null): string {
+  const m = j?.hand ? j.steps[0] : null;
+  return m?.what === 'made' && m.y != null ? stepYear(m) : yearText(w.year);
+}
+
 export function workCard(card: CardFn, w: Work, cityName: string | null, openCity: ((city: string) => void) | null, showOnMap?: () => void) {
   // Each masterpiece opened counts once for the Curator badge.
   const got = recordSeen('works', w.id);
   if (got.length) window.atlas?.shell.toast(`${got[0].icon} ${L('New badge: {0}', 'Nueva insignia: {0}', tx(got[0]))}`, 4000);
   const kind = KINDS.find((k) => k[0] === w.kind)?.[1];
+  // Its journey (v0.67.0): drawn on the map while the card is open; the card opens again once it is loaded.
+  const j = journeyOf(w.id);
+  const when = LC.when();
   const rows: InfoRow[] = [];
   if (w.artist) rows.push({ label: L('By', 'De'), value: nm(w.artist), icon: '🧑‍🎨' });
-  if (w.year != null) rows.push({ label: L('Made', 'Hecha'), value: yearText(w.year), icon: '📅' });
+  const b = beginning(j);
+  if (b) rows.push({ label: b.found ? L('Found at', 'Hallada en') : L('Made in', 'Hecha en'), value: `${placeOf(b.step)}${probably(b.step)} · ${b.year}`, icon: b.found ? '🔎' : '🎨' });
+  else if (w.year != null) rows.push({ label: L('Made', 'Hecha'), value: yearText(w.year), icon: '📅' });
+  if (when != null) { const t = whereText(whereAt(w, j, when), when); if (t) rows.push({ label: L('Then', 'Entonces'), value: t, icon: '🕰️' }); }
   rows.push({ label: L('Now in', 'Hoy en'), value: `${nm(w.museum)}${cityName ? `, ${cityName}` : ''}`, icon: '🏛️' });
   if (kind) rows.push({ label: L('Kind', 'Tipo'), value: tx(kind), icon: kindIcon(w.kind) });
   const links: { label: string; href?: string; onClick?: () => void }[] = [{ label: 'Wikipedia', href: wikiOf(w.id) }];
@@ -36,10 +51,13 @@ export function workCard(card: CardFn, w: Work, cityName: string | null, openCit
   // ☆: its museum into the trip, with this work as the reason to go.
   links.push(planLink(museumPlace(w.museum), workWhy(w)));
   if (openCity) links.push({ label: L('The city’s art guide', 'Guía de arte de la ciudad'), onClick: () => openCity(w.museum.city) });
-  card(kindIcon(w.kind), nm(w), [w.artist ? nm(w.artist) : '', yearText(w.year)].filter(Boolean).join(' · '), rows, links, [], w.img ? Promise.resolve(commons(w.img, 480)) : undefined, creditEl(w.img));
+  const extra = h('div', { class: 'art-work-extra' }, journeyEl(w, j, when, (at) => window.atlas?.app.flyTo(at[0], at[1], Math.max(4, window.atlas.app.renderer.view.zoom))), creditEl(w.img));
+  card(kindIcon(w.kind), nm(w), [w.artist ? nm(w.artist) : '', madeYear(w, j)].filter(Boolean).join(' · '), rows, links, [], w.img ? Promise.resolve(commons(w.img, 480)) : undefined, extra);
+  setFocus(j ? { kind: 'work', w, el: extra } : null);
+  if (!journeysLoaded()) void loadJourneys().then((all) => { if (all.has(w.id) && extra.isConnected) workCard(card, w, cityName, openCity, showOnMap); });
 }
 
-export function museumCard(card: CardFn, m: Museum, works: Work[], cityName: string | null, openCity: ((city: string) => void) | null, showOnMap?: () => void) {
+export function museumCard(card: CardFn, m: Museum, works: Work[], cityName: string | null, openCity: ((city: string) => void) | null, showOnMap?: () => void, openWork?: (w: Work) => void) {
   const rows: InfoRow[] = [];
   if (cityName) rows.push({ label: L('City', 'Ciudad'), value: cityName, icon: '📍' });
   if (m.visitors) rows.push({ label: L('Visitors', 'Visitantes'), value: L('{0} a year', '{0} al año', fmtCompact(m.visitors)), icon: '👥' });
@@ -49,9 +67,29 @@ export function museumCard(card: CardFn, m: Museum, works: Work[], cityName: str
   links.push(planLink(museumPlace(m)));
   if (m.web) links.push({ label: L('Official site', 'Sitio oficial'), href: m.web });
   if (openCity) links.push({ label: L('The city’s art guide', 'Guía de arte de la ciudad'), onClick: () => openCity(m.city) });
-  const top = works.slice(0, 6).map((w) => `${kindIcon(w.kind)} ${nm(w)}${w.artist ? ` (${nm(w.artist)})` : ''}`);
   const img = works.find((w) => w.img)?.img ?? null;
-  card('🏛️', nm(m), cityName ?? '', rows, links, top.length ? [`${L('Among them', 'Entre ellas')}: ${top.join(' · ')}`] : [], img ? Promise.resolve(commons(img, 480)) : undefined, creditEl(img));
+  // Its works (v0.67.0): a tap opens one, with its journey; the map draws where each came from.
+  const extra = h('div', { class: 'art-museum-extra' }, worksList(works.slice(0, 12), openWork, (w) => {
+    const b = beginning(journeyOf(w.id));
+    return !b ? '' : b.found ? L('found at {0}, {1}', 'hallada en {0}, {1}', placeOf(b.step), b.year) : L('made in {0}, {1}', 'hecha en {0}, {1}', placeOf(b.step), b.year);
+  }), creditEl(img));
+  card('🏛️', nm(m), cityName ?? '', rows, links, [], img ? Promise.resolve(commons(img, 480)) : undefined, extra);
+  setFocus({ kind: 'museum', m, works, el: extra });
+  if (!journeysLoaded()) void loadJourneys().then(() => { if (extra.isConnected) museumCard(card, m, works, cityName, openCity, showOnMap, openWork); });
+}
+
+/** A list of works, each a button that opens its card (or plain lines with nowhere to open). */
+export function worksList(works: Work[], open: ((w: Work) => void) | undefined, sub: (w: Work) => string): HTMLElement {
+  const list = h('div', { class: 'art-works-list' });
+  if (works.length) list.append(h('h4', { class: 'art-journey-title' }, L('Among them', 'Entre ellas')));
+  for (const w of works) {
+    const line = [w.artist ? nm(w.artist) : '', sub(w)].filter(Boolean).join(' · ');
+    const b = h(open ? 'button' : 'div', { ...(open ? { type: 'button' } : {}), class: 'art-works-item', 'data-work': w.id },
+      h('span', { class: 'art-works-icon', 'aria-hidden': 'true' }, kindIcon(w.kind)), h('span', { class: 'art-works-text' }, h('b', {}, nm(w)), line ? h('small', {}, line) : null));
+    if (open) b.addEventListener('click', () => open(w));
+    list.append(b);
+  }
+  return list;
 }
 
 export function buildingCard(card: CardFn, b: Building, cityName: string | null, openCity: ((city: string) => void) | null, showOnMap?: () => void) {

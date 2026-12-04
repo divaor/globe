@@ -157,9 +157,31 @@ export const LIFE_ROUNDS = 5;
 export const lifePoints = (shown: number, right: boolean) => (right ? Math.max(200, 1000 - 200 * (shown - 1)) : 0);
 export const lifeStars = (total: number) => starsFor(total / (1000 * LIFE_ROUNDS) / 0.9);
 
+// ---- Guess the date (v0.67.0) --------------------------------------------------------------------------------
+/** Five rounds: four of history, one from an era each (before AD 1, to 1400, to 1800, after), then one of deep time. */
+export const WHEN_ROUNDS = 5;
+/** The eras the history rounds come from, one round each. */
+export const WHEN_ERAS: [number, number][] = [[-3000, -1], [1, 1399], [1400, 1799], [1800, 2000]];
+/** How far apart two history dates must be to tell them by their borders: 25 years after 1800, 80 after 1400, 200 after
+ *  AD 1, 500 before. */
+export const whenGap = (y: number) => (y >= 1800 ? 25 : y >= 1400 ? 80 : y >= 1 ? 200 : 500);
+/** Two history dates far enough apart. */
+export const historyApart = (a: number, b: number) => Math.abs(a - b) >= Math.max(whenGap(a), whenGap(b));
+/** Two dates of deep time far enough apart: one at least 1.8 times as long ago as the other. */
+export const deepApart = (a: number, b: number) => Math.max(Math.abs(a), Math.abs(b)) >= 1.8 * Math.min(Math.abs(a), Math.abs(b));
+/** Four dates to choose from in time order: the right one and three others from `pool`, all far enough apart. */
+export function whenChoices(rand: () => number, pool: number[], answer: number, apart: (a: number, b: number) => boolean): number[] | null {
+  const out = [answer];
+  for (const y of sample(rand, pool, pool.length)) { if (out.length === 4) break; if (out.every((o) => apart(o, y))) out.push(y); }
+  return out.length === 4 ? out.sort((a, b) => a - b) : null;
+}
+/** A guess's points: 1,000 for the right date, 250 for the one next to it in time; the names cost 400. */
+export const whenPoints = (off: number, names: boolean) => Math.max(0, (off === 0 ? 1000 : off === 1 ? 250 : 0) - (names ? 400 : 0));
+export const whenStars = (total: number) => starsFor(total / (1000 * WHEN_ROUNDS) / 0.9);
+
 // ---- Daily -------------------------------------------------------------------------------------------------
 /** The map games, in the order of the panel and of the daily puzzles. */
-export const GAMES = ['hop', 'pin', 'hilo', 'tour', 'names', 'chain', 'outline', 'museum', 'climate', 'explorer', 'sunrise', 'lives'] as const;
+export const GAMES = ['hop', 'pin', 'hilo', 'tour', 'names', 'chain', 'outline', 'museum', 'climate', 'explorer', 'sunrise', 'lives', 'when'] as const;
 export type GameId = (typeof GAMES)[number];
 
 /** A city's names for matching typed capitals: its English and Spanish names, without accents or punctuation. */

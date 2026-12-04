@@ -50,7 +50,9 @@ interface Saved {
 }
 
 /** What a game or quiz borrowed from the map (v0.43.2): the names it hid, the filters it put away. */
-export interface Lent { labels?: NonNullable<Saved['labels']>; active?: ActiveSpec[] }
+/** What a game or a tour borrows and gives back: kept as it was in the saved state and the address while borrowed
+ * (v0.67.0: the date too, so Guess the date's hidden date is not in the address). */
+export interface Lent { labels?: NonNullable<Saved['labels']>; active?: ActiveSpec[]; when?: { y: number | null } }
 
 type Listener = (...args: unknown[]) => void;
 const STORE_KEY = 'atlas-globe:v1';
@@ -503,7 +505,7 @@ export class App {
       ambient: { speed: this.ambient.speed, cycle: this.ambient.cycle, clock: this.ambient.clock, playlist: this.ambient.playlist, secs: this.ambient.secs, voice: this.ambient.narrate, names: this.ambient.names, tour: this.ambient.tour },
       camera: r.view.camera(),
       view: { ...mapView },
-      when: toParam(this.when) ?? undefined,
+      when: toParam(lent.find((x) => x.when)?.when?.y ?? this.when) ?? undefined,
     };
   }
 

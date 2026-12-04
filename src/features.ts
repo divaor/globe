@@ -97,9 +97,10 @@ export async function startFeatures(app: App, shell: Shell, shared: URLSearchPar
   shell.ambient.tourPanel = (start) => tourSettingsPanel(app, start);
   around.enabled = () => !play.host.current && !learn.busy && (!app.ambient.on || tour.running) && !tonight.isOpen;
   // The Time machine (v0.65.0): one date for the whole Earth, under the filters that are on; a game, a quiz or tour,
-  // or the screensaver show today's map.
+  // or the screensaver show today's map (but Guess the date's hidden date, and the Through time playlist's dates, v0.67.0).
   const then = new TimeMachine(app, shell, time);
-  then.blocked = () => !!play.host.current || learn.busy || app.ambient.on;
+  then.blocked = () => !!play.host.current || learn.busy || (app.ambient.on && !shell.ambient.dated);
+  then.quiet = () => app.ambient.on;
   // An asteroid passing close (v0.61.0): Tonight's sky closes and the space view shows the flyby round the Earth.
   tonight.onFlyby = (a) => around.flyby(a);
   // From the space view round the Earth (v0.62.0): all the asteroids passing close, in Tonight's sky.

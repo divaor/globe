@@ -14,6 +14,7 @@ import { nowInHook } from '../modes/stories';
 import { loadArt, loadArch, loadNowIn, nm, yearText, commons, kindIcon, KINDS, PERIODS, museumPlace, workWhy, buildingPlace, type Work, type Building, type Museum, type ArtData } from './data';
 import { planStar, planHooks, addPlace, type PlaceSpec } from '../guide/plan';
 import { workCard, buildingCard, museumCard } from './cards';
+import { journeyOverlay, loadJourneys, journeyOf, focusInfo } from './journeys';
 
 const fold = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 
@@ -25,11 +26,17 @@ export class ArtGuide {
   private trail: { title: string; pts: TrailPoint[] } | null = null;
   private filter = { kind: 'all', period: 'all', artist: '' };
   private styleFilter = 'all';
-  get info() { return { trail: this.trail ? { title: this.trail.title, n: this.trail.pts.length } : null }; }
+  get info() {
+    const f = focusInfo();
+    return { trail: this.trail ? { title: this.trail.title, n: this.trail.pts.length } : null,
+      focus: f ? { kind: f.kind, id: f.kind === 'work' ? f.w.id : f.kind === 'museum' ? f.m.id : null, n: f.kind === 'work' ? (journeyOf(f.w.id)?.steps.length ?? 0) : f.works.length } : null };
+  }
 
   constructor(private app: App, private shell: Shell, private guide: TravelGuide) {
     shell.addMenu({ id: 'art', icon: Palette, label: () => L('Art and architecture', 'Arte y arquitectura'), order: 28.5, group: 'explore', onClick: () => void this.open() });
     app.renderer.overlays.add((rc) => this.draw(rc));
+    // The open card's work and its journey, or a museum and where its works came from (v0.67.0).
+    journeyOverlay((fn) => app.renderer.overlays.add(fn), () => app.renderer.requestRender());
     // A tap on a trail's dot opens its card (a museum and the artist's works there, or a building).
     shell.tapHandlers.unshift((x, y) => this.tap(x, y));
     // A city's guide from a card ("The city's art guide").
@@ -49,7 +56,15 @@ export class ArtGuide {
   private openCity = (city: string) => { this.shell.card.hide(); void this.guide.openCity(city, 'art'); };
   showWork(w: Work) { workCard(this.cardFn, w, this.guide.cityLabel(w.museum.city), this.openCity, () => this.showAt(w.museum.at, nm(w.museum), () => this.showWork(w))); }
   showBuilding(b: Building) { buildingCard(this.cardFn, b, b.city ? this.guide.cityLabel(b.city) : null, (c) => { this.shell.card.hide(); void this.guide.openCity(c, 'buildings'); }, () => this.showAt(b.at, nm(b), () => this.showBuilding(b))); }
-  showMuseum(m: Museum, works: Work[]) { museumCard(this.cardFn, m, works, this.guide.cityLabel(m.city), this.openCity, () => this.showAt(m.at, nm(m), () => this.showMuseum(m, works))); }
+  showMuseum(m: Museum, works: Work[]) { museumCard(this.cardFn, m, works, this.guide.cityLabel(m.city), this.openCity, () => this.showAt(m.at, nm(m), () => this.showMuseum(m, works)), (w) => void this.openWork(w)); }
+  /** A work's card with its journey, the globe turned to show the whole of it (v0.67.0). */
+  async openWork(w: Work, card?: (...a: Parameters<Shell['card']['showCustom']>) => void) {
+    await loadJourneys();
+    if (card) workCard(card, w, this.guide.cityLabel(w.museum.city), this.openCity);
+    else this.showWork(w);
+    const pts = (journeyOf(w.id)?.steps ?? []).filter((s) => s.at).map((s) => s.at!);
+    if (pts.length > 1) this.fit(pts);
+  }
 
   /** "Show on the map": the card goes and the map flies to the place, drawn as a dot that opens the card again (on the
    * trail on screen, if it is one of its dots; else on its own). */
@@ -239,7 +254,7 @@ export class ArtGuide {
       if (!ws.length) continue;
       any = true;
       const head = h('button', { type: 'button', class: 'art-museum-head', 'data-art-museum': m.id }, `🏛️ ${nm(m)}`, m.visitors ? h('span', { class: 'muted small' }, ` · ${L('{0} visitors a year', '{0} visitantes al año', fmtCompact(m.visitors))}`) : null);
-      head.addEventListener('click', () => { this.guide.showPlace(m.at, nm(m), 12); museumCard(this.cardFn, m, art.byMuseum.get(m.id) ?? [], cityName, null); });
+      head.addEventListener('click', () => { this.guide.showPlace(m.at, nm(m), 12); museumCard(this.cardFn, m, art.byMuseum.get(m.id) ?? [], cityName, null, undefined, (w) => void this.openWork(w)); });
       el.append(h('h3', { class: 'sec-title art-museum' }, head, planStar(museumPlace(m))), h('div', { class: 'guide-list' }, ...ws.map((w) => this.row(this.thumb(w.img, kindIcon(w.kind)), nm(w), [w.artist ? nm(w.artist) : '', yearText(w.year)].filter(Boolean).join(' · '), () => { this.guide.showPlace(m.at, nm(m), 12); this.showWork(w); }, { 'data-work': w.id }, planStar(museumPlace(m), workWhy(w))))));
     }
     if (!any) el.append(h('p', { class: 'muted small' }, L('Nothing matches those filters here.', 'Nada coincide con esos filtros aquí.')));

@@ -295,10 +295,10 @@ A backup made as Atlas Globe still opens.
     - Life then (new, Fauna): the life of the date where its fossils were found, carried with the plates, from
       stromatolites to the dodo, and what was happening; a tap opens its story. The deep-past and ice-age legends have
       a "What lived then" button;
-    - Companies (founded by then), Masterpieces (made by then), Architecture (buildings begun by then), World Heritage
-      (the list in that year, those in danger then), Inventions (made by then, the new ones ringed), Who was born here
-      (the people alive then), Botanical gardens (founded by then), Famous trees (growing then) and Where our food
-      first grew (crops grown by then, their journeys so far);
+    - Companies (founded by then), Masterpieces (made by then and, from v0.67.0, where they were then), Architecture
+      (buildings begun by then), World Heritage (the list in that year, those in danger then), Inventions (made by then,
+      the new ones ringed), Who was born here (the people alive then), Botanical gardens (founded by then), Famous trees
+      (growing then) and Where our food first grew (crops grown by then, their journeys so far);
     - Earthquakes by depth (those of that year, from 1970), The magnetic Earth (where the poles were, from 1590, and
       their paths), Underground wonders (craters made and mines opened by then; a crater striking then ringed),
       Hotspots and island chains (the volcanoes built by then), Shipwrecks (those sunk by then) and Drain the oceans
@@ -311,6 +311,18 @@ A backup made as Atlas Globe still opens.
     about 500 million" in 1492), each of today's countries' on the map under the names of the time ("6.4M Spain"), in
     the pointer's label, and in a tap's card ("People then, within today's borders: about 6.4 million", estimates to
     two figures). A tap's card at a date lists the other filters' values too, those that show today marked "(today)".
+  - **Play with time (v0.67.0):**
+    - **The world when you were born** (The world then, 🌍): give your year (1900 to today, kept on this device only,
+      with Forget my year) and the date goes there: "The world in 1985, the year you were born", with "Since you were
+      born: …" and a card to share (people, CO₂ and warming then → now).
+    - **Then and now** (⇄ in the bar): a tap shows today, another goes back to the date.
+    - **The sky that night** (The world then, from 3000 BC): Tonight's sky's view of tonight's date in that year, from
+      where the globe looks, the Moon and the planets where they were and the stars turned by the wobble of the
+      Earth's axis; the pole star of the time is named ("Polaris, 3° from the pole" in 1492, Thuban near the pole in
+      2800 BC).
+    - **Guess the date** (Map games, and a daily round in Today): see below.
+    - **Through time** (a screensaver playlist): from 1945 back to the Cambrian, twelve dates, each with the borders,
+      ice and seas or continents of its date.
 - **Companies of the world (v0.64.0, v0.64.1, Map → Filters → Culture):** where 11,358 companies of 204 countries are
   based, from Wikidata: the world's best known (4,880, loaded first) and each country's own (6,478, in the
   background). A dot is a town, in the colour of its best-known company's sector, bigger for more companies; colour by
@@ -404,7 +416,7 @@ A backup made as Atlas Globe still opens.
 - **Today** (the bottom bar, between Globe and Time; a dot while something is left): every daily thing in one place.
   Your day ("5 of 17 done", the streak, Your progress, **Share my day**: all of today's results in one message), then
   the Daily challenge, Master the world's goal (with the cards to review), Fill the map's region of the day, Fill the
-  states' country of the day, Put it on the map's puzzle of the day, the 12 map games' puzzles as tiles (ticked with today's score) and On this day. Each
+  states' country of the day, Put it on the map's puzzle of the day, the 13 map games' puzzles as tiles (ticked with today's score) and On this day. Each
   line opens its game; each game keeps its own "today" card in its own panel too.
 - **Reminders** (🔔, optional, off until you turn one on): a **Remind me** switch in each daily game: the Daily
   challenge, Master the world (one per deck: capitals, flags, countries, state capitals, outlines, big cities,
@@ -866,7 +878,7 @@ A backup made as Atlas Globe still opens.
   country one day, a region the next), is in the Map games panel and is shared as a grid of coloured squares. On a
   phone the card shrinks to the name being placed, so the map has room. Badges for a puzzle solved, all six at the
   first check, and a week of puzzles of the day.
-- **Map games** (Play → Map games): twelve games played on the map, each with a new puzzle every day that is the
+- **Map games** (Play → Map games): thirteen games played on the map, each with a new puzzle every day that is the
   same for everyone (the panel's Today list), a best score and badges. The map, its labels and filters come back as
   they were when a game ends.
   - **Pin it:** drop a pin where a place is, five rounds. A pin on the spot scores 5,000; 1,500 km off scores about
@@ -894,6 +906,10 @@ A backup made as Atlas Globe still opens.
     straight overhead? Scored by the distance to the line, with day and night drawn after each pin.
   - **Whose life is this?:** a life's places appear one at a time with their years; pick the person among four. Fewer
     places, more points.
+  - **Guess the date (v0.67.0):** the globe at a hidden date, its borders of the time without names (or, deep in time,
+    its continents); which of four dates is it? Four rounds of history, one from each era, then one of deep time.
+    1,000 points for the right date, 250 for the one next to it; showing the names of the time costs 400. While a round
+    plays, the date shows nowhere. Badge: Reader of borders (every date right without the names).
   - Badges for each, Cartographer for three stars in every game, and around the app: Curator (50 masterpieces
     opened), Biographer (10 lives followed to the end) and a travel guide trip across three continents.
   - **Border hop**, getting from one country to a far one across land borders by tapping the countries on the map,
@@ -951,7 +967,7 @@ A backup made as Atlas Globe still opens.
   rules, opening hours and tickets, where to stay, costs and advice, saying what it is not sure of), or download it as
   Markdown or JSON. The app sends nothing anywhere: you paste or share it where you like.
 - **Art and architecture** (Explore → Art and architecture): which masterpieces and buildings you can see in which city.
-  - **Masterpieces where they are now:** for 182 museums, their best-known works (2,226, ranked by how many
+  - **Masterpieces where they are now:** for 182 museums, their best-known works (2,227, ranked by how many
     Wikipedias write about them), with a picture, the artist and the date; each picture shows its licence and author,
     read live from Wikimedia Commons.
   - **The city's art guide** (the travel guide's Art tab): "In Madrid you can see 110 of the world's best-known
@@ -966,6 +982,20 @@ A backup made as Atlas Globe still opens.
   - **Now in:** the art items of the Time travel stories say where each work is today ("Now in: Louvre Museum,
     Paris"), with a link to that city's art guide.
   - **Play:** the quiz "Which museum is it in?" and a masterpieces pack in Pin it.
+  - **Journeys (v0.67.0):** where each work was made or found and how it reached its museum. A work's card says
+    "Made in Leonardo's workshop, Florence · 1503" or "Found at Fort Julien, Rashid (Rosetta) · 1799" and lists its journey, step by
+    step with the years (made, kept, carried off, hidden, lost, found, in the museum; a place that is not sure says
+    "probably"), and the map draws it: a line from where it began through each place to the museum, with the years.
+    A museum's card lists its best-known works, each a tap away, and draws lines to where they came from. 225
+    journeys are written by hand for the best-known works (the Mona Lisa, the Rosetta Stone, the Venus de Milo, the
+    Nefertiti bust, the Elgin Marbles…) and 816 more come from Wikidata (where it was made or found, and its collections
+    with their dates).
+    - **Where they were made or found:** the Masterpieces filter's Show switch puts each work at its beginning; a tap
+      lists what was made or found there and draws lines to the museums that hold them now.
+    - **At a date** (the Time machine): each work made by then is where it was then: in a palace, a church, a
+      collection or a museum, or still in the ground ("not yet found"), or at the last place known. In 1000 the Rosetta
+      Stone is not in the British Museum: "In 1000: not yet found (Somewhere in the Nile Delta, probably near Sais)",
+      and its journey marks that step.
 - **Personal:** visited / want-to-go travel map with stats, notes per country, PNG / 4K / phone wallpaper export.
 - **Read aloud:** guided tours and the Time travel stories read by your device's own voices, in English or Latin
   American Spanish (a Mexican or other Latin American voice before Spain's); the sentence being read is marked, the
