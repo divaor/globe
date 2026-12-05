@@ -2435,7 +2435,7 @@
         "foodText": { "en": "Wheat bread, bulgur, chickpeas, lentils, yoghurt, cheese, olives and fruit; mutton on feast days; coffee spread to every town after 1550.", "es": "Pan de trigo, bulgur, garbanzos, lentejas, yogur, queso, aceitunas y fruta; carnero en los días de fiesta; el café llegó a todas las ciudades después de 1550." },
         "family": "turkic",
         "langs": [{ "en": "Ottoman Turkish", "es": "turco otomano" }, { "en": "Arabic", "es": "árabe" }, { "en": "Greek", "es": "griego" }, { "en": "Serbian and Bulgarian", "es": "serbio y búlgaro" }, { "en": "Armenian", "es": "armenio" }],
-        "beliefs": { "en": "Sunni Islam, with Sufi orders and Islamic courts; Orthodox Christians, Armenians and Jews ran their own affairs and paid extra tax.", "es": "Islam suní, con órdenes sufíes y tribunales islámicos; ortodoxos, armenios y judíos llevaban sus propios asuntos y pagaban un impuesto aparte." },
+        "beliefs": { "en": "Sunni Islam, with Sufi orders and Islamic courts; Orthodox Christians, Armenians and Jews ran their own affairs and paid more tax.", "es": "Islam suní, con órdenes sufíes y tribunales islámicos; ortodoxos, armenios y judíos llevaban sus propios asuntos y pagaban un impuesto aparte." },
         "women": { "en": "Women owned and inherited property and went to the judge to sue for debts or divorce; in towns they veiled and kept apart from men; village women worked the fields.", "es": "Las mujeres tenían y heredaban bienes e iban al juez a reclamar deudas o el divorcio; en las ciudades se cubrían y vivían apartadas de los hombres; en las aldeas trabajaban el campo." },
         "daily": { "en": "A peasant family farmed a plot of the sultan's land with a pair of oxen and gave a tenth of the crop in tax; towns had guilds, bazaars, mosques, bathhouses and coffeehouses.", "es": "Una familia campesina cultivaba una parcela de tierra del sultán con un par de bueyes y entregaba la décima parte de la cosecha como impuesto; las ciudades tenían gremios, bazares, mezquitas, baños y cafés." },
         "life": 27, "adult": 55, "child": 42, "gdp": 850, "literacy": 3, "height": 166, "unfree": 5, "war": 2, "pop": 25000000
@@ -3034,6 +3034,426 @@
         "Fernández-Armesto, The Canary Islands after the Conquest (1982)",
         "Fernández-Armesto, Before Columbus: Exploration and Colonisation from the Mediterranean to the Atlantic (1987)",
         "Rodríguez-Varela et al., Genomic Analyses of Pre-European Conquest Human Remains from the Canary Islands, Current Biology 27 (2017)"
+      ]
+    },
+    {
+      "id": "ancient-ghana",
+      "name": { "en": "The Empire of Ghana", "es": "El Imperio de Ghana" },
+      "names": ["Empire of Ghana", "Ghana"],
+      "from": 300, "to": 1240,
+      "base": {
+        "gov": "kingdom",
+        "govText": { "en": "A Soninke king, the ghana, ruled from Koumbi Saleh over tributary chiefs; the throne passed to the king's sister's son.", "es": "Un rey soninké, el ghana, gobernaba desde Kumbi Saleh sobre jefes tributarios; el trono pasaba al hijo de la hermana del rey." },
+        "food": "millet",
+        "foodText": { "en": "Millet and sorghum porridge, beans, baobab leaves and shea butter, milk from the herds, fish from the rivers; salt brought across the Sahara.", "es": "Gachas de mijo y sorgo, frijoles, hojas de baobab y manteca de karité, leche de los rebaños, pescado de los ríos; sal traída a través del Sahara." },
+        "family": "niger-congo",
+        "langs": [{ "en": "Soninke", "es": "soninké" }, { "en": "Fula", "es": "fula" }, { "en": "Berber, among traders", "es": "bereber, entre comerciantes" }],
+        "beliefs": { "en": "Sacred groves guarded by priests, the snake spirit Bida and royal ancestors; Muslim traders lived in their own town beside the king's.", "es": "Bosques sagrados guardados por sacerdotes, la serpiente Bida y los antepasados reales; los comerciantes musulmanes vivían en su propia ciudad junto a la del rey." },
+        "women": { "en": "Descent and the throne passed through women, from a king to his sister's son; women farmed, spun cotton and sold in the markets.", "es": "La familia y el trono se transmitían por las mujeres, de un rey al hijo de su hermana; las mujeres cultivaban, hilaban algodón y vendían en los mercados." },
+        "daily": { "en": "Farmers hoed millet in the rainy season and herded cattle in the dry; the king took every gold nugget, and caravans swapped gold for Saharan salt.", "es": "Los campesinos cultivaban mijo con azada en la estación de lluvias y cuidaban el ganado en la seca; el rey se quedaba las pepitas de oro, y las caravanas cambiaban oro por sal del Sahara." },
+        "life": 27, "adult": 50, "child": 45, "gdp": 700, "literacy": 1, "height": 168, "unfree": 15, "war": 1, "pop": 1000000
+      },
+      "eras": [
+        {
+          "from": 300,
+          "gov": "chiefdom",
+          "govText": { "en": "Soninke clan chiefs in the Sahel joined under a war leader as camel caravans began to cross the Sahara for gold.", "es": "Jefes de clan soninké del Sahel se unieron bajo un caudillo cuando las caravanas de camellos empezaron a cruzar el Sahara en busca de oro." },
+          "beliefs": { "en": "Sacred groves, ancestors and the snake spirit Bida, guardian of the land's wealth.", "es": "Bosques sagrados, antepasados y la serpiente Bida, guardiana de la riqueza de la tierra." },
+          "gdp": 650, "literacy": 0, "unfree": 10, "pop": 500000
+        },
+        { "from": 700, "gdp": 700, "pop": 1000000 },
+        {
+          "from": 1076,
+          "govText": { "en": "After wars with the Almoravids, the kings of Ghana became Muslim and ruled a smaller land; Sosso warlords took Koumbi Saleh around 1200.", "es": "Tras las guerras con los almorávides, los reyes de Ghana se hicieron musulmanes y gobernaron un territorio menor; caudillos sosso tomaron Kumbi Saleh hacia 1200." },
+          "beliefs": { "en": "Islam at court and among traders; villagers kept the spirits of the land and their ancestors.", "es": "Islam en la corte y entre los comerciantes; los aldeanos conservaban los espíritus de la tierra y sus antepasados." },
+          "gdp": 650, "war": 2, "pop": 800000
+        }
+      ],
+      "sources": [
+        "Levtzion, Ancient Ghana and Mali (1973)",
+        "Levtzion and Hopkins, eds., Corpus of Early Arabic Sources for West African History (1981)",
+        "Gomez, African Dominion: A New History of Empire in Early and Medieval West Africa (2018)"
+      ]
+    },
+    {
+      "id": "mali",
+      "name": { "en": "Mali", "es": "Malí" },
+      "names": ["Mali"],
+      "from": 1000, "to": 2026,
+      "base": {
+        "gov": "empire",
+        "govText": { "en": "The mansa, the emperor, ruled from his capital on the upper Niger over many kings and clans, helped by a council and slave officials.", "es": "El mansa, el emperador, gobernaba desde su capital en el alto Níger sobre muchos reyes y clanes, con un consejo y funcionarios esclavos." },
+        "food": "millet",
+        "foodText": { "en": "Millet and sorghum porridge with baobab-leaf sauce, rice in the Niger floodplain, fish, beans, shea butter and milk; meat for feasts.", "es": "Gachas de mijo y sorgo con salsa de hojas de baobab, arroz en la llanura del Níger, pescado, frijoles, manteca de karité y leche; carne en las fiestas." },
+        "family": "niger-congo",
+        "langs": [{ "en": "Malinke", "es": "malinké" }, { "en": "Bambara", "es": "bambara" }, { "en": "Soninke", "es": "soninké" }, { "en": "Fula", "es": "fula" }, { "en": "Arabic, in writing", "es": "árabe, para escribir" }],
+        "beliefs": { "en": "The mansas and traders were Muslim, with mosques and scholars in Timbuktu; farmers kept the spirits, masks and ancestors.", "es": "Los mansas y los comerciantes eran musulmanes, con mezquitas y sabios en Tombuctú; los campesinos conservaban espíritus, máscaras y antepasados." },
+        "women": { "en": "Ibn Battuta was shocked that women went unveiled and had men friends; women farmed, traded, and the king's wives and sisters had power.", "es": "A Ibn Battuta le escandalizó que las mujeres no se cubrieran y tuvieran amigos varones; ellas cultivaban, comerciaban, y las esposas y hermanas del rey tenían poder." },
+        "daily": { "en": "Families hoed millet and rice in the rains, wove cotton in the dry season and lived in round mud houses; griots sang the history of the clans.", "es": "Las familias cultivaban mijo y arroz con azada en las lluvias, tejían algodón en la estación seca y vivían en casas redondas de barro; los griots cantaban la historia de los clanes." },
+        "life": 27, "adult": 50, "child": 45, "gdp": 750, "literacy": 2, "height": 168, "unfree": 20, "war": 1, "pop": 4000000
+      },
+      "eras": [
+        {
+          "from": 1000,
+          "gov": "kingdom",
+          "govText": { "en": "Small Malinke kingdoms on the upper Niger, such as Kangaba, paid tribute to Ghana and later the Sosso.", "es": "Pequeños reinos malinké del alto Níger, como Kangaba, pagaban tributo a Ghana y luego a los sosso." },
+          "beliefs": { "en": "Spirits of the land, hunters' societies and masks; a few chiefs became Muslim.", "es": "Espíritus de la tierra, sociedades de cazadores y máscaras; unos pocos jefes se hicieron musulmanes." },
+          "gdp": 650, "literacy": 1, "unfree": 10, "war": 2, "pop": 1000000
+        },
+        {
+          "from": 1235,
+          "govText": { "en": "Sundiata Keita beat the Sosso in 1235 and founded the empire; Mansa Musa made his famous pilgrimage to Mecca in 1324 with tons of gold.", "es": "Sundiata Keita venció a los sosso en 1235 y fundó el imperio; Mansa Musa hizo su famosa peregrinación a La Meca en 1324 con toneladas de oro." },
+          "gdp": 800, "pop": 5000000
+        },
+        {
+          "from": 1433,
+          "govText": { "en": "Tuareg took Timbuktu in 1433 and Songhai the east; the mansas kept the Malinke heartland and the gold of the south.", "es": "Los tuaregs tomaron Tombuctú en 1433 y Songhai el este; los mansas conservaron el corazón malinké y el oro del sur." },
+          "gdp": 700, "war": 2, "pop": 2500000
+        },
+        {
+          "from": 1600,
+          "gov": "chiefdom",
+          "govText": { "en": "The old empire broke into small Malinke chiefdoms; the Keita still reigned at Kangaba, while Bambara warlords rose.", "es": "El viejo imperio se partió en pequeñas jefaturas malinké; los Keita aún reinaban en Kangaba, mientras surgían caudillos bambara." },
+          "gdp": 650, "war": 2, "pop": 1000000
+        },
+        {
+          "from": 1892,
+          "gov": "colony",
+          "govText": { "en": "France conquered the land in the 1880s and 1890s and ruled it as the French Sudan; people paid head tax and did forced labour.", "es": "Francia conquistó el país en las décadas de 1880 y 1890 y lo gobernó como Sudán francés; la gente pagaba impuesto por cabeza y hacía trabajos forzados." },
+          "war": 1
+        },
+        {
+          "from": 1960,
+          "gov": "dictatorship",
+          "govText": { "en": "Independent Mali was ruled by Modibo Keita's single party, then from 1968 by General Moussa Traoré.", "es": "El Malí independiente fue gobernado por el partido único de Modibo Keita y desde 1968 por el general Moussa Traoré." },
+          "women": { "en": "Girls began to go to school, but most women married young, often as second wives, and farmed and traded.", "es": "Las niñas empezaron a ir a la escuela, pero la mayoría de las mujeres se casaba joven, a menudo como segunda esposa, y cultivaba y comerciaba." },
+          "war": 0
+        },
+        {
+          "from": 1991,
+          "gov": "democracy",
+          "govText": { "en": "A popular uprising in 1991 brought elected presidents and a free press for twenty years.", "es": "Una revuelta popular en 1991 trajo presidentes electos y prensa libre durante veinte años." },
+          "war": 0
+        },
+        {
+          "from": 2012,
+          "gov": "dictatorship",
+          "govText": { "en": "Tuareg rebels and jihadists took the north in 2012; army officers seized power in 2012, 2020 and 2021.", "es": "Rebeldes tuaregs y yihadistas tomaron el norte en 2012; los militares tomaron el poder en 2012, 2020 y 2021." },
+          "war": 3
+        }
+      ],
+      "sources": [
+        "Levtzion, Ancient Ghana and Mali (1973)",
+        "Hamdun and King, Ibn Battuta in Black Africa (1975)",
+        "Conrad, Empires of Medieval West Africa: Ghana, Mali, and Songhay (2005)",
+        "Gomez, African Dominion: A New History of Empire in Early and Medieval West Africa (2018)",
+        "Roberts, Warriors, Merchants, and Slaves: The State and the Economy in the Middle Niger Valley, 1700–1914 (1987)"
+      ]
+    },
+    {
+      "id": "songhai",
+      "name": { "en": "Songhai and the Middle Niger", "es": "Songhai y el Níger medio" },
+      "names": ["Songhai", "Arma", "Dendi Kingdom"],
+      "from": 1460, "to": 1900,
+      "base": {
+        "gov": "empire",
+        "govText": { "en": "The askia ruled from Gao through governors, a standing army of slaves and a war fleet of canoes on the Niger.", "es": "El askia gobernaba desde Gao mediante gobernadores, un ejército permanente de esclavos y una flota de guerra de canoas en el Níger." },
+        "food": "millet",
+        "foodText": { "en": "Millet and rice, fish from the Niger, beans, milk and butter from Fulani herders, dates and salt from the Sahara.", "es": "Mijo y arroz, pescado del Níger, frijoles, leche y mantequilla de los pastores fulanis, dátiles y sal del Sahara." },
+        "family": "nilo-saharan",
+        "langs": [{ "en": "Songhay", "es": "songhay" }, { "en": "Fula", "es": "fula" }, { "en": "Tamasheq", "es": "tamasheq" }, { "en": "Arabic, in writing", "es": "árabe, para escribir" }],
+        "beliefs": { "en": "Islam in the cities, with the scholars of Timbuktu's Sankore mosque; villagers honoured river spirits and the magic of the Sorko fishermen.", "es": "Islam en las ciudades, con los sabios de la mezquita de Sankoré en Tombuctú; los aldeanos honraban a los espíritus del río y la magia de los pescadores sorko." },
+        "women": { "en": "Women were not secluded; they farmed, traded and went to market, but most were wives among several, and many were slaves.", "es": "Las mujeres no vivían recluidas; cultivaban, comerciaban e iban al mercado, pero la mayoría era una de varias esposas, y muchas eran esclavas." },
+        "daily": { "en": "Slaves farmed royal estates along the Niger; fishermen and boatmen worked the river; Timbuktu and Gao traded gold, salt, books and slaves.", "es": "Los esclavos cultivaban fincas reales a lo largo del Níger; pescadores y barqueros trabajaban el río; Tombuctú y Gao comerciaban oro, sal, libros y esclavos." },
+        "life": 27, "adult": 50, "child": 45, "gdp": 750, "literacy": 3, "height": 169, "unfree": 30, "war": 2, "pop": 4000000
+      },
+      "eras": [
+        {
+          "from": 1460,
+          "govText": { "en": "Sunni Ali, a warrior king, took Timbuktu and Djenne; in 1493 Askia Muhammad seized the throne and ruled as a pious Muslim emperor.", "es": "Sonni Alí, un rey guerrero, tomó Tombuctú y Djenné; en 1493 Askia Mohamed se hizo con el trono y gobernó como un piadoso emperador musulmán." },
+          "gdp": 800, "war": 2, "pop": 4000000
+        },
+        {
+          "from": 1591,
+          "gov": "kingdom",
+          "govText": { "en": "A Moroccan army with guns crushed Songhai in 1591; its soldiers, the Arma, ruled Timbuktu under pashas, while Songhai princes held Dendi.", "es": "Un ejército marroquí con armas de fuego aplastó a Songhai en 1591; sus soldados, los arma, gobernaron Tombuctú con bajás, mientras príncipes songhai conservaron Dendi." },
+          "gdp": 650, "war": 2, "pop": 2000000
+        },
+        {
+          "from": 1737,
+          "gov": "chiefdom",
+          "govText": { "en": "Tuareg clans beat the Arma in 1737 and took tribute from the river towns; Songhai chiefs ruled small lands in Dendi.", "es": "Clanes tuaregs vencieron a los arma en 1737 y cobraban tributo a las ciudades del río; jefes songhai gobernaban pequeñas tierras en Dendi." },
+          "gdp": 600, "war": 2, "pop": 1500000
+        }
+      ],
+      "sources": [
+        "Hunwick, Timbuktu and the Songhay Empire: Al-Sa'di's Ta'rikh al-sudan down to 1613 (1999)",
+        "Conrad, Empires of Medieval West Africa: Ghana, Mali, and Songhay (2005)",
+        "Gomez, African Dominion: A New History of Empire in Early and Medieval West Africa (2018)",
+        "Lovejoy, Transformations in Slavery (2012)"
+      ]
+    },
+    {
+      "id": "futa-toro-tukular",
+      "name": { "en": "Takrur, Futa Toro and the Tukular state", "es": "Takrur, Futa Toro y el Estado tukulor" },
+      "names": ["Takrur", "Tekrur", "Futa Toro", "Tukular Caliphate"],
+      "from": 1000, "to": 1900,
+      "base": {
+        "gov": "theocracy",
+        "govText": { "en": "An elected almamy, a Muslim cleric, ruled with a council of clerical families, who could depose him.", "es": "Un almamy elegido, un clérigo musulmán, gobernaba con un consejo de familias de clérigos, que podían destituirlo." },
+        "food": "millet",
+        "foodText": { "en": "Millet and sorghum grown on the river's flood plain, beans, fish and milk from Fulani herds.", "es": "Mijo y sorgo cultivados en la llanura que inundaba el río, frijoles, pescado y leche de los rebaños fulanis." },
+        "family": "niger-congo",
+        "langs": [{ "en": "Pulaar", "es": "pulaar" }, { "en": "Soninke", "es": "soninké" }, { "en": "Wolof", "es": "wólof" }, { "en": "Arabic, in writing", "es": "árabe, para escribir" }],
+        "beliefs": { "en": "Sunni Islam, taught in Quran schools; the Fulbe of Futa were known across West Africa as teachers and holy warriors.", "es": "Islam suní, enseñado en escuelas coránicas; los fulbe de Futa eran conocidos en toda África occidental como maestros y guerreros santos." },
+        "women": { "en": "Women farmed, milked and sold butter; most married young, many as one of several wives, and freeborn women were secluded more than slaves.", "es": "Las mujeres cultivaban, ordeñaban y vendían mantequilla; la mayoría se casaba joven, muchas como una de varias esposas, y las libres vivían más recluidas que las esclavas." },
+        "daily": { "en": "Villagers planted the river banks as the floodwaters fell, herded cattle on the dry uplands and sent boys to study the Quran.", "es": "Los aldeanos sembraban las orillas del río al bajar la crecida, llevaban el ganado a las tierras altas secas y mandaban a los niños a estudiar el Corán." },
+        "life": 27, "adult": 50, "child": 45, "gdp": 650, "literacy": 5, "height": 170, "unfree": 25, "war": 2, "pop": 400000
+      },
+      "eras": [
+        {
+          "from": 1000,
+          "gov": "kingdom",
+          "govText": { "en": "The kings of Takrur on the Senegal river turned Muslim about 1030 and sent soldiers to help the Almoravids.", "es": "Los reyes de Takrur, en el río Senegal, se hicieron musulmanes hacia 1030 y enviaron soldados para ayudar a los almorávides." },
+          "beliefs": { "en": "Islam at court from about 1030; spirits and ancestors in the villages.", "es": "Islam en la corte desde hacia 1030; espíritus y antepasados en las aldeas." },
+          "gdp": 650, "literacy": 2, "unfree": 15, "pop": 300000
+        },
+        {
+          "from": 1490,
+          "gov": "kingdom",
+          "govText": { "en": "Koli Tengella's Fulbe warriors founded the Denianke dynasty, which ruled Futa Toro and sold war captives to the Atlantic slave trade.", "es": "Los guerreros fulbe de Koli Tengella fundaron la dinastía denianke, que gobernó Futa Toro y vendía cautivos de guerra a la trata atlántica." },
+          "beliefs": { "en": "Islam among clerics and many villagers; the Denianke kings themselves were lax Muslims.", "es": "Islam entre clérigos y muchos aldeanos; los propios reyes denianke eran musulmanes poco estrictos." },
+          "literacy": 3, "unfree": 20, "pop": 350000
+        },
+        { "from": 1776, "literacy": 5, "unfree": 20, "pop": 400000 },
+        {
+          "from": 1852,
+          "govText": { "en": "Umar Tall, a scholar of Futa, led a holy war that conquered Kaarta and Segu; his son Ahmadu ruled from Segu until France took it in 1890.", "es": "Umar Tall, un sabio de Futa, encabezó una guerra santa que conquistó Kaarta y Segú; su hijo Ahmadu gobernó desde Segú hasta que Francia la tomó en 1890." },
+          "war": 3, "unfree": 30, "pop": 1500000
+        }
+      ],
+      "sources": [
+        "Robinson, The Holy War of Umar Tal (1985)",
+        "Barry, Senegambia and the Atlantic Slave Trade (1998)",
+        "Levtzion and Hopkins, eds., Corpus of Early Arabic Sources for West African History (1981)"
+      ]
+    },
+    {
+      "id": "wolof-senegambia",
+      "name": { "en": "The Wolof kingdoms and Senegal", "es": "Los reinos wólof y Senegal" },
+      "names": ["Senegal", "Senegal (FR)", "Gambia"],
+      "from": 1350, "to": 2026,
+      "base": {
+        "gov": "kingdom",
+        "govText": { "en": "Wolof kings, chosen from royal lines by noble electors, ruled through slave soldiers, the ceddo, and village chiefs.", "es": "Reyes wólof, elegidos entre linajes reales por electores nobles, gobernaban con soldados esclavos, los ceddo, y jefes de aldea." },
+        "food": "millet",
+        "foodText": { "en": "Millet couscous and porridge, peanuts after 1600, beans, fish from the coast, milk and sorghum beer for non-Muslims.", "es": "Cuscús y gachas de mijo, maní después de 1600, frijoles, pescado de la costa, leche y cerveza de sorgo para los no musulmanes." },
+        "family": "niger-congo",
+        "langs": [{ "en": "Wolof", "es": "wólof" }, { "en": "Serer", "es": "serer" }, { "en": "Pulaar", "es": "pulaar" }, { "en": "Mandinka", "es": "mandinga" }],
+        "beliefs": { "en": "Islam spread from clerics and traders; nobles and ceddo kept the old spirits, charms and drink.", "es": "El islam se extendía con clérigos y comerciantes; los nobles y los ceddo conservaban los viejos espíritus, amuletos y la bebida." },
+        "women": { "en": "The queen mother, the linger, had her own lands and power; farm women grew millet and cotton; casts and slaves married among themselves.", "es": "La reina madre, la linger, tenía tierras y poder propios; las campesinas cultivaban mijo y algodón; las castas y los esclavos se casaban entre ellos." },
+        "daily": { "en": "Free farmers, castes of smiths, weavers and griots, and slaves lived in walled villages; kings raided neighbours for captives sold to European ships.", "es": "Campesinos libres, castas de herreros, tejedores y griots, y esclavos vivían en aldeas cercadas; los reyes atacaban a sus vecinos por cautivos vendidos a barcos europeos." },
+        "life": 27, "adult": 50, "child": 45, "gdp": 600, "literacy": 2, "height": 172, "unfree": 30, "war": 2, "pop": 800000
+      },
+      "eras": [
+        {
+          "from": 1350,
+          "gov": "empire",
+          "govText": { "en": "The burba of Jolof ruled an empire of Wolof and Serer kingdoms that paid him tribute.", "es": "El burba de Yolof gobernaba un imperio de reinos wólof y serer que le pagaban tributo." },
+          "unfree": 20, "war": 1, "pop": 700000
+        },
+        {
+          "from": 1549,
+          "govText": { "en": "Jolof broke up into the kingdoms of Kayor, Waalo, Bawol, Siin and Saalum, which fought each other and sold captives to the Atlantic slave trade.", "es": "Yolof se dividió en los reinos de Cayor, Waalo, Baol, Siin y Saalum, que guerreaban entre sí y vendían cautivos a la trata atlántica." },
+          "unfree": 30, "war": 2, "pop": 800000
+        },
+        {
+          "from": 1854,
+          "gov": "colony",
+          "govText": { "en": "France conquered the Wolof kingdoms from Saint-Louis between 1854 and 1886; Britain held the Gambia river.", "es": "Francia conquistó los reinos wólof desde Saint-Louis entre 1854 y 1886; Gran Bretaña tenía el río Gambia." },
+          "beliefs": { "en": "Islam won nearly everyone, led by Sufi brotherhoods such as Amadou Bamba's Mourides, founded in 1883.", "es": "El islam ganó a casi todos, con cofradías sufíes como los muridíes de Amadou Bamba, fundada en 1883." },
+          "foodText": { "en": "Millet and rice, fish and peanuts; farmers grew peanuts for France to pay taxes.", "es": "Mijo y arroz, pescado y maní; los campesinos cultivaban maní para Francia para pagar los impuestos." },
+          "unfree": 10, "war": 2
+        },
+        {
+          "from": 1960,
+          "gov": "republic",
+          "govText": { "en": "Independent Senegal was led by the poet Senghor; one party dominated, but opposition was allowed from 1976.", "es": "El Senegal independiente fue dirigido por el poeta Senghor; dominaba un solo partido, pero se permitió la oposición desde 1976." },
+          "women": { "en": "Women voted and girls went to school, but most married young and many as co-wives.", "es": "Las mujeres votaban y las niñas iban a la escuela, pero la mayoría se casaba joven y muchas como coesposas." },
+          "unfree": 0, "war": 0
+        },
+        {
+          "from": 2000,
+          "gov": "democracy",
+          "govText": { "en": "The opposition won the 2000 election and power changed hands peacefully again in 2012 and 2024.", "es": "La oposición ganó las elecciones de 2000 y el poder volvió a cambiar de manos en paz en 2012 y 2024." },
+          "war": 0
+        }
+      ],
+      "sources": [
+        "Barry, Senegambia and the Atlantic Slave Trade (1998)",
+        "Searing, West African Slavery and Atlantic Commerce: The Senegal River Valley, 1700–1860 (1993)",
+        "Diouf, Le Kajoor au XIXe siècle (1990)"
+      ]
+    },
+    {
+      "id": "bambara-kingdoms",
+      "name": { "en": "Segu, Kaarta and the Bambara kingdoms", "es": "Segú, Kaarta y los reinos bambara" },
+      "names": ["Segu", "Kaarta", "Kali", "Kong"],
+      "from": 1712, "to": 1900,
+      "base": {
+        "gov": "kingdom",
+        "govText": { "en": "A Bambara king ruled with an army of slave warriors, the tonjon, who chose and sometimes killed kings and raided every dry season.", "es": "Un rey bambara gobernaba con un ejército de guerreros esclavos, los tonjon, que elegían y a veces mataban reyes y atacaban cada estación seca." },
+        "food": "millet",
+        "foodText": { "en": "Millet and sorghum porridge, rice from the Niger, fish, beans, shea butter and millet beer.", "es": "Gachas de mijo y sorgo, arroz del Níger, pescado, frijoles, manteca de karité y cerveza de mijo." },
+        "family": "niger-congo",
+        "langs": [{ "en": "Bambara", "es": "bambara" }, { "en": "Soninke", "es": "soninké" }, { "en": "Fula", "es": "fula" }, { "en": "Bozo", "es": "bozo" }],
+        "beliefs": { "en": "Spirits, masks and power objects of the Komo society; Muslim traders and clerics lived in the towns.", "es": "Espíritus, máscaras y objetos de poder de la sociedad Komo; comerciantes y clérigos musulmanes vivían en las ciudades." },
+        "women": { "en": "Women farmed their own plots, cooked and brewed beer; wives were bought with bridewealth, and slave women worked for their owners.", "es": "Las mujeres cultivaban sus propias parcelas, cocinaban y hacían cerveza; las esposas se obtenían con un pago a su familia, y las esclavas trabajaban para sus dueños." },
+        "daily": { "en": "Farmers hoed millet in the rains and hid from raiders in the dry season; captives were put to work on farms or sold to traders for cloth and guns.", "es": "Los campesinos cultivaban mijo con azada en las lluvias y se escondían de los saqueadores en la estación seca; los cautivos trabajaban en fincas o se vendían por telas y fusiles." },
+        "life": 26, "adult": 50, "child": 46, "gdp": 650, "literacy": 1, "height": 169, "unfree": 35, "war": 2, "pop": 1000000
+      },
+      "eras": [
+        {
+          "from": 1712,
+          "govText": { "en": "Biton Kulibali built Segu into a strong kingdom on the Niger with his tonjon; the Massasi kings ruled Kaarta to the west.", "es": "Biton Kulibali convirtió Segú en un reino fuerte del Níger con sus tonjon; los reyes massasi gobernaban Kaarta al oeste." },
+          "gdp": 650, "war": 2
+        },
+        {
+          "from": 1854,
+          "govText": { "en": "Umar Tall's holy warriors conquered Kaarta in 1855 and Segu in 1861; Samori and France fought over the south, and France took all by 1898.", "es": "Los guerreros santos de Umar Tall conquistaron Kaarta en 1855 y Segú en 1861; Samori y Francia se disputaron el sur, y Francia lo tomó todo hacia 1898." },
+          "war": 3, "unfree": 40
+        }
+      ],
+      "sources": [
+        "Roberts, Warriors, Merchants, and Slaves: The State and the Economy in the Middle Niger Valley, 1700–1914 (1987)",
+        "Robinson, The Holy War of Umar Tal (1985)",
+        "Lovejoy, Transformations in Slavery (2012)"
+      ]
+    },
+    {
+      "id": "hausa-sokoto",
+      "name": { "en": "The Hausa states and the Sokoto Caliphate", "es": "Los Estados hausa y el califato de Sokoto" },
+      "names": ["Hausa States", "Sokoto Caliphate", "Sultanate of Damagaram"],
+      "from": 1400, "to": 1903,
+      "base": {
+        "gov": "city-states",
+        "govText": { "en": "Walled city-states such as Kano, Katsina and Zazzau, each under a king, the sarki, with titled officials and slave guards.", "es": "Ciudades-estado amuralladas como Kano, Katsina y Zazzau, cada una con su rey, el sarki, funcionarios con títulos y guardias esclavos." },
+        "food": "millet",
+        "foodText": { "en": "Millet and sorghum porridge and dumplings, beans, groundnuts, onions, okra, milk from Fulani herders and kola nuts.", "es": "Gachas y bolas de mijo y sorgo, frijoles, maní, cebollas, quimbombó, leche de los pastores fulanis y nueces de cola." },
+        "family": "afro-asiatic",
+        "langs": [{ "en": "Hausa", "es": "hausa" }, { "en": "Fula", "es": "fula" }, { "en": "Kanuri", "es": "kanuri" }, { "en": "Arabic, in writing", "es": "árabe, para escribir" }],
+        "beliefs": { "en": "Islam at court and among traders, mixed with spirit possession, bori, and old rites in the villages.", "es": "Islam en la corte y entre los comerciantes, mezclado con la posesión por espíritus, el bori, y viejos ritos en las aldeas." },
+        "women": { "en": "Women traded, spun and dyed cloth; Queen Amina of Zazzau led armies in the 1500s; spirit cults were led by women.", "es": "Las mujeres comerciaban, hilaban y teñían telas; la reina Amina de Zazzau dirigió ejércitos en el siglo XVI; los cultos de espíritus los dirigían mujeres." },
+        "daily": { "en": "Farmers grew millet and cotton around walled towns; Kano's dyers and weavers sold indigo cloth across the Sahel, and caravans came from the Sahara.", "es": "Los campesinos cultivaban mijo y algodón alrededor de ciudades amuralladas; los tintoreros y tejedores de Kano vendían tela añil por todo el Sahel, y llegaban caravanas del Sahara." },
+        "life": 27, "adult": 50, "child": 45, "gdp": 700, "literacy": 3, "height": 168, "unfree": 20, "war": 2, "pop": 3000000
+      },
+      "eras": [
+        { "from": 1400, "gdp": 700, "unfree": 15, "pop": 2000000 },
+        {
+          "from": 1804,
+          "gov": "theocracy",
+          "govText": { "en": "Usman dan Fodio's holy war of 1804 overthrew the Hausa kings; his caliphate at Sokoto ruled thirty emirates under Islamic law.", "es": "La guerra santa de Usman dan Fodio de 1804 derrocó a los reyes hausa; su califato de Sokoto gobernaba treinta emiratos bajo la ley islámica." },
+          "beliefs": { "en": "Sunni Islam with Sufi orders, taught by Fulani scholars; spirit cults were driven underground.", "es": "Islam suní con órdenes sufíes, enseñado por sabios fulanis; los cultos de espíritus pasaron a la clandestinidad." },
+          "women": { "en": "Wives of the free were secluded at home; Nana Asma'u, the founder's daughter, taught women across the caliphate.", "es": "Las esposas de los hombres libres vivían recluidas en casa; Nana Asma'u, hija del fundador, enseñó a mujeres de todo el califato." },
+          "daily": { "en": "Slaves, often a third or more of the people, worked plantations around Kano and Sokoto; free farmers paid land tax and raised indigo and cotton.", "es": "Los esclavos, a menudo un tercio o más de la gente, trabajaban plantaciones en torno a Kano y Sokoto; los campesinos libres pagaban impuesto y cultivaban añil y algodón." },
+          "literacy": 5, "unfree": 35, "war": 2, "pop": 8000000
+        }
+      ],
+      "sources": [
+        "Last, The Sokoto Caliphate (1967)",
+        "Lovejoy, Transformations in Slavery (2012)",
+        "Smith, Government in Zazzau, 1800–1950 (1960)",
+        "Boyd and Mack, The Collected Works of Nana Asma'u (1997)"
+      ]
+    },
+    {
+      "id": "kanem-bornu",
+      "name": { "en": "Kanem and Bornu", "es": "Kanem y Bornu" },
+      "names": ["Kanem", "Kanem-Bornu"],
+      "from": 700, "to": 1900,
+      "base": {
+        "gov": "kingdom",
+        "govText": { "en": "The mai, a sacred king of the Sayfawa family, ruled with a council of great officers, many of them slaves, and a cavalry in chain mail.", "es": "El mai, un rey sagrado de la familia sayfawa, gobernaba con un consejo de grandes oficiales, muchos de ellos esclavos, y una caballería con cota de malla." },
+        "food": "millet",
+        "foodText": { "en": "Millet and sorghum porridge, beans, fish from Lake Chad, milk and meat from the herds, and natron salt.", "es": "Gachas de mijo y sorgo, frijoles, pescado del lago Chad, leche y carne de los rebaños, y sal de natrón." },
+        "family": "nilo-saharan",
+        "langs": [{ "en": "Kanuri", "es": "kanuri" }, { "en": "Kanembu", "es": "kanembu" }, { "en": "Arabic", "es": "árabe" }, { "en": "Teda", "es": "teda" }],
+        "beliefs": { "en": "Islam, the faith of the kings since about 1085, with Quran schools; villagers still honoured spirits of the land.", "es": "El islam, fe de los reyes desde hacia 1085, con escuelas coránicas; los aldeanos seguían honrando a los espíritus de la tierra." },
+        "women": { "en": "The queen mother, the magira, had great power and lands of her own; ordinary women farmed and traded; many slave women served as concubines.", "es": "La reina madre, la magira, tenía gran poder y tierras propias; las mujeres comunes cultivaban y comerciaban; muchas esclavas eran concubinas." },
+        "daily": { "en": "Farmers and herders lived around Lake Chad; the state raided the south for slaves, sent across the Sahara to Libya for horses and guns.", "es": "Campesinos y pastores vivían en torno al lago Chad; el Estado atacaba el sur por esclavos, enviados a través del Sahara hasta Libia a cambio de caballos y armas." },
+        "life": 26, "adult": 50, "child": 46, "gdp": 650, "literacy": 3, "height": 169, "unfree": 25, "war": 2, "pop": 1500000
+      },
+      "eras": [
+        {
+          "from": 700,
+          "gov": "nomads",
+          "govText": { "en": "The Zaghawa and Kanembu herding clans of Kanem joined under a sacred king who was hidden from his people.", "es": "Los clanes pastores zaghawa y kanembu de Kanem se unieron bajo un rey sagrado oculto a la vista de su pueblo." },
+          "food": "herding",
+          "beliefs": { "en": "The king was held divine; the clans honoured spirits and ancestors.", "es": "El rey era considerado divino; los clanes honraban a espíritus y antepasados." },
+          "gdp": 600, "literacy": 0, "unfree": 15, "pop": 500000
+        },
+        {
+          "from": 1085,
+          "govText": { "en": "Mai Hummay became Muslim about 1085; the Sayfawa kings of Kanem ruled from Njimi and reached the Fezzan by 1250.", "es": "El mai Hummay se hizo musulmán hacia 1085; los reyes sayfawa de Kanem gobernaron desde Njimi y llegaron al Fezán hacia 1250." },
+          "gdp": 650, "literacy": 2, "unfree": 20, "pop": 1000000
+        },
+        {
+          "from": 1380,
+          "govText": { "en": "Driven out of Kanem by the Bulala, the Sayfawa moved west of Lake Chad to Bornu and built a new walled capital, Birni Ngazargamu.", "es": "Expulsados de Kanem por los bulala, los sayfawa se trasladaron al oeste del lago Chad, a Bornu, y construyeron una nueva capital amurallada, Birni Ngazargamu." },
+          "war": 3, "pop": 1000000
+        },
+        {
+          "from": 1564,
+          "govText": { "en": "Mai Idris Alooma used Turkish musketeers to win back Kanem and rule by Islamic law; Bornu was the great power of the central Sahel.", "es": "El mai Idris Alooma usó mosqueteros turcos para recuperar Kanem y gobernar por la ley islámica; Bornu era la gran potencia del Sahel central." },
+          "gdp": 700, "war": 2, "pop": 2000000
+        },
+        {
+          "from": 1808,
+          "govText": { "en": "When Fulani holy warriors burned the capital in 1808, the scholar al-Kanemi saved Bornu; his family replaced the Sayfawa in 1846.", "es": "Cuando los guerreros santos fulanis quemaron la capital en 1808, el sabio al-Kanemi salvó Bornu; su familia sustituyó a los sayfawa en 1846." },
+          "war": 3
+        },
+        {
+          "from": 1893,
+          "govText": { "en": "The warlord Rabih conquered Bornu in 1893; France, Britain and Germany divided it in 1900.", "es": "El caudillo Rabih conquistó Bornu en 1893; Francia, Gran Bretaña y Alemania la repartieron en 1900." },
+          "war": 3
+        }
+      ],
+      "sources": [
+        "Lange, Ancient Kingdoms of West Africa (2004)",
+        "Ajayi and Crowder, eds., History of West Africa, vol. 1 (1985)",
+        "Levtzion and Hopkins, eds., Corpus of Early Arabic Sources for West African History (1981)",
+        "Lovejoy, Transformations in Slavery (2012)"
+      ]
+    },
+    {
+      "id": "nile-chad-sultanates",
+      "name": { "en": "The Funj, Darfur and Wadai sultanates", "es": "Los sultanatos de Funj, Darfur y Wadai" },
+      "names": ["Funj", "Darfur", "Wadai", "Wadai Empire"],
+      "from": 1490, "to": 1916,
+      "base": {
+        "gov": "kingdom",
+        "govText": { "en": "A sultan, half sacred king and half Muslim ruler, governed through royal kin and slave officials, and granted land to holy men and nobles.", "es": "Un sultán, mitad rey sagrado y mitad soberano musulmán, gobernaba con parientes reales y funcionarios esclavos, y daba tierras a santones y nobles." },
+        "food": "millet",
+        "foodText": { "en": "Sorghum and millet porridge and flatbread, okra, milk and meat from cattle and camel herds, dates in the north.", "es": "Gachas y pan plano de sorgo y mijo, quimbombó, leche y carne de vacas y camellos, dátiles en el norte." },
+        "family": "nilo-saharan",
+        "langs": [{ "en": "Fur", "es": "fur" }, { "en": "Arabic", "es": "árabe" }, { "en": "Maba", "es": "maba" }, { "en": "Nubian", "es": "nubio" }],
+        "beliefs": { "en": "Sunni Islam spread by holy men from Egypt and Arabia, mixed with sacred kingship and older rites.", "es": "Islam suní difundido por santones de Egipto y Arabia, mezclado con la realeza sagrada y ritos más antiguos." },
+        "women": { "en": "Royal women, like the king's sister or mother, held titles and estates; ordinary women farmed and brewed millet beer; slave women were common.", "es": "Las mujeres reales, como la hermana o la madre del rey, tenían títulos y tierras; las comunes cultivaban y hacían cerveza de mijo; las esclavas eran frecuentes." },
+        "daily": { "en": "Farmers hoed sorghum on sandy soil after the rains, herders moved cattle and camels; caravans took slaves and ivory north to Egypt.", "es": "Los campesinos cultivaban sorgo en tierras arenosas tras las lluvias, los pastores movían vacas y camellos; las caravanas llevaban esclavos y marfil al norte, a Egipto." },
+        "life": 26, "adult": 50, "child": 46, "gdp": 600, "literacy": 2, "height": 170, "unfree": 20, "war": 2, "pop": 2000000
+      },
+      "eras": [
+        { "from": 1490, "gdp": 600, "war": 2, "pop": 2000000 },
+        {
+          "from": 1821,
+          "govText": { "en": "Egypt conquered the Funj in 1821 and Darfur in 1874; Wadai stayed free, raiding south for slaves, until France took it in 1909.", "es": "Egipto conquistó el Funj en 1821 y Darfur en 1874; Wadai siguió libre, cazando esclavos al sur, hasta que Francia lo tomó en 1909." },
+          "war": 3
+        }
+      ],
+      "sources": [
+        "O'Fahey and Spaulding, Kingdoms of the Sudan (1974)",
+        "O'Fahey, The Darfur Sultanate: A History (2008)",
+        "Spaulding, The Heroic Age in Sinnar (1985)"
       ]
     }
   ]
