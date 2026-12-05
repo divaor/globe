@@ -31,6 +31,7 @@ import type { RasterTexture } from '../engine/gl';
 import { dateText, dateTitle, dateStatus, thenPlace } from './filters';
 import { lifeThen, LIFE_THEN } from './life';
 import { bornYear, keepBorn, skyReaches, nightOf, poleText, poleStar } from './extras';
+import { cities, loadCities, livedAt, nameAt, cityCard, LIVED, type City } from './cities';
 export { dateText };
 
 // ---- Dates in words --------------------------------------------------------------------------------------------------
@@ -157,6 +158,13 @@ export class TimeMachine {
   async borderYears(): Promise<number[]> { await this.prepare(); return this.mapYears; }
   /** The border map a date shows, as its label ("1492"), or null. */
   borderLabel(y: number): string | null { const m = mapYearFor(this.mapYears, y); return m == null ? null : this.time.history.mapLabel(m); }
+
+  /** Who ruled a place at the date, on the date's border map (a city's card, v0.68.0), when that map is loaded. */
+  polityAt(lon: number, lat: number): string | null {
+    if (!this.on() || this.secret || this.age === 'deep') return null;
+    const map = this.map(), hit = map ? this.time.history.polityAt(map, lon, lat) : null;
+    return hit ? this.time.history.polityName(hit) : null;
+  }
 
   /** Loads what the past dates need: the border maps' years, the world's numbers, the ice, Deep time's planet. */
   prepare(): Promise<void> {
@@ -294,6 +302,36 @@ export class TimeMachine {
     ctx.restore();
   }
 
+  /** The cities named at the date (v0.68.0), with where they are on screen, for a tap. */
+  private cityDots: { c: City; x: number; y: number }[] = [];
+  private cityLoad: Promise<void> | null = null;
+  /**
+   * The cities of the date, by themselves (v0.68.0): when going back, the biggest cities lived in then appear with
+   * their names of the time (Cities of the past, when it is on, draws them all, sized, with the ruins). Not in Guess
+   * the date, where they would give the date away.
+   */
+  private cityLabels(rc: RenderCtx) {
+    this.cityDots = [];
+    if (this.secret || this.app.layers.some((l) => l.def.id === 'ancient-cities')) return;
+    if (!cities().length) { this.cityLoad ??= loadCities().then(() => this.app.renderer.requestRender(), () => {}); return; }
+    const y = this.app.when!, wz = rc.webZoom;
+    const max = wz < 2.5 ? 30 : wz < 4 ? 80 : 400;
+    for (const { c, n } of livedAt(y).slice(0, max)) {
+      const p = rc.project(c.at[0], c.at[1]);
+      if (!p) continue;
+      const big = n >= 100000 ? 1 : 0;
+      rc.labels.add({ text: nameAt(c, y), x: p[0], y: p[1], priority: 200 + Math.min(300, Math.log10(Math.max(10, n)) * 40), size: 10.5 + big, weight: big ? 650 : 550,
+        color: rc.theme.city, halo: rc.theme.labelHalo, marker: { kind: 'dot', color: LIVED, r: 2.4 + big, stroke: rc.theme.labelHalo }, keepMarker: n >= 50000 });
+      this.cityDots.push({ c, x: p[0], y: p[1] });
+    }
+  }
+  /** The city named at the date under a tap, if any. */
+  private cityAt(x: number, y: number): City | null {
+    let best: City | null = null, d = 16 * 16;
+    for (const p of this.cityDots) { const e = (p.x - x) ** 2 + (p.y - y) ** 2; if (e < d) { d = e; best = p.c; } }
+    return best;
+  }
+
   private labels(rc: RenderCtx) {
     if (this.secret && !this.secret.names) return;
     if (this.age === 'deep') {
@@ -303,6 +341,7 @@ export class TimeMachine {
     }
     const map = this.map();
     if (map) this.time.history.paintLabels(rc, map, { italic: this.age !== 'history' });
+    this.cityLabels(rc);
     this.valueLabels(rc);
     const sea = this.sea();
     if (sea != null) for (const [en, es, lon, lat, below] of BRIDGES) {
@@ -392,6 +431,11 @@ export class TimeMachine {
       this.shell.card.showCustom(ic, title, sub, rows, links);
     };
     const when = this.app.when!;
+    const city = this.age === 'deep' ? null : this.cityAt(x, y);
+    if (city) {
+      cityCard({ card: (...a) => { this.app.select(null); this.shell.card.showCustom(...a); } }, city, (yy) => this.set(yy));
+      return true;
+    }
     if (this.age === 'deep') {
       const deep = this.time.deep;
       const rows = deep.placeRows(lon, lat, this.ma);

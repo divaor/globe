@@ -1,0 +1,5157 @@
+{
+  "cities": [
+    {
+      "id": "teotihuacan",
+      "name": {
+        "en": "Teotihuacan",
+        "es": "Teotihuacán"
+      },
+      "at": [
+        -98.8436,
+        19.6925
+      ],
+      "from": -100,
+      "to": 650,
+      "c": true,
+      "today": "ruins",
+      "todayName": {
+        "en": "San Juan Teotihuacán",
+        "es": "San Juan Teotihuacán"
+      },
+      "culture": {
+        "en": "Teotihuacan civilisation",
+        "es": "Civilización teotihuacana"
+      },
+      "pop": [
+        [
+          -100,
+          5000
+        ],
+        [
+          -1,
+          25000
+        ],
+        [
+          100,
+          60000
+        ],
+        [
+          450,
+          110000
+        ],
+        [
+          550,
+          70000
+        ],
+        [
+          650,
+          20000
+        ]
+      ],
+      "text": {
+        "en": "The greatest city of the Classic Americas, laid out on a grid along the Avenue of the Dead around huge pyramids; its trade, gods and styles reached as far as the Maya cities.",
+        "es": "La mayor ciudad de la América clásica, trazada en cuadrícula a lo largo de la Calzada de los Muertos entre enormes pirámides; su comercio, sus dioses y su estilo llegaron hasta las ciudades mayas."
+      },
+      "sights": [
+        {
+          "en": "Avenue of the Dead",
+          "es": "Calzada de los Muertos",
+          "from": 100,
+          "c": true
+        },
+        {
+          "en": "Pyramid of the Sun",
+          "es": "Pirámide del Sol",
+          "from": 200,
+          "c": true
+        },
+        {
+          "en": "Pyramid of the Moon (main stages)",
+          "es": "Pirámide de la Luna (etapas principales)",
+          "from": 200,
+          "c": true
+        },
+        {
+          "en": "Temple of the Feathered Serpent",
+          "es": "Templo de la Serpiente Emplumada",
+          "from": 200,
+          "c": true
+        },
+        {
+          "en": "Palace of Quetzalpapálotl",
+          "es": "Palacio de Quetzalpapálotl",
+          "from": 500,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": -100,
+          "c": true,
+          "en": "A town grows fast in the north-east of the Valley of Mexico",
+          "es": "Un pueblo crece deprisa en el noreste del valle de México"
+        },
+        {
+          "y": -1,
+          "c": true,
+          "en": "Already a town of at least 20,000 people, before its great pyramids were built",
+          "es": "Ya es una población de al menos 20 000 personas, antes de que se alzaran sus grandes pirámides"
+        },
+        {
+          "y": 100,
+          "c": true,
+          "en": "Some 60,000 people or more; the grid along the Avenue of the Dead takes shape",
+          "es": "Unas 60 000 personas o más; toma forma la cuadrícula a lo largo de la Calzada de los Muertos"
+        },
+        {
+          "y": 200,
+          "c": true,
+          "en": "Pyramid of the Sun, main stages of the Moon Pyramid and the Feathered Serpent temple are built",
+          "es": "Se construyen la Pirámide del Sol, las etapas principales de la de la Luna y el templo de la Serpiente Emplumada"
+        },
+        {
+          "y": 378,
+          "en": "Siyaj K'ak', a warlord linked to Teotihuacan, arrives at Tikal and a new king is crowned",
+          "es": "Siyaj K'ak', un caudillo ligado a Teotihuacán, llega a Tikal y se corona un nuevo rey"
+        },
+        {
+          "y": 450,
+          "c": true,
+          "en": "At its height, with 100,000 people or more, one of the largest cities in the world",
+          "es": "En su apogeo, con 100 000 habitantes o más, una de las mayores ciudades del mundo"
+        },
+        {
+          "y": 550,
+          "c": true,
+          "en": "The centre is burnt and the city empties",
+          "es": "El centro arde y la ciudad se vacía"
+        }
+      ],
+      "area": {
+        "ha": 2000,
+        "y": 450
+      },
+      "whs": 414,
+      "sources": [
+        "Cowgill 2015, Ancient Teotihuacan: Early Urbanism in Central Mexico",
+        "Millon 1973, Urbanization at Teotihuacán",
+        "Sugiyama et al. 2013, Inside the Sun Pyramid at Teotihuacan (Latin American Antiquity)"
+      ]
+    },
+    {
+      "id": "tenochtitlan",
+      "name": {
+        "en": "Tenochtitlan",
+        "es": "Tenochtitlan"
+      },
+      "names": [
+        {
+          "from": 1325,
+          "to": 1521,
+          "en": "Tenochtitlan",
+          "es": "Tenochtitlan"
+        },
+        {
+          "from": 1521,
+          "en": "Mexico",
+          "es": "México"
+        }
+      ],
+      "at": [
+        -99.1314,
+        19.4351
+      ],
+      "from": 1325,
+      "to": null,
+      "c": true,
+      "today": "buried",
+      "todayName": {
+        "en": "Mexico City",
+        "es": "Ciudad de México"
+      },
+      "culture": {
+        "en": "Mexica (Aztecs)",
+        "es": "Mexicas (aztecas)"
+      },
+      "pop": [
+        [
+          1325,
+          2000
+        ],
+        [
+          1430,
+          40000
+        ],
+        [
+          1519,
+          200000
+        ],
+        [
+          1525,
+          30000
+        ],
+        [
+          1790,
+          113000
+        ],
+        [
+          1900,
+          345000
+        ],
+        [
+          1950,
+          3050000
+        ],
+        [
+          2020,
+          9210000
+        ]
+      ],
+      "text": {
+        "en": "Capital of the Mexica on an island in Lake Texcoco, joined to the shore by causeways; with its twin Tlatelolco and its great market it was one of the largest cities of its time. Mexico City was built on its ruins.",
+        "es": "Capital de los mexicas en una isla del lago de Texcoco, unida a la orilla por calzadas; con su ciudad gemela, Tlatelolco, y su gran mercado, fue una de las mayores urbes de su tiempo. Sobre sus ruinas se alzó la Ciudad de México."
+      },
+      "sights": [
+        {
+          "en": "Templo Mayor",
+          "es": "Templo Mayor",
+          "from": 1325,
+          "to": 1521,
+          "c": true
+        },
+        {
+          "en": "Tlatelolco market and temple",
+          "es": "Mercado y templo de Tlatelolco",
+          "from": 1337,
+          "to": 1521,
+          "c": true
+        },
+        {
+          "en": "Chapultepec aqueduct",
+          "es": "Acueducto de Chapultepec",
+          "from": 1466,
+          "to": 1521,
+          "c": true
+        },
+        {
+          "en": "Metropolitan Cathedral",
+          "es": "Catedral Metropolitana",
+          "from": 1573
+        }
+      ],
+      "events": [
+        {
+          "y": 1325,
+          "c": true,
+          "en": "The Mexica found Tenochtitlan on an island in Lake Texcoco",
+          "es": "Los mexicas fundan Tenochtitlan en un islote del lago de Texcoco"
+        },
+        {
+          "y": 1337,
+          "c": true,
+          "en": "Tlatelolco is founded on the neighbouring island",
+          "es": "Se funda Tlatelolco en el islote vecino"
+        },
+        {
+          "y": 1428,
+          "en": "With Texcoco and Tlacopan it defeats Azcapotzalco: the Aztec Triple Alliance is born",
+          "es": "Con Texcoco y Tlacopan vence a Azcapotzalco: nace la Triple Alianza azteca"
+        },
+        {
+          "y": 1473,
+          "en": "Tenochtitlan conquers its twin city, Tlatelolco",
+          "es": "Tenochtitlan conquista a su ciudad gemela, Tlatelolco"
+        },
+        {
+          "y": 1487,
+          "en": "The enlarged Templo Mayor is dedicated under Ahuitzotl",
+          "es": "Se consagra el Templo Mayor ampliado bajo Ahuízotl"
+        },
+        {
+          "y": 1519,
+          "en": "Hernán Cortés enters the city and is received by Moctezuma II",
+          "es": "Hernán Cortés entra en la ciudad y lo recibe Moctezuma II"
+        },
+        {
+          "y": 1521,
+          "en": "It falls to Cortés and his Indigenous allies after a siege of nearly three months",
+          "es": "Cae ante Cortés y sus aliados indígenas tras un asedio de casi tres meses"
+        },
+        {
+          "y": 1535,
+          "en": "Mexico becomes the capital of the viceroyalty of New Spain",
+          "es": "México se convierte en la capital del virreinato de la Nueva España"
+        }
+      ],
+      "area": {
+        "ha": 1350,
+        "y": 1519,
+        "c": true
+      },
+      "whs": 412,
+      "sources": [
+        "Smith 2012, The Aztecs",
+        "Calnek 2003, Tenochtitlan-Tlatelolco: The Natural History of a City",
+        "Matos Moctezuma 1988, The Great Temple of the Aztecs",
+        "Smith 2005, City Size in Late Postclassic Mesoamerica (Journal of Urban History)"
+      ]
+    },
+    {
+      "id": "texcoco",
+      "name": {
+        "en": "Texcoco",
+        "es": "Texcoco"
+      },
+      "names": [
+        {
+          "from": 1300,
+          "to": 1521,
+          "en": "Tetzcoco",
+          "es": "Tetzcoco"
+        }
+      ],
+      "at": [
+        -98.8826,
+        19.5139
+      ],
+      "from": 1300,
+      "to": null,
+      "c": true,
+      "today": "city",
+      "culture": {
+        "en": "Acolhua (Aztecs)",
+        "es": "Acolhuas (aztecas)"
+      },
+      "pop": [
+        [
+          1300,
+          5000
+        ],
+        [
+          1431,
+          15000
+        ],
+        [
+          1519,
+          25000
+        ],
+        [
+          1600,
+          5000
+        ],
+        [
+          2020,
+          35000
+        ]
+      ],
+      "text": {
+        "en": "Capital of the Acolhua on the eastern shore of Lake Texcoco and partner of Tenochtitlan in the Triple Alliance; under the poet-king Nezahualcóyotl it was the Aztec world's centre of law, learning and poetry.",
+        "es": "Capital de los acolhuas en la orilla oriental del lago de Texcoco y socia de Tenochtitlan en la Triple Alianza; bajo el rey poeta Nezahualcóyotl fue el centro del derecho, el saber y la poesía del mundo azteca."
+      },
+      "sights": [
+        {
+          "en": "Palace of Nezahualcóyotl",
+          "es": "Palacio de Nezahualcóyotl",
+          "from": 1431,
+          "to": 1521,
+          "c": true
+        },
+        {
+          "en": "Gardens and baths of Texcotzingo",
+          "es": "Jardines y baños de Texcotzingo",
+          "from": 1450,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": 1300,
+          "c": true,
+          "en": "Texcoco becomes the chief town of the Acolhua",
+          "es": "Texcoco se convierte en la cabecera de los acolhuas"
+        },
+        {
+          "y": 1418,
+          "en": "The Tepanecs of Azcapotzalco take the city; young Nezahualcóyotl flees",
+          "es": "Los tepanecas de Azcapotzalco toman la ciudad; el joven Nezahualcóyotl huye"
+        },
+        {
+          "y": 1428,
+          "en": "Nezahualcóyotl joins Tenochtitlan and Tlacopan in the Triple Alliance",
+          "es": "Nezahualcóyotl se une a Tenochtitlan y Tlacopan en la Triple Alianza"
+        },
+        {
+          "y": 1431,
+          "en": "Nezahualcóyotl is crowned and rebuilds Texcoco",
+          "es": "Nezahualcóyotl es coronado y reconstruye Texcoco"
+        },
+        {
+          "y": 1472,
+          "en": "Death of Nezahualcóyotl, remembered as a lawgiver and poet",
+          "es": "Muere Nezahualcóyotl, recordado como legislador y poeta"
+        },
+        {
+          "y": 1521,
+          "en": "Cortés launches from here the brigantines that besiege Tenochtitlan",
+          "es": "Cortés bota aquí los bergantines con los que asedia Tenochtitlan"
+        }
+      ],
+      "sources": [
+        "Smith 2012, The Aztecs",
+        "Lee 2008, The Allure of Nezahualcoyotl",
+        "Hodge 1984, Aztec City-States"
+      ]
+    },
+    {
+      "id": "tula",
+      "name": {
+        "en": "Tula",
+        "es": "Tula"
+      },
+      "names": [
+        {
+          "from": 650,
+          "to": 1150,
+          "en": "Tollan",
+          "es": "Tollan"
+        }
+      ],
+      "at": [
+        -99.3404,
+        20.064
+      ],
+      "from": 650,
+      "to": 1150,
+      "c": true,
+      "today": "ruins",
+      "todayName": {
+        "en": "Tula de Allende",
+        "es": "Tula de Allende"
+      },
+      "culture": {
+        "en": "Toltecs",
+        "es": "Toltecas"
+      },
+      "pop": [
+        [
+          650,
+          3000
+        ],
+        [
+          850,
+          15000
+        ],
+        [
+          1000,
+          40000
+        ],
+        [
+          1100,
+          40000
+        ],
+        [
+          1150,
+          10000
+        ]
+      ],
+      "text": {
+        "en": "Tollan, capital of the Toltecs, whom the Aztecs later hailed as their glorious forebears; its stone warriors on Pyramid B and its ties with Chichén Itzá made it the great city of central Mexico after Teotihuacan.",
+        "es": "Tollan, capital de los toltecas, a quienes los aztecas veneraron después como gloriosos antepasados; sus guerreros de piedra sobre la Pirámide B y sus lazos con Chichén Itzá la hicieron la gran urbe del centro de México tras Teotihuacán."
+      },
+      "sights": [
+        {
+          "en": "Tula Chico",
+          "es": "Tula Chico",
+          "from": 650,
+          "c": true
+        },
+        {
+          "en": "Pyramid B and the Atlantes",
+          "es": "Pirámide B y los Atlantes",
+          "from": 950,
+          "c": true
+        },
+        {
+          "en": "Burnt Palace",
+          "es": "Palacio Quemado",
+          "from": 950,
+          "c": true
+        },
+        {
+          "en": "Coatepantli (Serpent Wall)",
+          "es": "Coatepantli (Muro de las Serpientes)",
+          "from": 1000,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": 650,
+          "c": true,
+          "en": "Tula Chico grows on a hill above the Tula River",
+          "es": "Tula Chico crece en un cerro sobre el río Tula"
+        },
+        {
+          "y": 900,
+          "c": true,
+          "en": "A new centre, Tula Grande, is laid out: Tollan becomes the Toltec capital",
+          "es": "Se traza un nuevo centro, Tula Grande: Tollan se convierte en la capital tolteca"
+        },
+        {
+          "y": 1000,
+          "c": true,
+          "en": "At its height, a city of tens of thousands ruling much of central Mexico",
+          "es": "En su apogeo, una ciudad de decenas de miles de habitantes que domina gran parte del centro de México"
+        },
+        {
+          "y": 1150,
+          "c": true,
+          "en": "The centre is burnt and the city is left",
+          "es": "El centro arde y la ciudad queda abandonada"
+        },
+        {
+          "y": 1450,
+          "c": true,
+          "en": "The Aztecs dig in its ruins and claim the Toltecs as their ancestors",
+          "es": "Los aztecas excavan sus ruinas y reclaman a los toltecas como antepasados"
+        }
+      ],
+      "area": {
+        "ha": 1600,
+        "y": 1000,
+        "c": true
+      },
+      "sources": [
+        "Mastache, Cobean & Healan 2002, Ancient Tollan: Tula and the Toltec Heartland",
+        "Diehl 1983, Tula: The Toltec Capital of Ancient Mexico"
+      ]
+    },
+    {
+      "id": "cholula",
+      "name": {
+        "en": "Cholula",
+        "es": "Cholula"
+      },
+      "at": [
+        -98.3017,
+        19.0577
+      ],
+      "from": -500,
+      "to": null,
+      "c": true,
+      "today": "city",
+      "culture": {
+        "en": "Cholultecs",
+        "es": "Cholultecas"
+      },
+      "pop": [
+        [
+          -500,
+          2000
+        ],
+        [
+          500,
+          20000
+        ],
+        [
+          1519,
+          40000
+        ],
+        [
+          1600,
+          10000
+        ],
+        [
+          2020,
+          100000
+        ]
+      ],
+      "text": {
+        "en": "A holy city for over two thousand years and one of the oldest lived-in cities of the Americas; its Great Pyramid, the largest in the world by volume, now looks like a hill crowned by a Spanish church.",
+        "es": "Ciudad sagrada durante más de dos mil años y una de las urbes habitadas más antiguas de América; su Gran Pirámide, la mayor del mundo por volumen, parece hoy un cerro coronado por una iglesia española."
+      },
+      "sights": [
+        {
+          "en": "Great Pyramid (Tlachihualtépetl)",
+          "es": "Gran Pirámide (Tlachihualtépetl)",
+          "from": -200,
+          "c": true
+        },
+        {
+          "en": "Convent of San Gabriel",
+          "es": "Convento de San Gabriel",
+          "from": 1549,
+          "c": true
+        },
+        {
+          "en": "Church of Our Lady of Remedies",
+          "es": "Santuario de Nuestra Señora de los Remedios",
+          "from": 1594,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": -500,
+          "c": true,
+          "en": "A town grows on the plain of Puebla",
+          "es": "Un pueblo crece en el valle de Puebla"
+        },
+        {
+          "y": -200,
+          "c": true,
+          "en": "The first stage of the Great Pyramid is built; it will be enlarged for a thousand years",
+          "es": "Se levanta la primera etapa de la Gran Pirámide, que se ampliará durante mil años"
+        },
+        {
+          "y": 1200,
+          "c": true,
+          "en": "A great shrine of Quetzalcóatl draws pilgrims from all over Mexico",
+          "es": "Un gran santuario de Quetzalcóatl atrae peregrinos de todo México"
+        },
+        {
+          "y": 1519,
+          "en": "Cortés and his Tlaxcalan allies kill thousands of Cholultecs in the main square",
+          "es": "Cortés y sus aliados tlaxcaltecas matan a miles de cholultecas en la plaza principal"
+        },
+        {
+          "y": 1594,
+          "c": true,
+          "en": "A church is built on top of the overgrown pyramid",
+          "es": "Se construye una iglesia sobre la pirámide cubierta de tierra"
+        }
+      ],
+      "sources": [
+        "McCafferty 2001, Mountain of Heaven, Mountain of Earth: The Great Pyramid of Cholula as Sacred Landscape",
+        "Hassig 2006, Mexico and the Spanish Conquest",
+        "Smith 2005, City Size in Late Postclassic Mesoamerica"
+      ]
+    },
+    {
+      "id": "xochicalco",
+      "name": {
+        "en": "Xochicalco",
+        "es": "Xochicalco"
+      },
+      "at": [
+        -99.2964,
+        18.8037
+      ],
+      "from": 650,
+      "to": 900,
+      "c": true,
+      "today": "ruins",
+      "culture": {
+        "en": "Epiclassic central Mexico",
+        "es": "Epiclásico del centro de México"
+      },
+      "pop": [
+        [
+          650,
+          3000
+        ],
+        [
+          800,
+          15000
+        ],
+        [
+          900,
+          3000
+        ]
+      ],
+      "text": {
+        "en": "Fortified hilltop city that flourished after Teotihuacan fell; the carvings of its Temple of the Feathered Serpents blend Maya, Zapotec and central Mexican styles, a sign of its far-flung ties.",
+        "es": "Ciudad fortificada en lo alto de unos cerros que floreció tras la caída de Teotihuacán; los relieves de su Templo de las Serpientes Emplumadas mezclan estilos mayas, zapotecos y del centro de México."
+      },
+      "sights": [
+        {
+          "en": "Temple of the Feathered Serpents",
+          "es": "Templo de las Serpientes Emplumadas",
+          "from": 700,
+          "c": true
+        },
+        {
+          "en": "Observatory cave",
+          "es": "Cueva del Observatorio",
+          "from": 700,
+          "c": true
+        },
+        {
+          "en": "Ball courts",
+          "es": "Juegos de pelota",
+          "from": 700,
+          "c": true
+        },
+        {
+          "en": "Acropolis",
+          "es": "Acrópolis",
+          "from": 700,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": 650,
+          "c": true,
+          "en": "A city rises on terraced hilltops in Morelos as Teotihuacan fades",
+          "es": "Una ciudad se alza en cerros aterrazados de Morelos mientras Teotihuacán declina"
+        },
+        {
+          "y": 700,
+          "c": true,
+          "en": "The Temple of the Feathered Serpents is carved with lords, glyphs and serpents",
+          "es": "Se esculpe el Templo de las Serpientes Emplumadas con señores, glifos y serpientes"
+        },
+        {
+          "y": 900,
+          "c": true,
+          "en": "The centre is burnt and the city is left",
+          "es": "El centro arde y la ciudad queda abandonada"
+        }
+      ],
+      "area": {
+        "ha": 400,
+        "y": 800,
+        "c": true
+      },
+      "whs": 939,
+      "sources": [
+        "Hirth 2000, Archaeological Research at Xochicalco",
+        "Evans 2013, Ancient Mexico and Central America"
+      ]
+    },
+    {
+      "id": "el-tajin",
+      "name": {
+        "en": "El Tajín",
+        "es": "El Tajín"
+      },
+      "at": [
+        -97.3779,
+        20.4479
+      ],
+      "from": 600,
+      "to": 1200,
+      "c": true,
+      "today": "ruins",
+      "culture": {
+        "en": "Classic Veracruz culture",
+        "es": "Cultura clásica de Veracruz"
+      },
+      "pop": [
+        [
+          600,
+          3000
+        ],
+        [
+          1000,
+          20000
+        ],
+        [
+          1200,
+          3000
+        ]
+      ],
+      "text": {
+        "en": "Great city of the Gulf Coast lowlands, famed for its Pyramid of the Niches and its many ball courts, more than at any other Mesoamerican city; their carvings tell of the ball game and sacrifice.",
+        "es": "Gran ciudad de las tierras bajas del Golfo, famosa por su Pirámide de los Nichos y sus numerosos juegos de pelota, más que en ninguna otra urbe mesoamericana; sus relieves narran el juego y el sacrificio."
+      },
+      "sights": [
+        {
+          "en": "Pyramid of the Niches",
+          "es": "Pirámide de los Nichos",
+          "from": 900,
+          "c": true
+        },
+        {
+          "en": "South Ball Court",
+          "es": "Juego de Pelota Sur",
+          "from": 900,
+          "c": true
+        },
+        {
+          "en": "Tajín Chico palaces",
+          "es": "Palacios de Tajín Chico",
+          "from": 1000,
+          "c": true
+        },
+        {
+          "en": "Building of the Columns",
+          "es": "Edificio de las Columnas",
+          "from": 1050,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": 600,
+          "c": true,
+          "en": "A town grows in the hills of northern Veracruz",
+          "es": "Un pueblo crece en las lomas del norte de Veracruz"
+        },
+        {
+          "y": 900,
+          "c": true,
+          "en": "Height of the city: the Pyramid of the Niches and dozens of ball courts",
+          "es": "Apogeo de la ciudad: la Pirámide de los Nichos y decenas de juegos de pelota"
+        },
+        {
+          "y": 1200,
+          "c": true,
+          "en": "Burnt and left",
+          "es": "Incendiada y abandonada"
+        },
+        {
+          "y": 1785,
+          "en": "Diego Ruiz, a government official, comes upon the Pyramid of the Niches in the forest",
+          "es": "Diego Ruiz, un funcionario, descubre la Pirámide de los Nichos en la selva"
+        }
+      ],
+      "whs": 631,
+      "sources": [
+        "Koontz 2009, Lightning Gods and Feathered Serpents: The Public Sculpture of El Tajín",
+        "Wilkerson 1987, El Tajín: A Guide for Visitors"
+      ]
+    },
+    {
+      "id": "tzintzuntzan",
+      "name": {
+        "en": "Tzintzuntzan",
+        "es": "Tzintzuntzan"
+      },
+      "at": [
+        -101.5797,
+        19.6256
+      ],
+      "from": 1300,
+      "to": null,
+      "c": true,
+      "today": "village",
+      "culture": {
+        "en": "Purépecha (Tarascans)",
+        "es": "Purépechas (tarascos)"
+      },
+      "pop": [
+        [
+          1300,
+          2000
+        ],
+        [
+          1450,
+          15000
+        ],
+        [
+          1520,
+          30000
+        ],
+        [
+          1600,
+          2000
+        ],
+        [
+          2020,
+          4000
+        ]
+      ],
+      "text": {
+        "en": "Capital of the Purépecha (Tarascan) state on Lake Pátzcuaro, the one empire the Aztecs never conquered; its name means 'place of hummingbirds', and five round-fronted yácatas stand on its great platform.",
+        "es": "Capital del Estado purépecha (tarasco) a orillas del lago de Pátzcuaro, el único imperio que los aztecas nunca conquistaron; su nombre significa 'lugar de colibríes' y sobre su gran plataforma se alzan cinco yácatas."
+      },
+      "sights": [
+        {
+          "en": "The Yácatas",
+          "es": "Las Yácatas",
+          "from": 1400,
+          "c": true
+        },
+        {
+          "en": "Franciscan convent",
+          "es": "Convento franciscano",
+          "from": 1550,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": 1450,
+          "c": true,
+          "en": "Tzintzuntzan becomes the capital of the Purépecha state",
+          "es": "Tzintzuntzan se convierte en la capital del Estado purépecha"
+        },
+        {
+          "y": 1479,
+          "c": true,
+          "en": "The Purépecha rout an Aztec army sent by Axayácatl",
+          "es": "Los purépechas derrotan a un ejército azteca enviado por Axayácatl"
+        },
+        {
+          "y": 1522,
+          "en": "The Spaniards arrive; the cazonci (king) submits",
+          "es": "Llegan los españoles; el cazonci (rey) se somete"
+        },
+        {
+          "y": 1530,
+          "en": "Nuño de Guzmán has the last cazonci, Tzimtzicha Tangáxoan, put to death",
+          "es": "Nuño de Guzmán manda ejecutar al último cazonci, Tzimtzicha Tangáxoan"
+        },
+        {
+          "y": 1539,
+          "c": true,
+          "en": "Bishop Vasco de Quiroga moves the seat of power to Pátzcuaro",
+          "es": "El obispo Vasco de Quiroga traslada la sede del poder a Pátzcuaro"
+        }
+      ],
+      "area": {
+        "ha": 670,
+        "y": 1520,
+        "c": true
+      },
+      "sources": [
+        "Pollard 1993, Taríacuri's Legacy: The Prehispanic Tarascan State",
+        "Relación de Michoacán (c. 1540)"
+      ]
+    },
+    {
+      "id": "paquime",
+      "name": {
+        "en": "Paquimé",
+        "es": "Paquimé"
+      },
+      "at": [
+        -107.9461,
+        30.3681
+      ],
+      "from": 1200,
+      "to": 1450,
+      "c": true,
+      "today": "ruins",
+      "todayName": {
+        "en": "Casas Grandes",
+        "es": "Casas Grandes"
+      },
+      "culture": {
+        "en": "Casas Grandes culture",
+        "es": "Cultura Casas Grandes"
+      },
+      "pop": [
+        [
+          1200,
+          500
+        ],
+        [
+          1350,
+          3000
+        ],
+        [
+          1450,
+          1000
+        ]
+      ],
+      "text": {
+        "en": "Trade and ritual centre of the northern Chihuahuan desert, with adobe houses several storeys high, ball courts and pens where scarlet macaws were bred for their feathers; it linked the Pueblo world with Mesoamerica.",
+        "es": "Centro comercial y ritual del norte del desierto de Chihuahua, con casas de adobe de varios pisos, juegos de pelota y corrales donde se criaban guacamayas rojas por sus plumas; unía el mundo pueblo con Mesoamérica."
+      },
+      "sights": [
+        {
+          "en": "Multi-storey adobe compounds",
+          "es": "Conjuntos de adobe de varios pisos",
+          "from": 1300,
+          "c": true
+        },
+        {
+          "en": "Macaw pens",
+          "es": "Corrales de guacamayas",
+          "from": 1300,
+          "c": true
+        },
+        {
+          "en": "I-shaped ball courts",
+          "es": "Juegos de pelota en forma de I",
+          "from": 1300,
+          "c": true
+        },
+        {
+          "en": "Mound of the Cross",
+          "es": "Montículo de la Cruz",
+          "from": 1300,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": 1200,
+          "c": true,
+          "en": "A farming village on the Casas Grandes River starts to grow",
+          "es": "Una aldea agrícola junto al río Casas Grandes empieza a crecer"
+        },
+        {
+          "y": 1300,
+          "c": true,
+          "en": "Rebuilt as a planned town of adobe compounds, a hub of trade in macaws, shell and copper",
+          "es": "Se reconstruye como pueblo planificado de adobe, centro del comercio de guacamayas, concha y cobre"
+        },
+        {
+          "y": 1450,
+          "c": true,
+          "en": "Burnt and left",
+          "es": "Incendiado y abandonado"
+        },
+        {
+          "y": 1958,
+          "en": "Charles Di Peso begins the excavations that reveal the town",
+          "es": "Charles Di Peso inicia las excavaciones que sacan a la luz el pueblo"
+        }
+      ],
+      "whs": 560,
+      "sources": [
+        "Di Peso 1974, Casas Grandes: A Fallen Trading Center of the Gran Chichimeca",
+        "Whalen & Minnis 2001, Casas Grandes and Its Hinterland"
+      ]
+    },
+    {
+      "id": "monte-alban",
+      "name": {
+        "en": "Monte Albán",
+        "es": "Monte Albán"
+      },
+      "at": [
+        -96.7678,
+        17.0436
+      ],
+      "from": -500,
+      "to": 850,
+      "c": true,
+      "today": "ruins",
+      "culture": {
+        "en": "Zapotecs",
+        "es": "Zapotecas"
+      },
+      "pop": [
+        [
+          -500,
+          2000
+        ],
+        [
+          -350,
+          5000
+        ],
+        [
+          -200,
+          17000
+        ],
+        [
+          200,
+          15000
+        ],
+        [
+          650,
+          25000
+        ],
+        [
+          850,
+          4000
+        ]
+      ],
+      "text": {
+        "en": "Hilltop capital of the Zapotecs above the Valley of Oaxaca for over a thousand years, one of the first cities of Mesoamerica, known for its great plaza, its carved captives (the Danzantes) and early writing.",
+        "es": "Capital zapoteca en lo alto de un cerro sobre el valle de Oaxaca durante más de mil años, una de las primeras ciudades de Mesoamérica, famosa por su gran plaza, sus cautivos esculpidos (los Danzantes) y su escritura temprana."
+      },
+      "sights": [
+        {
+          "en": "Gallery of the Danzantes",
+          "es": "Galería de los Danzantes",
+          "from": -500,
+          "c": true
+        },
+        {
+          "en": "Building J",
+          "es": "Edificio J",
+          "from": -100,
+          "c": true
+        },
+        {
+          "en": "Ball court",
+          "es": "Juego de pelota",
+          "from": -100,
+          "c": true
+        },
+        {
+          "en": "North Platform",
+          "es": "Plataforma Norte",
+          "from": 300,
+          "c": true
+        },
+        {
+          "en": "Tomb 7",
+          "es": "Tumba 7",
+          "from": 500,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": -500,
+          "c": true,
+          "en": "The Zapotecs found a city on a levelled mountain top above the Valley of Oaxaca",
+          "es": "Los zapotecas fundan una ciudad en la cima aplanada de un cerro sobre el valle de Oaxaca"
+        },
+        {
+          "y": -100,
+          "c": true,
+          "en": "Building J is carved with the names of conquered places",
+          "es": "En el Edificio J se graban los nombres de lugares conquistados"
+        },
+        {
+          "y": 650,
+          "c": true,
+          "en": "Height of the city, with perhaps 25,000 people",
+          "es": "Apogeo de la ciudad, con quizá 25 000 habitantes"
+        },
+        {
+          "y": 850,
+          "c": true,
+          "en": "No longer a capital, the city is left",
+          "es": "Deja de ser capital y la ciudad queda abandonada"
+        },
+        {
+          "y": 1932,
+          "en": "Alfonso Caso finds the Mixtec treasure of Tomb 7",
+          "es": "Alfonso Caso descubre el tesoro mixteco de la Tumba 7"
+        }
+      ],
+      "area": {
+        "ha": 650,
+        "y": 650,
+        "c": true
+      },
+      "whs": 415,
+      "sources": [
+        "Blanton 1978, Monte Albán: Settlement Patterns at the Ancient Zapotec Capital",
+        "Marcus & Flannery 1996, Zapotec Civilization",
+        "Joyce 2010, Mixtecs, Zapotecs, and Chatinos"
+      ]
+    },
+    {
+      "id": "mitla",
+      "name": {
+        "en": "Mitla",
+        "es": "Mitla"
+      },
+      "at": [
+        -96.3594,
+        16.9267
+      ],
+      "from": 900,
+      "to": null,
+      "c": true,
+      "today": "village",
+      "culture": {
+        "en": "Zapotecs",
+        "es": "Zapotecas"
+      },
+      "pop": [
+        [
+          900,
+          2000
+        ],
+        [
+          1500,
+          10000
+        ],
+        [
+          1600,
+          3000
+        ],
+        [
+          2020,
+          10000
+        ]
+      ],
+      "text": {
+        "en": "Sacred Zapotec town, called Lyobaa or 'place of rest', where the high priest lived and lords were buried; its palaces are covered in unique mosaics of cut stone in geometric frets.",
+        "es": "Pueblo sagrado de los zapotecas, llamado Lyobaa o 'lugar de descanso', donde vivía el sumo sacerdote y se enterraba a los señores; sus palacios están cubiertos de grecas de piedra labrada únicas."
+      },
+      "sights": [
+        {
+          "en": "Group of the Columns",
+          "es": "Grupo de las Columnas",
+          "from": 1300,
+          "c": true
+        },
+        {
+          "en": "Church Group",
+          "es": "Grupo de la Iglesia",
+          "from": 1300,
+          "c": true
+        },
+        {
+          "en": "Church of San Pablo",
+          "es": "Iglesia de San Pablo",
+          "from": 1590,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": 900,
+          "c": true,
+          "en": "Mitla grows as Monte Albán is left",
+          "es": "Mitla crece mientras Monte Albán queda abandonado"
+        },
+        {
+          "y": 1300,
+          "c": true,
+          "en": "Palaces with stone mosaic frets are built for priests and lords",
+          "es": "Se construyen palacios con grecas de mosaico de piedra para sacerdotes y señores"
+        },
+        {
+          "y": 1590,
+          "c": true,
+          "en": "The Spaniards build a church on top of one of the palaces",
+          "es": "Los españoles levantan una iglesia sobre uno de los palacios"
+        }
+      ],
+      "sources": [
+        "Marcus & Flannery 1996, Zapotec Civilization",
+        "Joyce 2010, Mixtecs, Zapotecs, and Chatinos"
+      ]
+    },
+    {
+      "id": "la-venta",
+      "name": {
+        "en": "La Venta",
+        "es": "La Venta"
+      },
+      "at": [
+        -94.0425,
+        18.103
+      ],
+      "from": -900,
+      "to": -400,
+      "c": true,
+      "today": "ruins",
+      "culture": {
+        "en": "Olmecs",
+        "es": "Olmecas"
+      },
+      "pop": [
+        [
+          -900,
+          2000
+        ],
+        [
+          -600,
+          10000
+        ],
+        [
+          -400,
+          3000
+        ]
+      ],
+      "text": {
+        "en": "Chief Olmec centre after San Lorenzo, on an island in the swamps of Tabasco; its clay pyramid, colossal heads and buried mosaics of green serpentine are among the earliest monuments of Mesoamerica.",
+        "es": "Principal centro olmeca después de San Lorenzo, en una isla entre los pantanos de Tabasco; su pirámide de tierra, sus cabezas colosales y sus mosaicos enterrados de serpentina verde están entre los primeros monumentos de Mesoamérica."
+      },
+      "sights": [
+        {
+          "en": "Colossal heads",
+          "es": "Cabezas colosales",
+          "from": -900,
+          "c": true
+        },
+        {
+          "en": "Great Pyramid (Complex C)",
+          "es": "Gran Pirámide (Complejo C)",
+          "from": -800,
+          "c": true
+        },
+        {
+          "en": "Buried serpentine mosaics",
+          "es": "Mosaicos de serpentina enterrados",
+          "from": -700,
+          "c": true
+        },
+        {
+          "en": "Altar 4",
+          "es": "Altar 4",
+          "from": -700,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": -900,
+          "c": true,
+          "en": "La Venta takes over from San Lorenzo as the chief Olmec centre",
+          "es": "La Venta toma el relevo de San Lorenzo como principal centro olmeca"
+        },
+        {
+          "y": -800,
+          "c": true,
+          "en": "The Great Pyramid, one of the oldest in Mesoamerica, is raised in clay",
+          "es": "Se levanta en tierra la Gran Pirámide, una de las más antiguas de Mesoamérica"
+        },
+        {
+          "y": -400,
+          "c": true,
+          "en": "The centre is left and many monuments are defaced",
+          "es": "El centro queda abandonado y muchos monumentos son mutilados"
+        },
+        {
+          "y": 1958,
+          "en": "Threatened by oil drilling, its sculptures are moved to a park-museum in Villahermosa",
+          "es": "Amenazadas por la explotación petrolera, sus esculturas se trasladan a un parque museo en Villahermosa"
+        }
+      ],
+      "sources": [
+        "Diehl 2004, The Olmecs: America's First Civilization",
+        "González Lauck 1996, La Venta: An Olmec Capital",
+        "Pool 2007, Olmec Archaeology and Early Mesoamerica"
+      ]
+    },
+    {
+      "id": "san-lorenzo",
+      "name": {
+        "en": "San Lorenzo",
+        "es": "San Lorenzo"
+      },
+      "at": [
+        -94.759,
+        17.751
+      ],
+      "from": -1400,
+      "to": -1000,
+      "c": true,
+      "today": "ruins",
+      "todayName": {
+        "en": "San Lorenzo Tenochtitlán",
+        "es": "San Lorenzo Tenochtitlán"
+      },
+      "culture": {
+        "en": "Olmecs",
+        "es": "Olmecas"
+      },
+      "pop": [
+        [
+          -1400,
+          1000
+        ],
+        [
+          -1150,
+          5000
+        ],
+        [
+          -1000,
+          1000
+        ]
+      ],
+      "text": {
+        "en": "The first great Olmec centre and one of the oldest in Mesoamerica, on a plateau above the Coatzacoalcos River; ten colossal stone heads of its rulers have been found there.",
+        "es": "El primer gran centro olmeca y uno de los más antiguos de Mesoamérica, en una meseta sobre el río Coatzacoalcos; allí se han hallado diez cabezas colosales de piedra de sus gobernantes."
+      },
+      "sights": [
+        {
+          "en": "Colossal heads",
+          "es": "Cabezas colosales",
+          "from": -1200,
+          "c": true
+        },
+        {
+          "en": "Red Palace",
+          "es": "Palacio Rojo",
+          "from": -1100,
+          "c": true
+        },
+        {
+          "en": "Basalt drains",
+          "es": "Drenajes de basalto",
+          "from": -1100,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": -1400,
+          "c": true,
+          "en": "An Olmec town grows on a plateau above the river floodplain",
+          "es": "Un pueblo olmeca crece en una meseta sobre la llanura del río"
+        },
+        {
+          "y": -1200,
+          "c": true,
+          "en": "Colossal heads of rulers are carved from basalt hauled from the Tuxtla Mountains",
+          "es": "Se esculpen cabezas colosales de gobernantes en basalto traído de la sierra de los Tuxtlas"
+        },
+        {
+          "y": -1000,
+          "c": true,
+          "en": "Monuments are defaced and buried; power moves to La Venta",
+          "es": "Los monumentos son mutilados y enterrados; el poder pasa a La Venta"
+        },
+        {
+          "y": 1945,
+          "en": "Matthew Stirling excavates the first heads found here",
+          "es": "Matthew Stirling excava las primeras cabezas halladas aquí"
+        }
+      ],
+      "sources": [
+        "Coe & Diehl 1980, In the Land of the Olmec",
+        "Cyphers 1997, Población, subsistencia y medio ambiente en San Lorenzo Tenochtitlán",
+        "Diehl 2004, The Olmecs: America's First Civilization"
+      ]
+    },
+    {
+      "id": "tres-zapotes",
+      "name": {
+        "en": "Tres Zapotes",
+        "es": "Tres Zapotes"
+      },
+      "at": [
+        -95.441,
+        18.468
+      ],
+      "from": -900,
+      "to": 300,
+      "c": true,
+      "today": "ruins",
+      "culture": {
+        "en": "Olmecs and Epi-Olmecs",
+        "es": "Olmecas y epiolmecas"
+      },
+      "pop": [
+        [
+          -900,
+          1000
+        ],
+        [
+          -400,
+          3000
+        ],
+        [
+          -50,
+          5000
+        ],
+        [
+          300,
+          1000
+        ]
+      ],
+      "text": {
+        "en": "Olmec and epi-Olmec centre at the foot of the Tuxtla Mountains that outlived La Venta; the first colossal head ever found was reported here in 1862, and its Stela C bears one of the oldest Long Count dates, 32 BC.",
+        "es": "Centro olmeca y epiolmeca al pie de la sierra de los Tuxtlas que sobrevivió a La Venta; aquí se dio a conocer en 1862 la primera cabeza colosal hallada, y su Estela C lleva una de las fechas de Cuenta Larga más antiguas, el 32 a. C."
+      },
+      "sights": [
+        {
+          "en": "Colossal head (Monument A)",
+          "es": "Cabeza colosal (Monumento A)",
+          "from": -800,
+          "c": true
+        },
+        {
+          "en": "Stela C",
+          "es": "Estela C",
+          "from": -32
+        }
+      ],
+      "events": [
+        {
+          "y": -900,
+          "c": true,
+          "en": "An Olmec town grows by the Papaloapan lowlands",
+          "es": "Un pueblo olmeca crece junto a las tierras bajas del Papaloapan"
+        },
+        {
+          "y": -400,
+          "c": true,
+          "en": "After La Venta's fall it becomes the main centre of the Gulf Coast",
+          "es": "Tras la caída de La Venta se convierte en el principal centro de la costa del Golfo"
+        },
+        {
+          "y": -32,
+          "en": "Stela C is carved with one of the earliest Long Count dates",
+          "es": "Se talla la Estela C con una de las fechas de Cuenta Larga más antiguas"
+        },
+        {
+          "y": 300,
+          "c": true,
+          "en": "The town declines and is left",
+          "es": "El pueblo decae y queda abandonado"
+        },
+        {
+          "y": 1862,
+          "en": "José Melgar reports a giant stone head here, the first Olmec head known",
+          "es": "José Melgar da a conocer aquí una cabeza gigante de piedra, la primera cabeza olmeca conocida"
+        }
+      ],
+      "sources": [
+        "Pool 2007, Olmec Archaeology and Early Mesoamerica",
+        "Diehl 2004, The Olmecs: America's First Civilization",
+        "Stirling 1943, Stone Monuments of Southern Mexico"
+      ]
+    },
+    {
+      "id": "el-mirador",
+      "name": {
+        "en": "El Mirador",
+        "es": "El Mirador"
+      },
+      "at": [
+        -89.9201,
+        17.755
+      ],
+      "from": -600,
+      "to": 150,
+      "c": true,
+      "today": "ruins",
+      "culture": {
+        "en": "Preclassic Maya",
+        "es": "Mayas del Preclásico"
+      },
+      "pop": [
+        [
+          -600,
+          2000
+        ],
+        [
+          -300,
+          20000
+        ],
+        [
+          -100,
+          50000
+        ],
+        [
+          150,
+          5000
+        ]
+      ],
+      "text": {
+        "en": "Giant city of the Preclassic Maya in the forests of northern Petén, at its height centuries before Tikal; its La Danta complex is among the largest pyramids ever built, and raised causeways joined it to its neighbours.",
+        "es": "Ciudad gigante de los mayas del Preclásico en las selvas del norte de Petén, en su apogeo siglos antes que Tikal; su complejo La Danta está entre las mayores pirámides jamás construidas, y calzadas elevadas la unían a sus vecinas."
+      },
+      "sights": [
+        {
+          "en": "La Danta",
+          "es": "La Danta",
+          "from": -300,
+          "c": true
+        },
+        {
+          "en": "El Tigre pyramid",
+          "es": "Pirámide El Tigre",
+          "from": -300,
+          "c": true
+        },
+        {
+          "en": "Causeways (sacbeob)",
+          "es": "Calzadas (sacbeob)",
+          "from": -300,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": -600,
+          "c": true,
+          "en": "A Maya town grows on a low rise among seasonal swamps",
+          "es": "Un pueblo maya crece en una loma entre pantanos estacionales"
+        },
+        {
+          "y": -300,
+          "c": true,
+          "en": "La Danta and El Tigre are built; causeways link it to Nakbé and other cities",
+          "es": "Se construyen La Danta y El Tigre; calzadas la unen a Nakbé y otras ciudades"
+        },
+        {
+          "y": 150,
+          "c": true,
+          "en": "The city is left, like other great Preclassic centres",
+          "es": "La ciudad queda abandonada, como otros grandes centros del Preclásico"
+        },
+        {
+          "y": 1962,
+          "en": "Ian Graham makes the first map of the ruins",
+          "es": "Ian Graham traza el primer plano de las ruinas"
+        }
+      ],
+      "sources": [
+        "Hansen 1990, Excavations in the Tigre Complex, El Mirador",
+        "Matheny 1986, Investigations at El Mirador, Petén, Guatemala",
+        "Coe & Houston 2015, The Maya"
+      ]
+    },
+    {
+      "id": "tikal",
+      "name": {
+        "en": "Tikal",
+        "es": "Tikal"
+      },
+      "names": [
+        {
+          "from": -600,
+          "to": 950,
+          "en": "Mutal",
+          "es": "Mutal"
+        }
+      ],
+      "at": [
+        -89.6236,
+        17.2221
+      ],
+      "from": -600,
+      "to": 950,
+      "c": true,
+      "today": "ruins",
+      "culture": {
+        "en": "Classic Maya",
+        "es": "Mayas del Clásico"
+      },
+      "pop": [
+        [
+          -600,
+          1000
+        ],
+        [
+          1,
+          10000
+        ],
+        [
+          500,
+          30000
+        ],
+        [
+          600,
+          25000
+        ],
+        [
+          750,
+          60000
+        ],
+        [
+          850,
+          20000
+        ],
+        [
+          950,
+          1000
+        ]
+      ],
+      "text": {
+        "en": "One of the greatest cities of the Classic Maya, capital of the kingdom of Mutal, whose steep temples rise above the rainforest of Petén; its long rivalry with Calakmul shaped Maya history.",
+        "es": "Una de las mayores ciudades de los mayas del Clásico, capital del reino de Mutal, cuyos empinados templos se alzan sobre la selva de Petén; su larga rivalidad con Calakmul marcó la historia maya."
+      },
+      "sights": [
+        {
+          "en": "Lost World pyramid",
+          "es": "Pirámide del Mundo Perdido",
+          "from": -500,
+          "c": true
+        },
+        {
+          "en": "North Acropolis",
+          "es": "Acrópolis Norte",
+          "from": -350,
+          "c": true
+        },
+        {
+          "en": "Temple II (Temple of the Masks)",
+          "es": "Templo II (Templo de las Máscaras)",
+          "from": 700,
+          "c": true
+        },
+        {
+          "en": "Temple I (Great Jaguar)",
+          "es": "Templo I (Gran Jaguar)",
+          "from": 740,
+          "c": true
+        },
+        {
+          "en": "Temple IV",
+          "es": "Templo IV",
+          "from": 741,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": -600,
+          "c": true,
+          "en": "A Maya village grows into a town on a ridge above the swamps",
+          "es": "Una aldea maya se convierte en pueblo sobre una loma entre pantanos"
+        },
+        {
+          "y": 378,
+          "en": "Siyaj K'ak', a warlord linked to Teotihuacan, arrives and a new dynasty takes power",
+          "es": "Llega Siyaj K'ak', caudillo ligado a Teotihuacán, y toma el poder una nueva dinastía"
+        },
+        {
+          "y": 562,
+          "en": "Defeated by Caracol, ally of Calakmul; no monuments are raised for over a century",
+          "es": "Derrotada por Caracol, aliada de Calakmul; durante más de un siglo no se erigen monumentos"
+        },
+        {
+          "y": 695,
+          "en": "King Jasaw Chan K'awiil I defeats Yich'aak K'ak' of Calakmul",
+          "es": "El rey Jasaw Chan K'awiil I derrota a Yich'aak K'ak' de Calakmul"
+        },
+        {
+          "y": 869,
+          "en": "The last dated monument is raised",
+          "es": "Se erige el último monumento fechado"
+        },
+        {
+          "y": 950,
+          "c": true,
+          "en": "The city is left to the forest",
+          "es": "La ciudad queda abandonada a la selva"
+        },
+        {
+          "y": 1848,
+          "en": "Modesto Méndez and Ambrosio Tut lead the first official visit to the ruins",
+          "es": "Modesto Méndez y Ambrosio Tut encabezan la primera visita oficial a las ruinas"
+        }
+      ],
+      "area": {
+        "ha": 1600,
+        "y": 750,
+        "c": true
+      },
+      "whs": 64,
+      "sources": [
+        "Martin & Grube 2008, Chronicle of the Maya Kings and Queens",
+        "Culbert & Rice 1990, Precolumbian Population History in the Maya Lowlands",
+        "Harrison 1999, The Lords of Tikal"
+      ]
+    },
+    {
+      "id": "calakmul",
+      "name": {
+        "en": "Calakmul",
+        "es": "Calakmul"
+      },
+      "at": [
+        -89.8106,
+        18.1053
+      ],
+      "from": -400,
+      "to": 950,
+      "c": true,
+      "today": "ruins",
+      "culture": {
+        "en": "Classic Maya",
+        "es": "Mayas del Clásico"
+      },
+      "pop": [
+        [
+          -400,
+          2000
+        ],
+        [
+          600,
+          30000
+        ],
+        [
+          700,
+          50000
+        ],
+        [
+          850,
+          15000
+        ],
+        [
+          950,
+          1000
+        ]
+      ],
+      "text": {
+        "en": "Seat of the Kaan or Snake kings, Tikal's great rival, who in the 7th century bound many Maya cities to them as allies and vassals; its Structure II is one of the largest Maya pyramids.",
+        "es": "Sede de los reyes Kaan o de la Serpiente, gran rival de Tikal, que en el siglo VII ataron a muchas ciudades mayas como aliadas y vasallas; su Estructura II es una de las mayores pirámides mayas."
+      },
+      "sights": [
+        {
+          "en": "Structure II",
+          "es": "Estructura II",
+          "from": -300,
+          "c": true
+        },
+        {
+          "en": "Chiik Nahb murals",
+          "es": "Murales de Chiik Nahb",
+          "from": 620,
+          "c": true
+        },
+        {
+          "en": "Structure I",
+          "es": "Estructura I",
+          "from": 700,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": -400,
+          "c": true,
+          "en": "A town grows; the first stage of Structure II is raised",
+          "es": "Crece un pueblo; se levanta la primera etapa de la Estructura II"
+        },
+        {
+          "y": 636,
+          "en": "Yuknoom the Great begins a 50-year reign; the Snake kingdom dominates the Maya lowlands",
+          "es": "Yuknoom el Grande inicia un reinado de 50 años; el reino de la Serpiente domina las tierras bajas mayas"
+        },
+        {
+          "y": 695,
+          "en": "King Yich'aak K'ak' is defeated by Tikal",
+          "es": "El rey Yich'aak K'ak' es derrotado por Tikal"
+        },
+        {
+          "y": 900,
+          "c": true,
+          "en": "The last monuments are raised and the city empties",
+          "es": "Se erigen los últimos monumentos y la ciudad se vacía"
+        },
+        {
+          "y": 1931,
+          "en": "The botanist Cyrus Lundell finds the ruins and names them",
+          "es": "El botánico Cyrus Lundell encuentra las ruinas y les da nombre"
+        }
+      ],
+      "whs": 1061,
+      "sources": [
+        "Martin & Grube 2008, Chronicle of the Maya Kings and Queens",
+        "Folan et al. 1995, Calakmul: New Data from an Ancient Maya Capital (Latin American Antiquity)"
+      ]
+    },
+    {
+      "id": "palenque",
+      "name": {
+        "en": "Palenque",
+        "es": "Palenque"
+      },
+      "names": [
+        {
+          "from": 400,
+          "to": 800,
+          "en": "Lakamha",
+          "es": "Lakamha"
+        }
+      ],
+      "at": [
+        -92.0464,
+        17.484
+      ],
+      "from": 400,
+      "to": 800,
+      "c": true,
+      "today": "ruins",
+      "culture": {
+        "en": "Classic Maya",
+        "es": "Mayas del Clásico"
+      },
+      "pop": [
+        [
+          400,
+          1000
+        ],
+        [
+          600,
+          4000
+        ],
+        [
+          720,
+          7000
+        ],
+        [
+          800,
+          2000
+        ]
+      ],
+      "text": {
+        "en": "Lakamha, capital of the Maya kingdom of Baakal at the foot of the Chiapas hills, famed for the elegance of its buildings and carvings and for the tomb of King Pakal, found deep inside a pyramid in 1952.",
+        "es": "Lakamha, capital del reino maya de Baakal al pie de las sierras de Chiapas, famosa por la elegancia de sus edificios y relieves y por la tumba del rey Pakal, hallada en el corazón de una pirámide en 1952."
+      },
+      "sights": [
+        {
+          "en": "The Palace",
+          "es": "El Palacio",
+          "from": 650,
+          "c": true
+        },
+        {
+          "en": "Temple of the Inscriptions",
+          "es": "Templo de las Inscripciones",
+          "from": 690,
+          "c": true
+        },
+        {
+          "en": "Cross Group",
+          "es": "Grupo de las Cruces",
+          "from": 692
+        }
+      ],
+      "events": [
+        {
+          "y": 431,
+          "en": "K'uk' Bahlam I founds the dynasty",
+          "es": "K'uk' Bahlam I funda la dinastía"
+        },
+        {
+          "y": 599,
+          "en": "Sacked by Calakmul, and again in 611",
+          "es": "Saqueada por Calakmul, y de nuevo en 611"
+        },
+        {
+          "y": 615,
+          "en": "K'inich Janaab Pakal is crowned at the age of 12",
+          "es": "K'inich Janaab Pakal es coronado a los 12 años"
+        },
+        {
+          "y": 683,
+          "en": "Pakal dies and is buried in the Temple of the Inscriptions",
+          "es": "Muere Pakal y es sepultado en el Templo de las Inscripciones"
+        },
+        {
+          "y": 692,
+          "en": "His son K'inich Kan Bahlam dedicates the Cross Group",
+          "es": "Su hijo K'inich Kan Bahlam consagra el Grupo de las Cruces"
+        },
+        {
+          "y": 799,
+          "en": "The last dated record; the city is soon left",
+          "es": "Último registro fechado; la ciudad queda pronto abandonada"
+        },
+        {
+          "y": 1952,
+          "en": "Alberto Ruz finds Pakal's tomb deep inside the pyramid",
+          "es": "Alberto Ruz descubre la tumba de Pakal en el interior de la pirámide"
+        }
+      ],
+      "whs": 411,
+      "sources": [
+        "Martin & Grube 2008, Chronicle of the Maya Kings and Queens",
+        "Stuart & Stuart 2008, Palenque: Eternal City of the Maya",
+        "Barnhart 2001, The Palenque Mapping Project"
+      ]
+    },
+    {
+      "id": "copan",
+      "name": {
+        "en": "Copán",
+        "es": "Copán"
+      },
+      "names": [
+        {
+          "from": 400,
+          "to": 1000,
+          "en": "Oxwitik",
+          "es": "Oxwitik"
+        }
+      ],
+      "at": [
+        -89.1416,
+        14.8378
+      ],
+      "from": 400,
+      "to": 1000,
+      "c": true,
+      "today": "ruins",
+      "todayName": {
+        "en": "Copán Ruinas",
+        "es": "Copán Ruinas"
+      },
+      "culture": {
+        "en": "Classic Maya",
+        "es": "Mayas del Clásico"
+      },
+      "pop": [
+        [
+          400,
+          3000
+        ],
+        [
+          600,
+          8000
+        ],
+        [
+          750,
+          20000
+        ],
+        [
+          850,
+          10000
+        ],
+        [
+          1000,
+          2000
+        ]
+      ],
+      "text": {
+        "en": "Oxwitik, the southernmost of the great Maya cities, in a fertile valley of western Honduras; famed for its finely carved stelae, its ball court and its Hieroglyphic Stairway, the longest Maya text.",
+        "es": "Oxwitik, la más meridional de las grandes ciudades mayas, en un fértil valle del occidente de Honduras; famosa por sus estelas finamente labradas, su juego de pelota y su Escalinata Jeroglífica, el texto maya más largo."
+      },
+      "sights": [
+        {
+          "en": "Rosalila temple",
+          "es": "Templo Rosalila",
+          "from": 571,
+          "c": true
+        },
+        {
+          "en": "Stelae of the Great Plaza",
+          "es": "Estelas de la Gran Plaza",
+          "from": 711,
+          "c": true
+        },
+        {
+          "en": "Ball court",
+          "es": "Juego de pelota",
+          "from": 738
+        },
+        {
+          "en": "Hieroglyphic Stairway",
+          "es": "Escalinata Jeroglífica",
+          "from": 755
+        },
+        {
+          "en": "Altar Q",
+          "es": "Altar Q",
+          "from": 776
+        }
+      ],
+      "events": [
+        {
+          "y": 426,
+          "en": "Yax K'uk' Mo' founds the dynasty that rules for four centuries",
+          "es": "Yax K'uk' Mo' funda la dinastía que gobernará cuatro siglos"
+        },
+        {
+          "y": 695,
+          "en": "Waxaklajuun Ubaah K'awiil ('18 Rabbit') becomes king",
+          "es": "Waxaklajuun Ubaah K'awiil ('18 Conejo') sube al trono"
+        },
+        {
+          "y": 738,
+          "en": "18 Rabbit is captured and beheaded by the king of Quiriguá",
+          "es": "18 Conejo es capturado y decapitado por el rey de Quiriguá"
+        },
+        {
+          "y": 755,
+          "en": "The Hieroglyphic Stairway is dedicated",
+          "es": "Se consagra la Escalinata Jeroglífica"
+        },
+        {
+          "y": 776,
+          "en": "Altar Q shows the sixteen kings of the dynasty",
+          "es": "El Altar Q muestra a los dieciséis reyes de la dinastía"
+        },
+        {
+          "y": 822,
+          "en": "The last known king takes the throne; the city slowly empties",
+          "es": "Sube al trono el último rey conocido; la ciudad se vacía poco a poco"
+        },
+        {
+          "y": 1839,
+          "en": "John Lloyd Stephens buys the ruins for 50 dollars",
+          "es": "John Lloyd Stephens compra las ruinas por 50 dólares"
+        }
+      ],
+      "whs": 129,
+      "sources": [
+        "Martin & Grube 2008, Chronicle of the Maya Kings and Queens",
+        "Webster, Freter & Gonlin 2000, Copán: The Rise and Fall of an Ancient Maya Kingdom",
+        "Fash 2001, Scribes, Warriors and Kings"
+      ]
+    },
+    {
+      "id": "caracol",
+      "name": {
+        "en": "Caracol",
+        "es": "Caracol"
+      },
+      "at": [
+        -89.1175,
+        16.7633
+      ],
+      "from": -300,
+      "to": 1050,
+      "c": true,
+      "today": "ruins",
+      "culture": {
+        "en": "Classic Maya",
+        "es": "Mayas del Clásico"
+      },
+      "pop": [
+        [
+          -300,
+          2000
+        ],
+        [
+          400,
+          20000
+        ],
+        [
+          650,
+          100000
+        ],
+        [
+          850,
+          50000
+        ],
+        [
+          1050,
+          2000
+        ]
+      ],
+      "text": {
+        "en": "Sprawling Maya city in the Maya Mountains of Belize that defeated Tikal in 562; by 650 perhaps 100,000 people lived among its terraced fields, joined to the centre by causeways.",
+        "es": "Extensa ciudad maya en las montañas Mayas de Belice que derrotó a Tikal en 562; hacia 650 quizá vivían 100 000 personas entre sus campos en terrazas, unidos al centro por calzadas."
+      },
+      "sights": [
+        {
+          "en": "Caana (Sky Place)",
+          "es": "Caana (Lugar del Cielo)",
+          "from": 650,
+          "c": true
+        },
+        {
+          "en": "Causeways",
+          "es": "Calzadas",
+          "from": 650,
+          "c": true
+        },
+        {
+          "en": "Altar 21",
+          "es": "Altar 21",
+          "from": 633,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": -300,
+          "c": true,
+          "en": "A Maya town grows on a ridge in the Vaca Plateau",
+          "es": "Un pueblo maya crece en una loma de la meseta de Vaca"
+        },
+        {
+          "y": 562,
+          "en": "King Yajaw Te' K'inich II defeats Tikal",
+          "es": "El rey Yajaw Te' K'inich II derrota a Tikal"
+        },
+        {
+          "y": 631,
+          "en": "King K'an II defeats Naranjo",
+          "es": "El rey K'an II derrota a Naranjo"
+        },
+        {
+          "y": 650,
+          "c": true,
+          "en": "Height of the city, with perhaps 100,000 people",
+          "es": "Apogeo de la ciudad, con quizá 100 000 habitantes"
+        },
+        {
+          "y": 1050,
+          "c": true,
+          "en": "The city is left",
+          "es": "La ciudad queda abandonada"
+        },
+        {
+          "y": 1937,
+          "en": "Rosa Mai, looking for timber, comes upon the ruins",
+          "es": "Rosa Mai, en busca de madera, da con las ruinas"
+        }
+      ],
+      "area": {
+        "ha": 17700,
+        "y": 650,
+        "c": true
+      },
+      "sources": [
+        "Chase & Chase 1994, Studies in the Archaeology of Caracol, Belize",
+        "Chase et al. 2011, Airborne LiDAR, Archaeology, and the Ancient Maya Landscape at Caracol (Journal of Archaeological Science)",
+        "Martin & Grube 2008, Chronicle of the Maya Kings and Queens"
+      ]
+    },
+    {
+      "id": "chichen-itza",
+      "name": {
+        "en": "Chichen Itza",
+        "es": "Chichén Itzá"
+      },
+      "at": [
+        -88.5686,
+        20.6831
+      ],
+      "from": 600,
+      "to": 1200,
+      "c": true,
+      "today": "ruins",
+      "culture": {
+        "en": "Maya (Itza)",
+        "es": "Mayas (itzaes)"
+      },
+      "pop": [
+        [
+          600,
+          2000
+        ],
+        [
+          800,
+          15000
+        ],
+        [
+          950,
+          35000
+        ],
+        [
+          1100,
+          15000
+        ],
+        [
+          1200,
+          2000
+        ]
+      ],
+      "text": {
+        "en": "Greatest city of northern Yucatán around AD 900–1100, built by a sacred cenote; its Pyramid of Kukulcán, giant ball court and warrior columns blend Maya and central Mexican traditions.",
+        "es": "La mayor ciudad del norte de Yucatán hacia 900–1100, junto a un cenote sagrado; su pirámide de Kukulcán, su enorme juego de pelota y sus columnas de guerreros mezclan tradiciones mayas y del centro de México."
+      },
+      "sights": [
+        {
+          "en": "El Caracol (observatory)",
+          "es": "El Caracol (observatorio)",
+          "from": 900,
+          "c": true
+        },
+        {
+          "en": "Great Ball Court",
+          "es": "Gran Juego de Pelota",
+          "from": 900,
+          "c": true
+        },
+        {
+          "en": "El Castillo (Pyramid of Kukulcán)",
+          "es": "El Castillo (Pirámide de Kukulcán)",
+          "from": 1000,
+          "c": true
+        },
+        {
+          "en": "Temple of the Warriors",
+          "es": "Templo de los Guerreros",
+          "from": 1000,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": 600,
+          "c": true,
+          "en": "A Maya town grows near two great cenotes",
+          "es": "Un pueblo maya crece junto a dos grandes cenotes"
+        },
+        {
+          "y": 900,
+          "c": true,
+          "en": "It becomes the leading power of northern Yucatán",
+          "es": "Se convierte en la principal potencia del norte de Yucatán"
+        },
+        {
+          "y": 1000,
+          "c": true,
+          "en": "El Castillo and the Temple of the Warriors are built",
+          "es": "Se construyen El Castillo y el Templo de los Guerreros"
+        },
+        {
+          "y": 1200,
+          "c": true,
+          "en": "Power passes to Mayapán; pilgrims still come to the Sacred Cenote",
+          "es": "El poder pasa a Mayapán; los peregrinos siguen acudiendo al Cenote Sagrado"
+        }
+      ],
+      "whs": 483,
+      "sources": [
+        "Coe & Houston 2015, The Maya",
+        "Kowalski & Kristan-Graham 2007, Twin Tollans: Chichén Itzá, Tula, and the Epiclassic to Early Postclassic Mesoamerican World",
+        "Sharer & Traxler 2006, The Ancient Maya"
+      ]
+    },
+    {
+      "id": "uxmal",
+      "name": {
+        "en": "Uxmal",
+        "es": "Uxmal"
+      },
+      "at": [
+        -89.7713,
+        20.3597
+      ],
+      "from": 600,
+      "to": 1000,
+      "c": true,
+      "today": "ruins",
+      "culture": {
+        "en": "Maya (Puuc)",
+        "es": "Mayas (Puuc)"
+      },
+      "pop": [
+        [
+          600,
+          2000
+        ],
+        [
+          900,
+          15000
+        ],
+        [
+          1000,
+          3000
+        ]
+      ],
+      "text": {
+        "en": "Finest city of the Puuc hills of Yucatán, at its height around AD 900 under Lord Chak; its long palaces with stone mosaic façades of rain-god masks are masterpieces of Maya architecture.",
+        "es": "La ciudad más refinada de la región Puuc de Yucatán, en su apogeo hacia el año 900 bajo el señor Chak; sus largos palacios con fachadas de mosaico de piedra y máscaras del dios de la lluvia son obras maestras mayas."
+      },
+      "sights": [
+        {
+          "en": "Pyramid of the Magician",
+          "es": "Pirámide del Adivino",
+          "from": 900,
+          "c": true
+        },
+        {
+          "en": "Nunnery Quadrangle",
+          "es": "Cuadrángulo de las Monjas",
+          "from": 900,
+          "c": true
+        },
+        {
+          "en": "Governor's Palace",
+          "es": "Palacio del Gobernador",
+          "from": 900,
+          "c": true
+        },
+        {
+          "en": "Ball court",
+          "es": "Juego de pelota",
+          "from": 901
+        }
+      ],
+      "events": [
+        {
+          "y": 600,
+          "c": true,
+          "en": "A Maya town grows in the Puuc hills",
+          "es": "Un pueblo maya crece en la sierrita Puuc"
+        },
+        {
+          "y": 900,
+          "c": true,
+          "en": "Lord Chak rules; Uxmal leads the Puuc region and builds its great palaces",
+          "es": "Gobierna el señor Chak; Uxmal encabeza la región Puuc y construye sus grandes palacios"
+        },
+        {
+          "y": 901,
+          "en": "The ball court rings are carved and dated",
+          "es": "Se labran y fechan los anillos del juego de pelota"
+        },
+        {
+          "y": 1000,
+          "c": true,
+          "en": "The city declines and is left",
+          "es": "La ciudad decae y queda abandonada"
+        }
+      ],
+      "whs": 791,
+      "sources": [
+        "Kowalski 1987, The House of the Governor: A Maya Palace at Uxmal",
+        "Dunning 1992, Lords of the Hills: Ancient Maya Settlement in the Puuc Region",
+        "Coe & Houston 2015, The Maya"
+      ]
+    },
+    {
+      "id": "mayapan",
+      "name": {
+        "en": "Mayapan",
+        "es": "Mayapán"
+      },
+      "at": [
+        -89.4606,
+        20.6297
+      ],
+      "from": 1150,
+      "to": 1450,
+      "c": true,
+      "today": "ruins",
+      "culture": {
+        "en": "Postclassic Maya",
+        "es": "Mayas del Posclásico"
+      },
+      "pop": [
+        [
+          1150,
+          2000
+        ],
+        [
+          1350,
+          17000
+        ],
+        [
+          1450,
+          2000
+        ]
+      ],
+      "text": {
+        "en": "Walled capital of a league that ruled northern Yucatán after Chichén Itzá, home to perhaps 15,000 people inside its 9 km wall; it fell in a revolt in the mid-1400s.",
+        "es": "Capital amurallada de una liga que gobernó el norte de Yucatán tras Chichén Itzá, con quizá 15 000 habitantes dentro de su muralla de 9 km; cayó en una revuelta a mediados del siglo XV."
+      },
+      "sights": [
+        {
+          "en": "Castillo of Kukulcán",
+          "es": "Castillo de Kukulcán",
+          "from": 1200,
+          "c": true
+        },
+        {
+          "en": "City wall",
+          "es": "Muralla",
+          "from": 1250,
+          "c": true
+        },
+        {
+          "en": "Round Temple",
+          "es": "Templo Redondo",
+          "from": 1250,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": 1150,
+          "c": true,
+          "en": "A new city rises as Chichén Itzá declines",
+          "es": "Surge una nueva ciudad mientras Chichén Itzá decae"
+        },
+        {
+          "y": 1250,
+          "c": true,
+          "en": "Under the Cocom lords it rules a league of the cities of northern Yucatán",
+          "es": "Bajo los señores cocom domina una liga de ciudades del norte de Yucatán"
+        },
+        {
+          "y": 1450,
+          "c": true,
+          "en": "A revolt led by the Xiu ends Cocom rule; the city is sacked and left",
+          "es": "Una revuelta encabezada por los xiu acaba con los cocom; la ciudad es saqueada y abandonada"
+        }
+      ],
+      "area": {
+        "ha": 420,
+        "y": 1350
+      },
+      "sources": [
+        "Masson & Peraza Lope 2014, Kukulcan's Realm: Urban Life at Ancient Mayapán",
+        "Pollock et al. 1962, Mayapan, Yucatan, Mexico"
+      ]
+    },
+    {
+      "id": "tulum",
+      "name": {
+        "en": "Tulum",
+        "es": "Tulum"
+      },
+      "names": [
+        {
+          "from": 1200,
+          "to": 1580,
+          "en": "Zama",
+          "es": "Zamá"
+        }
+      ],
+      "at": [
+        -87.429,
+        20.2148
+      ],
+      "from": 1200,
+      "to": 1580,
+      "c": true,
+      "today": "ruins",
+      "culture": {
+        "en": "Postclassic Maya",
+        "es": "Mayas del Posclásico"
+      },
+      "pop": [
+        [
+          1200,
+          300
+        ],
+        [
+          1450,
+          1500
+        ],
+        [
+          1580,
+          100
+        ]
+      ],
+      "text": {
+        "en": "Small walled Maya port on cliffs above the Caribbean, a stop on the coastal canoe trade; Spaniards sailing past in 1518 compared it to Seville. Its painted temples still stand above the beach.",
+        "es": "Pequeño puerto maya amurallado sobre los acantilados del Caribe, escala del comercio costero en canoa; los españoles que pasaron en 1518 lo compararon con Sevilla. Sus templos pintados siguen en pie sobre la playa."
+      },
+      "sights": [
+        {
+          "en": "City wall",
+          "es": "Muralla",
+          "from": 1200,
+          "c": true
+        },
+        {
+          "en": "El Castillo",
+          "es": "El Castillo",
+          "from": 1300,
+          "c": true
+        },
+        {
+          "en": "Temple of the Descending God",
+          "es": "Templo del Dios Descendente",
+          "from": 1300,
+          "c": true
+        },
+        {
+          "en": "Temple of the Frescoes",
+          "es": "Templo de los Frescos",
+          "from": 1400,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": 1200,
+          "c": true,
+          "en": "A walled port grows on the cliffs, a hub of the coastal sea trade",
+          "es": "Crece un puerto amurallado sobre los acantilados, nudo del comercio marítimo costero"
+        },
+        {
+          "y": 1518,
+          "en": "Juan de Grijalva's fleet sails past; his chaplain likens the town to Seville",
+          "es": "La flota de Juan de Grijalva pasa frente a la costa; su capellán compara el pueblo con Sevilla"
+        },
+        {
+          "y": 1580,
+          "c": true,
+          "en": "Emptied by disease after the Spanish conquest, the town is left",
+          "es": "Diezmado por las epidemias tras la conquista española, el pueblo queda abandonado"
+        }
+      ],
+      "sources": [
+        "Lothrop 1924, Tulum: An Archaeological Study of the East Coast of Yucatan",
+        "Coe & Houston 2015, The Maya"
+      ]
+    },
+    {
+      "id": "coba",
+      "name": {
+        "en": "Coba",
+        "es": "Cobá"
+      },
+      "at": [
+        -87.7347,
+        20.4947
+      ],
+      "from": 100,
+      "to": 1550,
+      "c": true,
+      "today": "ruins",
+      "culture": {
+        "en": "Maya",
+        "es": "Mayas"
+      },
+      "pop": [
+        [
+          100,
+          2000
+        ],
+        [
+          500,
+          20000
+        ],
+        [
+          800,
+          50000
+        ],
+        [
+          1100,
+          10000
+        ],
+        [
+          1550,
+          1000
+        ]
+      ],
+      "text": {
+        "en": "Great Maya city among lakes in north-eastern Yucatán, hub of dozens of white causeways (sacbeob), one running 100 km to Yaxuná; its Nohoch Mul pyramid rises 42 m above the forest.",
+        "es": "Gran ciudad maya entre lagunas del noreste de Yucatán, centro de decenas de calzadas blancas (sacbeob), una de ellas de 100 km hasta Yaxuná; su pirámide Nohoch Mul se alza 42 m sobre la selva."
+      },
+      "sights": [
+        {
+          "en": "La Iglesia pyramid",
+          "es": "Pirámide La Iglesia",
+          "from": 600,
+          "c": true
+        },
+        {
+          "en": "Stela 1",
+          "es": "Estela 1",
+          "from": 682,
+          "c": true
+        },
+        {
+          "en": "Nohoch Mul pyramid",
+          "es": "Pirámide Nohoch Mul",
+          "from": 700,
+          "c": true
+        },
+        {
+          "en": "Causeway to Yaxuná (Sacbé 1)",
+          "es": "Calzada a Yaxuná (Sacbé 1)",
+          "from": 700,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": 100,
+          "c": true,
+          "en": "A Maya town grows between the lakes",
+          "es": "Un pueblo maya crece entre las lagunas"
+        },
+        {
+          "y": 700,
+          "c": true,
+          "en": "A causeway 100 km long is built west to Yaxuná",
+          "es": "Se construye una calzada de 100 km hacia Yaxuná, al oeste"
+        },
+        {
+          "y": 800,
+          "c": true,
+          "en": "Height of the city, with perhaps 50,000 people",
+          "es": "Apogeo de la ciudad, con quizá 50 000 habitantes"
+        },
+        {
+          "y": 1000,
+          "c": true,
+          "en": "Declines as Chichén Itzá rises",
+          "es": "Decae mientras crece Chichén Itzá"
+        },
+        {
+          "y": 1550,
+          "c": true,
+          "en": "The last people leave after the Spanish conquest",
+          "es": "Los últimos habitantes se van tras la conquista española"
+        }
+      ],
+      "sources": [
+        "Folan, Kintz & Fletcher 1983, Coba: A Classic Maya Metropolis",
+        "Coe & Houston 2015, The Maya"
+      ]
+    },
+    {
+      "id": "dzibilchaltun",
+      "name": {
+        "en": "Dzibilchaltun",
+        "es": "Dzibilchaltún"
+      },
+      "at": [
+        -89.5968,
+        21.0906
+      ],
+      "from": -500,
+      "to": 1550,
+      "c": true,
+      "today": "ruins",
+      "culture": {
+        "en": "Maya",
+        "es": "Mayas"
+      },
+      "pop": [
+        [
+          -500,
+          1000
+        ],
+        [
+          300,
+          5000
+        ],
+        [
+          800,
+          25000
+        ],
+        [
+          1000,
+          5000
+        ],
+        [
+          1550,
+          1000
+        ]
+      ],
+      "text": {
+        "en": "Long-lived Maya city near today's Mérida, inhabited from about 500 BC until the Spanish came; at the equinoxes the rising sun shines straight through the doorways of its Temple of the Seven Dolls.",
+        "es": "Longeva ciudad maya cerca de la actual Mérida, habitada desde hacia el 500 a. C. hasta la llegada de los españoles; en los equinoccios el sol naciente atraviesa las puertas de su Templo de las Siete Muñecas."
+      },
+      "sights": [
+        {
+          "en": "Temple of the Seven Dolls",
+          "es": "Templo de las Siete Muñecas",
+          "from": 600,
+          "c": true
+        },
+        {
+          "en": "Spanish open chapel",
+          "es": "Capilla abierta española",
+          "from": 1590,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": -500,
+          "c": true,
+          "en": "A farming village by the Xlacah cenote grows into a town",
+          "es": "Una aldea agrícola junto al cenote Xlacah se convierte en pueblo"
+        },
+        {
+          "y": 800,
+          "c": true,
+          "en": "Height of the city, one of the largest of northern Yucatán",
+          "es": "Apogeo de la ciudad, una de las mayores del norte de Yucatán"
+        },
+        {
+          "y": 1000,
+          "c": true,
+          "en": "The city shrinks to a small town",
+          "es": "La ciudad se reduce a un pequeño pueblo"
+        },
+        {
+          "y": 1590,
+          "c": true,
+          "en": "Spanish friars build a chapel in its main plaza",
+          "es": "Frailes españoles construyen una capilla en su plaza principal"
+        }
+      ],
+      "sources": [
+        "Andrews IV & Andrews V 1980, Excavations at Dzibilchaltun, Yucatan, Mexico",
+        "Kurjack 1974, Prehistoric Lowland Maya Community and Social Organization"
+      ]
+    },
+    {
+      "id": "kaminaljuyu",
+      "name": {
+        "en": "Kaminaljuyu",
+        "es": "Kaminaljuyú"
+      },
+      "at": [
+        -90.548,
+        14.64
+      ],
+      "from": -800,
+      "to": 1200,
+      "c": true,
+      "today": "buried",
+      "todayName": {
+        "en": "Guatemala City",
+        "es": "Ciudad de Guatemala"
+      },
+      "culture": {
+        "en": "Highland Maya",
+        "es": "Mayas de las tierras altas"
+      },
+      "pop": [
+        [
+          -800,
+          2000
+        ],
+        [
+          -200,
+          10000
+        ],
+        [
+          500,
+          10000
+        ],
+        [
+          900,
+          3000
+        ],
+        [
+          1200,
+          500
+        ]
+      ],
+      "text": {
+        "en": "Leading city of the Maya highlands in the Preclassic, with irrigation canals and early carved inscriptions; later it built temples in the style of Teotihuacan. Most of its hundreds of mounds now lie under Guatemala City.",
+        "es": "Principal ciudad de las tierras altas mayas en el Preclásico, con canales de riego e inscripciones tempranas; después levantó templos al estilo de Teotihuacán. Casi todos sus cientos de montículos yacen hoy bajo la Ciudad de Guatemala."
+      },
+      "sights": [
+        {
+          "en": "Lake Miraflores canals",
+          "es": "Canales del lago Miraflores",
+          "from": -500,
+          "c": true
+        },
+        {
+          "en": "Mound E-III-3 tombs",
+          "es": "Tumbas del montículo E-III-3",
+          "from": -100,
+          "c": true
+        },
+        {
+          "en": "Teotihuacan-style temples",
+          "es": "Templos de estilo teotihuacano",
+          "from": 400,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": -800,
+          "c": true,
+          "en": "A town grows by a lake in the Valley of Guatemala",
+          "es": "Un pueblo crece junto a un lago en el valle de Guatemala"
+        },
+        {
+          "y": -400,
+          "c": true,
+          "en": "Leading city of the highlands, with canals, rich tombs and carved monuments",
+          "es": "Principal ciudad de las tierras altas, con canales, tumbas ricas y monumentos esculpidos"
+        },
+        {
+          "y": 400,
+          "c": true,
+          "en": "Temples in the style of Teotihuacan are built",
+          "es": "Se construyen templos al estilo de Teotihuacán"
+        },
+        {
+          "y": 1200,
+          "c": true,
+          "en": "The city is left",
+          "es": "La ciudad queda abandonada"
+        }
+      ],
+      "sources": [
+        "Kidder, Jennings & Shook 1946, Excavations at Kaminaljuyu, Guatemala",
+        "Sharer & Traxler 2006, The Ancient Maya"
+      ]
+    },
+    {
+      "id": "poverty-point",
+      "name": {
+        "en": "Poverty Point",
+        "es": "Poverty Point"
+      },
+      "at": [
+        -91.4076,
+        32.637
+      ],
+      "from": -1700,
+      "to": -1100,
+      "c": true,
+      "today": "ruins",
+      "culture": {
+        "en": "Poverty Point culture",
+        "es": "Cultura de Poverty Point"
+      },
+      "pop": [
+        [
+          -1700,
+          300
+        ],
+        [
+          -1400,
+          1000
+        ],
+        [
+          -1100,
+          200
+        ]
+      ],
+      "text": {
+        "en": "Huge earthworks raised by hunter-gatherers some 3,500 years ago in Louisiana: six concentric C-shaped ridges and great mounds, built without farming; stone and copper came from as far as the Great Lakes.",
+        "es": "Enormes obras de tierra levantadas por cazadores-recolectores hace unos 3500 años en Luisiana: seis terraplenes concéntricos en forma de C y grandes montículos, sin agricultura; la piedra y el cobre llegaban desde los Grandes Lagos."
+      },
+      "sights": [
+        {
+          "en": "Concentric ridges",
+          "es": "Terraplenes concéntricos",
+          "from": -1600,
+          "c": true
+        },
+        {
+          "en": "Mound A",
+          "es": "Montículo A",
+          "from": -1300,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": -1700,
+          "c": true,
+          "en": "Hunter-gatherers begin earthworks on a bluff above the Mississippi floodplain",
+          "es": "Cazadores-recolectores empiezan obras de tierra en un barranco sobre la llanura del Misisipi"
+        },
+        {
+          "y": -1300,
+          "c": true,
+          "en": "Mound A, one of the largest earthen mounds in North America, is raised in a few months",
+          "es": "Se levanta en pocos meses el Montículo A, uno de los mayores túmulos de tierra de Norteamérica"
+        },
+        {
+          "y": -1100,
+          "c": true,
+          "en": "The site is left",
+          "es": "El sitio queda abandonado"
+        },
+        {
+          "y": 1953,
+          "c": true,
+          "en": "Aerial photographs reveal the giant ridges to James Ford",
+          "es": "Unas fotografías aéreas revelan a James Ford los terraplenes gigantes"
+        }
+      ],
+      "whs": 1435,
+      "sources": [
+        "Gibson 2000, The Ancient Mounds of Poverty Point: Place of Rings",
+        "Ortmann & Kidder 2013, Building Mound A at Poverty Point (Geoarchaeology 28)"
+      ]
+    },
+    {
+      "id": "snaketown",
+      "name": {
+        "en": "Snaketown",
+        "es": "Snaketown"
+      },
+      "at": [
+        -111.92,
+        33.1831
+      ],
+      "from": 500,
+      "to": 1100,
+      "c": true,
+      "today": "ruins",
+      "culture": {
+        "en": "Hohokam",
+        "es": "Hohokam"
+      },
+      "pop": [
+        [
+          500,
+          200
+        ],
+        [
+          1000,
+          1000
+        ],
+        [
+          1100,
+          200
+        ]
+      ],
+      "text": {
+        "en": "Largest early village of the Hohokam, desert farmers of Arizona who dug long canals from the Gila River; its ball courts, copper bells and shell jewellery show ties with Mexico. The site has been reburied.",
+        "es": "La mayor aldea temprana de los hohokam, agricultores del desierto de Arizona que excavaron largos canales desde el río Gila; sus juegos de pelota, cascabeles de cobre y joyas de concha muestran lazos con México."
+      },
+      "sights": [
+        {
+          "en": "Irrigation canals",
+          "es": "Canales de riego",
+          "from": 500,
+          "c": true
+        },
+        {
+          "en": "Ball courts",
+          "es": "Juegos de pelota",
+          "from": 800,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": 500,
+          "c": true,
+          "en": "A village of pit houses grows on the Gila River, watered by canals",
+          "es": "Una aldea de casas semisubterráneas crece junto al río Gila, regada por canales"
+        },
+        {
+          "y": 800,
+          "c": true,
+          "en": "Ball courts are built; copper bells and macaws arrive from Mexico",
+          "es": "Se construyen juegos de pelota; llegan cascabeles de cobre y guacamayas de México"
+        },
+        {
+          "y": 1100,
+          "c": true,
+          "en": "The village is left",
+          "es": "La aldea queda abandonada"
+        },
+        {
+          "y": 1964,
+          "en": "Emil Haury excavates it a second time, then the site is covered over",
+          "es": "Emil Haury lo excava por segunda vez y después el sitio se vuelve a cubrir"
+        }
+      ],
+      "sources": [
+        "Haury 1976, The Hohokam: Desert Farmers and Craftsmen",
+        "Gladwin et al. 1937, Excavations at Snaketown: Material Culture"
+      ]
+    },
+    {
+      "id": "chaco-canyon",
+      "name": {
+        "en": "Chaco Canyon",
+        "es": "Cañón del Chaco"
+      },
+      "at": [
+        -107.9619,
+        36.0606
+      ],
+      "from": 850,
+      "to": 1200,
+      "c": true,
+      "today": "ruins",
+      "culture": {
+        "en": "Ancestral Puebloans",
+        "es": "Pueblos ancestrales"
+      },
+      "pop": [
+        [
+          850,
+          500
+        ],
+        [
+          1050,
+          2000
+        ],
+        [
+          1100,
+          3000
+        ],
+        [
+          1200,
+          300
+        ]
+      ],
+      "text": {
+        "en": "Ceremonial and trading heart of the Ancestral Puebloan world, in a dry canyon of New Mexico; its great houses, such as Pueblo Bonito with some 650 rooms, were the largest buildings in North America until the 1800s.",
+        "es": "Corazón ceremonial y comercial del mundo de los pueblos ancestrales, en un cañón árido de Nuevo México; sus grandes casas, como Pueblo Bonito con unas 650 habitaciones, fueron los mayores edificios de Norteamérica hasta el siglo XIX."
+      },
+      "sights": [
+        {
+          "en": "Pueblo Bonito",
+          "es": "Pueblo Bonito",
+          "from": 860,
+          "c": true
+        },
+        {
+          "en": "Chetro Ketl",
+          "es": "Chetro Ketl",
+          "from": 1020,
+          "c": true
+        },
+        {
+          "en": "Great North Road",
+          "es": "Gran Camino del Norte",
+          "from": 1050,
+          "c": true
+        },
+        {
+          "en": "Casa Rinconada (great kiva)",
+          "es": "Casa Rinconada (gran kiva)",
+          "from": 1100,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": 850,
+          "c": true,
+          "en": "Ancestral Puebloans begin the first great houses, among them Pueblo Bonito",
+          "es": "Los pueblos ancestrales empiezan las primeras grandes casas, entre ellas Pueblo Bonito"
+        },
+        {
+          "y": 1050,
+          "c": true,
+          "en": "Chaco becomes the centre of a web of roads and outlying great houses",
+          "es": "Chaco se convierte en el centro de una red de caminos y grandes casas lejanas"
+        },
+        {
+          "y": 1130,
+          "c": true,
+          "en": "A long drought begins; building soon stops",
+          "es": "Empieza una larga sequía; pronto cesan las obras"
+        },
+        {
+          "y": 1200,
+          "c": true,
+          "en": "The canyon is left",
+          "es": "El cañón queda abandonado"
+        },
+        {
+          "y": 1849,
+          "en": "A US Army expedition under James Simpson records the ruins",
+          "es": "Una expedición del ejército de Estados Unidos al mando de James Simpson registra las ruinas"
+        }
+      ],
+      "whs": 353,
+      "sources": [
+        "Lekson 2006, The Archaeology of Chaco Canyon: An Eleventh-Century Pueblo Regional Center",
+        "Vivian 1990, The Chacoan Prehistory of the San Juan Basin"
+      ]
+    },
+    {
+      "id": "mesa-verde",
+      "name": {
+        "en": "Mesa Verde",
+        "es": "Mesa Verde"
+      },
+      "at": [
+        -108.4733,
+        37.1678
+      ],
+      "from": 600,
+      "to": 1285,
+      "c": true,
+      "today": "ruins",
+      "culture": {
+        "en": "Ancestral Puebloans",
+        "es": "Pueblos ancestrales"
+      },
+      "pop": [
+        [
+          600,
+          500
+        ],
+        [
+          1100,
+          2500
+        ],
+        [
+          1250,
+          2500
+        ],
+        [
+          1285,
+          300
+        ]
+      ],
+      "text": {
+        "en": "Mesa in south-western Colorado where Ancestral Puebloans farmed for 700 years; in their last century they built villages such as Cliff Palace in the alcoves of the canyon walls, then left for the south.",
+        "es": "Meseta del suroeste de Colorado donde los pueblos ancestrales cultivaron durante 700 años; en su último siglo construyeron aldeas como Cliff Palace en los abrigos de las paredes de los cañones y luego partieron hacia el sur."
+      },
+      "sights": [
+        {
+          "en": "Cliff Palace",
+          "es": "Cliff Palace (Palacio del Acantilado)",
+          "from": 1200,
+          "c": true
+        },
+        {
+          "en": "Spruce Tree House",
+          "es": "Spruce Tree House",
+          "from": 1211,
+          "c": true
+        },
+        {
+          "en": "Balcony House",
+          "es": "Balcony House",
+          "from": 1250,
+          "c": true
+        },
+        {
+          "en": "Sun Temple",
+          "es": "Templo del Sol",
+          "from": 1250,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": 600,
+          "c": true,
+          "en": "Farmers build pit houses on the mesa top",
+          "es": "Agricultores construyen casas semisubterráneas en lo alto de la meseta"
+        },
+        {
+          "y": 1190,
+          "c": true,
+          "en": "People move into the alcoves of the canyon walls and build cliff dwellings",
+          "es": "La gente se traslada a los abrigos de los cañones y construye casas en los acantilados"
+        },
+        {
+          "y": 1276,
+          "en": "A great drought begins, lasting until 1299",
+          "es": "Comienza una gran sequía que dura hasta 1299"
+        },
+        {
+          "y": 1285,
+          "c": true,
+          "en": "The mesa is left; its people move south to the Rio Grande and the Hopi mesas",
+          "es": "La meseta queda abandonada; su gente se muda al sur, al río Grande y a las mesas hopi"
+        },
+        {
+          "y": 1888,
+          "en": "Ranchers Richard Wetherill and Charlie Mason come upon Cliff Palace",
+          "es": "Los rancheros Richard Wetherill y Charlie Mason descubren Cliff Palace"
+        }
+      ],
+      "whs": 27,
+      "sources": [
+        "Noble 2006, The Mesa Verde World",
+        "Varien & Wilshusen 2002, Seeking the Center Place: Archaeology and Ancient Communities in the Mesa Verde Region"
+      ]
+    },
+    {
+      "id": "cahokia",
+      "name": {
+        "en": "Cahokia",
+        "es": "Cahokia"
+      },
+      "at": [
+        -90.062,
+        38.6604
+      ],
+      "from": 900,
+      "to": 1350,
+      "c": true,
+      "today": "ruins",
+      "culture": {
+        "en": "Mississippian culture",
+        "es": "Cultura del Misisipi"
+      },
+      "pop": [
+        [
+          900,
+          1000
+        ],
+        [
+          1050,
+          10000
+        ],
+        [
+          1100,
+          15000
+        ],
+        [
+          1200,
+          8000
+        ],
+        [
+          1350,
+          500
+        ]
+      ],
+      "text": {
+        "en": "The largest city north of Mexico before Columbus, on the Mississippi floodplain across from today's St Louis; around 1100 its great plaza and over a hundred earthen mounds, crowned by Monks Mound, drew thousands.",
+        "es": "La mayor ciudad al norte de México antes de Colón, en la llanura del Misisipi frente a la actual San Luis; hacia 1100 su gran plaza y más de cien montículos de tierra, coronados por Monks Mound, atraían a miles de personas."
+      },
+      "sights": [
+        {
+          "en": "Monks Mound",
+          "es": "Monks Mound (Montículo de los Monjes)",
+          "from": 900,
+          "c": true
+        },
+        {
+          "en": "Grand Plaza",
+          "es": "Gran Plaza",
+          "from": 1050,
+          "c": true
+        },
+        {
+          "en": "Mound 72",
+          "es": "Montículo 72",
+          "from": 1050,
+          "c": true
+        },
+        {
+          "en": "Woodhenge (sun circles)",
+          "es": "Woodhenge (círculos solares)",
+          "from": 1100,
+          "c": true
+        },
+        {
+          "en": "Stockade",
+          "es": "Empalizada",
+          "from": 1175,
+          "to": 1300,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": 900,
+          "c": true,
+          "en": "A village grows on the floodplain; work on Monks Mound begins",
+          "es": "Una aldea crece en la llanura; comienzan las obras de Monks Mound"
+        },
+        {
+          "y": 1050,
+          "c": true,
+          "en": "The town is rebuilt as a planned city around a vast plaza",
+          "es": "El pueblo se reconstruye como ciudad planificada en torno a una enorme plaza"
+        },
+        {
+          "y": 1100,
+          "c": true,
+          "en": "Height of the city, with perhaps 10,000–15,000 people",
+          "es": "Apogeo de la ciudad, con quizá 10 000 a 15 000 habitantes"
+        },
+        {
+          "y": 1175,
+          "c": true,
+          "en": "A wooden stockade is built around the centre",
+          "es": "Se levanta una empalizada de madera alrededor del centro"
+        },
+        {
+          "y": 1350,
+          "c": true,
+          "en": "The city is left",
+          "es": "La ciudad queda abandonada"
+        },
+        {
+          "y": 1809,
+          "en": "Trappist monks settle by the great mound, which takes their name",
+          "es": "Monjes trapenses se instalan junto al gran montículo, que toma su nombre"
+        }
+      ],
+      "whs": 198,
+      "sources": [
+        "Pauketat 2009, Cahokia: Ancient America's Great City on the Mississippi",
+        "Pauketat & Lopinot 1997, Cahokian Population Dynamics",
+        "Milner 1998, The Cahokia Chiefdom"
+      ]
+    },
+    {
+      "id": "moundville",
+      "name": {
+        "en": "Moundville",
+        "es": "Moundville"
+      },
+      "at": [
+        -87.6304,
+        33.0067
+      ],
+      "from": 1120,
+      "to": 1450,
+      "c": true,
+      "today": "ruins",
+      "culture": {
+        "en": "Mississippian culture",
+        "es": "Cultura del Misisipi"
+      },
+      "pop": [
+        [
+          1120,
+          300
+        ],
+        [
+          1250,
+          1000
+        ],
+        [
+          1300,
+          1000
+        ],
+        [
+          1450,
+          100
+        ]
+      ],
+      "text": {
+        "en": "The second great Mississippian centre after Cahokia, on a bluff above the Black Warrior River in Alabama; some 29 earthen mounds ring its plaza, and it later became a burial ground for the region's elite.",
+        "es": "El segundo gran centro misisipiano después de Cahokia, sobre un barranco del río Black Warrior en Alabama; unos 29 montículos de tierra rodean su plaza, y más tarde fue el cementerio de la élite de la región."
+      },
+      "sights": [
+        {
+          "en": "Mound B",
+          "es": "Montículo B",
+          "from": 1200,
+          "c": true
+        },
+        {
+          "en": "Palisade",
+          "es": "Empalizada",
+          "from": 1200,
+          "to": 1300,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": 1120,
+          "c": true,
+          "en": "A farming village grows on the bluff",
+          "es": "Una aldea agrícola crece sobre el barranco"
+        },
+        {
+          "y": 1200,
+          "c": true,
+          "en": "Laid out as a walled town around a plaza ringed by mounds",
+          "es": "Se traza como pueblo amurallado en torno a una plaza rodeada de montículos"
+        },
+        {
+          "y": 1300,
+          "c": true,
+          "en": "Most people move out; the centre becomes a burial ground for chiefs",
+          "es": "La mayoría se marcha; el centro se convierte en cementerio de jefes"
+        },
+        {
+          "y": 1450,
+          "c": true,
+          "en": "The site is left",
+          "es": "El sitio queda abandonado"
+        }
+      ],
+      "sources": [
+        "Knight & Steponaitis 1998, Archaeology of the Moundville Chiefdom",
+        "Steponaitis 1983, Ceramics, Chronology, and Community Patterns"
+      ]
+    },
+    {
+      "id": "etowah",
+      "name": {
+        "en": "Etowah",
+        "es": "Etowah"
+      },
+      "at": [
+        -84.8072,
+        34.1258
+      ],
+      "from": 1000,
+      "to": 1550,
+      "c": true,
+      "today": "ruins",
+      "culture": {
+        "en": "Mississippian culture",
+        "es": "Cultura del Misisipi"
+      },
+      "pop": [
+        [
+          1000,
+          300
+        ],
+        [
+          1325,
+          3000
+        ],
+        [
+          1375,
+          500
+        ],
+        [
+          1550,
+          300
+        ]
+      ],
+      "text": {
+        "en": "Mississippian chiefdom capital on the Etowah River in Georgia, with Mound A rising 19 m; graves in Mound C held copper plates of winged dancers, famous works of Mississippian art.",
+        "es": "Capital de un cacicazgo misisipiano a orillas del río Etowah, en Georgia, con su Montículo A de 19 m; las tumbas del Montículo C guardaban placas de cobre con danzantes alados, obras célebres del arte misisipiano."
+      },
+      "sights": [
+        {
+          "en": "Mound A",
+          "es": "Montículo A",
+          "from": 1250,
+          "c": true
+        },
+        {
+          "en": "Mound C (burial mound)",
+          "es": "Montículo C (funerario)",
+          "from": 1250,
+          "c": true
+        },
+        {
+          "en": "Moat and palisade",
+          "es": "Foso y empalizada",
+          "from": 1250,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": 1000,
+          "c": true,
+          "en": "A town grows on the Etowah River",
+          "es": "Un pueblo crece junto al río Etowah"
+        },
+        {
+          "y": 1250,
+          "c": true,
+          "en": "Rebuilt as a chiefly capital with great mounds, a moat and a palisade",
+          "es": "Se reconstruye como capital de un cacicazgo con grandes montículos, foso y empalizada"
+        },
+        {
+          "y": 1375,
+          "c": true,
+          "en": "The capital is largely left",
+          "es": "La capital queda casi abandonada"
+        },
+        {
+          "y": 1540,
+          "c": true,
+          "en": "Hernando de Soto's army probably passes through",
+          "es": "El ejército de Hernando de Soto probablemente pasa por aquí"
+        }
+      ],
+      "sources": [
+        "King 2003, Etowah: The Political History of a Chiefdom Capital",
+        "Hudson 1997, Knights of Spain, Warriors of the Sun"
+      ]
+    },
+    {
+      "id": "lanse-aux-meadows",
+      "name": {
+        "en": "L'Anse aux Meadows",
+        "es": "L'Anse aux Meadows"
+      },
+      "at": [
+        -55.5355,
+        51.5955
+      ],
+      "from": 1000,
+      "to": 1025,
+      "c": true,
+      "today": "ruins",
+      "culture": {
+        "en": "Norse Greenlanders",
+        "es": "Nórdicos de Groenlandia"
+      },
+      "pop": [
+        [
+          1000,
+          80
+        ],
+        [
+          1025,
+          20
+        ]
+      ],
+      "text": {
+        "en": "Small Norse camp at the northern tip of Newfoundland, the only proven Viking site in the Americas, some 500 years before Columbus; a few dozen people mended ships and worked iron here for a few years.",
+        "es": "Pequeño campamento nórdico en el extremo norte de Terranova, el único sitio vikingo probado en América, unos 500 años antes de Colón; unas decenas de personas repararon barcos y trabajaron el hierro aquí durante pocos años."
+      },
+      "sights": [
+        {
+          "en": "Norse turf halls",
+          "es": "Salas nórdicas de turba",
+          "from": 1000,
+          "to": 1025,
+          "c": true
+        },
+        {
+          "en": "Smithy",
+          "es": "Herrería",
+          "from": 1000,
+          "to": 1025,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": 1000,
+          "c": true,
+          "en": "Norse from Greenland build turf halls by the shore",
+          "es": "Nórdicos de Groenlandia construyen salas de turba junto a la costa"
+        },
+        {
+          "y": 1021,
+          "en": "Wood is cut here with metal tools, a date fixed by a solar storm seen in tree rings",
+          "es": "Se corta madera con herramientas de metal, fecha fijada por una tormenta solar visible en los anillos"
+        },
+        {
+          "y": 1025,
+          "c": true,
+          "en": "The camp is left",
+          "es": "El campamento queda abandonado"
+        },
+        {
+          "y": 1960,
+          "en": "Helge Ingstad and Anne Stine Ingstad find the site",
+          "es": "Helge Ingstad y Anne Stine Ingstad descubren el sitio"
+        }
+      ],
+      "whs": 4,
+      "sources": [
+        "Wallace 2003, The Norse in Newfoundland: L'Anse aux Meadows and Vinland",
+        "Kuitems et al. 2022, Evidence for European presence in the Americas in AD 1021 (Nature 601)",
+        "Ingstad & Ingstad 2001, The Viking Discovery of America"
+      ]
+    },
+    {
+      "id": "caral",
+      "name": {
+        "en": "Caral",
+        "es": "Caral"
+      },
+      "at": [
+        -77.5203,
+        -10.8936
+      ],
+      "from": -2600,
+      "to": -1800,
+      "c": true,
+      "today": "ruins",
+      "culture": {
+        "en": "Caral (Norte Chico) civilisation",
+        "es": "Civilización Caral (Norte Chico)"
+      },
+      "pop": [
+        [
+          -2600,
+          1000
+        ],
+        [
+          -2200,
+          3000
+        ],
+        [
+          -1800,
+          300
+        ]
+      ],
+      "text": {
+        "en": "One of the oldest cities in the Americas, built in the Supe valley of Peru almost 5,000 years ago, as old as the pyramids of Egypt; six stone platform mounds and sunken circular plazas rise above the desert.",
+        "es": "Una de las ciudades más antiguas de América, construida en el valle de Supe, en Perú, hace casi 5000 años, tan antigua como las pirámides de Egipto; seis plataformas de piedra y plazas circulares hundidas se alzan sobre el desierto."
+      },
+      "sights": [
+        {
+          "en": "Great Pyramid",
+          "es": "Pirámide Mayor",
+          "from": -2600,
+          "c": true
+        },
+        {
+          "en": "Sunken circular plaza",
+          "es": "Plaza circular hundida",
+          "from": -2600,
+          "c": true
+        },
+        {
+          "en": "Temple of the Amphitheatre",
+          "es": "Templo del Anfiteatro",
+          "from": -2400,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": -2600,
+          "c": true,
+          "en": "A city of stone platforms and sunken plazas is built in the Supe valley",
+          "es": "Se construye en el valle de Supe una ciudad de plataformas de piedra y plazas hundidas"
+        },
+        {
+          "y": -1800,
+          "c": true,
+          "en": "The city is left",
+          "es": "La ciudad queda abandonada"
+        },
+        {
+          "y": 1994,
+          "en": "Ruth Shady begins the excavations",
+          "es": "Ruth Shady inicia las excavaciones"
+        },
+        {
+          "y": 2001,
+          "en": "Radiocarbon dates show it is about 4,600 years old",
+          "es": "Las dataciones por radiocarbono muestran que tiene unos 4600 años"
+        }
+      ],
+      "whs": 1269,
+      "sources": [
+        "Shady, Haas & Creamer 2001, Dating Caral, a Preceramic Site in the Supe Valley (Science 292)",
+        "Shady Solís 2006, America's First City? The Case of Late Archaic Caral",
+        "Moseley 2001, The Incas and Their Ancestors"
+      ]
+    },
+    {
+      "id": "chavin-de-huantar",
+      "name": {
+        "en": "Chavín de Huántar",
+        "es": "Chavín de Huántar"
+      },
+      "at": [
+        -77.1777,
+        -9.5928
+      ],
+      "from": -1200,
+      "to": -300,
+      "c": true,
+      "today": "ruins",
+      "culture": {
+        "en": "Chavín culture",
+        "es": "Cultura chavín"
+      },
+      "pop": [
+        [
+          -1200,
+          500
+        ],
+        [
+          -800,
+          1500
+        ],
+        [
+          -500,
+          3000
+        ],
+        [
+          -300,
+          500
+        ]
+      ],
+      "text": {
+        "en": "Temple centre high in the Andes whose cult and art spread across Peru; pilgrims entered dark stone galleries to face the Lanzón, a carved god, and a town of a few thousand grew around it.",
+        "es": "Centro ceremonial en lo alto de los Andes cuyo culto y arte se extendieron por el Perú; los peregrinos entraban en oscuras galerías de piedra para ver el Lanzón, un dios tallado, y a su alrededor creció un pueblo de unos miles de personas."
+      },
+      "sights": [
+        {
+          "en": "Old Temple and its galleries",
+          "es": "Templo Antiguo y sus galerías",
+          "from": -1000,
+          "c": true
+        },
+        {
+          "en": "The Lanzón",
+          "es": "El Lanzón",
+          "from": -1000,
+          "c": true
+        },
+        {
+          "en": "Circular Plaza",
+          "es": "Plaza Circular",
+          "from": -900,
+          "c": true
+        },
+        {
+          "en": "New Temple (El Castillo)",
+          "es": "Templo Nuevo (El Castillo)",
+          "from": -700,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": -1200,
+          "c": true,
+          "en": "A temple is founded where two rivers meet in the Conchucos valley",
+          "es": "Se funda un templo donde confluyen dos ríos en el callejón de Conchucos"
+        },
+        {
+          "y": -900,
+          "c": true,
+          "en": "Pilgrims come from coast and forest; the Chavín style spreads across Peru",
+          "es": "Llegan peregrinos de la costa y la selva; el estilo chavín se extiende por el Perú"
+        },
+        {
+          "y": -500,
+          "c": true,
+          "en": "A town of perhaps 2,000–3,000 people surrounds the temple",
+          "es": "Un pueblo de quizá 2000 a 3000 personas rodea el templo"
+        },
+        {
+          "y": -300,
+          "c": true,
+          "en": "The temple centre is left",
+          "es": "El centro ceremonial queda abandonado"
+        },
+        {
+          "y": 1919,
+          "en": "Julio C. Tello studies the site and makes it famous",
+          "es": "Julio C. Tello estudia el sitio y lo da a conocer"
+        },
+        {
+          "y": 1945,
+          "en": "A mudslide buries part of the ruins",
+          "es": "Un aluvión sepulta parte de las ruinas"
+        }
+      ],
+      "whs": 330,
+      "sources": [
+        "Burger 1992, Chavín and the Origins of Andean Civilization",
+        "Rick 2008, Context, Construction, and Ritual in the Development of Authority at Chavín de Huántar",
+        "Moseley 2001, The Incas and Their Ancestors"
+      ]
+    },
+    {
+      "id": "cahuachi",
+      "name": {
+        "en": "Cahuachi",
+        "es": "Cahuachi"
+      },
+      "at": [
+        -75.1167,
+        -14.8186
+      ],
+      "from": -100,
+      "to": 500,
+      "c": true,
+      "today": "ruins",
+      "culture": {
+        "en": "Nasca culture",
+        "es": "Cultura nasca"
+      },
+      "pop": [
+        [
+          -100,
+          200
+        ],
+        [
+          300,
+          1000
+        ],
+        [
+          500,
+          100
+        ]
+      ],
+      "text": {
+        "en": "Main ceremonial centre of the Nasca people of southern Peru, a complex of some 40 adobe mounds where pilgrims gathered for feasts; it stands close to the desert drawings known as the Nazca Lines.",
+        "es": "Principal centro ceremonial del pueblo nasca, en el sur del Perú, un conjunto de unos 40 montículos de adobe donde los peregrinos se reunían para sus fiestas; se encuentra cerca de los dibujos del desierto conocidos como líneas de Nazca."
+      },
+      "sights": [
+        {
+          "en": "Nazca Lines (nearby)",
+          "es": "Líneas de Nazca (cercanas)",
+          "from": -200,
+          "c": true
+        },
+        {
+          "en": "Great Temple",
+          "es": "Gran Templo",
+          "from": 1,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": -100,
+          "c": true,
+          "en": "Adobe mounds are built over a hill by the Nazca River",
+          "es": "Se construyen montículos de adobe sobre una loma junto al río Nazca"
+        },
+        {
+          "y": 300,
+          "c": true,
+          "en": "Pilgrims gather for feasts; lines and figures are drawn on the nearby desert",
+          "es": "Los peregrinos se reúnen en fiestas; en el desierto cercano se trazan líneas y figuras"
+        },
+        {
+          "y": 500,
+          "c": true,
+          "en": "The centre is left",
+          "es": "El centro queda abandonado"
+        },
+        {
+          "y": 1984,
+          "en": "Giuseppe Orefici begins decades of excavation",
+          "es": "Giuseppe Orefici inicia décadas de excavaciones"
+        }
+      ],
+      "sources": [
+        "Silverman 1993, Cahuachi in the Ancient Nasca World",
+        "Orefici & Drusini 2003, Nasca: hipótesis y evidencias de su desarrollo cultural"
+      ]
+    },
+    {
+      "id": "moche",
+      "name": {
+        "en": "Moche",
+        "es": "Moche"
+      },
+      "at": [
+        -78.996,
+        -8.134
+      ],
+      "from": 100,
+      "to": 850,
+      "c": true,
+      "today": "ruins",
+      "todayName": {
+        "en": "Huacas de Moche",
+        "es": "Huacas de Moche"
+      },
+      "culture": {
+        "en": "Moche culture",
+        "es": "Cultura moche"
+      },
+      "pop": [
+        [
+          100,
+          2000
+        ],
+        [
+          450,
+          10000
+        ],
+        [
+          700,
+          8000
+        ],
+        [
+          850,
+          1000
+        ]
+      ],
+      "text": {
+        "en": "Capital of the southern Moche, master potters and goldsmiths of Peru's north coast; between its two great adobe pyramids, the Huaca del Sol and the Huaca de la Luna, lay a town of houses and workshops.",
+        "es": "Capital de los moches del sur, maestros alfareros y orfebres de la costa norte del Perú; entre sus dos grandes pirámides de adobe, la Huaca del Sol y la Huaca de la Luna, se extendía un pueblo de casas y talleres."
+      },
+      "sights": [
+        {
+          "en": "Huaca de la Luna (Temple of the Moon)",
+          "es": "Huaca de la Luna",
+          "from": 200,
+          "c": true
+        },
+        {
+          "en": "Huaca del Sol (Temple of the Sun)",
+          "es": "Huaca del Sol",
+          "from": 300,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": 100,
+          "c": true,
+          "en": "The Moche build a temple at the foot of Cerro Blanco",
+          "es": "Los moches levantan un templo al pie del cerro Blanco"
+        },
+        {
+          "y": 450,
+          "c": true,
+          "en": "Capital of the southern Moche, with painted temples and a busy town",
+          "es": "Capital de los moches del sur, con templos pintados y un pueblo activo"
+        },
+        {
+          "y": 850,
+          "c": true,
+          "en": "The site is left",
+          "es": "El sitio queda abandonado"
+        },
+        {
+          "y": 1602,
+          "en": "Spaniards divert the river to wash away part of the Huaca del Sol in search of gold",
+          "es": "Los españoles desvían el río para deslavar parte de la Huaca del Sol en busca de oro"
+        }
+      ],
+      "sources": [
+        "Uceda & Morales 2010, Moche: pasado y presente",
+        "Chapdelaine 2011, Recent Advances in Moche Archaeology (Journal of Archaeological Research)",
+        "Bawden 1996, The Moche"
+      ]
+    },
+    {
+      "id": "tiwanaku",
+      "name": {
+        "en": "Tiwanaku",
+        "es": "Tiwanaku"
+      },
+      "at": [
+        -68.6733,
+        -16.5547
+      ],
+      "from": 100,
+      "to": 1100,
+      "c": true,
+      "today": "ruins",
+      "culture": {
+        "en": "Tiwanaku culture",
+        "es": "Cultura tiahuanaco"
+      },
+      "pop": [
+        [
+          100,
+          2000
+        ],
+        [
+          500,
+          10000
+        ],
+        [
+          800,
+          20000
+        ],
+        [
+          1000,
+          15000
+        ],
+        [
+          1100,
+          1000
+        ]
+      ],
+      "text": {
+        "en": "Capital of an Andean state near Lake Titicaca, some 3,850 m up, fed by raised fields along the lake; its platforms, sunken courts and Gateway of the Sun were famed for their finely cut stone.",
+        "es": "Capital de un Estado andino cerca del lago Titicaca, a unos 3850 m de altura, alimentada por campos elevados junto al lago; sus plataformas, patios hundidos y la Puerta del Sol fueron célebres por su piedra finamente tallada."
+      },
+      "sights": [
+        {
+          "en": "Semi-subterranean Temple",
+          "es": "Templete semisubterráneo",
+          "from": 100,
+          "c": true
+        },
+        {
+          "en": "Kalasasaya",
+          "es": "Kalasasaya",
+          "from": 300,
+          "c": true
+        },
+        {
+          "en": "Akapana",
+          "es": "Akapana",
+          "from": 600,
+          "c": true
+        },
+        {
+          "en": "Puma Punku",
+          "es": "Puma Punku",
+          "from": 600,
+          "c": true
+        },
+        {
+          "en": "Gateway of the Sun",
+          "es": "Puerta del Sol",
+          "from": 600,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": 100,
+          "c": true,
+          "en": "A town grows near the southern shore of Lake Titicaca",
+          "es": "Un pueblo crece cerca de la orilla sur del lago Titicaca"
+        },
+        {
+          "y": 500,
+          "c": true,
+          "en": "Capital of a state whose influence reaches Chile, Peru and the Bolivian valleys",
+          "es": "Capital de un Estado cuya influencia llega a Chile, Perú y los valles de Bolivia"
+        },
+        {
+          "y": 600,
+          "c": true,
+          "en": "The Akapana and Puma Punku are built",
+          "es": "Se construyen la Akapana y Puma Punku"
+        },
+        {
+          "y": 1100,
+          "c": true,
+          "en": "Amid a long drought the city is left",
+          "es": "En medio de una larga sequía la ciudad queda abandonada"
+        },
+        {
+          "y": 1549,
+          "en": "Pedro Cieza de León describes the ruins with awe",
+          "es": "Pedro Cieza de León describe las ruinas con asombro"
+        }
+      ],
+      "area": {
+        "ha": 600,
+        "y": 800,
+        "c": true
+      },
+      "whs": 567,
+      "sources": [
+        "Kolata 1993, The Tiwanaku: Portrait of an Andean Civilization",
+        "Janusek 2008, Ancient Tiwanaku",
+        "Moseley 2001, The Incas and Their Ancestors"
+      ]
+    },
+    {
+      "id": "wari",
+      "name": {
+        "en": "Wari",
+        "es": "Huari"
+      },
+      "at": [
+        -74.199,
+        -13.0606
+      ],
+      "from": 500,
+      "to": 1000,
+      "c": true,
+      "today": "ruins",
+      "culture": {
+        "en": "Wari culture",
+        "es": "Cultura wari"
+      },
+      "pop": [
+        [
+          500,
+          5000
+        ],
+        [
+          700,
+          30000
+        ],
+        [
+          800,
+          30000
+        ],
+        [
+          1000,
+          2000
+        ]
+      ],
+      "text": {
+        "en": "Capital of the Wari, the first great empire of the Andes, in the Ayacucho valley; its walled compounds sprawled over some 15 km², and its provincial centres and roads foreshadowed those of the Incas.",
+        "es": "Capital de los wari, el primer gran imperio de los Andes, en el valle de Ayacucho; sus recintos amurallados se extendían por unos 15 km², y sus centros provinciales y caminos anticiparon los de los incas."
+      },
+      "sights": [
+        {
+          "en": "Cheqo Wasi",
+          "es": "Cheqo Wasi",
+          "from": 600,
+          "c": true
+        },
+        {
+          "en": "Moraduchayuq",
+          "es": "Moraduchayuq",
+          "from": 600,
+          "c": true
+        },
+        {
+          "en": "Vegachayuq Moqo (D-shaped temple)",
+          "es": "Vegachayuq Moqo (templo en D)",
+          "from": 600,
+          "c": true
+        },
+        {
+          "en": "Monqachayuq royal tomb",
+          "es": "Tumba real de Monqachayuq",
+          "from": 700,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": 500,
+          "c": true,
+          "en": "A town grows on a plateau near today's Ayacucho",
+          "es": "Un pueblo crece en una meseta cerca de la actual Ayacucho"
+        },
+        {
+          "y": 600,
+          "c": true,
+          "en": "Capital of an empire with outposts such as Pikillacta near Cusco",
+          "es": "Capital de un imperio con enclaves como Pikillacta, cerca del Cusco"
+        },
+        {
+          "y": 1000,
+          "c": true,
+          "en": "The empire breaks up and the city is left",
+          "es": "El imperio se desintegra y la ciudad queda abandonada"
+        }
+      ],
+      "sources": [
+        "Isbell & McEwan 1991, Huari Administrative Structure",
+        "Schreiber 1992, Wari Imperialism in Middle Horizon Peru",
+        "Moseley 2001, The Incas and Their Ancestors"
+      ]
+    },
+    {
+      "id": "pachacamac",
+      "name": {
+        "en": "Pachacamac",
+        "es": "Pachacámac"
+      },
+      "at": [
+        -76.9,
+        -12.257
+      ],
+      "from": 200,
+      "to": 1540,
+      "c": true,
+      "today": "ruins",
+      "culture": {
+        "en": "Lima, Ychsma and Inca",
+        "es": "Lima, ychsma e inca"
+      },
+      "pop": [
+        [
+          200,
+          1000
+        ],
+        [
+          800,
+          3000
+        ],
+        [
+          1500,
+          5000
+        ],
+        [
+          1540,
+          500
+        ]
+      ],
+      "text": {
+        "en": "Great oracle and pilgrimage centre on the coast south of Lima for over a thousand years; the Incas kept its creator god's shrine and built a Temple of the Sun beside it. Hernando Pizarro looted it in 1533.",
+        "es": "Gran oráculo y centro de peregrinación en la costa al sur de Lima durante más de mil años; los incas respetaron el santuario de su dios creador y levantaron a su lado un Templo del Sol. Hernando Pizarro lo saqueó en 1533."
+      },
+      "sights": [
+        {
+          "en": "Old Temple",
+          "es": "Templo Viejo",
+          "from": 200,
+          "c": true
+        },
+        {
+          "en": "Painted Temple",
+          "es": "Templo Pintado",
+          "from": 800,
+          "c": true
+        },
+        {
+          "en": "Temple of the Sun",
+          "es": "Templo del Sol",
+          "from": 1470,
+          "c": true
+        },
+        {
+          "en": "Acllawasi (House of the Chosen Women)",
+          "es": "Acllahuasi (Casa de las Escogidas)",
+          "from": 1470,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": 200,
+          "c": true,
+          "en": "A shrine of the Lima culture is built near the mouth of the Lurín River",
+          "es": "Se construye un santuario de la cultura Lima cerca de la desembocadura del río Lurín"
+        },
+        {
+          "y": 800,
+          "c": true,
+          "en": "Its oracle draws pilgrims from across the Andes",
+          "es": "Su oráculo atrae peregrinos de todos los Andes"
+        },
+        {
+          "y": 1470,
+          "c": true,
+          "en": "The Incas take it and build a Temple of the Sun beside the old shrine",
+          "es": "Los incas lo toman y levantan un Templo del Sol junto al antiguo santuario"
+        },
+        {
+          "y": 1533,
+          "en": "Hernando Pizarro loots the shrine for Atahualpa's ransom",
+          "es": "Hernando Pizarro saquea el santuario para el rescate de Atahualpa"
+        }
+      ],
+      "sources": [
+        "Uhle 1903, Pachacamac",
+        "Shimada 1991, Pachacamac Archaeology: Retrospect and Prospect",
+        "Moseley 2001, The Incas and Their Ancestors"
+      ]
+    },
+    {
+      "id": "chan-chan",
+      "name": {
+        "en": "Chan Chan",
+        "es": "Chan Chan"
+      },
+      "at": [
+        -79.075,
+        -8.1106
+      ],
+      "from": 850,
+      "to": 1550,
+      "c": true,
+      "today": "ruins",
+      "culture": {
+        "en": "Chimú",
+        "es": "Chimú"
+      },
+      "pop": [
+        [
+          900,
+          5000
+        ],
+        [
+          1200,
+          20000
+        ],
+        [
+          1460,
+          30000
+        ],
+        [
+          1500,
+          10000
+        ],
+        [
+          1550,
+          1000
+        ]
+      ],
+      "text": {
+        "en": "Capital of the Chimú kingdom of Chimor on the north coast of Peru, the largest adobe city in the Americas; its walled royal compounds were covered in friezes of fish, birds and waves.",
+        "es": "Capital del reino chimú de Chimor en la costa norte del Perú, la mayor ciudad de adobe de América; sus recintos reales amurallados estaban cubiertos de frisos de peces, aves y olas."
+      },
+      "sights": [
+        {
+          "en": "Huaca Arco Iris",
+          "es": "Huaca Arco Iris",
+          "from": 1100,
+          "c": true
+        },
+        {
+          "en": "Tschudi (Nik An) palace",
+          "es": "Palacio Tschudi (Nik An)",
+          "from": 1300,
+          "c": true
+        },
+        {
+          "en": "Rivero palace",
+          "es": "Palacio Rivero",
+          "from": 1450,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": 850,
+          "c": true,
+          "en": "The Chimú found their capital near the mouth of the Moche River",
+          "es": "Los chimú fundan su capital cerca de la desembocadura del río Moche"
+        },
+        {
+          "y": 1300,
+          "c": true,
+          "en": "Chimor expands along the coast; each king builds his own walled palace",
+          "es": "Chimor se expande por la costa; cada rey construye su propio palacio amurallado"
+        },
+        {
+          "y": 1470,
+          "c": true,
+          "en": "The Incas conquer Chimor and take its king and craftsmen to Cusco",
+          "es": "Los incas conquistan Chimor y se llevan al Cusco a su rey y a sus artesanos"
+        },
+        {
+          "y": 1534,
+          "en": "The Spaniards found Trujillo nearby and loot the royal tombs",
+          "es": "Los españoles fundan Trujillo cerca y saquean las tumbas reales"
+        }
+      ],
+      "area": {
+        "ha": 2000,
+        "y": 1450,
+        "c": true
+      },
+      "whs": 366,
+      "sources": [
+        "Moseley & Day 1982, Chan Chan: Andean Desert City",
+        "Moseley & Cordy-Collins 1990, The Northern Dynasties: Kingship and Statecraft in Chimor",
+        "Moseley 2001, The Incas and Their Ancestors"
+      ]
+    },
+    {
+      "id": "cusco",
+      "name": {
+        "en": "Cusco",
+        "es": "Cusco"
+      },
+      "names": [
+        {
+          "from": 1200,
+          "to": 1533,
+          "en": "Qosqo",
+          "es": "Qosqo"
+        },
+        {
+          "from": 1534,
+          "to": 1975,
+          "en": "Cuzco",
+          "es": "Cuzco"
+        },
+        {
+          "from": 1976,
+          "en": "Cusco",
+          "es": "Cusco"
+        }
+      ],
+      "at": [
+        -71.9781,
+        -13.5164
+      ],
+      "from": 1200,
+      "to": null,
+      "c": true,
+      "today": "city",
+      "culture": {
+        "en": "Inca",
+        "es": "Incas"
+      },
+      "pop": [
+        [
+          1200,
+          2000
+        ],
+        [
+          1440,
+          20000
+        ],
+        [
+          1530,
+          100000
+        ],
+        [
+          1600,
+          20000
+        ],
+        [
+          1876,
+          18000
+        ],
+        [
+          1940,
+          41000
+        ],
+        [
+          2017,
+          430000
+        ]
+      ],
+      "text": {
+        "en": "Capital of the Inca empire, Tawantinsuyu, high in the Andes; its temples and palaces were built of finely fitted stone, and after the Spanish conquest churches rose on their walls, as at the Coricancha.",
+        "es": "Capital del imperio inca, el Tahuantinsuyo, en lo alto de los Andes; sus templos y palacios se construyeron con piedras perfectamente ensambladas, y tras la conquista española se alzaron iglesias sobre sus muros, como en el Coricancha."
+      },
+      "sights": [
+        {
+          "en": "Coricancha (Temple of the Sun)",
+          "es": "Coricancha (Templo del Sol)",
+          "from": 1440,
+          "c": true
+        },
+        {
+          "en": "Sacsayhuamán",
+          "es": "Sacsayhuamán",
+          "from": 1450,
+          "c": true
+        },
+        {
+          "en": "Twelve-angled stone (Hatun Rumiyoc)",
+          "es": "Piedra de los doce ángulos (Hatun Rumiyoc)",
+          "from": 1450,
+          "c": true
+        },
+        {
+          "en": "Cathedral",
+          "es": "Catedral",
+          "from": 1560,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": 1200,
+          "c": true,
+          "en": "The Inca settle in the Cusco valley",
+          "es": "Los incas se asientan en el valle del Cusco"
+        },
+        {
+          "y": 1438,
+          "c": true,
+          "en": "Pachacuti defeats the Chancas and rebuilds Cusco as the capital of an empire",
+          "es": "Pachacútec vence a los chancas y reconstruye el Cusco como capital de un imperio"
+        },
+        {
+          "y": 1533,
+          "en": "Francisco Pizarro's Spaniards enter the city",
+          "es": "Los españoles de Francisco Pizarro entran en la ciudad"
+        },
+        {
+          "y": 1534,
+          "en": "Refounded as a Spanish city; churches rise on Inca walls",
+          "es": "Refundada como ciudad española; se alzan iglesias sobre los muros incas"
+        },
+        {
+          "y": 1536,
+          "en": "Manco Inca besieges the Spaniards in Cusco for months",
+          "es": "Manco Inca asedia durante meses a los españoles en el Cusco"
+        },
+        {
+          "y": 1650,
+          "en": "An earthquake destroys much of the city",
+          "es": "Un terremoto destruye gran parte de la ciudad"
+        },
+        {
+          "y": 1950,
+          "en": "Another earthquake lays bare the Inca walls of the Coricancha",
+          "es": "Otro terremoto deja al descubierto los muros incas del Coricancha"
+        },
+        {
+          "y": 1976,
+          "en": "The city adopts the spelling Cusco, nearer the Quechua Qosqo, for the Spanish Cuzco",
+          "es": "La ciudad adopta la grafía Cusco, más cercana al quechua Qosqo, en lugar del español Cuzco"
+        }
+      ],
+      "whs": 273,
+      "sources": [
+        "D'Altroy 2014, The Incas",
+        "Bauer 2004, Ancient Cuzco: Heartland of the Inca",
+        "Hemming 1970, The Conquest of the Incas"
+      ]
+    },
+    {
+      "id": "machu-picchu",
+      "name": {
+        "en": "Machu Picchu",
+        "es": "Machu Picchu"
+      },
+      "at": [
+        -72.545,
+        -13.1631
+      ],
+      "from": 1420,
+      "to": 1550,
+      "c": true,
+      "today": "ruins",
+      "culture": {
+        "en": "Inca",
+        "es": "Incas"
+      },
+      "pop": [
+        [
+          1420,
+          200
+        ],
+        [
+          1470,
+          750
+        ],
+        [
+          1530,
+          500
+        ],
+        [
+          1550,
+          50
+        ]
+      ],
+      "text": {
+        "en": "Royal estate of the Inca emperor Pachacuti on a ridge above the Urubamba gorge, built of finely fitted granite; left after the Spanish conquest, it was made famous worldwide by Hiram Bingham in 1911.",
+        "es": "Hacienda real del inca Pachacútec sobre una cresta encima del cañón del Urubamba, construida con granito perfectamente ensamblado; abandonada tras la conquista española, Hiram Bingham la dio a conocer al mundo en 1911."
+      },
+      "sights": [
+        {
+          "en": "Agricultural terraces",
+          "es": "Andenes agrícolas",
+          "from": 1450,
+          "c": true
+        },
+        {
+          "en": "Temple of the Sun (the Torreón) and Royal Tomb",
+          "es": "Templo del Sol (el Torreón) y Tumba Real",
+          "from": 1450,
+          "c": true
+        },
+        {
+          "en": "Royal Residence",
+          "es": "Residencia Real",
+          "from": 1450,
+          "c": true
+        },
+        {
+          "en": "Main Temple",
+          "es": "Templo Principal",
+          "from": 1450,
+          "c": true
+        },
+        {
+          "en": "Temple of the Three Windows",
+          "es": "Templo de las Tres Ventanas",
+          "from": 1450,
+          "c": true
+        },
+        {
+          "en": "Intihuatana stone",
+          "es": "Piedra Intihuatana",
+          "from": 1450,
+          "c": true
+        },
+        {
+          "en": "Temple of the Condor",
+          "es": "Templo del Cóndor",
+          "from": 1450,
+          "c": true
+        },
+        {
+          "en": "Sun Gate (Inti Punku)",
+          "es": "Puerta del Sol (Inti Punku)",
+          "from": 1450,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": 1420,
+          "c": true,
+          "en": "Building begins on a royal estate, probably for Pachacuti",
+          "es": "Comienza la construcción de una hacienda real, probablemente para Pachacútec"
+        },
+        {
+          "y": 1550,
+          "c": true,
+          "en": "The estate is left; the Spaniards never record it",
+          "es": "La hacienda queda abandonada; los españoles nunca la registran"
+        },
+        {
+          "y": 1911,
+          "en": "Guided by local farmers, Hiram Bingham reaches the ruins",
+          "es": "Guiado por campesinos de la zona, Hiram Bingham llega a las ruinas"
+        }
+      ],
+      "whs": 274,
+      "sources": [
+        "Burger & Salazar 2004, Machu Picchu: Unveiling the Mystery of the Incas",
+        "Burger et al. 2021, New AMS dates for Machu Picchu (Antiquity 95)",
+        "Reinhard 2007, Machu Picchu: Exploring an Ancient Sacred Center"
+      ]
+    },
+    {
+      "id": "ollantaytambo",
+      "name": {
+        "en": "Ollantaytambo",
+        "es": "Ollantaytambo"
+      },
+      "at": [
+        -72.2636,
+        -13.2583
+      ],
+      "from": 1440,
+      "to": null,
+      "c": true,
+      "today": "village",
+      "culture": {
+        "en": "Inca",
+        "es": "Incas"
+      },
+      "pop": [
+        [
+          1440,
+          500
+        ],
+        [
+          1530,
+          1000
+        ],
+        [
+          1600,
+          500
+        ],
+        [
+          2017,
+          3300
+        ]
+      ],
+      "text": {
+        "en": "Royal estate of Pachacuti in the Sacred Valley whose Inca street grid is still lived in; in 1537 Manco Inca beat off a Spanish force below its terraced temple hill by flooding the plain.",
+        "es": "Hacienda real de Pachacútec en el Valle Sagrado cuyo trazado inca de calles sigue habitado; en 1537 Manco Inca rechazó a una tropa española al pie de su cerro de andenes y templos inundando la llanura."
+      },
+      "sights": [
+        {
+          "en": "Inca town blocks",
+          "es": "Manzanas del pueblo inca",
+          "from": 1450,
+          "c": true
+        },
+        {
+          "en": "Temple Hill and the Wall of the Six Monoliths",
+          "es": "Cerro del Templo y Muro de los Seis Monolitos",
+          "from": 1450,
+          "c": true
+        },
+        {
+          "en": "Pinkuylluna storehouses",
+          "es": "Depósitos de Pinkuylluna",
+          "from": 1450,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": 1440,
+          "c": true,
+          "en": "Pachacuti takes the valley and builds a royal estate",
+          "es": "Pachacútec conquista el valle y construye una hacienda real"
+        },
+        {
+          "y": 1537,
+          "en": "Manco Inca defeats Hernando Pizarro here, then withdraws to Vilcabamba",
+          "es": "Manco Inca derrota aquí a Hernando Pizarro y luego se retira a Vilcabamba"
+        }
+      ],
+      "sources": [
+        "Protzen 1993, Inca Architecture and Construction at Ollantaytambo",
+        "Hemming 1970, The Conquest of the Incas"
+      ]
+    },
+    {
+      "id": "huanuco-pampa",
+      "name": {
+        "en": "Huánuco Pampa",
+        "es": "Huánuco Pampa"
+      },
+      "at": [
+        -76.816,
+        -9.875
+      ],
+      "from": 1460,
+      "to": 1545,
+      "c": true,
+      "today": "ruins",
+      "todayName": {
+        "en": "Huánuco Viejo",
+        "es": "Huánuco Viejo"
+      },
+      "culture": {
+        "en": "Inca",
+        "es": "Incas"
+      },
+      "pop": [
+        [
+          1460,
+          2000
+        ],
+        [
+          1520,
+          15000
+        ],
+        [
+          1545,
+          1000
+        ]
+      ],
+      "text": {
+        "en": "Inca provincial capital on a bleak plain 3,800 m up, on the royal road between Cusco and Quito; it was built at one go, with nearly 4,000 buildings and some 500 storehouses around a vast plaza.",
+        "es": "Capital provincial inca en una llanura desolada a 3800 m de altura, sobre el camino real entre el Cusco y Quito; se construyó de una vez, con casi 4000 edificios y unos 500 depósitos en torno a una enorme plaza."
+      },
+      "sights": [
+        {
+          "en": "Ushnu platform",
+          "es": "Plataforma del ushnu",
+          "from": 1475,
+          "c": true
+        },
+        {
+          "en": "Inca palace",
+          "es": "Palacio inca",
+          "from": 1475,
+          "c": true
+        },
+        {
+          "en": "Storehouses (qollqa)",
+          "es": "Depósitos (colcas)",
+          "from": 1475,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": 1460,
+          "c": true,
+          "en": "The Incas build a provincial capital on the royal road to Quito",
+          "es": "Los incas construyen una capital provincial en el camino real a Quito"
+        },
+        {
+          "y": 1539,
+          "en": "The Spaniards found a town here but soon move it to a warmer valley",
+          "es": "Los españoles fundan aquí una villa, pero pronto la trasladan a un valle más templado"
+        },
+        {
+          "y": 1545,
+          "c": true,
+          "en": "The Inca city is left",
+          "es": "La ciudad inca queda abandonada"
+        }
+      ],
+      "area": {
+        "ha": 200,
+        "y": 1520,
+        "c": true
+      },
+      "whs": 1459,
+      "sources": [
+        "Morris & Thompson 1985, Huánuco Pampa: An Inca City and Its Hinterland",
+        "D'Altroy 2014, The Incas"
+      ]
+    },
+    {
+      "id": "kuelap",
+      "name": {
+        "en": "Kuelap",
+        "es": "Kuélap"
+      },
+      "at": [
+        -77.923,
+        -6.419
+      ],
+      "from": 800,
+      "to": 1570,
+      "c": true,
+      "today": "ruins",
+      "culture": {
+        "en": "Chachapoyas",
+        "es": "Chachapoyas"
+      },
+      "pop": [
+        [
+          800,
+          500
+        ],
+        [
+          1300,
+          3000
+        ],
+        [
+          1570,
+          300
+        ]
+      ],
+      "text": {
+        "en": "Walled hilltop town of the Chachapoyas, the 'warriors of the clouds', on a ridge some 3,000 m above the Utcubamba valley in northern Peru; hundreds of round stone houses stood inside its huge walls.",
+        "es": "Pueblo amurallado de los chachapoyas, los 'guerreros de las nubes', en una cresta a unos 3000 m sobre el valle del Utcubamba, en el norte del Perú; dentro de sus enormes murallas se alzaban cientos de casas redondas de piedra."
+      },
+      "sights": [
+        {
+          "en": "Outer walls",
+          "es": "Murallas exteriores",
+          "from": 900,
+          "c": true
+        },
+        {
+          "en": "Round houses",
+          "es": "Casas circulares",
+          "from": 1000,
+          "c": true
+        },
+        {
+          "en": "El Tintero",
+          "es": "El Tintero",
+          "from": 1000,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": 800,
+          "c": true,
+          "en": "The Chachapoyas begin to build a walled town on the ridge",
+          "es": "Los chachapoyas empiezan a construir un pueblo amurallado en la cresta"
+        },
+        {
+          "y": 1470,
+          "c": true,
+          "en": "The Incas conquer the Chachapoyas",
+          "es": "Los incas conquistan a los chachapoyas"
+        },
+        {
+          "y": 1570,
+          "c": true,
+          "en": "The town is left after the Spanish conquest",
+          "es": "El pueblo queda abandonado tras la conquista española"
+        },
+        {
+          "y": 1843,
+          "en": "Judge Juan Crisóstomo Nieto reports the ruins",
+          "es": "El juez Juan Crisóstomo Nieto da a conocer las ruinas"
+        }
+      ],
+      "sources": [
+        "Narváez 1988, Kuelap: una ciudad fortificada en los Andes nororientales",
+        "Church & von Hagen 2008, Chachapoyas: Cultural Development at an Andean Cloud Forest Crossroads"
+      ]
+    },
+    {
+      "id": "quito",
+      "name": {
+        "en": "Quito",
+        "es": "Quito"
+      },
+      "at": [
+        -78.5125,
+        -0.2203
+      ],
+      "from": 1470,
+      "to": null,
+      "c": true,
+      "today": "city",
+      "culture": {
+        "en": "Quitu-Cara and Inca",
+        "es": "Quitu-caras e incas"
+      },
+      "pop": [
+        [
+          1470,
+          5000
+        ],
+        [
+          1530,
+          15000
+        ],
+        [
+          1540,
+          3000
+        ],
+        [
+          1780,
+          25000
+        ],
+        [
+          1950,
+          210000
+        ],
+        [
+          2022,
+          1780000
+        ]
+      ],
+      "text": {
+        "en": "Northern capital of the Inca empire, in a high Andean valley below Pichincha, where Atahualpa held court; burnt by his general Rumiñahui in 1534, it was refounded by the Spaniards as San Francisco de Quito.",
+        "es": "Capital del norte del imperio inca, en un alto valle andino al pie del Pichincha, donde Atahualpa tuvo su corte; incendiada por su general Rumiñahui en 1534, los españoles la refundaron como San Francisco de Quito."
+      },
+      "sights": [
+        {
+          "en": "Church and convent of San Francisco",
+          "es": "Iglesia y convento de San Francisco",
+          "from": 1550,
+          "c": true
+        },
+        {
+          "en": "Church of La Compañía",
+          "es": "Iglesia de La Compañía",
+          "from": 1605,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": 1470,
+          "c": true,
+          "en": "The Incas conquer the Quito basin",
+          "es": "Los incas conquistan la hoya de Quito"
+        },
+        {
+          "y": 1500,
+          "c": true,
+          "en": "Huayna Capac makes Quito the northern capital of the empire",
+          "es": "Huayna Cápac convierte a Quito en la capital del norte del imperio"
+        },
+        {
+          "y": 1532,
+          "en": "Atahualpa, based in Quito, wins the civil war against his brother Huáscar",
+          "es": "Atahualpa, con base en Quito, gana la guerra civil contra su hermano Huáscar"
+        },
+        {
+          "y": 1534,
+          "en": "Rumiñahui burns the city; Sebastián de Benalcázar refounds it for Spain",
+          "es": "Rumiñahui incendia la ciudad; Sebastián de Benalcázar la refunda para España"
+        },
+        {
+          "y": 1809,
+          "en": "The first cry of independence in Spanish South America",
+          "es": "El Primer Grito de Independencia de la América del Sur española"
+        },
+        {
+          "y": 1978,
+          "en": "Among the first places on UNESCO's World Heritage List",
+          "es": "Entre los primeros lugares de la Lista del Patrimonio Mundial de la UNESCO"
+        }
+      ],
+      "whs": 2,
+      "sources": [
+        "Salomon 1986, Native Lords of Quito in the Age of the Incas",
+        "D'Altroy 2014, The Incas",
+        "Hemming 1970, The Conquest of the Incas"
+      ]
+    },
+    {
+      "id": "ciudad-perdida",
+      "name": {
+        "en": "Ciudad Perdida",
+        "es": "Ciudad Perdida"
+      },
+      "names": [
+        {
+          "from": 800,
+          "to": 1600,
+          "en": "Teyuna",
+          "es": "Teyuna"
+        }
+      ],
+      "at": [
+        -73.9252,
+        11.038
+      ],
+      "from": 800,
+      "to": 1600,
+      "c": true,
+      "today": "ruins",
+      "culture": {
+        "en": "Tairona",
+        "es": "Tairona"
+      },
+      "pop": [
+        [
+          800,
+          500
+        ],
+        [
+          1200,
+          2000
+        ],
+        [
+          1500,
+          3000
+        ],
+        [
+          1600,
+          200
+        ]
+      ],
+      "text": {
+        "en": "Town of the Tairona high in the forests of the Sierra Nevada de Santa Marta in Colombia, reached by some 1,200 stone steps; its round terraces once held wooden houses. Looters found it in 1972.",
+        "es": "Pueblo tairona en lo alto de las selvas de la Sierra Nevada de Santa Marta, en Colombia, al que se llega por unos 1200 escalones de piedra; sus terrazas circulares sostenían casas de madera. Unos saqueadores la hallaron en 1972."
+      },
+      "sights": [
+        {
+          "en": "Stone stairways",
+          "es": "Escalinatas de piedra",
+          "from": 1000,
+          "c": true
+        },
+        {
+          "en": "Ring terraces",
+          "es": "Terrazas circulares",
+          "from": 1000,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": 800,
+          "c": true,
+          "en": "The Tairona build a town of stone terraces on a mountain ridge",
+          "es": "Los tairona construyen un pueblo de terrazas de piedra en una cresta de la sierra"
+        },
+        {
+          "y": 1600,
+          "c": true,
+          "en": "The town is left during the Spanish conquest",
+          "es": "El pueblo queda abandonado durante la conquista española"
+        },
+        {
+          "y": 1972,
+          "en": "Looters come upon the ruins",
+          "es": "Unos saqueadores dan con las ruinas"
+        },
+        {
+          "y": 1976,
+          "en": "Archaeologists of the Colombian Institute of Anthropology arrive",
+          "es": "Llegan los arqueólogos del Instituto Colombiano de Antropología"
+        }
+      ],
+      "sources": [
+        "Cadavid & Herrera 1985, Manifestaciones culturales en el área Tairona (Informes Antropológicos 1)",
+        "Reichel-Dolmatoff 1965, Colombia: Ancient Peoples and Places"
+      ]
+    },
+    {
+      "id": "kuhikugu",
+      "name": {
+        "en": "Kuhikugu",
+        "es": "Kuhikugu"
+      },
+      "at": [
+        -53.111,
+        -12.558
+      ],
+      "from": 1250,
+      "to": 1650,
+      "c": true,
+      "today": "ruins",
+      "culture": {
+        "en": "Upper Xingu peoples (Kuikuro ancestors)",
+        "es": "Pueblos del Alto Xingú (antepasados kuikuro)"
+      },
+      "pop": [
+        [
+          1250,
+          1000
+        ],
+        [
+          1450,
+          3000
+        ],
+        [
+          1650,
+          300
+        ]
+      ],
+      "text": {
+        "en": "One of a cluster of towns in the Upper Xingu forest of Brazil, ringed by deep ditches and linked by straight roads; they fell into ruin after European diseases came, and the Kuikuro, their heirs, still live nearby.",
+        "es": "Uno de un conjunto de pueblos en la selva del Alto Xingú, en Brasil, rodeados de zanjas profundas y unidos por caminos rectos; se arruinaron tras la llegada de las enfermedades europeas, y los kuikuro, sus herederos, viven todavía cerca."
+      },
+      "sights": [
+        {
+          "en": "Defensive ditches",
+          "es": "Zanjas defensivas",
+          "from": 1250,
+          "c": true
+        },
+        {
+          "en": "Plazas and roads",
+          "es": "Plazas y caminos",
+          "from": 1250,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": 1250,
+          "c": true,
+          "en": "Walled towns with plazas, roads and bridges spread across the Upper Xingu",
+          "es": "Pueblos amurallados con plazas, caminos y puentes se extienden por el Alto Xingú"
+        },
+        {
+          "y": 1600,
+          "c": true,
+          "en": "European diseases reach the region ahead of the Europeans",
+          "es": "Las enfermedades europeas llegan a la región antes que los europeos"
+        },
+        {
+          "y": 1650,
+          "c": true,
+          "en": "The town is left",
+          "es": "El pueblo queda abandonado"
+        },
+        {
+          "y": 2003,
+          "en": "Michael Heckenberger and the Kuikuro publish the towns in Science",
+          "es": "Michael Heckenberger y los kuikuro publican los pueblos en Science"
+        }
+      ],
+      "sources": [
+        "Heckenberger et al. 2003, Amazonia 1492: Pristine Forest or Cultural Parkland? (Science 301)",
+        "Heckenberger et al. 2008, Pre-Columbian Urbanism in the Southern Amazon (Science 321)",
+        "Heckenberger 2005, The Ecology of Power"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5598 @@
+{
+  "cities": [
+    {
+      "id": "memphis",
+      "name": {
+        "en": "Memphis",
+        "es": "Menfis"
+      },
+      "names": [
+        {
+          "from": -3100,
+          "to": -2300,
+          "en": "Inbu-hedj",
+          "es": "Inbu-hedj"
+        },
+        {
+          "from": -2300,
+          "to": -332,
+          "en": "Men-nefer",
+          "es": "Men-nefer"
+        },
+        {
+          "from": -332,
+          "to": 700,
+          "en": "Memphis",
+          "es": "Menfis"
+        }
+      ],
+      "at": [
+        31.253,
+        29.845
+      ],
+      "from": -3100,
+      "to": 700,
+      "c": true,
+      "today": "ruins",
+      "todayName": {
+        "en": "Mit Rahina",
+        "es": "Mit Rahina"
+      },
+      "culture": {
+        "en": "Ancient Egyptian",
+        "es": "Antiguo Egipto"
+      },
+      "pop": [
+        [
+          -3100,
+          10000
+        ],
+        [
+          -2500,
+          30000
+        ],
+        [
+          -2150,
+          20000
+        ],
+        [
+          -1300,
+          50000
+        ],
+        [
+          -300,
+          50000
+        ],
+        [
+          100,
+          30000
+        ],
+        [
+          400,
+          10000
+        ],
+        [
+          700,
+          1000
+        ]
+      ],
+      "text": {
+        "en": "Egypt's first capital, where the Nile valley opens into the Delta: home of the creator god Ptah and seat of the Old Kingdom kings, whose pyramids line the desert edge from Giza to Dahshur.",
+        "es": "La primera capital de Egipto, donde el valle del Nilo se abre al delta: sede del dios creador Ptah y de los reyes del Imperio Antiguo, cuyas pirámides bordean el desierto de Guiza a Dahshur."
+      },
+      "sights": [
+        {
+          "en": "Step Pyramid of Djoser, Saqqara",
+          "es": "Pirámide escalonada de Zoser, Saqqara",
+          "from": -2650,
+          "c": true
+        },
+        {
+          "en": "Great Pyramid of Giza",
+          "es": "Gran Pirámide de Guiza",
+          "from": -2560,
+          "c": true
+        },
+        {
+          "en": "Great Sphinx of Giza",
+          "es": "Gran Esfinge de Guiza",
+          "from": -2500,
+          "c": true
+        },
+        {
+          "en": "Great Temple of Ptah",
+          "es": "Gran Templo de Ptah",
+          "from": -1250,
+          "to": 700,
+          "c": true
+        },
+        {
+          "en": "Serapeum of Saqqara (Apis bull tombs)",
+          "es": "Serapeo de Saqqara (tumbas del buey Apis)",
+          "from": -1250,
+          "c": true
+        },
+        {
+          "en": "Colossus of Ramesses II",
+          "es": "Coloso de Ramsés II",
+          "from": -1250,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": -3100,
+          "c": true,
+          "en": "Founded, by tradition by Menes, to rule a newly united Upper and Lower Egypt",
+          "es": "Fundada, según la tradición por Menes, para gobernar el Alto y el Bajo Egipto recién unidos"
+        },
+        {
+          "y": -2560,
+          "c": true,
+          "en": "Khufu's Great Pyramid rises at Giza, on the city's desert edge",
+          "es": "Se alza en Guiza la Gran Pirámide de Keops, en el borde desértico de la ciudad"
+        },
+        {
+          "y": -671,
+          "en": "The Assyrian king Esarhaddon storms Memphis",
+          "es": "El rey asirio Asarhadón toma Menfis por asalto"
+        },
+        {
+          "y": -525,
+          "en": "Cambyses of Persia takes the city and with it Egypt",
+          "es": "Cambises de Persia toma la ciudad y con ella Egipto"
+        },
+        {
+          "y": -332,
+          "en": "Alexander the Great is welcomed and sacrifices to the Apis bull",
+          "es": "Alejandro Magno es recibido y ofrece sacrificios al buey Apis"
+        },
+        {
+          "y": -196,
+          "en": "Priests meeting at Memphis issue the decree later found on the Rosetta Stone",
+          "es": "Los sacerdotes reunidos en Menfis emiten el decreto que luego aparecerá en la piedra de Rosetta"
+        },
+        {
+          "y": 641,
+          "en": "Arab conquest: Fustat is founded nearby and Memphis becomes a stone quarry",
+          "es": "Conquista árabe: se funda Fustat cerca y Menfis se convierte en cantera"
+        }
+      ],
+      "whs": 86,
+      "sources": [
+        "Kemp 2006, Ancient Egypt: Anatomy of a Civilization",
+        "Jeffreys 1985, The Survey of Memphis I",
+        "Thompson 2012, Memphis under the Ptolemies (2nd ed.)",
+        "Chandler 1987, Four Thousand Years of Urban Growth"
+      ]
+    },
+    {
+      "id": "thebes-egypt",
+      "name": {
+        "en": "Thebes",
+        "es": "Tebas"
+      },
+      "names": [
+        {
+          "from": -2500,
+          "to": -332,
+          "en": "Waset",
+          "es": "Waset"
+        },
+        {
+          "from": -332,
+          "to": 640,
+          "en": "Thebes",
+          "es": "Tebas"
+        },
+        {
+          "from": 640,
+          "en": "Luxor",
+          "es": "Luxor"
+        }
+      ],
+      "at": [
+        32.648,
+        25.709
+      ],
+      "from": -2500,
+      "to": null,
+      "c": true,
+      "today": "city",
+      "todayName": {
+        "en": "Luxor",
+        "es": "Luxor"
+      },
+      "culture": {
+        "en": "Ancient Egyptian",
+        "es": "Antiguo Egipto"
+      },
+      "pop": [
+        [
+          -2500,
+          2000
+        ],
+        [
+          -2000,
+          40000
+        ],
+        [
+          -1700,
+          20000
+        ],
+        [
+          -1400,
+          80000
+        ],
+        [
+          -1100,
+          50000
+        ],
+        [
+          -663,
+          40000
+        ],
+        [
+          -100,
+          20000
+        ],
+        [
+          500,
+          3000
+        ],
+        [
+          1800,
+          2000
+        ],
+        [
+          2017,
+          500000
+        ]
+      ],
+      "text": {
+        "en": "Waset, city of the god Amun, was Egypt's religious capital in the New Kingdom; its kings built the vast temples of Karnak and Luxor on the east bank and were buried across the river in the Valley of the Kings.",
+        "es": "Waset, la ciudad del dios Amón, fue la capital religiosa de Egipto en el Imperio Nuevo; sus reyes levantaron los enormes templos de Karnak y Luxor en la orilla este y se enterraron al otro lado del río, en el Valle de los Reyes."
+      },
+      "sights": [
+        {
+          "en": "Temple of Amun at Karnak",
+          "es": "Templo de Amón en Karnak",
+          "from": -1950,
+          "c": true
+        },
+        {
+          "en": "Valley of the Kings",
+          "es": "Valle de los Reyes",
+          "from": -1500,
+          "c": true
+        },
+        {
+          "en": "Mortuary temple of Hatshepsut, Deir el-Bahari",
+          "es": "Templo funerario de Hatshepsut, Deir el-Bahari",
+          "from": -1470,
+          "c": true
+        },
+        {
+          "en": "Luxor Temple",
+          "es": "Templo de Luxor",
+          "from": -1380,
+          "c": true
+        },
+        {
+          "en": "Colossi of Memnon",
+          "es": "Colosos de Memnón",
+          "from": -1350,
+          "c": true
+        },
+        {
+          "en": "Ramesseum",
+          "es": "Rameseo",
+          "from": -1270,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": -2055,
+          "c": true,
+          "en": "Mentuhotep II, a Theban prince, reunites Egypt: the Middle Kingdom begins",
+          "es": "Mentuhotep II, príncipe tebano, reunifica Egipto: comienza el Imperio Medio"
+        },
+        {
+          "y": -1550,
+          "c": true,
+          "en": "Ahmose drives out the Hyksos; Thebes leads the New Kingdom",
+          "es": "Amosis expulsa a los hicsos; Tebas encabeza el Imperio Nuevo"
+        },
+        {
+          "y": -1346,
+          "c": true,
+          "en": "Akhenaten turns from Amun and leaves for his new city, Akhetaten",
+          "es": "Akenatón repudia a Amón y se marcha a su nueva ciudad, Ajetatón"
+        },
+        {
+          "y": -1323,
+          "c": true,
+          "en": "The boy king Tutankhamun is buried in the Valley of the Kings",
+          "es": "El joven rey Tutankamón es enterrado en el Valle de los Reyes"
+        },
+        {
+          "y": -663,
+          "en": "Ashurbanipal's Assyrian army sacks Thebes",
+          "es": "El ejército asirio de Asurbanipal saquea Tebas"
+        },
+        {
+          "y": -88,
+          "c": true,
+          "en": "Ptolemy IX crushes a Theban revolt and wrecks the city",
+          "es": "Ptolomeo IX aplasta una revuelta tebana y arrasa la ciudad"
+        },
+        {
+          "y": 1922,
+          "en": "Howard Carter finds Tutankhamun's tomb",
+          "es": "Howard Carter descubre la tumba de Tutankamón"
+        }
+      ],
+      "whs": 87,
+      "sources": [
+        "Kemp 2006, Ancient Egypt: Anatomy of a Civilization",
+        "Strudwick & Strudwick 1999, Thebes in Egypt",
+        "Modelski 2003, World Cities: −3000 to 2000",
+        "Chandler 1987, Four Thousand Years of Urban Growth"
+      ]
+    },
+    {
+      "id": "amarna",
+      "name": {
+        "en": "Amarna",
+        "es": "Amarna"
+      },
+      "names": [
+        {
+          "from": -1346,
+          "to": -1330,
+          "en": "Akhetaten",
+          "es": "Ajetatón"
+        }
+      ],
+      "at": [
+        30.896,
+        27.645
+      ],
+      "from": -1346,
+      "to": -1330,
+      "c": true,
+      "today": "ruins",
+      "todayName": {
+        "en": "Tell el-Amarna",
+        "es": "Tell el-Amarna"
+      },
+      "culture": {
+        "en": "Ancient Egyptian (18th dynasty)",
+        "es": "Antiguo Egipto (dinastía XVIII)"
+      },
+      "pop": [
+        [
+          -1346,
+          5000
+        ],
+        [
+          -1340,
+          30000
+        ],
+        [
+          -1334,
+          30000
+        ],
+        [
+          -1330,
+          2000
+        ]
+      ],
+      "text": {
+        "en": "Akhetaten, 'Horizon of the Aten', was built on empty desert by Akhenaten for his sun god and left soon after his death; its short life makes it the best-preserved city plan of ancient Egypt.",
+        "es": "Ajetatón, «Horizonte de Atón», fue construida en pleno desierto por Akenatón para su dios solar y abandonada poco después de su muerte; su breve vida la convierte en el plano urbano mejor conservado del antiguo Egipto."
+      },
+      "sights": [
+        {
+          "en": "Boundary stelae",
+          "es": "Estelas fronterizas",
+          "from": -1346,
+          "c": true
+        },
+        {
+          "en": "Great Aten Temple",
+          "es": "Gran Templo de Atón",
+          "from": -1345,
+          "to": -1290,
+          "c": true
+        },
+        {
+          "en": "Royal Tomb of Akhenaten",
+          "es": "Tumba real de Akenatón",
+          "from": -1345,
+          "c": true
+        },
+        {
+          "en": "Great Palace",
+          "es": "Gran Palacio",
+          "from": -1343,
+          "to": -1290,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": -1346,
+          "c": true,
+          "en": "Akhenaten founds Akhetaten for the sun disc, the Aten",
+          "es": "Akenatón funda Ajetatón para el disco solar, Atón"
+        },
+        {
+          "y": -1340,
+          "c": true,
+          "en": "Letters in cuneiform from foreign kings fill the royal archive",
+          "es": "Las cartas en cuneiforme de reyes extranjeros llenan el archivo real"
+        },
+        {
+          "y": -1332,
+          "c": true,
+          "en": "Under Tutankhamun the court returns to Memphis and Thebes; the city empties",
+          "es": "Con Tutankamón la corte vuelve a Menfis y Tebas; la ciudad se vacía"
+        },
+        {
+          "y": -1290,
+          "c": true,
+          "en": "Under Horemheb and Ramesses II the temples are pulled down for their stone",
+          "es": "Bajo Horemheb y Ramsés II los templos son derribados para aprovechar su piedra"
+        },
+        {
+          "y": 1887,
+          "en": "Villagers find the Amarna Letters",
+          "es": "Unos aldeanos descubren las cartas de Amarna"
+        },
+        {
+          "y": 1912,
+          "en": "Ludwig Borchardt's team finds the bust of Nefertiti",
+          "es": "El equipo de Ludwig Borchardt halla el busto de Nefertiti"
+        }
+      ],
+      "sources": [
+        "Kemp 2012, The City of Akhenaten and Nefertiti: Amarna and Its People",
+        "Kemp 2006, Ancient Egypt: Anatomy of a Civilization"
+      ]
+    },
+    {
+      "id": "alexandria",
+      "name": {
+        "en": "Alexandria",
+        "es": "Alejandría"
+      },
+      "at": [
+        29.905,
+        31.196
+      ],
+      "from": -331,
+      "to": null,
+      "c": true,
+      "today": "city",
+      "culture": {
+        "en": "Greek (Ptolemaic), then Roman and Arab",
+        "es": "Griega (ptolemaica), luego romana y árabe"
+      },
+      "pop": [
+        [
+          -331,
+          10000
+        ],
+        [
+          -200,
+          300000
+        ],
+        [
+          100,
+          400000
+        ],
+        [
+          400,
+          200000
+        ],
+        [
+          642,
+          100000
+        ],
+        [
+          1000,
+          50000
+        ],
+        [
+          1798,
+          8000
+        ],
+        [
+          1897,
+          320000
+        ],
+        [
+          2017,
+          5200000
+        ]
+      ],
+      "text": {
+        "en": "Founded by Alexander the Great, the Ptolemies' capital became the largest city of the Greek world, famous for its Lighthouse, one of the Seven Wonders, and for its Library and Museum, the centre of ancient learning.",
+        "es": "Fundada por Alejandro Magno, la capital de los Ptolomeos llegó a ser la mayor ciudad del mundo griego, célebre por su Faro, una de las siete maravillas, y por su Biblioteca y su Museo, centro del saber antiguo."
+      },
+      "sights": [
+        {
+          "en": "Library of Alexandria",
+          "es": "Biblioteca de Alejandría",
+          "from": -285,
+          "to": 272,
+          "c": true
+        },
+        {
+          "en": "Lighthouse of Alexandria (Pharos)",
+          "es": "Faro de Alejandría",
+          "from": -280,
+          "to": 1323,
+          "c": true
+        },
+        {
+          "en": "Serapeum",
+          "es": "Serapeo",
+          "from": -240,
+          "to": 391,
+          "c": true
+        },
+        {
+          "en": "Pompey's Pillar",
+          "es": "Columna de Pompeyo",
+          "from": 297,
+          "c": true
+        },
+        {
+          "en": "Citadel of Qaitbay",
+          "es": "Ciudadela de Qaitbay",
+          "from": 1477
+        },
+        {
+          "en": "Bibliotheca Alexandrina",
+          "es": "Biblioteca Alejandrina",
+          "from": 2002
+        }
+      ],
+      "events": [
+        {
+          "y": -331,
+          "en": "Alexander the Great founds the city by the fishing village of Rhakotis",
+          "es": "Alejandro Magno funda la ciudad junto a la aldea de pescadores de Rakotis"
+        },
+        {
+          "y": -305,
+          "en": "Ptolemy I takes the title of king and rules Egypt from here",
+          "es": "Ptolomeo I se proclama rey y gobierna Egipto desde aquí"
+        },
+        {
+          "y": -48,
+          "en": "Besieged in the palace, Julius Caesar fires the ships; the flames reach the docks",
+          "es": "Sitiado en el palacio, Julio César incendia los barcos; las llamas alcanzan los muelles"
+        },
+        {
+          "y": -30,
+          "en": "Cleopatra VII dies and Rome takes Egypt",
+          "es": "Muere Cleopatra VII y Roma se apodera de Egipto"
+        },
+        {
+          "y": 365,
+          "en": "A tsunami from an earthquake off Crete strikes the harbours",
+          "es": "Un tsunami causado por un terremoto frente a Creta golpea los puertos"
+        },
+        {
+          "y": 391,
+          "en": "Christians destroy the Serapeum",
+          "es": "Los cristianos destruyen el Serapeo"
+        },
+        {
+          "y": 641,
+          "en": "Alexandria surrenders to the Arab army of Amr ibn al-As",
+          "es": "Alejandría se rinde al ejército árabe de Amr ibn al-As"
+        },
+        {
+          "y": 1323,
+          "en": "Earthquakes bring down what is left of the Lighthouse",
+          "es": "Los terremotos derriban lo que queda del Faro"
+        }
+      ],
+      "sources": [
+        "Fraser 1972, Ptolemaic Alexandria",
+        "McKenzie 2007, The Architecture of Alexandria and Egypt, c. 300 BC to AD 700",
+        "Chandler 1987, Four Thousand Years of Urban Growth",
+        "Modelski 2003, World Cities: −3000 to 2000"
+      ]
+    },
+    {
+      "id": "heliopolis-egypt",
+      "name": {
+        "en": "Heliopolis",
+        "es": "Heliópolis"
+      },
+      "names": [
+        {
+          "from": -3000,
+          "to": -332,
+          "en": "Iunu",
+          "es": "Iunu"
+        },
+        {
+          "from": -332,
+          "to": 100,
+          "en": "Heliopolis",
+          "es": "Heliópolis"
+        }
+      ],
+      "at": [
+        31.3076,
+        30.1294
+      ],
+      "from": -3000,
+      "to": 100,
+      "c": true,
+      "today": "buried",
+      "todayName": {
+        "en": "Matariya, Cairo",
+        "es": "Matariya, El Cairo"
+      },
+      "culture": {
+        "en": "Ancient Egyptian",
+        "es": "Antiguo Egipto"
+      },
+      "pop": [
+        [
+          -3000,
+          2000
+        ],
+        [
+          -1950,
+          10000
+        ],
+        [
+          -1250,
+          20000
+        ],
+        [
+          -500,
+          15000
+        ],
+        [
+          -25,
+          2000
+        ],
+        [
+          100,
+          500
+        ]
+      ],
+      "text": {
+        "en": "Iunu was the city of the sun god Ra, whose priests were renowned for their wisdom; its obelisks were later carried off to Alexandria, Rome, London and New York, and only one still stands where it was raised.",
+        "es": "Iunu era la ciudad del dios solar Ra, cuyos sacerdotes eran famosos por su sabiduría; sus obeliscos fueron llevados más tarde a Alejandría, Roma, Londres y Nueva York, y solo uno sigue en pie donde fue erigido."
+      },
+      "sights": [
+        {
+          "en": "Great temple of Ra-Atum",
+          "es": "Gran templo de Ra-Atum",
+          "from": -2600,
+          "to": 100,
+          "c": true
+        },
+        {
+          "en": "Obelisk of Senusret I",
+          "es": "Obelisco de Sesostris I",
+          "from": -1950,
+          "c": true
+        },
+        {
+          "en": "Obelisks of Thutmose III (Cleopatra's Needles)",
+          "es": "Obeliscos de Tutmosis III (Agujas de Cleopatra)",
+          "from": -1450,
+          "to": -13,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": -2600,
+          "c": true,
+          "en": "Centre of the cult of the sun god Ra and the creator Atum",
+          "es": "Centro del culto al dios solar Ra y al creador Atum"
+        },
+        {
+          "y": -1950,
+          "c": true,
+          "en": "Senusret I raises the obelisk that still stands",
+          "es": "Sesostris I erige el obelisco que sigue en pie"
+        },
+        {
+          "y": -450,
+          "c": true,
+          "en": "Herodotus visits and questions its priests",
+          "es": "Heródoto la visita y conversa con sus sacerdotes"
+        },
+        {
+          "y": -25,
+          "c": true,
+          "en": "Strabo finds the city deserted, its temple still standing",
+          "es": "Estrabón encuentra la ciudad desierta, con el templo aún en pie"
+        },
+        {
+          "y": -13,
+          "c": true,
+          "en": "Two obelisks are moved to Alexandria: Cleopatra's Needles",
+          "es": "Dos obeliscos son llevados a Alejandría: las Agujas de Cleopatra"
+        },
+        {
+          "y": 1878,
+          "en": "One of the Needles is set up in London; the other reaches New York in 1881",
+          "es": "Una de las Agujas se erige en Londres; la otra llega a Nueva York en 1881"
+        }
+      ],
+      "sources": [
+        "Kemp 2006, Ancient Egypt: Anatomy of a Civilization",
+        "Quirke 2001, The Cult of Ra: Sun-Worship in Ancient Egypt",
+        "Raue 1999, Heliopolis und das Haus des Re"
+      ]
+    },
+    {
+      "id": "abydos-egypt",
+      "name": {
+        "en": "Abydos",
+        "es": "Abidos"
+      },
+      "names": [
+        {
+          "from": -3200,
+          "to": -332,
+          "en": "Abdju",
+          "es": "Abdju"
+        },
+        {
+          "from": -332,
+          "to": 400,
+          "en": "Abydos",
+          "es": "Abidos"
+        }
+      ],
+      "at": [
+        31.917,
+        26.187
+      ],
+      "from": -3200,
+      "to": 400,
+      "c": true,
+      "today": "ruins",
+      "todayName": {
+        "en": "El-Araba el-Madfuna",
+        "es": "El-Araba el-Madfuna"
+      },
+      "culture": {
+        "en": "Ancient Egyptian",
+        "es": "Antiguo Egipto"
+      },
+      "pop": [
+        [
+          -3200,
+          2000
+        ],
+        [
+          -1900,
+          8000
+        ],
+        [
+          -1290,
+          10000
+        ],
+        [
+          -500,
+          5000
+        ],
+        [
+          400,
+          1000
+        ]
+      ],
+      "text": {
+        "en": "Burial place of Egypt's first kings and holy city of Osiris, god of the dead, Abydos drew pilgrims for three thousand years; Seti I's temple there holds a famous list of the kings who came before him.",
+        "es": "Lugar de entierro de los primeros reyes de Egipto y ciudad santa de Osiris, dios de los muertos, Abidos atrajo peregrinos durante tres mil años; el templo de Seti I guarda una célebre lista de los reyes que lo precedieron."
+      },
+      "sights": [
+        {
+          "en": "Royal tombs of Umm el-Qa'ab",
+          "es": "Tumbas reales de Umm el-Qaab",
+          "from": -3100,
+          "c": true
+        },
+        {
+          "en": "Shunet ez-Zebib (enclosure of Khasekhemwy)",
+          "es": "Shunet ez-Zebib (recinto de Jasejemuy)",
+          "from": -2690,
+          "c": true
+        },
+        {
+          "en": "Temple of Seti I",
+          "es": "Templo de Seti I",
+          "from": -1290,
+          "c": true
+        },
+        {
+          "en": "Osireion",
+          "es": "Osireion",
+          "from": -1290,
+          "c": true
+        },
+        {
+          "en": "Temple of Ramesses II",
+          "es": "Templo de Ramsés II",
+          "from": -1275,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": -3100,
+          "c": true,
+          "en": "The first kings, Narmer among them, are buried at Umm el-Qa'ab",
+          "es": "Los primeros reyes, entre ellos Narmer, son enterrados en Umm el-Qaab"
+        },
+        {
+          "y": -1900,
+          "c": true,
+          "en": "Now the holy city of Osiris; pilgrims set up stelae along the processional way",
+          "es": "Ya es la ciudad santa de Osiris; los peregrinos levantan estelas junto a la vía procesional"
+        },
+        {
+          "y": -1290,
+          "c": true,
+          "en": "Seti I builds his temple, with the Abydos King List",
+          "es": "Seti I construye su templo, con la Lista Real de Abidos"
+        },
+        {
+          "y": 1899,
+          "en": "Flinders Petrie re-excavates the royal tombs of the first dynasties",
+          "es": "Flinders Petrie vuelve a excavar las tumbas reales de las primeras dinastías"
+        }
+      ],
+      "sources": [
+        "O'Connor 2009, Abydos: Egypt's First Pharaohs and the Cult of Osiris",
+        "Kemp 2006, Ancient Egypt: Anatomy of a Civilization"
+      ]
+    },
+    {
+      "id": "hierakonpolis",
+      "name": {
+        "en": "Hierakonpolis",
+        "es": "Hieracómpolis"
+      },
+      "names": [
+        {
+          "from": -3500,
+          "to": -1000,
+          "en": "Nekhen",
+          "es": "Nejen"
+        }
+      ],
+      "at": [
+        32.779,
+        25.0975
+      ],
+      "from": -3500,
+      "to": -1000,
+      "c": true,
+      "today": "ruins",
+      "todayName": {
+        "en": "Kom el-Ahmar",
+        "es": "Kom el-Ahmar"
+      },
+      "culture": {
+        "en": "Predynastic and early dynastic Egypt",
+        "es": "Egipto predinástico y dinástico temprano"
+      },
+      "pop": [
+        [
+          -3500,
+          5000
+        ],
+        [
+          -3300,
+          10000
+        ],
+        [
+          -2700,
+          5000
+        ],
+        [
+          -1500,
+          2000
+        ],
+        [
+          -1000,
+          500
+        ]
+      ],
+      "text": {
+        "en": "Nekhen, city of the falcon god Horus, was one of the first towns of the Nile valley and a cradle of Egyptian kingship: the Narmer Palette, which shows the union of Egypt, was found in its temple.",
+        "es": "Nejen, ciudad del dios halcón Horus, fue una de las primeras ciudades del valle del Nilo y cuna de la realeza egipcia: en su templo se halló la Paleta de Narmer, que muestra la unificación de Egipto."
+      },
+      "sights": [
+        {
+          "en": "Ceremonial centre HK29A",
+          "es": "Centro ceremonial HK29A",
+          "from": -3500,
+          "to": -3000,
+          "c": true
+        },
+        {
+          "en": "Temple of Horus",
+          "es": "Templo de Horus",
+          "from": -3100,
+          "to": -1000,
+          "c": true
+        },
+        {
+          "en": "Fort of Khasekhemwy",
+          "es": "Fuerte de Jasejemuy",
+          "from": -2690,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": -3500,
+          "c": true,
+          "en": "One of the largest towns on the Nile, with breweries, potters and an elite cemetery",
+          "es": "Una de las mayores ciudades del Nilo, con cervecerías, alfareros y un cementerio de élite"
+        },
+        {
+          "y": -3100,
+          "c": true,
+          "en": "The Narmer Palette is offered in the temple of Horus",
+          "es": "La Paleta de Narmer es ofrendada en el templo de Horus"
+        },
+        {
+          "y": -2690,
+          "c": true,
+          "en": "King Khasekhemwy builds a great mud-brick enclosure",
+          "es": "El rey Jasejemuy construye un gran recinto de adobe"
+        },
+        {
+          "y": 1898,
+          "en": "James Quibell and Frederick Green find the Narmer Palette",
+          "es": "James Quibell y Frederick Green hallan la Paleta de Narmer"
+        }
+      ],
+      "sources": [
+        "Hoffman 1979, Egypt Before the Pharaohs",
+        "Hierakonpolis Expedition reports (Friedman et al.)",
+        "Kemp 2006, Ancient Egypt: Anatomy of a Civilization"
+      ]
+    },
+    {
+      "id": "tanis",
+      "name": {
+        "en": "Tanis",
+        "es": "Tanis"
+      },
+      "names": [
+        {
+          "from": -1070,
+          "to": -332,
+          "en": "Djanet",
+          "es": "Dyanet"
+        }
+      ],
+      "at": [
+        31.88,
+        30.977
+      ],
+      "from": -1070,
+      "to": 600,
+      "c": true,
+      "today": "ruins",
+      "todayName": {
+        "en": "San el-Hagar",
+        "es": "San el-Hagar"
+      },
+      "culture": {
+        "en": "Ancient Egyptian (Third Intermediate Period)",
+        "es": "Antiguo Egipto (Tercer Período Intermedio)"
+      },
+      "pop": [
+        [
+          -1070,
+          10000
+        ],
+        [
+          -950,
+          20000
+        ],
+        [
+          -700,
+          15000
+        ],
+        [
+          -300,
+          10000
+        ],
+        [
+          300,
+          3000
+        ],
+        [
+          600,
+          500
+        ]
+      ],
+      "text": {
+        "en": "Capital of Egypt under the 21st and 22nd dynasties, Djanet was built largely with statues and blocks hauled from Pi-Ramesses; its kings were buried inside the temple walls, where their silver coffins lay untouched until 1939.",
+        "es": "Capital de Egipto con las dinastías XXI y XXII, Dyanet se construyó en gran parte con estatuas y bloques traídos de Pi-Ramsés; sus reyes se enterraron dentro del recinto del templo, donde sus ataúdes de plata siguieron intactos hasta 1939."
+      },
+      "sights": [
+        {
+          "en": "Great Temple of Amun",
+          "es": "Gran Templo de Amón",
+          "from": -1040,
+          "to": 600,
+          "c": true
+        },
+        {
+          "en": "Royal tombs of the 21st and 22nd dynasties",
+          "es": "Tumbas reales de las dinastías XXI y XXII",
+          "from": -1040,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": -1070,
+          "c": true,
+          "en": "Smendes makes Djanet the capital of the 21st dynasty",
+          "es": "Esmendes hace de Dyanet la capital de la dinastía XXI"
+        },
+        {
+          "y": -1040,
+          "c": true,
+          "en": "Psusennes I walls the temple of Amun and builds his tomb inside it",
+          "es": "Psusenes I amuralla el templo de Amón y construye su tumba en su interior"
+        },
+        {
+          "y": 1939,
+          "en": "Pierre Montet opens the royal tombs and finds silver coffins and gold masks",
+          "es": "Pierre Montet abre las tumbas reales y halla ataúdes de plata y máscaras de oro"
+        }
+      ],
+      "sources": [
+        "Montet 1947–1960, La nécropole royale de Tanis",
+        "Brissaud & Zivie-Coche 1998, Tanis: travaux récents sur le tell Sân el-Hagar",
+        "Kemp 2006, Ancient Egypt: Anatomy of a Civilization"
+      ]
+    },
+    {
+      "id": "avaris",
+      "name": {
+        "en": "Avaris / Pi-Ramesses",
+        "es": "Avaris / Pi-Ramsés"
+      },
+      "names": [
+        {
+          "from": -1900,
+          "to": -1530,
+          "en": "Avaris",
+          "es": "Avaris"
+        },
+        {
+          "from": -1280,
+          "to": -1050,
+          "en": "Pi-Ramesses",
+          "es": "Pi-Ramsés"
+        }
+      ],
+      "at": [
+        31.829,
+        30.793
+      ],
+      "from": -1900,
+      "to": -1050,
+      "c": true,
+      "today": "village",
+      "todayName": {
+        "en": "Tell el-Dab'a and Qantir",
+        "es": "Tell el-Daba y Qantir"
+      },
+      "culture": {
+        "en": "Ancient Egyptian and Hyksos (Canaanite)",
+        "es": "Antiguo Egipto e hicsos (cananeos)"
+      },
+      "pop": [
+        [
+          -1900,
+          3000
+        ],
+        [
+          -1650,
+          25000
+        ],
+        [
+          -1530,
+          5000
+        ],
+        [
+          -1450,
+          3000
+        ],
+        [
+          -1250,
+          50000
+        ],
+        [
+          -1100,
+          20000
+        ],
+        [
+          -1050,
+          2000
+        ]
+      ],
+      "text": {
+        "en": "Avaris was the capital of the Hyksos, rulers from Canaan who held northern Egypt; on the same ground Ramesses II later built Pi-Ramesses, his Delta residence, which was left when its branch of the Nile silted up.",
+        "es": "Avaris fue la capital de los hicsos, gobernantes venidos de Canaán que dominaron el norte de Egipto; en el mismo lugar Ramsés II levantó después Pi-Ramsés, su residencia en el delta, abandonada cuando se cegó su brazo del Nilo."
+      },
+      "sights": [
+        {
+          "en": "Temple of Seth",
+          "es": "Templo de Seth",
+          "from": -1700,
+          "to": -1050,
+          "c": true
+        },
+        {
+          "en": "Palace with Minoan wall paintings",
+          "es": "Palacio con pinturas murales minoicas",
+          "from": -1450,
+          "to": -1400,
+          "c": true
+        },
+        {
+          "en": "Palace and temples of Ramesses II",
+          "es": "Palacio y templos de Ramsés II",
+          "from": -1270,
+          "to": -1050,
+          "c": true
+        },
+        {
+          "en": "Chariot stables of Pi-Ramesses",
+          "es": "Establos de carros de Pi-Ramsés",
+          "from": -1270,
+          "to": -1050,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": -1650,
+          "c": true,
+          "en": "The Hyksos make Avaris the capital of their kingdom in the Delta",
+          "es": "Los hicsos hacen de Avaris la capital de su reino en el delta"
+        },
+        {
+          "y": -1530,
+          "c": true,
+          "en": "Ahmose of Thebes takes Avaris and drives the Hyksos out",
+          "es": "Amosis de Tebas toma Avaris y expulsa a los hicsos"
+        },
+        {
+          "y": -1450,
+          "c": true,
+          "en": "A palace is painted with Minoan bull-leaping scenes",
+          "es": "Un palacio se decora con escenas minoicas de salto del toro"
+        },
+        {
+          "y": -1280,
+          "c": true,
+          "en": "Ramesses II builds his residence, Pi-Ramesses, here",
+          "es": "Ramsés II construye aquí su residencia, Pi-Ramsés"
+        },
+        {
+          "y": -1050,
+          "c": true,
+          "en": "The Pelusiac branch silts up; temples and statues are carried off to Tanis",
+          "es": "El brazo pelusíaco se ciega; templos y estatuas se trasladan a Tanis"
+        }
+      ],
+      "sources": [
+        "Bietak 1996, Avaris: The Capital of the Hyksos",
+        "Pusch & Herold, Qantir–Pi-Ramesse excavation reports",
+        "Kemp 2006, Ancient Egypt: Anatomy of a Civilization"
+      ]
+    },
+    {
+      "id": "sais",
+      "name": {
+        "en": "Sais",
+        "es": "Sais"
+      },
+      "names": [
+        {
+          "from": -3000,
+          "to": -332,
+          "en": "Sau",
+          "es": "Sau"
+        }
+      ],
+      "at": [
+        30.768,
+        30.966
+      ],
+      "from": -3000,
+      "to": 700,
+      "c": true,
+      "today": "village",
+      "todayName": {
+        "en": "Sa el-Hagar",
+        "es": "Sa el-Hagar"
+      },
+      "culture": {
+        "en": "Ancient Egyptian",
+        "es": "Antiguo Egipto"
+      },
+      "pop": [
+        [
+          -3000,
+          1000
+        ],
+        [
+          -1000,
+          5000
+        ],
+        [
+          -600,
+          30000
+        ],
+        [
+          -525,
+          20000
+        ],
+        [
+          -300,
+          10000
+        ],
+        [
+          300,
+          3000
+        ],
+        [
+          700,
+          500
+        ]
+      ],
+      "text": {
+        "en": "City of the goddess Neith in the western Delta and capital of the 26th dynasty, which revived Egypt after the Assyrians; Greek visitors such as Herodotus admired its temple and royal tombs, now almost all gone.",
+        "es": "Ciudad de la diosa Neit en el delta occidental y capital de la dinastía XXVI, que hizo renacer Egipto tras los asirios; visitantes griegos como Heródoto admiraron su templo y sus tumbas reales, hoy casi desaparecidos."
+      },
+      "sights": [
+        {
+          "en": "Temple of Neith",
+          "es": "Templo de Neit",
+          "from": -650,
+          "to": 700,
+          "c": true
+        },
+        {
+          "en": "Tombs of the Saite kings",
+          "es": "Tumbas de los reyes saítas",
+          "from": -600,
+          "to": 700,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": -3000,
+          "c": true,
+          "en": "Already a cult centre of Neith, goddess of war and weaving",
+          "es": "Ya es centro de culto de Neit, diosa de la guerra y del tejido"
+        },
+        {
+          "y": -664,
+          "en": "Psamtik I of Sais becomes king, founds the 26th dynasty and soon unites Egypt",
+          "es": "Psamético I de Sais se hace rey, funda la dinastía XXVI y pronto unifica Egipto"
+        },
+        {
+          "y": -570,
+          "en": "Amasis seizes the throne and fills Sais with monuments",
+          "es": "Amasis se hace con el trono y llena Sais de monumentos"
+        },
+        {
+          "y": -525,
+          "en": "Cambyses of Persia conquers Egypt and the dynasty ends",
+          "es": "Cambises de Persia conquista Egipto y la dinastía termina"
+        },
+        {
+          "y": -450,
+          "c": true,
+          "en": "Herodotus describes its temple of Neith and the kings' tombs",
+          "es": "Heródoto describe su templo de Neit y las tumbas de los reyes"
+        }
+      ],
+      "sources": [
+        "Wilson 2006, The Survey of Saïs (Sa el-Hagar) 1997–2002",
+        "Kemp 2006, Ancient Egypt: Anatomy of a Civilization"
+      ]
+    },
+    {
+      "id": "heracleion",
+      "name": {
+        "en": "Heracleion",
+        "es": "Heracleion"
+      },
+      "names": [
+        {
+          "from": -700,
+          "to": -332,
+          "en": "Thonis",
+          "es": "Tonis"
+        },
+        {
+          "from": -332,
+          "to": 800,
+          "en": "Thonis-Heracleion",
+          "es": "Tonis-Heracleion"
+        }
+      ],
+      "at": [
+        30.1,
+        31.31
+      ],
+      "from": -700,
+      "to": 800,
+      "c": true,
+      "today": "underwater",
+      "todayName": {
+        "en": "Abu Qir Bay",
+        "es": "Bahía de Abukir"
+      },
+      "culture": {
+        "en": "Late Egyptian and Greek",
+        "es": "Egipcia tardía y griega"
+      },
+      "pop": [
+        [
+          -700,
+          2000
+        ],
+        [
+          -400,
+          10000
+        ],
+        [
+          -200,
+          5000
+        ],
+        [
+          100,
+          2000
+        ],
+        [
+          800,
+          200
+        ]
+      ],
+      "text": {
+        "en": "Egypt's great port at the Canopic mouth of the Nile, where Greek ships paid their dues before Alexandria rose; the city slowly sank into the sea and was found again by divers in Abu Qir Bay in 2000.",
+        "es": "El gran puerto de Egipto en la boca canópica del Nilo, donde los barcos griegos pagaban sus tasas antes del auge de Alejandría; la ciudad se hundió poco a poco en el mar y unos buzos la redescubrieron en la bahía de Abukir en 2000."
+      },
+      "sights": [
+        {
+          "en": "Temple of Amun-Gereb",
+          "es": "Templo de Amón-Gereb",
+          "from": -600,
+          "to": -150,
+          "c": true
+        },
+        {
+          "en": "Decree stela of Nectanebo I",
+          "es": "Estela del decreto de Nectanebo I",
+          "from": -380
+        },
+        {
+          "en": "Colossal statues of a king, a queen and Hapi",
+          "es": "Estatuas colosales de un rey, una reina y Hapi",
+          "from": -300,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": -700,
+          "c": true,
+          "en": "Thonis guards the Canopic mouth of the Nile",
+          "es": "Tonis vigila la boca canópica del Nilo"
+        },
+        {
+          "y": -380,
+          "en": "Nectanebo I sets up a stela taxing Greek imports for the goddess Neith",
+          "es": "Nectanebo I erige una estela que grava las importaciones griegas en favor de la diosa Neit"
+        },
+        {
+          "y": -331,
+          "en": "Alexandria is founded nearby and slowly takes over its trade",
+          "es": "Se funda Alejandría cerca y poco a poco se queda con su comercio"
+        },
+        {
+          "y": -150,
+          "c": true,
+          "en": "The temple of Amun-Gereb collapses into the sinking ground",
+          "es": "El templo de Amón-Gereb se desploma en el terreno que se hunde"
+        },
+        {
+          "y": 800,
+          "c": true,
+          "en": "The last parts of the city slip beneath the sea",
+          "es": "Las últimas partes de la ciudad desaparecen bajo el mar"
+        },
+        {
+          "y": 2000,
+          "en": "Franck Goddio's divers find the city in Abu Qir Bay",
+          "es": "Los buzos de Franck Goddio encuentran la ciudad en la bahía de Abukir"
+        }
+      ],
+      "sources": [
+        "Goddio 2007, The Topography and Excavation of Heracleion-Thonis and East Canopus (1996–2006)",
+        "Goddio & Masson-Berghoff 2016, Sunken Cities: Egypt's Lost Worlds"
+      ]
+    },
+    {
+      "id": "aswan",
+      "name": {
+        "en": "Elephantine / Aswan",
+        "es": "Elefantina / Asuán"
+      },
+      "names": [
+        {
+          "from": -3000,
+          "to": -332,
+          "en": "Abu",
+          "es": "Abu"
+        },
+        {
+          "from": -332,
+          "to": 640,
+          "en": "Syene and Elephantine",
+          "es": "Siene y Elefantina"
+        },
+        {
+          "from": 640,
+          "en": "Aswan",
+          "es": "Asuán"
+        }
+      ],
+      "at": [
+        32.886,
+        24.086
+      ],
+      "from": -3000,
+      "to": null,
+      "c": true,
+      "today": "city",
+      "todayName": {
+        "en": "Aswan",
+        "es": "Asuán"
+      },
+      "culture": {
+        "en": "Ancient Egyptian",
+        "es": "Antiguo Egipto"
+      },
+      "pop": [
+        [
+          -3000,
+          1000
+        ],
+        [
+          -2000,
+          3000
+        ],
+        [
+          -500,
+          5000
+        ],
+        [
+          300,
+          10000
+        ],
+        [
+          1800,
+          5000
+        ],
+        [
+          2017,
+          300000
+        ]
+      ],
+      "text": {
+        "en": "Abu, 'elephant town', stood on an island at the First Cataract, Egypt's southern frontier with Nubia; expeditions set out south from here, and the quarries across the river gave the red granite of obelisks and colossi.",
+        "es": "Abu, la «ciudad del elefante», se alzaba en una isla junto a la Primera Catarata, la frontera sur de Egipto con Nubia; de aquí partían expediciones hacia el sur, y las canteras de la otra orilla daban el granito rojo de obeliscos y colosos."
+      },
+      "sights": [
+        {
+          "en": "Temple of Satet, Elephantine",
+          "es": "Templo de Satet, Elefantina",
+          "from": -3000,
+          "c": true
+        },
+        {
+          "en": "Tombs of the Nobles, Qubbet el-Hawa",
+          "es": "Tumbas de los Nobles, Qubbet el-Hawa",
+          "from": -2300,
+          "c": true
+        },
+        {
+          "en": "Unfinished Obelisk",
+          "es": "Obelisco Inacabado",
+          "from": -1470,
+          "c": true
+        },
+        {
+          "en": "Temple of Isis at Philae",
+          "es": "Templo de Isis en File",
+          "from": -280,
+          "c": true
+        },
+        {
+          "en": "Aswan High Dam",
+          "es": "Presa Alta de Asuán",
+          "from": 1970
+        }
+      ],
+      "events": [
+        {
+          "y": -3000,
+          "c": true,
+          "en": "A fortress town guards Egypt's border at the First Cataract",
+          "es": "Una ciudad fortificada guarda la frontera de Egipto en la Primera Catarata"
+        },
+        {
+          "y": -2280,
+          "c": true,
+          "en": "Harkhuf, a lord of Elephantine, leads caravans deep into Nubia",
+          "es": "Herjuf, señor de Elefantina, guía caravanas hasta el interior de Nubia"
+        },
+        {
+          "y": -410,
+          "en": "The Jewish garrison's temple is destroyed, as told in the Elephantine papyri",
+          "es": "Es destruido el templo de la guarnición judía, según narran los papiros de Elefantina"
+        },
+        {
+          "y": -240,
+          "c": true,
+          "en": "Eratosthenes uses the noon sun at Syene to measure the Earth",
+          "es": "Eratóstenes usa el sol del mediodía en Siene para medir la Tierra"
+        },
+        {
+          "y": 1970,
+          "en": "The High Dam is finished, creating Lake Nasser",
+          "es": "Se termina la Presa Alta, que crea el lago Nasser"
+        }
+      ],
+      "sources": [
+        "Kemp 2006, Ancient Egypt: Anatomy of a Civilization",
+        "Elephantine excavation reports, German Archaeological Institute Cairo (MDAIK)",
+        "Porten 1968, Archives from Elephantine"
+      ]
+    },
+    {
+      "id": "cairo",
+      "name": {
+        "en": "Cairo",
+        "es": "El Cairo"
+      },
+      "names": [
+        {
+          "from": 641,
+          "to": 969,
+          "en": "Fustat",
+          "es": "Fustat"
+        },
+        {
+          "from": 969,
+          "en": "Cairo",
+          "es": "El Cairo"
+        }
+      ],
+      "at": [
+        31.25,
+        30.035
+      ],
+      "from": 641,
+      "to": null,
+      "c": true,
+      "today": "city",
+      "culture": {
+        "en": "Arab and Islamic (Fatimid, Ayyubid, Mamluk)",
+        "es": "Árabe e islámica (fatimí, ayubí, mameluca)"
+      },
+      "pop": [
+        [
+          641,
+          10000
+        ],
+        [
+          800,
+          100000
+        ],
+        [
+          1000,
+          135000
+        ],
+        [
+          1200,
+          200000
+        ],
+        [
+          1340,
+          450000
+        ],
+        [
+          1350,
+          300000
+        ],
+        [
+          1500,
+          400000
+        ],
+        [
+          1800,
+          250000
+        ],
+        [
+          1900,
+          600000
+        ],
+        [
+          2023,
+          10000000
+        ]
+      ],
+      "text": {
+        "en": "Fustat grew from the camp of the Arab conquerors beside the Roman fortress of Babylon; the Fatimids then built al-Qahira, 'the Victorious', to its north, and the joined cities became the greatest metropolis of the Islamic world.",
+        "es": "Fustat nació del campamento de los conquistadores árabes junto a la fortaleza romana de Babilonia; luego los fatimíes construyeron al norte al-Qahira, «la Victoriosa», y las dos ciudades unidas fueron la mayor metrópoli del mundo islámico."
+      },
+      "sights": [
+        {
+          "en": "Mosque of Amr ibn al-As",
+          "es": "Mezquita de Amr ibn al-As",
+          "from": 641
+        },
+        {
+          "en": "Mosque of Ibn Tulun",
+          "es": "Mezquita de Ibn Tulun",
+          "from": 879
+        },
+        {
+          "en": "Al-Azhar Mosque",
+          "es": "Mezquita de al-Azhar",
+          "from": 972
+        },
+        {
+          "en": "Bab Zuweila",
+          "es": "Bab Zuweila",
+          "from": 1092
+        },
+        {
+          "en": "Citadel of Saladin",
+          "es": "Ciudadela de Saladino",
+          "from": 1176
+        },
+        {
+          "en": "Mosque-Madrasa of Sultan Hasan",
+          "es": "Mezquita-madrasa del sultán Hasán",
+          "from": 1363
+        }
+      ],
+      "events": [
+        {
+          "y": 641,
+          "en": "Amr ibn al-As founds Fustat beside the fortress of Babylon",
+          "es": "Amr ibn al-As funda Fustat junto a la fortaleza de Babilonia"
+        },
+        {
+          "y": 969,
+          "en": "The Fatimids conquer Egypt and found al-Qahira as their palace city",
+          "es": "Los fatimíes conquistan Egipto y fundan al-Qahira como ciudad palaciega"
+        },
+        {
+          "y": 1168,
+          "en": "Fustat is set on fire to keep it from the Crusaders",
+          "es": "Fustat es incendiada para que no caiga en manos de los cruzados"
+        },
+        {
+          "y": 1176,
+          "en": "Saladin begins the Citadel and walls to enclose both cities",
+          "es": "Saladino comienza la Ciudadela y las murallas que rodean ambas ciudades"
+        },
+        {
+          "y": 1250,
+          "en": "The Mamluks seize power and rule their empire from Cairo",
+          "es": "Los mamelucos toman el poder y gobiernan su imperio desde El Cairo"
+        },
+        {
+          "y": 1348,
+          "en": "The Black Death kills perhaps a third of the people",
+          "es": "La peste negra mata quizá a un tercio de la población"
+        },
+        {
+          "y": 1517,
+          "en": "The Ottomans take Cairo",
+          "es": "Los otomanos toman El Cairo"
+        }
+      ],
+      "whs": 89,
+      "sources": [
+        "Abu-Lughod 1971, Cairo: 1001 Years of the City Victorious",
+        "Raymond 2000, Cairo",
+        "Kubiak 1987, Al-Fustat: Its Foundation and Early Urban Development",
+        "Chandler 1987, Four Thousand Years of Urban Growth"
+      ]
+    },
+    {
+      "id": "kerma",
+      "name": {
+        "en": "Kerma",
+        "es": "Kerma"
+      },
+      "at": [
+        30.408,
+        19.601
+      ],
+      "from": -2500,
+      "to": -1450,
+      "c": true,
+      "today": "ruins",
+      "culture": {
+        "en": "Kingdom of Kush (Kerma culture)",
+        "es": "Reino de Kush (cultura de Kerma)"
+      },
+      "pop": [
+        [
+          -2500,
+          1000
+        ],
+        [
+          -2000,
+          3000
+        ],
+        [
+          -1700,
+          10000
+        ],
+        [
+          -1500,
+          5000
+        ],
+        [
+          -1450,
+          1000
+        ]
+      ],
+      "text": {
+        "en": "Capital of Kush, the first great kingdom of inner Africa, which rivalled Egypt and raided it; its mud-brick temple, the Western Deffufa, still stands, and its kings were buried in huge mounds with hundreds of retainers.",
+        "es": "Capital de Kush, el primer gran reino del interior de África, que rivalizó con Egipto y llegó a saquearlo; su templo de adobe, la Deffufa Occidental, sigue en pie, y sus reyes se enterraban en enormes túmulos con cientos de servidores."
+      },
+      "sights": [
+        {
+          "en": "Western Deffufa",
+          "es": "Deffufa Occidental",
+          "from": -2000,
+          "c": true
+        },
+        {
+          "en": "Eastern Deffufa",
+          "es": "Deffufa Oriental",
+          "from": -1750,
+          "c": true
+        },
+        {
+          "en": "Royal burial mounds",
+          "es": "Túmulos reales",
+          "from": -1750,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": -2500,
+          "c": true,
+          "en": "A town grows by the Nile above the Third Cataract",
+          "es": "Una ciudad crece junto al Nilo, más arriba de la Tercera Catarata"
+        },
+        {
+          "y": -1750,
+          "c": true,
+          "en": "Classic Kerma: kings are buried in mounds up to 90 m across",
+          "es": "Kerma clásico: los reyes se entierran en túmulos de hasta 90 m de diámetro"
+        },
+        {
+          "y": -1575,
+          "c": true,
+          "en": "Kushite armies raid deep into Upper Egypt",
+          "es": "Los ejércitos kushitas saquean el Alto Egipto"
+        },
+        {
+          "y": -1500,
+          "c": true,
+          "en": "Thutmose I conquers Kush and Kerma falls",
+          "es": "Tutmosis I conquista Kush y cae Kerma"
+        },
+        {
+          "y": 1913,
+          "en": "George Reisner digs the royal mounds",
+          "es": "George Reisner excava los túmulos reales"
+        },
+        {
+          "y": 2003,
+          "en": "Charles Bonnet finds a buried cache of statues of Kushite pharaohs nearby",
+          "es": "Charles Bonnet halla cerca un escondite con estatuas de faraones kushitas"
+        }
+      ],
+      "sources": [
+        "Bonnet 1990, Kerma, royaume de Nubie",
+        "Reisner 1923, Excavations at Kerma",
+        "Connah 2016, African Civilizations (3rd ed.)"
+      ]
+    },
+    {
+      "id": "napata",
+      "name": {
+        "en": "Napata",
+        "es": "Napata"
+      },
+      "at": [
+        31.828,
+        18.535
+      ],
+      "from": -1450,
+      "to": 300,
+      "c": true,
+      "today": "ruins",
+      "todayName": {
+        "en": "Karima",
+        "es": "Karima"
+      },
+      "culture": {
+        "en": "Egyptian New Kingdom, then Kingdom of Kush",
+        "es": "Imperio Nuevo egipcio, luego reino de Kush"
+      },
+      "pop": [
+        [
+          -1450,
+          2000
+        ],
+        [
+          -1100,
+          3000
+        ],
+        [
+          -700,
+          10000
+        ],
+        [
+          -591,
+          8000
+        ],
+        [
+          -300,
+          5000
+        ],
+        [
+          -24,
+          3000
+        ],
+        [
+          300,
+          500
+        ]
+      ],
+      "text": {
+        "en": "Founded by the Egyptians at the holy mountain of Jebel Barkal, Napata became the royal city of Kush, whose kings conquered Egypt and ruled it as the 25th dynasty; they were buried in the steep pyramids of el-Kurru and Nuri.",
+        "es": "Fundada por los egipcios junto a la montaña sagrada de Jebel Barkal, Napata se convirtió en la ciudad real de Kush, cuyos reyes conquistaron Egipto y lo gobernaron como dinastía XXV; se enterraron en las empinadas pirámides de el-Kurru y Nuri."
+      },
+      "sights": [
+        {
+          "en": "Great Temple of Amun at Jebel Barkal",
+          "es": "Gran Templo de Amón en Jebel Barkal",
+          "from": -1450,
+          "c": true
+        },
+        {
+          "en": "Pyramids of el-Kurru",
+          "es": "Pirámides de el-Kurru",
+          "from": -750,
+          "c": true
+        },
+        {
+          "en": "Temple of Mut, built by Taharqa",
+          "es": "Templo de Mut, obra de Taharqa",
+          "from": -680,
+          "c": true
+        },
+        {
+          "en": "Pyramids of Nuri",
+          "es": "Pirámides de Nuri",
+          "from": -664,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": -1450,
+          "c": true,
+          "en": "Thutmose III sets up a temple of Amun at the foot of Jebel Barkal",
+          "es": "Tutmosis III levanta un templo de Amón al pie de Jebel Barkal"
+        },
+        {
+          "y": -730,
+          "c": true,
+          "en": "King Piye marches north from Napata and conquers Egypt",
+          "es": "El rey Piye marcha al norte desde Napata y conquista Egipto"
+        },
+        {
+          "y": -664,
+          "en": "Taharqa, pharaoh of Egypt and Kush, is buried in the first pyramid at Nuri",
+          "es": "Taharqa, faraón de Egipto y Kush, es enterrado en la primera pirámide de Nuri"
+        },
+        {
+          "y": -591,
+          "en": "An Egyptian army sent by Psamtik II sacks Napata",
+          "es": "Un ejército egipcio enviado por Psamético II saquea Napata"
+        },
+        {
+          "y": -24,
+          "c": true,
+          "en": "A Roman army under Petronius sacks the city",
+          "es": "Un ejército romano al mando de Petronio saquea la ciudad"
+        }
+      ],
+      "whs": 1073,
+      "sources": [
+        "Török 1997, The Kingdom of Kush: Handbook of the Napatan-Meroitic Civilization",
+        "Welsby 1996, The Kingdom of Kush: The Napatan and Meroitic Empires",
+        "Connah 2016, African Civilizations (3rd ed.)"
+      ]
+    },
+    {
+      "id": "meroe",
+      "name": {
+        "en": "Meroë",
+        "es": "Meroe"
+      },
+      "at": [
+        33.722,
+        16.934
+      ],
+      "from": -800,
+      "to": 350,
+      "c": true,
+      "today": "ruins",
+      "culture": {
+        "en": "Kingdom of Kush (Meroitic)",
+        "es": "Reino de Kush (meroítico)"
+      },
+      "pop": [
+        [
+          -800,
+          2000
+        ],
+        [
+          -500,
+          8000
+        ],
+        [
+          -200,
+          15000
+        ],
+        [
+          1,
+          20000
+        ],
+        [
+          250,
+          10000
+        ],
+        [
+          350,
+          2000
+        ]
+      ],
+      "text": {
+        "en": "Royal city of Kush for some six centuries, between the Nile and the Atbara, Meroë grew rich on iron, gold and trade with Egypt; its queens, the kandakes, and its kings lie under more than two hundred steep pyramids.",
+        "es": "Ciudad real de Kush durante unos seis siglos, entre el Nilo y el Atbara, Meroe se enriqueció con el hierro, el oro y el comercio con Egipto; sus reinas, las candaces, y sus reyes yacen bajo más de doscientas pirámides empinadas."
+      },
+      "sights": [
+        {
+          "en": "Royal City and palaces",
+          "es": "Ciudad Real y palacios",
+          "from": -500,
+          "to": 350,
+          "c": true
+        },
+        {
+          "en": "Pyramids of the North Cemetery",
+          "es": "Pirámides del Cementerio Norte",
+          "from": -270,
+          "c": true
+        },
+        {
+          "en": "Royal Baths",
+          "es": "Baños Reales",
+          "from": -250,
+          "to": 350,
+          "c": true
+        },
+        {
+          "en": "Temple of Amun",
+          "es": "Templo de Amón",
+          "from": -100,
+          "to": 350,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": -590,
+          "c": true,
+          "en": "After the Egyptian sack of Napata, the court spends more time at Meroë",
+          "es": "Tras el saqueo egipcio de Napata, la corte pasa cada vez más tiempo en Meroe"
+        },
+        {
+          "y": -270,
+          "c": true,
+          "en": "Kings begin to be buried at Meroë instead of Napata",
+          "es": "Los reyes empiezan a enterrarse en Meroe en lugar de Napata"
+        },
+        {
+          "y": -24,
+          "c": true,
+          "en": "Kandake Amanirenas wars with Roman Egypt; Augustus grants peace in 21 BC",
+          "es": "La candace Amanirenas combate al Egipto romano; Augusto concede la paz en el 21 a. C."
+        },
+        {
+          "y": 350,
+          "c": true,
+          "en": "Meroë is in decline when Ezana of Aksum campaigns along the Nile",
+          "es": "Meroe ya está en declive cuando Ezana de Aksum hace campaña a lo largo del Nilo"
+        },
+        {
+          "y": 1834,
+          "en": "Treasure hunter Giuseppe Ferlini knocks the tops off pyramids",
+          "es": "El cazatesoros Giuseppe Ferlini derriba la cima de varias pirámides"
+        }
+      ],
+      "whs": 1336,
+      "sources": [
+        "Török 1997, The Kingdom of Kush: Handbook of the Napatan-Meroitic Civilization",
+        "Shinnie 1967, Meroe: A Civilization of the Sudan",
+        "Welsby 1996, The Kingdom of Kush: The Napatan and Meroitic Empires",
+        "Edwards 2004, The Nubian Past"
+      ]
+    },
+    {
+      "id": "old-dongola",
+      "name": {
+        "en": "Old Dongola",
+        "es": "Antigua Dongola"
+      },
+      "names": [
+        {
+          "from": 500,
+          "to": 1800,
+          "en": "Dongola",
+          "es": "Dongola"
+        }
+      ],
+      "at": [
+        30.744,
+        18.223
+      ],
+      "from": 500,
+      "to": 1800,
+      "c": true,
+      "today": "ruins",
+      "culture": {
+        "en": "Kingdom of Makuria (Christian Nubia)",
+        "es": "Reino de Makuria (Nubia cristiana)"
+      },
+      "pop": [
+        [
+          500,
+          1000
+        ],
+        [
+          900,
+          10000
+        ],
+        [
+          1250,
+          10000
+        ],
+        [
+          1400,
+          5000
+        ],
+        [
+          1650,
+          3000
+        ],
+        [
+          1800,
+          500
+        ]
+      ],
+      "text": {
+        "en": "Capital of Makuria, the Christian kingdom of Nubia, which held off the Arab armies in 652 and traded with Egypt under a treaty for six centuries; its throne hall, later a mosque, still stands above the Nile.",
+        "es": "Capital de Makuria, el reino cristiano de Nubia, que resistió a los ejércitos árabes en 652 y comerció con Egipto bajo un tratado durante seis siglos; su sala del trono, luego mezquita, sigue en pie sobre el Nilo."
+      },
+      "sights": [
+        {
+          "en": "Citadel walls",
+          "es": "Murallas de la ciudadela",
+          "from": 550,
+          "c": true
+        },
+        {
+          "en": "Throne Hall (a mosque from 1317)",
+          "es": "Sala del Trono (mezquita desde 1317)",
+          "from": 850,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": 500,
+          "c": true,
+          "en": "A fortified town is built on the east bank of the Nile",
+          "es": "Se construye una ciudad fortificada en la orilla este del Nilo"
+        },
+        {
+          "y": 652,
+          "en": "An Arab army besieges Dongola and fails; the Baqt treaty follows",
+          "es": "Un ejército árabe asedia Dongola sin éxito; le sigue el tratado del Baqt"
+        },
+        {
+          "y": 1276,
+          "en": "A Mamluk army takes the city",
+          "es": "Un ejército mameluco toma la ciudad"
+        },
+        {
+          "y": 1317,
+          "en": "The throne hall is turned into a mosque",
+          "es": "La sala del trono se convierte en mezquita"
+        },
+        {
+          "y": 1964,
+          "en": "Polish archaeologists begin digging the city",
+          "es": "Arqueólogos polacos comienzan a excavar la ciudad"
+        }
+      ],
+      "sources": [
+        "Godlewski 2013, Dongola – Ancient Tungul: Archaeological Guide",
+        "Welsby 2002, The Medieval Kingdoms of Nubia",
+        "Edwards 2004, The Nubian Past"
+      ]
+    },
+    {
+      "id": "aksum",
+      "name": {
+        "en": "Aksum",
+        "es": "Aksum"
+      },
+      "at": [
+        38.719,
+        14.131
+      ],
+      "from": -100,
+      "to": null,
+      "c": true,
+      "today": "city",
+      "culture": {
+        "en": "Kingdom of Aksum",
+        "es": "Reino de Aksum"
+      },
+      "pop": [
+        [
+          -100,
+          2000
+        ],
+        [
+          350,
+          20000
+        ],
+        [
+          600,
+          15000
+        ],
+        [
+          900,
+          3000
+        ],
+        [
+          1500,
+          3000
+        ],
+        [
+          2015,
+          65000
+        ]
+      ],
+      "text": {
+        "en": "Capital of a trading empire that minted its own coins and linked Rome and India through the Red Sea; its kings became Christian in the 4th century and raised giant carved granite stelae over their tombs.",
+        "es": "Capital de un imperio comercial que acuñaba su propia moneda y unía Roma con la India por el mar Rojo; sus reyes se hicieron cristianos en el siglo IV y erigieron gigantescas estelas de granito tallado sobre sus tumbas."
+      },
+      "sights": [
+        {
+          "en": "Obelisk of Aksum (Stele 2)",
+          "es": "Obelisco de Aksum (Estela 2)",
+          "from": 300,
+          "c": true
+        },
+        {
+          "en": "King Ezana's Stele",
+          "es": "Estela del rey Ezana",
+          "from": 330,
+          "c": true
+        },
+        {
+          "en": "Ezana Stone inscription",
+          "es": "Piedra de Ezana",
+          "from": 340,
+          "c": true
+        },
+        {
+          "en": "Tombs of Kaleb and Gebre Meskel",
+          "es": "Tumbas de Kaleb y Gebre Meskel",
+          "from": 530,
+          "c": true
+        },
+        {
+          "en": "Old Church of St Mary of Zion",
+          "es": "Antigua iglesia de Santa María de Sion",
+          "from": 1665,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": 50,
+          "c": true,
+          "en": "The Periplus of the Erythraean Sea names Aksum as the source of ivory for Adulis",
+          "es": "El Periplo del mar Eritreo cita Aksum como fuente del marfil que llega a Adulis"
+        },
+        {
+          "y": 270,
+          "c": true,
+          "en": "Kings of Aksum begin to strike gold, silver and bronze coins",
+          "es": "Los reyes de Aksum empiezan a acuñar monedas de oro, plata y bronce"
+        },
+        {
+          "y": 340,
+          "c": true,
+          "en": "King Ezana becomes a Christian; the cross replaces the crescent on his coins",
+          "es": "El rey Ezana se hace cristiano; la cruz sustituye a la media luna en sus monedas"
+        },
+        {
+          "y": 525,
+          "c": true,
+          "en": "King Kaleb crosses the Red Sea and conquers Himyar in Yemen",
+          "es": "El rey Kaleb cruza el mar Rojo y conquista Himyar, en Yemen"
+        },
+        {
+          "y": 615,
+          "c": true,
+          "en": "Early followers of Muhammad find refuge with the Aksumite king",
+          "es": "Los primeros seguidores de Mahoma encuentran refugio con el rey aksumita"
+        },
+        {
+          "y": 1937,
+          "en": "Italian troops carry the Obelisk of Aksum off to Rome",
+          "es": "Las tropas italianas se llevan el Obelisco de Aksum a Roma"
+        },
+        {
+          "y": 2005,
+          "en": "The obelisk is returned; it is raised again in 2008",
+          "es": "El obelisco es devuelto y se vuelve a erigir en 2008"
+        }
+      ],
+      "whs": 15,
+      "sources": [
+        "Phillipson 2012, Foundations of an African Civilisation: Aksum and the Northern Horn",
+        "Munro-Hay 1991, Aksum: An African Civilisation of Late Antiquity",
+        "Phillipson 1998, Ancient Ethiopia"
+      ]
+    },
+    {
+      "id": "adulis",
+      "name": {
+        "en": "Adulis",
+        "es": "Adulis"
+      },
+      "at": [
+        39.66,
+        15.26
+      ],
+      "from": -100,
+      "to": 700,
+      "c": true,
+      "today": "ruins",
+      "culture": {
+        "en": "Kingdom of Aksum",
+        "es": "Reino de Aksum"
+      },
+      "pop": [
+        [
+          -100,
+          2000
+        ],
+        [
+          300,
+          8000
+        ],
+        [
+          550,
+          10000
+        ],
+        [
+          700,
+          1000
+        ]
+      ],
+      "text": {
+        "en": "The Red Sea port of Aksum, from which ivory, gold and incense left for Egypt, Arabia and India; a 6th-century traveller copied its Greek royal inscriptions before the town declined and was buried under silt.",
+        "es": "El puerto de Aksum en el mar Rojo, de donde salían marfil, oro e incienso hacia Egipto, Arabia y la India; un viajero del siglo VI copió sus inscripciones reales griegas antes de que la ciudad decayera y quedara cubierta de limo."
+      },
+      "sights": [
+        {
+          "en": "Royal throne inscription (Monumentum Adulitanum)",
+          "es": "Trono con inscripción real (Monumentum Adulitanum)",
+          "from": 200,
+          "to": 700,
+          "c": true
+        },
+        {
+          "en": "Basilica churches",
+          "es": "Iglesias basilicales",
+          "from": 500,
+          "to": 700,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": 50,
+          "c": true,
+          "en": "The Periplus of the Erythraean Sea describes Adulis as Aksum's market port",
+          "es": "El Periplo del mar Eritreo describe Adulis como el puerto comercial de Aksum"
+        },
+        {
+          "y": 518,
+          "c": true,
+          "en": "Cosmas Indicopleustes copies its Greek inscriptions for the king of Aksum",
+          "es": "Cosmas Indicopleustes copia sus inscripciones griegas para el rey de Aksum"
+        },
+        {
+          "y": 525,
+          "c": true,
+          "en": "King Kaleb's fleet sails from here to conquer Himyar",
+          "es": "La flota del rey Kaleb zarpa de aquí para conquistar Himyar"
+        },
+        {
+          "y": 700,
+          "c": true,
+          "en": "Red Sea trade declines and the town is left",
+          "es": "El comercio del mar Rojo decae y la ciudad queda abandonada"
+        },
+        {
+          "y": 1906,
+          "en": "Roberto Paribeni excavates a church and houses",
+          "es": "Roberto Paribeni excava una iglesia y varias casas"
+        }
+      ],
+      "sources": [
+        "Peacock & Blue 2007, The Ancient Red Sea Port of Adulis, Eritrea",
+        "Munro-Hay 1991, Aksum: An African Civilisation of Late Antiquity",
+        "Phillipson 2012, Foundations of an African Civilisation: Aksum and the Northern Horn"
+      ]
+    },
+    {
+      "id": "lalibela",
+      "name": {
+        "en": "Lalibela",
+        "es": "Lalibela"
+      },
+      "names": [
+        {
+          "from": 1150,
+          "to": 1300,
+          "en": "Roha",
+          "es": "Roha"
+        },
+        {
+          "from": 1300,
+          "en": "Lalibela",
+          "es": "Lalibela"
+        }
+      ],
+      "at": [
+        39.041,
+        12.031
+      ],
+      "from": 1150,
+      "to": null,
+      "c": true,
+      "today": "city",
+      "culture": {
+        "en": "Zagwe dynasty (Ethiopian Christian)",
+        "es": "Dinastía zagüe (cristianismo etíope)"
+      },
+      "pop": [
+        [
+          1150,
+          1000
+        ],
+        [
+          1220,
+          5000
+        ],
+        [
+          1500,
+          2000
+        ],
+        [
+          2007,
+          15000
+        ]
+      ],
+      "text": {
+        "en": "Roha, seat of the Zagwe kings, was renamed after King Lalibela, who by tradition had its eleven churches cut down into the living rock as a new Jerusalem; it remains a great place of Ethiopian pilgrimage.",
+        "es": "Roha, sede de los reyes zagües, tomó el nombre del rey Lalibela, quien según la tradición hizo tallar en la roca viva sus once iglesias como una nueva Jerusalén; sigue siendo un gran lugar de peregrinación etíope."
+      },
+      "sights": [
+        {
+          "en": "Bete Medhane Alem",
+          "es": "Bete Medhane Alem",
+          "from": 1200,
+          "c": true
+        },
+        {
+          "en": "Bete Maryam",
+          "es": "Bete Maryam",
+          "from": 1200,
+          "c": true
+        },
+        {
+          "en": "Bete Amanuel",
+          "es": "Bete Amanuel",
+          "from": 1200,
+          "c": true
+        },
+        {
+          "en": "Bete Giyorgis",
+          "es": "Bete Giyorgis",
+          "from": 1220,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": 1150,
+          "c": true,
+          "en": "The Zagwe kings make Roha their royal seat",
+          "es": "Los reyes zagües hacen de Roha su sede real"
+        },
+        {
+          "y": 1200,
+          "c": true,
+          "en": "Under King Lalibela the rock-hewn churches are carved",
+          "es": "Bajo el rey Lalibela se tallan las iglesias excavadas en la roca"
+        },
+        {
+          "y": 1270,
+          "en": "Yekuno Amlak overthrows the Zagwe and founds the Solomonic dynasty",
+          "es": "Yekuno Amlak derroca a los zagües y funda la dinastía salomónica"
+        },
+        {
+          "y": 1521,
+          "c": true,
+          "en": "The Portuguese priest Francisco Álvares describes the churches",
+          "es": "El sacerdote portugués Francisco Álvares describe las iglesias"
+        },
+        {
+          "y": 1978,
+          "en": "Among the first sites inscribed on the World Heritage List",
+          "es": "Entre los primeros sitios inscritos en la Lista del Patrimonio Mundial"
+        }
+      ],
+      "whs": 18,
+      "sources": [
+        "Phillipson 2009, Ancient Churches of Ethiopia",
+        "Mercier & Lepage 2012, Lalibela: Wonder of Ethiopia",
+        "Pankhurst 1982, History of Ethiopian Towns from the Middle Ages to the Early Nineteenth Century"
+      ]
+    },
+    {
+      "id": "gondar",
+      "name": {
+        "en": "Gondar",
+        "es": "Gondar"
+      },
+      "at": [
+        37.4697,
+        12.6081
+      ],
+      "from": 1636,
+      "to": null,
+      "c": true,
+      "today": "city",
+      "culture": {
+        "en": "Solomonic Ethiopian Empire",
+        "es": "Imperio etíope salomónico"
+      },
+      "pop": [
+        [
+          1636,
+          10000
+        ],
+        [
+          1700,
+          60000
+        ],
+        [
+          1800,
+          30000
+        ],
+        [
+          1900,
+          5000
+        ],
+        [
+          2007,
+          210000
+        ]
+      ],
+      "text": {
+        "en": "Emperor Fasilides made Gondar the first fixed capital of Ethiopia in 1636; for two centuries emperors built castles, churches and baths here in a style mixing Ethiopian, Indian and Portuguese ideas.",
+        "es": "El emperador Fasilidas hizo de Gondar la primera capital fija de Etiopía en 1636; durante dos siglos los emperadores construyeron aquí castillos, iglesias y baños con un estilo que mezcla ideas etíopes, indias y portuguesas."
+      },
+      "sights": [
+        {
+          "en": "Castle of Fasilides",
+          "es": "Castillo de Fasilidas",
+          "from": 1640,
+          "c": true
+        },
+        {
+          "en": "Debre Berhan Selassie Church",
+          "es": "Iglesia de Debre Berhan Selassie",
+          "from": 1690,
+          "c": true
+        },
+        {
+          "en": "Fasilides' Bath",
+          "es": "Baño de Fasilidas",
+          "from": 1700,
+          "c": true
+        },
+        {
+          "en": "Palace of Empress Mentewab (Qusquam)",
+          "es": "Palacio de la emperatriz Mentewab (Qusquam)",
+          "from": 1740,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": 1636,
+          "en": "Emperor Fasilides founds his capital at Gondar",
+          "es": "El emperador Fasilidas funda su capital en Gondar"
+        },
+        {
+          "y": 1769,
+          "en": "The Era of the Princes begins: emperors become puppets of the nobles",
+          "es": "Comienza la Era de los Príncipes: los emperadores son títeres de los nobles"
+        },
+        {
+          "y": 1855,
+          "en": "Tewodros II is crowned and moves the court away",
+          "es": "Teodoro II es coronado y traslada la corte a otro lugar"
+        },
+        {
+          "y": 1888,
+          "en": "Sudanese Mahdist troops sack Gondar and burn its churches",
+          "es": "Tropas mahdistas sudanesas saquean Gondar y queman sus iglesias"
+        }
+      ],
+      "whs": 19,
+      "sources": [
+        "Pankhurst 1982, History of Ethiopian Towns from the Middle Ages to the Early Nineteenth Century",
+        "Chandler 1987, Four Thousand Years of Urban Growth"
+      ]
+    },
+    {
+      "id": "mogadishu",
+      "name": {
+        "en": "Mogadishu",
+        "es": "Mogadiscio"
+      },
+      "at": [
+        45.343,
+        2.036
+      ],
+      "from": 900,
+      "to": null,
+      "c": true,
+      "today": "city",
+      "culture": {
+        "en": "Somali (Sultanate of Mogadishu)",
+        "es": "Somalí (sultanato de Mogadiscio)"
+      },
+      "pop": [
+        [
+          900,
+          2000
+        ],
+        [
+          1330,
+          15000
+        ],
+        [
+          1900,
+          10000
+        ],
+        [
+          2020,
+          2500000
+        ]
+      ],
+      "text": {
+        "en": "A Muslim trading town on the Benadir coast that grew rich on gold, ivory and cloth; Ibn Battuta found a powerful sultan there in 1331, and its old Hamar Weyne quarter keeps mosques with 13th-century inscriptions.",
+        "es": "Ciudad comercial musulmana de la costa de Benadir que se enriqueció con el oro, el marfil y los tejidos; Ibn Battuta encontró allí un poderoso sultán en 1331, y su viejo barrio de Hamar Weyne conserva mezquitas con inscripciones del siglo XIII."
+      },
+      "sights": [
+        {
+          "en": "Minaret of the Jama'a Mosque",
+          "es": "Alminar de la mezquita Jama'a",
+          "from": 1238
+        },
+        {
+          "en": "Arba'a Rukun Mosque",
+          "es": "Mezquita de Arba'a Rukun",
+          "from": 1269,
+          "c": true
+        },
+        {
+          "en": "Fakr ad-Din Mosque",
+          "es": "Mezquita de Fajr ad-Din",
+          "from": 1269
+        }
+      ],
+      "events": [
+        {
+          "y": 900,
+          "c": true,
+          "en": "Arab and Persian traders settle among the Somali on the coast",
+          "es": "Comerciantes árabes y persas se asientan entre los somalíes de la costa"
+        },
+        {
+          "y": 1331,
+          "en": "Ibn Battuta visits and describes its sultan, markets and fine cloth",
+          "es": "Ibn Battuta la visita y describe a su sultán, sus mercados y sus finas telas"
+        },
+        {
+          "y": 1499,
+          "en": "Vasco da Gama's ships bombard the town on their way home from India",
+          "es": "Los barcos de Vasco da Gama bombardean la ciudad en su regreso de la India"
+        },
+        {
+          "y": 1960,
+          "en": "Capital of independent Somalia",
+          "es": "Capital de la Somalia independiente"
+        },
+        {
+          "y": 1991,
+          "en": "Civil war wrecks the city",
+          "es": "La guerra civil devasta la ciudad"
+        }
+      ],
+      "sources": [
+        "Chittick 1982, Mediaeval Mogadishu (Paideuma 28)",
+        "Horton & Middleton 2000, The Swahili",
+        "Connah 2016, African Civilizations (3rd ed.)"
+      ]
+    },
+    {
+      "id": "kilwa-kisiwani",
+      "name": {
+        "en": "Kilwa Kisiwani",
+        "es": "Kilwa Kisiwani"
+      },
+      "names": [
+        {
+          "from": 900,
+          "to": 1850,
+          "en": "Kilwa",
+          "es": "Kilwa"
+        }
+      ],
+      "at": [
+        39.514,
+        -8.957
+      ],
+      "from": 900,
+      "to": 1850,
+      "c": true,
+      "today": "village",
+      "culture": {
+        "en": "Swahili (Kilwa Sultanate)",
+        "es": "Suajili (sultanato de Kilwa)"
+      },
+      "pop": [
+        [
+          900,
+          1000
+        ],
+        [
+          1300,
+          10000
+        ],
+        [
+          1500,
+          12000
+        ],
+        [
+          1600,
+          3000
+        ],
+        [
+          1850,
+          500
+        ]
+      ],
+      "text": {
+        "en": "The richest of the Swahili city-states, Kilwa controlled the gold that came down from Great Zimbabwe through Sofala; Ibn Battuta called it one of the most beautiful towns in the world, and the Portuguese sacked it in 1505.",
+        "es": "La más rica de las ciudades-estado suajilis, Kilwa controlaba el oro que bajaba de Gran Zimbabue por Sofala; Ibn Battuta la llamó una de las ciudades más bellas del mundo, y los portugueses la saquearon en 1505."
+      },
+      "sights": [
+        {
+          "en": "Great Mosque",
+          "es": "Gran Mezquita",
+          "from": 1100,
+          "c": true
+        },
+        {
+          "en": "Husuni Kubwa palace",
+          "es": "Palacio de Husuni Kubwa",
+          "from": 1320,
+          "c": true
+        },
+        {
+          "en": "Small Domed Mosque",
+          "es": "Pequeña Mezquita de las Cúpulas",
+          "from": 1450,
+          "c": true
+        },
+        {
+          "en": "Gereza fort",
+          "es": "Fuerte de Gereza",
+          "from": 1505
+        },
+        {
+          "en": "Makutani palace",
+          "es": "Palacio de Makutani",
+          "from": 1750,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": 1000,
+          "c": true,
+          "en": "By tradition, Ali ibn al-Hasan of Shiraz founds the ruling dynasty",
+          "es": "Según la tradición, Ali ibn al-Hasan de Shiraz funda la dinastía gobernante"
+        },
+        {
+          "y": 1300,
+          "c": true,
+          "en": "The Mahdali sultans grow rich on gold shipped from Sofala",
+          "es": "Los sultanes mahdalíes se enriquecen con el oro embarcado en Sofala"
+        },
+        {
+          "y": 1331,
+          "en": "Ibn Battuta visits and praises the town and its generous sultan",
+          "es": "Ibn Battuta la visita y elogia la ciudad y a su generoso sultán"
+        },
+        {
+          "y": 1505,
+          "en": "Francisco de Almeida's Portuguese fleet sacks Kilwa and builds a fort",
+          "es": "La flota portuguesa de Francisco de Almeida saquea Kilwa y construye un fuerte"
+        },
+        {
+          "y": 1850,
+          "c": true,
+          "en": "People move to Kilwa Kivinje on the mainland; the island town is left",
+          "es": "La población se traslada a Kilwa Kivinje, en tierra firme; la ciudad de la isla queda abandonada"
+        },
+        {
+          "y": 1958,
+          "en": "Neville Chittick begins excavating the town",
+          "es": "Neville Chittick comienza a excavar la ciudad"
+        }
+      ],
+      "whs": 144,
+      "sources": [
+        "Chittick 1974, Kilwa: An Islamic Trading City on the East African Coast",
+        "Horton & Middleton 2000, The Swahili",
+        "Connah 2016, African Civilizations (3rd ed.)"
+      ]
+    },
+    {
+      "id": "gedi",
+      "name": {
+        "en": "Gedi",
+        "es": "Gedi"
+      },
+      "at": [
+        40.017,
+        -3.309
+      ],
+      "from": 1100,
+      "to": 1650,
+      "c": true,
+      "today": "ruins",
+      "culture": {
+        "en": "Swahili",
+        "es": "Suajili"
+      },
+      "pop": [
+        [
+          1100,
+          500
+        ],
+        [
+          1450,
+          2500
+        ],
+        [
+          1600,
+          1000
+        ],
+        [
+          1650,
+          200
+        ]
+      ],
+      "text": {
+        "en": "A Swahili stone town hidden in the coastal forest near Malindi, with a great mosque, a palace and houses with their own washrooms; it was left in the 17th century, perhaps as the wells failed and raiders came.",
+        "es": "Ciudad suajili de piedra escondida en el bosque costero cerca de Malindi, con una gran mezquita, un palacio y casas con sus propios aseos; fue abandonada en el siglo XVII, quizá al fallar los pozos y llegar los saqueadores."
+      },
+      "sights": [
+        {
+          "en": "Dated Tomb",
+          "es": "Tumba Fechada",
+          "from": 1399
+        },
+        {
+          "en": "Great Mosque",
+          "es": "Gran Mezquita",
+          "from": 1450,
+          "c": true
+        },
+        {
+          "en": "Palace",
+          "es": "Palacio",
+          "from": 1450,
+          "c": true
+        },
+        {
+          "en": "Town wall",
+          "es": "Muralla de la ciudad",
+          "from": 1500,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": 1100,
+          "c": true,
+          "en": "A Swahili settlement grows in the forest near the coast",
+          "es": "Un asentamiento suajili crece en el bosque cerca de la costa"
+        },
+        {
+          "y": 1399,
+          "en": "A tomb is dated by its Arabic inscription",
+          "es": "Una tumba queda fechada por su inscripción árabe"
+        },
+        {
+          "y": 1450,
+          "c": true,
+          "en": "The town is rebuilt in stone with a great mosque and a palace",
+          "es": "La ciudad se reconstruye en piedra con una gran mezquita y un palacio"
+        },
+        {
+          "y": 1650,
+          "c": true,
+          "en": "Gedi is left and the forest covers it",
+          "es": "Gedi queda abandonada y el bosque la cubre"
+        },
+        {
+          "y": 1948,
+          "en": "James Kirkman begins excavating",
+          "es": "James Kirkman comienza las excavaciones"
+        }
+      ],
+      "whs": 1720,
+      "sources": [
+        "Kirkman 1954, The Arab City of Gedi: Excavations at the Great Mosque",
+        "Kirkman 1963, Gedi: The Palace",
+        "Horton & Middleton 2000, The Swahili"
+      ]
+    },
+    {
+      "id": "great-zimbabwe",
+      "name": {
+        "en": "Great Zimbabwe",
+        "es": "Gran Zimbabue"
+      },
+      "at": [
+        30.934,
+        -20.271
+      ],
+      "from": 1100,
+      "to": 1450,
+      "c": true,
+      "today": "ruins",
+      "culture": {
+        "en": "Shona (Kingdom of Zimbabwe)",
+        "es": "Shona (reino de Zimbabue)"
+      },
+      "pop": [
+        [
+          1100,
+          1000
+        ],
+        [
+          1250,
+          5000
+        ],
+        [
+          1350,
+          18000
+        ],
+        [
+          1420,
+          10000
+        ],
+        [
+          1450,
+          2000
+        ]
+      ],
+      "text": {
+        "en": "Capital of a Shona kingdom that grew rich on cattle and on gold traded down to Kilwa on the coast; its dry-stone walls, the largest ancient structures south of the Sahara, gave the modern country its name.",
+        "es": "Capital de un reino shona que se enriqueció con el ganado y con el oro vendido en la costa a Kilwa; sus muros de piedra seca, las mayores construcciones antiguas al sur del Sahara, dieron nombre al país moderno."
+      },
+      "sights": [
+        {
+          "en": "Hill Complex",
+          "es": "Complejo de la Colina",
+          "from": 1200,
+          "c": true
+        },
+        {
+          "en": "Great Enclosure",
+          "es": "Gran Recinto",
+          "from": 1300,
+          "c": true
+        },
+        {
+          "en": "Conical Tower",
+          "es": "Torre Cónica",
+          "from": 1350,
+          "c": true
+        },
+        {
+          "en": "Valley Enclosures",
+          "es": "Recintos del Valle",
+          "from": 1350,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": 1100,
+          "c": true,
+          "en": "Shona farmers and herders settle the granite hill",
+          "es": "Agricultores y pastores shona se asientan en la colina de granito"
+        },
+        {
+          "y": 1250,
+          "c": true,
+          "en": "The first stone walls are built on the hill",
+          "es": "Se construyen los primeros muros de piedra en la colina"
+        },
+        {
+          "y": 1350,
+          "c": true,
+          "en": "At its height: the Great Enclosure rises and Chinese and Persian wares arrive",
+          "es": "En su apogeo: se alza el Gran Recinto y llegan cerámicas chinas y persas"
+        },
+        {
+          "y": 1450,
+          "c": true,
+          "en": "The city is left as power shifts to Mutapa in the north and Khami in the west",
+          "es": "La ciudad es abandonada cuando el poder pasa a Mutapa, al norte, y a Khami, al oeste"
+        },
+        {
+          "y": 1871,
+          "en": "The German Karl Mauch sees the ruins and wrongly links them to the Queen of Sheba",
+          "es": "El alemán Karl Mauch ve las ruinas y las atribuye erróneamente a la reina de Saba"
+        },
+        {
+          "y": 1929,
+          "en": "Gertrude Caton-Thompson shows that Africans built it",
+          "es": "Gertrude Caton-Thompson demuestra que la construyeron africanos"
+        }
+      ],
+      "whs": 364,
+      "sources": [
+        "Garlake 1973, Great Zimbabwe",
+        "Huffman 1996, Snakes and Crocodiles: Power and Symbolism in Ancient Zimbabwe",
+        "Pikirayi 2001, The Zimbabwe Culture",
+        "Connah 2016, African Civilizations (3rd ed.)"
+      ]
+    },
+    {
+      "id": "mapungubwe",
+      "name": {
+        "en": "Mapungubwe",
+        "es": "Mapungubwe"
+      },
+      "names": [
+        {
+          "from": 1000,
+          "to": 1220,
+          "en": "Bambandyanalo",
+          "es": "Bambandyanalo"
+        },
+        {
+          "from": 1220,
+          "to": 1300,
+          "en": "Mapungubwe",
+          "es": "Mapungubwe"
+        }
+      ],
+      "at": [
+        29.2389,
+        -22.1928
+      ],
+      "from": 1000,
+      "to": 1300,
+      "c": true,
+      "today": "ruins",
+      "culture": {
+        "en": "Kingdom of Mapungubwe",
+        "es": "Reino de Mapungubwe"
+      },
+      "pop": [
+        [
+          1000,
+          1500
+        ],
+        [
+          1200,
+          2000
+        ],
+        [
+          1250,
+          5000
+        ],
+        [
+          1300,
+          1000
+        ]
+      ],
+      "text": {
+        "en": "On a flat-topped hill above the Limpopo, the rulers of southern Africa's first kingdom lived apart from their people and traded gold and ivory to the Indian Ocean; their graves held the famous golden rhinoceros.",
+        "es": "En una colina de cima plana sobre el Limpopo, los gobernantes del primer reino del sur de África vivían apartados de su pueblo y comerciaban oro y marfil con el océano Índico; sus tumbas guardaban el famoso rinoceronte de oro."
+      },
+      "sights": [
+        {
+          "en": "Royal residence on the hilltop",
+          "es": "Residencia real en la cima",
+          "from": 1220,
+          "to": 1300,
+          "c": true
+        },
+        {
+          "en": "Royal graves on the hill",
+          "es": "Tumbas reales de la colina",
+          "from": 1250,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": 1000,
+          "c": true,
+          "en": "The town of K2 grows at the foot of the hill on the ivory trade",
+          "es": "La ciudad de K2 crece al pie de la colina gracias al comercio del marfil"
+        },
+        {
+          "y": 1220,
+          "c": true,
+          "en": "The rulers move to the top of the hill, above the commoners",
+          "es": "Los gobernantes se instalan en la cima de la colina, por encima del pueblo llano"
+        },
+        {
+          "y": 1300,
+          "c": true,
+          "en": "A drier climate and new trade routes empty the valley",
+          "es": "Un clima más seco y nuevas rutas comerciales vacían el valle"
+        },
+        {
+          "y": 1933,
+          "en": "The golden rhinoceros is found in a royal grave",
+          "es": "Se halla el rinoceronte de oro en una tumba real"
+        }
+      ],
+      "whs": 1099,
+      "sources": [
+        "Huffman 2007, Handbook to the Iron Age",
+        "Huffman 2000, Mapungubwe and the origins of the Zimbabwe culture (SAAS Goodwin Series 8)",
+        "Connah 2016, African Civilizations (3rd ed.)"
+      ]
+    },
+    {
+      "id": "carthage",
+      "name": {
+        "en": "Carthage",
+        "es": "Cartago"
+      },
+      "names": [
+        {
+          "from": -814,
+          "to": -146,
+          "en": "Qart-hadasht",
+          "es": "Qart-hadasht"
+        },
+        {
+          "from": -44,
+          "to": 698,
+          "en": "Carthago",
+          "es": "Carthago"
+        }
+      ],
+      "at": [
+        10.323,
+        36.853
+      ],
+      "from": -814,
+      "to": 698,
+      "c": true,
+      "today": "ruins",
+      "todayName": {
+        "en": "Carthage, Tunis",
+        "es": "Cartago, Túnez"
+      },
+      "culture": {
+        "en": "Phoenician (Punic), then Roman",
+        "es": "Fenicia (púnica), luego romana"
+      },
+      "pop": [
+        [
+          -814,
+          1000
+        ],
+        [
+          -600,
+          30000
+        ],
+        [
+          -300,
+          100000
+        ],
+        [
+          -149,
+          150000
+        ],
+        [
+          -146,
+          0
+        ],
+        [
+          -30,
+          5000
+        ],
+        [
+          200,
+          200000
+        ],
+        [
+          425,
+          100000
+        ],
+        [
+          533,
+          70000
+        ],
+        [
+          698,
+          5000
+        ]
+      ],
+      "text": {
+        "en": "Qart-hadasht, 'New City', founded by Phoenicians from Tyre, ruled a sea empire in the western Mediterranean and fought Rome for a century until it was razed in 146 BC; refounded by Rome, it became the great city of Roman Africa.",
+        "es": "Qart-hadasht, la «Ciudad Nueva» fundada por fenicios de Tiro, dominó un imperio marítimo en el Mediterráneo occidental y luchó contra Roma durante un siglo hasta ser arrasada en 146 a. C.; refundada por Roma, fue la gran ciudad del África romana."
+      },
+      "sights": [
+        {
+          "en": "Tophet of Salammbô",
+          "es": "Tofet de Salambó",
+          "from": -750,
+          "to": -146,
+          "c": true
+        },
+        {
+          "en": "Punic circular naval harbour",
+          "es": "Puerto militar circular púnico",
+          "from": -250,
+          "to": -146,
+          "c": true
+        },
+        {
+          "en": "Punic quarter on Byrsa hill",
+          "es": "Barrio púnico de la colina de Byrsa",
+          "from": -200,
+          "to": -146,
+          "c": true
+        },
+        {
+          "en": "Roman amphitheatre",
+          "es": "Anfiteatro romano",
+          "from": 100,
+          "to": 698,
+          "c": true
+        },
+        {
+          "en": "Antonine Baths",
+          "es": "Termas de Antonino",
+          "from": 162,
+          "to": 698,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": -814,
+          "c": true,
+          "en": "By tradition, Phoenicians from Tyre led by Elissa (Dido) found the city",
+          "es": "Según la tradición, fenicios de Tiro guiados por Elisa (Dido) fundan la ciudad"
+        },
+        {
+          "y": -264,
+          "en": "The First Punic War with Rome begins over Sicily",
+          "es": "Comienza la Primera Guerra Púnica con Roma por Sicilia"
+        },
+        {
+          "y": -218,
+          "en": "Hannibal sets out from Spain and crosses the Alps into Italy",
+          "es": "Aníbal parte de Hispania y cruza los Alpes hacia Italia"
+        },
+        {
+          "y": -146,
+          "en": "After a three-year siege Rome destroys the city",
+          "es": "Tras un asedio de tres años, Roma destruye la ciudad"
+        },
+        {
+          "y": -44,
+          "en": "Julius Caesar orders a Roman colony on the site; Augustus settles it",
+          "es": "Julio César ordena fundar una colonia romana en el lugar; Augusto la puebla"
+        },
+        {
+          "y": 439,
+          "en": "The Vandals under Gaiseric take Carthage and make it their capital",
+          "es": "Los vándalos de Genserico toman Cartago y la hacen su capital"
+        },
+        {
+          "y": 533,
+          "en": "Belisarius retakes it for the Byzantine Empire",
+          "es": "Belisario la recupera para el Imperio bizantino"
+        },
+        {
+          "y": 698,
+          "en": "The Arabs take and destroy Carthage; Tunis grows in its place",
+          "es": "Los árabes toman y destruyen Cartago; Túnez crece en su lugar"
+        }
+      ],
+      "whs": 37,
+      "sources": [
+        "Lancel 1995, Carthage: A History",
+        "Miles 2010, Carthage Must Be Destroyed",
+        "Hurst, Excavations at Carthage: The British Mission",
+        "Chandler 1987, Four Thousand Years of Urban Growth"
+      ]
+    },
+    {
+      "id": "utica",
+      "name": {
+        "en": "Utica",
+        "es": "Útica"
+      },
+      "at": [
+        10.062,
+        37.057
+      ],
+      "from": -900,
+      "to": 700,
+      "c": true,
+      "today": "ruins",
+      "todayName": {
+        "en": "Utique",
+        "es": "Utique"
+      },
+      "culture": {
+        "en": "Phoenician (Punic), then Roman",
+        "es": "Fenicia (púnica), luego romana"
+      },
+      "pop": [
+        [
+          -900,
+          1000
+        ],
+        [
+          -300,
+          15000
+        ],
+        [
+          -100,
+          30000
+        ],
+        [
+          200,
+          20000
+        ],
+        [
+          500,
+          5000
+        ],
+        [
+          700,
+          1000
+        ]
+      ],
+      "text": {
+        "en": "One of the oldest Phoenician towns in the west, older than Carthage by tradition; after siding with Rome it became the capital of the province of Africa, until the river Medjerda silted up its harbour.",
+        "es": "Una de las ciudades fenicias más antiguas de Occidente, anterior a Cartago según la tradición; tras ponerse del lado de Roma fue la capital de la provincia de África, hasta que el río Medjerda cegó su puerto con limo."
+      },
+      "sights": [
+        {
+          "en": "Punic cemetery",
+          "es": "Necrópolis púnica",
+          "from": -800,
+          "c": true
+        },
+        {
+          "en": "House of the Cascade (mosaics)",
+          "es": "Casa de la Cascada (mosaicos)",
+          "from": 100,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": -900,
+          "c": true,
+          "en": "Phoenicians from Tyre settle here; legend puts the founding in 1101 BC",
+          "es": "Fenicios de Tiro se asientan aquí; la leyenda sitúa la fundación en 1101 a. C."
+        },
+        {
+          "y": -146,
+          "en": "Having sided with Rome, Utica becomes capital of the new province of Africa",
+          "es": "Aliada de Roma, Útica se convierte en capital de la nueva provincia de África"
+        },
+        {
+          "y": -46,
+          "en": "Cato the Younger takes his own life here after Caesar's victory at Thapsus",
+          "es": "Catón el Joven se quita la vida aquí tras la victoria de César en Tapso"
+        },
+        {
+          "y": 700,
+          "c": true,
+          "en": "Cut off from the sea by silt, the town is left",
+          "es": "Separada del mar por el limo, la ciudad queda abandonada"
+        }
+      ],
+      "sources": [
+        "Lancel 1995, Carthage: A History",
+        "Lézine 1970, Utique",
+        "Raven 1993, Rome in Africa (3rd ed.)"
+      ]
+    },
+    {
+      "id": "leptis-magna",
+      "name": {
+        "en": "Leptis Magna",
+        "es": "Leptis Magna"
+      },
+      "at": [
+        14.29,
+        32.639
+      ],
+      "from": -650,
+      "to": 650,
+      "c": true,
+      "today": "ruins",
+      "culture": {
+        "en": "Phoenician (Punic), then Roman",
+        "es": "Fenicia (púnica), luego romana"
+      },
+      "pop": [
+        [
+          -650,
+          1000
+        ],
+        [
+          -100,
+          15000
+        ],
+        [
+          100,
+          50000
+        ],
+        [
+          210,
+          80000
+        ],
+        [
+          365,
+          30000
+        ],
+        [
+          550,
+          10000
+        ],
+        [
+          650,
+          1000
+        ]
+      ],
+      "text": {
+        "en": "A Phoenician port that grew rich on olive oil and the Saharan trade; when its son Septimius Severus became emperor he gave it a new forum, basilica and harbour, and its ruins are among the finest of the Roman world.",
+        "es": "Un puerto fenicio que se enriqueció con el aceite de oliva y el comercio sahariano; cuando su hijo Septimio Severo llegó a emperador le dio un nuevo foro, una basílica y un puerto, y sus ruinas están entre las mejores del mundo romano."
+      },
+      "sights": [
+        {
+          "en": "Market",
+          "es": "Mercado",
+          "from": -8
+        },
+        {
+          "en": "Theatre",
+          "es": "Teatro",
+          "from": 1
+        },
+        {
+          "en": "Amphitheatre",
+          "es": "Anfiteatro",
+          "from": 56
+        },
+        {
+          "en": "Hadrianic Baths",
+          "es": "Termas de Adriano",
+          "from": 137
+        },
+        {
+          "en": "Arch of Septimius Severus",
+          "es": "Arco de Septimio Severo",
+          "from": 203,
+          "c": true
+        },
+        {
+          "en": "Severan Forum and Basilica",
+          "es": "Foro y Basílica de Severo",
+          "from": 216
+        }
+      ],
+      "events": [
+        {
+          "y": -650,
+          "c": true,
+          "en": "Phoenicians found a trading port at the mouth of a wadi",
+          "es": "Los fenicios fundan un puerto comercial en la desembocadura de un uadi"
+        },
+        {
+          "y": 109,
+          "c": true,
+          "en": "Trajan makes Lepcis a Roman colony",
+          "es": "Trajano convierte Lepcis en colonia romana"
+        },
+        {
+          "y": 193,
+          "en": "Septimius Severus, born here, becomes emperor",
+          "es": "Septimio Severo, nacido aquí, se convierte en emperador"
+        },
+        {
+          "y": 203,
+          "c": true,
+          "en": "Severus visits; work starts on his forum, basilica and new harbour",
+          "es": "Severo la visita; empiezan las obras de su foro, su basílica y su nuevo puerto"
+        },
+        {
+          "y": 365,
+          "c": true,
+          "en": "An earthquake damages the city",
+          "es": "Un terremoto daña la ciudad"
+        },
+        {
+          "y": 523,
+          "c": true,
+          "en": "Berber raiders sack the shrunken town",
+          "es": "Saqueadores bereberes arrasan la ciudad ya menguada"
+        },
+        {
+          "y": 643,
+          "c": true,
+          "en": "Arab armies conquer Tripolitania; sand slowly buries the city",
+          "es": "Los ejércitos árabes conquistan la Tripolitania; la arena sepulta poco a poco la ciudad"
+        }
+      ],
+      "whs": 183,
+      "sources": [
+        "Ward-Perkins 1993, The Severan Buildings of Lepcis Magna",
+        "Mattingly 1995, Tripolitania",
+        "Di Vita et al. 1999, Libya: The Lost Cities of the Roman Empire"
+      ]
+    },
+    {
+      "id": "sabratha",
+      "name": {
+        "en": "Sabratha",
+        "es": "Sabratha"
+      },
+      "at": [
+        12.485,
+        32.805
+      ],
+      "from": -500,
+      "to": 700,
+      "c": true,
+      "today": "ruins",
+      "culture": {
+        "en": "Phoenician (Punic), then Roman",
+        "es": "Fenicia (púnica), luego romana"
+      },
+      "pop": [
+        [
+          -500,
+          1000
+        ],
+        [
+          -100,
+          5000
+        ],
+        [
+          180,
+          20000
+        ],
+        [
+          365,
+          10000
+        ],
+        [
+          550,
+          5000
+        ],
+        [
+          700,
+          500
+        ]
+      ],
+      "text": {
+        "en": "A Punic trading post that became a Roman city of Tripolitania, shipping ivory and other goods from the Sahara; its three-storey theatre, rebuilt in the 1930s, is one of the most striking in North Africa.",
+        "es": "Un puesto comercial púnico que se convirtió en ciudad romana de la Tripolitania y embarcaba marfil y otras mercancías del Sahara; su teatro de tres pisos, reconstruido en los años treinta, es uno de los más impresionantes del norte de África."
+      },
+      "sights": [
+        {
+          "en": "Punic Mausoleum B",
+          "es": "Mausoleo púnico B",
+          "from": -200,
+          "c": true
+        },
+        {
+          "en": "Temple of Isis",
+          "es": "Templo de Isis",
+          "from": 50,
+          "c": true
+        },
+        {
+          "en": "Theatre",
+          "es": "Teatro",
+          "from": 190,
+          "c": true
+        },
+        {
+          "en": "Justinian's basilica",
+          "es": "Basílica de Justiniano",
+          "from": 540,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": -500,
+          "c": true,
+          "en": "Phoenicians set up a seasonal trading post on the shore",
+          "es": "Los fenicios instalan un puesto comercial de temporada en la costa"
+        },
+        {
+          "y": -46,
+          "en": "Rome takes over the coast after Caesar's war in Africa",
+          "es": "Roma se adueña de la costa tras la guerra de César en África"
+        },
+        {
+          "y": 158,
+          "c": true,
+          "en": "The writer Apuleius is tried here for using magic to win a rich widow",
+          "es": "El escritor Apuleyo es juzgado aquí por usar magia para conquistar a una viuda rica"
+        },
+        {
+          "y": 365,
+          "c": true,
+          "en": "An earthquake wrecks much of the city",
+          "es": "Un terremoto destruye gran parte de la ciudad"
+        },
+        {
+          "y": 533,
+          "en": "The Byzantines retake the town and build new walls and a church",
+          "es": "Los bizantinos recuperan la ciudad y levantan nuevas murallas y una iglesia"
+        },
+        {
+          "y": 643,
+          "c": true,
+          "en": "Arab conquest; the town slowly fades away",
+          "es": "Conquista árabe; la ciudad se apaga poco a poco"
+        }
+      ],
+      "whs": 184,
+      "sources": [
+        "Kenrick 1986, Excavations at Sabratha 1948–1951",
+        "Mattingly 1995, Tripolitania",
+        "Di Vita et al. 1999, Libya: The Lost Cities of the Roman Empire"
+      ]
+    },
+    {
+      "id": "cyrene",
+      "name": {
+        "en": "Cyrene",
+        "es": "Cirene"
+      },
+      "at": [
+        21.856,
+        32.825
+      ],
+      "from": -631,
+      "to": 650,
+      "c": true,
+      "today": "ruins",
+      "todayName": {
+        "en": "Shahhat",
+        "es": "Shahhat"
+      },
+      "culture": {
+        "en": "Greek, then Roman",
+        "es": "Griega, luego romana"
+      },
+      "pop": [
+        [
+          -631,
+          1000
+        ],
+        [
+          -400,
+          30000
+        ],
+        [
+          -100,
+          30000
+        ],
+        [
+          115,
+          30000
+        ],
+        [
+          118,
+          10000
+        ],
+        [
+          200,
+          20000
+        ],
+        [
+          365,
+          5000
+        ],
+        [
+          650,
+          500
+        ]
+      ],
+      "text": {
+        "en": "The greatest Greek city of Africa, founded by settlers from Thera on a green plateau above the sea; rich from horses and the medicinal plant silphium, it was home to the poet Callimachus and the scholar Eratosthenes.",
+        "es": "La mayor ciudad griega de África, fundada por colonos de Tera en una meseta verde sobre el mar; enriquecida con caballos y con la planta medicinal silfio, fue la patria del poeta Calímaco y del sabio Eratóstenes."
+      },
+      "sights": [
+        {
+          "en": "Sanctuary and Temple of Apollo",
+          "es": "Santuario y Templo de Apolo",
+          "from": -600,
+          "c": true
+        },
+        {
+          "en": "Agora",
+          "es": "Ágora",
+          "from": -550,
+          "c": true
+        },
+        {
+          "en": "Rock-cut necropolis",
+          "es": "Necrópolis excavada en la roca",
+          "from": -550,
+          "c": true
+        },
+        {
+          "en": "Temple of Zeus",
+          "es": "Templo de Zeus",
+          "from": -500,
+          "to": 365,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": -631,
+          "en": "Greeks from Thera led by Battus found the city by a spring",
+          "es": "Griegos de Tera guiados por Bato fundan la ciudad junto a una fuente"
+        },
+        {
+          "y": -276,
+          "c": true,
+          "en": "Eratosthenes, who will measure the Earth, is born here",
+          "es": "Nace aquí Eratóstenes, que medirá la Tierra"
+        },
+        {
+          "y": -96,
+          "en": "Ptolemy Apion leaves Cyrenaica to Rome in his will",
+          "es": "Ptolomeo Apión lega la Cirenaica a Roma en su testamento"
+        },
+        {
+          "y": 115,
+          "en": "A Jewish revolt wrecks temples and public buildings",
+          "es": "Una revuelta judía destruye templos y edificios públicos"
+        },
+        {
+          "y": 365,
+          "en": "An earthquake devastates the city",
+          "es": "Un terremoto devasta la ciudad"
+        },
+        {
+          "y": 643,
+          "c": true,
+          "en": "Arab conquest of Cyrenaica",
+          "es": "Conquista árabe de la Cirenaica"
+        }
+      ],
+      "whs": 190,
+      "sources": [
+        "Goodchild 1971, Kyrene und Apollonia",
+        "Laronde 1987, Cyrène et la Libye hellénistique",
+        "Applebaum 1979, Jews and Greeks in Ancient Cyrene"
+      ]
+    },
+    {
+      "id": "volubilis",
+      "name": {
+        "en": "Volubilis",
+        "es": "Volubilis"
+      },
+      "at": [
+        -5.555,
+        34.074
+      ],
+      "from": -250,
+      "to": 1100,
+      "c": true,
+      "today": "ruins",
+      "culture": {
+        "en": "Berber (Mauretanian), then Roman",
+        "es": "Bereber (mauritana), luego romana"
+      },
+      "pop": [
+        [
+          -250,
+          2000
+        ],
+        [
+          40,
+          10000
+        ],
+        [
+          200,
+          20000
+        ],
+        [
+          285,
+          10000
+        ],
+        [
+          800,
+          3000
+        ],
+        [
+          1100,
+          500
+        ]
+      ],
+      "text": {
+        "en": "A Berber town that became the chief Roman city of Mauretania Tingitana, rich in olive presses and mosaic-floored houses; long after Rome left, Idris I was proclaimed here in 788, founding the first Moroccan state.",
+        "es": "Una ciudad bereber que se convirtió en la principal ciudad romana de la Mauritania Tingitana, rica en almazaras y casas con suelos de mosaico; mucho después de irse Roma, Idris I fue proclamado aquí en 788 y fundó el primer estado marroquí."
+      },
+      "sights": [
+        {
+          "en": "House of Orpheus (mosaics)",
+          "es": "Casa de Orfeo (mosaicos)",
+          "from": 200,
+          "c": true
+        },
+        {
+          "en": "Basilica and Capitol",
+          "es": "Basílica y Capitolio",
+          "from": 217,
+          "c": true
+        },
+        {
+          "en": "Arch of Caracalla",
+          "es": "Arco de Caracalla",
+          "from": 217
+        }
+      ],
+      "events": [
+        {
+          "y": -250,
+          "c": true,
+          "en": "A Berber town of the kingdom of Mauretania",
+          "es": "Una ciudad bereber del reino de Mauritania"
+        },
+        {
+          "y": 44,
+          "c": true,
+          "en": "Rome annexes Mauretania and makes Volubilis a municipium",
+          "es": "Roma anexiona Mauritania y convierte Volubilis en municipio"
+        },
+        {
+          "y": 285,
+          "c": true,
+          "en": "Rome pulls back to the coast; the town carries on under Berber rule",
+          "es": "Roma se retira a la costa; la ciudad sigue bajo dominio bereber"
+        },
+        {
+          "y": 788,
+          "en": "Idris I, a descendant of the Prophet, is proclaimed ruler here",
+          "es": "Idris I, descendiente del Profeta, es proclamado soberano aquí"
+        },
+        {
+          "y": 1755,
+          "en": "The Lisbon earthquake brings down much of what still stood",
+          "es": "El terremoto de Lisboa derriba gran parte de lo que seguía en pie"
+        }
+      ],
+      "whs": 836,
+      "sources": [
+        "Fentress & Limane 2019, Volubilis après Rome",
+        "Raven 1993, Rome in Africa (3rd ed.)"
+      ]
+    },
+    {
+      "id": "timgad",
+      "name": {
+        "en": "Timgad",
+        "es": "Timgad"
+      },
+      "names": [
+        {
+          "from": 100,
+          "to": 700,
+          "en": "Thamugadi",
+          "es": "Thamugadi"
+        }
+      ],
+      "at": [
+        6.468,
+        35.484
+      ],
+      "from": 100,
+      "to": 700,
+      "c": true,
+      "today": "ruins",
+      "culture": {
+        "en": "Roman",
+        "es": "Romana"
+      },
+      "pop": [
+        [
+          100,
+          3000
+        ],
+        [
+          200,
+          15000
+        ],
+        [
+          430,
+          10000
+        ],
+        [
+          535,
+          2000
+        ],
+        [
+          700,
+          500
+        ]
+      ],
+      "text": {
+        "en": "Founded by Trajan for army veterans on a perfect grid of streets, Thamugadi is the clearest example of a planned Roman town; buried by sand after the 7th century, it was dug out almost whole.",
+        "es": "Fundada por Trajano para veteranos del ejército sobre una cuadrícula perfecta de calles, Thamugadi es el ejemplo más claro de ciudad romana planificada; enterrada por la arena tras el siglo VII, fue desenterrada casi entera."
+      },
+      "sights": [
+        {
+          "en": "Theatre",
+          "es": "Teatro",
+          "from": 160,
+          "c": true
+        },
+        {
+          "en": "Arch of Trajan",
+          "es": "Arco de Trajano",
+          "from": 170,
+          "c": true
+        },
+        {
+          "en": "Library of Rogatianus",
+          "es": "Biblioteca de Rogaciano",
+          "from": 250,
+          "c": true
+        },
+        {
+          "en": "Byzantine fort",
+          "es": "Fuerte bizantino",
+          "from": 539
+        }
+      ],
+      "events": [
+        {
+          "y": 100,
+          "en": "Trajan founds a colony for veterans of the Third Augustan Legion",
+          "es": "Trajano funda una colonia para veteranos de la Tercera Legión Augusta"
+        },
+        {
+          "y": 200,
+          "c": true,
+          "en": "The town spills out beyond its square walls",
+          "es": "La ciudad desborda sus murallas cuadradas"
+        },
+        {
+          "y": 400,
+          "c": true,
+          "en": "A stronghold of the Donatist Church under Bishop Optatus",
+          "es": "Un bastión de la Iglesia donatista con el obispo Optato"
+        },
+        {
+          "y": 535,
+          "c": true,
+          "en": "Berbers from the mountains sack the town",
+          "es": "Bereberes de las montañas saquean la ciudad"
+        },
+        {
+          "y": 539,
+          "en": "The Byzantine general Solomon builds a fort",
+          "es": "El general bizantino Salomón construye un fuerte"
+        },
+        {
+          "y": 1881,
+          "en": "French archaeologists begin to dig it out",
+          "es": "Arqueólogos franceses empiezan a desenterrarla"
+        }
+      ],
+      "whs": 194,
+      "sources": [
+        "Lassus 1969, Visite à Timgad",
+        "Ballu 1897, Les ruines de Timgad",
+        "Raven 1993, Rome in Africa (3rd ed.)"
+      ]
+    },
+    {
+      "id": "dougga",
+      "name": {
+        "en": "Dougga",
+        "es": "Dougga"
+      },
+      "names": [
+        {
+          "from": -500,
+          "to": 700,
+          "en": "Thugga",
+          "es": "Thugga"
+        }
+      ],
+      "at": [
+        9.22,
+        36.423
+      ],
+      "from": -500,
+      "to": 700,
+      "c": true,
+      "today": "ruins",
+      "culture": {
+        "en": "Numidian (Berber), then Roman",
+        "es": "Númida (bereber), luego romana"
+      },
+      "pop": [
+        [
+          -500,
+          1000
+        ],
+        [
+          -150,
+          3000
+        ],
+        [
+          200,
+          8000
+        ],
+        [
+          400,
+          5000
+        ],
+        [
+          700,
+          500
+        ]
+      ],
+      "text": {
+        "en": "A Numidian hill town that grew into a prosperous Roman city above a fertile valley; its temples, theatre and a rare Libyco-Punic royal mausoleum make it the best-preserved small Roman town in Africa.",
+        "es": "Una ciudad númida en lo alto de una colina que se convirtió en una próspera ciudad romana sobre un valle fértil; sus templos, su teatro y un raro mausoleo real líbico-púnico la convierten en la ciudad romana pequeña mejor conservada de África."
+      },
+      "sights": [
+        {
+          "en": "Libyco-Punic Mausoleum",
+          "es": "Mausoleo líbico-púnico",
+          "from": -200,
+          "c": true
+        },
+        {
+          "en": "Capitol",
+          "es": "Capitolio",
+          "from": 166
+        },
+        {
+          "en": "Theatre",
+          "es": "Teatro",
+          "from": 168
+        },
+        {
+          "en": "Arch of Septimius Severus",
+          "es": "Arco de Septimio Severo",
+          "from": 205,
+          "c": true
+        },
+        {
+          "en": "Temple of Juno Caelestis",
+          "es": "Templo de Juno Celeste",
+          "from": 225,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": -150,
+          "c": true,
+          "en": "A royal town of the Numidian kings in Masinissa's time",
+          "es": "Una ciudad real de los reyes númidas en tiempos de Masinisa"
+        },
+        {
+          "y": -46,
+          "en": "Rome annexes Numidia after Caesar's victory at Thapsus",
+          "es": "Roma anexiona Numidia tras la victoria de César en Tapso"
+        },
+        {
+          "y": 205,
+          "en": "Septimius Severus makes it a municipium",
+          "es": "Septimio Severo la convierte en municipio"
+        },
+        {
+          "y": 261,
+          "en": "It is raised to a Roman colony",
+          "es": "Es elevada a colonia romana"
+        },
+        {
+          "y": 1842,
+          "en": "The British consul pulls down the mausoleum to take its bilingual inscription",
+          "es": "El cónsul británico derriba el mausoleo para llevarse su inscripción bilingüe"
+        },
+        {
+          "y": 1910,
+          "en": "The mausoleum is rebuilt",
+          "es": "El mausoleo es reconstruido"
+        }
+      ],
+      "whs": 794,
+      "sources": [
+        "Poinssot 1958, Les ruines de Dougga",
+        "Khanoussi & Maurin 2000, Dougga, fragments d'histoire",
+        "Raven 1993, Rome in Africa (3rd ed.)"
+      ]
+    },
+    {
+      "id": "hippo-regius",
+      "name": {
+        "en": "Hippo Regius",
+        "es": "Hipona"
+      },
+      "at": [
+        7.75,
+        36.883
+      ],
+      "from": -500,
+      "to": 700,
+      "c": true,
+      "today": "ruins",
+      "todayName": {
+        "en": "Annaba",
+        "es": "Annaba"
+      },
+      "culture": {
+        "en": "Punic and Numidian, then Roman",
+        "es": "Púnica y númida, luego romana"
+      },
+      "pop": [
+        [
+          -500,
+          2000
+        ],
+        [
+          100,
+          20000
+        ],
+        [
+          400,
+          30000
+        ],
+        [
+          431,
+          15000
+        ],
+        [
+          700,
+          1000
+        ]
+      ],
+      "text": {
+        "en": "A Punic port that became a seat of Numidian kings and then a rich Roman city; Saint Augustine was its bishop for over thirty years and died here in 430 while the Vandals were besieging the walls.",
+        "es": "Un puerto púnico que fue residencia de reyes númidas y luego una rica ciudad romana; san Agustín fue su obispo durante más de treinta años y murió aquí en 430 mientras los vándalos asediaban las murallas."
+      },
+      "sights": [
+        {
+          "en": "Forum",
+          "es": "Foro",
+          "from": 78,
+          "c": true
+        },
+        {
+          "en": "Great Christian basilica",
+          "es": "Gran basílica cristiana",
+          "from": 400,
+          "to": 700,
+          "c": true
+        },
+        {
+          "en": "Basilica of St Augustine",
+          "es": "Basílica de San Agustín",
+          "from": 1900
+        }
+      ],
+      "events": [
+        {
+          "y": -500,
+          "c": true,
+          "en": "A Punic trading port on a sheltered bay",
+          "es": "Un puerto comercial púnico en una bahía resguardada"
+        },
+        {
+          "y": -200,
+          "c": true,
+          "en": "Numidian kings make it one of their residences: 'royal' Hippo",
+          "es": "Los reyes númidas la convierten en una de sus residencias: la Hipona «real»"
+        },
+        {
+          "y": 396,
+          "en": "Augustine becomes bishop of Hippo",
+          "es": "Agustín se convierte en obispo de Hipona"
+        },
+        {
+          "y": 430,
+          "en": "Augustine dies during the Vandal siege; the city falls the next year",
+          "es": "Agustín muere durante el asedio vándalo; la ciudad cae al año siguiente"
+        },
+        {
+          "y": 700,
+          "c": true,
+          "en": "After the Arab conquest the town moves to nearby Buna, today's Annaba",
+          "es": "Tras la conquista árabe la ciudad se traslada a la cercana Buna, hoy Annaba"
+        }
+      ],
+      "sources": [
+        "Marec 1954, Hippone la Royale",
+        "Lancel 2002, Saint Augustine",
+        "Raven 1993, Rome in Africa (3rd ed.)"
+      ]
+    },
+    {
+      "id": "thysdrus",
+      "name": {
+        "en": "Thysdrus",
+        "es": "Thysdrus"
+      },
+      "at": [
+        10.706,
+        35.296
+      ],
+      "from": -100,
+      "to": 700,
+      "c": true,
+      "today": "village",
+      "todayName": {
+        "en": "El Djem",
+        "es": "El Djem"
+      },
+      "culture": {
+        "en": "Roman, on a Punic-Libyan town",
+        "es": "Romana, sobre una ciudad líbico-púnica"
+      },
+      "pop": [
+        [
+          -100,
+          2000
+        ],
+        [
+          230,
+          30000
+        ],
+        [
+          240,
+          20000
+        ],
+        [
+          400,
+          10000
+        ],
+        [
+          700,
+          1000
+        ]
+      ],
+      "text": {
+        "en": "An olive-oil boom town of Roman Africa whose wealth paid for one of the largest amphitheatres of the Roman world, seating some 35,000 people; it was here in 238 that Gordian I was proclaimed emperor.",
+        "es": "Una ciudad del África romana enriquecida por el aceite de oliva, cuya riqueza pagó uno de los mayores anfiteatros del mundo romano, con cabida para unas 35.000 personas; aquí fue proclamado emperador Gordiano I en 238."
+      },
+      "sights": [
+        {
+          "en": "Villas with mosaics (House of Africa)",
+          "es": "Villas con mosaicos (Casa de África)",
+          "from": 170,
+          "c": true
+        },
+        {
+          "en": "Amphitheatre",
+          "es": "Anfiteatro",
+          "from": 238,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": -46,
+          "en": "Caesar fines the town in grain after his victory at Thapsus",
+          "es": "César multa a la ciudad con trigo tras su victoria en Tapso"
+        },
+        {
+          "y": 238,
+          "en": "Landowners revolt and proclaim Gordian I emperor; the revolt is crushed",
+          "es": "Los terratenientes se rebelan y proclaman emperador a Gordiano I; la revuelta es aplastada"
+        },
+        {
+          "y": 238,
+          "c": true,
+          "en": "Work begins on the great amphitheatre, never quite finished",
+          "es": "Comienzan las obras del gran anfiteatro, que nunca se terminó del todo"
+        },
+        {
+          "y": 698,
+          "c": true,
+          "en": "By tradition, the Berber queen Kahina makes her stand in the amphitheatre",
+          "es": "Según la tradición, la reina bereber Kahina resiste en el anfiteatro"
+        },
+        {
+          "y": 1695,
+          "en": "A bey's troops blast a breach in the amphitheatre wall",
+          "es": "Las tropas de un bey abren una brecha en el muro del anfiteatro"
+        }
+      ],
+      "whs": 38,
+      "sources": [
+        "Slim 1996, El Jem: l'antique Thysdrus",
+        "Raven 1993, Rome in Africa (3rd ed.)"
+      ]
+    },
+    {
+      "id": "kairouan",
+      "name": {
+        "en": "Kairouan",
+        "es": "Cairuán"
+      },
+      "at": [
+        10.1,
+        35.679
+      ],
+      "from": 670,
+      "to": null,
+      "c": true,
+      "today": "city",
+      "culture": {
+        "en": "Arab (Umayyad, then Aghlabid)",
+        "es": "Árabe (omeya, luego aglabí)"
+      },
+      "pop": [
+        [
+          670,
+          5000
+        ],
+        [
+          800,
+          50000
+        ],
+        [
+          900,
+          80000
+        ],
+        [
+          1057,
+          50000
+        ],
+        [
+          1100,
+          20000
+        ],
+        [
+          1800,
+          15000
+        ],
+        [
+          2014,
+          190000
+        ]
+      ],
+      "text": {
+        "en": "Founded by the Arab conqueror Uqba ibn Nafi as a base for winning the Maghreb, Kairouan became the capital of Ifriqiya and a great centre of Islamic learning; its Great Mosque is the oldest in North Africa.",
+        "es": "Fundada por el conquistador árabe Uqba ibn Nafi como base para ganar el Magreb, Cairuán se convirtió en la capital de Ifriqiya y en un gran centro del saber islámico; su Gran Mezquita es la más antigua del norte de África."
+      },
+      "sights": [
+        {
+          "en": "Great Mosque of Kairouan (rebuilt)",
+          "es": "Gran Mezquita de Cairuán (reconstruida)",
+          "from": 836
+        },
+        {
+          "en": "Aghlabid Basins",
+          "es": "Estanques aglabíes",
+          "from": 862
+        },
+        {
+          "en": "Mosque of the Three Doors",
+          "es": "Mezquita de las Tres Puertas",
+          "from": 866
+        }
+      ],
+      "events": [
+        {
+          "y": 670,
+          "en": "Uqba ibn Nafi founds a military camp and a mosque",
+          "es": "Uqba ibn Nafi funda un campamento militar y una mezquita"
+        },
+        {
+          "y": 800,
+          "en": "The Aghlabid emirs rule Ifriqiya from here",
+          "es": "Los emires aglabíes gobiernan Ifriqiya desde aquí"
+        },
+        {
+          "y": 836,
+          "en": "Ziyadat Allah I rebuilds the Great Mosque",
+          "es": "Ziyadat Allah I reconstruye la Gran Mezquita"
+        },
+        {
+          "y": 909,
+          "en": "The Fatimids overthrow the Aghlabids",
+          "es": "Los fatimíes derrocan a los aglabíes"
+        },
+        {
+          "y": 1057,
+          "en": "Banu Hilal nomads sack the city; it never regains its rank",
+          "es": "Los nómadas Banu Hilal saquean la ciudad, que nunca recupera su rango"
+        }
+      ],
+      "whs": 499,
+      "sources": [
+        "Talbi 1966, L'Émirat aghlabide",
+        "Bloom 2020, Architecture of the Islamic West",
+        "Chandler 1987, Four Thousand Years of Urban Growth"
+      ]
+    },
+    {
+      "id": "fez",
+      "name": {
+        "en": "Fez",
+        "es": "Fez"
+      },
+      "at": [
+        -4.973,
+        34.065
+      ],
+      "from": 789,
+      "to": null,
+      "c": true,
+      "today": "city",
+      "culture": {
+        "en": "Idrisid, then Almoravid and Marinid Morocco",
+        "es": "Marruecos idrisí, luego almorávide y meriní"
+      },
+      "pop": [
+        [
+          789,
+          3000
+        ],
+        [
+          900,
+          30000
+        ],
+        [
+          1100,
+          80000
+        ],
+        [
+          1250,
+          200000
+        ],
+        [
+          1400,
+          150000
+        ],
+        [
+          1600,
+          100000
+        ],
+        [
+          1900,
+          100000
+        ],
+        [
+          2014,
+          1100000
+        ]
+      ],
+      "text": {
+        "en": "Founded by the Idrisids as twin towns either side of a river, Fez drew refugees from Córdoba and Kairouan; under the Marinids it was among the largest cities in the world, and its medina is still lived in.",
+        "es": "Fundada por los idrisíes como dos ciudades gemelas a ambos lados de un río, Fez acogió a refugiados de Córdoba y Cairuán; con los meriníes fue una de las mayores ciudades del mundo, y su medina sigue habitada."
+      },
+      "sights": [
+        {
+          "en": "Al-Qarawiyyin Mosque and university",
+          "es": "Mezquita y universidad de al-Qarawiyyin",
+          "from": 859
+        },
+        {
+          "en": "Al-Andalusiyyin Mosque",
+          "es": "Mezquita de los Andaluces",
+          "from": 859
+        },
+        {
+          "en": "Al-Attarine Madrasa",
+          "es": "Madrasa al-Attarine",
+          "from": 1325
+        },
+        {
+          "en": "Bou Inania Madrasa",
+          "es": "Madrasa Bou Inania",
+          "from": 1356
+        }
+      ],
+      "events": [
+        {
+          "y": 789,
+          "en": "Idris I founds a town on the right bank of the river Fez",
+          "es": "Idris I funda una ciudad en la orilla derecha del río Fez"
+        },
+        {
+          "y": 809,
+          "en": "Idris II founds a second town on the left bank",
+          "es": "Idris II funda una segunda ciudad en la orilla izquierda"
+        },
+        {
+          "y": 818,
+          "en": "Refugees from Córdoba settle the Andalusian quarter",
+          "es": "Refugiados de Córdoba se instalan en el barrio andalusí"
+        },
+        {
+          "y": 859,
+          "en": "Fatima al-Fihri, from Kairouan, founds al-Qarawiyyin",
+          "es": "Fátima al-Fihri, oriunda de Cairuán, funda al-Qarawiyyin"
+        },
+        {
+          "y": 1070,
+          "c": true,
+          "en": "The Almoravids join the two towns within one wall",
+          "es": "Los almorávides unen las dos ciudades dentro de una muralla"
+        },
+        {
+          "y": 1250,
+          "c": true,
+          "en": "The Marinids make Fez their capital",
+          "es": "Los meriníes hacen de Fez su capital"
+        },
+        {
+          "y": 1276,
+          "en": "The Marinids build a new royal town, Fes el-Jdid",
+          "es": "Los meriníes construyen una nueva ciudad real, Fes el-Yedid"
+        },
+        {
+          "y": 1912,
+          "en": "The Treaty of Fez makes Morocco a French protectorate",
+          "es": "El Tratado de Fez convierte Marruecos en protectorado francés"
+        }
+      ],
+      "whs": 170,
+      "sources": [
+        "Le Tourneau 1961, Fez in the Age of the Marinides",
+        "Chandler 1987, Four Thousand Years of Urban Growth",
+        "Modelski 2003, World Cities: −3000 to 2000"
+      ]
+    },
+    {
+      "id": "marrakesh",
+      "name": {
+        "en": "Marrakesh",
+        "es": "Marrakech"
+      },
+      "at": [
+        -7.989,
+        31.628
+      ],
+      "from": 1070,
+      "to": null,
+      "c": true,
+      "today": "city",
+      "culture": {
+        "en": "Almoravid, then Almohad Morocco",
+        "es": "Marruecos almorávide, luego almohade"
+      },
+      "pop": [
+        [
+          1070,
+          5000
+        ],
+        [
+          1150,
+          100000
+        ],
+        [
+          1200,
+          150000
+        ],
+        [
+          1300,
+          60000
+        ],
+        [
+          1600,
+          60000
+        ],
+        [
+          1900,
+          60000
+        ],
+        [
+          2014,
+          930000
+        ]
+      ],
+      "text": {
+        "en": "Founded by the Almoravids as the capital of an empire stretching from Senegal to Spain, Marrakesh gave Morocco its name; the Almohads crowned it with the Koutoubia, and the Saadians filled it with palaces.",
+        "es": "Fundada por los almorávides como capital de un imperio que iba de Senegal a al-Ándalus, Marrakech dio su nombre a Marruecos; los almohades la coronaron con la Kutubía, y los saadíes la llenaron de palacios."
+      },
+      "sights": [
+        {
+          "en": "Almoravid Qubba",
+          "es": "Qubba almorávide",
+          "from": 1125,
+          "c": true
+        },
+        {
+          "en": "City walls",
+          "es": "Murallas",
+          "from": 1126
+        },
+        {
+          "en": "Koutoubia Mosque",
+          "es": "Mezquita Kutubía",
+          "from": 1158
+        },
+        {
+          "en": "Ben Youssef Madrasa",
+          "es": "Madrasa Ben Youssef",
+          "from": 1565
+        },
+        {
+          "en": "Saadian Tombs",
+          "es": "Tumbas saadíes",
+          "from": 1578,
+          "c": true
+        },
+        {
+          "en": "El Badi Palace",
+          "es": "Palacio El Badi",
+          "from": 1578,
+          "to": 1700,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": 1070,
+          "c": true,
+          "en": "The Almoravid Abu Bakr ibn Umar founds a camp that becomes their capital",
+          "es": "El almorávide Abu Bakr ibn Umar funda un campamento que se convierte en su capital"
+        },
+        {
+          "y": 1126,
+          "en": "Ali ibn Yusuf rings the city with walls",
+          "es": "Ali ibn Yusuf rodea la ciudad de murallas"
+        },
+        {
+          "y": 1147,
+          "en": "The Almohads take Marrakesh",
+          "es": "Los almohades toman Marrakech"
+        },
+        {
+          "y": 1269,
+          "en": "The Marinids take the city and rule from Fez",
+          "es": "Los meriníes toman la ciudad y gobiernan desde Fez"
+        },
+        {
+          "y": 1554,
+          "en": "The Saadians make it the capital again",
+          "es": "Los saadíes la convierten de nuevo en capital"
+        },
+        {
+          "y": 1578,
+          "en": "After the Battle of the Three Kings, Ahmad al-Mansur begins El Badi palace",
+          "es": "Tras la batalla de los Tres Reyes, Ahmad al-Mansur comienza el palacio El Badi"
+        }
+      ],
+      "whs": 331,
+      "sources": [
+        "Deverdun 1959, Marrakech des origines à 1912",
+        "Bennison 2016, The Almoravid and Almohad Empires",
+        "Chandler 1987, Four Thousand Years of Urban Growth"
+      ]
+    },
+    {
+      "id": "sijilmasa",
+      "name": {
+        "en": "Sijilmasa",
+        "es": "Siyilmasa"
+      },
+      "at": [
+        -4.269,
+        31.278
+      ],
+      "from": 757,
+      "to": 1400,
+      "c": true,
+      "today": "ruins",
+      "todayName": {
+        "en": "Rissani",
+        "es": "Rissani"
+      },
+      "culture": {
+        "en": "Midrarid (Berber), then Moroccan dynasties",
+        "es": "Midrarí (bereber), luego dinastías marroquíes"
+      },
+      "pop": [
+        [
+          757,
+          2000
+        ],
+        [
+          1000,
+          30000
+        ],
+        [
+          1300,
+          20000
+        ],
+        [
+          1400,
+          2000
+        ]
+      ],
+      "text": {
+        "en": "The great northern port of the Sahara in the Tafilalt oasis, where caravans set out with salt and cloth and came back with West African gold; it was ruined in civil wars at the end of the 14th century.",
+        "es": "El gran puerto norte del Sahara en el oasis de Tafilalt, de donde partían caravanas con sal y telas que volvían con el oro de África occidental; quedó en ruinas por las guerras civiles a finales del siglo XIV."
+      },
+      "sights": [
+        {
+          "en": "Mud-brick city walls",
+          "es": "Murallas de adobe",
+          "from": 800,
+          "to": 1400,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": 757,
+          "en": "The Banu Midrar found the town in the Tafilalt oasis",
+          "es": "Los Banu Midrar fundan la ciudad en el oasis de Tafilalt"
+        },
+        {
+          "y": 909,
+          "en": "The Fatimid leader Abdallah al-Mahdi, held prisoner here, is freed",
+          "es": "El líder fatimí Abdalá al-Mahdi, prisionero aquí, es liberado"
+        },
+        {
+          "y": 1055,
+          "en": "The Almoravids take the city",
+          "es": "Los almorávides toman la ciudad"
+        },
+        {
+          "y": 1352,
+          "en": "Ibn Battuta sets out from here across the Sahara to Mali",
+          "es": "Ibn Battuta parte de aquí a través del Sahara hacia Mali"
+        },
+        {
+          "y": 1393,
+          "c": true,
+          "en": "Civil war ruins the city and its people leave",
+          "es": "La guerra civil arruina la ciudad y sus habitantes la abandonan"
+        }
+      ],
+      "sources": [
+        "Messier & Miller 2015, The Last Civilized Place: Sijilmasa and Its Saharan Destiny",
+        "Levtzion 1973, Ancient Ghana and Mali"
+      ]
+    },
+    {
+      "id": "koumbi-saleh",
+      "name": {
+        "en": "Koumbi Saleh",
+        "es": "Kumbi Saleh"
+      },
+      "at": [
+        -7.9683,
+        15.7656
+      ],
+      "from": 750,
+      "to": 1400,
+      "c": true,
+      "today": "ruins",
+      "culture": {
+        "en": "Ghana Empire (Soninke)",
+        "es": "Imperio de Ghana (soninké)"
+      },
+      "pop": [
+        [
+          750,
+          2000
+        ],
+        [
+          1050,
+          15000
+        ],
+        [
+          1240,
+          5000
+        ],
+        [
+          1400,
+          500
+        ]
+      ],
+      "text": {
+        "en": "Probably the capital of ancient Ghana, the 'land of gold', which controlled the gold trade across the Sahara; al-Bakri described twin towns, one for Muslim merchants with stone houses and mosques, one for the king.",
+        "es": "Probablemente la capital del antiguo Ghana, la «tierra del oro», que controlaba el comercio del oro a través del Sahara; al-Bakri describió dos ciudades, una para los mercaderes musulmanes con casas de piedra y mezquitas, y otra para el rey."
+      },
+      "sights": [
+        {
+          "en": "Stone houses of the merchant town",
+          "es": "Casas de piedra de la ciudad mercantil",
+          "from": 900,
+          "to": 1400,
+          "c": true
+        },
+        {
+          "en": "Great mosque",
+          "es": "Gran mezquita",
+          "from": 1000,
+          "to": 1400,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": 750,
+          "c": true,
+          "en": "A Soninke town grows on the southern edge of the Sahara",
+          "es": "Una ciudad soninké crece en el borde sur del Sahara"
+        },
+        {
+          "y": 1068,
+          "en": "Al-Bakri describes Ghana's two towns, its king and its gold",
+          "es": "Al-Bakri describe las dos ciudades de Ghana, su rey y su oro"
+        },
+        {
+          "y": 1076,
+          "c": true,
+          "en": "The Almoravids are said to take Ghana, which many historians doubt",
+          "es": "Se dice que los almorávides toman Ghana, algo que muchos historiadores dudan"
+        },
+        {
+          "y": 1240,
+          "c": true,
+          "en": "Sundiata's Mali absorbs what is left of Ghana",
+          "es": "El Mali de Sundiata absorbe lo que queda de Ghana"
+        },
+        {
+          "y": 1949,
+          "en": "Thomassey and Mauny excavate the mosque and stone houses",
+          "es": "Thomassey y Mauny excavan la mezquita y las casas de piedra"
+        }
+      ],
+      "sources": [
+        "Berthier 1997, Recherches archéologiques sur la capitale de l'empire de Ghana",
+        "Levtzion 1973, Ancient Ghana and Mali",
+        "Connah 2016, African Civilizations (3rd ed.)"
+      ]
+    },
+    {
+      "id": "djenne-djeno",
+      "name": {
+        "en": "Djenné-Djeno",
+        "es": "Djenné-Djeno"
+      },
+      "at": [
+        -4.5333,
+        13.884
+      ],
+      "from": -250,
+      "to": 1400,
+      "c": true,
+      "today": "ruins",
+      "culture": {
+        "en": "Peoples of the Inland Niger Delta",
+        "es": "Pueblos del delta interior del Níger"
+      },
+      "pop": [
+        [
+          -250,
+          500
+        ],
+        [
+          400,
+          5000
+        ],
+        [
+          850,
+          10000
+        ],
+        [
+          1100,
+          7000
+        ],
+        [
+          1400,
+          500
+        ]
+      ],
+      "text": {
+        "en": "One of the oldest towns south of the Sahara, a walled mound on the Niger floodplain that traded iron, rice and fish long before Arab merchants came; its digging showed that West Africans built their own cities.",
+        "es": "Una de las ciudades más antiguas al sur del Sahara, un montículo amurallado en la llanura del Níger que comerciaba hierro, arroz y pescado mucho antes de llegar los mercaderes árabes; su excavación demostró que África occidental creó sus propias ciudades."
+      },
+      "sights": [
+        {
+          "en": "Mud-brick town wall",
+          "es": "Muralla de adobe",
+          "from": 800,
+          "to": 1400,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": -250,
+          "c": true,
+          "en": "Iron-using farmers settle on a rise in the Niger floodplain",
+          "es": "Agricultores que usan el hierro se asientan en una elevación de la llanura del Níger"
+        },
+        {
+          "y": 400,
+          "c": true,
+          "en": "Trade across the Sahel brings copper and salt",
+          "es": "El comercio a través del Sahel trae cobre y sal"
+        },
+        {
+          "y": 800,
+          "c": true,
+          "en": "At its height, the town is ringed by a mud-brick wall some 2 km round",
+          "es": "En su apogeo, la ciudad está rodeada por una muralla de adobe de unos 2 km"
+        },
+        {
+          "y": 1400,
+          "c": true,
+          "en": "The site is left and people move to Djenné",
+          "es": "El lugar es abandonado y la gente se traslada a Djenné"
+        },
+        {
+          "y": 1977,
+          "en": "Susan and Roderick McIntosh begin excavating",
+          "es": "Susan y Roderick McIntosh comienzan las excavaciones"
+        }
+      ],
+      "area": {
+        "ha": 33,
+        "y": 850
+      },
+      "whs": 116,
+      "sources": [
+        "McIntosh & McIntosh 1980, Prehistoric Investigations in the Region of Jenne, Mali",
+        "McIntosh 1995, Excavations at Jenné-jeno, Hambarketolo, and Kaniana",
+        "Connah 2016, African Civilizations (3rd ed.)"
+      ]
+    },
+    {
+      "id": "djenne",
+      "name": {
+        "en": "Djenné",
+        "es": "Djenné"
+      },
+      "at": [
+        -4.5555,
+        13.9055
+      ],
+      "from": 1200,
+      "to": null,
+      "c": true,
+      "today": "city",
+      "culture": {
+        "en": "Mande and Bozo peoples",
+        "es": "Pueblos mandé y bozo"
+      },
+      "pop": [
+        [
+          1200,
+          2000
+        ],
+        [
+          1500,
+          15000
+        ],
+        [
+          1700,
+          10000
+        ],
+        [
+          2009,
+          33000
+        ]
+      ],
+      "text": {
+        "en": "A Niger trading town that grew beside the old site of Djenné-Djeno and became, with Timbuktu, a great centre of trade and Islamic learning; its Great Mosque is the largest mud-brick building in the world.",
+        "es": "Ciudad comercial del Níger que creció junto al antiguo Djenné-Djeno y llegó a ser, con Tombuctú, un gran centro de comercio y de saber islámico; su Gran Mezquita es el mayor edificio de adobe del mundo."
+      },
+      "sights": [
+        {
+          "en": "First Great Mosque",
+          "es": "Primera Gran Mezquita",
+          "from": 1240,
+          "to": 1834,
+          "c": true
+        },
+        {
+          "en": "Great Mosque (rebuilt)",
+          "es": "Gran Mezquita (reconstruida)",
+          "from": 1907
+        }
+      ],
+      "events": [
+        {
+          "y": 1240,
+          "c": true,
+          "en": "By tradition, King Koi Konboro becomes a Muslim and turns his palace into a mosque",
+          "es": "Según la tradición, el rey Koi Konboro se hace musulmán y convierte su palacio en mezquita"
+        },
+        {
+          "y": 1473,
+          "en": "Sonni Ali of Songhai takes the town after a long siege",
+          "es": "Sonni Alí de Songhai toma la ciudad tras un largo asedio"
+        },
+        {
+          "y": 1591,
+          "en": "Moroccan troops occupy it after the battle of Tondibi",
+          "es": "Tropas marroquíes la ocupan tras la batalla de Tondibi"
+        },
+        {
+          "y": 1834,
+          "c": true,
+          "en": "Seku Amadu of Masina lets the old mosque fall into ruin",
+          "es": "Seku Amadu de Masina deja que la vieja mezquita se arruine"
+        },
+        {
+          "y": 1893,
+          "en": "French troops take Djenné",
+          "es": "Las tropas francesas toman Djenné"
+        },
+        {
+          "y": 1907,
+          "en": "The Great Mosque is rebuilt under the master mason Ismaila Traoré",
+          "es": "La Gran Mezquita se reconstruye bajo la dirección del maestro albañil Ismaila Traoré"
+        }
+      ],
+      "whs": 116,
+      "sources": [
+        "Bedaux & van der Waals 1994, Djenné: une ville millénaire au Mali",
+        "McIntosh 1998, The Peoples of the Middle Niger",
+        "Connah 2016, African Civilizations (3rd ed.)"
+      ]
+    },
+    {
+      "id": "timbuktu",
+      "name": {
+        "en": "Timbuktu",
+        "es": "Tombuctú"
+      },
+      "at": [
+        -3.008,
+        16.774
+      ],
+      "from": 1100,
+      "to": null,
+      "c": true,
+      "today": "city",
+      "culture": {
+        "en": "Tuareg and Songhai; Mali and Songhai empires",
+        "es": "Tuareg y songhai; imperios de Mali y Songhai"
+      },
+      "pop": [
+        [
+          1100,
+          1000
+        ],
+        [
+          1325,
+          10000
+        ],
+        [
+          1550,
+          40000
+        ],
+        [
+          1600,
+          25000
+        ],
+        [
+          1853,
+          13000
+        ],
+        [
+          2009,
+          55000
+        ]
+      ],
+      "text": {
+        "en": "Founded as a Tuareg camp where the Sahara meets the Niger, Timbuktu became the meeting place of camel and canoe, gold and salt, and a famous centre of Islamic scholarship whose manuscripts survive by the thousand.",
+        "es": "Fundada como campamento tuareg donde el Sahara se encuentra con el Níger, Tombuctú fue punto de encuentro del camello y la canoa, del oro y la sal, y un célebre centro del saber islámico cuyos manuscritos se conservan por miles."
+      },
+      "sights": [
+        {
+          "en": "Djinguereber Mosque",
+          "es": "Mezquita de Djinguereber",
+          "from": 1327
+        },
+        {
+          "en": "Sankore Mosque",
+          "es": "Mezquita de Sankoré",
+          "from": 1400,
+          "c": true
+        },
+        {
+          "en": "Sidi Yahya Mosque",
+          "es": "Mezquita de Sidi Yahya",
+          "from": 1440,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": 1100,
+          "c": true,
+          "en": "Tuareg herders set up a seasonal camp near the river",
+          "es": "Pastores tuareg instalan un campamento de temporada cerca del río"
+        },
+        {
+          "y": 1325,
+          "c": true,
+          "en": "Mansa Musa of Mali, back from Mecca, has the Djinguereber Mosque built",
+          "es": "Mansa Musa de Mali, de vuelta de La Meca, manda construir la mezquita de Djinguereber"
+        },
+        {
+          "y": 1468,
+          "en": "Sonni Ali brings the city into the Songhai Empire",
+          "es": "Sonni Alí incorpora la ciudad al Imperio songhai"
+        },
+        {
+          "y": 1591,
+          "en": "A Moroccan army conquers the Songhai; its scholars are later exiled",
+          "es": "Un ejército marroquí conquista a los songhai; más tarde sus sabios son desterrados"
+        },
+        {
+          "y": 1828,
+          "en": "René Caillié is the first European to come back from Timbuktu",
+          "es": "René Caillié es el primer europeo que regresa de Tombuctú"
+        },
+        {
+          "y": 2012,
+          "en": "Militants destroy saints' mausoleums; they are rebuilt by 2015",
+          "es": "Unos milicianos destruyen mausoleos de santos, reconstruidos hacia 2015"
+        }
+      ],
+      "whs": 119,
+      "sources": [
+        "Saad 1983, Social History of Timbuktu",
+        "Hunwick 1999, Timbuktu and the Songhay Empire",
+        "Insoll 2003, The Archaeology of Islam in Sub-Saharan Africa"
+      ]
+    },
+    {
+      "id": "gao",
+      "name": {
+        "en": "Gao",
+        "es": "Gao"
+      },
+      "names": [
+        {
+          "from": 700,
+          "to": 1500,
+          "en": "Kawkaw",
+          "es": "Kawkaw"
+        }
+      ],
+      "at": [
+        -0.044,
+        16.285
+      ],
+      "from": 700,
+      "to": null,
+      "c": true,
+      "today": "city",
+      "culture": {
+        "en": "Songhai",
+        "es": "Songhai"
+      },
+      "pop": [
+        [
+          700,
+          2000
+        ],
+        [
+          1000,
+          10000
+        ],
+        [
+          1580,
+          50000
+        ],
+        [
+          1600,
+          10000
+        ],
+        [
+          2009,
+          85000
+        ]
+      ],
+      "text": {
+        "en": "A Songhai trading town on the Niger at the end of a Saharan caravan route; under Sonni Ali and Askia Muhammad it became the capital of the Songhai Empire, the largest state in West Africa's history.",
+        "es": "Ciudad comercial songhai a orillas del Níger, al final de una ruta de caravanas del Sahara; con Sonni Alí y Askia Mohamed fue la capital del Imperio songhai, el mayor estado de la historia de África occidental."
+      },
+      "sights": [
+        {
+          "en": "Royal tombstones of Gao-Saney",
+          "es": "Lápidas reales de Gao-Saney",
+          "from": 1100,
+          "c": true
+        },
+        {
+          "en": "Tomb of Askia",
+          "es": "Tumba de Askia",
+          "from": 1495,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": 700,
+          "c": true,
+          "en": "Kawkaw grows as a market where caravans meet the Niger",
+          "es": "Kawkaw crece como mercado donde las caravanas llegan al Níger"
+        },
+        {
+          "y": 1000,
+          "c": true,
+          "en": "Its kings adopt Islam",
+          "es": "Sus reyes adoptan el islam"
+        },
+        {
+          "y": 1325,
+          "c": true,
+          "en": "Mansa Musa brings Gao into the Mali Empire",
+          "es": "Mansa Musa incorpora Gao al Imperio de Mali"
+        },
+        {
+          "y": 1464,
+          "en": "Sonni Ali begins building the Songhai Empire from Gao",
+          "es": "Sonni Alí comienza a construir desde Gao el Imperio songhai"
+        },
+        {
+          "y": 1495,
+          "c": true,
+          "en": "Askia Muhammad returns from Mecca; his pyramid tomb is built",
+          "es": "Askia Mohamed regresa de La Meca; se construye su tumba piramidal"
+        },
+        {
+          "y": 1591,
+          "en": "A Moroccan army with firearms wins at Tondibi and takes Gao",
+          "es": "Un ejército marroquí con armas de fuego vence en Tondibi y toma Gao"
+        }
+      ],
+      "whs": 1139,
+      "sources": [
+        "Insoll 1996, Islam, Archaeology and History: Gao Region (Mali) ca. AD 900–1250",
+        "Hunwick 1999, Timbuktu and the Songhay Empire",
+        "Levtzion 1973, Ancient Ghana and Mali"
+      ]
+    },
+    {
+      "id": "ife",
+      "name": {
+        "en": "Ife",
+        "es": "Ife"
+      },
+      "at": [
+        4.56,
+        7.483
+      ],
+      "from": 900,
+      "to": null,
+      "c": true,
+      "today": "city",
+      "todayName": {
+        "en": "Ile-Ife",
+        "es": "Ile-Ife"
+      },
+      "culture": {
+        "en": "Yoruba",
+        "es": "Yoruba"
+      },
+      "pop": [
+        [
+          900,
+          2000
+        ],
+        [
+          1300,
+          30000
+        ],
+        [
+          1500,
+          20000
+        ],
+        [
+          2006,
+          350000
+        ]
+      ],
+      "text": {
+        "en": "The sacred city of the Yoruba, where by tradition the world was created; between about 1200 and 1400 its artists cast lifelike heads in copper alloy and modelled them in terracotta, masterpieces of African art.",
+        "es": "La ciudad sagrada de los yoruba, donde según la tradición se creó el mundo; entre 1200 y 1400 aproximadamente sus artistas fundieron cabezas realistas en aleación de cobre y las modelaron en terracota, obras maestras del arte africano."
+      },
+      "sights": [
+        {
+          "en": "Potsherd pavements",
+          "es": "Pavimentos de fragmentos de cerámica",
+          "from": 1100,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": 900,
+          "c": true,
+          "en": "A town grows in the forest that Yoruba tradition holds as the cradle of the world",
+          "es": "Crece en el bosque una ciudad que la tradición yoruba considera la cuna del mundo"
+        },
+        {
+          "y": 1100,
+          "c": true,
+          "en": "Courtyards and streets are paved with broken pottery set on edge",
+          "es": "Patios y calles se pavimentan con trozos de cerámica colocados de canto"
+        },
+        {
+          "y": 1300,
+          "c": true,
+          "en": "At its height, artists cast naturalistic heads of rulers",
+          "es": "En su apogeo, los artistas funden cabezas naturalistas de gobernantes"
+        },
+        {
+          "y": 1938,
+          "en": "Copper-alloy heads are found while digging a house foundation",
+          "es": "Aparecen cabezas de aleación de cobre al cavar los cimientos de una casa"
+        }
+      ],
+      "sources": [
+        "Willett 1967, Ife in the History of West African Sculpture",
+        "Garlake 1977, Excavations on the Woye Asiri family land in Ife",
+        "Blier 2015, Art and Risk in Ancient Yoruba: Ife History, Power, and Identity, c. 1300",
+        "Connah 2016, African Civilizations (3rd ed.)"
+      ]
+    },
+    {
+      "id": "benin-city",
+      "name": {
+        "en": "Benin City",
+        "es": "Ciudad de Benín"
+      },
+      "names": [
+        {
+          "from": 1000,
+          "to": 1897,
+          "en": "Edo",
+          "es": "Edo"
+        }
+      ],
+      "at": [
+        5.626,
+        6.337
+      ],
+      "from": 1000,
+      "to": null,
+      "c": true,
+      "today": "city",
+      "culture": {
+        "en": "Edo (Kingdom of Benin)",
+        "es": "Edo (reino de Benín)"
+      },
+      "pop": [
+        [
+          1000,
+          2000
+        ],
+        [
+          1450,
+          30000
+        ],
+        [
+          1600,
+          50000
+        ],
+        [
+          2006,
+          1100000
+        ]
+      ],
+      "text": {
+        "en": "Capital of the Edo kingdom of Benin, ringed by earthen walls and moats among the largest earthworks ever built; the Oba's palace was hung with brass plaques, looted when British troops burnt the city in 1897.",
+        "es": "Capital del reino edo de Benín, rodeada de murallas de tierra y fosos que figuran entre los mayores movimientos de tierra jamás hechos; el palacio del oba lucía placas de latón, saqueadas cuando las tropas británicas quemaron la ciudad en 1897."
+      },
+      "sights": [
+        {
+          "en": "Walls and moats of Benin",
+          "es": "Murallas y fosos de Benín",
+          "from": 1450,
+          "c": true
+        },
+        {
+          "en": "Oba's palace with brass plaques",
+          "es": "Palacio del oba con placas de latón",
+          "from": 1450,
+          "to": 1897,
+          "c": true
+        },
+        {
+          "en": "Rebuilt Oba's palace",
+          "es": "Palacio del oba reconstruido",
+          "from": 1914,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": 1180,
+          "c": true,
+          "en": "By tradition, Eweka I founds the dynasty of Obas",
+          "es": "Según la tradición, Eweka I funda la dinastía de los obas"
+        },
+        {
+          "y": 1440,
+          "c": true,
+          "en": "Oba Ewuare the Great rebuilds the city with walls and broad streets",
+          "es": "El oba Ewuare el Grande reconstruye la ciudad con murallas y amplias avenidas"
+        },
+        {
+          "y": 1486,
+          "c": true,
+          "en": "Portuguese traders arrive",
+          "es": "Llegan los comerciantes portugueses"
+        },
+        {
+          "y": 1550,
+          "c": true,
+          "en": "Brass plaques showing the court are cast for the palace",
+          "es": "Se funden para el palacio placas de latón que muestran la corte"
+        },
+        {
+          "y": 1897,
+          "en": "A British force burns the city and carries off the Benin Bronzes",
+          "es": "Una fuerza británica quema la ciudad y se lleva los bronces de Benín"
+        },
+        {
+          "y": 1914,
+          "en": "The monarchy is restored under Oba Eweka II",
+          "es": "Se restaura la monarquía con el oba Eweka II"
+        }
+      ],
+      "sources": [
+        "Connah 1975, The Archaeology of Benin",
+        "Ryder 1969, Benin and the Europeans, 1485–1897",
+        "Darling 1984, Archaeology and History in Southern Nigeria: The Ancient Linear Earthworks of Benin and Ishan"
+      ]
+    },
+    {
+      "id": "kano",
+      "name": {
+        "en": "Kano",
+        "es": "Kano"
+      },
+      "at": [
+        8.52,
+        12
+      ],
+      "from": 1000,
+      "to": null,
+      "c": true,
+      "today": "city",
+      "culture": {
+        "en": "Hausa (Kano Kingdom)",
+        "es": "Hausa (reino de Kano)"
+      },
+      "pop": [
+        [
+          1000,
+          2000
+        ],
+        [
+          1500,
+          25000
+        ],
+        [
+          1851,
+          30000
+        ],
+        [
+          2006,
+          2800000
+        ]
+      ],
+      "text": {
+        "en": "A Hausa city around Dala Hill whose walls enclosed farmland as well as houses; its markets, dye pits and leatherwork made it the great trading city of the central Sudan, linked by caravans to North Africa.",
+        "es": "Una ciudad hausa en torno a la colina de Dala cuyas murallas encerraban tanto campos como casas; sus mercados, sus pozos de tinte y su cuero la convirtieron en la gran ciudad comercial del Sudán central, unida por caravanas al norte de África."
+      },
+      "sights": [
+        {
+          "en": "City walls (Ganuwa)",
+          "es": "Murallas (Ganuwa)",
+          "from": 1100,
+          "c": true
+        },
+        {
+          "en": "Gidan Rumfa (Emir's palace)",
+          "es": "Gidan Rumfa (palacio del emir)",
+          "from": 1470,
+          "c": true
+        },
+        {
+          "en": "Kurmi Market",
+          "es": "Mercado de Kurmi",
+          "from": 1470,
+          "c": true
+        },
+        {
+          "en": "Kofar Mata dye pits",
+          "es": "Pozos de tinte de Kofar Mata",
+          "from": 1500,
+          "c": true
+        }
+      ],
+      "events": [
+        {
+          "y": 1000,
+          "c": true,
+          "en": "Iron-working farmers settle around Dala Hill",
+          "es": "Agricultores que trabajan el hierro se asientan en torno a la colina de Dala"
+        },
+        {
+          "y": 1100,
+          "c": true,
+          "en": "By tradition, the first city walls are built",
+          "es": "Según la tradición, se construyen las primeras murallas"
+        },
+        {
+          "y": 1380,
+          "c": true,
+          "en": "Wangara merchants from Mali bring Islam",
+          "es": "Mercaderes wangara de Mali traen el islam"
+        },
+        {
+          "y": 1463,
+          "en": "Muhammad Rumfa becomes king and builds his palace and the Kurmi market",
+          "es": "Muhammad Rumfa se convierte en rey y construye su palacio y el mercado de Kurmi"
+        },
+        {
+          "y": 1807,
+          "en": "Fulani jihadists bring Kano into the Sokoto Caliphate",
+          "es": "Los yihadistas fulani incorporan Kano al califato de Sokoto"
+        },
+        {
+          "y": 1903,
+          "en": "British forces take the city",
+          "es": "Las fuerzas británicas toman la ciudad"
+        }
+      ],
+      "sources": [
+        "Last 1983, From Sultanate to Caliphate: Kano ca. 1450–1800",
+        "Palmer 1908, The Kano Chronicle",
+        "Barth 1857, Travels and Discoveries in North and Central Africa",
+        "Connah 2016, African Civilizations (3rd ed.)"
+      ]
+    }
+  ]
+}

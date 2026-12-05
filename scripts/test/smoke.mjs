@@ -9323,6 +9323,90 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await ctx.close();
 }
 
+// 78. Cities of the past and Drain the oceans at a date (v0.68.0), on a phone. In 1 BC the Time machine names the
+// cities of the date by itself (Rome, Teotihuacan), with their names of the time; a tap on Teotihuacan opens its card:
+// about 30,000 people then, the Pyramid of the Sun not built yet (about 200), its height and what it is today, with
+// "See it at its height", which takes the date there. The Cities of the past filter at that date: the cities lived in,
+// sized by people, and the ruins of those already left (Ur: "Ruins: left about 500 BC"). Today it lists the cities of
+// the past (Troy in ruins). The search finds Byzantium by its old name. Drain the oceans in 1 BC starts at the date's
+// sea level (−1 m); picking −120 m drains further (Doggerland dry, the note gives the date's level), its button goes
+// back to the date's level, and a new date starts again at its own.
+{
+  const { page, errors, ctx } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&when=-1&c=-60,20,1.6&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const wait = (ms) => page.waitForTimeout(ms);
+  const tapAt = async (lon, lat) => { const sp = await F(([lon, lat]) => { const r = window.atlas.app.renderer, p = r.view.project(lon, lat), rect = r.canvasRect(); return p && { x: rect.left + p[0], y: rect.top + p[1] }; }, [lon, lat]); if (sp) await page.touchscreen.tap(sp.x, sp.y); return !!sp; };
+  const cardText = () => F(() => document.querySelector('.country-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '');
+  const leg = (id) => F((id) => { const l = window.atlas.app.instance(id); const g = l && l.def.legend(l); return g ? { title: g.title ?? '', note: g.note ?? '', items: (g.items ?? []).map((i) => i.label), actions: (g.actions ?? []).map((a) => a.label) } : null; }, id);
+  await page.waitForFunction(() => window.atlas.then.info?.loaded, null, { timeout: 20000 }).catch(() => {});
+  await page.waitForFunction(() => window.atlas.then.cityDots?.length > 5, null, { timeout: 20000 }).catch(() => {});
+  await wait(1500);
+  const named = await F(() => window.atlas.then.cityDots.map((d) => d.c.id));
+  check(named.includes('teotihuacan') && !named.includes('tenochtitlan'), `in 1 BC the Time machine names ${named.length} cities: ${named.slice(0, 8).join(', ')}…`);
+  await F(() => window.atlas.app.renderer.view.flyTo({ lon: -98.84, lat: 19.69, zoom: 7 }, 10));
+  await wait(1500);
+  await tapAt(-98.8436, 19.6925);
+  await page.waitForSelector('.country-card:not([hidden])', { timeout: 8000 }).catch(() => {});
+  await wait(500);
+  const teo = await cardText();
+  check(/Teotihuac/.test(teo) && /People then/.test(teo) && /About [\d,]+ \(an estimate\)/.test(teo) && /Not built yet.*Pyramid of the Sun/.test(teo) && /At its height/.test(teo) && /Ruins/.test(teo) && /See it at its height/.test(teo),
+    `Teotihuacan in 1 BC: ${teo.slice(0, 260)}`);
+  await F(() => [...document.querySelectorAll('.country-card:not([hidden]) a, .country-card:not([hidden]) button')].find((b) => /See it at its height/.test(b.textContent))?.click());
+  await wait(1200);
+  const height = await F(() => window.atlas.app.when);
+  check(height != null && height > 300 && height < 600, `"See it at its height" goes to ${height}`);
+  await F(() => window.atlas.shell.card.hide());
+
+  // The filter in 1 BC: the cities lived in and the ruins.
+  await F(() => { window.atlas.then.set(-1); window.atlas.app.activate('ancient-cities'); });
+  await page.waitForFunction(() => window.atlas.app.instance('ancient-cities')?.ready, null, { timeout: 15000 }).catch(() => {});
+  await wait(1200);
+  const l1 = await leg('ancient-cities');
+  const n1 = Number(/Lived in \((\d+)\)/.exec(l1?.items.join(' ') ?? '')?.[1] ?? 0), r1 = Number(/Already ruins \((\d+)\)/.exec(l1?.items.join(' ') ?? '')?.[1] ?? 0);
+  const dotsOff = await F(() => window.atlas.then.cityDots.length);
+  check(/Cities in 1 BC/.test(l1?.title ?? '') && n1 > 80 && r1 > 10 && dotsOff === 0, `the filter in 1 BC: "${l1?.title}", ${l1?.items.join(', ')}; the Time machine's own names step aside (${dotsOff})`);
+  await F(() => window.atlas.app.renderer.view.flyTo({ lon: 46.1, lat: 30.96, zoom: 7 }, 10));
+  await wait(1500);
+  await tapAt(46.103, 30.963);
+  await page.waitForSelector('.country-card:not([hidden])', { timeout: 8000 }).catch(() => {});
+  await wait(400);
+  const ur = await cardText();
+  check(/Ur\b/.test(ur) && /Ruins: left/.test(ur), `Ur in 1 BC: ${ur.slice(0, 160)}`);
+  await F(() => window.atlas.shell.card.hide());
+
+  // Today: the cities of the past; Troy in ruins.
+  await page.tap('[data-then=today]');
+  await wait(1000);
+  const l2 = await leg('ancient-cities');
+  check(/\d+ cities of the past/.test(l2?.title ?? '') && Number(/(\d+)/.exec(l2?.title ?? '')?.[1]) >= 200 && l2.items.some((i) => /Still lived in/.test(i)) && l2.items.some((i) => /^Ruins/.test(i)), `today: "${l2?.title}", ${l2?.items.join(', ')}`);
+  const hits = await F(() => { const l = window.atlas.app.instance('ancient-cities'); const q = 'byzantium'; return l.def.search((s) => (s.toLowerCase().startsWith(q) ? 10 : 0)).map((h) => h.label); });
+  check(hits.some((h) => /Byzantium/.test(h)), `the search finds Byzantium: ${hits.join(' | ')}`);
+  await F(() => window.atlas.app.deactivate('ancient-cities'));
+
+  // Drain the oceans in 1 BC: from the date's level, then further.
+  await F(() => { window.atlas.then.set(-1); window.atlas.app.activate('sealevel'); window.atlas.app.renderer.view.flyTo({ lon: 3, lat: 54, zoom: 3 }, 10); });
+  await page.waitForFunction(() => window.atlas.app.instance('sealevel')?.ready, null, { timeout: 15000 }).catch(() => {});
+  await wait(1200);
+  const s1 = await leg('sealevel');
+  await F(() => window.atlas.app.setOption('sealevel', 'level', '-120'));
+  await wait(1200);
+  const s2 = await leg('sealevel');
+  await F(() => { const l = window.atlas.app.instance('sealevel'); l.def.legend(l).actions.find((a) => /sea level of the date/.test(a.label))?.onClick(); });
+  await wait(800);
+  const s3 = await leg('sealevel');
+  await F(() => window.atlas.app.setOption('sealevel', 'level', '-60'));
+  await wait(500);
+  await F(() => window.atlas.then.set(1492));
+  await wait(1200);
+  const s4 = await leg('sealevel');
+  check(/Sea level −?\d+ m · 1 BC/.test(s1?.title ?? '') && /pick a level or press play/.test(s1?.note ?? '')
+    && /In 1 BC the sea was at/.test(s2?.note ?? '') && s2.actions.some((a) => /sea level of the date/.test(a)) && !/· 1 BC/.test(s2.title)
+    && /· 1 BC/.test(s3?.title ?? '') && /· 1492/.test(s4?.title ?? ''),
+    `Drain the oceans in 1 BC: "${s1?.title}" → picked −120 m "${s2?.title}" (${s2?.note.slice(0, 80)}) → the date's level "${s3?.title}"; a new date "${s4?.title}"`);
+  check(!errors.length, `no console errors (${errors.slice(0, 3).join(' | ')})`);
+  await ctx.close();
+}
+
 await browser.close();
 console.log(failures.length ? `\n${failures.length} check(s) failed` : '\nall checks passed');
 process.exit(failures.length ? 1 : 0);

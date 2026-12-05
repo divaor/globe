@@ -5,7 +5,7 @@ import type { Topology } from 'topojson-specification';
 import { geoContains, geoDistance } from 'd3-geo';
 import type { App } from '../../app/app';
 import type { Shell } from '../../ui/shell';
-import type { LayerDef, LayerHit, LayerInstance, LayerTapUi, RenderCtx } from '../types';
+import type { LayerDef, LayerHit, LayerInstance, LayerTapUi, RenderCtx, LegendAction, LegendPlayer } from '../types';
 import type { RasterTexture } from '../../engine/gl';
 import { loadJSON, shapesFrom, dataUrl, type Shape } from '../../data/store';
 import { fmtNumber, lang, tx, txs, nm, monthName as calMonth, fileLang } from '../../app/i18n';
@@ -155,6 +155,8 @@ function levelThen(): number | null {
   const v = ageOf(y) === 'deep' ? null : seriesAt(world, 'sea', y);
   return v == null ? NaN : Math.round(v);
 }
+/** At a past date, whether the reader has picked a level (or played) instead of the date's sea level. */
+const ownLevel = (inst: LayerInstance) => { const y = thenYear(); return y != null && !!inst.state.own && ageOf(y) !== 'deep'; };
 export const drainOceans: LayerDef = {
   id: 'sealevel', category: 'earth', icon: '🫗', kind: 'raster', defaultOpacity: 1,
   animated: (inst) => !!inst.state.playing,
@@ -163,9 +165,10 @@ export const drainOceans: LayerDef = {
   keywords: 'drain oceans sea level rise ice age land bridge beringia doggerland flood vaciar oceanos nivel del mar glaciacion puente de tierra inundacion',
   credit: 'NOAA NCEI: ETOPO 2022 (public domain); city heights from their surveys (scripts/data/ocean/curated/places.json)',
   options: [{ id: 'level', label: { en: 'Sea level', es: 'Nivel del mar' }, type: 'select', default: '-120', choices: LEVELS.map((v) => ({ value: String(v), label: { en: `${v > 0 ? '+' : v < 0 ? '−' : ''}${fmtNumber(Math.abs(v))} m`, es: `${v > 0 ? '+' : v < 0 ? '−' : ''}${fmtNumber(Math.abs(v))} m` } })) }],
-  // At a past date, the sea level of the date (then/world.json, whose first point is 798,000 years ago) instead of the
-  // slider: the Time machine paints the dry shelf of the time too, but not the land a higher sea covered (as about
-  // 400,000 years ago), nor the depth of what the lower sea left dry, nor the level in numbers.
+  // At a past date, the sea level of the date (then/world.json, whose first point is 798,000 years ago) to begin with:
+  // the Time machine paints the dry shelf of the time too, but not the land a higher sea covered (as about 400,000 years
+  // ago), nor the depth of what the lower sea left dry, nor the level in numbers. A level picked, or the player, drains
+  // further from there (v0.68.0: before, the picker did nothing at a past date); a new date starts again at its level.
   then: { what: { en: 'The sea level of the date', es: 'El nivel del mar de esa fecha' }, from: fromAstro(1950 - 798000) },
   async load(ctx, inst) {
     if (!ctx.gl) throw new Error('WebGL2 is needed for this filter');
@@ -173,15 +176,19 @@ export const drainOceans: LayerDef = {
     await Promise.all([loadDepths(), loadPlaces().catch(() => null)]);
     inst.state.t = tOfLevel(Number(inst.options.level ?? -120));
   },
-  onOptionsChanged(inst) { inst.state.playing = false; inst.state.t = tOfLevel(Number(inst.options.level ?? -120)); LC.requestRender(); LC.notify?.(); },
-  onWhen(inst) { inst.state.playing = false; LC.requestRender(); },
+  onOptionsChanged(inst) {
+    inst.state.playing = false; inst.state.t = tOfLevel(Number(inst.options.level ?? -120));
+    if (thenYear() != null) inst.state.own = true;
+    LC.requestRender(); LC.notify?.();
+  },
+  onWhen(inst) { inst.state.playing = false; inst.state.own = false; LC.requestRender(); LC.notify?.(); },
   raster(rc, inst) {
     if (!depths || !GL) return null;
     const now = rc.now;
-    const then = levelThen();
+    const then = levelThen(), own = ownLevel(inst);
     let lv: number;
-    if (then != null) {
-      // At a past date (the Time machine): the level of the date, not the slider's.
+    if (then != null && !own) {
+      // At a past date (the Time machine): the level of the date, until one is picked.
       if (!Number.isFinite(then)) return null;
       lv = then;
     } else {
@@ -195,7 +202,7 @@ export const drainOceans: LayerDef = {
       inst.state.level = lv;
     }
     // A new picture when the level has moved enough (at most ten times a second while it plays; at once for a new date).
-    const key = then == null ? 'slider' : thenKey();
+    const key = then == null || own ? 'slider' : thenKey();
     if (!levelTex || (Math.abs(lv - levelDrawn) > Math.max(1, Math.abs(lv) * 0.01) && (key !== levelKey || now - levelAt > 90))) {
       const sea = '#1c5fb3', sand = '#d9c48b', deep = '#6b5a3a';
       const canvas = paint(depths, (mean) => {
@@ -213,45 +220,58 @@ export const drainOceans: LayerDef = {
     return levelTex ? [{ texture: levelTex, opacity: inst.opacity }] : null;
   },
   labels(rc, inst) {
-    // At a past date the Time machine names the land bridges itself, and today's cities were not there.
-    if (thenYear() != null) return;
-    const lv = (inst.state.level as number) ?? -120;
-    if (lv <= -100 && lv > -1500) for (const [en, es2, lon, lat] of BRIDGES) {
+    // At a past date the Time machine names the land bridges of its own sea level, and today's cities were not there.
+    const y = thenYear(), own = ownLevel(inst);
+    if (y != null && !own) return;
+    const lv = (inst.state.level as number) ?? -120, then = levelThen();
+    const named = y != null && then != null && Number.isFinite(then) && then <= -30;
+    if (lv <= -100 && lv > -1500 && !named) for (const [en, es2, lon, lat] of BRIDGES) {
       const p = rc.project(lon, lat);
       if (p) rc.labels.add({ text: nm(en, es2), x: p[0], y: p[1], priority: 900, size: 12, weight: 700, italic: true, color: rc.theme.label, halo: rc.theme.labelHalo });
     }
-    if (lv > 0.5) for (const c of places?.rise ?? []) {
+    if (lv > 0.5 && y == null) for (const c of places?.rise ?? []) {
       if (c.elev_m >= lv) continue;
       const p = rc.project(c.lon, c.lat);
       if (p) rc.labels.add({ text: `🌊 ${T(c.name)}`, x: p[0], y: p[1], priority: 700 - c.elev_m, size: 11, weight: 700, color: rc.theme.label, halo: rc.theme.labelHalo });
     }
   },
   legend(inst) {
-    const y = thenYear(), then = levelThen();
-    if (y != null && then != null) {
-      // At a past date (the Time machine): the sea level of the date, without the slider.
+    const y = thenYear(), then = levelThen(), own = ownLevel(inst);
+    const sign = (v: number) => (v > 0 ? '+' : v < 0 ? '−' : '');
+    // The player: at a past date it starts at the date's level, and moving it drains (or floods) from there.
+    const player = (t: number): LegendPlayer => ({
+      min: 0, max: LEVELS.length - 1, value: t, playing: !!inst.state.playing, speeds: [0.5, 1, 2], speed: (inst.state.speed as number) ?? 1,
+      label: (v) => { const x = levelOfT(v); return `${sign(x)}${m(Math.abs(x))}`; },
+      speedLabel: (v) => L('{0}× speed', 'velocidad {0}×', v),
+      onToggle: () => {
+        if (!inst.state.own) inst.state.t = t;
+        inst.state.own = y != null || !!inst.state.own;
+        if (!inst.state.playing && (inst.state.t as number) >= LEVELS.length - 1) inst.state.t = 6;
+        inst.state.playing = !inst.state.playing; inst.state.last = performance.now(); LC.requestRender(); LC.notify?.();
+      },
+      onSeek: (v) => { inst.state.t = v; inst.state.playing = false; if (y != null) inst.state.own = true; LC.requestRender(); LC.notify?.(); },
+      onSpeed: (v) => { inst.state.speed = v; LC.notify?.(); },
+    });
+    if (y != null && then != null && !own) {
+      // At a past date (the Time machine): the sea level of the date, and the player to drain further from it.
       if (!Number.isFinite(then)) return { kind: 'categories', title: L('Sea level · {0}', 'Nivel del mar · {0}', dateText(y)), items: [], note: world ? L('The sea level is not known this far back.', 'El nivel del mar no se conoce tan atrás.') : undefined };
       return {
-        kind: 'categories', title: L('Sea level {0}{1} · {2}', 'Nivel del mar {0}{1} · {2}', then > 0 ? '+' : then < 0 ? '−' : '', m(Math.abs(then)), dateText(y)),
+        kind: 'categories', title: L('Sea level {0}{1} · {2}', 'Nivel del mar {0}{1} · {2}', sign(then), m(Math.abs(then)), dateText(y)),
         items: then < 0 ? [{ color: '#d9c48b', label: L('Sea floor that was dry land', 'Fondo marino que era tierra firme') }] : then > 0 ? [{ color: '#1c5fb3', label: L('Land under the sea then', 'Tierra bajo el mar entonces') }] : [],
-        note: `${pastWords(then)} ${L('This is the sea level of the date; back at today, you can set it yourself.', 'Es el nivel del mar de esa fecha; de vuelta en hoy, puedes elegirlo tú.')}`,
+        note: `${pastWords(then)} ${L('This is the sea level of the date: pick a level or press play to drain further.', 'Es el nivel del mar de esa fecha: elige un nivel o pulsa reproducir para vaciar más.')}`,
+        player: ageOf(y) === 'deep' ? undefined : player(tOfLevel(then)),
       };
     }
     const t = (inst.state.t as number) ?? tOfLevel(Number(inst.options.level ?? -120));
     const lv = levelOfT(t);
-    const under = lv > 0.5 ? (places?.rise ?? []).filter((c) => c.elev_m < lv).length : 0;
+    const under = lv > 0.5 && y == null ? (places?.rise ?? []).filter((c) => c.elev_m < lv).length : 0;
+    const back: LegendAction[] = y != null ? [{ label: L('The sea level of the date', 'El nivel del mar de esa fecha'), icon: '🕰️', onClick: () => { inst.state.own = false; inst.state.playing = false; LC.requestRender(); LC.notify?.(); } }] : [];
     return {
-      kind: 'categories', title: L('Sea level {0}{1}', 'Nivel del mar {0}{1}', lv > 0 ? '+' : lv < 0 ? '−' : '', m(Math.abs(lv))),
+      kind: 'categories', title: L('Sea level {0}{1}', 'Nivel del mar {0}{1}', sign(lv), m(Math.abs(lv))),
       items: lv < 0 ? [{ color: '#d9c48b', label: L('Sea floor left dry', 'Fondo marino que queda seco') }] : lv > 0 ? [{ color: '#1c5fb3', label: (under ? L('Land under the sea · {0} big cities', 'Tierra bajo el mar · {0} grandes ciudades', under) : L('Land under the sea', 'Tierra bajo el mar')) }] : [],
-      note: levelWords(lv),
-      player: {
-        min: 0, max: LEVELS.length - 1, value: t, playing: !!inst.state.playing, speeds: [0.5, 1, 2], speed: (inst.state.speed as number) ?? 1,
-        label: (v) => { const x = levelOfT(v); return `${x > 0 ? '+' : x < 0 ? '−' : ''}${m(Math.abs(x))}`; },
-        speedLabel: (v) => L('{0}× speed', 'velocidad {0}×', v),
-        onToggle: () => { if (!inst.state.playing && (inst.state.t as number) >= LEVELS.length - 1) inst.state.t = 6; inst.state.playing = !inst.state.playing; inst.state.last = performance.now(); LC.requestRender(); LC.notify?.(); },
-        onSeek: (v) => { inst.state.t = v; inst.state.playing = false; LC.requestRender(); LC.notify?.(); },
-        onSpeed: (v) => { inst.state.speed = v; LC.notify?.(); },
-      },
+      note: y != null && then != null && Number.isFinite(then) ? `${levelWords(lv)} ${L('In {0} the sea was at {1}.', 'En {0} el mar estaba a {1}.', dateText(y), `${sign(then)}${m(Math.abs(then))}`)}` : levelWords(lv),
+      actions: back.length ? back : undefined,
+      player: player(t),
     };
   },
 };

@@ -302,7 +302,8 @@ A backup made as Atlas Globe still opens.
     - Earthquakes by depth (those of that year, from 1970), The magnetic Earth (where the poles were, from 1590, and
       their paths), Underground wonders (craters made and mines opened by then; a crater striking then ringed),
       Hotspots and island chains (the volcanoes built by then), Shipwrecks (those sunk by then) and Drain the oceans
-      (the sea level of the date in place of its slider, from 798,000 years ago);
+      (from the sea level of the date, from 798,000 years ago; from v0.68.0 a level picked or the player drains
+      further, a button goes back to the date's level, and a new date starts again at its own);
     - the filters whose data has no dates (languages, climate, animals of today…) show today, marked "today".
   - **Which filters have data for the date, and their numbers (v0.66.0):** at a past date the Filters panel says how
     many filters have data for it, marks each with 🕰️ and the date (their description becomes what they show then),
@@ -311,6 +312,17 @@ A backup made as Atlas Globe still opens.
     about 500 million" in 1492), each of today's countries' on the map under the names of the time ("6.4M Spain"), in
     the pointer's label, and in a tap's card ("People then, within today's borders: about 6.4 million", estimates to
     two figures). A tap's card at a date lists the other filters' values too, those that show today marked "(today)".
+  - **Cities of the past (v0.68.0):** going back, the Time machine names the biggest cities of the date by itself,
+    with their names of the time (Byzantium, Constantinople, Istanbul; Qosqo, Cuzco, Cusco), and a tap opens the
+    city's card. The **Cities of the past** filter has 300 cities: today those still lived in and the ruins of
+    those left (Ur, Troy, Teotihuacan), one under the sea (Heracleion) and those whose place is not sure; at a date the
+    cities lived in then, sized by how many people lived there (historians' estimates), and the ruins of those already
+    left. A city's card at a date says how many people lived there then, who ruled it (the border map of the date),
+    which of its monuments stood then, which were already gone and which were not built yet (in 1 BC Teotihuacan has
+    about 25,000 people and its Pyramid of the Sun is "not built yet (about 200)"), its last moments of history and the
+    next, its height, its size, what it is today and its World Heritage site, with a chart of its people over time and
+    See it at its height, which takes the date there. A city still lived in has its height from its past (up to 1800).
+    The search finds a city by any of its names.
   - **Play with time (v0.67.0):**
     - **The world when you were born** (The world then, 🌍): give your year (1900 to today, kept on this device only,
       with Forget my year) and the date goes there: "The world in 1985, the year you were born", with "Since you were
@@ -1258,6 +1270,15 @@ near the travel guide's cities with articles in 20 Wikipedias or more, with its 
 of it (the Louvre's Department of Paintings), keeping those with three works or more; notable buildings that name
 their architect (or, without one, a style); and where our art items are now. All from Wikidata (CC0), fetched once and
 kept in `scripts/data/artguide/`; pictures are Wikimedia Commons files, loaded by the browser with their licences.
+
+**Cities of the past** (`scripts/data/cities/build-cities.mjs` builds `public/data/cities/ancient.json`, v0.68.0;
+the format in `scripts/data/cities/ancient/README.md`): 300 cities written by hand, region by region, from
+historians' and archaeologists' estimates (Chandler's *Four Thousand Years of Urban Growth*, Modelski's *World Cities*
+and each city's excavators, named in each city's sources): their years, names of the time, people over time, monuments
+with the years they were built and destroyed, moments of history and what they are today. The checker
+(`--check-file`) catches years out of order, missing Spanish, a place outside the file's region and a name used twice.
+Each city's Wikidata (CC0) item, matched by its name and place through QLever (`fetch-cities.mjs`), gives its picture
+and its names in Portuguese, French and German.
 
 **Lives on the map** (`scripts/data/lives/`, one file per person in the format of `scripts/data/lives/README.md`,
 built by `scripts/data/build-conflicts.mjs --kind lives`): written from Wikipedia and the sources each life lists,

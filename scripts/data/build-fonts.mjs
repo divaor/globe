@@ -108,8 +108,9 @@ function collect() {
     const d = path.join(ROOT, 'scripts/data', dir);
     // The travel guide's and the art guide's Wikidata answers (names in every script) are shown in their panels, in
     // the device's own fonts, not in a script font.
-    // (So are the people of Who was born here?, the companies of the world, and the facts the lives are checked against.)
-    if (!fs.statSync(d).isDirectory() || dir === 'guide' || dir === 'artguide' || dir === 'born' || dir === 'companies') continue;
+    // (So are the people of Who was born here?, the companies of the world, the cities of the past with their pictures'
+    // file names, and the facts the lives are checked against.)
+    if (!fs.statSync(d).isDirectory() || dir === 'guide' || dir === 'artguide' || dir === 'born' || dir === 'companies' || dir === 'cities') continue;
     for (const f of fs.readdirSync(d).filter((x) => x.endsWith('.json') && !(dir === 'lives' && (x === '_facts.json' || x === '_people.json'))).sort()) {
       try { walk(JSON.parse(fs.readFileSync(path.join(d, f), 'utf8')), `${dir}/${f}`); } catch { /* not a story */ }
     }
