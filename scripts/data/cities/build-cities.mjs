@@ -74,6 +74,7 @@ function checkFile(file, seenIds = new Set()) {
     else seenIds.add(x.id);
     if (x.q != null && !/^Q\d+$/.test(x.q)) errors.push(`${at0}: "q" is a Wikidata id (Q…)`);
     text(x.name, `${at0} name`, 40);
+    for (const k of ['en', 'es']) if (/[()]/.test(x.name?.[k] ?? '')) errors.push(`${at0}: name.${k} "${x.name[k]}": one name, no brackets (its other names go in "names" or "todayName")`);
     if (!Array.isArray(x.at) || x.at.length !== 2 || !x.at.every(Number.isFinite) || Math.abs(x.at[0]) > 180 || Math.abs(x.at[1]) > 90) errors.push(`${at0}: "at" must be [longitude, latitude]`);
     else if (box && (x.at[0] < box[0] || x.at[0] > box[2] || x.at[1] < box[1] || x.at[1] > box[3])) errors.push(`${at0}: "at" [${x.at}] is outside ${base} (is it [longitude, latitude]?)`);
     const okFrom = year(x.from, `${at0} from`), okTo = year(x.to, `${at0} to`, true);

@@ -4984,9 +4984,17 @@
     {
       "id": "ciudad-perdida",
       "name": {
-        "en": "Ciudad Perdida (Teyuna)",
-        "es": "Ciudad Perdida (Teyuna)"
+        "en": "Ciudad Perdida",
+        "es": "Ciudad Perdida"
       },
+      "names": [
+        {
+          "from": 800,
+          "to": 1600,
+          "en": "Teyuna",
+          "es": "Teyuna"
+        }
+      ],
       "at": [
         -73.9252,
         11.038
