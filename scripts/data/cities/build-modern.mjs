@@ -18,12 +18,18 @@ const OUT = path.join(ROOT, 'public/data/cities/modern.json');
 const args = process.argv.slice(2);
 const read = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
 const NOW = new Date().getUTCFullYear();
-const KEYS = new Set(['name', 'country', 'from', 'c', 'names', 'pop', 'began', 'census', 'skip']);
-const key = (c) => `${c.name}|${c.country}`;
+const KEYS = new Set(['name', 'country', 'admin1', 'from', 'c', 'names', 'pop', 'began', 'census', 'skip']);
+const pair = (c) => `${c.name}|${c.country}`;
 
 const picked = pickModern(ROOT);
+/** Names that two cities of a country share (Columbia, South Carolina and Missouri): their entries give `admin1`. */
+const twins = new Set(picked.map(pair).filter((k, i, a) => a.indexOf(k) !== i));
+/** A twin entry without `admin1` is the bigger twin's, with a warning. */
+const key = (c) => (twins.has(pair(c)) ? `${pair(c)}|${c.admin1 ?? picked.find((p) => pair(p) === pair(c)).admin1}` : pair(c));
 const byKey = new Map(picked.map((c) => [key(c), c]));
-const wd = new Map(read(path.join(HERE, 'wikidata-modern.json')).cities.map((c) => [key(c), c]));
+/** Wikidata's answers by the city's name, country and place (twins have one each). */
+const wdAt = (c) => `${pair(c)}|${c.at[0]},${c.at[1]}`;
+const wd = new Map(read(path.join(HERE, 'wikidata-modern.json')).cities.map((c) => [wdAt(c), c]));
 
 /** The problems of one file: errors stop the build, warnings are for the writer to look at. */
 function checkFile(file, seen = new Map()) {
@@ -50,8 +56,9 @@ function checkFile(file, seen = new Map()) {
     const at = `${base}[${i}] ${c?.name ?? '?'}`;
     if (!c || typeof c !== 'object') { errors.push(`${at}: not an object`); continue; }
     for (const k of Object.keys(c)) if (!KEYS.has(k)) errors.push(`${at}: unknown field "${k}"`);
+    if (twins.has(pair(c)) && !c.admin1) warnings.push(`${at}: two cities of the list have this name in ${c.country}: give "admin1", one of ${picked.filter((x) => pair(x) === pair(c)).map((x) => `"${x.admin1}"`).join(', ')} (without it, the entry is the bigger one's)`);
     const p = byKey.get(key(c));
-    if (!p) { errors.push(`${at}: "${c.name}" (${c.country}) is not in the list (name and country exactly as in .cache/cities-modern/todo/)`); continue; }
+    if (!p) { errors.push(`${at}: "${c.name}" (${c.country}${c.admin1 ? `, ${c.admin1}` : ''}) is not in the list (name and country exactly as in .cache/cities-modern/todo/)`); continue; }
     if (seen.has(key(c))) errors.push(`${at}: already in ${seen.get(key(c))}`);
     seen.set(key(c), base);
     if (c.skip != null) {
@@ -93,7 +100,7 @@ function checkFile(file, seen = new Map()) {
       }
     }
     text(c.began, `${at}.began`, 120, p.capital === 2 || p.pop >= 1e6);
-    const w = wd.get(key(c));
+    const w = wd.get(wdAt(p));
     const first = c.census === false ? null : w?.census?.find((x) => x[0] < 1950)?.[0];
     if (first != null && first < c.from) warnings.push(`${at}: Wikidata counts people in ${first}, before "from" (${c.from}): set "census": false if its numbers are of another place`);
   }
@@ -130,7 +137,7 @@ function build() {
   const rows = [];
   let fromWd = 0, none = 0, skipped = 0;
   for (const p of picked) {
-    const h = hand.get(key(p)), w = wd.get(key(p));
+    const h = hand.get(key(p)), w = wd.get(wdAt(p));
     if (h?.skip) { skipped++; continue; }
     const from = h?.from ?? w?.founded ?? null;
     if (from == null || from > NOW) { none++; continue; }
@@ -161,8 +168,8 @@ if (args[0] === '--check-file') {
   const done = new Set(list.map((c) => c && key(c)));
   const todo = path.join(ROOT, '.cache/cities-modern/todo', path.basename(file).replace(/\.json$/, '.tsv'));
   if (fs.existsSync(todo)) {
-    const want = fs.readFileSync(todo, 'utf8').trim().split('\n').slice(1).map((l) => l.split('\t')).map(([n, c]) => `${n}|${c}`);
-    const missing = want.filter((k) => !done.has(k));
+    const want = fs.readFileSync(todo, 'utf8').trim().split('\n').slice(1).map((l) => l.split('\t')).map(([n, c, lon, lat]) => key(picked.find((p) => p.name === n && p.country === c && Math.abs(p.at[0] - Number(lon)) < 0.01 && Math.abs(p.at[1] - Number(lat)) < 0.01) ?? { name: n, country: c }));
+    const missing = [...new Set(want)].filter((k) => !done.has(k));
     console.log(`${list.length} cities written; ${missing.length} of the ${want.length} in the list still to do${missing.length ? `: ${missing.slice(0, 30).map((k) => k.replace('|', ' (') + ')').join(', ')}${missing.length > 30 ? '…' : ''}` : ''}`);
   }
   console.log(errors.length ? `${errors.length} errors` : 'no errors');

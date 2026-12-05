@@ -9461,7 +9461,9 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   const lf1 = await leg('life-past');
   check(/Where you would want to live in 1500/.test(lf1?.title ?? '') && lf1.actions.length >= 3 && /^🥇|·/.test(lf1.actions[0] ?? ''), `Life in the past in 1500: "${lf1?.title}", ${lf1?.actions.join(' | ')}`);
   await wait(1200);
-  await tapAt(-99.13, 19.43);
+  // A tap in the Aztec lands, away from the cities the Time machine names (their tap opens the city).
+  const free = await F(() => { const r = window.atlas.app.renderer, rect = r.canvasRect(); for (let i = 0; i < 40; i++) { const lon = -98.6 + (i % 8) * 0.25, lat = 20.6 - Math.floor(i / 8) * 0.3, p = r.view.project(lon, lat); if (p && !window.atlas.then.hasCityAt(p[0], p[1])) return { x: rect.left + p[0], y: rect.top + p[1] }; } return null; });
+  if (free) await page.touchscreen.tap(free.x, free.y);
   await page.waitForSelector('.country-card:not([hidden])', { timeout: 8000 }).catch(() => {});
   await wait(500);
   const aztec = await cardText();

@@ -27,6 +27,8 @@ each `{ "sources": [ … ], "cities": [ … ] }`, the cities in the order of the
 ```
 
 - **name**, **country**: exactly as in the list (they are the key).
+- **admin1**: only when two cities of the list share a name in one country (Columbia, South Carolina and Missouri;
+  Suzhou, Jiangsu and Anhui): their state or province as the list's base map writes it, one entry each.
 - **from**: the year it became a town: the first lasting settlement that today's city grew from without a break
   (a colonial foundation, a fort, a mission, a trading post, a market town, a village that became the city). BC years
   are negative. A Native town counts when today's city grew from it (Cusco, Bogotá's Bacatá: say so in `began`).

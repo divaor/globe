@@ -163,7 +163,12 @@ export class TimeMachine {
   /** Who ruled a place at the date, on the date's border map (a city's card, v0.68.0), when that map is loaded. */
   polityAt(lon: number, lat: number): string | null {
     if (!this.on() || this.secret || this.age === 'deep') return null;
-    const map = this.map(), hit = map ? this.time.history.polityAt(map, lon, lat) : null;
+    const map = this.map();
+    if (!map) return null;
+    let hit = this.time.history.polityAt(map, lon, lat);
+    // A port can fall just outside an old map's simplified coast (New York in 1815): the land around it, up to ~30 km.
+    const k = 1 / Math.max(0.2, Math.cos((lat * Math.PI) / 180));
+    for (const r of [0.1, 0.2, 0.3]) for (let i = 0; i < 8 && !hit; i++) hit = this.time.history.polityAt(map, lon + r * k * Math.cos((i * Math.PI) / 4), lat + r * Math.sin((i * Math.PI) / 4));
     return hit ? this.time.history.polityName(hit) : null;
   }
 
@@ -368,9 +373,14 @@ export class TimeMachine {
     if (!cities().length) { this.cityLoad ??= loadCities().then(() => this.app.renderer.requestRender(), () => {}); return; }
     const y = this.app.when!, wz = rc.webZoom;
     const max = wz < 2.5 ? 30 : wz < 4 ? 80 : 400;
-    for (const { c, n } of livedAt(y).slice(0, max)) {
+    // The biggest of those on screen (zoomed in on New York State in 1815, its towns, not the world's 400 biggest).
+    const W = rc.ctx.canvas.width / rc.dpr, H = rc.ctx.canvas.height / rc.dpr;
+    let shown = 0;
+    for (const { c, n } of livedAt(y)) {
+      if (shown >= max) break;
       const p = rc.project(c.at[0], c.at[1]);
-      if (!p) continue;
+      if (!p || p[0] < -20 || p[1] < -20 || p[0] > W + 20 || p[1] > H + 20) continue;
+      shown++;
       const big = n >= 100000 ? 1 : 0;
       rc.labels.add({ text: nameAt(c, y), x: p[0], y: p[1], priority: 200 + Math.min(300, Math.log10(Math.max(10, n)) * 40), size: 10.5 + big, weight: big ? 650 : 550,
         color: rc.theme.city, halo: rc.theme.labelHalo, marker: { kind: 'dot', color: c.m ? MODERN : LIVED, r: 2.4 + big, stroke: rc.theme.labelHalo }, keepMarker: n >= 50000 });
