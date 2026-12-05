@@ -23,7 +23,15 @@ export const political: LayerDef = {
   },
   keywords: 'countries borders nations continents países fronteras naciones continentes',
   credit: 'Natural Earth (public domain)',
-  // At a past date the Time machine draws that date's borders in its place (then/machine.ts).
+  // At a past date the Time machine draws that date's borders in its place (then/machine.ts), and over them today's
+  // borders, faint and dashed, to see where the peoples of the time were (v0.69.0).
+  options: [
+    { id: 'past', label: { en: 'At a past date', es: 'En una fecha pasada' }, type: 'select', default: 'lines', choices: [
+      { value: 'lines', label: { en: 'Today’s borders over the old map', es: 'Las fronteras de hoy sobre el mapa antiguo' }, icon: '➖' },
+      { value: 'names', label: { en: 'Today’s borders and names', es: 'Las fronteras y los nombres de hoy' }, icon: '🏷️' },
+      { value: 'none', label: { en: 'Only the old map', es: 'Solo el mapa antiguo' }, icon: '🗺️' },
+    ] },
+  ],
   then: { what: { en: 'The Earth of the date: its borders, ice and coasts, or its continents', es: 'La Tierra de la fecha: sus fronteras, hielo y costas, o sus continentes' } },
   countryColor(id, _inst, rc) {
     const m = LC.data.meta[id];

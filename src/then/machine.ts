@@ -25,13 +25,14 @@ import type { App } from '../app/app';
 import type { Shell } from '../ui/shell';
 import type { TimeTravel } from '../modes';
 import type { EraPainter } from '../engine/renderer';
+import type { HShape } from '../modes/history';
 import type { InfoRow, LayerInstance, Legend, LegendAction, LegendItem, RenderCtx } from '../layers/types';
 import { politicalThen } from '../layers/political';
 import type { RasterTexture } from '../engine/gl';
 import { dateText, dateTitle, dateStatus, thenPlace } from './filters';
 import { lifeThen, LIFE_THEN } from './life';
 import { bornYear, keepBorn, skyReaches, nightOf, poleText, poleStar } from './extras';
-import { cities, loadCities, livedAt, nameAt, cityCard, LIVED, type City } from './cities';
+import { cities, loadCities, livedAt, nameAt, cityCard, LIVED, MODERN, type City } from './cities';
 export { dateText };
 
 // ---- Dates in words --------------------------------------------------------------------------------------------------
@@ -166,6 +167,22 @@ export class TimeMachine {
     return hit ? this.time.history.polityName(hit) : null;
   }
 
+  /** The date's border map, for a filter that colours its polities (Life in the past, v0.69.0): its polities and year. */
+  polities(): { shapes: HShape[]; year: number } | null {
+    if (!this.on() || this.secret || this.age === 'deep') return null;
+    const y = this.mapYear(), map = this.map();
+    return map && y != null ? { shapes: map.shapes, year: y } : null;
+  }
+  /** The polity at a place on the date's border map, if any. */
+  polityHit(lon: number, lat: number): HShape | null {
+    const map = this.polities() ? this.map() : null;
+    return map ? this.time.history.polityAt(map, lon, lat) : null;
+  }
+  /** A polity's name as the map shows it. */
+  polityLabel(s: HShape): string { return this.time.history.polityName(s); }
+  /** Whether one of the date's named cities is under a point of the screen (its tap is the Time machine's). */
+  hasCityAt(x: number, y: number): boolean { return this.age !== 'deep' && !!this.cityAt(x, y); }
+
   /** Loads what the past dates need: the border maps' years, the world's numbers, the ice, Deep time's planet. */
   prepare(): Promise<void> {
     const deep = this.age === 'deep';
@@ -291,7 +308,7 @@ export class TimeMachine {
       ctx.restore();
     }
     const map = this.map();
-    if (map && this.age === 'history') { this.time.history.paintLines(rc, map); return; }
+    if (map && this.age === 'history') { this.time.history.paintLines(rc, map); this.todayBorders(rc); return; }
     // Today's coast, faint and dashed, where the sea has moved away from it.
     const sea = this.sea();
     ctx.save();
@@ -300,6 +317,41 @@ export class TimeMachine {
     if (sea != null && sea < -10) { ctx.setLineDash([3, 3]); ctx.globalAlpha *= 0.55; }
     ctx.strokeStyle = rc.theme.coast; ctx.lineWidth = 0.8; ctx.stroke();
     ctx.restore();
+    this.todayBorders(rc);
+  }
+
+  /** What the Political map filter asks for at a past date (v0.69.0): today's borders, with names, or nothing. */
+  private todayMode(): 'lines' | 'names' | 'none' {
+    const inst = this.app.layers.find((l) => l.def.id === 'political');
+    if (!inst || this.secret) return 'none';
+    const v = String(inst.options.past ?? 'lines');
+    return v === 'names' || v === 'none' ? v : 'lines';
+  }
+  /** Today's borders, thin and dashed over the old map, to see where the peoples of the time were (v0.69.0). */
+  private todayBorders(rc: RenderCtx) {
+    if (this.todayMode() === 'none') return;
+    const { ctx, path } = rc;
+    ctx.save();
+    ctx.beginPath();
+    for (const l of rc.visibleLines(rc.level.borders)) path(l.geometry);
+    ctx.setLineDash([4, 3]);
+    ctx.strokeStyle = rc.theme.dark ? 'rgba(255,255,255,0.55)' : 'rgba(40,30,20,0.5)';
+    ctx.lineWidth = rc.webZoom >= 4 ? 1.1 : 0.8;
+    ctx.stroke();
+    ctx.restore();
+  }
+  /** Today's country names, small and faint under the names of the time (v0.69.0). */
+  private todayNames(rc: RenderCtx) {
+    if (this.todayMode() !== 'names') return;
+    const meta = this.app.data.meta, wz = rc.webZoom;
+    for (const s of rc.visibleShapes(rc.level.countries)) {
+      const m = meta[s.id];
+      if (!m || m.lx == null || m.ly == null || (m.ml ?? 0) > wz + 0.6) continue;
+      const p = rc.project(m.lx, m.ly);
+      if (!p) continue;
+      rc.labels.add({ text: nm(m.n, m.es), x: p[0], y: p[1] + 12, priority: 60 - (m.ml ?? 0) * 5, size: 9.5, weight: 500, italic: true,
+        color: rc.theme.dark ? 'rgba(255,255,255,0.7)' : 'rgba(40,30,20,0.65)', halo: rc.theme.labelHalo });
+    }
   }
 
   /** The cities named at the date (v0.68.0), with where they are on screen, for a tap. */
@@ -321,7 +373,7 @@ export class TimeMachine {
       if (!p) continue;
       const big = n >= 100000 ? 1 : 0;
       rc.labels.add({ text: nameAt(c, y), x: p[0], y: p[1], priority: 200 + Math.min(300, Math.log10(Math.max(10, n)) * 40), size: 10.5 + big, weight: big ? 650 : 550,
-        color: rc.theme.city, halo: rc.theme.labelHalo, marker: { kind: 'dot', color: LIVED, r: 2.4 + big, stroke: rc.theme.labelHalo }, keepMarker: n >= 50000 });
+        color: rc.theme.city, halo: rc.theme.labelHalo, marker: { kind: 'dot', color: c.m ? MODERN : LIVED, r: 2.4 + big, stroke: rc.theme.labelHalo }, keepMarker: n >= 50000 });
       this.cityDots.push({ c, x: p[0], y: p[1] });
     }
   }
@@ -341,6 +393,7 @@ export class TimeMachine {
     }
     const map = this.map();
     if (map) this.time.history.paintLabels(rc, map, { italic: this.age !== 'history' });
+    this.todayNames(rc);
     this.cityLabels(rc);
     this.valueLabels(rc);
     const sea = this.sea();
@@ -657,6 +710,11 @@ export class TimeMachine {
   }
 
   /** The second line: the stop's name, then the picture of the Earth at the date. */
+  /** The legend's line for today's borders, when they are drawn. */
+  private todayItem(): LegendItem[] {
+    return this.todayMode() === 'none' ? [] : [{ color: '#6b6158', shape: 'dash', label: L('Today’s borders', 'Las fronteras de hoy') }];
+  }
+
   /** The political map's legend at a past date: what the colours of that Earth mean (layers/political.ts). */
   legend(): Legend | null {
     const w = this.app.when;
@@ -673,6 +731,7 @@ export class TimeMachine {
           { color: 'linear-gradient(135deg,#d9785a,#e2b44e 50%,#6fa0d8)', label: L('A state or people of the time', 'Un estado o pueblo de la época') },
           { color: '#8a929b', label: L('No state or people on the map', 'Sin estado ni pueblo en el mapa') },
           { color: '#e3eef7', label: L('Ice sheet', 'Capa de hielo') },
+          ...this.todayItem(),
         ] };
     }
     const sea = this.sea();
@@ -681,6 +740,7 @@ export class TimeMachine {
     items.push({ color: '#8f9370', label: L('Land', 'Tierra') });
     if (my != null) items.push({ color: 'linear-gradient(135deg,#d9785a,#6fa0d8)', label: L('Lands of other humans', 'Tierras de otros humanos') });
     if (sea != null && sea < -10) items.push({ color: '#9fb3c8', shape: 'dash', label: L("Today's coast", 'La costa de hoy') });
+    items.push(...this.todayItem());
     const note = sea != null && sea < -2
       ? L('The sea was {0} m lower: the land past the dashed line was dry.', 'El mar estaba {0} m más bajo: la tierra más allá de la línea discontinua estaba seca.', fmtNumber(Math.round(-sea)))
       : L('Tap a place for what it was like then.', 'Toca un lugar para ver cómo era entonces.');
