@@ -1,6 +1,6 @@
 {
  "about": "The app's texts, by their English (scripts/i18n/extract.mjs). A language file, public/data/i18n/<lang>.json, maps each \"en\" (or \"key\", for a text with a context: the same English with another meaning) to its translation; \"es\" is the Spanish, for reference.",
- "count": 5997,
+ "count": 5998,
  "messages": [
   {
    "en": " (below sea level)",
@@ -1778,7 +1778,7 @@
    "en": "About 1,000 shipwrecks: the Titanic, the Endurance, the Mary Rose, the Antikythera wreck, the San José, and the deepest ever found, 6,865 m down.",
    "es": "Cerca de 1 000 naufragios: el Titanic, el Endurance, el Mary Rose, el naufragio de Anticitera, el San José y el más profundo jamás hallado, a 6 865 m.",
    "where": [
-    "src/layers/packs/ocean.ts:436"
+    "src/layers/packs/ocean.ts:456"
    ]
   },
   {
@@ -2356,7 +2356,7 @@
    "en": "Age of sail (1500–1850)",
    "es": "Era de la vela (1500–1850)",
    "where": [
-    "src/layers/packs/ocean.ts:400"
+    "src/layers/packs/ocean.ts:420"
    ]
   },
   {
@@ -2470,7 +2470,7 @@
    "en": "Alkaline (Lost City)",
    "es": "Alcalinas (Ciudad Perdida)",
    "where": [
-    "src/layers/packs/ocean.ts:388"
+    "src/layers/packs/ocean.ts:408"
    ]
   },
   {
@@ -2682,7 +2682,7 @@
    "en": "All wrecks",
    "es": "Todos",
    "where": [
-    "src/layers/packs/ocean.ts:441"
+    "src/layers/packs/ocean.ts:461"
    ]
   },
   {
@@ -2691,7 +2691,7 @@
    "where": [
     "src/layers/packs/fauna.ts:245",
     "src/layers/packs/green.ts:628",
-    "src/layers/packs/ocean.ts:533"
+    "src/layers/packs/ocean.ts:553"
    ]
   },
   {
@@ -2965,7 +2965,7 @@
    "en": "Ancient (before 1500)",
    "es": "Antiguos (antes de 1500)",
    "where": [
-    "src/layers/packs/ocean.ts:399"
+    "src/layers/packs/ocean.ts:419"
    ]
   },
   {
@@ -4866,7 +4866,7 @@
    "en": "Black and white smokers",
    "es": "Fumarolas negras y blancas",
    "where": [
-    "src/layers/packs/ocean.ts:388"
+    "src/layers/packs/ocean.ts:408"
    ]
   },
   {
@@ -6268,7 +6268,7 @@
    "en": "Clear, poor water",
    "es": "Agua clara y pobre",
    "where": [
-    "src/layers/packs/ocean.ts:567"
+    "src/layers/packs/ocean.ts:587"
    ]
   },
   {
@@ -6526,7 +6526,7 @@
    "en": "Cold seeps",
    "es": "Emanaciones frías",
    "where": [
-    "src/layers/packs/ocean.ts:388"
+    "src/layers/packs/ocean.ts:408"
    ]
   },
   {
@@ -8056,7 +8056,7 @@
     "src/layers/packs/inside.ts:149",
     "src/layers/packs/inside.ts:550",
     "src/layers/packs/live.ts:134",
-    "src/layers/packs/ocean.ts:313"
+    "src/layers/packs/ocean.ts:333"
    ]
   },
   {
@@ -8271,8 +8271,8 @@
    "en": "Discovered",
    "es": "Descubrimiento",
    "where": [
-    "src/layers/packs/ocean.ts:325",
-    "src/layers/packs/ocean.ts:382",
+    "src/layers/packs/ocean.ts:345",
+    "src/layers/packs/ocean.ts:402",
     "src/sky/elements.ts:194",
     "src/space/space.ts:372"
    ]
@@ -8515,7 +8515,7 @@
    "en": "Drain the oceans",
    "es": "Vaciar los océanos",
    "where": [
-    "src/layers/packs/ocean.ts:161"
+    "src/layers/packs/ocean.ts:163"
    ]
   },
   {
@@ -10458,7 +10458,7 @@
    "en": "First World War",
    "es": "Primera Guerra Mundial",
    "where": [
-    "src/layers/packs/ocean.ts:402"
+    "src/layers/packs/ocean.ts:422"
    ]
   },
   {
@@ -10914,7 +10914,7 @@
    "en": "Found",
    "es": "Hallado",
    "where": [
-    "src/layers/packs/ocean.ts:411"
+    "src/layers/packs/ocean.ts:431"
    ]
   },
   {
@@ -11076,7 +11076,7 @@
    "en": "From Wikidata.",
    "es": "De Wikidata.",
    "where": [
-    "src/layers/packs/ocean.ts:480"
+    "src/layers/packs/ocean.ts:500"
    ]
   },
   {
@@ -11598,7 +11598,7 @@
    "en": "Garbage patch (approximate area)",
    "es": "Isla de basura (zona aproximada)",
    "where": [
-    "src/layers/packs/ocean.ts:645"
+    "src/layers/packs/ocean.ts:665"
    ]
   },
   {
@@ -12041,7 +12041,7 @@
    "en": "Greener and redder: more plankton, from the chlorophyll NASA’s MODIS sees (2024). Blank: cloud, sea ice or the polar night.",
    "es": "Más verde y rojo: más plancton, según la clorofila que ve MODIS de la NASA (2024). En blanco: nubes, hielo marino o la noche polar.",
    "where": [
-    "src/layers/packs/ocean.ts:569"
+    "src/layers/packs/ocean.ts:589"
    ]
   },
   {
@@ -12770,7 +12770,7 @@
    "en": "Hot springs on the sea floor: black smokers at 400 °C, Lost City’s white towers, cold seeps, and the life that lives on their chemistry instead of sunlight.",
    "es": "Manantiales calientes en el fondo del mar: fumarolas negras a 400 °C, las torres blancas de la Ciudad Perdida, emanaciones frías y la vida que se alimenta de su química en lugar de la luz del sol.",
    "where": [
-    "src/layers/packs/ocean.ts:359"
+    "src/layers/packs/ocean.ts:379"
    ]
   },
   {
@@ -12897,7 +12897,7 @@
    "en": "How it got its name: {0}",
    "es": "Cómo recibió su nombre (en inglés): {0}",
    "where": [
-    "src/layers/packs/ocean.ts:326"
+    "src/layers/packs/ocean.ts:346"
    ]
   },
   {
@@ -13086,14 +13086,14 @@
    "en": "Hydrothermal vent",
    "es": "Fuente hidrotermal",
    "where": [
-    "src/layers/packs/ocean.ts:380"
+    "src/layers/packs/ocean.ts:400"
    ]
   },
   {
    "en": "Hydrothermal vents",
    "es": "Fuentes hidrotermales",
    "where": [
-    "src/layers/packs/ocean.ts:358"
+    "src/layers/packs/ocean.ts:378"
    ]
   },
   {
@@ -14033,6 +14033,13 @@
    "es": "En días de {0}: {1} de {2}",
    "where": [
     "src/space/around.ts:1314"
+   ]
+  },
+  {
+   "en": "In {0} the sea was at {1}.",
+   "es": "En {0} el mar estaba a {1}.",
+   "where": [
+    "src/layers/packs/ocean.ts:272"
    ]
   },
   {
@@ -15138,14 +15145,14 @@
    "en": "Kelp forest",
    "es": "Bosque de kelp",
    "where": [
-    "src/layers/packs/ocean.ts:608"
+    "src/layers/packs/ocean.ts:628"
    ]
   },
   {
    "en": "Kelp forests · {0}",
    "es": "Bosques de kelp · {0}",
    "where": [
-    "src/layers/packs/ocean.ts:615"
+    "src/layers/packs/ocean.ts:635"
    ]
   },
   {
@@ -15408,21 +15415,21 @@
    "en": "Land under the sea",
    "es": "Tierra bajo el mar",
    "where": [
-    "src/layers/packs/ocean.ts:245"
+    "src/layers/packs/ocean.ts:271"
    ]
   },
   {
    "en": "Land under the sea then",
    "es": "Tierra bajo el mar entonces",
    "where": [
-    "src/layers/packs/ocean.ts:236"
+    "src/layers/packs/ocean.ts:260"
    ]
   },
   {
    "en": "Land under the sea · {0} big cities",
    "es": "Tierra bajo el mar · {0} grandes ciudades",
    "where": [
-    "src/layers/packs/ocean.ts:245"
+    "src/layers/packs/ocean.ts:271"
    ]
   },
   {
@@ -15905,7 +15912,7 @@
    "en": "Let the water go: the continental shelves, the Ice Age land bridges at −120 m, the mid-ocean ridges and at last the trenches. Or raise the sea up to +70 m, if all the ice melted.",
    "es": "Deja ir el agua: las plataformas continentales, los puentes de tierra de la Edad de Hielo a −120 m, las dorsales oceánicas y al final las fosas. O sube el mar hasta +70 m, si se derritiera todo el hielo.",
    "where": [
-    "src/layers/packs/ocean.ts:162"
+    "src/layers/packs/ocean.ts:164"
    ]
   },
   {
@@ -16961,28 +16968,28 @@
    "es": "Manglares",
    "where": [
     "src/green/data.ts:159",
-    "src/layers/packs/ocean.ts:611"
+    "src/layers/packs/ocean.ts:631"
    ]
   },
   {
    "en": "Mangroves and kelp forests",
    "es": "Manglares y bosques de kelp",
    "where": [
-    "src/layers/packs/ocean.ts:582"
+    "src/layers/packs/ocean.ts:602"
    ]
   },
   {
    "en": "Mangroves grow where the sea meets the land in the warm tropics: their roots shelter young fish and hold the coast against storms.",
    "es": "Los manglares crecen donde el mar se encuentra con la tierra en los trópicos cálidos: sus raíces protegen a los peces jóvenes y sostienen la costa ante las tormentas.",
    "where": [
-    "src/layers/packs/ocean.ts:611"
+    "src/layers/packs/ocean.ts:631"
    ]
   },
   {
    "en": "Mangroves · {0} ecoregions",
    "es": "Manglares · {0} ecorregiones",
    "where": [
-    "src/layers/packs/ocean.ts:615"
+    "src/layers/packs/ocean.ts:635"
    ]
   },
   {
@@ -17960,7 +17967,7 @@
     "src/layers/packs/fauna.ts:244",
     "src/layers/packs/green.ts:627",
     "src/layers/packs/green.ts:706",
-    "src/layers/packs/ocean.ts:533"
+    "src/layers/packs/ocean.ts:553"
    ]
   },
   {
@@ -20319,7 +20326,7 @@
    "en": "Ocean garbage patches",
    "es": "Islas de basura del océano",
    "where": [
-    "src/layers/packs/ocean.ts:623"
+    "src/layers/packs/ocean.ts:643"
    ]
   },
   {
@@ -20861,7 +20868,7 @@
    "es": "En la costa",
    "where": [
     "src/deeptime/deeptime.ts:115",
-    "src/layers/packs/ocean.ts:410"
+    "src/layers/packs/ocean.ts:430"
    ]
   },
   {
@@ -21116,7 +21123,7 @@
    "en": "Only the wrecks whose year is known (the grey ones from Wikidata seldom have one); a white ring marks those that sank around then.",
    "es": "Solo los naufragios de año conocido (los grises de Wikidata casi nunca lo tienen); un anillo blanco marca los que se hundieron por entonces.",
    "where": [
-    "src/layers/packs/ocean.ts:504"
+    "src/layers/packs/ocean.ts:524"
    ]
   },
   {
@@ -21211,7 +21218,7 @@
    "en": "Open water",
    "es": "Agua abierta",
    "where": [
-    "src/layers/packs/ocean.ts:567"
+    "src/layers/packs/ocean.ts:587"
    ]
   },
   {
@@ -22598,21 +22605,21 @@
    "en": "Plankton",
    "es": "Plancton",
    "where": [
-    "src/layers/packs/ocean.ts:565"
+    "src/layers/packs/ocean.ts:585"
    ]
   },
   {
    "en": "Plankton (chlorophyll)",
    "es": "Plancton (clorofila)",
    "where": [
-    "src/layers/packs/ocean.ts:532"
+    "src/layers/packs/ocean.ts:552"
    ]
   },
   {
    "en": "Plankton, the start of the sea’s food chain, blooming month by month from NASA’s satellites: the North Atlantic’s spring bloom, the upwelling off Peru and Namibia that feeds the whales. And the sea ice growing and melting through the year.",
    "es": "El plancton, el inicio de la cadena alimentaria del mar, floreciendo mes a mes según los satélites de la NASA: la floración de primavera del Atlántico Norte, el afloramiento frente a Perú y Namibia que alimenta a las ballenas. Y el hielo marino creciendo y derritiéndose a lo largo del año.",
    "where": [
-    "src/layers/packs/ocean.ts:528"
+    "src/layers/packs/ocean.ts:548"
    ]
   },
   {
@@ -23921,7 +23928,7 @@
    "en": "Rich in plankton",
    "es": "Rica en plancton",
    "where": [
-    "src/layers/packs/ocean.ts:567"
+    "src/layers/packs/ocean.ts:587"
    ]
   },
   {
@@ -24376,22 +24383,22 @@
    "en": "Sank",
    "es": "Se hundió",
    "where": [
-    "src/layers/packs/ocean.ts:409",
-    "src/layers/packs/ocean.ts:478"
+    "src/layers/packs/ocean.ts:429",
+    "src/layers/packs/ocean.ts:498"
    ]
   },
   {
    "en": "Sank around then",
    "es": "Se hundió por entonces",
    "where": [
-    "src/layers/packs/ocean.ts:464"
+    "src/layers/packs/ocean.ts:484"
    ]
   },
   {
    "en": "Sank around then · {0}",
    "es": "Se hundieron por entonces · {0}",
    "where": [
-    "src/layers/packs/ocean.ts:502"
+    "src/layers/packs/ocean.ts:522"
    ]
   },
   {
@@ -24747,21 +24754,21 @@
    "en": "Sea floor here",
    "es": "Fondo aquí",
    "where": [
-    "src/layers/packs/ocean.ts:324"
+    "src/layers/packs/ocean.ts:344"
    ]
   },
   {
    "en": "Sea floor left dry",
    "es": "Fondo marino que queda seco",
    "where": [
-    "src/layers/packs/ocean.ts:245"
+    "src/layers/packs/ocean.ts:271"
    ]
   },
   {
    "en": "Sea floor that was dry land",
    "es": "Fondo marino que era tierra firme",
    "where": [
-    "src/layers/packs/ocean.ts:236"
+    "src/layers/packs/ocean.ts:260"
    ]
   },
   {
@@ -24775,8 +24782,8 @@
    "en": "Sea ice",
    "es": "Hielo marino",
    "where": [
-    "src/layers/packs/ocean.ts:532",
-    "src/layers/packs/ocean.ts:565"
+    "src/layers/packs/ocean.ts:552",
+    "src/layers/packs/ocean.ts:585"
    ]
   },
   {
@@ -24784,7 +24791,7 @@
    "es": "Nivel del mar",
    "where": [
     "src/deeptime/deeptime.ts:677",
-    "src/layers/packs/ocean.ts:165",
+    "src/layers/packs/ocean.ts:167",
     "src/then/machine.ts:420"
    ]
   },
@@ -24800,21 +24807,21 @@
    "en": "Sea level {0}{1}",
    "es": "Nivel del mar {0}{1}",
    "where": [
-    "src/layers/packs/ocean.ts:244"
+    "src/layers/packs/ocean.ts:270"
    ]
   },
   {
    "en": "Sea level {0}{1} · {2}",
    "es": "Nivel del mar {0}{1} · {2}",
    "where": [
-    "src/layers/packs/ocean.ts:235"
+    "src/layers/packs/ocean.ts:259"
    ]
   },
   {
    "en": "Sea level · {0}",
    "es": "Nivel del mar · {0}",
    "where": [
-    "src/layers/packs/ocean.ts:233"
+    "src/layers/packs/ocean.ts:257"
    ]
   },
   {
@@ -24906,7 +24913,7 @@
    "en": "Second World War",
    "es": "Segunda Guerra Mundial",
    "where": [
-    "src/layers/packs/ocean.ts:403"
+    "src/layers/packs/ocean.ts:423"
    ]
   },
   {
@@ -25454,14 +25461,14 @@
    "en": "Shipwreck",
    "es": "Naufragio",
    "where": [
-    "src/layers/packs/ocean.ts:477"
+    "src/layers/packs/ocean.ts:497"
    ]
   },
   {
    "en": "Shipwrecks",
    "es": "Naufragios",
    "where": [
-    "src/layers/packs/ocean.ts:435"
+    "src/layers/packs/ocean.ts:455"
    ]
   },
   {
@@ -25820,7 +25827,7 @@
    "en": "Since 1946",
    "es": "Desde 1946",
    "where": [
-    "src/layers/packs/ocean.ts:404"
+    "src/layers/packs/ocean.ts:424"
    ]
   },
   {
@@ -26156,7 +26163,7 @@
    "en": "Solid ice",
    "es": "Hielo compacto",
    "where": [
-    "src/layers/packs/ocean.ts:567"
+    "src/layers/packs/ocean.ts:587"
    ]
   },
   {
@@ -26827,7 +26834,7 @@
    "en": "Steam (1850–1914)",
    "es": "Vapor (1850–1914)",
    "where": [
-    "src/layers/packs/ocean.ts:401"
+    "src/layers/packs/ocean.ts:421"
    ]
   },
   {
@@ -28248,7 +28255,7 @@
    "en": "The Arctic ice is smallest in September and largest in March; the Antarctic’s the other way round (2024).",
    "es": "El hielo del Ártico es mínimo en septiembre y máximo en marzo; el de la Antártida, al revés (2024).",
    "where": [
-    "src/layers/packs/ocean.ts:568"
+    "src/layers/packs/ocean.ts:588"
    ]
   },
   {
@@ -30356,7 +30363,7 @@
    "en": "The deepest: {0}",
    "es": "El más profundo: {0}",
    "where": [
-    "src/layers/packs/ocean.ts:488"
+    "src/layers/packs/ocean.ts:508"
    ]
   },
   {
@@ -30511,7 +30518,7 @@
    "en": "The famous ones",
    "es": "Los famosos",
    "where": [
-    "src/layers/packs/ocean.ts:441"
+    "src/layers/packs/ocean.ts:461"
    ]
   },
   {
@@ -30834,7 +30841,7 @@
    "en": "The forests of the coast: mangroves in warm shallow seas, and the great kelp forests of cold rich water, from California to Tasmania.",
    "es": "Los bosques de la costa: los manglares en mares cálidos y poco profundos, y los grandes bosques de kelp de aguas frías y ricas, de California a Tasmania.",
    "where": [
-    "src/layers/packs/ocean.ts:583"
+    "src/layers/packs/ocean.ts:603"
    ]
   },
   {
@@ -31170,7 +31177,7 @@
    "en": "The living ocean",
    "es": "El océano vivo",
    "where": [
-    "src/layers/packs/ocean.ts:527"
+    "src/layers/packs/ocean.ts:547"
    ]
   },
   {
@@ -31331,7 +31338,7 @@
    "en": "The names of the sea floor: the Mariana Trench, the Mid-Atlantic Ridge, the Emperor Seamounts and 5,000 more, from GEBCO’s gazetteer of undersea feature names.",
    "es": "Los nombres del fondo del mar: la fosa de las Marianas, la dorsal mesoatlántica, los montes submarinos del Emperador y 5 000 más, del nomenclátor de formas submarinas de GEBCO.",
    "where": [
-    "src/layers/packs/ocean.ts:275"
+    "src/layers/packs/ocean.ts:295"
    ]
   },
   {
@@ -31733,14 +31740,15 @@
    "en": "The sea level is not known this far back.",
    "es": "El nivel del mar no se conoce tan atrás.",
    "where": [
-    "src/layers/packs/ocean.ts:233"
+    "src/layers/packs/ocean.ts:257"
    ]
   },
   {
    "en": "The sea level of the date",
    "es": "El nivel del mar de esa fecha",
    "where": [
-    "src/layers/packs/ocean.ts:169"
+    "src/layers/packs/ocean.ts:172",
+    "src/layers/packs/ocean.ts:268"
    ]
   },
   {
@@ -32378,7 +32386,7 @@
    "en": "The wrecks on the sea floor by then",
    "es": "Los naufragios en el fondo del mar hasta entonces",
    "where": [
-    "src/layers/packs/ocean.ts:440"
+    "src/layers/packs/ocean.ts:460"
    ]
   },
   {
@@ -32808,10 +32816,10 @@
    ]
   },
   {
-   "en": "This is the sea level of the date; back at today, you can set it yourself.",
-   "es": "Es el nivel del mar de esa fecha; de vuelta en hoy, puedes elegirlo tú.",
+   "en": "This is the sea level of the date: pick a level or press play to drain further.",
+   "es": "Es el nivel del mar de esa fecha: elige un nivel o pulsa reproducir para vaciar más.",
    "where": [
-    "src/layers/packs/ocean.ts:237"
+    "src/layers/packs/ocean.ts:261"
    ]
   },
   {
@@ -34359,15 +34367,15 @@
    "en": "Undersea feature",
    "es": "Forma submarina",
    "where": [
-    "src/layers/packs/ocean.ts:312",
-    "src/layers/packs/ocean.ts:342"
+    "src/layers/packs/ocean.ts:332",
+    "src/layers/packs/ocean.ts:362"
    ]
   },
   {
    "en": "Undersea mountains and trenches",
    "es": "Montañas y fosas submarinas",
    "where": [
-    "src/layers/packs/ocean.ts:274"
+    "src/layers/packs/ocean.ts:294"
    ]
   },
   {
@@ -35795,7 +35803,7 @@
    "en": "Where floating plastic gathers (approximate)",
    "es": "Donde se junta el plástico flotante (aproximado)",
    "where": [
-    "src/layers/packs/ocean.ts:648"
+    "src/layers/packs/ocean.ts:668"
    ]
   },
   {
@@ -36063,7 +36071,7 @@
    "en": "Where the ocean’s currents gather floating plastic, in the five great gyres. Not islands: mostly tiny pieces spread through the water, over areas known only roughly.",
    "es": "Donde las corrientes del océano juntan el plástico flotante, en los cinco grandes giros. No son islas: sobre todo pedacitos repartidos en el agua, en zonas que se conocen solo a grandes rasgos.",
    "where": [
-    "src/layers/packs/ocean.ts:624"
+    "src/layers/packs/ocean.ts:644"
    ]
   },
   {
@@ -40116,7 +40124,7 @@
    "en": "shipwrecks",
    "es": "naufragios",
    "where": [
-    "src/layers/packs/ocean.ts:508"
+    "src/layers/packs/ocean.ts:528"
    ]
   },
   {
@@ -40616,7 +40624,7 @@
    "en": "undersea features",
    "es": "formas submarinas",
    "where": [
-    "src/layers/packs/ocean.ts:332"
+    "src/layers/packs/ocean.ts:352"
    ]
   },
   {
@@ -41027,7 +41035,7 @@
    "en": "{0, plural, one {# wreck} other {# wrecks}} on the sea floor by {1}",
    "es": "{0, plural, one {# naufragio} other {# naufragios}} en el fondo del mar hasta {1}",
    "where": [
-    "src/layers/packs/ocean.ts:498"
+    "src/layers/packs/ocean.ts:518"
    ]
   },
   {
@@ -41095,7 +41103,7 @@
    "es": "{0} a. C.",
    "where": [
     "src/layers/packs/earth.ts:223",
-    "src/layers/packs/ocean.ts:409"
+    "src/layers/packs/ocean.ts:429"
    ]
   },
   {
@@ -41499,7 +41507,7 @@
    "en": "{0} famous wrecks with their stories, and {1} more from Wikidata (the grey dots).",
    "es": "{0} naufragios famosos con su historia y {1} más de Wikidata (los puntos grises).",
    "where": [
-    "src/layers/packs/ocean.ts:492"
+    "src/layers/packs/ocean.ts:512"
    ]
   },
   {
@@ -42323,7 +42331,7 @@
    "en": "{0} vent fields. Tap one for how deep it is and what lives there.",
    "es": "{0} campos de fuentes. Toca uno para ver su profundidad y qué vive allí.",
    "where": [
-    "src/layers/packs/ocean.ts:389"
+    "src/layers/packs/ocean.ts:409"
    ]
   },
   {
@@ -42686,7 +42694,7 @@
    "en": "{0}× speed",
    "es": "velocidad {0}×",
    "where": [
-    "src/layers/packs/ocean.ts:250"
+    "src/layers/packs/ocean.ts:245"
    ]
   },
   {
@@ -42986,7 +42994,7 @@
    "where": [
     "src/layers/packs/fauna.ts:294",
     "src/layers/packs/green.ts:661",
-    "src/layers/packs/ocean.ts:572"
+    "src/layers/packs/ocean.ts:592"
    ]
   },
   {
@@ -43028,21 +43036,21 @@
    "en": "⚓ Shipwreck",
    "es": "⚓ Naufragio",
    "where": [
-    "src/layers/packs/ocean.ts:516"
+    "src/layers/packs/ocean.ts:536"
    ]
   },
   {
    "en": "⚓ The deepest wreck found: {0} m",
    "es": "⚓ El naufragio más profundo hallado: {0} m",
    "where": [
-    "src/layers/packs/ocean.ts:514"
+    "src/layers/packs/ocean.ts:534"
    ]
   },
   {
    "en": "⚓ {0} m down",
    "es": "⚓ A {0} m",
    "where": [
-    "src/layers/packs/ocean.ts:514"
+    "src/layers/packs/ocean.ts:534"
    ]
   },
   {
@@ -43084,7 +43092,7 @@
    "en": "⬇️ The deepest place in the ocean: {0} m",
    "es": "⬇️ El lugar más profundo del océano: {0} m",
    "where": [
-    "src/layers/packs/ocean.ts:339"
+    "src/layers/packs/ocean.ts:359"
    ]
   },
   {
@@ -43268,16 +43276,16 @@
    "es": "🤿 Bucear aquí",
    "where": [
     "src/layers/packs/ocean.ts:106",
-    "src/layers/packs/ocean.ts:314",
-    "src/layers/packs/ocean.ts:326",
-    "src/layers/packs/ocean.ts:383"
+    "src/layers/packs/ocean.ts:334",
+    "src/layers/packs/ocean.ts:346",
+    "src/layers/packs/ocean.ts:403"
    ]
   },
   {
    "en": "🤿 Dive to it",
    "es": "🤿 Bucear hasta él",
    "where": [
-    "src/layers/packs/ocean.ts:412"
+    "src/layers/packs/ocean.ts:432"
    ]
   },
   {
