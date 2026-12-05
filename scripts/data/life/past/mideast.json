@@ -1491,7 +1491,7 @@
       "id": "hejaz",
       "name": { "en": "Mecca and the Hejaz", "es": "La Meca y el Hiyaz" },
       "names": ["Hejaz"],
-      "from": 500, "to": 1925,
+      "from": 500, "to": 1940,
       "base": {
         "gov": "empire",
         "govText": { "en": "After the Prophet Muhammad united Arabia under Islam, Mecca and Medina became the holy cities of a vast caliphate ruled from Damascus.", "es": "Después de que el profeta Mahoma uniera Arabia bajo el islam, La Meca y Medina fueron las ciudades santas de un vasto califato gobernado desde Damasco." },
@@ -1519,6 +1519,13 @@
           "from": 1916,
           "gov": "kingdom",
           "govText": { "en": "Sharif Husayn of Mecca led the Arab Revolt against the Ottomans with British help and ruled as king until Ibn Saud took the Hejaz in 1925.", "es": "El jerife Husein de La Meca encabezó la revuelta árabe contra los otomanos con ayuda británica y reinó hasta que Ibn Saud tomó el Hiyaz en 1925." }
+        },
+        {
+          "from": 1925,
+          "gov": "theocracy",
+          "govText": { "en": "Ibn Saud took Mecca and Medina in 1925 and ruled the Hejaz by Wahhabi Islamic law; in 1932 it was joined with Nejd as Saudi Arabia.", "es": "Ibn Saud tomó La Meca y Medina en 1925 y gobernó el Hiyaz según la ley islámica wahabí; en 1932 se unió al Néyed como Arabia Saudí." },
+          "beliefs": { "en": "Strict Wahhabi Sunni Islam; tombs and shrines of saints were pulled down, and Shia and Sufi rites banned in public.", "es": "Islam suní wahabí estricto; se derribaron tumbas y santuarios de santos, y se prohibieron en público los ritos chiíes y sufíes." },
+          "war": 1
         }
       ],
       "sources": [
@@ -4009,6 +4016,427 @@
         "Alemany, Sources on the Alans: A Critical Compilation (2000)",
         "Minorsky, A History of Sharvan and Darband in the 10th–11th Centuries (1958)",
         "Golden, An Introduction to the History of the Turkic Peoples (1992)"
+      ]
+    },
+    {
+      "id": "mughal-empire",
+      "name": { "en": "The Mughal Empire", "es": "El Imperio mogol" },
+      "names": ["Mughal Empire"],
+      "from": 1526, "to": 1857,
+      "base": {
+        "gov": "empire",
+        "govText": { "en": "The emperor ruled through nobles ranked by the horsemen they kept, the mansabdars, paid with the land tax of assigned villages.", "es": "El emperador gobernaba con nobles clasificados según los jinetes que mantenían, los mansabdares, pagados con el impuesto de aldeas asignadas." },
+        "food": "wheat",
+        "foodText": { "en": "Wheat flatbread, millet, lentils, ghee, vegetables and rice; meat for Muslims and warriors; sugar, spices and betel.", "es": "Pan plano de trigo, mijo, lentejas, mantequilla clarificada, verduras y arroz; carne para musulmanes y guerreros; azúcar, especias y betel." },
+        "family": "indo-european",
+        "langs": [{ "en": "Hindustani", "es": "indostaní" }, { "en": "Persian, at court", "es": "persa, en la corte" }, { "en": "Punjabi", "es": "panyabí" }, { "en": "Rajasthani", "es": "rajastaní" }, { "en": "Bengali", "es": "bengalí" }],
+        "beliefs": { "en": "Most people were Hindu; the rulers were Sunni Muslims; Sufi shrines, Sikhs and Jains flourished alongside.", "es": "La mayoría de la gente era hindú; los gobernantes eran musulmanes suníes; junto a ellos florecían santuarios sufíes, sijs y jainistas." },
+        "women": { "en": "Noblewomen lived in purdah but owned trade ships and built mosques; Nur Jahan co-ruled for her husband; some Hindu widows were burned with their husbands.", "es": "Las nobles vivían recluidas pero tenían barcos mercantes y construían mezquitas; Nur Jahan gobernó junto a su marido; algunas viudas hindúes morían en la pira del esposo." },
+        "daily": { "en": "Peasants gave a third or more of the harvest in tax; village weavers made cotton cloth sold across the world; great cities had markets, gardens and tombs.", "es": "Los campesinos entregaban un tercio o más de la cosecha como impuesto; los tejedores de las aldeas hacían telas de algodón vendidas en todo el mundo; las grandes ciudades tenían mercados, jardines y mausoleos." },
+        "life": 25, "adult": 50, "child": 45, "gdp": 1200, "literacy": 6, "height": 163, "unfree": 5, "war": 2, "pop": 120000000
+      },
+      "eras": [
+        {
+          "from": 1526,
+          "govText": { "en": "Babur, a Timurid prince from Kabul, won Delhi at Panipat in 1526; his son Humayun lost India to Sher Shah and won it back in 1555.", "es": "Babur, un príncipe timúrida de Kabul, ganó Delhi en Panipat en 1526; su hijo Humayun perdió la India ante Sher Sah y la recuperó en 1555." },
+          "gdp": 1250, "war": 3, "pop": 100000000
+        },
+        {
+          "from": 1556,
+          "govText": { "en": "Akbar built a strong empire with Rajput allies, a fixed land tax measured field by field, and tolerance for all faiths.", "es": "Akbar construyó un imperio fuerte con aliados rajputs, un impuesto fijo medido campo por campo y tolerancia hacia todas las religiones." },
+          "gdp": 1250, "war": 1, "pop": 120000000
+        },
+        {
+          "from": 1658,
+          "govText": { "en": "Aurangzeb ruled by stricter Islamic law, restored the tax on non-Muslims and spent 25 years fighting the Marathas in the Deccan.", "es": "Aurangzeb gobernó con una ley islámica más estricta, restableció el impuesto a los no musulmanes y pasó 25 años luchando contra los marathas en el Decán." },
+          "gdp": 1150, "war": 2, "pop": 140000000
+        },
+        {
+          "from": 1707,
+          "govText": { "en": "After Aurangzeb, governors made themselves rulers, Nadir Shah sacked Delhi in 1739, and the emperors kept little beyond Delhi.", "es": "Tras Aurangzeb, los gobernadores se hicieron soberanos, Nadir Sah saqueó Delhi en 1739, y los emperadores conservaron poco más que Delhi." },
+          "gdp": 1100, "war": 2, "pop": 150000000
+        },
+        {
+          "from": 1803,
+          "govText": { "en": "The British East India Company took Delhi in 1803 and kept the emperor as a pensioner; it ended the dynasty after the revolt of 1857.", "es": "La Compañía Británica de las Indias Orientales tomó Delhi en 1803 y mantuvo al emperador como pensionista; puso fin a la dinastía tras la revuelta de 1857." },
+          "war": 1
+        }
+      ],
+      "sources": [
+        "Richards, The Mughal Empire (1993)",
+        "Habib, The Agrarian System of Mughal India, 1556–1707 (1999)",
+        "Moosvi, The Economy of the Mughal Empire c. 1595: A Statistical Study (1987)",
+        "Broadberry, Custodis and Gupta, India and the Great Divergence, Explorations in Economic History 55 (2015)",
+        "Maddison Project Database 2023"
+      ]
+    },
+    {
+      "id": "rajputs-gujarat",
+      "name": { "en": "Gujarat and the Rajput kingdoms", "es": "Guyarat y los reinos rajputs" },
+      "names": ["Maitraka Kingdom", "Vallabhi", "Solankis", "Gujarat", "Islamic states", "Rajastan", "Rajputana", "Rajputs"],
+      "from": 480, "to": 1900,
+      "base": {
+        "gov": "kingdom",
+        "govText": { "en": "Rajput kings of warrior clans ruled from hill forts, sharing land with kinsmen who owed them soldiers.", "es": "Reyes rajputs de clanes guerreros gobernaban desde fortalezas en las colinas, compartiendo la tierra con parientes que les debían soldados." },
+        "food": "millet",
+        "foodText": { "en": "Millet and wheat flatbread, lentils, buttermilk, ghee and vegetables; rice on the coast; meat for warriors.", "es": "Pan plano de mijo y trigo, lentejas, suero de leche, mantequilla clarificada y verduras; arroz en la costa; carne para los guerreros." },
+        "family": "indo-european",
+        "langs": [{ "en": "Rajasthani", "es": "rajastaní" }, { "en": "Gujarati", "es": "guyaratí" }, { "en": "Sanskrit, in temples", "es": "sánscrito, en los templos" }],
+        "beliefs": { "en": "Hindu gods, above all Shiva and Vishnu, in great stone temples; Jain merchants built shrines on holy hills; caste ruled life.", "es": "Dioses hindúes, ante todo Shiva y Visnú, en grandes templos de piedra; los mercaderes jainistas alzaban santuarios en montes santos; regía la casta." },
+        "women": { "en": "High-caste women lived in purdah and could not remarry as widows; Rajput women chose death by fire over capture when forts fell.", "es": "Las mujeres de casta alta vivían recluidas y no podían volver a casarse si enviudaban; las rajputs preferían morir en el fuego antes que ser capturadas cuando caían las fortalezas." },
+        "daily": { "en": "Villagers grew millet in the dry lands and herded camels and cattle; merchants of Cambay traded cloth and indigo across the Indian Ocean.", "es": "Los aldeanos cultivaban mijo en las tierras secas y criaban camellos y vacas; los mercaderes de Cambay vendían telas y añil por todo el océano Índico." },
+        "life": 25, "adult": 50, "child": 45, "gdp": 1100, "literacy": 4, "height": 164, "unfree": 5, "war": 2, "pop": 8000000
+      },
+      "eras": [
+        {
+          "from": 480,
+          "govText": { "en": "The Maitraka kings ruled Gujarat from the port of Valabhi, first as governors for the Guptas, then on their own.", "es": "Los reyes maitraka gobernaban Guyarat desde el puerto de Valabhi, primero como gobernadores de los Gupta y luego por su cuenta." },
+          "langs": [{ "en": "Prakrit", "es": "prácrito" }, { "en": "Sanskrit", "es": "sánscrito" }],
+          "beliefs": { "en": "Hindu gods and Buddhism, with a famous Buddhist university at Valabhi; Jain monks set down their scriptures there.", "es": "Dioses hindúes y budismo, con una famosa universidad budista en Valabhi; los monjes jainistas fijaron allí sus escrituras." },
+          "gdp": 1000, "war": 1, "pop": 5000000
+        },
+        {
+          "from": 780,
+          "govText": { "en": "After Arab raiders sacked Valabhi, Gurjara-Pratihara and Rashtrakuta kings fought over the land; Rajput clans rose under them.", "es": "Después de que incursores árabes saquearan Valabhi, reyes gurjara-pratihara y rashtrakuta se disputaron el país; los clanes rajputs surgieron bajo ellos." },
+          "langs": [{ "en": "Prakrit", "es": "prácrito" }, { "en": "Sanskrit", "es": "sánscrito" }],
+          "gdp": 1000, "war": 2, "pop": 6000000
+        },
+        {
+          "from": 940,
+          "govText": { "en": "The Solanki kings ruled Gujarat from Anhilwara; Mahmud of Ghazni sacked the Somnath temple in 1025, but the kingdom recovered.", "es": "Los reyes solanki gobernaban Guyarat desde Anhilwara; Mahmud de Gazni saqueó el templo de Somnath en 1025, pero el reino se recuperó." },
+          "gdp": 1100, "war": 2, "pop": 7000000
+        },
+        {
+          "from": 1297,
+          "govText": { "en": "Delhi's armies took Gujarat in 1299; from 1407 Muslim sultans ruled Gujarat and Malwa, while Rajput kings of Mewar held the hills.", "es": "Los ejércitos de Delhi tomaron Guyarat en 1299; desde 1407 sultanes musulmanes gobernaron Guyarat y Malwa, mientras los reyes rajputs de Mewar tenían las colinas." },
+          "langs": [{ "en": "Gujarati", "es": "guyaratí" }, { "en": "Rajasthani", "es": "rajastaní" }, { "en": "Persian, at court", "es": "persa, en la corte" }],
+          "beliefs": { "en": "Hindu and Jain faiths, with Islam at the sultans' courts and in the ports; mosques were built from old temple stones.", "es": "Las religiones hindú y jainista, con el islam en las cortes de los sultanes y en los puertos; se construían mezquitas con piedras de viejos templos." },
+          "gdp": 1150, "war": 2, "pop": 10000000
+        },
+        {
+          "from": 1568,
+          "govText": { "en": "Akbar stormed Chittor in 1568 and took Gujarat in 1573; most Rajput kings became Mughal nobles and generals, keeping their own lands.", "es": "Akbar asaltó Chittor en 1568 y tomó Guyarat en 1573; la mayoría de los reyes rajputs se hicieron nobles y generales mogoles y conservaron sus tierras." },
+          "gdp": 1250, "war": 1, "pop": 12000000
+        },
+        {
+          "from": 1720,
+          "govText": { "en": "As the Mughals weakened, Rajput kings ruled on their own but paid heavy tribute to Maratha armies; from 1818 they accepted British protection.", "es": "Al debilitarse los mogoles, los reyes rajputs gobernaron por su cuenta pero pagaban fuertes tributos a los ejércitos marathas; desde 1818 aceptaron la protección británica." },
+          "gdp": 1050, "war": 2, "pop": 12000000
+        }
+      ],
+      "sources": [
+        "Chattopadhyaya, The Making of Early Medieval India (1994)",
+        "Sheikh, Forging a Region: Sultans, Traders, and Pilgrims in Gujarat, 1200–1500 (2010)",
+        "Talbot, The Last Hindu Emperor: Prithviraj Chauhan and the Indian Past, 1200–2000 (2016)",
+        "Broadberry, Custodis and Gupta, India and the Great Divergence, Explorations in Economic History 55 (2015)"
+      ]
+    },
+    {
+      "id": "deccan-marathas",
+      "name": { "en": "The Deccan sultans and the Marathas", "es": "Los sultanes del Decán y los marathas" },
+      "names": ["Ahmadnagar", "Maratha", "Mahratta states"],
+      "from": 1490, "to": 1818,
+      "base": {
+        "gov": "kingdom",
+        "govText": { "en": "The Peshwa, the chief minister in Pune, led a league of Maratha chiefs, Scindia, Holkar, Gaekwad and Bhonsle, each with his own army.", "es": "El peshwa, el primer ministro en Pune, dirigía una liga de jefes marathas, Scindia, Holkar, Gaekwad y Bhonsle, cada uno con su ejército." },
+        "food": "millet",
+        "foodText": { "en": "Sorghum and millet flatbread, lentils, chillies after 1600, onions, buttermilk and rice in the hills; meat for feasts.", "es": "Pan plano de sorgo y mijo, lentejas, chiles después de 1600, cebollas, suero de leche y arroz en los montes; carne en las fiestas." },
+        "family": "indo-european",
+        "langs": [{ "en": "Marathi", "es": "maratí" }, { "en": "Dakhni", "es": "dakhni" }, { "en": "Persian, at court", "es": "persa, en la corte" }, { "en": "Kannada", "es": "canarés" }],
+        "beliefs": { "en": "Hindu devotion to Vithoba, with great pilgrimages on foot to Pandharpur; Sufi shrines were honoured by Hindus and Muslims alike.", "es": "Devoción hindú a Vithoba, con grandes peregrinaciones a pie a Pandharpur; hindúes y musulmanes honraban por igual los santuarios sufíes." },
+        "women": { "en": "Tarabai led the Maratha war against Aurangzeb, and Ahilyabai Holkar ruled Indore; most girls married as children, and widows could not remarry.", "es": "Tarabai dirigió la guerra maratha contra Aurangzeb, y Ahilyabai Holkar gobernó Indore; la mayoría de las niñas se casaba de niña, y las viudas no podían volver a casarse." },
+        "daily": { "en": "Peasants grew sorghum and cotton on black soil and paid a quarter of their crop to Maratha collectors; light horsemen rode out to raid every dry season.", "es": "Los campesinos cultivaban sorgo y algodón en la tierra negra y pagaban la cuarta parte de la cosecha a los recaudadores marathas; los jinetes ligeros salían a saquear cada estación seca." },
+        "life": 25, "adult": 50, "child": 45, "gdp": 1050, "literacy": 4, "height": 163, "unfree": 3, "war": 2, "pop": 20000000
+      },
+      "eras": [
+        {
+          "from": 1490,
+          "govText": { "en": "The Nizam Shahi sultans ruled from Ahmadnagar, one of five Deccan sultanates; the African general Malik Ambar held off the Mughals until 1626.", "es": "Los sultanes nizam shahi gobernaban desde Ahmadnagar, uno de los cinco sultanatos del Decán; el general africano Malik Ambar contuvo a los mogoles hasta 1626." },
+          "beliefs": { "en": "Shia Islam at the sultan's court, with Persian and African nobles; most people were Hindu.", "es": "Islam chií en la corte del sultán, con nobles persas y africanos; la mayoría de la gente era hindú." },
+          "gdp": 1150, "war": 2, "pop": 5000000
+        },
+        {
+          "from": 1674,
+          "govText": { "en": "Shivaji was crowned king of the Marathas in 1674; his heirs fought Aurangzeb for 25 years from hill forts and with raiding cavalry.", "es": "Shivaji fue coronado rey de los marathas en 1674; sus herederos lucharon contra Aurangzeb durante 25 años desde fortalezas en los montes y con caballería de saqueo." },
+          "gdp": 1100, "war": 3, "pop": 10000000
+        },
+        {
+          "from": 1720,
+          "govText": { "en": "The Peshwas in Pune led Maratha armies north to Delhi; after defeat by the Afghans at Panipat in 1761, the chiefs ruled almost alone.", "es": "Los peshwas de Pune llevaron los ejércitos marathas al norte hasta Delhi; tras la derrota ante los afganos en Panipat en 1761, los jefes gobernaron casi solos." },
+          "gdp": 1050, "war": 2, "pop": 25000000
+        }
+      ],
+      "sources": [
+        "Gordon, The Marathas, 1600–1818 (1993)",
+        "Eaton, A Social History of the Deccan, 1300–1761 (2005)",
+        "Eaton, India in the Persianate Age, 1000–1765 (2019)"
+      ]
+    },
+    {
+      "id": "punjab",
+      "name": { "en": "Punjab", "es": "Panyab" },
+      "names": ["Hindu Shahis", "Punjab", "Sikhs"],
+      "from": 850, "to": 1849,
+      "base": {
+        "gov": "kingdom",
+        "govText": { "en": "Governors of the Delhi sultans ruled Lahore and Multan with Turkish and Afghan soldiers, collecting land tax through village headmen.", "es": "Gobernadores de los sultanes de Delhi regían Lahore y Multán con soldados turcos y afganos, cobrando el impuesto de la tierra mediante los jefes de aldea." },
+        "food": "wheat",
+        "foodText": { "en": "Wheat flatbread, lentils, greens, butter, buttermilk and sugarcane; meat for Muslims and on feast days.", "es": "Pan plano de trigo, lentejas, verduras, mantequilla, suero de leche y caña de azúcar; carne para los musulmanes y en las fiestas." },
+        "family": "indo-european",
+        "langs": [{ "en": "Punjabi", "es": "panyabí" }, { "en": "Persian, at court", "es": "persa, en la corte" }, { "en": "Hindustani", "es": "indostaní" }],
+        "beliefs": { "en": "Islam, spread by Sufi saints whose shrines drew Hindus too; Hindus kept their temples; Guru Nanak began the Sikh faith about 1500.", "es": "El islam, difundido por santos sufíes cuyos santuarios atraían también a hindúes, que tenían sus templos; Gurú Nanak fundó el sijismo hacia 1500." },
+        "women": { "en": "Women of good family kept purdah; Jat peasant women worked the fields; the Sikh gurus spoke against purdah and widow burning.", "es": "Las mujeres de buena familia vivían recluidas; las campesinas jat trabajaban el campo; los gurús sijs se pronunciaron contra la reclusión y la quema de viudas." },
+        "daily": { "en": "Jat and other peasant families watered wheat, cotton and sugarcane with ox-driven Persian wheels; invading armies from Kabul crossed the land again and again.", "es": "Familias campesinas jat y de otras castas regaban trigo, algodón y caña con norias movidas por bueyes; los ejércitos invasores de Kabul cruzaban el país una y otra vez." },
+        "life": 25, "adult": 50, "child": 45, "gdp": 1100, "literacy": 4, "height": 167, "unfree": 3, "war": 2, "pop": 5000000
+      },
+      "eras": [
+        {
+          "from": 850,
+          "govText": { "en": "The Hindu Shahi kings ruled from Kabul and later Udabhandapura on the Indus, guarding the passes against Muslim armies.", "es": "Los reyes hindúes shahi gobernaban desde Kabul y luego Udabhandapura, en el Indo, guardando los pasos frente a los ejércitos musulmanes." },
+          "langs": [{ "en": "Prakrit", "es": "prácrito" }, { "en": "Sanskrit", "es": "sánscrito" }],
+          "beliefs": { "en": "Shiva, Vishnu and Buddhism in temples and monasteries; the kings issued bull-and-horseman coins.", "es": "Shiva, Visnú y el budismo en templos y monasterios; los reyes acuñaban monedas con un toro y un jinete." },
+          "gdp": 1000, "war": 2, "pop": 3000000
+        },
+        {
+          "from": 1010,
+          "govText": { "en": "Mahmud of Ghazni destroyed the Hindu Shahis and took Lahore; later Ghurid and Delhi sultans ruled Punjab, raided often by Mongols.", "es": "Mahmud de Gazni destruyó a los hindúes shahi y tomó Lahore; después los sultanes gúridas y de Delhi gobernaron el Panyab, saqueado a menudo por los mongoles." },
+          "gdp": 1050, "war": 3, "pop": 4000000
+        },
+        { "from": 1300, "gdp": 1100, "war": 2, "pop": 5000000 },
+        {
+          "from": 1765,
+          "gov": "feudal",
+          "govText": { "en": "Sikh warrior bands, the misls, took Lahore in 1765; Ranjit Singh united them in 1799 and ruled as maharaja until 1839.", "es": "Bandas guerreras sijs, las misl, tomaron Lahore en 1765; Ranjit Singh las unió en 1799 y gobernó como maharajá hasta 1839." },
+          "beliefs": { "en": "Sikhism of the Khalsa, the baptised brotherhood, with the Golden Temple at Amritsar; most subjects were Muslim or Hindu.", "es": "El sijismo del Khalsa, la hermandad bautizada, con el Templo Dorado de Amritsar; la mayoría de los súbditos era musulmana o hindú." },
+          "gdp": 1050, "war": 2, "pop": 6000000
+        }
+      ],
+      "sources": [
+        "Grewal, The Sikhs of the Punjab (1990)",
+        "Wink, Al-Hind: The Making of the Indo-Islamic World, vol. 1 (1990)",
+        "Rehman, The Last Two Dynasties of the Sahis (1979)",
+        "Eaton, India in the Persianate Age, 1000–1765 (2019)"
+      ]
+    },
+    {
+      "id": "sindh-multan",
+      "name": { "en": "Sindh and Multan", "es": "Sind y Multán" },
+      "names": ["Kingdom of Sind", "Sindh", "Multan", "Sind", "Buyid Emirate", "Soomra Emirate", "Khwarazmian dynasty", "Bahawalpur"],
+      "from": 600, "to": 1843,
+      "base": {
+        "gov": "kingdom",
+        "govText": { "en": "Local Sindhi dynasties ruled from Thatta and other river towns, leaning on tribal chiefs and Sufi saints and paying tribute to bigger empires.", "es": "Dinastías sindhis locales gobernaban desde Thatta y otras ciudades del río, apoyadas en jefes tribales y santos sufíes y pagando tributo a imperios mayores." },
+        "food": "wheat",
+        "foodText": { "en": "Wheat and millet flatbread, rice, Indus fish, buffalo milk and butter, dates and lentils.", "es": "Pan plano de trigo y mijo, arroz, pescado del Indo, leche y mantequilla de búfala, dátiles y lentejas." },
+        "family": "indo-european",
+        "langs": [{ "en": "Sindhi", "es": "sindhi" }, { "en": "Saraiki", "es": "saraiki" }, { "en": "Persian", "es": "persa" }, { "en": "Balochi", "es": "baluchi" }],
+        "beliefs": { "en": "Islam, with Sufi shrines such as Sehwan's that drew pilgrims of every faith; Hindu traders and bankers kept their temples.", "es": "El islam, con santuarios sufíes como el de Sehwan, que atraían peregrinos de toda fe; los mercaderes y banqueros hindúes conservaban sus templos." },
+        "women": { "en": "Women of the towns kept purdah; peasant and herder women worked in the open, spun and embroidered; marriages were arranged within the clan.", "es": "Las mujeres de las ciudades vivían recluidas; las campesinas y pastoras trabajaban al aire libre, hilaban y bordaban; las bodas se arreglaban dentro del clan." },
+        "daily": { "en": "Farmers sowed wheat and rice on land watered by the Indus floods and canals; boatmen and fishermen lived on the river; camel herders roamed the desert.", "es": "Los campesinos sembraban trigo y arroz en tierras regadas por las crecidas del Indo y los canales; barqueros y pescadores vivían en el río; pastores de camellos recorrían el desierto." },
+        "life": 25, "adult": 50, "child": 45, "gdp": 1000, "literacy": 3, "height": 165, "unfree": 5, "war": 2, "pop": 2000000
+      },
+      "eras": [
+        {
+          "from": 600,
+          "govText": { "en": "The Rai kings, then the Brahmin minister Chach and his son Dahir, ruled Sindh from Aror over local chiefs.", "es": "Los reyes rai y luego el ministro brahmán Chach y su hijo Dahir gobernaron Sind desde Aror sobre jefes locales." },
+          "langs": [{ "en": "Sindhi Prakrit", "es": "prácrito sindhi" }, { "en": "Sanskrit", "es": "sánscrito" }],
+          "beliefs": { "en": "Buddhist monasteries and Hindu temples side by side; the sun temple of Multan drew pilgrims from all India.", "es": "Monasterios budistas y templos hindúes lado a lado; el templo del sol de Multán atraía peregrinos de toda la India." },
+          "gdp": 1000, "war": 1, "pop": 1500000
+        },
+        {
+          "from": 711,
+          "govText": { "en": "Muhammad ibn Qasim conquered Sindh in 711; Arab emirs ruled Mansura and Multan, at first for the caliphs and later on their own.", "es": "Mohamed ibn Qasim conquistó Sind en 711; emires árabes gobernaban Mansura y Multán, primero para los califas y luego por su cuenta." },
+          "langs": [{ "en": "Sindhi", "es": "sindhi" }, { "en": "Arabic", "es": "árabe" }, { "en": "Sanskrit", "es": "sánscrito" }],
+          "beliefs": { "en": "Islam in the towns, with Ismaili missionaries in Multan; Hindus and Buddhists paid the poll tax and kept their faiths.", "es": "Islam en las ciudades, con misioneros ismailíes en Multán; hindúes y budistas pagaban el impuesto por persona y conservaban su fe." },
+          "gdp": 1050, "war": 2, "pop": 1500000
+        },
+        {
+          "from": 1025,
+          "govText": { "en": "The Soomras, a local Sindhi family, ruled lower Sindh; Ghurid and Delhi governors held Multan, and Khwarazmian and Mongol armies fought here in the 1220s.", "es": "Los soomra, una familia sindhi local, gobernaban el bajo Sind; gobernadores gúridas y de Delhi tenían Multán, y ejércitos corasmios y mongoles lucharon aquí en los años 1220." },
+          "gdp": 1000, "war": 2, "pop": 1800000
+        },
+        {
+          "from": 1351,
+          "govText": { "en": "The Samma kings ruled from Thatta, leaving the great tombs of Makli; Arghun and Tarkhan lords followed, and the Mughals took Sindh in 1591.", "es": "Los reyes samma gobernaron desde Thatta y dejaron las grandes tumbas de Makli; les siguieron señores arghun y tarkhan, y los mogoles tomaron Sind en 1591." },
+          "gdp": 1050, "war": 1, "pop": 2000000
+        },
+        {
+          "from": 1737,
+          "govText": { "en": "Kalhora, then Talpur mirs ruled Sindh and Daudpotra nawabs Bahawalpur, paying tribute to Kabul; Sikhs took Multan in 1818 and Britain Sindh in 1843.", "es": "Los kalhora y luego los mires talpur gobernaban Sind y los nawabs daudpotra Bahawalpur, pagando tributo a Kabul; los sijs tomaron Multán en 1818 y Gran Bretaña Sind en 1843." },
+          "gdp": 950, "war": 2, "pop": 2500000
+        }
+      ],
+      "sources": [
+        "Wink, Al-Hind: The Making of the Indo-Islamic World, vol. 1 (1990)",
+        "Asif, A Book of Conquest: The Chachnama and Muslim Origins in South Asia (2016)",
+        "Eaton, India in the Persianate Age, 1000–1765 (2019)"
+      ]
+    },
+    {
+      "id": "kashmir",
+      "name": { "en": "The kingdom of Kashmir", "es": "El reino de Cachemira" },
+      "names": ["Kingdom of Kashmir", "Buyid dynasty"],
+      "from": 600, "to": 1340,
+      "base": {
+        "gov": "kingdom",
+        "govText": { "en": "Hindu kings ruled the valley from Srinagar with ministers and land-holding lords, the damaras, who often rebelled.", "es": "Reyes hindúes gobernaban el valle desde Srinagar con ministros y señores terratenientes, los damara, que se rebelaban a menudo." },
+        "food": "rice",
+        "foodText": { "en": "Rice, greens, lotus roots and fish from the lakes, milk and butter, walnuts and saffron; meat for feasts.", "es": "Arroz, verduras, raíces de loto y pescado de los lagos, leche y mantequilla, nueces y azafrán; carne en las fiestas." },
+        "family": "indo-european",
+        "langs": [{ "en": "Kashmiri", "es": "cachemir" }, { "en": "Sanskrit", "es": "sánscrito" }, { "en": "Shina", "es": "shina" }],
+        "beliefs": { "en": "Shiva worship, with deep Kashmir Shaivite thought, beside Buddhist monasteries; the sun temple of Martand was famous.", "es": "El culto a Shiva, con el profundo pensamiento shivaísta de Cachemira, junto a monasterios budistas; el templo del sol de Martand era famoso." },
+        "women": { "en": "Queens such as Didda ruled in their own right; women of good family owned property and gave gifts to temples, while widows faced pressure to die on the pyre.", "es": "Reinas como Didda gobernaron por derecho propio; las mujeres de buena familia tenían bienes y hacían donaciones a los templos, mientras las viudas eran presionadas a morir en la pira." },
+        "daily": { "en": "Peasants grew rice on terraced fields watered by mountain streams and paid heavy taxes; boatmen worked the lakes; winters were long and snowbound.", "es": "Los campesinos cultivaban arroz en terrazas regadas por arroyos de montaña y pagaban fuertes impuestos; los barqueros trabajaban en los lagos; los inviernos eran largos y nevados." },
+        "life": 26, "adult": 50, "child": 44, "gdp": 1000, "literacy": 5, "height": 166, "unfree": 3, "war": 1, "pop": 800000
+      },
+      "eras": [
+        {
+          "from": 600,
+          "govText": { "en": "The Karkota kings ruled Kashmir; Lalitaditya in the 700s led armies far across north India and built the Martand temple.", "es": "Los reyes karkota gobernaban Cachemira; Lalitaditya, en el siglo VIII, llevó sus ejércitos por todo el norte de la India y construyó el templo de Martand." },
+          "gdp": 1000, "war": 2, "pop": 700000
+        },
+        {
+          "from": 855,
+          "govText": { "en": "The Utpala kings drained swamps and built canals; later Queen Didda ruled for almost fifty years until 1003.", "es": "Los reyes utpala desecaron pantanos y construyeron canales; después la reina Didda gobernó casi cincuenta años, hasta 1003." },
+          "gdp": 1050, "war": 1, "pop": 800000
+        },
+        {
+          "from": 1003,
+          "govText": { "en": "The Lohara kings fought endless revolts of the landlords, as Kalhana told in his chronicle of 1148; the Mongols raided in 1320.", "es": "Los reyes lohara lucharon contra interminables revueltas de los terratenientes, según contó Kalhana en su crónica de 1148; los mongoles atacaron en 1320." },
+          "gdp": 950, "war": 2, "pop": 800000
+        }
+      ],
+      "sources": [
+        "Stein, trans., Kalhana's Rajatarangini: A Chronicle of the Kings of Kasmir (1900)",
+        "Singh, A History of Ancient and Early Medieval India (2008)",
+        "Zutshi, Kashmir (2019)"
+      ]
+    },
+    {
+      "id": "portuguese-goa",
+      "name": { "en": "Portuguese Goa", "es": "La Goa portuguesa" },
+      "names": ["Goa"],
+      "from": 1510, "to": 1961,
+      "base": {
+        "gov": "colony",
+        "govText": { "en": "A Portuguese viceroy ruled the State of India from Goa, with a city council, the Church and the Inquisition beside him.", "es": "Un virrey portugués gobernaba el Estado de la India desde Goa, con un concejo municipal, la Iglesia y la Inquisición a su lado." },
+        "food": "rice",
+        "foodText": { "en": "Rice with fish curry made with coconut, pork sausages for Catholics, vegetables, cashew and coconut feni.", "es": "Arroz con curri de pescado con coco, embutidos de cerdo para los católicos, verduras, anacardos y feni de coco." },
+        "family": "indo-european",
+        "langs": [{ "en": "Konkani", "es": "konkani" }, { "en": "Portuguese", "es": "portugués" }, { "en": "Marathi", "es": "maratí" }],
+        "beliefs": { "en": "Catholicism, imposed in the old lands, where temples were pulled down; Hindus kept their faith in lands taken after 1763.", "es": "El catolicismo, impuesto en las tierras antiguas, donde se derribaron templos; los hindúes conservaron su fe en las tierras tomadas después de 1763." },
+        "women": { "en": "Women married within their caste even as Catholics; few went to school; Portuguese law gave wives a half share of the household goods.", "es": "Las mujeres se casaban dentro de su casta aunque fueran católicas; pocas iban a la escuela; la ley portuguesa daba a las esposas la mitad de los bienes de la casa." },
+        "daily": { "en": "Villagers grew rice and coconuts and fished; Old Goa, rich in the 1500s from the spice trade, emptied through plague and decline.", "es": "Los aldeanos cultivaban arroz y cocos y pescaban; Goa la Vieja, rica en el siglo XVI por el comercio de especias, se vació por la peste y la decadencia." },
+        "life": 26, "adult": 50, "child": 42, "gdp": 1100, "literacy": 8, "height": 163, "unfree": 5, "war": 1, "pop": 250000
+      },
+      "eras": [
+        { "from": 1510, "gdp": 1200, "unfree": 8, "war": 2 },
+        { "from": 1650, "gdp": 1050, "war": 1 }
+      ],
+      "sources": [
+        "Pearson, The Portuguese in India (1987)",
+        "Boxer, The Portuguese Seaborne Empire, 1415–1825 (1969)",
+        "de Souza, Medieval Goa: A Socio-Economic History (1979)"
+      ]
+    },
+    {
+      "id": "kanara-coast",
+      "name": { "en": "The Kanara coast", "es": "La costa de Kanara" },
+      "names": ["Kanara"],
+      "from": 1799, "to": 1862,
+      "base": {
+        "gov": "colony",
+        "govText": { "en": "The British East India Company took Kanara from Tipu Sultan's Mysore in 1799 and ruled it through collectors and Indian clerks.", "es": "La Compañía Británica de las Indias Orientales tomó Kanara al Mysore de Tipu Sultán en 1799 y la gobernó con recaudadores y escribientes indios." },
+        "food": "rice",
+        "foodText": { "en": "Rice, fish curry with coconut, pulses, jackfruit and bananas.", "es": "Arroz, curri de pescado con coco, legumbres, yaca y plátanos." },
+        "family": "dravidian",
+        "langs": [{ "en": "Tulu", "es": "tulu" }, { "en": "Kannada", "es": "canarés" }, { "en": "Konkani", "es": "konkani" }],
+        "beliefs": { "en": "Hindu temples and spirit cults, the bhuta, with Jain shrines, Muslim traders and Konkani Catholics.", "es": "Templos hindúes y cultos a los espíritus, los bhuta, con santuarios jainistas, mercaderes musulmanes y católicos konkani." },
+        "women": { "en": "Among the Bunts and others of Tulu country, land and family names passed through the mother's line.", "es": "Entre los bunt y otros pueblos del país tulu, la tierra y el nombre de la familia pasaban por la línea materna." },
+        "daily": { "en": "Farmers grew rice in flooded paddies and pepper, areca and coconuts on the hills; ports shipped rice and spices to Arabia.", "es": "Los campesinos cultivaban arroz en arrozales inundados y pimienta, areca y cocos en las colinas; los puertos enviaban arroz y especias a Arabia." },
+        "life": 25, "adult": 50, "child": 45, "gdp": 1000, "literacy": 5, "height": 162, "unfree": 10, "war": 1, "pop": 1000000
+      },
+      "eras": [
+        { "from": 1799, "war": 1 }
+      ],
+      "sources": [
+        "Buchanan, A Journey from Madras through the Countries of Mysore, Canara, and Malabar (1807)",
+        "Bayly, Indian Society and the Making of the British Empire (1988)"
+      ]
+    },
+    {
+      "id": "gold-coast-ghana",
+      "name": { "en": "The Gold Coast and Ghana", "es": "La Costa de Oro y Ghana" },
+      "names": ["Ghana"],
+      "from": 1920, "to": 2026,
+      "base": {
+        "gov": "colony",
+        "govText": { "en": "A British governor ruled the Gold Coast through chiefs, under indirect rule; Asante kings kept their stools but obeyed the colony.", "es": "Un gobernador británico regía la Costa de Oro por medio de los jefes, en gobierno indirecto; los reyes asante conservaban su trono pero obedecían a la colonia." },
+        "food": "roots",
+        "foodText": { "en": "Yams, cassava and plantain pounded into fufu, maize dough, groundnut and palm-nut soups, fish and some meat; millet in the north.", "es": "Ñame, yuca y plátano machacados en fufu, masa de maíz, sopas de maní y de nuez de palma, pescado y algo de carne; mijo en el norte." },
+        "family": "niger-congo",
+        "langs": [{ "en": "Akan", "es": "akan" }, { "en": "Ewe", "es": "ewe" }, { "en": "Ga", "es": "ga" }, { "en": "Dagbani", "es": "dagbani" }, { "en": "English", "es": "inglés" }],
+        "beliefs": { "en": "Christianity in the south, spread by mission schools, Islam in the north, and shrines to ancestors and local gods everywhere.", "es": "Cristianismo en el sur, difundido por las escuelas de misión, islam en el norte, y altares a antepasados y dioses locales en todas partes." },
+        "women": { "en": "Akan women traded in the markets and inherited through the mother's line; queen mothers chose chiefs; fewer girls than boys went to school.", "es": "Las mujeres akan comerciaban en los mercados y heredaban por la línea materna; las reinas madres elegían a los jefes; iban menos niñas que niños a la escuela." },
+        "daily": { "en": "Farmers grew cocoa for export on forest plots and food crops for the family; men went to work in gold mines and on the railways.", "es": "Los campesinos cultivaban cacao para exportar en parcelas del bosque y alimentos para la familia; los hombres iban a trabajar a las minas de oro y los ferrocarriles." },
+        "life": 33, "adult": 52, "child": 35, "gdp": 1700, "literacy": 10, "height": 166, "unfree": 0, "war": 0, "pop": 2500000
+      },
+      "eras": [
+        { "from": 1920, "war": 0 },
+        {
+          "from": 1957,
+          "gov": "dictatorship",
+          "govText": { "en": "Ghana won independence in 1957 under Nkrumah, who made it a one-party state; coups followed from 1966, and Rawlings ruled from 1981.", "es": "Ghana logró la independencia en 1957 con Nkrumah, que impuso un partido único; desde 1966 siguieron los golpes, y Rawlings gobernó desde 1981." },
+          "women": { "en": "Women voted from independence and many girls went to school; market women were a political force.", "es": "Las mujeres votaron desde la independencia y muchas niñas fueron a la escuela; las vendedoras del mercado eran una fuerza política." },
+          "war": 0
+        },
+        {
+          "from": 1992,
+          "gov": "democracy",
+          "govText": { "en": "Since 1992 Ghana has held free elections, and power has passed peacefully between the two main parties.", "es": "Desde 1992 Ghana celebra elecciones libres, y el poder ha pasado en paz entre los dos grandes partidos." },
+          "war": 0
+        }
+      ],
+      "sources": [
+        "Austin, Labour, Land and Capital in Ghana: From Slavery to Free Labour in Asante, 1807–1956 (2005)",
+        "Hill, The Migrant Cocoa-Farmers of Southern Ghana (1963)",
+        "Gocking, The History of Ghana (2005)"
+      ]
+    },
+    {
+      "id": "republic-of-cyprus",
+      "name": { "en": "The Republic of Cyprus", "es": "La República de Chipre" },
+      "names": ["Cyprus"],
+      "from": 1960, "to": 2026,
+      "base": {
+        "gov": "democracy",
+        "govText": { "en": "An elected president and parliament; since 1974 the north has been held by Turkey and a Turkish Cypriot state no other country recognises.", "es": "Un presidente y un parlamento electos; desde 1974 el norte está en manos de Turquía y de un Estado turcochipriota que ningún otro país reconoce." },
+        "food": "mixed",
+        "foodText": { "en": "Bread, halloumi cheese, olives, grilled meat, fish, salads, pulses and fruit; coffee in village cafés.", "es": "Pan, queso halloumi, aceitunas, carne a la parrilla, pescado, ensaladas, legumbres y fruta; café en los cafés del pueblo." },
+        "family": "indo-european",
+        "langs": [{ "en": "Greek", "es": "griego" }, { "en": "Turkish", "es": "turco" }, { "en": "English", "es": "inglés" }],
+        "beliefs": { "en": "Greek Orthodox Christianity for most; Sunni Islam among Turkish Cypriots, often worn lightly.", "es": "Cristianismo ortodoxo griego para la mayoría; islam suní entre los turcochipriotas, a menudo poco estricto." },
+        "women": { "en": "Women vote, study and work, more and more in offices and tourism; dowry houses for daughters were long a village custom.", "es": "Las mujeres votan, estudian y trabajan, cada vez más en oficinas y turismo; la casa como dote para las hijas fue mucho tiempo costumbre de pueblo." },
+        "daily": { "en": "Villagers left farms for jobs in Nicosia, Limassol and the beach hotels; families still gather for long Sunday meals.", "es": "Los aldeanos dejaron el campo por empleos en Nicosia, Limasol y los hoteles de playa; las familias aún se reúnen en largas comidas de domingo." },
+        "life": 74, "adult": 78, "child": 3, "gdp": 20000, "literacy": 95, "height": 175, "unfree": 0, "war": 0, "pop": 1000000
+      },
+      "eras": [
+        {
+          "from": 1960,
+          "gov": "republic",
+          "govText": { "en": "Independent from Britain in 1960, Cyprus shared power between Greek and Turkish Cypriots, until fighting broke out in 1963.", "es": "Independiente de Gran Bretaña en 1960, Chipre repartía el poder entre grecochipriotas y turcochipriotas, hasta que estallaron los combates en 1963." },
+          "war": 2
+        },
+        {
+          "from": 1974,
+          "govText": { "en": "A Greek-backed coup in 1974 led Turkey to invade and split the island; about 200,000 people lost their homes.", "es": "Un golpe apoyado por Grecia en 1974 llevó a Turquía a invadir y dividir la isla; unas 200.000 personas perdieron su hogar." },
+          "war": 3
+        },
+        { "from": 1976, "war": 0 }
+      ],
+      "sources": [
+        "Mallinson, Cyprus: A Modern History (2005)",
+        "Ker-Lindsay, The Cyprus Problem: What Everyone Needs to Know (2011)"
       ]
     }
   ]

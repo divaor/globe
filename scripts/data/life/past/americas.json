@@ -953,8 +953,8 @@
     {
       "id": "monte-alban",
       "name": {"en": "The Zapotecs of Monte Albán", "es": "Los zapotecos de Monte Albán"},
-      "names": ["Monte Albán"],
-      "from": -323,
+      "names": ["Zapotec", "Monte Albán"],
+      "from": -500,
       "to": 700,
       "base": {
         "gov": "kingdom",
@@ -977,7 +977,8 @@
         "pop": 100000
       },
       "eras": [
-        {"from": -323},
+        {"from": -500, "govText": {"en": "Around 500 BC chiefs of the Valley of Oaxaca founded Monte Albán on a hilltop; soon a Zapotec state ruled the valley.", "es": "Hacia 500 a. C. jefes del valle de Oaxaca fundaron Monte Albán en lo alto de un cerro; pronto un estado zapoteco dominó el valle."}, "pop": 50000},
+        {"from": -100, "pop": 100000},
         {"from": 200, "war": 1, "pop": 150000, "govText": {"en": "Monte Albán, with perhaps 20,000 people, ruled the Valley of Oaxaca and kept friendly ties with Teotihuacan.", "es": "Monte Albán, con quizá 20.000 habitantes, dominaba el valle de Oaxaca y tenía lazos amistosos con Teotihuacan."}},
         {"from": 600, "war": 2, "govText": {"en": "Monte Albán declined after 600 and the valley split into small rival kingdoms around towns like Lambityeco and Mitla.", "es": "Monte Albán decayó tras 600 y el valle se dividió en pequeños reinos rivales en torno a pueblos como Lambityeco y Mitla."}}
       ],
@@ -1959,7 +1960,7 @@
         "foodText": {"en": "Potatoes, chuño and quinoa in the highlands, maize in the valleys, llama meat and charqui, guinea pigs; state storehouses held food for lean years.", "es": "Papas, chuño y quinua en la sierra, maíz en los valles, carne y charqui de llama, cuyes; los depósitos del estado guardaban comida para los malos años."},
         "family": "quechuan",
         "langs": [{"en": "Quechua", "es": "quechua"}, {"en": "Aymara", "es": "aimara"}, {"en": "Puquina", "es": "puquina"}, {"en": "Mochica", "es": "mochica"}],
-        "beliefs": {"en": "Inti the Sun, Viracocha the creator, Pachamama and mountain spirits; royal mummies fed and consulted; children sacrificed on peaks.", "es": "Inti el Sol, Viracocha el creador, la Pachamama y los apus; las momias reales eran alimentadas y consultadas; niños sacrificados en las cumbres."},
+        "beliefs": {"en": "Inti the Sun, Viracocha the creator, Pachamama and mountain spirits; royal mummies were fed and consulted; child sacrifices.", "es": "Inti el Sol, Viracocha el creador, la Pachamama y los apus; las momias reales eran alimentadas y consultadas; niños sacrificados en las cumbres."},
         "women": {"en": "Inheritance ran through both parents; the queen (coya) had her own lands. Chosen women (acllas) wove fine cloth and brewed chicha for the state.", "es": "La herencia pasaba por ambos padres; la coya tenía tierras propias. Las acllas, mujeres escogidas, tejían ropa fina y hacían chicha para el estado."},
         "daily": {"en": "Ayllu families worked their own fields, the Sun's and the Inca's, and men took turns in labour service (mit'a) on roads, terraces and in the army. No money or markets; cloth and food were the wealth.", "es": "Las familias del ayllu trabajaban sus campos, los del Sol y los del Inca, y los hombres servían por turnos (mit'a) en caminos, terrazas y el ejército. Sin dinero ni mercados; la riqueza era tela y comida."},
         "life": 27,
@@ -2287,6 +2288,866 @@
         "Chapman, European Encounters with the Yamana People of Cape Horn, Before and After Darwin (2010)",
         "Borrero, 'The Origins of Ethnographic Subsistence Patterns in Fuego-Patagonia', in McEwan et al. (eds.), Patagonia (1997)",
         "Gusinde, Die Feuerland-Indianer (1931–1974)"
+      ]
+    },
+    {
+      "id": "denmark-norway",
+      "name": {"en": "Denmark-Norway and Norse Greenland", "es": "Dinamarca-Noruega y la Groenlandia nórdica"},
+      "names": ["Denmark-Norway"],
+      "from": 1000,
+      "to": 1814,
+      "base": {
+        "gov": "kingdom",
+        "govText": {"en": "Kings in Copenhagen ruled Denmark, Norway, Iceland and the Faroes, with Greenland at the far edge of the realm; nobles and bishops held much land.", "es": "Reyes en Copenhague gobernaban Dinamarca, Noruega, Islandia y las Feroe, con Groenlandia en el extremo del reino; nobles y obispos tenían mucha tierra."},
+        "food": "wheat",
+        "foodText": {"en": "Rye and barley bread and porridge, beer, dried and salted fish, herring, butter and cheese; meat for feasts. In Greenland: seal, caribou and dairy.", "es": "Pan y gachas de centeno y cebada, cerveza, pescado seco y salado, arenque, mantequilla y queso; carne en fiestas. En Groenlandia: foca, caribú y lácteos."},
+        "family": "indo-european",
+        "langs": [{"en": "Danish", "es": "danés"}, {"en": "Norwegian", "es": "noruego"}, {"en": "Icelandic", "es": "islandés"}, {"en": "Sámi", "es": "sami"}, {"en": "Kalaallisut", "es": "groenlandés"}],
+        "beliefs": {"en": "Catholic Christianity, then from 1536 the Lutheran church of the king; pastors taught the catechism in every parish.", "es": "Cristianismo católico y, desde 1536, la iglesia luterana del rey; los pastores enseñaban el catecismo en cada parroquia."},
+        "women": {"en": "Farm wives ran the dairy, weaving and household, and widows often ran farms and businesses; daughters inherited half a son's share.", "es": "Las campesinas llevaban la lechería, el tejido y la casa, y las viudas solían dirigir granjas y negocios; las hijas heredaban la mitad que los hijos."},
+        "daily": {"en": "Most people were farmers or fishermen: ploughing, haymaking, tending cattle through long winters indoors, fishing for cod off Norway. Farmhouses of timber or half-timber around a yard, church every Sunday.", "es": "Casi todos eran campesinos o pescadores: arar, segar heno, cuidar el ganado en los largos inviernos, pescar bacalao frente a Noruega. Casas de madera o entramado alrededor de un patio, iglesia cada domingo."},
+        "life": 32,
+        "adult": 55,
+        "child": 38,
+        "gdp": 1100,
+        "literacy": 4,
+        "height": 170,
+        "unfree": 5,
+        "war": 2
+      },
+      "eras": [
+        {"from": 1000, "gov": "kingdom", "gdp": 1000, "literacy": 1, "unfree": 10, "war": 2, "govText": {"en": "Viking-age kings of Denmark and Norway; in 985 Erik the Red led Norse settlers to Greenland, where some 2,000–3,000 lived on farms run by chieftains.", "es": "Reyes vikingos de Dinamarca y Noruega; en 985 Erik el Rojo llevó colonos nórdicos a Groenlandia, donde unos 2.000–3.000 vivían en granjas de caudillos."}, "beliefs": {"en": "Old Norse gods like Odin and Thor were giving way to Christianity; the first church in Greenland was built about 1000.", "es": "Los viejos dioses nórdicos como Odín y Thor cedían ante el cristianismo; la primera iglesia de Groenlandia se levantó hacia el año 1000."}, "langs": [{"en": "Old Norse", "es": "nórdico antiguo"}, {"en": "Sámi", "es": "sami"}]},
+        {"from": 1100, "gdp": 1050, "literacy": 2, "unfree": 10, "war": 2, "langs": [{"en": "Old Danish", "es": "danés antiguo"}, {"en": "Old Norwegian", "es": "noruego antiguo"}, {"en": "Old Norse", "es": "nórdico antiguo"}]},
+        {"from": 1349, "life": 25, "gdp": 1100, "literacy": 2, "unfree": 5, "war": 1, "govText": {"en": "The Black Death killed a third or more in 1349–1350; Norway was joined to Denmark under one crown from 1380, and the Kalmar Union added Sweden in 1397.", "es": "La peste negra mató a un tercio o más en 1349–1350; Noruega se unió a Dinamarca bajo una corona en 1380, y la Unión de Kalmar sumó a Suecia en 1397."}},
+        {"from": 1450, "gdp": 1400, "literacy": 3, "unfree": 5, "war": 1, "govText": {"en": "The Norse settlements in Greenland died out around 1450, cut off by a colder climate and the end of trade; Inuit hunters remained.", "es": "Los asentamientos nórdicos de Groenlandia desaparecieron hacia 1450, aislados por un clima más frío y el fin del comercio; quedaron los cazadores inuit."}},
+        {"from": 1536, "gdp": 1400, "literacy": 10, "unfree": 5, "war": 1, "life": 33, "govText": {"en": "After a civil war the king made the Lutheran church the state church in 1536 and ruled Norway as part of Denmark; Greenland was forgotten for a time.", "es": "Tras una guerra civil, el rey impuso en 1536 la iglesia luterana y gobernó Noruega como parte de Dinamarca; Groenlandia quedó olvidada un tiempo."}, "langs": [{"en": "Danish", "es": "danés"}, {"en": "Norwegian", "es": "noruego"}, {"en": "Icelandic", "es": "islandés"}, {"en": "Sámi", "es": "sami"}]},
+        {"from": 1660, "gov": "kingdom", "gdp": 1600, "literacy": 25, "unfree": 5, "war": 2, "life": 33, "govText": {"en": "From 1660 an absolute king ruled through officials in Copenhagen; Denmark-Norway fought Sweden again and again for the Baltic.", "es": "Desde 1660 un rey absoluto gobernaba mediante funcionarios en Copenhague; Dinamarca-Noruega luchó una y otra vez con Suecia por el Báltico."}},
+        {"from": 1721, "gdp": 1600, "literacy": 35, "unfree": 12, "war": 1, "life": 34, "pop": 1500000, "govText": {"en": "The pastor Hans Egede founded a mission and trading post in Greenland in 1721; Danish peasants were tied to their estates from 1733.", "es": "El pastor Hans Egede fundó una misión y un puesto comercial en Groenlandia en 1721; los campesinos daneses quedaron atados a sus fincas desde 1733."}},
+        {"from": 1788, "gdp": 1600, "literacy": 50, "unfree": 0, "war": 1, "life": 35, "pop": 1800000, "govText": {"en": "Reforms freed Danish peasants in 1788 and many bought their farms; Copenhagen traded across the world, also in slaves via the Danish West Indies.", "es": "Las reformas liberaron a los campesinos daneses en 1788 y muchos compraron sus granjas; Copenhague comerciaba con el mundo, también con esclavos vía las Antillas danesas."}}
+      ],
+      "sources": [
+        "Derry, A History of Scandinavia (1979)",
+        "Arneborg, 'Norse Greenland: Reflections on Settlement and Depopulation', in Barrett (ed.), Contact, Continuity and Collapse (2003)",
+        "Jespersen (ed.), A Revolution from Above? The Power State of 16th and 17th Century Scandinavia (2000)",
+        "Maddison Project Database 2023 (Bolt and van Zanden)"
+      ]
+    },
+    {
+      "id": "greenland",
+      "name": {"en": "Greenland under Denmark", "es": "Groenlandia bajo Dinamarca"},
+      "names": ["Greenland"],
+      "from": 1814,
+      "to": 2026,
+      "base": {
+        "gov": "colony",
+        "govText": {"en": "A Danish colony run by the Royal Greenland Trade Department, which held a monopoly on all trade and kept outsiders out.", "es": "Una colonia danesa administrada por el Real Comercio de Groenlandia, que tenía el monopolio de todo el comercio y no dejaba entrar a extraños."},
+        "food": "fish",
+        "foodText": {"en": "Seal meat and blubber above all, with whale, fish, seabirds and caribou; coffee, sugar, bread and tobacco bought at the trading posts.", "es": "Carne y grasa de foca sobre todo, con ballena, pescado, aves marinas y caribú; café, azúcar, pan y tabaco comprados en los puestos comerciales."},
+        "family": "eskimo-aleut",
+        "langs": [{"en": "Kalaallisut", "es": "groenlandés"}, {"en": "Danish", "es": "danés"}],
+        "beliefs": {"en": "Lutheran Christianity, taught by Danish missionaries and Greenlandic catechists; old beliefs in spirits lived on in stories.", "es": "Cristianismo luterano, enseñado por misioneros daneses y catequistas groenlandeses; las viejas creencias en espíritus seguían en los relatos."},
+        "women": {"en": "Women prepared skins, sewed kayak covers and clothes and shared the meat; men hunted seals by kayak. Women got the vote with Danish women in 1915.", "es": "Las mujeres preparaban pieles, cosían forros de kayak y ropa y repartían la carne; los hombres cazaban focas en kayak. Votaron con las danesas desde 1915."},
+        "daily": {"en": "Hunting seals from kayaks and on the ice, living in turf-and-stone houses in small settlements near a trading post and church; selling blubber and skins to the Trade Department.", "es": "Cazar focas en kayak y sobre el hielo, vivir en casas de turba y piedra en pequeños poblados junto a un puesto comercial y una iglesia; vender grasa y pieles al Real Comercio."},
+        "life": 33,
+        "adult": 55,
+        "child": 35,
+        "gdp": 1200,
+        "literacy": 60,
+        "height": 162,
+        "unfree": 0,
+        "war": 0,
+        "pop": 8000
+      },
+      "eras": [
+        {"from": 1814},
+        {"from": 1900, "life": 38, "literacy": 90, "pop": 12000, "foodText": {"en": "Warmer seas brought cod after about 1920; families fished more and hunted less, buying more bread, sugar and coffee.", "es": "Mares más cálidos trajeron bacalao hacia 1920; las familias pescaban más y cazaban menos, y compraban más pan, azúcar y café."}},
+        {"from": 1953, "gov": "democracy", "life": 55, "gdp": 6000, "literacy": 99, "height": 166, "pop": 25000, "govText": {"en": "Greenland became part of Denmark in 1953, with seats in its parliament; Danish planners moved people into towns and blocks of flats.", "es": "Groenlandia pasó a ser parte de Dinamarca en 1953, con escaños en su parlamento; planificadores daneses trasladaron a la gente a pueblos y bloques de pisos."}, "daily": {"en": "Many families left small settlements for towns like Nuuk, working in fish factories and living in concrete flats; tuberculosis was beaten but alcohol and suicide became problems.", "es": "Muchas familias dejaron sus poblados por ciudades como Nuuk, trabajando en fábricas de pescado y viviendo en pisos de hormigón; se venció la tuberculosis, pero crecieron el alcoholismo y los suicidios."}},
+        {"from": 1979, "gov": "democracy", "life": 65, "gdp": 25000, "literacy": 99, "height": 168, "pop": 50000, "govText": {"en": "Home rule from 1979 and self-government from 2009, with Greenlandic the official language; Denmark keeps defence and foreign affairs.", "es": "Autonomía desde 1979 y autogobierno desde 2009, con el groenlandés como lengua oficial; Dinamarca conserva la defensa y la política exterior."}, "food": "mixed", "foodText": {"en": "Imported food from Denmark in the shops, with fish, shrimp, seal and whale still eaten at home and shared between families.", "es": "Comida importada de Dinamarca en las tiendas, con pescado, camarón, foca y ballena que aún se comen en casa y se comparten entre familias."}},
+        {"from": 2010, "life": 71, "gdp": 40000, "pop": 56000}
+      ],
+      "sources": [
+        "Sørensen, Denmark-Greenland in the Twentieth Century (2007)",
+        "Gad, The History of Greenland (1970–1982)",
+        "Statistics Greenland, Greenland in Figures (2023)"
+      ]
+    },
+    {
+      "id": "new-spain",
+      "name": {"en": "The Viceroyalty of New Spain", "es": "El Virreinato de la Nueva España"},
+      "names": ["Viceroyalty of New Spain"],
+      "from": 1521,
+      "to": 1821,
+      "base": {
+        "gov": "colony",
+        "govText": {"en": "A viceroy in Mexico City ruled for the Spanish king, with judges (audiencias) and the Church; Native towns kept their own councils and paid tribute.", "es": "Un virrey en la Ciudad de México gobernaba por el rey de España, con audiencias y la Iglesia; los pueblos de indios conservaban sus cabildos y pagaban tributo."},
+        "food": "maize",
+        "foodText": {"en": "Maize tortillas, beans, chili and squash for most; wheat bread, beef and mutton for Spaniards; sugar, chocolate and pulque for all who could pay.", "es": "Tortillas, frijol, chile y calabaza para la mayoría; pan de trigo, res y carnero para los españoles; azúcar, chocolate y pulque para quien pudiera pagar."},
+        "family": "uto-aztecan",
+        "langs": [{"en": "Nahuatl", "es": "náhuatl"}, {"en": "Spanish", "es": "español"}, {"en": "Maya", "es": "maya"}, {"en": "Mixtec", "es": "mixteco"}, {"en": "Zapotec", "es": "zapoteco"}],
+        "beliefs": {"en": "Catholicism, with friars, saints' feasts and the Virgin of Guadalupe; old gods lived on in local rites; the Inquisition watched.", "es": "Catolicismo, con frailes, fiestas de santos y la Virgen de Guadalupe; los viejos dioses seguían en ritos locales; la Inquisición vigilaba."},
+        "women": {"en": "Spanish law let women own property and inherit equally; most women ground maize, wove and sold in markets. Convents gave some an education.", "es": "La ley española permitía a las mujeres poseer bienes y heredar por igual; la mayoría molía maíz, tejía y vendía en el mercado. Los conventos educaban a algunas."},
+        "daily": {"en": "Native villagers farmed their milpas, paid tribute and owed labour to Spanish haciendas, mines and towns; mestizos and Africans worked as muleteers, artisans and ranch hands.", "es": "Los indígenas cultivaban sus milpas, pagaban tributo y debían trabajo a haciendas, minas y ciudades españolas; mestizos y africanos eran arrieros, artesanos y vaqueros."},
+        "life": 26,
+        "adult": 50,
+        "child": 45,
+        "gdp": 1300,
+        "literacy": 6,
+        "height": 162,
+        "unfree": 5,
+        "war": 1
+      },
+      "eras": [
+        {"from": 1521, "life": 18, "gdp": 570, "unfree": 15, "war": 3, "literacy": 2, "pop": 10000000, "govText": {"en": "Conquerors ruled through encomiendas, taking tribute and labour from Native towns; smallpox, measles and the great plagues of 1545 and 1576 killed most people.", "es": "Los conquistadores gobernaban con encomiendas, sacando tributo y trabajo a los pueblos; la viruela, el sarampión y las grandes pestes de 1545 y 1576 mataron a la mayoría."}},
+        {"from": 1550, "life": 20, "gdp": 600, "unfree": 10, "war": 2, "literacy": 2, "pop": 6000000, "govText": {"en": "The Crown's viceroys took power from the conquerors; silver was found at Zacatecas in 1546 and Guanajuato; the New Laws of 1542 banned Native slavery.", "es": "Los virreyes de la Corona quitaron poder a los conquistadores; se halló plata en Zacatecas en 1546 y Guanajuato; las Leyes Nuevas de 1542 prohibieron esclavizar a los indígenas."}},
+        {"from": 1600, "life": 24, "gdp": 800, "unfree": 8, "war": 1, "literacy": 3, "pop": 2500000, "govText": {"en": "Survivors were moved into new towns (congregaciones); Spaniards built haciendas on emptied land, and African slaves worked in sugar mills and cities.", "es": "Los sobrevivientes fueron reunidos en congregaciones; los españoles fundaron haciendas en tierras vaciadas, y esclavos africanos trabajaban en ingenios y ciudades."}},
+        {"from": 1650, "life": 26, "gdp": 1200, "unfree": 5, "war": 1, "literacy": 4, "pop": 3000000},
+        {"from": 1700, "life": 27, "gdp": 1500, "unfree": 4, "war": 1, "literacy": 5, "pop": 3500000, "govText": {"en": "A century of slow recovery: Native numbers grew again, mestizo and mixed-race people multiplied, and silver flowed to Manila and Spain.", "es": "Un siglo de lenta recuperación: la población indígena volvió a crecer, aumentaron mestizos y castas, y la plata fluía hacia Manila y España."}},
+        {"from": 1750, "life": 27, "gdp": 1300, "unfree": 3, "war": 1, "literacy": 6, "pop": 4500000, "govText": {"en": "The Bourbon reforms sent Spanish intendants, raised taxes, expelled the Jesuits in 1767 and pushed missions and forts north into Texas and California.", "es": "Las reformas borbónicas enviaron intendentes, subieron los impuestos, expulsaron a los jesuitas en 1767 y llevaron misiones y presidios a Texas y California."}},
+        {"from": 1790, "life": 27, "gdp": 1350, "unfree": 2, "war": 1, "literacy": 7, "pop": 5500000},
+        {"from": 1810, "life": 26, "gdp": 1100, "unfree": 2, "war": 3, "literacy": 8, "pop": 6100000, "govText": {"en": "The priest Miguel Hidalgo called for revolt in 1810; years of war followed until Agustín de Iturbide won independence in 1821.", "es": "El cura Miguel Hidalgo llamó a la rebelión en 1810; siguieron años de guerra hasta que Agustín de Iturbide logró la independencia en 1821."}}
+      ],
+      "sources": [
+        "Bethell (ed.), The Cambridge History of Latin America, Vols. I–II: Colonial Latin America (1984)",
+        "Gibson, The Aztecs under Spanish Rule (1964)",
+        "Arroyo Abad and van Zanden, 'Growth under Extractive Institutions? Latin American Per Capita GDP in Colonial Times', Journal of Economic History 76 (2016)",
+        "Cook and Borah, Essays in Population History: Mexico and the Caribbean (1971–1979)",
+        "Maddison Project Database 2023 (Bolt and van Zanden)"
+      ]
+    },
+    {
+      "id": "spanish-antilles",
+      "name": {"en": "Spanish Cuba and Santo Domingo", "es": "Cuba y Santo Domingo españolas"},
+      "names": ["Cuba (Spain)", "Hispaniola (Spain)", "Santo Domingo (Spain)"],
+      "from": 1496,
+      "to": 1820,
+      "base": {
+        "gov": "colony",
+        "govText": {"en": "Spanish governors and town councils ruled under the king; Havana, guarded by great forts, was where the silver fleets met before crossing to Spain.", "es": "Gobernadores y cabildos españoles mandaban bajo el rey; La Habana, protegida por grandes fortalezas, reunía a las flotas de la plata antes de cruzar a España."},
+        "food": "mixed",
+        "foodText": {"en": "Cassava bread, plantains, beef and pork from the ranches, salt fish, rice and beans; sugar and tobacco grown for sale.", "es": "Casabe, plátanos, carne de res y cerdo de los hatos, bacalao, arroz y frijoles; azúcar y tabaco cultivados para vender."},
+        "family": "indo-european",
+        "langs": [{"en": "Spanish", "es": "español"}, {"en": "West African languages", "es": "lenguas de África occidental"}],
+        "beliefs": {"en": "Catholicism; Africans hid their own gods behind the saints in brotherhoods (cabildos de nación), the roots of Santería.", "es": "Catolicismo; los africanos ocultaban a sus dioses tras los santos en sus cabildos de nación, raíz de la santería."},
+        "women": {"en": "Spanish law gave women property rights; free women of colour ran shops and houses; enslaved women worked in fields and homes and could buy freedom.", "es": "La ley española daba derechos de propiedad a las mujeres; las libres de color tenían tiendas y casas; las esclavas trabajaban en campos y casas y podían comprar su libertad."},
+        "daily": {"en": "Most free people lived on cattle ranches and small tobacco farms or in the port towns, trading hides and smuggling with foreign ships; the enslaved worked sugar and ranches.", "es": "Casi todos los libres vivían en hatos ganaderos y vegas de tabaco o en los puertos, comerciando cueros y contrabandeando con barcos extranjeros; los esclavos trabajaban caña y hatos."},
+        "life": 28,
+        "adult": 50,
+        "child": 42,
+        "gdp": 450,
+        "literacy": 5,
+        "height": 166,
+        "unfree": 15,
+        "war": 1
+      },
+      "eras": [
+        {"from": 1496, "life": 20, "gdp": 600, "unfree": 50, "war": 3, "pop": 100000, "govText": {"en": "Santo Domingo, founded in 1496, was Spain's first city in the Americas; conquerors forced the Taíno to mine gold until they died out.", "es": "Santo Domingo, fundada en 1496, fue la primera ciudad española en América; los conquistadores forzaron a los taínos a sacar oro hasta extinguirlos."}},
+        {"from": 1530, "life": 25, "gdp": 500, "unfree": 30, "war": 1, "pop": 30000, "govText": {"en": "Most settlers left for Mexico and Peru; those who stayed raised cattle and the first sugar mills, worked by enslaved Africans.", "es": "La mayoría de los colonos partió a México y Perú; los que quedaron criaron ganado y abrieron los primeros ingenios, trabajados por africanos esclavizados."}},
+        {"from": 1600, "gdp": 450, "unfree": 20, "pop": 60000},
+        {"from": 1650, "gdp": 400, "unfree": 15, "pop": 80000},
+        {"from": 1715, "gdp": 480, "unfree": 15, "pop": 150000, "govText": {"en": "Cuban tobacco farmers prospered until the Crown's monopoly of 1717 provoked revolts; Santo Domingo stayed poor, selling cattle to French Saint-Domingue.", "es": "Los vegueros cubanos prosperaron hasta que el estanco real de 1717 provocó revueltas; Santo Domingo siguió pobre, vendiendo ganado al Saint-Domingue francés."}},
+        {"from": 1763, "gdp": 550, "unfree": 20, "war": 1, "pop": 250000, "govText": {"en": "After Britain held Havana in 1762–1763, Spain opened Cuba's trade; sugar estates grew fast, and so did the slave trade.", "es": "Tras la toma británica de La Habana en 1762–1763, España abrió el comercio de Cuba; los ingenios crecieron rápido, y con ellos la trata de esclavos."}},
+        {"from": 1792, "gdp": 600, "unfree": 30, "life": 27, "pop": 350000, "govText": {"en": "Cuba took the place of Haiti as the world's sugar island; Spain gave Santo Domingo to France in 1795. Over 300,000 enslaved Africans reached Cuba by 1820.", "es": "Cuba sustituyó a Haití como la isla azucarera del mundo; España cedió Santo Domingo a Francia en 1795. Más de 300.000 africanos esclavizados llegaron a Cuba hasta 1820."}}
+      ],
+      "sources": [
+        "Moya Pons, The Dominican Republic: A National History (1995)",
+        "Moreno Fraginals, El ingenio (1978)",
+        "de la Fuente, Havana and the Atlantic in the Sixteenth Century (2008)",
+        "Maddison Project Database 2023 (Bolt and van Zanden)",
+        "Eltis and Richardson, Atlas of the Transatlantic Slave Trade (2010)"
+      ]
+    },
+    {
+      "id": "spanish-florida",
+      "name": {"en": "Spanish Florida", "es": "La Florida española"},
+      "names": ["Florida", "Florida (Spain)"],
+      "from": 1565,
+      "to": 1821,
+      "base": {
+        "gov": "colony",
+        "govText": {"en": "A Spanish governor ruled from the fort town of St Augustine, paid for from Mexico's treasury, with Franciscan missions among Native towns.", "es": "Un gobernador español mandaba desde el fuerte de San Agustín, pagado por las cajas de México, con misiones franciscanas en pueblos indígenas."},
+        "food": "maize",
+        "foodText": {"en": "Maize, beans and squash from Native fields, fish and oysters, beef from ranches, flour shipped from Mexico and Havana when it came.", "es": "Maíz, frijol y calabaza de los campos indígenas, pescado y ostras, carne de los ranchos, harina enviada de México y La Habana cuando llegaba."},
+        "family": "other",
+        "langs": [{"en": "Timucua", "es": "timucua"}, {"en": "Apalachee", "es": "apalachee"}, {"en": "Spanish", "es": "español"}, {"en": "Muskogee", "es": "muscogui"}],
+        "beliefs": {"en": "Catholic missions taught Native converts in their own languages; old beliefs and dances went on beside the church.", "es": "Las misiones católicas enseñaban a los conversos en sus propias lenguas; las viejas creencias y danzas seguían junto a la iglesia."},
+        "women": {"en": "Native women farmed and kept descent through their clans; Spanish soldiers often married Native or African women.", "es": "Las indígenas cultivaban y mantenían la descendencia por sus clanes; los soldados españoles solían casarse con indígenas o africanas."},
+        "daily": {"en": "Mission villagers farmed and carried maize to St Augustine under a labour draft; soldiers, friars and a few hundred settlers waited for supply ships in a sandy, fever-ridden garrison town.", "es": "Los indígenas de las misiones cultivaban y cargaban maíz a San Agustín por turnos obligatorios; soldados, frailes y unos cientos de colonos esperaban barcos en un presidio arenoso y febril."},
+        "life": 25,
+        "adult": 48,
+        "child": 45,
+        "gdp": 700,
+        "literacy": 3,
+        "height": 166,
+        "unfree": 10,
+        "war": 2,
+        "pop": 30000
+      },
+      "eras": [
+        {"from": 1565},
+        {"from": 1702, "war": 3, "life": 22, "pop": 5000, "govText": {"en": "English Carolina and its Creek allies burned the missions in 1702–1706 and sold thousands of mission Indians as slaves; St Augustine held out.", "es": "La Carolina inglesa y sus aliados creek quemaron las misiones en 1702–1706 y vendieron como esclavos a miles de indígenas; San Agustín resistió."}},
+        {"from": 1738, "war": 2, "govText": {"en": "Spain offered freedom to slaves who fled the English colonies; at Fort Mose they formed the first free Black town in North America.", "es": "España ofrecía la libertad a los esclavos que huían de las colonias inglesas; en el fuerte Mose formaron el primer pueblo negro libre de Norteamérica."}},
+        {"from": 1763, "war": 1, "govText": {"en": "Britain held Florida from 1763 to 1783, then Spain again until the United States took it in 1821; Seminoles and runaway slaves held the interior.", "es": "Gran Bretaña tuvo la Florida de 1763 a 1783 y luego España hasta que Estados Unidos la tomó en 1821; seminolas y cimarrones dominaban el interior."}}
+      ],
+      "sources": [
+        "Milanich, Laboring in the Fields of the Lord: Spanish Missions and Southeastern Indians (1999)",
+        "Landers, Black Society in Spanish Florida (1999)",
+        "Weber, The Spanish Frontier in North America (1992)"
+      ]
+    },
+    {
+      "id": "peru-viceroyalty",
+      "name": {"en": "The Viceroyalty of Peru", "es": "El Virreinato del Perú"},
+      "names": ["Viceroyalty of Peru"],
+      "from": 1542,
+      "to": 1824,
+      "base": {
+        "gov": "colony",
+        "govText": {"en": "A viceroy in Lima ruled for the Spanish king over Peru and Upper Peru; Native lords (curacas) collected tribute and sent men to the mita.", "es": "Un virrey en Lima gobernaba por el rey de España el Perú y el Alto Perú; los curacas cobraban el tributo y enviaban hombres a la mita."},
+        "food": "roots",
+        "foodText": {"en": "Potatoes, chuño, maize and quinoa for Andean families; wheat bread, mutton and beef in towns; coca leaves chewed in the mines; chicha and wine.", "es": "Papas, chuño, maíz y quinua para las familias andinas; pan de trigo, carnero y res en las ciudades; coca mascada en las minas; chicha y vino."},
+        "family": "quechuan",
+        "langs": [{"en": "Quechua", "es": "quechua"}, {"en": "Aymara", "es": "aimara"}, {"en": "Spanish", "es": "español"}, {"en": "Puquina", "es": "puquina"}],
+        "beliefs": {"en": "Catholicism, with great processions and saints; priests hunted 'idolatries', yet mountains and Pachamama were still honoured.", "es": "Catolicismo, con grandes procesiones y santos; los curas perseguían 'idolatrías', pero se seguía honrando a los apus y a la Pachamama."},
+        "women": {"en": "Andean women farmed, herded and wove, and sold food in town markets; Spanish law let women own and inherit property.", "es": "Las andinas cultivaban, pastoreaban, tejían y vendían comida en los mercados; la ley española permitía a las mujeres poseer y heredar bienes."},
+        "daily": {"en": "Andean families farmed their ayllu lands and paid tribute; each year a share of men went to Potosí's silver mines. Lima was a city of churches, Spanish officials, merchants and enslaved Africans.", "es": "Las familias andinas cultivaban las tierras del ayllu y pagaban tributo; cada año parte de los hombres iba a las minas de plata de Potosí. Lima era una ciudad de iglesias, funcionarios, comerciantes y esclavos africanos."},
+        "life": 26,
+        "adult": 50,
+        "child": 45,
+        "gdp": 1100,
+        "literacy": 5,
+        "height": 160,
+        "unfree": 10,
+        "war": 1
+      },
+      "eras": [
+        {"from": 1542, "life": 22, "gdp": 800, "war": 3, "unfree": 15, "pop": 2000000, "govText": {"en": "The first viceroy came in 1544 to apply the New Laws; the conquerors rebelled and fought civil wars until 1554.", "es": "El primer virrey llegó en 1544 para aplicar las Leyes Nuevas; los conquistadores se rebelaron y lucharon guerras civiles hasta 1554."}},
+        {"from": 1572, "life": 24, "gdp": 900, "war": 1, "unfree": 15, "pop": 1500000, "govText": {"en": "Viceroy Toledo moved Andean people into Spanish-style towns and set up the mita of Potosí, which made Peru the world's great source of silver.", "es": "El virrey Toledo reunió a la gente andina en reducciones y organizó la mita de Potosí, que hizo del Perú la gran fuente de plata del mundo."}},
+        {"from": 1650, "gdp": 1100, "war": 1, "unfree": 12, "pop": 1500000},
+        {"from": 1690, "gdp": 950, "war": 1, "unfree": 12},
+        {"from": 1700, "gdp": 1200, "war": 1, "unfree": 10, "pop": 1300000},
+        {"from": 1750, "gdp": 1100, "war": 1, "unfree": 10, "govText": {"en": "Bourbon reforms raised taxes and forced Native people to buy goods (reparto); New Granada and Río de la Plata were split off in 1739 and 1776.", "es": "Las reformas borbónicas subieron impuestos y obligaban a los indígenas a comprar mercancías (reparto); Nueva Granada y el Río de la Plata se separaron en 1739 y 1776."}},
+        {"from": 1780, "gdp": 1200, "war": 3, "unfree": 8, "life": 25, "govText": {"en": "The great rebellion of Túpac Amaru II and Túpac Katari in 1780–1783 shook the Andes; perhaps 100,000 died before Spain crushed it.", "es": "La gran rebelión de Túpac Amaru II y Túpac Katari en 1780–1783 sacudió los Andes; quizá murieron 100.000 personas antes de que España la aplastara."}},
+        {"from": 1792, "gdp": 1300, "war": 1, "unfree": 8, "life": 27, "pop": 1300000},
+        {"from": 1800, "gdp": 1100, "war": 1, "unfree": 8, "life": 27},
+        {"from": 1810, "gdp": 1000, "war": 2, "unfree": 8, "life": 27, "govText": {"en": "Lima stayed loyal to Spain while the rest of the continent rebelled; San Martín and Bolívar's armies won Peru's independence in 1821–1824.", "es": "Lima siguió fiel a España mientras el continente se rebelaba; los ejércitos de San Martín y Bolívar ganaron la independencia del Perú en 1821–1824."}}
+      ],
+      "sources": [
+        "Arroyo Abad and van Zanden, 'Growth under Extractive Institutions? Latin American Per Capita GDP in Colonial Times', Journal of Economic History 76 (2016)",
+        "Maddison Project Database 2023 (Bolt and van Zanden)",
+        "Cook, Demographic Collapse: Indian Peru, 1520–1620 (1981)",
+        "Bakewell, Miners of the Red Mountain: Indian Labor in Potosí, 1545–1650 (1984)",
+        "Stern (ed.), Resistance, Rebellion, and Consciousness in the Andean Peasant World (1987)"
+      ]
+    },
+    {
+      "id": "new-granada",
+      "name": {"en": "The Viceroyalty of New Granada", "es": "El Virreinato de la Nueva Granada"},
+      "names": ["Viceroyalty of New Granada"],
+      "from": 1739,
+      "to": 1819,
+      "base": {
+        "gov": "colony",
+        "govText": {"en": "A viceroy in Santa Fe de Bogotá ruled for Spain over today's Colombia, Ecuador, Panama and Venezuela, with judges in Bogotá and Quito.", "es": "Un virrey en Santa Fe de Bogotá gobernaba por España los actuales Colombia, Ecuador, Panamá y Venezuela, con audiencias en Bogotá y Quito."},
+        "food": "maize",
+        "foodText": {"en": "Maize arepas and chicha, potatoes in the highlands, plantains, cassava and rice in the hot lands, beef and panela (raw sugar).", "es": "Arepas y chicha de maíz, papas en las tierras altas, plátanos, yuca y arroz en tierra caliente, carne de res y panela."},
+        "family": "indo-european",
+        "langs": [{"en": "Spanish", "es": "español"}, {"en": "Quechua", "es": "quechua"}, {"en": "Chibchan languages", "es": "lenguas chibchas"}, {"en": "Wayuu", "es": "wayuu"}],
+        "beliefs": {"en": "Catholic Christianity with strong local saints and brotherhoods; Native and African beliefs survived in healing and festivals.", "es": "Catolicismo con santos locales y cofradías fuertes; creencias indígenas y africanas sobrevivían en la curación y las fiestas."},
+        "women": {"en": "Women ran shops, farms and market stalls and could own property; in the Comunero revolt of 1781 women led some of the first riots.", "es": "Las mujeres llevaban tiendas, fincas y puestos de mercado y podían tener bienes; en la revuelta comunera de 1781 algunas encabezaron los primeros motines."},
+        "daily": {"en": "Mestizo farmers grew maize, tobacco and cotton on small plots in the Andes; enslaved Africans panned gold on the Pacific coast and cut cane; mule trains climbed from the Magdalena river.", "es": "Campesinos mestizos cultivaban maíz, tabaco y algodón en pequeñas parcelas andinas; esclavos africanos lavaban oro en el Pacífico y cortaban caña; recuas de mulas subían desde el Magdalena."},
+        "life": 28,
+        "adult": 52,
+        "child": 42,
+        "gdp": 950,
+        "literacy": 6,
+        "height": 164,
+        "unfree": 8,
+        "war": 1,
+        "pop": 2000000
+      },
+      "eras": [
+        {"from": 1739},
+        {"from": 1781, "war": 2, "govText": {"en": "New taxes sparked the Comunero revolt of 1781; it was crushed, but ideas of self-rule spread among the Creoles.", "es": "Nuevos impuestos provocaron la revuelta de los comuneros de 1781; fue aplastada, pero las ideas de autogobierno se extendieron entre los criollos."}},
+        {"from": 1810, "war": 3, "life": 26, "govText": {"en": "Juntas in Caracas and Bogotá broke from Spain in 1810; Spain's General Morillo retook the land in 1815–1816 before Bolívar won at Boyacá in 1819.", "es": "Juntas en Caracas y Bogotá rompieron con España en 1810; el general Morillo reconquistó el territorio en 1815–1816 antes de que Bolívar triunfara en Boyacá en 1819."}}
+      ],
+      "sources": [
+        "McFarlane, Colombia before Independence: Economy, Society, and Politics under Bourbon Rule (1993)",
+        "Arroyo Abad and van Zanden, 'Growth under Extractive Institutions? Latin American Per Capita GDP in Colonial Times', Journal of Economic History 76 (2016)",
+        "Maddison Project Database 2023 (Bolt and van Zanden)"
+      ]
+    },
+    {
+      "id": "brazil",
+      "name": {"en": "Colonial and imperial Brazil", "es": "El Brasil colonial e imperial"},
+      "names": ["Portuguese Brazil", "Viceroyalty of Brazil", "Kingdom of Brazil"],
+      "from": 1500,
+      "to": 1900,
+      "base": {
+        "gov": "colony",
+        "govText": {"en": "A governor-general, later viceroy, in Salvador and then Rio ruled for the Portuguese king; big planters ran the towns and their own estates.", "es": "Un gobernador general, luego virrey, en Salvador y después en Río gobernaba por el rey de Portugal; los grandes hacendados dominaban villas y fincas."},
+        "food": "roots",
+        "foodText": {"en": "Manioc flour with beans, dried beef and salt fish; rice and maize; sugar everywhere. The enslaved often got only manioc and a little meat.", "es": "Harina de yuca con frijoles, carne seca y bacalao; arroz y maíz; azúcar por todas partes. Los esclavizados a menudo solo recibían harina y algo de carne."},
+        "family": "indo-european",
+        "langs": [{"en": "Portuguese", "es": "portugués"}, {"en": "Tupi-based língua geral", "es": "língua geral de base tupí"}, {"en": "Kimbundu", "es": "kimbundu"}, {"en": "Yoruba", "es": "yoruba"}],
+        "beliefs": {"en": "Catholic Christianity with brotherhoods for whites, Black and mixed-race people; African faiths survived and grew into Candomblé.", "es": "Catolicismo con cofradías de blancos, negros y mulatos; las religiones africanas sobrevivieron y dieron origen al candomblé."},
+        "women": {"en": "Planters' wives were kept at home; enslaved women worked the fields and houses and were often abused; some freed women became traders.", "es": "Las esposas de los hacendados vivían recluidas; las esclavas trabajaban campos y casas y a menudo sufrían abusos; algunas libertas fueron comerciantes."},
+        "daily": {"en": "On sugar estates the enslaved cut cane and worked the mills 18 hours a day in harvest; most died within years and were replaced by new captives from Africa. Free poor farmed manioc.", "es": "En los ingenios los esclavizados cortaban caña y trabajaban los molinos 18 horas al día en la zafra; muchos morían en pocos años y eran reemplazados por nuevos cautivos de África. Los pobres libres cultivaban yuca."},
+        "life": 27,
+        "adult": 48,
+        "child": 45,
+        "gdp": 900,
+        "literacy": 3,
+        "height": 166,
+        "unfree": 40,
+        "war": 1
+      },
+      "eras": [
+        {"from": 1500, "gdp": 700, "unfree": 5, "war": 1, "life": 28, "pop": 50000, "govText": {"en": "Portuguese traders bartered tools with Tupi villages for brazilwood, a red dye; from 1534 the king granted the coast to lords as captaincies.", "es": "Comerciantes portugueses cambiaban herramientas a las aldeas tupí por palo brasil, un tinte rojo; desde 1534 el rey dio la costa a señores en capitanías."}},
+        {"from": 1549, "gdp": 800, "unfree": 25, "war": 2, "life": 25, "pop": 100000, "govText": {"en": "A governor-general came to Salvador in 1549 with Jesuits; planters enslaved Native people for the sugar mills until epidemics and laws turned them to Africa.", "es": "En 1549 llegó un gobernador general a Salvador con los jesuitas; los hacendados esclavizaron indígenas para los ingenios hasta que epidemias y leyes los volcaron a África."}},
+        {"from": 1600, "gdp": 950, "unfree": 40, "war": 1, "life": 26, "pop": 150000, "govText": {"en": "Brazil became the world's leading sugar producer, worked by enslaved Africans; runaways built free towns like Palmares, which held out for a century.", "es": "Brasil fue el mayor productor de azúcar del mundo, con africanos esclavizados; los fugitivos formaron quilombos como Palmares, que resistió un siglo."}},
+        {"from": 1695, "gdp": 950, "unfree": 45, "war": 1, "life": 26, "pop": 300000, "govText": {"en": "Gold and diamonds found in Minas Gerais from 1695 drew settlers and many more enslaved Africans inland; the capital moved to Rio in 1763.", "es": "El oro y los diamantes de Minas Gerais, desde 1695, atrajeron colonos y muchos más africanos esclavizados al interior; la capital pasó a Río en 1763."}},
+        {"from": 1750, "gdp": 1000, "unfree": 40, "life": 27, "pop": 1500000},
+        {"from": 1800, "gdp": 870, "unfree": 33, "life": 28, "literacy": 4, "pop": 3000000},
+        {"from": 1808, "gdp": 850, "unfree": 33, "life": 28, "literacy": 4, "gov": "kingdom", "govText": {"en": "The Portuguese court fled Napoleon to Rio in 1808; Brazil became a kingdom in 1815 and an independent empire under Pedro I in 1822.", "es": "La corte portuguesa huyó de Napoleón a Río en 1808; Brasil fue reino en 1815 e imperio independiente bajo Pedro I en 1822."}},
+        {"from": 1850, "gov": "empire", "gdp": 900, "unfree": 25, "life": 28, "literacy": 10, "war": 1, "govText": {"en": "Emperor Pedro II ruled with a parliament elected by men of property; the slave trade ended in 1850 but slavery went on, now for the coffee farms.", "es": "El emperador Pedro II gobernaba con un parlamento elegido por propietarios; la trata acabó en 1850, pero la esclavitud siguió, ahora en los cafetales."}},
+        {"from": 1888, "gov": "republic", "gdp": 1000, "unfree": 0, "life": 30, "literacy": 15, "war": 1, "govText": {"en": "Slavery was abolished in 1888, the last in the Americas; in 1889 the army made Brazil a republic, ruled by coffee planters, with millions of Italian migrants.", "es": "La esclavitud fue abolida en 1888, la última de América; en 1889 el ejército proclamó la república, dominada por cafetaleros, con millones de inmigrantes italianos."}}
+      ],
+      "sources": [
+        "Schwartz, Sugar Plantations in the Formation of Brazilian Society: Bahia, 1550–1835 (1985)",
+        "Klein and Luna, Slavery in Brazil (2010)",
+        "Bethell (ed.), Colonial Brazil (1987)",
+        "Maddison Project Database 2023 (Bolt and van Zanden)",
+        "Eltis and Richardson, Atlas of the Transatlantic Slave Trade (2010)"
+      ]
+    },
+    {
+      "id": "dutch-guianas",
+      "name": {"en": "Dutch Brazil and the Dutch Guianas", "es": "El Brasil holandés y las Guayanas neerlandesas"},
+      "names": ["Dutch Brazil", "Essequibo", "Surinam", "Guyana (Netherlands)", "Dutch Guiana"],
+      "from": 1616,
+      "to": 1900,
+      "base": {
+        "gov": "colony",
+        "govText": {"en": "Governors of the Dutch West India Company or of private societies ruled for the Netherlands, with councils of planters.", "es": "Gobernadores de la Compañía Neerlandesa de las Indias Occidentales o de sociedades privadas mandaban por los Países Bajos, con consejos de hacendados."},
+        "food": "roots",
+        "foodText": {"en": "Plantains, cassava, rice and salt fish for the enslaved; imported bread, meat and wine for the planters; sugar, coffee and cacao for export.", "es": "Plátanos, yuca, arroz y bacalao para los esclavizados; pan, carne y vino importados para los hacendados; azúcar, café y cacao para exportar."},
+        "family": "indo-european",
+        "langs": [{"en": "Sranan Tongo", "es": "sranan tongo"}, {"en": "Dutch", "es": "neerlandés"}, {"en": "Arawak", "es": "arahuaco"}, {"en": "Kalina", "es": "kariña"}],
+        "beliefs": {"en": "Dutch Reformed church for planters, a Jewish community at Jodensavanne; enslaved Africans kept Winti, their gods and ancestors.", "es": "Iglesia reformada para los hacendados, una comunidad judía en Jodensavanne; los africanos esclavizados conservaron el winti, sus dioses y ancestros."},
+        "women": {"en": "Enslaved women did field work like men and many were abused by planters; some free women of colour owned property and slaves.", "es": "Las esclavizadas hacían el mismo trabajo de campo que los hombres y muchas sufrían abusos; algunas mujeres libres de color tenían bienes y esclavos."},
+        "daily": {"en": "Nine of ten people were enslaved Africans, digging canals and dikes, cutting cane and working the mills on riverside plantations; punishments were cruel, and many fled to the forest as Maroons.", "es": "Nueve de cada diez personas eran africanos esclavizados que cavaban canales y diques, cortaban caña y molían en plantaciones junto a los ríos; los castigos eran crueles y muchos huían a la selva como cimarrones."},
+        "life": 25,
+        "adult": 45,
+        "child": 50,
+        "gdp": 1500,
+        "literacy": 5,
+        "height": 165,
+        "unfree": 85,
+        "war": 1
+      },
+      "eras": [
+        {"from": 1616, "unfree": 20, "gdp": 1000, "govText": {"en": "Dutch traders set up posts on the Essequibo river to trade with Native peoples for dyes, hammocks and food.", "es": "Comerciantes holandeses fundaron puestos en el río Esequibo para comerciar con los pueblos indígenas tintes, hamacas y alimentos."}},
+        {"from": 1630, "unfree": 40, "gdp": 1300, "war": 3, "govText": {"en": "The Dutch took Pernambuco's sugar coast from Portugal in 1630; under Johan Maurits they ran the mills with enslaved Africans until driven out in 1654.", "es": "Los holandeses tomaron la costa azucarera de Pernambuco en 1630; con Juan Mauricio explotaron los ingenios con africanos esclavizados hasta su expulsión en 1654."}},
+        {"from": 1667, "unfree": 85, "gdp": 1500, "war": 1, "govText": {"en": "The Dutch took Surinam from England in 1667 and built hundreds of sugar plantations; Maroons won peace treaties in 1760–1762; a revolt shook Berbice in 1763.", "es": "Los holandeses tomaron Surinam a Inglaterra en 1667 y fundaron cientos de plantaciones; los cimarrones lograron tratados de paz en 1760–1762 y una revuelta sacudió Berbice en 1763."}},
+        {"from": 1863, "unfree": 0, "life": 30, "literacy": 20, "gdp": 1500, "govText": {"en": "Slavery ended in 1863, followed by ten years of forced state supervision; from 1873 indentured labourers came from India and later Java.", "es": "La esclavitud terminó en 1863, seguida de diez años de trabajo vigilado por el estado; desde 1873 llegaron trabajadores contratados de la India y luego de Java."}, "langs": [{"en": "Sranan Tongo", "es": "sranan tongo"}, {"en": "Dutch", "es": "neerlandés"}, {"en": "Sarnami Hindustani", "es": "sarnami hindustaní"}, {"en": "Javanese", "es": "javanés"}]}
+      ],
+      "sources": [
+        "Price, Maroon Societies: Rebel Slave Communities in the Americas (3rd ed. 1996)",
+        "van Stipriaan, Surinaams contrast (1993)",
+        "Boxer, The Dutch in Brazil, 1624–1654 (1957)",
+        "Eltis and Richardson, Atlas of the Transatlantic Slave Trade (2010)"
+      ]
+    },
+    {
+      "id": "british-guiana",
+      "name": {"en": "British Guiana", "es": "La Guayana Británica"},
+      "names": ["British Guiana", "Guiana"],
+      "from": 1781,
+      "to": 1900,
+      "base": {
+        "gov": "colony",
+        "govText": {"en": "Demerara, Essequibo and Berbice, Dutch plantation colonies largely owned by British planters, taken by Britain in 1796 and kept from 1814.", "es": "Demerara, Esequibo y Berbice, colonias neerlandesas de plantación en gran parte de dueños británicos, tomadas por Gran Bretaña en 1796 y conservadas desde 1814."},
+        "food": "roots",
+        "foodText": {"en": "Plantains, cassava, rice and salt fish for workers; sugar, rum, cotton and coffee from the coastal estates for Britain.", "es": "Plátanos, yuca, arroz y bacalao para los trabajadores; azúcar, ron, algodón y café de las haciendas costeras para Gran Bretaña."},
+        "family": "indo-european",
+        "langs": [{"en": "Guyanese Creole", "es": "criollo guyanés"}, {"en": "English", "es": "inglés"}, {"en": "Dutch", "es": "neerlandés"}, {"en": "Arawak", "es": "arahuaco"}],
+        "beliefs": {"en": "Anglican and Dutch churches; Methodist missionaries preached to the enslaved; African beliefs survived in secret.", "es": "Iglesias anglicana y neerlandesa; misioneros metodistas predicaban a los esclavos; las creencias africanas sobrevivían en secreto."},
+        "women": {"en": "Enslaved women worked in the cane fields alongside men; after freedom many women left field work to farm and trade.", "es": "Las esclavizadas trabajaban en los cañaverales junto a los hombres; tras la libertad muchas dejaron el campo para cultivar y comerciar."},
+        "daily": {"en": "Life on a narrow coastal strip below sea level, protected by dikes and drained by canals the enslaved had dug; cane cutting, mills and the whip, while the forest inland stayed Native land.", "es": "Vida en una estrecha franja costera bajo el nivel del mar, protegida por diques y drenada por canales cavados por los esclavizados; caña, trapiches y látigo, mientras la selva interior seguía siendo tierra indígena."},
+        "life": 25,
+        "adult": 45,
+        "child": 50,
+        "gdp": 1500,
+        "literacy": 5,
+        "height": 165,
+        "unfree": 85,
+        "war": 1
+      },
+      "eras": [
+        {"from": 1781},
+        {"from": 1823, "war": 1, "govText": {"en": "A great slave revolt broke out in Demerara in 1823 and was crushed; slavery was abolished in 1834, with 'apprenticeship' until 1838.", "es": "Una gran revuelta de esclavos estalló en Demerara en 1823 y fue aplastada; la esclavitud se abolió en 1834, con 'aprendizaje' hasta 1838."}},
+        {"from": 1838, "unfree": 10, "life": 30, "literacy": 15, "govText": {"en": "Freed people bought land and founded villages; planters brought indentured labourers from India, some 240,000 by 1917, bound by five-year contracts.", "es": "Los libertos compraron tierras y fundaron aldeas; los hacendados trajeron trabajadores contratados de la India, unos 240.000 hasta 1917, con contratos de cinco años."}, "langs": [{"en": "Guyanese Creole", "es": "criollo guyanés"}, {"en": "English", "es": "inglés"}, {"en": "Bhojpuri", "es": "bhojpuri"}, {"en": "Arawak", "es": "arahuaco"}]}
+      ],
+      "sources": [
+        "Rodney, A History of the Guyanese Working People, 1881–1905 (1981)",
+        "da Costa, Crowns of Glory, Tears of Blood: The Demerara Slave Rebellion of 1823 (1994)",
+        "Eltis and Richardson, Atlas of the Transatlantic Slave Trade (2010)"
+      ]
+    },
+    {
+      "id": "french-guiana",
+      "name": {"en": "French Guiana", "es": "La Guayana Francesa"},
+      "names": ["Cayenne", "French Guiana"],
+      "from": 1643,
+      "to": 2026,
+      "base": {
+        "gov": "colony",
+        "govText": {"en": "A French governor ruled from Cayenne over a few plantations along the coast; the interior forests belonged to Native peoples and Maroons.", "es": "Un gobernador francés mandaba desde Cayena sobre unas pocas plantaciones costeras; las selvas del interior eran de pueblos indígenas y cimarrones."},
+        "food": "roots",
+        "foodText": {"en": "Cassava, plantains, rice and salt fish; annatto dye, sugar and cloves grown for France.", "es": "Yuca, plátanos, arroz y bacalao; achiote, azúcar y clavo de olor cultivados para Francia."},
+        "family": "indo-european",
+        "langs": [{"en": "Guianese Creole", "es": "criollo guayanés"}, {"en": "French", "es": "francés"}, {"en": "Kalina", "es": "kariña"}, {"en": "Palikur", "es": "palikur"}],
+        "beliefs": {"en": "Catholic Christianity, Jesuit missions to Native peoples until 1763, and African beliefs among the enslaved and Maroons.", "es": "Catolicismo, misiones jesuitas entre los indígenas hasta 1763, y creencias africanas entre esclavizados y cimarrones."},
+        "women": {"en": "Enslaved women worked in the fields like men; free women of colour ran shops and households in Cayenne.", "es": "Las esclavizadas trabajaban en el campo como los hombres; mujeres libres de color llevaban tiendas y casas en Cayena."},
+        "daily": {"en": "A small, poor colony: enslaved Africans cleared forest and worked a few plantations, while fevers killed many newcomers from France.", "es": "Una colonia pequeña y pobre: africanos esclavizados desmontaban la selva y trabajaban unas pocas plantaciones, mientras las fiebres mataban a muchos recién llegados de Francia."},
+        "life": 25,
+        "adult": 45,
+        "child": 50,
+        "gdp": 1000,
+        "literacy": 5,
+        "height": 165,
+        "unfree": 70,
+        "war": 1,
+        "pop": 10000
+      },
+      "eras": [
+        {"from": 1643},
+        {"from": 1763, "war": 0, "life": 20, "govText": {"en": "France sent about 12,000 settlers to Kourou in 1763–1764 to replace lost Canada; most died of fever within months.", "es": "Francia envió unos 12.000 colonos a Kurú en 1763–1764 para reemplazar al Canadá perdido; la mayoría murió de fiebre en meses."}},
+        {"from": 1848, "unfree": 0, "life": 30, "literacy": 20, "govText": {"en": "Slavery ended for good in 1848; from 1852 France made Guiana a prison colony, and some 70,000 convicts were sent to camps like Devil's Island.", "es": "La esclavitud terminó definitivamente en 1848; desde 1852 Francia hizo de la Guayana un presidio, y unos 70.000 condenados fueron a campos como la Isla del Diablo."}, "daily": {"en": "Freed people farmed small plots; gold rushes from 1855 drew miners into the forest; convicts in chains built roads and died of fever and hunger.", "es": "Los libertos cultivaban pequeñas parcelas; las fiebres del oro desde 1855 llevaron mineros a la selva; los presos encadenados abrían caminos y morían de fiebre y hambre."}},
+        {"from": 1946, "gov": "democracy", "life": 55, "gdp": 5000, "literacy": 80, "height": 170, "pop": 30000, "govText": {"en": "An overseas department of France from 1946, with the same laws and votes as in France; the last prison camps closed in 1953.", "es": "Departamento francés de ultramar desde 1946, con las mismas leyes y votos que en Francia; los últimos presidios cerraron en 1953."}, "food": "mixed"},
+        {"from": 1968, "gov": "democracy", "life": 70, "gdp": 15000, "literacy": 90, "height": 172, "pop": 50000, "food": "mixed", "daily": {"en": "Europe's space centre at Kourou launched rockets from 1968; most jobs are in government; migrants from Brazil, Suriname and Haiti came, and gold miners still invade the forest.", "es": "El centro espacial europeo de Kurú lanza cohetes desde 1968; la mayoría trabaja para el estado; llegaron migrantes de Brasil, Surinam y Haití, y mineros ilegales invaden la selva."}},
+        {"from": 2000, "life": 79, "gdp": 20000, "literacy": 90, "pop": 300000}
+      ],
+      "sources": [
+        "Mam Lam Fouck, Histoire générale de la Guyane française (2002)",
+        "Redfield, Space in the Tropics: From Convicts to Rockets in French Guiana (2000)",
+        "INSEE, Guyane statistics (2020)"
+      ]
+    },
+    {
+      "id": "new-france",
+      "name": {"en": "New France and French Louisiana", "es": "Nueva Francia y la Luisiana francesa"},
+      "names": ["New France", "Louisiana"],
+      "from": 1608,
+      "to": 1763,
+      "base": {
+        "gov": "colony",
+        "govText": {"en": "A governor and an intendant in Quebec ruled for the French king; seigneurs held land along the St Lawrence; Native allies held most of the land.", "es": "Un gobernador y un intendente en Quebec gobernaban por el rey de Francia; los señores tenían tierras junto al San Lorenzo; los aliados indígenas tenían casi todo el territorio."},
+        "food": "wheat",
+        "foodText": {"en": "Wheat bread, pea soup, salt pork, eels and fish, game, maple sugar; in Louisiana, rice, maize and seafood.", "es": "Pan de trigo, sopa de guisantes, cerdo salado, anguilas y pescado, caza, azúcar de arce; en Luisiana, arroz, maíz y mariscos."},
+        "family": "indo-european",
+        "langs": [{"en": "French", "es": "francés"}, {"en": "Wendat", "es": "wendat"}, {"en": "Algonquin", "es": "algonquino"}, {"en": "Mi'kmaq", "es": "mi'kmaq"}],
+        "beliefs": {"en": "Catholic Christianity: Jesuit missions to Native nations, parish priests and nuns who ran schools and hospitals.", "es": "Catolicismo: misiones jesuitas a las naciones indígenas, curas de parroquia y monjas que dirigían escuelas y hospitales."},
+        "women": {"en": "Women married young and had many children; widows ran farms and trading businesses; Ursuline and Grey nuns taught girls and nursed the sick.", "es": "Las mujeres se casaban jóvenes y tenían muchos hijos; las viudas llevaban granjas y negocios; ursulinas y monjas grises enseñaban a las niñas y cuidaban enfermos."},
+        "daily": {"en": "Habitant families farmed long narrow strips running back from the river, paying small dues to the seigneur; winters were long and spent indoors by the stove. Young men went west as fur traders.", "es": "Las familias campesinas cultivaban largas franjas estrechas desde el río y pagaban pequeños tributos al señor; los inviernos eran largos, junto a la estufa. Los jóvenes iban al oeste como comerciantes de pieles."},
+        "life": 35,
+        "adult": 58,
+        "child": 30,
+        "gdp": 1500,
+        "literacy": 15,
+        "height": 168,
+        "unfree": 1,
+        "war": 2,
+        "pop": 70000
+      },
+      "eras": [
+        {"from": 1608, "pop": 3000, "life": 30, "war": 2, "govText": {"en": "Samuel de Champlain founded Quebec in 1608 as a fur-trading post, allied with the Wendat, Innu and Algonquin against the Iroquois.", "es": "Samuel de Champlain fundó Quebec en 1608 como puesto de pieles, aliado con wendat, innu y algonquinos contra los iroqueses."}},
+        {"from": 1663, "pop": 20000, "govText": {"en": "Louis XIV made New France a royal colony in 1663 and sent soldiers and about 800 'King's Daughters' as brides; farms spread along the St Lawrence.", "es": "Luis XIV hizo de Nueva Francia una colonia real en 1663 y envió soldados y unas 800 'hijas del rey' como esposas; las granjas se extendieron por el San Lorenzo."}},
+        {"from": 1699, "unfree": 3, "pop": 60000, "govText": {"en": "French Louisiana was founded in 1699; New Orleans (1718) grew with enslaved Africans on rice and indigo farms, under the Code Noir.", "es": "La Luisiana francesa se fundó en 1699; Nueva Orleans (1718) creció con africanos esclavizados en campos de arroz y añil, bajo el Código Negro."}},
+        {"from": 1754, "war": 3, "govText": {"en": "In the Seven Years' War Britain took Quebec in 1759 and Montreal in 1760; France gave up New France in 1763.", "es": "En la guerra de los Siete Años Gran Bretaña tomó Quebec en 1759 y Montreal en 1760; Francia cedió Nueva Francia en 1763."}}
+      ],
+      "sources": [
+        "Greer, The People of New France (1997)",
+        "Charbonneau et al., The First French Canadians: Pioneers in the St. Lawrence Valley (1993)",
+        "Usner, Indians, Settlers, and Slaves in a Frontier Exchange Economy: The Lower Mississippi Valley before 1783 (1992)"
+      ]
+    },
+    {
+      "id": "spanish-louisiana",
+      "name": {"en": "Spanish Louisiana", "es": "La Luisiana española"},
+      "names": ["Luisiana"],
+      "from": 1762,
+      "to": 1803,
+      "base": {
+        "gov": "colony",
+        "govText": {"en": "Spanish governors in New Orleans ruled the vast lands west of the Mississippi, which France gave Spain in 1762; Native nations held nearly all of it.", "es": "Gobernadores españoles en Nueva Orleans mandaban las vastas tierras al oeste del Misisipi, cedidas por Francia en 1762; las naciones indígenas tenían casi todo."},
+        "food": "maize",
+        "foodText": {"en": "Maize, rice, beans, pork and beef, fish and game near New Orleans; out on the plains, bison meat for the Native nations.", "es": "Maíz, arroz, frijoles, cerdo y res, pescado y caza cerca de Nueva Orleans; en las llanuras, carne de bisonte para las naciones indígenas."},
+        "family": "siouan",
+        "langs": [{"en": "French", "es": "francés"}, {"en": "Spanish", "es": "español"}, {"en": "Louisiana Creole", "es": "criollo de Luisiana"}, {"en": "Lakota", "es": "lakota"}, {"en": "Osage", "es": "osage"}],
+        "beliefs": {"en": "Catholic Christianity in the towns; Native nations kept their own religions; enslaved Africans mixed Catholic and African beliefs.", "es": "Catolicismo en los pueblos; las naciones indígenas conservaban sus religiones; los africanos esclavizados mezclaban creencias católicas y africanas."},
+        "women": {"en": "Spanish law let enslaved people buy their freedom (coartación), and many free women of colour in New Orleans owned houses and shops.", "es": "La ley española permitía a los esclavos comprar su libertad (coartación), y muchas mujeres libres de color de Nueva Orleans tenían casas y tiendas."},
+        "daily": {"en": "Around New Orleans, enslaved Africans worked indigo, sugar and cotton farms; upriver, French traders bought furs from the Osage and others. Most of the land was Native country.", "es": "Cerca de Nueva Orleans, africanos esclavizados trabajaban añil, azúcar y algodón; río arriba, comerciantes franceses compraban pieles a los osage y otros. Casi toda la tierra era país indígena."},
+        "life": 30,
+        "adult": 52,
+        "child": 40,
+        "gdp": 1000,
+        "literacy": 5,
+        "height": 170,
+        "unfree": 10,
+        "war": 2
+      },
+      "eras": [
+        {"from": 1762}
+      ],
+      "sources": [
+        "Din, Spaniards, Planters, and Slaves: The Spanish Regulation of Slavery in Louisiana, 1763–1803 (1999)",
+        "Weber, The Spanish Frontier in North America (1992)",
+        "DuVal, The Native Ground: Indians and Colonists in the Heart of the Continent (2006)"
+      ]
+    },
+    {
+      "id": "rupert-land",
+      "name": {"en": "Rupert's Land and the fur trade", "es": "La Tierra de Rupert y el comercio de pieles"},
+      "names": ["Rupert's Land"],
+      "from": 1670,
+      "to": 1870,
+      "base": {
+        "gov": "colony",
+        "govText": {"en": "The Hudson's Bay Company held a royal charter to all lands draining into Hudson Bay, but ruled only its forts; Native nations governed themselves.", "es": "La Compañía de la Bahía de Hudson tenía una carta real sobre las tierras que desaguan en la bahía, pero solo mandaba en sus fuertes; las naciones indígenas se gobernaban solas."},
+        "food": "foraging",
+        "foodText": {"en": "Moose, caribou, fish, geese and pemmican from the Plains; flour, oatmeal, tea and sugar shipped in for the forts.", "es": "Alce, caribú, pescado, gansos y pemmican de las llanuras; harina, avena, té y azúcar traídos en barco para los fuertes."},
+        "family": "algic",
+        "langs": [{"en": "Cree", "es": "cree"}, {"en": "Ojibwe", "es": "ojibwe"}, {"en": "Dene Sųłiné", "es": "dene sųłiné"}, {"en": "English", "es": "inglés"}, {"en": "Michif", "es": "michif"}],
+        "beliefs": {"en": "Cree and Ojibwe beliefs in manitous and animal spirits; Anglican and Catholic missions came after 1820.", "es": "Creencias cree y ojibwe en manitús y espíritus animales; las misiones anglicanas y católicas llegaron después de 1820."},
+        "women": {"en": "Native wives of traders made the moccasins, snowshoes and pemmican the trade depended on, and linked the posts to their families.", "es": "Las esposas indígenas de los comerciantes hacían los mocasines, raquetas y pemmican de los que dependía el comercio, y unían los puestos con sus familias."},
+        "daily": {"en": "Native families trapped beaver and marten in winter and paddled to the forts in summer to trade furs for guns, kettles, blankets and tobacco. Company men lived in wooden forts on the bay.", "es": "Las familias indígenas cazaban castores y martas con trampas en invierno y remaban a los fuertes en verano para cambiar pieles por armas, ollas, mantas y tabaco. Los empleados vivían en fuertes de madera."},
+        "life": 30,
+        "adult": 52,
+        "child": 40,
+        "gdp": 700,
+        "literacy": 2,
+        "height": 168,
+        "unfree": 0,
+        "war": 1,
+        "pop": 50000
+      },
+      "eras": [
+        {"from": 1670},
+        {"from": 1781, "life": 25, "govText": {"en": "Smallpox in 1781–1782 killed many Cree and Assiniboine; the rival North West Company from Montreal fought the HBC for furs.", "es": "La viruela de 1781–1782 mató a muchos cree y assiniboine; la Compañía del Noroeste de Montreal disputó las pieles a la Compañía de la Bahía."}},
+        {"from": 1821, "life": 30, "govText": {"en": "The two companies merged in 1821; the Métis of Red River, hunting bison and freighting goods, became a nation of their own.", "es": "Las dos compañías se fusionaron en 1821; los métis del río Rojo, cazadores de bisontes y transportistas, se volvieron una nación propia."}}
+      ],
+      "sources": [
+        "Ray, Indians in the Fur Trade (1974)",
+        "Van Kirk, Many Tender Ties: Women in Fur-Trade Society, 1670–1870 (1980)",
+        "Rich, The History of the Hudson's Bay Company, 1670–1870 (1958–1959)"
+      ]
+    },
+    {
+      "id": "new-england",
+      "name": {"en": "Puritan New England", "es": "La Nueva Inglaterra puritana"},
+      "names": ["Massachusetts Bay"],
+      "from": 1620,
+      "to": 1700,
+      "base": {
+        "gov": "colony",
+        "govText": {"en": "Self-governing colonies under English charters: church members elected the governor and assembly, and town meetings ran local affairs.", "es": "Colonias autónomas con cartas inglesas: los miembros de la iglesia elegían al gobernador y la asamblea, y las asambleas de vecinos llevaban los asuntos locales."},
+        "food": "maize",
+        "foodText": {"en": "Maize bread and porridge, beans, pumpkins, salt pork and beef, cod and shellfish, apples and cider; learned from Native farmers.", "es": "Pan y gachas de maíz, frijoles, calabazas, cerdo y res salados, bacalao y mariscos, manzanas y sidra; aprendidos de los agricultores indígenas."},
+        "family": "indo-european",
+        "langs": [{"en": "English", "es": "inglés"}, {"en": "Massachusett", "es": "massachusett"}],
+        "beliefs": {"en": "Strict Puritan faith: long sermons, Bible reading, no Christmas; dissenters were banished and in 1692 'witches' hanged at Salem.", "es": "Fe puritana estricta: largos sermones, lectura de la Biblia, sin Navidad; se desterraba a los disidentes y en 1692 se ahorcó a 'brujas' en Salem."},
+        "women": {"en": "Wives were under their husbands' authority and could not own property in marriage; they ran house, dairy and garden, and most could read.", "es": "Las esposas estaban bajo la autoridad del marido y no podían tener bienes propios; llevaban la casa, la lechería y el huerto, y la mayoría sabía leer."},
+        "daily": {"en": "Families farmed their own land in compact towns around a meeting house, worked from dawn to dusk, and went to church twice on Sundays; schools taught children to read the Bible.", "es": "Las familias cultivaban su propia tierra en pueblos compactos alrededor de la casa de reuniones, trabajaban de sol a sol e iban a la iglesia dos veces cada domingo; las escuelas enseñaban a leer la Biblia."},
+        "life": 40,
+        "adult": 62,
+        "child": 20,
+        "gdp": 1000,
+        "literacy": 50,
+        "height": 172,
+        "unfree": 1,
+        "war": 1,
+        "pop": 30000
+      },
+      "eras": [
+        {"from": 1620},
+        {"from": 1636, "war": 3, "govText": {"en": "Settlers and their Native allies destroyed the Pequot in 1636–1638; in King Philip's War of 1675–1676 thousands died and captives were sold as slaves.", "es": "Los colonos y sus aliados indígenas destruyeron a los pequot en 1636–1638; en la guerra del rey Felipe de 1675–1676 murieron miles y se vendió a los cautivos como esclavos."}},
+        {"from": 1680, "war": 1, "pop": 90000}
+      ],
+      "sources": [
+        "Anderson, New England's Generation (1991)",
+        "Ulrich, Good Wives: Image and Reality in the Lives of Women in Northern New England, 1650–1750 (1982)",
+        "Haines and Steckel (eds.), A Population History of North America (2000)",
+        "Maddison Project Database 2023 (Bolt and van Zanden)"
+      ]
+    },
+    {
+      "id": "southern-colonies",
+      "name": {"en": "Virginia and Carolina", "es": "Virginia y Carolina"},
+      "names": ["Virginia", "South Carolina"],
+      "from": 1607,
+      "to": 1715,
+      "base": {
+        "gov": "colony",
+        "govText": {"en": "English governors with assemblies of landowners, the first in America from 1619; big planters ran the colony.", "es": "Gobernadores ingleses con asambleas de terratenientes, la primera de América desde 1619; los grandes hacendados dominaban la colonia."},
+        "food": "maize",
+        "foodText": {"en": "Maize hominy and bread, pork, beans, game and fish; rice in Carolina. The enslaved got maize meal and little else.", "es": "Maíz cocido y pan de maíz, cerdo, frijoles, caza y pescado; arroz en Carolina. Los esclavizados recibían harina de maíz y poco más."},
+        "family": "indo-european",
+        "langs": [{"en": "English", "es": "inglés"}, {"en": "Gullah", "es": "gullah"}, {"en": "Powhatan", "es": "powhatan"}],
+        "beliefs": {"en": "The Church of England, with few parishes and clergy; enslaved Africans kept their own beliefs.", "es": "La Iglesia de Inglaterra, con pocas parroquias y clérigos; los africanos esclavizados conservaron sus creencias."},
+        "women": {"en": "Women were scarce at first and widows remarried quickly, often gaining land; servant women were bound for years and enslaved women for life.", "es": "Al principio había pocas mujeres y las viudas se volvían a casar pronto, a menudo con tierras; las sirvientas estaban atadas por años y las esclavas de por vida."},
+        "daily": {"en": "Tobacco from dawn to dusk on scattered farms along the rivers; servants and later enslaved Africans did most of the work. Malaria and typhoid killed many newcomers in their first year.", "es": "Tabaco de sol a sol en granjas dispersas junto a los ríos; sirvientes y luego africanos esclavizados hacían casi todo el trabajo. La malaria y el tifus mataban a muchos recién llegados en su primer año."},
+        "life": 28,
+        "adult": 45,
+        "child": 40,
+        "gdp": 1000,
+        "literacy": 30,
+        "height": 171,
+        "unfree": 30,
+        "war": 2,
+        "pop": 50000
+      },
+      "eras": [
+        {"from": 1607, "life": 20, "unfree": 40, "war": 3, "pop": 5000, "govText": {"en": "The Virginia Company founded Jamestown in 1607; most early settlers died; wars with the Powhatan in 1622 and 1644 took Native land.", "es": "La Compañía de Virginia fundó Jamestown en 1607; la mayoría de los primeros colonos murió; las guerras con los powhatan de 1622 y 1644 les quitaron la tierra."}},
+        {"from": 1650, "unfree": 35, "pop": 30000, "govText": {"en": "A royal colony from 1624; most workers were English indentured servants, bound for four to seven years in return for the passage.", "es": "Colonia real desde 1624; casi todos los trabajadores eran sirvientes ingleses contratados por cuatro a siete años a cambio del pasaje."}},
+        {"from": 1676, "unfree": 40, "gdp": 1200, "war": 2, "pop": 70000, "govText": {"en": "After Bacon's Rebellion in 1676, planters turned to enslaved Africans; Carolina, founded in 1670, traded Native captives and grew rice with slave labour.", "es": "Tras la rebelión de Bacon en 1676, los hacendados recurrieron a africanos esclavizados; Carolina, fundada en 1670, traficaba cautivos indígenas y cultivaba arroz con esclavos."}}
+      ],
+      "sources": [
+        "Morgan, American Slavery, American Freedom: The Ordeal of Colonial Virginia (1975)",
+        "Wood, Black Majority: Negroes in Colonial South Carolina (1974)",
+        "Haines and Steckel (eds.), A Population History of North America (2000)",
+        "Maddison Project Database 2023 (Bolt and van Zanden)"
+      ]
+    },
+    {
+      "id": "new-netherland",
+      "name": {"en": "New Netherland and early New York", "es": "Nuevos Países Bajos y el primer Nueva York"},
+      "names": ["New Amsterdam"],
+      "from": 1624,
+      "to": 1700,
+      "base": {
+        "gov": "colony",
+        "govText": {"en": "The Dutch West India Company ruled through a director-general, like Peter Stuyvesant, with a small council of burghers.", "es": "La Compañía Neerlandesa de las Indias Occidentales gobernaba mediante un director general, como Peter Stuyvesant, con un pequeño consejo de vecinos."},
+        "food": "wheat",
+        "foodText": {"en": "Wheat bread, beer, cabbage, maize porridge (sapaen), pork, fish and oysters, cheese and butter.", "es": "Pan de trigo, cerveza, col, gachas de maíz (sapaen), cerdo, pescado y ostras, queso y mantequilla."},
+        "family": "indo-european",
+        "langs": [{"en": "Dutch", "es": "neerlandés"}, {"en": "English", "es": "inglés"}, {"en": "Munsee", "es": "munsee"}, {"en": "Mohawk", "es": "mohawk"}],
+        "beliefs": {"en": "The Dutch Reformed church, but Lutherans, Quakers and Jews won toleration; some 18 languages were heard in the town.", "es": "La iglesia reformada neerlandesa, pero se toleró, tras una lucha, a luteranos, cuáqueros y judíos; en la ciudad se oían unas 18 lenguas."},
+        "women": {"en": "Under Dutch law married women could own property, sign contracts and go to court; many ran trading businesses.", "es": "Con la ley neerlandesa las casadas podían tener bienes, firmar contratos e ir a juicio; muchas llevaban negocios de comercio."},
+        "daily": {"en": "A small walled port town of brick houses and canals, trading furs from the Hudson valley; farmers worked bouweries outside, and enslaved Africans built the wall.", "es": "Un pequeño puerto amurallado de casas de ladrillo y canales, que comerciaba pieles del valle del Hudson; los campesinos trabajaban granjas afuera y esclavos africanos levantaron la muralla."},
+        "life": 32,
+        "adult": 55,
+        "child": 35,
+        "gdp": 1300,
+        "literacy": 40,
+        "height": 170,
+        "unfree": 15,
+        "war": 2,
+        "pop": 9000
+      },
+      "eras": [
+        {"from": 1624},
+        {"from": 1664, "war": 1, "govText": {"en": "England seized the colony in 1664 and renamed it New York, keeping the Dutch settlers, their customs and their slaves.", "es": "Inglaterra tomó la colonia en 1664 y la llamó Nueva York, conservando a los colonos holandeses, sus costumbres y sus esclavos."}, "pop": 20000}
+      ],
+      "sources": [
+        "Jacobs, New Netherland: A Dutch Colony in Seventeenth-Century America (2005)",
+        "Shorto, The Island at the Center of the World (2004)",
+        "Haines and Steckel (eds.), A Population History of North America (2000)"
+      ]
+    },
+    {
+      "id": "british-american-colonies",
+      "name": {"en": "The British American colonies", "es": "Las colonias británicas de América"},
+      "names": ["British American colonies"],
+      "from": 1700,
+      "to": 1776,
+      "base": {
+        "gov": "colony",
+        "govText": {"en": "Thirteen colonies, each with a royal or proprietary governor and an elected assembly of property-owning men, under Parliament and king.", "es": "Trece colonias, cada una con un gobernador real o de propietarios y una asamblea elegida por varones propietarios, bajo el Parlamento y el rey."},
+        "food": "maize",
+        "foodText": {"en": "Plenty for free people: maize and wheat bread, pork, beef, milk, fish, apples and cider, tea and rum; the enslaved got maize meal and pork fat.", "es": "Abundancia para los libres: pan de maíz y trigo, cerdo, res, leche, pescado, manzanas y sidra, té y ron; los esclavizados recibían harina de maíz y grasa."},
+        "family": "indo-european",
+        "langs": [{"en": "English", "es": "inglés"}, {"en": "German", "es": "alemán"}, {"en": "Dutch", "es": "neerlandés"}, {"en": "Gullah", "es": "gullah"}],
+        "beliefs": {"en": "Many Protestant churches, Puritan, Anglican, Quaker, Presbyterian; the Great Awakening of the 1740s brought fiery preaching.", "es": "Muchas iglesias protestantes, puritana, anglicana, cuáquera, presbiteriana; el Gran Despertar de la década de 1740 trajo predicaciones fervorosas."},
+        "women": {"en": "Married women's property belonged to their husbands; women spun, wove, cooked and ran farms; few girls went beyond basic schooling.", "es": "Los bienes de las casadas pertenecían al marido; las mujeres hilaban, tejían, cocinaban y llevaban granjas; pocas niñas iban más allá de la escuela básica."},
+        "daily": {"en": "Most free families owned their farms and ate better and grew taller than in Europe; in the south one in three people was enslaved, working tobacco and rice from dawn to dusk.", "es": "Casi todas las familias libres eran dueñas de su granja y comían mejor y eran más altas que en Europa; en el sur una de cada tres personas era esclava y trabajaba tabaco y arroz de sol a sol."},
+        "life": 37,
+        "adult": 60,
+        "child": 25,
+        "gdp": 1800,
+        "literacy": 50,
+        "height": 172,
+        "unfree": 20,
+        "war": 1,
+        "pop": 1000000
+      },
+      "eras": [
+        {"from": 1700, "gdp": 1700, "pop": 250000},
+        {"from": 1754, "war": 2, "gdp": 2200, "pop": 1500000, "govText": {"en": "After the French and Indian War of 1754–1763 Britain taxed the colonies to pay for it; protests grew into revolution in 1775.", "es": "Tras la guerra franco-india de 1754–1763 Gran Bretaña cobró impuestos a las colonias para pagarla; las protestas se volvieron revolución en 1775."}}
+      ],
+      "sources": [
+        "Taylor, American Colonies (2001)",
+        "Haines and Steckel (eds.), A Population History of North America (2000)",
+        "Maddison Project Database 2023 (Bolt and van Zanden)",
+        "Steckel, 'Nutritional Status in the Colonial American Economy', William and Mary Quarterly 56 (1999)"
+      ]
+    },
+    {
+      "id": "caribbean-colonies",
+      "name": {"en": "The sugar islands of the Caribbean", "es": "Las islas azucareras del Caribe"},
+      "names": ["Jamaica (UK)", "Barbados (UK)", "Barbados", "Saint Kitts and Nevis (UK)", "Saint Kitts and Nevis", "Virgin Islands (UK)", "Virgin Islands (Danemark)", "United States Virgin Islands", "Guadeloupe", "Martinique", "Dominica", "Saint Lucia", "Saint Vincent and the Grenadines", "Grenada", "Antigua and Barbuda", "Montserrat", "Anguilla", "Saint Martin", "Saint Barthelemy", "Trinidad", "Netherlands Antilles", "Bahamas", "Turks and Caicos Islands"],
+      "from": 1625,
+      "to": 2026,
+      "base": {
+        "gov": "colony",
+        "govText": {"en": "British, French, Dutch and Danish governors ruled the islands with councils and assemblies of white planters; nine people in ten were enslaved.", "es": "Gobernadores británicos, franceses, neerlandeses y daneses mandaban en las islas con consejos y asambleas de hacendados blancos; nueve de cada diez personas eran esclavas."},
+        "food": "roots",
+        "foodText": {"en": "Yams, cassava, plantains and saltfish for the enslaved, grown on their own plots on Sundays; imported flour, meat and wine for planters.", "es": "Ñames, yuca, plátanos y bacalao para los esclavizados, cultivados en sus parcelas los domingos; harina, carne y vino importados para los hacendados."},
+        "family": "indo-european",
+        "langs": [{"en": "English-based creoles", "es": "criollos de base inglesa"}, {"en": "French-based creoles", "es": "criollos de base francesa"}, {"en": "Papiamento", "es": "papiamento"}, {"en": "English", "es": "inglés"}, {"en": "French", "es": "francés"}],
+        "beliefs": {"en": "Planters' Anglican and Catholic churches; the enslaved kept African beliefs and obeah, later joining Baptist and Methodist chapels.", "es": "Iglesias anglicana y católica de los hacendados; los esclavizados conservaron creencias africanas y el obeah, y luego fueron a capillas bautistas y metodistas."},
+        "women": {"en": "Enslaved women did the hardest field work in the cane gangs and were often abused; few children survived. Women ran the island markets on Sundays.", "es": "Las esclavizadas hacían el trabajo más duro en las cuadrillas de caña y a menudo sufrían abusos; pocos niños sobrevivían. Las mujeres dirigían los mercados del domingo."},
+        "daily": {"en": "Field gangs dug cane holes and cut cane under the whip; in harvest the mills and boiling houses ran day and night. So many died that the islands needed ever more captives from Africa.", "es": "Las cuadrillas cavaban hoyos y cortaban caña bajo el látigo; en la zafra los trapiches y las calderas trabajaban día y noche. Morían tantos que las islas necesitaban siempre más cautivos de África."},
+        "life": 22,
+        "adult": 42,
+        "child": 55,
+        "gdp": 1500,
+        "literacy": 3,
+        "height": 164,
+        "unfree": 85,
+        "war": 1
+      },
+      "eras": [
+        {"from": 1625, "unfree": 30, "life": 25, "gdp": 1100, "war": 2, "govText": {"en": "English and French settlers took small islands from 1624; they grew tobacco with indentured servants and fought the Kalinago for the land.", "es": "Colonos ingleses y franceses tomaron islas pequeñas desde 1624; cultivaban tabaco con sirvientes contratados y luchaban con los kalinagos por la tierra."}},
+        {"from": 1650, "unfree": 70, "gdp": 1300, "govText": {"en": "The sugar revolution: Barbados planters, then Jamaica (taken from Spain in 1655) and the French islands, bought enslaved Africans by the thousand.", "es": "La revolución del azúcar: los hacendados de Barbados, luego Jamaica (tomada a España en 1655) y las islas francesas, compraban africanos esclavizados por miles."}},
+        {"from": 1715},
+        {"from": 1791, "war": 2, "govText": {"en": "The Haitian Revolution and the wars of the French Revolution shook the islands; Britain banned the slave trade in 1807.", "es": "La Revolución haitiana y las guerras de la Revolución francesa sacudieron las islas; Gran Bretaña prohibió la trata en 1807."}},
+        {"from": 1834, "unfree": 10, "life": 30, "literacy": 10, "gdp": 1200, "war": 0, "govText": {"en": "Slavery ended in the British islands in 1834–1838, the French and Danish in 1848 and the Dutch in 1863; planters brought indentured workers from India.", "es": "La esclavitud terminó en las islas británicas en 1834–1838, en las francesas y danesas en 1848 y en las neerlandesas en 1863; se trajeron trabajadores de la India."}, "daily": {"en": "Freed people left the estates when they could, founding free villages and farming their own plots; others stayed for low wages. Sugar prices fell and many islands grew poor.", "es": "Los libertos dejaron las haciendas cuando pudieron, fundando pueblos libres y cultivando sus parcelas; otros se quedaron por bajos salarios. El azúcar bajó y muchas islas se empobrecieron."}},
+        {"from": 1880, "unfree": 0, "life": 35, "literacy": 40, "gdp": 1500, "height": 167, "govText": {"en": "Crown colonies ruled by governors with appointed councils; in 1917 the US bought the Danish islands. Many men left to build the Panama Canal.", "es": "Colonias de la Corona con gobernadores y consejos nombrados; en 1917 EE. UU. compró las islas danesas. Muchos hombres partieron a construir el canal de Panamá."}},
+        {"from": 1946, "gov": "democracy", "life": 55, "gdp": 3000, "literacy": 80, "height": 170, "food": "mixed", "govText": {"en": "Labour riots in 1937–1938 led to unions and votes for all adults; the French islands became departments of France in 1946.", "es": "Los motines obreros de 1937–1938 trajeron sindicatos y voto para todos los adultos; las islas francesas fueron departamentos de Francia en 1946."}, "foodText": {"en": "Rice and peas, saltfish, plantains, breadfruit, chicken and imported flour; sugar cane still covered much of the land.", "es": "Arroz con frijoles, bacalao, plátanos, fruta de pan, pollo y harina importada; la caña aún cubría gran parte de la tierra."}},
+        {"from": 1962, "gov": "democracy", "life": 68, "gdp": 7000, "literacy": 90, "height": 173, "food": "mixed", "govText": {"en": "Jamaica and Trinidad became independent in 1962, Barbados in 1966 and most others by 1983; some islands chose to stay with Britain, France or the Netherlands.", "es": "Jamaica y Trinidad se independizaron en 1962, Barbados en 1966 y casi todas las demás hasta 1983; algunas islas prefirieron seguir con Gran Bretaña, Francia o los Países Bajos."}, "daily": {"en": "Tourism, banking and oil in Trinidad replaced sugar; many islanders moved to Britain, France, the US and Canada and sent money home.", "es": "El turismo, la banca y el petróleo de Trinidad reemplazaron al azúcar; muchos isleños emigraron a Gran Bretaña, Francia, EE. UU. y Canadá y enviaban dinero a casa."}},
+        {"from": 2000, "life": 75, "gdp": 14000, "literacy": 95}
+      ],
+      "sources": [
+        "Dunn, Sugar and Slaves: The Rise of the Planter Class in the English West Indies, 1624–1713 (1972)",
+        "Higman, A Concise History of the Caribbean (2011)",
+        "Eltis and Richardson, Atlas of the Transatlantic Slave Trade (2010)",
+        "Higman, Slave Populations of the British Caribbean, 1807–1834 (1984)"
+      ]
+    },
+    {
+      "id": "haiti",
+      "name": {"en": "Saint-Domingue and Haiti", "es": "Saint-Domingue y Haití"},
+      "names": ["Haiti"],
+      "from": 1697,
+      "to": 2026,
+      "base": {
+        "gov": "colony",
+        "govText": {"en": "French Saint-Domingue: a governor and intendant ruled for the king, but rich sugar and coffee planters had the real power over half a million enslaved people.", "es": "Saint-Domingue francés: un gobernador y un intendente mandaban por el rey, pero el poder real era de los ricos hacendados sobre medio millón de esclavizados."},
+        "food": "roots",
+        "foodText": {"en": "Yams, plantains, cassava, maize and beans from slaves' own plots, salt fish and cod; wine and wheat for planters.", "es": "Ñames, plátanos, yuca, maíz y frijoles de las parcelas de los esclavos, bacalao; vino y trigo para los hacendados."},
+        "family": "indo-european",
+        "langs": [{"en": "Haitian Creole", "es": "criollo haitiano"}, {"en": "French", "es": "francés"}, {"en": "Fon and Kikongo", "es": "fon y kikongo"}],
+        "beliefs": {"en": "Official Catholicism, while the enslaved built Vodou from West and Central African faiths and the saints.", "es": "Catolicismo oficial, mientras los esclavizados formaron el vudú a partir de religiones de África occidental y central y los santos."},
+        "women": {"en": "Enslaved women worked the cane gangs and suffered abuse; free women of colour owned property and even plantations.", "es": "Las esclavizadas trabajaban en las cuadrillas de caña y sufrían abusos; mujeres libres de color tenían bienes y hasta plantaciones."},
+        "daily": {"en": "The richest colony in the world for its owners: hundreds of sugar mills and coffee farms, worked by people who died faster than they were born and were replaced by 30,000 new captives a year.", "es": "La colonia más rica del mundo para sus dueños: cientos de ingenios y cafetales, trabajados por gente que moría más rápido de lo que nacía y era reemplazada por 30.000 nuevos cautivos al año."},
+        "life": 22,
+        "adult": 42,
+        "child": 55,
+        "gdp": 1500,
+        "literacy": 3,
+        "height": 164,
+        "unfree": 85,
+        "war": 1,
+        "pop": 500000
+      },
+      "eras": [
+        {"from": 1697, "unfree": 60, "gdp": 1000, "pop": 20000, "govText": {"en": "Spain gave France the western third of Hispaniola in 1697; buccaneers turned planters and began buying enslaved Africans for sugar.", "es": "España cedió a Francia el tercio occidental de La Española en 1697; los bucaneros se volvieron hacendados y empezaron a comprar africanos esclavizados para el azúcar."}},
+        {"from": 1740, "pop": 250000},
+        {"from": 1791, "war": 3, "unfree": 0, "life": 20, "gdp": 1000, "govText": {"en": "The enslaved rose in 1791; under Toussaint Louverture and Dessalines they beat French, Spanish and British armies, and Haiti became free in 1804.", "es": "Los esclavizados se alzaron en 1791; con Toussaint Louverture y Dessalines vencieron a ejércitos franceses, españoles y británicos, y Haití se independizó en 1804."}},
+        {"from": 1804, "gov": "dictatorship", "war": 1, "unfree": 0, "life": 30, "gdp": 900, "literacy": 3, "pop": 400000, "govText": {"en": "The first free Black republic, ruled by generals and presidents for life; France forced Haiti to pay a huge debt from 1825 for recognition.", "es": "La primera república negra libre, gobernada por generales y presidentes vitalicios; Francia obligó a Haití desde 1825 a pagar una enorme deuda por su reconocimiento."}, "daily": {"en": "Most families farmed their own small plots in the hills, growing food and coffee, refusing plantation work; Vodou and Creole were the life of the countryside.", "es": "Casi todas las familias cultivaban sus parcelas en los cerros, con alimentos y café, y rechazaban el trabajo de plantación; el vudú y el criollo eran la vida del campo."}},
+        {"from": 1915, "gov": "colony", "war": 2, "life": 30, "literacy": 10, "govText": {"en": "The United States occupied Haiti from 1915 to 1934, controlling its customs and forcing peasants to build roads.", "es": "Estados Unidos ocupó Haití de 1915 a 1934, controlando sus aduanas y obligando a los campesinos a construir caminos."}},
+        {"from": 1957, "gov": "dictatorship", "war": 1, "life": 42, "literacy": 20, "gdp": 1300, "govText": {"en": "François 'Papa Doc' Duvalier and his son ruled by terror from 1957 to 1986, with the Tonton Macoute militia.", "es": "François 'Papa Doc' Duvalier y su hijo gobernaron con terror de 1957 a 1986, con la milicia de los tonton macoutes."}},
+        {"from": 1990, "gov": "republic", "war": 2, "life": 55, "literacy": 50, "gdp": 1700, "height": 170, "govText": {"en": "Elected governments, coups, foreign missions and armed gangs; the 2010 earthquake killed perhaps 200,000. Most people live on very little.", "es": "Gobiernos elegidos, golpes de Estado, misiones extranjeras y pandillas armadas; el terremoto de 2010 mató quizá a 200.000 personas. La mayoría vive con muy poco."}, "food": "mixed"}
+      ],
+      "sources": [
+        "Dubois, Avengers of the New World: The Story of the Haitian Revolution (2004)",
+        "Dubois, Haiti: The Aftershocks of History (2012)",
+        "Geggus, Haitian Revolutionary Studies (2002)",
+        "Eltis and Richardson, Atlas of the Transatlantic Slave Trade (2010)"
+      ]
+    },
+    {
+      "id": "belize",
+      "name": {"en": "Belize, from logwood camps to nation", "es": "Belice, de campamentos madereros a nación"},
+      "names": ["Belize"],
+      "from": 1638,
+      "to": 2026,
+      "base": {
+        "gov": "colony",
+        "govText": {"en": "British woodcutters, the Baymen, ruled themselves by public meetings on Spanish-claimed land; Britain sent a superintendent from 1786.", "es": "Leñadores británicos, los baymen, se gobernaban en asambleas públicas en tierra reclamada por España; Gran Bretaña envió un superintendente desde 1786."},
+        "food": "mixed",
+        "foodText": {"en": "Salt pork, flour, rice and beans, plantains, fish, turtle and game; Maya villagers in the west lived on maize.", "es": "Cerdo salado, harina, arroz y frijoles, plátanos, pescado, tortuga y caza; las aldeas mayas del oeste vivían del maíz."},
+        "family": "indo-european",
+        "langs": [{"en": "Belizean Creole", "es": "criollo beliceño"}, {"en": "English", "es": "inglés"}, {"en": "Spanish", "es": "español"}, {"en": "Maya", "es": "maya"}, {"en": "Garifuna", "es": "garífuna"}],
+        "beliefs": {"en": "Anglican, Methodist and Catholic churches; Garifuna ancestor rites (dügü); Maya rites in the villages.", "es": "Iglesias anglicana, metodista y católica; ritos garífunas a los ancestros (dügü); ritos mayas en las aldeas."},
+        "women": {"en": "Enslaved and free women worked in the settlement, cooked and traded, while men went upriver to the timber camps for months.", "es": "Mujeres esclavizadas y libres trabajaban en el poblado, cocinaban y comerciaban, mientras los hombres pasaban meses en los campamentos madereros río arriba."},
+        "daily": {"en": "Gangs of enslaved men cut logwood and then mahogany in the forest camps, floating logs down the rivers; Belize Town was a few streets of wooden houses on stilts.", "es": "Cuadrillas de esclavizados cortaban palo de tinte y luego caoba en los campamentos, bajando los troncos por los ríos; la ciudad de Belice eran unas calles de casas de madera sobre pilotes."},
+        "life": 30,
+        "adult": 50,
+        "child": 40,
+        "gdp": 1200,
+        "literacy": 5,
+        "height": 166,
+        "unfree": 60,
+        "war": 1,
+        "pop": 3000
+      },
+      "eras": [
+        {"from": 1638, "unfree": 20, "pop": 500},
+        {"from": 1720, "unfree": 70, "pop": 3000},
+        {"from": 1838, "unfree": 0, "life": 35, "literacy": 20, "govText": {"en": "Slavery ended in 1838; Britain made it the colony of British Honduras in 1862; mahogany and chicle firms owned most of the land.", "es": "La esclavitud terminó en 1838; Gran Bretaña la hizo colonia de Honduras Británica en 1862; empresas de caoba y chicle poseían casi toda la tierra."}},
+        {"from": 1964, "gov": "democracy", "life": 65, "gdp": 4000, "literacy": 75, "height": 170, "pop": 110000, "govText": {"en": "Self-government from 1964 and independence in 1981 as Belize, a parliamentary democracy; Guatemala's claim kept British troops there until 1994.", "es": "Autogobierno desde 1964 e independencia en 1981 como Belice, democracia parlamentaria; el reclamo de Guatemala mantuvo tropas británicas hasta 1994."}},
+        {"from": 2000, "life": 72, "gdp": 8000, "literacy": 80, "pop": 250000}
+      ],
+      "sources": [
+        "Bolland, The Formation of a Colonial Society: Belize, from Conquest to Crown Colony (1977)",
+        "Shoman, A History of Belize in 13 Chapters (2nd ed. 2011)"
+      ]
+    },
+    {
+      "id": "mosquito-coast",
+      "name": {"en": "The Miskito kingdom", "es": "El reino misquito"},
+      "names": ["Mosquito Coast"],
+      "from": 1630,
+      "to": 1894,
+      "base": {
+        "gov": "kingdom",
+        "govText": {"en": "Miskito kings, crowned with British help, with generals and governors; allied with Britain, they raided Spanish towns and Native neighbours.", "es": "Reyes misquitos, coronados con ayuda británica, con generales y gobernadores; aliados de Gran Bretaña, asaltaban pueblos españoles y vecinos indígenas."},
+        "food": "fish",
+        "foodText": {"en": "Green turtle, fish and manatee, cassava, plantains and bananas, with game from the forests and savannas.", "es": "Tortuga verde, pescado y manatí, yuca, plátanos y bananos, con caza de los bosques y sabanas."},
+        "family": "other",
+        "langs": [{"en": "Miskito", "es": "misquito"}, {"en": "Creole English", "es": "inglés criollo"}, {"en": "Sumu", "es": "sumo"}],
+        "beliefs": {"en": "Spirits of the forest and sea and shamans (sukias); Moravian missionaries converted many after 1849.", "es": "Espíritus del bosque y el mar y chamanes (sukias); misioneros moravos convirtieron a muchos después de 1849."},
+        "women": {"en": "Women farmed cassava and plantains and cooked, while men went turtling and raiding; captive women from raids were kept or sold.", "es": "Las mujeres cultivaban yuca y plátanos y cocinaban, mientras los hombres cazaban tortugas y asaltaban; las cautivas eran retenidas o vendidas."},
+        "daily": {"en": "Villages of thatched houses on the coast and lagoons; men hunted turtles at sea for weeks and traded turtle shell and captives to the British for guns and cloth.", "es": "Aldeas de casas de palma en la costa y las lagunas; los hombres cazaban tortugas en el mar por semanas y cambiaban carey y cautivos a los británicos por armas y telas."},
+        "life": 30,
+        "adult": 50,
+        "child": 40,
+        "gdp": 700,
+        "literacy": 2,
+        "height": 165,
+        "unfree": 5,
+        "war": 2,
+        "pop": 10000
+      },
+      "eras": [
+        {"from": 1630},
+        {"from": 1860, "war": 0, "govText": {"en": "Britain handed the coast to Nicaragua in 1860, which left it a Miskito reserve with its own chiefs until annexing it in 1894.", "es": "Gran Bretaña entregó la costa a Nicaragua en 1860, que la dejó como reserva misquita con sus jefes hasta anexarla en 1894."}}
+      ],
+      "sources": [
+        "Offen, 'The Sambo and Tawira Miskitu', Hispanic American Historical Review 82 (2002)",
+        "Helms, Asang: Adaptations to Culture Contact in a Miskito Community (1971)"
       ]
     }
   ]
