@@ -9411,7 +9411,8 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
 // left them empty), and the political map draws today's borders faintly over the old map ("Today’s borders" in its
 // legend; "Only the old map" takes them away). In 1815 the Time machine names today's cities that already existed
 // (New York, Montreal, York for Toronto) in their own colour; a tap on New York gives its people then, from the
-// censuses, who ruled it and its urban area today; the search finds it as New Amsterdam. Life in the past in 1500:
+// censuses, who ruled it and its urban area today; the search finds it as New Amsterdam; the Cape is Cape Colony, not
+// "Dutch East Indies". Life in the past in 1500:
 // where you would want to live, with the best three places; a tap on a place says whether you would want to live
 // there, out of 100, and compares it with home today; its life expectancy view; today, where life is best.
 {
@@ -9438,6 +9439,9 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await wait(1500);
   const named = await F(() => window.atlas.then.cityDots.filter((d) => d.c.m).map((d) => { const c = d.c, n = (c.names ?? []).find((x) => x[0] <= 1815 && 1815 <= x[1]); return n ? n[2] : c.n[0]; }));
   check(named.includes('New York City') && named.includes('Montreal') && named.includes('York') && !named.includes('Toronto'), `in 1815 the Time machine names today's cities: ${named.slice(0, 12).join(', ')}…`);
+  // The Cape is British in 1815, not a second "Dutch East Indies" (the source map's label).
+  const cape = await F(() => window.atlas.then.polityAt(24, -32.5));
+  check(/Cape Colony/.test(cape ?? ''), `1815: the Cape is held by ${cape}`);
   await F(() => window.atlas.app.renderer.view.flyTo({ lon: -74, lat: 40.72, zoom: 8 }, 10));
   await wait(1500);
   await tapAt(-73.996, 40.722);

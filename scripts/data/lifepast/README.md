@@ -7,15 +7,15 @@ can be compared with home today, and the map can say where you would have wanted
 - **Hand-written profiles** (`past/*.json`, one file per world region) cover the past up to about 1900. They are
   matched to the polities of the border maps (`public/data/history/`).
 - **Numbers from 1800 on** come from Gapminder: life expectancy, income and children's deaths, by today's countries
-  (`.cache/life/` holds the downloads). For a polity of a map from 1800 or later, its numbers are those of today's
+  (`.cache/lifepast/` holds the downloads). For a polity of a map from 1800 or later, its numbers are those of today's
   countries under it, weighted by their people. A profile's numbers for those years are used only where Gapminder
   has nothing.
 
 ```sh
-node scripts/data/life/build-life.mjs --check                 # check the profiles (also run by npm run check:data)
-node scripts/data/life/build-life.mjs --coverage europe       # how much of each map the profiles cover; what is left
-NODE_USE_ENV_PROXY=1 node scripts/data/life/fetch-life.mjs    # download Gapminder and OWID (once)
-node scripts/data/life/build-life.mjs                          # write public/data/lifepast/past.json and countries.json
+node scripts/data/lifepast/build-lifepast.mjs --check                 # check the profiles (also run by npm run check:data)
+node scripts/data/lifepast/build-lifepast.mjs --coverage europe       # how much of each map the profiles cover; what is left
+NODE_USE_ENV_PROXY=1 node scripts/data/lifepast/fetch-lifepast.mjs    # download Gapminder and OWID (once)
+node scripts/data/lifepast/build-lifepast.mjs                          # write public/data/lifepast/past.json and countries.json
 ```
 
 ## A profile
@@ -47,7 +47,7 @@ node scripts/data/life/build-life.mjs                          # write public/da
 | --- | --- |
 | `id` | Unique, lowercase-with-dashes. |
 | `name` | The profile's own name, English and Spanish (`es` may be omitted only when it is the same word). |
-| `names` | Polity names exactly as the border maps write them (the lists in `.cache/life/ents-<region>.json`). A polity with this name on a map whose year is within `from`–`to` takes this profile. A name may belong to several profiles only for years that do not overlap. |
+| `names` | Polity names exactly as the border maps write them (the lists in `.cache/lifepast/ents-<region>.json`). A polity with this name on a map whose year is within `from`–`to` takes this profile. A name may belong to several profiles only for years that do not overlap. |
 | `areas` | Optional boxes `[west, south, east, north]` in degrees: any polity of a map within `from`–`to` that no profile names, whose label point is in a box, takes this profile. They are for the many small territories (the 1,100 Native nations of the 1492 map) and for land a map leaves unnamed. The smallest matching box wins. |
 | `from`, `to` | The years (of the maps) the profile is for. BC years are negative. `to` may be 2026 for a polity still on today's map. |
 | `base` | The values for all eras. |
@@ -64,7 +64,7 @@ years before 1800):
 | `life` | Life expectancy at birth, in years (most of the difference with today is babies and children dying). | 15–85 |
 | `adult` | The age someone who reached 15 would typically live to. | 35–85 |
 | `child` | Children dying before age 5, in %. | 1–75 |
-| `gdp` | Income per person per year in **Maddison Project 2011 dollars** (international dollars, prices adjusted). Bare survival is about 600–700. Align with the Maddison Project where it has a value (`.cache/life/maddison-before-1820.csv`: Italy in AD 1 1,407, Egypt 1,116, Greece 1,275, China in 1000 1,225, England in 1300 1,159, the Netherlands in 1600 4,270). The build turns it into Gapminder's 2017 dollars (×1.34). | 400–70,000 |
+| `gdp` | Income per person per year in **Maddison Project 2011 dollars** (international dollars, prices adjusted). Bare survival is about 600–700. Align with the Maddison Project where it has a value (`.cache/lifepast/maddison-before-1820.csv`: Italy in AD 1 1,407, Egypt 1,116, Greece 1,275, China in 1000 1,225, England in 1300 1,159, the Netherlands in 1600 4,270). The build turns it into Gapminder's 2017 dollars (×1.34). | 400–70,000 |
 | `literacy` | Adults who could read, in %. | 0–100 |
 | `height` | Average height of men, in cm (skeletons, conscripts). | 145–185 |
 | `unfree` | People enslaved or bound as serfs, in %. | 0–90 |
@@ -105,6 +105,6 @@ The governments:
 - Write in plain words for anyone, in British English and Latin American Spanish. No brackets in names.
 - A profile is one way of life over time, not one ruler: "Ancient Egypt" covers the pharaohs from 3000 to 30 BC in
   several eras; "Roman Egypt" may be a separate profile or an era of the Roman profile.
-- Cover the big polities first: the lists in `.cache/life/ents-<region>.json` are sorted by area times maps, and
+- Cover the big polities first: the lists in `.cache/lifepast/ents-<region>.json` are sorted by area times maps, and
   `--coverage <region>` shows what is left.
 - Give each map year its true values: the map of 500 BC should show the Persia of Darius, not of Cyrus.

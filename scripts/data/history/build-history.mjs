@@ -162,6 +162,9 @@ const NAME_FIXES = [
   // New Zealand carries the name of the Central Asian Kelteminar culture (which is also drawn in
   // Central Asia as "Kelteminar culture"); it is unnamed in the neighbouring snapshots.
   { files: ['world_bc5000'], from: 'Kelteminar', at: [172.5, -41.5], to: null },
+  // The Cape carries a second "Dutch East Indies" in 1815 (the old Dutch colony's borders, beside "Cape Colony"); it
+  // was British from 1806 and ceded in 1814 (v0.69.0).
+  { files: ['world_1815'], from: 'Dutch East Indies', at: [24, -32.5], to: 'Cape Colony' },
 ];
 // Polygon parts filed under the wrong entity: the part containing `at` moves to entity `to`.
 const PART_FIXES = [

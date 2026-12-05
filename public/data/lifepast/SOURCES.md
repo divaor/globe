@@ -1,8 +1,8 @@
 # Life in the past: sources
 
 The data of the **Life in the past** filter (v0.69.0): how people lived in each place of the Time machine's border
-maps, to compare with home today. Built by `scripts/data/life/build-life.mjs` (the format of the hand-written profiles
-is in `scripts/data/life/README.md`).
+maps, to compare with home today. Built by `scripts/data/lifepast/build-lifepast.mjs` (the format of the hand-written profiles
+is in `scripts/data/lifepast/README.md`).
 
 | File | What | Source |
 |---|---|---|
@@ -14,7 +14,7 @@ is in `scripts/data/life/README.md`).
 - **What:** life expectancy at birth (`lex`), GDP per person in 2017 international dollars (`gdp_pcap`) and
   children dying before age 5 (`child_mortality_0_5_year_olds_dying_per_1000_born`), by country and year, from
   Gapminder's Fast Track datasets.
-- **URL:** https://github.com/open-numbers/ddf--gapminder--fasttrack (downloaded by `fetch-life.mjs`).
+- **URL:** https://github.com/open-numbers/ddf--gapminder--fasttrack (downloaded by `fetch-lifepast.mjs`).
 - **Licence:** CC BY 4.0. Attribution: "Free data from Gapminder.org".
 - **What we did:** kept 1800 to 2025 every 5 years, by the app's country ids. Past values written by hand in Maddison
   Project 2011 dollars are turned into Gapminder's 2017 dollars by ×1.34, the median ratio of the two for 509

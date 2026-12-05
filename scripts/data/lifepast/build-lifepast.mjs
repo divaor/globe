@@ -1,10 +1,10 @@
-// Life in the past (v0.69.0): checks the hand-written profiles (scripts/data/life/past/*.json, README.md) and writes
+// Life in the past (v0.69.0): checks the hand-written profiles (scripts/data/lifepast/past/*.json, README.md) and writes
 // public/data/lifepast/past.json (the profiles) and public/data/lifepast/countries.json (Gapminder's and OWID's numbers by
 // today's countries from 1800, and which of today's countries lie under each polity of the maps from 1800 on).
 //
-//   node scripts/data/life/build-life.mjs              # build (countries.json needs .cache/life, see fetch-life.mjs)
-//   node scripts/data/life/build-life.mjs --check      # check the profiles, and that past.json is up to date
-//   node scripts/data/life/build-life.mjs --coverage europe|mideast|asia|africa|americas|all
+//   node scripts/data/lifepast/build-lifepast.mjs              # build (countries.json needs .cache/lifepast, see fetch-lifepast.mjs)
+//   node scripts/data/lifepast/build-lifepast.mjs --check      # check the profiles, and that past.json is up to date
+//   node scripts/data/lifepast/build-lifepast.mjs --coverage europe|mideast|asia|africa|americas|all
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -12,9 +12,9 @@ import { feature } from 'topojson-client';
 import { geoArea, geoBounds, geoCentroid, geoContains } from 'd3-geo';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../..');
-const SRC = path.join(ROOT, 'scripts/data/life/past');
+const SRC = path.join(ROOT, 'scripts/data/lifepast/past');
 const OUT = path.join(ROOT, 'public/data/lifepast');
-const CACHE = path.join(ROOT, '.cache/life');
+const CACHE = path.join(ROOT, '.cache/lifepast');
 const HIST = path.join(ROOT, 'public/data/history');
 /** Gapminder's 2017 dollars per Maddison Project 2011 dollar (the median ratio over 509 country-years, 1820–2000). */
 export const GM_PER_MPD = 1.34;
@@ -182,7 +182,7 @@ function pack(v) {
   return o;
 }
 const past = {
-  about: 'Life in the past (v0.69.0): how people lived in the polities of the border maps, written for the app from historians’ estimates (scripts/data/life/past/*.json). gdp is in Gapminder’s 2017 international dollars (Maddison Project 2011 dollars × 1.34). See scripts/data/life/README.md.',
+  about: 'Life in the past (v0.69.0): how people lived in the polities of the border maps, written for the app from historians’ estimates (scripts/data/lifepast/past/*.json). gdp is in Gapminder’s 2017 international dollars (Maddison Project 2011 dollars × 1.34). See scripts/data/lifepast/README.md.',
   v: 1,
   p: profiles.sort((a, b) => a.from - b.from || a.id.localeCompare(b.id)).map((p) => ({
     id: p.id, n: two(p.name), ...(p.names?.length ? { names: p.names } : {}), ...(p.areas?.length ? { areas: p.areas } : {}),
@@ -192,7 +192,7 @@ const past = {
 const pastTxt = JSON.stringify(past) + '\n';
 if (CHECK) {
   const have = fs.existsSync(path.join(OUT, 'past.json')) ? fs.readFileSync(path.join(OUT, 'past.json'), 'utf8') : '';
-  if (have !== pastTxt) { console.error('public/data/lifepast/past.json is out of date: run node scripts/data/life/build-life.mjs'); process.exit(1); }
+  if (have !== pastTxt) { console.error('public/data/lifepast/past.json is out of date: run node scripts/data/lifepast/build-lifepast.mjs'); process.exit(1); }
   const c = JSON.parse(fs.readFileSync(path.join(OUT, 'countries.json'), 'utf8'));
   if (!c.years?.length || !c.lex || !c.gdp || !c.w) { console.error('public/data/lifepast/countries.json is broken'); process.exit(1); }
   console.log(`Life in the past: ${profiles.length} profiles OK`);
@@ -203,7 +203,7 @@ fs.writeFileSync(path.join(OUT, 'past.json'), pastTxt);
 console.log(`past.json: ${profiles.length} profiles, ${(pastTxt.length / 1024).toFixed(0)} KB`);
 
 // ---- countries.json ----------------------------------------------------------------------------------------------
-if (!fs.existsSync(path.join(CACHE, 'gm-lex.csv'))) { console.log('no .cache/life downloads: countries.json not rebuilt (run fetch-life.mjs)'); process.exit(0); }
+if (!fs.existsSync(path.join(CACHE, 'gm-lex.csv'))) { console.log('no .cache/lifepast downloads: countries.json not rebuilt (run fetch-lifepast.mjs)'); process.exit(0); }
 const meta = JSON.parse(fs.readFileSync(path.join(ROOT, 'public/data/base/countries-meta.json'), 'utf8'));
 const LAST = 2025;
 const YEARS = [];

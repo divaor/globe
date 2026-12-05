@@ -1,6 +1,6 @@
 // Life in the past (v0.69.0): how people lived in each polity of the Time machine's border maps (life expectancy,
 // income, food, government, languages, beliefs, women's lives), compared with home today, and where one would have
-// wanted to live. Hand-written profiles (public/data/lifepast/past.json, scripts/data/life/) for the past; from 1800 the
+// wanted to live. Hand-written profiles (public/data/lifepast/past.json, scripts/data/lifepast/) for the past; from 1800 the
 // numbers come from Gapminder by today's countries under each polity (public/data/lifepast/countries.json), and today
 // they are today's countries'.
 import { loadJSON } from '../data/store';
