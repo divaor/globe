@@ -50,6 +50,7 @@ import { outside, inatLoad, clientName } from './data/outside';
 import { InsideEarth } from './earth/inside';
 import { DeepSea } from './ocean/deep';
 import { SkyAbove } from './air/sky';
+import { RocksBelow } from './geology/rocks';
 import { Legacies } from './legacy/legacy';
 import { shouldWelcome, showWelcome } from './ui/welcome';
 import { backGesture } from './ui/backnav';
@@ -60,7 +61,7 @@ import { attachLearn } from './addons/learn';
 import { progressExtras } from './learn/progress';
 
 
-declare global { interface Window { atlas?: { app: App; shell: Shell; time: TimeTravel; then: TimeMachine; tools: Tools; learn: Learn; personal: PersonalMaps; compare: Compare; terrain: TerrainUI; terrain3d: Terrain3D; space: Space; orrery: Orrery; sky: Sky; tonight: Tonight; around: Around; galaxy: Galaxy; elements: Elements; myData: MyData; addons: Addons; hop: BorderHop; play: MapGames; guide: TravelGuide; art: ArtGuide; lives: Lives; wild: Wild; plants: Plants; inside: InsideEarth; deep: DeepSea; air: SkyAbove; legacy: Legacies; master: Master; fill: FillMap; onmap: PutOnMap; today: Today; reminders: Reminders; i18n: { L: typeof L; t: typeof t; tx: typeof tx; nm: typeof nm } } } }
+declare global { interface Window { atlas?: { app: App; shell: Shell; time: TimeTravel; then: TimeMachine; tools: Tools; learn: Learn; personal: PersonalMaps; compare: Compare; terrain: TerrainUI; terrain3d: Terrain3D; space: Space; orrery: Orrery; sky: Sky; tonight: Tonight; around: Around; galaxy: Galaxy; elements: Elements; myData: MyData; addons: Addons; hop: BorderHop; play: MapGames; guide: TravelGuide; art: ArtGuide; lives: Lives; wild: Wild; plants: Plants; inside: InsideEarth; deep: DeepSea; air: SkyAbove; rocks: RocksBelow; legacy: Legacies; master: Master; fill: FillMap; onmap: PutOnMap; today: Today; reminders: Reminders; i18n: { L: typeof L; t: typeof t; tx: typeof tx; nm: typeof nm } } } }
 
 type Native = typeof import('./native/boot') | null;
 
@@ -226,6 +227,8 @@ export async function startFeatures(app: App, shell: Shell, shared: URLSearchPar
   const inside = new InsideEarth(app, shell);
   const deep = new DeepSea(app, shell);
   const air = new SkyAbove(app, shell);
+  // The rocks below (v0.72.0): peel the Earth's skin, rocks, fossils and minerals.
+  const rocks = new RocksBelow(app, shell);
   learn.inside = inside;
   // A point and its other side (v0.70.0): its card digs down there.
   tools.dig = (lon, lat) => void inside.digAt(lon, lat);
@@ -276,7 +279,7 @@ export async function startFeatures(app: App, shell: Shell, shared: URLSearchPar
   attachLearn(addons, { app, shell, space, around, sky, orrery, time, today, learn, play });
   void addons.init();
   if (shared.get('addon')) setTimeout(() => void addonsPanel.fromLink(shared.get('addon')!), 600);
-  const atlas = { app, shell, time, then, tools, learn, personal, compare, terrain, terrain3d, space, orrery, sky, tonight, around, galaxy, elements, myData, addons, hop, play, guide, art, lives, wild, plants, inside, deep, air, legacy, master, fill, onmap, today, reminders, i18n: { L, t, tx, nm }, outside: { fetch: outside, inatLoad, clientName } };
+  const atlas = { app, shell, time, then, tools, learn, personal, compare, terrain, terrain3d, space, orrery, sky, tonight, around, galaxy, elements, myData, addons, hop, play, guide, art, lives, wild, plants, inside, deep, air, rocks, legacy, master, fill, onmap, today, reminders, i18n: { L, t, tx, nm }, outside: { fetch: outside, inatLoad, clientName } };
   await Promise.all(Object.values(packs).map(async (load) => {
     try {
       const mod = (await load()) as { default?: (app: App, shell: Shell) => void | Promise<void> };

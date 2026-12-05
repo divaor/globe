@@ -13,29 +13,13 @@ import { drawCut, kOf, type CutState } from './cut';
 import { digColumn, depthText } from './column';
 import { wavesPanel } from './waves';
 import { loadInside, loadCrust, crustAt, type Inside } from './data';
-import { outside } from '../data/outside';
+import { macrostratAt as rocksAt, ageText, type MapRock as Rock } from '../geology/data';
 
 type Tab = 'layers' | 'dig' | 'waves';
 const PEEL_NAMES = (): string[] => [
   L('The whole Earth', 'La Tierra entera'), L('Without the crust', 'Sin la corteza'), L('Without the upper mantle', 'Sin el manto superior'),
   L('Without the transition zone', 'Sin la zona de transición'), L('Without the mantle: the core', 'Sin el manto: el núcleo'), L('Only the inner core', 'Solo el núcleo interno'),
 ];
-
-/** What Macrostrat's geological map says is at the surface of a point (live). */
-interface Rock { name: string; lith: string; age: string; ma: [number, number] | null }
-async function rocksAt(lon: number, lat: number): Promise<Rock | null> {
-  const r = await outside(`https://macrostrat.org/api/v2/geologic_units/map?lat=${lat.toFixed(4)}&lng=${lon.toFixed(4)}`);
-  if (!r.ok) throw new Error(String(r.status));
-  const j = await r.json() as { success?: { data?: { name: string; lith: string; best_int_name: string; t_age: number; b_age: number; scale: string }[] } };
-  const rows = j.success?.data ?? [];
-  const order = ['large', 'medium', 'small', 'tiny'];
-  const u = [...rows].sort((a, b) => order.indexOf(a.scale) - order.indexOf(b.scale))[0];
-  if (!u) return null;
-  return { name: u.name, lith: u.lith, age: u.best_int_name, ma: Number.isFinite(u.b_age) ? [u.t_age, u.b_age] : null };
-}
-const ageText = (ma: number) => (ma >= 1000 ? L('{0} billion years', '{0} mil millones de años', fmtNumber(ma / 1000, 1))
-  : ma >= 1 ? L('{0} million years', '{0} millones de años', fmtNumber(Math.round(ma)))
-    : L('{0} thousand years', '{0} mil años', fmtNumber(Math.round(ma * 1000))));
 
 export class InsideEarth {
   active = false;
