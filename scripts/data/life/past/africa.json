@@ -1,0 +1,622 @@
+{
+  "region": "africa",
+  "profiles": [
+    {
+      "id": "khoisan",
+      "name": { "en": "The Khoisan: foragers and herders", "es": "Los joisán: cazadores-recolectores y pastores" },
+      "names": ["Khoisan"],
+      "areas": [[11, -35, 36, -15]],
+      "from": -10000, "to": 1500,
+      "base": {
+        "gov": "band",
+        "govText": { "en": "No rulers: bands of 20 to 50 relatives moved between waterholes and decided together; sharing was a duty and boasting was mocked.", "es": "Sin gobernantes: bandas de 20 a 50 parientes iban de una aguada a otra y decidían juntos; compartir era un deber y la jactancia se ridiculizaba." },
+        "food": "foraging",
+        "foodText": { "en": "Nuts, roots, melons and berries gathered by women; antelope hunted with poisoned arrows; honey, tortoises, ostrich eggs and, on the coast, shellfish.", "es": "Nueces, raíces, melones y bayas que recogían las mujeres; antílopes cazados con flechas envenenadas; miel, tortugas, huevos de avestruz y, en la costa, mariscos." },
+        "family": "khoisan",
+        "langs": [{ "en": "San languages", "es": "lenguas san" }, { "en": "Khoekhoe", "es": "khoekhoe" }],
+        "beliefs": { "en": "A creator god and a trickster; healers danced into trance to draw out sickness; rock paintings of eland and rain animals.", "es": "Un dios creador y un embaucador; los curanderos bailaban hasta el trance para sacar la enfermedad; pinturas rupestres de elands y animales de la lluvia." },
+        "women": { "en": "Women gathered most of the food and had a strong voice in camp; marriages were often arranged, but divorce was easy and a couple could live with either family.", "es": "Las mujeres recogían casi todo el alimento y tenían voz en el campamento; los matrimonios solían arreglarse, pero divorciarse era fácil y la pareja podía vivir con cualquiera de las dos familias." },
+        "daily": { "en": "A few hours a day of gathering, or a long hunt, then talk, games, music and dancing by the fire. The band moved camp often, carrying everything, and shared any big kill with all.", "es": "Unas horas al día de recolección, o una larga cacería, y luego charla, juegos, música y baile junto al fuego. La banda cambiaba a menudo de campamento, cargando todo, y repartía entre todos cualquier presa grande." },
+        "life": 33, "adult": 56, "child": 35, "gdp": 600, "literacy": 0, "height": 158, "unfree": 0, "war": 0
+      },
+      "eras": [
+        { "from": -10000 },
+        {
+          "from": 1,
+          "govText": { "en": "Bands of San foragers; in the west and at the Cape, Khoekhoe herders with sheep, and later cattle, lived in clans under headmen.", "es": "Bandas de cazadores-recolectores san; en el oeste y en el Cabo, pastores khoekhoe con ovejas, y luego vacas, vivían en clanes bajo jefes." }
+        },
+        {
+          "from": 300,
+          "govText": { "en": "Bands of San foragers; in the west and at the Cape, Khoekhoe herders with sheep, and later cattle, lived in clans under headmen.", "es": "Bandas de cazadores-recolectores san; en el oeste y en el Cabo, pastores khoekhoe con ovejas, y luego vacas, vivían en clanes bajo jefes." },
+          "daily": { "en": "Most people here still foraged, but Bantu-speaking farmers with iron, grain and cattle had settled much of the north and east, trading and marrying with foragers or pushing them aside.", "es": "La mayoría aún vivía de la caza y la recolección, pero agricultores de lengua bantú, con hierro, cereales y ganado, se habían asentado en gran parte del norte y el este, y comerciaban y se casaban con los recolectores o los desplazaban." },
+          "war": 1
+        },
+        {
+          "from": 800,
+          "govText": { "en": "Bands of San foragers; in the west and at the Cape, Khoekhoe herders with sheep, and later cattle, lived in clans under headmen.", "es": "Bandas de cazadores-recolectores san; en el oeste y en el Cabo, pastores khoekhoe con ovejas, y luego vacas, vivían en clanes bajo jefes." },
+          "daily": { "en": "San bands foraged in the Kalahari, the Karoo and the mountains; Khoekhoe herders moved their flocks and herds between pastures and traded with the farming chiefdoms to the east.", "es": "Las bandas san recolectaban en el Kalahari, el Karoo y las montañas; los pastores khoekhoe movían sus rebaños entre pastizales y comerciaban con las jefaturas agrícolas del este." },
+          "war": 1
+        },
+        {
+          "from": 1488,
+          "govText": { "en": "Bands of San foragers; in the west and at the Cape, Khoekhoe herders with sheep, and later cattle, lived in clans under headmen.", "es": "Bandas de cazadores-recolectores san; en el oeste y en el Cabo, pastores khoekhoe con ovejas, y luego vacas, vivían en clanes bajo jefes." },
+          "daily": { "en": "San bands foraged in the Kalahari and the mountains; Khoekhoe herders moved their herds between pastures. From 1488 Portuguese ships called at the Cape, and in 1510 Khoekhoe warriors killed a viceroy there.", "es": "Las bandas san recolectaban en el Kalahari y las montañas; los pastores khoekhoe movían sus rebaños entre pastizales. Desde 1488 llegaban barcos portugueses al Cabo, y en 1510 guerreros khoekhoe mataron allí a un virrey." },
+          "war": 1
+        }
+      ],
+      "sources": [
+        "Barnard, Hunters and Herders of Southern Africa (1992)",
+        "Mitchell, The Archaeology of Southern Africa (2002)",
+        "Howell, Demography of the Dobe !Kung (1979)",
+        "Gurven and Kaplan, \"Longevity among hunter-gatherers: a cross-cultural examination\", Population and Development Review (2007)",
+        "Elphick, Khoikhoi and the Founding of White South Africa (1985)"
+      ]
+    },
+    {
+      "id": "island-foragers",
+      "name": { "en": "Island hunter-gatherers", "es": "Cazadores-recolectores de las islas" },
+      "names": ["Hunters-gatherers"],
+      "from": -10000, "to": -2500,
+      "base": {
+        "gov": "band",
+        "govText": { "en": "Small bands of related families with no rulers, if people lived here at all.", "es": "Pequeñas bandas de familias emparentadas, sin gobernantes, si es que alguien vivía aquí." },
+        "food": "foraging",
+        "foodText": { "en": "Fish, shellfish and turtles from the coasts; birds and their eggs; fruit, roots and honey from the forests.", "es": "Peces, mariscos y tortugas de las costas; aves y sus huevos; frutas, raíces y miel de los bosques." },
+        "family": "other",
+        "langs": [{ "en": "Unknown languages", "es": "lenguas desconocidas" }],
+        "beliefs": { "en": "Unknown; probably spirits of animals, places and the dead, as among most foragers.", "es": "Desconocidas; probablemente espíritus de animales, lugares y muertos, como entre casi todos los recolectores." },
+        "women": { "en": "Unknown; among most foragers, women gathered much of the food and had a say in the camp.", "es": "Se desconoce; entre casi todos los recolectores, las mujeres conseguían buena parte del alimento y opinaban en el campamento." },
+        "daily": { "en": "Madagascar was a land of lemurs, pygmy hippos and giant elephant birds. Cut marks on some of their bones hint that hunters came by sea thousands of years ago, but whether anyone stayed is still debated.", "es": "Madagascar era tierra de lémures, hipopótamos enanos y gigantescas aves elefante. Marcas de corte en algunos de sus huesos sugieren que llegaron cazadores por mar hace miles de años, pero aún se discute si alguien se quedó." },
+        "life": 32, "adult": 55, "child": 38, "gdp": 550, "literacy": 0, "height": 160, "unfree": 0, "war": 0
+      },
+      "eras": [
+        { "from": -10000 }
+      ],
+      "sources": [
+        "Dewar et al., \"Stone tools and foraging in northern Madagascar challenge Holocene extinction models\", PNAS (2013)",
+        "Hansford et al., \"Early Holocene human presence in Madagascar evidenced by exploitation of avian megafauna\", Science Advances (2018)",
+        "Gurven and Kaplan, \"Longevity among hunter-gatherers: a cross-cultural examination\", Population and Development Review (2007)"
+      ]
+    },
+    {
+      "id": "early-west-central-africa",
+      "name": { "en": "Foragers and first farmers of West and Central Africa", "es": "Recolectores y primeros agricultores de África occidental y central" },
+      "names": ["Bantu"],
+      "from": -8000, "to": -1600,
+      "base": {
+        "gov": "band",
+        "govText": { "en": "Bands and small villages of related families led by elders; no chiefs ruled over wide lands.", "es": "Bandas y pequeñas aldeas de familias emparentadas, guiadas por ancianos; ningún jefe gobernaba tierras extensas." },
+        "food": "foraging",
+        "foodText": { "en": "Fish, hippo and crocodile from the lakes and rivers of a green Sahara; wild grains, yams, oil-palm fruit, nuts and game from savanna and forest.", "es": "Peces, hipopótamos y cocodrilos de los lagos y ríos de un Sahara verde; cereales silvestres, ñames, frutos de palma, nueces y caza de la sabana y la selva." },
+        "family": "niger-congo",
+        "langs": [{ "en": "Early Niger-Congo languages", "es": "primeras lenguas nigerocongoleñas" }, { "en": "Early Nilo-Saharan languages", "es": "primeras lenguas nilosaharianas" }],
+        "beliefs": { "en": "Probably ancestors, spirits of land and water, and a distant creator, as in many later Niger-Congo religions.", "es": "Probablemente ancestros, espíritus de la tierra y del agua y un creador lejano, como en muchas religiones nigerocongoleñas posteriores." },
+        "women": { "en": "Little is known; women probably gathered plants, made the pottery and, once farming began, tended the yam and grain plots.", "es": "Se sabe poco; las mujeres probablemente recogían plantas, hacían la cerámica y, cuando empezó la agricultura, cuidaban los cultivos de ñame y cereal." },
+        "daily": { "en": "People camped or settled by rivers and lakes, fishing with bone harpoons, hunting and gathering wild grains. They made some of the oldest pottery in the world, to cook stews and porridge.", "es": "La gente acampaba o se asentaba junto a ríos y lagos, pescaba con arpones de hueso, cazaba y recogía cereales silvestres. Hacían algunas de las cerámicas más antiguas del mundo para cocinar guisos y gachas." },
+        "life": 30, "adult": 54, "child": 40, "gdp": 600, "literacy": 0, "height": 165, "unfree": 0, "war": 0
+      },
+      "eras": [
+        { "from": -8000 },
+        {
+          "from": -5000,
+          "daily": { "en": "Fishers and hunters lived by the lakes of a still-green Sahara and its edges, where herders now also kept cattle, sheep and goats. To the south, foragers lived in the rainforest.", "es": "Pescadores y cazadores vivían junto a los lagos de un Sahara aún verde y en sus bordes, donde ahora también había pastores con vacas, ovejas y cabras. Al sur, recolectores habitaban la selva." }
+        },
+        {
+          "from": -3000,
+          "daily": { "en": "As the Sahara dried, herders moved south. Farmers cleared forest edges with polished stone axes, grew yams and kept goats, but still hunted, fished and gathered.", "es": "Al secarse el Sahara, los pastores se movieron al sur. Los agricultores despejaban los bordes de la selva con hachas de piedra pulida, cultivaban ñames y criaban cabras, pero seguían cazando, pescando y recolectando." },
+          "gov": "chiefdom",
+          "govText": { "en": "Villages of a few hundred people under lineage heads; from the grasslands of Cameroon, the first Bantu speakers began to spread south and east.", "es": "Aldeas de unos cientos de personas bajo jefes de linaje; desde las praderas de Camerún, los primeros hablantes de bantú empezaron a extenderse al sur y al este." },
+          "food": "roots",
+          "foodText": { "en": "Yams and oil palms tended near villages, with fish, game and wild plants; in the drying Sahel, farmers began to grow pearl millet and herd cattle and goats.", "es": "Ñames y palmas aceiteras cuidados cerca de las aldeas, con pescado, caza y plantas silvestres; en el Sahel, que se secaba, se empezó a cultivar mijo perla y a criar vacas y cabras." },
+          "langs": [{ "en": "Early Bantu languages", "es": "primeras lenguas bantúes" }, { "en": "Other Niger-Congo languages", "es": "otras lenguas nigerocongoleñas" }, { "en": "Nilo-Saharan languages", "es": "lenguas nilosaharianas" }],
+          "life": 29, "child": 42, "gdp": 650, "war": 1
+        }
+      ],
+      "sources": [
+        "Ehret, The Civilizations of Africa: A History to 1800 (2002)",
+        "Vansina, Paths in the Rainforests (1990)",
+        "Phillipson, African Archaeology (2005)",
+        "Huysecom et al., \"The emergence of pottery in Africa during the tenth millennium cal BC: new evidence from Ounjougou (Mali)\", Antiquity (2009)"
+      ]
+    },
+    {
+      "id": "bantu-farmers",
+      "name": { "en": "Bantu-speaking farmers of Central and East Africa", "es": "Agricultores de lengua bantú de África central y oriental" },
+      "names": ["Bantu peoples"],
+      "areas": [[8, -18, 42, 5]],
+      "from": 800, "to": 1529,
+      "base": {
+        "gov": "chiefdom",
+        "govText": { "en": "Villages of related families under lineage heads and chiefs; bigger chiefdoms grew where trade, cattle or iron won a leader many followers.", "es": "Aldeas de familias emparentadas bajo jefes de linaje; surgían jefaturas mayores donde el comercio, el ganado o el hierro daban a un líder muchos seguidores." },
+        "food": "millet",
+        "foodText": { "en": "Sorghum and millet porridge in the savanna, bananas and yams in the forest and by the Great Lakes; beans, groundnuts, fish and game; cattle and goats where there was no tsetse fly.", "es": "Gachas de sorgo y mijo en la sabana, plátanos y ñames en la selva y junto a los Grandes Lagos; frijoles, maní, pescado y caza; vacas y cabras donde no había mosca tsetsé." },
+        "family": "niger-congo",
+        "langs": [{ "en": "Hundreds of Bantu languages", "es": "cientos de lenguas bantúes" }, { "en": "Central Sudanic languages", "es": "lenguas sudánicas centrales" }, { "en": "Nilotic languages", "es": "lenguas nilóticas" }],
+        "beliefs": { "en": "Ancestors and nature spirits watched over each lineage; diviners and healers found the causes of illness and bad luck, often in witchcraft.", "es": "Ancestros y espíritus de la naturaleza protegían cada linaje; adivinos y curanderos hallaban la causa de enfermedades y desgracias, a menudo en la brujería." },
+        "women": { "en": "Women did most of the hoeing, planting and cooking and made the pots; many peoples traced descent through mothers, and bridewealth of hoes or cattle sealed a marriage.", "es": "Las mujeres hacían casi todo el trabajo de azada, siembra y cocina, y la cerámica; muchos pueblos contaban el linaje por la madre, y un pago de azadas o vacas sellaba el matrimonio." },
+        "daily": { "en": "Families farmed fields cleared by burning and moved on every few years as the soil tired. Men hunted, fished, herded, smelted iron and cleared land; villages traded salt, iron, copper and cloth along rivers and paths.", "es": "Las familias cultivaban campos abiertos con fuego y se mudaban cada pocos años, cuando la tierra se cansaba. Los hombres cazaban, pescaban, pastoreaban, fundían hierro y desmontaban; las aldeas intercambiaban sal, hierro, cobre y tela por ríos y senderos." },
+        "life": 28, "adult": 52, "child": 42, "gdp": 700, "literacy": 0, "height": 165, "unfree": 5, "war": 1
+      },
+      "eras": [
+        { "from": 800, "pop": 8000000 },
+        {
+          "from": 1000,
+          "govText": { "en": "Chiefdoms; in the Upemba valley, chiefs were buried with copper and ivory, and by the Great Lakes cattle-keeping chiefs built a town at Ntusi.", "es": "Jefaturas; en el valle de Upemba enterraban a los jefes con cobre y marfil, y junto a los Grandes Lagos, jefes ganaderos levantaron un poblado en Ntusi." },
+          "pop": 9000000, "gdp": 720
+        },
+        {
+          "from": 1300,
+          "govText": { "en": "Most people lived in chiefdoms, but kingdoms were rising: Kongo near the Atlantic, the Luba in the south-east, and Kitara by the Great Lakes, with its earthworks at Bigo.", "es": "La mayoría vivía en jefaturas, pero surgían reinos: el Congo cerca del Atlántico, los luba en el sureste y Kitara junto a los Grandes Lagos, con sus terraplenes de Bigo." },
+          "pop": 10000000, "gdp": 750, "unfree": 6
+        }
+      ],
+      "sources": [
+        "Vansina, Paths in the Rainforests (1990)",
+        "Ehret, An African Classical Age: Eastern and Southern Africa in World History, 1000 B.C. to A.D. 400 (1998)",
+        "Schoenbrun, A Green Place, A Good Place (1998)",
+        "Iliffe, Africans: The History of a Continent (2017)",
+        "McEvedy and Jones, Atlas of World Population History (1978)"
+      ]
+    },
+    {
+      "id": "west-african-farmers",
+      "name": { "en": "Farmers of the West and Central African savanna", "es": "Agricultores de la sabana de África occidental y central" },
+      "names": ["West African cereal farmers", "Mandes"],
+      "areas": [[-18, 3, 16, 13]],
+      "from": -1500, "to": 1529,
+      "base": {
+        "gov": "chiefdom",
+        "govText": { "en": "Villages under lineage elders and an earth priest descended from the first settlers; chiefs and small kingdoms where trade grew.", "es": "Aldeas bajo ancianos de linaje y un sacerdote de la tierra, descendiente de los primeros pobladores; jefes y pequeños reinos donde crecía el comercio." },
+        "food": "millet",
+        "foodText": { "en": "Porridge of pearl millet, sorghum or fonio with sauces of okra, baobab leaves and shea butter; yams in the south; cowpeas, fish, and milk from herders.", "es": "Gachas de mijo perla, sorgo o fonio con salsas de quimbombó, hojas de baobab y manteca de karité; ñames en el sur; caupí, pescado y leche de los pastores." },
+        "family": "niger-congo",
+        "langs": [{ "en": "Mande languages", "es": "lenguas mandé" }, { "en": "Gur languages", "es": "lenguas gur" }, { "en": "Kwa and Benue-Congo languages", "es": "lenguas kwa y benue-congo" }, { "en": "Chadic languages", "es": "lenguas chádicas" }],
+        "beliefs": { "en": "Ancestors, spirits of the land, rivers and bush; masks and secret societies; offerings at shrines for rain and good harvests.", "es": "Ancestros, espíritus de la tierra, los ríos y el monte; máscaras y sociedades secretas; ofrendas en santuarios por la lluvia y las buenas cosechas." },
+        "women": { "en": "Women farmed, cooked, spun cotton and traded in markets, keeping their own earnings; marriage linked lineages through bridewealth, and many men had several wives.", "es": "Las mujeres cultivaban, cocinaban, hilaban algodón y vendían en los mercados, con ganancias propias; el matrimonio unía linajes con pagos a la familia de la novia, y muchos hombres tenían varias esposas." },
+        "daily": { "en": "Families of several generations lived in clusters of round mud houses with thatched roofs. In the rains everyone hoed and weeded; in the dry season people built, wove, held markets and festivals, and went to war.", "es": "Familias de varias generaciones vivían en grupos de casas redondas de barro con techo de paja. En las lluvias todos carpían y desyerbaban; en la estación seca construían, tejían, hacían mercados y fiestas, e iban a la guerra." },
+        "life": 28, "adult": 52, "child": 42, "gdp": 750, "literacy": 0, "height": 166, "unfree": 5, "war": 1
+      },
+      "eras": [
+        {
+          "from": -1500,
+          "govText": { "en": "Villages of farmers and herders under elders; in the Sahel, stone-walled villages such as Dhar Tichitt show the first larger communities.", "es": "Aldeas de agricultores y pastores bajo ancianos; en el Sahel, aldeas amuralladas de piedra como Dhar Tichitt muestran las primeras comunidades grandes." },
+          "daily": { "en": "Farmers worked with stone hoes and wooden tools, growing pearl millet and yams and herding cattle and goats; they also fished, hunted and gathered. Iron was still unknown.", "es": "Los agricultores usaban azadas de piedra y herramientas de madera, cultivaban mijo perla y ñames y criaban vacas y cabras; también pescaban, cazaban y recolectaban. El hierro aún era desconocido." },
+          "gdp": 650, "unfree": 2
+        },
+        {
+          "from": -800,
+          "daily": { "en": "Iron hoes and axes, smelted in clay furnaces from the first millennium BC, made farming easier. In central Nigeria, the Nok people made striking clay sculptures of human heads.", "es": "Las azadas y hachas de hierro, fundido en hornos de barro desde el primer milenio a. C., facilitaron el cultivo. En el centro de Nigeria, el pueblo nok hacía asombrosas esculturas de cabezas humanas en barro." },
+          "gdp": 700, "unfree": 3
+        },
+        {
+          "from": -250,
+          "govText": { "en": "Village elders and chiefs; on the inland Niger delta, Jenne-jeno grew from about 250 BC into a town of craftsmen and traders without a palace or king.", "es": "Ancianos y jefes de aldea; en el delta interior del Níger, Jenne-jeno creció desde hacia el 250 a. C. hasta ser una ciudad de artesanos y comerciantes sin palacio ni rey." }
+        },
+        {
+          "from": 300,
+          "govText": { "en": "Chiefdoms and small kingdoms; on the edge of the Sahel, Ghana was growing rich by taxing the gold carried north across the Sahara on camels.", "es": "Jefaturas y pequeños reinos; en el borde del Sahel, Ghana se enriquecía cobrando impuestos al oro que se llevaba al norte, a través del Sahara, en camellos." }
+        },
+        {
+          "from": 800,
+          "govText": { "en": "Chiefdoms and new kingdoms: Kanem by Lake Chad, Gao on the Niger; at Igbo-Ukwu a ruler was buried with bronzes of astonishing skill.", "es": "Jefaturas y nuevos reinos: Kanem junto al lago Chad, Gao sobre el Níger; en Igbo-Ukwu enterraron a un gobernante con bronces de asombrosa maestría." },
+          "beliefs": { "en": "Ancestors, spirits of land and water, masks and secret societies; from the 9th century, Islam spread among traders and kings of the Sahel.", "es": "Ancestros, espíritus de la tierra y del agua, máscaras y sociedades secretas; desde el siglo IX, el islam se difundió entre comerciantes y reyes del Sahel." },
+          "gdp": 800, "unfree": 8
+        },
+        {
+          "from": 1100,
+          "govText": { "en": "Kingdoms and city-states: Ife with its lifelike brass heads, Benin, Nupe and the Hausa cities; many villages still ruled themselves.", "es": "Reinos y ciudades-estado: Ife con sus realistas cabezas de latón, Benín, Nupe y las ciudades hausa; muchas aldeas aún se gobernaban solas." },
+          "beliefs": { "en": "Ancestors, spirits of land and water, masks and secret societies; from the 9th century, Islam spread among traders and kings of the Sahel.", "es": "Ancestros, espíritus de la tierra y del agua, máscaras y sociedades secretas; desde el siglo IX, el islam se difundió entre comerciantes y reyes del Sahel." },
+          "gov": "kingdom",
+          "gdp": 850, "unfree": 10, "war": 2
+        },
+        {
+          "from": 1300,
+          "govText": { "en": "Mali ruled the western savanna, and Mansa Musa's pilgrimage of 1324 dazzled Cairo with gold; to the east stood Ife, Benin, the Hausa cities and Kanem.", "es": "Malí dominaba la sabana occidental, y la peregrinación de Mansa Musa en 1324 deslumbró a El Cairo con su oro; al este estaban Ife, Benín, las ciudades hausa y Kanem." },
+          "beliefs": { "en": "Ancestors, spirits of land and water, masks and secret societies; from the 9th century, Islam spread among traders and kings of the Sahel.", "es": "Ancestros, espíritus de la tierra y del agua, máscaras y sociedades secretas; desde el siglo IX, el islam se difundió entre comerciantes y reyes del Sahel." },
+          "gov": "kingdom",
+          "gdp": 850, "unfree": 10
+        },
+        {
+          "from": 1450,
+          "govText": { "en": "Songhai took over the middle Niger from Mali; Portuguese ships came to the coast from the 1440s to buy gold, pepper and some captives.", "es": "Songhai arrebató a Malí el Níger medio; desde la década de 1440 llegaban a la costa barcos portugueses a comprar oro, pimienta y algunos cautivos." },
+          "beliefs": { "en": "Ancestors, spirits of land and water, masks and secret societies; from the 9th century, Islam spread among traders and kings of the Sahel.", "es": "Ancestros, espíritus de la tierra y del agua, máscaras y sociedades secretas; desde el siglo IX, el islam se difundió entre comerciantes y reyes del Sahel." },
+          "gov": "kingdom",
+          "gdp": 850, "unfree": 10, "war": 2
+        }
+      ],
+      "sources": [
+        "Ehret, The Civilizations of Africa: A History to 1800 (2002)",
+        "McIntosh, The Peoples of the Middle Niger (1998)",
+        "Connah, African Civilizations: An Archaeological Perspective (2016)",
+        "Iliffe, Africans: The History of a Continent (2017)",
+        "Maddison Project Database 2023"
+      ]
+    },
+    {
+      "id": "ubangi-upper-nile",
+      "name": { "en": "Peoples of the Ubangi and the Upper Nile", "es": "Pueblos del Ubangui y del Alto Nilo" },
+      "names": ["Azandes"],
+      "from": 800, "to": 1000,
+      "base": {
+        "gov": "chiefdom",
+        "govText": { "en": "No states: villages of farmers under lineage heads, and cattle camps of Nilotic herders led by elders and spiritual leaders; Zande kingdoms came much later.", "es": "Sin estados: aldeas de agricultores bajo jefes de linaje y campamentos de pastores nilóticos guiados por ancianos y líderes espirituales; los reinos zande llegaron mucho después." },
+        "food": "millet",
+        "foodText": { "en": "Sorghum, finger millet and yams; termites, game and fish; to the east, the milk and blood of cattle among the Nilotic herders.", "es": "Sorgo, mijo africano y ñames; termitas, caza y pescado; al este, la leche y la sangre del ganado entre los pastores nilóticos." },
+        "family": "nilo-saharan",
+        "langs": [{ "en": "Central Sudanic languages", "es": "lenguas sudánicas centrales" }, { "en": "Nilotic languages", "es": "lenguas nilóticas" }, { "en": "Ubangian languages", "es": "lenguas ubanguianas" }],
+        "beliefs": { "en": "Ancestors and nature spirits; among the Nilotes, a high god, to whom cattle were sacrificed at life's great moments.", "es": "Ancestros y espíritus de la naturaleza; entre los nilotas, un dios supremo al que se sacrificaban vacas en los grandes momentos de la vida." },
+        "women": { "en": "Women farmed and cooked; among herders they milked and built the huts while men herded; marriage was sealed with gifts of cattle or iron.", "es": "Las mujeres cultivaban y cocinaban; entre los pastores ordeñaban y construían las chozas mientras los hombres cuidaban el ganado; el matrimonio se sellaba con vacas o hierro." },
+        "daily": { "en": "In the wet season families farmed around their homesteads; in the dry season herders drove cattle to the river plains. People fished, hunted and gathered, far from the trade of the Nile and the Sahara.", "es": "En la estación lluviosa las familias cultivaban junto a sus casas; en la seca, los pastores llevaban el ganado a las llanuras de los ríos. Pescaban, cazaban y recolectaban, lejos del comercio del Nilo y del Sahara." },
+        "life": 28, "adult": 52, "child": 42, "gdp": 700, "literacy": 0, "height": 172, "unfree": 3, "war": 1
+      },
+      "eras": [
+        { "from": 800 }
+      ],
+      "sources": [
+        "Ehret, The Civilizations of Africa: A History to 1800 (2002)",
+        "Evans-Pritchard, The Nuer (1940)",
+        "Iliffe, Africans: The History of a Continent (2017)"
+      ]
+    },
+    {
+      "id": "ethiopian-highland-farmers",
+      "name": { "en": "Farmers of the southern Ethiopian highlands", "es": "Agricultores de las tierras altas del sur de Etiopía" },
+      "names": ["Ethiopian highland farmers", "Ethiopian Highland Peoples"],
+      "from": -1500, "to": 1000,
+      "base": {
+        "gov": "chiefdom",
+        "govText": { "en": "Clans and villages under elders and chiefs, with no kingdom over them.", "es": "Clanes y aldeas bajo ancianos y jefes, sin ningún reino por encima." },
+        "food": "roots",
+        "foodText": { "en": "Ensete, the false banana, scraped, fermented and baked into bread; finger millet, sorghum, teff and barley; milk and butter from cattle.", "es": "Ensete, el falso banano, raspado, fermentado y horneado como pan; mijo africano, sorgo, tef y cebada; leche y mantequilla del ganado." },
+        "family": "afro-asiatic",
+        "langs": [{ "en": "Omotic languages", "es": "lenguas omóticas" }, { "en": "Cushitic languages", "es": "lenguas cusíticas" }, { "en": "Nilo-Saharan languages", "es": "lenguas nilosaharianas" }],
+        "beliefs": { "en": "A sky god, clan spirits, sacred groves and trees; diviners and rain-makers spoke for the spirits.", "es": "Un dios del cielo, espíritus de clan, bosques y árboles sagrados; adivinos y hacedores de lluvia hablaban por los espíritus." },
+        "women": { "en": "Women spent long days scraping and fermenting ensete, brewed beer and fetched water and wood; men herded and cleared land; gifts of cattle joined clans in marriage.", "es": "Las mujeres pasaban largas jornadas raspando y fermentando ensete, hacían cerveza y acarreaban agua y leña; los hombres pastoreaban y desmontaban; las vacas unían clanes en matrimonio." },
+        "daily": { "en": "Homesteads stood among ensete gardens on green, rainy hills, where a few plants could feed a family for weeks. Men herded cattle and hunted; markets met every few days, and elders settled disputes under big trees.", "es": "Las casas se alzaban entre huertos de ensete en colinas verdes y lluviosas, donde unas pocas plantas alimentaban a una familia por semanas. Los hombres pastoreaban y cazaban; había mercado cada pocos días y los ancianos resolvían disputas bajo grandes árboles." },
+        "life": 30, "adult": 53, "child": 40, "gdp": 750, "literacy": 0, "height": 164, "unfree": 3, "war": 1
+      },
+      "eras": [
+        { "from": -1500 },
+        {
+          "from": 300,
+          "govText": { "en": "Clans and villages under elders and chiefs; Aksum, the great trading kingdom of the north, reached only the edges of these southern hills.", "es": "Clanes y aldeas bajo ancianos y jefes; Aksum, el gran reino comerciante del norte, solo llegaba a los bordes de estas colinas del sur." },
+          "beliefs": { "en": "A sky god, clan spirits and sacred groves; Aksum in the north turned Christian in the 300s, and its monks slowly reached some edges.", "es": "Un dios del cielo, espíritus de clan y bosques sagrados; Aksum, en el norte, se hizo cristiano en el siglo IV y sus monjes llegaron poco a poco a algunos bordes." }
+        }
+      ],
+      "sources": [
+        "Ehret, The Civilizations of Africa: A History to 1800 (2002)",
+        "Phillipson, Foundations of an African Civilisation: Aksum and the Northern Horn (2012)",
+        "Brandt, \"New perspectives on the origins of food production in Ethiopia\", in Clark and Brandt (eds.), From Hunters to Farmers (1984)"
+      ]
+    },
+    {
+      "id": "early-madagascar",
+      "name": { "en": "The first Malagasy", "es": "Los primeros malgaches" },
+      "names": ["Vazimba", "Malagasy"],
+      "from": 500, "to": 999,
+      "base": {
+        "gov": "chiefdom",
+        "govText": { "en": "Small groups of settlers under their own chiefs along the coasts and rivers; there were no kingdoms yet.", "es": "Pequeños grupos de colonos bajo sus propios jefes a lo largo de las costas y los ríos; aún no había reinos." },
+        "food": "roots",
+        "foodText": { "en": "Fish and shellfish, yams, taro, bananas and coconuts; rice and mung beans from Southeast Asia by about the 8th century; zebu cattle came from Africa.", "es": "Pescado y mariscos, ñames, taro, plátanos y cocos; arroz y frijol mungo del sudeste asiático hacia el siglo VIII; las vacas cebú llegaron de África." },
+        "family": "austronesian",
+        "langs": [{ "en": "Early Malagasy", "es": "malgache antiguo" }, { "en": "Swahili and other Bantu languages", "es": "suajili y otras lenguas bantúes" }],
+        "beliefs": { "en": "Ancestors as the source of blessing, honoured at tombs with offerings; spirits of the land and the forest.", "es": "Los ancestros como fuente de bendición, honrados con ofrendas en las tumbas; espíritus de la tierra y del bosque." },
+        "women": { "en": "Little is known; as in later Madagascar and Southeast Asia, descent probably counted through both parents, and women owned goods.", "es": "Se sabe poco; como después en Madagascar y en el sudeste asiático, el linaje probablemente se contaba por ambos padres y las mujeres tenían bienes propios." },
+        "daily": { "en": "People whose ancestors had sailed from Borneo, and others from East Africa, lived in small coastal hamlets, fishing from outrigger canoes and clearing forest for gardens. Giant lemurs and elephant birds still roamed.", "es": "Gente cuyos antepasados habían navegado desde Borneo, y otros llegados de África oriental, vivían en pequeños caseríos costeros, pescando en canoas con balancín y abriendo el bosque para huertos. Aún vivían lémures gigantes y aves elefante." },
+        "life": 30, "adult": 53, "child": 40, "gdp": 650, "literacy": 0, "height": 160, "unfree": 2, "war": 0
+      },
+      "eras": [
+        { "from": 500 }
+      ],
+      "sources": [
+        "Crowther et al., \"Ancient crops provide first archaeological signature of the westward Austronesian expansion\", PNAS (2016)",
+        "Dewar and Wright, \"The culture history of Madagascar\", Journal of World Prehistory (1993)",
+        "Randrianja and Ellis, Madagascar: A Short History (2009)"
+      ]
+    },
+    {
+      "id": "madagascar",
+      "name": { "en": "Madagascar", "es": "Madagascar" },
+      "names": ["Madagascar"],
+      "from": 1000, "to": 2026,
+      "base": {
+        "gov": "kingdom",
+        "govText": { "en": "Many kingdoms, the Sakalava in the west and others on the coasts, each under a sacred king with nobles and royal relics; the Merina ruled the highlands.", "es": "Muchos reinos, los sakalava en el oeste y otros en las costas, cada uno bajo un rey sagrado con nobles y reliquias reales; los merina dominaban las tierras altas." },
+        "food": "rice",
+        "foodText": { "en": "Rice, grown in flooded valley fields or on burnt forest slopes, with greens, cassava and beans; zebu beef at sacrifices; fish on the coasts.", "es": "Arroz, cultivado en campos inundados de los valles o en laderas de bosque quemado, con hojas, yuca y frijoles; carne de cebú en los sacrificios; pescado en las costas." },
+        "family": "austronesian",
+        "langs": [{ "en": "Malagasy", "es": "malgache" }],
+        "beliefs": { "en": "Ancestors honoured at great tombs with cattle sacrifices; royal relics; diviners, the ombiasy, chose lucky days; Islam on parts of the coast.", "es": "Ancestros honrados en grandes tumbas con sacrificios de vacas; reliquias reales; adivinos, los ombiasy, elegían los días propicios; islam en partes de la costa." },
+        "women": { "en": "Descent counted through both parents; women owned property, traded and could divorce, and some ruled as queens, as among the Sakalava.", "es": "El linaje se contaba por ambos padres; las mujeres tenían bienes, comerciaban y podían divorciarse, y algunas reinaron, como entre los sakalava." },
+        "daily": { "en": "Families grew rice and herded zebu cattle, the measure of wealth, living in villages of wood, bamboo and leaves. People gathered for cattle sacrifices at tombs, for royal rites and for weekly markets.", "es": "Las familias cultivaban arroz y criaban cebúes, la medida de la riqueza, en aldeas de madera, bambú y hojas. La gente se reunía para sacrificios de vacas en las tumbas, ritos reales y mercados semanales." },
+        "life": 30, "adult": 53, "child": 40, "gdp": 750, "literacy": 1, "height": 160, "unfree": 10, "war": 1
+      },
+      "eras": [
+        {
+          "from": 1000,
+          "gov": "chiefdom",
+          "govText": { "en": "Chiefdoms of farmers and herders; Muslim traders from the Swahili coast built towns such as Mahilaka in the north-west.", "es": "Jefaturas de agricultores y pastores; comerciantes musulmanes de la costa suajili fundaron pueblos como Mahilaka en el noroeste." },
+          "gdp": 700, "unfree": 5
+        },
+        {
+          "from": 1500,
+          "govText": { "en": "Chiefdoms and new kingdoms; Portuguese ships came from 1500, and Muslim traders bought slaves on the north-west coast.", "es": "Jefaturas y nuevos reinos; desde 1500 llegaban barcos portugueses, y comerciantes musulmanes compraban esclavos en la costa noroeste." },
+          "unfree": 8
+        },
+        { "from": 1650, "unfree": 15, "war": 2 },
+        {
+          "from": 1820,
+          "govText": { "en": "The Sakalava, the Bara and the peoples of the south kept their own kings, while the Merina conquered two thirds of the island with British-trained armies.", "es": "Los sakalava, los bara y los pueblos del sur conservaron sus reyes, mientras los merina conquistaban dos tercios de la isla con ejércitos entrenados por británicos." },
+          "unfree": 15, "war": 2
+        },
+        {
+          "from": 1895,
+          "gov": "colony",
+          "govText": { "en": "France conquered the island in 1895 and made it a colony in 1896; governors ruled with forced labour and a head tax, and ended slavery.", "es": "Francia conquistó la isla en 1895 y la hizo colonia en 1896; los gobernadores mandaban con trabajo forzado y un impuesto por persona, y abolieron la esclavitud." },
+          "langs": [{ "en": "Malagasy", "es": "malgache" }, { "en": "French", "es": "francés" }],
+          "beliefs": { "en": "Ancestors honoured at tombs with cattle sacrifices; Protestant and Catholic churches spread, especially in the highlands.", "es": "Ancestros honrados en las tumbas con sacrificios de vacas; las iglesias protestantes y católicas se extendieron, sobre todo en las tierras altas." },
+          "unfree": 3, "war": 2, "literacy": 5
+        },
+        {
+          "from": 1960,
+          "gov": "democracy",
+          "govText": { "en": "Independent from 1960 under President Tsiranana, who kept close ties with France; elections were held, but his party dominated them.", "es": "Independiente desde 1960 bajo el presidente Tsiranana, muy cercano a Francia; había elecciones, pero su partido las dominaba." },
+          "langs": [{ "en": "Malagasy", "es": "malgache" }, { "en": "French", "es": "francés" }],
+          "beliefs": { "en": "Ancestors honoured at tombs with cattle sacrifices; Protestant and Catholic churches spread, especially in the highlands.", "es": "Ancestros honrados en las tumbas con sacrificios de vacas; las iglesias protestantes y católicas se extendieron, sobre todo en las tierras altas." },
+          "daily": { "en": "Most people still grew rice and herded zebu; vanilla, coffee and cloves were sold abroad. Schools spread, and Antananarivo grew into a large city.", "es": "La mayoría seguía cultivando arroz y criando cebúes; la vainilla, el café y el clavo se vendían al extranjero. Se extendieron las escuelas y Antananarivo creció hasta ser una gran ciudad." },
+          "unfree": 0, "war": 0, "literacy": 35, "adult": 58
+        },
+        {
+          "from": 1975,
+          "gov": "dictatorship",
+          "govText": { "en": "After unrest in 1972, Didier Ratsiraka ruled from 1975 as head of a socialist one-party state; the economy shrank and shops emptied.", "es": "Tras las protestas de 1972, Didier Ratsiraka gobernó desde 1975 un estado socialista de partido único; la economía se encogió y las tiendas se vaciaron." },
+          "langs": [{ "en": "Malagasy", "es": "malgache" }, { "en": "French", "es": "francés" }],
+          "beliefs": { "en": "Ancestors honoured at tombs with cattle sacrifices; Protestant and Catholic churches spread, especially in the highlands.", "es": "Ancestros honrados en las tumbas con sacrificios de vacas; las iglesias protestantes y católicas se extendieron, sobre todo en las tierras altas." },
+          "daily": { "en": "Most people still grew rice and herded zebu; vanilla, coffee and cloves were sold abroad. Schools spread, and Antananarivo grew into a large city.", "es": "La mayoría seguía cultivando arroz y criando cebúes; la vainilla, el café y el clavo se vendían al extranjero. Se extendieron las escuelas y Antananarivo creció hasta ser una gran ciudad." },
+          "unfree": 0, "war": 0, "literacy": 35, "adult": 58
+        },
+        {
+          "from": 1993,
+          "gov": "democracy",
+          "govText": { "en": "Multi-party elections from 1993; power passed between Zafy, Ratsiraka and Ravalomanana, though some votes ended in crises.", "es": "Elecciones multipartidistas desde 1993; el poder pasó entre Zafy, Ratsiraka y Ravalomanana, aunque algunas votaciones acabaron en crisis." },
+          "langs": [{ "en": "Malagasy", "es": "malgache" }, { "en": "French", "es": "francés" }],
+          "beliefs": { "en": "Ancestors honoured at tombs with cattle sacrifices; Protestant and Catholic churches spread, especially in the highlands.", "es": "Ancestros honrados en las tumbas con sacrificios de vacas; las iglesias protestantes y católicas se extendieron, sobre todo en las tierras altas." },
+          "daily": { "en": "Most people are rice farmers in one of the poorest countries on earth, though its vanilla and its unique lemurs and baobabs are famous. Forests keep shrinking as farmers burn land.", "es": "La mayoría cultiva arroz en uno de los países más pobres del mundo, aunque su vainilla y sus lémures y baobabs únicos son famosos. Los bosques siguen menguando porque los campesinos queman tierras." },
+          "unfree": 0, "war": 0, "literacy": 60, "adult": 62
+        },
+        {
+          "from": 2009,
+          "gov": "dictatorship",
+          "govText": { "en": "Andry Rajoelina took power with army support in 2009; foreign aid was cut and the economy suffered until elections in 2013.", "es": "Andry Rajoelina tomó el poder con apoyo del ejército en 2009; se cortó la ayuda exterior y la economía sufrió hasta las elecciones de 2013." },
+          "langs": [{ "en": "Malagasy", "es": "malgache" }, { "en": "French", "es": "francés" }],
+          "beliefs": { "en": "Ancestors honoured at tombs with cattle sacrifices; Protestant and Catholic churches spread, especially in the highlands.", "es": "Ancestros honrados en las tumbas con sacrificios de vacas; las iglesias protestantes y católicas se extendieron, sobre todo en las tierras altas." },
+          "daily": { "en": "Most people are rice farmers in one of the poorest countries on earth, though its vanilla and its unique lemurs and baobabs are famous. Forests keep shrinking as farmers burn land.", "es": "La mayoría cultiva arroz en uno de los países más pobres del mundo, aunque su vainilla y sus lémures y baobabs únicos son famosos. Los bosques siguen menguando porque los campesinos queman tierras." },
+          "unfree": 0, "war": 0, "literacy": 60, "adult": 62
+        },
+        {
+          "from": 2014,
+          "gov": "democracy",
+          "govText": { "en": "Elected presidents again from 2014, Rajaonarimampianina and then Rajoelina, amid poverty, corruption and drought in the south.", "es": "De nuevo presidentes elegidos desde 2014, Rajaonarimampianina y luego Rajoelina, entre pobreza, corrupción y sequía en el sur." },
+          "langs": [{ "en": "Malagasy", "es": "malgache" }, { "en": "French", "es": "francés" }],
+          "beliefs": { "en": "Ancestors honoured at tombs with cattle sacrifices; Protestant and Catholic churches spread, especially in the highlands.", "es": "Ancestros honrados en las tumbas con sacrificios de vacas; las iglesias protestantes y católicas se extendieron, sobre todo en las tierras altas." },
+          "daily": { "en": "Most people are rice farmers in one of the poorest countries on earth, though its vanilla and its unique lemurs and baobabs are famous. Forests keep shrinking as farmers burn land.", "es": "La mayoría cultiva arroz en uno de los países más pobres del mundo, aunque su vainilla y sus lémures y baobabs únicos son famosos. Los bosques siguen menguando porque los campesinos queman tierras." },
+          "unfree": 0, "war": 0, "literacy": 75, "adult": 65
+        },
+        {
+          "from": 2025,
+          "gov": "dictatorship",
+          "govText": { "en": "After youth protests over water and power cuts, an army unit took power in October 2025, and Colonel Michael Randrianirina became president.", "es": "Tras protestas juveniles por los cortes de agua y luz, una unidad del ejército tomó el poder en octubre de 2025 y el coronel Michael Randrianirina asumió la presidencia." },
+          "langs": [{ "en": "Malagasy", "es": "malgache" }, { "en": "French", "es": "francés" }],
+          "beliefs": { "en": "Ancestors honoured at tombs with cattle sacrifices; Protestant and Catholic churches spread, especially in the highlands.", "es": "Ancestros honrados en las tumbas con sacrificios de vacas; las iglesias protestantes y católicas se extendieron, sobre todo en las tierras altas." },
+          "daily": { "en": "Most people are rice farmers in one of the poorest countries on earth, though its vanilla and its unique lemurs and baobabs are famous. Forests keep shrinking as farmers burn land.", "es": "La mayoría cultiva arroz en uno de los países más pobres del mundo, aunque su vainilla y sus lémures y baobabs únicos son famosos. Los bosques siguen menguando porque los campesinos queman tierras." },
+          "unfree": 0, "war": 0, "literacy": 75, "adult": 65
+        }
+      ],
+      "sources": [
+        "Randrianja and Ellis, Madagascar: A Short History (2009)",
+        "Campbell, An Economic History of Imperial Madagascar, 1750–1895 (2005)",
+        "Dewar and Wright, \"The culture history of Madagascar\", Journal of World Prehistory (1993)",
+        "Gapminder, life expectancy and income by country (2023)"
+      ]
+    },
+    {
+      "id": "merina",
+      "name": { "en": "The Merina kingdom", "es": "El reino merina" },
+      "names": ["Merina Kingdom", "Imerina"],
+      "from": 1000, "to": 1900,
+      "base": {
+        "gov": "kingdom",
+        "govText": { "en": "Sacred kings ruled from hilltop towns over andriana nobles, free commoners and slaves; village councils, the fokonolona, settled local matters.", "es": "Reyes sagrados gobernaban desde pueblos en las colinas sobre nobles andriana, plebeyos libres y esclavos; los consejos de aldea, el fokonolona, resolvían los asuntos locales." },
+        "food": "rice",
+        "foodText": { "en": "Rice at every meal, from terraced and irrigated valley fields, with greens, beans and a little zebu meat; cassava and maize for the poor in the 19th century.", "es": "Arroz en cada comida, de campos de valle en terrazas e irrigados, con hojas, frijoles y algo de carne de cebú; yuca y maíz para los pobres en el siglo XIX." },
+        "family": "austronesian",
+        "langs": [{ "en": "Malagasy", "es": "malgache" }],
+        "beliefs": { "en": "Ancestors honoured at family tombs, and royal talismans, the sampy, that guarded the kingdom and its king.", "es": "Ancestros honrados en las tumbas familiares, y talismanes reales, los sampy, que protegían el reino y al rey." },
+        "women": { "en": "Women owned and inherited property, traded and could divorce; royal women had real power and could reign.", "es": "Las mujeres tenían y heredaban bienes, comerciaban y podían divorciarse; las mujeres de la realeza tenían poder real y podían reinar." },
+        "daily": { "en": "Most Merina grew rice in the marshy valleys below hilltop villages ringed by ditches. Every family owed unpaid labour to the king for dykes, roads and war, and weekly markets drew crowds.", "es": "Casi todos los merina cultivaban arroz en los valles pantanosos bajo aldeas en las colinas rodeadas de fosos. Cada familia debía trabajo gratuito al rey para diques, caminos y guerras, y los mercados semanales atraían multitudes." },
+        "life": 30, "adult": 52, "child": 40, "gdp": 800, "literacy": 1, "height": 160, "unfree": 15, "war": 1
+      },
+      "eras": [
+        {
+          "from": 1000,
+          "gov": "chiefdom",
+          "govText": { "en": "Small highland chiefdoms; traditions call the first people of the highlands Vazimba, later ruled by newcomers whose heirs founded the Merina kingdom.", "es": "Pequeñas jefaturas de las tierras altas; la tradición llama vazimba a los primeros habitantes, luego gobernados por recién llegados cuyos herederos fundaron el reino merina." },
+          "foodText": { "en": "Rice, taro and yams, with zebu herds on the grassy hills; the great irrigated terraces were still to come.", "es": "Arroz, taro y ñames, con rebaños de cebúes en las colinas de pasto; las grandes terrazas irrigadas aún no existían." },
+          "daily": { "en": "Small groups farmed the highland valleys and the edges of the forest, herding zebu and hunting; they lived on fortified hilltops and buried their dead in stone tombs.", "es": "Pequeños grupos cultivaban los valles altos y los bordes del bosque, criaban cebúes y cazaban; vivían en colinas fortificadas y enterraban a sus muertos en tumbas de piedra." },
+          "literacy": 0, "gdp": 700, "unfree": 5
+        },
+        { "from": 1540, "literacy": 0, "gdp": 750, "unfree": 10 },
+        {
+          "from": 1787,
+          "govText": { "en": "King Andrianampoinimerina united Imerina by war and treaties from about 1787, ruling from Antananarivo; he organised dykes, markets and justice.", "es": "El rey Andrianampoinimerina unificó Imerina con guerras y tratados desde hacia 1787, desde Antananarivo; organizó diques, mercados y justicia." },
+          "literacy": 0, "unfree": 20, "war": 2
+        },
+        {
+          "from": 1810,
+          "govText": { "en": "Radama I, allied with Britain, built a standing army that conquered much of the island; missionaries opened schools and wrote Malagasy in Latin letters.", "es": "Radama I, aliado de Gran Bretaña, formó un ejército permanente que conquistó gran parte de la isla; los misioneros abrieron escuelas y escribieron el malgache en letras latinas." },
+          "literacy": 3, "unfree": 20, "war": 2
+        },
+        {
+          "from": 1828,
+          "govText": { "en": "Queen Ranavalona I closed the kingdom to Europeans, persecuted Christians and drove her people hard with wars and forced labour.", "es": "La reina Ranavalona I cerró el reino a los europeos, persiguió a los cristianos y exigió mucho a su pueblo con guerras y trabajo forzado." },
+          "literacy": 2, "unfree": 20, "war": 2
+        },
+        {
+          "from": 1861,
+          "govText": { "en": "Prime Minister Rainilaiarivony ruled for over 30 years, marrying three queens in turn; a law code and mission schools modernised the kingdom.", "es": "El primer ministro Rainilaiarivony gobernó más de 30 años, casado sucesivamente con tres reinas; un código de leyes y las escuelas misioneras modernizaron el reino." },
+          "beliefs": { "en": "From 1869 the queen and court were Protestant Christians and the sampy were burned; ancestors were still honoured at the tombs.", "es": "Desde 1869 la reina y la corte eran cristianas protestantes y los sampy fueron quemados; los ancestros se seguían honrando en las tumbas." },
+          "women": { "en": "Women owned and inherited property and could divorce; four queens reigned from 1828 to 1897, though prime ministers held much of the power.", "es": "Las mujeres tenían y heredaban bienes y podían divorciarse; cuatro reinas reinaron de 1828 a 1897, aunque los primeros ministros tenían gran parte del poder." },
+          "literacy": 10, "unfree": 30
+        },
+        {
+          "from": 1895,
+          "govText": { "en": "France took Antananarivo in 1895, ended the monarchy in 1897 and exiled Queen Ranavalona III; the menalamba rising against French rule was crushed.", "es": "Francia tomó Antananarivo en 1895, abolió la monarquía en 1897 y desterró a la reina Ranavalona III; la rebelión menalamba contra los franceses fue aplastada." },
+          "beliefs": { "en": "From 1869 the queen and court were Protestant Christians and the sampy were burned; ancestors were still honoured at the tombs.", "es": "Desde 1869 la reina y la corte eran cristianas protestantes y los sampy fueron quemados; los ancestros se seguían honrando en las tumbas." },
+          "women": { "en": "Women owned and inherited property and could divorce; four queens reigned from 1828 to 1897, though prime ministers held much of the power.", "es": "Las mujeres tenían y heredaban bienes y podían divorciarse; cuatro reinas reinaron de 1828 a 1897, aunque los primeros ministros tenían gran parte del poder." },
+          "gov": "colony",
+          "literacy": 15, "unfree": 3, "war": 2
+        }
+      ],
+      "sources": [
+        "Campbell, An Economic History of Imperial Madagascar, 1750–1895 (2005)",
+        "Larson, History and Memory in the Age of Enslavement: Becoming Merina in Highland Madagascar, 1770–1822 (2000)",
+        "Randrianja and Ellis, Madagascar: A Short History (2009)"
+      ]
+    },
+    {
+      "id": "swahili-coast",
+      "name": { "en": "The Swahili coast", "es": "La costa suajili" },
+      "names": ["Islamic city-states", "Zanzibar", "Sultanate of Zanzibar", "Sultinate of Zanzibar"],
+      "from": 1000, "to": 1900,
+      "base": {
+        "gov": "city-states",
+        "govText": { "en": "Dozens of stone towns, Kilwa, Mombasa, Malindi, Lamu and Pate among them, each under its own Muslim sultan or a council of leading families.", "es": "Decenas de ciudades de piedra, entre ellas Kilwa, Mombasa, Malindi, Lamu y Pate, cada una bajo su propio sultán musulmán o un consejo de familias principales." },
+        "food": "rice",
+        "foodText": { "en": "Rice and sorghum cooked with coconut milk, fish and octopus, bananas and mangoes, spices from the Indian Ocean trade; beef and goat at feasts.", "es": "Arroz y sorgo cocidos con leche de coco, pescado y pulpo, plátanos y mangos, especias del comercio del océano Índico; carne de res y de cabra en las fiestas." },
+        "family": "niger-congo",
+        "langs": [{ "en": "Swahili", "es": "suajili" }, { "en": "Arabic", "es": "árabe" }],
+        "beliefs": { "en": "Sunni Islam, with coral-stone mosques in every town; older beliefs in spirits lived on in healing rites and spirit possession.", "es": "Islam suní, con mezquitas de piedra coralina en cada ciudad; las viejas creencias en espíritus seguían vivas en ritos de curación y posesión." },
+        "women": { "en": "Patrician women lived secluded in stone houses and went out veiled; poorer and enslaved women farmed and worked in the streets; Islamic law gave inheritance rights.", "es": "Las mujeres patricias vivían recluidas en casas de piedra y salían con velo; las pobres y las esclavas cultivaban y trabajaban en la calle; la ley islámica les daba derecho a heredar." },
+        "daily": { "en": "Townspeople lived in coral-stone or mud-and-thatch houses by the sea. Merchants traded gold, ivory and slaves from the interior for Indian cloth, beads and Chinese porcelain, sailing dhows with the monsoon winds.", "es": "Los habitantes vivían en casas de piedra coralina o de barro y paja junto al mar. Los mercaderes cambiaban oro, marfil y esclavos del interior por telas indias, cuentas y porcelana china, navegando en dhows con los monzones." },
+        "life": 30, "adult": 53, "child": 40, "gdp": 1000, "literacy": 8, "height": 165, "unfree": 15, "war": 1
+      },
+      "eras": [
+        {
+          "from": 1000,
+          "govText": { "en": "Small trading towns of Swahili-speaking Muslims, such as Shanga, Manda and early Kilwa, under local rulers and leading families.", "es": "Pequeñas ciudades comerciales de musulmanes de habla suajili, como Shanga, Manda y la primera Kilwa, bajo gobernantes locales y familias principales." },
+          "gdp": 900, "literacy": 5, "unfree": 10
+        },
+        {
+          "from": 1250,
+          "daily": { "en": "Kilwa controlled the gold of Sofala, minted copper coins and built the palace of Husuni Kubwa; in 1331 Ibn Battuta called it one of the most beautiful towns in the world.", "es": "Kilwa controlaba el oro de Sofala, acuñaba monedas de cobre y construyó el palacio de Husuni Kubwa; en 1331 Ibn Battuta la llamó una de las ciudades más bellas del mundo." },
+          "gdp": 1100
+        },
+        {
+          "from": 1505,
+          "govText": { "en": "The Portuguese sacked Kilwa and Mombasa in 1505 and taxed trade from their forts; Malindi became their ally. Later they built Fort Jesus at Mombasa.", "es": "Los portugueses saquearon Kilwa y Mombasa en 1505 y cobraban impuestos al comercio desde sus fuertes; Malindi se volvió su aliada. Luego levantaron el Fuerte Jesús en Mombasa." },
+          "gdp": 900, "war": 2
+        },
+        {
+          "from": 1698,
+          "govText": { "en": "The Omani Arabs, who drove out the Portuguese in 1698, ruled the coast through governors; the Mazrui family made Mombasa almost independent.", "es": "Los árabes de Omán, que expulsaron a los portugueses en 1698, gobernaban la costa mediante gobernadores; la familia Mazrui hizo de Mombasa una ciudad casi independiente." },
+          "gov": "empire",
+          "gdp": 950
+        },
+        {
+          "from": 1840,
+          "govText": { "en": "Sultan Said moved his capital from Muscat to Zanzibar in 1840; Indian financiers and Arab planters grew rich on cloves, ivory and the slave trade.", "es": "El sultán Said trasladó su capital de Mascate a Zanzíbar en 1840; financieros indios y hacendados árabes se enriquecieron con el clavo, el marfil y la trata de esclavos." },
+          "gov": "kingdom",
+          "daily": { "en": "Caravans of porters walked for months to the Great Lakes and the Congo for ivory and captives. On Zanzibar and Pemba, enslaved people grew most of the cloves in the world.", "es": "Caravanas de porteadores caminaban meses hasta los Grandes Lagos y el Congo en busca de marfil y cautivos. En Zanzíbar y Pemba, personas esclavizadas cultivaban la mayor parte del clavo del mundo." },
+          "gdp": 950, "unfree": 35
+        },
+        {
+          "from": 1873,
+          "govText": { "en": "The Busaidi sultans ruled the coast from Zanzibar; Britain made them close the great slave market in 1873, but slavery itself went on.", "es": "Los sultanes busaidíes gobernaban la costa desde Zanzíbar; Gran Bretaña les obligó a cerrar el gran mercado de esclavos en 1873, pero la esclavitud continuó." },
+          "gov": "kingdom",
+          "daily": { "en": "Caravans of porters walked for months to the Great Lakes and the Congo for ivory and captives. On Zanzibar and Pemba, enslaved people grew most of the cloves in the world.", "es": "Caravanas de porteadores caminaban meses hasta los Grandes Lagos y el Congo en busca de marfil y cautivos. En Zanzíbar y Pemba, personas esclavizadas cultivaban la mayor parte del clavo del mundo." },
+          "gdp": 950, "unfree": 35
+        },
+        {
+          "from": 1890,
+          "govText": { "en": "Zanzibar became a British protectorate in 1890 and ended slavery in 1897; Germany took the mainland coast after crushing the Abushiri revolt of 1888–89.", "es": "Zanzíbar fue protectorado británico desde 1890 y abolió la esclavitud en 1897; Alemania tomó la costa continental tras aplastar la revuelta de Abushiri de 1888–89." },
+          "gov": "colony",
+          "daily": { "en": "Caravans of porters walked for months to the Great Lakes and the Congo for ivory and captives. On Zanzibar and Pemba, enslaved people grew most of the cloves in the world.", "es": "Caravanas de porteadores caminaban meses hasta los Grandes Lagos y el Congo en busca de marfil y cautivos. En Zanzíbar y Pemba, personas esclavizadas cultivaban la mayor parte del clavo del mundo." },
+          "gdp": 950, "unfree": 20
+        }
+      ],
+      "sources": [
+        "Horton and Middleton, The Swahili: The Social Landscape of a Mercantile Society (2000)",
+        "Chittick, Kilwa: An Islamic Trading City on the East African Coast (1974)",
+        "Sheriff, Slaves, Spices and Ivory in Zanzibar (1987)",
+        "Iliffe, Africans: The History of a Continent (2017)"
+      ]
+    },
+    {
+      "id": "zimbabwe-plateau",
+      "name": { "en": "Great Zimbabwe and the Shona states", "es": "Gran Zimbabue y los estados shona" },
+      "names": ["Great Zimbabwe", "Mwenemutapa", "Rozwi", "Shona"],
+      "from": 1000, "to": 1900,
+      "base": {
+        "gov": "kingdom",
+        "govText": { "en": "A sacred king lived apart on a walled hill with his wives and spirit mediums, and ruled chiefs who sent tribute in cattle, ivory and gold.", "es": "Un rey sagrado vivía apartado en una colina amurallada con sus esposas y médiums, y gobernaba a jefes que le enviaban tributo en ganado, marfil y oro." },
+        "food": "millet",
+        "foodText": { "en": "Sorghum and finger-millet porridge with cowpeas, groundnuts, pumpkins and greens; beef for the rich, who owned the great herds; maize spread after 1600.", "es": "Gachas de sorgo y mijo africano con caupí, maní, calabazas y hojas; carne para los ricos, dueños de los grandes rebaños; el maíz se extendió después de 1600." },
+        "family": "niger-congo",
+        "langs": [{ "en": "Shona", "es": "shona" }, { "en": "Kalanga", "es": "kalanga" }],
+        "beliefs": { "en": "Mwari, the high god, spoke through oracles in the Matopo hills; ancestral spirits, the mhondoro, guided kings through mediums.", "es": "Mwari, el dios supremo, hablaba por oráculos en las colinas de Matopo; los espíritus ancestrales, los mhondoro, guiaban a los reyes por medio de médiums." },
+        "women": { "en": "Women farmed, brewed beer and made pots; men herded cattle and paid them as bridewealth; a king's many wives tied chiefs to him, and royal women held titles.", "es": "Las mujeres cultivaban, hacían cerveza y cerámica; los hombres cuidaban el ganado y lo entregaban por las novias; las muchas esposas del rey lo unían a los jefes, y las mujeres reales tenían títulos." },
+        "daily": { "en": "Most people lived in round huts of daga mud in villages, farming millet and herding cattle. In the dry season men dug and panned for gold and hunted elephants for ivory to sell to traders from the coast.", "es": "Casi todos vivían en chozas redondas de barro, el daga, en aldeas, cultivando mijo y criando ganado. En la estación seca los hombres excavaban y lavaban oro y cazaban elefantes por el marfil para vender a los mercaderes de la costa." },
+        "life": 30, "adult": 53, "child": 40, "gdp": 850, "literacy": 0, "height": 166, "unfree": 5, "war": 1
+      },
+      "eras": [
+        {
+          "from": 1000,
+          "gov": "chiefdom",
+          "govText": { "en": "Chiefdoms of cattle-keeping farmers; to the south, the kings of Mapungubwe grew rich on gold and ivory sent to the Indian Ocean.", "es": "Jefaturas de agricultores ganaderos; al sur, los reyes de Mapungubwe se enriquecían con el oro y el marfil que enviaban al océano Índico." },
+          "gdp": 800
+        },
+        {
+          "from": 1250,
+          "govText": { "en": "Kings ruled from Great Zimbabwe, whose granite walls, built without mortar, enclosed a town of perhaps 10,000 to 18,000 people.", "es": "Los reyes gobernaban desde Gran Zimbabue, cuyas murallas de granito, hechas sin argamasa, rodeaban una ciudad de quizá 10.000 a 18.000 personas." },
+          "gdp": 900
+        },
+        {
+          "from": 1450,
+          "govText": { "en": "The Mwenemutapa ruled the northern plateau from the Zambezi valley; Great Zimbabwe was left empty, and the Torwa kings built Khami in the south-west.", "es": "El Mwenemutapa gobernaba la meseta norte desde el valle del Zambeze; Gran Zimbabue quedó vacía y los reyes torwa construyeron Khami en el suroeste." }
+        },
+        {
+          "from": 1530,
+          "govText": { "en": "The Mwenemutapa ruled the north and the Torwa the south-west; Portuguese traders came up the Zambezi to Sena and Tete to buy gold at fairs.", "es": "El Mwenemutapa gobernaba el norte y los torwa el suroeste; mercaderes portugueses subían por el Zambeze hasta Sena y Tete para comprar oro en ferias." }
+        },
+        {
+          "from": 1629,
+          "govText": { "en": "The Mwenemutapa became a Portuguese vassal in 1629, and Portuguese adventurers seized land; in the south-west, the Torwa kings still ruled from stone towns.", "es": "El Mwenemutapa se volvió vasallo de Portugal en 1629 y aventureros portugueses se apoderaron de tierras; en el suroeste, los reyes torwa aún gobernaban desde ciudades de piedra." },
+          "war": 2
+        },
+        {
+          "from": 1684,
+          "govText": { "en": "Changamire Dombo founded the Rozvi state, drove the Portuguese from the plateau's gold fairs in 1693 and ruled the south-west from stone-walled towns.", "es": "Changamire Dombo fundó el estado rozvi, expulsó a los portugueses de las ferias de oro de la meseta en 1693 y gobernó el suroeste desde ciudades amuralladas." }
+        },
+        {
+          "from": 1830,
+          "govText": { "en": "Nguni armies from the south broke the Rozvi state in the 1830s; Shona chiefdoms ruled themselves, some paying tribute to the Ndebele king.", "es": "Ejércitos nguni del sur destruyeron el estado rozvi en la década de 1830; las jefaturas shona se gobernaban solas, algunas pagando tributo al rey ndebele." },
+          "gov": "chiefdom",
+          "war": 2
+        },
+        {
+          "from": 1890,
+          "govText": { "en": "From 1890 Cecil Rhodes's British South Africa Company seized the land; the Shona and Ndebele rising of 1896–97 was crushed.", "es": "Desde 1890 la Compañía Británica de Sudáfrica de Cecil Rhodes se adueñó de la tierra; el levantamiento shona y ndebele de 1896–97 fue aplastado." },
+          "gov": "colony",
+          "war": 2
+        }
+      ],
+      "sources": [
+        "Pikirayi, The Zimbabwe Culture: Origins and Decline of Southern Zambezian States (2001)",
+        "Beach, The Shona and Zimbabwe 900–1850 (1980)",
+        "Huffman, Handbook to the Iron Age (2007)",
+        "Iliffe, Africans: The History of a Continent (2017)"
+      ]
+    }
+  ]
+}

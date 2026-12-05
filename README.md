@@ -1315,7 +1315,7 @@ historians' and economists' estimates (the Maddison Project, Scheidel, Morris, B
 profile), matched to the polities of the border maps by name or by place; the checker catches values out of range,
 texts too long, names not on the maps and overlapping profiles. From 1800, Gapminder's life expectancy, income and
 child mortality (CC BY 4.0) and Our World in Data's Regimes of the World (V-Dem, CC BY 4.0) by today's countries,
-weighted by the people of each polity (HYDE's population grid).
+each country under a polity weighted by its people then (Our World in Data's population, `then/population.json`).
 
 **Lives on the map** (`scripts/data/lives/`, one file per person in the format of `scripts/data/lives/README.md`,
 built by `scripts/data/build-conflicts.mjs --kind lives`): written from Wikipedia and the sources each life lists,

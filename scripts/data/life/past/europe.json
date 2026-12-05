@@ -1,0 +1,1165 @@
+{
+  "region": "europe",
+  "profiles": [
+    {
+      "id": "greek-city-states",
+      "name": {"en": "The Greeks", "es": "Los griegos"},
+      "names": ["Greek city-states", "Greek colonies", "Crete"],
+      "from": -1500,
+      "to": -300,
+      "base": {
+        "gov": "city-states",
+        "govText": {"en": "Hundreds of independent cities: a democracy of men citizens in Athens, oligarchies in many, two kings and a council of elders in Sparta.", "es": "Cientos de ciudades independientes: una democracia de varones ciudadanos en Atenas, oligarquías en muchas, dos reyes y un consejo de ancianos en Esparta."},
+        "food": "wheat",
+        "foodText": {"en": "Barley porridge and bread, olives and oil, wine mixed with water, figs, lentils, cheese and fish; meat mostly at sacrifices.", "es": "Gachas y pan de cebada, aceitunas y aceite, vino mezclado con agua, higos, lentejas, queso y pescado; carne sobre todo en los sacrificios."},
+        "family": "indo-european",
+        "langs": [{"en": "Ancient Greek", "es": "griego antiguo"}],
+        "beliefs": {"en": "The Olympian gods, Zeus, Athena and Apollo; sacrifices, oracles such as Delphi, and festivals like the Olympic Games.", "es": "Los dioses olímpicos, Zeus, Atenea y Apolo; sacrificios, oráculos como el de Delfos y fiestas como los Juegos Olímpicos."},
+        "women": {"en": "Citizen women could not vote and owned little; they married at about 14 men of about 30. In Athens they mostly stayed home; Spartan women were freer.", "es": "Las ciudadanas no votaban y tenían pocos bienes; se casaban hacia los 14 con hombres de unos 30. En Atenas casi no salían de casa; las espartanas eran más libres."},
+        "daily": {"en": "Most people farmed small plots of grain, olives and vines. Men met in the agora to trade and argue about politics, and slaves did much of the hard work.", "es": "La mayoría cultivaba pequeñas parcelas de cereal, olivos y vides. Los hombres se reunían en el ágora para comerciar y discutir de política, y los esclavos hacían gran parte del trabajo duro."},
+        "life": 27,
+        "adult": 55,
+        "child": 40,
+        "gdp": 1300,
+        "literacy": 8,
+        "height": 168,
+        "unfree": 30,
+        "war": 2
+      },
+      "eras": [
+        {"from": -1500, "gov": "kingdom", "govText": {"en": "Mycenaean palace kingdoms: a king (wanax) ruled from his palace, with scribes counting every jar of oil and sheep.", "es": "Reinos micénicos de palacio: un rey (wanax) gobernaba desde su palacio, con escribas que contaban cada jarra de aceite y cada oveja."}, "langs": [{"en": "Mycenaean Greek", "es": "griego micénico"}], "beliefs": {"en": "Early forms of the Greek gods, Zeus, Poseidon and Hera, worshipped with offerings at the palaces.", "es": "Formas tempranas de los dioses griegos, Zeus, Poseidón y Hera, adorados con ofrendas en los palacios."}, "gdp": 1000, "literacy": 1, "unfree": 20, "war": 2, "pop": 600000},
+        {"from": -1100, "gov": "chiefdom", "govText": {"en": "After the palaces fell, small communities under local chiefs (basileis); writing was forgotten.", "es": "Tras la caída de los palacios, pequeñas comunidades bajo jefes locales (basileis); la escritura se olvidó."}, "gdp": 850, "literacy": 0, "unfree": 10, "war": 2, "life": 25, "pop": 400000},
+        {"from": -750, "gdp": 1050, "literacy": 4, "unfree": 20, "pop": 1500000, "govText": {"en": "Cities ruled by noble families or tyrants; Greeks founded colonies all around the Mediterranean and Black Sea.", "es": "Ciudades gobernadas por familias nobles o tiranos; los griegos fundaron colonias por todo el Mediterráneo y el mar Negro."}},
+        {"from": -508, "gdp": 1300, "pop": 3000000},
+        {"from": -490, "war": 3},
+        {"from": -478, "war": 2, "gdp": 1500, "height": 170, "literacy": 10},
+        {"from": -338, "gov": "kingdom", "govText": {"en": "The cities kept their councils, but the kings of Macedon, Philip and then Alexander and his successors, held the real power.", "es": "Las ciudades conservaron sus consejos, pero los reyes de Macedonia, Filipo y luego Alejandro y sus sucesores, tenían el poder real."}, "war": 3}
+      ],
+      "sources": [
+        "Ober, The Rise and Fall of Classical Greece (2015)",
+        "Scheidel, Morris and Saller (eds.), The Cambridge Economic History of the Greco-Roman World (2007)",
+        "Harris, Ancient Literacy (1989)",
+        "Maddison Project Database 2023 (Greece, AD 1)"
+      ]
+    },
+    {
+      "id": "northern-forest-hunters",
+      "name": {"en": "Hunter-fishers of the northern forests", "es": "Cazadores y pescadores de los bosques del norte"},
+      "names": ["Early combware", "Narva", "Volga-Kamm", "Nemay", "Finno-Ugric taiga hunter-gatherers", "Permians"],
+      "from": -5000,
+      "to": 1200,
+      "base": {
+        "gov": "band",
+        "govText": {"en": "No rulers: bands of related families, with elders and shamans, moving between winter houses and summer fishing camps.", "es": "Sin gobernantes: bandas de familias emparentadas, con ancianos y chamanes, que se movían entre casas de invierno y campamentos de pesca de verano."},
+        "food": "foraging",
+        "foodText": {"en": "Elk, reindeer and beaver, salmon, pike and whitefish from rivers and lakes, seal on the coasts, berries, nuts and mushrooms; fish dried or smoked for winter.", "es": "Alce, reno y castor, salmón, lucio y corégono de ríos y lagos, foca en las costas, bayas, nueces y hongos; pescado secado o ahumado para el invierno."},
+        "family": "uralic",
+        "langs": [{"en": "Early Finno-Ugric languages", "es": "lenguas fino-ugrias tempranas"}],
+        "beliefs": {"en": "Spirits in animals, forests and waters; shamans travelled to the spirit world; bears were honoured with feasts and careful burial.", "es": "Espíritus en animales, bosques y aguas; los chamanes viajaban al mundo de los espíritus; los osos se honraban con banquetes y entierros cuidadosos."},
+        "women": {"en": "Women gathered, fished, prepared hides, sewed clothes and made pottery; bands were small and fairly equal, though men led the hunt.", "es": "Las mujeres recolectaban, pescaban, preparaban pieles, cosían la ropa y hacían cerámica; las bandas eran pequeñas y bastante igualitarias, aunque los hombres dirigían la caza."},
+        "daily": {"en": "Families moved with the seasons: winter in half-buried log houses, summer at fishing camps. Men hunted elk with bows and skis; women dried fish, picked berries and sewed furs. Hunger came in late winter and spring.", "es": "Las familias se movían con las estaciones: el invierno en casas de troncos semienterradas, el verano en campamentos de pesca. Los hombres cazaban alces con arco y esquís; las mujeres secaban pescado, recogían bayas y cosían pieles. El hambre llegaba al final del invierno."},
+        "life": 31,
+        "adult": 55,
+        "child": 42,
+        "gdp": 550,
+        "literacy": 0,
+        "height": 165,
+        "unfree": 0,
+        "war": 1
+      },
+      "eras": [
+        {"from": -5000, "family": "other", "langs": [{"en": "Unknown languages", "es": "lenguas desconocidas"}], "govText": {"en": "Comb Ware and Narva peoples: the first potters of the forest, still hunters and fishers, living in villages of pit houses by lakes.", "es": "Pueblos de la cerámica de peine y de Narva: los primeros alfareros del bosque, aún cazadores y pescadores, en aldeas de casas hundidas junto a los lagos."}},
+        {"from": -2500, "pop": 100000},
+        {"from": 600, "gov": "chiefdom", "govText": {"en": "Clans and small chiefdoms of Permic and Ugric peoples; some paid furs as tribute to the Volga Bulgars and later to Novgorod.", "es": "Clanes y pequeñas jefaturas de pueblos pérmicos y ugrios; algunos pagaban tributo en pieles a los búlgaros del Volga y luego a Nóvgorod."}, "langs": [{"en": "Permic languages", "es": "lenguas pérmicas"}, {"en": "Ugric languages", "es": "lenguas ugrias"}, {"en": "Samoyedic languages", "es": "lenguas samoyedas"}], "foodText": {"en": "Game, fish and berries, with small fields of barley and rye in the south; squirrel, sable and marten furs traded for iron, salt and silver.", "es": "Caza, pescado y bayas, con pequeños campos de cebada y centeno en el sur; pieles de ardilla, marta y cebellina cambiadas por hierro, sal y plata."}, "gdp": 600, "war": 1}
+      ],
+      "sources": [
+        "Zvelebil (ed.), Hunters in Transition: Mesolithic Societies of Temperate Eurasia (1986)",
+        "Price, Ancient Scandinavia (2015)",
+        "Golden, An Introduction to the History of the Turkic Peoples (1992)"
+      ]
+    },
+    {
+      "id": "early-farmers",
+      "name": {"en": "Europe's first farmers", "es": "Los primeros agricultores de Europa"},
+      "names": ["Funnel-Beaker", "Stentinello culture", "La Almagra culture", "Dimini"],
+      "from": -5500,
+      "to": -3500,
+      "base": {
+        "gov": "chiefdom",
+        "govText": {"en": "Villages of related families led by elders; no kings, towns or writing. Some groups joined to build great stone tombs.", "es": "Aldeas de familias emparentadas guiadas por ancianos; sin reyes, ciudades ni escritura. Algunos grupos se unían para levantar grandes tumbas de piedra."},
+        "food": "wheat",
+        "foodText": {"en": "Emmer and einkorn wheat, barley, peas and lentils, cattle, sheep, goats and pigs, milk and cheese; still some hunting, fishing and gathering.", "es": "Trigo escanda y esprilla, cebada, arvejas y lentejas, vacas, ovejas, cabras y cerdos, leche y queso; todavía algo de caza, pesca y recolección."},
+        "family": "other",
+        "langs": [{"en": "Unknown languages of the first farmers", "es": "lenguas desconocidas de los primeros agricultores"}],
+        "beliefs": {"en": "Ancestors honoured in great stone tombs; clay figurines; axes and pots offered in bogs and rivers.", "es": "Antepasados honrados en grandes tumbas de piedra; figurillas de barro; hachas y vasijas ofrecidas en pantanos y ríos."},
+        "women": {"en": "Women ground grain for hours each day, made pots and cloth, and bore many children; graves show little difference in wealth between men and women.", "es": "Las mujeres molían grano durante horas cada día, hacían vasijas y telas y tenían muchos hijos; las tumbas muestran poca diferencia de riqueza entre hombres y mujeres."},
+        "daily": {"en": "Families lived in timber longhouses or mud-brick houses with their animals close by, clearing forest with stone axes and fire, sowing small fields by hand and herding cattle. Gritty bread wore teeth down.", "es": "Las familias vivían en casas largas de madera o de adobe con sus animales cerca, abrían el bosque con hachas de piedra y fuego, sembraban a mano pequeños campos y cuidaban vacas. El pan arenoso gastaba los dientes."},
+        "life": 28,
+        "adult": 50,
+        "child": 45,
+        "gdp": 700,
+        "literacy": 0,
+        "height": 166,
+        "unfree": 0,
+        "war": 1
+      },
+      "eras": [
+        {"from": -5500, "pop": 2000000}
+      ],
+      "sources": [
+        "Whittle, Europe in the Neolithic: The Creation of New Worlds (1996)",
+        "Price (ed.), Europe's First Farmers (2000)",
+        "Koepke and Baten, The biological standard of living in Europe during the last two millennia, European Review of Economic History (2005)"
+      ]
+    },
+    {
+      "id": "minoans-cycladic",
+      "name": {"en": "Minoans and Cycladic islanders", "es": "Minoicos e isleños de las Cícladas"},
+      "names": ["Minoan", "Cycladic"],
+      "from": -4000,
+      "to": -1450,
+      "base": {
+        "gov": "kingdom",
+        "govText": {"en": "Rulers in great palaces such as Knossos and Phaistos, perhaps priest-kings; scribes kept records in Linear A, a script no one can read today.", "es": "Gobernantes en grandes palacios como Cnosos y Festo, quizá reyes sacerdotes; los escribas llevaban registros en lineal A, una escritura que hoy nadie sabe leer."},
+        "food": "wheat",
+        "foodText": {"en": "Barley and wheat bread, olives and oil, wine, figs, lentils and chickpeas, goat and sheep cheese, fish and octopus; honey to sweeten.", "es": "Pan de cebada y trigo, aceitunas y aceite, vino, higos, lentejas y garbanzos, queso de cabra y oveja, pescado y pulpo; miel para endulzar."},
+        "family": "other",
+        "langs": [{"en": "Minoan", "es": "minoico"}, {"en": "Unknown Aegean languages", "es": "lenguas egeas desconocidas"}],
+        "beliefs": {"en": "A great goddess, sacred bulls and double axes; offerings in caves and mountain-top shrines; bull-leaping as a ritual.", "es": "Una gran diosa, toros sagrados y hachas dobles; ofrendas en cuevas y santuarios de montaña; saltos sobre toros como rito."},
+        "women": {"en": "Women appear often in paintings as priestesses, dancers and spectators, richly dressed; they may have had more public roles than in later Greece.", "es": "Las mujeres aparecen a menudo en las pinturas como sacerdotisas, bailarinas y espectadoras, ricamente vestidas; quizá tuvieron más papel público que en la Grecia posterior."},
+        "daily": {"en": "Most people farmed and herded on terraced hillsides, or fished and sailed. Towns had stone houses of several rooms, drains and painted walls. Potters, weavers and sailors traded oil, wine and cloth to Egypt and the islands.", "es": "La mayoría cultivaba y pastoreaba en laderas de terrazas, o pescaba y navegaba. Las ciudades tenían casas de piedra de varias habitaciones, desagües y paredes pintadas. Alfareros, tejedores y marinos llevaban aceite, vino y telas a Egipto y las islas."},
+        "life": 30,
+        "adult": 55,
+        "child": 40,
+        "gdp": 1000,
+        "literacy": 2,
+        "height": 166,
+        "unfree": 10,
+        "war": 1
+      },
+      "eras": [
+        {"from": -4000, "gov": "chiefdom", "govText": {"en": "Farming villages led by elders and heads of families; no palaces or writing yet.", "es": "Aldeas agrícolas guiadas por ancianos y jefes de familia; aún sin palacios ni escritura."}, "gdp": 750, "literacy": 0, "unfree": 0, "pop": 30000},
+        {"from": -3200, "gov": "chiefdom", "govText": {"en": "Small island villages of farmers, fishers and sailors under local chiefs; Cycladic sculptors carved famous marble figures.", "es": "Pequeñas aldeas isleñas de agricultores, pescadores y marinos bajo jefes locales; los escultores cicládicos tallaban famosas figuras de mármol."}, "gdp": 850, "literacy": 0, "unfree": 5, "pop": 80000},
+        {"from": -1950, "pop": 250000}
+      ],
+      "sources": [
+        "Cunliffe, Europe Between the Oceans: 9000 BC–AD 1000 (2008)",
+        "Shelmerdine (ed.), The Cambridge Companion to the Aegean Bronze Age (2008)"
+      ]
+    },
+    {
+      "id": "steppe-bronze-age",
+      "name": {"en": "Bronze Age herders of the steppe", "es": "Pastores de la estepa en la Edad del Bronce"},
+      "names": ["Yamnaya culture", "Catacomb culture", "Sintashta"],
+      "from": -3300,
+      "to": -1800,
+      "base": {
+        "gov": "chiefdom",
+        "govText": {"en": "Clan chiefs, buried under great earth mounds (kurgans) with weapons, wagons and sacrificed animals.", "es": "Jefes de clan, enterrados bajo grandes túmulos de tierra (kurganes) con armas, carros y animales sacrificados."},
+        "food": "herding",
+        "foodText": {"en": "Milk, yoghurt and cheese from cattle, sheep and goats, beef and mutton, some horse meat, river fish and wild seeds; little grain.", "es": "Leche, yogur y queso de vacas, ovejas y cabras, carne de res y de cordero, algo de carne de caballo, pescado de río y semillas silvestres; poco grano."},
+        "family": "indo-european",
+        "langs": [{"en": "Proto-Indo-European", "es": "protoindoeuropeo"}],
+        "beliefs": {"en": "Sky gods and a cult of ancestors; chiefs buried in kurgans with wagons, horses or chariots for the afterlife.", "es": "Dioses del cielo y culto a los antepasados; jefes enterrados en kurganes con carros, caballos o carros de guerra para el más allá."},
+        "women": {"en": "Wealth was in cattle held by men, and wives went to live with the husband's clan; some women were still buried with rich goods.", "es": "La riqueza era el ganado en manos de los hombres, y las esposas se iban a vivir con el clan del marido; aun así, algunas mujeres se enterraban con ricos ajuares."},
+        "daily": {"en": "Families lived in camps and ox wagons, moving herds between river valleys and open grassland. Herders watched cattle and sheep, women milked, made cheese and wove wool, and raids for cattle were common.", "es": "Las familias vivían en campamentos y carretas de bueyes, moviendo los rebaños entre valles de ríos y praderas abiertas. Los pastores cuidaban vacas y ovejas, las mujeres ordeñaban, hacían queso y tejían lana, y los robos de ganado eran frecuentes."},
+        "life": 30,
+        "adult": 52,
+        "child": 40,
+        "gdp": 800,
+        "literacy": 0,
+        "height": 174,
+        "unfree": 0,
+        "war": 2
+      },
+      "eras": [
+        {"from": -3300, "pop": 300000},
+        {"from": -2600, "govText": {"en": "Herding clans buried their chiefs in side chambers of kurgans; in the southern Urals, Sintashta's walled villages built the first chariots.", "es": "Los clanes pastores enterraban a sus jefes en cámaras laterales de los kurganes; en el sur de los Urales, las aldeas amuralladas de Sintashta crearon los primeros carros de guerra."}, "langs": [{"en": "Early Indo-European languages", "es": "lenguas indoeuropeas tempranas"}, {"en": "Proto-Indo-Iranian", "es": "protoindoiranio"}], "height": 172}
+      ],
+      "sources": [
+        "Anthony, The Horse, the Wheel, and Language (2007)",
+        "Mallory, In Search of the Indo-Europeans (1989)",
+        "Koryakova and Epimakhov, The Urals and Western Siberia in the Bronze and Iron Ages (2007)"
+      ]
+    },
+    {
+      "id": "cimmerians",
+      "name": {"en": "Timber-grave herders and Cimmerians", "es": "Pastores de las tumbas de madera y cimerios"},
+      "names": ["Cimerians"],
+      "from": -1800,
+      "to": -650,
+      "base": {
+        "gov": "chiefdom",
+        "govText": {"en": "Chiefs of clans and tribes, buried in log-lined graves under mounds; no towns or writing.", "es": "Jefes de clanes y tribus, enterrados en tumbas forradas de troncos bajo túmulos; sin ciudades ni escritura."},
+        "food": "herding",
+        "foodText": {"en": "Milk, cheese, beef and mutton, millet and barley grown by the rivers, fish from the Dnieper, Don and Volga; horse meat at feasts.", "es": "Leche, queso, carne de res y de cordero, mijo y cebada sembrados junto a los ríos, pescado del Dniéper, el Don y el Volga; carne de caballo en los banquetes."},
+        "family": "indo-european",
+        "langs": [{"en": "Early Iranian languages", "es": "lenguas iranias tempranas"}],
+        "beliefs": {"en": "Sky and fire gods and the ancestors; horses sacrificed at funerals; offerings at barrow graves.", "es": "Dioses del cielo y del fuego y los antepasados; caballos sacrificados en los funerales; ofrendas en los túmulos."},
+        "women": {"en": "Families were led by men, and wives joined the husband's clan; women milked, made cheese and felt, and raised the children.", "es": "Las familias las dirigían los hombres, y las esposas se unían al clan del marido; las mujeres ordeñaban, hacían queso y fieltro y criaban a los hijos."},
+        "daily": {"en": "Families wintered in log-framed houses half dug into the ground near rivers and drove cattle and sheep to the grasslands in summer. Bronze sickles cut small fields of millet and barley.", "es": "Las familias invernaban en casas de troncos medio excavadas en la tierra cerca de los ríos y llevaban vacas y ovejas a las praderas en verano. Hoces de bronce segaban pequeños campos de mijo y cebada."},
+        "life": 30,
+        "adult": 52,
+        "child": 40,
+        "gdp": 800,
+        "literacy": 0,
+        "height": 170,
+        "unfree": 0,
+        "war": 2
+      },
+      "eras": [
+        {"from": -1800, "pop": 400000},
+        {"from": -950, "gov": "nomads", "govText": {"en": "Mounted warrior tribes, the Cimmerians, under kings; they raided across the Caucasus into Anatolia, as Assyrian letters tell.", "es": "Tribus de guerreros a caballo, los cimerios, bajo reyes; atacaban más allá del Cáucaso hasta Anatolia, según cartas asirias."}, "langs": [{"en": "Cimmerian", "es": "cimerio"}], "war": 3, "unfree": 5}
+      ],
+      "sources": [
+        "Anthony, The Horse, the Wheel, and Language (2007)",
+        "Cunliffe, The Scythians: Nomad Warriors of the Steppe (2019)"
+      ]
+    },
+    {
+      "id": "scythians",
+      "name": {"en": "Scythians", "es": "Escitas"},
+      "names": ["Proto-Scythian culture", "Scythians"],
+      "from": -750,
+      "to": 200,
+      "base": {
+        "gov": "nomads",
+        "govText": {"en": "Royal Scythians: a king and nobles of horse-riding clans who took tribute from farming peoples and Greek towns of the Black Sea.", "es": "Escitas reales: un rey y nobles de clanes jinetes que cobraban tributo a pueblos agricultores y a ciudades griegas del mar Negro."},
+        "food": "herding",
+        "foodText": {"en": "Mare's milk, cheese, mutton and horse meat; grain from the farmers of the forest-steppe; wine from Greek traders for the rich.", "es": "Leche de yegua, queso, carne de cordero y de caballo; grano de los agricultores de la estepa boscosa; vino de mercaderes griegos para los ricos."},
+        "family": "indo-european",
+        "langs": [{"en": "Scythian", "es": "escita"}],
+        "beliefs": {"en": "Tabiti, goddess of the hearth, Papaios the sky father, and a war god worshipped as a sword; kings buried with horses and servants.", "es": "Tabiti, diosa del hogar, Papaios, el padre cielo, y un dios de la guerra adorado como una espada; reyes enterrados con caballos y sirvientes."},
+        "women": {"en": "Women rode, and some fought: many graves with weapons are women's, the root of Greek tales of Amazons. Rich men had several wives.", "es": "Las mujeres montaban y algunas combatían: muchas tumbas con armas son de mujeres, origen de los relatos griegos de amazonas. Los hombres ricos tenían varias esposas."},
+        "daily": {"en": "Most herding families lived in felt-covered wagons, following their sheep and horses across the grasslands. Boys learned to ride and shoot. Farmers under Scythian rule grew wheat that was sold to the Greeks.", "es": "La mayoría de las familias pastoras vivía en carros cubiertos de fieltro, siguiendo a sus ovejas y caballos por las praderas. Los niños aprendían a montar y disparar. Los agricultores bajo dominio escita cultivaban trigo que se vendía a los griegos."},
+        "life": 30,
+        "adult": 52,
+        "child": 40,
+        "gdp": 900,
+        "literacy": 0,
+        "height": 170,
+        "unfree": 10,
+        "war": 2
+      },
+      "eras": [
+        {"from": -750, "pop": 500000, "war": 3},
+        {"from": -550, "pop": 800000, "gdp": 950},
+        {"from": -250, "govText": {"en": "Iranian-speaking nomad tribes, Sarmatians in the west and Saka further east, under their own chiefs; the old Scythian kings kept only Crimea.", "es": "Tribus nómadas de lengua irania, sármatas al oeste y sakas más al este, bajo sus propios jefes; los antiguos reyes escitas solo conservaron Crimea."}, "langs": [{"en": "Scythian", "es": "escita"}, {"en": "Sarmatian", "es": "sármata"}, {"en": "Saka", "es": "saka"}], "gdp": 900}
+      ],
+      "sources": [
+        "Rolle, The World of the Scythians (1989)",
+        "Cunliffe, The Scythians: Nomad Warriors of the Steppe (2019)",
+        "Sinor (ed.), The Cambridge History of Early Inner Asia (1990)"
+      ]
+    },
+    {
+      "id": "sarmatians-alans",
+      "name": {"en": "Sarmatians and Alans", "es": "Sármatas y alanos"},
+      "names": ["Sarmates", "Caucasian Alans"],
+      "from": -150,
+      "to": 600,
+      "base": {
+        "gov": "nomads",
+        "govText": {"en": "Tribes of horse-riding herders, such as the Roxolani, Iazyges and Alans, each under its own kings and nobles.", "es": "Tribus de pastores jinetes, como los roxolanos, los yácigos y los alanos, cada una con sus propios reyes y nobles."},
+        "food": "herding",
+        "foodText": {"en": "Mare's milk and cheese, mutton, beef and horse meat; millet and wheat bought or taken from farmers and Greek towns.", "es": "Leche y queso de yegua, carne de cordero, de res y de caballo; mijo y trigo comprados o tomados a agricultores y ciudades griegas."},
+        "family": "indo-european",
+        "langs": [{"en": "Sarmatian", "es": "sármata"}, {"en": "Alanic", "es": "alano"}],
+        "beliefs": {"en": "A war god worshipped as a naked sword stuck in the ground; fire and sun cults; diviners who read the future in willow rods.", "es": "Un dios de la guerra adorado como una espada desnuda clavada en el suelo; cultos al fuego y al sol; adivinos que leían el futuro en varas de sauce."},
+        "women": {"en": "Sarmatian women rode and fought; Greek writers said a girl could not marry until she had killed an enemy. Some women were buried as priestesses.", "es": "Las mujeres sármatas montaban y combatían; los griegos decían que una joven no podía casarse hasta matar a un enemigo. Algunas se enterraban como sacerdotisas."},
+        "daily": {"en": "Families lived in wagons and felt tents, moving herds between winter quarters by the rivers and summer pastures. Armoured nobles fought as heavy cavalry with long lances, hired by Rome and its enemies.", "es": "Las familias vivían en carros y tiendas de fieltro, moviendo los rebaños entre los cuarteles de invierno junto a los ríos y los pastos de verano. Los nobles con armadura luchaban como caballería pesada con lanzas largas, a sueldo de Roma y sus enemigos."},
+        "life": 30,
+        "adult": 52,
+        "child": 40,
+        "gdp": 900,
+        "literacy": 0,
+        "height": 171,
+        "unfree": 10,
+        "war": 2
+      },
+      "eras": [
+        {"from": -150, "pop": 500000},
+        {"from": 370, "govText": {"en": "The Huns crushed them in about 370: many Alans joined the Huns or went west with the Vandals; others kept the north Caucasus under their kings.", "es": "Tras ser aplastados por los hunos hacia 370, muchos alanos se unieron a ellos o fueron al oeste con los vándalos; otros conservaron los valles del Cáucaso norte bajo sus reyes."}, "war": 3}
+      ],
+      "sources": [
+        "Sinor (ed.), The Cambridge History of Early Inner Asia (1990)",
+        "Cunliffe, The Scythians: Nomad Warriors of the Steppe (2019)"
+      ]
+    },
+    {
+      "id": "bronze-age-central-europe",
+      "name": {"en": "Bronze Age farmers of central and western Europe", "es": "Agricultores de la Edad del Bronce de Europa central y occidental"},
+      "names": ["Beaker", "Únětice", "Urnfield cultures", "Lusatian culture"],
+      "from": -2600,
+      "to": -600,
+      "base": {
+        "gov": "chiefdom",
+        "govText": {"en": "Chiefs and warrior nobles ruling villages and valleys, buried under round barrows with bronze swords, gold and amber.", "es": "Jefes y nobles guerreros que mandaban sobre aldeas y valles, enterrados bajo túmulos redondos con espadas de bronce, oro y ámbar."},
+        "food": "wheat",
+        "foodText": {"en": "Emmer wheat, barley and millet as bread and porridge, beans and peas, beef, pork and mutton, milk and cheese; salt from mines traded far.", "es": "Trigo escanda, cebada y mijo en pan y gachas, habas y arvejas, carne de res, cerdo y cordero, leche y queso; sal de minas comerciada muy lejos."},
+        "family": "indo-european",
+        "langs": [{"en": "Early Indo-European languages", "es": "lenguas indoeuropeas tempranas"}],
+        "beliefs": {"en": "Sun and sky worship, seen in the Nebra sky disc and sun chariots; bronze swords and gold offered in rivers and bogs.", "es": "Culto al sol y al cielo, visible en el disco celeste de Nebra y los carros solares; espadas de bronce y oro ofrecidos en ríos y pantanos."},
+        "women": {"en": "Women's graves held bronze pins, spirals and belts that showed rank; many women married into distant villages, as their teeth show, while men stayed home.", "es": "Las tumbas de mujeres tenían alfileres, espirales y cinturones de bronce que mostraban su rango; muchas se casaban en aldeas lejanas, como revelan sus dientes, y los hombres se quedaban."},
+        "daily": {"en": "Most people lived in hamlets of timber longhouses, ploughing with oxen and keeping cattle and pigs. Smiths cast bronze tools and weapons from copper and tin carried hundreds of kilometres. Hillforts gave refuge in war.", "es": "La mayoría vivía en caseríos de casas largas de madera, araba con bueyes y criaba vacas y cerdos. Los herreros fundían herramientas y armas de bronce con cobre y estaño traídos de cientos de kilómetros. Los castros daban refugio en la guerra."},
+        "life": 29,
+        "adult": 52,
+        "child": 42,
+        "gdp": 850,
+        "literacy": 0,
+        "height": 170,
+        "unfree": 5,
+        "war": 2
+      },
+      "eras": [
+        {"from": -2600, "govText": {"en": "Families and clans under local leaders; Bell Beaker and Corded Ware people spread copper working, the horse and new languages; Stonehenge was rebuilt in stone.", "es": "Familias y clanes con líderes locales; los pueblos del vaso campaniforme y de la cerámica cordada difundieron el cobre, el caballo y nuevas lenguas; Stonehenge se rehízo en piedra."}, "langs": [{"en": "Early Indo-European languages", "es": "lenguas indoeuropeas tempranas"}, {"en": "Unknown older languages", "es": "lenguas antiguas desconocidas"}], "gdp": 750, "war": 1, "height": 171},
+        {"from": -2000, "gdp": 800},
+        {"from": -1300, "beliefs": {"en": "The dead were burned and their ashes buried in urns in large cemeteries; water birds and the sun boat were holy signs.", "es": "Los muertos se quemaban y sus cenizas se enterraban en urnas en grandes cementerios; las aves acuáticas y la barca solar eran signos sagrados."}, "gdp": 850, "war": 2, "height": 169, "pop": 5000000},
+        {"from": -800, "govText": {"en": "Chiefs in fortified hilltop and lake villages, such as Biskupin; iron came into use and salt and iron made new elites rich.", "es": "Jefes en aldeas fortificadas en colinas y lagos, como Biskupin; llegó el hierro, y la sal y el hierro enriquecieron a nuevas élites."}, "gdp": 850}
+      ],
+      "sources": [
+        "Harding, European Societies in the Bronze Age (2000)",
+        "Kristiansen and Larsson, The Rise of Bronze Age Society (2005)",
+        "Koepke and Baten, The biological standard of living in Europe during the last two millennia, European Review of Economic History (2005)"
+      ]
+    },
+    {
+      "id": "baltic-forest-farmers",
+      "name": {"en": "Farmers of the Baltic and Dnieper forests", "es": "Agricultores de los bosques del Báltico y el Dniéper"},
+      "names": ["N. European Bronze Age cultures", "Chernoles culture", "Milograd culture", "Plain-Pottery culture", "Brushed Pottery culture", "Bell-shaped burials culture", "Eastern Masurian culture", "Western Masurian culture", "Pomeranian culture", "Curonians", "Sambian-Nothangian culture"],
+      "from": -1700,
+      "to": 450,
+      "base": {
+        "gov": "chiefdom",
+        "govText": {"en": "Clans and villages under their own chiefs; many lived in small hillforts with wooden walls on lakeshores and river bluffs.", "es": "Clanes y aldeas con sus propios jefes; muchos vivían en pequeños castros con muros de madera a orillas de lagos y en barrancos de ríos."},
+        "food": "wheat",
+        "foodText": {"en": "Barley, millet and wheat porridge, peas, pork, beef and horse meat, milk, fish, game, honey and berries from the forest.", "es": "Gachas de cebada, mijo y trigo, arvejas, carne de cerdo, de res y de caballo, leche, pescado, caza, miel y bayas del bosque."},
+        "family": "indo-european",
+        "langs": [{"en": "Baltic languages", "es": "lenguas bálticas"}, {"en": "Early Slavic", "es": "eslavo temprano"}, {"en": "Finnic languages", "es": "lenguas fínicas"}],
+        "beliefs": {"en": "Gods of thunder, sky and earth, spirits of groves, springs and the household; the dead cremated, their ashes in urns.", "es": "Dioses del trueno, el cielo y la tierra, espíritus de bosques sagrados, fuentes y el hogar; los muertos se incineraban y sus cenizas iban en urnas."},
+        "women": {"en": "Women ran the house, the dairy, spinning and weaving; the eldest man led the family, and brides were exchanged or paid for between clans.", "es": "Las mujeres llevaban la casa, la lechería, el hilado y el tejido; el hombre mayor dirigía la familia, y las novias se intercambiaban o se pagaban entre clanes."},
+        "daily": {"en": "Families lived in log houses in small hillforts or open villages by rivers and lakes, burning forest for fields, keeping cattle and pigs, hunting and fishing. Amber from the Baltic shore was traded south for bronze.", "es": "Las familias vivían en casas de troncos dentro de pequeños castros o en aldeas abiertas junto a ríos y lagos, quemaban bosque para sembrar, criaban vacas y cerdos, cazaban y pescaban. El ámbar de la costa báltica se cambiaba al sur por bronce."},
+        "life": 29,
+        "adult": 52,
+        "child": 42,
+        "gdp": 750,
+        "literacy": 0,
+        "height": 170,
+        "unfree": 5,
+        "war": 1
+      },
+      "eras": [
+        {"from": -1700, "govText": {"en": "Farming and herding clans in the forests from the Baltic to the upper Volga; bronze was rare and imported, and most tools were still of stone and bone.", "es": "Clanes de agricultores y pastores en los bosques del Báltico al alto Volga; el bronce era escaso e importado, y casi todas las herramientas seguían siendo de piedra y hueso."}, "gdp": 700, "pop": 400000},
+        {"from": -800, "gdp": 750, "war": 2, "pop": 700000},
+        {"from": 1, "daily": {"en": "Villagers farmed, herded and hunted as before, but chiefs grew rich selling amber, furs and slaves along the Amber Road to the Roman Empire; Roman coins and glass reached the Baltic.", "es": "Los aldeanos cultivaban, criaban ganado y cazaban como antes, pero los jefes se enriquecían vendiendo ámbar, pieles y esclavos por la Ruta del Ámbar al Imperio romano; monedas y vidrio romanos llegaban al Báltico."}, "gdp": 800, "war": 1}
+      ],
+      "sources": [
+        "Gimbutas, The Balts (1963)",
+        "Dolukhanov, The Early Slavs: Eastern Europe from the Initial Settlement to the Kievan Rus (1996)",
+        "Harding, European Societies in the Bronze Age (2000)"
+      ]
+    },
+    {
+      "id": "ancient-iberians",
+      "name": {"en": "Peoples of ancient Iberia", "es": "Pueblos de la antigua Iberia"},
+      "names": ["Celtiberians"],
+      "from": -1800,
+      "to": -220,
+      "base": {
+        "gov": "chiefdom",
+        "govText": {"en": "Tribes and walled hilltop towns under chiefs and councils of elders; in the south, kings of Tartessos grew rich on silver.", "es": "Tribus y pueblos amurallados en lo alto de colinas, bajo jefes y consejos de ancianos; en el sur, los reyes de Tartessos se enriquecieron con la plata."},
+        "food": "wheat",
+        "foodText": {"en": "Barley and wheat bread and porridge, acorn flour in the hills, olives in the south, beans, sheep, goats and pigs, cheese and beer.", "es": "Pan y gachas de cebada y trigo, harina de bellota en las sierras, aceitunas en el sur, habas, ovejas, cabras y cerdos, queso y cerveza."},
+        "family": "other",
+        "langs": [{"en": "Iberian", "es": "íbero"}, {"en": "Celtiberian", "es": "celtíbero"}, {"en": "Tartessian", "es": "tartesio"}, {"en": "Proto-Basque", "es": "protovasco"}],
+        "beliefs": {"en": "Local gods of mountains, springs and war; bulls and horses sacred; warriors honoured with carved stone stelae.", "es": "Dioses locales de montañas, fuentes y la guerra; toros y caballos sagrados; guerreros honrados con estelas de piedra talladas."},
+        "women": {"en": "Families were led by men, but among some northern peoples women inherited land and chose brides for their brothers, Strabo said.", "es": "Las familias las dirigían los hombres, pero en algunos pueblos del norte las mujeres heredaban la tierra y elegían esposa para sus hermanos, según Estrabón."},
+        "daily": {"en": "Most families lived in hilltop villages of stone houses, farming terraces and herding sheep and goats. In the south, chiefs traded silver and copper with eastern sailors.", "es": "La mayoría de las familias vivía en aldeas de casas de piedra en colinas, cultivando terrazas y pastoreando ovejas y cabras. En el sur, los jefes comerciaban plata y cobre con marinos de Oriente."},
+        "life": 28,
+        "adult": 52,
+        "child": 42,
+        "gdp": 800,
+        "literacy": 0,
+        "height": 165,
+        "unfree": 5,
+        "war": 2
+      },
+      "eras": [
+        {"from": -1800, "govText": {"en": "Bronze Age chiefdoms such as El Argar in the south-east, with walled hilltop towns, rich chiefs and the first marked inequality.", "es": "Jefaturas de la Edad del Bronce como El Argar en el sureste, con pueblos amurallados en colinas, jefes ricos y las primeras grandes desigualdades."}, "langs": [{"en": "Unknown languages", "es": "lenguas desconocidas"}], "gdp": 750, "pop": 1000000},
+        {"from": -800, "daily": {"en": "Phoenicians founded Cádiz and Málaga and Greeks came later, bringing iron, the potter's wheel, wine and writing. Most people still farmed and herded in hill villages.", "es": "Los fenicios fundaron Cádiz y Málaga y luego llegaron los griegos, con el hierro, el torno de alfarero, el vino y la escritura. La mayoría seguía cultivando y pastoreando en aldeas de las sierras."}, "gdp": 850, "literacy": 1, "unfree": 10, "pop": 2000000}
+      ],
+      "sources": [
+        "Cunliffe, Europe Between the Oceans: 9000 BC–AD 1000 (2008)",
+        "Harding, European Societies in the Bronze Age (2000)"
+      ]
+    },
+    {
+      "id": "celts",
+      "name": {"en": "The Celts", "es": "Los celtas"},
+      "names": ["Hallstatt culture", "La Tène culture", "Celts", "Boii", "Dumonii"],
+      "from": -800,
+      "to": 450,
+      "base": {
+        "gov": "chiefdom",
+        "govText": {"en": "Tribes led by nobles and warrior chiefs, with druids as priests and judges; Celts sacked Rome in 390 BC and raided Delphi in 279 BC.", "es": "Tribus dirigidas por nobles y jefes guerreros, con druidas como sacerdotes y jueces; los celtas saquearon Roma en 390 a. C. y atacaron Delfos en 279 a. C."},
+        "food": "wheat",
+        "foodText": {"en": "Wheat and barley bread and porridge, beer, pork, beef and mutton, cheese and butter, beans; wine from the Mediterranean for feasts.", "es": "Pan y gachas de trigo y cebada, cerveza, carne de cerdo, res y cordero, queso y mantequilla, habas; vino del Mediterráneo para los banquetes."},
+        "family": "indo-european",
+        "langs": [{"en": "Gaulish", "es": "galo"}, {"en": "Brittonic", "es": "britónico"}, {"en": "Primitive Irish", "es": "irlandés primitivo"}],
+        "beliefs": {"en": "Many gods, such as Lugus, Taranis and Epona; druids led rites in sacred groves; weapons and treasures offered in lakes and rivers.", "es": "Muchos dioses, como Lugus, Taranis y Epona; los druidas dirigían ritos en bosques sagrados; armas y tesoros ofrecidos en lagos y ríos."},
+        "women": {"en": "Women could own property and some ruled, like Boudica and Cartimandua in Britain; still, men headed families, and some had several wives.", "es": "Las mujeres podían tener bienes y algunas gobernaron, como Boudica y Cartimandua en Britania; aun así, los hombres encabezaban las familias, y algunos tenían varias esposas."},
+        "daily": {"en": "Families lived in round or long timber houses with thatched roofs, farming wheat and barley and herding cattle, the main sign of wealth. Smiths made fine iron tools and swords; feasts with boasting were the high points.", "es": "Las familias vivían en casas redondas o alargadas de madera con techo de paja, cultivando trigo y cebada y criando ganado, la principal riqueza. Los herreros hacían buenas herramientas y espadas de hierro; los banquetes con alardes eran el gran momento."},
+        "life": 28,
+        "adult": 52,
+        "child": 42,
+        "gdp": 900,
+        "literacy": 0,
+        "height": 169,
+        "unfree": 10,
+        "war": 2
+      },
+      "eras": [
+        {"from": -800, "govText": {"en": "Princes in hillforts such as the Heuneburg, buried with wagons, gold and Greek wine jars; salt and iron made them rich.", "es": "Príncipes en castros como el de Heuneburg, enterrados con carros, oro y jarras de vino griegas; la sal y el hierro los enriquecieron."}, "gdp": 850, "pop": 5000000},
+        {"from": -450, "pop": 8000000},
+        {"from": -150, "govText": {"en": "Tribes with walled towns (oppida), coins and elected magistrates in Gaul; kings of tribes in Britain. Caesar conquered Gaul in 58–50 BC.", "es": "Tribus con ciudades amuralladas (oppida), monedas y magistrados elegidos en la Galia; reyes tribales en Britania. César conquistó la Galia en 58–50 a. C."}, "gdp": 950, "literacy": 1, "war": 3},
+        {"from": -50, "govText": {"en": "Free Celtic tribes on the edges of the Roman world: in Ireland, the Scottish Highlands and the far south-west of Britain, under kings and chiefs.", "es": "Tribus celtas libres en los bordes del mundo romano: en Irlanda, las Tierras Altas de Escocia y el extremo suroeste de Britania, bajo reyes y jefes."}, "gdp": 850, "literacy": 0, "war": 2, "pop": 1000000}
+      ],
+      "sources": [
+        "Cunliffe, The Ancient Celts (1997)",
+        "Cunliffe, Europe Between the Oceans: 9000 BC–AD 1000 (2008)",
+        "Koepke and Baten, The biological standard of living in Europe during the last two millennia, European Review of Economic History (2005)"
+      ]
+    },
+    {
+      "id": "illyrians",
+      "name": {"en": "Illyrians", "es": "Ilirios"},
+      "names": ["Illyrians", "Dardania"],
+      "from": -1500,
+      "to": -150,
+      "base": {
+        "gov": "chiefdom",
+        "govText": {"en": "Many tribes, each under chiefs in hillforts; some, such as the Ardiaei under queen Teuta, formed kingdoms that fought Macedon and Rome.", "es": "Muchas tribus, cada una con jefes en castros; algunas, como los ardieos de la reina Teuta, formaron reinos que lucharon contra Macedonia y Roma."},
+        "food": "wheat",
+        "foodText": {"en": "Barley, wheat and millet, sheep and goat cheese and meat, pork, wine and olives on the coast, fish from the Adriatic.", "es": "Cebada, trigo y mijo, queso y carne de oveja y cabra, cerdo, vino y aceitunas en la costa, pescado del Adriático."},
+        "family": "indo-european",
+        "langs": [{"en": "Illyrian", "es": "ilirio"}],
+        "beliefs": {"en": "Gods of the sun and the serpent, local spirits of mountains and springs; warriors buried in tumuli with weapons.", "es": "Dioses del sol y la serpiente, espíritus locales de montañas y fuentes; guerreros enterrados en túmulos con sus armas."},
+        "women": {"en": "Men led families and clans; women worked fields and flocks. Greek writers noted that Illyrian women joined feasts and some, like Teuta, ruled.", "es": "Los hombres dirigían familias y clanes; las mujeres trabajaban campos y rebaños. Los griegos notaban que las ilirias iban a los banquetes y algunas, como Teuta, gobernaron."},
+        "daily": {"en": "Most people herded sheep and goats between mountain and valley pastures and farmed small plots around hillforts. Coastal tribes fished, traded and raided Greek ships as pirates.", "es": "La mayoría pastoreaba ovejas y cabras entre pastos de montaña y de valle y cultivaba pequeñas parcelas junto a los castros. Las tribus de la costa pescaban, comerciaban y asaltaban barcos griegos como piratas."},
+        "life": 28,
+        "adult": 52,
+        "child": 42,
+        "gdp": 850,
+        "literacy": 0,
+        "height": 168,
+        "unfree": 10,
+        "war": 2
+      },
+      "eras": [
+        {"from": -1500, "gdp": 800, "pop": 300000},
+        {"from": -800, "pop": 500000},
+        {"from": -400, "gdp": 900, "literacy": 1, "pop": 700000},
+        {"from": -229, "war": 3}
+      ],
+      "sources": [
+        "Wilkes, The Illyrians (1992)",
+        "Cunliffe, Europe Between the Oceans: 9000 BC–AD 1000 (2008)"
+      ]
+    },
+    {
+      "id": "thracians-dacians",
+      "name": {"en": "Thracians and Dacians", "es": "Tracios y dacios"},
+      "names": ["Thrace", "Odrysian Kingdom", "Dacians", "Dacia"],
+      "areas": [[26.5, 40.5, 30.5, 46]],
+      "from": -1500,
+      "to": 106,
+      "base": {
+        "gov": "kingdom",
+        "govText": {"en": "Tribal kings and nobles; at times one king united many tribes, like the Odrysian kings or Burebista and Decebalus in Dacia.", "es": "Reyes tribales y nobles; a veces un rey unía muchas tribus, como los reyes odrisios o Burebista y Decébalo en Dacia."},
+        "food": "wheat",
+        "foodText": {"en": "Wheat, barley and millet bread and porridge, beans, cheese, pork and mutton, beer and wine; honey and game from the forests.", "es": "Pan y gachas de trigo, cebada y mijo, habas, queso, carne de cerdo y de cordero, cerveza y vino; miel y caza de los bosques."},
+        "family": "indo-european",
+        "langs": [{"en": "Thracian", "es": "tracio"}, {"en": "Dacian", "es": "dacio"}, {"en": "Greek", "es": "griego"}],
+        "beliefs": {"en": "Zalmoxis, a god who promised life after death; the Thracian Horseman, a hero-god; nobles buried in painted tombs under mounds.", "es": "Zalmoxis, un dios que prometía vida tras la muerte; el Jinete tracio, un héroe divino; nobles enterrados en tumbas pintadas bajo túmulos."},
+        "women": {"en": "Men could have several wives, bought from their parents; Herodotus wrote that one widow was chosen to die at her husband's grave. Women worked the fields.", "es": "Los hombres podían tener varias esposas, compradas a sus padres; Heródoto escribió que una viuda era elegida para morir junto a la tumba del marido. Las mujeres trabajaban el campo."},
+        "daily": {"en": "Most people farmed and herded in villages of wattle and daub houses, while nobles feasted from gold and silver vessels and fought on horseback. Thracian mercenaries and slaves were sold across the Greek world.", "es": "La mayoría cultivaba y pastoreaba en aldeas de casas de barro y ramas, mientras los nobles banqueteaban con vasos de oro y plata y luchaban a caballo. Mercenarios y esclavos tracios se vendían por todo el mundo griego."},
+        "life": 28,
+        "adult": 52,
+        "child": 42,
+        "gdp": 850,
+        "literacy": 0,
+        "height": 168,
+        "unfree": 10,
+        "war": 2
+      },
+      "eras": [
+        {"from": -1500, "gov": "chiefdom", "govText": {"en": "Bronze Age chiefs ruling villages and hillforts north of the Aegean; rich in gold and horses.", "es": "Jefes de la Edad del Bronce que gobernaban aldeas y castros al norte del Egeo; ricos en oro y caballos."}, "gdp": 800, "pop": 500000},
+        {"from": -800, "gov": "chiefdom", "pop": 1000000},
+        {"from": -480, "literacy": 1, "gdp": 900, "pop": 1500000},
+        {"from": -100, "war": 2, "gdp": 950, "literacy": 2},
+        {"from": 101, "war": 3}
+      ],
+      "sources": [
+        "Archibald, The Odrysian Kingdom of Thrace (1998)",
+        "Oltean, Dacia: Landscape, Colonisation and Romanisation (2007)",
+        "Cunliffe, Europe Between the Oceans: 9000 BC–AD 1000 (2008)"
+      ]
+    },
+    {
+      "id": "etruscans",
+      "name": {"en": "Etruscans", "es": "Etruscos"},
+      "names": ["Etrurians"],
+      "from": -900,
+      "to": -280,
+      "base": {
+        "gov": "city-states",
+        "govText": {"en": "Twelve leading cities, ruled first by kings and later by noble families and magistrates; a league met at a shrine near Volsinii.", "es": "Doce ciudades principales, gobernadas primero por reyes y luego por familias nobles y magistrados; una liga se reunía en un santuario cerca de Volsinii."},
+        "food": "wheat",
+        "foodText": {"en": "Spelt and wheat porridge and bread, wine, olive oil, pork and wild boar, cheese, beans and fish; banquets with wine for the rich.", "es": "Gachas y pan de espelta y trigo, vino, aceite de oliva, cerdo y jabalí, queso, habas y pescado; banquetes con vino para los ricos."},
+        "family": "isolate",
+        "langs": [{"en": "Etruscan", "es": "etrusco"}],
+        "beliefs": {"en": "Gods such as Tinia, Uni and Menrva; priests read the future in sheep's livers and in lightning; painted tombs for the dead.", "es": "Dioses como Tinia, Uni y Menrva; los sacerdotes leían el futuro en hígados de oveja y en los rayos; tumbas pintadas para los muertos."},
+        "women": {"en": "Women of rank dined with men, went to games and kept their own names, which shocked the Greeks; tombs show wives and husbands side by side.", "es": "Las mujeres de rango comían con los hombres, iban a los juegos y conservaban su propio nombre, lo que escandalizaba a los griegos; las tumbas muestran a esposas y maridos juntos."},
+        "daily": {"en": "Peasants farmed the hills for noble landowners. In the cities, craftsmen cast bronze, made black bucchero pottery and worked iron from Elba. Rich families held feasts with music and dancing.", "es": "Los campesinos cultivaban las colinas para terratenientes nobles. En las ciudades, los artesanos fundían bronce, hacían cerámica negra de bucchero y trabajaban el hierro de Elba. Las familias ricas daban banquetes con música y danza."},
+        "life": 27,
+        "adult": 52,
+        "child": 42,
+        "gdp": 1100,
+        "literacy": 4,
+        "height": 166,
+        "unfree": 20,
+        "war": 2
+      },
+      "eras": [
+        {"from": -900, "gov": "chiefdom", "govText": {"en": "Villanovan villages on hilltops under chiefs, growing into towns; no writing yet.", "es": "Aldeas villanovianas en colinas bajo jefes, que fueron creciendo hasta ser ciudades; aún sin escritura."}, "gdp": 900, "literacy": 0, "unfree": 5, "pop": 300000},
+        {"from": -700, "pop": 600000},
+        {"from": -396, "war": 3}
+      ],
+      "sources": [
+        "Barker and Rasmussen, The Etruscans (1998)",
+        "Cornell, The Beginnings of Rome (1995)",
+        "Harris, Ancient Literacy (1989)"
+      ]
+    },
+    {
+      "id": "italic-peoples",
+      "name": {"en": "Italic hill peoples", "es": "Pueblos itálicos de las montañas"},
+      "names": ["Sabini", "Samnites", "Sabines"],
+      "from": -800,
+      "to": -290,
+      "base": {
+        "gov": "chiefdom",
+        "govText": {"en": "Tribes of villages in the Apennines, each led by an elected chief magistrate; the Samnite tribes joined in a league for war.", "es": "Tribus de aldeas en los Apeninos, cada una dirigida por un magistrado jefe elegido; las tribus samnitas se unían en una liga para la guerra."},
+        "food": "wheat",
+        "foodText": {"en": "Spelt and barley porridge, beans, cheese and meat from sheep and goats driven between mountain and lowland pastures; little wine or oil.", "es": "Gachas de espelta y cebada, habas, queso y carne de ovejas y cabras llevadas entre pastos de montaña y de llanura; poco vino o aceite."},
+        "family": "indo-european",
+        "langs": [{"en": "Oscan", "es": "osco"}, {"en": "Umbrian", "es": "umbro"}, {"en": "Sabine", "es": "sabino"}],
+        "beliefs": {"en": "Gods such as Mamers and Jupiter; the sacred spring, when a generation of young people was sent out to found new homes.", "es": "Dioses como Mamers y Júpiter; la primavera sagrada, cuando una generación de jóvenes era enviada a fundar nuevos hogares."},
+        "women": {"en": "Families were led by fathers who arranged their daughters' marriages; women spun, wove and worked the farm; legends tell of Sabine wives stolen by Rome.", "es": "Las familias las dirigían los padres, que concertaban los matrimonios de sus hijas; las mujeres hilaban, tejían y trabajaban la granja; las leyendas cuentan el rapto de las sabinas."},
+        "daily": {"en": "Villagers farmed small plots of grain and beans in mountain valleys and moved flocks to lowland pastures in winter. Young men were trained as tough infantry who fought Rome for half a century.", "es": "Los aldeanos cultivaban pequeñas parcelas de grano y habas en valles de montaña y llevaban los rebaños a pastos bajos en invierno. Los jóvenes se formaban como dura infantería que luchó contra Roma medio siglo."},
+        "life": 27,
+        "adult": 52,
+        "child": 42,
+        "gdp": 900,
+        "literacy": 1,
+        "height": 166,
+        "unfree": 5,
+        "war": 2
+      },
+      "eras": [
+        {"from": -800, "pop": 500000},
+        {"from": -343, "war": 3}
+      ],
+      "sources": [
+        "Cornell, The Beginnings of Rome (1995)",
+        "Scheidel, Morris and Saller (eds.), The Cambridge Economic History of the Greco-Roman World (2007)"
+      ]
+    },
+    {
+      "id": "ancient-rome",
+      "name": {"en": "Ancient Rome", "es": "La antigua Roma"},
+      "names": ["Rome", "Roman Republic", "Roman Empire", "Rome (Maximian)", "Rome (Constantinus)", "Rome (Galerius)", "Western Roman Empire"],
+      "from": -509,
+      "to": 450,
+      "base": {
+        "gov": "republic",
+        "govText": {"en": "Two consuls elected each year, a senate of rich nobles and assemblies of citizen men; in practice a few great families ruled.", "es": "Dos cónsules elegidos cada año, un senado de nobles ricos y asambleas de ciudadanos varones; en la práctica gobernaban unas pocas grandes familias."},
+        "food": "wheat",
+        "foodText": {"en": "Wheat bread and porridge, olive oil, wine, beans, cabbage and onions, cheese, fish sauce (garum); meat mostly for the rich and at festivals.", "es": "Pan y gachas de trigo, aceite de oliva, vino, habas, coles y cebollas, queso, salsa de pescado (garum); carne sobre todo para los ricos y en las fiestas."},
+        "family": "indo-european",
+        "langs": [{"en": "Latin", "es": "latín"}, {"en": "Greek", "es": "griego"}, {"en": "Oscan", "es": "osco"}, {"en": "Etruscan", "es": "etrusco"}],
+        "beliefs": {"en": "Jupiter, Juno, Mars and the household spirits; sacrifices and omens before every public act; priests were elected officials.", "es": "Júpiter, Juno, Marte y los espíritus del hogar; sacrificios y augurios antes de cada acto público; los sacerdotes eran cargos electos."},
+        "women": {"en": "Women could not vote or hold office and were under a father's or husband's power, though rich widows ran land and businesses; girls married at about 15.", "es": "Las mujeres no votaban ni tenían cargos y estaban bajo el poder del padre o el marido, aunque viudas ricas manejaban tierras y negocios; se casaban hacia los 15."},
+        "daily": {"en": "Most people were peasants on small farms or labourers on estates worked by slaves. In Rome, crowds lived in tall blocks of flats, ate free or cheap grain and went to the baths, chariot races and gladiator games.", "es": "La mayoría eran campesinos en pequeñas granjas o jornaleros en fincas trabajadas por esclavos. En Roma, la multitud vivía en altos edificios de vivienda, comía grano gratis o barato e iba a las termas, las carreras de carros y los gladiadores."},
+        "life": 25,
+        "adult": 50,
+        "child": 45,
+        "gdp": 1100,
+        "literacy": 6,
+        "height": 166,
+        "unfree": 20,
+        "war": 2
+      },
+      "eras": [
+        {"from": -509, "govText": {"en": "Nobles (patricians) drove out the last king in 509 BC; two consuls and the senate ruled, and the commoners (plebeians) fought for a say.", "es": "Los nobles (patricios) expulsaron al último rey en 509 a. C.; gobernaban dos cónsules y el senado, y la plebe luchó por tener voz."}, "langs": [{"en": "Latin", "es": "latín"}], "gdp": 900, "literacy": 2, "unfree": 10, "pop": 35000},
+        {"from": -340, "gdp": 950, "literacy": 3, "unfree": 10, "pop": 1000000},
+        {"from": -264, "govText": {"en": "The consuls and senate led a citizen army of farmers; Rome ruled Italy through alliances and fought Carthage for the western Mediterranean.", "es": "Los cónsules y el senado dirigían un ejército de ciudadanos campesinos; Roma dominaba Italia mediante alianzas y luchó con Cartago por el Mediterráneo occidental."}, "gdp": 1000, "literacy": 4, "unfree": 15, "war": 3, "pop": 4000000},
+        {"from": -201, "gdp": 1100, "unfree": 20, "war": 2, "pop": 7000000},
+        {"from": -133, "govText": {"en": "Rich generals such as Marius, Sulla, Pompey and Caesar raised private armies and fought civil wars; Spartacus led a great slave revolt.", "es": "Generales ricos como Mario, Sila, Pompeyo y César reclutaron ejércitos propios y libraron guerras civiles; Espartaco encabezó una gran revuelta de esclavos."}, "gdp": 1200, "literacy": 7, "unfree": 25, "war": 3, "pop": 20000000},
+        {"from": -27, "gov": "empire", "govText": {"en": "An emperor, from Augustus on, ruled with the army behind him; the senate kept honour but little power, and governors ran the provinces.", "es": "Un emperador, desde Augusto, gobernaba con el ejército detrás; el senado conservó honores pero poco poder, y los gobernadores dirigían las provincias."}, "beliefs": {"en": "The old gods, worship of the emperor, and new cults such as Isis and Mithras; Jews, and later Christians, kept apart.", "es": "Los viejos dioses, el culto al emperador y nuevos cultos como los de Isis y Mitra; los judíos, y luego los cristianos, se mantenían aparte."}, "gdp": 1150, "literacy": 8, "unfree": 12, "war": 1, "pop": 45000000},
+        {"from": 100, "pop": 60000000},
+        {"from": 166, "war": 2},
+        {"from": 235, "govText": {"en": "Some 25 emperors in 50 years, most killed by their own soldiers; invasions, plague and debased coins; for a time the empire split in three.", "es": "Unos 25 emperadores en 50 años, casi todos asesinados por sus soldados; invasiones, peste y moneda devaluada; por un tiempo el imperio se partió en tres."}, "gdp": 1000, "war": 3, "pop": 50000000},
+        {"from": 284, "govText": {"en": "Diocletian shared power among four emperors and made the state stricter: more soldiers, heavier taxes and peasants (coloni) tied to their land.", "es": "Diocleciano repartió el poder entre cuatro emperadores e hizo el Estado más duro: más soldados, impuestos más altos y campesinos (colonos) atados a su tierra."}, "gdp": 1000, "unfree": 15, "war": 2},
+        {"from": 313, "beliefs": {"en": "Christianity, legal from 313 and the only lawful faith from 391; bishops gained power, but villagers kept old customs.", "es": "El cristianismo, legal desde 313 y única fe permitida desde 391; los obispos ganaron poder, pero los aldeanos mantuvieron viejas costumbres."}},
+        {"from": 395, "govText": {"en": "The western half under child emperors and Germanic generals; Goths, Vandals and Franks settled inside the borders, and Rome was sacked in 410.", "es": "La mitad occidental bajo emperadores niños y generales germanos; godos, vándalos y francos se asentaron dentro de las fronteras, y Roma fue saqueada en 410."}, "gdp": 900, "literacy": 5, "war": 3}
+      ],
+      "sources": [
+        "Scheidel, Morris and Saller (eds.), The Cambridge Economic History of the Greco-Roman World (2007)",
+        "Scheidel, Measuring Sex, Age and Death in the Roman Empire (1996)",
+        "Harris, Ancient Literacy (1989)",
+        "Maddison Project Database 2023 (Italy, AD 1)",
+        "Koepke and Baten, The biological standard of living in Europe during the last two millennia, European Review of Economic History (2005)"
+      ]
+    },
+    {
+      "id": "carthage",
+      "name": {"en": "Carthage", "es": "Cartago"},
+      "names": ["Carthaginian Empire", "Carthage", "Italy"],
+      "from": -814,
+      "to": -146,
+      "base": {
+        "gov": "republic",
+        "govText": {"en": "Two judges (suffetes) elected each year, a council of rich merchant families and an assembly of citizens; Aristotle praised the system.", "es": "Dos jueces (sufetes) elegidos cada año, un consejo de ricas familias de mercaderes y una asamblea de ciudadanos; Aristóteles elogió el sistema."},
+        "food": "wheat",
+        "foodText": {"en": "Wheat porridge and bread, olives, figs, pomegranates, grapes and wine, fish and fish sauce, lamb and goat; Carthaginian farm manuals were famous.", "es": "Gachas y pan de trigo, aceitunas, higos, granadas, uvas y vino, pescado y salsa de pescado, cordero y cabra; los manuales agrícolas cartagineses eran famosos."},
+        "family": "afro-asiatic",
+        "langs": [{"en": "Punic", "es": "púnico"}, {"en": "Berber languages", "es": "lenguas bereberes"}, {"en": "Greek", "es": "griego"}],
+        "beliefs": {"en": "Baal Hammon and Tanit headed the gods; children, dead or sacrificed, were buried in the tophet with offerings.", "es": "Baal Hammón y Tanit encabezaban los dioses; niños, muertos o sacrificados, se enterraban en el tofet con ofrendas."},
+        "women": {"en": "Women could own property and appear as priestesses and donors on inscriptions, but public life belonged to men; daughters' marriages sealed alliances.", "es": "Las mujeres podían tener bienes y aparecen como sacerdotisas y donantes en inscripciones, pero la vida pública era de los hombres; las bodas de las hijas sellaban alianzas."},
+        "daily": {"en": "In the city, perhaps 200,000 people lived in tall houses on straight streets, working as sailors, purple dyers, potters and metalworkers. In the country, Libyan farmers and slaves grew grain, olives and vines on great estates.", "es": "En la ciudad, quizá 200.000 personas vivían en casas altas en calles rectas, trabajando como marinos, tintoreros de púrpura, alfareros y metalúrgicos. En el campo, labradores libios y esclavos cultivaban grano, olivos y vides en grandes fincas."},
+        "life": 27,
+        "adult": 52,
+        "child": 42,
+        "gdp": 1200,
+        "literacy": 6,
+        "height": 166,
+        "unfree": 20,
+        "war": 2
+      },
+      "eras": [
+        {"from": -814, "gov": "city-states", "govText": {"en": "A colony of Tyre, founded by Phoenician settlers, ruled by its founding families and loyal to the mother city.", "es": "Una colonia de Tiro, fundada por colonos fenicios, gobernada por sus familias fundadoras y leal a la ciudad madre."}, "gdp": 1000, "literacy": 3, "unfree": 10, "pop": 30000},
+        {"from": -550, "pop": 3000000},
+        {"from": -264, "war": 3},
+        {"from": -201, "war": 1, "pop": 1000000},
+        {"from": -149, "war": 3}
+      ],
+      "sources": [
+        "Lancel, Carthage: A History (1995)",
+        "Miles, Carthage Must Be Destroyed (2010)",
+        "Scheidel, Morris and Saller (eds.), The Cambridge Economic History of the Greco-Roman World (2007)"
+      ]
+    },
+    {
+      "id": "numidians-moors",
+      "name": {"en": "Numidian and Moorish kingdoms", "es": "Reinos númidas y moros"},
+      "names": ["Kingdom of Syphax", "Kingdom of Gala", "Numidia", "Aures", "Warsenis"],
+      "from": -300,
+      "to": 750,
+      "base": {
+        "gov": "kingdom",
+        "govText": {"en": "Berber kings, such as Syphax and Masinissa, ruling tribes of herders and farmers, allied by turns with Carthage and Rome.", "es": "Reyes bereberes, como Sífax y Masinisa, que gobernaban tribus de pastores y agricultores, aliados a veces con Cartago y a veces con Roma."},
+        "food": "wheat",
+        "foodText": {"en": "Wheat and barley bread and porridge, olives, figs and dates, milk, butter and meat of sheep and goats.", "es": "Pan y gachas de trigo y cebada, aceitunas, higos y dátiles, leche, mantequilla y carne de ovejas y cabras."},
+        "family": "afro-asiatic",
+        "langs": [{"en": "Numidian", "es": "númida"}, {"en": "Punic", "es": "púnico"}],
+        "beliefs": {"en": "Gods of the mountains and waters, kings honoured as gods after death, and Punic Baal Hammon in the towns.", "es": "Dioses de las montañas y las aguas, reyes honrados como dioses tras su muerte, y el púnico Baal Hammón en las ciudades."},
+        "women": {"en": "Men led families and could have several wives; women herded, wove and farmed. Royal women sealed alliances, like Sophonisba, wife of Syphax.", "es": "Los hombres dirigían las familias y podían tener varias esposas; las mujeres pastoreaban, tejían y cultivaban. Las mujeres reales sellaban alianzas, como Sofonisba, esposa de Sífax."},
+        "daily": {"en": "Most people were herders moving flocks between mountains and plains, or farmers in villages of stone and mud houses. Numidian horsemen, riding without bridles, were the best light cavalry of their age.", "es": "La mayoría eran pastores que movían sus rebaños entre montañas y llanuras, o campesinos en aldeas de casas de piedra y barro. Los jinetes númidas, que montaban sin bridas, eran la mejor caballería ligera de su tiempo."},
+        "life": 27,
+        "adult": 52,
+        "child": 42,
+        "gdp": 900,
+        "literacy": 2,
+        "height": 167,
+        "unfree": 10,
+        "war": 2
+      },
+      "eras": [
+        {"from": -300, "pop": 2000000},
+        {"from": -202, "gdp": 1000, "literacy": 3, "war": 1},
+        {"from": -112, "war": 3},
+        {"from": 430, "govText": {"en": "Berber kings and chiefs in the Aurès and Ouarsenis mountains, ruling Berber tribes and Roman townsfolk as Vandal and Byzantine power faded.", "es": "Reyes y jefes bereberes en las montañas del Aurés y el Ouarsenis, que gobernaban tribus bereberes y gente de las ciudades romanas al decaer vándalos y bizantinos."}, "langs": [{"en": "Berber languages", "es": "lenguas bereberes"}, {"en": "Latin", "es": "latín"}], "beliefs": {"en": "Christianity in the towns and many villages, mixed with old Berber gods of the mountains and springs.", "es": "Cristianismo en las ciudades y muchas aldeas, mezclado con los viejos dioses bereberes de montañas y fuentes."}, "gdp": 850, "war": 2},
+        {"from": 680, "war": 3}
+      ],
+      "sources": [
+        "Brett and Fentress, The Berbers (1996)",
+        "Lancel, Carthage: A History (1995)"
+      ]
+    },
+    {
+      "id": "bosporan-kingdom",
+      "name": {"en": "Bosporan Kingdom", "es": "Reino del Bósforo"},
+      "names": ["Bosporan Kingdom", "Bosporian Kingdom"],
+      "from": -480,
+      "to": 370,
+      "base": {
+        "gov": "kingdom",
+        "govText": {"en": "Kings of the Spartocid family, later Roman client kings, ruling Greek port cities and the Scythian and Maeotian farmers around them.", "es": "Reyes de la familia espartócida, luego reyes clientes de Roma, que gobernaban ciudades portuarias griegas y a los agricultores escitas y meotas de alrededor."},
+        "food": "wheat",
+        "foodText": {"en": "Wheat bread, salted and dried fish from the Sea of Azov, wine, olive oil shipped from the Aegean, mutton and cheese.", "es": "Pan de trigo, pescado salado y seco del mar de Azov, vino, aceite de oliva traído del Egeo, carne de cordero y queso."},
+        "family": "indo-european",
+        "langs": [{"en": "Greek", "es": "griego"}, {"en": "Scythian", "es": "escita"}, {"en": "Maeotian", "es": "meota"}],
+        "beliefs": {"en": "Greek gods, Aphrodite and Apollo above all, mixed with Scythian cults; later Jews and Christians in the ports.", "es": "Dioses griegos, sobre todo Afrodita y Apolo, mezclados con cultos escitas; luego judíos y cristianos en los puertos."},
+        "women": {"en": "Greek-style households where women stayed at home under a male guardian; a few royal women ruled, like Queen Dynamis.", "es": "Hogares al estilo griego, con las mujeres en casa bajo un tutor varón; algunas reinas gobernaron, como Dinamis."},
+        "daily": {"en": "Townsfolk of Panticapaeum fished, salted fish, made pots and loaded grain on ships for Athens. Around the towns, local farmers grew wheat for export, and nomads came to trade.", "es": "La gente de Panticapea pescaba, salaba pescado, hacía vasijas y cargaba grano en barcos rumbo a Atenas. Alrededor, los agricultores locales cultivaban trigo para exportar, y los nómadas venían a comerciar."},
+        "life": 28,
+        "adult": 54,
+        "child": 40,
+        "gdp": 1100,
+        "literacy": 6,
+        "height": 167,
+        "unfree": 20,
+        "war": 2
+      },
+      "eras": [
+        {"from": -480, "pop": 200000},
+        {"from": -110, "govText": {"en": "Under Mithridates of Pontus, then kings of the Tiberii Julii family as Roman allies, guarding Rome's grain supply and fighting off Sarmatians.", "es": "Bajo Mitrídates del Ponto, y luego bajo reyes de la familia Tiberio Julio como aliados de Roma, guardando el grano romano y rechazando a los sármatas."}, "war": 2},
+        {"from": 250, "war": 3, "gdp": 950}
+      ],
+      "sources": [
+        "Gajdukevič, Das Bosporanische Reich (1971)",
+        "Cunliffe, The Scythians: Nomad Warriors of the Steppe (2019)"
+      ]
+    },
+    {
+      "id": "hellenistic-macedon",
+      "name": {"en": "Macedon and the Hellenistic kingdoms", "es": "Macedonia y los reinos helenísticos"},
+      "names": ["Kingdom of Kassander", "Kingdom of Lysimachus", "Macedon and Hellenic League"],
+      "from": -323,
+      "to": -146,
+      "base": {
+        "gov": "kingdom",
+        "govText": {"en": "Macedonian kings, generals of Alexander and their heirs, ruling with an army of Macedonian farmers and leagues of Greek cities.", "es": "Reyes macedonios, generales de Alejandro y sus herederos, que gobernaban con un ejército de campesinos macedonios y ligas de ciudades griegas."},
+        "food": "wheat",
+        "foodText": {"en": "Barley and wheat bread, olives and oil, wine, lentils, figs, cheese and fish; meat at sacrifices and feasts.", "es": "Pan de cebada y trigo, aceitunas y aceite, vino, lentejas, higos, queso y pescado; carne en sacrificios y banquetes."},
+        "family": "indo-european",
+        "langs": [{"en": "Greek", "es": "griego"}, {"en": "Ancient Macedonian", "es": "macedonio antiguo"}, {"en": "Thracian", "es": "tracio"}],
+        "beliefs": {"en": "The Olympian gods and kings worshipped as gods; new cults from Egypt and Asia, such as Isis and Serapis.", "es": "Los dioses olímpicos y reyes adorados como dioses; nuevos cultos de Egipto y Asia, como Isis y Serapis."},
+        "women": {"en": "Royal women such as Olympias held real power; most women still lived under a male guardian, though more could own and sell property.", "es": "Mujeres reales como Olimpia tuvieron poder real; la mayoría seguía bajo un tutor varón, aunque más podían tener y vender bienes."},
+        "daily": {"en": "Most people farmed grain, vines and olives. Macedonian men served in the phalanx; many went east with Alexander and never came back, and the homeland lost people.", "es": "La mayoría cultivaba cereal, vides y olivos. Los macedonios servían en la falange; muchos fueron al Oriente con Alejandro y nunca volvieron, y la patria perdió gente."},
+        "life": 27,
+        "adult": 55,
+        "child": 40,
+        "gdp": 1250,
+        "literacy": 8,
+        "height": 168,
+        "unfree": 25,
+        "war": 2
+      },
+      "eras": [
+        {"from": -323, "war": 3, "pop": 2000000},
+        {"from": -276, "war": 2},
+        {"from": -168, "war": 3}
+      ],
+      "sources": [
+        "Errington, A History of Macedonia (1990)",
+        "Shipley, The Greek World After Alexander, 323–30 BC (2000)",
+        "Maddison Project Database 2023 (Greece, AD 1)"
+      ]
+    },
+    {
+      "id": "huns",
+      "name": {"en": "The Huns", "es": "Los hunos"},
+      "names": ["Hunnic Empire", "Akatziri"],
+      "from": 370,
+      "to": 470,
+      "base": {
+        "gov": "nomads",
+        "govText": {"en": "A royal clan of Hun kings, at the height Attila, ruling subject peoples, Goths, Alans and Gepids, who paid tribute and fought for them.", "es": "Un clan real de reyes hunos, en su apogeo Atila, que gobernaba a pueblos sometidos, godos, alanos y gépidos, que pagaban tributo y combatían para ellos."},
+        "food": "herding",
+        "foodText": {"en": "Mutton, horse meat, milk and cheese from their herds; grain, wine and gold taken as tribute from Rome and subject farmers.", "es": "Carne de cordero y de caballo, leche y queso de sus rebaños; grano, vino y oro tomados como tributo de Roma y de agricultores sometidos."},
+        "family": "other",
+        "langs": [{"en": "Hunnic", "es": "huno"}, {"en": "Gothic", "es": "gótico"}, {"en": "Alanic", "es": "alano"}],
+        "beliefs": {"en": "Shamans and diviners who read sheep bones; sacred bronze cauldrons; babies' skulls bound to make long heads.", "es": "Chamanes y adivinos que leían huesos de oveja; calderos sagrados de bronce; cráneos de bebés vendados para alargarlos."},
+        "women": {"en": "Hun nobles had several wives; Attila's wife Kreka had her own household and received envoys. Women and children travelled with the wagons.", "es": "Los nobles hunos tenían varias esposas; Kreka, esposa de Atila, tenía su propia casa y recibía embajadores. Mujeres y niños viajaban con los carros."},
+        "daily": {"en": "Most Huns lived in tents and wagons, herding horses and sheep across the Hungarian plain and the steppe. Men raided as mounted archers, while Gothic and Roman captives farmed for them.", "es": "La mayoría de los hunos vivía en tiendas y carros, criando caballos y ovejas en la llanura húngara y la estepa. Los hombres atacaban como arqueros a caballo, mientras cautivos godos y romanos cultivaban para ellos."},
+        "life": 28,
+        "adult": 50,
+        "child": 42,
+        "gdp": 900,
+        "literacy": 0,
+        "height": 168,
+        "unfree": 15,
+        "war": 3
+      },
+      "eras": [
+        {"from": 370, "pop": 1000000},
+        {"from": 453, "govText": {"en": "After Attila died in 453, his sons fought each other; the Gepids and Goths rose up and the empire broke apart.", "es": "Al morir Atila en 453, sus hijos lucharon entre sí; gépidos y godos se rebelaron y el imperio se deshizo."}}
+      ],
+      "sources": [
+        "Maenchen-Helfen, The World of the Huns (1973)",
+        "Heather, Empires and Barbarians (2009)"
+      ]
+    },
+    {
+      "id": "goths",
+      "name": {"en": "The Goths", "es": "Los godos"},
+      "names": ["Ostrogoths", "Visigoths", "Visigothic Kingdom", "Gepids", "Skirii", "Goths"],
+      "from": 250,
+      "to": 720,
+      "base": {
+        "gov": "kingdom",
+        "govText": {"en": "Gothic kings chosen from noble families, ruling with an assembly of warriors and, on Roman land, with Roman officials and laws.", "es": "Reyes godos elegidos entre familias nobles, que gobernaban con una asamblea de guerreros y, en tierra romana, con funcionarios y leyes romanas."},
+        "food": "wheat",
+        "foodText": {"en": "Wheat and barley bread, beer, pork, beef, milk and cheese; on Roman land, wine and olive oil too.", "es": "Pan de trigo y cebada, cerveza, carne de cerdo y de res, leche y queso; en tierra romana, también vino y aceite de oliva."},
+        "family": "indo-european",
+        "langs": [{"en": "Gothic", "es": "gótico"}, {"en": "Latin", "es": "latín"}, {"en": "Greek", "es": "griego"}],
+        "beliefs": {"en": "Arian Christianity, taught by Bishop Ulfilas, who put the Bible into Gothic; Catholic Romans saw them as heretics.", "es": "Cristianismo arriano, enseñado por el obispo Ulfilas, que tradujo la Biblia al gótico; los romanos católicos los veían como herejes."},
+        "women": {"en": "Gothic law let women inherit and own land, and queens such as Amalasuntha ruled for a time; marriages were arranged by families, with a bride-price.", "es": "La ley goda permitía a las mujeres heredar y tener tierras, y reinas como Amalasunta gobernaron un tiempo; los matrimonios los concertaban las familias, con precio de la novia."},
+        "daily": {"en": "Goths were a minority of warrior-farmers among many Roman subjects. Most people, Goth or Roman, worked the land; nobles lived from estates and served the king in war.", "es": "Los godos eran una minoría de guerreros campesinos entre muchos súbditos romanos. La mayoría, godos o romanos, trabajaba la tierra; los nobles vivían de sus fincas y servían al rey en la guerra."},
+        "life": 27,
+        "adult": 50,
+        "child": 42,
+        "gdp": 900,
+        "literacy": 3,
+        "height": 170,
+        "unfree": 15,
+        "war": 2
+      },
+      "eras": [
+        {"from": 250, "gov": "chiefdom", "govText": {"en": "Gothic tribes north of the Black Sea under their own kings and chiefs, raiding the Roman Empire by land and sea.", "es": "Tribus godas al norte del mar Negro bajo sus propios reyes y jefes, que asaltaban el Imperio romano por tierra y mar."}, "beliefs": {"en": "Germanic gods and ancestors; Christianity began to spread among them through Roman captives.", "es": "Dioses germánicos y antepasados; el cristianismo empezó a difundirse entre ellos a través de cautivos romanos."}, "gdp": 800, "literacy": 0, "unfree": 10, "pop": 1000000},
+        {"from": 376, "govText": {"en": "Goths fled the Huns into the Roman Empire, beat a Roman army at Adrianople in 378 and sacked Rome in 410; others served the Huns.", "es": "Los godos huyeron de los hunos al Imperio romano, vencieron a un ejército romano en Adrianópolis en 378 y saquearon Roma en 410; otros sirvieron a los hunos."}, "gdp": 850, "literacy": 1, "war": 3},
+        {"from": 493, "govText": {"en": "Theodoric's Ostrogoths ruled Italy with Roman senators and laws; the Visigoths held Spain and southern Gaul from Toulouse, then Toledo.", "es": "Los ostrogodos de Teodorico gobernaban Italia con senadores y leyes romanas; los visigodos dominaban Hispania y el sur de la Galia desde Tolosa y luego Toledo."}, "gdp": 1000, "literacy": 4, "war": 1, "pop": 8000000},
+        {"from": 535, "war": 3},
+        {"from": 554, "govText": {"en": "The Visigothic kings of Toledo ruled Spain; the Ostrogoths had been destroyed by Byzantium, and the Gepids by Lombards and Avars.", "es": "Los reyes visigodos de Toledo gobernaban Hispania; los ostrogodos habían sido destruidos por Bizancio, y los gépidos por lombardos y ávaros."}, "gdp": 900, "war": 2, "pop": 4000000},
+        {"from": 589, "govText": {"en": "Elected Visigothic kings in Toledo, often murdered, ruling with church councils of bishops; Goths and Romans merged into one people.", "es": "Reyes visigodos elegidos en Toledo, a menudo asesinados, que gobernaban con concilios de obispos; godos y romanos se fundieron en un solo pueblo."}, "beliefs": {"en": "Catholic Christianity, the state faith from 589; Visigothic laws harshly persecuted the Jews.", "es": "Cristianismo católico, fe del Estado desde 589; las leyes visigodas persiguieron duramente a los judíos."}, "langs": [{"en": "Latin", "es": "latín"}, {"en": "Gothic", "es": "gótico"}]},
+        {"from": 711, "war": 3}
+      ],
+      "sources": [
+        "Heather, The Goths (1996)",
+        "Collins, Visigothic Spain 409–711 (2004)",
+        "Wickham, Framing the Early Middle Ages (2005)"
+      ]
+    },
+    {
+      "id": "vandals",
+      "name": {"en": "The Vandal kingdom of Africa", "es": "El reino vándalo de África"},
+      "names": ["Vandals"],
+      "from": 429,
+      "to": 534,
+      "base": {
+        "gov": "kingdom",
+        "govText": {"en": "Vandal kings, from Gaiseric on, ruling Rome's rich province of Africa from Carthage, with a fleet that sacked Rome in 455.", "es": "Reyes vándalos, desde Genserico, que gobernaban la rica provincia romana de África desde Cartago, con una flota que saqueó Roma en 455."},
+        "food": "wheat",
+        "foodText": {"en": "Wheat bread, olive oil, wine, figs and dates, fish and fish sauce; Africa had long been Rome's breadbasket.", "es": "Pan de trigo, aceite de oliva, vino, higos y dátiles, pescado y salsa de pescado; África había sido el granero de Roma."},
+        "family": "indo-european",
+        "langs": [{"en": "Latin", "es": "latín"}, {"en": "Vandalic", "es": "vándalo"}, {"en": "Berber languages", "es": "lenguas bereberes"}],
+        "beliefs": {"en": "The Vandals were Arian Christians and persecuted the Catholic bishops of Roman Africa.", "es": "Los vándalos eran cristianos arrianos y persiguieron a los obispos católicos del África romana."},
+        "women": {"en": "Roman law still governed most families; Vandal nobles married among their own people, and Roman women were sometimes taken as captives.", "es": "La ley romana seguía rigiendo a la mayoría de las familias; los nobles vándalos se casaban entre ellos, y a veces mujeres romanas eran tomadas cautivas."},
+        "daily": {"en": "Roman African farmers kept working great olive and grain estates, now for Vandal landlords. Vandal warriors lived from those estates, enjoying baths, hunting and the theatre.", "es": "Los campesinos romanos de África siguieron trabajando grandes fincas de olivos y cereal, ahora para señores vándalos. Los guerreros vándalos vivían de esas fincas y disfrutaban de termas, caza y teatro."},
+        "life": 26,
+        "adult": 50,
+        "child": 42,
+        "gdp": 1050,
+        "literacy": 5,
+        "height": 166,
+        "unfree": 15,
+        "war": 2
+      },
+      "eras": [
+        {"from": 429, "war": 3, "pop": 2500000},
+        {"from": 442, "war": 1},
+        {"from": 533, "war": 3}
+      ],
+      "sources": [
+        "Merrills and Miles, The Vandals (2010)",
+        "Wickham, Framing the Early Middle Ages (2005)"
+      ]
+    },
+    {
+      "id": "germanic-peoples",
+      "name": {"en": "Germanic peoples", "es": "Pueblos germánicos"},
+      "names": ["Germanic tribes", "Boihaenum", "Alamans", "Burgundians", "Turingians", "Saxons", "Frisians", "Suebi"],
+      "from": -600,
+      "to": 800,
+      "base": {
+        "gov": "chiefdom",
+        "govText": {"en": "Tribes led by chiefs and war leaders chosen for courage; the thing, an assembly of free armed men, judged disputes and decided war.", "es": "Tribus dirigidas por jefes y caudillos elegidos por su valor; el thing, una asamblea de hombres libres armados, juzgaba disputas y decidía la guerra."},
+        "food": "wheat",
+        "foodText": {"en": "Barley and oat porridge, rye and wheat bread, beer and mead, milk, butter and cheese, pork and beef, beans; meat feasts for chiefs.", "es": "Gachas de cebada y avena, pan de centeno y trigo, cerveza e hidromiel, leche, mantequilla y queso, cerdo y res, habas; banquetes de carne para los jefes."},
+        "family": "indo-european",
+        "langs": [{"en": "Proto-Germanic", "es": "protogermánico"}],
+        "beliefs": {"en": "Gods such as Wodan, Donar and Tiw; offerings in sacred groves, springs and bogs; seers and lots to learn the gods' will.", "es": "Dioses como Wodan, Donar y Tiw; ofrendas en bosques sagrados, fuentes y pantanos; videntes y suertes para conocer la voluntad divina."},
+        "women": {"en": "Tacitus wrote that wives went with men to war and were respected as seers; still, men ruled the family, and rich men could have more than one wife.", "es": "Tácito escribió que las esposas acompañaban a los hombres a la guerra y eran respetadas como videntes; aun así, los hombres mandaban en la familia, y los ricos podían tener varias esposas."},
+        "daily": {"en": "Families lived in long timber houses shared with their cattle in winter, in small villages among fields of barley and oats. Men farmed, hunted and fought for their chief; women wove, brewed and milked.", "es": "Las familias vivían en casas largas de madera compartidas con el ganado en invierno, en pequeñas aldeas entre campos de cebada y avena. Los hombres cultivaban, cazaban y luchaban por su jefe; las mujeres tejían, hacían cerveza y ordeñaban."},
+        "life": 28,
+        "adult": 52,
+        "child": 42,
+        "gdp": 800,
+        "literacy": 0,
+        "height": 171,
+        "unfree": 10,
+        "war": 2
+      },
+      "eras": [
+        {"from": -600, "gdp": 750, "pop": 1500000},
+        {"from": -50, "govText": {"en": "Tribes under chiefs and some kings, like Maroboduus of the Marcomanni in Bohemia; many men served Rome as soldiers or traded across the frontier.", "es": "Tribus bajo jefes y algunos reyes, como Marbod de los marcomanos en Bohemia; muchos hombres servían a Roma como soldados o comerciaban a través de la frontera."}, "gdp": 800, "pop": 3000000},
+        {"from": 400, "gov": "kingdom", "govText": {"en": "Kings of Burgundians, Suebi, Alamanni and Thuringians carved out kingdoms in Gaul, Spain and Germany as Roman rule fell apart.", "es": "Reyes de burgundios, suevos, alamanes y turingios crearon reinos en la Galia, Hispania y Germania al derrumbarse el poder romano."}, "langs": [{"en": "Old High German dialects", "es": "dialectos del alto alemán antiguo"}, {"en": "Burgundian", "es": "burgundio"}, {"en": "Latin", "es": "latín"}], "war": 3, "literacy": 1},
+        {"from": 560, "gov": "chiefdom", "govText": {"en": "Saxons ruled by local nobles with a yearly assembly at Marklo; Frisians by their own kings, trading along the North Sea coast.", "es": "Los sajones, gobernados por nobles locales con una asamblea anual en Marklo; los frisones, por sus propios reyes, comerciando por la costa del mar del Norte."}, "langs": [{"en": "Old Saxon", "es": "sajón antiguo"}, {"en": "Old Frisian", "es": "frisón antiguo"}], "gdp": 850, "war": 2, "literacy": 0, "unfree": 15},
+        {"from": 772, "war": 3}
+      ],
+      "sources": [
+        "Todd, The Early Germans (1992)",
+        "Heather, Empires and Barbarians (2009)",
+        "Koepke and Baten, The biological standard of living in Europe during the last two millennia, European Review of Economic History (2005)"
+      ]
+    },
+    {
+      "id": "iron-age-scandinavians",
+      "name": {"en": "Iron Age Scandinavians", "es": "Escandinavos de la Edad del Hierro"},
+      "names": ["Norsemen", "Heruli", "Geats", "Swedes", "West Getaes", "East Getaes", "Guta", "Danes"],
+      "from": -500,
+      "to": 792,
+      "base": {
+        "gov": "chiefdom",
+        "govText": {"en": "Chiefs and petty kings ruled from great halls, such as Uppsala and Gudme; free farmers met at the thing to make law.", "es": "Jefes y reyezuelos gobernaban desde grandes salones, como Upsala y Gudme; los campesinos libres se reunían en el thing para hacer la ley."},
+        "food": "wheat",
+        "foodText": {"en": "Barley porridge and flatbread, beer, milk, butter and cheese, beef, mutton and pork, herring, cod and seal; dried fish for winter.", "es": "Gachas de cebada y pan plano, cerveza, leche, mantequilla y queso, carne de res, cordero y cerdo, arenque, bacalao y foca; pescado seco para el invierno."},
+        "family": "indo-european",
+        "langs": [{"en": "Proto-Norse", "es": "nórdico primitivo"}],
+        "beliefs": {"en": "Odin, Thor and Frey; offerings in bogs and holy groves, boat graves and great mounds for kings; runes for magic and memorials.", "es": "Odín, Thor y Frey; ofrendas en pantanos y bosques sagrados, tumbas de barco y grandes túmulos para los reyes; runas para la magia y la memoria."},
+        "women": {"en": "Women held the keys of the house and ran farms while men were away; they could own land and divorce, and rich women were buried with fine jewellery.", "es": "Las mujeres guardaban las llaves de la casa y llevaban las granjas cuando los hombres no estaban; podían tener tierras y divorciarse, y las ricas se enterraban con joyas finas."},
+        "daily": {"en": "Families lived on scattered farms in longhouses with the cattle at one end. Summer meant hay, barley and fishing; winter meant weaving, mending tools and feasting by the long hearth.", "es": "Las familias vivían en granjas dispersas, en casas largas con el ganado en un extremo. El verano era de heno, cebada y pesca; el invierno, de tejer, reparar herramientas y festejar junto al largo fogón."},
+        "life": 30,
+        "adult": 54,
+        "child": 40,
+        "gdp": 850,
+        "literacy": 1,
+        "height": 172,
+        "unfree": 10,
+        "war": 2
+      },
+      "eras": [
+        {"from": -500, "gdp": 750, "literacy": 0, "pop": 300000},
+        {"from": 1, "gdp": 850, "pop": 500000},
+        {"from": 536, "gdp": 750, "life": 27},
+        {"from": 570, "gdp": 850, "life": 30}
+      ],
+      "sources": [
+        "Price, Ancient Scandinavia (2015)",
+        "Todd, The Early Germans (1992)",
+        "Steckel, New light on the Dark Ages: the remarkably tall stature of northern European men during the medieval era, Social Science History (2004)"
+      ]
+    },
+    {
+      "id": "vikings",
+      "name": {"en": "Viking Age Scandinavia", "es": "La Escandinavia vikinga"},
+      "names": ["Danes", "Swedes and Goths", "Northmen", "Kingdom of Norway"],
+      "from": 793,
+      "to": 1050,
+      "base": {
+        "gov": "kingdom",
+        "govText": {"en": "Kings of the Danes, Swedes and Norwegians, often fighting rivals; local chieftains and the thing of free men still decided much.", "es": "Reyes de daneses, suecos y noruegos, a menudo en lucha con rivales; los jefes locales y el thing de hombres libres aún decidían mucho."},
+        "food": "wheat",
+        "foodText": {"en": "Barley bread and porridge, beer and mead, milk, skyr and cheese, beef, pork and mutton, herring and dried cod; feasts of roast meat.", "es": "Pan y gachas de cebada, cerveza e hidromiel, leche, skyr y queso, carne de res, cerdo y cordero, arenque y bacalao seco; banquetes de carne asada."},
+        "family": "indo-european",
+        "langs": [{"en": "Old Norse", "es": "nórdico antiguo"}],
+        "beliefs": {"en": "Odin, Thor, Frey and Freyja, with sacrifices at great halls; Christianity spread from about 960 in Denmark and 1000 in Norway.", "es": "Odín, Thor, Frey y Freyja, con sacrificios en grandes salones; el cristianismo se difundió desde hacia 960 en Dinamarca y 1000 en Noruega."},
+        "women": {"en": "Women ran farms when men went raiding or trading, held the keys of the house, could divorce and inherit; a few traded or were buried with weapons.", "es": "Las mujeres llevaban las granjas cuando los hombres iban de saqueo o de comercio, guardaban las llaves, podían divorciarse y heredar; unas pocas comerciaban o se enterraban con armas."},
+        "daily": {"en": "Most people were farmers in longhouses, raising cattle, sheep and barley. In summer young men sailed to trade or raid in Britain, France or down the Russian rivers. Slaves, called thralls, did the hardest work.", "es": "La mayoría eran campesinos en casas largas que criaban vacas y ovejas y sembraban cebada. En verano los jóvenes navegaban para comerciar o saquear en Britania, Francia o por los ríos de Rusia. Los esclavos, llamados thralls, hacían el trabajo más duro."},
+        "life": 30,
+        "adult": 55,
+        "child": 40,
+        "gdp": 950,
+        "literacy": 2,
+        "height": 172,
+        "unfree": 15,
+        "war": 2
+      },
+      "eras": [
+        {"from": 793, "pop": 1000000},
+        {"from": 960, "gdp": 1000, "pop": 1300000}
+      ],
+      "sources": [
+        "Sawyer (ed.), The Oxford Illustrated History of the Vikings (1997)",
+        "Price, Ancient Scandinavia (2015)",
+        "Steckel, New light on the Dark Ages: the remarkably tall stature of northern European men during the medieval era, Social Science History (2004)"
+      ]
+    },
+    {
+      "id": "sami",
+      "name": {"en": "The Sámi", "es": "Los sami"},
+      "names": ["Saami", "Sámi", "Samis", "Sami", "Finnmark"],
+      "from": -1500,
+      "to": 1800,
+      "base": {
+        "gov": "band",
+        "govText": {"en": "Siidas, groups of a few families sharing hunting, fishing and later reindeer lands, with an elder to settle disputes.", "es": "Siidas, grupos de unas pocas familias que compartían tierras de caza, pesca y luego de renos, con un anciano para resolver disputas."},
+        "food": "foraging",
+        "foodText": {"en": "Wild reindeer and elk, salmon, char and whitefish, seal on the coast, berries and angelica; meat dried and smoked.", "es": "Renos salvajes y alces, salmón, trucha alpina y corégono, foca en la costa, bayas y angélica; carne secada y ahumada."},
+        "family": "uralic",
+        "langs": [{"en": "Sámi", "es": "sami"}],
+        "beliefs": {"en": "Spirits of nature and the dead; sacred stones (sieidi); the noaidi, the shaman, drummed to travel to the spirit world.", "es": "Espíritus de la naturaleza y de los muertos; piedras sagradas (sieidi); el noaidi, el chamán, tocaba el tambor para viajar al mundo de los espíritus."},
+        "women": {"en": "Women prepared skins, sewed clothes and tents and owned their own reindeer; men and women shared work fairly equally, though shamans were mostly men.", "es": "Las mujeres preparaban pieles, cosían ropa y tiendas y tenían sus propios renos; hombres y mujeres compartían el trabajo de forma bastante igualitaria, aunque los chamanes solían ser hombres."},
+        "daily": {"en": "Families moved between seasonal camps: catching wild reindeer with pits and fences in autumn, fishing lakes and rivers in summer, sheltering in turf huts in winter. Travel was on skis and in light boats.", "es": "Las familias se movían entre campamentos de temporada: atrapaban renos salvajes con fosos y cercas en otoño, pescaban en lagos y ríos en verano y se refugiaban en chozas de turba en invierno. Viajaban en esquís y botes ligeros."},
+        "life": 32,
+        "adult": 55,
+        "child": 40,
+        "gdp": 550,
+        "literacy": 0,
+        "height": 160,
+        "unfree": 0,
+        "war": 0
+      },
+      "eras": [
+        {"from": -1500, "pop": 10000},
+        {"from": 800, "gov": "band", "govText": {"en": "Siidas paid furs, feathers and walrus-hide ropes as tribute to Norse chiefs, as the trader Ohthere told King Alfred.", "es": "Las siidas pagaban tributo en pieles, plumas y cuerdas de piel de morsa a jefes nórdicos, como contó el mercader Ohthere al rey Alfredo."}, "gdp": 600, "pop": 15000},
+        {"from": 1300, "govText": {"en": "Siidas taxed by Norway, Sweden and Novgorod at once, often by merchants holding royal rights; churches appeared on the coasts.", "es": "Siidas gravadas a la vez por Noruega, Suecia y Nóvgorod, a menudo mediante mercaderes con derechos reales; aparecieron iglesias en las costas."}, "gdp": 600, "war": 1},
+        {"from": 1550, "food": "herding", "foodText": {"en": "Reindeer meat, milk and cheese from tame herds, fish, and flour, salt and butter bought from farmers and merchants.", "es": "Carne, leche y queso de renos domesticados, pescado, y harina, sal y mantequilla compradas a campesinos y mercaderes."}, "govText": {"en": "Siidas taxed by Denmark-Norway, Sweden and Russia; the Swedish crown set up markets and churches in Lapland and Finnish settlers moved in.", "es": "Siidas gravadas por Dinamarca-Noruega, Suecia y Rusia; la corona sueca abrió mercados e iglesias en Laponia y llegaron colonos finlandeses."}, "daily": {"en": "Many families now followed large herds of tame reindeer between winter forests and summer coasts and mountains, living in tents of cloth and turf. Others fished on the Arctic coast or settled as farmers.", "es": "Muchas familias seguían ahora grandes rebaños de renos domesticados entre los bosques de invierno y las costas y montañas de verano, viviendo en tiendas de tela y turba. Otras pescaban en la costa ártica o se volvieron agricultores."}, "gdp": 650, "war": 1, "pop": 25000},
+        {"from": 1680, "beliefs": {"en": "Lutheran and Orthodox Christianity, pressed by missionaries who burned shamans' drums; old beliefs were kept in secret.", "es": "Cristianismo luterano y ortodoxo, impuesto por misioneros que quemaban los tambores de los chamanes; las viejas creencias se guardaban en secreto."}, "literacy": 10}
+      ],
+      "sources": [
+        "Hansen and Olsen, Hunters in Transition: An Outline of Early Sámi History (2014)",
+        "Kirby, Northern Europe in the Early Modern Period: The Baltic World 1492–1772 (1990)"
+      ]
+    },
+    {
+      "id": "volga-finns",
+      "name": {"en": "Mordvins and Mari of the Volga forests", "es": "Mordvinos y maris de los bosques del Volga"},
+      "names": ["Mordvinians", "Mari"],
+      "from": 500,
+      "to": 1300,
+      "base": {
+        "gov": "chiefdom",
+        "govText": {"en": "Clans and villages under elders and chiefs, paying tribute in furs and honey to the Khazars, the Volga Bulgars and later the Rus'.", "es": "Clanes y aldeas bajo ancianos y jefes, que pagaban tributo en pieles y miel a los jázaros, a los búlgaros del Volga y luego a los rus."},
+        "food": "wheat",
+        "foodText": {"en": "Rye, barley, oats and millet from forest clearings, peas, honey and wax from wild bees, pork, game and fish.", "es": "Centeno, cebada, avena y mijo de claros del bosque, arvejas, miel y cera de abejas silvestres, cerdo, caza y pescado."},
+        "family": "uralic",
+        "langs": [{"en": "Mordvinic", "es": "mordvino"}, {"en": "Mari", "es": "mari"}],
+        "beliefs": {"en": "Gods of sky, earth and fertility, honoured in sacred groves with prayers and sacrifices of animals; ancestors fed at feasts.", "es": "Dioses del cielo, la tierra y la fertilidad, honrados en bosques sagrados con oraciones y sacrificios de animales; banquetes para los antepasados."},
+        "women": {"en": "Families were large and led by the eldest man; brides were paid for and often older than their grooms, to add a worker to the house.", "es": "Las familias eran grandes y las dirigía el hombre mayor; las novias se pagaban y a menudo eran mayores que el novio, para sumar una trabajadora a la casa."},
+        "daily": {"en": "Families lived in log houses in forest villages, burning trees to make fields, keeping bees in hollow trunks, hunting and fishing, and trading furs and honey with the merchants of Bulgar.", "es": "Las familias vivían en casas de troncos en aldeas del bosque, quemaban árboles para abrir campos, criaban abejas en troncos huecos, cazaban y pescaban, y vendían pieles y miel a los mercaderes de Bulgar."},
+        "life": 30,
+        "adult": 54,
+        "child": 40,
+        "gdp": 750,
+        "literacy": 0,
+        "height": 168,
+        "unfree": 5,
+        "war": 1
+      },
+      "eras": [
+        {"from": 500, "pop": 200000},
+        {"from": 1236, "war": 3}
+      ],
+      "sources": [
+        "Golden, An Introduction to the History of the Turkic Peoples (1992)",
+        "Martin, Medieval Russia, 980–1584 (2007)"
+      ]
+    },
+    {
+      "id": "finnic-peoples",
+      "name": {"en": "Finns, Karelians and Estonians", "es": "Finlandeses, carelios y estonios"},
+      "names": ["Finns", "Suomi", "Karelians", "Veps", "Ests", "Chuds"],
+      "from": 500,
+      "to": 1250,
+      "base": {
+        "gov": "chiefdom",
+        "govText": {"en": "No states: villages and clans led by elders and rich farmers, who joined for defence and raids; Estonian parishes had hillforts.", "es": "Sin Estados: aldeas y clanes guiados por ancianos y campesinos ricos, que se unían para defenderse y atacar; las parroquias estonias tenían castros."},
+        "food": "wheat",
+        "foodText": {"en": "Rye and barley grown in burned forest clearings, turnips, milk and butter, salted fish, game and berries.", "es": "Centeno y cebada sembrados en claros quemados del bosque, nabos, leche y mantequilla, pescado salado, caza y bayas."},
+        "family": "uralic",
+        "langs": [{"en": "Finnish", "es": "finés"}, {"en": "Karelian", "es": "carelio"}, {"en": "Estonian", "es": "estonio"}, {"en": "Veps", "es": "vepsio"}],
+        "beliefs": {"en": "Ukko the sky and thunder god, spirits of forest, water and home, ancestors fed at graves; wise men sang spells.", "es": "Ukko, dios del cielo y el trueno, espíritus del bosque, el agua y el hogar, antepasados alimentados en las tumbas; los sabios cantaban conjuros."},
+        "women": {"en": "Women managed cattle, dairy and the house and could own property; the bride's family received gifts. Karelian women were famed singers of old poems.", "es": "Las mujeres llevaban el ganado, la lechería y la casa y podían tener bienes; la familia de la novia recibía regalos. Las carelias eran famosas cantoras de poemas antiguos."},
+        "daily": {"en": "Families lived in log houses with a sauna, burning patches of forest to grow rye, then moving on. They fished and hunted and traded squirrel and marten furs to Swedes and Novgorodians for silver and iron.", "es": "Las familias vivían en casas de troncos con sauna, quemaban trozos de bosque para sembrar centeno y luego se mudaban. Pescaban y cazaban y vendían pieles de ardilla y marta a suecos y novgorodenses por plata y hierro."},
+        "life": 30,
+        "adult": 55,
+        "child": 40,
+        "gdp": 750,
+        "literacy": 0,
+        "height": 170,
+        "unfree": 5,
+        "war": 2
+      },
+      "eras": [
+        {"from": 500, "pop": 250000},
+        {"from": 1150, "govText": {"en": "Swedish crusaders came to Finland, Danes and Germans conquered Estonia in 1208–1227, and Novgorod ruled Karelia.", "es": "Cruzados suecos llegaron a Finlandia, daneses y alemanes conquistaron Estonia en 1208–1227, y Nóvgorod dominó Carelia."}, "beliefs": {"en": "Catholic and Orthodox Christianity spread by force and by missionaries, mixed with the old gods and spirits.", "es": "El cristianismo católico y ortodoxo se extendió por la fuerza y por misioneros, mezclado con los viejos dioses y espíritus."}, "war": 3}
+      ],
+      "sources": [
+        "Christiansen, The Northern Crusades (1980)",
+        "Mägi, In Austrvegr: The Role of the Eastern Baltic in Viking Age Communication across the Baltic Sea (2018)"
+      ]
+    },
+    {
+      "id": "balts",
+      "name": {"en": "Baltic tribes", "es": "Tribus bálticas"},
+      "names": ["Balts", "Baltic tribes", "Prussians", "Kurs"],
+      "from": 450,
+      "to": 1283,
+      "base": {
+        "gov": "chiefdom",
+        "govText": {"en": "Tribes of farming villages under local nobles and chiefs who built hillforts; no kings until Lithuania's Mindaugas in the 1200s.", "es": "Tribus de aldeas agrícolas bajo nobles y jefes locales que construían castros; sin reyes hasta Mindaugas de Lituania en el siglo XIII."},
+        "food": "wheat",
+        "foodText": {"en": "Rye, barley and wheat bread and porridge, peas and beans, pork and beef, milk, honey and mead, fish from the lagoons.", "es": "Pan y gachas de centeno, cebada y trigo, arvejas y habas, cerdo y res, leche, miel e hidromiel, pescado de las lagunas."},
+        "family": "indo-european",
+        "langs": [{"en": "Old Prussian", "es": "prusiano antiguo"}, {"en": "Lithuanian", "es": "lituano"}, {"en": "Latvian", "es": "letón"}, {"en": "Curonian", "es": "curonio"}],
+        "beliefs": {"en": "Perkūnas the thunder god, Žemyna the earth, holy groves, oaks and fires kept by priests; the dead cremated with their horses.", "es": "Perkūnas, dios del trueno, Žemyna, la tierra, bosques sagrados, robles y fuegos cuidados por sacerdotes; los muertos se incineraban con sus caballos."},
+        "women": {"en": "Women spun, wove and kept the house and dairy; men could have several wives, and Prussians paid a price for their brides.", "es": "Las mujeres hilaban, tejían y llevaban la casa y la lechería; los hombres podían tener varias esposas, y los prusianos pagaban un precio por la novia."},
+        "daily": {"en": "Families farmed with wooden ploughs around hillforts, kept pigs and horses, hunted in thick forests and fished the lagoons. Amber was traded for silver, and Curonian sailors raided Scandinavia as Vikings raided them.", "es": "Las familias cultivaban con arados de madera junto a los castros, criaban cerdos y caballos, cazaban en bosques espesos y pescaban en las lagunas. El ámbar se cambiaba por plata, y los marinos curonios atacaban Escandinavia como los vikingos los atacaban a ellos."},
+        "life": 30,
+        "adult": 55,
+        "child": 40,
+        "gdp": 800,
+        "literacy": 0,
+        "height": 172,
+        "unfree": 5,
+        "war": 2
+      },
+      "eras": [
+        {"from": 450, "pop": 400000},
+        {"from": 1230, "war": 3}
+      ],
+      "sources": [
+        "Gimbutas, The Balts (1963)",
+        "Christiansen, The Northern Crusades (1980)"
+      ]
+    },
+    {
+      "id": "early-slavs",
+      "name": {"en": "The early Slavs", "es": "Los primeros eslavos"},
+      "names": ["Slavs", "Proto-Slavs", "Slavonic tribes", "Slavic tribes", "Czechs", "Moravians", "Polanes", "Kryvichs", "Severians", "Polyanians", "Great Moravia", "Pomerania"],
+      "from": 450,
+      "to": 1000,
+      "base": {
+        "gov": "chiefdom",
+        "govText": {"en": "Tribes without kings, ruled by assemblies and chiefs; some joined into larger unions under a prince, such as Samo's in the 600s.", "es": "Tribus sin reyes, gobernadas por asambleas y jefes; algunas se unieron en grandes uniones bajo un príncipe, como la de Samo en el siglo VII."},
+        "food": "wheat",
+        "foodText": {"en": "Millet and wheat porridge, rye and barley, peas, cabbage and turnips, pork and beef, milk, honey and kvass; game and fish.", "es": "Gachas de mijo y trigo, centeno y cebada, arvejas, coles y nabos, cerdo y res, leche, miel y kvas; caza y pescado."},
+        "family": "indo-european",
+        "langs": [{"en": "Common Slavic", "es": "eslavo común"}],
+        "beliefs": {"en": "Perun the thunder god, Veles god of cattle and the underworld, Mokosh, and spirits of house and forest; the dead were cremated.", "es": "Perún, dios del trueno, Veles, dios del ganado y del inframundo, Mókosh, y espíritus de la casa y el bosque; los muertos se incineraban."},
+        "women": {"en": "Families were large clans under the eldest man, and wives moved in with the husband's kin; chroniclers said some widows died with their husbands.", "es": "Las familias eran grandes clanes bajo el hombre mayor, y las esposas se iban con la familia del marido; los cronistas decían que algunas viudas morían con sus maridos."},
+        "daily": {"en": "Families lived in small villages of half-sunken square huts with a stone oven in the corner, farming small fields, keeping pigs and cattle, and moving on when the soil tired. Bees in hollow trees gave honey and wax.", "es": "Las familias vivían en pequeñas aldeas de chozas cuadradas semienterradas con un horno de piedra en un rincón, cultivaban pequeños campos, criaban cerdos y vacas y se mudaban al cansarse la tierra. Las abejas en árboles huecos daban miel y cera."},
+        "life": 29,
+        "adult": 52,
+        "child": 42,
+        "gdp": 750,
+        "literacy": 0,
+        "height": 170,
+        "unfree": 5,
+        "war": 2
+      },
+      "eras": [
+        {"from": 450, "pop": 3000000},
+        {"from": 830, "govText": {"en": "Princes rose over the tribes: Great Moravia, Bohemia and the Polans; Cyril and Methodius brought Christianity and a Slavic alphabet in 863.", "es": "Surgieron príncipes sobre las tribus: la Gran Moravia, Bohemia y los polanos; Cirilo y Metodio trajeron el cristianismo y un alfabeto eslavo en 863."}, "gdp": 800, "literacy": 1, "unfree": 10, "pop": 5000000}
+      ],
+      "sources": [
+        "Barford, The Early Slavs (2001)",
+        "Curta, Southeastern Europe in the Middle Ages, 500–1250 (2006)",
+        "Dolukhanov, The Early Slavs: Eastern Europe from the Initial Settlement to the Kievan Rus (1996)"
+      ]
+    }
+  ]
+}
