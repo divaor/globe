@@ -314,7 +314,7 @@ A backup made as Atlas Globe still opens.
     two figures). A tap's card at a date lists the other filters' values too, those that show today marked "(today)".
   - **Cities of the past (v0.68.0):** going back, the Time machine names the biggest cities of the date by itself,
     with their names of the time (Byzantium, Constantinople, Istanbul; Qosqo, Cuzco, Cusco), and a tap opens the
-    city's card. The **Cities of the past** filter has CITYCOUNT cities: today those still lived in and the ruins of
+    city's card. The **Cities of the past** filter has 300 cities: today those still lived in and the ruins of
     those left (Ur, Troy, Teotihuacan), one under the sea (Heracleion) and those whose place is not sure; at a date the
     cities lived in then, sized by how many people lived there (historians' estimates), and the ruins of those already
     left. A city's card at a date says how many people lived there then, who ruled it (the border map of the date),
@@ -1272,7 +1272,7 @@ their architect (or, without one, a style); and where our art items are now. All
 kept in `scripts/data/artguide/`; pictures are Wikimedia Commons files, loaded by the browser with their licences.
 
 **Cities of the past** (`scripts/data/cities/build-cities.mjs` builds `public/data/cities/ancient.json`, v0.68.0;
-the format in `scripts/data/cities/ancient/README.md`): CITYCOUNT cities written by hand, region by region, from
+the format in `scripts/data/cities/ancient/README.md`): 300 cities written by hand, region by region, from
 historians' and archaeologists' estimates (Chandler's *Four Thousand Years of Urban Growth*, Modelski's *World Cities*
 and each city's excavators, named in each city's sources): their years, names of the time, people over time, monuments
 with the years they were built and destroyed, moments of history and what they are today. The checker

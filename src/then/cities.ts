@@ -24,7 +24,7 @@ export interface City {
 }
 export interface Doc { v: number; count: number; cities: City[] }
 /** The year of the first town in the data (Jericho): before it, the filter has nothing to show. */
-export const FIRST = -9000;
+export const FIRST = -8500;
 export const TODAY = ['ruins', 'city', 'village', 'underwater', 'buried', 'lost'] as const;
 export const LIVED = '#f2a93b', RUINS = '#a1887f', SEA = '#4fc3f7', LOST = '#bdbdbd';
 

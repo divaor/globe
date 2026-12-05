@@ -1,7 +1,7 @@
 // The Wikidata item of each city of the past (v0.68.0), for its picture and its names in Portuguese, French and
 // German. The hand-written files (scripts/data/cities/ancient/*.json) give names and places, not items: each city is
 // matched to the item that has its name as a label (English, Spanish or "mul"; else one of its names of the time;
-// or its `q` when it has one) and lies within 25 km of it, the best known (most Wikipedia articles) first. Asked through QLever
+// or its `q` when it has one) and lies within 25 km of it (6 km for ruins and villages), the best known (most Wikipedia articles) first. Asked through QLever
 // (scripts/data/lives/wdqs.mjs); the answers are kept in .cache/cities and put together into
 // scripts/data/cities/wikidata-cities.json, which build-cities.mjs reads.
 //
@@ -58,10 +58,13 @@ for (const c of cities) {
     else console.warn(`${c.id}: its q ${c.q} is ${Math.round(km(g.at, c.at))} km away: matched by name instead`);
   }
   // Its own name first, then its names of the time; never its name today (Thebes is not the item of Luxor).
+  // A city still lived in may be matched to its town within 25 km; ruins and villages within 6 km, not to the modern
+  // town nearby (the Palace of Nestor is not the town of Pylos, old Sukhothai not the new).
+  const reach = c.today === 'city' ? 25 : 6;
   for (const names of [[c.name.en, c.name.es], (c.names ?? []).flatMap((n) => [n.en, n.es])]) {
     if (best) break;
     const seen = new Map();
-    for (const n of names) for (const x of cand.get(n) ?? []) if (km(x.at, c.at) <= 25) seen.set(x.q, x);
+    for (const n of names) for (const x of cand.get(n) ?? []) if (km(x.at, c.at) <= reach) seen.set(x.q, x);
     best = [...seen.values()].sort((a, b) => b.sl - a.sl || km(a.at, c.at) - km(b.at, c.at))[0] ?? null;
   }
   if (best) chosen[c.id] = { q: best.q, km: Math.round(km(best.at, c.at) * 10) / 10 };

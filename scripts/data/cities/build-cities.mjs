@@ -218,6 +218,8 @@ function build() {
   return JSON.stringify({ v: 1, count: cities.length, cities }) + '\n';
 }
 
+/** Wikidata labels that are not the city's name in that language (Volubilis is "Oualili" in French, Ciudad Perdida "Buriticá 200" in Portuguese). */
+const SKIP_NAME = new Set(['volubilis:fr', 'ciudad-perdida:pt', 'gerasa:de']);
 /** The cities' names in Portuguese, French and German (Wikidata's labels) the names catalogues still lack. */
 function namesToAdd() {
   const wd = fs.existsSync(WD) ? read(WD) : { cities: {} };
@@ -227,7 +229,10 @@ function namesToAdd() {
     if (!w) continue;
     for (const l of ['pt', 'fr', 'de']) {
       const v = w[l];
-      if (typeof v === 'string' && v.trim() && v !== x.name.en && !/[()]/.test(v)) add[l][x.name.en] ??= v.trim();
+      // Not a label that names something bigger ("Paysage culturel de Mapungubwe", "district de Linzi").
+      if (typeof v === 'string' && v.trim() && v !== x.name.en && !/[()]/.test(v) && v.length <= x.name.en.length * 1.6 + 4 && !SKIP_NAME.has(`${x.id}:${l}`)
+        // nor the modern town's name (Nisibis is not "Nusaybin" in French), nor half of a double name ("Avaris / Pi-Ramesses").
+        && v !== x.todayName?.en && v !== x.todayName?.es && !x.name.en.includes('/')) add[l][x.name.en] ??= v.trim();
     }
   }
   return add;
