@@ -2055,3 +2055,13 @@ html.dt-cosmos .brand-name { color: #f2f5fa; text-shadow: 0 1px 6px rgba(0,0,0,.
 .addon-listen-row > .quiz-opt { flex: 0 0 auto; min-width: 44px; justify-content: center; }
 .addon-listen-row > .quiz-opt:disabled { flex: 1 1 40%; }
 .addon-listen-row > .item-clip { flex: 1 1 auto; min-width: 0; margin: 0; }
+
+/* Cities of the past (v0.68.0): how many people lived in a city over time, in its card. */
+.city-pop { margin: 10px 0 4px; }
+.city-pop-title { font-size: var(--fs-xs); color: var(--muted); margin-bottom: 4px; }
+.city-pop-chart svg { display: block; width: 100%; height: 64px; }
+.city-pop-area { fill: rgba(242, 169, 59, 0.22); }
+.city-pop-line { fill: none; stroke: #f2a93b; stroke-width: 2; stroke-linejoin: round; }
+.city-pop-now { stroke: var(--accent); stroke-width: 2; stroke-dasharray: 3 2; }
+.city-pop-axis { display: flex; justify-content: space-between; gap: 8px; font-size: var(--fs-xs); color: var(--muted); }
+.city-src { font-size: var(--fs-xs); color: var(--muted); margin-top: 6px; }
