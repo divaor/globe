@@ -9486,6 +9486,90 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await ctx.close();
 }
 
+// 80. A point and its other side, coordinates, true size (v0.70.0). The search reads coordinates written in many
+// ways (degrees, a UTM reference, a map link) and opens the point there: its card says how far it is through the
+// Earth to the other side (New Zealand for Madrid), with the coordinates in every format. The Latitude and longitude
+// filter: its special lines, the UTM grid, the centre's coordinates and a point there from its legend. True size:
+// two countries' outlines at once, one dragged with the mouse while the map stays still, and how much a flat map
+// stretches it there.
+{
+  const { page, errors, ctx } = await open({ viewport: { width: 1280, height: 800 } }, '#p=globe&l=political&c=0,30,1.4&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const wait = (ms) => page.waitForTimeout(ms);
+  const cardText = () => F(() => document.querySelector('.country-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '');
+  const search = async (q) => {
+    await F(() => { window.atlas.shell.card.hide(); window.atlas.shell.search.open(); });
+    await wait(300);
+    await page.fill('.search-field', q);
+    await wait(900);
+    return F(() => [...document.querySelectorAll('.search-results [role="option"]')].map((e) => e.textContent.replace(/\s+/g, ' ')));
+  };
+  const deg = await search('40°25′00.5″N 3°42′13.7″W');
+  const utm = await search('30T 440290 4474257');
+  const link = await search('https://www.google.com/maps/place/Madrid/@40.43,-3.81,11z/data=!3m1!4b1!8m2!3d40.4168!4d-3.7038');
+  check([deg, utm, link].every((h) => /40\.4168\d?° N, 3\.7038\d?° W.*Open the point and its other side/.test(h[0] ?? '')) && /UTM/.test(utm[0]) && /map link/i.test(link[0]),
+    `the search reads coordinates: ${deg[0]} | ${utm[0]} | ${link[0]}`);
+  await F(() => document.querySelector('.search-results [role="option"]')?.click());
+  await page.waitForSelector('.country-card:not([hidden]) .pt-formats', { timeout: 8000 }).catch(() => {});
+  await wait(1500);
+  const pt = await F(() => window.atlas.tools.point.point);
+  const card = await cardText();
+  const formats = await F(() => [...document.querySelectorAll('.pt-format-value')].map((e) => e.textContent));
+  check(pt && Math.abs(pt[0] - 40.4168) < 1e-3 && Math.abs(pt[1] + 3.7038) < 1e-3 && /The other side/.test(card) && /New Zealand/.test(card) && /Straight through the Earth\s*12,7\d\d km/.test(card) && /A compass here/.test(card),
+    `the point in Madrid: ${card.slice(0, 260)}…`);
+  check(formats.includes('30T 440290 4474257') && formats.includes('30T VK 40290 74257') && formats.includes('8CGRC78W+PF') && formats.some((f) => /40°25′00\.5″ N/.test(f)),
+    `its coordinates in every format: ${formats.join(' · ')}`);
+  await F(() => { window.atlas.tools.stop(); window.atlas.shell.card.hide(); });
+
+  // The Latitude and longitude filter.
+  await F(() => window.atlas.app.activate('coords'));
+  await page.waitForFunction(() => window.atlas.app.instance('coords')?.ready, null, { timeout: 15000 }).catch(() => {});
+  await wait(600);
+  const leg = () => F(() => { const l = window.atlas.app.instance('coords'), g = l.def.legend(l); return { title: g.title, items: (g.items ?? []).map((i) => i.label), note: g.note ?? '', actions: (g.actions ?? []).map((a) => a.label) }; });
+  const g1 = await leg();
+  await F(() => window.atlas.app.setOption('coords', 'grid', 'utm'));
+  await wait(500);
+  const g2 = await leg();
+  check(g1.title === 'Latitude and longitude' && g1.items.some((i) => /^Equator: 0°/.test(i)) && g1.items.some((i) => /^Tropics: 23\.4°/.test(i)) && /111 km/.test(g1.note) && /60 zones 6° wide/.test(g2.note) && g1.actions.length === 2,
+    `Latitude and longitude: ${g1.items.join(', ')}; its UTM grid: ${g2.note.slice(0, 50)}…; ${g1.actions.join(' | ')}`);
+  await F(() => { window.atlas.app.renderer.view.flyTo({ lon: 2.35, lat: 48.86, zoom: 8 }, 10); });
+  await wait(1200);
+  await F(() => { const l = window.atlas.app.instance('coords'); l.def.legend(l).actions[1].onClick(); });
+  await wait(1500);
+  const here = await F(() => window.atlas.tools.point.point);
+  check(here && Math.abs(here[0] - 48.86) < 0.05 && Math.abs(here[1] - 2.35) < 0.05, `"A point here and its other side" opens it at the centre: ${here?.map((v) => v.toFixed(3)).join(', ')}`);
+  await F(() => { window.atlas.tools.stop(); window.atlas.shell.card.hide(); window.atlas.app.deactivate('coords'); });
+
+  // True size on Mercator: Brazil tapped on the map, then Greenland; Brazil dragged north with the mouse.
+  await F(() => { window.atlas.app.setProjection('mercator', false); window.atlas.app.renderer.view.flyTo({ lon: -30, lat: 0, zoom: 1.2 }, 10); });
+  await wait(1500);
+  await F(() => window.atlas.tools.start('truesize'));
+  const at = (lon, lat) => F(([lon, lat]) => { const r = window.atlas.app.renderer, p = r.view.project(lon, lat), rect = r.canvasRect(); return p && { x: rect.left + p[0], y: rect.top + p[1] }; }, [lon, lat]);
+  const br = await at(-51, -10);
+  await page.mouse.click(br.x, br.y);
+  await wait(400);
+  await F(() => window.atlas.tools.truesize.add('GRL'));
+  await wait(400);
+  const ts1 = await F(() => window.atlas.tools.truesize.outlines.map((o) => o.id));
+  const cam0 = await F(() => { const v = window.atlas.app.renderer.view; return [v.lon, v.lat, v.zoom]; });
+  const from = await F(() => { const o = window.atlas.tools.truesize.outlines.find((x) => x.id === 'BRA'); return o.at; });
+  const a = await at(from[0], from[1]), b = await at(from[0] + 10, 50);
+  await page.mouse.move(a.x, a.y);
+  await page.mouse.down();
+  for (let i = 1; i <= 12; i++) await page.mouse.move(a.x + ((b.x - a.x) * i) / 12, a.y + ((b.y - a.y) * i) / 12);
+  await page.mouse.up();
+  await wait(600);
+  const moved = await F(() => window.atlas.tools.truesize.outlines.find((x) => x.id === 'BRA'));
+  const cam1 = await F(() => { const v = window.atlas.app.renderer.view; return [v.lon, v.lat, v.zoom]; });
+  const bar = await F(() => document.querySelector('.toolbar:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '');
+  const k = await F(() => window.atlas.tools.truesize.stretchAt(0, 60));
+  check(ts1.join() === 'BRA,GRL' && moved && Math.abs(moved.at[1] - 50) < 2 && Math.abs(moved.km2 - 8.5e6) < 0.3e6 && cam1.every((v, i) => Math.abs(v - cam0[i]) < 1e-6),
+    `true size: ${ts1.join(', ')}; Brazil dragged to ${moved?.at.map((v) => v.toFixed(1)).join(', ')} (${Math.round(moved?.km2 / 1e3)} thousand km²), the map still (${cam0.map((v) => v.toFixed(2))} → ${cam1.map((v) => v.toFixed(2))})`);
+  check(/Brazil: 8\.\dM km²/.test(bar) && /×2\.\d the size it would have at the Equator/.test(bar) && Math.abs(k - 4) < 0.05, `the bar: ${bar.slice(0, 200)}; Mercator draws 60° N ×${k?.toFixed(2)}`);
+  check(!errors.length, `no console errors (${errors.slice(0, 3).join(' | ')})`);
+  await ctx.close();
+}
+
 await browser.close();
 console.log(failures.length ? `\n${failures.length} check(s) failed` : '\nall checks passed');
 process.exit(failures.length ? 1 : 0);

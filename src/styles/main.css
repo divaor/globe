@@ -583,6 +583,13 @@ html.has-tm .legend { bottom: calc(96px + var(--tm-h, 110px) + 44px + var(--safe
 .tool-value { font-size: var(--fs-lg); font-weight: 800; margin-top: 4px; font-variant-numeric: tabular-nums; }
 .tool-hint { font-size: var(--fs-sm); color: var(--muted); margin-top: 4px; line-height: 1.35; }
 .tool-actions { display: flex; gap: 6px; margin-top: 10px; flex-wrap: wrap; }
+.ts-chips { display: contents; }
+.ts-item { display: inline-flex; align-items: center; min-width: 0; }
+.ts-chip { max-width: 160px; min-width: 0; }
+.ts-name { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ts-chip.on { box-shadow: inset 0 0 0 2px var(--accent); }
+.ts-dot { width: 10px; height: 10px; border-radius: 50%; flex: none; box-shadow: 0 0 0 1px rgba(0,0,0,.25); }
+.ts-x { margin-left: -2px; }
 .cmp { display: flex; flex-direction: column; gap: 2px; }
 .cmp-head, .cmp-row { display: grid; grid-template-columns: 1.3fr 1fr 1fr 44px; gap: 8px; align-items: baseline; padding: 6px 2px; }
 .cmp-head { position: sticky; top: 0; background: var(--glass-strong); font-weight: 800; font-size: var(--fs-md); border-bottom: 1px solid var(--line); }
@@ -694,6 +701,13 @@ html.mode-time.mode-story .zoombar { bottom: calc(var(--wb-h, 200px) + 96px + va
 .war-battle .card-note { margin: 6px 0 0; }
 .war-events, .war-sources { padding-left: 18px; margin: 4px 0 10px; line-height: 1.5; font-size: var(--fs-md); }
 .card-note { margin: 8px 2px 0; font-size: var(--fs-sm); line-height: 1.45; color: var(--muted); }
+/* A point and its other side (v0.70.0): the point's coordinates in every way of writing them, copied with a tap. */
+.pt-formats { display: flex; flex-direction: column; gap: 2px; margin: 8px 0 2px; }
+.pt-format { display: grid; grid-template-columns: minmax(96px, 0.8fr) 1.4fr auto; gap: 8px; align-items: center; width: 100%; padding: 6px 8px; border: 0; border-radius: var(--r-sm); background: transparent; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.pt-format:hover, .pt-format:focus-visible { background: var(--line); }
+.pt-format-label { font-size: var(--fs-xs); color: var(--muted); }
+.pt-format-value { font-size: var(--fs-sm); font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.pt-format svg { opacity: 0.6; }
 
 @media (max-width: 720px) {
   .search-btn-label { display: none; }

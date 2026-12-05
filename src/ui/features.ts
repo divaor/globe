@@ -3,7 +3,7 @@
 // for what is inside a feature (an animal, a dish, a flag, a quiz's subject, one map game among the fourteen).
 import {
   Luggage, Palette, PawPrint, Pickaxe, Waves, MonitorPlay, History, Orbit, Earth, CircleHelp, Compass, CalendarDays,
-  Zap, Medal, Route, PaintBucket, MapPinned, Ruler, Scale, Scaling, ChartScatter, Upload, ImageDown, Monitor, Smartphone,
+  Zap, Medal, Route, PaintBucket, MapPinned, Crosshair, Ruler, Scale, Scaling, ChartScatter, Upload, ImageDown, Monitor, Smartphone,
   Link, Settings, Info, Layers, Layers2, Globe, CalendarCheck, Telescope, GraduationCap, Gamepad2, Wrench, Share2, Bell, Sparkles,
   Map as MapIcon, Mountain, Search, HardDriveDownload, Maximize, Landmark, Hourglass, MoonStar, Heart, Puzzle,
   type IconNode,
@@ -55,6 +55,7 @@ export const FEATURES: Record<string, Feature> = {
   tools: { icon: Wrench, hue: 'tools' },
   ruler: { icon: Ruler, hue: 'tools' },
   compare: { icon: Scale, hue: 'tools' },
+  point: { icon: Crosshair, hue: 'tools' },
   truesize: { icon: Scaling, hue: 'tools' },
   'compare-filters': { icon: ChartScatter, hue: 'tools' },
   mydata: { icon: Upload, hue: 'tools' },

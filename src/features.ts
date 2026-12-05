@@ -225,6 +225,8 @@ export async function startFeatures(app: App, shell: Shell, shared: URLSearchPar
   const inside = new InsideEarth(app, shell);
   const deep = new DeepSea(app, shell);
   learn.inside = inside;
+  // A point and its other side (v0.70.0): its card digs down there.
+  tools.dig = (lon, lat) => void inside.digAt(lon, lat);
   shell.ambient.cut = inside;
   // Legacies of the past (v0.44.0): what past civilizations gave us, where it went, who uses it today.
   const legacy = new Legacies(app, shell);
