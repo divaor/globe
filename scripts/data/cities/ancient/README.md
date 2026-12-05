@@ -53,7 +53,7 @@ or under a later city with another name (Tenochtitlan under Mexico City).
   The first point is at or after `from`; give a last point near `to` for a city that was left, and one for
   today (the city itself, not its metropolitan area) for a city still lived in.
 - **text**: what the city was and why it matters, one or two sentences, up to 260 characters.
-- **sights**: 1 to 6 of the buildings it was known for, each with the year it was built (`from`) and, if it is gone,
+- **sights**: 1 to 8 of the buildings it was known for, each with the year it was built (`from`) and, if it is gone,
   the year it was destroyed (`to`). At a date, the card shows which stood then and which were not built yet ("Pyramid
   of the Sun: not built yet (about AD 200)"). `"c": true` on a sight when its year is rough.
 - **events**: 2 to 8 moments of its history `{y, en, es}`, oldest first: founded, capital of an empire, sacked, a

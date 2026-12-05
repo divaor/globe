@@ -120,7 +120,7 @@ function checkFile(file, seenIds = new Set()) {
       if (x.to != null && okTo && x.pop[x.pop.length - 1][0] < x.to - 300) warnings.push(`${at0}: the last "pop" is ${x.to - x.pop[x.pop.length - 1][0]} years before it was left`);
       if (okFrom && x.pop[0][0] > x.from + 600) warnings.push(`${at0}: the first "pop" is ${x.pop[0][0] - x.from} years after "from"`);
     }
-    if (!Array.isArray(x.sights) || x.sights.length < 1 || x.sights.length > 6) errors.push(`${at0}: "sights" needs 1 to 6`);
+    if (!Array.isArray(x.sights) || x.sights.length < 1 || x.sights.length > 8) errors.push(`${at0}: "sights" needs 1 to 8`);
     else for (const [k, s] of x.sights.entries()) {
       const at = `${at0} sights #${k + 1}`;
       for (const f of Object.keys(s)) if (!['en', 'es', 'from', 'to', 'c'].includes(f)) errors.push(`${at}: unknown field "${f}"`);

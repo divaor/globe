@@ -4369,12 +4369,18 @@
       "names": [
         {
           "from": 1200,
-          "to": 1534,
+          "to": 1533,
           "en": "Qosqo",
           "es": "Qosqo"
         },
         {
           "from": 1534,
+          "to": 1975,
+          "en": "Cuzco",
+          "es": "Cuzco"
+        },
+        {
+          "from": 1976,
           "en": "Cusco",
           "es": "Cusco"
         }
@@ -4488,6 +4494,11 @@
           "y": 1950,
           "en": "Another earthquake lays bare the Inca walls of the Coricancha",
           "es": "Otro terremoto deja al descubierto los muros incas del Coricancha"
+        },
+        {
+          "y": 1976,
+          "en": "The city adopts the spelling Cusco, nearer the Quechua Qosqo, for the Spanish Cuzco",
+          "es": "La ciudad adopta la grafía Cusco, más cercana al quechua Qosqo, en lugar del español Cuzco"
         }
       ],
       "whs": 273,
@@ -4545,8 +4556,26 @@
           "c": true
         },
         {
-          "en": "Temple of the Sun",
-          "es": "Templo del Sol",
+          "en": "Temple of the Sun (the Torreón) and Royal Tomb",
+          "es": "Templo del Sol (el Torreón) y Tumba Real",
+          "from": 1450,
+          "c": true
+        },
+        {
+          "en": "Royal Residence",
+          "es": "Residencia Real",
+          "from": 1450,
+          "c": true
+        },
+        {
+          "en": "Main Temple",
+          "es": "Templo Principal",
+          "from": 1450,
+          "c": true
+        },
+        {
+          "en": "Temple of the Three Windows",
+          "es": "Templo de las Tres Ventanas",
           "from": 1450,
           "c": true
         },
@@ -4557,8 +4586,14 @@
           "c": true
         },
         {
-          "en": "Temple of the Three Windows",
-          "es": "Templo de las Tres Ventanas",
+          "en": "Temple of the Condor",
+          "es": "Templo del Cóndor",
+          "from": 1450,
+          "c": true
+        },
+        {
+          "en": "Sun Gate (Inti Punku)",
+          "es": "Puerta del Sol (Inti Punku)",
           "from": 1450,
           "c": true
         }

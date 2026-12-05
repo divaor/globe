@@ -1,0 +1,2311 @@
+{
+  "cities": [
+    {
+      "id": "knossos",
+      "name": { "en": "Knossos", "es": "Cnosos" },
+      "at": [25.163,35.298],
+      "from": -2000,
+      "to": 700,
+      "c": true,
+      "today": "ruins",
+      "culture": { "en": "Minoans, later Greeks and Romans", "es": "Minoicos, luego griegos y romanos" },
+      "pop": [[-2000,4000], [-1600,15000], [-1375,8000], [-1100,2000], [-300,5000], [100,8000], [700,1000]],
+      "text": { "en": "The greatest of the Minoan palace towns of Bronze Age Crete, around a palace of courts, frescoes and storerooms that the Greeks remembered as the Labyrinth of King Minos; later a Greek city and a Roman colony.", "es": "La mayor de las ciudades palaciales minoicas de la Creta de la Edad del Bronce, en torno a un palacio de patios, frescos y almacenes que los griegos recordaron como el Laberinto del rey Minos; luego ciudad griega y colonia romana." },
+      "sights": [
+        { "en": "First palace", "es": "Primer palacio", "from": -1900, "to": -1700, "c": true },
+        { "en": "Palace of Minos (new palace)", "es": "Palacio de Minos (palacio nuevo)", "from": -1700, "c": true },
+        { "en": "Throne Room", "es": "Sala del Trono", "from": -1450, "c": true },
+        { "en": "Villa of Dionysos (Roman mosaics)", "es": "Villa de Dioniso (mosaicos romanos)", "from": 150, "c": true }
+      ],
+      "events": [
+        { "y": -1900, "c": true, "en": "The first palace is built", "es": "Se construye el primer palacio" },
+        { "y": -1700, "c": true, "en": "An earthquake wrecks the palace, which is rebuilt on a grander scale", "es": "Un terremoto arruina el palacio, que se reconstruye con más grandeza" },
+        { "y": -1450, "c": true, "en": "Mycenaean Greeks take over; scribes now write Greek in Linear B", "es": "Los griegos micénicos toman el poder; los escribas escriben ya griego en lineal B" },
+        { "y": -1375, "c": true, "en": "The palace is destroyed by fire", "es": "El palacio es destruido por un incendio" },
+        { "y": -67, "en": "Rome conquers Crete", "es": "Roma conquista Creta" },
+        { "y": 1900, "en": "Arthur Evans begins to dig the palace", "es": "Arthur Evans comienza a excavar el palacio" }
+      ],
+      "whs": 1733,
+      "sources": [
+        "Whitelaw 2004, 'Estimating the population of Neopalatial Knossos', in Knossos: Palace, City, State",
+        "Evans 1921–1935, The Palace of Minos",
+        "Chandler 1987"
+      ]
+    },
+    {
+      "id": "phaistos",
+      "name": { "en": "Phaistos", "es": "Festos" },
+      "at": [24.814,35.051],
+      "from": -2000,
+      "to": -150,
+      "c": true,
+      "today": "ruins",
+      "culture": { "en": "Minoans, later Greeks", "es": "Minoicos, luego griegos" },
+      "pop": [[-2000,2000], [-1700,5000], [-1450,3000], [-1100,1000], [-300,3000], [-150,1000]],
+      "text": { "en": "The second palace town of Minoan Crete, on a ridge above the Mesara plain; famous for its grand staircase and for the Phaistos Disc, a clay disc stamped with signs no one can read. Neighbouring Gortyn destroyed it in the 2nd century BC.", "es": "La segunda ciudad palacial de la Creta minoica, sobre una loma que domina la llanura de Mesara; famosa por su gran escalinata y por el disco de Festos, de arcilla y con signos que nadie sabe leer. La vecina Gortina la destruyó en el siglo II a. C." },
+      "sights": [
+        { "en": "First palace", "es": "Primer palacio", "from": -1900, "to": -1700, "c": true },
+        { "en": "Second palace and grand staircase", "es": "Segundo palacio y gran escalinata", "from": -1700, "c": true }
+      ],
+      "events": [
+        { "y": -1900, "c": true, "en": "The first palace is built", "es": "Se construye el primer palacio" },
+        { "y": -1700, "c": true, "en": "An earthquake destroys the palace; a new one is built", "es": "Un terremoto destruye el palacio; se construye uno nuevo" },
+        { "y": -1450, "c": true, "en": "The palace burns, like the others of Crete", "es": "El palacio arde, como los demás de Creta" },
+        { "y": -150, "c": true, "en": "Gortyn conquers and destroys Phaistos", "es": "Gortina conquista y destruye Festos" },
+        { "y": 1908, "en": "Luigi Pernier finds the Phaistos Disc in the palace", "es": "Luigi Pernier halla el disco de Festos en el palacio" }
+      ],
+      "whs": 1733,
+      "sources": [
+        "Pernier & Banti 1935–1951, Il palazzo minoico di Festòs",
+        "Watrous, Hadzi-Vallianou & Blitzer 2004, The Plain of Phaistos"
+      ]
+    },
+    {
+      "id": "akrotiri",
+      "name": { "en": "Akrotiri (Thera)", "es": "Akrotiri (Tera)" },
+      "at": [25.403,36.351],
+      "from": -2000,
+      "to": -1600,
+      "c": true,
+      "today": "ruins",
+      "todayName": { "en": "Santorini", "es": "Santorini" },
+      "culture": { "en": "Cycladic Bronze Age, under Minoan influence", "es": "Cicládica de la Edad del Bronce, de influencia minoica" },
+      "pop": [[-2000,1000], [-1650,2500], [-1600,2000]],
+      "text": { "en": "A Bronze Age harbour town on Thera, buried under volcanic ash in the great eruption of about 1600 BC. Its two- and three-storey houses still stand, many with brilliant wall paintings; no bodies were found, so the people had fled in time.", "es": "Un puerto de la Edad del Bronce en Tera, sepultado bajo la ceniza en la gran erupción de hacia 1600 a. C. Sus casas de dos y tres pisos siguen en pie, muchas con pinturas murales brillantes; no se hallaron cuerpos: sus habitantes huyeron a tiempo." },
+      "sights": [
+        { "en": "West House (Fisherman and Flotilla frescoes)", "es": "Casa del Oeste (frescos del Pescador y la Flotilla)", "from": -1700, "c": true },
+        { "en": "Xeste 3 (Saffron Gatherers fresco)", "es": "Xesté 3 (fresco de las Recolectoras de azafrán)", "from": -1700, "c": true }
+      ],
+      "events": [
+        { "y": -1700, "c": true, "en": "An earthquake damages the town, which is rebuilt", "es": "Un terremoto daña la ciudad, que se reconstruye" },
+        { "y": -1600, "c": true, "en": "Warned by earthquakes, the people leave before the eruption buries the town", "es": "Advertidos por los temblores, sus habitantes se van antes de que la erupción sepulte la ciudad" },
+        { "y": 1967, "en": "Spyridon Marinatos begins the excavations", "es": "Spyridon Marinatos inicia las excavaciones" }
+      ],
+      "sources": [
+        "Doumas 1983, Thera: Pompeii of the Ancient Aegean",
+        "Marinatos 1968–1976, Excavations at Thera"
+      ]
+    },
+    {
+      "id": "mycenae",
+      "name": { "en": "Mycenae", "es": "Micenas" },
+      "at": [22.756,37.731],
+      "from": -1600,
+      "to": -468,
+      "c": true,
+      "today": "ruins",
+      "culture": { "en": "Mycenaean Greeks", "es": "Griegos micénicos" },
+      "pop": [[-1600,2000], [-1250,6000], [-1100,1500], [-700,1000], [-480,1000], [-468,500]],
+      "text": { "en": "The citadel that gave its name to the Mycenaean civilisation of Late Bronze Age Greece, seat of Agamemnon in Homer's tale, with its Lion Gate, Cyclopean walls and gold-filled shaft graves.", "es": "La ciudadela que dio nombre a la civilización micénica de la Grecia del Bronce Final, sede de Agamenón en el relato de Homero, con su Puerta de los Leones, sus murallas ciclópeas y sus tumbas de fosa llenas de oro." },
+      "sights": [
+        { "en": "Grave Circle A", "es": "Círculo de tumbas A", "from": -1600, "c": true },
+        { "en": "Palace", "es": "Palacio", "from": -1350, "to": -1200, "c": true },
+        { "en": "Lion Gate", "es": "Puerta de los Leones", "from": -1250, "c": true },
+        { "en": "Treasury of Atreus", "es": "Tesoro de Atreo", "from": -1250, "c": true }
+      ],
+      "events": [
+        { "y": -1600, "c": true, "en": "Rich shaft graves are dug for the town's rulers", "es": "Se cavan ricas tumbas de fosa para los señores de la ciudad" },
+        { "y": -1250, "c": true, "en": "The walls are enlarged and the Lion Gate is built", "es": "Se amplían las murallas y se construye la Puerta de los Leones" },
+        { "y": -1200, "c": true, "en": "The palace burns as the Mycenaean world collapses", "es": "El palacio arde mientras se derrumba el mundo micénico" },
+        { "y": -480, "en": "Mycenae sends 80 men to fight the Persians at Thermopylae", "es": "Micenas envía 80 hombres a luchar contra los persas en las Termópilas" },
+        { "y": -468, "en": "Argos takes the town and drives out its people", "es": "Argos toma la ciudad y expulsa a sus habitantes" },
+        { "y": 1876, "en": "Heinrich Schliemann digs the royal shaft graves", "es": "Heinrich Schliemann excava las tumbas reales de fosa" }
+      ],
+      "whs": 941,
+      "sources": [
+        "Mylonas 1966, Mycenae and the Mycenaean Age",
+        "French 2002, Mycenae: Agamemnon's Capital"
+      ]
+    },
+    {
+      "id": "pylos",
+      "name": { "en": "Pylos (Palace of Nestor)", "es": "Pilos (Palacio de Néstor)" },
+      "at": [21.6961,37.0273],
+      "from": -1600,
+      "to": -1180,
+      "c": true,
+      "today": "ruins",
+      "culture": { "en": "Mycenaean Greeks", "es": "Griegos micénicos" },
+      "pop": [[-1600,1000], [-1250,3000], [-1180,2000]],
+      "text": { "en": "The best-preserved Mycenaean palace, capital of a kingdom in Messenia that Homer gave to wise old Nestor. The fire that destroyed it baked hundreds of clay tablets in Linear B, the earliest written Greek.", "es": "El palacio micénico mejor conservado, capital de un reino de Mesenia que Homero atribuyó al viejo y sabio Néstor. El incendio que lo destruyó coció cientos de tablillas de arcilla en lineal B, el griego escrito más antiguo." },
+      "sights": [
+        { "en": "Grave of the Griffin Warrior", "es": "Tumba del Guerrero del Grifo", "from": -1450, "c": true },
+        { "en": "Palace of Nestor and its throne room", "es": "Palacio de Néstor y su sala del trono", "from": -1300, "to": -1180, "c": true }
+      ],
+      "events": [
+        { "y": -1450, "c": true, "en": "A warrior is buried with gold, gems and weapons: the Griffin Warrior", "es": "Un guerrero es enterrado con oro, gemas y armas: el Guerrero del Grifo" },
+        { "y": -1300, "c": true, "en": "The palace of the kings of Pylos is built", "es": "Se construye el palacio de los reyes de Pilos" },
+        { "y": -1180, "c": true, "en": "The palace burns, baking its archive of Linear B tablets", "es": "El palacio arde y se cuece su archivo de tablillas en lineal B" },
+        { "y": 1939, "en": "Carl Blegen finds the palace and its tablets", "es": "Carl Blegen descubre el palacio y sus tablillas" },
+        { "y": 2015, "en": "The untouched grave of the Griffin Warrior is found", "es": "Se descubre intacta la tumba del Guerrero del Grifo" }
+      ],
+      "sources": [
+        "Blegen & Rawson 1966, The Palace of Nestor at Pylos in Western Messenia",
+        "Davis (ed.) 1998, Sandy Pylos"
+      ]
+    },
+    {
+      "id": "tiryns",
+      "name": { "en": "Tiryns", "es": "Tirinto" },
+      "at": [22.8,37.599],
+      "from": -1600,
+      "to": -470,
+      "c": true,
+      "today": "ruins",
+      "culture": { "en": "Mycenaean Greeks", "es": "Griegos micénicos" },
+      "pop": [[-1600,1000], [-1250,5000], [-1150,6000], [-1000,1000], [-470,1000]],
+      "text": { "en": "A Mycenaean citadel near the sea, ringed by walls of boulders so huge the Greeks said the Cyclopes had built them. Unlike its palace, the lower town grew after the collapse of about 1200 BC.", "es": "Una ciudadela micénica cerca del mar, rodeada de murallas de bloques tan enormes que los griegos decían que las habían levantado los cíclopes. A diferencia del palacio, la ciudad baja creció tras el derrumbe de hacia 1200 a. C." },
+      "sights": [
+        { "en": "Palace with its megaron", "es": "Palacio con su mégaron", "from": -1300, "to": -1200, "c": true },
+        { "en": "Cyclopean walls and vaulted galleries", "es": "Murallas ciclópeas y galerías abovedadas", "from": -1250, "c": true }
+      ],
+      "events": [
+        { "y": -1250, "c": true, "en": "The great walls are built; Homer calls it 'Tiryns of the mighty walls'", "es": "Se levantan las grandes murallas; Homero la llama «Tirinto la amurallada»" },
+        { "y": -1200, "c": true, "en": "The palace burns, but the lower town grows", "es": "El palacio arde, pero la ciudad baja crece" },
+        { "y": -479, "en": "Tiryns sends men to fight the Persians at Plataea", "es": "Tirinto envía hombres a luchar contra los persas en Platea" },
+        { "y": -470, "c": true, "en": "Argos takes Tiryns and moves its people away", "es": "Argos toma Tirinto y se lleva a sus habitantes" },
+        { "y": 1884, "en": "Schliemann and Dörpfeld excavate the palace", "es": "Schliemann y Dörpfeld excavan el palacio" }
+      ],
+      "whs": 941,
+      "sources": [
+        "Maran 2010, 'Tiryns', in The Oxford Handbook of the Bronze Age Aegean",
+        "Müller 1930, Tiryns III: Die Architektur der Burg und des Palastes"
+      ]
+    },
+    {
+      "id": "thebes-greece",
+      "name": { "en": "Thebes", "es": "Tebas" },
+      "at": [23.319,38.32],
+      "from": -1600,
+      "to": null,
+      "c": true,
+      "today": "city",
+      "todayName": { "en": "Thiva", "es": "Tebas (Thiva)" },
+      "culture": { "en": "Mycenaean, then Boeotian Greeks", "es": "Micénicos, luego griegos beocios" },
+      "pop": [[-1600,2000], [-1300,8000], [-1100,2000], [-500,20000], [-370,35000], [-335,1000], [-300,10000], [100,3000], [1150,10000], [1900,5000], [2021,22000]],
+      "text": { "en": "The chief city of Boeotia, home of Oedipus and Heracles in myth. Under Epaminondas it broke Sparta's power and led Greece for a decade, until Alexander razed it in 335 BC. In Byzantine times it was famous for its silk.", "es": "La principal ciudad de Beocia, patria de Edipo y Heracles en el mito. Con Epaminondas quebró el poder de Esparta y dirigió Grecia una década, hasta que Alejandro la arrasó en 335 a. C. En época bizantina fue famosa por su seda." },
+      "sights": [
+        { "en": "Kadmeion (Mycenaean palace)", "es": "Cadmeo (palacio micénico)", "from": -1400, "to": -1200, "c": true },
+        { "en": "Tower of Saint Omer (Santameri)", "es": "Torre de Saint Omer (Santameri)", "from": 1290, "c": true }
+      ],
+      "events": [
+        { "y": -1300, "c": true, "en": "The Mycenaean palace on the Cadmea keeps archives in Linear B", "es": "El palacio micénico de la Cadmea guarda archivos en lineal B" },
+        { "y": -371, "en": "Thebes defeats Sparta at Leuctra and becomes the leading Greek power", "es": "Tebas vence a Esparta en Leuctra y se convierte en la primera potencia griega" },
+        { "y": -338, "en": "Philip II of Macedon defeats Thebes and Athens at Chaeronea", "es": "Filipo II de Macedonia vence a Tebas y Atenas en Queronea" },
+        { "y": -335, "en": "Alexander razes Thebes, sparing only the house of the poet Pindar", "es": "Alejandro arrasa Tebas y solo respeta la casa del poeta Píndaro" },
+        { "y": -316, "en": "Cassander rebuilds the city", "es": "Casandro reconstruye la ciudad" },
+        { "y": 1147, "en": "Norman raiders from Sicily carry off its silk weavers", "es": "Saqueadores normandos de Sicilia se llevan a sus tejedores de seda" }
+      ],
+      "sources": [
+        "Hansen & Nielsen 2004, An Inventory of Archaic and Classical Poleis",
+        "Symeonoglou 1985, The Topography of Thebes"
+      ]
+    },
+    {
+      "id": "athens",
+      "name": { "en": "Athens", "es": "Atenas" },
+      "at": [23.726,37.972],
+      "from": -1400,
+      "to": null,
+      "c": true,
+      "today": "city",
+      "culture": { "en": "Ancient Greeks (Athenians)", "es": "Griegos antiguos (atenienses)" },
+      "pop": [[-1400,2000], [-700,10000], [-430,100000], [-300,60000], [-86,30000], [150,30000], [267,10000], [1000,10000], [1830,5000], [1900,110000], [2021,640000]],
+      "text": { "en": "The city of Pericles, Socrates and the first democracy, whose Acropolis temples set the model for classical architecture. After centuries as a provincial town, it became the capital of modern Greece in 1834.", "es": "La ciudad de Pericles, de Sócrates y de la primera democracia, cuyos templos de la Acrópolis fijaron el modelo de la arquitectura clásica. Tras siglos como ciudad de provincia, fue capital de la Grecia moderna en 1834." },
+      "sights": [
+        { "en": "Parthenon", "es": "Partenón", "from": -432 },
+        { "en": "Propylaea", "es": "Propileos", "from": -432 },
+        { "en": "Erechtheion", "es": "Erecteion", "from": -406 },
+        { "en": "Theatre of Dionysus (stone theatre)", "es": "Teatro de Dioniso (de piedra)", "from": -330, "c": true },
+        { "en": "Stoa of Attalos", "es": "Estoa de Átalo", "from": -150, "c": true },
+        { "en": "Temple of Olympian Zeus", "es": "Templo de Zeus Olímpico", "from": 132 }
+      ],
+      "events": [
+        { "y": -508, "en": "Cleisthenes' reforms create the Athenian democracy", "es": "Las reformas de Clístenes crean la democracia ateniense" },
+        { "y": -480, "en": "The Persians burn Athens; the Greek fleet wins at Salamis", "es": "Los persas incendian Atenas; la flota griega vence en Salamina" },
+        { "y": -447, "en": "Pericles begins the Parthenon", "es": "Pericles inicia el Partenón" },
+        { "y": -404, "en": "Athens surrenders to Sparta at the end of the Peloponnesian War", "es": "Atenas se rinde a Esparta al final de la guerra del Peloponeso" },
+        { "y": -86, "en": "Sulla's Roman army storms and sacks the city", "es": "El ejército romano de Sila asalta y saquea la ciudad" },
+        { "y": 267, "en": "The Heruli sack Athens", "es": "Los hérulos saquean Atenas" },
+        { "y": 1687, "en": "A Venetian shell blows up the Parthenon, then an Ottoman powder store", "es": "Una bomba veneciana hace estallar el Partenón, entonces polvorín otomano" },
+        { "y": 1834, "en": "Athens becomes the capital of the new Kingdom of Greece", "es": "Atenas pasa a ser la capital del nuevo Reino de Grecia" }
+      ],
+      "whs": 404,
+      "sources": [
+        "Hansen & Nielsen 2004, An Inventory of Archaic and Classical Poleis",
+        "Morris 2006, 'The growth of Greek cities in the first millennium BC'",
+        "Camp 2001, The Archaeology of Athens",
+        "Chandler 1987"
+      ]
+    },
+    {
+      "id": "sparta",
+      "name": { "en": "Sparta", "es": "Esparta" },
+      "at": [22.43,37.082],
+      "from": -900,
+      "to": null,
+      "c": true,
+      "today": "city",
+      "todayName": { "en": "Sparti", "es": "Esparta (Sparti)" },
+      "culture": { "en": "Dorian Greeks (Spartans)", "es": "Griegos dorios (espartanos)" },
+      "pop": [[-900,2000], [-600,15000], [-480,30000], [-370,15000], [150,10000], [600,3000], [1300,1000], [1834,1000], [1900,4000], [2021,17000]],
+      "text": { "en": "The austere warrior state of the Peloponnese: a cluster of unwalled villages whose citizen soldiers ruled a land worked by helots. Thucydides guessed that its ruins would one day look too humble for its fame.", "es": "El austero Estado guerrero del Peloponeso: un grupo de aldeas sin murallas cuyos ciudadanos soldados dominaban una tierra trabajada por ilotas. Tucídides supuso que sus ruinas parecerían un día demasiado humildes para su fama." },
+      "sights": [
+        { "en": "Sanctuary of Artemis Orthia", "es": "Santuario de Artemisa Ortia", "from": -700, "c": true },
+        { "en": "Temple of Athena Chalkioikos", "es": "Templo de Atenea Calcieco", "from": -550, "c": true },
+        { "en": "Roman theatre", "es": "Teatro romano", "from": -30, "c": true }
+      ],
+      "events": [
+        { "y": -650, "c": true, "en": "Sparta crushes a Messenian revolt and turns the Messenians into helots", "es": "Esparta aplasta una revuelta mesenia y convierte a los mesenios en ilotas" },
+        { "y": -480, "en": "King Leonidas and his 300 Spartans fall at Thermopylae", "es": "El rey Leónidas y sus 300 espartanos caen en las Termópilas" },
+        { "y": -404, "en": "Sparta wins the Peloponnesian War against Athens", "es": "Esparta gana la guerra del Peloponeso contra Atenas" },
+        { "y": -371, "en": "Thebes defeats Sparta at Leuctra, ending its power", "es": "Tebas vence a Esparta en Leuctra y acaba con su poder" },
+        { "y": 396, "en": "Alaric's Goths sack Sparta", "es": "Los godos de Alarico saquean Esparta" },
+        { "y": 1249, "en": "The Franks build Mystras nearby, and Sparta's people slowly move there", "es": "Los francos fundan Mistrá cerca y los espartanos se trasladan poco a poco allí" },
+        { "y": 1834, "en": "King Otto founds a new town of Sparta on the ancient site", "es": "El rey Otón funda una nueva Esparta sobre el sitio antiguo" }
+      ],
+      "sources": [
+        "Hansen & Nielsen 2004, An Inventory of Archaic and Classical Poleis",
+        "Cartledge 2002, Sparta and Lakonia",
+        "Cartledge & Spawforth 2002, Hellenistic and Roman Sparta"
+      ]
+    },
+    {
+      "id": "corinth",
+      "name": { "en": "Corinth", "es": "Corinto" },
+      "at": [22.88,37.906],
+      "from": -900,
+      "to": null,
+      "c": true,
+      "today": "village",
+      "todayName": { "en": "Ancient Corinth", "es": "Antigua Corinto" },
+      "culture": { "en": "Dorian Greeks, then Romans", "es": "Griegos dorios, luego romanos" },
+      "pop": [[-900,2000], [-600,25000], [-400,40000], [-150,40000], [-146,1000], [-44,3000], [150,80000], [600,15000], [1200,10000], [1858,2000], [2021,2000]],
+      "text": { "en": "A rich trading city on the isthmus between two seas, famed for its pottery, its luxury and its fleet. Rome razed it in 146 BC and Caesar refounded it; St Paul wrote two letters to its Christians.", "es": "Una rica ciudad comercial en el istmo entre dos mares, famosa por su cerámica, su lujo y su flota. Roma la arrasó en 146 a. C. y César la refundó; san Pablo escribió dos cartas a sus cristianos." },
+      "sights": [
+        { "en": "Diolkos (ship road across the isthmus)", "es": "Diolkos (camino para barcos a través del istmo)", "from": -600, "c": true },
+        { "en": "Temple of Apollo", "es": "Templo de Apolo", "from": -540, "c": true },
+        { "en": "Roman forum", "es": "Foro romano", "from": -40, "c": true }
+      ],
+      "events": [
+        { "y": -657, "c": true, "en": "The tyrant Cypselus seizes power", "es": "El tirano Cípselo se hace con el poder" },
+        { "y": -600, "c": true, "en": "Periander builds the Diolkos to haul ships across the isthmus", "es": "Periandro construye el Diolkos para arrastrar barcos por el istmo" },
+        { "y": -146, "en": "The Roman general Mummius sacks and destroys Corinth", "es": "El general romano Mumio saquea y destruye Corinto" },
+        { "y": -44, "en": "Julius Caesar refounds it as a Roman colony", "es": "Julio César la refunda como colonia romana" },
+        { "y": 51, "c": true, "en": "St Paul lives and preaches in Corinth", "es": "San Pablo vive y predica en Corinto" },
+        { "y": 1858, "en": "An earthquake ruins the town; a new Corinth is built by the sea", "es": "Un terremoto arruina el pueblo; se construye una nueva Corinto junto al mar" }
+      ],
+      "sources": [
+        "Hansen & Nielsen 2004, An Inventory of Archaic and Classical Poleis",
+        "Salmon 1984, Wealthy Corinth",
+        "Engels 1990, Roman Corinth: An Alternative Model for the Classical City"
+      ]
+    },
+    {
+      "id": "argos",
+      "name": { "en": "Argos", "es": "Argos" },
+      "at": [22.72,37.631],
+      "from": -1600,
+      "to": null,
+      "c": true,
+      "today": "city",
+      "culture": { "en": "Mycenaean, then Dorian Greeks", "es": "Micénicos, luego griegos dorios" },
+      "pop": [[-1600,2000], [-1200,3000], [-700,10000], [-420,30000], [150,20000], [1800,5000], [2021,22000]],
+      "text": { "en": "One of the oldest cities of Greece, lived in without a break since the Bronze Age, and Sparta's great rival in the Peloponnese. Its theatre, cut into the hill below the Larisa citadel, held some 20,000 people.", "es": "Una de las ciudades más antiguas de Grecia, habitada sin interrupción desde la Edad del Bronce, y gran rival de Esparta en el Peloponeso. Su teatro, tallado en la colina bajo la ciudadela de Larisa, acogía a unas 20.000 personas." },
+      "sights": [
+        { "en": "Theatre", "es": "Teatro", "from": -300, "c": true },
+        { "en": "Larisa castle", "es": "Castillo de Larisa", "from": 1200, "c": true }
+      ],
+      "events": [
+        { "y": -494, "en": "King Cleomenes of Sparta crushes the Argives at Sepeia", "es": "El rey Cleómenes de Esparta aplasta a los argivos en Sepea" },
+        { "y": -468, "c": true, "en": "Argos destroys Mycenae and takes in its people", "es": "Argos destruye Micenas y acoge a sus habitantes" },
+        { "y": -272, "en": "King Pyrrhus of Epirus is killed in street fighting in Argos", "es": "El rey Pirro de Epiro muere en una lucha callejera en Argos" },
+        { "y": 395, "c": true, "en": "Alaric's Goths sack the city", "es": "Los godos de Alarico saquean la ciudad" },
+        { "y": 1829, "en": "The Greek National Assembly meets in the ancient theatre", "es": "La Asamblea Nacional griega se reúne en el teatro antiguo" }
+      ],
+      "sources": [
+        "Hansen & Nielsen 2004, An Inventory of Archaic and Classical Poleis",
+        "Tomlinson 1972, Argos and the Argolid"
+      ]
+    },
+    {
+      "id": "delphi",
+      "name": { "en": "Delphi", "es": "Delfos" },
+      "at": [22.501,38.482],
+      "from": -800,
+      "to": 600,
+      "c": true,
+      "today": "ruins",
+      "culture": { "en": "Ancient Greeks (Phocians)", "es": "Griegos antiguos (focenses)" },
+      "pop": [[-800,500], [-500,2000], [100,1500], [600,500]],
+      "text": { "en": "The sanctuary of Apollo on the slopes of Mount Parnassus, seat of the most famous oracle of the ancient world, which the Greeks called the navel of the earth. Cities filled it with treasuries and statues.", "es": "El santuario de Apolo en las laderas del monte Parnaso, sede del oráculo más famoso del mundo antiguo, al que los griegos llamaban el ombligo de la tierra. Las ciudades lo llenaron de tesoros y estatuas." },
+      "sights": [
+        { "en": "Temple of Apollo (Alcmaeonid temple)", "es": "Templo de Apolo (templo alcmeónida)", "from": -510, "to": -373, "c": true },
+        { "en": "Athenian Treasury", "es": "Tesoro de los atenienses", "from": -490, "c": true },
+        { "en": "Tholos of Athena Pronaia", "es": "Tholos de Atenea Pronaia", "from": -375, "c": true },
+        { "en": "Theatre", "es": "Teatro", "from": -350, "c": true },
+        { "en": "Temple of Apollo (4th-century temple)", "es": "Templo de Apolo (templo del siglo IV)", "from": -330, "c": true }
+      ],
+      "events": [
+        { "y": -590, "c": true, "en": "The First Sacred War puts the sanctuary under the Amphictyonic League", "es": "La primera guerra sagrada pone el santuario bajo la Liga Anfictiónica" },
+        { "y": -548, "en": "The temple of Apollo burns down", "es": "El templo de Apolo se incendia" },
+        { "y": -373, "en": "An earthquake destroys the temple", "es": "Un terremoto destruye el templo" },
+        { "y": -279, "en": "Gauls under Brennus attack the sanctuary and are driven off", "es": "Los galos de Breno atacan el santuario y son rechazados" },
+        { "y": -86, "en": "Sulla plunders the treasures of Delphi", "es": "Sila saquea los tesoros de Delfos" },
+        { "y": 392, "c": true, "en": "Theodosius bans pagan cults and the oracle falls silent", "es": "Teodosio prohíbe los cultos paganos y el oráculo enmudece" },
+        { "y": 1892, "en": "French archaeologists move the village of Kastri and begin the 'Great Excavation'", "es": "Arqueólogos franceses trasladan la aldea de Kastri e inician la «Gran Excavación»" }
+      ],
+      "whs": 393,
+      "sources": [
+        "Scott 2014, Delphi: A History of the Center of the Ancient World",
+        "Hansen & Nielsen 2004, An Inventory of Archaic and Classical Poleis"
+      ]
+    },
+    {
+      "id": "olympia",
+      "name": { "en": "Olympia", "es": "Olimpia" },
+      "at": [21.63,37.638],
+      "from": -776,
+      "to": 600,
+      "c": true,
+      "today": "ruins",
+      "culture": { "en": "Ancient Greeks (Eleans)", "es": "Griegos antiguos (eleos)" },
+      "pop": [[-700,300], [-300,1000], [200,1000], [600,300]],
+      "text": { "en": "The sanctuary of Zeus in the western Peloponnese where the Olympic Games were held every four years for more than a thousand years. Few people lived here, but tens of thousands came for the Games.", "es": "El santuario de Zeus en el oeste del Peloponeso donde se celebraron los Juegos Olímpicos cada cuatro años durante más de mil años. Pocos vivían allí, pero decenas de miles acudían a los Juegos." },
+      "sights": [
+        { "en": "Temple of Hera", "es": "Templo de Hera", "from": -590, "c": true },
+        { "en": "Temple of Zeus", "es": "Templo de Zeus", "from": -456, "to": 551, "c": true },
+        { "en": "Statue of Zeus by Phidias", "es": "Estatua de Zeus de Fidias", "from": -435, "to": 475, "c": true },
+        { "en": "Stadium", "es": "Estadio", "from": -350, "c": true },
+        { "en": "Philippeion", "es": "Filipeion", "from": -338, "c": true }
+      ],
+      "events": [
+        { "y": -776, "en": "By tradition, the first Olympic Games are held", "es": "Según la tradición, se celebran los primeros Juegos Olímpicos" },
+        { "y": -456, "en": "The Temple of Zeus is finished", "es": "Se termina el templo de Zeus" },
+        { "y": -435, "c": true, "en": "Phidias makes the gold-and-ivory Zeus, one of the Seven Wonders", "es": "Fidias hace el Zeus de oro y marfil, una de las siete maravillas" },
+        { "y": 67, "en": "Emperor Nero competes and is declared the winner", "es": "El emperador Nerón compite y es declarado vencedor" },
+        { "y": 393, "c": true, "en": "The ancient Games come to an end under Theodosius", "es": "Los Juegos antiguos terminan bajo Teodosio" },
+        { "y": 551, "c": true, "en": "Earthquakes bring down the Temple of Zeus", "es": "Los terremotos derriban el templo de Zeus" },
+        { "y": 1875, "en": "German archaeologists begin the excavations", "es": "Arqueólogos alemanes inician las excavaciones" }
+      ],
+      "whs": 517,
+      "sources": [
+        "Mallwitz 1972, Olympia und seine Bauten",
+        "Barringer 2021, Olympia: A Cultural History"
+      ]
+    },
+    {
+      "id": "pella-macedonia",
+      "name": { "en": "Pella", "es": "Pela" },
+      "at": [22.524,40.759],
+      "from": -400,
+      "to": 100,
+      "c": true,
+      "today": "ruins",
+      "culture": { "en": "Macedonians", "es": "Macedonios" },
+      "pop": [[-400,10000], [-300,40000], [-168,30000], [-50,5000], [100,2000]],
+      "text": { "en": "The capital of the kings of Macedon from about 400 BC, birthplace of Alexander the Great. Its grid of streets, palace and houses paved with pebble mosaics show the wealth of the kingdom that conquered Persia.", "es": "La capital de los reyes de Macedonia desde hacia 400 a. C., donde nació Alejandro Magno. Su trama de calles, su palacio y sus casas con mosaicos de guijarros muestran la riqueza del reino que conquistó Persia." },
+      "sights": [
+        { "en": "Royal palace", "es": "Palacio real", "from": -350, "c": true },
+        { "en": "House of Dionysos (pebble mosaics)", "es": "Casa de Dioniso (mosaicos de guijarros)", "from": -325, "c": true },
+        { "en": "Agora", "es": "Ágora", "from": -300, "c": true }
+      ],
+      "events": [
+        { "y": -400, "c": true, "en": "King Archelaus makes Pella the capital of Macedon", "es": "El rey Arquelao hace de Pela la capital de Macedonia" },
+        { "y": -356, "en": "Alexander the Great is born here", "es": "Aquí nace Alejandro Magno" },
+        { "y": -168, "en": "After the battle of Pydna, Rome takes Pella and the royal treasure", "es": "Tras la batalla de Pidna, Roma toma Pela y el tesoro real" },
+        { "y": 1957, "en": "Systematic excavations begin", "es": "Comienzan las excavaciones sistemáticas" }
+      ],
+      "sources": [
+        "Hansen & Nielsen 2004, An Inventory of Archaic and Classical Poleis",
+        "Hammond & Griffith 1979, A History of Macedonia II"
+      ]
+    },
+    {
+      "id": "thessaloniki",
+      "name": { "en": "Thessaloniki", "es": "Tesalónica" },
+      "names": [
+        { "from": -315, "to": 1430, "en": "Thessalonica", "es": "Tesalónica" },
+        { "from": 1430, "to": 1912, "en": "Salonica", "es": "Salónica" },
+        { "from": 1912, "en": "Thessaloniki", "es": "Tesalónica" }
+      ],
+      "at": [22.947,40.638],
+      "from": -315,
+      "to": null,
+      "today": "city",
+      "culture": { "en": "Macedonians, Romans, Byzantines and Ottomans", "es": "Macedonios, romanos, bizantinos y otomanos" },
+      "pop": [[-315,10000], [-100,40000], [300,100000], [600,60000], [1150,100000], [1430,30000], [1530,30000], [1900,120000], [2021,320000]],
+      "text": { "en": "Founded by Cassander on the Thermaic Gulf, it grew into the second city of the Byzantine Empire. Under the Ottomans it took in Jews expelled from Spain, who made it one of the great Jewish cities of the world.", "es": "Fundada por Casandro en el golfo Termaico, llegó a ser la segunda ciudad del Imperio bizantino. Con los otomanos acogió a los judíos expulsados de España, que la convirtieron en una de las grandes ciudades judías del mundo." },
+      "sights": [
+        { "en": "Arch of Galerius", "es": "Arco de Galerio", "from": 303, "c": true },
+        { "en": "Rotunda", "es": "Rotonda", "from": 306, "c": true },
+        { "en": "Basilica of St Demetrius", "es": "Basílica de San Demetrio", "from": 450, "c": true }
+      ],
+      "events": [
+        { "y": -315, "en": "Cassander founds the city and names it after his wife, Alexander's half-sister", "es": "Casandro funda la ciudad con el nombre de su esposa, media hermana de Alejandro" },
+        { "y": -146, "en": "It becomes the capital of the Roman province of Macedonia", "es": "Se convierte en capital de la provincia romana de Macedonia" },
+        { "y": 390, "en": "Theodosius has thousands massacred in the hippodrome", "es": "Teodosio manda masacrar a miles de personas en el hipódromo" },
+        { "y": 904, "en": "Arab raiders sack the city", "es": "Piratas árabes saquean la ciudad" },
+        { "y": 1185, "en": "The Normans of Sicily sack Thessalonica", "es": "Los normandos de Sicilia saquean Tesalónica" },
+        { "y": 1430, "en": "The Ottomans take the city", "es": "Los otomanos toman la ciudad" },
+        { "y": 1492, "en": "Jews expelled from Spain begin to settle here, soon most of the city", "es": "Los judíos expulsados de España empiezan a llegar y pronto son mayoría" },
+        { "y": 1912, "en": "Greece takes the city in the First Balkan War", "es": "Grecia toma la ciudad en la primera guerra de los Balcanes" }
+      ],
+      "whs": 456,
+      "sources": [
+        "Mazower 2004, Salonica, City of Ghosts",
+        "Chandler 1987"
+      ]
+    },
+    {
+      "id": "philippi",
+      "name": { "en": "Philippi", "es": "Filipos" },
+      "names": [
+        { "from": -360, "to": -356, "en": "Krenides", "es": "Crénides" },
+        { "from": -356, "en": "Philippi", "es": "Filipos" }
+      ],
+      "at": [24.286,41.013],
+      "from": -360,
+      "to": 1400,
+      "c": true,
+      "today": "ruins",
+      "culture": { "en": "Macedonians, then Romans and Byzantines", "es": "Macedonios, luego romanos y bizantinos" },
+      "pop": [[-360,1000], [-300,3000], [-42,5000], [200,10000], [550,10000], [650,2000], [1400,300]],
+      "text": { "en": "A Macedonian town by the gold mines of Mount Pangaion, named after Philip II. Here Antony and Octavian defeated Caesar's murderers, and St Paul founded the first Christian church in Europe.", "es": "Una ciudad macedonia junto a las minas de oro del monte Pangeo, llamada así por Filipo II. Aquí Antonio y Octavio vencieron a los asesinos de César, y san Pablo fundó la primera iglesia cristiana de Europa." },
+      "sights": [
+        { "en": "Theatre", "es": "Teatro", "from": -350, "c": true },
+        { "en": "Roman forum", "es": "Foro romano", "from": 161, "c": true },
+        { "en": "Basilica A", "es": "Basílica A", "from": 500, "c": true },
+        { "en": "Basilica B", "es": "Basílica B", "from": 550, "c": true }
+      ],
+      "events": [
+        { "y": -360, "en": "Settlers from Thasos found Krenides near the gold mines", "es": "Colonos de Tasos fundan Crénides cerca de las minas de oro" },
+        { "y": -356, "en": "Philip II of Macedon takes the town and names it after himself", "es": "Filipo II de Macedonia toma la ciudad y le da su nombre" },
+        { "y": -42, "en": "Antony and Octavian defeat Brutus and Cassius at the battle of Philippi", "es": "Antonio y Octavio vencen a Bruto y Casio en la batalla de Filipos" },
+        { "y": -30, "c": true, "en": "Octavian refounds Philippi as a Roman colony", "es": "Octavio refunda Filipos como colonia romana" },
+        { "y": 49, "c": true, "en": "St Paul founds here the first Christian church in Europe", "es": "San Pablo funda aquí la primera iglesia cristiana de Europa" },
+        { "y": 620, "c": true, "en": "An earthquake ruins the city", "es": "Un terremoto arruina la ciudad" }
+      ],
+      "whs": 1517,
+      "sources": [
+        "Hansen & Nielsen 2004, An Inventory of Archaic and Classical Poleis",
+        "Lemerle 1945, Philippes et la Macédoine orientale à l'époque chrétienne et byzantine"
+      ]
+    },
+    {
+      "id": "rhodes",
+      "name": { "en": "Rhodes", "es": "Rodas" },
+      "at": [28.222,36.444],
+      "from": -408,
+      "to": null,
+      "today": "city",
+      "culture": { "en": "Dorian Greeks, later Knights of St John", "es": "Griegos dorios, luego caballeros de San Juan" },
+      "pop": [[-408,10000], [-200,60000], [-43,40000], [300,20000], [1309,5000], [1900,12000], [2021,50000]],
+      "text": { "en": "Founded on a planned grid by the three cities of the island, Rhodes grew rich on the trade of the eastern Mediterranean and raised the bronze Colossus at its harbour. Later the Knights of St John walled it as their fortress.", "es": "Fundada con un trazado en cuadrícula por las tres ciudades de la isla, Rodas se enriqueció con el comercio del Mediterráneo oriental y alzó el Coloso de bronce en su puerto. Después los caballeros de San Juan la amurallaron como su fortaleza." },
+      "sights": [
+        { "en": "Colossus of Rhodes", "es": "Coloso de Rodas", "from": -280, "to": -226, "c": true },
+        { "en": "Acropolis and Temple of Apollo Pythios", "es": "Acrópolis y templo de Apolo Pitio", "from": -200, "c": true },
+        { "en": "Palace of the Grand Master", "es": "Palacio del Gran Maestre", "from": 1350, "c": true },
+        { "en": "Hospital of the Knights", "es": "Hospital de los Caballeros", "from": 1489, "c": true }
+      ],
+      "events": [
+        { "y": -408, "en": "Lindos, Ialysos and Kamiros found Rhodes together", "es": "Lindos, Ialisos y Camiros fundan Rodas juntas" },
+        { "y": -305, "en": "Demetrius the Besieger fails to take the city after a year-long siege", "es": "Demetrio Poliorcetes no logra tomar la ciudad tras un año de asedio" },
+        { "y": -280, "c": true, "en": "The Colossus, a giant bronze statue of Helios, is finished", "es": "Se termina el Coloso, una estatua gigante de bronce de Helios" },
+        { "y": -226, "c": true, "en": "An earthquake topples the Colossus", "es": "Un terremoto derriba el Coloso" },
+        { "y": -43, "c": true, "en": "Cassius takes and plunders Rhodes", "es": "Casio toma y saquea Rodas" },
+        { "y": 1309, "en": "The Knights of St John make Rhodes their base", "es": "Los caballeros de San Juan hacen de Rodas su base" },
+        { "y": 1522, "en": "Suleiman the Magnificent takes Rhodes after a long siege", "es": "Solimán el Magnífico toma Rodas tras un largo asedio" },
+        { "y": 1912, "en": "Italy takes Rhodes from the Ottomans", "es": "Italia arrebata Rodas a los otomanos" }
+      ],
+      "whs": 493,
+      "sources": [
+        "Berthold 1984, Rhodes in the Hellenistic Age",
+        "Hansen & Nielsen 2004, An Inventory of Archaic and Classical Poleis",
+        "Chandler 1987"
+      ]
+    },
+    {
+      "id": "delos",
+      "name": { "en": "Delos", "es": "Delos" },
+      "at": [25.267,37.4],
+      "from": -700,
+      "to": 600,
+      "c": true,
+      "today": "ruins",
+      "culture": { "en": "Ionian Greeks, later Italian traders", "es": "Griegos jonios, luego comerciantes itálicos" },
+      "pop": [[-700,500], [-300,3000], [-100,25000], [-88,25000], [-87,5000], [100,1000], [600,300]],
+      "text": { "en": "The tiny island where Apollo and Artemis were born, a holy place for all Ionians. Made a free port by Rome in 166 BC, it became a crowded hub of trade and the busiest slave market of the Mediterranean.", "es": "La pequeña isla donde nacieron Apolo y Artemisa, lugar sagrado para todos los jonios. Roma la hizo puerto franco en 166 a. C. y se convirtió en un abarrotado centro comercial y en el mayor mercado de esclavos del Mediterráneo." },
+      "sights": [
+        { "en": "Terrace of the Lions", "es": "Terraza de los Leones", "from": -600, "c": true },
+        { "en": "Theatre", "es": "Teatro", "from": -250, "c": true },
+        { "en": "Agora of the Italians", "es": "Ágora de los Italianos", "from": -110, "c": true },
+        { "en": "Houses with mosaics", "es": "Casas con mosaicos", "from": -100, "c": true }
+      ],
+      "events": [
+        { "y": -540, "c": true, "en": "Peisistratos of Athens purifies the sanctuary", "es": "Pisístrato de Atenas purifica el santuario" },
+        { "y": -478, "en": "Delos becomes the seat of the Delian League and its treasury", "es": "Delos se convierte en sede de la Liga de Delos y de su tesoro" },
+        { "y": -454, "en": "Athens moves the League's treasury to Athens", "es": "Atenas se lleva el tesoro de la Liga a Atenas" },
+        { "y": -426, "en": "Athens purifies the island; no one may be born or die on it", "es": "Atenas purifica la isla; nadie puede nacer ni morir en ella" },
+        { "y": -166, "en": "Rome makes Delos a free port and it booms", "es": "Roma hace de Delos un puerto franco y la isla prospera" },
+        { "y": -88, "en": "Mithridates' forces sack Delos and kill thousands", "es": "Las fuerzas de Mitrídates saquean Delos y matan a miles" },
+        { "y": -69, "en": "Pirates sack the island again", "es": "Los piratas vuelven a saquear la isla" }
+      ],
+      "whs": 530,
+      "sources": [
+        "Hansen & Nielsen 2004, An Inventory of Archaic and Classical Poleis",
+        "Bruneau & Ducat 2005, Guide de Délos"
+      ]
+    },
+    {
+      "id": "syracuse",
+      "name": { "en": "Syracuse", "es": "Siracusa" },
+      "at": [15.29,37.068],
+      "from": -733,
+      "to": null,
+      "today": "city",
+      "culture": { "en": "Corinthian Greeks, then Romans", "es": "Griegos corintios, luego romanos" },
+      "pop": [[-733,1000], [-480,50000], [-400,100000], [-212,60000], [100,30000], [878,20000], [1100,10000], [1900,30000], [2021,117000]],
+      "text": { "en": "Founded by Corinth on the island of Ortygia, Syracuse became the largest and most powerful Greek city of the west, which defeated both Athens and Carthage. Archimedes defended it against Rome until it fell in 212 BC.", "es": "Fundada por Corinto en la isla de Ortigia, Siracusa llegó a ser la ciudad griega más grande y poderosa de Occidente, que venció a Atenas y a Cartago. Arquímedes la defendió de Roma hasta su caída en 212 a. C." },
+      "sights": [
+        { "en": "Temple of Apollo", "es": "Templo de Apolo", "from": -575, "c": true },
+        { "en": "Temple of Athena (now the cathedral)", "es": "Templo de Atenea (hoy la catedral)", "from": -480, "c": true },
+        { "en": "Greek theatre", "es": "Teatro griego", "from": -470, "c": true },
+        { "en": "Euryalus fortress", "es": "Fortaleza de Euríalo", "from": -400, "c": true }
+      ],
+      "events": [
+        { "y": -733, "en": "Settlers from Corinth found Syracuse on the island of Ortygia", "es": "Colonos de Corinto fundan Siracusa en la isla de Ortigia" },
+        { "y": -480, "en": "Gelon of Syracuse defeats Carthage at Himera", "es": "Gelón de Siracusa vence a Cartago en Hímera" },
+        { "y": -413, "en": "The great Athenian expedition is destroyed at Syracuse", "es": "La gran expedición ateniense es aniquilada en Siracusa" },
+        { "y": -405, "en": "Dionysius I becomes tyrant and walls in the whole plateau", "es": "Dionisio I se hace tirano y amuralla toda la meseta" },
+        { "y": -212, "en": "Rome takes the city after a long siege; Archimedes is killed", "es": "Roma toma la ciudad tras un largo asedio; muere Arquímedes" },
+        { "y": 878, "en": "The Aghlabid Arabs take and sack Syracuse", "es": "Los árabes aglabíes toman y saquean Siracusa" },
+        { "y": 1693, "en": "An earthquake ruins much of the city", "es": "Un terremoto arruina gran parte de la ciudad" }
+      ],
+      "whs": 1200,
+      "sources": [
+        "Hansen & Nielsen 2004, An Inventory of Archaic and Classical Poleis",
+        "Finley 1979, Ancient Sicily",
+        "Chandler 1987"
+      ]
+    },
+    {
+      "id": "akragas",
+      "name": { "en": "Akragas (Agrigento)", "es": "Acragante (Agrigento)" },
+      "names": [
+        { "from": -580, "to": -210, "en": "Akragas", "es": "Acragante" },
+        { "from": -210, "to": 828, "en": "Agrigentum", "es": "Agrigentum" },
+        { "from": 828, "to": 1927, "en": "Girgenti", "es": "Girgenti" },
+        { "from": 1927, "en": "Agrigento", "es": "Agrigento" }
+      ],
+      "at": [13.588,37.3],
+      "from": -580,
+      "to": null,
+      "today": "city",
+      "culture": { "en": "Greeks of Gela and Rhodes, then Romans", "es": "Griegos de Gela y Rodas, luego romanos" },
+      "pop": [[-580,2000], [-450,50000], [-406,50000], [-405,5000], [-300,20000], [-210,15000], [100,10000], [828,5000], [1900,25000], [2021,55000]],
+      "text": { "en": "Pindar called it the most beautiful city of mortals: a rich Greek city of southern Sicily whose ridge of Doric temples, the Valley of the Temples, still stands. Carthage sacked it in 406 BC.", "es": "Píndaro la llamó la más bella de las ciudades de los mortales: una rica ciudad griega del sur de Sicilia cuya hilera de templos dóricos, el Valle de los Templos, sigue en pie. Cartago la saqueó en 406 a. C." },
+      "sights": [
+        { "en": "Temple of Heracles", "es": "Templo de Heracles", "from": -500, "c": true },
+        { "en": "Temple of Juno (Hera Lacinia)", "es": "Templo de Juno (Hera Lacinia)", "from": -450, "c": true },
+        { "en": "Temple of Concordia", "es": "Templo de la Concordia", "from": -430, "c": true }
+      ],
+      "events": [
+        { "y": -580, "en": "Settlers from Gela found Akragas", "es": "Colonos de Gela fundan Acragante" },
+        { "y": -570, "c": true, "en": "The tyrant Phalaris rules, remembered for his bronze bull", "es": "Gobierna el tirano Fálaris, recordado por su toro de bronce" },
+        { "y": -480, "en": "With Syracuse, Akragas defeats Carthage at Himera; captives build its temples", "es": "Con Siracusa, Acragante vence a Cartago en Hímera; los cautivos construyen sus templos" },
+        { "y": -406, "en": "Carthage sacks Akragas after an eight-month siege", "es": "Cartago saquea Acragante tras un asedio de ocho meses" },
+        { "y": -210, "en": "Rome takes the city", "es": "Roma toma la ciudad" },
+        { "y": 828, "c": true, "en": "Arabs take the city, which they call Kerkent", "es": "Los árabes toman la ciudad, a la que llaman Kerkent" },
+        { "y": 1927, "en": "Girgenti is renamed Agrigento", "es": "Girgenti pasa a llamarse Agrigento" }
+      ],
+      "whs": 831,
+      "sources": [
+        "De Angelis 2016, Archaic and Classical Greek Sicily",
+        "Hansen & Nielsen 2004, An Inventory of Archaic and Classical Poleis",
+        "Finley 1979, Ancient Sicily"
+      ]
+    },
+    {
+      "id": "selinunte",
+      "name": { "en": "Selinunte", "es": "Selinunte" },
+      "names": [
+        { "from": -628, "to": -250, "en": "Selinous", "es": "Selinunte" }
+      ],
+      "at": [12.825,37.584],
+      "from": -628,
+      "to": -250,
+      "c": true,
+      "today": "ruins",
+      "culture": { "en": "Greeks of Megara Hyblaea", "es": "Griegos de Mégara Hiblea" },
+      "pop": [[-628,2000], [-450,25000], [-410,25000], [-408,3000], [-300,5000], [-250,3000]],
+      "text": { "en": "The westernmost Greek colony of Sicily, on the border with Carthage's lands, with some of the largest temples of the Greek world. Carthage stormed it in 409 BC and finally moved its people away in 250 BC.", "es": "La colonia griega más occidental de Sicilia, en la frontera con las tierras de Cartago, con algunos de los mayores templos del mundo griego. Cartago la asaltó en 409 a. C. y trasladó a sus últimos habitantes en 250 a. C." },
+      "sights": [
+        { "en": "Temple C", "es": "Templo C", "from": -550, "c": true },
+        { "en": "Temple G (never finished)", "es": "Templo G (nunca terminado)", "from": -520, "c": true },
+        { "en": "Temple E (of Hera)", "es": "Templo E (de Hera)", "from": -460, "c": true }
+      ],
+      "events": [
+        { "y": -628, "c": true, "en": "Settlers from Megara Hyblaea found Selinous", "es": "Colonos de Mégara Hiblea fundan Selinunte" },
+        { "y": -480, "en": "Selinous sides with Carthage at the battle of Himera", "es": "Selinunte se pone del lado de Cartago en la batalla de Hímera" },
+        { "y": -409, "en": "Carthage storms the city, killing or enslaving most of its people", "es": "Cartago asalta la ciudad y mata o esclaviza a la mayoría de sus habitantes" },
+        { "y": -250, "en": "In the First Punic War, Carthage moves the last people to Lilybaeum", "es": "En la primera guerra púnica, Cartago traslada a los últimos habitantes a Lilibeo" }
+      ],
+      "sources": [
+        "De Angelis 2003, Megara Hyblaia and Selinous",
+        "Hansen & Nielsen 2004, An Inventory of Archaic and Classical Poleis"
+      ]
+    },
+    {
+      "id": "paestum",
+      "name": { "en": "Paestum (Poseidonia)", "es": "Paestum (Posidonia)" },
+      "names": [
+        { "from": -600, "to": -273, "en": "Poseidonia", "es": "Posidonia" },
+        { "from": -273, "en": "Paestum", "es": "Paestum" }
+      ],
+      "at": [15.006,40.421],
+      "from": -600,
+      "to": 900,
+      "c": true,
+      "today": "ruins",
+      "todayName": { "en": "Capaccio Paestum", "es": "Capaccio Paestum" },
+      "culture": { "en": "Greeks of Sybaris, then Lucanians and Romans", "es": "Griegos de Síbaris, luego lucanos y romanos" },
+      "pop": [[-600,3000], [-450,15000], [-273,10000], [100,10000], [500,3000], [900,500]],
+      "text": { "en": "A Greek colony on the plain south of Salerno whose three Doric temples are among the best preserved anywhere. Lucanians and then Romans ruled it; malaria and raids emptied it in the early Middle Ages.", "es": "Una colonia griega en la llanura al sur de Salerno cuyos tres templos dóricos están entre los mejor conservados del mundo. La gobernaron los lucanos y luego los romanos; la malaria y las incursiones la vaciaron en la Alta Edad Media." },
+      "sights": [
+        { "en": "Temple of Hera I (the 'Basilica')", "es": "Templo de Hera I (la «Basílica»)", "from": -550, "c": true },
+        { "en": "Temple of Athena", "es": "Templo de Atenea", "from": -500, "c": true },
+        { "en": "Tomb of the Diver", "es": "Tumba del Nadador", "from": -470, "c": true },
+        { "en": "Temple of Hera II (the 'Temple of Neptune')", "es": "Templo de Hera II (el «Templo de Neptuno»)", "from": -460, "c": true }
+      ],
+      "events": [
+        { "y": -600, "c": true, "en": "Greeks from Sybaris found Poseidonia", "es": "Griegos de Síbaris fundan Posidonia" },
+        { "y": -400, "c": true, "en": "The Lucanians, an Italic people, take over the city", "es": "Los lucanos, un pueblo itálico, se adueñan de la ciudad" },
+        { "y": -273, "en": "Rome founds a Latin colony here, Paestum", "es": "Roma funda aquí una colonia latina, Paestum" },
+        { "y": 900, "c": true, "en": "Malaria and Saracen raids drive the last people to the hills", "es": "La malaria y las incursiones sarracenas empujan a los últimos habitantes a los montes" },
+        { "y": 1968, "en": "The painted Tomb of the Diver is found", "es": "Se descubre la Tumba del Nadador, decorada con pinturas" }
+      ],
+      "whs": 842,
+      "sources": [
+        "Pedley 1990, Paestum: Greeks and Romans in Southern Italy",
+        "Hansen & Nielsen 2004, An Inventory of Archaic and Classical Poleis"
+      ]
+    },
+    {
+      "id": "taranto",
+      "name": { "en": "Taranto (Taras)", "es": "Tarento (Taras)" },
+      "names": [
+        { "from": -706, "to": -272, "en": "Taras", "es": "Taras" },
+        { "from": -272, "to": 1000, "en": "Tarentum", "es": "Tarento" },
+        { "from": 1000, "en": "Taranto", "es": "Tarento" }
+      ],
+      "at": [17.231,40.473],
+      "from": -706,
+      "to": null,
+      "c": true,
+      "today": "city",
+      "culture": { "en": "Spartan Greeks, then Romans", "es": "Griegos espartanos, luego romanos" },
+      "pop": [[-706,1000], [-350,50000], [-210,30000], [-208,10000], [100,20000], [927,5000], [1900,60000], [2021,190000]],
+      "text": { "en": "The only colony Sparta ever founded, Taras grew into the richest Greek city of southern Italy, with a great harbour. It called in King Pyrrhus against Rome, and fell to Rome in 272 BC.", "es": "La única colonia que fundó Esparta, Taras llegó a ser la ciudad griega más rica del sur de Italia, con un gran puerto. Llamó al rey Pirro contra Roma y cayó en manos romanas en 272 a. C." },
+      "sights": [
+        { "en": "Doric temple (two columns stand)", "es": "Templo dórico (quedan dos columnas)", "from": -575, "c": true },
+        { "en": "Cathedral of San Cataldo", "es": "Catedral de San Cataldo", "from": 1080, "c": true },
+        { "en": "Aragonese Castle", "es": "Castillo Aragonés", "from": 1492, "c": true }
+      ],
+      "events": [
+        { "y": -706, "c": true, "en": "Spartan settlers found Taras", "es": "Colonos espartanos fundan Taras" },
+        { "y": -370, "c": true, "en": "The philosopher Archytas leads the city", "es": "El filósofo Arquitas dirige la ciudad" },
+        { "y": -280, "en": "Taras calls in King Pyrrhus of Epirus against Rome", "es": "Taras llama al rey Pirro de Epiro contra Roma" },
+        { "y": -272, "en": "Rome takes Taras", "es": "Roma toma Taras" },
+        { "y": -209, "en": "Fabius Maximus retakes Tarentum from Hannibal and sacks it", "es": "Fabio Máximo recupera Tarento de manos de Aníbal y la saquea" },
+        { "y": 927, "en": "Arab raiders destroy the city", "es": "Incursores árabes destruyen la ciudad" },
+        { "y": 967, "c": true, "en": "The Byzantine emperor Nikephoros II rebuilds it", "es": "El emperador bizantino Nicéforo II la reconstruye" }
+      ],
+      "sources": [
+        "Hansen & Nielsen 2004, An Inventory of Archaic and Classical Poleis",
+        "Wuilleumier 1939, Tarente des origines à la conquête romaine"
+      ]
+    },
+    {
+      "id": "naples",
+      "name": { "en": "Naples", "es": "Nápoles" },
+      "names": [
+        { "from": -680, "to": -470, "en": "Parthenope", "es": "Parténope" },
+        { "from": -470, "to": 600, "en": "Neapolis", "es": "Neápolis" },
+        { "from": 600, "en": "Naples", "es": "Nápoles" }
+      ],
+      "at": [14.256,40.849],
+      "from": -680,
+      "to": null,
+      "c": true,
+      "today": "city",
+      "culture": { "en": "Greeks of Cumae, then Romans and Italians", "es": "Griegos de Cumas, luego romanos e italianos" },
+      "pop": [[-680,1000], [-300,30000], [100,40000], [600,30000], [1300,60000], [1500,150000], [1650,300000], [1700,200000], [1800,430000], [1900,560000], [2021,920000]],
+      "text": { "en": "Neapolis, the 'New City' of the Greeks of Cumae, stayed Greek in speech long into Roman times. Later the capital of a southern kingdom, by the 17th century it was one of the largest cities in Europe.", "es": "Neápolis, la «Ciudad Nueva» de los griegos de Cumas, siguió hablando griego hasta bien entrada la época romana. Luego capital de un reino del sur, en el siglo XVII era una de las mayores ciudades de Europa." },
+      "sights": [
+        { "en": "Catacombs of San Gennaro", "es": "Catacumbas de San Genaro", "from": 200, "c": true },
+        { "en": "Castel dell'Ovo", "es": "Castel dell'Ovo", "from": 1154, "c": true },
+        { "en": "Castel Nuovo", "es": "Castel Nuovo", "from": 1282 },
+        { "en": "Teatro di San Carlo", "es": "Teatro de San Carlos", "from": 1737 }
+      ],
+      "events": [
+        { "y": -470, "c": true, "en": "Cumae founds Neapolis, the 'New City', beside older Parthenope", "es": "Cumas funda Neápolis, la «Ciudad Nueva», junto a la antigua Parténope" },
+        { "y": -326, "en": "Neapolis becomes an ally of Rome", "es": "Neápolis se convierte en aliada de Roma" },
+        { "y": 79, "en": "Vesuvius erupts and buries nearby Pompeii and Herculaneum", "es": "El Vesubio entra en erupción y sepulta las cercanas Pompeya y Herculano" },
+        { "y": 536, "en": "Belisarius takes the city for Byzantium", "es": "Belisario toma la ciudad para Bizancio" },
+        { "y": 1139, "en": "The Normans take Naples, ending its independent duchy", "es": "Los normandos toman Nápoles y ponen fin a su ducado independiente" },
+        { "y": 1266, "en": "Charles of Anjou makes Naples the capital of his kingdom", "es": "Carlos de Anjou hace de Nápoles la capital de su reino" },
+        { "y": 1656, "en": "Plague kills about half of the people", "es": "La peste mata a cerca de la mitad de la población" },
+        { "y": 1861, "en": "Naples becomes part of the Kingdom of Italy", "es": "Nápoles pasa a formar parte del Reino de Italia" }
+      ],
+      "whs": 726,
+      "sources": [
+        "Chandler 1987",
+        "Bairoch, Batou & Chèvre 1988, La population des villes européennes",
+        "Lomas 1993, Rome and the Western Greeks"
+      ]
+    },
+    {
+      "id": "pompeii",
+      "name": { "en": "Pompeii", "es": "Pompeya" },
+      "at": [14.485,40.749],
+      "from": -600,
+      "to": 79,
+      "c": true,
+      "today": "ruins",
+      "culture": { "en": "Oscans and Samnites, then Romans", "es": "Oscos y samnitas, luego romanos" },
+      "pop": [[-600,1000], [-300,5000], [-80,10000], [79,11000]],
+      "text": { "en": "A busy Roman country town near the Bay of Naples, buried by Vesuvius in AD 79. Its streets, houses, shops, wall paintings and graffiti, sealed under the ash, are our clearest picture of everyday Roman life.", "es": "Una animada ciudad romana de provincia cerca del golfo de Nápoles, sepultada por el Vesubio en el año 79. Sus calles, casas, tiendas, pinturas y grafitis, sellados bajo la ceniza, son la imagen más clara de la vida cotidiana romana." },
+      "sights": [
+        { "en": "Temple of Apollo", "es": "Templo de Apolo", "from": -550, "c": true },
+        { "en": "Large Theatre", "es": "Teatro Grande", "from": -200, "c": true },
+        { "en": "House of the Faun", "es": "Casa del Fauno", "from": -180, "c": true },
+        { "en": "Amphitheatre", "es": "Anfiteatro", "from": -70, "c": true }
+      ],
+      "events": [
+        { "y": -89, "en": "Sulla besieges Pompeii in the Social War", "es": "Sila asedia Pompeya durante la guerra social" },
+        { "y": -80, "en": "Pompeii becomes a Roman colony", "es": "Pompeya se convierte en colonia romana" },
+        { "y": 59, "en": "After a riot in the amphitheatre, Rome bans games here for ten years", "es": "Tras una riña en el anfiteatro, Roma prohíbe aquí los juegos durante diez años" },
+        { "y": 62, "en": "An earthquake badly damages the town", "es": "Un terremoto daña gravemente la ciudad" },
+        { "y": 79, "en": "Vesuvius buries Pompeii under ash and pumice", "es": "El Vesubio sepulta Pompeya bajo ceniza y piedra pómez" },
+        { "y": 1748, "en": "Excavations begin", "es": "Comienzan las excavaciones" }
+      ],
+      "area": { "ha": 66, "y": 79 },
+      "whs": 829,
+      "sources": [
+        "Beard 2008, Pompeii: The Life of a Roman Town",
+        "Wallace-Hadrill 1994, Houses and Society in Pompeii and Herculaneum"
+      ]
+    },
+    {
+      "id": "herculaneum",
+      "name": { "en": "Herculaneum", "es": "Herculano" },
+      "at": [14.348,40.806],
+      "from": -400,
+      "to": 79,
+      "c": true,
+      "today": "ruins",
+      "todayName": { "en": "Ercolano", "es": "Ercolano" },
+      "culture": { "en": "Oscans and Samnites, then Romans", "es": "Oscos y samnitas, luego romanos" },
+      "pop": [[-400,1000], [-89,3000], [79,5000]],
+      "text": { "en": "A small, wealthy seaside town buried by Vesuvius in AD 79 under some 20 metres of volcanic flow, which preserved wood, food and even the papyrus scrolls of a rich villa's library.", "es": "Una pequeña y rica ciudad junto al mar, sepultada por el Vesubio en el año 79 bajo unos 20 metros de flujo volcánico, que conservó madera, alimentos y hasta los rollos de papiro de la biblioteca de una rica villa." },
+      "sights": [
+        { "en": "Villa of the Papyri", "es": "Villa de los Papiros", "from": -50, "c": true },
+        { "en": "Theatre", "es": "Teatro", "from": -20, "c": true },
+        { "en": "Suburban Baths", "es": "Termas suburbanas", "from": 60, "c": true }
+      ],
+      "events": [
+        { "y": -89, "en": "Rome takes Herculaneum in the Social War", "es": "Roma toma Herculano en la guerra social" },
+        { "y": 62, "en": "An earthquake damages the town", "es": "Un terremoto daña la ciudad" },
+        { "y": 79, "en": "Pyroclastic flows from Vesuvius bury the town", "es": "Los flujos piroclásticos del Vesubio sepultan la ciudad" },
+        { "y": 1738, "en": "Diggers start tunnelling into the buried town", "es": "Comienzan a excavarse túneles en la ciudad sepultada" },
+        { "y": 1981, "c": true, "en": "Some 300 skeletons are found in the boat sheds on the old shore", "es": "Se hallan unos 300 esqueletos en los cobertizos de barcas de la antigua orilla" }
+      ],
+      "whs": 829,
+      "sources": [
+        "Wallace-Hadrill 2011, Herculaneum: Past and Future",
+        "Deiss 1985, Herculaneum: Italy's Buried Treasure"
+      ]
+    },
+    {
+      "id": "rome",
+      "name": { "en": "Rome", "es": "Roma" },
+      "at": [12.4853,41.8925],
+      "from": -753,
+      "to": null,
+      "c": true,
+      "today": "city",
+      "culture": { "en": "Latins, then the Roman state", "es": "Latinos, luego el Estado romano" },
+      "pop": [[-753,1000], [-500,30000], [-200,200000], [-1,1000000], [150,1000000], [400,500000], [550,30000], [1000,35000], [1400,25000], [1600,100000], [1900,460000], [2021,2750000]],
+      "text": { "en": "From a cluster of hill villages by the Tiber grew the capital of an empire from Britain to Mesopotamia, the first city of about a million people. Sacked and shrunk in late antiquity, it lived on as the city of the popes.", "es": "De un grupo de aldeas en las colinas junto al Tíber surgió la capital de un imperio que iba de Britania a Mesopotamia, la primera ciudad de cerca de un millón de habitantes. Saqueada y reducida al final de la Antigüedad, siguió como la ciudad de los papas." },
+      "sights": [
+        { "en": "Colosseum", "es": "Coliseo", "from": 80 },
+        { "en": "Trajan's Column", "es": "Columna de Trajano", "from": 113 },
+        { "en": "Pantheon (rebuilt by Hadrian)", "es": "Panteón (reconstruido por Adriano)", "from": 125, "c": true },
+        { "en": "Baths of Caracalla", "es": "Termas de Caracalla", "from": 216 },
+        { "en": "Old St Peter's Basilica", "es": "Antigua basílica de San Pedro", "from": 333, "to": 1506, "c": true },
+        { "en": "St Peter's Basilica", "es": "Basílica de San Pedro", "from": 1626 }
+      ],
+      "events": [
+        { "y": -753, "c": true, "en": "By legend, Romulus founds Rome on the Palatine", "es": "Según la leyenda, Rómulo funda Roma en el Palatino" },
+        { "y": -509, "en": "The last king is driven out and the Republic begins", "es": "Es expulsado el último rey y comienza la República" },
+        { "y": -390, "c": true, "en": "Gauls sack Rome", "es": "Los galos saquean Roma" },
+        { "y": -27, "en": "Augustus becomes the first emperor", "es": "Augusto se convierte en el primer emperador" },
+        { "y": 64, "en": "The Great Fire burns much of the city", "es": "El gran incendio arrasa gran parte de la ciudad" },
+        { "y": 410, "en": "Alaric's Visigoths sack Rome", "es": "Los visigodos de Alarico saquean Roma" },
+        { "y": 455, "en": "The Vandals sack Rome", "es": "Los vándalos saquean Roma" },
+        { "y": 1871, "en": "Rome becomes the capital of the Kingdom of Italy", "es": "Roma pasa a ser la capital del Reino de Italia" }
+      ],
+      "area": { "ha": 1370, "y": 275 },
+      "whs": 91,
+      "sources": [
+        "Chandler 1987",
+        "Modelski 2003, World Cities: −3000 to 2000",
+        "Krautheimer 1980, Rome: Profile of a City, 312–1308"
+      ]
+    },
+    {
+      "id": "ostia",
+      "name": { "en": "Ostia", "es": "Ostia" },
+      "at": [12.2925,41.7556],
+      "from": -350,
+      "to": 850,
+      "c": true,
+      "today": "ruins",
+      "todayName": { "en": "Ostia Antica", "es": "Ostia Antica" },
+      "culture": { "en": "Romans", "es": "Romanos" },
+      "pop": [[-350,1000], [-50,20000], [150,50000], [400,10000], [850,500]],
+      "text": { "en": "Rome's port at the mouth of the Tiber, through which grain from Egypt and Africa fed the capital. Its warehouses, guild offices, baths and blocks of brick flats survive as a whole Roman town.", "es": "El puerto de Roma en la desembocadura del Tíber, por donde llegaba el grano de Egipto y África que alimentaba a la capital. Sus almacenes, sedes gremiales, termas y bloques de viviendas de ladrillo se conservan como una ciudad romana entera." },
+      "sights": [
+        { "en": "Theatre and Square of the Guilds", "es": "Teatro y Plaza de las Corporaciones", "from": -12, "c": true },
+        { "en": "Capitolium", "es": "Capitolio", "from": 120, "c": true },
+        { "en": "Baths of Neptune", "es": "Termas de Neptuno", "from": 139, "c": true }
+      ],
+      "events": [
+        { "y": -350, "c": true, "en": "Rome builds a fort at the mouth of the Tiber", "es": "Roma construye un fuerte en la desembocadura del Tíber" },
+        { "y": -67, "c": true, "en": "Pirates raid the port and burn a Roman fleet", "es": "Los piratas atacan el puerto y queman una flota romana" },
+        { "y": 42, "c": true, "en": "Claudius begins a new harbour, Portus, nearby", "es": "Claudio empieza un nuevo puerto cercano, Portus" },
+        { "y": 112, "c": true, "en": "Trajan adds a hexagonal basin to Portus", "es": "Trajano añade una dársena hexagonal a Portus" },
+        { "y": 830, "c": true, "en": "Pope Gregory IV builds the fortified village of Gregoriopolis; the old town is left", "es": "El papa Gregorio IV levanta la aldea fortificada de Gregoriópolis; la ciudad vieja queda vacía" }
+      ],
+      "sources": [
+        "Meiggs 1973, Roman Ostia",
+        "Pavolini 1983, Ostia"
+      ]
+    },
+    {
+      "id": "veii",
+      "name": { "en": "Veii", "es": "Veyes" },
+      "at": [12.398,42.026],
+      "from": -900,
+      "to": 300,
+      "c": true,
+      "today": "ruins",
+      "todayName": { "en": "Isola Farnese", "es": "Isola Farnese" },
+      "culture": { "en": "Etruscans", "es": "Etruscos" },
+      "pop": [[-900,2000], [-500,25000], [-396,25000], [-390,1000], [1,3000], [300,500]],
+      "text": { "en": "The great Etruscan city just north of Rome and its rival for the lower Tiber, known for its terracotta sculpture. Rome took it after a long siege in 396 BC; only a small Roman town lived on.", "es": "La gran ciudad etrusca justo al norte de Roma y su rival por el bajo Tíber, conocida por su escultura en terracota. Roma la tomó tras un largo asedio en 396 a. C.; solo sobrevivió una pequeña ciudad romana." },
+      "sights": [
+        { "en": "Campana Tomb (painted)", "es": "Tumba Campana (pintada)", "from": -600, "c": true },
+        { "en": "Portonaccio Temple (Apollo of Veii)", "es": "Templo de Portonaccio (Apolo de Veyes)", "from": -510, "c": true }
+      ],
+      "events": [
+        { "y": -700, "c": true, "en": "The Villanovan villages on the plateau merge into one Etruscan city", "es": "Las aldeas villanovianas de la meseta se funden en una ciudad etrusca" },
+        { "y": -510, "c": true, "en": "The terracotta Apollo is made for the Portonaccio temple", "es": "Se modela el Apolo de terracota para el templo de Portonaccio" },
+        { "y": -406, "c": true, "en": "Rome begins a ten-year siege", "es": "Roma inicia un asedio de diez años" },
+        { "y": -396, "c": true, "en": "Camillus takes Veii and Rome annexes its land", "es": "Camilo toma Veyes y Roma se anexiona sus tierras" }
+      ],
+      "area": { "ha": 190, "y": -500, "c": true },
+      "sources": [
+        "Ward-Perkins 1961, Veii: The Historical Topography of the Ancient City",
+        "Barker & Rasmussen 1998, The Etruscans"
+      ]
+    },
+    {
+      "id": "tarquinia",
+      "name": { "en": "Tarquinia", "es": "Tarquinia" },
+      "names": [
+        { "from": -900, "to": 800, "en": "Tarquinii", "es": "Tarquinia" },
+        { "from": 800, "to": 1922, "en": "Corneto", "es": "Corneto" },
+        { "from": 1922, "en": "Tarquinia", "es": "Tarquinia" }
+      ],
+      "at": [11.786,42.257],
+      "from": -900,
+      "to": null,
+      "c": true,
+      "today": "city",
+      "culture": { "en": "Etruscans, then Romans", "es": "Etruscos, luego romanos" },
+      "pop": [[-900,2000], [-500,25000], [-100,8000], [700,1000], [1300,8000], [2021,16000]],
+      "text": { "en": "One of the leading cities of the Etruscans, home by legend of Rome's Tarquin kings. Its necropolis holds about 200 painted tombs with banquets, dancers and games. In the Middle Ages the people moved to nearby Corneto.", "es": "Una de las principales ciudades etruscas, cuna según la leyenda de los reyes Tarquinos de Roma. Su necrópolis guarda unas 200 tumbas pintadas con banquetes, bailarines y juegos. En la Edad Media la gente se mudó a la cercana Corneto." },
+      "sights": [
+        { "en": "Tomb of the Bulls", "es": "Tumba de los Toros", "from": -540, "c": true },
+        { "en": "Tomb of the Lionesses", "es": "Tumba de las Leonas", "from": -520, "c": true },
+        { "en": "Tomb of the Leopards", "es": "Tumba de los Leopardos", "from": -470, "c": true },
+        { "en": "Ara della Regina temple (Winged Horses)", "es": "Templo del Ara della Regina (Caballos alados)", "from": -300, "c": true }
+      ],
+      "events": [
+        { "y": -900, "c": true, "en": "Villanovan villages grow on the Civita plateau", "es": "Las aldeas villanovianas crecen en la meseta de la Civita" },
+        { "y": -616, "c": true, "en": "By legend, Tarquin the Elder leaves Tarquinii to become king of Rome", "es": "Según la leyenda, Tarquinio el Antiguo deja Tarquinia para ser rey de Roma" },
+        { "y": -90, "en": "Its people become Roman citizens", "es": "Sus habitantes se convierten en ciudadanos romanos" },
+        { "y": 800, "c": true, "en": "People leave the old city for the nearby hill town of Corneto", "es": "La gente deja la ciudad antigua por el cercano pueblo de Corneto" },
+        { "y": 1922, "en": "Corneto is renamed Tarquinia, after the ancient city", "es": "Corneto pasa a llamarse Tarquinia, como la ciudad antigua" }
+      ],
+      "whs": 1158,
+      "sources": [
+        "Steingräber 2006, Abundance of Life: Etruscan Wall Painting",
+        "Barker & Rasmussen 1998, The Etruscans"
+      ]
+    },
+    {
+      "id": "capua",
+      "name": { "en": "Capua", "es": "Capua" },
+      "at": [14.252,41.083],
+      "from": -600,
+      "to": 841,
+      "c": true,
+      "today": "buried",
+      "todayName": { "en": "Santa Maria Capua Vetere", "es": "Santa María Capua Vetere" },
+      "culture": { "en": "Etruscans and Samnites, then Romans", "es": "Etruscos y samnitas, luego romanos" },
+      "pop": [[-600,5000], [-216,50000], [-211,10000], [-59,30000], [100,50000], [456,20000], [700,5000], [841,2000]],
+      "text": { "en": "The richest city of Campania, which Cicero called a second Rome. It sided with Hannibal and was punished; Spartacus broke out of one of its gladiator schools. Saracens destroyed it in 841 and a new Capua grew nearby.", "es": "La ciudad más rica de Campania, que Cicerón llamó una segunda Roma. Se puso del lado de Aníbal y fue castigada; Espartaco escapó de una de sus escuelas de gladiadores. Los sarracenos la destruyeron en 841 y cerca surgió una nueva Capua." },
+      "sights": [
+        { "en": "Amphitheatre", "es": "Anfiteatro", "from": 100, "c": true },
+        { "en": "Mithraeum", "es": "Mitreo", "from": 200, "c": true }
+      ],
+      "events": [
+        { "y": -343, "en": "Capua asks Rome for help against the Samnites", "es": "Capua pide ayuda a Roma contra los samnitas" },
+        { "y": -216, "en": "After Cannae, Capua goes over to Hannibal", "es": "Tras Cannas, Capua se pasa al bando de Aníbal" },
+        { "y": -211, "en": "Rome retakes Capua and punishes it harshly", "es": "Roma recupera Capua y la castiga con dureza" },
+        { "y": -73, "en": "Spartacus escapes from a gladiator school here, starting a slave revolt", "es": "Espartaco escapa de una escuela de gladiadores y comienza una revuelta de esclavos" },
+        { "y": 456, "c": true, "en": "The Vandals sack the city", "es": "Los vándalos saquean la ciudad" },
+        { "y": 841, "en": "Saracens destroy the city; its people later found a new Capua nearby", "es": "Los sarracenos destruyen la ciudad; sus habitantes fundan después una nueva Capua cerca" }
+      ],
+      "sources": [
+        "Frederiksen 1984, Campania",
+        "Chandler 1987"
+      ]
+    },
+    {
+      "id": "ravenna",
+      "name": { "en": "Ravenna", "es": "Rávena" },
+      "at": [12.199,44.418],
+      "from": -200,
+      "to": null,
+      "c": true,
+      "today": "city",
+      "culture": { "en": "Romans, Ostrogoths and Byzantines", "es": "Romanos, ostrogodos y bizantinos" },
+      "pop": [[-200,2000], [1,10000], [402,10000], [500,30000], [751,15000], [1300,15000], [1900,60000], [2021,155000]],
+      "text": { "en": "A town in the marshes near the Adriatic, safe behind lagoons, that became the capital of the last Western emperors, of Theoderic's Gothic kingdom and of Byzantine Italy. Its churches keep the finest mosaics of the age.", "es": "Una ciudad entre pantanos cerca del Adriático, protegida por lagunas, que fue capital de los últimos emperadores de Occidente, del reino godo de Teodorico y de la Italia bizantina. Sus iglesias guardan los mejores mosaicos de la época." },
+      "sights": [
+        { "en": "Mausoleum of Galla Placidia", "es": "Mausoleo de Gala Placidia", "from": 430, "c": true },
+        { "en": "Sant'Apollinare Nuovo", "es": "San Apolinar el Nuevo", "from": 505, "c": true },
+        { "en": "Mausoleum of Theoderic", "es": "Mausoleo de Teodorico", "from": 520, "c": true },
+        { "en": "Basilica of San Vitale", "es": "Basílica de San Vital", "from": 547 },
+        { "en": "Sant'Apollinare in Classe", "es": "San Apolinar in Classe", "from": 549 }
+      ],
+      "events": [
+        { "y": -27, "c": true, "en": "Augustus bases a Roman fleet at nearby Classis", "es": "Augusto establece una flota romana en la cercana Classis" },
+        { "y": 402, "en": "Emperor Honorius makes Ravenna the capital of the Western Empire", "es": "El emperador Honorio hace de Rávena la capital del Imperio de Occidente" },
+        { "y": 476, "en": "Odoacer deposes the last Western emperor, Romulus Augustulus", "es": "Odoacro depone al último emperador de Occidente, Rómulo Augústulo" },
+        { "y": 493, "en": "Theoderic the Great takes Ravenna and rules Italy from it", "es": "Teodorico el Grande toma Rávena y gobierna Italia desde allí" },
+        { "y": 540, "en": "Belisarius takes Ravenna for Justinian", "es": "Belisario toma Rávena para Justiniano" },
+        { "y": 751, "en": "The Lombards take Ravenna, ending Byzantine rule", "es": "Los lombardos toman Rávena y acaban con el dominio bizantino" },
+        { "y": 1321, "en": "Dante dies here in exile", "es": "Dante muere aquí en el exilio" }
+      ],
+      "whs": 788,
+      "sources": [
+        "Deliyannis 2010, Ravenna in Late Antiquity",
+        "Chandler 1987"
+      ]
+    },
+    {
+      "id": "milan",
+      "name": { "en": "Milan", "es": "Milán" },
+      "names": [
+        { "from": -400, "to": 569, "en": "Mediolanum", "es": "Mediolanum" },
+        { "from": 569, "en": "Milan", "es": "Milán" }
+      ],
+      "at": [9.187,45.463],
+      "from": -400,
+      "to": null,
+      "c": true,
+      "today": "city",
+      "culture": { "en": "Insubres (Celts), then Romans and Lombards", "es": "Ínsubres (celtas), luego romanos y lombardos" },
+      "pop": [[-400,2000], [-222,5000], [300,100000], [540,10000], [1000,30000], [1162,50000], [1300,150000], [1500,100000], [1800,135000], [1900,500000], [2021,1370000]],
+      "text": { "en": "A Celtic town on the Po plain that became a capital of the Roman Empire in its last centuries, the see of St Ambrose, and in the Middle Ages one of the largest and richest cities in Europe.", "es": "Una ciudad celta de la llanura del Po que fue capital del Imperio romano en sus últimos siglos, sede de san Ambrosio y, en la Edad Media, una de las ciudades más grandes y ricas de Europa." },
+      "sights": [
+        { "en": "Basilica of Sant'Ambrogio", "es": "Basílica de San Ambrosio", "from": 386, "c": true },
+        { "en": "Basilica of San Lorenzo", "es": "Basílica de San Lorenzo", "from": 400, "c": true },
+        { "en": "Milan Cathedral", "es": "Catedral de Milán", "from": 1418, "c": true },
+        { "en": "Castello Sforzesco", "es": "Castillo Sforzesco", "from": 1450, "c": true },
+        { "en": "Leonardo's Last Supper", "es": "La Última Cena de Leonardo", "from": 1498 },
+        { "en": "La Scala opera house", "es": "Teatro de La Scala", "from": 1778 }
+      ],
+      "events": [
+        { "y": -222, "en": "Rome takes the Insubrian town of Mediolanum", "es": "Roma toma la ciudad ínsubre de Mediolanum" },
+        { "y": 286, "en": "Maximian makes Milan a capital of the Western Empire", "es": "Maximiano hace de Milán una capital del Imperio de Occidente" },
+        { "y": 313, "en": "Constantine and Licinius agree here to tolerate Christians: the Edict of Milan", "es": "Constantino y Licinio acuerdan aquí tolerar a los cristianos: el Edicto de Milán" },
+        { "y": 402, "en": "The imperial court moves to Ravenna", "es": "La corte imperial se traslada a Rávena" },
+        { "y": 539, "en": "The Goths sack Milan and kill many of its people", "es": "Los godos saquean Milán y matan a muchos de sus habitantes" },
+        { "y": 1162, "en": "Frederick Barbarossa razes the city", "es": "Federico Barbarroja arrasa la ciudad" },
+        { "y": 1395, "en": "Gian Galeazzo Visconti becomes Duke of Milan", "es": "Gian Galeazzo Visconti se convierte en duque de Milán" },
+        { "y": 1535, "en": "Milan passes to Spain", "es": "Milán pasa a manos de España" }
+      ],
+      "whs": 93,
+      "sources": [
+        "Chandler 1987",
+        "Bairoch, Batou & Chèvre 1988, La population des villes européennes",
+        "Krautheimer 1983, Three Christian Capitals"
+      ]
+    },
+    {
+      "id": "aquileia",
+      "name": { "en": "Aquileia", "es": "Aquilea" },
+      "at": [13.368,45.769],
+      "from": -181,
+      "to": null,
+      "today": "village",
+      "culture": { "en": "Romans", "es": "Romanos" },
+      "pop": [[-181,3000], [-50,20000], [200,50000], [452,20000], [453,2000], [1100,3000], [2021,3300]],
+      "text": { "en": "A Roman colony at the head of the Adriatic, guarding the way to the Danube lands and trading amber and iron; one of the great cities of the empire until Attila destroyed it. Its basilica has a vast early Christian mosaic floor.", "es": "Una colonia romana en la cabecera del Adriático, que guardaba el camino a las tierras del Danubio y comerciaba con ámbar y hierro; una de las grandes ciudades del imperio hasta que Atila la destruyó. Su basílica tiene un enorme suelo de mosaico paleocristiano." },
+      "sights": [
+        { "en": "River port", "es": "Puerto fluvial", "from": 50, "c": true },
+        { "en": "Theodorean mosaic floor", "es": "Pavimento de mosaico de Teodoro", "from": 320, "c": true },
+        { "en": "Patriarchal Basilica", "es": "Basílica patriarcal", "from": 1031 }
+      ],
+      "events": [
+        { "y": -181, "en": "Rome founds Aquileia as a Latin colony", "es": "Roma funda Aquilea como colonia latina" },
+        { "y": 238, "en": "The city holds out against Emperor Maximinus Thrax, who is killed by his troops", "es": "La ciudad resiste al emperador Maximino el Tracio, al que matan sus soldados" },
+        { "y": 313, "c": true, "en": "Bishop Theodore builds the first great church", "es": "El obispo Teodoro construye la primera gran iglesia" },
+        { "y": 452, "en": "Attila the Hun destroys Aquileia", "es": "Atila el huno destruye Aquilea" },
+        { "y": 568, "en": "The patriarch flees to Grado before the Lombards", "es": "El patriarca huye a Grado ante los lombardos" },
+        { "y": 1031, "en": "Patriarch Poppo consecrates the new basilica", "es": "El patriarca Popón consagra la nueva basílica" }
+      ],
+      "whs": 825,
+      "sources": [
+        "Sotinel 2005, Identité civique et christianisme: Aquilée du IIIe au VIe siècle",
+        "Chandler 1987"
+      ]
+    },
+    {
+      "id": "venice",
+      "name": { "en": "Venice", "es": "Venecia" },
+      "at": [12.338,45.437],
+      "from": 810,
+      "to": null,
+      "c": true,
+      "today": "city",
+      "culture": { "en": "Venetians", "es": "Venecianos" },
+      "pop": [[810,10000], [1000,45000], [1200,70000], [1340,120000], [1350,70000], [1500,115000], [1575,175000], [1577,125000], [1800,140000], [1951,175000], [2021,50000]],
+      "text": { "en": "A city built on islands in a lagoon, which grew from a Byzantine outpost into a merchant republic ruling trade routes and colonies across the eastern Mediterranean for a thousand years.", "es": "Una ciudad construida sobre islas en una laguna, que pasó de puesto avanzado bizantino a república mercantil y dominó durante mil años rutas comerciales y colonias por todo el Mediterráneo oriental." },
+      "sights": [
+        { "en": "St Mark's Basilica", "es": "Basílica de San Marcos", "from": 1094 },
+        { "en": "Arsenal", "es": "Arsenal", "from": 1104, "c": true },
+        { "en": "Doge's Palace", "es": "Palacio Ducal", "from": 1340, "c": true },
+        { "en": "Rialto Bridge", "es": "Puente de Rialto", "from": 1591 },
+        { "en": "Santa Maria della Salute", "es": "Santa María de la Salud", "from": 1687 }
+      ],
+      "events": [
+        { "y": 810, "c": true, "en": "The doge moves to the Rialto islands, the heart of later Venice", "es": "El dux se traslada a las islas de Rialto, el corazón de la futura Venecia" },
+        { "y": 828, "en": "Merchants smuggle the body of St Mark out of Alexandria", "es": "Unos mercaderes sacan a escondidas el cuerpo de san Marcos de Alejandría" },
+        { "y": 1204, "en": "Venice leads the Fourth Crusade to sack Constantinople", "es": "Venecia dirige la cuarta cruzada al saqueo de Constantinopla" },
+        { "y": 1348, "en": "The Black Death kills a large part of the people", "es": "La peste negra mata a gran parte de la población" },
+        { "y": 1380, "en": "Venice defeats Genoa in the War of Chioggia", "es": "Venecia vence a Génova en la guerra de Chioggia" },
+        { "y": 1797, "en": "Napoleon ends the Republic of Venice", "es": "Napoleón pone fin a la República de Venecia" },
+        { "y": 1866, "en": "Venice becomes part of Italy", "es": "Venecia pasa a formar parte de Italia" }
+      ],
+      "whs": 394,
+      "sources": [
+        "Lane 1973, Venice: A Maritime Republic",
+        "Chandler 1987",
+        "Bairoch, Batou & Chèvre 1988, La population des villes européennes"
+      ]
+    },
+    {
+      "id": "constantinople",
+      "name": { "en": "Constantinople (Istanbul)", "es": "Constantinopla (Estambul)" },
+      "names": [
+        { "from": -667, "to": 330, "en": "Byzantium", "es": "Bizancio" },
+        { "from": 330, "to": 1930, "en": "Constantinople", "es": "Constantinopla" },
+        { "from": 1930, "en": "Istanbul", "es": "Estambul" }
+      ],
+      "at": [28.978,41.008],
+      "from": -667,
+      "to": null,
+      "c": true,
+      "today": "city",
+      "todayName": { "en": "Istanbul", "es": "Estambul" },
+      "culture": { "en": "Greeks, Romans, Byzantines and Ottomans", "es": "Griegos, romanos, bizantinos y otomanos" },
+      "pop": [[-667,2000], [-400,20000], [330,50000], [500,400000], [750,100000], [1000,300000], [1200,200000], [1453,50000], [1600,700000], [1900,900000], [2023,15600000]],
+      "text": { "en": "A Greek colony on the Bosporus that Constantine refounded as the new capital of Rome. For a thousand years it was the greatest Christian city, then the capital of the Ottoman Empire, between Europe and Asia.", "es": "Una colonia griega en el Bósforo que Constantino refundó como la nueva capital de Roma. Durante mil años fue la mayor ciudad cristiana y luego la capital del Imperio otomano, entre Europa y Asia." },
+      "sights": [
+        { "en": "Hippodrome", "es": "Hipódromo", "from": 203, "c": true },
+        { "en": "Theodosian Walls", "es": "Murallas de Teodosio", "from": 413 },
+        { "en": "Basilica Cistern", "es": "Cisterna Basílica", "from": 532, "c": true },
+        { "en": "Hagia Sophia", "es": "Santa Sofía", "from": 537 },
+        { "en": "Topkapı Palace", "es": "Palacio de Topkapi", "from": 1465, "c": true },
+        { "en": "Süleymaniye Mosque", "es": "Mezquita de Solimán", "from": 1557 }
+      ],
+      "events": [
+        { "y": -667, "c": true, "en": "Greeks from Megara found Byzantium on the Bosporus", "es": "Griegos de Mégara fundan Bizancio en el Bósforo" },
+        { "y": 196, "en": "Septimius Severus takes the city and pulls down its walls", "es": "Septimio Severo toma la ciudad y derriba sus murallas" },
+        { "y": 330, "en": "Constantine refounds it as Constantinople, the new capital of Rome", "es": "Constantino la refunda como Constantinopla, la nueva capital de Roma" },
+        { "y": 537, "en": "Justinian's Hagia Sophia is finished", "es": "Se termina la Santa Sofía de Justiniano" },
+        { "y": 626, "en": "Avars and Persians besiege the city in vain", "es": "Ávaros y persas asedian la ciudad en vano" },
+        { "y": 1204, "en": "The Fourth Crusade sacks Constantinople", "es": "La cuarta cruzada saquea Constantinopla" },
+        { "y": 1453, "en": "The Ottoman sultan Mehmed II takes the city", "es": "El sultán otomano Mehmed II toma la ciudad" },
+        { "y": 1923, "en": "Ankara replaces it as the capital of Turkey", "es": "Ankara la sustituye como capital de Turquía" }
+      ],
+      "whs": 356,
+      "sources": [
+        "Chandler 1987",
+        "Jacoby 1961, 'La population de Constantinople à l'époque byzantine'",
+        "Mango 1985, Le développement urbain de Constantinople"
+      ]
+    },
+    {
+      "id": "marseille",
+      "name": { "en": "Marseille", "es": "Marsella" },
+      "names": [
+        { "from": -600, "to": -49, "en": "Massalia", "es": "Masalia" },
+        { "from": -49, "to": 1000, "en": "Massilia", "es": "Massilia" },
+        { "from": 1000, "en": "Marseille", "es": "Marsella" }
+      ],
+      "at": [5.368,43.297],
+      "from": -600,
+      "to": null,
+      "today": "city",
+      "culture": { "en": "Greeks of Phocaea, then Romans and Provençals", "es": "Griegos de Focea, luego romanos y provenzales" },
+      "pop": [[-600,1000], [-300,20000], [-49,30000], [400,15000], [900,5000], [1300,25000], [1700,90000], [1721,50000], [1800,110000], [1900,490000], [2021,870000]],
+      "text": { "en": "Founded by Greek sailors from Phocaea around a natural harbour, Massalia spread Greek trade, wine and coinage through Gaul and founded colonies along the coast. It is the oldest city of France.", "es": "Fundada por marinos griegos de Focea en torno a un puerto natural, Masalia difundió el comercio, el vino y la moneda griegos por la Galia y fundó colonias a lo largo de la costa. Es la ciudad más antigua de Francia." },
+      "sights": [
+        { "en": "Abbey of Saint-Victor", "es": "Abadía de San Víctor", "from": 415, "c": true },
+        { "en": "Château d'If", "es": "Castillo de If", "from": 1531, "c": true },
+        { "en": "Notre-Dame de la Garde", "es": "Nuestra Señora de la Guarda", "from": 1864 }
+      ],
+      "events": [
+        { "y": -600, "en": "Greeks from Phocaea found Massalia", "es": "Griegos de Focea fundan Masalia" },
+        { "y": -320, "c": true, "en": "Pytheas sails from here to Britain and the far north", "es": "Piteas zarpa de aquí hacia Britania y el lejano norte" },
+        { "y": -49, "en": "Caesar besieges and takes the city", "es": "César asedia y toma la ciudad" },
+        { "y": 1481, "en": "Marseille passes to the French crown with Provence", "es": "Marsella pasa a la Corona francesa junto con Provenza" },
+        { "y": 1720, "en": "The Great Plague kills about half of the people", "es": "La gran peste mata a cerca de la mitad de la población" },
+        { "y": 1792, "en": "Volunteers from Marseille make the 'Marseillaise' famous in Paris", "es": "Voluntarios de Marsella hacen famosa la «Marsellesa» en París" }
+      ],
+      "sources": [
+        "Hansen & Nielsen 2004, An Inventory of Archaic and Classical Poleis",
+        "Hermary, Hesnard & Tréziny 1999, Marseille grecque",
+        "Bairoch, Batou & Chèvre 1988, La population des villes européennes"
+      ]
+    },
+    {
+      "id": "emporion",
+      "name": { "en": "Emporion (Empúries)", "es": "Emporion (Ampurias)" },
+      "names": [
+        { "from": -575, "to": -45, "en": "Emporion", "es": "Emporion" },
+        { "from": -45, "to": 900, "en": "Emporiae", "es": "Emporiae" },
+        { "from": 900, "en": "Empúries", "es": "Ampurias" }
+      ],
+      "at": [3.118,42.135],
+      "from": -575,
+      "to": null,
+      "c": true,
+      "today": "village",
+      "todayName": { "en": "Sant Martí d'Empúries", "es": "Sant Martí d'Empúries" },
+      "culture": { "en": "Greeks of Massalia, then Romans", "es": "Griegos de Masalia, luego romanos" },
+      "pop": [[-575,500], [-300,3000], [-100,5000], [100,5000], [300,1000], [1000,500], [2021,100]],
+      "text": { "en": "A Greek trading port, the 'market', on the Catalan coast, where Greeks traded with the Iberians. Roman armies landed here to begin the conquest of Spain, and a Roman town grew beside the Greek one.", "es": "Un puerto comercial griego, el «mercado», en la costa catalana, donde los griegos comerciaban con los íberos. Los ejércitos romanos desembarcaron aquí para iniciar la conquista de Hispania, y junto a la ciudad griega surgió una romana." },
+      "sights": [
+        { "en": "Sanctuary of Asclepius", "es": "Santuario de Asclepio", "from": -300, "c": true },
+        { "en": "Roman forum", "es": "Foro romano", "from": -100, "c": true }
+      ],
+      "events": [
+        { "y": -575, "c": true, "en": "Greeks from Massalia set up a trading post on a small island", "es": "Griegos de Masalia instalan una factoría en una pequeña isla" },
+        { "y": -218, "en": "Roman troops land here at the start of the Second Punic War", "es": "Las tropas romanas desembarcan aquí al comienzo de la segunda guerra púnica" },
+        { "y": -195, "en": "Cato the Elder lands here to put down the Iberian revolt", "es": "Catón el Viejo desembarca aquí para sofocar la revuelta íbera" },
+        { "y": -45, "c": true, "en": "Caesar settles veterans in a Roman town next to the Greek one", "es": "César asienta veteranos en una ciudad romana junto a la griega" },
+        { "y": 1908, "en": "Excavations begin", "es": "Comienzan las excavaciones" }
+      ],
+      "sources": [
+        "Hansen & Nielsen 2004, An Inventory of Archaic and Classical Poleis",
+        "Keay 1988, Roman Spain"
+      ]
+    },
+    {
+      "id": "cadiz",
+      "name": { "en": "Cádiz", "es": "Cádiz" },
+      "names": [
+        { "from": -800, "to": -206, "en": "Gadir", "es": "Gadir" },
+        { "from": -206, "to": 711, "en": "Gades", "es": "Gades" },
+        { "from": 711, "to": 1262, "en": "Qadis", "es": "Qadis" },
+        { "from": 1262, "en": "Cádiz", "es": "Cádiz" }
+      ],
+      "at": [-6.293,36.531],
+      "from": -800,
+      "to": null,
+      "c": true,
+      "today": "city",
+      "culture": { "en": "Phoenicians, then Romans, Moors and Spaniards", "es": "Fenicios, luego romanos, andalusíes y españoles" },
+      "pop": [[-800,1000], [-206,10000], [1,30000], [600,3000], [1260,2000], [1700,40000], [1800,70000], [2021,113000]],
+      "text": { "en": "A Phoenician trading town on an island beyond the Pillars of Hercules, founded by Tyre for the silver of Tartessos; by tradition the oldest city in western Europe. Later it was Spain's port for the Americas.", "es": "Una factoría fenicia en una isla más allá de las Columnas de Hércules, fundada por Tiro por la plata de Tartessos; según la tradición, la ciudad más antigua de Europa occidental. Después fue el puerto de España para América." },
+      "sights": [
+        { "en": "Temple of Melqart (Hercules of Gades)", "es": "Templo de Melqart (Hércules gaditano)", "from": -800, "to": 400, "c": true },
+        { "en": "Roman theatre", "es": "Teatro romano", "from": -50, "c": true },
+        { "en": "New Cathedral", "es": "Catedral Nueva", "from": 1838 }
+      ],
+      "events": [
+        { "y": -800, "c": true, "en": "Phoenicians from Tyre found Gadir on an island off Spain", "es": "Fenicios de Tiro fundan Gadir en una isla frente a Hispania" },
+        { "y": -237, "en": "Hamilcar Barca lands here to build Carthage's empire in Spain", "es": "Amílcar Barca desembarca aquí para construir el imperio de Cartago en Hispania" },
+        { "y": -206, "en": "Gades goes over to Rome", "es": "Gades se pasa al bando de Roma" },
+        { "y": 711, "c": true, "en": "Muslim armies take the city", "es": "Los ejércitos musulmanes toman la ciudad" },
+        { "y": 1262, "en": "Alfonso X of Castile takes Cádiz", "es": "Alfonso X de Castilla toma Cádiz" },
+        { "y": 1596, "en": "An English fleet sacks the city", "es": "Una flota inglesa saquea la ciudad" },
+        { "y": 1812, "en": "The Cortes of Cádiz pass Spain's first constitution", "es": "Las Cortes de Cádiz aprueban la primera constitución de España" }
+      ],
+      "sources": [
+        "Aubet 2001, The Phoenicians and the West",
+        "Keay 1988, Roman Spain",
+        "Bairoch, Batou & Chèvre 1988, La population des villes européennes"
+      ]
+    },
+    {
+      "id": "carthago-nova",
+      "name": { "en": "Cartagena (Carthago Nova)", "es": "Cartagena (Cartago Nova)" },
+      "names": [
+        { "from": -227, "to": -209, "en": "Qart Hadasht", "es": "Qart Hadasht" },
+        { "from": -209, "to": 711, "en": "Carthago Nova", "es": "Cartago Nova" },
+        { "from": 711, "to": 1245, "en": "Qartajanna", "es": "Qartayanna" },
+        { "from": 1245, "en": "Cartagena", "es": "Cartagena" }
+      ],
+      "at": [-0.984,37.6],
+      "from": -227,
+      "to": null,
+      "today": "city",
+      "culture": { "en": "Carthaginians, then Romans", "es": "Cartagineses, luego romanos" },
+      "pop": [[-227,10000], [-209,20000], [1,30000], [400,10000], [625,2000], [1000,3000], [1700,20000], [1900,100000], [2021,215000]],
+      "text": { "en": "Founded by Hasdrubal as the capital of Carthage's empire in Spain, beside a sheltered harbour and rich silver mines. Scipio's capture of it in 209 BC turned the war against Hannibal.", "es": "Fundada por Asdrúbal como capital del imperio de Cartago en Hispania, junto a un puerto abrigado y ricas minas de plata. Su toma por Escipión en 209 a. C. cambió el rumbo de la guerra contra Aníbal." },
+      "sights": [
+        { "en": "Punic wall", "es": "Muralla púnica", "from": -227, "c": true },
+        { "en": "Roman theatre", "es": "Teatro romano", "from": -1, "c": true },
+        { "en": "Castle of La Concepción", "es": "Castillo de la Concepción", "from": 1300, "c": true }
+      ],
+      "events": [
+        { "y": -227, "c": true, "en": "Hasdrubal the Fair founds Qart Hadasht, the 'New City'", "es": "Asdrúbal el Bello funda Qart Hadasht, la «Ciudad Nueva»" },
+        { "y": -209, "en": "Scipio Africanus storms the city", "es": "Escipión el Africano asalta la ciudad" },
+        { "y": 425, "en": "The Vandals sack the city", "es": "Los vándalos saquean la ciudad" },
+        { "y": 552, "c": true, "en": "The Byzantines make it the capital of their province in Spain", "es": "Los bizantinos la hacen capital de su provincia en Hispania" },
+        { "y": 625, "c": true, "en": "The Visigoths take and destroy the city", "es": "Los visigodos toman y destruyen la ciudad" },
+        { "y": 1245, "en": "Castile takes the city", "es": "Castilla toma la ciudad" },
+        { "y": 1873, "en": "The Cantonal rebellion holds out here for six months", "es": "La rebelión cantonal resiste aquí durante seis meses" }
+      ],
+      "sources": [
+        "Keay 1988, Roman Spain",
+        "Polybius, Histories, book X"
+      ]
+    },
+    {
+      "id": "tarraco",
+      "name": { "en": "Tarragona (Tarraco)", "es": "Tarragona (Tarraco)" },
+      "names": [
+        { "from": -218, "to": 714, "en": "Tarraco", "es": "Tarraco" },
+        { "from": 714, "en": "Tarragona", "es": "Tarragona" }
+      ],
+      "at": [1.258,41.117],
+      "from": -218,
+      "to": null,
+      "today": "city",
+      "culture": { "en": "Iberians and Romans, then Visigoths", "es": "Íberos y romanos, luego visigodos" },
+      "pop": [[-218,2000], [-27,15000], [150,30000], [475,10000], [714,1000], [1300,5000], [1900,25000], [2021,135000]],
+      "text": { "en": "The first Roman base in Spain, later capital of Hispania Tarraconensis, the largest province of the empire. Its amphitheatre by the sea, circus, walls and aqueduct are among the best Roman remains in Spain.", "es": "La primera base romana en Hispania, luego capital de la Tarraconense, la mayor provincia del imperio. Su anfiteatro junto al mar, su circo, sus murallas y su acueducto están entre los mejores restos romanos de España." },
+      "sights": [
+        { "en": "Roman walls", "es": "Murallas romanas", "from": -200, "c": true },
+        { "en": "Devil's Bridge aqueduct", "es": "Acueducto del Puente del Diablo", "from": 1, "c": true },
+        { "en": "Circus", "es": "Circo", "from": 90, "c": true },
+        { "en": "Amphitheatre", "es": "Anfiteatro", "from": 100, "c": true },
+        { "en": "Cathedral", "es": "Catedral", "from": 1331 }
+      ],
+      "events": [
+        { "y": -218, "en": "The Scipios set up a Roman base here in the Second Punic War", "es": "Los Escipiones instalan aquí una base romana en la segunda guerra púnica" },
+        { "y": -27, "en": "Tarraco becomes capital of the province of Hispania Tarraconensis", "es": "Tarraco se convierte en capital de la provincia Hispania Tarraconense" },
+        { "y": 259, "en": "Bishop Fructuosus is burnt to death in the amphitheatre", "es": "El obispo Fructuoso muere quemado en el anfiteatro" },
+        { "y": 475, "c": true, "en": "The Visigoths take the city", "es": "Los visigodos toman la ciudad" },
+        { "y": 714, "c": true, "en": "Muslim armies take Tarraco, which is largely left", "es": "Los ejércitos musulmanes toman Tarraco, que queda casi vacía" }
+      ],
+      "whs": 875,
+      "sources": [
+        "Keay 1988, Roman Spain",
+        "Alföldy 1991, Tarraco"
+      ]
+    },
+    {
+      "id": "emerita-augusta",
+      "name": { "en": "Mérida", "es": "Mérida" },
+      "names": [
+        { "from": -25, "to": 713, "en": "Emerita Augusta", "es": "Emerita Augusta" },
+        { "from": 713, "to": 1230, "en": "Marida", "es": "Márida" },
+        { "from": 1230, "en": "Mérida", "es": "Mérida" }
+      ],
+      "at": [-6.345,38.916],
+      "from": -25,
+      "to": null,
+      "today": "city",
+      "culture": { "en": "Romans, then Visigoths and Moors", "es": "Romanos, luego visigodos y andalusíes" },
+      "pop": [[-25,5000], [100,30000], [400,30000], [713,10000], [1230,3000], [1800,5000], [1900,11000], [2021,60000]],
+      "text": { "en": "Founded by Augustus for veterans of his wars in northern Spain, Emerita Augusta became capital of Lusitania. Its theatre, amphitheatre, bridges and aqueducts make it the richest Roman site in Spain.", "es": "Fundada por Augusto para los veteranos de sus guerras en el norte de Hispania, Emerita Augusta fue capital de Lusitania. Su teatro, anfiteatro, puentes y acueductos la convierten en el conjunto romano más rico de España." },
+      "sights": [
+        { "en": "Roman bridge over the Guadiana", "es": "Puente romano sobre el Guadiana", "from": -25, "c": true },
+        { "en": "Roman theatre", "es": "Teatro romano", "from": -15 },
+        { "en": "Amphitheatre", "es": "Anfiteatro", "from": -8 },
+        { "en": "Temple of 'Diana'", "es": "Templo de «Diana»", "from": 1, "c": true },
+        { "en": "Alcazaba", "es": "Alcazaba", "from": 835 }
+      ],
+      "events": [
+        { "y": -25, "en": "Augustus founds Emerita Augusta for veterans of the Cantabrian Wars", "es": "Augusto funda Emerita Augusta para los veteranos de las guerras cántabras" },
+        { "y": -15, "c": true, "en": "It becomes the capital of the province of Lusitania", "es": "Se convierte en capital de la provincia de Lusitania" },
+        { "y": 304, "c": true, "en": "The young martyr Eulalia is killed here", "es": "La joven mártir Eulalia muere aquí" },
+        { "y": 713, "en": "Musa ibn Nusayr takes the city after a siege", "es": "Muza ibn Nusair toma la ciudad tras un asedio" },
+        { "y": 835, "en": "Abd al-Rahman II builds the Alcazaba after revolts", "es": "Abderramán II construye la Alcazaba tras varias revueltas" },
+        { "y": 1230, "en": "Alfonso IX of León takes Mérida", "es": "Alfonso IX de León toma Mérida" }
+      ],
+      "whs": 664,
+      "sources": [
+        "Keay 1988, Roman Spain",
+        "Arce (ed.) 2002, Mérida tardorromana"
+      ]
+    },
+    {
+      "id": "italica",
+      "name": { "en": "Italica", "es": "Itálica" },
+      "at": [-6.045,37.444],
+      "from": -206,
+      "to": 1100,
+      "c": true,
+      "today": "ruins",
+      "todayName": { "en": "Santiponce", "es": "Santiponce" },
+      "culture": { "en": "Romans", "es": "Romanos" },
+      "pop": [[-206,1000], [1,5000], [130,10000], [400,5000], [700,2000], [1100,300]],
+      "text": { "en": "The first Roman town in Spain, founded by Scipio for his wounded soldiers. It was the home town of the emperors Trajan and Hadrian, who gave it a grand new quarter and one of the largest amphitheatres of the empire.", "es": "La primera ciudad romana de Hispania, fundada por Escipión para sus soldados heridos. Fue la patria de los emperadores Trajano y Adriano, que le dieron un grandioso barrio nuevo y uno de los mayores anfiteatros del imperio." },
+      "sights": [
+        { "en": "Theatre", "es": "Teatro", "from": -1, "c": true },
+        { "en": "Amphitheatre", "es": "Anfiteatro", "from": 130, "c": true },
+        { "en": "Traianeum", "es": "Traianeum", "from": 130, "c": true }
+      ],
+      "events": [
+        { "y": -206, "en": "Scipio settles his wounded veterans here after the battle of Ilipa", "es": "Escipión asienta aquí a sus veteranos heridos tras la batalla de Ilipa" },
+        { "y": 53, "en": "Trajan, the first emperor born outside Italy, is born here", "es": "Aquí nace Trajano, el primer emperador nacido fuera de Italia" },
+        { "y": 125, "c": true, "en": "Hadrian adds a grand new quarter to the town", "es": "Adriano añade a la ciudad un grandioso barrio nuevo" },
+        { "y": 1100, "c": true, "en": "With the river moved away and Seville grown, the town is left", "es": "Con el río alejado y Sevilla crecida, la ciudad queda abandonada" }
+      ],
+      "sources": [
+        "Keay 1988, Roman Spain",
+        "Boatwright 2000, Hadrian and the Cities of the Roman Empire"
+      ]
+    },
+    {
+      "id": "numantia",
+      "name": { "en": "Numantia", "es": "Numancia" },
+      "at": [-2.444,41.81],
+      "from": -300,
+      "to": 400,
+      "c": true,
+      "today": "ruins",
+      "todayName": { "en": "Garray (Soria)", "es": "Garray (Soria)" },
+      "culture": { "en": "Celtiberians (Arevaci), then Romans", "es": "Celtíberos (arévacos), luego romanos" },
+      "pop": [[-300,2000], [-150,4000], [-133,500], [100,2000], [400,500]],
+      "text": { "en": "A Celtiberian hill town on the upper Duero that defeated Roman armies for twenty years. Scipio Aemilianus starved it into surrender in 133 BC after ringing it with a wall and camps; it became a symbol of resistance.", "es": "Un poblado celtíbero en lo alto del Duero que derrotó a los ejércitos romanos durante veinte años. Escipión Emiliano lo rindió por hambre en 133 a. C. tras cercarlo con un muro y campamentos; se volvió símbolo de resistencia." },
+      "sights": [
+        { "en": "Scipio's siege wall and camps", "es": "Cerco y campamentos de Escipión", "from": -134 },
+        { "en": "Roman town", "es": "Ciudad romana", "from": -50, "c": true }
+      ],
+      "events": [
+        { "y": -153, "en": "Numantia defeats a Roman consular army", "es": "Numancia derrota a un ejército consular romano" },
+        { "y": -137, "en": "A Roman army under Mancinus is trapped and must surrender", "es": "Un ejército romano al mando de Mancino queda atrapado y debe rendirse" },
+        { "y": -134, "en": "Scipio Aemilianus surrounds the town with a wall and seven camps", "es": "Escipión Emiliano rodea la ciudad con un muro y siete campamentos" },
+        { "y": -133, "en": "After a long siege the starving town falls; many kill themselves", "es": "Tras un largo asedio la ciudad hambrienta cae; muchos se quitan la vida" },
+        { "y": 1905, "en": "Adolf Schulten begins excavating the town and Roman camps", "es": "Adolf Schulten empieza a excavar la ciudad y los campamentos romanos" }
+      ],
+      "sources": [
+        "Schulten 1914–1931, Numantia",
+        "Appian, Iberica"
+      ]
+    },
+    {
+      "id": "cordoba",
+      "name": { "en": "Córdoba", "es": "Córdoba" },
+      "names": [
+        { "from": -169, "to": 711, "en": "Corduba", "es": "Corduba" },
+        { "from": 711, "to": 1236, "en": "Qurtuba", "es": "Qurtuba" },
+        { "from": 1236, "en": "Córdoba", "es": "Córdoba" }
+      ],
+      "at": [-4.779,37.879],
+      "from": -169,
+      "to": null,
+      "c": true,
+      "today": "city",
+      "culture": { "en": "Romans, then Moors (Umayyads) and Castilians", "es": "Romanos, luego andalusíes (omeyas) y castellanos" },
+      "pop": [[-169,3000], [100,30000], [711,10000], [950,300000], [1000,450000], [1031,150000], [1236,60000], [1500,35000], [1900,60000], [2021,320000]],
+      "text": { "en": "Capital of Roman Baetica and then of Muslim al-Andalus. Under the Umayyad caliphs of the 10th century it was perhaps the largest city in Europe, a centre of learning with a Great Mosque of hundreds of columns.", "es": "Capital de la Bética romana y luego de al-Ándalus. Con los califas omeyas del siglo X fue quizá la mayor ciudad de Europa, un centro del saber con una Gran Mezquita de cientos de columnas." },
+      "sights": [
+        { "en": "Roman bridge", "es": "Puente romano", "from": -1, "c": true },
+        { "en": "Mezquita (Great Mosque)", "es": "Mezquita-catedral", "from": 785 },
+        { "en": "Madinat al-Zahra (palace city)", "es": "Medina Azahara (ciudad palatina)", "from": 940, "to": 1010, "c": true },
+        { "en": "Synagogue", "es": "Sinagoga", "from": 1315 },
+        { "en": "Alcázar of the Christian Monarchs", "es": "Alcázar de los Reyes Cristianos", "from": 1328, "c": true }
+      ],
+      "events": [
+        { "y": -169, "c": true, "en": "The Romans found Corduba on the Guadalquivir", "es": "Los romanos fundan Corduba junto al Guadalquivir" },
+        { "y": -45, "en": "Caesar takes the city after Munda and kills thousands", "es": "César toma la ciudad tras Munda y mata a miles" },
+        { "y": -4, "c": true, "en": "The philosopher Seneca is born here", "es": "Aquí nace el filósofo Séneca" },
+        { "y": 756, "en": "Abd al-Rahman I makes Córdoba the capital of al-Andalus", "es": "Abderramán I hace de Córdoba la capital de al-Ándalus" },
+        { "y": 929, "en": "Abd al-Rahman III proclaims the Caliphate of Córdoba", "es": "Abderramán III proclama el Califato de Córdoba" },
+        { "y": 1013, "en": "Berber troops sack the city in the civil war", "es": "Las tropas bereberes saquean la ciudad en la guerra civil" },
+        { "y": 1236, "en": "Ferdinand III of Castile takes Córdoba", "es": "Fernando III de Castilla toma Córdoba" }
+      ],
+      "whs": 313,
+      "sources": [
+        "Chandler 1987",
+        "Kennedy 1996, Muslim Spain and Portugal",
+        "Bairoch, Batou & Chèvre 1988, La population des villes européennes"
+      ]
+    },
+    {
+      "id": "toledo",
+      "name": { "en": "Toledo", "es": "Toledo" },
+      "names": [
+        { "from": -192, "to": 712, "en": "Toletum", "es": "Toletum" },
+        { "from": 712, "to": 1085, "en": "Tulaytula", "es": "Tulaytula" },
+        { "from": 1085, "en": "Toledo", "es": "Toledo" }
+      ],
+      "at": [-4.024,39.857],
+      "from": -192,
+      "to": null,
+      "c": true,
+      "today": "city",
+      "culture": { "en": "Romans, Visigoths, Moors and Castilians", "es": "Romanos, visigodos, andalusíes y castellanos" },
+      "pop": [[-192,2000], [100,10000], [600,20000], [1000,30000], [1085,30000], [1561,60000], [1650,25000], [1900,23000], [2021,85000]],
+      "text": { "en": "A fortress town in a loop of the Tagus, capital of the Visigothic kingdom and later of Castile. Christians, Muslims and Jews lived here side by side, and its translators passed Arabic science to Europe.", "es": "Una ciudad fortificada en un meandro del Tajo, capital del reino visigodo y luego de Castilla. Aquí convivieron cristianos, musulmanes y judíos, y sus traductores llevaron la ciencia árabe a Europa." },
+      "sights": [
+        { "en": "Mosque of Cristo de la Luz", "es": "Mezquita del Cristo de la Luz", "from": 999 },
+        { "en": "Synagogue of Santa María la Blanca", "es": "Sinagoga de Santa María la Blanca", "from": 1180, "c": true },
+        { "en": "Synagogue of El Tránsito", "es": "Sinagoga del Tránsito", "from": 1357, "c": true },
+        { "en": "Toledo Cathedral", "es": "Catedral de Toledo", "from": 1493 }
+      ],
+      "events": [
+        { "y": -192, "en": "Rome conquers the Carpetanian town of Toletum", "es": "Roma conquista la ciudad carpetana de Toletum" },
+        { "y": 567, "c": true, "en": "King Athanagild makes Toledo the Visigothic capital", "es": "El rey Atanagildo hace de Toledo la capital visigoda" },
+        { "y": 589, "en": "At the Third Council of Toledo the Visigoths become Catholic", "es": "En el III Concilio de Toledo los visigodos se hacen católicos" },
+        { "y": 712, "en": "Muslim armies take the city", "es": "Los ejércitos musulmanes toman la ciudad" },
+        { "y": 1085, "en": "Alfonso VI of Castile takes Toledo", "es": "Alfonso VI de Castilla toma Toledo" },
+        { "y": 1561, "en": "Philip II moves the court to Madrid", "es": "Felipe II traslada la corte a Madrid" }
+      ],
+      "whs": 379,
+      "sources": [
+        "Chandler 1987",
+        "Collins 2004, Visigothic Spain 409–711",
+        "Kennedy 1996, Muslim Spain and Portugal"
+      ]
+    },
+    {
+      "id": "seville",
+      "name": { "en": "Seville", "es": "Sevilla" },
+      "names": [
+        { "from": -700, "to": -206, "en": "Spal", "es": "Spal" },
+        { "from": -206, "to": 712, "en": "Hispalis", "es": "Hispalis" },
+        { "from": 712, "to": 1248, "en": "Ishbiliya", "es": "Isbiliya" },
+        { "from": 1248, "en": "Seville", "es": "Sevilla" }
+      ],
+      "at": [-5.993,37.386],
+      "from": -700,
+      "to": null,
+      "c": true,
+      "today": "city",
+      "culture": { "en": "Turdetani, Romans, Moors and Castilians", "es": "Turdetanos, romanos, andalusíes y castellanos" },
+      "pop": [[-700,1000], [-206,5000], [100,30000], [600,25000], [1180,100000], [1248,60000], [1500,50000], [1588,130000], [1650,60000], [1800,90000], [1900,150000], [2021,685000]],
+      "text": { "en": "A river port on the Guadalquivir: a Roman colony, the Almohad capital of al-Andalus, then from 1503 the only port for trade with the Americas, which made it one of the great cities of 16th-century Europe.", "es": "Un puerto fluvial en el Guadalquivir: colonia romana, capital almohade de al-Ándalus y, desde 1503, único puerto del comercio con América, que la hizo una de las grandes ciudades de la Europa del siglo XVI." },
+      "sights": [
+        { "en": "Giralda (minaret of the Great Mosque)", "es": "Giralda (alminar de la Gran Mezquita)", "from": 1198 },
+        { "en": "Torre del Oro", "es": "Torre del Oro", "from": 1221, "c": true },
+        { "en": "Royal Alcázar (Palace of Peter I)", "es": "Real Alcázar (Palacio de Pedro I)", "from": 1366, "c": true },
+        { "en": "Seville Cathedral", "es": "Catedral de Sevilla", "from": 1506, "c": true },
+        { "en": "Archive of the Indies", "es": "Archivo de Indias", "from": 1598, "c": true }
+      ],
+      "events": [
+        { "y": -206, "en": "Rome wins at nearby Ilipa and takes over the region", "es": "Roma vence en la cercana Ilipa y se adueña de la región" },
+        { "y": -45, "en": "Caesar makes Hispalis a Roman colony", "es": "César hace de Hispalis una colonia romana" },
+        { "y": 600, "c": true, "en": "Bishop Isidore of Seville writes his encyclopaedia, the Etymologies", "es": "El obispo Isidoro de Sevilla escribe su enciclopedia, las Etimologías" },
+        { "y": 712, "en": "Musa ibn Nusayr takes the city", "es": "Muza ibn Nusair toma la ciudad" },
+        { "y": 844, "en": "Vikings sack Seville", "es": "Los vikingos saquean Sevilla" },
+        { "y": 1248, "en": "Ferdinand III of Castile takes the city", "es": "Fernando III de Castilla toma la ciudad" },
+        { "y": 1503, "en": "The House of Trade makes Seville Spain's port for the Americas", "es": "La Casa de Contratación hace de Sevilla el puerto de España para América" }
+      ],
+      "whs": 383,
+      "sources": [
+        "Chandler 1987",
+        "Bairoch, Batou & Chèvre 1988, La population des villes européennes",
+        "Kennedy 1996, Muslim Spain and Portugal"
+      ]
+    },
+    {
+      "id": "granada",
+      "name": { "en": "Granada", "es": "Granada" },
+      "names": [
+        { "from": -500, "to": 1013, "en": "Iliberri", "es": "Iliberri" },
+        { "from": 1013, "to": 1492, "en": "Gharnata", "es": "Garnata" },
+        { "from": 1492, "en": "Granada", "es": "Granada" }
+      ],
+      "at": [-3.594,37.178],
+      "from": -500,
+      "to": null,
+      "c": true,
+      "today": "city",
+      "culture": { "en": "Iberians and Romans, then Moors (Nasrids)", "es": "Íberos y romanos, luego andalusíes (nazaríes)" },
+      "pop": [[-500,1000], [100,5000], [900,3000], [1013,10000], [1300,40000], [1490,70000], [1570,50000], [1800,55000], [1900,75000], [2021,230000]],
+      "text": { "en": "A hill town below the Sierra Nevada that became the capital of the Nasrid kingdom, the last Muslim state in Spain, whose palace-fortress, the Alhambra, is the jewel of Islamic art in Europe. It fell in 1492.", "es": "Una ciudad en las colinas al pie de Sierra Nevada que fue capital del reino nazarí, el último Estado musulmán de España, cuyo palacio-fortaleza, la Alhambra, es la joya del arte islámico en Europa. Cayó en 1492." },
+      "sights": [
+        { "en": "El Bañuelo (Arab baths)", "es": "El Bañuelo (baños árabes)", "from": 1050, "c": true },
+        { "en": "Alcazaba of the Alhambra", "es": "Alcazaba de la Alhambra", "from": 1238, "c": true },
+        { "en": "Generalife", "es": "Generalife", "from": 1319, "c": true },
+        { "en": "Nasrid Palaces (Court of the Lions)", "es": "Palacios Nazaríes (Patio de los Leones)", "from": 1380, "c": true },
+        { "en": "Granada Cathedral", "es": "Catedral de Granada", "from": 1561, "c": true }
+      ],
+      "events": [
+        { "y": 1013, "en": "The Zirid Berbers make Granada the capital of a taifa kingdom", "es": "Los ziríes bereberes hacen de Granada la capital de un reino de taifa" },
+        { "y": 1066, "en": "A mob kills the Jewish vizier Joseph ibn Naghrela and many Jews", "es": "Una turba mata al visir judío Yusuf ibn Nagrela y a muchos judíos" },
+        { "y": 1238, "en": "Muhammad I founds the Nasrid kingdom and begins the Alhambra", "es": "Muhammad I funda el reino nazarí y empieza la Alhambra" },
+        { "y": 1492, "en": "Boabdil hands Granada to Ferdinand and Isabella, ending Muslim rule in Spain", "es": "Boabdil entrega Granada a los Reyes Católicos y termina el dominio musulmán en España" },
+        { "y": 1568, "en": "The Moriscos rise in the Alpujarras revolt", "es": "Los moriscos se alzan en la rebelión de las Alpujarras" }
+      ],
+      "whs": 314,
+      "sources": [
+        "Harvey 1990, Islamic Spain 1250 to 1500",
+        "Chandler 1987",
+        "Bairoch, Batou & Chèvre 1988, La population des villes européennes"
+      ]
+    },
+    {
+      "id": "paris",
+      "name": { "en": "Paris", "es": "París" },
+      "names": [
+        { "from": -52, "to": 360, "en": "Lutetia", "es": "Lutecia" },
+        { "from": 360, "en": "Paris", "es": "París" }
+      ],
+      "at": [2.347,48.853],
+      "from": -52,
+      "to": null,
+      "c": true,
+      "today": "city",
+      "culture": { "en": "Parisii (Gauls), then Gallo-Romans and Franks", "es": "Parisios (galos), luego galorromanos y francos" },
+      "pop": [[-52,2000], [150,8000], [500,5000], [1000,20000], [1200,110000], [1328,200000], [1400,150000], [1500,185000], [1700,500000], [1800,550000], [1921,2900000], [2021,2130000]],
+      "text": { "en": "Lutetia, a modest Gallo-Roman town of the Parisii on an island in the Seine, became the capital of Clovis and then of the French kings. By 1300 it was the largest city of Latin Christendom.", "es": "Lutecia, una modesta ciudad galorromana de los parisios en una isla del Sena, fue capital de Clodoveo y luego de los reyes de Francia. Hacia 1300 era la mayor ciudad de la cristiandad latina." },
+      "sights": [
+        { "en": "Arena of Lutetia", "es": "Arenas de Lutecia", "from": 100, "c": true },
+        { "en": "Baths of Cluny", "es": "Termas de Cluny", "from": 200, "c": true },
+        { "en": "Louvre fortress", "es": "Fortaleza del Louvre", "from": 1202, "c": true },
+        { "en": "Sainte-Chapelle", "es": "Santa Capilla", "from": 1248 },
+        { "en": "Notre-Dame Cathedral", "es": "Catedral de Notre Dame", "from": 1250, "c": true },
+        { "en": "Eiffel Tower", "es": "Torre Eiffel", "from": 1889 }
+      ],
+      "events": [
+        { "y": -52, "en": "Labienus defeats the Gauls near Lutetia and Rome takes over", "es": "Labieno vence a los galos cerca de Lutecia y Roma se impone" },
+        { "y": 360, "en": "Julian is proclaimed emperor by his troops here", "es": "Juliano es proclamado emperador aquí por sus tropas" },
+        { "y": 508, "c": true, "en": "Clovis makes Paris the capital of the Franks", "es": "Clodoveo hace de París la capital de los francos" },
+        { "y": 845, "en": "Vikings sack Paris", "es": "Los vikingos saquean París" },
+        { "y": 885, "en": "Count Odo holds the city through a long Viking siege", "es": "El conde Odón defiende la ciudad durante un largo asedio vikingo" },
+        { "y": 1190, "en": "Philip Augustus begins a wall around the growing city", "es": "Felipe Augusto empieza una muralla en torno a la ciudad en expansión" },
+        { "y": 1789, "en": "The storming of the Bastille begins the French Revolution", "es": "La toma de la Bastilla inicia la Revolución francesa" }
+      ],
+      "whs": 600,
+      "sources": [
+        "Chandler 1987",
+        "Bairoch, Batou & Chèvre 1988, La population des villes européennes",
+        "Duval 1961, Paris antique des origines au troisième siècle"
+      ]
+    },
+    {
+      "id": "lyon",
+      "name": { "en": "Lyon", "es": "Lyon" },
+      "names": [
+        { "from": -43, "to": 500, "en": "Lugdunum", "es": "Lugdunum" },
+        { "from": 500, "en": "Lyon", "es": "Lyon" }
+      ],
+      "at": [4.82,45.76],
+      "from": -43,
+      "to": null,
+      "today": "city",
+      "culture": { "en": "Romans, then Burgundians and Franks", "es": "Romanos, luego burgundios y francos" },
+      "pop": [[-43,5000], [150,50000], [300,20000], [600,5000], [1300,20000], [1550,60000], [1800,110000], [1900,460000], [2021,520000]],
+      "text": { "en": "A Roman colony on the hill above the meeting of the Rhône and Saône, capital of the Three Gauls, where their delegates met each year at the altar of Rome and Augustus. Later a great city of banking and silk.", "es": "Una colonia romana en la colina sobre la confluencia del Ródano y el Saona, capital de las Tres Galias, cuyos delegados se reunían cada año ante el altar de Roma y Augusto. Luego una gran ciudad de la banca y la seda." },
+      "sights": [
+        { "en": "Roman theatre of Fourvière", "es": "Teatro romano de Fourvière", "from": -15, "c": true },
+        { "en": "Amphitheatre of the Three Gauls", "es": "Anfiteatro de las Tres Galias", "from": 19 },
+        { "en": "Saint-Jean Cathedral", "es": "Catedral de San Juan", "from": 1480, "c": true },
+        { "en": "Basilica of Notre-Dame de Fourvière", "es": "Basílica de Nuestra Señora de Fourvière", "from": 1896 }
+      ],
+      "events": [
+        { "y": -43, "en": "Munatius Plancus founds the Roman colony on Fourvière hill", "es": "Munacio Planco funda la colonia romana en la colina de Fourvière" },
+        { "y": -12, "en": "Drusus dedicates the altar of Rome and Augustus for the Gauls", "es": "Druso consagra el altar de Roma y Augusto para los galos" },
+        { "y": -10, "en": "The future emperor Claudius is born here", "es": "Aquí nace el futuro emperador Claudio" },
+        { "y": 177, "en": "Christians are martyred in the amphitheatre", "es": "Varios cristianos son martirizados en el anfiteatro" },
+        { "y": 197, "en": "Septimius Severus defeats Albinus nearby and sacks the city", "es": "Septimio Severo vence a Albino cerca y saquea la ciudad" },
+        { "y": 1245, "en": "Pope Innocent IV holds the First Council of Lyon", "es": "El papa Inocencio IV celebra el primer concilio de Lyon" },
+        { "y": 1793, "en": "The city rises against the Convention and is crushed", "es": "La ciudad se alza contra la Convención y es aplastada" }
+      ],
+      "whs": 872,
+      "sources": [
+        "Audin 1965, Lyon, miroir de Rome dans les Gaules",
+        "Chandler 1987",
+        "Bairoch, Batou & Chèvre 1988, La population des villes européennes"
+      ]
+    },
+    {
+      "id": "nimes",
+      "name": { "en": "Nîmes", "es": "Nimes" },
+      "names": [
+        { "from": -300, "to": 500, "en": "Nemausus", "es": "Nemausus" },
+        { "from": 500, "en": "Nîmes", "es": "Nimes" }
+      ],
+      "at": [4.36,43.837],
+      "from": -300,
+      "to": null,
+      "c": true,
+      "today": "city",
+      "culture": { "en": "Volcae Arecomici (Gauls), then Romans", "es": "Volcos arecómicos (galos), luego romanos" },
+      "pop": [[-300,2000], [-28,10000], [150,25000], [400,10000], [1000,5000], [1500,10000], [1800,40000], [1900,80000], [2021,150000]],
+      "text": { "en": "A Gaulish town around a sacred spring that Augustus made a Roman colony with walls, gates and a forum temple. The Maison Carrée and the arena still stand, and the Pont du Gard carried its water.", "es": "Una ciudad gala en torno a un manantial sagrado que Augusto convirtió en colonia romana con murallas, puertas y un templo en el foro. La Maison Carrée y la arena siguen en pie, y el Pont du Gard le traía el agua." },
+      "sights": [
+        { "en": "Gate of Augustus", "es": "Puerta de Augusto", "from": -16 },
+        { "en": "Tour Magne", "es": "Torre Magna", "from": -15, "c": true },
+        { "en": "Maison Carrée", "es": "Maison Carrée", "from": 2, "c": true },
+        { "en": "Pont du Gard aqueduct", "es": "Acueducto del Pont du Gard", "from": 50, "c": true },
+        { "en": "Arena", "es": "Arena (anfiteatro)", "from": 100, "c": true }
+      ],
+      "events": [
+        { "y": -121, "c": true, "en": "Rome conquers the lands of the Volcae Arecomici", "es": "Roma conquista las tierras de los volcos arecómicos" },
+        { "y": -28, "c": true, "en": "Nemausus becomes a Roman colony", "es": "Nemausus se convierte en colonia romana" },
+        { "y": -16, "en": "Augustus gives the town new walls and gates", "es": "Augusto dota a la ciudad de nuevas murallas y puertas" },
+        { "y": 472, "c": true, "en": "The Visigoths take the city", "es": "Los visigodos toman la ciudad" },
+        { "y": 1229, "en": "Nîmes passes to the French crown", "es": "Nimes pasa a la Corona francesa" },
+        { "y": 1567, "en": "Protestants kill Catholic clergy in the 'Michelade'", "es": "Los protestantes matan a clérigos católicos en la «Michelade»" }
+      ],
+      "whs": 1569,
+      "sources": [
+        "Woolf 1998, Becoming Roman",
+        "Bedon, Chevallier & Pinon 1988, Architecture et urbanisme en Gaule romaine"
+      ]
+    },
+    {
+      "id": "arles",
+      "name": { "en": "Arles", "es": "Arlés" },
+      "names": [
+        { "from": -500, "to": 450, "en": "Arelate", "es": "Arelate" },
+        { "from": 450, "en": "Arles", "es": "Arlés" }
+      ],
+      "at": [4.627,43.677],
+      "from": -500,
+      "to": null,
+      "c": true,
+      "today": "city",
+      "culture": { "en": "Celto-Ligurians and Greeks, then Romans", "es": "Celtoligures y griegos, luego romanos" },
+      "pop": [[-500,1000], [-46,5000], [150,25000], [400,30000], [600,10000], [1000,10000], [1500,15000], [1900,30000], [2021,51000]],
+      "text": { "en": "A river port at the head of the Rhône delta that Caesar rewarded with a colony of veterans. In the last century of Roman Gaul it was the seat of the prefect of the Gauls; its arena and theatre still stand.", "es": "Un puerto fluvial en la cabecera del delta del Ródano que César premió con una colonia de veteranos. En el último siglo de la Galia romana fue sede del prefecto de las Galias; su arena y su teatro siguen en pie." },
+      "sights": [
+        { "en": "Roman theatre", "es": "Teatro romano", "from": -12, "c": true },
+        { "en": "Amphitheatre", "es": "Anfiteatro", "from": 90, "c": true },
+        { "en": "Baths of Constantine", "es": "Termas de Constantino", "from": 320, "c": true },
+        { "en": "Church of St Trophime", "es": "Iglesia de San Trófimo", "from": 1180, "c": true }
+      ],
+      "events": [
+        { "y": -49, "en": "Arelate builds ships for Caesar's siege of Massalia", "es": "Arelate construye barcos para el asedio de Masalia por César" },
+        { "y": -46, "en": "Caesar founds a colony of veterans of the Sixth Legion", "es": "César funda una colonia de veteranos de la Sexta Legión" },
+        { "y": 314, "en": "Constantine calls the Council of Arles", "es": "Constantino convoca el concilio de Arlés" },
+        { "y": 407, "c": true, "en": "The prefecture of the Gauls moves here from Trier", "es": "La prefectura de las Galias se traslada aquí desde Tréveris" },
+        { "y": 536, "c": true, "en": "The Franks take Arles", "es": "Los francos toman Arlés" },
+        { "y": 1888, "en": "Van Gogh comes to paint in Arles", "es": "Van Gogh llega a pintar a Arlés" }
+      ],
+      "whs": 164,
+      "sources": [
+        "Rivet 1988, Gallia Narbonensis",
+        "Heijmans 2004, Arles durant l'Antiquité tardive"
+      ]
+    },
+    {
+      "id": "trier",
+      "name": { "en": "Trier", "es": "Tréveris" },
+      "names": [
+        { "from": -16, "to": 400, "en": "Augusta Treverorum", "es": "Augusta Treverorum" },
+        { "from": 400, "en": "Trier", "es": "Tréveris" }
+      ],
+      "at": [6.641,49.756],
+      "from": -16,
+      "to": null,
+      "c": true,
+      "today": "city",
+      "culture": { "en": "Treveri and Romans, then Franks", "es": "Tréveros y romanos, luego francos" },
+      "pop": [[-16,2000], [150,20000], [300,70000], [400,30000], [480,5000], [1000,5000], [1500,10000], [1900,45000], [2021,110000]],
+      "text": { "en": "Founded by Augustus at a crossing of the Moselle, Augusta Treverorum became an imperial capital in the 4th century, the 'Rome of the north', with its black gate, imperial baths and Constantine's throne hall.", "es": "Fundada por Augusto junto a un paso del Mosela, Augusta Treverorum fue capital imperial en el siglo IV, la «Roma del norte», con su puerta negra, sus termas imperiales y el aula del trono de Constantino." },
+      "sights": [
+        { "en": "Amphitheatre", "es": "Anfiteatro", "from": 100, "c": true },
+        { "en": "Roman bridge", "es": "Puente romano", "from": 144, "c": true },
+        { "en": "Porta Nigra", "es": "Porta Nigra", "from": 170, "c": true },
+        { "en": "Imperial Baths", "es": "Termas imperiales", "from": 300, "c": true },
+        { "en": "Basilica of Constantine (Aula Palatina)", "es": "Basílica de Constantino (Aula Palatina)", "from": 310, "c": true },
+        { "en": "Cathedral", "es": "Catedral", "from": 340, "c": true }
+      ],
+      "events": [
+        { "y": -16, "c": true, "en": "Augustus founds a Roman town at a crossing of the Moselle", "es": "Augusto funda una ciudad romana junto a un paso del Mosela" },
+        { "y": 275, "c": true, "en": "Franks and Alemanni raid the city", "es": "Francos y alamanes saquean la ciudad" },
+        { "y": 293, "en": "Trier becomes the capital of the western Caesar, Constantius Chlorus", "es": "Tréveris se convierte en la capital del césar de Occidente, Constancio Cloro" },
+        { "y": 306, "en": "Constantine the Great begins to rule from here", "es": "Constantino el Grande empieza a gobernar desde aquí" },
+        { "y": 407, "c": true, "en": "The prefecture of the Gauls moves to Arles", "es": "La prefectura de las Galias se traslada a Arlés" },
+        { "y": 480, "c": true, "en": "The Franks take the city", "es": "Los francos toman la ciudad" },
+        { "y": 882, "en": "Vikings sack Trier", "es": "Los vikingos saquean Tréveris" },
+        { "y": 1818, "en": "Karl Marx is born here", "es": "Aquí nace Karl Marx" }
+      ],
+      "whs": 367,
+      "sources": [
+        "Wightman 1970, Roman Trier and the Treveri",
+        "Chandler 1987"
+      ]
+    },
+    {
+      "id": "cologne",
+      "name": { "en": "Cologne", "es": "Colonia" },
+      "names": [
+        { "from": -38, "to": 50, "en": "Oppidum Ubiorum", "es": "Oppidum Ubiorum" },
+        { "from": 50, "to": 500, "en": "Colonia Agrippina", "es": "Colonia Agrippina" },
+        { "from": 500, "en": "Cologne", "es": "Colonia" }
+      ],
+      "at": [6.959,50.938],
+      "from": -38,
+      "to": null,
+      "c": true,
+      "today": "city",
+      "culture": { "en": "Ubii and Romans, then Franks and Germans", "es": "Ubios y romanos, luego francos y alemanes" },
+      "pop": [[-38,2000], [150,20000], [300,15000], [600,5000], [1000,20000], [1200,40000], [1300,50000], [1500,45000], [1800,45000], [1900,370000], [2021,1080000]],
+      "text": { "en": "The capital of Roman Lower Germany on the Rhine, named after Agrippina, born here. In the Middle Ages it was the largest city in Germany, rich in relics and trade, and began its huge Gothic cathedral.", "es": "La capital de la Germania Inferior romana junto al Rin, llamada así por Agripina, que nació aquí. En la Edad Media fue la mayor ciudad de Alemania, rica en reliquias y comercio, y empezó su enorme catedral gótica." },
+      "sights": [
+        { "en": "Praetorium (governor's palace)", "es": "Pretorio (palacio del gobernador)", "from": 50, "c": true },
+        { "en": "Dionysus mosaic", "es": "Mosaico de Dioniso", "from": 220, "c": true },
+        { "en": "St Gereon's Basilica", "es": "Basílica de San Gereón", "from": 380, "c": true },
+        { "en": "Cologne Cathedral (choir; finished 1880)", "es": "Catedral de Colonia (coro; terminada en 1880)", "from": 1322 }
+      ],
+      "events": [
+        { "y": -38, "c": true, "en": "Agrippa settles the Ubii on the left bank of the Rhine", "es": "Agripa asienta a los ubios en la orilla izquierda del Rin" },
+        { "y": 50, "en": "The town becomes a Roman colony named after Agrippina", "es": "La ciudad se convierte en colonia romana con el nombre de Agripina" },
+        { "y": 260, "en": "Postumus makes it the capital of the breakaway Gallic Empire", "es": "Póstumo la hace capital del Imperio galo separado de Roma" },
+        { "y": 355, "en": "The Franks sack Cologne", "es": "Los francos saquean Colonia" },
+        { "y": 1248, "en": "Work begins on the Gothic cathedral", "es": "Comienzan las obras de la catedral gótica" },
+        { "y": 1475, "en": "Cologne becomes a Free Imperial City", "es": "Colonia se convierte en ciudad imperial libre" },
+        { "y": 1942, "en": "The first thousand-bomber raid hits the city", "es": "El primer bombardeo con mil aviones golpea la ciudad" }
+      ],
+      "whs": 292,
+      "sources": [
+        "Eck 2004, Köln in römischer Zeit",
+        "Chandler 1987",
+        "Bairoch, Batou & Chèvre 1988, La population des villes européennes"
+      ]
+    },
+    {
+      "id": "london",
+      "name": { "en": "London", "es": "Londres" },
+      "names": [
+        { "from": 47, "to": 450, "en": "Londinium", "es": "Londinium" },
+        { "from": 600, "to": 886, "en": "Lundenwic", "es": "Lundenwic" },
+        { "from": 886, "en": "London", "es": "Londres" }
+      ],
+      "at": [-0.088,51.513],
+      "from": 47,
+      "to": null,
+      "c": true,
+      "today": "city",
+      "culture": { "en": "Romans, then Anglo-Saxons and English", "es": "Romanos, luego anglosajones e ingleses" },
+      "pop": [[47,1000], [60,10000], [150,30000], [300,15000], [450,500], [700,5000], [1100,15000], [1300,80000], [1500,50000], [1700,575000], [1900,6500000], [2021,8800000]],
+      "text": { "en": "Founded by the Romans at a bridge over the Thames, Londinium became the largest town of Britain. Emptied after Rome left, it revived as the Saxon port of Lundenwic and grew into the capital of England.", "es": "Fundada por los romanos junto a un puente sobre el Támesis, Londinium fue la mayor ciudad de Britania. Vaciada tras la marcha de Roma, revivió como el puerto sajón de Lundenwic y creció hasta ser la capital de Inglaterra." },
+      "sights": [
+        { "en": "Roman forum and basilica", "es": "Foro y basílica romanos", "from": 120, "to": 300, "c": true },
+        { "en": "London Wall", "es": "Muralla de Londres", "from": 200, "c": true },
+        { "en": "White Tower (Tower of London)", "es": "Torre Blanca (Torre de Londres)", "from": 1100, "c": true },
+        { "en": "Westminster Abbey", "es": "Abadía de Westminster", "from": 1269 },
+        { "en": "Old St Paul's Cathedral", "es": "Antigua catedral de San Pablo", "from": 1314, "to": 1666, "c": true },
+        { "en": "St Paul's Cathedral", "es": "Catedral de San Pablo", "from": 1710 }
+      ],
+      "events": [
+        { "y": 47, "c": true, "en": "The Romans found Londinium at a bridge over the Thames", "es": "Los romanos fundan Londinium junto a un puente sobre el Támesis" },
+        { "y": 60, "c": true, "en": "Boudica's rebels burn the town", "es": "Los rebeldes de Boudica incendian la ciudad" },
+        { "y": 410, "c": true, "en": "Roman rule in Britain ends and the town empties", "es": "Termina el dominio romano en Britania y la ciudad se vacía" },
+        { "y": 886, "en": "Alfred the Great resettles the old Roman walled city", "es": "Alfredo el Grande vuelve a poblar la antigua ciudad romana amurallada" },
+        { "y": 1066, "en": "William the Conqueror is crowned at Westminster", "es": "Guillermo el Conquistador es coronado en Westminster" },
+        { "y": 1348, "en": "The Black Death kills a large part of the people", "es": "La peste negra mata a gran parte de la población" },
+        { "y": 1666, "en": "The Great Fire destroys most of the City", "es": "El gran incendio destruye la mayor parte de la City" },
+        { "y": 1940, "en": "German bombing in the Blitz", "es": "Bombardeos alemanes durante el Blitz" }
+      ],
+      "whs": 488,
+      "sources": [
+        "Perring 2022, London in the Roman World",
+        "Chandler 1987",
+        "Bairoch, Batou & Chèvre 1988, La population des villes européennes"
+      ]
+    },
+    {
+      "id": "york",
+      "name": { "en": "York", "es": "York" },
+      "names": [
+        { "from": 71, "to": 410, "en": "Eboracum", "es": "Eboracum" },
+        { "from": 600, "to": 866, "en": "Eoforwic", "es": "Eoforwic" },
+        { "from": 866, "to": 1066, "en": "Jorvik", "es": "Jorvik" },
+        { "from": 1066, "en": "York", "es": "York" }
+      ],
+      "at": [-1.082,53.962],
+      "from": 71,
+      "to": null,
+      "today": "city",
+      "culture": { "en": "Romans, Anglo-Saxons, Vikings and English", "es": "Romanos, anglosajones, vikingos e ingleses" },
+      "pop": [[71,5000], [200,10000], [400,3000], [600,1000], [950,10000], [1086,8000], [1377,12000], [1500,8000], [1800,17000], [1900,78000], [2021,150000]],
+      "text": { "en": "A Roman legionary fortress that became the capital of northern Britain, where Constantine was proclaimed emperor. Later the Viking kingdom of Jorvik had its capital here, and York was England's second city.", "es": "Una fortaleza legionaria romana que llegó a ser la capital del norte de Britania, donde Constantino fue proclamado emperador. Después el reino vikingo de Jorvik tuvo aquí su capital, y York fue la segunda ciudad de Inglaterra." },
+      "sights": [
+        { "en": "Multangular Tower", "es": "Torre Multangular", "from": 300, "c": true },
+        { "en": "Clifford's Tower", "es": "Torre de Clifford", "from": 1250, "c": true },
+        { "en": "York Minster", "es": "Catedral de York", "from": 1472 }
+      ],
+      "events": [
+        { "y": 71, "en": "The Ninth Legion builds a fortress at Eboracum", "es": "La Novena Legión construye una fortaleza en Eboracum" },
+        { "y": 211, "en": "Emperor Septimius Severus dies at Eboracum", "es": "El emperador Septimio Severo muere en Eboracum" },
+        { "y": 306, "en": "Constantine is proclaimed emperor here", "es": "Constantino es proclamado emperador aquí" },
+        { "y": 627, "en": "King Edwin of Northumbria is baptised in a wooden church on the site of the Minster", "es": "El rey Edwin de Northumbria se bautiza en una iglesia de madera donde está la catedral" },
+        { "y": 866, "en": "The Viking Great Army takes York, which becomes Jorvik", "es": "El Gran Ejército vikingo toma York, que pasa a ser Jorvik" },
+        { "y": 954, "en": "Eric Bloodaxe, the last Viking king of York, is driven out", "es": "Erik Hacha Sangrienta, el último rey vikingo de York, es expulsado" },
+        { "y": 1069, "en": "William the Conqueror lays waste the north after a revolt", "es": "Guillermo el Conquistador arrasa el norte tras una revuelta" },
+        { "y": 1190, "en": "The Jews of York are massacred at the castle", "es": "Los judíos de York son masacrados en el castillo" }
+      ],
+      "sources": [
+        "Ottaway 2004, Roman York",
+        "Hall 1994, Viking Age York",
+        "Bairoch, Batou & Chèvre 1988, La population des villes européennes"
+      ]
+    },
+    {
+      "id": "bibracte",
+      "name": { "en": "Bibracte", "es": "Bibracte" },
+      "at": [4.037,46.923],
+      "from": -150,
+      "to": 10,
+      "c": true,
+      "today": "ruins",
+      "todayName": { "en": "Mont Beuvray", "es": "Monte Beuvray" },
+      "culture": { "en": "Aedui (Gauls)", "es": "Eduos (galos)" },
+      "pop": [[-150,2000], [-60,10000], [10,1000]],
+      "text": { "en": "The hilltop capital of the Aedui, one of the largest Gaulish oppida, where Vercingetorix was chosen to lead the revolt against Caesar. Under Augustus its people moved down to the new Roman town of Autun.", "es": "La capital de los eduos en lo alto de un monte, uno de los mayores oppida galos, donde Vercingétorix fue elegido para dirigir la revuelta contra César. Con Augusto sus habitantes bajaron a la nueva ciudad romana de Autun." },
+      "sights": [
+        { "en": "Murus gallicus ramparts", "es": "Murallas de tipo murus gallicus", "from": -120, "c": true },
+        { "en": "Roman-style house (PC1)", "es": "Casa de estilo romano (PC1)", "from": -30, "c": true }
+      ],
+      "events": [
+        { "y": -58, "en": "Caesar defeats the Helvetii near Bibracte", "es": "César vence a los helvecios cerca de Bibracte" },
+        { "y": -52, "en": "A council of the Gauls here chooses Vercingetorix as their leader", "es": "Un consejo de los galos elige aquí a Vercingétorix como jefe" },
+        { "y": -52, "en": "After Alesia, Caesar winters here and may have written his Gallic War", "es": "Tras Alesia, César inverna aquí y quizá escribe su Guerra de las Galias" },
+        { "y": 10, "c": true, "en": "People move to the new Roman town of Augustodunum (Autun)", "es": "La población se traslada a la nueva ciudad romana de Augustodunum (Autun)" }
+      ],
+      "area": { "ha": 200, "y": -52, "c": true },
+      "sources": [
+        "Caesar, De Bello Gallico",
+        "Fichtl 2005, La ville celtique: les oppida de 150 av. J.-C. à 15 ap. J.-C."
+      ]
+    },
+    {
+      "id": "alesia",
+      "name": { "en": "Alesia", "es": "Alesia" },
+      "at": [4.5,47.537],
+      "from": -200,
+      "to": null,
+      "c": true,
+      "today": "village",
+      "todayName": { "en": "Alise-Sainte-Reine", "es": "Alise-Sainte-Reine" },
+      "culture": { "en": "Mandubii (Gauls), then Gallo-Romans", "es": "Mandubios (galos), luego galorromanos" },
+      "pop": [[-200,1000], [-52,3000], [150,5000], [400,1000], [2021,600]],
+      "text": { "en": "The hill town of the Mandubii where Caesar besieged Vercingetorix in 52 BC behind double lines of walls and beat off a huge Gaulish relief army; the surrender ended the conquest of Gaul. A Gallo-Roman town grew on the hill.", "es": "El poblado de los mandubios donde César sitió a Vercingétorix en 52 a. C. tras una doble línea de muros y rechazó a un enorme ejército galo de socorro; la rendición acabó la conquista de la Galia. Después surgió allí una ciudad galorromana." },
+      "sights": [
+        { "en": "Gallo-Roman forum", "es": "Foro galorromano", "from": 50, "c": true },
+        { "en": "Gallo-Roman theatre", "es": "Teatro galorromano", "from": 100, "c": true },
+        { "en": "Statue of Vercingetorix", "es": "Estatua de Vercingétorix", "from": 1865 }
+      ],
+      "events": [
+        { "y": -52, "en": "Caesar besieges Vercingetorix here; the Gauls surrender", "es": "César sitia aquí a Vercingétorix; los galos se rinden" },
+        { "y": 50, "c": true, "en": "A Gallo-Roman town grows on the plateau", "es": "Una ciudad galorromana crece en la meseta" },
+        { "y": 1861, "en": "Napoleon III has the site and the siege works dug", "es": "Napoleón III manda excavar el lugar y las obras del asedio" },
+        { "y": 1865, "en": "A giant statue of Vercingetorix is put up", "es": "Se erige una estatua gigante de Vercingétorix" }
+      ],
+      "sources": [
+        "Caesar, De Bello Gallico VII",
+        "Reddé & von Schnurbein 2001, Alésia: fouilles et recherches franco-allemandes"
+      ]
+    },
+    {
+      "id": "manching",
+      "name": { "en": "Manching", "es": "Manching" },
+      "at": [11.497,48.718],
+      "from": -300,
+      "to": -50,
+      "c": true,
+      "today": "ruins",
+      "culture": { "en": "Vindelici (Celts)", "es": "Vindélicos (celtas)" },
+      "pop": [[-300,500], [-120,7000], [-50,2000]],
+      "text": { "en": "One of the largest Celtic towns north of the Alps, by the Danube in Bavaria, with a 7 km wall around 380 ha. Its craftsmen worked iron, glass and bronze and struck coins; the town was abandoned about 50 BC.", "es": "Una de las mayores ciudades celtas al norte de los Alpes, junto al Danubio en Baviera, con una muralla de 7 km en torno a 380 ha. Sus artesanos trabajaban hierro, vidrio y bronce y acuñaban monedas; quedó abandonada hacia 50 a. C." },
+      "sights": [
+        { "en": "Murus gallicus wall", "es": "Muralla de tipo murus gallicus", "from": -130, "c": true }
+      ],
+      "events": [
+        { "y": -300, "c": true, "en": "A Celtic settlement grows at a ford near the Danube", "es": "Un asentamiento celta crece junto a un vado cerca del Danubio" },
+        { "y": -130, "c": true, "en": "A 7 km wall is built around the town", "es": "Se construye una muralla de 7 km alrededor de la ciudad" },
+        { "y": -50, "c": true, "en": "The town is abandoned, for reasons still debated", "es": "La ciudad es abandonada, por razones aún discutidas" },
+        { "y": 1999, "en": "A hoard of 483 gold coins is found", "es": "Se halla un tesoro de 483 monedas de oro" },
+        { "y": 2022, "en": "Thieves steal the gold hoard from the town's museum", "es": "Unos ladrones roban el tesoro de oro del museo local" }
+      ],
+      "area": { "ha": 380, "y": -100 },
+      "sources": [
+        "Sievers 2003, Manching: Die Keltenstadt",
+        "Fichtl 2005, La ville celtique: les oppida de 150 av. J.-C. à 15 ap. J.-C."
+      ]
+    },
+    {
+      "id": "aachen",
+      "name": { "en": "Aachen", "es": "Aquisgrán" },
+      "at": [6.084,50.775],
+      "from": 790,
+      "to": null,
+      "c": true,
+      "today": "city",
+      "culture": { "en": "Franks (Carolingians), then Germans", "es": "Francos (carolingios), luego alemanes" },
+      "pop": [[790,2000], [1300,15000], [1500,15000], [1800,25000], [1900,135000], [2021,250000]],
+      "text": { "en": "Charlemagne's favourite residence, by old Roman hot springs, where he built a palace and the domed Palatine Chapel. German kings were crowned in its cathedral for six centuries.", "es": "La residencia preferida de Carlomagno, junto a antiguas termas romanas, donde construyó un palacio y la capilla Palatina con su cúpula. Los reyes alemanes se coronaron en su catedral durante seis siglos." },
+      "sights": [
+        { "en": "Palatine Chapel (Aachen Cathedral)", "es": "Capilla Palatina (catedral de Aquisgrán)", "from": 805, "c": true },
+        { "en": "Town hall (on Charlemagne's palace hall)", "es": "Ayuntamiento (sobre el salón del palacio)", "from": 1349, "c": true },
+        { "en": "Gothic choir (the 'glass house')", "es": "Coro gótico (la «casa de cristal»)", "from": 1414 }
+      ],
+      "events": [
+        { "y": 794, "c": true, "en": "Charlemagne makes Aachen his main residence", "es": "Carlomagno hace de Aquisgrán su residencia principal" },
+        { "y": 814, "en": "Charlemagne dies and is buried here", "es": "Carlomagno muere y es enterrado aquí" },
+        { "y": 936, "en": "Otto I is crowned king here, the first of some 30 kings crowned in Aachen", "es": "Otón I es coronado rey aquí, el primero de unos 30 reyes coronados en Aquisgrán" },
+        { "y": 1531, "en": "The last coronation of a German king is held here", "es": "Se celebra aquí la última coronación de un rey alemán" }
+      ],
+      "whs": 3,
+      "sources": [
+        "McKitterick 2008, Charlemagne: The Formation of a European Identity",
+        "Bairoch, Batou & Chèvre 1988, La population des villes européennes"
+      ]
+    },
+    {
+      "id": "aquincum",
+      "name": { "en": "Aquincum (Budapest)", "es": "Aquincum (Budapest)" },
+      "names": [
+        { "from": 89, "to": 430, "en": "Aquincum", "es": "Aquincum" },
+        { "from": 1000, "to": 1873, "en": "Óbuda (Old Buda)", "es": "Óbuda (Buda la Vieja)" },
+        { "from": 1873, "en": "Budapest", "es": "Budapest" }
+      ],
+      "at": [19.042,47.542],
+      "from": 89,
+      "to": null,
+      "c": true,
+      "today": "city",
+      "todayName": { "en": "Óbuda, Budapest", "es": "Óbuda, Budapest" },
+      "culture": { "en": "Romans, then Huns, Magyars and Hungarians", "es": "Romanos, luego hunos, magiares y húngaros" },
+      "pop": [[89,5000], [200,30000], [400,5000], [450,500], [1000,2000], [1500,20000], [1800,50000], [1900,730000], [1980,2060000], [2022,1700000]],
+      "text": { "en": "A Roman legionary fortress and town on the Danube frontier, capital of Lower Pannonia, with two amphitheatres. Its site, Óbuda, is now the northern part of Budapest, formed when Buda, Óbuda and Pest united in 1873.", "es": "Una fortaleza legionaria y ciudad romana en la frontera del Danubio, capital de la Panonia Inferior, con dos anfiteatros. Su emplazamiento, Óbuda, es hoy la parte norte de Budapest, formada al unirse Buda, Óbuda y Pest en 1873." },
+      "sights": [
+        { "en": "Military amphitheatre", "es": "Anfiteatro militar", "from": 145, "c": true },
+        { "en": "Civil town amphitheatre", "es": "Anfiteatro de la ciudad civil", "from": 160, "c": true },
+        { "en": "Hercules Villa (mosaics)", "es": "Villa de Hércules (mosaicos)", "from": 200, "c": true },
+        { "en": "Buda Castle", "es": "Castillo de Buda", "from": 1265, "c": true },
+        { "en": "Hungarian Parliament", "es": "Parlamento húngaro", "from": 1904 }
+      ],
+      "events": [
+        { "y": 89, "c": true, "en": "Legion II Adiutrix builds a fortress on the Danube", "es": "La Legión II Adiutrix construye una fortaleza junto al Danubio" },
+        { "y": 106, "c": true, "en": "Aquincum becomes the capital of Lower Pannonia", "es": "Aquincum se convierte en capital de la Panonia Inferior" },
+        { "y": 194, "en": "The civil town becomes a Roman colony", "es": "La ciudad civil se convierte en colonia romana" },
+        { "y": 430, "c": true, "en": "The Huns take Pannonia and the town empties", "es": "Los hunos toman Panonia y la ciudad se vacía" },
+        { "y": 1241, "en": "The Mongols destroy Buda and Pest", "es": "Los mongoles destruyen Buda y Pest" },
+        { "y": 1541, "en": "The Ottomans take Buda", "es": "Los otomanos toman Buda" },
+        { "y": 1686, "en": "Habsburg-led armies retake Buda", "es": "Los ejércitos de los Habsburgo recuperan Buda" },
+        { "y": 1873, "en": "Buda, Óbuda and Pest unite as Budapest", "es": "Buda, Óbuda y Pest se unen como Budapest" }
+      ],
+      "sources": [
+        "Mócsy 1974, Pannonia and Upper Moesia",
+        "Chandler 1987"
+      ]
+    },
+    {
+      "id": "sirmium",
+      "name": { "en": "Sirmium", "es": "Sirmio" },
+      "at": [19.61,44.968],
+      "from": 1,
+      "to": null,
+      "c": true,
+      "today": "city",
+      "todayName": { "en": "Sremska Mitrovica", "es": "Sremska Mitrovica" },
+      "culture": { "en": "Romans, later Serbs", "es": "Romanos, más tarde serbios" },
+      "pop": [[1,2000], [300,50000], [441,10000], [582,3000], [700,500], [1500,3000], [1900,12000], [2022,37000]],
+      "text": { "en": "A Roman city on the Sava that bred soldier-emperors and became one of the four capitals of the Tetrarchy, with an imperial palace and hippodrome. The Avars took it in 582 after a long siege.", "es": "Una ciudad romana junto al Sava, cuna de emperadores soldados y una de las cuatro capitales de la Tetrarquía, con palacio imperial e hipódromo. Los ávaros la tomaron en 582 tras un largo asedio." },
+      "sights": [
+        { "en": "Imperial palace", "es": "Palacio imperial", "from": 300, "c": true },
+        { "en": "Hippodrome", "es": "Hipódromo", "from": 300, "c": true }
+      ],
+      "events": [
+        { "y": 232, "c": true, "en": "The future emperor Probus is born here", "es": "Aquí nace el futuro emperador Probo" },
+        { "y": 282, "en": "Probus is killed by his own troops near the city", "es": "Probo es asesinado por sus propias tropas cerca de la ciudad" },
+        { "y": 294, "c": true, "en": "Sirmium becomes one of the four capitals of the Tetrarchy", "es": "Sirmio se convierte en una de las cuatro capitales de la Tetrarquía" },
+        { "y": 441, "en": "The Huns take Sirmium", "es": "Los hunos toman Sirmio" },
+        { "y": 582, "en": "The Avars take the city after a long siege", "es": "Los ávaros toman la ciudad tras un largo asedio" }
+      ],
+      "sources": [
+        "Mócsy 1974, Pannonia and Upper Moesia",
+        "Popović (ed.) 1971, Sirmium I"
+      ]
+    },
+    {
+      "id": "birka",
+      "name": { "en": "Birka", "es": "Birka" },
+      "at": [17.543,59.335],
+      "from": 750,
+      "to": 975,
+      "c": true,
+      "today": "ruins",
+      "culture": { "en": "Svear (Vikings)", "es": "Suiones (vikingos)" },
+      "pop": [[750,300], [900,1000], [975,300]],
+      "text": { "en": "A Viking Age trading town on an island in Lake Mälaren, where furs from the north were traded for silver from the Islamic world. The missionary Ansgar preached here; the town was abandoned around 975.", "es": "Una ciudad comercial de la época vikinga en una isla del lago Mälaren, donde se cambiaban pieles del norte por plata del mundo islámico. El misionero Ansgar predicó aquí; la ciudad quedó abandonada hacia 975." },
+      "sights": [
+        { "en": "Hillfort (Borg)", "es": "Fortaleza de la colina (Borg)", "from": 850, "c": true },
+        { "en": "Town rampart", "es": "Muralla de tierra de la ciudad", "from": 900, "c": true }
+      ],
+      "events": [
+        { "y": 750, "c": true, "en": "A trading town grows on the island of Björkö", "es": "Una ciudad comercial crece en la isla de Björkö" },
+        { "y": 830, "c": true, "en": "The missionary Ansgar preaches here", "es": "El misionero Ansgar predica aquí" },
+        { "y": 975, "c": true, "en": "The town is abandoned", "es": "La ciudad es abandonada" },
+        { "y": 1871, "en": "Hjalmar Stolpe begins excavating the town and its graves", "es": "Hjalmar Stolpe empieza a excavar la ciudad y sus tumbas" }
+      ],
+      "whs": 555,
+      "sources": [
+        "Clarke & Ambrosiani 1991, Towns in the Viking Age",
+        "Rimbert, Vita Anskarii"
+      ]
+    },
+    {
+      "id": "hedeby",
+      "name": { "en": "Hedeby", "es": "Hedeby" },
+      "at": [9.566,54.491],
+      "from": 770,
+      "to": 1066,
+      "c": true,
+      "today": "ruins",
+      "todayName": { "en": "Haithabu, near Schleswig", "es": "Haithabu, cerca de Schleswig" },
+      "culture": { "en": "Danes (Vikings)", "es": "Daneses (vikingos)" },
+      "pop": [[770,300], [950,1500], [1050,1000], [1066,500]],
+      "text": { "en": "The greatest Viking Age town of the Danes, at the narrow neck of Jutland where goods were carried between the North Sea and the Baltic, behind a semicircular rampart and the Danevirke wall.", "es": "La mayor ciudad danesa de la época vikinga, en el estrecho cuello de Jutlandia por donde se llevaban mercancías entre el mar del Norte y el Báltico, tras una muralla semicircular y el muro del Danevirke." },
+      "sights": [
+        { "en": "Danevirke earthworks", "es": "Murallas del Danevirke", "from": 737, "c": true },
+        { "en": "Semicircular rampart", "es": "Muralla semicircular", "from": 950, "c": true }
+      ],
+      "events": [
+        { "y": 808, "en": "King Godfred moves merchants from Reric to Hedeby", "es": "El rey Godofredo traslada a los mercaderes de Reric a Hedeby" },
+        { "y": 850, "c": true, "en": "Ansgar builds a church here", "es": "Ansgar construye aquí una iglesia" },
+        { "y": 965, "c": true, "en": "The traveller Ibrahim ibn Yaqub visits and describes the town", "es": "El viajero Ibrahim ibn Yaqub visita y describe la ciudad" },
+        { "y": 1050, "en": "Harald Hardrada of Norway burns Hedeby", "es": "Harald Hardrada de Noruega incendia Hedeby" },
+        { "y": 1066, "en": "West Slavs sack the town; its people move to Schleswig", "es": "Los eslavos occidentales saquean la ciudad; sus habitantes se van a Schleswig" }
+      ],
+      "area": { "ha": 24, "y": 950 },
+      "whs": 1553,
+      "sources": [
+        "Jankuhn 1986, Haithabu: Ein Handelsplatz der Wikingerzeit",
+        "Clarke & Ambrosiani 1991, Towns in the Viking Age"
+      ]
+    },
+    {
+      "id": "novgorod",
+      "name": { "en": "Novgorod", "es": "Nóvgorod" },
+      "names": [
+        { "from": 930, "to": 1999, "en": "Novgorod", "es": "Nóvgorod" },
+        { "from": 1999, "en": "Veliky Novgorod", "es": "Veliki Nóvgorod" }
+      ],
+      "at": [31.276,58.522],
+      "from": 930,
+      "to": null,
+      "c": true,
+      "today": "city",
+      "culture": { "en": "Eastern Slavs and Norse (Rus')", "es": "Eslavos orientales y nórdicos (rus)" },
+      "pop": [[930,2000], [1100,15000], [1200,30000], [1400,40000], [1478,30000], [1570,5000], [1800,7000], [1900,25000], [2021,225000]],
+      "text": { "en": "A merchant republic on the Volkhov that ruled the forests of northern Russia and traded furs with the Hanseatic League. Its waterlogged soil has kept wooden streets and over a thousand letters written on birch bark.", "es": "Una república mercantil junto al Vóljov que dominaba los bosques del norte de Rusia y comerciaba pieles con la Liga Hanseática. Su suelo empapado ha conservado calles de madera y más de mil cartas escritas en corteza de abedul." },
+      "sights": [
+        { "en": "St Sophia Cathedral", "es": "Catedral de Santa Sofía", "from": 1050 },
+        { "en": "Church of the Saviour on Ilyina Street", "es": "Iglesia del Salvador de la calle Ilyiná", "from": 1374 },
+        { "en": "Kremlin walls", "es": "Murallas del kremlin", "from": 1490, "c": true },
+        { "en": "Millennium of Russia monument", "es": "Monumento al Milenio de Rusia", "from": 1862 }
+      ],
+      "events": [
+        { "y": 862, "c": true, "en": "By the chronicle, the Viking Rurik is invited to rule here", "es": "Según la crónica, el vikingo Rurik es invitado a gobernar aquí" },
+        { "y": 1136, "en": "Novgorod becomes a republic that chooses its own princes", "es": "Nóvgorod se convierte en una república que elige a sus príncipes" },
+        { "y": 1240, "en": "Prince Alexander Nevsky defeats the Swedes on the Neva", "es": "El príncipe Alejandro Nevski vence a los suecos en el Nevá" },
+        { "y": 1478, "en": "Ivan III of Moscow ends the republic", "es": "Iván III de Moscú pone fin a la república" },
+        { "y": 1570, "en": "Ivan the Terrible's men massacre thousands of townspeople", "es": "Los hombres de Iván el Terrible masacran a miles de habitantes" },
+        { "y": 1951, "en": "Archaeologists find the first birch-bark letter", "es": "Los arqueólogos hallan la primera carta en corteza de abedul" }
+      ],
+      "whs": 604,
+      "sources": [
+        "Brisbane (ed.) 1992, The Archaeology of Novgorod, Russia",
+        "Chandler 1987"
+      ]
+    },
+    {
+      "id": "kyiv",
+      "name": { "en": "Kyiv", "es": "Kiev" },
+      "at": [30.515,50.453],
+      "from": 850,
+      "to": null,
+      "c": true,
+      "today": "city",
+      "culture": { "en": "Eastern Slavs and Norse (Rus'), then Ukrainians", "es": "Eslavos orientales y nórdicos (rus), luego ucranianos" },
+      "pop": [[850,2000], [1000,30000], [1200,50000], [1240,50000], [1241,2000], [1500,5000], [1800,25000], [1900,250000], [1990,2600000], [2021,2950000]],
+      "text": { "en": "The 'mother of Rus' cities' on the Dnieper, capital of Kievan Rus', where Prince Volodymyr adopted Christianity from Byzantium. With its golden-domed churches it rivalled Constantinople until the Mongols destroyed it in 1240.", "es": "La «madre de las ciudades de la Rus», junto al Dniéper, capital de la Rus de Kiev, donde el príncipe Volodímir adoptó el cristianismo de Bizancio. Con sus iglesias de cúpulas doradas rivalizó con Constantinopla hasta que los mongoles la destruyeron en 1240." },
+      "sights": [
+        { "en": "Church of the Tithes", "es": "Iglesia de los Diezmos", "from": 996, "to": 1240 },
+        { "en": "St Sophia Cathedral", "es": "Catedral de Santa Sofía", "from": 1037, "c": true },
+        { "en": "Golden Gate", "es": "Puerta Dorada", "from": 1037, "c": true },
+        { "en": "Dormition Cathedral of the Pechersk Lavra", "es": "Catedral de la Dormición de la Lavra de Pechersk", "from": 1078 }
+      ],
+      "events": [
+        { "y": 882, "c": true, "en": "Oleg of Novgorod takes Kyiv and makes it the capital of the Rus'", "es": "Oleg de Nóvgorod toma Kiev y la hace capital de la Rus" },
+        { "y": 988, "c": true, "en": "Prince Volodymyr has the people baptised in the Dnieper", "es": "El príncipe Volodímir hace bautizar a su pueblo en el Dniéper" },
+        { "y": 1037, "c": true, "en": "Yaroslav the Wise builds St Sophia and the Golden Gate", "es": "Yaroslav el Sabio construye Santa Sofía y la Puerta Dorada" },
+        { "y": 1169, "en": "Prince Andrei Bogolyubsky's army sacks Kyiv", "es": "El ejército del príncipe Andréi Bogoliubski saquea Kiev" },
+        { "y": 1240, "en": "The Mongols of Batu Khan destroy the city", "es": "Los mongoles de Batu Kan destruyen la ciudad" },
+        { "y": 1991, "en": "Kyiv becomes the capital of independent Ukraine", "es": "Kiev se convierte en la capital de la Ucrania independiente" }
+      ],
+      "whs": 527,
+      "sources": [
+        "Franklin & Shepard 1996, The Emergence of Rus 750–1200",
+        "Chandler 1987"
+      ]
+    },
+    {
+      "id": "talianki",
+      "name": { "en": "Talianki", "es": "Talianki" },
+      "at": [30.53,48.808],
+      "from": -3900,
+      "to": -3650,
+      "c": true,
+      "today": "ruins",
+      "todayName": { "en": "Talianky, Ukraine", "es": "Talianky, Ucrania" },
+      "culture": { "en": "Cucuteni–Trypillia culture", "es": "Cultura de Cucuteni-Trypillia" },
+      "pop": [[-3900,5000], [-3800,15000], [-3650,3000]],
+      "text": { "en": "A Trypillian mega-site, one of the largest settlements in the world around 3800 BC: over 300 ha of houses laid out in rings around an open centre, home to perhaps 15,000 farmers. Nothing stands today; the plan shows in surveys.", "es": "Un megasitio de Trypillia, uno de los mayores asentamientos del mundo hacia 3800 a. C.: más de 300 ha de casas dispuestas en anillos en torno a un centro abierto, hogar de quizá 15.000 agricultores. Nada queda en pie; el plano se ve en prospecciones." },
+      "sights": [
+        { "en": "Rings of houses of burnt clay", "es": "Anillos de casas de arcilla quemada", "from": -3900, "c": true },
+        { "en": "Large public buildings ('mega-structures')", "es": "Grandes edificios públicos («megaestructuras»)", "from": -3800, "c": true }
+      ],
+      "events": [
+        { "y": -3900, "c": true, "en": "Trypillian farmers begin to build the giant settlement", "es": "Agricultores de Trypillia empiezan a construir el enorme asentamiento" },
+        { "y": -3650, "c": true, "en": "The site is left; most of its houses had been burnt", "es": "El lugar queda abandonado; la mayoría de sus casas habían sido quemadas" }
+      ],
+      "area": { "ha": 320, "y": -3800, "c": true },
+      "sources": [
+        "Müller, Rassmann & Videiko (eds) 2016, Trypillia Mega-Sites and European Prehistory 4100–3400 BCE",
+        "Ohlrau 2022, 'Trypillia mega-sites: neither urban nor low-density?', Journal of Urban Archaeology 5"
+      ]
+    },
+    {
+      "id": "chersonesos",
+      "name": { "en": "Chersonesos", "es": "Quersoneso" },
+      "names": [
+        { "from": -422, "to": 600, "en": "Chersonesos", "es": "Quersoneso" },
+        { "from": 600, "to": 1399, "en": "Cherson", "es": "Querson" }
+      ],
+      "at": [33.491,44.611],
+      "from": -422,
+      "to": 1399,
+      "c": true,
+      "today": "ruins",
+      "todayName": { "en": "Sevastopol", "es": "Sebastopol" },
+      "culture": { "en": "Dorian Greeks, then Byzantines", "es": "Griegos dorios, luego bizantinos" },
+      "pop": [[-422,2000], [-300,15000], [100,10000], [900,10000], [1300,3000], [1399,500]],
+      "text": { "en": "A Greek colony in the south-west of Crimea that lived on for almost 1,800 years, last as Byzantine Cherson, a trading post with the steppe. By tradition, Prince Volodymyr of Kyiv was baptised here.", "es": "Una colonia griega en el suroeste de Crimea que vivió casi 1.800 años, al final como la Querson bizantina, puesto comercial con la estepa. Según la tradición, el príncipe Volodímir de Kiev se bautizó aquí." },
+      "sights": [
+        { "en": "Theatre", "es": "Teatro", "from": -300, "c": true },
+        { "en": "Byzantine basilicas", "es": "Basílicas bizantinas", "from": 550, "c": true },
+        { "en": "St Vladimir's Cathedral", "es": "Catedral de San Vladímir", "from": 1891, "c": true }
+      ],
+      "events": [
+        { "y": -422, "c": true, "en": "Greeks from Heraclea Pontica found Chersonesos", "es": "Griegos de Heraclea Póntica fundan Quersoneso" },
+        { "y": -110, "c": true, "en": "Mithridates VI of Pontus defends the city against the Scythians", "es": "Mitrídates VI del Ponto defiende la ciudad frente a los escitas" },
+        { "y": 988, "c": true, "en": "Prince Volodymyr of Kyiv takes Cherson and is baptised here", "es": "El príncipe Volodímir de Kiev toma Querson y se bautiza aquí" },
+        { "y": 1399, "c": true, "en": "Raiders burn the city, which is then left", "es": "Unos invasores incendian la ciudad, que después queda abandonada" }
+      ],
+      "whs": 1411,
+      "sources": [
+        "Carter et al. 2003, Crimean Chersonesos: City, Chora, Museum, and Environs",
+        "Hansen & Nielsen 2004, An Inventory of Archaic and Classical Poleis"
+      ]
+    },
+    {
+      "id": "krakow",
+      "name": { "en": "Kraków", "es": "Cracovia" },
+      "at": [19.937,50.061],
+      "from": 965,
+      "to": null,
+      "c": true,
+      "today": "city",
+      "culture": { "en": "Poles", "es": "Polacos" },
+      "pop": [[965,2000], [1257,5000], [1400,15000], [1500,25000], [1600,30000], [1800,25000], [1900,85000], [2021,800000]],
+      "text": { "en": "A trading town below Wawel hill on the Vistula that became the capital of the Kingdom of Poland, with a royal castle, a great market square and one of the oldest universities of central Europe.", "es": "Una ciudad comercial al pie de la colina de Wawel, junto al Vístula, que fue capital del Reino de Polonia, con un castillo real, una gran plaza del mercado y una de las universidades más antiguas de Europa central." },
+      "sights": [
+        { "en": "Wawel Cathedral", "es": "Catedral de Wawel", "from": 1364 },
+        { "en": "St Mary's Basilica", "es": "Basílica de Santa María", "from": 1397, "c": true },
+        { "en": "Wawel Royal Castle", "es": "Castillo Real de Wawel", "from": 1535, "c": true },
+        { "en": "Cloth Hall", "es": "Lonja de los Paños", "from": 1555, "c": true }
+      ],
+      "events": [
+        { "y": 965, "c": true, "en": "The traveller Ibrahim ibn Yaqub mentions Kraków as a trading town", "es": "El viajero Ibrahim ibn Yaqub menciona Cracovia como ciudad comercial" },
+        { "y": 1038, "c": true, "en": "Kraków becomes the capital of Poland", "es": "Cracovia se convierte en la capital de Polonia" },
+        { "y": 1241, "en": "The Mongols burn the city", "es": "Los mongoles incendian la ciudad" },
+        { "y": 1257, "en": "The town is refounded with a charter under Magdeburg law", "es": "La ciudad se refunda con una carta según el derecho de Magdeburgo" },
+        { "y": 1364, "en": "Casimir the Great founds the university", "es": "Casimiro el Grande funda la universidad" },
+        { "y": 1596, "c": true, "en": "King Sigismund III moves the court to Warsaw", "es": "El rey Segismundo III traslada la corte a Varsovia" }
+      ],
+      "whs": 29,
+      "sources": [
+        "Davies 1981, God's Playground: A History of Poland",
+        "Chandler 1987",
+        "Bairoch, Batou & Chèvre 1988, La population des villes européennes"
+      ]
+    },
+    {
+      "id": "prague",
+      "name": { "en": "Prague", "es": "Praga" },
+      "at": [14.421,50.087],
+      "from": 880,
+      "to": null,
+      "c": true,
+      "today": "city",
+      "culture": { "en": "Czechs and Germans", "es": "Checos y alemanes" },
+      "pop": [[880,1000], [1000,8000], [1378,40000], [1420,30000], [1600,60000], [1800,75000], [2021,1300000]],
+      "text": { "en": "The seat of the Bohemian princes below their castle on the Vltava. Under Emperor Charles IV it became the capital of the Holy Roman Empire, with a university, a stone bridge and a new cathedral.", "es": "La sede de los príncipes de Bohemia, al pie de su castillo junto al Moldava. Con el emperador Carlos IV fue capital del Sacro Imperio, con universidad, un puente de piedra y una nueva catedral." },
+      "sights": [
+        { "en": "Prague Castle", "es": "Castillo de Praga", "from": 880, "c": true },
+        { "en": "St Vitus Cathedral (choir; finished 1929)", "es": "Catedral de San Vito (coro; terminada en 1929)", "from": 1385, "c": true },
+        { "en": "Charles Bridge", "es": "Puente de Carlos", "from": 1402 },
+        { "en": "Astronomical Clock", "es": "Reloj astronómico", "from": 1410 }
+      ],
+      "events": [
+        { "y": 880, "c": true, "en": "Prince Bořivoj founds Prague Castle", "es": "El príncipe Bořivoj funda el Castillo de Praga" },
+        { "y": 935, "c": true, "en": "Prince Wenceslas is murdered by his brother", "es": "El príncipe Venceslao es asesinado por su hermano" },
+        { "y": 965, "c": true, "en": "Ibrahim ibn Yaqub describes Prague as a busy market town", "es": "Ibrahim ibn Yaqub describe Praga como una activa ciudad de mercado" },
+        { "y": 1348, "en": "Charles IV founds the university and the New Town", "es": "Carlos IV funda la universidad y la Ciudad Nueva" },
+        { "y": 1419, "en": "The First Defenestration of Prague starts the Hussite Wars", "es": "La primera defenestración de Praga inicia las guerras husitas" },
+        { "y": 1618, "en": "The Second Defenestration starts the Thirty Years' War", "es": "La segunda defenestración inicia la guerra de los Treinta Años" },
+        { "y": 1918, "en": "Prague becomes the capital of Czechoslovakia", "es": "Praga se convierte en la capital de Checoslovaquia" }
+      ],
+      "whs": 616,
+      "sources": [
+        "Demetz 1997, Prague in Black and Gold",
+        "Chandler 1987",
+        "Bairoch, Batou & Chèvre 1988, La population des villes européennes"
+      ]
+    }
+  ]
+}
