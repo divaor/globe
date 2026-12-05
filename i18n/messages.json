@@ -1,6 +1,6 @@
 {
  "about": "The app's texts, by their English (scripts/i18n/extract.mjs). A language file, public/data/i18n/<lang>.json, maps each \"en\" (or \"key\", for a text with a context: the same English with another meaning) to its translation; \"es\" is the Spanish, for reference.",
- "count": 6280,
+ "count": 6502,
  "messages": [
   {
    "en": " (below sea level)",
@@ -63,6 +63,13 @@
    "es": "{0} US$ al año",
    "where": [
     "src/then/lifepast.ts:238"
+   ]
+  },
+  {
+   "en": "(but so few molecules that it would feel freezing)",
+   "es": "(pero con tan pocas moléculas que se sentiría helado)",
+   "where": [
+    "src/air/climb.ts:83"
    ]
   },
   {
@@ -177,6 +184,13 @@
    ]
   },
   {
+   "en": "1 to 2 minutes",
+   "es": "de 1 a 2 minutos",
+   "where": [
+    "src/air/model.ts:77"
+   ]
+  },
+  {
    "en": "1 week/s",
    "es": "1 semana/s",
    "where": [
@@ -243,6 +257,13 @@
    ]
   },
   {
+   "en": "100 km: where space begins by the usual rule. A wing would have to fly as fast as an orbit to hold you up here.",
+   "es": "100 km: donde empieza el espacio según la regla habitual. Un ala tendría que volar tan rápido como una órbita para sostenerte aquí.",
+   "where": [
+    "src/air/model.ts:120"
+   ]
+  },
+  {
    "en": "100 right answers",
    "es": "100 respuestas correctas",
    "where": [
@@ -254,6 +275,13 @@
    "es": "1066, 500 a. C., hace 21 000 años, 66 Ma…",
    "where": [
     "src/then/machine.ts:703"
+   ]
+  },
+  {
+   "en": "107.8 km in 1963: Joe Walker flew a plane to space, dropped from a bomber and pushed by a rocket.",
+   "es": "107,8 km en 1963: Joe Walker voló un avión al espacio, soltado desde un bombardero e impulsado por un cohete.",
+   "where": [
+    "src/air/model.ts:121"
    ]
   },
   {
@@ -285,6 +313,13 @@
    ]
   },
   {
+   "en": "12,442 m: Jean Boulet in a Lama, France, 1972. On the way down the engine stopped and he landed without power.",
+   "es": "12 442 m: Jean Boulet en un Lama, Francia, 1972. Al bajar se apagó el motor y aterrizó sin potencia.",
+   "where": [
+    "src/air/model.ts:113"
+   ]
+  },
+  {
    "en": "130 mm reflector (f/5)",
    "es": "Reflector de 130 mm (f/5)",
    "where": [
@@ -296,6 +331,13 @@
    "es": "1400–1600",
    "where": [
     "src/artguide/data.ts:98"
+   ]
+  },
+  {
+   "en": "15 to 20 seconds",
+   "es": "de 15 a 20 segundos",
+   "where": [
+    "src/air/model.ts:79"
    ]
   },
   {
@@ -393,6 +435,13 @@
    ]
   },
   {
+   "en": "20 to 30 minutes",
+   "es": "de 20 a 30 minutos",
+   "where": [
+    "src/air/model.ts:75"
+   ]
+  },
+  {
    "en": "200 mm Dobsonian (f/6)",
    "es": "Dobson de 200 mm (f/6)",
    "where": [
@@ -421,6 +470,20 @@
    ]
   },
   {
+   "en": "3 to 5 minutes",
+   "es": "de 3 a 5 minutos",
+   "where": [
+    "src/air/model.ts:76"
+   ]
+  },
+  {
+   "en": "30 to 60 seconds",
+   "es": "de 30 a 60 segundos",
+   "where": [
+    "src/air/model.ts:78"
+   ]
+  },
+  {
    "en": "300 World Heritage sites, each with its picture: in which country is it?",
    "es": "300 sitios del Patrimonio de la Humanidad, cada uno con su imagen: ¿en qué país está?",
    "where": [
@@ -439,6 +502,20 @@
    "es": "31 grandes viajes a lo largo del año: charranes, monarcas, ballenas, ñus, tortugas, anguilas, cangrejos rojos y más. Elige un mes para ver dónde está cada viajero.",
    "where": [
     "src/layers/packs/fauna.ts:241"
+   ]
+  },
+  {
+   "en": "31 satellites at 20,200 km, each round the Earth twice a day; a phone hears at least four of them to know where it is.",
+   "es": "31 satélites a 20 200 km, cada uno da dos vueltas a la Tierra al día; un teléfono escucha al menos cuatro para saber dónde está.",
+   "where": [
+    "src/air/model.ts:125"
+   ]
+  },
+  {
+   "en": "35,786 km over the Equator a satellite goes round once a day, as the Earth turns: it hangs over one spot, so TV dishes point at it.",
+   "es": "A 35 786 km sobre el ecuador un satélite da una vuelta al día, como la Tierra al girar: queda sobre un punto, así que las antenas de TV lo apuntan fijo.",
+   "where": [
+    "src/air/model.ts:126"
    ]
   },
   {
@@ -465,6 +542,13 @@
    ]
   },
   {
+   "en": "41,419 m: Alan Eustace jumped from under a balloon in 2014 and fell faster than sound before opening his parachute.",
+   "es": "41 419 m: Alan Eustace saltó desde un globo en 2014 y cayó más rápido que el sonido antes de abrir su paracaídas.",
+   "where": [
+    "src/air/model.ts:118"
+   ]
+  },
+  {
    "en": "46 alliances and organisations, from the UN, NATO and the EU to BRICS, OPEC, ASEAN, the African Union, Mercosur and the Commonwealth. Pick one, or compare two.",
    "es": "46 alianzas y organizaciones, de la ONU, la OTAN y la UE a los BRICS, la OPEP, la ASEAN, la Unión Africana, Mercosur y la Commonwealth. Elige una o compara dos.",
    "where": [
@@ -486,6 +570,13 @@
    ]
   },
   {
+   "en": "500 Dobson units",
+   "es": "500 unidades Dobson",
+   "where": [
+    "src/layers/packs/air.ts:461"
+   ]
+  },
+  {
    "en": "500–1400",
    "es": "500–1400",
    "where": [
@@ -498,6 +589,13 @@
    "where": [
     "src/layers/packs/born.ts:26",
     "src/layers/packs/heritage.ts:377"
+   ]
+  },
+  {
+   "en": "53.7 km: a thin Japanese research balloon, 2013, the highest any balloon has flown.",
+   "es": "53,7 km: un delgado globo de investigación japonés, 2013, lo más alto que ha volado un globo.",
+   "where": [
+    "src/air/model.ts:119"
    ]
   },
   {
@@ -547,6 +645,13 @@
    "es": "Refractor de 70 mm (f/10)",
    "where": [
     "src/sky/scope-store.ts:19"
+   ]
+  },
+  {
+   "en": "8,849 m: a third of the oxygen of the sea shore. Reinhold Messner and Peter Habeler first climbed it without bottled oxygen in 1978.",
+   "es": "8849 m: un tercio del oxígeno de la costa. Reinhold Messner y Peter Habeler la subieron por primera vez sin oxígeno embotellado en 1978.",
+   "where": [
+    "src/air/model.ts:110"
    ]
   },
   {
@@ -718,6 +823,13 @@
    ]
   },
   {
+   "en": "A bright star that crosses the sky in a few minutes without blinking, an hour or two after sunset or before sunrise.",
+   "es": "Una estrella brillante que cruza el cielo en unos minutos sin parpadear, una o dos horas después del atardecer o antes del amanecer.",
+   "where": [
+    "src/air/sky.ts:74"
+   ]
+  },
+  {
    "en": "A canyon system about 4,000 km long and up to 7 km deep: it would cross the United States from coast to coast.",
    "es": "Un sistema de cañones de unos 4000 km de largo y hasta 7 km de profundidad: cruzaría Estados Unidos de costa a costa.",
    "where": [
@@ -792,6 +904,13 @@
    "es": "Un color por país",
    "where": [
     "src/ui/mapstyle.ts:9"
+   ]
+  },
+  {
+   "en": "A column from the ground up to space",
+   "es": "Una columna del suelo hasta el espacio",
+   "where": [
+    "src/air/climb.ts:26"
    ]
   },
   {
@@ -977,6 +1096,20 @@
    ]
   },
   {
+   "en": "A faint chance of aurora",
+   "es": "Una pequeña probabilidad de aurora",
+   "where": [
+    "src/layers/packs/air.ts:291"
+   ]
+  },
+  {
+   "en": "A faint glow of hydrogen from the Earth, the geocorona, reaches beyond the Moon.",
+   "es": "Un tenue brillo de hidrógeno de la Tierra, la geocorona, llega más allá de la Luna.",
+   "where": [
+    "src/air/sky.ts:65"
+   ]
+  },
+  {
    "en": "A faint glow that a UHC or OIII filter helps a lot to see.",
    "es": "Un brillo tenue que un filtro UHC u OIII ayuda mucho a ver.",
    "where": [
@@ -995,6 +1128,13 @@
    "es": "Una frase famosa en su propia lengua: ¿de qué libro o poema es?",
    "where": [
     "src/learn/learn.ts:416"
+   ]
+  },
+  {
+   "en": "A few an hour on any dark night, and up to a hundred or more at the big showers: the Perseids in mid-August, the Geminids in mid-December.",
+   "es": "Unas pocas por hora en cualquier noche oscura, y hasta cien o más en las grandes lluvias: las Perseidas a mediados de agosto, las Gemínidas a mediados de diciembre.",
+   "where": [
+    "src/air/sky.ts:75"
    ]
   },
   {
@@ -1306,7 +1446,7 @@
    "en": "A new region to fill in today",
    "es": "Una nueva región para colorear hoy",
    "where": [
-    "src/features.ts:193"
+    "src/features.ts:194"
    ]
   },
   {
@@ -1434,6 +1574,13 @@
    "es": "Un campo rico en estrellas: aumento bajo.",
    "where": [
     "src/sky/scope-data.ts:172"
+   ]
+  },
+  {
+   "en": "A ring 22° around the Sun or the Moon, and bright spots beside the Sun: ice crystals in thin high clouds, 6 to 12 km up, bending the light.",
+   "es": "Un anillo de 22° alrededor del Sol o la Luna, y manchas brillantes a sus lados: cristales de hielo en nubes altas y finas, a 6–12 km, que desvían la luz.",
+   "where": [
+    "src/air/sky.ts:77"
    ]
   },
   {
@@ -1644,6 +1791,13 @@
    "es": "Un trazo fino de luz, visto de canto: busca una franja oscura a lo largo en un telescopio grande.",
    "where": [
     "src/sky/scope-data.ts:137"
+   ]
+  },
+  {
+   "en": "A thousand times thinner than at the ground, but enough to burn up meteors.",
+   "es": "Mil veces más fino que en el suelo, pero suficiente para quemar los meteoros.",
+   "where": [
+    "src/air/sky.ts:44"
    ]
   },
   {
@@ -1945,6 +2099,13 @@
    ]
   },
   {
+   "en": "About 19 km: the air is so thin that water boils at 37 °C, the heat of the body. Without a pressure suit, the saliva and the tears boil.",
+   "es": "Unos 19 km: el aire es tan fino que el agua hierve a 37 °C, la temperatura del cuerpo. Sin traje presurizado hierven la saliva y las lágrimas.",
+   "where": [
+    "src/air/model.ts:115"
+   ]
+  },
+  {
    "en": "About 2,100 national parks and nature reserves, each with the animals it is one of the best places to see.",
    "es": "Unos 2100 parques nacionales y reservas naturales, cada uno con los animales que mejor se pueden ver allí.",
    "where": [
@@ -1984,6 +2145,13 @@
    "es": "Unos 3 millones de italianos desembarcaron en Buenos Aires entre 1870 y 1920. Según la leyenda, un cocinero porteño inventó la napolitana en los años cuarenta, al tapar una milanesa quemada con tomate, jamón y queso.",
    "where": [
     "src/learn/tours.ts:332"
+   ]
+  },
+  {
+   "en": "About 300 is normal: a layer 3 mm thick if squeezed to the pressure at the ground. Under 220 (purple and red) is the ozone hole. Grey: not measured, where the Sun is too low.",
+   "es": "Unos 300 es lo normal: una capa de 3 mm si se apretara a la presión del suelo. Por debajo de 220 (morado y rojo) es el agujero de ozono. Gris: sin medir, donde el Sol está demasiado bajo.",
+   "where": [
+    "src/layers/packs/air.ts:462"
    ]
   },
   {
@@ -2036,6 +2204,13 @@
    ]
   },
   {
+   "en": "About 420 km, at 28,000 km/h: once round the Earth every 92 minutes, 16 sunrises a day. It still meets a little air, and slowly sinks.",
+   "es": "Unos 420 km, a 28 000 km/h: una vuelta a la Tierra cada 92 minutos, 16 amaneceres al día. Aún roza algo de aire y baja poco a poco.",
+   "where": [
+    "src/air/model.ts:122"
+   ]
+  },
+  {
    "en": "About 445 million years ago, ice spread over Gondwana, near the South Pole, and about 85% of the species in the sea died out.",
    "es": "Hace unos 445 millones de años, el hielo cubrió Gondwana, cerca del polo sur, y desapareció cerca del 85 % de las especies marinas.",
    "where": [
@@ -2047,6 +2222,13 @@
    "es": "Hace unos 5000 años, agricultores y pescadores de Taiwán hablaban el antepasado de las lenguas austronesias. Sus canoas las llevaron de Madagascar a Rapa Nui; hoy las hablan unos 386 millones de personas.",
    "where": [
     "src/learn/tours.ts:628"
+   ]
+  },
+  {
+   "en": "About 515 km, above the air that blurs the stars.",
+   "es": "Unos 515 km, por encima del aire que emborrona las estrellas.",
+   "where": [
+    "src/air/model.ts:123"
    ]
   },
   {
@@ -2098,6 +2280,13 @@
    "es": "Unos {0} (el conteo de {1})",
    "where": [
     "src/then/cities.ts:168"
+   ]
+  },
+  {
+   "en": "About {0} above the sea",
+   "es": "A unos {0} sobre el mar",
+   "where": [
+    "src/layers/packs/air.ts:128"
    ]
   },
   {
@@ -2154,6 +2343,20 @@
    "es": "Sobre Sagitario la Vía Láctea es más brillante y ancha: miramos hacia el centro de nuestra galaxia, a unos 27 000 años luz y oculto por el polvo. Allí hay un agujero negro de 4 millones de soles.",
    "where": [
     "src/learn/tours.ts:863"
+   ]
+  },
+  {
+   "en": "Above about 8,000 m the body uses more oxygen than it can take in: it dies slowly, even at rest.",
+   "es": "Por encima de unos 8000 m el cuerpo gasta más oxígeno del que puede tomar: muere poco a poco, aun en reposo.",
+   "where": [
+    "src/air/model.ts:111"
+   ]
+  },
+  {
+   "en": "Above the Armstrong limit: water boils at body heat, so only a pressure suit or a sealed cabin keeps you alive.",
+   "es": "Por encima del límite de Armstrong: el agua hierve a la temperatura del cuerpo, así que solo un traje presurizado o una cabina sellada te mantienen con vida.",
+   "where": [
+    "src/air/model.ts:90"
    ]
   },
   {
@@ -2345,8 +2548,8 @@
    "es": "Complementos",
    "where": [
     "src/addons/panel.ts:68",
-    "src/features.ts:262",
-    "src/features.ts:263",
+    "src/features.ts:264",
+    "src/features.ts:265",
     "src/ui/filters.ts:19"
    ]
   },
@@ -2369,6 +2572,13 @@
    "es": "Agregado a tu lista de observación",
    "where": [
     "src/sky/scope-views.ts:199"
+   ]
+  },
+  {
+   "en": "Addis Ababa",
+   "es": "Adís Abeba",
+   "where": [
+    "src/layers/packs/air.ts:80"
    ]
   },
   {
@@ -2596,6 +2806,20 @@
    ]
   },
   {
+   "en": "Airglow",
+   "es": "Luminiscencia nocturna",
+   "where": [
+    "src/air/model.ts:139"
+   ]
+  },
+  {
+   "en": "Airliners",
+   "es": "Aviones de pasajeros",
+   "where": [
+    "src/air/model.ts:112"
+   ]
+  },
+  {
    "en": "Aksum",
    "es": "Aksum",
    "where": [
@@ -2803,7 +3027,7 @@
    "en": "All of time since the Big Bang in one year: where today falls",
    "es": "Todo el tiempo desde el Big Bang en un año: dónde cae hoy",
    "where": [
-    "src/features.ts:239"
+    "src/features.ts:241"
    ]
   },
   {
@@ -2854,6 +3078,13 @@
    "es": "Todas las historias",
    "where": [
     "src/app/i18n.ts:321"
+   ]
+  },
+  {
+   "en": "All the life we know, the clouds and the weather. Birds, insects and spiders ride its winds; bar-headed geese cross the Himalaya at over 7 km.",
+   "es": "Toda la vida que conocemos, las nubes y el clima. Aves, insectos y arañas viajan con sus vientos; los ánsares indios cruzan el Himalaya a más de 7 km.",
+   "where": [
+    "src/air/sky.ts:27"
    ]
   },
   {
@@ -2951,6 +3182,13 @@
    ]
   },
   {
+   "en": "Almost a vacuum. Space starts in it, at the Kármán line, 100 km up.",
+   "es": "Casi el vacío. En ella empieza el espacio, en la línea de Kármán, a 100 km.",
+   "where": [
+    "src/air/sky.ts:53"
+   ]
+  },
+  {
    "en": "Almost all of Egypt’s 110 million people live along a thin green river line in the desert.",
    "es": "Casi todos los 110 millones de egipcios viven en una fina línea verde junto al río, en pleno desierto.",
    "where": [
@@ -2962,6 +3200,20 @@
    "es": "Casi todo el oro de la Tierra se hundió hasta su núcleo. Las minas explotan lo poco que quedó cerca de la superficie: la cuenca de Witwatersrand, en Sudáfrica, es la que más oro ha dado. Hoy China, Rusia y Australia son los mayores productores.",
    "where": [
     "src/learn/tours.ts:853"
+   ]
+  },
+  {
+   "en": "Almost all the weather is below the tropopause; the tops of big thunderstorms flatten against it like an anvil.",
+   "es": "Casi todo el clima ocurre debajo de la tropopausa; las cimas de las grandes tormentas se aplastan contra ella como un yunque.",
+   "where": [
+    "src/air/model.ts:130"
+   ]
+  },
+  {
+   "en": "Almost none: bacteria and spores carried up by storms, found alive at 41 km.",
+   "es": "Casi ninguna: bacterias y esporas subidas por las tormentas, halladas vivas a 41 km.",
+   "where": [
+    "src/air/sky.ts:36"
    ]
   },
   {
@@ -3693,6 +3945,13 @@
    ]
   },
   {
+   "en": "Armstrong limit",
+   "es": "Límite de Armstrong",
+   "where": [
+    "src/air/model.ts:115"
+   ]
+  },
+  {
    "en": "Around 1250 BC the Shang kings asked their ancestors questions on ox bones and turtle shells. These oracle bones are the oldest Chinese writing, and their signs are the ancestors of today’s characters.",
    "es": "Hacia el 1250 a. C., los reyes Shang hacían preguntas a sus antepasados en huesos de buey y caparazones de tortuga. Estos huesos oraculares son la escritura china más antigua, y sus signos son los antepasados de los caracteres actuales.",
    "where": [
@@ -4293,6 +4552,45 @@
    ]
   },
   {
+   "en": "Aurora",
+   "es": "Auroras",
+   "where": [
+    "src/air/model.ts:138",
+    "src/air/sky.ts:71"
+   ]
+  },
+  {
+   "en": "Aurora low on the horizon",
+   "es": "Aurora baja en el horizonte",
+   "where": [
+    "src/layers/packs/air.ts:291"
+   ]
+  },
+  {
+   "en": "Aurora now",
+   "es": "Auroras ahora",
+   "where": [
+    "src/air/sky.ts:71",
+    "src/layers/packs/air.ts:194",
+    "src/layers/packs/air.ts:309",
+    "src/layers/packs/air.ts:309"
+   ]
+  },
+  {
+   "en": "Aurora overhead",
+   "es": "Aurora encima",
+   "where": [
+    "src/layers/packs/air.ts:278"
+   ]
+  },
+  {
+   "en": "Aurora overhead: {0} chance",
+   "es": "Aurora encima: {0} de probabilidad",
+   "where": [
+    "src/layers/packs/air.ts:290"
+   ]
+  },
+  {
    "en": "Australasian",
    "es": "Australasiano",
    "where": [
@@ -4382,6 +4680,13 @@
    "es": "Sin la UE",
    "where": [
     "src/play/route.ts:35"
+   ]
+  },
+  {
+   "en": "Awake and able without extra oxygen: {0}",
+   "es": "Consciente y capaz sin oxígeno extra: {0}",
+   "where": [
+    "src/air/climb.ts:87"
    ]
   },
   {
@@ -4542,6 +4847,13 @@
    ]
   },
   {
+   "en": "Bacteria in the stratosphere",
+   "es": "Bacterias en la estratosfera",
+   "where": [
+    "src/air/model.ts:134"
+   ]
+  },
+  {
    "en": "Baghdad through time",
    "es": "Bagdad a través del tiempo",
    "where": [
@@ -4588,6 +4900,13 @@
    "es": "La aldea de Banpo",
    "where": [
     "src/learn/tours.ts:275"
+   ]
+  },
+  {
+   "en": "Bar-headed geese",
+   "es": "Ánsares indios",
+   "where": [
+    "src/air/model.ts:129"
    ]
   },
   {
@@ -5076,6 +5395,13 @@
    "es": "Más allá de Neptuno, planetas enanos como Eris y Makemake tardan siglos en dar la vuelta al Sol, y el cometa Halley vuelve cada 76 años más o menos.",
    "where": [
     "src/learn/tours.ts:830"
+   ]
+  },
+  {
+   "en": "Beyond the air: the magnetic shield",
+   "es": "Más allá del aire: el escudo magnético",
+   "where": [
+    "src/air/sky.ts:217"
    ]
   },
   {
@@ -5974,6 +6300,13 @@
    ]
   },
   {
+   "en": "Calm and very dry, in layers that hardly mix: ash from big volcanoes stays up here for years.",
+   "es": "Tranquila y muy seca, en capas que casi no se mezclan: la ceniza de los grandes volcanes se queda aquí años.",
+   "where": [
+    "src/air/sky.ts:35"
+   ]
+  },
+  {
    "en": "Camel caravans carried frankincense and myrrh from southern Arabia north along the edge of the mountains to the oasis of Hegra.",
    "es": "Las caravanas de camellos llevaban incienso y mirra desde el sur de Arabia hacia el norte, por el borde de las montañas, hasta el oasis de Hegra.",
    "where": [
@@ -6278,6 +6611,13 @@
    "es": "Champollion, 1822",
    "where": [
     "src/learn/tours.ts:605"
+   ]
+  },
+  {
+   "en": "Chance overhead now",
+   "es": "Probabilidad encima ahora",
+   "where": [
+    "src/layers/packs/air.ts:293"
    ]
   },
   {
@@ -6690,6 +7030,27 @@
    ]
   },
   {
+   "en": "Climb from here",
+   "es": "Subir desde aquí",
+   "where": [
+    "src/air/sky.ts:157"
+   ]
+  },
+  {
+   "en": "Climb from the middle of the map",
+   "es": "Subir desde el centro del mapa",
+   "where": [
+    "src/layers/packs/air.ts:147"
+   ]
+  },
+  {
+   "en": "Climb where I look",
+   "es": "Subir donde miro",
+   "where": [
+    "src/air/sky.ts:177"
+   ]
+  },
+  {
    "en": "Close",
    "es": "Cerrar",
    "where": [
@@ -6800,6 +7161,13 @@
    ]
   },
   {
+   "en": "Clouds hide it, and city lights wash it out: the darker and clearer the sky, the better.",
+   "es": "Las nubes la tapan y las luces de la ciudad la apagan: cuanto más oscuro y despejado el cielo, mejor.",
+   "where": [
+    "src/layers/packs/air.ts:298"
+   ]
+  },
+  {
    "en": "Clouds tonight",
    "es": "Nubes esta noche",
    "where": [
@@ -6891,6 +7259,13 @@
    ]
   },
   {
+   "en": "Colder as you climb, about 6.5 °C less every kilometre: from 15 °C on average at the ground to −55 °C at the top (−80 °C over the Equator, where it is highest).",
+   "es": "Más frío al subir, unos 6,5 °C menos cada kilómetro: de 15 °C de media en el suelo a −55 °C arriba (−80 °C sobre el ecuador, donde es más alta).",
+   "where": [
+    "src/air/sky.ts:25"
+   ]
+  },
+  {
    "en": "Colder than today.",
    "es": "Más frío que hoy.",
    "where": [
@@ -6938,7 +7313,7 @@
    "en": "Colour in the world, country by country",
    "es": "Colorea el mundo, país por país",
    "where": [
-    "src/features.ts:128"
+    "src/features.ts:129"
    ]
   },
   {
@@ -7087,6 +7462,27 @@
    "es": "De compromiso",
    "where": [
     "src/app/i18n.ts:157"
+   ]
+  },
+  {
+   "en": "Concorde",
+   "es": "Concorde",
+   "where": [
+    "src/air/model.ts:114"
+   ]
+  },
+  {
+   "en": "Concorde and spy planes, weather balloons (they burst at 30 to 35 km), and the highest jumps, from 41 km.",
+   "es": "El Concorde y aviones espía, globos meteorológicos (revientan a 30–35 km) y los saltos más altos, desde 41 km.",
+   "where": [
+    "src/air/sky.ts:37"
+   ]
+  },
+  {
+   "en": "Concorde cruised at about 18 km at twice the speed of sound: its passengers could see the Earth curve and a darker sky.",
+   "es": "El Concorde volaba a unos 18 km al doble de la velocidad del sonido: sus pasajeros veían curvarse la Tierra y un cielo más oscuro.",
+   "where": [
+    "src/air/model.ts:114"
    ]
   },
   {
@@ -7615,8 +8011,8 @@
    "en": "Country of the day",
    "es": "País del día",
    "where": [
-    "src/features.ts:157",
-    "src/features.ts:196",
+    "src/features.ts:158",
+    "src/features.ts:197",
     "src/fill/states.ts:313",
     "src/fill/states.ts:553"
    ]
@@ -8016,8 +8412,8 @@
    "en": "Daily challenge",
    "es": "Reto del día",
    "where": [
-    "src/features.ts:181",
-    "src/features.ts:183",
+    "src/features.ts:182",
+    "src/features.ts:184",
     "src/learn/learn.ts:490",
     "src/learn/learn.ts:513",
     "src/learn/learn.ts:515"
@@ -8117,6 +8513,13 @@
    ]
   },
   {
+   "en": "Dark: good to see it",
+   "es": "Oscuro: bueno para verla",
+   "where": [
+    "src/layers/packs/air.ts:295"
+   ]
+  },
+  {
    "en": "Darker skies nearby",
    "es": "Cielos más oscuros cerca",
    "where": [
@@ -8184,6 +8587,7 @@
    "en": "Day",
    "es": "Día",
    "where": [
+    "src/layers/packs/air.ts:423",
     "src/sky/tonight.ts:536"
    ]
   },
@@ -8234,6 +8638,13 @@
    "es": "Luz del día hoy",
    "where": [
     "src/tools/point.ts:159"
+   ]
+  },
+  {
+   "en": "Daylight: too bright to see it",
+   "es": "De día: demasiada luz para verla",
+   "where": [
+    "src/layers/packs/air.ts:295"
    ]
   },
   {
@@ -9195,6 +9606,13 @@
    ]
   },
   {
+   "en": "Each southern spring, from September to November, gases from old sprays and fridges (CFCs) eat the ozone over Antarctica. They were banned in 1987 (the Montreal Protocol) and the hole is slowly healing: it should close by about 2066.",
+   "es": "Cada primavera austral, de septiembre a noviembre, gases de viejos aerosoles y neveras (CFC) se comen el ozono sobre la Antártida. Se prohibieron en 1987 (el Protocolo de Montreal) y el agujero se va cerrando: debería cerrarse hacia 2066.",
+   "where": [
+    "src/layers/packs/air.ts:445"
+   ]
+  },
+  {
    "en": "Each square counts the countries in both groups; tap one to see them on the map.",
    "es": "Cada casilla cuenta los países que están en ambos grupos; tócala para verlos en el mapa.",
    "where": [
@@ -9397,6 +9815,13 @@
    ]
   },
   {
+   "en": "Easy to breathe: most people live below here.",
+   "es": "Se respira bien: la mayoría de la gente vive por debajo de aquí.",
+   "where": [
+    "src/air/model.ts:85"
+   ]
+  },
+  {
    "en": "Easy to see by eye",
    "es": "Fácil de ver a simple vista",
    "where": [
@@ -9513,7 +9938,7 @@
    "en": "Eight questions, the same for everyone today",
    "es": "Ocho preguntas, las mismas para todos hoy",
    "where": [
-    "src/features.ts:183",
+    "src/features.ts:184",
     "src/learn/learn.ts:493",
     "src/learn/learn.ts:514"
    ]
@@ -10294,6 +10719,13 @@
    ]
   },
   {
+   "en": "Exosphere",
+   "es": "Exosfera",
+   "where": [
+    "src/air/model.ts:68"
+   ]
+  },
+  {
    "en": "Exploding big stars",
    "es": "Estrellas grandes que estallan",
    "where": [
@@ -10447,6 +10879,13 @@
    "es": "Aterrizaje fallido",
    "where": [
     "src/space/surface.ts:24"
+   ]
+  },
+  {
+   "en": "Faint: a low chance",
+   "es": "Tenue: poca probabilidad",
+   "where": [
+    "src/layers/packs/air.ts:311"
    ]
   },
   {
@@ -10716,7 +11155,7 @@
    "es": "Llena el mapa",
    "where": [
     "src/addons/panel.ts:218",
-    "src/features.ts:128",
+    "src/features.ts:129",
     "src/fill/fill.ts:131",
     "src/fill/fill.ts:745",
     "src/fill/fill.ts:899"
@@ -10735,7 +11174,7 @@
    "en": "Fill the map: the region of the day",
    "es": "Llena el mapa: la región del día",
    "where": [
-    "src/features.ts:193"
+    "src/features.ts:194"
    ]
   },
   {
@@ -10764,7 +11203,7 @@
    "en": "Fill the states: the country of the day",
    "es": "Llena los estados: el país del día",
    "where": [
-    "src/features.ts:198"
+    "src/features.ts:199"
    ]
   },
   {
@@ -11146,6 +11585,13 @@
    ]
   },
   {
+   "en": "Flashes above big thunderstorms, seen from a dark place 100 to 300 km away, or by astronauts looking down.",
+   "es": "Destellos sobre grandes tormentas, vistos desde un lugar oscuro a 100–300 km, o por los astronautas mirando hacia abajo.",
+   "where": [
+    "src/air/sky.ts:80"
+   ]
+  },
+  {
    "en": "Flooded grasslands and savannas",
    "es": "Pastizales y sabanas inundables",
    "where": [
@@ -11349,6 +11795,13 @@
    "es": "Huellas en la Luna",
    "where": [
     "src/learn/tours.ts:832"
+   ]
+  },
+  {
+   "en": "For a second or two as the Sun sets over a clear, flat horizon (the sea is best), its last sliver turns green: the air bends green light a little more than red.",
+   "es": "Durante uno o dos segundos, al ponerse el Sol sobre un horizonte limpio y plano (el mar es lo mejor), su último borde se vuelve verde: el aire desvía la luz verde un poco más que la roja.",
+   "where": [
+    "src/air/sky.ts:79"
    ]
   },
   {
@@ -11696,6 +12149,27 @@
    ]
   },
   {
+   "en": "From about 50 to 85 km",
+   "es": "De unos 50 a 85 km",
+   "where": [
+    "src/air/sky.ts:42"
+   ]
+  },
+  {
+   "en": "From about 600 km to 10,000 km, fading into space",
+   "es": "De unos 600 km a 10 000 km, desvaneciéndose en el espacio",
+   "where": [
+    "src/air/sky.ts:60"
+   ]
+  },
+  {
+   "en": "From about 85 km to 500 or 1,000 km, higher when the Sun is active",
+   "es": "De unos 85 km a 500 o 1000 km, más alta cuando el Sol está activo",
+   "where": [
+    "src/air/sky.ts:51"
+   ]
+  },
+  {
    "en": "From each work’s journey. Tap a place for its works.",
    "es": "Según el recorrido de cada obra. Toca un lugar para ver sus obras.",
    "where": [
@@ -11833,6 +12307,13 @@
    ]
   },
   {
+   "en": "From the ground to about 17 km over the Equator, 12 km in the middle latitudes and 9 km over the poles",
+   "es": "Del suelo a unos 17 km sobre el ecuador, 12 km en las latitudes medias y 9 km sobre los polos",
+   "where": [
+    "src/air/sky.ts:24"
+   ]
+  },
+  {
    "en": "From the rest of {0}",
    "es": "Del resto de {0}",
    "where": [
@@ -11840,10 +12321,24 @@
    ]
   },
   {
+   "en": "From the sea’s surface. The top of the weather here is about {0} up.",
+   "es": "Desde la superficie del mar. El techo del clima aquí está a unos {0}.",
+   "where": [
+    "src/air/sky.ts:190"
+   ]
+  },
+  {
    "en": "From the telegraph to the Web",
    "es": "Del telégrafo a la web",
    "where": [
     "src/learn/tours.ts:785"
+   ]
+  },
+  {
+   "en": "From the top of the weather to about 50 km",
+   "es": "Del techo del clima a unos 50 km",
+   "where": [
+    "src/air/sky.ts:33"
    ]
   },
   {
@@ -11984,6 +12479,14 @@
     "src/app/i18n.ts:91",
     "src/layers/basics.ts:48",
     "src/tools/tools.ts:183"
+   ]
+  },
+  {
+   "en": "GPS satellites",
+   "es": "Satélites GPS",
+   "where": [
+    "src/air/model.ts:125",
+    "src/air/sky.ts:253"
    ]
   },
   {
@@ -12201,6 +12704,20 @@
    "es": "Georgios Averof, un empresario griego que vivía en Egipto, pagó la reconstrucción del antiguo estadio de mármol, y unas 60 000 personas lo llenaron. En 2004 volvieron los Juegos, y el maratón terminó aquí otra vez.",
    "where": [
     "src/learn/tours.ts:205"
+   ]
+  },
+  {
+   "en": "Geostationary",
+   "es": "Geoestacionarios",
+   "where": [
+    "src/air/sky.ts:253"
+   ]
+  },
+  {
+   "en": "Geostationary orbit",
+   "es": "Órbita geoestacionaria",
+   "where": [
+    "src/air/model.ts:126"
    ]
   },
   {
@@ -12499,6 +13016,13 @@
    "es": "Los barcos de grano descargaban en Portus, el puerto que Claudio construyó en la desembocadura del Tíber. En la ciudad, el rico panadero Eurísaces se hizo una tumba con escenas de panadería.",
    "where": [
     "src/learn/tours.ts:132"
+   ]
+  },
+  {
+   "en": "Grains of dust from comets burn up at 70 to 120 km, at up to 70 km/s. Tonnes of this dust fall on the Earth every day.",
+   "es": "Granos de polvo de cometas que arden a 70–120 km, a hasta 70 km/s. Cada día caen en la Tierra toneladas de este polvo.",
+   "where": [
+    "src/air/model.ts:136"
    ]
   },
   {
@@ -12866,6 +13390,13 @@
    ]
   },
   {
+   "en": "Halos and sun dogs",
+   "es": "Halos y parhelios",
+   "where": [
+    "src/air/sky.ts:77"
+   ]
+  },
+  {
    "en": "Hamburg: a runic riddle",
    "es": "Hamburgo: un enigma rúnico",
    "where": [
@@ -13000,6 +13531,13 @@
    ]
   },
   {
+   "en": "Heights are averages over squares about 25 km wide, so peaks read lower than they are.",
+   "es": "Las alturas son promedios de cuadros de unos 25 km de lado, así que las cumbres aparecen más bajas de lo que son.",
+   "where": [
+    "src/layers/packs/air.ts:133"
+   ]
+  },
+  {
    "en": "Heir of the ages",
    "es": "Heredero de los siglos",
    "where": [
@@ -13018,6 +13556,13 @@
    "es": "Helicóptero",
    "where": [
     "src/space/surface.ts:23"
+   ]
+  },
+  {
+   "en": "Helicopters, small planes, and airliners near its top (9 to 12 km), riding the jet streams.",
+   "es": "Helicópteros, avionetas, y aviones de pasajeros cerca de su techo (9 a 12 km), aprovechando las corrientes en chorro.",
+   "where": [
+    "src/air/sky.ts:28"
    ]
   },
   {
@@ -13066,6 +13611,8 @@
    "en": "Here",
    "es": "Aquí",
    "where": [
+    "src/air/sky.ts:185",
+    "src/layers/packs/air.ts:131",
     "src/tools/point.ts:151"
    ]
   },
@@ -13171,6 +13718,20 @@
    ]
   },
   {
+   "en": "High: altitude sickness is common at first",
+   "es": "Alto: el mal de altura es común al principio",
+   "where": [
+    "src/layers/packs/air.ts:64"
+   ]
+  },
+  {
+   "en": "High: altitude sickness is common the first days, and the body gets used to it. Cities like La Paz and Quito are about here.",
+   "es": "Alto: el mal de altura es común los primeros días, y el cuerpo se acostumbra. Ciudades como La Paz y Quito están por aquí.",
+   "where": [
+    "src/air/model.ts:86"
+   ]
+  },
+  {
    "en": "Higher or lower",
    "es": "Más o menos",
    "where": [
@@ -13187,12 +13748,40 @@
    ]
   },
   {
+   "en": "Highest balloon",
+   "es": "El globo más alto",
+   "where": [
+    "src/air/model.ts:119"
+   ]
+  },
+  {
+   "en": "Highest helicopter",
+   "es": "El helicóptero más alto",
+   "where": [
+    "src/air/model.ts:113"
+   ]
+  },
+  {
+   "en": "Highest jump",
+   "es": "El salto más alto",
+   "where": [
+    "src/air/model.ts:118"
+   ]
+  },
+  {
    "en": "Highest point",
    "es": "Punto más alto",
    "where": [
     "src/fill/fill.ts:85",
     "src/layers/packs/facts.ts:419",
     "src/tools/tools.ts:192"
+   ]
+  },
+  {
+   "en": "Highest town",
+   "es": "El pueblo más alto",
+   "where": [
+    "src/air/model.ts:109"
    ]
   },
   {
@@ -13221,6 +13810,13 @@
    "es": "Hilo, 1946",
    "where": [
     "src/learn/tours.ts:658"
+   ]
+  },
+  {
+   "en": "Himalayan jumping spider",
+   "es": "Araña saltadora del Himalaya",
+   "where": [
+    "src/air/model.ts:128"
    ]
   },
   {
@@ -13421,6 +14017,13 @@
    ]
   },
   {
+   "en": "Hotter and hotter: 500 to 2,000 °C, heated by the Sun’s X-rays. But it would feel freezing: there are too few molecules to warm you.",
+   "es": "Cada vez más caliente: de 500 a 2000 °C, calentada por los rayos X del Sol. Pero se sentiría helada: hay muy pocas moléculas para calentarte.",
+   "where": [
+    "src/air/sky.ts:52"
+   ]
+  },
+  {
    "en": "Hour angle",
    "es": "Ángulo horario",
    "where": [
@@ -13534,6 +14137,20 @@
    ]
   },
   {
+   "en": "How much oxygen a breath holds everywhere on land, and where people can live.",
+   "es": "Cuánto oxígeno tiene una respiración en cada lugar de tierra firme, y dónde puede vivir la gente.",
+   "where": [
+    "src/air/sky.ts:73"
+   ]
+  },
+  {
+   "en": "How much ozone the air holds above each place, the shield against the Sun’s ultraviolet light, measured by satellite each day; where it is thin, and the hole over Antarctica each southern spring. Tap for the Dobson units.",
+   "es": "Cuánto ozono tiene el aire sobre cada lugar, el escudo contra la luz ultravioleta del Sol, medido por satélite cada día; dónde es delgada, y el agujero sobre la Antártida cada primavera austral. Toca para ver las unidades Dobson.",
+   "where": [
+    "src/layers/packs/air.ts:420"
+   ]
+  },
+  {
    "en": "How much rain and snow falls in a year, 1981–2010 average.",
    "es": "Cuánta lluvia y nieve cae en un año, media 1981-2010.",
    "where": [
@@ -13587,6 +14204,13 @@
    "es": "Cómo lo sabemos: ",
    "where": [
     "src/earth/inside.ts:213"
+   ]
+  },
+  {
+   "en": "Hubble telescope",
+   "es": "Telescopio Hubble",
+   "where": [
+    "src/air/model.ts:123"
    ]
   },
   {
@@ -15434,6 +16058,13 @@
    ]
   },
   {
+   "en": "Its edge: overhead from here to the pole",
+   "es": "Su borde: encima de aquí hacia el polo",
+   "where": [
+    "src/layers/packs/air.ts:314"
+   ]
+  },
+  {
    "en": "Its height through the night",
    "es": "Su altura durante la noche",
    "where": [
@@ -15467,6 +16098,13 @@
    "es": "Su nombre empieza por {0}.",
    "where": [
     "src/play/outline.ts:116"
+   ]
+  },
+  {
+   "en": "Its name means “the turning sphere”: warm air rises and cold air sinks, stirring it all the time.",
+   "es": "Su nombre significa “la esfera que gira”: el aire caliente sube y el frío baja, removiéndola todo el tiempo.",
+   "where": [
+    "src/air/sky.ts:29"
    ]
   },
   {
@@ -15996,6 +16634,20 @@
    ]
   },
   {
+   "en": "Kp index",
+   "es": "Índice Kp",
+   "where": [
+    "src/layers/packs/air.ts:296"
+   ]
+  },
+  {
+   "en": "Kp, from 0 to 9, says how shaken the Earth’s magnetic field is.",
+   "es": "El Kp, de 0 a 9, dice cuánto se agita el campo magnético de la Tierra.",
+   "where": [
+    "src/layers/packs/air.ts:317"
+   ]
+  },
+  {
    "en": "Krakatoa, 1883",
    "es": "Krakatoa, 1883",
    "where": [
@@ -16024,6 +16676,13 @@
    ]
   },
   {
+   "en": "Kármán line: space",
+   "es": "Línea de Kármán: el espacio",
+   "where": [
+    "src/air/model.ts:120"
+   ]
+  },
+  {
    "en": "Köppen climate zones",
    "es": "Zonas climáticas de Köppen",
    "where": [
@@ -16035,6 +16694,13 @@
    "es": "La Mancha, 1605",
    "where": [
     "src/learn/tours.ts:688"
+   ]
+  },
+  {
+   "en": "La Rinconada, Peru, about 5,100 m: some 50,000 people, gold miners, with half the oxygen of the sea shore.",
+   "es": "La Rinconada, Perú, a unos 5100 m: unas 50 000 personas, mineros de oro, con la mitad del oxígeno de la costa.",
+   "where": [
+    "src/air/model.ts:109"
    ]
   },
   {
@@ -16437,6 +17103,13 @@
    ]
   },
   {
+   "en": "Layer",
+   "es": "Capa",
+   "where": [
+    "src/air/sky.ts:201"
+   ]
+  },
+  {
    "en": "Layers",
    "es": "Capas",
    "where": [
@@ -16539,7 +17212,7 @@
    "en": "Legacy of the day",
    "es": "Legado del día",
    "where": [
-    "src/features.ts:247"
+    "src/features.ts:249"
    ]
   },
   {
@@ -16830,9 +17503,17 @@
    ]
   },
   {
+   "en": "Like the sea shore",
+   "es": "Como en la costa",
+   "where": [
+    "src/layers/packs/air.ts:62"
+   ]
+  },
+  {
    "en": "Likely",
    "es": "Probable",
    "where": [
+    "src/layers/packs/air.ts:312",
     "src/legacy/legacy.ts:72"
    ]
   },
@@ -17041,6 +17722,8 @@
    "en": "Live data unavailable ({0}). Retrying…",
    "es": "Datos en vivo no disponibles ({0}). Reintentando…",
    "where": [
+    "src/layers/packs/air.ts:305",
+    "src/layers/packs/air.ts:462",
     "src/layers/packs/live.ts:37"
    ]
   },
@@ -17098,6 +17781,20 @@
    ]
   },
   {
+   "en": "Living at up to 6,700 m on Everest, the highest animal that lives there all year, eating insects blown up by the wind.",
+   "es": "Vive hasta 6700 m en el Everest, el animal más alto que vive allí todo el año, comiendo insectos que sube el viento.",
+   "where": [
+    "src/air/model.ts:128"
+   ]
+  },
+  {
+   "en": "Living bacteria were caught at 41 km by an Indian balloon in 2009: the highest life found. Spores and microbes ride the winds round the world.",
+   "es": "Un globo indio atrapó bacterias vivas a 41 km en 2009: la vida más alta encontrada. Esporas y microbios viajan con los vientos alrededor del mundo.",
+   "where": [
+    "src/air/model.ts:134"
+   ]
+  },
+  {
    "en": "Loading data…",
    "es": "Cargando datos…",
    "where": [
@@ -17115,6 +17812,7 @@
    "en": "Loading live data…",
    "es": "Cargando datos en vivo…",
    "where": [
+    "src/layers/packs/air.ts:306",
     "src/layers/packs/live.ts:39"
    ]
   },
@@ -17295,6 +17993,13 @@
    ]
   },
   {
+   "en": "Look",
+   "es": "Mira",
+   "where": [
+    "src/layers/packs/air.ts:294"
+   ]
+  },
+  {
    "en": "Look at a masterpiece and pick the artist who made it.",
    "es": "Mira una obra maestra y elige al artista que la hizo.",
    "where": [
@@ -17320,6 +18025,13 @@
    "es": "Búscalo bajo a las {0}.",
    "where": [
     "src/sky/scope-extras.ts:79"
+   ]
+  },
+  {
+   "en": "Look up",
+   "es": "Mira arriba",
+   "where": [
+    "src/air/sky.ts:159"
    ]
   },
   {
@@ -17393,6 +18105,20 @@
    ]
   },
   {
+   "en": "Low in the north",
+   "es": "Bajo, hacia el norte",
+   "where": [
+    "src/layers/packs/air.ts:294"
+   ]
+  },
+  {
+   "en": "Low in the south",
+   "es": "Bajo, hacia el sur",
+   "where": [
+    "src/layers/packs/air.ts:294"
+   ]
+  },
+  {
    "en": "Low in the south glow two small galaxies that orbit our own, about 160,000 and 200,000 light-years away. They are named after Magellan’s voyage, but the peoples of the south knew them long before.",
    "es": "Bajas en el sur brillan dos pequeñas galaxias que giran alrededor de la nuestra, a unos 160 000 y 200 000 años luz. Llevan el nombre del viaje de Magallanes, pero los pueblos del sur las conocían desde mucho antes.",
    "where": [
@@ -17411,6 +18137,13 @@
    "es": "Los objetos bajos se ven más tenues y borrosos a través de más aire: espera a que suban por encima de 30°.",
    "where": [
     "src/sky/scope-yoursky.ts:468"
+   ]
+  },
+  {
+   "en": "Low on the horizon",
+   "es": "Baja en el horizonte",
+   "where": [
+    "src/layers/packs/air.ts:279"
    ]
   },
   {
@@ -17862,8 +18595,8 @@
    "en": "Map games",
    "es": "Juegos en el mapa",
    "where": [
-    "src/features.ts:206",
-    "src/features.ts:208",
+    "src/features.ts:207",
+    "src/features.ts:209",
     "src/learn/progress.ts:379",
     "src/play/hop.ts:88",
     "src/play/menu.ts:86"
@@ -18083,8 +18816,8 @@
    "es": "Domina el mundo",
    "where": [
     "src/addons/panel.ts:219",
-    "src/features.ts:143",
-    "src/features.ts:146",
+    "src/features.ts:144",
+    "src/features.ts:147",
     "src/fill/fill.ts:831",
     "src/learn/learn.ts:501"
    ]
@@ -18245,6 +18978,20 @@
    "es": "Mide tu cielo y prepárate para él",
    "where": [
     "src/sky/scope-yoursky.ts:238"
+   ]
+  },
+  {
+   "en": "Measured by",
+   "es": "Medido por",
+   "where": [
+    "src/layers/packs/air.ts:453"
+   ]
+  },
+  {
+   "en": "Measured by {0}.",
+   "es": "Medido por {0}.",
+   "where": [
+    "src/layers/packs/air.ts:462"
    ]
   },
   {
@@ -18426,6 +19173,13 @@
    ]
   },
   {
+   "en": "Mesosphere",
+   "es": "Mesosfera",
+   "where": [
+    "src/air/model.ts:66"
+   ]
+  },
+  {
    "en": "Mesozoic",
    "es": "Mesozoico",
    "where": [
@@ -18479,6 +19233,13 @@
    "es": "Matusalén · el más viejo",
    "where": [
     "src/learn/tours.ts:898"
+   ]
+  },
+  {
+   "en": "Mexico City",
+   "es": "Ciudad de México",
+   "where": [
+    "src/layers/packs/air.ts:81"
    ]
   },
   {
@@ -18916,6 +19677,13 @@
    ]
   },
   {
+   "en": "Most jets cruise at 9 to 12 km, above most of the weather, where thin air means less drag. The cabin is pressurised like a mountain at about 2,400 m.",
+   "es": "La mayoría de los aviones vuelan a 9–12 km, por encima de casi todo el clima, donde el aire fino frena menos. La cabina se presuriza como una montaña a unos 2400 m.",
+   "where": [
+    "src/air/model.ts:112"
+   ]
+  },
+  {
    "en": "Most land has sea on its other side, because the oceans cover most of the Earth.",
    "es": "Casi toda la tierra tiene mar en su otro lado, porque los océanos cubren la mayor parte de la Tierra.",
    "where": [
@@ -18941,6 +19709,13 @@
    "es": "Más a menudo",
    "where": [
     "src/ocean/deep.ts:156"
+   ]
+  },
+  {
+   "en": "Most ozone is at 15 to 35 km. It stops most of the Sun’s ultraviolet light; squeezed to the pressure at the ground it would be only 3 mm thick.",
+   "es": "La mayor parte del ozono está a 15–35 km. Detiene casi toda la luz ultravioleta del Sol; apretado a la presión del suelo tendría solo 3 mm de grosor.",
+   "where": [
+    "src/air/model.ts:132"
    ]
   },
   {
@@ -18973,6 +19748,13 @@
    ]
   },
   {
+   "en": "Mostly hydrogen and helium; some atoms escape the Earth for good, about 3 kg every second.",
+   "es": "Sobre todo hidrógeno y helio; algunos átomos escapan de la Tierra para siempre, unos 3 kg por segundo.",
+   "where": [
+    "src/air/sky.ts:62"
+   ]
+  },
+  {
    "en": "Mosul",
    "es": "Mosul",
    "where": [
@@ -18980,10 +19762,25 @@
    ]
   },
   {
+   "en": "Mother-of-pearl clouds",
+   "es": "Nubes nacaradas",
+   "where": [
+    "src/air/model.ts:133"
+   ]
+  },
+  {
    "en": "Mount",
    "es": "Montura",
    "where": [
     "src/sky/scope-views.ts:280"
+   ]
+  },
+  {
+   "en": "Mount Everest",
+   "es": "Monte Everest",
+   "where": [
+    "src/air/model.ts:110",
+    "src/layers/packs/air.ts:82"
    ]
   },
   {
@@ -19305,6 +20102,13 @@
     "src/sky/scope-views.ts:46",
     "src/sky/sky.ts:42",
     "src/sky/tonight.ts:68"
+   ]
+  },
+  {
+   "en": "NOAA’s forecast for {0}, updated {1}",
+   "es": "Pronóstico de la NOAA para las {0}, actualizado {1}",
+   "where": [
+    "src/layers/packs/air.ts:306"
    ]
   },
   {
@@ -19752,6 +20556,13 @@
    ]
   },
   {
+   "en": "Near the poles on dark, clear nights, strongest a few days after a storm on the Sun. The map shows where it is glowing now and where you could see it.",
+   "es": "Cerca de los polos en noches oscuras y despejadas, más fuertes unos días después de una tormenta en el Sol. El mapa muestra dónde brilla ahora y desde dónde se vería.",
+   "where": [
+    "src/air/sky.ts:71"
+   ]
+  },
+  {
    "en": "Near the south pole",
    "es": "Cerca del polo sur",
    "where": [
@@ -19998,7 +20809,7 @@
    "en": "New achievement",
    "es": "Nuevo logro",
    "where": [
-    "src/features.ts:261"
+    "src/features.ts:263"
    ]
   },
   {
@@ -20163,6 +20974,14 @@
    "where": [
     "src/layers/packs/climate.ts:182",
     "src/layers/packs/climate.ts:193"
+   ]
+  },
+  {
+   "en": "Night-shining clouds",
+   "es": "Nubes noctilucentes",
+   "where": [
+    "src/air/model.ts:137",
+    "src/air/sky.ts:76"
    ]
   },
   {
@@ -20389,6 +21208,13 @@
    "es": "Aún no hay vida: no existe la Tierra.",
    "where": [
     "src/deeptime/deeptime.ts:1078"
+   ]
+  },
+  {
+   "en": "No measurement here that day",
+   "es": "No hay medida aquí ese día",
+   "where": [
+    "src/layers/packs/air.ts:447"
    ]
   },
   {
@@ -20668,6 +21494,14 @@
    ]
   },
   {
+   "en": "None.",
+   "es": "Ninguna.",
+   "where": [
+    "src/air/sky.ts:45",
+    "src/air/sky.ts:63"
+   ]
+  },
+  {
    "en": "None: the nearest bright one, {0}, was {1}° away",
    "es": "Ninguna: la brillante más cercana, {0}, estaba a {1}°",
    "where": [
@@ -20686,6 +21520,7 @@
    "es": "Normal",
    "where": [
     "src/guide/export.ts:22",
+    "src/layers/packs/air.ts:415",
     "src/master/master.ts:83"
    ]
   },
@@ -21054,6 +21889,13 @@
    "es": "Nada especial en las próximas semanas.",
    "where": [
     "src/sky/scope-extras.ts:110"
+   ]
+  },
+  {
+   "en": "Nothing stays here: too high for planes and balloons, too low for satellites. Only rockets pass through, so it is the least explored layer.",
+   "es": "Nada se queda aquí: demasiado alta para aviones y globos, demasiado baja para satélites. Solo la cruzan cohetes, así que es la capa menos explorada.",
+   "where": [
+    "src/air/sky.ts:46"
    ]
   },
   {
@@ -21801,7 +22643,7 @@
    "es": "Tal día como hoy",
    "where": [
     "src/addons/learn.ts:140",
-    "src/features.ts:174",
+    "src/features.ts:175",
     "src/learn/learn.ts:297",
     "src/learn/learn.ts:2932"
    ]
@@ -21986,6 +22828,13 @@
    "es": "Solo se pueden cruzar algunos países: hay que saber cuáles.",
    "where": [
     "src/play/hop.ts:138"
+   ]
+  },
+  {
+   "en": "Only the astronauts on the Space Station, 420 km up.",
+   "es": "Solo los astronautas de la Estación Espacial, a 420 km.",
+   "where": [
+    "src/air/sky.ts:54"
    ]
   },
   {
@@ -22478,6 +23327,13 @@
    ]
   },
   {
+   "en": "Over Antarctica each spring (September to November) the ozone thins into a hole; it is slowly healing since the Montreal Protocol of 1987 banned the gases that eat it.",
+   "es": "Sobre la Antártida cada primavera (septiembre a noviembre) el ozono se adelgaza en un agujero; se está curando poco a poco desde que el Protocolo de Montreal de 1987 prohibió los gases que lo destruyen.",
+   "where": [
+    "src/air/sky.ts:72"
+   ]
+  },
+  {
    "en": "Over North America and northern Europe, besides Greenland and Antarctica",
    "es": "Sobre América del Norte y el norte de Europa, además de Groenlandia y la Antártida",
    "where": [
@@ -22548,6 +23404,28 @@
    ]
   },
   {
+   "en": "Oxygen in a breath",
+   "es": "Oxígeno en una respiración",
+   "where": [
+    "src/air/sky.ts:203",
+    "src/layers/packs/air.ts:129"
+   ]
+  },
+  {
+   "en": "Oxygen in a breath, compared with the sea shore",
+   "es": "Oxígeno en una respiración, comparado con la costa",
+   "where": [
+    "src/layers/packs/air.ts:145"
+   ]
+  },
+  {
+   "en": "Oxygen in a breath: {0} of the sea shore’s",
+   "es": "Oxígeno en una respiración: {0} del de la costa",
+   "where": [
+    "src/air/climb.ts:85"
+   ]
+  },
+  {
    "en": "Oxygen in the air",
    "es": "Oxígeno en el aire",
    "where": [
@@ -22565,7 +23443,15 @@
    "en": "Ozone layer",
    "es": "Capa de ozono",
    "where": [
+    "src/air/sky.ts:263",
     "src/deeptime/deeptime.ts:679"
+   ]
+  },
+  {
+   "en": "Ozone stops most of the Sun’s ultraviolet light, which burns skin and harms eyes and plants. Where it is thin, more of it reaches the ground.",
+   "es": "El ozono detiene casi toda la luz ultravioleta del Sol, que quema la piel y daña los ojos y las plantas. Donde es delgada, llega más al suelo.",
+   "where": [
+    "src/layers/packs/air.ts:444"
    ]
   },
   {
@@ -22862,6 +23748,13 @@
    "es": "Eclipse parcial de Sol",
    "where": [
     "src/sky/scope-extras.ts:63"
+   ]
+  },
+  {
+   "en": "Particles from the Sun make the air glow 100 to 300 km up: green from oxygen low down, red from oxygen higher, purple from nitrogen at the bottom edge.",
+   "es": "Partículas del Sol hacen brillar el aire a 100–300 km: verde del oxígeno abajo, rojo del oxígeno más arriba, morado del nitrógeno en el borde inferior.",
+   "where": [
+    "src/air/model.ts:138"
    ]
   },
   {
@@ -24133,9 +25026,9 @@
    "en": "Put it on the map",
    "es": "Ponlo en el mapa",
    "where": [
-    "src/features.ts:129",
-    "src/features.ts:162",
-    "src/features.ts:201",
+    "src/features.ts:130",
+    "src/features.ts:163",
+    "src/features.ts:202",
     "src/onmap/onmap.ts:82",
     "src/onmap/onmap.ts:382"
    ]
@@ -24152,7 +25045,7 @@
    "en": "Put it on the map: today",
    "es": "Ponlo en el mapa: hoy",
    "where": [
-    "src/features.ts:203",
+    "src/features.ts:204",
     "src/onmap/onmap.ts:649"
    ]
   },
@@ -24312,6 +25205,13 @@
    "es": "Raptores en el Gobi",
    "where": [
     "src/learn/tours.ts:441"
+   ]
+  },
+  {
+   "en": "Rare rainbow-coloured clouds at 15 to 25 km, over the poles in winter, glowing after sunset. They help to make the ozone hole.",
+   "es": "Raras nubes irisadas a 15–25 km, sobre los polos en invierno, que brillan tras la puesta del sol. Ayudan a formar el agujero de ozono.",
+   "where": [
+    "src/air/model.ts:133"
    ]
   },
   {
@@ -24518,6 +25418,13 @@
    ]
   },
   {
+   "en": "Red flashes 50 to 90 km up, above big thunderstorms, lasting a few thousandths of a second. Pilots told of them for a century before a camera caught one in 1989.",
+   "es": "Destellos rojos a 50–90 km, sobre grandes tormentas, que duran unas milésimas de segundo. Los pilotos hablaban de ellos un siglo antes de que una cámara captara uno en 1989.",
+   "where": [
+    "src/air/model.ts:135"
+   ]
+  },
+  {
    "en": "Red light",
    "es": "Luz roja",
    "where": [
@@ -24581,8 +25488,8 @@
    "en": "Region of the day",
    "es": "Región del día",
    "where": [
-    "src/features.ts:151",
-    "src/features.ts:191",
+    "src/features.ts:152",
+    "src/features.ts:192",
     "src/fill/fill.ts:490",
     "src/fill/fill.ts:883"
    ]
@@ -24673,42 +25580,42 @@
    "en": "Remind me of Put it on the map’s puzzle",
    "es": "Recuérdame el reto de Ponlo en el mapa",
    "where": [
-    "src/features.ts:202"
+    "src/features.ts:203"
    ]
   },
   {
    "en": "Remind me of the Daily challenge",
    "es": "Recuérdame el Reto del día",
    "where": [
-    "src/features.ts:182"
+    "src/features.ts:183"
    ]
   },
   {
    "en": "Remind me of the country of the day",
    "es": "Recuérdame el país del día",
    "where": [
-    "src/features.ts:197"
+    "src/features.ts:198"
    ]
   },
   {
    "en": "Remind me of the map games’ puzzles",
    "es": "Recuérdame los retos de los juegos en el mapa",
    "where": [
-    "src/features.ts:207"
+    "src/features.ts:208"
    ]
   },
   {
    "en": "Remind me of the region of the day",
    "es": "Recuérdame la región del día",
    "where": [
-    "src/features.ts:192"
+    "src/features.ts:193"
    ]
   },
   {
    "en": "Remind me to practise {0}",
    "es": "Recuérdame practicar {0}",
    "where": [
-    "src/features.ts:187"
+    "src/features.ts:188"
    ]
   },
   {
@@ -24724,7 +25631,7 @@
    "en": "Reminders",
    "es": "Recordatorios",
    "where": [
-    "src/features.ts:179",
+    "src/features.ts:180",
     "src/today/reminders.ts:375"
    ]
   },
@@ -25295,6 +26202,13 @@
    ]
   },
   {
+   "en": "Rüppell’s vulture",
+   "es": "Buitre moteado",
+   "where": [
+    "src/air/model.ts:131"
+   ]
+  },
+  {
    "en": "S",
    "es": "S",
    "where": [
@@ -25333,6 +26247,13 @@
    "es": "SEAT, Pixar, KFC…: ¿qué empresa es dueña de cada una?",
    "where": [
     "src/learn/learn.ts:432"
+   ]
+  },
+  {
+   "en": "SR-71 Blackbird",
+   "es": "SR-71 Blackbird",
+   "where": [
+    "src/air/model.ts:116"
    ]
   },
   {
@@ -26230,6 +27151,13 @@
    ]
   },
   {
+   "en": "Seen low on the horizon from here, on a dark clear night",
+   "es": "Se ve baja en el horizonte desde aquí, en una noche oscura y despejada",
+   "where": [
+    "src/layers/packs/air.ts:315"
+   ]
+  },
+  {
    "en": "Seen near here most often",
    "es": "Lo más visto cerca de aquí",
    "where": [
@@ -26528,6 +27456,21 @@
    ]
   },
   {
+   "en": "Shooting stars",
+   "es": "Estrellas fugaces",
+   "where": [
+    "src/air/model.ts:136",
+    "src/air/sky.ts:75"
+   ]
+  },
+  {
+   "en": "Shooting stars burn up here, and the highest clouds, night-shining clouds, form at about 83 km.",
+   "es": "Aquí arden las estrellas fugaces, y las nubes más altas, las noctilucentes, se forman a unos 83 km.",
+   "where": [
+    "src/air/sky.ts:47"
+   ]
+  },
+  {
    "en": "Shops and consumer goods",
    "es": "Comercio y bienes de consumo",
    "where": [
@@ -26578,6 +27521,13 @@
    "es": "Mostrar reloj",
    "where": [
     "src/app/i18n.ts:73"
+   ]
+  },
+  {
+   "en": "Show day and night",
+   "es": "Mostrar el día y la noche",
+   "where": [
+    "src/layers/packs/air.ts:318"
    ]
   },
   {
@@ -26852,6 +27802,13 @@
    ]
   },
   {
+   "en": "Silvery-blue ripples low in the north (or south) an hour or two after sunset, in the weeks around midsummer, at 50° to 70° from the Equator.",
+   "es": "Ondas azul plateado bajas hacia el norte (o el sur) una o dos horas tras la puesta del sol, en las semanas alrededor del solsticio de verano, entre 50° y 70° del ecuador.",
+   "where": [
+    "src/air/sky.ts:76"
+   ]
+  },
+  {
    "en": "Simple, with cities",
    "es": "Sencillo, con ciudades",
    "where": [
@@ -26982,21 +27939,21 @@
    "en": "Six places in {0} to put on the map",
    "es": "Seis lugares de {0} para poner en el mapa",
    "where": [
-    "src/features.ts:203"
+    "src/features.ts:204"
    ]
   },
   {
    "en": "Six places of a country to put on the map, Wordle style",
    "es": "Seis lugares de un país para poner en el mapa, al estilo Wordle",
    "where": [
-    "src/features.ts:129"
+    "src/features.ts:130"
    ]
   },
   {
    "en": "Six places to put on the map",
    "es": "Seis lugares para poner en el mapa",
    "where": [
-    "src/features.ts:203"
+    "src/features.ts:204"
    ]
   },
   {
@@ -27317,7 +28274,7 @@
    "en": "Something from the past that we still use today",
    "es": "Algo del pasado que todavía usamos hoy",
    "where": [
-    "src/features.ts:247"
+    "src/features.ts:249"
    ]
   },
   {
@@ -27463,6 +28420,14 @@
    ]
   },
   {
+   "en": "Space Station",
+   "es": "Estación Espacial",
+   "where": [
+    "src/air/model.ts:122",
+    "src/air/sky.ts:253"
+   ]
+  },
+  {
    "en": "Space Station (live)",
    "es": "Estación Espacial (en vivo)",
    "where": [
@@ -27510,6 +28475,13 @@
    "es": "Historias del espacio",
    "where": [
     "src/space/space.ts:166"
+   ]
+  },
+  {
+   "en": "Space: no air to breathe, and to stay up you must circle the Earth at about 28,000 km/h.",
+   "es": "El espacio: no hay aire para respirar, y para no caer hay que dar vueltas a la Tierra a unos 28 000 km/h.",
+   "where": [
+    "src/air/model.ts:91"
    ]
   },
   {
@@ -27638,6 +28610,20 @@
    ]
   },
   {
+   "en": "Sprites",
+   "es": "Duendes rojos",
+   "where": [
+    "src/air/model.ts:135"
+   ]
+  },
+  {
+   "en": "Sprites and blue jets",
+   "es": "Duendes rojos y chorros azules",
+   "where": [
+    "src/air/sky.ts:80"
+   ]
+  },
+  {
    "en": "Squares of about 150 km where people have shared sightings of it growing wild since 1970 (GBIF, open-licence records; no garden plants). Darker: more sightings, which also means more people looking.",
    "es": "Cuadros de unos 150 km donde se han compartido avistamientos de ella creciendo silvestre desde 1970 (GBIF, registros con licencia abierta; sin plantas de jardín). Más oscuro: más avistamientos, lo que también significa más gente observando.",
    "where": [
@@ -27656,6 +28642,13 @@
    "es": "Squaw Valley 1960",
    "where": [
     "src/learn/tours.ts:493"
+   ]
+  },
+  {
+   "en": "Squeezed to the pressure at the ground",
+   "es": "Apretado a la presión del suelo",
+   "where": [
+    "src/layers/packs/air.ts:452"
    ]
   },
   {
@@ -27749,6 +28742,13 @@
    "es": "Observador de estrellas",
    "where": [
     "src/learn/progress.ts:151"
+   ]
+  },
+  {
+   "en": "Starlink",
+   "es": "Starlink",
+   "where": [
+    "src/air/model.ts:124"
    ]
   },
   {
@@ -28105,6 +29105,13 @@
    "es": "Estrasburgo, 1647",
    "where": [
     "src/learn/tours.ts:375"
+   ]
+  },
+  {
+   "en": "Stratosphere",
+   "es": "Estratosfera",
+   "where": [
+    "src/air/model.ts:65"
    ]
   },
   {
@@ -28650,6 +29657,13 @@
    ]
   },
   {
+   "en": "Tap anywhere to climb from the ground up to space: the cold, the air and the oxygen at every height, what lives and flies there, and how high a person could go.",
+   "es": "Toca cualquier lugar para subir del suelo al espacio: el frío, el aire y el oxígeno a cada altura, lo que vive y vuela allí, y hasta dónde podría llegar una persona.",
+   "where": [
+    "src/air/sky.ts:179"
+   ]
+  },
+  {
    "en": "Tap anywhere to move the point. Its card has the coordinates and more.",
    "es": "Toca cualquier lugar para mover el punto. Su tarjeta tiene las coordenadas y más.",
    "where": [
@@ -28756,6 +29770,13 @@
    "es": "Toca la capital de {0}",
    "where": [
     "src/master/master.ts:850"
+   ]
+  },
+  {
+   "en": "Tap the column for the cold, the air and what a person could do at that height; tap a name for its story.",
+   "es": "Toca la columna para ver el frío, el aire y lo que podría hacer una persona a esa altura; toca un nombre para su historia.",
+   "where": [
+    "src/air/sky.ts:192"
    ]
   },
   {
@@ -29063,6 +30084,7 @@
    "en": "Temperature",
    "es": "Temperatura",
    "where": [
+    "src/air/sky.ts:202",
     "src/space/space.ts:370"
    ]
   },
@@ -29092,6 +30114,13 @@
    "es": "Temperatura del espacio",
    "where": [
     "src/deeptime/deeptime.ts:636"
+   ]
+  },
+  {
+   "en": "Temperatures are the world’s average at each height; the air of a place can be warmer or colder.",
+   "es": "Las temperaturas son el promedio del mundo a cada altura; el aire de un lugar puede ser más cálido o más frío.",
+   "where": [
+    "src/air/sky.ts:193"
    ]
   },
   {
@@ -29786,6 +30815,13 @@
    "es": "La Tierra: por dentro, el clima y el tiempo profundo",
    "where": [
     "src/ui/credits.ts:16"
+   ]
+  },
+  {
+   "en": "The Earth’s magnetic field reaches 60,000 km towards the Sun and much further behind, turning aside the wind of particles from the Sun. Two belts of trapped particles, the Van Allen belts, circle at about 1,000 to 6,000 km and 13,000 to 60,000 km; spacecraft cross them quickly.",
+   "es": "El campo magnético de la Tierra llega a 60 000 km hacia el Sol y mucho más por detrás, desviando el viento de partículas del Sol. Dos cinturones de partículas atrapadas, los cinturones de Van Allen, giran a unos 1000–6000 km y 13 000–60 000 km; las naves los cruzan deprisa.",
+   "where": [
+    "src/air/sky.ts:218"
    ]
   },
   {
@@ -30715,6 +31751,20 @@
    ]
   },
   {
+   "en": "The Space Station",
+   "es": "La Estación Espacial",
+   "where": [
+    "src/air/sky.ts:74"
+   ]
+  },
+  {
+   "en": "The Space Station, the Hubble telescope and thousands of satellites in low orbit, all slowly braked by the last of the air.",
+   "es": "La Estación Espacial, el telescopio Hubble y miles de satélites en órbita baja, todos frenados poco a poco por lo último del aire.",
+   "where": [
+    "src/air/sky.ts:55"
+   ]
+  },
+  {
    "en": "The Summer Palace, 1750",
    "es": "El Palacio de Verano, 1750",
    "where": [
@@ -30986,10 +32036,45 @@
    ]
   },
   {
+   "en": "The air around the globe to scale",
+   "es": "El aire alrededor del globo a escala",
+   "where": [
+    "src/air/sky.ts:161"
+   ]
+  },
+  {
+   "en": "The air has a fifth oxygen at any height, but up high it is thinner, so each breath holds less.",
+   "es": "El aire tiene una quinta parte de oxígeno a cualquier altura, pero arriba es más ligero, así que cada respiración trae menos.",
+   "where": [
+    "src/layers/packs/air.ts:146"
+   ]
+  },
+  {
+   "en": "The air is layered by how its temperature changes as you climb: colder, then warmer, then colder, then hotter. Half of it is below 5.5 km; 99 % below 30 km.",
+   "es": "El aire tiene capas según cómo cambia su temperatura al subir: más frío, luego más cálido, luego más frío, luego más caliente. La mitad está por debajo de 5,5 km; el 99 % por debajo de 30 km.",
+   "where": [
+    "src/air/sky.ts:208"
+   ]
+  },
+  {
    "en": "The air is richer in oxygen than today: fires burn fiercely.",
    "es": "El aire tiene más oxígeno que hoy: los incendios arden con furia.",
    "where": [
     "src/deeptime/deeptime.ts:38"
+   ]
+  },
+  {
+   "en": "The air itself glows faintly at night, mostly at 85 to 100 km: no night sky is ever fully dark. Astronauts see it as a thin green band.",
+   "es": "El propio aire brilla débilmente de noche, sobre todo a 85–100 km: ningún cielo nocturno es del todo oscuro. Los astronautas lo ven como una fina banda verde.",
+   "where": [
+    "src/air/model.ts:139"
+   ]
+  },
+  {
+   "en": "The air scatters blue light more than red, so blue comes from every part of the sky; at sunset the light crosses so much air that only the reds get through. From 20 km up the sky is nearly black.",
+   "es": "El aire dispersa más la luz azul que la roja, así que el azul llega de todo el cielo; al atardecer la luz cruza tanto aire que solo pasan los rojos. Desde 20 km el cielo es casi negro.",
+   "where": [
+    "src/air/sky.ts:78"
    ]
   },
   {
@@ -31054,6 +32139,13 @@
    "where": [
     "src/learn/tours.ts:453",
     "src/then/when.ts:117"
+   ]
+  },
+  {
+   "en": "The aurora glows here, 100 to 300 km up, and radio waves bounce off its charged air, the ionosphere, round the curve of the Earth.",
+   "es": "Aquí brillan las auroras, a 100–300 km, y las ondas de radio rebotan en su aire cargado, la ionosfera, alrededor de la curva de la Tierra.",
+   "where": [
+    "src/air/sky.ts:56"
    ]
   },
   {
@@ -31346,6 +32438,13 @@
    ]
   },
   {
+   "en": "The coldest place in the Earth’s air: down to about −90 °C at its top, and −130 °C over the summer pole.",
+   "es": "El lugar más frío del aire de la Tierra: hasta unos −90 °C en su techo, y −130 °C sobre el polo en verano.",
+   "where": [
+    "src/air/sky.ts:43"
+   ]
+  },
+  {
    "en": "The coldest point of the last ice age",
    "es": "El momento más frío de la última glaciación",
    "where": [
@@ -31497,6 +32596,21 @@
    "es": "Días y horarios de apertura de cada lugar, cuáles requieren reservar entradas con anticipación y cuánto tiempo dedicar a cada uno.",
    "where": [
     "src/guide/export.ts:68"
+   ]
+  },
+  {
+   "en": "The death zone",
+   "es": "La zona de la muerte",
+   "where": [
+    "src/air/model.ts:111",
+    "src/layers/packs/air.ts:67"
+   ]
+  },
+  {
+   "en": "The death zone and above: without bottled oxygen, hours at the most; higher up, a cabin with pressure is needed.",
+   "es": "La zona de la muerte y más arriba: sin oxígeno embotellado, unas horas como mucho; más arriba hace falta una cabina presurizada.",
+   "where": [
+    "src/air/model.ts:89"
    ]
   },
   {
@@ -31701,6 +32815,20 @@
    "es": "La cara oculta: Chang’e 4",
    "where": [
     "src/learn/tours.ts:840"
+   ]
+  },
+  {
+   "en": "The fastest jet flew at about 26 km and 3,500 km/h; its pilots wore space suits.",
+   "es": "El avión a reacción más rápido volaba a unos 26 km y 3500 km/h; sus pilotos usaban trajes espaciales.",
+   "where": [
+    "src/air/model.ts:116"
+   ]
+  },
+  {
+   "en": "The few atoms here are hot, but they hardly ever meet.",
+   "es": "Los pocos átomos aquí están calientes, pero casi nunca se encuentran.",
+   "where": [
+    "src/air/sky.ts:61"
    ]
   },
   {
@@ -32146,10 +33274,31 @@
    ]
   },
   {
+   "en": "The green flash",
+   "es": "El rayo verde",
+   "where": [
+    "src/air/sky.ts:79"
+   ]
+  },
+  {
    "en": "The grid of the Earth on any projection, finer as you zoom in, with the Equator, the tropics and the polar circles, the coordinates of the map’s centre, and the UTM grid.",
    "es": "La cuadrícula de la Tierra en cualquier proyección, más fina al acercarte, con el ecuador, los trópicos y los círculos polares, las coordenadas del centro del mapa y la cuadrícula UTM.",
    "where": [
     "src/layers/packs/coords.ts:114"
+   ]
+  },
+  {
+   "en": "The ground here is about {0} up: a breath holds {1} of the oxygen it would at the sea shore. The top of the weather is about {2} up.",
+   "es": "El suelo aquí está a unos {0}: una respiración tiene {1} del oxígeno que tendría en la costa. El techo del clima está a unos {2}.",
+   "where": [
+    "src/air/sky.ts:191"
+   ]
+  },
+  {
+   "en": "The ground here, {0}",
+   "es": "El suelo aquí, {0}",
+   "where": [
+    "src/air/climb.ts:48"
    ]
   },
   {
@@ -32230,10 +33379,31 @@
    ]
   },
   {
+   "en": "The highest bird ever recorded: one hit an airliner at 11,300 m over Côte d’Ivoire in 1973.",
+   "es": "El ave más alta registrada: una chocó con un avión a 11 300 m sobre Costa de Marfil en 1973.",
+   "where": [
+    "src/air/model.ts:131"
+   ]
+  },
+  {
+   "en": "The highest clouds, ice on meteor dust at about 83 km. Seen in summer at 50° to 70° from the Equator, glowing blue after the sun has set.",
+   "es": "Las nubes más altas, hielo sobre polvo de meteoros a unos 83 km. Se ven en verano entre 50° y 70° del ecuador, con un brillo azul tras la puesta del sol.",
+   "where": [
+    "src/air/model.ts:137"
+   ]
+  },
+  {
    "en": "The historian Sima Qian wrote that 700,000 conscripted workers built the tomb. The soldiers were once brightly painted, but in Xi’an’s dry air the paint can curl seconds after they are dug up.",
    "es": "El historiador Sima Qian escribió que 700 000 trabajadores forzados construyeron la tumba. Los soldados estaban pintados de colores vivos, pero en el aire seco de Xi’an la pintura se riza en segundos al desenterrarlos.",
    "where": [
     "src/learn/tours.ts:277"
+   ]
+  },
+  {
+   "en": "The hole at its biggest (1 October)",
+   "es": "El agujero en su máximo (1 de octubre)",
+   "where": [
+    "src/layers/packs/air.ts:425"
    ]
   },
   {
@@ -32265,6 +33435,13 @@
    ]
   },
   {
+   "en": "The instrument reads sunlight scattered by the air, so it cannot measure where the Sun is too low, as in the polar night.",
+   "es": "El instrumento lee la luz del Sol dispersada por el aire, así que no puede medir donde el Sol está demasiado bajo, como en la noche polar.",
+   "where": [
+    "src/layers/packs/air.ts:447"
+   ]
+  },
+  {
    "en": "The inventions made by then, with the ones new at the time ringed",
    "es": "Los inventos hechos hasta entonces, con anillo los que eran nuevos en ese momento",
    "where": [
@@ -32290,6 +33467,13 @@
    "es": "El Mundial de la dictadura, 1978",
    "where": [
     "src/learn/tours.ts:334"
+   ]
+  },
+  {
+   "en": "The land coloured by how much oxygen a breath holds there, from the sea shore to the death zone; where people live high up and where no one can. Tap the land for its height, its oxygen and where water boils.",
+   "es": "La tierra coloreada según cuánto oxígeno hay en una respiración, de la costa a la zona de la muerte; dónde vive gente en las alturas y dónde nadie puede. Toca la tierra para ver su altura, su oxígeno y a qué temperatura hierve el agua.",
+   "where": [
+    "src/layers/packs/air.ts:93"
    ]
   },
   {
@@ -32332,6 +33516,20 @@
    "es": "Las últimas vaquitas",
    "where": [
     "src/learn/tours.ts:763"
+   ]
+  },
+  {
+   "en": "The latest day measured",
+   "es": "El último día medido",
+   "where": [
+    "src/layers/packs/air.ts:424"
+   ]
+  },
+  {
+   "en": "The layers",
+   "es": "Las capas",
+   "where": [
+    "src/air/sky.ts:158"
    ]
   },
   {
@@ -32730,6 +33928,45 @@
    ]
   },
   {
+   "en": "The ozone here",
+   "es": "El ozono aquí",
+   "where": [
+    "src/layers/packs/air.ts:451"
+   ]
+  },
+  {
+   "en": "The ozone hole",
+   "es": "El agujero de ozono",
+   "where": [
+    "src/layers/packs/air.ts:415"
+   ]
+  },
+  {
+   "en": "The ozone layer",
+   "es": "La capa de ozono",
+   "where": [
+    "src/air/model.ts:132",
+    "src/air/sky.ts:72",
+    "src/layers/packs/air.ts:419",
+    "src/layers/packs/air.ts:460",
+    "src/layers/packs/air.ts:460"
+   ]
+  },
+  {
+   "en": "The ozone layer and its hole",
+   "es": "La capa de ozono y su agujero",
+   "where": [
+    "src/air/sky.ts:72"
+   ]
+  },
+  {
+   "en": "The ozone layer is here, at 15 to 35 km. The sky above it turns dark blue, then black, even in daytime.",
+   "es": "La capa de ozono está aquí, a 15–35 km. El cielo por encima se vuelve azul oscuro, luego negro, incluso de día.",
+   "where": [
+    "src/air/sky.ts:38"
+   ]
+  },
+  {
    "en": "The people alive then, where they were born",
    "es": "Las personas que vivían entonces, donde nacieron",
    "where": [
@@ -33125,6 +34362,14 @@
    ]
   },
   {
+   "en": "The sky above",
+   "es": "El cielo sobre nosotros",
+   "where": [
+    "src/air/sky.ts:99",
+    "src/air/sky.ts:163"
+   ]
+  },
+  {
    "en": "The sky behind it at {0}: {1} mag/arcsec², stars to magnitude {2} there.",
    "es": "El cielo detrás a las {0}: {1} mag/arcseg², estrellas hasta magnitud {2} ahí.",
    "where": [
@@ -33138,6 +34383,13 @@
     "src/sky/scope-guide.ts:123",
     "src/sky/scope-views.ts:151",
     "src/sky/scope-yoursky.ts:362"
+   ]
+  },
+  {
+   "en": "The sky here now",
+   "es": "El cielo aquí ahora",
+   "where": [
+    "src/layers/packs/air.ts:295"
    ]
   },
   {
@@ -33304,6 +34556,13 @@
    ]
   },
   {
+   "en": "The tallest storm clouds",
+   "es": "Las nubes de tormenta más altas",
+   "where": [
+    "src/air/model.ts:130"
+   ]
+  },
+  {
    "en": "The tallest volcano in the solar system, about 22 km above its plains and as wide as Arizona.",
    "es": "El volcán más alto del sistema solar, unos 22 km sobre sus llanuras y tan ancho como Arizona.",
    "where": [
@@ -33385,6 +34644,13 @@
    "es": "Las fosas (más de 6 000 m)",
    "where": [
     "src/learn/learn.ts:1523"
+   ]
+  },
+  {
+   "en": "The tropopause, about {0} up at this latitude: 17 km over the Equator, 9 km over the poles.",
+   "es": "La tropopausa, a unos {0} a esta latitud: 17 km sobre el ecuador, 9 km sobre los polos.",
+   "where": [
+    "src/air/climb.ts:50"
    ]
   },
   {
@@ -33830,10 +35096,24 @@
    ]
   },
   {
+   "en": "Thermosphere",
+   "es": "Termosfera",
+   "where": [
+    "src/air/model.ts:67"
+   ]
+  },
+  {
    "en": "These two countries are not joined by land.",
    "es": "Estos dos países no están unidos por tierra.",
    "where": [
     "src/play/hop.ts:195"
+   ]
+  },
+  {
+   "en": "They fly over the Himalaya; tracked at 7,290 m. Their blood holds oxygen better than ours.",
+   "es": "Cruzan el Himalaya; seguidos a 7290 m. Su sangre retiene el oxígeno mejor que la nuestra.",
+   "where": [
+    "src/air/model.ts:129"
    ]
   },
   {
@@ -33848,6 +35128,13 @@
    "es": "Van en el plan que copias o descargas, para que un asistente planee con ellos. Se guardan en este dispositivo.",
    "where": [
     "src/guide/export.ts:121"
+   ]
+  },
+  {
+   "en": "Thick",
+   "es": "Gruesa",
+   "where": [
+    "src/layers/packs/air.ts:415"
    ]
   },
   {
@@ -33868,7 +35155,29 @@
    "en": "Thin",
    "es": "Delgada",
    "where": [
-    "src/deeptime/deeptime.ts:679"
+    "src/deeptime/deeptime.ts:679",
+    "src/layers/packs/air.ts:415"
+   ]
+  },
+  {
+   "en": "Thin air",
+   "es": "Aire fino",
+   "where": [
+    "src/air/sky.ts:73"
+   ]
+  },
+  {
+   "en": "Thin air: oxygen up high",
+   "es": "Aire fino: el oxígeno en las alturas",
+   "where": [
+    "src/layers/packs/air.ts:92"
+   ]
+  },
+  {
+   "en": "Things to see in our sky, from the clouds to the satellites, and the maps that show where.",
+   "es": "Cosas para ver en nuestro cielo, de las nubes a los satélites, y los mapas que muestran dónde.",
+   "where": [
+    "src/air/sky.ts:223"
    ]
   },
   {
@@ -34283,6 +35592,13 @@
    ]
   },
   {
+   "en": "Thousands of internet satellites at about 550 km; just after sunset they cross the sky like a string of pearls.",
+   "es": "Miles de satélites de internet a unos 550 km; justo después del atardecer cruzan el cielo como un collar de perlas.",
+   "where": [
+    "src/air/model.ts:124"
+   ]
+  },
+  {
    "en": "Threatened (vulnerable, endangered, critically)",
    "es": "Amenazadas (vulnerables, en peligro, en peligro crítico)",
    "where": [
@@ -34308,6 +35624,13 @@
    "es": "Tres corazones, un combo y un poder cada 10 seguidos · récord {0}",
    "where": [
     "src/master/master.ts:1283"
+   ]
+  },
+  {
+   "en": "Three quarters of all the air and almost all its water vapour.",
+   "es": "Tres cuartas partes de todo el aire y casi todo su vapor de agua.",
+   "where": [
+    "src/air/sky.ts:26"
    ]
   },
   {
@@ -34561,6 +35884,13 @@
    ]
   },
   {
+   "en": "To scale: all the air we breathe is in this thin skin",
+   "es": "A escala: todo el aire que respiramos está en esta fina piel",
+   "where": [
+    "src/air/sky.ts:267"
+   ]
+  },
+  {
    "en": "To the ends of the Earth",
    "es": "A los confines de la Tierra",
    "where": [
@@ -34610,7 +35940,7 @@
    "en": "Today in deep time",
    "es": "Hoy en el tiempo profundo",
    "where": [
-    "src/features.ts:239"
+    "src/features.ts:241"
    ]
   },
   {
@@ -34736,7 +36066,7 @@
    "en": "Today’s goal: {0} of {1} answers",
    "es": "Meta de hoy: {0} de {1} respuestas",
    "where": [
-    "src/features.ts:144"
+    "src/features.ts:145"
    ]
   },
   {
@@ -34814,11 +36144,11 @@
    "en": "Tonight’s sky",
    "es": "El cielo de esta noche",
    "where": [
-    "src/features.ts:243",
+    "src/air/sky.ts:75",
+    "src/features.ts:245",
     "src/sky/sky.ts:362",
     "src/sky/tonight.ts:114",
-    "src/sky/tonight.ts:121",
-    "src/sky/tonight.ts:125"
+    "src/sky/tonight.ts:121"
    ]
   },
   {
@@ -34848,6 +36178,20 @@
    "where": [
     "src/compare/compare.ts:220",
     "src/compare/compare.ts:350"
+   ]
+  },
+  {
+   "en": "Too high to live",
+   "es": "Demasiado alto para vivir",
+   "where": [
+    "src/layers/packs/air.ts:66"
+   ]
+  },
+  {
+   "en": "Too high to live: the body slowly wears down. Climbers stay a few weeks.",
+   "es": "Demasiado alto para vivir: el cuerpo se va desgastando. Los alpinistas pasan unas semanas.",
+   "where": [
+    "src/air/model.ts:88"
    ]
   },
   {
@@ -34883,6 +36227,13 @@
    "es": "Herramientas y técnica",
    "where": [
     "src/legacy/legacy.ts:53"
+   ]
+  },
+  {
+   "en": "Top of the weather here",
+   "es": "Techo del clima aquí",
+   "where": [
+    "src/air/climb.ts:50"
    ]
   },
   {
@@ -35098,6 +36449,13 @@
    "es": "Trópicos: 23,4° N y S, donde el sol puede estar justo encima",
    "where": [
     "src/layers/packs/coords.ts:207"
+   ]
+  },
+  {
+   "en": "Troposphere",
+   "es": "Troposfera",
+   "where": [
+    "src/air/model.ts:64"
    ]
   },
   {
@@ -35334,6 +36692,13 @@
    ]
   },
   {
+   "en": "Twice a day about 900 stations launch them together; they swell as the air thins and burst at 30 to 35 km.",
+   "es": "Dos veces al día unas 900 estaciones los lanzan a la vez; se hinchan al adelgazar el aire y revientan a 30–35 km.",
+   "where": [
+    "src/air/model.ts:117"
+   ]
+  },
+  {
    "en": "Twilight",
    "es": "Crepúsculo",
    "where": [
@@ -35353,6 +36718,13 @@
    "es": "Penumbra (200–1 000 m)",
    "where": [
     "src/learn/learn.ts:1523"
+   ]
+  },
+  {
+   "en": "Twilight: only a bright one shows",
+   "es": "Crepúsculo: solo se ve si es brillante",
+   "where": [
+    "src/layers/packs/air.ts:295"
    ]
   },
   {
@@ -35852,6 +37224,13 @@
    ]
   },
   {
+   "en": "Up to {0}",
+   "es": "Hasta {0}",
+   "where": [
+    "src/layers/packs/air.ts:140"
+   ]
+  },
+  {
    "en": "Up to {0} meteors an hour under a dark sky; the radiant is {1}° up at {2}; {3}.",
    "es": "Hasta {0} meteoros por hora con cielo oscuro; el radiante está a {1}° de altura a las {2}; {3}.",
    "where": [
@@ -36063,6 +37442,27 @@
    "es": "Muy brillante",
    "where": [
     "src/sky/tonight.ts:70"
+   ]
+  },
+  {
+   "en": "Very high: only people adapted over generations live here",
+   "es": "Muy alto: solo vive gente adaptada durante generaciones",
+   "where": [
+    "src/layers/packs/air.ts:65"
+   ]
+  },
+  {
+   "en": "Very high: people live here (the highest town, La Rinconada in Peru, is at about 5,100 m), with bodies adapted over generations.",
+   "es": "Muy alto: hay gente que vive aquí (el pueblo más alto, La Rinconada en Perú, está a unos 5100 m), con cuerpos adaptados durante generaciones.",
+   "where": [
+    "src/air/model.ts:87"
+   ]
+  },
+  {
+   "en": "Very likely and bright",
+   "es": "Muy probable y brillante",
+   "where": [
+    "src/layers/packs/air.ts:313"
    ]
   },
   {
@@ -36311,11 +37711,11 @@
    "en": "W",
    "es": "O",
    "where": [
+    "src/air/sky.ts:186",
     "src/earth/inside.ts:241",
     "src/earth/inside.ts:279",
-    "src/layers/packs/coords.ts:60",
-    "src/layers/packs/inside.ts:148",
-    "src/layers/packs/inside.ts:341"
+    "src/layers/packs/air.ts:47",
+    "src/layers/packs/coords.ts:60"
    ]
   },
   {
@@ -36397,6 +37797,13 @@
    ]
   },
   {
+   "en": "Warmer as you climb, from −55 °C to about 0 °C, because its ozone soaks up the Sun’s ultraviolet light.",
+   "es": "Más cálida al subir, de −55 °C a unos 0 °C, porque su ozono absorbe la luz ultravioleta del Sol.",
+   "where": [
+    "src/air/sky.ts:34"
+   ]
+  },
+  {
    "en": "Warmer than today, with no ice at the poles.",
    "es": "Más cálido que hoy, sin hielo en los polos.",
    "where": [
@@ -36475,6 +37882,27 @@
    ]
   },
   {
+   "en": "Water boils at",
+   "es": "El agua hierve a",
+   "where": [
+    "src/layers/packs/air.ts:130"
+   ]
+  },
+  {
+   "en": "Water boils at {0} °C",
+   "es": "El agua hierve a {0} °C",
+   "where": [
+    "src/air/climb.ts:86"
+   ]
+  },
+  {
+   "en": "Water cannot stay liquid: it boils or freezes away",
+   "es": "El agua no puede seguir líquida: hierve o se congela",
+   "where": [
+    "src/air/climb.ts:86"
+   ]
+  },
+  {
    "en": "Waves struck Japan’s coast though no one there had felt an earthquake. Japanese records and drowned forests in North America later dated a great Cascadia earthquake to 26 January 1700.",
    "es": "Olas golpearon la costa de Japón aunque allí nadie había sentido un terremoto. Los registros japoneses y bosques ahogados de Norteamérica permitieron fechar después un gran terremoto de Cascadia el 26 de enero de 1700.",
    "where": [
@@ -36514,6 +37942,20 @@
    "es": "Debilitada por la viruela y sitiada por los españoles y sus numerosos aliados indígenas, la ciudad cayó el 13 de agosto de 1521. Sobre sus ruinas se construyó la Ciudad de México.",
    "where": [
     "src/learn/tours.ts:154"
+   ]
+  },
+  {
+   "en": "Weather and navigation satellites; GPS at 20,200 km and the geostationary ones at 35,786 km are far beyond it.",
+   "es": "Satélites meteorológicos y de navegación; el GPS a 20 200 km y los geoestacionarios a 35 786 km están mucho más allá.",
+   "where": [
+    "src/air/sky.ts:64"
+   ]
+  },
+  {
+   "en": "Weather balloons",
+   "es": "Globos meteorológicos",
+   "where": [
+    "src/air/model.ts:117"
    ]
   },
   {
@@ -36657,7 +38099,7 @@
    "en": "What happened on this day: events, births and deaths",
    "es": "Lo que pasó un día como hoy: hechos, nacimientos y muertes",
    "where": [
-    "src/features.ts:174"
+    "src/features.ts:175"
    ]
   },
   {
@@ -37387,6 +38829,7 @@
    "en": "Where it is now",
    "es": "Dónde está ahora",
    "where": [
+    "src/air/sky.ts:74",
     "src/sky/scope-guide.ts:111"
    ]
   },
@@ -37511,6 +38954,13 @@
    ]
   },
   {
+   "en": "Where the air is thin",
+   "es": "Donde el aire es fino",
+   "where": [
+    "src/air/sky.ts:73"
+   ]
+  },
+  {
    "en": "Where the elements come from",
    "es": "De dónde vienen los elementos",
    "where": [
@@ -37524,6 +38974,13 @@
    "es": "Dónde estaban los polos magnéticos",
    "where": [
     "src/layers/packs/inside.ts:350"
+   ]
+  },
+  {
+   "en": "Where the northern and southern lights are glowing now and for the next half hour: overhead inside the oval, low on the horizon a little further out. With the Kp index of the magnetic storm. From NOAA’s Space Weather Prediction Center.",
+   "es": "Dónde brillan ahora las auroras boreales y australes y en la próxima media hora: encima dentro del óvalo, bajas en el horizonte un poco más afuera. Con el índice Kp de la tormenta magnética. Del Centro de Predicción del Clima Espacial de la NOAA.",
+   "where": [
+    "src/layers/packs/air.ts:195"
    ]
   },
   {
@@ -38592,6 +40049,13 @@
    ]
   },
   {
+   "en": "Why the sky is blue",
+   "es": "Por qué el cielo es azul",
+   "where": [
+    "src/air/sky.ts:78"
+   ]
+  },
+  {
    "en": "Wide lowland plain",
    "es": "Gran llanura baja",
    "where": [
@@ -39093,6 +40557,13 @@
    ]
   },
   {
+   "en": "X-15 rocket plane",
+   "es": "Avión cohete X-15",
+   "where": [
+    "src/air/model.ts:121"
+   ]
+  },
+  {
    "en": "Xianyang",
    "es": "Xianyang",
    "where": [
@@ -39193,6 +40664,13 @@
    "es": "¡Superaste los {0} de tu amigo!",
    "where": [
     "src/play/hop.ts:451"
+   ]
+  },
+  {
+   "en": "You feel it on the stairs",
+   "es": "Se nota al subir escaleras",
+   "where": [
+    "src/layers/packs/air.ts:63"
    ]
   },
   {
@@ -39702,6 +41180,13 @@
    ]
   },
   {
+   "en": "a magnetic storm: the aurora reaches further from the poles",
+   "es": "una tormenta magnética: la aurora llega más lejos de los polos",
+   "where": [
+    "src/layers/packs/air.ts:304"
+   ]
+  },
+  {
    "en": "a magnitude {0} star",
    "es": "una estrella de magnitud {0}",
    "where": [
@@ -39878,6 +41363,13 @@
    ]
   },
   {
+   "en": "about 12 seconds",
+   "es": "unos 12 segundos",
+   "where": [
+    "src/air/model.ts:80"
+   ]
+  },
+  {
    "en": "about 20,000 km: half the way round",
    "es": "unos 20 000 km: media vuelta",
    "where": [
@@ -39982,6 +41474,13 @@
    "es": "más de {0}{1}",
    "where": [
     "src/compare/compare.ts:228"
+   ]
+  },
+  {
+   "en": "active",
+   "es": "activo",
+   "where": [
+    "src/layers/packs/air.ts:304"
    ]
   },
   {
@@ -40281,6 +41780,15 @@
    ]
   },
   {
+   "ctx": "breathing",
+   "key": "breathing\u0004Air",
+   "en": "Air",
+   "es": "Aire",
+   "where": [
+    "src/air/climb.ts:84"
+   ]
+  },
+  {
    "en": "buildings and architects",
    "es": "edificios y arquitectos",
    "where": [
@@ -40553,6 +42061,7 @@
    "en": "about",
    "es": "unos",
    "where": [
+    "src/air/climb.ts:83",
     "src/ocean/dive.ts:117"
    ]
   },
@@ -41678,6 +43187,13 @@
    ]
   },
   {
+   "en": "of the sea shore",
+   "es": "de la costa",
+   "where": [
+    "src/air/climb.ts:84"
+   ]
+  },
+  {
    "en": "on now",
    "es": "ahora",
    "where": [
@@ -41719,6 +43235,13 @@
    "es": "por la derecha",
    "where": [
     "src/guide/guide.ts:610"
+   ]
+  },
+  {
+   "en": "one part in {0}",
+   "es": "una parte en {0}",
+   "where": [
+    "src/air/model.ts:102"
    ]
   },
   {
@@ -41899,6 +43422,13 @@
    "es": "probablemente",
    "where": [
     "src/artguide/journeys.ts:124"
+   ]
+  },
+  {
+   "en": "quiet",
+   "es": "tranquilo",
+   "where": [
+    "src/layers/packs/air.ts:304"
    ]
   },
   {
@@ -43026,6 +44556,13 @@
    ]
   },
   {
+   "en": "{0} Dobson units",
+   "es": "{0} unidades Dobson",
+   "where": [
+    "src/layers/packs/air.ts:450"
+   ]
+  },
+  {
    "en": "{0} World Heritage sites",
    "es": "{0} sitios del Patrimonio Mundial",
    "where": [
@@ -43066,6 +44603,13 @@
    "es": "{0} y su familia, {1}, entre nuestras plantas.",
    "where": [
     "src/layers/packs/green.ts:216"
+   ]
+  },
+  {
+   "en": "{0} and up",
+   "es": "{0} o más",
+   "where": [
+    "src/layers/packs/air.ts:140"
    ]
   },
   {
@@ -43468,6 +45012,7 @@
    "en": "{0} h ago",
    "es": "hace {0} h",
    "where": [
+    "src/layers/packs/air.ts:189",
     "src/layers/packs/live.ts:30"
    ]
   },
@@ -43876,6 +45421,7 @@
    "en": "{0} min ago",
    "es": "hace {0} min",
    "where": [
+    "src/layers/packs/air.ts:188",
     "src/layers/packs/live.ts:28"
    ]
   },
@@ -43905,6 +45451,13 @@
    "es": "Telescopio de {0} mm",
    "where": [
     "src/sky/scope-views.ts:238"
+   ]
+  },
+  {
+   "en": "{0} mm thick",
+   "es": "{0} mm de grosor",
+   "where": [
+    "src/layers/packs/air.ts:452"
    ]
   },
   {
@@ -43961,6 +45514,20 @@
    "es": "{0} del campo del buscador",
    "where": [
     "src/sky/scope-guide.ts:250"
+   ]
+  },
+  {
+   "en": "{0} of the oxygen",
+   "es": "{0} del oxígeno",
+   "where": [
+    "src/layers/packs/air.ts:120"
+   ]
+  },
+  {
+   "en": "{0} of the sea shore’s",
+   "es": "{0} del de la costa",
+   "where": [
+    "src/layers/packs/air.ts:129"
    ]
   },
   {
@@ -44053,6 +45620,13 @@
    ]
   },
   {
+   "en": "{0} or less",
+   "es": "{0} o menos",
+   "where": [
+    "src/layers/packs/air.ts:141"
+   ]
+  },
+  {
    "en": "{0} others: where they were made isn’t recorded.",
    "es": "{0} más: no consta dónde se hicieron.",
    "where": [
@@ -44115,7 +45689,7 @@
    "en": "{0} puzzles today: {1}…",
    "es": "{0} retos hoy: {1}…",
    "where": [
-    "src/features.ts:208"
+    "src/features.ts:209"
    ]
   },
   {
@@ -44292,7 +45866,7 @@
    "en": "{0} to review",
    "es": "{0} por repasar",
    "where": [
-    "src/features.ts:144"
+    "src/features.ts:145"
    ]
   },
   {
@@ -45221,6 +46795,13 @@
    ]
   },
   {
+   "en": "🎈 Climb from here",
+   "es": "🎈 Subir desde aquí",
+   "where": [
+    "src/layers/packs/air.ts:132"
+   ]
+  },
+  {
    "en": "🏔️ Eurasia",
    "es": "🏔️ Eurasia",
    "where": [
@@ -45317,6 +46898,13 @@
    "es": "🔕 Los recordatorios están apagados",
    "where": [
     "src/today/reminders.ts:343"
+   ]
+  },
+  {
+   "en": "🔭 Tonight’s sky here",
+   "es": "🔭 El cielo de esta noche aquí",
+   "where": [
+    "src/layers/packs/air.ts:297"
    ]
   },
   {

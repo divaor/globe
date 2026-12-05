@@ -117,7 +117,7 @@ const KNOWN = [
   'natural earth', 'ocha|humanitarian data exchange', 'geonames', 'blue marble', 'stockli', 'basemap', 'tom patterson|shadedrelief', 'etopo', 'amante',
   'terrain tiles', 'mapzen|tilezen', 'aws', '3dep', 'srtm', 'gmted2010|gmted', 'arcticdem', 'eu dem', 'copernicus',
   'geoscience australia', 'open government licence canada', 'offene daten osterreichs', 'inegi', 'land information new zealand|linz',
-  'kartverket', 'environment agency', 'sentinel 2 cloudless', 'eox', 'gibs', 'worldview', 'eosdis', 'modis', 'viirs', 'amsr2',
+  'kartverket', 'environment agency', 'sentinel 2 cloudless', 'eox', 'gibs', 'worldview', 'eosdis', 'modis', 'viirs', 'amsr2', 'omps',
   'factbook', 'mledoze', 'world bank', 'datahub', 'our world in data|owid', 'global carbon project', 'ember', 'energy institute',
   'undp', 'world happiness report', 'wellbeing research centre', 'gallup', 'ncd risc', 'country coder', 'openstreetmap',
   'iana|tz database', 'countries ruby gem|countries gem', 'samayo|country json', 'olympedia', 'keithgalli|keith galli',
@@ -125,7 +125,7 @@ const KNOWN = [
   // Nature.
   'gbif', 'resolve', 'dinerstein', 'gebco', 'iho', 'wallace', 'olson', 'conservation international',
   // The Earth.
-  'anss|comcat', 'smithsonian|global volcanism program', 'crust1 0', 'laske', 'world magnetic model', 'gufm1', 'igrf', 'pb2002',
+  'space weather prediction center|swpc|ovation', 'anss|comcat', 'smithsonian|global volcanism program', 'crust1 0', 'laske', 'world magnetic model', 'gufm1', 'igrf', 'pb2002',
   'nordpil', 'ahlenius', 'bird 2003|peter bird', 'nnr morvel56', 'argus', 'merdith', 'gplates', 'chronostratigraphic', 'cgmw',
   'paleobiology database', 'planck', 'fixsen', 'gough', 'connelly', 'kruijer', 'dauphas', 'wang et al', 'era interim', 'ecmwf',
   'dee', 'gpcp', 'adler', 'huffman', 'ersst', 'huang', 'koppen', 'kottek', 'rubel', 'beck', 'koppen climate lookup', 'cru cl',
