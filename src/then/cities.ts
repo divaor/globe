@@ -51,7 +51,17 @@ export function peopleAt(c: City, y: number): number | null {
   }
   return p[p.length - 1][1];
 }
-export const peak = (c: City) => c.pop.reduce((a, b) => (b[1] > a[1] ? b : a));
+/** The year the app's story of a city still lived in stops: its past, not its modern growth (Tenochtitlan is not
+ * Mexico City's nine million). */
+const PAST_END = 1800;
+/** The estimates of the city's past: all of them for a city left; up to 1800 for one still lived in. */
+export function pastPop(c: City): [number, number][] {
+  const p = c.pop.filter((x) => x[0] <= PAST_END);
+  if (p.length === c.pop.length || !p.length) return c.pop;
+  return [...p, [PAST_END, Math.round(peopleAt(c, PAST_END) ?? p[p.length - 1][1])]];
+}
+/** Its height: the most people it had in its past, and when. */
+export const peak = (c: City) => pastPop(c).reduce((a, b) => (b[1] > a[1] ? b : a));
 /** An estimate as shown: the figure written down at its year, else two significant digits. */
 export function roundPeople(c: City, y: number, n: number): number {
   const at = c.pop.find((p) => p[0] === y);
@@ -93,11 +103,12 @@ export function todayText(c: City): string {
 /** How many people lived there over time, with the date shown marked. */
 function chart(c: City, y: number | null): HTMLElement {
   const W = 280, H = 64, P = 4;
-  const end = c.to ?? c.pop[c.pop.length - 1][0];
-  const x0 = Math.min(c.from, c.pop[0][0]), x1 = Math.max(end, c.pop[c.pop.length - 1][0]);
+  const pop = pastPop(c), cut = pop !== c.pop;
+  const end = c.to ?? pop[pop.length - 1][0];
+  const x0 = Math.min(c.from, pop[0][0]), x1 = Math.max(end, pop[pop.length - 1][0]);
   const top = peak(c)[1] || 1;
   const X = (v: number) => P + ((v - x0) / Math.max(1, x1 - x0)) * (W - 2 * P), Y = (n: number) => H - P - (n / top) * (H - 2 * P);
-  const pts = [[c.from, 0] as [number, number], ...c.pop.filter((p) => p[0] > c.from || p === c.pop[0]), ...(c.to != null ? [[c.to, 0] as [number, number]] : [])];
+  const pts = [[c.from, 0] as [number, number], ...pop.filter((p) => p[0] > c.from || p === pop[0]), ...(c.to != null ? [[c.to, 0] as [number, number]] : [])];
   if (pts[1] && pts[1][0] === c.from) pts.shift();
   const line = pts.map((p) => `${X(p[0]).toFixed(1)},${Y(p[1]).toFixed(1)}`).join(' ');
   const mark = y != null && y >= x0 && y <= x1 ? `<line x1="${X(y).toFixed(1)}" x2="${X(y).toFixed(1)}" y1="${P}" y2="${H - P}" class="city-pop-now" vector-effect="non-scaling-stroke"/>` : '';
@@ -106,7 +117,7 @@ function chart(c: City, y: number | null): HTMLElement {
   return h('div', { class: 'city-pop' },
     h('div', { class: 'city-pop-title' }, L('People over time (estimates)', 'Habitantes a lo largo del tiempo (estimaciones)')),
     h('div', { class: 'city-pop-chart', html: svg }),
-    h('div', { class: 'city-pop-axis' }, h('span', null, about(x0, c.c)), h('span', null, L('Most: about {0} in {1}', 'Máximo: unos {0} en {1}', fmtNumber(pn), dateText(py))), h('span', null, c.to == null ? L('Today', 'Hoy') : about(x1, c.c))));
+    h('div', { class: 'city-pop-axis' }, h('span', null, about(x0, c.c)), h('span', null, L('Most: about {0} in {1}', 'Máximo: unos {0} en {1}', fmtNumber(pn), dateText(py))), h('span', null, c.to == null ? (cut ? dateText(x1) : L('Today', 'Hoy')) : about(x1, c.c))));
 }
 /** The city's card at the date the map shows; `go` takes the Time machine to a year (its height). */
 export function cityCard(ui: Pick<LayerTapUi, 'card'>, c: City, go?: (y: number) => void) {
