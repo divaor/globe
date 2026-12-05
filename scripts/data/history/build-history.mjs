@@ -162,12 +162,98 @@ const NAME_FIXES = [
   // New Zealand carries the name of the Central Asian Kelteminar culture (which is also drawn in
   // Central Asia as "Kelteminar culture"); it is unnamed in the neighbouring snapshots.
   { files: ['world_bc5000'], from: 'Kelteminar', at: [172.5, -41.5], to: null },
+  // The Cape carries a second "Dutch East Indies" in 1815 (the old Dutch colony's borders, beside "Cape Colony"); it
+  // was British from 1806 and ceded in 1814 (v0.69.0).
+  { files: ['world_1815'], from: 'Dutch East Indies', at: [24, -32.5], to: 'Cape Colony' },
 ];
 // Polygon parts filed under the wrong entity: the part containing `at` moves to entity `to`.
 const PART_FIXES = [
   // Corsica is a part of "Kingdom of Italy" in 1914 only; it is French in 1900 and 1920.
   { files: ['world_1914'], from: 'Kingdom of Italy', at: [9.1, 42.2], to: { n: 'France', s: null, p: null } },
 ];
+
+// Land some maps leave out (v0.69.0): today's land (Natural Earth 1:50m, without its lakes) that no feature of the
+// map covers, inside `box`, in pieces over 500 km², is added as `to` (null: land no one held). Found by comparing each
+// map with today's land; coasts that differ a little are not touched, only these whole pieces.
+const GAP_FILLS = [
+  // East Thrace and Cyprus are sea in 500 BC; Darius took Thrace about 512 BC (the satrapy of Skudra, held until
+  // 479 BC), and the kings of Cyprus were Persian subjects. 700 BC draws Thrace, 400 BC draws both as Persian.
+  { files: ['world_bc500'], box: [24.6, 40.0, 29.3, 42.6], to: { n: 'Achaemenid Empire', s: null, p: null } },
+  { files: ['world_bc500'], box: [32.2, 34.5, 34.7, 35.8], to: { n: 'Achaemenid Empire', s: null, p: null } },
+  // Hainan, before Nanyue (bc200 draws it in Nan-Yue).
+  { files: ['world_bc323', 'world_bc300'], box: [108.4, 18.0, 111.2, 20.3], to: null },
+  // Hawaiʻi Island and Kodiak.
+  { files: ['world_bc200', 'world_bc100'], box: [-156.3, 18.8, -154.7, 20.4], to: null },
+  { files: ['world_bc100'], box: [-154.9, 56.8, -152.0, 58.1], to: null },
+  // Novaya Zemlya (Russian in 1815, Soviet in 1938).
+  { files: ['world_700', 'world_1500', 'world_1600'], box: [50.5, 70.4, 69.5, 77.2], to: null },
+  { files: ['world_1815'], box: [50.5, 70.4, 69.5, 77.2], to: { n: 'Russian Empire', s: null, p: null } },
+  { files: ['world_1938'], box: [50.5, 70.4, 69.5, 77.2], to: { n: 'USSR', s: null, p: null } },
+  // East Greenland and Disko Island.
+  { files: ['world_1279', 'world_1300', 'world_1400'], box: [-26.0, 71.8, -21.5, 74.2], to: null },
+  { files: ['world_1279', 'world_1300', 'world_1400'], box: [-55.3, 69.3, -52.0, 70.4], to: null },
+  // Finland in 1300: the south-west and Tavastia were Swedish from the 13th century (1279 draws it all in Sweden).
+  { files: ['world_1300'], box: [19.5, 59.6, 29.5, 70.2], to: { n: 'Sweden', s: null, p: null } },
+  // Sardinia in 1783: the island of the Kingdom of Sardinia.
+  { files: ['world_1783'], box: [8.0, 38.8, 9.9, 41.4], to: { n: 'Kingdom of Sardinia', s: null, p: null } },
+  // Saint-Domingue, the French west of Hispaniola, 1783 and 1800 (Haiti in 1715 and 1815).
+  { files: ['world_1783', 'world_1800'], box: [-74.6, 17.9, -71.6, 20.1], to: { n: 'France', s: null, p: null } },
+  // Vancouver Island, 1783 and 1800 (no polity, as in 1715).
+  { files: ['world_1783', 'world_1800'], box: [-128.6, 48.2, -123.2, 51.0], to: null },
+  // Chukotka in 1938.
+  { files: ['world_1938'], box: [-180, 64.0, -168.0, 70.2], to: { n: 'USSR', s: null, p: null } },
+];
+const GAP_MIN_KM2 = 500;
+let gapLand = null;
+/** Today's land without its lakes, as mapshaper inputs (loaded once). */
+function gapInputs() {
+  gapLand ??= {
+    'land.json': fs.readFileSync(path.join(REPO_ROOT, 'public/data/base/land-50m.json'), 'utf8'),
+    'phys.json': fs.readFileSync(path.join(REPO_ROOT, 'public/data/layers/physical-50m.json'), 'utf8'),
+  };
+  return gapLand;
+}
+/** The features GAP_FILLS adds to a snapshot: the uncovered land in each box (after pass 1, `topo`). */
+export async function gapFills(snap, topo, feats, stats) {
+  const fills = GAP_FILLS.filter((g) => g.files.includes(snap.base));
+  stats.gapsFilled = [];
+  if (!fills.length) return [];
+  const pr = stats.modalPrecision ?? 1;
+  const out = [];
+  for (const g of fills) {
+    const res = await mapshaper.applyCommands(
+      '-i land.json -i phys.json -i world.json'
+      + ` -clip target=land bbox=${g.box.join(',')}`
+      + ' -erase target=land source=lakes'
+      + ' -erase target=land source=world'
+      + ` -explode target=land -filter target=land "this.area > ${GAP_MIN_KM2 * 1e6}"`
+      + ' -o target=land out.json format=geojson -quiet',
+      { ...gapInputs(), 'world.json': JSON.stringify(topo) },
+    );
+    const gj = JSON.parse(res['out.json'].toString());
+    // (A layer without attributes comes out as a GeometryCollection.)
+    const pieces = (gj.features ?? (gj.geometries ?? []).map((geometry) => ({ geometry }))).filter((f) => f.geometry);
+    let km2 = 0;
+    for (const f of pieces) {
+      km2 += geoArea(rewindForD3(f.geometry)) * KM2_PER_SR;
+      out.push({ type: 'Feature', properties: g.to ? { ...g.to, pr } : { n: null, s: null, p: null, pr }, geometry: f.geometry });
+    }
+    stats.gapsFilled.push(`${g.to?.n ?? '(unclaimed)'}: ${pieces.length} piece(s), ${Math.round(km2)} km²`);
+    if (!pieces.length) throw new Error(`${snap.base}: GAP_FILLS box ${g.box.join(',')} found no land to fill (fixed upstream?)`);
+  }
+  return out;
+}
+/** A copy of a GeoJSON polygon with its rings wound for d3-geo (each ring's spherical area the small side). */
+function rewindForD3(geometry) {
+  const polys = geometry.type === 'Polygon' ? [geometry.coordinates] : geometry.coordinates;
+  const fixed = polys.map((rings) => rings.map((ring, i) => {
+    const a = geoArea({ type: 'Polygon', coordinates: [ring] });
+    const small = a <= 2 * Math.PI;
+    // Exterior rings take the small side; holes the big one (d3's convention).
+    return (i === 0) === small ? ring : [...ring].reverse();
+  }));
+  return { type: 'MultiPolygon', coordinates: fixed };
+}
 
 /** Planar even-odd point-in-polygon on lon/lat rings (only used away from the antimeridian). */
 function containsPlanar(geometry, [x, y]) {
@@ -519,6 +605,15 @@ export async function processSnapshot(snap, canon, opts) {
     { 'in.json': JSON.stringify({ type: 'FeatureCollection', features: feats }) },
   );
   let topo = JSON.parse(pass1);
+  // Land the source leaves out (GAP_FILLS), added and the pass run again.
+  const fills = await gapFills(snap, topo, feats, stats);
+  if (fills.length) {
+    topo = JSON.parse(await ms(
+      '-i in.json name=world -each "pri=(n==null?1e18:0)+this.area" -sort pri ascending'
+      + ` -clean overlap-rule=min-id -dissolve ${fields} -o out.json format=topojson no-quantization`,
+      { 'in.json': JSON.stringify({ type: 'FeatureCollection', features: [...feats, ...fills] }) },
+    ));
+  }
   stats.sliversMoved = 0;
   stats.sliversKm2 = 0;
   if (opts.sliverKm2 > 0) {

@@ -2,14 +2,16 @@
 // the ones still lived in and the ruins of those left. At a date of the Time machine: the cities lived in then, sized
 // by how many people lived there, with their names of the time, and grey rings for the ruins of those already left.
 // A tap opens the city's card: the people then, the monuments that stood then and those not built yet, who ruled it,
-// what it is today. (Without the filter, the Time machine names the biggest cities of the date by itself.)
+// what it is today. (Without the filter, the Time machine names the biggest cities of the date by itself.) At a date,
+// today's big cities that already existed then are shown too, in their own colour (v0.69.0): York, not Toronto, in
+// 1815, with its people then.
 import { L, fmtNumber, nm as nameIn } from '../../app/i18n';
 import { LC } from '../context';
 import type { App } from '../../app/app';
 import type { LayerDef, LayerHit, LayerInstance, RenderCtx } from '../types';
 import { crowdOf, type Placed } from '../crowd';
 import { dateText, thenKey, thenYear } from '../../then/filters';
-import { type City, FIRST, TODAY, LIVED, RUINS, SEA, LOST, two, nameAt, stateAt, peopleAt, peak, roundPeople, about, radiusOf, cities, loadCities, cityCard } from '../../then/cities';
+import { type City, FIRST, TODAY, LIVED, RUINS, SEA, LOST, MODERN, two, nameAt, stateAt, peopleAt, peak, roundPeople, about, radiusOf, cities, modernCities, loadCities, cityCard } from '../../then/cities';
 
 let APP: App | null = null;
 const go = (y: number) => APP?.setWhen(y);
@@ -18,16 +20,19 @@ const go = (y: number) => APP?.setWhen(y);
 const show = (inst: LayerInstance) => String(inst.options.show ?? 'all');
 function shown(inst: LayerInstance): City[] {
   const y = thenYear(), s = show(inst);
-  return cities().filter((c) => {
+  const list = cities().filter((c) => {
     const st = stateAt(c, y);
     return st !== 'future' && (s === 'all' || (s === 'lived' ? st === 'lived' : st === 'left'));
   });
+  // At a date, today's cities that already existed (none is left).
+  if (y != null && s !== 'left') for (const c of modernCities()) if (stateAt(c, y) === 'lived') list.push(c);
+  return list;
 }
 const APART = 7;
 function dots(rc: RenderCtx, inst: LayerInstance): Placed<City>[] {
   const y = thenYear(), z = rc.webZoom;
   const r = (c: City) => (stateAt(c, y) === 'left' ? Math.max(2.5, Math.min(5, 2 + z * 0.4)) : radiusOf(y == null ? peak(c)[1] : peopleAt(c, y) ?? 0, z));
-  const wt = (c: City) => (y == null ? peak(c)[1] : peopleAt(c, y) ?? 1);
+  const wt = (c: City) => Math.max(1, y == null ? peak(c)[1] : peopleAt(c, y) ?? 1);
   return crowdOf<City>(inst, APART).place(rc, () => shown(inst), (c) => c.at, r, wt, `${show(inst)}|${thenKey()}`);
 }
 /** A left city's colour by what it is today (at a date: the ruins of the time, all alike). */
@@ -59,7 +64,7 @@ export const ancientCities: LayerDef = {
     const { ctx } = rc, y = thenYear();
     const crowd = crowdOf<City>(inst, APART);
     const ds = dots(rc, inst);
-    crowd.leaders(rc, (c) => (stateAt(c, y) === 'left' ? ringColour(c, y) : LIVED));
+    crowd.leaders(rc, (c) => (stateAt(c, y) === 'left' ? ringColour(c, y) : c.m ? MODERN : LIVED));
     // The ruins first, the cities lived in over them.
     for (const pass of ['left', 'lived'] as const) for (const d of ds) {
       const c = d.it;
@@ -71,7 +76,7 @@ export const ancientCities: LayerDef = {
         ctx.setLineDash(TODAY[c.today] === 'lost' && y == null ? [2, 2] : []);
         ctx.lineWidth = 2; ctx.strokeStyle = col; ctx.stroke(); ctx.setLineDash([]);
       } else {
-        ctx.fillStyle = LIVED; ctx.globalAlpha = 0.9; ctx.fill(); ctx.globalAlpha = 1;
+        ctx.fillStyle = c.m ? MODERN : LIVED; ctx.globalAlpha = 0.9; ctx.fill(); ctx.globalAlpha = 1;
         ctx.lineWidth = 1.2; ctx.strokeStyle = rc.theme.dark ? 'rgba(0,0,0,0.7)' : 'rgba(80,40,0,0.7)'; ctx.stroke();
       }
     }
@@ -88,11 +93,13 @@ export const ancientCities: LayerDef = {
   },
   legend(inst) {
     const y = thenYear(), list = shown(inst);
-    const lived = list.filter((c) => stateAt(c, y) === 'lived'), left = list.filter((c) => stateAt(c, y) === 'left');
+    const lived = list.filter((c) => stateAt(c, y) === 'lived' && !c.m), left = list.filter((c) => stateAt(c, y) === 'left');
     if (y != null) {
-      return { kind: 'categories', title: L('Cities in {0}', 'Ciudades en {0}', dateText(y)),
-        items: [{ color: LIVED, label: L('Lived in ({0})', 'Habitadas ({0})', lived.length) }, { color: RUINS, label: L('Already ruins ({0})', 'Ya en ruinas ({0})', left.length) }],
-        note: L('Sized by how many people lived there: historians’ estimates. Their names of the time; tap one for its monuments then.', 'Según cuánta gente vivía en ellas: estimaciones de los historiadores. Con sus nombres de entonces; toca una para ver sus monumentos de entonces.') };
+      const now = list.filter((c) => c.m).length;
+      const items = [{ color: LIVED, label: L('Lived in ({0})', 'Habitadas ({0})', lived.length) }, { color: RUINS, label: L('Already ruins ({0})', 'Ya en ruinas ({0})', left.length) }];
+      if (now) items.splice(1, 0, { color: MODERN, label: L('Today’s cities, already there ({0})', 'Ciudades de hoy que ya existían ({0})', now) });
+      return { kind: 'categories', title: L('Cities in {0}', 'Ciudades en {0}', dateText(y)), items,
+        note: L('Sized by how many people lived there: historians’ estimates and censuses. Their names of the time; tap one for its monuments or its people then.', 'Según cuánta gente vivía en ellas: estimaciones de los historiadores y censos. Con sus nombres de entonces; toca una para ver sus monumentos o sus habitantes de entonces.') };
     }
     const sea = left.filter((c) => TODAY[c.today] === 'underwater').length, lost = left.filter((c) => TODAY[c.today] === 'lost').length;
     const items = [{ color: LIVED, label: L('Still lived in ({0})', 'Todavía habitadas ({0})', lived.length) }, { color: RUINS, label: L('Ruins ({0})', 'Ruinas ({0})', left.length - sea - lost) }];
@@ -122,6 +129,16 @@ export const ancientCities: LayerDef = {
         sub: [two(c.cu), c.to == null ? about(c.from, c.c) : `${about(c.from, c.c)} – ${about(c.to, c.c)}`].join(' · '),
         icon: '🏺', lon: c.at[0], lat: c.at[1], score: best + Math.min(12, Math.log10(peak(c)[1]) * 2), wz: 9, dot: c,
         prepare: (i) => { const st = stateAt(c, thenYear()); if (st !== 'future' && show(i) !== 'all' && show(i) !== st) APP?.setOption(i.def.id, 'show', 'all'); },
+        open: (ui) => cityCard(ui, c, go) });
+    }
+    // Today's cities by their old names only ("New Amsterdam", "Edo", "Bytown"): their names of today are the map's.
+    for (const c of modernCities()) {
+      let best = 0, hit: NonNullable<City['names']>[number] | null = null;
+      for (const n of c.names ?? []) for (const t of [n[2], n[3] || '']) { const s = t ? match(t) : 0; if (s > best) { best = s; hit = n; } }
+      if (!hit || best <= 0) continue;
+      out.push({ label: `${nameIn(hit[2], hit[3] || hit[2])} (${two(c.n)})`, sub: [L('Its name until {0}', 'Su nombre hasta {0}', dateText(hit[1] ?? c.from)), L('a town from {0}', 'ciudad desde {0}', about(c.from, c.c))].join(' · '),
+        icon: '🏙️', lon: c.at[0], lat: c.at[1], score: best + Math.min(12, Math.log10(Math.max(10, c.m!.today)) * 1.5), wz: 9, dot: c,
+        prepare: () => { const end = hit![1] ?? c.from, y = thenYear(); if (y == null || y > end || y < c.from) APP?.setWhen(Math.max(c.from, end - 1)); },
         open: (ui) => cityCard(ui, c, go) });
     }
     return out.sort((a, b) => b.score - a.score).slice(0, 8);

@@ -1,6 +1,8 @@
 // Cities of the past (v0.68.0): the data of public/data/cities/ancient.json (written by hand from historians' and
 // archaeologists' estimates; scripts/data/cities) and the city's card, shared by the filter (layers/packs/ancient.ts)
-// and the Time machine, which names the cities of the date by itself (then/machine.ts).
+// and the Time machine, which names the cities of the date by itself (then/machine.ts). With them, at past dates,
+// today's big cities that already existed then (v0.69.0, public/data/cities/modern.json): New York in 1815, with its
+// name of the time (New Amsterdam before 1664) and its people then, from censuses and estimates.
 import { L, Lc, fmtNumber, nm as nameIn } from '../app/i18n';
 import { loadJSON } from '../data/store';
 import { h } from '../ui/dom';
@@ -21,12 +23,17 @@ export interface City {
   /** Names of the time: [from, to, English, Spanish]. */
   names?: [number, number | null, string, string | 0][];
   tn?: Two; whs?: number; wn?: Two; area?: [number, number, 0 | 1]; q?: string; img?: string; src: string[];
+  /** One of today's big cities (v0.69.0): its people today (its urban area), its country, and for each `pop` point
+   * whether it is an estimate (1) or a census (0). */
+  m?: { today: number; country: string; pk: (0 | 1)[] };
 }
 export interface Doc { v: number; count: number; cities: City[] }
 /** The year of the first town in the data (Jericho): before it, the filter has nothing to show. */
 export const FIRST = -8500;
 export const TODAY = ['ruins', 'city', 'village', 'underwater', 'buried', 'lost'] as const;
 export const LIVED = '#f2a93b', RUINS = '#a1887f', SEA = '#4fc3f7', LOST = '#bdbdbd';
+/** Today's cities at a past date (v0.69.0). */
+export const MODERN = '#4db6ac';
 
 export const two = (t: Two) => nameIn(t[0], t[1] || t[0]);
 /** The city's name at the date: its name of the time, else the name it is known by. */
@@ -41,10 +48,12 @@ export function stateAt(c: City, y: number | null): State {
   if (y < c.from) return 'future';
   return c.to != null && y > c.to ? 'left' : 'lived';
 }
-/** The people living there at the date (straight lines between the estimates), or null when no one did. */
+/** The people living there at the date (straight lines between the estimates), or null when no one did. One of
+ * today's cities before its first count: 0, not known. */
 export function peopleAt(c: City, y: number): number | null {
   if (stateAt(c, y) !== 'lived') return null;
   const p = c.pop;
+  if (c.m && (!p.length || y < p[0][0])) return 0;
   if (y <= p[0][0]) return p[0][1];
   for (let i = 1; i < p.length; i++) {
     if (y <= p[i][0]) { const [y0, n0] = p[i - 1], [y1, n1] = p[i]; return n0 + ((n1 - n0) * (y - y0)) / (y1 - y0); }
@@ -56,12 +65,13 @@ export function peopleAt(c: City, y: number): number | null {
 const PAST_END = 1800;
 /** The estimates of the city's past: all of them for a city left; up to 1800 for one still lived in. */
 export function pastPop(c: City): [number, number][] {
+  if (c.m) return c.pop;
   const p = c.pop.filter((x) => x[0] <= PAST_END);
   if (p.length === c.pop.length || !p.length) return c.pop;
   return [...p, [PAST_END, Math.round(peopleAt(c, PAST_END) ?? p[p.length - 1][1])]];
 }
 /** Its height: the most people it had in its past, and when. */
-export const peak = (c: City) => pastPop(c).reduce((a, b) => (b[1] > a[1] ? b : a));
+export const peak = (c: City): [number, number] => (c.pop.length ? pastPop(c).reduce((a, b) => (b[1] > a[1] ? b : a)) : [c.from, 0]);
 /** An estimate as shown: the figure written down at its year, else two significant digits. */
 export function roundPeople(c: City, y: number, n: number): number {
   const at = c.pop.find((p) => p[0] === y);
@@ -74,17 +84,41 @@ export const about = (y: number, rough?: unknown) => (rough ? Lc('a year', 'abou
 /** A dot's radius for so many people: 1,000 small, 1,000,000 large. */
 export const radiusOf = (n: number, z: number) => Math.max(3, Math.min(16, 2 + 3 * (Math.log10(Math.max(100, n)) - 2.6))) * Math.min(1.5, 0.85 + z * 0.06);
 
-let doc: Doc | null = null;
-let loading: Promise<Doc> | null = null;
-/** The cities, once loaded. */
-export const cities = (): City[] => doc?.cities ?? [];
-export function loadCities(): Promise<Doc> {
-  return (loading ??= loadJSON<Doc>('cities/ancient.json').then((d) => (doc = d), (e) => { loading = null; throw e; }));
+/** public/data/cities/modern.json: one row a city (scripts/data/cities/build-modern.mjs). */
+type ModernRow = [name: string, es: string | null, lon: number, lat: number, from: number, rough: 0 | 1, minZoom: number, country: string,
+  q: string | null, names: [number | null, number, string, string | null][] | null, pop: [number, number, 0 | 1][] | null, began: [string, string] | null, today: number];
+interface ModernDoc { v: number; sources: string[]; rows: ModernRow[] }
+/** A row as a city of the past: its old names one after the other, from its beginning. */
+function modernCity(r: ModernRow, src: string[]): City {
+  const [name, es, lon, lat, from, rough, , country, q, names, pop, began, today] = r;
+  let start = from;
+  const nm: City['names'] = (names ?? []).map(([f, t, en, e]) => { const n: [number, number, string, string | 0] = [f ?? start, t, en, e || 0]; start = t + 1; return n; });
+  return { id: `m-${country}-${name}`, n: [name, es || 0], at: [lon, lat], from, to: null, ...(rough ? { c: 1 as const } : {}), today: 1,
+    cu: ['', 0], t: began ? [began[0], began[1]] : ['', 0], pop: (pop ?? []).map((p) => [p[0], p[1]]), s: [], e: [],
+    ...(nm.length ? { names: nm } : {}), ...(q ? { q } : {}), src, m: { today, country, pk: (pop ?? []).map((p) => p[2]) } };
 }
-/** The cities lived in at a date, the most people first. */
+
+let doc: Doc | null = null;
+let modern: City[] = [];
+let loading: Promise<Doc> | null = null;
+/** The cities of the past, once loaded. */
+export const cities = (): City[] => doc?.cities ?? [];
+/** Today's big cities, for past dates. */
+export const modernCities = (): City[] => modern;
+export function loadCities(): Promise<Doc> {
+  return (loading ??= Promise.all([
+    loadJSON<Doc>('cities/ancient.json'),
+    loadJSON<ModernDoc>('cities/modern.json').catch(() => null),
+  ]).then(([d, m]) => {
+    modern = m ? m.rows.map((r) => modernCity(r, m.sources)) : [];
+    return (doc = d);
+  }, (e) => { loading = null; throw e; }));
+}
+/** The cities lived in at a date, the most people first: those of the past and today's that already existed. */
 export function livedAt(y: number): { c: City; n: number }[] {
   const out: { c: City; n: number }[] = [];
   for (const c of cities()) { const n = peopleAt(c, y); if (n != null) out.push({ c, n }); }
+  for (const c of modern) { const n = peopleAt(c, y); if (n != null) out.push({ c, n }); }
   return out.sort((a, b) => b.n - a.n);
 }
 
@@ -105,22 +139,60 @@ function chart(c: City, y: number | null): HTMLElement {
   const W = 280, H = 64, P = 4;
   const pop = pastPop(c), cut = pop !== c.pop;
   const end = c.to ?? pop[pop.length - 1][0];
-  const x0 = Math.min(c.from, pop[0][0]), x1 = Math.max(end, pop[pop.length - 1][0]);
+  // One of today's cities first counted long after it began (an old Chinese town counted from 1900): from its first count.
+  const from = c.m && pop[0][0] - c.from > 150 ? pop[0][0] : c.from;
+  const x0 = Math.min(from, pop[0][0]), x1 = Math.max(end, pop[pop.length - 1][0]);
   const top = peak(c)[1] || 1;
   const X = (v: number) => P + ((v - x0) / Math.max(1, x1 - x0)) * (W - 2 * P), Y = (n: number) => H - P - (n / top) * (H - 2 * P);
-  const pts = [[c.from, 0] as [number, number], ...pop.filter((p) => p[0] > c.from || p === pop[0]), ...(c.to != null ? [[c.to, 0] as [number, number]] : [])];
-  if (pts[1] && pts[1][0] === c.from) pts.shift();
+  const pts = [...(from === c.from ? [[c.from, 0] as [number, number]] : []), ...pop.filter((p) => p[0] > from || p === pop[0]), ...(c.to != null ? [[c.to, 0] as [number, number]] : [])];
+  if (from === c.from && pts[1] && pts[1][0] === c.from) pts.shift();
   const line = pts.map((p) => `${X(p[0]).toFixed(1)},${Y(p[1]).toFixed(1)}`).join(' ');
   const mark = y != null && y >= x0 && y <= x1 ? `<line x1="${X(y).toFixed(1)}" x2="${X(y).toFixed(1)}" y1="${P}" y2="${H - P}" class="city-pop-now" vector-effect="non-scaling-stroke"/>` : '';
   const svg = `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true"><polygon points="${X(pts[0][0]).toFixed(1)},${H - P} ${line} ${X(pts[pts.length - 1][0]).toFixed(1)},${H - P}" class="city-pop-area"/><polyline points="${line}" class="city-pop-line" vector-effect="non-scaling-stroke"/>${mark}</svg>`;
   const [py, pn] = peak(c);
   return h('div', { class: 'city-pop' },
-    h('div', { class: 'city-pop-title' }, L('People over time (estimates)', 'Habitantes a lo largo del tiempo (estimaciones)')),
+    h('div', { class: 'city-pop-title' }, c.m ? L('People over time (counts and estimates)', 'Habitantes a lo largo del tiempo (censos y estimaciones)') : L('People over time (estimates)', 'Habitantes a lo largo del tiempo (estimaciones)')),
     h('div', { class: 'city-pop-chart', html: svg }),
-    h('div', { class: 'city-pop-axis' }, h('span', null, about(x0, c.c)), h('span', null, L('Most: about {0} in {1}', 'Máximo: unos {0} en {1}', fmtNumber(pn), dateText(py))), h('span', null, c.to == null ? (cut ? dateText(x1) : L('Today', 'Hoy')) : about(x1, c.c))));
+    h('div', { class: 'city-pop-axis' }, h('span', null, from === c.from ? about(x0, c.c) : dateText(x0)), h('span', null, L('Most: about {0} in {1}', 'Máximo: unos {0} en {1}', fmtNumber(pn), dateText(py))), h('span', null, c.to == null ? (cut ? dateText(x1) : L('Today', 'Hoy')) : about(x1, c.c))));
 }
+/** How many people one of today's cities had at the date, in words: a census of that year, an estimate, between
+ * two counts, or not known yet (with its first count). */
+function modernPeople(c: City, y: number): string {
+  const n = peopleAt(c, y) ?? 0, p = c.pop, k = c.m!.pk;
+  if (!n) return p.length ? L('Not counted yet: a small town (first count: {0} in {1})', 'Aún sin contar: un pueblo (primer conteo: {0} en {1})', fmtNumber(p[0][1]), dateText(p[0][0]))
+    : L('Not known: a small town', 'No se sabe: un pueblo');
+  const i = p.findIndex((x) => x[0] === y);
+  if (i >= 0) return k[i] ? L('About {0} (an estimate)', 'Unos {0} (una estimación)', fmtNumber(p[i][1])) : L('{0} (the census of {1})', '{0} (el censo de {1})', fmtNumber(p[i][1]), dateText(y));
+  const j = p.findIndex((x) => x[0] > y);
+  if (j > 0) return L('About {0} (between the counts of {1} and {2})', 'Unos {0} (entre los conteos de {1} y {2})', fmtNumber(roundPeople(c, y, n)), dateText(p[j - 1][0]), dateText(p[j][0]));
+  return L('About {0} (the count of {1})', 'Unos {0} (el conteo de {1})', fmtNumber(roundPeople(c, y, n)), dateText(p[p.length - 1][0]));
+}
+/** The card of one of today's cities at a past date: its name then, its people then, who ruled it, how it began. */
+function modernCard(ui: Pick<LayerTapUi, 'card'>, c: City) {
+  const y = thenYear(), st = stateAt(c, y), rows: InfoRow[] = [], m = c.m!;
+  const name = nameAt(c, y), now = two(c.n);
+  if (y != null && st === 'future') rows.push({ icon: '🌱', label: L('Then', 'Entonces'), value: L('Not founded yet: it began {0}', 'Aún no fundada: comenzó {0}', about(c.from, c.c)) });
+  else if (y != null) {
+    rows.push({ icon: '👥', label: L('People then', 'Habitantes entonces'), value: modernPeople(c, y) });
+    const ruler = window.atlas?.then?.polityAt(c.at[0], c.at[1]);
+    if (ruler) rows.push({ icon: '👑', label: L('Ruled by', 'Gobernada por'), value: ruler });
+  }
+  rows.push({ icon: '📅', label: L('A town from', 'Ciudad desde'), value: about(c.from, c.c) });
+  if (c.names?.length) rows.push({ icon: '🏷️', label: L('Its names', 'Sus nombres'), value: [...c.names.map((n) => `${nameIn(n[2], n[3] || n[2])} (${L('until {0}', 'hasta {0}', dateText(n[1]))})`), now].join(' → ') });
+  const then = y != null ? peopleAt(c, y) ?? 0 : 0;
+  rows.push({ icon: '🏙️', label: L('Today', 'Hoy'), value: then >= 100 && m.today / then >= 1.5
+    ? L('{0}: about {1} people in its urban area, {2} times as many', '{0}: unos {1} habitantes en su área urbana, {2} veces más', now, fmtNumber(m.today), fmtNumber(Math.round(m.today / then)))
+    : L('{0}: about {1} people in its urban area', '{0}: unos {1} habitantes en su área urbana', now, fmtNumber(m.today)) });
+  const notes = c.t[0] ? [two(c.t)] : [];
+  const links: { label: string; href?: string }[] = c.q ? [{ label: 'Wikipedia', href: wikiOf(c.q) }] : [];
+  const extra = h('div', null, c.pop.length > 1 ? chart(c, y) : '', h('div', { class: 'city-src' }, L('Censuses from Wikidata; estimates from: {0}', 'Censos de Wikidata; estimaciones de: {0}', c.src.join('; '))));
+  const sub = [name !== now ? L('Today {0}', 'Hoy {0}', now) : L('Today’s city', 'Ciudad de hoy'), y == null ? '' : dateText(y)].filter(Boolean).join(' · ');
+  ui.card('🏙️', name, sub, rows, links, notes, undefined, extra);
+}
+
 /** The city's card at the date the map shows; `go` takes the Time machine to a year (its height). */
 export function cityCard(ui: Pick<LayerTapUi, 'card'>, c: City, go?: (y: number) => void) {
+  if (c.m) return modernCard(ui, c);
   const y = thenYear(), st = stateAt(c, y), rows: InfoRow[] = [];
   const name = nameAt(c, y);
   if (y != null) {

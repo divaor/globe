@@ -139,7 +139,7 @@ const KNOWN = [
   'brunier', 'hurt', 'johnson', 'astronomical almanac', 'lieske', 'mallama',
   'openngc|mattia verga', 'washington double star|us naval observatory', 'international meteor organization', 'astronomy engine|cosinekitty',
   // History and the cards' own sources.
-  'historical basemaps', 'ourednik', 'thinkquest', 'unesco|world heritage list', 'slavevoyages|trans atlantic slave trade database',
+  'historical basemaps', 'ourednik', 'thinkquest', 'gapminder', 'maddison', 'v dem|regimes of the world', 'unesco|world heritage list', 'slavevoyages|trans atlantic slave trade database',
   'unaids', 'fao', 'whoi', 'mbari', 'schmidt ocean institute', 'interridge', 'earth impact database', 'cnsa', 'isro', 'jaxa', 'esa',
   // Code and fonts that the README and the credit lines name.
   'flag icons|lipiridis', 'noto', 'jigmo',

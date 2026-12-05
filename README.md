@@ -323,6 +323,29 @@ A backup made as Atlas Globe still opens.
     next, its height, its size, what it is today and its World Heritage site, with a chart of its people over time and
     See it at its height, which takes the date there. A city still lived in has its height from its past (up to 1800).
     The search finds a city by any of its names.
+  - **Today's cities at past dates (v0.69.0):** today's big cities that already existed then appear too, in their
+    own colour, with their names of the time (New Amsterdam before 1664, York before 1834, Edo before 1868, Bombay,
+    Leningrad): the app's cities of 300,000 people or more and its capitals, each with the year it began as a town
+    (written by hand, region by region, where Wikidata gives an administrative date) and its people over time from
+    censuses and historians' estimates. Their card says how many people lived there then ("79,216 (the census of
+    1800)", "About 120,000 (between the counts of 1810 and 1820)", or not counted yet), who ruled it, its names, how
+    it began and how many times bigger it is today, with a chart of its people over time. The search finds them by
+    their old names ("Bytown", "New Amsterdam") and goes to a date when they had them.
+  - **Today's borders over the old map (v0.69.0):** at a past date the political map draws today's borders faintly
+    dashed over the border map of the time, to see where cultures were (the Political map's "At a past date" option:
+    today's borders, today's borders and names, or only the old map). The border maps also fill land the source
+    left empty (East Thrace and Cyprus in 500 BC, Finland in 1300, Chukotka in 1938…), given to the polity that held
+    it then or left unnamed.
+  - **Life in the past (v0.69.0):** a filter of how people lived in each place of the date's border map, compared
+    with where you live today: Where I would want to live (a score out of 100 from life expectancy, income, freedom
+    from slavery and serfdom, reading and peace, with the best and the hardest places of the date), Life expectancy,
+    Standard of living (income per person), What people ate, Government and Languages (their families). A tap opens
+    the place's card: life expectancy and who reached 15 lived to, children dying before 5, income, food, who ruled,
+    the languages, beliefs, reading, slavery, height, women's lives and a day of an ordinary person, each compared
+    with home today ("Mexico today: 75 years"), and its rank ("Would you want to live here? 61 out of 100: number 4
+    of 118 places in 1500"). Hand-written profiles of the cultures of the past (life expectancy, income in Maddison
+    Project dollars, food, government, languages) and, from 1800, Gapminder's numbers by today's countries under each
+    polity and Regimes of the World's governments.
   - **Play with time (v0.67.0):**
     - **The world when you were born** (The world then, 🌍): give your year (1900 to today, kept on this device only,
       with Forget my year) and the date goes there: "The world in 1985, the year you were born", with "Since you were
@@ -1279,6 +1302,20 @@ with the years they were built and destroyed, moments of history and what they a
 (`--check-file`) catches years out of order, missing Spanish, a place outside the file's region and a name used twice.
 Each city's Wikidata (CC0) item, matched by its name and place through QLever (`fetch-cities.mjs`), gives its picture
 and its names in Portuguese, French and German.
+
+**Today's cities at past dates** (`scripts/data/cities/build-modern.mjs` builds `public/data/cities/modern.json`,
+v0.69.0; the format in `scripts/data/cities/modern/README.md`): the cities of `modern-pick.mjs` (the app's cities of
+300,000 people or more and its capitals, less those the cities of the past hold), each with the year it began, its
+earlier names and population estimates written by hand region by region (Chandler, Bairoch, Modelski, national
+censuses), and the census numbers of its Wikidata (CC0) item, matched through QLever by `fetch-modern.mjs`.
+
+**Life in the past** (`scripts/data/lifepast/build-lifepast.mjs` builds `public/data/lifepast/`, v0.69.0; the format in
+`scripts/data/lifepast/README.md`): profiles of the cultures of the past written by hand region by region from
+historians' and economists' estimates (the Maddison Project, Scheidel, Morris, Broadberry and others, named in each
+profile), matched to the polities of the border maps by name or by place; the checker catches values out of range,
+texts too long, names not on the maps and overlapping profiles. From 1800, Gapminder's life expectancy, income and
+child mortality (CC BY 4.0) and V-Dem's Regimes of the World (CC BY-SA 4.0, through Our World in Data) by today's countries,
+each country under a polity weighted by its people then (Our World in Data's population, `then/population.json`).
 
 **Lives on the map** (`scripts/data/lives/`, one file per person in the format of `scripts/data/lives/README.md`,
 built by `scripts/data/build-conflicts.mjs --kind lives`): written from Wikipedia and the sources each life lists,

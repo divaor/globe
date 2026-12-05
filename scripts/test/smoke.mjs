@@ -9407,6 +9407,85 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await ctx.close();
 }
 
+// 79. The past, more of it (v0.69.0), on a phone. In 500 BC East Thrace and Cyprus are Persian land (the border map
+// left them empty), and the political map draws today's borders faintly over the old map ("Today’s borders" in its
+// legend; "Only the old map" takes them away). In 1815 the Time machine names today's cities that already existed
+// (New York, Montreal, York for Toronto) in their own colour; a tap on New York gives its people then, from the
+// censuses, who ruled it and its urban area today; the search finds it as New Amsterdam; the Cape is Cape Colony, not
+// "Dutch East Indies". Life in the past in 1500:
+// where you would want to live, with the best three places; a tap on a place says whether you would want to live
+// there, out of 100, and compares it with home today; its life expectancy view; today, where life is best.
+{
+  const { page, errors, ctx } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&when=-500&c=28,40,4&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const wait = (ms) => page.waitForTimeout(ms);
+  const tapAt = async (lon, lat) => { const sp = await F(([lon, lat]) => { const r = window.atlas.app.renderer, p = r.view.project(lon, lat), rect = r.canvasRect(); return p && { x: rect.left + p[0], y: rect.top + p[1] }; }, [lon, lat]); if (sp) await page.touchscreen.tap(sp.x, sp.y); return !!sp; };
+  const cardText = () => F(() => document.querySelector('.country-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '');
+  const leg = (id) => F((id) => { const l = window.atlas.app.instance(id); const g = l && l.def.legend(l); return g ? { title: g.title ?? '', note: g.note ?? '', items: (g.items ?? []).map((i) => i.label), actions: (g.actions ?? []).map((a) => a.label) } : null; }, id);
+  await page.waitForFunction(() => window.atlas.then.info?.loaded, null, { timeout: 20000 }).catch(() => {});
+  await page.waitForFunction(() => window.atlas.then.polityAt(27.5, 41.2), null, { timeout: 20000 }).catch(() => {});
+  const thrace = await F(() => [window.atlas.then.polityAt(27.5, 41.2), window.atlas.then.polityAt(33.5, 35.1)]);
+  check(thrace.every((n) => /Achaemenid/.test(n ?? '')), `500 BC: East Thrace and Cyprus are held by ${thrace.join(', ')}`);
+  const p1 = await leg('political');
+  await F(() => window.atlas.app.setOption('political', 'past', 'none'));
+  await wait(600);
+  const p2 = await leg('political');
+  await F(() => window.atlas.app.setOption('political', 'past', 'lines'));
+  check(p1?.items.includes('Today’s borders') && p2 && !p2.items.includes('Today’s borders'), `the political legend in 500 BC: ${p1?.items.join(', ')}; only the old map: ${p2?.items.join(', ')}`);
+
+  // 1815: today's cities that already existed.
+  await F(() => { window.atlas.then.set(1815); window.atlas.app.renderer.view.flyTo({ lon: -76, lat: 42, zoom: 5 }, 10); });
+  await page.waitForFunction(() => window.atlas.then.cityDots?.some((d) => d.c.m), null, { timeout: 20000 }).catch(() => {});
+  await wait(1500);
+  const named = await F(() => window.atlas.then.cityDots.filter((d) => d.c.m).map((d) => { const c = d.c, n = (c.names ?? []).find((x) => x[0] <= 1815 && 1815 <= x[1]); return n ? n[2] : c.n[0]; }));
+  check(named.includes('New York City') && named.includes('Montreal') && named.includes('York') && !named.includes('Toronto'), `in 1815 the Time machine names today's cities: ${named.slice(0, 12).join(', ')}…`);
+  // The Cape is British in 1815, not a second "Dutch East Indies" (the source map's label).
+  const cape = await F(() => window.atlas.then.polityAt(24, -32.5));
+  check(/Cape Colony/.test(cape ?? ''), `1815: the Cape is held by ${cape}`);
+  await F(() => window.atlas.app.renderer.view.flyTo({ lon: -74, lat: 40.72, zoom: 8 }, 10));
+  await wait(1500);
+  await tapAt(-73.996, 40.722);
+  await page.waitForSelector('.country-card:not([hidden])', { timeout: 8000 }).catch(() => {});
+  await wait(500);
+  const ny = await cardText();
+  check(/New York/.test(ny) && /People then/.test(ny) && /census of|between the counts/.test(ny) && /Ruled by/.test(ny) && /urban area/.test(ny) && /New Amsterdam/.test(ny), `New York in 1815: ${ny.slice(0, 300)}`);
+  await F(() => window.atlas.shell.card.hide());
+  await F(() => window.atlas.app.activate('ancient-cities'));
+  await page.waitForFunction(() => window.atlas.app.instance('ancient-cities')?.ready, null, { timeout: 15000 }).catch(() => {});
+  await wait(800);
+  const c1 = await leg('ancient-cities');
+  const hits = await F(() => { const l = window.atlas.app.instance('ancient-cities'); const q = 'new amsterdam'; return l.def.search((s) => (s.toLowerCase().startsWith(q) ? 10 : 0)).map((h) => h.label); });
+  check(c1?.items.some((i) => /Today’s cities, already there \(\d+\)/.test(i)) && hits.some((h) => /New Amsterdam \(New York/.test(h)), `Cities of the past in 1815: ${c1?.items.join(', ')}; the search: ${hits.join(' | ')}`);
+  await F(() => window.atlas.app.deactivate('ancient-cities'));
+
+  // Life in the past in 1500.
+  await F(() => { window.atlas.then.set(1500); window.atlas.app.activate('life-past'); window.atlas.app.renderer.view.flyTo({ lon: -99, lat: 19.4, zoom: 5 }, 10); });
+  await page.waitForFunction(() => window.atlas.app.instance('life-past')?.ready, null, { timeout: 20000 }).catch(() => {});
+  await page.waitForFunction(() => { const l = window.atlas.app.instance('life-past'); return (l?.def.legend(l)?.actions ?? []).length >= 3; }, null, { timeout: 20000 }).catch(() => {});
+  const lf1 = await leg('life-past');
+  check(/Where you would want to live in 1500/.test(lf1?.title ?? '') && lf1.actions.length >= 3 && /^🥇|·/.test(lf1.actions[0] ?? ''), `Life in the past in 1500: "${lf1?.title}", ${lf1?.actions.join(' | ')}`);
+  await wait(1200);
+  // A tap in the Aztec lands, away from the cities the Time machine names (their tap opens the city).
+  const free = await F(() => { const r = window.atlas.app.renderer, rect = r.canvasRect(); for (let i = 0; i < 40; i++) { const lon = -98.6 + (i % 8) * 0.25, lat = 20.6 - Math.floor(i / 8) * 0.3, p = r.view.project(lon, lat); if (p && !window.atlas.then.hasCityAt(p[0], p[1])) return { x: rect.left + p[0], y: rect.top + p[1] }; } return null; });
+  if (free) await page.touchscreen.tap(free.x, free.y);
+  await page.waitForSelector('.country-card:not([hidden])', { timeout: 8000 }).catch(() => {});
+  await wait(500);
+  const aztec = await cardText();
+  check(/Would you want to live here\?/.test(aztec) && /out of 100/.test(aztec) && /Life expectancy/.test(aztec) && /today:/.test(aztec), `a place in 1500: ${aztec.slice(0, 320)}`);
+  await F(() => window.atlas.shell.card.hide());
+  await F(() => window.atlas.app.setOption('life-past', 'show', 'life'));
+  await wait(600);
+  const lf2 = await leg('life-past');
+  await page.tap('[data-then=today]');
+  await wait(1000);
+  await F(() => window.atlas.app.setOption('life-past', 'show', 'score'));
+  await wait(600);
+  const lf3 = await leg('life-past');
+  check(/Life expectancy at birth, 1500/.test(lf2?.title ?? '') && /Where life is best today/.test(lf3?.title ?? ''), `its views: "${lf2?.title}"; today: "${lf3?.title}"`);
+  check(!errors.length, `no console errors (${errors.slice(0, 3).join(' | ')})`);
+  await ctx.close();
+}
+
 await browser.close();
 console.log(failures.length ? `\n${failures.length} check(s) failed` : '\nall checks passed');
 process.exit(failures.length ? 1 : 0);
