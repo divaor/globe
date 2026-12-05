@@ -14,7 +14,7 @@
         "foodText": { "en": "Nuts, roots, melons and berries gathered by women; antelope hunted with poisoned arrows; honey, tortoises, ostrich eggs and, on the coast, shellfish.", "es": "Nueces, raíces, melones y bayas que recogían las mujeres; antílopes cazados con flechas envenenadas; miel, tortugas, huevos de avestruz y, en la costa, mariscos." },
         "family": "khoisan",
         "langs": [{ "en": "San languages", "es": "lenguas san" }, { "en": "Khoekhoe", "es": "khoekhoe" }],
-        "beliefs": { "en": "A creator god and a trickster; healers danced into trance to draw out sickness; rock paintings of eland and rain animals.", "es": "Un dios creador y un embaucador; los curanderos bailaban hasta el trance para sacar la enfermedad; pinturas rupestres de elands y animales de la lluvia." },
+        "beliefs": { "en": "A creator god and a trickster; healers danced into trance to draw out sickness; rock paintings of eland and rain animals.", "es": "Un dios creador y un embaucador; los curanderos danzaban en trance para sacar la enfermedad; pinturas rupestres de elands y animales de lluvia." },
         "women": { "en": "Women gathered most of the food and had a strong voice in camp; marriages were often arranged, but divorce was easy and a couple could live with either family.", "es": "Las mujeres recogían casi todo el alimento y tenían voz en el campamento; los matrimonios solían arreglarse, pero divorciarse era fácil y la pareja podía vivir con cualquiera de las dos familias." },
         "daily": { "en": "A few hours a day of gathering, or a long hunt, then talk, games, music and dancing by the fire. The band moved camp often, carrying everything, and shared any big kill with all.", "es": "Unas horas al día de recolección, o una larga cacería, y luego charla, juegos, música y baile junto al fuego. La banda cambiaba a menudo de campamento, cargando todo, y repartía entre todos cualquier presa grande." },
         "life": 33, "adult": 56, "child": 35, "gdp": 600, "literacy": 0, "height": 158, "unfree": 0, "war": 0
@@ -129,10 +129,10 @@
         "gov": "chiefdom",
         "govText": { "en": "Villages of related families under lineage heads and chiefs; bigger chiefdoms grew where trade, cattle or iron won a leader many followers.", "es": "Aldeas de familias emparentadas bajo jefes de linaje; surgían jefaturas mayores donde el comercio, el ganado o el hierro daban a un líder muchos seguidores." },
         "food": "millet",
-        "foodText": { "en": "Sorghum and millet porridge in the savanna, bananas and yams in the forest and by the Great Lakes; beans, groundnuts, fish and game; cattle and goats where there was no tsetse fly.", "es": "Gachas de sorgo y mijo en la sabana, plátanos y ñames en la selva y junto a los Grandes Lagos; frijoles, maní, pescado y caza; vacas y cabras donde no había mosca tsetsé." },
+        "foodText": { "en": "Sorghum and millet porridge in the savanna, bananas and yams in the forest and by the Great Lakes; beans, groundnuts, fish and game; cattle where there was no tsetse fly.", "es": "Gachas de sorgo y mijo en la sabana, plátanos y ñames en la selva y junto a los Grandes Lagos; frijoles, maní, pescado y caza; ganado donde no había mosca tsetsé." },
         "family": "niger-congo",
         "langs": [{ "en": "Hundreds of Bantu languages", "es": "cientos de lenguas bantúes" }, { "en": "Central Sudanic languages", "es": "lenguas sudánicas centrales" }, { "en": "Nilotic languages", "es": "lenguas nilóticas" }],
-        "beliefs": { "en": "Ancestors and nature spirits watched over each lineage; diviners and healers found the causes of illness and bad luck, often in witchcraft.", "es": "Ancestros y espíritus de la naturaleza protegían cada linaje; adivinos y curanderos hallaban la causa de enfermedades y desgracias, a menudo en la brujería." },
+        "beliefs": { "en": "Ancestors and nature spirits guarded each lineage; diviners found the causes of illness and misfortune, often in witchcraft.", "es": "Ancestros y espíritus de la naturaleza protegían cada linaje; los adivinos hallaban la causa de males y desgracias, a menudo en la brujería." },
         "women": { "en": "Women did most of the hoeing, planting and cooking and made the pots; many peoples traced descent through mothers, and bridewealth of hoes or cattle sealed a marriage.", "es": "Las mujeres hacían casi todo el trabajo de azada, siembra y cocina, y la cerámica; muchos pueblos contaban el linaje por la madre, y un pago de azadas o vacas sellaba el matrimonio." },
         "daily": { "en": "Families farmed fields cleared by burning and moved on every few years as the soil tired. Men hunted, fished, herded, smelted iron and cleared land; villages traded salt, iron, copper and cloth along rivers and paths.", "es": "Las familias cultivaban campos abiertos con fuego y se mudaban cada pocos años, cuando la tierra se cansaba. Los hombres cazaban, pescaban, pastoreaban, fundían hierro y desmontaban; las aldeas intercambiaban sal, hierro, cobre y tela por ríos y senderos." },
         "life": 28, "adult": 52, "child": 42, "gdp": 700, "literacy": 0, "height": 165, "unfree": 5, "war": 1
@@ -146,7 +146,7 @@
         },
         {
           "from": 1300,
-          "govText": { "en": "Most people lived in chiefdoms, but kingdoms were rising: Kongo near the Atlantic, the Luba in the south-east, and Kitara by the Great Lakes, with its earthworks at Bigo.", "es": "La mayoría vivía en jefaturas, pero surgían reinos: el Congo cerca del Atlántico, los luba en el sureste y Kitara junto a los Grandes Lagos, con sus terraplenes de Bigo." },
+          "govText": { "en": "Most lived in chiefdoms, but kingdoms were rising: Kongo near the Atlantic, Luba in the south-east, Kitara by the Great Lakes with its earthworks at Bigo.", "es": "La mayoría vivía en jefaturas, pero surgían reinos: el Congo junto al Atlántico, Luba en el sureste y Kitara junto a los Grandes Lagos, con los terraplenes de Bigo." },
           "pop": 10000000, "gdp": 750, "unfree": 6
         }
       ],
@@ -172,7 +172,7 @@
         "family": "niger-congo",
         "langs": [{ "en": "Mande languages", "es": "lenguas mandé" }, { "en": "Gur languages", "es": "lenguas gur" }, { "en": "Kwa and Benue-Congo languages", "es": "lenguas kwa y benue-congo" }, { "en": "Chadic languages", "es": "lenguas chádicas" }],
         "beliefs": { "en": "Ancestors, spirits of the land, rivers and bush; masks and secret societies; offerings at shrines for rain and good harvests.", "es": "Ancestros, espíritus de la tierra, los ríos y el monte; máscaras y sociedades secretas; ofrendas en santuarios por la lluvia y las buenas cosechas." },
-        "women": { "en": "Women farmed, cooked, spun cotton and traded in markets, keeping their own earnings; marriage linked lineages through bridewealth, and many men had several wives.", "es": "Las mujeres cultivaban, cocinaban, hilaban algodón y vendían en los mercados, con ganancias propias; el matrimonio unía linajes con pagos a la familia de la novia, y muchos hombres tenían varias esposas." },
+        "women": { "en": "Women farmed, cooked, spun cotton and traded in markets, keeping their own earnings; marriage linked lineages through bridewealth, and many men had several wives.", "es": "Las mujeres cultivaban, cocinaban, hilaban y vendían en los mercados, con ganancias propias; el matrimonio unía linajes con pagos a la familia de la novia, y muchos hombres tenían varias esposas." },
         "daily": { "en": "Families of several generations lived in clusters of round mud houses with thatched roofs. In the rains everyone hoed and weeded; in the dry season people built, wove, held markets and festivals, and went to war.", "es": "Familias de varias generaciones vivían en grupos de casas redondas de barro con techo de paja. En las lluvias todos carpían y desyerbaban; en la estación seca construían, tejían, hacían mercados y fiestas, e iban a la guerra." },
         "life": 28, "adult": 52, "child": 42, "gdp": 750, "literacy": 0, "height": 166, "unfree": 5, "war": 1
       },
@@ -199,27 +199,27 @@
         {
           "from": 800,
           "govText": { "en": "Chiefdoms and new kingdoms: Kanem by Lake Chad, Gao on the Niger; at Igbo-Ukwu a ruler was buried with bronzes of astonishing skill.", "es": "Jefaturas y nuevos reinos: Kanem junto al lago Chad, Gao sobre el Níger; en Igbo-Ukwu enterraron a un gobernante con bronces de asombrosa maestría." },
-          "beliefs": { "en": "Ancestors, spirits of land and water, masks and secret societies; from the 9th century, Islam spread among traders and kings of the Sahel.", "es": "Ancestros, espíritus de la tierra y del agua, máscaras y sociedades secretas; desde el siglo IX, el islam se difundió entre comerciantes y reyes del Sahel." },
+          "beliefs": { "en": "Ancestors, spirits of land and water, masks and secret societies; from the 800s, Islam spread among Sahel traders and kings.", "es": "Ancestros, espíritus de tierra y agua, máscaras y sociedades secretas; desde el siglo IX el islam llegó a comerciantes y reyes del Sahel." },
           "gdp": 800, "unfree": 8
         },
         {
           "from": 1100,
           "govText": { "en": "Kingdoms and city-states: Ife with its lifelike brass heads, Benin, Nupe and the Hausa cities; many villages still ruled themselves.", "es": "Reinos y ciudades-estado: Ife con sus realistas cabezas de latón, Benín, Nupe y las ciudades hausa; muchas aldeas aún se gobernaban solas." },
-          "beliefs": { "en": "Ancestors, spirits of land and water, masks and secret societies; from the 9th century, Islam spread among traders and kings of the Sahel.", "es": "Ancestros, espíritus de la tierra y del agua, máscaras y sociedades secretas; desde el siglo IX, el islam se difundió entre comerciantes y reyes del Sahel." },
+          "beliefs": { "en": "Ancestors, spirits of land and water, masks and secret societies; from the 800s, Islam spread among Sahel traders and kings.", "es": "Ancestros, espíritus de tierra y agua, máscaras y sociedades secretas; desde el siglo IX el islam llegó a comerciantes y reyes del Sahel." },
           "gov": "kingdom",
           "gdp": 850, "unfree": 10, "war": 2
         },
         {
           "from": 1300,
           "govText": { "en": "Mali ruled the western savanna, and Mansa Musa's pilgrimage of 1324 dazzled Cairo with gold; to the east stood Ife, Benin, the Hausa cities and Kanem.", "es": "Malí dominaba la sabana occidental, y la peregrinación de Mansa Musa en 1324 deslumbró a El Cairo con su oro; al este estaban Ife, Benín, las ciudades hausa y Kanem." },
-          "beliefs": { "en": "Ancestors, spirits of land and water, masks and secret societies; from the 9th century, Islam spread among traders and kings of the Sahel.", "es": "Ancestros, espíritus de la tierra y del agua, máscaras y sociedades secretas; desde el siglo IX, el islam se difundió entre comerciantes y reyes del Sahel." },
+          "beliefs": { "en": "Ancestors, spirits of land and water, masks and secret societies; from the 800s, Islam spread among Sahel traders and kings.", "es": "Ancestros, espíritus de tierra y agua, máscaras y sociedades secretas; desde el siglo IX el islam llegó a comerciantes y reyes del Sahel." },
           "gov": "kingdom",
           "gdp": 850, "unfree": 10
         },
         {
           "from": 1450,
           "govText": { "en": "Songhai took over the middle Niger from Mali; Portuguese ships came to the coast from the 1440s to buy gold, pepper and some captives.", "es": "Songhai arrebató a Malí el Níger medio; desde la década de 1440 llegaban a la costa barcos portugueses a comprar oro, pimienta y algunos cautivos." },
-          "beliefs": { "en": "Ancestors, spirits of land and water, masks and secret societies; from the 9th century, Islam spread among traders and kings of the Sahel.", "es": "Ancestros, espíritus de la tierra y del agua, máscaras y sociedades secretas; desde el siglo IX, el islam se difundió entre comerciantes y reyes del Sahel." },
+          "beliefs": { "en": "Ancestors, spirits of land and water, masks and secret societies; from the 800s, Islam spread among Sahel traders and kings.", "es": "Ancestros, espíritus de tierra y agua, máscaras y sociedades secretas; desde el siglo IX el islam llegó a comerciantes y reyes del Sahel." },
           "gov": "kingdom",
           "gdp": 850, "unfree": 10, "war": 2
         }
@@ -280,7 +280,7 @@
         {
           "from": 300,
           "govText": { "en": "Clans and villages under elders and chiefs; Aksum, the great trading kingdom of the north, reached only the edges of these southern hills.", "es": "Clanes y aldeas bajo ancianos y jefes; Aksum, el gran reino comerciante del norte, solo llegaba a los bordes de estas colinas del sur." },
-          "beliefs": { "en": "A sky god, clan spirits and sacred groves; Aksum in the north turned Christian in the 300s, and its monks slowly reached some edges.", "es": "Un dios del cielo, espíritus de clan y bosques sagrados; Aksum, en el norte, se hizo cristiano en el siglo IV y sus monjes llegaron poco a poco a algunos bordes." }
+          "beliefs": { "en": "A sky god, clan spirits and sacred groves; Aksum to the north became Christian in the 300s, and its monks reached a few edges.", "es": "Un dios del cielo, espíritus de clan y bosques sagrados; Aksum, al norte, se hizo cristiano en el siglo IV y sus monjes llegaron a algunos bordes." }
         }
       ],
       "sources": [
@@ -327,7 +327,7 @@
         "foodText": { "en": "Rice, grown in flooded valley fields or on burnt forest slopes, with greens, cassava and beans; zebu beef at sacrifices; fish on the coasts.", "es": "Arroz, cultivado en campos inundados de los valles o en laderas de bosque quemado, con hojas, yuca y frijoles; carne de cebú en los sacrificios; pescado en las costas." },
         "family": "austronesian",
         "langs": [{ "en": "Malagasy", "es": "malgache" }],
-        "beliefs": { "en": "Ancestors honoured at great tombs with cattle sacrifices; royal relics; diviners, the ombiasy, chose lucky days; Islam on parts of the coast.", "es": "Ancestros honrados en grandes tumbas con sacrificios de vacas; reliquias reales; adivinos, los ombiasy, elegían los días propicios; islam en partes de la costa." },
+        "beliefs": { "en": "Ancestors honoured at great tombs with cattle sacrifices; diviners, the ombiasy, chose lucky days; Islam on parts of the coast.", "es": "Ancestros honrados en grandes tumbas con sacrificios de vacas; los adivinos, ombiasy, elegían días propicios; islam en partes de la costa." },
         "women": { "en": "Descent counted through both parents; women owned property, traded and could divorce, and some ruled as queens, as among the Sakalava.", "es": "El linaje se contaba por ambos padres; las mujeres tenían bienes, comerciaban y podían divorciarse, y algunas reinaron, como entre los sakalava." },
         "daily": { "en": "Families grew rice and herded zebu cattle, the measure of wealth, living in villages of wood, bamboo and leaves. People gathered for cattle sacrifices at tombs, for royal rites and for weekly markets.", "es": "Las familias cultivaban arroz y criaban cebúes, la medida de la riqueza, en aldeas de madera, bambú y hojas. La gente se reunía para sacrificios de vacas en las tumbas, ritos reales y mercados semanales." },
         "life": 30, "adult": 53, "child": 40, "gdp": 750, "literacy": 1, "height": 160, "unfree": 10, "war": 1
@@ -564,8 +564,8 @@
         "foodText": { "en": "Sorghum and finger-millet porridge with cowpeas, groundnuts, pumpkins and greens; beef for the rich, who owned the great herds; maize spread after 1600.", "es": "Gachas de sorgo y mijo africano con caupí, maní, calabazas y hojas; carne para los ricos, dueños de los grandes rebaños; el maíz se extendió después de 1600." },
         "family": "niger-congo",
         "langs": [{ "en": "Shona", "es": "shona" }, { "en": "Kalanga", "es": "kalanga" }],
-        "beliefs": { "en": "Mwari, the high god, spoke through oracles in the Matopo hills; ancestral spirits, the mhondoro, guided kings through mediums.", "es": "Mwari, el dios supremo, hablaba por oráculos en las colinas de Matopo; los espíritus ancestrales, los mhondoro, guiaban a los reyes por medio de médiums." },
-        "women": { "en": "Women farmed, brewed beer and made pots; men herded cattle and paid them as bridewealth; a king's many wives tied chiefs to him, and royal women held titles.", "es": "Las mujeres cultivaban, hacían cerveza y cerámica; los hombres cuidaban el ganado y lo entregaban por las novias; las muchas esposas del rey lo unían a los jefes, y las mujeres reales tenían títulos." },
+        "beliefs": { "en": "Mwari, the high god, spoke through oracles in the Matopo hills; ancestral spirits, the mhondoro, guided kings through mediums.", "es": "Mwari, el dios supremo, hablaba por oráculos en las colinas Matopo; los espíritus ancestrales, mhondoro, guiaban a los reyes por médiums." },
+        "women": { "en": "Women farmed, brewed beer and made pots; men herded cattle and paid them as bridewealth; a king's many wives tied chiefs to him, and royal women held titles.", "es": "Las mujeres cultivaban, hacían cerveza y cerámica; los hombres cuidaban el ganado y lo daban por las novias; las muchas esposas del rey lo unían a los jefes, y las mujeres reales tenían títulos." },
         "daily": { "en": "Most people lived in round huts of daga mud in villages, farming millet and herding cattle. In the dry season men dug and panned for gold and hunted elephants for ivory to sell to traders from the coast.", "es": "Casi todos vivían en chozas redondas de barro, el daga, en aldeas, cultivando mijo y criando ganado. En la estación seca los hombres excavaban y lavaban oro y cazaban elefantes por el marfil para vender a los mercaderes de la costa." },
         "life": 30, "adult": 53, "child": 40, "gdp": 850, "literacy": 0, "height": 166, "unfree": 5, "war": 1
       },
