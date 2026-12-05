@@ -113,7 +113,7 @@ export const coordsLayer: LayerDef = {
   name: { en: 'Latitude and longitude', es: 'Latitud y longitud' },
   desc: { en: 'The grid of the Earth on any projection, finer as you zoom in, with the Equator, the tropics and the polar circles, the coordinates of the map’s centre, and the UTM grid.', es: 'La cuadrícula de la Tierra en cualquier proyección, más fina al acercarte, con el ecuador, los trópicos y los círculos polares, las coordenadas del centro del mapa y la cuadrícula UTM.' },
   keywords: 'latitude longitude coordinates grid graticule degrees equator tropic meridian greenwich utm mgrs zone latitud longitud coordenadas cuadricula grados ecuador tropico meridiano zona',
-  credit: 'Drawn by Mundora; UTM after the US National Geospatial-Intelligence Agency’s definition',
+  credit: 'Computed from the WGS84 ellipsoid; UTM zones after the US National Geospatial-Intelligence Agency’s definition',
   then: { what: { en: 'The same grid: it does not change with time', es: 'La misma cuadrícula: no cambia con el tiempo' }, from: null },
   options: [
     { id: 'grid', label: { en: 'Grid', es: 'Cuadrícula' }, type: 'select', default: 'degrees', choices: [
