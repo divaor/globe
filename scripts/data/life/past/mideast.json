@@ -3455,6 +3455,561 @@
         "O'Fahey, The Darfur Sultanate: A History (2008)",
         "Spaulding, The Heroic Age in Sinnar (1985)"
       ]
+    },
+    {
+      "id": "western-turkic-steppe",
+      "name": { "en": "The Turks of the western steppe", "es": "Los turcos de la estepa occidental" },
+      "names": ["Western Gokturk Khaganate", "Karluks", "Oghuz Turks", "Oghuz", "Kimek-Kipchak khaganate", "Cuman-Kipchak confederation", "Bashkirs"],
+      "from": 550, "to": 1240,
+      "base": {
+        "gov": "nomads",
+        "govText": { "en": "Clans and tribes under a khan from a ruling family, who shared out pastures and plunder; tribes left him when he lost wars.", "es": "Clanes y tribus bajo un kan de una familia gobernante, que repartía pastos y botín; las tribus lo abandonaban cuando perdía guerras." },
+        "food": "herding",
+        "foodText": { "en": "Mare's milk, kumis, yoghurt, cheese, mutton and horse meat, with millet traded or grown in river valleys.", "es": "Leche de yegua, kumis, yogur, queso, carne de carnero y de caballo, con mijo comprado o cultivado en los valles de los ríos." },
+        "family": "turkic",
+        "langs": [{ "en": "Kipchak Turkic", "es": "turco kipchak" }, { "en": "Oghuz Turkic", "es": "turco oghuz" }, { "en": "Karluk Turkic", "es": "turco karluk" }],
+        "beliefs": { "en": "Tengri, the sky god, Umay, goddess of birth, and the spirits of the earth and ancestors, reached through shamans.", "es": "Tengri, el dios del cielo, Umay, diosa del parto, y los espíritus de la tierra y los antepasados, a los que se llegaba con chamanes." },
+        "women": { "en": "Women rode, ran the felt tent and herds and spoke at clan councils; khans' wives shared in ruling; a widow married her husband's brother.", "es": "Las mujeres montaban, llevaban la tienda de fieltro y los rebaños y hablaban en los consejos del clan; las esposas del kan participaban del gobierno; la viuda se casaba con el hermano del marido." },
+        "daily": { "en": "Families moved horses, sheep and cattle between winter and summer pastures, lived in felt tents and raided or traded with the farming towns.", "es": "Las familias movían caballos, ovejas y vacas entre los pastos de invierno y verano, vivían en tiendas de fieltro y saqueaban o comerciaban con las ciudades agrícolas." },
+        "life": 29, "adult": 50, "child": 40, "gdp": 800, "literacy": 1, "height": 166, "unfree": 5, "war": 2, "pop": 1000000
+      },
+      "eras": [
+        {
+          "from": 550,
+          "gov": "empire",
+          "govText": { "en": "The Gokturk khagans conquered the steppe from Mongolia to the Black Sea; their western khagan ruled the Sogdian oasis towns from 582.", "es": "Los kaganes göktürk conquistaron la estepa de Mongolia al mar Negro; su kagan occidental gobernaba las ciudades sogdianas de los oasis desde 582." },
+          "langs": [{ "en": "Old Turkic", "es": "turco antiguo" }, { "en": "Sogdian", "es": "sogdiano" }],
+          "beliefs": { "en": "Tengri, Umay and the ancestors; the khagans honoured a sacred mountain and wrote in runes; Sogdian traders brought Buddhism.", "es": "Tengri, Umay y los antepasados; los kaganes honraban una montaña sagrada y escribían en runas; los mercaderes sogdianos trajeron el budismo." },
+          "gdp": 800, "war": 2, "pop": 1500000
+        },
+        {
+          "from": 750,
+          "govText": { "en": "After the Gokturks fell, Karluk, Oghuz, Kimek and Bashkir tribal unions each followed their own khans or chiefs.", "es": "Tras la caída de los göktürk, las uniones tribales karluk, oghuz, kimek y baskir seguían cada una a sus propios kanes o jefes." },
+          "gdp": 750, "war": 2, "pop": 1000000
+        },
+        {
+          "from": 960,
+          "govText": { "en": "The Oghuz yabgu ruled the Syr Darya and the Kimek and Kipchak khans the north; Oghuz clans, among them the Seljuks, became Muslim.", "es": "El yabgu oghuz gobernaba el Sir Daria y los kanes kimek y kipchak el norte; los clanes oghuz, entre ellos los selyúcidas, se hicieron musulmanes." },
+          "beliefs": { "en": "Tengri and the shamans, but Islam spread among the Oghuz and Karluks from the late 900s.", "es": "Tengri y los chamanes, pero el islam se extendió entre los oghuz y los karluk desde fines del siglo X." },
+          "gdp": 800, "war": 2, "pop": 1200000
+        },
+        {
+          "from": 1050,
+          "govText": { "en": "The Kipchaks, called Cumans in the west, spread from the Irtysh to the Danube as a loose union of clans with no single khan.", "es": "Los kipchak, llamados cumanos en el oeste, se extendieron del Irtish al Danubio como una unión suelta de clanes sin un kan único." },
+          "gdp": 800, "war": 2, "pop": 1500000
+        }
+      ],
+      "sources": [
+        "Golden, An Introduction to the History of the Turkic Peoples (1992)",
+        "Sinor, ed., The Cambridge History of Early Inner Asia (1990)",
+        "Lunde and Stone, trans., Ibn Fadlan and the Land of Darkness (2012)",
+        "Peacock, The Great Seljuk Empire (2015)"
+      ]
+    },
+    {
+      "id": "uyghurs-tarim",
+      "name": { "en": "The Tarim oases and the Uyghurs", "es": "Los oasis del Tarim y los uigures" },
+      "names": ["Uyghurs"],
+      "from": 650, "to": 1250,
+      "base": {
+        "gov": "kingdom",
+        "govText": { "en": "An Uyghur king, the idiqut, ruled from Qocho near Turfan over oasis towns, Buddhist monasteries and nomad clans.", "es": "Un rey uigur, el idiqut, gobernaba desde Qocho, cerca de Turfán, sobre ciudades de oasis, monasterios budistas y clanes nómadas." },
+        "food": "wheat",
+        "foodText": { "en": "Wheat noodles and bread, mutton, milk, grapes, raisins, melons and wine from the irrigated oases.", "es": "Fideos y pan de trigo, carnero, leche, uvas, pasas, melones y vino de los oasis de regadío." },
+        "family": "turkic",
+        "langs": [{ "en": "Old Uyghur", "es": "uigur antiguo" }, { "en": "Tocharian", "es": "tocario" }, { "en": "Sogdian", "es": "sogdiano" }, { "en": "Chinese", "es": "chino" }],
+        "beliefs": { "en": "Buddhism, Manichaeism and Nestorian Christianity side by side, with painted cave temples and many monasteries.", "es": "Budismo, maniqueísmo y cristianismo nestoriano lado a lado, con templos pintados en cuevas y muchos monasterios." },
+        "women": { "en": "Contracts show women owning, buying and selling land and slaves; noblewomen paid for temples and appear in their wall paintings.", "es": "Los contratos muestran a mujeres que tenían, compraban y vendían tierras y esclavos; las nobles pagaban templos y aparecen en sus pinturas murales." },
+        "daily": { "en": "Farmers watered wheat, cotton and vines with underground channels in the desert heat; caravans of the Silk Road rested in the oasis towns.", "es": "Los campesinos regaban trigo, algodón y viñas con canales subterráneos en el calor del desierto; las caravanas de la Ruta de la Seda descansaban en las ciudades del oasis." },
+        "life": 28, "adult": 52, "child": 42, "gdp": 900, "literacy": 8, "height": 167, "unfree": 8, "war": 1, "pop": 500000
+      },
+      "eras": [
+        {
+          "from": 650,
+          "gov": "city-states",
+          "govText": { "en": "Oasis kingdoms such as Kucha, Khotan and Turfan had their own kings, under Tang Chinese garrisons and later Tibetan armies.", "es": "Reinos de oasis como Kucha, Jotán y Turfán tenían sus propios reyes, bajo guarniciones chinas Tang y luego ejércitos tibetanos." },
+          "family": "indo-european",
+          "langs": [{ "en": "Tocharian", "es": "tocario" }, { "en": "Khotanese Saka", "es": "saka de Jotán" }, { "en": "Sogdian", "es": "sogdiano" }, { "en": "Chinese", "es": "chino" }],
+          "beliefs": { "en": "Buddhism, with great monasteries and cave temples; Sogdian traders kept fire temples.", "es": "Budismo, con grandes monasterios y templos en cuevas; los mercaderes sogdianos mantenían templos del fuego." },
+          "gdp": 900, "war": 2, "pop": 600000
+        },
+        {
+          "from": 790,
+          "gov": "nomads",
+          "govText": { "en": "The Uyghur khagans of Mongolia fought Tibet for the Tarim oases and took tribute from them; their khagan had turned Manichaean in 762.", "es": "Los kaganes uigures de Mongolia luchaban con el Tíbet por los oasis del Tarim y les cobraban tributo; su kagan se había hecho maniqueo en 762." },
+          "war": 2
+        },
+        {
+          "from": 840,
+          "govText": { "en": "Driven from Mongolia by the Kyrgyz in 840, Uyghurs settled in Turfan and founded the Qocho kingdom, which lasted under Kara Khitai and Mongol overlords.", "es": "Expulsados de Mongolia por los kirguises en 840, los uigures se asentaron en Turfán y fundaron el reino de Qocho, que duró bajo los kara kitai y los mongoles." },
+          "war": 1
+        }
+      ],
+      "sources": [
+        "Millward, Eurasian Crossroads: A History of Xinjiang (2007)",
+        "Hansen, The Silk Road: A New History (2012)",
+        "Mackerras, The Uighur Empire according to the T'ang Dynastic Histories (1972)",
+        "Golden, An Introduction to the History of the Turkic Peoples (1992)"
+      ]
+    },
+    {
+      "id": "karakhanids-qara-khitai",
+      "name": { "en": "The Karakhanids and the Kara Khitai", "es": "Los karajánidas y los kara kitai" },
+      "names": ["Karkhanids", "Kara Khitai Khaganate"],
+      "from": 940, "to": 1218,
+      "base": {
+        "gov": "nomads",
+        "govText": { "en": "Khans of a Turkic royal clan shared the land among brothers and cousins, a great khan at Balasagun and a lesser one at Kashgar or Samarkand.", "es": "Kanes de un clan real turco repartían la tierra entre hermanos y primos, con un gran kan en Balasagún y otro menor en Kashgar o Samarcanda." },
+        "food": "herding",
+        "foodText": { "en": "Milk, kumis, mutton and horse meat for the herders; wheat bread, rice, melons, grapes and fruit in the oasis towns.", "es": "Leche, kumis, carnero y caballo para los pastores; pan de trigo, arroz, melones, uvas y fruta en las ciudades de los oasis." },
+        "family": "turkic",
+        "langs": [{ "en": "Karakhanid Turkic", "es": "turco karajánida" }, { "en": "Persian", "es": "persa" }, { "en": "Sogdian", "es": "sogdiano" }, { "en": "Arabic, in religion", "es": "árabe, en la religión" }],
+        "beliefs": { "en": "Sunni Islam, adopted by Satuq Bughra Khan about 934, the first Turkic dynasty to convert; Buddhists remained in the east.", "es": "Islam suní, adoptado por Satuq Bughra Kan hacia 934, la primera dinastía turca en convertirse; quedaban budistas en el este." },
+        "women": { "en": "Turkic women rode and managed herds; in the towns Islamic custom spread, and women of the royal family held lands and built tombs and mosques.", "es": "Las mujeres turcas montaban y llevaban los rebaños; en las ciudades se extendió la costumbre islámica, y las mujeres de la familia real tenían tierras y levantaban tumbas y mezquitas." },
+        "daily": { "en": "Herders moved flocks on the steppe while oasis farmers watered wheat, cotton and orchards; Kashgar and Samarkand had madrasas, caravanserais and bazaars.", "es": "Los pastores movían sus rebaños por la estepa mientras los campesinos de los oasis regaban trigo, algodón y huertos; Kashgar y Samarcanda tenían madrazas, caravasares y bazares." },
+        "life": 28, "adult": 52, "child": 42, "gdp": 850, "literacy": 4, "height": 166, "unfree": 5, "war": 2, "pop": 2000000
+      },
+      "eras": [
+        { "from": 940, "war": 2 },
+        {
+          "from": 1130,
+          "gov": "empire",
+          "govText": { "en": "Khitans fleeing China, led by Yelü Dashi, took Balasagun and beat the Seljuks in 1141; their gurkhan ruled through Muslim vassal kings.", "es": "Kitanos que huían de China, guiados por Yelü Dashi, tomaron Balasagún y vencieron a los selyúcidas en 1141; su gurkan gobernaba con reyes vasallos musulmanes." },
+          "langs": [{ "en": "Karakhanid Turkic", "es": "turco karajánida" }, { "en": "Persian", "es": "persa" }, { "en": "Khitan", "es": "kitano" }, { "en": "Chinese", "es": "chino" }],
+          "beliefs": { "en": "The Khitan rulers were Buddhist and tolerant; most subjects were Muslims, with Nestorian Christians and Buddhists.", "es": "Los gobernantes kitanos eran budistas y tolerantes; la mayoría de los súbditos eran musulmanes, con cristianos nestorianos y budistas." },
+          "women": { "en": "Khitan royal women could rule: two empresses governed the Kara Khitai as regents or in their own right.", "es": "Las mujeres reales kitanas podían gobernar: dos emperatrices rigieron a los kara kitai como regentes o por derecho propio." },
+          "war": 1
+        }
+      ],
+      "sources": [
+        "Biran, The Empire of the Qara Khitai in Eurasian History (2005)",
+        "Barthold, Turkestan down to the Mongol Invasion (1928)",
+        "Dankoff and Kelly, trans., Mahmud al-Kashgari, Compendium of the Turkic Dialects (1982–1985)",
+        "Golden, An Introduction to the History of the Turkic Peoples (1992)"
+      ]
+    },
+    {
+      "id": "kazakh-steppe",
+      "name": { "en": "The White Horde and the Kazakhs", "es": "La Horda Blanca y los kazajos" },
+      "names": ["White Horde", "Quazaq Khanate"],
+      "from": 1360, "to": 1848,
+      "base": {
+        "gov": "nomads",
+        "govText": { "en": "Khans descended from Genghis Khan led three hordes, the juz, but clan elders and judges, the biy, settled most matters.", "es": "Kanes descendientes de Gengis Kan dirigían tres hordas, los yuz, pero los ancianos de los clanes y los jueces, los biy, resolvían la mayoría de los asuntos." },
+        "food": "herding",
+        "foodText": { "en": "Mare's milk kumis, mutton, horse-meat sausage, dried cheese balls and tea; millet and flour bought from traders.", "es": "Kumis de leche de yegua, carnero, embutido de caballo, bolitas de queso seco y té; mijo y harina comprados a comerciantes." },
+        "family": "turkic",
+        "langs": [{ "en": "Kazakh", "es": "kazajo" }, { "en": "Chagatai, in writing", "es": "chagatai, para escribir" }],
+        "beliefs": { "en": "Sunni Islam, lightly worn, mixed with Tengri, ancestor spirits and shamans who healed with music.", "es": "Islam suní, poco estricto, mezclado con Tengri, los espíritus de los antepasados y chamanes que curaban con música." },
+        "women": { "en": "Women went unveiled, rode, set up the yurt and ran the household; a bride price was paid, and a widow married her husband's brother.", "es": "Las mujeres no se cubrían, montaban, armaban la yurta y llevaban la casa; se pagaba un precio por la novia, y la viuda se casaba con el hermano del marido." },
+        "daily": { "en": "Families moved sheep, horses and camels between winter camps in the south and summer pastures in the north; bards sang epics and held singing duels.", "es": "Las familias movían ovejas, caballos y camellos entre los campamentos de invierno del sur y los pastos de verano del norte; los bardos cantaban epopeyas y hacían duelos de canto." },
+        "life": 30, "adult": 52, "child": 40, "gdp": 900, "literacy": 2, "height": 165, "unfree": 3, "war": 2, "pop": 1500000
+      },
+      "eras": [
+        {
+          "from": 1360,
+          "govText": { "en": "The White Horde, the eastern wing of the Golden Horde, followed its own khans such as Urus; Tokhtamysh briefly reunited the whole Horde.", "es": "La Horda Blanca, el ala oriental de la Horda de Oro, seguía a sus propios kanes como Urus; Toktamish reunió por un tiempo toda la Horda." },
+          "langs": [{ "en": "Kipchak Turkic", "es": "turco kipchak" }, { "en": "Chagatai, in writing", "es": "chagatai, para escribir" }],
+          "gdp": 850, "war": 2, "pop": 1000000
+        },
+        {
+          "from": 1428,
+          "govText": { "en": "Abulkhair Khan united the Uzbek clans of the northern steppe; in the 1460s the Kazakhs broke away under Janibek and Kerei.", "es": "Abulkair Kan unió los clanes uzbekos de la estepa del norte; en la década de 1460 los kazajos se separaron con Janibek y Kerei." },
+          "langs": [{ "en": "Kipchak Turkic", "es": "turco kipchak" }, { "en": "Chagatai, in writing", "es": "chagatai, para escribir" }],
+          "gdp": 850, "war": 2, "pop": 1000000
+        },
+        {
+          "from": 1511,
+          "govText": { "en": "Kasym Khan made the Kazakh Khanate a great steppe power; later it split into the Great, Middle and Little hordes under their own khans.", "es": "Kasym Kan hizo del kanato kazajo una gran potencia de la estepa; después se dividió en las hordas Mayor, Media y Menor con sus propios kanes." },
+          "gdp": 900, "war": 2, "pop": 1500000
+        },
+        {
+          "from": 1723,
+          "govText": { "en": "Dzungar invaders drove the Kazakhs from their pastures in 1723, the years of the great disaster; the hordes accepted Russian protection from 1731.", "es": "Los invasores dzungaros expulsaron a los kazajos de sus pastos en 1723, los años de la gran desgracia; las hordas aceptaron la protección rusa desde 1731." },
+          "gdp": 800, "war": 3, "pop": 1500000
+        }
+      ],
+      "sources": [
+        "Golden, An Introduction to the History of the Turkic Peoples (1992)",
+        "Di Cosmo, Frank and Golden, eds., The Cambridge History of Inner Asia: The Chinggisid Age (2009)",
+        "Olcott, The Kazakhs (1995)",
+        "Kassymova, Kundakbayeva and Markus, Historical Dictionary of Kazakhstan (2012)"
+      ]
+    },
+    {
+      "id": "astrakhan-khanate",
+      "name": { "en": "The Astrakhan Khanate", "es": "El kanato de Astracán" },
+      "names": ["Astrakhan Khanate"],
+      "from": 1466, "to": 1556,
+      "base": {
+        "gov": "nomads",
+        "govText": { "en": "A khan of Genghis Khan's line ruled from Astrakhan on the Volga delta, taxing the river trade, with Nogai chiefs often stronger than he was.", "es": "Un kan del linaje de Gengis Kan gobernaba desde Astracán, en el delta del Volga, cobrando el comercio del río, con jefes nogayos a menudo más fuertes que él." },
+        "food": "herding",
+        "foodText": { "en": "Mutton, horse meat, mare's milk and cheese, millet, and sturgeon and caviar from the Volga.", "es": "Carnero, carne de caballo, leche de yegua y queso, mijo, y esturión y caviar del Volga." },
+        "family": "turkic",
+        "langs": [{ "en": "Tatar", "es": "tártaro" }, { "en": "Nogai", "es": "nogayo" }],
+        "beliefs": { "en": "Sunni Islam, with Sufi holy men; older steppe customs lived on among the nomads.", "es": "Islam suní, con santones sufíes; las viejas costumbres de la estepa seguían vivas entre los nómadas." },
+        "women": { "en": "Tatar and Nogai women rode, ran the tents and herds and went unveiled; marriages were arranged with a bride price.", "es": "Las mujeres tártaras y nogayas montaban, llevaban las tiendas y los rebaños y no se cubrían; las bodas se arreglaban con un precio por la novia." },
+        "daily": { "en": "Herders moved flocks along the Volga steppe; in Astrakhan merchants traded Persian silk, horses and slaves, and fishermen caught sturgeon.", "es": "Los pastores movían sus rebaños por la estepa del Volga; en Astracán los mercaderes vendían seda persa, caballos y esclavos, y los pescadores capturaban esturiones." },
+        "life": 28, "adult": 50, "child": 42, "gdp": 800, "literacy": 3, "height": 165, "unfree": 5, "war": 2, "pop": 200000
+      },
+      "eras": [
+        { "from": 1466, "war": 2 }
+      ],
+      "sources": [
+        "Di Cosmo, Frank and Golden, eds., The Cambridge History of Inner Asia: The Chinggisid Age (2009)",
+        "Khodarkovsky, Russia's Steppe Frontier: The Making of a Colonial Empire, 1500–1800 (2002)"
+      ]
+    },
+    {
+      "id": "uzbek-khanates",
+      "name": { "en": "Bukhara, Khiva and the Uzbek khanates", "es": "Bujará, Jiva y los kanatos uzbekos" },
+      "names": ["Khiva Khanate", "Bukara Khanate", "Bokhara Khanate", "Turan"],
+      "from": 1500, "to": 1920,
+      "base": {
+        "gov": "kingdom",
+        "govText": { "en": "Uzbek khans, later emirs, ruled from Bukhara and Khiva with Uzbek tribal chiefs and Muslim judges; nomad Turkmen served or raided them.", "es": "Kanes uzbekos, luego emires, gobernaban desde Bujará y Jiva con jefes tribales uzbekos y jueces musulmanes; los nómadas turcomanos los servían o los saqueaban." },
+        "food": "wheat",
+        "foodText": { "en": "Wheat flatbread, plov of rice, carrots and mutton, noodles, yoghurt, melons, grapes, apricots and green tea.", "es": "Pan plano de trigo, plov de arroz, zanahorias y carnero, fideos, yogur, melones, uvas, albaricoques y té verde." },
+        "family": "turkic",
+        "langs": [{ "en": "Uzbek", "es": "uzbeko" }, { "en": "Tajik Persian", "es": "persa tayiko" }, { "en": "Turkmen", "es": "turcomano" }, { "en": "Karakalpak", "es": "karakalpako" }],
+        "beliefs": { "en": "Sunni Islam, taught in Bukhara's famous madrasas, with the Naqshbandi Sufi order; Bukharan Jews lived in their own quarter.", "es": "Islam suní, enseñado en las famosas madrazas de Bujará, con la orden sufí naqshbandí; los judíos de Bujará vivían en su propio barrio." },
+        "women": { "en": "In the towns women wore a full robe and a horsehair face veil and lived in the inner rooms; girls married young; nomad women were freer.", "es": "En las ciudades las mujeres llevaban un manto completo y un velo de crin sobre el rostro y vivían en las habitaciones interiores; las niñas se casaban jóvenes; las nómadas eran más libres." },
+        "daily": { "en": "Farmers watered wheat, cotton and orchards from canals; Turkmen raiders seized Persians and Russians, sold as slaves in the markets of Khiva and Bukhara.", "es": "Los campesinos regaban trigo, algodón y huertos desde canales; los turcomanos capturaban persas y rusos, vendidos como esclavos en los mercados de Jiva y Bujará." },
+        "life": 27, "adult": 52, "child": 45, "gdp": 650, "literacy": 3, "height": 165, "unfree": 8, "war": 2, "pop": 3000000
+      },
+      "eras": [
+        {
+          "from": 1500,
+          "govText": { "en": "Muhammad Shaybani led the Uzbek nomads south and took Samarkand and Bukhara from the Timurids; another Uzbek line ruled Khiva from 1511.", "es": "Mohamed Shaybani llevó a los nómadas uzbekos al sur y tomó Samarcanda y Bujará a los timúridas; otra dinastía uzbeka gobernó Jiva desde 1511." },
+          "gdp": 750, "war": 2, "pop": 3000000
+        },
+        {
+          "from": 1599,
+          "govText": { "en": "The Janid khans of Bukhara and the khans of Khiva grew weaker as the overland silk trade declined; tribal chiefs held real power.", "es": "Los kanes janíes de Bujará y los kanes de Jiva se debilitaron al decaer el comercio terrestre de la seda; los jefes tribales tenían el poder real." },
+          "gdp": 650, "war": 2, "pop": 2500000
+        },
+        {
+          "from": 1785,
+          "govText": { "en": "The Manghit emirs of Bukhara ruled as strict Muslim kings, and the Qungrat khans in Khiva; Kokand rose in the Ferghana valley.", "es": "Los emires manghit de Bujará gobernaban como estrictos reyes musulmanes, y los kanes qungrat en Jiva; Kokand surgió en el valle de Fergana." },
+          "gdp": 650, "war": 2, "pop": 3000000
+        },
+        {
+          "from": 1868,
+          "govText": { "en": "Russia conquered Tashkent and Samarkand and made Bukhara in 1868 and Khiva in 1873 its protectorates; the emir and khan kept their thrones.", "es": "Rusia conquistó Taskent y Samarcanda e hizo de Bujará en 1868 y de Jiva en 1873 sus protectorados; el emir y el kan conservaron sus tronos." },
+          "unfree": 2, "war": 1
+        }
+      ],
+      "sources": [
+        "Becker, Russia's Protectorates in Central Asia: Bukhara and Khiva, 1865–1924 (1968)",
+        "Burton, The Bukharans: A Dynastic, Diplomatic and Commercial History, 1550–1702 (1997)",
+        "Bregel, ed., An Historical Atlas of Central Asia (2003)",
+        "Eden, Slavery and Empire in Central Asia (2018)"
+      ]
+    },
+    {
+      "id": "armenia",
+      "name": { "en": "Armenia", "es": "Armenia" },
+      "names": ["Armenia", "Syunik", "Artsakh", "Tashir", "Goghtn"],
+      "from": -330, "to": 2026,
+      "base": {
+        "gov": "feudal",
+        "govText": { "en": "A king stood above great noble houses, the nakharars, who held their lands by birthright and led their own cavalry.", "es": "Un rey estaba por encima de las grandes casas nobles, los najarar, que tenían sus tierras por nacimiento y dirigían su propia caballería." },
+        "food": "wheat",
+        "foodText": { "en": "Wheat and barley bread baked in clay ovens, cheese, yoghurt, lentils, apricots, grapes and wine; mutton for feasts.", "es": "Pan de trigo y cebada cocido en hornos de barro, queso, yogur, lentejas, albaricoques, uvas y vino; carnero en las fiestas." },
+        "family": "indo-european",
+        "langs": [{ "en": "Armenian", "es": "armenio" }, { "en": "Persian", "es": "persa" }, { "en": "Greek", "es": "griego" }],
+        "beliefs": { "en": "The Armenian Church, the state faith since 301, with its own alphabet, monasteries and saints.", "es": "La Iglesia armenia, fe del Estado desde 301, con su propio alfabeto, monasterios y santos." },
+        "women": { "en": "Noblewomen held lands and ruled while their husbands were at war; peasant women worked the fields, wove and kept the house.", "es": "Las nobles tenían tierras y gobernaban mientras sus maridos estaban en la guerra; las campesinas trabajaban el campo, tejían y llevaban la casa." },
+        "daily": { "en": "Peasants farmed valleys and terraces and took flocks to mountain pastures; in long winters families lived in half-buried houses beside their animals.", "es": "Los campesinos cultivaban valles y terrazas y llevaban los rebaños a pastos de montaña; en los largos inviernos las familias vivían en casas semienterradas junto a sus animales." },
+        "life": 27, "adult": 53, "child": 42, "gdp": 850, "literacy": 3, "height": 168, "unfree": 15, "war": 2, "pop": 1500000
+      },
+      "eras": [
+        {
+          "from": -330,
+          "gov": "kingdom",
+          "govText": { "en": "The Orontid family, once Persian governors, ruled Armenia as kings after Alexander, with great nobles under them.", "es": "La familia oróntida, antes gobernadores persas, reinó en Armenia tras Alejandro, con grandes nobles a su servicio." },
+          "langs": [{ "en": "Armenian", "es": "armenio" }, { "en": "Aramaic, in writing", "es": "arameo, para escribir" }, { "en": "Persian", "es": "persa" }],
+          "beliefs": { "en": "Iranian gods under Armenian names, Aramazd, the goddess Anahit and Mihr, with fire temples and priests.", "es": "Dioses iranios con nombres armenios, Aramazd, la diosa Anahit y Mihr, con templos del fuego y sacerdotes." },
+          "gdp": 850, "literacy": 1, "pop": 1000000
+        },
+        {
+          "from": -190,
+          "gov": "kingdom",
+          "govText": { "en": "The Artaxiad kings ruled; Tigranes the Great built a short-lived empire, then Armenia became a buffer between Rome and Parthia.", "es": "Reinaron los artáxidas; Tigranes el Grande creó un imperio efímero, y luego Armenia quedó como tapón entre Roma y Partia." },
+          "langs": [{ "en": "Armenian", "es": "armenio" }, { "en": "Greek", "es": "griego" }, { "en": "Aramaic", "es": "arameo" }],
+          "beliefs": { "en": "Iranian and Greek gods, Aramazd, Anahit and Mihr, honoured in temples with statues.", "es": "Dioses iranios y griegos, Aramazd, Anahit y Mihr, honrados en templos con estatuas." },
+          "gdp": 900, "literacy": 2, "war": 2, "pop": 1500000
+        },
+        {
+          "from": 66,
+          "govText": { "en": "A branch of the Parthian royal family, the Arsacids, ruled Armenia with Rome's consent, above the great noble houses.", "es": "Una rama de la familia real parta, los arsácidas, gobernaba Armenia con el permiso de Roma, por encima de las grandes casas nobles." },
+          "beliefs": { "en": "Iranian gods and Zoroastrian fire temples; Christianity spread from Syria, and King Trdat made it the state faith in 301.", "es": "Dioses iranios y templos del fuego zoroastrianos; el cristianismo llegó desde Siria, y el rey Trdat lo hizo fe del Estado en 301." },
+          "gdp": 900, "literacy": 2, "pop": 1500000
+        },
+        {
+          "from": 428,
+          "govText": { "en": "Persia abolished the monarchy in 428 and sent governors; the nobles fought for their Church at Avarayr in 451; Arab rule began in the 650s.", "es": "Persia abolió la monarquía en 428 y envió gobernadores; los nobles lucharon por su Iglesia en Avarayr en 451; el dominio árabe empezó en los años 650." },
+          "gdp": 850, "war": 2, "pop": 1500000
+        },
+        {
+          "from": 885,
+          "gov": "kingdom",
+          "govText": { "en": "The Bagratid kings ruled from Ani, the city of a thousand and one churches; smaller Armenian kingdoms held Vaspurakan, Syunik and Tashir.", "es": "Los reyes bagrátidas gobernaban desde Ani, la ciudad de las mil y una iglesias; reinos armenios menores ocupaban Vaspurakan, Siunik y Tashir." },
+          "gdp": 900, "literacy": 4, "war": 1, "pop": 1500000
+        },
+        {
+          "from": 1045,
+          "govText": { "en": "Byzantium annexed Ani in 1045 and the Seljuks sacked it in 1064; Armenian lords held out in Syunik, Artsakh and Tashir; many fled to Cilicia.", "es": "Bizancio se anexionó Ani en 1045 y los selyúcidas la saquearon en 1064; los señores armenios resistieron en Siunik, Artsaj y Tashir; muchos huyeron a Cilicia." },
+          "gdp": 800, "war": 3, "pop": 1000000
+        },
+        {
+          "from": 1199,
+          "govText": { "en": "The Zakarid princes, generals of Queen Tamar of Georgia, took back Ani and northern Armenia; monasteries and trade flourished.", "es": "Los príncipes zakáridas, generales de la reina Tamar de Georgia, recuperaron Ani y el norte de Armenia; florecieron los monasterios y el comercio." },
+          "gdp": 850, "war": 1, "pop": 1000000
+        },
+        {
+          "from": 1236,
+          "gov": "empire",
+          "govText": { "en": "Mongols, then Turkmen tribes, Persian shahs and Ottoman sultans ruled Armenia; Armenian lords survived only as minor landowners and churchmen.", "es": "Mongoles, luego tribus turcomanas, sahs persas y sultanes otomanos gobernaron Armenia; los señores armenios sobrevivieron solo como pequeños terratenientes y clérigos." },
+          "gdp": 750, "war": 2, "pop": 800000
+        },
+        {
+          "from": 1828,
+          "govText": { "en": "Russia took eastern Armenia in 1828; in the Ottoman east Armenians were massacred in 1894–96 and in the genocide of 1915.", "es": "Rusia tomó Armenia oriental en 1828; en el este otomano los armenios sufrieron matanzas en 1894–96 y el genocidio de 1915." },
+          "literacy": 10, "war": 2
+        },
+        {
+          "from": 1918,
+          "gov": "republic",
+          "govText": { "en": "An independent Armenian republic, born in 1918 amid war, famine and refugees, fell to the Red Army in 1920.", "es": "Una república armenia independiente, nacida en 1918 entre guerra, hambre y refugiados, cayó ante el Ejército Rojo en 1920." },
+          "war": 3
+        },
+        {
+          "from": 1921,
+          "gov": "dictatorship",
+          "govText": { "en": "Soviet Armenia was ruled by the Communist Party from Moscow; Stalin's purges killed thousands.", "es": "La Armenia soviética fue gobernada por el Partido Comunista desde Moscú; las purgas de Stalin mataron a miles." },
+          "women": { "en": "Women gained equal rights, school and work under Soviet rule; nearly all could read by 1960.", "es": "Las mujeres obtuvieron igualdad de derechos, escuela y trabajo bajo el régimen soviético; casi todas sabían leer en 1960." },
+          "war": 0
+        },
+        {
+          "from": 1991,
+          "gov": "republic",
+          "govText": { "en": "Independent since 1991, Armenia fought Azerbaijan over Karabakh; the 2018 revolution brought freer elections, and Karabakh was lost in 2023.", "es": "Independiente desde 1991, Armenia luchó con Azerbaiyán por Karabaj; la revolución de 2018 trajo elecciones más libres, y Karabaj se perdió en 2023." },
+          "war": 2
+        }
+      ],
+      "sources": [
+        "Hovannisian, ed., The Armenian People from Ancient to Modern Times, 2 vols. (1997)",
+        "Redgate, The Armenians (1998)",
+        "Garsoïan, The Epic Histories Attributed to P'awstos Buzand (1989)",
+        "Suny, Looking toward Ararat: Armenia in Modern History (1993)"
+      ]
+    },
+    {
+      "id": "media-atropatene",
+      "name": { "en": "Media Atropatene", "es": "Media Atropatene" },
+      "names": ["Atropatene"],
+      "from": -330, "to": -20,
+      "base": {
+        "gov": "kingdom",
+        "govText": { "en": "Atropates, a Persian governor, kept north-west Iran free after Alexander and founded a line of kings, later vassals of Parthia.", "es": "Atropates, un gobernador persa, mantuvo libre el noroeste de Irán tras Alejandro y fundó una dinastía de reyes, luego vasallos de Partia." },
+        "food": "wheat",
+        "foodText": { "en": "Wheat and barley bread, mutton, cheese, yoghurt, grapes and fruit from the valleys.", "es": "Pan de trigo y cebada, carnero, queso, yogur, uvas y fruta de los valles." },
+        "family": "indo-european",
+        "langs": [{ "en": "Median", "es": "medo" }, { "en": "Aramaic, in writing", "es": "arameo, para escribir" }, { "en": "Greek", "es": "griego" }],
+        "beliefs": { "en": "Zoroastrian fire worship led by the magi; the land had great fire temples and was later held to be Zoroaster's home.", "es": "El culto zoroastriano al fuego dirigido por los magos; la tierra tenía grandes templos del fuego y luego se tuvo por la patria de Zoroastro." },
+        "women": { "en": "Women farmed, spun and wove; noble houses married their daughters into the Armenian and Parthian royal families.", "es": "Las mujeres cultivaban, hilaban y tejían; las casas nobles casaban a sus hijas con las familias reales de Armenia y Partia." },
+        "daily": { "en": "Villagers grew wheat in mountain valleys and grazed sheep and horses on high pastures around Lake Urmia.", "es": "Los aldeanos cultivaban trigo en valles de montaña y pastoreaban ovejas y caballos en los pastos altos en torno al lago Urmía." },
+        "life": 26, "adult": 52, "child": 45, "gdp": 950, "literacy": 2, "height": 167, "unfree": 5, "war": 1, "pop": 1000000
+      },
+      "eras": [
+        { "from": -330, "war": 1 }
+      ],
+      "sources": [
+        "Wiesehöfer, Ancient Persia from 550 BC to 650 AD (1996)",
+        "Schippmann, Azerbaijan iii. Pre-Islamic History, Encyclopaedia Iranica (1987)"
+      ]
+    },
+    {
+      "id": "georgia",
+      "name": { "en": "Georgia", "es": "Georgia" },
+      "names": ["Colchis", "Georgian Kingdom", "Kingdom of Georgia", "Georgia", "Kakheti-Hereti", "Emirate of Tiflis"],
+      "from": -600, "to": 2026,
+      "base": {
+        "gov": "feudal",
+        "govText": { "en": "A Bagrationi king ruled over great lords and lesser nobles, who held land and peasants in return for service in war.", "es": "Un rey bagrationi gobernaba sobre grandes señores y nobles menores, que tenían tierras y campesinos a cambio de servir en la guerra." },
+        "food": "wheat",
+        "foodText": { "en": "Wheat bread, millet porridge, cheese, beans, walnuts, herbs, and wine kept in big clay jars buried in the ground; meat for feasts.", "es": "Pan de trigo, gachas de mijo, queso, frijoles, nueces, hierbas y vino guardado en grandes tinajas de barro enterradas; carne en las fiestas." },
+        "family": "kartvelian",
+        "langs": [{ "en": "Georgian", "es": "georgiano" }, { "en": "Mingrelian", "es": "mingrelio" }, { "en": "Svan", "es": "svano" }, { "en": "Armenian", "es": "armenio" }],
+        "beliefs": { "en": "Orthodox Christianity, brought by St Nino in the 330s, with mountain churches, icons and monasteries.", "es": "Cristianismo ortodoxo, traído por santa Nino en la década de 330, con iglesias de montaña, íconos y monasterios." },
+        "women": { "en": "Queen Tamar ruled in her own name from 1184; noblewomen held land; peasant women worked the vineyards and fields and could not leave their lord.", "es": "La reina Tamar gobernó en nombre propio desde 1184; las nobles tenían tierras; las campesinas trabajaban viñas y campos y no podían dejar a su señor." },
+        "daily": { "en": "Peasants bound to a lord grew wheat and grapes, paid him dues and followed him to war; feasts went on for hours with toasts led by a toastmaster.", "es": "Los campesinos atados a un señor cultivaban trigo y uvas, le pagaban tributos y lo seguían a la guerra; los banquetes duraban horas con brindis dirigidos por un tamada." },
+        "life": 27, "adult": 52, "child": 42, "gdp": 850, "literacy": 3, "height": 168, "unfree": 30, "war": 2, "pop": 1000000
+      },
+      "eras": [
+        {
+          "from": -600,
+          "gov": "kingdom",
+          "govText": { "en": "Kings of Colchis on the Black Sea coast, rich in gold, ruled over local chiefs; Greek trading towns such as Phasis grew on the shore.", "es": "Reyes de la Cólquide, en la costa del mar Negro, rica en oro, gobernaban sobre jefes locales; ciudades comerciales griegas como Fasis crecieron en la orilla." },
+          "langs": [{ "en": "Colchian", "es": "colquídeo" }, { "en": "Greek", "es": "griego" }],
+          "beliefs": { "en": "Local gods of the moon, the sun and the forests; Greeks told of the Golden Fleece kept here.", "es": "Dioses locales de la luna, el sol y los bosques; los griegos contaban que aquí se guardaba el vellocino de oro." },
+          "women": { "en": "Women spun, wove linen and farmed; some were buried with gold jewellery as fine as the men's.", "es": "Las mujeres hilaban, tejían lino y cultivaban; algunas fueron enterradas con joyas de oro tan finas como las de los hombres." },
+          "gdp": 800, "literacy": 1, "unfree": 10, "war": 1, "pop": 300000
+        },
+        {
+          "from": 580,
+          "gov": "feudal",
+          "govText": { "en": "Persia abolished the kings of Kartli in 580; presiding princes led the nobles, and from 736 an Arab emir held Tbilisi.", "es": "Persia abolió a los reyes de Kartli en 580; príncipes presidentes dirigían a los nobles, y desde 736 un emir árabe ocupaba Tiflis." },
+          "gdp": 800, "war": 2, "pop": 800000
+        },
+        {
+          "from": 975,
+          "govText": { "en": "Bagrat III united the Georgian lands by 1008; David the Builder beat the Seljuks and took Tbilisi from its emir in 1122.", "es": "Bagrat III unió las tierras georgianas hacia 1008; David el Constructor venció a los selyúcidas y tomó Tiflis a su emir en 1122." },
+          "gdp": 900, "war": 2, "pop": 1500000
+        },
+        {
+          "from": 1184,
+          "govText": { "en": "Under Queen Tamar Georgia ruled from the Black Sea to the Caspian; Rustaveli wrote The Knight in the Panther's Skin.", "es": "Con la reina Tamar, Georgia dominaba del mar Negro al Caspio; Rustaveli escribió El caballero de la piel de pantera." },
+          "gdp": 950, "literacy": 5, "war": 1, "pop": 2000000
+        },
+        {
+          "from": 1236,
+          "govText": { "en": "Mongols made Georgia a vassal in 1236; King George V threw them off in the 1320s, but plague returned in 1348.", "es": "Los mongoles hicieron de Georgia un vasallo en 1236; el rey Jorge V se libró de ellos en la década de 1320, pero la peste llegó en 1348." },
+          "gdp": 850, "war": 2, "pop": 1500000
+        },
+        {
+          "from": 1386,
+          "govText": { "en": "Timur invaded eight times; in 1490 Georgia split into the kingdoms of Kartli, Kakheti and Imereti, squeezed by Persia and the Ottomans.", "es": "Tamerlán invadió ocho veces; en 1490 Georgia se dividió en los reinos de Kartli, Kajetia e Imericia, presionados por Persia y los otomanos." },
+          "gdp": 750, "war": 3, "pop": 800000
+        },
+        {
+          "from": 1801,
+          "gov": "empire",
+          "govText": { "en": "Russia annexed the Georgian kingdoms from 1801; serfs were freed in the 1860s, and Tbilisi grew into the capital of the Caucasus.", "es": "Rusia se anexionó los reinos georgianos desde 1801; los siervos fueron liberados en los años 1860, y Tiflis se convirtió en la capital del Cáucaso." },
+          "unfree": 30, "war": 1
+        },
+        {
+          "from": 1918,
+          "gov": "democracy",
+          "govText": { "en": "The Georgian Democratic Republic held free elections, with votes for women, until the Red Army invaded in 1921.", "es": "La República Democrática de Georgia celebró elecciones libres, con voto de las mujeres, hasta que invadió el Ejército Rojo en 1921." },
+          "unfree": 0, "war": 2
+        },
+        {
+          "from": 1921,
+          "gov": "dictatorship",
+          "govText": { "en": "Soviet Georgia was ruled by the Communist Party; Stalin, a Georgian, had many of his own countrymen killed.", "es": "La Georgia soviética fue gobernada por el Partido Comunista; Stalin, georgiano, hizo matar a muchos de sus compatriotas." },
+          "unfree": 0, "war": 0
+        },
+        {
+          "from": 1991,
+          "gov": "republic",
+          "govText": { "en": "Independent from 1991, Georgia had civil wars, the Rose Revolution of 2003 and a war with Russia in 2008; elections are contested.", "es": "Independiente desde 1991, Georgia tuvo guerras civiles, la revolución de las Rosas de 2003 y una guerra con Rusia en 2008; las elecciones son disputadas." },
+          "unfree": 0, "war": 1
+        }
+      ],
+      "sources": [
+        "Suny, The Making of the Georgian Nation (1994)",
+        "Braund, Georgia in Antiquity (1994)",
+        "Rapp, Studies in Medieval Georgian Historiography (2003)",
+        "Rayfield, Edge of Empires: A History of Georgia (2012)"
+      ]
+    },
+    {
+      "id": "albania-shirvan",
+      "name": { "en": "Caucasian Albania and Shirvan", "es": "La Albania caucásica y Shirván" },
+      "names": ["Caucasian Albania", "Shirvan", "Arran", "Derbent", "Maskat"],
+      "from": 300, "to": 1540,
+      "base": {
+        "gov": "kingdom",
+        "govText": { "en": "The Shirvanshahs, Arab by origin but Persian in culture, ruled from Shamakhi; emirs held Derbent and Ganja, all paying tribute to greater powers.", "es": "Los sirvansás, árabes de origen pero persas de cultura, gobernaban desde Shamají; emires dominaban Derbent y Ganyá, y todos pagaban tributo a potencias mayores." },
+        "food": "wheat",
+        "foodText": { "en": "Wheat bread, rice, mutton, yoghurt, cheese, pomegranates, grapes and Caspian fish.", "es": "Pan de trigo, arroz, carnero, yogur, queso, granadas, uvas y pescado del Caspio." },
+        "family": "indo-european",
+        "langs": [{ "en": "Persian", "es": "persa" }, { "en": "Tat", "es": "tati" }, { "en": "Lezgian", "es": "lezguino" }, { "en": "Arabic", "es": "árabe" }, { "en": "Oghuz Turkic", "es": "turco oghuz" }],
+        "beliefs": { "en": "Sunni Islam, with Christian villages and Jews; Persian poets such as Nizami of Ganja and Khaqani wrote here.", "es": "Islam suní, con aldeas cristianas y judíos; poetas persas como Nizami de Ganyá y Jaqani escribieron aquí." },
+        "women": { "en": "Townswomen veiled and stayed home; rural women farmed and wove carpets; Nizami's poems praised wise and brave women.", "es": "Las mujeres de la ciudad se cubrían y vivían en casa; las del campo cultivaban y tejían alfombras; los poemas de Nizami alababan a mujeres sabias y valientes." },
+        "daily": { "en": "Farmers grew wheat, rice and silk in the Kura plain and Caspian coast; Derbent guarded the pass and its trade between the steppe and Iran.", "es": "Los campesinos cultivaban trigo, arroz y seda en la llanura del Kura y la costa del Caspio; Derbent guardaba el paso y su comercio entre la estepa e Irán." },
+        "life": 27, "adult": 52, "child": 44, "gdp": 900, "literacy": 4, "height": 167, "unfree": 8, "war": 2, "pop": 800000
+      },
+      "eras": [
+        {
+          "from": 300,
+          "govText": { "en": "Arsacid kings, then Mihranid princes, ruled Albania between Armenia and the Caspian for the Persian shahs; Persia walled the pass at Derbent.", "es": "Reyes arsácidas y luego príncipes mihránidas gobernaban Albania, entre Armenia y el Caspio, para los sahs persas; Persia amuralló el paso de Derbent." },
+          "family": "other",
+          "langs": [{ "en": "Caucasian Albanian", "es": "albano caucásico" }, { "en": "Persian", "es": "persa" }, { "en": "Armenian", "es": "armenio" }],
+          "beliefs": { "en": "Christianity from the 300s, with its own alphabet and church; Zoroastrian fire temples remained.", "es": "Cristianismo desde el siglo IV, con su propio alfabeto e iglesia; seguían los templos del fuego zoroastrianos." },
+          "gdp": 850, "literacy": 2, "pop": 600000
+        },
+        {
+          "from": 650,
+          "govText": { "en": "Arabs took the land in the 650s; Albanian princes ruled as vassals, then Arab governors from Barda and Derbent, the fortress against the Khazars.", "es": "Los árabes tomaron el país en los años 650; los príncipes albanos gobernaron como vasallos y luego gobernadores árabes desde Barda y Derbent, la fortaleza frente a los jázaros." },
+          "family": "other",
+          "beliefs": { "en": "Islam spread in the towns; Christians remained in the countryside and the hills.", "es": "El islam se extendió en las ciudades; los cristianos permanecían en el campo y los montes." },
+          "gdp": 900, "war": 2, "pop": 700000
+        },
+        { "from": 861, "gdp": 950, "war": 2, "pop": 800000 },
+        {
+          "from": 1066,
+          "govText": { "en": "The Shirvanshahs became vassals of the Seljuks and then of Georgia; Turkic tribes settled the plains, and Mongols and Timur later passed through.", "es": "Los sirvansás fueron vasallos de los selyúcidas y luego de Georgia; tribus turcas poblaron las llanuras, y después pasaron mongoles y Tamerlán." },
+          "gdp": 900, "war": 2, "pop": 800000
+        }
+      ],
+      "sources": [
+        "Minorsky, A History of Sharvan and Darband in the 10th–11th Centuries (1958)",
+        "Bournoutian, A Brief History of the Aghuank Region (2011)",
+        "Golden, An Introduction to the History of the Turkic Peoples (1992)"
+      ]
+    },
+    {
+      "id": "north-caucasus-peoples",
+      "name": { "en": "The Alans and the peoples of the North Caucasus", "es": "Los alanos y los pueblos del Cáucaso norte" },
+      "names": ["Alans", "Leks", "Durdzuks", "Khundzi", "Huns"],
+      "from": 50, "to": 1240,
+      "base": {
+        "gov": "chiefdom",
+        "govText": { "en": "Mountain clans and villages under chiefs and councils of elders; the Alans and the Avars of Sarir had kings with fortress capitals.", "es": "Clanes y aldeas de montaña con jefes y consejos de ancianos; los alanos y los ávaros de Sarir tenían reyes con capitales fortificadas." },
+        "food": "herding",
+        "foodText": { "en": "Mutton, cheese and milk, barley and millet bread, beans and wild garlic; beer and wine for feasts.", "es": "Carnero, queso y leche, pan de cebada y mijo, frijoles y ajo silvestre; cerveza y vino en las fiestas." },
+        "family": "indo-european",
+        "langs": [{ "en": "Alanic", "es": "alano" }, { "en": "Avar", "es": "ávaro" }, { "en": "Chechen and Ingush", "es": "checheno e ingusio" }, { "en": "Lak", "es": "lak" }],
+        "beliefs": { "en": "Mountain gods, sacred groves and ancestors; the Alan kings and the Avar rulers of Sarir took up Orthodox Christianity in the 900s.", "es": "Dioses de las montañas, bosques sagrados y antepasados; los reyes alanos y los ávaros de Sarir adoptaron el cristianismo ortodoxo en el siglo X." },
+        "women": { "en": "Women ran the household, wove and herded; families arranged marriages, and blood feuds bound clans and their women to revenge.", "es": "Las mujeres llevaban la casa, tejían y pastoreaban; las familias arreglaban las bodas, y las venganzas de sangre ataban a los clanes y sus mujeres." },
+        "daily": { "en": "Villagers lived in stone towers and terraced villages, farmed small fields and moved flocks between valleys and high pastures.", "es": "Los aldeanos vivían en torres de piedra y aldeas en terrazas, cultivaban pequeños campos y movían los rebaños entre los valles y los pastos altos." },
+        "life": 28, "adult": 52, "child": 42, "gdp": 750, "literacy": 1, "height": 170, "unfree": 5, "war": 2, "pop": 500000
+      },
+      "eras": [
+        {
+          "from": 50,
+          "gov": "nomads",
+          "govText": { "en": "The Alans, Iranian-speaking horse nomads, ruled the plains north of the Caucasus under chiefs and raided Armenia and Media.", "es": "Los alanos, nómadas a caballo de lengua irania, dominaban las llanuras al norte del Cáucaso con sus jefes y saqueaban Armenia y Media." },
+          "foodText": { "en": "Milk, cheese and meat of horses, cattle and sheep; millet from farming neighbours.", "es": "Leche, queso y carne de caballos, vacas y ovejas; mijo de los vecinos agricultores." },
+          "langs": [{ "en": "Alanic", "es": "alano" }],
+          "beliefs": { "en": "They worshipped a naked sword stuck in the ground as the war god and read the future with willow rods.", "es": "Adoraban una espada desnuda clavada en la tierra como dios de la guerra y leían el futuro con varas de sauce." },
+          "women": { "en": "Women and children rode in covered wagons; men did the fighting and herding.", "es": "Las mujeres y los niños viajaban en carros cubiertos; los hombres combatían y pastoreaban." },
+          "daily": { "en": "Families moved in wagon trains with their herds; men lived on horseback and counted it glorious to die in battle.", "es": "Las familias se movían en caravanas de carros con sus rebaños; los hombres vivían a caballo y tenían por glorioso morir en la batalla." },
+          "gdp": 700, "height": 170, "war": 2, "pop": 300000
+        },
+        {
+          "from": 650,
+          "govText": { "en": "Alan chiefs and the Huns of Dagestan, a steppe people, paid tribute to the Khazars; Arab armies fought over the Caspian passes.", "es": "Los jefes alanos y los hunos de Daguestán, un pueblo de la estepa, pagaban tributo a los jázaros; los ejércitos árabes luchaban por los pasos del Caspio." },
+          "beliefs": { "en": "Mountain gods and the sky god Tengri; a bishop from Albania briefly converted the Huns' prince in 682.", "es": "Dioses de las montañas y el dios del cielo Tengri; un obispo de Albania convirtió por un tiempo al príncipe de los hunos en 682." },
+          "langs": [{ "en": "Alanic", "es": "alano" }, { "en": "Hunnic Turkic", "es": "turco huno" }, { "en": "Avar", "es": "ávaro" }, { "en": "Lak", "es": "lak" }],
+          "war": 3, "pop": 500000
+        },
+        {
+          "from": 900,
+          "gov": "kingdom",
+          "govText": { "en": "The Alan kingdom, Christian from about 916, ruled the northern foothills from Maghas; the Avar kings of Sarir and Lak chiefs held Dagestan.", "es": "El reino alano, cristiano desde hacia 916, dominaba las laderas del norte desde Magas; los reyes ávaros de Sarir y los jefes lak tenían Daguestán." },
+          "gdp": 800, "war": 2, "pop": 600000
+        }
+      ],
+      "sources": [
+        "Alemany, Sources on the Alans: A Critical Compilation (2000)",
+        "Minorsky, A History of Sharvan and Darband in the 10th–11th Centuries (1958)",
+        "Golden, An Introduction to the History of the Turkic Peoples (1992)"
+      ]
     }
   ]
 }

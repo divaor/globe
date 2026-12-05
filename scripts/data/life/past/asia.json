@@ -2222,6 +2222,1127 @@
         "Seth, A Concise History of Korea: From Antiquity to the Present (2016)",
         "Lee, A New History of Korea (1984)"
       ]
+    },
+    {
+      "id": "early-south-india",
+      "name": { "en": "Early south India", "es": "El sur de la India antiguo" },
+      "names": ["Dravidians", "Iron Age megalith cultures", "Iron Age chieftainships"],
+      "from": -5000, "to": -200,
+      "base": {
+        "gov": "chiefdom",
+        "govText": { "en": "Farming and herding villages on granite hills, led by headmen; there were no towns or kings.", "es": "Aldeas de agricultores y pastores en cerros de granito, guiadas por sus jefes; no había ciudades ni reyes." },
+        "food": "herding",
+        "foodText": { "en": "Milk and meat of cattle, sheep and goats; small millets, horse gram and mung beans; wild fruits and game.", "es": "Leche y carne de vacas, ovejas y cabras; mijos pequeños, frijol de caballo y frijol mungo; frutos silvestres y caza." },
+        "family": "dravidian",
+        "langs": [{ "en": "Proto-Dravidian", "es": "protodravídico" }],
+        "beliefs": { "en": "Cattle were at the centre of life; huge mounds of burnt dung may have been places of seasonal fire rites.", "es": "El ganado era el centro de la vida; enormes montículos de estiércol quemado quizá fueron lugares de ritos de fuego estacionales." },
+        "women": { "en": "Women probably ground grain, made pottery and tended the animals near home; little is known.", "es": "Las mujeres probablemente molían grano, hacían cerámica y cuidaban a los animales cerca de casa; se sabe poco." },
+        "daily": { "en": "Families lived in round huts of wattle and daub on hilltops, grazed cattle in the scrub, grew small millets and beans after the rains and made polished stone axes.", "es": "Las familias vivían en chozas redondas de bahareque en lo alto de los cerros, pastoreaban vacas en el matorral, sembraban mijo y frijoles tras las lluvias y hacían hachas de piedra pulida." },
+        "life": 26, "adult": 45, "child": 45, "gdp": 600, "literacy": 0, "height": 165, "unfree": 0, "war": 1
+      },
+      "eras": [
+        {
+          "from": -5000,
+          "gov": "band",
+          "govText": { "en": "Small bands of hunters and gatherers moved through the forests and grasslands of the south, with no chiefs or villages.", "es": "Pequeñas bandas de cazadores y recolectores recorrían los bosques y pastizales del sur, sin jefes ni aldeas." },
+          "food": "foraging",
+          "foodText": { "en": "Deer, wild pigs, fish, honey, fruits, tubers and wild grains; fish and shellfish on the coasts.", "es": "Ciervos, cerdos salvajes, pescado, miel, frutas, tubérculos y granos silvestres; pescado y mariscos en las costas." },
+          "family": "other",
+          "langs": [{ "en": "languages now lost", "es": "lenguas hoy perdidas" }],
+          "beliefs": { "en": "Spirits of animals and places, honoured with paintings of hunts and dances on the walls of rock shelters.", "es": "Espíritus de animales y lugares, honrados con pinturas de cacerías y danzas en las paredes de los abrigos rocosos." },
+          "women": { "en": "Women probably gathered plants, roots and honey and cared for the children; men hunted.", "es": "Las mujeres probablemente recolectaban plantas, raíces y miel y cuidaban a los niños; los hombres cazaban." },
+          "daily": { "en": "Bands camped in rock shelters and by rivers, hunted with arrows tipped with tiny stone blades and moved with the seasons and the rains.", "es": "Las bandas acampaban en abrigos rocosos y junto a los ríos, cazaban con flechas de puntas de piedra diminutas y se movían con las estaciones y las lluvias." },
+          "life": 30, "child": 40, "gdp": 550, "height": 163, "war": 0
+        },
+        { "from": -3000 },
+        {
+          "from": -1200,
+          "govText": { "en": "Chiefs and warrior clans, buried with iron weapons and horse gear under stone circles and dolmens, ruled farming villages.", "es": "Jefes y clanes guerreros, enterrados con armas de hierro y arreos de caballo bajo círculos de piedra y dólmenes, gobernaban aldeas campesinas." },
+          "food": "millet",
+          "foodText": { "en": "Millets, rice in the wetter river valleys, pulses, and the milk and meat of cattle, sheep and goats.", "es": "Mijo, arroz en los valles más húmedos, legumbres, y la leche y la carne de vacas, ovejas y cabras." },
+          "langs": [{ "en": "early Dravidian languages", "es": "lenguas dravídicas antiguas" }],
+          "beliefs": { "en": "The dead were honoured with great stone tombs filled with pots, iron tools and weapons; spirits and ancestors were worshipped.", "es": "A los muertos se los honraba con grandes tumbas de piedra llenas de vasijas, herramientas de hierro y armas; se adoraba a espíritus y antepasados." },
+          "women": { "en": "Women worked the fields and herds; some were buried with rich goods, but chiefs and warriors were men.", "es": "Las mujeres trabajaban los campos y los rebaños; algunas fueron enterradas con ricos ajuares, pero jefes y guerreros eran hombres." },
+          "daily": { "en": "Villagers cleared land with iron axes, watered fields from small reservoirs, herded cattle and raided neighbours for more; smiths and potters served the chiefs.", "es": "Los aldeanos despejaban tierras con hachas de hierro, regaban con pequeños embalses, criaban ganado y asaltaban a los vecinos para robar más; herreros y alfareros servían a los jefes." },
+          "gdp": 650, "unfree": 2, "war": 2
+        }
+      ],
+      "sources": [
+        "Allchin and Allchin, The Rise of Civilization in India and Pakistan (1982)",
+        "Fuller, Korisettar, Venkatasubbaiah and Jones, \"Early Plant Domestications in Southern India\", Vegetation History and Archaeobotany (2004)",
+        "Moorti, Megalithic Culture of South India (1994)"
+      ]
+    },
+    {
+      "id": "vedic-india",
+      "name": { "en": "Vedic India", "es": "La India védica" },
+      "names": ["Vedic Aryans"],
+      "from": -1500, "to": -600,
+      "base": {
+        "gov": "chiefdom",
+        "govText": { "en": "Tribes of cattle herders under a chief (raja), advised by tribal assemblies, fought each other for cattle and pasture.", "es": "Tribus de pastores bajo un jefe (rajá), aconsejado por asambleas tribales, luchaban entre sí por ganado y pastos." },
+        "food": "herding",
+        "foodText": { "en": "Milk, butter, curds and ghee, barley cakes, and beef and mutton at feasts; soma and sura were drunk at the rites.", "es": "Leche, mantequilla, cuajada y mantequilla clarificada, tortas de cebada, y carne de res y cordero en los banquetes; en los ritos se bebía soma y sura." },
+        "family": "indo-european",
+        "langs": [{ "en": "Vedic Sanskrit", "es": "sánscrito védico" }, { "en": "Dravidian and Munda languages", "es": "lenguas dravídicas y munda" }],
+        "beliefs": { "en": "Priests sang hymns to gods like Indra, Agni and Varuna and made fire sacrifices; the Rigveda was learned by heart.", "es": "Los sacerdotes cantaban himnos a dioses como Indra, Agni y Varuna y hacían sacrificios de fuego; el Rigveda se aprendía de memoria." },
+        "women": { "en": "Women took part in the rites and a few composed hymns; they married into the husband's clan and could not inherit cattle.", "es": "Las mujeres participaban en los ritos y unas pocas compusieron himnos; se casaban en el clan del marido y no podían heredar ganado." },
+        "daily": { "en": "Families herded cattle and horses in the Punjab, grew barley and moved with the seasons; men raided rival tribes for cattle, and chariots were for the rich.", "es": "Las familias criaban vacas y caballos en el Panyab, sembraban cebada y se movían con las estaciones; los hombres robaban ganado a tribus rivales, y los carros eran de los ricos." },
+        "life": 25, "adult": 48, "child": 45, "gdp": 650, "literacy": 0, "height": 167, "unfree": 5, "war": 2
+      },
+      "eras": [
+        { "from": -1500 },
+        {
+          "from": -1000,
+          "gov": "kingdom",
+          "govText": { "en": "Kings of the Kuru and Panchala ruled the upper Ganges plain with their priests; great sacrifices showed their power over lesser chiefs.", "es": "Reyes de los kuru y los panchala gobernaban el alto Ganges con sus sacerdotes; grandes sacrificios mostraban su poder sobre jefes menores." },
+          "food": "wheat",
+          "foodText": { "en": "Barley, wheat and, in the east, rice; milk, ghee and curds; meat at feasts, though killing cattle was starting to be frowned upon.", "es": "Cebada, trigo y, en el este, arroz; leche, mantequilla clarificada y cuajada; carne en los banquetes, aunque matar vacas empezaba a verse mal." },
+          "beliefs": { "en": "Brahmin priests ran ever bigger fire sacrifices; society split into four ranks (varnas), and the Upanishads asked about the soul.", "es": "Los brahmanes hacían sacrificios de fuego cada vez mayores; la sociedad se dividió en cuatro rangos (varnas), y las Upanishads indagaban el alma." },
+          "women": { "en": "Daughters married younger and lost rights; the priests' law made women depend on their fathers, husbands and sons.", "es": "Las hijas se casaban más jóvenes y perdían derechos; la ley de los sacerdotes hacía depender a la mujer del padre, el marido y los hijos." },
+          "daily": { "en": "Farmers cleared the Ganges forests with fire and iron axes, grew barley, wheat and rice, kept cattle, and gave shares of their crops to kings and priests.", "es": "Los campesinos despejaban los bosques del Ganges con fuego y hachas de hierro, cultivaban cebada, trigo y arroz, criaban ganado y daban parte de la cosecha a reyes y sacerdotes." },
+          "gdp": 750, "height": 166
+        }
+      ],
+      "sources": [
+        "Thapar, Early India: From the Origins to AD 1300 (2002)",
+        "Witzel, \"Early Sanskritization: Origins and Development of the Kuru State\", Electronic Journal of Vedic Studies (1995)",
+        "Jamison and Brereton, The Rigveda: The Earliest Religious Poetry of India (2014)"
+      ]
+    },
+    {
+      "id": "ganges-kingdoms",
+      "name": { "en": "Kingdoms of the Ganges", "es": "Los reinos del Ganges" },
+      "names": [
+        "Magadha", "Kuru", "Pancala", "Avanti", "Surasena", "Kosala", "Kasi", "Malla", "Vatsa", "Hindu kingdoms and republics"
+      ],
+      "from": -600, "to": 300,
+      "base": {
+        "gov": "kingdom",
+        "govText": { "en": "Sixteen great realms (mahajanapadas) ruled the north; most had kings, some like the Mallas were republics of clan elders, and Magadha swallowed the rest.", "es": "Dieciséis grandes reinos (mahajanapadas) dominaban el norte; casi todos tenían rey, algunos como los malla eran repúblicas de ancianos de clan, y Magadha se tragó al resto." },
+        "food": "rice",
+        "foodText": { "en": "Rice in the east, wheat and barley in the west, lentils, milk and ghee, sugarcane and fruit; meat too, though Buddhists and Jains spoke against killing.", "es": "Arroz en el este, trigo y cebada en el oeste, lentejas, leche y mantequilla clarificada, caña de azúcar y fruta; también carne, aunque budistas y jainas condenaban matar." },
+        "family": "indo-european",
+        "langs": [{ "en": "Prakrit", "es": "prácrito" }, { "en": "Sanskrit", "es": "sánscrito" }],
+        "beliefs": { "en": "Brahmin fire sacrifices to the old gods, and new teachers: the Buddha and Mahavira taught how to escape the cycle of rebirth.", "es": "Sacrificios brahmánicos de fuego a los viejos dioses, y nuevos maestros: Buda y Mahavira enseñaban a escapar del ciclo de renacimientos." },
+        "women": { "en": "Women married young into the husband's family and owed him obedience; some left home to become Buddhist or Jain nuns.", "es": "Las mujeres se casaban jóvenes en la familia del marido y le debían obediencia; algunas dejaban el hogar para hacerse monjas budistas o jainas." },
+        "daily": { "en": "Farmers grew rice and paid a sixth of the harvest to the king; cities like Rajagriha and Varanasi grew, with coins, craft guilds and caste rules on whom to marry and eat with.", "es": "Los campesinos cultivaban arroz y daban al rey la sexta parte de la cosecha; crecían ciudades como Rajagriha y Benarés, con monedas, gremios y reglas de casta sobre con quién casarse y comer." },
+        "life": 25, "adult": 50, "child": 45, "gdp": 850, "literacy": 1, "height": 165, "unfree": 5, "war": 2
+      },
+      "eras": [
+        { "from": -600 },
+        {
+          "from": -345,
+          "govText": { "en": "Magadha under the Nanda kings ruled the Ganges plain with a huge army; to the west and south, smaller kingdoms and clan republics held on.", "es": "Magadha, con los reyes Nanda, dominaba la llanura del Ganges con un ejército enorme; al oeste y al sur resistían reinos menores y repúblicas de clanes." },
+          "gdp": 900
+        },
+        {
+          "from": -185,
+          "gov": "kingdom",
+          "govText": { "en": "After the Mauryas, Shunga and Kanva kings, Greek, Shaka and Kushan invaders and local dynasties divided the north.", "es": "Tras los Maurya, reyes Shunga y Kanva, invasores griegos, sakas y kushanas y dinastías locales se repartieron el norte." },
+          "food": "rice",
+          "foodText": { "en": "Rice in the east, wheat and barley in the west, lentils, milk and ghee, sugarcane and fruit; meat too, though Buddhists and Jains spoke against killing.", "es": "Arroz en el este, trigo y cebada en el oeste, lentejas, leche y mantequilla clarificada, caña de azúcar y fruta; también carne, aunque budistas y jainas condenaban matar." },
+          "family": "indo-european",
+          "langs": [{ "en": "Prakrit", "es": "prácrito" }, { "en": "Sanskrit", "es": "sánscrito" }],
+          "beliefs": { "en": "Buddhist monasteries and stupas grew rich on merchants' gifts; Brahmins wrote law books and worshipped Vishnu and Shiva.", "es": "Los monasterios y estupas budistas se enriquecieron con regalos de mercaderes; los brahmanes escribían libros de leyes y adoraban a Visnú y Shiva." },
+          "women": { "en": "Women married young into the husband's family and owed him obedience; some left home to become Buddhist or Jain nuns.", "es": "Las mujeres se casaban jóvenes en la familia del marido y le debían obediencia; algunas dejaban el hogar para hacerse monjas budistas o jainas." },
+          "daily": { "en": "Farmers grew rice and wheat and paid a share to the king; caravans on the Silk Road and ships to Rome made traders and craft guilds rich.", "es": "Los campesinos cultivaban arroz y trigo y pagaban una parte al rey; las caravanas de la Ruta de la Seda y los barcos a Roma enriquecían a mercaderes y gremios." },
+          "life": 25, "adult": 50, "child": 45, "gdp": 950, "literacy": 3, "height": 165, "unfree": 5, "war": 2
+        }
+      ],
+      "sources": [
+        "Thapar, Early India: From the Origins to AD 1300 (2002)",
+        "Erdosy, Urbanisation in Early Historic India (1988)",
+        "Singh, A History of Ancient and Early Medieval India (2008)"
+      ]
+    },
+    {
+      "id": "mauryan-empire",
+      "name": { "en": "Mauryan Empire", "es": "El Imperio maurya" },
+      "names": ["Mauryan Empire"],
+      "from": -322, "to": -100,
+      "base": {
+        "gov": "empire",
+        "govText": { "en": "The Maurya emperors ruled most of India from Pataliputra with spies, tax officials and a big army; Ashoka carved his laws on rocks and pillars.", "es": "Los emperadores maurya gobernaban casi toda la India desde Pataliputra con espías, recaudadores y un gran ejército; Ashoka grabó sus leyes en rocas y columnas." },
+        "food": "rice",
+        "foodText": { "en": "Rice and wheat, barley and millet, lentils, milk and ghee, sugar and fruit; Ashoka cut back the killing of animals for the royal kitchen.", "es": "Arroz y trigo, cebada y mijo, lentejas, leche y mantequilla clarificada, azúcar y fruta; Ashoka redujo la matanza de animales para la cocina real." },
+        "family": "indo-european",
+        "langs": [{ "en": "Prakrit", "es": "prácrito" }, { "en": "Sanskrit", "es": "sánscrito" }, { "en": "Dravidian languages", "es": "lenguas dravídicas" }, { "en": "Greek", "es": "griego" }, { "en": "Aramaic", "es": "arameo" }],
+        "beliefs": { "en": "Brahmin rites, Jainism and Buddhism, which Ashoka spread after his bloody war in Kalinga; his edicts preached tolerance.", "es": "Ritos brahmánicos, jainismo y budismo, que Ashoka difundió tras su sangrienta guerra en Kalinga; sus edictos predicaban tolerancia." },
+        "women": { "en": "Women married young; state workshops gave spinning work to widows and poor women; queens and nuns made gifts to Buddhist monasteries.", "es": "Las mujeres se casaban jóvenes; los talleres del Estado daban trabajo de hilado a viudas y pobres; reinas y monjas hacían donaciones a los monasterios budistas." },
+        "daily": { "en": "Farmers paid a quarter or a sixth of their crops to the state, which ran mines, forests and workshops; roads linked Pataliputra, one of the largest cities on earth, to the frontiers.", "es": "Los campesinos daban al Estado entre la cuarta y la sexta parte de la cosecha, y él llevaba minas, bosques y talleres; caminos unían Pataliputra, de las mayores ciudades del mundo, con las fronteras." },
+        "life": 25, "adult": 50, "child": 45, "gdp": 950, "literacy": 3, "height": 165, "unfree": 5, "war": 1, "pop": 30000000
+      },
+      "eras": [
+        {
+          "from": -322,
+          "govText": { "en": "Chandragupta Maurya overthrew the Nandas, took the northwest from Alexander's successors and ruled from Pataliputra with spies and a huge army.", "es": "Chandragupta Maurya derrocó a los Nanda, tomó el noroeste a los sucesores de Alejandro y gobernó desde Pataliputra con espías y un ejército enorme." },
+          "beliefs": { "en": "Brahmin rites, Jainism and Buddhism; Chandragupta is said to have become a Jain monk at the end of his life.", "es": "Ritos brahmánicos, jainismo y budismo; se dice que Chandragupta se hizo monje jaina al final de su vida." },
+          "war": 2
+        },
+        { "from": -268 },
+        {
+          "from": -185,
+          "govText": { "en": "The last Maurya was killed in 185 BC; Shunga kings held the Ganges plain while Greeks from Bactria took the northwest.", "es": "El último Maurya fue asesinado en 185 a. C.; los reyes Shunga conservaron la llanura del Ganges mientras griegos de Bactriana tomaban el noroeste." },
+          "beliefs": { "en": "Brahmin sacrifices returned to favour at court, but Buddhist stupas like Sanchi and Bharhut grew with gifts from merchants.", "es": "Los sacrificios brahmánicos volvieron a la corte, pero estupas budistas como Sanchi y Bharhut crecieron con regalos de mercaderes." },
+          "war": 2, "pop": 25000000
+        }
+      ],
+      "sources": [
+        "Thapar, Aśoka and the Decline of the Mauryas (1961)",
+        "Singh, A History of Ancient and Early Medieval India (2008)",
+        "Kulke and Rothermund, A History of India (2004)"
+      ]
+    },
+    {
+      "id": "hindu-kingdoms",
+      "name": { "en": "Hindu kingdoms of India", "es": "Reinos hindúes de la India" },
+      "names": ["Hindu kingdoms"],
+      "from": -500, "to": 1715,
+      "base": {
+        "gov": "kingdom",
+        "govText": { "en": "Sixteen great realms (mahajanapadas) ruled the north; most had kings, some like the Mallas were republics of clan elders, and Magadha swallowed the rest.", "es": "Dieciséis grandes reinos (mahajanapadas) dominaban el norte; casi todos tenían rey, algunos como los malla eran repúblicas de ancianos de clan, y Magadha se tragó al resto." },
+        "food": "rice",
+        "foodText": { "en": "Rice in the east, wheat and barley in the west, lentils, milk and ghee, sugarcane and fruit; meat too, though Buddhists and Jains spoke against killing.", "es": "Arroz en el este, trigo y cebada en el oeste, lentejas, leche y mantequilla clarificada, caña de azúcar y fruta; también carne, aunque budistas y jainas condenaban matar." },
+        "family": "indo-european",
+        "langs": [{ "en": "Prakrit", "es": "prácrito" }, { "en": "Sanskrit", "es": "sánscrito" }],
+        "beliefs": { "en": "Brahmin fire sacrifices to the old gods, and new teachers: the Buddha and Mahavira taught how to escape the cycle of rebirth.", "es": "Sacrificios brahmánicos de fuego a los viejos dioses, y nuevos maestros: Buda y Mahavira enseñaban a escapar del ciclo de renacimientos." },
+        "women": { "en": "Women married young into the husband's family and owed him obedience; some left home to become Buddhist or Jain nuns.", "es": "Las mujeres se casaban jóvenes en la familia del marido y le debían obediencia; algunas dejaban el hogar para hacerse monjas budistas o jainas." },
+        "daily": { "en": "Farmers grew rice and paid a sixth of the harvest to the king; cities like Rajagriha and Varanasi grew, with coins, craft guilds and caste rules on whom to marry and eat with.", "es": "Los campesinos cultivaban arroz y daban al rey la sexta parte de la cosecha; crecían ciudades como Rajagriha y Benarés, con monedas, gremios y reglas de casta sobre con quién casarse y comer." },
+        "life": 25, "adult": 50, "child": 45, "gdp": 850, "literacy": 1, "height": 165, "unfree": 5, "war": 2
+      },
+      "eras": [
+        { "from": -500 },
+        {
+          "from": -330,
+          "gov": "kingdom",
+          "govText": { "en": "Three crowned kings, the Chera, Chola and Pandya, and many chiefs fought each other, as the Sangam poems tell; their ports traded with Rome.", "es": "Tres reyes coronados, el chera, el chola y el pandya, y muchos jefes luchaban entre sí, como cuentan los poemas sangam; sus puertos comerciaban con Roma." },
+          "food": "rice",
+          "foodText": { "en": "Rice, millets, lentils, fish and meat, coconut, pepper and other spices; toddy, the wine of the palm.", "es": "Arroz, mijo, lentejas, pescado y carne, coco, pimienta y otras especias; toddy, el vino de palma." },
+          "family": "dravidian",
+          "langs": [{ "en": "Tamil", "es": "tamil" }, { "en": "Prakrit", "es": "prácrito" }],
+          "beliefs": { "en": "Local gods like Murugan and the war goddess Korravai, hero stones for fallen warriors, and Jain and Buddhist monks.", "es": "Dioses locales como Murugan y la diosa de la guerra Korravai, piedras de héroes para los guerreros caídos, y monjes jainas y budistas." },
+          "women": { "en": "Women poets wrote some of the Sangam poems; widows shaved their heads and lived hard lives, and some burned on the husband's pyre.", "es": "Mujeres poetas escribieron algunos poemas sangam; las viudas se rapaban y vivían con dureza, y algunas ardían en la pira del marido." },
+          "daily": { "en": "Farmers grew rice in watered river valleys, herders kept cattle in the dry hills and fishers dived for pearls; Roman ships came for pepper, pearls and cloth.", "es": "Los campesinos cultivaban arroz en valles regados, los pastores tenían ganado en los cerros secos y los pescadores buscaban perlas; los barcos romanos venían por pimienta, perlas y telas." },
+          "life": 25, "adult": 50, "child": 45, "gdp": 900, "literacy": 3, "height": 163, "unfree": 3, "war": 2
+        },
+        {
+          "from": -50,
+          "gov": "kingdom",
+          "govText": { "en": "After the Mauryas, Shunga and Kanva kings, Greek, Shaka and Kushan invaders and local dynasties divided the north.", "es": "Tras los Maurya, reyes Shunga y Kanva, invasores griegos, sakas y kushanas y dinastías locales se repartieron el norte." },
+          "food": "rice",
+          "foodText": { "en": "Rice in the east, wheat and barley in the west, lentils, milk and ghee, sugarcane and fruit; meat too, though Buddhists and Jains spoke against killing.", "es": "Arroz en el este, trigo y cebada en el oeste, lentejas, leche y mantequilla clarificada, caña de azúcar y fruta; también carne, aunque budistas y jainas condenaban matar." },
+          "family": "indo-european",
+          "langs": [{ "en": "Prakrit", "es": "prácrito" }, { "en": "Sanskrit", "es": "sánscrito" }],
+          "beliefs": { "en": "Buddhist monasteries and stupas grew rich on merchants' gifts; Brahmins wrote law books and worshipped Vishnu and Shiva.", "es": "Los monasterios y estupas budistas se enriquecieron con regalos de mercaderes; los brahmanes escribían libros de leyes y adoraban a Visnú y Shiva." },
+          "women": { "en": "Women married young into the husband's family and owed him obedience; some left home to become Buddhist or Jain nuns.", "es": "Las mujeres se casaban jóvenes en la familia del marido y le debían obediencia; algunas dejaban el hogar para hacerse monjas budistas o jainas." },
+          "daily": { "en": "Farmers grew rice and wheat and paid a share to the king; caravans on the Silk Road and ships to Rome made traders and craft guilds rich.", "es": "Los campesinos cultivaban arroz y trigo y pagaban una parte al rey; las caravanas de la Ruta de la Seda y los barcos a Roma enriquecían a mercaderes y gremios." },
+          "life": 25, "adult": 50, "child": 45, "gdp": 950, "literacy": 3, "height": 165, "unfree": 5, "war": 2
+        },
+        {
+          "from": 250,
+          "gov": "kingdom",
+          "govText": { "en": "In the Tamil south the old Chera, Chola and Pandya kings gave way to the little-known Kalabhras and to the rising Pallavas.", "es": "En el sur tamil los viejos reyes chera, chola y pandya dieron paso a los poco conocidos kalabhras y a los pallava en ascenso." },
+          "food": "rice",
+          "foodText": { "en": "Rice, millets, lentils, fish and meat, coconut, pepper and other spices; toddy, the wine of the palm.", "es": "Arroz, mijo, lentejas, pescado y carne, coco, pimienta y otras especias; toddy, el vino de palma." },
+          "family": "dravidian",
+          "langs": [{ "en": "Tamil", "es": "tamil" }, { "en": "Prakrit", "es": "prácrito" }],
+          "beliefs": { "en": "Jain and Buddhist monks were strong; Tamil poets wrote the Tirukkural on right living; Murugan, Shiva and Vishnu were worshipped.", "es": "Los monjes jainas y budistas eran fuertes; los poetas tamiles escribieron el Tirukkural sobre el buen vivir; se adoraba a Murugan, Shiva y Visnú." },
+          "women": { "en": "Women poets wrote some of the Sangam poems; widows shaved their heads and lived hard lives, and some burned on the husband's pyre.", "es": "Mujeres poetas escribieron algunos poemas sangam; las viudas se rapaban y vivían con dureza, y algunas ardían en la pira del marido." },
+          "daily": { "en": "Farmers grew rice in watered river valleys, herders kept cattle in the dry hills and fishers dived for pearls; Roman ships came for pepper, pearls and cloth.", "es": "Los campesinos cultivaban arroz en valles regados, los pastores tenían ganado en los cerros secos y los pescadores buscaban perlas; los barcos romanos venían por pimienta, perlas y telas." },
+          "life": 25, "adult": 50, "child": 45, "gdp": 900, "literacy": 3, "height": 163, "unfree": 3, "war": 2
+        },
+        {
+          "from": 550,
+          "gov": "kingdom",
+          "govText": { "en": "Regional kings ruled after the Guptas fell; Harsha of Kanauj (606–647) briefly united the north, and lords got villages for their service.", "es": "Reyes regionales gobernaron tras la caída de los Gupta; Harsha de Kanauj (606–647) unió por poco tiempo el norte, y los señores recibían aldeas por sus servicios." },
+          "food": "wheat",
+          "foodText": { "en": "Wheat and barley bread, millet, rice in the east, lentils, milk, ghee and curds; meat for warriors, none for most Brahmins.", "es": "Pan de trigo y cebada, mijo, arroz en el este, lentejas, leche, mantequilla clarificada y cuajada; carne para los guerreros, ninguna para casi todos los brahmanes." },
+          "family": "indo-european",
+          "langs": [{ "en": "Sanskrit", "es": "sánscrito" }, { "en": "Prakrit", "es": "prácrito" }, { "en": "Apabhramsha", "es": "apabhramsa" }],
+          "beliefs": { "en": "Temples to Shiva, Vishnu and the goddess spread, and kings gave villages to Brahmins; Xuanzang found many monasteries in ruins.", "es": "Se extendían los templos a Shiva, Visnú y la diosa, y los reyes daban aldeas a los brahmanes; Xuanzang halló muchos monasterios en ruinas." },
+          "women": { "en": "Women married young within the caste and lived in the husband's family; widows could not remarry, and some burned on the pyre.", "es": "Las mujeres se casaban jóvenes dentro de la casta y vivían en la familia del marido; las viudas no podían volver a casarse, y algunas ardían en la pira." },
+          "daily": { "en": "Farmers paid a sixth of their crops to lords who held villages from the king; towns shrank after the trade with Rome ended, and caste rules grew stricter.", "es": "Los campesinos daban la sexta parte de la cosecha a señores que tenían aldeas del rey; las ciudades decayeron al acabar el comercio con Roma, y las reglas de casta se endurecieron." },
+          "life": 25, "adult": 50, "child": 45, "gdp": 900, "literacy": 3, "height": 165, "unfree": 5, "war": 2
+        },
+        {
+          "from": 1000,
+          "gov": "feudal",
+          "govText": { "en": "Rajput clans like the Chauhans, Paramaras and Chandelas ruled from hill forts with vassal lords; Mahmud of Ghazni raided their temples from 1000.", "es": "Clanes rajput como los chauhan, paramara y chandela gobernaban desde fortalezas con señores vasallos; Mahmud de Gazni saqueó sus templos desde el año 1000." },
+          "food": "wheat",
+          "foodText": { "en": "Wheat and barley bread, millet, rice in the east, lentils, milk, ghee and curds; meat for warriors, none for most Brahmins.", "es": "Pan de trigo y cebada, mijo, arroz en el este, lentejas, leche, mantequilla clarificada y cuajada; carne para los guerreros, ninguna para casi todos los brahmanes." },
+          "family": "indo-european",
+          "langs": [{ "en": "Apabhramsha", "es": "apabhramsa" }, { "en": "Sanskrit", "es": "sánscrito" }, { "en": "Old Hindi", "es": "hindi antiguo" }],
+          "beliefs": { "en": "Temples to Shiva, Vishnu and the goddess, as at Khajuraho; Jain merchants built marble temples; warriors put honour above life.", "es": "Templos a Shiva, Visnú y la diosa, como en Khajuraho; los mercaderes jainas alzaron templos de mármol; los guerreros ponían el honor sobre la vida." },
+          "women": { "en": "Rajput women lived in seclusion; when a fort fell they might burn themselves (jauhar) rather than be captured, and widows were pressed to die on the pyre.", "es": "Las mujeres rajput vivían recluidas; al caer una fortaleza podían quemarse (jauhar) antes que ser capturadas, y a las viudas se las presionaba para morir en la pira." },
+          "daily": { "en": "Peasants grew wheat, millet and pulses and paid shares to their Rajput lords; men of warrior clans trained for war; famine came when the monsoon failed.", "es": "Los campesinos cultivaban trigo, mijo y legumbres y pagaban su parte a los señores rajput; los hombres de clanes guerreros se entrenaban para la guerra; el hambre llegaba si fallaba el monzón." },
+          "life": 25, "adult": 50, "child": 45, "gdp": 950, "literacy": 3, "height": 165, "unfree": 5, "war": 2
+        },
+        {
+          "from": 1650,
+          "gov": "kingdom",
+          "govText": { "en": "After the sultans sacked Vijayanagara in 1565, its nayaka governors in Madurai, Thanjavur and Mysore, and the kings of Kerala, ruled on their own.", "es": "Tras el saqueo de Vijayanagara por los sultanes en 1565, sus gobernadores nayaka en Madurai, Thanjavur y Mysore, y los reyes de Kerala, gobernaron por su cuenta." },
+          "food": "rice",
+          "foodText": { "en": "Rice and millets, lentils, vegetables with tamarind, pepper and coconut, ghee and buttermilk; meat for warriors; chillies came after 1500.", "es": "Arroz y mijo, lentejas, verduras con tamarindo, pimienta y coco, mantequilla clarificada y suero; carne para los guerreros; el chile llegó después de 1500." },
+          "family": "dravidian",
+          "langs": [{ "en": "Kannada", "es": "canarés" }, { "en": "Telugu", "es": "telugu" }, { "en": "Tamil", "es": "tamil" }, { "en": "Malayalam", "es": "malayalam" }, { "en": "Sanskrit", "es": "sánscrito" }],
+          "beliefs": { "en": "Great temples to Shiva and Vishnu, festivals and pilgrimages; Lingayats in Karnataka, Muslim soldiers, Christians on the coast.", "es": "Grandes templos a Shiva y Visnú, fiestas y peregrinaciones; lingayats en Karnataka, soldados musulmanes en el ejército, cristianos en la costa." },
+          "women": { "en": "Women married young; temple dancers and women of the court could be rich; Portuguese visitors saw widows burn on the husband's pyre.", "es": "Las mujeres se casaban jóvenes; las bailarinas de templo y las mujeres de la corte podían ser ricas; viajeros portugueses vieron arder viudas en la pira del marido." },
+          "daily": { "en": "Farmers grew rice and paid taxes to nayaka chiefs and temples; Dutch and English traders bought cotton cloth and pepper on the coasts.", "es": "Los campesinos cultivaban arroz y pagaban impuestos a los jefes nayaka y a los templos; holandeses e ingleses compraban telas de algodón y pimienta en las costas." },
+          "life": 25, "adult": 50, "child": 45, "gdp": 1100, "literacy": 4, "height": 163, "unfree": 5, "war": 2
+        }
+      ],
+      "sources": [
+        "Singh, A History of Ancient and Early Medieval India (2008)",
+        "Kulke and Rothermund, A History of India (2004)",
+        "Thapar, Early India: From the Origins to AD 1300 (2002)"
+      ]
+    },
+    {
+      "id": "gupta-empire",
+      "name": { "en": "Gupta Empire", "es": "El Imperio gupta" },
+      "names": ["Gupta Empire"],
+      "from": 300, "to": 550,
+      "base": {
+        "gov": "empire",
+        "govText": { "en": "The Gupta emperors ruled the north from Pataliputra, leaving defeated kings in place if they paid tribute.", "es": "Los emperadores gupta gobernaban el norte desde Pataliputra y dejaban en su sitio a los reyes vencidos si pagaban tributo." },
+        "food": "rice",
+        "foodText": { "en": "Rice, wheat and barley, lentils, milk, ghee and curd, sugar, spices and fruit; a Chinese pilgrim said most people ate no meat and drank no wine.", "es": "Arroz, trigo y cebada, lentejas, leche, mantequilla clarificada y cuajada, azúcar, especias y fruta; un peregrino chino dijo que casi nadie comía carne ni bebía vino." },
+        "family": "indo-european",
+        "langs": [{ "en": "Sanskrit", "es": "sánscrito" }, { "en": "Prakrit", "es": "prácrito" }],
+        "beliefs": { "en": "Temples to Vishnu and Shiva spread, the epics and Puranas took their classic form, and Buddhist Nalanda taught thousands of monks.", "es": "Se extendían los templos a Visnú y Shiva, las epopeyas y los Puranas tomaron su forma clásica, y la Nalanda budista enseñaba a miles de monjes." },
+        "women": { "en": "Girls married very young, widows were not to remarry and a few burned on the husband's pyre; Prabhavati Gupta ruled the Vakatakas as regent.", "es": "Las niñas se casaban muy jóvenes, las viudas no debían volver a casarse y unas pocas ardían en la pira; Prabhavati Gupta gobernó a los vakataka como regente." },
+        "daily": { "en": "Farmers paid a share of the harvest to the king or to Brahmins granted their village; towns had guilds, coins and theatres; the untouchables lived outside the villages.", "es": "Los campesinos daban parte de la cosecha al rey o a los brahmanes que recibían su aldea; las ciudades tenían gremios, monedas y teatros; los intocables vivían fuera de las aldeas." },
+        "life": 25, "adult": 50, "child": 45, "gdp": 1000, "literacy": 4, "height": 165, "unfree": 5, "war": 1, "pop": 40000000
+      },
+      "eras": [
+        { "from": 300 },
+        {
+          "from": 480,
+          "govText": { "en": "Hun invaders from Central Asia broke the Gupta empire from about 480, and local kings took over its provinces.", "es": "Invasores hunos de Asia Central rompieron el imperio gupta desde el año 480, y reyes locales se quedaron con sus provincias." },
+          "war": 2
+        }
+      ],
+      "sources": [
+        "Singh, A History of Ancient and Early Medieval India (2008)",
+        "Thapar, Early India: From the Origins to AD 1300 (2002)",
+        "Legge, trans., A Record of Buddhistic Kingdoms: Being an Account by the Chinese Monk Fâ-Hien (1886)"
+      ]
+    },
+    {
+      "id": "deccan-kingdoms",
+      "name": { "en": "Kingdoms of the Deccan", "es": "Los reinos del Decán" },
+      "names": [
+        "Satavahanihara", "Vakataka", "Vishnu-Kundins", "Kadambas", "Western Gangas", "Banas", "Vengi", "Chalukyas",
+        "Chalukya Empire", "Western Chalukyas", "Rashtrakuta state", "Rashtrakuta", "minor Hindu kingdoms"
+      ],
+      "from": -230, "to": 1347,
+      "base": {
+        "gov": "kingdom",
+        "govText": { "en": "Great Deccan dynasties, the Chalukyas and then the Rashtrakutas, ruled through vassal chiefs and fought the kings of the north and the Tamil south.", "es": "Grandes dinastías del Decán, los chalukya y luego los rashtrakuta, gobernaban con jefes vasallos y luchaban contra los reyes del norte y del sur tamil." },
+        "food": "millet",
+        "foodText": { "en": "Sorghum and millets on the dry plateau, rice in the river deltas, lentils, milk and ghee, spiced with pepper and tamarind.", "es": "Sorgo y mijo en la meseta seca, arroz en los deltas, lentejas, leche y mantequilla clarificada, con pimienta y tamarindo." },
+        "family": "dravidian",
+        "langs": [{ "en": "Kannada", "es": "canarés" }, { "en": "Telugu", "es": "telugu" }, { "en": "Marathi Prakrit", "es": "prácrito maratí" }, { "en": "Sanskrit", "es": "sánscrito" }],
+        "beliefs": { "en": "Temples to Shiva and Vishnu were cut from the rock, as at Ellora and Badami; Jain monks were powerful, and Buddhism faded.", "es": "Se tallaron en la roca templos a Shiva y Visnú, como en Ellora y Badami; los monjes jainas eran poderosos y el budismo se apagaba." },
+        "women": { "en": "Women married within their caste and moved to the husband's home; queens and rich women gave land to temples, where dancers served the gods.", "es": "Las mujeres se casaban dentro de su casta y se mudaban a casa del marido; reinas y mujeres ricas donaban tierras a templos, donde bailarinas servían a los dioses." },
+        "daily": { "en": "Farmers grew sorghum and cotton on black soils, paid a share to the king's chiefs and gave labour for reservoirs and temples; merchant guilds traded across India.", "es": "Los campesinos cultivaban sorgo y algodón en suelos negros, pagaban su parte a los jefes del rey y daban trabajo para embalses y templos; los gremios de mercaderes comerciaban por toda la India." },
+        "life": 25, "adult": 50, "child": 45, "gdp": 950, "literacy": 3, "height": 163, "unfree": 5, "war": 2
+      },
+      "eras": [
+        {
+          "from": -230,
+          "govText": { "en": "The Satavahana kings ruled the Deccan from Pratishthana, between the Shaka and Kushan kings of the north and the Tamil kings of the south.", "es": "Los reyes satavahana gobernaban el Decán desde Pratishthana, entre los reyes sakas y kushanas del norte y los reyes tamiles del sur." },
+          "langs": [{ "en": "Prakrit", "es": "prácrito" }, { "en": "Telugu", "es": "telugu" }, { "en": "Kannada", "es": "canarés" }],
+          "beliefs": { "en": "Kings made Vedic sacrifices, while merchants and queens paid for Buddhist caves and stupas, like those of Karla and Amaravati.", "es": "Los reyes hacían sacrificios védicos, mientras mercaderes y reinas pagaban cuevas y estupas budistas, como las de Karla y Amaravati." },
+          "daily": { "en": "Farmers grew millets, rice and cotton; ports on the west coast sent cotton cloth, pepper and gems to Rome for gold coins.", "es": "Los campesinos cultivaban mijo, arroz y algodón; los puertos de la costa oeste enviaban telas de algodón, pimienta y gemas a Roma a cambio de monedas de oro." }
+        },
+        {
+          "from": 250,
+          "govText": { "en": "After the Satavahanas, the Vakatakas, allies of the Guptas, ruled the northern Deccan; the Kadambas, Gangas and others held the south.", "es": "Tras los satavahana, los vakataka, aliados de los Gupta, gobernaron el norte del Decán; los kadamba, los ganga y otros tenían el sur." },
+          "beliefs": { "en": "Shiva and Vishnu gained temples; Buddhist monks painted the caves of Ajanta under Vakataka patrons.", "es": "Shiva y Visnú ganaban templos; los monjes budistas pintaron las cuevas de Ajanta con patronos vakataka." }
+        },
+        { "from": 543 },
+        {
+          "from": 973,
+          "govText": { "en": "The Chalukyas of Kalyani ruled the Deccan and fought the Chola empire for a century, until their vassals broke away.", "es": "Los chalukya de Kalyani gobernaron el Decán y lucharon un siglo contra el imperio chola, hasta que sus vasallos se separaron." }
+        },
+        {
+          "from": 1190,
+          "govText": { "en": "Three dynasties split the Deccan: the Yadavas of Devagiri, the Kakatiyas of Warangal and the Hoysalas, famed for their carved temples.", "es": "Tres dinastías se repartieron el Decán: los yadava de Devagiri, los kakatiya de Warangal y los hoysala, famosos por sus templos tallados." },
+          "beliefs": { "en": "Shiva and Vishnu in carved temples; the Lingayat followers of Basava rejected caste and Brahmin rites.", "es": "Shiva y Visnú en templos tallados; los lingayats, seguidores de Basava, rechazaban la casta y los ritos brahmánicos." },
+          "war": 1
+        },
+        {
+          "from": 1307,
+          "govText": { "en": "Delhi's armies under Malik Kafur sacked the Deccan capitals from 1307; by 1347 the Bahmani sultans and Vijayanagara took their place.", "es": "Los ejércitos de Delhi al mando de Malik Kafur saquearon las capitales del Decán desde 1307; hacia 1347 los sultanes bahmaníes y Vijayanagara ocuparon su lugar." },
+          "war": 3
+        }
+      ],
+      "sources": [
+        "Sastri, A History of South India from Prehistoric Times to the Fall of Vijayanagar (1955)",
+        "Singh, A History of Ancient and Early Medieval India (2008)",
+        "Eaton, A Social History of the Deccan, 1300–1761 (2005)"
+      ]
+    },
+    {
+      "id": "tamil-kingdoms",
+      "name": { "en": "Tamil kingdoms", "es": "Los reinos tamiles" },
+      "names": [
+        "Chola", "Cholas", "Chola Empire", "Pandyas", "Pandya state", "Cheras", "Pallavas", "Pallava state", "Pallava"
+      ],
+      "from": -300, "to": 1400,
+      "base": {
+        "gov": "empire",
+        "govText": { "en": "Chola kings like Rajaraja and Rajendra built an empire over south India, Sri Lanka and the Maldives, and sent a fleet against Srivijaya in 1025.", "es": "Reyes chola como Rajaraja y Rajendra crearon un imperio sobre el sur de la India, Sri Lanka y las Maldivas, y enviaron una flota contra Srivijaya en 1025." },
+        "food": "rice",
+        "foodText": { "en": "Rice, lentils and vegetables cooked with tamarind, pepper and coconut; fish and meat for non-Brahmins; temple kitchens fed pilgrims.", "es": "Arroz, lentejas y verduras con tamarindo, pimienta y coco; pescado y carne para los no brahmanes; las cocinas de los templos alimentaban a los peregrinos." },
+        "family": "dravidian",
+        "langs": [{ "en": "Tamil", "es": "tamil" }, { "en": "Sanskrit", "es": "sánscrito" }],
+        "beliefs": { "en": "Great temples like Thanjavur's were the heart of town life; poet-saints sang devotion to Shiva and Vishnu, and Jainism faded.", "es": "Grandes templos como el de Thanjavur eran el corazón de las ciudades; poetas santos cantaban la devoción a Shiva y Visnú, y el jainismo se apagó." },
+        "women": { "en": "Women married within their caste; some gave land and lamps to temples, and temple dancers had wealth and standing.", "es": "Las mujeres se casaban dentro de su casta; algunas donaban tierras y lámparas a los templos, y las bailarinas de templo tenían riqueza y prestigio." },
+        "daily": { "en": "Village assemblies ran the irrigation tanks and the land; farmers paid grain to the king and the temples, which were also banks, schools and employers.", "es": "Las asambleas de aldea manejaban los estanques de riego y la tierra; los campesinos pagaban grano al rey y a los templos, que eran también bancos, escuelas y patrones." },
+        "life": 25, "adult": 50, "child": 45, "gdp": 1000, "literacy": 5, "height": 163, "unfree": 5, "war": 2
+      },
+      "eras": [
+        {
+          "from": -300,
+          "gov": "kingdom",
+          "govText": { "en": "Three crowned kings, the Chera, Chola and Pandya, and many chiefs fought each other, as the Sangam poems tell; their ports traded with Rome.", "es": "Tres reyes coronados, el chera, el chola y el pandya, y muchos jefes luchaban entre sí, como cuentan los poemas sangam; sus puertos comerciaban con Roma." },
+          "food": "rice",
+          "foodText": { "en": "Rice, millets, lentils, fish and meat, coconut, pepper and other spices; toddy, the wine of the palm.", "es": "Arroz, mijo, lentejas, pescado y carne, coco, pimienta y otras especias; toddy, el vino de palma." },
+          "family": "dravidian",
+          "langs": [{ "en": "Tamil", "es": "tamil" }, { "en": "Prakrit", "es": "prácrito" }],
+          "beliefs": { "en": "Local gods like Murugan and the war goddess Korravai, hero stones for fallen warriors, and Jain and Buddhist monks.", "es": "Dioses locales como Murugan y la diosa de la guerra Korravai, piedras de héroes para los guerreros caídos, y monjes jainas y budistas." },
+          "women": { "en": "Women poets wrote some of the Sangam poems; widows shaved their heads and lived hard lives, and some burned on the husband's pyre.", "es": "Mujeres poetas escribieron algunos poemas sangam; las viudas se rapaban y vivían con dureza, y algunas ardían en la pira del marido." },
+          "daily": { "en": "Farmers grew rice in watered river valleys, herders kept cattle in the dry hills and fishers dived for pearls; Roman ships came for pepper, pearls and cloth.", "es": "Los campesinos cultivaban arroz en valles regados, los pastores tenían ganado en los cerros secos y los pescadores buscaban perlas; los barcos romanos venían por pimienta, perlas y telas." },
+          "life": 25, "adult": 50, "child": 45, "gdp": 900, "literacy": 3, "height": 163, "unfree": 3, "war": 2
+        },
+        {
+          "from": 300,
+          "gov": "kingdom",
+          "govText": { "en": "The Pallava kings of Kanchipuram ruled the northern Tamil lands and fought the Chalukyas, while Pandyas held the south and Cheras the west coast.", "es": "Los reyes pallava de Kanchipuram gobernaban las tierras tamiles del norte y luchaban contra los chalukya, mientras los pandya tenían el sur y los chera la costa oeste." },
+          "food": "rice",
+          "foodText": { "en": "Rice, lentils and vegetables cooked with tamarind, pepper and coconut; fish and meat for non-Brahmins; temple kitchens fed pilgrims.", "es": "Arroz, lentejas y verduras con tamarindo, pimienta y coco; pescado y carne para los no brahmanes; las cocinas de los templos alimentaban a los peregrinos." },
+          "family": "dravidian",
+          "langs": [{ "en": "Tamil", "es": "tamil" }, { "en": "Sanskrit", "es": "sánscrito" }],
+          "beliefs": { "en": "Poet-saints turned people from Jainism and Buddhism to devotion to Shiva and Vishnu; the Mahabalipuram temples were carved.", "es": "Poetas santos llevaron a la gente del jainismo y el budismo a la devoción a Shiva y Visnú; se tallaron los templos de la costa de Mahabalipuram." },
+          "women": { "en": "Women married within their caste; some gave land and lamps to temples, and temple dancers had wealth and standing.", "es": "Las mujeres se casaban dentro de su casta; algunas donaban tierras y lámparas a los templos, y las bailarinas de templo tenían riqueza y prestigio." },
+          "daily": { "en": "Village assemblies ran the irrigation tanks and the land; farmers paid grain to the king and the temples, which were also banks, schools and employers.", "es": "Las asambleas de aldea manejaban los estanques de riego y la tierra; los campesinos pagaban grano al rey y a los templos, que eran también bancos, escuelas y patrones." },
+          "life": 25, "adult": 50, "child": 45, "gdp": 950, "literacy": 4, "height": 163, "unfree": 5, "war": 2
+        },
+        { "from": 850 },
+        {
+          "from": 1250,
+          "gov": "kingdom",
+          "govText": { "en": "The Pandya kings of Madurai overthrew the Cholas and ruled the Tamil south; Marco Polo visited their pearl coast around 1292.", "es": "Los reyes pandya de Madurai derrocaron a los chola y gobernaron el sur tamil; Marco Polo visitó su costa de perlas hacia 1292." }
+        },
+        {
+          "from": 1311,
+          "gov": "kingdom",
+          "govText": { "en": "Delhi's armies sacked Madurai in 1311; a sultanate of Madurai ruled for a time, until Vijayanagara took the Tamil country by 1378.", "es": "Los ejércitos de Delhi saquearon Madurai en 1311; un sultanato de Madurai gobernó un tiempo, hasta que Vijayanagara tomó el país tamil hacia 1378." },
+          "war": 3
+        }
+      ],
+      "sources": [
+        "Sastri, The Cōḷas (1955)",
+        "Champakalakshmi, Trade, Ideology and Urbanization: South India 300 BC to AD 1300 (1996)",
+        "Hart, The Poems of Ancient Tamil: Their Milieu and Their Sanskrit Counterparts (1975)"
+      ]
+    },
+    {
+      "id": "odisha",
+      "name": { "en": "Kalinga and Odisha", "es": "Kalinga y Odisha" },
+      "names": ["Kalinga", "Somvamsis", "Orissa"],
+      "from": -300, "to": 1600,
+      "base": {
+        "gov": "kingdom",
+        "govText": { "en": "Eastern Ganga kings ruled Odisha, built the Jagannath temple at Puri and the Sun temple at Konark, and held off the Delhi sultans.", "es": "Los reyes ganga orientales gobernaban Odisha, levantaron el templo de Jagannath en Puri y el del Sol en Konark, y resistieron a los sultanes de Delhi." },
+        "food": "rice",
+        "foodText": { "en": "Rice, often soaked overnight in water, lentils, vegetables, fish and coconut; sweets made in the temple kitchens.", "es": "Arroz, a menudo remojado en agua durante la noche, lentejas, verduras, pescado y coco; dulces hechos en las cocinas de los templos." },
+        "family": "indo-european",
+        "langs": [{ "en": "Odia", "es": "oriya" }, { "en": "Sanskrit", "es": "sánscrito" }, { "en": "Telugu", "es": "telugu" }],
+        "beliefs": { "en": "The cult of Jagannath at Puri drew pilgrims from all India; Shiva temples, tantric goddesses and the gods of the forest peoples.", "es": "El culto de Jagannath en Puri atraía peregrinos de toda la India; templos de Shiva, diosas tántricas y los dioses de los pueblos del bosque." },
+        "women": { "en": "Women married young within the caste and moved to the husband's home; temple dancers (devadasis) served Jagannath.", "es": "Las mujeres se casaban jóvenes dentro de la casta y se mudaban a casa del marido; las bailarinas del templo (devadasis) servían a Jagannath." },
+        "daily": { "en": "Farmers grew rice on the coastal plain and paid taxes to king and temple; forest peoples in the hills hunted and grew millet; floods and cyclones struck often.", "es": "Los campesinos cultivaban arroz en la llanura costera y pagaban impuestos al rey y al templo; los pueblos del bosque cazaban y sembraban mijo en los cerros; inundaciones y ciclones eran frecuentes." },
+        "life": 25, "adult": 50, "child": 45, "gdp": 950, "literacy": 3, "height": 162, "unfree": 3, "war": 1
+      },
+      "eras": [
+        {
+          "from": -300,
+          "govText": { "en": "Kalinga fell to Ashoka in a bloody war in 261 BC; after the Mauryas, King Kharavela made it a power again.", "es": "Kalinga cayó ante Ashoka en una guerra sangrienta en 261 a. C.; tras los Maurya, el rey Kharavela lo volvió a hacer poderoso." },
+          "langs": [{ "en": "Prakrit", "es": "prácrito" }, { "en": "Dravidian languages", "es": "lenguas dravídicas" }],
+          "beliefs": { "en": "Brahmin rites and Jainism, which Kharavela honoured with the caves of Udayagiri; Buddhism spread after Ashoka.", "es": "Ritos brahmánicos y jainismo, que Kharavela honró con las cuevas de Udayagiri; el budismo se extendió tras Ashoka." },
+          "daily": { "en": "Farmers grew rice on the coast and paid shares to the king; ports sent ships to Sri Lanka and Southeast Asia.", "es": "Los campesinos cultivaban arroz en la costa y daban su parte al rey; los puertos enviaban barcos a Sri Lanka y al sudeste asiático." },
+          "gdp": 900, "war": 2
+        },
+        {
+          "from": 600,
+          "govText": { "en": "The Bhauma-Kara and then the Somavamshi kings ruled Odisha, and the Eastern Gangas the south, building Shiva temples at Bhubaneswar.", "es": "Los reyes bhauma-kara y luego somavamshi gobernaron Odisha, y los ganga orientales el sur, levantando templos de Shiva en Bhubaneswar." },
+          "langs": [{ "en": "Sanskrit", "es": "sánscrito" }, { "en": "Old Odia", "es": "oriya antiguo" }, { "en": "Telugu", "es": "telugu" }],
+          "beliefs": { "en": "Shiva and the goddess were worshipped in the temples of Bhubaneswar; Buddhist monasteries and tantric cults still thrived.", "es": "Shiva y la diosa eran adorados en los templos de Bhubaneswar; los monasterios budistas y los cultos tántricos seguían prósperos." }
+        },
+        { "from": 1078 },
+        {
+          "from": 1434,
+          "govText": { "en": "The Gajapati kings ruled from the Ganges to the Kaveri at their height, then lost ground to Vijayanagara and to the sultans of Bengal.", "es": "Los reyes gajapati llegaron a gobernar del Ganges al Kaveri, y luego perdieron terreno ante Vijayanagara y los sultanes de Bengala." },
+          "war": 2
+        },
+        {
+          "from": 1568,
+          "govText": { "en": "The Afghan sultans of Bengal took Odisha in 1568 and the Mughals in 1592; Jagannath's temple was sacked but rebuilt.", "es": "Los sultanes afganos de Bengala tomaron Odisha en 1568 y los mogoles en 1592; el templo de Jagannath fue saqueado pero reconstruido." },
+          "war": 2
+        }
+      ],
+      "sources": [
+        "Kulke, Kings and Cults: State Formation and Legitimation in India and Southeast Asia (1993)",
+        "Eschmann, Kulke and Tripathi, eds., The Cult of Jagannath and the Regional Tradition of Orissa (1978)",
+        "Singh, A History of Ancient and Early Medieval India (2008)"
+      ]
+    },
+    {
+      "id": "pala-bengal",
+      "name": { "en": "Bengal of the Palas", "es": "La Bengala de los Pala" },
+      "names": ["Shaskanka", "Palas", "Senas"],
+      "from": 590, "to": 1204,
+      "base": {
+        "gov": "kingdom",
+        "govText": { "en": "Pala kings, first chosen by local chiefs, ruled Bengal and Bihar for four centuries and fought the Pratiharas and Rashtrakutas for Kanauj.", "es": "Los reyes pala, elegidos al principio por jefes locales, gobernaron Bengala y Bihar cuatro siglos y lucharon contra pratiharas y rashtrakutas por Kanauj." },
+        "food": "rice",
+        "foodText": { "en": "Rice, fish, lentils, vegetables and mustard oil; milk sweets, betel and sugarcane.", "es": "Arroz, pescado, lentejas, verduras y aceite de mostaza; dulces de leche, betel y caña de azúcar." },
+        "family": "indo-european",
+        "langs": [{ "en": "Old Bengali", "es": "bengalí antiguo" }, { "en": "Sanskrit", "es": "sánscrito" }, { "en": "Prakrit", "es": "prácrito" }],
+        "beliefs": { "en": "The Palas were Buddhists, and Nalanda taught monks from Tibet to Java; most people worshipped Shiva, Vishnu and goddesses.", "es": "Los pala eran budistas: Nalanda y Vikramashila formaban monjes del Tíbet a Java; casi todos adoraban a Shiva, Visnú y diosas." },
+        "women": { "en": "Women married young within their caste; queens and rich women gave to temples and monasteries; tantric cults honoured female power.", "es": "Las mujeres se casaban jóvenes dentro de su casta; reinas y mujeres ricas donaban a templos y monasterios; los cultos tántricos honraban el poder femenino." },
+        "daily": { "en": "Farmers grew rice in the wet delta and paid a sixth of their crops; boats carried goods along the rivers to the ports of the Bay of Bengal.", "es": "Los campesinos cultivaban arroz en el delta húmedo y pagaban la sexta parte de la cosecha; los barcos llevaban mercancías por los ríos hasta los puertos del golfo de Bengala." },
+        "life": 25, "adult": 50, "child": 45, "gdp": 950, "literacy": 3, "height": 162, "unfree": 3, "war": 2
+      },
+      "eras": [
+        {
+          "from": 590,
+          "govText": { "en": "Shashanka, king of Gauda, ruled Bengal and fought Harsha of Kanauj; Buddhist writers said he persecuted monks.", "es": "Shashanka, rey de Gauda, gobernó Bengala y luchó contra Harsha de Kanauj; los autores budistas dijeron que persiguió a los monjes." },
+          "beliefs": { "en": "Shiva worship at court, Buddhism still strong in the monasteries, and the goddesses of the villages.", "es": "Culto a Shiva en la corte, el budismo aún fuerte en los monasterios, y las diosas de las aldeas." }
+        },
+        { "from": 750 },
+        {
+          "from": 1070,
+          "govText": { "en": "The Sena kings, from the south, took Bengal from the Palas and favoured the Brahmins; Turkish horsemen took their capital in 1204.", "es": "Los reyes sena, venidos del sur, quitaron Bengala a los pala y favorecieron a los brahmanes; jinetes turcos tomaron su capital en 1204." },
+          "beliefs": { "en": "The Senas promoted Brahmin rites and caste rules; Buddhism declined, and Turkish raiders sacked Nalanda around 1200.", "es": "Los sena impulsaron los ritos brahmánicos y las reglas de casta; el budismo decayó, y saqueadores turcos destruyeron Nalanda hacia 1200." }
+        }
+      ],
+      "sources": [
+        "Majumdar, ed., The History of Bengal, Volume 1: Hindu Period (1943)",
+        "Eaton, The Rise of Islam and the Bengal Frontier, 1204–1760 (1993)",
+        "Singh, A History of Ancient and Early Medieval India (2008)"
+      ]
+    },
+    {
+      "id": "assam",
+      "name": { "en": "Kamarupa and Assam", "es": "Kamarupa y Assam" },
+      "names": ["Kamarupa", "Hindu states", "Assam"],
+      "from": 350, "to": 1826,
+      "base": {
+        "gov": "kingdom",
+        "govText": { "en": "Ahom kings, Tai conquerors from Burma, ruled the Brahmaputra valley through nobles; every man owed the state labour or service in war.", "es": "Los reyes ahom, conquistadores tai venidos de Birmania, gobernaban el valle del Brahmaputra con nobles; cada hombre debía al Estado trabajo o servicio en la guerra." },
+        "food": "rice",
+        "foodText": { "en": "Rice, fish, bamboo shoots, greens and duck; rice beer; few spices.", "es": "Arroz, pescado, brotes de bambú, verduras y pato; cerveza de arroz; pocas especias." },
+        "family": "indo-european",
+        "langs": [{ "en": "Assamese", "es": "asamés" }, { "en": "Ahom", "es": "ahom" }, { "en": "Bodo", "es": "bodo" }],
+        "beliefs": { "en": "The Ahom kings became Hindu, with goddess temples like Kamakhya and Vaishnava monasteries; hill peoples kept their own gods.", "es": "Los reyes ahom se hicieron hindúes, con templos a la diosa como Kamakhya y monasterios visnuistas; los pueblos de los cerros conservaban sus dioses." },
+        "women": { "en": "Every girl learned to weave silk and cotton, and women worked the fields; royal women had real weight at court.", "es": "Toda niña aprendía a tejer seda y algodón, y las mujeres trabajaban el campo; las mujeres de la familia real tenían verdadero peso en la corte." },
+        "daily": { "en": "Peasant men served the state in turns of labour or war in return for land; they grew wet rice, fished and raised silkworms; the Ahoms beat back Mughal invasions.", "es": "Los campesinos servían al Estado por turnos en trabajo o guerra a cambio de tierra; cultivaban arroz inundado, pescaban y criaban gusanos de seda; los ahom rechazaron las invasiones mogolas." },
+        "life": 26, "adult": 50, "child": 45, "gdp": 900, "literacy": 3, "height": 160, "unfree": 5, "war": 1
+      },
+      "eras": [
+        {
+          "from": 350,
+          "govText": { "en": "Kings of Kamarupa, claiming descent from the demon-king Naraka, ruled the Brahmaputra valley and paid tribute to the Guptas.", "es": "Los reyes de Kamarupa, que decían descender del rey demonio Naraka, gobernaban el valle del Brahmaputra y pagaban tributo a los Gupta." },
+          "langs": [{ "en": "Kamarupi Prakrit", "es": "prácrito kamarupi" }, { "en": "Sanskrit", "es": "sánscrito" }, { "en": "Bodo", "es": "bodo" }, { "en": "Khasi", "es": "khasi" }],
+          "beliefs": { "en": "Shiva, Vishnu and the goddess at Kamakhya, and the spirits and clan gods of the hill peoples.", "es": "Shiva, Visnú y la diosa de Kamakhya, y los espíritus y dioses de clan de los pueblos de los cerros." },
+          "daily": { "en": "Farmers grew rice in the flooded valley, fished and wove silk; elephants, aloe wood and musk were sent to Bengal and China.", "es": "Los campesinos cultivaban arroz en el valle inundable, pescaban y tejían seda; elefantes, madera de áloe y almizcle se enviaban a Bengala y a China." },
+          "gdp": 850
+        },
+        { "from": 1228 },
+        {
+          "from": 1817,
+          "govText": { "en": "Burmese armies invaded in 1817 and killed or carried off many people; the British took Assam in 1826.", "es": "Los ejércitos birmanos invadieron en 1817 y mataron o se llevaron a mucha gente; los británicos tomaron Assam en 1826." },
+          "war": 3
+        }
+      ],
+      "sources": [
+        "Gait, A History of Assam (1906)",
+        "Guha, Medieval and Early Colonial Assam: Society, Polity, Economy (1991)"
+      ]
+    },
+    {
+      "id": "rajput-kingdoms",
+      "name": { "en": "Kingdoms of north India", "es": "Los reinos del norte de la India" },
+      "names": [
+        "Kanauj", "Chauhans", "Gurjara Pratihara", "Pratiharas", "Rajput kingdoms", "Paramas", "Chandellas", "Klachuris",
+        "Kashmir and Ladakh", "Gondwana", "Islamic and Hindu states"
+      ],
+      "from": 550, "to": 1650,
+      "base": {
+        "gov": "feudal",
+        "govText": { "en": "Rajput clans like the Chauhans, Paramaras and Chandelas ruled from hill forts with vassal lords; Mahmud of Ghazni raided their temples from 1000.", "es": "Clanes rajput como los chauhan, paramara y chandela gobernaban desde fortalezas con señores vasallos; Mahmud de Gazni saqueó sus templos desde el año 1000." },
+        "food": "wheat",
+        "foodText": { "en": "Wheat and barley bread, millet, rice in the east, lentils, milk, ghee and curds; meat for warriors, none for most Brahmins.", "es": "Pan de trigo y cebada, mijo, arroz en el este, lentejas, leche, mantequilla clarificada y cuajada; carne para los guerreros, ninguna para casi todos los brahmanes." },
+        "family": "indo-european",
+        "langs": [{ "en": "Apabhramsha", "es": "apabhramsa" }, { "en": "Sanskrit", "es": "sánscrito" }, { "en": "Old Hindi", "es": "hindi antiguo" }],
+        "beliefs": { "en": "Temples to Shiva, Vishnu and the goddess, as at Khajuraho; Jain merchants built marble temples; warriors put honour above life.", "es": "Templos a Shiva, Visnú y la diosa, como en Khajuraho; los mercaderes jainas alzaron templos de mármol; los guerreros ponían el honor sobre la vida." },
+        "women": { "en": "Rajput women lived in seclusion; when a fort fell they might burn themselves (jauhar) rather than be captured, and widows were pressed to die on the pyre.", "es": "Las mujeres rajput vivían recluidas; al caer una fortaleza podían quemarse (jauhar) antes que ser capturadas, y a las viudas se las presionaba para morir en la pira." },
+        "daily": { "en": "Peasants grew wheat, millet and pulses and paid shares to their Rajput lords; men of warrior clans trained for war; famine came when the monsoon failed.", "es": "Los campesinos cultivaban trigo, mijo y legumbres y pagaban su parte a los señores rajput; los hombres de clanes guerreros se entrenaban para la guerra; el hambre llegaba si fallaba el monzón." },
+        "life": 25, "adult": 50, "child": 45, "gdp": 950, "literacy": 3, "height": 165, "unfree": 5, "war": 2
+      },
+      "eras": [
+        {
+          "from": 550,
+          "gov": "kingdom",
+          "govText": { "en": "Regional kings ruled after the Guptas fell; Harsha of Kanauj (606–647) briefly united the north, and lords got villages for their service.", "es": "Reyes regionales gobernaron tras la caída de los Gupta; Harsha de Kanauj (606–647) unió por poco tiempo el norte, y los señores recibían aldeas por sus servicios." },
+          "food": "wheat",
+          "foodText": { "en": "Wheat and barley bread, millet, rice in the east, lentils, milk, ghee and curds; meat for warriors, none for most Brahmins.", "es": "Pan de trigo y cebada, mijo, arroz en el este, lentejas, leche, mantequilla clarificada y cuajada; carne para los guerreros, ninguna para casi todos los brahmanes." },
+          "family": "indo-european",
+          "langs": [{ "en": "Sanskrit", "es": "sánscrito" }, { "en": "Prakrit", "es": "prácrito" }, { "en": "Apabhramsha", "es": "apabhramsa" }],
+          "beliefs": { "en": "Temples to Shiva, Vishnu and the goddess spread, and kings gave villages to Brahmins; Xuanzang found many monasteries in ruins.", "es": "Se extendían los templos a Shiva, Visnú y la diosa, y los reyes daban aldeas a los brahmanes; Xuanzang halló muchos monasterios en ruinas." },
+          "women": { "en": "Women married young within the caste and lived in the husband's family; widows could not remarry, and some burned on the pyre.", "es": "Las mujeres se casaban jóvenes dentro de la casta y vivían en la familia del marido; las viudas no podían volver a casarse, y algunas ardían en la pira." },
+          "daily": { "en": "Farmers paid a sixth of their crops to lords who held villages from the king; towns shrank after the trade with Rome ended, and caste rules grew stricter.", "es": "Los campesinos daban la sexta parte de la cosecha a señores que tenían aldeas del rey; las ciudades decayeron al acabar el comercio con Roma, y las reglas de casta se endurecieron." },
+          "life": 25, "adult": 50, "child": 45, "gdp": 900, "literacy": 3, "height": 165, "unfree": 5, "war": 2
+        },
+        {
+          "from": 750,
+          "gov": "kingdom",
+          "govText": { "en": "Three powers fought for Kanauj: the Gurjara-Pratiharas of the north, the Palas of Bengal and the Rashtrakutas of the Deccan.", "es": "Tres potencias lucharon por Kanauj: los gurjara-pratihara del norte, los pala de Bengala y los rashtrakuta del Decán." },
+          "food": "wheat",
+          "foodText": { "en": "Wheat and barley bread, millet, rice in the east, lentils, milk, ghee and curds; meat for warriors, none for most Brahmins.", "es": "Pan de trigo y cebada, mijo, arroz en el este, lentejas, leche, mantequilla clarificada y cuajada; carne para los guerreros, ninguna para casi todos los brahmanes." },
+          "family": "indo-european",
+          "langs": [{ "en": "Sanskrit", "es": "sánscrito" }, { "en": "Prakrit", "es": "prácrito" }, { "en": "Apabhramsha", "es": "apabhramsa" }],
+          "beliefs": { "en": "Temples to Shiva, Vishnu and the goddess spread, and kings gave villages to Brahmins; Xuanzang found many monasteries in ruins.", "es": "Se extendían los templos a Shiva, Visnú y la diosa, y los reyes daban aldeas a los brahmanes; Xuanzang halló muchos monasterios en ruinas." },
+          "women": { "en": "Women married young within the caste and lived in the husband's family; widows could not remarry, and some burned on the pyre.", "es": "Las mujeres se casaban jóvenes dentro de la casta y vivían en la familia del marido; las viudas no podían volver a casarse, y algunas ardían en la pira." },
+          "daily": { "en": "Farmers paid a sixth of their crops to lords who held villages from the king; towns shrank after the trade with Rome ended, and caste rules grew stricter.", "es": "Los campesinos daban la sexta parte de la cosecha a señores que tenían aldeas del rey; las ciudades decayeron al acabar el comercio con Roma, y las reglas de casta se endurecieron." },
+          "life": 25, "adult": 50, "child": 45, "gdp": 900, "literacy": 3, "height": 165, "unfree": 5, "war": 2
+        },
+        { "from": 1000 },
+        {
+          "from": 1192,
+          "govText": { "en": "After the Turks won at Tarain in 1192, Rajput kings held Rajasthan and the hills, Kashmir had its own kings and then sultans, and Gond chiefs the forests.", "es": "Tras la victoria turca en Tarain en 1192, los reyes rajput conservaron Rajastán y los cerros, Cachemira tuvo sus reyes y luego sultanes, y los jefes gond los bosques." }
+        },
+        {
+          "from": 1526,
+          "govText": { "en": "The Mughals rose from 1526; Rajput kings, Gond rajas and the sultans of Malwa and Gujarat fought them, and most Rajputs joined them after the 1560s.", "es": "Los mogoles surgieron desde 1526; reyes rajput, rajás gond y sultanes de Malwa y Guyarat los combatieron, y casi todos los rajput se les unieron tras la década de 1560." },
+          "langs": [{ "en": "Hindavi", "es": "hindaví" }, { "en": "Rajasthani", "es": "rajastaní" }, { "en": "Persian", "es": "persa" }, { "en": "Gondi", "es": "gondi" }],
+          "gdp": 1150
+        }
+      ],
+      "sources": [
+        "Chattopadhyaya, The Making of Early Medieval India (1994)",
+        "Talbot, The Last Hindu Emperor: Prithviraj Chauhan and the Indian Past, 1200–2000 (2016)",
+        "Kulke and Rothermund, A History of India (2004)"
+      ]
+    },
+    {
+      "id": "delhi-sultanate",
+      "name": { "en": "Delhi Sultanate", "es": "El Sultanato de Delhi" },
+      "names": ["Sultanate of Delhi"],
+      "from": 1192, "to": 1526,
+      "base": {
+        "gov": "empire",
+        "govText": { "en": "Turkish and Afghan sultans ruled from Delhi with slave soldiers and governors paid with the land tax of whole districts (iqta).", "es": "Sultanes turcos y afganos gobernaban desde Delhi con soldados esclavos y gobernadores pagados con el impuesto de distritos enteros (iqta)." },
+        "food": "wheat",
+        "foodText": { "en": "Wheat bread, rice, lentils, ghee, vegetables and spices; the Muslim elite ate meat, pilaf and sweets; Hindus mostly avoided beef.", "es": "Pan de trigo, arroz, lentejas, mantequilla clarificada, verduras y especias; la élite musulmana comía carne, pilaf y dulces; los hindúes evitaban la carne de res." },
+        "family": "indo-european",
+        "langs": [{ "en": "Persian", "es": "persa" }, { "en": "Hindavi", "es": "hindaví" }, { "en": "Turkic", "es": "túrquico" }, { "en": "Bengali", "es": "bengalí" }],
+        "beliefs": { "en": "Muslim rulers and Sufi saints like Nizamuddin; most people stayed Hindu and paid a special tax; some temples were torn down.", "es": "Gobernantes musulmanes y santos sufíes como Nizamuddin; casi todos siguieron hindúes y pagaban un impuesto especial; se derribaron algunos templos." },
+        "women": { "en": "Muslim and high-caste Hindu women lived in seclusion; Razia (1236–40) was the only woman to rule as sultan; poor women worked fields and spun.", "es": "Las musulmanas y las hindúes de casta alta vivían recluidas; Razia (1236–40) fue la única mujer que reinó como sultana; las pobres trabajaban el campo e hilaban." },
+        "daily": { "en": "Peasants paid up to half their harvest in tax; captives taken in war were sold as slaves; Delhi grew into one of the great cities of Islam, while Mongols raided the north.", "es": "Los campesinos pagaban hasta la mitad de la cosecha en impuestos; los cautivos de guerra se vendían como esclavos; Delhi fue una de las grandes ciudades del islam, mientras los mongoles asaltaban el norte." },
+        "life": 25, "adult": 50, "child": 45, "gdp": 1000, "literacy": 3, "height": 165, "unfree": 10, "war": 2
+      },
+      "eras": [
+        {
+          "from": 1192,
+          "govText": { "en": "Muhammad of Ghor won the north at Tarain in 1192; his slave general Qutb al-Din Aybak became the first sultan of Delhi in 1206.", "es": "Muhammad de Ghor ganó el norte en Tarain en 1192; su general esclavo Qutb al-Din Aybak fue el primer sultán de Delhi en 1206." },
+          "war": 3
+        },
+        { "from": 1210 },
+        {
+          "from": 1320,
+          "govText": { "en": "The Tughluq sultans ruled nearly all India for a time, but Muhammad bin Tughluq's schemes failed and the provinces broke away after 1335.", "es": "Los sultanes tughluq gobernaron casi toda la India un tiempo, pero los planes de Muhammad bin Tughluq fracasaron y las provincias se separaron tras 1335." }
+        },
+        {
+          "from": 1398,
+          "govText": { "en": "Timur sacked Delhi in 1398 and killed tens of thousands; the shrunken sultanate passed to the Sayyids and then the Afghan Lodis.", "es": "Tamerlán saqueó Delhi en 1398 y mató a decenas de miles; el sultanato, ya pequeño, pasó a los sayyid y luego a los afganos lodi." },
+          "war": 3
+        },
+        {
+          "from": 1451,
+          "govText": { "en": "The Afghan Lodi sultans ruled the north from Delhi and Agra until Babur beat them at Panipat in 1526.", "es": "Los sultanes afganos lodi gobernaron el norte desde Delhi y Agra hasta que Babur los venció en Panipat en 1526." }
+        }
+      ],
+      "sources": [
+        "Jackson, The Delhi Sultanate: A Political and Military History (1999)",
+        "Kumar, The Emergence of the Delhi Sultanate, 1192–1286 (2007)",
+        "Eaton, India in the Persianate Age, 1000–1765 (2019)"
+      ]
+    },
+    {
+      "id": "indian-sultanates",
+      "name": { "en": "Sultanates and nawabs of India", "es": "Sultanatos y nababs de la India" },
+      "names": ["Bengal", "Bijapur", "Golkonda", "Bidar", "Berar", "Golconda", "Nizam's Dominions", "Oudh", "Carnatic"],
+      "from": 1347, "to": 1815,
+      "base": {
+        "gov": "kingdom",
+        "govText": { "en": "Muslim sultans ruled Bengal and the Deccan states of Bijapur, Golconda, Bidar and Berar, with Persian and Turkish nobles, African soldiers and Hindu officials.", "es": "Sultanes musulmanes gobernaban Bengala y los estados del Decán, Bijapur, Golconda, Bidar y Berar, con nobles persas y turcos, soldados africanos y funcionarios hindúes." },
+        "food": "rice",
+        "foodText": { "en": "Rice and millets, lentils, vegetables and spices; meat, pilaf and sweets at the courts; Hindu villagers ate little meat.", "es": "Arroz y mijo, lentejas, verduras y especias; carne, pilaf y dulces en las cortes; los aldeanos hindúes comían poca carne." },
+        "family": "indo-european",
+        "langs": [{ "en": "Persian", "es": "persa" }, { "en": "Dakhini", "es": "dajni" }, { "en": "Bengali", "es": "bengalí" }, { "en": "Telugu", "es": "telugu" }, { "en": "Marathi", "es": "maratí" }],
+        "beliefs": { "en": "The rulers were Muslims, many of them Shia in the Deccan; Sufi saints drew people of both faiths; most villagers stayed Hindu.", "es": "Los gobernantes eran musulmanes, muchos chiíes en el Decán; los santos sufíes atraían a gente de ambas fes; casi todos los aldeanos siguieron hindúes." },
+        "women": { "en": "Women of the courts lived in seclusion, yet Chand Bibi led the defence of Ahmadnagar against the Mughals; village women worked fields and spun.", "es": "Las mujeres de las cortes vivían recluidas, pero Chand Bibi dirigió la defensa de Ahmadnagar contra los mogoles; las aldeanas trabajaban el campo e hilaban." },
+        "daily": { "en": "Peasants grew rice, millets and cotton under Hindu village headmen and paid land tax to the sultan's officers; Golconda was famed for its diamonds and weavers.", "es": "Los campesinos cultivaban arroz, mijo y algodón bajo jefes de aldea hindúes y pagaban el impuesto a los oficiales del sultán; Golconda era famosa por sus diamantes y tejedores." },
+        "life": 25, "adult": 50, "child": 45, "gdp": 1100, "literacy": 3, "height": 163, "unfree": 5, "war": 2
+      },
+      "eras": [
+        {
+          "from": 1347,
+          "govText": { "en": "Rebel officers of Delhi founded the Bahmani sultanate in the Deccan in 1347, and Bengal broke away; both fought their Hindu neighbours.", "es": "Oficiales rebeldes de Delhi fundaron el sultanato bahmaní en el Decán en 1347, y Bengala se separó; ambos lucharon contra sus vecinos hindúes." }
+        },
+        { "from": 1490 },
+        {
+          "from": 1720,
+          "govText": { "en": "Mughal governors became hereditary rulers: the Nizam of Hyderabad and the nawabs of Bengal, Oudh and Arcot; from the 1760s they leaned on British troops.", "es": "Los gobernadores mogoles se volvieron soberanos hereditarios: el nizam de Hyderabad y los nababs de Bengala, Oudh y Arcot; desde 1760 dependían de tropas británicas." },
+          "langs": [{ "en": "Persian", "es": "persa" }, { "en": "Urdu", "es": "urdu" }, { "en": "Bengali", "es": "bengalí" }, { "en": "Telugu", "es": "telugu" }, { "en": "Awadhi", "es": "awadhi" }],
+          "daily": { "en": "Peasants paid land tax through revenue farmers; Lucknow and Hyderabad were rich courts of poetry and music, while the British took ever more land and money.", "es": "Los campesinos pagaban el impuesto a arrendadores de rentas; Lucknow y Hyderabad eran ricas cortes de poesía y música, mientras los británicos tomaban cada vez más tierra y dinero." },
+          "gdp": 1050
+        }
+      ],
+      "sources": [
+        "Eaton, A Social History of the Deccan, 1300–1761 (2005)",
+        "Eaton, The Rise of Islam and the Bengal Frontier, 1204–1760 (1993)",
+        "Alam, The Crisis of Empire in Mughal North India: Awadh and the Punjab, 1707–48 (1986)"
+      ]
+    },
+    {
+      "id": "south-indian-states",
+      "name": { "en": "Vijayanagara and the south", "es": "Vijayanagara y el sur" },
+      "names": [
+        "Vijayanagara", "Mysore", "Mysore (Indian princely state)", "Travancore", "Cochin", "Malabar", "Ambur",
+        "Gooty"
+      ],
+      "from": 1336, "to": 1815,
+      "base": {
+        "gov": "empire",
+        "govText": { "en": "Vijayanagara kings ruled the south from their great capital on the Tungabhadra, through warrior chiefs (nayakas) who held land for service.", "es": "Los reyes de Vijayanagara gobernaban el sur desde su gran capital junto al Tungabhadra, con jefes guerreros (nayakas) que tenían tierras a cambio de servicio." },
+        "food": "rice",
+        "foodText": { "en": "Rice and millets, lentils, vegetables with tamarind, pepper and coconut, ghee and buttermilk; meat for warriors; chillies came after 1500.", "es": "Arroz y mijo, lentejas, verduras con tamarindo, pimienta y coco, mantequilla clarificada y suero; carne para los guerreros; el chile llegó después de 1500." },
+        "family": "dravidian",
+        "langs": [{ "en": "Kannada", "es": "canarés" }, { "en": "Telugu", "es": "telugu" }, { "en": "Tamil", "es": "tamil" }, { "en": "Malayalam", "es": "malayalam" }, { "en": "Sanskrit", "es": "sánscrito" }],
+        "beliefs": { "en": "Great temples to Shiva and Vishnu, festivals and pilgrimages; Lingayats in Karnataka, Muslim soldiers, Christians on the coast.", "es": "Grandes templos a Shiva y Visnú, fiestas y peregrinaciones; lingayats en Karnataka, soldados musulmanes en el ejército, cristianos en la costa." },
+        "women": { "en": "Women married young; temple dancers and women of the court could be rich; Portuguese visitors saw widows burn on the husband's pyre.", "es": "Las mujeres se casaban jóvenes; las bailarinas de templo y las mujeres de la corte podían ser ricas; viajeros portugueses vieron arder viudas en la pira del marido." },
+        "daily": { "en": "Farmers grew rice and millets watered by reservoirs and paid taxes to nayaka chiefs; visitors thought the capital as big as Rome, with markets of horses, gems and spices.", "es": "Los campesinos cultivaban arroz y mijo regados por embalses y pagaban impuestos a los jefes nayaka; los viajeros creían la capital tan grande como Roma, con mercados de caballos, gemas y especias." },
+        "life": 25, "adult": 50, "child": 45, "gdp": 1100, "literacy": 4, "height": 163, "unfree": 5, "war": 2
+      },
+      "eras": [
+        { "from": 1336 },
+        {
+          "from": 1565,
+          "gov": "kingdom",
+          "govText": { "en": "After the sultans sacked Vijayanagara in 1565, its nayaka governors in Madurai, Thanjavur and Mysore, and the kings of Kerala, ruled on their own.", "es": "Tras el saqueo de Vijayanagara por los sultanes en 1565, sus gobernadores nayaka en Madurai, Thanjavur y Mysore, y los reyes de Kerala, gobernaron por su cuenta." },
+          "food": "rice",
+          "foodText": { "en": "Rice and millets, lentils, vegetables with tamarind, pepper and coconut, ghee and buttermilk; meat for warriors; chillies came after 1500.", "es": "Arroz y mijo, lentejas, verduras con tamarindo, pimienta y coco, mantequilla clarificada y suero; carne para los guerreros; el chile llegó después de 1500." },
+          "family": "dravidian",
+          "langs": [{ "en": "Kannada", "es": "canarés" }, { "en": "Telugu", "es": "telugu" }, { "en": "Tamil", "es": "tamil" }, { "en": "Malayalam", "es": "malayalam" }, { "en": "Sanskrit", "es": "sánscrito" }],
+          "beliefs": { "en": "Great temples to Shiva and Vishnu, festivals and pilgrimages; Lingayats in Karnataka, Muslim soldiers, Christians on the coast.", "es": "Grandes templos a Shiva y Visnú, fiestas y peregrinaciones; lingayats en Karnataka, soldados musulmanes en el ejército, cristianos en la costa." },
+          "women": { "en": "Women married young; temple dancers and women of the court could be rich; Portuguese visitors saw widows burn on the husband's pyre.", "es": "Las mujeres se casaban jóvenes; las bailarinas de templo y las mujeres de la corte podían ser ricas; viajeros portugueses vieron arder viudas en la pira del marido." },
+          "daily": { "en": "Farmers grew rice and paid taxes to nayaka chiefs and temples; Dutch and English traders bought cotton cloth and pepper on the coasts.", "es": "Los campesinos cultivaban arroz y pagaban impuestos a los jefes nayaka y a los templos; holandeses e ingleses compraban telas de algodón y pimienta en las costas." },
+          "life": 25, "adult": 50, "child": 45, "gdp": 1100, "literacy": 4, "height": 163, "unfree": 5, "war": 2
+        },
+        {
+          "from": 1761,
+          "gov": "kingdom",
+          "govText": { "en": "Haidar Ali and his son Tipu Sultan made Mysore strong, with a modern army, and fought four wars with the British until Tipu died in 1799.", "es": "Haidar Alí y su hijo Tipu Sultán hicieron fuerte a Mysore, con un ejército moderno, y libraron cuatro guerras contra los británicos hasta la muerte de Tipu en 1799." },
+          "food": "rice",
+          "foodText": { "en": "Rice and millets, lentils, vegetables with tamarind, pepper and coconut, ghee and buttermilk; meat for warriors; chillies came after 1500.", "es": "Arroz y mijo, lentejas, verduras con tamarindo, pimienta y coco, mantequilla clarificada y suero; carne para los guerreros; el chile llegó después de 1500." },
+          "family": "dravidian",
+          "langs": [{ "en": "Kannada", "es": "canarés" }, { "en": "Telugu", "es": "telugu" }, { "en": "Tamil", "es": "tamil" }, { "en": "Malayalam", "es": "malayalam" }, { "en": "Sanskrit", "es": "sánscrito" }],
+          "beliefs": { "en": "Most people were Hindu, Tipu a Muslim; Kerala had old Christian and Jewish communities and Muslim traders.", "es": "Casi todos eran hindúes, Tipu musulmán; Kerala tenía antiguas comunidades cristianas y judías y comerciantes musulmanes." },
+          "women": { "en": "Women married young; temple dancers and women of the court could be rich; Portuguese visitors saw widows burn on the husband's pyre.", "es": "Las mujeres se casaban jóvenes; las bailarinas de templo y las mujeres de la corte podían ser ricas; viajeros portugueses vieron arder viudas en la pira del marido." },
+          "daily": { "en": "Farmers grew rice and paid taxes to nayaka chiefs and temples; Dutch and English traders bought cotton cloth and pepper on the coasts.", "es": "Los campesinos cultivaban arroz y pagaban impuestos a los jefes nayaka y a los templos; holandeses e ingleses compraban telas de algodón y pimienta en las costas." },
+          "life": 25, "adult": 50, "child": 45, "gdp": 1050, "literacy": 4, "height": 163, "unfree": 5, "war": 3
+        },
+        {
+          "from": 1799,
+          "gov": "kingdom",
+          "govText": { "en": "The British put the Wodeyar kings back on Mysore's throne and bound Travancore and Cochin by treaty; Malabar and other lands they ruled themselves.", "es": "Los británicos devolvieron el trono de Mysore a los reyes wodeyar y ataron a Travancore y Cochin por tratado; Malabar y otras tierras las gobernaban ellos." },
+          "food": "rice",
+          "foodText": { "en": "Rice and millets, lentils, vegetables with tamarind, pepper and coconut, ghee and buttermilk; meat for warriors; chillies came after 1500.", "es": "Arroz y mijo, lentejas, verduras con tamarindo, pimienta y coco, mantequilla clarificada y suero; carne para los guerreros; el chile llegó después de 1500." },
+          "family": "dravidian",
+          "langs": [{ "en": "Kannada", "es": "canarés" }, { "en": "Telugu", "es": "telugu" }, { "en": "Tamil", "es": "tamil" }, { "en": "Malayalam", "es": "malayalam" }, { "en": "Sanskrit", "es": "sánscrito" }],
+          "beliefs": { "en": "Most people were Hindu; Kerala had old Christian and Jewish communities and Muslim traders.", "es": "Casi todos eran hindúes; Kerala tenía antiguas comunidades cristianas y judías y comerciantes musulmanes." },
+          "women": { "en": "Women married young; temple dancers and women of the court could be rich; Portuguese visitors saw widows burn on the husband's pyre.", "es": "Las mujeres se casaban jóvenes; las bailarinas de templo y las mujeres de la corte podían ser ricas; viajeros portugueses vieron arder viudas en la pira del marido." },
+          "daily": { "en": "Farmers grew rice and paid taxes to nayaka chiefs and temples; Dutch and English traders bought cotton cloth and pepper on the coasts.", "es": "Los campesinos cultivaban arroz y pagaban impuestos a los jefes nayaka y a los templos; holandeses e ingleses compraban telas de algodón y pimienta en las costas." },
+          "life": 25, "adult": 50, "child": 45, "gdp": 1000, "literacy": 4, "height": 163, "unfree": 5, "war": 1
+        }
+      ],
+      "sources": [
+        "Stein, Vijayanagara (1989)",
+        "Brittlebank, Tipu Sultan's Search for Legitimacy: Islam and Kingship in a Hindu Domain (1997)",
+        "Sastri, A History of South India from Prehistoric Times to the Fall of Vijayanagar (1955)"
+      ]
+    },
+    {
+      "id": "maratha-confederacy",
+      "name": { "en": "Maratha Confederacy", "es": "La Confederación maratha" },
+      "names": ["Maratha Confederacy"],
+      "from": 1674, "to": 1818,
+      "base": {
+        "gov": "feudal",
+        "govText": { "en": "The Peshwas, chief ministers in Pune, led a league of Maratha chiefs, the Scindias, Holkars, Gaekwads and Bhonsles, who took tribute across India.", "es": "Los peshwas, primeros ministros en Pune, dirigían una liga de jefes marathas, los scindia, holkar, gaekwad y bhonsle, que cobraban tributo por toda la India." },
+        "food": "millet",
+        "foodText": { "en": "Flatbread of sorghum and millet, rice on the coast, lentils, vegetables, chillies and onions; meat for some, none for Brahmins.", "es": "Tortas de sorgo y mijo, arroz en la costa, lentejas, verduras, chiles y cebollas; carne para algunos, ninguna para los brahmanes." },
+        "family": "indo-european",
+        "langs": [{ "en": "Marathi", "es": "maratí" }, { "en": "Hindustani", "es": "indostaní" }, { "en": "Persian", "es": "persa" }, { "en": "Kannada", "es": "canarés" }],
+        "beliefs": { "en": "Devotion to Vithoba of Pandharpur and the poet-saints, Brahmin rites under the Peshwas; Muslims and Jains lived among them.", "es": "Devoción a Vithoba de Pandharpur y a los poetas santos, ritos brahmánicos bajo los peshwas; musulmanes y jainas vivían entre ellos." },
+        "women": { "en": "Girls married young within the caste, and high-caste widows had their heads shaved and could not remarry; Ahilyabai Holkar ruled Indore for 30 years.", "es": "Las niñas se casaban jóvenes dentro de la casta, y a las viudas de casta alta se les rapaba y no podían volver a casarse; Ahilyabai Holkar gobernó Indore 30 años." },
+        "daily": { "en": "Peasants grew sorghum and cotton and paid a quarter of their crops (chauth) and more to Maratha collectors; light horsemen raided far and wide.", "es": "Los campesinos cultivaban sorgo y algodón y pagaban la cuarta parte de la cosecha (chauth) y más a los recaudadores marathas; jinetes ligeros asaltaban por todas partes." },
+        "life": 25, "adult": 50, "child": 45, "gdp": 1050, "literacy": 4, "height": 163, "unfree": 3, "war": 2
+      },
+      "eras": [
+        {
+          "from": 1674,
+          "gov": "kingdom",
+          "govText": { "en": "Shivaji crowned himself king in 1674 and fought the Mughals from hill forts; after his death the Marathas fought on for 27 years.", "es": "Shivaji se coronó rey en 1674 y luchó contra los mogoles desde fortalezas en los cerros; tras su muerte los marathas siguieron luchando 27 años." },
+          "gdp": 1150, "war": 3
+        },
+        { "from": 1720 },
+        {
+          "from": 1803,
+          "govText": { "en": "After defeats by the British in 1803 and 1818, the Maratha chiefs became princes under British protection.", "es": "Tras sus derrotas ante los británicos en 1803 y 1818, los jefes marathas quedaron como príncipes bajo protección británica." },
+          "war": 3
+        }
+      ],
+      "sources": [
+        "Gordon, The Marathas, 1600–1818 (1993)",
+        "Broadberry, Custodis and Gupta, \"India and the Great Divergence: An Anglo-Indian Comparison of GDP per Capita, 1600–1871\", Explorations in Economic History (2015)"
+      ]
+    },
+    {
+      "id": "sikh-empire",
+      "name": { "en": "Sikh Punjab", "es": "El Panyab sij" },
+      "names": ["Lahore"],
+      "from": 1765, "to": 1849,
+      "base": {
+        "gov": "kingdom",
+        "govText": { "en": "Ranjit Singh united the Sikh chiefs and ruled the Punjab as maharaja from Lahore from 1801, with an army trained by European officers.", "es": "Ranjit Singh unió a los jefes sijs y gobernó el Panyab como majarás desde Lahore desde 1801, con un ejército entrenado por oficiales europeos." },
+        "food": "wheat",
+        "foodText": { "en": "Wheat bread, lentils, milk, butter, buttermilk and greens; meat for many; Sikh temple kitchens gave free meals to all.", "es": "Pan de trigo, lentejas, leche, mantequilla, suero y verduras; carne para muchos; las cocinas de los templos sijs daban comida gratis a todos." },
+        "family": "indo-european",
+        "langs": [{ "en": "Punjabi", "es": "panyabí" }, { "en": "Persian", "es": "persa" }, { "en": "Kashmiri", "es": "cachemir" }, { "en": "Pashto", "es": "pastún" }],
+        "beliefs": { "en": "The Sikh gurus taught one God, no idols and no caste; most people of the Punjab were Muslims, with Hindus in the towns.", "es": "Los gurús sijs enseñaban un solo Dios, sin ídolos ni castas; casi toda la gente del Panyab era musulmana, con hindúes en las ciudades." },
+        "women": { "en": "Sikh teaching made women equal before God, but most married young and town women lived in seclusion; Rani Jind Kaur ruled as regent from 1843.", "es": "La enseñanza sij hacía a la mujer igual ante Dios, pero casi todas se casaban jóvenes y en las ciudades vivían recluidas; la rani Jind Kaur fue regente desde 1843." },
+        "daily": { "en": "Peasants grew wheat and cotton and paid up to half the harvest; the army drilled in European style; Ranjit Singh covered Amritsar's Golden Temple in gold.", "es": "Los campesinos cultivaban trigo y algodón y pagaban hasta la mitad de la cosecha; el ejército se entrenaba a la europea; Ranjit Singh cubrió de oro el Templo Dorado de Amritsar." },
+        "life": 25, "adult": 50, "child": 45, "gdp": 1050, "literacy": 4, "height": 167, "unfree": 2, "war": 2
+      },
+      "eras": [
+        {
+          "from": 1765,
+          "gov": "feudal",
+          "govText": { "en": "Sikh chiefs and their bands (misls) took Lahore in 1765 and split the Punjab among themselves, fighting the Afghans and each other.", "es": "Los jefes sijs y sus bandas (misls) tomaron Lahore en 1765 y se repartieron el Panyab, luchando contra los afganos y entre sí." },
+          "daily": { "en": "Peasants grew wheat and cotton and paid protection money (rakhi) to the Sikh chiefs; Afghan armies came again and again from the west.", "es": "Los campesinos cultivaban trigo y algodón y pagaban dinero de protección (rakhi) a los jefes sijs; los ejércitos afganos volvían una y otra vez desde el oeste." }
+        },
+        { "from": 1801 },
+        {
+          "from": 1839,
+          "govText": { "en": "After Ranjit Singh died in 1839, rival chiefs and the army fought for power; the British won two Sikh wars and took the Punjab in 1849.", "es": "Tras la muerte de Ranjit Singh en 1839, jefes rivales y el ejército se disputaron el poder; los británicos ganaron dos guerras sijs y tomaron el Panyab en 1849." },
+          "war": 3
+        }
+      ],
+      "sources": [
+        "Grewal, The Sikhs of the Punjab (1990)",
+        "Singh, Ranjit Singh: Maharaja of the Punjab (1962)"
+      ]
+    },
+    {
+      "id": "company-india",
+      "name": { "en": "East India Company rule", "es": "El dominio de la Compañía de las Indias Orientales" },
+      "names": ["British East India Company", "India", "Madras", "Circars", "Bundelkhand"],
+      "from": 1757, "to": 1857,
+      "base": {
+        "gov": "colony",
+        "govText": { "en": "The East India Company, a London trading firm, ruled Bengal from 1765 and then most of India with its own army of Indian sepoys and British officers.", "es": "La Compañía de las Indias Orientales, una empresa de Londres, gobernó Bengala desde 1765 y luego casi toda la India con su propio ejército de cipayos y oficiales británicos." },
+        "food": "rice",
+        "foodText": { "en": "Rice in the east and south, wheat and millets in the north, lentils, vegetables and spices; meat for some; famine years brought starvation.", "es": "Arroz en el este y el sur, trigo y mijo en el norte, lentejas, verduras y especias; carne para algunos; los años de hambruna traían la muerte." },
+        "family": "indo-european",
+        "langs": [{ "en": "Bengali", "es": "bengalí" }, { "en": "Hindustani", "es": "indostaní" }, { "en": "Telugu", "es": "telugu" }, { "en": "Tamil", "es": "tamil" }, { "en": "Persian", "es": "persa" }],
+        "beliefs": { "en": "Most were Hindus, a fifth Muslims; missionaries were let in from 1813, and reformers like Ram Mohan Roy fought widow burning.", "es": "Casi todos eran hindúes, una quinta parte musulmanes; hubo misioneros desde 1813, y reformistas como Ram Mohan Roy lucharon contra la quema de viudas." },
+        "women": { "en": "Girls married young, and high-caste widows could not remarry; the British banned widow burning in 1829 and let widows remarry in 1856.", "es": "Las niñas se casaban jóvenes, y las viudas de casta alta no podían volver a casarse; los británicos prohibieron quemar viudas en 1829 y permitieron que se volvieran a casar en 1856." },
+        "daily": { "en": "Peasants paid heavy land tax to Company collectors or zamindar landlords; the Bengal famine of 1770 killed millions, and cheap British cloth ruined many weavers.", "es": "Los campesinos pagaban fuertes impuestos a los recaudadores de la Compañía o a terratenientes zamindar; la hambruna de Bengala de 1770 mató a millones, y la tela británica barata arruinó a muchos tejedores." },
+        "life": 25, "adult": 50, "child": 45, "gdp": 1000, "literacy": 5, "height": 163, "unfree": 3, "war": 2
+      },
+      "eras": [
+        { "from": 1757 },
+        { "from": 1818, "war": 1 }
+      ],
+      "sources": [
+        "Marshall, Bengal: The British Bridgehead, Eastern India 1740–1828 (1987)",
+        "Bayly, Indian Society and the Making of the British Empire (1988)",
+        "Broadberry, Custodis and Gupta, \"India and the Great Divergence: An Anglo-Indian Comparison of GDP per Capita, 1600–1871\", Explorations in Economic History (2015)"
+      ]
+    },
+    {
+      "id": "british-raj",
+      "name": { "en": "British India", "es": "La India británica" },
+      "names": ["British Raj", "India"],
+      "from": 1858, "to": 1946,
+      "base": {
+        "gov": "colony",
+        "govText": { "en": "After the 1857 rising the British crown ruled India through a viceroy and a civil service; some 560 princes kept their thrones under British watch.", "es": "Tras la rebelión de 1857 la corona británica gobernó la India con un virrey y un cuerpo de funcionarios; unos 560 príncipes conservaron el trono vigilados por los británicos." },
+        "food": "rice",
+        "foodText": { "en": "Rice, or bread of wheat or millet, with lentils and vegetables; meat was rare; grain was shipped abroad even in famine years.", "es": "Arroz, o pan de trigo o mijo, con lentejas y verduras; la carne era rara; el grano se exportaba incluso en años de hambruna." },
+        "family": "indo-european",
+        "langs": [{ "en": "Hindustani", "es": "indostaní" }, { "en": "Bengali", "es": "bengalí" }, { "en": "Telugu", "es": "telugu" }, { "en": "Marathi", "es": "maratí" }, { "en": "English", "es": "inglés" }],
+        "beliefs": { "en": "Hindus, Muslims (a fifth), Sikhs, Christians, Jains and Buddhists; reform movements grew, and so did Hindu–Muslim strife.", "es": "Hindúes, musulmanes (una quinta parte), sijs, cristianos, jainas y budistas; crecían las reformas, y también la tensión entre hindúes y musulmanes." },
+        "women": { "en": "Girls married young; the age of consent was raised only to 12 in 1891; few girls went to school, but many women later marched with Gandhi.", "es": "Las niñas se casaban jóvenes; la edad de consentimiento solo subió a 12 años en 1891; pocas niñas iban a la escuela, pero muchas mujeres marcharon después con Gandhi." },
+        "daily": { "en": "Peasants paid rent to landlords and tax to the state; the famines of 1876–78 and 1896–1902 killed millions; railways and jute and cotton mills grew.", "es": "Los campesinos pagaban renta a los terratenientes e impuestos al Estado; las hambrunas de 1876–78 y 1896–1902 mataron a millones; crecieron los ferrocarriles y las fábricas de yute y algodón." },
+        "life": 24, "adult": 48, "child": 45, "gdp": 1100, "literacy": 6, "height": 163, "unfree": 1, "war": 1, "pop": 290000000
+      },
+      "eras": [
+        { "from": 1858 },
+        {
+          "from": 1920,
+          "govText": { "en": "The British still ruled through a viceroy, but Gandhi's Congress led mass protests for self-rule; elected Indian ministers ran the provinces from 1937.", "es": "Los británicos seguían gobernando con un virrey, pero el Congreso de Gandhi dirigía protestas masivas por el autogobierno; desde 1937 ministros indios electos dirigían las provincias." },
+          "life": 30, "literacy": 10, "pop": 320000000
+        }
+      ],
+      "sources": [
+        "Bose and Jalal, Modern South Asia: History, Culture, Political Economy (2004)",
+        "Roy, The Economic History of India, 1857–1947 (2000)",
+        "Visaria and Visaria, \"Population (1757–1947)\", in The Cambridge Economic History of India, Volume 2 (1983)"
+      ]
+    },
+    {
+      "id": "india",
+      "name": { "en": "Republic of India", "es": "La República de la India" },
+      "names": ["India"],
+      "from": 1947, "to": 2026,
+      "base": {
+        "gov": "democracy",
+        "govText": { "en": "The world's largest democracy, a federal republic of states that vote every five years; Congress led for decades, the BJP since 2014.", "es": "La mayor democracia del mundo, una república federal de estados que votan cada cinco años; el Congreso gobernó durante décadas, el BJP desde 2014." },
+        "food": "rice",
+        "foodText": { "en": "Rice or wheat flatbread, lentils, vegetables and yoghurt with spices; many are vegetarian; meat, eggs and packaged food are spreading.", "es": "Arroz o pan plano de trigo, lentejas, verduras y yogur con especias; muchos son vegetarianos; la carne, los huevos y la comida envasada se extienden." },
+        "family": "indo-european",
+        "langs": [{ "en": "Hindi", "es": "hindi" }, { "en": "Bengali", "es": "bengalí" }, { "en": "Telugu", "es": "telugu" }, { "en": "Marathi", "es": "maratí" }, { "en": "Tamil", "es": "tamil" }],
+        "beliefs": { "en": "Eight in ten are Hindus and one in seven Muslims, with Sikhs, Christians, Buddhists and Jains; religion and caste shape politics.", "es": "Ocho de cada diez son hindúes y uno de cada siete musulmán, con sijs, cristianos, budistas y jainas; la religión y la casta aún pesan en la política." },
+        "women": { "en": "Women vote and have held top offices, Indira Gandhi among them; many still marry by family choice, and fewer than a third work for pay.", "es": "Las mujeres votan y han tenido altos cargos, como Indira Gandhi; muchas aún se casan por elección de la familia, y menos de un tercio tiene trabajo pagado." },
+        "daily": { "en": "Nearly half of workers farm small plots; others work in shops, building sites and offices; cities like Mumbai and Bengaluru grow fast, and most homes now have power and a phone.", "es": "Casi la mitad de los trabajadores cultiva pequeñas parcelas; otros trabajan en tiendas, obras y oficinas; ciudades como Bombay y Bangalore crecen rápido, y casi todas las casas tienen luz y teléfono." },
+        "life": 70, "adult": 72, "child": 3, "gdp": 6500, "literacy": 77, "height": 166, "unfree": 1, "war": 1, "pop": 1400000000
+      },
+      "eras": [
+        {
+          "from": 1947,
+          "govText": { "en": "Independent from 1947 and a republic from 1950, with votes for all adults; Nehru's Congress party ruled and planned the economy.", "es": "Independiente desde 1947 y república desde 1950, con voto para todos los adultos; el partido del Congreso de Nehru gobernaba y planificaba la economía." },
+          "daily": { "en": "Most people were poor villagers farming small plots; the partition of 1947 killed perhaps a million and uprooted 15 million; dams and steel mills were built.", "es": "Casi todos eran aldeanos pobres con pequeñas parcelas; la partición de 1947 mató quizá a un millón y desarraigó a 15 millones; se construyeron presas y acerías." },
+          "life": 35, "adult": 55, "child": 30, "gdp": 1200, "literacy": 18, "height": 163, "war": 2, "pop": 350000000
+        },
+        {
+          "from": 1970,
+          "govText": { "en": "A democracy, interrupted by Indira Gandhi's emergency rule of 1975–77; Congress ruled almost without a break until 1989.", "es": "Una democracia, interrumpida por el estado de emergencia de Indira Gandhi en 1975–77; el Congreso gobernó casi sin pausa hasta 1989." },
+          "daily": { "en": "Most people still farmed; new seeds and fertiliser of the Green Revolution ended the famines; cities filled with migrants living in slums.", "es": "Casi todos seguían en el campo; las nuevas semillas y abonos de la Revolución Verde acabaron con las hambrunas; las ciudades se llenaron de migrantes en barrios pobres." },
+          "life": 50, "adult": 62, "child": 20, "gdp": 1800, "literacy": 40, "height": 164, "pop": 600000000
+        },
+        { "from": 2000, "life": 63, "adult": 68, "child": 9, "gdp": 3500, "literacy": 65, "pop": 1050000000 },
+        { "from": 2015 }
+      ],
+      "sources": [
+        "Guha, India after Gandhi: The History of the World's Largest Democracy (2007)",
+        "Drèze and Sen, An Uncertain Glory: India and Its Contradictions (2013)"
+      ]
+    },
+    {
+      "id": "sri-lanka",
+      "name": { "en": "Sri Lanka" },
+      "names": ["Simhala", "Lambakannas", "Sinhalese kingdoms", "Sinhalese kingdom", "Saylan", "Kandy", "Ceylon"],
+      "from": -500, "to": 1947,
+      "base": {
+        "gov": "kingdom",
+        "govText": { "en": "Sinhalese kings ruled from Anuradhapura, building huge reservoirs and stupas; Tamil invaders from south India often fought them for the throne.", "es": "Reyes cingaleses gobernaban desde Anuradhapura y construían enormes embalses y estupas; invasores tamiles del sur de la India les disputaban a menudo el trono." },
+        "food": "rice",
+        "foodText": { "en": "Rice from watered paddies, lentils, coconut, fish, vegetables and fruit; curd and honey; Buddhists avoided meat.", "es": "Arroz de arrozales regados, lentejas, coco, pescado, verduras y fruta; cuajada y miel; los budistas evitaban la carne." },
+        "family": "indo-european",
+        "langs": [{ "en": "Sinhala", "es": "cingalés" }, { "en": "Tamil", "es": "tamil" }, { "en": "Pali", "es": "pali" }],
+        "beliefs": { "en": "Theravada Buddhism from about 250 BC: monks, relics like the Buddha's tooth and great stupas; Hindu gods and village spirits too.", "es": "Budismo theravada desde el 250 a. C.: monjes, reliquias como el diente de Buda y grandes estupas; también dioses hindúes y espíritus de aldea." },
+        "women": { "en": "Women could own and inherit land, and some queens ruled; there were Buddhist nuns until about 1000.", "es": "Las mujeres podían poseer y heredar tierras, y algunas reinas gobernaron; hubo monjas budistas hasta cerca del año 1000." },
+        "daily": { "en": "Farmers grew rice watered by village tanks and great royal reservoirs, gave labour to the king and alms to the monks, and lived in villages around a temple.", "es": "Los campesinos cultivaban arroz regado por estanques de aldea y grandes embalses reales, daban trabajo al rey y limosna a los monjes, y vivían en aldeas en torno a un templo." },
+        "life": 27, "adult": 50, "child": 45, "gdp": 950, "literacy": 5, "height": 162, "unfree": 3, "war": 1
+      },
+      "eras": [
+        {
+          "from": -500,
+          "gov": "chiefdom",
+          "govText": { "en": "Settlers from north India founded chiefdoms in the north of the island, under Prince Vijaya as tradition says; Anuradhapura grew into a town.", "es": "Colonos del norte de la India fundaron jefaturas en el norte de la isla, con el príncipe Vijaya según la tradición; Anuradhapura creció hasta ser ciudad." },
+          "beliefs": { "en": "Spirits of places and ancestors, snake spirits and Brahmin rites, until Buddhism came from India about 250 BC.", "es": "Espíritus de lugares y antepasados, espíritus serpiente y ritos brahmánicos, hasta que el budismo llegó de la India hacia el 250 a. C." },
+          "gdp": 800, "literacy": 1
+        },
+        { "from": -250 },
+        {
+          "from": 1017,
+          "govText": { "en": "The Cholas took Anuradhapura in 1017; Sinhalese kings drove them out and ruled from Polonnaruwa, where Parakramabahu I built vast reservoirs.", "es": "Los chola tomaron Anuradhapura en 1017; los reyes cingaleses los expulsaron y gobernaron desde Polonnaruwa, donde Parakramabahu I construyó enormes embalses." },
+          "war": 2
+        },
+        {
+          "from": 1215,
+          "govText": { "en": "After Magha's invasion of 1215 the dry north was abandoned; Sinhalese kings moved to the south-west, and a Tamil kingdom ruled Jaffna.", "es": "Tras la invasión de Magha en 1215 se abandonó el norte seco; los reyes cingaleses se fueron al suroeste, y un reino tamil gobernó Jaffna." },
+          "daily": { "en": "With the great reservoirs broken, people moved to the wet south-west, growing rice in rain-fed fields, coconuts and cinnamon for foreign traders.", "es": "Con los grandes embalses rotos, la gente se fue al húmedo suroeste, a cultivar arroz de lluvia, cocos y canela para los mercaderes extranjeros." },
+          "gdp": 900, "war": 2
+        },
+        {
+          "from": 1505,
+          "govText": { "en": "The Portuguese took the coasts from 1505; the Sinhalese kings of Kotte and Kandy fought them, and Kandy held the hills.", "es": "Los portugueses tomaron las costas desde 1505; los reyes cingaleses de Kotte y Kandy lucharon contra ellos, y Kandy conservó las montañas." },
+          "daily": { "en": "Hill farmers grew rice on terraces and gave service to the king and the temples; coast people peeled cinnamon and fished; Catholic missions won converts.", "es": "Los campesinos de las montañas cultivaban arroz en terrazas y servían al rey y a los templos; la gente de la costa pelaba canela y pescaba; las misiones católicas ganaban conversos." },
+          "gdp": 900, "war": 2
+        },
+        {
+          "from": 1658,
+          "govText": { "en": "The kings of Kandy held the hill country, while the Dutch ruled the coasts and their cinnamon from 1658 and the British from 1796.", "es": "Los reyes de Kandy tenían las montañas, mientras los holandeses gobernaban las costas y su canela desde 1658, y los británicos desde 1796." },
+          "daily": { "en": "Hill farmers grew rice on terraces and gave service to the king and the temples; coast people peeled cinnamon for the Dutch and fished.", "es": "Los campesinos de las montañas cultivaban arroz en terrazas y servían al rey y a los templos; la gente de la costa pelaba canela para los holandeses y pescaba." },
+          "gdp": 900
+        },
+        {
+          "from": 1815,
+          "gov": "colony",
+          "govText": { "en": "The British took Kandy in 1815 and ruled the whole island as the crown colony of Ceylon; Ceylonese got some elected seats from 1910 and votes for all in 1931.", "es": "Los británicos tomaron Kandy en 1815 y gobernaron toda la isla como la colonia de Ceilán; los ceilaneses tuvieron algunos escaños electos desde 1910 y voto para todos en 1931." },
+          "langs": [{ "en": "Sinhala", "es": "cingalés" }, { "en": "Tamil", "es": "tamil" }, { "en": "English", "es": "inglés" }],
+          "beliefs": { "en": "Buddhists were seven in ten, with Hindus, Muslims and Christians; a Buddhist revival pushed back against missionaries.", "es": "Los budistas eran siete de cada diez, con hindúes, musulmanes y cristianos; un renacer budista hizo frente a los misioneros." },
+          "daily": { "en": "Villagers grew rice and coconuts, while Tamil workers brought from India picked coffee and, after 1870, tea on British estates in the hills.", "es": "Los aldeanos cultivaban arroz y cocos, mientras trabajadores tamiles traídos de la India recogían café y, desde 1870, té en las fincas británicas de las montañas." },
+          "life": 32, "gdp": 1300, "literacy": 25, "war": 0
+        }
+      ],
+      "sources": [
+        "De Silva, A History of Sri Lanka (1981)",
+        "Gunawardana, Robe and Plough: Monasticism and Economic Interest in Early Medieval Sri Lanka (1979)"
+      ]
+    },
+    {
+      "id": "dutch-ceylon",
+      "name": { "en": "Dutch Ceylon", "es": "El Ceilán holandés" },
+      "names": ["Ceylon (Dutch)"],
+      "from": 1640, "to": 1796,
+      "base": {
+        "gov": "colony",
+        "govText": { "en": "The Dutch East India Company took the coasts of Ceylon from the Portuguese by 1658 and ruled them from Colombo for the cinnamon trade.", "es": "La Compañía Holandesa de las Indias Orientales quitó las costas de Ceilán a los portugueses hacia 1658 y las gobernó desde Colombo por el comercio de la canela." },
+        "food": "rice",
+        "foodText": { "en": "Rice, coconut, fish and curries with chilli and spices; Dutch settlers ate bread, cakes and meat.", "es": "Arroz, coco, pescado y curris con chile y especias; los colonos holandeses comían pan, pasteles y carne." },
+        "family": "indo-european",
+        "langs": [{ "en": "Sinhala", "es": "cingalés" }, { "en": "Tamil", "es": "tamil" }, { "en": "Dutch", "es": "neerlandés" }, { "en": "Portuguese Creole", "es": "criollo portugués" }],
+        "beliefs": { "en": "Buddhism and Hinduism; Dutch Calvinist schools made some converts, while banned Catholics kept their faith in secret.", "es": "Budismo e hinduismo; las escuelas calvinistas holandesas ganaron algunos conversos, mientras los católicos, prohibidos, guardaban su fe en secreto." },
+        "women": { "en": "Village women worked the fields and wove mats; Dutch law and church registers ruled marriage in the towns, where many families were of mixed descent.", "es": "Las aldeanas trabajaban el campo y tejían esteras; la ley holandesa y los registros de la iglesia regían el matrimonio en las ciudades, donde muchas familias eran mestizas." },
+        "daily": { "en": "Men of the cinnamon-peeler caste had to peel cinnamon for the Company; others grew rice and coconuts and paid taxes in kind; slaves worked in Colombo's houses.", "es": "Los hombres de la casta de peladores de canela debían pelarla para la Compañía; otros cultivaban arroz y cocos y pagaban impuestos en especie; esclavos trabajaban en las casas de Colombo." },
+        "life": 28, "adult": 50, "child": 45, "gdp": 1000, "literacy": 8, "height": 162, "unfree": 10, "war": 1
+      },
+      "eras": [
+        { "from": 1640 }
+      ],
+      "sources": [
+        "Arasaratnam, Dutch Power in Ceylon, 1658–1687 (1958)",
+        "De Silva, A History of Sri Lanka (1981)"
+      ]
+    },
+    {
+      "id": "nepal",
+      "name": { "en": "Nepal" },
+      "names": ["Nepal"],
+      "from": 1200, "to": 2026,
+      "base": {
+        "gov": "kingdom",
+        "govText": { "en": "Malla kings ruled the Kathmandu valley, split after 1482 into the rival city-kingdoms of Kathmandu, Patan and Bhaktapur; hill rajas ruled the rest.", "es": "Los reyes malla gobernaban el valle de Katmandú, dividido desde 1482 en los reinos rivales de Katmandú, Patan y Bhaktapur; rajás de los cerros gobernaban el resto." },
+        "food": "rice",
+        "foodText": { "en": "Rice, lentils and vegetables in the valleys; maize, millet, barley and buckwheat in the hills; buffalo meat and rice beer for the Newars.", "es": "Arroz, lentejas y verduras en los valles; maíz, mijo, cebada y alforfón en los cerros; carne de búfalo y cerveza de arroz para los newar." },
+        "family": "indo-european",
+        "langs": [{ "en": "Nepali", "es": "nepalí" }, { "en": "Newar", "es": "newar" }, { "en": "Maithili", "es": "maithili" }, { "en": "Tibetan", "es": "tibetano" }],
+        "beliefs": { "en": "Hindus and Buddhists shared festivals and temples; the living goddess Kumari blessed the king; hill peoples kept their spirits.", "es": "Hindúes y budistas compartían fiestas y templos; la diosa viviente Kumari bendecía al rey; los pueblos de los cerros honraban a sus espíritus." },
+        "women": { "en": "Most girls married young within the caste and did much of the farm work; Newar and hill widows could remarry, high-caste Hindu widows could not.", "es": "Casi todas las niñas se casaban jóvenes dentro de la casta y hacían gran parte del trabajo del campo; las viudas newar y de los cerros podían volver a casarse, las hindúes de casta alta no." },
+        "daily": { "en": "Farmers grew rice on terraced fields; Newar craftsmen built pagoda temples and cast bronzes; traders carried goods between India and Tibet over the high passes.", "es": "Los campesinos cultivaban arroz en terrazas; los artesanos newar levantaban templos pagoda y fundían bronces; los comerciantes llevaban mercancías entre la India y el Tíbet por los altos pasos." },
+        "life": 27, "adult": 50, "child": 45, "gdp": 900, "literacy": 3, "height": 160, "unfree": 5, "war": 1
+      },
+      "eras": [
+        { "from": 1200 },
+        {
+          "from": 1768,
+          "govText": { "en": "Prithvi Narayan Shah of Gorkha conquered the Kathmandu valley in 1768–69; his heirs spread the kingdom until the war with the British in 1814–16.", "es": "Prithvi Narayan Shah de Gorkha conquistó el valle de Katmandú en 1768–69; sus herederos extendieron el reino hasta la guerra con los británicos de 1814–16." },
+          "war": 2
+        },
+        {
+          "from": 1846,
+          "govText": { "en": "From 1846 the Rana family ruled as hereditary prime ministers, keeping the king a prisoner and Nepal closed to foreigners.", "es": "Desde 1846 la familia Rana gobernó como primeros ministros hereditarios, con el rey prisionero y Nepal cerrado a los extranjeros." },
+          "unfree": 8, "war": 0
+        },
+        {
+          "from": 1951,
+          "govText": { "en": "The king ended Rana rule in 1951; after a short democracy, kings ruled through village councils from 1960 until protests in 1990.", "es": "El rey acabó con el gobierno de los Rana en 1951; tras una breve democracia, los reyes gobernaron con consejos de aldea desde 1960 hasta las protestas de 1990." },
+          "life": 35, "literacy": 10, "unfree": 0, "war": 0
+        },
+        {
+          "from": 1990,
+          "gov": "democracy",
+          "govText": { "en": "A multi-party democracy from 1990; a Maoist war (1996–2006) killed 17,000, and in 2008 Nepal became a republic.", "es": "Una democracia de varios partidos desde 1990; una guerra maoísta (1996–2006) mató a 17.000, y en 2008 Nepal se volvió república." },
+          "foodText": { "en": "Dal bhat, rice with lentils and vegetables, twice a day; maize, millet and potatoes in the hills; momo dumplings and tea.", "es": "Dal bhat, arroz con lentejas y verduras, dos veces al día; maíz, mijo y papas en los cerros; empanadillas momo y té." },
+          "daily": { "en": "Most people farm terraced hillsides; millions of young men work in India, the Gulf and Malaysia and send money home; Kathmandu is crowded and growing.", "es": "Casi todos cultivan laderas en terrazas; millones de jóvenes trabajan en la India, el Golfo y Malasia y mandan dinero a casa; Katmandú está atestada y crece." },
+          "life": 65, "adult": 68, "child": 5, "gdp": 3000, "literacy": 60, "height": 163, "unfree": 0, "war": 2
+        },
+        {
+          "from": 2008,
+          "gov": "democracy",
+          "govText": { "en": "A federal republic since 2008, with elected governments that change often; Maoists and old parties take turns in power.", "es": "Una república federal desde 2008, con gobiernos electos que cambian a menudo; maoístas y viejos partidos se turnan en el poder." },
+          "foodText": { "en": "Dal bhat, rice with lentils and vegetables, twice a day; maize, millet and potatoes in the hills; momo dumplings and tea.", "es": "Dal bhat, arroz con lentejas y verduras, dos veces al día; maíz, mijo y papas en los cerros; empanadillas momo y té." },
+          "daily": { "en": "Most people farm terraced hillsides; millions of young men work in India, the Gulf and Malaysia and send money home; Kathmandu is crowded and growing.", "es": "Casi todos cultivan laderas en terrazas; millones de jóvenes trabajan en la India, el Golfo y Malasia y mandan dinero a casa; Katmandú está atestada y crece." },
+          "life": 70, "adult": 70, "child": 3, "gdp": 4000, "literacy": 70, "height": 163, "unfree": 0, "war": 0
+        }
+      ],
+      "sources": [
+        "Whelpton, A History of Nepal (2005)",
+        "Regmi, Landownership in Nepal (1976)"
+      ]
+    },
+    {
+      "id": "bhutan",
+      "name": { "en": "Bhutan and Sikkim", "es": "Bután y Sikkim" },
+      "names": ["Bhutan", "Sikkim (Indian princely state)"],
+      "from": 1200, "to": 2026,
+      "base": {
+        "gov": "theocracy",
+        "govText": { "en": "From 1616 the lama Ngawang Namgyal and his heirs ruled Bhutan with a religious head and a civil ruler, and governors in fortress-monasteries (dzongs).", "es": "Desde 1616 el lama Ngawang Namgyal y sus herederos gobernaron Bután con un jefe religioso y uno civil, y gobernadores en fortalezas-monasterio (dzongs)." },
+        "food": "rice",
+        "foodText": { "en": "Red rice, buckwheat and barley, chillies cooked with cheese, butter tea, dried yak meat and pork.", "es": "Arroz rojo, alforfón y cebada, chiles cocinados con queso, té con mantequilla, carne seca de yak y cerdo." },
+        "family": "sino-tibetan",
+        "langs": [{ "en": "Dzongkha", "es": "dzongkha" }, { "en": "Tshangla", "es": "tshangla" }, { "en": "Lepcha", "es": "lepcha" }, { "en": "Nepali", "es": "nepalí" }],
+        "beliefs": { "en": "Tibetan Buddhism of the Drukpa school, masked dances at temple festivals, and the spirits of mountains and lakes.", "es": "El budismo tibetano de la escuela drukpa, danzas de máscaras en las fiestas de los templos y los espíritus de montañas y lagos." },
+        "women": { "en": "Land and houses often passed to daughters, and husbands often moved in with the wife's family; women ran farms and wove fine cloth.", "es": "Las tierras y casas solían pasar a las hijas, y el marido a menudo se mudaba con la familia de la esposa; las mujeres llevaban las granjas y tejían telas finas." },
+        "daily": { "en": "Families farmed rice, buckwheat and barley on terraces and herded yaks in the high valleys; they paid taxes in grain and cloth and gave labour to build the dzongs.", "es": "Las familias cultivaban arroz, alforfón y cebada en terrazas y criaban yaks en los valles altos; pagaban impuestos en grano y tela y daban trabajo para construir los dzongs." },
+        "life": 27, "adult": 50, "child": 45, "gdp": 850, "literacy": 3, "height": 162, "unfree": 10, "war": 1
+      },
+      "eras": [
+        {
+          "from": 1200,
+          "gov": "chiefdom",
+          "govText": { "en": "Local clan chiefs and the lamas of rival Tibetan Buddhist schools ruled the valleys; there was no single state.", "es": "Jefes de clan y lamas de escuelas rivales del budismo tibetano gobernaban los valles; no había un solo Estado." },
+          "unfree": 5
+        },
+        { "from": 1616 },
+        {
+          "from": 1907,
+          "gov": "kingdom",
+          "govText": { "en": "Ugyen Wangchuck became the first king in 1907; Bhutan stayed closed, with Britain and then India guiding its foreign affairs.", "es": "Ugyen Wangchuck fue el primer rey en 1907; Bután siguió cerrado, con Gran Bretaña y luego la India guiando su política exterior." },
+          "unfree": 5
+        },
+        {
+          "from": 2008,
+          "gov": "democracy",
+          "govText": { "en": "The king gave Bhutan an elected parliament in 2008; the state measures its success by Gross National Happiness.", "es": "El rey dio a Bután un parlamento electo en 2008; el Estado mide su éxito con la Felicidad Nacional Bruta." },
+          "life": 71, "adult": 72, "child": 3, "gdp": 11000, "literacy": 70, "height": 165, "unfree": 0, "war": 0
+        }
+      ],
+      "sources": [
+        "Aris, The Raven Crown: The Origins of Buddhist Monarchy in Bhutan (1994)",
+        "Phuntsho, The History of Bhutan (2013)"
+      ]
     }
   ]
 }
