@@ -1625,6 +1625,603 @@
         "Goldstein, A History of Modern Tibet, 1913–1951 (1989)",
         "Goldstein, \"Serfdom and Mobility: An Examination of the Institution of Human Lease in Traditional Tibetan Society\", Journal of Asian Studies (1971)"
       ]
+    },
+    {
+      "id": "jomon",
+      "name": { "en": "Jōmon Japan", "es": "Japón Jōmon" },
+      "names": ["Jōmon", "Late Jomon culture"],
+      "from": -10000, "to": -300,
+      "base": {
+        "gov": "band",
+        "govText": { "en": "Villages of related families with no rulers; elders and skilled hunters led, and many families came together for feasts and rites.", "es": "Aldeas de familias emparentadas sin gobernantes; mandaban los ancianos y los mejores cazadores, y muchas familias se reunían para fiestas y ritos." },
+        "food": "foraging",
+        "foodText": { "en": "Chestnuts, walnuts and acorns, deer and wild boar, salmon, sea fish and shellfish, wild yams and greens, all boiled in clay pots.", "es": "Castañas, nueces y bellotas, ciervos y jabalíes, salmón, peces de mar y mariscos, ñames y hierbas silvestres, todo hervido en ollas de barro." },
+        "family": "other",
+        "langs": [{ "en": "Jōmon languages, now lost", "es": "lenguas jōmon, hoy perdidas" }],
+        "beliefs": { "en": "Spirits of animals and places; clay figurines (dogū) and stone circles were used in rites of birth, healing and the dead.", "es": "Espíritus de animales y lugares; figurillas de barro (dogū) y círculos de piedra se usaban en ritos de nacimiento, curación y muerte." },
+        "women": { "en": "Women probably gathered nuts and plants, made the corded pottery and raised children; many figurines show pregnant women.", "es": "Las mujeres probablemente recogían nueces y plantas, hacían la cerámica de cuerdas y criaban a los hijos; muchas figurillas muestran mujeres embarazadas." },
+        "daily": { "en": "Families lived in round pit houses in villages, some of hundreds of people like Sannai-Maruyama; they stored nuts, tended chestnut groves, fished and hunted with bow and dog.", "es": "Las familias vivían en casas redondas semienterradas en aldeas, algunas de cientos de personas como Sannai-Maruyama; guardaban nueces, cuidaban castaños, pescaban y cazaban con arco y perro." },
+        "life": 31, "adult": 45, "child": 40, "gdp": 550, "literacy": 0, "height": 158, "unfree": 0, "war": 0
+      },
+      "eras": [
+        {
+          "from": -10000,
+          "gov": "band",
+          "govText": { "en": "Small bands of hunters, fishers and gatherers moved with the seasons; they were among the first people anywhere to make pottery.", "es": "Pequeñas bandas de cazadores, pescadores y recolectores se movían con las estaciones; fueron de los primeros pueblos del mundo en hacer cerámica." },
+          "food": "foraging",
+          "foodText": { "en": "Chestnuts, walnuts and acorns, deer and wild boar, salmon, sea fish and shellfish, wild yams and greens, all boiled in clay pots.", "es": "Castañas, nueces y bellotas, ciervos y jabalíes, salmón, peces de mar y mariscos, ñames y hierbas silvestres, todo hervido en ollas de barro." },
+          "family": "other",
+          "langs": [{ "en": "Jōmon languages, now lost", "es": "lenguas jōmon, hoy perdidas" }],
+          "beliefs": { "en": "Spirits of animals and places; clay figurines (dogū) and stone circles were used in rites of birth, healing and the dead.", "es": "Espíritus de animales y lugares; figurillas de barro (dogū) y círculos de piedra se usaban en ritos de nacimiento, curación y muerte." },
+          "women": { "en": "Women probably gathered nuts and plants, made the corded pottery and raised children; many figurines show pregnant women.", "es": "Las mujeres probablemente recogían nueces y plantas, hacían la cerámica de cuerdas y criaban a los hijos; muchas figurillas muestran mujeres embarazadas." },
+          "daily": { "en": "As the Ice Age ended, bands followed deer, boar and salmon runs, camped in caves and pit houses, and cooked nuts and shellfish in pointed clay pots.", "es": "Al terminar la Edad de Hielo, las bandas seguían ciervos, jabalíes y salmones, acampaban en cuevas y casas semienterradas y cocían nueces y mariscos en ollas de barro puntiagudas." },
+          "life": 30, "adult": 45, "child": 40, "gdp": 550, "literacy": 0, "height": 158, "unfree": 0, "war": 0, "pop": 20000
+        },
+        {
+          "from": -5000,
+          "gov": "band",
+          "govText": { "en": "Villages of related families with no rulers; elders and skilled hunters led, and many families came together for feasts and rites.", "es": "Aldeas de familias emparentadas sin gobernantes; mandaban los ancianos y los mejores cazadores, y muchas familias se reunían para fiestas y ritos." },
+          "food": "foraging",
+          "foodText": { "en": "Chestnuts, walnuts and acorns, deer and wild boar, salmon, sea fish and shellfish, wild yams and greens, all boiled in clay pots.", "es": "Castañas, nueces y bellotas, ciervos y jabalíes, salmón, peces de mar y mariscos, ñames y hierbas silvestres, todo hervido en ollas de barro." },
+          "family": "other",
+          "langs": [{ "en": "Jōmon languages, now lost", "es": "lenguas jōmon, hoy perdidas" }],
+          "beliefs": { "en": "Spirits of animals and places; clay figurines (dogū) and stone circles were used in rites of birth, healing and the dead.", "es": "Espíritus de animales y lugares; figurillas de barro (dogū) y círculos de piedra se usaban en ritos de nacimiento, curación y muerte." },
+          "women": { "en": "Women probably gathered nuts and plants, made the corded pottery and raised children; many figurines show pregnant women.", "es": "Las mujeres probablemente recogían nueces y plantas, hacían la cerámica de cuerdas y criaban a los hijos; muchas figurillas muestran mujeres embarazadas." },
+          "daily": { "en": "Families lived in round pit houses in villages, some of hundreds of people like Sannai-Maruyama; they stored nuts, tended chestnut groves, fished and hunted with bow and dog.", "es": "Las familias vivían en casas redondas semienterradas en aldeas, algunas de cientos de personas como Sannai-Maruyama; guardaban nueces, cuidaban castaños, pescaban y cazaban con arco y perro." },
+          "life": 31, "adult": 45, "child": 40, "gdp": 550, "literacy": 0, "height": 158, "unfree": 0, "war": 0, "pop": 100000
+        },
+        {
+          "from": -3000,
+          "gov": "band",
+          "govText": { "en": "Villages of related families with no rulers; elders and skilled hunters led, and many families came together for feasts and rites.", "es": "Aldeas de familias emparentadas sin gobernantes; mandaban los ancianos y los mejores cazadores, y muchas familias se reunían para fiestas y ritos." },
+          "food": "foraging",
+          "foodText": { "en": "Chestnuts, walnuts and acorns, deer and wild boar, salmon, sea fish and shellfish, wild yams and greens, all boiled in clay pots.", "es": "Castañas, nueces y bellotas, ciervos y jabalíes, salmón, peces de mar y mariscos, ñames y hierbas silvestres, todo hervido en ollas de barro." },
+          "family": "other",
+          "langs": [{ "en": "Jōmon languages, now lost", "es": "lenguas jōmon, hoy perdidas" }],
+          "beliefs": { "en": "Spirits of animals and places; clay figurines (dogū) and stone circles were used in rites of birth, healing and the dead.", "es": "Espíritus de animales y lugares; figurillas de barro (dogū) y círculos de piedra se usaban en ritos de nacimiento, curación y muerte." },
+          "women": { "en": "Women probably gathered nuts and plants, made the corded pottery and raised children; many figurines show pregnant women.", "es": "Las mujeres probablemente recogían nueces y plantas, hacían la cerámica de cuerdas y criaban a los hijos; muchas figurillas muestran mujeres embarazadas." },
+          "daily": { "en": "Families lived in round pit houses in villages, some of hundreds of people like Sannai-Maruyama; they stored nuts, tended chestnut groves, fished and hunted with bow and dog.", "es": "Las familias vivían en casas redondas semienterradas en aldeas, algunas de cientos de personas como Sannai-Maruyama; guardaban nueces, cuidaban castaños, pescaban y cazaban con arco y perro." },
+          "life": 31, "adult": 45, "child": 40, "gdp": 550, "literacy": 0, "height": 158, "unfree": 0, "war": 0, "pop": 260000
+        },
+        {
+          "from": -2000,
+          "gov": "band",
+          "govText": { "en": "Villages of related families with no rulers; elders and skilled hunters led, and many families came together for feasts and rites.", "es": "Aldeas de familias emparentadas sin gobernantes; mandaban los ancianos y los mejores cazadores, y muchas familias se reunían para fiestas y ritos." },
+          "food": "foraging",
+          "foodText": { "en": "Chestnuts, walnuts and acorns, deer and wild boar, salmon, sea fish and shellfish, wild yams and greens, all boiled in clay pots.", "es": "Castañas, nueces y bellotas, ciervos y jabalíes, salmón, peces de mar y mariscos, ñames y hierbas silvestres, todo hervido en ollas de barro." },
+          "family": "other",
+          "langs": [{ "en": "Jōmon languages, now lost", "es": "lenguas jōmon, hoy perdidas" }],
+          "beliefs": { "en": "Spirits of animals and places; clay figurines (dogū) and stone circles were used in rites of birth, healing and the dead.", "es": "Espíritus de animales y lugares; figurillas de barro (dogū) y círculos de piedra se usaban en ritos de nacimiento, curación y muerte." },
+          "women": { "en": "Women probably gathered nuts and plants, made the corded pottery and raised children; many figurines show pregnant women.", "es": "Las mujeres probablemente recogían nueces y plantas, hacían la cerámica de cuerdas y criaban a los hijos; muchas figurillas muestran mujeres embarazadas." },
+          "daily": { "en": "A colder climate shrank the nut harvests and the big villages broke up; people moved to the coasts and rivers, fished more and built stone circles for their dead.", "es": "Un clima más frío redujo las cosechas de nueces y las grandes aldeas se deshicieron; la gente se fue a las costas y los ríos, pescaba más y levantaba círculos de piedra para sus muertos." },
+          "life": 31, "adult": 45, "child": 40, "gdp": 550, "literacy": 0, "height": 158, "unfree": 0, "war": 0, "pop": 160000
+        },
+        {
+          "from": -1000,
+          "gov": "band",
+          "govText": { "en": "Villages of related families with no rulers; elders and skilled hunters led, and many families came together for feasts and rites.", "es": "Aldeas de familias emparentadas sin gobernantes; mandaban los ancianos y los mejores cazadores, y muchas familias se reunían para fiestas y ritos." },
+          "food": "foraging",
+          "foodText": { "en": "Chestnuts, walnuts and acorns, deer and wild boar, salmon, sea fish and shellfish, wild yams and greens, all boiled in clay pots.", "es": "Castañas, nueces y bellotas, ciervos y jabalíes, salmón, peces de mar y mariscos, ñames y hierbas silvestres, todo hervido en ollas de barro." },
+          "family": "other",
+          "langs": [{ "en": "Jōmon languages, now lost", "es": "lenguas jōmon, hoy perdidas" }],
+          "beliefs": { "en": "Spirits of animals and places; clay figurines (dogū) and stone circles were used in rites of birth, healing and the dead.", "es": "Espíritus de animales y lugares; figurillas de barro (dogū) y círculos de piedra se usaban en ritos de nacimiento, curación y muerte." },
+          "women": { "en": "Women probably gathered nuts and plants, made the corded pottery and raised children; many figurines show pregnant women.", "es": "Las mujeres probablemente recogían nueces y plantas, hacían la cerámica de cuerdas y criaban a los hijos; muchas figurillas muestran mujeres embarazadas." },
+          "daily": { "en": "People fished, hunted and gathered in smaller villages; in Kyushu the first rice paddies, brought from Korea, appeared among them.", "es": "La gente pescaba, cazaba y recolectaba en aldeas más pequeñas; en Kyushu aparecieron entre ellos los primeros arrozales, traídos de Corea." },
+          "life": 31, "adult": 45, "child": 40, "gdp": 550, "literacy": 0, "height": 158, "unfree": 0, "war": 0, "pop": 80000
+        }
+      ],
+      "sources": [
+        "Habu, Ancient Jomon of Japan (2004)",
+        "Imamura, Prehistoric Japan: New Perspectives on Insular East Asia (1996)",
+        "Koyama, \"Jomon Subsistence and Population\", Senri Ethnological Studies (1978)"
+      ]
+    },
+    {
+      "id": "ainu",
+      "name": { "en": "The Ainu and their ancestors", "es": "Los ainu y sus antepasados" },
+      "names": ["Okhotsk culture", "Ainu", "Ainus", "Kuril Islands"],
+      "from": -10000, "to": 1868,
+      "base": {
+        "gov": "chiefdom",
+        "govText": { "en": "Each river valley had its villages (kotan) under headmen; the strongest chiefs led alliances and traded with the Japanese and the Chinese.", "es": "Cada valle tenía sus aldeas (kotan) con sus jefes; los jefes más fuertes dirigían alianzas y comerciaban con japoneses y chinos." },
+        "food": "fish",
+        "foodText": { "en": "Salmon and trout dried for the winter, deer and bear, wild plants and lily bulbs, millet from small gardens, and rice and sake bought from the Japanese.", "es": "Salmón y trucha secos para el invierno, ciervo y oso, plantas silvestres y bulbos de lirio, mijo de pequeños huertos, y arroz y sake comprados a los japoneses." },
+        "family": "isolate",
+        "langs": [{ "en": "Ainu", "es": "ainu" }],
+        "beliefs": { "en": "Everything had a spirit (kamuy); a bear raised from a cub was sent back to the gods in the iomante festival.", "es": "Todo tenía un espíritu (kamuy); un oso criado desde cachorro era devuelto a los dioses en la fiesta del iomante." },
+        "women": { "en": "Women gathered plants, wove cloth from elm bark and had their lips tattooed when grown; men led the prayers and ceremonies.", "es": "Las mujeres recolectaban plantas, tejían tela de corteza de olmo y se tatuaban los labios al hacerse adultas; los hombres dirigían las oraciones y ceremonias." },
+        "daily": { "en": "Families lived in thatched houses by the rivers, catching salmon in autumn and hunting deer and bear in winter; they traded furs, hawk feathers and dried fish for iron pots, rice and lacquerware.", "es": "Las familias vivían en casas de paja junto a los ríos, pescaban salmón en otoño y cazaban ciervos y osos en invierno; cambiaban pieles, plumas de halcón y pescado seco por ollas de hierro, arroz y lacas." },
+        "life": 30, "adult": 50, "child": 40, "gdp": 650, "literacy": 0, "height": 158, "unfree": 0, "war": 1, "pop": 40000
+      },
+      "eras": [
+        {
+          "from": -10000,
+          "gov": "band",
+          "govText": { "en": "Small bands of hunters, fishers and gatherers moved with the seasons; they were among the first people anywhere to make pottery.", "es": "Pequeñas bandas de cazadores, pescadores y recolectores se movían con las estaciones; fueron de los primeros pueblos del mundo en hacer cerámica." },
+          "food": "foraging",
+          "foodText": { "en": "Chestnuts, walnuts and acorns, deer and wild boar, salmon, sea fish and shellfish, wild yams and greens, all boiled in clay pots.", "es": "Castañas, nueces y bellotas, ciervos y jabalíes, salmón, peces de mar y mariscos, ñames y hierbas silvestres, todo hervido en ollas de barro." },
+          "family": "other",
+          "langs": [{ "en": "Jōmon languages, now lost", "es": "lenguas jōmon, hoy perdidas" }],
+          "beliefs": { "en": "Spirits of animals and places; clay figurines (dogū) and stone circles were used in rites of birth, healing and the dead.", "es": "Espíritus de animales y lugares; figurillas de barro (dogū) y círculos de piedra se usaban en ritos de nacimiento, curación y muerte." },
+          "women": { "en": "Women probably gathered nuts and plants, made the corded pottery and raised children; many figurines show pregnant women.", "es": "Las mujeres probablemente recogían nueces y plantas, hacían la cerámica de cuerdas y criaban a los hijos; muchas figurillas muestran mujeres embarazadas." },
+          "daily": { "en": "Bands in northern Honshu and Hokkaido hunted deer and bear, fished the salmon rivers and gathered nuts, cooking in some of the oldest clay pots in the world.", "es": "Bandas del norte de Honshu y de Hokkaido cazaban ciervos y osos, pescaban en ríos de salmones y recogían nueces, cocinando en algunas de las ollas de barro más antiguas del mundo." },
+          "life": 30, "adult": 45, "child": 40, "gdp": 550, "literacy": 0, "height": 158, "unfree": 0, "war": 0, "pop": 10000
+        },
+        {
+          "from": -5000,
+          "gov": "band",
+          "govText": { "en": "Villages of related families with no rulers; elders and skilled hunters led, and many families came together for feasts and rites.", "es": "Aldeas de familias emparentadas sin gobernantes; mandaban los ancianos y los mejores cazadores, y muchas familias se reunían para fiestas y ritos." },
+          "food": "foraging",
+          "foodText": { "en": "Chestnuts, walnuts and acorns, deer and wild boar, salmon, sea fish and shellfish, wild yams and greens, all boiled in clay pots.", "es": "Castañas, nueces y bellotas, ciervos y jabalíes, salmón, peces de mar y mariscos, ñames y hierbas silvestres, todo hervido en ollas de barro." },
+          "family": "other",
+          "langs": [{ "en": "Jōmon languages, now lost", "es": "lenguas jōmon, hoy perdidas" }],
+          "beliefs": { "en": "Spirits of animals and places; clay figurines (dogū) and stone circles were used in rites of birth, healing and the dead.", "es": "Espíritus de animales y lugares; figurillas de barro (dogū) y círculos de piedra se usaban en ritos de nacimiento, curación y muerte." },
+          "women": { "en": "Women probably gathered nuts and plants, made the corded pottery and raised children; many figurines show pregnant women.", "es": "Las mujeres probablemente recogían nueces y plantas, hacían la cerámica de cuerdas y criaban a los hijos; muchas figurillas muestran mujeres embarazadas." },
+          "daily": { "en": "Villages of pit houses in northern Honshu and Hokkaido lived on chestnuts, walnuts, salmon and sea mammals; Sannai-Maruyama held hundreds of people for 1,500 years.", "es": "Aldeas de casas semienterradas del norte de Honshu y de Hokkaido vivían de castañas, nueces, salmón y mamíferos marinos; Sannai-Maruyama tuvo cientos de habitantes durante 1.500 años." },
+          "life": 31, "adult": 45, "child": 40, "gdp": 550, "literacy": 0, "height": 158, "unfree": 0, "war": 0, "pop": 60000
+        },
+        {
+          "from": -300,
+          "gov": "band",
+          "govText": { "en": "Hunters and fishers kept their old ways in Hokkaido after rice farming reached the south; families of a river valley were led by elders.", "es": "Cazadores y pescadores mantuvieron su antigua vida en Hokkaido cuando el arroz llegó al sur; las familias de cada valle tenían a sus ancianos como guías." },
+          "food": "fish",
+          "foodText": { "en": "Chestnuts, walnuts and acorns, deer and wild boar, salmon, sea fish and shellfish, wild yams and greens, all boiled in clay pots.", "es": "Castañas, nueces y bellotas, ciervos y jabalíes, salmón, peces de mar y mariscos, ñames y hierbas silvestres, todo hervido en ollas de barro." },
+          "family": "other",
+          "langs": [{ "en": "early Ainu", "es": "ainu antiguo" }],
+          "beliefs": { "en": "Spirits of animals and places; clay figurines (dogū) and stone circles were used in rites of birth, healing and the dead.", "es": "Espíritus de animales y lugares; figurillas de barro (dogū) y círculos de piedra se usaban en ritos de nacimiento, curación y muerte." },
+          "women": { "en": "Women probably gathered nuts and plants, made the corded pottery and raised children; many figurines show pregnant women.", "es": "Las mujeres probablemente recogían nueces y plantas, hacían la cerámica de cuerdas y criaban a los hijos; muchas figurillas muestran mujeres embarazadas." },
+          "daily": { "en": "Families fished salmon and hunted seals and deer, and traded furs and skins south for iron tools and rice from the farmers of Honshu.", "es": "Las familias pescaban salmón y cazaban focas y ciervos, y cambiaban pieles hacia el sur por herramientas de hierro y arroz de los campesinos de Honshu." },
+          "life": 31, "adult": 45, "child": 40, "gdp": 550, "literacy": 0, "height": 158, "unfree": 0, "war": 0, "pop": 20000
+        },
+        {
+          "from": 700,
+          "govText": { "en": "Satsumon villages in Hokkaido were led by headmen; seal-hunting Okhotsk people from the north held the coasts of the Sea of Okhotsk.", "es": "Las aldeas satsumon de Hokkaido tenían sus jefes; el pueblo okhotsk, cazador de focas venido del norte, ocupaba las costas del mar de Ojotsk." },
+          "langs": [{ "en": "early Ainu", "es": "ainu antiguo" }, { "en": "Nivkh", "es": "nivejí" }],
+          "beliefs": { "en": "Spirits of animals, rivers and mountains; the Okhotsk people kept bear skulls in their houses, an early form of the bear rites.", "es": "Espíritus de animales, ríos y montañas; el pueblo okhotsk guardaba cráneos de oso en sus casas, una forma temprana de los ritos del oso." },
+          "daily": { "en": "Villagers fished salmon, grew millet and barley in small fields, and used iron knives and pots from Honshu; they lived in square pit houses with clay ovens.", "es": "Los aldeanos pescaban salmón, cultivaban mijo y cebada en campos pequeños y usaban cuchillos y ollas de hierro de Honshu; vivían en casas cuadradas semienterradas con hornos de barro." },
+          "pop": 30000
+        },
+        { "from": 1200 },
+        {
+          "from": 1604,
+          "govText": { "en": "The Matsumae lords, given the Ainu trade by the shogun in 1604, set the prices; Shakushain's revolt against them in 1669 was crushed.", "es": "Los señores de Matsumae, a quienes el sogún dio en 1604 el comercio con los ainu, ponían los precios; la revuelta de Shakushain contra ellos en 1669 fue aplastada." },
+          "war": 2
+        },
+        {
+          "from": 1720,
+          "govText": { "en": "Ainu chiefs kept their villages, but Japanese merchants leasing trading posts from the Matsumae lords controlled the coasts.", "es": "Los jefes ainu conservaban sus aldeas, pero los comerciantes japoneses que arrendaban puestos de los señores de Matsumae controlaban las costas." },
+          "daily": { "en": "Many Ainu were made to work for Japanese merchants in herring and salmon fisheries for little pay; smallpox and measles cut their numbers.", "es": "Muchos ainu eran obligados a trabajar para comerciantes japoneses en pesquerías de arenque y salmón por poca paga; la viruela y el sarampión redujeron su número." },
+          "unfree": 20, "war": 1, "pop": 30000
+        },
+        {
+          "from": 1799,
+          "gov": "colony",
+          "govText": { "en": "The shogun took direct rule of eastern Ezo and the southern Kurils in 1799 to keep out Russian traders, who held the northern Kuril Islands.", "es": "El sogún tomó el gobierno directo del este de Ezo y de las Kuriles del sur en 1799 para frenar a los comerciantes rusos, que tenían las Kuriles del norte." },
+          "daily": { "en": "Many Ainu were made to work for Japanese merchants in herring and salmon fisheries for little pay; officials pressed them to take Japanese names and dress.", "es": "Muchos ainu eran obligados a trabajar para comerciantes japoneses en pesquerías de arenque y salmón por poca paga; los funcionarios los presionaban para usar nombres y ropa japoneses." },
+          "unfree": 20, "war": 1, "pop": 25000
+        }
+      ],
+      "sources": [
+        "Walker, The Conquest of Ainu Lands: Ecology and Culture in Japanese Expansion, 1590–1800 (2001)",
+        "Hudson, Ruins of Identity: Ethnogenesis in the Japanese Islands (1999)",
+        "Fitzhugh and Dubreuil, eds., Ainu: Spirit of a Northern People (1999)"
+      ]
+    },
+    {
+      "id": "japan",
+      "name": { "en": "Japan", "es": "Japón" },
+      "names": [
+        "Yayoi", "Yamato", "Japan", "Imperial Japan (Fujiwara)", "Shogun Japan (Kamakura)", "Japan (Warring States)",
+        "Tokugawa shogunate", "Imperial Japan"
+      ],
+      "from": -400, "to": 2026,
+      "base": {
+        "gov": "feudal",
+        "govText": { "en": "The Tokugawa shoguns ruled from Edo over some 260 lords (daimyo), who had to spend every other year at court; the emperor in Kyoto was a figurehead.", "es": "Los sogunes Tokugawa gobernaban desde Edo sobre unos 260 señores (daimio), que debían pasar un año de cada dos en la corte; el emperador de Kioto era una figura decorativa." },
+        "food": "rice",
+        "foodText": { "en": "Rice for those who could afford it, otherwise barley, millet and sweet potatoes; miso soup, pickles, tofu, fish and seaweed; little meat.", "es": "Arroz para quien podía pagarlo, si no cebada, mijo y camotes; sopa de miso, encurtidos, tofu, pescado y algas; poca carne." },
+        "family": "japonic",
+        "langs": [{ "en": "Japanese", "es": "japonés" }],
+        "beliefs": { "en": "Every family registered at a Buddhist temple; shrines honoured the kami, Confucians taught loyalty; Christianity was banned.", "es": "Cada familia se inscribía en un templo budista; los santuarios honraban a los kami, Confucio enseñaba lealtad; el cristianismo estaba prohibido." },
+        "women": { "en": "A wife moved into her husband's household and owed it obedience; peasant women worked the fields and wove cloth; husbands could divorce easily, wives hardly.", "es": "La esposa entraba en la casa del marido y le debía obediencia; las campesinas trabajaban el campo y tejían; los maridos se divorciaban fácilmente, las esposas apenas." },
+        "daily": { "en": "Peasants, eight in ten, grew rice in villages that paid tax in rice to their lord; Edo, Osaka and Kyoto grew into great cities of merchants, craftsmen and theatres; samurai became salaried officials.", "es": "Los campesinos, ocho de cada diez, cultivaban arroz en aldeas que pagaban impuesto en arroz a su señor; Edo, Osaka y Kioto fueron grandes ciudades de comerciantes, artesanos y teatros; los samuráis se volvieron funcionarios a sueldo." },
+        "life": 32, "adult": 55, "child": 30, "gdp": 1100, "literacy": 15, "height": 156, "unfree": 2, "war": 0, "pop": 30000000
+      },
+      "eras": [
+        {
+          "from": -400,
+          "gov": "chiefdom",
+          "govText": { "en": "Chiefs ruled from moated villages and fought each other; Chinese records tell of a hundred small countries of Wa and of the queen Himiko.", "es": "Jefes gobernaban desde aldeas con fosos y luchaban entre sí; las crónicas chinas hablan de cien pequeños países de Wa y de la reina Himiko." },
+          "foodText": { "en": "Rice from flooded fields, with millet, barley, beans, acorns, fish and shellfish; boar and deer from the hunt.", "es": "Arroz de campos inundados, con mijo, cebada, frijoles, bellotas, pescado y mariscos; jabalí y ciervo de la caza." },
+          "langs": [{ "en": "early Japanese", "es": "japonés antiguo" }, { "en": "Jōmon languages", "es": "lenguas jōmon" }],
+          "beliefs": { "en": "Spirits of nature and of ancestors; diviners read cracks in burnt bones, and bronze bells and mirrors were used in rites.", "es": "Espíritus de la naturaleza y de los antepasados; los adivinos leían grietas en huesos quemados, y en los ritos se usaban campanas y espejos de bronce." },
+          "women": { "en": "Women farmed, wove and made pottery; some ruled as chiefs or shamans, like the queen Himiko of Yamatai.", "es": "Las mujeres cultivaban, tejían y hacían cerámica; algunas gobernaban como jefas o chamanas, como la reina Himiko de Yamatai." },
+          "daily": { "en": "Newcomers from Korea brought rice paddies, iron and weaving; villagers dug canals, stored grain in raised granaries and ringed their homes with ditches against raids.", "es": "Recién llegados de Corea trajeron los arrozales, el hierro y el tejido; los aldeanos cavaban canales, guardaban grano en graneros elevados y rodeaban sus casas de fosos contra los asaltos." },
+          "life": 28, "adult": 50, "child": 45, "gdp": 650, "literacy": 0, "height": 162, "unfree": 5, "war": 2, "pop": 600000
+        },
+        {
+          "from": 250,
+          "gov": "kingdom",
+          "govText": { "en": "Great kings of Yamato, buried in huge keyhole-shaped mounds, led a league of powerful clans (uji) and sent envoys to China.", "es": "Los grandes reyes de Yamato, enterrados en enormes túmulos en forma de cerradura, encabezaban una liga de clanes poderosos (uji) y enviaban embajadas a China." },
+          "foodText": { "en": "Rice from flooded fields, with millet, barley, beans, acorns, fish and shellfish; boar and deer from the hunt.", "es": "Arroz de campos inundados, con mijo, cebada, frijoles, bellotas, pescado y mariscos; jabalí y ciervo de la caza." },
+          "langs": [{ "en": "Japanese", "es": "japonés" }],
+          "beliefs": { "en": "Clans honoured their own kami and ancestors; Buddhism came from Korea in the 6th century and was taken up by the court.", "es": "Los clanes honraban a sus propios kami y antepasados; el budismo llegó de Corea en el siglo VI y la corte lo adoptó." },
+          "women": { "en": "Women of rank could head clans and even the realm: Suiko became empress in 592; most women farmed, wove and raised children.", "es": "Las mujeres de rango podían encabezar clanes e incluso el reino: Suiko fue emperatriz en 592; casi todas cultivaban, tejían y criaban a los hijos." },
+          "daily": { "en": "Farmers grew rice and owed labour to clan chiefs or to work groups (be) that made pottery, cloth or weapons; immigrants from Korea brought iron, horses and writing.", "es": "Los campesinos cultivaban arroz y debían trabajo a los jefes de clan o a grupos de oficio (be) que hacían cerámica, telas o armas; inmigrantes de Corea trajeron hierro, caballos y escritura." },
+          "life": 28, "adult": 50, "child": 45, "gdp": 650, "literacy": 1, "height": 162, "unfree": 10, "war": 2, "pop": 3000000
+        },
+        {
+          "from": 645,
+          "gov": "empire",
+          "govText": { "en": "After the reforms of 645 the emperors copied Tang China: law codes, ministries, provinces, a census and the planned capital of Nara.", "es": "Tras las reformas de 645 los emperadores copiaron la China Tang: códigos de leyes, ministerios, provincias, un censo y la capital planificada de Nara." },
+          "foodText": { "en": "Rice from flooded fields, with millet, barley, beans, acorns, fish and shellfish; boar and deer from the hunt.", "es": "Arroz de campos inundados, con mijo, cebada, frijoles, bellotas, pescado y mariscos; jabalí y ciervo de la caza." },
+          "langs": [{ "en": "Japanese", "es": "japonés" }],
+          "beliefs": { "en": "Buddhism became the faith of the state, with great temples like the Tōdaiji; the emperor led the rites to the kami.", "es": "El budismo se volvió religión del Estado, con grandes templos como el Tōdaiji; el emperador dirigía los ritos a los kami." },
+          "women": { "en": "Women could own and inherit land, and several empresses reigned in the 7th and 8th centuries; peasant women wove the cloth paid in taxes.", "es": "Las mujeres podían poseer y heredar tierras, y varias emperatrices reinaron en los siglos VII y VIII; las campesinas tejían la tela que se pagaba en impuestos." },
+          "daily": { "en": "Peasants got rice fields by lot from the state and paid taxes in rice, cloth and labour, and many fled their plots; smallpox in 735–737 killed perhaps a quarter of the people.", "es": "Los campesinos recibían arrozales por sorteo del Estado y pagaban impuestos en arroz, tela y trabajo, y muchos huían; la viruela de 735–737 mató quizá a una cuarta parte de la gente." },
+          "life": 27, "adult": 50, "child": 45, "gdp": 600, "literacy": 2, "height": 160, "unfree": 5, "war": 1, "pop": 5800000
+        },
+        {
+          "from": 794,
+          "gov": "empire",
+          "govText": { "en": "Emperors reigned in Heian, today's Kyoto, but Fujiwara regents ruled for them; private estates (shōen) slowly took land and taxes from the state.", "es": "Los emperadores reinaban en Heian, hoy Kioto, pero los regentes Fujiwara gobernaban por ellos; las fincas privadas (shōen) quitaban poco a poco tierras e impuestos al Estado." },
+          "foodText": { "en": "Rice from flooded fields, with millet, barley, beans, acorns, fish and shellfish; boar and deer from the hunt.", "es": "Arroz de campos inundados, con mijo, cebada, frijoles, bellotas, pescado y mariscos; jabalí y ciervo de la caza." },
+          "langs": [{ "en": "Japanese", "es": "japonés" }],
+          "beliefs": { "en": "Tendai and Shingon Buddhism, then devotion to Amida's Pure Land, mixed with kami worship and fear of angry spirits.", "es": "El budismo Tendai y Shingon, y luego la devoción a la Tierra Pura de Amida, mezclados con el culto a los kami y el miedo a los espíritus airados." },
+          "women": { "en": "Noblewomen owned property, often lived in their own homes visited by their husbands, and wrote great books like The Tale of Genji.", "es": "Las nobles tenían bienes, a menudo vivían en su propia casa, donde las visitaba el marido, y escribieron grandes libros como La historia de Genji." },
+          "daily": { "en": "Most people farmed estate lands with iron hoes and paid rent in rice; the court in Kyoto, a few thousand nobles, lived a world of poetry, silk and ceremony far from them.", "es": "Casi todos cultivaban tierras de las fincas con azadas de hierro y pagaban renta en arroz; la corte de Kioto, unos miles de nobles, vivía en un mundo de poesía, seda y ceremonia lejos de ellos." },
+          "life": 30, "adult": 50, "child": 45, "gdp": 750, "literacy": 3, "height": 158, "unfree": 5, "war": 1, "pop": 5500000
+        },
+        {
+          "from": 900,
+          "gov": "empire",
+          "govText": { "en": "Emperors reigned in Heian, today's Kyoto, but Fujiwara regents ruled for them; private estates (shōen) slowly took land and taxes from the state.", "es": "Los emperadores reinaban en Heian, hoy Kioto, pero los regentes Fujiwara gobernaban por ellos; las fincas privadas (shōen) quitaban poco a poco tierras e impuestos al Estado." },
+          "foodText": { "en": "Rice from flooded fields, with millet, barley, beans, acorns, fish and shellfish; boar and deer from the hunt.", "es": "Arroz de campos inundados, con mijo, cebada, frijoles, bellotas, pescado y mariscos; jabalí y ciervo de la caza." },
+          "langs": [{ "en": "Japanese", "es": "japonés" }],
+          "beliefs": { "en": "Tendai and Shingon Buddhism, then devotion to Amida's Pure Land, mixed with kami worship and fear of angry spirits.", "es": "El budismo Tendai y Shingon, y luego la devoción a la Tierra Pura de Amida, mezclados con el culto a los kami y el miedo a los espíritus airados." },
+          "women": { "en": "Noblewomen owned property, often lived in their own homes visited by their husbands, and wrote great books like The Tale of Genji.", "es": "Las nobles tenían bienes, a menudo vivían en su propia casa, donde las visitaba el marido, y escribieron grandes libros como La historia de Genji." },
+          "daily": { "en": "Most people farmed estate lands with iron hoes and paid rent in rice; the court in Kyoto, a few thousand nobles, lived a world of poetry, silk and ceremony far from them.", "es": "Casi todos cultivaban tierras de las fincas con azadas de hierro y pagaban renta en arroz; la corte de Kioto, unos miles de nobles, vivía en un mundo de poesía, seda y ceremonia lejos de ellos." },
+          "life": 30, "adult": 50, "child": 45, "gdp": 1000, "literacy": 3, "height": 158, "unfree": 5, "war": 1, "pop": 6000000
+        },
+        {
+          "from": 1150,
+          "gov": "empire",
+          "govText": { "en": "Emperors reigned in Heian, today's Kyoto, but Fujiwara regents ruled for them; private estates (shōen) slowly took land and taxes from the state.", "es": "Los emperadores reinaban en Heian, hoy Kioto, pero los regentes Fujiwara gobernaban por ellos; las fincas privadas (shōen) quitaban poco a poco tierras e impuestos al Estado." },
+          "foodText": { "en": "Rice from flooded fields, with millet, barley, beans, acorns, fish and shellfish; boar and deer from the hunt.", "es": "Arroz de campos inundados, con mijo, cebada, frijoles, bellotas, pescado y mariscos; jabalí y ciervo de la caza." },
+          "langs": [{ "en": "Japanese", "es": "japonés" }],
+          "beliefs": { "en": "Tendai and Shingon Buddhism, then devotion to Amida's Pure Land, mixed with kami worship and fear of angry spirits.", "es": "El budismo Tendai y Shingon, y luego la devoción a la Tierra Pura de Amida, mezclados con el culto a los kami y el miedo a los espíritus airados." },
+          "women": { "en": "Noblewomen owned property, often lived in their own homes visited by their husbands, and wrote great books like The Tale of Genji.", "es": "Las nobles tenían bienes, a menudo vivían en su propia casa, donde las visitaba el marido, y escribieron grandes libros como La historia de Genji." },
+          "daily": { "en": "Most people farmed estate lands with iron hoes and paid rent in rice; the court in Kyoto, a few thousand nobles, lived a world of poetry, silk and ceremony far from them.", "es": "Casi todos cultivaban tierras de las fincas con azadas de hierro y pagaban renta en arroz; la corte de Kioto, unos miles de nobles, vivía en un mundo de poesía, seda y ceremonia lejos de ellos." },
+          "life": 30, "adult": 50, "child": 45, "gdp": 930, "literacy": 3, "height": 158, "unfree": 5, "war": 2, "pop": 6000000
+        },
+        {
+          "from": 1185,
+          "gov": "feudal",
+          "govText": { "en": "Warriors took power: the shogun at Kamakura named stewards and constables over the estates, and the court in Kyoto kept only its titles.", "es": "Los guerreros tomaron el poder: el sogún de Kamakura nombraba administradores y condestables sobre las fincas, y la corte de Kioto solo conservó sus títulos." },
+          "foodText": { "en": "Rice from flooded fields, with millet, barley, beans, acorns, fish and shellfish; boar and deer from the hunt.", "es": "Arroz de campos inundados, con mijo, cebada, frijoles, bellotas, pescado y mariscos; jabalí y ciervo de la caza." },
+          "langs": [{ "en": "Japanese", "es": "japonés" }],
+          "beliefs": { "en": "New Buddhist schools reached ordinary people: chanting to Amida, the Lotus Sutra of Nichiren, and the Zen of the warriors.", "es": "Nuevas escuelas budistas llegaron a la gente común: el canto a Amida, el Sutra del Loto de Nichiren y el zen de los guerreros." },
+          "women": { "en": "Women of warrior families could still inherit land and even serve as stewards, but daughters got smaller shares after 1300.", "es": "Las mujeres de familias guerreras aún podían heredar tierras e incluso ser administradoras, pero las hijas recibían menos después de 1300." },
+          "daily": { "en": "Farmers began growing rice and barley on the same field each year and used manure; markets met three times a month; warriors lived on their estates and trained in mounted archery.", "es": "Los campesinos empezaron a cultivar arroz y cebada en el mismo campo cada año y a usar estiércol; los mercados se hacían tres veces al mes; los guerreros vivían en sus fincas y practicaban tiro con arco a caballo." },
+          "life": 28, "adult": 50, "child": 45, "gdp": 840, "literacy": 5, "height": 157, "unfree": 5, "war": 1, "pop": 6000000
+        },
+        {
+          "from": 1336,
+          "gov": "feudal",
+          "govText": { "en": "The Ashikaga shoguns ruled from Kyoto with the help of great provincial lords; for 60 years two rival emperors fought each other.", "es": "Los sogunes Ashikaga gobernaban desde Kioto con la ayuda de grandes señores provinciales; durante 60 años dos emperadores rivales se enfrentaron." },
+          "foodText": { "en": "Rice from flooded fields, with millet, barley, beans, acorns, fish and shellfish; boar and deer from the hunt.", "es": "Arroz de campos inundados, con mijo, cebada, frijoles, bellotas, pescado y mariscos; jabalí y ciervo de la caza." },
+          "langs": [{ "en": "Japanese", "es": "japonés" }],
+          "beliefs": { "en": "New Buddhist schools reached ordinary people: chanting to Amida, the Lotus Sutra of Nichiren, and the Zen of the warriors.", "es": "Nuevas escuelas budistas llegaron a la gente común: el canto a Amida, el Sutra del Loto de Nichiren y el zen de los guerreros." },
+          "women": { "en": "Women of warrior families could still inherit land and even serve as stewards, but daughters got smaller shares after 1300.", "es": "Las mujeres de familias guerreras aún podían heredar tierras e incluso ser administradoras, pero las hijas recibían menos después de 1300." },
+          "daily": { "en": "Farmers began growing rice and barley on the same field each year and used manure; markets met three times a month; warriors lived on their estates and trained in mounted archery.", "es": "Los campesinos empezaron a cultivar arroz y cebada en el mismo campo cada año y a usar estiércol; los mercados se hacían tres veces al mes; los guerreros vivían en sus fincas y practicaban tiro con arco a caballo." },
+          "life": 28, "adult": 50, "child": 45, "gdp": 870, "literacy": 5, "height": 157, "unfree": 5, "war": 2, "pop": 8000000
+        },
+        {
+          "from": 1467,
+          "gov": "feudal",
+          "govText": { "en": "After the Ōnin War of 1467–77 the shoguns lost control; warlords (daimyo) fought for land, and some villages, temples and towns ruled themselves.", "es": "Tras la guerra de Ōnin de 1467–77 los sogunes perdieron el control; los señores de la guerra (daimio) luchaban por tierras, y algunas aldeas, templos y ciudades se gobernaban solos." },
+          "foodText": { "en": "Rice from flooded fields, with millet, barley, beans, acorns, fish and shellfish; boar and deer from the hunt.", "es": "Arroz de campos inundados, con mijo, cebada, frijoles, bellotas, pescado y mariscos; jabalí y ciervo de la caza." },
+          "langs": [{ "en": "Japanese", "es": "japonés" }],
+          "beliefs": { "en": "Zen, Pure Land and Lotus Buddhism and the kami; Jesuits, arriving in 1549, converted perhaps 300,000 Japanese.", "es": "Budismo zen, de la Tierra Pura y del Loto, y los kami; los jesuitas, llegados en 1549, convirtieron quizá a 300.000 japoneses." },
+          "women": { "en": "Women of warrior families could still inherit land and even serve as stewards, but daughters got smaller shares after 1300.", "es": "Las mujeres de familias guerreras aún podían heredar tierras e incluso ser administradoras, pero las hijas recibían menos después de 1300." },
+          "daily": { "en": "Villagers banded together to defend their fields; armies of foot soldiers with spears, and from 1543 guns, burned crops; Portuguese ships brought guns, silver and Christianity.", "es": "Los aldeanos se unían para defender sus campos; ejércitos de soldados de a pie con lanzas, y desde 1543 con fusiles, quemaban las cosechas; los barcos portugueses trajeron armas, plata y cristianismo." },
+          "life": 28, "adult": 50, "child": 45, "gdp": 870, "literacy": 5, "height": 157, "unfree": 5, "war": 3, "pop": 10000000
+        },
+        {
+          "from": 1590,
+          "gov": "feudal",
+          "govText": { "en": "Oda Nobunaga and then Toyotomi Hideyoshi united Japan by 1590, took the peasants' swords and invaded Korea in 1592 and 1597.", "es": "Oda Nobunaga y luego Toyotomi Hideyoshi unieron Japón hacia 1590, quitaron las espadas a los campesinos e invadieron Corea en 1592 y 1597." },
+          "foodText": { "en": "Rice from flooded fields, with millet, barley, beans, acorns, fish and shellfish; boar and deer from the hunt.", "es": "Arroz de campos inundados, con mijo, cebada, frijoles, bellotas, pescado y mariscos; jabalí y ciervo de la caza." },
+          "langs": [{ "en": "Japanese", "es": "japonés" }],
+          "beliefs": { "en": "Zen, Pure Land and Lotus Buddhism and the kami; Jesuits, arriving in 1549, converted perhaps 300,000 Japanese.", "es": "Budismo zen, de la Tierra Pura y del Loto, y los kami; los jesuitas, llegados en 1549, convirtieron quizá a 300.000 japoneses." },
+          "women": { "en": "Women of warrior families could still inherit land and even serve as stewards, but daughters got smaller shares after 1300.", "es": "Las mujeres de familias guerreras aún podían heredar tierras e incluso ser administradoras, pero las hijas recibían menos después de 1300." },
+          "daily": { "en": "Villagers banded together to defend their fields; armies of foot soldiers with spears, and from 1543 guns, burned crops; Portuguese ships brought guns, silver and Christianity.", "es": "Los aldeanos se unían para defender sus campos; ejércitos de soldados de a pie con lanzas, y desde 1543 con fusiles, quemaban las cosechas; los barcos portugueses trajeron armas, plata y cristianismo." },
+          "life": 28, "adult": 50, "child": 45, "gdp": 1100, "literacy": 5, "height": 157, "unfree": 5, "war": 2, "pop": 17000000
+        },
+        { "from": 1603, "gdp": 1100, "literacy": 10, "pop": 20000000 },
+        { "from": 1700, "gdp": 1100, "pop": 30000000 },
+        { "from": 1750, "gdp": 950, "literacy": 20, "pop": 31000000 },
+        { "from": 1800, "gdp": 1300, "literacy": 30, "pop": 31000000 },
+        {
+          "from": 1868,
+          "gov": "empire",
+          "govText": { "en": "After 1868 the Meiji emperor's ministers ended the domains and the samurai, built an army, a navy and a parliament (1890) elected by few, and took colonies.", "es": "Desde 1868 los ministros del emperador Meiji acabaron con los dominios y los samuráis, crearon ejército, armada y un parlamento (1890) elegido por pocos, y tomaron colonias." },
+          "foodText": { "en": "Rice, now for nearly everyone, with miso soup, pickles, fish and vegetables; beef, bread and milk spread slowly in the cities.", "es": "Arroz, ya para casi todos, con sopa de miso, encurtidos, pescado y verduras; la carne de res, el pan y la leche se extendían despacio en las ciudades." },
+          "beliefs": { "en": "Schools taught State Shinto and the sacred emperor; Buddhism stayed in homes and funerals; Christianity was legal again from 1873.", "es": "Las escuelas enseñaban el sintoísmo de Estado y al emperador sagrado; el budismo siguió en casas y funerales; el cristianismo fue legal desde 1873." },
+          "women": { "en": "The 1898 civil code made the husband head of house and wife; girls went to primary school, and young women worked long hours in the silk mills.", "es": "El código civil de 1898 hizo al marido jefe de la casa y de la esposa; las niñas fueron a la escuela primaria y las jóvenes trabajaban largas horas en las hilanderías de seda." },
+          "daily": { "en": "Most people still farmed rice and raised silkworms, paying heavy land taxes; railways, factories and schools spread fast, and young men were called up for the army.", "es": "Casi todos seguían cultivando arroz y criando gusanos de seda, con fuertes impuestos sobre la tierra; ferrocarriles, fábricas y escuelas se extendieron rápido, y los jóvenes iban al ejército." },
+          "life": 36, "adult": 58, "child": 25, "gdp": 1600, "literacy": 45, "height": 157, "unfree": 0, "war": 1, "pop": 40000000
+        },
+        {
+          "from": 1894,
+          "gov": "empire",
+          "govText": { "en": "After 1868 the Meiji emperor's ministers ended the domains and the samurai, built an army, a navy and a parliament (1890) elected by few, and took colonies.", "es": "Desde 1868 los ministros del emperador Meiji acabaron con los dominios y los samuráis, crearon ejército, armada y un parlamento (1890) elegido por pocos, y tomaron colonias." },
+          "foodText": { "en": "Rice, now for nearly everyone, with miso soup, pickles, fish and vegetables; beef, bread and milk spread slowly in the cities.", "es": "Arroz, ya para casi todos, con sopa de miso, encurtidos, pescado y verduras; la carne de res, el pan y la leche se extendían despacio en las ciudades." },
+          "beliefs": { "en": "Schools taught State Shinto and the sacred emperor; Buddhism stayed in homes and funerals; Christianity was legal again from 1873.", "es": "Las escuelas enseñaban el sintoísmo de Estado y al emperador sagrado; el budismo siguió en casas y funerales; el cristianismo fue legal desde 1873." },
+          "women": { "en": "The 1898 civil code made the husband head of house and wife; girls went to primary school, and young women worked long hours in the silk mills.", "es": "El código civil de 1898 hizo al marido jefe de la casa y de la esposa; las niñas fueron a la escuela primaria y las jóvenes trabajaban largas horas en las hilanderías de seda." },
+          "daily": { "en": "Most people still farmed rice and raised silkworms, paying heavy land taxes; railways, factories and schools spread fast, and young men were called up for the army.", "es": "Casi todos seguían cultivando arroz y criando gusanos de seda, con fuertes impuestos sobre la tierra; ferrocarriles, fábricas y escuelas se extendieron rápido, y los jóvenes iban al ejército." },
+          "life": 36, "adult": 58, "child": 25, "gdp": 1600, "literacy": 45, "height": 157, "unfree": 0, "war": 2, "pop": 42000000
+        },
+        {
+          "from": 1931,
+          "gov": "dictatorship",
+          "govText": { "en": "Army officers and their allies took over the government, conquered Manchuria, and from 1937 waged war on China and then on the United States.", "es": "Militares y sus aliados se adueñaron del gobierno, conquistaron Manchuria y desde 1937 hicieron la guerra a China y luego a Estados Unidos." },
+          "foodText": { "en": "Rice, now for nearly everyone, with miso soup, pickles, fish and vegetables; beef, bread and milk spread slowly in the cities.", "es": "Arroz, ya para casi todos, con sopa de miso, encurtidos, pescado y verduras; la carne de res, el pan y la leche se extendían despacio en las ciudades." },
+          "beliefs": { "en": "Schools taught State Shinto and the sacred emperor; Buddhism stayed in homes and funerals; Christianity was legal again from 1873.", "es": "Las escuelas enseñaban el sintoísmo de Estado y al emperador sagrado; el budismo siguió en casas y funerales; el cristianismo fue legal desde 1873." },
+          "women": { "en": "The 1898 civil code made the husband head of house and wife; girls went to primary school, and young women worked long hours in the silk mills.", "es": "El código civil de 1898 hizo al marido jefe de la casa y de la esposa; las niñas fueron a la escuela primaria y las jóvenes trabajaban largas horas en las hilanderías de seda." },
+          "daily": { "en": "Most people still farmed rice and raised silkworms, paying heavy land taxes; railways, factories and schools spread fast, and young men were called up for the army.", "es": "Casi todos seguían cultivando arroz y criando gusanos de seda, con fuertes impuestos sobre la tierra; ferrocarriles, fábricas y escuelas se extendieron rápido, y los jóvenes iban al ejército." },
+          "life": 45, "adult": 58, "child": 25, "gdp": 1600, "literacy": 90, "height": 161, "unfree": 0, "war": 3, "pop": 70000000
+        },
+        {
+          "from": 1947,
+          "gov": "democracy",
+          "govText": { "en": "A democracy under the 1947 constitution, with the emperor only a symbol; the Liberal Democratic Party has ruled for most years since 1955.", "es": "Una democracia con la constitución de 1947, y el emperador solo como símbolo; el Partido Liberal Democrático ha gobernado casi todos los años desde 1955." },
+          "food": "mixed",
+          "foodText": { "en": "Rice, fish, noodles, soy foods and vegetables, now with meat, bread, dairy and fast food; the Japanese live longer than almost anyone.", "es": "Arroz, pescado, fideos, soya y verduras, ahora con carne, pan, lácteos y comida rápida; los japoneses viven más que casi nadie." },
+          "beliefs": { "en": "Most people visit both Shinto shrines and Buddhist temples for festivals and funerals, but few call themselves religious.", "es": "Casi todos visitan santuarios sintoístas y templos budistas en fiestas y funerales, pero pocos se dicen religiosos." },
+          "women": { "en": "Women got the vote in 1946; most now work, but few reach top jobs, and many leave work for years when they have children.", "es": "Las mujeres votan desde 1946; casi todas trabajan, pero pocas llegan a puestos altos, y muchas dejan el trabajo años al tener hijos." },
+          "daily": { "en": "Most people live in cities, commute by train to offices and factories and work long hours; families are small, and the population is old and shrinking.", "es": "Casi todos viven en ciudades, van en tren a oficinas y fábricas y trabajan muchas horas; las familias son pequeñas y la población es vieja y se reduce." },
+          "life": 60, "adult": 82, "child": 1, "gdp": 3000, "literacy": 99, "height": 162, "unfree": 0, "war": 0, "pop": 80000000
+        },
+        {
+          "from": 1975,
+          "gov": "democracy",
+          "govText": { "en": "A democracy under the 1947 constitution, with the emperor only a symbol; the Liberal Democratic Party has ruled for most years since 1955.", "es": "Una democracia con la constitución de 1947, y el emperador solo como símbolo; el Partido Liberal Democrático ha gobernado casi todos los años desde 1955." },
+          "food": "mixed",
+          "foodText": { "en": "Rice, fish, noodles, soy foods and vegetables, now with meat, bread, dairy and fast food; the Japanese live longer than almost anyone.", "es": "Arroz, pescado, fideos, soya y verduras, ahora con carne, pan, lácteos y comida rápida; los japoneses viven más que casi nadie." },
+          "beliefs": { "en": "Most people visit both Shinto shrines and Buddhist temples for festivals and funerals, but few call themselves religious.", "es": "Casi todos visitan santuarios sintoístas y templos budistas en fiestas y funerales, pero pocos se dicen religiosos." },
+          "women": { "en": "Women got the vote in 1946; most now work, but few reach top jobs, and many leave work for years when they have children.", "es": "Las mujeres votan desde 1946; casi todas trabajan, pero pocas llegan a puestos altos, y muchas dejan el trabajo años al tener hijos." },
+          "daily": { "en": "Most people live in cities, commute by train to offices and factories and work long hours; families are small, and the population is old and shrinking.", "es": "Casi todos viven en ciudades, van en tren a oficinas y fábricas y trabajan muchas horas; las familias son pequeñas y la población es vieja y se reduce." },
+          "life": 75, "adult": 82, "child": 1, "gdp": 20000, "literacy": 99, "height": 168, "unfree": 0, "war": 0, "pop": 110000000
+        },
+        {
+          "from": 2000,
+          "gov": "democracy",
+          "govText": { "en": "A democracy under the 1947 constitution, with the emperor only a symbol; the Liberal Democratic Party has ruled for most years since 1955.", "es": "Una democracia con la constitución de 1947, y el emperador solo como símbolo; el Partido Liberal Democrático ha gobernado casi todos los años desde 1955." },
+          "food": "mixed",
+          "foodText": { "en": "Rice, fish, noodles, soy foods and vegetables, now with meat, bread, dairy and fast food; the Japanese live longer than almost anyone.", "es": "Arroz, pescado, fideos, soya y verduras, ahora con carne, pan, lácteos y comida rápida; los japoneses viven más que casi nadie." },
+          "beliefs": { "en": "Most people visit both Shinto shrines and Buddhist temples for festivals and funerals, but few call themselves religious.", "es": "Casi todos visitan santuarios sintoístas y templos budistas en fiestas y funerales, pero pocos se dicen religiosos." },
+          "women": { "en": "Women got the vote in 1946; most now work, but few reach top jobs, and many leave work for years when they have children.", "es": "Las mujeres votan desde 1946; casi todas trabajan, pero pocas llegan a puestos altos, y muchas dejan el trabajo años al tener hijos." },
+          "daily": { "en": "Most people live in cities, commute by train to offices and factories and work long hours; families are small, and the population is old and shrinking.", "es": "Casi todos viven en ciudades, van en tren a oficinas y fábricas y trabajan muchas horas; las familias son pequeñas y la población es vieja y se reduce." },
+          "life": 80, "adult": 82, "child": 1, "gdp": 30000, "literacy": 99, "height": 171, "unfree": 0, "war": 0, "pop": 125000000
+        }
+      ],
+      "sources": [
+        "Farris, Japan to 1600: A Social and Economic History (2009)",
+        "Farris, Population, Disease, and Land in Early Japan, 645–900 (1985)",
+        "Bassino, Broadberry, Fukao, Gupta and Takashima, \"Japan and the Great Divergence, 730–1874\", Explorations in Economic History (2019)",
+        "Totman, Early Modern Japan (1993)",
+        "Gordon, A Modern History of Japan: From Tokugawa Times to the Present (2003)"
+      ]
+    },
+    {
+      "id": "ryukyu",
+      "name": { "en": "Ryukyu" },
+      "names": ["Hokuzan", "Chūzan", "Nanzan"],
+      "from": 1314, "to": 1879,
+      "base": {
+        "gov": "kingdom",
+        "govText": { "en": "Three rival kingdoms on Okinawa, Hokuzan, Chūzan and Nanzan, each under a king in a stone castle, sent tribute to Ming China.", "es": "Tres reinos rivales en Okinawa, Hokuzan, Chūzan y Nanzan, cada uno con su rey en un castillo de piedra, enviaban tributo a la China Ming." },
+        "food": "rice",
+        "foodText": { "en": "Rice, millet and taro, fish and seaweed, pork for feasts; sweet potatoes came from China in 1605 and became the main food.", "es": "Arroz, mijo y taro, pescado y algas, cerdo en las fiestas; el camote llegó de China en 1605 y se volvió el alimento principal." },
+        "family": "japonic",
+        "langs": [{ "en": "Okinawan", "es": "okinawense" }, { "en": "Classical Chinese", "es": "chino clásico" }],
+        "beliefs": { "en": "Priestesses (noro) served the gods of the sea and of Nirai Kanai, the land beyond the sea; Buddhism came with Japanese monks.", "es": "Sacerdotisas (noro) servían a los dioses del mar y de Nirai Kanai, la tierra más allá del mar; el budismo llegó con monjes japoneses." },
+        "women": { "en": "Women led the religion as priestesses, from the village noro to the king's sister as high priestess, and ran the markets; men held office.", "es": "Las mujeres dirigían la religión como sacerdotisas, desde la noro de la aldea hasta la hermana del rey como gran sacerdotisa, y llevaban los mercados; los hombres tenían los cargos." },
+        "daily": { "en": "Farmers and fishermen paid tribute to local lords; the port of Naha traded Chinese silk and porcelain for Japanese swords and Southeast Asian spices.", "es": "Campesinos y pescadores pagaban tributo a los señores locales; el puerto de Naha cambiaba seda y porcelana chinas por espadas japonesas y especias del sudeste asiático." },
+        "life": 30, "adult": 52, "child": 40, "gdp": 800, "literacy": 2, "height": 158, "unfree": 2, "war": 2, "pop": 100000
+      },
+      "eras": [
+        { "from": 1314 },
+        {
+          "from": 1429,
+          "govText": { "en": "The Shō kings united Okinawa in 1429 and grew rich carrying goods between China, Japan, Korea and Southeast Asia.", "es": "Los reyes Shō unieron Okinawa en 1429 y se enriquecieron llevando mercancías entre China, Japón, Corea y el sudeste asiático." },
+          "war": 0, "pop": 120000
+        },
+        {
+          "from": 1609,
+          "govText": { "en": "Satsuma conquered Ryukyu in 1609; its kings kept sending tribute to China while quietly serving the Japanese lord.", "es": "Satsuma conquistó Ryukyu en 1609; sus reyes siguieron enviando tributo a China mientras servían en secreto al señor japonés." },
+          "gdp": 750, "war": 0, "pop": 150000
+        }
+      ],
+      "sources": [
+        "Kerr, Okinawa: The History of an Island People (1958)",
+        "Smits, Visions of Ryukyu: Identity and Ideology in Early-Modern Thought and Politics (1999)"
+      ]
+    },
+    {
+      "id": "korea",
+      "name": { "en": "Korea", "es": "Corea" },
+      "names": ["Koreans", "Paleo-Koreans", "Gojoseon", "Koguryo", "Silla", "Silia", "Paekche", "Gaya", "Korea", "Goryeo"],
+      "from": -2000, "to": 1910,
+      "base": {
+        "gov": "kingdom",
+        "govText": { "en": "Joseon kings ruled from Seoul through scholar-officials chosen by Confucian exams, mostly from yangban families; Korea sent tribute to China.", "es": "Los reyes de Joseon gobernaban desde Seúl con funcionarios letrados elegidos por exámenes confucianos, casi todos de familias yangban; Corea enviaba tributo a China." },
+        "food": "rice",
+        "foodText": { "en": "Rice where it grew, otherwise barley and millet; salted vegetables, red with chilli after 1700, soy paste and soups, fish; meat for feasts.", "es": "Arroz donde se daba, si no cebada y mijo; verduras saladas, rojas de chile después de 1700, pasta de soya y sopas, pescado; carne en las fiestas." },
+        "family": "koreanic",
+        "langs": [{ "en": "Korean", "es": "coreano" }, { "en": "Classical Chinese", "es": "chino clásico" }],
+        "beliefs": { "en": "Confucian rites to the ancestors ruled family life; Buddhism was pushed out of the cities; shamans, mostly women, healed the sick.", "es": "Los ritos confucianos a los antepasados regían la familia; el budismo fue echado de las ciudades; las chamanas curaban y ahuyentaban espíritus." },
+        "women": { "en": "Confucian rules hardened after 1600: wives moved into the husband's family, daughters lost their share of land, and widows of rank could not remarry.", "es": "Las reglas confucianas se endurecieron después de 1600: la esposa se mudaba a la familia del marido, las hijas perdieron su parte de la tierra y las viudas de rango no podían volver a casarse." },
+        "daily": { "en": "Farmers grew rice and barley in villages ruled by yangban landowners; perhaps a third of the people were hereditary slaves (nobi); markets met every five days.", "es": "Los campesinos cultivaban arroz y cebada en aldeas dominadas por terratenientes yangban; quizá un tercio de la gente eran esclavos hereditarios (nobi); los mercados se hacían cada cinco días." },
+        "life": 30, "adult": 52, "child": 40, "gdp": 950, "literacy": 10, "height": 162, "unfree": 30, "war": 1, "pop": 12000000
+      },
+      "eras": [
+        {
+          "from": -2000,
+          "gov": "band",
+          "govText": { "en": "Villages of pit houses along the coasts and rivers, run by related families without chiefs.", "es": "Aldeas de casas semienterradas en costas y ríos, dirigidas por familias emparentadas sin jefes." },
+          "food": "fish",
+          "foodText": { "en": "Fish and shellfish, acorns, deer and wild boar, and some millet grown in small fields.", "es": "Pescado y mariscos, bellotas, ciervos y jabalíes, y algo de mijo cultivado en campos pequeños." },
+          "family": "other",
+          "langs": [{ "en": "languages now lost", "es": "lenguas hoy perdidas" }],
+          "beliefs": { "en": "Spirits of nature and of the dead; little is known of them.", "es": "Espíritus de la naturaleza y de los muertos; se sabe poco de ellos." },
+          "women": { "en": "Women probably gathered plants, cooked and made the comb-patterned pottery; men fished and hunted.", "es": "Las mujeres probablemente recolectaban plantas, cocinaban y hacían la cerámica decorada a peine; los hombres pescaban y cazaban." },
+          "daily": { "en": "Families fished, gathered shellfish and acorns, hunted deer and boar and grew a little millet; their rubbish heaps of shells still mark the old coasts.", "es": "Las familias pescaban, recogían mariscos y bellotas, cazaban ciervos y jabalíes y cultivaban un poco de mijo; sus montones de conchas aún marcan las antiguas costas." },
+          "life": 30, "adult": 45, "child": 40, "gdp": 600, "literacy": 0, "height": 160, "unfree": 0, "war": 0
+        },
+        {
+          "from": -1500,
+          "gov": "chiefdom",
+          "govText": { "en": "Chiefs, buried under great stone dolmens, ruled farming villages; Korea has more dolmens than anywhere else on earth.", "es": "Jefes, enterrados bajo grandes dólmenes de piedra, gobernaban aldeas campesinas; Corea tiene más dólmenes que ningún otro lugar del mundo." },
+          "food": "millet",
+          "foodText": { "en": "Millet, barley and beans and, in the south, rice from paddy fields; fish, deer and wild boar.", "es": "Mijo, cebada y frijoles y, en el sur, arroz de campos inundados; pescado, ciervos y jabalíes." },
+          "family": "other",
+          "langs": [{ "en": "early Koreanic and Japonic languages", "es": "lenguas coreánicas y japónicas antiguas" }],
+          "beliefs": { "en": "Spirits and ancestors; chiefs were buried with bronze daggers and mirrors under dolmens.", "es": "Espíritus y antepasados; los jefes eran enterrados con puñales y espejos de bronce bajo los dólmenes." },
+          "women": { "en": "Women farmed, cooked and wove; the graves suggest that wealth and power belonged to the men of chiefly families.", "es": "Las mujeres cultivaban, cocinaban y tejían; las tumbas sugieren que la riqueza y el poder eran de los hombres de las familias de los jefes." },
+          "daily": { "en": "Farmers lived in villages of long pit houses, cleared fields with stone tools and fire and stored their grain; some villages were ringed by ditches and fences.", "es": "Los campesinos vivían en aldeas de largas casas semienterradas, despejaban campos con herramientas de piedra y fuego y guardaban su grano; algunas aldeas tenían fosos y empalizadas." },
+          "life": 28, "adult": 50, "child": 45, "gdp": 650, "literacy": 0, "height": 162, "unfree": 2, "war": 1
+        },
+        {
+          "from": -400,
+          "gov": "kingdom",
+          "govText": { "en": "Gojoseon, a league of chiefdoms under a king, fought the Chinese state of Yan; the Han conquered it in 108 BC and set up commanderies.", "es": "Gojoseon, una liga de jefaturas bajo un rey, luchó contra el Estado chino de Yan; los Han lo conquistaron en 108 a. C. y crearon comandancias." },
+          "food": "millet",
+          "foodText": { "en": "Millet, barley and beans and, in the south, rice from paddy fields; fish, deer and wild boar.", "es": "Mijo, cebada y frijoles y, en el sur, arroz de campos inundados; pescado, ciervos y jabalíes." },
+          "family": "other",
+          "langs": [{ "en": "early Koreanic and Japonic languages", "es": "lenguas coreánicas y japónicas antiguas" }],
+          "beliefs": { "en": "A sky god and spirits; the legend of Dangun, son of heaven's son, was later told as the founding of Gojoseon.", "es": "Un dios del cielo y espíritus; la leyenda de Dangun, nieto del cielo, se contó más tarde como la fundación de Gojoseon." },
+          "women": { "en": "Women farmed, cooked and wove; the graves suggest that wealth and power belonged to the men of chiefly families.", "es": "Las mujeres cultivaban, cocinaban y tejían; las tumbas sugieren que la riqueza y el poder eran de los hombres de las familias de los jefes." },
+          "daily": { "en": "Farmers used iron hoes and sickles from China; bronze daggers and mirrors marked the rich; under the law of eight articles, thieves became slaves of the robbed.", "es": "Los campesinos usaban azadas y hoces de hierro de China; puñales y espejos de bronce marcaban a los ricos; según la ley de ocho artículos, el ladrón se volvía esclavo del robado." },
+          "life": 28, "adult": 50, "child": 45, "gdp": 700, "literacy": 0, "height": 162, "unfree": 5, "war": 2
+        },
+        {
+          "from": -57,
+          "gov": "kingdom",
+          "govText": { "en": "Three kingdoms, Goguryeo in the north, Baekje in the southwest and Silla in the southeast, with the Gaya league, fought each other and China.", "es": "Tres reinos, Goguryeo en el norte, Baekje en el suroeste y Silla en el sureste, con la liga de Gaya, luchaban entre sí y contra China." },
+          "food": "millet",
+          "foodText": { "en": "Millet, barley, beans and rice, soy paste and pickles, fish and seaweed; meat for the nobles.", "es": "Mijo, cebada, frijoles y arroz, pasta de soya y encurtidos, pescado y algas; carne para los nobles." },
+          "family": "koreanic",
+          "langs": [{ "en": "Old Korean", "es": "coreano antiguo" }, { "en": "Classical Chinese", "es": "chino clásico" }],
+          "beliefs": { "en": "Shamans and sky gods at first; Buddhism came from China in 372 and became the faith of all three courts.", "es": "Al principio chamanes y dioses del cielo; el budismo llegó de China en 372 y fue la fe de las tres cortes." },
+          "women": { "en": "Women of rank could own property and, in Silla, even rule: the queens Seondeok and Jindeok reigned in the 7th century.", "es": "Las mujeres de rango podían tener bienes y, en Silla, incluso reinar: las reinas Seondeok y Jindeok gobernaron en el siglo VII." },
+          "daily": { "en": "Farmers paid grain and labour to the kings and fought in their armies; in Silla, birth rank (the bone-rank system) fixed the office, house and clothes each family could have.", "es": "Los campesinos pagaban grano y trabajo a los reyes y luchaban en sus ejércitos; en Silla, el rango de nacimiento (el sistema de rango óseo) fijaba el cargo, la casa y la ropa de cada familia." },
+          "life": 28, "adult": 50, "child": 45, "gdp": 800, "literacy": 2, "height": 163, "unfree": 10, "war": 2
+        },
+        {
+          "from": 668,
+          "gov": "kingdom",
+          "govText": { "en": "Silla, allied with Tang China, conquered Baekje and Goguryeo and ruled most of Korea from Gyeongju, where rank by birth still decided everything.", "es": "Silla, aliada con la China Tang, conquistó Baekje y Goguryeo y gobernó casi toda Corea desde Gyeongju, donde el rango de nacimiento lo decidía todo." },
+          "food": "millet",
+          "foodText": { "en": "Millet, barley, beans and rice, soy paste and pickles, fish and seaweed; meat for the nobles.", "es": "Mijo, cebada, frijoles y arroz, pasta de soya y encurtidos, pescado y algas; carne para los nobles." },
+          "family": "koreanic",
+          "langs": [{ "en": "Old Korean", "es": "coreano antiguo" }, { "en": "Classical Chinese", "es": "chino clásico" }],
+          "beliefs": { "en": "Buddhism was the faith of the court: the Bulguksa temple and the Seokguram grotto were built in the 8th century.", "es": "El budismo era la fe de la corte: el templo Bulguksa y la gruta de Seokguram se construyeron en el siglo VIII." },
+          "women": { "en": "Women of rank could own property and, in Silla, even rule: the queens Seondeok and Jindeok reigned in the 7th century.", "es": "Las mujeres de rango podían tener bienes y, en Silla, incluso reinar: las reinas Seondeok y Jindeok gobernaron en el siglo VII." },
+          "daily": { "en": "Farmers paid grain and labour to the kings and fought in their armies; in Silla, birth rank (the bone-rank system) fixed the office, house and clothes each family could have.", "es": "Los campesinos pagaban grano y trabajo a los reyes y luchaban en sus ejércitos; en Silla, el rango de nacimiento (el sistema de rango óseo) fijaba el cargo, la casa y la ropa de cada familia." },
+          "life": 28, "adult": 50, "child": 45, "gdp": 850, "literacy": 3, "height": 163, "unfree": 10, "war": 1
+        },
+        {
+          "from": 918,
+          "gov": "kingdom",
+          "govText": { "en": "Goryeo kings ruled from Gaegyeong with an aristocracy of officials, some chosen by exam; the Mongols forced Korea to submit after 1259.", "es": "Los reyes de Goryeo gobernaban desde Gaegyeong con una aristocracia de funcionarios, algunos elegidos por examen; los mongoles sometieron a Corea después de 1259." },
+          "food": "rice",
+          "foodText": { "en": "Rice and barley, vegetables, soy paste and fish; Buddhism discouraged meat until the Mongols brought back a taste for it.", "es": "Arroz y cebada, verduras, pasta de soya y pescado; el budismo desalentaba la carne hasta que los mongoles devolvieron el gusto por ella." },
+          "family": "koreanic",
+          "langs": [{ "en": "Korean", "es": "coreano" }, { "en": "Classical Chinese", "es": "chino clásico" }],
+          "beliefs": { "en": "Buddhism was the state faith: monks carved the whole Buddhist canon on 81,000 wooden blocks; Confucian learning trained officials.", "es": "El budismo era la fe del Estado: los monjes tallaron todo el canon budista en 81.000 bloques de madera; el confucianismo formaba a los funcionarios." },
+          "women": { "en": "Women inherited equally with their brothers and could remarry freely, and husbands often lived with the wife's family.", "es": "Las mujeres heredaban igual que sus hermanos y podían volver a casarse libremente, y los maridos a menudo vivían con la familia de la esposa." },
+          "daily": { "en": "Farmers paid rent and labour to officials and temples, and many were slaves (nobi); celadon pottery, printing and fine silks were for the rich.", "es": "Los campesinos pagaban renta y trabajo a funcionarios y templos, y muchos eran esclavos (nobi); la cerámica celadón, la imprenta y las sedas finas eran para los ricos." },
+          "life": 30, "adult": 50, "child": 45, "gdp": 900, "literacy": 4, "height": 162, "unfree": 30, "war": 1
+        },
+        {
+          "from": 1231,
+          "gov": "kingdom",
+          "govText": { "en": "Goryeo kings ruled from Gaegyeong with an aristocracy of officials, some chosen by exam; the Mongols forced Korea to submit after 1259.", "es": "Los reyes de Goryeo gobernaban desde Gaegyeong con una aristocracia de funcionarios, algunos elegidos por examen; los mongoles sometieron a Corea después de 1259." },
+          "food": "rice",
+          "foodText": { "en": "Rice and barley, vegetables, soy paste and fish; Buddhism discouraged meat until the Mongols brought back a taste for it.", "es": "Arroz y cebada, verduras, pasta de soya y pescado; el budismo desalentaba la carne hasta que los mongoles devolvieron el gusto por ella." },
+          "family": "koreanic",
+          "langs": [{ "en": "Korean", "es": "coreano" }, { "en": "Classical Chinese", "es": "chino clásico" }],
+          "beliefs": { "en": "Buddhism was the state faith: monks carved the whole Buddhist canon on 81,000 wooden blocks; Confucian learning trained officials.", "es": "El budismo era la fe del Estado: los monjes tallaron todo el canon budista en 81.000 bloques de madera; el confucianismo formaba a los funcionarios." },
+          "women": { "en": "Women inherited equally with their brothers and could remarry freely, and husbands often lived with the wife's family.", "es": "Las mujeres heredaban igual que sus hermanos y podían volver a casarse libremente, y los maridos a menudo vivían con la familia de la esposa." },
+          "daily": { "en": "Farmers paid rent and labour to officials and temples, and many were slaves (nobi); celadon pottery, printing and fine silks were for the rich.", "es": "Los campesinos pagaban renta y trabajo a funcionarios y templos, y muchos eran esclavos (nobi); la cerámica celadón, la imprenta y las sedas finas eran para los ricos." },
+          "life": 26, "adult": 50, "child": 45, "gdp": 900, "literacy": 4, "height": 162, "unfree": 30, "war": 3
+        },
+        {
+          "from": 1270,
+          "gov": "kingdom",
+          "govText": { "en": "Goryeo kings ruled from Gaegyeong with an aristocracy of officials, some chosen by exam; the Mongols forced Korea to submit after 1259.", "es": "Los reyes de Goryeo gobernaban desde Gaegyeong con una aristocracia de funcionarios, algunos elegidos por examen; los mongoles sometieron a Corea después de 1259." },
+          "food": "rice",
+          "foodText": { "en": "Rice and barley, vegetables, soy paste and fish; Buddhism discouraged meat until the Mongols brought back a taste for it.", "es": "Arroz y cebada, verduras, pasta de soya y pescado; el budismo desalentaba la carne hasta que los mongoles devolvieron el gusto por ella." },
+          "family": "koreanic",
+          "langs": [{ "en": "Korean", "es": "coreano" }, { "en": "Classical Chinese", "es": "chino clásico" }],
+          "beliefs": { "en": "Buddhism was the state faith: monks carved the whole Buddhist canon on 81,000 wooden blocks; Confucian learning trained officials.", "es": "El budismo era la fe del Estado: los monjes tallaron todo el canon budista en 81.000 bloques de madera; el confucianismo formaba a los funcionarios." },
+          "women": { "en": "Women inherited equally with their brothers and could remarry freely, and husbands often lived with the wife's family.", "es": "Las mujeres heredaban igual que sus hermanos y podían volver a casarse libremente, y los maridos a menudo vivían con la familia de la esposa." },
+          "daily": { "en": "Farmers paid rent and labour to officials and temples, and many were slaves (nobi); celadon pottery, printing and fine silks were for the rich.", "es": "Los campesinos pagaban renta y trabajo a funcionarios y templos, y muchos eran esclavos (nobi); la cerámica celadón, la imprenta y las sedas finas eran para los ricos." },
+          "life": 30, "adult": 50, "child": 45, "gdp": 900, "literacy": 4, "height": 162, "unfree": 30, "war": 1
+        },
+        {
+          "from": 1392,
+          "women": { "en": "Daughters still inherited equally with sons in early Joseon, but Confucian officials pushed for wives to move into the husband's family.", "es": "Las hijas aún heredaban igual que los hijos al principio de Joseon, pero los funcionarios confucianos presionaban para que la esposa se mudara a la familia del marido." },
+          "literacy": 6, "pop": 7000000
+        },
+        {
+          "from": 1592,
+          "women": { "en": "Daughters still inherited equally with sons in early Joseon, but Confucian officials pushed for wives to move into the husband's family.", "es": "Las hijas aún heredaban igual que los hijos al principio de Joseon, pero los funcionarios confucianos presionaban para que la esposa se mudara a la familia del marido." },
+          "life": 25, "war": 3, "pop": 9000000
+        },
+        { "from": 1640 },
+        { "from": 1750, "literacy": 15, "unfree": 20, "pop": 16000000 },
+        { "from": 1801, "literacy": 15, "unfree": 10, "pop": 16000000 },
+        {
+          "from": 1876,
+          "govText": { "en": "Japan forced Korea open in 1876; reforms, peasant revolts and rival foreign powers followed, until Japan took Korea as a protectorate in 1905.", "es": "Japón obligó a Corea a abrirse en 1876; siguieron reformas, revueltas campesinas y potencias rivales, hasta que Japón hizo de Corea un protectorado en 1905." },
+          "beliefs": { "en": "Confucian ancestor rites, shamans and Buddhism; Christian missions and the new Donghak faith drew many followers.", "es": "Ritos confucianos a los antepasados, chamanes y budismo; las misiones cristianas y la nueva fe Donghak atrajeron a muchos seguidores." },
+          "literacy": 20, "unfree": 3, "war": 2, "pop": 17000000
+        }
+      ],
+      "sources": [
+        "Seth, A Concise History of Korea: From Antiquity to the Present (2016)",
+        "Nelson, The Archaeology of Korea (1993)",
+        "Palais, Confucian Statecraft and Korean Institutions (1996)",
+        "Deuchler, The Confucian Transformation of Korea (1992)"
+      ]
+    },
+    {
+      "id": "balhae",
+      "name": { "en": "Balhae" },
+      "names": ["Parhae", "Balhae"],
+      "from": 698, "to": 926,
+      "base": {
+        "gov": "kingdom",
+        "govText": { "en": "Founded by Dae Joyeong, a former Goguryeo general, Balhae ruled Manchuria and northern Korea from five capitals modelled on Tang Chang'an.", "es": "Fundado por Dae Joyeong, un antiguo general de Goguryeo, Balhae gobernó Manchuria y el norte de Corea desde cinco capitales copiadas de la Chang'an Tang." },
+        "food": "millet",
+        "foodText": { "en": "Millet, wheat and soybeans in the valleys; pigs, horses and game from the forests; fish from the rivers.", "es": "Mijo, trigo y soya en los valles; cerdos, caballos y caza de los bosques; pescado de los ríos." },
+        "family": "tungusic",
+        "langs": [{ "en": "Mohe", "es": "mohe" }, { "en": "Old Korean", "es": "coreano antiguo" }, { "en": "Classical Chinese", "es": "chino clásico" }],
+        "beliefs": { "en": "Buddhism at court, Confucian learning for officials, and the spirits and shamans of the Mohe tribes.", "es": "Budismo en la corte, saber confuciano para los funcionarios, y los espíritus y chamanes de las tribus mohe." },
+        "women": { "en": "Women farmed, wove and herded; noblewomen like Princess Jeonghyo were buried in painted tombs.", "es": "Las mujeres cultivaban, tejían y pastoreaban; nobles como la princesa Jeonghyo eran enterradas en tumbas pintadas." },
+        "daily": { "en": "Goguryeo nobles ruled Mohe farmers, hunters and fishers; the kingdom sent furs, honey and horses to Tang China and Japan.", "es": "Nobles de Goguryeo gobernaban a campesinos, cazadores y pescadores mohe; el reino enviaba pieles, miel y caballos a la China Tang y a Japón." },
+        "life": 28, "adult": 50, "child": 45, "gdp": 750, "literacy": 2, "height": 164, "unfree": 10, "war": 1
+      },
+      "eras": [
+        { "from": 698 }
+      ],
+      "sources": [
+        "Seth, A Concise History of Korea: From Antiquity to the Present (2016)",
+        "Lee, A New History of Korea (1984)"
+      ]
     }
   ]
 }

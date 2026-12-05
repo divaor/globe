@@ -1428,7 +1428,7 @@
       "id": "khazars",
       "name": {"en": "The Khazar Khaganate", "es": "El jaganato jázaro"},
       "names": ["Khazars", "Sabirs"],
-      "from": 630,
+      "from": 600,
       "to": 1016,
       "base": {
         "gov": "nomads",
@@ -1450,7 +1450,8 @@
         "war": 2
       },
       "eras": [
-        {"from": 630, "pop": 1000000},
+        {"from": 600, "pop": 600000},
+        {"from": 650, "pop": 1000000},
         {"from": 800, "war": 1, "gdp": 1000, "pop": 1500000},
         {"from": 965, "govText": {"en": "Prince Sviatoslav of Kyiv sacked Itil in about 965; the khaganate broke up, leaving small Khazar lordships on the Caspian and in Crimea.", "es": "El príncipe Sviatoslav de Kiev saqueó Itil hacia 965; el jaganato se deshizo y quedaron pequeños señoríos jázaros en el Caspio y en Crimea."}, "war": 3, "gdp": 850}
       ],
@@ -1464,7 +1465,7 @@
       "name": {"en": "The Avar Khaganate", "es": "El jaganato ávaro"},
       "names": ["Avars"],
       "from": 567,
-      "to": 822,
+      "to": 900,
       "base": {
         "gov": "nomads",
         "govText": {"en": "A khagan of steppe origin ruling from a fortified ring on the Hungarian plain over Avar horsemen, Slavs, Gepids and others.", "es": "Un jagán de origen estepario que gobernaba desde un recinto fortificado en la llanura húngara a jinetes ávaros, eslavos, gépidos y otros."},
@@ -1487,7 +1488,8 @@
       "eras": [
         {"from": 567, "war": 3, "pop": 500000},
         {"from": 630, "war": 2},
-        {"from": 791, "war": 3}
+        {"from": 791, "war": 3},
+        {"from": 803, "govText": {"en": "After Frankish armies destroyed the Ring in the 790s, small Avar groups lived on under Frankish lords and Christian chiefs until they faded away.", "es": "Tras la destrucción del Ring por los francos en la década de 790, pequeños grupos ávaros sobrevivieron bajo señores francos y jefes cristianos hasta desaparecer."}, "war": 1, "pop": 100000}
       ],
       "sources": [
         "Pohl, The Avars: A Steppe Empire in Central Europe, 567–822 (2018)",
@@ -2614,9 +2616,9 @@
     },
     {
       "id": "denmark-norway",
-      "name": {"en": "Norway under Danish rule", "es": "Noruega bajo dominio danés"},
+      "name": {"en": "Scandinavia under the Danish crown", "es": "Escandinavia bajo la corona danesa"},
       "areas": [[4, 57, 17, 72]],
-      "from": 1523,
+      "from": 1450,
       "to": 1814,
       "base": {
         "gov": "kingdom",
@@ -2638,7 +2640,8 @@
         "war": 1
       },
       "eras": [
-        {"from": 1523, "gdp": 1200, "literacy": 5, "pop": 200000},
+        {"from": 1450, "govText": {"en": "The Kalmar Union: Danish kings claimed Denmark, Norway and Sweden, but Swedish regents often ruled Sweden on their own until 1523.", "es": "La Unión de Kalmar: los reyes daneses reclamaban Dinamarca, Noruega y Suecia, pero regentes suecos solían gobernar Suecia por su cuenta hasta 1523."}, "food": "mixed", "gdp": 1300, "literacy": 5, "war": 2, "pop": 1500000},
+        {"from": 1523, "food": "fish", "gdp": 1200, "literacy": 5, "war": 1, "pop": 200000},
         {"from": 1600, "gdp": 1300, "literacy": 10, "pop": 400000},
         {"from": 1700, "gdp": 1400, "pop": 500000},
         {"from": 1736, "literacy": 40},

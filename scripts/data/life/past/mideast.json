@@ -2422,6 +2422,619 @@
         "Barfield, Afghanistan: A Cultural and Political History (2010)",
         "Dupree, Afghanistan (1973)"
       ]
+    },
+    {
+      "id": "ottoman-empire",
+      "name": { "en": "The Ottoman Empire", "es": "El Imperio otomano" },
+      "names": ["Ottoman Empire"],
+      "from": 1299, "to": 1922,
+      "base": {
+        "gov": "empire",
+        "govText": { "en": "A sultan of the House of Osman ruled through a grand vizier, governors and a standing army of slave-born soldiers, the janissaries.", "es": "Un sultán de la casa de Osmán gobernaba con un gran visir, gobernadores y un ejército permanente de soldados de origen esclavo, los jenízaros." },
+        "food": "wheat",
+        "foodText": { "en": "Wheat bread, bulgur, chickpeas, lentils, yoghurt, cheese, olives and fruit; mutton on feast days; coffee spread to every town after 1550.", "es": "Pan de trigo, bulgur, garbanzos, lentejas, yogur, queso, aceitunas y fruta; carnero en los días de fiesta; el café llegó a todas las ciudades después de 1550." },
+        "family": "turkic",
+        "langs": [{ "en": "Ottoman Turkish", "es": "turco otomano" }, { "en": "Arabic", "es": "árabe" }, { "en": "Greek", "es": "griego" }, { "en": "Serbian and Bulgarian", "es": "serbio y búlgaro" }, { "en": "Armenian", "es": "armenio" }],
+        "beliefs": { "en": "Sunni Islam, with Sufi orders and Islamic courts; Orthodox Christians, Armenians and Jews ran their own affairs and paid extra tax.", "es": "Islam suní, con órdenes sufíes y tribunales islámicos; ortodoxos, armenios y judíos llevaban sus propios asuntos y pagaban un impuesto aparte." },
+        "women": { "en": "Women owned and inherited property and went to the judge to sue for debts or divorce; in towns they veiled and kept apart from men; village women worked the fields.", "es": "Las mujeres tenían y heredaban bienes e iban al juez a reclamar deudas o el divorcio; en las ciudades se cubrían y vivían apartadas de los hombres; en las aldeas trabajaban el campo." },
+        "daily": { "en": "A peasant family farmed a plot of the sultan's land with a pair of oxen and gave a tenth of the crop in tax; towns had guilds, bazaars, mosques, bathhouses and coffeehouses.", "es": "Una familia campesina cultivaba una parcela de tierra del sultán con un par de bueyes y entregaba la décima parte de la cosecha como impuesto; las ciudades tenían gremios, bazares, mezquitas, baños y cafés." },
+        "life": 27, "adult": 55, "child": 42, "gdp": 850, "literacy": 3, "height": 166, "unfree": 5, "war": 2, "pop": 25000000
+      },
+      "eras": [
+        {
+          "from": 1299,
+          "govText": { "en": "Osman and his sons led Turkish frontier warriors against Byzantium, rewarding them with land; Timur crushed the sultan at Ankara in 1402.", "es": "Osmán y sus hijos dirigieron a guerreros turcos de la frontera contra Bizancio y los premiaron con tierras; Tamerlán aplastó al sultán en Ankara en 1402." },
+          "beliefs": { "en": "Sunni Islam carried by dervishes and frontier warriors; most subjects were still Orthodox Christians.", "es": "Islam suní llevado por derviches y guerreros de la frontera; la mayoría de los súbditos seguía siendo cristiana ortodoxa." },
+          "gdp": 760, "war": 2, "pop": 2000000
+        },
+        {
+          "from": 1453,
+          "govText": { "en": "Mehmed II took Constantinople in 1453 and made it Istanbul, his capital; sultans now ruled the Balkans and Anatolia with a vast palace household.", "es": "Mehmed II tomó Constantinopla en 1453 y la hizo Estambul, su capital; los sultanes gobernaban ya los Balcanes y Anatolia con una enorme casa palaciega." },
+          "gdp": 780, "literacy": 2, "war": 2, "pop": 9000000
+        },
+        {
+          "from": 1517,
+          "govText": { "en": "Selim I conquered Syria, Egypt and the holy cities; Suleiman the Lawgiver took Hungary and Iraq and ruled from Algiers to Baghdad.", "es": "Selim I conquistó Siria, Egipto y las ciudades santas; Solimán el Legislador tomó Hungría e Irak y gobernó de Argel a Bagdad." },
+          "gdp": 800, "war": 2, "pop": 22000000
+        },
+        {
+          "from": 1590,
+          "govText": { "en": "Rising prices, revolts of unpaid soldiers and bandits, the Celali risings, and palace intrigue weakened the sultans; viziers and queen mothers held power.", "es": "La subida de precios, las revueltas de soldados sin paga y bandidos, los celalíes, y las intrigas de palacio debilitaron a los sultanes; visires y sultanas madres tenían el poder." },
+          "gdp": 800, "war": 2, "pop": 25000000
+        },
+        {
+          "from": 1683,
+          "govText": { "en": "After the failed siege of Vienna in 1683 the empire lost Hungary; local notables, the ayan, collected taxes and ran the provinces.", "es": "Tras el fracasado sitio de Viena en 1683 el imperio perdió Hungría; los notables locales, los ayan, cobraban los impuestos y llevaban las provincias." },
+          "gdp": 900, "war": 2, "pop": 24000000
+        },
+        {
+          "from": 1768,
+          "govText": { "en": "Defeats by Russia cost the Crimea and the Black Sea coast; Serbs and Greeks rose up, and governors such as Muhammad Ali acted on their own.", "es": "Las derrotas ante Rusia costaron Crimea y la costa del mar Negro; serbios y griegos se alzaron, y gobernadores como Mehmet Alí actuaban por su cuenta." },
+          "gdp": 920, "war": 3, "pop": 24000000
+        },
+        {
+          "from": 1808,
+          "govText": { "en": "Mahmud II destroyed the janissaries in 1826, built a new army in European dress and brought the provinces back under Istanbul.", "es": "Mahmud II destruyó a los jenízaros en 1826, creó un ejército nuevo con uniformes europeos y volvió a someter las provincias a Estambul." },
+          "war": 2
+        },
+        {
+          "from": 1839,
+          "govText": { "en": "The Tanzimat reforms promised equal law for Muslims, Christians and Jews, modern schools, ministries and courts; the debts to Europe grew.", "es": "Las reformas del Tanzimat prometieron igual ley para musulmanes, cristianos y judíos, escuelas, ministerios y tribunales modernos; las deudas con Europa crecieron." },
+          "literacy": 5, "war": 1
+        },
+        {
+          "from": 1876,
+          "govText": { "en": "Abdulhamid II suspended the new constitution and ruled alone; the defeat of 1878 lost most of the Balkans, and Muslim refugees poured in.", "es": "Abdulhamid II suspendió la nueva constitución y gobernó solo; la derrota de 1878 hizo perder casi todos los Balcanes y llegaron oleadas de refugiados musulmanes." },
+          "women": { "en": "Girls' schools and women's magazines appeared in the cities; most women still married young in arranged matches.", "es": "Aparecieron escuelas para niñas y revistas de mujeres en las ciudades; la mayoría de las mujeres aún se casaba joven en matrimonios arreglados." },
+          "literacy": 10, "war": 2
+        },
+        {
+          "from": 1908,
+          "govText": { "en": "The Young Turk officers restored the constitution, then ruled as a party through the Balkan Wars and the First World War; the empire ended in 1922.", "es": "Los oficiales de los Jóvenes Turcos restauraron la constitución y luego gobernaron como partido en las guerras balcánicas y la Primera Guerra Mundial; el imperio acabó en 1922." },
+          "beliefs": { "en": "Sunni Islam and Turkish nationalism; about a million Armenians were killed in the deportations of 1915.", "es": "Islam suní y nacionalismo turco; cerca de un millón de armenios murió en las deportaciones de 1915." },
+          "literacy": 12, "war": 3
+        }
+      ],
+      "sources": [
+        "İnalcık and Quataert, eds., An Economic and Social History of the Ottoman Empire, 1300–1914 (1994)",
+        "Özmucur and Pamuk, Real Wages and Standards of Living in the Ottoman Empire, 1489–1914, Journal of Economic History 62 (2002)",
+        "Faroqhi, Subjects of the Sultan: Culture and Daily Life in the Ottoman Empire (2000)",
+        "Quataert, The Ottoman Empire, 1700–1922 (2005)",
+        "Maddison Project Database 2023"
+      ]
+    },
+    {
+      "id": "egypt-ottoman-to-today",
+      "name": { "en": "Egypt from the Ottomans to today", "es": "Egipto de los otomanos a hoy" },
+      "names": ["Egypt"],
+      "from": 1517, "to": 2026,
+      "base": {
+        "gov": "empire",
+        "govText": { "en": "An Ottoman pasha sat in the Cairo citadel, but Mamluk beys with their own slave soldiers held the land, the taxes and the real power.", "es": "Un bajá otomano residía en la ciudadela de El Cairo, pero los beyes mamelucos, con sus propios soldados esclavos, tenían la tierra, los impuestos y el poder real." },
+        "food": "wheat",
+        "foodText": { "en": "Flat wheat bread, stewed fava beans, lentils, onions, cheese and Nile fish; rice in the Delta; meat for feasts; coffee in the towns.", "es": "Pan plano de trigo, habas guisadas, lentejas, cebollas, queso y pescado del Nilo; arroz en el Delta; carne en las fiestas; café en las ciudades." },
+        "family": "afro-asiatic",
+        "langs": [{ "en": "Egyptian Arabic", "es": "árabe egipcio" }, { "en": "Ottoman Turkish", "es": "turco otomano" }, { "en": "Coptic, in church", "es": "copto, en la iglesia" }],
+        "beliefs": { "en": "Sunni Islam, taught at al-Azhar, with Sufi orders and saints' festivals; Coptic Christians were about a tenth of the people.", "es": "Islam suní, enseñado en al-Azhar, con órdenes sufíes y fiestas de santos; los cristianos coptos eran cerca de la décima parte de la población." },
+        "women": { "en": "Women married young and could own land and go to court; in Cairo they veiled and kept apart, while peasant women worked in the fields and markets.", "es": "Las mujeres se casaban jóvenes y podían tener tierras e ir a juicio; en El Cairo se cubrían y vivían apartadas, mientras las campesinas trabajaban en el campo y los mercados." },
+        "daily": { "en": "Fellahin farmed the flooded land of the Nile, dug canals for the state and paid heavy taxes; Cairo traded coffee from Yemen and cloth across the Ottoman world.", "es": "Los fellahin cultivaban la tierra que inundaba el Nilo, cavaban canales para el Estado y pagaban fuertes impuestos; El Cairo comerciaba café de Yemen y telas en todo el mundo otomano." },
+        "life": 25, "adult": 52, "child": 45, "gdp": 1000, "literacy": 3, "height": 166, "unfree": 3, "war": 1, "pop": 3500000
+      },
+      "eras": [
+        { "from": 1517, "gdp": 1100, "war": 2, "pop": 3000000 },
+        {
+          "from": 1650,
+          "govText": { "en": "Rival Mamluk households fought over Cairo; in the 1760s Ali Bey al-Kabir broke away from the Ottomans for a time.", "es": "Casas mamelucas rivales se disputaban El Cairo; en la década de 1760 Alí Bey el Grande se separó un tiempo de los otomanos." },
+          "gdp": 1000, "pop": 3500000
+        },
+        {
+          "from": 1798,
+          "govText": { "en": "Napoleon invaded in 1798; after the French left, the Albanian officer Muhammad Ali seized power in 1805 and killed the Mamluks.", "es": "Napoleón invadió en 1798; tras la salida de los franceses, el oficial albanés Mehmet Alí tomó el poder en 1805 y mató a los mamelucos." },
+          "gdp": 950, "war": 3, "pop": 4000000
+        },
+        {
+          "from": 1811,
+          "gov": "kingdom",
+          "govText": { "en": "Muhammad Ali and his heirs ruled as near-independent pashas: they took the land, drafted peasants into a big army and built factories and schools.", "es": "Mehmet Alí y sus herederos gobernaron como bajás casi independientes: se apropiaron de la tierra, reclutaron campesinos para un gran ejército y crearon fábricas y escuelas." },
+          "foodText": { "en": "Bread, fava beans, lentils and onions; peasants grew cotton for export by order of the state.", "es": "Pan, habas, lentejas y cebollas; los campesinos cultivaban algodón para exportar por orden del Estado." },
+          "literacy": 4, "war": 2
+        },
+        {
+          "from": 1863,
+          "govText": { "en": "Khedive Ismail opened the Suez Canal in 1869 and rebuilt Cairo, but borrowed so much that Britain and France took over the finances.", "es": "El jedive Ismail inauguró el canal de Suez en 1869 y renovó El Cairo, pero se endeudó tanto que Gran Bretaña y Francia tomaron las finanzas." },
+          "war": 1
+        },
+        {
+          "from": 1882,
+          "gov": "colony",
+          "govText": { "en": "British troops occupied Egypt in 1882; the khedive reigned, but British officials ruled, keeping cotton and the canal running.", "es": "Las tropas británicas ocuparon Egipto en 1882; el jedive reinaba, pero mandaban los funcionarios británicos, pendientes del algodón y el canal." },
+          "literacy": 7, "war": 1
+        },
+        {
+          "from": 1922,
+          "gov": "kingdom",
+          "govText": { "en": "Egypt became a kingdom with a parliament in 1922, after the 1919 revolution, though British troops stayed on.", "es": "Egipto se convirtió en un reino con parlamento en 1922, tras la revolución de 1919, aunque las tropas británicas se quedaron." },
+          "women": { "en": "Huda Shaarawi threw off her veil in 1923; girls went to school and university, though women only won the vote in 1956.", "es": "Huda Shaarawi se quitó el velo en 1923; las niñas fueron a la escuela y la universidad, aunque las mujeres solo lograron el voto en 1956." },
+          "war": 0
+        },
+        {
+          "from": 1952,
+          "gov": "dictatorship",
+          "govText": { "en": "Army officers overthrew the king in 1952; Nasser, then Sadat and Mubarak, ruled with one party, the army and the secret police.", "es": "Los oficiales del ejército derrocaron al rey en 1952; Nasser, luego Sadat y Mubarak, gobernaron con un solo partido, el ejército y la policía secreta." },
+          "women": { "en": "Women voted from 1956 and filled schools, universities and offices, but family law still favoured men.", "es": "Las mujeres votaron desde 1956 y llenaron escuelas, universidades y oficinas, pero el derecho de familia aún favorecía a los hombres." },
+          "war": 1
+        },
+        {
+          "from": 2011,
+          "govText": { "en": "Mass protests ousted Mubarak in 2011; an elected Islamist president was removed by the army in 2013, and General Sisi rules since.", "es": "Protestas masivas derrocaron a Mubarak en 2011; un presidente islamista electo fue destituido por el ejército en 2013, y el general Sisi gobierna desde entonces." },
+          "war": 1
+        }
+      ],
+      "sources": [
+        "Daly, ed., The Cambridge History of Egypt, vol. 2: Modern Egypt from 1517 (1998)",
+        "Marsot, Egypt in the Reign of Muhammad Ali (1984)",
+        "Tucker, Women in Nineteenth-Century Egypt (1985)",
+        "Owen, The Middle East in the World Economy, 1800–1914 (1981)",
+        "Maddison Project Database 2023"
+      ]
+    },
+    {
+      "id": "medieval-maghreb",
+      "name": { "en": "The medieval Maghreb", "es": "El Magreb medieval" },
+      "names": ["Aghlabid Emirate", "Idrisid Caliphate", "Almoravid dynasty", "Hafsid Caliphate", "Abdelouadides"],
+      "from": 789, "to": 1574,
+      "base": {
+        "gov": "kingdom",
+        "govText": { "en": "Emirs or sultans of one family, often raised by a Berber tribe and a holy man, ruled the cities and taxed the tribes when strong enough.", "es": "Emires o sultanes de una familia, a menudo alzados por una tribu bereber y un santón, gobernaban las ciudades y cobraban a las tribus cuando tenían fuerza." },
+        "food": "wheat",
+        "foodText": { "en": "Wheat and barley bread, couscous, olive oil, dates, figs, mutton and milk; honey cakes for feasts.", "es": "Pan de trigo y cebada, cuscús, aceite de oliva, dátiles, higos, carnero y leche; pasteles de miel para las fiestas." },
+        "family": "afro-asiatic",
+        "langs": [{ "en": "Arabic", "es": "árabe" }, { "en": "Berber languages", "es": "lenguas bereberes" }, { "en": "Hebrew, in worship", "es": "hebreo, en el culto" }],
+        "beliefs": { "en": "Sunni Islam of the Maliki school, with holy men, the marabouts, and Sufi lodges; Jewish communities lived in the towns.", "es": "Islam suní de la escuela malikí, con santones, los morabitos, y cofradías sufíes; había comunidades judías en las ciudades." },
+        "women": { "en": "In the towns women veiled and stayed mostly at home; in the tribes they herded, wove and went unveiled; daughters inherited half a son's share.", "es": "En las ciudades las mujeres se cubrían y vivían casi siempre en casa; en las tribus pastoreaban, tejían y andaban sin velo; las hijas heredaban la mitad que un hijo." },
+        "daily": { "en": "Farmers grew grain and olives and paid tithes; herders moved flocks with the seasons; Fez, Kairouan, Tlemcen and Tunis traded Saharan gold, wool, leather and slaves.", "es": "Los campesinos cultivaban cereal y olivos y pagaban diezmos; los pastores movían sus rebaños según la estación; Fez, Cairuán, Tremecén y Túnez comerciaban oro del Sahara, lana, cuero y esclavos." },
+        "life": 26, "adult": 53, "child": 45, "gdp": 900, "literacy": 5, "height": 167, "unfree": 5, "war": 2, "pop": 2000000
+      },
+      "eras": [
+        {
+          "from": 789,
+          "govText": { "en": "Idris, a descendant of the Prophet, founded Fez and a Berber-backed kingdom; the Aghlabid emirs ruled Tunisia for the caliphs and took Sicily.", "es": "Idrís, descendiente del Profeta, fundó Fez y un reino apoyado por bereberes; los emires aglabíes gobernaban Túnez para los califas y tomaron Sicilia." },
+          "beliefs": { "en": "Islam, still spreading among the Berbers; Kharijite rebels held the desert edge, and Christians remained in Tunisia.", "es": "El islam, aún extendiéndose entre los bereberes; rebeldes jariyíes ocupaban el borde del desierto y quedaban cristianos en Túnez." },
+          "gdp": 1000, "pop": 2000000
+        },
+        {
+          "from": 1040,
+          "gov": "empire",
+          "govText": { "en": "The Almoravids, veiled Sanhaja nomads of the Sahara led by a strict preacher, founded Marrakesh in 1070 and ruled from Senegal to Spain.", "es": "Los almorávides, nómadas sanhaya del Sahara que se cubrían el rostro, guiados por un predicador estricto, fundaron Marrakech en 1070 y gobernaron de Senegal a España." },
+          "gdp": 900, "war": 2, "pop": 4000000
+        },
+        {
+          "from": 1229,
+          "govText": { "en": "After the Almohads, the Hafsids ruled from Tunis and the Abd al-Wadids from Tlemcen, trading with Genoa, Venice and Barcelona.", "es": "Tras los almohades, los hafsíes gobernaron desde Túnez y los abdalwadíes desde Tremecén, comerciando con Génova, Venecia y Barcelona." },
+          "gdp": 950, "pop": 1500000
+        },
+        {
+          "from": 1348,
+          "govText": { "en": "The Black Death of 1348 and wars between Tunis, Tlemcen and Fez weakened the sultans; Arab nomad tribes took over the plains.", "es": "La peste negra de 1348 y las guerras entre Túnez, Tremecén y Fez debilitaron a los sultanes; las tribus nómadas árabes se adueñaron de las llanuras." },
+          "life": 24, "gdp": 900, "pop": 1200000
+        },
+        {
+          "from": 1480,
+          "govText": { "en": "Weak Hafsid sultans lost the coast: Spain seized Oran, Bougie and Tripoli, and Turkish corsairs took Algiers; Tunis fell to the Ottomans in 1574.", "es": "Los débiles sultanes hafsíes perdieron la costa: España tomó Orán, Bugía y Trípoli, y los corsarios turcos Argel; Túnez cayó ante los otomanos en 1574." },
+          "gdp": 850, "war": 2, "pop": 1200000
+        }
+      ],
+      "sources": [
+        "Abun-Nasr, A History of the Maghrib in the Islamic Period (1987)",
+        "Brett and Fentress, The Berbers (1996)",
+        "Bennison, The Almoravid and Almohad Empires (2016)",
+        "Brunschvig, La Berbérie orientale sous les Hafsides (1940–1947)"
+      ]
+    },
+    {
+      "id": "morocco",
+      "name": { "en": "Morocco", "es": "Marruecos" },
+      "names": ["Morocco", "Merinides", "Wattasid Caliphate", "Watassid Morocco"],
+      "from": 1244, "to": 2026,
+      "base": {
+        "gov": "kingdom",
+        "govText": { "en": "A sultan claiming descent from the Prophet ruled the plains and cities with his army; mountain and desert tribes obeyed only when forced.", "es": "Un sultán que decía descender del Profeta gobernaba las llanuras y ciudades con su ejército; las tribus de montaña y desierto solo obedecían a la fuerza." },
+        "food": "wheat",
+        "foodText": { "en": "Barley and wheat bread, couscous, olive oil, dates, almonds, mutton stews in clay pots and milk; sweet mint tea from the 1700s.", "es": "Pan de cebada y trigo, cuscús, aceite de oliva, dátiles, almendras, guisos de carnero en ollas de barro y leche; té dulce con menta desde el siglo XVIII." },
+        "family": "afro-asiatic",
+        "langs": [{ "en": "Moroccan Arabic", "es": "árabe marroquí" }, { "en": "Berber languages", "es": "lenguas bereberes" }, { "en": "Judeo-Arabic", "es": "judeoárabe" }],
+        "beliefs": { "en": "Sunni Maliki Islam with living saints, Sufi lodges and pilgrimages to holy tombs; Jews lived in their own quarters, the mellahs.", "es": "Islam suní malikí con santos vivos, cofradías sufíes y peregrinaciones a tumbas santas; los judíos vivían en sus propios barrios, las mellahs." },
+        "women": { "en": "In towns women veiled and kept to the house and the baths; Berber women of the mountains worked openly, wove carpets and sang at feasts; marriages were arranged.", "es": "En las ciudades las mujeres se cubrían y apenas salían salvo a los baños; las bereberes de las montañas trabajaban a la vista, tejían alfombras y cantaban en las fiestas; las bodas se arreglaban." },
+        "daily": { "en": "Villagers grew barley and olives, kept sheep and goats and paid the sultan in kind; Fez and Marrakesh had craft guilds, mosques, schools and busy souks.", "es": "Los aldeanos cultivaban cebada y olivos, criaban ovejas y cabras y pagaban al sultán en especie; Fez y Marrakech tenían gremios, mezquitas, escuelas y zocos animados." },
+        "life": 26, "adult": 52, "child": 45, "gdp": 750, "literacy": 3, "height": 166, "unfree": 5, "war": 2, "pop": 4000000
+      },
+      "eras": [
+        {
+          "from": 1244,
+          "govText": { "en": "The Marinids, a Zenata Berber tribe, took Fez in 1248 and ruled from it, building madrasas and fighting in Spain and Tunisia.", "es": "Los benimerines, una tribu bereber zenata, tomaron Fez en 1248 y gobernaron desde allí, construyeron madrazas y lucharon en España y Túnez." },
+          "gdp": 850, "literacy": 4, "pop": 4000000
+        },
+        {
+          "from": 1465,
+          "govText": { "en": "The Wattasid sultans held little beyond Fez; Portugal seized the Atlantic ports, and holy men led the fight against the Christians.", "es": "Los sultanes wattasíes controlaban poco más que Fez; Portugal se apoderó de los puertos del Atlántico y los santones dirigieron la lucha contra los cristianos." },
+          "gdp": 750, "war": 2, "pop": 3500000
+        },
+        {
+          "from": 1549,
+          "govText": { "en": "The Saadians, sharifs from the south, took Fez in 1549, crushed Portugal in 1578 and sent an army across the Sahara to Timbuktu in 1591.", "es": "Los saadíes, jerifes del sur, tomaron Fez en 1549, aplastaron a Portugal en 1578 y enviaron un ejército a través del Sahara a Tombuctú en 1591." },
+          "gdp": 850, "war": 2, "pop": 3500000
+        },
+        {
+          "from": 1603,
+          "govText": { "en": "After Ahmad al-Mansur died in 1603, his sons fought for decades; holy men, corsair ports and tribes ruled their own corners.", "es": "Tras la muerte de Ahmad al-Mansur en 1603, sus hijos lucharon durante décadas; santones, puertos corsarios y tribus gobernaban cada uno su rincón." },
+          "gdp": 700, "war": 3, "pop": 3000000
+        },
+        {
+          "from": 1666,
+          "govText": { "en": "The Alaouite sharifs, still reigning today, reunited Morocco; Moulay Ismail ruled from Meknes with an army of black slave soldiers.", "es": "Los jerifes alauíes, que aún reinan hoy, reunificaron Marruecos; Muley Ismaíl gobernó desde Mequinez con un ejército de soldados esclavos negros." },
+          "gdp": 700, "unfree": 8, "war": 2, "pop": 3500000
+        },
+        {
+          "from": 1757,
+          "govText": { "en": "Sultan Muhammad III made peace with Europe, built the port of Essaouira and traded grain and leather abroad.", "es": "El sultán Mohamed III hizo la paz con Europa, construyó el puerto de Esauira y vendió cereal y cuero al exterior." },
+          "gdp": 700, "war": 1, "pop": 4000000
+        },
+        {
+          "from": 1844,
+          "govText": { "en": "Defeats by France in 1844 and Spain in 1860 left the sultans in debt; they tried to modernise the army while Europeans gained privileges.", "es": "Las derrotas ante Francia en 1844 y España en 1860 dejaron a los sultanes endeudados; intentaron modernizar el ejército mientras los europeos ganaban privilegios." },
+          "war": 2
+        },
+        {
+          "from": 1912,
+          "gov": "colony",
+          "govText": { "en": "France and Spain split Morocco into protectorates in 1912; the sultan reigned, but French officials ruled, and the Rif fought Spain in the 1920s.", "es": "Francia y España dividieron Marruecos en protectorados en 1912; el sultán reinaba, pero mandaban los funcionarios franceses, y el Rif luchó contra España en los años veinte." },
+          "war": 2
+        },
+        {
+          "from": 1956,
+          "gov": "kingdom",
+          "govText": { "en": "Independent from 1956, Morocco is a kingdom with an elected parliament, but the king holds the real power; Hassan II jailed thousands of opponents.", "es": "Independiente desde 1956, Marruecos es un reino con parlamento electo, pero el rey tiene el poder real; Hasán II encarceló a miles de opositores." },
+          "women": { "en": "Women won the vote in 1959; a new family law in 2004 raised the marriage age and gave wives more rights in divorce.", "es": "Las mujeres lograron el voto en 1959; una nueva ley de familia en 2004 subió la edad de casarse y dio a las esposas más derechos en el divorcio." },
+          "war": 1
+        }
+      ],
+      "sources": [
+        "Abun-Nasr, A History of the Maghrib in the Islamic Period (1987)",
+        "Cornell, Realm of the Saint: Power and Authority in Moroccan Sufism (1998)",
+        "Pennell, Morocco: From Empire to Independence (2003)",
+        "Miller, A History of Modern Morocco (2013)"
+      ]
+    },
+    {
+      "id": "barbary-regencies",
+      "name": { "en": "The Barbary regencies", "es": "Las regencias berberiscas" },
+      "names": ["Algiers", "Tripolitania", "Cyrenaica"],
+      "from": 1516, "to": 1830,
+      "base": {
+        "gov": "kingdom",
+        "govText": { "en": "Nominally Ottoman, Algiers was run by a dey chosen by the Turkish janissary officers, and Tripoli by its own pashas; corsair captains were rich and powerful.", "es": "Nominalmente otomanas, Argel la regía un dey elegido por los oficiales jenízaros turcos, y Trípoli sus propios bajás; los capitanes corsarios eran ricos y poderosos." },
+        "food": "wheat",
+        "foodText": { "en": "Couscous, barley and wheat bread, olive oil, dates, mutton and milk; fish on the coast.", "es": "Cuscús, pan de cebada y trigo, aceite de oliva, dátiles, carnero y leche; pescado en la costa." },
+        "family": "afro-asiatic",
+        "langs": [{ "en": "Arabic", "es": "árabe" }, { "en": "Berber languages", "es": "lenguas bereberes" }, { "en": "Ottoman Turkish", "es": "turco otomano" }, { "en": "Mediterranean Lingua Franca", "es": "lengua franca mediterránea" }],
+        "beliefs": { "en": "Sunni Islam, with marabouts and Sufi brotherhoods strong in the countryside; Jews lived in the towns and served as traders.", "es": "Islam suní, con morabitos y cofradías sufíes fuertes en el campo; los judíos vivían en las ciudades y trabajaban como comerciantes." },
+        "women": { "en": "Townswomen veiled and stayed in walled houses with inner courtyards; rural women herded, wove and fetched water; captured Christian women were sold as slaves.", "es": "Las mujeres de la ciudad se cubrían y vivían en casas cerradas con patio interior; las del campo pastoreaban, tejían y acarreaban agua; las cristianas capturadas se vendían como esclavas." },
+        "daily": { "en": "Corsair ships seized European sailors for ransom, held in prisons called bagnios; farmers and herders inland paid tribute to the beys or ignored them.", "es": "Los barcos corsarios capturaban marineros europeos para pedir rescate, encerrados en prisiones llamadas baños; campesinos y pastores del interior pagaban tributo a los beyes o los ignoraban." },
+        "life": 26, "adult": 52, "child": 45, "gdp": 750, "literacy": 3, "height": 167, "unfree": 6, "war": 2, "pop": 3000000
+      },
+      "eras": [
+        {
+          "from": 1516,
+          "govText": { "en": "The corsair brothers Oruç and Hayreddin Barbarossa took Algiers in 1516 and gave it to the Ottoman sultan; Tripoli was taken from the Knights of Malta in 1551.", "es": "Los hermanos corsarios Oruç y Jeireddín Barbarroja tomaron Argel en 1516 y la entregaron al sultán otomano; Trípoli fue tomada a los caballeros de Malta en 1551." },
+          "gdp": 800, "unfree": 8, "war": 2
+        },
+        {
+          "from": 1711,
+          "govText": { "en": "From 1711 the deys of Algiers and the Karamanli pashas of Tripoli ruled on their own; corsair raids declined after 1800 under European navies.", "es": "Desde 1711 los deyes de Argel y los bajás Karamanli de Trípoli gobernaron por su cuenta; los ataques corsarios decayeron después de 1800 ante las flotas europeas." },
+          "gdp": 700, "unfree": 4, "war": 1, "pop": 3500000
+        }
+      ],
+      "sources": [
+        "Abun-Nasr, A History of the Maghrib in the Islamic Period (1987)",
+        "Wolf, The Barbary Coast: Algeria under the Turks, 1500 to 1830 (1979)",
+        "Davis, Christian Slaves, Muslim Masters (2003)",
+        "Valensi, On the Eve of Colonialism: North Africa before the French Conquest (1977)"
+      ]
+    },
+    {
+      "id": "algeria",
+      "name": { "en": "French Algeria and Algeria", "es": "La Argelia francesa y Argelia" },
+      "names": ["Algeria (FR)", "Algeria"],
+      "from": 1830, "to": 2026,
+      "base": {
+        "gov": "colony",
+        "govText": { "en": "French generals, then governors, ruled from Algiers; European settlers voted for the French parliament, while Muslims were subjects without rights.", "es": "Generales y luego gobernadores franceses mandaban desde Argel; los colonos europeos votaban al parlamento francés, mientras los musulmanes eran súbditos sin derechos." },
+        "food": "wheat",
+        "foodText": { "en": "Couscous, barley bread, olive oil, dates, figs and milk; settlers grew wine and wheat for France on the best land.", "es": "Cuscús, pan de cebada, aceite de oliva, dátiles, higos y leche; los colonos cultivaban vino y trigo para Francia en las mejores tierras." },
+        "family": "afro-asiatic",
+        "langs": [{ "en": "Algerian Arabic", "es": "árabe argelino" }, { "en": "Kabyle and other Berber", "es": "cabilio y otras lenguas bereberes" }, { "en": "French", "es": "francés" }],
+        "beliefs": { "en": "Sunni Islam with Sufi brotherhoods; settlers were Catholic, and Algerian Jews were made French citizens in 1870.", "es": "Islam suní con cofradías sufíes; los colonos eran católicos, y los judíos argelinos se hicieron ciudadanos franceses en 1870." },
+        "women": { "en": "Muslim women lived under family law, married young and rarely went to school; settler women had French rights but no vote until 1944.", "es": "Las musulmanas vivían bajo el derecho de familia, se casaban jóvenes y rara vez iban a la escuela; las colonas tenían derechos franceses, pero no votaron hasta 1944." },
+        "daily": { "en": "Algerian peasants lost their best land to settlers and worked on their farms or moved to poor mountain plots; famines struck in the 1860s.", "es": "Los campesinos argelinos perdieron sus mejores tierras a manos de los colonos y trabajaban en sus fincas o se iban a pobres parcelas de montaña; hubo hambrunas en los años 1860." },
+        "life": 28, "adult": 53, "child": 40, "gdp": 1000, "literacy": 5, "height": 167, "unfree": 0, "war": 1, "pop": 3500000
+      },
+      "eras": [
+        {
+          "from": 1830,
+          "govText": { "en": "France took Algiers in 1830 and spent decades conquering the land; Emir Abd al-Qadir resisted until 1847, and villages were burned.", "es": "Francia tomó Argel en 1830 y pasó décadas conquistando el país; el emir Abdelkader resistió hasta 1847, y se quemaron aldeas." },
+          "war": 3, "pop": 3000000
+        },
+        {
+          "from": 1871,
+          "govText": { "en": "After the Kabyle revolt of 1871 was crushed, more land went to settlers; a special code punished Muslims without trial.", "es": "Tras aplastar la revuelta de la Cabilia de 1871, más tierras pasaron a los colonos; un código especial castigaba a los musulmanes sin juicio." },
+          "war": 1, "pop": 3500000
+        },
+        {
+          "from": 1954,
+          "govText": { "en": "The National Liberation Front fought France for independence from 1954 to 1962; hundreds of thousands died, and the settlers fled.", "es": "El Frente de Liberación Nacional luchó contra Francia por la independencia de 1954 a 1962; murieron cientos de miles y los colonos huyeron." },
+          "war": 3
+        },
+        {
+          "from": 1962,
+          "gov": "dictatorship",
+          "govText": { "en": "Independent Algeria was ruled by one party, the FLN, and the army, which lived off oil and gas.", "es": "La Argelia independiente fue gobernada por un solo partido, el FLN, y el ejército, que vivían del petróleo y el gas." },
+          "women": { "en": "Girls filled the schools and women voted, but a family law of 1984 kept them under men's guardianship.", "es": "Las niñas llenaron las escuelas y las mujeres votaron, pero una ley de familia de 1984 las dejó bajo tutela masculina." },
+          "war": 0
+        },
+        {
+          "from": 1991,
+          "govText": { "en": "When Islamists were about to win elections in 1991 the army stopped them; a civil war killed about 150,000 people.", "es": "Cuando los islamistas iban a ganar las elecciones de 1991, el ejército lo impidió; una guerra civil mató a unas 150.000 personas." },
+          "war": 3
+        },
+        {
+          "from": 2002,
+          "govText": { "en": "Peace returned under President Bouteflika, backed by the army; protests in 2019 forced him out, but the same rulers stayed.", "es": "La paz volvió con el presidente Buteflika, respaldado por el ejército; las protestas de 2019 lo obligaron a irse, pero los mismos gobernantes siguieron." },
+          "war": 0
+        }
+      ],
+      "sources": [
+        "Ruedy, Modern Algeria: The Origins and Development of a Nation (2005)",
+        "McDougall, A History of Algeria (2017)",
+        "Horne, A Savage War of Peace: Algeria 1954–1962 (1977)"
+      ]
+    },
+    {
+      "id": "tunisia",
+      "name": { "en": "Tunisia", "es": "Túnez" },
+      "names": ["Tunisia"],
+      "from": 1881, "to": 2026,
+      "base": {
+        "gov": "colony",
+        "govText": { "en": "A French protectorate from 1881: the bey reigned in Tunis, but a French resident general and officials ran the country.", "es": "Protectorado francés desde 1881: el bey reinaba en Túnez, pero un residente general y funcionarios franceses dirigían el país." },
+        "food": "wheat",
+        "foodText": { "en": "Couscous, bread, olive oil, chickpeas, harissa, dates and fish; meat for feasts.", "es": "Cuscús, pan, aceite de oliva, garbanzos, harissa, dátiles y pescado; carne en las fiestas." },
+        "family": "afro-asiatic",
+        "langs": [{ "en": "Tunisian Arabic", "es": "árabe tunecino" }, { "en": "French", "es": "francés" }, { "en": "Berber", "es": "bereber" }],
+        "beliefs": { "en": "Sunni Islam, taught at the Zaytuna mosque, with Sufi saints; Jews and Italian and French Catholics lived in the towns.", "es": "Islam suní, enseñado en la mezquita Zituna, con santos sufíes; judíos y católicos italianos y franceses vivían en las ciudades." },
+        "women": { "en": "Women married young and veiled in the towns; few girls went to school before independence.", "es": "Las mujeres se casaban jóvenes y se cubrían en las ciudades; pocas niñas iban a la escuela antes de la independencia." },
+        "daily": { "en": "Farmers grew olives and wheat, many as sharecroppers on settler estates; miners dug phosphate in the south.", "es": "Los campesinos cultivaban olivos y trigo, muchos como aparceros en fincas de colonos; los mineros extraían fosfatos en el sur." },
+        "life": 30, "adult": 54, "child": 38, "gdp": 1200, "literacy": 8, "height": 168, "unfree": 0, "war": 0, "pop": 1500000
+      },
+      "eras": [
+        { "from": 1881, "war": 1 },
+        {
+          "from": 1956,
+          "gov": "dictatorship",
+          "govText": { "en": "Independent from 1956, Tunisia was ruled by one party under Bourguiba, then Ben Ali from 1987.", "es": "Independiente desde 1956, Túnez fue gobernado por un solo partido con Burguiba y luego con Ben Alí desde 1987." },
+          "women": { "en": "A law of 1956 banned polygamy and gave women equal divorce rights, the most equal in the Arab world.", "es": "Una ley de 1956 prohibió la poligamia y dio a las mujeres iguales derechos de divorcio, la más igualitaria del mundo árabe." },
+          "war": 0
+        },
+        {
+          "from": 2011,
+          "gov": "democracy",
+          "govText": { "en": "A revolution in 2011 brought free elections; since 2021 President Saied has ruled by decree.", "es": "Una revolución en 2011 trajo elecciones libres; desde 2021 el presidente Saied gobierna por decreto." },
+          "war": 0
+        }
+      ],
+      "sources": [
+        "Perkins, A History of Modern Tunisia (2014)",
+        "Charrad, States and Women's Rights: The Making of Postcolonial Tunisia, Algeria, and Morocco (2001)"
+      ]
+    },
+    {
+      "id": "maghreb-berbers",
+      "name": { "en": "The Berbers of the Maghreb", "es": "Los bereberes del Magreb" },
+      "names": ["Berbers", "Mauretania", "Mauri", "Barghawata", "Ibadites"],
+      "from": -1500, "to": 1300,
+      "base": {
+        "gov": "chiefdom",
+        "govText": { "en": "Tribes of related clans, each led by chiefs and a council of elders, the jemaa; they joined in war and split again in peace.", "es": "Tribus de clanes emparentados, cada una con sus jefes y un consejo de ancianos, la yemaa; se unían para la guerra y se separaban en la paz." },
+        "food": "wheat",
+        "foodText": { "en": "Barley bread and porridge, olive oil, figs, dates, goat and sheep milk and cheese; meat when an animal was killed.", "es": "Pan y gachas de cebada, aceite de oliva, higos, dátiles, leche y queso de cabra y oveja; carne cuando se mataba un animal." },
+        "family": "afro-asiatic",
+        "langs": [{ "en": "Berber languages", "es": "lenguas bereberes" }],
+        "beliefs": { "en": "Local gods of springs, rocks and mountains, the spirits of the dead and Ammon of the desert; tombs of ancestors were holy.", "es": "Dioses locales de manantiales, rocas y montañas, los espíritus de los muertos y Amón del desierto; las tumbas de los antepasados eran sagradas." },
+        "women": { "en": "Women ground grain, made pottery, wove and herded; some tribes traced descent through the mother, and a few women led in war.", "es": "Las mujeres molían el grano, hacían cerámica, tejían y pastoreaban; algunas tribus contaban la familia por la madre, y algunas mujeres dirigieron la guerra." },
+        "daily": { "en": "Families lived in stone villages on hillsides or in tents, farming barley on terraces and moving herds between plains and mountains with the seasons.", "es": "Las familias vivían en aldeas de piedra en las laderas o en tiendas, cultivaban cebada en terrazas y movían los rebaños entre llanuras y montañas según la estación." },
+        "life": 28, "adult": 52, "child": 42, "gdp": 700, "literacy": 0, "height": 167, "unfree": 3, "war": 2, "pop": 1500000
+      },
+      "eras": [
+        {
+          "from": -1500,
+          "govText": { "en": "Herding and farming tribes, the Libyans of Egyptian records, under chiefs; they raided and traded with Egypt.", "es": "Tribus de pastores y agricultores, los libios de los textos egipcios, bajo sus jefes; atacaban Egipto y comerciaban con él." },
+          "gdp": 650, "pop": 1000000
+        },
+        {
+          "from": -800,
+          "govText": { "en": "Tribes under chiefs traded with Phoenician posts on the coast and later served or fought Carthage; they wrote with their own Libyan script.", "es": "Tribus con sus jefes comerciaban con las factorías fenicias de la costa y luego sirvieron o lucharon contra Cartago; escribían con su propio alfabeto líbico." },
+          "gdp": 700, "literacy": 1, "pop": 1500000
+        },
+        {
+          "from": -220,
+          "gov": "kingdom",
+          "govText": { "en": "Berber kings ruled Mauretania, in today's Morocco and western Algeria, as allies of Rome; Juba II, a learned client king, reigned until AD 23.", "es": "Reyes bereberes gobernaban Mauritania, en el actual Marruecos y el oeste de Argelia, como aliados de Roma; Juba II, un culto rey cliente, reinó hasta el año 23." },
+          "langs": [{ "en": "Berber languages", "es": "lenguas bereberes" }, { "en": "Punic", "es": "púnico" }, { "en": "Greek, at court", "es": "griego, en la corte" }],
+          "gdp": 900, "literacy": 2, "pop": 1500000
+        },
+        {
+          "from": 430,
+          "gov": "kingdom",
+          "govText": { "en": "As Roman rule faded, Moorish kings ruled the hills and plains, some calling themselves kings of the Moors and Romans.", "es": "Al desvanecerse el poder romano, reyes moros gobernaban montes y llanuras, y algunos se llamaban reyes de los moros y los romanos." },
+          "langs": [{ "en": "Berber languages", "es": "lenguas bereberes" }, { "en": "Latin", "es": "latín" }],
+          "beliefs": { "en": "Christianity in the old Roman towns; old gods and local spirits in the hills.", "es": "Cristianismo en las viejas ciudades romanas; viejos dioses y espíritus locales en los montes." },
+          "gdp": 800, "literacy": 2, "pop": 2000000
+        },
+        {
+          "from": 650,
+          "gov": "chiefdom",
+          "govText": { "en": "Arab armies conquered the Maghreb between 670 and 710; Berber leaders such as Kusayla and the queen al-Kahina fought back, then many joined the Arabs.", "es": "Los ejércitos árabes conquistaron el Magreb entre 670 y 710; líderes bereberes como Kusaila y la reina al-Kahina resistieron y luego muchos se unieron a los árabes." },
+          "langs": [{ "en": "Berber languages", "es": "lenguas bereberes" }, { "en": "Arabic", "es": "árabe" }, { "en": "Latin", "es": "latín" }],
+          "beliefs": { "en": "Christianity and old gods gave way to Islam; on the Atlantic plain the Barghawata later followed a prophet with a Quran in Berber.", "es": "El cristianismo y los viejos dioses dieron paso al islam; en la llanura atlántica los barghawata siguieron luego a un profeta con un Corán en bereber." },
+          "gdp": 750, "war": 3, "pop": 2000000
+        },
+        {
+          "from": 740,
+          "govText": { "en": "After the great Berber revolt of 740, the tribes ruled themselves; Kharijite imams held towns such as Tahert and Sijilmasa.", "es": "Tras la gran revuelta bereber de 740, las tribus se gobernaron solas; imanes jariyíes dominaban ciudades como Tahert y Siyilmasa." },
+          "langs": [{ "en": "Berber languages", "es": "lenguas bereberes" }, { "en": "Arabic", "es": "árabe" }],
+          "beliefs": { "en": "Islam, often in the stern Kharijite form that taught any pious Muslim, even a Berber, could lead.", "es": "El islam, a menudo en la severa forma jariyí, que enseñaba que cualquier musulmán piadoso, incluso un bereber, podía gobernar." },
+          "gdp": 750, "pop": 2000000
+        },
+        {
+          "from": 1050,
+          "gov": "theocracy",
+          "govText": { "en": "In the Mzab oases, Ibadi Muslims governed their towns through councils of clerics, the azzaba, who judged, taught and punished.", "es": "En los oasis del Mzab, los musulmanes ibadíes gobernaban sus ciudades mediante consejos de clérigos, los azzaba, que juzgaban, enseñaban y castigaban." },
+          "foodText": { "en": "Dates from irrigated palm gardens, barley, vegetables and goat milk; grain bought from the north.", "es": "Dátiles de palmerales de regadío, cebada, verduras y leche de cabra; cereal comprado en el norte." },
+          "langs": [{ "en": "Mozabite Berber", "es": "bereber mozabita" }, { "en": "Arabic", "es": "árabe" }],
+          "beliefs": { "en": "Ibadi Islam, strict and austere, with no music or luxury; the community expelled those who broke its rules.", "es": "Islam ibadí, estricto y austero, sin música ni lujos; la comunidad expulsaba a quien rompía sus reglas." },
+          "daily": { "en": "Townsmen dug deep wells, watered palm gardens and traded across the Sahara; whole families moved to the gardens in summer.", "es": "Los habitantes cavaban pozos profundos, regaban palmerales y comerciaban a través del Sahara; familias enteras se mudaban a los huertos en verano." },
+          "gdp": 800, "literacy": 10, "war": 1, "pop": 50000
+        }
+      ],
+      "sources": [
+        "Brett and Fentress, The Berbers (1996)",
+        "Camps, Les Berbères: mémoire et identité (2007)",
+        "Roller, The World of Juba II and Kleopatra Selene (2003)",
+        "Savage, A Gateway to Hell, a Gateway to Paradise: The North African Response to the Arab Conquest (1997)"
+      ]
+    },
+    {
+      "id": "saharan-nomads",
+      "name": { "en": "The Saharan nomads", "es": "Los nómadas del Sahara" },
+      "names": ["Saharan pastoral nomads", "Saharan Nomadic Tribes", "Tuaregs", "Tuareg Nomadic Tribes", "Touareg", "Berber Tribes", "Bedouins", "Air"],
+      "from": -2500, "to": 1900,
+      "base": {
+        "gov": "nomads",
+        "govText": { "en": "Tuareg confederations under a supreme chief, the amenokal, with noble warrior clans, vassal herders, craftsmen and slaves.", "es": "Confederaciones tuaregs bajo un jefe supremo, el amenokal, con clanes nobles guerreros, pastores vasallos, artesanos y esclavos." },
+        "food": "herding",
+        "foodText": { "en": "Camel and goat milk, cheese and butter, millet and dates bought or taken from oases and farmers, dried meat; sweet tea later.", "es": "Leche de camella y de cabra, queso y mantequilla, mijo y dátiles comprados o tomados de oasis y campesinos, carne seca; más tarde, té dulce." },
+        "family": "afro-asiatic",
+        "langs": [{ "en": "Tamasheq", "es": "tamasheq" }, { "en": "Arabic", "es": "árabe" }, { "en": "Teda", "es": "teda" }, { "en": "Zenaga", "es": "zenaga" }],
+        "beliefs": { "en": "Sunni Islam, with amulets and fear of desert spirits; Muslim scholars of some clans taught and judged.", "es": "Islam suní, con amuletos y temor a los espíritus del desierto; los sabios musulmanes de algunos clanes enseñaban y juzgaban." },
+        "women": { "en": "Tuareg men veiled their faces but women did not; women owned the tents and herds, chose husbands, divorced freely, wrote Tifinagh and played the fiddle.", "es": "Entre los tuaregs los hombres se cubrían el rostro, pero las mujeres no; ellas eran dueñas de tiendas y rebaños, elegían marido, se divorciaban libremente, escribían tifinag y tocaban el violín." },
+        "daily": { "en": "Families moved camels and goats between wells and pastures, slept in leather tents, raided or guided caravans carrying salt, gold and slaves.", "es": "Las familias movían camellos y cabras entre pozos y pastos, dormían en tiendas de cuero, asaltaban o guiaban caravanas que llevaban sal, oro y esclavos." },
+        "life": 30, "adult": 52, "child": 40, "gdp": 600, "literacy": 5, "height": 172, "unfree": 20, "war": 2, "pop": 600000
+      },
+      "eras": [
+        {
+          "from": -2500,
+          "gov": "chiefdom",
+          "govText": { "en": "Herding bands and clans under elders, moving to mountains, oases and the Nile as the green Sahara dried into desert.", "es": "Bandas y clanes de pastores con sus ancianos, que se retiraban a montañas, oasis y el Nilo mientras el Sahara verde se convertía en desierto." },
+          "foodText": { "en": "Milk, blood and meat of cattle, sheep and goats, wild grains, game and fish from shrinking lakes.", "es": "Leche, sangre y carne de vacas, ovejas y cabras, cereales silvestres, caza y pescado de lagos que se encogían." },
+          "langs": [{ "en": "Early Berber languages", "es": "primeras lenguas bereberes" }, { "en": "Early Saharan languages", "es": "primeras lenguas saharianas" }],
+          "beliefs": { "en": "Cattle were honoured and painted on rocks with masked dancers; the dead were buried under stone mounds.", "es": "El ganado era venerado y pintado en las rocas junto a danzantes enmascarados; los muertos se enterraban bajo túmulos de piedra." },
+          "women": { "en": "Women milked, gathered and kept the camp, and appear in rock paintings with fine hairstyles and ornaments.", "es": "Las mujeres ordeñaban, recolectaban y cuidaban el campamento, y aparecen en las pinturas rupestres con peinados y adornos." },
+          "daily": { "en": "Families followed the rains with their herds, camped near water and drew cattle, people and dances on the rocks of Tassili and Acacus.", "es": "Las familias seguían las lluvias con sus rebaños, acampaban cerca del agua y dibujaban vacas, personas y danzas en las rocas del Tassili y el Acacus." },
+          "gdp": 600, "literacy": 0, "height": 168, "unfree": 0, "war": 1, "pop": 200000
+        },
+        {
+          "from": -1000,
+          "gov": "chiefdom",
+          "govText": { "en": "Horse-riding tribes under chiefs crossed the desert in light chariots; in the Fezzan the Garamantes began to build villages.", "es": "Tribus de jinetes con sus jefes cruzaban el desierto en carros ligeros; en el Fezán los garamantes empezaron a construir aldeas." },
+          "foodText": { "en": "Milk and meat of goats, sheep and cattle, barley and dates from the first oases.", "es": "Leche y carne de cabras, ovejas y vacas, cebada y dátiles de los primeros oasis." },
+          "langs": [{ "en": "Early Berber languages", "es": "primeras lenguas bereberes" }, { "en": "Early Saharan languages", "es": "primeras lenguas saharianas" }],
+          "beliefs": { "en": "Local gods and spirits, and the dead honoured at stone tombs; Ammon was worshipped at the Siwa oasis.", "es": "Dioses y espíritus locales, y los muertos honrados en tumbas de piedra; Amón era adorado en el oasis de Siwa." },
+          "women": { "en": "Women herded, milked and wove; rich women were buried with jewels in their own tombs.", "es": "Las mujeres pastoreaban, ordeñaban y tejían; las mujeres ricas eran enterradas con joyas en sus propias tumbas." },
+          "daily": { "en": "Families moved herds between wells and mountain pastures; rock pictures show horses, chariots and warriors with spears.", "es": "Las familias movían sus rebaños entre pozos y pastos de montaña; las pinturas rupestres muestran caballos, carros y guerreros con lanzas." },
+          "gdp": 600, "literacy": 0, "height": 168, "unfree": 5, "war": 2, "pop": 250000
+        },
+        {
+          "from": -500,
+          "gov": "chiefdom",
+          "govText": { "en": "Nomad tribes under chiefs; in the Fezzan the Garamantes kingdom built towns and dug underground channels to water oases.", "es": "Tribus nómadas con sus jefes; en el Fezán el reino de los garamantes construyó ciudades y cavó canales subterráneos para regar los oasis." },
+          "foodText": { "en": "Milk and meat of the herds; in the oases wheat, barley, dates and grapes grown on canal water.", "es": "Leche y carne de los rebaños; en los oasis, trigo, cebada, dátiles y uvas regados con agua de los canales." },
+          "langs": [{ "en": "Early Berber languages", "es": "primeras lenguas bereberes" }, { "en": "Early Saharan languages", "es": "primeras lenguas saharianas" }],
+          "beliefs": { "en": "Local gods and ancestors; the Garamantes buried their dead in thousands of pyramid tombs with offerings.", "es": "Dioses locales y antepasados; los garamantes enterraban a sus muertos en miles de tumbas piramidales con ofrendas." },
+          "women": { "en": "Women herded, milked and wove; Garamantian women were buried with jewels and beads as rich as the men's.", "es": "Las mujeres pastoreaban, ordeñaban y tejían; las garamantes eran enterradas con joyas y cuentas tan ricas como las de los hombres." },
+          "daily": { "en": "Herders moved between wells; in the Fezzan, slaves dug and cleaned the water channels, and caravans carried slaves and gems to the coast.", "es": "Los pastores iban de pozo en pozo; en el Fezán, los esclavos cavaban y limpiaban los canales, y las caravanas llevaban esclavos y gemas a la costa." },
+          "gdp": 650, "literacy": 1, "height": 168, "unfree": 10, "war": 2, "pop": 300000
+        },
+        {
+          "from": 300,
+          "govText": { "en": "Camel-riding Berber tribes such as the Sanhaja and Lamta, under chiefs, now crossed the deep desert; the Garamantes faded after 400.", "es": "Tribus bereberes que montaban camellos, como los sanhaya y los lamta, con sus jefes, cruzaban ya el desierto profundo; los garamantes decayeron después de 400." },
+          "langs": [{ "en": "Berber languages", "es": "lenguas bereberes" }, { "en": "Teda", "es": "teda" }],
+          "beliefs": { "en": "Old desert gods and spirits; Islam reached the tribes with traders and teachers from the 700s.", "es": "Viejos dioses y espíritus del desierto; el islam llegó a las tribus con comerciantes y maestros desde el siglo VIII." },
+          "literacy": 2, "unfree": 10, "pop": 400000
+        },
+        { "from": 900, "literacy": 5, "unfree": 15, "pop": 500000 },
+        {
+          "from": 1450,
+          "gov": "kingdom",
+          "govText": { "en": "In the Air mountains the Tuareg chose a sultan at Agadez to judge their quarrels and tax the caravans; the desert clans kept their own chiefs.", "es": "En las montañas de Aïr los tuaregs elegían un sultán en Agadez para juzgar sus pleitos y cobrar a las caravanas; los clanes del desierto conservaban sus jefes." },
+          "langs": [{ "en": "Tamasheq", "es": "tamasheq" }, { "en": "Hausa", "es": "hausa" }, { "en": "Arabic", "es": "árabe" }, { "en": "Zenaga", "es": "zenaga" }],
+          "unfree": 20, "pop": 600000
+        }
+      ],
+      "sources": [
+        "Kuper and Kröpelin, Climate-Controlled Holocene Occupation in the Sahara, Science 313 (2006)",
+        "Mattingly, ed., The Archaeology of Fazzan, vols. 1–4 (2003–2013)",
+        "Bulliet, The Camel and the Wheel (1975)",
+        "Nicolaisen and Nicolaisen, The Pastoral Tuareg (1997)"
+      ]
+    },
+    {
+      "id": "guanches",
+      "name": { "en": "The Guanches of the Canary Islands", "es": "Los guanches de las islas Canarias" },
+      "names": ["Guanches"],
+      "from": -1500, "to": 1815,
+      "base": {
+        "gov": "chiefdom",
+        "govText": { "en": "Each island had its own chiefs: Tenerife was split among nine kings, the menceys, and Gran Canaria had two, with nobles and councils.", "es": "Cada isla tenía sus jefes: Tenerife estaba dividida entre nueve reyes, los menceyes, y Gran Canaria tenía dos, con nobles y consejos." },
+        "food": "herding",
+        "foodText": { "en": "Gofio, a flour of roasted barley, with goat milk, butter, cheese and meat, figs, shellfish and fish.", "es": "Gofio, harina de cebada tostada, con leche, mantequilla, queso y carne de cabra, higos, mariscos y pescado." },
+        "family": "afro-asiatic",
+        "langs": [{ "en": "Guanche, a Berber language", "es": "guanche, una lengua bereber" }],
+        "beliefs": { "en": "A sky god, called Achamán on Tenerife, demons in the volcano Teide; the dead were mummified and laid in caves.", "es": "Un dios del cielo, llamado Achamán en Tenerife, y demonios en el volcán Teide; los muertos se momificaban y se dejaban en cuevas." },
+        "women": { "en": "Women made pottery, ground gofio and gathered shellfish; on Gran Canaria chosen maidens served in shrines, and nobility passed through women.", "es": "Las mujeres hacían cerámica, molían gofio y recogían mariscos; en Gran Canaria doncellas elegidas servían en santuarios, y la nobleza se transmitía por las mujeres." },
+        "daily": { "en": "Families lived in caves and stone huts, herded goats on the slopes, wore goatskins and used stone tools, as the islands had no metal.", "es": "Las familias vivían en cuevas y chozas de piedra, pastoreaban cabras en las laderas, vestían pieles de cabra y usaban herramientas de piedra, pues las islas no tenían metal." },
+        "life": 30, "adult": 50, "child": 40, "gdp": 600, "literacy": 0, "height": 167, "unfree": 0, "war": 1, "pop": 50000
+      },
+      "eras": [
+        {
+          "from": -1500,
+          "gov": "band",
+          "govText": { "en": "The islands were probably still empty; settlers from North Africa seem to have arrived only in the first millennium BC.", "es": "Las islas probablemente aún estaban vacías; los colonos del norte de África parecen haber llegado solo en el primer milenio antes de nuestra era." },
+          "pop": 1000
+        },
+        { "from": -500, "pop": 20000 },
+        {
+          "from": 1402,
+          "govText": { "en": "Norman and Castilian knights conquered Lanzarote, Fuerteventura and El Hierro from 1402; slave raids hit the other islands.", "es": "Caballeros normandos y castellanos conquistaron Lanzarote, Fuerteventura y El Hierro desde 1402; las incursiones de esclavistas azotaban las demás islas." },
+          "unfree": 10, "war": 3, "pop": 50000
+        },
+        {
+          "from": 1496,
+          "gov": "colony",
+          "govText": { "en": "Castile ruled all the islands after taking Tenerife in 1496, through governors and town councils of settlers.", "es": "Castilla gobernó todas las islas tras tomar Tenerife en 1496, mediante gobernadores y cabildos de colonos." },
+          "food": "wheat",
+          "foodText": { "en": "Gofio of wheat, barley and later maize, potatoes, fish, goat cheese and wine.", "es": "Gofio de trigo, cebada y luego maíz, papas, pescado, queso de cabra y vino." },
+          "family": "indo-european",
+          "langs": [{ "en": "Spanish", "es": "español" }, { "en": "Portuguese", "es": "portugués" }],
+          "beliefs": { "en": "Catholicism, imposed with the conquest; the Virgin of Candelaria became the islands' patron.", "es": "El catolicismo, impuesto con la conquista; la Virgen de Candelaria se convirtió en la patrona de las islas." },
+          "women": { "en": "Women of the surviving Guanche families married settlers; under Spanish law wives were ruled by their husbands but kept their dowry.", "es": "Las mujeres de las familias guanches que sobrevivieron se casaron con colonos; bajo la ley española, las esposas dependían del marido pero conservaban su dote." },
+          "daily": { "en": "Settlers and enslaved Guanches and Africans worked sugar mills, then vineyards for wine sold to England; many islanders left for the Americas.", "es": "Colonos y guanches y africanos esclavizados trabajaban en ingenios de azúcar, luego en viñas cuyo vino se vendía a Inglaterra; muchos isleños emigraron a América." },
+          "life": 28, "adult": 52, "child": 42, "gdp": 1100, "literacy": 10, "height": 164, "unfree": 5, "war": 0, "pop": 100000
+        }
+      ],
+      "sources": [
+        "Fernández-Armesto, The Canary Islands after the Conquest (1982)",
+        "Fernández-Armesto, Before Columbus: Exploration and Colonisation from the Mediterranean to the Atlantic (1987)",
+        "Rodríguez-Varela et al., Genomic Analyses of Pre-European Conquest Human Remains from the Canary Islands, Current Biology 27 (2017)"
+      ]
     }
   ]
 }

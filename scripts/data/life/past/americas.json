@@ -792,6 +792,452 @@
         "Gallay, The Indian Slave Trade: The Rise of the English Empire in the American South, 1670–1717 (2002)",
         "Steckel and Rose (eds.), The Backbone of History: Health and Nutrition in the Western Hemisphere (2002)"
       ]
+    },
+    {
+      "id": "mesoamerica-early",
+      "name": {"en": "First farmers of Mesoamerica", "es": "Primeros agricultores de Mesoamérica"},
+      "names": ["Mesoamerican hunter-gatherers and maïze farmers", "Maize farmers"],
+      "from": -2000,
+      "to": -200,
+      "base": {
+        "gov": "chiefdom",
+        "govText": {"en": "Villages of related families led by elders; some families grew richer and built bigger houses, the first chiefs.", "es": "Aldeas de familias emparentadas guiadas por ancianos; algunas familias se enriquecieron y construyeron casas más grandes: los primeros jefes."},
+        "food": "maize",
+        "foodText": {"en": "Early maize with small cobs, beans, squash, chili and avocado, plus deer, rabbits, fish and wild plants; dogs and turkeys were raised for meat.", "es": "Maíz de mazorcas pequeñas, frijol, calabaza, chile y aguacate, con venado, conejo, pescado y plantas silvestres; se criaban perros y guajolotes."},
+        "family": "other",
+        "langs": [{"en": "Early Mayan languages", "es": "lenguas mayas antiguas"}, {"en": "Mixe-Zoque languages", "es": "lenguas mixe-zoques"}, {"en": "Oto-Manguean languages", "es": "lenguas otomangues"}],
+        "beliefs": {"en": "Spirits of rain, maize and mountains; clay figurines of women, perhaps for fertility; the dead buried under the house floor.", "es": "Espíritus de la lluvia, el maíz y los cerros; figurillas de barro de mujeres, quizá de fertilidad; los muertos bajo el piso de la casa."},
+        "women": {"en": "Women ground maize, made pottery and wove; many clay figurines show women, which suggests they had respect in the household and rituals.", "es": "Las mujeres molían maíz, hacían cerámica y tejían; muchas figurillas de barro muestran mujeres, señal de su lugar en la casa y en los ritos."},
+        "daily": {"en": "Small villages of wattle-and-daub houses beside fields cleared by burning; grinding maize on stones, making the first pottery, fishing in rivers and lagoons. In drier lands people still moved with the seasons.", "es": "Pequeñas aldeas de casas de bajareque junto a campos abiertos con fuego; moler maíz en piedras, hacer la primera cerámica, pescar en ríos y lagunas. En tierras secas la gente aún se movía según la estación."},
+        "life": 29,
+        "adult": 50,
+        "child": 42,
+        "gdp": 600,
+        "literacy": 0,
+        "height": 162,
+        "unfree": 0,
+        "war": 1
+      },
+      "eras": [
+        {"from": -2000, "gov": "band", "govText": {"en": "Bands of foragers who were also starting to farm, moving between gathering camps and small gardens of maize, squash and beans.", "es": "Bandas de recolectores que empezaban a cultivar, moviéndose entre campamentos y pequeñas huertas de maíz, calabaza y frijol."}},
+        {"from": -1500},
+        {"from": -1000, "war": 1, "gdp": 650, "govText": {"en": "Villages grew into chiefdoms with temple platforms and plazas, like San José Mogote in Oaxaca; chiefs traded jade, obsidian and shells.", "es": "Las aldeas se volvieron cacicazgos con plataformas y plazas, como San José Mogote en Oaxaca; los jefes intercambiaban jade, obsidiana y conchas."}}
+      ],
+      "sources": [
+        "Flannery and Marcus, The Cloud People: Divergent Evolution of the Zapotec and Mixtec Civilizations (1983)",
+        "Blanton, Kowalewski, Feinman and Finsten, Ancient Mesoamerica: A Comparison of Change in Three Regions (2nd ed. 1993)",
+        "Evans, Ancient Mexico and Central America: Archaeology and Culture History (3rd ed. 2013)"
+      ]
+    },
+    {
+      "id": "olmec",
+      "name": {"en": "The Olmec", "es": "Los olmecas"},
+      "names": ["Olmec"],
+      "from": -1500,
+      "to": -400,
+      "base": {
+        "gov": "chiefdom",
+        "govText": {"en": "Powerful chiefs or early kings ruled from centres like San Lorenzo and La Venta, shown in giant stone heads that weigh up to 40 tonnes.", "es": "Poderosos jefes o primeros reyes gobernaban desde centros como San Lorenzo y La Venta, retratados en cabezas colosales de hasta 40 toneladas."},
+        "food": "maize",
+        "foodText": {"en": "Maize, beans and squash on river levees, with fish, turtles, clams, dogs and deer from the swamps and rivers of the Gulf coast.", "es": "Maíz, frijol y calabaza en las vegas de los ríos, con peces, tortugas, almejas, perros y venados de los pantanos y ríos de la costa del Golfo."},
+        "family": "other",
+        "langs": [{"en": "Mixe-Zoque, probably", "es": "mixe-zoque, probablemente"}],
+        "beliefs": {"en": "A were-jaguar god, a maize god, a feathered serpent; jade offerings buried in the ground; rulers as go-betweens with the gods.", "es": "Un dios hombre-jaguar, un dios del maíz, una serpiente emplumada; ofrendas de jade enterradas; los gobernantes, puente con los dioses."},
+        "women": {"en": "Women grew and ground maize and wove; noblewomen appear on some carvings beside rulers, but we know little of their rights.", "es": "Las mujeres cultivaban y molían maíz y tejían; algunas nobles aparecen en relieves junto a los gobernantes, pero poco se sabe de sus derechos."},
+        "daily": {"en": "Farming the rich levees after the floods, fishing the rivers by canoe, and working for the chiefs: hauling basalt boulders from the Tuxtla mountains to carve heads and thrones. Houses of poles and thatch.", "es": "Cultivar las vegas fértiles tras las crecidas, pescar en canoa y trabajar para los jefes: arrastrar bloques de basalto desde los Tuxtlas para tallar cabezas y tronos. Casas de palos y palma."},
+        "life": 27,
+        "adult": 50,
+        "child": 45,
+        "gdp": 650,
+        "literacy": 0,
+        "height": 162,
+        "unfree": 0,
+        "war": 1,
+        "pop": 350000
+      },
+      "eras": [
+        {"from": -1500},
+        {"from": -900, "govText": {"en": "San Lorenzo was abandoned around 900 BC and La Venta, on an island in the swamps, became the main Olmec centre, with a great earthen pyramid.", "es": "San Lorenzo fue abandonado hacia 900 a. C. y La Venta, en una isla entre pantanos, fue el gran centro olmeca, con una gran pirámide de tierra."}},
+        {"from": -500, "govText": {"en": "La Venta declined; Olmec ideas lived on in new kingdoms of the Isthmus and in the early Maya and Zapotec states.", "es": "La Venta decayó; las ideas olmecas siguieron vivas en nuevos reinos del istmo y en los primeros estados mayas y zapotecos."}}
+      ],
+      "sources": [
+        "Diehl, The Olmecs: America's First Civilization (2004)",
+        "Pool, Olmec Archaeology and Early Mesoamerica (2007)",
+        "Steckel and Rose (eds.), The Backbone of History: Health and Nutrition in the Western Hemisphere (2002)"
+      ]
+    },
+    {
+      "id": "maya",
+      "name": {"en": "The Maya", "es": "Los mayas"},
+      "names": ["Maya chiefdoms and states", "Maya states", "Maya city-states", "Mayas", "Maya Yucateco", "K'iche'", "Kaqchikel"],
+      "areas": [[-94.2, 14.25, -88.0, 18.5], [-92.5, 17.5, -86.5, 22]],
+      "from": -323,
+      "to": 1600,
+      "base": {
+        "gov": "city-states",
+        "govText": {"en": "Dozens of kingdoms, each under a holy lord (k'uhul ajaw) in a city of temples and palaces; great powers like Tikal and Calakmul fought for control.", "es": "Decenas de reinos, cada uno bajo un señor divino (k'uhul ajaw) en una ciudad de templos y palacios; potencias como Tikal y Calakmul luchaban por el dominio."},
+        "food": "maize",
+        "foodText": {"en": "Maize tortillas, tamales and atole, beans, squash, chili, cacao for the nobles, with deer, turkey, fish and garden fruits like avocado and papaya.", "es": "Tortillas, tamales y atole de maíz, frijol, calabaza, chile, cacao para los nobles, con venado, guajolote, pescado y frutas como aguacate y papaya."},
+        "family": "mayan",
+        "langs": [{"en": "Classic Maya", "es": "maya clásico"}, {"en": "Yucatec Maya", "es": "maya yucateco"}, {"en": "Ch'olan languages", "es": "lenguas ch'oles"}, {"en": "K'iche'", "es": "k'iche'"}],
+        "beliefs": {"en": "Gods of maize, rain and sun; kings offered their own blood to the gods; sacred calendars; ball games; the dead went to Xibalba.", "es": "Muchos dioses del maíz, la lluvia y el sol; los reyes ofrecían su sangre a los dioses; calendarios sagrados; juego de pelota; el Xibalbá."},
+        "women": {"en": "Queens sometimes ruled, like Lady Six Sky of Naranjo; most women ground maize, wove cotton cloth, raised children and kept house gardens.", "es": "A veces gobernaban reinas, como la Señora Seis Cielo de Naranjo; la mayoría molía maíz, tejía algodón, criaba a los hijos y cuidaba el huerto."},
+        "daily": {"en": "Farmers lived in thatched houses around a patio near the fields, giving maize, cloth and labour to their lords. They cleared the forest for milpas, built terraces and raised fields, and went to the city for markets and festivals.", "es": "Los campesinos vivían en casas de palma alrededor de un patio, cerca de sus campos, y daban maíz, tela y trabajo a sus señores. Abrían milpas en la selva, hacían terrazas y campos elevados e iban a la ciudad para mercados y fiestas."},
+        "life": 26,
+        "adult": 50,
+        "child": 45,
+        "gdp": 700,
+        "literacy": 2,
+        "height": 158,
+        "unfree": 5,
+        "war": 2
+      },
+      "eras": [
+        {"from": -323, "gov": "kingdom", "pop": 1000000, "govText": {"en": "Early Maya kings built huge cities in the lowland forests, like El Mirador with pyramids 70 metres high; writing on stone began.", "es": "Los primeros reyes mayas levantaron enormes ciudades en la selva, como El Mirador, con pirámides de 70 metros; comenzó la escritura en piedra."}},
+        {"from": 150, "gov": "kingdom", "war": 1, "govText": {"en": "El Mirador and other great Preclassic cities were abandoned around AD 150; new dynasties rose at Tikal and elsewhere.", "es": "El Mirador y otras grandes ciudades preclásicas fueron abandonadas hacia 150 d. C.; nuevas dinastías surgieron en Tikal y otros lugares."}},
+        {"from": 378, "govText": {"en": "In 378 warriors from Teotihuacan took over Tikal and set up a new dynasty; Maya kingdoms multiplied in the lowlands.", "es": "En 378 guerreros de Teotihuacan tomaron Tikal e impusieron una nueva dinastía; los reinos mayas se multiplicaron en las tierras bajas."}, "pop": 2000000},
+        {"from": 600, "pop": 5000000, "life": 25, "height": 157},
+        {"from": 800, "war": 3, "life": 24, "height": 156, "govText": {"en": "The Classic collapse: wars, droughts and overused land broke the southern kingdoms; between 800 and 950 most lowland cities were abandoned.", "es": "El colapso clásico: guerras, sequías y tierras agotadas quebraron los reinos del sur; entre 800 y 950 casi todas las ciudades fueron abandonadas."}},
+        {"from": 950, "war": 2, "pop": 1500000, "life": 26, "govText": {"en": "Chichen Itza in Yucatán ruled through a council of lords and great trade by sea in salt, cotton, cacao and obsidian.", "es": "Chichén Itzá en Yucatán gobernaba mediante un consejo de señores y un gran comercio marítimo de sal, algodón, cacao y obsidiana."}},
+        {"from": 1200, "govText": {"en": "Mayapán, a walled city ruled by a league of lords, led northern Yucatán; in the highlands the K'iche' built a kingdom.", "es": "Mayapán, ciudad amurallada gobernada por una liga de señores, dirigía el norte de Yucatán; en las tierras altas los k'iche' formaron un reino."}},
+        {"from": 1450, "govText": {"en": "After Mayapán fell around 1450, Yucatán split into some 16 small states; the K'iche' and Kaqchikel kingdoms fought in the highlands.", "es": "Tras la caída de Mayapán hacia 1450, Yucatán se dividió en unos 16 pequeños estados; los reinos k'iche' y kaqchikel guerreaban en las tierras altas."}, "langs": [{"en": "Yucatec Maya", "es": "maya yucateco"}, {"en": "K'iche'", "es": "k'iche'"}, {"en": "Kaqchikel", "es": "kaqchikel"}, {"en": "Q'eqchi'", "es": "q'eqchi'"}, {"en": "Mam", "es": "mam"}], "pop": 2000000},
+        {"from": 1520, "war": 3, "life": 20, "govText": {"en": "Smallpox came before the Spaniards; from 1524 Pedro de Alvarado conquered the highland kingdoms and from 1527 the Montejos fought for Yucatán.", "es": "La viruela llegó antes que los españoles; desde 1524 Pedro de Alvarado conquistó los reinos de las tierras altas y desde 1527 los Montejo lucharon por Yucatán."}},
+        {"from": 1546, "gov": "colony", "war": 2, "life": 22, "unfree": 20, "literacy": 3, "pop": 800000, "govText": {"en": "Spanish rule with Maya towns under their own nobles, paying tribute in cotton cloth, wax and maize and labour; the Itzá in Petén stayed free until 1697.", "es": "Dominio español, con pueblos mayas bajo sus propios nobles que pagaban tributo en mantas, cera, maíz y trabajo; los itzáes del Petén siguieron libres hasta 1697."}, "beliefs": {"en": "Friars forced Catholicism on the Maya and burned their books in 1562, but many kept old rites to the rain gods in the fields.", "es": "Los frailes impusieron el catolicismo y quemaron los libros mayas en 1562, pero muchos siguieron con ritos a los dioses de la lluvia en las milpas."}}
+      ],
+      "sources": [
+        "Sharer and Traxler, The Ancient Maya (6th ed. 2006)",
+        "Martin and Grube, Chronicle of the Maya Kings and Queens (2nd ed. 2008)",
+        "Farriss, Maya Society under Colonial Rule (1984)",
+        "Whittington and Reed (eds.), Bones of the Maya: Studies of Ancient Skeletons (1997)",
+        "Steckel and Rose (eds.), The Backbone of History: Health and Nutrition in the Western Hemisphere (2002)"
+      ]
+    },
+    {
+      "id": "teotihuacan",
+      "name": {"en": "Teotihuacan", "es": "Teotihuacan"},
+      "names": ["Teotihuacan"],
+      "from": -323,
+      "to": 700,
+      "base": {
+        "gov": "city-states",
+        "govText": {"en": "A huge city ruled perhaps by a council of noble families rather than a single king; no ruler's portrait has ever been found there.", "es": "Una enorme ciudad gobernada quizá por un consejo de familias nobles y no por un rey; nunca se ha hallado el retrato de un gobernante."},
+        "food": "maize",
+        "foodText": {"en": "Maize, beans, squash, amaranth and chili from irrigated fields around the city, with turkey, dog, deer, rabbit, and pulque from maguey.", "es": "Maíz, frijol, calabaza, amaranto y chile de campos regados alrededor de la ciudad, con guajolote, perro, venado, conejo y pulque de maguey."},
+        "family": "other",
+        "langs": [{"en": "Unknown, perhaps Nahua or Totonac", "es": "desconocida, quizá náhuatl o totonaca"}, {"en": "Zapotec, in one district", "es": "zapoteco, en un barrio"}],
+        "beliefs": {"en": "The Storm God, the Feathered Serpent and a Great Goddess; the city was built as a sacred map, with pyramids of the Sun and Moon.", "es": "El Dios de la Tormenta, la Serpiente Emplumada y una Gran Diosa; la ciudad era un mapa sagrado, con pirámides del Sol y la Luna."},
+        "women": {"en": "Women wove, cooked and made pottery in the apartment compounds; a Great Goddess was central to the city's religion.", "es": "Las mujeres tejían, cocinaban y hacían cerámica en los conjuntos habitacionales; una Gran Diosa era central en la religión de la ciudad."},
+        "daily": {"en": "Some 100,000 people lived in about 2,000 stone apartment compounds with painted walls, each home to several families. Many worked obsidian or made pottery; others walked out each day to the fields.", "es": "Unas 100.000 personas vivían en unos 2.000 conjuntos de departamentos de piedra con muros pintados, cada uno con varias familias. Muchos trabajaban la obsidiana o la cerámica; otros salían cada día a los campos."},
+        "life": 24,
+        "adult": 50,
+        "child": 48,
+        "gdp": 750,
+        "literacy": 1,
+        "height": 160,
+        "unfree": 0,
+        "war": 1
+      },
+      "eras": [
+        {"from": -323, "gov": "chiefdom", "gdp": 650, "life": 27, "child": 42, "govText": {"en": "Teotihuacan and its rival Cuicuilco were growing towns in the Valley of Mexico, led by chiefs and priests.", "es": "Teotihuacan y su rival Cuicuilco eran pueblos en crecimiento en el valle de México, guiados por jefes y sacerdotes."}},
+        {"from": -100, "gov": "chiefdom", "gdp": 700, "life": 26, "child": 44, "govText": {"en": "After the volcano Xitle buried Cuicuilco, people flocked to Teotihuacan; its rulers began the great Avenue of the Dead and the Pyramid of the Sun.", "es": "Tras sepultar el volcán Xitle a Cuicuilco, la gente se volcó a Teotihuacan; sus gobernantes iniciaron la Calzada de los Muertos y la Pirámide del Sol."}},
+        {"from": 100, "pop": 100000},
+        {"from": 250, "pop": 500000, "govText": {"en": "At its height, about 100,000 people lived in the city, which ruled the Valley of Mexico and sent warriors and traders as far as the Maya kingdoms.", "es": "En su apogeo, unas 100.000 personas vivían en la ciudad, que dominaba el valle de México y enviaba guerreros y comerciantes hasta los reinos mayas."}},
+        {"from": 550, "war": 2, "life": 23, "govText": {"en": "Around 550 the centre of the city was burned, perhaps in a revolt against the elite; the city shrank and lost its power.", "es": "Hacia 550 el centro de la ciudad fue incendiado, quizá en una revuelta contra la élite; la ciudad se redujo y perdió su poder."}, "pop": 40000}
+      ],
+      "sources": [
+        "Cowgill, Ancient Teotihuacan: Early Urbanism in Central Mexico (2015)",
+        "Storey, Life and Death in the Ancient City of Teotihuacan (1992)",
+        "Steckel and Rose (eds.), The Backbone of History: Health and Nutrition in the Western Hemisphere (2002)"
+      ]
+    },
+    {
+      "id": "monte-alban",
+      "name": {"en": "The Zapotecs of Monte Albán", "es": "Los zapotecos de Monte Albán"},
+      "names": ["Monte Albán"],
+      "from": -323,
+      "to": 700,
+      "base": {
+        "gov": "kingdom",
+        "govText": {"en": "A Zapotec king and nobles ruled from Monte Albán, a city built on a levelled mountaintop above the Valley of Oaxaca, with priests in its temples.", "es": "Un rey y nobles zapotecos gobernaban desde Monte Albán, ciudad construida sobre un cerro aplanado sobre el valle de Oaxaca, con sacerdotes en sus templos."},
+        "food": "maize",
+        "foodText": {"en": "Maize, beans, squash and chili from valley fields watered by wells and small canals, with deer, rabbit, dog and turkey.", "es": "Maíz, frijol, calabaza y chile de los campos del valle regados con pozos y pequeños canales, con venado, conejo, perro y guajolote."},
+        "family": "oto-manguean",
+        "langs": [{"en": "Zapotec", "es": "zapoteco"}],
+        "beliefs": {"en": "Cocijo, the god of lightning and rain; ancestors honoured in painted tombs with urns; a 260-day sacred calendar.", "es": "Cocijo, dios del rayo y la lluvia; ancestros honrados en tumbas pintadas con urnas; un calendario sagrado de 260 días."},
+        "women": {"en": "Noble marriages joined ruling families, and noblewomen appear in tomb paintings; farming women ground maize and wove cotton.", "es": "Los matrimonios nobles unían familias gobernantes, y nobles aparecen en pinturas de tumbas; las campesinas molían maíz y tejían algodón."},
+        "daily": {"en": "Up before dawn to grind soaked maize on the metate for tortillas, the work of women for hours each day; men hoed the milpa with digging sticks. Houses of adobe or wattle and thatch, a sweat bath, markets every few days.", "es": "Levantarse antes del alba para moler el nixtamal en el metate y hacer tortillas, horas de trabajo de las mujeres; los hombres cultivaban la milpa con coa. Casas de adobe o bajareque y paja, temazcal y tianguis cada pocos días."},
+        "life": 26,
+        "adult": 50,
+        "child": 45,
+        "gdp": 700,
+        "literacy": 1,
+        "height": 162,
+        "unfree": 0,
+        "war": 2,
+        "pop": 100000
+      },
+      "eras": [
+        {"from": -323},
+        {"from": 200, "war": 1, "pop": 150000, "govText": {"en": "Monte Albán, with perhaps 20,000 people, ruled the Valley of Oaxaca and kept friendly ties with Teotihuacan.", "es": "Monte Albán, con quizá 20.000 habitantes, dominaba el valle de Oaxaca y tenía lazos amistosos con Teotihuacan."}},
+        {"from": 600, "war": 2, "govText": {"en": "Monte Albán declined after 600 and the valley split into small rival kingdoms around towns like Lambityeco and Mitla.", "es": "Monte Albán decayó tras 600 y el valle se dividió en pequeños reinos rivales en torno a pueblos como Lambityeco y Mitla."}}
+      ],
+      "sources": [
+        "Marcus and Flannery, Zapotec Civilization: How Urban Society Evolved in Mexico's Oaxaca Valley (1996)",
+        "Blanton, Kowalewski, Feinman and Finsten, Ancient Mesoamerica: A Comparison of Change in Three Regions (2nd ed. 1993)",
+        "Steckel and Rose (eds.), The Backbone of History: Health and Nutrition in the Western Hemisphere (2002)"
+      ]
+    },
+    {
+      "id": "veracruz-classic",
+      "name": {"en": "Classic Veracruz and El Tajín", "es": "Veracruz clásico y El Tajín"},
+      "names": ["Veracruz civilization"],
+      "from": 400,
+      "to": 900,
+      "base": {
+        "gov": "kingdom",
+        "govText": {"en": "Small kingdoms along the Gulf coast; the greatest, El Tajín, was ruled by kings shown in carvings at ball games and sacrifices.", "es": "Pequeños reinos en la costa del Golfo; el mayor, El Tajín, era gobernado por reyes retratados en relieves de juegos de pelota y sacrificios."},
+        "food": "maize",
+        "foodText": {"en": "Maize, beans and squash, cotton, vanilla and cacao grown in the warm, wet lowlands, with fish, turtles and deer.", "es": "Maíz, frijol y calabaza, algodón, vainilla y cacao cultivados en las tierras bajas cálidas y húmedas, con pescado, tortugas y venado."},
+        "family": "other",
+        "langs": [{"en": "Totonac", "es": "totonaco"}, {"en": "Huastec", "es": "huasteco"}],
+        "beliefs": {"en": "The ball game was sacred, with yokes and palmas of carved stone; some players were sacrificed; gods of rain and pulque.", "es": "El juego de pelota era sagrado, con yugos y palmas de piedra tallada; algunos jugadores eran sacrificados; dioses de la lluvia y el pulque."},
+        "women": {"en": "Women farmed, spun and wove fine cotton cloth, which was traded far; smiling clay figures show women and children.", "es": "Las mujeres cultivaban, hilaban y tejían finas telas de algodón, que se comerciaban lejos; figurillas sonrientes muestran mujeres y niños."},
+        "daily": {"en": "Up before dawn to grind soaked maize on the metate for tortillas, the work of women for hours each day; men hoed the milpa with digging sticks. Houses of adobe or wattle and thatch, a sweat bath, markets every few days.", "es": "Levantarse antes del alba para moler el nixtamal en el metate y hacer tortillas, horas de trabajo de las mujeres; los hombres cultivaban la milpa con coa. Casas de adobe o bajareque y paja, temazcal y tianguis cada pocos días."},
+        "life": 26,
+        "adult": 50,
+        "child": 45,
+        "gdp": 700,
+        "literacy": 0,
+        "height": 161,
+        "unfree": 0,
+        "war": 2
+      },
+      "eras": [
+        {"from": 400},
+        {"from": 600, "govText": {"en": "El Tajín grew into the leading city of the coast, with at least 17 ball courts and the Pyramid of the Niches.", "es": "El Tajín se volvió la principal ciudad de la costa, con al menos 17 juegos de pelota y la Pirámide de los Nichos."}}
+      ],
+      "sources": [
+        "Koontz, Lightning Gods and Feathered Serpents: The Public Sculpture of El Tajín (2009)",
+        "Evans, Ancient Mexico and Central America (3rd ed. 2013)"
+      ]
+    },
+    {
+      "id": "central-mexico-epiclassic",
+      "name": {"en": "City-states of central Mexico after Teotihuacan", "es": "Ciudades-estado del centro de México después de Teotihuacan"},
+      "names": ["Mesoamerican city-states and chiefdoms"],
+      "from": 700,
+      "to": 1200,
+      "base": {
+        "gov": "city-states",
+        "govText": {"en": "Rival hilltop cities with walls, like Xochicalco and Cacaxtla, each under its own lords, competing for trade after Teotihuacan's fall.", "es": "Ciudades rivales amuralladas en lo alto de cerros, como Xochicalco y Cacaxtla, cada una con sus señores, compitiendo por el comercio tras caer Teotihuacan."},
+        "food": "maize",
+        "foodText": {"en": "Maize tortillas and tamales, beans, squash, amaranth and chili, with turkey, dog, deer, fish from the lakes and pulque.", "es": "Tortillas y tamales de maíz, frijol, calabaza, amaranto y chile, con guajolote, perro, venado, pescado de los lagos y pulque."},
+        "family": "other",
+        "langs": [{"en": "Otomí", "es": "otomí"}, {"en": "Nahuatl", "es": "náhuatl"}, {"en": "Popoloca", "es": "popoloca"}],
+        "beliefs": {"en": "The Feathered Serpent, Quetzalcoatl, became a god of rulers; jaguar and eagle warriors; temples on high platforms.", "es": "La Serpiente Emplumada, Quetzalcóatl, se volvió gran dios de los gobernantes; guerreros jaguar y águila; templos sobre altas plataformas."},
+        "women": {"en": "Women ground maize, wove and sold goods in markets; marriages joined noble houses of different towns.", "es": "Las mujeres molían maíz, tejían y vendían en los mercados; los matrimonios unían casas nobles de distintos pueblos."},
+        "daily": {"en": "Up before dawn to grind soaked maize on the metate for tortillas, the work of women for hours each day; men hoed the milpa with digging sticks. Houses of adobe or wattle and thatch, a sweat bath, markets every few days.", "es": "Levantarse antes del alba para moler el nixtamal en el metate y hacer tortillas, horas de trabajo de las mujeres; los hombres cultivaban la milpa con coa. Casas de adobe o bajareque y paja, temazcal y tianguis cada pocos días."},
+        "life": 26,
+        "adult": 50,
+        "child": 45,
+        "gdp": 700,
+        "literacy": 1,
+        "height": 160,
+        "unfree": 3,
+        "war": 2
+      },
+      "eras": [
+        {"from": 700}
+      ],
+      "sources": [
+        "Smith, The Aztecs (3rd ed. 2012)",
+        "Evans, Ancient Mexico and Central America (3rd ed. 2013)",
+        "Blanton, Kowalewski, Feinman and Finsten, Ancient Mesoamerica: A Comparison of Change in Three Regions (2nd ed. 1993)"
+      ]
+    },
+    {
+      "id": "toltec",
+      "name": {"en": "The Toltecs of Tula", "es": "Los toltecas de Tula"},
+      "names": ["Toltec Empire"],
+      "from": 800,
+      "to": 1200,
+      "base": {
+        "gov": "kingdom",
+        "govText": {"en": "Kings and warrior orders ruled from Tula, a city of perhaps 40,000 north of the Valley of Mexico; later peoples remembered them as masters of all arts.", "es": "Reyes y órdenes guerreras gobernaban desde Tula, ciudad de quizá 40.000 habitantes al norte del valle de México; después se les recordó como maestros de las artes."},
+        "food": "maize",
+        "foodText": {"en": "Maize, beans, squash and chili from irrigated and terraced fields, maguey for pulque and fibre, with turkey, rabbit and deer.", "es": "Maíz, frijol, calabaza y chile de campos regados y terrazas, maguey para pulque y fibra, con guajolote, conejo y venado."},
+        "family": "uto-aztecan",
+        "langs": [{"en": "Nahuatl", "es": "náhuatl"}, {"en": "Otomí", "es": "otomí"}],
+        "beliefs": {"en": "Quetzalcoatl and the war god Tezcatlipoca; stone warriors, skull racks and chacmool statues that held offerings for the gods.", "es": "Quetzalcóatl y el dios guerrero Tezcatlipoca; guerreros de piedra, tzompantlis y esculturas de chac mool que recibían ofrendas."},
+        "women": {"en": "Women ran the household, wove cloth for tribute and markets, and made pottery; nobles had several wives.", "es": "Las mujeres dirigían la casa, tejían tela para el tributo y el mercado y hacían cerámica; los nobles tenían varias esposas."},
+        "daily": {"en": "Up before dawn to grind soaked maize on the metate for tortillas, the work of women for hours each day; men hoed the milpa with digging sticks. Houses of adobe or wattle and thatch, a sweat bath, markets every few days.", "es": "Levantarse antes del alba para moler el nixtamal en el metate y hacer tortillas, horas de trabajo de las mujeres; los hombres cultivaban la milpa con coa. Casas de adobe o bajareque y paja, temazcal y tianguis cada pocos días."},
+        "life": 26,
+        "adult": 50,
+        "child": 45,
+        "gdp": 700,
+        "literacy": 1,
+        "height": 160,
+        "unfree": 3,
+        "war": 2,
+        "pop": 400000
+      },
+      "eras": [
+        {"from": 800},
+        {"from": 1150, "war": 3, "govText": {"en": "Tula was burned and abandoned around 1150, perhaps in civil war or drought; Chichimec newcomers from the north moved in.", "es": "Tula fue incendiada y abandonada hacia 1150, quizá por guerra civil o sequía; llegaron chichimecas del norte."}}
+      ],
+      "sources": [
+        "Healan and Cobean (eds.), Tula (2nd ed., in Spanish, 2012)",
+        "Smith, The Aztecs (3rd ed. 2012)",
+        "Diehl, Tula: The Toltec Capital of Ancient Mexico (1983)"
+      ]
+    },
+    {
+      "id": "oaxaca-kingdoms",
+      "name": {"en": "Mixtec and Zapotec kingdoms", "es": "Reinos mixtecos y zapotecos"},
+      "names": ["Mixtec Empire", "Zapotec Empire", "Mixtecs"],
+      "areas": [[-98.5, 15.5, -94.0, 17.4]],
+      "from": 800,
+      "to": 1530,
+      "base": {
+        "gov": "kingdom",
+        "govText": {"en": "Dozens of small kingdoms, each ruled by a lord and lady of royal blood; marriages and wars joined them in shifting alliances.", "es": "Decenas de pequeños reinos, cada uno gobernado por un señor y una señora de sangre real; matrimonios y guerras los unían en alianzas cambiantes."},
+        "food": "maize",
+        "foodText": {"en": "Maize, beans, squash and chili grown on terraces built across whole valleys, with turkeys, deer, rabbits, cacao for nobles and cochineal dye.", "es": "Maíz, frijol, calabaza y chile en terrazas que cubrían valles enteros, con guajolotes, venados, conejos, cacao para los nobles y grana cochinilla."},
+        "family": "oto-manguean",
+        "langs": [{"en": "Mixtec", "es": "mixteco"}, {"en": "Zapotec", "es": "zapoteco"}, {"en": "Chatino", "es": "chatino"}, {"en": "Mazatec", "es": "mazateco"}],
+        "beliefs": {"en": "Many gods of rain, wind and ancestors; painted deerskin books told the deeds of kings like Eight Deer Jaguar Claw.", "es": "Muchos dioses de la lluvia, el viento y los ancestros; libros pintados en piel de venado narraban hazañas de reyes como Ocho Venado Garra de Jaguar."},
+        "women": {"en": "Royal women could rule kingdoms in their own right and appear in the codices beside their husbands; ordinary women wove and ground maize.", "es": "Las mujeres de la realeza podían gobernar reinos por derecho propio y aparecen en los códices junto a sus esposos; las comunes tejían y molían maíz."},
+        "daily": {"en": "Up before dawn to grind soaked maize on the metate for tortillas, the work of women for hours each day; men hoed the milpa with digging sticks. Houses of adobe or wattle and thatch, a sweat bath, markets every few days.", "es": "Levantarse antes del alba para moler el nixtamal en el metate y hacer tortillas, horas de trabajo de las mujeres; los hombres cultivaban la milpa con coa. Casas de adobe o bajareque y paja, temazcal y tianguis cada pocos días."},
+        "life": 26,
+        "adult": 50,
+        "child": 45,
+        "gdp": 700,
+        "literacy": 1,
+        "height": 160,
+        "unfree": 5,
+        "war": 2,
+        "pop": 800000
+      },
+      "eras": [
+        {"from": 800},
+        {"from": 1458, "war": 3, "govText": {"en": "The Aztecs conquered much of Oaxaca from 1458, taking tribute in gold, cloth and cochineal; local kings kept ruling under them.", "es": "Los mexicas conquistaron buena parte de Oaxaca desde 1458 y cobraban tributo en oro, tela y grana; los reyes locales siguieron gobernando bajo ellos."}},
+        {"from": 1521, "war": 3, "life": 20, "govText": {"en": "Spaniards conquered Oaxaca in 1521–1522; epidemics killed most people within a few decades.", "es": "Los españoles conquistaron Oaxaca en 1521–1522; las epidemias mataron a la mayoría de la gente en pocas décadas."}}
+      ],
+      "sources": [
+        "Spores, The Mixtec Kings and Their People (1967)",
+        "Joyce, Mixtecs, Zapotecs, and Chatinos: Ancient Peoples of Southern Mexico (2010)",
+        "Blanton, Kowalewski, Feinman and Finsten, Ancient Mesoamerica: A Comparison of Change in Three Regions (2nd ed. 1993)"
+      ]
+    },
+    {
+      "id": "aztec",
+      "name": {"en": "The Aztec Empire", "es": "El Imperio mexica"},
+      "names": ["Aztec Empire", "Mexihcah (Triple Alliance)", "Nahua (Mexico)", "Nahua ( Morelos, Puebla, Tlaxcala, Veracruz, Hidalgo, San Luis Potosi)"],
+      "areas": [[-100.6, 17.4, -96.2, 21.0], [-99.0, 20.5, -97.0, 22.6]],
+      "from": 1428,
+      "to": 1521,
+      "base": {
+        "gov": "empire",
+        "govText": {"en": "The Triple Alliance of Tenochtitlan, Texcoco and Tlacopan, led by the Mexica emperor (huey tlatoani), took tribute from hundreds of city-states.", "es": "La Triple Alianza de Tenochtitlan, Texcoco y Tlacopan, dirigida por el huey tlatoani mexica, cobraba tributo a cientos de ciudades-estado."},
+        "food": "maize",
+        "foodText": {"en": "Maize tortillas and tamales, beans, squash, chili, amaranth and tomatoes; fish, ducks and algae from the lakes; turkey and dog; cacao for nobles.", "es": "Tortillas y tamales, frijol, calabaza, chile, amaranto y jitomate; pescado, patos y algas de los lagos; guajolote y perro; cacao para los nobles."},
+        "family": "uto-aztecan",
+        "langs": [{"en": "Nahuatl", "es": "náhuatl"}, {"en": "Otomí", "es": "otomí"}, {"en": "Totonac", "es": "totonaco"}, {"en": "Mixtec", "es": "mixteco"}, {"en": "Matlatzinca", "es": "matlatzinca"}],
+        "beliefs": {"en": "Huitzilopochtli, god of sun and war, Tlaloc of rain, Quetzalcoatl; human sacrifice to keep the sun moving; feasts every 20 days.", "es": "Huitzilopochtli, dios del sol y la guerra, Tláloc de la lluvia, Quetzalcóatl; sacrificios humanos para mover el sol; fiestas cada 20 días."},
+        "women": {"en": "Women could own land and goods, sell in markets and work as priestesses, midwives or doctors; childbirth was honoured as a battle.", "es": "Las mujeres podían poseer tierras y bienes, vender en los mercados y ser sacerdotisas, parteras o médicas; el parto se honraba como una batalla."},
+        "daily": {"en": "Commoners farmed chinampa gardens in the lakes or paid tribute in maize and cloth; every boy went to school. Tenochtitlan had 200,000 people, canals and a vast market at Tlatelolco.", "es": "Los macehuales cultivaban chinampas en los lagos o pagaban tributo en maíz y mantas; todo niño iba a la escuela. Tenochtitlan tenía 200.000 habitantes, canales y un gran mercado en Tlatelolco."},
+        "life": 26,
+        "adult": 50,
+        "child": 45,
+        "gdp": 750,
+        "literacy": 2,
+        "height": 160,
+        "unfree": 5,
+        "war": 2,
+        "pop": 5000000
+      },
+      "eras": [
+        {"from": 1428},
+        {"from": 1519, "war": 3, "life": 18, "govText": {"en": "Hernán Cortés and tens of thousands of Tlaxcalan and other Native allies besieged Tenochtitlan; smallpox struck in 1520 and the city fell in August 1521.", "es": "Hernán Cortés y decenas de miles de aliados tlaxcaltecas y de otros pueblos sitiaron Tenochtitlan; la viruela llegó en 1520 y la ciudad cayó en agosto de 1521."}}
+      ],
+      "sources": [
+        "Smith, The Aztecs (3rd ed. 2012)",
+        "Berdan, Aztec Archaeology and Ethnohistory (2014)",
+        "Townsend, Fifth Sun: A New History of the Aztecs (2019)",
+        "Steckel and Rose (eds.), The Backbone of History: Health and Nutrition in the Western Hemisphere (2002)"
+      ]
+    },
+    {
+      "id": "purepecha",
+      "name": {"en": "The Purépecha kingdom", "es": "El reino purépecha"},
+      "names": ["P’urhépecha"],
+      "areas": [[-103.6, 17.7, -100.4, 20.2]],
+      "from": 1350,
+      "to": 1530,
+      "base": {
+        "gov": "kingdom",
+        "govText": {"en": "A king, the cazonci, ruled from Tzintzuntzan by Lake Pátzcuaro over many peoples; the Aztecs never beat him in war.", "es": "Un rey, el cazonci, gobernaba desde Tzintzuntzan, junto al lago de Pátzcuaro, a muchos pueblos; los mexicas nunca lo vencieron."},
+        "food": "maize",
+        "foodText": {"en": "Maize, beans and squash, with whitefish and ducks from the lakes, deer and rabbit, and fruits from the hot lowlands.", "es": "Maíz, frijol y calabaza, con pescado blanco y patos de los lagos, venado y conejo, y frutas de tierra caliente."},
+        "family": "isolate",
+        "langs": [{"en": "Purépecha", "es": "purépecha"}, {"en": "Nahuatl", "es": "náhuatl"}, {"en": "Otomí", "es": "otomí"}],
+        "beliefs": {"en": "Curicaueri, the fire and sun god, and the mother goddess Xaratanga; great fires kept burning on the temple platforms (yácatas).", "es": "Curicaueri, dios del fuego y el sol, y la diosa madre Xaratanga; grandes fogatas ardían en las plataformas de los templos (yácatas)."},
+        "women": {"en": "Women wove, made pottery and ground maize; the king had many wives, and noble daughters were given to seal alliances.", "es": "Las mujeres tejían, hacían cerámica y molían maíz; el rey tenía muchas esposas, y las hijas nobles se entregaban para sellar alianzas."},
+        "daily": {"en": "Farming the lake shores and hills, fishing in canoes with butterfly nets, working copper and bronze, the best in Mesoamerica; tribute in cloth, copper and food went to the king.", "es": "Cultivar las orillas y cerros, pescar en canoas con redes de mariposa, trabajar cobre y bronce, los mejores de Mesoamérica; el tributo en mantas, cobre y comida iba al rey."},
+        "life": 26,
+        "adult": 50,
+        "child": 45,
+        "gdp": 700,
+        "literacy": 0,
+        "height": 161,
+        "unfree": 3,
+        "war": 2,
+        "pop": 1300000
+      },
+      "eras": [
+        {"from": 1350},
+        {"from": 1522, "gov": "colony", "war": 3, "life": 20, "govText": {"en": "The cazonci submitted to Spain in 1522; in 1530 Nuño de Guzmán had him burned to seize his gold.", "es": "El cazonci se sometió a España en 1522; en 1530 Nuño de Guzmán lo mandó quemar para quedarse con su oro."}}
+      ],
+      "sources": [
+        "Pollard, Taríacuri's Legacy: The Prehispanic Tarascan State (1993)",
+        "Warren, The Conquest of Michoacán (1985)"
+      ]
+    },
+    {
+      "id": "mesoamerica-other",
+      "name": {"en": "Peoples of western and southern Mesoamerica", "es": "Pueblos del occidente y del sur de Mesoamérica"},
+      "names": ["Tecuexe", "Caxcane", "Otomies"],
+      "areas": [[-106, 13, -86, 23.5], [-87.8, 10.3, -85, 13]],
+      "from": 1492,
+      "to": 1600,
+      "base": {
+        "gov": "chiefdom",
+        "govText": {"en": "Many small lordships and chiefdoms, some paying tribute to the Aztecs or Purépecha, others free in the hills and on the coasts.", "es": "Muchos pequeños señoríos y cacicazgos, algunos tributarios de los mexicas o los purépechas, otros libres en las sierras y las costas."},
+        "food": "maize",
+        "foodText": {"en": "Maize, beans, squash and chili, with cacao and cotton on the hot coasts, fish and shellfish, deer and turkeys.", "es": "Maíz, frijol, calabaza y chile, con cacao y algodón en las costas cálidas, pescado y mariscos, venado y guajolote."},
+        "family": "other",
+        "langs": [{"en": "Nahuatl", "es": "náhuatl"}, {"en": "Otomí", "es": "otomí"}, {"en": "Mixe", "es": "mixe"}, {"en": "Lenca", "es": "lenca"}, {"en": "Chorotega", "es": "chorotega"}],
+        "beliefs": {"en": "Local gods of rain, maize and mountains, sacred calendars, ball games and offerings of copal incense, blood and food.", "es": "Dioses locales de la lluvia, el maíz y los cerros, calendarios sagrados, juego de pelota y ofrendas de copal, sangre y comida."},
+        "women": {"en": "Women ground maize, wove and sold in markets; in some towns noblewomen ruled as lords.", "es": "Las mujeres molían maíz, tejían y vendían en los mercados; en algunos pueblos las nobles gobernaban como señoras."},
+        "daily": {"en": "Up before dawn to grind soaked maize on the metate for tortillas, the work of women for hours each day; men hoed the milpa with digging sticks. Houses of adobe or wattle and thatch, a sweat bath, markets every few days.", "es": "Levantarse antes del alba para moler el nixtamal en el metate y hacer tortillas, horas de trabajo de las mujeres; los hombres cultivaban la milpa con coa. Casas de adobe o bajareque y paja, temazcal y tianguis cada pocos días."},
+        "life": 26,
+        "adult": 50,
+        "child": 45,
+        "gdp": 700,
+        "literacy": 0,
+        "height": 160,
+        "unfree": 3,
+        "war": 2
+      },
+      "eras": [
+        {"from": 1492},
+        {"from": 1522, "gov": "colony", "war": 3, "life": 20, "unfree": 25, "govText": {"en": "Spanish conquerors took the land town by town, handing the people out in encomiendas; the Caxcanes and their allies rose in the Mixtón War of 1540–1542.", "es": "Los conquistadores españoles tomaron la tierra pueblo a pueblo y repartieron a la gente en encomiendas; los caxcanes y sus aliados se alzaron en la guerra del Mixtón (1540–1542)."}}
+      ],
+      "sources": [
+        "Gerhard, A Guide to the Historical Geography of New Spain (rev. ed. 1993)",
+        "Adams and MacLeod (eds.), The Cambridge History of the Native Peoples of the Americas, Vol. II: Mesoamerica (2000)",
+        "Denevan (ed.), The Native Population of the Americas in 1492 (2nd ed. 1992)"
+      ]
     }
   ]
 }
