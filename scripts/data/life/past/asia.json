@@ -368,7 +368,7 @@
       ]
     },
     {
-      "id": "tonga",
+      "id": "tui-tonga",
       "name": { "en": "Tonga" },
       "names": ["Tuʻi Tonga Empire"],
       "from": 500, "to": 1815,
@@ -834,7 +834,7 @@
       "id": "yue-peoples",
       "name": { "en": "The Yue and other peoples of southern China", "es": "Los yue y otros pueblos del sur de China" },
       "names": ["Thai", "Wu", "Yue", "Min-Yue", "Nan-Yue"],
-      "from": -2000, "to": -111,
+      "from": -2000, "to": -100,
       "base": {
         "gov": "chiefdom",
         "govText": { "en": "Many tribes and chiefdoms of the 'Hundred Yue': villages under chiefs, some later joined into kingdoms with Chinese-style courts.", "es": "Muchas tribus y jefaturas de los \"Cien Yue\": aldeas con jefes, algunas unidas después en reinos con cortes al estilo chino." },
@@ -3224,7 +3224,7 @@
       "id": "dutch-ceylon",
       "name": { "en": "Dutch Ceylon", "es": "El Ceilán holandés" },
       "names": ["Ceylon (Dutch)"],
-      "from": 1640, "to": 1796,
+      "from": 1640, "to": 1802,
       "base": {
         "gov": "colony",
         "govText": { "en": "The Dutch East India Company took the coasts of Ceylon from the Portuguese by 1658 and ruled them from Colombo for the cinnamon trade.", "es": "La Compañía Holandesa de las Indias Orientales quitó las costas de Ceilán a los portugueses hacia 1658 y las gobernó desde Colombo por el comercio de la canela." },
@@ -3238,7 +3238,13 @@
         "life": 28, "adult": 50, "child": 45, "gdp": 1000, "literacy": 8, "height": 162, "unfree": 10, "war": 1
       },
       "eras": [
-        { "from": 1640 }
+        { "from": 1640 },
+        {
+          "from": 1796,
+          "govText": { "en": "Britain took the Dutch forts and coasts of Ceylon in 1796 and ruled them first through the East India Company, then as a crown colony from 1802.", "es": "Gran Bretaña tomó los fuertes y costas holandeses de Ceilán en 1796 y los gobernó primero con la Compañía de las Indias Orientales y desde 1802 como colonia de la corona." },
+          "langs": [{ "en": "Sinhala", "es": "cingalés" }, { "en": "Tamil", "es": "tamil" }, { "en": "Dutch", "es": "neerlandés" }, { "en": "English", "es": "inglés" }],
+          "war": 1
+        }
       ],
       "sources": [
         "Arasaratnam, Dutch Power in Ceylon, 1658–1687 (1958)",
@@ -3342,6 +3348,1020 @@
       "sources": [
         "Aris, The Raven Crown: The Origins of Buddhist Monarchy in Bhutan (1994)",
         "Phuntsho, The History of Bhutan (2013)"
+      ]
+    },
+    {
+      "id": "austroasiatic-rice-farmers",
+      "name": { "en": "Early rice farmers of Southeast Asia", "es": "Los primeros arroceros del sudeste asiático" },
+      "names": ["Austro-Asiatic rice cultures", "Mon-Khmer"],
+      "from": -2000, "to": -200,
+      "base": {
+        "gov": "chiefdom",
+        "govText": { "en": "Farming villages led by elders and headmen; in the Bronze Age some chiefs grew rich from metal and were buried with it.", "es": "Aldeas campesinas guiadas por ancianos y jefes; en la Edad del Bronce algunos jefes se enriquecieron con el metal y fueron enterrados con él." },
+        "food": "rice",
+        "foodText": { "en": "Rice and millet, taro and yams, pigs, chickens and dogs, fish and shellfish, and game from the forests.", "es": "Arroz y mijo, taro y ñames, cerdos, gallinas y perros, pescado y mariscos, y caza de los bosques." },
+        "family": "austroasiatic",
+        "langs": [{ "en": "Mon-Khmer languages", "es": "lenguas mon-jemer" }, { "en": "Munda languages", "es": "lenguas munda" }, { "en": "Vietic languages", "es": "lenguas viéticas" }],
+        "beliefs": { "en": "Spirits of the rice, the forest and the dead; the dead were buried with pots, beads and later bronze.", "es": "Espíritus del arroz, del bosque y de los muertos; a los muertos se los enterraba con vasijas, cuentas y más tarde bronce." },
+        "women": { "en": "Women planted and harvested rice, made pottery and wove; rich graves of women at sites like Ban Non Wat show some had high standing.", "es": "Las mujeres sembraban y cosechaban arroz, hacían cerámica y tejían; ricas tumbas de mujeres en sitios como Ban Non Wat muestran que algunas tenían alto rango." },
+        "daily": { "en": "Villagers grew rice in wet fields along the rivers, raised pigs and cattle, fished and hunted; from about 1000 BC they cast bronze and traded salt and shells.", "es": "Los aldeanos cultivaban arroz en campos húmedos junto a los ríos, criaban cerdos y vacas, pescaban y cazaban; desde el 1000 a. C. fundían bronce y comerciaban sal y conchas." },
+        "life": 27, "adult": 48, "child": 45, "gdp": 650, "literacy": 0, "height": 160, "unfree": 0, "war": 1
+      },
+      "eras": [
+        { "from": -2000 },
+        {
+          "from": -500,
+          "govText": { "en": "Chiefs ruled bigger moated towns; Dong Son bronze drums in the north and walled towns in Thailand show their growing power.", "es": "Los jefes gobernaban pueblos más grandes rodeados de fosos; los tambores de bronce de Dong Son en el norte y los pueblos amurallados de Tailandia muestran su poder creciente." },
+          "daily": { "en": "Farmers used iron hoes and ploughs pulled by water buffalo, dug moats around their towns and traded with India and China.", "es": "Los campesinos usaban azadas de hierro y arados tirados por búfalos, cavaban fosos alrededor de sus pueblos y comerciaban con la India y China." },
+          "gdp": 700, "unfree": 3, "war": 2
+        }
+      ],
+      "sources": [
+        "Higham, Early Mainland Southeast Asia: From First Humans to Angkor (2014)",
+        "Higham, The Bronze Age of Southeast Asia (1996)",
+        "Bellwood, First Farmers: The Origins of Agricultural Societies (2005)"
+      ]
+    },
+    {
+      "id": "island-southeast-asia",
+      "name": { "en": "Peoples of the islands of Southeast Asia", "es": "Pueblos de las islas del sudeste asiático" },
+      "names": ["Austronesians", "Malays", "Malay", "minor Hindu and Buddhist kingdoms"],
+      "from": -10000, "to": 1450,
+      "base": {
+        "gov": "chiefdom",
+        "govText": { "en": "Villages and clans under chiefs and elders; in many places people were ranked as nobles, commoners and slaves.", "es": "Aldeas y clanes con jefes y ancianos; en muchos lugares la gente se dividía en nobles, gente común y esclavos." },
+        "food": "roots",
+        "foodText": { "en": "Taro, yams, sago and bananas, rice in some places, pigs and chickens, and fish and shellfish from reefs and rivers.", "es": "Taro, ñames, sagú y plátanos, arroz en algunos lugares, cerdos y gallinas, y pescado y mariscos de arrecifes y ríos." },
+        "family": "austronesian",
+        "langs": [{ "en": "Malayo-Polynesian languages", "es": "lenguas malayo-polinesias" }],
+        "beliefs": { "en": "Spirits of ancestors and of nature; skulls and bones of the dead were kept, and some were buried in jars.", "es": "Espíritus de los antepasados y de la naturaleza; se guardaban cráneos y huesos de los muertos, y algunos se enterraban en tinajas." },
+        "women": { "en": "Women farmed, beat bark cloth and made pottery; descent often passed through both parents, and women could own land.", "es": "Las mujeres cultivaban, hacían tela de corteza y cerámica; el linaje solía pasar por ambos padres, y las mujeres podían tener tierras." },
+        "daily": { "en": "Families lived in stilt houses by rivers and coasts, grew taro, rice and yams, kept pigs, fished from outrigger canoes and traded pots and stone tools between islands.", "es": "Las familias vivían en casas sobre pilotes junto a ríos y costas, cultivaban taro, arroz y ñames, criaban cerdos, pescaban en canoas con balancín y cambiaban vasijas y herramientas entre islas." },
+        "life": 28, "adult": 50, "child": 40, "gdp": 600, "literacy": 0, "height": 158, "unfree": 3, "war": 1
+      },
+      "eras": [
+        {
+          "from": -10000,
+          "gov": "band",
+          "govText": { "en": "Bands of hunter-gatherers moved through the rainforests and along the coasts of the islands; there were no rulers.", "es": "Bandas de cazadores-recolectores recorrían las selvas y las costas de las islas; no había gobernantes." },
+          "food": "foraging",
+          "foodText": { "en": "Wild pigs, deer, monkeys, fish and shellfish, nuts, fruits, tubers and sago.", "es": "Cerdos salvajes, ciervos, monos, pescado y mariscos, nueces, frutas, tubérculos y sagú." },
+          "family": "other",
+          "langs": [{ "en": "languages now lost", "es": "lenguas hoy perdidas" }],
+          "beliefs": { "en": "Spirits of the forest and the animals; the dead were buried in caves, as at Niah in Borneo.", "es": "Espíritus del bosque y de los animales; los muertos se enterraban en cuevas, como en Niah, en Borneo." },
+          "women": { "en": "Women probably gathered plants, nuts and shellfish and cared for children; men hunted.", "es": "Las mujeres probablemente recolectaban plantas, nueces y mariscos y cuidaban a los niños; los hombres cazaban." },
+          "daily": { "en": "Bands camped in caves and rock shelters, hunted pigs and monkeys and gathered shellfish and tubers; as the seas rose after the Ice Age they lost much of their land.", "es": "Las bandas acampaban en cuevas y abrigos rocosos, cazaban cerdos y monos y recogían mariscos y tubérculos; al subir el mar tras la Edad de Hielo perdieron gran parte de su tierra." },
+          "life": 30, "adult": 45, "child": 40, "gdp": 550, "height": 157, "unfree": 0, "war": 0
+        },
+        { "from": -2500 },
+        {
+          "from": -500,
+          "gov": "chiefdom",
+          "govText": { "en": "Chiefs grew rich trading spices, gold and forest goods with India and China; bronze drums from Vietnam marked their power.", "es": "Los jefes se enriquecían con el comercio de especias, oro y productos del bosque con la India y China; tambores de bronce de Vietnam mostraban su poder." },
+          "food": "rice",
+          "foodText": { "en": "Rice, taro, yams, sago and bananas, pigs and chickens, fish and shellfish; spices were traded far away.", "es": "Arroz, taro, ñames, sagú y plátanos, cerdos y gallinas, pescado y mariscos; las especias se vendían muy lejos." },
+          "family": "austronesian",
+          "langs": [{ "en": "Malayo-Polynesian languages", "es": "lenguas malayo-polinesias" }],
+          "beliefs": { "en": "Spirits of ancestors and of nature; skulls and bones of the dead were kept, and some were buried in jars.", "es": "Espíritus de los antepasados y de la naturaleza; se guardaban cráneos y huesos de los muertos, y algunos se enterraban en tinajas." },
+          "women": { "en": "Women farmed, beat bark cloth and made pottery; descent often passed through both parents, and women could own land.", "es": "Las mujeres cultivaban, hacían tela de corteza y cerámica; el linaje solía pasar por ambos padres, y las mujeres podían tener tierras." },
+          "daily": { "en": "Villagers grew rice and roots, worked iron and bronze, and sent cloves, camphor and gold along new sea routes to India and China.", "es": "Los aldeanos cultivaban arroz y raíces, trabajaban hierro y bronce, y enviaban clavo, alcanfor y oro por nuevas rutas marítimas a la India y China." },
+          "life": 28, "adult": 50, "child": 40, "gdp": 650, "literacy": 0, "height": 158, "unfree": 5, "war": 2
+        },
+        {
+          "from": 400,
+          "gov": "chiefdom",
+          "govText": { "en": "River-mouth chiefs and small kings in Borneo, Sulawesi and the Philippines ruled the villages upstream and traded with India and China.", "es": "Jefes y pequeños reyes de las bocas de los ríos en Borneo, Célebes y Filipinas gobernaban las aldeas río arriba y comerciaban con la India y China." },
+          "food": "rice",
+          "foodText": { "en": "Rice, taro, yams, sago and bananas, pigs and chickens, fish and shellfish; spices were traded far away.", "es": "Arroz, taro, ñames, sagú y plátanos, cerdos y gallinas, pescado y mariscos; las especias se vendían muy lejos." },
+          "family": "austronesian",
+          "langs": [{ "en": "Malayo-Polynesian languages", "es": "lenguas malayo-polinesias" }],
+          "beliefs": { "en": "Ancestor and nature spirits; some rulers, like those of Kutai in Borneo, took up Hindu rites and Sanskrit names.", "es": "Espíritus de antepasados y de la naturaleza; algunos gobernantes, como los de Kutai en Borneo, adoptaron ritos hindúes y nombres sánscritos." },
+          "women": { "en": "Women farmed, beat bark cloth and made pottery; descent often passed through both parents, and women could own land.", "es": "Las mujeres cultivaban, hacían tela de corteza y cerámica; el linaje solía pasar por ambos padres, y las mujeres podían tener tierras." },
+          "daily": { "en": "Villagers grew rice and roots, worked iron and bronze, and sent cloves, camphor and gold along new sea routes to India and China.", "es": "Los aldeanos cultivaban arroz y raíces, trabajaban hierro y bronce, y enviaban clavo, alcanfor y oro por nuevas rutas marítimas a la India y China." },
+          "life": 28, "adult": 50, "child": 40, "gdp": 700, "literacy": 0, "height": 158, "unfree": 10, "war": 2
+        },
+        {
+          "from": 1300,
+          "gov": "kingdom",
+          "govText": { "en": "Small kingdoms on the coasts of Borneo paid tribute to Majapahit or to China; inland, Dayak villages ruled themselves.", "es": "Pequeños reinos en las costas de Borneo pagaban tributo a Majapahit o a China; tierra adentro, las aldeas dayak se gobernaban solas." },
+          "food": "rice",
+          "foodText": { "en": "Rice, taro, yams, sago and bananas, pigs and chickens, fish and shellfish; spices were traded far away.", "es": "Arroz, taro, ñames, sagú y plátanos, cerdos y gallinas, pescado y mariscos; las especias se vendían muy lejos." },
+          "family": "austronesian",
+          "langs": [{ "en": "Malayo-Polynesian languages", "es": "lenguas malayo-polinesias" }],
+          "beliefs": { "en": "Hindu-Buddhist rites at the coastal courts, ancestor and spirit worship inland; Islam began to arrive with traders.", "es": "Ritos hindú-budistas en las cortes costeras, culto a antepasados y espíritus tierra adentro; el islam empezaba a llegar con los mercaderes." },
+          "women": { "en": "Women farmed, beat bark cloth and made pottery; descent often passed through both parents, and women could own land.", "es": "Las mujeres cultivaban, hacían tela de corteza y cerámica; el linaje solía pasar por ambos padres, y las mujeres podían tener tierras." },
+          "daily": { "en": "Villagers grew rice and roots, worked iron and bronze, and sent cloves, camphor and gold along new sea routes to India and China.", "es": "Los aldeanos cultivaban arroz y raíces, trabajaban hierro y bronce, y enviaban clavo, alcanfor y oro por nuevas rutas marítimas a la India y China." },
+          "life": 28, "adult": 50, "child": 40, "gdp": 750, "literacy": 0, "height": 158, "unfree": 10, "war": 2
+        }
+      ],
+      "sources": [
+        "Bellwood, Prehistory of the Indo-Malaysian Archipelago (2007)",
+        "Barker and others, \"The 'Human Revolution' in Lowland Tropical Southeast Asia: The Antiquity and Behavior of Anatomically Modern Humans at Niah Cave\", Journal of Human Evolution (2007)",
+        "Junker, Raiding, Trading, and Feasting: The Political Economy of Philippine Chiefdoms (1999)"
+      ]
+    },
+    {
+      "id": "srivijaya",
+      "name": { "en": "Srivijaya and the Malay ports", "es": "Srivijaya y los puertos malayos" },
+      "names": ["Srivijaya Empire", "minor states under Indian influence", "minor Hindu and Buddhist states"],
+      "from": 500, "to": 1400,
+      "base": {
+        "gov": "kingdom",
+        "govText": { "en": "From Palembang the kings of Srivijaya controlled the Strait of Malacca and its trade, taking tribute from river-mouth chiefs bound by oaths.", "es": "Desde Palembang los reyes de Srivijaya dominaban el estrecho de Malaca y su comercio, cobrando tributo a jefes de las bocas de los ríos atados por juramentos." },
+        "food": "rice",
+        "foodText": { "en": "Rice, sago and fish, coconut, bananas and tropical fruit; spices like pepper, cloves and nutmeg; palm wine.", "es": "Arroz, sagú y pescado, coco, plátanos y frutas tropicales; especias como pimienta, clavo y nuez moscada; vino de palma." },
+        "family": "austronesian",
+        "langs": [{ "en": "Old Malay", "es": "malayo antiguo" }, { "en": "Sanskrit", "es": "sánscrito" }, { "en": "Tamil", "es": "tamil" }],
+        "beliefs": { "en": "Mahayana Buddhism at court, where the Chinese monk Yijing studied in the 670s; Hindu gods and ancestor spirits.", "es": "Budismo mahayana en la corte, donde el monje chino Yijing estudió en la década de 670; dioses hindúes y espíritus de los antepasados." },
+        "women": { "en": "Women traded in the markets and could own property; noblewomen were married off to seal alliances.", "es": "Las mujeres comerciaban en los mercados y podían tener bienes; a las nobles se las casaba para sellar alianzas." },
+        "daily": { "en": "Most people fished, grew rice and gathered forest goods like camphor and resin; ships from India, Arabia and China waited in port for the monsoon winds.", "es": "Casi todos pescaban, cultivaban arroz y recogían productos del bosque como alcanfor y resina; barcos de la India, Arabia y China esperaban en el puerto los vientos del monzón." },
+        "life": 28, "adult": 50, "child": 40, "gdp": 900, "literacy": 3, "height": 158, "unfree": 10, "war": 1
+      },
+      "eras": [
+        {
+          "from": 500,
+          "govText": { "en": "Small Hindu and Buddhist kingdoms ruled the ports of Sumatra, Java and the Malay peninsula, trading with India and China.", "es": "Pequeños reinos hindúes y budistas gobernaban los puertos de Sumatra, Java y la península malaya y comerciaban con la India y China." },
+          "gdp": 800
+        },
+        { "from": 670 },
+        {
+          "from": 1025,
+          "govText": { "en": "A Chola fleet sacked Srivijaya's ports in 1025; its power faded, and Jambi, Kedah and other ports went their own way.", "es": "Una flota chola saqueó los puertos de Srivijaya en 1025; su poder se apagó, y Jambi, Kedah y otros puertos siguieron su camino." },
+          "war": 2
+        },
+        {
+          "from": 1275,
+          "govText": { "en": "Javanese kings of Singhasari and Majapahit took over the old Srivijaya ports; Thai kings pressed the Malay peninsula.", "es": "Reyes javaneses de Singhasari y Majapahit se adueñaron de los viejos puertos de Srivijaya; los reyes tai presionaban la península malaya." },
+          "beliefs": { "en": "Buddhism and Hindu rites at the old courts; Islam spread from the ports of north Sumatra.", "es": "Budismo y ritos hindúes en las viejas cortes; el islam se extendía desde los puertos del norte de Sumatra." },
+          "war": 2
+        }
+      ],
+      "sources": [
+        "Wolters, Early Indonesian Commerce: A Study of the Origins of Śrīvijaya (1967)",
+        "Hall, A History of Early Southeast Asia: Maritime Trade and Societal Development, 100–1500 (2011)",
+        "Miksic, Singapore and the Silk Road of the Sea, 1300–1800 (2013)"
+      ]
+    },
+    {
+      "id": "java-kingdoms",
+      "name": { "en": "Hindu-Buddhist Java", "es": "La Java hindú-budista" },
+      "names": ["Mataram", "East Java", "Kediri"],
+      "from": 600, "to": 1527,
+      "base": {
+        "gov": "empire",
+        "govText": { "en": "Majapahit kings ruled Java from Trowulan and took tribute from ports across the islands; the minister Gajah Mada swore to unite them.", "es": "Los reyes de Majapahit gobernaban Java desde Trowulan y cobraban tributo a puertos de todas las islas; el ministro Gajah Mada juró unirlas." },
+        "food": "rice",
+        "foodText": { "en": "Rice from watered terraces, vegetables, soybeans, fish, chicken and goat; palm sugar, coconut and spices.", "es": "Arroz de terrazas regadas, verduras, soya, pescado, pollo y cabra; azúcar de palma, coco y especias." },
+        "family": "austronesian",
+        "langs": [{ "en": "Old Javanese", "es": "javanés antiguo" }, { "en": "Sanskrit", "es": "sánscrito" }, { "en": "Old Malay", "es": "malayo antiguo" }],
+        "beliefs": { "en": "Shiva and the Buddha were worshipped together, with ancestor spirits; Muslim traders settled in the north coast ports.", "es": "Shiva y Buda se adoraban juntos, con los espíritus de los antepasados; mercaderes musulmanes se asentaron en los puertos de la costa norte." },
+        "women": { "en": "Women worked fields and markets and could inherit, and some ruled: Queen Tribhuwana led Majapahit from 1328 to 1350.", "es": "Las mujeres trabajaban en el campo y los mercados y podían heredar, y algunas reinaron: la reina Tribhuwana gobernó Majapahit de 1328 a 1350." },
+        "daily": { "en": "Farmers grew wet rice under village heads and paid taxes in rice and labour; the court staged shadow-puppet plays, and ships brought Chinese silk and coins.", "es": "Los campesinos cultivaban arroz bajo jefes de aldea y pagaban impuestos en arroz y trabajo; la corte daba funciones de títeres de sombra, y los barcos traían seda y monedas chinas." },
+        "life": 28, "adult": 50, "child": 40, "gdp": 950, "literacy": 3, "height": 158, "unfree": 10, "war": 1
+      },
+      "eras": [
+        {
+          "from": 600,
+          "gov": "kingdom",
+          "govText": { "en": "The kings of Mataram in central Java, of the Shailendra and Sanjaya houses, built Borobudur and Prambanan.", "es": "Los reyes de Mataram, en el centro de Java, de las casas Shailendra y Sanjaya, levantaron Borobudur y Prambanan." },
+          "beliefs": { "en": "Mahayana Buddhism and the worship of Shiva: the Buddhist Borobudur and the Hindu Prambanan rose in the 9th century.", "es": "El budismo mahayana y el culto a Shiva: el budista Borobudur y el hindú Prambanan se alzaron en el siglo IX." },
+          "women": { "en": "Women worked fields and markets and could inherit; royal women gave land to temples.", "es": "Las mujeres trabajaban en el campo y los mercados y podían heredar; las mujeres de la realeza donaban tierras a los templos." },
+          "daily": { "en": "Farmers grew wet rice and gave labour to build huge stone temples; village heads collected taxes in rice and cloth for the king.", "es": "Los campesinos cultivaban arroz y daban trabajo para construir enormes templos de piedra; los jefes de aldea cobraban impuestos en arroz y tela para el rey." },
+          "gdp": 850
+        },
+        {
+          "from": 929,
+          "gov": "kingdom",
+          "govText": { "en": "Around 929 the kings moved to east Java; Airlangga and later the kings of Kediri ruled from the Brantas valley.", "es": "Hacia 929 los reyes se trasladaron al este de Java; Airlangga y luego los reyes de Kediri gobernaron desde el valle del Brantas." },
+          "beliefs": { "en": "Shiva and the Buddha were worshipped together; poets wrote Javanese versions of the Indian epics.", "es": "Shiva y Buda se adoraban juntos; los poetas escribieron versiones javanesas de las epopeyas indias." },
+          "gdp": 900
+        },
+        {
+          "from": 1222,
+          "gov": "kingdom",
+          "govText": { "en": "Ken Arok founded Singhasari in 1222; its king Kertanagara sent a fleet to Sumatra and defied Kublai Khan.", "es": "Ken Arok fundó Singhasari en 1222; su rey Kertanagara envió una flota a Sumatra y desafió a Kublai Kan." },
+          "war": 2
+        },
+        { "from": 1293 },
+        {
+          "from": 1450,
+          "gov": "kingdom",
+          "govText": { "en": "Majapahit broke up in the 1400s; Muslim sultanates like Demak took its ports, and the court's last heirs fled to Bali.", "es": "Majapahit se deshizo en el siglo XV; sultanatos musulmanes como Demak tomaron sus puertos, y los últimos herederos de la corte huyeron a Bali." },
+          "beliefs": { "en": "Islam spread from the ports through Sufi teachers, the nine saints of Java; Bali kept its Hindu faith.", "es": "El islam se extendió desde los puertos con maestros sufíes, los nueve santos de Java; Bali conservó su fe hindú." },
+          "war": 2
+        }
+      ],
+      "sources": [
+        "Ricklefs, A History of Modern Indonesia since c. 1200 (2008)",
+        "Hall, A History of Early Southeast Asia: Maritime Trade and Societal Development, 100–1500 (2011)",
+        "Miksic and Goh, Ancient Southeast Asia (2017)"
+      ]
+    },
+    {
+      "id": "malay-sultanates",
+      "name": { "en": "Malay sultanates", "es": "Los sultanatos malayos" },
+      "names": ["Aceh", "Malacca", "Malaysian Islamic states", "Malaya", "Brunei"],
+      "from": 1267, "to": 2026,
+      "base": {
+        "gov": "kingdom",
+        "govText": { "en": "Muslim sultans ruled port cities like Malacca, Aceh, Demak, Brunei and Ternate, taxing the spice and cloth trade with chiefs and merchants.", "es": "Sultanes musulmanes gobernaban ciudades portuarias como Malaca, Aceh, Demak, Brunéi y Ternate, cobrando impuestos al comercio de especias y telas con jefes y mercaderes." },
+        "food": "rice",
+        "foodText": { "en": "Rice and fish, sago in the east, coconut, bananas and curries with pepper and spices; Muslims ate no pork.", "es": "Arroz y pescado, sagú en el este, coco, plátanos y curris con pimienta y especias; los musulmanes no comían cerdo." },
+        "family": "austronesian",
+        "langs": [{ "en": "Malay", "es": "malayo" }, { "en": "Javanese", "es": "javanés" }, { "en": "Acehnese", "es": "achenés" }, { "en": "Arabic", "es": "árabe" }],
+        "beliefs": { "en": "Islam spread from the ports through traders and Sufi teachers, mixed with older spirit beliefs; Hindu-Buddhist ways lasted inland.", "es": "El islam llegó a los puertos con mercaderes y maestros sufíes, mezclado con creencias antiguas; lo hindú-budista siguió tierra adentro." },
+        "women": { "en": "Women traded in markets and kept their property; some ruled, like the queens of Patani and the four queens of Aceh after 1641.", "es": "Las mujeres comerciaban en los mercados y conservaban sus bienes; algunas reinaron, como las reinas de Patani y las cuatro reinas de Aceh después de 1641." },
+        "daily": { "en": "Townsfolk traded, fished and built boats, and slaves and debt-bondsmen were many in the ports; inland villagers grew rice and pepper for the trade.", "es": "La gente de las ciudades comerciaba, pescaba y construía barcos, y en los puertos había muchos esclavos y siervos por deudas; tierra adentro se cultivaba arroz y pimienta para el comercio." },
+        "life": 28, "adult": 50, "child": 40, "gdp": 950, "literacy": 5, "height": 158, "unfree": 15, "war": 2
+      },
+      "eras": [
+        {
+          "from": 1267,
+          "govText": { "en": "The first Muslim kingdoms arose in north Sumatra, like Samudra Pasai, whose sultan Ibn Battuta met in 1345.", "es": "Los primeros reinos musulmanes surgieron en el norte de Sumatra, como Samudra Pasai, cuyo sultán conoció Ibn Battuta en 1345." },
+          "gdp": 900
+        },
+        { "from": 1400 },
+        {
+          "from": 1511,
+          "govText": { "en": "The Portuguese took Malacca in 1511; Aceh, Johor, Brunei and the Javanese sultanates fought them for the spice and pepper trade.", "es": "Los portugueses tomaron Malaca en 1511; Aceh, Johor, Brunéi y los sultanatos javaneses lucharon contra ellos por el comercio de especias y pimienta." }
+        },
+        {
+          "from": 1641,
+          "govText": { "en": "The Dutch took Malacca in 1641; sultans of Johor, Kedah, Brunei and other river states ruled on under Dutch or Siamese pressure.", "es": "Los holandeses tomaron Malaca en 1641; los sultanes de Johor, Kedah, Brunéi y otros estados ribereños siguieron gobernando bajo presión holandesa o siamesa." }
+        },
+        {
+          "from": 1824,
+          "gov": "colony",
+          "govText": { "en": "Britain held Penang, Malacca and Singapore and from 1874 put residents over the Malay sultans; Brunei became a British protectorate in 1888.", "es": "Gran Bretaña tenía Penang, Malaca y Singapur y desde 1874 puso residentes sobre los sultanes malayos; Brunéi fue protectorado británico en 1888." },
+          "langs": [{ "en": "Malay", "es": "malayo" }, { "en": "Chinese", "es": "chino" }, { "en": "Tamil", "es": "tamil" }, { "en": "English", "es": "inglés" }],
+          "beliefs": { "en": "Malays were Muslims; Chinese migrants brought Buddhism, Daoism and ancestor rites, and Indians Hinduism.", "es": "Los malayos eran musulmanes; los migrantes chinos trajeron el budismo, el taoísmo y el culto a los antepasados, y los indios el hinduismo." },
+          "daily": { "en": "Malays farmed rice and fished; Chinese miners dug tin and Indian workers tapped rubber on British estates; the towns grew fast.", "es": "Los malayos cultivaban arroz y pescaban; mineros chinos extraían estaño y trabajadores indios sangraban caucho en fincas británicas; las ciudades crecían rápido." },
+          "life": 30, "gdp": 1300, "literacy": 10, "unfree": 5, "war": 0
+        },
+        {
+          "from": 1946,
+          "gov": "kingdom",
+          "govText": { "en": "Brunei's sultan rules alone; oil found in 1929 made the small state rich, and it became independent of Britain in 1984.", "es": "El sultán de Brunéi gobierna solo; el petróleo hallado en 1929 hizo rico al pequeño Estado, que se independizó de Gran Bretaña en 1984." },
+          "food": "mixed",
+          "foodText": { "en": "Rice, fish, chicken and beef in spicy sauces, noodles, and imported food of every kind.", "es": "Arroz, pescado, pollo y carne de res en salsas picantes, fideos y comida importada de todo tipo." },
+          "langs": [{ "en": "Malay", "es": "malayo" }, { "en": "English", "es": "inglés" }, { "en": "Chinese", "es": "chino" }],
+          "beliefs": { "en": "Brunei is a Muslim monarchy, and its Islamic law was made stricter from 2014.", "es": "Brunéi es una monarquía musulmana, y su ley islámica se endureció desde 2014." },
+          "women": { "en": "Women study and work, many in government jobs, but Islamic family law gives men more rights.", "es": "Las mujeres estudian y trabajan, muchas en el gobierno, pero la ley islámica de familia da más derechos a los hombres." },
+          "daily": { "en": "Most people work for the state or the oil company, pay no income tax and get free schooling and health care; foreign workers do most manual jobs.", "es": "Casi todos trabajan para el Estado o la petrolera, no pagan impuesto sobre la renta y tienen escuela y salud gratis; los trabajadores extranjeros hacen casi todo el trabajo manual." },
+          "life": 75, "adult": 75, "child": 2, "gdp": 60000, "literacy": 97, "height": 166, "unfree": 0, "war": 0, "pop": 450000
+        }
+      ],
+      "sources": [
+        "Andaya and Andaya, A History of Malaysia (2001)",
+        "Reid, Southeast Asia in the Age of Commerce, 1450–1680 (1988–1993)",
+        "Ricklefs, A History of Modern Indonesia since c. 1200 (2008)"
+      ]
+    },
+    {
+      "id": "dutch-east-indies",
+      "name": { "en": "Dutch East Indies", "es": "Las Indias Orientales Neerlandesas" },
+      "names": ["Dutch East Indies", "Netherlands Indies"],
+      "from": 1610, "to": 1949,
+      "base": {
+        "gov": "colony",
+        "govText": { "en": "The Netherlands ruled the islands through a governor-general in Batavia, with Dutch officials over Javanese regents and local rulers.", "es": "Los Países Bajos gobernaban las islas con un gobernador general en Batavia y funcionarios holandeses sobre regentes javaneses y gobernantes locales." },
+        "food": "rice",
+        "foodText": { "en": "Rice with vegetables, tempeh and tofu, dried fish and chilli sambal; cassava and maize in hard times.", "es": "Arroz con verduras, tempe y tofu, pescado seco y salsa sambal de chile; yuca y maíz en tiempos difíciles." },
+        "family": "austronesian",
+        "langs": [{ "en": "Javanese", "es": "javanés" }, { "en": "Malay", "es": "malayo" }, { "en": "Sundanese", "es": "sundanés" }, { "en": "Madurese", "es": "madurés" }, { "en": "Dutch", "es": "neerlandés" }],
+        "beliefs": { "en": "Most were Muslims, many mixing Islam with older Javanese ways; Bali kept Hinduism, and missions converted some outer islands.", "es": "Casi todos eran musulmanes, muchos con costumbres javanesas antiguas; Bali conservó el hinduismo, y las misiones convirtieron algunas islas lejanas." },
+        "women": { "en": "Women worked rice fields, markets and batik; many Dutch men kept Indonesian concubines, whose children had few rights.", "es": "Las mujeres trabajaban en arrozales, mercados y batik; muchos holandeses tenían concubinas indonesias, cuyos hijos tenían pocos derechos." },
+        "daily": { "en": "Under the Cultivation System of 1830–70, Javanese farmers had to grow coffee, sugar and indigo for the state; famines struck some districts.", "es": "Con el Sistema de Cultivos de 1830–70, los campesinos javaneses debían cultivar café, azúcar e índigo para el Estado; hubo hambrunas en algunos distritos." },
+        "life": 30, "adult": 50, "child": 40, "gdp": 900, "literacy": 3, "height": 160, "unfree": 10, "war": 2
+      },
+      "eras": [
+        {
+          "from": 1610,
+          "govText": { "en": "The Dutch East India Company ruled Batavia from 1619 and, by war and treaty, the spice islands and the trade of many sultanates.", "es": "La Compañía Holandesa de las Indias Orientales gobernó Batavia desde 1619 y, con guerras y tratados, las islas de las especias y el comercio de muchos sultanatos." },
+          "daily": { "en": "In the Banda Islands the Company killed or enslaved most people in 1621 to control nutmeg; Batavia ran on slave labour; Javanese farmers delivered rice and coffee.", "es": "En las islas Banda la Compañía mató o esclavizó a casi todos en 1621 para controlar la nuez moscada; Batavia vivía del trabajo esclavo; los campesinos javaneses entregaban arroz y café." },
+          "gdp": 850, "unfree": 15
+        },
+        {
+          "from": 1800,
+          "govText": { "en": "The Dutch state took over the bankrupt Company's lands in 1800; Britain held Java from 1811 to 1816, and the Java War followed in 1825–30.", "es": "El Estado holandés asumió las tierras de la Compañía en quiebra en 1800; Gran Bretaña tuvo Java de 1811 a 1816, y en 1825–30 vino la guerra de Java." },
+          "gdp": 800
+        },
+        { "from": 1830 },
+        {
+          "from": 1901,
+          "govText": { "en": "Under the Ethical Policy from 1901 the Dutch built schools, irrigation and railways and conquered the last free states; nationalists formed parties.", "es": "Con la Política Ética desde 1901 los holandeses construyeron escuelas, riegos y ferrocarriles y conquistaron los últimos estados libres; los nacionalistas fundaron partidos." },
+          "daily": { "en": "Farmers grew rice and worked on sugar, rubber and tobacco estates; Java grew crowded, and many were moved to Sumatra as plantation coolies.", "es": "Los campesinos cultivaban arroz y trabajaban en fincas de azúcar, caucho y tabaco; Java se llenó de gente, y a muchos los llevaron a Sumatra como peones de plantación." },
+          "life": 32, "gdp": 1100, "literacy": 7, "unfree": 2, "war": 1
+        },
+        {
+          "from": 1942,
+          "govText": { "en": "Japan occupied the islands from 1942 to 1945; Sukarno declared independence in 1945, and the Dutch fought to come back until 1949.", "es": "Japón ocupó las islas de 1942 a 1945; Sukarno declaró la independencia en 1945, y los holandeses lucharon por volver hasta 1949." },
+          "daily": { "en": "The Japanese forced millions into labour, and perhaps 2 million died of hunger; then came four years of revolution and war.", "es": "Los japoneses obligaron a millones a trabajar, y quizá 2 millones murieron de hambre; luego vinieron cuatro años de revolución y guerra." },
+          "life": 25, "gdp": 900, "literacy": 10, "unfree": 10, "war": 3
+        }
+      ],
+      "sources": [
+        "Ricklefs, A History of Modern Indonesia since c. 1200 (2008)",
+        "Elson, Village Java under the Cultivation System, 1830–1870 (1994)",
+        "Van Zanden and Marks, An Economic History of Indonesia, 1800–2010 (2012)"
+      ]
+    },
+    {
+      "id": "philippines",
+      "name": { "en": "The Philippines", "es": "Filipinas" },
+      "names": ["Philippines"],
+      "from": 900, "to": 2026,
+      "base": {
+        "gov": "colony",
+        "govText": { "en": "Spain ruled from Manila through a governor, friars and local chiefs; the galleon to Acapulco carried Chinese silk for Mexican silver.", "es": "España gobernaba desde Manila con un gobernador, frailes y jefes locales; el galeón de Acapulco llevaba seda china a cambio de plata mexicana." },
+        "food": "rice",
+        "foodText": { "en": "Rice and fish, coconut and bananas, and sweet potatoes and maize brought from Mexico; pork and chicken at fiestas.", "es": "Arroz y pescado, coco y plátanos, y camote y maíz traídos de México; cerdo y pollo en las fiestas." },
+        "family": "austronesian",
+        "langs": [{ "en": "Tagalog", "es": "tagalo" }, { "en": "Cebuano", "es": "cebuano" }, { "en": "Ilocano", "es": "ilocano" }, { "en": "Spanish", "es": "español" }],
+        "beliefs": { "en": "Lowlanders became Catholics under the friars, keeping some old spirits; the south stayed Muslim and the mountains kept their gods.", "es": "Las tierras bajas se hicieron católicas con los frailes, guardando viejos espíritus; el sur siguió musulmán y las montañas con sus dioses." },
+        "women": { "en": "Women kept the household money and ran market stalls, but Spanish law and the Church made the husband head of the family.", "es": "Las mujeres manejaban el dinero de la casa y los puestos del mercado, pero la ley española y la Iglesia hacían al marido jefe de familia." },
+        "daily": { "en": "Villagers grew rice and owed tribute and forced labour to Spain; Chinese merchants ran trade in Manila; in the 1800s sugar and tobacco estates spread.", "es": "Los aldeanos cultivaban arroz y debían tributo y trabajo forzado a España; mercaderes chinos llevaban el comercio en Manila; en el siglo XIX se extendieron las haciendas de azúcar y tabaco." },
+        "life": 28, "adult": 50, "child": 40, "gdp": 950, "literacy": 10, "height": 160, "unfree": 5, "war": 1
+      },
+      "eras": [
+        {
+          "from": 900,
+          "gov": "chiefdom",
+          "govText": { "en": "Barangays, villages of a few hundred people under a datu, ruled themselves; Sulu and Maguindanao had sultans after 1400.", "es": "Los barangays, aldeas de unos cientos de personas con un datu, se gobernaban solos; Sulu y Maguindanao tuvieron sultanes después de 1400." },
+          "langs": [{ "en": "Tagalog", "es": "tagalo" }, { "en": "Cebuano", "es": "cebuano" }, { "en": "Ilocano", "es": "ilocano" }, { "en": "Tausug", "es": "tausug" }],
+          "beliefs": { "en": "Spirits of ancestors and nature, served by priestesses (babaylan); Islam spread in the south from the 1300s.", "es": "Espíritus de los antepasados y de la naturaleza, servidos por sacerdotisas (babaylan); el islam se extendió en el sur desde el siglo XIV." },
+          "women": { "en": "Women could own property, divorce and serve as priestesses; daughters were valued as much as sons.", "es": "Las mujeres podían tener bienes, divorciarse y ser sacerdotisas; las hijas valían tanto como los hijos." },
+          "daily": { "en": "Villagers grew rice and roots, fished, and traded gold and forest goods to Chinese junks; datus raided each other for slaves.", "es": "Los aldeanos cultivaban arroz y raíces, pescaban y vendían oro y productos del bosque a los juncos chinos; los datus se asaltaban unos a otros para tomar esclavos." },
+          "gdp": 750, "literacy": 5, "unfree": 15, "war": 2
+        },
+        { "from": 1565 },
+        {
+          "from": 1898,
+          "govText": { "en": "The United States took the islands in 1898 and fought the Filipino republic until 1902; an elected assembly from 1907 led to self-rule in 1935.", "es": "Estados Unidos tomó las islas en 1898 y combatió a la república filipina hasta 1902; una asamblea electa desde 1907 llevó al autogobierno en 1935." },
+          "langs": [{ "en": "Tagalog", "es": "tagalo" }, { "en": "Cebuano", "es": "cebuano" }, { "en": "Ilocano", "es": "ilocano" }, { "en": "English", "es": "inglés" }, { "en": "Spanish", "es": "español" }],
+          "life": 33, "gdp": 1700, "literacy": 40, "height": 162, "unfree": 0, "war": 1
+        },
+        {
+          "from": 1941,
+          "govText": { "en": "Japan occupied the islands from 1941 to 1945; Manila was destroyed in the fighting of 1945, and perhaps a million Filipinos died.", "es": "Japón ocupó las islas de 1941 a 1945; Manila fue destruida en los combates de 1945, y quizá murió un millón de filipinos." },
+          "langs": [{ "en": "Tagalog", "es": "tagalo" }, { "en": "Cebuano", "es": "cebuano" }, { "en": "Ilocano", "es": "ilocano" }, { "en": "English", "es": "inglés" }, { "en": "Spanish", "es": "español" }],
+          "life": 30, "gdp": 1200, "literacy": 50, "height": 162, "unfree": 5, "war": 3
+        },
+        {
+          "from": 1946,
+          "gov": "democracy",
+          "govText": { "en": "Independent from 1946, with elections, though rich families and their private armies dominated politics.", "es": "Independiente desde 1946, con elecciones, aunque las familias ricas y sus ejércitos privados dominaban la política." },
+          "langs": [{ "en": "Tagalog", "es": "tagalo" }, { "en": "Cebuano", "es": "cebuano" }, { "en": "Ilocano", "es": "ilocano" }, { "en": "English", "es": "inglés" }],
+          "daily": { "en": "Most people farmed rice and coconuts, many as tenants of big landlords; communist and Muslim rebels fought in the hills.", "es": "Casi todos cultivaban arroz y cocos, muchos como aparceros de grandes terratenientes; rebeldes comunistas y musulmanes luchaban en los cerros." },
+          "life": 50, "gdp": 2000, "literacy": 70, "height": 162, "unfree": 0, "war": 1
+        },
+        {
+          "from": 1972,
+          "gov": "dictatorship",
+          "govText": { "en": "Ferdinand Marcos ruled under martial law from 1972 until the People Power protests drove him out in 1986.", "es": "Ferdinand Marcos gobernó con ley marcial desde 1972 hasta que las protestas del Poder Popular lo expulsaron en 1986." },
+          "langs": [{ "en": "Tagalog", "es": "tagalo" }, { "en": "Cebuano", "es": "cebuano" }, { "en": "Ilocano", "es": "ilocano" }, { "en": "English", "es": "inglés" }],
+          "daily": { "en": "Most people farmed or worked in Manila's factories and slums; many went abroad to work; critics of the regime were jailed or killed.", "es": "Casi todos cultivaban o trabajaban en las fábricas y barrios pobres de Manila; muchos se iban a trabajar fuera; los críticos del régimen eran encarcelados o asesinados." },
+          "life": 60, "gdp": 3000, "literacy": 85, "height": 163, "unfree": 0, "war": 2
+        },
+        {
+          "from": 1986,
+          "gov": "democracy",
+          "govText": { "en": "A democracy since 1986 with elected presidents, though political dynasties, corruption and a deadly war on drug users from 2016 cast shadows.", "es": "Una democracia desde 1986 con presidentes electos, aunque las dinastías políticas, la corrupción y una guerra mortal contra los consumidores de drogas desde 2016 la ensombrecen." },
+          "food": "mixed",
+          "foodText": { "en": "Rice with fish, pork or chicken, adobo stews and noodles; fast food, sweet bread and soft drinks are everywhere.", "es": "Arroz con pescado, cerdo o pollo, guisos de adobo y fideos; la comida rápida, el pan dulce y los refrescos están por todas partes." },
+          "langs": [{ "en": "Tagalog", "es": "tagalo" }, { "en": "Cebuano", "es": "cebuano" }, { "en": "Ilocano", "es": "ilocano" }, { "en": "English", "es": "inglés" }],
+          "women": { "en": "Women have been presidents twice and work in large numbers; divorce is still not legal, and many women go abroad as maids and nurses.", "es": "Dos mujeres han sido presidentas y muchas trabajan; el divorcio aún no es legal, y muchas se van al extranjero como empleadas domésticas y enfermeras." },
+          "daily": { "en": "Many work in shops, offices and call centres; one in ten Filipinos works abroad and sends money home; Manila is huge and crowded.", "es": "Muchos trabajan en tiendas, oficinas y centros de llamadas; uno de cada diez filipinos trabaja fuera y manda dinero; Manila es enorme y está atestada." },
+          "life": 70, "adult": 68, "child": 3, "gdp": 8000, "literacy": 96, "height": 164, "unfree": 0, "war": 1
+        }
+      ],
+      "sources": [
+        "Scott, Barangay: Sixteenth-Century Philippine Culture and Society (1994)",
+        "Abinales and Amoroso, State and Society in the Philippines (2005)",
+        "Junker, Raiding, Trading, and Feasting: The Political Economy of Philippine Chiefdoms (1999)"
+      ]
+    },
+    {
+      "id": "burma",
+      "name": { "en": "Burma", "es": "Birmania" },
+      "names": ["Burmese", "Pyu state", "Pagan", "Kingdom of Pagan", "Bagan", "Burmese kingdoms", "Ava", "Burma"],
+      "from": -1500, "to": 2026,
+      "base": {
+        "gov": "kingdom",
+        "govText": { "en": "Burmese kings ruled from Ava, and later Amarapura and Mandalay, through princes and governors; men were registered for service to the crown.", "es": "Los reyes birmanos gobernaban desde Ava, y luego Amarapura y Mandalay, con príncipes y gobernadores; los hombres estaban inscritos para servir a la corona." },
+        "food": "rice",
+        "foodText": { "en": "Rice with fish paste, curries, vegetables and pickled tea leaves; fish from the rivers; little meat, as Buddhists avoided killing.", "es": "Arroz con pasta de pescado, curris, verduras y hojas de té fermentadas; pescado de los ríos; poca carne, pues los budistas evitaban matar." },
+        "family": "sino-tibetan",
+        "langs": [{ "en": "Burmese", "es": "birmano" }, { "en": "Shan", "es": "shan" }, { "en": "Mon", "es": "mon" }, { "en": "Karen", "es": "karen" }],
+        "beliefs": { "en": "Theravada Buddhism: every boy spent time as a novice monk; the nats, spirits of places and heroes, were honoured too.", "es": "Budismo theravada: todo niño pasaba un tiempo como novicio; también se honraba a los nats, espíritus de lugares y héroes." },
+        "women": { "en": "Women ran markets and trade, inherited equally with men and could divorce; few girls went to the monastery schools.", "es": "Las mujeres llevaban los mercados y el comercio, heredaban igual que los hombres y podían divorciarse; pocas niñas iban a las escuelas de los monasterios." },
+        "daily": { "en": "Farmers grew rice in the dry zone and the delta and owed service or taxes to the crown; boys learned to read at the monastery; many families were bound to royal service.", "es": "Los campesinos cultivaban arroz en la zona seca y el delta y debían servicio o impuestos a la corona; los niños aprendían a leer en el monasterio; muchas familias estaban atadas al servicio real." },
+        "life": 28, "adult": 50, "child": 40, "gdp": 900, "literacy": 25, "height": 162, "unfree": 10, "war": 2
+      },
+      "eras": [
+        {
+          "from": -1500,
+          "gov": "chiefdom",
+          "govText": { "en": "Farming and herding villages in the hills of the upper Irrawaddy and Yunnan, led by headmen; little is known of them.", "es": "Aldeas de agricultores y pastores en los cerros del alto Irawadi y de Yunnan, guiadas por jefes; se sabe poco de ellas." },
+          "foodText": { "en": "Rice and millet, pigs and chickens, fish, and wild plants and game.", "es": "Arroz y mijo, cerdos y gallinas, pescado, y plantas silvestres y caza." },
+          "langs": [{ "en": "early Tibeto-Burman languages", "es": "lenguas tibetobirmanas antiguas" }],
+          "beliefs": { "en": "Spirits of nature and of the dead; little is known.", "es": "Espíritus de la naturaleza y de los muertos; se sabe poco." },
+          "women": { "en": "Women probably farmed, made pottery and wove; little is known.", "es": "Las mujeres probablemente cultivaban, hacían cerámica y tejían; se sabe poco." },
+          "daily": { "en": "Villagers grew rice and millet on cleared hillsides, raised pigs and hunted; from about 1000 BC they began to work bronze.", "es": "Los aldeanos cultivaban arroz y mijo en laderas despejadas, criaban cerdos y cazaban; desde el 1000 a. C. empezaron a trabajar el bronce." },
+          "life": 27, "gdp": 650, "literacy": 0, "height": 160, "unfree": 0, "war": 1
+        },
+        {
+          "from": -200,
+          "gov": "city-states",
+          "govText": { "en": "The Pyu built walled brick cities like Sri Ksetra and Halin, each ruled by its own king, in the dry heart of Burma.", "es": "Los pyu construyeron ciudades amuralladas de ladrillo como Sri Ksetra y Halin, cada una con su rey, en el seco corazón de Birmania." },
+          "food": "rice",
+          "foodText": { "en": "Rice with fish paste, curries, vegetables and pickled tea leaves; fish from the rivers; little meat, as Buddhists avoided killing.", "es": "Arroz con pasta de pescado, curris, verduras y hojas de té fermentadas; pescado de los ríos; poca carne, pues los budistas evitaban matar." },
+          "langs": [{ "en": "Pyu", "es": "pyu" }, { "en": "Sanskrit", "es": "sánscrito" }, { "en": "Pali", "es": "pali" }],
+          "beliefs": { "en": "Buddhism and Hindu gods came from India; the Pyu kept the ashes of their dead in urns.", "es": "El budismo y los dioses hindúes llegaron de la India; los pyu guardaban las cenizas de sus muertos en urnas." },
+          "women": { "en": "Women ran markets and trade, inherited equally with men and could divorce; few girls went to the monastery schools.", "es": "Las mujeres llevaban los mercados y el comercio, heredaban igual que los hombres y podían divorciarse; pocas niñas iban a las escuelas de los monasterios." },
+          "daily": { "en": "Farmers grew rice watered from the rivers; Pyu cities traded with India and China, and Chinese writers praised their music and dance.", "es": "Los campesinos cultivaban arroz regado con agua de los ríos; las ciudades pyu comerciaban con la India y China, y los autores chinos elogiaban su música y danza." },
+          "gdp": 800, "literacy": 5, "unfree": 5, "war": 1
+        },
+        {
+          "from": 849,
+          "govText": { "en": "Kings of Pagan united Burma from 1044 and built thousands of temples; nobles and the monasteries held much of the land.", "es": "Los reyes de Pagan unieron Birmania desde 1044 y construyeron miles de templos; nobles y monasterios tenían gran parte de la tierra." },
+          "food": "rice",
+          "foodText": { "en": "Rice with fish paste, curries, vegetables and pickled tea leaves; fish from the rivers; little meat, as Buddhists avoided killing.", "es": "Arroz con pasta de pescado, curris, verduras y hojas de té fermentadas; pescado de los ríos; poca carne, pues los budistas evitaban matar." },
+          "langs": [{ "en": "Old Burmese", "es": "birmano antiguo" }, { "en": "Mon", "es": "mon" }, { "en": "Pali", "es": "pali" }, { "en": "Pyu", "es": "pyu" }],
+          "beliefs": { "en": "Theravada Buddhism, taken from the Mon and Sri Lanka, became the faith of the kings; gifts to temples earned merit.", "es": "El budismo theravada, tomado de los mon y de Sri Lanka, se volvió la fe de los reyes; las donaciones a los templos daban mérito." },
+          "women": { "en": "Women ran markets and trade, inherited equally with men and could divorce; few girls went to the monastery schools.", "es": "Las mujeres llevaban los mercados y el comercio, heredaban igual que los hombres y podían divorciarse; pocas niñas iban a las escuelas de los monasterios." },
+          "daily": { "en": "Farmers grew watered rice around Kyaukse, and many were bound to work for temples endowed by kings and nobles; over 2,000 temples still stand at Pagan.", "es": "Los campesinos cultivaban arroz regado en torno a Kyaukse, y muchos estaban atados a trabajar para templos dotados por reyes y nobles; aún quedan en pie más de 2.000 templos en Pagan." },
+          "gdp": 900, "literacy": 15, "unfree": 20, "war": 1
+        },
+        {
+          "from": 1287,
+          "govText": { "en": "After the Mongols took Pagan in 1287, Shan lords, the kingdom of Ava, the Mon of Pegu and Arakan fought for Burma.", "es": "Tras la toma de Pagan por los mongoles en 1287, señores shan, el reino de Ava, los mon de Pegu y Arakan lucharon por Birmania." },
+          "literacy": 20, "unfree": 15
+        },
+        {
+          "from": 1510,
+          "gov": "empire",
+          "govText": { "en": "Toungoo kings, above all Bayinnaung (1550–81), conquered Burma, the Shan states, Lan Na, Laos and Ayutthaya, the largest empire in Southeast Asian history.", "es": "Los reyes de Toungoo, sobre todo Bayinnaung (1550–81), conquistaron Birmania, los estados shan, Lan Na, Laos y Ayutthaya, el mayor imperio de la historia del sudeste asiático." },
+          "war": 3
+        },
+        {
+          "from": 1600,
+          "govText": { "en": "The restored Toungoo kings ruled from Ava after 1635, holding Burma and the Shan states through princes and governors.", "es": "Los reyes de Toungoo restaurados gobernaron desde Ava después de 1635, con Birmania y los estados shan en manos de príncipes y gobernadores." },
+          "war": 1
+        },
+        {
+          "from": 1752,
+          "govText": { "en": "Alaungpaya founded the Konbaung dynasty in 1752; his heirs sacked Ayutthaya, took Arakan, beat off China and, from 1824, fought Britain.", "es": "Alaungpaya fundó la dinastía Konbaung en 1752; sus herederos saquearon Ayutthaya, tomaron Arakan, rechazaron a China y desde 1824 lucharon contra Gran Bretaña." }
+        },
+        {
+          "from": 1826,
+          "govText": { "en": "Britain took Arakan and Tenasserim in 1826 and Lower Burma in 1852; King Mindon ruled a smaller kingdom from Mandalay and tried reforms.", "es": "Gran Bretaña tomó Arakan y Tenasserim en 1826 y la Baja Birmania en 1852; el rey Mindon gobernó un reino menor desde Mandalay e intentó reformas." }
+        },
+        {
+          "from": 1885,
+          "gov": "colony",
+          "govText": { "en": "Britain took all Burma in 1885 and ruled it as a province of India until 1937; nationalists and monks protested.", "es": "Gran Bretaña tomó toda Birmania en 1885 y la gobernó como provincia de la India hasta 1937; nacionalistas y monjes protestaron." },
+          "food": "rice",
+          "foodText": { "en": "Rice with fish paste, curries, vegetables and pickled tea leaves; fish from the rivers; little meat, as Buddhists avoided killing.", "es": "Arroz con pasta de pescado, curris, verduras y hojas de té fermentadas; pescado de los ríos; poca carne, pues los budistas evitaban matar." },
+          "langs": [{ "en": "Burmese", "es": "birmano" }, { "en": "Karen", "es": "karen" }, { "en": "Shan", "es": "shan" }, { "en": "English", "es": "inglés" }, { "en": "Hindustani", "es": "indostaní" }],
+          "beliefs": { "en": "Theravada Buddhism: every boy spent time as a novice monk; the nats, spirits of places and heroes, were honoured too.", "es": "Budismo theravada: todo niño pasaba un tiempo como novicio; también se honraba a los nats, espíritus de lugares y héroes." },
+          "women": { "en": "Women ran markets and trade, inherited equally with men and could divorce; few girls went to the monastery schools.", "es": "Las mujeres llevaban los mercados y el comercio, heredaban igual que los hombres y podían divorciarse; pocas niñas iban a las escuelas de los monasterios." },
+          "daily": { "en": "The delta became the world's biggest rice exporter; Indian labourers and moneylenders came in great numbers, and many Burmese farmers lost their land.", "es": "El delta se volvió el mayor exportador de arroz del mundo; llegaron muchísimos jornaleros y prestamistas indios, y muchos campesinos birmanos perdieron su tierra." },
+          "gdp": 1300, "literacy": 40, "height": 162, "unfree": 0, "war": 1
+        },
+        {
+          "from": 1942,
+          "gov": "colony",
+          "govText": { "en": "Japan occupied Burma from 1942 to 1945, and the country became a battlefield; Britain came back and granted independence in 1948.", "es": "Japón ocupó Birmania de 1942 a 1945, y el país fue campo de batalla; Gran Bretaña volvió y concedió la independencia en 1948." },
+          "food": "rice",
+          "foodText": { "en": "Rice with fish paste, curries, vegetables and pickled tea leaves; fish from the rivers; little meat, as Buddhists avoided killing.", "es": "Arroz con pasta de pescado, curris, verduras y hojas de té fermentadas; pescado de los ríos; poca carne, pues los budistas evitaban matar." },
+          "langs": [{ "en": "Burmese", "es": "birmano" }, { "en": "Karen", "es": "karen" }, { "en": "Shan", "es": "shan" }, { "en": "English", "es": "inglés" }, { "en": "Hindustani", "es": "indostaní" }],
+          "beliefs": { "en": "Theravada Buddhism: every boy spent time as a novice monk; the nats, spirits of places and heroes, were honoured too.", "es": "Budismo theravada: todo niño pasaba un tiempo como novicio; también se honraba a los nats, espíritus de lugares y héroes." },
+          "women": { "en": "Women ran markets and trade, inherited equally with men and could divorce; few girls went to the monastery schools.", "es": "Las mujeres llevaban los mercados y el comercio, heredaban igual que los hombres y podían divorciarse; pocas niñas iban a las escuelas de los monasterios." },
+          "daily": { "en": "The delta became the world's biggest rice exporter; Indian labourers and moneylenders came in great numbers, and many Burmese farmers lost their land.", "es": "El delta se volvió el mayor exportador de arroz del mundo; llegaron muchísimos jornaleros y prestamistas indios, y muchos campesinos birmanos perdieron su tierra." },
+          "life": 30, "gdp": 1300, "literacy": 40, "height": 162, "unfree": 0, "war": 3
+        },
+        {
+          "from": 1948,
+          "gov": "democracy",
+          "govText": { "en": "Independent from 1948 with elected governments under U Nu; civil wars with communists and ethnic armies began at once.", "es": "Independiente desde 1948 con gobiernos electos bajo U Nu; las guerras civiles con comunistas y ejércitos étnicos empezaron enseguida." },
+          "food": "rice",
+          "foodText": { "en": "Rice with fish paste, curries, vegetables and pickled tea leaves; fish from the rivers; little meat, as Buddhists avoided killing.", "es": "Arroz con pasta de pescado, curris, verduras y hojas de té fermentadas; pescado de los ríos; poca carne, pues los budistas evitaban matar." },
+          "langs": [{ "en": "Burmese", "es": "birmano" }, { "en": "Shan", "es": "shan" }, { "en": "Karen", "es": "karen" }, { "en": "Rakhine", "es": "rakáin" }, { "en": "Mon", "es": "mon" }],
+          "beliefs": { "en": "Theravada Buddhism: every boy spent time as a novice monk; the nats, spirits of places and heroes, were honoured too.", "es": "Budismo theravada: todo niño pasaba un tiempo como novicio; también se honraba a los nats, espíritus de lugares y héroes." },
+          "women": { "en": "Women ran markets and trade, inherited equally with men and could divorce; few girls went to the monastery schools.", "es": "Las mujeres llevaban los mercados y el comercio, heredaban igual que los hombres y podían divorciarse; pocas niñas iban a las escuelas de los monasterios." },
+          "daily": { "en": "The delta became the world's biggest rice exporter; Indian labourers and moneylenders came in great numbers, and many Burmese farmers lost their land.", "es": "El delta se volvió el mayor exportador de arroz del mundo; llegaron muchísimos jornaleros y prestamistas indios, y muchos campesinos birmanos perdieron su tierra." },
+          "life": 42, "adult": 58, "child": 25, "gdp": 900, "literacy": 55, "height": 162, "unfree": 0, "war": 2
+        },
+        {
+          "from": 1962,
+          "gov": "dictatorship",
+          "govText": { "en": "General Ne Win took power in 1962; the army has ruled ever since, crushing protests in 1988, while the economy closed in on itself.", "es": "El general Ne Win tomó el poder en 1962; el ejército gobierna desde entonces y aplastó las protestas de 1988, mientras la economía se cerraba." },
+          "food": "rice",
+          "foodText": { "en": "Rice with fish paste, curries, vegetables and pickled tea leaves; fish from the rivers; little meat, as Buddhists avoided killing.", "es": "Arroz con pasta de pescado, curris, verduras y hojas de té fermentadas; pescado de los ríos; poca carne, pues los budistas evitaban matar." },
+          "langs": [{ "en": "Burmese", "es": "birmano" }, { "en": "Shan", "es": "shan" }, { "en": "Karen", "es": "karen" }, { "en": "Rakhine", "es": "rakáin" }, { "en": "Mon", "es": "mon" }],
+          "beliefs": { "en": "Theravada Buddhism: every boy spent time as a novice monk; the nats, spirits of places and heroes, were honoured too.", "es": "Budismo theravada: todo niño pasaba un tiempo como novicio; también se honraba a los nats, espíritus de lugares y héroes." },
+          "women": { "en": "Women ran markets and trade, inherited equally with men and could divorce; few girls went to the monastery schools.", "es": "Las mujeres llevaban los mercados y el comercio, heredaban igual que los hombres y podían divorciarse; pocas niñas iban a las escuelas de los monasterios." },
+          "daily": { "en": "Most people farmed rice; shortages, poverty and forced labour for the army were common, and wars with ethnic armies went on in the hills.", "es": "Casi todos cultivaban arroz; la escasez, la pobreza y el trabajo forzado para el ejército eran comunes, y las guerras con ejércitos étnicos seguían en los cerros." },
+          "life": 55, "adult": 62, "child": 15, "gdp": 1200, "literacy": 75, "height": 162, "unfree": 5, "war": 2
+        },
+        {
+          "from": 2011,
+          "gov": "republic",
+          "govText": { "en": "From 2011 the army let a civilian government rule, and Aung San Suu Kyi's party won in 2015; the army drove out 700,000 Rohingya in 2017.", "es": "Desde 2011 el ejército dejó gobernar a civiles, y el partido de Aung San Suu Kyi ganó en 2015; el ejército expulsó a 700.000 rohinyás en 2017." },
+          "food": "rice",
+          "foodText": { "en": "Rice with fish paste, curries, vegetables and pickled tea leaves; fish from the rivers; little meat, as Buddhists avoided killing.", "es": "Arroz con pasta de pescado, curris, verduras y hojas de té fermentadas; pescado de los ríos; poca carne, pues los budistas evitaban matar." },
+          "langs": [{ "en": "Burmese", "es": "birmano" }, { "en": "Shan", "es": "shan" }, { "en": "Karen", "es": "karen" }, { "en": "Rakhine", "es": "rakáin" }, { "en": "Mon", "es": "mon" }],
+          "beliefs": { "en": "Theravada Buddhism: every boy spent time as a novice monk; the nats, spirits of places and heroes, were honoured too.", "es": "Budismo theravada: todo niño pasaba un tiempo como novicio; también se honraba a los nats, espíritus de lugares y héroes." },
+          "women": { "en": "Women ran markets and trade, inherited equally with men and could divorce; few girls went to the monastery schools.", "es": "Las mujeres llevaban los mercados y el comercio, heredaban igual que los hombres y podían divorciarse; pocas niñas iban a las escuelas de los monasterios." },
+          "daily": { "en": "Phones, banks and foreign firms arrived; most people still farmed rice, and millions went to work in Thailand.", "es": "Llegaron los teléfonos, los bancos y las empresas extranjeras; casi todos seguían cultivando arroz, y millones se fueron a trabajar a Tailandia." },
+          "life": 66, "adult": 66, "child": 5, "gdp": 5000, "literacy": 89, "height": 164, "unfree": 5, "war": 2
+        },
+        {
+          "from": 2021,
+          "gov": "dictatorship",
+          "govText": { "en": "The army seized power again in 2021 and jailed the elected leaders; a civil war spread across the country.", "es": "El ejército volvió a tomar el poder en 2021 y encarceló a los líderes electos; una guerra civil se extendió por todo el país." },
+          "food": "rice",
+          "foodText": { "en": "Rice with fish paste, curries, vegetables and pickled tea leaves; fish from the rivers; little meat, as Buddhists avoided killing.", "es": "Arroz con pasta de pescado, curris, verduras y hojas de té fermentadas; pescado de los ríos; poca carne, pues los budistas evitaban matar." },
+          "langs": [{ "en": "Burmese", "es": "birmano" }, { "en": "Shan", "es": "shan" }, { "en": "Karen", "es": "karen" }, { "en": "Rakhine", "es": "rakáin" }, { "en": "Mon", "es": "mon" }],
+          "beliefs": { "en": "Theravada Buddhism: every boy spent time as a novice monk; the nats, spirits of places and heroes, were honoured too.", "es": "Budismo theravada: todo niño pasaba un tiempo como novicio; también se honraba a los nats, espíritus de lugares y héroes." },
+          "women": { "en": "Women ran markets and trade, inherited equally with men and could divorce; few girls went to the monastery schools.", "es": "Las mujeres llevaban los mercados y el comercio, heredaban igual que los hombres y podían divorciarse; pocas niñas iban a las escuelas de los monasterios." },
+          "daily": { "en": "Most people farmed rice; shortages, poverty and forced labour for the army were common, and wars with ethnic armies went on in the hills.", "es": "Casi todos cultivaban arroz; la escasez, la pobreza y el trabajo forzado para el ejército eran comunes, y las guerras con ejércitos étnicos seguían en los cerros." },
+          "life": 66, "adult": 66, "child": 4, "gdp": 4500, "literacy": 89, "height": 164, "unfree": 5, "war": 3
+        }
+      ],
+      "sources": [
+        "Lieberman, Strange Parallels: Southeast Asia in Global Context, c. 800–1830, Volume 1 (2003)",
+        "Aung-Thwin, Pagan: The Origins of Modern Burma (1985)",
+        "Thant Myint-U, The River of Lost Footsteps: Histories of Burma (2006)"
+      ]
+    },
+    {
+      "id": "arakan",
+      "name": { "en": "Arakan" },
+      "names": ["Arakan", "Arakan (Indian princely state)"],
+      "from": -300, "to": 1826,
+      "base": {
+        "gov": "kingdom",
+        "govText": { "en": "The kings of Mrauk U ruled Arakan as Buddhists with Muslim titles, grew rich on trade and, with Portuguese mercenaries, raided Bengal for slaves.", "es": "Los reyes de Mrauk U gobernaban Arakan como budistas con títulos musulmanes, se enriquecían con el comercio y, con mercenarios portugueses, asaltaban Bengala en busca de esclavos." },
+        "food": "rice",
+        "foodText": { "en": "Rice and fish, dried fish paste, vegetables and fruit, and spicy curries.", "es": "Arroz y pescado, pasta de pescado seco, verduras y fruta, y curris picantes." },
+        "family": "sino-tibetan",
+        "langs": [{ "en": "Arakanese", "es": "arakanés" }, { "en": "Bengali", "es": "bengalí" }, { "en": "Pali", "es": "pali" }, { "en": "Portuguese", "es": "portugués" }],
+        "beliefs": { "en": "Theravada Buddhism and the Mahamuni image, the most sacred in the land; Muslims lived in the ports and served at court.", "es": "Budismo theravada y la imagen de Mahamuni, la más sagrada del país; los musulmanes vivían en los puertos y servían en la corte." },
+        "women": { "en": "Women farmed, traded in markets and wove, and daughters inherited as sons did.", "es": "Las mujeres cultivaban, comerciaban en los mercados y tejían, y las hijas heredaban como los hijos." },
+        "daily": { "en": "Farmers grew rice on the coastal plains and paid taxes to the king; captives taken in Bengal were set to farm; Mrauk U had hundreds of stone temples.", "es": "Los campesinos cultivaban arroz en las llanuras costeras y pagaban impuestos al rey; los cautivos traídos de Bengala trabajaban la tierra; Mrauk U tenía cientos de templos de piedra." },
+        "life": 28, "adult": 50, "child": 40, "gdp": 900, "literacy": 15, "height": 160, "unfree": 15, "war": 2
+      },
+      "eras": [
+        {
+          "from": -300,
+          "govText": { "en": "Early kings ruled from Dhanyawadi and later Waithali, with Indian-style courts, coins and Sanskrit inscriptions.", "es": "Los primeros reyes gobernaban desde Dhanyawadi y luego Waithali, con cortes al estilo indio, monedas e inscripciones en sánscrito." },
+          "langs": [{ "en": "Old Arakanese", "es": "arakanés antiguo" }, { "en": "Sanskrit", "es": "sánscrito" }, { "en": "Prakrit", "es": "prácrito" }],
+          "beliefs": { "en": "Buddhism and Hindu gods; the great Mahamuni image was said to have been cast in the Buddha's lifetime.", "es": "Budismo y dioses hindúes; se decía que la gran imagen de Mahamuni se fundió en vida de Buda." },
+          "daily": { "en": "Farmers grew rice on the coastal plains and paid shares to the king; ships traded with Bengal and India.", "es": "Los campesinos cultivaban arroz en las llanuras costeras y daban su parte al rey; los barcos comerciaban con Bengala y la India." },
+          "gdp": 800, "literacy": 3, "unfree": 5, "war": 1
+        },
+        { "from": 1430 },
+        {
+          "from": 1785,
+          "govText": { "en": "The Burmese king Bodawpaya conquered Arakan in 1784–85 and carried off the Mahamuni image; the British took Arakan in 1826.", "es": "El rey birmano Bodawpaya conquistó Arakan en 1784–85 y se llevó la imagen de Mahamuni; los británicos tomaron Arakan en 1826." },
+          "daily": { "en": "Burmese governors drafted men for forced labour and wars, and tens of thousands fled to British Bengal.", "es": "Los gobernadores birmanos reclutaban hombres para trabajos forzados y guerras, y decenas de miles huyeron a la Bengala británica." },
+          "unfree": 20, "war": 3
+        }
+      ],
+      "sources": [
+        "Gutman, Burma's Lost Kingdoms: Splendours of Arakan (2001)",
+        "Lieberman, Strange Parallels: Southeast Asia in Global Context, c. 800–1830, Volume 1 (2003)"
+      ]
+    },
+    {
+      "id": "mon-kingdoms",
+      "name": { "en": "Mon kingdoms", "es": "Los reinos mon" },
+      "names": [
+        "Dvaravati", "Lavo", "Haripunjaya", "Harapunchai", "Lopburi Kingdom", "Luva", "Mon state", "Mon States",
+        "Pegu"
+      ],
+      "from": 500, "to": 1600,
+      "base": {
+        "gov": "city-states",
+        "govText": { "en": "Mon city-states like Nakhon Pathom, Lopburi and Thaton, ruled by kings with Indian-style titles, shared a Buddhist culture called Dvaravati.", "es": "Ciudades-estado mon como Nakhon Pathom, Lopburi y Thaton, con reyes de títulos indios, compartían una cultura budista llamada Dvaravati." },
+        "food": "rice",
+        "foodText": { "en": "Rice and fish, fish sauce, vegetables and fruit, some pork and chicken.", "es": "Arroz y pescado, salsa de pescado, verduras y fruta, algo de cerdo y pollo." },
+        "family": "austroasiatic",
+        "langs": [{ "en": "Old Mon", "es": "mon antiguo" }, { "en": "Pali", "es": "pali" }, { "en": "Sanskrit", "es": "sánscrito" }],
+        "beliefs": { "en": "Theravada Buddhism, with stupas, Buddha images and stone Wheels of the Law; spirits of the land and of ancestors.", "es": "Budismo theravada, con estupas, imágenes de Buda y ruedas de la ley de piedra; espíritus de la tierra y de los antepasados." },
+        "women": { "en": "Women farmed, traded and could inherit; legend says Queen Chamadevi founded Haripunjaya.", "es": "Las mujeres cultivaban, comerciaban y podían heredar; según la leyenda, la reina Chamadevi fundó Haripunjaya." },
+        "daily": { "en": "Farmers grew rice around moated towns and paid shares to kings and monasteries; traders brought beads and goods from India.", "es": "Los campesinos cultivaban arroz en torno a pueblos con fosos y daban su parte a reyes y monasterios; los mercaderes traían cuentas y bienes de la India." },
+        "life": 28, "adult": 50, "child": 40, "gdp": 800, "literacy": 5, "height": 160, "unfree": 5, "war": 1
+      },
+      "eras": [
+        { "from": 500 },
+        {
+          "from": 1000,
+          "gov": "kingdom",
+          "govText": { "en": "Lopburi fell under Khmer rule; Haripunjaya in the north and Thaton in Burma stayed Mon until Pagan took Thaton in 1057.", "es": "Lopburi cayó bajo dominio jemer; Haripunjaya en el norte y Thaton en Birmania siguieron mon hasta que Pagan tomó Thaton en 1057." },
+          "war": 2
+        },
+        {
+          "from": 1287,
+          "gov": "kingdom",
+          "govText": { "en": "Wareru founded a Mon kingdom in Lower Burma in 1287, ruled later from Pegu; Lopburi broke from the Khmer and joined Ayutthaya in 1351.", "es": "Wareru fundó un reino mon en la Baja Birmania en 1287, gobernado después desde Pegu; Lopburi se separó de los jemeres y se unió a Ayutthaya en 1351." },
+          "langs": [{ "en": "Mon", "es": "mon" }, { "en": "Pali", "es": "pali" }, { "en": "Burmese", "es": "birmano" }],
+          "beliefs": { "en": "Theravada Buddhism; King Dhammazedi sent monks to Sri Lanka to reform the order, and Queen Shin Sawbu gilded the Shwedagon.", "es": "Budismo theravada; el rey Dhammazedi envió monjes a Sri Lanka para reformar la orden, y la reina Shin Sawbu doró la Shwedagon." },
+          "daily": { "en": "Farmers grew rice in the delta; Pegu traded rice, rubies and lac with India and the Portuguese for cloth and guns.", "es": "Los campesinos cultivaban arroz en el delta; Pegu cambiaba arroz, rubíes y laca con la India y los portugueses por telas y armas." },
+          "gdp": 900, "war": 2
+        },
+        {
+          "from": 1539,
+          "gov": "kingdom",
+          "govText": { "en": "The Burmese Toungoo kings took Pegu in 1539 and made it their capital; it was sacked and emptied in 1599.", "es": "Los reyes birmanos de Toungoo tomaron Pegu en 1539 y la hicieron su capital; fue saqueada y vaciada en 1599." },
+          "langs": [{ "en": "Mon", "es": "mon" }, { "en": "Burmese", "es": "birmano" }, { "en": "Pali", "es": "pali" }, { "en": "Portuguese", "es": "portugués" }],
+          "gdp": 900, "war": 3
+        }
+      ],
+      "sources": [
+        "Higham, Early Mainland Southeast Asia: From First Humans to Angkor (2014)",
+        "Aung-Thwin, The Mists of Rāmañña: The Legend That Was Lower Burma (2005)",
+        "Hall, A History of Early Southeast Asia: Maritime Trade and Societal Development, 100–1500 (2011)"
+      ]
+    },
+    {
+      "id": "tai-principalities",
+      "name": { "en": "Tai principalities", "es": "Los principados tai" },
+      "names": ["Thai Kingdoms", "Rajput Clans and Small States", "Kingdom of Sukhotai", "Shan states", "Lan Na"],
+      "from": 600, "to": 1715,
+      "base": {
+        "gov": "kingdom",
+        "govText": { "en": "Tai princes ruled valley towns (muang) like Chiang Mai, Kengtung and Hsipaw, owing tribute to stronger kings.", "es": "Príncipes tai gobernaban pueblos de valle (muang) como Chiang Mai, Kengtung y Hsipaw, y pagaban tributo a reyes más fuertes." },
+        "food": "rice",
+        "foodText": { "en": "Sticky rice eaten by hand, with fish, spicy pastes, fermented fish, forest greens and pork; rice liquor at festivals.", "es": "Arroz glutinoso comido con la mano, con pescado, pastas picantes, pescado fermentado, hierbas del bosque y cerdo; licor de arroz en las fiestas." },
+        "family": "kra-dai",
+        "langs": [{ "en": "Northern Thai", "es": "tailandés del norte" }, { "en": "Shan", "es": "shan" }, { "en": "Tai Lue", "es": "tai lue" }, { "en": "Lao", "es": "lao" }],
+        "beliefs": { "en": "Theravada Buddhism, with a monastery in every village, mixed with the spirits of the town, the house and the rice.", "es": "Budismo theravada, con un monasterio en cada aldea, mezclado con los espíritus de la ciudad, la casa y el arroz." },
+        "women": { "en": "Women inherited land and houses, and husbands often moved in with the wife's family; women ran the markets and wove.", "es": "Las mujeres heredaban tierras y casas, y el marido solía mudarse con la familia de la esposa; las mujeres llevaban los mercados y tejían." },
+        "daily": { "en": "Villagers grew sticky rice in valleys watered by shared canals, owed labour to the prince, and traded with hill peoples for forest goods and cotton.", "es": "Los aldeanos cultivaban arroz glutinoso en valles regados por canales comunes, debían trabajo al príncipe y comerciaban con los pueblos de los cerros por productos del bosque y algodón." },
+        "life": 28, "adult": 50, "child": 40, "gdp": 850, "literacy": 10, "height": 160, "unfree": 10, "war": 2
+      },
+      "eras": [
+        {
+          "from": 600,
+          "gov": "chiefdom",
+          "govText": { "en": "Tai-speaking clans lived in the valleys of south China and northern Vietnam under their own chiefs, paying tribute to Nanzhao or China.", "es": "Clanes de habla tai vivían en los valles del sur de China y el norte de Vietnam con sus propios jefes, pagando tributo a Nanzhao o a China." },
+          "langs": [{ "en": "Tai languages", "es": "lenguas tai" }],
+          "beliefs": { "en": "Spirits of the sky, the land, the rice and the ancestors, with shamans and ancestor shrines.", "es": "Espíritus del cielo, la tierra, el arroz y los antepasados, con chamanes y altares a los antepasados." },
+          "daily": { "en": "Villagers grew wet rice in mountain valleys with small canals, kept buffalo and pigs, and lived in houses on stilts.", "es": "Los aldeanos cultivaban arroz inundado en valles de montaña con pequeños canales, criaban búfalos y cerdos y vivían en casas sobre pilotes." },
+          "gdp": 700, "literacy": 0, "unfree": 5
+        },
+        {
+          "from": 1000,
+          "gov": "chiefdom",
+          "govText": { "en": "Tai chiefs moved south into the valleys of Laos, northern Thailand and the Shan hills, founding muang under Khmer, Mon and Pagan kings.", "es": "Jefes tai bajaron hacia los valles de Laos, el norte de Tailandia y los cerros shan, fundando muang bajo reyes jemeres, mon y de Pagan." },
+          "langs": [{ "en": "Tai languages", "es": "lenguas tai" }],
+          "beliefs": { "en": "Spirits of the land, the rice and the ancestors; Buddhism spread to the Tai from Mon and Burmese monks.", "es": "Espíritus de la tierra, el arroz y los antepasados; el budismo llegó a los tai por monjes mon y birmanos." },
+          "gdp": 750, "literacy": 2, "unfree": 5
+        },
+        { "from": 1292 },
+        {
+          "from": 1558,
+          "govText": { "en": "Burma took Chiang Mai in 1558 and the Shan states; Tai princes kept their thrones as Burmese vassals and often rebelled.", "es": "Birmania tomó Chiang Mai en 1558 y los estados shan; los príncipes tai conservaron el trono como vasallos birmanos y se rebelaban a menudo." }
+        }
+      ],
+      "sources": [
+        "Ongsakul, History of Lan Na (2005)",
+        "Wyatt, Thailand: A Short History (2003)",
+        "Lieberman, Strange Parallels: Southeast Asia in Global Context, c. 800–1830, Volume 1 (2003)"
+      ]
+    },
+    {
+      "id": "thai-kingdoms",
+      "name": { "en": "Siam" },
+      "names": ["Sukhothai", "Ayutthaya", "Rattanakosin Kingdom", "Siam"],
+      "from": 1238, "to": 1945,
+      "base": {
+        "gov": "kingdom",
+        "govText": { "en": "Ayutthaya's kings, sacred and remote, ruled through ranked nobles; every free man was registered under a master and owed the crown months of labour.", "es": "Los reyes de Ayutthaya, sagrados y lejanos, gobernaban con nobles por rangos; cada hombre libre estaba inscrito bajo un amo y debía meses de trabajo a la corona." },
+        "food": "rice",
+        "foodText": { "en": "Rice with fish, fish sauce and shrimp paste, vegetables, fruit and spicy curries; little meat.", "es": "Arroz con pescado, salsa de pescado y pasta de camarón, verduras, fruta y curris picantes; poca carne." },
+        "family": "kra-dai",
+        "langs": [{ "en": "Thai", "es": "tailandés" }, { "en": "Mon", "es": "mon" }, { "en": "Khmer", "es": "jemer" }, { "en": "Malay", "es": "malayo" }, { "en": "Chinese", "es": "chino" }],
+        "beliefs": { "en": "Theravada Buddhism: young men spent a season as monks and kings were patrons of the faith; Brahmins ran court rites.", "es": "Budismo theravada: los jóvenes pasaban una temporada como monjes y los reyes protegían la fe; los brahmanes dirigían los ritos de la corte." },
+        "women": { "en": "Women ran markets and farms and could inherit; they owed no labour to the crown, but a husband could sell his wife into debt slavery.", "es": "Las mujeres llevaban mercados y granjas y podían heredar; no debían trabajo a la corona, pero el marido podía vender a su esposa como esclava por deudas." },
+        "daily": { "en": "Farmers grew rice in the floods of the central plain and gave labour to the crown; perhaps a third were debt or war slaves; Ayutthaya was a great port of many nations.", "es": "Los campesinos cultivaban arroz con las crecidas de la llanura central y daban trabajo a la corona; quizá un tercio eran esclavos por deudas o de guerra; Ayutthaya era un gran puerto de muchas naciones." },
+        "life": 28, "adult": 50, "child": 40, "gdp": 950, "literacy": 15, "height": 160, "unfree": 30, "war": 2
+      },
+      "eras": [
+        {
+          "from": 1238,
+          "govText": { "en": "Tai lords founded Sukhothai around 1238; King Ramkhamhaeng was said to hang a bell at his gate so that anyone could ask him for justice.", "es": "Señores tai fundaron Sukhothai hacia 1238; se decía que el rey Ramkhamhaeng colgó una campana en su puerta para que cualquiera le pidiera justicia." },
+          "beliefs": { "en": "Theravada Buddhism from Sri Lanka, with forest monks; by tradition Ramkhamhaeng created Thai writing in 1283.", "es": "Budismo theravada de Sri Lanka, con monjes del bosque; según la tradición, Ramkhamhaeng creó la escritura tailandesa en 1283." },
+          "daily": { "en": "Farmers grew rice watered by dykes and reservoirs and traded freely; Sukhothai's kilns made glazed pottery for export.", "es": "Los campesinos cultivaban arroz regado por diques y embalses y comerciaban libremente; los hornos de Sukhothai hacían cerámica vidriada para exportar." },
+          "gdp": 850, "literacy": 5, "unfree": 15, "war": 1
+        },
+        { "from": 1351 },
+        {
+          "from": 1569,
+          "govText": { "en": "Burma took Ayutthaya in 1569 and carried off thousands; Naresuan won back independence in 1584 and beat the Burmese in 1593.", "es": "Birmania tomó Ayutthaya en 1569 y se llevó a miles; Naresuan recuperó la independencia en 1584 y venció a los birmanos en 1593." },
+          "war": 3
+        },
+        { "from": 1605 },
+        {
+          "from": 1767,
+          "govText": { "en": "The Burmese sacked Ayutthaya in 1767; Taksin drove them out and ruled from Thonburi until 1782.", "es": "Los birmanos saquearon Ayutthaya en 1767; Taksin los expulsó y gobernó desde Thonburi hasta 1782." },
+          "gdp": 900, "war": 3
+        },
+        {
+          "from": 1782,
+          "govText": { "en": "The Chakri kings ruled from Bangkok from 1782 and built an empire over Laos, Cambodia and the northern Malay sultanates.", "es": "Los reyes Chakri gobernaron desde Bangkok desde 1782 y formaron un imperio sobre Laos, Camboya y los sultanatos malayos del norte." }
+        },
+        {
+          "from": 1855,
+          "govText": { "en": "King Mongkut opened Siam to trade in 1855; Chulalongkorn ended slavery and built a modern state, keeping Siam free of colonial rule.", "es": "El rey Mongkut abrió Siam al comercio en 1855; Chulalongkorn acabó con la esclavitud y construyó un Estado moderno, librando a Siam del dominio colonial." },
+          "daily": { "en": "Farmers grew rice for export on the cleared central plain; Chinese migrants ran the mills and trade; schools, railways and a modern army arrived.", "es": "Los campesinos cultivaban arroz para exportar en la llanura central desmontada; migrantes chinos llevaban los molinos y el comercio; llegaron escuelas, ferrocarriles y un ejército moderno." },
+          "gdp": 1100, "literacy": 20, "unfree": 15, "war": 1
+        },
+        {
+          "from": 1905,
+          "govText": { "en": "King Mongkut opened Siam to trade in 1855; Chulalongkorn ended slavery and built a modern state, keeping Siam free of colonial rule.", "es": "El rey Mongkut abrió Siam al comercio en 1855; Chulalongkorn acabó con la esclavitud y construyó un Estado moderno, librando a Siam del dominio colonial." },
+          "daily": { "en": "Farmers grew rice for export on the cleared central plain; Chinese migrants ran the mills and trade; schools, railways and a modern army arrived.", "es": "Los campesinos cultivaban arroz para exportar en la llanura central desmontada; migrantes chinos llevaban los molinos y el comercio; llegaron escuelas, ferrocarriles y un ejército moderno." },
+          "life": 32, "gdp": 1200, "literacy": 30, "unfree": 0, "war": 0
+        },
+        {
+          "from": 1932,
+          "gov": "dictatorship",
+          "govText": { "en": "A coup in 1932 ended the absolute monarchy; army officers like Phibun soon ruled, and Siam was renamed Thailand in 1939.", "es": "Un golpe en 1932 acabó con la monarquía absoluta; pronto mandaron militares como Phibun, y Siam pasó a llamarse Tailandia en 1939." },
+          "daily": { "en": "Farmers grew rice for export on the cleared central plain; Chinese migrants ran the mills and trade; schools spread to the villages.", "es": "Los campesinos cultivaban arroz para exportar en la llanura central desmontada; migrantes chinos llevaban los molinos y el comercio; las escuelas llegaron a las aldeas." },
+          "life": 40, "gdp": 1400, "literacy": 50, "unfree": 0, "war": 1
+        }
+      ],
+      "sources": [
+        "Baker and Phongpaichit, A History of Ayutthaya: Siam in the Early Modern World (2017)",
+        "Baker and Phongpaichit, A History of Thailand (2009)",
+        "Wyatt, Thailand: A Short History (2003)"
+      ]
+    },
+    {
+      "id": "laos",
+      "name": { "en": "Lan Xang and Laos", "es": "Lan Xang y Laos" },
+      "names": ["Laos", "Laotian states"],
+      "from": 1353, "to": 2026,
+      "base": {
+        "gov": "kingdom",
+        "govText": { "en": "Fa Ngum founded Lan Xang, the land of a million elephants, in 1353; its kings ruled the Mekong valley from Luang Prabang and then Vientiane.", "es": "Fa Ngum fundó Lan Xang, la tierra del millón de elefantes, en 1353; sus reyes gobernaban el valle del Mekong desde Luang Prabang y luego Vientián." },
+        "food": "rice",
+        "foodText": { "en": "Sticky rice with fish, fermented fish paste, river weed, forest greens and game; buffalo and pork at feasts.", "es": "Arroz glutinoso con pescado, pasta de pescado fermentado, algas de río, hierbas del bosque y caza; búfalo y cerdo en las fiestas." },
+        "family": "kra-dai",
+        "langs": [{ "en": "Lao", "es": "lao" }, { "en": "Khmu", "es": "khmu" }, { "en": "Tai Dam", "es": "tai dam" }],
+        "beliefs": { "en": "Theravada Buddhism, with the Phra Bang image as guardian of the kingdom, and the spirits (phi) of villages and forests.", "es": "Budismo theravada, con la imagen de Phra Bang como guardiana del reino, y los espíritus (phi) de aldeas y bosques." },
+        "women": { "en": "Women inherited land and houses, and husbands often moved in with the wife's family; women ran the markets and wove.", "es": "Las mujeres heredaban tierras y casas, y el marido solía mudarse con la familia de la esposa; las mujeres llevaban los mercados y tejían." },
+        "daily": { "en": "Lao villagers grew sticky rice along the Mekong, and hill peoples cleared forest for upland rice; men served the king in war and gave labour.", "es": "Los aldeanos lao cultivaban arroz glutinoso junto al Mekong, y los pueblos de los cerros talaban bosque para arroz de secano; los hombres servían al rey en la guerra y daban trabajo." },
+        "life": 28, "adult": 50, "child": 40, "gdp": 800, "literacy": 10, "height": 158, "unfree": 10, "war": 2
+      },
+      "eras": [
+        { "from": 1353 },
+        {
+          "from": 1707,
+          "govText": { "en": "Lan Xang split into the kingdoms of Luang Prabang, Vientiane and Champasak, which fell under Siam from 1779; Siam razed Vientiane in 1828.", "es": "Lan Xang se dividió en los reinos de Luang Prabang, Vientián y Champasak, que cayeron bajo Siam desde 1779; Siam arrasó Vientián en 1828." }
+        },
+        {
+          "from": 1893,
+          "gov": "colony",
+          "govText": { "en": "France took Laos in 1893 and ruled it as part of French Indochina, keeping the king of Luang Prabang as a figurehead.", "es": "Francia tomó Laos en 1893 y lo gobernó como parte de la Indochina francesa, con el rey de Luang Prabang como figura decorativa." },
+          "langs": [{ "en": "Lao", "es": "lao" }, { "en": "Khmu", "es": "khmu" }, { "en": "Hmong", "es": "hmong" }, { "en": "French", "es": "francés" }],
+          "daily": { "en": "Villagers grew rice and paid taxes and forced labour for roads; few schools were built, and Vietnamese clerks ran much of the colony.", "es": "Los aldeanos cultivaban arroz y pagaban impuestos y trabajo forzado para caminos; se hicieron pocas escuelas, y oficinistas vietnamitas llevaban gran parte de la colonia." },
+          "literacy": 15, "unfree": 2, "war": 1
+        },
+        {
+          "from": 1953,
+          "gov": "kingdom",
+          "govText": { "en": "Independent from 1953; royalists and the communist Pathet Lao fought a civil war, and the United States bombed Laos heavily from 1964 to 1973.", "es": "Independiente desde 1953; realistas y el comunista Pathet Lao libraron una guerra civil, y Estados Unidos bombardeó Laos con dureza de 1964 a 1973." },
+          "langs": [{ "en": "Lao", "es": "lao" }, { "en": "Khmu", "es": "khmu" }, { "en": "Hmong", "es": "hmong" }, { "en": "French", "es": "francés" }],
+          "life": 40, "literacy": 25, "unfree": 0, "war": 3
+        },
+        {
+          "from": 1975,
+          "gov": "dictatorship",
+          "govText": { "en": "The communist Lao People's Revolutionary Party has ruled alone since 1975; the economy opened to markets from 1986.", "es": "El comunista Partido Popular Revolucionario Lao gobierna solo desde 1975; la economía se abrió al mercado desde 1986." },
+          "langs": [{ "en": "Lao", "es": "lao" }, { "en": "Khmu", "es": "khmu" }, { "en": "Hmong", "es": "hmong" }],
+          "daily": { "en": "Most people farm rice; Chinese-built railways, dams and plantations bring jobs and debts; unexploded bombs still kill farmers.", "es": "Casi todos cultivan arroz; los ferrocarriles, presas y plantaciones chinos traen empleo y deudas; las bombas sin explotar aún matan campesinos." },
+          "life": 68, "adult": 68, "child": 4, "gdp": 7000, "literacy": 85, "height": 162, "unfree": 0, "war": 0
+        }
+      ],
+      "sources": [
+        "Stuart-Fox, A History of Laos (1997)",
+        "Evans, A Short History of Laos: The Land in Between (2002)"
+      ]
+    },
+    {
+      "id": "khmer",
+      "name": { "en": "Cambodia", "es": "Camboya" },
+      "names": ["Funan", "Chen-La", "Khmer Empire", "Cambodia"],
+      "from": 100, "to": 2026,
+      "base": {
+        "gov": "empire",
+        "govText": { "en": "God-kings of Angkor ruled much of mainland Southeast Asia and built temple-cities like Angkor Wat; priests and officials ran great temple estates.", "es": "Reyes-dioses de Angkor gobernaban gran parte del sudeste asiático continental y levantaron ciudades-templo como Angkor Wat; sacerdotes y funcionarios regían las fincas de los templos." },
+        "food": "rice",
+        "foodText": { "en": "Rice and fish from the Great Lake, fermented fish paste, vegetables and fruit; palm sugar.", "es": "Arroz y pescado del Gran Lago, pasta de pescado fermentado, verduras y fruta; azúcar de palma." },
+        "family": "austroasiatic",
+        "langs": [{ "en": "Old Khmer", "es": "jemer antiguo" }, { "en": "Sanskrit", "es": "sánscrito" }],
+        "beliefs": { "en": "Shiva and Vishnu and the cult of the god-king; Jayavarman VII made Mahayana Buddhism the state faith, and then Theravada spread.", "es": "Shiva y Visnú y el culto al rey-dios; Jayavarman VII hizo del budismo mahayana la fe del Estado, y luego se extendió el theravada." },
+        "women": { "en": "Women could own property, served at court and ran the markets, a Chinese visitor wrote in 1296.", "es": "Las mujeres podían tener bienes, servían en la corte y llevaban los mercados, escribió un visitante chino en 1296." },
+        "daily": { "en": "Farmers grew rice with water from huge reservoirs and gave labour and rice to the temples; many were temple slaves; Angkor was among the largest cities on earth.", "es": "Los campesinos cultivaban arroz con agua de enormes embalses y daban trabajo y arroz a los templos; muchos eran esclavos de templo; Angkor fue de las mayores ciudades del mundo." },
+        "life": 28, "adult": 50, "child": 40, "gdp": 900, "literacy": 5, "height": 160, "unfree": 20, "war": 2
+      },
+      "eras": [
+        {
+          "from": 100,
+          "gov": "kingdom",
+          "govText": { "en": "The kings of Funan ruled the Mekong delta from walled towns; its port of Oc Eo traded with India, China and even Rome.", "es": "Los reyes de Funan gobernaban el delta del Mekong desde pueblos amurallados; su puerto de Oc Eo comerciaba con la India, China e incluso Roma." },
+          "beliefs": { "en": "Hindu gods and Buddhism came with Indian traders and Brahmins, beside local spirits and the cult of the naga, the snake.", "es": "Los dioses hindúes y el budismo llegaron con mercaderes y brahmanes indios, junto a los espíritus locales y el culto al naga, la serpiente." },
+          "daily": { "en": "Farmers grew rice in the delta and dug canals across it; ships waited at Oc Eo for the monsoon winds.", "es": "Los campesinos cultivaban arroz en el delta y cavaban canales que lo cruzaban; los barcos esperaban en Oc Eo los vientos del monzón." },
+          "gdp": 800, "literacy": 2, "unfree": 10, "war": 1
+        },
+        {
+          "from": 550,
+          "gov": "kingdom",
+          "govText": { "en": "Chenla kings from the middle Mekong took over Funan in the 6th century; after 700 Chenla broke into rival kingdoms.", "es": "Reyes de Chenla, del Mekong medio, se apoderaron de Funan en el siglo VI; después del 700 Chenla se partió en reinos rivales." },
+          "beliefs": { "en": "Shiva worship in brick temples with Brahmin priests, some Buddhism, and the spirits of the land.", "es": "Culto a Shiva en templos de ladrillo con sacerdotes brahmanes, algo de budismo y los espíritus de la tierra." },
+          "daily": { "en": "Farmers grew rice with the rains and small reservoirs; temple slaves (knyum) worked the lands of temples and nobles.", "es": "Los campesinos cultivaban arroz con las lluvias y pequeños embalses; los esclavos de templo (knyum) trabajaban las tierras de templos y nobles." },
+          "gdp": 850
+        },
+        { "from": 802 },
+        {
+          "from": 1431,
+          "gov": "kingdom",
+          "govText": { "en": "After the Siamese took Angkor in 1431, Khmer kings ruled from Phnom Penh and Lovek, squeezed between Siam and Vietnam.", "es": "Tras la toma de Angkor por los siameses en 1431, los reyes jemeres gobernaron desde Phnom Penh y Lovek, apretados entre Siam y Vietnam." },
+          "langs": [{ "en": "Khmer", "es": "jemer" }, { "en": "Pali", "es": "pali" }],
+          "beliefs": { "en": "Theravada Buddhism, with monks in every village, mixed with the guardian spirits (neak ta) and Brahmin rites at court.", "es": "Budismo theravada, con monjes en cada aldea, mezclado con los espíritus guardianes (neak ta) y ritos brahmánicos en la corte." },
+          "daily": { "en": "Farmers grew rice and fished the Great Lake; wars between Siam and Vietnam over Cambodia burned villages and carried off captives.", "es": "Los campesinos cultivaban arroz y pescaban en el Gran Lago; las guerras entre Siam y Vietnam por Camboya quemaban aldeas y se llevaban cautivos." },
+          "gdp": 850, "literacy": 10, "unfree": 10, "war": 2
+        },
+        {
+          "from": 1863,
+          "gov": "colony",
+          "govText": { "en": "France made Cambodia a protectorate in 1863; the king kept his throne, but French residents ruled.", "es": "Francia hizo de Camboya un protectorado en 1863; el rey conservó el trono, pero mandaban los residentes franceses." },
+          "langs": [{ "en": "Khmer", "es": "jemer" }, { "en": "French", "es": "francés" }, { "en": "Vietnamese", "es": "vietnamita" }, { "en": "Chinese", "es": "chino" }],
+          "beliefs": { "en": "Theravada Buddhism, with monks in every village, mixed with the guardian spirits (neak ta) and Brahmin rites at court.", "es": "Budismo theravada, con monjes en cada aldea, mezclado con los espíritus guardianes (neak ta) y ritos brahmánicos en la corte." },
+          "daily": { "en": "Farmers grew rice and paid heavy taxes; the French built roads and rubber plantations, and Chinese and Vietnamese ran much of the trade.", "es": "Los campesinos cultivaban arroz y pagaban fuertes impuestos; los franceses construyeron caminos y plantaciones de caucho, y chinos y vietnamitas llevaban gran parte del comercio." },
+          "gdp": 1000, "literacy": 15, "unfree": 2, "war": 1
+        },
+        {
+          "from": 1953,
+          "gov": "kingdom",
+          "govText": { "en": "Independent from 1953 under Prince Sihanouk; from 1970 a civil war and American bombing tore the country apart.", "es": "Independiente desde 1953 con el príncipe Sihanuk; desde 1970 una guerra civil y los bombardeos estadounidenses destrozaron el país." },
+          "langs": [{ "en": "Khmer", "es": "jemer" }, { "en": "French", "es": "francés" }, { "en": "Vietnamese", "es": "vietnamita" }, { "en": "Chinese", "es": "chino" }],
+          "beliefs": { "en": "Theravada Buddhism, with monks in every village, mixed with the guardian spirits (neak ta) and Brahmin rites at court.", "es": "Budismo theravada, con monjes en cada aldea, mezclado con los espíritus guardianes (neak ta) y ritos brahmánicos en la corte." },
+          "daily": { "en": "Farmers grew rice and paid heavy taxes; the French built roads and rubber plantations, and Chinese and Vietnamese ran much of the trade.", "es": "Los campesinos cultivaban arroz y pagaban fuertes impuestos; los franceses construyeron caminos y plantaciones de caucho, y chinos y vietnamitas llevaban gran parte del comercio." },
+          "life": 42, "gdp": 1200, "literacy": 35, "unfree": 0, "war": 2
+        },
+        {
+          "from": 1975,
+          "gov": "dictatorship",
+          "govText": { "en": "The Khmer Rouge emptied the cities in 1975 and drove everyone into labour camps; about 1.7 to 2 million people died by 1979.", "es": "Los jemeres rojos vaciaron las ciudades en 1975 y llevaron a todos a campos de trabajo; murieron de 1,7 a 2 millones de personas hasta 1979." },
+          "foodText": { "en": "Thin rice gruel from communal kitchens; people starved and ate insects, leaves and rats.", "es": "Aguada de arroz de las cocinas comunales; la gente pasaba hambre y comía insectos, hojas y ratas." },
+          "langs": [{ "en": "Khmer", "es": "jemer" }],
+          "beliefs": { "en": "Religion was banned; monks were killed or forced out of the robes, and temples were wrecked.", "es": "La religión fue prohibida; los monjes fueron asesinados o forzados a dejar los hábitos, y los templos destruidos." },
+          "women": { "en": "Families were split up, and the party arranged marriages in mass weddings.", "es": "Las familias fueron separadas, y el partido arreglaba matrimonios en bodas masivas." },
+          "daily": { "en": "Everyone, even children, worked in the fields and on dams from dawn to night; money, markets and schools were abolished, and anyone suspected was killed.", "es": "Todos, hasta los niños, trabajaban en los campos y las presas de sol a sol; se abolieron el dinero, los mercados y las escuelas, y se mataba a cualquier sospechoso." },
+          "life": 15, "adult": 35, "child": 40, "gdp": 600, "literacy": 30, "height": 160, "unfree": 80, "war": 3
+        },
+        {
+          "from": 1979,
+          "gov": "dictatorship",
+          "govText": { "en": "Vietnam drove out the Khmer Rouge in 1979 and set up a new regime; the civil war went on until 1991.", "es": "Vietnam expulsó a los jemeres rojos en 1979 e instaló un nuevo régimen; la guerra civil siguió hasta 1991." },
+          "langs": [{ "en": "Khmer", "es": "jemer" }, { "en": "Vietnamese", "es": "vietnamita" }],
+          "beliefs": { "en": "Theravada Buddhism, with monks in every village, mixed with the guardian spirits (neak ta) and Brahmin rites at court.", "es": "Budismo theravada, con monjes en cada aldea, mezclado con los espíritus guardianes (neak ta) y ritos brahmánicos en la corte." },
+          "daily": { "en": "Survivors went back to rebuild villages and farm rice; landmines maimed thousands; hunger was common.", "es": "Los sobrevivientes volvieron a reconstruir sus aldeas y cultivar arroz; las minas mutilaron a miles; el hambre era común." },
+          "life": 45, "gdp": 900, "literacy": 50, "unfree": 0, "war": 2
+        },
+        {
+          "from": 1993,
+          "gov": "dictatorship",
+          "govText": { "en": "A king again since 1993, with elections, but Hun Sen's party has ruled since 1985 and crushed the opposition; his son took over in 2023.", "es": "Hay rey de nuevo desde 1993, con elecciones, pero el partido de Hun Sen gobierna desde 1985 y ha aplastado a la oposición; su hijo lo sucedió en 2023." },
+          "foodText": { "en": "Rice and fish, fermented fish paste, noodle soups, vegetables and fruit; more meat and packaged food in the towns.", "es": "Arroz y pescado, pasta de pescado fermentado, sopas de fideos, verduras y fruta; más carne y comida envasada en las ciudades." },
+          "langs": [{ "en": "Khmer", "es": "jemer" }, { "en": "English", "es": "inglés" }, { "en": "Chinese", "es": "chino" }],
+          "beliefs": { "en": "Theravada Buddhism, rebuilt after the Khmer Rouge, with spirits and ancestors honoured.", "es": "El budismo theravada, reconstruido tras los jemeres rojos, con espíritus y antepasados honrados." },
+          "women": { "en": "Women work in the garment factories and markets and inherit equally, but few hold power.", "es": "Las mujeres trabajan en fábricas de ropa y mercados y heredan por igual, pero pocas tienen poder." },
+          "daily": { "en": "Most people farm rice; hundreds of thousands, mostly women, sew clothes for export in Phnom Penh, and tourists crowd Angkor.", "es": "Casi todos cultivan arroz; cientos de miles, casi todas mujeres, cosen ropa para exportar en Phnom Penh, y los turistas llenan Angkor." },
+          "life": 70, "adult": 70, "child": 3, "gdp": 4500, "literacy": 82, "height": 163, "unfree": 1, "war": 0
+        }
+      ],
+      "sources": [
+        "Chandler, A History of Cambodia (2008)",
+        "Coe, Angkor and the Khmer Civilization (2003)",
+        "Zhou Daguan, A Record of Cambodia: The Land and Its People, trans. Harris (2007)",
+        "Kiernan, The Pol Pot Regime: Race, Power, and Genocide in Cambodia under the Khmer Rouge, 1975–79 (1996)"
+      ]
+    },
+    {
+      "id": "champa",
+      "name": { "en": "Champa" },
+      "names": ["Champa", "Champa City States"],
+      "from": 192, "to": 1832,
+      "base": {
+        "gov": "kingdom",
+        "govText": { "en": "Cham kings ruled river-port states along the coast of central Vietnam, often under one overlord, and fought the Khmer and the Vietnamese.", "es": "Reyes cham gobernaban estados portuarios en la costa del centro de Vietnam, a menudo bajo un solo soberano, y luchaban contra jemeres y vietnamitas." },
+        "food": "rice",
+        "foodText": { "en": "Rice and fish, fish sauce, coconut, fruit and vegetables; buffalo and goat at feasts.", "es": "Arroz y pescado, salsa de pescado, coco, fruta y verduras; búfalo y cabra en los banquetes." },
+        "family": "austronesian",
+        "langs": [{ "en": "Cham", "es": "cham" }, { "en": "Sanskrit", "es": "sánscrito" }],
+        "beliefs": { "en": "Shiva worship in brick temples like My Son, with some Buddhism; Islam spread among the Cham after 1400.", "es": "Culto a Shiva en templos de ladrillo como My Son, con algo de budismo; el islam se extendió entre los cham después de 1400." },
+        "women": { "en": "Descent and property passed through the mother's line, and royal women had standing; women farmed and wove.", "es": "El linaje y los bienes pasaban por la línea materna, y las mujeres de la realeza tenían prestigio; las mujeres cultivaban y tejían." },
+        "daily": { "en": "Farmers grew rice on narrow coastal plains; ports sold eaglewood, ivory and rhino horn to China and the Arabs, and Cham sailors were feared as pirates.", "es": "Los campesinos cultivaban arroz en estrechas llanuras costeras; los puertos vendían madera de agar, marfil y cuerno de rinoceronte a China y a los árabes, y los marinos cham eran temidos como piratas." },
+        "life": 28, "adult": 50, "child": 40, "gdp": 850, "literacy": 3, "height": 158, "unfree": 15, "war": 2
+      },
+      "eras": [
+        {
+          "from": 192,
+          "govText": { "en": "Lâm Ấp, the first Cham kingdom, broke free of Chinese rule around 192 in central Vietnam and raided the Chinese provinces.", "es": "Lâm Ấp, el primer reino cham, se liberó del dominio chino hacia 192 en el centro de Vietnam y asaltaba las provincias chinas." },
+          "gdp": 800
+        },
+        { "from": 400 },
+        {
+          "from": 1471,
+          "govText": { "en": "Đại Việt took the Cham capital Vijaya in 1471; a smaller Champa held on in the far south, under Vietnamese pressure, until 1832.", "es": "Đại Việt tomó la capital cham, Vijaya, en 1471; una Champa más pequeña resistió en el extremo sur, bajo presión vietnamita, hasta 1832." }
+        }
+      ],
+      "sources": [
+        "Hardy, Cucarzi and Zolese, eds., Champa and the Archaeology of Mỹ Sơn (2009)",
+        "Taylor, A History of the Vietnamese (2013)",
+        "Vickery, \"Champa Revised\", Asia Research Institute Working Paper (2005)"
+      ]
+    },
+    {
+      "id": "vietnam",
+      "name": { "en": "Đại Việt and Vietnam", "es": "Đại Việt y Vietnam" },
+      "names": ["Đại Việt", "Annam", "Cochin China", "French Indochina"],
+      "from": 939, "to": 1954,
+      "base": {
+        "gov": "kingdom",
+        "govText": { "en": "Emperors ruled from Thăng Long, today's Hanoi, through Confucian officials chosen by exams, paying tribute to China while calling themselves emperors at home.", "es": "Los emperadores gobernaban desde Thăng Long, hoy Hanói, con funcionarios confucianos elegidos por examen, y pagaban tributo a China aunque en casa se llamaban emperadores." },
+        "food": "rice",
+        "foodText": { "en": "Rice, fish sauce, vegetables, fish and shrimp, pork and duck; tea and rice wine.", "es": "Arroz, salsa de pescado, verduras, pescado y camarones, cerdo y pato; té y vino de arroz." },
+        "family": "austroasiatic",
+        "langs": [{ "en": "Vietnamese", "es": "vietnamita" }, { "en": "Classical Chinese", "es": "chino clásico" }, { "en": "Muong", "es": "muong" }, { "en": "Tay", "es": "tay" }],
+        "beliefs": { "en": "Confucian rites to ancestors, Mahayana Buddhism and Daoism, and village guardian spirits honoured in the communal house.", "es": "Ritos confucianos a los antepasados, budismo mahayana y taoísmo, y espíritus guardianes de la aldea honrados en la casa comunal." },
+        "women": { "en": "Women ran markets and household money; the Lê code let daughters inherit and wives keep their property, unlike Chinese law.", "es": "Las mujeres llevaban los mercados y el dinero de la casa; el código Lê dejaba heredar a las hijas y a las esposas conservar sus bienes, a diferencia de la ley china." },
+        "daily": { "en": "Farmers grew two rice crops a year in the Red River delta behind dykes; villages, run by their elders, paid tax and sent men to the army.", "es": "Los campesinos sacaban dos cosechas de arroz al año en el delta del río Rojo, tras los diques; las aldeas, dirigidas por sus ancianos, pagaban impuestos y enviaban hombres al ejército." },
+        "life": 28, "adult": 50, "child": 40, "gdp": 900, "literacy": 8, "height": 160, "unfree": 5, "war": 2
+      },
+      "eras": [
+        {
+          "from": 939,
+          "govText": { "en": "Ngô Quyền beat the Chinese in 938, and Vietnamese dynasties, the Đinh, Early Lê and Lý, ruled from Hoa Lư and, from 1010, Thăng Long.", "es": "Ngô Quyền venció a los chinos en 938, y dinastías vietnamitas, los Đinh, los Lê anteriores y los Lý, gobernaron desde Hoa Lư y, desde 1010, Thăng Long." },
+          "beliefs": { "en": "Buddhism was the court's faith under the Lý and Trần, with Confucian learning and the spirits of each village.", "es": "El budismo era la fe de la corte con los Lý y los Trần, junto al saber confuciano y los espíritus de cada aldea." },
+          "literacy": 3
+        },
+        {
+          "from": 1225,
+          "govText": { "en": "The Trần dynasty ruled from 1225 and beat back three Mongol invasions between 1258 and 1288.", "es": "La dinastía Trần gobernó desde 1225 y rechazó tres invasiones mongolas entre 1258 y 1288." },
+          "beliefs": { "en": "Buddhism was the court's faith under the Lý and Trần, with Confucian learning and the spirits of each village.", "es": "El budismo era la fe de la corte con los Lý y los Trần, junto al saber confuciano y los espíritus de cada aldea." },
+          "literacy": 4
+        },
+        {
+          "from": 1400,
+          "govText": { "en": "Hồ Quý Ly seized the throne in 1400; Ming China occupied the country from 1407 until Lê Lợi drove them out in 1427.", "es": "Hồ Quý Ly se apoderó del trono en 1400; la China Ming ocupó el país desde 1407 hasta que Lê Lợi la expulsó en 1427." },
+          "war": 3
+        },
+        { "from": 1428 },
+        {
+          "from": 1527,
+          "govText": { "en": "The Mạc seized the throne in 1527; then the Trịnh lords in Hanoi and the Nguyễn lords in Huế fought, both ruling under puppet Lê emperors.", "es": "Los Mạc tomaron el trono en 1527; luego los señores Trịnh de Hanói y los señores Nguyễn de Huế lucharon, ambos bajo emperadores Lê títeres." }
+        },
+        {
+          "from": 1771,
+          "govText": { "en": "The Tây Sơn brothers rose in 1771, overthrew both lords and beat a Chinese army in 1789; Nguyễn Ánh fought back from the south.", "es": "Los hermanos Tây Sơn se alzaron en 1771, derrocaron a ambos señores y vencieron a un ejército chino en 1789; Nguyễn Ánh contraatacó desde el sur." },
+          "war": 3
+        },
+        {
+          "from": 1802,
+          "govText": { "en": "Gia Long united Vietnam in 1802 and ruled from Huế with Confucian officials; his heirs persecuted Christians.", "es": "Gia Long unió Vietnam en 1802 y gobernó desde Huế con funcionarios confucianos; sus herederos persiguieron a los cristianos." },
+          "beliefs": { "en": "Confucian rites and ancestor worship, Buddhism and village spirits; some 300,000 Catholics, often persecuted.", "es": "Ritos confucianos y culto a los antepasados, budismo y espíritus de aldea; unos 300.000 católicos, a menudo perseguidos." },
+          "gdp": 950, "war": 1
+        },
+        {
+          "from": 1858,
+          "gov": "colony",
+          "govText": { "en": "France took Cochin China in 1862 and made Annam and Tonkin protectorates in 1883–85; from 1887 all were French Indochina, ruled from Hanoi.", "es": "Francia tomó la Cochinchina en 1862 e hizo protectorados de Annam y Tonkín en 1883–85; desde 1887 todo fue la Indochina francesa, gobernada desde Hanói." },
+          "langs": [{ "en": "Vietnamese", "es": "vietnamita" }, { "en": "French", "es": "francés" }, { "en": "Chinese", "es": "chino" }, { "en": "Khmer", "es": "jemer" }],
+          "beliefs": { "en": "Ancestor worship, Buddhism and Catholicism; new faiths like Cao Đài and Hòa Hảo drew millions in the south.", "es": "Culto a los antepasados, budismo y catolicismo; nuevas religiones como el caodaísmo y el Hòa Hảo atrajeron a millones en el sur." },
+          "daily": { "en": "Peasants lost land to French and Vietnamese landlords, paid taxes on salt, alcohol and opium, and many toiled on rubber plantations; Saigon and Hanoi grew.", "es": "Los campesinos perdían tierras ante terratenientes franceses y vietnamitas, pagaban impuestos sobre la sal, el alcohol y el opio, y muchos penaban en plantaciones de caucho; Saigón y Hanói crecían." },
+          "gdp": 1000, "literacy": 15, "unfree": 3, "war": 1
+        },
+        {
+          "from": 1940,
+          "gov": "colony",
+          "govText": { "en": "Japan occupied Indochina in 1940–45; a famine killed about a million in the north in 1945; Ho Chi Minh declared independence, and war with France followed.", "es": "Japón ocupó Indochina en 1940–45; una hambruna mató a cerca de un millón en el norte en 1945; Ho Chi Minh declaró la independencia, y siguió la guerra con Francia." },
+          "langs": [{ "en": "Vietnamese", "es": "vietnamita" }, { "en": "French", "es": "francés" }, { "en": "Chinese", "es": "chino" }, { "en": "Khmer", "es": "jemer" }],
+          "beliefs": { "en": "Ancestor worship, Buddhism and Catholicism; new faiths like Cao Đài and Hòa Hảo drew millions in the south.", "es": "Culto a los antepasados, budismo y catolicismo; nuevas religiones como el caodaísmo y el Hòa Hảo atrajeron a millones en el sur." },
+          "daily": { "en": "Peasants lost land to French and Vietnamese landlords, paid taxes on salt, alcohol and opium, and many toiled on rubber plantations; Saigon and Hanoi grew.", "es": "Los campesinos perdían tierras ante terratenientes franceses y vietnamitas, pagaban impuestos sobre la sal, el alcohol y el opio, y muchos penaban en plantaciones de caucho; Saigón y Hanói crecían." },
+          "life": 28, "gdp": 1000, "literacy": 15, "unfree": 3, "war": 3
+        }
+      ],
+      "sources": [
+        "Taylor, A History of the Vietnamese (2013)",
+        "Woodside, Vietnam and the Chinese Model (1971)",
+        "Brocheux and Hémery, Indochina: An Ambiguous Colonization, 1858–1954 (2009)"
       ]
     }
   ]

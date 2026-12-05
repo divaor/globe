@@ -64,7 +64,7 @@
         {"from": -2000, "pop": 5000},
         {"from": -800, "govText": {"en": "The Dorset people, with soapstone lamps and snow houses, lived across the eastern Arctic, from Labrador to Greenland.", "es": "Los dorset, con lámparas de esteatita y casas de nieve, vivían en todo el Ártico oriental, de Labrador a Groenlandia."}},
         {"from": 1000, "family": "eskimo-aleut", "langs": [{"en": "Inuit languages", "es": "lenguas inuit"}, {"en": "Dorset, unknown", "es": "dorset, desconocida"}], "govText": {"en": "The Thule, ancestors of the Inuit, spread east from Alaska in boat crews led by whaling captains; the Dorset slowly vanished.", "es": "Los thule, antepasados de los inuit, se expandieron desde Alaska en tripulaciones guiadas por capitanes balleneros; los dorset desaparecieron."}, "foodText": {"en": "Bowhead whales, seals, walrus and caribou; blubber gave food, light and heat in stone lamps.", "es": "Ballenas de Groenlandia, focas, morsas y caribúes; la grasa daba alimento, luz y calor en lámparas de piedra."}, "beliefs": {"en": "Sea and animal spirits, shamans who travelled to the spirit world, and strict rules of respect for every animal killed.", "es": "Espíritus del mar y los animales, chamanes que viajaban al mundo de los espíritus y reglas de respeto para cada animal cazado."}, "daily": {"en": "Thule families came with dog sleds, kayaks and big skin boats (umiaks); villages of whalebone and turf houses grew along the coasts, while the last Dorset kept to the old ways.", "es": "Las familias thule llegaron con trineos de perros, kayaks y grandes botes de piel (umiaks); en las costas crecieron aldeas de casas de hueso de ballena y turba, y los últimos dorset seguían a la antigua."}, "war": 1, "gdp": 600},
-        {"from": 1300, "family": "eskimo-aleut", "langs": [{"en": "Inuktitut", "es": "inuktitut"}, {"en": "Kalaallisut", "es": "groenlandés"}], "govText": {"en": "By now the Dorset were gone; Inuit camps of related families, led by respected hunters, held the Arctic.", "es": "Los dorset ya habían desaparecido; campamentos inuit de familias emparentadas, guiados por cazadores respetados, ocupaban el Ártico."}}
+        {"from": 1300, "family": "eskimo-aleut", "langs": [{"en": "Inuktitut", "es": "inuktitut"}, {"en": "Kalaallisut", "es": "groenlandés"}], "govText": {"en": "The last Dorset bands were fading away in Labrador and northern Quebec as Inuit families, led by respected hunters, spread into their lands.", "es": "Las últimas bandas dorset se apagaban en Labrador y el norte de Quebec mientras familias inuit, guiadas por cazadores respetados, ocupaban sus tierras."}}
       ],
       "sources": [
         "McGhee, Ancient People of the Arctic (1996)",
@@ -75,7 +75,7 @@
     {
       "id": "inuit",
       "name": {"en": "The Inuit and their Thule ancestors", "es": "Los inuit y sus antepasados thule"},
-      "names": ["Thule", "Inupiaq", "Yup'ik & Cup'ik", "Suspiaq", "T'atsaot'ine"],
+      "names": ["Thule", "Inupiaq", "Yup'ik & Cup'ik", "Suspiaq", "T'atsaot'ine", "Inuit", "Inupiat", "Inuvialuit", "Nunavik", "Yup’ik/Cup’ik", "Sivuqaq (St. Lawrence Island) Yupik", "Nyvukagmit (Naukan)", "Ungazigmit (Chaplino) Yupik", "Siginygmit (Sireniki) Yupik"],
       "areas": [[-169, 66.5, -147, 72], [-147, 69, -141, 72], [-168, 57.5, -159, 64.5], [-158, 55, -150, 59.3], [-180, 51, -159, 56.5], [-141, 68.6, -60, 84], [-106, 64.5, -60, 84], [-102, 58.5, -60, 84], [-65, 54.8, -55, 61]],
       "from": 800,
       "to": 1800,
@@ -227,7 +227,7 @@
     {
       "id": "northwest-coast",
       "name": {"en": "Peoples of the Northwest Coast", "es": "Pueblos de la costa noroeste"},
-      "names": ["North American Pacific foraging, hunting and fishing peoples", "Tlinoit", "Eyaq", "Coqs", "Bella", "Kwakwaka'wakw", "Kalapuya"],
+      "names": ["North American Pacific foraging, hunting and fishing peoples", "Tlinoit", "Eyaq", "Coqs", "Bella", "Kwakwaka'wakw", "Kalapuya", "Yoncalla", "Winefelly", "Quatsino", "Uchucklesaht"],
       "areas": [[-146, 59.8, -142.5, 61], [-139.5, 54.5, -132.5, 59.9], [-134, 51.5, -126, 57], [-127.5, 49, -122.6, 51.5], [-125, 46, -121.8, 49], [-124.8, 40.3, -123, 46]],
       "from": -1500,
       "to": 1800,
@@ -391,7 +391,7 @@
         "women": {"en": "Among many Pueblos women owned the houses and fields, passed down through mothers; they ground maize for hours a day and made fine pottery.", "es": "En muchos pueblos las mujeres eran dueñas de casas y campos, heredados por línea materna; molían maíz horas al día y hacían cerámica fina."},
         "daily": {"en": "Long hours grinding maize on stone, hoeing fields watered by summer rains and floods, building and plastering rooms. Droughts were feared; people lived close together in apartment-like villages.", "es": "Largas horas moliendo maíz, cultivando campos regados por lluvias y crecidas de verano, construyendo y revocando cuartos. Se temía la sequía; la gente vivía junta en aldeas como edificios de departamentos."},
         "life": 28,
-        "adult": 48,
+        "adult": 50,
         "child": 42,
         "gdp": 650,
         "literacy": 0,
@@ -2178,14 +2178,14 @@
     },
     {
       "id": "savanna-peoples",
-      "name": {"en": "Peoples of the Cerrado and the Chaco", "es": "Pueblos del Cerrado y el Chaco"},
+      "name": {"en": "Jê peoples and the peoples of the Chaco", "es": "Los pueblos jê y los pueblos del Chaco"},
       "names": ["Savanna hunter-gatherers", "Boe"],
-      "areas": [[-56.5, -19, -41.5, -5.5], [-65.1, -31.5, -57.5, -18.5]],
+      "areas": [[-56.5, -19, -41.5, -5.5], [-65.1, -31.5, -57.5, -18.5], [-45, -22.5, -40.5, -17], [-52.5, -28.5, -49, -25.5]],
       "from": -1500,
       "to": 1800,
       "base": {
         "gov": "band",
-        "govText": {"en": "Bands and villages under headmen; the Jê peoples of the Cerrado lived in great ring villages split into two halves that shared every task.", "es": "Bandas y aldeas bajo jefes; los pueblos jê del Cerrado vivían en grandes aldeas circulares divididas en dos mitades que compartían cada tarea."},
+        "govText": {"en": "Bands and villages under headmen; Jê peoples of the Cerrado lived in great ring villages split into two halves that shared every task.", "es": "Bandas y aldeas bajo jefes; los pueblos jê del Cerrado vivían en grandes aldeas circulares divididas en dos mitades que compartían cada tarea."},
         "food": "foraging",
         "foodText": {"en": "Deer, rheas, armadillos and fish, palm nuts, fruit, honey and roots, with small gardens of manioc, maize and sweet potatoes.", "es": "Venados, ñandúes, armadillos y pescado, cocos de palma, frutas, miel y raíces, con pequeñas chacras de yuca, maíz y batata."},
         "family": "other",
@@ -2291,7 +2291,7 @@
       ]
     },
     {
-      "id": "denmark-norway",
+      "id": "denmark-norway-greenland",
       "name": {"en": "Denmark-Norway and Norse Greenland", "es": "Dinamarca-Noruega y la Groenlandia nórdica"},
       "names": ["Denmark-Norway"],
       "from": 1000,
@@ -3005,7 +3005,7 @@
         "foodText": {"en": "Yams, cassava, plantains and saltfish for the enslaved, grown on their own plots on Sundays; imported flour, meat and wine for planters.", "es": "Ñames, yuca, plátanos y bacalao para los esclavizados, cultivados en sus parcelas los domingos; harina, carne y vino importados para los hacendados."},
         "family": "indo-european",
         "langs": [{"en": "English-based creoles", "es": "criollos de base inglesa"}, {"en": "French-based creoles", "es": "criollos de base francesa"}, {"en": "Papiamento", "es": "papiamento"}, {"en": "English", "es": "inglés"}, {"en": "French", "es": "francés"}],
-        "beliefs": {"en": "Planters' Anglican and Catholic churches; the enslaved kept African beliefs and obeah, later joining Baptist and Methodist chapels.", "es": "Iglesias anglicana y católica de los hacendados; los esclavizados conservaron creencias africanas y el obeah, y luego fueron a capillas bautistas y metodistas."},
+        "beliefs": {"en": "Planters had Anglican and Catholic churches; the enslaved kept African beliefs and obeah, later joining Baptist chapels.", "es": "Iglesias anglicana y católica de los hacendados; los esclavizados conservaron creencias africanas y el obeah, y luego fueron a capillas bautistas."},
         "women": {"en": "Enslaved women did the hardest field work in the cane gangs and were often abused; few children survived. Women ran the island markets on Sundays.", "es": "Las esclavizadas hacían el trabajo más duro en las cuadrillas de caña y a menudo sufrían abusos; pocos niños sobrevivían. Las mujeres dirigían los mercados del domingo."},
         "daily": {"en": "Field gangs dug cane holes and cut cane under the whip; in harvest the mills and boiling houses ran day and night. So many died that the islands needed ever more captives from Africa.", "es": "Las cuadrillas cavaban hoyos y cortaban caña bajo el látigo; en la zafra los trapiches y las calderas trabajaban día y noche. Morían tantos que las islas necesitaban siempre más cautivos de África."},
         "life": 22,
@@ -3148,6 +3148,946 @@
       "sources": [
         "Offen, 'The Sambo and Tawira Miskitu', Hispanic American Historical Review 82 (2002)",
         "Helms, Asang: Adaptations to Culture Contact in a Miskito Community (1971)"
+      ]
+    },
+    {
+      "id": "united-states",
+      "name": {"en": "The United States", "es": "Estados Unidos"},
+      "names": ["United States of America", "United States"],
+      "from": 1776,
+      "to": 2026,
+      "base": {
+        "gov": "republic",
+        "govText": {"en": "A federal republic under the Constitution of 1787: a president, Congress and courts, elected at first by white men who owned property.", "es": "Una república federal con la Constitución de 1787: presidente, Congreso y tribunales, elegidos al principio por varones blancos propietarios."},
+        "food": "mixed",
+        "foodText": {"en": "Plenty of maize, pork, beef, wheat bread, milk, potatoes and apples; coffee, sugar and whisky. The enslaved ate maize meal and salt pork.", "es": "Abundante maíz, cerdo, res, pan de trigo, leche, papas y manzanas; café, azúcar y whisky. Los esclavizados comían harina de maíz y cerdo salado."},
+        "family": "indo-european",
+        "langs": [{"en": "English", "es": "inglés"}, {"en": "German", "es": "alemán"}, {"en": "Spanish", "es": "español"}, {"en": "Cherokee", "es": "cheroqui"}],
+        "beliefs": {"en": "Many Protestant churches, with revivals sweeping the land; Catholics and Jews grew with immigration; freedom of religion by law.", "es": "Muchas iglesias protestantes, con avivamientos por todo el país; católicos y judíos crecieron con la inmigración; libertad religiosa por ley."},
+        "women": {"en": "Wives' property and wages belonged to their husbands; women ran farms and homes, and led campaigns against slavery and drink. They won the vote in 1920.", "es": "Los bienes y salarios de las esposas eran del marido; las mujeres llevaban granjas y hogares y dirigían campañas contra la esclavitud y el alcohol. Votaron desde 1920."},
+        "daily": {"en": "Most free families owned their farms and moved west for cheap land; in the South, four million enslaved people worked cotton and tobacco under the whip until 1865.", "es": "Casi todas las familias libres eran dueñas de su granja y se mudaban al oeste por tierra barata; en el Sur, cuatro millones de esclavizados trabajaban algodón y tabaco bajo el látigo hasta 1865."},
+        "life": 37,
+        "adult": 54,
+        "child": 34,
+        "gdp": 2400,
+        "literacy": 60,
+        "height": 172,
+        "unfree": 18,
+        "war": 3,
+        "pop": 2500000
+      },
+      "eras": [
+        {"from": 1776, "govText": {"en": "The thirteen colonies declared independence in 1776 and won it in 1783; Congress ruled under the weak Articles of Confederation.", "es": "Las trece colonias declararon la independencia en 1776 y la ganaron en 1783; el Congreso gobernaba con los débiles Artículos de la Confederación."}, "war": 3},
+        {"from": 1789, "pop": 4000000, "govText": {"en": "The Constitution of 1789 created a president and Congress; it allowed slavery and counted an enslaved person as three fifths of a person.", "es": "La Constitución de 1789 creó un presidente y un Congreso; permitía la esclavitud y contaba a cada esclavizado como tres quintos de persona."}, "gdp": 2500, "war": 1},
+        {"from": 1803, "unfree": 17, "pop": 6000000, "govText": {"en": "After buying Louisiana in 1803, settlers poured west; cotton and slavery spread across the Deep South.", "es": "Tras comprar Luisiana en 1803, los colonos se volcaron al oeste; el algodón y la esclavitud se extendieron por el Sur profundo."}, "life": 38, "adult": 55, "child": 34, "gdp": 2700, "war": 1},
+        {"from": 1830, "unfree": 16, "pop": 13000000, "govText": {"en": "Nearly all white men could vote now; the Indian Removal Act of 1830 drove the Cherokee, Creek and others west on the Trail of Tears.", "es": "Ya votaban casi todos los varones blancos; la Ley de Traslado Forzoso de 1830 expulsó a cheroquis, creeks y otros al oeste por el Sendero de Lágrimas."}, "life": 38, "adult": 55, "child": 34, "gdp": 3200, "literacy": 75, "war": 2},
+        {"from": 1861, "unfree": 13, "pop": 31000000, "govText": {"en": "Eleven slave states broke away; the Civil War of 1861–1865 killed some 700,000 men before the Union won.", "es": "Once estados esclavistas se separaron; la guerra civil de 1861–1865 mató a unos 700.000 hombres antes de que ganara la Unión."}, "life": 40, "adult": 56, "child": 32, "gdp": 4000, "literacy": 80, "height": 171, "war": 3},
+        {"from": 1865, "unfree": 0, "pop": 36000000, "govText": {"en": "Slavery was abolished in 1865; after Reconstruction, Southern states took the vote from Black men and imposed segregation. The army crushed the Plains nations.", "es": "La esclavitud se abolió en 1865; tras la Reconstrucción, el Sur quitó el voto a los hombres negros e impuso la segregación. El ejército aplastó a las naciones de las llanuras."}, "daily": {"en": "Railways, factories and big cities grew fast; millions of immigrants from Europe worked in mines and mills, while in the South Black families worked as sharecroppers in debt.", "es": "Ferrocarriles, fábricas y grandes ciudades crecieron rápido; millones de inmigrantes europeos trabajaban en minas y fábricas, y en el Sur las familias negras eran aparceros endeudados."}, "life": 41, "adult": 57, "child": 31, "gdp": 4500, "literacy": 80, "height": 171, "war": 2},
+        {"from": 1900, "pop": 76000000, "food": "mixed", "life": 48, "adult": 61, "child": 26, "gdp": 8000, "literacy": 90, "height": 170, "war": 1},
+        {"from": 1920, "gov": "democracy", "pop": 106000000, "govText": {"en": "Women won the vote in 1920, but in the South most Black citizens were kept from voting until 1965.", "es": "Las mujeres ganaron el voto en 1920, pero en el Sur a la mayoría de los ciudadanos negros se les impidió votar hasta 1965."}, "life": 55, "adult": 66, "child": 20, "gdp": 10000, "literacy": 94, "height": 173, "war": 0},
+        {"from": 1929, "govText": {"en": "The Great Depression left a quarter of workers jobless; Roosevelt's New Deal brought pensions, unemployment insurance and public works.", "es": "La Gran Depresión dejó sin trabajo a una cuarta parte de los trabajadores; el New Deal de Roosevelt trajo pensiones, seguro de desempleo y obras públicas."}, "life": 58, "adult": 68, "child": 18, "gdp": 11000, "literacy": 95, "height": 174, "war": 0},
+        {"from": 1941, "govText": {"en": "The US fought in the Second World War from 1941 and came out the richest power on Earth, then led the West in the Cold War.", "es": "EE. UU. luchó en la Segunda Guerra Mundial desde 1941 y salió como la potencia más rica del mundo; luego encabezó Occidente en la Guerra Fría."}, "life": 63, "adult": 71, "child": 14, "gdp": 15000, "literacy": 97, "height": 175, "war": 2},
+        {"from": 1965, "pop": 195000000, "govText": {"en": "The civil rights movement won the Civil Rights Act of 1964 and the Voting Rights Act of 1965, ending legal segregation; war in Vietnam divided the nation.", "es": "El movimiento por los derechos civiles logró las leyes de 1964 y 1965 que acabaron con la segregación legal; la guerra de Vietnam dividió al país."}, "women": {"en": "Women entered work and universities in great numbers; the pill, equal pay laws and Roe v. Wade (1973, overturned in 2022) changed family life.", "es": "Las mujeres entraron en masa al trabajo y la universidad; la píldora, las leyes de igualdad salarial y el fallo Roe contra Wade (1973, anulado en 2022) cambiaron la vida familiar."}, "daily": {"en": "Suburban houses, cars, television and supermarkets for most families; poverty stayed high in inner cities, Appalachia and on reservations.", "es": "Casas en los suburbios, coches, televisión y supermercados para casi todas las familias; la pobreza siguió alta en barrios céntricos, Appalachia y las reservas."}, "life": 70, "adult": 76, "child": 8, "gdp": 24000, "literacy": 99, "height": 177, "war": 2},
+        {"from": 2000, "pop": 282000000, "govText": {"en": "A federal democracy; after the attacks of 2001 the US fought long wars in Afghanistan and Iraq. Politics grew deeply divided.", "es": "Una democracia federal; tras los atentados de 2001 EE. UU. libró largas guerras en Afganistán e Irak. La política se polarizó profundamente."}, "daily": {"en": "Most people work in services and offices, drive everywhere and live longer than ever, though less long than in other rich countries; health care is costly and obesity common.", "es": "La mayoría trabaja en servicios y oficinas, va a todas partes en coche y vive más que nunca, aunque menos que en otros países ricos; la salud es cara y la obesidad común."}, "life": 77, "adult": 80, "child": 2, "gdp": 46000, "literacy": 99, "height": 177, "war": 1}
+      ],
+      "sources": [
+        "Haines and Steckel (eds.), A Population History of North America (2000)",
+        "Fogel, The Escape from Hunger and Premature Death, 1700–2100 (2004)",
+        "Foner, Give Me Liberty! An American History (6th ed. 2020)",
+        "Maddison Project Database 2023 (Bolt and van Zanden)",
+        "Gapminder Fast Track (life expectancy, GDP per capita, child mortality)"
+      ]
+    },
+    {
+      "id": "canada",
+      "name": {"en": "Canada", "es": "Canadá"},
+      "names": ["Quebec", "Acadian Peninsula (UK)", "Canada"],
+      "from": 1763,
+      "to": 2026,
+      "base": {
+        "gov": "colony",
+        "govText": {"en": "British governors ruled the conquered French colony of Quebec and Nova Scotia; the Quebec Act of 1774 kept French civil law and the Catholic church.", "es": "Gobernadores británicos mandaban en el Quebec francés conquistado y en Nueva Escocia; la Ley de Quebec de 1774 conservó el derecho civil francés y la iglesia católica."},
+        "food": "wheat",
+        "foodText": {"en": "Bread, pea soup, salt pork, potatoes, fish, maple sugar and tea; game and pemmican in the fur country.", "es": "Pan, sopa de guisantes, cerdo salado, papas, pescado, azúcar de arce y té; caza y pemmican en la tierra de las pieles."},
+        "family": "indo-european",
+        "langs": [{"en": "French", "es": "francés"}, {"en": "English", "es": "inglés"}, {"en": "Cree", "es": "cree"}, {"en": "Mi'kmaq", "es": "mi'kmaq"}, {"en": "Mohawk", "es": "mohawk"}],
+        "beliefs": {"en": "Catholic parishes in French Canada; Anglican, Presbyterian and Methodist churches for the British; Native faiths lived on.", "es": "Parroquias católicas en el Canadá francés; iglesias anglicana, presbiteriana y metodista entre los británicos; las creencias indígenas seguían vivas."},
+        "women": {"en": "Married women's property belonged to their husbands under English law; French Canadian women had more under the old Custom of Paris. Women voted federally from 1918.", "es": "Bajo la ley inglesa los bienes de las casadas eran del marido; las canadienses francesas tenían más derechos con la vieja Costumbre de París. Votaron desde 1918."},
+        "daily": {"en": "Farm families cleared forest and grew wheat along the St Lawrence and the Great Lakes, through long, cold winters; others fished off Nova Scotia or worked in the timber trade.", "es": "Las familias campesinas desmontaban bosques y cultivaban trigo junto al San Lorenzo y los Grandes Lagos, en inviernos largos y fríos; otros pescaban frente a Nueva Escocia o trabajaban la madera."},
+        "life": 36,
+        "adult": 53,
+        "child": 35,
+        "gdp": 1500,
+        "literacy": 25,
+        "height": 170,
+        "unfree": 0,
+        "war": 1,
+        "pop": 100000
+      },
+      "eras": [
+        {"from": 1763},
+        {"from": 1783, "pop": 200000, "govText": {"en": "About 40,000 Loyalists fled the American Revolution north; in 1791 Upper and Lower Canada got elected assemblies under British governors.", "es": "Unos 40.000 leales huyeron de la Revolución estadounidense al norte; en 1791 el Alto y el Bajo Canadá tuvieron asambleas electas bajo gobernadores británicos."}},
+        {"from": 1837, "pop": 1500000, "govText": {"en": "Rebellions in 1837–1838 were put down, but by 1848 the colonies won 'responsible government': ministers answerable to the elected assembly.", "es": "Las rebeliones de 1837–1838 fueron sofocadas, pero en 1848 las colonias lograron el 'gobierno responsable': ministros que respondían a la asamblea electa."}, "life": 38, "adult": 55, "child": 34, "gdp": 1800, "literacy": 40, "war": 2},
+        {"from": 1867, "gov": "kingdom", "pop": 3500000, "govText": {"en": "Confederation in 1867 made Canada a self-governing dominion under the British Crown, with a parliament in Ottawa; it bought Rupert's Land in 1870.", "es": "La Confederación de 1867 hizo de Canadá un dominio autónomo bajo la Corona británica, con parlamento en Ottawa; compró la Tierra de Rupert en 1870."}, "life": 42, "adult": 57, "child": 30, "gdp": 2700, "literacy": 80, "height": 171, "war": 1},
+        {"from": 1885, "gov": "kingdom", "govText": {"en": "The railway reached the Pacific in 1885 and Louis Riel's Métis rising was crushed; the Indian Act and residential schools tried to erase Native cultures.", "es": "El ferrocarril llegó al Pacífico en 1885 y el alzamiento métis de Louis Riel fue aplastado; la Ley Indígena y los internados intentaron borrar las culturas nativas."}, "daily": {"en": "Millions of settlers from Britain and Europe broke the prairie sod to grow wheat, living in sod houses and then wooden farmhouses; cities grew around factories and railways.", "es": "Millones de colonos de Gran Bretaña y Europa roturaron la pradera para sembrar trigo, viviendo en casas de tepe y luego de madera; las ciudades crecieron con fábricas y ferrocarriles."}, "life": 45, "adult": 59, "child": 28, "gdp": 3500, "literacy": 85, "height": 171, "war": 2},
+        {"from": 1918, "gov": "democracy", "food": "mixed", "govText": {"en": "After heavy losses in the First World War, most women won the federal vote in 1918; Asian Canadians and First Nations waited until 1948–1960.", "es": "Tras grandes pérdidas en la Primera Guerra Mundial, la mayoría de las mujeres ganó el voto federal en 1918; asiáticos y Primeras Naciones esperaron hasta 1948–1960."}, "life": 55, "adult": 66, "child": 20, "gdp": 6000, "literacy": 93, "height": 172, "war": 2},
+        {"from": 1945, "gov": "democracy", "food": "mixed", "pop": 12000000, "govText": {"en": "A parliamentary democracy that built a welfare state, with public health care from the 1960s; Quebec's Quiet Revolution and the 1982 Charter reshaped it.", "es": "Una democracia parlamentaria que creó un estado de bienestar, con sanidad pública desde los años sesenta; la Revolución Tranquila y la Carta de 1982 transformaron el país."}, "women": {"en": "Women gained equal rights in law and work; abortion was legalised in 1988 and same-sex marriage in 2005.", "es": "Las mujeres lograron igualdad legal y laboral; el aborto se legalizó en 1988 y el matrimonio igualitario en 2005."}, "daily": {"en": "Most people live in cities near the US border, work in services and have long lives; many are immigrants from Asia and elsewhere. First Nations still face poverty and the legacy of the schools.", "es": "Casi todos viven en ciudades cerca de la frontera con EE. UU., trabajan en servicios y viven muchos años; muchos son inmigrantes de Asia y otras regiones. Las Primeras Naciones aún sufren pobreza y el legado de los internados."}, "life": 66, "adult": 73, "child": 11, "gdp": 11000, "literacy": 97, "height": 175, "war": 0},
+        {"from": 2000, "pop": 31000000, "life": 79, "adult": 81, "child": 1, "gdp": 38000, "literacy": 99, "height": 177, "war": 0}
+      ],
+      "sources": [
+        "Conrad and Finkel, History of the Canadian Peoples (5th ed. 2009)",
+        "Greer, The People of New France (1997)",
+        "Truth and Reconciliation Commission of Canada, Final Report (2015)",
+        "Maddison Project Database 2023 (Bolt and van Zanden)",
+        "Gapminder Fast Track (life expectancy, GDP per capita, child mortality)"
+      ]
+    },
+    {
+      "id": "mexico",
+      "name": {"en": "Mexico", "es": "México"},
+      "names": ["Mexico"],
+      "from": 1821,
+      "to": 2026,
+      "base": {
+        "gov": "republic",
+        "govText": {"en": "A federal republic from 1824 after a brief empire; generals like Santa Anna seized power again and again, and only men of property voted.", "es": "Una república federal desde 1824 tras un breve imperio; generales como Santa Anna tomaban el poder una y otra vez, y solo votaban los propietarios."},
+        "food": "maize",
+        "foodText": {"en": "Tortillas, beans, chili and squash, with pulque; wheat bread, meat and chocolate for those who could pay.", "es": "Tortillas, frijoles, chile y calabaza, con pulque; pan de trigo, carne y chocolate para quien pudiera pagarlos."},
+        "family": "indo-european",
+        "langs": [{"en": "Spanish", "es": "español"}, {"en": "Nahuatl", "es": "náhuatl"}, {"en": "Maya", "es": "maya"}, {"en": "Mixtec", "es": "mixteco"}, {"en": "Zapotec", "es": "zapoteco"}],
+        "beliefs": {"en": "Catholicism, with saints' days, processions and brotherhoods; folk healers and Native or African beliefs lived alongside.", "es": "Catolicismo, con fiestas de santos, procesiones y cofradías; curanderos y creencias indígenas o africanas convivían con él."},
+        "women": {"en": "Married women were under their husbands' authority by law, though they could inherit; most worked at home, in markets and fields. Women voted only from the 20th century.", "es": "Por ley las casadas estaban bajo la autoridad del marido, aunque podían heredar; casi todas trabajaban en casa, mercados y campos. Votaron solo desde el siglo XX."},
+        "daily": {"en": "Most people were peasants in villages or peons on haciendas, growing maize and owing labour and debts to the landlord; muleteers, miners and artisans filled the towns.", "es": "Casi todos eran campesinos de pueblos o peones de haciendas, que sembraban maíz y debían trabajo y deudas al patrón; arrieros, mineros y artesanos llenaban las ciudades."},
+        "life": 26,
+        "adult": 47,
+        "child": 43,
+        "gdp": 1100,
+        "literacy": 10,
+        "height": 163,
+        "unfree": 0,
+        "war": 2,
+        "pop": 6500000
+      },
+      "eras": [
+        {"from": 1821},
+        {"from": 1846, "govText": {"en": "War with the United States in 1846–1848 cost Mexico half its land, from Texas to California.", "es": "La guerra con Estados Unidos de 1846–1848 le costó a México la mitad de su territorio, de Texas a California."}, "life": 26, "adult": 47, "child": 43, "gdp": 1100, "literacy": 12, "war": 3},
+        {"from": 1857, "govText": {"en": "Benito Juárez and the Liberals' Reform took Church lands; civil war followed, then the French installed Emperor Maximilian, shot in 1867.", "es": "Benito Juárez y la Reforma liberal quitaron tierras a la Iglesia; siguió la guerra civil y luego los franceses impusieron al emperador Maximiliano, fusilado en 1867."}, "life": 26, "adult": 47, "child": 43, "gdp": 1100, "literacy": 12, "war": 3},
+        {"from": 1876, "gov": "dictatorship", "pop": 10000000, "govText": {"en": "Porfirio Díaz ruled for 34 years; railways, mines and foreign capital grew, while haciendas swallowed village lands and peons were bound by debt.", "es": "Porfirio Díaz gobernó 34 años; crecieron ferrocarriles, minas y capital extranjero, mientras las haciendas engullían tierras de los pueblos y los peones quedaban atados por deudas."}, "life": 27, "adult": 48, "child": 42, "gdp": 1600, "literacy": 15, "war": 1},
+        {"from": 1910, "gov": "republic", "pop": 15000000, "govText": {"en": "The Revolution of 1910–1920, of Madero, Zapata and Villa, killed perhaps a million people and brought land reform and the Constitution of 1917.", "es": "La Revolución de 1910–1920, de Madero, Zapata y Villa, mató quizá a un millón de personas y trajo la reforma agraria y la Constitución de 1917."}, "life": 25, "adult": 46, "child": 44, "gdp": 2000, "literacy": 25, "war": 3},
+        {"from": 1929, "gov": "dictatorship", "govText": {"en": "One party, later the PRI, won every election until 2000; Cárdenas gave land to peasant communities (ejidos) and nationalised oil in 1938.", "es": "Un partido, después el PRI, ganó todas las elecciones hasta 2000; Cárdenas repartió tierras a los ejidos y nacionalizó el petróleo en 1938."}, "life": 35, "adult": 53, "child": 36, "gdp": 2500, "literacy": 40, "height": 163, "war": 0},
+        {"from": 1950, "gov": "dictatorship", "food": "mixed", "pop": 28000000, "daily": {"en": "Millions left the countryside for Mexico City and the north; factories, schools and clinics spread; many crossed to the US to work.", "es": "Millones dejaron el campo por la Ciudad de México y el norte; se extendieron fábricas, escuelas y clínicas; muchos cruzaban a EE. UU. a trabajar."}, "women": {"en": "Women won the vote in 1953; more girls went to school, and families shrank from six children to two by 2000.", "es": "Las mujeres ganaron el voto en 1953; más niñas fueron a la escuela, y las familias pasaron de seis hijos a dos hacia el año 2000."}, "life": 50, "adult": 62, "child": 24, "gdp": 3800, "literacy": 60, "height": 165},
+        {"from": 1982, "gov": "dictatorship", "food": "mixed", "govText": {"en": "The debt crisis of 1982 ended fast growth; free trade with the US and Canada (NAFTA) began in 1994, the year of the Zapatista rising.", "es": "La crisis de la deuda de 1982 acabó con el crecimiento rápido; el libre comercio con EE. UU. y Canadá (TLCAN) empezó en 1994, año del alzamiento zapatista."}, "life": 67, "adult": 74, "child": 10, "gdp": 10000, "literacy": 85, "height": 168},
+        {"from": 2000, "gov": "democracy", "food": "mixed", "pop": 100000000, "govText": {"en": "An opposition candidate won in 2000 and power changes hands in elections; the drug war since 2006 has killed hundreds of thousands.", "es": "Un candidato opositor ganó en 2000 y el poder cambia de manos en elecciones; la guerra contra el narco desde 2006 ha causado cientos de miles de muertes."}, "life": 75, "adult": 79, "child": 4, "gdp": 14000, "literacy": 93, "height": 170, "war": 2}
+      ],
+      "sources": [
+        "Meyer, Sherman and Deeds, The Course of Mexican History (10th ed. 2013)",
+        "Bulmer-Thomas, The Economic History of Latin America since Independence (3rd ed. 2014)",
+        "Coatsworth, 'Obstacles to Economic Growth in Nineteenth-Century Mexico', American Historical Review 83 (1978)",
+        "Maddison Project Database 2023 (Bolt and van Zanden)",
+        "Gapminder Fast Track (life expectancy, GDP per capita, child mortality)"
+      ]
+    },
+    {
+      "id": "guatemala",
+      "name": {"en": "Guatemala", "es": "Guatemala"},
+      "names": ["Guatemala"],
+      "from": 1821,
+      "to": 2026,
+      "base": {
+        "gov": "republic",
+        "govText": {"en": "Independent from Spain in 1821, part of the Federation of Central America until 1839; then the conservative strongman Rafael Carrera ruled for decades.", "es": "Independiente de España en 1821, parte de la Federación Centroamericana hasta 1839; luego el caudillo conservador Rafael Carrera gobernó por décadas."},
+        "food": "maize",
+        "foodText": {"en": "Maize tortillas and tamales, black beans, chili, squash and greens; coffee and a little meat for those who could afford it.", "es": "Tortillas y tamales, frijoles negros, chile, calabaza y hierbas; café y algo de carne para quien podía."},
+        "family": "mayan",
+        "langs": [{"en": "Spanish", "es": "español"}, {"en": "K'iche'", "es": "k'iche'"}, {"en": "Q'eqchi'", "es": "q'eqchi'"}, {"en": "Kaqchikel", "es": "kaqchikel"}, {"en": "Mam", "es": "mam"}],
+        "beliefs": {"en": "Catholicism, with saints' days, processions and brotherhoods; folk healers and Native or African beliefs lived alongside.", "es": "Catolicismo, con fiestas de santos, procesiones y cofradías; curanderos y creencias indígenas o africanas convivían con él."},
+        "women": {"en": "Married women were under their husbands' authority by law, though they could inherit; most worked at home, in markets and fields. Women voted only from the 20th century.", "es": "Por ley las casadas estaban bajo la autoridad del marido, aunque podían heredar; casi todas trabajaban en casa, mercados y campos. Votaron solo desde el siglo XX."},
+        "daily": {"en": "Most people were Maya farmers in highland villages growing maize on their own plots, weaving traditional clothes, and owing work to landowners and the state.", "es": "Casi todos eran campesinos mayas de aldeas del altiplano que sembraban maíz en sus parcelas, tejían su ropa tradicional y debían trabajo a terratenientes y al estado."},
+        "life": 27,
+        "adult": 48,
+        "child": 42,
+        "gdp": 1100,
+        "literacy": 10,
+        "height": 157,
+        "unfree": 0,
+        "war": 2,
+        "pop": 600000
+      },
+      "eras": [
+        {"from": 1821},
+        {"from": 1871, "gov": "dictatorship", "govText": {"en": "Liberal dictators from 1871 handed land to coffee planters and forced Maya villagers to work on the plantations under labour drafts.", "es": "Dictadores liberales desde 1871 entregaron tierras a cafetaleros y obligaron a los mayas a trabajar en las fincas mediante mandamientos."}, "life": 27, "adult": 48, "child": 42, "gdp": 1200, "literacy": 12},
+        {"from": 1944, "gov": "democracy", "govText": {"en": "A revolution in 1944 brought elections, labour laws and, in 1952, land reform, until a CIA-backed coup overthrew President Árbenz in 1954.", "es": "Una revolución en 1944 trajo elecciones, leyes laborales y, en 1952, la reforma agraria, hasta que un golpe apoyado por la CIA derrocó a Árbenz en 1954."}, "life": 38, "adult": 55, "child": 34, "gdp": 2500, "literacy": 30, "war": 0},
+        {"from": 1960, "gov": "dictatorship", "family": "indo-european", "govText": {"en": "Military regimes fought a civil war against guerrillas from 1960 to 1996; some 200,000 died, most of them Maya killed by the army in the early 1980s.", "es": "Regímenes militares libraron una guerra civil contra guerrillas de 1960 a 1996; murieron unas 200.000 personas, en su mayoría mayas asesinados por el ejército a inicios de los ochenta."}, "life": 45, "adult": 59, "child": 28, "gdp": 3500, "literacy": 40, "war": 3},
+        {"from": 1996, "gov": "democracy", "family": "indo-european", "food": "mixed", "govText": {"en": "Peace accords in 1996; elected governments since, weakened by corruption and gangs. Many people emigrate to the United States.", "es": "Acuerdos de paz en 1996; desde entonces gobiernos electos, debilitados por la corrupción y las pandillas. Muchos emigran a Estados Unidos."}, "daily": {"en": "Half the people are poor and many children short for lack of food; Maya families farm small plots and send members to work in cities or the US.", "es": "La mitad de la gente es pobre y muchos niños son bajos por falta de alimento; las familias mayas cultivan parcelas pequeñas y envían miembros a trabajar a ciudades o a EE. UU."}, "life": 68, "adult": 74, "child": 10, "gdp": 6500, "literacy": 75, "height": 164, "war": 1}
+      ],
+      "sources": [
+        "Bethell (ed.), Central America since Independence (1991)",
+        "Grandin, The Last Colonial Massacre: Latin America in the Cold War (2004)",
+        "McCreery, Rural Guatemala, 1760–1940 (1994)",
+        "Bulmer-Thomas, The Economic History of Latin America since Independence (3rd ed. 2014)",
+        "Gapminder Fast Track (life expectancy, GDP per capita, child mortality)"
+      ]
+    },
+    {
+      "id": "honduras",
+      "name": {"en": "Honduras", "es": "Honduras"},
+      "names": ["Honduras"],
+      "from": 1838,
+      "to": 2026,
+      "base": {
+        "gov": "republic",
+        "govText": {"en": "A small republic after the Central American Federation broke up in 1838, ruled by rival caudillos and Liberal and Conservative factions.", "es": "Una pequeña república tras disolverse la Federación Centroamericana en 1838, gobernada por caudillos rivales y facciones liberales y conservadoras."},
+        "food": "maize",
+        "foodText": {"en": "Maize tortillas, beans, plantains, cassava, rice and a little cheese and meat; coconut and fish on the Caribbean coast.", "es": "Tortillas, frijoles, plátanos, yuca, arroz y algo de queso y carne; coco y pescado en la costa caribeña."},
+        "family": "indo-european",
+        "langs": [{"en": "Spanish", "es": "español"}, {"en": "Garifuna", "es": "garífuna"}, {"en": "Miskito", "es": "misquito"}, {"en": "Lenca, lost", "es": "lenca, extinta"}],
+        "beliefs": {"en": "Catholicism, with saints' days, processions and brotherhoods; folk healers and Native or African beliefs lived alongside.", "es": "Catolicismo, con fiestas de santos, procesiones y cofradías; curanderos y creencias indígenas o africanas convivían con él."},
+        "women": {"en": "Married women were under their husbands' authority by law, though they could inherit; most worked at home, in markets and fields. Women voted only from the 20th century.", "es": "Por ley las casadas estaban bajo la autoridad del marido, aunque podían heredar; casi todas trabajaban en casa, mercados y campos. Votaron solo desde el siglo XX."},
+        "daily": {"en": "Most people were peasants in hill villages growing maize and beans, raising a few cattle, and travelling by mule; towns were small and roads few.", "es": "Casi todos eran campesinos de aldeas en los cerros que sembraban maíz y frijol, criaban algunas reses y viajaban en mula; los pueblos eran pequeños y había pocos caminos."},
+        "life": 28,
+        "adult": 48,
+        "child": 42,
+        "gdp": 900,
+        "literacy": 10,
+        "height": 162,
+        "unfree": 0,
+        "war": 2,
+        "pop": 300000
+      },
+      "eras": [
+        {"from": 1838},
+        {"from": 1900, "govText": {"en": "US banana companies like United and Standard Fruit got huge land grants on the north coast and swayed governments: the first 'banana republic'.", "es": "Compañías bananeras de EE. UU., como la United y la Standard Fruit, obtuvieron enormes concesiones en la costa norte e influían en los gobiernos: la primera 'república bananera'."}, "life": 30, "adult": 50, "child": 40, "gdp": 1200, "literacy": 20},
+        {"from": 1933, "gov": "dictatorship", "govText": {"en": "General Carías ruled 1933–1949; the army ruled again 1963–1982, and the US used Honduras as a base against Nicaragua in the 1980s.", "es": "El general Carías gobernó en 1933–1949; los militares volvieron en 1963–1982, y EE. UU. usó Honduras como base contra Nicaragua en los ochenta."}, "life": 35, "adult": 53, "child": 36, "gdp": 1500, "literacy": 30, "war": 1},
+        {"from": 1982, "gov": "democracy", "food": "mixed", "govText": {"en": "Elected governments since 1982, broken by a coup in 2009; gangs and drug trafficking made it one of the most violent countries.", "es": "Gobiernos electos desde 1982, interrumpidos por un golpe en 2009; las pandillas y el narcotráfico la hicieron uno de los países más violentos."}, "daily": {"en": "Many work in garment factories (maquilas) or on coffee and banana farms; Hurricane Mitch in 1998 killed thousands; many emigrate north.", "es": "Muchos trabajan en maquilas o en fincas de café y banano; el huracán Mitch mató a miles en 1998; muchos emigran al norte."}, "life": 62, "adult": 70, "child": 14, "gdp": 3500, "literacy": 70, "height": 164, "war": 1},
+        {"from": 2010, "life": 72, "adult": 77, "child": 6, "gdp": 4500, "literacy": 88}
+      ],
+      "sources": [
+        "Bethell (ed.), Central America since Independence (1991)",
+        "Euraque, Reinterpreting the Banana Republic: Region and State in Honduras, 1870–1972 (1996)",
+        "Bulmer-Thomas, The Economic History of Latin America since Independence (3rd ed. 2014)",
+        "Gapminder Fast Track (life expectancy, GDP per capita, child mortality)"
+      ]
+    },
+    {
+      "id": "el-salvador",
+      "name": {"en": "El Salvador", "es": "El Salvador"},
+      "names": ["El Salvador"],
+      "from": 1841,
+      "to": 2026,
+      "base": {
+        "gov": "republic",
+        "govText": {"en": "A republic after 1841 run by a small elite of coffee planters, the 'fourteen families', and by generals.", "es": "Una república desde 1841 dominada por una pequeña élite de cafetaleros, las 'catorce familias', y por generales."},
+        "food": "maize",
+        "foodText": {"en": "Maize tortillas and pupusas, beans, rice, cheese and coffee; meat was rare for the poor.", "es": "Tortillas y pupusas de maíz, frijoles, arroz, queso y café; la carne era rara para los pobres."},
+        "family": "indo-european",
+        "langs": [{"en": "Spanish", "es": "español"}, {"en": "Nawat", "es": "náhuat"}],
+        "beliefs": {"en": "Catholicism, with saints' days, processions and brotherhoods; folk healers and Native or African beliefs lived alongside.", "es": "Catolicismo, con fiestas de santos, procesiones y cofradías; curanderos y creencias indígenas o africanas convivían con él."},
+        "women": {"en": "Married women were under their husbands' authority by law, though they could inherit; most worked at home, in markets and fields. Women voted only from the 20th century.", "es": "Por ley las casadas estaban bajo la autoridad del marido, aunque podían heredar; casi todas trabajaban en casa, mercados y campos. Votaron solo desde el siglo XX."},
+        "daily": {"en": "Peasants grew maize and beans on small plots and picked coffee on the big estates in harvest; laws of 1881–1882 took away village common lands.", "es": "Los campesinos cultivaban maíz y frijol en pequeñas parcelas y cortaban café en las grandes fincas en la cosecha; leyes de 1881–1882 abolieron las tierras comunales."},
+        "life": 29,
+        "adult": 49,
+        "child": 41,
+        "gdp": 1000,
+        "literacy": 12,
+        "height": 162,
+        "unfree": 0,
+        "war": 2,
+        "pop": 400000
+      },
+      "eras": [
+        {"from": 1841},
+        {"from": 1931, "gov": "dictatorship", "govText": {"en": "General Martínez took power in 1931; in 1932 the army killed perhaps 10,000–30,000 peasants, mostly Nahua, after a rising: La Matanza.", "es": "El general Martínez tomó el poder en 1931; en 1932 el ejército mató quizá a 10.000–30.000 campesinos, sobre todo nahuas, tras un alzamiento: la Matanza."}, "life": 30, "adult": 50, "child": 40, "gdp": 1500, "literacy": 25, "war": 2},
+        {"from": 1980, "gov": "dictatorship", "govText": {"en": "Civil war from 1980 to 1992 between the army and the FMLN guerrillas killed about 75,000, among them Archbishop Romero.", "es": "La guerra civil de 1980 a 1992 entre el ejército y la guerrilla del FMLN mató a unas 75.000 personas, entre ellas el arzobispo Romero."}, "life": 57, "adult": 67, "child": 18, "gdp": 4500, "literacy": 65, "height": 164, "war": 3},
+        {"from": 1992, "gov": "democracy", "food": "mixed", "govText": {"en": "Peace accords in 1992 brought elections; gangs grew strong. From 2019 President Bukele jailed tens of thousands without trial and took control of the courts.", "es": "Los acuerdos de paz de 1992 trajeron elecciones; las pandillas se fortalecieron. Desde 2019 el presidente Bukele encarceló a decenas de miles sin juicio y controló los tribunales."}, "daily": {"en": "One in four Salvadorans lives in the United States, and the money they send home keeps many families going; the dollar is the currency since 2001.", "es": "Uno de cada cuatro salvadoreños vive en Estados Unidos, y el dinero que envían sostiene a muchas familias; el dólar es la moneda desde 2001."}, "life": 68, "adult": 74, "child": 10, "gdp": 6000, "literacy": 80, "height": 165, "war": 1}
+      ],
+      "sources": [
+        "Bethell (ed.), Central America since Independence (1991)",
+        "Lindo-Fuentes, Ching and Lara-Martínez, Remembering a Massacre in El Salvador (2007)",
+        "Bulmer-Thomas, The Economic History of Latin America since Independence (3rd ed. 2014)",
+        "Gapminder Fast Track (life expectancy, GDP per capita, child mortality)"
+      ]
+    },
+    {
+      "id": "nicaragua",
+      "name": {"en": "Nicaragua", "es": "Nicaragua"},
+      "names": ["Nicaragua"],
+      "from": 1838,
+      "to": 2026,
+      "base": {
+        "gov": "republic",
+        "govText": {"en": "A republic after 1838, torn between Liberals of León and Conservatives of Granada; in 1856 the US adventurer William Walker made himself president.", "es": "Una república desde 1838, dividida entre liberales de León y conservadores de Granada; en 1856 el aventurero William Walker se hizo presidente."},
+        "food": "maize",
+        "foodText": {"en": "Maize tortillas, gallo pinto of rice and beans, plantains, cheese and beef; cassava and fish on the Caribbean coast.", "es": "Tortillas, gallo pinto de arroz y frijoles, plátanos, queso y carne de res; yuca y pescado en la costa caribe."},
+        "family": "indo-european",
+        "langs": [{"en": "Spanish", "es": "español"}, {"en": "Miskito", "es": "misquito"}, {"en": "Creole English", "es": "inglés criollo"}, {"en": "Mayangna", "es": "mayangna"}],
+        "beliefs": {"en": "Catholicism, with saints' days, processions and brotherhoods; folk healers and Native or African beliefs lived alongside.", "es": "Catolicismo, con fiestas de santos, procesiones y cofradías; curanderos y creencias indígenas o africanas convivían con él."},
+        "women": {"en": "Married women were under their husbands' authority by law, though they could inherit; most worked at home, in markets and fields. Women voted only from the 20th century.", "es": "Por ley las casadas estaban bajo la autoridad del marido, aunque podían heredar; casi todas trabajaban en casa, mercados y campos. Votaron solo desde el siglo XX."},
+        "daily": {"en": "Most people farmed maize and beans or worked on cattle ranches and coffee farms in the Pacific lowlands; the Caribbean coast was a separate world.", "es": "Casi todos cultivaban maíz y frijol o trabajaban en ganaderías y cafetales del Pacífico; la costa caribe era un mundo aparte."},
+        "life": 29,
+        "adult": 49,
+        "child": 41,
+        "gdp": 1000,
+        "literacy": 12,
+        "height": 163,
+        "unfree": 0,
+        "war": 2,
+        "pop": 250000
+      },
+      "eras": [
+        {"from": 1838},
+        {"from": 1912, "gov": "colony", "govText": {"en": "US Marines occupied Nicaragua from 1912 to 1933; Augusto Sandino fought them from the mountains.", "es": "Los marines de EE. UU. ocuparon Nicaragua de 1912 a 1933; Augusto Sandino los combatió desde las montañas."}, "life": 30, "adult": 50, "child": 40, "gdp": 1700, "literacy": 25, "war": 2},
+        {"from": 1936, "gov": "dictatorship", "govText": {"en": "The Somoza family ruled from 1936 to 1979, owning a large share of the country's land and businesses.", "es": "La familia Somoza gobernó de 1936 a 1979 y llegó a poseer gran parte de las tierras y empresas del país."}, "life": 38, "adult": 55, "child": 34, "gdp": 2500, "literacy": 35, "war": 1},
+        {"from": 1979, "gov": "dictatorship", "govText": {"en": "The Sandinista revolution overthrew Somoza in 1979; the US-backed Contra war followed. Voters elected Violeta Chamorro in 1990.", "es": "La revolución sandinista derrocó a Somoza en 1979; siguió la guerra de la Contra apoyada por EE. UU. Los votantes eligieron a Violeta Chamorro en 1990."}, "life": 58, "adult": 68, "child": 18, "gdp": 3500, "literacy": 70, "height": 165, "war": 3},
+        {"from": 1990, "gov": "democracy", "food": "mixed", "govText": {"en": "Elected governments from 1990; Daniel Ortega returned in 2007, crushed protests in 2018 killing over 300, and has jailed or exiled his rivals.", "es": "Gobiernos electos desde 1990; Daniel Ortega volvió en 2007, aplastó las protestas de 2018 con más de 300 muertos y ha encarcelado o desterrado a sus rivales."}, "life": 66, "adult": 73, "child": 11, "gdp": 3500, "literacy": 75, "height": 165, "war": 0},
+        {"from": 2018, "gov": "dictatorship", "life": 74, "adult": 78, "child": 5, "gdp": 5000, "literacy": 83}
+      ],
+      "sources": [
+        "Bethell (ed.), Central America since Independence (1991)",
+        "Walker and Wade, Nicaragua: Emerging from the Shadow of the Eagle (6th ed. 2017)",
+        "Bulmer-Thomas, The Economic History of Latin America since Independence (3rd ed. 2014)",
+        "Gapminder Fast Track (life expectancy, GDP per capita, child mortality)"
+      ]
+    },
+    {
+      "id": "costa-rica",
+      "name": {"en": "Costa Rica", "es": "Costa Rica"},
+      "names": ["Costa Rica"],
+      "from": 1838,
+      "to": 2026,
+      "base": {
+        "gov": "republic",
+        "govText": {"en": "A small republic of coffee farmers, ruled by a few leading families; elections grew freer after 1889.", "es": "Una pequeña república de cafetaleros gobernada por unas pocas familias principales; las elecciones fueron más libres después de 1889."},
+        "food": "maize",
+        "foodText": {"en": "Rice and beans, maize tortillas, plantains, coffee, a little beef and cheese.", "es": "Arroz y frijoles, tortillas de maíz, plátanos, café, algo de carne de res y queso."},
+        "family": "indo-european",
+        "langs": [{"en": "Spanish", "es": "español"}, {"en": "Limón Creole", "es": "criollo limonense"}, {"en": "Bribri", "es": "bribri"}],
+        "beliefs": {"en": "Catholicism, with saints' days, processions and brotherhoods; folk healers and Native or African beliefs lived alongside.", "es": "Catolicismo, con fiestas de santos, procesiones y cofradías; curanderos y creencias indígenas o africanas convivían con él."},
+        "women": {"en": "Married women were under their husbands' authority by law, though they could inherit; most worked at home, in markets and fields. Women voted only from the 20th century.", "es": "Por ley las casadas estaban bajo la autoridad del marido, aunque podían heredar; casi todas trabajaban en casa, mercados y campos. Votaron solo desde el siglo XX."},
+        "daily": {"en": "Many families owned small coffee farms in the Central Valley, selling beans to local processors; ox carts carried the coffee down to the ports.", "es": "Muchas familias tenían pequeñas fincas de café en el Valle Central y vendían el grano a beneficiadores; las carretas de bueyes lo llevaban a los puertos."},
+        "life": 30,
+        "adult": 50,
+        "child": 40,
+        "gdp": 1300,
+        "literacy": 15,
+        "height": 164,
+        "unfree": 0,
+        "war": 0,
+        "pop": 100000
+      },
+      "eras": [
+        {"from": 1838},
+        {"from": 1900, "govText": {"en": "Coffee and banana exports grew; Jamaican workers built the railway to Limón; schools were free and compulsory from 1869.", "es": "Crecieron las exportaciones de café y banano; obreros jamaiquinos construyeron el ferrocarril a Limón; la escuela era gratuita y obligatoria desde 1869."}, "life": 33, "adult": 51, "child": 38, "gdp": 2200, "literacy": 35, "war": 0},
+        {"from": 1948, "gov": "democracy", "govText": {"en": "After a short civil war in 1948, José Figueres abolished the army in 1949; women voted from 1953, and money went to schools and health care.", "es": "Tras una breve guerra civil en 1948, José Figueres abolió el ejército en 1949; las mujeres votaron desde 1953, y el dinero fue a escuelas y salud."}, "life": 55, "adult": 66, "child": 20, "gdp": 4000, "literacy": 80, "height": 166, "war": 2},
+        {"from": 1970, "gov": "democracy", "food": "mixed", "daily": {"en": "A stable democracy with long lives, national parks and tourism, and factories making medical devices and chips; many Nicaraguan migrants do farm work.", "es": "Una democracia estable con larga vida, parques nacionales y turismo, y fábricas de equipo médico y chips; muchos migrantes nicaragüenses hacen el trabajo agrícola."}, "life": 68, "adult": 74, "child": 10, "gdp": 8000, "literacy": 90, "height": 168, "war": 0},
+        {"from": 2000, "life": 78, "adult": 81, "child": 2, "gdp": 11000, "literacy": 95, "height": 170}
+      ],
+      "sources": [
+        "Bethell (ed.), Central America since Independence (1991)",
+        "Molina and Palmer, The History of Costa Rica (2nd ed. 2007)",
+        "Bulmer-Thomas, The Economic History of Latin America since Independence (3rd ed. 2014)",
+        "Gapminder Fast Track (life expectancy, GDP per capita, child mortality)"
+      ]
+    },
+    {
+      "id": "colombia",
+      "name": {"en": "Colombia", "es": "Colombia"},
+      "names": ["Colombia"],
+      "from": 1819,
+      "to": 2026,
+      "base": {
+        "gov": "republic",
+        "govText": {"en": "Gran Colombia under Bolívar from 1819, then New Granada from 1831: a republic of landowners, where Liberals and Conservatives fought many civil wars.", "es": "La Gran Colombia de Bolívar desde 1819 y la Nueva Granada desde 1831: una república de terratenientes donde liberales y conservadores libraron muchas guerras civiles."},
+        "food": "maize",
+        "foodText": {"en": "Maize arepas, potatoes and beans in the Andes; plantains, cassava, rice and fish on the coasts; panela, coffee and chicha.", "es": "Arepas de maíz, papas y frijoles en los Andes; plátanos, yuca, arroz y pescado en las costas; panela, café y chicha."},
+        "family": "indo-european",
+        "langs": [{"en": "Spanish", "es": "español"}, {"en": "Wayuu", "es": "wayuu"}, {"en": "Palenquero", "es": "palenquero"}],
+        "beliefs": {"en": "Catholicism, with saints' days, processions and brotherhoods; folk healers and Native or African beliefs lived alongside.", "es": "Catolicismo, con fiestas de santos, procesiones y cofradías; curanderos y creencias indígenas o africanas convivían con él."},
+        "women": {"en": "Married women were under their husbands' authority by law, though they could inherit; most worked at home, in markets and fields. Women voted only from the 20th century.", "es": "Por ley las casadas estaban bajo la autoridad del marido, aunque podían heredar; casi todas trabajaban en casa, mercados y campos. Votaron solo desde el siglo XX."},
+        "daily": {"en": "Most people were peasants on mountain slopes or tenants on haciendas, growing food and, from the late 1800s, coffee; mules on steep trails linked the towns.", "es": "Casi todos eran campesinos en las laderas o arrendatarios de haciendas, que cultivaban alimentos y, desde fines del siglo XIX, café; mulas por caminos empinados unían los pueblos."},
+        "life": 28,
+        "adult": 48,
+        "child": 42,
+        "gdp": 1000,
+        "literacy": 10,
+        "height": 164,
+        "unfree": 0,
+        "war": 2,
+        "pop": 1200000
+      },
+      "eras": [
+        {"from": 1819},
+        {"from": 1851, "unfree": 0, "govText": {"en": "Slavery was abolished in 1851; the Liberal constitution of 1863 made a loose federation, which the Conservatives replaced in 1886.", "es": "La esclavitud se abolió en 1851; la constitución liberal de 1863 creó una federación laxa, que los conservadores reemplazaron en 1886."}, "life": 28, "adult": 48, "child": 42, "gdp": 1000, "literacy": 12, "war": 2},
+        {"from": 1899, "govText": {"en": "The Thousand Days' War of 1899–1902 killed perhaps 100,000; Panama broke away with US backing in 1903.", "es": "La guerra de los Mil Días de 1899–1902 mató quizá a 100.000 personas; Panamá se separó con apoyo de EE. UU. en 1903."}, "life": 30, "adult": 50, "child": 40, "gdp": 1300, "literacy": 20, "war": 3},
+        {"from": 1948, "gov": "republic", "govText": {"en": "La Violencia between Liberals and Conservatives killed some 200,000 from 1948; the parties then shared power in the National Front of 1958–1974.", "es": "La Violencia entre liberales y conservadores mató a unas 200.000 personas desde 1948; luego los partidos se repartieron el poder en el Frente Nacional de 1958–1974."}, "life": 48, "adult": 61, "child": 26, "gdp": 3000, "literacy": 60, "height": 166, "war": 3},
+        {"from": 1964, "gov": "democracy", "food": "mixed", "govText": {"en": "Guerrillas like the FARC, paramilitaries and drug cartels fought for decades; the 1991 constitution and the 2016 peace deal brought hope, but violence goes on.", "es": "Guerrillas como las FARC, paramilitares y carteles lucharon por décadas; la constitución de 1991 y la paz de 2016 trajeron esperanza, pero la violencia sigue."}, "daily": {"en": "Most people now live in cities like Bogotá and Medellín; millions were driven from their land by the conflict.", "es": "La mayoría vive hoy en ciudades como Bogotá y Medellín; millones fueron desplazados de sus tierras por el conflicto."}, "life": 58, "adult": 68, "child": 18, "gdp": 4500, "literacy": 75, "height": 168, "war": 2},
+        {"from": 2000, "life": 73, "adult": 77, "child": 6, "gdp": 9000, "literacy": 93, "height": 170, "war": 2}
+      ],
+      "sources": [
+        "Palacios and Safford, Colombia: Fragmented Land, Divided Society (2002)",
+        "Bulmer-Thomas, The Economic History of Latin America since Independence (3rd ed. 2014)",
+        "Bethell (ed.), The Cambridge History of Latin America, Vols. III–VIII (1985–1991)",
+        "Gapminder Fast Track (life expectancy, GDP per capita, child mortality)"
+      ]
+    },
+    {
+      "id": "venezuela",
+      "name": {"en": "Venezuela", "es": "Venezuela"},
+      "names": ["Venezuela"],
+      "from": 1830,
+      "to": 2026,
+      "base": {
+        "gov": "republic",
+        "govText": {"en": "A republic after leaving Gran Colombia in 1830, ruled by caudillos like José Antonio Páez who came from the cattle plains.", "es": "Una república tras dejar la Gran Colombia en 1830, gobernada por caudillos como José Antonio Páez, venidos de los llanos ganaderos."},
+        "food": "maize",
+        "foodText": {"en": "Maize arepas, black beans, plantains, cassava, beef from the llanos, and coffee and cacao.", "es": "Arepas de maíz, caraotas negras, plátanos, yuca, carne de res de los llanos, café y cacao."},
+        "family": "indo-european",
+        "langs": [{"en": "Spanish", "es": "español"}, {"en": "Wayuu", "es": "wayuu"}, {"en": "Warao", "es": "warao"}],
+        "beliefs": {"en": "Catholicism, with saints' days, processions and brotherhoods; folk healers and Native or African beliefs lived alongside.", "es": "Catolicismo, con fiestas de santos, procesiones y cofradías; curanderos y creencias indígenas o africanas convivían con él."},
+        "women": {"en": "Married women were under their husbands' authority by law, though they could inherit; most worked at home, in markets and fields. Women voted only from the 20th century.", "es": "Por ley las casadas estaban bajo la autoridad del marido, aunque podían heredar; casi todas trabajaban en casa, mercados y campos. Votaron solo desde el siglo XX."},
+        "daily": {"en": "Most people worked on coffee and cacao haciendas or herded cattle on the llanos; civil wars often swept them into caudillo armies.", "es": "Casi todos trabajaban en haciendas de café y cacao o arreaban ganado en los llanos; las guerras civiles a menudo los arrastraban a los ejércitos de los caudillos."},
+        "life": 28,
+        "adult": 48,
+        "child": 42,
+        "gdp": 1100,
+        "literacy": 10,
+        "height": 165,
+        "unfree": 5,
+        "war": 2,
+        "pop": 900000
+      },
+      "eras": [
+        {"from": 1830},
+        {"from": 1854, "unfree": 0, "govText": {"en": "Slavery was abolished in 1854; the Federal War of 1859–1863 killed perhaps 150,000.", "es": "La esclavitud se abolió en 1854; la guerra Federal de 1859–1863 mató quizá a 150.000 personas."}, "gdp": 1100, "war": 3},
+        {"from": 1908, "gov": "dictatorship", "govText": {"en": "Juan Vicente Gómez ruled from 1908 to 1935; oil was found in the 1920s and Venezuela became a top oil exporter.", "es": "Juan Vicente Gómez gobernó de 1908 a 1935; en los años veinte se halló petróleo y Venezuela se volvió gran exportadora."}, "life": 32, "adult": 51, "child": 38, "gdp": 1800, "literacy": 25, "war": 1},
+        {"from": 1958, "gov": "democracy", "food": "mixed", "govText": {"en": "Democracy from 1958; oil money built highways, cities and schools, but riots in 1989 showed deep inequality.", "es": "Democracia desde 1958; el dinero del petróleo construyó autopistas, ciudades y escuelas, pero los disturbios de 1989 mostraron una profunda desigualdad."}, "life": 58, "adult": 68, "child": 18, "gdp": 11000, "literacy": 70, "height": 168, "war": 0},
+        {"from": 1999, "gov": "democracy", "life": 72, "adult": 77, "child": 6, "gdp": 14000, "literacy": 93, "height": 170},
+        {"from": 2013, "gov": "dictatorship", "govText": {"en": "Under Nicolás Maduro, the economy collapsed and about 8 million people emigrated; the government claimed victory in 2024 despite evidence it had lost.", "es": "Con Nicolás Maduro, la economía se derrumbó y unos 8 millones de personas emigraron; el gobierno se declaró ganador en 2024 pese a pruebas de que había perdido."}, "life": 72, "adult": 77, "child": 6, "gdp": 9000, "literacy": 95, "war": 1}
+      ],
+      "sources": [
+        "Ewell, Venezuela: A Century of Change (1984)",
+        "Bulmer-Thomas, The Economic History of Latin America since Independence (3rd ed. 2014)",
+        "Bethell (ed.), The Cambridge History of Latin America, Vols. III–VIII (1985–1991)",
+        "Gapminder Fast Track (life expectancy, GDP per capita, child mortality)"
+      ]
+    },
+    {
+      "id": "ecuador",
+      "name": {"en": "Ecuador", "es": "Ecuador"},
+      "names": ["Ecuador"],
+      "from": 1830,
+      "to": 2026,
+      "base": {
+        "gov": "republic",
+        "govText": {"en": "A republic after leaving Gran Colombia in 1830, split between conservative Quito landowners and liberal Guayaquil merchants.", "es": "Una república tras dejar la Gran Colombia en 1830, dividida entre terratenientes conservadores de Quito y comerciantes liberales de Guayaquil."},
+        "food": "roots",
+        "foodText": {"en": "Potatoes, maize, barley and beans in the highlands; plantains, rice and fish on the coast; guinea pigs for feasts.", "es": "Papas, maíz, cebada y frijoles en la sierra; plátanos, arroz y pescado en la costa; cuyes para las fiestas."},
+        "family": "indo-european",
+        "langs": [{"en": "Spanish", "es": "español"}, {"en": "Kichwa", "es": "kichwa"}, {"en": "Shuar", "es": "shuar"}],
+        "beliefs": {"en": "Catholicism, with saints' days, processions and brotherhoods; folk healers and Native or African beliefs lived alongside.", "es": "Catolicismo, con fiestas de santos, procesiones y cofradías; curanderos y creencias indígenas o africanas convivían con él."},
+        "women": {"en": "Married women were under their husbands' authority by law, though they could inherit; most worked at home, in markets and fields. Women voted only from the 20th century.", "es": "Por ley las casadas estaban bajo la autoridad del marido, aunque podían heredar; casi todas trabajaban en casa, mercados y campos. Votaron solo desde el siglo XX."},
+        "daily": {"en": "In the highlands, Kichwa families worked for haciendas under the huasipungo system, getting a small plot for their labour; on the coast, workers grew cacao.", "es": "En la sierra, las familias kichwas trabajaban para las haciendas con el sistema de huasipungo, a cambio de una pequeña parcela; en la costa, se cultivaba cacao."},
+        "life": 28,
+        "adult": 48,
+        "child": 42,
+        "gdp": 1000,
+        "literacy": 10,
+        "height": 160,
+        "unfree": 5,
+        "war": 2,
+        "pop": 700000
+      },
+      "eras": [
+        {"from": 1830},
+        {"from": 1860, "gov": "dictatorship", "unfree": 3, "govText": {"en": "Gabriel García Moreno made Ecuador a strict Catholic state from 1860 until he was killed in 1875.", "es": "Gabriel García Moreno hizo de Ecuador un estricto estado católico desde 1860 hasta que fue asesinado en 1875."}, "life": 28, "adult": 48, "child": 42, "gdp": 1000},
+        {"from": 1895, "gov": "republic", "unfree": 3, "govText": {"en": "Eloy Alfaro's Liberal revolution of 1895 separated church and state and built the railway from Guayaquil to Quito; cacao exports boomed.", "es": "La revolución liberal de Eloy Alfaro en 1895 separó la Iglesia del estado y construyó el ferrocarril de Guayaquil a Quito; el cacao vivió un auge."}, "life": 30, "adult": 50, "child": 40, "gdp": 1400, "literacy": 25, "war": 2},
+        {"from": 1964, "gov": "dictatorship", "unfree": 0, "food": "mixed", "govText": {"en": "Land reform ended the huasipungo in 1964; oil from the Amazon flowed from 1972, under military rule until 1979.", "es": "La reforma agraria acabó con el huasipungo en 1964; desde 1972 fluyó el petróleo de la Amazonía, bajo gobierno militar hasta 1979."}, "life": 55, "adult": 66, "child": 20, "gdp": 4000, "literacy": 70, "height": 163, "war": 0},
+        {"from": 1979, "gov": "democracy", "food": "mixed", "govText": {"en": "Democracy from 1979, often unstable; the dollar replaced the sucre in 2000. Indigenous movements became a major force; drug gangs spread in the 2020s.", "es": "Democracia desde 1979, a menudo inestable; el dólar reemplazó al sucre en 2000. Los movimientos indígenas se volvieron una gran fuerza; las bandas narco crecieron en los 2020."}, "life": 63, "adult": 71, "child": 14, "gdp": 6000, "literacy": 85, "height": 164}
+      ],
+      "sources": [
+        "Clark and Becker (eds.), Highland Indians and the State in Modern Ecuador (2007)",
+        "Bulmer-Thomas, The Economic History of Latin America since Independence (3rd ed. 2014)",
+        "Bethell (ed.), The Cambridge History of Latin America, Vols. III–VIII (1985–1991)",
+        "Gapminder Fast Track (life expectancy, GDP per capita, child mortality)"
+      ]
+    },
+    {
+      "id": "peru",
+      "name": {"en": "Peru", "es": "Perú"},
+      "names": ["Peru"],
+      "from": 1821,
+      "to": 2026,
+      "base": {
+        "gov": "republic",
+        "govText": {"en": "A republic from 1821–1824, ruled mostly by generals; Native people kept paying a special tribute until 1854.", "es": "Una república desde 1821–1824, gobernada casi siempre por generales; los indígenas siguieron pagando un tributo especial hasta 1854."},
+        "food": "roots",
+        "foodText": {"en": "Potatoes, chuño, maize and quinoa in the Andes; rice, beans and fish on the coast; coca leaves chewed for work.", "es": "Papas, chuño, maíz y quinua en los Andes; arroz, frijoles y pescado en la costa; coca mascada para trabajar."},
+        "family": "quechuan",
+        "langs": [{"en": "Quechua", "es": "quechua"}, {"en": "Spanish", "es": "español"}, {"en": "Aymara", "es": "aimara"}, {"en": "Asháninka", "es": "asháninka"}],
+        "beliefs": {"en": "Catholicism, with saints' days, processions and brotherhoods; folk healers and Native or African beliefs lived alongside.", "es": "Catolicismo, con fiestas de santos, procesiones y cofradías; curanderos y creencias indígenas o africanas convivían con él."},
+        "women": {"en": "Married women were under their husbands' authority by law, though they could inherit; most worked at home, in markets and fields. Women voted only from the 20th century.", "es": "Por ley las casadas estaban bajo la autoridad del marido, aunque podían heredar; casi todas trabajaban en casa, mercados y campos. Votaron solo desde el siglo XX."},
+        "daily": {"en": "Most people were Quechua and Aymara farmers in Andean communities or serfs on haciendas; on the coast, enslaved Black workers and later Chinese contract labourers cut cane and dug guano.", "es": "Casi todos eran campesinos quechuas y aimaras en comunidades andinas o siervos de haciendas; en la costa, esclavos negros y luego culíes chinos cortaban caña y extraían guano."},
+        "life": 27,
+        "adult": 48,
+        "child": 42,
+        "gdp": 900,
+        "literacy": 8,
+        "height": 160,
+        "unfree": 8,
+        "war": 2,
+        "pop": 1300000
+      },
+      "eras": [
+        {"from": 1821},
+        {"from": 1854, "unfree": 5, "govText": {"en": "Guano money let President Castilla abolish slavery and Native tribute in 1854; nearly 100,000 Chinese came to work under harsh contracts.", "es": "El dinero del guano permitió al presidente Castilla abolir la esclavitud y el tributo indígena en 1854; casi 100.000 chinos llegaron con duros contratos."}, "life": 28, "adult": 48, "child": 42, "gdp": 1100},
+        {"from": 1879, "unfree": 3, "govText": {"en": "Chile defeated Peru and Bolivia in the War of the Pacific of 1879–1884, occupying Lima and taking the nitrate provinces.", "es": "Chile venció a Perú y Bolivia en la guerra del Pacífico de 1879–1884, ocupó Lima y se quedó con las provincias del salitre."}, "life": 27, "adult": 48, "child": 42, "gdp": 1000, "war": 3},
+        {"from": 1900, "unfree": 3, "life": 30, "adult": 50, "child": 40, "gdp": 1500, "literacy": 25, "war": 1},
+        {"from": 1968, "gov": "dictatorship", "unfree": 0, "food": "mixed", "govText": {"en": "General Velasco's military government broke up the haciendas in a sweeping land reform and made Quechua an official language.", "es": "El gobierno militar del general Velasco disolvió las haciendas con una amplia reforma agraria e hizo del quechua lengua oficial."}, "life": 52, "adult": 64, "child": 22, "gdp": 6000, "literacy": 70, "height": 163, "war": 0},
+        {"from": 1980, "gov": "democracy", "food": "mixed", "family": "indo-european", "govText": {"en": "Shining Path's war of 1980–2000 killed about 70,000, most of them Quechua peasants; Fujimori shut Congress in 1992 and fled in 2000.", "es": "La guerra de Sendero Luminoso de 1980–2000 mató a unas 70.000 personas, casi todas campesinas quechuas; Fujimori cerró el Congreso en 1992 y huyó en 2000."}, "life": 60, "adult": 69, "child": 16, "gdp": 6500, "literacy": 80, "height": 164, "war": 3},
+        {"from": 2001, "gov": "democracy", "food": "mixed", "family": "indo-european", "daily": {"en": "Most people now live in cities, a third in Lima, many in self-built districts; mining and farm exports brought growth, though politics stays unstable.", "es": "La mayoría vive hoy en ciudades, un tercio en Lima, muchos en barrios autoconstruidos; la minería y la agroexportación trajeron crecimiento, aunque la política sigue inestable."}, "life": 74, "adult": 78, "child": 5, "gdp": 8000, "literacy": 92, "height": 165, "war": 0}
+      ],
+      "sources": [
+        "Klarén, Peru: Society and Nationhood in the Andes (2000)",
+        "Comisión de la Verdad y Reconciliación, Informe final (2003)",
+        "Bulmer-Thomas, The Economic History of Latin America since Independence (3rd ed. 2014)",
+        "Gapminder Fast Track (life expectancy, GDP per capita, child mortality)"
+      ]
+    },
+    {
+      "id": "bolivia",
+      "name": {"en": "Bolivia", "es": "Bolivia"},
+      "names": ["Bolivia"],
+      "from": 1825,
+      "to": 2026,
+      "base": {
+        "gov": "republic",
+        "govText": {"en": "A republic from 1825, named after Bolívar, ruled by a small Spanish-speaking elite and a long line of military strongmen.", "es": "Una república desde 1825, llamada así por Bolívar, gobernada por una pequeña élite hispanohablante y una larga serie de caudillos militares."},
+        "food": "roots",
+        "foodText": {"en": "Potatoes and chuño, quinoa, maize and broad beans, llama and mutton; coca leaves chewed in the mines and fields.", "es": "Papas y chuño, quinua, maíz y habas, carne de llama y oveja; coca mascada en las minas y los campos."},
+        "family": "quechuan",
+        "langs": [{"en": "Quechua", "es": "quechua"}, {"en": "Aymara", "es": "aimara"}, {"en": "Spanish", "es": "español"}, {"en": "Guaraní", "es": "guaraní"}],
+        "beliefs": {"en": "Catholicism, with saints' days, processions and brotherhoods; folk healers and Native or African beliefs lived alongside.", "es": "Catolicismo, con fiestas de santos, procesiones y cofradías; curanderos y creencias indígenas o africanas convivían con él."},
+        "women": {"en": "Married women were under their husbands' authority by law, though they could inherit; most worked at home, in markets and fields. Women voted only from the 20th century.", "es": "Por ley las casadas estaban bajo la autoridad del marido, aunque podían heredar; casi todas trabajaban en casa, mercados y campos. Votaron solo desde el siglo XX."},
+        "daily": {"en": "Most people were Quechua and Aymara farmers in highland communities, paying tribute and losing lands to haciendas; miners dug silver and later tin at great altitude.", "es": "Casi todos eran campesinos quechuas y aimaras de comunidades del altiplano, que pagaban tributo y perdían tierras ante las haciendas; los mineros sacaban plata y luego estaño a gran altura."},
+        "life": 27,
+        "adult": 48,
+        "child": 42,
+        "gdp": 1000,
+        "literacy": 8,
+        "height": 160,
+        "unfree": 5,
+        "war": 2,
+        "pop": 1100000
+      },
+      "eras": [
+        {"from": 1825},
+        {"from": 1879, "govText": {"en": "Bolivia lost its coast to Chile in the War of the Pacific, 1879–1884; tin barons like Simón Patiño grew rich after 1900.", "es": "Bolivia perdió su costa ante Chile en la guerra del Pacífico, 1879–1884; barones del estaño como Simón Patiño se enriquecieron después de 1900."}, "gdp": 1100, "war": 3},
+        {"from": 1932, "govText": {"en": "The Chaco War with Paraguay in 1932–1935 killed some 50,000 Bolivians, many of them Native conscripts.", "es": "La guerra del Chaco con Paraguay en 1932–1935 mató a unos 50.000 bolivianos, muchos de ellos conscriptos indígenas."}, "life": 30, "adult": 50, "child": 40, "gdp": 2000, "literacy": 20, "war": 3},
+        {"from": 1952, "gov": "republic", "unfree": 0, "family": "indo-european", "govText": {"en": "The revolution of 1952 gave the vote to all adults, nationalised the tin mines and in 1953 broke up the haciendas; military rule followed in 1964–1982.", "es": "La revolución de 1952 dio el voto a todos los adultos, nacionalizó las minas de estaño y en 1953 disolvió las haciendas; siguieron gobiernos militares en 1964–1982."}, "life": 40, "adult": 56, "child": 32, "gdp": 2500, "literacy": 35, "height": 160, "war": 1},
+        {"from": 1982, "gov": "democracy", "food": "mixed", "family": "indo-european", "govText": {"en": "Democracy since 1982; Evo Morales, the first Indigenous president, governed 2006–2019 and a new constitution of 2009 founded a 'plurinational' state.", "es": "Democracia desde 1982; Evo Morales, el primer presidente indígena, gobernó en 2006–2019 y la constitución de 2009 fundó un estado 'plurinacional'."}, "life": 55, "adult": 66, "child": 20, "gdp": 4000, "literacy": 80, "height": 162, "war": 0},
+        {"from": 2006, "life": 68, "adult": 74, "child": 10, "gdp": 6000, "literacy": 93, "height": 164}
+      ],
+      "sources": [
+        "Klein, A Concise History of Bolivia (2nd ed. 2011)",
+        "Bulmer-Thomas, The Economic History of Latin America since Independence (3rd ed. 2014)",
+        "Bethell (ed.), The Cambridge History of Latin America, Vols. III–VIII (1985–1991)",
+        "Gapminder Fast Track (life expectancy, GDP per capita, child mortality)"
+      ]
+    },
+    {
+      "id": "chile",
+      "name": {"en": "Chile", "es": "Chile"},
+      "names": ["Chile"],
+      "from": 1818,
+      "to": 2026,
+      "base": {
+        "gov": "republic",
+        "govText": {"en": "A republic from 1818; after 1830 a strong presidency and an elite of landowners and merchants gave Chile more stability than its neighbours.", "es": "Una república desde 1818; después de 1830 una presidencia fuerte y una élite de terratenientes y comerciantes dieron a Chile más estabilidad que a sus vecinos."},
+        "food": "wheat",
+        "foodText": {"en": "Wheat bread, beans, maize, potatoes and onions; mutton and beef for feasts; seafood on the coast; wine in the Central Valley.", "es": "Pan de trigo, porotos, maíz, papas y cebollas; cordero y vacuno para las fiestas; mariscos en la costa; vino en el Valle Central."},
+        "family": "indo-european",
+        "langs": [{"en": "Spanish", "es": "español"}, {"en": "Mapudungun", "es": "mapudungun"}],
+        "beliefs": {"en": "Catholicism, with saints' days, processions and brotherhoods; folk healers and Native or African beliefs lived alongside.", "es": "Catolicismo, con fiestas de santos, procesiones y cofradías; curanderos y creencias indígenas o africanas convivían con él."},
+        "women": {"en": "Married women were under their husbands' authority by law, though they could inherit; most worked at home, in markets and fields. Women voted only from the 20th century.", "es": "Por ley las casadas estaban bajo la autoridad del marido, aunque podían heredar; casi todas trabajaban en casa, mercados y campos. Votaron solo desde el siglo XX."},
+        "daily": {"en": "Most people were inquilinos, tenant labourers on big haciendas of the Central Valley, working the owner's land for a hut and a plot; miners dug copper and silver in the north.", "es": "Casi todos eran inquilinos de las grandes haciendas del Valle Central, que trabajaban la tierra del patrón a cambio de un rancho y un cerco; los mineros sacaban cobre y plata en el norte."},
+        "life": 26,
+        "adult": 47,
+        "child": 43,
+        "gdp": 900,
+        "literacy": 10,
+        "height": 165,
+        "unfree": 0,
+        "war": 2,
+        "pop": 900000
+      },
+      "eras": [
+        {"from": 1818},
+        {"from": 1879, "govText": {"en": "Chile won the nitrate deserts in the War of the Pacific, 1879–1884, and occupied the Mapuche lands of the Araucanía, 1861–1883.", "es": "Chile ganó los desiertos del salitre en la guerra del Pacífico, 1879–1884, y ocupó las tierras mapuches de la Araucanía, 1861–1883."}, "life": 27, "adult": 48, "child": 42, "gdp": 2200, "literacy": 20, "war": 3},
+        {"from": 1925, "gov": "democracy", "govText": {"en": "The constitution of 1925 began a long period of elected governments; women voted in national elections from 1949.", "es": "La constitución de 1925 inició un largo período de gobiernos electos; las mujeres votaron en elecciones nacionales desde 1949."}, "life": 35, "adult": 53, "child": 36, "gdp": 4000, "literacy": 60, "height": 166, "war": 0},
+        {"from": 1973, "gov": "dictatorship", "food": "mixed", "govText": {"en": "General Pinochet's coup of 1973 overthrew the elected socialist Salvador Allende; over 3,000 were killed or disappeared and tens of thousands tortured.", "es": "El golpe del general Pinochet en 1973 derrocó al presidente socialista electo Salvador Allende; más de 3.000 fueron asesinados o desaparecidos y decenas de miles torturados."}, "life": 63, "adult": 71, "child": 14, "gdp": 7000, "literacy": 90, "height": 168, "war": 2},
+        {"from": 1990, "gov": "democracy", "food": "mixed", "govText": {"en": "Democracy returned in 1990 after Chileans voted Pinochet out; growth cut poverty sharply, though inequality led to mass protests in 2019.", "es": "La democracia volvió en 1990 tras votar los chilenos contra Pinochet; el crecimiento redujo mucho la pobreza, aunque la desigualdad provocó grandes protestas en 2019."}, "life": 74, "adult": 78, "child": 5, "gdp": 10000, "literacy": 95, "height": 171, "war": 0},
+        {"from": 2010, "life": 79, "adult": 81, "child": 1, "gdp": 20000, "literacy": 97, "height": 172}
+      ],
+      "sources": [
+        "Collier and Sater, A History of Chile, 1808–2002 (2004)",
+        "Bulmer-Thomas, The Economic History of Latin America since Independence (3rd ed. 2014)",
+        "Bethell (ed.), The Cambridge History of Latin America, Vols. III–VIII (1985–1991)",
+        "Gapminder Fast Track (life expectancy, GDP per capita, child mortality)"
+      ]
+    },
+    {
+      "id": "argentina",
+      "name": {"en": "Río de la Plata and Argentina", "es": "El Río de la Plata y la Argentina"},
+      "names": ["Viceroyalty of the Río de la Plata", "United Provinces of the Río de la Plata", "Argentina"],
+      "from": 1776,
+      "to": 2026,
+      "base": {
+        "gov": "colony",
+        "govText": {"en": "A viceroy in Buenos Aires ruled for Spain from 1776 over today's Argentina, Uruguay, Paraguay and Bolivia, with silver from Potosí leaving through its port.", "es": "Un virrey en Buenos Aires gobernaba por España desde 1776 los actuales Argentina, Uruguay, Paraguay y Bolivia, y la plata de Potosí salía por su puerto."},
+        "food": "mixed",
+        "foodText": {"en": "Beef above all, roasted or dried, with mate tea, bread and maize stews (locro); wine from Mendoza; maize and squash in the north-west.", "es": "Carne vacuna sobre todo, asada o seca, con mate, pan y locro de maíz; vino de Mendoza; maíz y calabaza en el noroeste."},
+        "family": "indo-european",
+        "langs": [{"en": "Spanish", "es": "español"}, {"en": "Quechua", "es": "quechua"}, {"en": "Guaraní", "es": "guaraní"}, {"en": "Mapudungun", "es": "mapudungun"}],
+        "beliefs": {"en": "Catholicism, with saints' days, processions and brotherhoods; folk healers and Native or African beliefs lived alongside.", "es": "Catolicismo, con fiestas de santos, procesiones y cofradías; curanderos y creencias indígenas o africanas convivían con él."},
+        "women": {"en": "Married women were under their husbands' authority by law, though they could inherit; most worked at home, in markets and fields. Women voted only from the 20th century.", "es": "Por ley las casadas estaban bajo la autoridad del marido, aunque podían heredar; casi todas trabajaban en casa, mercados y campos. Votaron solo desde el siglo XX."},
+        "daily": {"en": "Gauchos herded half-wild cattle on the pampas for hides and salted beef; in the old towns of the north-west, artisans and peasants lived much as in Peru.", "es": "Los gauchos arreaban ganado semisalvaje en las pampas por cueros y tasajo; en las viejas ciudades del noroeste, artesanos y campesinos vivían casi como en el Perú."},
+        "life": 32,
+        "adult": 51,
+        "child": 38,
+        "gdp": 1500,
+        "literacy": 10,
+        "height": 168,
+        "unfree": 8,
+        "war": 1,
+        "pop": 400000
+      },
+      "eras": [
+        {"from": 1776},
+        {"from": 1810, "gov": "republic", "govText": {"en": "The May Revolution of 1810 broke with Spain; independence was declared in 1816, followed by decades of civil war between Buenos Aires and the provinces.", "es": "La Revolución de Mayo de 1810 rompió con España; la independencia se declaró en 1816, seguida de décadas de guerras civiles entre Buenos Aires y las provincias."}, "war": 3},
+        {"from": 1829, "gov": "dictatorship", "unfree": 3, "govText": {"en": "Juan Manuel de Rosas ruled Buenos Aires as a dictator from 1829 to 1852, with his own police, the Mazorca.", "es": "Juan Manuel de Rosas gobernó Buenos Aires como dictador de 1829 a 1852, con su propia policía, la Mazorca."}, "war": 2},
+        {"from": 1853, "gov": "republic", "unfree": 0, "govText": {"en": "A federal constitution in 1853 and national unity in 1862; elections were controlled by an elite of landowners; the army took the pampas in 1878–1885.", "es": "Una constitución federal en 1853 y la unidad nacional en 1862; una élite de terratenientes controlaba las elecciones; el ejército tomó las pampas en 1878–1885."}, "life": 33, "adult": 51, "child": 38, "gdp": 2000, "literacy": 20, "war": 2},
+        {"from": 1880, "gov": "republic", "daily": {"en": "Millions of Italian and Spanish immigrants came to farm wheat and work in Buenos Aires, a city of tenement houses, trams and cafés; Argentina became one of the richest lands.", "es": "Millones de inmigrantes italianos y españoles llegaron a sembrar trigo y trabajar en Buenos Aires, ciudad de conventillos, tranvías y cafés; Argentina fue uno de los países más ricos."}, "life": 35, "adult": 53, "child": 36, "gdp": 3000, "literacy": 35, "height": 168, "war": 0},
+        {"from": 1916, "gov": "democracy", "govText": {"en": "Secret, compulsory voting for all men from 1912 brought the Radical Hipólito Yrigoyen to power in 1916; the army ended it in 1930.", "es": "El voto secreto y obligatorio de todos los varones desde 1912 llevó al radical Hipólito Yrigoyen al poder en 1916; el ejército lo derrocó en 1930."}, "life": 45, "adult": 59, "child": 28, "gdp": 5500, "literacy": 60, "height": 169},
+        {"from": 1946, "gov": "republic", "govText": {"en": "Juan Perón and Eva Perón won the workers with unions, pensions and votes for women (1947); coups and Peronist governments followed one another.", "es": "Juan Perón y Eva Perón ganaron a los trabajadores con sindicatos, pensiones y voto femenino (1947); se alternaron golpes y gobiernos peronistas."}, "life": 62, "adult": 70, "child": 14, "gdp": 8000, "literacy": 85, "height": 170},
+        {"from": 1976, "gov": "dictatorship", "govText": {"en": "The military junta of 1976–1983 'disappeared' perhaps 30,000 people; it fell after losing the Falklands War in 1982.", "es": "La junta militar de 1976–1983 hizo 'desaparecer' quizá a 30.000 personas; cayó tras perder la guerra de las Malvinas en 1982."}, "life": 69, "adult": 75, "child": 9, "gdp": 12000, "literacy": 94, "height": 172, "war": 2},
+        {"from": 1983, "gov": "democracy", "govText": {"en": "Democracy since 1983, though shaken by inflation and debt crises, like the crash of 2001.", "es": "Democracia desde 1983, aunque sacudida por la inflación y las crisis de deuda, como el colapso de 2001."}, "life": 71, "adult": 76, "child": 7, "gdp": 12000, "literacy": 96, "height": 173, "war": 0},
+        {"from": 2000, "life": 74, "adult": 78, "child": 5, "gdp": 15000, "literacy": 98, "height": 174}
+      ],
+      "sources": [
+        "Rock, Argentina, 1516–1987 (1987)",
+        "Della Paolera and Taylor (eds.), A New Economic History of Argentina (2003)",
+        "Bulmer-Thomas, The Economic History of Latin America since Independence (3rd ed. 2014)",
+        "Maddison Project Database 2023 (Bolt and van Zanden)",
+        "Gapminder Fast Track (life expectancy, GDP per capita, child mortality)"
+      ]
+    },
+    {
+      "id": "paraguay",
+      "name": {"en": "Paraguay", "es": "Paraguay"},
+      "names": ["Paraguay"],
+      "from": 1783,
+      "to": 2026,
+      "base": {
+        "gov": "colony",
+        "govText": {"en": "A Spanish province of the Viceroyalty of the Río de la Plata, governed from Asunción; the Jesuits who ran the Guarani missions had been expelled in 1767.", "es": "Una provincia española del Virreinato del Río de la Plata, gobernada desde Asunción; los jesuitas que dirigían las misiones guaraníes fueron expulsados en 1767."},
+        "food": "roots",
+        "foodText": {"en": "Cassava, maize and beans, chipa bread, beef, and yerba mate, which was also the main export.", "es": "Mandioca, maíz y porotos, chipá, carne vacuna y yerba mate, que también era la principal exportación."},
+        "family": "tupian",
+        "langs": [{"en": "Guaraní", "es": "guaraní"}, {"en": "Spanish", "es": "español"}],
+        "beliefs": {"en": "Catholicism, with saints' days, processions and brotherhoods; folk healers and Native or African beliefs lived alongside.", "es": "Catolicismo, con fiestas de santos, procesiones y cofradías; curanderos y creencias indígenas o africanas convivían con él."},
+        "women": {"en": "Married women were under their husbands' authority by law, though they could inherit; most worked at home, in markets and fields. Women voted only from the 20th century.", "es": "Por ley las casadas estaban bajo la autoridad del marido, aunque podían heredar; casi todas trabajaban en casa, mercados y campos. Votaron solo desde el siglo XX."},
+        "daily": {"en": "Most people spoke Guarani and farmed small plots of cassava and maize or gathered yerba mate in the forests for merchants; cattle ranches spread on the plains.", "es": "Casi todos hablaban guaraní y cultivaban pequeñas chacras de mandioca y maíz o recogían yerba mate en los montes para los comerciantes; las estancias ganaderas se extendían por los campos."},
+        "life": 30,
+        "adult": 50,
+        "child": 40,
+        "gdp": 1000,
+        "literacy": 10,
+        "height": 166,
+        "unfree": 8,
+        "war": 1,
+        "pop": 100000
+      },
+      "eras": [
+        {"from": 1783},
+        {"from": 1811, "gov": "dictatorship", "govText": {"en": "Independent from 1811; Dr Francia ruled alone until 1840, closing the country off; the Lópezes after him built railways and a big army.", "es": "Independiente desde 1811; el doctor Francia gobernó solo hasta 1840 y aisló al país; después los López construyeron ferrocarriles y un gran ejército."}, "war": 1},
+        {"from": 1864, "gov": "dictatorship", "unfree": 3, "govText": {"en": "The War of the Triple Alliance against Brazil, Argentina and Uruguay, 1864–1870, killed perhaps half of Paraguay's people and most of its men.", "es": "La guerra de la Triple Alianza contra Brasil, Argentina y Uruguay, 1864–1870, mató quizá a la mitad de los paraguayos y a la mayoría de sus hombres."}, "women": {"en": "After the war women far outnumbered men; they rebuilt the farms, ran the markets and raised the children alone.", "es": "Tras la guerra las mujeres superaban con mucho a los hombres; reconstruyeron las chacras, llevaron los mercados y criaron solas a los hijos."}, "life": 20, "adult": 43, "child": 48, "war": 3},
+        {"from": 1870, "gov": "republic", "unfree": 0, "govText": {"en": "Rival parties, Colorados and Liberals, fought over a ruined land sold to foreign companies; in 1932–1935 Paraguay won the Chaco War against Bolivia.", "es": "Partidos rivales, colorados y liberales, se disputaban un país arruinado y vendido a empresas extranjeras; en 1932–1935 Paraguay ganó la guerra del Chaco a Bolivia."}, "life": 30, "adult": 50, "child": 40, "gdp": 1000, "literacy": 20, "war": 1},
+        {"from": 1954, "gov": "dictatorship", "food": "mixed", "govText": {"en": "General Alfredo Stroessner ruled from 1954 to 1989, one of the longest dictatorships in the Americas.", "es": "El general Alfredo Stroessner gobernó de 1954 a 1989, una de las dictaduras más largas de América."}, "life": 62, "adult": 70, "child": 14, "gdp": 3000, "literacy": 75, "height": 168, "war": 0},
+        {"from": 1989, "gov": "democracy", "food": "mixed", "govText": {"en": "Elected governments since 1989, mostly of the Colorado party; soy farms and the Itaipú dam drive the economy, and most people still speak Guarani.", "es": "Gobiernos electos desde 1989, casi siempre colorados; la soja y la represa de Itaipú mueven la economía, y la mayoría aún habla guaraní."}, "life": 69, "adult": 75, "child": 9, "gdp": 7000, "literacy": 90, "height": 170}
+      ],
+      "sources": [
+        "Whigham, The Road to Armageddon: Paraguay versus the Triple Alliance (2017)",
+        "Potthast-Jutkeit, ¿Paraíso de Mahoma o país de las mujeres? (1996)",
+        "Bulmer-Thomas, The Economic History of Latin America since Independence (3rd ed. 2014)",
+        "Gapminder Fast Track (life expectancy, GDP per capita, child mortality)"
+      ]
+    },
+    {
+      "id": "uruguay",
+      "name": {"en": "Uruguay", "es": "Uruguay"},
+      "names": ["Uruguay"],
+      "from": 1828,
+      "to": 2026,
+      "base": {
+        "gov": "republic",
+        "govText": {"en": "Independent in 1828 as a buffer between Brazil and Argentina; the Blanco and Colorado parties fought civil wars, the longest from 1839 to 1851.", "es": "Independiente en 1828 como tapón entre Brasil y Argentina; los partidos Blanco y Colorado libraron guerras civiles, la más larga de 1839 a 1851."},
+        "food": "mixed",
+        "foodText": {"en": "Beef in great quantity, roasted or dried, with bread, mate and wine; few vegetables in the countryside.", "es": "Mucha carne vacuna, asada o seca, con pan, mate y vino; pocas verduras en el campo."},
+        "family": "indo-european",
+        "langs": [{"en": "Spanish", "es": "español"}, {"en": "Portuguese", "es": "portugués"}],
+        "beliefs": {"en": "Catholic Christianity, but the state became one of the most secular in the Americas: church and state separated in 1918.", "es": "Catolicismo, pero el estado se volvió uno de los más laicos de América: la Iglesia y el estado se separaron en 1918."},
+        "women": {"en": "Married women were under their husbands' authority by law, though they could inherit; most worked at home, in markets and fields. Women voted only from the 20th century.", "es": "Por ley las casadas estaban bajo la autoridad del marido, aunque podían heredar; casi todas trabajaban en casa, mercados y campos. Votaron solo desde el siglo XX."},
+        "daily": {"en": "Gauchos and peons worked on huge cattle and sheep ranches; Montevideo grew with immigrants from Spain and Italy working in its port and meat-packing plants.", "es": "Gauchos y peones trabajaban en enormes estancias de vacas y ovejas; Montevideo creció con inmigrantes de España e Italia en el puerto y los frigoríficos."},
+        "life": 35,
+        "adult": 53,
+        "child": 36,
+        "gdp": 2500,
+        "literacy": 20,
+        "height": 170,
+        "unfree": 0,
+        "war": 2,
+        "pop": 75000
+      },
+      "eras": [
+        {"from": 1828},
+        {"from": 1903, "gov": "democracy", "govText": {"en": "José Batlle y Ordóñez built an early welfare state: eight-hour days, pensions, divorce, free schooling; women voted from 1927.", "es": "José Batlle y Ordóñez creó un temprano estado de bienestar: jornada de ocho horas, pensiones, divorcio, escuela gratuita; las mujeres votaron desde 1927."}, "life": 45, "adult": 59, "child": 28, "gdp": 4000, "literacy": 60, "war": 0},
+        {"from": 1973, "gov": "dictatorship", "govText": {"en": "The military ruled from 1973 to 1985, jailing more political prisoners per head than any country in the world.", "es": "Los militares gobernaron de 1973 a 1985, con más presos políticos por habitante que ningún otro país del mundo."}, "life": 69, "adult": 75, "child": 9, "gdp": 8000, "literacy": 94, "height": 171, "war": 1},
+        {"from": 1985, "gov": "democracy", "govText": {"en": "A stable democracy since 1985, with strong parties and a welfare state; it legalised same-sex marriage and cannabis in 2013.", "es": "Una democracia estable desde 1985, con partidos fuertes y estado de bienestar; legalizó el matrimonio igualitario y el cannabis en 2013."}, "life": 72, "adult": 77, "child": 6, "gdp": 10000, "literacy": 97, "height": 172, "war": 0},
+        {"from": 2010, "life": 77, "adult": 80, "child": 2, "gdp": 19000, "literacy": 99}
+      ],
+      "sources": [
+        "Finch, A Political Economy of Uruguay since 1870 (1981)",
+        "Bulmer-Thomas, The Economic History of Latin America since Independence (3rd ed. 2014)",
+        "Bethell (ed.), The Cambridge History of Latin America, Vols. III–VIII (1985–1991)",
+        "Gapminder Fast Track (life expectancy, GDP per capita, child mortality)"
+      ]
+    },
+    {
+      "id": "dominican-republic",
+      "name": {"en": "The Dominican Republic", "es": "La República Dominicana"},
+      "names": ["Dominican Republic"],
+      "from": 1844,
+      "to": 2026,
+      "base": {
+        "gov": "republic",
+        "govText": {"en": "Independent from Haiti in 1844, the republic was ruled by rival caudillos; Spain took it back in 1861–1865.", "es": "Independiente de Haití en 1844, la república fue gobernada por caudillos rivales; España la recuperó en 1861–1865."},
+        "food": "roots",
+        "foodText": {"en": "Plantains, cassava, rice and beans, pork, goat and salt fish; sugar cane from the estates of the south and east.", "es": "Plátanos, yuca, arroz y habichuelas, cerdo, chivo y bacalao; caña de azúcar de los ingenios del sur y el este."},
+        "family": "indo-european",
+        "langs": [{"en": "Spanish", "es": "español"}, {"en": "Haitian Creole", "es": "criollo haitiano"}],
+        "beliefs": {"en": "Catholicism, with saints' days, processions and brotherhoods; folk healers and Native or African beliefs lived alongside.", "es": "Catolicismo, con fiestas de santos, procesiones y cofradías; curanderos y creencias indígenas o africanas convivían con él."},
+        "women": {"en": "Married women were under their husbands' authority by law, though they could inherit; most worked at home, in markets and fields. Women voted only from the 20th century.", "es": "Por ley las casadas estaban bajo la autoridad del marido, aunque podían heredar; casi todas trabajaban en casa, mercados y campos. Votaron solo desde el siglo XX."},
+        "daily": {"en": "Most people farmed food and tobacco on small plots in the Cibao valley or raised pigs and cattle in the hills; sugar estates grew after 1870.", "es": "Casi todos cultivaban alimentos y tabaco en pequeñas parcelas del Cibao o criaban cerdos y ganado en los montes; los ingenios crecieron después de 1870."},
+        "life": 28,
+        "adult": 48,
+        "child": 42,
+        "gdp": 900,
+        "literacy": 10,
+        "height": 166,
+        "unfree": 0,
+        "war": 2,
+        "pop": 150000
+      },
+      "eras": [
+        {"from": 1844},
+        {"from": 1916, "gov": "colony", "govText": {"en": "The United States occupied the country from 1916 to 1924, taking over customs and training a new army.", "es": "Estados Unidos ocupó el país de 1916 a 1924, controló las aduanas y formó un nuevo ejército."}, "life": 30, "adult": 50, "child": 40, "gdp": 1200, "literacy": 20, "war": 2},
+        {"from": 1930, "gov": "dictatorship", "govText": {"en": "Rafael Trujillo ruled by terror from 1930 until he was shot in 1961; in 1937 his army massacred thousands of Haitians on the border.", "es": "Rafael Trujillo gobernó con terror de 1930 hasta que fue asesinado en 1961; en 1937 su ejército masacró a miles de haitianos en la frontera."}, "life": 35, "adult": 53, "child": 36, "gdp": 1500, "literacy": 30, "war": 1},
+        {"from": 1966, "gov": "republic", "food": "mixed", "govText": {"en": "After a US intervention in 1965, Joaquín Balaguer ruled for 22 years in flawed elections; clean elections and peaceful changes of power came from 1996.", "es": "Tras la intervención de EE. UU. en 1965, Joaquín Balaguer gobernó 22 años con elecciones viciadas; desde 1996 hay elecciones limpias y relevos pacíficos."}, "life": 55, "adult": 66, "child": 20, "gdp": 3000, "literacy": 65, "height": 168, "war": 0},
+        {"from": 1996, "gov": "democracy", "food": "mixed", "daily": {"en": "Tourism, free-trade factories and money from Dominicans in New York drove fast growth; many Haitian migrants cut cane and build houses for low pay.", "es": "El turismo, las zonas francas y el dinero de los dominicanos en Nueva York impulsaron un rápido crecimiento; muchos migrantes haitianos cortan caña y construyen por poco salario."}, "life": 70, "adult": 76, "child": 8, "gdp": 9000, "literacy": 88, "height": 170}
+      ],
+      "sources": [
+        "Moya Pons, The Dominican Republic: A National History (1995)",
+        "Turits, Foundations of Despotism: Peasants, the Trujillo Regime, and Modernity (2003)",
+        "Bulmer-Thomas, The Economic History of Latin America since Independence (3rd ed. 2014)",
+        "Gapminder Fast Track (life expectancy, GDP per capita, child mortality)"
+      ]
+    },
+    {
+      "id": "ancient-hawaii",
+      "name": {"en": "Ancient Hawai'i", "es": "El antiguo Hawái"},
+      "names": ["Polynesians", "Kō Hawaiʻi Paeʻāina (Hawaiian Kingdom)"],
+      "from": 1000,
+      "to": 1800,
+      "base": {
+        "gov": "chiefdom",
+        "govText": {"en": "Ruling chiefs (ali'i) of sacred rank governed each island or district through land managers; the kapu laws set strict rules between chiefs and commoners.", "es": "Jefes gobernantes (ali'i) de rango sagrado regían cada isla o distrito mediante administradores; las leyes kapu fijaban reglas estrictas entre jefes y plebeyos."},
+        "food": "roots",
+        "foodText": {"en": "Poi of pounded taro, sweet potatoes, breadfruit and bananas, fish from the sea and from stone-walled fishponds, pork, dog and chicken for feasts.", "es": "Poi de taro machacado, batatas, fruta de pan y plátanos, pescado del mar y de estanques de piedra, cerdo, perro y pollo para las fiestas."},
+        "family": "austronesian",
+        "langs": [{"en": "Hawaiian", "es": "hawaiano"}],
+        "beliefs": {"en": "Gods Kū, Kāne, Lono and Kanaloa; temples (heiau) with priests; the Makahiki harvest festival; breaking a kapu could mean death.", "es": "Los dioses Kū, Kāne, Lono y Kanaloa; templos (heiau) con sacerdotes; la fiesta de la cosecha Makahiki; romper un kapu podía costar la vida."},
+        "women": {"en": "Women could be ruling chiefs, but kapu laws barred them from eating with men and from pork and some fish; they made bark cloth (kapa) and mats.", "es": "Las mujeres podían ser jefas gobernantes, pero los kapu les prohibían comer con los hombres y comer cerdo y ciertos pescados; hacían tela de corteza (kapa) y esteras."},
+        "daily": {"en": "Commoner families farmed irrigated taro terraces and dryland fields, fished, and gave food and labour to their chiefs; men cooked in an earth oven and ate apart from women.", "es": "Las familias plebeyas cultivaban terrazas de taro irrigadas y campos de secano, pescaban y daban comida y trabajo a sus jefes; los hombres cocinaban en un horno de tierra y comían aparte."},
+        "life": 31,
+        "adult": 50,
+        "child": 39,
+        "gdp": 800,
+        "literacy": 0,
+        "height": 172,
+        "unfree": 0,
+        "war": 2,
+        "pop": 50000
+      },
+      "eras": [
+        {"from": 1000, "govText": {"en": "Polynesian voyagers in double canoes settled Hawai'i around 1000–1200, with taro, pigs and dogs; chiefs led each new community.", "es": "Navegantes polinesios en canoas dobles se asentaron en Hawái hacia 1000–1200, con taro, cerdos y perros; jefes guiaban cada nueva comunidad."}},
+        {"from": 1400, "pop": 200000, "govText": {"en": "Island-wide kingdoms formed under ruling chiefs who claimed descent from the gods; Hawai'i Island and Maui fought for supremacy.", "es": "Se formaron reinos insulares bajo jefes que decían descender de los dioses; las islas de Hawái y Maui luchaban por la supremacía."}},
+        {"from": 1778, "pop": 400000, "govText": {"en": "James Cook arrived in 1778, bringing new diseases; Kamehameha used Western guns to conquer the islands by 1795.", "es": "James Cook llegó en 1778 con nuevas enfermedades; Kamehameha usó armas occidentales para conquistar las islas hacia 1795."}, "life": 28, "adult": 48, "child": 42, "war": 3}
+      ],
+      "sources": [
+        "Kirch, A Shark Going Inland Is My Chief: The Island Civilization of Ancient Hawai'i (2012)",
+        "Kirch, How Chiefs Became Kings: Divine Kingship and the Rise of Archaic States in Ancient Hawai'i (2010)",
+        "Kame'eleihiwa, Native Land and Foreign Desires (1992)"
+      ]
+    },
+    {
+      "id": "kingdom-of-hawaii",
+      "name": {"en": "The Kingdom of Hawai'i", "es": "El Reino de Hawái"},
+      "names": ["Kingdom of Hawaii"],
+      "from": 1795,
+      "to": 1900,
+      "base": {
+        "gov": "kingdom",
+        "govText": {"en": "Kamehameha I united the islands by 1810 and ruled as king; his heirs added a constitution in 1840 with a legislature.", "es": "Kamehameha I unió las islas hacia 1810 y reinó como rey; sus herederos añadieron en 1840 una constitución con una legislatura."},
+        "food": "roots",
+        "foodText": {"en": "Poi, sweet potatoes, fish and pork, with rice, flour, beef and salted salmon brought by ships and plantation workers.", "es": "Poi, batatas, pescado y cerdo, con arroz, harina, carne de res y salmón salado traídos por barcos y trabajadores de plantación."},
+        "family": "austronesian",
+        "langs": [{"en": "Hawaiian", "es": "hawaiano"}, {"en": "English", "es": "inglés"}, {"en": "Japanese", "es": "japonés"}, {"en": "Chinese", "es": "chino"}],
+        "beliefs": {"en": "In 1819 Queen Ka'ahumanu broke the kapu; American Protestant missionaries came in 1820 and most Hawaiians became Christian.", "es": "En 1819 la reina Ka'ahumanu rompió los kapu; misioneros protestantes de EE. UU. llegaron en 1820 y casi todos los hawaianos se hicieron cristianos."},
+        "women": {"en": "Royal women like Ka'ahumanu and later Queen Lili'uokalani held real power; ordinary women lost some rights under Western law.", "es": "Mujeres reales como Ka'ahumanu y luego la reina Lili'uokalani tuvieron poder real; las mujeres comunes perdieron algunos derechos con la ley occidental."},
+        "daily": {"en": "Hawaiians farmed taro and fished, sold sandalwood and supplies to whaling ships, and learned to read in mission schools; sugar plantations brought workers from China, Japan and Portugal.", "es": "Los hawaianos cultivaban taro y pescaban, vendían sándalo y provisiones a los balleneros y aprendían a leer en escuelas de misión; las plantaciones de azúcar trajeron obreros de China, Japón y Portugal."},
+        "life": 30,
+        "adult": 50,
+        "child": 40,
+        "gdp": 1200,
+        "literacy": 30,
+        "height": 172,
+        "unfree": 0,
+        "war": 1,
+        "pop": 250000
+      },
+      "eras": [
+        {"from": 1795, "literacy": 0, "war": 2},
+        {"from": 1820, "pop": 150000, "life": 28, "adult": 48, "child": 42, "literacy": 40, "war": 0},
+        {"from": 1848, "pop": 90000, "govText": {"en": "The Great Māhele of 1848 divided the land; foreigners bought much of it for sugar estates. Measles and smallpox kept killing Native Hawaiians.", "es": "El Gran Māhele de 1848 dividió la tierra; los extranjeros compraron gran parte para plantaciones de azúcar. El sarampión y la viruela seguían matando a los hawaianos."}, "life": 30, "adult": 50, "child": 40, "gdp": 1500, "literacy": 75, "war": 0},
+        {"from": 1893, "gov": "colony", "pop": 110000, "govText": {"en": "American planters overthrew Queen Lili'uokalani in 1893 with the help of US Marines; the United States annexed the islands in 1898.", "es": "Hacendados estadounidenses derrocaron a la reina Lili'uokalani en 1893 con ayuda de marines de EE. UU.; Estados Unidos anexó las islas en 1898."}, "life": 35, "adult": 53, "child": 36, "gdp": 3000, "literacy": 85, "war": 1}
+      ],
+      "sources": [
+        "Kuykendall, The Hawaiian Kingdom (1938–1967)",
+        "Silva, Aloha Betrayed: Native Hawaiian Resistance to American Colonialism (2004)",
+        "Schmitt, Demographic Statistics of Hawaii, 1778–1965 (1968)"
+      ]
+    },
+    {
+      "id": "rapa-nui",
+      "name": {"en": "Rapa Nui", "es": "Rapa Nui"},
+      "names": ["Polynesians", "Rapa Nui"],
+      "from": 1815,
+      "to": 2026,
+      "base": {
+        "gov": "chiefdom",
+        "govText": {"en": "Clans under chiefs and the paramount chief (ariki mau) of the Miru clan; from the 1700s the Birdman contest chose a leader each year.", "es": "Clanes bajo jefes y el jefe supremo (ariki mau) del clan Miru; desde el siglo XVIII la competencia del Hombre Pájaro elegía un líder cada año."},
+        "food": "roots",
+        "foodText": {"en": "Sweet potatoes, taro, bananas and sugar cane grown in rock gardens, with chickens, fish and seabirds' eggs.", "es": "Batatas, taro, plátanos y caña de azúcar en huertos de piedras, con pollos, pescado y huevos de aves marinas."},
+        "family": "austronesian",
+        "langs": [{"en": "Rapa Nui", "es": "rapanui"}, {"en": "Spanish", "es": "español"}],
+        "beliefs": {"en": "Ancestors honoured by the great stone moai; the Birdman cult of the god Makemake at Orongo; rongorongo tablets no one can read.", "es": "Ancestros honrados con los grandes moái; el culto del Hombre Pájaro del dios Makemake en Orongo; tablillas rongorongo que hoy nadie puede leer."},
+        "women": {"en": "Women farmed the stone-mulched gardens and made bark cloth; families were organised by clans through the father.", "es": "Las mujeres cultivaban los huertos de piedras y hacían tela de corteza; las familias se organizaban en clanes por línea paterna."},
+        "daily": {"en": "Farming small walled gardens protected from wind, fishing near the shore, and living in boat-shaped houses or caves on a treeless island.", "es": "Cultivar pequeños huertos con muros contra el viento, pescar cerca de la orilla y vivir en casas con forma de barco o en cuevas en una isla sin árboles."},
+        "life": 30,
+        "adult": 50,
+        "child": 40,
+        "gdp": 700,
+        "literacy": 0,
+        "height": 170,
+        "unfree": 0,
+        "war": 1,
+        "pop": 2000
+      },
+      "eras": [
+        {"from": 1815},
+        {"from": 1862, "unfree": 50, "pop": 200, "govText": {"en": "Peruvian slave raiders took about 1,500 people in 1862–1863; returning survivors brought smallpox, and by 1877 only 111 islanders were left.", "es": "Esclavistas peruanos se llevaron a unas 1.500 personas en 1862–1863; los que volvieron trajeron viruela, y en 1877 solo quedaban 111 isleños."}, "life": 15, "adult": 40, "child": 52, "war": 3},
+        {"from": 1888, "gov": "colony", "unfree": 20, "pop": 200, "govText": {"en": "Chile annexed the island in 1888 and leased it to a sheep company; islanders were fenced into the village of Hanga Roa until 1966.", "es": "Chile anexó la isla en 1888 y la arrendó a una compañía ovejera; los isleños quedaron cercados en el pueblo de Hanga Roa hasta 1966."}, "food": "mixed", "life": 30, "adult": 50, "child": 40, "literacy": 10, "war": 0},
+        {"from": 1966, "gov": "democracy", "unfree": 0, "pop": 2000, "food": "mixed", "govText": {"en": "Islanders became full Chilean citizens in 1966; tourism to the moai now supports most families, and Rapa Nui groups seek more self-rule.", "es": "Los isleños fueron ciudadanos chilenos plenos en 1966; el turismo a los moái sostiene hoy a casi todas las familias, y grupos rapanui buscan más autonomía."}, "life": 70, "adult": 76, "child": 8, "gdp": 12000, "literacy": 95, "height": 172, "war": 0}
+      ],
+      "sources": [
+        "Fischer, Island at the End of the World: The Turbulent History of Easter Island (2005)",
+        "McCall, Rapanui: Tradition and Survival on Easter Island (2nd ed. 1994)",
+        "Hunt and Lipo, The Statues that Walked (2011)"
+      ]
+    },
+    {
+      "id": "tonga-kingdom",
+      "name": {"en": "The Kingdom of Tonga", "es": "El Reino de Tonga"},
+      "names": ["Tonga"],
+      "from": 1875,
+      "to": 2026,
+      "base": {
+        "gov": "kingdom",
+        "govText": {"en": "A Christian king, George Tupou I, gave Tonga a constitution in 1875 with a parliament of nobles and commoners; Tonga was never colonised.", "es": "Un rey cristiano, Jorge Tupou I, dio a Tonga una constitución en 1875 con un parlamento de nobles y plebeyos; Tonga nunca fue colonizada."},
+        "food": "roots",
+        "foodText": {"en": "Yams, taro, sweet potatoes, breadfruit, coconut and fish; roast pig at feasts.", "es": "Ñames, taro, batatas, fruta de pan, coco y pescado; cerdo asado en las fiestas."},
+        "family": "austronesian",
+        "langs": [{"en": "Tongan", "es": "tongano"}, {"en": "English", "es": "inglés"}],
+        "beliefs": {"en": "Methodist Christianity is central to life; Sunday is kept strictly holy by law.", "es": "El cristianismo metodista está en el centro de la vida; la ley obliga a guardar estrictamente el domingo."},
+        "women": {"en": "Sisters outrank brothers in Tongan custom, but land passes only to men; women make the fine mats and bark cloth used as wealth at feasts.", "es": "Por costumbre las hermanas tienen más rango que los hermanos, pero la tierra solo pasa a los hombres; las mujeres hacen las esteras finas y la tela de corteza usadas como riqueza."},
+        "daily": {"en": "Every man was granted a plot of land to farm yams and coconuts for copra; families gather for church, feasts and the king's ceremonies.", "es": "Cada hombre recibía una parcela para cultivar ñames y cocos para copra; las familias se reúnen para la iglesia, las fiestas y las ceremonias del rey."},
+        "life": 45,
+        "adult": 59,
+        "child": 28,
+        "gdp": 1500,
+        "literacy": 70,
+        "height": 175,
+        "unfree": 0,
+        "war": 0,
+        "pop": 20000
+      },
+      "eras": [
+        {"from": 1875},
+        {"from": 1900, "gov": "colony", "govText": {"en": "A British protected state from 1900 to 1970, with Britain in charge of foreign affairs; the monarchy ruled at home.", "es": "Estado protegido británico de 1900 a 1970, con Gran Bretaña a cargo de las relaciones exteriores; la monarquía gobernaba dentro."}},
+        {"from": 1970, "gov": "kingdom", "food": "mixed", "pop": 85000, "govText": {"en": "Fully independent in 1970; after riots in 2006, reforms in 2010 let the people elect most of parliament.", "es": "Plenamente independiente en 1970; tras los disturbios de 2006, las reformas de 2010 permitieron al pueblo elegir a casi todo el parlamento."}, "daily": {"en": "Many Tongans live abroad in New Zealand, Australia and the US and send money home; imported food has brought high rates of obesity and diabetes.", "es": "Muchos tonganos viven en Nueva Zelanda, Australia y EE. UU. y envían dinero a casa; la comida importada ha traído mucha obesidad y diabetes."}, "life": 65, "adult": 72, "child": 12, "gdp": 3500, "literacy": 95, "height": 176},
+        {"from": 2000, "life": 70, "adult": 76, "child": 8, "gdp": 5500}
+      ],
+      "sources": [
+        "Campbell, Island Kingdom: Tonga Ancient and Modern (2nd ed. 2001)",
+        "Lātūkefu, Church and State in Tonga (1974)"
+      ]
+    },
+    {
+      "id": "samoa-islands",
+      "name": {"en": "Samoa, Niue and Wallis and Futuna", "es": "Samoa, Niue y Wallis y Futuna"},
+      "names": ["Samoa", "American Samoa", "Niue", "Wallis and Futuna Islands"],
+      "from": 1878,
+      "to": 2026,
+      "base": {
+        "gov": "chiefdom",
+        "govText": {"en": "Village councils of family chiefs (matai in Samoa) ran local life; rival high chiefs, backed by Germany, Britain and the US, fought for the Samoan kingship.", "es": "Consejos de aldea de jefes de familia (matai en Samoa) dirigían la vida local; jefes supremos rivales, apoyados por Alemania, Gran Bretaña y EE. UU., luchaban por el trono samoano."},
+        "food": "roots",
+        "foodText": {"en": "Taro, breadfruit, bananas, coconut and fish; pigs for feasts; cocoa and copra grown for sale.", "es": "Taro, fruta de pan, plátanos, coco y pescado; cerdos para las fiestas; cacao y copra para vender."},
+        "family": "austronesian",
+        "langs": [{"en": "Samoan", "es": "samoano"}, {"en": "Niuean", "es": "niuano"}, {"en": "Wallisian", "es": "walisiano"}, {"en": "Futunan", "es": "futuniano"}, {"en": "English", "es": "inglés"}],
+        "beliefs": {"en": "Christian churches, Congregational, Methodist and Catholic, are at the heart of village life, alongside respect for the chiefs.", "es": "Las iglesias cristianas, congregacional, metodista y católica, están en el centro de la vida de aldea, junto al respeto a los jefes."},
+        "women": {"en": "Women hold titles in some families and a sister's bond with her brother is sacred; women weave the fine mats exchanged at ceremonies.", "es": "Las mujeres tienen títulos en algunas familias y el lazo de una hermana con su hermano es sagrado; ellas tejen las esteras finas que se intercambian en las ceremonias."},
+        "daily": {"en": "Extended families live in open-sided houses (fale), farm plantations behind the village, fish the lagoon and serve their chief; Sunday is for church and a family feast.", "es": "Las familias extensas viven en casas abiertas (fale), cultivan huertas detrás de la aldea, pescan en la laguna y sirven a su jefe; el domingo es para la iglesia y la comida familiar."},
+        "life": 40,
+        "adult": 56,
+        "child": 32,
+        "gdp": 1300,
+        "literacy": 60,
+        "height": 175,
+        "unfree": 0,
+        "war": 1,
+        "pop": 45000
+      },
+      "eras": [
+        {"from": 1878},
+        {"from": 1900, "gov": "colony", "govText": {"en": "Samoa was split in 1899 between Germany and the US; New Zealand ruled Niue from 1901 and took Western Samoa in 1914; France ruled Wallis and Futuna.", "es": "Samoa se dividió en 1899 entre Alemania y EE. UU.; Nueva Zelanda gobernó Niue desde 1901 y tomó Samoa Occidental en 1914; Francia gobernaba Wallis y Futuna."}, "war": 0},
+        {"from": 1918, "gov": "colony", "govText": {"en": "Spanish flu, let in by New Zealand's officials, killed a fifth of Western Samoans in 1918; the Mau movement protested peacefully for self-rule.", "es": "La gripe española, dejada entrar por funcionarios neozelandeses, mató a un quinto de los samoanos occidentales en 1918; el movimiento Mau protestó en paz por la autonomía."}, "life": 30, "adult": 50, "child": 40, "war": 0},
+        {"from": 1962, "gov": "democracy", "food": "mixed", "govText": {"en": "Samoa became independent in 1962; Niue is self-governing with New Zealand since 1974; American Samoa and Wallis and Futuna stay with the US and France.", "es": "Samoa se independizó en 1962; Niue se autogobierna en libre asociación con Nueva Zelanda desde 1974; Samoa Americana y Wallis y Futuna siguen con EE. UU. y Francia."}, "daily": {"en": "Many islanders work in New Zealand, Australia, Hawai'i and France and send money home; tinned food has made obesity and diabetes common.", "es": "Muchos isleños trabajan en Nueva Zelanda, Australia, Hawái y Francia y envían dinero a casa; la comida enlatada ha extendido la obesidad y la diabetes."}, "life": 60, "adult": 69, "child": 16, "gdp": 3000, "literacy": 95, "height": 176},
+        {"from": 2000, "life": 72, "adult": 77, "child": 6, "gdp": 5500}
+      ],
+      "sources": [
+        "Meleisea, Lagaga: A Short History of Western Samoa (1987)",
+        "Field, Mau: Samoa's Struggle for Freedom (1991)",
+        "Campbell, Worlds Apart: A History of the Pacific Islands (2003)"
       ]
     }
   ]
