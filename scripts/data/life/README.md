@@ -15,7 +15,7 @@ can be compared with home today, and the map can say where you would have wanted
 node scripts/data/life/build-life.mjs --check                 # check the profiles (also run by npm run check:data)
 node scripts/data/life/build-life.mjs --coverage europe       # how much of each map the profiles cover; what is left
 NODE_USE_ENV_PROXY=1 node scripts/data/life/fetch-life.mjs    # download Gapminder and OWID (once)
-node scripts/data/life/build-life.mjs                          # write public/data/life/past.json and countries.json
+node scripts/data/life/build-life.mjs                          # write public/data/lifepast/past.json and countries.json
 ```
 
 ## A profile

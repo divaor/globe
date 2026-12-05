@@ -1,0 +1,1630 @@
+{
+  "region": "asia",
+  "profiles": [
+    {
+      "id": "aboriginal-australians",
+      "name": { "en": "Aboriginal Australians", "es": "Los aborígenes australianos" },
+      "names": [
+        "Aboriginal tribes", "Australian aboriginal hunter-gatherers", "Mardu", "Pintupi", "Kokatha", "Watjarri",
+        "Warlpiri", "Mirning", "Arrernte", "Nyanganyatjara", "Kalaamaya", "Nyangumarda", "Wawula", "Wirangu", "Ngatatjara",
+        "Mandjindja", "Ngaanyatjarra", "Luritja", "Pitjantjatjara", "Nakako", "Yankuntjatjara", "Wangkathaa", "Wangkangurru",
+        "Kalaako/Malpa", "Iningai", "Antakarinja", "Wudjari", "Kaytej", "Yulparitja", "Banggarla", "Kuwarra", "Tjupany",
+        "Alyawarre", "Arabana", "Wakaya", "Ngarti", "Ngalea", "Nyaki-nyaki", "Nyamal", "Yirandali", "Maiawali",
+        "Kukatja", "Tjalkanti", "Nana", "Walmatjarri", "Wangkumara", "Wunumara", "Ngatjumay", "Pitta-Pitta", "Palyku",
+        "Badimaya", "Birria", "Wangkamana", "Kuyani", "Dhirari", "Kuungkari", "Nawu", "Amangu", "Karuwali", "Andyamathanha",
+        "Ballardong", "Malyangaba", "Yandruwandha", "Anmatyerre", "Dieri", "Andegerebenha", "Guwa", "Banjima",
+        "Nhanta", "Margany", "Wakabunga", "Wiljali", "Ngamini", "Bularnu", "Wiilman", "Yawarawarka", "Kurrama",
+        "Yuat", "Yinggarda", "Minang", "Kalkadoon", "Ngawun", "Ngalawangka", "Kaniyang", "Mbara", "Yindjibarndi",
+        "Maya", "Yarluyandi", "Goreng", "Karenggapa", "Wadigali", "Nhuwala", "Yilba", "Thiin", "Payungu", "Tharrgari",
+        "Kariyarra", "Pirlatapa", "Warriyangga", "Thalanyji", "Mithaka", "Warluwarra", "Bibbulman", "Wajuk", "Purduna",
+        "Mayi-Thakurti", "Kullilla", "Budjari", "Miyan", "Malkana", "Yinhawangka", "Jiwarli", "Yalarrnga", "Jurruru",
+        "Yanda", "Pinikura", "Ngarluma", "Martuthunira", "Karangura", "Wardandi", "Ngarla", "Pinjarup", "Jaburrara"
+      ],
+      "areas": [[112,-40,154,-10]],
+      "from": -10000, "to": 1815,
+      "base": {
+        "gov": "band",
+        "govText": { "en": "No chiefs or kings: bands of related families, with elders who knew the law and the songs deciding together.", "es": "Sin jefes ni reyes: bandas de familias emparentadas, donde decidían juntos los ancianos que conocían la ley y los cantos." },
+        "food": "foraging",
+        "foodText": { "en": "Kangaroo, emu, lizards and grubs; grass and acacia seeds ground and baked into cakes; yams, fruit and wild honey.", "es": "Canguro, emú, lagartos y larvas; semillas de pastos y acacias molidas y cocidas en tortas; ñames, frutas y miel silvestre." },
+        "family": "australian",
+        "langs": [{ "en": "Western Desert language", "es": "lengua del Desierto Occidental" }, { "en": "Arrernte" }, { "en": "Warlpiri" }, { "en": "Noongar" }, { "en": "Dieri" }],
+        "beliefs": { "en": "The Dreaming: ancestral beings made the land, animals and law; songs, dances, rock art and sacred sites kept it alive.", "es": "El Ensueño: seres ancestrales crearon la tierra, los animales y la ley; cantos, danzas, arte rupestre y lugares sagrados lo mantenían vivo." },
+        "women": { "en": "Women gathered most of the daily food and had their own ceremonies and sacred knowledge; elders arranged marriages, often to older men.", "es": "Las mujeres recolectaban casi todo el alimento diario y tenían sus propias ceremonias y saberes sagrados; los ancianos concertaban bodas, a menudo con hombres mayores." },
+        "daily": { "en": "A few hours a day of hunting and gathering, then talk, ceremonies and teaching children; families moved between waterholes with the seasons and burned the country to keep it open.", "es": "Unas pocas horas al día de caza y recolección, y luego charla, ceremonias y enseñanza a los niños; las familias iban de aguada en aguada según la estación y quemaban el monte para mantenerlo abierto." },
+        "life": 32, "adult": 55, "child": 40, "gdp": 600, "literacy": 0, "height": 168, "unfree": 0, "war": 1
+      },
+      "eras": [
+        {
+          "from": -10000,
+          "foodText": { "en": "Kangaroos, wallabies and emus, fish and shellfish, roots and fruit; the giant animals of the Ice Age were long gone.", "es": "Canguros, ualabíes y emús, peces y mariscos, raíces y frutas; los animales gigantes de la Edad de Hielo ya habían desaparecido." },
+          "daily": { "en": "Small bands moved across a warming land; rising seas cut off New Guinea and Tasmania and drowned coasts where people had lived for thousands of years.", "es": "Pequeñas bandas recorrían una tierra que se calentaba; el mar, al subir, separó Nueva Guinea y Tasmania y anegó costas habitadas desde hacía miles de años." },
+          "life": 31, "pop": 300000
+        },
+        { "from": -3000, "pop": 500000 },
+        {
+          "from": -1500,
+          "daily": { "en": "Bands moved between waterholes with the seasons and burned the country to keep it open; dingoes, newly arrived from Asia, became hunting companions.", "es": "Las bandas iban de aguada en aguada según la estación y quemaban el monte para mantenerlo abierto; los dingos, recién llegados de Asia, se volvieron compañeros de caza." },
+          "pop": 600000
+        },
+        { "from": 1600, "pop": 750000 }
+      ],
+      "sources": [
+        "Mulvaney and Kamminga, Prehistory of Australia (1999)",
+        "Hiscock, Archaeology of Ancient Australia (2008)",
+        "Butlin, Our Original Aggression: Aboriginal Populations of Southeastern Australia, 1788–1850 (1983)",
+        "Gammage, The Biggest Estate on Earth: How Aborigines Made Australia (2011)"
+      ]
+    },
+    {
+      "id": "aboriginal-southeast",
+      "name": { "en": "Aboriginal peoples of the south-east", "es": "Los pueblos aborígenes del sudeste" },
+      "names": [
+        "Wiradjuri", "Kamilaroi", "Dharawala", "Barundji", "Wongaibon", "Wailwan", "Barunggam", "Wergaia", "Bigambul",
+        "Bidjara", "Kooma", "Meru", "Barindji", "Gunggari", "Danggali", "Ngargad", "Ngadjuri", "Barkindji", "Bandjigali",
+        "Kurnai", "Ngarabal", "Gangulu", "Mandandanji", "Biri", "Gayiri", "Muruwari", "Bundjalung", "Gureng Gureng",
+        "Jardwadjali", "Waka Waka", "Gumbainggir", "Ngarigo", "Dyungungoo (Gubbi Gubbi)", "Yagalingu", "Yuin",
+        "Yangga", "Darumbal", "Taungurung", "Wurundjeri", "Kunja", "Dharug", "Dja Dja Wurrung", "Jaitmatang", "Biripi",
+        "Gundungurra", "Nganyaywana", "Yitha Yitha", "Wathaurong", "Ngarrindjeri", "Waveroo", "Geawegal", "Gabalbara",
+        "Baraba Baraba", "Bidwell", "Nguri", "Wadjigu", "Yiman", "Ngambri", "Wonnarua", "Gunu", "Gunditjmara",
+        "Gungabula", "Dainggatti", "Garingbal", "Boonwurrung", "Barna", "Madi Madi", "Ngunawal", "Wuli-wuli", "Yambina",
+        "Darkinung", "Wemba Wemba", "Yorta Yorta", "Kaurna Pangkarra", "Kureinji", "Latje Latje", "Wangan", "Djabwurung",
+        "Narangga", "Buandig", "Yugambeh", "Nukunu", "Worimi", "Nari Nari", "Guwinmal", "Baradha", "Wandjiwalgu",
+        "Bindjali", "Tharawal", "Wadi Wadi", "Barranbinya", "Ngurraiillam", "Giraiwurung", "Yuggera", "Peramangk",
+        "Yuwi", "Giya", "Gulidjan", "Bayali", "Djargurdwurung", "Gadubanud", "Thul Garrie Waja (Bindal)", "Guringai",
+        "Badtjala", "Awabakal", "Wulgurukaba", "Dadi Dadi", "Yuru", "Eora", "Turrbal"
+      ],
+      "from": 1600, "to": 1815,
+      "base": {
+        "gov": "band",
+        "govText": { "en": "Clans and language groups led by senior men and women; neighbours met at big gatherings to trade, settle disputes and arrange marriages.", "es": "Clanes y grupos de lengua guiados por hombres y mujeres mayores; los vecinos se reunían en grandes encuentros para comerciar, resolver disputas y concertar bodas." },
+        "food": "foraging",
+        "foodText": { "en": "Murray cod, eels from stone traps, yam daisy roots, grass seed flour, possum, kangaroo and waterbirds; oysters and fish on the coast.", "es": "Bacalao del Murray, anguilas de trampas de piedra, raíces de margarita ñame, harina de semillas, zarigüeyas, canguros y aves acuáticas; ostras y peces en la costa." },
+        "family": "australian",
+        "langs": [{ "en": "Wiradjuri" }, { "en": "Gamilaraay" }, { "en": "Bundjalung" }, { "en": "Kulin languages", "es": "lenguas kulin" }, { "en": "Dharug" }],
+        "beliefs": { "en": "The Dreaming and sky heroes like Baiame and Bunjil; boys were initiated at bora grounds; the dead were buried or put in trees.", "es": "El Ensueño y héroes celestes como Baiame y Bunjil; los muchachos se iniciaban en terrenos bora; los muertos se enterraban o se dejaban en árboles." },
+        "women": { "en": "Women gathered roots, seeds and shellfish, made nets and possum-skin cloaks and had their own law; some men had several wives.", "es": "Las mujeres recolectaban raíces, semillas y mariscos, hacían redes y mantos de piel de zarigüeya y tenían su propia ley; algunos hombres tenían varias esposas." },
+        "daily": { "en": "In rich country people stayed for months in bark or stone huts, tending eel traps and yam grounds and burning grass; in winter they wore possum-skin cloaks.", "es": "En las tierras ricas la gente pasaba meses en chozas de corteza o piedra, cuidando trampas de anguilas y campos de ñame y quemando pastos; en invierno vestían mantos de piel de zarigüeya." },
+        "life": 33, "adult": 55, "child": 38, "gdp": 650, "literacy": 0, "height": 170, "unfree": 0, "war": 1, "pop": 250000
+      },
+      "eras": [
+        { "from": 1600 },
+        {
+          "from": 1788,
+          "govText": { "en": "Clans still held their country, but from 1788 British settlers took the land around Sydney, and smallpox in 1789 killed many.", "es": "Los clanes aún tenían su tierra, pero desde 1788 los colonos británicos tomaron la de los alrededores de Sídney, y la viruela de 1789 mató a muchos." },
+          "life": 25, "child": 50, "war": 2
+        }
+      ],
+      "sources": [
+        "Butlin, Our Original Aggression: Aboriginal Populations of Southeastern Australia, 1788–1850 (1983)",
+        "Gammage, The Biggest Estate on Earth: How Aborigines Made Australia (2011)",
+        "Lourandos, Continent of Hunter-Gatherers: New Perspectives in Australian Prehistory (1997)"
+      ]
+    },
+    {
+      "id": "aboriginal-north",
+      "name": { "en": "Aboriginal peoples of the tropical north", "es": "Los pueblos aborígenes del norte tropical" },
+      "names": [
+        "Warumungu", "Ngarinyin", "Gugu-Badhun", "Kija", "Mangala", "Jaru", "Mudburra", "Warlmanpa", "Kunjen",
+        "Alawa", "Gurindji", "Nyikina", "Agwarmin", "Yangman", "Jawoyn", "Jingili", "Worla", "Ngarinman", "Yolngu",
+        "Kuku-yalanji", "Doolboong/Miriwoong", "Mayi-Kulan", "Wambaya", "Garawa", "Kurtjar", "Wardaman", "Waanyi",
+        "Wik", "Wagiman", "Kokowarra", "Ngandji", "Mayi-Kutuna", "Nguburinji", "Unggumi", "Mayi-Yapi", "Walangama",
+        "Binbinga", "Ganggalida", "Gunindiri", "Jaminjung", "Gooniyandi", "Ngalakan", "Takalak", "Worora", "Yanga",
+        "Kukatj", "Karajarri", "Bilinara", "Bakanh", "Karangpurru", "Wunambul", "Warray", "Mara", "Rembarnga",
+        "Kokomini", "Ngalkbun", "Gunwinggu", "Kungarakany", "Kaantju", "Dangbon", "Anggamudi", "Kadjerong", "Ngan’giwumirri",
+        "Kwini", "Punuba", "Djirbalngan", "Mangarayi", "Nimanburu", "Wuningangk", "Koknar", "Malak malak", "Warwa",
+        "Yanyuwa", "Yawuru", "Lamalama", "Nyawaygi", "Ngandi", "Guugu-Yimidhirr", "Gamberre", "Ngaliwuru", "Nunggubuyu",
+        "Luthigh", "Limilngan", "Miwa", "Larrakia", "Murrinh-patha", "Nungali", "Woolna", "Ngumbarl", "Thaayorre",
+        "Wargamaygan", "Jabirrjabirr", "Umida", "Winda Winda", "Yiiji", "Mpalitjanh", "Amarak", "Mutumui", "Kuuku-ya’u",
+        "Yinwum", "Djabuganjdji", "Unggarangi", "Iwaidja", "Jukun", "Wuthathi", "Marrithiyel", "Gagudju", "Kundjey’mi",
+        "Koko-bera", "Nyul Nyul", "Anguthimri", "Konbudj", "Marringarr", "Yidinjdji", "Mbukarla", "Mingin", "Awngthim",
+        "Kuthant", "Mbabaram", "Mbeiwum", "Uutaalnganu", "Ngombur", "Yadhaigana", "Ngan’gikurunggurr", "Umbindhamu",
+        "Maranunggu", "Umpila", "Kuuku-yani", "Gungurugoni", "Maung", "Gunbalang", "Teppathiggi", "Gunibidji",
+        "Bukurnidja", "Bardi", "Marramaninjsji", "Kuwema", "Yir Yoront", "Nakara", "Yupangathi", "Burarra", "Tjungundji",
+        "Tjerratj", "Gananggalinda"
+      ],
+      "from": 1600, "to": 1815,
+      "base": {
+        "gov": "band",
+        "govText": { "en": "Clans owned their country through the father's line; elders led ceremonies and law, and neighbouring clans traded and married each other.", "es": "Los clanes poseían su tierra por línea paterna; los ancianos dirigían ceremonias y ley, y los clanes vecinos comerciaban y se casaban entre sí." },
+        "food": "foraging",
+        "foodText": { "en": "Fish, turtle, dugong and shellfish on the coasts; yams, cycad nuts soaked to remove poison, water lilies, geese, wallabies and wild honey inland.", "es": "Peces, tortugas, dugongos y mariscos en la costa; ñames, nueces de cícada remojadas para quitarles el veneno, nenúfares, gansos, ualabíes y miel silvestre tierra adentro." },
+        "family": "australian",
+        "langs": [{ "en": "Yolŋu Matha" }, { "en": "Kunwinjku" }, { "en": "Guugu Yimidhirr" }, { "en": "Wik Mungkan" }, { "en": "Walmajarri" }],
+        "beliefs": { "en": "Ancestral beings of the Dreaming, the Rainbow Serpent among them; bark painting, rock art and long ceremonies passed on the law.", "es": "Los seres ancestrales del Ensueño, entre ellos la Serpiente Arcoíris; la pintura en corteza, el arte rupestre y largas ceremonias transmitían la ley." },
+        "women": { "en": "Women gathered and fished, raised the children and held their own ceremonies; many men had several wives, promised to them as girls.", "es": "Las mujeres recolectaban y pescaban, criaban a los hijos y tenían sus propias ceremonias; muchos hombres tenían varias esposas, prometidas desde niñas." },
+        "daily": { "en": "Life followed the wet and the dry: in the wet, people camped on high ground; in the dry they burned the grass, hunted on the floodplains and met for ceremonies.", "es": "La vida seguía las lluvias y la sequía: en la estación húmeda acampaban en lo alto; en la seca quemaban los pastos, cazaban en las llanuras inundables y se reunían para ceremonias." },
+        "life": 32, "adult": 55, "child": 40, "gdp": 600, "literacy": 0, "height": 168, "unfree": 0, "war": 1, "pop": 200000
+      },
+      "eras": [
+        { "from": 1600 },
+        {
+          "from": 1750,
+          "daily": { "en": "Life followed the wet and the dry; each year fleets of Makassar sailors came to the north coast to boil sea cucumbers, trading cloth, knives and tobacco.", "es": "La vida seguía las lluvias y la sequía; cada año llegaban a la costa norte flotas de marineros de Macasar a hervir pepinos de mar y cambiaban tela, cuchillos y tabaco." }
+        }
+      ],
+      "sources": [
+        "Mulvaney and Kamminga, Prehistory of Australia (1999)",
+        "Macknight, The Voyage to Marege: Macassan Trepangers in Northern Australia (1976)",
+        "Berndt and Berndt, The World of the First Australians (1964)"
+      ]
+    },
+    {
+      "id": "tasmanians",
+      "name": { "en": "Aboriginal Tasmanians", "es": "Los aborígenes de Tasmania" },
+      "names": ["Aboriginal Tasmanians", "Tasmanian hunter-gatherers"],
+      "from": -10000, "to": 1830,
+      "base": {
+        "gov": "band",
+        "govText": { "en": "About nine nations of bands, each with its own country; no chiefs, but respected elders and skilled hunters led.", "es": "Unas nueve naciones de bandas, cada una con su territorio; sin jefes, pero guiadas por ancianos respetados y cazadores hábiles." },
+        "food": "foraging",
+        "foodText": { "en": "Seals, wallabies, possums, birds and their eggs; abalone and other shellfish dived for by women; roots and berries.", "es": "Focas, ualabíes, zarigüeyas, aves y sus huevos; orejas de mar y otros mariscos que buceaban las mujeres; raíces y bayas." },
+        "family": "other",
+        "langs": [{ "en": "Tasmanian languages", "es": "lenguas de Tasmania" }],
+        "beliefs": { "en": "Spirits and ancestral beings of land, sea and sky; the dead were cremated, and their bones were carried as charms.", "es": "Espíritus y seres ancestrales de la tierra, el mar y el cielo; a los muertos se los incineraba y sus huesos se llevaban como amuletos." },
+        "women": { "en": "Women dived for shellfish and hunted seals and possums; they brought in much of the food and had strong voices in their bands.", "es": "Las mujeres buceaban mariscos y cazaban focas y zarigüeyas; aportaban buena parte del alimento y tenían voz fuerte en sus bandas." },
+        "daily": { "en": "Bands moved along the coasts with the seasons, always carrying fire; people greased their skin against the cold, wore kangaroo-skin capes and built bark shelters.", "es": "Las bandas recorrían las costas según la estación, siempre con fuego; se untaban la piel con grasa contra el frío, usaban capas de piel de canguro y hacían refugios de corteza." },
+        "life": 30, "adult": 52, "child": 40, "gdp": 550, "literacy": 0, "height": 166, "unfree": 0, "war": 1, "pop": 5000
+      },
+      "eras": [
+        {
+          "from": -10000,
+          "daily": { "en": "At the end of the Ice Age people hunted wallabies on cold grasslands; soon rising seas cut Tasmania off from the mainland for good.", "es": "Al final de la Edad de Hielo cazaban ualabíes en praderas frías; poco después el mar, al subir, separó para siempre Tasmania del continente." }
+        },
+        {
+          "from": -1500,
+          "foodText": { "en": "Seals, wallabies, possums, birds and eggs, shellfish dived for by women, roots and berries; for reasons unknown, no scale fish after about 1500 BC.", "es": "Focas, ualabíes, zarigüeyas, aves y huevos, mariscos que buceaban las mujeres, raíces y bayas; por razones desconocidas, nada de peces de escama desde el 1500 a. C." }
+        },
+        {
+          "from": 1803,
+          "govText": { "en": "From 1803 British settlers and sealers took the land; in the Black War of the 1820s most Tasmanians were killed or sent into exile.", "es": "Desde 1803 colonos y cazadores de focas británicos tomaron la tierra; en la Guerra Negra de la década de 1820 la mayoría de los tasmanos murió o fue desterrada." },
+          "life": 20, "war": 3, "pop": 2000
+        }
+      ],
+      "sources": [
+        "Ryan, Tasmanian Aborigines: A History since 1803 (2012)",
+        "Jones, \"The Tasmanian Paradox\", in Wright (ed.), Stone Tools as Cultural Markers (1977)",
+        "Mulvaney and Kamminga, Prehistory of Australia (1999)"
+      ]
+    },
+    {
+      "id": "colonial-australia",
+      "name": { "en": "The Australian colonies", "es": "Las colonias australianas" },
+      "names": [
+        "New South Wales", "Western Australia (UK)", "Queensland (UK)", "Northern Territory (UK)", "South Australia (UK)",
+        "New South Wales (UK)", "Victoria (UK)"
+      ],
+      "from": 1788, "to": 1900,
+      "base": {
+        "gov": "democracy",
+        "govText": { "en": "Each colony elected its own parliament by secret ballot, and nearly all men could vote; the British governor kept a formal role.", "es": "Cada colonia elegía su propio parlamento con voto secreto, y votaban casi todos los hombres; el gobernador británico conservaba un papel formal." },
+        "food": "mixed",
+        "foodText": { "en": "Bread, mutton and beef, tea with sugar, and beer; settlers ate far more meat than people in Britain.", "es": "Pan, carne de cordero y de res, té con azúcar y cerveza; los colonos comían mucha más carne que la gente en Gran Bretaña." },
+        "family": "indo-european",
+        "langs": [{ "en": "English", "es": "inglés" }, { "en": "Irish", "es": "irlandés" }, { "en": "German", "es": "alemán" }, { "en": "Cantonese", "es": "cantonés" }, { "en": "Aboriginal languages", "es": "lenguas aborígenes" }],
+        "beliefs": { "en": "Anglican, Catholic, mostly Irish, Presbyterian and Methodist churches; Aboriginal people kept the Dreaming.", "es": "Iglesias anglicana, católica, sobre todo irlandesa, presbiteriana y metodista; los aborígenes conservaban el Ensueño." },
+        "women": { "en": "Most women married young, ran homes and farms and had six or seven children; they could not vote or sit in parliament.", "es": "Casi todas las mujeres se casaban jóvenes, llevaban la casa y la granja y tenían seis o siete hijos; no podían votar ni ser elegidas." },
+        "daily": { "en": "Most settlers lived in fast-growing towns or worked on farms and sheep stations; gold rushes brought migrants, and Aboriginal people were pushed off their land.", "es": "Casi todos los colonos vivían en ciudades que crecían rápido o trabajaban en granjas y estancias de ovejas; las fiebres del oro trajeron inmigrantes, y los aborígenes fueron expulsados de su tierra." },
+        "life": 47, "adult": 62, "child": 20, "gdp": 3000, "literacy": 75, "height": 172, "unfree": 0, "war": 1
+      },
+      "eras": [
+        {
+          "from": 1788,
+          "gov": "colony",
+          "govText": { "en": "A penal colony: naval governors ruled convicts and soldiers by decree from Sydney.", "es": "Una colonia penal: gobernadores de la marina mandaban por decreto desde Sídney sobre convictos y soldados." },
+          "foodText": { "en": "Salt meat, flour, rice and tea from the government stores, with fish, kangaroo and garden vegetables; hunger in the first years.", "es": "Carne salada, harina, arroz y té de los almacenes del gobierno, con pescado, canguro y verduras del huerto; hambre en los primeros años." },
+          "women": { "en": "Women were few, most of them convicts; they married or lived with convicts or soldiers and had little protection.", "es": "Había pocas mujeres, casi todas convictas; se casaban o vivían con convictos o soldados y tenían poca protección." },
+          "daily": { "en": "Convicts cleared land, built roads and worked for officers and settlers; around Sydney, smallpox and violence struck the Aboriginal clans.", "es": "Los convictos desmontaban tierras, hacían caminos y trabajaban para oficiales y colonos; alrededor de Sídney, la viruela y la violencia golpearon a los clanes aborígenes." },
+          "life": 40, "gdp": 1500, "literacy": 50, "unfree": 40, "pop": 5000
+        },
+        {
+          "from": 1820,
+          "gov": "colony",
+          "govText": { "en": "British colonies under governors sent from London, ruling settlers, convicts and soldiers; Aboriginal people had no say.", "es": "Colonias británicas con gobernadores enviados desde Londres, que mandaban sobre colonos, convictos y soldados; los aborígenes no tenían voz." },
+          "daily": { "en": "Convicts and free settlers cleared land and herded sheep for wool, many living in bark huts; Aboriginal people lost their land in frontier wars.", "es": "Convictos y colonos libres desmontaban tierras y criaban ovejas para lana, muchos en chozas de corteza; los aborígenes perdieron su tierra en guerras de frontera." },
+          "life": 45, "literacy": 60, "unfree": 30
+        },
+        {
+          "from": 1840,
+          "gov": "colony",
+          "govText": { "en": "British colonies under governors sent from London; convicts were no longer sent to New South Wales, and settlers pressed for self-rule.", "es": "Colonias británicas con gobernadores enviados desde Londres; ya no se enviaban convictos a Nueva Gales del Sur, y los colonos pedían gobierno propio." },
+          "life": 45, "literacy": 65, "unfree": 5
+        },
+        { "from": 1856 },
+        {
+          "from": 1894,
+          "women": { "en": "South Australia let women vote and stand for parliament in 1894, among the first places in the world; most women still worked at home.", "es": "Australia del Sur dio a las mujeres el voto y el derecho a ser elegidas en 1894, de las primeras en el mundo; la mayoría seguía trabajando en casa." }
+        }
+      ],
+      "sources": [
+        "Macintyre, A Concise History of Australia (2004)",
+        "Hughes, The Fatal Shore (1987)",
+        "Butlin, Forming a Colonial Economy: Australia 1810–1850 (1994)",
+        "Gapminder life expectancy and GDP per capita (from 1800)"
+      ]
+    },
+    {
+      "id": "new-guinea",
+      "name": { "en": "New Guinea", "es": "Nueva Guinea" },
+      "names": ["Papuan neolithic farmers", "Papuan", "Papuans", "Papua New Guinea"],
+      "from": -1500, "to": 2026,
+      "base": {
+        "gov": "chiefdom",
+        "govText": { "en": "Hundreds of independent clans and villages led by 'big men', who won influence by giving pig feasts and making alliances, not by birth.", "es": "Cientos de clanes y aldeas independientes guiados por \"grandes hombres\", que ganaban influencia dando festines de cerdos y haciendo alianzas, no por nacimiento." },
+        "food": "roots",
+        "foodText": { "en": "Sweet potato, taro, yams, bananas and sugar cane; sago palm starch in the lowlands; pigs for feasts, with game and fish.", "es": "Camote, taro, ñames, plátanos y caña de azúcar; almidón de palma de sagú en las tierras bajas; cerdos para los festines, además de caza y pesca." },
+        "family": "other",
+        "langs": [{ "en": "Enga" }, { "en": "Melpa" }, { "en": "Huli" }, { "en": "Motu" }, { "en": "Tolai" }],
+        "beliefs": { "en": "Spirits of ancestors, forests and swamps; sorcery was blamed for illness and death; men's cults kept secret rites and flutes.", "es": "Espíritus de antepasados, bosques y pantanos; la brujería explicaba males y muertes; los cultos de hombres guardaban ritos y flautas secretas." },
+        "women": { "en": "Women grew the gardens and raised the pigs but lived apart from men, who feared their pollution; brides were paid for in pigs and shells.", "es": "Las mujeres cultivaban los huertos y criaban los cerdos, pero vivían aparte de los hombres, que temían su impureza; por la novia se pagaba con cerdos y conchas." },
+        "daily": { "en": "Families lived in hamlets of thatched houses, the men in a men's house; women tended the gardens, while men cleared forest, fought their neighbours and traded shells, axes and pigs.", "es": "Las familias vivían en caseríos de casas de paja, los hombres en una casa de hombres; las mujeres cuidaban los huertos y los hombres desmontaban, peleaban con los vecinos y cambiaban conchas, hachas y cerdos." },
+        "life": 30, "adult": 50, "child": 40, "gdp": 600, "literacy": 0, "height": 157, "unfree": 0, "war": 2
+      },
+      "eras": [
+        {
+          "from": -1500,
+          "foodText": { "en": "Taro, bananas, yams and sugar cane, first tamed here thousands of years ago; sago palm starch, pigs, game and fish.", "es": "Taro, plátanos, ñames y caña de azúcar, domesticados aquí hace miles de años; almidón de palma de sagú, cerdos, caza y pesca." },
+          "pop": 400000
+        },
+        { "from": 1700, "pop": 1000000 },
+        {
+          "from": 1884,
+          "gov": "colony",
+          "govText": { "en": "Germany took the north-east and Britain the south-east in 1884; patrol officers, missions and plantations reached the coasts but not the highlands.", "es": "Alemania tomó el nordeste y Gran Bretaña el sudeste en 1884; patrullas, misiones y plantaciones llegaron a las costas, pero no a las tierras altas." },
+          "langs": [{ "en": "Enga" }, { "en": "Melpa" }, { "en": "Huli" }, { "en": "Motu" }, { "en": "Tok Pisin" }]
+        },
+        {
+          "from": 1914,
+          "gov": "colony",
+          "govText": { "en": "Australia ruled both parts after 1914; in the 1930s explorers reached the highland valleys and found a million people unknown to the outside world.", "es": "Australia gobernó ambas partes desde 1914; en los años treinta los exploradores llegaron a los valles altos y hallaron un millón de personas desconocidas para el mundo." },
+          "langs": [{ "en": "Enga" }, { "en": "Melpa" }, { "en": "Huli" }, { "en": "Motu" }, { "en": "Tok Pisin" }]
+        },
+        {
+          "from": 1942,
+          "gov": "colony",
+          "govText": { "en": "Japan invaded in 1942; Australian and American troops fought it along the Kokoda Track and the coasts, with Papuans as carriers.", "es": "Japón invadió en 1942; tropas australianas y estadounidenses lo combatieron en la senda de Kokoda y las costas, con papúes como cargadores." },
+          "langs": [{ "en": "Enga" }, { "en": "Melpa" }, { "en": "Huli" }, { "en": "Motu" }, { "en": "Tok Pisin" }],
+          "war": 3
+        },
+        {
+          "from": 1946,
+          "gov": "colony",
+          "govText": { "en": "Australia ran the territory for the United Nations, building schools, roads and councils and preparing it for self-rule.", "es": "Australia administró el territorio para las Naciones Unidas, con escuelas, caminos y consejos, y lo preparó para el autogobierno." },
+          "langs": [{ "en": "Enga" }, { "en": "Melpa" }, { "en": "Huli" }, { "en": "Motu" }, { "en": "Tok Pisin" }],
+          "war": 1
+        },
+        {
+          "from": 1975,
+          "gov": "democracy",
+          "govText": { "en": "Independent since 1975: a parliamentary democracy with over 800 languages, where clan fighting and violent elections persist in the highlands.", "es": "Independiente desde 1975: una democracia parlamentaria con más de 800 lenguas, donde siguen las luchas entre clanes y las elecciones violentas en las tierras altas." },
+          "langs": [{ "en": "Tok Pisin" }, { "en": "English", "es": "inglés" }, { "en": "Enga" }, { "en": "Melpa" }, { "en": "Motu" }],
+          "beliefs": { "en": "Most people are Christians, Catholic, Lutheran or Pentecostal, yet many still fear sorcery and honour their ancestors.", "es": "Casi todos son cristianos, católicos, luteranos o pentecostales, pero muchos aún temen la brujería y honran a sus antepasados." },
+          "women": { "en": "Women vote, but very few sit in parliament; violence against women and accusations of sorcery are still common.", "es": "Las mujeres votan, pero muy pocas llegan al parlamento; la violencia contra ellas y las acusaciones de brujería siguen siendo frecuentes." },
+          "daily": { "en": "Most people still grow their own food in villages; mines, oil and gas earn most export money, and towns like Port Moresby grow fast.", "es": "La mayoría sigue cultivando su propio alimento en aldeas; las minas, el petróleo y el gas dan casi todo el dinero de exportación, y ciudades como Port Moresby crecen rápido." },
+          "war": 1
+        }
+      ],
+      "sources": [
+        "Denham et al., \"Origins of Agriculture at Kuk Swamp in the Highlands of New Guinea\", Science 301 (2003)",
+        "Golson et al. (eds.), Ten Thousand Years of Cultivation at Kuk Swamp (2017)",
+        "Waiko, A Short History of Papua New Guinea (1993)",
+        "Gapminder life expectancy and GDP per capita (from 1800)"
+      ]
+    },
+    {
+      "id": "maori",
+      "name": { "en": "The Māori", "es": "Los maoríes" },
+      "names": ["Maori", "Maoris", "Māori"],
+      "from": 1250, "to": 1900,
+      "base": {
+        "gov": "chiefdom",
+        "govText": { "en": "Tribes (iwi) and sub-tribes (hapū) under chiefs (rangatira), whose mana came from ancestry and success in war; captives became slaves.", "es": "Tribus (iwi) y subtribus (hapū) con jefes (rangatira), cuyo mana venía de sus antepasados y de sus victorias; los cautivos se volvían esclavos." },
+        "food": "roots",
+        "foodText": { "en": "Kūmara sweet potatoes stored in pits, fern root, fish, shellfish, birds and berries; dogs and rats for meat.", "es": "Camotes kūmara guardados en fosas, raíz de helecho, pescado, mariscos, aves y bayas; perros y ratas como carne." },
+        "family": "austronesian",
+        "langs": [{ "en": "Māori", "es": "maorí" }],
+        "beliefs": { "en": "Gods of sky, sea, forest and war; tapu, sacred restrictions, and mana ruled life, and priests (tohunga) kept the genealogies.", "es": "Dioses del cielo, el mar, el bosque y la guerra; el tapu, lo sagrado prohibido, y el mana regían la vida; los tohunga guardaban las genealogías." },
+        "women": { "en": "Women of high birth held mana and land, and some led their people; women wove flax cloaks and mats but were kept from tapu work like carving.", "es": "Las mujeres de alto linaje tenían mana y tierras, y algunas guiaban a su gente; tejían mantos y esteras de lino, pero no podían hacer trabajos tapu como tallar." },
+        "daily": { "en": "Families lived in villages near their gardens and the sea, often below a hill fort (pā); they fished, grew kūmara, built carved meeting houses and fought over land and revenge (utu).", "es": "Las familias vivían en aldeas junto a sus huertos y el mar, a menudo bajo un fuerte en una colina (pā); pescaban, cultivaban kūmara, hacían casas de reunión talladas y luchaban por tierras y venganza (utu)." },
+        "life": 30, "adult": 48, "child": 40, "gdp": 650, "literacy": 0, "height": 172, "unfree": 5, "war": 2
+      },
+      "eras": [
+        {
+          "from": 1250,
+          "govText": { "en": "The first settlers, who came from eastern Polynesia in voyaging canoes about 1250 to 1300, lived in small groups under family leaders.", "es": "Los primeros pobladores, llegados de la Polinesia oriental en canoas de travesía hacia 1250 a 1300, vivían en grupos pequeños con jefes de familia." },
+          "food": "foraging",
+          "foodText": { "en": "Giant moa birds, seals, fish and shellfish, which grew scarce within a few generations; kūmara gardens in the warmer north.", "es": "Moas, aves gigantes, focas, peces y mariscos, que escasearon en pocas generaciones; huertos de kūmara en el norte, más cálido." },
+          "war": 1, "pop": 5000
+        },
+        { "from": 1450, "pop": 100000 },
+        {
+          "from": 1807,
+          "govText": { "en": "Chiefs like Hongi Hika bought muskets from European traders and fought the Musket Wars, which killed perhaps 20,000 people.", "es": "Jefes como Hongi Hika compraron mosquetes a comerciantes europeos y libraron las Guerras de los Mosquetes, que mataron quizá a 20.000 personas." },
+          "war": 3
+        },
+        {
+          "from": 1840,
+          "gov": "colony",
+          "govText": { "en": "Chiefs signed the Treaty of Waitangi with Britain in 1840; settlers poured in, and wars and confiscations took most Māori land by the 1870s.", "es": "Los jefes firmaron el Tratado de Waitangi con Gran Bretaña en 1840; llegaron muchos colonos, y guerras y confiscaciones quitaron casi toda la tierra maorí hacia 1870." },
+          "langs": [{ "en": "Māori", "es": "maorí" }, { "en": "English", "es": "inglés" }],
+          "beliefs": { "en": "Most Māori became Christians, Anglican, Catholic or Methodist, and new Māori faiths like Ringatū mixed the Bible with old ways.", "es": "Casi todos los maoríes se hicieron cristianos, anglicanos, católicos o metodistas; nuevas fes maoríes como Ringatū unieron la Biblia y lo antiguo." },
+          "war": 2
+        },
+        {
+          "from": 1872,
+          "gov": "colony",
+          "govText": { "en": "New Zealand was a British settler colony; Māori, about 45,000 by 1900, held little land but had four seats in parliament, and all men voted from 1867.", "es": "Nueva Zelanda era una colonia británica de colonos; los maoríes, unos 45.000 hacia 1900, tenían poca tierra pero cuatro escaños, y todos los hombres votaban desde 1867." },
+          "langs": [{ "en": "Māori", "es": "maorí" }, { "en": "English", "es": "inglés" }],
+          "beliefs": { "en": "Most Māori became Christians, Anglican, Catholic or Methodist; new Māori faiths like Ringatū mixed the Bible with old ways.", "es": "Casi todos los maoríes se hicieron cristianos, anglicanos, católicos o metodistas; nuevas fes maoríes como Ringatū unieron la Biblia y lo antiguo." },
+          "women": { "en": "In 1893 New Zealand became the first country where women could vote, Māori women included; Māori women led land protests.", "es": "En 1893 Nueva Zelanda fue el primer país donde votaron las mujeres, también las maoríes; mujeres maoríes encabezaron protestas por la tierra." },
+          "war": 1
+        }
+      ],
+      "sources": [
+        "Belich, Making Peoples: A History of the New Zealanders (1996)",
+        "Anderson, Binney and Harris, Tangata Whenua: An Illustrated History (2014)",
+        "Pool, Te Iwi Maori: A New Zealand Population, Past, Present and Projected (1991)",
+        "Houghton, The First New Zealanders (1980)"
+      ]
+    },
+    {
+      "id": "tonga",
+      "name": { "en": "Tonga" },
+      "names": ["Tuʻi Tonga Empire"],
+      "from": 500, "to": 1815,
+      "base": {
+        "gov": "chiefdom",
+        "govText": { "en": "The sacred Tuʻi Tonga ruled as a divine high chief; from the 1400s a second line of chiefs held the day-to-day power for him.", "es": "El sagrado Tuʻi Tonga reinaba como jefe supremo divino; desde el siglo XV otra línea de jefes ejercía por él el poder diario." },
+        "food": "roots",
+        "foodText": { "en": "Yams, taro, breadfruit, bananas and coconuts, fish and shellfish; pigs, dogs and chickens for feasts; kava drunk at ceremonies.", "es": "Ñames, taro, fruto del pan, plátanos y cocos, peces y mariscos; cerdos, perros y gallinas para los festines; kava en las ceremonias." },
+        "family": "austronesian",
+        "langs": [{ "en": "Tongan", "es": "tongano" }],
+        "beliefs": { "en": "Gods of sky and sea, ancestors and the divine chiefs themselves; tapu rules kept commoners away from sacred chiefs.", "es": "Dioses del cielo y del mar, los antepasados y los propios jefes divinos; las reglas del tapu apartaban a la gente común de los jefes sagrados." },
+        "women": { "en": "Sisters outranked their brothers, and the Tuʻi Tonga's sister was highest of all; women made bark cloth (ngatu) and fine mats.", "es": "Las hermanas tenían más rango que sus hermanos, y la hermana del Tuʻi Tonga era la más alta de todos; las mujeres hacían tela de corteza (ngatu) y esteras finas." },
+        "daily": { "en": "Commoners grew yams and fished for their chiefs and brought first fruits to great ceremonies; Tongan canoes sailed to Fiji and Samoa to trade, marry and raid.", "es": "La gente común cultivaba ñames y pescaba para sus jefes y llevaba las primicias a grandes ceremonias; las canoas tonganas iban a Fiyi y Samoa a comerciar, casarse y saquear." },
+        "life": 30, "adult": 52, "child": 40, "gdp": 700, "literacy": 0, "height": 172, "unfree": 5, "war": 1, "pop": 30000
+      },
+      "eras": [
+        {
+          "from": 500,
+          "govText": { "en": "Chiefs of related families ruled islands first settled by Lapita voyagers about 900 BC; the Tuʻi Tonga line began around 950.", "es": "Jefes de familias emparentadas gobernaban islas pobladas por navegantes lapita hacia el 900 a. C.; la línea de los Tuʻi Tonga empezó hacia el 950." },
+          "pop": 15000
+        },
+        {
+          "from": 1200,
+          "govText": { "en": "At its height the Tuʻi Tonga's power reached Samoa, Fiji and other islands; great stone tombs (langi) were built for the kings.", "es": "En su apogeo el poder del Tuʻi Tonga llegaba a Samoa, Fiyi y otras islas; para los reyes se alzaron grandes tumbas de piedra (langi)." }
+        },
+        { "from": 1470 },
+        {
+          "from": 1799,
+          "govText": { "en": "Civil wars from 1799 broke the old order; missionaries arrived, and the chief Tāufaʻāhau would unite Tonga as King George Tupou I in 1845.", "es": "Guerras civiles desde 1799 rompieron el antiguo orden; llegaron misioneros, y el jefe Tāufaʻāhau uniría Tonga como el rey Jorge Tupou I en 1845." },
+          "war": 3
+        }
+      ],
+      "sources": [
+        "Kirch, On the Road of the Winds: An Archaeological History of the Pacific Islands (2017)",
+        "Campbell, Island Kingdom: Tonga Ancient and Modern (2001)",
+        "Kirch, The Evolution of the Polynesian Chiefdoms (1984)"
+      ]
+    },
+    {
+      "id": "fiji",
+      "name": { "en": "Fiji", "es": "Fiyi" },
+      "names": ["Fiji"],
+      "from": 1874, "to": 2026,
+      "base": {
+        "gov": "colony",
+        "govText": { "en": "A British colony from 1874: the governor ruled through Fijian chiefs and their Great Council; Fijian land could not be sold.", "es": "Colonia británica desde 1874: el gobernador mandaba a través de los jefes fiyianos y su Gran Consejo; la tierra fiyiana no podía venderse." },
+        "food": "roots",
+        "foodText": { "en": "Taro, cassava, yams and fish for Fijians; rice, flatbreads and curries for Indo-Fijians; sugar cane grown for export.", "es": "Taro, yuca, ñames y pescado para los fiyianos; arroz, panes planos y curris para los indofiyianos; caña de azúcar para exportar." },
+        "family": "austronesian",
+        "langs": [{ "en": "Fijian", "es": "fiyiano" }, { "en": "Fiji Hindi", "es": "hindi de Fiyi" }, { "en": "English", "es": "inglés" }],
+        "beliefs": { "en": "Methodists and other Christians among Fijians; Hindus and Muslims among the Indo-Fijians.", "es": "Metodistas y otros cristianos entre los fiyianos; hindúes y musulmanes entre los indofiyianos." },
+        "women": { "en": "Fijian women made mats and bark cloth and farmed; Indian women came as indentured workers and suffered hard lives on the plantations.", "es": "Las fiyianas hacían esteras y tela de corteza y cultivaban; las indias llegaron como trabajadoras contratadas y sufrieron una vida dura en las plantaciones." },
+        "daily": { "en": "Fijians lived in chiefly villages and grew their own food; from 1879 some 60,000 Indians came under contract to cut cane, and most of them stayed.", "es": "Los fiyianos vivían en aldeas con sus jefes y cultivaban su comida; desde 1879 unos 60.000 indios llegaron contratados para cortar caña, y la mayoría se quedó." },
+        "war": 0
+      },
+      "eras": [
+        { "from": 1874 },
+        {
+          "from": 1970,
+          "gov": "democracy",
+          "govText": { "en": "Independent since 1970, with elected parliaments; soldiers took power in coups in 1987, 2000 and 2006, and elections returned in 2014.", "es": "Independiente desde 1970, con parlamentos electos; los militares tomaron el poder en golpes de 1987, 2000 y 2006, y las elecciones volvieron en 2014." },
+          "women": { "en": "Women vote, study and work in tourism, shops and offices; few reach high office.", "es": "Las mujeres votan, estudian y trabajan en el turismo, comercios y oficinas; pocas llegan a altos cargos." },
+          "daily": { "en": "Tourism and sugar earn most money; many Indo-Fijians left after the coups, and many Fijians work in the towns or abroad.", "es": "El turismo y el azúcar dan casi todo el dinero; muchos indofiyianos se fueron tras los golpes, y muchos fiyianos trabajan en las ciudades o en el extranjero." },
+          "war": 1
+        }
+      ],
+      "sources": [
+        "Lal, Broken Waves: A History of the Fiji Islands in the Twentieth Century (1992)",
+        "Gapminder life expectancy and GDP per capita (from 1800)"
+      ]
+    },
+    {
+      "id": "siberian-peoples",
+      "name": { "en": "The peoples of Siberia", "es": "Los pueblos de Siberia" },
+      "names": ["Paleo-Siberian hunter-gatherers", "Samoyèdes", "Siberians"],
+      "from": -2000, "to": 1500,
+      "base": {
+        "gov": "band",
+        "govText": { "en": "Small bands and clans of related families, led by elders and good hunters; there were no rulers over them.", "es": "Pequeñas bandas y clanes de familias emparentadas, guiados por ancianos y buenos cazadores; nadie los gobernaba desde arriba." },
+        "food": "foraging",
+        "foodText": { "en": "Elk, wild reindeer and fish from the great rivers, dried and frozen for winter; berries, pine nuts and roots in summer.", "es": "Alces, renos salvajes y peces de los grandes ríos, secados y congelados para el invierno; bayas, piñones y raíces en verano." },
+        "family": "other",
+        "langs": [{ "en": "Yukaghir languages", "es": "lenguas yukaguiras" }, { "en": "Yeniseian languages", "es": "lenguas yeniseas" }, { "en": "Samoyedic languages", "es": "lenguas samoyedas" }, { "en": "Tungusic languages", "es": "lenguas tungúsicas" }],
+        "beliefs": { "en": "Every animal, river and forest had a spirit; shamans drummed and travelled to the spirit world to heal and to find game.", "es": "Cada animal, río y bosque tenía un espíritu; los chamanes tocaban el tambor y viajaban al mundo de los espíritus para curar y hallar caza." },
+        "women": { "en": "Women prepared hides and fish, sewed fur clothing and raised the children; marriages joined clans, often with gifts of furs or years of work.", "es": "Las mujeres preparaban pieles y pescado, cosían la ropa de piel y criaban a los hijos; las bodas unían clanes, a menudo con regalos de pieles o años de trabajo." },
+        "daily": { "en": "Families lived in tents of hide or bark and moved with the seasons between fishing camps and hunting grounds; winters of minus 40 °C meant months on stored food.", "es": "Las familias vivían en tiendas de piel o corteza y se movían según la estación entre campamentos de pesca y cotos de caza; inviernos de 40 grados bajo cero obligaban a vivir meses de reservas." },
+        "life": 30, "adult": 50, "child": 40, "gdp": 550, "literacy": 0, "height": 160, "unfree": 0, "war": 1
+      },
+      "eras": [
+        { "from": -2000, "pop": 100000 },
+        {
+          "from": 500,
+          "daily": { "en": "Families moved with the seasons between fishing camps and hunting grounds; in the south some peoples began to tame reindeer to ride and to carry loads.", "es": "Las familias se movían según la estación entre campamentos de pesca y cotos de caza; en el sur algunos pueblos empezaron a domar renos para montarlos y cargar." }
+        },
+        {
+          "from": 1279,
+          "govText": { "en": "Clans of Evenk reindeer herders and of Yakut horse breeders, newcomers on the Lena, under their own chiefs (toyons); no state.", "es": "Clanes de pastores evenkis de renos y de criadores yakutos de caballos, recién llegados al Lena, con sus propios jefes (toyones); sin Estado." },
+          "foodText": { "en": "Reindeer, elk and fish; the Yakuts brought horses and cattle north and lived on mare's milk, butter and beef.", "es": "Renos, alces y pescado; los yakutos llevaron caballos y vacas al norte y vivían de leche de yegua, mantequilla y carne de res." },
+          "family": "tungusic",
+          "langs": [{ "en": "Evenki", "es": "evenki" }, { "en": "Yakut", "es": "yakuto" }, { "en": "Yukaghir", "es": "yukaguir" }, { "en": "Nenets", "es": "nenezo" }, { "en": "Ket", "es": "ket" }],
+          "pop": 200000
+        }
+      ],
+      "sources": [
+        "Forsyth, A History of the Peoples of Siberia: Russia's North Asian Colony 1581–1990 (1992)",
+        "Okladnikov, Yakutia Before Its Incorporation into the Russian State (1970)",
+        "Vitebsky, The Reindeer People: Living with Animals and Spirits in Siberia (2005)"
+      ]
+    },
+    {
+      "id": "uralic-siberians",
+      "name": { "en": "The Uralic peoples of north-west Siberia", "es": "Los pueblos urálicos del noroeste de Siberia" },
+      "names": ["Nenets", "Enets", "Nganasan", "Khanty", "Komi"],
+      "from": 1500, "to": 1600,
+      "base": {
+        "gov": "chiefdom",
+        "govText": { "en": "Clans and small princedoms; most paid fur tribute (yasak) to the khans of Sibir or to Moscow, and the Komi were already Moscow's subjects.", "es": "Clanes y pequeños principados; casi todos pagaban tributo en pieles (yasak) a los kanes de Sibir o a Moscú, y los komis ya eran súbditos de Moscú." },
+        "food": "herding",
+        "foodText": { "en": "Reindeer meat, often raw or frozen, and blood; fish from the Ob; the Komi also grew some barley and rye.", "es": "Carne de reno, a menudo cruda o congelada, y sangre; pescado del Obi; los komis también cultivaban algo de cebada y centeno." },
+        "family": "uralic",
+        "langs": [{ "en": "Nenets", "es": "nenezo" }, { "en": "Khanty", "es": "janti" }, { "en": "Komi", "es": "komi" }, { "en": "Nganasan", "es": "nganasán" }, { "en": "Enets", "es": "enets" }],
+        "beliefs": { "en": "Shamans and spirits of tundra and forest, sacred groves and reindeer sacrifices; the Komi had become Orthodox Christians.", "es": "Chamanes y espíritus de la tundra y el bosque, bosques sagrados y sacrificios de renos; los komis ya eran cristianos ortodoxos." },
+        "women": { "en": "Women were kept from sacred places at certain times; they sewed fur clothing, kept the tent, tended herds and raised the children.", "es": "A las mujeres se les impedía entrar en lugares sagrados en ciertos momentos; cosían ropa de piel, cuidaban la tienda y los rebaños y criaban a los hijos." },
+        "daily": { "en": "Tundra families followed their reindeer in cone-shaped tents (chums), north in summer and back to the forest edge in winter; furs went south as tribute and trade.", "es": "Las familias de la tundra seguían a sus renos con tiendas cónicas (chums), al norte en verano y de vuelta al borde del bosque en invierno; las pieles iban al sur como tributo y comercio." },
+        "life": 30, "adult": 50, "child": 40, "gdp": 600, "literacy": 0, "height": 158, "unfree": 0, "war": 1, "pop": 50000
+      },
+      "eras": [
+        { "from": 1500 },
+        {
+          "from": 1582,
+          "govText": { "en": "Cossacks took Sibir in 1582; the clans now paid fur tribute to the Russian tsar, collected from new wooden forts.", "es": "Los cosacos tomaron Sibir en 1582; los clanes pasaron a pagar tributo en pieles al zar ruso, cobrado desde nuevos fuertes de madera." }
+        }
+      ],
+      "sources": [
+        "Forsyth, A History of the Peoples of Siberia: Russia's North Asian Colony 1581–1990 (1992)",
+        "Golovnev and Osherenko, Siberian Survival: The Nenets and Their Story (1999)"
+      ]
+    },
+    {
+      "id": "northeast-siberians",
+      "name": { "en": "The Chukchi, Koryaks and Itelmens", "es": "Los chukchis, coriacos e itelmenos" },
+      "names": ["Chukchi", "Koryaks", "Itelmen", "Yukagir"],
+      "from": 1500, "to": 1700,
+      "base": {
+        "gov": "band",
+        "govText": { "en": "Camps of related families, each led by its richest herder or best hunter; no chief ruled the whole people.", "es": "Campamentos de familias emparentadas, cada uno guiado por su pastor más rico o su mejor cazador; ningún jefe mandaba sobre todo el pueblo." },
+        "food": "herding",
+        "foodText": { "en": "Reindeer meat and blood inland; walrus, seals and whales on the coasts; salmon dried by the Itelmens of Kamchatka.", "es": "Carne y sangre de reno tierra adentro; morsas, focas y ballenas en las costas; salmón seco entre los itelmenos de Kamchatka." },
+        "family": "other",
+        "langs": [{ "en": "Chukchi", "es": "chukchi" }, { "en": "Koryak", "es": "coriaco" }, { "en": "Itelmen", "es": "itelmeno" }, { "en": "Yukaghir", "es": "yukaguir" }],
+        "beliefs": { "en": "Spirits in everything; family shamans, sacrifices of reindeer and dogs, and festivals for the whales and seals that were killed.", "es": "Espíritus en todo; chamanes de familia, sacrificios de renos y perros, y fiestas para las ballenas y focas que se cazaban." },
+        "women": { "en": "Women kept the tents and fires, sewed fur clothes and the skins of boats; allied Chukchi families sometimes exchanged wives as a bond.", "es": "Las mujeres cuidaban las tiendas y el fuego y cosían la ropa de piel y los forros de los botes; familias chukchis aliadas a veces intercambiaban esposas como lazo." },
+        "daily": { "en": "Families lived in big skin tents (yarangas) or half-buried houses, hunting sea mammals from skin boats or moving with their herds; feuds and raids were common.", "es": "Las familias vivían en grandes tiendas de piel (yarangas) o casas medio enterradas, cazando mamíferos marinos desde botes de piel o moviéndose con sus rebaños; las venganzas y los asaltos eran comunes." },
+        "life": 30, "adult": 50, "child": 40, "gdp": 600, "literacy": 0, "height": 160, "unfree": 0, "war": 2, "pop": 40000
+      },
+      "eras": [
+        { "from": 1500 },
+        {
+          "from": 1697,
+          "govText": { "en": "From 1697 Cossacks conquered Kamchatka and demanded fur tribute; the Itelmens were crushed, while the Chukchi fought on.", "es": "Desde 1697 los cosacos conquistaron Kamchatka y exigieron tributo en pieles; los itelmenos fueron aplastados y los chukchis siguieron luchando." },
+          "war": 3
+        }
+      ],
+      "sources": [
+        "Forsyth, A History of the Peoples of Siberia: Russia's North Asian Colony 1581–1990 (1992)",
+        "Bogoras, The Chukchee (1904–1909)"
+      ]
+    },
+    {
+      "id": "sibir",
+      "name": { "en": "The Khanate of Sibir", "es": "El kanato de Sibir" },
+      "names": ["Khanate of Sibir"],
+      "from": 1468, "to": 1598,
+      "base": {
+        "gov": "kingdom",
+        "govText": { "en": "A Tatar khan at Isker ruled with his nobles (murzas) and took fur tribute from the Khanty, Mansi and other forest peoples.", "es": "Un kan tártaro en Isker gobernaba con sus nobles (murzas) y cobraba tributo en pieles a los janti, mansi y otros pueblos del bosque." },
+        "food": "herding",
+        "foodText": { "en": "Horse meat, mare's milk and mutton; fish from the Irtysh; some barley and millet.", "es": "Carne de caballo, leche de yegua y cordero; pescado del Irtish; algo de cebada y mijo." },
+        "family": "turkic",
+        "langs": [{ "en": "Siberian Tatar", "es": "tártaro siberiano" }, { "en": "Khanty", "es": "janti" }, { "en": "Mansi", "es": "mansi" }],
+        "beliefs": { "en": "Islam among the khans and nobles, spread by missionaries from Bukhara; shamans and spirits among most ordinary people.", "es": "El islam entre los kanes y nobles, difundido por misioneros de Bujará; chamanes y espíritus entre casi toda la gente común." },
+        "women": { "en": "Islamic law gave women a share of inheritance; herding women milked, made felt and worked alongside the men.", "es": "La ley islámica daba a las mujeres parte de la herencia; las pastoras ordeñaban, hacían fieltro y trabajaban junto a los hombres." },
+        "daily": { "en": "Tatars lived in log houses in winter villages and felt tents in summer, herding and fishing; forest peoples brought sable and fox furs to the khan.", "es": "Los tártaros vivían en casas de troncos en aldeas de invierno y en tiendas de fieltro en verano, criando ganado y pescando; los pueblos del bosque llevaban pieles de marta y zorro al kan." },
+        "life": 30, "adult": 52, "child": 40, "gdp": 800, "literacy": 2, "height": 164, "unfree": 5, "war": 2, "pop": 200000
+      },
+      "eras": [
+        { "from": 1468 },
+        {
+          "from": 1582,
+          "govText": { "en": "Cossacks led by Yermak took Isker in 1582; Khan Kuchum fought on in the steppe until 1598.", "es": "Los cosacos de Yermak tomaron Isker en 1582; el kan Kuchum siguió luchando en la estepa hasta 1598." },
+          "war": 3
+        }
+      ],
+      "sources": [
+        "Forsyth, A History of the Peoples of Siberia: Russia's North Asian Colony 1581–1990 (1992)",
+        "Kappeler, The Russian Empire: A Multiethnic History (2001)"
+      ]
+    },
+    {
+      "id": "russian-empire",
+      "name": { "en": "The Russian Empire", "es": "El Imperio ruso" },
+      "names": ["Russian Empire"],
+      "from": 1721, "to": 1917,
+      "base": {
+        "gov": "empire",
+        "govText": { "en": "An all-powerful tsar ruled through nobles and officials; there was no parliament.", "es": "Un zar con todo el poder gobernaba con nobles y funcionarios; no había parlamento." },
+        "food": "wheat",
+        "foodText": { "en": "Rye bread, cabbage soup, buckwheat porridge, turnips and later potatoes, kvass and tea; meat mostly on feast days.", "es": "Pan de centeno, sopa de repollo, gachas de alforfón, nabos y luego papas, kvas y té; carne sobre todo en días de fiesta." },
+        "family": "indo-european",
+        "langs": [{ "en": "Russian", "es": "ruso" }, { "en": "Ukrainian", "es": "ucraniano" }, { "en": "Polish", "es": "polaco" }, { "en": "Tatar", "es": "tártaro" }, { "en": "Yakut", "es": "yakuto" }],
+        "beliefs": { "en": "The Russian Orthodox Church, with icons, fasts and saints' days; Muslims, Jews, Buddhists and shamanists in the borderlands.", "es": "La Iglesia ortodoxa rusa, con íconos, ayunos y días de santos; musulmanes, judíos, budistas y chamanistas en las fronteras." },
+        "women": { "en": "Peasant women worked the fields under the head of the household; noblewomen could own property, but divorce was nearly impossible.", "es": "Las campesinas trabajaban la tierra bajo el jefe de familia; las nobles podían tener propiedades, pero divorciarse era casi imposible." },
+        "daily": { "en": "Most people were peasants in villages of log houses, farming in strips under the village commune and living through long winters by the stove; factories and railways spread.", "es": "Casi todos eran campesinos en aldeas de casas de troncos, que cultivaban en franjas bajo la comuna de la aldea y pasaban largos inviernos junto a la estufa; se extendían fábricas y ferrocarriles." },
+        "life": 30, "adult": 55, "child": 45, "gdp": 1100, "literacy": 15, "height": 164, "unfree": 0, "war": 2
+      },
+      "eras": [
+        {
+          "from": 1721,
+          "langs": [{ "en": "Russian", "es": "ruso" }, { "en": "Ukrainian", "es": "ucraniano" }, { "en": "Belarusian", "es": "bielorruso" }, { "en": "Tatar", "es": "tártaro" }, { "en": "Yakut", "es": "yakuto" }],
+          "daily": { "en": "Most people were peasants in villages of log houses, half of them serfs bound to a noble; they farmed in strips, paid dues or labour and lived through long winters by the stove.", "es": "Casi todos eran campesinos en aldeas de casas de troncos, la mitad siervos atados a un noble; cultivaban en franjas, pagaban rentas o trabajo y pasaban largos inviernos junto a la estufa." },
+          "life": 28, "literacy": 5, "unfree": 45, "pop": 15000000
+        },
+        {
+          "from": 1762,
+          "govText": { "en": "Catherine the Great ruled as an autocrat and pushed the empire south and west; nobles were freed from state service and ruled their serfs.", "es": "Catalina la Grande gobernó como autócrata y extendió el imperio al sur y al oeste; los nobles quedaron libres del servicio al Estado y mandaban sobre sus siervos." },
+          "daily": { "en": "Most people were peasants in villages of log houses, half of them serfs bound to a noble; they farmed in strips, paid dues or labour and lived through long winters by the stove.", "es": "Casi todos eran campesinos en aldeas de casas de troncos, la mitad siervos atados a un noble; cultivaban en franjas, pagaban rentas o trabajo y pasaban largos inviernos junto a la estufa." },
+          "life": 28, "literacy": 6, "unfree": 45, "pop": 30000000
+        },
+        {
+          "from": 1800,
+          "daily": { "en": "Most people were peasants in villages of log houses, half of them serfs bound to a noble; they farmed in strips, paid dues or labour and lived through long winters by the stove.", "es": "Casi todos eran campesinos en aldeas de casas de troncos, la mitad siervos atados a un noble; cultivaban en franjas, pagaban rentas o trabajo y pasaban largos inviernos junto a la estufa." },
+          "life": 28, "literacy": 8, "unfree": 45, "pop": 40000000
+        },
+        {
+          "from": 1861,
+          "govText": { "en": "Alexander II freed the serfs in 1861; peasants got land but paid for it for decades, and the tsar still ruled alone.", "es": "Alejandro II liberó a los siervos en 1861; los campesinos recibieron tierras pero las pagaron durante décadas, y el zar seguía mandando solo." },
+          "pop": 75000000
+        },
+        {
+          "from": 1891,
+          "daily": { "en": "Most people were still peasants, but railways and factories spread; from 1891 the Trans-Siberian line carried millions of settlers to Siberia.", "es": "Casi todos seguían siendo campesinos, pero se extendían ferrocarriles y fábricas; desde 1891 el Transiberiano llevó a millones de colonos a Siberia." },
+          "literacy": 25, "pop": 120000000
+        },
+        {
+          "from": 1905,
+          "govText": { "en": "After the 1905 revolution an elected Duma met, but the tsar kept most power; workers and peasants struck and rioted.", "es": "Tras la revolución de 1905 se reunió una Duma electa, pero el zar conservó casi todo el poder; obreros y campesinos hacían huelgas y motines." },
+          "literacy": 30, "pop": 150000000
+        },
+        {
+          "from": 1914,
+          "govText": { "en": "After the 1905 revolution an elected Duma met, but the tsar kept most power; workers and peasants struck and rioted.", "es": "Tras la revolución de 1905 se reunió una Duma electa, pero el zar conservó casi todo el poder; obreros y campesinos hacían huelgas y motines." },
+          "literacy": 35, "war": 3, "pop": 170000000
+        }
+      ],
+      "sources": [
+        "Hosking, Russia: People and Empire, 1552–1917 (1997)",
+        "Mironov, The Standard of Living and Revolutions in Russia, 1700–1917 (2012)",
+        "Moon, The Russian Peasantry 1600–1930 (1999)",
+        "Forsyth, A History of the Peoples of Siberia: Russia's North Asian Colony 1581–1990 (1992)"
+      ]
+    },
+    {
+      "id": "eastern-steppe",
+      "name": { "en": "Herders of the Mongolian steppe", "es": "Pastores de la estepa mongola" },
+      "names": [
+        "Proto-Altaic pastoralists", "Donghu tribes", "Xiongnu", "Turcik tribes", "Hövsgöl Nuur", "Ruanruan", "Kurykans",
+        "Göktürks", "Khitans", "Mongols", "Mongol Empire", "Oirat Confederation"
+      ],
+      "from": -1500, "to": 1500,
+      "base": {
+        "gov": "nomads",
+        "govText": { "en": "Clans and tribes under chiefs, joined from time to time into great confederations under a supreme ruler (chanyu, khagan or khan).", "es": "Clanes y tribus con sus jefes, unidos de vez en cuando en grandes confederaciones bajo un soberano (chanyu, kagan o kan)." },
+        "food": "herding",
+        "foodText": { "en": "Mutton, mare's milk fermented into koumiss, yoghurt and cheese; some millet grown or traded; game from great hunts.", "es": "Cordero, leche de yegua fermentada en kumis, yogur y queso; algo de mijo sembrado o comprado; caza de grandes batidas." },
+        "family": "other",
+        "langs": [{ "en": "Xiongnu", "es": "xiongnu" }],
+        "beliefs": { "en": "Tengri, the Eternal Blue Sky, and the Earth; ancestors and spirits of mountains, honoured by shamans with horse sacrifices.", "es": "Tengri, el Eterno Cielo Azul, y la Tierra; antepasados y espíritus de las montañas, honrados por chamanes con sacrificios de caballos." },
+        "women": { "en": "Women ran the camp, the herds and family property while men rode to war; widows of chiefs could rule, and royal wives had great influence.", "es": "Las mujeres llevaban el campamento, los rebaños y los bienes mientras los hombres iban a la guerra; las viudas de los jefes podían gobernar y las esposas reales tenían gran influencia." },
+        "daily": { "en": "Families moved with their sheep, horses, cattle and camels between summer and winter pastures, living in felt tents; boys learned to ride and shoot as small children.", "es": "Las familias se movían con ovejas, caballos, vacas y camellos entre pastos de verano y de invierno, en tiendas de fieltro; los niños aprendían a montar y a tirar con arco desde pequeños." },
+        "life": 30, "adult": 52, "child": 40, "gdp": 850, "literacy": 0, "height": 166, "unfree": 10, "war": 2
+      },
+      "eras": [
+        {
+          "from": -1500,
+          "gov": "chiefdom",
+          "govText": { "en": "Herding clans under chiefs, who were buried under great stone mounds (khirigsuurs) ringed with horses' heads.", "es": "Clanes de pastores con sus jefes, enterrados bajo grandes túmulos de piedra (khirigsuurs) rodeados de cabezas de caballo." },
+          "langs": [{ "en": "unknown Bronze Age languages", "es": "lenguas desconocidas de la Edad del Bronce" }],
+          "daily": { "en": "Families herded cattle, sheep and goats with ox carts between pastures; carved deer stones honoured the dead.", "es": "Las familias pastoreaban vacas, ovejas y cabras con carros de bueyes de un pasto a otro; piedras talladas con ciervos honraban a los muertos." },
+          "gdp": 700, "unfree": 0, "war": 1
+        },
+        {
+          "from": -1000,
+          "gov": "chiefdom",
+          "govText": { "en": "Herding clans under chiefs, who were buried under great stone mounds (khirigsuurs) ringed with horses' heads.", "es": "Clanes de pastores con sus jefes, enterrados bajo grandes túmulos de piedra (khirigsuurs) rodeados de cabezas de caballo." },
+          "langs": [{ "en": "unknown Bronze Age languages", "es": "lenguas desconocidas de la Edad del Bronce" }],
+          "daily": { "en": "Herders now rode horses, which let them move far with their flocks; carved deer stones and stone mounds honoured the dead chiefs.", "es": "Los pastores ya montaban a caballo, lo que les permitía ir lejos con sus rebaños; piedras talladas con ciervos y túmulos honraban a los jefes muertos." },
+          "gdp": 750, "unfree": 0, "war": 1
+        },
+        {
+          "from": -400,
+          "gov": "chiefdom",
+          "govText": { "en": "Many tribes, the Donghu in the east and the Xiongnu in the west, each under its own chiefs; mounted archers raided China's northern states.", "es": "Muchas tribus, los donghu al este y los xiongnu al oeste, cada una con sus jefes; arqueros a caballo asaltaban los reinos del norte de China." },
+          "langs": [{ "en": "Xiongnu", "es": "xiongnu" }, { "en": "Donghu", "es": "donghu" }]
+        },
+        {
+          "from": -209,
+          "gov": "nomads",
+          "govText": { "en": "The Xiongnu empire: Modu Chanyu united the tribes in 209 BC, and China's Han emperors paid him silk, grain and princesses for peace.", "es": "El imperio xiongnu: Modu Chanyu unió a las tribus en el 209 a. C., y los emperadores Han de China le pagaban seda, grano y princesas a cambio de paz." },
+          "langs": [{ "en": "Xiongnu", "es": "xiongnu" }, { "en": "Old Turkic of the Dingling", "es": "túrquico antiguo de los dingling" }],
+          "gdp": 900, "pop": 1500000
+        },
+        {
+          "from": 330,
+          "govText": { "en": "The Rouran khaganate: its rulers were the first to call themselves khagan, and took tribute from Turks who forged iron for them.", "es": "El kaganato rouran: sus soberanos fueron los primeros en llamarse kagan y cobraban tributo a los turcos, que les forjaban el hierro." },
+          "family": "mongolic",
+          "langs": [{ "en": "Rouran", "es": "rouran" }, { "en": "Old Turkic", "es": "túrquico antiguo" }]
+        },
+        {
+          "from": 552,
+          "govText": { "en": "The Turk khaganate: the Ashina clan ruled from Mongolia to the Black Sea, and Sogdian merchants ran its Silk Road trade.", "es": "El kaganato túrquico: el clan Ashina gobernaba de Mongolia al mar Negro, y mercaderes sogdianos llevaban su comercio de la Ruta de la Seda." },
+          "family": "turkic",
+          "langs": [{ "en": "Old Turkic", "es": "túrquico antiguo" }, { "en": "Sogdian", "es": "sogdiano" }],
+          "gdp": 900, "literacy": 1
+        },
+        {
+          "from": 900,
+          "govText": { "en": "Khitan tribes of eight clans in the east, whose chief Abaoji would soon found the Liao empire.", "es": "Tribus jitanas de ocho clanes en el este, cuyo jefe Abaoji fundaría pronto el imperio Liao." },
+          "family": "mongolic",
+          "langs": [{ "en": "Khitan", "es": "jitano" }]
+        },
+        {
+          "from": 1100,
+          "govText": { "en": "Rival tribes, Mongols, Tatars, Kereits and Naimans, raided each other for herds and wives; some chiefs were Nestorian Christians.", "es": "Tribus rivales, mongoles, tártaros, kereitas y naimanos, se robaban rebaños y mujeres; algunos jefes eran cristianos nestorianos." },
+          "family": "mongolic",
+          "langs": [{ "en": "Middle Mongol", "es": "mongol medio" }, { "en": "Old Turkic", "es": "túrquico antiguo" }]
+        },
+        {
+          "from": 1206,
+          "govText": { "en": "Genghis Khan united the tribes in 1206 and put every man into army units of tens to ten thousands; his sons conquered from China to Russia.", "es": "Gengis Kan unió a las tribus en 1206 y metió a cada hombre en unidades de diez a diez mil; sus hijos conquistaron de China a Rusia." },
+          "family": "mongolic",
+          "langs": [{ "en": "Middle Mongol", "es": "mongol medio" }],
+          "beliefs": { "en": "Tengri and the shamans; the khans tolerated all religions and freed their clergy from taxes.", "es": "Tengri y los chamanes; los kanes toleraban todas las religiones y eximían de impuestos a sus clérigos." },
+          "women": { "en": "Women ran the camps and herds; Genghis's mother Hoelun and his wife Börte advised him, and widowed queens ruled as regents.", "es": "Las mujeres llevaban los campamentos y rebaños; Hoelun, madre de Gengis, y su esposa Börte lo aconsejaban, y reinas viudas gobernaban como regentes." },
+          "literacy": 1, "war": 3, "pop": 1000000
+        },
+        {
+          "from": 1368,
+          "govText": { "en": "After losing China in 1368, Mongol khans and the western Oirat tribes fought each other; in 1449 the Oirats captured a Ming emperor.", "es": "Tras perder China en 1368, los kanes mongoles y las tribus oirates del oeste lucharon entre sí; en 1449 los oirates capturaron a un emperador Ming." },
+          "family": "mongolic",
+          "langs": [{ "en": "Mongolian", "es": "mongol" }, { "en": "Oirat", "es": "oirate" }],
+          "war": 2
+        }
+      ],
+      "sources": [
+        "Barfield, The Perilous Frontier: Nomadic Empires and China (1989)",
+        "Di Cosmo, Ancient China and Its Enemies: The Rise of Nomadic Power in East Asian History (2002)",
+        "Honeychurch, Inner Asia and the Spatial Politics of Empire (2015)",
+        "Golden, An Introduction to the History of the Turkic Peoples (1992)",
+        "May, The Mongol Conquests in World History (2012)"
+      ]
+    },
+    {
+      "id": "amur-peoples",
+      "name": { "en": "The forest peoples of Manchuria and the Amur", "es": "Los pueblos de los bosques de Manchuria y el Amur" },
+      "names": ["Tungus", "Tungusic Tribes"],
+      "from": -200, "to": 1200,
+      "base": {
+        "gov": "chiefdom",
+        "govText": { "en": "Villages of related clans under hereditary chiefs; strong leaders sometimes united many villages to fight or to trade with China and Korea.", "es": "Aldeas de clanes emparentados con jefes hereditarios; a veces un líder fuerte unía muchas aldeas para guerrear o comerciar con China y Corea." },
+        "food": "foraging",
+        "foodText": { "en": "Deer, elk and sable hunted in the forest, salmon and sturgeon from the Amur, pine nuts and berries; pigs and millet near the villages.", "es": "Ciervos, alces y martas cazados en el bosque, salmón y esturión del Amur, piñones y bayas; cerdos y mijo cerca de las aldeas." },
+        "family": "tungusic",
+        "langs": [{ "en": "Mohe", "es": "mohe" }, { "en": "Jurchen", "es": "yurchen" }, { "en": "Evenki", "es": "evenki" }, { "en": "Nivkh", "es": "nivejo" }],
+        "beliefs": { "en": "Spirits of animals, mountains and ancestors, with shamans; bear ceremonies honoured the lord of the forest.", "es": "Espíritus de animales, montañas y antepasados, con chamanes; las ceremonias del oso honraban al señor del bosque." },
+        "women": { "en": "Women prepared fish and hides, sewed and raised the children; a groom often worked years for the bride's family, and widows married their husband's brother.", "es": "Las mujeres preparaban pescado y pieles, cosían y criaban a los hijos; el novio solía trabajar años para la familia de la novia, y las viudas se casaban con el hermano del marido." },
+        "daily": { "en": "People lived in pit houses half dug into the ground for warmth; they hunted, fished through the ice and traded furs, ginseng and pearls south to China.", "es": "La gente vivía en casas semienterradas para guardar el calor; cazaban, pescaban bajo el hielo y vendían pieles, ginseng y perlas hacia China." },
+        "life": 30, "adult": 52, "child": 40, "gdp": 650, "literacy": 0, "height": 163, "unfree": 5, "war": 1
+      },
+      "eras": [
+        {
+          "from": -200,
+          "food": "millet",
+          "foodText": { "en": "Millet, soybeans and pigs, with hunting and fishing; rice in the warm south of Korea.", "es": "Mijo, soya y cerdos, además de caza y pesca; arroz en el cálido sur de Corea." },
+          "langs": [{ "en": "early Tungusic languages", "es": "lenguas tungúsicas antiguas" }, { "en": "early Korean languages", "es": "lenguas coreanas antiguas" }],
+          "daily": { "en": "Villagers lived in pit houses, kept pigs, whose fat they smeared on their skin against the cold, and traded furs, ginseng and pearls to China.", "es": "Los aldeanos vivían en casas semienterradas, criaban cerdos, cuya grasa se untaban contra el frío, y vendían pieles, ginseng y perlas a China." },
+          "gdp": 800, "pop": 1000000
+        },
+        { "from": 700, "pop": 300000 },
+        {
+          "from": 1200,
+          "govText": { "en": "Jurchen and Evenk clans north of the Jurchen Jin empire, under their own chiefs, paying furs to the Jin court.", "es": "Clanes yurchen y evenkis al norte del imperio Jin de los yurchen, con sus propios jefes, que pagaban pieles a la corte Jin." }
+        }
+      ],
+      "sources": [
+        "Twitchett and Franke (eds.), The Cambridge History of China, vol. 6: Alien Regimes and Border States, 907–1368 (1994)",
+        "Crossley, The Manchus (1997)",
+        "Forsyth, A History of the Peoples of Siberia: Russia's North Asian Colony 1581–1990 (1992)"
+      ]
+    },
+    {
+      "id": "early-china",
+      "name": { "en": "Early China", "es": "La China antigua" },
+      "names": ["Xia", "Sinic", "Zhoa", "Zhou states", "Qin", "Proto-Thai cultures"],
+      "from": -2000, "to": -221,
+      "base": {
+        "gov": "kingdom",
+        "govText": { "en": "Kings ruled with noble clans who held land and led chariots in war; most people were farmers who owed them grain and labour.", "es": "Los reyes gobernaban con clanes nobles que tenían tierras y conducían carros de guerra; casi todos eran campesinos que les debían grano y trabajo." },
+        "food": "millet",
+        "foodText": { "en": "Millet porridge and steamed millet, soybeans, pork, dog and chicken; wheat was still rare, and rice was grown in the south.", "es": "Gachas y mijo al vapor, soya, cerdo, perro y pollo; el trigo aún era raro y el arroz se cultivaba en el sur." },
+        "family": "sino-tibetan",
+        "langs": [{ "en": "Old Chinese", "es": "chino antiguo" }],
+        "beliefs": { "en": "Ancestor worship and sacrifices to Heaven and spirits; kings asked their ancestors about harvests and wars with oracle bones.", "es": "Culto a los antepasados y sacrificios al Cielo y a los espíritus; con huesos oraculares los reyes preguntaban a sus ancestros por cosechas y guerras." },
+        "women": { "en": "Women were under father, husband and son; nobles had several wives, though a few queens, like Fu Hao of the Shang, led armies.", "es": "Las mujeres dependían del padre, el marido y el hijo; los nobles tenían varias esposas, aunque algunas reinas, como Fu Hao de los Shang, dirigieron ejércitos." },
+        "daily": { "en": "Peasants lived in villages of rammed-earth houses, growing millet on the yellow loess with stone, wooden and later iron tools, and owed grain and labour to their lords.", "es": "Los campesinos vivían en aldeas de casas de tierra apisonada, cultivaban mijo en el loess amarillo con herramientas de piedra, madera y luego hierro, y debían grano y trabajo a sus señores." },
+        "life": 27, "adult": 52, "child": 45, "gdp": 800, "literacy": 1, "height": 165, "unfree": 10, "war": 2
+      },
+      "eras": [
+        {
+          "from": -2000,
+          "gov": "chiefdom",
+          "govText": { "en": "Early kings, remembered as the Xia dynasty, ruled from palaces like Erlitou; most of China was still villages and walled towns under chiefs.", "es": "Los primeros reyes, recordados como la dinastía Xia, gobernaban desde palacios como Erlitou; casi toda China eran aún aldeas y pueblos amurallados con jefes." },
+          "gdp": 700, "literacy": 0
+        },
+        {
+          "from": -1600,
+          "govText": { "en": "Shang kings, priests and warriors who read oracle bones, ruled from great cities like Anyang with nobles armed with bronze and chariots.", "es": "Los reyes Shang, sacerdotes y guerreros que leían huesos oraculares, gobernaban desde grandes ciudades como Anyang con nobles armados de bronce y carros." },
+          "gdp": 750, "unfree": 15, "pop": 5000000
+        },
+        {
+          "from": -1046,
+          "gov": "feudal",
+          "govText": { "en": "Zhou kings, ruling by the Mandate of Heaven, gave lands to relatives and allies as lords, who owed them loyalty and troops.", "es": "Los reyes Zhou, que gobernaban por el Mandato del Cielo, daban tierras a parientes y aliados como señores, que les debían lealtad y tropas." }
+        },
+        {
+          "from": -771,
+          "gov": "feudal",
+          "govText": { "en": "The Zhou king kept only his rituals; real power lay with the lords of states such as Qi, Jin, Chu and Qin, who fought for leadership.", "es": "El rey Zhou solo conservaba sus ritos; el poder real era de los señores de reinos como Qi, Jin, Chu y Qin, que luchaban por el liderazgo." },
+          "pop": 15000000
+        },
+        {
+          "from": -500,
+          "gov": "feudal",
+          "govText": { "en": "The Zhou king kept only his rituals; real power lay with the lords of states such as Qi, Jin, Chu and Qin, who fought for leadership.", "es": "El rey Zhou solo conservaba sus ritos; el poder real era de los señores de reinos como Qi, Jin, Chu y Qin, que luchaban por el liderazgo." },
+          "beliefs": { "en": "Ancestors and Heaven; Confucius taught duty, ritual and respect for parents, and Daoists sought harmony with nature.", "es": "Los antepasados y el Cielo; Confucio enseñó el deber, el rito y el respeto a los padres, y los taoístas buscaban la armonía con la naturaleza." },
+          "literacy": 2, "pop": 20000000
+        },
+        {
+          "from": -475,
+          "gov": "kingdom",
+          "govText": { "en": "Seven warring kingdoms built armies of hundreds of thousands of peasant foot soldiers, run by paid officials, not nobles; Qin was the strongest.", "es": "Siete reinos en guerra formaron ejércitos de cientos de miles de campesinos a pie, dirigidos por funcionarios a sueldo, no por nobles; Qin era el más fuerte." },
+          "foodText": { "en": "Millet and wheat, soybeans, pork, fish and vegetables; iron ploughs and canals raised harvests; rice in the south.", "es": "Mijo y trigo, soya, cerdo, pescado y verduras; los arados de hierro y los canales aumentaron las cosechas; arroz en el sur." },
+          "beliefs": { "en": "Ancestors and Heaven; Confucians, Daoists, Mohists and Legalists argued over how to rule, as the Hundred Schools of thought.", "es": "Los antepasados y el Cielo; confucianos, taoístas, moístas y legistas discutían cómo gobernar, las Cien Escuelas de pensamiento." },
+          "gdp": 900, "literacy": 3, "unfree": 5, "war": 3, "pop": 30000000
+        }
+      ],
+      "sources": [
+        "Liu and Chen, The Archaeology of China: From the Late Paleolithic to the Early Bronze Age (2012)",
+        "Li Feng, Early China: A Social and Cultural History (2013)",
+        "Loewe and Shaughnessy (eds.), The Cambridge History of Ancient China (1999)"
+      ]
+    },
+    {
+      "id": "yue-peoples",
+      "name": { "en": "The Yue and other peoples of southern China", "es": "Los yue y otros pueblos del sur de China" },
+      "names": ["Thai", "Wu", "Yue", "Min-Yue", "Nan-Yue"],
+      "from": -2000, "to": -111,
+      "base": {
+        "gov": "chiefdom",
+        "govText": { "en": "Many tribes and chiefdoms of the 'Hundred Yue': villages under chiefs, some later joined into kingdoms with Chinese-style courts.", "es": "Muchas tribus y jefaturas de los \"Cien Yue\": aldeas con jefes, algunas unidas después en reinos con cortes al estilo chino." },
+        "food": "rice",
+        "foodText": { "en": "Rice from wet fields, taro, fish and shellfish, pigs, water buffalo and chickens; snakes and frogs, which northern Chinese found strange.", "es": "Arroz de campos inundados, taro, peces y mariscos, cerdos, búfalos y gallinas; serpientes y ranas, que a los chinos del norte les parecían extrañas." },
+        "family": "kra-dai",
+        "langs": [{ "en": "early Kra-Dai languages", "es": "lenguas kra-dai antiguas" }, { "en": "Austroasiatic languages", "es": "lenguas austroasiáticas" }],
+        "beliefs": { "en": "Spirits of water, snakes and ancestors; bronze drums and boat races were part of the rituals.", "es": "Espíritus del agua, de las serpientes y de los antepasados; tambores de bronce y regatas formaban parte de los ritos." },
+        "women": { "en": "Women worked the rice fields, wove hemp and ramie cloth and raised pigs and children; little is known of their rights.", "es": "Las mujeres trabajaban los arrozales, tejían cáñamo y ramio y criaban cerdos e hijos; se sabe poco de sus derechos." },
+        "daily": { "en": "Villagers lived in houses on stilts above wet ground, grew rice and fished from dugout canoes; men tattooed their bodies and cut their hair short, unlike the Chinese.", "es": "Los aldeanos vivían en casas sobre pilotes encima del suelo húmedo, cultivaban arroz y pescaban en canoas; los hombres se tatuaban y llevaban el pelo corto, al contrario que los chinos." },
+        "life": 28, "adult": 50, "child": 45, "gdp": 700, "literacy": 0, "height": 160, "unfree": 5, "war": 1
+      },
+      "eras": [
+        {
+          "from": -2000,
+          "govText": { "en": "Farming villages and walled towns under chiefs, from the Yangtze southwards; jade and pottery in graves show rich and poor.", "es": "Aldeas de agricultores y pueblos amurallados con jefes, del Yangtsé hacia el sur; el jade y la cerámica de las tumbas muestran ricos y pobres." },
+          "foodText": { "en": "Rice in the wet south and millet in the drier north, pigs, dogs and chickens, fish and wild plants.", "es": "Arroz en el sur húmedo y mijo en el norte más seco, cerdos, perros y gallinas, pescado y plantas silvestres." },
+          "family": "other",
+          "langs": [{ "en": "early Sino-Tibetan languages", "es": "lenguas sinotibetanas antiguas" }, { "en": "early Kra-Dai languages", "es": "lenguas kra-dai antiguas" }, { "en": "early Hmong-Mien languages", "es": "lenguas hmong-mien antiguas" }],
+          "gdp": 650
+        },
+        { "from": -1500 },
+        {
+          "from": -600,
+          "gov": "kingdom",
+          "govText": { "en": "The kingdoms of Wu and Yue, whose kings took Chinese titles, fought over the lower Yangtze; Yue destroyed Wu in 473 BC.", "es": "Los reinos de Wu y Yue, cuyos reyes tomaron títulos chinos, lucharon por el bajo Yangtsé; Yue destruyó Wu en el 473 a. C." },
+          "gdp": 750, "war": 2
+        },
+        {
+          "from": -333,
+          "govText": { "en": "After Chu defeated Yue around 333 BC, Yue nobles ruled small coastal states from Zhejiang to Fujian.", "es": "Tras la derrota de Yue ante Chu hacia el 333 a. C., nobles yue gobernaban pequeños estados costeros de Zhejiang a Fujian." }
+        },
+        {
+          "from": -221,
+          "gov": "kingdom",
+          "govText": { "en": "Nanyue and Minyue, under Chinese-style kings, ruled the Yue; in the south-west, the Dian chiefs cast fine bronzes. Han China conquered them by 109 BC.", "es": "Nanyue y Minyue, con reyes al estilo chino, gobernaban a los yue; en el suroeste, los jefes de Dian fundían bellos bronces. La China Han los conquistó hacia el 109 a. C." },
+          "gdp": 750, "literacy": 1, "war": 2
+        }
+      ],
+      "sources": [
+        "Brindley, Ancient China and the Yue: Perceptions and Identities on the Southern Frontier, c. 400 BCE–50 CE (2015)",
+        "Liu and Chen, The Archaeology of China: From the Late Paleolithic to the Early Bronze Age (2012)",
+        "Higham, Early Mainland Southeast Asia (2014)"
+      ]
+    },
+    {
+      "id": "imperial-china",
+      "name": { "en": "Imperial China", "es": "La China imperial" },
+      "names": [
+        "Han Empire", "Han", "Jin", "Jin Empire", "Sui Empire", "Tang Empire", "Song Empire", "Great Khanate",
+        "Ming Empire", "Ming Chinese Empire", "Post-Ming Warlords", "Manchu Empire", "Qing Empire"
+      ],
+      "from": -221, "to": 1914,
+      "base": {
+        "gov": "empire",
+        "govText": { "en": "An emperor, the Son of Heaven, ruled through officials chosen for their Confucian learning.", "es": "Un emperador, el Hijo del Cielo, gobernaba por medio de funcionarios elegidos por su saber confuciano." },
+        "food": "millet",
+        "foodText": { "en": "Millet and wheat, now ground into noodles and buns, soybeans, pork and vegetables; rice in the south; meat mostly for the rich.", "es": "Mijo y trigo, ya molido en fideos y bollos, soya, cerdo y verduras; arroz en el sur; carne sobre todo para los ricos." },
+        "family": "sino-tibetan",
+        "langs": [{ "en": "Chinese", "es": "chino" }],
+        "beliefs": { "en": "Confucian duty to parents and ruler, ancestor worship, Daoist immortals and spirits; Buddhism arrived in the first century AD.", "es": "El deber confuciano hacia padres y gobernante, culto a los antepasados, inmortales y espíritus taoístas; el budismo llegó en el siglo I." },
+        "women": { "en": "Women were to obey father, husband and son, as Ban Zhao's Lessons for Women taught; girls married at about 15 into their husband's family.", "es": "Las mujeres debían obedecer al padre, al marido y al hijo, como enseñaban las Lecciones para mujeres de Ban Zhao; se casaban hacia los 15 en la familia del marido." },
+        "daily": { "en": "Peasant families farmed small plots with iron ploughs and oxen, paid land and head taxes and served the state as soldiers and labourers; floods and famine were constant fears.", "es": "Las familias campesinas cultivaban pequeñas parcelas con arados de hierro y bueyes, pagaban impuestos por tierra y por persona y servían al Estado como soldados y peones; temían siempre inundaciones y hambrunas." },
+        "life": 28, "adult": 52, "child": 45, "gdp": 1000, "literacy": 3, "height": 165, "unfree": 5, "war": 1
+      },
+      "eras": [
+        {
+          "from": -221,
+          "govText": { "en": "The First Emperor of Qin united China in 221 BC with harsh laws, one script, one currency and forced labour on roads and walls.", "es": "El Primer Emperador de Qin unificó China en el 221 a. C. con leyes duras, una sola escritura, una sola moneda y trabajo forzado en caminos y murallas." },
+          "gdp": 900, "unfree": 10, "war": 3, "pop": 25000000
+        },
+        {
+          "from": -206,
+          "govText": { "en": "Han emperors ruled through officials chosen for Confucian learning; Emperor Wu pushed back the Xiongnu and opened the Silk Road.", "es": "Los emperadores Han gobernaban con funcionarios elegidos por su saber confuciano; el emperador Wu hizo retroceder a los xiongnu y abrió la Ruta de la Seda." },
+          "pop": 40000000
+        },
+        {
+          "from": -100,
+          "govText": { "en": "Han emperors ruled through officials chosen for Confucian learning; Emperor Wu pushed back the Xiongnu and opened the Silk Road.", "es": "Los emperadores Han gobernaban con funcionarios elegidos por su saber confuciano; el emperador Wu hizo retroceder a los xiongnu y abrió la Ruta de la Seda." },
+          "pop": 55000000
+        },
+        {
+          "from": 25,
+          "govText": { "en": "Eastern Han emperors ruled from Luoyang, but great landowning families grew stronger and many peasants became their tenants.", "es": "Los emperadores Han del Este gobernaban desde Luoyang, pero las grandes familias terratenientes se hicieron más fuertes y muchos campesinos pasaron a ser sus arrendatarios." },
+          "pop": 50000000
+        },
+        {
+          "from": 184,
+          "govText": { "en": "The Yellow Turban revolt of 184 began decades of civil war; warlords like Cao Cao fought over a ruined empire, which split into Three Kingdoms in 220.", "es": "La rebelión de los Turbantes Amarillos en 184 abrió décadas de guerra civil; caudillos como Cao Cao lucharon por un imperio en ruinas, que se dividió en Tres Reinos en 220." },
+          "life": 22, "gdp": 850, "war": 3
+        },
+        {
+          "from": 280,
+          "govText": { "en": "The Jin dynasty reunited China in 280, but its princes fought civil wars, and northern peoples took the north from 304.", "es": "La dinastía Jin reunificó China en 280, pero sus príncipes se enfrentaron en guerras civiles y los pueblos del norte tomaron el norte desde 304." },
+          "life": 25, "gdp": 900, "war": 2, "pop": 20000000
+        },
+        {
+          "from": 317,
+          "govText": { "en": "Eastern Jin and then the southern dynasties ruled from Jiankang, today's Nanjing, dominated by great aristocratic clans.", "es": "Los Jin del Este y luego las dinastías del sur gobernaban desde Jiankang, hoy Nankín, dominados por grandes clanes aristocráticos." },
+          "food": "rice",
+          "foodText": { "en": "Rice, fish, vegetables and tea in the south, where refugees from the north learned to farm wet fields.", "es": "Arroz, pescado, verduras y té en el sur, donde los refugiados del norte aprendieron a cultivar campos inundados." },
+          "beliefs": { "en": "Buddhism spread fast, with monasteries and cave temples; Daoism became an organised religion; Confucian rites went on.", "es": "El budismo se difundió rápido, con monasterios y templos en cuevas; el taoísmo se volvió una religión organizada; los ritos confucianos continuaron." },
+          "life": 27, "gdp": 900, "war": 2, "pop": 20000000
+        },
+        {
+          "from": 589,
+          "govText": { "en": "The Sui reunited China in 589, dug the Grand Canal linking north and south and began exams for officials; wars in Korea brought them down.", "es": "Los Sui reunificaron China en 589, abrieron el Gran Canal entre el norte y el sur e iniciaron exámenes para funcionarios; las guerras en Corea los derribaron." },
+          "food": "wheat",
+          "foodText": { "en": "Wheat noodles, flatbreads and millet in the north, rice in the south; tea became the drink of all; mutton and dairy came from Central Asia.", "es": "Fideos de trigo, panes planos y mijo en el norte, arroz en el sur; el té se volvió la bebida de todos; el cordero y los lácteos llegaron de Asia Central." },
+          "beliefs": { "en": "Buddhism at its height, with great monasteries; Daoism favoured by emperors; foreign traders brought Christianity and Islam.", "es": "El budismo en su apogeo, con grandes monasterios; el taoísmo, favorito de los emperadores; mercaderes extranjeros trajeron el cristianismo y el islam." },
+          "gdp": 1000, "war": 2, "pop": 46000000
+        },
+        {
+          "from": 618,
+          "govText": { "en": "Tang emperors, and the empress Wu Zetian, ruled a cosmopolitan empire from Chang'an, the world's largest city, with nobles and exam graduates.", "es": "Los emperadores Tang, y la emperatriz Wu Zetian, gobernaban un imperio cosmopolita desde Chang'an, la mayor ciudad del mundo, con nobles y graduados de exámenes." },
+          "food": "wheat",
+          "foodText": { "en": "Wheat noodles, flatbreads and millet in the north, rice in the south; tea became the drink of all; mutton and dairy came from Central Asia.", "es": "Fideos de trigo, panes planos y mijo en el norte, arroz en el sur; el té se volvió la bebida de todos; el cordero y los lácteos llegaron de Asia Central." },
+          "beliefs": { "en": "Buddhism at its height, with great monasteries; Daoism favoured by emperors; foreign traders brought Christianity and Islam.", "es": "El budismo en su apogeo, con grandes monasterios; el taoísmo, favorito de los emperadores; mercaderes extranjeros trajeron el cristianismo y el islam." },
+          "women": { "en": "Elite women rode horses and played polo, and Wu Zetian ruled as emperor; most women married young and wove cloth and farmed.", "es": "Las mujeres de la élite montaban a caballo y jugaban al polo, y Wu Zetian reinó como emperador; la mayoría se casaba joven, tejía y trabajaba la tierra." },
+          "daily": { "en": "Under the equal-field system peasants got land from the state in return for tax, labour and military service; Silk Road caravans filled Chang'an's markets.", "es": "Con el sistema de campos iguales los campesinos recibían tierra del Estado a cambio de impuestos, trabajo y servicio militar; las caravanas de la Ruta de la Seda llenaban los mercados de Chang'an." },
+          "gdp": 1100, "literacy": 4, "war": 1, "pop": 50000000
+        },
+        {
+          "from": 755,
+          "govText": { "en": "After An Lushan's revolt (755–763), military governors ruled many provinces; the Tang lasted until 907, but weak.", "es": "Tras la rebelión de An Lushan (755–763), gobernadores militares mandaban en muchas provincias; los Tang duraron hasta 907, pero débiles." },
+          "food": "wheat",
+          "foodText": { "en": "Wheat noodles, flatbreads and millet in the north, rice in the south; tea became the drink of all; mutton and dairy came from Central Asia.", "es": "Fideos de trigo, panes planos y mijo en el norte, arroz en el sur; el té se volvió la bebida de todos; el cordero y los lácteos llegaron de Asia Central." },
+          "beliefs": { "en": "Buddhism at its height, with great monasteries; Daoism favoured by emperors; foreign traders brought Christianity and Islam.", "es": "El budismo en su apogeo, con grandes monasterios; el taoísmo, favorito de los emperadores; mercaderes extranjeros trajeron el cristianismo y el islam." },
+          "women": { "en": "Elite women rode horses and played polo, and Wu Zetian ruled as emperor; most women married young and wove cloth and farmed.", "es": "Las mujeres de la élite montaban a caballo y jugaban al polo, y Wu Zetian reinó como emperador; la mayoría se casaba joven, tejía y trabajaba la tierra." },
+          "daily": { "en": "Under the equal-field system peasants got land from the state in return for tax, labour and military service; Silk Road caravans filled Chang'an's markets.", "es": "Con el sistema de campos iguales los campesinos recibían tierra del Estado a cambio de impuestos, trabajo y servicio militar; las caravanas de la Ruta de la Seda llenaban los mercados de Chang'an." },
+          "gdp": 1000, "literacy": 4, "war": 3, "pop": 50000000
+        },
+        {
+          "from": 763,
+          "govText": { "en": "After An Lushan's revolt (755–763), military governors ruled many provinces; the Tang lasted until 907, but weak.", "es": "Tras la rebelión de An Lushan (755–763), gobernadores militares mandaban en muchas provincias; los Tang duraron hasta 907, pero débiles." },
+          "food": "wheat",
+          "foodText": { "en": "Wheat noodles, flatbreads and millet in the north, rice in the south; tea became the drink of all; mutton and dairy came from Central Asia.", "es": "Fideos de trigo, panes planos y mijo en el norte, arroz en el sur; el té se volvió la bebida de todos; el cordero y los lácteos llegaron de Asia Central." },
+          "beliefs": { "en": "Buddhism at its height, with great monasteries; Daoism favoured by emperors; foreign traders brought Christianity and Islam.", "es": "El budismo en su apogeo, con grandes monasterios; el taoísmo, favorito de los emperadores; mercaderes extranjeros trajeron el cristianismo y el islam." },
+          "women": { "en": "Elite women rode horses and played polo, and Wu Zetian ruled as emperor; most women married young and wove cloth and farmed.", "es": "Las mujeres de la élite montaban a caballo y jugaban al polo, y Wu Zetian reinó como emperador; la mayoría se casaba joven, tejía y trabajaba la tierra." },
+          "daily": { "en": "Under the equal-field system peasants got land from the state in return for tax, labour and military service; Silk Road caravans filled Chang'an's markets.", "es": "Con el sistema de campos iguales los campesinos recibían tierra del Estado a cambio de impuestos, trabajo y servicio militar; las caravanas de la Ruta de la Seda llenaban los mercados de Chang'an." },
+          "gdp": 1000, "literacy": 4, "war": 2, "pop": 50000000
+        },
+        {
+          "from": 960,
+          "govText": { "en": "Song emperors ruled through scholar-officials chosen by written exams; the army was huge but lost the north to the Jurchen in 1127.", "es": "Los emperadores Song gobernaban con letrados elegidos por exámenes escritos; el ejército era enorme, pero perdió el norte ante los yurchen en 1127." },
+          "food": "rice",
+          "foodText": { "en": "Rice, now the main grain, with quick Champa rice giving two harvests; tea, noodles, pork, fish and many vegetables; cities had restaurants.", "es": "Arroz, ya el grano principal, con el arroz rápido de Champa que daba dos cosechas; té, fideos, cerdo, pescado y muchas verduras; las ciudades tenían restaurantes." },
+          "beliefs": { "en": "Neo-Confucianism, Chan and Pure Land Buddhism, Daoism and local gods; ancestors honoured at altars in every home.", "es": "Neoconfucianismo, budismo chan y de la Tierra Pura, taoísmo y dioses locales; los antepasados se honraban en altares en cada casa." },
+          "women": { "en": "Foot-binding spread among elite girls; women could own their dowry land, but widows were urged not to remarry; most women wove and farmed.", "es": "El vendado de pies se difundió entre las niñas de la élite; las mujeres podían poseer las tierras de su dote, pero se pedía a las viudas no volver a casarse; casi todas tejían y cultivaban." },
+          "daily": { "en": "Farmers sold rice, silk and tea in market towns; paper money, printing and canals made life busier, and Kaifeng and Hangzhou held a million people each.", "es": "Los campesinos vendían arroz, seda y té en pueblos con mercado; el papel moneda, la imprenta y los canales animaban la vida, y Kaifeng y Hangzhou tenían un millón de habitantes cada una." },
+          "life": 30, "gdp": 1200, "literacy": 8, "unfree": 3, "war": 1, "pop": 60000000
+        },
+        {
+          "from": 1080,
+          "govText": { "en": "Song emperors ruled through scholar-officials chosen by written exams; the army was huge but lost the north to the Jurchen in 1127.", "es": "Los emperadores Song gobernaban con letrados elegidos por exámenes escritos; el ejército era enorme, pero perdió el norte ante los yurchen en 1127." },
+          "food": "rice",
+          "foodText": { "en": "Rice, now the main grain, with quick Champa rice giving two harvests; tea, noodles, pork, fish and many vegetables; cities had restaurants.", "es": "Arroz, ya el grano principal, con el arroz rápido de Champa que daba dos cosechas; té, fideos, cerdo, pescado y muchas verduras; las ciudades tenían restaurantes." },
+          "beliefs": { "en": "Neo-Confucianism, Chan and Pure Land Buddhism, Daoism and local gods; ancestors honoured at altars in every home.", "es": "Neoconfucianismo, budismo chan y de la Tierra Pura, taoísmo y dioses locales; los antepasados se honraban en altares en cada casa." },
+          "women": { "en": "Foot-binding spread among elite girls; women could own their dowry land, but widows were urged not to remarry; most women wove and farmed.", "es": "El vendado de pies se difundió entre las niñas de la élite; las mujeres podían poseer las tierras de su dote, pero se pedía a las viudas no volver a casarse; casi todas tejían y cultivaban." },
+          "daily": { "en": "Farmers sold rice, silk and tea in market towns; paper money, printing and canals made life busier, and Kaifeng and Hangzhou held a million people each.", "es": "Los campesinos vendían arroz, seda y té en pueblos con mercado; el papel moneda, la imprenta y los canales animaban la vida, y Kaifeng y Hangzhou tenían un millón de habitantes cada una." },
+          "life": 30, "gdp": 1200, "literacy": 8, "unfree": 3, "war": 1, "pop": 100000000
+        },
+        {
+          "from": 1127,
+          "govText": { "en": "After the Jurchen took the north in 1127, the Southern Song ruled from Hangzhou, rich from trade by sea, until the Mongols conquered it.", "es": "Tras perder el norte ante los yurchen en 1127, los Song del Sur gobernaron desde Hangzhou, ricos por el comercio marítimo, hasta la conquista mongola." },
+          "food": "rice",
+          "foodText": { "en": "Rice, now the main grain, with quick Champa rice giving two harvests; tea, noodles, pork, fish and many vegetables; cities had restaurants.", "es": "Arroz, ya el grano principal, con el arroz rápido de Champa que daba dos cosechas; té, fideos, cerdo, pescado y muchas verduras; las ciudades tenían restaurantes." },
+          "beliefs": { "en": "Neo-Confucianism, Chan and Pure Land Buddhism, Daoism and local gods; ancestors honoured at altars in every home.", "es": "Neoconfucianismo, budismo chan y de la Tierra Pura, taoísmo y dioses locales; los antepasados se honraban en altares en cada casa." },
+          "women": { "en": "Foot-binding spread among elite girls; women could own their dowry land, but widows were urged not to remarry; most women wove and farmed.", "es": "El vendado de pies se difundió entre las niñas de la élite; las mujeres podían poseer las tierras de su dote, pero se pedía a las viudas no volver a casarse; casi todas tejían y cultivaban." },
+          "daily": { "en": "Farmers sold rice, silk and tea in market towns; paper money, printing and canals made life busier, and Kaifeng and Hangzhou held a million people each.", "es": "Los campesinos vendían arroz, seda y té en pueblos con mercado; el papel moneda, la imprenta y los canales animaban la vida, y Kaifeng y Hangzhou tenían un millón de habitantes cada una." },
+          "life": 30, "gdp": 1180, "literacy": 8, "unfree": 3, "war": 2, "pop": 70000000
+        },
+        {
+          "from": 1271,
+          "govText": { "en": "Mongol emperors, Kublai Khan and his heirs, ruled China and Mongolia; Mongols and Central Asians held the top posts and southern Chinese the lowest.", "es": "Emperadores mongoles, Kublai Kan y sus herederos, gobernaban China y Mongolia; mongoles y centroasiáticos ocupaban los altos cargos y los chinos del sur los más bajos." },
+          "food": "rice",
+          "foodText": { "en": "Rice, now the main grain, with quick Champa rice giving two harvests; tea, noodles, pork, fish and many vegetables; cities had restaurants.", "es": "Arroz, ya el grano principal, con el arroz rápido de Champa que daba dos cosechas; té, fideos, cerdo, pescado y muchas verduras; las ciudades tenían restaurantes." },
+          "beliefs": { "en": "Tibetan Buddhism favoured by the Mongols, with Chan Buddhism, Daoism, Confucianism, Islam and Christianity side by side.", "es": "El budismo tibetano favorecido por los mongoles, junto al budismo chan, el taoísmo, el confucianismo, el islam y el cristianismo." },
+          "women": { "en": "Foot-binding spread among elite girls; women could own their dowry land, but widows were urged not to remarry; most women wove and farmed.", "es": "El vendado de pies se difundió entre las niñas de la élite; las mujeres podían poseer las tierras de su dote, pero se pedía a las viudas no volver a casarse; casi todas tejían y cultivaban." },
+          "daily": { "en": "Peasants farmed rice and paid taxes to Mongol and Chinese lords; paper money, the Grand Canal and sea trade linked the empire, and Marco Polo marvelled at Hangzhou.", "es": "Los campesinos cultivaban arroz y pagaban impuestos a señores mongoles y chinos; el papel moneda, el Gran Canal y el comercio marítimo unían el imperio, y Marco Polo se maravilló con Hangzhou." },
+          "life": 28, "gdp": 1100, "literacy": 8, "unfree": 5, "war": 3, "pop": 75000000
+        },
+        {
+          "from": 1290,
+          "govText": { "en": "Mongol emperors, Kublai Khan and his heirs, ruled China and Mongolia; Mongols and Central Asians held the top posts and southern Chinese the lowest.", "es": "Emperadores mongoles, Kublai Kan y sus herederos, gobernaban China y Mongolia; mongoles y centroasiáticos ocupaban los altos cargos y los chinos del sur los más bajos." },
+          "food": "rice",
+          "foodText": { "en": "Rice, now the main grain, with quick Champa rice giving two harvests; tea, noodles, pork, fish and many vegetables; cities had restaurants.", "es": "Arroz, ya el grano principal, con el arroz rápido de Champa que daba dos cosechas; té, fideos, cerdo, pescado y muchas verduras; las ciudades tenían restaurantes." },
+          "beliefs": { "en": "Tibetan Buddhism favoured by the Mongols, with Chan Buddhism, Daoism, Confucianism, Islam and Christianity side by side.", "es": "El budismo tibetano favorecido por los mongoles, junto al budismo chan, el taoísmo, el confucianismo, el islam y el cristianismo." },
+          "women": { "en": "Foot-binding spread among elite girls; women could own their dowry land, but widows were urged not to remarry; most women wove and farmed.", "es": "El vendado de pies se difundió entre las niñas de la élite; las mujeres podían poseer las tierras de su dote, pero se pedía a las viudas no volver a casarse; casi todas tejían y cultivaban." },
+          "daily": { "en": "Peasants farmed rice and paid taxes to Mongol and Chinese lords; paper money, the Grand Canal and sea trade linked the empire, and Marco Polo marvelled at Hangzhou.", "es": "Los campesinos cultivaban arroz y pagaban impuestos a señores mongoles y chinos; el papel moneda, el Gran Canal y el comercio marítimo unían el imperio, y Marco Polo se maravilló con Hangzhou." },
+          "life": 28, "gdp": 1100, "literacy": 8, "unfree": 5, "war": 2, "pop": 75000000
+        },
+        {
+          "from": 1368,
+          "govText": { "en": "Ming emperors ruled with eunuchs and exam-chosen officials; they rebuilt the Great Wall, and Zheng He's fleets sailed as far as Africa.", "es": "Los emperadores Ming gobernaban con eunucos y funcionarios elegidos por examen; reconstruyeron la Gran Muralla, y las flotas de Zheng He llegaron hasta África." },
+          "food": "rice",
+          "foodText": { "en": "Rice, the main grain since the Song, with fast-ripening rice giving two harvests; tea, noodles, pork, fish and many vegetables.", "es": "Arroz, el grano principal desde los Song, con variedades rápidas que daban dos cosechas; té, fideos, cerdo, pescado y muchas verduras." },
+          "beliefs": { "en": "Neo-Confucian family duty and ancestor rites, Buddhist and Daoist temples and many local gods.", "es": "El deber familiar neoconfuciano y el culto a los antepasados, templos budistas y taoístas y muchos dioses locales." },
+          "women": { "en": "Foot-binding spread among elite girls; women could own their dowry land, but widows were urged not to remarry; most women wove and farmed.", "es": "El vendado de pies se difundió entre las niñas de la élite; las mujeres podían poseer las tierras de su dote, pero se pedía a las viudas no volver a casarse; casi todas tejían y cultivaban." },
+          "daily": { "en": "Peasant families farmed rice, wheat and cotton, registered in groups of households that collected taxes and kept order; canals carried rice north to Beijing.", "es": "Las familias campesinas cultivaban arroz, trigo y algodón, inscritas en grupos de hogares que cobraban impuestos y mantenían el orden; los canales llevaban arroz al norte, a Pekín." },
+          "life": 30, "gdp": 1400, "literacy": 10, "unfree": 3, "war": 1, "pop": 80000000
+        },
+        {
+          "from": 1480,
+          "govText": { "en": "Late Ming emperors often left government to eunuchs and quarrelling officials, while silver from Japan and the Americas made trade boom.", "es": "Los últimos emperadores Ming solían dejar el gobierno a eunucos y funcionarios enfrentados, mientras la plata de Japón y América hacía florecer el comercio." },
+          "food": "rice",
+          "foodText": { "en": "Rice, the main grain since the Song, with fast-ripening rice giving two harvests; tea, noodles, pork, fish and many vegetables.", "es": "Arroz, el grano principal desde los Song, con variedades rápidas que daban dos cosechas; té, fideos, cerdo, pescado y muchas verduras." },
+          "beliefs": { "en": "Neo-Confucian family duty and ancestor rites, Buddhist and Daoist temples and many local gods.", "es": "El deber familiar neoconfuciano y el culto a los antepasados, templos budistas y taoístas y muchos dioses locales." },
+          "women": { "en": "Foot-binding spread to many commoner girls; chaste widows were honoured with stone arches; women spun and wove cotton and silk for the market.", "es": "El vendado de pies llegó a muchas niñas comunes; a las viudas castas se les alzaban arcos de piedra; las mujeres hilaban y tejían algodón y seda para el mercado." },
+          "daily": { "en": "Peasants grew rice, cotton and silk and from 1581 paid their taxes in silver; maize and sweet potatoes from the Americas reached the hills.", "es": "Los campesinos cultivaban arroz, algodón y seda y desde 1581 pagaban sus impuestos en plata; el maíz y el camote de América llegaron a las colinas." },
+          "life": 30, "gdp": 1200, "literacy": 12, "unfree": 3, "war": 1, "pop": 130000000
+        },
+        {
+          "from": 1644,
+          "govText": { "en": "The Manchu Qing took Beijing in 1644; every Chinese man had to shave his forehead and wear a queue, and Ming loyalists fought on in the south.", "es": "Los manchúes Qing tomaron Pekín en 1644; todo hombre chino tuvo que afeitarse la frente y llevar coleta, y los leales a los Ming siguieron luchando en el sur." },
+          "food": "rice",
+          "foodText": { "en": "Rice, the main grain since the Song, with fast-ripening rice giving two harvests; tea, noodles, pork, fish and many vegetables.", "es": "Arroz, el grano principal desde los Song, con variedades rápidas que daban dos cosechas; té, fideos, cerdo, pescado y muchas verduras." },
+          "beliefs": { "en": "Neo-Confucian family duty and ancestor rites, Buddhist and Daoist temples and many local gods.", "es": "El deber familiar neoconfuciano y el culto a los antepasados, templos budistas y taoístas y muchos dioses locales." },
+          "women": { "en": "Foot-binding spread to many commoner girls; chaste widows were honoured with stone arches; women spun and wove cotton and silk for the market.", "es": "El vendado de pies llegó a muchas niñas comunes; a las viudas castas se les alzaban arcos de piedra; las mujeres hilaban y tejían algodón y seda para el mercado." },
+          "daily": { "en": "Peasants grew rice, cotton and silk and from 1581 paid their taxes in silver; maize and sweet potatoes from the Americas reached the hills.", "es": "Los campesinos cultivaban arroz, algodón y seda y desde 1581 pagaban sus impuestos en plata; el maíz y el camote de América llegaron a las colinas." },
+          "life": 26, "gdp": 1300, "literacy": 12, "unfree": 3, "war": 3, "pop": 120000000
+        },
+        {
+          "from": 1683,
+          "govText": { "en": "Qing emperors Kangxi, Yongzheng and Qianlong ruled a vast empire with Manchu banner armies and Chinese officials, in a long peace.", "es": "Los emperadores Qing Kangxi, Yongzheng y Qianlong gobernaban un vasto imperio con ejércitos manchúes de estandartes y funcionarios chinos, en una larga paz." },
+          "food": "rice",
+          "foodText": { "en": "Rice, the main grain since the Song, with fast-ripening rice giving two harvests; tea, noodles, pork, fish and many vegetables.", "es": "Arroz, el grano principal desde los Song, con variedades rápidas que daban dos cosechas; té, fideos, cerdo, pescado y muchas verduras." },
+          "beliefs": { "en": "Ancestor rites, Confucian family duty, Buddhist and Daoist temples, local gods; Tibetan Buddhism for Mongols, Islam in the west.", "es": "Ritos a los antepasados, deber confuciano, templos budistas y taoístas, dioses locales; budismo tibetano entre mongoles, islam en el oeste." },
+          "women": { "en": "Foot-binding spread to many commoner girls; chaste widows were honoured with stone arches; women spun and wove cotton and silk for the market.", "es": "El vendado de pies llegó a muchas niñas comunes; a las viudas castas se les alzaban arcos de piedra; las mujeres hilaban y tejían algodón y seda para el mercado." },
+          "daily": { "en": "Peasants grew rice, wheat, cotton and silk, and now maize and sweet potatoes on cleared hills; taxes were light, and the people doubled in a century.", "es": "Los campesinos cultivaban arroz, trigo, algodón y seda, y ahora maíz y camote en colinas desmontadas; los impuestos eran bajos, y la población se duplicó en un siglo." },
+          "life": 32, "child": 40, "gdp": 1500, "literacy": 15, "height": 164, "unfree": 3, "war": 1, "pop": 150000000
+        },
+        {
+          "from": 1720,
+          "govText": { "en": "Qing emperors Kangxi, Yongzheng and Qianlong ruled a vast empire with Manchu banner armies and Chinese officials, in a long peace.", "es": "Los emperadores Qing Kangxi, Yongzheng y Qianlong gobernaban un vasto imperio con ejércitos manchúes de estandartes y funcionarios chinos, en una larga paz." },
+          "food": "rice",
+          "foodText": { "en": "Rice, the main grain since the Song, with fast-ripening rice giving two harvests; tea, noodles, pork, fish and many vegetables.", "es": "Arroz, el grano principal desde los Song, con variedades rápidas que daban dos cosechas; té, fideos, cerdo, pescado y muchas verduras." },
+          "beliefs": { "en": "Ancestor rites, Confucian family duty, Buddhist and Daoist temples, local gods; Tibetan Buddhism for Mongols, Islam in the west.", "es": "Ritos a los antepasados, deber confuciano, templos budistas y taoístas, dioses locales; budismo tibetano entre mongoles, islam en el oeste." },
+          "women": { "en": "Foot-binding spread to many commoner girls; chaste widows were honoured with stone arches; women spun and wove cotton and silk for the market.", "es": "El vendado de pies llegó a muchas niñas comunes; a las viudas castas se les alzaban arcos de piedra; las mujeres hilaban y tejían algodón y seda para el mercado." },
+          "daily": { "en": "Peasants grew rice, wheat, cotton and silk, and now maize and sweet potatoes on cleared hills; taxes were light, and the people doubled in a century.", "es": "Los campesinos cultivaban arroz, trigo, algodón y seda, y ahora maíz y camote en colinas desmontadas; los impuestos eran bajos, y la población se duplicó en un siglo." },
+          "life": 32, "child": 40, "gdp": 1250, "literacy": 15, "height": 164, "unfree": 3, "war": 1, "pop": 200000000
+        },
+        {
+          "from": 1750,
+          "govText": { "en": "Qing emperors Kangxi, Yongzheng and Qianlong ruled a vast empire with Manchu banner armies and Chinese officials, in a long peace.", "es": "Los emperadores Qing Kangxi, Yongzheng y Qianlong gobernaban un vasto imperio con ejércitos manchúes de estandartes y funcionarios chinos, en una larga paz." },
+          "food": "rice",
+          "foodText": { "en": "Rice, the main grain since the Song, with fast-ripening rice giving two harvests; tea, noodles, pork, fish and many vegetables.", "es": "Arroz, el grano principal desde los Song, con variedades rápidas que daban dos cosechas; té, fideos, cerdo, pescado y muchas verduras." },
+          "beliefs": { "en": "Ancestor rites, Confucian family duty, Buddhist and Daoist temples, local gods; Tibetan Buddhism for Mongols, Islam in the west.", "es": "Ritos a los antepasados, deber confuciano, templos budistas y taoístas, dioses locales; budismo tibetano entre mongoles, islam en el oeste." },
+          "women": { "en": "Foot-binding spread to many commoner girls; chaste widows were honoured with stone arches; women spun and wove cotton and silk for the market.", "es": "El vendado de pies llegó a muchas niñas comunes; a las viudas castas se les alzaban arcos de piedra; las mujeres hilaban y tejían algodón y seda para el mercado." },
+          "daily": { "en": "Peasants grew rice, wheat, cotton and silk, and now maize and sweet potatoes on cleared hills; taxes were light, and the people doubled in a century.", "es": "Los campesinos cultivaban arroz, trigo, algodón y seda, y ahora maíz y camote en colinas desmontadas; los impuestos eran bajos, y la población se duplicó en un siglo." },
+          "life": 32, "child": 40, "gdp": 1050, "literacy": 15, "height": 164, "unfree": 3, "war": 1, "pop": 250000000
+        },
+        {
+          "from": 1780,
+          "govText": { "en": "Qing emperors Kangxi, Yongzheng and Qianlong ruled a vast empire with Manchu banner armies and Chinese officials, in a long peace.", "es": "Los emperadores Qing Kangxi, Yongzheng y Qianlong gobernaban un vasto imperio con ejércitos manchúes de estandartes y funcionarios chinos, en una larga paz." },
+          "food": "rice",
+          "foodText": { "en": "Rice, the main grain since the Song, with fast-ripening rice giving two harvests; tea, noodles, pork, fish and many vegetables.", "es": "Arroz, el grano principal desde los Song, con variedades rápidas que daban dos cosechas; té, fideos, cerdo, pescado y muchas verduras." },
+          "beliefs": { "en": "Ancestor rites, Confucian family duty, Buddhist and Daoist temples, local gods; Tibetan Buddhism for Mongols, Islam in the west.", "es": "Ritos a los antepasados, deber confuciano, templos budistas y taoístas, dioses locales; budismo tibetano entre mongoles, islam en el oeste." },
+          "women": { "en": "Foot-binding spread to many commoner girls; chaste widows were honoured with stone arches; women spun and wove cotton and silk for the market.", "es": "El vendado de pies llegó a muchas niñas comunes; a las viudas castas se les alzaban arcos de piedra; las mujeres hilaban y tejían algodón y seda para el mercado." },
+          "daily": { "en": "Peasants farmed ever smaller plots as the people passed 300 million; floods, opium and corruption grew, and many moved to Manchuria or overseas.", "es": "Los campesinos cultivaban parcelas cada vez más pequeñas al pasar el país de 300 millones; crecían las inundaciones, el opio y la corrupción, y muchos emigraban a Manchuria o a ultramar." },
+          "life": 32, "child": 40, "gdp": 980, "literacy": 15, "height": 164, "unfree": 3, "war": 1, "pop": 300000000
+        },
+        {
+          "from": 1839,
+          "govText": { "en": "The Opium Wars (1839–1860) forced China open to Western trade, and the Taiping rebellion (1850–1864) killed some 20 million people.", "es": "Las guerras del Opio (1839–1860) obligaron a China a abrirse al comercio occidental, y la rebelión Taiping (1850–1864) mató a unos 20 millones de personas." },
+          "food": "rice",
+          "foodText": { "en": "Rice, the main grain since the Song, with fast-ripening rice giving two harvests; tea, noodles, pork, fish and many vegetables.", "es": "Arroz, el grano principal desde los Song, con variedades rápidas que daban dos cosechas; té, fideos, cerdo, pescado y muchas verduras." },
+          "beliefs": { "en": "Ancestor rites, Confucian family duty, Buddhist and Daoist temples, local gods; Tibetan Buddhism for Mongols, Islam in the west.", "es": "Ritos a los antepasados, deber confuciano, templos budistas y taoístas, dioses locales; budismo tibetano entre mongoles, islam en el oeste." },
+          "women": { "en": "Foot-binding spread to many commoner girls; chaste widows were honoured with stone arches; women spun and wove cotton and silk for the market.", "es": "El vendado de pies llegó a muchas niñas comunes; a las viudas castas se les alzaban arcos de piedra; las mujeres hilaban y tejían algodón y seda para el mercado." },
+          "daily": { "en": "Peasants farmed ever smaller plots as the people passed 300 million; floods, opium and corruption grew, and many moved to Manchuria or overseas.", "es": "Los campesinos cultivaban parcelas cada vez más pequeñas al pasar el país de 300 millones; crecían las inundaciones, el opio y la corrupción, y muchos emigraban a Manchuria o a ultramar." },
+          "life": 32, "child": 40, "gdp": 980, "literacy": 15, "height": 164, "unfree": 3, "war": 3, "pop": 400000000
+        },
+        {
+          "from": 1865,
+          "govText": { "en": "The Empress Dowager Cixi held power; officials built arsenals and railways, but China lost wars to France and Japan, and foreign armies took Beijing in 1900.", "es": "La emperatriz viuda Cixi tenía el poder; se construyeron arsenales y ferrocarriles, pero China perdió guerras con Francia y Japón, y tropas extranjeras tomaron Pekín en 1900." },
+          "food": "rice",
+          "foodText": { "en": "Rice, the main grain since the Song, with fast-ripening rice giving two harvests; tea, noodles, pork, fish and many vegetables.", "es": "Arroz, el grano principal desde los Song, con variedades rápidas que daban dos cosechas; té, fideos, cerdo, pescado y muchas verduras." },
+          "beliefs": { "en": "Ancestor rites, Confucian family duty, Buddhist and Daoist temples, local gods; Tibetan Buddhism for Mongols, Islam in the west.", "es": "Ritos a los antepasados, deber confuciano, templos budistas y taoístas, dioses locales; budismo tibetano entre mongoles, islam en el oeste." },
+          "women": { "en": "Foot-binding spread to many commoner girls; chaste widows were honoured with stone arches; women spun and wove cotton and silk for the market.", "es": "El vendado de pies llegó a muchas niñas comunes; a las viudas castas se les alzaban arcos de piedra; las mujeres hilaban y tejían algodón y seda para el mercado." },
+          "daily": { "en": "Peasants farmed ever smaller plots as the people passed 300 million; floods, opium and corruption grew, and many moved to Manchuria or overseas.", "es": "Los campesinos cultivaban parcelas cada vez más pequeñas al pasar el país de 300 millones; crecían las inundaciones, el opio y la corrupción, y muchos emigraban a Manchuria o a ultramar." },
+          "life": 32, "child": 40, "gdp": 980, "literacy": 15, "height": 164, "unfree": 3, "war": 2, "pop": 380000000
+        },
+        {
+          "from": 1912,
+          "gov": "republic",
+          "govText": { "en": "The Qing fell in 1911; China became a republic under President Yuan Shikai, who soon ruled as a dictator, and warlords took the provinces.", "es": "Los Qing cayeron en 1911; China se volvió república con el presidente Yuan Shikai, que pronto gobernó como dictador, y los caudillos se adueñaron de las provincias." },
+          "food": "rice",
+          "foodText": { "en": "Rice, the main grain since the Song, with fast-ripening rice giving two harvests; tea, noodles, pork, fish and many vegetables.", "es": "Arroz, el grano principal desde los Song, con variedades rápidas que daban dos cosechas; té, fideos, cerdo, pescado y muchas verduras." },
+          "beliefs": { "en": "Ancestor rites, Confucian family duty, Buddhist and Daoist temples, local gods; Tibetan Buddhism for Mongols, Islam in the west.", "es": "Ritos a los antepasados, deber confuciano, templos budistas y taoístas, dioses locales; budismo tibetano entre mongoles, islam en el oeste." },
+          "women": { "en": "Foot-binding was banned; girls began to go to school in the towns, and a few women demanded the vote.", "es": "Se prohibió el vendado de pies; las niñas empezaron a ir a la escuela en las ciudades, y algunas mujeres pidieron el voto." },
+          "daily": { "en": "Peasants farmed ever smaller plots as the people passed 300 million; floods, opium and corruption grew, and many moved to Manchuria or overseas.", "es": "Los campesinos cultivaban parcelas cada vez más pequeñas al pasar el país de 300 millones; crecían las inundaciones, el opio y la corrupción, y muchos emigraban a Manchuria o a ultramar." },
+          "life": 32, "child": 40, "gdp": 980, "literacy": 15, "height": 164, "unfree": 3, "war": 2, "pop": 430000000
+        }
+      ],
+      "sources": [
+        "Broadberry, Guan and Li, \"China, Europe, and the Great Divergence: A Study in Historical National Accounting, 980–1850\", Journal of Economic History (2018)",
+        "Lee and Wang, One Quarter of Humanity: Malthusian Mythology and Chinese Realities, 1700–2000 (1999)",
+        "von Glahn, The Economic History of China: From Antiquity to the Nineteenth Century (2016)",
+        "Ebrey, The Inner Quarters: Marriage and the Lives of Chinese Women in the Sung Period (1993)",
+        "Maddison Project Database 2023 (China, 1000–1850)"
+      ]
+    },
+    {
+      "id": "northern-dynasties",
+      "name": { "en": "The northern dynasties of China", "es": "Las dinastías del norte de China" },
+      "names": ["Southern Xiongnu", "Han Zhao", "Sixteen Kingdoms", "Northern Liang", "Toba Wei"],
+      "from": 50, "to": 581,
+      "base": {
+        "gov": "kingdom",
+        "govText": { "en": "Kings from the Xiongnu, Xianbei, Di and Qiang peoples ruled north China with Chinese officials; states rose and fell in constant wars.", "es": "Reyes de los pueblos xiongnu, xianbei, di y qiang gobernaban el norte de China con funcionarios chinos; los estados nacían y caían en guerras constantes." },
+        "food": "millet",
+        "foodText": { "en": "Millet and wheat, with mutton, yoghurt and cheese brought by the herders to Chinese tables.", "es": "Mijo y trigo, con el cordero, el yogur y el queso que los pastores llevaron a la mesa china." },
+        "family": "sino-tibetan",
+        "langs": [{ "en": "Chinese", "es": "chino" }, { "en": "Xianbei", "es": "xianbei" }, { "en": "Xiongnu", "es": "xiongnu" }],
+        "beliefs": { "en": "Buddhism spread with royal support, and the Northern Wei carved the great cave temples of Yungang and Longmen.", "es": "El budismo se difundió con apoyo real, y los Wei del Norte tallaron los grandes templos en cuevas de Yungang y Longmen." },
+        "women": { "en": "Northern women were known as bolder than southern ones: they ran households, went to court for their husbands and rode horses.", "es": "Las mujeres del norte tenían fama de más audaces que las del sur: llevaban la casa, iban a los tribunales por sus maridos y montaban a caballo." },
+        "daily": { "en": "Chinese peasants farmed under nomad rulers or sheltered in the forts of their clans; war, forced moves and famine were common, and many fled south.", "es": "Los campesinos chinos cultivaban bajo gobernantes nómadas o se refugiaban en los fuertes de sus clanes; la guerra, los traslados forzados y el hambre eran comunes, y muchos huyeron al sur." },
+        "life": 26, "adult": 50, "child": 45, "gdp": 850, "literacy": 2, "height": 166, "unfree": 10, "war": 3, "pop": 15000000
+      },
+      "eras": [
+        {
+          "from": 50,
+          "gov": "nomads",
+          "govText": { "en": "The Southern Xiongnu, allies of the Han, herded inside the Great Wall under their own chanyu, paid by the Han to guard the frontier.", "es": "Los xiongnu del sur, aliados de los Han, pastoreaban dentro de la Gran Muralla bajo su propio chanyu, pagados por los Han para guardar la frontera." },
+          "food": "herding",
+          "foodText": { "en": "Mutton, mare's milk, yoghurt and cheese, with millet bought or grown along the frontier.", "es": "Cordero, leche de yegua, yogur y queso, con mijo comprado o cultivado en la frontera." },
+          "family": "other",
+          "langs": [{ "en": "Xiongnu", "es": "xiongnu" }, { "en": "Chinese", "es": "chino" }],
+          "beliefs": { "en": "Tengri, the sky god, ancestors and the spirits of mountains, with sacrifices led by the chanyu.", "es": "Tengri, el dios del cielo, los antepasados y los espíritus de las montañas, con sacrificios dirigidos por el chanyu." },
+          "war": 1, "pop": 300000
+        },
+        { "from": 304 },
+        {
+          "from": 439,
+          "gov": "empire",
+          "govText": { "en": "The Northern Wei emperors of the Toba Xianbei united the north in 439; Emperor Xiaowen moved to Luoyang and made the elite adopt Chinese dress and names.", "es": "Los emperadores Wei del Norte, de los xianbei toba, unieron el norte en 439; el emperador Xiaowen se trasladó a Luoyang e hizo adoptar a la élite ropa y nombres chinos." },
+          "daily": { "en": "From 485 the equal-field system gave peasant families land for life in return for taxes; Buddhist monasteries owned much land.", "es": "Desde 485 el sistema de campos iguales daba tierras de por vida a las familias campesinas a cambio de impuestos; los monasterios budistas tenían muchas tierras." },
+          "gdp": 900, "war": 2, "pop": 30000000
+        }
+      ],
+      "sources": [
+        "Lewis, China Between Empires: The Northern and Southern Dynasties (2009)",
+        "Barfield, The Perilous Frontier: Nomadic Empires and China (1989)",
+        "Holcombe, In the Shadow of the Han: Literati Thought and Society at the Beginning of the Southern Dynasties (1994)"
+      ]
+    },
+    {
+      "id": "liao-jin",
+      "name": { "en": "The Khitan Liao and the Jurchen Jin", "es": "Los liao jitanes y los jin yurchen" },
+      "names": ["Liao"],
+      "from": 907, "to": 1234,
+      "base": {
+        "gov": "empire",
+        "govText": { "en": "Khitan emperors ruled with two governments: a northern one for the herding tribes by their customs, and a southern one for Chinese farmers by Chinese law.", "es": "Los emperadores jitanes gobernaban con dos gobiernos: uno del norte para las tribus de pastores según sus costumbres, y uno del sur para los campesinos chinos según la ley china." },
+        "food": "millet",
+        "foodText": { "en": "Millet, wheat and soybeans for Chinese and Bohai farmers; mutton, milk and game for the Khitan herders, who hunted with eagles.", "es": "Mijo, trigo y soya para los campesinos chinos y bohai; cordero, leche y caza para los pastores jitanes, que cazaban con águilas." },
+        "family": "sino-tibetan",
+        "langs": [{ "en": "Chinese", "es": "chino" }, { "en": "Khitan", "es": "jitano" }, { "en": "Jurchen", "es": "yurchen" }],
+        "beliefs": { "en": "Buddhism, strongly backed by the court; shamans and sacrifices to the sun, the ancestors and sacred mountains.", "es": "El budismo, muy apoyado por la corte; chamanes y sacrificios al sol, a los antepasados y a las montañas sagradas." },
+        "women": { "en": "Khitan women rode, hunted and even fought, and empresses of the Xiao clan often ruled as regents; Chinese women lived by Chinese custom.", "es": "Las jitanas montaban, cazaban e incluso combatían, y emperatrices del clan Xiao gobernaron a menudo como regentes; las chinas vivían según la costumbre china." },
+        "daily": { "en": "Khitans moved between seasonal camps with the emperor's court; Chinese and Bohai farmers worked fields around walled towns; Song China paid silk and silver for peace.", "es": "Los jitanes se movían entre campamentos de temporada con la corte; campesinos chinos y bohai trabajaban los campos de pueblos amurallados; la China Song pagaba seda y plata por la paz." },
+        "life": 28, "adult": 52, "child": 45, "gdp": 900, "literacy": 3, "height": 166, "unfree": 10, "war": 1, "pop": 4000000
+      },
+      "eras": [
+        { "from": 907, "war": 2 },
+        { "from": 1005, "war": 1 },
+        {
+          "from": 1125,
+          "govText": { "en": "The Jurchen of Manchuria overthrew the Liao in 1125 and took north China from the Song; Jin emperors ruled from Beijing in Chinese style.", "es": "Los yurchen de Manchuria derrocaron a los Liao en 1125 y quitaron el norte de China a los Song; los emperadores Jin gobernaban desde Pekín al estilo chino." },
+          "war": 2, "pop": 8000000
+        },
+        {
+          "from": 1211,
+          "govText": { "en": "The Jurchen Jin emperors ruled the north from Beijing until the Mongols, invading from 1211, destroyed them in 1234.", "es": "Los emperadores Jin de los yurchen gobernaron el norte desde Pekín hasta que los mongoles, que invadieron desde 1211, los destruyeron en 1234." },
+          "war": 3, "pop": 8000000
+        }
+      ],
+      "sources": [
+        "Twitchett and Franke (eds.), The Cambridge History of China, vol. 6: Alien Regimes and Border States, 907–1368 (1994)",
+        "Wittfogel and Feng, History of Chinese Society: Liao, 907–1125 (1949)",
+        "Tao, The Jurchen in Twelfth-Century China (1976)"
+      ]
+    },
+    {
+      "id": "western-xia",
+      "name": { "en": "The Tangut kingdom of Western Xia", "es": "El reino tangut de Xia Occidental" },
+      "names": ["Xixia"],
+      "from": 982, "to": 1227,
+      "base": {
+        "gov": "empire",
+        "govText": { "en": "Tangut emperors ruled from Xingqing, today's Yinchuan, with a Chinese-style court and their own laws, playing the Song, Liao and Jin against each other.", "es": "Emperadores tangut gobernaban desde Xingqing, hoy Yinchuan, con una corte al estilo chino y leyes propias, enfrentando entre sí a los Song, Liao y Jin." },
+        "food": "wheat",
+        "foodText": { "en": "Wheat, barley and millet from irrigated oases along the Yellow River; mutton, milk and camel products from the herders of the steppe.", "es": "Trigo, cebada y mijo de los oasis irrigados del río Amarillo; cordero, leche y productos de camello de los pastores de la estepa." },
+        "family": "sino-tibetan",
+        "langs": [{ "en": "Tangut", "es": "tangut" }, { "en": "Chinese", "es": "chino" }, { "en": "Tibetan", "es": "tibetano" }, { "en": "Uyghur", "es": "uigur" }],
+        "beliefs": { "en": "Buddhism was the state faith, its scriptures printed in the complex Tangut script; spirits and shamans remained.", "es": "El budismo era la fe del Estado, con escrituras impresas en la compleja escritura tangut; seguían los espíritus y los chamanes." },
+        "women": { "en": "Tangut women could own herds and property, and empresses dowager often ruled for young emperors.", "es": "Las mujeres tangut podían poseer rebaños y bienes, y las emperatrices viudas gobernaban a menudo por emperadores niños." },
+        "daily": { "en": "Herders kept sheep, horses and camels on the dry steppe, farmers worked irrigated fields, and Silk Road caravans paid tolls to the state.", "es": "Los pastores criaban ovejas, caballos y camellos en la estepa seca, los campesinos trabajaban campos de riego, y las caravanas de la Ruta de la Seda pagaban peajes al Estado." },
+        "life": 28, "adult": 52, "child": 45, "gdp": 850, "literacy": 3, "height": 165, "unfree": 10, "war": 2, "pop": 3000000
+      },
+      "eras": [
+        {
+          "from": 982,
+          "gov": "chiefdom",
+          "govText": { "en": "Tangut chiefs of the Li clan ruled the Ordos and the Gansu corridor, sometimes as vassals of the Song or Liao, sometimes at war with them.", "es": "Jefes tangut del clan Li gobernaban el Ordos y el corredor de Gansu, a veces como vasallos de los Song o los Liao, a veces en guerra con ellos." },
+          "literacy": 1
+        },
+        { "from": 1038 },
+        { "from": 1205, "war": 3 }
+      ],
+      "sources": [
+        "Dunnell, The Great State of White and High: Buddhism and State Formation in Eleventh-Century Xia (1996)",
+        "Twitchett and Franke (eds.), The Cambridge History of China, vol. 6: Alien Regimes and Border States, 907–1368 (1994)"
+      ]
+    },
+    {
+      "id": "nanzhao-dali",
+      "name": { "en": "Nanzhao and Dali", "es": "Nanzhao y Dali" },
+      "names": ["Nan-Zhao", "Nan Chao"],
+      "from": 700, "to": 1253,
+      "base": {
+        "gov": "kingdom",
+        "govText": { "en": "Kings of the Meng family ruled from near Lake Erhai over Bai, Yi and other peoples, at times allied with Tibet, at times with the Tang.", "es": "Reyes de la familia Meng gobernaban desde cerca del lago Erhai a los bai, yi y otros pueblos, a veces aliados del Tíbet, a veces de los Tang." },
+        "food": "rice",
+        "foodText": { "en": "Rice and buckwheat, barley in the hills; pork, fish from the lakes and tea; salt from local wells was a source of wealth.", "es": "Arroz y alforfón, cebada en los cerros; cerdo, pescado de los lagos y té; la sal de los pozos locales era una fuente de riqueza." },
+        "family": "sino-tibetan",
+        "langs": [{ "en": "Bai", "es": "bai" }, { "en": "Yi", "es": "yi" }, { "en": "Chinese", "es": "chino" }],
+        "beliefs": { "en": "Buddhism, strong at court, where many kings ended their lives as monks, mixed with local gods and ancestors.", "es": "El budismo, fuerte en la corte, donde muchos reyes acabaron su vida como monjes, mezclado con dioses locales y antepasados." },
+        "women": { "en": "Women farmed, wove and traded in the markets; customs differed among the many peoples, and few records tell of their rights.", "es": "Las mujeres cultivaban, tejían y comerciaban en los mercados; las costumbres variaban entre los muchos pueblos, y pocos escritos hablan de sus derechos." },
+        "daily": { "en": "Farmers terraced the valleys around the lakes for rice; horses, salt and tea went by mountain trails to Tibet, Burma and China.", "es": "Los campesinos hacían terrazas de arroz en los valles alrededor de los lagos; caballos, sal y té iban por sendas de montaña al Tíbet, Birmania y China." },
+        "life": 28, "adult": 52, "child": 45, "gdp": 800, "literacy": 2, "height": 162, "unfree": 10, "war": 2, "pop": 2000000
+      },
+      "eras": [
+        {
+          "from": 700,
+          "gov": "chiefdom",
+          "govText": { "en": "Six chiefdoms (zhao) of Bai and Yi peoples around Lake Erhai, between Tang China and Tibet; the southernmost, Nanzhao, united them in 738.", "es": "Seis jefaturas (zhao) de los bai y los yi alrededor del lago Erhai, entre la China Tang y el Tíbet; la más al sur, Nanzhao, las unió en 738." }
+        },
+        { "from": 738 },
+        {
+          "from": 937,
+          "govText": { "en": "From 937 the Duan kings of Dali ruled more peacefully, trading horses to Song China, until the Mongols conquered them in 1253.", "es": "Desde 937 los reyes Duan de Dali gobernaron con más paz, vendiendo caballos a la China Song, hasta la conquista mongola de 1253." },
+          "war": 1
+        }
+      ],
+      "sources": [
+        "Backus, The Nan-chao Kingdom and T'ang China's Southwestern Frontier (1981)",
+        "Yang, Between Winds and Clouds: The Making of Yunnan, Second Century BCE to Twentieth Century CE (2008)"
+      ]
+    },
+    {
+      "id": "hainan",
+      "name": { "en": "Hainan" },
+      "names": ["Hainan"],
+      "from": -110, "to": 1400,
+      "base": {
+        "gov": "chiefdom",
+        "govText": { "en": "Li villages under their own headmen held the mountains; Chinese officials and soldiers held a few towns on the north coast.", "es": "Aldeas li con sus propios jefes dominaban las montañas; funcionarios y soldados chinos tenían unos pocos pueblos en la costa norte." },
+        "food": "rice",
+        "foodText": { "en": "Hill rice from burned forest plots, taro and yams, game, fish and coconuts; Chinese settlers grew wet rice on the coast.", "es": "Arroz de secano en parcelas de bosque quemado, taro y ñames, caza, pescado y cocos; los colonos chinos cultivaban arroz inundado en la costa." },
+        "family": "kra-dai",
+        "langs": [{ "en": "Hlai", "es": "hlai" }, { "en": "Chinese", "es": "chino" }],
+        "beliefs": { "en": "Spirits of ancestors, forests and rice, served by village ritual experts; Chinese settlers brought Buddhism and their gods.", "es": "Espíritus de antepasados, bosques y arroz, servidos por expertos rituales de la aldea; los colonos chinos trajeron el budismo y sus dioses." },
+        "women": { "en": "Li women wove fine cotton cloth and were tattooed on the face at marriage; they worked in the fields alongside men.", "es": "Las mujeres li tejían finas telas de algodón y se tatuaban la cara al casarse; trabajaban en el campo junto a los hombres." },
+        "daily": { "en": "Li families lived in boat-shaped thatched houses, burning forest for hill rice and hunting; on the coast Chinese exiles, traders and pearl divers mixed with the Li.", "es": "Las familias li vivían en casas de paja con forma de barco, quemaban bosque para el arroz y cazaban; en la costa, desterrados chinos, comerciantes y buceadores de perlas se mezclaban con los li." },
+        "life": 28, "adult": 50, "child": 45, "gdp": 700, "literacy": 1, "height": 158, "unfree": 5, "war": 1, "pop": 200000
+      },
+      "eras": [
+        {
+          "from": -110,
+          "govText": { "en": "Han China set up two commanderies on the island in 110 BC, but Li revolts drove the Chinese out in 46 BC; the villages ruled themselves.", "es": "La China Han fundó dos comandancias en la isla en el 110 a. C., pero las revueltas li expulsaron a los chinos en el 46 a. C.; las aldeas se gobernaban solas." }
+        },
+        {
+          "from": 600,
+          "govText": { "en": "Sui and Tang prefectures held the coasts, where officials were sent into exile; Li villages ruled the mountains and often revolted.", "es": "Prefecturas Sui y Tang dominaban las costas, adonde se desterraba a funcionarios; las aldeas li dominaban las montañas y se rebelaban a menudo." },
+          "literacy": 2
+        }
+      ],
+      "sources": [
+        "Schafer, Shore of Pearls: Hainan Island in Early Times (1970)"
+      ]
+    },
+    {
+      "id": "hong-kong",
+      "name": { "en": "Hong Kong" },
+      "names": ["Hong Kong"],
+      "from": 1650, "to": 2026,
+      "base": {
+        "gov": "colony",
+        "govText": { "en": "A British colony from 1841: a governor sent from London ruled with appointed councils, and Chinese residents had no vote.", "es": "Colonia británica desde 1841: un gobernador enviado desde Londres mandaba con consejos nombrados, y los chinos no votaban." },
+        "food": "rice",
+        "foodText": { "en": "Rice, salted fish, vegetables and pork; fishing families lived on what they caught and sold.", "es": "Arroz, pescado salado, verduras y cerdo; las familias de pescadores vivían de lo que pescaban y vendían." },
+        "family": "sino-tibetan",
+        "langs": [{ "en": "Cantonese", "es": "cantonés" }, { "en": "Hakka", "es": "hakka" }, { "en": "English", "es": "inglés" }],
+        "beliefs": { "en": "Ancestor halls of the big clans, Tin Hau the goddess of the sea, Buddhist and Daoist temples; some Christians.", "es": "Salones de antepasados de los grandes clanes, Tin Hau, la diosa del mar, templos budistas y taoístas; algunos cristianos." },
+        "women": { "en": "Many poor girls were sold as servants (mui tsai) until the 1920s; others worked in homes, workshops and on the boats.", "es": "Muchas niñas pobres se vendían como sirvientas (mui tsai) hasta los años veinte; otras trabajaban en casas, talleres y barcos." },
+        "daily": { "en": "A free port: Chinese merchants, coolies and British traders crowded the streets of Victoria; migrants from Guangdong came for work and lived in packed tenements.", "es": "Un puerto libre: comerciantes chinos, culíes y mercaderes británicos llenaban las calles de Victoria; los inmigrantes de Cantón llegaban a trabajar y vivían en casas atestadas." },
+        "war": 0
+      },
+      "eras": [
+        {
+          "from": 1650,
+          "gov": "empire",
+          "govText": { "en": "Part of the Qing empire's Xin'an county; in the 1660s the coast was emptied by order to starve Ming loyalists, then resettled.", "es": "Parte del distrito de Xin'an del imperio Qing; en la década de 1660 la costa fue vaciada por orden para matar de hambre a los leales Ming, y luego repoblada." },
+          "langs": [{ "en": "Cantonese", "es": "cantonés" }, { "en": "Hakka", "es": "hakka" }],
+          "beliefs": { "en": "Ancestor halls of the big clans, Tin Hau the goddess of the sea, Buddhist and Daoist temples.", "es": "Salones de antepasados de los grandes clanes, Tin Hau, la diosa del mar, y templos budistas y taoístas." },
+          "women": { "en": "Women married into their husband's clan and could not inherit land; they worked in the fields, the salt pans and on fishing boats.", "es": "Las mujeres se casaban en el clan del marido y no podían heredar tierras; trabajaban en el campo, las salinas y los barcos de pesca." },
+          "daily": { "en": "Clan villages farmed rice in the valleys, Tanka fishing families lived on their boats, and pirates raided the coast.", "es": "Las aldeas de los clanes cultivaban arroz en los valles, las familias de pescadores tanka vivían en sus barcos y los piratas asaltaban la costa." },
+          "life": 30, "adult": 52, "child": 45, "gdp": 1000, "literacy": 10, "height": 163, "unfree": 3, "war": 2
+        },
+        {
+          "from": 1683,
+          "gov": "empire",
+          "govText": { "en": "Part of the Qing empire's Xin'an county; in the 1660s the coast was emptied by order to starve Ming loyalists, then resettled.", "es": "Parte del distrito de Xin'an del imperio Qing; en la década de 1660 la costa fue vaciada por orden para matar de hambre a los leales Ming, y luego repoblada." },
+          "langs": [{ "en": "Cantonese", "es": "cantonés" }, { "en": "Hakka", "es": "hakka" }],
+          "beliefs": { "en": "Ancestor halls of the big clans, Tin Hau the goddess of the sea, Buddhist and Daoist temples.", "es": "Salones de antepasados de los grandes clanes, Tin Hau, la diosa del mar, y templos budistas y taoístas." },
+          "women": { "en": "Women married into their husband's clan and could not inherit land; they worked in the fields, the salt pans and on fishing boats.", "es": "Las mujeres se casaban en el clan del marido y no podían heredar tierras; trabajaban en el campo, las salinas y los barcos de pesca." },
+          "daily": { "en": "Clan villages farmed rice in the valleys, Tanka fishing families lived on their boats, and pirates raided the coast.", "es": "Las aldeas de los clanes cultivaban arroz en los valles, las familias de pescadores tanka vivían en sus barcos y los piratas asaltaban la costa." },
+          "life": 30, "adult": 52, "child": 45, "gdp": 1000, "literacy": 10, "height": 163, "unfree": 3, "war": 1
+        },
+        { "from": 1841 },
+        {
+          "from": 1941,
+          "govText": { "en": "Japan occupied Hong Kong from 1941 to 1945; food ran short, and many people fled or were driven to the mainland.", "es": "Japón ocupó Hong Kong de 1941 a 1945; faltó la comida, y mucha gente huyó o fue expulsada al continente." },
+          "war": 3
+        },
+        {
+          "from": 1946,
+          "food": "mixed",
+          "foodText": { "en": "Rice, noodles, dim sum, roast meats, seafood and vegetables; Western bread, milk tea and fast food too.", "es": "Arroz, fideos, dim sum, carnes asadas, mariscos y verduras; también pan, té con leche y comida rápida occidentales." },
+          "women": { "en": "Women went to school and into the factories, then offices; many hired live-in domestic workers from the Philippines and Indonesia.", "es": "Las mujeres fueron a la escuela y a las fábricas, y luego a las oficinas; muchas contrataron empleadas domésticas de Filipinas e Indonesia." },
+          "daily": { "en": "Refugees from China's civil war and communist rule built factories making cloth, toys and electronics; by the 1990s Hong Kong was a rich centre of finance.", "es": "Refugiados de la guerra civil y del comunismo en China levantaron fábricas de tela, juguetes y electrónica; hacia los noventa Hong Kong era un rico centro financiero." },
+          "war": 0
+        },
+        {
+          "from": 1997,
+          "gov": "republic",
+          "govText": { "en": "A special region of China since 1997, under 'one country, two systems', with some elected councillors; Beijing chose the leader.", "es": "Región especial de China desde 1997, con \"un país, dos sistemas\" y algunos consejeros electos; Pekín elegía al jefe del gobierno." },
+          "food": "mixed",
+          "foodText": { "en": "Rice, noodles, dim sum, roast meats, seafood and vegetables; Western bread, milk tea and fast food too.", "es": "Arroz, fideos, dim sum, carnes asadas, mariscos y verduras; también pan, té con leche y comida rápida occidentales." },
+          "women": { "en": "Women went to school and into the factories, then offices; many hired live-in domestic workers from the Philippines and Indonesia.", "es": "Las mujeres fueron a la escuela y a las fábricas, y luego a las oficinas; muchas contrataron empleadas domésticas de Filipinas e Indonesia." },
+          "daily": { "en": "Refugees from China's civil war and communist rule built factories making cloth, toys and electronics; by the 1990s Hong Kong was a rich centre of finance.", "es": "Refugiados de la guerra civil y del comunismo en China levantaron fábricas de tela, juguetes y electrónica; hacia los noventa Hong Kong era un rico centro financiero." },
+          "war": 0
+        },
+        {
+          "from": 2020,
+          "gov": "dictatorship",
+          "govText": { "en": "After the 2019 protests a security law from Beijing (2020) ended most political freedom; only 'patriots' may now stand for office.", "es": "Tras las protestas de 2019, una ley de seguridad de Pekín (2020) acabó con casi toda la libertad política; ahora solo los \"patriotas\" pueden presentarse a elecciones." },
+          "food": "mixed",
+          "foodText": { "en": "Rice, noodles, dim sum, roast meats, seafood and vegetables; Western bread, milk tea and fast food too.", "es": "Arroz, fideos, dim sum, carnes asadas, mariscos y verduras; también pan, té con leche y comida rápida occidentales." },
+          "women": { "en": "Women went to school and into the factories, then offices; many hired live-in domestic workers from the Philippines and Indonesia.", "es": "Las mujeres fueron a la escuela y a las fábricas, y luego a las oficinas; muchas contrataron empleadas domésticas de Filipinas e Indonesia." },
+          "daily": { "en": "Refugees from China's civil war and communist rule built factories making cloth, toys and electronics; by the 1990s Hong Kong was a rich centre of finance.", "es": "Refugiados de la guerra civil y del comunismo en China levantaron fábricas de tela, juguetes y electrónica; hacia los noventa Hong Kong era un rico centro financiero." },
+          "war": 0
+        }
+      ],
+      "sources": [
+        "Carroll, A Concise History of Hong Kong (2007)",
+        "Tsang, A Modern History of Hong Kong (2004)",
+        "Faure, The Structure of Chinese Rural Society: Lineage and Village in the Eastern New Territories, Hong Kong (1986)"
+      ]
+    },
+    {
+      "id": "taiwan",
+      "name": { "en": "Taiwan", "es": "Taiwán" },
+      "names": ["Dapenkeng culture", "Dakapeng culture", "Taiwanese Tribes", "Taiwan", "Middag Kingdom"],
+      "from": -5000, "to": 2026,
+      "base": {
+        "gov": "chiefdom",
+        "govText": { "en": "Independent villages of Austronesian peoples, each led by chiefs or councils of elders; head-hunting raids proved a man a warrior.", "es": "Aldeas independientes de pueblos austronesios, guiadas por jefes o consejos de ancianos; las incursiones de caza de cabezas probaban que un hombre era guerrero." },
+        "food": "millet",
+        "foodText": { "en": "Millet and taro, dry rice, deer and boar hunted on the plains, fish and shellfish; millet wine for festivals.", "es": "Mijo y taro, arroz de secano, ciervos y jabalíes cazados en las llanuras, peces y mariscos; vino de mijo para las fiestas." },
+        "family": "austronesian",
+        "langs": [{ "en": "Siraya", "es": "siraya" }, { "en": "Atayal", "es": "atayal" }, { "en": "Paiwan", "es": "paiwan" }, { "en": "Amis", "es": "amis" }, { "en": "Babuza", "es": "babuza" }],
+        "beliefs": { "en": "Ancestral spirits and gods of nature; bird omens and shamans, often women, guided hunting, farming and war.", "es": "Espíritus ancestrales y dioses de la naturaleza; los augurios de aves y los chamanes, a menudo mujeres, guiaban la caza, la siembra y la guerra." },
+        "women": { "en": "Among many peoples, like the Siraya and Amis, houses and descent passed through women, and women did most of the farming.", "es": "En muchos pueblos, como los siraya y los amis, las casas y el linaje pasaban por las mujeres, que hacían casi todo el trabajo agrícola." },
+        "daily": { "en": "Villagers farmed small fields and hunted deer on the grasslands; young men lived in men's houses and trained for war, while elders kept the village rites.", "es": "Los aldeanos cultivaban pequeños campos y cazaban ciervos en los pastizales; los jóvenes vivían en casas de hombres y se entrenaban para la guerra, y los ancianos guardaban los ritos." },
+        "life": 30, "adult": 52, "child": 40, "gdp": 650, "literacy": 0, "height": 162, "unfree": 0, "war": 2
+      },
+      "eras": [
+        {
+          "from": -5000,
+          "gov": "band",
+          "govText": { "en": "Small coastal villages of the first farmers, likely ancestors of the Austronesian peoples who later sailed across the Pacific.", "es": "Pequeñas aldeas costeras de los primeros agricultores, probables antepasados de los pueblos austronesios que luego navegaron por el Pacífico." },
+          "food": "fish",
+          "foodText": { "en": "Fish and shellfish, wild plants and game, with rice and millet in small plots.", "es": "Peces y mariscos, plantas silvestres y caza, con arroz y mijo en pequeñas parcelas." },
+          "langs": [{ "en": "Proto-Austronesian", "es": "protoaustronesio" }],
+          "gdp": 600, "war": 1, "pop": 20000
+        },
+        {
+          "from": -2500,
+          "gov": "chiefdom",
+          "govText": { "en": "Villages of rice and millet farmers under elders; from Taiwan, some sailed south to the Philippines around 2000 BC.", "es": "Aldeas de cultivadores de arroz y mijo con sus ancianos; desde Taiwán, algunos navegaron al sur, a Filipinas, hacia el 2000 a. C." },
+          "food": "millet",
+          "langs": [{ "en": "Proto-Austronesian", "es": "protoaustronesio" }],
+          "gdp": 600, "war": 1
+        },
+        { "from": 1000, "pop": 150000 },
+        {
+          "from": 1624,
+          "govText": { "en": "Most villages stayed independent; the Dutch ruled the south-west from 1624, and the Middag chiefdom united villages in the centre-west.", "es": "La mayoría de las aldeas seguía independiente; los holandeses gobernaban el suroeste desde 1624, y la jefatura de Middag unió aldeas del centro-oeste." }
+        },
+        {
+          "from": 1683,
+          "gov": "empire",
+          "govText": { "en": "The Qing ruled the western plains from 1683, where Chinese settlers took land for rice and sugar; the mountain peoples stayed free.", "es": "Los Qing gobernaban las llanuras del oeste desde 1683, donde colonos chinos tomaron tierras para arroz y azúcar; los pueblos de montaña siguieron libres." },
+          "langs": [{ "en": "Siraya", "es": "siraya" }, { "en": "Atayal", "es": "atayal" }, { "en": "Paiwan", "es": "paiwan" }, { "en": "Amis", "es": "amis" }, { "en": "Hokkien", "es": "hokkien" }],
+          "literacy": 3, "war": 2
+        },
+        {
+          "from": 1760,
+          "gov": "empire",
+          "govText": { "en": "The Qing ruled the western plains as part of Fujian; rebellions and feuds between settlers from different districts were frequent.", "es": "Los Qing gobernaban las llanuras del oeste como parte de Fujian; eran frecuentes las rebeliones y las peleas entre colonos de distintos distritos." },
+          "food": "rice",
+          "foodText": { "en": "Rice, sweet potatoes, pork, fish and vegetables for the Chinese settlers; sugar and rice were shipped to the mainland.", "es": "Arroz, camote, cerdo, pescado y verduras para los colonos chinos; el azúcar y el arroz se enviaban al continente." },
+          "family": "sino-tibetan",
+          "langs": [{ "en": "Hokkien", "es": "hokkien" }, { "en": "Hakka", "es": "hakka" }, { "en": "Atayal", "es": "atayal" }, { "en": "Paiwan", "es": "paiwan" }, { "en": "Amis", "es": "amis" }],
+          "beliefs": { "en": "Chinese settlers honoured ancestors and Mazu, goddess of the sea; mountain peoples kept their spirits.", "es": "Los colonos chinos honraban a los antepasados y a Mazu, diosa del mar; los pueblos de montaña conservaban sus espíritus." },
+          "women": { "en": "Chinese women married into their husband's family, many with bound feet; adopted 'little daughters-in-law' were raised to marry a son.", "es": "Las chinas se casaban en la familia del marido, muchas con los pies vendados; se adoptaban \"pequeñas nueras\" para casarlas con un hijo." },
+          "daily": { "en": "Chinese settlers, now the majority, farmed rice and sugar in the west and often fought among themselves; the mountains stayed with the indigenous villages.", "es": "Los colonos chinos, ya mayoría, cultivaban arroz y azúcar en el oeste y peleaban a menudo entre sí; las montañas seguían en manos de las aldeas indígenas." },
+          "life": 30, "gdp": 900, "literacy": 8, "height": 162, "war": 2
+        },
+        {
+          "from": 1895,
+          "gov": "colony",
+          "govText": { "en": "A Japanese colony from 1895: governors-general built railways, schools and sugar mills and crushed revolts; the Taiwanese had no vote.", "es": "Colonia japonesa desde 1895: los gobernadores generales construyeron ferrocarriles, escuelas e ingenios y aplastaron revueltas; los taiwaneses no votaban." },
+          "food": "rice",
+          "foodText": { "en": "Rice, sweet potatoes, pork, fish and vegetables for the Chinese settlers; sugar and rice were shipped to the mainland.", "es": "Arroz, camote, cerdo, pescado y verduras para los colonos chinos; el azúcar y el arroz se enviaban al continente." },
+          "family": "sino-tibetan",
+          "langs": [{ "en": "Hokkien", "es": "hokkien" }, { "en": "Japanese", "es": "japonés" }, { "en": "Hakka", "es": "hakka" }, { "en": "Atayal", "es": "atayal" }, { "en": "Amis", "es": "amis" }],
+          "beliefs": { "en": "Chinese settlers honoured ancestors and Mazu, goddess of the sea; mountain peoples kept their spirits.", "es": "Los colonos chinos honraban a los antepasados y a Mazu, diosa del mar; los pueblos de montaña conservaban sus espíritus." },
+          "women": { "en": "Chinese women married into their husband's family, many with bound feet; adopted 'little daughters-in-law' were raised to marry a son.", "es": "Las chinas se casaban en la familia del marido, muchas con los pies vendados; se adoptaban \"pequeñas nueras\" para casarlas con un hijo." },
+          "daily": { "en": "Chinese settlers, now the majority, farmed rice and sugar in the west and often fought among themselves; the mountains stayed with the indigenous villages.", "es": "Los colonos chinos, ya mayoría, cultivaban arroz y azúcar en el oeste y peleaban a menudo entre sí; las montañas seguían en manos de las aldeas indígenas." },
+          "life": 30, "gdp": 900, "literacy": 8, "height": 162, "war": 1
+        },
+        {
+          "from": 1945,
+          "gov": "dictatorship",
+          "govText": { "en": "China's Nationalists took over in 1945, killed thousands after the 1947 uprising and ruled by martial law under Chiang Kai-shek from 1949.", "es": "Los nacionalistas chinos tomaron el poder en 1945, mataron a miles tras el levantamiento de 1947 y gobernaron con ley marcial bajo Chiang Kai-shek desde 1949." },
+          "food": "rice",
+          "foodText": { "en": "Rice, sweet potatoes, pork, fish and vegetables for the Chinese settlers; sugar and rice were shipped to the mainland.", "es": "Arroz, camote, cerdo, pescado y verduras para los colonos chinos; el azúcar y el arroz se enviaban al continente." },
+          "family": "sino-tibetan",
+          "langs": [{ "en": "Mandarin", "es": "mandarín" }, { "en": "Hokkien", "es": "hokkien" }, { "en": "Hakka", "es": "hakka" }, { "en": "Amis", "es": "amis" }],
+          "beliefs": { "en": "Chinese settlers honoured ancestors and Mazu, goddess of the sea; mountain peoples kept their spirits.", "es": "Los colonos chinos honraban a los antepasados y a Mazu, diosa del mar; los pueblos de montaña conservaban sus espíritus." },
+          "women": { "en": "Chinese women married into their husband's family, many with bound feet; adopted 'little daughters-in-law' were raised to marry a son.", "es": "Las chinas se casaban en la familia del marido, muchas con los pies vendados; se adoptaban \"pequeñas nueras\" para casarlas con un hijo." },
+          "daily": { "en": "Farmers got land through reform in the 1950s; soon factories making cloth, plastics and electronics for export drew millions to the cities.", "es": "Los campesinos recibieron tierra con la reforma de los años cincuenta; pronto las fábricas de tela, plásticos y electrónica para exportar atrajeron a millones a las ciudades." },
+          "life": 30, "gdp": 900, "literacy": 8, "height": 162, "war": 1
+        },
+        {
+          "from": 1990,
+          "gov": "democracy",
+          "govText": { "en": "A democracy since the 1990s, with free elections and power changing hands; China claims the island and threatens to take it.", "es": "Una democracia desde los años noventa, con elecciones libres y alternancia en el poder; China reclama la isla y amenaza con tomarla." },
+          "food": "mixed",
+          "foodText": { "en": "Rice, noodles, pork, seafood and vegetables, night-market snacks, bubble tea and plenty of imported food.", "es": "Arroz, fideos, cerdo, mariscos y verduras, bocadillos de mercados nocturnos, té de burbujas y mucha comida importada." },
+          "family": "sino-tibetan",
+          "langs": [{ "en": "Mandarin", "es": "mandarín" }, { "en": "Hokkien", "es": "hokkien" }, { "en": "Hakka", "es": "hakka" }, { "en": "Amis", "es": "amis" }],
+          "beliefs": { "en": "Folk religion of Mazu and other gods, Buddhism and Daoism, ancestor rites; a few Christians.", "es": "Religión popular de Mazu y otros dioses, budismo y taoísmo, ritos a los antepasados; algunos cristianos." },
+          "women": { "en": "Women vote, study and work as men do; in 2016 Taiwan elected its first woman president.", "es": "Las mujeres votan, estudian y trabajan igual que los hombres; en 2016 Taiwán eligió a su primera presidenta." },
+          "daily": { "en": "Most people live in crowded cities and work in services or in factories making computer chips; many work long hours and have few children.", "es": "Casi todos viven en ciudades atestadas y trabajan en servicios o en fábricas de chips; muchos trabajan muchas horas y tienen pocos hijos." },
+          "life": 30, "gdp": 900, "literacy": 8, "height": 162, "war": 0
+        }
+      ],
+      "sources": [
+        "Andrade, How Taiwan Became Chinese: Dutch, Spanish, and Han Colonization in the Seventeenth Century (2008)",
+        "Shepherd, Statecraft and Political Economy on the Taiwan Frontier, 1600–1800 (1993)",
+        "Rubinstein (ed.), Taiwan: A New History (1999)",
+        "Bellwood, First Islanders: Prehistory and Human Migration in Island Southeast Asia (2017)"
+      ]
+    },
+    {
+      "id": "dutch-formosa",
+      "name": { "en": "Dutch Formosa and its successors", "es": "La Formosa holandesa y sus sucesores" },
+      "names": ["Dutch Formosa"],
+      "from": 1624, "to": 1700,
+      "base": {
+        "gov": "colony",
+        "govText": { "en": "The Dutch East India Company ruled the south-west from Fort Zeelandia, taxing deer hides and Chinese settlers and sending missionaries to the villages.", "es": "La Compañía Holandesa de las Indias Orientales gobernaba el suroeste desde el fuerte Zeelandia, cobraba impuestos a pieles de ciervo y colonos chinos y enviaba misioneros a las aldeas." },
+        "food": "rice",
+        "foodText": { "en": "Rice and sugar cane grown by Chinese settlers; millet and deer meat in the villages; deer hides went to Japan.", "es": "Arroz y caña de azúcar de los colonos chinos; mijo y carne de ciervo en las aldeas; las pieles de ciervo iban a Japón." },
+        "family": "austronesian",
+        "langs": [{ "en": "Siraya", "es": "siraya" }, { "en": "Hokkien", "es": "hokkien" }, { "en": "Dutch", "es": "neerlandés" }],
+        "beliefs": { "en": "Austronesian spirits and priestesses; Dutch missionaries converted thousands of Siraya; Chinese settlers honoured Mazu.", "es": "Espíritus y sacerdotisas austronesios; misioneros holandeses convirtieron a miles de siraya; los colonos chinos honraban a sus antepasados y a Mazu." },
+        "women": { "en": "Siraya women farmed and led rites as priestesses until the missionaries banished them; Chinese settlers came mostly without wives.", "es": "Las siraya cultivaban y dirigían ritos como sacerdotisas, hasta que los misioneros las desterraron; los colonos chinos llegaban casi siempre sin esposa." },
+        "daily": { "en": "Chinese settlers brought by the company grew rice and sugar near today's Tainan, while the villages hunted deer for hides; the revolt of 1652 was crushed.", "es": "Los colonos chinos traídos por la compañía cultivaban arroz y azúcar cerca de la actual Tainan, y las aldeas cazaban ciervos por sus pieles; la revuelta de 1652 fue aplastada." },
+        "life": 30, "adult": 52, "child": 40, "gdp": 800, "literacy": 2, "height": 162, "unfree": 5, "war": 2, "pop": 100000
+      },
+      "eras": [
+        { "from": 1624 },
+        {
+          "from": 1662,
+          "gov": "kingdom",
+          "govText": { "en": "Koxinga drove out the Dutch in 1662; his family ruled the Kingdom of Tungning as a base loyal to the Ming, settling soldiers as farmers.", "es": "Koxinga expulsó a los holandeses en 1662; su familia gobernó el Reino de Tungning como base leal a los Ming, asentando soldados como campesinos." },
+          "family": "sino-tibetan",
+          "langs": [{ "en": "Hokkien", "es": "hokkien" }, { "en": "Siraya", "es": "siraya" }],
+          "war": 2
+        },
+        {
+          "from": 1683,
+          "gov": "empire",
+          "govText": { "en": "The Qing took Taiwan in 1683 and made it a prefecture of Fujian; Chinese migrants kept coming, despite bans.", "es": "Los Qing tomaron Taiwán en 1683 y la hicieron prefectura de Fujian; los inmigrantes chinos siguieron llegando pese a las prohibiciones." },
+          "family": "sino-tibetan",
+          "langs": [{ "en": "Hokkien", "es": "hokkien" }, { "en": "Siraya", "es": "siraya" }],
+          "war": 1
+        }
+      ],
+      "sources": [
+        "Andrade, How Taiwan Became Chinese: Dutch, Spanish, and Han Colonization in the Seventeenth Century (2008)",
+        "Shepherd, Statecraft and Political Economy on the Taiwan Frontier, 1600–1800 (1993)"
+      ]
+    },
+    {
+      "id": "tibet",
+      "name": { "en": "Tibet", "es": "El Tíbet" },
+      "names": ["Tibeto-Burmanese", "Tibetans", "Zhangzhung Kingdom", "Tufan Empire", "Tibetan Empire", "Tibet"],
+      "from": -2000, "to": 1960,
+      "base": {
+        "gov": "theocracy",
+        "govText": { "en": "The Dalai Lamas ruled from the Potala in Lhasa through monk and noble officials, with Mongol and, from 1720, Qing protection.", "es": "Los dalái lamas gobernaban desde el Potala de Lhasa con funcionarios monjes y nobles, bajo protección mongola y, desde 1720, de los Qing." },
+        "food": "wheat",
+        "foodText": { "en": "Tsampa, roasted barley flour mixed with butter tea; yak and mutton, dried cheese and yoghurt; few vegetables on the high plateau.", "es": "Tsampa, harina de cebada tostada con té de mantequilla; carne de yak y cordero, queso seco y yogur; pocas verduras en la alta meseta." },
+        "family": "sino-tibetan",
+        "langs": [{ "en": "Tibetan", "es": "tibetano" }],
+        "beliefs": { "en": "Tibetan Buddhism: monasteries, lamas and pilgrimage, prayer flags and wheels, mixed with older gods of mountains and lakes.", "es": "El budismo tibetano: monasterios, lamas y peregrinaciones, banderas y ruedas de oración, mezclado con antiguos dioses de montañas y lagos." },
+        "women": { "en": "Women ran farms, herds and trade and could inherit; some households had one wife and several brothers as husbands; nuns were fewer and poorer than monks.", "es": "Las mujeres llevaban granjas, rebaños y comercio y podían heredar; algunas casas tenían una esposa y varios hermanos como maridos; las monjas eran menos y más pobres que los monjes." },
+        "daily": { "en": "Farmers grew barley in high valleys and nomads herded yaks and sheep on the plateau; most families owed taxes and labour to lords, monasteries or the government, and many sons became monks.", "es": "Los campesinos cultivaban cebada en valles altos y los nómadas criaban yaks y ovejas en la meseta; casi todas las familias debían impuestos y trabajo a señores, monasterios o al gobierno, y muchos hijos se hacían monjes." },
+        "life": 30, "adult": 52, "child": 40, "gdp": 800, "literacy": 4, "height": 165, "unfree": 40, "war": 1
+      },
+      "eras": [
+        {
+          "from": -2000,
+          "gov": "chiefdom",
+          "govText": { "en": "Clans of herders and barley farmers spread across the plateau under chiefs; little is known of them.", "es": "Clanes de pastores y cultivadores de cebada se extendieron por la meseta con sus jefes; se sabe poco de ellos." },
+          "foodText": { "en": "Roasted barley flour, yak meat and mutton, milk, butter, dried cheese and yoghurt; few vegetables on the high plateau.", "es": "Harina de cebada tostada, carne de yak y cordero, leche, mantequilla, queso seco y yogur; pocas verduras en la alta meseta." },
+          "langs": [{ "en": "early Tibeto-Burman languages", "es": "lenguas tibetobirmanas antiguas" }],
+          "beliefs": { "en": "Spirits of mountains, lakes and sky, honoured by priests; later Tibetans called these old ways Bon.", "es": "Espíritus de montañas, lagos y cielo, honrados por sacerdotes; los tibetanos posteriores llamaron bon a esas viejas creencias." },
+          "women": { "en": "Women milked, churned butter, wove cloth and ran the household and herds; chiefs, priests and warriors were men.", "es": "Las mujeres ordeñaban, batían mantequilla, tejían y llevaban la casa y los rebaños; jefes, sacerdotes y guerreros eran hombres." },
+          "daily": { "en": "Families herded yaks, sheep and goats and grew barley in sheltered valleys, living in stone houses or black yak-hair tents.", "es": "Las familias criaban yaks, ovejas y cabras y cultivaban cebada en valles protegidos, en casas de piedra o tiendas negras de pelo de yak." },
+          "gdp": 650, "literacy": 0, "height": 163, "unfree": 0
+        },
+        {
+          "from": -500,
+          "gov": "kingdom",
+          "govText": { "en": "The kingdom of Zhangzhung in western Tibet, around Mount Kailash, was ruled by kings with priests of the Bon religion.", "es": "El reino de Zhangzhung, en el oeste del Tíbet, en torno al monte Kailash, era gobernado por reyes con sacerdotes de la religión bon." },
+          "foodText": { "en": "Roasted barley flour, yak meat and mutton, milk, butter, dried cheese and yoghurt; few vegetables on the high plateau.", "es": "Harina de cebada tostada, carne de yak y cordero, leche, mantequilla, queso seco y yogur; pocas verduras en la alta meseta." },
+          "langs": [{ "en": "Zhangzhung", "es": "zhangzhung" }, { "en": "Old Tibetan", "es": "tibetano antiguo" }],
+          "beliefs": { "en": "Spirits of mountains, lakes and sky, honoured by priests; later Tibetans called these old ways Bon.", "es": "Espíritus de montañas, lagos y cielo, honrados por sacerdotes; los tibetanos posteriores llamaron bon a esas viejas creencias." },
+          "women": { "en": "Women milked, churned butter, wove cloth and ran the household and herds; chiefs, priests and warriors were men.", "es": "Las mujeres ordeñaban, batían mantequilla, tejían y llevaban la casa y los rebaños; jefes, sacerdotes y guerreros eran hombres." },
+          "daily": { "en": "Families herded yaks, sheep and goats and grew barley in sheltered valleys, living in stone houses or black yak-hair tents.", "es": "Las familias criaban yaks, ovejas y cabras y cultivaban cebada en valles protegidos, en casas de piedra o tiendas negras de pelo de yak." },
+          "gdp": 700, "literacy": 0, "height": 163, "unfree": 10
+        },
+        {
+          "from": 618,
+          "gov": "empire",
+          "govText": { "en": "Emperors (tsenpo) like Songtsen Gampo united Tibet; their armies took Central Asian oases and even sacked Chang'an in 763.", "es": "Emperadores (tsenpo) como Songtsen Gampo unieron el Tíbet; sus ejércitos tomaron oasis de Asia Central e incluso saquearon Chang'an en 763." },
+          "foodText": { "en": "Roasted barley flour, yak meat and mutton, milk, butter, dried cheese and yoghurt; few vegetables on the high plateau.", "es": "Harina de cebada tostada, carne de yak y cordero, leche, mantequilla, queso seco y yogur; pocas verduras en la alta meseta." },
+          "langs": [{ "en": "Old Tibetan", "es": "tibetano antiguo" }],
+          "beliefs": { "en": "The emperors took up Buddhism and built the Jokhang and Samye, while Bon priests kept the royal rites.", "es": "Los emperadores adoptaron el budismo y levantaron el Jokhang y Samye, mientras los sacerdotes bon conservaban los ritos reales." },
+          "women": { "en": "Women milked, churned butter, wove cloth and ran the household and herds; chiefs, priests and warriors were men.", "es": "Las mujeres ordeñaban, batían mantequilla, tejían y llevaban la casa y los rebaños; jefes, sacerdotes y guerreros eran hombres." },
+          "daily": { "en": "Farmers grew barley and nomads herded yaks and sheep; every household owed soldiers, horses and grain to the emperor, and writing came in for the tax rolls.", "es": "Los campesinos cultivaban cebada y los nómadas criaban yaks y ovejas; cada casa debía soldados, caballos y grano al emperador, y la escritura llegó para los registros de impuestos." },
+          "gdp": 800, "literacy": 2, "height": 164, "unfree": 20, "war": 2, "pop": 1000000
+        },
+        {
+          "from": 842,
+          "gov": "feudal",
+          "govText": { "en": "After the empire collapsed in 842, local lords and clans ruled; from about 1000, Buddhist orders like the Sakya and Kagyu built great monasteries.", "es": "Tras el hundimiento del imperio en 842 gobernaron señores y clanes locales; desde el año 1000, órdenes budistas como la Sakya y la Kagyu levantaron grandes monasterios." },
+          "literacy": 3, "unfree": 20
+        },
+        {
+          "from": 1247,
+          "gov": "theocracy",
+          "govText": { "en": "Sakya lamas ruled Tibet for the Mongol khans; later the Phagmodrupa princes and rival monasteries held power.", "es": "Los lamas Sakya gobernaron el Tíbet en nombre de los kanes mongoles; después tuvieron el poder los príncipes Phagmodrupa y monasterios rivales." },
+          "unfree": 30
+        },
+        { "from": 1642 },
+        {
+          "from": 1913,
+          "govText": { "en": "The 13th Dalai Lama ruled Tibet as an independent state after the Qing fell, though China never accepted it.", "es": "El XIII dalái lama gobernó el Tíbet como Estado independiente tras la caída de los Qing, aunque China nunca lo aceptó." }
+        },
+        {
+          "from": 1950,
+          "gov": "dictatorship",
+          "govText": { "en": "China's army took Tibet in 1950; after the 1959 uprising the Dalai Lama fled to India, and monasteries were closed and estates taken.", "es": "El ejército chino tomó el Tíbet en 1950; tras el levantamiento de 1959 el dalái lama huyó a la India, y se cerraron monasterios y se confiscaron fincas." },
+          "unfree": 0, "war": 3
+        }
+      ],
+      "sources": [
+        "Kapstein, The Tibetans (2006)",
+        "Beckwith, The Tibetan Empire in Central Asia (1987)",
+        "Goldstein, A History of Modern Tibet, 1913–1951 (1989)",
+        "Goldstein, \"Serfdom and Mobility: An Examination of the Institution of Human Lease in Traditional Tibetan Society\", Journal of Asian Studies (1971)"
+      ]
+    }
+  ]
+}

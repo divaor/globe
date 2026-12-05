@@ -1,5 +1,5 @@
 // Life in the past (v0.69.0): checks the hand-written profiles (scripts/data/life/past/*.json, README.md) and writes
-// public/data/life/past.json (the profiles) and public/data/life/countries.json (Gapminder's and OWID's numbers by
+// public/data/lifepast/past.json (the profiles) and public/data/lifepast/countries.json (Gapminder's and OWID's numbers by
 // today's countries from 1800, and which of today's countries lie under each polity of the maps from 1800 on).
 //
 //   node scripts/data/life/build-life.mjs              # build (countries.json needs .cache/life, see fetch-life.mjs)
@@ -13,7 +13,7 @@ import { geoArea, geoBounds, geoCentroid, geoContains } from 'd3-geo';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../..');
 const SRC = path.join(ROOT, 'scripts/data/life/past');
-const OUT = path.join(ROOT, 'public/data/life');
+const OUT = path.join(ROOT, 'public/data/lifepast');
 const CACHE = path.join(ROOT, '.cache/life');
 const HIST = path.join(ROOT, 'public/data/history');
 /** Gapminder's 2017 dollars per Maddison Project 2011 dollar (the median ratio over 509 country-years, 1820–2000). */
@@ -192,9 +192,9 @@ const past = {
 const pastTxt = JSON.stringify(past) + '\n';
 if (CHECK) {
   const have = fs.existsSync(path.join(OUT, 'past.json')) ? fs.readFileSync(path.join(OUT, 'past.json'), 'utf8') : '';
-  if (have !== pastTxt) { console.error('public/data/life/past.json is out of date: run node scripts/data/life/build-life.mjs'); process.exit(1); }
+  if (have !== pastTxt) { console.error('public/data/lifepast/past.json is out of date: run node scripts/data/life/build-life.mjs'); process.exit(1); }
   const c = JSON.parse(fs.readFileSync(path.join(OUT, 'countries.json'), 'utf8'));
-  if (!c.years?.length || !c.lex || !c.gdp || !c.w) { console.error('public/data/life/countries.json is broken'); process.exit(1); }
+  if (!c.years?.length || !c.lex || !c.gdp || !c.w) { console.error('public/data/lifepast/countries.json is broken'); process.exit(1); }
   console.log(`Life in the past: ${profiles.length} profiles OK`);
   process.exit(0);
 }

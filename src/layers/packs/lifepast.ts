@@ -139,7 +139,7 @@ export const lifePast: LayerDef = {
   name: { en: 'Life in the past', es: 'La vida en el pasado' },
   desc: { en: 'Go back in time and see how people lived: where you would have wanted to live, life expectancy, income, what people ate, who ruled and what languages they spoke, compared with home today.', es: 'Retrocede en el tiempo y mira cómo vivía la gente: dónde habrías querido vivir, la esperanza de vida, el ingreso, qué se comía, quién gobernaba y qué lenguas se hablaban, comparado con tu país hoy.' },
   keywords: 'life past history standard of living life expectancy food diet government languages ancient medieval where to live vida pasado historia nivel de vida esperanza comida dieta gobierno lenguas idiomas antiguo medieval donde vivir',
-  credit: 'Written for Mundora from historians’ estimates (Maddison Project and others); Gapminder (CC BY 4.0); Our World in Data, Regimes of the World (CC BY 4.0)',
+  credit: 'Written for Mundora from historians’ estimates (Maddison Project and others); Gapminder (CC BY 4.0); V-Dem’s Regimes of the World through Our World in Data (CC BY-SA 4.0)',
   then: { what: { en: 'How people lived in each place of the date’s map', es: 'Cómo vivía la gente en cada lugar del mapa de la fecha' }, from: -10000 },
   options: [{ id: 'show', label: { en: 'Show', es: 'Mostrar' }, type: 'select', default: 'score', choices: MEASURES }],
   async load() { await loadLife(); },

@@ -1,0 +1,797 @@
+{
+  "region": "americas",
+  "profiles": [
+    {
+      "id": "archaic-americas",
+      "name": {"en": "Archaic hunter-gatherers of the Americas", "es": "Cazadores-recolectores arcaicos de América"},
+      "names": ["Archaic Amerindian hunter-gatherers"],
+      "from": -3000,
+      "to": -1600,
+      "base": {
+        "gov": "band",
+        "govText": {"en": "Small bands of related families moving with the seasons; leaders were respected elders and good hunters, with no chiefs or rulers.", "es": "Pequeñas bandas de familias emparentadas que se movían con las estaciones; guiaban ancianos respetados y buenos cazadores, sin jefes."},
+        "food": "foraging",
+        "foodText": {"en": "Deer, guanaco, fish and shellfish, seeds, nuts and fruit; in some places people had begun to plant squash, beans, gourds and manioc.", "es": "Venado, guanaco, peces y mariscos, semillas, nueces y frutas; en algunos lugares ya se sembraban calabazas, frijoles, guajes y yuca."},
+        "family": "other",
+        "langs": [{"en": "Hundreds of unknown languages", "es": "cientos de lenguas desconocidas"}],
+        "beliefs": {"en": "Spirits of animals, places and the dead; shamans healed and spoke with them; the dead were buried with tools and red ochre.", "es": "Espíritus de animales, lugares y muertos; los chamanes curaban y hablaban con ellos; a los muertos se los enterraba con ocre."},
+        "women": {"en": "Women gathered the plants that gave much of the food and made baskets, nets and clothes; they had a say in family matters.", "es": "Las mujeres recolectaban las plantas que daban gran parte del alimento y hacían cestas, redes y ropa; opinaban en los asuntos familiares."},
+        "daily": {"en": "Moving camp several times a year to follow ripening plants, fish runs and game; grinding seeds on flat stones, hunting with spear-throwers and sharing food with the whole band.", "es": "Mudar el campamento varias veces al año siguiendo frutos, peces y caza; moler semillas sobre piedras planas, cazar con lanzadardos y compartir la comida con toda la banda."},
+        "life": 32,
+        "adult": 55,
+        "child": 40,
+        "gdp": 550,
+        "literacy": 0,
+        "height": 164,
+        "unfree": 0,
+        "war": 1
+      },
+      "eras": [
+        {"from": -3000}
+      ],
+      "sources": [
+        "Fagan, Ancient North America (4th ed. 2005)",
+        "Dillehay, The Settlement of the Americas: A New Prehistory (2000)",
+        "Steckel and Rose (eds.), The Backbone of History: Health and Nutrition in the Western Hemisphere (2002)"
+      ]
+    },
+    {
+      "id": "paleo-inuit",
+      "name": {"en": "Paleo-Inuit and Dorset", "es": "Paleoinuit y dorset"},
+      "names": ["Arctic marine mammal hunters", "Paleo-Inuit", "Dorset"],
+      "from": -2000,
+      "to": 1400,
+      "base": {
+        "gov": "band",
+        "govText": {"en": "Tiny bands of a few families, spread thinly across the tundra and the sea ice; no chiefs, decisions by talk among the adults.", "es": "Bandas diminutas de pocas familias, dispersas por la tundra y el hielo marino; sin jefes, decidían conversando entre adultos."},
+        "food": "fish",
+        "foodText": {"en": "Seals, walrus, caribou, musk ox, Arctic char and birds; meat eaten raw or cooked over small fires of fat, bone and willow twigs.", "es": "Focas, morsas, caribúes, bueyes almizcleros, salvelinos y aves; carne cruda o cocida en pequeños fuegos de grasa, hueso y ramas de sauce."},
+        "family": "other",
+        "langs": [{"en": "Unknown Paleo-Inuit languages", "es": "lenguas paleoinuit desconocidas"}],
+        "beliefs": {"en": "Spirits in animals, the sea and the weather; Dorset carvers made tiny ivory bears, falcons and masked faces, perhaps for shamans.", "es": "Espíritus en los animales, el mar y el clima; los dorset tallaban osos, halcones y rostros de marfil, quizá para chamanes."},
+        "women": {"en": "Women sewed the tailored skin clothes and tents that made life in the cold possible, and cut up and stored the meat.", "es": "Las mujeres cosían la ropa y las tiendas de piel que hacían posible vivir en el frío, y cortaban y guardaban la carne."},
+        "daily": {"en": "Winters in small houses of turf and skins, summers in tents; hunting seals at their breathing holes with harpoons, chipping tiny stone blades, and moving on foot, for they had no dog sleds.", "es": "Inviernos en casitas de turba y pieles, veranos en tiendas; cazar focas en sus respiraderos con arpones, tallar hojitas de piedra y moverse a pie, pues no tenían trineos de perros."},
+        "life": 30,
+        "adult": 50,
+        "child": 40,
+        "gdp": 550,
+        "literacy": 0,
+        "height": 160,
+        "unfree": 0,
+        "war": 0
+      },
+      "eras": [
+        {"from": -2000, "pop": 5000},
+        {"from": -800, "govText": {"en": "The Dorset people, with soapstone lamps and snow houses, lived across the eastern Arctic, from Labrador to Greenland.", "es": "Los dorset, con lámparas de esteatita y casas de nieve, vivían en todo el Ártico oriental, de Labrador a Groenlandia."}},
+        {"from": 1000, "family": "eskimo-aleut", "langs": [{"en": "Inuit languages", "es": "lenguas inuit"}, {"en": "Dorset, unknown", "es": "dorset, desconocida"}], "govText": {"en": "The Thule, ancestors of the Inuit, spread east from Alaska in boat crews led by whaling captains; the Dorset slowly vanished.", "es": "Los thule, antepasados de los inuit, se expandieron desde Alaska en tripulaciones guiadas por capitanes balleneros; los dorset desaparecieron."}, "foodText": {"en": "Bowhead whales, seals, walrus and caribou; blubber gave food, light and heat in stone lamps.", "es": "Ballenas de Groenlandia, focas, morsas y caribúes; la grasa daba alimento, luz y calor en lámparas de piedra."}, "beliefs": {"en": "Sea and animal spirits, shamans who travelled to the spirit world, and strict rules of respect for every animal killed.", "es": "Espíritus del mar y los animales, chamanes que viajaban al mundo de los espíritus y reglas de respeto para cada animal cazado."}, "daily": {"en": "Thule families came with dog sleds, kayaks and big skin boats (umiaks); villages of whalebone and turf houses grew along the coasts, while the last Dorset kept to the old ways.", "es": "Las familias thule llegaron con trineos de perros, kayaks y grandes botes de piel (umiaks); en las costas crecieron aldeas de casas de hueso de ballena y turba, y los últimos dorset seguían a la antigua."}, "war": 1, "gdp": 600},
+        {"from": 1300, "family": "eskimo-aleut", "langs": [{"en": "Inuktitut", "es": "inuktitut"}, {"en": "Kalaallisut", "es": "groenlandés"}], "govText": {"en": "By now the Dorset were gone; Inuit camps of related families, led by respected hunters, held the Arctic.", "es": "Los dorset ya habían desaparecido; campamentos inuit de familias emparentadas, guiados por cazadores respetados, ocupaban el Ártico."}}
+      ],
+      "sources": [
+        "McGhee, Ancient People of the Arctic (1996)",
+        "Friesen and Mason (eds.), The Oxford Handbook of the Prehistoric Arctic (2016)",
+        "Damas (ed.), Handbook of North American Indians, Vol. 5: Arctic (1984)"
+      ]
+    },
+    {
+      "id": "inuit",
+      "name": {"en": "The Inuit and their Thule ancestors", "es": "Los inuit y sus antepasados thule"},
+      "names": ["Thule", "Inupiaq", "Yup'ik & Cup'ik", "Suspiaq", "T'atsaot'ine"],
+      "areas": [[-169, 66.5, -147, 72], [-147, 69, -141, 72], [-168, 57.5, -159, 64.5], [-158, 55, -150, 59.3], [-180, 51, -159, 56.5], [-141, 68.6, -60, 84], [-106, 64.5, -60, 84], [-102, 58.5, -60, 84], [-65, 54.8, -55, 61]],
+      "from": 800,
+      "to": 1800,
+      "base": {
+        "gov": "band",
+        "govText": {"en": "Camps and villages of related families; respected hunters and elders led by example. In Alaska, whaling captains and their crews led each village.", "es": "Campamentos y aldeas de familias emparentadas; cazadores y ancianos respetados guiaban con el ejemplo. En Alaska, los capitanes balleneros dirigían cada aldea."},
+        "food": "fish",
+        "foodText": {"en": "Seal, walrus, whale, caribou and fish, much of it eaten raw or frozen, which gave vitamins; in summer berries and birds' eggs.", "es": "Foca, morsa, ballena, caribú y pescado, mucho crudo o congelado, lo que aportaba vitaminas; en verano bayas y huevos de aves."},
+        "family": "eskimo-aleut",
+        "langs": [{"en": "Inuktitut", "es": "inuktitut"}, {"en": "Iñupiaq", "es": "iñupiaq"}, {"en": "Yup'ik", "es": "yupik"}, {"en": "Kalaallisut", "es": "groenlandés"}, {"en": "Sugpiaq", "es": "sugpiaq"}],
+        "beliefs": {"en": "Sila, the spirit of air and weather, the sea woman who kept the sea animals, and shamans (angakkuq) who healed and found game.", "es": "Sila, espíritu del aire y del clima, la mujer del mar que guardaba a los animales marinos, y chamanes (angakkuq) que curaban."},
+        "women": {"en": "Women sewed waterproof clothes and boots, prepared skins, kept the stone lamp that heated the house and raised the children; couples worked as a team.", "es": "Las mujeres cosían ropa y botas impermeables, preparaban pieles, cuidaban la lámpara de piedra que calentaba la casa y criaban a los hijos; la pareja trabajaba unida."},
+        "daily": {"en": "Winters in snow houses or turf houses lit by a seal-oil lamp; men waited for hours at seal breathing holes while women sewed and softened skins. Summer meant tents, kayaks, caribou hunts and fishing.", "es": "Inviernos en casas de nieve o de turba con lámpara de aceite de foca; los hombres esperaban horas junto a los respiraderos mientras las mujeres cosían y ablandaban pieles. En verano, tiendas, kayaks, caribúes y pesca."},
+        "life": 30,
+        "adult": 52,
+        "child": 40,
+        "gdp": 600,
+        "literacy": 0,
+        "height": 162,
+        "unfree": 0,
+        "war": 1
+      },
+      "eras": [
+        {"from": 800, "govText": {"en": "In northern Alaska, the Birnirk and early Thule people built whaling villages led by boat captains (umialiit).", "es": "En el norte de Alaska, los birnirk y los primeros thule fundaron aldeas balleneras dirigidas por capitanes de bote (umialiit)."}, "pop": 20000},
+        {"from": 1200, "pop": 50000},
+        {"from": 1450, "daily": {"en": "A colder climate, the Little Ice Age, made whaling harder in the central Arctic; families lived in smaller groups, moving by dog sled between sealing camps on the ice and caribou grounds.", "es": "Un clima más frío, la Pequeña Edad de Hielo, dificultó la caza de ballenas en el Ártico central; las familias vivían en grupos más pequeños y viajaban en trineo entre el hielo y las tierras del caribú."}},
+        {"from": 1576, "war": 2, "govText": {"en": "Life went on under respected hunters and elders; European explorers and whalers appeared, and some kidnapped Inuit to take to Europe.", "es": "La vida seguía bajo cazadores y ancianos respetados; aparecieron exploradores y balleneros europeos, y algunos secuestraron inuit para llevarlos a Europa."}},
+        {"from": 1760, "life": 27, "war": 2, "govText": {"en": "In Alaska, Russian fur traders took hostages to force Aleut and Sugpiaq men to hunt sea otters; elsewhere Inuit traded with whalers and missions.", "es": "En Alaska, comerciantes rusos de pieles tomaban rehenes para obligar a aleutianos y sugpiaq a cazar nutrias; en otras partes los inuit comerciaban con balleneros y misiones."}, "unfree": 5}
+      ],
+      "sources": [
+        "McGhee, The Last Imaginary Place: A Human History of the Arctic World (2005)",
+        "Damas (ed.), Handbook of North American Indians, Vol. 5: Arctic (1984)",
+        "Burch, Social Life in Northwest Alaska (2006)",
+        "Friesen and Mason (eds.), The Oxford Handbook of the Prehistoric Arctic (2016)"
+      ]
+    },
+    {
+      "id": "dene",
+      "name": {"en": "The Dene of the western Subarctic", "es": "Los dene del Subártico occidental"},
+      "names": ["Athabaskan", "Athabascan", "Sahtu"],
+      "areas": [[-165, 56.5, -101, 68.5], [-126, 52, -120.5, 56.5]],
+      "from": 800,
+      "to": 1800,
+      "base": {
+        "gov": "band",
+        "govText": {"en": "Bands of a few related families, joining in larger groups for caribou hunts and fish runs; leaders were skilled hunters with no power to command.", "es": "Bandas de pocas familias emparentadas que se juntaban para cazar caribúes y pescar; los líderes eran cazadores hábiles sin poder para mandar."},
+        "food": "foraging",
+        "foodText": {"en": "Caribou and moose above all, also whitefish, hares, beaver and berries; dried meat pounded with fat into pemmican for lean months.", "es": "Caribú y alce sobre todo, también coregonos, liebres, castores y bayas; carne seca machacada con grasa (pemmican) para los meses de escasez."},
+        "family": "na-dene",
+        "langs": [{"en": "Dene Sųłiné", "es": "dene sųłiné"}, {"en": "Gwich'in", "es": "gwich'in"}, {"en": "Tłı̨chǫ", "es": "tłı̨chǫ"}, {"en": "Dene Zhatıé", "es": "dene zhatıé"}, {"en": "Dena'ina", "es": "dena'ina"}],
+        "beliefs": {"en": "Animals had souls and had to be treated with respect; people sought power from animal helpers in dreams; stories of Raven.", "es": "Los animales tenían alma y merecían respeto; la gente buscaba en sueños el poder de animales protectores; relatos de Cuervo."},
+        "women": {"en": "Women snared small game, dried meat and fish, tanned hides, made clothes and hauled camp loads; families arranged marriages.", "es": "Las mujeres cazaban con lazos, secaban carne y pescado, curtían pieles, hacían ropa y cargaban el campamento; las familias arreglaban los matrimonios."},
+        "daily": {"en": "Following caribou and fish with the seasons, by canoe in summer and on snowshoes with toboggans in winter; nights in hide tents or brush shelters around the fire. Hunger was a danger in hard winters.", "es": "Seguir al caribú y a los peces según la estación, en canoa en verano y con raquetas y toboganes en invierno; noches en tiendas de piel junto al fuego. El hambre amenazaba en los inviernos duros."},
+        "life": 30,
+        "adult": 52,
+        "child": 40,
+        "gdp": 550,
+        "literacy": 0,
+        "height": 166,
+        "unfree": 0,
+        "war": 1
+      },
+      "eras": [
+        {"from": 800, "pop": 30000},
+        {"from": 1715, "govText": {"en": "Dene bands now traded furs at Hudson's Bay Company forts for guns, kettles and cloth, often through Cree middlemen, and fought them too.", "es": "Las bandas dene cambiaban pieles en los fuertes de la Compañía de la Bahía de Hudson por armas, ollas y telas, a menudo a través de los cree, con quienes también peleaban."}, "war": 2},
+        {"from": 1781, "life": 25, "govText": {"en": "Smallpox in 1781–1782 killed a large share of the Dene Sųłiné and their neighbours; survivors kept trading furs with British posts.", "es": "La viruela de 1781–1782 mató a buena parte de los dene sųłiné y sus vecinos; los sobrevivientes siguieron comerciando pieles con los puestos británicos."}}
+      ],
+      "sources": [
+        "Helm (ed.), Handbook of North American Indians, Vol. 6: Subarctic (1981)",
+        "Ray, Indians in the Fur Trade (1974)",
+        "Trigger and Washburn (eds.), The Cambridge History of the Native Peoples of the Americas, Vol. I: North America (1996)"
+      ]
+    },
+    {
+      "id": "subarctic-algonquians",
+      "name": {"en": "Cree, Innu and Ojibwe of the northern forests", "es": "Cree, innu y ojibwe de los bosques del norte"},
+      "names": ["Subarctic forest hunter-gatherers", "Laurel complex", "Cree", "Obiwa", "Naskapi Innu", "Montagnais Innu", "Innu"],
+      "areas": [[-121, 46, -52, 62]],
+      "from": -1500,
+      "to": 1800,
+      "base": {
+        "gov": "band",
+        "govText": {"en": "Hunting bands of a few families in winter, gathering by lakes in summer; a respected hunter led, and decisions were made by talk and consent.", "es": "Bandas de caza de pocas familias en invierno, reunidas junto a los lagos en verano; guiaba un cazador respetado y se decidía por consenso."},
+        "food": "foraging",
+        "foodText": {"en": "Moose, caribou, beaver and hares, fish from lakes and rivers, ducks and geese; wild rice and maple sugar in the south; dried berries.", "es": "Alce, caribú, castor y liebres, peces de lagos y ríos, patos y gansos; arroz silvestre y azúcar de arce en el sur; bayas secas."},
+        "family": "algic",
+        "langs": [{"en": "Cree", "es": "cree"}, {"en": "Ojibwe", "es": "ojibwe"}, {"en": "Innu-aimun", "es": "innu-aimun"}, {"en": "Naskapi", "es": "naskapi"}, {"en": "Algonquin", "es": "algonquino"}],
+        "beliefs": {"en": "Manitous, spirits in animals, winds and places; shamans spoke with them in the shaking tent; fear of the windigo in hard winters.", "es": "Manitús, espíritus de animales, vientos y lugares; los chamanes hablaban con ellos en la tienda que tiembla; miedo al windigo."},
+        "women": {"en": "Women tanned hides, sewed clothes and canoe covers, netted snowshoes, snared hares and fished; widows remarried quickly.", "es": "Las mujeres curtían pieles, cosían ropa y cubiertas de canoa, tejían raquetas, cazaban liebres con lazo y pescaban; las viudas se volvían a casar pronto."},
+        "daily": {"en": "Winter in scattered camps of a few families in birchbark or hide lodges, hunting on snowshoes and pulling toboggans; summer by the lakes, fishing, picking berries and meeting kin. Late winter could bring hunger.", "es": "Invierno en campamentos dispersos de pocas familias en chozas de corteza de abedul o piel, cazando con raquetas y arrastrando toboganes; verano junto a los lagos, pescando, recogiendo bayas y visitando parientes."},
+        "life": 31,
+        "adult": 53,
+        "child": 40,
+        "gdp": 550,
+        "literacy": 0,
+        "height": 167,
+        "unfree": 0,
+        "war": 1
+      },
+      "eras": [
+        {"from": -1500, "family": "other", "langs": [{"en": "Unknown, perhaps early Algonquian", "es": "desconocida, quizá algonquina antigua"}], "beliefs": {"en": "Spirits of animals and places; the dead buried with red ochre and copper tools from Lake Superior.", "es": "Espíritus de animales y lugares; los muertos enterrados con ocre rojo y herramientas de cobre del lago Superior."}},
+        {"from": -100, "family": "other", "langs": [{"en": "Unknown, perhaps early Algonquian", "es": "desconocida, quizá algonquina antigua"}], "govText": {"en": "Bands of the Laurel culture made the first pottery of the northern forests and raised burial mounds by the lakes and rivers.", "es": "Las bandas de la cultura Laurel hicieron la primera cerámica de los bosques del norte y levantaron túmulos junto a lagos y ríos."}},
+        {"from": 500},
+        {"from": 1600, "life": 27, "war": 2, "govText": {"en": "French traders at Tadoussac and Quebec bought furs from Innu and Algonquin hunters; new diseases spread along the trade routes.", "es": "Comerciantes franceses en Tadoussac y Quebec compraban pieles a cazadores innu y algonquinos; nuevas enfermedades se propagaban por las rutas."}},
+        {"from": 1670, "war": 2, "govText": {"en": "Cree and Ojibwe bands traded furs at the Hudson's Bay Company forts and passed guns and kettles inland, becoming powerful middlemen.", "es": "Bandas cree y ojibwe cambiaban pieles en los fuertes de la Compañía de la Bahía de Hudson y llevaban armas y ollas tierra adentro como intermediarios."}},
+        {"from": 1781, "life": 26, "govText": {"en": "Smallpox in 1781–1782 killed many Cree and Ojibwe; rival British traders from Montreal pushed new posts deep into the forests.", "es": "La viruela de 1781–1782 mató a muchos cree y ojibwe; comerciantes británicos rivales de Montreal abrieron puestos en lo profundo de los bosques."}}
+      ],
+      "sources": [
+        "Helm (ed.), Handbook of North American Indians, Vol. 6: Subarctic (1981)",
+        "Ray, Indians in the Fur Trade (1974)",
+        "Trigger and Washburn (eds.), The Cambridge History of the Native Peoples of the Americas, Vol. I: North America (1996)",
+        "Steckel and Rose (eds.), The Backbone of History: Health and Nutrition in the Western Hemisphere (2002)"
+      ]
+    },
+    {
+      "id": "beothuk",
+      "name": {"en": "The Beothuk", "es": "Los beothuk"},
+      "names": ["Beothuk", "Boethuk"],
+      "from": 800,
+      "to": 1600,
+      "base": {
+        "gov": "band",
+        "govText": {"en": "Bands of related families with respected leaders, living apart from other peoples on the island of Newfoundland.", "es": "Bandas de familias emparentadas con líderes respetados, que vivían apartadas de otros pueblos en la isla de Terranova."},
+        "food": "fish",
+        "foodText": {"en": "Caribou driven into long fences in autumn, seals, salmon, seabirds and their eggs; meat dried and stored in birchbark boxes.", "es": "Caribúes llevados a largas cercas en otoño, focas, salmones, aves marinas y sus huevos; carne seca guardada en cajas de corteza."},
+        "family": "isolate",
+        "langs": [{"en": "Beothuk", "es": "beothuk"}],
+        "beliefs": {"en": "Little is known: they coloured their bodies and tools with red ochre, buried the dead with care and kept carved bone charms.", "es": "Se sabe poco: pintaban el cuerpo y las herramientas con ocre rojo, enterraban con cuidado a los muertos y guardaban amuletos de hueso."},
+        "women": {"en": "Women made the clothing, birchbark vessels and covers of the cone-shaped houses (mamateeks); we know little else of their lives.", "es": "Las mujeres hacían la ropa, los recipientes de corteza y las cubiertas de las casas cónicas (mamateeks); poco más se sabe de su vida."},
+        "daily": {"en": "Summers on the coast, hunting seals and birds from crescent-shaped birchbark canoes; winters inland by the rivers, driving caribou into fences. Houses were round and partly dug into the ground.", "es": "Veranos en la costa cazando focas y aves desde canoas de corteza en forma de media luna; inviernos tierra adentro junto a los ríos, llevando caribúes a las cercas. Casas redondas semienterradas."},
+        "life": 31,
+        "adult": 52,
+        "child": 40,
+        "gdp": 550,
+        "literacy": 0,
+        "height": 167,
+        "unfree": 0,
+        "war": 0
+      },
+      "eras": [
+        {"from": 800},
+        {"from": 1500, "war": 1, "govText": {"en": "European fishermen came every summer after 1497; the Beothuk avoided them, took iron from their stations, and were slowly pushed from the coast.", "es": "Pescadores europeos llegaban cada verano desde 1497; los beothuk los evitaban, tomaban hierro de sus estaciones y fueron empujados lejos de la costa."}}
+      ],
+      "sources": [
+        "Marshall, A History and Ethnography of the Beothuk (1996)",
+        "Helm (ed.), Handbook of North American Indians, Vol. 6: Subarctic (1981)"
+      ]
+    },
+    {
+      "id": "northwest-coast",
+      "name": {"en": "Peoples of the Northwest Coast", "es": "Pueblos de la costa noroeste"},
+      "names": ["North American Pacific foraging, hunting and fishing peoples", "Tlinoit", "Eyaq", "Coqs", "Bella", "Kwakwaka'wakw", "Kalapuya"],
+      "areas": [[-146, 59.8, -142.5, 61], [-139.5, 54.5, -132.5, 59.9], [-134, 51.5, -126, 57], [-127.5, 49, -122.6, 51.5], [-125, 46, -121.8, 49], [-124.8, 40.3, -123, 46]],
+      "from": -1500,
+      "to": 1800,
+      "base": {
+        "gov": "chiefdom",
+        "govText": {"en": "Villages of big cedar plank houses, each led by a chief of a noble family; society was ranked into nobles, commoners and slaves taken in raids.", "es": "Aldeas de grandes casas de tablones de cedro, cada una guiada por un jefe de familia noble; la sociedad se dividía en nobles, plebeyos y esclavos."},
+        "food": "fish",
+        "foodText": {"en": "Salmon above all, smoked and dried for winter, with oil of the oolichan fish, halibut, shellfish, seals, whales for some, camas roots and berries.", "es": "Salmón sobre todo, ahumado y seco para el invierno, con aceite del pez eulachon, halibut, mariscos, focas, ballenas para algunos, raíces de camas y bayas."},
+        "family": "other",
+        "langs": [{"en": "Tlingit", "es": "tlingit"}, {"en": "Haida", "es": "haida"}, {"en": "Kwak'wala", "es": "kwak'wala"}, {"en": "Nuu-chah-nulth", "es": "nuu-chah-nulth"}, {"en": "Coast Salish languages", "es": "lenguas salish de la costa"}],
+        "beliefs": {"en": "Crests of Raven, Eagle and Killer Whale on totem poles; masked winter dances; potlatch feasts gave away wealth to show rank.", "es": "Emblemas de Cuervo, Águila y Orca en los tótems; danzas de invierno con máscaras; en los potlatch se regalaba riqueza para mostrar rango."},
+        "women": {"en": "Noble women held rank and passed on names and crests, through the mother among Tlingit and Haida; women dried the salmon and wove fine blankets.", "es": "Las mujeres nobles tenían rango y transmitían nombres y emblemas, por línea materna entre tlingit y haida; secaban el salmón y tejían finas mantas."},
+        "daily": {"en": "Summer and autumn were for the salmon runs, men fishing with weirs and nets, women cleaning and smoking the catch. Winters were for feasts, dances and carving in cedar houses shared by several families.", "es": "Verano y otoño eran para el salmón: los hombres pescaban con presas y redes y las mujeres limpiaban y ahumaban. Los inviernos eran para fiestas, danzas y tallas en casas de cedro compartidas."},
+        "life": 33,
+        "adult": 55,
+        "child": 35,
+        "gdp": 750,
+        "literacy": 0,
+        "height": 165,
+        "unfree": 15,
+        "war": 2
+      },
+      "eras": [
+        {"from": -1500, "gov": "band", "unfree": 0, "war": 1, "gdp": 650, "govText": {"en": "Villages of related families along the rivers and coast, beginning to store dried salmon; the richest families led.", "es": "Aldeas de familias emparentadas en ríos y costas, que empezaban a guardar salmón seco; las familias más ricas guiaban."}},
+        {"from": 500, "pop": 150000},
+        {"from": 1775, "life": 27, "war": 2, "govText": {"en": "Spanish, British and Russian ships came for sea otter furs; smallpox struck about 1775–1782, killing perhaps a third of coastal people.", "es": "Barcos españoles, británicos y rusos llegaron por las pieles de nutria; la viruela de 1775–1782 mató quizá a un tercio de la gente de la costa."}}
+      ],
+      "sources": [
+        "Ames and Maschner, Peoples of the Northwest Coast: Their Archaeology and Prehistory (1999)",
+        "Suttles (ed.), Handbook of North American Indians, Vol. 7: Northwest Coast (1990)",
+        "Steckel and Rose (eds.), The Backbone of History: Health and Nutrition in the Western Hemisphere (2002)"
+      ]
+    },
+    {
+      "id": "plateau",
+      "name": {"en": "Peoples of the Columbia Plateau", "es": "Pueblos de la meseta del Columbia"},
+      "names": ["Plateau fichers and hunter gatherers", "Nez Perce", "Flathead", "Yakima", "Kalispel", "Spokane", "Cayuse", "Umatilla", "Tenimo", "Kijkitat", "Thompson", "Modoc"],
+      "areas": [[-124, 44, -113, 50], [-124, 50, -117, 52], [-122.5, 41.5, -120.5, 44]],
+      "from": -1500,
+      "to": 1800,
+      "base": {
+        "gov": "chiefdom",
+        "govText": {"en": "Independent villages along the rivers, each with a headman chosen for wisdom and generosity; villages met in big gatherings to trade and fish.", "es": "Aldeas independientes a lo largo de los ríos, cada una con un jefe elegido por su sabiduría y generosidad; se reunían en grandes encuentros."},
+        "food": "fish",
+        "foodText": {"en": "Salmon caught at the falls with dip nets and spears and dried in huge amounts; camas and bitterroot dug in spring; deer, elk and berries.", "es": "Salmón pescado en las cascadas con redes y arpones y secado en grandes cantidades; raíces de camas y bitterroot en primavera; venado, uapití y bayas."},
+        "family": "other",
+        "langs": [{"en": "Sahaptin", "es": "sahaptin"}, {"en": "Nez Perce", "es": "nez percé"}, {"en": "Interior Salish languages", "es": "lenguas salish del interior"}, {"en": "Kutenai", "es": "kutenai"}],
+        "beliefs": {"en": "Guardian spirits sought by young people alone in the hills; winter spirit dances; first-salmon and first-root feasts.", "es": "Espíritus guardianes buscados por jóvenes a solas en los cerros; danzas de invierno; fiestas del primer salmón y la primera raíz."},
+        "women": {"en": "Women dug and dried roots, a large share of the food, and owned what they gathered; they wove baskets and mats and could leave a marriage.", "es": "Las mujeres cavaban y secaban raíces, gran parte del alimento, y eran dueñas de lo recolectado; tejían cestas y esteras y podían divorciarse."},
+        "daily": {"en": "Winters in villages of half-buried pit houses by the rivers; spring on the hills digging camas, summer and autumn at the salmon falls like Celilo, trading and gambling with visitors from far away.", "es": "Inviernos en aldeas de casas semienterradas junto a los ríos; primavera en los cerros cavando camas; verano y otoño en las cascadas del salmón como Celilo, comerciando y apostando con visitantes lejanos."},
+        "life": 32,
+        "adult": 54,
+        "child": 38,
+        "gdp": 650,
+        "literacy": 0,
+        "height": 166,
+        "unfree": 2,
+        "war": 1
+      },
+      "eras": [
+        {"from": -1500, "gov": "band"},
+        {"from": 500},
+        {"from": 1730, "height": 168, "govText": {"en": "Horses reached the Plateau around 1730; the Nez Perce and Cayuse bred great herds and rode east to hunt bison on the Plains.", "es": "Los caballos llegaron a la meseta hacia 1730; los nez percé y cayuse criaron grandes manadas y cabalgaban al este a cazar bisontes."}},
+        {"from": 1781, "life": 26, "govText": {"en": "Smallpox reached the Plateau about 1781, before any European did, and killed many; fur traders arrived soon after 1800.", "es": "La viruela llegó a la meseta hacia 1781, antes que cualquier europeo, y mató a muchos; los peleteros llegaron poco después de 1800."}}
+      ],
+      "sources": [
+        "Walker (ed.), Handbook of North American Indians, Vol. 12: Plateau (1998)",
+        "Trigger and Washburn (eds.), The Cambridge History of the Native Peoples of the Americas, Vol. I: North America (1996)",
+        "Steckel and Rose (eds.), The Backbone of History: Health and Nutrition in the Western Hemisphere (2002)"
+      ]
+    },
+    {
+      "id": "california",
+      "name": {"en": "Peoples of California", "es": "Pueblos de California"},
+      "names": ["Pomo", "Yokuts", "Miwok", "Chumash", "Costanoan", "Patwin", "Luiseno", "Cahulia", "Serano", "Kawahsu", "Maiou", "Saunan", "Kamia"],
+      "areas": [[-124.5, 38, -119.8, 42], [-123.5, 34.3, -117.8, 38], [-121, 32.4, -115.6, 35]],
+      "from": 1492,
+      "to": 1800,
+      "base": {
+        "gov": "chiefdom",
+        "govText": {"en": "Hundreds of small independent 'tribelets' of a few hundred people, each under a headman, often hereditary, who settled disputes and held feasts.", "es": "Cientos de pequeños grupos independientes de unos cientos de personas, cada uno bajo un jefe, a menudo hereditario, que resolvía disputas."},
+        "food": "foraging",
+        "foodText": {"en": "Acorns ground and leached into mush and bread, salmon, deer, rabbits, shellfish and seeds; the land was kept rich with controlled burning.", "es": "Bellotas molidas y lavadas para hacer atole y pan, salmón, venado, conejos, mariscos y semillas; la tierra se cuidaba con quemas controladas."},
+        "family": "other",
+        "langs": [{"en": "Pomo", "es": "pomo"}, {"en": "Yokuts", "es": "yokuts"}, {"en": "Miwok", "es": "miwok"}, {"en": "Chumash", "es": "chumash"}, {"en": "Ohlone", "es": "ohlone"}],
+        "beliefs": {"en": "Creator figures like Coyote and Eagle, shamans who cured with songs, secret societies and dances; Chumash rock paintings.", "es": "Creadores como Coyote y Águila, chamanes que curaban con cantos, sociedades secretas y danzas; pinturas rupestres chumash."},
+        "women": {"en": "Women gathered and ground the acorns, the staple, and wove some of the finest baskets in the world; some groups had women chiefs and shamans.", "es": "Las mujeres recolectaban y molían las bellotas, el alimento básico, y tejían algunas de las mejores cestas del mundo; algunos grupos tenían jefas y chamanas."},
+        "daily": {"en": "Gathering acorns in autumn, grinding them in stone mortars and washing out the bitterness; fishing, trading shell-bead money and dancing. Life was settled and fairly secure for some 300,000 people.", "es": "Recoger bellotas en otoño, molerlas en morteros de piedra y lavar su amargor; pescar, comerciar con dinero de cuentas de concha y bailar. Unas 300.000 personas llevaban una vida estable y bastante segura."},
+        "life": 33,
+        "adult": 55,
+        "child": 35,
+        "gdp": 650,
+        "literacy": 0,
+        "height": 165,
+        "unfree": 0,
+        "war": 1,
+        "pop": 300000
+      },
+      "eras": [
+        {"from": 1492},
+        {"from": 1769, "gov": "colony", "life": 22, "war": 2, "unfree": 40, "pop": 150000, "govText": {"en": "From 1769 Spanish missions gathered people into adobe compounds to work fields and herds; runaways were hunted down and flogged.", "es": "Desde 1769 las misiones españolas reunieron a la gente en recintos de adobe para trabajar campos y rebaños; a los fugitivos los perseguían y azotaban."}, "daily": {"en": "Mission Indians worked under the friars' bells and slept in locked dormitories; measles, syphilis and poor food killed many more than were born.", "es": "Los indígenas de las misiones trabajaban al son de las campanas y dormían en dormitorios cerrados; el sarampión, la sífilis y la mala comida mataban a más de los que nacían."}}
+      ],
+      "sources": [
+        "Kroeber, Handbook of the Indians of California (1925)",
+        "Heizer (ed.), Handbook of North American Indians, Vol. 8: California (1978)",
+        "Cook, The Population of the California Indians, 1769–1970 (1976)"
+      ]
+    },
+    {
+      "id": "great-basin",
+      "name": {"en": "Peoples of the Great Basin and the desert West", "es": "Pueblos de la Gran Cuenca y del desierto del Oeste"},
+      "names": ["Desert hunter-gatherers", "Shoshoni", "Northern Paiute", "Southern Paiute", "Ute"],
+      "from": -1500,
+      "to": 1800,
+      "base": {
+        "gov": "band",
+        "govText": {"en": "Families moved on their own most of the year and joined into bands for rabbit drives and pine-nut harvests, under a 'talker' with no real power.", "es": "Las familias andaban solas casi todo el año y se unían en bandas para cazar conejos y cosechar piñones, bajo un 'orador' sin poder real."},
+        "food": "foraging",
+        "foodText": {"en": "Pine nuts, grass seeds and roots, rabbits, pronghorn, ducks, fish from desert lakes, even grasshoppers; seeds ground on flat stones.", "es": "Piñones, semillas de pasto y raíces, conejos, berrendos, patos, peces de lagos del desierto, hasta saltamontes; semillas molidas en piedras."},
+        "family": "uto-aztecan",
+        "langs": [{"en": "Shoshone", "es": "shoshone"}, {"en": "Northern Paiute", "es": "paiute del norte"}, {"en": "Southern Paiute", "es": "paiute del sur"}, {"en": "Ute", "es": "ute"}],
+        "beliefs": {"en": "Coyote and Wolf in creation stories; shamans with power from dreams; round dances to bring rain and plenty.", "es": "Coyote y Lobo en los relatos de la creación; chamanes con poder de los sueños; danzas en círculo para atraer lluvia y abundancia."},
+        "women": {"en": "Women gathered most of the food, wove baskets for seeds and water and built the brush houses; families were close and fairly equal.", "es": "Las mujeres recolectaban casi todo el alimento, tejían cestas para semillas y agua y construían las chozas; las familias eran unidas y bastante iguales."},
+        "daily": {"en": "Walking the desert with the seasons: seeds in summer, pine nuts in autumn, winters in brush or bark huts near stored food. Rabbit drives with long nets brought families together; water decided where you could be.", "es": "Recorrer el desierto según la estación: semillas en verano, piñones en otoño, inviernos en chozas cerca de la comida guardada. Las cacerías de conejos con largas redes reunían a las familias; el agua decidía dónde estar."},
+        "life": 31,
+        "adult": 52,
+        "child": 40,
+        "gdp": 550,
+        "literacy": 0,
+        "height": 164,
+        "unfree": 0,
+        "war": 1
+      },
+      "eras": [
+        {"from": -1500, "family": "other", "langs": [{"en": "Unknown languages", "es": "lenguas desconocidas"}], "govText": {"en": "Small bands of desert foragers; in the south, a few families had begun to plant maize brought from Mexico.", "es": "Pequeñas bandas de recolectores del desierto; en el sur, algunas familias ya sembraban maíz llegado de México."}},
+        {"from": 200, "family": "other", "langs": [{"en": "Unknown languages", "es": "lenguas desconocidas"}], "gdp": 600, "govText": {"en": "Foragers in the north; in the south and in Utah, villages of maize farmers: the early Hohokam with canals, the Mogollon, the Basketmakers and the Fremont.", "es": "Recolectores en el norte; en el sur y en Utah, aldeas de agricultores de maíz: los primeros hohokam con canales, los mogollón, los cesteros y los fremont."}},
+        {"from": 1000},
+        {"from": 1700, "war": 2, "unfree": 3, "height": 166, "govText": {"en": "Ute and Shoshone bands took up horses and raided widely; Ute raiders seized Paiute children to sell as servants in New Mexico.", "es": "Bandas ute y shoshone adoptaron el caballo y atacaban lejos; los ute capturaban niños paiute para venderlos como sirvientes en Nuevo México."}}
+      ],
+      "sources": [
+        "d'Azevedo (ed.), Handbook of North American Indians, Vol. 11: Great Basin (1986)",
+        "Steward, Basin-Plateau Aboriginal Sociopolitical Groups (1938)",
+        "Steckel and Rose (eds.), The Backbone of History: Health and Nutrition in the Western Hemisphere (2002)"
+      ],
+      "areas": [[-121, 35, -105.5, 44.5]]
+    },
+    {
+      "id": "pueblo",
+      "name": {"en": "The Ancestral Puebloans and the Pueblos", "es": "Los ancestrales pueblo y los pueblos"},
+      "names": ["Anasazi", "Mogollon", "Hopi", "Hopie", "Zuni", "Tano", "Pewa", "Riro", "Pueblos", "Shiwinna (Zuni)", "Hopitutskwa"],
+      "from": 700,
+      "to": 1800,
+      "base": {
+        "gov": "theocracy",
+        "govText": {"en": "Farming villages of stone and adobe rooms, run by councils of religious leaders and clan elders; around 900 Chaco Canyon became a great centre.", "es": "Aldeas agrícolas de cuartos de piedra y adobe, gobernadas por consejos de líderes religiosos y ancianos de clan; hacia 900 el cañón del Chaco fue un gran centro."},
+        "food": "maize",
+        "foodText": {"en": "Maize ground on stone metates into flat breads and gruel, beans, squash, wild greens, rabbits and turkeys; food stored against drought.", "es": "Maíz molido en metates para tortillas delgadas y atole, frijoles, calabaza, quelites, conejos y guajolotes; comida guardada contra la sequía."},
+        "family": "other",
+        "langs": [{"en": "Ancestral Pueblo languages", "es": "lenguas de los ancestrales pueblo"}],
+        "beliefs": {"en": "Kachina spirits who brought rain, ceremonies in round underground kivas, and the Sun and the Earth as parents of the people.", "es": "Espíritus kachina que traían la lluvia, ceremonias en kivas redondas subterráneas, y el Sol y la Tierra como padres del pueblo."},
+        "women": {"en": "Among many Pueblos women owned the houses and fields, passed down through mothers; they ground maize for hours a day and made fine pottery.", "es": "En muchos pueblos las mujeres eran dueñas de casas y campos, heredados por línea materna; molían maíz horas al día y hacían cerámica fina."},
+        "daily": {"en": "Long hours grinding maize on stone, hoeing fields watered by summer rains and floods, building and plastering rooms. Droughts were feared; people lived close together in apartment-like villages.", "es": "Largas horas moliendo maíz, cultivando campos regados por lluvias y crecidas de verano, construyendo y revocando cuartos. Se temía la sequía; la gente vivía junta en aldeas como edificios de departamentos."},
+        "life": 28,
+        "adult": 48,
+        "child": 42,
+        "gdp": 650,
+        "literacy": 0,
+        "height": 163,
+        "unfree": 0,
+        "war": 1
+      },
+      "eras": [
+        {"from": 700, "pop": 50000},
+        {"from": 1300, "family": "other", "langs": [{"en": "Hopi", "es": "hopi"}, {"en": "Zuni", "es": "zuñi"}, {"en": "Keres", "es": "keres"}, {"en": "Tewa", "es": "tewa"}, {"en": "Tiwa", "es": "tiwa"}], "govText": {"en": "After droughts around 1280–1300, people left the Four Corners for large towns on the Rio Grande, at Zuni and on the Hopi mesas, each one independent.", "es": "Tras las sequías de 1280–1300, la gente dejó las Cuatro Esquinas por grandes pueblos en el río Bravo, Zuñi y las mesas hopi, cada uno independiente."}, "pop": 70000},
+        {"from": 1598, "gov": "colony", "life": 24, "war": 2, "unfree": 15, "govText": {"en": "Spanish settlers from 1598 took tribute in maize and blankets and forced labour; friars banned kachina dances; Acoma was burned in 1599.", "es": "Los colonos españoles desde 1598 cobraban tributo en maíz y mantas y trabajo forzado; los frailes prohibieron las danzas kachina; Acoma fue quemada en 1599."}, "beliefs": {"en": "Catholic missions were built in most pueblos, but kachina ceremonies went on in secret in the kivas.", "es": "Se levantaron misiones católicas en casi todos los pueblos, pero las ceremonias kachina siguieron en secreto en las kivas."}, "pop": 40000},
+        {"from": 1680, "war": 2, "unfree": 5, "govText": {"en": "In 1680 the Pueblos rose together and drove the Spaniards out for twelve years; after 1692 they returned, with less forced labour.", "es": "En 1680 los pueblos se alzaron juntos y expulsaron a los españoles por doce años; volvieron tras 1692, con menos trabajo forzado."}}
+      ],
+      "sources": [
+        "Lekson, A History of the Ancient Southwest (2008)",
+        "Cordell, Archaeology of the Southwest (2nd ed. 1997)",
+        "Ortiz (ed.), Handbook of North American Indians, Vol. 9: Southwest (1979)",
+        "Steckel and Rose (eds.), The Backbone of History: Health and Nutrition in the Western Hemisphere (2002)"
+      ]
+    },
+    {
+      "id": "apache-navajo",
+      "name": {"en": "The Apache and the Navajo", "es": "Los apaches y los navajos"},
+      "names": ["Apache", "Navajo", "Navaho", "Mescalero", "Jicarilla", "Chiricahua", "Lipan", "Diné Bikéyah", "Jicarilla Apache", "Mescalero Apache", "Chiricahua Apache", "Ndee/Nnēē: (Western Apache)", "San Carlos Apache", "White Mountain Apache"],
+      "from": 1492,
+      "to": 1800,
+      "base": {
+        "gov": "band",
+        "govText": {"en": "Local groups of related families led by a respected headman, with no tribe-wide ruler; ties through the mother bound families together.", "es": "Grupos locales de familias emparentadas guiados por un jefe respetado, sin un gobernante de toda la tribu; el parentesco materno unía a las familias."},
+        "food": "foraging",
+        "foodText": {"en": "Bison, deer and pronghorn, agave hearts roasted in pits, mesquite beans, piñon nuts and wild seeds, plus maize from small fields or trade.", "es": "Bisonte, venado y berrendo, corazones de agave asados en hoyos, vainas de mezquite, piñones y semillas, y maíz de pequeñas milpas o del comercio."},
+        "family": "na-dene",
+        "langs": [{"en": "Navajo", "es": "navajo"}, {"en": "Western Apache", "es": "apache occidental"}, {"en": "Chiricahua", "es": "chiricahua"}, {"en": "Mescalero", "es": "mescalero"}, {"en": "Jicarilla", "es": "jicarilla"}],
+        "beliefs": {"en": "Holy People and Changing Woman; the girls' coming-of-age rite; Mountain Spirit dancers; healing chants and sand paintings.", "es": "Gente Sagrada y la Mujer Cambiante; la ceremonia de paso de las niñas; danzantes de los Espíritus de la Montaña; cantos y pinturas de arena."},
+        "women": {"en": "Couples lived near the wife's mother, and women owned the household goods; a girl's puberty ceremony was the great feast of the year.", "es": "Las parejas vivían cerca de la madre de la esposa, y las mujeres eran dueñas de los bienes de la casa; la ceremonia de pubertad era la gran fiesta."},
+        "daily": {"en": "Camps of brush wickiups or earth-covered hogans; men hunted, women gathered and roasted agave; meat and hides were traded for Pueblo maize, cotton and pottery.", "es": "Campamentos de chozas de ramas o de hogans cubiertos de tierra; los hombres cazaban y las mujeres recolectaban y asaban agave; carne y pieles se cambiaban por maíz y algodón de los pueblos."},
+        "life": 31,
+        "adult": 52,
+        "child": 40,
+        "gdp": 600,
+        "literacy": 0,
+        "height": 168,
+        "unfree": 0,
+        "war": 2
+      },
+      "eras": [
+        {"from": 1492},
+        {"from": 1640, "unfree": 5, "govText": {"en": "Navajo families began to herd Spanish sheep and goats and weave wool; Apache bands raided Spanish ranches for horses and were raided for slaves.", "es": "Familias navajo empezaron a criar ovejas y cabras y a tejer lana; bandas apaches asaltaban ranchos españoles por caballos y sufrían cacerías de esclavos."}},
+        {"from": 1720, "war": 3, "unfree": 5, "govText": {"en": "Mounted Comanche drove the Apache off the southern Plains; Apache raids reached deep into Sonora and Chihuahua, and captives were taken on all sides.", "es": "Los comanches a caballo expulsaron a los apaches de las llanuras del sur; los apaches atacaban hasta Sonora y Chihuahua, y todos tomaban cautivos."}}
+      ],
+      "sources": [
+        "Opler, An Apache Life-Way (1941)",
+        "Ortiz (ed.), Handbook of North American Indians, Vol. 10: Southwest (1983)",
+        "Spicer, Cycles of Conquest (1962)"
+      ]
+    },
+    {
+      "id": "sonoran-farmers",
+      "name": {"en": "Farming peoples of the Sonoran desert and the Sierra Madre", "es": "Pueblos agricultores del desierto de Sonora y la Sierra Madre"},
+      "names": ["Pima", "Papago", "Yuma", "Havasupai", "Walapai", "Yavapai", "Cahitas", "Tepehuane", "Acaxea", "Xecora", "Nayarit"],
+      "areas": [[-115, 31, -103, 37], [-116, 22, -103, 31]],
+      "from": 1492,
+      "to": 1800,
+      "base": {
+        "gov": "chiefdom",
+        "govText": {"en": "Villages of farmers led by headmen and councils of elders; in war several villages joined. The Yaqui and Mayo had dense river towns.", "es": "Aldeas de agricultores guiadas por jefes y consejos de ancianos; en la guerra se unían varias aldeas. Los yaquis y mayos tenían pueblos densos."},
+        "food": "maize",
+        "foodText": {"en": "Maize, beans and squash in river floodplains, saguaro fruit, mesquite pods and agave; desert peoples ate cactus fruit, rabbits and deer.", "es": "Maíz, frijol y calabaza en las vegas de los ríos, pitayas de sahuaro, mezquite y agave; los del desierto comían tunas, conejos y venados."},
+        "family": "uto-aztecan",
+        "langs": [{"en": "O'odham", "es": "o'odham"}, {"en": "Yaqui", "es": "yaqui"}, {"en": "Mayo", "es": "mayo"}, {"en": "Rarámuri", "es": "rarámuri"}, {"en": "Quechan", "es": "quechan"}],
+        "beliefs": {"en": "Rain ceremonies with saguaro wine, deer dancers among the Yaqui and Mayo, and shamans who healed with songs and tobacco smoke.", "es": "Ceremonias de lluvia con vino de sahuaro, danzantes del venado entre yaquis y mayos, y curanderos que sanaban con cantos y tabaco."},
+        "women": {"en": "Women gathered desert foods, ground maize and made pottery and baskets; marriages joined families, and land was worked by kin groups.", "es": "Las mujeres recolectaban frutos del desierto, molían maíz y hacían cerámica y cestas; el matrimonio unía familias y la tierra se trabajaba en parentela."},
+        "daily": {"en": "Planting in the river floodplains after the summer floods or rains, gathering cactus fruit in early summer, hunting deer and rabbits. Villages of brush-and-mud houses, with a round house for meetings.", "es": "Sembrar en las vegas tras las crecidas o lluvias de verano, recoger pitayas al comenzar el verano, cazar venados y conejos. Aldeas de casas de ramas y lodo, con una casa redonda para reunirse."},
+        "life": 29,
+        "adult": 50,
+        "child": 40,
+        "gdp": 650,
+        "literacy": 0,
+        "height": 165,
+        "unfree": 0,
+        "war": 1
+      },
+      "eras": [
+        {"from": 1492},
+        {"from": 1600, "life": 25, "war": 2, "unfree": 5, "govText": {"en": "Spanish mining towns and Jesuit missions spread north; the Acaxee (1601) and Tepehuán (1616) rose against them, and epidemics struck.", "es": "Reales de minas y misiones jesuitas avanzaron al norte; los acaxees (1601) y tepehuanes (1616) se rebelaron, y llegaron las epidemias."}},
+        {"from": 1687, "war": 2, "govText": {"en": "Jesuit missions among the Pima under Father Kino brought wheat and cattle; mines pulled men into labour and Apache raids came from the north.", "es": "Las misiones jesuitas entre los pimas con el padre Kino trajeron trigo y ganado; las minas exigían trabajo y del norte llegaban ataques apaches."}}
+      ],
+      "sources": [
+        "Spicer, Cycles of Conquest: The Impact of Spain, Mexico, and the United States on the Indians of the Southwest, 1533–1960 (1962)",
+        "Fish and Fish (eds.), The Hohokam Millennium (2007)",
+        "Gerhard, The North Frontier of New Spain (1982)"
+      ]
+    },
+    {
+      "id": "chichimecs",
+      "name": {"en": "Chichimecs and the foragers of northern Mexico", "es": "Chichimecas y recolectores del norte de México"},
+      "names": ["Coahuiltec", "Guachichiles", "Zacatecs", "Cochimí", "Guachimis", "Tamalipueca", "Chisos", "Toboso", "Irritilas", "Lagunero", "Janabres", "Pisones", "Maratines", "Tancalba", "Guamar / Pecchichitane"],
+      "areas": [[-103.6, 22.3, -96.5, 31], [-102.5, 21.1, -99.3, 22.3], [-117.5, 27.5, -115.2, 32.4], [-115.2, 27.5, -110.8, 30], [-115.5, 22.5, -109.5, 26], [-115.5, 26, -111, 27.5]],
+      "from": 1492,
+      "to": 1800,
+      "base": {
+        "gov": "band",
+        "govText": {"en": "Bands of related families under war leaders, allied or at war with neighbours; no towns or kings. The Aztecs called them all Chichimecs.", "es": "Bandas de familias emparentadas bajo jefes guerreros, aliadas o en guerra con sus vecinos; sin pueblos ni reyes. Los mexicas los llamaban chichimecas."},
+        "food": "foraging",
+        "foodText": {"en": "Mesquite pods, prickly pears and nopal pads, agave roasted in pits, roots, deer, rabbits and lizards; fish and shellfish on the coasts.", "es": "Vainas de mezquite, tunas y nopales, agave asado en hoyos, raíces, venados, conejos y lagartijas; pescado y mariscos en las costas."},
+        "family": "other",
+        "langs": [{"en": "Guachichil", "es": "guachichil"}, {"en": "Pame", "es": "pame"}, {"en": "Coahuilteco", "es": "coahuilteco"}, {"en": "Cochimí", "es": "cochimí"}, {"en": "Zacateco", "es": "zacateco"}],
+        "beliefs": {"en": "Peyote rites and all-night dances around fires; shamans; few temples or idols, which surprised the Spaniards.", "es": "Ritos con peyote y danzas nocturnas alrededor del fuego; chamanes; pocos templos o ídolos, lo que sorprendía a los españoles."},
+        "women": {"en": "Women gathered and carried most of the food, and their babies, on long walks; in war they were often taken captive. Little else is recorded.", "es": "Las mujeres recolectaban y cargaban casi toda la comida, y a sus hijos, en largas caminatas; en la guerra solían ser capturadas. Poco más se registró."},
+        "daily": {"en": "Moving camp from one water hole to the next, harvesting prickly pears in summer and mesquite in autumn, hunting with bows; light huts of brush and mats. Dry years brought hunger.", "es": "Mover el campamento de un aguaje a otro, cosechar tunas en verano y mezquite en otoño, cazar con arco; chozas ligeras de ramas y petates. Los años secos traían hambre."},
+        "life": 30,
+        "adult": 52,
+        "child": 40,
+        "gdp": 550,
+        "literacy": 0,
+        "height": 165,
+        "unfree": 0,
+        "war": 2
+      },
+      "eras": [
+        {"from": 1492},
+        {"from": 1550, "war": 3, "life": 26, "unfree": 5, "govText": {"en": "Silver towns like Zacatecas and cattle ranches took their land; their raids began the Chichimec War, and Spaniards enslaved the captives.", "es": "Reales de plata como Zacatecas y estancias ganaderas les quitaron la tierra; sus ataques iniciaron la Guerra Chichimeca y los españoles esclavizaron a los cautivos."}},
+        {"from": 1590, "war": 2, "life": 25, "govText": {"en": "Peace was bought with food, clothes and land; Tlaxcalan settlers and missions moved in; disease and slave raids emptied the desert of many peoples.", "es": "La paz se compró con comida, ropa y tierras; llegaron colonos tlaxcaltecas y misiones; las epidemias y las capturas vaciaron el desierto de muchos pueblos."}}
+      ],
+      "sources": [
+        "Powell, Soldiers, Indians and Silver: The Northward Advance of New Spain, 1550–1600 (1952)",
+        "Gerhard, The North Frontier of New Spain (1982)",
+        "Spicer, Cycles of Conquest (1962)"
+      ]
+    },
+    {
+      "id": "plains",
+      "name": {"en": "Bison hunters of the Great Plains", "es": "Cazadores de bisontes de las Grandes Llanuras"},
+      "names": ["Plain bison hunters", "Comanche", "Kiowa", "Arapaho", "Cheyenne", "Crow", "Teton", "Blackfoot", "Assiniboin", "Gros Ventre", "Aaniiih", "Yankton", "Yankontai", "Tonkawa"],
+      "areas": [[-116.5, 29, -94.5, 54]],
+      "from": -1500,
+      "to": 1800,
+      "base": {
+        "gov": "band",
+        "govText": {"en": "Bands of related families who joined in summer for big bison hunts; leaders were respected hunters and elders, and councils of men decided.", "es": "Bandas de familias emparentadas que se juntaban en verano para grandes cacerías de bisontes; guiaban cazadores y ancianos, y decidían consejos de hombres."},
+        "food": "foraging",
+        "foodText": {"en": "Bison above all: fresh, dried into jerky or pounded into pemmican with fat and berries; also elk, pronghorn, prairie turnips and berries.", "es": "Bisonte sobre todo: fresco, seco o machacado en pemmican con grasa y bayas; también uapití, berrendo, nabos de la pradera y bayas."},
+        "family": "other",
+        "langs": [{"en": "Unknown languages", "es": "lenguas desconocidas"}],
+        "beliefs": {"en": "Spirits of the sky, the sun and animals; vision quests alone on hills; medicine wheels of stones on the northern Plains.", "es": "Espíritus del cielo, el sol y los animales; búsquedas de visión a solas en los cerros; grandes círculos de piedras en las llanuras del norte."},
+        "women": {"en": "Women butchered the bison, dried the meat, tanned the hides and made and owned the tipis; men hunted. Work was hard for both.", "es": "Las mujeres destazaban el bisonte, secaban la carne, curtían las pieles y hacían y poseían los tipis; los hombres cazaban. El trabajo era duro para ambos."},
+        "daily": {"en": "Walking with packs and dog-drawn travois to follow the herds; driving bison over cliffs or into pounds, then days of cutting and drying meat. Hide tents had to be light enough for dogs to pull.", "es": "Caminar con cargas y perros que arrastraban travois tras las manadas; empujar bisontes por despeñaderos o a corrales y luego días de cortar y secar carne. Las tiendas debían ser ligeras para los perros."},
+        "life": 32,
+        "adult": 55,
+        "child": 38,
+        "gdp": 600,
+        "literacy": 0,
+        "height": 170,
+        "unfree": 0,
+        "war": 1
+      },
+      "eras": [
+        {"from": -1500},
+        {"from": 900, "family": "siouan", "langs": [{"en": "Siouan languages", "es": "lenguas siux"}, {"en": "Caddoan languages", "es": "lenguas caddo"}, {"en": "Algonquian languages", "es": "lenguas algonquinas"}], "govText": {"en": "Along the rivers, villages of earth lodges grew maize, beans and squash under chiefs; out on the high plains, bands still hunted on foot.", "es": "Junto a los ríos, aldeas de casas de tierra cultivaban maíz, frijol y calabaza bajo jefes; en las llanuras altas, las bandas seguían cazando a pie."}},
+        {"from": 1492, "family": "siouan", "langs": [{"en": "Blackfoot", "es": "pies negros"}, {"en": "Lakota", "es": "lakota"}, {"en": "Crow", "es": "crow"}, {"en": "Plains Apache", "es": "apache de las llanuras"}, {"en": "Shoshone", "es": "shoshone"}]},
+        {"from": 1700, "family": "siouan", "langs": [{"en": "Lakota", "es": "lakota"}, {"en": "Comanche", "es": "comanche"}, {"en": "Blackfoot", "es": "pies negros"}, {"en": "Crow", "es": "crow"}, {"en": "Kiowa", "es": "kiowa"}], "height": 172, "gdp": 700, "war": 2, "govText": {"en": "Horses from the Spanish colonies spread north after the Pueblo Revolt of 1680; mounted Comanche and Shoshone ruled the plains, and guns came from the east.", "es": "Los caballos de las colonias españolas se extendieron al norte tras 1680; comanches y shoshones a caballo dominaban las llanuras, y del este llegaban armas."}, "daily": {"en": "Mounted hunters killed more bison and moved faster; tipis grew bigger, wealth was counted in horses, and raids for horses and captives became frequent.", "es": "A caballo se cazaban más bisontes y se viajaba más rápido; los tipis crecieron, la riqueza se medía en caballos y los asaltos por caballos y cautivos se hicieron frecuentes."}, "unfree": 3},
+        {"from": 1780, "family": "siouan", "langs": [{"en": "Lakota", "es": "lakota"}, {"en": "Comanche", "es": "comanche"}, {"en": "Blackfoot", "es": "pies negros"}, {"en": "Cheyenne", "es": "cheyene"}, {"en": "Kiowa", "es": "kiowa"}], "life": 25, "war": 2, "height": 172, "gdp": 700, "unfree": 3, "govText": {"en": "Smallpox in 1780–1782 killed perhaps half of many Plains peoples; the Lakota pushed west with horses and guns.", "es": "La viruela de 1780–1782 mató quizá a la mitad de muchos pueblos de las llanuras; los lakota avanzaron al oeste con caballos y armas."}}
+      ],
+      "sources": [
+        "Wood (ed.), Archaeology on the Great Plains (1998)",
+        "DeMallie (ed.), Handbook of North American Indians, Vol. 13: Plains (2001)",
+        "Hämäläinen, The Comanche Empire (2008)",
+        "Steckel and Prince, 'Tallest in the World: Native Americans of the Great Plains in the Nineteenth Century', American Economic Review 91 (2001)"
+      ]
+    },
+    {
+      "id": "prairie-villagers",
+      "name": {"en": "Village farmers of the prairies", "es": "Aldeas agrícolas de las praderas"},
+      "names": ["Pawnee", "Wichita", "Osage", "Kansa", "Omaha", "Ponca", "Oto", "Missouri", "Iowa", "Arikara", "Mandan"],
+      "areas": [[-100.5, 32.5, -94.5, 48]],
+      "from": 1492,
+      "to": 1800,
+      "base": {
+        "gov": "chiefdom",
+        "govText": {"en": "Towns of earth lodges or grass houses under hereditary chiefs and councils; sacred bundles kept by leading families gave authority.", "es": "Pueblos de casas de tierra o de pasto bajo jefes hereditarios y consejos; los envoltorios sagrados de las familias principales daban autoridad."},
+        "food": "maize",
+        "foodText": {"en": "Maize, beans, squash and sunflowers grown by women in river bottoms, plus dried bison meat from the summer and winter hunts.", "es": "Maíz, frijol, calabaza y girasol cultivados por las mujeres en las vegas, y carne seca de bisonte de las cacerías de verano e invierno."},
+        "family": "siouan",
+        "langs": [{"en": "Pawnee", "es": "pawnee"}, {"en": "Wichita", "es": "wichita"}, {"en": "Osage", "es": "osage"}, {"en": "Omaha", "es": "omaha"}, {"en": "Mandan", "es": "mandan"}],
+        "beliefs": {"en": "Morning Star and Evening Star among the Pawnee, sacred bundles and pipes, and long ceremonies to renew the world and the harvest.", "es": "Estrella de la Mañana y de la Tarde entre los pawnee, envoltorios y pipas sagradas, y largas ceremonias para renovar el mundo y la cosecha."},
+        "women": {"en": "Women owned the fields, the crops and often the lodges, passed from mother to daughter among the Mandan; they also built the earth lodges.", "es": "Las mujeres eran dueñas de los campos, las cosechas y a menudo de las casas, heredadas de madre a hija entre los mandan; también las construían."},
+        "daily": {"en": "Spring planting and summer hoeing near the village, then the whole town packed up for the bison hunt on foot, with dogs. Earth lodges held several families, with pits full of dried maize.", "es": "Siembra en primavera y deshierbe en verano cerca de la aldea; luego todo el pueblo partía a cazar bisontes, a pie y con perros. Las casas de tierra albergaban varias familias y fosas llenas de maíz seco."},
+        "life": 31,
+        "adult": 53,
+        "child": 40,
+        "gdp": 650,
+        "literacy": 0,
+        "height": 170,
+        "unfree": 0,
+        "war": 1
+      },
+      "eras": [
+        {"from": 1492},
+        {"from": 1700, "war": 2, "unfree": 3, "height": 171, "govText": {"en": "Horses and French guns changed the prairies: the Osage became a great power, selling furs and captives to French traders.", "es": "Los caballos y las armas francesas cambiaron las praderas: los osage se volvieron una gran potencia que vendía pieles y cautivos a los franceses."}},
+        {"from": 1780, "life": 24, "war": 2, "unfree": 3, "govText": {"en": "Smallpox in 1780–1782 devastated the river towns of the Arikara and Mandan; the Lakota pressed on them from the east.", "es": "La viruela de 1780–1782 devastó los pueblos ribereños de los arikara y mandan; los lakota los presionaban desde el este."}}
+      ],
+      "sources": [
+        "Wedel, Prehistoric Man on the Great Plains (1961)",
+        "DeMallie (ed.), Handbook of North American Indians, Vol. 13: Plains (2001)",
+        "Bowers, Mandan Social and Ceremonial Organization (1950)",
+        "Steckel and Rose (eds.), The Backbone of History: Health and Nutrition in the Western Hemisphere (2002)"
+      ]
+    },
+    {
+      "id": "eastern-woodlands",
+      "name": {"en": "Peoples of the Eastern Woodlands", "es": "Pueblos de los bosques del este"},
+      "names": ["Eastern North American hunter-gatherers", "Poverty point culture"],
+      "from": -1500,
+      "to": 1400,
+      "base": {
+        "gov": "band",
+        "govText": {"en": "Bands and small communities of related families; around 1500 BC people at Poverty Point in Louisiana built huge earth rings and mounds.", "es": "Bandas y pequeñas comunidades de familias emparentadas; hacia 1500 a. C. en Poverty Point, Luisiana, se levantaron enormes anillos y montículos de tierra."},
+        "food": "foraging",
+        "foodText": {"en": "Deer, turkey, fish and mussels, hickory nuts and acorns, plus crops first grown here: squash, sunflower, goosefoot and marsh elder.", "es": "Venado, guajolote, peces y mejillones, nueces y bellotas, y cultivos nacidos aquí: calabaza, girasol, quenopodio y saúco de pantano."},
+        "family": "other",
+        "langs": [{"en": "Unknown languages", "es": "lenguas desconocidas"}],
+        "beliefs": {"en": "Burials with red ochre, copper and stone ornaments; spirits of animals and places; shells and copper traded far for rituals.", "es": "Entierros con ocre rojo, cobre y adornos de piedra; espíritus de animales y lugares; comercio lejano de conchas y cobre para rituales."},
+        "women": {"en": "Women probably tended the first gardens of native seed plants, gathered nuts and made pottery and clothes; little is known of their status.", "es": "Probablemente las mujeres cuidaban los primeros huertos de semillas nativas, recolectaban nueces y hacían cerámica y ropa; poco se sabe de su posición."},
+        "daily": {"en": "A yearly round of camps by rivers and shellfish beds, nut harvests in the autumn forests and deer hunting with spear-throwers; meetings at big sites brought distant bands together.", "es": "Un ciclo anual de campamentos junto a ríos y bancos de conchas, cosecha de nueces en los bosques de otoño y caza de venados con lanzadardos; los grandes sitios reunían a bandas lejanas."},
+        "life": 31,
+        "adult": 53,
+        "child": 38,
+        "gdp": 600,
+        "literacy": 0,
+        "height": 168,
+        "unfree": 0,
+        "war": 1
+      },
+      "eras": [
+        {"from": -1500},
+        {"from": -1000, "govText": {"en": "Small communities of related families; people began to make pottery and to bury their leaders in low earth mounds.", "es": "Pequeñas comunidades de familias emparentadas; empezaron a hacer cerámica y a enterrar a sus líderes en montículos bajos."}},
+        {"from": 500, "gov": "chiefdom", "war": 2, "govText": {"en": "Villages grew bigger and more settled; the bow and arrow arrived, maize began to be planted, and fighting between villages became more common.", "es": "Las aldeas crecieron y se asentaron; llegó el arco y la flecha, se empezó a sembrar maíz y las peleas entre aldeas fueron más comunes."}},
+        {"from": 900, "gov": "chiefdom", "food": "maize", "gdp": 700, "life": 28, "height": 166, "war": 2, "pop": 1500000, "govText": {"en": "Mississippian chiefdoms of farmers with temple mounds; Cahokia, near today's St Louis, was a town of 10,000–20,000 around 1100 under powerful chiefs.", "es": "Cacicazgos misisipianos de agricultores con montículos-templo; Cahokia, cerca de la actual San Luis, tenía 10.000–20.000 habitantes hacia 1100."}, "foodText": {"en": "Maize, beans and squash with deer, turkeys, fish and nuts; maize made people more numerous, but it also brought more tooth decay and anaemia.", "es": "Maíz, frijol y calabaza con venado, guajolote, peces y nueces; el maíz multiplicó a la gente, pero trajo más caries y anemia."}, "beliefs": {"en": "Chiefs related to the Sun, falcon dancers, Upper and Lower Worlds, sacred fire on the mounds and the chunkey game.", "es": "Jefes emparentados con el Sol, danzantes halcón, Mundos de Arriba y de Abajo, fuego sagrado en los montículos y el juego de chunkey."}, "women": {"en": "Descent passed through mothers in many groups; women farmed the maize fields, and some elite women were buried with great honour.", "es": "En muchos grupos la descendencia era por línea materna; las mujeres cultivaban el maíz y algunas de la élite fueron enterradas con gran honor."}, "daily": {"en": "Farming river bottomlands with stone and shell hoes, carrying basketloads of earth to build mounds, playing chunkey in the plaza; towns walled with log palisades. In the north, Iroquoian villages grew maize too.", "es": "Cultivar las vegas con azadas de piedra y concha, cargar cestos de tierra para los montículos, jugar chunkey en la plaza; pueblos con empalizadas. En el norte, aldeas iroquesas también sembraban maíz."}},
+        {"from": 1350, "gov": "chiefdom", "food": "maize", "gdp": 700, "life": 28, "height": 166, "war": 2, "govText": {"en": "Cahokia was abandoned by 1350; drought and war broke up the largest chiefdoms, and many towns built stronger palisades.", "es": "Cahokia quedó abandonada hacia 1350; la sequía y la guerra deshicieron los mayores cacicazgos y muchos pueblos reforzaron sus empalizadas."}}
+      ],
+      "sources": [
+        "Milner, The Moundbuilders: Ancient Peoples of Eastern North America (2004)",
+        "Pauketat, Cahokia: Ancient America's Great City on the Mississippi (2009)",
+        "Fagan, Ancient North America (4th ed. 2005)",
+        "Steckel and Rose (eds.), The Backbone of History: Health and Nutrition in the Western Hemisphere (2002)"
+      ]
+    },
+    {
+      "id": "woodland-mounds",
+      "name": {"en": "Adena, Hopewell and the Woodland mound builders", "es": "Adena, Hopewell y los constructores de túmulos"},
+      "names": ["Adena Culture", "Hopewell Culture", "Point Peninsula", "Couture Complex", "Goodall Focus", "Saugeen Complex", "Copena", "Miller", "Porter", "Marksville Culture", "Swift Creek Culture", "Fourche Maline Culture", "Mill Creek Culture"],
+      "from": -500,
+      "to": 500,
+      "base": {
+        "gov": "chiefdom",
+        "govText": {"en": "Communities of related families with respected leaders; no towns or kings, but people came together from far around to build mounds.", "es": "Comunidades de familias emparentadas con líderes respetados; sin pueblos ni reyes, pero la gente se juntaba desde lejos para levantar túmulos."},
+        "food": "foraging",
+        "foodText": {"en": "Deer, fish, turkeys, nuts and wild plants, with gardens of native crops: squash, sunflower, goosefoot, knotweed and maygrass.", "es": "Venado, peces, guajolotes, nueces y plantas silvestres, con huertos de cultivos nativos: calabaza, girasol, quenopodio y otras semillas."},
+        "family": "other",
+        "langs": [{"en": "Unknown languages", "es": "lenguas desconocidas"}],
+        "beliefs": {"en": "Honouring the dead with great burial mounds and earthworks, with gifts of copper, mica and shell; shamans wore animal masks.", "es": "Se honraba a los muertos con grandes túmulos y terraplenes, con ofrendas de cobre, mica y concha; los chamanes usaban máscaras de animales."},
+        "women": {"en": "Women probably grew the native seed crops and made the pottery; some women were buried in mounds with rich goods.", "es": "Probablemente las mujeres cultivaban las semillas nativas y hacían la cerámica; algunas fueron enterradas en túmulos con ricas ofrendas."},
+        "daily": {"en": "Small hamlets of a few houses scattered along the rivers; gathering and gardening, hunting deer, and joining others to carry earth for the mounds and hold great ceremonies.", "es": "Caseríos de pocas casas dispersos junto a los ríos; recolectar y cultivar, cazar venados y unirse a otros para cargar tierra para los túmulos y celebrar grandes ceremonias."},
+        "life": 31,
+        "adult": 53,
+        "child": 38,
+        "gdp": 600,
+        "literacy": 0,
+        "height": 168,
+        "unfree": 0,
+        "war": 0
+      },
+      "eras": [
+        {"from": -500},
+        {"from": -100, "govText": {"en": "The Hopewell world: great geometric earthworks like Newark, with traders bringing obsidian from the Rockies, shells from the Gulf and copper from Lake Superior.", "es": "El mundo Hopewell: grandes terraplenes geométricos como Newark, con obsidiana de las Rocosas, conchas del Golfo y cobre del lago Superior."}},
+        {"from": 400, "war": 1, "govText": {"en": "The far-flung Hopewell exchange faded; people lived in larger villages and built fewer great mounds.", "es": "El amplio intercambio Hopewell se apagó; la gente vivía en aldeas más grandes y construía menos túmulos."}}
+      ],
+      "sources": [
+        "Milner, The Moundbuilders: Ancient Peoples of Eastern North America (2004)",
+        "Carr and Case (eds.), Gathering Hopewell (2005)",
+        "Steckel and Rose (eds.), The Backbone of History: Health and Nutrition in the Western Hemisphere (2002)"
+      ]
+    },
+    {
+      "id": "calusa",
+      "name": {"en": "The Calusa and the peoples of south Florida", "es": "Los calusa y los pueblos del sur de Florida"},
+      "names": ["Glades Culture", "Caloosahatchee culture", "Calusa"],
+      "areas": [[-83, 24.5, -79.8, 28.5]],
+      "from": -500,
+      "to": 1600,
+      "base": {
+        "gov": "chiefdom",
+        "govText": {"en": "A powerful chiefdom without farming: a paramount chief at Mound Key ruled the southwest Florida coast and took tribute from distant towns.", "es": "Un poderoso cacicazgo sin agricultura: un jefe supremo en Mound Key gobernaba la costa suroeste de Florida y cobraba tributo a pueblos lejanos."},
+        "food": "fish",
+        "foodText": {"en": "Fish, shellfish, turtles, manatees and deer, palm berries and wild roots; no farming at all, the sea and the mangroves gave plenty.", "es": "Pescado, mariscos, tortugas, manatíes y venados, bayas de palma y raíces silvestres; sin agricultura, el mar y los manglares daban de sobra."},
+        "family": "other",
+        "langs": [{"en": "Calusa", "es": "calusa"}, {"en": "Tequesta", "es": "tequesta"}, {"en": "Mayaimi", "es": "mayaimi"}],
+        "beliefs": {"en": "Each person had three souls; masked processions, temples on shell mounds and carved wooden animal figures.", "es": "Cada persona tenía tres almas; procesiones con máscaras, templos sobre montículos de conchas y figuras de animales talladas en madera."},
+        "women": {"en": "Chiefs took wives from subject towns to seal alliances; women made nets and processed fish and shellfish.", "es": "Los jefes tomaban esposas de los pueblos sometidos para sellar alianzas; las mujeres hacían redes y preparaban pescado y mariscos."},
+        "daily": {"en": "Fishing with palm-fibre nets from canoes, gathering shellfish, building shell mounds and canoe canals; towns of houses on shell ridges, where the chief's house could hold 2,000 people.", "es": "Pescar con redes de fibra de palma desde canoas, recoger mariscos, construir montículos de conchas y canales; pueblos sobre lomas de conchas, donde la casa del jefe cabía 2.000 personas."},
+        "life": 32,
+        "adult": 54,
+        "child": 38,
+        "gdp": 650,
+        "literacy": 0,
+        "height": 168,
+        "unfree": 0,
+        "war": 1,
+        "pop": 20000
+      },
+      "eras": [
+        {"from": -500, "gov": "band", "govText": {"en": "Bands of fishers and gatherers living by the coasts, mangroves and the great swamp of the Everglades.", "es": "Bandas de pescadores y recolectores en las costas, los manglares y el gran pantano de los Everglades."}},
+        {"from": 800},
+        {"from": 1513, "war": 2, "life": 25, "govText": {"en": "Spanish ships brought slave raids and disease; the Calusa drove off Ponce de León in 1521, but their numbers fell steeply.", "es": "Los barcos españoles trajeron cacerías de esclavos y enfermedades; los calusa rechazaron a Ponce de León en 1521, pero su número cayó mucho."}}
+      ],
+      "sources": [
+        "Widmer, The Evolution of the Calusa: A Nonagricultural Chiefdom on the Southwest Florida Coast (1988)",
+        "Marquardt (ed.), Culture and Environment in the Domain of the Calusa (1992)",
+        "Milanich, Florida Indians and the Invasion from Europe (1995)"
+      ]
+    },
+    {
+      "id": "northeast",
+      "name": {"en": "Peoples of the Northeast woodlands", "es": "Pueblos de los bosques del noreste"},
+      "names": ["Huron", "Iroquois", "Erie", "Delaware", "Algonquin", "Abnaki", "Susquehanna", "Mahican", "Pennacook", "Massachusett", "Mi'kma'ki", "Pocumtuk", "Wappynger", "Montana", "Conoy", "Ninticoy", "Potawatomi", "Illinois", "Miami", "Shawnee", "Fox", "Menomini", "Winebago"],
+      "areas": [[-94.5, 36.5, -52, 47.5]],
+      "from": 1492,
+      "to": 1800,
+      "base": {
+        "gov": "chiefdom",
+        "govText": {"en": "Villages and confederacies under chiefs and councils; the Five Nations of the Iroquois League met in a Grand Council, and clan mothers chose the chiefs.", "es": "Aldeas y confederaciones bajo jefes y consejos; las Cinco Naciones iroquesas se reunían en un Gran Consejo y las madres de clan elegían a los jefes."},
+        "food": "maize",
+        "foodText": {"en": "The Three Sisters, maize, beans and squash, with deer, fish, nuts, maple syrup and berries; in the north and on the coast, more hunting and fishing.", "es": "Las Tres Hermanas, maíz, frijol y calabaza, con venado, pescado, nueces, jarabe de arce y bayas; en el norte y la costa, más caza y pesca."},
+        "family": "algic",
+        "langs": [{"en": "Lenape", "es": "lenape"}, {"en": "Mohawk", "es": "mohawk"}, {"en": "Wendat", "es": "wendat"}, {"en": "Massachusett", "es": "massachusett"}, {"en": "Mi'kmaq", "es": "mi'kmaq"}],
+        "beliefs": {"en": "Spirits in all things; the Creator and Sky Woman; giving thanks to the plants and animals; Green Corn feasts; dreams guided life.", "es": "Espíritus en todas las cosas; el Creador y la Mujer del Cielo; dar gracias a plantas y animales; fiestas del maíz verde; los sueños guiaban la vida."},
+        "women": {"en": "Among the Iroquois and Huron, women owned the fields and longhouses, descent ran through mothers, and clan mothers chose and could remove chiefs.", "es": "Entre iroqueses y hurones, las mujeres eran dueñas de campos y casas largas, la descendencia era materna y las madres de clan elegían y destituían jefes."},
+        "daily": {"en": "Women farmed the fields around palisaded villages of bark longhouses, each home to several families; men cleared land, hunted, fished, traded and went to war. Villages moved every 10 to 20 years.", "es": "Las mujeres cultivaban alrededor de aldeas con empalizada y casas largas de corteza, cada una con varias familias; los hombres desmontaban, cazaban, pescaban, comerciaban y guerreaban. Las aldeas se mudaban cada 10 a 20 años."},
+        "life": 30,
+        "adult": 53,
+        "child": 40,
+        "gdp": 650,
+        "literacy": 0,
+        "height": 169,
+        "unfree": 0,
+        "war": 2
+      },
+      "eras": [
+        {"from": 1492},
+        {"from": 1600, "life": 24, "govText": {"en": "Trade with the Dutch, French and English brought iron tools, kettles and guns for beaver furs; new diseases killed half or more in many villages.", "es": "El comercio con holandeses, franceses e ingleses trajo herramientas de hierro, ollas y armas a cambio de castor; las nuevas enfermedades mataron a la mitad o más."}},
+        {"from": 1640, "life": 24, "war": 3, "unfree": 2, "govText": {"en": "The Beaver Wars: the Iroquois League, armed by the Dutch, destroyed the Huron and Erie; in New England, settlers crushed the Pequot and, in 1676, Metacom.", "es": "Las Guerras del Castor: la Liga iroquesa, armada por los holandeses, destruyó a hurones y eries; en Nueva Inglaterra los colonos aplastaron a los pequot y, en 1676, a Metacom."}},
+        {"from": 1701, "life": 27, "war": 2, "govText": {"en": "The Great Peace of Montreal in 1701 ended the Beaver Wars; refugees of many nations rebuilt mixed villages around the Great Lakes, trading furs with the French.", "es": "La Gran Paz de Montreal en 1701 terminó las Guerras del Castor; refugiados de muchas naciones fundaron aldeas mixtas en los Grandes Lagos y comerciaban con los franceses."}},
+        {"from": 1760, "life": 27, "war": 3, "govText": {"en": "British rule after 1760, Pontiac's war in 1763, then the American Revolution, in which American armies burned Iroquois towns; after 1783 most lands were lost.", "es": "Dominio británico desde 1760, guerra de Pontiac en 1763 y luego la Revolución, cuando tropas estadounidenses quemaron pueblos iroqueses; tras 1783 perdieron casi todo."}}
+      ],
+      "sources": [
+        "Trigger (ed.), Handbook of North American Indians, Vol. 15: Northeast (1978)",
+        "Richter, The Ordeal of the Longhouse (1992)",
+        "Trigger, The Children of Aataentsic: A History of the Huron People to 1660 (1976)",
+        "Thornton, American Indian Holocaust and Survival: A Population History since 1492 (1987)"
+      ]
+    },
+    {
+      "id": "southeast",
+      "name": {"en": "Peoples of the Southeast", "es": "Pueblos del sureste"},
+      "names": ["Natchez", "Cherokee", "Catawba", "Muskogee", "Chickasaw", "Choctaw", "Caddo", "Quapaw", "Timucua", "Tunica", "Yuchi", "Hitchiti", "Alabama", "Chtimacha", "Atakapa", "Karankawa", "Apalachee", "Chatot", "Naniaho", "Knucati", "Biloxi", "Houma", "Cusabo", "Tutelo"],
+      "areas": [[-97.5, 24.5, -75.5, 36.5]],
+      "from": 1492,
+      "to": 1800,
+      "base": {
+        "gov": "chiefdom",
+        "govText": {"en": "Chiefdoms of towns around temple mounds, ruled by chiefs of noble lineages; the Natchez Great Sun was carried on a litter and treated as divine.", "es": "Cacicazgos de pueblos con montículos-templo, gobernados por jefes de linajes nobles; al Gran Sol natchez lo llevaban en litera y lo trataban como divino."},
+        "food": "maize",
+        "foodText": {"en": "Maize, beans, squash and sunflowers, with deer, turkeys, fish and nuts; hominy and corn bread; 'black drink' of yaupon holly at councils.", "es": "Maíz, frijol, calabaza y girasol, con venado, guajolote, pescado y nueces; maíz pozolero y pan de maíz; 'bebida negra' de acebo en los consejos."},
+        "family": "other",
+        "langs": [{"en": "Muskogee", "es": "muscogui"}, {"en": "Choctaw", "es": "choctaw"}, {"en": "Cherokee", "es": "cheroqui"}, {"en": "Natchez", "es": "natchez"}, {"en": "Caddo", "es": "caddo"}],
+        "beliefs": {"en": "The Sun and sacred fire, balance between Upper and Lower Worlds; the Green Corn ceremony each summer renewed the world.", "es": "El Sol y el fuego sagrado, pureza y equilibrio entre los Mundos de Arriba y de Abajo; la fiesta del maíz verde renovaba el mundo cada verano."},
+        "women": {"en": "Clans ran through mothers; women farmed and owned the fields and houses, and some towns were led by women, like Cofitachequi's 'Lady' in 1540.", "es": "Los clanes eran por línea materna; las mujeres cultivaban y eran dueñas de campos y casas, y algunos pueblos los gobernaban mujeres, como la 'Señora' de Cofitachequi."},
+        "daily": {"en": "Farming fields along the rivers, bathing in the river each morning, playing stickball and chunkey, meeting in the town square for councils; towns had plazas, mounds and palisades.", "es": "Cultivar campos junto a los ríos, bañarse en el río cada mañana, jugar a la pelota y al chunkey, reunirse en la plaza para los consejos; los pueblos tenían plazas, montículos y empalizadas."},
+        "life": 29,
+        "adult": 52,
+        "child": 40,
+        "gdp": 700,
+        "literacy": 0,
+        "height": 168,
+        "unfree": 2,
+        "war": 2
+      },
+      "eras": [
+        {"from": 1492},
+        {"from": 1540, "war": 3, "life": 24, "govText": {"en": "Hernando de Soto's army marched through in 1539–1543, burning towns and seizing carriers; disease followed and many chiefdoms broke up.", "es": "El ejército de Hernando de Soto pasó en 1539–1543 quemando pueblos y capturando cargadores; siguieron las epidemias y muchos cacicazgos se deshicieron."}},
+        {"from": 1600, "life": 25, "govText": {"en": "Survivors regrouped into new confederacies such as the Creek, Choctaw and Chickasaw; Spanish missions spread among the Timucua and Apalachee.", "es": "Los sobrevivientes formaron nuevas confederaciones como creek, choctaw y chickasaw; las misiones españolas se extendieron entre timucuas y apalaches."}},
+        {"from": 1670, "life": 25, "war": 3, "unfree": 5, "govText": {"en": "English traders from Carolina paid guns for deerskins and for captives: tens of thousands of Native people were sold as slaves until the Yamasee War of 1715.", "es": "Comerciantes ingleses de Carolina pagaban armas por pieles de venado y por cautivos: decenas de miles de indígenas fueron vendidos como esclavos hasta la guerra yamasee de 1715."}},
+        {"from": 1720, "life": 27, "war": 2, "unfree": 3, "govText": {"en": "Playing British, French and Spanish against each other kept the Creek, Cherokee and Choctaw strong; the French crushed the Natchez in 1729–1731.", "es": "Al enfrentar a británicos, franceses y españoles, creeks, cheroquis y choctaws se mantuvieron fuertes; los franceses aplastaron a los natchez en 1729–1731."}}
+      ],
+      "sources": [
+        "Hudson, The Southeastern Indians (1976)",
+        "Fogelson (ed.), Handbook of North American Indians, Vol. 14: Southeast (2004)",
+        "Gallay, The Indian Slave Trade: The Rise of the English Empire in the American South, 1670–1717 (2002)",
+        "Steckel and Rose (eds.), The Backbone of History: Health and Nutrition in the Western Hemisphere (2002)"
+      ]
+    }
+  ]
+}
