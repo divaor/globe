@@ -7,7 +7,8 @@
 import { Search, X, History } from 'lucide';
 import { h, icon, clear } from './dom';
 import { t, tx, fmtCompact, flagEmoji, L, nm } from '../app/i18n';
-import { matcher, parseCoords, fmtCoords } from './match';
+import { matcher } from './match';
+import { parsePlace, fmtDecimal } from '../tools/coords';
 import { regions, loadRegions, regionType, regionName, type Region } from '../engine/regions';
 import { geoBounds } from 'd3-geo';
 import type { App } from '../app/app';
@@ -44,6 +45,8 @@ export class SearchBox {
   onLegendItem: ((inst: LayerInstance, item: LegendItem) => void) | null = null;
   /** A state chosen: fly there and outline it (the shell). */
   onRegion: ((r: Region) => void) | null = null;
+  /** Coordinates chosen: the point tool opens there (tools/tools.ts). */
+  onPoint: ((lon: number, lat: number) => void) | null = null;
   /** Filters that are off whose data is loading for the search. */
   private loading = new Set<string>();
 
@@ -99,8 +102,14 @@ export class SearchBox {
     const other = this.provider();
     if (other) return other.search(q, score).sort((a, b) => b.score - a.score).slice(0, 12);
     const out: Hit[] = [];
-    const coords = parseCoords(q);
-    if (coords) out.push({ kind: 'place', lon: coords[1], lat: coords[0], label: fmtCoords(coords), sub: L('Coordinates', 'Coordenadas'), score: 200, zoom: 30, icon: '📍' });
+    // Coordinates, however they are written (a pasted map link, UTM, MGRS, a Plus Code): a point on the map.
+    const v = this.app.renderer.view;
+    const at = parsePlace(q, [v.lat, v.lon]);
+    if (at) {
+      const how = { decimal: L('Coordinates', 'Coordenadas'), dms: L('Coordinates', 'Coordenadas'), utm: 'UTM', mgrs: 'MGRS', plus: 'Plus Code', link: L('A map link', 'Un enlace de mapa') }[at.kind];
+      out.push({ kind: 'place', lon: at.lon, lat: at.lat, label: fmtDecimal([at.lat, at.lon]), sub: `${how} · ${L('Open the point and its other side', 'Abrir el punto y su otro lado')}`, score: 200, zoom: 30, icon: '📍',
+        pick: this.onPoint ? () => this.onPoint!(at.lon, at.lat) : undefined });
+    }
     for (const [id, m] of Object.entries(this.app.data.meta)) {
       const s = Math.max(score(m.n), score(m.es), score(nm(m.n, m.es)), m.ab ? score(m.ab) * 0.6 : 0, id.toLowerCase() === q.toLowerCase() ? 90 : 0);
       if (s > 0) out.push({ kind: 'country', id, lon: m.lx, lat: m.ly, label: nm(m.n, m.es), sub: `${flagEmoji(m.a2)} ${t(`cont.${m.ct}`)}`, score: s + 15 + Math.max(0, 6 - m.lr) });

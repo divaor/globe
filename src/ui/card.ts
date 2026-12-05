@@ -144,9 +144,14 @@ export class CountryCard {
 
   /** One strip: flag and name (both open the full panel) with up to three filter values. */
   private renderCompact(name: string, flag: HTMLElement, rows: InfoRow[]) {
-    const open = () => { this.expanded = true; this.render(); };
+    this.showStrip(flag, name, rows, () => { this.expanded = true; this.render(); });
+  }
+
+  /** A strip at the bottom: its sign and title, up to three rows; a tap on any of them calls `open` (the full card). */
+  showStrip(lead: HTMLElement, name: string, rows: InfoRow[], open: () => void) {
+    clear(this.body);
     const label = `${t('showAll')}: ${name}`;
-    const flagBtn = h('button', { type: 'button', class: 'cc-flag', title: label, 'aria-label': label }, flag);
+    const flagBtn = h('button', { type: 'button', class: 'cc-flag', title: label, 'aria-label': label }, lead);
     flagBtn.addEventListener('click', open);
     const title = h('button', { type: 'button', class: 'cc-title', title: label }, name);
     title.addEventListener('click', open);

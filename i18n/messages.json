@@ -1,6 +1,6 @@
 {
  "about": "The app's texts, by their English (scripts/i18n/extract.mjs). A language file, public/data/i18n/<lang>.json, maps each \"en\" (or \"key\", for a text with a context: the same English with another meaning) to its translation; \"es\" is the Spanish, for reference.",
- "count": 6181,
+ "count": 6280,
  "messages": [
   {
    "en": " (below sea level)",
@@ -344,6 +344,20 @@
    ]
   },
   {
+   "en": "180th meridian",
+   "es": "Meridiano 180",
+   "where": [
+    "src/layers/packs/coords.ts:20"
+   ]
+  },
+  {
+   "en": "180°: the date line runs near it",
+   "es": "180°: la línea de cambio de fecha pasa cerca",
+   "where": [
+    "src/layers/packs/coords.ts:210"
+   ]
+  },
+  {
    "en": "1900–1945",
    "es": "1900–1945",
    "where": [
@@ -383,6 +397,13 @@
    "es": "Dobson de 200 mm (f/6)",
    "where": [
     "src/sky/scope-store.ts:24"
+   ]
+  },
+  {
+   "en": "24 h: the sun does not set",
+   "es": "24 h: el sol no se pone",
+   "where": [
+    "src/tools/point.ts:64"
    ]
   },
   {
@@ -795,6 +816,13 @@
    ]
   },
   {
+   "en": "A compass here",
+   "es": "Una brújula aquí",
+   "where": [
+    "src/tools/point.ts:169"
+   ]
+  },
+  {
    "en": "A constellation’s stars and figure, with no names: which one is it?",
    "es": "Las estrellas y la figura de una constelación, sin nombres: ¿cuál es?",
    "where": [
@@ -1168,6 +1196,13 @@
    ]
   },
   {
+   "en": "A map link",
+   "es": "Un enlace de mapa",
+   "where": [
+    "src/ui/search.ts:109"
+   ]
+  },
+  {
    "en": "A map of another world.",
    "es": "Un mapa de otro mundo.",
    "where": [
@@ -1370,6 +1405,21 @@
    "es": "Un punto",
    "where": [
     "src/deeptime/deeptime.ts:628"
+   ]
+  },
+  {
+   "en": "A point and its other side",
+   "es": "Un punto y su otro lado",
+   "where": [
+    "src/tools/point.ts:202",
+    "src/tools/tools.ts:41"
+   ]
+  },
+  {
+   "en": "A point here and its other side",
+   "es": "Un punto aquí y su otro lado",
+   "where": [
+    "src/layers/packs/coords.ts:222"
    ]
   },
   {
@@ -2295,8 +2345,8 @@
    "es": "Complementos",
    "where": [
     "src/addons/panel.ts:68",
-    "src/features.ts:260",
-    "src/features.ts:261",
+    "src/features.ts:262",
+    "src/features.ts:263",
     "src/ui/filters.ts:19"
    ]
   },
@@ -2635,6 +2685,13 @@
    ]
   },
   {
+   "en": "All about it",
+   "es": "Todo sobre él",
+   "where": [
+    "src/tools/point.ts:207"
+   ]
+  },
+  {
    "en": "All ages",
    "es": "Todas las épocas",
    "where": [
@@ -2746,7 +2803,7 @@
    "en": "All of time since the Big Bang in one year: where today falls",
    "es": "Todo el tiempo desde el Big Bang en un año: dónde cae hoy",
    "where": [
-    "src/features.ts:237"
+    "src/features.ts:239"
    ]
   },
   {
@@ -3280,6 +3337,13 @@
    ]
   },
   {
+   "en": "Antarctic Circle",
+   "es": "Círculo polar antártico",
+   "where": [
+    "src/layers/packs/coords.ts:18"
+   ]
+  },
+  {
    "en": "Antarctic krill",
    "es": "Kril antártico",
    "where": [
@@ -3590,13 +3654,20 @@
    ]
   },
   {
+   "en": "Arctic Circle",
+   "es": "Círculo polar ártico",
+   "where": [
+    "src/layers/packs/coords.ts:17"
+   ]
+  },
+  {
    "en": "Area",
    "es": "Superficie",
    "where": [
     "src/app/i18n.ts:85",
     "src/green/cards.ts:136",
     "src/play/hop.ts:437",
-    "src/tools/tools.ts:158",
+    "src/tools/tools.ts:181",
     "src/wild/cards.ts:89"
    ]
   },
@@ -3668,6 +3739,13 @@
    "es": "Por la app",
    "where": [
     "src/learn/progress.ts:382"
+   ]
+  },
+  {
+   "en": "Around the surface",
+   "es": "Por la superficie",
+   "where": [
+    "src/tools/point.ts:157"
    ]
   },
   {
@@ -4375,6 +4453,13 @@
    ]
   },
   {
+   "en": "Back home",
+   "es": "De vuelta a casa",
+   "where": [
+    "src/tools/tools.ts:295"
+   ]
+  },
+  {
    "en": "Back to Earth",
    "es": "Volver a la Tierra",
    "where": [
@@ -4400,6 +4485,13 @@
    "es": "Volver al juego",
    "where": [
     "src/play/host.ts:156"
+   ]
+  },
+  {
+   "en": "Back to the globe",
+   "es": "Volver al globo",
+   "where": [
+    "src/tools/tools.ts:298"
    ]
   },
   {
@@ -4955,6 +5047,20 @@
    "es": "Hace entre 70 000 y 50 000 años, un pequeño grupo pasó a Asia. Casi todas las personas fuera de África descienden de ellos.",
    "where": [
     "src/learn/tours.ts:409"
+   ]
+  },
+  {
+   "en": "Between the Tropic of Cancer and the Arctic Circle.",
+   "es": "Entre el trópico de Cáncer y el círculo polar ártico.",
+   "where": [
+    "src/tools/point.ts:172"
+   ]
+  },
+  {
+   "en": "Between the Tropic of Capricorn and the Antarctic Circle.",
+   "es": "Entre el trópico de Capricornio y el círculo polar antártico.",
+   "where": [
+    "src/tools/point.ts:172"
    ]
   },
   {
@@ -5807,7 +5913,7 @@
    "en": "CO₂ per person",
    "es": "CO₂ por persona",
    "where": [
-    "src/tools/tools.ts:166"
+    "src/tools/tools.ts:189"
    ]
   },
   {
@@ -6509,7 +6615,14 @@
    "en": "Clear",
    "es": "Borrar",
    "where": [
-    "src/tools/tools.ts:86"
+    "src/tools/tools.ts:109"
+   ]
+  },
+  {
+   "en": "Clear all",
+   "es": "Quitar todos",
+   "where": [
+    "src/tools/tools.ts:296"
    ]
   },
   {
@@ -6739,7 +6852,7 @@
    "en": "Coastline",
    "es": "Costa",
    "where": [
-    "src/tools/tools.ts:168"
+    "src/tools/tools.ts:191"
    ]
   },
   {
@@ -6927,16 +7040,16 @@
    "es": "Comparar",
    "where": [
     "src/app/i18n.ts:125",
-    "src/tools/tools.ts:36",
-    "src/tools/tools.ts:127"
+    "src/tools/tools.ts:52",
+    "src/tools/tools.ts:150"
    ]
   },
   {
    "en": "Compare countries",
    "es": "Comparar países",
    "where": [
-    "src/tools/tools.ts:27",
-    "src/tools/tools.ts:126"
+    "src/tools/tools.ts:40",
+    "src/tools/tools.ts:149"
    ]
   },
   {
@@ -7095,7 +7208,15 @@
    "en": "Coordinates",
    "es": "Coordenadas",
    "where": [
-    "src/ui/search.ts:103"
+    "src/ui/search.ts:109",
+    "src/ui/search.ts:109"
+   ]
+  },
+  {
+   "en": "Coordinates of the centre",
+   "es": "Coordenadas del centro",
+   "where": [
+    "src/layers/packs/coords.ts:125"
    ]
   },
   {
@@ -7131,6 +7252,21 @@
    ]
   },
   {
+   "en": "Copied: {0}",
+   "es": "Copiado: {0}",
+   "where": [
+    "src/layers/packs/coords.ts:220",
+    "src/tools/point.ts:113"
+   ]
+  },
+  {
+   "en": "Copy",
+   "es": "Copiar",
+   "where": [
+    "src/tools/point.ts:128"
+   ]
+  },
+  {
    "en": "Copy for an AI assistant",
    "es": "Copiar para un asistente de IA",
    "where": [
@@ -7138,10 +7274,25 @@
    ]
   },
   {
+   "en": "Copy it:",
+   "es": "Cópialo:",
+   "where": [
+    "src/layers/packs/coords.ts:220",
+    "src/tools/point.ts:113"
+   ]
+  },
+  {
    "en": "Copy my log",
    "es": "Copiar mi registro",
    "where": [
     "src/sky/scope-views.ts:392"
+   ]
+  },
+  {
+   "en": "Copy the centre’s coordinates",
+   "es": "Copiar las coordenadas del centro",
+   "where": [
+    "src/layers/packs/coords.ts:216"
    ]
   },
   {
@@ -8079,6 +8230,13 @@
    ]
   },
   {
+   "en": "Daylight today",
+   "es": "Luz del día hoy",
+   "where": [
+    "src/tools/point.ts:159"
+   ]
+  },
+  {
    "en": "Days and months",
    "es": "Días y meses",
    "where": [
@@ -8154,6 +8312,13 @@
    "es": "Diciembre · el árbol de Navidad de Nueva Zelanda",
    "where": [
     "src/learn/tours.ts:919"
+   ]
+  },
+  {
+   "en": "Decimal degrees",
+   "es": "Grados decimales",
+   "where": [
+    "src/tools/point.ts:119"
    ]
   },
   {
@@ -8236,6 +8401,27 @@
    "es": "Lo más hondo cerca de aquí",
    "where": [
     "src/layers/packs/ocean.ts:105"
+   ]
+  },
+  {
+   "en": "Degrees",
+   "es": "Grados",
+   "where": [
+    "src/layers/packs/coords.ts:120"
+   ]
+  },
+  {
+   "en": "Degrees and minutes (GPS)",
+   "es": "Grados y minutos (GPS)",
+   "where": [
+    "src/tools/point.ts:122"
+   ]
+  },
+  {
+   "en": "Degrees, minutes, seconds",
+   "es": "Grados, minutos, segundos",
+   "where": [
+    "src/tools/point.ts:121"
    ]
   },
   {
@@ -8739,6 +8925,20 @@
    ]
   },
   {
+   "en": "Drag an outline to move it. On the globe sizes stay true; on a flat map like Mercator they stretch away from the Equator.",
+   "es": "Arrastra un contorno para moverlo. En el globo los tamaños son reales; en un mapa plano como Mercator se estiran lejos del ecuador.",
+   "where": [
+    "src/tools/tools.ts:288"
+   ]
+  },
+  {
+   "en": "Drag an outline to move it; tap another country to add it.",
+   "es": "Arrastra un contorno para moverlo; toca otro país para añadirlo.",
+   "where": [
+    "src/tools/tools.ts:287"
+   ]
+  },
+  {
    "en": "Drag back in time, or step through the important dates",
    "es": "Arrastra hacia el pasado o recorre las fechas importantes",
    "where": [
@@ -8904,10 +9104,10 @@
    "es": "E",
    "where": [
     "src/earth/inside.ts:279",
+    "src/layers/packs/coords.ts:60",
     "src/sky/scope-views.ts:46",
     "src/sky/sky.ts:42",
-    "src/sky/tonight.ts:68",
-    "src/sky/tonight.ts:146"
+    "src/sky/tonight.ts:68"
    ]
   },
   {
@@ -9556,6 +9756,27 @@
    "es": "Áreas iguales con polos redondeados.",
    "where": [
     "src/app/i18n.ts:151"
+   ]
+  },
+  {
+   "en": "Equator",
+   "es": "Ecuador",
+   "where": [
+    "src/layers/packs/coords.ts:14"
+   ]
+  },
+  {
+   "en": "Equator, tropics, polar circles",
+   "es": "Ecuador, trópicos, círculos polares",
+   "where": [
+    "src/layers/packs/coords.ts:124"
+   ]
+  },
+  {
+   "en": "Equator: 0°",
+   "es": "Ecuador: 0°",
+   "where": [
+    "src/layers/packs/coords.ts:206"
    ]
   },
   {
@@ -10261,6 +10482,13 @@
    "es": "Caídos o desaparecidos",
    "where": [
     "src/layers/packs/green.ts:453"
+   ]
+  },
+  {
+   "en": "Falling through a tunnel",
+   "es": "Cayendo por un túnel",
+   "where": [
+    "src/tools/point.ts:156"
    ]
   },
   {
@@ -11131,6 +11359,13 @@
    ]
   },
   {
+   "en": "For other apps",
+   "es": "Para otras apps",
+   "where": [
+    "src/tools/point.ts:120"
+   ]
+  },
+  {
    "en": "For over 800 years Ctesiphon, south-east of Baghdad, was a capital of Persia’s kings. Baghdad’s founder took building material from its ruins and tried to pull down this palace, but it was too big.",
    "es": "Durante más de 800 años, Ctesifonte, al sureste de Bagdad, fue capital de los reyes de Persia. El fundador de Bagdad usó materiales de sus ruinas e intentó derribar este palacio, pero era demasiado grande.",
    "where": [
@@ -11739,7 +11974,7 @@
    "es": "PIB",
    "where": [
     "src/app/i18n.ts:90",
-    "src/tools/tools.ts:161"
+    "src/tools/tools.ts:184"
    ]
   },
   {
@@ -11748,7 +11983,7 @@
    "where": [
     "src/app/i18n.ts:91",
     "src/layers/basics.ts:48",
-    "src/tools/tools.ts:160"
+    "src/tools/tools.ts:183"
    ]
   },
   {
@@ -12142,7 +12377,8 @@
    "en": "Go to the other side",
    "es": "Ir al otro lado",
    "where": [
-    "src/earth/inside.ts:267"
+    "src/earth/inside.ts:267",
+    "src/tools/point.ts:181"
    ]
   },
   {
@@ -12278,7 +12514,8 @@
    "en": "Gravity",
    "es": "Gravedad",
    "where": [
-    "src/space/space.ts:361"
+    "src/space/space.ts:361",
+    "src/tools/point.ts:162"
    ]
   },
   {
@@ -12406,6 +12643,13 @@
    ]
   },
   {
+   "en": "Greenwich: 0° of longitude",
+   "es": "Greenwich: 0° de longitud",
+   "where": [
+    "src/layers/packs/coords.ts:209"
+   ]
+  },
+  {
    "en": "Greg LeMond won the final time trial and the Tour by eight seconds, the closest finish ever.",
    "es": "Greg LeMond ganó la contrarreloj final y el Tour por ocho segundos, el Tour más ajustado de la historia.",
    "where": [
@@ -12424,6 +12668,13 @@
    "es": "Crecen",
    "where": [
     "src/modes/history.ts:395"
+   ]
+  },
+  {
+   "en": "Grid",
+   "es": "Cuadrícula",
+   "where": [
+    "src/layers/packs/coords.ts:119"
    ]
   },
   {
@@ -12812,6 +13063,13 @@
    ]
   },
   {
+   "en": "Here",
+   "es": "Aquí",
+   "where": [
+    "src/tools/point.ts:151"
+   ]
+  },
+  {
    "en": "Here a reminder is a daily event in your calendar, at the exact time: add it once. Mundora has no server, so it cannot send notifications to this device by itself.",
    "es": "Aquí un recordatorio es un evento diario en tu calendario, a la hora exacta: agrégalo una vez. Mundora no tiene servidor, así que no puede enviar notificaciones a este dispositivo por sí solo.",
    "where": [
@@ -12830,6 +13088,13 @@
    "es": "Aquí entonces",
    "where": [
     "src/layers/packs/artmap.ts:142"
+   ]
+  },
+  {
+   "en": "Here this map draws it ×{k} the size it would have at the Equator.",
+   "es": "Aquí este mapa lo dibuja ×{k} el tamaño que tendría en el ecuador.",
+   "where": [
+    "src/tools/tools.ts:290"
    ]
   },
   {
@@ -12927,7 +13192,7 @@
    "where": [
     "src/fill/fill.ts:85",
     "src/layers/packs/facts.ts:419",
-    "src/tools/tools.ts:169"
+    "src/tools/tools.ts:192"
    ]
   },
   {
@@ -13335,7 +13600,7 @@
    "en": "Human development",
    "es": "Desarrollo humano",
    "where": [
-    "src/tools/tools.ts:164"
+    "src/tools/tools.ts:187"
    ]
   },
   {
@@ -14346,6 +14611,13 @@
    ]
   },
   {
+   "en": "In the tropics.",
+   "es": "En los trópicos.",
+   "where": [
+    "src/tools/point.ts:172"
+   ]
+  },
+  {
    "en": "In the valley of Taurus–Littrow, Gene Cernan and the geologist Harrison Schmitt were, in December 1972, the last people to walk on the Moon.",
    "es": "En el valle de Taurus-Littrow, Gene Cernan y el geólogo Harrison Schmitt fueron, en diciembre de 1972, las últimas personas en caminar por la Luna.",
    "where": [
@@ -14600,6 +14872,20 @@
    ]
   },
   {
+   "en": "Inside the Antarctic Circle: days without night in summer, and nights without day in winter.",
+   "es": "Dentro del círculo polar antártico: días sin noche en verano y noches sin día en invierno.",
+   "where": [
+    "src/tools/point.ts:172"
+   ]
+  },
+  {
+   "en": "Inside the Arctic Circle: days without night in summer, and nights without day in winter.",
+   "es": "Dentro del círculo polar ártico: días sin noche en verano y noches sin día en invierno.",
+   "where": [
+    "src/tools/point.ts:172"
+   ]
+  },
+  {
    "en": "Inside the Earth",
    "es": "El interior de la Tierra",
    "where": [
@@ -14698,7 +14984,7 @@
    "en": "Internet users",
    "es": "Usuarios de internet",
    "where": [
-    "src/tools/tools.ts:165"
+    "src/tools/tools.ts:188"
    ]
   },
   {
@@ -15843,6 +16129,13 @@
    ]
   },
   {
+   "en": "Land with land on its other side: only about one place in seven on land has that.",
+   "es": "Tierra con tierra en su otro lado: solo uno de cada siete lugares en tierra lo tiene.",
+   "where": [
+    "src/tools/point.ts:177"
+   ]
+  },
+  {
    "en": "Landforms",
    "es": "Formas del relieve",
    "where": [
@@ -16101,6 +16394,14 @@
    ]
   },
   {
+   "en": "Latitude and longitude",
+   "es": "Latitud y longitud",
+   "where": [
+    "src/layers/packs/coords.ts:113",
+    "src/layers/packs/coords.ts:204"
+   ]
+  },
+  {
    "en": "Latitude then",
    "es": "Latitud entonces",
    "where": [
@@ -16112,6 +16413,13 @@
    "es": "Cuadrícula de latitud y longitud",
    "where": [
     "src/app/i18n.ts:60"
+   ]
+  },
+  {
+   "en": "Latitude: north or south of the Equator, 0° to 90°. Longitude: east or west of Greenwich, 0° to 180°. A degree of latitude is about 111 km; the lines get closer as you zoom in. Paste coordinates in the search to find them.",
+   "es": "Latitud: al norte o al sur del ecuador, de 0° a 90°. Longitud: al este o al oeste de Greenwich, de 0° a 180°. Un grado de latitud mide unos 111 km; las líneas se acercan al hacer zoom. Pega unas coordenadas en la búsqueda para encontrarlas.",
+   "where": [
+    "src/layers/packs/coords.ts:214"
    ]
   },
   {
@@ -16231,7 +16539,7 @@
    "en": "Legacy of the day",
    "es": "Legado del día",
    "where": [
-    "src/features.ts:245"
+    "src/features.ts:247"
    ]
   },
   {
@@ -16380,7 +16688,7 @@
    "es": "Esperanza de vida",
    "where": [
     "src/layers/packs/lifepast.ts:130",
-    "src/tools/tools.ts:162"
+    "src/tools/tools.ts:185"
    ]
   },
   {
@@ -17921,8 +18229,8 @@
    "en": "Measure distance",
    "es": "Medir distancias",
    "where": [
-    "src/tools/tools.ts:26",
-    "src/tools/tools.ts:84"
+    "src/tools/tools.ts:39",
+    "src/tools/tools.ts:107"
    ]
   },
   {
@@ -17993,7 +18301,7 @@
    "en": "Median age",
    "es": "Edad mediana",
    "where": [
-    "src/tools/tools.ts:163"
+    "src/tools/tools.ts:186"
    ]
   },
   {
@@ -18608,6 +18916,13 @@
    ]
   },
   {
+   "en": "Most land has sea on its other side, because the oceans cover most of the Earth.",
+   "es": "Casi toda la tierra tiene mar en su otro lado, porque los océanos cubren la mayor parte de la Tierra.",
+   "where": [
+    "src/tools/point.ts:178"
+   ]
+  },
+  {
    "en": "Most of the gap with today is children: many died before 5. Those who grew up often lived into their 50s or 60s.",
    "es": "Casi toda la diferencia con hoy son los niños: muchos morían antes de los 5. Quienes crecían solían vivir hasta los 50 o 60.",
    "where": [
@@ -18956,10 +19271,10 @@
    "es": "N",
    "where": [
     "src/earth/inside.ts:279",
+    "src/layers/packs/coords.ts:57",
     "src/sky/scope-views.ts:46",
     "src/sky/sky.ts:42",
-    "src/sky/tonight.ts:68",
-    "src/sky/tonight.ts:146"
+    "src/sky/tonight.ts:68"
    ]
   },
   {
@@ -19472,6 +19787,20 @@
    ]
   },
   {
+   "en": "Nearest city",
+   "es": "Ciudad más cercana",
+   "where": [
+    "src/tools/point.ts:152"
+   ]
+  },
+  {
+   "en": "Nearest city there",
+   "es": "Ciudad más cercana allí",
+   "where": [
+    "src/tools/point.ts:154"
+   ]
+  },
+  {
    "en": "Nearest stars",
    "es": "Estrellas cercanas",
    "where": [
@@ -19669,7 +19998,7 @@
    "en": "New achievement",
    "es": "Nuevo logro",
    "where": [
-    "src/features.ts:259"
+    "src/features.ts:261"
    ]
   },
   {
@@ -20358,6 +20687,13 @@
    "where": [
     "src/guide/export.ts:22",
     "src/master/master.ts:83"
+   ]
+  },
+  {
+   "en": "North",
+   "es": "Norte",
+   "where": [
+    "src/tools/point.ts:164"
    ]
   },
   {
@@ -21060,7 +21396,7 @@
    "en": "Olympic medals",
    "es": "Medallas olímpicas",
    "where": [
-    "src/tools/tools.ts:170"
+    "src/tools/tools.ts:193"
    ]
   },
   {
@@ -21425,6 +21761,13 @@
    ]
   },
   {
+   "en": "On the other side the seasons are the opposite: when it is summer here, it is winter there.",
+   "es": "En el otro lado las estaciones son las contrarias: cuando aquí es verano, allí es invierno.",
+   "where": [
+    "src/tools/point.ts:176"
+   ]
+  },
+  {
    "en": "On the shore",
    "es": "En la costa",
    "where": [
@@ -21482,6 +21825,13 @@
    "es": "Un código para todas las escrituras",
    "where": [
     "src/learn/tours.ts:621"
+   ]
+  },
+  {
+   "en": "One degree here",
+   "es": "Un grado aquí",
+   "where": [
+    "src/tools/point.ts:163"
    ]
   },
   {
@@ -21667,6 +22017,13 @@
    ]
   },
   {
+   "en": "Only the special lines",
+   "es": "Solo las líneas especiales",
+   "where": [
+    "src/layers/packs/coords.ts:122"
+   ]
+  },
+  {
    "en": "Only the trees whose age or planting year is known. A dashed ring: kept secret to protect it, drawn at its park.",
    "es": "Solo los árboles cuya edad o año de plantación se conoce. Anillo punteado: se mantiene en secreto para protegerlo y se dibuja en su parque.",
    "where": [
@@ -21780,6 +22137,13 @@
    "es": "Código abierto (GPL-3.0). Cada mapa e historia nombra sus fuentes; los datos conservan sus propias licencias.",
    "where": [
     "src/ui/settings.ts:134"
+   ]
+  },
+  {
+   "en": "Open the point and its other side",
+   "es": "Abrir el punto y su otro lado",
+   "where": [
+    "src/ui/search.ts:110"
    ]
   },
   {
@@ -22626,7 +22990,7 @@
    "es": "Personas por km²",
    "where": [
     "src/layers/packs/climate.ts:149",
-    "src/tools/tools.ts:159"
+    "src/tools/tools.ts:182"
    ]
   },
   {
@@ -22935,13 +23299,6 @@
    ]
   },
   {
-   "en": "Pick another",
-   "es": "Elegir otro",
-   "where": [
-    "src/tools/tools.ts:205"
-   ]
-  },
-  {
    "en": "Pick the cities you want to visit: for each one, what to eat, what to see, its museums and the practical facts. {0} cities; tap a dot on the map, or search.",
    "es": "Elige las ciudades que quieres visitar: de cada una, qué comer, qué ver, sus museos y los datos prácticos. {0} ciudades; toca un punto en el mapa o busca.",
    "where": [
@@ -23099,7 +23456,7 @@
     "src/layers/timezones.ts:97",
     "src/legacy/legacy.ts:66",
     "src/play/menu.ts:164",
-    "src/ui/search.ts:86"
+    "src/ui/search.ts:89"
    ]
   },
   {
@@ -23501,6 +23858,13 @@
    ]
   },
   {
+   "en": "Polar circles: 66.6° N and S, with days without night",
+   "es": "Círculos polares: 66,6° N y S, con días sin noche",
+   "where": [
+    "src/layers/packs/coords.ts:208"
+   ]
+  },
+  {
    "en": "Pole star",
    "es": "Estrella polar",
    "where": [
@@ -23556,7 +23920,7 @@
     "src/app/i18n.ts:84",
     "src/layers/basics.ts:59",
     "src/play/hop.ts:437",
-    "src/tools/tools.ts:157"
+    "src/tools/tools.ts:180"
    ]
   },
   {
@@ -23672,6 +24036,13 @@
    "es": "Paso anterior",
    "where": [
     "src/app/i18n.ts:193"
+   ]
+  },
+  {
+   "en": "Prime meridian (Greenwich)",
+   "es": "Meridiano de Greenwich",
+   "where": [
+    "src/layers/packs/coords.ts:19"
    ]
   },
   {
@@ -24107,7 +24478,7 @@
    "en": "Recent searches",
    "es": "Búsquedas recientes",
    "where": [
-    "src/ui/search.ts:223"
+    "src/ui/search.ts:232"
    ]
   },
   {
@@ -24383,6 +24754,13 @@
    ]
   },
   {
+   "en": "Remove {name}",
+   "es": "Quitar {name}",
+   "where": [
+    "src/tools/tools.ts:278"
+   ]
+  },
+  {
    "en": "Remove “{0}” from this device? Your achievements in it are kept.",
    "es": "¿Quitar «{0}» de este dispositivo? Tus logros en él se conservan.",
    "where": [
@@ -24436,7 +24814,7 @@
    "en": "Renewable electricity",
    "es": "Electricidad renovable",
    "where": [
-    "src/tools/tools.ts:167"
+    "src/tools/tools.ts:190"
    ]
   },
   {
@@ -24921,10 +25299,10 @@
    "es": "S",
    "where": [
     "src/earth/inside.ts:279",
+    "src/layers/packs/coords.ts:57",
     "src/sky/scope-views.ts:46",
     "src/sky/sky.ts:42",
-    "src/sky/tonight.ts:68",
-    "src/sky/tonight.ts:146"
+    "src/sky/tonight.ts:68"
    ]
   },
   {
@@ -25570,7 +25948,7 @@
    "en": "Searching…",
    "es": "Buscando…",
    "where": [
-    "src/ui/search.ts:217"
+    "src/ui/search.ts:226"
    ]
   },
   {
@@ -26174,7 +26552,7 @@
    "en": "Shortest routes over the Earth (great circles).",
    "es": "Rutas más cortas sobre la Tierra (círculos máximos).",
    "where": [
-    "src/tools/tools.ts:84"
+    "src/tools/tools.ts:107"
    ]
   },
   {
@@ -26939,7 +27317,7 @@
    "en": "Something from the past that we still use today",
    "es": "Algo del pasado que todavía usamos hoy",
    "where": [
-    "src/features.ts:245"
+    "src/features.ts:247"
    ]
   },
   {
@@ -27034,6 +27412,13 @@
    "es": "Fuentes: Our World in Data (HYDE, Gapminder, ONU), núcleos de hielo y Mauna Loa de la NOAA, HadCRUT5, Kaufman et al. 2020, Spratt y Lisiecki 2016.",
    "where": [
     "src/then/machine.ts:876"
+   ]
+  },
+  {
+   "en": "South",
+   "es": "Sur",
+   "where": [
+    "src/tools/point.ts:164"
    ]
   },
   {
@@ -27695,6 +28080,13 @@
    ]
   },
   {
+   "en": "Straight through the Earth",
+   "es": "Atravesando la Tierra",
+   "where": [
+    "src/tools/point.ts:155"
+   ]
+  },
+  {
    "en": "Straight through the centre you would come out at {0}°{1}, {2}°{3}: {4}. Falling down a tunnel through the Earth would take about {5} minutes.",
    "es": "Atravesando el centro saldrías en {0}°{1}, {2}°{3}: {4}. Caer por un túnel a través de la Tierra tomaría unos {5} minutos.",
    "where": [
@@ -27845,6 +28237,13 @@
    ]
   },
   {
+   "en": "Sun time",
+   "es": "Hora solar",
+   "where": [
+    "src/tools/point.ts:158"
+   ]
+  },
+  {
    "en": "Sunlight (photosynthesis)",
    "es": "Luz del sol (fotosíntesis)",
    "where": [
@@ -27954,10 +28353,17 @@
    ]
   },
   {
+   "en": "Swap the two points",
+   "es": "Cambiar los dos puntos",
+   "where": [
+    "src/tools/point.ts:182"
+   ]
+  },
+  {
    "en": "Switch to Mercator",
    "es": "Cambiar a Mercator",
    "where": [
-    "src/tools/tools.ts:206"
+    "src/tools/tools.ts:297"
    ]
   },
   {
@@ -28089,10 +28495,10 @@
    ]
   },
   {
-   "en": "Tap a country to pick it up.",
-   "es": "Toca un país para tomarlo.",
+   "en": "Tap a country to lay its true outline over the map, then drag it anywhere. Add up to six.",
+   "es": "Toca un país para poner su contorno real sobre el mapa y arrástralo a donde quieras. Hasta seis.",
    "where": [
-    "src/tools/tools.ts:203"
+    "src/tools/tools.ts:283"
    ]
   },
   {
@@ -28160,6 +28566,13 @@
    ]
   },
   {
+   "en": "Tap a place on the map, or search for coordinates.",
+   "es": "Toca un lugar del mapa o busca unas coordenadas.",
+   "where": [
+    "src/tools/point.ts:202"
+   ]
+  },
+  {
    "en": "Tap a place where it grows wild (within 300 km of its range to score).",
    "es": "Toca un lugar donde crece silvestre (a menos de 300 km de su área para puntuar).",
    "where": [
@@ -28205,7 +28618,7 @@
    "en": "Tap another country to replace the second one.",
    "es": "Toca otro país para cambiar el segundo.",
    "where": [
-    "src/tools/tools.ts:126"
+    "src/tools/tools.ts:149"
    ]
   },
   {
@@ -28237,10 +28650,10 @@
    ]
   },
   {
-   "en": "Tap anywhere to move it there. Sizes stay true; the map stretches them.",
-   "es": "Toca cualquier lugar para moverlo. Su tamaño real se conserva; el mapa lo deforma.",
+   "en": "Tap anywhere to move the point. Its card has the coordinates and more.",
+   "es": "Toca cualquier lugar para mover el punto. Su tarjeta tiene las coordenadas y más.",
    "where": [
-    "src/tools/tools.ts:203"
+    "src/tools/point.ts:202"
    ]
   },
   {
@@ -28493,14 +28906,14 @@
    "en": "Tap two countries on the map.",
    "es": "Toca dos países en el mapa.",
    "where": [
-    "src/tools/tools.ts:126"
+    "src/tools/tools.ts:149"
    ]
   },
   {
    "en": "Tap two or more places on the map.",
    "es": "Toca dos o más lugares del mapa.",
    "where": [
-    "src/tools/tools.ts:84"
+    "src/tools/tools.ts:107"
    ]
   },
   {
@@ -31733,6 +32146,20 @@
    ]
   },
   {
+   "en": "The grid of the Earth on any projection, finer as you zoom in, with the Equator, the tropics and the polar circles, the coordinates of the map’s centre, and the UTM grid.",
+   "es": "La cuadrícula de la Tierra en cualquier proyección, más fina al acercarte, con el ecuador, los trópicos y los círculos polares, las coordenadas del centro del mapa y la cuadrícula UTM.",
+   "where": [
+    "src/layers/packs/coords.ts:114"
+   ]
+  },
+  {
+   "en": "The ground spins at",
+   "es": "El suelo gira a",
+   "where": [
+    "src/tools/point.ts:161"
+   ]
+  },
+  {
    "en": "The groups differ a little.",
    "es": "Los grupos difieren poco.",
    "where": [
@@ -31908,6 +32335,13 @@
    ]
   },
   {
+   "en": "The layers on the way down",
+   "es": "Las capas en el camino",
+   "where": [
+    "src/tools/point.ts:184"
+   ]
+  },
+  {
    "en": "The legend of a messenger who ran to Athens to announce a victory over the Persians, and died, gave the marathon its name.",
    "es": "La leyenda de un mensajero que corrió hasta Atenas para anunciar una victoria sobre los persas, y murió, le dio su nombre al maratón.",
    "where": [
@@ -31940,6 +32374,13 @@
    "es": "El océano vivo",
    "where": [
     "src/layers/packs/ocean.ts:547"
+   ]
+  },
+  {
+   "en": "The location is not available.",
+   "es": "La ubicación no está disponible.",
+   "where": [
+    "src/tools/point.ts:216"
    ]
   },
   {
@@ -32259,6 +32700,15 @@
    ]
   },
   {
+   "en": "The other side",
+   "es": "El otro lado",
+   "where": [
+    "src/tools/point.ts:153",
+    "src/tools/point.ts:206",
+    "src/tools/point.ts:271"
+   ]
+  },
+  {
    "en": "The others have nothing this far back.",
    "es": "Los demás no tienen nada de una fecha tan lejana.",
    "where": [
@@ -32442,6 +32892,13 @@
    ]
   },
   {
+   "en": "The same grid: it does not change with time",
+   "es": "La misma cuadrícula: no cambia con el tiempo",
+   "where": [
+    "src/layers/packs/coords.ts:117"
+   ]
+  },
+  {
    "en": "The sample could not be loaded; check your connection.",
    "es": "No se pudo cargar el ejemplo; revisa tu conexión.",
    "where": [
@@ -32588,6 +33045,13 @@
    "es": "El mar {0} más bajo: las dorsales oceánicas salen del agua como cordilleras.",
    "where": [
     "src/layers/packs/ocean.ts:132"
+   ]
+  },
+  {
+   "en": "The sea: {0}",
+   "es": "El mar: {0}",
+   "where": [
+    "src/tools/point.ts:142"
    ]
   },
   {
@@ -32777,6 +33241,27 @@
    ]
   },
   {
+   "en": "The sun at noon today",
+   "es": "El sol a mediodía hoy",
+   "where": [
+    "src/tools/point.ts:160"
+   ]
+  },
+  {
+   "en": "The sun is straight overhead at noon once a year: about {0}.",
+   "es": "El sol está justo encima a mediodía una vez al año: hacia el {0}.",
+   "where": [
+    "src/tools/point.ts:175"
+   ]
+  },
+  {
+   "en": "The sun is straight overhead at noon twice a year: about {0} and {1}.",
+   "es": "El sol está justo encima a mediodía dos veces al año: hacia el {0} y el {1}.",
+   "where": [
+    "src/tools/point.ts:175"
+   ]
+  },
+  {
    "en": "The sun overhead",
    "es": "El sol encima",
    "where": [
@@ -32907,6 +33392,13 @@
    "es": "La verdad",
    "where": [
     "src/learn/tours.ts:97"
+   ]
+  },
+  {
+   "en": "The tunnel: a fall without air straight through the centre takes about 38 minutes (Klotz, 2015, with the Earth’s real density). If the Earth were equally dense all through, any straight tunnel, through the centre or not, would take 42 minutes.",
+   "es": "El túnel: una caída sin aire en línea recta por el centro dura unos 38 minutos (Klotz, 2015, con la densidad real de la Tierra). Si la Tierra fuera igual de densa por dentro, cualquier túnel recto, pase o no por el centro, tardaría 42 minutos.",
+   "where": [
+    "src/tools/point.ts:179"
    ]
   },
   {
@@ -33436,6 +33928,13 @@
    ]
   },
   {
+   "en": "This device cannot tell where it is.",
+   "es": "Este dispositivo no puede decir dónde está.",
+   "where": [
+    "src/tools/point.ts:214"
+   ]
+  },
+  {
    "en": "This device can’t tell where you are.",
    "es": "Este dispositivo no puede saber dónde estás.",
    "where": [
@@ -33603,6 +34102,13 @@
    "es": "Es el nivel del mar de esa fecha: elige un nivel o pulsa reproducir para vaciar más.",
    "where": [
     "src/layers/packs/ocean.ts:261"
+   ]
+  },
+  {
+   "en": "This map keeps areas true: the outline keeps its size wherever it goes, only its shape bends.",
+   "es": "Este mapa conserva las áreas: el contorno mantiene su tamaño vaya donde vaya; solo se deforma.",
+   "where": [
+    "src/tools/tools.ts:289"
    ]
   },
   {
@@ -34062,6 +34568,13 @@
    ]
   },
   {
+   "en": "To the equator",
+   "es": "Al ecuador",
+   "where": [
+    "src/tools/point.ts:164"
+   ]
+  },
+  {
    "en": "To the eye it looks like a fuzzy star. It is a ball of about 10 million stars, about 17,000 light-years away: the biggest globular cluster of the Milky Way, perhaps the core of a small galaxy it swallowed.",
    "es": "A simple vista parece una estrella borrosa. Es una bola de unos 10 millones de estrellas, a unos 17 000 años luz: el cúmulo globular más grande de la Vía Láctea, quizá el núcleo de una pequeña galaxia que esta engulló.",
    "where": [
@@ -34097,7 +34610,7 @@
    "en": "Today in deep time",
    "es": "Hoy en el tiempo profundo",
    "where": [
-    "src/features.ts:237"
+    "src/features.ts:239"
    ]
   },
   {
@@ -34301,7 +34814,7 @@
    "en": "Tonight’s sky",
    "es": "El cielo de esta noche",
    "where": [
-    "src/features.ts:241",
+    "src/features.ts:243",
     "src/sky/sky.ts:362",
     "src/sky/tonight.ts:114",
     "src/sky/tonight.ts:121",
@@ -34532,6 +35045,20 @@
    ]
   },
   {
+   "en": "Tropic of Cancer",
+   "es": "Trópico de Cáncer",
+   "where": [
+    "src/layers/packs/coords.ts:15"
+   ]
+  },
+  {
+   "en": "Tropic of Capricorn",
+   "es": "Trópico de Capricornio",
+   "where": [
+    "src/layers/packs/coords.ts:16"
+   ]
+  },
+  {
    "en": "Tropical",
    "es": "Tropical",
    "where": [
@@ -34564,6 +35091,13 @@
    "es": "Bosques húmedos tropicales y subtropicales",
    "where": [
     "src/green/data.ts:146"
+   ]
+  },
+  {
+   "en": "Tropics: 23.4° N and S, where the sun can be straight overhead",
+   "es": "Trópicos: 23,4° N y S, donde el sol puede estar justo encima",
+   "where": [
+    "src/layers/packs/coords.ts:207"
    ]
   },
   {
@@ -34612,14 +35146,14 @@
    "en": "True size",
    "es": "Tamaño real",
    "where": [
-    "src/tools/tools.ts:203"
+    "src/tools/tools.ts:293"
    ]
   },
   {
    "en": "True size of countries",
    "es": "Tamaño real de los países",
    "where": [
-    "src/tools/tools.ts:28"
+    "src/tools/tools.ts:42"
    ]
   },
   {
@@ -35048,6 +35582,20 @@
    ]
   },
   {
+   "en": "UTM divides the Earth into 60 zones 6° wide, each with its own flat map in metres, and bands 8° high, lettered C to X. Search for a UTM or MGRS reference to find it.",
+   "es": "UTM divide la Tierra en 60 zonas de 6° de ancho, cada una con su propio mapa plano en metros, y bandas de 8° de alto, con letras de la C a la X. Busca una referencia UTM o MGRS para encontrarla.",
+   "where": [
+    "src/layers/packs/coords.ts:213"
+   ]
+  },
+  {
+   "en": "UTM zones",
+   "es": "Zonas UTM",
+   "where": [
+    "src/layers/packs/coords.ts:121"
+   ]
+  },
+  {
    "en": "Uluburun: a Bronze Age cargo",
    "es": "Uluburun: un cargamento de la Edad del Bronce",
    "where": [
@@ -35251,7 +35799,7 @@
    "where": [
     "src/play/hop.ts:425",
     "src/play/tour.ts:239",
-    "src/tools/tools.ts:85"
+    "src/tools/tools.ts:108"
    ]
   },
   {
@@ -35765,9 +36313,9 @@
    "where": [
     "src/earth/inside.ts:241",
     "src/earth/inside.ts:279",
+    "src/layers/packs/coords.ts:60",
     "src/layers/packs/inside.ts:148",
-    "src/layers/packs/inside.ts:341",
-    "src/layers/packs/ocean.ts:103"
+    "src/layers/packs/inside.ts:341"
    ]
   },
   {
@@ -36531,6 +37079,13 @@
    "es": "Dónde nacieron 35 000 personas conocidas, las más conocidas del mundo y las de cada país: científicos, escritores, artistas, músicos, líderes y deportistas. Toca un lugar para ver a su gente.",
    "where": [
     "src/layers/packs/born.ts:104"
+   ]
+  },
+  {
+   "en": "Where I am",
+   "es": "Donde estoy",
+   "where": [
+    "src/tools/point.ts:204"
    ]
   },
   {
@@ -38779,6 +39334,13 @@
    ]
   },
   {
+   "en": "Your point",
+   "es": "Tu punto",
+   "where": [
+    "src/tools/point.ts:272"
+   ]
+  },
+  {
    "en": "Your progress",
    "es": "Tu progreso",
    "where": [
@@ -39316,6 +39878,20 @@
    ]
   },
   {
+   "en": "about 20,000 km: half the way round",
+   "es": "unos 20 000 km: media vuelta",
+   "where": [
+    "src/tools/point.ts:157"
+   ]
+  },
+  {
+   "en": "about 38 minutes, without air",
+   "es": "unos 38 minutos, sin aire",
+   "where": [
+    "src/tools/point.ts:156"
+   ]
+  },
+  {
    "en": "about a fist",
    "es": "más o menos un puño",
    "where": [
@@ -39378,6 +39954,20 @@
    "es": "unos {0} puños",
    "where": [
     "src/sky/scope-guide.ts:39"
+   ]
+  },
+  {
+   "en": "about {0} m above the sea",
+   "es": "unos {0} m sobre el mar",
+   "where": [
+    "src/tools/point.ts:143"
+   ]
+  },
+  {
+   "en": "about {0} m deep",
+   "es": "unos {0} m de profundidad",
+   "where": [
+    "src/tools/point.ts:143"
    ]
   },
   {
@@ -39823,6 +40413,13 @@
    "es": "empresas con sede allí",
    "where": [
     "src/layers/packs/companies.ts:170"
+   ]
+  },
+  {
+   "en": "copy",
+   "es": "copiar",
+   "where": [
+    "src/tools/point.ts:128"
    ]
   },
   {
@@ -40977,6 +41574,13 @@
    ]
   },
   {
+   "en": "none: the sun does not rise",
+   "es": "nada: el sol no sale",
+   "where": [
+    "src/tools/point.ts:64"
+   ]
+  },
+  {
    "en": "north",
    "es": "el norte",
    "where": [
@@ -41260,6 +41864,27 @@
     "src/play/hop.ts:409",
     "src/play/hop.ts:448",
     "src/play/lifeguess.ts:147"
+   ]
+  },
+  {
+   "en": "points to true north",
+   "es": "apunta al norte verdadero",
+   "where": [
+    "src/tools/point.ts:169"
+   ]
+  },
+  {
+   "en": "points {0}° east of true north",
+   "es": "apunta {0}° al este del norte verdadero",
+   "where": [
+    "src/tools/point.ts:169"
+   ]
+  },
+  {
+   "en": "points {0}° west of true north",
+   "es": "apunta {0}° al oeste del norte verdadero",
+   "where": [
+    "src/tools/point.ts:169"
    ]
   },
   {
@@ -41889,7 +42514,7 @@
    "en": "turns it on",
    "es": "lo enciende",
    "where": [
-    "src/ui/search.ts:158"
+    "src/ui/search.ts:167"
    ]
   },
   {
@@ -42144,7 +42769,7 @@
    "en": "{0, plural, one {# country} other {# countries}} on the map",
    "es": "{0, plural, one {# país} other {# países}} en el mapa",
    "where": [
-    "src/ui/search.ts:176"
+    "src/ui/search.ts:185"
    ]
   },
   {
@@ -42861,6 +43486,27 @@
    ]
   },
   {
+   "en": "{0} h {1} min",
+   "es": "{0} h {1} min",
+   "where": [
+    "src/tools/point.ts:64"
+   ]
+  },
+  {
+   "en": "{0} here, {1} there",
+   "es": "{0} aquí, {1} allí",
+   "where": [
+    "src/tools/point.ts:159"
+   ]
+  },
+  {
+   "en": "{0} here, {1} there: always 12 hours apart",
+   "es": "{0} aquí, {1} allí: siempre 12 horas de diferencia",
+   "where": [
+    "src/tools/point.ts:158"
+   ]
+  },
+  {
    "en": "{0} hours",
    "es": "{0} horas",
    "where": [
@@ -43033,10 +43679,24 @@
    ]
   },
   {
+   "en": "{0} km from {1} ({2})",
+   "es": "a {0} km de {1} ({2})",
+   "where": [
+    "src/tools/point.ts:146"
+   ]
+  },
+  {
    "en": "{0} km in all.",
    "es": "{0} km en total.",
    "where": [
     "src/guide/guide.ts:274"
+   ]
+  },
+  {
+   "en": "{0} km/h around the Earth’s axis",
+   "es": "{0} km/h alrededor del eje de la Tierra",
+   "where": [
+    "src/tools/point.ts:161"
    ]
   },
   {
@@ -43087,6 +43747,13 @@
    "es": "{0} m bajo el nivel del mar",
    "where": [
     "src/fill/fill.ts:101"
+   ]
+  },
+  {
+   "en": "{0} m/s²: you weigh {1}% less at the equator, {2}% more at a pole",
+   "es": "{0} m/s²: pesas un {1}% menos en el ecuador y un {2}% más en un polo",
+   "where": [
+    "src/tools/point.ts:162"
    ]
   },
   {
@@ -43266,6 +43933,13 @@
    "es": "{0} edificios destacados en {1}, con sus arquitectos y estilos.",
    "where": [
     "src/artguide/artguide.ts:272"
+   ]
+  },
+  {
+   "en": "{0} of longitude, {1} of latitude",
+   "es": "{0} de longitud, {1} de latitud",
+   "where": [
+    "src/tools/point.ts:163"
    ]
   },
   {
@@ -43573,6 +44247,13 @@
    ]
   },
   {
+   "en": "{0} through the centre",
+   "es": "{0} por el centro",
+   "where": [
+    "src/tools/point.ts:155"
+   ]
+  },
+  {
    "en": "{0} tiles, about {1}.",
    "es": "{0} mosaicos, unos {2}.",
    "where": [
@@ -43612,6 +44293,13 @@
    "es": "{0} por repasar",
    "where": [
     "src/features.ts:144"
+   ]
+  },
+  {
+   "en": "{0} to the other side",
+   "es": "{0} al otro lado",
+   "where": [
+    "src/tools/point.ts:268"
    ]
   },
   {
@@ -43993,6 +44681,13 @@
    ]
   },
   {
+   "en": "{0}; to the {1} Pole {2}",
+   "es": "{0}; al Polo {1} {2}",
+   "where": [
+    "src/tools/point.ts:164"
+   ]
+  },
+  {
    "en": "{0} BC",
    "es": "{0} a. C.",
    "where": [
@@ -44006,6 +44701,13 @@
    "where": [
     "src/legacy/legacy.ts:151",
     "src/modes/stories.ts:389"
+   ]
+  },
+  {
+   "en": "{0}° above the horizon",
+   "es": "{0}° sobre el horizonte",
+   "where": [
+    "src/tools/point.ts:160"
    ]
   },
   {

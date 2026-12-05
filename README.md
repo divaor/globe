@@ -804,6 +804,23 @@ A backup made as Atlas Globe still opens.
     their births and deaths. Lives are written only for people who have died.
   - Browse and search every item of a story or a whole collection; shared links open a story at its step.
 - **Explore:** measure distances (great circles, flight time), compare two countries, "true size" of countries.
+  - **A point and its other side (v0.70.0):** tap anywhere, or paste coordinates in the search, to open a point and its
+    antipode, with the line through the Earth between them and the meridian through both. Its card says what is there
+    (the country or the sea, with its height or depth), the nearest city on both sides, the distance straight through
+    the Earth and around it, how long a fall through a tunnel would take (about 38 minutes), the sun time, daylight and
+    the sun's height on both sides, how fast the ground spins, gravity, how long a degree is, the way to the equator and
+    the pole, where a compass points (the World Magnetic Model) and the climate zone, with the coordinates to copy in
+    every format; The layers on the way down opens Inside the Earth there.
+  - **Coordinates in the search (v0.70.0):** decimal degrees in any order and with any letters, degrees, minutes and
+    seconds, degrees and minutes (GPS), UTM, MGRS, Plus Codes (full, or short near the map's centre) and links from
+    Google Maps, OpenStreetMap, Apple Maps, Bing and geo: links.
+  - **Latitude and longitude (v0.70.0):** a filter with the Earth's grid on any projection, finer as you zoom in and
+    labelled at the map's edges, the Equator, the tropics, the polar circles, Greenwich and the 180th meridian, a cross
+    with the coordinates of the map's centre (to copy, or open a point there), or the UTM grid of zones and bands with
+    Norway's and Svalbard's exceptions.
+  - **True size, several at once (v0.70.0):** up to six countries' outlines, each dragged with a finger or the mouse
+    anywhere on Earth while the map stays still; the outline keeps its true size and the bar says how much the map
+    draws it bigger there than at the Equator (×4 at 60° on Mercator), or that the map keeps areas true.
 - **Learn & play:** quizzes (find the country, flags, capitals, states and provinces of 48 countries, where in
   the world, when was it built or made, dishes of the world, which era, which civilization, which geologic
   period, who won, guess the link between two country facts, which journey, which faith, which script, which

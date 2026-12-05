@@ -4,6 +4,8 @@
 // inside it, about 60 every word found by its start, under 50 with typos, 30 anywhere inside the name. No browser code: scripts/test/search.mjs
 // checks it with Node.
 
+import { parsePlace } from '../tools/coords';
+
 /** Lower case, without accents. */
 export const fold = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const SPLIT = /[\s,.;:/\-–—'’()"&]+/;
@@ -91,20 +93,10 @@ export function matcher(raw: string): (name: string | null | undefined) => numbe
   };
 }
 
-/** "40.4, -3.7", "40.4 -3.7", "40°24′N 3°42′W": [lat, lon], or null. */
-export function parseCoords(q: string): [number, number] | null {
-  const s = q.trim().replace(/,/g, ' ').replace(/\s+/g, ' ');
-  const dec = /^(-?\d{1,2}(?:\.\d+)?)\s*°?\s*([NS])?\s+(-?\d{1,3}(?:\.\d+)?)\s*°?\s*([EWO])?$/i.exec(s);
-  const dms = /^(\d{1,2})°\s*(\d{1,2})?['′]?\s*(\d{1,2}(?:\.\d+)?)?["″]?\s*([NS])\s+(\d{1,3})°\s*(\d{1,2})?['′]?\s*(\d{1,2}(?:\.\d+)?)?["″]?\s*([EWO])$/i.exec(s);
-  let lat: number, lon: number;
-  if (dec) {
-    lat = Number(dec[1]) * (/s/i.test(dec[2] ?? '') ? -1 : 1);
-    lon = Number(dec[3]) * (/[wo]/i.test(dec[4] ?? '') ? -1 : 1);
-  } else if (dms) {
-    lat = (Number(dms[1]) + Number(dms[2] ?? 0) / 60 + Number(dms[3] ?? 0) / 3600) * (/s/i.test(dms[4]) ? -1 : 1);
-    lon = (Number(dms[5]) + Number(dms[6] ?? 0) / 60 + Number(dms[7] ?? 0) / 3600) * (/[wo]/i.test(dms[8]) ? -1 : 1);
-  } else return null;
-  return Math.abs(lat) <= 90 && Math.abs(lon) <= 180 && !(Number.isInteger(lat) && Number.isInteger(lon) && !/[.°NSEWO]/i.test(s)) ? [lat, lon] : null;
+/** "40.4, -3.7", "40°24′N 3°42′W", UTM, MGRS, a Plus Code or a map link (tools/coords.ts): [lat, lon], or null. */
+export function parseCoords(q: string, near?: [number, number]): [number, number] | null {
+  const p = parsePlace(q, near);
+  return p && [p.lat, p.lon];
 }
 
 export function fmtCoords([lat, lon]: [number, number]): string {
