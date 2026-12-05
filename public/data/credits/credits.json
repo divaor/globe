@@ -127,13 +127,13 @@
         {
           "id": "nasa-gibs",
           "name": "NASA GIBS and Worldview",
-          "by": "NASA EOSDIS: VIIRS and MODIS pictures, MODIS greenness (NDVI) and chlorophyll, AMSR2 sea ice",
+          "by": "NASA EOSDIS: VIIRS and MODIS pictures, MODIS greenness (NDVI) and chlorophyll, AMSR2 sea ice, OMPS and OMI ozone",
           "what": {
-            "en": "Yesterday’s real satellite view, and the monthly pictures of green land, ocean plankton and sea ice.",
-            "es": "La vista satelital real de ayer y las imágenes mensuales del verdor de la tierra, el plancton del océano y el hielo marino.",
-            "pt": "A vista real de satélite de ontem e as imagens mensais do verde da terra, do plâncton do oceano e do gelo marinho.",
-            "fr": "La vraie vue satellite d’hier, et les images mensuelles de la végétation, du plancton océanique et de la banquise.",
-            "de": "Die echte Satellitenansicht von gestern und die Monatsbilder des grünen Landes, des Planktons im Meer und des Meereises."
+            "en": "Yesterday’s real satellite view, the monthly pictures of green land, ocean plankton and sea ice, and the ozone layer day by day.",
+            "es": "La vista satelital real de ayer, las imágenes mensuales del verdor de la tierra, el plancton del océano y el hielo marino, y la capa de ozono día a día.",
+            "pt": "A vista real de satélite de ontem, as imagens mensais do verde da terra, do plâncton do oceano e do gelo marinho, e a camada de ozônio dia a dia.",
+            "fr": "La vraie vue satellite d’hier, les images mensuelles de la végétation, du plancton océanique et de la banquise, et la couche d’ozone jour après jour.",
+            "de": "Die echte Satellitenansicht von gestern, die Monatsbilder des grünen Landes, des Planktons im Meer und des Meereises und die Ozonschicht Tag für Tag."
           },
           "licence": "Public domain",
           "url": "https://worldview.earthdata.nasa.gov/"
@@ -1055,6 +1055,20 @@
           },
           "licence": "Public domain",
           "url": "https://earthquake.usgs.gov/earthquakes/feed/"
+        },
+        {
+          "id": "noaa-swpc",
+          "name": "NOAA Space Weather Prediction Center",
+          "by": "U.S. National Oceanic and Atmospheric Administration",
+          "what": {
+            "en": "Where the aurora is glowing now (the OVATION model) and how stormy the Earth’s magnetic field is (the Kp index).",
+            "es": "Dónde brilla ahora la aurora (el modelo OVATION) y cuán agitado está el campo magnético de la Tierra (el índice Kp).",
+            "pt": "Onde a aurora está brilhando agora (o modelo OVATION) e quão agitado está o campo magnético da Terra (o índice Kp).",
+            "fr": "Où brille l’aurore en ce moment (le modèle OVATION) et à quel point le champ magnétique de la Terre est agité (l’indice Kp).",
+            "de": "Wo das Polarlicht gerade leuchtet (das OVATION-Modell) und wie unruhig das Magnetfeld der Erde ist (der Kp-Index)."
+          },
+          "licence": "Public domain",
+          "url": "https://www.swpc.noaa.gov/"
         },
         {
           "id": "open-meteo",

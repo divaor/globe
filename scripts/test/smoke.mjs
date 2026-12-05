@@ -9570,6 +9570,90 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await ctx.close();
 }
 
+// 81. The sky above (v0.71.0). Climb from La Paz: the column starts at its ground (about 3,800 m, the average of its
+// 25 km square, in the troposphere, with about two thirds of the sea shore's oxygen), 30 marks at their heights (a
+// mark opens its card), a tap reads another height; the layers and Look up tabs; the air drawn to scale. The three
+// filters: Thin air (its bands and a tap's card), Aurora now (NOAA's live oval and the Kp index) and The ozone layer
+// (NASA's latest day, and the hole under 220 Dobson units on 1 October).
+{
+  const { page, errors, ctx } = await open({ viewport: { width: 1280, height: 800 } }, '#p=globe&l=political&c=-60,-10,1.2&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const wait = (ms) => page.waitForTimeout(ms);
+  await F(() => window.atlas.air.climbAt(-68.15, -16.5));
+  await page.waitForSelector('.climb-svg', { timeout: 15000 }).catch(() => {});
+  await wait(1200);
+  const i1 = await F(() => { const i = window.atlas.air.info; return { ...i, reading: i.reading && { layer: i.reading.layer.id, o2: i.reading.o2, temp: i.reading.temp } }; });
+  const marks = await F(() => document.querySelectorAll('.climb-svg .dive-animal').length);
+  const read1 = await F(() => document.querySelector('.climb-read')?.innerText.replace(/\s+/g, ' ') ?? '');
+  check(i1.open && i1.tab === 'climb' && i1.ground > 3.2 && i1.ground < 4.3 && i1.reading?.layer === 'troposphere' && i1.reading.o2 > 0.55 && i1.reading.o2 < 0.72 && marks >= 25 && /Oxygen in a breath/.test(read1) && /Water boils at 8\d °C/.test(read1),
+    `climb from La Paz: ground ${i1.ground} km, ${i1.reading?.layer}, O2 ${(i1.reading?.o2 * 100).toFixed(0)} %, ${marks} marks; ${read1.slice(0, 160)}…`);
+  await F(() => document.querySelector('.climb-svg [data-air="everest"]')?.dispatchEvent(new MouseEvent('click', { bubbles: true })));
+  await wait(600);
+  const ev = await F(() => document.querySelector('.country-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '');
+  await F(() => document.querySelector('.climb-svg').scrollIntoView({ block: 'center' }));
+  await wait(400);
+  const box2 = await F(() => { const r = document.querySelector('.climb-svg').getBoundingClientRect(); return { x: r.left + r.width * 0.48, y: Math.min(innerHeight - 40, Math.max(40, r.top + r.height * 0.5)) }; });
+  await page.mouse.click(box2.x, box2.y);
+  await wait(400);
+  const i2 = await F(() => window.atlas.air.info);
+  check(/Everest/.test(ev) && /8,849 m/.test(ev) && i2.height > i1.ground + 1, `Everest's card: ${ev.slice(0, 120)}…; a tap on the column reads ${i2.height?.toFixed(1)} km`);
+  await F(() => { window.atlas.shell.card.hide(); document.querySelectorAll('.air .seg-btn')[1]?.click(); });
+  await wait(600);
+  const layers = await F(() => document.querySelector('.air')?.innerText ?? '');
+  await F(() => document.querySelectorAll('.air .seg-btn')[2]?.click());
+  await wait(600);
+  const look = await F(() => document.querySelector('.air')?.innerText ?? '');
+  await F(() => document.querySelector('.air-scale input, .air-scale [role="switch"], .air-scale button')?.click());
+  await wait(400);
+  const i3 = await F(() => window.atlas.air.info);
+  check(['Troposphere', 'Stratosphere', 'Mesosphere', 'Thermosphere', 'Exosphere', 'magnetic shield'].every((w) => layers.includes(w)) && /Aurora/.test(look) && /ozone/i.test(look) && i3.tab === 'look' && i3.toScale,
+    `the layers tab (${layers.length} characters), Look up (${look.length}), the air to scale: ${i3.toScale}`);
+  await F(() => { window.atlas.air.toScale = false; window.atlas.shell.sheet.close(); });
+  await wait(400);
+
+  // Thin air.
+  await F(() => window.atlas.app.activate('thin-air'));
+  await page.waitForFunction(() => window.atlas.app.instance('thin-air')?.ready, null, { timeout: 20000 }).catch(() => {});
+  const thin = await F(() => {
+    const l = window.atlas.app.instance('thin-air'), g = l.def.legend(l);
+    let got = null;
+    l.def.tap(-68.15, -16.5, l, { card: (...a) => { got = a; }, project: () => null, x: 0, y: 0 });
+    return { items: g.items.map((i) => i.label), title: got?.[1], rows: got?.[3]?.map((r) => `${r.label}: ${r.value}`) };
+  });
+  check(thin.items.length === 6 && /^Up to 1,500 m/.test(thin.items[0]) && /death zone/.test(thin.items[5]) && /above the sea/.test(thin.title ?? '') && thin.rows?.some((r) => /Oxygen in a breath: \d\d % of the sea shore’s/.test(r)),
+    `Thin air: ${thin.items[0]} … ${thin.items[5]}; La Paz: ${thin.title} · ${thin.rows?.join(' · ')}`);
+  await F(() => window.atlas.app.deactivate('thin-air'));
+
+  // Aurora now (live from NOAA).
+  await F(() => window.atlas.app.activate('aurora'));
+  await page.waitForFunction(() => { const l = window.atlas.app.instance('aurora'); return l?.ready || l?.error; }, null, { timeout: 45000 }).catch(() => {});
+  const aur = await F(() => {
+    const l = window.atlas.app.instance('aurora'), g = l.def.legend(l), e = l.state.edges;
+    return { error: l.error ?? l.state.error, kp: l.state.kp, edges: e ? e.north.filter((x) => x != null).length + e.south.filter((x) => x != null).length : 0, title: g.title, items: g.items.length };
+  });
+  check(!aur.error && aur.edges > 200 && typeof aur.kp === 'number' && /^Aurora now · Kp/.test(aur.title) && aur.items === 5,
+    `Aurora now: ${aur.title}; the oval's edge at ${aur.edges} longitudes${aur.error ? `; error: ${aur.error}` : ''}`);
+  await F(() => window.atlas.app.deactivate('aurora'));
+
+  // The ozone layer (NASA GIBS): the latest day, then the hole on 1 October.
+  await F(() => window.atlas.app.activate('ozone'));
+  await page.waitForFunction(() => { const l = window.atlas.app.instance('ozone'); return l?.ready || l?.error; }, null, { timeout: 60000 }).catch(() => {});
+  const ozStat = () => F(() => {
+    const l = window.atlas.app.instance('ozone'), g = l.state.grid;
+    let lo = 999, hi = 0, n = 0;
+    if (g) for (const v of g.du) if (Number.isFinite(v)) { n++; if (v < lo) lo = v; if (v > hi) hi = v; }
+    return { error: l.error ?? l.state.error, key: l.state.key, lo, hi, share: g ? n / g.du.length : 0, title: l.def.legend(l).title };
+  });
+  const oz1 = await ozStat();
+  await F(() => window.atlas.app.setOption('ozone', 'when', 'hole'));
+  await page.waitForFunction(() => /-10-01$/.test(window.atlas.app.instance('ozone')?.state.key ?? ''), null, { timeout: 60000 }).catch(() => {});
+  const oz2 = await ozStat();
+  check(!oz1.error && oz1.share > 0.5 && oz1.lo > 50 && oz1.hi < 700 && /The ozone layer · \d{4}-\d\d-\d\d/.test(oz1.title) && /-10-01$/.test(oz2.key ?? '') && oz2.lo < 220,
+    `the ozone layer: ${oz1.title} (${oz1.key}, ${Math.round(oz1.lo)}–${Math.round(oz1.hi)} DU, ${(oz1.share * 100).toFixed(0)} % measured); the hole: ${oz2.key}, lowest ${Math.round(oz2.lo)} DU${oz1.error ? `; error: ${oz1.error}` : ''}`);
+  check(!errors.length, `no console errors (${errors.slice(0, 3).join(' | ')})`);
+  await ctx.close();
+}
+
 await browser.close();
 console.log(failures.length ? `\n${failures.length} check(s) failed` : '\nall checks passed');
 process.exit(failures.length ? 1 : 0);

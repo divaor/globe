@@ -1546,6 +1546,18 @@ button.art-works-item:hover, button.art-works-item:focus-visible { background: c
 .deep-obis-item small { color: var(--muted); }
 .deep-zone { margin: 10px 0; padding: 10px 12px; border-radius: var(--r-md); border: 1px solid var(--line); }
 .deep-zone p { margin: 6px 0; }
+.climb-svg .climb-ozone { fill: rgba(255,169,77,.75); }
+.climb-svg .climb-aurora { fill: rgba(105,219,124,.6); }
+.climb-svg .climb-karman { stroke: rgba(255,255,255,.85); stroke-width: 1.5; stroke-dasharray: 4 3; }
+.climb-svg .climb-trop { font-size: var(--fs-xs); fill: #74c0fc; }
+.climb-live { flex: 1 0 100%; }
+.climb-ok { color: var(--text); }
+.climb-hard { color: #ffa94d; }
+.climb-no { color: #ff8787; }
+:root[data-theme='light'] .climb-hard { color: #c2410c; }
+:root[data-theme='light'] .climb-no { color: #c92a2a; }
+:root[data-theme='light'] .climb-svg .climb-trop { fill: #1c7ed6; }
+.air-scale { margin: 14px 0 4px; }
 #app .waves-cv { position: static; display: block; margin: 6px auto; }
 .waves-clock { display: flex; flex-direction: column; gap: 2px; font-size: var(--fs-sm); text-align: center; margin: 4px 0 8px; }
 .waves-key { display: flex; align-items: center; gap: 8px; font-size: var(--fs-sm); margin: 3px 0; }

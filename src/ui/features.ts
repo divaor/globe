@@ -3,7 +3,7 @@
 // for what is inside a feature (an animal, a dish, a flag, a quiz's subject, one map game among the fourteen).
 import {
   Luggage, Palette, PawPrint, Pickaxe, Waves, MonitorPlay, History, Orbit, Earth, CircleHelp, Compass, CalendarDays,
-  Zap, Medal, Route, PaintBucket, MapPinned, Crosshair, Ruler, Scale, Scaling, ChartScatter, Upload, ImageDown, Monitor, Smartphone,
+  Zap, Medal, Route, PaintBucket, MapPinned, Crosshair, Wind, Ruler, Scale, Scaling, ChartScatter, Upload, ImageDown, Monitor, Smartphone,
   Link, Settings, Info, Layers, Layers2, Globe, CalendarCheck, Telescope, GraduationCap, Gamepad2, Wrench, Share2, Bell, Sparkles,
   Map as MapIcon, Mountain, Search, HardDriveDownload, Maximize, Landmark, Hourglass, MoonStar, Heart, Puzzle,
   type IconNode,
@@ -36,6 +36,7 @@ export const FEATURES: Record<string, Feature> = {
   nature: { icon: PawPrint, hue: 'explore' },
   inside: { icon: Pickaxe, hue: 'explore' },
   deep: { icon: Waves, hue: 'explore' },
+  air: { icon: Wind, hue: 'explore' },
   ambient: { icon: MonitorPlay, hue: 'explore' },
   legacy: { icon: Landmark, hue: 'time' },
   deeptime: { icon: Hourglass, hue: 'time' },
@@ -81,7 +82,7 @@ const SHEETS: Record<string, string> = {
   play: 'games', 'play-hop': 'games', fill: 'fill', onmap: 'onmap',
   guide: 'guide', 'guide-city': 'guide', art: 'art', 'art-trail': 'art', nature: 'nature', 'nature-here': 'nature',
   'wild-best': 'nature', 'wild-relatives': 'nature', 'green-best': 'nature', 'green-relatives': 'nature', 'green-whats-on': 'nature',
-  inside: 'inside', slice: 'inside', deep: 'deep', screensaver: 'ambient',
+  inside: 'inside', slice: 'inside', deep: 'deep', air: 'air', screensaver: 'ambient',
   time: 'time', 'story-browse': 'time', 'war-step': 'time', 'born-here': 'time', space: 'space',
   companies: 'filters', filters: 'filters', projection: 'projection', compare: 'compare-filters', mydata: 'mydata', 'terrain-save': 'filters',
   today: 'today', settings: 'settings', about: 'about', reminders: 'reminders',

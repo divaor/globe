@@ -466,7 +466,7 @@ A backup made as Atlas Globe still opens.
   all of them and the time.
 - **The More menu:** Ambient mode, Your data, Settings and About sit at the top, with five groups that open in
   place, each row saying what is inside it in small type: **Explore** (Travel guide, Art and architecture, Nature,
-  Inside the Earth, Into the deep), **Learn** (Master the world, Quiz, Guided tours, On this day), **Play** (Map games,
+  Inside the Earth, Into the deep, The sky above), **Learn** (Master the world, Quiz, Guided tours, On this day), **Play** (Map games,
   Fill the map, Put it on the map; the Map games panel lists all 14 games), **Tools**
   (Measure distance, Compare countries, True size of countries, Compare two filters) and **Save and share** (Save
   image, the 4K and phone wallpapers, Share view). A row at the top of a group (or Escape) goes back, and the menu
@@ -512,6 +512,25 @@ A backup made as Atlas Globe still opens.
   Name the sea feature (a pin under the sea, four names) and Which ocean zone? (a sea animal, five zones), and How
   deep? now with sea animals and wrecks; two tours, Wonders of the deep and Famous shipwrecks; the Time travel story
   Into the deep: exploring the ocean floor; and an Into the deep playlist for ambient mode.
+- **The sky above (Explore → The sky above, v0.71.0):** the air around the globe, its layers drawn as rings
+  (stretched so the thin ones show, or to scale: all the air we breathe in a skin thinner than the line of the
+  globe's edge), with the ozone layer, the Kármán line where space begins, and the orbits of the Space Station, the
+  GPS satellites and the geostationary ones. Climb from here: tap anywhere for a column from the ground of that place
+  up to 36,000 km, the first kilometres given the most room: the troposphere (its top moving with the latitude), the
+  stratosphere, the mesosphere, the thermosphere and the exosphere, with 30 people, machines, animals and sights at
+  their heights (the highest town, Everest, airliners, Concorde, the Armstrong limit, the highest skydive, the X-15,
+  the ISS, Hubble, GPS…; geese over the Himalaya, ballooning spiders, the ozone, nacreous and noctilucent clouds,
+  meteors, the aurora, airglow), and wherever you touch it the cold, how much air is left, the oxygen in a breath,
+  where water boils, how long a person stays awake without extra oxygen, and whether we could live there (from the
+  US Standard Atmosphere 1976). The layers tab: what each one is like, what lives and flies in it, and the magnetic
+  shield beyond. Look up: the aurora, the ozone hole, thin air, the Space Station, tonight's meteors, noctilucent
+  clouds, halos, why the sky is blue, the green flash and sprites, each opening its filter or Tonight's sky. Three
+  filters: **Thin air** (the land coloured by the oxygen in a breath, from the sea shore to the death zone, the
+  highest towns and peaks; a tap gives the height, the oxygen and where water boils, and climbs from there),
+  **Aurora now** (live from NOAA's Space Weather Prediction Center: the chance of an aurora overhead for the next half
+  hour, its edge, the line from where it shows low on the horizon, the Kp index; a tap says whether the sky there is
+  dark enough) and **The ozone layer** (NASA's daily total ozone in Dobson units, the latest day or the hole at its
+  biggest on 1 October; the hole under 220 stands out, and a tap gives the number).
 - **Deep time (Explore → Deep time, v0.45.0):** the Earth from its first days to today on one animated, interactive
   timeline, joined with the plate tectonics of Pangea to today. The continents move (the plate model back to a
   billion years ago, an impression before that), and the planet's look changes with time: a magma ocean, an orange
@@ -655,7 +674,8 @@ A backup made as Atlas Globe still opens.
   a delete button. **3D terrain** (the mountain button by the zoom buttons): the area on screen as a landscape on
   the curved Earth, draped with satellite, relief or elevation colours, with a slider that raises the mountains;
   drag to turn, pinch to zoom.
-  - Live: day and night with city lights, earthquakes (USGS), weather now (Open-Meteo), the ISS.
+  - Live: day and night with city lights, earthquakes (USGS), weather now (Open-Meteo), the ISS, the aurora now (NOAA
+    SWPC).
 - **Beyond Earth** (the Space button): the globe becomes another world with its real map: the Moon, Mercury,
   Venus, Mars, Ceres, Vesta, Jupiter and Io, Europa, Ganymede and Callisto, Saturn, Titan and Enceladus, Uranus,
   Neptune and Triton, Pluto and Charon (NASA and USGS mosaics; Solar System Scope for the giant planets). Every
@@ -1412,6 +1432,15 @@ dive is read live from OBIS (CC0 / CC BY). The coastal cities' heights are GeoNa
 `rise-heights.mjs`). The zones, the records at their depths, the vents, the sea animals' depths, the famous features,
 kelp forests, garbage patches, the tours and the story were researched from NOAA, WHOI, MBARI, the Schmidt Ocean
 Institute, InterRidge, museums and papers, each with its sources; where sources disagree the text says "about".
+
+**The sky above** has no data files of its own. The air's temperature and pressure by height are computed from the US
+Standard Atmosphere 1976 (Bates's curve in the thermosphere), the oxygen in a breath from the pressure, where water
+boils from the Clausius–Clapeyron relation, and Thin air reads the heights of Into the deep's ETOPO 2022 grid. The
+aurora is read live from NOAA's Space Weather Prediction Center (the OVATION model's JSON and the planetary Kp index,
+public domain); the ozone from NASA GIBS (OMPS on Suomi NPP until 2 November 2026, then OMI on Aura, its gaps filled
+from the days just before; public domain), turned back into Dobson units through the layer's own colour map. The
+heights of the people, machines, animals and sights in the column, and the layers' facts, were researched from NASA,
+NOAA, the FAI's records, the WMO and papers; where sources disagree the text says "about".
 
 **Fill the map's clues** (`scripts/data/fill/build-clues.mjs` builds `public/data/fill/clues.json` from the app's own
 data): national animals, flowers or trees, dishes, main exports, languages, highest and lowest points (from the country
