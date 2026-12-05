@@ -137,7 +137,7 @@ export function cityCard(ui: Pick<LayerTapUi, 'card'>, c: City, go?: (y: number)
   rows.push({ icon: '📅', label: L('A town from', 'Ciudad desde'), value: c.to == null ? about(c.from, c.c) : `${about(c.from, c.c)} – ${about(c.to, c.c)}` });
   rows.push({ icon: '🧱', label: L('Built by', 'Construida por'), value: two(c.cu) });
   rows.push({ icon: '📍', label: L('Today', 'Hoy'), value: todayText(c) });
-  if (c.wn) rows.push({ icon: '🌍', label: L('World Heritage', 'Patrimonio Mundial'), value: two(c.wn) });
+  if (c.wn) rows.push({ icon: '🌍', label: L('World Heritage', 'Patrimonio de la Humanidad'), value: two(c.wn) });
   // At a date, its last two moments by then and the next one; today, all of them.
   const ev = (e: City['e'][number]) => `${about(e[0], e[3])}: ${two([e[1], e[2]])}`;
   const notes = [two(c.t)];

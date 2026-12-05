@@ -46,8 +46,8 @@ export const ancientCities: LayerDef = {
   then: { what: { en: 'The cities lived in at that date, by how many people, and the ruins of those already left', es: 'Las ciudades habitadas en esa fecha, según cuánta gente, y las ruinas de las ya abandonadas' }, from: FIRST },
   options: [
     { id: 'show', label: { en: 'Show', es: 'Mostrar' }, type: 'select', default: 'all', choices: [
-      { value: 'all', label: { en: 'All', es: 'Todas' }, icon: '🏺' },
-      { value: 'lived', label: { en: 'Lived in', es: 'Habitadas' }, icon: '🏘️' },
+      { value: 'all', label: { en: 'All cities', es: 'Todas las ciudades' }, icon: '🏺' },
+      { value: 'lived', label: { en: 'Inhabited', es: 'Habitadas' }, icon: '🏘️' },
       { value: 'left', label: { en: 'Ruins', es: 'Ruinas' }, icon: '🏚️' },
     ] },
   ],
