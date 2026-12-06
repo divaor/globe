@@ -1,6 +1,6 @@
 {
  "about": "The app's texts, by their English (scripts/i18n/extract.mjs). A language file, public/data/i18n/<lang>.json, maps each \"en\" (or \"key\", for a text with a context: the same English with another meaning) to its translation; \"es\" is the Spanish, for reference.",
- "count": 7104,
+ "count": 7133,
  "messages": [
   {
    "en": " (below sea level)",
@@ -919,7 +919,7 @@
    "en": "A canyon system about 4,000 km long and up to 7 km deep: it would cross the United States from coast to coast.",
    "es": "Un sistema de cañones de unos 4000 km de largo y hasta 7 km de profundidad: cruzaría Estados Unidos de costa a costa.",
    "where": [
-    "src/learn/tours.ts:834"
+    "src/learn/tours.ts:850"
    ]
   },
   {
@@ -989,7 +989,7 @@
    "en": "A coast redwood found in 2006 in California’s Redwood National Park is the tallest known living tree, about 116 m. Where it stands is kept secret, and since 2022 going there can bring a fine.",
    "es": "Una secuoya roja hallada en 2006 en el Parque Nacional Redwood, en California, es el árbol vivo más alto que se conoce: unos 116 m. Dónde está se mantiene en secreto y, desde 2022, ir allí puede costar una multa.",
    "where": [
-    "src/learn/tours.ts:911"
+    "src/learn/tours.ts:927"
    ]
   },
   {
@@ -1025,6 +1025,13 @@
    "es": "Una columna de la superficie al centro de la Tierra",
    "where": [
     "src/earth/column.ts:49"
+   ]
+  },
+  {
+   "en": "A combined Australian team beat James Lillywhite’s touring English professionals by 45 runs at the Melbourne Cricket Ground, in what was later counted as the first Test match.",
+   "es": "Un equipo combinado australiano venció por 45 carreras a los profesionales ingleses en gira de James Lillywhite en el Melbourne Cricket Ground, en lo que más tarde se contó como el primer partido test.",
+   "where": [
+    "src/learn/tours.ts:838"
    ]
   },
   {
@@ -1171,14 +1178,14 @@
    "en": "A dwarf planet in the Kuiper Belt. Its bright \"heart\" holds Sputnik Planitia, a vast plain of nitrogen ice that slowly churns.",
    "es": "Un planeta enano del cinturón de Kuiper. Su «corazón» brillante guarda Sputnik Planitia, una inmensa llanura de hielo de nitrógeno que se remueve despacio.",
    "where": [
-    "src/learn/tours.ts:845"
+    "src/learn/tours.ts:861"
    ]
   },
   {
    "en": "A dying star’s last breath",
    "es": "El último aliento de una estrella",
    "where": [
-    "src/learn/tours.ts:863"
+    "src/learn/tours.ts:879"
    ]
   },
   {
@@ -1313,21 +1320,21 @@
    "en": "A giant of gas more than 11 times wider than the Earth, striped by winds. The Great Red Spot is a storm bigger than our planet.",
    "es": "Un gigante de gas más de 11 veces más ancho que la Tierra, rayado por los vientos. La Gran Mancha Roja es una tormenta más grande que nuestro planeta.",
    "where": [
-    "src/learn/tours.ts:836"
+    "src/learn/tours.ts:852"
    ]
   },
   {
    "en": "A giant that will explode",
    "es": "Una gigante que estallará",
    "where": [
-    "src/learn/tours.ts:864"
+    "src/learn/tours.ts:880"
    ]
   },
   {
    "en": "A grand tour of the solar system",
    "es": "Gran viaje por el sistema solar",
    "where": [
-    "src/learn/tours.ts:828"
+    "src/learn/tours.ts:844"
    ]
   },
   {
@@ -1581,7 +1588,7 @@
    "en": "A night under the Southern sky",
    "es": "Una noche bajo el cielo del sur",
    "where": [
-    "src/learn/tours.ts:872"
+    "src/learn/tours.ts:888"
    ]
   },
   {
@@ -1855,7 +1862,7 @@
    "en": "A small icy moon that shoots jets of water vapour from cracks near its south pole, the \"tiger stripes\", from an ocean below.",
    "es": "Una pequeña luna de hielo que lanza chorros de vapor de agua desde grietas cerca de su polo sur, las «rayas de tigre», desde un océano interior.",
    "where": [
-    "src/learn/tours.ts:842"
+    "src/learn/tours.ts:858"
    ]
   },
   {
@@ -2052,7 +2059,7 @@
    "en": "A vast cloud where stars are being born, about 7,500 light-years away and four times wider than the Orion Nebula. Inside it Eta Carinae, a pair of huge stars, flared in the 1840s to become the second-brightest star in the sky.",
    "es": "Una enorme nube donde nacen estrellas, a unos 7500 años luz y cuatro veces más ancha que la Nebulosa de Orión. En ella, Eta Carinae, una pareja de estrellas enormes, se encendió en la década de 1840 hasta ser la segunda estrella más brillante del cielo.",
    "where": [
-    "src/learn/tours.ts:876"
+    "src/learn/tours.ts:892"
    ]
   },
   {
@@ -2171,8 +2178,8 @@
    "en": "A year of blossoms",
    "es": "Un año de floraciones",
    "where": [
-    "src/learn/tours.ts:922",
-    "src/learn/tours.ts:923"
+    "src/learn/tours.ts:938",
+    "src/learn/tours.ts:939"
    ]
   },
   {
@@ -2526,7 +2533,7 @@
    "en": "Above Sagittarius the Milky Way is brightest and widest: we are looking toward the centre of our galaxy, about 27,000 light-years away and hidden by dust. It holds a black hole of 4 million Suns.",
    "es": "Sobre Sagitario la Vía Láctea es más brillante y ancha: miramos hacia el centro de nuestra galaxia, a unos 27 000 años luz y oculto por el polvo. Allí hay un agujero negro de 4 millones de soles.",
    "where": [
-    "src/learn/tours.ts:879"
+    "src/learn/tours.ts:895"
    ]
   },
   {
@@ -2787,7 +2794,7 @@
    "en": "African buffalo live in herds of hundreds, sometimes thousands, and defend each other against lions. South Africa’s Kruger National Park has tens of thousands of them.",
    "es": "Los búfalos africanos viven en manadas de cientos, a veces miles, y se defienden juntos de los leones. El Parque Nacional Kruger, en Sudáfrica, tiene decenas de miles.",
    "where": [
-    "src/learn/tours.ts:888"
+    "src/learn/tours.ts:904"
    ]
   },
   {
@@ -2899,14 +2906,14 @@
    "en": "After the first rains, thousands of leafless guayacán trees near Mangahurco flower at once in bright yellow. The show lasts about a week, so the date is never certain.",
    "es": "Tras las primeras lluvias, miles de guayacanes sin hojas cerca de Mangahurco florecen a la vez de amarillo intenso. El espectáculo dura una semana, así que la fecha nunca es segura.",
    "where": [
-    "src/learn/tours.ts:924"
+    "src/learn/tours.ts:940"
    ]
   },
   {
    "en": "After the monsoon, a bare rocky plateau in India’s Western Ghats bursts into carpets of pink, purple and yellow flowers, many found nowhere else.",
    "es": "Tras el monzón, una meseta rocosa de los Ghats Occidentales de la India se cubre de alfombras de flores rosadas, moradas y amarillas, muchas únicas en el mundo.",
    "where": [
-    "src/learn/tours.ts:932"
+    "src/learn/tours.ts:948"
    ]
   },
   {
@@ -3433,7 +3440,7 @@
    "en": "Almost all of the Earth’s gold sank to its core. Mines work the little left near the surface: South Africa’s Witwatersrand basin has given more than anywhere else. Today China, Russia and Australia mine the most.",
    "es": "Casi todo el oro de la Tierra se hundió hasta su núcleo. Las minas explotan lo poco que quedó cerca de la superficie: la cuenca de Witwatersrand, en Sudáfrica, es la que más oro ha dado. Hoy China, Rusia y Australia son los mayores productores.",
    "where": [
-    "src/learn/tours.ts:869"
+    "src/learn/tours.ts:885"
    ]
   },
   {
@@ -3859,7 +3866,7 @@
    "en": "Animals of the Amazon",
    "es": "Animales de la Amazonía",
    "where": [
-    "src/learn/tours.ts:892"
+    "src/learn/tours.ts:908"
    ]
   },
   {
@@ -3964,14 +3971,14 @@
    "en": "Antarctic krill",
    "es": "Kril antártico",
    "where": [
-    "src/learn/tours.ts:906"
+    "src/learn/tours.ts:922"
    ]
   },
   {
    "en": "Antarctic krill, shrimp-like animals about 6 cm long, live in vast swarms. Whales, seals, penguins and fish all depend on them.",
    "es": "El kril antártico, unos animalitos parecidos a camarones de unos 6 cm, vive en enormes enjambres. Ballenas, focas, pingüinos y peces dependen de él.",
    "where": [
-    "src/learn/tours.ts:906"
+    "src/learn/tours.ts:922"
    ]
   },
   {
@@ -4098,35 +4105,35 @@
    "en": "Apollo 11, 1969",
    "es": "Apolo 11, 1969",
    "where": [
-    "src/learn/tours.ts:851"
+    "src/learn/tours.ts:867"
    ]
   },
   {
    "en": "Apollo 12 landed a short walk from Surveyor 3, a robot that had arrived two and a half years before, and brought pieces of it home.",
    "es": "El Apolo 12 alunizó a poca distancia de la Surveyor 3, un robot que había llegado dos años y medio antes, y trajo piezas de ella a casa.",
    "where": [
-    "src/learn/tours.ts:852"
+    "src/learn/tours.ts:868"
    ]
   },
   {
    "en": "Apollo 12, 1969",
    "es": "Apolo 12, 1969",
    "where": [
-    "src/learn/tours.ts:852"
+    "src/learn/tours.ts:868"
    ]
   },
   {
    "en": "Apollo 15, 1971",
    "es": "Apolo 15, 1971",
    "where": [
-    "src/learn/tours.ts:854"
+    "src/learn/tours.ts:870"
    ]
   },
   {
    "en": "Apollo 17, 1972",
    "es": "Apolo 17, 1972",
    "where": [
-    "src/learn/tours.ts:855"
+    "src/learn/tours.ts:871"
    ]
   },
   {
@@ -4175,7 +4182,7 @@
    "en": "April · cherry blossom in Kyoto",
    "es": "Abril · cerezos en flor en Kioto",
    "where": [
-    "src/learn/tours.ts:927"
+    "src/learn/tours.ts:943"
    ]
   },
   {
@@ -4606,7 +4613,7 @@
    "en": "As the snow melts, Europe’s largest high-alpine meadow, the Alpe di Siusi, fills with gentians, orchids and alpine roses.",
    "es": "Con el deshielo, la mayor pradera alpina de Europa, el Alpe di Siusi, se llena de gencianas, orquídeas y rosas alpinas.",
    "where": [
-    "src/learn/tours.ts:929"
+    "src/learn/tours.ts:945"
    ]
   },
   {
@@ -4917,10 +4924,17 @@
    ]
   },
   {
+   "en": "At the Victoria Skating Rink, James Creighton organised the first recorded indoor hockey game: nine a side, with a flat wooden disc instead of a ball.",
+   "es": "En el Victoria Skating Rink, James Creighton organizó el primer partido de hockey bajo techo del que hay registro: nueve por lado, con un disco plano de madera en lugar de una pelota.",
+   "where": [
+    "src/learn/tours.ts:837"
+   ]
+  },
+  {
    "en": "At the clay licks of Peru’s Tambopata reserve, macaws and parrots gather in the morning to eat clay from the riverbanks.",
    "es": "En las colpas de la reserva de Tambopata, en Perú, guacamayos y loros se reúnen por la mañana para comer arcilla de las orillas del río.",
    "where": [
-    "src/learn/tours.ts:896"
+    "src/learn/tours.ts:912"
    ]
   },
   {
@@ -5040,7 +5054,7 @@
    "en": "August · the Valley of Flowers",
    "es": "Agosto · el Valle de las Flores",
    "where": [
-    "src/learn/tours.ts:931"
+    "src/learn/tours.ts:947"
    ]
   },
   {
@@ -5383,6 +5397,13 @@
    ]
   },
   {
+   "en": "Badminton House, 1873",
+   "es": "Badminton House, 1873",
+   "where": [
+    "src/learn/tours.ts:835"
+   ]
+  },
+  {
    "en": "Baghdad through time",
    "es": "Bagdad a través del tiempo",
    "where": [
@@ -5563,6 +5584,13 @@
    "es": "El euskera, una lengua aislada",
    "where": [
     "src/learn/tours.ts:630"
+   ]
+  },
+  {
+   "en": "Bat, stick and racket: where they began",
+   "es": "Bate, palo y raqueta: dónde nacieron",
+   "where": [
+    "src/learn/tours.ts:826"
    ]
   },
   {
@@ -5861,7 +5889,7 @@
    "en": "Beside it, the two bright “pointers” of Centaurus lead the eye to the Cross. The brighter, Alpha Centauri, is the nearest star system to the Sun, 4.4 light-years away.",
    "es": "A su lado, los dos «punteros» brillantes del Centauro guían la vista hasta la Cruz. El más brillante, Alfa Centauri, es el sistema estelar más cercano al Sol, a 4,4 años luz.",
    "where": [
-    "src/learn/tours.ts:874"
+    "src/learn/tours.ts:890"
    ]
   },
   {
@@ -6002,7 +6030,7 @@
    "en": "Betelgeuse, Orion’s red shoulder, is a supergiant star. Within the next 100,000 years or so it will collapse and explode as a supernova, scattering the elements it has made.",
    "es": "Betelgeuse, el hombro rojo de Orión, es una estrella supergigante. En los próximos 100 000 años, más o menos, colapsará y estallará como supernova, y esparcirá los elementos que formó.",
    "where": [
-    "src/learn/tours.ts:864"
+    "src/learn/tours.ts:880"
    ]
   },
   {
@@ -6038,7 +6066,7 @@
    "en": "Beyond Neptune, dwarf planets such as Eris and Makemake take centuries to go round the Sun, and Halley’s Comet swings in every 76 years or so.",
    "es": "Más allá de Neptuno, planetas enanos como Eris y Makemake tardan siglos en dar la vuelta al Sol, y el cometa Halley vuelve cada 76 años más o menos.",
    "where": [
-    "src/learn/tours.ts:846"
+    "src/learn/tours.ts:862"
    ]
   },
   {
@@ -6180,7 +6208,7 @@
    "en": "Blossoms frame temples, canals and wooden streets, usually peaking in the first days of April. People gather under the trees to watch them, a custom called hanami.",
    "es": "Las flores enmarcan templos, canales y calles de madera, y suelen llegar al máximo a principios de abril. La gente se reúne bajo los árboles para contemplarlas, una costumbre llamada hanami.",
    "where": [
-    "src/learn/tours.ts:927"
+    "src/learn/tours.ts:943"
    ]
   },
   {
@@ -6347,7 +6375,7 @@
    "en": "Born in the stars",
    "es": "Nacidos de las estrellas",
    "where": [
-    "src/learn/tours.ts:859"
+    "src/learn/tours.ts:875"
    ]
   },
   {
@@ -6467,7 +6495,7 @@
    "en": "Botswana has more elephants than any other country, about 130,000, many of them along the Chobe River and in the Okavango Delta.",
    "es": "Botsuana tiene más elefantes que ningún otro país, unos 130 000, muchos a lo largo del río Chobe y en el delta del Okavango.",
    "where": [
-    "src/learn/tours.ts:887"
+    "src/learn/tours.ts:903"
    ]
   },
   {
@@ -6489,6 +6517,13 @@
    "es": "Roca",
    "where": [
     "src/space/worlds.ts:231"
+   ]
+  },
+  {
+   "en": "Boys at Harrow School, waiting for the rackets court, found that a punctured ball squashed against the walls. Their slower game became squash.",
+   "es": "Los muchachos de Harrow School que esperaban turno en la cancha de rackets descubrieron que una pelota pinchada se aplastaba contra las paredes. Su juego más lento se convirtió en el squash.",
+   "where": [
+    "src/learn/tours.ts:832"
    ]
   },
   {
@@ -6568,6 +6603,13 @@
    "es": "Gusanos poliquetos",
    "where": [
     "src/geology/data.ts:320"
+   ]
+  },
+  {
+   "en": "British officers in India played shuttlecock over a net and called it Poona. In England the game took its name from the Duke of Beaufort’s house, where his family played it.",
+   "es": "Los oficiales británicos en la India jugaban con el volante por encima de una red y lo llamaban Poona. En Inglaterra, el juego tomó el nombre de la casa del duque de Beaufort, donde jugaba su familia.",
+   "where": [
+    "src/learn/tours.ts:835"
    ]
   },
   {
@@ -6687,7 +6729,7 @@
    "en": "Buffalo · Kruger",
    "es": "Búfalo · Kruger",
    "where": [
-    "src/learn/tours.ts:888"
+    "src/learn/tours.ts:904"
    ]
   },
   {
@@ -7007,7 +7049,7 @@
    "en": "California grows most of the world’s almonds, and from mid-February its Central Valley orchards become a sea of white blossom.",
    "es": "California produce la mayoría de las almendras del mundo, y desde mediados de febrero los huertos del Valle Central se vuelven un mar de flores blancas.",
    "where": [
-    "src/learn/tours.ts:925"
+    "src/learn/tours.ts:941"
    ]
   },
   {
@@ -7185,7 +7227,7 @@
    "en": "Carbon from dying small stars",
    "es": "Carbono de estrellas pequeñas al morir",
    "where": [
-    "src/learn/tours.ts:862"
+    "src/learn/tours.ts:878"
    ]
   },
   {
@@ -7269,6 +7311,13 @@
    ]
   },
   {
+   "en": "Cavalry officers who had read about the game played in India brought polo to England in 1869. The Hurlingham Club in London drew up the rules that most of the world took up.",
+   "es": "Oficiales de caballería que habían leído sobre el juego que se jugaba en la India llevaron el polo a Inglaterra en 1869. El Hurlingham Club de Londres redactó las reglas que adoptó casi todo el mundo.",
+   "where": [
+    "src/learn/tours.ts:836"
+   ]
+  },
+  {
    "en": "Cave 17 at Dunhuang was walled up in the early 11th century with tens of thousands of manuscripts, among them the Diamond Sutra of 868, the oldest dated printed book. It was found in 1900.",
    "es": "La cueva 17 de Dunhuang se tapió a comienzos del siglo XI con decenas de miles de manuscritos, entre ellos el sutra del diamante del 868, el libro impreso fechado más antiguo. Se descubrió en 1900.",
    "where": [
@@ -7335,7 +7384,7 @@
    "en": "Ceres",
    "es": "Ceres",
    "where": [
-    "src/learn/tours.ts:835",
+    "src/learn/tours.ts:851",
     "src/space/orrery.ts:20",
     "src/space/worlds.ts:105"
    ]
@@ -9095,6 +9144,13 @@
    ]
   },
   {
+   "en": "Cricket grew up in south-east England. In 1787 Thomas Lord opened a ground in Marylebone for the club that became the MCC, the keeper of cricket’s Laws. Lord’s, its third ground, is still its home.",
+   "es": "El críquet creció en el sureste de Inglaterra. En 1787 Thomas Lord abrió un campo en Marylebone para el club que se convirtió en el MCC, el guardián de las Leyes del críquet. Lord’s, su tercer campo, sigue siendo su casa.",
+   "where": [
+    "src/learn/tours.ts:831"
+   ]
+  },
+  {
    "en": "Criteria",
    "es": "Criterios",
    "where": [
@@ -9735,7 +9791,7 @@
    "en": "December · New Zealand’s Christmas tree",
    "es": "Diciembre · el árbol de Navidad de Nueva Zelanda",
    "where": [
-    "src/learn/tours.ts:935"
+    "src/learn/tours.ts:951"
    ]
   },
   {
@@ -9777,7 +9833,7 @@
    "en": "Deep in the mossy forests of Yakushima, Japan’s greatest cedar has a trunk 16 m around. Estimates of its age run from about 2,000 to over 7,000 years.",
    "es": "En lo profundo de los bosques musgosos de Yakushima, el mayor cedro de Japón tiene un tronco de 16 m de contorno. Los cálculos de su edad van de unos 2000 a más de 7000 años.",
    "where": [
-    "src/learn/tours.ts:918"
+    "src/learn/tours.ts:934"
    ]
   },
   {
@@ -10998,6 +11054,13 @@
    ]
   },
   {
+   "en": "Edinburgh, 1457",
+   "es": "Edimburgo, 1457",
+   "where": [
+    "src/learn/tours.ts:828"
+   ]
+  },
+  {
    "en": "Edit note",
    "es": "Editar nota",
    "where": [
@@ -11057,7 +11120,7 @@
    "en": "Eight planets, their moons, dwarf planets and comets all circle the Sun, the inner ones fast and the outer ones slowly. Tap any of them for its facts.",
    "es": "Ocho planetas, sus lunas, planetas enanos y cometas giran alrededor del Sol, los de dentro deprisa y los de fuera despacio. Toca cualquiera para ver sus datos.",
    "where": [
-    "src/learn/tours.ts:829"
+    "src/learn/tours.ts:845"
    ]
   },
   {
@@ -11094,7 +11157,7 @@
    "en": "Elephant · Chobe",
    "es": "Elefante · Chobe",
    "where": [
-    "src/learn/tours.ts:887"
+    "src/learn/tours.ts:903"
    ]
   },
   {
@@ -11178,14 +11241,14 @@
    "en": "Emperor penguin",
    "es": "Pingüino emperador",
    "where": [
-    "src/learn/tours.ts:905"
+    "src/learn/tours.ts:921"
    ]
   },
   {
    "en": "Emperor penguins breed on the sea ice in the dark Antarctic winter. While the females feed at sea, each male keeps the egg warm on his feet for about two months.",
    "es": "Los pingüinos emperador crían sobre el hielo marino en el oscuro invierno antártico. Mientras las hembras se alimentan en el mar, cada macho mantiene el huevo caliente sobre sus patas durante unos dos meses.",
    "where": [
-    "src/learn/tours.ts:905"
+    "src/learn/tours.ts:921"
    ]
   },
   {
@@ -11220,7 +11283,7 @@
    "en": "Enceladus",
    "es": "Encélado",
    "where": [
-    "src/learn/tours.ts:842",
+    "src/learn/tours.ts:858",
     "src/space/worlds.ts:149"
    ]
   },
@@ -11258,6 +11321,13 @@
    "where": [
     "src/guide/guide.ts:677",
     "src/guide/guide.ts:678"
+   ]
+  },
+  {
+   "en": "English children’s games of base-ball and rounders crossed the Atlantic. At the Elysian Fields the Knickerbockers played by their new written rules, the root of modern baseball.",
+   "es": "Los juegos infantiles ingleses de base-ball y rounders cruzaron el Atlántico. En los Elysian Fields, los Knickerbocker jugaban con sus nuevas reglas escritas, la raíz del béisbol moderno.",
+   "where": [
+    "src/learn/tours.ts:833"
    ]
   },
   {
@@ -11511,7 +11581,7 @@
    "en": "Europa",
    "es": "Europa",
    "where": [
-    "src/learn/tours.ts:838",
+    "src/learn/tours.ts:854",
     "src/sky/tonight.ts:63",
     "src/space/worlds.ts:125"
    ]
@@ -11609,7 +11679,7 @@
    "en": "Every autumn polar bears gather near Churchill, in Canada, waiting for Hudson Bay to freeze so they can hunt seals on the ice.",
    "es": "Cada otoño los osos polares se reúnen cerca de Churchill, en Canadá, esperando a que la bahía de Hudson se congele para cazar focas sobre el hielo.",
    "where": [
-    "src/learn/tours.ts:902"
+    "src/learn/tours.ts:918"
    ]
   },
   {
@@ -11742,7 +11812,7 @@
    "en": "Every crewed landing was on the side of the Moon that faces us, so the astronauts could talk to Earth. Tap a marker for its mission.",
    "es": "Todos los alunizajes tripulados fueron en la cara de la Luna que mira hacia nosotros, para poder hablar con la Tierra. Toca un marcador para ver su misión.",
    "where": [
-    "src/learn/tours.ts:849"
+    "src/learn/tours.ts:865"
    ]
   },
   {
@@ -12216,7 +12286,7 @@
    "en": "February · almonds in California",
    "es": "Febrero · almendros en California",
    "where": [
-    "src/learn/tours.ts:925"
+    "src/learn/tours.ts:941"
    ]
   },
   {
@@ -13064,7 +13134,7 @@
    "en": "Footprints on the Moon",
    "es": "Huellas en la Luna",
    "where": [
-    "src/learn/tours.ts:848"
+    "src/learn/tours.ts:864"
    ]
   },
   {
@@ -14029,14 +14099,14 @@
    "en": "Ganymede and Callisto",
    "es": "Ganimedes y Calisto",
    "where": [
-    "src/learn/tours.ts:839"
+    "src/learn/tours.ts:855"
    ]
   },
   {
    "en": "Ganymede is the largest moon in the solar system, bigger than Mercury, and the only one with its own magnetic field.",
    "es": "Ganimedes es la luna más grande del sistema solar, mayor que Mercurio, y la única con un campo magnético propio.",
    "where": [
-    "src/learn/tours.ts:839"
+    "src/learn/tours.ts:855"
    ]
   },
   {
@@ -14093,7 +14163,7 @@
    "en": "General Sherman · the biggest",
    "es": "General Sherman · el más grande",
    "where": [
-    "src/learn/tours.ts:912"
+    "src/learn/tours.ts:928"
    ]
   },
   {
@@ -14184,7 +14254,7 @@
    "en": "Giants and ancients: the great trees",
    "es": "Gigantes y ancianos: los grandes árboles",
    "where": [
-    "src/learn/tours.ts:909"
+    "src/learn/tours.ts:925"
    ]
   },
   {
@@ -14296,7 +14366,7 @@
    "en": "Gnarled pōhutukawa trees clinging to cliffs and beaches burst into crimson flowers in December, so New Zealanders call them their Christmas tree.",
    "es": "Los retorcidos pōhutukawa, aferrados a acantilados y playas, se cubren de flores carmesí en diciembre, por eso los neozelandeses los llaman su árbol de Navidad.",
    "where": [
-    "src/learn/tours.ts:935"
+    "src/learn/tours.ts:951"
    ]
   },
   {
@@ -14393,14 +14463,14 @@
    "en": "Gold from colliding neutron stars",
    "es": "Oro de estrellas de neutrones que chocan",
    "where": [
-    "src/learn/tours.ts:868"
+    "src/learn/tours.ts:884"
    ]
   },
   {
    "en": "Gold on Earth",
    "es": "El oro en la Tierra",
    "where": [
-    "src/learn/tours.ts:869"
+    "src/learn/tours.ts:885"
    ]
   },
   {
@@ -14648,7 +14718,7 @@
    "en": "Green anaconda",
    "es": "Anaconda verde",
    "where": [
-    "src/learn/tours.ts:897"
+    "src/learn/tours.ts:913"
    ]
   },
   {
@@ -14783,7 +14853,7 @@
    "en": "Grown from a cutting of the tree under which the Buddha was enlightened, this sacred fig in Anuradhapura, Sri Lanka, is the oldest planted tree with a known planting date.",
    "es": "Nacida de un esqueje del árbol bajo el cual el Buda alcanzó la iluminación, esta higuera sagrada de Anuradhapura, en Sri Lanka, es el árbol plantado más antiguo con fecha de plantación conocida.",
    "where": [
-    "src/learn/tours.ts:920"
+    "src/learn/tours.ts:936"
    ]
   },
   {
@@ -15023,6 +15093,13 @@
    "es": "Difícil: las siluetas están giradas",
    "where": [
     "src/play/menu.ts:176"
+   ]
+  },
+  {
+   "en": "Harrow, about 1830",
+   "es": "Harrow, hacia 1830",
+   "where": [
+    "src/learn/tours.ts:832"
    ]
   },
   {
@@ -15511,6 +15588,13 @@
    ]
   },
   {
+   "en": "Hoboken, 1846",
+   "es": "Hoboken, 1846",
+   "where": [
+    "src/learn/tours.ts:833"
+   ]
+  },
+  {
    "en": "Hokusai was born in 1760 in Edo, probably on the east bank of the Sumida River, and took the name Katsushika from his home district. A museum of his work opened there in 2016.",
    "es": "Hokusai nació en 1760 en Edo, probablemente en la orilla este del río Sumida, y tomó el nombre de Katsushika de su barrio natal. Allí abrió en 2016 un museo dedicado a su obra.",
    "where": [
@@ -15957,7 +16041,7 @@
    "en": "Hunters once named the five animals hardest and most dangerous to hunt on foot: the lion, the leopard, the elephant, the African buffalo and the rhinoceros. Today visitors come to see them with cameras.",
    "es": "Los cazadores llamaron así a los cinco animales más difíciles y peligrosos de cazar a pie: el león, el leopardo, el elefante, el búfalo africano y el rinoceronte. Hoy los visitantes vienen a verlos con sus cámaras.",
    "where": [
-    "src/learn/tours.ts:885"
+    "src/learn/tours.ts:901"
    ]
   },
   {
@@ -15966,6 +16050,13 @@
    "where": [
     "src/layers/packs/heritage.ts:601",
     "src/layers/packs/sports.ts:39"
+   ]
+  },
+  {
+   "en": "Hurlingham, 1874",
+   "es": "Hurlingham, 1874",
+   "where": [
+    "src/learn/tours.ts:836"
    ]
   },
   {
@@ -16028,7 +16119,7 @@
    "en": "Hyperion · the tallest",
    "es": "Hyperion · el más alto",
    "where": [
-    "src/learn/tours.ts:911"
+    "src/learn/tours.ts:927"
    ]
   },
   {
@@ -16312,7 +16403,7 @@
    "en": "In 1572 Tycho Brahe watched a new star in Cassiopeia. It was a white dwarf blowing itself apart. Explosions like it made most of the iron in the Earth, and in your blood.",
    "es": "En 1572 Tycho Brahe vio una estrella nueva en Casiopea. Era una enana blanca que estallaba. Explosiones como esa formaron la mayor parte del hierro de la Tierra, y de tu sangre.",
    "where": [
-    "src/learn/tours.ts:867"
+    "src/learn/tours.ts:883"
    ]
   },
   {
@@ -16487,7 +16578,7 @@
    "en": "In California’s White Mountains, a Great Basin bristlecone pine called Methuselah is about 4,850 years old: it was a seedling when the pyramids of Giza were young. Its exact place is secret.",
    "es": "En las Montañas Blancas de California, un pino longevo llamado Matusalén tiene unos 4850 años: era un retoño cuando las pirámides de Guiza eran jóvenes. Su lugar exacto es secreto.",
    "where": [
-    "src/learn/tours.ts:914"
+    "src/learn/tours.ts:930"
    ]
   },
   {
@@ -16529,14 +16620,14 @@
    "en": "In January 2019 China’s Chang’e 4 made the first landing on the far side, in Von Kármán crater, and its rover Yutu-2 set off across it.",
    "es": "En enero de 2019 la china Chang’e 4 logró el primer alunizaje en la cara oculta, en el cráter Von Kármán, y su vehículo Yutu-2 salió a recorrerlo.",
    "where": [
-    "src/learn/tours.ts:856"
+    "src/learn/tours.ts:872"
    ]
   },
   {
    "en": "In July 1054 Chinese astronomers recorded a “guest star” bright enough to see by day for weeks. Its debris is the Crab Nebula, still spreading out from the spinning neutron star left behind.",
    "es": "En julio de 1054, astrónomos chinos registraron una «estrella invitada» tan brillante que se vio de día durante semanas. Sus restos son la Nebulosa del Cangrejo, que sigue expandiéndose alrededor de la estrella de neutrones que quedó.",
    "where": [
-    "src/learn/tours.ts:866"
+    "src/learn/tours.ts:882"
    ]
   },
   {
@@ -16564,7 +16655,7 @@
    "en": "In Santa María del Tule, in Oaxaca, a Montezuma cypress has the stoutest trunk of any tree: about 42 m around. It is thought to be well over a thousand years old.",
    "es": "En Santa María del Tule, en Oaxaca, un ahuehuete tiene el tronco más grueso de todos los árboles: unos 42 m de contorno. Se cree que tiene bastante más de mil años.",
    "where": [
-    "src/learn/tours.ts:913"
+    "src/learn/tours.ts:929"
    ]
   },
   {
@@ -16585,7 +16676,7 @@
    "en": "In Utah, some 47,000 quaking aspen trunks are all one living thing, joined by one root system over 43 hectares. It may be the heaviest organism on Earth, about 6,000 tonnes.",
    "es": "En Utah, unos 47 000 troncos de álamo temblón son un solo ser vivo, unidos por un mismo sistema de raíces en 43 hectáreas. Puede ser el organismo más pesado de la Tierra: unas 6000 toneladas.",
    "where": [
-    "src/learn/tours.ts:916"
+    "src/learn/tours.ts:932"
    ]
   },
   {
@@ -16749,7 +16840,7 @@
    "en": "In the Indian Himalaya, a high valley is carpeted with wildflowers during the monsoon: at its peak more than 500 species can be in bloom.",
    "es": "En el Himalaya indio, un alto valle se cubre de flores silvestres durante el monzón: en su mejor momento pueden florecer más de 500 especies.",
    "where": [
-    "src/learn/tours.ts:931"
+    "src/learn/tours.ts:947"
    ]
   },
   {
@@ -16763,7 +16854,7 @@
    "en": "In the Orion Nebula, about 1,300 light-years away, clouds of hydrogen collapse into new stars. In their cores hydrogen fuses into helium: the first step toward heavier atoms.",
    "es": "En la Nebulosa de Orión, a unos 1300 años luz, nubes de hidrógeno se contraen y forman estrellas nuevas. En su centro el hidrógeno se fusiona en helio: el primer paso hacia átomos más pesados.",
    "where": [
-    "src/learn/tours.ts:861"
+    "src/learn/tours.ts:877"
    ]
   },
   {
@@ -16833,7 +16924,7 @@
    "en": "In the early 1900s fewer than a hundred southern white rhinos survived, around today’s Hluhluwe–iMfolozi Park. Protected there and moved to other parks, they grew to about 16,000, though poaching is again a threat.",
    "es": "A principios del siglo XX quedaban menos de cien rinocerontes blancos del sur, en torno al actual parque Hluhluwe–iMfolozi. Protegidos allí y llevados a otros parques, llegaron a unos 16 000, aunque la caza furtiva vuelve a amenazarlos.",
    "where": [
-    "src/learn/tours.ts:890"
+    "src/learn/tours.ts:906"
    ]
   },
   {
@@ -16876,14 +16967,14 @@
    "en": "In the first minutes after the Big Bang, about 13.8 billion years ago, the universe made hydrogen, helium and a trace of lithium. Every other element came later, from stars.",
    "es": "En los primeros minutos después del Big Bang, hace unos 13 800 millones de años, el universo formó hidrógeno, helio y una pizca de litio. Todos los demás elementos llegaron después, de las estrellas.",
    "where": [
-    "src/learn/tours.ts:860"
+    "src/learn/tours.ts:876"
    ]
   },
   {
    "en": "In the flood season the boto, the pink river dolphin, swims among the trees of the flooded forest, as here in Brazil’s Mamirauá reserve.",
    "es": "En la temporada de crecidas, el bufeo o delfín rosado nada entre los árboles del bosque inundado, como aquí, en la reserva de Mamirauá, en Brasil.",
    "where": [
-    "src/learn/tours.ts:895"
+    "src/learn/tours.ts:911"
    ]
   },
   {
@@ -16912,6 +17003,13 @@
    "es": "En los últimos días del Cretácico, el Tyrannosaurus rex cazaba Triceratops en lo que hoy son Montana y las Dakotas.",
    "where": [
     "src/learn/tours.ts:442"
+   ]
+  },
+  {
+   "en": "In the monasteries and towns of northern France, players hit a ball with the palm of the hand: the jeu de paume. Rackets came later, and the game became real tennis, the ancestor of lawn tennis.",
+   "es": "En los monasterios y las ciudades del norte de Francia se golpeaba la pelota con la palma de la mano: el jeu de paume. Las raquetas llegaron después, y el juego se convirtió en el tenis real, el antepasado del tenis sobre césped.",
+   "where": [
+    "src/learn/tours.ts:827"
    ]
   },
   {
@@ -17002,7 +17100,7 @@
    "en": "In the valley of Taurus–Littrow, Gene Cernan and the geologist Harrison Schmitt were, in December 1972, the last people to walk on the Moon.",
    "es": "En el valle de Taurus-Littrow, Gene Cernan y el geólogo Harrison Schmitt fueron, en diciembre de 1972, las últimas personas en caminar por la Luna.",
    "where": [
-    "src/learn/tours.ts:855"
+    "src/learn/tours.ts:871"
    ]
   },
   {
@@ -17044,7 +17142,7 @@
    "en": "In years of unusual rain, the Atacama, the driest desert on Earth, bursts into fuchsia, purple and yellow flowers.",
    "es": "En años de lluvias poco comunes, el Atacama, el desierto más seco de la Tierra, se cubre de flores fucsias, moradas y amarillas.",
    "where": [
-    "src/learn/tours.ts:933"
+    "src/learn/tours.ts:949"
    ]
   },
   {
@@ -17207,7 +17305,7 @@
    "en": "India’s Chandrayaan-3 landed in August 2023 farther south than any mission before it, near where ice may hide in craters always in shadow.",
    "es": "La india Chandrayaan-3 alunizó en agosto de 2023 más al sur que ninguna misión anterior, cerca de donde puede haber hielo en cráteres siempre a la sombra.",
    "where": [
-    "src/learn/tours.ts:857"
+    "src/learn/tours.ts:873"
    ]
   },
   {
@@ -17470,7 +17568,7 @@
    "en": "Io",
    "es": "Ío",
    "where": [
-    "src/learn/tours.ts:837",
+    "src/learn/tours.ts:853",
     "src/sky/tonight.ts:63",
     "src/space/worlds.ts:120"
    ]
@@ -17496,7 +17594,7 @@
    "en": "Iron from white dwarfs",
    "es": "Hierro de enanas blancas",
    "where": [
-    "src/learn/tours.ts:867"
+    "src/learn/tours.ts:883"
    ]
   },
   {
@@ -17525,6 +17623,13 @@
    "es": "Ise",
    "where": [
     "src/learn/tours.ts:578"
+   ]
+  },
+  {
+   "en": "Isfahan, Naqsh-e Jahan",
+   "es": "Isfahán, Naqsh-e Yahán",
+   "where": [
+    "src/learn/tours.ts:830"
    ]
   },
   {
@@ -18009,7 +18114,7 @@
    "en": "Jacarandas, brought from South America over a century ago, turn the city’s avenues violet in the dry season, usually at their best in March.",
    "es": "Los jacarandás, traídos de Sudamérica hace más de un siglo, tiñen de violeta las avenidas de la ciudad en la temporada seca; suelen estar en su mejor momento en marzo.",
    "where": [
-    "src/learn/tours.ts:926"
+    "src/learn/tours.ts:942"
    ]
   },
   {
@@ -18030,7 +18135,7 @@
    "en": "Jaguar",
    "es": "Jaguar",
    "where": [
-    "src/learn/tours.ts:894"
+    "src/learn/tours.ts:910"
    ]
   },
   {
@@ -18051,7 +18156,7 @@
    "en": "January · guayacanes of Ecuador",
    "es": "Enero · los guayacanes de Ecuador",
    "where": [
-    "src/learn/tours.ts:924"
+    "src/learn/tours.ts:940"
    ]
   },
   {
@@ -18179,7 +18284,7 @@
    "en": "July · lavender in Provence",
    "es": "Julio · lavanda en Provenza",
    "where": [
-    "src/learn/tours.ts:930"
+    "src/learn/tours.ts:946"
    ]
   },
   {
@@ -18200,7 +18305,7 @@
    "en": "June · alpine meadows of the Dolomites",
    "es": "Junio · las praderas alpinas de las Dolomitas",
    "where": [
-    "src/learn/tours.ts:929"
+    "src/learn/tours.ts:945"
    ]
   },
   {
@@ -18208,7 +18313,7 @@
    "es": "Júpiter",
    "where": [
     "src/deeptime/deeptime.ts:504",
-    "src/learn/tours.ts:836",
+    "src/learn/tours.ts:852",
     "src/sky/scope-extras.ts:25",
     "src/sky/sky.ts:33",
     "src/sky/tonight.ts:58"
@@ -18247,7 +18352,7 @@
    "en": "Jōmon Sugi · Yakushima",
    "es": "Jōmon Sugi · Yakushima",
    "where": [
-    "src/learn/tours.ts:918"
+    "src/learn/tours.ts:934"
    ]
   },
   {
@@ -19256,14 +19361,14 @@
    "en": "Leopard · Sabi Sand",
    "es": "Leopardo · Sabi Sand",
    "where": [
-    "src/learn/tours.ts:889"
+    "src/learn/tours.ts:905"
    ]
   },
   {
    "en": "Leopards are secretive and hunt mostly at night, often hauling their prey up into a tree. They live across most of Africa and much of southern Asia, one of the widest ranges of any wild cat.",
    "es": "Los leopardos son sigilosos y cazan sobre todo de noche; a menudo suben su presa a un árbol. Viven en casi toda África y gran parte del sur de Asia, una de las áreas más amplias de cualquier felino salvaje.",
    "where": [
-    "src/learn/tours.ts:889"
+    "src/learn/tours.ts:905"
    ]
   },
   {
@@ -19384,7 +19489,7 @@
    "en": "Life on the ice",
    "es": "La vida en el hielo",
    "where": [
-    "src/learn/tours.ts:900"
+    "src/learn/tours.ts:916"
    ]
   },
   {
@@ -19566,14 +19671,14 @@
    "en": "Lion · the Serengeti",
    "es": "León · el Serengueti",
    "where": [
-    "src/learn/tours.ts:886"
+    "src/learn/tours.ts:902"
    ]
   },
   {
    "en": "Lions are the only cats that live in groups, called prides. The Serengeti, in Tanzania, has one of the largest lion populations in Africa, about 3,000.",
    "es": "Los leones son los únicos felinos que viven en grupo, en manadas. El Serengueti, en Tanzania, tiene una de las mayores poblaciones de leones de África, unos 3000.",
    "where": [
-    "src/learn/tours.ts:886"
+    "src/learn/tours.ts:902"
    ]
   },
   {
@@ -20001,6 +20106,13 @@
    ]
   },
   {
+   "en": "Long before Europeans came, Native nations from the Great Lakes to the Gulf of Mexico played ball with sticks. For the Haudenosaunee the game was a gift of the Creator, and it became lacrosse.",
+   "es": "Mucho antes de que llegaran los europeos, las naciones indígenas, de los Grandes Lagos al golfo de México, jugaban a la pelota con palos. Para los haudenosaunee, el juego era un regalo del Creador, y se convirtió en el lacrosse.",
+   "where": [
+    "src/learn/tours.ts:829"
+   ]
+  },
+  {
    "en": "Long before writing, villagers in the Near East shaped small clay tokens, perhaps to keep count of grain and animals. Whether they led to writing is still debated.",
    "es": "Mucho antes de la escritura, los aldeanos del Cercano Oriente modelaban pequeñas fichas de arcilla, quizá para contar grano y animales. Si dieron origen a la escritura aún se discute.",
    "where": [
@@ -20092,6 +20204,20 @@
    ]
   },
   {
+   "en": "Lord’s, London",
+   "es": "Lord’s, Londres",
+   "where": [
+    "src/learn/tours.ts:831"
+   ]
+  },
+  {
+   "en": "Los Angeles 2028",
+   "es": "Los Ángeles 2028",
+   "where": [
+    "src/learn/tours.ts:840"
+   ]
+  },
+  {
    "en": "Lost and rebuilt",
    "es": "Perdido y reconstruido",
    "where": [
@@ -20151,7 +20277,7 @@
    "en": "Low in the south glow two small galaxies that orbit our own, about 160,000 and 200,000 light-years away. They are named after Magellan’s voyage, but the peoples of the south knew them long before.",
    "es": "Bajas en el sur brillan dos pequeñas galaxias que giran alrededor de la nuestra, a unos 160 000 y 200 000 años luz. Llevan el nombre del viaje de Magallanes, pero los pueblos del sur las conocían desde mucho antes.",
    "where": [
-    "src/learn/tours.ts:880"
+    "src/learn/tours.ts:896"
    ]
   },
   {
@@ -20249,14 +20375,14 @@
    "en": "Luna 9, 1966",
    "es": "Luna 9, 1966",
    "where": [
-    "src/learn/tours.ts:850"
+    "src/learn/tours.ts:866"
    ]
   },
   {
    "en": "Lunokhod 1, 1970",
    "es": "Lunojod 1, 1970",
    "where": [
-    "src/learn/tours.ts:853"
+    "src/learn/tours.ts:869"
    ]
   },
   {
@@ -20384,7 +20510,7 @@
    "en": "Made of star stuff",
    "es": "Hechos de estrellas",
    "where": [
-    "src/learn/tours.ts:870"
+    "src/learn/tours.ts:886"
    ]
   },
   {
@@ -20816,7 +20942,7 @@
    "en": "March · jacarandas of Mexico City",
    "es": "Marzo · los jacarandás de la Ciudad de México",
    "where": [
-    "src/learn/tours.ts:926"
+    "src/learn/tours.ts:942"
    ]
   },
   {
@@ -20862,14 +20988,14 @@
    "en": "Mars: Olympus Mons",
    "es": "Marte: el monte Olimpo",
    "where": [
-    "src/learn/tours.ts:833"
+    "src/learn/tours.ts:849"
    ]
   },
   {
    "en": "Mars: Valles Marineris",
    "es": "Marte: Valles Marineris",
    "where": [
-    "src/learn/tours.ts:834"
+    "src/learn/tours.ts:850"
    ]
   },
   {
@@ -21072,7 +21198,7 @@
    "en": "May · the saguaro’s crown",
    "es": "Mayo · la corona del saguaro",
    "where": [
-    "src/learn/tours.ts:928"
+    "src/learn/tours.ts:944"
    ]
   },
   {
@@ -21260,6 +21386,13 @@
    ]
   },
   {
+   "en": "Melbourne, 1877",
+   "es": "Melbourne, 1877",
+   "where": [
+    "src/learn/tours.ts:838"
+   ]
+  },
+  {
    "en": "Member of",
    "es": "Miembro de",
    "where": [
@@ -21339,7 +21472,7 @@
    "es": "Mercurio",
    "where": [
     "src/geology/data.ts:227",
-    "src/learn/tours.ts:830",
+    "src/learn/tours.ts:846",
     "src/sky/scope-extras.ts:24",
     "src/sky/sky.ts:30",
     "src/sky/tonight.ts:55"
@@ -21456,7 +21589,7 @@
    "en": "Methuselah · the oldest",
    "es": "Matusalén · el más viejo",
    "where": [
-    "src/learn/tours.ts:914"
+    "src/learn/tours.ts:930"
    ]
   },
   {
@@ -21854,6 +21987,13 @@
    ]
   },
   {
+   "en": "Montreal, 1875",
+   "es": "Montreal, 1875",
+   "where": [
+    "src/learn/tours.ts:837"
+   ]
+  },
+  {
    "en": "Moon",
    "es": "Luna",
    "where": [
@@ -22019,7 +22159,7 @@
    "en": "Most of the oxygen we breathe, and much of the silicon in rocks, was made inside massive stars and thrown out when they exploded.",
    "es": "La mayor parte del oxígeno que respiramos, y buena parte del silicio de las rocas, se formó dentro de estrellas masivas y salió despedido cuando estallaron.",
    "where": [
-    "src/learn/tours.ts:865"
+    "src/learn/tours.ts:881"
    ]
   },
   {
@@ -22640,7 +22780,7 @@
    "en": "Narwhal · Baffin Bay",
    "es": "Narval · bahía de Baffin",
    "where": [
-    "src/learn/tours.ts:904"
+    "src/learn/tours.ts:920"
    ]
   },
   {
@@ -22728,7 +22868,7 @@
    "en": "Native to northern Argentina, the jacaranda is the city’s signature tree, and in the southern spring it paints squares and avenues violet.",
    "es": "Nativo del norte de Argentina, el jacarandá es el árbol distintivo de la ciudad, y en la primavera austral tiñe de violeta plazas y avenidas.",
    "where": [
-    "src/learn/tours.ts:934"
+    "src/learn/tours.ts:950"
    ]
   },
   {
@@ -22884,7 +23024,7 @@
    "en": "Near Morondava, in Madagascar, Grandidier’s baobabs up to 30 m tall line a dirt road. Some are about 800 years old; the forest they grew in is long gone.",
    "es": "Cerca de Morondava, en Madagascar, baobabs de Grandidier de hasta 30 m bordean un camino de tierra. Algunos tienen unos 800 años; el bosque en que crecieron desapareció hace mucho.",
    "where": [
-    "src/learn/tours.ts:917"
+    "src/learn/tours.ts:933"
    ]
   },
   {
@@ -22920,7 +23060,7 @@
    "en": "Near the south pole",
    "es": "Cerca del polo sur",
    "where": [
-    "src/learn/tours.ts:857"
+    "src/learn/tours.ts:873"
    ]
   },
   {
@@ -23079,7 +23219,7 @@
    "en": "Neptune’s big moon orbits backwards, so it was probably captured. Voyager 2 saw dark plumes rising from its frozen surface.",
    "es": "La gran luna de Neptuno gira al revés, así que probablemente fue capturada. La Voyager 2 vio penachos oscuros que se elevaban de su superficie helada.",
    "where": [
-    "src/learn/tours.ts:844"
+    "src/learn/tours.ts:860"
    ]
   },
   {
@@ -23177,7 +23317,7 @@
    "en": "New Zealand’s largest kauri, in the Waipoua Forest, is 51 m tall with a trunk almost 14 m around. Its Māori name means lord of the forest; it may be 2,000 years old.",
    "es": "El mayor kauri de Nueva Zelanda, en el bosque de Waipoua, mide 51 m y su tronco tiene casi 14 m de contorno. Su nombre maorí significa señor del bosque; podría tener 2000 años.",
    "where": [
-    "src/learn/tours.ts:919"
+    "src/learn/tours.ts:935"
    ]
   },
   {
@@ -24411,7 +24551,7 @@
    "en": "November · jacarandas of Buenos Aires",
    "es": "Noviembre · los jacarandás de Buenos Aires",
    "where": [
-    "src/learn/tours.ts:934"
+    "src/learn/tours.ts:950"
    ]
   },
   {
@@ -24570,7 +24710,7 @@
    "en": "October · the flowering desert",
    "es": "Octubre · el desierto florido",
    "where": [
-    "src/learn/tours.ts:933"
+    "src/learn/tours.ts:949"
    ]
   },
   {
@@ -24641,7 +24781,7 @@
    "en": "Old Tjikko · older roots",
    "es": "Old Tjikko · raíces más viejas",
    "where": [
-    "src/learn/tours.ts:915"
+    "src/learn/tours.ts:931"
    ]
   },
   {
@@ -24712,7 +24852,7 @@
    "en": "Omega Centauri",
    "es": "Omega Centauri",
    "where": [
-    "src/learn/tours.ts:877"
+    "src/learn/tours.ts:893"
    ]
   },
   {
@@ -24775,7 +24915,7 @@
    "en": "On 17 August 2017, detectors caught gravitational waves from two neutron stars colliding about 130 million light-years away, and telescopes saw the glow of freshly made heavy elements. Collisions like this made most of the gold and platinum.",
    "es": "El 17 de agosto de 2017, los detectores captaron ondas gravitacionales de dos estrellas de neutrones que chocaron a unos 130 millones de años luz, y los telescopios vieron el brillo de elementos pesados recién formados. Choques como ese formaron la mayor parte del oro y el platino.",
    "where": [
-    "src/learn/tours.ts:868"
+    "src/learn/tours.ts:884"
    ]
   },
   {
@@ -24789,7 +24929,7 @@
    "en": "On 20 July 1969 Neil Armstrong and Buzz Aldrin landed in the Sea of Tranquility, while Michael Collins circled overhead.",
    "es": "El 20 de julio de 1969 Neil Armstrong y Buzz Aldrin alunizaron en el Mar de la Tranquilidad, mientras Michael Collins daba vueltas en órbita.",
    "where": [
-    "src/learn/tours.ts:851"
+    "src/learn/tours.ts:867"
    ]
   },
   {
@@ -24873,7 +25013,7 @@
    "en": "On Fulufjället mountain in Sweden, a small Norway spruce grows from roots dated to about 9,500 years ago. Its trunk is young: the tree keeps regrowing from the same roots.",
    "es": "En el monte Fulufjället, en Suecia, una pequeña pícea crece de raíces datadas en unos 9500 años. Su tronco es joven: el árbol vuelve a brotar una y otra vez de las mismas raíces.",
    "where": [
-    "src/learn/tours.ts:915"
+    "src/learn/tours.ts:931"
    ]
   },
   {
@@ -24964,7 +25104,7 @@
    "en": "On the Valensole Plateau, rows of lavender stretch to the horizon beside golden wheat, in full colour from late June to mid-July, before the harvest.",
    "es": "En la meseta de Valensole, hileras de lavanda se extienden hasta el horizonte junto al trigo dorado, en pleno color de fines de junio a mediados de julio, antes de la cosecha.",
    "where": [
-    "src/learn/tours.ts:930"
+    "src/learn/tours.ts:946"
    ]
   },
   {
@@ -25653,7 +25793,7 @@
    "en": "Our Moon always shows us the same face. Its dark \"seas\" are old lava plains; twelve people walked on it between 1969 and 1972.",
    "es": "Nuestra Luna siempre nos muestra la misma cara. Sus «mares» oscuros son antiguas llanuras de lava; doce personas caminaron sobre ella entre 1969 y 1972.",
    "where": [
-    "src/learn/tours.ts:832"
+    "src/learn/tours.ts:848"
    ]
   },
   {
@@ -25780,7 +25920,7 @@
    "en": "Out to Eris",
    "es": "Hasta Eris",
    "where": [
-    "src/learn/tours.ts:846",
+    "src/learn/tours.ts:862",
     "src/space/orrery.ts:35"
    ]
   },
@@ -25840,7 +25980,7 @@
    "en": "Over Paranal, in Chile’s Atacama Desert, one of the darkest skies on Earth, the Southern Cross shines in the south. Its long bar points toward the south celestial pole.",
    "es": "Sobre Paranal, en el desierto de Atacama, en Chile, uno de los cielos más oscuros de la Tierra, brilla al sur la Cruz del Sur. Su brazo largo apunta hacia el polo sur celeste.",
    "where": [
-    "src/learn/tours.ts:873"
+    "src/learn/tours.ts:889"
    ]
   },
   {
@@ -25890,7 +26030,7 @@
    "en": "Oxygen from exploding giants",
    "es": "Oxígeno de gigantes que estallan",
    "where": [
-    "src/learn/tours.ts:865"
+    "src/learn/tours.ts:881"
    ]
   },
   {
@@ -26103,7 +26243,7 @@
    "en": "Pando · one tree, a whole forest",
    "es": "Pando · un árbol, todo un bosque",
    "where": [
-    "src/learn/tours.ts:916"
+    "src/learn/tours.ts:932"
    ]
   },
   {
@@ -26209,6 +26349,13 @@
    "es": "París, 1889",
    "where": [
     "src/learn/tours.ts:377"
+   ]
+  },
+  {
+   "en": "Paris, the game of the palm",
+   "es": "París, el juego de la palma",
+   "where": [
+    "src/learn/tours.ts:827"
    ]
   },
   {
@@ -26943,7 +27090,7 @@
    "en": "Pink river dolphin · Mamirauá",
    "es": "Delfín rosado · Mamirauá",
    "where": [
-    "src/learn/tours.ts:895"
+    "src/learn/tours.ts:911"
    ]
   },
   {
@@ -27380,7 +27527,7 @@
    "en": "Pluto",
    "es": "Plutón",
    "where": [
-    "src/learn/tours.ts:845",
+    "src/learn/tours.ts:861",
     "src/space/orrery.ts:25",
     "src/space/worlds.ts:169"
    ]
@@ -27417,7 +27564,7 @@
    "en": "Polar bear · Churchill",
    "es": "Oso polar · Churchill",
    "where": [
-    "src/learn/tours.ts:902"
+    "src/learn/tours.ts:918"
    ]
   },
   {
@@ -27461,6 +27608,13 @@
    "where": [
     "src/layers/packs/heritage.ts:611",
     "src/layers/packs/sports.ts:49"
+   ]
+  },
+  {
+   "en": "Polo was born among the horsemen of ancient Iran. Shah Abbas I laid out Isfahan’s great square with stone goalposts for the game, and they still stand.",
+   "es": "El polo nació entre los jinetes del antiguo Irán. El sah Abás I trazó la gran plaza de Isfahán con postes de piedra para el juego, que siguen en pie.",
+   "where": [
+    "src/learn/tours.ts:830"
    ]
   },
   {
@@ -28562,7 +28716,7 @@
    "en": "Rhinoceros · Hluhluwe–iMfolozi",
    "es": "Rinoceronte · Hluhluwe–iMfolozi",
    "where": [
-    "src/learn/tours.ts:890"
+    "src/learn/tours.ts:906"
    ]
   },
   {
@@ -29427,7 +29581,7 @@
    "en": "Saturn",
    "es": "Saturno",
    "where": [
-    "src/learn/tours.ts:840",
+    "src/learn/tours.ts:856",
     "src/sky/scope-extras.ts:25",
     "src/sky/sky.ts:34",
     "src/sky/tonight.ts:59",
@@ -29438,7 +29592,7 @@
    "en": "Saturn is so light it would float in a big enough bathtub. Its rings are made of countless chunks of ice, from grains to houses.",
    "es": "Saturno es tan ligero que flotaría en una bañera lo bastante grande. Sus anillos son incontables trozos de hielo, de granos a casas.",
    "where": [
-    "src/learn/tours.ts:840"
+    "src/learn/tours.ts:856"
    ]
   },
   {
@@ -29594,7 +29748,7 @@
    "en": "Scarlet macaw · Tambopata",
    "es": "Guacamayo rojo · Tambopata",
    "where": [
-    "src/learn/tours.ts:896"
+    "src/learn/tours.ts:912"
    ]
   },
   {
@@ -29669,14 +29823,21 @@
    "en": "Scorpius",
    "es": "Escorpio",
    "where": [
-    "src/learn/tours.ts:878"
+    "src/learn/tours.ts:894"
    ]
   },
   {
    "en": "Scorpius climbs high over the Atacama on June nights. Antares, its red heart, is a supergiant so big that, in the Sun’s place, it would reach past the orbit of Mars.",
    "es": "Escorpio sube alto sobre Atacama en las noches de junio. Antares, su corazón rojo, es una supergigante tan grande que, en lugar del Sol, llegaría más allá de la órbita de Marte.",
    "where": [
-    "src/learn/tours.ts:878"
+    "src/learn/tours.ts:894"
+   ]
+  },
+  {
+   "en": "Scotland’s Parliament banned golf and football so that men would practise archery instead. The ban is the first written record of golf.",
+   "es": "El Parlamento de Escocia prohibió el golf y el fútbol para que los hombres practicaran el tiro con arco. La prohibición es el primer registro escrito del golf.",
+   "where": [
+    "src/learn/tours.ts:828"
    ]
   },
   {
@@ -30298,7 +30459,7 @@
    "en": "September · the Kaas Plateau",
    "es": "Septiembre · la meseta de Kaas",
    "where": [
-    "src/learn/tours.ts:932"
+    "src/learn/tours.ts:948"
    ]
   },
   {
@@ -31531,7 +31692,7 @@
    "en": "Somewhere on Earth, something is always in flower. Follow the blossoms through the year, month by month, from the dry forests of Ecuador to New Zealand’s Christmas tree.",
    "es": "En algún lugar de la Tierra siempre hay algo en flor. Sigue las floraciones a lo largo del año, mes a mes, de los bosques secos de Ecuador al árbol de Navidad de Nueva Zelanda.",
    "where": [
-    "src/learn/tours.ts:923"
+    "src/learn/tours.ts:939"
    ]
   },
   {
@@ -31961,7 +32122,7 @@
    "en": "Sri Maha Bodhi · planted 288 BC",
    "es": "Sri Maha Bodhi · plantado en 288 a. C.",
    "where": [
-    "src/learn/tours.ts:920"
+    "src/learn/tours.ts:936"
    ]
   },
   {
@@ -32082,7 +32243,7 @@
    "en": "Stars like the Sun end by puffing off their outer layers. They give the galaxy much of its carbon and nitrogen, and heavy atoms such as lead and barium, built slowly one neutron at a time.",
    "es": "Las estrellas como el Sol terminan expulsando sus capas exteriores. Dan a la galaxia buena parte de su carbono y su nitrógeno, y átomos pesados como el plomo y el bario, formados poco a poco, un neutrón a la vez.",
    "where": [
-    "src/learn/tours.ts:862"
+    "src/learn/tours.ts:878"
    ]
   },
   {
@@ -32253,6 +32414,13 @@
    "es": "Estereográfica",
    "where": [
     "src/app/i18n.ts:140"
+   ]
+  },
+  {
+   "en": "Stick-and-ball games are old, but modern hockey took shape in London clubs. Teddington’s cricketers played with a ball instead of a rubber cube and brought in the striking circle.",
+   "es": "Los juegos de palo y pelota son antiguos, pero el hockey moderno tomó forma en clubes de Londres. Los jugadores de críquet de Teddington usaron una pelota en lugar de un cubo de goma e introdujeron el círculo de tiro.",
+   "where": [
+    "src/learn/tours.ts:834"
    ]
   },
   {
@@ -33388,6 +33556,13 @@
    ]
   },
   {
+   "en": "Teddington, 1871",
+   "es": "Teddington, 1871",
+   "where": [
+    "src/learn/tours.ts:834"
+   ]
+  },
+  {
    "en": "Telescope",
    "es": "Telescopio",
    "where": [
@@ -33405,7 +33580,7 @@
    "en": "Telescopes in the desert",
    "es": "Telescopios en el desierto",
    "where": [
-    "src/learn/tours.ts:881"
+    "src/learn/tours.ts:897"
    ]
   },
   {
@@ -33611,7 +33786,7 @@
    "en": "That darkness and dry air are why ESO’s Very Large Telescope stands on Cerro Paranal, and why the Extremely Large Telescope, with a mirror 39 metres across, is being built on Cerro Armazones nearby.",
    "es": "Por esa oscuridad y ese aire seco el Very Large Telescope de ESO está en el cerro Paranal, y el Telescopio Extremadamente Grande, con un espejo de 39 metros, se construye cerca, en el cerro Armazones.",
    "where": [
-    "src/learn/tours.ts:881"
+    "src/learn/tours.ts:897"
    ]
   },
   {
@@ -33767,7 +33942,7 @@
    "en": "The Amazon",
    "es": "La Amazonía",
    "where": [
-    "src/learn/tours.ts:893"
+    "src/learn/tours.ts:909"
    ]
   },
   {
@@ -33781,7 +33956,7 @@
    "en": "The Amazon rainforest spreads over nine countries and is home to around one in ten of the world’s known species.",
    "es": "La selva amazónica se extiende por nueve países y alberga alrededor de una de cada diez especies conocidas del mundo.",
    "where": [
-    "src/learn/tours.ts:893"
+    "src/learn/tours.ts:909"
    ]
   },
   {
@@ -33855,7 +34030,7 @@
    "en": "The Arctic is an ocean surrounded by land; Antarctica is land surrounded by ocean. Different animals live on the ice at each end: there are no penguins in the north and no polar bears in the south.",
    "es": "El Ártico es un océano rodeado de tierra; la Antártida, una tierra rodeada de océano. En cada extremo viven animales distintos: no hay pingüinos en el norte ni osos polares en el sur.",
    "where": [
-    "src/learn/tours.ts:901"
+    "src/learn/tours.ts:917"
    ]
   },
   {
@@ -33890,7 +34065,7 @@
    "en": "The Avenue of the Baobabs",
    "es": "La Avenida de los Baobabs",
    "where": [
-    "src/learn/tours.ts:917"
+    "src/learn/tours.ts:933"
    ]
   },
   {
@@ -33961,14 +34136,14 @@
    "en": "The Big Five",
    "es": "Los Cinco Grandes",
    "where": [
-    "src/learn/tours.ts:885"
+    "src/learn/tours.ts:901"
    ]
   },
   {
    "en": "The Big Five safari",
    "es": "El safari de los Cinco Grandes",
    "where": [
-    "src/learn/tours.ts:884"
+    "src/learn/tours.ts:900"
    ]
   },
   {
@@ -34101,7 +34276,7 @@
    "en": "The Carina Nebula",
    "es": "La Nebulosa de Carina",
    "where": [
-    "src/learn/tours.ts:876"
+    "src/learn/tours.ts:892"
    ]
   },
   {
@@ -34122,7 +34297,7 @@
    "en": "The Coalsack",
    "es": "El Saco de Carbón",
    "where": [
-    "src/learn/tours.ts:875"
+    "src/learn/tours.ts:891"
    ]
   },
   {
@@ -34165,6 +34340,13 @@
    "es": "El Coricancha",
    "where": [
     "src/learn/tours.ts:317"
+   ]
+  },
+  {
+   "en": "The Creator’s game",
+   "es": "El juego del Creador",
+   "where": [
+    "src/learn/tours.ts:829"
    ]
   },
   {
@@ -34694,7 +34876,7 @@
    "en": "The Magellanic Clouds",
    "es": "Las Nubes de Magallanes",
    "where": [
-    "src/learn/tours.ts:880"
+    "src/learn/tours.ts:896"
    ]
   },
   {
@@ -34861,7 +35043,7 @@
    "where": [
     "src/deeptime/deeptime.ts:505",
     "src/deeptime/deeptime.ts:676",
-    "src/learn/tours.ts:832",
+    "src/learn/tours.ts:848",
     "src/sky/tonight.ts:276",
     "src/space/worlds.ts:85"
    ]
@@ -35105,7 +35287,7 @@
    "en": "The Ring Nebula, about 2,500 light-years away, is the shell of gas a Sun-like star blew away a few thousand years ago. The Sun will do the same in about 5 billion years.",
    "es": "La Nebulosa del Anillo, a unos 2500 años luz, es la cáscara de gas que una estrella como el Sol expulsó hace unos miles de años. El Sol hará lo mismo dentro de unos 5000 millones de años.",
    "where": [
-    "src/learn/tours.ts:863"
+    "src/learn/tours.ts:879"
    ]
   },
   {
@@ -35218,7 +35400,7 @@
    "en": "The Southern Cross",
    "es": "La Cruz del Sur",
    "where": [
-    "src/learn/tours.ts:873"
+    "src/learn/tours.ts:889"
    ]
   },
   {
@@ -35232,7 +35414,7 @@
    "en": "The Soviet Luna 9 made the first soft landing on the Moon on 3 February 1966, in the Ocean of Storms, and sent back the first pictures from its surface.",
    "es": "La soviética Luna 9 hizo el primer alunizaje suave el 3 de febrero de 1966, en el Océano de las Tormentas, y envió las primeras fotos desde la superficie.",
    "where": [
-    "src/learn/tours.ts:850"
+    "src/learn/tours.ts:866"
    ]
   },
   {
@@ -35285,7 +35467,7 @@
    "en": "The Sun and its family",
    "es": "El Sol y su familia",
    "where": [
-    "src/learn/tours.ts:829"
+    "src/learn/tours.ts:845"
    ]
   },
   {
@@ -35847,7 +36029,7 @@
    "en": "The carbon in your body, the oxygen you breathe and the iron in your blood were made by stars across the Milky Way, long before the Sun was born 4.6 billion years ago.",
    "es": "El carbono de tu cuerpo, el oxígeno que respiras y el hierro de tu sangre se formaron en estrellas de toda la Vía Láctea, mucho antes de que naciera el Sol, hace 4600 millones de años.",
    "where": [
-    "src/learn/tours.ts:870"
+    "src/learn/tours.ts:886"
    ]
   },
   {
@@ -36087,7 +36269,7 @@
    "en": "The dark patch beside the Cross is a cloud of dust about 600 light-years away that hides the stars behind it. The Inca saw figures in these dark clouds of the Milky Way; for them the Coalsack was Yutu, a tinamou bird.",
    "es": "La mancha oscura junto a la Cruz es una nube de polvo, a unos 600 años luz, que oculta las estrellas de detrás. Los incas veían figuras en estas nubes oscuras de la Vía Láctea; para ellos el Saco de Carbón era Yutu, una perdiz andina.",
    "where": [
-    "src/learn/tours.ts:875"
+    "src/learn/tours.ts:891"
    ]
   },
   {
@@ -36334,7 +36516,7 @@
    "en": "The far side: Chang’e 4",
    "es": "La cara oculta: Chang’e 4",
    "where": [
-    "src/learn/tours.ts:856"
+    "src/learn/tours.ts:872"
    ]
   },
   {
@@ -36411,7 +36593,7 @@
    "en": "The first Lunar Roving Vehicle carried David Scott and James Irwin along Hadley Rille, at the foot of the Apennine mountains.",
    "es": "El primer vehículo lunar llevó a David Scott y James Irwin junto a la Rima Hadley, al pie de los montes Apeninos.",
    "where": [
-    "src/learn/tours.ts:854"
+    "src/learn/tours.ts:870"
    ]
   },
   {
@@ -36453,7 +36635,7 @@
    "en": "The first atoms",
    "es": "Los primeros átomos",
    "where": [
-    "src/learn/tours.ts:860"
+    "src/learn/tours.ts:876"
    ]
   },
   {
@@ -36572,7 +36754,7 @@
    "en": "The first rover on another world, driven from Earth by a Soviet team, roamed the Sea of Rains for ten months.",
    "es": "El primer vehículo en otro mundo, conducido desde la Tierra por un equipo soviético, recorrió el Mar de las Lluvias durante diez meses.",
    "where": [
-    "src/learn/tours.ts:853"
+    "src/learn/tours.ts:869"
    ]
   },
   {
@@ -36689,6 +36871,13 @@
    ]
   },
   {
+   "en": "The games spread round the world with soldiers, sailors, teachers and migrants. In 2028 cricket and lacrosse return to the Olympics in Los Angeles, squash makes its debut, and baseball and softball come back.",
+   "es": "Los juegos dieron la vuelta al mundo con soldados, marineros, maestros y migrantes. En 2028, el críquet y el lacrosse vuelven a los Juegos Olímpicos en Los Ángeles, el squash debuta, y regresan el béisbol y el sóftbol.",
+   "where": [
+    "src/learn/tours.ts:840"
+   ]
+  },
+  {
    "en": "The gardens founded by then",
    "es": "Los jardines fundados hasta entonces",
    "where": [
@@ -36783,7 +36972,7 @@
    "en": "The great trees",
    "es": "Los grandes árboles",
    "where": [
-    "src/learn/tours.ts:910"
+    "src/learn/tours.ts:926"
    ]
   },
   {
@@ -36797,7 +36986,7 @@
    "en": "The green anaconda is the heaviest snake in the world: big females can weigh more than 70 kg. It spends most of its life in water.",
    "es": "La anaconda verde es la serpiente más pesada del mundo: las hembras grandes pueden pesar más de 70 kg. Pasa casi toda su vida en el agua.",
    "where": [
-    "src/learn/tours.ts:897"
+    "src/learn/tours.ts:913"
    ]
   },
   {
@@ -36881,7 +37070,7 @@
    "en": "The heart of the Milky Way",
    "es": "El corazón de la Vía Láctea",
    "where": [
-    "src/learn/tours.ts:879"
+    "src/learn/tours.ts:895"
    ]
   },
   {
@@ -36966,7 +37155,7 @@
    "en": "The ice giants. Uranus spins tipped on its side; Neptune, the farthest planet, has winds of over 2,000 km/h.",
    "es": "Los gigantes helados. Urano gira tumbado de costado; Neptuno, el planeta más lejano, tiene vientos de más de 2000 km/h.",
    "where": [
-    "src/learn/tours.ts:843"
+    "src/learn/tours.ts:859"
    ]
   },
   {
@@ -36994,7 +37183,7 @@
    "en": "The jaguar is the largest cat in the Americas. Unlike most cats it loves water: it swims well and hunts caimans and turtles.",
    "es": "El jaguar es el felino más grande de América. A diferencia de casi todos los felinos, le gusta el agua: nada muy bien y caza caimanes y tortugas.",
    "where": [
-    "src/learn/tours.ts:894"
+    "src/learn/tours.ts:910"
    ]
   },
   {
@@ -37022,7 +37211,7 @@
    "en": "The largest body in the asteroid belt is a dwarf planet. The bright spots in Occator crater are salts left by brine from below.",
    "es": "El mayor cuerpo del cinturón de asteroides es un planeta enano. Las manchas brillantes del cráter Occator son sales que dejó la salmuera que subió de dentro.",
    "where": [
-    "src/learn/tours.ts:835"
+    "src/learn/tours.ts:851"
    ]
   },
   {
@@ -37377,7 +37566,7 @@
    "en": "The most volcanic world we know: Jupiter’s pull squeezes it and heats it inside. Loki Patera is a lake of lava about 200 km across.",
    "es": "El mundo más volcánico que conocemos: la atracción de Júpiter lo aprieta y lo calienta por dentro. Loki Patera es un lago de lava de unos 200 km.",
    "where": [
-    "src/learn/tours.ts:837"
+    "src/learn/tours.ts:853"
    ]
   },
   {
@@ -37405,7 +37594,7 @@
    "en": "The narwhal’s tusk is a tooth that can grow longer than 2.5 m. Most of the world’s narwhals live around Baffin Bay, between Canada and Greenland.",
    "es": "El colmillo del narval es un diente que puede medir más de 2,5 m. La mayoría de los narvales del mundo vive en torno a la bahía de Baffin, entre Canadá y Groenlandia.",
    "where": [
-    "src/learn/tours.ts:904"
+    "src/learn/tours.ts:920"
    ]
   },
   {
@@ -37419,7 +37608,7 @@
    "en": "The near side",
    "es": "La cara visible",
    "where": [
-    "src/learn/tours.ts:849"
+    "src/learn/tours.ts:865"
    ]
   },
   {
@@ -37532,7 +37721,7 @@
    "en": "The only moon with a thick atmosphere, and the only other world with seas on its surface: of liquid methane. Kraken Mare is the largest.",
    "es": "La única luna con una atmósfera espesa y el único otro mundo con mares en la superficie: de metano líquido. Kraken Mare es el mayor.",
    "where": [
-    "src/learn/tours.ts:841"
+    "src/learn/tours.ts:857"
    ]
   },
   {
@@ -37699,7 +37888,7 @@
    "en": "The pointers",
    "es": "Los punteros",
    "where": [
-    "src/learn/tours.ts:874"
+    "src/learn/tours.ts:890"
    ]
   },
   {
@@ -38117,7 +38306,7 @@
    "en": "The smallest planet and the closest to the Sun, scarred by craters. The Caloris basin, 1,500 km across, was blasted out by a huge impact.",
    "es": "El planeta más pequeño y el más cercano al Sol, lleno de cráteres. La cuenca de Caloris, de 1500 km, la abrió un enorme impacto.",
    "where": [
-    "src/learn/tours.ts:830"
+    "src/learn/tours.ts:846"
    ]
   },
   {
@@ -38245,7 +38434,7 @@
    "en": "The supernova of 1054",
    "es": "La supernova de 1054",
    "where": [
-    "src/learn/tours.ts:866"
+    "src/learn/tours.ts:882"
    ]
   },
   {
@@ -38287,7 +38476,7 @@
    "en": "The tallest volcano in the solar system, about 22 km above its plains and as wide as Arizona.",
    "es": "El volcán más alto del sistema solar, unos 22 km sobre sus llanuras y tan ancho como Arizona.",
    "where": [
-    "src/learn/tours.ts:833"
+    "src/learn/tours.ts:849"
    ]
   },
   {
@@ -38890,7 +39079,7 @@
    "en": "Thick clouds of sulphuric acid hide a surface hot enough to melt lead. Radar from the Magellan probe mapped it, up to the peaks of Maxwell Montes.",
    "es": "Nubes espesas de ácido sulfúrico ocultan un suelo tan caliente que derretiría el plomo. El radar de la sonda Magallanes lo cartografió, hasta las cumbres de Maxwell Montes.",
    "where": [
-    "src/learn/tours.ts:831"
+    "src/learn/tours.ts:847"
    ]
   },
   {
@@ -39103,7 +39292,7 @@
    "en": "This giant sequoia is the largest single tree on Earth by volume: about 1,500 m³ of wood, 84 m tall, and about 2,200 years old.",
    "es": "Esta secuoya gigante es el árbol más grande de la Tierra por volumen: unos 1500 m³ de madera, 84 m de altura y unos 2200 años de edad.",
    "where": [
-    "src/learn/tours.ts:912"
+    "src/learn/tours.ts:928"
    ]
   },
   {
@@ -39407,14 +39596,14 @@
    "en": "Three-toed sloth",
    "es": "Perezoso de tres dedos",
    "where": [
-    "src/learn/tours.ts:898"
+    "src/learn/tours.ts:914"
    ]
   },
   {
    "en": "Three-toed sloths move so little that algae grow in their fur. They climb down from the trees only about once a week, to relieve themselves.",
    "es": "Los perezosos de tres dedos se mueven tan poco que les crecen algas en el pelo. Bajan de los árboles solo una vez a la semana, más o menos, para hacer sus necesidades.",
    "where": [
-    "src/learn/tours.ts:898"
+    "src/learn/tours.ts:914"
    ]
   },
   {
@@ -39610,7 +39799,7 @@
    "en": "Titan",
    "es": "Titán",
    "where": [
-    "src/learn/tours.ts:841",
+    "src/learn/tours.ts:857",
     "src/space/worlds.ts:144"
    ]
   },
@@ -39664,6 +39853,13 @@
    ]
   },
   {
+   "en": "To pay for a pony roller, the All England Croquet and Lawn Tennis Club held a championship at Worple Road. Twenty-two men entered and Spencer Gore won: the first Wimbledon.",
+   "es": "Para pagar un rodillo tirado por un poni, el All England Croquet and Lawn Tennis Club organizó un campeonato en Worple Road. Se inscribieron veintidós hombres y ganó Spencer Gore: el primer Wimbledon.",
+   "where": [
+    "src/learn/tours.ts:839"
+   ]
+  },
+  {
    "en": "To read",
    "es": "Para leer",
    "where": [
@@ -39695,7 +39891,7 @@
    "en": "To the eye it looks like a fuzzy star. It is a ball of about 10 million stars, about 17,000 light-years away: the biggest globular cluster of the Milky Way, perhaps the core of a small galaxy it swallowed.",
    "es": "A simple vista parece una estrella borrosa. Es una bola de unos 10 millones de estrellas, a unos 17 000 años luz: el cúmulo globular más grande de la Vía Láctea, quizá el núcleo de una pequeña galaxia que esta engulló.",
    "where": [
-    "src/learn/tours.ts:877"
+    "src/learn/tours.ts:893"
    ]
   },
   {
@@ -40177,7 +40373,7 @@
    "en": "Trees are the largest and some of the oldest living things on Earth. Follow the record holders, from the tallest to the oldest; the green squares show where each kind grows wild.",
    "es": "Los árboles son los seres vivos más grandes y algunos de los más antiguos de la Tierra. Sigue a los que tienen récords, del más alto al más viejo; los cuadros verdes muestran dónde crece cada especie en estado silvestre.",
    "where": [
-    "src/learn/tours.ts:910"
+    "src/learn/tours.ts:926"
    ]
   },
   {
@@ -40222,7 +40418,7 @@
    "en": "Triton",
    "es": "Tritón",
    "where": [
-    "src/learn/tours.ts:844",
+    "src/learn/tours.ts:860",
     "src/space/worlds.ts:164"
    ]
   },
@@ -40620,7 +40816,7 @@
    "en": "Two ends of the world",
    "es": "Los dos extremos del mundo",
    "where": [
-    "src/learn/tours.ts:901"
+    "src/learn/tours.ts:917"
    ]
   },
   {
@@ -40782,7 +40978,7 @@
    "en": "Tāne Mahuta · lord of the forest",
    "es": "Tāne Mahuta · señor del bosque",
    "where": [
-    "src/learn/tours.ts:919"
+    "src/learn/tours.ts:935"
    ]
   },
   {
@@ -40881,7 +41077,7 @@
    "en": "Under a crust of ice, Europa hides an ocean of salty water: one of the best places to look for life beyond Earth.",
    "es": "Bajo una corteza de hielo, Europa esconde un océano de agua salada: uno de los mejores lugares para buscar vida fuera de la Tierra.",
    "where": [
-    "src/learn/tours.ts:838"
+    "src/learn/tours.ts:854"
    ]
   },
   {
@@ -41184,7 +41380,7 @@
    "en": "Uranus and Neptune",
    "es": "Urano y Neptuno",
    "where": [
-    "src/learn/tours.ts:843"
+    "src/learn/tours.ts:859"
    ]
   },
   {
@@ -41313,7 +41509,7 @@
    "en": "Venus",
    "es": "Venus",
    "where": [
-    "src/learn/tours.ts:831",
+    "src/learn/tours.ts:847",
     "src/sky/scope-extras.ts:24",
     "src/sky/sky.ts:31",
     "src/sky/tonight.ts:56",
@@ -41647,14 +41843,14 @@
    "en": "Walrus",
    "es": "Morsa",
    "where": [
-    "src/learn/tours.ts:903"
+    "src/learn/tours.ts:919"
    ]
   },
   {
    "en": "Walruses use their tusks to haul themselves onto the ice. When the summer ice melts away, thousands rest together on the beaches.",
    "es": "Las morsas usan sus colmillos para subirse al hielo. Cuando el hielo del verano se derrite, miles descansan juntas en las playas.",
    "where": [
-    "src/learn/tours.ts:903"
+    "src/learn/tours.ts:919"
    ]
   },
   {
@@ -42946,7 +43142,7 @@
    "en": "Where stars are born",
    "es": "Donde nacen las estrellas",
    "where": [
-    "src/learn/tours.ts:861"
+    "src/learn/tours.ts:877"
    ]
   },
   {
@@ -43914,7 +44110,7 @@
    "en": "White flowers open on the tips of giant saguaro cacti after sunset and wilt by the next afternoon. Bats visit them by night, birds and bees by day.",
    "es": "Flores blancas abren al anochecer en la punta de los saguaros gigantes y se marchitan al día siguiente. De noche las visitan murciélagos; de día, aves y abejas.",
    "where": [
-    "src/learn/tours.ts:928"
+    "src/learn/tours.ts:944"
    ]
   },
   {
@@ -44225,6 +44421,13 @@
    "es": "Guillermo el Conquistador empezó la Torre Blanca hacia 1078 para imponerse a la ciudad. Ha sido palacio real, prisión, casa de la moneda y hogar de las joyas de la Corona.",
    "where": [
     "src/learn/tours.ts:142"
+   ]
+  },
+  {
+   "en": "Wimbledon, 1877",
+   "es": "Wimbledon, 1877",
+   "where": [
+    "src/learn/tours.ts:839"
    ]
   },
   {
@@ -50787,7 +50990,7 @@
    "en": "Árbol del Tule · the stoutest",
    "es": "Árbol del Tule · el más grueso",
    "where": [
-    "src/learn/tours.ts:913"
+    "src/learn/tours.ts:929"
    ]
   },
   {
