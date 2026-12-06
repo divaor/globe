@@ -9326,11 +9326,11 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
 // 78. Cities of the past and Drain the oceans at a date (v0.68.0), on a phone. In 1 BC the Time machine names the
 // cities of the date by itself (Rome, Teotihuacan), with their names of the time; a tap on Teotihuacan opens its card:
 // about 30,000 people then, the Pyramid of the Sun not built yet (about 200), its height and what it is today, with
-// "See it at its height", which takes the date there. The Cities of the past filter at that date: the cities lived in,
-// sized by people, and the ruins of those already left (Ur: "Ruins: left about 500 BC"). Today it lists the cities of
-// the past (Troy in ruins). The search finds Byzantium by its old name. Drain the oceans in 1 BC starts at the date's
-// sea level (−1 m); picking −120 m drains further (Doggerland dry, the note gives the date's level), its button goes
-// back to the date's level, and a new date starts again at its own.
+// "See it at its height", which takes the date there and draws the card again at it. The Cities of the past filter at
+// that date: the cities lived in, sized by people, and the ruins of those already left (Ur: "Ruins: left about 500
+// BC"). Today it lists the cities of the past (Troy in ruins). The search finds Byzantium by its old name. Drain the
+// oceans in 1 BC starts at the date's sea level (−1 m); picking −120 m drains further (Doggerland dry, the note gives
+// the date's level), its button goes back to the date's level, and a new date starts again at its own.
 {
   const { page, errors, ctx } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&when=-1&c=-60,20,1.6&lang=en');
   const F = (fn, arg) => page.evaluate(fn, arg);
@@ -9354,7 +9354,10 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await F(() => [...document.querySelectorAll('.country-card:not([hidden]) a, .country-card:not([hidden]) button')].find((b) => /See it at its height/.test(b.textContent))?.click());
   await wait(1200);
   const height = await F(() => window.atlas.app.when);
-  check(height != null && height > 300 && height < 600, `"See it at its height" goes to ${height}`);
+  const teo2 = await cardText();
+  // The card is drawn again at that date (v0.72.1): the pyramid stands, and the button is gone.
+  check(height != null && height > 300 && height < 600 && /Standing then.*Pyramid of the Sun/.test(teo2) && !/Not built yet.*Pyramid of the Sun/.test(teo2) && !/See it at its height/.test(teo2),
+    `"See it at its height" goes to ${height}, and the card follows: ${teo2.slice(0, 200)}`);
   await F(() => window.atlas.shell.card.hide());
 
   // The filter in 1 BC: the cities lived in and the ruins.

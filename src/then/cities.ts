@@ -190,7 +190,8 @@ function modernCard(ui: Pick<LayerTapUi, 'card'>, c: City) {
   ui.card('🏙️', name, sub, rows, links, notes, undefined, extra);
 }
 
-/** The city's card at the date the map shows; `go` takes the Time machine to a year (its height). */
+/** The city's card at the date the map shows; `go` takes the Time machine to a year (its height), and the card is
+ * drawn again at that year. */
 export function cityCard(ui: Pick<LayerTapUi, 'card'>, c: City, go?: (y: number) => void) {
   if (c.m) return modernCard(ui, c);
   const y = thenYear(), st = stateAt(c, y), rows: InfoRow[] = [];
@@ -231,7 +232,7 @@ export function cityCard(ui: Pick<LayerTapUi, 'card'>, c: City, go?: (y: number)
     if (next) notes.push(L('Later: {0}', 'Después: {0}', ev(next)));
   }
   const links: { label: string; href?: string; onClick?: () => void }[] = [];
-  if (go && py !== y) links.push({ label: L('See it at its height ({0})', 'Verla en su apogeo ({0})', dateText(py)), onClick: () => go?.(py) });
+  if (go && py !== y) links.push({ label: L('See it at its height ({0})', 'Verla en su apogeo ({0})', dateText(py)), onClick: () => { go(py); cityCard(ui, c, go); } });
   if (c.q) links.push({ label: 'Wikipedia', href: wikiOf(c.q) });
   const extra = h('div', null, chart(c, y), creditEl(c.img ?? null) ?? '', h('div', { class: 'city-src' }, L('Estimates from: {0}', 'Estimaciones de: {0}', c.src.join('; '))));
   const sub = [st === 'left' ? L('Ruins', 'Ruinas') : two(c.cu), y == null ? '' : dateText(y)].filter(Boolean).join(' · ');
