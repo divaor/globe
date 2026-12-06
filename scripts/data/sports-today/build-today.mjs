@@ -62,7 +62,7 @@ for (const f of files) {
   if (!a.olympic || !OLYMPIC.includes(a.olympic.status)) bad(where, `about.olympic.status is one of ${OLYMPIC.join(', ')}`);
   else { year(a.olympic.since, `${where} about.olympic.since`, 1896); text(a.olympic.note, `${where} about.olympic.note`, false); if (a.olympic.years != null && typeof a.olympic.years !== 'string') bad(where, 'about.olympic.years is a string ("1900–1924")'); }
   if (!a.pro || !('since' in a.pro)) bad(where, 'about.pro is { "since": year or null, "note"? }');
-  else { if (a.pro.since !== null) year(a.pro.since, `${where} about.pro.since`, 1850); text(a.pro.note, `${where} about.pro.note`, false); }
+  else { if (a.pro.since !== null) year(a.pro.since, `${where} about.pro.since`, 1700); text(a.pro.note, `${where} about.pro.note`, false); }
   text(a.players, `${where} about.players`, false);
   if (!Array.isArray(a.competitions) || !a.competitions.length) bad(where, 'about.competitions is a list');
   for (const [i, c] of (a.competitions ?? []).entries()) { text(c.name, `${where} about.competitions[${i}].name`); year(c.first, `${where} about.competitions[${i}].first`, 1850); text(c.holder, `${where} about.competitions[${i}].holder`, false); wiki(c.wiki, `${where} about.competitions[${i}].wiki`); if (c.every != null && !(Number.isInteger(c.every) && c.every >= 1 && c.every <= 8)) bad(where, `about.competitions[${i}].every is a number of years`); }

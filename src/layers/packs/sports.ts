@@ -36,7 +36,17 @@ const SPORTS: { value: string; icon: string; label: T }[] = [
   { value: 'canadian', icon: '🏈', label: { en: 'Canadian football', es: 'Fútbol canadiense' } },
   { value: 'aussie', icon: '🏉', label: { en: 'Australian rules football', es: 'Fútbol australiano' } },
   { value: 'gaelic', icon: '☘️', label: { en: 'Gaelic football', es: 'Fútbol gaélico' } },
-  { value: 'hurling', icon: '🏑', label: { en: 'Hurling and camogie', es: 'Hurling y camogie' } },
+  { value: 'hurling', icon: '🏑', label: { en: 'Hurling and camogie', es: 'Hurling y camogie' } },  { value: 'cricket', icon: '🏏', label: { en: 'Cricket', es: 'Críquet' } },
+  { value: 'baseball', icon: '⚾', label: { en: 'Baseball and softball', es: 'Béisbol y sóftbol' } },
+  { value: 'tennis', icon: '🎾', label: { en: 'Tennis', es: 'Tenis' } },
+  { value: 'badminton', icon: '🏸', label: { en: 'Badminton', es: 'Bádminton' } },
+  { value: 'tabletennis', icon: '🏓', label: { en: 'Table tennis', es: 'Tenis de mesa' } },
+  { value: 'squash', icon: '🎾', label: { en: 'Squash', es: 'Squash' } },
+  { value: 'golf', icon: '⛳', label: { en: 'Golf', es: 'Golf' } },
+  { value: 'hockey', icon: '🏑', label: { en: 'Field hockey', es: 'Hockey sobre césped' } },
+  { value: 'icehockey', icon: '🏒', label: { en: 'Ice hockey', es: 'Hockey sobre hielo' } },
+  { value: 'lacrosse', icon: '🥍', label: { en: 'Lacrosse', es: 'Lacrosse' } },
+  { value: 'polo', icon: '🐎', label: { en: 'Polo', es: 'Polo' } },
 ];
 const data = new Map<string, SportToday>();
 const sportOf = (inst: LayerInstance) => data.get(String(inst.options.sport ?? 'football'));
@@ -109,7 +119,7 @@ const base = categoricalLayer({
   id: 'sports-today', category: 'culture', icon: '🏟️',
   name: { en: 'Sports today', es: 'El deporte hoy' },
   desc: { en: 'Where each sport is most popular, where it has professional leagues, and who belongs to its world body: football, rugby, American football and more.', es: 'Dónde es más popular cada deporte, dónde tiene ligas profesionales y quién pertenece a su organismo mundial: fútbol, rugby, fútbol americano y más.' },
-  keywords: 'sports today popular popularity heat map leagues professional amateur olympic world cup football soccer rugby american football australian rules gaelic hurling deportes hoy popularidad ligas profesional amateur olimpicos mundial futbol',
+  keywords: 'sports today popular popularity heat map leagues professional amateur olympic world cup football soccer rugby american football australian rules gaelic hurling cricket baseball softball tennis badminton table tennis ping pong squash golf hockey ice hockey lacrosse polo deportes hoy popularidad ligas profesional amateur olimpicos mundial futbol criquet beisbol tenis golf hockey',
   credit: 'Sports through time: sports today, compiled from governing bodies, leagues and surveys (checked December 2026)',
   options: [
     { id: 'sport', label: { en: 'Sport', es: 'Deporte' }, type: 'select', default: 'football', choices: SPORTS },
