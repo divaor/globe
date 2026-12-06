@@ -9993,7 +9993,8 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
     await wait(300);
     const t = await state('sports-today');
     const name = cats.find((c) => c.id === sport)?.name.en ?? sport;
-    today.push({ sport, ok: !t?.error && t?.legend.title.includes(`${name} · How popular it is`) && t?.legend.items.length === 4 && /World body/.test(t?.legend.note ?? '') && /As of 20\d\d-\d\d/.test(t?.legend.note ?? ''), title: t?.legend.title });
+    // The legend lists only the levels some country has: golf, squash, field hockey, lacrosse and polo are nobody's national passion.
+    today.push({ sport, ok: !t?.error && t?.legend.title.includes(`${name} · How popular it is`) && t?.legend.items.length >= 2 && t?.legend.items.length <= 4 && /World body/.test(t?.legend.note ?? '') && /As of 20\d\d-\d\d/.test(t?.legend.note ?? ''), title: t?.legend.title });
   }
   check(today.every((t) => t.ok), `Sports today for the eleven new sports: ${today.map((t) => (t.ok ? t.sport : `${t.sport} ✗ (${t.title})`)).join(', ')}`);
   await F(() => window.atlas.app.setOption('sports-today', 'sport', 'cricket'));
