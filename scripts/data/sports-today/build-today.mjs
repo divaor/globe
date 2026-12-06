@@ -30,7 +30,7 @@ const PRO = ['pro', 'semi', 'amateur'];
 function league(l, where) {
   if (l == null) return;
   if (typeof l !== 'object' || typeof l.name !== 'string' || !l.name.trim()) { bad(where, 'league is { "name", "since"?, "pro"? }'); return; }
-  year(l.since, `${where}.since`, 1850);
+  year(l.since, `${where}.since`, 1600);
   if (l.pro != null && !PRO.includes(l.pro)) bad(where, `pro is one of ${PRO.join(', ')}`);
   for (const k of Object.keys(l)) if (!['name', 'es', 'since', 'pro', 'wiki'].includes(k)) bad(where, `unknown field "${k}"`);
 }
@@ -58,14 +58,15 @@ for (const f of files) {
   if (!/^\d{4}-\d{2}$/.test(d.asOf ?? '')) bad(where, 'asOf is "YYYY-MM"');
   const a = d.about ?? {};
   text(a.text, `${where} about.text`);
-  if (a.body) { text(a.body.name, `${where} about.body.name`); year(a.body.founded, `${where} about.body.founded`, 1850); if (a.body.members != null && !Number.isInteger(a.body.members)) bad(where, 'about.body.members is a number'); wiki(a.body.wiki, `${where} about.body.wiki`); }
+  if (a.leagueKind != null && !['league', 'competition'].includes(a.leagueKind)) bad(where, 'about.leagueKind is "league" or "competition"');
+  if (a.body) { text(a.body.name, `${where} about.body.name`); year(a.body.founded, `${where} about.body.founded`, 1700); if (a.body.members != null && !Number.isInteger(a.body.members)) bad(where, 'about.body.members is a number'); wiki(a.body.wiki, `${where} about.body.wiki`); }
   if (!a.olympic || !OLYMPIC.includes(a.olympic.status)) bad(where, `about.olympic.status is one of ${OLYMPIC.join(', ')}`);
   else { year(a.olympic.since, `${where} about.olympic.since`, 1896); text(a.olympic.note, `${where} about.olympic.note`, false); if (a.olympic.years != null && typeof a.olympic.years !== 'string') bad(where, 'about.olympic.years is a string ("1900–1924")'); }
   if (!a.pro || !('since' in a.pro)) bad(where, 'about.pro is { "since": year or null, "note"? }');
-  else { if (a.pro.since !== null) year(a.pro.since, `${where} about.pro.since`, 1700); text(a.pro.note, `${where} about.pro.note`, false); }
+  else { if (a.pro.since !== null) year(a.pro.since, `${where} about.pro.since`, 1600); text(a.pro.note, `${where} about.pro.note`, false); }
   text(a.players, `${where} about.players`, false);
   if (!Array.isArray(a.competitions) || !a.competitions.length) bad(where, 'about.competitions is a list');
-  for (const [i, c] of (a.competitions ?? []).entries()) { text(c.name, `${where} about.competitions[${i}].name`); year(c.first, `${where} about.competitions[${i}].first`, 1850); text(c.holder, `${where} about.competitions[${i}].holder`, false); wiki(c.wiki, `${where} about.competitions[${i}].wiki`); if (c.every != null && !(Number.isInteger(c.every) && c.every >= 1 && c.every <= 8)) bad(where, `about.competitions[${i}].every is a number of years`); }
+  for (const [i, c] of (a.competitions ?? []).entries()) { text(c.name, `${where} about.competitions[${i}].name`); year(c.first, `${where} about.competitions[${i}].first`, 1600); text(c.holder, `${where} about.competitions[${i}].holder`, false); wiki(c.wiki, `${where} about.competitions[${i}].wiki`); if (c.every != null && !(Number.isInteger(c.every) && c.every >= 1 && c.every <= 8)) bad(where, `about.competitions[${i}].every is a number of years`); }
   const countries = d.countries ?? {};
   if (!Object.keys(countries).length) bad(where, 'no countries');
   for (const [k, c] of Object.entries(countries)) {

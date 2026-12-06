@@ -59,6 +59,10 @@ node scripts/data/sports-today/build-today.mjs --check    # CI: the sources are 
 - `league`: the top national league for men: its name (as it is known, in its own language or English), `since`
   (the year the league, under any name, began) and `pro`: `pro` (players are paid full-time), `semi`
   (semi-professional: some paid, most with other jobs) or `amateur`. Leave `pro` out when unsure.
+- `about.leagueKind` (optional): `"competition"` for a sport played by individuals rather than in leagues (boxing,
+  athletics, cycling, skiing): each country's `league` is then its top national competition or professional circuit
+  (the national championships, a professional tour, the racing calendar), with the same `since` and `pro`, and the
+  map and the card say "competition" instead of "league". Leave it out for a team sport (`"league"`, the default).
 - `joined`: the year the national body joined the world body; `member: true` for a full member when that year is not
   known; `associate: true` for an associate member (or an affiliate or observer). Only for a sport with a world body
   that has member nations (`about.body`); leave `about.body` out when there is none (Australian rules, the Gaelic
