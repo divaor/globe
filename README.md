@@ -550,7 +550,7 @@ A backup made as Atlas Globe still opens.
   the world from the USGS, by commodity and coloured by how they formed; a tap says what each holds, opening who mines
   the most and the element in the periodic table).
 - **Sports through time and Sports today (Time travel → Sports through time, v0.73.0):** a new Time travel
-  collection on the ball games and the football family, and how each sport stands today. The stories (STORIES_COUNT)
+  collection on the ball games and the football family, and how each sport stands today. The 12 stories (187 steps, 596 items)
   tell the ancient and folk ball games (the Mesoamerican ballgame, cuju, kemari, harpastum, Shrovetide football,
   calcio storico), how football got its rules (Cambridge, Sheffield, the Freemasons' Tavern, the first FA Cup and
   internationals, professionalism, the Football League, nets and the penalty), the family tree of the codes (which
@@ -785,7 +785,7 @@ A backup made as Atlas Globe still opens.
     why it stayed away (Kazakhstan in 1980: part of the Soviet Union's team). Also the Women's World Cup from the
     1921 ban, a century of boycotts and bans, the Tour de France and the marathon, from Marathon to the first
     race under two hours.
-  - Sports through time: STORIES_COUNT. The ancient and folk ball games, how football got its rules,
+  - Sports through time: 12 stories, 187 steps and 596 items. The ancient and folk ball games, how football got its rules,
     the family tree of the football codes, football conquering the world, clubs, leagues and cups, women's
     football, the Gaelic games, rugby union, rugby league, American and Canadian football and Australian rules.
     Each item is coloured by its sport (Ancient and folk ball games, football, rugby union, rugby league, American

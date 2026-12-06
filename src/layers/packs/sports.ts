@@ -110,7 +110,7 @@ const base = categoricalLayer({
   name: { en: 'Sports today', es: 'El deporte hoy' },
   desc: { en: 'Where each sport is most popular, where it has professional leagues, and who belongs to its world body: football, rugby, American football and more.', es: 'Dónde es más popular cada deporte, dónde tiene ligas profesionales y quién pertenece a su organismo mundial: fútbol, rugby, fútbol americano y más.' },
   keywords: 'sports today popular popularity heat map leagues professional amateur olympic world cup football soccer rugby american football australian rules gaelic hurling deportes hoy popularidad ligas profesional amateur olimpicos mundial futbol',
-  credit: 'Sports through time: sports today (governing bodies, leagues and surveys; checked December 2026)',
+  credit: 'Sports through time: sports today, compiled from governing bodies, leagues and surveys (checked December 2026)',
   options: [
     { id: 'sport', label: { en: 'Sport', es: 'Deporte' }, type: 'select', default: 'football', choices: SPORTS },
     { id: 'show', label: { en: 'Show', es: 'Mostrar' }, type: 'select', default: 'level', choices: [
