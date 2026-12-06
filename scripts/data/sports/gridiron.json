@@ -1,0 +1,1499 @@
+{
+  "id": "gridiron",
+  "name": { "en": "American and Canadian football", "es": "Fútbol americano y canadiense" },
+  "icon": "🏈",
+  "era": "modern",
+  "region": { "en": "The United States and Canada", "es": "Estados Unidos y Canadá" },
+  "start": "1860",
+  "end": "2017-07-25",
+  "summary": {
+    "en": "Students in the United States and Canada took rugby, brought over by British officers and carried south by McGill University, and remade it into two new games with the scrimmage, downs and the forward pass. The story runs from Harvard's banned class brawl and Rutgers–Princeton in 1869 to the NFL, the Grey Cup and the Super Bowl, and to the fights over violence, race and brain injuries.",
+    "es": "Estudiantes de Estados Unidos y Canadá tomaron el rugby, traído por oficiales británicos y llevado al sur por la Universidad McGill, y lo convirtieron en dos juegos nuevos con el scrimmage, los downs y el pase adelantado. La historia va desde la pelea anual prohibida en Harvard y el Rutgers–Princeton de 1869 hasta la NFL, la Grey Cup y el Super Bowl, y hasta las luchas contra la violencia, el racismo y las lesiones cerebrales."
+  },
+  "camera": { "lon": -80, "lat": 42, "zoom": 3.5 },
+  "sides": [
+    { "id": "rugby", "name": { "en": "How rugby reached North America", "es": "Cómo llegó el rugby a Norteamérica" }, "color": "#1565c0" }
+  ],
+  "steps": [
+    {
+      "date": "1860-07-02",
+      "title": { "en": "Bloody Monday banned", "es": "Prohibido el «lunes sangriento»" },
+      "camera": { "lon": -71.09, "lat": 42.365, "zoom": 12 },
+      "text": {
+        "en": "Before rules, college football in America was a yearly brawl. On 2 July 1860 Harvard's Faculty banned 'Bloody Monday', the freshmen–sophomores game, and students held a mock funeral for the ball.",
+        "es": "Antes de las reglas, el fútbol universitario en Estados Unidos era una pelea anual. El 2 de julio de 1860, los profesores de Harvard prohibieron el «lunes sangriento», el partido entre alumnos de primer y segundo año, y los estudiantes le hicieron un funeral en broma a la pelota."
+      },
+      "details": {
+        "en": "In the colleges of New England, 'football' meant a mass game between whole classes, with few rules and many bruises. At Harvard, sophomores and freshmen met at the start of the autumn term on the Delta, a patch of ground where Memorial Hall stands today; a student poem of 1827, 'The Battle of the Delta', already describes the fight. The day became known as Bloody Monday because the game usually ended in a brawl. On 2 July 1860 the Faculty banned the contest, which it called savage. The sophomores answered with a procession and buried a football in a coffin, under a mock headstone for 'Football Fightum' that ended with the word 'Resurgat': may it rise again. It did. Boston schoolboys kept playing on Boston Common, where Gerrit Smith Miller's Oneida club played its own 'Boston game' from 1862 to 1865, and Harvard students took up football again in 1871.",
+        "es": "En las universidades de Nueva Inglaterra, el «fútbol» era un juego multitudinario entre cursos enteros, con pocas reglas y muchos golpes. En Harvard, los alumnos de segundo y primer año se enfrentaban al comenzar el semestre de otoño en el Delta, un terreno donde hoy se levanta el Memorial Hall; un poema estudiantil de 1827, «La batalla del Delta», ya describe la pelea. El día pasó a llamarse «lunes sangriento» porque el juego solía terminar a los golpes. El 2 de julio de 1860, los profesores prohibieron el partido, al que calificaron de salvaje. Los de segundo año respondieron con una procesión y enterraron una pelota en un ataúd, bajo una lápida burlesca para «Football Fightum» que terminaba con la palabra «Resurgat»: que resucite. Y resucitó. Los escolares de Boston siguieron jugando en el Boston Common, donde el club Oneida de Gerrit Smith Miller practicó su propio «juego de Boston» entre 1862 y 1865, y los estudiantes de Harvard volvieron al fútbol en 1871."
+      },
+      "places": [
+        {
+          "id": "bloody-monday",
+          "name": { "en": "Bloody Monday", "es": "El «lunes sangriento»" },
+          "type": "event",
+          "cat": "gridiron",
+          "at": [-71.1149, 42.3759],
+          "date": "1860-07-02",
+          "country": "USA",
+          "place": { "en": "The Delta (now Memorial Hall), Harvard, Cambridge, Massachusetts, United States", "es": "El Delta (hoy Memorial Hall), Harvard, Cambridge, Massachusetts, Estados Unidos" },
+          "text": {
+            "en": "Harvard's yearly football fight between freshmen and sophomores on the Delta. The Faculty banned it on 2 July 1860, and students buried a ball in a mock funeral.",
+            "es": "La pelea futbolera anual de Harvard entre alumnos de primer y segundo año en el Delta. Los profesores la prohibieron el 2 de julio de 1860, y los estudiantes enterraron una pelota en un funeral en broma."
+          },
+          "details": {
+            "en": "The contest began as a class wrestling match in the late 1700s and turned into a free-for-all with a ball, in which whole classes kicked, shoved and punched each other. The name 'Bloody Monday' may have come later, but the bruises were real. When the Faculty voted to ban it, the sophomores marched with a coffin holding 'a foot ball with painted frill' and set up a headstone reading 'Hic jacet Football Fightum', with a winged skull and the date of the ban. The ban covered only the class game, and students kept kicking a ball about informally.",
+            "es": "El enfrentamiento nació a fines del siglo XVIII como una lucha entre cursos y se convirtió en un todos contra todos con pelota, en el que clases enteras se pateaban, empujaban y golpeaban. El nombre de «lunes sangriento» quizá llegó después, pero los moretones eran reales. Cuando los profesores votaron la prohibición, los de segundo año desfilaron con un ataúd que contenía «una pelota con volados pintados» y pusieron una lápida que decía «Hic jacet Football Fightum», con una calavera alada y la fecha de la prohibición. La prohibición alcanzaba solo al partido entre cursos, y los estudiantes siguieron pateando una pelota de manera informal."
+          },
+          "facts": [
+            { "label": { "en": "Banned", "es": "Prohibición" }, "value": { "en": "2 July 1860", "es": "2 de julio de 1860" } },
+            { "label": { "en": "Earliest account", "es": "Primer relato" }, "value": { "en": "'The Battle of the Delta', a poem of 1827", "es": "«La batalla del Delta», un poema de 1827" } }
+          ],
+          "wiki": { "en": "Memorial Hall (Harvard University)", "es": "" }
+        },
+        {
+          "id": "oneida-football-club",
+          "name": { "en": "Oneida Football Club", "es": "Oneida Football Club" },
+          "type": "institution",
+          "cat": "gridiron",
+          "at": [-71.0660, 42.3555],
+          "date": "1862",
+          "country": "USA",
+          "place": { "en": "Boston Common, Boston, Massachusetts, United States", "es": "Boston Common, Boston, Massachusetts, Estados Unidos" },
+          "text": {
+            "en": "Often called the first organised football club in the United States, founded in 1862 by the Boston schoolboy Gerrit Smith Miller. It played on Boston Common until 1865.",
+            "es": "Suele considerarse el primer club de fútbol organizado de Estados Unidos, fundado en 1862 por el escolar bostoniano Gerrit Smith Miller. Jugó en el Boston Common hasta 1865."
+          },
+          "details": {
+            "en": "Miller gathered boys from Boston's private schools, above all Epes Dixwell's, and they played the 'Boston game' against picked sides from other schools. The club is said never to have lost a game or even conceded a goal. On 21 November 1925 its surviving members unveiled a stone monument on the Common calling Oneida 'the first organized football club in the United States'. Historians point out that the claim on the stone was the old players' own, and that the Boston game was as close to soccer as to today's American football.",
+            "es": "Miller reunió a chicos de las escuelas privadas de Boston, sobre todo de la de Epes Dixwell, y jugaban el «juego de Boston» contra equipos de otras escuelas. Se dice que el club nunca perdió un partido ni recibió un gol. El 21 de noviembre de 1925, sus miembros sobrevivientes inauguraron un monumento de piedra en el Common que presenta al Oneida como «el primer club de fútbol organizado de Estados Unidos». Los historiadores señalan que esa afirmación era de los propios exjugadores, y que el juego de Boston se parecía tanto al fútbol como al actual fútbol americano."
+          },
+          "facts": [
+            { "label": { "en": "Founder", "es": "Fundador" }, "value": { "en": "Gerrit Smith Miller", "es": "Gerrit Smith Miller" } },
+            { "label": { "en": "Monument", "es": "Monumento" }, "value": { "en": "Boston Common, 21 November 1925", "es": "Boston Common, 21 de noviembre de 1925" } }
+          ],
+          "wiki": { "en": "Oneida Football Club", "es": "" }
+        },
+        {
+          "id": "boston-game",
+          "name": { "en": "The Boston game", "es": "El «juego de Boston»" },
+          "type": "culture",
+          "cat": "gridiron",
+          "at": [-71.1169, 42.3744],
+          "date": "1862",
+          "country": "USA",
+          "place": { "en": "Boston and Harvard, Cambridge, Massachusetts, United States", "es": "Boston y Harvard, Cambridge, Massachusetts, Estados Unidos" },
+          "text": {
+            "en": "The football of Boston's schools and of Harvard in the 1860s and 1870s: mostly kicking a round ball, but a player chased by an opponent could pick it up and run.",
+            "es": "El fútbol de las escuelas de Boston y de Harvard en las décadas de 1860 y 1870: sobre todo se pateaba una pelota redonda, pero un jugador perseguido por un rival podía levantarla y correr."
+          },
+          "details": {
+            "en": "The Boston game sat halfway between soccer and rugby. It was Harvard's game when the other eastern colleges agreed soccer-like rules in 1873, which is why Harvard stayed away and looked for opponents elsewhere. Its freedom to run with the ball made Harvard's players ready to love rugby when McGill showed it to them in 1874, one reason why American football became a carrying game and not a kicking one.",
+            "es": "El juego de Boston estaba a medio camino entre el fútbol y el rugby. Era el juego de Harvard cuando las demás universidades del este acordaron reglas parecidas a las del fútbol en 1873; por eso Harvard se mantuvo aparte y buscó rivales en otro lugar. La libertad de correr con la pelota preparó a los jugadores de Harvard para enamorarse del rugby cuando McGill se lo mostró en 1874, una de las razones por las que el fútbol americano se volvió un juego de llevar la pelota y no de patearla."
+          },
+          "wiki": { "en": "Boston game", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1865",
+      "title": { "en": "Rugby reaches Montreal", "es": "El rugby llega a Montreal" },
+      "camera": { "lon": -60, "lat": 49, "zoom": 3 },
+      "text": {
+        "en": "British army officers posted to Canada brought rugby to Montreal. In 1865 they played civilians, mostly from McGill University, in the earliest recorded rugby game in Canada.",
+        "es": "Oficiales del ejército británico destinados en Canadá llevaron el rugby a Montreal. En 1865 jugaron contra civiles, en su mayoría de la Universidad McGill, en el primer partido de rugby registrado en Canadá."
+      },
+      "details": {
+        "en": "In the 1860s Montreal was a garrison town, and many officers of the British regiments stationed there had learned rugby at English schools. The earliest account of a rugby game in Canada, from 1865, describes officers playing civilians, most of them from McGill University; McGill's historians note newspaper reports of students playing soldiers as early as 1862. In 1868 students and soldiers formed the Montreal Football Club. Toronto had its own football: on 9 November 1861 students of University College played a practice game on their campus, the first documented football match in Canada, though its rules are not known. These games used rugby's carrying style, not the kicking game that England's Football Association would codify in 1863. When most British troops left Canada in 1871, the game stayed with the students, and McGill would soon carry it south to Harvard.",
+        "es": "En la década de 1860, Montreal era una ciudad de guarnición, y muchos oficiales de los regimientos británicos allí destinados habían aprendido el rugby en escuelas inglesas. El primer relato de un partido de rugby en Canadá, de 1865, describe a oficiales jugando contra civiles, en su mayoría de la Universidad McGill; los historiadores de McGill mencionan noticias de estudiantes que jugaban contra soldados ya en 1862. En 1868, estudiantes y soldados fundaron el Montreal Football Club. Toronto tenía su propio fútbol: el 9 de noviembre de 1861, alumnos del University College jugaron un partido de práctica en su campus, el primer partido de fútbol documentado en Canadá, aunque no se conocen sus reglas. Estos partidos seguían el estilo del rugby, en el que se lleva la pelota, y no el juego de patadas que la Asociación Inglesa de Fútbol reglamentaría en 1863. Cuando la mayoría de las tropas británicas dejaron Canadá en 1871, el juego quedó en manos de los estudiantes, y McGill pronto lo llevaría al sur, a Harvard."
+      },
+      "moves": [
+        { "side": "rugby", "by": "land", "path": [[-1.26, 52.368], [-2.1, 52.9], [-2.98, 53.4]] },
+        {
+          "side": "rugby",
+          "by": "sea",
+          "path": [[-3.02, 53.45], [-3.6, 53.55], [-4.6, 53.55], [-5.3, 53.1], [-5.6, 52.3], [-6.3, 51.8], [-8.0, 51.4], [-10.6, 51.3], [-20, 52], [-35, 51], [-50, 47], [-56, 46.6], [-59.5, 47.2], [-62, 48.6], [-64.3, 49.3], [-66.5, 49.35], [-68.5, 48.9], [-69.7, 48.0], [-70.8, 47.1], [-71.2, 46.81]],
+          "label": { "en": "British officers bring rugby (1860s)", "es": "Oficiales británicos traen el rugby (década de 1860)" }
+        },
+        { "side": "rugby", "by": "river", "path": [[-71.2, 46.81], [-71.6, 46.62], [-72.2, 46.45], [-72.55, 46.34], [-73.0, 46.08], [-73.3, 45.85], [-73.55, 45.51]] }
+      ],
+      "places": [
+        {
+          "id": "mcgill-university",
+          "name": { "en": "McGill University", "es": "Universidad McGill" },
+          "type": "institution",
+          "cat": "canadian",
+          "at": [-73.5775, 45.5050],
+          "date": "1821",
+          "country": "CAN",
+          "place": { "en": "Montreal, Quebec, Canada", "es": "Montreal, Quebec, Canadá" },
+          "text": {
+            "en": "Montreal's university, whose students learned rugby from British officers and took it to Harvard in 1874, a meeting that shaped both American and Canadian football.",
+            "es": "La universidad de Montreal cuyos estudiantes aprendieron el rugby de oficiales británicos y lo llevaron a Harvard en 1874, un encuentro que marcó tanto al fútbol americano como al canadiense."
+          },
+          "details": {
+            "en": "McGill was founded under the will of the Montreal merchant James McGill, who died in 1813, and received its royal charter in 1821. Its students played rugby against officers of the garrison in the 1860s and helped form the Montreal Football Club in 1868. In 1874 McGill's team challenged Harvard and stuck to the carrying game, while Harvard played a kicking one. In 1898 McGill and the University of Toronto played the first game of Canada's intercollegiate rugby union. McGill's own team still plays Canadian football today.",
+            "es": "McGill se fundó gracias al testamento del comerciante montrealés James McGill, muerto en 1813, y recibió su carta real en 1821. Sus estudiantes jugaban al rugby contra oficiales de la guarnición en la década de 1860 y ayudaron a crear el Montreal Football Club en 1868. En 1874 el equipo de McGill desafió a Harvard y se mantuvo fiel al juego de llevar la pelota, mientras que Harvard jugaba uno de patadas. En 1898, McGill y la Universidad de Toronto jugaron el primer partido de la liga universitaria de rugby de Canadá. El equipo de McGill sigue jugando fútbol canadiense hoy."
+          },
+          "facts": [
+            { "label": { "en": "Charter", "es": "Carta real" }, "value": { "en": "1821", "es": "1821" } },
+            { "label": { "en": "Against Harvard", "es": "Contra Harvard" }, "value": { "en": "14–15 May 1874, Cambridge, Massachusetts", "es": "14 y 15 de mayo de 1874, Cambridge, Massachusetts" } }
+          ],
+          "wiki": { "en": "McGill University", "es": "Universidad McGill" }
+        },
+        {
+          "id": "university-college-1861",
+          "name": { "en": "Football at University College, 1861", "es": "El fútbol en el University College, 1861" },
+          "type": "event",
+          "cat": "canadian",
+          "at": [-79.3957, 43.6629],
+          "date": "1861-11-09",
+          "country": "CAN",
+          "place": { "en": "University College, University of Toronto, Toronto, Canada", "es": "University College, Universidad de Toronto, Toronto, Canadá" },
+          "text": {
+            "en": "On 9 November 1861 students of University College in Toronto played a practice game: the first documented football match in Canada, though its rules are not recorded.",
+            "es": "El 9 de noviembre de 1861, alumnos del University College de Toronto jugaron un partido de práctica: el primer partido de fútbol documentado en Canadá, aunque no se registraron sus reglas."
+          },
+          "details": {
+            "en": "The game was played on the college grounds, west of Queen's Park. One of the students taking part is said to have been William Mulock, later a cabinet minister and Chancellor of the University of Toronto. The university's football grew into the Varsity teams that won the first Grey Cup in 1909, and Toronto became a centre of the Canadian game.",
+            "es": "El partido se jugó en los terrenos del colegio, al oeste de Queen's Park. Se dice que entre los estudiantes que participaron estaba William Mulock, más tarde ministro y rector de la Universidad de Toronto. El fútbol universitario dio origen a los equipos Varsity que ganaron la primera Grey Cup en 1909, y Toronto se convirtió en un centro del juego canadiense."
+          },
+          "wiki": { "en": "University College, Toronto", "es": "" }
+        },
+        {
+          "id": "montreal-football-club",
+          "name": { "en": "Montreal Football Club", "es": "Montreal Football Club" },
+          "type": "institution",
+          "cat": "canadian",
+          "at": [-73.5673, 45.5017],
+          "date": "1868",
+          "country": "CAN",
+          "place": { "en": "Montreal, Quebec, Canada", "es": "Montreal, Quebec, Canadá" },
+          "text": {
+            "en": "Formed in 1868 by McGill students and British soldiers, one of the first football clubs in Canada. It played rugby rules and became a power of the early Canadian game.",
+            "es": "Fundado en 1868 por estudiantes de McGill y soldados británicos, uno de los primeros clubes de fútbol de Canadá. Jugaba con reglas de rugby y fue una potencia de los primeros años del juego canadiense."
+          },
+          "details": {
+            "en": "The club grew out of the games between officers and students. It joined the Quebec Rugby Football Union, the first league in Canada, formed in 1882, and in 1884 Montreal beat Ontario's champions 30–0 in the first championship game between the Quebec and Ontario unions. Montreal clubs stayed among the strongest in Canadian football, a tradition carried on today by the Montreal Alouettes.",
+            "es": "El club nació de los partidos entre oficiales y estudiantes. Se unió a la Unión de Rugby Football de Quebec, la primera liga de Canadá, fundada en 1882, y en 1884 Montreal venció 30-0 a los campeones de Ontario en el primer partido por el título entre las uniones de Quebec y Ontario. Los clubes de Montreal siguieron entre los más fuertes del fútbol canadiense, una tradición que hoy continúan los Montreal Alouettes."
+          },
+          "wiki": { "en": "Montreal Football Club", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1869-11-06",
+      "title": { "en": "Rutgers 6, Princeton 4", "es": "Rutgers 6, Princeton 4" },
+      "camera": { "lon": -74.55, "lat": 40.43, "zoom": 10 },
+      "text": {
+        "en": "On 6 November 1869 Rutgers beat Princeton 6–4 in New Brunswick, New Jersey, in what is called the first college football game. It looked like soccer: the ball was kicked or batted, never carried.",
+        "es": "El 6 de noviembre de 1869, Rutgers venció 6-4 a Princeton en New Brunswick, Nueva Jersey, en lo que se considera el primer partido de fútbol universitario. Parecía fútbol: la pelota se pateaba o se golpeaba, nunca se llevaba."
+      },
+      "details": {
+        "en": "Princeton's baseball team had thrashed Rutgers 40–2 three years earlier, and Rutgers wanted revenge. Its captain, William J. Leggett, challenged Princeton to three games of football, and Princeton's captain, William S. Gummere, accepted. The first was played at Rutgers on Saturday 6 November on College Field, a plot on College Avenue where the College Avenue Gymnasium now stands. Each side had 25 players. The captains agreed the rules: the round ball could be kicked or batted with the hands or fists, but not thrown or carried, and holding and tripping were forbidden. The field measured 360 by 225 feet, the goals were 24 feet wide, and the first side to score six goals won. About 100 people watched, and the Rutgers men wore scarlet scarves as turbans. Rutgers won 6–4. A week later Princeton won the return game 8–0 at home, under its own rules, and the third game was never played. Rutgers still calls itself the birthplace of college football.",
+        "es": "Tres años antes, el equipo de béisbol de Princeton había aplastado 40-2 a Rutgers, y Rutgers quería revancha. Su capitán, William J. Leggett, desafió a Princeton a tres partidos de fútbol, y el capitán de Princeton, William S. Gummere, aceptó. El primero se jugó en Rutgers el sábado 6 de noviembre en el College Field, un terreno de College Avenue donde hoy se levanta el College Avenue Gymnasium. Cada equipo tenía 25 jugadores. Los capitanes acordaron las reglas: la pelota redonda podía patearse o golpearse con las manos o los puños, pero no lanzarse ni llevarse, y estaba prohibido agarrar o hacer zancadillas. La cancha medía 360 por 225 pies, los arcos tenían 24 pies de ancho y ganaba el primero que hiciera seis goles. Lo vieron unas 100 personas, y los de Rutgers llevaban pañuelos escarlata a modo de turbantes. Rutgers ganó 6-4. Una semana después, Princeton ganó 8-0 la revancha en su casa, con sus propias reglas, y el tercer partido nunca se jugó. Rutgers todavía se presenta como la cuna del fútbol universitario."
+      },
+      "places": [
+        {
+          "id": "princeton-rutgers-1869",
+          "name": { "en": "Princeton–Rutgers, 1869", "es": "Princeton–Rutgers, 1869" },
+          "type": "event",
+          "cat": "gridiron",
+          "at": [-74.4528, 40.5032],
+          "date": "1869-11-06",
+          "country": "USA",
+          "place": { "en": "College Field (now the College Avenue Gymnasium), Rutgers, New Brunswick, New Jersey, United States", "es": "College Field (hoy el College Avenue Gymnasium), Rutgers, New Brunswick, Nueva Jersey, Estados Unidos" },
+          "text": {
+            "en": "Rutgers beat Princeton 6–4 in the first intercollegiate football game in the United States, played 25 a side with a round ball that could be kicked or batted but not carried.",
+            "es": "Rutgers venció 6-4 a Princeton en el primer partido de fútbol entre universidades de Estados Unidos, jugado 25 contra 25 con una pelota redonda que se podía patear o golpear, pero no llevar."
+          },
+          "details": {
+            "en": "Rutgers scored first when George Dixon and Stephen Gano drove the ball into Princeton's goal. Princeton drew level twice, but Rutgers kicked the last goals, following Leggett's advice to 'keep your kicks short and low'. The college paper, the Targum, described 'headlong running, wild shouting, and frantic kicking'. Because its rules were close to association football's, some historians call it an early soccer match rather than the first gridiron game; but the colleges that played it went on to create American football.",
+            "es": "Rutgers anotó primero cuando George Dixon y Stephen Gano metieron la pelota en el arco de Princeton. Princeton empató dos veces, pero Rutgers marcó los últimos goles siguiendo el consejo de Leggett: «patadas cortas y bajas». El periódico del colegio, el Targum, describió «carreras alocadas, gritos salvajes y patadas frenéticas». Como sus reglas se parecían a las del fútbol, algunos historiadores lo consideran un antiguo partido de fútbol más que el primer partido de fútbol americano; pero las universidades que lo jugaron terminaron creando el fútbol americano."
+          },
+          "facts": [
+            { "label": { "en": "Score", "es": "Resultado" }, "value": { "en": "Rutgers 6–4 Princeton", "es": "Rutgers 6-4 Princeton" } },
+            { "label": { "en": "Players", "es": "Jugadores" }, "value": { "en": "25 a side", "es": "25 por equipo" } },
+            { "label": { "en": "Crowd", "es": "Público" }, "value": { "en": "about 100", "es": "unas 100 personas" } }
+          ],
+          "wiki": { "en": "1869 Princeton vs. Rutgers football game", "es": "" }
+        },
+        {
+          "id": "princeton-rutgers-rematch-1869",
+          "name": { "en": "Princeton 8–0 Rutgers, 1869", "es": "Princeton 8-0 Rutgers, 1869" },
+          "type": "event",
+          "cat": "gridiron",
+          "at": [-74.6593, 40.3487],
+          "date": "1869-11-13",
+          "country": "USA",
+          "place": { "en": "Princeton, New Jersey, United States", "es": "Princeton, Nueva Jersey, Estados Unidos" },
+          "text": {
+            "en": "A week later Princeton won the return game 8–0 on a cow pasture at Princeton, under its own rules. The deciding third game was never played.",
+            "es": "Una semana después, Princeton ganó 8-0 la revancha en un potrero de Princeton, con sus propias reglas. El tercer partido, el decisivo, nunca se jugó."
+          },
+          "details": {
+            "en": "Loud home support and rules that suited Princeton's players helped the hosts. The Targum was gracious: 'If we must be beaten, we are glad to have such conquerors.' The colleges disagreed over the third game, and it was dropped. Because Princeton had scored more goals in the two games, it was later named national champion for 1869, a title Rutgers disputes, since both teams had won once.",
+            "es": "El ruidoso apoyo local y unas reglas que favorecían a sus jugadores ayudaron a los anfitriones. El Targum fue caballeroso: «Si hemos de ser vencidos, nos alegra tener tales vencedores». Las universidades no se pusieron de acuerdo sobre el tercer partido, y quedó en nada. Como Princeton había marcado más goles en los dos partidos, más tarde fue nombrado campeón nacional de 1869, un título que Rutgers discute, ya que ambos ganaron una vez."
+          },
+          "wiki": { "en": "Princeton Tigers football", "es": "" }
+        },
+        {
+          "id": "william-gummere",
+          "name": { "en": "William S. Gummere", "es": "William S. Gummere" },
+          "type": "person",
+          "cat": "gridiron",
+          "at": [-74.4535, 40.5040],
+          "life": ["1852", "1933"],
+          "date": "1869-11-06",
+          "country": "USA",
+          "place": { "en": "New Brunswick and Princeton, New Jersey, United States", "es": "New Brunswick y Princeton, Nueva Jersey, Estados Unidos" },
+          "text": {
+            "en": "Princeton's captain in 1869, who accepted Rutgers' challenge to the first college football game. He later became Chief Justice of New Jersey.",
+            "es": "El capitán de Princeton en 1869, que aceptó el desafío de Rutgers al primer partido de fútbol universitario. Más tarde fue presidente de la Corte Suprema de Nueva Jersey."
+          },
+          "details": {
+            "en": "Gummere was a student at the College of New Jersey, as Princeton was then called, and led its 25 players at New Brunswick and in the return game. He became a lawyer and served as Chief Justice of the New Jersey Supreme Court from 1901 until his death in 1933. His opposite number, William J. Leggett of Rutgers, became a minister of the Reformed Church.",
+            "es": "Gummere estudiaba en el College of New Jersey, como se llamaba entonces Princeton, y dirigió a sus 25 jugadores en New Brunswick y en la revancha. Se hizo abogado y presidió la Corte Suprema de Nueva Jersey desde 1901 hasta su muerte en 1933. Su rival, William J. Leggett, de Rutgers, se hizo pastor de la Iglesia Reformada."
+          },
+          "wiki": { "en": "William Stryker Gummere", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1874-05-15",
+      "title": { "en": "McGill comes to Harvard", "es": "McGill visita Harvard" },
+      "camera": { "lon": -72.6, "lat": 43.4, "zoom": 6 },
+      "text": {
+        "en": "In May 1874 McGill played Harvard at Cambridge, Massachusetts: one game by Harvard's kicking rules, one by McGill's rugby rules. Harvard preferred rugby, and the carrying game took root.",
+        "es": "En mayo de 1874, McGill jugó contra Harvard en Cambridge, Massachusetts: un partido con las reglas de patadas de Harvard y otro con las de rugby de McGill. Harvard prefirió el rugby, y el juego de llevar la pelota echó raíces."
+      },
+      "details": {
+        "en": "Harvard played the Boston game and had refused to join the meeting of October 1873 at which Columbia, Princeton, Rutgers and Yale agreed soccer-like rules, so it looked north for opponents. McGill's team came down from Montreal. On 14 May, on Jarvis Field, Harvard won the first game, under its own rules, 3–0. The next day the teams played McGill's rugby, with an oval ball, running with the ball and tackling, and drew 0–0. In October Harvard went to Montreal and won again under rugby rules. The Harvard men were won over. In 1875 they played Tufts, and on 13 November they persuaded Yale to meet them under 'concessionary rules', mostly rugby. Harvard won 4–0 at Hamilton Park in New Haven before about 2,000 spectators. Yale's players liked the new game, and students from Princeton who watched persuaded their college to take it up. Rugby, not soccer, became the root of American football.",
+        "es": "Harvard jugaba el juego de Boston y se había negado a asistir a la reunión de octubre de 1873 en la que Columbia, Princeton, Rutgers y Yale acordaron reglas parecidas a las del fútbol, así que buscó rivales en el norte. El equipo de McGill bajó desde Montreal. El 14 de mayo, en el Jarvis Field, Harvard ganó 3-0 el primer partido, con sus propias reglas. Al día siguiente jugaron al rugby de McGill, con pelota ovalada, carreras con la pelota y tacleos, y empataron 0-0. En octubre Harvard viajó a Montreal y volvió a ganar con reglas de rugby. Los de Harvard quedaron conquistados. En 1875 jugaron contra Tufts, y el 13 de noviembre convencieron a Yale de enfrentarse con «reglas de concesión», casi todas de rugby. Harvard ganó 4-0 en Hamilton Park, en New Haven, ante unos 2000 espectadores. A los jugadores de Yale les gustó el nuevo juego, y estudiantes de Princeton que lo vieron convencieron a su universidad de adoptarlo. El rugby, y no el fútbol, se convirtió en la raíz del fútbol americano."
+      },
+      "moves": [
+        {
+          "side": "rugby",
+          "by": "land",
+          "path": [[-73.5775, 45.505], [-73.35, 45.0], [-73.2, 44.48], [-72.58, 44.26], [-72.3, 43.65], [-71.9, 43.1], [-71.45, 42.75], [-71.1195, 42.3785]],
+          "label": { "en": "McGill takes rugby to Harvard (May 1874)", "es": "McGill lleva el rugby a Harvard (mayo de 1874)" }
+        },
+        {
+          "side": "rugby",
+          "by": "land",
+          "path": [[-71.1195, 42.3785], [-71.8, 42.26], [-72.59, 42.1], [-72.68, 41.76], [-72.9542, 41.3224]],
+          "label": { "en": "Harvard teaches Yale (1875)", "es": "Harvard le enseña a Yale (1875)" }
+        }
+      ],
+      "places": [
+        {
+          "id": "harvard-mcgill-1874",
+          "name": { "en": "Harvard–McGill, 1874", "es": "Harvard–McGill, 1874" },
+          "type": "event",
+          "cat": "gridiron",
+          "at": [-71.1195, 42.3785],
+          "date": "1874-05-15",
+          "country": "USA",
+          "place": { "en": "Jarvis Field, Harvard, Cambridge, Massachusetts, United States", "es": "Jarvis Field, Harvard, Cambridge, Massachusetts, Estados Unidos" },
+          "text": {
+            "en": "Two games on 14–15 May 1874: Harvard won 3–0 under its own rules, then drew 0–0 with McGill under rugby rules. Harvard adopted rugby, the root of American football.",
+            "es": "Dos partidos, el 14 y el 15 de mayo de 1874: Harvard ganó 3-0 con sus reglas y luego empató 0-0 con McGill con reglas de rugby. Harvard adoptó el rugby, la raíz del fútbol americano."
+          },
+          "details": {
+            "en": "Jarvis Field, Harvard's playing field from the 1870s, lay north of Harvard Yard, where Law School buildings stand today. Spectators paid to watch, a novelty for college sport. McGill's archive records that its players were so lost at Harvard's game that the first match ended quickly, while Harvard learned rugby's rules fast. Both universities now remember the series as a birth: Harvard of American football, McGill of its gift of rugby to the United States.",
+            "es": "El Jarvis Field, la cancha de Harvard desde la década de 1870, estaba al norte de Harvard Yard, donde hoy hay edificios de la Facultad de Derecho. El público pagó entrada, algo nuevo en el deporte universitario. El archivo de McGill cuenta que sus jugadores estaban tan perdidos con el juego de Harvard que el primer partido terminó rápido, mientras que Harvard aprendió enseguida las reglas del rugby. Ambas universidades recuerdan hoy la serie como un nacimiento: Harvard, del fútbol americano; McGill, de su regalo del rugby a Estados Unidos."
+          },
+          "facts": [
+            { "label": { "en": "14 May (Harvard rules)", "es": "14 de mayo (reglas de Harvard)" }, "value": { "en": "Harvard 3–0 McGill", "es": "Harvard 3-0 McGill" } },
+            { "label": { "en": "15 May (rugby rules)", "es": "15 de mayo (reglas de rugby)" }, "value": { "en": "Harvard 0–0 McGill", "es": "Harvard 0-0 McGill" } }
+          ],
+          "wiki": { "en": "1874 Harvard vs. McGill football game", "es": "" }
+        },
+        {
+          "id": "mcgill-harvard-montreal-1874",
+          "name": { "en": "Harvard in Montreal, 1874", "es": "Harvard en Montreal, 1874" },
+          "type": "event",
+          "cat": "canadian",
+          "at": [-73.5800, 45.5065],
+          "date": "1874-10",
+          "country": "CAN",
+          "place": { "en": "McGill University, Montreal, Quebec, Canada", "es": "Universidad McGill, Montreal, Quebec, Canadá" },
+          "text": {
+            "en": "In October 1874 Harvard played McGill in Montreal under rugby rules and won easily: the first time an American college team played abroad.",
+            "es": "En octubre de 1874, Harvard jugó contra McGill en Montreal con reglas de rugby y ganó con facilidad: fue la primera vez que un equipo universitario estadounidense jugó en el extranjero."
+          },
+          "details": {
+            "en": "The return game drew an even bigger crowd than the games in Cambridge. A composite photograph by the Montreal studio of William Notman shows the match with Mount Royal behind, and McGill's players in red-and-white striped jerseys. After 1874 the two countries' games shared rugby roots, but each went on changing the rules in its own way.",
+            "es": "La revancha atrajo aún más público que los partidos de Cambridge. Una fotografía compuesta del estudio montrealés de William Notman muestra el partido con el monte Royal al fondo y a los jugadores de McGill con camisetas a rayas rojas y blancas. Después de 1874, los juegos de ambos países compartían raíces en el rugby, pero cada uno siguió cambiando las reglas a su manera."
+          }
+        },
+        {
+          "id": "harvard-yale-1875",
+          "name": { "en": "Harvard–Yale, 1875", "es": "Harvard–Yale, 1875" },
+          "type": "event",
+          "cat": "gridiron",
+          "at": [-72.9542, 41.3224],
+          "date": "1875-11-13",
+          "country": "USA",
+          "place": { "en": "Hamilton Park, New Haven, Connecticut, United States", "es": "Hamilton Park, New Haven, Connecticut, Estados Unidos" },
+          "text": {
+            "en": "The first Harvard–Yale game, played under mostly rugby 'concessionary rules'. Harvard won 4–0, Yale took up the carrying game, and 'The Game' has been played almost every year since.",
+            "es": "El primer Harvard–Yale, jugado con «reglas de concesión» casi todas de rugby. Harvard ganó 4-0, Yale adoptó el juego de llevar la pelota y «The Game» se ha jugado casi todos los años desde entonces."
+          },
+          "details": {
+            "en": "About 2,000 people paid to watch at Hamilton Park, a fairground in New Haven. Yale's players, used to soccer-like rules, lost heavily but liked the new game. Among the spectators were Princeton students, who persuaded their college to adopt rugby rules in 1876. Harvard and Yale have met most years since in one of the oldest rivalries in American sport.",
+            "es": "Unas 2000 personas pagaron para verlo en Hamilton Park, un predio de ferias de New Haven. Los jugadores de Yale, acostumbrados a reglas parecidas a las del fútbol, perdieron por mucho, pero les gustó el nuevo juego. Entre los espectadores había estudiantes de Princeton, que convencieron a su universidad de adoptar las reglas del rugby en 1876. Harvard y Yale se han enfrentado casi todos los años desde entonces, en una de las rivalidades más antiguas del deporte estadounidense."
+          },
+          "wiki": { "en": "Harvard–Yale football rivalry", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1880",
+      "title": { "en": "Walter Camp's new game", "es": "El nuevo juego de Walter Camp" },
+      "camera": { "lon": -73.2, "lat": 41.6, "zoom": 7 },
+      "text": {
+        "en": "From 1876 the colleges played rugby, but Yale's Walter Camp kept changing it. In 1880 the scrum gave way to the line of scrimmage, and in 1882 came downs: rugby had become American football.",
+        "es": "Desde 1876 las universidades jugaban al rugby, pero Walter Camp, de Yale, no dejó de cambiarlo. En 1880 el scrum dio paso a la línea de scrimmage, y en 1882 llegaron los downs: el rugby se había convertido en fútbol americano."
+      },
+      "details": {
+        "en": "On 23 November 1876 delegates of Harvard, Princeton, Columbia and Yale met at the Massasoit House hotel in Springfield, Massachusetts, and adopted the rules of England's Rugby Football Union with a few changes. Harvard, Princeton and Columbia formed the Intercollegiate Football Association; Yale, which wanted 11 players a side instead of 15, joined only in 1879. Walter Camp, Yale's star halfback, came to the rules conventions as a student and kept coming for almost 50 years. In 1880 his proposals cut teams to 11 and replaced rugby's scrum with a scrimmage: one team kept the ball and put it in play by snapping it back to a quarterback. Teams could now hold the ball for ever, and in 1881 Princeton and Yale did just that in a dreary 0–0 draw. So in 1882 Camp brought in downs: three tries to gain five yards, or lose the ball. Lines were chalked across the field to measure the yards, and the 'gridiron' got its name. In 1883 Camp set numerical values for touchdowns, goals and safeties.",
+        "es": "El 23 de noviembre de 1876, delegados de Harvard, Princeton, Columbia y Yale se reunieron en el hotel Massasoit House de Springfield, Massachusetts, y adoptaron las reglas de la Rugby Football Union inglesa con algunos cambios. Harvard, Princeton y Columbia formaron la Asociación Intercolegial de Fútbol; Yale, que quería 11 jugadores por equipo en lugar de 15, recién se unió en 1879. Walter Camp, la estrella de Yale, asistió a las convenciones de reglas como estudiante y siguió asistiendo durante casi 50 años. En 1880, sus propuestas redujeron los equipos a 11 y reemplazaron el scrum del rugby por el scrimmage: un equipo conservaba la pelota y la ponía en juego pasándola hacia atrás a un quarterback, el mariscal de campo. Desde entonces un equipo podía quedarse con la pelota para siempre, y en 1881 Princeton y Yale lo hicieron en un aburrido empate 0-0. Por eso, en 1882 Camp introdujo los downs: tres intentos para avanzar cinco yardas o perder la pelota. Se trazaron líneas de cal a lo ancho de la cancha para medir las yardas, y de ahí el nombre de «gridiron» (parrilla). En 1883 Camp fijó cuántos puntos valían los touchdowns, los goles y los safeties."
+      },
+      "moves": [
+        {
+          "side": "rugby",
+          "by": "land",
+          "path": [[-72.9267, 41.3111], [-73.4, 41.1], [-74.0, 40.8], [-74.45, 40.5], [-74.6593, 40.3487]],
+          "label": { "en": "Princeton takes up rugby (1876)", "es": "Princeton adopta el rugby (1876)" }
+        }
+      ],
+      "places": [
+        {
+          "id": "intercollegiate-football-association",
+          "name": { "en": "Intercollegiate Football Association", "es": "Asociación Intercolegial de Fútbol (IFA)" },
+          "type": "institution",
+          "cat": "gridiron",
+          "at": [-72.5915, 42.1055],
+          "date": "1876-11-23",
+          "country": "USA",
+          "place": { "en": "Massasoit House, Springfield, Massachusetts, United States", "es": "Massasoit House, Springfield, Massachusetts, Estados Unidos" },
+          "text": {
+            "en": "Founded at the Massasoit House hotel in Springfield on 23 November 1876 by Harvard, Princeton and Columbia. It adopted rugby rules and ran the first college championship.",
+            "es": "Fundada en el hotel Massasoit House de Springfield el 23 de noviembre de 1876 por Harvard, Princeton y Columbia. Adoptó las reglas del rugby y organizó el primer campeonato universitario."
+          },
+          "details": {
+            "en": "Its first rule book was the Rugby Football Union's code, with American changes in scoring. Its championship game was played on Thanksgiving Day in the New York area, which made late November the high point of the season and turned college football into a public spectacle. Yale joined in 1879. The association's conventions at the Massasoit House, held year after year, became Walter Camp's workshop.",
+            "es": "Su primer reglamento fue el de la Rugby Football Union, con cambios estadounidenses en la puntuación. Su partido por el campeonato se jugaba el Día de Acción de Gracias en la zona de Nueva York, lo que convirtió a fines de noviembre en el punto culminante de la temporada y al fútbol universitario en un espectáculo público. Yale se sumó en 1879. Las convenciones de la asociación en la Massasoit House, celebradas año tras año, fueron el taller de Walter Camp."
+          },
+          "facts": [
+            { "label": { "en": "Founders", "es": "Fundadores" }, "value": { "en": "Harvard, Princeton, Columbia (Yale from 1879)", "es": "Harvard, Princeton, Columbia (Yale desde 1879)" } },
+            { "label": { "en": "Rules", "es": "Reglas" }, "value": { "en": "Rugby Football Union code, 15 a side", "es": "Reglamento de la Rugby Football Union, 15 por equipo" } }
+          ],
+          "wiki": { "en": "Intercollegiate Football Association", "es": "" }
+        },
+        {
+          "id": "walter-camp",
+          "name": { "en": "Walter Camp", "es": "Walter Camp" },
+          "type": "person",
+          "cat": "gridiron",
+          "at": [-72.9267, 41.3111],
+          "life": ["1859-04-07", "1925-03-14"],
+          "date": "1880",
+          "country": "USA",
+          "place": { "en": "Yale University, New Haven, Connecticut, United States", "es": "Universidad Yale, New Haven, Connecticut, Estados Unidos" },
+          "text": {
+            "en": "Yale player and coach called the 'father of American football'. His rules of 1880–1883 brought the line of scrimmage, 11-a-side teams, downs and points.",
+            "es": "Jugador y entrenador de Yale, llamado el «padre del fútbol americano». Sus reglas de 1880 a 1883 trajeron la línea de scrimmage, los equipos de 11, los downs y los puntos."
+          },
+          "details": {
+            "en": "Born in New Britain, Connecticut, Camp played halfback for Yale from 1876 and sat on the rules committees for nearly 50 years. Most of his changes turned rugby's random scrums into planned plays: with the scrimmage, one team kept the ball and could rehearse its moves. He coached Yale without pay while working for a clock company, which he later ran, wrote dozens of books and articles on the game and helped pick the first All-America teams from 1889. He died in New York in 1925, during the annual rules meeting.",
+            "es": "Nacido en New Britain, Connecticut, Camp jugó para Yale desde 1876 y formó parte de los comités de reglas durante casi 50 años. Casi todos sus cambios convirtieron los scrums azarosos del rugby en jugadas planeadas: con el scrimmage, un equipo conservaba la pelota y podía ensayar sus movimientos. Entrenó a Yale sin sueldo mientras trabajaba en una fábrica de relojes, que luego dirigió, escribió decenas de libros y artículos sobre el juego y ayudó a elegir los primeros equipos All-America desde 1889. Murió en Nueva York en 1925, durante la reunión anual de reglas."
+          },
+          "facts": [
+            { "label": { "en": "Line of scrimmage", "es": "Línea de scrimmage" }, "value": { "en": "1880", "es": "1880" } },
+            { "label": { "en": "Downs", "es": "Downs" }, "value": { "en": "1882", "es": "1882" } },
+            { "label": { "en": "Points for scores", "es": "Valor de las anotaciones" }, "value": { "en": "1883", "es": "1883" } }
+          ],
+          "wiki": { "en": "Walter Camp", "es": "Walter Camp" }
+        },
+        {
+          "id": "line-of-scrimmage-1880",
+          "name": { "en": "The line of scrimmage", "es": "La línea de scrimmage" },
+          "type": "event",
+          "cat": "gridiron",
+          "at": [-72.5928, 42.1064],
+          "date": "1880",
+          "country": "USA",
+          "place": { "en": "Rules convention, Springfield, Massachusetts, United States", "es": "Convención de reglas, Springfield, Massachusetts, Estados Unidos" },
+          "text": {
+            "en": "In 1880 the rules convention adopted Camp's scrimmage: instead of a rugby scrum, one team kept the ball and snapped it back to start each play. Teams were cut from 15 to 11.",
+            "es": "En 1880, la convención de reglas adoptó el scrimmage de Camp: en lugar de un scrum de rugby, un equipo conservaba la pelota y la pasaba hacia atrás para iniciar cada jugada. Los equipos bajaron de 15 a 11 jugadores."
+          },
+          "details": {
+            "en": "In a rugby scrum both packs push for the ball. Under the new rule the team in possession kept it, which let it plan its plays in advance: the birth of the set play and of the quarterback, who took the snap. It also created a problem, because nothing forced a team to give the ball up. In the 1881 Princeton–Yale game both sides simply held on to it, and the 'block game' ended 0–0. The answer was the rule of downs.",
+            "es": "En un scrum de rugby, los dos grupos de delanteros empujan para ganar la pelota. Con la nueva regla, el equipo que la tenía la conservaba, lo que le permitía planear sus jugadas de antemano: así nacieron la jugada preparada y el quarterback, que recibía el balón. También creó un problema, porque nada obligaba a un equipo a ceder la pelota. En el Princeton–Yale de 1881, ambos simplemente se aferraron a ella, y el «partido bloqueado» terminó 0-0. La solución fue la regla de los downs."
+          },
+          "wiki": { "en": "Line of scrimmage", "es": "Línea de scrimmage" }
+        },
+        {
+          "id": "downs-1882",
+          "name": { "en": "Downs", "es": "Los downs" },
+          "type": "event",
+          "cat": "gridiron",
+          "at": [-72.5903, 42.1047],
+          "date": "1882",
+          "country": "USA",
+          "place": { "en": "Rules convention, Springfield, Massachusetts, United States", "es": "Convención de reglas, Springfield, Massachusetts, Estados Unidos" },
+          "text": {
+            "en": "From 1882 a team had three downs, or tries, to gain five yards or lose the ball. Four downs to gain ten yards came in 1912 and are still the rule in American football.",
+            "es": "Desde 1882, un equipo tenía tres downs, o intentos, para avanzar cinco yardas o perder la pelota. Los cuatro downs para avanzar diez yardas llegaron en 1912 y siguen siendo la regla del fútbol americano."
+          },
+          "details": {
+            "en": "To measure the yards, fields were marked with lines every five yards, so the pitch looked like a gridiron, which gave the game one of its names. In 1906 the distance went up to ten yards in three downs. In 1912 teams got a fourth down, the field took its modern length of 100 yards with end zones behind each goal line, and a touchdown became worth six points. Canada kept three downs.",
+            "es": "Para medir las yardas, las canchas se marcaron con líneas cada cinco yardas y pasaron a parecer una parrilla, el «gridiron» que dio al juego uno de sus nombres. En 1906 la distancia subió a diez yardas en tres downs. En 1912 los equipos ganaron un cuarto down, la cancha adoptó su largo actual de 100 yardas con zonas de anotación detrás de cada línea de gol, y el touchdown pasó a valer seis puntos. Canadá conservó los tres downs."
+          },
+          "wiki": { "en": "Down (gridiron football)", "es": "Down (fútbol americano)" }
+        }
+      ]
+    },
+    {
+      "date": "1892-11-12",
+      "title": { "en": "The first paid player", "es": "El primer jugador pagado" },
+      "camera": { "lon": -80.0, "lat": 40.45, "zoom": 11 },
+      "text": {
+        "en": "On 12 November 1892 the Allegheny Athletic Association paid the former Yale star Pudge Heffelfinger $500 to play one game in Pittsburgh. It is the first proof of professional football.",
+        "es": "El 12 de noviembre de 1892, la Allegheny Athletic Association le pagó 500 dólares a Pudge Heffelfinger, exestrella de Yale, para jugar un partido en Pittsburgh. Es la primera prueba del fútbol americano profesional."
+      },
+      "details": {
+        "en": "In the 1890s football spread from the colleges to athletic clubs, which were supposed to be amateur. In Pittsburgh the Allegheny Athletic Association and the Pittsburgh Athletic Club were bitter rivals. Before their second game of the season, both tried to hire William 'Pudge' Heffelfinger, a three-time All-American guard at Yale, who refused to play for less than $500. Allegheny paid. At Recreation Park he forced a fumble, picked up the ball and ran 25 yards for the only touchdown, then worth four points: Allegheny won 4–0. The club's expense sheet, signed by its manager O. D. Thompson, records a 'game performance bonus to W. Heffelfinger for playing (cash) $500', and shows that the club still made a profit of $621. The sheet came to light about 80 years later; the Pro Football Hall of Fame calls it 'pro football's birth certificate'. Others may have been paid earlier in secret, but this is the earliest proof. Soon small towns in Pennsylvania and Ohio had paid teams of their own.",
+        "es": "En la década de 1890, el fútbol americano pasó de las universidades a los clubes atléticos, que en teoría eran amateurs. En Pittsburgh, la Allegheny Athletic Association y el Pittsburgh Athletic Club eran rivales encarnizados. Antes de su segundo partido de la temporada, ambos intentaron contratar a William «Pudge» Heffelfinger, tres veces All-American como guardia en Yale, que se negó a jugar por menos de 500 dólares. Allegheny pagó. En Recreation Park forzó un fumble, levantó la pelota y corrió 25 yardas para el único touchdown, que entonces valía cuatro puntos: Allegheny ganó 4-0. La hoja de gastos del club, firmada por su gerente, O. D. Thompson, registra una «prima por actuación a W. Heffelfinger por jugar (en efectivo) 500 dólares», y muestra que el club aun así ganó 621 dólares. La hoja salió a la luz unos 80 años después; el Salón de la Fama del Fútbol Americano Profesional la llama «la partida de nacimiento del fútbol profesional». Quizá otros cobraron antes en secreto, pero esta es la prueba más antigua. Pronto, pueblos de Pensilvania y Ohio tuvieron sus propios equipos pagados."
+      },
+      "places": [
+        {
+          "id": "pudge-heffelfinger",
+          "name": { "en": "Pudge Heffelfinger", "es": "Pudge Heffelfinger" },
+          "type": "person",
+          "cat": "gridiron",
+          "at": [-80.0180, 40.4552],
+          "life": ["1867-12-20", "1954-04-02"],
+          "date": "1892-11-12",
+          "country": "USA",
+          "place": { "en": "Recreation Park, Pittsburgh, Pennsylvania, United States", "es": "Recreation Park, Pittsburgh, Pensilvania, Estados Unidos" },
+          "text": {
+            "en": "A giant Yale guard from Minneapolis, three times an All-American, who in 1892 became the first known professional football player.",
+            "es": "Un gigantesco guardia de Yale nacido en Minneapolis, tres veces All-American, que en 1892 se convirtió en el primer jugador profesional de fútbol americano conocido."
+          },
+          "details": {
+            "en": "Heffelfinger played for Yale from 1888 to 1891, when Yale lost hardly a game, and he is credited with being one of the first linemen to pull out of the line to lead the runner. After college he played for athletic clubs in Chicago, which is how Pittsburgh's rivals came to bid for him. He later coached and kept turning out for charity games long after his playing days. He was elected to the College Football Hall of Fame in 1951.",
+            "es": "Heffelfinger jugó para Yale de 1888 a 1891, cuando Yale casi no perdía, y se le atribuye haber sido uno de los primeros linieros en salir de la línea para abrirle paso al corredor. Después de la universidad jugó para clubes atléticos de Chicago, y así fue como los rivales de Pittsburgh se lo disputaron. Más tarde fue entrenador y siguió jugando partidos a beneficio mucho después de retirarse. Entró en el Salón de la Fama del Fútbol Americano Universitario en 1951."
+          },
+          "wiki": { "en": "Pudge Heffelfinger", "es": "William Heffelfinger" }
+        },
+        {
+          "id": "allegheny-pittsburgh-1892",
+          "name": { "en": "Allegheny 4–0 Pittsburgh, 1892", "es": "Allegheny 4-0 Pittsburgh, 1892" },
+          "type": "event",
+          "cat": "gridiron",
+          "at": [-80.0186, 40.4547],
+          "date": "1892-11-12",
+          "country": "USA",
+          "place": { "en": "Recreation Park, Allegheny (now Pittsburgh's North Side), Pennsylvania, United States", "es": "Recreation Park, Allegheny (hoy el North Side de Pittsburgh), Pensilvania, Estados Unidos" },
+          "text": {
+            "en": "The return match between Pittsburgh's two leading athletic clubs, won by the Allegheny Athletic Association with a touchdown by its hired star.",
+            "es": "La revancha entre los dos principales clubes atléticos de Pittsburgh, ganada por la Allegheny Athletic Association con un touchdown de su estrella contratada."
+          },
+          "details": {
+            "en": "The two clubs had met earlier that autumn amid charges that each was paying players. For the return game, the Pittsburgh club offered Heffelfinger and his Yale team-mate Knowlton Ames $250 each; Ames said no, and Heffelfinger held out for $500, which Allegheny paid. The game drew a big crowd and heavy betting. A Pennsylvania state historical marker near the site of Recreation Park now records it as the birth of professional football.",
+            "es": "Los dos clubes se habían enfrentado ese mismo otoño entre acusaciones mutuas de pagar a sus jugadores. Para la revancha, el club de Pittsburgh les ofreció 250 dólares a Heffelfinger y a su compañero de Yale Knowlton Ames; Ames dijo que no, y Heffelfinger exigió 500 dólares, que pagó Allegheny. El partido atrajo mucho público y muchas apuestas. Un cartel histórico del estado de Pensilvania cerca del lugar donde estaba Recreation Park lo recuerda hoy como el nacimiento del fútbol americano profesional."
+          },
+          "facts": [
+            { "label": { "en": "Score", "es": "Resultado" }, "value": { "en": "Allegheny Athletic Association 4–0 Pittsburgh Athletic Club", "es": "Allegheny Athletic Association 4-0 Pittsburgh Athletic Club" } }
+          ],
+          "wiki": { "en": "Allegheny Athletic Association", "es": "" }
+        },
+        {
+          "id": "allegheny-expense-sheet",
+          "name": { "en": "Allegheny's expense sheet", "es": "La hoja de gastos de Allegheny" },
+          "type": "work",
+          "cat": "gridiron",
+          "at": [-80.0175, 40.4542],
+          "date": "1892-11-12",
+          "country": "USA",
+          "by": { "en": "O. D. Thompson, Allegheny Athletic Association", "es": "O. D. Thompson, Allegheny Athletic Association" },
+          "place": { "en": "Pittsburgh, Pennsylvania (now at the Pro Football Hall of Fame, Canton, Ohio)", "es": "Pittsburgh, Pensilvania (hoy en el Salón de la Fama del Fútbol Americano Profesional, Canton, Ohio)" },
+          "text": {
+            "en": "The club ledger that records a cash 'game performance bonus' of $500 to Heffelfinger: the earliest firm evidence that a footballer was paid to play.",
+            "es": "El libro de cuentas del club que registra una «prima por actuación» de 500 dólares en efectivo a Heffelfinger: la prueba firme más antigua de que un jugador cobró por jugar."
+          },
+          "details": {
+            "en": "Clubs that paid players kept quiet about it, because amateur bodies could ban them. Before the sheet came to light, historians had named John Brallier, paid $10 and expenses by Latrobe in 1895, as the first professional. The same records show that Allegheny also paid Ben 'Sport' Donnelly $250 for one game a week later. The Pro Football Hall of Fame displays the sheet as 'pro football's birth certificate'.",
+            "es": "Los clubes que pagaban a sus jugadores lo mantenían en secreto, porque los organismos amateurs podían sancionarlos. Antes de que apareciera la hoja, los historiadores consideraban primer profesional a John Brallier, a quien Latrobe pagó 10 dólares y gastos en 1895. Los mismos registros muestran que Allegheny también le pagó 250 dólares a Ben «Sport» Donnelly por un partido una semana después. El Salón de la Fama la exhibe como «la partida de nacimiento del fútbol profesional»."
+          },
+          "facts": [
+            { "label": { "en": "Payment", "es": "Pago" }, "value": { "en": "$500 in cash", "es": "500 dólares en efectivo" } },
+            { "label": { "en": "Club's profit on the game", "es": "Ganancia del club en el partido" }, "value": { "en": "$621", "es": "621 dólares" } }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "1905-10-09",
+      "title": { "en": "Football in crisis", "es": "El fútbol americano en crisis" },
+      "camera": { "lon": -75.0, "lat": 40.6, "zoom": 6 },
+      "text": {
+        "en": "Mass plays like the flying wedge made football brutal: in 1905 at least 18 people died. On 9 October President Theodore Roosevelt called college leaders to the White House to save the game.",
+        "es": "Las jugadas en masa como la cuña voladora volvieron brutal el juego: en 1905 murieron al menos 18 personas. El 9 de octubre, el presidente Theodore Roosevelt citó a dirigentes universitarios en la Casa Blanca para salvarlo."
+      },
+      "details": {
+        "en": "Once a team could keep the ball, it learned to send its players forward together in tight formations, with the runner protected inside. Harvard's flying wedge of 1892, a V of players launched at full speed, was soon banned, but other mass plays stayed. Players wore little padding, and gang tackling, punching and slugging were common. The count for 1905 was 18 deaths, three of them college players and most of the rest schoolboys, and 149 serious injuries; counts vary. Some colleges dropped the game, and Columbia stopped playing until 1915. Roosevelt, who loved football and whose son was playing for Harvard's freshmen, met men from Harvard, Yale and Princeton, Walter Camp among them, and asked them to set an example of fair play. In December New York University's chancellor, Henry MacCracken, called the colleges to meetings in New York, and on 28 December 62 schools formed the Intercollegiate Athletic Association of the United States, renamed the National Collegiate Athletic Association (NCAA) in 1910. Its rules for 1906 doubled the distance to gain to ten yards and legalised the forward pass.",
+        "es": "Cuando un equipo pudo conservar la pelota, aprendió a lanzar a sus jugadores juntos en formaciones cerradas, con el corredor protegido adentro. La cuña voladora de Harvard de 1892, una V de jugadores lanzada a toda velocidad, pronto se prohibió, pero otras jugadas en masa siguieron. Los jugadores casi no llevaban protecciones, y eran comunes los tacleos en grupo, los puñetazos y los golpes. El recuento de 1905 fue de 18 muertos, tres de ellos universitarios y la mayoría de los demás escolares, y 149 heridos graves; las cifras varían. Algunas universidades abandonaron el juego, y Columbia dejó de jugar hasta 1915. Roosevelt, que amaba el fútbol americano y cuyo hijo jugaba en el equipo de primer año de Harvard, se reunió con representantes de Harvard, Yale y Princeton, entre ellos Walter Camp, y les pidió que dieran el ejemplo del juego limpio. En diciembre, el rector de la Universidad de Nueva York, Henry MacCracken, convocó a las universidades a reuniones en Nueva York, y el 28 de diciembre 62 instituciones formaron la Asociación Atlética Intercolegial de Estados Unidos, rebautizada Asociación Nacional Deportiva Universitaria (NCAA) en 1910. Sus reglas de 1906 duplicaron la distancia a avanzar, a diez yardas, y legalizaron el pase adelantado."
+      },
+      "places": [
+        {
+          "id": "flying-wedge",
+          "name": { "en": "The flying wedge", "es": "La cuña voladora" },
+          "type": "event",
+          "cat": "gridiron",
+          "at": [-72.5960, 42.1130],
+          "date": "1892-11-19",
+          "country": "USA",
+          "place": { "en": "Harvard–Yale game, Springfield, Massachusetts, United States", "es": "Partido Harvard–Yale, Springfield, Massachusetts, Estados Unidos" },
+          "text": {
+            "en": "Harvard's surprise play of 1892: its players formed a V and ran at full speed into the defence, with the ball carrier inside. It was soon banned, but mass plays went on.",
+            "es": "La jugada sorpresa de Harvard en 1892: sus jugadores formaban una V y corrían a toda velocidad contra la defensa, con el portador de la pelota adentro. Pronto se prohibió, pero las jugadas en masa siguieron."
+          },
+          "details": {
+            "en": "It was designed by Lorin F. Deland, a Boston businessman who had never played football and studied Napoleon's tactics. Harvard sprang it on Yale at the start of the second half of their game in Springfield, and other teams soon copied it. Because the wedge gathered speed before it hit, it caused terrible injuries, and the rule makers outlawed it within two seasons. Mass formations without the running start survived until the reforms of 1906 and 1910.",
+            "es": "La ideó Lorin F. Deland, un empresario de Boston que nunca había jugado al fútbol americano y estudiaba las tácticas de Napoleón. Harvard sorprendió con ella a Yale al comienzo del segundo tiempo de su partido en Springfield, y otros equipos la copiaron enseguida. Como la cuña tomaba velocidad antes del choque, causaba lesiones terribles, y los reglamentadores la prohibieron en dos temporadas. Las formaciones en masa sin carrera previa sobrevivieron hasta las reformas de 1906 y 1910."
+          },
+          "wiki": { "en": "Flying wedge", "es": "Cuña (formación)" }
+        },
+        {
+          "id": "white-house-meeting-1905",
+          "name": { "en": "The White House meeting, 1905", "es": "La reunión en la Casa Blanca, 1905" },
+          "type": "event",
+          "cat": "gridiron",
+          "at": [-77.0367, 38.8978],
+          "date": "1905-10-09",
+          "country": "USA",
+          "place": { "en": "White House, Washington, D.C., United States", "es": "Casa Blanca, Washington D. C., Estados Unidos" },
+          "text": {
+            "en": "On 9 October 1905 Roosevelt met men from Harvard, Yale and Princeton and urged them to keep football clean. It was the first step towards the reforms of 1906.",
+            "es": "El 9 de octubre de 1905, Roosevelt se reunió con representantes de Harvard, Yale y Princeton y les pidió mantener limpio el fútbol americano. Fue el primer paso hacia las reformas de 1906."
+          },
+          "details": {
+            "en": "After the meeting the colleges' men signed a statement promising to keep to the spirit as well as the letter of the rules. The season that followed was as violent as ever, and Harvard's president, Charles Eliot, wanted the game abolished. Real change came only when the colleges met in December and formed a new body to write the rules. The legend that Roosevelt threatened to ban football outright is not supported by the record of the meeting.",
+            "es": "Tras la reunión, los representantes de las universidades firmaron una declaración en la que prometían respetar el espíritu y la letra de las reglas. La temporada siguiente fue tan violenta como siempre, y el presidente de Harvard, Charles Eliot, quería abolir el juego. El cambio real llegó recién cuando las universidades se reunieron en diciembre y crearon un nuevo organismo para redactar las reglas. La leyenda de que Roosevelt amenazó con prohibir el fútbol americano no se apoya en lo que se sabe de la reunión."
+          },
+          "wiki": { "en": "White House", "es": "Casa Blanca" }
+        },
+        {
+          "id": "theodore-roosevelt",
+          "name": { "en": "Theodore Roosevelt", "es": "Theodore Roosevelt" },
+          "type": "person",
+          "cat": "gridiron",
+          "at": [-77.0358, 38.8972],
+          "life": ["1858-10-27", "1919-01-06"],
+          "date": "1905-10-09",
+          "country": "USA",
+          "place": { "en": "Washington, D.C., United States", "es": "Washington D. C., Estados Unidos" },
+          "text": {
+            "en": "The 26th president of the United States, a lover of rough sport, who pressed the colleges in 1905 to reform football rather than see it banned.",
+            "es": "El 26.º presidente de Estados Unidos, amante de los deportes rudos, que en 1905 presionó a las universidades para que reformaran el fútbol americano en lugar de verlo prohibido."
+          },
+          "details": {
+            "en": "Roosevelt believed football built character, and his son Theodore Jr. was hurt playing for Harvard's freshmen that very autumn. His invitation brought the leaders of the three biggest football colleges to the White House, and he kept writing to Walter Camp and others afterwards. Historians credit his pressure, and the public mood it reflected, with the reforms of 1906 that created the NCAA and the forward pass.",
+            "es": "Roosevelt creía que el fútbol americano formaba el carácter, y su hijo Theodore Jr. se lesionó jugando para el equipo de primer año de Harvard ese mismo otoño. Su invitación llevó a la Casa Blanca a los dirigentes de las tres grandes universidades del fútbol americano, y después siguió escribiéndose con Walter Camp y otros. Los historiadores atribuyen a su presión, y al clima público que reflejaba, las reformas de 1906 que crearon la NCAA y el pase adelantado."
+          },
+          "wiki": { "en": "Theodore Roosevelt", "es": "Theodore Roosevelt" }
+        },
+        {
+          "id": "ncaa",
+          "name": { "en": "National Collegiate Athletic Association (NCAA)", "es": "Asociación Nacional Deportiva Universitaria (NCAA)" },
+          "type": "institution",
+          "cat": "gridiron",
+          "at": [-73.9857, 40.7484],
+          "date": "1905-12-28",
+          "country": "USA",
+          "place": { "en": "New York City, United States (today based in Indianapolis)", "es": "Ciudad de Nueva York, Estados Unidos (hoy con sede en Indianápolis)" },
+          "text": {
+            "en": "Founded in New York on 28 December 1905 by 62 colleges as the Intercollegiate Athletic Association of the United States. Renamed the NCAA in 1910, it now runs college sport.",
+            "es": "Fundada en Nueva York el 28 de diciembre de 1905 por 62 universidades como Asociación Atlética Intercolegial de Estados Unidos. Rebautizada NCAA en 1910, hoy dirige el deporte universitario."
+          },
+          "details": {
+            "en": "It grew out of two conferences called by Henry MacCracken of New York University after the deadly 1905 season, and was formally constituted on 31 March 1906. Its rules committee joined Camp's old committee to write the rules of 1906. Today the NCAA governs sport at about 1,100 colleges and universities. For most of its history it forbade any payment to student athletes; only since 2021 may they earn money from their name and image.",
+            "es": "Nació de dos conferencias convocadas por Henry MacCracken, de la Universidad de Nueva York, tras la mortífera temporada de 1905, y se constituyó formalmente el 31 de marzo de 1906. Su comité de reglas se unió al antiguo comité de Camp para redactar las reglas de 1906. Hoy la NCAA rige el deporte en unas 1100 universidades. Durante casi toda su historia prohibió cualquier pago a los atletas estudiantes; recién desde 2021 pueden ganar dinero con su nombre e imagen."
+          },
+          "facts": [
+            { "label": { "en": "Founded", "es": "Fundación" }, "value": { "en": "28 December 1905, by 62 schools", "es": "28 de diciembre de 1905, por 62 instituciones" } },
+            { "label": { "en": "Present name", "es": "Nombre actual" }, "value": { "en": "since 29 December 1910", "es": "desde el 29 de diciembre de 1910" } }
+          ],
+          "wiki": { "en": "National Collegiate Athletic Association", "es": "National Collegiate Athletic Association" }
+        }
+      ]
+    },
+    {
+      "date": "1906-09-05",
+      "title": { "en": "The forward pass", "es": "El pase adelantado" },
+      "camera": { "lon": -83.5, "lat": 42.0, "zoom": 4.5 },
+      "text": {
+        "en": "The new rules of 1906 allowed the forward pass. On 5 September Saint Louis University's Bradbury Robinson threw the first legal one, in a game at Waukesha, Wisconsin.",
+        "es": "Las nuevas reglas de 1906 permitieron el pase adelantado. El 5 de septiembre, Bradbury Robinson, de la Universidad de Saint Louis, lanzó el primero legal, en un partido en Waukesha, Wisconsin."
+      },
+      "details": {
+        "en": "The reformers hoped that passing would open up the game and break up the deadly mass plays. At first it was hedged with penalties: an incomplete pass cost 15 yards, a pass that hit the ground untouched went to the defence, and passes could not cross the line within five yards of the centre. Saint Louis coach Eddie Cochems built his team around it. In its opening game, against Carroll College, Robinson's first pass fell incomplete and lost the ball, but his second, a throw of about 20 yards to Jack Schneider, broke a scoreless tie and led to a touchdown; Saint Louis won 22–0. Cochems and others developed the overhand spiral throw, and from 1907 Pop Warner's Carlisle team passed often and well. By 1913 the worst restrictions had gone, and on 1 November that year little-known Notre Dame stunned Army 35–13 at West Point with passes from Gus Dorais to Knute Rockne. The pass became the heart of American football.",
+        "es": "Los reformadores esperaban que el pase abriera el juego y terminara con las mortíferas jugadas en masa. Al principio tenía muchas trabas: un pase incompleto costaba 15 yardas, un pase que tocaba el suelo sin que nadie lo tocara pasaba a la defensa, y los pases no podían cruzar la línea a menos de cinco yardas del centro. El entrenador de Saint Louis, Eddie Cochems, armó su equipo en torno al pase. En el primer partido, contra el Carroll College, el primer pase de Robinson cayó incompleto y les costó la pelota, pero el segundo, un lanzamiento de unas 20 yardas a Jack Schneider, rompió el empate sin goles y llevó a un touchdown; Saint Louis ganó 22-0. Cochems y otros desarrollaron el lanzamiento en espiral por encima del hombro, y desde 1907 el equipo de Carlisle de Pop Warner pasaba seguido y bien. Para 1913 habían desaparecido las peores restricciones, y el 1 de noviembre de ese año el poco conocido Notre Dame sorprendió 35-13 a Army en West Point con pases de Gus Dorais a Knute Rockne. El pase se convirtió en el corazón del fútbol americano."
+      },
+      "places": [
+        {
+          "id": "bradbury-robinson",
+          "name": { "en": "Bradbury Robinson", "es": "Bradbury Robinson" },
+          "type": "person",
+          "cat": "gridiron",
+          "at": [-88.2285, 43.0048],
+          "life": ["1884-02-01", "1949-03-07"],
+          "date": "1906-09-05",
+          "country": "USA",
+          "place": { "en": "Waukesha, Wisconsin, United States", "es": "Waukesha, Wisconsin, Estados Unidos" },
+          "text": {
+            "en": "Saint Louis University's halfback, generally credited with throwing the first legal forward pass in American football, on 5 September 1906.",
+            "es": "El corredor de la Universidad de Saint Louis, a quien se suele atribuir el primer pase adelantado legal del fútbol americano, el 5 de septiembre de 1906."
+          },
+          "details": {
+            "en": "Born in Bellevue, Ohio, Robinson had big hands and could throw a spiral, which made him the right man for coach Eddie Cochems's plan. Newspapers called the new weapon the 'projectile pass'. Robinson later became a doctor. Other teams claimed early passes in 1906 as well, but his is the one historians most often cite.",
+            "es": "Nacido en Bellevue, Ohio, Robinson tenía manos grandes y sabía lanzar en espiral, lo que lo convirtió en el hombre ideal para el plan del entrenador Eddie Cochems. Los diarios llamaron a la nueva arma el «pase proyectil». Robinson se hizo médico más tarde. Otros equipos también reclamaron pases tempranos en 1906, pero el suyo es el que los historiadores citan con más frecuencia."
+          },
+          "wiki": { "en": "Bradbury Robinson", "es": "" }
+        },
+        {
+          "id": "first-forward-pass-1906",
+          "name": { "en": "Saint Louis 22–0 Carroll, 1906", "es": "Saint Louis 22-0 Carroll, 1906" },
+          "type": "event",
+          "cat": "gridiron",
+          "at": [-88.2278, 43.0039],
+          "date": "1906-09-05",
+          "country": "USA",
+          "place": { "en": "Carroll College (now Carroll University), Waukesha, Wisconsin, United States", "es": "Carroll College (hoy Carroll University), Waukesha, Wisconsin, Estados Unidos" },
+          "text": {
+            "en": "The game of the first legal forward pass: Robinson's 20-yard throw to Jack Schneider broke a scoreless tie, and Saint Louis won 22–0.",
+            "es": "El partido del primer pase adelantado legal: el lanzamiento de 20 yardas de Robinson a Jack Schneider rompió el empate sin goles, y Saint Louis ganó 22-0."
+          },
+          "details": {
+            "en": "The first attempt fell to the ground, which under the 1906 rules handed the ball to Carroll. The second was caught, and Saint Louis went on to score. Few people outside Wisconsin and Missouri noticed at the time; the pass became famous only as bigger teams learned to use it.",
+            "es": "El primer intento cayó al suelo, lo que según las reglas de 1906 le dio la pelota a Carroll. El segundo fue atrapado, y Saint Louis terminó anotando. En ese momento pocos se enteraron fuera de Wisconsin y Misuri; el pase se hizo famoso recién cuando los equipos grandes aprendieron a usarlo."
+          },
+          "wiki": { "en": "Forward pass", "es": "Pase adelantado" }
+        },
+        {
+          "id": "notre-dame-army-1913",
+          "name": { "en": "Notre Dame 35–13 Army, 1913", "es": "Notre Dame 35-13 Army, 1913" },
+          "type": "event",
+          "cat": "gridiron",
+          "at": [-73.9590, 41.3923],
+          "date": "1913-11-01",
+          "country": "USA",
+          "place": { "en": "The Plain, West Point, New York, United States", "es": "The Plain, West Point, Nueva York, Estados Unidos" },
+          "text": {
+            "en": "Little-known Notre Dame beat mighty Army with forward passes: Gus Dorais completed 14 of 17 for 243 yards, several to his end, Knute Rockne. The upset made the pass famous.",
+            "es": "El poco conocido Notre Dame venció al poderoso Army con pases adelantados: Gus Dorais completó 14 de 17 para 243 yardas, varios a su receptor, Knute Rockne. La sorpresa hizo famoso el pase."
+          },
+          "details": {
+            "en": "Dorais and Rockne had practised passing on the beach during a summer job at Cedar Point, Ohio. Their win made Notre Dame a national name, and Rockne later became its legendary coach. Historians such as Sally Jenkins stress that the game did not invent the passing attack: Carlisle and others had used it for years. What was new was a big upset in front of the eastern press.",
+            "es": "Dorais y Rockne habían practicado pases en la playa durante un trabajo de verano en Cedar Point, Ohio. Su victoria hizo famoso a Notre Dame en todo el país, y Rockne llegó a ser su legendario entrenador. Historiadores como Sally Jenkins subrayan que ese partido no inventó el juego de pases: Carlisle y otros lo usaban desde hacía años. Lo nuevo fue una gran sorpresa ante la prensa del este."
+          },
+          "wiki": { "en": "Knute Rockne", "es": "Knute Rockne" }
+        }
+      ]
+    },
+    {
+      "date": "1909-12-04",
+      "title": { "en": "Canada's own game", "es": "Un juego propio para Canadá" },
+      "camera": { "lon": -77.5, "lat": 44.6, "zoom": 6 },
+      "text": {
+        "en": "Canadian football went its own way. The Burnside rules of 1903 cut teams to 12 and brought in the snap and downs, and on 4 December 1909 the University of Toronto won the first Grey Cup.",
+        "es": "El fútbol canadiense siguió su propio camino. Las reglas Burnside de 1903 redujeron los equipos a 12 y trajeron el snap y los downs, y el 4 de diciembre de 1909 la Universidad de Toronto ganó la primera Grey Cup."
+      },
+      "details": {
+        "en": "Canada's rugby clubs organised early. The Quebec Rugby Football Union was formed in 1882 and the Ontario union in January 1883, and a national body, re-formed in 1891 as the Canadian Rugby Union, ran a Dominion championship. In Ontario players were drawn to the American changes. In 1903 the Ontario Rugby Football Union adopted the Burnside rules, named after the University of Toronto captain Thrift Burnside: 12 players a side, a snap-back to start each play instead of a scrum, and ten yards to gain in three downs. The Quebec and university unions held out for a few years, and the national final sometimes had to be played half under one code and half under another, but the new style won. In 1909 the Governor General, Earl Grey, gave a trophy for the amateur football championship of Canada. The first Grey Cup game, at Rosedale Field in Toronto on 4 December 1909, was won by the University of Toronto, 26–6 over Parkdale Canoe Club, before 3,807 fans. The cup itself was not ready on the day.",
+        "es": "Los clubes de rugby de Canadá se organizaron temprano. La Unión de Rugby Football de Quebec se formó en 1882 y la de Ontario en enero de 1883, y un organismo nacional, refundado en 1891 como Unión Canadiense de Rugby, organizaba un campeonato del Dominio. En Ontario, a los jugadores les atraían los cambios estadounidenses. En 1903 la Unión de Rugby Football de Ontario adoptó las reglas Burnside, que llevaban el nombre del capitán de la Universidad de Toronto, Thrift Burnside: 12 jugadores por equipo, un snap hacia atrás para empezar cada jugada en lugar del scrum, y diez yardas para avanzar en tres downs. Las uniones de Quebec y de las universidades resistieron algunos años, y a veces la final nacional se jugaba un tiempo con un reglamento y otro tiempo con otro, pero el nuevo estilo se impuso. En 1909, el gobernador general, el conde Grey, donó un trofeo para el campeonato amateur de Canadá. La primera final de la Grey Cup, en el Rosedale Field de Toronto el 4 de diciembre de 1909, la ganó la Universidad de Toronto, 26-6 sobre el Parkdale Canoe Club, ante 3807 aficionados. La copa no estuvo lista ese día."
+      },
+      "places": [
+        {
+          "id": "canadian-rugby-union",
+          "name": { "en": "Canadian Rugby Union", "es": "Unión Canadiense de Rugby" },
+          "type": "institution",
+          "cat": "canadian",
+          "at": [-79.3832, 43.6532],
+          "date": "1891",
+          "country": "CAN",
+          "place": { "en": "Toronto and Montreal, Canada (today Football Canada, Ottawa)", "es": "Toronto y Montreal, Canadá (hoy Football Canada, Ottawa)" },
+          "text": {
+            "en": "Canada's national football body, re-formed in 1891 from the Canadian Rugby Football Union of the 1880s. It ran the national championship and the Grey Cup, and survives as Football Canada.",
+            "es": "El organismo nacional del fútbol canadiense, refundado en 1891 a partir de la Unión Canadiense de Rugby Football de la década de 1880. Organizaba el campeonato nacional y la Grey Cup, y sobrevive como Football Canada."
+          },
+          "details": {
+            "en": "It brought together the Quebec and Ontario unions, and later the universities and the western unions. Its first national championship game was played in Toronto in 1892, when Osgoode Hall beat Montreal. Because the unions kept different rules, much of its work was finding compromises for the final. As the game turned professional, the Grey Cup passed to the professional clubs, and the old union, renamed Football Canada in 1986, now governs amateur football.",
+            "es": "Reunía a las uniones de Quebec y Ontario, y más tarde a las universidades y a las uniones del oeste. Su primer partido por el campeonato nacional se jugó en Toronto en 1892, cuando Osgoode Hall venció a Montreal. Como las uniones tenían reglas distintas, buena parte de su trabajo era encontrar acuerdos para la final. Cuando el juego se profesionalizó, la Grey Cup pasó a los clubes profesionales, y la vieja unión, rebautizada Football Canada en 1986, rige hoy el fútbol amateur."
+          },
+          "wiki": { "en": "Canadian Rugby Union", "es": "" }
+        },
+        {
+          "id": "burnside-rules",
+          "name": { "en": "The Burnside rules", "es": "Las reglas Burnside" },
+          "type": "work",
+          "cat": "canadian",
+          "at": [-79.3950, 43.6622],
+          "date": "1903",
+          "country": "CAN",
+          "by": { "en": "Ontario Rugby Football Union, named after Thrift Burnside", "es": "Unión de Rugby Football de Ontario, con el nombre de Thrift Burnside" },
+          "place": { "en": "University of Toronto, Toronto, Canada", "es": "Universidad de Toronto, Toronto, Canadá" },
+          "text": {
+            "en": "Rules adopted by the Ontario union in 1903 and named after Toronto's captain Thrift Burnside: 12 a side, a snap-back to start play and ten yards in three downs, the basis of Canadian football.",
+            "es": "Reglas adoptadas por la unión de Ontario en 1903 y bautizadas con el nombre del capitán de Toronto Thrift Burnside: 12 por equipo, snap hacia atrás para iniciar el juego y diez yardas en tres downs, la base del fútbol canadiense."
+          },
+          "details": {
+            "en": "They took ideas from American football but kept Canada's own: a bigger field and the single point, the rouge, for a ball kicked dead in the end zone. Burnside had captained the University of Toronto in the late 1890s and drafted rules for its intramural league, though he is not thought to have invented these himself. The other unions resisted for some years, which made national finals a battle of rule books, but by 1921 the Burnside system was used across Canada.",
+            "es": "Tomaban ideas del fútbol americano, pero conservaban lo propio de Canadá: una cancha más grande y el punto único, el rouge, por una pelota pateada que queda muerta en la zona de anotación. Burnside había sido capitán de la Universidad de Toronto a fines de la década de 1890 y había redactado reglas para su liga interna, aunque no se cree que las inventara él. Las otras uniones resistieron varios años, lo que convirtió las finales nacionales en una batalla de reglamentos, pero para 1921 el sistema Burnside se usaba en todo Canadá."
+          },
+          "facts": [
+            { "label": { "en": "Players", "es": "Jugadores" }, "value": { "en": "12 a side", "es": "12 por equipo" } },
+            { "label": { "en": "Downs", "es": "Downs" }, "value": { "en": "3 to gain 10 yards", "es": "3 para avanzar 10 yardas" } }
+          ],
+          "wiki": { "en": "Burnside rules", "es": "" }
+        },
+        {
+          "id": "grey-cup",
+          "name": { "en": "Grey Cup", "es": "Grey Cup" },
+          "type": "event",
+          "cat": "canadian",
+          "at": [-79.3786, 43.6825],
+          "date": "1909-12-04",
+          "country": "CAN",
+          "place": { "en": "Rosedale Field, Toronto, Canada (first final)", "es": "Rosedale Field, Toronto, Canadá (primera final)" },
+          "text": {
+            "en": "The trophy of Canada's football champions, given by the Governor General, Earl Grey. The University of Toronto won the first final, 26–6 over Parkdale Canoe Club, at Rosedale Field.",
+            "es": "El trofeo de los campeones del fútbol canadiense, donado por el gobernador general, el conde Grey. La Universidad de Toronto ganó la primera final, 26-6 sobre el Parkdale Canoe Club, en el Rosedale Field."
+          },
+          "details": {
+            "en": "Grey promised the cup in 1909 but seems to have forgotten it, and it arrived only after the first final. At first university, rowing-club and city teams played for it; western teams first reached the final in 1912 and first won it in 1935. Since 1958 it has been the championship of the professional Canadian Football League. The Grey Cup game, played in late November, is one of Canada's biggest sporting days, and the old cup has been broken more than once in the celebrations.",
+            "es": "Grey prometió la copa en 1909, pero al parecer se olvidó de ella, y llegó recién después de la primera final. Al principio la disputaban equipos universitarios, de clubes de remo y de ciudades; los equipos del oeste llegaron a la final por primera vez en 1912 y la ganaron en 1935. Desde 1958 es el campeonato de la liga profesional, la Canadian Football League. La final de la Grey Cup, a fines de noviembre, es una de las grandes jornadas deportivas de Canadá, y la vieja copa se ha roto más de una vez en los festejos."
+          },
+          "facts": [
+            { "label": { "en": "First final", "es": "Primera final" }, "value": { "en": "University of Toronto 26–6 Parkdale Canoe Club, 4 December 1909", "es": "Universidad de Toronto 26-6 Parkdale Canoe Club, 4 de diciembre de 1909" } },
+            { "label": { "en": "Crowd", "es": "Público" }, "value": { "en": "3,807", "es": "3807 personas" } }
+          ],
+          "wiki": { "en": "Grey Cup", "es": "Grey Cup" }
+        },
+        {
+          "id": "earl-grey",
+          "name": { "en": "Earl Grey", "es": "El conde Grey" },
+          "type": "person",
+          "cat": "canadian",
+          "at": [-75.6866, 45.4439],
+          "life": ["1851-11-28", "1917-08-29"],
+          "date": "1909",
+          "country": "GBR",
+          "place": { "en": "Rideau Hall, Ottawa, Canada", "es": "Rideau Hall, Ottawa, Canadá" },
+          "text": {
+            "en": "Albert Grey, 4th Earl Grey, Governor General of Canada from 1904 to 1911, who gave the Grey Cup in 1909 for the amateur football championship of Canada.",
+            "es": "Albert Grey, cuarto conde Grey, gobernador general de Canadá de 1904 a 1911, que en 1909 donó la Grey Cup para el campeonato amateur de fútbol de Canadá."
+          },
+          "details": {
+            "en": "A British aristocrat who believed in uniting Canadians through culture and sport, Grey also founded a national music and drama competition. His football cup outlived all his other gifts: more than a century later, Canada's football championship still carries his name. His grandfather was the British prime minister after whom Earl Grey tea is named.",
+            "es": "Aristócrata británico convencido de que la cultura y el deporte podían unir a los canadienses, Grey también creó un concurso nacional de música y teatro. Su copa de fútbol sobrevivió a todos sus demás regalos: más de un siglo después, el campeonato de fútbol de Canadá sigue llevando su nombre. Su abuelo fue el primer ministro británico que dio nombre al té Earl Grey."
+          },
+          "wiki": { "en": "Albert Grey, 4th Earl Grey", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1912-11-09",
+      "title": { "en": "Carlisle beats Army", "es": "Carlisle vence a Army" },
+      "camera": { "lon": -75.6, "lat": 40.9, "zoom": 7 },
+      "text": {
+        "en": "On 9 November 1912 the Carlisle Indian School, a boarding school built to strip Native children of their cultures, beat Army 27–6 at West Point, led by Jim Thorpe and coached by Pop Warner.",
+        "es": "El 9 de noviembre de 1912, la Escuela India de Carlisle, un internado creado para despojar a los niños indígenas de sus culturas, venció 27-6 a Army en West Point, con Jim Thorpe en la cancha y Pop Warner como entrenador."
+      },
+      "details": {
+        "en": "The Carlisle Indian Industrial School opened in 1879 in old army barracks in Carlisle, Pennsylvania. Its founder, the army officer Richard Henry Pratt, summed up his aim as 'Kill the Indian, save the man'. More than 7,800 children from more than 100 Native nations were sent there; their hair was cut, their clothes and names were taken away and their languages were forbidden. An estimated 200 died at the school and were buried in its cemetery. Football gave the students a rare chance to beat the America that ruled them. Under Pop Warner, who coached there from 1899 to 1903 and from 1907 to 1914, the small school took on the great colleges and beat them with speed, trick plays and the forward pass. In 1912, on the Plain at West Point, Thorpe led the attack against a team that included a future president, Dwight Eisenhower. The school closed in 1918. In 2024 its grounds became a national monument, and the remains of children buried there are being returned to their nations.",
+        "es": "La Escuela Industrial India de Carlisle abrió en 1879 en un viejo cuartel del ejército en Carlisle, Pensilvania. Su fundador, el oficial Richard Henry Pratt, resumía su objetivo así: «Matar al indio, salvar al hombre». Más de 7800 niños de más de 100 naciones indígenas fueron enviados allí; les cortaban el pelo, les quitaban la ropa y el nombre y les prohibían sus lenguas. Se calcula que unos 200 murieron en la escuela y fueron enterrados en su cementerio. El fútbol americano dio a los alumnos una rara oportunidad de vencer a la Norteamérica que los dominaba. Con Pop Warner, que los entrenó de 1899 a 1903 y de 1907 a 1914, la pequeña escuela enfrentó a las grandes universidades y les ganó con velocidad, jugadas de engaño y el pase adelantado. En 1912, en The Plain de West Point, Thorpe encabezó el ataque contra un equipo en el que jugaba un futuro presidente, Dwight Eisenhower. La escuela cerró en 1918. En 2024 sus terrenos se convirtieron en monumento nacional, y los restos de los niños allí enterrados se están devolviendo a sus naciones."
+      },
+      "places": [
+        {
+          "id": "carlisle-indian-school",
+          "name": { "en": "Carlisle Indian Industrial School", "es": "Escuela Industrial India de Carlisle" },
+          "type": "institution",
+          "cat": "gridiron",
+          "at": [-77.1780, 40.2090],
+          "date": "1879-10",
+          "until": "1918",
+          "country": "USA",
+          "place": { "en": "Carlisle Barracks, Carlisle, Pennsylvania, United States", "es": "Carlisle Barracks, Carlisle, Pensilvania, Estados Unidos" },
+          "text": {
+            "en": "The first federal off-reservation boarding school for Native American children (1879–1918), built to force them to give up their cultures. Its football team was among the best in the country.",
+            "es": "El primer internado federal fuera de las reservas para niños indígenas de Estados Unidos (1879–1918), creado para obligarlos a abandonar sus culturas. Su equipo de fútbol americano estaba entre los mejores del país."
+          },
+          "details": {
+            "en": "Children were brought from reservations across the country, often far from their families, made to march in uniform and to speak only English, and many were sent to work for white families under the 'outing' system. Its teams and its band made the school famous, and its supporters used them to argue that the policy worked. Former students remembered both the cruelty and the friendships and pride that sport gave them. On 9 December 2024 President Joe Biden made the grounds, still part of an Army post, the Carlisle Federal Indian Boarding School National Monument.",
+            "es": "Traían a los niños de reservas de todo el país, a menudo lejos de sus familias, los hacían marchar de uniforme y hablar solo inglés, y a muchos los mandaban a trabajar para familias blancas con el sistema de «salidas». Sus equipos y su banda hicieron famosa a la escuela, y sus defensores los usaban para sostener que la política funcionaba. Los exalumnos recordaban tanto la crueldad como las amistades y el orgullo que les daba el deporte. El 9 de diciembre de 2024, el presidente Joe Biden convirtió los terrenos, que siguen siendo parte de una base del ejército, en el Monumento Nacional del Internado Federal Indio de Carlisle."
+          },
+          "facts": [
+            { "label": { "en": "Students", "es": "Alumnos" }, "value": { "en": "more than 7,800 (1879–1918)", "es": "más de 7800 (1879–1918)" } },
+            { "label": { "en": "Nations", "es": "Naciones" }, "value": { "en": "more than 100", "es": "más de 100" } },
+            { "label": { "en": "Deaths", "es": "Muertes" }, "value": { "en": "about 200 buried at the school", "es": "unos 200 enterrados en la escuela" } }
+          ],
+          "wiki": { "en": "Carlisle Indian Industrial School", "es": "Carlisle Indian Industrial School" }
+        },
+        {
+          "id": "jim-thorpe",
+          "name": { "en": "Jim Thorpe", "es": "Jim Thorpe" },
+          "type": "person",
+          "cat": "gridiron",
+          "at": [-77.1768, 40.2100],
+          "life": ["1887-05", "1953-03-28"],
+          "date": "1912-11-09",
+          "country": "USA",
+          "place": { "en": "Carlisle, Pennsylvania, United States", "es": "Carlisle, Pensilvania, Estados Unidos" },
+          "text": {
+            "en": "A Sac and Fox athlete from Oklahoma, Carlisle's greatest star, Olympic champion in 1912 and later the first president of the league that became the NFL.",
+            "es": "Atleta sac y fox de Oklahoma, la mayor estrella de Carlisle, campeón olímpico en 1912 y luego primer presidente de la liga que se convirtió en la NFL."
+          },
+          "details": {
+            "en": "Thorpe, whose name in his own language, Wa-Tho-Huk, means 'Bright Path', was sent to Carlisle in 1904. He ran, kicked and tackled, and was an All-American in 1911 and 1912. In July 1912 he won the Olympic pentathlon and decathlon in Stockholm; the medals were taken away in 1913 because he had once been paid to play minor-league baseball, and were restored in 1982 and, as sole champion, in 2022. He played professional football for the Canton Bulldogs and others, and lent his fame to the new league in 1920.",
+            "es": "Thorpe, cuyo nombre en su lengua, Wa-Tho-Huk, significa «Camino brillante», fue enviado a Carlisle en 1904. Corría, pateaba y tacleaba, y fue All-American en 1911 y 1912. En julio de 1912 ganó el pentatlón y el decatlón olímpicos en Estocolmo; le quitaron las medallas en 1913 porque alguna vez había cobrado por jugar béisbol en ligas menores, y se las devolvieron en 1982 y, como único campeón, en 2022. Jugó fútbol americano profesional para los Canton Bulldogs y otros equipos, y prestó su fama a la nueva liga en 1920."
+          },
+          "wiki": { "en": "Jim Thorpe", "es": "Jim Thorpe" }
+        },
+        {
+          "id": "pop-warner",
+          "name": { "en": "Pop Warner", "es": "Pop Warner" },
+          "type": "person",
+          "cat": "gridiron",
+          "at": [-77.1792, 40.2081],
+          "life": ["1871-04-05", "1954-09-07"],
+          "date": "1907",
+          "country": "USA",
+          "place": { "en": "Carlisle, Pennsylvania, United States", "es": "Carlisle, Pensilvania, Estados Unidos" },
+          "text": {
+            "en": "Glenn 'Pop' Warner, Carlisle's coach and one of the game's great inventors: the single wing, the spiral pass, trick plays. He coached for 44 seasons.",
+            "es": "Glenn «Pop» Warner, entrenador de Carlisle y uno de los grandes inventores del juego: el ala simple, el pase en espiral, las jugadas de engaño. Entrenó durante 44 temporadas."
+          },
+          "details": {
+            "en": "Warner had played at Cornell. At Carlisle he built a team that travelled to play Harvard, Penn, Army and Chicago, nearly always away from home, and used speed and deception against heavier opponents; his 'Carlisle formation' grew into the single wing. He later coached Pittsburgh and Stanford, and his name lives on in Pop Warner youth football. A government inquiry in 1914 looked into how the school's football money was spent, and Warner left that year.",
+            "es": "Warner había jugado en Cornell. En Carlisle armó un equipo que viajaba para enfrentar a Harvard, Penn, Army y Chicago, casi siempre de visitante, y que usaba la velocidad y el engaño contra rivales más pesados; su «formación Carlisle» dio origen al ala simple. Después entrenó a Pittsburgh y Stanford, y su nombre sigue vivo en la liga juvenil Pop Warner. Una investigación del gobierno de 1914 revisó cómo se gastaba el dinero del fútbol de la escuela, y Warner se fue ese año."
+          },
+          "wiki": { "en": "Pop Warner", "es": "" }
+        },
+        {
+          "id": "carlisle-army-1912",
+          "name": { "en": "Carlisle 27–6 Army, 1912", "es": "Carlisle 27-6 Army, 1912" },
+          "type": "event",
+          "cat": "gridiron",
+          "at": [-73.9600, 41.3912],
+          "date": "1912-11-09",
+          "country": "USA",
+          "place": { "en": "The Plain, West Point, New York, United States", "es": "The Plain, West Point, Nueva York, Estados Unidos" },
+          "text": {
+            "en": "Carlisle's small team routed the cadets of the US Military Academy at West Point. For students whose nations the army had fought, it meant more than a game.",
+            "es": "El pequeño equipo de Carlisle arrolló a los cadetes de la Academia Militar de Estados Unidos en West Point. Para alumnos cuyas naciones habían combatido contra ese ejército, fue más que un partido."
+          },
+          "details": {
+            "en": "About 3,000 people watched. Carlisle ran rings round Army with Thorpe's running and kicking and Warner's plays, and Army lost its temper as well as the game. Army's halfback that day was Dwight D. Eisenhower, later Allied commander in Europe and president of the United States. Writers have since stressed what the game meant: some of the players' parents and grandparents had lived through the army's wars against their peoples.",
+            "es": "Lo vieron unas 3000 personas. Carlisle bailó a Army con las carreras y las patadas de Thorpe y las jugadas de Warner, y Army perdió los nervios además del partido. El corredor de Army ese día era Dwight D. Eisenhower, más tarde comandante aliado en Europa y presidente de Estados Unidos. Desde entonces se ha subrayado lo que significó el partido: algunos padres y abuelos de los jugadores habían vivido las guerras del ejército contra sus pueblos."
+          },
+          "wiki": { "en": "Carlisle Indians football", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1920-09-17",
+      "title": { "en": "A league born in Canton", "es": "Una liga nace en Canton" },
+      "camera": { "lon": -81.5, "lat": 40.9, "zoom": 9 },
+      "text": {
+        "en": "On 17 September 1920 club owners met in Ralph Hay's car showroom in Canton, Ohio, and founded the American Professional Football Association. It became the National Football League in 1922.",
+        "es": "El 17 de septiembre de 1920, dueños de clubes se reunieron en la concesionaria de autos de Ralph Hay en Canton, Ohio, y fundaron la American Professional Football Association. En 1922 pasó a llamarse National Football League."
+      },
+      "details": {
+        "en": "By 1920 small industrial towns in Ohio and Pennsylvania had paid teams, but players jumped from club to club and wages kept rising. Ralph Hay, owner of the Canton Bulldogs and of a Hupmobile dealership, hosted the meeting in his showroom in the Odd Fellows building; by tradition, some of the men sat on the running boards of the cars. Clubs from Ohio, Indiana, Illinois and New York joined, among them the Decatur Staleys, later the Chicago Bears, and the Chicago Cardinals. Jim Thorpe, the biggest name in the game, was chosen president, and a membership fee of $100 was set. The Akron Pros finished the first season unbeaten and were declared champions. Akron's star was Fritz Pollard, one of the league's first two Black players with Bobby Marshall; in 1921 he became its first Black head coach. The league took the name National Football League in 1922 and slowly moved from small towns to big cities.",
+        "es": "Para 1920, pequeños pueblos industriales de Ohio y Pensilvania tenían equipos pagados, pero los jugadores saltaban de club en club y los sueldos no paraban de subir. Ralph Hay, dueño de los Canton Bulldogs y de una concesionaria de autos Hupmobile, recibió la reunión en su salón de exhibición, en el edificio de los Odd Fellows; según la tradición, algunos se sentaron en los estribos de los autos. Se sumaron clubes de Ohio, Indiana, Illinois y Nueva York, entre ellos los Decatur Staleys, más tarde los Chicago Bears, y los Chicago Cardinals. Jim Thorpe, el nombre más famoso del juego, fue elegido presidente, y se fijó una cuota de 100 dólares. Los Akron Pros terminaron invictos la primera temporada y fueron declarados campeones. La estrella de Akron era Fritz Pollard, uno de los dos primeros jugadores negros de la liga, junto con Bobby Marshall; en 1921 se convirtió en su primer entrenador principal negro. La liga adoptó el nombre de National Football League en 1922 y fue pasando de los pueblos pequeños a las grandes ciudades."
+      },
+      "places": [
+        {
+          "id": "national-football-league",
+          "name": { "en": "National Football League (NFL)", "es": "Liga Nacional de Fútbol Americano (NFL)" },
+          "type": "institution",
+          "cat": "gridiron",
+          "at": [-81.3780, 40.7975],
+          "date": "1920-09-17",
+          "country": "USA",
+          "place": { "en": "Ralph Hay's Hupmobile showroom, Canton, Ohio, United States (today based in New York)", "es": "Concesionaria Hupmobile de Ralph Hay, Canton, Ohio, Estados Unidos (hoy con sede en Nueva York)" },
+          "text": {
+            "en": "Founded in Canton as the American Professional Football Association and renamed the National Football League in 1922. Its 32 teams now form the richest sports league in the world.",
+            "es": "Fundada en Canton como American Professional Football Association y rebautizada National Football League en 1922. Sus 32 equipos forman hoy la liga deportiva más rica del mundo."
+          },
+          "details": {
+            "en": "Its early clubs came and went, and only two of the founders survive: the Chicago Bears, then the Decatur Staleys, and the Arizona Cardinals, then the Chicago Cardinals. Television made the league America's favourite sport after the 1950s. It merged with the rival AFL in 1970. Its championship, the Super Bowl, is the most watched broadcast in the United States most years.",
+            "es": "Sus primeros clubes aparecían y desaparecían, y solo sobreviven dos de los fundadores: los Chicago Bears, entonces Decatur Staleys, y los Arizona Cardinals, entonces Chicago Cardinals. La televisión convirtió a la liga en el deporte favorito de Estados Unidos después de la década de 1950. Se fusionó con la rival AFL en 1970. Su final, el Super Bowl, es casi todos los años la transmisión más vista de Estados Unidos."
+          },
+          "facts": [
+            { "label": { "en": "Founded", "es": "Fundación" }, "value": { "en": "17 September 1920, Canton, Ohio", "es": "17 de septiembre de 1920, Canton, Ohio" } },
+            { "label": { "en": "First champions", "es": "Primeros campeones" }, "value": { "en": "Akron Pros (1920)", "es": "Akron Pros (1920)" } },
+            { "label": { "en": "Named NFL", "es": "Nombre NFL" }, "value": { "en": "1922", "es": "1922" } }
+          ],
+          "wiki": { "en": "National Football League", "es": "National Football League" }
+        },
+        {
+          "id": "ralph-hay",
+          "name": { "en": "Ralph Hay", "es": "Ralph Hay" },
+          "type": "person",
+          "cat": "gridiron",
+          "at": [-81.3772, 40.7982],
+          "life": ["1891-01-12", "1944-07-29"],
+          "date": "1920-09-17",
+          "country": "USA",
+          "place": { "en": "Canton, Ohio, United States", "es": "Canton, Ohio, Estados Unidos" },
+          "text": {
+            "en": "Canton car dealer and owner of the Canton Bulldogs, who hosted the meetings of August and September 1920 that created the league.",
+            "es": "Vendedor de autos de Canton y dueño de los Canton Bulldogs, que recibió las reuniones de agosto y septiembre de 1920 en las que nació la liga."
+          },
+          "details": {
+            "en": "Hay sold Hupmobiles and wanted his Bulldogs, champions with Jim Thorpe in the 1910s, to play steady opponents under steady rules. An agreement to form a league was reached in his office on 20 August 1920, and the founding meeting followed in September. He was the first choice for president but declined. Canton's part in the founding is why the Pro Football Hall of Fame stands in the city.",
+            "es": "Hay vendía autos Hupmobile y quería que sus Bulldogs, campeones con Jim Thorpe en la década de 1910, jugaran contra rivales fijos con reglas fijas. El 20 de agosto de 1920 se acordó en su oficina formar una liga, y en septiembre llegó la reunión fundacional. Fue el primer candidato a presidente, pero no aceptó. El papel de Canton en la fundación es la razón por la que el Salón de la Fama del Fútbol Americano Profesional está en esa ciudad."
+          },
+          "wiki": { "en": "Ralph Hay", "es": "" }
+        },
+        {
+          "id": "fritz-pollard",
+          "name": { "en": "Fritz Pollard", "es": "Fritz Pollard" },
+          "type": "person",
+          "cat": "gridiron",
+          "at": [-81.5190, 41.0814],
+          "life": ["1894-01-27", "1986-05-11"],
+          "date": "1921",
+          "country": "USA",
+          "place": { "en": "Akron, Ohio, United States", "es": "Akron, Ohio, Estados Unidos" },
+          "text": {
+            "en": "Halfback of the champion Akron Pros in 1920 and, from 1921, the league's first Black head coach. He was elected to the Pro Football Hall of Fame in 2005.",
+            "es": "Corredor de los Akron Pros campeones en 1920 y, desde 1921, primer entrenador principal negro de la liga. Entró en el Salón de la Fama del Fútbol Americano Profesional en 2005."
+          },
+          "details": {
+            "en": "Born in Chicago, Pollard starred for Brown University and in 1916 became the first Black player in the Rose Bowl. In the pros he faced racist abuse from crowds and opponents, and sometimes had to change in separate rooms. He coached Akron jointly while still playing. After the league shut Black players out, he organised all-Black teams such as the Chicago Black Hawks. The Fritz Pollard Alliance, which works for diversity among NFL coaches, is named after him.",
+            "es": "Nacido en Chicago, Pollard brilló en la Universidad Brown y en 1916 fue el primer jugador negro en el Rose Bowl. Entre los profesionales sufrió insultos racistas del público y de los rivales, y a veces tuvo que cambiarse en vestuarios aparte. Dirigió a Akron junto con otro entrenador mientras seguía jugando. Cuando la liga dejó afuera a los jugadores negros, organizó equipos formados solo por jugadores negros, como los Chicago Black Hawks. La Fritz Pollard Alliance, que trabaja por la diversidad entre los entrenadores de la NFL, lleva su nombre."
+          },
+          "wiki": { "en": "Fritz Pollard", "es": "Fritz Pollard" }
+        },
+        {
+          "id": "pro-football-hall-of-fame",
+          "name": { "en": "Pro Football Hall of Fame", "es": "Salón de la Fama del Fútbol Americano Profesional" },
+          "type": "site",
+          "cat": "gridiron",
+          "at": [-81.3978, 40.8211],
+          "date": "1963-09-07",
+          "country": "USA",
+          "place": { "en": "Canton, Ohio, United States", "es": "Canton, Ohio, Estados Unidos" },
+          "text": {
+            "en": "The museum of professional football, opened in Canton in 1963 because the league was born there. It keeps Heffelfinger's 1892 expense sheet, 'pro football's birth certificate'.",
+            "es": "El museo del fútbol americano profesional, inaugurado en Canton en 1963 porque allí nació la liga. Guarda la hoja de gastos de 1892 de Heffelfinger, «la partida de nacimiento del fútbol profesional»."
+          },
+          "details": {
+            "en": "Canton campaigned for the hall and raised the money to build it. It opened on 7 September 1963 with 17 charter members, among them Jim Thorpe, Red Grange and George Halas. New members are inducted each summer at a ceremony in the city.",
+            "es": "Canton hizo campaña para tener el salón y reunió el dinero para construirlo. Abrió el 7 de septiembre de 1963 con 17 miembros fundadores, entre ellos Jim Thorpe, Red Grange y George Halas. Cada verano se incorporan nuevos miembros en una ceremonia en la ciudad."
+          },
+          "wiki": { "en": "Pro Football Hall of Fame", "es": "Salón de la Fama del Fútbol Americano Profesional" }
+        }
+      ]
+    },
+    {
+      "date": "1946-03-21",
+      "title": { "en": "Breaking the colour line", "es": "Se rompe la barrera racial" },
+      "camera": { "lon": -100, "lat": 38, "zoom": 3.3 },
+      "text": {
+        "en": "From 1934 to 1945 the NFL had no Black players. In 1946 the Los Angeles Rams signed Kenny Washington and Woody Strode, and the Cleveland Browns of a rival league signed Marion Motley and Bill Willis.",
+        "es": "De 1934 a 1945 la NFL no tuvo jugadores negros. En 1946, Los Angeles Rams ficharon a Kenny Washington y Woody Strode, y los Cleveland Browns, de una liga rival, a Marion Motley y Bill Willis."
+      },
+      "details": {
+        "en": "A few Black players had played in the league's early years, but after 1933 there were none. No written ban has ever been found, but the owners kept to an unwritten 'gentleman's agreement', and Washington's owner George Preston Marshall was its loudest champion. In 1946 the Cleveland Rams moved to Los Angeles and wanted to play in the publicly owned Memorial Coliseum. At the Coliseum Commission's meeting in January, Halley Harding, sports editor of the Black weekly Los Angeles Tribune, argued that a stadium paid for by taxpayers could not host a segregated team, and the commission banned discrimination by its tenants. On 21 March the Rams signed Kenny Washington, a UCLA star and Jackie Robinson's college team-mate, and soon after his UCLA team-mate Woody Strode. In the new All-America Football Conference, Paul Brown's Cleveland Browns signed fullback Marion Motley and lineman Bill Willis; both became Hall of Famers. The four reintegrated professional football a year before Robinson's first game in Major League Baseball. Marshall's team held out until 1962.",
+        "es": "En los primeros años de la liga habían jugado algunos jugadores negros, pero después de 1933 no hubo ninguno. Nunca se encontró una prohibición escrita, pero los dueños respetaban un «pacto de caballeros» no escrito, y el dueño del equipo de Washington, George Preston Marshall, era su defensor más ruidoso. En 1946, los Cleveland Rams se mudaron a Los Ángeles y querían jugar en el Memorial Coliseum, de propiedad pública. En la reunión de la comisión del Coliseo de enero, Halley Harding, editor de deportes del semanario negro Los Angeles Tribune, sostuvo que un estadio pagado con impuestos no podía recibir a un equipo segregado, y la comisión prohibió la discriminación a sus inquilinos. El 21 de marzo, los Rams ficharon a Kenny Washington, estrella de UCLA y compañero universitario de Jackie Robinson, y poco después a su compañero de UCLA Woody Strode. En la nueva All-America Football Conference, los Cleveland Browns de Paul Brown ficharon al fullback Marion Motley y al liniero Bill Willis; ambos llegaron al Salón de la Fama. Los cuatro reintegraron el fútbol americano profesional un año antes del debut de Robinson en las Grandes Ligas de béisbol. El equipo de Marshall resistió hasta 1962."
+      },
+      "places": [
+        {
+          "id": "kenny-washington",
+          "name": { "en": "Kenny Washington", "es": "Kenny Washington" },
+          "type": "person",
+          "cat": "gridiron",
+          "at": [-118.2868, 34.0135],
+          "life": ["1918-08-31", "1971-06-24"],
+          "date": "1946-03-21",
+          "country": "USA",
+          "place": { "en": "Los Angeles Memorial Coliseum, Los Angeles, United States", "es": "Coliseo Memorial de Los Ángeles, Los Ángeles, Estados Unidos" },
+          "text": {
+            "en": "UCLA's star back, kept out of the NFL for years by its colour line. In 1946 he became the first Black player signed by an NFL team since 1933.",
+            "es": "La estrella de UCLA, a quien la barrera racial mantuvo años fuera de la NFL. En 1946 se convirtió en el primer jugador negro fichado por un equipo de la NFL desde 1933."
+          },
+          "details": {
+            "en": "Washington, from Lincoln Heights in Los Angeles, was one of the best college players of 1939, but no NFL team would draft him. He played for the Hollywood Bears of a West Coast league instead. By the time the Rams signed him he was 27 and had damaged knees, yet in 1947 he ran 92 yards for a touchdown, still the Rams' longest run from scrimmage. He retired after 1948 and later worked for the Los Angeles police.",
+            "es": "Washington, del barrio de Lincoln Heights en Los Ángeles, fue uno de los mejores jugadores universitarios de 1939, pero ningún equipo de la NFL quiso elegirlo en el draft. Jugó en cambio para los Hollywood Bears, de una liga de la costa oeste. Cuando los Rams lo ficharon tenía 27 años y las rodillas dañadas, pero en 1947 corrió 92 yardas para un touchdown, todavía la carrera más larga de los Rams desde la línea de scrimmage. Se retiró después de 1948 y luego trabajó en la policía de Los Ángeles."
+          },
+          "wiki": { "en": "Kenny Washington (American football)", "es": "Kenny Washington" }
+        },
+        {
+          "id": "woody-strode",
+          "name": { "en": "Woody Strode", "es": "Woody Strode" },
+          "type": "person",
+          "cat": "gridiron",
+          "at": [-118.2888, 34.0150],
+          "life": ["1914-07", "1994-12-31"],
+          "date": "1946-05",
+          "country": "USA",
+          "place": { "en": "Los Angeles, United States", "es": "Los Ángeles, Estados Unidos" },
+          "text": {
+            "en": "UCLA end and decathlete signed by the Rams in May 1946, one of the four men who broke pro football's colour line. He later became a well-known film actor.",
+            "es": "Receptor y decatleta de UCLA fichado por los Rams en mayo de 1946, uno de los cuatro que rompieron la barrera racial del fútbol americano profesional. Luego fue un conocido actor de cine."
+          },
+          "details": {
+            "en": "Strode played one season for the Rams, then went north to the Calgary Stampeders and won the Grey Cup with them in 1948. After football he wrestled and acted, in films such as Spartacus and The Man Who Shot Liberty Valance.",
+            "es": "Strode jugó una temporada para los Rams, luego se fue al norte, a los Calgary Stampeders, y ganó con ellos la Grey Cup de 1948. Después del fútbol fue luchador y actor, en películas como Espartaco y Un tiro en la noche."
+          },
+          "wiki": { "en": "Woody Strode", "es": "Woody Strode" }
+        },
+        {
+          "id": "marion-motley",
+          "name": { "en": "Marion Motley", "es": "Marion Motley" },
+          "type": "person",
+          "cat": "gridiron",
+          "at": [-81.6997, 41.5058],
+          "life": ["1920-06-05", "1999-06-27"],
+          "date": "1946",
+          "country": "USA",
+          "place": { "en": "Cleveland Stadium, Cleveland, Ohio, United States", "es": "Cleveland Stadium, Cleveland, Ohio, Estados Unidos" },
+          "text": {
+            "en": "The Cleveland Browns' powerful fullback from 1946, a key man in a team that won all four titles of the All-America Football Conference.",
+            "es": "El poderoso fullback de los Cleveland Browns desde 1946, pieza clave de un equipo que ganó los cuatro títulos de la All-America Football Conference."
+          },
+          "details": {
+            "en": "Motley was a hard runner and a fearsome blocker who protected quarterback Otto Graham. He and Willis faced taunts and dirty play, and segregation laws kept them out of a game in Miami in their first season. The Browns joined the NFL in 1950 and won its title at the first attempt. Motley was elected to the Pro Football Hall of Fame in 1968.",
+            "es": "Motley era un corredor duro y un bloqueador temible que protegía al mariscal de campo Otto Graham. Él y Willis soportaron burlas y juego sucio, y las leyes de segregación les impidieron jugar un partido en Miami en su primera temporada. Los Browns entraron en la NFL en 1950 y ganaron el título al primer intento. Motley entró en el Salón de la Fama en 1968."
+          },
+          "wiki": { "en": "Marion Motley", "es": "Marion Motley" }
+        },
+        {
+          "id": "bill-willis",
+          "name": { "en": "Bill Willis", "es": "Bill Willis" },
+          "type": "person",
+          "cat": "gridiron",
+          "at": [-81.6988, 41.5066],
+          "life": ["1921-10-05", "2007-11-27"],
+          "date": "1946",
+          "country": "USA",
+          "place": { "en": "Cleveland, Ohio, United States", "es": "Cleveland, Ohio, Estados Unidos" },
+          "text": {
+            "en": "Ohio State lineman who joined the Browns in 1946, so quick off the snap that officials thought he was offside. He was elected to the Hall of Fame in 1977.",
+            "es": "Liniero de Ohio State que llegó a los Browns en 1946, tan rápido al arrancar que los árbitros creían que estaba en fuera de juego. Entró en el Salón de la Fama en 1977."
+          },
+          "details": {
+            "en": "Born in Columbus, Willis had played for Paul Brown at Ohio State, where he was an All-American. Brown signed him and Motley knowing the abuse they would face. After football Willis spent his career in public service for young people in Ohio.",
+            "es": "Nacido en Columbus, Willis había jugado para Paul Brown en Ohio State, donde fue All-American. Brown lo fichó a él y a Motley sabiendo los insultos que iban a recibir. Después del fútbol, Willis dedicó su carrera al servicio público para los jóvenes de Ohio."
+          },
+          "wiki": { "en": "Bill Willis", "es": "Bill Willis" }
+        },
+        {
+          "id": "los-angeles-memorial-coliseum",
+          "name": { "en": "Los Angeles Memorial Coliseum", "es": "Coliseo Memorial de Los Ángeles" },
+          "type": "site",
+          "cat": "gridiron",
+          "at": [-118.2878, 34.0142],
+          "date": "1923-05-01",
+          "country": "USA",
+          "place": { "en": "Exposition Park, Los Angeles, United States", "es": "Exposition Park, Los Ángeles, Estados Unidos" },
+          "text": {
+            "en": "Publicly owned stadium of 1923 and the Rams' home from 1946. Its commission's ban on discrimination forced the Rams to sign Black players; it hosted the first Super Bowl in 1967.",
+            "es": "Estadio público de 1923 y casa de los Rams desde 1946. La prohibición de la discriminación dictada por su comisión obligó a los Rams a fichar jugadores negros; allí se jugó el primer Super Bowl en 1967."
+          },
+          "details": {
+            "en": "Built as a memorial to the dead of the First World War, it was the main stadium of the Olympic Games of 1932 and 1984 and will be again in 2028. The University of Southern California has played its home games there since 1923. The Rams played there from 1946 to 1979 and again from 2016 to 2019.",
+            "es": "Construido en memoria de los muertos de la Primera Guerra Mundial, fue el estadio principal de los Juegos Olímpicos de 1932 y 1984, y lo será otra vez en 2028. La Universidad del Sur de California juega allí de local desde 1923. Los Rams jugaron allí de 1946 a 1979 y otra vez de 2016 a 2019."
+          },
+          "wiki": { "en": "Los Angeles Memorial Coliseum", "es": "Los Angeles Memorial Coliseum" }
+        }
+      ]
+    },
+    {
+      "date": "1958-01",
+      "title": { "en": "The Canadian Football League", "es": "La liga canadiense" },
+      "camera": { "lon": -95, "lat": 51, "zoom": 3.4 },
+      "text": {
+        "en": "In 1958 Canada's eastern and western professional unions formed the Canadian Football League. Its game kept its own rules: 12 players, three downs and a bigger field.",
+        "es": "En 1958, las uniones profesionales del este y del oeste de Canadá formaron la Canadian Football League. Su juego conservó reglas propias: 12 jugadores, tres downs y una cancha más grande."
+      },
+      "details": {
+        "en": "The forward pass came late to Canada. The western unions allowed it in 1929, and in 1931 the Canadian Rugby Union approved it for all leagues; that year the Montreal Amateur Athletic Association's Winged Wheelers, with an American passer, won the Grey Cup. Canadian football had split between east and west: the Interprovincial Rugby Football Union, the 'Big Four', formed in 1907, and the Western Interprovincial Football Union of 1936. Winnipeg became the first western team to win the Grey Cup in 1935. After the Second World War both unions paid their players and signed Americans, with a quota to protect Canadian players. In 1956 they formed the Canadian Football Council, which became the Canadian Football League in January 1958. Canadian football is still played on a field 110 yards long and 65 wide, with end zones 20 yards deep, by 12 players a side, with three downs to gain ten yards, and with a single point, the rouge, for a kick that is not brought out of the end zone.",
+        "es": "El pase adelantado llegó tarde a Canadá. Las uniones del oeste lo permitieron en 1929, y en 1931 la Unión Canadiense de Rugby lo aprobó para todas las ligas; ese año, los Winged Wheelers de la Montreal Amateur Athletic Association, con un lanzador estadounidense, ganaron la Grey Cup. El fútbol canadiense se había dividido entre el este y el oeste: la Unión Interprovincial de Rugby Football, los «Cuatro Grandes», fundada en 1907, y la Unión Interprovincial de Fútbol del Oeste, de 1936. Winnipeg fue en 1935 el primer equipo del oeste en ganar la Grey Cup. Después de la Segunda Guerra Mundial, ambas uniones pagaban a sus jugadores y fichaban estadounidenses, con un cupo para proteger a los canadienses. En 1956 formaron el Consejo de Fútbol Canadiense, que en enero de 1958 se convirtió en la Canadian Football League. El fútbol canadiense se sigue jugando en una cancha de 110 yardas de largo y 65 de ancho, con zonas de anotación de 20 yardas de profundidad, con 12 jugadores por equipo, tres downs para avanzar diez yardas y un punto único, el rouge, por una patada que no se saca de la zona de anotación."
+      },
+      "places": [
+        {
+          "id": "canadian-football-league",
+          "name": { "en": "Canadian Football League (CFL)", "es": "Liga Canadiense de Fútbol (CFL)" },
+          "type": "institution",
+          "cat": "canadian",
+          "at": [-79.3832, 43.6532],
+          "date": "1958-01",
+          "country": "CAN",
+          "place": { "en": "Canada (headquarters in Toronto)", "es": "Canadá (sede en Toronto)" },
+          "text": {
+            "en": "Canada's professional league, formed in 1958 from the eastern Big Four and the western union. Its nine teams play for the Grey Cup.",
+            "es": "La liga profesional de Canadá, formada en 1958 por los Cuatro Grandes del este y la unión del oeste. Sus nueve equipos disputan la Grey Cup."
+          },
+          "details": {
+            "en": "The CFL kept Canada's rules and a quota of Canadian players. In the 1990s it tried to expand into the United States, and the Baltimore Stallions won the Grey Cup in 1995, the only American team to do so, before the experiment ended in 1996. Its stars have included the quarterbacks Warren Moon and Doug Flutie, and rivalries such as Saskatchewan against Winnipeg fill stadiums from Vancouver to Montreal.",
+            "es": "La CFL conservó las reglas canadienses y un cupo de jugadores canadienses. En la década de 1990 intentó expandirse a Estados Unidos, y los Baltimore Stallions ganaron la Grey Cup en 1995, el único equipo estadounidense que lo logró, antes de que el experimento terminara en 1996. Entre sus estrellas hubo mariscales de campo como Warren Moon y Doug Flutie, y rivalidades como Saskatchewan contra Winnipeg llenan estadios de Vancouver a Montreal."
+          },
+          "facts": [
+            { "label": { "en": "Players a side", "es": "Jugadores por equipo" }, "value": { "en": "12", "es": "12" } },
+            { "label": { "en": "Downs", "es": "Downs" }, "value": { "en": "3 to gain 10 yards", "es": "3 para avanzar 10 yardas" } },
+            { "label": { "en": "Field", "es": "Cancha" }, "value": { "en": "110 × 65 yards, end zones 20 yards deep", "es": "110 × 65 yardas, zonas de anotación de 20 yardas" } }
+          ],
+          "wiki": { "en": "Canadian Football League", "es": "Canadian Football League" }
+        },
+        {
+          "id": "grey-cup-1931",
+          "name": { "en": "The pass wins the Grey Cup, 1931", "es": "El pase gana la Grey Cup, 1931" },
+          "type": "event",
+          "cat": "canadian",
+          "at": [-73.5807, 45.5101],
+          "date": "1931-12-05",
+          "country": "CAN",
+          "place": { "en": "Percival Molson Memorial Stadium, Montreal, Canada", "es": "Estadio Percival Molson, Montreal, Canadá" },
+          "text": {
+            "en": "In the first season the forward pass was allowed across Canada, the Montreal AAA Winged Wheelers beat the Regina Roughriders 22–0 for the Grey Cup.",
+            "es": "En la primera temporada en que el pase adelantado se permitió en todo Canadá, los Winged Wheelers de la Montreal AAA vencieron 22-0 a los Regina Roughriders y ganaron la Grey Cup."
+          },
+          "details": {
+            "en": "Montreal had brought in an American quarterback to make use of the new rule. They were the first team from outside Ontario to win the cup. About 5,100 people watched at McGill's stadium on the slopes of Mount Royal. The pass soon made the Canadian game as open as the American one, and more so, because of the wider field.",
+            "es": "Montreal había traído a un mariscal de campo estadounidense para aprovechar la nueva regla. Fue el primer equipo de fuera de Ontario en ganar la copa. Lo vieron unas 5100 personas en el estadio de McGill, en las laderas del monte Royal. El pase pronto volvió el juego canadiense tan abierto como el estadounidense, y más aún por su cancha más ancha."
+          },
+          "wiki": { "en": "19th Grey Cup", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1958-12-28",
+      "title": { "en": "The Greatest Game", "es": "El partido más grande" },
+      "camera": { "lon": -82, "lat": 40, "zoom": 4.4 },
+      "text": {
+        "en": "On 28 December 1958 the Baltimore Colts beat the New York Giants 23–17 in overtime at Yankee Stadium, before a national television audience. Pro football became America's game.",
+        "es": "El 28 de diciembre de 1958, los Baltimore Colts vencieron 23-17 a los New York Giants en tiempo extra en el Yankee Stadium, ante una audiencia televisiva nacional. El fútbol americano profesional se convirtió en el juego de Estados Unidos."
+      },
+      "details": {
+        "en": "The NFL championship game featured 17 future Hall of Famers. Trailing 17–14 with two minutes left, Colts quarterback Johnny Unitas drove his team down the field, mostly with passes to Raymond Berry, and Steve Myhra kicked a 20-yard field goal with seven seconds left to tie the game. For the first time an NFL championship went to sudden-death overtime. After 8 minutes and 15 seconds, fullback Alan Ameche ran one yard for the winning touchdown. Millions watched on NBC; at one point a cable came loose and the picture was lost, and someone is said to have run onto the field to delay play until it was fixed. The game showed businessmen what football could do on television. In 1959 Lamar Hunt, a young Texas oil heir who had failed to buy an NFL team, launched a rival, the American Football League, which began play in 1960 with eight teams and a television contract with ABC. The bidding war for players that followed pushed the two leagues to merge.",
+        "es": "La final de la NFL reunió a 17 futuros miembros del Salón de la Fama. Perdiendo 17-14 a dos minutos del final, el mariscal de campo de los Colts, Johnny Unitas, llevó a su equipo campo abajo, sobre todo con pases a Raymond Berry, y Steve Myhra pateó un gol de campo de 20 yardas a siete segundos del final para empatar. Por primera vez una final de la NFL fue a tiempo extra con muerte súbita. A los 8 minutos y 15 segundos, el fullback Alan Ameche corrió una yarda para el touchdown de la victoria. Millones lo vieron por la NBC; en un momento se soltó un cable y se perdió la imagen, y se cuenta que alguien entró corriendo a la cancha para demorar el juego hasta que se arreglara. El partido mostró a los empresarios lo que el fútbol americano podía lograr en la televisión. En 1959, Lamar Hunt, un joven heredero petrolero de Texas que no había podido comprar un equipo de la NFL, lanzó una liga rival, la American Football League, que empezó a jugar en 1960 con ocho equipos y un contrato de televisión con la ABC. La guerra de ofertas por los jugadores que siguió empujó a las dos ligas a fusionarse."
+      },
+      "places": [
+        {
+          "id": "nfl-championship-1958",
+          "name": { "en": "Colts 23–17 Giants, 1958", "es": "Colts 23-17 Giants, 1958" },
+          "type": "event",
+          "cat": "gridiron",
+          "at": [-73.9281, 40.8269],
+          "date": "1958-12-28",
+          "country": "USA",
+          "place": { "en": "Yankee Stadium, the Bronx, New York, United States", "es": "Yankee Stadium, el Bronx, Nueva York, Estados Unidos" },
+          "text": {
+            "en": "The 1958 NFL championship, the first decided in sudden-death overtime, often called 'the Greatest Game Ever Played'. Its drama on television made pro football a national passion.",
+            "es": "La final de la NFL de 1958, la primera decidida con muerte súbita, a menudo llamada «el mejor partido jamás jugado». Su drama televisado convirtió el fútbol americano profesional en una pasión nacional."
+          },
+          "details": {
+            "en": "More than 60,000 people filled Yankee Stadium, and a nationwide audience, often estimated at about 45 million, watched on NBC. The Colts won with a 13-play, 80-yard drive in overtime. Players on both sides, among them Unitas, Berry, Frank Gifford and Sam Huff, became household names, and the NFL's income from television began to soar.",
+            "es": "Más de 60 000 personas llenaron el Yankee Stadium, y una audiencia nacional, que a menudo se calcula en unos 45 millones, lo vio por la NBC. Los Colts ganaron con una serie de 13 jugadas y 80 yardas en el tiempo extra. Jugadores de ambos equipos, como Unitas, Berry, Frank Gifford y Sam Huff, se hicieron famosos, y los ingresos televisivos de la NFL empezaron a dispararse."
+          },
+          "facts": [
+            { "label": { "en": "Score", "es": "Resultado" }, "value": { "en": "Baltimore Colts 23–17 New York Giants (overtime)", "es": "Baltimore Colts 23-17 New York Giants (tiempo extra)" } },
+            { "label": { "en": "Winning score", "es": "Anotación ganadora" }, "value": { "en": "Alan Ameche, 1-yard run, 8:15 into overtime", "es": "Alan Ameche, carrera de 1 yarda, a los 8:15 del tiempo extra" } }
+          ],
+          "wiki": { "en": "1958 NFL Championship Game", "es": "" }
+        },
+        {
+          "id": "johnny-unitas",
+          "name": { "en": "Johnny Unitas", "es": "Johnny Unitas" },
+          "type": "person",
+          "cat": "gridiron",
+          "at": [-73.9273, 40.8276],
+          "life": ["1933-05-07", "2002-09-11"],
+          "date": "1958-12-28",
+          "country": "USA",
+          "place": { "en": "Yankee Stadium, New York, United States", "es": "Yankee Stadium, Nueva York, Estados Unidos" },
+          "text": {
+            "en": "The Colts' quarterback, cut by his hometown Pittsburgh Steelers, whose last-minute drives in 1958 made him the model of the modern passer.",
+            "es": "El mariscal de campo de los Colts, descartado por los Steelers de su Pittsburgh natal, cuyas remontadas de último minuto en 1958 lo convirtieron en el modelo del lanzador moderno."
+          },
+          "details": {
+            "en": "Born in Pittsburgh, Unitas was released by the Steelers in 1955 and played semi-professional football for $6 a game before Baltimore signed him. He threw touchdown passes in 47 games in a row, a record that lasted 52 years, and won NFL titles in 1958 and 1959 and Super Bowl V. His crew cut and high-top boots became symbols of the game in the 1950s and 1960s.",
+            "es": "Nacido en Pittsburgh, Unitas fue dejado libre por los Steelers en 1955 y jugó al fútbol semiprofesional por 6 dólares el partido antes de que Baltimore lo fichara. Lanzó pases de touchdown en 47 partidos seguidos, un récord que duró 52 años, y ganó los títulos de la NFL de 1958 y 1959 y el Super Bowl V. Su pelo al rape y sus botines altos se volvieron símbolos del juego en las décadas de 1950 y 1960."
+          },
+          "wiki": { "en": "Johnny Unitas", "es": "Johnny Unitas" }
+        },
+        {
+          "id": "american-football-league",
+          "name": { "en": "American Football League (AFL)", "es": "Liga Estadounidense de Fútbol Americano (AFL)" },
+          "type": "institution",
+          "cat": "gridiron",
+          "at": [-87.6298, 41.8781],
+          "date": "1959-08-14",
+          "until": "1970",
+          "country": "USA",
+          "place": { "en": "Chicago, Illinois, United States (first meeting)", "es": "Chicago, Illinois, Estados Unidos (primera reunión)" },
+          "text": {
+            "en": "Rival league founded in 1959 by Lamar Hunt and other owners shut out of the NFL. It began play in 1960 with eight teams and merged with the NFL in 1970.",
+            "es": "Liga rival fundada en 1959 por Lamar Hunt y otros dueños que no habían logrado entrar en la NFL. Empezó a jugar en 1960 con ocho equipos y se fusionó con la NFL en 1970."
+          },
+          "details": {
+            "en": "Its founders called themselves the 'Foolish Club'. The AFL played a more open passing game, put players' names on the backs of their jerseys and shared its television money equally among its clubs, an idea the NFL copied. It signed stars such as Joe Namath, and in January 1969 Namath's New York Jets beat the Baltimore Colts in Super Bowl III, proving the young league's worth. Its ten teams joined the NFL in 1970.",
+            "es": "Sus fundadores se llamaban a sí mismos el «club de los tontos». La AFL practicaba un juego de pases más abierto, puso el nombre de los jugadores en la espalda de las camisetas y repartió por igual entre sus clubes el dinero de la televisión, una idea que copió la NFL. Fichó a estrellas como Joe Namath, y en enero de 1969 los New York Jets de Namath vencieron a los Baltimore Colts en el Super Bowl III y demostraron lo que valía la joven liga. Sus diez equipos se unieron a la NFL en 1970."
+          },
+          "wiki": { "en": "American Football League", "es": "American Football League" }
+        },
+        {
+          "id": "lamar-hunt",
+          "name": { "en": "Lamar Hunt", "es": "Lamar Hunt" },
+          "type": "person",
+          "cat": "gridiron",
+          "at": [-96.7970, 32.7767],
+          "life": ["1932-08-02", "2006-12-13"],
+          "date": "1959",
+          "country": "USA",
+          "place": { "en": "Dallas, Texas, United States", "es": "Dallas, Texas, Estados Unidos" },
+          "text": {
+            "en": "Texas oil heir who founded the AFL and its Dallas Texans, later the Kansas City Chiefs, and gave the Super Bowl its name.",
+            "es": "Heredero petrolero de Texas que fundó la AFL y su equipo Dallas Texans, luego Kansas City Chiefs, y le dio nombre al Super Bowl."
+          },
+          "details": {
+            "en": "Hunt helped negotiate the 1966 merger with the NFL. He suggested 'Super Bowl' half in jest, thinking of the bouncy Super Ball his children played with, and the name stuck. He also helped bring professional soccer to the United States, and the country's oldest soccer cup, the U.S. Open Cup, now carries his name, as does the trophy of the AFC championship.",
+            "es": "Hunt ayudó a negociar la fusión de 1966 con la NFL. Propuso «Super Bowl» medio en broma, pensando en la pelota saltarina Super Ball con la que jugaban sus hijos, y el nombre quedó. También ayudó a llevar el fútbol profesional a Estados Unidos, y la copa de fútbol más antigua del país, la U.S. Open Cup, lleva hoy su nombre, igual que el trofeo del campeonato de la AFC."
+          },
+          "wiki": { "en": "Lamar Hunt", "es": "Lamar Hunt" }
+        }
+      ]
+    },
+    {
+      "date": "1967-01-15",
+      "title": { "en": "The first Super Bowl", "es": "El primer Super Bowl" },
+      "camera": { "lon": -100, "lat": 38, "zoom": 3.4 },
+      "text": {
+        "en": "After the rival leagues agreed to merge, their champions met on 15 January 1967 at the Los Angeles Memorial Coliseum. Vince Lombardi's Green Bay Packers beat the Kansas City Chiefs 35–10.",
+        "es": "Después de que las ligas rivales acordaran fusionarse, sus campeones se enfrentaron el 15 de enero de 1967 en el Coliseo Memorial de Los Ángeles. Los Green Bay Packers de Vince Lombardi vencieron 35-10 a los Kansas City Chiefs."
+      },
+      "details": {
+        "en": "The war between the NFL and the AFL drove salaries up, and on 8 June 1966 the leagues announced a merger: a common draft, a championship game from that season and a single league from 1970. The first AFL–NFL World Championship Game was not a sell-out: about 62,000 people came to a stadium that held more than 90,000, with tickets at $6 to $12. Both CBS and NBC showed it. The Chiefs trailed only 14–10 at half-time, but the Packers pulled away; quarterback Bart Starr was named most valuable player, and Max McGee, a reserve who had not expected to play, caught two touchdown passes. Reporters soon called the game the Super Bowl, Lamar Hunt's name for it. Today it is the most watched annual broadcast in the United States, and Super Bowl Sunday is a national holiday in all but name. Its trophy has carried Lombardi's name since his death in 1970.",
+        "es": "La guerra entre la NFL y la AFL hizo subir los sueldos, y el 8 de junio de 1966 las ligas anunciaron su fusión: un draft común, una final desde esa temporada y una sola liga desde 1970. El primer Partido por el Campeonato Mundial AFL–NFL no agotó las entradas: fueron unas 62 000 personas a un estadio con capacidad para más de 90 000, con boletos de 6 a 12 dólares. Lo transmitieron la CBS y la NBC. Los Chiefs perdían apenas 14-10 en el entretiempo, pero los Packers se escaparon; el mariscal de campo Bart Starr fue elegido el jugador más valioso, y Max McGee, un suplente que no esperaba jugar, atrapó dos pases de touchdown. Los periodistas pronto llamaron al partido Super Bowl, el nombre que le había dado Lamar Hunt. Hoy es la transmisión anual más vista de Estados Unidos, y el domingo del Super Bowl es casi una fiesta nacional. Su trofeo lleva el nombre de Lombardi desde su muerte en 1970."
+      },
+      "places": [
+        {
+          "id": "super-bowl-i",
+          "name": { "en": "Super Bowl I", "es": "Super Bowl I" },
+          "type": "event",
+          "cat": "gridiron",
+          "at": [-118.2890, 34.0134],
+          "date": "1967-01-15",
+          "country": "USA",
+          "place": { "en": "Los Angeles Memorial Coliseum, Los Angeles, United States", "es": "Coliseo Memorial de Los Ángeles, Los Ángeles, Estados Unidos" },
+          "text": {
+            "en": "The first championship game between the NFL and the AFL: Green Bay 35, Kansas City 10. Only later called Super Bowl I, it began America's biggest annual sporting event.",
+            "es": "La primera final entre la NFL y la AFL: Green Bay 35, Kansas City 10. Recién más tarde llamada Super Bowl I, inició el mayor acontecimiento deportivo anual de Estados Unidos."
+          },
+          "details": {
+            "en": "The NFL's champions were expected to win, and they did, which seemed to prove the older league's strength until the Jets' upset two years later. The half-time show had university marching bands and two men flying over the field with rocket belts. The game is now numbered with Roman numerals, a custom adopted a few years later.",
+            "es": "Se esperaba que ganaran los campeones de la NFL, y ganaron, lo que pareció demostrar la fuerza de la liga más antigua hasta la sorpresa de los Jets dos años después. El espectáculo del entretiempo tuvo bandas universitarias y dos hombres que volaron sobre la cancha con mochilas cohete. Hoy el partido se numera con números romanos, una costumbre adoptada unos años después."
+          },
+          "facts": [
+            { "label": { "en": "Score", "es": "Resultado" }, "value": { "en": "Green Bay Packers 35–10 Kansas City Chiefs", "es": "Green Bay Packers 35-10 Kansas City Chiefs" } },
+            { "label": { "en": "Crowd", "es": "Público" }, "value": { "en": "61,946 (official)", "es": "61 946 personas (cifra oficial)" } },
+            { "label": { "en": "Most valuable player", "es": "Jugador más valioso" }, "value": { "en": "Bart Starr", "es": "Bart Starr" } }
+          ],
+          "wiki": { "en": "Super Bowl I", "es": "Super Bowl I" }
+        },
+        {
+          "id": "bart-starr",
+          "name": { "en": "Bart Starr", "es": "Bart Starr" },
+          "type": "person",
+          "cat": "gridiron",
+          "at": [-118.2870, 34.0150],
+          "life": ["1934-01-09", "2019-05-26"],
+          "date": "1967-01-15",
+          "country": "USA",
+          "place": { "en": "Los Angeles, United States", "es": "Los Ángeles, Estados Unidos" },
+          "text": {
+            "en": "Green Bay's quarterback, a 17th-round draft pick who became most valuable player of the first two Super Bowls.",
+            "es": "El mariscal de campo de Green Bay, elegido en la 17.ª ronda del draft, que fue el jugador más valioso de los dos primeros Super Bowls."
+          },
+          "details": {
+            "en": "Born in Montgomery, Alabama, Starr led the Packers to five NFL titles in seven years under Lombardi, including the 'Ice Bowl' of 31 December 1967, which he won with a quarterback sneak in a temperature of about −25 °C. He later coached the Packers.",
+            "es": "Nacido en Montgomery, Alabama, Starr llevó a los Packers a cinco títulos de la NFL en siete años con Lombardi, entre ellos el «Ice Bowl» del 31 de diciembre de 1967, que ganó con una escapada del mariscal de campo con unos −25 °C. Más tarde fue entrenador de los Packers."
+          },
+          "wiki": { "en": "Bart Starr", "es": "Bart Starr" }
+        },
+        {
+          "id": "vince-lombardi",
+          "name": { "en": "Vince Lombardi", "es": "Vince Lombardi" },
+          "type": "person",
+          "cat": "gridiron",
+          "at": [-88.0622, 44.5013],
+          "life": ["1913-06-11", "1970-09-03"],
+          "date": "1967-01-15",
+          "country": "USA",
+          "place": { "en": "Green Bay, Wisconsin, United States", "es": "Green Bay, Wisconsin, Estados Unidos" },
+          "text": {
+            "en": "Green Bay's coach from 1959 to 1967, who won five NFL titles and the first two Super Bowls. The Super Bowl trophy bears his name.",
+            "es": "Entrenador de Green Bay de 1959 a 1967, que ganó cinco títulos de la NFL y los dos primeros Super Bowls. El trofeo del Super Bowl lleva su nombre."
+          },
+          "details": {
+            "en": "Born in Brooklyn to an Italian immigrant family, Lombardi took over a Packers team that had won one game in 1958 and made it the team of the 1960s. He preached discipline and simple plays done perfectly, such as the 'power sweep', and he insisted that his Black and white players be treated alike, refusing to accept segregated hotels or bars. He died of cancer in 1970, and the trophy was named in his honour.",
+            "es": "Nacido en Brooklyn en una familia de inmigrantes italianos, Lombardi tomó un equipo de los Packers que había ganado un solo partido en 1958 y lo convirtió en el equipo de la década de 1960. Predicaba la disciplina y las jugadas simples hechas a la perfección, como el «power sweep», e insistía en que sus jugadores negros y blancos fueran tratados igual, rechazando hoteles o bares segregados. Murió de cáncer en 1970, y el trofeo recibió su nombre en su honor."
+          },
+          "wiki": { "en": "Vince Lombardi", "es": "Vince Lombardi" }
+        }
+      ]
+    },
+    {
+      "date": "2005-07",
+      "title": { "en": "The cost to the brain", "es": "El costo para el cerebro" },
+      "camera": { "lon": -76.5, "lat": 41.0, "zoom": 5.5 },
+      "text": {
+        "en": "In 2005 the Pittsburgh pathologist Bennet Omalu described chronic traumatic encephalopathy (CTE) in the brain of the former Steelers centre Mike Webster. Football had to face the damage of repeated blows to the head.",
+        "es": "En 2005, el patólogo Bennet Omalu, de Pittsburgh, describió la encefalopatía traumática crónica (ETC) en el cerebro del exjugador de los Steelers Mike Webster. El fútbol americano tuvo que enfrentar el daño de los golpes repetidos en la cabeza."
+      },
+      "details": {
+        "en": "Mike Webster, the Hall of Fame centre of four Super Bowl-winning Steelers teams, died on 24 September 2002, aged 50, after years of confusion, depression and poverty. Bennet Omalu, a Nigerian-born forensic pathologist at the Allegheny County coroner's office, examined his brain at his own expense and found clumps of tau protein like those seen in punch-drunk boxers. His paper, 'Chronic traumatic encephalopathy in a National Football League player', appeared in the journal Neurosurgery in July 2005. Doctors on the NFL's own committee on brain injuries demanded its retraction, but more cases followed, among them former players who had taken their own lives. In 2013 the league agreed to settle a lawsuit by thousands of former players, and a federal court approved the deal in 2015. In 2017 Boston University found CTE in 110 of 111 brains of former NFL players donated to its brain bank, a skewed sample but a striking one. The rules have since changed to limit hits to the head, and many parents now keep their children away from tackle football.",
+        "es": "Mike Webster, centro del Salón de la Fama en cuatro equipos de los Steelers campeones del Super Bowl, murió el 24 de septiembre de 2002, a los 50 años, después de años de confusión, depresión y pobreza. Bennet Omalu, un patólogo forense nacido en Nigeria que trabajaba en la oficina forense del condado de Allegheny, examinó su cerebro pagándolo de su bolsillo y encontró acumulaciones de proteína tau como las de los boxeadores «sonados». Su artículo, «Encefalopatía traumática crónica en un jugador de la National Football League», apareció en la revista Neurosurgery en julio de 2005. Médicos del propio comité de lesiones cerebrales de la NFL exigieron que se retirara, pero siguieron apareciendo casos, entre ellos exjugadores que se habían quitado la vida. En 2013 la liga aceptó un acuerdo en una demanda de miles de exjugadores, y un tribunal federal lo aprobó en 2015. En 2017, la Universidad de Boston halló ETC en 110 de 111 cerebros de exjugadores de la NFL donados a su banco de cerebros, una muestra sesgada pero impactante. Desde entonces las reglas cambiaron para limitar los golpes a la cabeza, y muchos padres alejan hoy a sus hijos del fútbol americano de contacto."
+      },
+      "places": [
+        {
+          "id": "mike-webster",
+          "name": { "en": "Mike Webster", "es": "Mike Webster" },
+          "type": "person",
+          "cat": "gridiron",
+          "at": [-80.0130, 40.4467],
+          "life": ["1952-03-18", "2002-09-24"],
+          "date": "2002-09-24",
+          "country": "USA",
+          "place": { "en": "Pittsburgh, Pennsylvania, United States", "es": "Pittsburgh, Pensilvania, Estados Unidos" },
+          "text": {
+            "en": "'Iron Mike', the Pittsburgh Steelers' centre from 1974 to 1988 and a Hall of Famer, whose brain showed the first diagnosed case of CTE in a former NFL player.",
+            "es": "«Iron Mike», centro de los Pittsburgh Steelers de 1974 a 1988 y miembro del Salón de la Fama, cuyo cerebro mostró el primer caso diagnosticado de ETC en un exjugador de la NFL."
+          },
+          "details": {
+            "en": "Born in Tomahawk, Wisconsin, Webster also played for Kansas City and won four Super Bowls with Pittsburgh. As a centre he hit or was hit on almost every play, tens of thousands of blows over his career. In retirement he lost his memory and his money, lived for a time in his truck and used a stun gun to get to sleep. A court later ruled that his disability had been caused by football.",
+            "es": "Nacido en Tomahawk, Wisconsin, Webster también jugó para Kansas City y ganó cuatro Super Bowls con Pittsburgh. Como centro golpeaba o era golpeado en casi cada jugada, decenas de miles de golpes en su carrera. Ya retirado perdió la memoria y el dinero, vivió un tiempo en su camioneta y usaba una pistola eléctrica para poder dormir. Más tarde un tribunal dictaminó que su discapacidad había sido causada por el fútbol americano."
+          },
+          "wiki": { "en": "Mike Webster", "es": "Mike Webster" }
+        },
+        {
+          "id": "bennet-omalu",
+          "name": { "en": "Bennet Omalu", "es": "Bennet Omalu" },
+          "type": "person",
+          "cat": "gridiron",
+          "at": [-79.9960, 40.4390],
+          "life": ["1968-09-30", null],
+          "date": "2005-07",
+          "country": "NGA",
+          "place": { "en": "Allegheny County coroner's office, Pittsburgh, Pennsylvania, United States", "es": "Oficina forense del condado de Allegheny, Pittsburgh, Pensilvania, Estados Unidos" },
+          "text": {
+            "en": "Nigerian-American forensic pathologist who identified and named CTE in former NFL players. The 2015 film Concussion tells his story.",
+            "es": "Patólogo forense nigeriano-estadounidense que identificó y bautizó la ETC en exjugadores de la NFL. La película La verdad oculta (Concussion), de 2015, cuenta su historia."
+          },
+          "details": {
+            "en": "Omalu grew up in Nigeria and trained as a doctor there before moving to the United States in the 1990s. He was working in Pittsburgh when Webster's body came in. He named the disease and later found it in other former Steelers, among them Terry Long and Justin Strzelczyk. The NFL long rejected his findings; in 2016 a league official acknowledged before Congress a link between football and CTE.",
+            "es": "Omalu creció en Nigeria y se formó como médico allí antes de mudarse a Estados Unidos en la década de 1990. Trabajaba en Pittsburgh cuando llegó el cuerpo de Webster. Bautizó la enfermedad y luego la encontró en otros exjugadores de los Steelers, entre ellos Terry Long y Justin Strzelczyk. La NFL rechazó sus hallazgos durante años; en 2016 un directivo de la liga reconoció ante el Congreso un vínculo entre el fútbol americano y la ETC."
+          },
+          "wiki": { "en": "Bennet Omalu", "es": "Bennet Omalu" }
+        },
+        {
+          "id": "omalu-cte-paper-2005",
+          "name": { "en": "'Chronic Traumatic Encephalopathy in a National Football League Player'", "es": "«Encefalopatía traumática crónica en un jugador de la National Football League»" },
+          "type": "work",
+          "cat": "gridiron",
+          "at": [-79.9532, 40.4444],
+          "date": "2005-07",
+          "country": "USA",
+          "by": { "en": "Bennet Omalu and colleagues", "es": "Bennet Omalu y colegas" },
+          "place": { "en": "Pittsburgh, Pennsylvania (published in Neurosurgery)", "es": "Pittsburgh, Pensilvania (publicado en Neurosurgery)" },
+          "text": {
+            "en": "The paper in the journal Neurosurgery that described CTE in Mike Webster's brain. NFL doctors demanded that it be withdrawn; it was not.",
+            "es": "El artículo de la revista Neurosurgery que describió la ETC en el cerebro de Mike Webster. Médicos de la NFL exigieron que se retirara; no se retiró."
+          },
+          "details": {
+            "en": "Omalu and his co-authors described tau tangles spread through Webster's brain and argued that they came from repeated concussive blows. The NFL's committee on brain injuries had been publishing studies that played down the risks of concussions. The journal printed the critics' letters but kept the paper, which opened a new field of research.",
+            "es": "Omalu y sus coautores describieron ovillos de proteína tau repartidos por el cerebro de Webster y sostuvieron que provenían de golpes repetidos con conmoción. El comité de lesiones cerebrales de la NFL venía publicando estudios que minimizaban los riesgos de las conmociones. La revista publicó las cartas de los críticos, pero mantuvo el artículo, que abrió un nuevo campo de investigación."
+          },
+          "wiki": { "en": "Chronic traumatic encephalopathy", "es": "Encefalopatía traumática crónica" }
+        },
+        {
+          "id": "nfl-concussion-settlement",
+          "name": { "en": "The NFL concussion settlement", "es": "El acuerdo de la NFL por las conmociones" },
+          "type": "event",
+          "cat": "gridiron",
+          "at": [-75.1497, 39.9512],
+          "date": "2015-04-22",
+          "country": "USA",
+          "place": { "en": "Federal court, Philadelphia, Pennsylvania, United States", "es": "Tribunal federal, Filadelfia, Pensilvania, Estados Unidos" },
+          "text": {
+            "en": "In 2013 the NFL agreed to settle a lawsuit by thousands of former players who said it had hidden the dangers of head injuries. A federal judge in Philadelphia approved it in 2015.",
+            "es": "En 2013, la NFL aceptó un acuerdo en la demanda de miles de exjugadores que la acusaban de haber ocultado los peligros de las lesiones en la cabeza. Una jueza federal de Filadelfia lo aprobó en 2015."
+          },
+          "details": {
+            "en": "The deal was first worth $765 million; the judge asked for more, and the cap on payments was lifted. The NFL admitted no wrongdoing. In 2021 it emerged that doctors assessing claims had used 'race-norming', which assumed that Black players started with lower thinking skills and so made it harder for them to qualify; the league agreed to end the practice.",
+            "es": "El acuerdo valía al principio 765 millones de dólares; la jueza pidió más, y se eliminó el tope de los pagos. La NFL no admitió culpa. En 2021 se supo que los médicos que evaluaban los reclamos habían usado la «normalización por raza», que suponía que los jugadores negros partían de una capacidad cognitiva menor y les hacía más difícil calificar; la liga aceptó terminar con esa práctica."
+          },
+          "wiki": { "en": "Concussions in American football", "es": "" }
+        },
+        {
+          "id": "boston-university-cte-study-2017",
+          "name": { "en": "Boston University's CTE study", "es": "El estudio de la Universidad de Boston sobre la ETC" },
+          "type": "work",
+          "cat": "gridiron",
+          "at": [-71.1054, 42.3505],
+          "date": "2017-07-25",
+          "country": "USA",
+          "by": { "en": "Jesse Mez, Ann McKee and colleagues", "es": "Jesse Mez, Ann McKee y colegas" },
+          "place": { "en": "Boston University, Boston, Massachusetts, United States", "es": "Universidad de Boston, Boston, Massachusetts, Estados Unidos" },
+          "text": {
+            "en": "Published in JAMA in July 2017: CTE in 177 of 202 brains of former football players, including 110 of 111 former NFL players and 7 of 8 from the CFL.",
+            "es": "Publicado en JAMA en julio de 2017: ETC en 177 de 202 cerebros de exjugadores de fútbol americano, entre ellos 110 de 111 exjugadores de la NFL y 7 de 8 de la CFL."
+          },
+          "details": {
+            "en": "The brains came from families who chose to donate them, often because the player had shown symptoms, so the study could not say how common CTE is among all players. But it found the disease at every level, from high school to the professionals, and more severe in those who had played longer. It changed the debate in both the United States and Canada.",
+            "es": "Los cerebros provenían de familias que decidieron donarlos, a menudo porque el jugador había mostrado síntomas, así que el estudio no podía decir cuán común es la ETC entre todos los jugadores. Pero halló la enfermedad en todos los niveles, desde la escuela secundaria hasta los profesionales, y más grave en quienes habían jugado más tiempo. Cambió el debate tanto en Estados Unidos como en Canadá."
+          },
+          "facts": [
+            { "label": { "en": "Former NFL players", "es": "Exjugadores de la NFL" }, "value": { "en": "110 of 111 with CTE", "es": "110 de 111 con ETC" } },
+            { "label": { "en": "Former CFL players", "es": "Exjugadores de la CFL" }, "value": { "en": "7 of 8 with CTE", "es": "7 de 8 con ETC" } }
+          ]
+        }
+      ]
+    }
+  ],
+  "outcome": {
+    "en": "From a banned college brawl and a 25-a-side kicking match, students and coaches built two games out of rugby, with the scrimmage, downs and the forward pass, and Canada kept its own rules and its Grey Cup. The NFL grew from a car showroom in Canton into the richest league in the world, and the Super Bowl into a national ritual. The game's history also includes the Native children of Carlisle, the Black players shut out until 1946, and the players whose brains paid for the hits; the fight to make football fairer and safer goes on.",
+    "es": "A partir de una pelea universitaria prohibida y de un partido de patadas de 25 contra 25, estudiantes y entrenadores construyeron dos juegos desde el rugby, con el scrimmage, los downs y el pase adelantado, y Canadá conservó sus reglas y su Grey Cup. La NFL pasó de una concesionaria de autos en Canton a ser la liga más rica del mundo, y el Super Bowl, un ritual nacional. La historia del juego también incluye a los niños indígenas de Carlisle, a los jugadores negros excluidos hasta 1946 y a los jugadores cuyos cerebros pagaron los golpes; la lucha por un fútbol americano más justo y seguro continúa."
+  },
+  "sources": [
+    { "title": "Rutgers University: In the first collegiate football game 150 years ago, Rutgers beat Princeton", "url": "https://www.rutgers.edu/news/birthplace-college-football" },
+    { "title": "The Harvard Crimson: Harvard's 'Bloody Monday'", "url": "https://www.thecrimson.com/article/2018/3/29/bloody-monday-retrospection/" },
+    { "title": "McGill University Archives: McGill and the birth of football", "url": "https://archives.mcgill.ca/public/hist_scevents/football/football.htm" },
+    { "title": "The Canadian Encyclopedia: Football", "url": "https://www.thecanadianencyclopedia.ca/en/article/football" },
+    { "title": "Pro Football Hall of Fame: The birth of pro football", "url": "https://www.profootballhof.com/football-history/birth-of-pro-football/" },
+    { "title": "Pro Football Hall of Fame: NFL founded in Canton on Sept. 17, 1920", "url": "https://www.profootballhof.com/news/nfl-founded-in-canton-on-sept-17-1920" },
+    { "title": "Pro Football Hall of Fame: The Greatest Game Ever Played", "url": "https://www.profootballhof.com/news/greatest-game-ever-played" },
+    { "title": "NCAA: History", "url": "https://www.ncaa.org/about-us/history" },
+    { "title": "Smithsonian Magazine: The early history of football's forward pass", "url": "https://www.smithsonianmag.com/history/the-early-history-of-footballs-forward-pass-78015237/" },
+    { "title": "National Park Service: Carlisle Federal Indian Boarding School National Monument site bulletin", "url": "https://www.nps.gov/cibs/planyourvisit/upload/Carlisle-Federal-Indian-Boarding-School-National-Monument-Site-Bulletin.pdf" },
+    { "title": "Federal Register: Proclamation 10870, Carlisle Federal Indian Boarding School National Monument (2024)", "url": "https://www.federalregister.gov/documents/2024/12/12/2024-29459/establishment-of-the-carlisle-federal-indian-boarding-school-national-monument" },
+    { "title": "Los Angeles Public Library: Los Angeles and the reintegration of the NFL", "url": "https://www.lapl.org/news-stories/articles/los-angeles-and-reintegration-nfl" },
+    { "title": "PBS Frontline: The autopsy that changed football", "url": "https://www.pbs.org/wgbh/frontline/article/the-autopsy-that-changed-football/" },
+    { "title": "Boston University: CTE found in 99 percent of former NFL players studied", "url": "https://www.bu.edu/federal/2017/07/26/cte-found-in-99-percent-of-former-nfl-players-studied/" },
+    { "title": "Oneida Football Club (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Oneida_Football_Club" },
+    { "title": "1874 Harvard vs. McGill football game (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1874_Harvard_vs._McGill_football_game" },
+    { "title": "Burnside rules (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Burnside_rules" },
+    { "title": "1st Grey Cup (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1st_Grey_Cup" },
+    { "title": "Super Bowl I (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Super_Bowl_I" }
+  ]
+}
