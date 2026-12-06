@@ -2310,7 +2310,7 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
   }
   await page.evaluate(() => window.atlas.play.pin.next());
   const pd = await info('pin');
-  check(pinPanel.packs === 11 && pinPanel.back && !pinMap.names && pinMap.game && pinMap.card && tapped.pin && r1.results?.[0]?.km < 400 && /\d+ km/.test(pinCard) && pd.done && pd.done.score > 20000 && pd.done.stars === 3 && pd.done.badges.includes('play-sharp'),
+  check(pinPanel.packs === 12 && pinPanel.back && !pinMap.names && pinMap.game && pinMap.card && tapped.pin && r1.results?.[0]?.km < 400 && /\d+ km/.test(pinCard) && pd.done && pd.done.score > 20000 && pd.done.stars === 3 && pd.done.badges.includes('play-sharp'),
     `Pin it: ${pinPanel.packs} packs; names hidden; a tap on ${p0.place[0]} lands ${Math.round(r1.results?.[0]?.km)} km off; five rounds ${pd.done?.score} ${'★'.repeat(pd.done?.stars ?? 0)}; badges ${pd.done?.badges.join(', ')}`);
   await page.evaluate(() => window.atlas.play.pin.start({ pack: 'heritage', hard: true }));
   await page.waitForTimeout(600);
@@ -9793,6 +9793,128 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   check(!!esc && /Escondida/.test(c6) && /Copper/.test(c6) && /Who mines the most/.test(c6),
     `Mines and minerals: ${c6.slice(0, 200)}…`);
   await F(() => { window.atlas.shell.card.hide(); window.atlas.app.deactivate('mines'); });
+  check(!errors.length, `no console errors (${errors.slice(0, 3).join(' | ')})`);
+  await ctx.close();
+}
+
+// 83. Sports through time and Sports today (v0.73.0), on a phone. Explore → Time travel → Sports through time lists
+// the collection's stories with two buttons for its map filters, and a story opens with its bar. Where sports were
+// born: the legend counts the places, and Sheffield FC's card says when it was founded and opens its story. Sports
+// today: football's heat map (Brazil a national passion, its card with its league, FIFA and its best results), the
+// national leagues and FIFA's members; rugby's Britain with its four nations on its card. The quizzes Which sport?,
+// Where was it born? and Which came first? (sports), and Pin it's sport pack.
+{
+  const { page, errors, ctx } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=0,30,1.4&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const wait = (ms) => page.waitForTimeout(ms);
+  const goTo = async (lon, lat, z) => { await F(([lon, lat, z]) => { const r = window.atlas.app.renderer; r.view.flyTo({ lon, lat, zoom: z }, 0); r.requestRender(); }, [lon, lat, z]); await wait(1000); };
+  const tapAt = async (lon, lat) => { const xy = await F(([lon, lat]) => window.atlas.app.renderer.view.project(lon, lat), [lon, lat]); if (xy) await page.touchscreen.tap(xy[0], xy[1]); return !!xy; };
+  const card = () => F(() => document.querySelector('.country-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '');
+  const ready = (id, ms = 30000) => page.waitForFunction((id) => { const l = window.atlas.app.instance(id); return l?.ready || l?.error; }, id, { timeout: ms }).catch(() => {});
+  const state = (id) => F((id) => { const l = window.atlas.app.instance(id); return l ? { error: l.error ?? l.state.error ?? null, options: { ...l.options }, legend: l.def.legend(l) } : null; }, id);
+  const openPicker = async () => {
+    await page.tap('[data-dock="explore"]'); await wait(250); await page.tap('.menu [data-menu="time"]'); await wait(300);
+    await F(() => [...document.querySelectorAll('.mode-card')].find((c) => /Sports through time/.test(c.textContent))?.click());
+    await page.waitForSelector('.war-card', { timeout: 15000 }).catch(() => {});
+  };
+
+  // The picker: every story, and the two filters.
+  await openPicker();
+  const idx = await F(() => fetch('data/sports/index.json').then((r) => r.json()));
+  const list = idx.conflicts ?? idx.stories ?? [];
+  const pk = await F(() => ({ cards: [...document.querySelectorAll('.war-card')].map((c) => c.dataset.war), filters: [...document.querySelectorAll('[data-filter]')].map((b) => b.dataset.filter) }));
+  check(list.length >= 12 && pk.cards.length === list.length && pk.filters.join() === 'sports-today,sports', `the Sports through time picker: ${pk.cards.length} stories (${list.length} in the index); filters ${pk.filters.join(', ')}`);
+  const first = list.find((s) => s.id === 'the-rules-of-football') ?? list[0];
+  await F((id) => document.querySelector(`.war-card[data-war="${id}"]`)?.click(), first?.id);
+  await page.waitForSelector('.warbar', { timeout: 20000 }).catch(() => {});
+  await wait(1500);
+  const bar = await F(() => ({ mode: window.atlas.app.mode, title: document.querySelector('.warbar .wb-title')?.textContent ?? '' }));
+  check(bar.mode === 'sports' && bar.title.length > 3, `a story opens: ${bar.mode}, "${bar.title}"`);
+  await F(() => document.querySelector('.warbar .wb-exit')?.click());
+  await wait(1500);
+
+  // Where sports were born, from the picker's button: Sheffield FC's card and its story.
+  await openPicker();
+  await F(() => document.querySelector('[data-filter="sports"]')?.click());
+  await ready('sports');
+  const s1 = await state('sports');
+  const items = await F(() => fetch('data/sports/items.json').then((r) => r.json()).then((j) => j.items));
+  const sfc = items.find((x) => x.id === 'sheffield-fc');
+  await goTo(sfc?.at[0] ?? -1.47, sfc?.at[1] ?? 53.38, 40);
+  await tapAt(sfc?.at[0] ?? -1.47, sfc?.at[1] ?? 53.38);
+  await wait(800);
+  const c1 = await card();
+  check(!s1?.error && /^\d+ places in the story of sport/.test(s1?.legend.title ?? '') && Number(/^\d+/.exec(s1?.legend.title ?? '')?.[0]) >= 150 && s1?.legend.items.length >= 6
+    && /Sheffield/.test(c1) && /Founded/.test(c1) && /1857/.test(c1) && /Open its story/.test(c1),
+    `Where sports were born: ${s1?.legend.title}, ${s1?.legend.items.length} sports; Sheffield FC: ${c1.slice(0, 120)}…`);
+  await F(() => [...document.querySelectorAll('.country-card:not([hidden]) button')].find((b) => /Open its story/.test(b.textContent))?.click());
+  await page.waitForSelector('.warbar', { timeout: 20000 }).catch(() => {});
+  await wait(1500);
+  const bar2 = await F(() => ({ mode: window.atlas.app.mode, title: document.querySelector('.warbar .wb-title')?.textContent ?? '' }));
+  check(bar2.mode === 'sports' && sfc && bar2.title.length > 3, `"Open its story" opens Sheffield FC's story (${bar2.title})`);
+  await F(() => document.querySelector('.warbar .wb-exit')?.click());
+  await wait(1500);
+  await F(() => { window.atlas.shell.card.hide(); window.atlas.app.deactivate('sports'); });
+
+  // Sports today, from the picker's other button: football's heat map and Brazil's card.
+  await openPicker();
+  await F(() => document.querySelector('[data-filter="sports-today"]')?.click());
+  await ready('sports-today');
+  const t1 = await state('sports-today');
+  await goTo(-47.9, -12, 3);
+  await tapAt(-47.9, -12);
+  await wait(800);
+  const c2 = await card();
+  check(!t1?.error && /^⚽ Football \(soccer\) · How popular it is/.test(t1?.legend.title ?? '') && t1?.legend.items.length === 4 && /World body: FIFA/.test(t1?.legend.note ?? '') && /Olympic/.test(t1?.legend.note ?? '') && /As of 2026-12/.test(t1?.legend.note ?? '')
+    && /How popular\s*A national passion/.test(c2) && /League/.test(c2) && /Série A/.test(c2) && /Member of FIFA\s*since 19\d\d/.test(c2) && /Best results/.test(c2),
+    `Sports today: ${t1?.legend.title}; Brazil: ${c2.slice(0, 220)}…`);
+  await F(() => window.atlas.shell.card.hide());
+  await F(() => window.atlas.app.setOption('sports-today', 'show', 'league'));
+  await wait(400);
+  const t2 = await state('sports-today');
+  await F(() => window.atlas.app.setOption('sports-today', 'show', 'member'));
+  await wait(400);
+  const t3 = await state('sports-today');
+  check(/· National leagues/.test(t2?.legend.title ?? '') && t2?.legend.items.some((i) => /A professional league/.test(i.label)) && /· Members of FIFA/.test(t3?.legend.title ?? '') && t3?.legend.items.some((i) => /Full member/.test(i.label)),
+    `the leagues (${t2?.legend.items.map((i) => i.label).join(', ')}) and FIFA's members (${t3?.legend.items.map((i) => i.label).join(', ')})`);
+  // Rugby: Britain's four nations.
+  await F(() => { window.atlas.app.setOption('sports-today', 'sport', 'rugby'); window.atlas.app.setOption('sports-today', 'show', 'level'); });
+  await wait(500);
+  const t4 = await state('sports-today');
+  await goTo(-2, 53, 4);
+  await tapAt(-1.5, 52.5);
+  await wait(800);
+  const c3 = await card();
+  check(/^🏉 Rugby union · How popular it is/.test(t4?.legend.title ?? '') && /World Rugby/.test(t4?.legend.note ?? '') && /England/.test(c3) && /Scotland/.test(c3) && /Wales/.test(c3) && /Six Nations|Premiership/.test(c3),
+    `rugby: ${t4?.legend.title}; Britain: ${c3.slice(0, 220)}…`);
+  await F(() => { window.atlas.shell.card.hide(); window.atlas.app.deactivate('sports-today'); });
+
+  // The quizzes.
+  for (const kind of ['sport', 'sportfrom']) {
+    await F((k) => window.atlas.learn.startQuiz(k, 'world'), kind);
+    await page.waitForSelector('.learn-card:not([hidden]) .quiz-opt', { timeout: 30000 }).catch(() => {});
+    const q = await F(() => ({ head: document.querySelector('.learn-card .tool-head')?.textContent ?? '', q: document.querySelector('.learn-card .quiz-q')?.textContent ?? '', item: document.querySelector('.learn-card .quiz-item, .learn-card .item-sample')?.textContent ?? '', opts: [...document.querySelectorAll('.learn-card .quiz-opt')].map((b) => b.textContent) }));
+    await F(() => document.querySelector('.learn-card .quiz-opt')?.click());
+    await wait(400);
+    const fb = await F(() => document.querySelector('.learn-card .quiz-fb')?.textContent ?? '');
+    check(/1\/10/.test(q.head) && q.opts.length === 4 && new Set(q.opts).size === 4 && !!q.item && !!fb, `quiz "${kind}": ${q.q} ${q.item} (${q.opts.join(' / ')}) → ${fb.slice(0, 60)}`);
+    await F(() => window.atlas.learn.stopQuiz?.());
+    await wait(300);
+  }
+  await F(() => window.atlas.learn.startQuiz('sportorder', 'world'));
+  await page.waitForFunction(() => window.atlas.learn.quiz?.qs?.length, null, { timeout: 15000 }).catch(() => {});
+  await wait(600);
+  const oq = await F(() => { const q = window.atlas.learn.quiz; return q && { n: q.qs.length, set: q.qs[0].set?.map((x) => x.name.en) }; });
+  check(oq?.n === 10 && oq.set?.length === 4, `Which came first? (sports): ${oq?.n} rounds of four (${oq?.set?.join(' / ')})`);
+  await F(() => window.atlas.learn.stopQuiz?.());
+
+  // Pin it's sport pack.
+  await F(() => window.atlas.play.pin.start({ pack: 'sports' }));
+  await page.waitForFunction(() => !!window.atlas.play.pin.info, null, { timeout: 15000 }).catch(() => {});
+  const pin = await F(() => { const i = window.atlas.play.pin.info; return i && { pack: i.pack, place: i.place?.[0] }; });
+  const pins = await F(() => fetch('data/play/pins.json').then((r) => r.json()).then((j) => (j.packs ?? j).sports?.length ?? 0));
+  check(pin?.pack === 'sports' && !!pin.place && pins >= 40, `Pin it, sport's grounds and clubs: ${pins} places; first "${pin?.place}"`);
+  await F(() => window.atlas.play.pin.stop?.());
   check(!errors.length, `no console errors (${errors.slice(0, 3).join(' | ')})`);
   await ctx.close();
 }
