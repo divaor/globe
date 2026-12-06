@@ -75,6 +75,7 @@ export function filtersPanel(app: App): FiltersPanel {
       chip(t('labelCapitals'), s.labels.capitals, (v) => (s.labels.capitals = v)),
       chip(t('labelCities'), s.labels.cities, (v) => (s.labels.cities = v)),
       chip(t('labelSeas'), s.labels.seas, (v) => (s.labels.seas = v)),
+      chip(t('labelIslands'), s.labels.islands !== false, (v) => (s.labels.islands = v)),
       chip(t('graticule'), s.graticule, (v) => (s.graticule = v)),
     );
   };

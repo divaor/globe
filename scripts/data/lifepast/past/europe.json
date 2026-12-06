@@ -4111,6 +4111,105 @@
         "Webster, A Prehistory of Sardinia 2300–500 BC (1996)",
         "Blake and Knapp (eds.), The Archaeology of Mediterranean Prehistory (2005)"
       ]
+    },
+    {
+      "id": "prehistoric-sardinia",
+      "name": {
+        "en": "Prehistoric Sardinia",
+        "es": "La Cerdeña prehistórica"
+      },
+      "names": [
+        "Hunters-gatherers"
+      ],
+      "where": [
+        [
+          7.9,
+          38.7,
+          10,
+          41.4
+        ]
+      ],
+      "from": -10000,
+      "to": -2201,
+      "base": {
+        "gov": "band",
+        "govText": {
+          "en": "Small bands of related families with no rulers.",
+          "es": "Pequeñas bandas de familias emparentadas, sin gobernantes."
+        },
+        "food": "foraging",
+        "foodText": {
+          "en": "Fish and shellfish from the coasts, birds, wild plants and the Sardinian pika, a rabbit-sized animal found only on Sardinia and Corsica.",
+          "es": "Pescado y mariscos de las costas, aves, plantas silvestres y el pika de Cerdeña, un animal del tamaño de un conejo que solo vivía en Cerdeña y Córcega."
+        },
+        "family": "other",
+        "langs": [
+          {
+            "en": "Unknown languages",
+            "es": "lenguas desconocidas"
+          }
+        ],
+        "beliefs": {
+          "en": "Unknown; probably spirits of animals, places and the dead, as among most foragers.",
+          "es": "Desconocidas; probablemente espíritus de animales, lugares y muertos, como entre casi todos los recolectores."
+        },
+        "women": {
+          "en": "Unknown; among most foragers, women gathered much of the food and had a say in the camp.",
+          "es": "Se desconoce; entre casi todos los recolectores, las mujeres conseguían buena parte del alimento y opinaban en el campamento."
+        },
+        "daily": {
+          "en": "A few bands, perhaps a few hundred people, lived in caves such as Corbeddu and along the shore. They had crossed the sea to get here, and the island’s pikas were their main meat.",
+          "es": "Unas pocas bandas, quizá unos cientos de personas, vivían en cuevas como la de Corbeddu y a orillas del mar. Habían cruzado el mar para llegar, y los pikas de la isla eran su carne principal."
+        },
+        "life": 30,
+        "adult": 54,
+        "child": 40,
+        "gdp": 550,
+        "literacy": 0,
+        "unfree": 0,
+        "war": 0
+      },
+      "eras": [
+        {
+          "from": -10000
+        },
+        {
+          "from": -4500,
+          "gov": "chiefdom",
+          "govText": {
+            "en": "Farming villages of related families, led by elders and chiefs; no towns or kings.",
+            "es": "Aldeas agrícolas de familias emparentadas, guiadas por ancianos y jefes; sin ciudades ni reyes."
+          },
+          "food": "wheat",
+          "foodText": {
+            "en": "Wheat and barley, lentils, sheep, goats, pigs and cattle, with fish and shellfish on the coasts.",
+            "es": "Trigo y cebada, lentejas, ovejas, cabras, cerdos y vacas, con pescado y mariscos en las costas."
+          },
+          "beliefs": {
+            "en": "Ancestors buried in rock-cut tombs, the domus de janas (\"fairy houses\"), and rites at the stepped altar of Monte d’Accoddi.",
+            "es": "Antepasados enterrados en tumbas excavadas en la roca, las domus de janas («casas de hadas»), y ritos en el altar escalonado de Monte d’Accoddi."
+          },
+          "women": {
+            "en": "Women and men farmed together; many figurines of full-bodied women suggest a goddess or honoured mothers.",
+            "es": "Mujeres y hombres cultivaban juntos; muchas figurillas de mujeres robustas sugieren una diosa o madres veneradas."
+          },
+          "daily": {
+            "en": "Farmers had come by sea from about 5700 BC. Villages of round huts grew crops and herded; black obsidian from Monte Arci was traded to Corsica, Italy and southern France.",
+            "es": "Los agricultores habían llegado por mar hacia el 5700 a. C. Aldeas de chozas redondas cultivaban y pastoreaban; la obsidiana negra del Monte Arci se comerciaba hasta Córcega, Italia y el sur de Francia."
+          },
+          "life": 29,
+          "adult": 52,
+          "child": 44,
+          "gdp": 650,
+          "height": 162,
+          "war": 1
+        }
+      ],
+      "sources": [
+        "Lilliu, La civiltà dei Sardi dal Paleolitico all’età dei nuraghi (1988)",
+        "Sondaar et al., \"The human colonization of Sardinia: a Late-Pleistocene human fossil from Corbeddu Cave\", Comptes Rendus de l’Académie des Sciences 320 (1995)",
+        "Blake and Knapp (eds.), The Archaeology of Mediterranean Prehistory (2005)"
+      ]
     }
   ]
 }

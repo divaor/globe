@@ -53,6 +53,7 @@ const STRINGS: Record<string, [string, string] | [string, string, string]> = {
   labelCapitals: ['Capitals', 'Capitales'],
   labelCities: ['Cities', 'Ciudades'],
   labelSeas: ['Seas and oceans', 'Mares y océanos'],
+  labelIslands: ['Islands', 'Islas'],
   labelValues: ['Filter values under country names', 'Valores del filtro bajo los nombres de país'],
   showAll: ['Everything about', 'Todo sobre'],
   showLess: ['Show less', 'Ver menos'],

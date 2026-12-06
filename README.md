@@ -617,6 +617,14 @@ A backup made as Atlas Globe still opens.
   professional, semi-professional or amateur one, or none). The three sports quizzes and the Pin it pack (now 505
   grounds and clubs) take in the new sports, and a guided tour, Court, combat, speed and water: where they began,
   goes from the wrestlers of Beni Hasan and Olympia to Edo, Berlin, the Kodokan, Springfield and Ordrup.
+- **Island names (v0.76.0):** the names of 411 islands and island groups that are part of a country, or share one,
+  and so had no name on the map: Sardinia, Sicily, Tasmania, Borneo, Hokkaidō, Vancouver Island, Tierra del Fuego,
+  the Balearic Islands, the Galápagos… In their own style, so they are not taken for countries or cities: italic,
+  in sand on the dark map and brown on the light one, and island groups in small capitals. Bigger islands show
+  first; smaller ones as you zoom in. They show at past dates too, and can be turned off with Islands in the
+  labels (Settings and the map's filters). Island countries (Iceland, Madagascar, Cuba…) keep their own name.
+  Also: in **Life in the past**, a polity the border map draws over faraway islands now gets a profile for each
+  one, so Sardinia at 8000 BC shows its own foragers and no longer Madagascar's.
 - **Deep time (Explore → Deep time, v0.45.0):** the Earth from its first days to today on one animated, interactive
   timeline, joined with the plate tectonics of Pangea to today. The continents move (the plate model back to a
   billion years ago, an impression before that), and the planet's look changes with time: a magma ocean, an orange

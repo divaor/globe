@@ -15,7 +15,9 @@ export interface Vals {
   life?: number; adult?: number; child?: number; gdp?: number; literacy?: number; height?: number; unfree?: number; war?: number; pop?: number;
   gov?: string; govText?: Two; food?: string; foodText?: Two; family?: string; langs?: Two[]; beliefs?: Two; women?: Two; daily?: Two;
 }
-export interface Profile { id: string; n: Two; names?: string[]; areas?: [number, number, number, number][]; from: number; to: number; base: Vals; e: (Vals & { f: number })[]; src: string[] }
+/** `where` (v0.76.0): boxes that limit a name to part of the world, for a map's name that covers far-apart places (the
+ *  "Hunters-gatherers" of 8,000 BC are both Madagascar and Sardinia). */
+export interface Profile { id: string; n: Two; names?: string[]; areas?: [number, number, number, number][]; where?: [number, number, number, number][]; from: number; to: number; base: Vals; e: (Vals & { f: number })[]; src: string[] }
 interface PastData { p: Profile[] }
 interface CountryData {
   years: number[]; lex: Record<string, (number | null)[]>; gdp: Record<string, (number | null)[]>; child: Record<string, (number | null)[]>;
@@ -39,10 +41,14 @@ export function loadLife(): Promise<void> {
   }, (e) => { loading = null; throw e; }));
 }
 export const lifeReady = () => !!past && !!countries;
+/** Whether a name's profiles hold only part of the world (`where`), so a polity of that name is looked at part by part. */
+export const namePartly = (name: string) => (byName.get(name) ?? []).some((p) => !!p.where);
 
-/** The profile of a polity on the map of `mapYear`: by its name, else the smallest box its label point is in. */
+const inBox = (lp: [number, number], b: [number, number, number, number]) => lp[0] >= b[0] && lp[0] <= b[2] && lp[1] >= b[1] && lp[1] <= b[3];
+/** The profile of a polity on the map of `mapYear`: by its name (where its profile has boxes, only inside them), else
+ *  the smallest box its label point is in. */
 export function profileOf(name: string, lp: [number, number], mapYear: number): Profile | null {
-  for (const p of byName.get(name) ?? []) if (p.from <= mapYear && mapYear <= p.to) return p;
+  for (const p of byName.get(name) ?? []) if (p.from <= mapYear && mapYear <= p.to && (!p.where || p.where.some((b) => inBox(lp, b)))) return p;
   let best: Profile | null = null, bestA = Infinity;
   for (const p of past?.p ?? []) {
     if (!p.areas || p.from > mapYear || mapYear > p.to) continue;

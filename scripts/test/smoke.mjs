@@ -10136,6 +10136,67 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await ctx.close();
 }
 
+// 86. Island names, and Sardinia's own past (v0.76.0), on a phone. Over the western Mediterranean the map names
+// Sardinia, Corsica and the Balearic Islands (an island group, in small capitals) in their own style; Islands in the
+// labels takes them away, and so do the country names (games hide them with those). They stay at a past date. In 8000
+// BC, Life in the past gives Sardinia its own foragers and Madagascar its own, though the border map draws both as
+// one "Hunters-gatherers" shape.
+{
+  const { page, errors, ctx } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=6,40,1.4&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const wait = (ms) => page.waitForTimeout(ms);
+  const drawn = () => F(() => window.atlas.app.renderer.labels.drawn.map((d) => d.text));
+  const goTo = async (lon, lat, z) => { await F(([lon, lat, z]) => { const r = window.atlas.app.renderer; r.view.flyTo({ lon, lat, zoom: z }, 0); r.requestRender(); }, [lon, lat, z]); await wait(1200); };
+  const tapAt = async (lon, lat) => { const sp = await F(([lon, lat]) => { const r = window.atlas.app.renderer, p = r.view.project(lon, lat), rect = r.canvasRect(); return p && { x: rect.left + p[0], y: rect.top + p[1] }; }, [lon, lat]); if (sp) await page.touchscreen.tap(sp.x, sp.y); return !!sp; };
+  const cardText = () => F(() => document.querySelector('.country-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '');
+  await page.waitForFunction(() => window.atlas.app.renderer.islands?.length > 300, null, { timeout: 20000 }).catch(() => {});
+  const info = await F(() => { const r = window.atlas.app.renderer; return { n: r.islands.length, groups: r.islands.filter((i) => i.group).length, sardinia: r.islands.find((i) => i.name === 'Sardinia'), iceland: r.islands.some((i) => i.name === 'Iceland') }; });
+  check(info.n > 300 && info.groups > 50 && info.sardinia?.es === 'Cerdeña' && !info.iceland, `${info.n} island names (${info.groups} groups); Sardinia is "${info.sardinia?.es}" in Spanish; Iceland keeps its country name`);
+  await goTo(7, 40.5, 5.2);
+  const names = await drawn();
+  check(['Sardinia', 'Corsica', 'Sicily'].every((n) => names.includes(n)) && ['ITALY', 'FRANCE'].every((n) => names.includes(n)), `the western Mediterranean names its islands: ${names.filter((n) => /Sardinia|Corsica|Balearic|Sicily|Mallorca/i.test(n)).join(', ')} (with ${names.filter((n) => /ITALY|FRANCE|SPAIN/.test(n)).join(', ')})`);
+  const style = await F(() => { const r = window.atlas.app.renderer, th = r.theme ?? null; return { island: th?.island ?? null }; });
+  await F(() => { const r = window.atlas.app.renderer; r.settings.labels.islands = false; r.requestRender(); });
+  await wait(800);
+  const off = await drawn();
+  await F(() => { const r = window.atlas.app.renderer; r.settings.labels.islands = true; r.settings.labels.countries = false; r.requestRender(); });
+  await wait(800);
+  const noCountries = await drawn();
+  await F(() => { const r = window.atlas.app.renderer; r.settings.labels.countries = true; r.requestRender(); });
+  check(!off.includes('Sardinia') && !noCountries.includes('Sardinia'), `Islands off: ${off.includes('Sardinia') ? 'Sardinia still there' : 'gone'}; country names off: ${noCountries.includes('Sardinia') ? 'Sardinia still there' : 'gone'}${style.island ? ` (island colour ${style.island})` : ''}`);
+
+  // 8000 BC: the names stay, and Life in the past tells Sardinia from Madagascar.
+  await page.waitForFunction(() => window.atlas.then, null, { timeout: 20000 }).catch(() => {});
+  await F(() => window.atlas.then.set(-8000));
+  await page.waitForFunction(() => window.atlas.then.info?.loaded && window.atlas.then.polityAt(9, 40), null, { timeout: 20000 }).catch(() => {});
+  const polities = await F(() => [window.atlas.then.polityAt(9, 40), window.atlas.then.polityAt(46.9, -19.5)]);
+  // Closer in, with room for the Balearic Islands' name (a group, in capitals) beside Sardinia's.
+  await goTo(6, 40, 6.5);
+  await page.waitForFunction(() => window.atlas.app.renderer.labels.drawn.some((d) => d.text === 'Sardinia'), null, { timeout: 5000 }).catch(() => {});
+  const past = await drawn();
+  check(past.includes('Sardinia') && past.some((n) => n === 'BALEARIC ISLANDS' || n === 'Mallorca'), `in 8000 BC the map still names the islands: ${past.filter((n) => /Sardinia|Corsica|BALEARIC|Mallorca|Menorca|Sicily/.test(n)).join(', ')}`);
+  await goTo(9, 40.1, 5.5);
+  await F(() => window.atlas.app.activate('life-past'));
+  await page.waitForFunction(() => window.atlas.app.instance('life-past')?.ready, null, { timeout: 20000 }).catch(() => {});
+  await wait(1200);
+  await tapAt(9.05, 40.0);
+  await page.waitForSelector('.country-card:not([hidden])', { timeout: 8000 }).catch(() => {});
+  await wait(500);
+  const sard = await cardText();
+  await F(() => window.atlas.shell.card.hide());
+  await goTo(46.9, -19.5, 4.5);
+  await tapAt(46.9, -19.5);
+  await page.waitForSelector('.country-card:not([hidden])', { timeout: 8000 }).catch(() => {});
+  await wait(500);
+  const mada = await cardText();
+  await F(() => window.atlas.shell.card.hide());
+  check(polities[0] && polities[0] === polities[1] && /Prehistoric Sardinia/.test(sard) && !/Island hunter-gatherers|Madagascar/.test(sard) && /Island hunter-gatherers/.test(mada) && !/Sardinia/.test(mada),
+    `8000 BC, both "${polities[0]}": Sardinia ${sard.slice(0, 140)}… / Madagascar ${mada.slice(0, 120)}…`);
+  await F(() => window.atlas.app.deactivate('life-past'));
+  check(!errors.length, `no console errors (${errors.slice(0, 3).join(' | ')})`);
+  await ctx.close();
+}
+
 await browser.close();
 console.log(failures.length ? `\n${failures.length} check(s) failed` : '\nall checks passed');
 process.exit(failures.length ? 1 : 0);
