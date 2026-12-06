@@ -11,6 +11,7 @@ import type { Shell } from '../ui/shell';
 import type { RenderCtx } from '../layers/types';
 import { resultCard } from '../ui/result';
 import { h, icon, clear, toggle, segmented } from '../ui/dom';
+import { suggest } from '../ui/suggest';
 import { fmtNumber, dataLang, tx, nm, lang } from '../app/i18n';
 import { dataUrl } from '../data/store';
 import { L, type PlayHost, type HostGame } from '../play/host';
@@ -787,12 +788,13 @@ export class Master implements HostGame {
     const opts = this.optionValues();
     if (q.step === 'type') {
       const xt = this.ext(q.deck);
-      const list = h('datalist', { id: 'mw-names' }, ...(capDeck(q.deck) ? [] : (xt ? xt.names(s.allowed) : [...s.allowed.keys()].map((k) => this.name(k))).map((n) => h('option', { value: n }))));
-      const input = h('input', { type: 'text', class: 'names-input', list: 'mw-names', autocomplete: 'off', autocapitalize: 'words', spellcheck: 'false', 'aria-label': L('Your answer', 'Tu respuesta'), placeholder: xt ? xt.placeholder() : capDeck(q.deck) ? L('Type the capital…', 'Escribe la capital…') : L('Type the country…', 'Escribe el país…'), 'data-master': 'type' }) as HTMLInputElement;
+      const input = h('input', { type: 'text', class: 'names-input', autocomplete: 'off', autocorrect: 'off', autocapitalize: 'words', spellcheck: 'false', 'aria-label': L('Your answer', 'Tu respuesta'), placeholder: xt ? xt.placeholder() : capDeck(q.deck) ? L('Type the capital…', 'Escribe la capital…') : L('Type the country…', 'Escribe el país…'), 'data-master': 'type' }) as HTMLInputElement;
       const go = h('button', { type: 'button', class: 'pill sm primary', 'data-master': 'check' }, icon(Send, 15), L('Check', 'Comprobar'));
       go.addEventListener('click', () => this.typeAnswer(input.value));
       input.addEventListener('keydown', (e) => { if (e.key === 'Enter') this.typeAnswer(input.value); });
-      this.card.append(list, input, h('div', { class: 'hop-actions' }, go, this.showMe()));
+      // The names that match what is typed, to tap (v0.72.2; not for capitals, which would give them away).
+      const names = capDeck(q.deck) ? [] : xt ? xt.names(s.allowed) : [...s.allowed.keys()].map((k) => this.name(k));
+      this.card.append(input, suggest(input, names, (n) => this.typeAnswer(n)), h('div', { class: 'hop-actions' }, go, this.showMe()));
       setTimeout(() => input.focus(), 60);
     } else if (opts.length) {
       const grid = h('div', { class: `quiz-opts${q.deck === 'flags' && !q.reverse ? ' mw-flags' : ''}` });

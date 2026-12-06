@@ -1196,7 +1196,11 @@ free map area (`view.mapH`, `midY`) ends above it as it ends below a card; the g
 again (`refit()`), and `view.fitZoom()` keeps a country, or a game's points, no closer than they fit in that area.
 With the keyboard up the area is whatever room is left between the card and the keyboard (v0.43.4: its least height
 of 200 px reached up under the card on a phone with little room), and `fitZoom()` works from the area's scale as it
-is now, not as it was at the last frame (the country came out a quarter of the size).
+is now, not as it was at the last frame (the country came out a quarter of the size). Typing a name (Master the
+world, Outline), the names that match show as a row to tap (`ui/suggest.ts`, v0.72.2) in place of the browser's
+`<datalist>`, which Android's WebView shows as a drop-down over the answer box and the keyboard: under the box with a
+mouse; on a phone docked at the bottom of what is in view, above the app's bar where that stays above the keyboard.
+A tap answers with that name.
 
 **Today's puzzles as far as they went.** Today's challenge (v0.43.2) is kept in `atlas-globe:daily-run` after every
 answer. Every other daily (v0.43.3: Put it on the map, Fill the map's region and country of the day, and the map

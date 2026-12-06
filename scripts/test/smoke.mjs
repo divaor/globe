@@ -6562,7 +6562,8 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
 // the keyboard open (its height given to the map, as the browser reports it), the question is framed again and the
 // whole country fits between the card's bottom edge and the keyboard (v0.43.4: on a phone with little room left, the
 // map's least height of 200 px reached up under the card); with the keyboard closed, it is framed for the whole free
-// area again. In both, the country fills at least half the room.
+// area again. In both, the country fills at least half the room. Typing, the names that match show in a row docked
+// above the app's bar, to tap (v0.72.2).
 for (const dev of ['Pixel 7', 'iPhone 13']) {
   const { page, errors, ctx } = await open({ ...devices[dev] }, '#p=globe&l=political&c=10,25,1.1&lang=en');
   const F = (fn, arg) => page.evaluate(fn, arg);
@@ -6594,6 +6595,22 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   const fills = (b) => Math.max(b.h / b.room, b.w / b.vw) >= 0.5;
   check(open0.typing && open0.inside && kb.kb > 0 && kb.inside && fills(kb) && after.inside && fills(after),
     `${dev}: ${kb.id} fits between the card and the keyboard (${kb.w}×${kb.h} px in ${kb.room} px of room), and is framed for the whole area again after (${after.w}×${after.h} px in ${after.room} px)`);
+  // The names to tap while typing (v0.72.2), in place of the browser's list (a drop-down over the box and the
+  // keyboard on Android): "moz" offers Mozambique in a row docked above the app's bar, and a tap answers with it.
+  await F(() => { const m = window.atlas.master; m.s.q.id = 'MOZ'; m.s.q.step = 'type'; m.render(); });
+  await page.waitForTimeout(400);
+  await page.focus('[data-master="type"]');
+  await page.keyboard.type('moz', { delay: 30 });
+  await page.waitForTimeout(500);
+  const strip = await F(() => {
+    const r = document.querySelector('.name-strip:not([hidden])'), d = document.querySelector('.dock')?.getBoundingClientRect();
+    return r && { docked: r.classList.contains('docked'), names: [...r.querySelectorAll('.name-chip')].map((c) => c.textContent), aboveBar: !d || r.getBoundingClientRect().bottom <= d.top + 1, lists: document.querySelectorAll('datalist, input[list]').length };
+  });
+  await page.tap('.name-strip .name-chip');
+  await page.waitForTimeout(700);
+  const picked = await F(() => ({ fb: document.querySelector('.play-card .quiz-fb')?.textContent ?? document.querySelector('.play-card')?.innerText.slice(0, 120) ?? '', rows: document.querySelectorAll('.name-strip:not([hidden])').length }));
+  check(strip?.docked && strip.names[0] === 'Mozambique' && strip.aboveBar && strip.lists === 0 && /Mozambique/.test(picked.fb) && picked.rows === 0,
+    `${dev}: typing "moz" offers ${strip?.names.join(', ')} above the app's bar (no browser list); a tap answers: ${picked.fb.replace(/\s+/g, ' ').slice(0, 60)}`);
   check(!errors.length, `the keyboard (${dev}): no page errors${errors.length ? ': ' + errors.join(' | ') : ''}`);
   await ctx.close();
 }

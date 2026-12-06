@@ -1179,6 +1179,12 @@ html.orrery-open .learn-card { z-index: 26; }
 .names-input { width: 100%; height: 42px; margin: 4px 0 2px; padding: 0 12px; border-radius: var(--r-md); border: 1px solid var(--line-strong); background: var(--chip); color: var(--text); font: inherit; font-size: var(--fs-lg); }
 .names-input:focus { outline: 2px solid var(--accent); outline-offset: 0; }
 .names-input.miss { animation: names-miss .35s; }
+/* The names that match what is typed (v0.72.2): a row scrolled sideways, under the box; on a phone, docked just
+   above the keyboard or the app's bar (--above: how far from the page's bottom). */
+.name-strip { display: flex; gap: 6px; margin: 4px 0 2px; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain; }
+.name-strip::-webkit-scrollbar { display: none; }
+.name-strip.docked { position: fixed; z-index: 30; left: calc(8px + var(--safe-l)); right: calc(8px + var(--safe-r)); bottom: calc(var(--above, 0px) + 6px); margin: 0; padding: 6px; border-radius: var(--r-lg); background: var(--glass-strong); box-shadow: var(--shadow); }
+.name-chip { flex: none; height: 38px; padding: 0 14px; font-size: var(--fs-md); white-space: nowrap; }
 @keyframes names-miss { 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
 .names-recent { max-height: 110px; overflow-y: auto; }
 #app .outline-canvas { position: static; inset: auto; display: block; margin: 8px auto 4px; border-radius: var(--r-md); background: rgba(8,14,26,.55); }
