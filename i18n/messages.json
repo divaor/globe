@@ -1,6 +1,6 @@
 {
  "about": "The app's texts, by their English (scripts/i18n/extract.mjs). A language file, public/data/i18n/<lang>.json, maps each \"en\" (or \"key\", for a text with a context: the same English with another meaning) to its translation; \"es\" is the Spanish, for reference.",
- "count": 7093,
+ "count": 7104,
  "messages": [
   {
    "en": " (below sea level)",
@@ -1446,7 +1446,7 @@
    "en": "A major sport",
    "es": "Un deporte mayor",
    "where": [
-    "src/layers/packs/sports.ts:47"
+    "src/layers/packs/sports.ts:57"
    ]
   },
   {
@@ -1530,14 +1530,14 @@
    "en": "A national league",
    "es": "Una liga nacional",
    "where": [
-    "src/layers/packs/sports.ts:55"
+    "src/layers/packs/sports.ts:65"
    ]
   },
   {
    "en": "A national passion",
    "es": "Una pasión nacional",
    "where": [
-    "src/layers/packs/sports.ts:46"
+    "src/layers/packs/sports.ts:56"
    ]
   },
   {
@@ -1694,7 +1694,7 @@
    "en": "A professional league",
    "es": "Una liga profesional",
    "where": [
-    "src/layers/packs/sports.ts:52"
+    "src/layers/packs/sports.ts:62"
    ]
   },
   {
@@ -1778,7 +1778,7 @@
    "en": "A semi-professional league",
    "es": "Una liga semiprofesional",
    "where": [
-    "src/layers/packs/sports.ts:53"
+    "src/layers/packs/sports.ts:63"
    ]
   },
   {
@@ -3547,7 +3547,7 @@
    "en": "Amateur: players are not paid",
    "es": "Amateur: no se les paga a los jugadores",
    "where": [
-    "src/layers/packs/sports.ts:87"
+    "src/layers/packs/sports.ts:97"
    ]
   },
   {
@@ -3627,7 +3627,7 @@
    "en": "An Olympic sport since {0}",
    "es": "Deporte olímpico desde {0}",
    "where": [
-    "src/layers/packs/sports.ts:82"
+    "src/layers/packs/sports.ts:92"
    ]
   },
   {
@@ -3641,7 +3641,7 @@
    "en": "An amateur league",
    "es": "Una liga amateur",
    "where": [
-    "src/layers/packs/sports.ts:54"
+    "src/layers/packs/sports.ts:64"
    ]
   },
   {
@@ -4671,14 +4671,14 @@
    "en": "Associate member",
    "es": "Miembro asociado",
    "where": [
-    "src/layers/packs/sports.ts:60"
+    "src/layers/packs/sports.ts:70"
    ]
   },
   {
    "en": "Associate member of {0}",
    "es": "Miembro asociado de {0}",
    "where": [
-    "src/layers/packs/sports.ts:95"
+    "src/layers/packs/sports.ts:105"
    ]
   },
   {
@@ -5375,6 +5375,14 @@
    ]
   },
   {
+   "en": "Badminton",
+   "es": "Bádminton",
+   "where": [
+    "src/layers/packs/heritage.ts:604",
+    "src/layers/packs/sports.ts:42"
+   ]
+  },
+  {
    "en": "Baghdad through time",
    "es": "Bagdad a través del tiempo",
    "where": [
@@ -5512,6 +5520,14 @@
    "es": "El magma del basalto, enfriado despacio bajo tierra en grandes cristales oscuros.",
    "where": [
     "src/geology/data.ts:134"
+   ]
+  },
+  {
+   "en": "Baseball and softball",
+   "es": "Béisbol y sóftbol",
+   "where": [
+    "src/layers/packs/heritage.ts:602",
+    "src/layers/packs/sports.ts:40"
    ]
   },
   {
@@ -5937,7 +5953,7 @@
    "en": "Best results",
    "es": "Mejores resultados",
    "where": [
-    "src/layers/packs/sports.ts:96"
+    "src/layers/packs/sports.ts:106"
    ]
   },
   {
@@ -6794,7 +6810,7 @@
    "where": [
     "src/addons/filters.ts:254",
     "src/artguide/cards.ts:42",
-    "src/layers/packs/heritage.ts:690"
+    "src/layers/packs/heritage.ts:700"
    ]
   },
   {
@@ -8256,7 +8272,7 @@
    "en": "Coming to the Olympics in {0}",
    "es": "Llega a los Juegos Olímpicos en {0}",
    "where": [
-    "src/layers/packs/sports.ts:83"
+    "src/layers/packs/sports.ts:93"
    ]
   },
   {
@@ -9068,6 +9084,14 @@
    "es": "Alunizaje tripulado",
    "where": [
     "src/space/surface.ts:22"
+   ]
+  },
+  {
+   "en": "Cricket",
+   "es": "Críquet",
+   "where": [
+    "src/layers/packs/heritage.ts:601",
+    "src/layers/packs/sports.ts:39"
    ]
   },
   {
@@ -11823,7 +11847,7 @@
    "en": "Everything",
    "es": "Todo",
    "where": [
-    "src/layers/packs/heritage.ts:604",
+    "src/layers/packs/heritage.ts:614",
     "src/layers/packs/inside.ts:492",
     "src/onmap/onmap.ts:43"
    ]
@@ -12259,6 +12283,14 @@
     "src/layers/packs/born.ts:110",
     "src/layers/packs/heritage.ts:440",
     "src/lives/born.ts:150"
+   ]
+  },
+  {
+   "en": "Field hockey",
+   "es": "Hockey sobre césped",
+   "where": [
+    "src/layers/packs/heritage.ts:608",
+    "src/layers/packs/sports.ts:46"
    ]
   },
   {
@@ -13220,7 +13252,7 @@
    "es": "Fundado",
    "where": [
     "src/green/cards.ts:90",
-    "src/layers/packs/heritage.ts:688"
+    "src/layers/packs/heritage.ts:698"
    ]
   },
   {
@@ -13729,7 +13761,7 @@
    "en": "Full member",
    "es": "Miembro pleno",
    "where": [
-    "src/layers/packs/sports.ts:59"
+    "src/layers/packs/sports.ts:69"
    ]
   },
   {
@@ -14404,6 +14436,14 @@
    "es": "¡Oído de oro! 🎧",
    "where": [
     "src/learn/learn.ts:2175"
+   ]
+  },
+  {
+   "en": "Golf",
+   "es": "Golf",
+   "where": [
+    "src/layers/packs/heritage.ts:607",
+    "src/layers/packs/sports.ts:45"
    ]
   },
   {
@@ -15762,15 +15802,15 @@
    "en": "How popular",
    "es": "Qué tan popular",
    "where": [
-    "src/layers/packs/sports.ts:99"
+    "src/layers/packs/sports.ts:109"
    ]
   },
   {
    "en": "How popular it is",
    "es": "Qué tan popular es",
    "where": [
-    "src/layers/packs/sports.ts:117",
-    "src/layers/packs/sports.ts:154"
+    "src/layers/packs/sports.ts:127",
+    "src/layers/packs/sports.ts:164"
    ]
   },
   {
@@ -16066,6 +16106,14 @@
    "es": "El hielo puede esconder un naufragio tanto como la profundidad. En noviembre de 1915 el hielo marino del mar de Weddell aplastó el Endurance de Ernest Shackleton, que se hundió hasta 3 008 m bajo un mar a menudo cubierto de hielo grueso. En 2022 la expedición Endurance22 envió robots submarinos desde el rompehielos S.A. Agulhas II. El 5 de marzo lo encontraron erguido y bien conservado, con su nombre todavía legible en la popa.",
    "where": [
     "src/learn/tours.ts:79"
+   ]
+  },
+  {
+   "en": "Ice hockey",
+   "es": "Hockey sobre hielo",
+   "where": [
+    "src/layers/packs/heritage.ts:609",
+    "src/layers/packs/sports.ts:47"
    ]
   },
   {
@@ -18551,6 +18599,14 @@
    ]
   },
   {
+   "en": "Lacrosse",
+   "es": "Lacrosse",
+   "where": [
+    "src/layers/packs/heritage.ts:610",
+    "src/layers/packs/sports.ts:48"
+   ]
+  },
+  {
    "en": "Lacus (a small lava \"lake\")",
    "es": "Lacus (un pequeño «lago» de lava)",
    "where": [
@@ -19016,7 +19072,7 @@
    "en": "League",
    "es": "Liga",
    "where": [
-    "src/layers/packs/sports.ts:94"
+    "src/layers/packs/sports.ts:104"
    ]
   },
   {
@@ -19270,7 +19326,7 @@
    "en": "Life",
    "es": "Vida",
    "where": [
-    "src/layers/packs/heritage.ts:687"
+    "src/layers/packs/heritage.ts:697"
    ]
   },
   {
@@ -21214,7 +21270,7 @@
    "en": "Member of {0}",
    "es": "Miembro de {0}",
    "where": [
-    "src/layers/packs/sports.ts:95"
+    "src/layers/packs/sports.ts:105"
    ]
   },
   {
@@ -21228,14 +21284,14 @@
    "en": "Members of the world body",
    "es": "Miembros del organismo mundial",
    "where": [
-    "src/layers/packs/sports.ts:119"
+    "src/layers/packs/sports.ts:129"
    ]
   },
   {
    "en": "Members of {0}",
    "es": "Miembros de {0}",
    "where": [
-    "src/layers/packs/sports.ts:154"
+    "src/layers/packs/sports.ts:164"
    ]
   },
   {
@@ -22640,8 +22696,8 @@
    "en": "National leagues",
    "es": "Ligas nacionales",
    "where": [
-    "src/layers/packs/sports.ts:118",
-    "src/layers/packs/sports.ts:154"
+    "src/layers/packs/sports.ts:128",
+    "src/layers/packs/sports.ts:164"
    ]
   },
   {
@@ -23738,7 +23794,7 @@
    "en": "No world body with member nations",
    "es": "Sin un organismo mundial con países miembros",
    "where": [
-    "src/layers/packs/sports.ts:77"
+    "src/layers/packs/sports.ts:87"
    ]
   },
   {
@@ -23972,14 +24028,14 @@
    "en": "Not a member",
    "es": "No es miembro",
    "where": [
-    "src/layers/packs/sports.ts:61"
+    "src/layers/packs/sports.ts:71"
    ]
   },
   {
    "en": "Not an Olympic sport",
    "es": "No es deporte olímpico",
    "where": [
-    "src/layers/packs/sports.ts:86"
+    "src/layers/packs/sports.ts:96"
    ]
   },
   {
@@ -25403,7 +25459,7 @@
     "src/deeptime/deeptime.ts:1015",
     "src/green/cards.ts:200",
     "src/layers/packs/heritage.ts:530",
-    "src/layers/packs/heritage.ts:695"
+    "src/layers/packs/heritage.ts:705"
    ]
   },
   {
@@ -25438,7 +25494,7 @@
    "en": "Opened",
    "es": "Apertura",
    "where": [
-    "src/layers/packs/heritage.ts:688",
+    "src/layers/packs/heritage.ts:698",
     "src/layers/packs/inside.ts:555"
    ]
   },
@@ -26469,7 +26525,7 @@
    "where": [
     "src/layers/packs/artmap.ts:161",
     "src/layers/packs/heritage.ts:439",
-    "src/layers/packs/heritage.ts:607"
+    "src/layers/packs/heritage.ts:617"
    ]
   },
   {
@@ -27253,7 +27309,7 @@
    "en": "Played at the Olympics in {0}",
    "es": "Se jugó en los Juegos Olímpicos en {0}",
    "where": [
-    "src/layers/packs/sports.ts:84"
+    "src/layers/packs/sports.ts:94"
    ]
   },
   {
@@ -27267,14 +27323,14 @@
    "en": "Played, with no national league",
    "es": "Se juega, sin liga nacional",
    "where": [
-    "src/layers/packs/sports.ts:56"
+    "src/layers/packs/sports.ts:66"
    ]
   },
   {
    "en": "Played: a small community",
    "es": "Se juega: una comunidad pequeña",
    "where": [
-    "src/layers/packs/sports.ts:49"
+    "src/layers/packs/sports.ts:59"
    ]
   },
   {
@@ -27400,6 +27456,14 @@
    ]
   },
   {
+   "en": "Polo",
+   "es": "Polo",
+   "where": [
+    "src/layers/packs/heritage.ts:611",
+    "src/layers/packs/sports.ts:49"
+   ]
+  },
+  {
    "en": "Pop art, 1962",
    "es": "Arte pop, 1962",
    "where": [
@@ -27424,7 +27488,7 @@
    "en": "Popular, with a national league",
    "es": "Popular, con liga nacional",
    "where": [
-    "src/layers/packs/sports.ts:48"
+    "src/layers/packs/sports.ts:58"
    ]
   },
   {
@@ -27606,7 +27670,7 @@
    "en": "Professional since {0}",
    "es": "Profesional desde {0}",
    "where": [
-    "src/layers/packs/sports.ts:87"
+    "src/layers/packs/sports.ts:97"
    ]
   },
   {
@@ -28647,7 +28711,7 @@
    "es": "Con anillo: nuevos en ese momento ({0})",
    "where": [
     "src/layers/packs/heritage.ts:492",
-    "src/layers/packs/heritage.ts:651"
+    "src/layers/packs/heritage.ts:661"
    ]
   },
   {
@@ -30752,7 +30816,7 @@
    "en": "Shown at the Olympics as a demonstration sport",
    "es": "Se mostró en los Juegos Olímpicos como deporte de exhibición",
    "where": [
-    "src/layers/packs/sports.ts:85"
+    "src/layers/packs/sports.ts:95"
    ]
   },
   {
@@ -30984,7 +31048,7 @@
    "es": "Desde {0}",
    "where": [
     "src/layers/packs/heritage.ts:526",
-    "src/layers/packs/heritage.ts:691"
+    "src/layers/packs/heritage.ts:701"
    ]
   },
   {
@@ -31771,8 +31835,8 @@
    "es": "Deporte",
    "where": [
     "src/layers/packs/heritage.ts:590",
-    "src/layers/packs/heritage.ts:686",
-    "src/layers/packs/sports.ts:115",
+    "src/layers/packs/heritage.ts:696",
+    "src/layers/packs/sports.ts:125",
     "src/learn/progress.ts:19",
     "src/lives/born.ts:36"
    ]
@@ -31796,7 +31860,7 @@
    "es": "El deporte a través del tiempo",
    "where": [
     "src/app/i18n.ts:234",
-    "src/layers/packs/heritage.ts:697",
+    "src/layers/packs/heritage.ts:707",
     "src/learn/learn.ts:2674",
     "src/modes/stories.ts:206"
    ]
@@ -31805,7 +31869,7 @@
    "en": "Sports today",
    "es": "El deporte hoy",
    "where": [
-    "src/layers/packs/sports.ts:110"
+    "src/layers/packs/sports.ts:120"
    ]
   },
   {
@@ -31869,6 +31933,14 @@
    "es": "Cuadros de unos 150 km donde se han compartido avistamientos desde 1970 (GBIF, registros con licencia abierta; sin animales de zoológico). Más oscuro: más avistamientos, lo que también significa más gente observando.",
    "where": [
     "src/layers/packs/wild.ts:210"
+   ]
+  },
+  {
+   "en": "Squash",
+   "es": "Squash",
+   "where": [
+    "src/layers/packs/heritage.ts:606",
+    "src/layers/packs/sports.ts:44"
    ]
   },
   {
@@ -32664,6 +32736,14 @@
    ]
   },
   {
+   "en": "Table tennis",
+   "es": "Tenis de mesa",
+   "where": [
+    "src/layers/packs/heritage.ts:605",
+    "src/layers/packs/sports.ts:43"
+   ]
+  },
+  {
    "en": "Tahiti, 1769",
    "es": "Tahití, 1769",
    "where": [
@@ -32787,7 +32867,7 @@
    "en": "Tap a country for its league and best results. As of {0}.",
    "es": "Toca un país para ver su liga y sus mejores resultados. Datos de {0}.",
    "where": [
-    "src/layers/packs/sports.ts:156"
+    "src/layers/packs/sports.ts:166"
    ]
   },
   {
@@ -33460,6 +33540,14 @@
    "es": "Tendaguru, Tanzania",
    "where": [
     "src/geology/data.ts:343"
+   ]
+  },
+  {
+   "en": "Tennis",
+   "es": "Tenis",
+   "where": [
+    "src/layers/packs/heritage.ts:603",
+    "src/layers/packs/sports.ts:41"
    ]
   },
   {
@@ -39207,7 +39295,7 @@
    "en": "This sport has no world body with member nations.",
    "es": "Este deporte no tiene un organismo mundial con países miembros.",
    "where": [
-    "src/layers/packs/sports.ts:155"
+    "src/layers/packs/sports.ts:165"
    ]
   },
   {
@@ -42569,14 +42657,14 @@
    "en": "Where each club was founded, each ground opened, each rule book written and each match played. Tap one for its card and its story.",
    "es": "Dónde se fundó cada club, se abrió cada cancha, se escribió cada reglamento y se jugó cada partido. Toca uno para ver su ficha y su historia.",
    "where": [
-    "src/layers/packs/heritage.ts:654"
+    "src/layers/packs/heritage.ts:664"
    ]
   },
   {
    "en": "Where each sport is most popular, where it has professional leagues, and who belongs to its world body: football, rugby, American football and more.",
    "es": "Dónde es más popular cada deporte, dónde tiene ligas profesionales y quién pertenece a su organismo mundial: fútbol, rugby, fútbol americano y más.",
    "where": [
-    "src/layers/packs/sports.ts:111"
+    "src/layers/packs/sports.ts:121"
    ]
   },
   {
@@ -44495,7 +44583,7 @@
    "en": "World body",
    "es": "Organismo mundial",
    "where": [
-    "src/layers/packs/sports.ts:79"
+    "src/layers/packs/sports.ts:89"
    ]
   },
   {
@@ -44635,7 +44723,7 @@
     "src/compare/model.ts:101",
     "src/deeptime/deeptime.ts:679",
     "src/layers/packs/facts.ts:66",
-    "src/layers/packs/sports.ts:95",
+    "src/layers/packs/sports.ts:105",
     "src/wild/cards.ts:90"
    ]
   },
@@ -45998,7 +46086,7 @@
    "en": "clubs, grounds and players",
    "es": "clubes, estadios y jugadores",
    "where": [
-    "src/layers/packs/heritage.ts:664"
+    "src/layers/packs/heritage.ts:674"
    ]
   },
   {
@@ -46309,7 +46397,7 @@
    "en": "founded {0}",
    "es": "fundado en {0}",
    "where": [
-    "src/layers/packs/sports.ts:78"
+    "src/layers/packs/sports.ts:88"
    ]
   },
   {
@@ -47710,8 +47798,8 @@
    "es": "desde {0}",
    "where": [
     "src/layers/packs/heritage.ts:352",
-    "src/layers/packs/sports.ts:95",
-    "src/layers/packs/sports.ts:152"
+    "src/layers/packs/sports.ts:105",
+    "src/layers/packs/sports.ts:162"
    ]
   },
   {
@@ -48046,7 +48134,7 @@
    "en": "the world body",
    "es": "el organismo mundial",
    "where": [
-    "src/layers/packs/sports.ts:154"
+    "src/layers/packs/sports.ts:164"
    ]
   },
   {
@@ -48674,7 +48762,7 @@
    "en": "{0} (since {1})",
    "es": "{0} (desde {1})",
    "where": [
-    "src/layers/packs/sports.ts:73"
+    "src/layers/packs/sports.ts:83"
    ]
   },
   {
@@ -49540,7 +49628,7 @@
    "en": "{0} members",
    "es": "{0} miembros",
    "where": [
-    "src/layers/packs/sports.ts:78"
+    "src/layers/packs/sports.ts:88"
    ]
   },
   {
@@ -49868,14 +49956,14 @@
    "en": "{0} places in the story of sport",
    "es": "{0} lugares en la historia del deporte",
    "where": [
-    "src/layers/packs/heritage.ts:649"
+    "src/layers/packs/heritage.ts:659"
    ]
   },
   {
    "en": "{0} places in the story of sport by {1}",
    "es": "{0} lugares en la historia del deporte hasta {1}",
    "where": [
-    "src/layers/packs/heritage.ts:649"
+    "src/layers/packs/heritage.ts:659"
    ]
   },
   {
