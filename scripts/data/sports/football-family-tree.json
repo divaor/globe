@@ -103,8 +103,8 @@
         "es": "Durante siglos, el fútbol fue un juego brusco entre dos multitudes, a menudo parroquias enteras, que se jugaba en días de fiesta como el martes de carnaval, con pocas reglas y muchos heridos. Reyes y concejos municipales intentaron prohibirlo; la primera prohibición conocida, dictada en Londres en 1314, se quejaba del ruido y de los males que causaba. A comienzos del siglo XIX el viejo juego sobrevivía en unos pocos pueblos y, sobre todo, en las escuelas privadas inglesas, donde cada escuela jugaba su propia versión, moldeada por sus terrenos. En Eton los alumnos llevaban la pelota con los pies por campos abiertos y jugaban otro juego contra un muro de ladrillo; en Charterhouse y Westminster jugaban en claustros estrechos, donde era imposible llevar la pelota en la mano; Harrow usaba una pelota pesada sobre arcilla embarrada. Rugby School tenía un gran campo de pasto, el Close, y un juego en el que se podía atrapar la pelota y patear, pero no correr con ella. Según una historia contada por primera vez más de cincuenta años después, en 1823 un chico llamado William Webb Ellis rompió esa regla y corrió. Los historiadores dudan del relato, pero todos los códigos de esta historia nacieron de estos juegos escolares."
       },
       "camera": {
-        "lon": -1.0,
-        "lat": 52.0,
+        "lon": -1,
+        "lat": 52,
         "zoom": 7.2
       },
       "places": [
@@ -146,8 +146,8 @@
             "es": "William Webb Ellis"
           },
           "at": [
-            -1.2622,
-            52.3668
+            -1.2611,
+            52.3673
           ],
           "cat": "rugby",
           "type": "person",
@@ -219,7 +219,7 @@
             -0.6094,
             51.4917
           ],
-          "cat": "football",
+          "cat": "ancient",
           "type": "culture",
           "date": "1847",
           "place": {
@@ -247,15 +247,15 @@
             "es": "Fútbol medieval"
           },
           "at": [
-            -0.0918,
-            51.5159
+            -0.0886,
+            51.5182
           ],
           "cat": "ancient",
           "type": "culture",
-          "date": "1314-04-13",
+          "date": "1174",
           "place": {
-            "en": "Guildhall, London, England (the ban of 1314)",
-            "es": "Guildhall, Londres, Inglaterra (la prohibición de 1314)"
+            "en": "England and much of western Europe",
+            "es": "Inglaterra y gran parte de Europa occidental"
           },
           "country": "GBR",
           "text": {
@@ -301,7 +301,7 @@
               52.368
             ],
             [
-              -3.0,
+              -3,
               52.85
             ],
             [
@@ -362,8 +362,8 @@
             "es": "Los días de escuela de Tom Brown"
           },
           "at": [
-            -1.2595,
-            52.3675
+            -1.2605,
+            52.3691
           ],
           "cat": "rugby",
           "type": "work",
@@ -373,8 +373,8 @@
             "es": "Thomas Hughes"
           },
           "place": {
-            "en": "Set at Rugby School, England",
-            "es": "Ambientada en Rugby School, Inglaterra"
+            "en": "Set at Rugby School, Rugby, England",
+            "es": "Ambientada en la escuela de Rugby, Rugby, Inglaterra"
           },
           "country": "GBR",
           "text": {
@@ -521,70 +521,70 @@
             ],
             [
               1.55,
-              51.0
+              51
             ],
             [
               0.9,
               50.78
             ],
             [
-              -1.0,
+              -1,
               50.45
             ],
             [
-              -4.0,
+              -4,
               49.95
             ],
             [
-              -6.0,
+              -6,
               49.6
             ],
             [
-              -10.0,
-              45.0
+              -10,
+              45
             ],
             [
-              -17.0,
-              30.0
+              -17,
+              30
             ],
             [
-              -22.0,
-              15.0
+              -22,
+              15
             ],
             [
-              -15.0,
-              0.0
+              -15,
+              0
             ],
             [
-              0.0,
-              -20.0
+              0,
+              -20
             ],
             [
-              18.0,
-              -36.0
+              18,
+              -36
             ],
             [
-              40.0,
-              -40.0
+              40,
+              -40
             ],
             [
-              80.0,
-              -40.0
+              80,
+              -40
             ],
             [
-              115.0,
-              -38.0
+              115,
+              -38
             ],
             [
-              135.0,
-              -38.0
+              135,
+              -38
             ],
             [
-              141.0,
-              -39.0
+              141,
+              -39
             ],
             [
-              143.0,
+              143,
               -39.2
             ],
             [
@@ -618,8 +618,8 @@
             "es": "Tom Wills"
           },
           "at": [
-            144.9825,
-            -37.817
+            144.9815,
+            -37.8185
           ],
           "cat": "aussie",
           "type": "person",
@@ -653,15 +653,15 @@
             "es": "Scotch College contra Melbourne Grammar, 1858"
           },
           "at": [
-            144.9862,
-            -37.8183
+            144.985,
+            -37.818
           ],
           "cat": "aussie",
           "type": "event",
           "date": "1858-08-07",
           "place": {
-            "en": "Yarra Park, beside the Melbourne Cricket Ground, Australia",
-            "es": "Yarra Park, junto al Melbourne Cricket Ground, Australia"
+            "en": "Richmond Paddock (now Yarra Park), Melbourne, Australia",
+            "es": "Richmond Paddock (hoy Yarra Park), Melbourne, Australia"
           },
           "country": "AUS",
           "text": {
@@ -684,15 +684,15 @@
             "es": "Melbourne Football Club"
           },
           "at": [
-            144.9852,
-            -37.8152
+            144.983,
+            -37.8158
           ],
           "cat": "aussie",
           "type": "institution",
-          "date": "1859-05",
+          "date": "1858",
           "place": {
-            "en": "Parade Hotel, East Melbourne, Australia",
-            "es": "Hotel Parade, East Melbourne, Australia"
+            "en": "Parade Hotel, Wellington Parade, East Melbourne (Jolimont), Australia; plays today at the MCG",
+            "es": "Parade Hotel, Wellington Parade, East Melbourne (Jolimont), Australia; hoy juega en el MCG"
           },
           "country": "AUS",
           "text": {
@@ -715,15 +715,15 @@
             "es": "Fútbol australiano"
           },
           "at": [
-            144.9846,
-            -37.8158
+            144.97,
+            -37.825
           ],
           "cat": "aussie",
           "type": "culture",
           "date": "1859-05-17",
           "place": {
-            "en": "Melbourne, Victoria, Australia",
-            "es": "Melbourne, Victoria, Australia"
+            "en": "Born in Melbourne; played above all in Victoria, South Australia, Western Australia, Tasmania and the Northern Territory",
+            "es": "Nacido en Melbourne; se juega sobre todo en Victoria, Australia Meridional, Australia Occidental, Tasmania y el Territorio del Norte"
           },
           "country": "AUS",
           "text": {
@@ -746,15 +746,15 @@
             "es": "Marn grook"
           },
           "at": [
-            142.77,
-            -37.3
+            142.6,
+            -37.65
           ],
           "cat": "ancient",
           "type": "culture",
           "date": "1841",
           "place": {
-            "en": "Western Victoria, Australia (Djab wurrung country, where Wills grew up)",
-            "es": "Oeste de Victoria, Australia (tierra djab wurrung, donde se crió Wills)"
+            "en": "Western Victoria and across south-eastern Australia",
+            "es": "El oeste de Victoria y todo el sureste de Australia"
           },
           "country": "AUS",
           "text": {
@@ -784,8 +784,8 @@
           "type": "site",
           "date": "1853",
           "place": {
-            "en": "Yarra Park, Melbourne, Australia",
-            "es": "Parque Yarra, Melbourne, Australia"
+            "en": "Yarra Park, Melbourne, Victoria, Australia",
+            "es": "Yarra Park, Melbourne, estado de Victoria, Australia"
           },
           "country": "AUS",
           "text": {
@@ -1017,7 +1017,7 @@
         "es": "Los estudiantes estadounidenses jugaban desde hacía mucho juegos masivos y bruscos en sus universidades; Harvard prohibió en 1860 su pelea entre alumnos de primero y de segundo año, el «Lunes Sangriento». En 1862, un grupo de escolares de Boston formó el Oneida Football Club, que jugaba el «juego de Boston», en el que se podía correr con la pelota cuando a uno lo perseguían. El 6 de noviembre de 1869, en el College Field de New Brunswick, Nueva Jersey, Rutgers venció a Princeton por seis goles a cuatro. Jugaban 25 por lado, y la pelota redonda se podía patear o golpear con las manos, los pies o la cabeza, pero no llevar ni lanzar: las reglas eran una adaptación de las de la FA de Londres. Lo vieron unas cien personas. Una semana después, Princeton ganó la revancha 8-0. En octubre de 1873, Columbia, Princeton, Rutgers y Yale se reunieron en Nueva York y acordaron un reglamento parecido al del soccer, pero Harvard, apegado a su juego de Boston con las manos, se quedó afuera y buscó rivales en el norte, en Canadá. Esa decisión llevaría al fútbol americano hacia el rugby."
       },
       "camera": {
-        "lon": -73.0,
+        "lon": -73,
         "lat": 41.5,
         "zoom": 6.3
       },
@@ -1052,38 +1052,38 @@
             ],
             [
               1.55,
-              51.0
+              51
             ],
             [
               0.9,
               50.78
             ],
             [
-              -1.0,
+              -1,
               50.45
             ],
             [
-              -4.0,
+              -4,
               49.95
             ],
             [
-              -6.0,
+              -6,
               49.7
             ],
             [
-              -20.0,
-              47.0
+              -20,
+              47
             ],
             [
-              -40.0,
-              43.0
+              -40,
+              43
             ],
             [
-              -60.0,
+              -60,
               40.5
             ],
             [
-              -72.0,
+              -72,
               40.2
             ],
             [
@@ -1124,8 +1124,8 @@
           "type": "event",
           "date": "1869-11-06",
           "place": {
-            "en": "College Field, New Brunswick, New Jersey, United States",
-            "es": "College Field, New Brunswick, Nueva Jersey, Estados Unidos"
+            "en": "College Field (now the College Avenue Gymnasium), Rutgers, New Brunswick, New Jersey, United States",
+            "es": "College Field (hoy el College Avenue Gymnasium), Rutgers, New Brunswick, Nueva Jersey, Estados Unidos"
           },
           "country": "USA",
           "text": {
@@ -1208,8 +1208,8 @@
           "type": "culture",
           "date": "1862",
           "place": {
-            "en": "Boston and Harvard, Massachusetts, United States",
-            "es": "Boston y Harvard, Massachusetts, Estados Unidos"
+            "en": "Boston and Harvard, Cambridge, Massachusetts, United States",
+            "es": "Boston y Harvard, Cambridge, Massachusetts, Estados Unidos"
           },
           "country": "USA",
           "text": {
@@ -1256,7 +1256,7 @@
             ],
             [
               -0.9,
-              52.0
+              52
             ],
             [
               -0.45,
@@ -1288,8 +1288,8 @@
           "type": "institution",
           "date": "1871-01-26",
           "place": {
-            "en": "Pall Mall Restaurant, Charing Cross, London, England",
-            "es": "Pall Mall Restaurant, Charing Cross, Londres, Inglaterra"
+            "en": "Pall Mall Restaurant, Cockspur Street, London, England",
+            "es": "Pall Mall Restaurant, Cockspur Street, Londres, Inglaterra"
           },
           "country": "GBR",
           "text": {
@@ -1411,7 +1411,7 @@
       },
       "camera": {
         "lon": -74.5,
-        "lat": 44.0,
+        "lat": 44,
         "zoom": 5.2
       },
       "moves": [
@@ -1432,7 +1432,7 @@
               53.6
             ],
             [
-              -5.0,
+              -5,
               53.9
             ],
             [
@@ -1448,23 +1448,23 @@
               55.6
             ],
             [
-              -15.0,
-              56.0
+              -15,
+              56
             ],
             [
-              -30.0,
-              55.0
+              -30,
+              55
             ],
             [
-              -45.0,
-              52.0
+              -45,
+              52
             ],
             [
-              -52.0,
+              -52,
               46.5
             ],
             [
-              -56.0,
+              -56,
               46.2
             ],
             [
@@ -1484,7 +1484,7 @@
               49.5
             ],
             [
-              -68.0,
+              -68,
               48.9
             ],
             [
@@ -1518,7 +1518,7 @@
               46.81
             ],
             [
-              -72.0,
+              -72,
               46.55
             ],
             [
@@ -1565,8 +1565,8 @@
         {
           "id": "university-college-1861",
           "name": {
-            "en": "First documented game in Canada, 1861",
-            "es": "Primer partido documentado en Canadá, 1861"
+            "en": "Football at University College, 1861",
+            "es": "El fútbol en el University College, 1861"
           },
           "at": [
             -79.3957,
@@ -1576,8 +1576,8 @@
           "type": "event",
           "date": "1861-11-09",
           "place": {
-            "en": "University College, Toronto, Canada",
-            "es": "University College, Toronto, Canadá"
+            "en": "University College, University of Toronto, Toronto, Canada",
+            "es": "University College, Universidad de Toronto, Toronto, Canadá"
           },
           "country": "CAN",
           "text": {
@@ -1734,7 +1734,7 @@
           "id": "intercollegiate-football-association",
           "name": {
             "en": "Intercollegiate Football Association",
-            "es": "Intercollegiate Football Association"
+            "es": "Asociación Intercolegial de Fútbol (IFA)"
           },
           "at": [
             -72.5915,
@@ -1799,8 +1799,8 @@
         {
           "id": "line-of-scrimmage-1880",
           "name": {
-            "en": "The scrimmage and the snap",
-            "es": "El scrimmage y el snap"
+            "en": "The line of scrimmage",
+            "es": "La línea de scrimmage"
           },
           "at": [
             -72.5928,
@@ -1856,19 +1856,19 @@
             "es": "Ned Haig"
           },
           "at": [
-            -2.719,
-            55.598
+            -2.7195,
+            55.5978
           ],
           "cat": "rugby",
           "type": "person",
           "life": [
-            "1858",
-            "1939"
+            "1858-12-07",
+            "1939-03-29"
           ],
           "date": "1883-04-28",
           "place": {
             "en": "Melrose, Scottish Borders, Scotland",
-            "es": "Melrose, frontera escocesa, Escocia"
+            "es": "Melrose, Scottish Borders, Escocia"
           },
           "country": "GBR",
           "text": {
@@ -1887,8 +1887,8 @@
         {
           "id": "melrose-sevens",
           "name": {
-            "en": "Melrose Sevens, 1883",
-            "es": "Torneo de rugby 7 de Melrose, 1883"
+            "en": "Melrose Sevens",
+            "es": "Seven de Melrose"
           },
           "at": [
             -2.723,
@@ -2080,15 +2080,15 @@
             "es": "Asociación Atlética Gaélica (GAA)"
           },
           "at": [
-            -7.8105,
-            52.6795
+            -7.8121,
+            52.6793
           ],
           "cat": "gaelic",
           "type": "institution",
           "date": "1884-11-01",
           "place": {
-            "en": "Hayes's Hotel, Liberty Square, Thurles, County Tipperary, Ireland",
-            "es": "Hotel Hayes, Liberty Square, Thurles, condado de Tipperary, Irlanda"
+            "en": "Hayes' Hotel, Liberty Square, Thurles, County Tipperary, Ireland",
+            "es": "Hayes' Hotel, Liberty Square, Thurles, condado de Tipperary, Irlanda"
           },
           "country": "IRL",
           "text": {
@@ -2133,19 +2133,19 @@
             "es": "Michael Cusack"
           },
           "at": [
-            -7.812,
-            52.679
+            -6.2616,
+            53.3563
           ],
           "cat": "gaelic",
           "type": "person",
           "life": [
             "1847-09-20",
-            "1906-11-27"
+            "1906-11-28"
           ],
           "date": "1884-11-01",
           "place": {
-            "en": "Thurles, County Tipperary; born in Carron, County Clare, Ireland",
-            "es": "Thurles, condado de Tipperary; nacido en Carron, condado de Clare, Irlanda"
+            "en": "His academy, Gardiner Place, Dublin, Ireland",
+            "es": "Su academia, Gardiner Place, Dublín, Irlanda"
           },
           "country": "IRL",
           "text": {
@@ -2157,8 +2157,8 @@
             "es": "Cusack había jugado al rugby y al críquet antes de volverse contra los juegos «extranjeros», y fundó clubes para revivir el hurling en Dublín en 1882-83. Duro y franco, se peleó con sus colegas y fue apartado de la secretaría en 1886. James Joyce se inspiró en él para el ruidoso nacionalista «el Ciudadano» del Ulises. La tribuna Cusack de Croke Park lleva su nombre."
           },
           "wiki": {
-            "en": "Michael Cusack",
-            "es": ""
+            "en": "Michael Cusack (Gaelic Athletic Association)",
+            "es": "Michael Cusack"
           }
         },
         {
@@ -2174,13 +2174,13 @@
           "cat": "gaelic",
           "type": "person",
           "life": [
-            "1842",
+            "1842-06-29",
             "1927"
           ],
-          "date": "1885",
+          "date": "1884-11-01",
           "place": {
-            "en": "Carrick-on-Suir, County Tipperary, Ireland",
-            "es": "Carrick-on-Suir, condado de Tipperary, Irlanda"
+            "en": "Deerpark, Carrick-on-Suir, County Tipperary, Ireland",
+            "es": "Deerpark, Carrick-on-Suir, condado de Tipperary, Irlanda"
           },
           "country": "IRL",
           "text": {
@@ -2210,8 +2210,8 @@
           "type": "culture",
           "date": "1885",
           "place": {
-            "en": "Thurles, County Tipperary, Ireland",
-            "es": "Thurles, condado de Tipperary, Irlanda"
+            "en": "Thurles, County Tipperary, Ireland (its first rules, 1885)",
+            "es": "Thurles, condado de Tipperary, Irlanda (sus primeras reglas, 1885)"
           },
           "country": "IRL",
           "text": {
@@ -2293,7 +2293,7 @@
             ],
             [
               -1.4,
-              53.0
+              53
             ],
             [
               -1.7834,
@@ -2339,7 +2339,7 @@
               53.6
             ],
             [
-              -5.0,
+              -5,
               53.6
             ],
             [
@@ -2351,52 +2351,52 @@
               51.8
             ],
             [
-              -8.0,
+              -8,
               49.5
             ],
             [
-              -10.0,
-              45.0
+              -10,
+              45
             ],
             [
-              -17.0,
-              30.0
+              -17,
+              30
             ],
             [
-              -22.0,
-              15.0
+              -22,
+              15
             ],
             [
-              -15.0,
-              0.0
+              -15,
+              0
             ],
             [
-              0.0,
-              -20.0
+              0,
+              -20
             ],
             [
-              18.0,
-              -36.0
+              18,
+              -36
             ],
             [
-              40.0,
-              -40.0
+              40,
+              -40
             ],
             [
-              80.0,
-              -40.0
+              80,
+              -40
             ],
             [
-              115.0,
-              -38.0
+              115,
+              -38
             ],
             [
-              135.0,
-              -38.0
+              135,
+              -38
             ],
             [
-              141.0,
-              -39.0
+              141,
+              -39
             ],
             [
               143.6,
@@ -2416,7 +2416,7 @@
             ],
             [
               150.6,
-              -36.0
+              -36
             ],
             [
               151.4,
@@ -2601,7 +2601,7 @@
         "es": "Hacia 1905, las jugadas masivas del fútbol americano, con equipos enteros cargando juntos, mataban a jóvenes: según el recuento de un diario, 18 jugadores murieron esa temporada y muchos más quedaron gravemente heridos. Hubo pedidos de prohibirlo. El 9 de octubre de 1905, el presidente Theodore Roosevelt, que amaba el juego, convocó a entrenadores y dirigentes de Harvard, Yale y Princeton a la Casa Blanca para pedirles reformas. En diciembre, después de que un jugador muriera en un partido entre Union College y la Universidad de Nueva York, el rector de esa universidad convocó a una reunión de universidades que creó la Intercollegiate Athletic Association, rebautizada NCAA en 1910. Sus nuevas reglas para 1906 legalizaron el pase adelantado, subieron la distancia a diez yardas en tres downs y crearon una zona neutral entre las líneas. El 5 de septiembre de 1906, en Waukesha, Wisconsin, Bradbury Robinson, de la Universidad de Saint Louis, lanzó el primer pase adelantado legal, a Jack Schneider, contra Carroll College. Canadá ya se había separado del rugby a su manera: en 1903 Ontario adoptó las reglas Burnside, con doce jugadores por lado, un snap y diez yardas en tres downs. La Grey Cup canadiense se jugó por primera vez en 1909, pero su fútbol esperó hasta 1929 para tener pase adelantado, y todavía conserva el punto único del rugby, el rouge."
       },
       "camera": {
-        "lon": -82.0,
+        "lon": -82,
         "lat": 41.6,
         "zoom": 4.7
       },
@@ -2620,8 +2620,8 @@
           "type": "event",
           "date": "1905-10-09",
           "place": {
-            "en": "The White House, Washington, D.C., United States",
-            "es": "La Casa Blanca, Washington D. C., Estados Unidos"
+            "en": "White House, Washington, D.C., United States",
+            "es": "Casa Blanca, Washington D. C., Estados Unidos"
           },
           "country": "USA",
           "text": {
@@ -2651,8 +2651,8 @@
           "type": "event",
           "date": "1906-09-05",
           "place": {
-            "en": "Carroll College, Waukesha, Wisconsin, United States",
-            "es": "Carroll College, Waukesha, Wisconsin, Estados Unidos"
+            "en": "Carroll College (now Carroll University), Waukesha, Wisconsin, United States",
+            "es": "Carroll College (hoy Carroll University), Waukesha, Wisconsin, Estados Unidos"
           },
           "country": "USA",
           "text": {
@@ -2682,12 +2682,12 @@
           "type": "work",
           "date": "1903",
           "by": {
-            "en": "John Burnside, captain of the University of Toronto team",
-            "es": "John Burnside, capitán del equipo de la Universidad de Toronto"
+            "en": "Thrift Burnside, the University of Toronto captain; adopted by the Ontario Rugby Football Union",
+            "es": "Thrift Burnside, capitán de la Universidad de Toronto; las adoptó la Unión de Rugby Football de Ontario"
           },
           "place": {
-            "en": "University of Toronto, Ontario, Canada",
-            "es": "Universidad de Toronto, Ontario, Canadá"
+            "en": "University of Toronto, Toronto, Ontario, Canada",
+            "es": "Universidad de Toronto, Toronto, Ontario, Canadá"
           },
           "country": "CAN",
           "text": {
@@ -2790,15 +2790,15 @@
             ],
             [
               -51.5,
-              -33.0
+              -33
             ],
             [
               -49.5,
-              -30.0
+              -30
             ],
             [
               -47.5,
-              -27.0
+              -27
             ],
             [
               -46.3,
@@ -2865,7 +2865,7 @@
           "type": "site",
           "date": "1930-07-18",
           "place": {
-            "en": "In Parque Batlle, Montevideo, Uruguay",
+            "en": "Parque Batlle, Montevideo, Uruguay",
             "es": "Parque Batlle, Montevideo, Uruguay"
           },
           "country": "URY",
@@ -2944,16 +2944,16 @@
               -37.8199
             ],
             [
-              115.0,
-              -10.0
+              115,
+              -10
             ],
             [
-              78.0,
-              20.0
+              78,
+              20
             ],
             [
-              35.0,
-              40.0
+              35,
+              40
             ],
             [
               -6.2511,
@@ -2981,8 +2981,8 @@
           "type": "site",
           "date": "1913",
           "place": {
-            "en": "Jones's Road, Dublin, Ireland",
-            "es": "Jones's Road, Dublín, Irlanda"
+            "en": "Jones' Road, Drumcondra, Dublin, Ireland",
+            "es": "Jones' Road, Drumcondra, Dublín, Irlanda"
           },
           "country": "IRL",
           "text": {
@@ -3039,12 +3039,12 @@
             -6.2498,
             53.3615
           ],
-          "cat": "gaelic",
-          "type": "event",
+          "cat": "aussie",
+          "type": "culture",
           "date": "1967-10",
           "place": {
-            "en": "Croke Park, Dublin, Ireland",
-            "es": "Croke Park, Dublín, Irlanda"
+            "en": "First played at Croke Park, Dublin, Ireland; Ireland and Australia",
+            "es": "Se jugó por primera vez en Croke Park, Dublín, Irlanda; Irlanda y Australia"
           },
           "country": "IRL",
           "text": {
@@ -3077,8 +3077,8 @@
         "es": "En la década de 1990 se reabrían las viejas rupturas y tomaban forma juegos nuevos. El amateurismo del rugby union se había vuelto difícil de defender: los mejores jugadores cobraban a escondidas, y en 1995, mientras en Australia ardía una guerra mediática por el rugby league, los dirigentes del union temían perder a sus estrellas. El 26 de agosto de 1995, en París, la International Rugby Board declaró el union un juego «abierto», lo que terminó con cien años de amateurismo y, con ellos, con los castigos a quienes habían jugado al league. En mayo de 1996 los dos códigos se enfrentaron por primera vez al más alto nivel: el Wigan, campeón inglés de league, jugó contra el Bath, campeón de union, con cada reglamento por turno. El Wigan ganó el partido de league 82-6 en Maine Road, Mánchester; el Bath ganó el de union 44-19 en Twickenham. Las mujeres, expulsadas de las canchas del fútbol inglés por la prohibición de la FA de 1921 e ignoradas durante mucho tiempo en los otros códigos, organizaron sus propias competiciones: la primera Copa del Mundo de Rugby femenino, en Gales en 1991, se jugó sin aprobación oficial. Y en las playas de Río de Janeiro, donde se jugaba al fútbol descalzo desde hacía décadas, unos organizadores escribieron reglas para el fútbol playa en 1992 y en 1995 hicieron el primer campeonato mundial en Copacabana."
       },
       "camera": {
-        "lon": -30.0,
-        "lat": 22.0,
+        "lon": -30,
+        "lat": 22,
         "zoom": 2.2
       },
       "moves": [
@@ -3091,20 +3091,20 @@
               -22.971
             ],
             [
-              -60.0,
-              -5.0
+              -60,
+              -5
             ],
             [
-              -85.0,
-              15.0
+              -85,
+              15
             ],
             [
-              -105.0,
-              28.0
+              -105,
+              28
             ],
             [
               -118.4,
-              34.0
+              34
             ]
           ],
           "label": {
