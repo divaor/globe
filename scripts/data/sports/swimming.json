@@ -1,0 +1,2784 @@
+{
+  "id": "swimming",
+  "name": {
+    "en": "Swimming: from the Thames to the Olympic pool",
+    "es": "La natación: del Támesis a la piscina olímpica"
+  },
+  "icon": "🏊",
+  "era": "prehistory",
+  "region": {
+    "en": "Worldwide: Britain, Europe, Australia, the United States and the Pacific",
+    "es": "Todo el mundo: Gran Bretaña, Europa, Australia, Estados Unidos y el Pacífico"
+  },
+  "start": "-7000",
+  "end": "2025-07",
+  "summary": {
+    "en": "People have swum since prehistory, and painted swimmers on Saharan rocks, but racing in pools began in Victorian London, where breaststroke ruled until Native American and Pacific swimmers showed the world the crawl. This is the story of Channel swimmers, the Olympic pool and FINA, the women who fought to race, the four strokes, the great champions, doping, and swimming's return to open water.",
+    "es": "La gente nada desde la prehistoria, y pintó nadadores en las rocas del Sahara, pero las carreras en piscinas empezaron en el Londres victoriano, donde el estilo pecho reinó hasta que nadadores indígenas de América y del Pacífico mostraron al mundo el crol. Esta es la historia de los nadadores del canal de la Mancha, la piscina olímpica y la FINA, las mujeres que lucharon por competir, los cuatro estilos, los grandes campeones, el dopaje y el regreso de la natación a las aguas abiertas."
+  },
+  "camera": {
+    "lon": 20,
+    "lat": 30,
+    "zoom": 1.3
+  },
+  "sides": [
+    {
+      "id": "crawl",
+      "name": {
+        "en": "How the crawl spread",
+        "es": "Cómo se difundió el crol"
+      },
+      "color": "#2e6f9e"
+    },
+    {
+      "id": "channel",
+      "name": {
+        "en": "Channel swims",
+        "es": "Travesías del canal de la Mancha"
+      },
+      "color": "#c0392b"
+    }
+  ],
+  "steps": [
+    {
+      "date": "-7000",
+      "title": {
+        "en": "Swimmers in the Sahara",
+        "es": "Nadadores en el Sahara"
+      },
+      "text": {
+        "en": "In a rock shelter in Egypt's Gilf Kebir, people of a green Sahara painted small figures that seem to swim. They are among the oldest pictures of swimming in the world.",
+        "es": "En un abrigo rocoso del Gilf Kebir, en Egipto, gente de un Sahara verde pintó pequeñas figuras que parecen nadar. Están entre las imágenes de natación más antiguas del mundo."
+      },
+      "details": {
+        "en": "About 9,000 years ago, give or take a few thousand years, the Sahara was a land of grass, lakes and seasonal rivers. In a shallow cave in Wadi Sura, on the western edge of the Gilf Kebir plateau in Egypt's far south-west, hunters and herders painted people, animals and handprints in red and yellow ochre. Among them are little figures with bent arms and legs, floating as if swimming. The Hungarian explorer László Almásy found the shelter in October 1933 and called it the Cave of Swimmers. Some scholars think the figures may show spirits or the dead floating rather than swimmers, so it is safest to say they seem to swim. In 2002 a much larger painted shelter nearby, the Cave of Beasts, was found with more of these floating people. Later peoples left clearer records: a relief of about 865 BC from the Assyrian palace at Nimrud shows soldiers crossing a river, some swimming overarm and some on inflated skins. The Greeks said of an ignorant man that he could 'neither read nor swim', and Roman cities built great open-air pools.",
+        "es": "Hace unos 9000 años, con un margen de algunos miles, el Sahara era una tierra de pastos, lagos y ríos estacionales. En una cueva poco profunda de Wadi Sura, en el borde occidental de la meseta del Gilf Kebir, en el extremo suroeste de Egipto, cazadores y pastores pintaron personas, animales y manos con ocre rojo y amarillo. Entre ellas hay pequeñas figuras con brazos y piernas doblados que flotan como si nadaran. El explorador húngaro László Almásy encontró el abrigo en octubre de 1933 y lo llamó la Cueva de los Nadadores. Algunos especialistas creen que las figuras podrían representar espíritus o muertos que flotan y no nadadores, así que lo más prudente es decir que parecen nadar. En 2002 se halló cerca un abrigo pintado mucho mayor, la Cueva de las Bestias, con más de estas personas flotantes. Pueblos posteriores dejaron registros más claros: un relieve de hacia el 865 a. C. del palacio asirio de Nimrud muestra soldados que cruzan un río, unos nadando con los brazos por encima del agua y otros sobre odres inflados. Los griegos decían de un ignorante que «no sabía ni leer ni nadar», y las ciudades romanas construyeron grandes piscinas al aire libre."
+      },
+      "camera": {
+        "lon": 19,
+        "lat": 33,
+        "zoom": 3.6
+      },
+      "places": [
+        {
+          "id": "cave-of-swimmers",
+          "name": {
+            "en": "Cave of Swimmers",
+            "es": "Cueva de los Nadadores"
+          },
+          "at": [
+            25.2335,
+            23.5947
+          ],
+          "cat": "swimming",
+          "type": "site",
+          "date": "-7000",
+          "place": {
+            "en": "Wadi Sura, Gilf Kebir, New Valley, Egypt",
+            "es": "Wadi Sura, Gilf Kebir, Nuevo Valle, Egipto"
+          },
+          "text": {
+            "en": "A painted rock shelter in Egypt's Western Desert whose small floating figures seem to be swimming. They were painted perhaps 9,000 years ago, when the Sahara was green.",
+            "es": "Un abrigo rocoso pintado del Desierto Occidental de Egipto cuyas pequeñas figuras flotantes parecen nadar. Se pintaron quizá hace 9000 años, cuando el Sahara era verde."
+          },
+          "details": {
+            "en": "The shelter lies in Wadi Sura, a valley on the western side of the Gilf Kebir plateau, one of the driest places on Earth. Its paintings of people, cattle, giraffes and hands date from the 'Green Sahara', when rains fed lakes in what is now desert; estimates of their age range from about 10,000 to 6,000 years. László Almásy, who found it in 1933, read the floating figures as swimmers and took them as proof that the desert had once held water. The cave became famous through Michael Ondaatje's novel The English Patient (1992) and the film made of it in 1996.",
+            "es": "El abrigo está en Wadi Sura, un valle del lado occidental de la meseta del Gilf Kebir, uno de los lugares más secos de la Tierra. Sus pinturas de personas, ganado, jirafas y manos son del «Sahara verde», cuando las lluvias alimentaban lagos en lo que hoy es desierto; las estimaciones de su edad van de unos 10 000 a 6000 años. László Almásy, que lo encontró en 1933, vio en las figuras flotantes a nadadores y las tomó como prueba de que el desierto había tenido agua. La cueva se hizo famosa con la novela El paciente inglés (1992), de Michael Ondaatje, y con la película de 1996."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "Found",
+                "es": "Hallazgo"
+              },
+              "value": {
+                "en": "October 1933, by László Almásy",
+                "es": "Octubre de 1933, por László Almásy"
+              }
+            },
+            {
+              "label": {
+                "en": "Age",
+                "es": "Antigüedad"
+              },
+              "value": {
+                "en": "Perhaps 9,000 years (estimates range from about 10,000 to 6,000)",
+                "es": "Quizá 9000 años (las estimaciones van de unos 10 000 a 6000)"
+              }
+            }
+          ],
+          "country": "EGY",
+          "wiki": {
+            "en": "Cave of Swimmers",
+            "es": "Cueva de los Nadadores"
+          }
+        },
+        {
+          "id": "cave-of-beasts",
+          "name": {
+            "en": "Cave of Beasts",
+            "es": "Cueva de las Bestias"
+          },
+          "at": [
+            25.1597,
+            23.6534
+          ],
+          "cat": "swimming",
+          "type": "site",
+          "date": "-7000",
+          "place": {
+            "en": "Wadi Sura, Gilf Kebir, New Valley, Egypt",
+            "es": "Wadi Sura, Gilf Kebir, Nuevo Valle, Egipto"
+          },
+          "text": {
+            "en": "A larger painted shelter near the Cave of Swimmers, found in 2002, with thousands of figures, among them more floating 'swimmers' and strange headless beasts.",
+            "es": "Un abrigo pintado mayor, cerca de la Cueva de los Nadadores, hallado en 2002, con miles de figuras, entre ellas más «nadadores» flotantes y extrañas bestias sin cabeza."
+          },
+          "details": {
+            "en": "The shelter, sometimes called Wadi Sura II or Foggini-Mestekawi after the explorers who found it, holds one of the richest collections of rock art in the Sahara: more than 5,000 painted figures of people, animals and hands. Among them are people floating horizontally, like those of the Cave of Swimmers, and headless creatures that the researchers called beasts. Archaeologists of the University of Cologne who studied it think the floating figures may belong to a world of myth and the dead, a reminder that ancient pictures do not always mean what they seem to show.",
+            "es": "El abrigo, llamado también Wadi Sura II o Foggini-Mestekawi por los exploradores que lo encontraron, guarda una de las colecciones de arte rupestre más ricas del Sahara: más de 5000 figuras pintadas de personas, animales y manos. Entre ellas hay personas que flotan en horizontal, como las de la Cueva de los Nadadores, y criaturas sin cabeza que los investigadores llamaron bestias. Los arqueólogos de la Universidad de Colonia que lo estudiaron creen que las figuras flotantes podrían pertenecer a un mundo de mitos y de muertos, un recordatorio de que las imágenes antiguas no siempre significan lo que parecen mostrar."
+          },
+          "country": "EGY",
+          "wiki": {
+            "en": "Cave of Beasts",
+            "es": "Cueva de las Bestias"
+          }
+        },
+        {
+          "id": "baths-of-caracalla",
+          "name": {
+            "en": "Baths of Caracalla",
+            "es": "Termas de Caracalla"
+          },
+          "at": [
+            12.4924,
+            41.8791
+          ],
+          "cat": "swimming",
+          "type": "site",
+          "date": "216",
+          "place": {
+            "en": "Rome, Italy",
+            "es": "Roma, Italia"
+          },
+          "text": {
+            "en": "Rome's great public baths, opened in 216, with an open-air swimming pool, the natatio, about 50 metres long. Romans swam for health and pleasure as well as for war.",
+            "es": "Las grandes termas públicas de Roma, inauguradas en el año 216, con una piscina al aire libre, la natatio, de unos 50 metros de largo. Los romanos nadaban por salud y placer, además de para la guerra."
+          },
+          "details": {
+            "en": "Built under the emperor Caracalla, the baths could take more than 1,500 bathers at a time, who moved between hot, warm and cold rooms, exercise yards and libraries. The natatio was a huge cold pool open to the sky, framed by high walls with niches for statues. Roman writers praised swimming as part of a soldier's training and of a citizen's education: a man who knew nothing was said to have learned 'neither letters nor swimming'. The ruins, where operas are staged in summer, are part of Rome's World Heritage site.",
+            "es": "Construidas bajo el emperador Caracalla, las termas podían recibir a más de 1500 bañistas a la vez, que pasaban de salas calientes a templadas y frías, patios de ejercicio y bibliotecas. La natatio era una enorme piscina fría a cielo abierto, rodeada de altos muros con nichos para estatuas. Los escritores romanos elogiaban la natación como parte del entrenamiento del soldado y de la educación del ciudadano: de quien no sabía nada se decía que no había aprendido «ni las letras ni a nadar». Las ruinas, donde en verano se representan óperas, forman parte del sitio del Patrimonio Mundial de Roma."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "Opened",
+                "es": "Inauguración"
+              },
+              "value": {
+                "en": "216",
+                "es": "216"
+              }
+            },
+            {
+              "label": {
+                "en": "Bathers",
+                "es": "Bañistas"
+              },
+              "value": {
+                "en": "More than 1,500 at a time",
+                "es": "Más de 1500 a la vez"
+              }
+            }
+          ],
+          "country": "ITA",
+          "wiki": {
+            "en": "Baths of Caracalla",
+            "es": "Termas de Caracalla"
+          }
+        }
+      ]
+    },
+    {
+      "date": "1587",
+      "title": {
+        "en": "Swimming books and samurai",
+        "es": "Libros de natación y samuráis"
+      },
+      "text": {
+        "en": "Europe's first swimming books appeared in Germany in 1538 and in England in 1587. In Japan, samurai schools taught suijutsu, the art of swimming in armour and in fast rivers.",
+        "es": "Los primeros libros de natación de Europa aparecieron en Alemania en 1538 y en Inglaterra en 1587. En Japón, las escuelas de samuráis enseñaban el suijutsu, el arte de nadar con armadura y en ríos rápidos."
+      },
+      "details": {
+        "en": "In medieval Europe many people feared the water, and few sailors could swim. Renaissance scholars brought swimming back into education. In 1538 Nikolaus Wynman, a teacher of languages at the university of Ingolstadt in Bavaria, published Colymbetes, a dialogue in Latin between a teacher and a pupil, to save young people from drowning. In 1587 Everard Digby, a fellow of St John's College, Cambridge, wrote De Arte Natandi ('On the art of swimming'), with dozens of woodcuts of men swimming on the chest and back, treading water and diving; it was put into English in 1595 as A Short Introduction for to Learne to Swimme. Europeans swam mostly a stroke like a frog's, with the head held high: breaststroke. In Japan, swimming was a fighting skill. During the civil wars of the 16th century warriors had to cross rivers and fight from boats, and in the peaceful Edo period (1603–1868) samurai schools taught suijutsu: swimming in armour, treading water upright, shooting a bow or writing with a brush while afloat. A decree of 1603 making swimming compulsory in schools is often quoted, but has no clear source.",
+        "es": "En la Europa medieval mucha gente temía el agua, y pocos marineros sabían nadar. Los sabios del Renacimiento devolvieron la natación a la educación. En 1538, Nikolaus Wynman, profesor de lenguas en la universidad de Ingolstadt, en Baviera, publicó Colymbetes, un diálogo en latín entre un maestro y un alumno, para salvar a los jóvenes de ahogarse. En 1587, Everard Digby, miembro del St John's College de Cambridge, escribió De Arte Natandi («Sobre el arte de nadar»), con decenas de grabados de hombres que nadan de pecho y de espalda, flotan de pie y se zambullen; en 1595 se tradujo al inglés como A Short Introduction for to Learne to Swimme. Los europeos nadaban sobre todo un estilo parecido al de la rana, con la cabeza bien alta: el estilo pecho. En Japón, nadar era una destreza de combate. Durante las guerras civiles del siglo XVI, los guerreros debían cruzar ríos y pelear desde barcos, y en el pacífico período Edo (1603-1868) las escuelas de samuráis enseñaban el suijutsu: nadar con armadura, mantenerse de pie en el agua, disparar con arco o escribir con pincel mientras flotaban. Se cita a menudo un decreto de 1603 que habría hecho obligatoria la natación en las escuelas, pero no tiene una fuente clara."
+      },
+      "camera": {
+        "lon": 70,
+        "lat": 48,
+        "zoom": 1.6
+      },
+      "places": [
+        {
+          "id": "colymbetes",
+          "name": {
+            "en": "Colymbetes",
+            "es": "Colymbetes"
+          },
+          "at": [
+            11.425,
+            48.765
+          ],
+          "cat": "swimming",
+          "type": "work",
+          "date": "1538",
+          "by": {
+            "en": "Nikolaus Wynman",
+            "es": "Nikolaus Wynman"
+          },
+          "place": {
+            "en": "Ingolstadt (printed in Augsburg), Germany",
+            "es": "Ingolstadt (impreso en Augsburgo), Alemania"
+          },
+          "text": {
+            "en": "The first known book on swimming, a Latin dialogue of 1538 by Nikolaus Wynman, a teacher at the university of Ingolstadt, written to teach the young how not to drown.",
+            "es": "El primer libro conocido sobre natación, un diálogo en latín de 1538 de Nikolaus Wynman, profesor de la universidad de Ingolstadt, escrito para enseñar a los jóvenes a no ahogarse."
+          },
+          "details": {
+            "en": "Its full title, Colymbetes, sive de arte natandi dialogus ('The swimmer, or a dialogue on the art of swimming'), takes its name from the Greek word for a diver. In it a master, Pampirus, teaches his pupil Erotes how to enter the water, use reeds and inflated bladders as floats and swim on the chest and back, with warnings about cramp, cold and deep rivers. Wynman wrote it after seeing young men drown, and he praised swimming as a skill both useful and healthy. The little book was printed in Augsburg and is now very rare.",
+            "es": "Su título completo, Colymbetes, sive de arte natandi dialogus («El nadador, o diálogo sobre el arte de nadar»), toma su nombre de la palabra griega para un buceador. En él, un maestro, Pampirus, enseña a su alumno Erotes a entrar al agua, a usar juncos y vejigas infladas como flotadores y a nadar de pecho y de espalda, con advertencias sobre los calambres, el frío y los ríos profundos. Wynman lo escribió después de ver ahogarse a varios jóvenes, y elogió la natación como una destreza útil y sana. El librito se imprimió en Augsburgo y hoy es muy raro."
+          },
+          "country": "DEU",
+          "wiki": {
+            "en": "History of swimming",
+            "es": ""
+          }
+        },
+        {
+          "id": "de-arte-natandi",
+          "name": {
+            "en": "De Arte Natandi",
+            "es": "De Arte Natandi"
+          },
+          "at": [
+            0.1163,
+            52.2083
+          ],
+          "cat": "swimming",
+          "type": "work",
+          "date": "1587",
+          "by": {
+            "en": "Everard Digby",
+            "es": "Everard Digby"
+          },
+          "place": {
+            "en": "St John's College, Cambridge, England",
+            "es": "St John's College, Cambridge, Inglaterra"
+          },
+          "text": {
+            "en": "Everard Digby's 'On the art of swimming' (1587), the first swimming book written in England, with woodcuts of strokes, floats and dives.",
+            "es": "«Sobre el arte de nadar» (1587), de Everard Digby, el primer libro de natación escrito en Inglaterra, con grabados de estilos, flotaciones y zambullidas."
+          },
+          "details": {
+            "en": "Digby, a Cambridge scholar and lecturer in logic, wrote in Latin that man could swim better than fish if he learned the art. His woodcuts show a swimmer in a river beside Cambridge-like scenery doing the breaststroke, swimming on his back, holding one foot out of the water, cutting his toenails afloat and diving. The book was translated into English in 1595 by Christopher Middleton as A Short Introduction for to Learne to Swimme, and it shaped how the English taught swimming for two centuries: slowly, on the chest, with the head out of the water.",
+            "es": "Digby, un erudito de Cambridge que enseñaba lógica, escribió en latín que el hombre podía nadar mejor que los peces si aprendía el arte. Sus grabados muestran a un nadador en un río, con un paisaje parecido al de Cambridge, nadando de pecho y de espalda, sacando un pie del agua, cortándose las uñas de los pies mientras flota y zambulléndose. En 1595 Christopher Middleton lo tradujo al inglés como A Short Introduction for to Learne to Swimme, y marcó durante dos siglos la manera inglesa de enseñar a nadar: despacio, de pecho y con la cabeza fuera del agua."
+          },
+          "country": "GBR",
+          "wiki": {
+            "en": "Everard Digby",
+            "es": ""
+          }
+        },
+        {
+          "id": "suijutsu",
+          "name": {
+            "en": "Suijutsu (Nihon eihō)",
+            "es": "Suijutsu (Nihon eihō)"
+          },
+          "at": [
+            139.7528,
+            35.6852
+          ],
+          "cat": "swimming",
+          "type": "culture",
+          "date": "1603",
+          "place": {
+            "en": "Japan",
+            "es": "Japón"
+          },
+          "text": {
+            "en": "The samurai art of swimming, systematised in Edo-period Japan: swimming in armour, treading water upright and fighting afloat. It survives as Nihon eihō, 'Japanese swimming'.",
+            "es": "El arte samurái de nadar, sistematizado en el Japón del período Edo: nadar con armadura, mantenerse erguido en el agua y combatir a flote. Sobrevive como Nihon eihō, la «natación japonesa»."
+          },
+          "details": {
+            "en": "Suijutsu grew up in the wars of the 16th century and was organised into schools (ryū) under the Tokugawa shoguns, mostly in western Japan. Each domain taught a style suited to its waters: the Shinden school long-distance swimming, the Kankai school the open sea, others the rapids of rivers. Swimmers learned tachi-oyogi, treading water upright with the upper body dry, so that they could fire a bow or a gun, carry a flag or write with a brush. After the samurai class was abolished the schools lived on as a sport. The Japan Swimming Federation recognises a dozen or so of them, which meet each year.",
+            "es": "El suijutsu nació en las guerras del siglo XVI y se organizó en escuelas (ryū) bajo los shogunes Tokugawa, sobre todo en el oeste de Japón. Cada feudo enseñaba un estilo adaptado a sus aguas: la escuela Shinden, la natación de larga distancia; la Kankai, el mar abierto; otras, los rápidos de los ríos. Los nadadores aprendían el tachi-oyogi, mantenerse de pie en el agua con el torso seco, para poder disparar un arco o un fusil, llevar una bandera o escribir con pincel. Tras la abolición de la clase samurái, las escuelas siguieron vivas como deporte. La Federación Japonesa de Natación reconoce alrededor de una docena, que se reúnen cada año."
+          },
+          "country": "JPN",
+          "wiki": {
+            "en": "Suijutsu",
+            "es": "Suijutsu"
+          }
+        }
+      ]
+    },
+    {
+      "date": "1844-04",
+      "title": {
+        "en": "Flying Gull and Tobacco",
+        "es": "Flying Gull y Tobacco"
+      },
+      "text": {
+        "en": "London's swimming societies held races in its new baths from the 1830s. In April 1844 two Ojibwe visitors, Flying Gull and Tobacco, raced at Holborn with a stroke the English had never seen.",
+        "es": "Las sociedades de natación de Londres organizaron carreras en sus nuevos baños desde la década de 1830. En abril de 1844, dos visitantes ojibwe, Flying Gull y Tobacco, compitieron en Holborn con un estilo que los ingleses nunca habían visto."
+      },
+      "details": {
+        "en": "When the young Benjamin Franklin swam some three and a half miles down the Thames in 1726, Londoners stared: few could swim at all. In 1743 a dangerous pond near Old Street, nicknamed the Perilous Pond, became the Peerless Pool, the city's first public swimming pool. Indoor baths followed, and by 1837 a National Swimming Society was holding races in them. Everyone swam breaststroke, the head held high, the stroke of a gentleman. In April 1844 the British Swimming Society invited two Ojibwe men from North America, who were then being shown to London audiences, to race at the baths in High Holborn for a silver medal. Wenishkaweabee, the Flying Gull, beat Sahma, Tobacco, over 130 feet in less than half a minute. The Times found their style 'totally un-European': they lashed the water with their arms 'like the sails of a windmill' and beat downwards with their feet. An English breaststroker, Harold Kenworthy, then beat the tired pair. The English kept to breaststroke for decades, finding the splashing overarm stroke ungentlemanly; John Arthur Trudgen brought a stroke with alternating arms from South America about 1873.",
+        "es": "Cuando el joven Benjamin Franklin nadó unas tres millas y media río abajo por el Támesis en 1726, los londinenses se quedaron mirando: muy pocos sabían nadar. En 1743, un estanque peligroso cerca de Old Street, apodado Perilous Pond («estanque peligroso»), se convirtió en la Peerless Pool, la primera piscina pública de la ciudad. Siguieron los baños cubiertos, y en 1837 una Sociedad Nacional de Natación ya organizaba carreras en ellos. Todos nadaban estilo pecho, con la cabeza bien alta, el estilo de un caballero. En abril de 1844, la Sociedad Británica de Natación invitó a dos hombres ojibwe de Norteamérica, que entonces se exhibían ante el público londinense, a competir por una medalla de plata en los baños de High Holborn. Wenishkaweabee, el Flying Gull («gaviota voladora»), venció a Sahma, Tobacco («tabaco»), en 130 pies (40 metros), en menos de medio minuto. The Times encontró su estilo «totalmente no europeo»: azotaban el agua con los brazos «como las aspas de un molino» y pataleaban hacia abajo. Un nadador inglés de pecho, Harold Kenworthy, venció después a los dos, ya cansados. Los ingleses siguieron con el estilo pecho durante décadas, porque el estilo con los brazos por encima del agua salpicaba y les parecía poco caballeroso; John Arthur Trudgen trajo de Sudamérica, hacia 1873, un estilo con brazadas alternadas."
+      },
+      "camera": {
+        "lon": -0.11,
+        "lat": 51.515,
+        "zoom": 11.5
+      },
+      "places": [
+        {
+          "id": "peerless-pool",
+          "name": {
+            "en": "Peerless Pool",
+            "es": "Peerless Pool"
+          },
+          "at": [
+            -0.0897,
+            51.5268
+          ],
+          "cat": "swimming",
+          "type": "site",
+          "date": "1743",
+          "until": "1850",
+          "place": {
+            "en": "Old Street, London, England",
+            "es": "Old Street, Londres, Inglaterra"
+          },
+          "text": {
+            "en": "London's first public swimming pool, opened in 1743 in a spring-fed pond near Old Street that had drowned so many people it was called the Perilous Pond.",
+            "es": "La primera piscina pública de Londres, abierta en 1743 en un estanque alimentado por manantiales cerca de Old Street, donde se habían ahogado tantas personas que lo llamaban el Perilous Pond («estanque peligroso»)."
+          },
+          "details": {
+            "en": "A London jeweller, William Kemp, turned the pond into an open-air bathing pool about 170 feet long, lined with gravel and edged with trees, with a fish pond beside it. Members paid a subscription to swim there, and it was used for more than a century, until the land was built over around 1850. Its name lives on in Peerless Street. It was a place for men who could pay; most working people learned to swim, if at all, in rivers and canals, where many drowned.",
+            "es": "Un joyero londinense, William Kemp, convirtió el estanque en una piscina al aire libre de unos 170 pies (52 metros) de largo, con fondo de grava y bordeada de árboles, junto a un estanque de peces. Los socios pagaban una cuota para nadar allí, y se usó durante más de un siglo, hasta que el terreno se urbanizó hacia 1850. Su nombre sobrevive en Peerless Street. Era un lugar para hombres que podían pagar; la mayoría de los trabajadores aprendía a nadar, si es que aprendía, en ríos y canales, donde muchos se ahogaban."
+          },
+          "country": "GBR",
+          "wiki": {
+            "en": "Perilous Pond",
+            "es": ""
+          }
+        },
+        {
+          "id": "ojibwe-swimmers-1844",
+          "name": {
+            "en": "The Ojibwe swimmers' race, 1844",
+            "es": "La carrera de los nadadores ojibwe, 1844"
+          },
+          "at": [
+            -0.119,
+            51.5175
+          ],
+          "cat": "swimming",
+          "type": "event",
+          "date": "1844-04",
+          "place": {
+            "en": "Baths in High Holborn, London, England",
+            "es": "Baños de High Holborn, Londres, Inglaterra"
+          },
+          "text": {
+            "en": "A race in which two Ojibwe swimmers, Flying Gull and Tobacco, showed London the front crawl in 1844. The English were astonished, and went on swimming breaststroke.",
+            "es": "Una carrera en la que dos nadadores ojibwe, Flying Gull y Tobacco, mostraron el crol a Londres en 1844. Los ingleses quedaron asombrados, y siguieron nadando de pecho."
+          },
+          "details": {
+            "en": "The Times of 22 April 1844 reported the race. At a signal the two men jumped into the bath and, at a pistol shot, swam to the far end: the Flying Gull won by seven feet and won the return swim too. Their overarm stroke with a kicking action was the crawl, long used by Native peoples of the Americas, as by swimmers in Africa and the Pacific. British swimmers called it un-European and grotesque. Half a century passed before the stroke came back to Europe, through Australia, and won every freestyle race.",
+            "es": "The Times del 22 de abril de 1844 contó la carrera. A una señal, los dos hombres saltaron al agua y, al oírse un disparo de pistola, nadaron hasta el otro extremo: el Flying Gull ganó por siete pies y también ganó la vuelta. Su estilo, con los brazos por encima del agua y patada, era el crol, que usaban desde hacía mucho los pueblos indígenas de América, como los nadadores de África y del Pacífico. Los nadadores británicos lo llamaron poco europeo y grotesco. Pasó medio siglo antes de que el estilo volviera a Europa, a través de Australia, y ganara todas las carreras de estilo libre."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "Swimmers",
+                "es": "Nadadores"
+              },
+              "value": {
+                "en": "Wenishkaweabee (Flying Gull) and Sahma (Tobacco)",
+                "es": "Wenishkaweabee (Flying Gull) y Sahma (Tobacco)"
+              }
+            },
+            {
+              "label": {
+                "en": "Distance",
+                "es": "Distancia"
+              },
+              "value": {
+                "en": "130 feet (about 40 m), in under 30 seconds",
+                "es": "130 pies (unos 40 m), en menos de 30 segundos"
+              }
+            },
+            {
+              "label": {
+                "en": "The Times",
+                "es": "The Times"
+              },
+              "value": {
+                "en": "'Their style of swimming is totally un-European'",
+                "es": "«Su estilo de nadar es totalmente no europeo»"
+              }
+            }
+          ],
+          "country": "GBR",
+          "wiki": {
+            "en": "Front crawl",
+            "es": "Crol"
+          }
+        },
+        {
+          "id": "john-arthur-trudgen",
+          "name": {
+            "en": "John Arthur Trudgen",
+            "es": "John Arthur Trudgen"
+          },
+          "at": [
+            -0.115,
+            51.496
+          ],
+          "cat": "swimming",
+          "type": "person",
+          "date": "1873",
+          "life": [
+            "1852",
+            "1902"
+          ],
+          "place": {
+            "en": "London, England",
+            "es": "Londres, Inglaterra"
+          },
+          "text": {
+            "en": "An English swimmer who, about 1873, raced with an overarm stroke he had learned in South America. The 'trudgen' was the fastest stroke in Europe until the crawl.",
+            "es": "Un nadador inglés que hacia 1873 compitió con un estilo de brazos por encima del agua que había aprendido en Sudamérica. El «trudgen» fue el estilo más rápido de Europa hasta el crol."
+          },
+          "details": {
+            "en": "Trudgen is said to have picked up the stroke from Indigenous swimmers while living in South America as a boy (accounts differ on where). He swung each arm over the water in turn and used a scissor or frog kick, his head out of the water. English critics said it reminded them of 'the Indians', but its speed won them over: most freestyle swimmers at the first four Olympic Games swam the trudgen. Its overarm action led the way to the crawl, which added a steady flutter kick.",
+            "es": "Se dice que Trudgen aprendió el estilo de nadadores indígenas cuando vivía de niño en Sudamérica (los relatos no coinciden en el lugar). Pasaba cada brazo por encima del agua, uno tras otro, y usaba una patada de tijera o de rana, con la cabeza fuera del agua. Los críticos ingleses dijeron que les recordaba a «los indios», pero su rapidez los convenció: la mayoría de los nadadores de estilo libre de los cuatro primeros Juegos Olímpicos nadaban el trudgen. Su brazada por encima del agua abrió el camino al crol, que añadió una patada continua de piernas."
+          },
+          "country": "GBR",
+          "wiki": {
+            "en": "Trudgen",
+            "es": ""
+          }
+        }
+      ]
+    },
+    {
+      "date": "1869-01-07",
+      "title": {
+        "en": "Clubs, rules and water polo",
+        "es": "Clubes, reglas y waterpolo"
+      },
+      "text": {
+        "en": "On 7 January 1869 London's swimming clubs met at the German Gymnasium and formed the body that became the Amateur Swimming Association. In Glasgow, William Wilson wrote rules for 'aquatic football'.",
+        "es": "El 7 de enero de 1869, los clubes de natación de Londres se reunieron en el Gimnasio Alemán y formaron el organismo que se convertiría en la Asociación Amateur de Natación. En Glasgow, William Wilson escribió reglas para el «fútbol acuático»."
+      },
+      "details": {
+        "en": "Victorian towns built public baths under the Baths and Washhouses Act of 1846, meant at first to keep the poor clean, and swimming clubs grew up in them. Races were often run by professional teachers for money and bets. To give the sport rules and order, London's clubs held a congress at the German Gymnasium near King's Cross on 7 January 1869 and founded the Associated Metropolitan Swimming Clubs, soon renamed the Metropolitan Swimming Association, the first governing body of swimming in the world. In 1886 it became the Amateur Swimming Association, which barred anyone who had swum for money, a rule that kept many working-class teachers and swimmers out. Clubs also played ball games in the water to liven up their galas. In 1877 William Wilson, the baths master of the Arlington Baths Club in Glasgow, drew up rules for 'aquatic football'; the English adopted rules of their own in the 1880s, and the name water polo stuck. The first international match, England against Scotland at Kensington on 28 July 1890, ended 4–0 to Scotland. Water polo was among the first team sports at the Olympics, in 1900.",
+        "es": "Las ciudades victorianas construyeron baños públicos gracias a la Ley de Baños y Lavaderos de 1846, pensada al principio para que los pobres pudieran asearse, y en ellos nacieron clubes de natación. Las carreras solían organizarlas profesores profesionales, por dinero y apuestas. Para darle reglas y orden al deporte, los clubes de Londres celebraron un congreso en el Gimnasio Alemán, cerca de King's Cross, el 7 de enero de 1869, y fundaron los Associated Metropolitan Swimming Clubs, pronto llamados Metropolitan Swimming Association, el primer organismo rector de la natación en el mundo. En 1886 se convirtió en la Asociación Amateur de Natación, que excluía a cualquiera que hubiera nadado por dinero, una regla que dejó fuera a muchos profesores y nadadores de clase obrera. Los clubes también jugaban a la pelota en el agua para animar sus festivales. En 1877, William Wilson, encargado de los baños del Arlington Baths Club de Glasgow, redactó reglas para el «fútbol acuático»; los ingleses adoptaron reglas propias en la década de 1880, y quedó el nombre de waterpolo. El primer partido internacional, Inglaterra contra Escocia en Kensington el 28 de julio de 1890, terminó 4-0 para Escocia. El waterpolo estuvo entre los primeros deportes de equipo de los Juegos Olímpicos, en 1900."
+      },
+      "camera": {
+        "lon": -2.2,
+        "lat": 53.6,
+        "zoom": 5.3
+      },
+      "places": [
+        {
+          "id": "swim-england",
+          "name": {
+            "en": "Amateur Swimming Association (Swim England)",
+            "es": "Asociación Amateur de Natación (Swim England)"
+          },
+          "at": [
+            -0.1262,
+            51.5318
+          ],
+          "cat": "swimming",
+          "type": "institution",
+          "date": "1869-01-07",
+          "place": {
+            "en": "German Gymnasium, King's Cross, London, England",
+            "es": "Gimnasio Alemán, King's Cross, Londres, Inglaterra"
+          },
+          "text": {
+            "en": "The world's first governing body of swimming, founded by London clubs at the German Gymnasium in 1869. It became the Amateur Swimming Association in 1886 and is Swim England today.",
+            "es": "El primer organismo rector de la natación del mundo, fundado por clubes de Londres en el Gimnasio Alemán en 1869. Se convirtió en la Asociación Amateur de Natación en 1886 y hoy es Swim England."
+          },
+          "details": {
+            "en": "The German Gymnasium, built in 1865 for London's German gymnastics club, was a meeting place for the new sports bodies of the age. The swimming association it hosted ran national championships and wrote rules for strokes, races and water polo; its president George Hearn led the meeting that founded FINA in 1908. Its strict amateur rule, like those of rowing and athletics, long shut out people who earned money from swimming, often teachers from poor backgrounds. It changed its name to Swim England in 2017 and is based at Loughborough.",
+            "es": "El Gimnasio Alemán, construido en 1865 para el club de gimnasia alemán de Londres, fue lugar de reunión de los nuevos organismos deportivos de la época. La asociación de natación que acogió organizó campeonatos nacionales y escribió reglas para los estilos, las carreras y el waterpolo; su presidente George Hearn dirigió la reunión que fundó la FINA en 1908. Su estricta regla del amateurismo, como las del remo y el atletismo, dejó fuera durante mucho tiempo a quienes ganaban dinero con la natación, a menudo profesores de origen humilde. En 2017 cambió su nombre a Swim England y tiene su sede en Loughborough."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "Founded",
+                "es": "Fundación"
+              },
+              "value": {
+                "en": "7 January 1869, as the Associated Metropolitan Swimming Clubs",
+                "es": "7 de enero de 1869, como Associated Metropolitan Swimming Clubs"
+              }
+            },
+            {
+              "label": {
+                "en": "Names",
+                "es": "Nombres"
+              },
+              "value": {
+                "en": "Amateur Swimming Association (1886); Swim England (2017)",
+                "es": "Asociación Amateur de Natación (1886); Swim England (2017)"
+              }
+            }
+          ],
+          "country": "GBR",
+          "wiki": {
+            "en": "Swim England",
+            "es": ""
+          }
+        },
+        {
+          "id": "arlington-baths-club",
+          "name": {
+            "en": "Arlington Baths Club",
+            "es": "Arlington Baths Club"
+          },
+          "at": [
+            -4.2742,
+            55.8687
+          ],
+          "cat": "swimming",
+          "type": "institution",
+          "date": "1870",
+          "place": {
+            "en": "Arlington Street, Glasgow, Scotland",
+            "es": "Arlington Street, Glasgow, Escocia"
+          },
+          "text": {
+            "en": "A Glasgow swimming club of 1870, the oldest of its kind still in use. Its baths master William Wilson wrote the first rules of water polo, 'aquatic football', in 1877.",
+            "es": "Un club de natación de Glasgow de 1870, el más antiguo de su tipo todavía en uso. Su encargado de baños, William Wilson, escribió en 1877 las primeras reglas del waterpolo, el «fútbol acuático»."
+          },
+          "details": {
+            "en": "Wilson, a swimming teacher and writer, was asked by a club in Aberdeen for a game to enliven its annual gala. His rules for 'aquatic football' were played in rivers and baths in Scotland from 1877: players could not hold the ball under water, and the goalkeeper stood on the edge or in the water by a goal. The Scottish game, faster and more skilful than the rough English one, shaped the rules that England's swimming association adopted in 1885 and that FINA made the world's rules in 1911. The club's Victorian pool and gymnasium rings are still used by its members.",
+            "es": "Wilson, profesor de natación y escritor, recibió de un club de Aberdeen el pedido de un juego que animara su festival anual. Sus reglas del «fútbol acuático» se jugaron en ríos y baños de Escocia desde 1877: los jugadores no podían hundir la pelota, y el arquero se paraba en el borde o en el agua junto a la portería. El juego escocés, más rápido y hábil que el inglés, que era brusco, dio forma a las reglas que la asociación inglesa de natación adoptó en 1885 y que la FINA convirtió en reglas mundiales en 1911. Los socios todavía usan la piscina victoriana y las anillas de gimnasia del club."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "Water polo rules",
+                "es": "Reglas del waterpolo"
+              },
+              "value": {
+                "en": "William Wilson, 1877",
+                "es": "William Wilson, 1877"
+              }
+            },
+            {
+              "label": {
+                "en": "First international",
+                "es": "Primer partido internacional"
+              },
+              "value": {
+                "en": "Scotland 4–0 England, London, 28 July 1890",
+                "es": "Escocia 4-0 Inglaterra, Londres, 28 de julio de 1890"
+              }
+            }
+          ],
+          "country": "GBR",
+          "wiki": {
+            "en": "Arlington Baths Club",
+            "es": ""
+          }
+        }
+      ]
+    },
+    {
+      "date": "1875-08-25",
+      "title": {
+        "en": "Webb swims the Channel",
+        "es": "Webb cruza el canal de la Mancha"
+      },
+      "text": {
+        "en": "On 24–25 August 1875 Captain Matthew Webb swam from Dover to Calais in 21 hours 45 minutes, using breaststroke. He was the first person known to swim the English Channel without aids.",
+        "es": "El 24 y 25 de agosto de 1875, el capitán Matthew Webb nadó de Dover a Calais en 21 horas y 45 minutos, de pecho. Fue la primera persona que se sepa que cruzó a nado el canal de la Mancha sin ayudas."
+      },
+      "details": {
+        "en": "Webb, a merchant navy captain from Dawley in Shropshire, had learned to swim in the River Severn and won the first Stanhope Medal of the Royal Humane Society in 1873 for diving into the Atlantic to try to save a man overboard. His first attempt at the Channel, on 12 August 1875, was stopped by a storm. On 24 August, at 12.56 pm, he dived from the Admiralty Pier at Dover, his body smeared with porpoise oil, followed by a lugger and two rowing boats. He swam a slow, steady breaststroke, took beef tea, brandy and coffee from the boat, and was stung by a jellyfish. The tides swept him back and forth, turning a crossing of about 21 miles (34 km) into a zigzag of about 39 miles (64 km). He waded ashore near Calais at 10.41 am on 25 August. No one repeated the feat until Thomas Burgess in 1911. Webb became a celebrity, but he earned his living from exhibitions and stunts, and on 24 July 1883 he drowned trying to swim the whirlpool rapids below Niagara Falls. His memorial in Dawley reads: 'Nothing great is easy'.",
+        "es": "Webb, capitán de la marina mercante nacido en Dawley, en Shropshire, había aprendido a nadar en el río Severn y en 1873 ganó la primera medalla Stanhope de la Royal Humane Society por lanzarse al Atlántico para intentar salvar a un hombre caído por la borda. Su primer intento de cruzar el canal, el 12 de agosto de 1875, lo detuvo una tormenta. El 24 de agosto, a las 12.56, se lanzó desde el muelle del Almirantazgo de Dover, con el cuerpo untado de aceite de marsopa, seguido por un velero y dos botes de remos. Nadó un estilo pecho lento y constante, tomó caldo de carne, brandy y café desde el bote, y lo picó una medusa. Las mareas lo arrastraron de un lado a otro y convirtieron una travesía de unas 21 millas (34 km) en un zigzag de unas 39 millas (64 km). Llegó caminando a la orilla cerca de Calais a las 10.41 del 25 de agosto. Nadie repitió la hazaña hasta Thomas Burgess en 1911. Webb se hizo famoso, pero se ganaba la vida con exhibiciones y proezas arriesgadas, y el 24 de julio de 1883 se ahogó al intentar cruzar a nado los rápidos que hay bajo las cataratas del Niágara. Su monumento en Dawley dice: «Nada grande es fácil»."
+      },
+      "camera": {
+        "lon": 1.55,
+        "lat": 51.02,
+        "zoom": 9
+      },
+      "moves": [
+        {
+          "side": "channel",
+          "path": [
+            [
+              1.329,
+              51.111
+            ],
+            [
+              1.45,
+              51.05
+            ],
+            [
+              1.62,
+              50.99
+            ],
+            [
+              1.72,
+              51.06
+            ],
+            [
+              1.8,
+              51.02
+            ],
+            [
+              1.843,
+              50.97
+            ]
+          ],
+          "by": "sea",
+          "icon": "🏊",
+          "label": {
+            "en": "Matthew Webb, 1875",
+            "es": "Matthew Webb, 1875"
+          }
+        }
+      ],
+      "places": [
+        {
+          "id": "matthew-webb",
+          "name": {
+            "en": "Matthew Webb",
+            "es": "Matthew Webb"
+          },
+          "at": [
+            1.32,
+            51.115
+          ],
+          "cat": "swimming",
+          "type": "person",
+          "date": "1875-08-25",
+          "life": [
+            "1848-01-19",
+            "1883-07-24"
+          ],
+          "place": {
+            "en": "Admiralty Pier, Dover, England",
+            "es": "Muelle del Almirantazgo, Dover, Inglaterra"
+          },
+          "text": {
+            "en": "The English sea captain who in 1875 became the first person known to swim the English Channel unaided, in 21 hours 45 minutes of breaststroke.",
+            "es": "El capitán de barco inglés que en 1875 fue la primera persona que se sepa que cruzó a nado el canal de la Mancha sin ayuda, en 21 horas y 45 minutos de estilo pecho."
+          },
+          "details": {
+            "en": "Born in Dawley, Shropshire, one of twelve children of a doctor, Webb went to sea at twelve. His Channel swim made him a national hero: his face appeared on matchboxes and pottery, and long-distance swimming became a popular sport. Fame did not make him rich. He swam in tanks and races for money, and in July 1883, aged 35, he tried to swim the whirlpool rapids of the Niagara River, which no boat could pass. He was pulled under and drowned. He left a wife and two children.",
+            "es": "Nacido en Dawley, en Shropshire, uno de los doce hijos de un médico, Webb se hizo a la mar a los doce años. Su travesía del canal lo convirtió en un héroe nacional: su cara apareció en cajas de fósforos y en vajilla, y la natación de larga distancia se volvió un deporte popular. La fama no lo hizo rico. Nadaba en tanques y en carreras por dinero, y en julio de 1883, a los 35 años, intentó cruzar a nado los rápidos del río Niágara, que ningún barco podía atravesar. La corriente lo hundió y se ahogó. Dejó una esposa y dos hijos."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "Crossing",
+                "es": "Travesía"
+              },
+              "value": {
+                "en": "Dover to Calais, 24–25 August 1875, 21 h 45 min",
+                "es": "De Dover a Calais, 24 y 25 de agosto de 1875, 21 h 45 min"
+              }
+            },
+            {
+              "label": {
+                "en": "His motto",
+                "es": "Su lema"
+              },
+              "value": {
+                "en": "'Nothing great is easy'",
+                "es": "«Nada grande es fácil»"
+              }
+            }
+          ],
+          "country": "GBR",
+          "wiki": {
+            "en": "Matthew Webb",
+            "es": "Matthew Webb"
+          }
+        }
+      ]
+    },
+    {
+      "date": "1896-04-11",
+      "title": {
+        "en": "Cold sea at Athens",
+        "es": "Mar frío en Atenas"
+      },
+      "text": {
+        "en": "At the first modern Olympics the swimmers raced in the open sea, in the Bay of Zea near Piraeus, in water of about 13 °C. Alfréd Hajós of Hungary won the 100 m and the 1200 m.",
+        "es": "En los primeros Juegos Olímpicos modernos, los nadadores compitieron en mar abierto, en la bahía de Zea, cerca del Pireo, en agua a unos 13 °C. Alfréd Hajós, de Hungría, ganó los 100 m y los 1200 m."
+      },
+      "details": {
+        "en": "Athens had no swimming pool, so on 11 April 1896 the four swimming events were held in the Bay of Zea, a small harbour beside Piraeus. Boats took the swimmers out and they raced back towards the shore, between floats, in a cold spring sea with high waves. Alfréd Hajós, 18, born Arnold Guttmann in Budapest, had decided to become a great swimmer after his father drowned in the Danube when the boy was 13. He covered his body with a thick layer of grease against the cold and won the 100 m freestyle in 1:22.2 and the 1200 m in 18:22.2, becoming Hungary's first Olympic champion. 'My will to live completely overcame my desire to win,' he said later. Paul Neumann of Austria won the 500 m, and a 100 m race was held for sailors of the Greek navy. Four years later in Paris the swimmers raced in the Seine, downstream with the current, with a 200 m obstacle race over and under rows of boats, an underwater swim and the first Olympic water polo. Women were not allowed to swim at the Games until 1912.",
+        "es": "Atenas no tenía piscina, así que el 11 de abril de 1896 las cuatro pruebas de natación se hicieron en la bahía de Zea, un pequeño puerto junto al Pireo. Unos botes llevaban a los nadadores mar adentro y ellos regresaban compitiendo hacia la costa, entre boyas, en un mar frío de primavera con grandes olas. Alfréd Hajós, de 18 años, nacido Arnold Guttmann en Budapest, había decidido ser un gran nadador después de que su padre se ahogara en el Danubio cuando él tenía 13 años. Se cubrió el cuerpo con una gruesa capa de grasa contra el frío y ganó los 100 m libre en 1:22.2 y los 1200 m en 18:22.2, y fue el primer campeón olímpico de Hungría. «Mis ganas de vivir superaron por completo mi deseo de ganar», dijo después. Paul Neumann, de Austria, ganó los 500 m, y se disputó una carrera de 100 m para marineros de la armada griega. Cuatro años después, en París, los nadadores compitieron en el Sena, a favor de la corriente, con una carrera de obstáculos de 200 m por encima y por debajo de filas de botes, una prueba de nado bajo el agua y el primer waterpolo olímpico. A las mujeres no se les permitió nadar en los Juegos hasta 1912."
+      },
+      "camera": {
+        "lon": 12,
+        "lat": 44,
+        "zoom": 4.2
+      },
+      "places": [
+        {
+          "id": "athens-1896-olympics",
+          "name": {
+            "en": "The Athens Olympics, 1896",
+            "es": "Los Juegos Olímpicos de Atenas, 1896"
+          },
+          "at": [
+            23.7404,
+            37.9692
+          ],
+          "cat": "athletics",
+          "type": "event",
+          "date": "1896-04-06",
+          "end": "1896-04-15",
+          "place": {
+            "en": "Panathenaic Stadium, Athens, Greece",
+            "es": "Estadio Panatenaico, Atenas, Grecia"
+          },
+          "text": {
+            "en": "The first modern Olympic Games, held in Athens in April 1896 with 241 men from 14 nations. The swimming races were held in the open sea at Piraeus.",
+            "es": "Los primeros Juegos Olímpicos modernos, celebrados en Atenas en abril de 1896 con 241 hombres de 14 países. Las carreras de natación se hicieron en mar abierto, en el Pireo."
+          },
+          "details": {
+            "en": "Pierre de Coubertin's new International Olympic Committee gave the first Games to Athens, where the ancient Panathenaic Stadium was rebuilt in marble for them. Athletics, cycling, fencing, gymnastics, shooting, swimming, tennis, weightlifting and wrestling were on the programme. The swimmers had a harder time than most: no pool was built, and they raced in the chilly Bay of Zea. Hungary's Alfréd Hajós won two of the four events, and Greek crowds cheered the navy sailors who swam a race of their own.",
+            "es": "El nuevo Comité Olímpico Internacional de Pierre de Coubertin dio los primeros Juegos a Atenas, donde el antiguo Estadio Panatenaico se reconstruyó en mármol para la ocasión. En el programa había atletismo, ciclismo, esgrima, gimnasia, tiro, natación, tenis, halterofilia y lucha. Los nadadores lo pasaron peor que la mayoría: no se construyó una piscina, y compitieron en la fría bahía de Zea. El húngaro Alfréd Hajós ganó dos de las cuatro pruebas, y el público griego aclamó a los marineros de la armada que nadaron una carrera propia."
+          },
+          "country": "GRC",
+          "wiki": {
+            "en": "1896 Summer Olympics",
+            "es": "Juegos Olímpicos de Atenas 1896"
+          }
+        },
+        {
+          "id": "alfred-hajos",
+          "name": {
+            "en": "Alfréd Hajós",
+            "es": "Alfréd Hajós"
+          },
+          "at": [
+            23.651,
+            37.936
+          ],
+          "cat": "swimming",
+          "type": "person",
+          "date": "1896-04-11",
+          "life": [
+            "1878-02-01",
+            "1955-11-12"
+          ],
+          "place": {
+            "en": "Bay of Zea, Piraeus, Greece",
+            "es": "Bahía de Zea, El Pireo, Grecia"
+          },
+          "text": {
+            "en": "Hungary's first Olympic champion, who won the 100 m and 1200 m freestyle in the cold sea at Athens in 1896. He later became an architect who designed swimming pools.",
+            "es": "El primer campeón olímpico de Hungría, que ganó los 100 m y los 1200 m libre en el mar frío de Atenas en 1896. Después fue un arquitecto que diseñó piscinas."
+          },
+          "details": {
+            "en": "Hajós was also a footballer who played for Hungary's national team. As an architect he designed stadiums and the swimming complex on Margaret Island in Budapest, opened in 1930, which now bears his name. In 1924 he and Dezső Lauber won a silver medal in the Olympic art competitions for a stadium design, no gold being given: he is one of the very few people with Olympic medals in both sport and art. He was born into a Jewish family in Budapest.",
+            "es": "Hajós también fue futbolista y jugó en la selección de Hungría. Como arquitecto diseñó estadios y el complejo de natación de la isla Margarita, en Budapest, inaugurado en 1930, que hoy lleva su nombre. En 1924, él y Dezső Lauber ganaron una medalla de plata en las competencias olímpicas de arte por el diseño de un estadio, sin que se entregara el oro: es una de las poquísimas personas con medallas olímpicas en deporte y en arte. Nació en una familia judía de Budapest."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "Times",
+                "es": "Tiempos"
+              },
+              "value": {
+                "en": "100 m in 1:22.2; 1200 m in 18:22.2",
+                "es": "100 m en 1:22.2; 1200 m en 18:22.2"
+              }
+            },
+            {
+              "label": {
+                "en": "He said",
+                "es": "Dijo"
+              },
+              "value": {
+                "en": "'My will to live completely overcame my desire to win'",
+                "es": "«Mis ganas de vivir superaron por completo mi deseo de ganar»"
+              }
+            }
+          ],
+          "country": "HUN",
+          "wiki": {
+            "en": "Alfréd Hajós",
+            "es": "Alfréd Hajós"
+          }
+        },
+        {
+          "id": "paris-1900-swimming",
+          "name": {
+            "en": "Swimming in the Seine, Paris 1900",
+            "es": "La natación en el Sena, París 1900"
+          },
+          "at": [
+            2.286,
+            48.909
+          ],
+          "cat": "swimming",
+          "type": "event",
+          "date": "1900-08-11",
+          "place": {
+            "en": "The Seine at Asnières, near Paris, France",
+            "es": "El Sena en Asnières, cerca de París, Francia"
+          },
+          "text": {
+            "en": "At the Paris Olympics of 1900 the swimmers raced down the Seine, helped by the current, with an obstacle race, an underwater swim and the first Olympic water polo.",
+            "es": "En los Juegos Olímpicos de París de 1900, los nadadores compitieron río abajo por el Sena, ayudados por la corriente, con una carrera de obstáculos, una prueba bajo el agua y el primer waterpolo olímpico."
+          },
+          "details": {
+            "en": "The races were held in August 1900 in the river at Asnières, on the edge of Paris, and the current made the times very fast. In the 200 m obstacle race swimmers climbed a pole, scrambled over a row of boats and swam under another; it was won by Frederick Lane of Australia, who also won the 200 m freestyle. The underwater race scored both distance and time under water. Britain's Osborne Swimming Club of Manchester won the water polo tournament. Swimming in the Seine was banned in 1923, and it came back for the Olympics only in 2024.",
+            "es": "Las carreras se disputaron en agosto de 1900 en el río, en Asnières, en las afueras de París, y la corriente hizo que los tiempos fueran muy rápidos. En la carrera de obstáculos de 200 m, los nadadores trepaban por un poste, pasaban por encima de una fila de botes y nadaban por debajo de otra; la ganó el australiano Frederick Lane, que también ganó los 200 m libre. La prueba bajo el agua puntuaba la distancia y el tiempo sumergido. El Osborne Swimming Club de Mánchester, de Gran Bretaña, ganó el torneo de waterpolo. Nadar en el Sena se prohibió en 1923, y volvió a los Juegos Olímpicos recién en 2024."
+          },
+          "country": "FRA",
+          "wiki": {
+            "en": "Swimming at the 1900 Summer Olympics",
+            "es": "Anexo:Natación en los Juegos Olímpicos de París 1900"
+          }
+        }
+      ]
+    },
+    {
+      "date": "1898",
+      "title": {
+        "en": "The crawl comes from the Pacific",
+        "es": "El crol llega del Pacífico"
+      },
+      "text": {
+        "en": "About 1898 Alick Wickham, a boy from Roviana Lagoon in the Solomon Islands, swam at Bronte in Sydney with the overarm stroke of his islands. 'Look at that kid crawling!' a coach is said to have cried.",
+        "es": "Hacia 1898, Alick Wickham, un niño de la laguna de Roviana, en las islas Salomón, nadaba en Bronte, en Sídney, con el estilo de brazos por encima del agua de sus islas. «¡Miren a ese chico gateando!», habría gritado un entrenador."
+      },
+      "details": {
+        "en": "Swimmers of the Pacific, like those of the Americas and West Africa, had long swum on the chest with alternating overarm strokes and a kicking action. Alick Wickham came to Sydney from the Solomon Islands as a boy in the 1890s and swam in the rock pool and sea baths at Bronte. In 1898 he raced there in a handicap for small boys, head down, arms turning over and legs beating. The coach George Farmer is said to have shouted 'Look at that kid crawling!', and the name stuck. Sydney's swimming family, the Cavills, took the stroke up: Frederick Cavill, an English swimming teacher who had moved to Australia, had six swimming sons, and Richmond 'Dick' Cavill won races with it from about 1900. Combined with the trudgen's arm action, the 'Australian crawl' spread to Britain and across the Pacific to the United States, where Charles Daniels of the New York Athletic Club refined it into the 'American crawl' with a steady six-beat kick and won Olympic titles in 1904 and 1908. In 1918 Wickham became famous again for a dive of more than 60 metres into the Yarra River near Melbourne.",
+        "es": "Los nadadores del Pacífico, como los de América y África occidental, nadaban desde hacía mucho de pecho, con brazadas alternadas por encima del agua y patada. Alick Wickham llegó de niño a Sídney desde las islas Salomón en la década de 1890 y nadaba en la piscina de roca y los baños de mar de Bronte. En 1898 compitió allí en una carrera con ventajas para niños, con la cabeza abajo, los brazos girando por encima del agua y las piernas pataleando. Se dice que el entrenador George Farmer gritó «¡Miren a ese chico gateando!», y el nombre quedó: en inglés, crawl significa «gatear». La familia de nadadores de Sídney, los Cavill, adoptó el estilo: Frederick Cavill, un profesor de natación inglés que se había mudado a Australia, tenía seis hijos nadadores, y Richmond «Dick» Cavill ganó carreras con él desde hacia 1900. Combinado con la brazada del trudgen, el «crol australiano» llegó a Gran Bretaña y cruzó el Pacífico hasta Estados Unidos, donde Charles Daniels, del New York Athletic Club, lo perfeccionó como «crol estadounidense», con una patada continua de seis tiempos, y ganó títulos olímpicos en 1904 y 1908. En 1918, Wickham volvió a hacerse famoso con un salto de más de 60 metros al río Yarra, cerca de Melbourne."
+      },
+      "camera": {
+        "lon": -160,
+        "lat": 5,
+        "zoom": 1.3
+      },
+      "moves": [
+        {
+          "side": "crawl",
+          "path": [
+            [
+              157.25,
+              -8.3
+            ],
+            [
+              156,
+              -10.5
+            ],
+            [
+              154.5,
+              -16
+            ],
+            [
+              155,
+              -24
+            ],
+            [
+              154.2,
+              -29
+            ],
+            [
+              153,
+              -32.5
+            ],
+            [
+              151.5,
+              -33.8
+            ],
+            [
+              151.2683,
+              -33.9049
+            ]
+          ],
+          "by": "sea",
+          "icon": "⛵",
+          "label": {
+            "en": "Alick Wickham to Sydney, 1890s",
+            "es": "Alick Wickham a Sídney, década de 1890"
+          }
+        },
+        {
+          "side": "crawl",
+          "path": [
+            [
+              151.4,
+              -33.95
+            ],
+            [
+              175,
+              -25
+            ],
+            [
+              -160,
+              5
+            ],
+            [
+              -135,
+              30
+            ],
+            [
+              -122.6,
+              37.75
+            ]
+          ],
+          "by": "sea",
+          "icon": "🚢",
+          "label": {
+            "en": "The crawl crosses the Pacific",
+            "es": "El crol cruza el Pacífico"
+          }
+        }
+      ],
+      "places": [
+        {
+          "id": "alick-wickham",
+          "name": {
+            "en": "Alick Wickham",
+            "es": "Alick Wickham"
+          },
+          "at": [
+            151.2683,
+            -33.9049
+          ],
+          "cat": "swimming",
+          "type": "person",
+          "date": "1898",
+          "life": [
+            "1886-06-01",
+            "1967-08-10"
+          ],
+          "place": {
+            "en": "Bronte Baths, Sydney, Australia",
+            "es": "Baños de Bronte, Sídney, Australia"
+          },
+          "text": {
+            "en": "A Solomon Islander whose Pacific overarm stroke, seen at Bronte in Sydney about 1898, helped give the world the front crawl.",
+            "es": "Un isleño de las Salomón cuyo estilo del Pacífico, con brazadas por encima del agua, visto en Bronte, en Sídney, hacia 1898, ayudó a dar al mundo el crol."
+          },
+          "details": {
+            "en": "Born in Roviana Lagoon, in the western Solomon Islands, Wickham was sent to Sydney as a boy, worked as a house servant and swam at Bronte. Coaches watched his stroke closely, and Australian swimmers copied it. He became a champion sprinter, holding an unofficial world record for 50 yards in 1910, and a famous diver: in 1918 he dived about 62 metres from a cliff into the Yarra River near Melbourne before a crowd of tens of thousands. He went home to the Solomons, where he died in 1967. For many years Australian histories credited the crawl to the Cavills alone.",
+            "es": "Nacido en la laguna de Roviana, en el oeste de las islas Salomón, Wickham fue enviado de niño a Sídney, trabajó como sirviente doméstico y nadaba en Bronte. Los entrenadores observaron de cerca su estilo, y los nadadores australianos lo copiaron. Fue un velocista campeón, con un récord mundial no oficial de 50 yardas en 1910, y un clavadista famoso: en 1918 se lanzó desde unos 62 metros de altura al río Yarra, cerca de Melbourne, ante decenas de miles de personas. Volvió a las Salomón, donde murió en 1967. Durante muchos años, las historias australianas atribuyeron el crol solo a los Cavill."
+          },
+          "country": "SLB",
+          "wiki": {
+            "en": "Alick Wickham",
+            "es": ""
+          }
+        },
+        {
+          "id": "frederick-cavill",
+          "name": {
+            "en": "Frederick Cavill",
+            "es": "Frederick Cavill"
+          },
+          "at": [
+            151.2075,
+            -33.844
+          ],
+          "cat": "swimming",
+          "type": "person",
+          "date": "1879",
+          "life": [
+            "1839",
+            "1927"
+          ],
+          "place": {
+            "en": "Lavender Bay, Sydney, Australia",
+            "es": "Lavender Bay, Sídney, Australia"
+          },
+          "text": {
+            "en": "An English swimming teacher who settled in Sydney and founded a family of champions. His sons, above all Dick Cavill, made the 'Australian crawl' famous.",
+            "es": "Un profesor de natación inglés que se instaló en Sídney y fundó una familia de campeones. Sus hijos, sobre todo Dick Cavill, hicieron famoso el «crol australiano»."
+          },
+          "details": {
+            "en": "Cavill, born in London, was a professional swimmer who tried to swim the English Channel in the 1870s, after Webb. He emigrated to Australia in 1879 and ran swimming baths in Sydney Harbour, including floating baths at Lavender Bay. His sons were swimmers, coaches and showmen: Dick won Australian titles with the crawl, Arthur ('Tums') and Syd took the sport to the United States, where Syd coached for decades, and Syd is often credited with early experiments that led to the butterfly. The family's story shows how professional teachers, scorned by amateur officials, drove the sport forward.",
+            "es": "Cavill, nacido en Londres, era un nadador profesional que intentó cruzar a nado el canal de la Mancha en la década de 1870, después de Webb. Emigró a Australia en 1879 y dirigió baños en la bahía de Sídney, entre ellos unos baños flotantes en Lavender Bay. Sus hijos fueron nadadores, entrenadores y artistas de exhibición: Dick ganó títulos australianos con el crol, Arthur («Tums») y Syd llevaron el deporte a Estados Unidos, donde Syd fue entrenador durante décadas, y a Syd se le suele atribuir los primeros ensayos que llevaron a la mariposa. La historia de la familia muestra cómo los profesores profesionales, despreciados por los dirigentes amateurs, impulsaron el deporte."
+          },
+          "country": "GBR",
+          "wiki": {
+            "en": "Cavill family",
+            "es": ""
+          }
+        },
+        {
+          "id": "charles-daniels",
+          "name": {
+            "en": "Charles Daniels",
+            "es": "Charles Daniels"
+          },
+          "at": [
+            -73.9765,
+            40.7652
+          ],
+          "cat": "swimming",
+          "type": "person",
+          "date": "1904",
+          "life": [
+            "1885-03-24",
+            "1973-08-09"
+          ],
+          "place": {
+            "en": "New York Athletic Club, New York, United States",
+            "es": "New York Athletic Club, Nueva York, Estados Unidos"
+          },
+          "text": {
+            "en": "The American swimmer who turned the Australian crawl into the 'American crawl' and won four Olympic golds between 1904 and 1908.",
+            "es": "El nadador estadounidense que convirtió el crol australiano en el «crol estadounidense» y ganó cuatro oros olímpicos entre 1904 y 1908."
+          },
+          "details": {
+            "en": "Daniels, of the New York Athletic Club, learned the crawl from accounts of the Australians and worked with his coach to add a steady kick of six beats to each cycle of the arms. At the St Louis Games of 1904 he won three events, and at London in 1908 he won the 100 m freestyle. His crawl, faster than the trudgen, became the model for American swimmers, from Duke Kahanamoku's rivals to Johnny Weissmuller.",
+            "es": "Daniels, del New York Athletic Club, aprendió el crol por los relatos sobre los australianos y trabajó con su entrenador para añadir una patada continua de seis tiempos a cada ciclo de brazos. En los Juegos de San Luis de 1904 ganó tres pruebas, y en Londres, en 1908, ganó los 100 m libre. Su crol, más rápido que el trudgen, fue el modelo de los nadadores estadounidenses, desde los rivales de Duke Kahanamoku hasta Johnny Weissmuller."
+          },
+          "country": "USA",
+          "wiki": {
+            "en": "Charles Daniels (swimmer)",
+            "es": "Charles Daniels"
+          }
+        }
+      ]
+    },
+    {
+      "date": "1908-07-19",
+      "title": {
+        "en": "A world body for swimming",
+        "es": "Un organismo mundial para la natación"
+      },
+      "text": {
+        "en": "At the London Olympics swimmers raced in a 100-metre pool dug inside the White City stadium. On 19 July 1908 eight national federations met at a London hotel and founded FINA.",
+        "es": "En los Juegos Olímpicos de Londres, los nadadores compitieron en una piscina de 100 metros excavada dentro del estadio de White City. El 19 de julio de 1908, ocho federaciones nacionales se reunieron en un hotel de Londres y fundaron la FINA."
+      },
+      "details": {
+        "en": "For the 1908 Games a pool 100 metres long was dug in the middle of the new stadium at White City in west London, inside the running track, with a diving tower that could be lowered when not in use. Spectators watched swimming, diving and water polo from the same stands as athletics. The programme had six swimming races for men, among them the 100 m backstroke and the 200 m breaststroke, and Britain's Henry Taylor won three golds. But every country swam under its own rules and kept its own records. George Hearn, president of England's Amateur Swimming Association, invited the swimming federations of Belgium, Denmark, Finland, France, Germany, Hungary and Sweden to meet the British at the Manchester Hotel in London on 19 July 1908. In about four and a half hours they founded the Fédération Internationale de Natation Amateur, FINA, to rule swimming, diving and water polo and to keep the list of world records. 'The formation of FINA came about more by accident than intention,' Hearn said. Renamed World Aquatics in 2022, it has more than 200 member federations and runs the world championships, held since 1973.",
+        "es": "Para los Juegos de 1908 se excavó una piscina de 100 metros de largo en el centro del nuevo estadio de White City, en el oeste de Londres, dentro de la pista de atletismo, con una torre de clavados que podía bajarse cuando no se usaba. El público veía la natación, los clavados y el waterpolo desde las mismas tribunas que el atletismo. El programa tenía seis carreras de natación para hombres, entre ellas los 100 m espalda y los 200 m pecho, y el británico Henry Taylor ganó tres oros. Pero cada país nadaba con sus propias reglas y llevaba sus propios récords. George Hearn, presidente de la Asociación Amateur de Natación de Inglaterra, invitó a las federaciones de natación de Bélgica, Dinamarca, Finlandia, Francia, Alemania, Hungría y Suecia a reunirse con los británicos en el Manchester Hotel de Londres el 19 de julio de 1908. En unas cuatro horas y media fundaron la Fédération Internationale de Natation Amateur, la FINA, para regir la natación, los clavados y el waterpolo y llevar la lista de los récords mundiales. «La formación de la FINA fue más fruto del azar que de la intención», dijo Hearn. Llamada World Aquatics desde 2022, tiene más de 200 federaciones miembros y organiza los campeonatos mundiales, que se disputan desde 1973."
+      },
+      "camera": {
+        "lon": -0.17,
+        "lat": 51.512,
+        "zoom": 11
+      },
+      "places": [
+        {
+          "id": "fina",
+          "name": {
+            "en": "World Aquatics (FINA)",
+            "es": "World Aquatics (FINA)"
+          },
+          "at": [
+            -0.1276,
+            51.5072
+          ],
+          "cat": "swimming",
+          "type": "institution",
+          "date": "1908-07-19",
+          "place": {
+            "en": "Manchester Hotel, London, England (today in Lausanne, Switzerland)",
+            "es": "Manchester Hotel, Londres, Inglaterra (hoy en Lausana, Suiza)"
+          },
+          "text": {
+            "en": "The world governing body of swimming, diving, water polo, artistic swimming and open-water swimming, founded in London in 1908 as FINA and renamed World Aquatics in 2022.",
+            "es": "El organismo mundial de la natación, los clavados, el waterpolo, la natación artística y las aguas abiertas, fundado en Londres en 1908 como FINA y llamado World Aquatics desde 2022."
+          },
+          "details": {
+            "en": "FINA's first task was to write common rules for the Olympic Games and to approve world records, starting with a list drawn up in 1908. In 1911 it made the Scottish-English water polo rules the world's. It later added diving and synchronised (now artistic) swimming, and open-water swimming, and in 1973 held the first World Aquatics Championships in Belgrade. Its headquarters are in Lausanne. In 2022 it took the name World Aquatics; the same year it barred transgender women who had gone through male puberty from women's events, a decision debated across sport.",
+            "es": "La primera tarea de la FINA fue escribir reglas comunes para los Juegos Olímpicos y aprobar los récords mundiales, empezando por una lista hecha en 1908. En 1911 convirtió las reglas escocesas e inglesas del waterpolo en las de todo el mundo. Más tarde sumó los clavados, la natación sincronizada (hoy artística) y las aguas abiertas, y en 1973 celebró en Belgrado los primeros Campeonatos Mundiales de Natación. Su sede está en Lausana. En 2022 adoptó el nombre de World Aquatics; ese mismo año excluyó de las pruebas femeninas a las mujeres trans que hubieran pasado por la pubertad masculina, una decisión debatida en todo el deporte."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "Founders",
+                "es": "Fundadores"
+              },
+              "value": {
+                "en": "Belgium, Denmark, Finland, France, Germany, Great Britain, Hungary, Sweden",
+                "es": "Bélgica, Dinamarca, Finlandia, Francia, Alemania, Gran Bretaña, Hungría y Suecia"
+              }
+            },
+            {
+              "label": {
+                "en": "Renamed",
+                "es": "Nuevo nombre"
+              },
+              "value": {
+                "en": "World Aquatics, December 2022",
+                "es": "World Aquatics, diciembre de 2022"
+              }
+            },
+            {
+              "label": {
+                "en": "First world championships",
+                "es": "Primer campeonato mundial"
+              },
+              "value": {
+                "en": "Belgrade, 1973",
+                "es": "Belgrado, 1973"
+              }
+            }
+          ],
+          "country": "GBR",
+          "wiki": {
+            "en": "World Aquatics",
+            "es": "World Aquatics"
+          }
+        },
+        {
+          "id": "white-city-stadium",
+          "name": {
+            "en": "White City Stadium",
+            "es": "Estadio de White City"
+          },
+          "at": [
+            -0.2282,
+            51.513
+          ],
+          "cat": "football",
+          "type": "site",
+          "date": "1908",
+          "place": {
+            "en": "White City, London, England",
+            "es": "White City, Londres, Inglaterra"
+          },
+          "text": {
+            "en": "The stadium built for the London Olympics of 1908, with a 100-metre swimming pool dug in the middle of the infield, inside the running and cycling tracks.",
+            "es": "El estadio construido para los Juegos Olímpicos de Londres de 1908, con una piscina de 100 metros excavada en el centro del campo, dentro de las pistas de atletismo y de ciclismo."
+          },
+          "details": {
+            "en": "White City held about 68,000 spectators, an enormous crowd for the time. Its pool, 100 metres long and 15 metres wide, was the only time an Olympic pool was built inside the main stadium; the water was cold and cloudy, and swimmers complained. The diving tower stood beside it. The stadium later hosted greyhound racing, athletics and a match of the 1966 football World Cup, and was pulled down in 1985; the BBC's buildings stand on the site.",
+            "es": "White City tenía capacidad para unos 68 000 espectadores, una multitud enorme para la época. Su piscina, de 100 metros de largo y 15 de ancho, fue la única vez que se construyó una piscina olímpica dentro del estadio principal; el agua era fría y turbia, y los nadadores se quejaron. Junto a ella estaba la torre de clavados. Más tarde el estadio acogió carreras de galgos, atletismo y un partido del Mundial de fútbol de 1966, y fue demolido en 1985; en el lugar se levantan edificios de la BBC."
+          },
+          "country": "GBR",
+          "wiki": {
+            "en": "White City Stadium",
+            "es": "Estadio de White City"
+          }
+        },
+        {
+          "id": "henry-taylor",
+          "name": {
+            "en": "Henry Taylor",
+            "es": "Henry Taylor"
+          },
+          "at": [
+            -0.227,
+            51.5122
+          ],
+          "cat": "swimming",
+          "type": "person",
+          "date": "1908-07",
+          "life": [
+            "1885-03-17",
+            "1951-02-28"
+          ],
+          "place": {
+            "en": "White City, London, England",
+            "es": "White City, Londres, Inglaterra"
+          },
+          "text": {
+            "en": "A mill worker from Oldham who won three gold medals in the White City pool in 1908: the 400 m, the 1500 m and the 4 × 200 m relay.",
+            "es": "Un obrero textil de Oldham que ganó tres medallas de oro en la piscina de White City en 1908: los 400 m, los 1500 m y el relevo 4 × 200 m."
+          },
+          "details": {
+            "en": "Taylor grew up poor in Oldham, in Lancashire's cotton country, lost his parents young and worked in a cotton mill. He trained in canals and in the town's baths on the days when the water was cheapest, because it had been used. He had already won a mile race at the Athens Games of 1906, and he swam again at the 1912 and 1920 Olympics, winning bronze medals in the relay.",
+            "es": "Taylor creció pobre en Oldham, en la región algodonera de Lancashire, perdió a sus padres de joven y trabajó en una hilandería de algodón. Entrenaba en canales y en los baños de la ciudad los días en que el agua era más barata, porque ya se había usado. Ya había ganado una carrera de una milla en los Juegos de Atenas de 1906, y volvió a nadar en los Juegos de 1912 y 1920, en los que ganó medallas de bronce en el relevo."
+          },
+          "country": "GBR",
+          "wiki": {
+            "en": "Henry Taylor (swimmer)",
+            "es": "Henry Taylor"
+          }
+        }
+      ]
+    },
+    {
+      "date": "1912-07",
+      "title": {
+        "en": "Women enter the Olympic water",
+        "es": "Las mujeres entran al agua olímpica"
+      },
+      "text": {
+        "en": "At Stockholm in 1912 women swam and dived at the Olympics for the first time. Fanny Durack of Sydney won the 100 m freestyle, after a fight just to be allowed to go.",
+        "es": "En Estocolmo, en 1912, las mujeres nadaron y se lanzaron de la plataforma en los Juegos Olímpicos por primera vez. Fanny Durack, de Sídney, ganó los 100 m libre, después de luchar solo para que la dejaran ir."
+      },
+      "details": {
+        "en": "Women had swum in separate baths and at separate hours, in costumes that covered them from neck to knee, and many officials thought racing unladylike. The IOC allowed women's swimming and diving for Stockholm in 1912, with races in a sea-water course marked out in a bay of the city. In Sydney, Fanny Durack and Mina Wylie were the best swimmers in Australia, but the New South Wales Ladies' Amateur Swimming Association barred its members from racing where men could watch, and its leaders opposed their going. After a public outcry the rule was changed, its president Rose Scott resigned, and money was raised for the trip. In Stockholm Durack set a world record of 1:19.8 in a heat and won the final of the 100 m freestyle in 1:22.2, with Wylie second. Britain won the women's 4 × 100 m relay, and Sweden's Greta Johansson won the women's high diving. Among the men, Duke Kahanamoku of Hawaii won the 100 m freestyle with a crawl that amazed Europe.",
+        "es": "Las mujeres nadaban en baños separados y en horarios aparte, con trajes que las cubrían del cuello a las rodillas, y muchos dirigentes creían que competir no era propio de una dama. El COI admitió la natación y los clavados femeninos en Estocolmo, en 1912, con carreras en un recorrido de agua de mar marcado en una bahía de la ciudad. En Sídney, Fanny Durack y Mina Wylie eran las mejores nadadoras de Australia, pero la Asociación Amateur de Natación de Damas de Nueva Gales del Sur prohibía a sus socias competir donde pudieran verlas hombres, y sus dirigentes se opusieron a que viajaran. Tras las protestas del público se cambió la regla, su presidenta Rose Scott renunció y se reunió dinero para el viaje. En Estocolmo, Durack batió el récord mundial con 1:19.8 en una serie y ganó la final de los 100 m libre en 1:22.2, con Wylie segunda. Gran Bretaña ganó el relevo femenino 4 × 100 m, y la sueca Greta Johansson ganó los clavados femeninos de plataforma. Entre los hombres, Duke Kahanamoku, de Hawái, ganó los 100 m libre con un crol que asombró a Europa."
+      },
+      "camera": {
+        "lon": 18.1,
+        "lat": 59.33,
+        "zoom": 11
+      },
+      "places": [
+        {
+          "id": "fanny-durack",
+          "name": {
+            "en": "Fanny Durack",
+            "es": "Fanny Durack"
+          },
+          "at": [
+            18.105,
+            59.333
+          ],
+          "cat": "swimming",
+          "type": "person",
+          "date": "1912-07",
+          "life": [
+            "1889-10-27",
+            "1956-03-20"
+          ],
+          "place": {
+            "en": "Stockholm, Sweden",
+            "es": "Estocolmo, Suecia"
+          },
+          "text": {
+            "en": "The first woman to win an Olympic swimming event, the 100 m freestyle at Stockholm in 1912. Australia's officials nearly kept her at home.",
+            "es": "La primera mujer que ganó una prueba olímpica de natación, los 100 m libre de Estocolmo en 1912. Los dirigentes australianos casi la dejaron en casa."
+          },
+          "details": {
+            "en": "Sarah 'Fanny' Durack learned to swim at Coogee in Sydney and swam breaststroke before switching to the crawl. Between 1912 and 1918 she set a dozen world records, at one time holding every women's freestyle record. A tour of the United States planned for 1919 fell through after disputes with officials and an illness, and she retired. She later taught children to swim. A swimming pool in Sydney is named after her.",
+            "es": "Sarah «Fanny» Durack aprendió a nadar en Coogee, en Sídney, y nadaba de pecho antes de pasarse al crol. Entre 1912 y 1918 batió una docena de récords mundiales y llegó a tener todos los récords femeninos de estilo libre. Una gira por Estados Unidos prevista para 1919 se frustró por disputas con los dirigentes y una enfermedad, y se retiró. Más tarde enseñó a nadar a niños. Una piscina de Sídney lleva su nombre."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "Olympic final",
+                "es": "Final olímpica"
+              },
+              "value": {
+                "en": "100 m freestyle, 1:22.2 (world record of 1:19.8 in her heat)",
+                "es": "100 m libre, 1:22.2 (récord mundial de 1:19.8 en su serie)"
+              }
+            }
+          ],
+          "country": "AUS",
+          "wiki": {
+            "en": "Fanny Durack",
+            "es": "Fanny Durack"
+          }
+        },
+        {
+          "id": "mina-wylie",
+          "name": {
+            "en": "Mina Wylie",
+            "es": "Mina Wylie"
+          },
+          "at": [
+            18.107,
+            59.3338
+          ],
+          "cat": "swimming",
+          "type": "person",
+          "date": "1912-07",
+          "life": [
+            "1891-06-27",
+            "1984-07-06"
+          ],
+          "place": {
+            "en": "Stockholm, Sweden",
+            "es": "Estocolmo, Suecia"
+          },
+          "text": {
+            "en": "Fanny Durack's friend and rival from Sydney, second in the 100 m freestyle at Stockholm in 1912. Her father ran the Wylie's Baths at Coogee.",
+            "es": "Amiga y rival de Fanny Durack, de Sídney, segunda en los 100 m libre de Estocolmo en 1912. Su padre dirigía los baños Wylie's Baths de Coogee."
+          },
+          "details": {
+            "en": "Wilhelmina Wylie learned to swim in the sea baths her father Henry built at Coogee in 1907, which still bear the family name. She won many Australian titles in different strokes and later taught swimming at a Sydney girls' school for many years. With Durack she showed that women's racing could draw big crowds, and their trip to Stockholm became a turning point for women in Australian sport.",
+            "es": "Wilhelmina Wylie aprendió a nadar en los baños de mar que su padre, Henry, construyó en Coogee en 1907 y que todavía llevan el apellido de la familia. Ganó muchos títulos australianos en distintos estilos y más tarde enseñó natación en un colegio de niñas de Sídney durante muchos años. Junto con Durack demostró que las carreras femeninas podían atraer a mucho público, y su viaje a Estocolmo fue un momento decisivo para las mujeres en el deporte australiano."
+          },
+          "country": "AUS",
+          "wiki": {
+            "en": "Mina Wylie",
+            "es": "Wilhelmina Wylie"
+          }
+        },
+        {
+          "id": "greta-johansson",
+          "name": {
+            "en": "Greta Johansson",
+            "es": "Greta Johansson"
+          },
+          "at": [
+            18.1035,
+            59.3325
+          ],
+          "cat": "swimming",
+          "type": "person",
+          "date": "1912-07",
+          "life": [
+            "1895-01-09",
+            "1978-08-28"
+          ],
+          "place": {
+            "en": "Stockholm, Sweden",
+            "es": "Estocolmo, Suecia"
+          },
+          "text": {
+            "en": "The Swedish diver who won the first women's Olympic diving event, the high diving at Stockholm in 1912, in her home city.",
+            "es": "La clavadista sueca que ganó la primera prueba olímpica de clavados femeninos, la de plataforma de Estocolmo en 1912, en su ciudad natal."
+          },
+          "details": {
+            "en": "Diving grew out of gymnastics in Sweden and Germany, where gymnasts practised somersaults into water, and Swedish divers were the best in the world. Johansson won the women's 'plain high diving' event, from platforms of five and ten metres, in front of her home crowd. Soon after the Games she married the Swedish diver Ernst Brandsten, and the couple moved to the United States, where they coached diving for decades in California.",
+            "es": "Los clavados nacieron de la gimnasia en Suecia y Alemania, donde los gimnastas practicaban saltos mortales al agua, y los clavadistas suecos eran los mejores del mundo. Johansson ganó la prueba femenina de «saltos simples de plataforma», desde cinco y diez metros, ante el público de su ciudad. Poco después de los Juegos se casó con el clavadista sueco Ernst Brandsten, y la pareja se mudó a Estados Unidos, donde fueron entrenadores de clavados en California durante décadas."
+          },
+          "country": "SWE",
+          "wiki": {
+            "en": "Greta Johansson",
+            "es": "Greta Johansson"
+          }
+        }
+      ]
+    },
+    {
+      "date": "1922-07-09",
+      "title": {
+        "en": "The crawl's golden age",
+        "es": "La edad de oro del crol"
+      },
+      "text": {
+        "en": "Duke Kahanamoku of Waikiki won the Olympic 100 m in 1912 and 1920 with a powerful flutter kick. On 9 July 1922 Johnny Weissmuller swam 100 m in 58.6 seconds, the first under a minute.",
+        "es": "Duke Kahanamoku, de Waikiki, ganó los 100 m olímpicos en 1912 y 1920 con una potente patada de crol. El 9 de julio de 1922, Johnny Weissmuller nadó 100 m en 58,6 segundos, el primero en bajar del minuto."
+      },
+      "details": {
+        "en": "In August 1911, in Honolulu Harbour, a 20-year-old Native Hawaiian, Duke Kahanamoku, was timed at 55.4 seconds for 100 yards, 4.6 seconds inside the world record. The Amateur Athletic Union in New York refused to believe it, blaming currents and faulty watches. A year later he won the 100 m at Stockholm, and in 1920 he won again at Antwerp, setting a world record on the way. His steady kick, learned in the surf at Waikiki, changed the crawl. On the mainland he still met racism and was sometimes refused service. Women fought for their place too: in New York, Charlotte Epstein's Women's Swimming Association, founded in 1917, coached girls and pressed for women on the American Olympic team, and in 1919 its star Ethelda Bleibtrey was arrested at Manhattan Beach for 'nude swimming' because she had taken off her stockings. In 1920 she won all three women's events at Antwerp. Johnny Weissmuller, coached by Bill Bachrach in Chicago, swam 100 m in 58.6 seconds at Neptune Beach in Alameda, California, on 9 July 1922. He beat Duke for gold at Paris in 1924, won five Olympic titles in all, and became Hollywood's Tarzan.",
+        "es": "En agosto de 1911, en el puerto de Honolulu, un hawaiano nativo de 20 años, Duke Kahanamoku, marcó 55,4 segundos en 100 yardas, 4,6 segundos menos que el récord mundial. La Unión Atlética Amateur, en Nueva York, se negó a creerlo y culpó a las corrientes y a relojes defectuosos. Un año después ganó los 100 m en Estocolmo, y en 1920 volvió a ganar en Amberes, con un récord mundial en el camino. Su patada constante, aprendida en las olas de Waikiki, cambió el crol. En el continente todavía sufría el racismo, y a veces no lo atendían. Las mujeres también lucharon por su lugar: en Nueva York, la Women's Swimming Association de Charlotte Epstein, fundada en 1917, entrenaba a muchachas y presionaba para que hubiera mujeres en el equipo olímpico de Estados Unidos, y en 1919 su estrella, Ethelda Bleibtrey, fue arrestada en Manhattan Beach por «nadar desnuda» porque se había quitado las medias. En 1920 ganó las tres pruebas femeninas de Amberes. Johnny Weissmuller, entrenado por Bill Bachrach en Chicago, nadó 100 m en 58,6 segundos en Neptune Beach, en Alameda, California, el 9 de julio de 1922. Le ganó el oro a Duke en París en 1924, sumó cinco títulos olímpicos y fue el Tarzán de Hollywood."
+      },
+      "camera": {
+        "lon": -112,
+        "lat": 33,
+        "zoom": 2.3
+      },
+      "places": [
+        {
+          "id": "duke-kahanamoku",
+          "name": {
+            "en": "Duke Kahanamoku",
+            "es": "Duke Kahanamoku"
+          },
+          "at": [
+            -157.827,
+            21.276
+          ],
+          "cat": "surfing",
+          "type": "person",
+          "date": "1914-12-24",
+          "life": [
+            "1890-08-24",
+            "1968-01-22"
+          ],
+          "place": {
+            "en": "Waikiki, Honolulu, Hawaii, United States",
+            "es": "Waikiki, Honolulu, Hawái, Estados Unidos"
+          },
+          "text": {
+            "en": "The Native Hawaiian swimmer and surfer who won three Olympic golds (1912 and 1920) and two silvers in the pool, and carried surfing around the world.",
+            "es": "El nadador y surfista hawaiano nativo que ganó tres oros (1912 y 1920) y dos platas olímpicas en la piscina, y llevó el surf por todo el mundo."
+          },
+          "details": {
+            "en": "Born in Honolulu in 1890, Duke Paoa Kahanamoku grew up swimming and surfing at Waikiki. His Olympic career ran from Stockholm in 1912, where he won the 100 m freestyle, to Paris in 1924, where at 34 he took silver behind Johnny Weissmuller, with his brother Sam third. His swimming tours to the mainland, Australia and New Zealand were also surfing exhibitions, which made him the father of modern surfing. He later acted in Hollywood films and served for decades as sheriff of Honolulu.",
+            "es": "Nacido en Honolulu en 1890, Duke Paoa Kahanamoku creció nadando y surfeando en Waikiki. Su carrera olímpica fue de Estocolmo en 1912, donde ganó los 100 m libre, a París en 1924, donde a los 34 años fue plata detrás de Johnny Weissmuller, con su hermano Sam en tercer lugar. Sus giras de natación por el continente, Australia y Nueva Zelanda fueron también exhibiciones de surf, que lo convirtieron en el padre del surf moderno. Más tarde actuó en películas de Hollywood y fue durante décadas sheriff de Honolulu."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "Olympic medals",
+                "es": "Medallas olímpicas"
+              },
+              "value": {
+                "en": "3 gold, 2 silver (1912–1924)",
+                "es": "3 de oro y 2 de plata (1912-1924)"
+              }
+            }
+          ],
+          "country": "USA",
+          "wiki": {
+            "en": "Duke Kahanamoku",
+            "es": "Duke Kahanamoku"
+          }
+        },
+        {
+          "id": "johnny-weissmuller",
+          "name": {
+            "en": "Johnny Weissmuller",
+            "es": "Johnny Weissmuller"
+          },
+          "at": [
+            -122.287,
+            37.77
+          ],
+          "cat": "swimming",
+          "type": "person",
+          "date": "1922-07-09",
+          "life": [
+            "1904-06-02",
+            "1984-01-20"
+          ],
+          "place": {
+            "en": "Neptune Beach, Alameda, California, United States",
+            "es": "Neptune Beach, Alameda, California, Estados Unidos"
+          },
+          "text": {
+            "en": "The first swimmer to cover 100 m in under a minute (1922) and winner of five Olympic golds. Born in what is now Romania, he became Hollywood's Tarzan.",
+            "es": "El primer nadador que hizo los 100 m en menos de un minuto (1922) y ganador de cinco oros olímpicos. Nacido en lo que hoy es Rumania, fue el Tarzán de Hollywood."
+          },
+          "details": {
+            "en": "Weissmuller was born in 1904 in Freidorf, then in Hungary and today part of Timișoara in Romania, and came to the United States as a baby. He grew up poor in Chicago, where the coach Bill Bachrach of the Illinois Athletic Club built his high-riding crawl. He gave his birthplace as Pennsylvania so that he could swim for the United States. He won the 100 m, 400 m and relay at Paris in 1924, with a bronze in water polo, and the 100 m and relay at Amsterdam in 1928, and he is said never to have lost a race. From 1932 he played Tarzan in twelve films.",
+            "es": "Weissmuller nació en 1904 en Freidorf, entonces en Hungría y hoy parte de Timișoara, en Rumania, y llegó de bebé a Estados Unidos. Creció pobre en Chicago, donde el entrenador Bill Bachrach, del Illinois Athletic Club, le formó su crol de cuerpo alto sobre el agua. Dio como lugar de nacimiento Pensilvania para poder nadar por Estados Unidos. Ganó los 100 m, los 400 m y el relevo en París en 1924, con un bronce en waterpolo, y los 100 m y el relevo en Ámsterdam en 1928, y se dice que nunca perdió una carrera. Desde 1932 interpretó a Tarzán en doce películas."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "First under a minute",
+                "es": "El primero en bajar del minuto"
+              },
+              "value": {
+                "en": "100 m freestyle in 58.6 s, 9 July 1922",
+                "es": "100 m libre en 58,6 s, el 9 de julio de 1922"
+              }
+            },
+            {
+              "label": {
+                "en": "Olympic medals",
+                "es": "Medallas olímpicas"
+              },
+              "value": {
+                "en": "5 gold, 1 bronze (water polo)",
+                "es": "5 de oro y 1 de bronce (waterpolo)"
+              }
+            }
+          ],
+          "country": "ROU",
+          "wiki": {
+            "en": "Johnny Weissmuller",
+            "es": "Johnny Weissmüller"
+          }
+        },
+        {
+          "id": "charlotte-epstein",
+          "name": {
+            "en": "Charlotte Epstein",
+            "es": "Charlotte Epstein"
+          },
+          "at": [
+            -73.985,
+            40.748
+          ],
+          "cat": "swimming",
+          "type": "person",
+          "date": "1917",
+          "life": [
+            "1884",
+            "1938"
+          ],
+          "place": {
+            "en": "New York, United States",
+            "es": "Nueva York, Estados Unidos"
+          },
+          "text": {
+            "en": "A New York court stenographer who founded the Women's Swimming Association in 1917 and fought to get American women into Olympic swimming.",
+            "es": "Una taquígrafa judicial de Nueva York que fundó la Women's Swimming Association en 1917 y luchó para que las estadounidenses entraran en la natación olímpica."
+          },
+          "details": {
+            "en": "'Eppie' Epstein began by organising swimming for working women in New York. Her Women's Swimming Association gave them a pool, coaches and races, and it produced many of the great American swimmers of the 1920s: Ethelda Bleibtrey, Aileen Riggin, Helen Wainwright and Gertrude Ederle. Epstein persuaded the American Olympic committee to send women swimmers to Antwerp in 1920, and she managed the women's team at three Games. She also campaigned for women to swim in costumes without stockings, so that they could race freely.",
+            "es": "«Eppie» Epstein empezó organizando la natación para las trabajadoras de Nueva York. Su Women's Swimming Association les dio una piscina, entrenadores y carreras, y de ella salieron muchas de las grandes nadadoras estadounidenses de la década de 1920: Ethelda Bleibtrey, Aileen Riggin, Helen Wainwright y Gertrude Ederle. Epstein convenció al comité olímpico estadounidense de enviar nadadoras a Amberes en 1920, y dirigió el equipo femenino en tres Juegos. También hizo campaña para que las mujeres pudieran nadar con trajes sin medias, para competir con libertad."
+          },
+          "country": "USA",
+          "wiki": {
+            "en": "Charlotte Epstein",
+            "es": ""
+          }
+        }
+      ]
+    },
+    {
+      "date": "1926-08-06",
+      "title": {
+        "en": "Ederle beats the Channel",
+        "es": "Ederle vence al canal"
+      },
+      "text": {
+        "en": "On 6 August 1926 Gertrude Ederle, 20, of New York swam from Cap Gris-Nez to Kingsdown in 14 hours 39 minutes: the first woman across the Channel, and two hours faster than any man.",
+        "es": "El 6 de agosto de 1926, Gertrude Ederle, de 20 años, de Nueva York, nadó de Cap Gris-Nez a Kingsdown en 14 horas y 39 minutos: la primera mujer en cruzar el canal, y dos horas más rápido que cualquier hombre."
+      },
+      "details": {
+        "en": "Gertrude Ederle, the daughter of a German immigrant butcher in Manhattan, trained with the Women's Swimming Association and set world records from the age of 15. At the Paris Olympics of 1924, held in the new 50-metre Tourelles pool, she won a relay gold and two bronzes. In 1925 her first attempt at the Channel ended when her trainer had her pulled from the water. In 1926 she came back with a new trainer, Thomas Burgess, who in 1911 had been the second person to swim the Channel. Wearing a two-piece costume she had made herself and motorcycle goggles sealed with paraffin, and coated in grease, she set off from Cap Gris-Nez at 7.08 am on 6 August. The sea turned rough; at one point Burgess called for her to come out, and she answered: 'What for?' She landed at Kingsdown, in Kent, after 14 hours 39 minutes, beating the men's record by nearly two hours. New York gave her a ticker-tape parade. Measles in childhood had damaged her hearing, and she became almost deaf; she later taught deaf children to swim.",
+        "es": "Gertrude Ederle, hija de un carnicero inmigrante alemán de Manhattan, entrenaba con la Women's Swimming Association y batía récords mundiales desde los 15 años. En los Juegos de París de 1924, disputados en la nueva piscina de 50 metros de Les Tourelles, ganó un oro en relevos y dos bronces. En 1925 su primer intento de cruzar el canal terminó cuando su entrenador hizo que la sacaran del agua. En 1926 volvió con un nuevo entrenador, Thomas Burgess, que en 1911 había sido la segunda persona en cruzar el canal a nado. Con un traje de dos piezas que ella misma había hecho y unas gafas de motociclista selladas con parafina, y cubierta de grasa, partió de Cap Gris-Nez a las 7.08 del 6 de agosto. El mar se embraveció; en un momento Burgess le pidió que saliera, y ella respondió: «¿Para qué?». Llegó a Kingsdown, en Kent, después de 14 horas y 39 minutos, y batió el récord masculino por casi dos horas. Nueva York la recibió con un desfile bajo una lluvia de papel picado. El sarampión de la infancia le había dañado el oído, y quedó casi sorda; más tarde enseñó a nadar a niños sordos."
+      },
+      "camera": {
+        "lon": 1.9,
+        "lat": 50.4,
+        "zoom": 6.6
+      },
+      "moves": [
+        {
+          "side": "channel",
+          "path": [
+            [
+              1.583,
+              50.871
+            ],
+            [
+              1.48,
+              50.95
+            ],
+            [
+              1.55,
+              51.05
+            ],
+            [
+              1.5,
+              51.14
+            ],
+            [
+              1.41,
+              51.188
+            ]
+          ],
+          "by": "sea",
+          "icon": "🏊",
+          "label": {
+            "en": "Gertrude Ederle, 1926",
+            "es": "Gertrude Ederle, 1926"
+          }
+        }
+      ],
+      "places": [
+        {
+          "id": "gertrude-ederle",
+          "name": {
+            "en": "Gertrude Ederle",
+            "es": "Gertrude Ederle"
+          },
+          "at": [
+            1.403,
+            51.188
+          ],
+          "cat": "swimming",
+          "type": "person",
+          "date": "1926-08-06",
+          "life": [
+            "1905-10-23",
+            "2003-11-30"
+          ],
+          "place": {
+            "en": "Kingsdown, Kent, England",
+            "es": "Kingsdown, Kent, Inglaterra"
+          },
+          "text": {
+            "en": "The first woman to swim the English Channel, in 1926, faster than any man before her. She proved, against the doctors and editors of her day, that women could do it.",
+            "es": "La primera mujer en cruzar a nado el canal de la Mancha, en 1926, más rápido que cualquier hombre antes que ella. Demostró, contra los médicos y periodistas de su época, que las mujeres podían hacerlo."
+          },
+          "details": {
+            "en": "On the day of her swim a London newspaper declared that in contests of skill, speed and endurance women 'must remain forever the weaker sex'. Ederle swam the crawl the whole way, not breaststroke as Webb had, and her time of 14 hours 39 minutes stood as the women's record until 1950. About two million people are said to have lined the streets for her parade in New York. She toured in vaudeville shows, but a fall in 1933 injured her back, and she spent her later years teaching. She died in 2003, aged 98.",
+            "es": "El día de su travesía, un periódico de Londres afirmó que en las pruebas de destreza, velocidad y resistencia las mujeres «seguirán siendo siempre el sexo débil». Ederle nadó crol todo el camino, y no de pecho como Webb, y su tiempo de 14 horas y 39 minutos fue el récord femenino hasta 1950. Se dice que unos dos millones de personas llenaron las calles para su desfile en Nueva York. Hizo giras en espectáculos de variedades, pero una caída en 1933 le lesionó la espalda, y pasó sus últimos años enseñando. Murió en 2003, a los 98 años."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "Crossing",
+                "es": "Travesía"
+              },
+              "value": {
+                "en": "Cap Gris-Nez to Kingsdown, 6 August 1926, 14 h 39 min",
+                "es": "De Cap Gris-Nez a Kingsdown, 6 de agosto de 1926, 14 h 39 min"
+              }
+            },
+            {
+              "label": {
+                "en": "She said",
+                "es": "Dijo"
+              },
+              "value": {
+                "en": "'What for?' (when told to come out of the water)",
+                "es": "«¿Para qué?» (cuando le pidieron que saliera del agua)"
+              }
+            }
+          ],
+          "country": "USA",
+          "wiki": {
+            "en": "Gertrude Ederle",
+            "es": "Gertrude Ederle"
+          }
+        },
+        {
+          "id": "thomas-burgess",
+          "name": {
+            "en": "Thomas Burgess",
+            "es": "Thomas Burgess"
+          },
+          "at": [
+            1.583,
+            50.871
+          ],
+          "cat": "swimming",
+          "type": "person",
+          "date": "1911-09-06",
+          "life": [
+            "1872",
+            "1950"
+          ],
+          "place": {
+            "en": "Cap Gris-Nez, France",
+            "es": "Cap Gris-Nez, Francia"
+          },
+          "text": {
+            "en": "The second person to swim the English Channel, in 1911, after more than a dozen attempts. In 1926 he coached Gertrude Ederle across it.",
+            "es": "La segunda persona que cruzó a nado el canal de la Mancha, en 1911, después de más de una docena de intentos. En 1926 entrenó a Gertrude Ederle para cruzarlo."
+          },
+          "details": {
+            "en": "Burgess, an Englishman living in France, swam in the water polo team that represented France at the 1900 Olympics. He landed at Cap Gris-Nez on 6 September 1911 after 22 hours 35 minutes of breaststroke, 36 years after Webb. As a trainer he knew the tides better than anyone, and he guided Ederle in 1926 and other swimmers after her. Channel swimming soon had its own rules: the Channel Swimming Association, founded in 1927, still ratifies crossings.",
+            "es": "Burgess, un inglés que vivía en Francia, jugó en el equipo de waterpolo que representó a Francia en los Juegos de 1900. Llegó a Cap Gris-Nez el 6 de septiembre de 1911 después de 22 horas y 35 minutos de estilo pecho, 36 años después de Webb. Como entrenador conocía las mareas mejor que nadie, y guio a Ederle en 1926 y a otros nadadores después. La natación en el canal pronto tuvo sus propias reglas: la Channel Swimming Association, fundada en 1927, todavía homologa las travesías."
+          },
+          "country": "GBR",
+          "wiki": {
+            "en": "Thomas Burgess (swimmer)",
+            "es": ""
+          }
+        },
+        {
+          "id": "piscine-des-tourelles",
+          "name": {
+            "en": "Piscine des Tourelles",
+            "es": "Piscina de Les Tourelles"
+          },
+          "at": [
+            2.404,
+            48.877
+          ],
+          "cat": "swimming",
+          "type": "site",
+          "date": "1924",
+          "place": {
+            "en": "Avenue Gambetta, Paris, France",
+            "es": "Avenida Gambetta, París, Francia"
+          },
+          "text": {
+            "en": "The pool built for the Paris Olympics of 1924, 50 metres long with lanes marked by ropes, the model of the modern Olympic pool. Weissmuller beat Duke Kahanamoku there.",
+            "es": "La piscina construida para los Juegos Olímpicos de París de 1924, de 50 metros de largo y con carriles marcados con cuerdas, el modelo de la piscina olímpica moderna. Allí Weissmuller le ganó a Duke Kahanamoku."
+          },
+          "details": {
+            "en": "After swimmers had raced in the sea, a river and a pool in a stadium, Paris built a proper pool for the 1924 Games in the 20th arrondissement, with stands for several thousand spectators. Its 50-metre length and roped lanes became the standard for the Olympics. Ederle won her relay gold there. The pool, renamed after the French swimmer Georges Vallerey, was rebuilt with a sliding roof and was used as a training pool for the Paris Olympics of 2024, a century later.",
+            "es": "Después de que los nadadores compitieran en el mar, en un río y en una piscina dentro de un estadio, París construyó para los Juegos de 1924 una piscina como corresponde, en el distrito 20, con tribunas para varios miles de espectadores. Sus 50 metros de largo y sus carriles separados por cuerdas se volvieron el estándar olímpico. Allí ganó Ederle su oro en relevos. La piscina, rebautizada con el nombre del nadador francés Georges Vallerey, se reconstruyó con un techo corredizo y sirvió de piscina de entrenamiento para los Juegos de París de 2024, un siglo después."
+          },
+          "country": "FRA",
+          "wiki": {
+            "en": "Piscine des Tourelles",
+            "es": ""
+          }
+        }
+      ]
+    },
+    {
+      "date": "1956-12-06",
+      "title": {
+        "en": "Butterfly and blood in the water",
+        "es": "Mariposa y sangre en el agua"
+      },
+      "text": {
+        "en": "Melbourne 1956 held the first Olympic butterfly races, a stroke born from breaststroke. Dawn Fraser won the 100 m freestyle, and Hungary beat the Soviet Union in a bloody water polo match.",
+        "es": "Melbourne 1956 tuvo las primeras carreras olímpicas de mariposa, un estilo nacido del estilo pecho. Dawn Fraser ganó los 100 m libre, y Hungría venció a la Unión Soviética en un sangriento partido de waterpolo."
+      },
+      "details": {
+        "en": "The breaststroke rules of the 1930s said only that both arms must move together. In 1933 Henry Myers, in Brooklyn, swung both arms forward over the water; at the University of Iowa in 1935 the coach David Armbruster and his swimmer Jack Sieg added a kick with both legs together, like a dolphin's tail. Breaststroke races became a mix of styles until FINA made the butterfly a stroke of its own in 1952. The first Olympic butterfly races were held at Melbourne, the first Games in the southern hemisphere (22 November–8 December 1956): Bill Yorzyk and Shelley Mann of the United States won them. Japan's Masaru Furukawa won the 200 m breaststroke swimming most of it underwater, and FINA then limited underwater swimming. Australia won eight of the thirteen swimming golds, three for Murray Rose; Dawn Fraser won the 100 m freestyle in a world record. Pat McCormick of the US won both diving events for the second Games running. On 6 December, a month after Soviet tanks had crushed the Hungarian uprising, Hungary met the USSR at water polo. Kicks and punches flew, Ervin Zádor left the pool with blood streaming from his eye, police calmed the crowd, and Hungary won 4–0, then took gold. Several Hungarian players stayed in the West.",
+        "es": "Las reglas del estilo pecho de la década de 1930 decían solo que los dos brazos debían moverse a la vez. En 1933, Henry Myers, en Brooklyn, llevó los dos brazos hacia adelante por encima del agua; en la Universidad de Iowa, en 1935, el entrenador David Armbruster y su nadador Jack Sieg añadieron una patada con las dos piernas juntas, como la cola de un delfín. Las carreras de pecho se volvieron una mezcla de estilos hasta que en 1952 la FINA hizo de la mariposa un estilo propio. Las primeras carreras olímpicas de mariposa se nadaron en Melbourne, los primeros Juegos del hemisferio sur (22 de noviembre al 8 de diciembre de 1956): las ganaron los estadounidenses Bill Yorzyk y Shelley Mann. El japonés Masaru Furukawa ganó los 200 m pecho nadando casi todo bajo el agua, y la FINA limitó después el nado subacuático. Australia ganó ocho de los trece oros de natación, tres de ellos Murray Rose; Dawn Fraser ganó los 100 m libre con récord mundial. La estadounidense Pat McCormick ganó las dos pruebas de clavados por segundos Juegos seguidos. El 6 de diciembre, un mes después de que los tanques soviéticos aplastaran la revolución húngara, Hungría enfrentó a la URSS en waterpolo. Volaron patadas y puñetazos, Ervin Zádor salió de la piscina sangrando junto al ojo, la policía calmó al público, y Hungría ganó 4-0 y luego se llevó el oro. Varios jugadores húngaros se quedaron en Occidente."
+      },
+      "camera": {
+        "lon": 144.983,
+        "lat": -37.822,
+        "zoom": 13.5
+      },
+      "places": [
+        {
+          "id": "first-olympic-butterfly",
+          "name": {
+            "en": "The first Olympic butterfly races",
+            "es": "Las primeras carreras olímpicas de mariposa"
+          },
+          "at": [
+            144.9822,
+            -37.8228
+          ],
+          "cat": "swimming",
+          "type": "event",
+          "date": "1956-11",
+          "place": {
+            "en": "Olympic Swimming Stadium, Melbourne, Australia",
+            "es": "Estadio Olímpico de Natación, Melbourne, Australia"
+          },
+          "text": {
+            "en": "Butterfly, the fourth swimming stroke, grew out of breaststroke in the 1930s and was raced at the Olympics for the first time at Melbourne in 1956.",
+            "es": "La mariposa, el cuarto estilo de natación, nació del estilo pecho en la década de 1930 y se nadó en los Juegos Olímpicos por primera vez en Melbourne, en 1956."
+          },
+          "details": {
+            "en": "The arm action came first: swimmers found that bringing both arms forward over the water was faster than the breaststroke pull. The dolphin kick, worked out in Iowa in 1935, was at first against the rules. Once FINA made butterfly a separate stroke in 1952, with its own races and records, breaststroke went back to its frog kick. At Melbourne, Bill Yorzyk won the men's 200 m butterfly and Shelley Mann the women's 100 m. Butterfly was the last of the four competitive strokes, after freestyle, backstroke and breaststroke, and it joined them in the individual medley.",
+            "es": "Primero vino la brazada: los nadadores descubrieron que llevar los dos brazos hacia adelante por encima del agua era más rápido que la tracción del pecho. La patada de delfín, ideada en Iowa en 1935, estuvo al principio prohibida. Cuando la FINA hizo de la mariposa un estilo aparte en 1952, con sus propias carreras y récords, el pecho volvió a su patada de rana. En Melbourne, Bill Yorzyk ganó los 200 m mariposa masculinos y Shelley Mann los 100 m femeninos. La mariposa fue el último de los cuatro estilos de competencia, después del libre, la espalda y el pecho, y se sumó a ellos en el combinado individual."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "Separate stroke",
+                "es": "Estilo propio"
+              },
+              "value": {
+                "en": "Recognised by FINA in 1952",
+                "es": "Reconocido por la FINA en 1952"
+              }
+            },
+            {
+              "label": {
+                "en": "First Olympic champions",
+                "es": "Primeros campeones olímpicos"
+              },
+              "value": {
+                "en": "Bill Yorzyk (200 m) and Shelley Mann (100 m), USA",
+                "es": "Bill Yorzyk (200 m) y Shelley Mann (100 m), Estados Unidos"
+              }
+            }
+          ],
+          "country": "AUS",
+          "wiki": {
+            "en": "Butterfly stroke",
+            "es": "Estilo mariposa"
+          }
+        },
+        {
+          "id": "dawn-fraser",
+          "name": {
+            "en": "Dawn Fraser",
+            "es": "Dawn Fraser"
+          },
+          "at": [
+            144.9826,
+            -37.8222
+          ],
+          "cat": "swimming",
+          "type": "person",
+          "date": "1956-12-01",
+          "life": [
+            "1937-09-04",
+            null
+          ],
+          "place": {
+            "en": "Olympic Swimming Stadium, Melbourne, Australia",
+            "es": "Estadio Olímpico de Natación, Melbourne, Australia"
+          },
+          "text": {
+            "en": "The Australian swimmer who won the 100 m freestyle at three Olympics in a row (1956, 1960, 1964) and in 1962 became the first woman to swim it in under a minute.",
+            "es": "La nadadora australiana que ganó los 100 m libre en tres Juegos Olímpicos seguidos (1956, 1960 y 1964) y en 1962 fue la primera mujer en nadarlos en menos de un minuto."
+          },
+          "details": {
+            "en": "The youngest of eight children of a working-class family in Balmain, Sydney, Fraser learned to swim in the harbour baths. She won eight Olympic medals, four of them gold, and broke dozens of world records. Her independence often clashed with officials. After Tokyo 1964, where she marched in the opening ceremony against orders and was accused of taking a flag from the Emperor's palace, the Australian Swimming Union banned her for ten years, which ended her career; the ban was lifted after four. She later served in the New South Wales parliament.",
+            "es": "La menor de ocho hijos de una familia obrera de Balmain, en Sídney, Fraser aprendió a nadar en los baños de la bahía. Ganó ocho medallas olímpicas, cuatro de ellas de oro, y batió decenas de récords mundiales. Su independencia chocó a menudo con los dirigentes. Después de Tokio 1964, donde desfiló en la ceremonia de apertura contra las órdenes y fue acusada de llevarse una bandera del palacio del emperador, la Unión Australiana de Natación la suspendió diez años, lo que puso fin a su carrera; la sanción se levantó a los cuatro. Más tarde fue diputada en el parlamento de Nueva Gales del Sur."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "First under a minute",
+                "es": "La primera en bajar del minuto"
+              },
+              "value": {
+                "en": "100 m freestyle in 59.9 s, Melbourne, 27 October 1962",
+                "es": "100 m libre en 59,9 s, Melbourne, 27 de octubre de 1962"
+              }
+            },
+            {
+              "label": {
+                "en": "Olympic medals",
+                "es": "Medallas olímpicas"
+              },
+              "value": {
+                "en": "4 gold, 4 silver",
+                "es": "4 de oro y 4 de plata"
+              }
+            }
+          ],
+          "country": "AUS",
+          "wiki": {
+            "en": "Dawn Fraser",
+            "es": "Dawn Fraser"
+          }
+        },
+        {
+          "id": "blood-in-the-water-match",
+          "name": {
+            "en": "The 'Blood in the Water' match",
+            "es": "El partido de «sangre en el agua»"
+          },
+          "at": [
+            144.983,
+            -37.8226
+          ],
+          "cat": "swimming",
+          "type": "event",
+          "date": "1956-12-06",
+          "place": {
+            "en": "Olympic Swimming Stadium, Melbourne, Australia",
+            "es": "Estadio Olímpico de Natación, Melbourne, Australia"
+          },
+          "text": {
+            "en": "A violent Olympic water polo match between Hungary and the Soviet Union on 6 December 1956, a month after the Soviet army crushed the Hungarian uprising. Hungary won 4–0.",
+            "es": "Un violento partido olímpico de waterpolo entre Hungría y la Unión Soviética, el 6 de diciembre de 1956, un mes después de que el ejército soviético aplastara la revolución húngara. Hungría ganó 4-0."
+          },
+          "details": {
+            "en": "The Hungarian players had been in a training camp when the revolution began in October, and they learned of its defeat on the way to Australia. The match, in front of a crowd full of Hungarian emigrants, turned into a fight in the water. Near the end Valentin Prokopov hit Ervin Zádor, who climbed out bleeding from a cut under his eye, and the referee stopped the game. Hungary, the greatest water polo nation of the century, beat Yugoslavia in its last match to win gold. About half the team, Zádor among them, did not go home.",
+            "es": "Los jugadores húngaros estaban en un campo de entrenamiento cuando estalló la revolución en octubre, y supieron de su derrota en el viaje a Australia. El partido, ante un público lleno de emigrantes húngaros, se convirtió en una pelea en el agua. Cerca del final, Valentín Prokópov golpeó a Ervin Zádor, que salió sangrando de un corte bajo el ojo, y el árbitro detuvo el juego. Hungría, la mayor potencia del waterpolo del siglo, venció a Yugoslavia en su último partido y ganó el oro. Cerca de la mitad del equipo, Zádor entre ellos, no volvió a casa."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "Score",
+                "es": "Resultado"
+              },
+              "value": {
+                "en": "Hungary 4–0 Soviet Union",
+                "es": "Hungría 4-0 Unión Soviética"
+              }
+            }
+          ],
+          "country": "AUS",
+          "wiki": {
+            "en": "Blood in the Water match",
+            "es": "Incidente del baño sangriento de Melbourne"
+          }
+        },
+        {
+          "id": "pat-mccormick",
+          "name": {
+            "en": "Pat McCormick",
+            "es": "Pat McCormick"
+          },
+          "at": [
+            144.9818,
+            -37.8224
+          ],
+          "cat": "swimming",
+          "type": "person",
+          "date": "1956-12",
+          "life": [
+            "1930-05-12",
+            "2023-03-07"
+          ],
+          "place": {
+            "en": "Olympic Swimming Stadium, Melbourne, Australia",
+            "es": "Estadio Olímpico de Natación, Melbourne, Australia"
+          },
+          "text": {
+            "en": "The American diver who won both the springboard and the platform at two Olympics in a row, 1952 and 1956, the second time a few months after having a baby.",
+            "es": "La clavadista estadounidense que ganó el trampolín y la plataforma en dos Juegos seguidos, 1952 y 1956, la segunda vez pocos meses después de tener un bebé."
+          },
+          "details": {
+            "en": "Patricia McCormick grew up in Seal Beach, California, and learned her dives at Muscle Beach in Santa Monica, training among male acrobats. Diving had come a long way from the 'plain' dives of 1912: she performed twisting somersaults that few women attempted. Her 'double-double' at Helsinki and Melbourne was matched only by Greg Louganis in 1984 and 1988. Her daughter Kelly McCormick won Olympic diving medals in 1984 and 1988.",
+            "es": "Patricia McCormick creció en Seal Beach, California, y aprendió sus clavados en Muscle Beach, en Santa Mónica, entrenando entre acróbatas hombres. Los clavados habían avanzado mucho desde los saltos «simples» de 1912: ella hacía saltos mortales con giros que pocas mujeres intentaban. Su doble victoria doble en Helsinki y Melbourne solo la igualó Greg Louganis en 1984 y 1988. Su hija Kelly McCormick ganó medallas olímpicas de clavados en 1984 y 1988."
+          },
+          "country": "USA",
+          "wiki": {
+            "en": "Pat McCormick (diver)",
+            "es": "Patricia McCormick"
+          }
+        }
+      ]
+    },
+    {
+      "date": "1972-09-04",
+      "title": {
+        "en": "Seven golds and a massacre",
+        "es": "Siete oros y una masacre"
+      },
+      "text": {
+        "en": "At Munich in 1972 Mark Spitz won seven gold medals, each in a world record. On 5 September Palestinian gunmen of Black September attacked Israel's team, and eleven Israelis were killed.",
+        "es": "En Múnich, en 1972, Mark Spitz ganó siete medallas de oro, todas con récord mundial. El 5 de septiembre, un comando palestino de Septiembre Negro atacó al equipo de Israel, y once israelíes fueron asesinados."
+      },
+      "details": {
+        "en": "West Germany meant the Munich Games, 36 years after Hitler's Berlin Olympics, to show a new, open and democratic country: 'the cheerful Games', set in a park of green hills under Frei Otto's transparent tent roofs. In the new Olympic swimming hall, Mark Spitz, 22, from California, won the 100 m and 200 m freestyle, the 100 m and 200 m butterfly and three relays between 28 August and 4 September, each time in a world record, a haul no one matched for 36 years. Shane Gould of Australia, aged 15, won three golds, a silver and a bronze. The American Rick DeMont, 16, won the 400 m freestyle but lost his medal when a test found ephedrine from the asthma medicine he had declared. Before dawn on 5 September eight members of the Palestinian group Black September climbed into the Olympic village, killed two Israeli team members and took nine hostage. All nine were killed in a failed rescue at Fürstenfeldbruck airbase that night, with a West German police officer. Spitz, who is Jewish, was flown out for his safety. The Games stopped for a memorial service, and then went on.",
+        "es": "Alemania Occidental quería que los Juegos de Múnich, 36 años después de los Juegos de Hitler en Berlín, mostraran un país nuevo, abierto y democrático: «los Juegos alegres», en un parque de colinas verdes bajo los techos transparentes en forma de carpa de Frei Otto. En la nueva piscina olímpica, Mark Spitz, de 22 años, de California, ganó los 100 m y 200 m libre, los 100 m y 200 m mariposa y tres relevos entre el 28 de agosto y el 4 de septiembre, siempre con récord mundial, una cosecha que nadie igualó durante 36 años. La australiana Shane Gould, de 15 años, ganó tres oros, una plata y un bronce. El estadounidense Rick DeMont, de 16 años, ganó los 400 m libre pero perdió su medalla cuando un control encontró efedrina del remedio para el asma que había declarado. Antes del amanecer del 5 de septiembre, ocho miembros del grupo palestino Septiembre Negro entraron en la villa olímpica, mataron a dos integrantes del equipo israelí y tomaron nueve rehenes. Los nueve murieron esa noche en un rescate fallido en la base aérea de Fürstenfeldbruck, junto con un policía alemán occidental. Spitz, que es judío, fue sacado del país por su seguridad. Los Juegos se detuvieron para un acto en memoria de las víctimas, y luego siguieron."
+      },
+      "camera": {
+        "lon": 11.549,
+        "lat": 48.175,
+        "zoom": 13.5
+      },
+      "places": [
+        {
+          "id": "munich-1972-olympics",
+          "name": {
+            "en": "The Munich Olympics, 1972",
+            "es": "Los Juegos Olímpicos de Múnich, 1972"
+          },
+          "at": [
+            11.5468,
+            48.1731
+          ],
+          "cat": "swimming",
+          "type": "event",
+          "date": "1972-08-26",
+          "end": "1972-09-11",
+          "place": {
+            "en": "Olympic Park, Munich, Germany",
+            "es": "Parque Olímpico, Múnich, Alemania"
+          },
+          "text": {
+            "en": "The Games of 1972, meant to show a new, open West Germany, remembered for Mark Spitz's seven golds, Olga Korbut's gymnastics and the murder of eleven Israeli team members.",
+            "es": "Los Juegos de 1972, pensados para mostrar una nueva Alemania Occidental abierta, recordados por los siete oros de Mark Spitz, la gimnasia de Olga Kórbut y el asesinato de once integrantes del equipo israelí."
+          },
+          "details": {
+            "en": "Some 7,100 athletes from 121 nations came to Munich from 26 August to 11 September 1972. The Olympic Park, built on a rubble heap of the Second World War, became a model of modern design. Olga Korbut, a 17-year-old Soviet gymnast, won the world's hearts, handball returned to the Games as an indoor sport, and the Soviet Union beat the United States 51–50 in a disputed basketball final. The attack of 5 September changed the Games for ever: security became a central part of every Olympics. After the killings the IOC president Avery Brundage declared that 'the Games must go on'. In 2022 Germany admitted its failures and agreed compensation with the victims' families.",
+            "es": "Unos 7100 atletas de 121 países llegaron a Múnich del 26 de agosto al 11 de septiembre de 1972. El Parque Olímpico, levantado sobre una montaña de escombros de la Segunda Guerra Mundial, se convirtió en un modelo de diseño moderno. Olga Kórbut, una gimnasta soviética de 17 años, conquistó al mundo, el handball volvió a los Juegos como deporte de sala, y la Unión Soviética venció 51-50 a Estados Unidos en una final de básquetbol discutida. El ataque del 5 de septiembre cambió los Juegos para siempre: la seguridad pasó a ser parte central de todos los Juegos Olímpicos. Tras los asesinatos, el presidente del COI, Avery Brundage, declaró que «los Juegos deben continuar». En 2022, Alemania reconoció sus fallas y acordó una indemnización con las familias de las víctimas."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "Nations and athletes",
+                "es": "Países y atletas"
+              },
+              "value": {
+                "en": "121 nations, about 7,100 athletes",
+                "es": "121 países, unos 7100 atletas"
+              }
+            },
+            {
+              "label": {
+                "en": "Stars",
+                "es": "Figuras"
+              },
+              "value": {
+                "en": "Mark Spitz (7 golds), Olga Korbut, Lasse Virén",
+                "es": "Mark Spitz (7 oros), Olga Kórbut, Lasse Virén"
+              }
+            }
+          ],
+          "country": "DEU",
+          "wiki": {
+            "en": "1972 Summer Olympics",
+            "es": "Juegos Olímpicos de Múnich 1972"
+          }
+        },
+        {
+          "id": "mark-spitz",
+          "name": {
+            "en": "Mark Spitz",
+            "es": "Mark Spitz"
+          },
+          "at": [
+            11.5503,
+            48.1757
+          ],
+          "cat": "swimming",
+          "type": "person",
+          "date": "1972-09-04",
+          "life": [
+            "1950-02-10",
+            null
+          ],
+          "place": {
+            "en": "Olympia Swimming Hall, Munich, Germany",
+            "es": "Piscina Olímpica, Múnich, Alemania"
+          },
+          "text": {
+            "en": "The American swimmer who won seven gold medals at Munich in 1972, all in world records, a record for one Games that stood until 2008.",
+            "es": "El nadador estadounidense que ganó siete medallas de oro en Múnich en 1972, todas con récord mundial, una marca para unos mismos Juegos que se mantuvo hasta 2008."
+          },
+          "details": {
+            "en": "Spitz grew up in California and in Hawaii, where he swam at Waikiki as a small boy. At Mexico City in 1968 he had predicted six golds and won only two in relays, and he trained for four more years at Indiana University under the coach James 'Doc' Counsilman. At Munich his moustache became famous, and a poster of him in swimming trunks and seven medals sold in huge numbers. He retired at 22. He won nine Olympic golds in all.",
+            "es": "Spitz creció en California y en Hawái, donde nadaba de niño en Waikiki. En México 1968 había anunciado seis oros y solo ganó dos, en relevos, y entrenó cuatro años más en la Universidad de Indiana con el entrenador James «Doc» Counsilman. En Múnich su bigote se hizo famoso, y un póster suyo en traje de baño con las siete medallas se vendió por montones. Se retiró a los 22 años. En total ganó nueve oros olímpicos."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "Munich golds",
+                "es": "Oros en Múnich"
+              },
+              "value": {
+                "en": "100 m and 200 m freestyle, 100 m and 200 m butterfly, three relays",
+                "es": "100 m y 200 m libre, 100 m y 200 m mariposa y tres relevos"
+              }
+            }
+          ],
+          "country": "USA",
+          "wiki": {
+            "en": "Mark Spitz",
+            "es": "Mark Spitz"
+          }
+        },
+        {
+          "id": "olympia-schwimmhalle",
+          "name": {
+            "en": "Olympia Swimming Hall",
+            "es": "Piscina Olímpica de Múnich"
+          },
+          "at": [
+            11.5497,
+            48.176
+          ],
+          "cat": "swimming",
+          "type": "site",
+          "date": "1972",
+          "place": {
+            "en": "Olympic Park, Munich, Germany",
+            "es": "Parque Olímpico, Múnich, Alemania"
+          },
+          "text": {
+            "en": "The swimming hall of the 1972 Olympics, under one of Frei Otto's cable-net tent roofs, where Mark Spitz won his seven golds. It is still a public pool.",
+            "es": "La piscina de los Juegos Olímpicos de 1972, bajo uno de los techos de red de cables en forma de carpa de Frei Otto, donde Mark Spitz ganó sus siete oros. Todavía es una piscina pública."
+          },
+          "details": {
+            "en": "The hall was designed by the architects Behnisch & Partner with the engineer Frei Otto, whose roofs of acrylic panels hung from steel cables spread over the stadium, the arena and the pool like a single landscape. During the Games thousands of spectators filled its temporary stands. Afterwards most temporary seats were removed and it became one of Munich's public swimming pools, with diving boards and a sauna, open to everyone.",
+            "es": "La piscina la diseñaron los arquitectos Behnisch & Partner con el ingeniero Frei Otto, cuyos techos de paneles de acrílico colgados de cables de acero se extienden sobre el estadio, el pabellón y la piscina como un solo paisaje. Durante los Juegos, miles de espectadores llenaron sus gradas provisionales. Después se quitaron casi todas las gradas provisionales y se convirtió en una de las piscinas públicas de Múnich, con trampolines y sauna, abierta a todos."
+          },
+          "country": "DEU",
+          "wiki": {
+            "en": "Olympia Schwimmhalle",
+            "es": ""
+          }
+        },
+        {
+          "id": "shane-gould",
+          "name": {
+            "en": "Shane Gould",
+            "es": "Shane Gould"
+          },
+          "at": [
+            11.5508,
+            48.1762
+          ],
+          "cat": "swimming",
+          "type": "person",
+          "date": "1972-09",
+          "life": [
+            "1956-11-23",
+            null
+          ],
+          "place": {
+            "en": "Olympia Swimming Hall, Munich, Germany",
+            "es": "Piscina Olímpica, Múnich, Alemania"
+          },
+          "text": {
+            "en": "An Australian swimmer who at 15 won three golds, a silver and a bronze at Munich in 1972, and at one time held every women's freestyle world record from 100 m to 1500 m.",
+            "es": "Una nadadora australiana que a los 15 años ganó tres oros, una plata y un bronce en Múnich en 1972, y llegó a tener todos los récords mundiales femeninos de estilo libre, de 100 m a 1500 m."
+          },
+          "details": {
+            "en": "Gould won the 200 m and 400 m freestyle and the 200 m individual medley at Munich, all in world records, with silver in the 800 m and bronze in the 100 m. The pressure of fame and the media was huge for a teenager, and she retired at 16, the next year. Decades later she came back to swimming, studied its history and culture, and wrote about how young athletes should be protected.",
+            "es": "Gould ganó los 200 m y 400 m libre y los 200 m combinado individual en Múnich, todos con récord mundial, además de plata en los 800 m y bronce en los 100 m. La presión de la fama y de la prensa fue enorme para una adolescente, y se retiró a los 16 años, al año siguiente. Décadas después volvió a la natación, estudió su historia y su cultura y escribió sobre cómo proteger a los deportistas jóvenes."
+          },
+          "country": "AUS",
+          "wiki": {
+            "en": "Shane Gould",
+            "es": "Shane Gould"
+          }
+        },
+        {
+          "id": "munich-massacre",
+          "name": {
+            "en": "The Munich massacre",
+            "es": "La masacre de Múnich"
+          },
+          "at": [
+            11.5489,
+            48.1795
+          ],
+          "cat": "swimming",
+          "type": "event",
+          "date": "1972-09-05",
+          "place": {
+            "en": "Connollystraße 31, Olympic Village, Munich, Germany",
+            "es": "Connollystraße 31, Villa Olímpica, Múnich, Alemania"
+          },
+          "text": {
+            "en": "The attack by the Palestinian group Black September on Israel's Olympic team on 5–6 September 1972, in which eleven Israelis and a West German police officer were killed.",
+            "es": "El ataque del grupo palestino Septiembre Negro contra el equipo olímpico de Israel el 5 y 6 de septiembre de 1972, en el que murieron once israelíes y un policía alemán occidental."
+          },
+          "details": {
+            "en": "The attackers entered the Israeli team's apartments at Connollystraße 31 and killed the wrestling coach Moshe Weinberg and the weightlifter Yossef Romano. They demanded the release of more than 200 prisoners. The West German police, untrained for such a crisis, botched a rescue at Fürstenfeldbruck airbase, and all nine hostages died, with five attackers. The victims were coaches, referees and athletes in wrestling, weightlifting, fencing, shooting and athletics. A memorial stands in the Olympic Park; the IOC held its first official ceremony for them in 2016, and at Tokyo in 2021 the opening ceremony fell silent in their memory.",
+            "es": "Los atacantes entraron en los departamentos del equipo israelí en Connollystraße 31 y mataron al entrenador de lucha Moshe Weinberg y al pesista Yossef Romano. Exigieron la liberación de más de 200 presos. La policía alemana occidental, sin preparación para una crisis así, fracasó en un rescate en la base aérea de Fürstenfeldbruck, y murieron los nueve rehenes, además de cinco atacantes. Las víctimas eran entrenadores, jueces y atletas de lucha, halterofilia, esgrima, tiro y atletismo. Un monumento los recuerda en el Parque Olímpico; el COI les dedicó su primer homenaje oficial en 2016, y en Tokio, en 2021, la ceremonia de apertura guardó silencio en su memoria."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "Killed",
+                "es": "Muertos"
+              },
+              "value": {
+                "en": "11 Israeli team members and 1 West German police officer (and 5 attackers)",
+                "es": "11 integrantes del equipo israelí y 1 policía alemán occidental (y 5 atacantes)"
+              }
+            }
+          ],
+          "country": "DEU",
+          "wiki": {
+            "en": "Munich massacre",
+            "es": "Masacre de Múnich"
+          }
+        }
+      ]
+    },
+    {
+      "date": "1976-07-25",
+      "title": {
+        "en": "East Germany's secret plan",
+        "es": "El plan secreto de Alemania Oriental"
+      },
+      "text": {
+        "en": "At Montreal in 1976 East German women won 11 of the 13 swimming events. After 1990 the files showed a secret state plan that gave steroids to young athletes, often without their knowledge.",
+        "es": "En Montreal, en 1976, las mujeres de Alemania Oriental ganaron 11 de las 13 pruebas de natación. Después de 1990, los archivos revelaron un plan secreto del Estado que daba esteroides a deportistas jóvenes, muchas veces sin que lo supieran."
+      },
+      "details": {
+        "en": "East Germany, a country of 17 million people, wanted sporting success to prove the worth of its socialist state. From 1974 a secret programme known as State Plan 14.25 organised doping across its sports: coaches and doctors gave anabolic steroids, above all Oral-Turinabol, to perhaps 10,000 athletes, many of them teenage girls, telling them the blue pills were vitamins. At Montreal in July 1976 East German women, until then hardly seen at the top, won 11 of the 13 swimming events. Kornelia Ender, 17, won four golds, two of them within half an hour. The American Shirley Babashoff, who won four silvers behind them, said openly what many thought, noting the East Germans' deep voices and broad shoulders, and was mocked as a bad loser. Only after the Berlin Wall fell did the scientists Brigitte Berendonk and Werner Franke find the files that proved the plan. In trials in Berlin from 1998 to 2000, coaches and doctors were convicted of causing bodily harm, among them the sports chief Manfred Ewald. Many former athletes suffered liver damage, heart disease, infertility and depression. The IOC has never changed the results.",
+        "es": "Alemania Oriental, un país de 17 millones de habitantes, quería éxitos deportivos que probaran el valor de su Estado socialista. Desde 1974, un programa secreto conocido como Plan Estatal 14.25 organizó el dopaje en todos sus deportes: entrenadores y médicos dieron esteroides anabólicos, sobre todo Oral-Turinabol, a quizá 10 000 deportistas, muchas de ellas adolescentes, a quienes decían que las pastillas azules eran vitaminas. En Montreal, en julio de 1976, las alemanas orientales, hasta entonces casi ausentes de la élite, ganaron 11 de las 13 pruebas de natación. Kornelia Ender, de 17 años, ganó cuatro oros, dos de ellos en menos de media hora. La estadounidense Shirley Babashoff, que ganó cuatro platas detrás de ellas, dijo abiertamente lo que muchos pensaban, señalando las voces graves y los hombros anchos de las alemanas orientales, y la ridiculizaron como mala perdedora. Recién tras la caída del Muro de Berlín, los científicos Brigitte Berendonk y Werner Franke encontraron los archivos que probaban el plan. En juicios celebrados en Berlín de 1998 a 2000, entrenadores y médicos fueron condenados por causar lesiones, entre ellos el jefe del deporte Manfred Ewald. Muchas exdeportistas sufrieron daños en el hígado, enfermedades cardíacas, infertilidad y depresión. El COI nunca cambió los resultados."
+      },
+      "camera": {
+        "lon": -30,
+        "lat": 50,
+        "zoom": 2.2
+      },
+      "places": [
+        {
+          "id": "kornelia-ender",
+          "name": {
+            "en": "Kornelia Ender",
+            "es": "Kornelia Ender"
+          },
+          "at": [
+            -73.552,
+            45.559
+          ],
+          "cat": "swimming",
+          "type": "person",
+          "date": "1976-07",
+          "life": [
+            "1958-10-25",
+            null
+          ],
+          "place": {
+            "en": "Olympic Pool, Montreal, Canada",
+            "es": "Piscina Olímpica, Montreal, Canadá"
+          },
+          "text": {
+            "en": "The East German swimmer who won four golds at Montreal in 1976, all in world records. She later said she had been given injections without being told what they were.",
+            "es": "La nadadora de Alemania Oriental que ganó cuatro oros en Montreal en 1976, todos con récord mundial. Más tarde dijo que le habían puesto inyecciones sin decirle qué eran."
+          },
+          "details": {
+            "en": "Ender was picked for a sports school as a child and swam at the Munich Olympics at 13, winning three silvers. At Montreal she won the 100 m and 200 m freestyle, the 100 m butterfly and the medley relay, with a silver in the freestyle relay. She set more than twenty world records. After retiring she trained as a physiotherapist. Like many East German athletes, she said that she had trusted her doctors and coaches and had not known she was being doped, and she has been both champion and victim in the eyes of many.",
+            "es": "Ender fue elegida de niña para una escuela deportiva y nadó en los Juegos de Múnich a los 13 años, donde ganó tres platas. En Montreal ganó los 100 m y 200 m libre, los 100 m mariposa y el relevo combinado, con una plata en el relevo libre. Batió más de veinte récords mundiales. Después de retirarse se formó como fisioterapeuta. Como muchos deportistas de Alemania Oriental, dijo que confiaba en sus médicos y entrenadores y que no sabía que la estaban dopando, y para muchos es a la vez campeona y víctima."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "Montreal 1976",
+                "es": "Montreal 1976"
+              },
+              "value": {
+                "en": "4 gold, 1 silver",
+                "es": "4 de oro y 1 de plata"
+              }
+            }
+          ],
+          "country": "DEU",
+          "wiki": {
+            "en": "Kornelia Ender",
+            "es": "Kornelia Ender"
+          }
+        },
+        {
+          "id": "shirley-babashoff",
+          "name": {
+            "en": "Shirley Babashoff",
+            "es": "Shirley Babashoff"
+          },
+          "at": [
+            -73.5513,
+            45.5584
+          ],
+          "cat": "swimming",
+          "type": "person",
+          "date": "1976-07",
+          "life": [
+            "1957-01-31",
+            null
+          ],
+          "place": {
+            "en": "Olympic Pool, Montreal, Canada",
+            "es": "Piscina Olímpica, Montreal, Canadá"
+          },
+          "text": {
+            "en": "The American swimmer who won four silvers behind East German women at Montreal in 1976, said they were doping, and was called a bad loser. The files later proved her right.",
+            "es": "La nadadora estadounidense que ganó cuatro platas detrás de las alemanas orientales en Montreal en 1976, dijo que se dopaban y fue tachada de mala perdedora. Los archivos le dieron la razón después."
+          },
+          "details": {
+            "en": "Babashoff, from California, was the best all-round freestyler of her time and won eight Olympic medals in 1972 and 1976. At Montreal her only gold came in the 4 × 100 m freestyle relay, where the American women beat the East Germans in a world record. The press called her 'Surly Shirley'. She retired soon after and worked for decades as a postal carrier. In the 2010s, as the truth about East German doping became widely known, she was invited to tell her story, and many called for the medals of 1976 to be shared again.",
+            "es": "Babashoff, de California, era la mejor nadadora de estilo libre de su tiempo en todas las distancias y ganó ocho medallas olímpicas en 1972 y 1976. En Montreal su único oro llegó en el relevo 4 × 100 m libre, en el que las estadounidenses vencieron a las alemanas orientales con récord mundial. La prensa la llamó «Shirley la Huraña». Se retiró poco después y trabajó durante décadas como cartera. En la década de 2010, cuando la verdad sobre el dopaje alemán oriental ya era bien conocida, la invitaron a contar su historia, y muchos pidieron que se repartieran de nuevo las medallas de 1976."
+          },
+          "country": "USA",
+          "wiki": {
+            "en": "Shirley Babashoff",
+            "es": "Shirley Babashoff"
+          }
+        },
+        {
+          "id": "east-german-doping",
+          "name": {
+            "en": "State Plan 14.25 (East German doping)",
+            "es": "Plan Estatal 14.25 (el dopaje de Alemania Oriental)"
+          },
+          "at": [
+            12.35,
+            51.3455
+          ],
+          "cat": "athletics",
+          "type": "event",
+          "date": "1974",
+          "place": {
+            "en": "Leipzig and East Germany's sports clubs, Germany",
+            "es": "Leipzig y los clubes deportivos de Alemania Oriental, Alemania"
+          },
+          "text": {
+            "en": "The secret state programme through which East Germany gave anabolic steroids to thousands of athletes, many of them minors, from 1974 until 1989.",
+            "es": "El programa secreto del Estado con el que Alemania Oriental dio esteroides anabólicos a miles de deportistas, muchos de ellos menores de edad, desde 1974 hasta 1989."
+          },
+          "details": {
+            "en": "The plan was run by the sports leadership with doctors of the sports medical service and researchers in Leipzig, and the Stasi, the secret police, watched over it. Doses and results were noted in detail. Girls and young women, on whom male hormones had the greatest effect, paid the highest price: deepened voices, body hair, damaged livers, miscarriages and children born with disabilities. After reunification, Germany set up funds in 2002 and 2016 to pay compensation to recognised victims. The East German medals stand in the record books.",
+            "es": "El plan lo dirigían los jefes del deporte con médicos del servicio médico deportivo e investigadores de Leipzig, y la Stasi, la policía secreta, lo vigilaba. Las dosis y los resultados se anotaban con detalle. Las niñas y las jóvenes, en quienes las hormonas masculinas tenían más efecto, pagaron el precio más alto: voces más graves, vello corporal, hígados dañados, abortos espontáneos e hijos nacidos con discapacidades. Tras la reunificación, Alemania creó fondos en 2002 y 2016 para indemnizar a las víctimas reconocidas. Las medallas de Alemania Oriental siguen en los libros de récords."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "Athletes doped",
+                "es": "Deportistas dopados"
+              },
+              "value": {
+                "en": "Perhaps 10,000 (estimate)",
+                "es": "Quizá 10 000 (estimación)"
+              }
+            },
+            {
+              "label": {
+                "en": "Main drug",
+                "es": "Sustancia principal"
+              },
+              "value": {
+                "en": "Oral-Turinabol, an anabolic steroid",
+                "es": "Oral-Turinabol, un esteroide anabólico"
+              }
+            }
+          ],
+          "country": "DEU",
+          "wiki": {
+            "en": "Doping in East Germany",
+            "es": "Dopaje en Alemania del Este"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2008-08-17",
+      "title": {
+        "en": "Eight golds in the Water Cube",
+        "es": "Ocho oros en el Cubo de Agua"
+      },
+      "text": {
+        "en": "At Beijing in 2008 Michael Phelps won eight gold medals, one more than Spitz, seven of them in world records. The 10 km open-water marathon swim joined the Olympics.",
+        "es": "En Pekín, en 2008, Michael Phelps ganó ocho medallas de oro, una más que Spitz, siete de ellas con récord mundial. La maratón de aguas abiertas de 10 km se sumó a los Juegos Olímpicos."
+      },
+      "details": {
+        "en": "The National Aquatics Center, the 'Water Cube', wrapped in pillows of plastic film that glowed like bubbles, stood beside the 'Bird's Nest' stadium. In it, between 10 and 17 August 2008, Michael Phelps of Baltimore, 23, won the 200 m freestyle, the 100 m and 200 m butterfly, both individual medleys and three relays. Two wins were razor-thin: the 4 × 100 m freestyle relay, saved when Jason Lezak overtook France's Alain Bernard on the last length, and the 100 m butterfly, won by one hundredth of a second over Milorad Čavić of Serbia. Most swimmers wore new body suits such as Speedo's LZR Racer, and most of the 25 world records of the Games fell in them; after 43 world records at the 2009 world championships in Rome, FINA banned such suits from 2010. In the rowing park at Shunyi the first Olympic 10 km marathon swims were won by Larisa Ilchenko of Russia and Maarten van der Weijden of the Netherlands, who had survived leukaemia. South Africa's Natalie du Toit, who had lost a leg in an accident, finished 16th, and weeks later won five golds at the Paralympics in the same pool. China won seven of the eight diving events.",
+        "es": "El Centro Acuático Nacional, el «Cubo de Agua», envuelto en almohadas de película plástica que brillaban como burbujas, se levantaba junto al estadio «Nido de Pájaro». Allí, entre el 10 y el 17 de agosto de 2008, Michael Phelps, de Baltimore, de 23 años, ganó los 200 m libre, los 100 m y 200 m mariposa, los dos combinados individuales y tres relevos. Dos victorias fueron por un pelo: el relevo 4 × 100 m libre, salvado cuando Jason Lezak superó al francés Alain Bernard en el último largo, y los 100 m mariposa, ganados por una centésima de segundo sobre el serbio Milorad Čavić. La mayoría de los nadadores usaban nuevos trajes de cuerpo entero como el LZR Racer de Speedo, y con ellos se batieron casi todos los 25 récords mundiales de los Juegos; después de 43 récords mundiales en el campeonato del mundo de 2009 en Roma, la FINA prohibió esos trajes desde 2010. En el parque de remo de Shunyi, las primeras maratones olímpicas de 10 km las ganaron la rusa Larisa Ilchenko y el neerlandés Maarten van der Weijden, que había sobrevivido a una leucemia. La sudafricana Natalie du Toit, que había perdido una pierna en un accidente, llegó en el puesto 16, y semanas después ganó cinco oros en los Juegos Paralímpicos en la misma piscina. China ganó siete de las ocho pruebas de clavados."
+      },
+      "camera": {
+        "lon": 116.5,
+        "lat": 40.07,
+        "zoom": 9.5
+      },
+      "places": [
+        {
+          "id": "michael-phelps",
+          "name": {
+            "en": "Michael Phelps",
+            "es": "Michael Phelps"
+          },
+          "at": [
+            116.3906,
+            39.993
+          ],
+          "cat": "swimming",
+          "type": "person",
+          "date": "2008-08-17",
+          "life": [
+            "1985-06-30",
+            null
+          ],
+          "place": {
+            "en": "National Aquatics Center (Water Cube), Beijing, China",
+            "es": "Centro Acuático Nacional (Cubo de Agua), Pekín, China"
+          },
+          "text": {
+            "en": "The American swimmer who won eight golds at Beijing in 2008 and 28 Olympic medals in all, 23 of them gold, the most of any Olympian.",
+            "es": "El nadador estadounidense que ganó ocho oros en Pekín en 2008 y 28 medallas olímpicas en total, 23 de ellas de oro, más que ningún otro deportista olímpico."
+          },
+          "details": {
+            "en": "Phelps began swimming in Baltimore as a boy diagnosed with attention deficit disorder, and his coach Bob Bowman trained him from the age of 11. He swam at five Olympics, from Sydney 2000 at 15 to Rio 2016, winning six golds in Athens, eight in Beijing, four in London and five in Rio. His long arms, big feet and huge training load made him almost unbeatable in butterfly and medley. After he retired he spoke openly about depression and campaigned for athletes' mental health.",
+            "es": "Phelps empezó a nadar en Baltimore de niño, diagnosticado con trastorno por déficit de atención, y su entrenador Bob Bowman lo entrenó desde los 11 años. Nadó en cinco Juegos Olímpicos, de Sídney 2000, a los 15 años, a Río 2016, y ganó seis oros en Atenas, ocho en Pekín, cuatro en Londres y cinco en Río. Sus brazos largos, sus pies grandes y su enorme carga de entrenamiento lo hicieron casi imbatible en mariposa y combinado. Tras retirarse habló abiertamente de la depresión e hizo campaña por la salud mental de los deportistas."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "Olympic medals",
+                "es": "Medallas olímpicas"
+              },
+              "value": {
+                "en": "28 (23 gold, 3 silver, 2 bronze), 2004–2016",
+                "es": "28 (23 de oro, 3 de plata y 2 de bronce), 2004-2016"
+              }
+            },
+            {
+              "label": {
+                "en": "Closest win",
+                "es": "Victoria más ajustada"
+              },
+              "value": {
+                "en": "100 m butterfly, 2008, by 0.01 s",
+                "es": "100 m mariposa, 2008, por 0,01 s"
+              }
+            }
+          ],
+          "country": "USA",
+          "wiki": {
+            "en": "Michael Phelps",
+            "es": "Michael Phelps"
+          }
+        },
+        {
+          "id": "beijing-national-aquatics-center",
+          "name": {
+            "en": "Beijing National Aquatics Center (Water Cube)",
+            "es": "Centro Acuático Nacional de Pekín (Cubo de Agua)"
+          },
+          "at": [
+            116.387,
+            39.9925
+          ],
+          "cat": "swimming",
+          "type": "site",
+          "date": "2008",
+          "place": {
+            "en": "Olympic Green, Beijing, China",
+            "es": "Parque Olímpico, Pekín, China"
+          },
+          "text": {
+            "en": "The 'Water Cube' of the 2008 Olympics, whose walls of plastic bubbles held the pool where 25 world records fell. In 2022 it became the 'Ice Cube' for curling.",
+            "es": "El «Cubo de Agua» de los Juegos de 2008, cuyas paredes de burbujas de plástico guardaban la piscina donde se batieron 25 récords mundiales. En 2022 se convirtió en el «Cubo de Hielo» para el curling."
+          },
+          "details": {
+            "en": "The building, designed by Australian and Chinese architects and engineers, has a steel frame shaped like soap foam, covered with cushions of ETFE plastic that let in light and heat. Its deep pool, wide lanes and gutters that soak up waves were built for speed. After the Games part of it became a water park. For the Winter Olympics of 2022 the pool was covered with a removable ice rink for curling, so the 'Water Cube' served both Summer and Winter Games.",
+            "es": "El edificio, diseñado por arquitectos e ingenieros australianos y chinos, tiene una estructura de acero con forma de espuma de jabón, cubierta de almohadas de plástico ETFE que dejan pasar la luz y el calor. Su piscina profunda, sus carriles anchos y sus canaletas que absorben las olas se hicieron pensando en la velocidad. Después de los Juegos, una parte se convirtió en parque acuático. Para los Juegos de Invierno de 2022, la piscina se cubrió con una pista de hielo desmontable para el curling, así que el «Cubo de Agua» sirvió a los Juegos de verano y de invierno."
+          },
+          "country": "CHN",
+          "wiki": {
+            "en": "Beijing National Aquatics Center",
+            "es": "Centro Acuático Nacional de Pekín"
+          }
+        },
+        {
+          "id": "lzr-racer",
+          "name": {
+            "en": "LZR Racer",
+            "es": "LZR Racer"
+          },
+          "at": [
+            116.3895,
+            39.992
+          ],
+          "cat": "swimming",
+          "type": "invention",
+          "date": "2008-02",
+          "place": {
+            "en": "Worn at the Water Cube, Beijing, China",
+            "es": "Usado en el Cubo de Agua, Pekín, China"
+          },
+          "text": {
+            "en": "A full-body racing suit launched by Speedo in 2008, with bonded seams and compression panels. It started the 'supersuit' era, which FINA ended in 2010.",
+            "es": "Un traje de competencia de cuerpo entero lanzado por Speedo en 2008, con costuras soldadas y paneles de compresión. Inició la era de los «supertrajes», a la que la FINA puso fin en 2010."
+          },
+          "details": {
+            "en": "The suit was developed with help from scientists, including tests in NASA wind tunnels, and squeezed the body into a smoother shape that floated higher. Swimmers in it broke dozens of world records in 2008. Rivals then made suits entirely of polyurethane, and at the 2009 world championships in Rome 43 world records fell. Critics called it 'technological doping'. From 1 January 2010 FINA allowed only textile suits, from waist to knee for men and shoulder to knee for women.",
+            "es": "El traje se desarrolló con ayuda de científicos, con pruebas en túneles de viento de la NASA, y comprimía el cuerpo en una forma más lisa que flotaba más alto. Los nadadores que lo usaron batieron decenas de récords mundiales en 2008. Los rivales hicieron entonces trajes enteramente de poliuretano, y en el campeonato del mundo de 2009 en Roma cayeron 43 récords mundiales. Los críticos hablaron de «dopaje tecnológico». Desde el 1 de enero de 2010, la FINA solo permite trajes textiles, de la cintura a la rodilla para los hombres y de los hombros a la rodilla para las mujeres."
+          },
+          "country": "GBR",
+          "wiki": {
+            "en": "LZR Racer",
+            "es": ""
+          }
+        },
+        {
+          "id": "natalie-du-toit",
+          "name": {
+            "en": "Natalie du Toit",
+            "es": "Natalie du Toit"
+          },
+          "at": [
+            116.674,
+            40.181
+          ],
+          "cat": "swimming",
+          "type": "person",
+          "date": "2008-08-20",
+          "life": [
+            "1984-01-29",
+            null
+          ],
+          "place": {
+            "en": "Shunyi Olympic Rowing-Canoeing Park, Beijing, China",
+            "es": "Parque Olímpico de Remo y Canotaje de Shunyi, Pekín, China"
+          },
+          "text": {
+            "en": "A South African swimmer who lost her left leg in 2001 and swam both the Olympic 10 km marathon and the Paralympics at Beijing in 2008, winning five Paralympic golds.",
+            "es": "Una nadadora sudafricana que perdió la pierna izquierda en 2001 y nadó la maratón olímpica de 10 km y los Juegos Paralímpicos en Pekín en 2008, donde ganó cinco oros paralímpicos."
+          },
+          "details": {
+            "en": "Du Toit, from Cape Town, was a promising swimmer when a car hit her scooter as she rode from training in 2001, and her left leg was amputated at the knee. She was back in the pool within months and swam without a prosthesis. In 2008 she qualified for the Olympic marathon swim against able-bodied swimmers, among the first amputees to compete at an Olympics. She won thirteen Paralympic golds in all, at Athens, Beijing and London.",
+            "es": "Du Toit, de Ciudad del Cabo, era una nadadora prometedora cuando en 2001 un auto chocó la motoneta en la que volvía del entrenamiento, y le amputaron la pierna izquierda a la altura de la rodilla. Volvió a la piscina en pocos meses y nadaba sin prótesis. En 2008 se clasificó para la maratón olímpica en aguas abiertas contra nadadoras sin discapacidad, una de las primeras personas amputadas en competir en unos Juegos Olímpicos. Ganó trece oros paralímpicos en total, en Atenas, Pekín y Londres."
+          },
+          "country": "ZAF",
+          "wiki": {
+            "en": "Natalie du Toit",
+            "es": "Natalie du Toit"
+          }
+        },
+        {
+          "id": "guo-jingjing",
+          "name": {
+            "en": "Guo Jingjing",
+            "es": "Guo Jingjing"
+          },
+          "at": [
+            116.3915,
+            39.9937
+          ],
+          "cat": "swimming",
+          "type": "person",
+          "date": "2008-08",
+          "life": [
+            "1981-10-15",
+            null
+          ],
+          "place": {
+            "en": "National Aquatics Center (Water Cube), Beijing, China",
+            "es": "Centro Acuático Nacional (Cubo de Agua), Pekín, China"
+          },
+          "text": {
+            "en": "The Chinese diver who won the springboard and synchronised springboard at Athens 2004 and Beijing 2008, as China came to rule world diving.",
+            "es": "La clavadista china que ganó el trampolín y el trampolín sincronizado en Atenas 2004 y Pekín 2008, cuando China pasó a dominar los clavados mundiales."
+          },
+          "details": {
+            "en": "Guo began diving as a child in Baoding, at a time when China's state sports schools were building a diving dynasty. China's first Olympic diving gold came from Zhou Jihong in 1984; by 2008 Chinese divers won seven of eight events at home. Guo won four Olympic golds and two silvers, and many world titles. The system also drew criticism for its hard training of very young children, some of whom paid with injuries.",
+            "es": "Guo empezó a lanzarse de niña en Baoding, cuando las escuelas deportivas estatales de China construían una dinastía en los clavados. El primer oro olímpico chino en clavados lo ganó Zhou Jihong en 1984; en 2008, los clavadistas chinos ganaron siete de ocho pruebas en casa. Guo ganó cuatro oros y dos platas olímpicas, y muchos títulos mundiales. El sistema también recibió críticas por el duro entrenamiento de niños muy pequeños, algunos de los cuales lo pagaron con lesiones."
+          },
+          "country": "CHN",
+          "wiki": {
+            "en": "Guo Jingjing",
+            "es": "Guo Jingjing"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2024-08-09",
+      "title": {
+        "en": "Back to the Seine",
+        "es": "De vuelta al Sena"
+      },
+      "text": {
+        "en": "Paris 2024 crowned Léon Marchand with four individual golds and held the open-water races in the Seine, cleaned at great cost. In 2025 Parisians could swim in their river again.",
+        "es": "París 2024 coronó a Léon Marchand con cuatro oros individuales y llevó las carreras de aguas abiertas al Sena, limpiado a un gran costo. En 2025, los parisinos pudieron volver a nadar en su río."
+      },
+      "details": {
+        "en": "The swimming of the Paris Olympics was held in the Paris La Défense Arena, a rugby stadium in which a temporary pool was built, with some 15,000 spectators. Léon Marchand of Toulouse, 22, coached in Arizona by Phelps's old coach Bob Bowman, won the 400 m and 200 m individual medley, and on the evening of 31 July the 200 m butterfly and the 200 m breaststroke within two hours. Katie Ledecky of the United States won the 800 m freestyle for the fourth Games in a row and reached nine Olympic golds, the most of any woman swimmer. A century after Paris 1900, the marathon swimmers raced in the Seine, starting from the Pont Alexandre III on 8 and 9 August; the city had spent about €1.4 billion on sewers and a huge storage basin to clean the river, though rain kept polluting it and some triathlon training was cancelled. Sharon van Rouwendaal of the Netherlands and Kristóf Rasovszky of Hungary won. Swimming in the Seine had been banned since 1923; in July 2025 three public bathing places opened in the river. After the Olympics, the same pool hosted the Paralympic swimmers.",
+        "es": "La natación de los Juegos de París se disputó en el Paris La Défense Arena, un estadio de rugby en el que se construyó una piscina provisional, con unos 15 000 espectadores. Léon Marchand, de Toulouse, de 22 años, entrenado en Arizona por el antiguo entrenador de Phelps, Bob Bowman, ganó los 400 m y 200 m combinado individual, y la noche del 31 de julio los 200 m mariposa y los 200 m pecho con menos de dos horas de diferencia. La estadounidense Katie Ledecky ganó los 800 m libre por cuartos Juegos seguidos y llegó a nueve oros olímpicos, más que ninguna otra nadadora. Un siglo después de París 1900, los nadadores de maratón compitieron en el Sena, con salida en el puente Alejandro III, el 8 y 9 de agosto; la ciudad había gastado unos 1400 millones de euros en alcantarillas y un enorme depósito para limpiar el río, aunque las lluvias seguían contaminándolo y se cancelaron algunos entrenamientos de triatlón. Ganaron la neerlandesa Sharon van Rouwendaal y el húngaro Kristóf Rasovszky. Nadar en el Sena estaba prohibido desde 1923; en julio de 2025 se abrieron tres lugares públicos para bañarse en el río. Después de los Juegos Olímpicos, la misma piscina recibió a los nadadores paralímpicos."
+      },
+      "camera": {
+        "lon": 2.28,
+        "lat": 48.88,
+        "zoom": 11.5
+      },
+      "places": [
+        {
+          "id": "leon-marchand",
+          "name": {
+            "en": "Léon Marchand",
+            "es": "Léon Marchand"
+          },
+          "at": [
+            2.23,
+            48.8956
+          ],
+          "cat": "swimming",
+          "type": "person",
+          "date": "2024-07-31",
+          "life": [
+            "2002-05-17",
+            null
+          ],
+          "place": {
+            "en": "Paris La Défense Arena, Nanterre, France",
+            "es": "Paris La Défense Arena, Nanterre, Francia"
+          },
+          "text": {
+            "en": "The French swimmer who won four individual golds at his home Olympics in 2024, two of them, the 200 m butterfly and 200 m breaststroke, on the same evening.",
+            "es": "El nadador francés que ganó cuatro oros individuales en los Juegos de su país en 2024, dos de ellos, los 200 m mariposa y los 200 m pecho, la misma noche."
+          },
+          "details": {
+            "en": "Marchand comes from a family of swimmers from Toulouse: his father and mother both swam at the Olympics. He moved to Arizona State University to train with Bob Bowman, and in 2023 broke Michael Phelps's last individual world record, in the 400 m individual medley. At Paris he became the face of the Games, and his double on 31 July, two races in different strokes within about two hours, had no precedent at an Olympics.",
+            "es": "Marchand viene de una familia de nadadores de Toulouse: su padre y su madre nadaron en los Juegos Olímpicos. Se mudó a la Universidad Estatal de Arizona para entrenar con Bob Bowman, y en 2023 batió el último récord mundial individual de Michael Phelps, en los 400 m combinado individual. En París fue la cara de los Juegos, y su doblete del 31 de julio, dos carreras en estilos distintos en unas dos horas, no tenía precedentes en unos Juegos Olímpicos."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "Paris 2024 golds",
+                "es": "Oros en París 2024"
+              },
+              "value": {
+                "en": "200 m butterfly, 200 m breaststroke, 200 m and 400 m individual medley",
+                "es": "200 m mariposa, 200 m pecho, 200 m y 400 m combinado individual"
+              }
+            }
+          ],
+          "country": "FRA",
+          "wiki": {
+            "en": "Léon Marchand",
+            "es": "Léon Marchand"
+          }
+        },
+        {
+          "id": "katie-ledecky",
+          "name": {
+            "en": "Katie Ledecky",
+            "es": "Katie Ledecky"
+          },
+          "at": [
+            2.231,
+            48.8962
+          ],
+          "cat": "swimming",
+          "type": "person",
+          "date": "2024-08-03",
+          "life": [
+            "1997-03-17",
+            null
+          ],
+          "place": {
+            "en": "Paris La Défense Arena, Nanterre, France",
+            "es": "Paris La Défense Arena, Nanterre, Francia"
+          },
+          "text": {
+            "en": "The American distance swimmer who won the 800 m freestyle at four Olympics in a row, from 2012 to 2024, and has won nine Olympic golds, the most of any woman swimmer.",
+            "es": "La nadadora estadounidense de fondo que ganó los 800 m libre en cuatro Juegos seguidos, de 2012 a 2024, y suma nueve oros olímpicos, más que ninguna otra nadadora."
+          },
+          "details": {
+            "en": "Ledecky, from the Washington area, won her first Olympic gold at London in 2012 aged 15. She has dominated the 800 m and 1500 m freestyle for more than a decade, often winning by half a length of the pool, and won the first women's Olympic 1500 m, at Tokyo in 2021. Her nine golds equal the record of the Soviet gymnast Larisa Latynina for a woman in any sport.",
+            "es": "Ledecky, de la zona de Washington, ganó su primer oro olímpico en Londres en 2012, a los 15 años. Domina los 800 m y 1500 m libre desde hace más de una década, muchas veces ganando por media piscina de ventaja, y ganó los primeros 1500 m olímpicos femeninos, en Tokio en 2021. Sus nueve oros igualan el récord de la gimnasta soviética Larisa Latýnina para una mujer en cualquier deporte."
+          },
+          "country": "USA",
+          "wiki": {
+            "en": "Katie Ledecky",
+            "es": "Katie Ledecky"
+          }
+        },
+        {
+          "id": "seine-marathon-swim-2024",
+          "name": {
+            "en": "The marathon swim in the Seine, 2024",
+            "es": "La maratón de natación en el Sena, 2024"
+          },
+          "at": [
+            2.3136,
+            48.8638
+          ],
+          "cat": "swimming",
+          "type": "event",
+          "date": "2024-08-08",
+          "place": {
+            "en": "Pont Alexandre III, Paris, France",
+            "es": "Puente Alejandro III, París, Francia"
+          },
+          "text": {
+            "en": "The Olympic 10 km open-water races of 8 and 9 August 2024, swum in the Seine through the heart of Paris after a costly clean-up of a river closed to bathers since 1923.",
+            "es": "Las carreras olímpicas de 10 km en aguas abiertas del 8 y 9 de agosto de 2024, nadadas en el Sena por el corazón de París tras una costosa limpieza de un río cerrado a los bañistas desde 1923."
+          },
+          "details": {
+            "en": "The course ran in loops between the Pont Alexandre III and the Pont de l'Alma, against and with the current. Paris had promised to make the Seine swimmable since the 1990s; for the Games it connected thousands of homes to the sewers and built a storage basin near the Austerlitz station to hold storm water. Tests after heavy rain still showed high bacteria, and the triathlon was delayed by a day. The legacy came in July 2025, when Parisians could swim in the river at three supervised spots, a century after the ban.",
+            "es": "El recorrido daba vueltas entre el puente Alejandro III y el puente del Alma, en contra y a favor de la corriente. París prometía desde la década de 1990 que el Sena sería apto para nadar; para los Juegos conectó miles de viviendas al alcantarillado y construyó un depósito junto a la estación de Austerlitz para retener el agua de las tormentas. Las pruebas después de lluvias fuertes todavía mostraban muchas bacterias, y el triatlón se retrasó un día. El legado llegó en julio de 2025, cuando los parisinos pudieron nadar en el río en tres lugares vigilados, un siglo después de la prohibición."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "Winners",
+                "es": "Ganadores"
+              },
+              "value": {
+                "en": "Sharon van Rouwendaal (NED) and Kristóf Rasovszky (HUN)",
+                "es": "Sharon van Rouwendaal (Países Bajos) y Kristóf Rasovszky (Hungría)"
+              }
+            },
+            {
+              "label": {
+                "en": "Clean-up",
+                "es": "Limpieza"
+              },
+              "value": {
+                "en": "About €1.4 billion",
+                "es": "Unos 1400 millones de euros"
+              }
+            }
+          ],
+          "country": "FRA",
+          "wiki": {
+            "en": "Marathon swimming at the 2024 Summer Olympics",
+            "es": ""
+          }
+        },
+        {
+          "id": "paralympic-swimming-2024",
+          "name": {
+            "en": "Paralympic swimming at Paris 2024",
+            "es": "La natación paralímpica en París 2024"
+          },
+          "at": [
+            2.2292,
+            48.895
+          ],
+          "cat": "swimming",
+          "type": "event",
+          "date": "2024-08-29",
+          "place": {
+            "en": "Paris La Défense Arena, Nanterre, France",
+            "es": "Paris La Défense Arena, Nanterre, Francia"
+          },
+          "text": {
+            "en": "Swimming has been part of every Paralympic Games since Rome in 1960. At Paris 2024 its swimmers raced in the Olympic pool, in classes for physical, visual and intellectual impairments.",
+            "es": "La natación forma parte de todos los Juegos Paralímpicos desde Roma en 1960. En París 2024, sus nadadores compitieron en la piscina olímpica, en categorías para discapacidades físicas, visuales e intelectuales."
+          },
+          "details": {
+            "en": "Paralympic sport grew from the games that the doctor Ludwig Guttmann organised for injured servicemen at Stoke Mandeville in England from 1948. Swimmers are grouped by classes, S1 to S14, so that people with similar impairments race each other; blind swimmers are warned of the wall by a 'tapper' with a pole. The most decorated Paralympian of all is the American swimmer Trischa Zorn, who is blind and won 55 medals, 41 of them gold, between 1980 and 2004.",
+            "es": "El deporte paralímpico nació de los juegos que el médico Ludwig Guttmann organizó para militares heridos en Stoke Mandeville, en Inglaterra, desde 1948. Los nadadores se agrupan en categorías, de S1 a S14, para que compitan entre sí personas con discapacidades parecidas; a los nadadores ciegos un «tapper» les avisa de la pared con una pértiga. La deportista paralímpica más laureada de todos los tiempos es la nadadora estadounidense Trischa Zorn, ciega, que ganó 55 medallas, 41 de ellas de oro, entre 1980 y 2004."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "Most decorated Paralympian",
+                "es": "Deportista paralímpica más laureada"
+              },
+              "value": {
+                "en": "Trischa Zorn (USA), 55 medals, 41 gold",
+                "es": "Trischa Zorn (Estados Unidos), 55 medallas, 41 de oro"
+              }
+            }
+          ],
+          "country": "FRA",
+          "wiki": {
+            "en": "Swimming at the 2024 Summer Paralympics",
+            "es": "Natación en los Juegos Paralímpicos de París 2024"
+          }
+        }
+      ]
+    }
+  ],
+  "outcome": {
+    "en": "Swimming grew from a survival skill and a gentleman's breaststroke into one of the biggest Olympic sports, with four strokes, open-water marathons, diving, water polo and Paralympic classes, governed since 1908 by FINA, now World Aquatics. The fastest stroke, the crawl, was learned from Native American, Pacific and African swimmers whom Europeans first mocked. Women won the right to race in 1912 and have often outshone men since, but doping, above all East Germany's, left victims and tainted records. Millions still cannot swim, and drowning remains a leading cause of death for children around the world.",
+    "es": "La natación pasó de ser una destreza para sobrevivir y el estilo pecho de los caballeros a uno de los mayores deportes olímpicos, con cuatro estilos, maratones en aguas abiertas, clavados, waterpolo y categorías paralímpicas, regidos desde 1908 por la FINA, hoy World Aquatics. El estilo más rápido, el crol, se aprendió de nadadores indígenas de América, del Pacífico y de África de los que los europeos se burlaron al principio. Las mujeres ganaron el derecho a competir en 1912 y desde entonces muchas veces brillaron más que los hombres, pero el dopaje, sobre todo el de Alemania Oriental, dejó víctimas y récords manchados. Millones de personas todavía no saben nadar, y el ahogamiento sigue siendo una de las principales causas de muerte de niños en el mundo."
+  },
+  "sources": [
+    {
+      "title": "Swim England: The history of front crawl",
+      "url": "https://www.swimming.org/sport/history-of-front-crawl/"
+    },
+    {
+      "title": "Swim England: The history of butterfly",
+      "url": "https://www.swimming.org/sport/history-of-butterfly/"
+    },
+    {
+      "title": "Swim England: Key dates in swimming and 150 years of Swim England",
+      "url": "https://www.swimming.org/swimengland/key-date-swimming/"
+    },
+    {
+      "title": "Swim England: George Hearn and the founding of FINA",
+      "url": "https://www.swimming.org/swimengland/george-hearn/"
+    },
+    {
+      "title": "Olympics.com: The creation of FINA (1908)",
+      "url": "https://www.olympics.com/ioc/news/creation-of-fina"
+    },
+    {
+      "title": "World Aquatics: History",
+      "url": "https://www.worldaquatics.com/"
+    },
+    {
+      "title": "Geoff Cater, surfresearch.com.au: The Times, 22 April 1844, and John Arthur Trudgen",
+      "url": "https://surfresearch.com.au/2008_Stouter_Swimming.html"
+    },
+    {
+      "title": "Sport Australia Hall of Fame: Alick Wickham",
+      "url": "https://sahof.org.au/hall-of-fame-member/alick-wickham/"
+    },
+    {
+      "title": "International Swimming Hall of Fame: honorees (Wickham, Ederle, Kahanamoku, Weissmuller, Epstein)",
+      "url": "https://ishof.org/"
+    },
+    {
+      "title": "British Swimming: The history of water polo",
+      "url": "https://www.britishswimming.org/browse-sport/water-polo/about-water-polo/history-water-polo/"
+    },
+    {
+      "title": "Olympedia: Swimming at the Olympic Games, 1896–2024",
+      "url": "https://www.olympedia.org/sports/SWM"
+    },
+    {
+      "title": "Government of Japan, Highlighting Japan (August 2021): Nihon eiho, Japan's traditional swimming",
+      "url": "https://www.gov-online.go.jp/eng/publicity/book/hlj/html/202108/202108_05_en.html"
+    },
+    {
+      "title": "Atlas Obscura: How racism kept the world's fastest swim stroke out of the pool",
+      "url": "https://www.atlasobscura.com/articles/how-racism-kept-the-worlds-fastest-swim-stroke-out-of-the-pool"
+    },
+    {
+      "title": "Encyclopaedia Britannica: Swimming; Matthew Webb; Gertrude Ederle; butterfly",
+      "url": "https://www.britannica.com/sports/swimming-sport"
+    },
+    {
+      "title": "Steven Ungerleider: Faust's Gold, Inside the East German Doping Machine (2001)",
+      "url": "https://us.macmillan.com/books/9780312269777/faustsgold"
+    },
+    {
+      "title": "Wikipedia: History of swimming",
+      "url": "https://en.wikipedia.org/wiki/History_of_swimming"
+    },
+    {
+      "title": "Wikipedia: Cave of Swimmers",
+      "url": "https://en.wikipedia.org/wiki/Cave_of_Swimmers"
+    },
+    {
+      "title": "Olympics.com: Paris 2024 swimming and marathon swimming results",
+      "url": "https://www.olympics.com/en/olympic-games/paris-2024"
+    }
+  ]
+}
