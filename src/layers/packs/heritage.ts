@@ -6,6 +6,9 @@
 //   and UNESCO's page.
 // - Inventions: every item of the Inventions collection (data/inventions/items.json) where it was invented, by
 //   field and age; a tap opens its card, which can open the story it comes from.
+// - Sports (v0.73.0): every item of Sports through time (data/sports/items.json) where it happened: the ancient ball
+//   games, the clubs, grounds, rule books, matches and players of each sport, by sport, kind and age; a tap opens
+//   its card, which can open its story.
 import { lang, fmtNumber, L, dataLang, tx, nm, unescoLang } from '../../app/i18n';
 import { samplePalette, SEQUENTIAL } from '../../engine/colors';
 import { loadJSON } from '../../data/store';
@@ -530,7 +533,171 @@ function inventionCard(it: Invention, ui: LayerTapUi) {
     ui.card(it.icon, tx2(it.name), [cat ? `${cat.icon} ${tx2(cat.name)}` : '', L('Inventions', 'Inventos')].filter(Boolean).join(' · '), rows, links, notes, image);
 }
 
+// ---- Sports map (v0.73.0) -----------------------------------------------------------------------------------------
+type SportItem = Invention & { country?: string; life?: [string, string | null] };
+let sportItems: SportItem[] = [];
+let sportCats = new Map<string, Cat>();
+const SPORT_AGES: typeof AGES = [
+  { value: 'all', label: { en: 'All ages', es: 'Todas las épocas' }, from: -Infinity, to: Infinity },
+  { value: 'old', label: { en: 'Before 1800', es: 'Antes de 1800' }, from: -Infinity, to: 1800 },
+  { value: 'rules', label: { en: '1800–1900', es: '1800–1900' }, from: 1800, to: 1900 },
+  { value: 'early', label: { en: '1900–1950', es: '1900–1950' }, from: 1900, to: 1950 },
+  { value: 'late', label: { en: '1950–2000', es: '1950–2000' }, from: 1950, to: 2000 },
+  { value: 'now', label: { en: 'Since 2000', es: 'Desde 2000' }, from: 2000, to: Infinity },
+];
+/** What an item is: a club or body, a ground, a match or moment, a rule book or writing, a person, a game of old. */
+const SPORT_KINDS: { value: string; icon: string; label: { en: string; es: string }; types: string[] }[] = [
+  { value: 'institution', icon: '🏛️', label: { en: 'Clubs, leagues and bodies', es: 'Clubes, ligas y organismos' }, types: ['institution'] },
+  { value: 'site', icon: '🏟️', label: { en: 'Grounds and stadiums', es: 'Canchas y estadios' }, types: ['site', 'structure', 'place'] },
+  { value: 'event', icon: '🏆', label: { en: 'Matches, finals and moments', es: 'Partidos, finales y momentos' }, types: ['event', 'games'] },
+  { value: 'work', icon: '📜', label: { en: 'Rules and writings', es: 'Reglas y escritos' }, types: ['work', 'invention'] },
+  { value: 'person', icon: '🧑', label: { en: 'People', es: 'Personas' }, types: ['person'] },
+  { value: 'culture', icon: '🏺', label: { en: 'Games of old', es: 'Juegos antiguos' }, types: ['culture'] },
+];
+const sportKindOf = (it: SportItem) => SPORT_KINDS.find((k) => k.types.includes(it.type ?? ''))?.value ?? 'event';
+/** An item's date as its story gives it: "26 October 1863", "May 1859", "1858", "1400 BC". */
+function sportWhen(it: SportItem): string {
+  const m = /^(\d{4})-(\d{2})(?:-(\d{2}))?$/.exec(it.date);
+  if (m) {
+    const d = new Date(Date.UTC(Number(m[1]), Number(m[2]) - 1, Number(m[3] ?? 1)));
+    return d.toLocaleDateString(appLocale(), m[3] ? { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' } : { month: 'long', year: 'numeric', timeZone: 'UTC' });
+  }
+  return when(it);
+}
+const sportMade = new Map<SportItem, number>();
+const sportYear = (it: SportItem) => sportMade.get(it) ?? sportMade.set(it, madeIn(it)).get(it)!;
+/** The items of the sport, kind and age chosen; at a past date (the Time machine), those that had happened by then. */
+function shownSports(inst: LayerInstance): SportItem[] {
+  const age = SPORT_AGES.find((a) => a.value === inst.options.age) ?? SPORT_AGES[0];
+  const sport = String(inst.options.sport ?? 'all'), kind = String(inst.options.kind ?? 'all'), y = thenYear();
+  return sportItems.filter((it) => it.t >= age.from && it.t < age.to && (sport === 'all' || it.cat === sport)
+    && (kind === 'all' || sportKindOf(it) === kind) && begunBy(sportYear(it), y));
+}
+const sportNew = (it: SportItem) => happeningAt(sportYear(it), null, thenYear());
+const sportThere = (it: SportItem) => thenPlace.at(it.at[0], it.at[1]);
+const sportDots = (rc: RenderCtx, inst: LayerInstance): Placed<SportItem>[] => {
+  const r = inventionSize(rc.webZoom) * 0.5;
+  return crowdOf<SportItem>(inst, INVENTIONS_APART).place(rc, () => shownSports(inst).filter((it) => sportThere(it)), (it) => sportThere(it)!, () => r, (it) => (sportNew(it) ? 2 * r : r), `${inst.options.age ?? 'all'}|${inst.options.sport ?? 'all'}|${inst.options.kind ?? 'all'}|${thenKey()}`);
+};
+export const sportsMap: LayerDef = {
+  id: 'sports', category: 'culture', icon: '⚽', kind: 'overlay', stackOrder: 4,
+  name: { en: 'Where sports were born', es: 'Dónde nacieron los deportes' },
+  desc: { en: 'The ancient ball games, and the first clubs, grounds, rule books, matches and players of each sport, where they happened.', es: 'Los antiguos juegos de pelota, y los primeros clubes, canchas, reglamentos, partidos y jugadores de cada deporte, donde ocurrieron.' },
+  keywords: 'sports sport football soccer rugby league american football gridiron canadian australian rules gaelic hurling camogie clubs stadiums history deportes deporte futbol rugby clubes estadios historia',
+  credit: 'The Sports through time stories of Time travel (Wikipedia)',
+  then: { what: { en: 'What had happened by then, with what was new at the time ringed', es: 'Lo que había pasado hasta entonces, con anillo lo que era nuevo en ese momento' }, from: -1700 },
+  options: [
+    { id: 'sport', label: { en: 'Sport', es: 'Deporte' }, type: 'select', default: 'all', choices: [
+      { value: 'all', label: { en: 'All sports', es: 'Todos los deportes' }, icon: '🏅' },
+      // The categories of scripts/data/sports/_collection.json.
+      { value: 'ancient', icon: '🏺', label: { en: 'Ancient and folk ball games', es: 'Juegos de pelota antiguos y populares' } },
+      { value: 'football', icon: '⚽', label: { en: 'Football (soccer)', es: 'Fútbol' } },
+      { value: 'rugby', icon: '🏉', label: { en: 'Rugby union', es: 'Rugby' } },
+      { value: 'league', icon: '🏉', label: { en: 'Rugby league', es: 'Rugby league (rugby a 13)' } },
+      { value: 'gridiron', icon: '🏈', label: { en: 'American football', es: 'Fútbol americano' } },
+      { value: 'canadian', icon: '🏈', label: { en: 'Canadian football', es: 'Fútbol canadiense' } },
+      { value: 'aussie', icon: '🏉', label: { en: 'Australian rules football', es: 'Fútbol australiano' } },
+      { value: 'gaelic', icon: '☘️', label: { en: 'Gaelic football', es: 'Fútbol gaélico' } },
+      { value: 'hurling', icon: '🏑', label: { en: 'Hurling and camogie', es: 'Hurling y camogie' } },
+    ] },
+    { id: 'kind', label: { en: 'Show', es: 'Mostrar' }, type: 'select', default: 'all', choices: [
+      { value: 'all', label: { en: 'Everything', es: 'Todo' }, icon: '🏅' },
+      ...SPORT_KINDS.map(({ value, icon, label }) => ({ value, icon, label })),
+    ] },
+    { id: 'age', label: { en: 'Period', es: 'Época' }, type: 'select', default: 'all', choices: SPORT_AGES.map((a) => ({ value: a.value, label: a.label })) },
+  ],
+  async load() {
+    if (sportItems.length) return;
+    const [items, index] = await Promise.all([
+      loadJSON<{ items: SportItem[] }>('sports/items.json'),
+      loadJSON<{ categories?: Cat[] }>('sports/index.json').catch(() => ({ categories: [] as Cat[] })),
+    ]);
+    sportItems = items.items;
+    sportMade.clear();
+    sportCats = new Map((index.categories ?? []).map((c) => [c.id, c]));
+  },
+  onOptionsChanged() { LC.requestRender(); },
+  drawOverlay(rc, inst) {
+    const { ctx } = rc;
+    const size = inventionSize(rc.webZoom);
+    ctx.font = `${size * 0.72}px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif`;
+    ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    const colour = (it: SportItem) => sportCats.get(it.cat)?.color ?? '#2e7d32';
+    const dots = sportDots(rc, inst);
+    crowdOf<SportItem>(inst, INVENTIONS_APART).leaders(rc, colour);
+    for (const d of dots) {
+      if (sportNew(d.it)) { ctx.beginPath(); ctx.arc(d.x, d.y, size * 0.5 + 3.5, 0, Math.PI * 2); ctx.strokeStyle = NEW_RING; ctx.lineWidth = 3; ctx.stroke(); }
+      ctx.beginPath(); ctx.arc(d.x, d.y, size * 0.5, 0, Math.PI * 2);
+      ctx.fillStyle = rc.theme.dark ? 'rgba(10,20,40,0.72)' : 'rgba(255,255,255,0.85)'; ctx.fill();
+      ctx.strokeStyle = colour(d.it); ctx.lineWidth = 2; ctx.stroke();
+      ctx.fillStyle = rc.theme.label; ctx.fillText(d.it.icon, d.x, d.y + 1);
+    }
+  },
+  labels(rc, inst) {
+    if (rc.webZoom < 3) return;
+    const size = inventionSize(rc.webZoom);
+    const crowd = crowdOf<SportItem>(inst, INVENTIONS_APART);
+    for (const d of sportDots(rc, inst)) {
+      crowd.name(rc, d, { text: tx2(d.it.name), sub: when(d.it), priority: sportNew(d.it) ? 700 : 600, size: 10.5, weight: 700, color: rc.theme.label, halo: rc.theme.labelHalo }, size * 0.8);
+    }
+  },
+  legend(inst) {
+    const shown = shownSports(inst), n = shown.length, y = thenYear();
+    const used = [...sportCats.values()].filter((c) => shown.some((it) => it.cat === c.id));
+    const fresh = y == null ? 0 : shown.filter(sportNew).length;
+    return {
+      kind: 'categories', title: y == null ? L('{0} places in the story of sport', '{0} lugares en la historia del deporte', n) : L('{0} places in the story of sport by {1}', '{0} lugares en la historia del deporte hasta {1}', n, dateText(y)),
+      items: [
+        ...(fresh ? [{ color: NEW_RING, label: L('Ringed: new at the time ({0})', 'Con anillo: nuevos en ese momento ({0})', fresh), shape: 'dot' as const }] : []),
+        ...used.map((c) => ({ color: c.color, label: tx2(c.name), icon: c.icon, shape: 'emoji' as const })),
+      ],
+      note: L('Where each club was founded, each ground opened, each rule book written and each match played. Tap one for its card and its story.', 'Dónde se fundó cada club, se abrió cada cancha, se escribió cada reglamento y se jugó cada partido. Toca uno para ver su ficha y su historia.'),
+    };
+  },
+  tap(_lon, _lat, inst, ui) {
+    const it = crowdOf<SportItem>(inst, INVENTIONS_APART).pick(ui);
+    if (!it) return false;
+    sportCard(it, ui);
+    return true;
+  },
+  // Clubs, grounds, matches and players by name.
+  searchHint: { en: 'clubs, grounds and players', es: 'clubes, estadios y jugadores' },
+  async searchLoad() { await sportsMap.load!({} as never, {} as never); },
+  search(match) {
+    const out: LayerHit[] = [];
+    for (const it of sportItems) {
+      const sc = Math.max(match(it.name.en), match(it.name.es));
+      if (sc <= 0) continue;
+      const cat = sportCats.get(it.cat);
+      out.push({ label: tx2(it.name), sub: [cat ? tx2(cat.name) : '', sportWhen(it), it.place ? tx2(it.place) : ''].filter(Boolean).join(' · '),
+        icon: it.icon, lon: it.at[0], lat: it.at[1], score: sc, wz: 9, dot: it,
+        prepare: (i) => { if (!shownSports(i).includes(it)) { APP?.setOption(i.def.id, 'age', 'all'); APP?.setOption(i.def.id, 'sport', 'all'); APP?.setOption(i.def.id, 'kind', 'all'); } },
+        open: (ui) => sportCard(it, ui) });
+    }
+    return out.sort((a, b) => b.score - a.score).slice(0, 8);
+  },
+};
+
+/** A sports item's card, which can open the story it comes from. */
+function sportCard(it: SportItem, ui: LayerTapUi) {
+  const cat = sportCats.get(it.cat);
+  const k = sportKindOf(it);
+  const rows: InfoRow[] = [];
+  if (cat) rows.push({ label: L('Sport', 'Deporte'), value: tx2(cat.name), icon: cat.icon });
+  if (it.life) rows.push({ label: L('Life', 'Vida'), value: `${when({ ...it, date: it.life[0] })}–${it.life[1] ? when({ ...it, date: it.life[1] }) : ''}`, icon: '📅' });
+  else rows.push({ label: k === 'institution' ? L('Founded', 'Fundado') : k === 'site' ? L('Opened', 'Apertura') : L('When', 'Cuándo'), value: sportWhen(it), icon: '📅' });
+  if (it.place) rows.push({ label: L('Where', 'Dónde'), value: tx2(it.place), icon: '📍' });
+  if (it.by) rows.push({ label: L('By', 'De'), value: tx2(it.by), icon: '✍️' });
+  if (it.whs) rows.push({ label: L('World Heritage', 'Patrimonio de la Humanidad'), value: L('Since {0}', 'Desde {0}', it.whs.y), icon: '🏛️' });
+  const notes = [tx2(it.text), it.details ? tx2(it.details) : ''].filter(Boolean);
+  const links: { label: string; href?: string; onClick?: () => void }[] = [];
+  if (it.wiki) links.push({ label: 'Wikipedia', href: wikiHref(it.wiki) });
+  links.push({ label: L('Open its story', 'Abrir su historia'), onClick: () => APP?.emit('open-story', 'sports', it.story, it.step) });
+  const image = it.img ? Promise.resolve(commons(it.img)) : it.wiki ? summary(it.wiki).then((x) => x?.thumb ?? null) : undefined;
+  ui.card(it.icon, tx2(it.name), [cat ? `${cat.icon} ${tx2(cat.name)}` : '', L('Sports through time', 'El deporte a través del tiempo')].filter(Boolean).join(' · '), rows, links, notes, image);
+}
+
 export default function register(app: App) {
   APP = app;
-  app.register([heritage, inventionsMap]);
+  app.register([heritage, inventionsMap, sportsMap]);
 }

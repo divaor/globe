@@ -26,8 +26,8 @@ export interface TourStep {
   /** Inside the Earth (v0.32.0): the globe cut open at this stop, peeled down to a layer, one layer outlined. */
   cut?: { peel?: number; focus?: 'crust' | 'upper-mantle' | 'transition-zone' | 'lower-mantle' | 'outer-core' | 'inner-core' };
 }
-/** `group` places the tour in the list: our planet (none), cities through time, history and culture, life through time, games of the world, journeys and trade routes, religions and philosophies, writing and languages, plagues and cures, natural disasters, music and dance, books and writers, or art of the world. */
-export interface Tour { icon: string; en: string; es: string; group?: 'cities' | 'history' | 'life' | 'games' | 'journeys' | 'beliefs' | 'writing' | 'plagues' | 'disasters' | 'music' | 'books' | 'art' | 'inventions' | 'heritage' | 'space' | 'nature'; steps: TourStep[] }
+/** `group` places the tour in the list: our planet (none), cities through time, history and culture, life through time, games of the world, sports through time, journeys and trade routes, religions and philosophies, writing and languages, plagues and cures, natural disasters, music and dance, books and writers, or art of the world. */
+export interface Tour { icon: string; en: string; es: string; group?: 'cities' | 'history' | 'life' | 'games' | 'sports' | 'journeys' | 'beliefs' | 'writing' | 'plagues' | 'disasters' | 'music' | 'books' | 'art' | 'inventions' | 'heritage' | 'space' | 'nature'; steps: TourStep[] }
 
 /** A stop that opens a story step and then flies to [lon, lat, zoom] (null keeps the step's own view). */
 export const at = (story: [StoryKind, string, number], fly: [number, number, number] | null, title_en: string, title_es: string, en: string, es: string): TourStep =>
