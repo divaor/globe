@@ -297,7 +297,7 @@ A backup made as Atlas Globe still opens.
       a "What lived then" button;
     - Companies (founded by then), Masterpieces (made by then and, from v0.67.0, where they were then), Architecture
       (buildings begun by then), World Heritage (the list in that year, those in danger then), Inventions (made by then,
-      the new ones ringed), Who was born here (the people alive then), Botanical gardens (founded by then), Famous trees
+      the new ones ringed), Where sports were born (what had happened by then, the new ones ringed), Who was born here (the people alive then), Botanical gardens (founded by then), Famous trees
       (growing then) and Where our food first grew (crops grown by then, their journeys so far);
     - Earthquakes by depth (those of that year, from 1970), The magnetic Earth (where the poles were, from 1590, and
       their paths), Underground wonders (craters made and mines opened by then; a crater striking then ringed),
@@ -549,6 +549,26 @@ A backup made as Atlas Globe still opens.
   what they are, their periods and rock formations) and **Mines and minerals** (the 3,168 major mineral deposits of
   the world from the USGS, by commodity and coloured by how they formed; a tap says what each holds, opening who mines
   the most and the element in the periodic table).
+- **Sports through time and Sports today (Time travel → Sports through time, v0.73.0):** a new Time travel
+  collection on the ball games and the football family, and how each sport stands today. The 12 stories (187 steps, 596 items)
+  tell the ancient and folk ball games (the Mesoamerican ballgame, cuju, kemari, harpastum, Shrovetide football,
+  calcio storico), how football got its rules (Cambridge, Sheffield, the Freemasons' Tavern, the first FA Cup and
+  internationals, professionalism, the Football League, nets and the penalty), the family tree of the codes (which
+  game split from which, when and why), football conquering the world (from the River Plate to the first World
+  Cup and the Maracanazo), clubs, leagues and cups, women's football (from the munitionettes and the 1921 ban to
+  equal pay and #SeAcabó), the Gaelic games, rugby union, rugby league, American and Canadian football and
+  Australian rules, naming who was kept out and who paid. The picker has two buttons for the map filters:
+  **Where sports were born** (every club, ground, rule book, match and pioneer of the stories where it happened,
+  by sport, kind and period, following the Time machine's date; a tap opens the card and its story) and **Sports
+  today** (a heat map for each of eight sports, from "played: a small community" to "a national passion"; the
+  national leagues, professional, semi-professional or amateur; and the members of the world body; the legend says
+  the world body, whether it is played at the Olympics, since when it is professional and who holds the world
+  title, and a country's card gives its league, when it joined, its best results and a note, Britain's with England,
+  Scotland, Wales and Northern Ireland one by one). Football is drawn for 219 countries, rugby union 131, American
+  football 79, rugby league 57, Gaelic football 41, Australian rules 32, hurling 14, and Canadian football for
+  Canada. Three quizzes (Which sport?, Where is it from? and Which came first in sport?), a Pin it pack
+  (Sport: grounds and clubs) and a guided tour, Where the football codes were born. Bat, stick and racket sports
+  come next, then court, combat, speed and water sports, each joining Sports today.
 - **Deep time (Explore → Deep time, v0.45.0):** the Earth from its first days to today on one animated, interactive
   timeline, joined with the plate tectonics of Pangea to today. The continents move (the plate model back to a
   billion years ago, an impression before that), and the planet's look changes with time: a magma ocean, an orange
@@ -765,6 +785,12 @@ A backup made as Atlas Globe still opens.
     why it stayed away (Kazakhstan in 1980: part of the Soviet Union's team). Also the Women's World Cup from the
     1921 ban, a century of boycotts and bans, the Tour de France and the marathon, from Marathon to the first
     race under two hours.
+  - Sports through time: 12 stories, 187 steps and 596 items. The ancient and folk ball games, how football got its rules,
+    the family tree of the football codes, football conquering the world, clubs, leagues and cups, women's
+    football, the Gaelic games, rugby union, rugby league, American and Canadian football and Australian rules.
+    Each item is coloured by its sport (Ancient and folk ball games, football, rugby union, rugby league, American
+    and Canadian football, Australian rules, Gaelic football, hurling and camogie). The Sports today filter, a
+    heat map of how each sport stands now, opens from the picker.
   - Journeys and trade routes: 14 stories, 216 steps and 627 items. Each step draws the next stretch of the
     journey, with the traveller (a ship, a caravan, a sledge) moving along it, and the way already travelled
     stays on the map as a faded trail; sea routes are dashed and kept at sea. The journeys of Xuanzang, Marco

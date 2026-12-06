@@ -16,7 +16,7 @@ export const SUBJECTS: Record<Subject, { icon: string; en: string; es: string; c
   culture: { icon: '🎨', en: 'Arts and culture', es: 'Arte y cultura', quizzes: ['dish', 'faith', 'listen', 'opening', 'artist', 'site', 'museum'] },
   languages: { icon: '🗣️', en: 'Languages', es: 'Lenguas', ctx: 'languages and scripts, a field of study', quizzes: ['script', 'family'] },
   science: { icon: '🔬', en: 'Science and nature', es: 'Ciencia y naturaleza', quizzes: ['period', 'plague', 'disaster', 'inventor', 'world', 'landed', 'constellation', 'element', 'habitat', 'lives', 'grows', 'season'] },
-  sport: { icon: '🏅', en: 'Sport', es: 'Deporte', quizzes: ['champion'] },
+  sport: { icon: '🏅', en: 'Sport', es: 'Deporte', quizzes: ['champion', 'sport', 'sportfrom', 'sportorder'] },
 };
 export const subjectOf = (kind: string): Subject | null => (Object.keys(SUBJECTS) as Subject[]).find((s) => SUBJECTS[s].quizzes.includes(kind)) ?? null;
 

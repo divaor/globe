@@ -1,6 +1,6 @@
 # Eras and ideas, Food through time, Great structures, Peoples and civilizations, Life through time, Games of the world, Journeys and trade routes, Religions and philosophies, Writing and languages, Plagues and cures, Natural disasters: authoring guide
 
-Eleven time-travel collections share the story format of Wars and conquests:
+Twelve time-travel collections share the story format of Wars and conquests:
 
 | Collection | Folder | What a story shows |
 |---|---|---|
@@ -10,6 +10,7 @@ Eleven time-travel collections share the story format of Wars and conquests:
 | Peoples and civilizations | `scripts/data/people/` | human origins and migrations, and where civilizations rose and fell, with their capitals, works and what remains |
 | Life through time | `scripts/data/life/` | the story of life on the drifting continents: first life, fossils, extinctions, dinosaurs, mammals, the Ice Age, tamed animals, species then and now (see [Life through time](#life-through-time) below) |
 | Games of the world | `scripts/data/games/` | every Summer and Winter Olympics and every men's and women's World Cup, with the countries that took part, medals, champions and boycotts; the Tour de France and the great marathons (see [Games of the world](#games-of-the-world) below) |
+| Sports through time | `scripts/data/sports/` | how the world's sports began and changed: the ancient and folk ball games, the first written rules, clubs, leagues and governing bodies, the trophies, the women who fought to play, and how one game split into many (see [Sports through time](#sports-through-time) below) |
 | Journeys and trade routes | `scripts/data/journeys/` | great journeys followed leg by leg (Marco Polo, Ibn Battuta, Zheng He, Cook, the race to the Poles...) and the trade routes that carried silk, spices, gold, salt and silver, and enslaved people across the Atlantic (see [Journeys and trade routes](#journeys-and-trade-routes) below) |
 | Religions and philosophies | `scripts/data/beliefs/` | where faiths and schools of thought began and how they spread, told neutrally: founders and teachers, sacred places, texts, missions and pilgrimages, councils and reforms, persecutions, and where each is followed today (see [Religions and philosophies](#religions-and-philosophies) below) |
 | Writing and languages | `scripts/data/writing/` | the separate inventions of writing, how scripts spread and changed, the people who made and deciphered them, and how the great language families spread (see [Writing and languages](#writing-and-languages) below) |
@@ -97,6 +98,10 @@ across all of them.
 - **Games:** summer, winter, football (the host markers of the Olympics and World Cups), athlete (athletes and
   players), moment (a famous moment: a race, a goal, a ceremony), protest (protests, boycotts and bans), venue
   (stadiums, courses), cycling, running, ancient (the games of Olympia and other ancient games).
+- **Sports:** one category per sport, so the map and the quizzes can tell them apart: ancient (ancient and folk ball
+  games), football (association football, soccer), rugby (rugby union), league (rugby league), gridiron (American
+  football), canadian (Canadian football), aussie (Australian rules football), gaelic (Gaelic football), hurling
+  (hurling and camogie). Later releases add the bat, stick and racket sports and the others.
 - **Journeys:** traveller (explorers, merchants, pilgrims, sailors, guides), city (cities and courts), port, caravan
   (oases, caravanserais, desert and mountain stations), ship (ships and fleets), goods (silk, spices, gold, salt,
   silver, porcelain...), encounter (peoples and rulers met), discovery (discoveries and science), book (the books
@@ -235,6 +240,40 @@ World Cup names it with `"games"`, and the build adds the rest from Wikipedia's 
   exclusion, the 1968 protests and the Tlatelolco massacre, the Munich massacre, doping scandals as the
   sources state them (bans, stripped medals), women's long fight to compete, and the workers who died building
   some venues.
+
+## Sports through time
+
+`scripts/data/sports/` tells how the world's sports began and changed. Each story follows one sport, or one turn of
+the story (the ball games of the ancient world, how football split into codes, the women's game).
+
+- **What a story tells:** how the game was played before it had rules, who first wrote them down and where, the first
+  clubs, matches, leagues and governing bodies, the international matches and trophies, how the rules changed and
+  why, professionalism, the women's game, how it spread round the world (`moves`: from the place it was taken from
+  to where it took root, with `by: "sea"` for the long voyages), and where it stands today.
+- **Items** carry the sport as their `cat` (`football`, `rugby`...), whatever they are, and `type` says what:
+  `person` (players, founders, referees, writers of rules; `life`, and `country`: their ISO A3 code), `institution`
+  (a club, a school, a league, a governing body: `date` its founding), `event` (a match, a final, a meeting, a
+  ban, a split), `site` (a ground or stadium: `date` its opening; the venue of a famous match), `work` (a rule book, a
+  famous newspaper letter or report: `by` who wrote it), `place` (a town where a game is played) and `culture` (a
+  people's game as a whole). A trophy is an `event` (its first final) or an `institution` (the competition).
+- **The family tree.** When a game is born from another, say so in the step and draw it: a `move` from where the
+  parent game was played to where the new one began (Rugby School to Montreal and Cambridge, Massachusetts; English
+  schools to Melbourne). The story "One ball, many games" follows every split.
+- **One thing, one id.** The same club, ground, body or person keeps one id in every story: `rugby-school`,
+  `the-football-association`, `freemasons-tavern`, `sheffield-fc`, `fifa`, `world-rugby`, `rugby-football-union`,
+  `george-hotel-huddersfield`, `melbourne-fc`, `melbourne-cricket-ground`, `tom-wills`, `walter-camp`,
+  `gaelic-athletic-association`, `hayes-hotel-thurles`, `michael-cusack`, `william-webb-ellis`, `croke-park`,
+  `wembley-stadium`, `hampden-park`, `estadio-centenario`, `maracana`, `charles-miller`, `alexander-watson-hutton`,
+  `dick-kerr-ladies`, `marn-grook`, `harpastum`, `cuju`, `kemari`, `mesoamerican-ballgame`. People shared with Games
+  of the world keep its ids (`pele`, `jesse-owens`). Each story keeps its own `text`.
+- **Be accurate about legends.** Say what is legend and what is record: William Webb Ellis "taking the ball in his
+  arms" in 1823 rests on one account written in 1876; the claims that cuju, marn grook or the Mesoamerican ballgame
+  were "the first football" are debated. Give the date the sources give and say "about" where they disagree.
+- **Be fair.** Name who was kept out and who paid: women banned from the Football Association's grounds from 1921 to
+  1971, working men's broken-time pay behind rugby's split, colour bars and segregation (the NFL's from 1934 to 1946,
+  apartheid sport and its boycotts), Aboriginal players and racism, Bloody Sunday at Croke Park in 1920, deaths and
+  head injuries (1905 in American football, CTE), and workers who built stadiums. Credit the many places games came
+  from: the Olmec, Maya and Aztec ballgame, China's cuju, Japan's kemari, Aboriginal and Native American games.
 
 ## Journeys and trade routes
 

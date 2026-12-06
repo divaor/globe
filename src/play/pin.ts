@@ -16,7 +16,7 @@ import { saveRun, loadRun, endRun } from './runs';
 import { recordGame, dayKey, type Badge } from '../learn/progress';
 import { L, type PlayHost, type HostGame } from './host';
 
-export type Pack = 'mixed' | 'capitals' | 'heritage' | 'structures' | 'battles' | 'dishes' | 'inventions' | 'museums' | 'masterpieces' | 'animals' | 'trees';
+export type Pack = 'mixed' | 'capitals' | 'heritage' | 'structures' | 'battles' | 'dishes' | 'inventions' | 'museums' | 'masterpieces' | 'animals' | 'trees' | 'sports';
 export const PACKS: [Pack, { en: string; es: string }][] = [
   ['mixed', { en: 'A bit of everything', es: 'Un poco de todo' }], ['capitals', { en: 'Capitals', es: 'Capitales' }],
   ['heritage', { en: 'World Heritage', es: 'Patrimonio de la Humanidad' }], ['structures', { en: 'Great structures', es: 'Grandes construcciones' }],
@@ -25,6 +25,7 @@ export const PACKS: [Pack, { en: string; es: string }][] = [
   ['masterpieces', { en: 'Masterpieces', es: 'Obras maestras' }],
   ['animals', { en: 'Animals (where best to see them)', es: 'Animales (dónde verlos mejor)' }],
   ['trees', { en: 'Famous trees', es: 'Árboles famosos' }],
+  ['sports', { en: 'Sport: grounds and clubs', es: 'Deporte: estadios y clubes' }],
 ];
 /** [name, nombre, lon, lat, icon, note, nota] */
 type Place = [string, string, number, number, string, string, string];

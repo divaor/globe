@@ -1,9 +1,9 @@
 // Pin it's places (v0.25.0): what the game asks you to pin, gathered from the app's own data into one small file
-// (public/data/play/pins.json), so a phone does not load every story to play. Ten packs:
+// (public/data/play/pins.json), so a phone does not load every story to play. Eleven packs:
 // capitals (the app's cities), World Heritage sites (the World Heritage list), great structures, battles (every
 // war in Time travel), dishes, inventions and museums (the stories' items), masterpieces (the art guide's
 // best-known works where they hang today, v0.27.0), animals (each at the best park to see it, v0.30.0) and famous
-// trees (v0.31.0). Each place: its name in English and
+// trees (v0.31.0), and sport's grounds and clubs (v0.73.0). Each place: its name in English and
 // Spanish, where it is, an icon, and what is said after the answer (its country, or the place and date).
 // Usage: node scripts/data/play/build-pins.mjs [--check]
 import fs from 'node:fs';
@@ -48,6 +48,8 @@ packs.structures = items('structures', (x) => x.type === 'structure' || x.type =
 packs.dishes = items('food', (x) => x.type === 'dish');
 packs.inventions = items('inventions', (x) => x.type === 'invention');
 packs.museums = items('art', (x) => x.cat === 'museum' && x.type === 'institution');
+// Sport (v0.73.0): the grounds and stadiums of Sports through time, and its clubs and bodies where they were founded.
+packs.sports = items('sports', (x) => x.type === 'site' || x.type === 'institution');
 // Masterpieces (v0.27.0): the art guide's best-known works where they hang, with the museum and its city.
 {
   const a = read('artguide/collections.json'), g = read('guide/index.json');
