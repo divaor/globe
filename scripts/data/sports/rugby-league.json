@@ -1,0 +1,2952 @@
+{
+  "id": "rugby-league",
+  "name": {
+    "en": "Rugby league",
+    "es": "El rugby league"
+  },
+  "icon": "🏉",
+  "era": "modern",
+  "region": {
+    "en": "Northern England, Australia, New Zealand, France and the Pacific",
+    "es": "El norte de Inglaterra, Australia, Nueva Zelanda, Francia y el Pacífico"
+  },
+  "start": "1893",
+  "end": "2022",
+  "summary": {
+    "en": "How a quarrel over pay for working men's lost wages split rugby in two in 1895, and how the breakaway game of the north of England became rugby league: 13 players, the play-the-ball and limited tackles. It follows the game to Australia, New Zealand, France and Papua New Guinea, through bans, wars over television money and the first World Cups for men, women and wheelchair players.",
+    "es": "Cómo una disputa por pagar a los obreros los salarios que perdían para jugar partió el rugby en dos en 1895, y cómo el juego disidente del norte de Inglaterra se convirtió en el rugby league: 13 jugadores, el play-the-ball y los tackles limitados. Sigue el juego hasta Australia, Nueva Zelanda, Francia y Papúa Nueva Guinea, a través de prohibiciones, guerras por el dinero de la televisión y las primeras Copas del Mundo masculinas, femeninas y en silla de ruedas."
+  },
+  "camera": {
+    "lon": 60,
+    "lat": 20,
+    "zoom": 1.2
+  },
+  "sides": [
+    {
+      "id": "tours",
+      "name": {
+        "en": "Touring teams",
+        "es": "Equipos de gira"
+      },
+      "color": "#c0392b"
+    },
+    {
+      "id": "spread",
+      "name": {
+        "en": "How league spread",
+        "es": "Cómo se difundió el rugby league"
+      },
+      "color": "#1f7a4d"
+    }
+  ],
+  "steps": [
+    {
+      "date": "1893-09-20",
+      "title": {
+        "en": "Broken time",
+        "es": "El tiempo perdido"
+      },
+      "camera": {
+        "lon": -1,
+        "lat": 52.6,
+        "zoom": 5.4
+      },
+      "text": {
+        "en": "Rugby's working-class players in the north could not afford to miss a Saturday's work. In 1893 the RFU voted down 'broken-time' payments to make up their lost wages.",
+        "es": "Los jugadores obreros del norte no podían permitirse perder un sábado de trabajo. En 1893 la RFU rechazó en una votación los pagos por «tiempo perdido» para compensar sus salarios."
+      },
+      "details": {
+        "en": "Rugby football had grown from Rugby School and the other public schools, and the men who ran the Rugby Football Union were mostly middle-class southerners who could afford to play for nothing. But by the 1880s the strongest clubs and the biggest crowds were in Lancashire and Yorkshire, where most players were miners, mill hands and dockers who worked on Saturday mornings. Clubs began quietly to make up the wages they lost, and the RFU hunted down such 'professionalism'. On 20 September 1893, at the Westminster Palace Hotel in London, Yorkshire's J. A. Miller proposed 'that players be allowed compensation for bona fide loss of time'. The RFU's leaders had gathered proxy votes from schools and southern clubs, and the motion was defeated by 282 votes to 136. Over the next two years Huddersfield, Leigh, Salford and Wigan were suspended for paying players, and the leading northern clubs began to plan a competition of their own. Historians such as Tony Collins see the quarrel as one of class as much as of money.",
+        "es": "El rugby había nacido en la escuela de Rugby y en las demás public schools, y los hombres que dirigían la Rugby Football Union eran sobre todo sureños de clase media que podían permitirse jugar gratis. Pero en la década de 1880 los clubes más fuertes y el mayor público estaban en Lancashire y Yorkshire, donde la mayoría de los jugadores eran mineros, obreros textiles y estibadores que trabajaban los sábados por la mañana. Los clubes empezaron a compensarles en secreto los salarios perdidos, y la RFU persiguió ese «profesionalismo». El 20 de septiembre de 1893, en el Westminster Palace Hotel de Londres, J. A. Miller, de Yorkshire, propuso «que se permita a los jugadores una compensación por la pérdida de tiempo de buena fe». Los dirigentes de la RFU habían reunido votos por poder de escuelas y clubes del sur, y la moción fue derrotada por 282 votos contra 136. En los dos años siguientes Huddersfield, Leigh, Salford y Wigan fueron suspendidos por pagar a sus jugadores, y los principales clubes del norte empezaron a planear una competencia propia. Historiadores como Tony Collins ven la pelea como una cuestión de clase tanto como de dinero."
+      },
+      "places": [
+        {
+          "id": "rugby-school",
+          "name": {
+            "en": "Rugby School",
+            "es": "Rugby School"
+          },
+          "type": "institution",
+          "cat": "rugby",
+          "at": [
+            -1.26,
+            52.368
+          ],
+          "date": "1567",
+          "country": "GBR",
+          "place": {
+            "en": "Rugby, Warwickshire, England",
+            "es": "Rugby, Warwickshire, Inglaterra"
+          },
+          "text": {
+            "en": "The boarding school whose football gave rugby its name and its first written rules (1845). Both rugby union and rugby league descend from the game its pupils played.",
+            "es": "El internado cuyo fútbol dio al rugby su nombre y sus primeras reglas escritas (1845). Tanto el rugby union como el rugby league descienden del juego de sus alumnos."
+          },
+          "details": {
+            "en": "Rugby School, founded in 1567, played its own football on its playing field, the Close. In 1845 three pupils wrote down and printed its rules, and old boys carried the game to universities, clubs and towns across Britain and the empire. By the 1870s the game was being played in the industrial towns of the north of England, where it found a new public among working men. The split of 1895 divided that public from the school game: one side kept the name rugby union and its amateur rules, the other became rugby league.",
+            "es": "La escuela de Rugby, fundada en 1567, jugaba su propio fútbol en su campo, el Close. En 1845 tres alumnos escribieron e imprimieron sus reglas, y los exalumnos llevaron el juego a universidades, clubes y ciudades de toda Gran Bretaña y del imperio. En la década de 1870 el juego ya se practicaba en las ciudades industriales del norte de Inglaterra, donde encontró un nuevo público entre los trabajadores. La ruptura de 1895 separó a ese público del juego escolar: un lado conservó el nombre de rugby union y sus reglas amateurs, y el otro se convirtió en el rugby league."
+          },
+          "wiki": {
+            "en": "Rugby School",
+            "es": "Rugby School"
+          }
+        },
+        {
+          "id": "william-webb-ellis",
+          "name": {
+            "en": "William Webb Ellis",
+            "es": "William Webb Ellis"
+          },
+          "type": "person",
+          "cat": "rugby",
+          "at": [
+            -1.2611,
+            52.3673
+          ],
+          "date": "1823",
+          "life": [
+            "1806-11-24",
+            "1872"
+          ],
+          "country": "GBR",
+          "place": {
+            "en": "Rugby School, Rugby, England",
+            "es": "Escuela de Rugby, Rugby, Inglaterra"
+          },
+          "text": {
+            "en": "The Rugby pupil said to have been the first to run with the ball, in 1823. The story is a legend, first told in 1876, and was made official by an inquiry begun in 1895, the year of the split.",
+            "es": "El alumno de Rugby del que se dice que fue el primero en correr con la pelota, en 1823. Es una leyenda, contada por primera vez en 1876 y oficializada por una investigación iniciada en 1895, el año de la ruptura."
+          },
+          "details": {
+            "en": "Webb Ellis never claimed to have invented anything, and he died in 1872. The story of his run was first told by another old boy, Matthew Bloxam, in 1876, and in 1895 the Old Rugbeian Society set up an inquiry that found no witness but declared the story true 'in all probability'. Historians such as Tony Collins see the timing as no accident: just as working men were breaking away to form what became rugby league, the inquiry tied the origins of the game to a public school.",
+            "es": "Webb Ellis nunca afirmó haber inventado nada, y murió en 1872. La historia de su carrera la contó por primera vez otro exalumno, Matthew Bloxam, en 1876, y en 1895 la Old Rugbeian Society abrió una investigación que no encontró ningún testigo, pero declaró la historia cierta «con toda probabilidad». Historiadores como Tony Collins creen que el momento no fue casual: justo cuando los trabajadores se separaban para formar lo que sería el rugby league, la investigación ató los orígenes del juego a una public school."
+          },
+          "wiki": {
+            "en": "William Webb Ellis",
+            "es": "William Webb Ellis"
+          }
+        },
+        {
+          "id": "rugby-football-union",
+          "name": {
+            "en": "Rugby Football Union",
+            "es": "Rugby Football Union"
+          },
+          "type": "institution",
+          "cat": "rugby",
+          "at": [
+            -0.13,
+            51.5077
+          ],
+          "date": "1871-01-26",
+          "country": "GBR",
+          "place": {
+            "en": "Pall Mall Restaurant, Cockspur Street, London",
+            "es": "Pall Mall Restaurant, Cockspur Street, Londres"
+          },
+          "text": {
+            "en": "England's rugby governing body, founded in London in 1871. Its insistence on strict amateurism drove the northern clubs out in 1895.",
+            "es": "El organismo rector del rugby inglés, fundado en Londres en 1871. Su insistencia en un amateurismo estricto expulsó a los clubes del norte en 1895."
+          },
+          "details": {
+            "en": "Twenty-one clubs, most of them from London, founded the RFU at the Pall Mall Restaurant on 26 January 1871. As the game grew in the north, its leaders feared that paying players would hand control to working-class clubs, as had happened in association football, which accepted professionals in 1885. After 1895 the RFU banned for life anyone who played with or against Northern Union clubs, and it kept rugby union amateur until 1995. It is based at Twickenham today.",
+            "es": "Veintiún clubes, la mayoría de Londres, fundaron la RFU en el Pall Mall Restaurant el 26 de enero de 1871. A medida que el juego crecía en el norte, sus dirigentes temían que pagar a los jugadores entregara el control a los clubes obreros, como había pasado en el fútbol, que aceptó a los profesionales en 1885. Después de 1895 la RFU suspendió de por vida a todo el que jugara con clubes de la Northern Union o contra ellos, y mantuvo amateur el rugby union hasta 1995. Hoy tiene su sede en Twickenham."
+          },
+          "wiki": {
+            "en": "Rugby Football Union",
+            "es": "Rugby Football Union"
+          }
+        },
+        {
+          "id": "broken-time-vote-1893",
+          "name": {
+            "en": "The broken-time vote, 1893",
+            "es": "La votación del tiempo perdido, 1893"
+          },
+          "type": "event",
+          "cat": "rugby",
+          "at": [
+            -0.1302,
+            51.4995
+          ],
+          "date": "1893-09-20",
+          "country": "GBR",
+          "place": {
+            "en": "Westminster Palace Hotel, London, England",
+            "es": "Westminster Palace Hotel, Londres, Inglaterra"
+          },
+          "text": {
+            "en": "The RFU general meeting that rejected payments to players for wages lost through playing, by 282 votes to 136. It made the split of 1895 almost certain.",
+            "es": "La asamblea de la RFU que rechazó, por 282 votos contra 136, los pagos a los jugadores por los salarios perdidos al jugar. Hizo casi inevitable la ruptura de 1895."
+          },
+          "details": {
+            "en": "The Yorkshire clubs put the proposal, and the RFU's secretary Rowland Hill and its other leaders led the opposition, arguing that any payment would lead to full professionalism. Hundreds of members attended, more than ever before, and the proxy votes gathered from southern clubs and schools decided the result. Afterwards the RFU tightened its rules against professionalism, and rugby, in the words of one historian, 'descended into open civil war'.",
+            "es": "Los clubes de Yorkshire presentaron la propuesta, y el secretario de la RFU, Rowland Hill, y los demás dirigentes encabezaron la oposición: decían que cualquier pago llevaría al profesionalismo pleno. Asistieron cientos de socios, más que nunca, y los votos por poder reunidos entre clubes y escuelas del sur decidieron el resultado. Después la RFU endureció sus reglas contra el profesionalismo, y el rugby, en palabras de un historiador, «cayó en una guerra civil abierta»."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "Vote",
+                "es": "Votación"
+              },
+              "value": {
+                "en": "282 against, 136 for",
+                "es": "282 en contra, 136 a favor"
+              }
+            }
+          ],
+          "wiki": {
+            "en": "Westminster Palace Hotel",
+            "es": ""
+          }
+        }
+      ]
+    },
+    {
+      "date": "1895-08-29",
+      "title": {
+        "en": "The George Hotel",
+        "es": "El George Hotel"
+      },
+      "camera": {
+        "lon": -1.75,
+        "lat": 53.72,
+        "zoom": 8.5
+      },
+      "text": {
+        "en": "On 29 August 1895, 21 northern clubs met at the George Hotel in Huddersfield and founded the Northern Rugby Football Union, allowing broken-time payments. Rugby union answered with life bans.",
+        "es": "El 29 de agosto de 1895, 21 clubes del norte se reunieron en el George Hotel de Huddersfield y fundaron la Northern Rugby Football Union, que permitía los pagos por tiempo perdido. El rugby union respondió con suspensiones de por vida."
+      },
+      "details": {
+        "en": "The meeting began at 6.30 pm in the George Hotel, chosen because Huddersfield lay roughly halfway between Widnes and Hull. Twelve clubs from Yorkshire and nine from Lancashire voted unanimously to form the Northern Rugby Football Union and to allow 'payment for bona fide broken time only'. Stockport, not present, joined at once; Dewsbury, which had attended, stayed with the RFU. The first matches were played on 7 September, and Manningham, from Bradford, won the first championship. On 19 September the RFU declared that anyone who played with or against a Northern Union club was a professional, banned for life from rugby union. A player from Wyke was banned just for travelling with Brighouse Rangers to a match, and in 1898 Goole was told not to play a charity match against a pantomime troupe because the troupe had once played Batley. More and more clubs crossed over, and in 1898 the Northern Union allowed full professionalism, though players had to hold a job outside the game.",
+        "es": "La reunión empezó a las 18.30 en el George Hotel, elegido porque Huddersfield quedaba más o menos a mitad de camino entre Widnes y Hull. Doce clubes de Yorkshire y nueve de Lancashire votaron por unanimidad formar la Northern Rugby Football Union y permitir el «pago solo por tiempo perdido de buena fe». Stockport, que no estaba presente, se unió enseguida; Dewsbury, que había asistido, se quedó con la RFU. Los primeros partidos se jugaron el 7 de septiembre, y Manningham, de Bradford, ganó el primer campeonato. El 19 de septiembre la RFU declaró que todo el que jugara con un club de la Northern Union o contra él era profesional y quedaba suspendido de por vida del rugby union. A un jugador de Wyke lo suspendieron solo por viajar con el Brighouse Rangers a un partido, y en 1898 a Goole le prohibieron jugar un partido benéfico contra una compañía de pantomima porque esa compañía había jugado una vez contra Batley. Cada vez más clubes se pasaron, y en 1898 la Northern Union permitió el profesionalismo pleno, aunque los jugadores debían tener un empleo fuera del juego."
+      },
+      "places": [
+        {
+          "id": "northern-rugby-football-union",
+          "name": {
+            "en": "Northern Rugby Football Union",
+            "es": "Northern Rugby Football Union"
+          },
+          "type": "institution",
+          "cat": "league",
+          "at": [
+            -1.7834,
+            53.6489
+          ],
+          "date": "1895-08-29",
+          "country": "GBR",
+          "place": {
+            "en": "George Hotel, Huddersfield, England",
+            "es": "George Hotel, Huddersfield, Inglaterra"
+          },
+          "text": {
+            "en": "The breakaway union founded by 21 northern clubs at the George Hotel, Huddersfield, on 29 August 1895, to pay players for lost work. It became the Rugby Football League.",
+            "es": "La unión disidente que fundaron 21 clubes del norte en el George Hotel de Huddersfield el 29 de agosto de 1895, para pagar a los jugadores el trabajo perdido. Se convirtió en la Rugby Football League."
+          },
+          "details": {
+            "en": "The founding clubs were Batley, Bradford, Brighouse Rangers, Broughton Rangers, Dewsbury, Halifax, Huddersfield, Hull, Hunslet, Leeds, Leigh, Liversedge, Manningham, Oldham, Rochdale Hornets, St Helens, Tyldesley, Wakefield Trinity, Warrington, Widnes and Wigan; all but Dewsbury handed in their resignations from the RFU. The Northern Union soon changed the game's rules, cutting teams to 13 in 1906, and renamed itself the Rugby Football League in 1922. The George Hotel, a listed building, still stands in the middle of Huddersfield.",
+            "es": "Los clubes fundadores fueron Batley, Bradford, Brighouse Rangers, Broughton Rangers, Dewsbury, Halifax, Huddersfield, Hull, Hunslet, Leeds, Leigh, Liversedge, Manningham, Oldham, Rochdale Hornets, St Helens, Tyldesley, Wakefield Trinity, Warrington, Widnes y Wigan; todos menos Dewsbury presentaron su renuncia a la RFU. La Northern Union pronto cambió las reglas del juego, redujo los equipos a 13 en 1906 y en 1922 pasó a llamarse Rugby Football League. El George Hotel, un edificio protegido, sigue en pie en el centro de Huddersfield."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "Resolution",
+                "es": "Resolución"
+              },
+              "value": {
+                "en": "'payment for bona fide broken time only'",
+                "es": "«pago solo por tiempo perdido de buena fe»"
+              }
+            },
+            {
+              "label": {
+                "en": "Renamed",
+                "es": "Nuevo nombre"
+              },
+              "value": {
+                "en": "Rugby Football League, 1922",
+                "es": "Rugby Football League, en 1922"
+              }
+            }
+          ],
+          "wiki": {
+            "en": "Rugby Football League",
+            "es": ""
+          }
+        },
+        {
+          "id": "manningham-fc",
+          "name": {
+            "en": "Manningham FC",
+            "es": "Manningham FC (Bradford)"
+          },
+          "type": "institution",
+          "cat": "league",
+          "at": [
+            -1.759,
+            53.8042
+          ],
+          "date": "1880",
+          "country": "GBR",
+          "place": {
+            "en": "Valley Parade, Bradford, England",
+            "es": "Valley Parade, Bradford, Inglaterra"
+          },
+          "text": {
+            "en": "The Bradford club that won the Northern Union's first championship in 1895–96. In 1903 it switched to association football and became Bradford City.",
+            "es": "El club de Bradford que ganó el primer campeonato de la Northern Union en 1895-1896. En 1903 se pasó al fútbol y se convirtió en el Bradford City."
+          },
+          "details": {
+            "en": "Manningham played at Valley Parade and topped a single league of 22 clubs in the Northern Union's first season. Crowds soon fell, and in 1903, short of money, the club gave up rugby for association football, becoming Bradford City, which still plays at Valley Parade. Its story shows how fragile the new professional clubs were, competing for working-class spectators with football.",
+            "es": "Manningham jugaba en Valley Parade y terminó primero en una liga única de 22 clubes en la primera temporada de la Northern Union. El público pronto disminuyó, y en 1903, sin dinero, el club dejó el rugby por el fútbol y se convirtió en el Bradford City, que todavía juega en Valley Parade. Su historia muestra lo frágiles que eran los nuevos clubes profesionales, que competían con el fútbol por el público obrero."
+          },
+          "wiki": {
+            "en": "Manningham F.C.",
+            "es": ""
+          }
+        },
+        {
+          "id": "union-ban-on-league",
+          "name": {
+            "en": "Rugby union's ban on league players",
+            "es": "La prohibición del rugby union a los jugadores de league"
+          },
+          "type": "event",
+          "cat": "rugby",
+          "at": [
+            -0.1276,
+            51.5072
+          ],
+          "date": "1895-09-19",
+          "until": "1995-08-26",
+          "country": "GBR",
+          "place": {
+            "en": "London (RFU), and every rugby union",
+            "es": "Londres (RFU) y todas las uniones de rugby"
+          },
+          "text": {
+            "en": "From September 1895 rugby union banned for life anyone who played with or against Northern Union, later rugby league, teams. The ban lasted a century, until union itself turned professional in 1995.",
+            "es": "Desde septiembre de 1895, el rugby union suspendió de por vida a todo el que jugara con equipos de la Northern Union, luego rugby league, o contra ellos. La prohibición duró un siglo, hasta que el propio rugby union se hizo profesional en 1995."
+          },
+          "details": {
+            "en": "The ban was applied to amateurs as well as professionals, and in some places to boys and to men who had merely tried league. Union players who 'went north' to be paid, many of them Welsh miners and steelworkers, could never return; among them were internationals such as Lewis Jones in 1952, David Watkins in 1967 and Jonathan Davies in 1988. The other union countries kept similar rules, and the British armed forces only allowed league to be played in 1994. When the International Rugby Football Board declared union an open game in August 1995, the bans fell away.",
+            "es": "La prohibición se aplicaba a amateurs y profesionales por igual, y en algunos lugares a chicos y a hombres que solo habían probado el league. Los jugadores de union que «se iban al norte» para cobrar, muchos de ellos mineros y obreros siderúrgicos galeses, no podían volver nunca; entre ellos hubo internacionales como Lewis Jones en 1952, David Watkins en 1967 y Jonathan Davies en 1988. Las demás uniones tenían reglas parecidas, y las fuerzas armadas británicas recién permitieron jugar al league en 1994. Cuando el International Rugby Football Board declaró el rugby union un juego abierto, en agosto de 1995, las prohibiciones cayeron."
+          }
+        }
+      ]
+    },
+    {
+      "date": "1897-04-24",
+      "title": {
+        "en": "The Challenge Cup",
+        "es": "La Challenge Cup"
+      },
+      "camera": {
+        "lon": -1.6,
+        "lat": 53.77,
+        "zoom": 9.5
+      },
+      "text": {
+        "en": "The Northern Union's Challenge Cup began in 1896–97. On 24 April 1897 Batley beat St Helens 10–3 in the first final at Headingley, before 13,492 people.",
+        "es": "La Challenge Cup de la Northern Union empezó en 1896-1897. El 24 de abril de 1897, Batley venció 10-3 a St Helens en la primera final, en Headingley, ante 13 492 personas."
+      },
+      "details": {
+        "en": "Modelled on the FA Cup and the Yorkshire Cup, which had drawn huge crowds before the split, the Challenge Cup was open to senior and junior clubs alike. Batley, the 'Gallant Youths', won the first final at Headingley in Leeds and won the cup again in 1898 and 1901. The same year the Northern Union began to change the game to make it faster and better for paying spectators: in 1897 it abolished the line-out, which usually ended in a scrum, and cut the value of all goals to two points, so that tries, worth three, became the main way to score. In 1898 it allowed full professionalism, with a 'work clause' that required players to have a job besides rugby. The Challenge Cup is the oldest competition in rugby league, and its final is still one of the great days in the sport's calendar.",
+        "es": "Inspirada en la FA Cup y la Yorkshire Cup, que habían atraído multitudes antes de la ruptura, la Challenge Cup estaba abierta a clubes grandes y pequeños. Batley, los «Gallant Youths», ganó la primera final en Headingley, en Leeds, y volvió a ganar la copa en 1898 y 1901. Ese mismo año la Northern Union empezó a cambiar el juego para hacerlo más rápido y atractivo para el público que pagaba: en 1897 eliminó el lateral, que solía terminar en scrum, y bajó a dos puntos el valor de todos los goles, para que los tries, que valían tres, fueran la principal forma de anotar. En 1898 permitió el profesionalismo pleno, con una «cláusula de trabajo» que obligaba a los jugadores a tener un empleo además del rugby. La Challenge Cup es la competencia más antigua del rugby league, y su final sigue siendo una de las grandes fechas del calendario."
+      },
+      "places": [
+        {
+          "id": "challenge-cup",
+          "name": {
+            "en": "Challenge Cup",
+            "es": "Challenge Cup (copa de rugby league)"
+          },
+          "type": "institution",
+          "cat": "league",
+          "at": [
+            -1.581,
+            53.816
+          ],
+          "date": "1896",
+          "country": "GBR",
+          "place": {
+            "en": "Headingley, Leeds, England (first final)",
+            "es": "Headingley, Leeds, Inglaterra (primera final)"
+          },
+          "text": {
+            "en": "Rugby league's knock-out cup, first played in 1896–97. Batley beat St Helens 10–3 in the first final, at Headingley on 24 April 1897.",
+            "es": "La copa por eliminación del rugby league, jugada por primera vez en 1896-1897. Batley venció 10-3 a St Helens en la primera final, en Headingley, el 24 de abril de 1897."
+          },
+          "details": {
+            "en": "The cup drew 52 clubs in its first season, from the Northern Union and the junior leagues. Its finals moved to Wembley in 1929, and it became the one match of the year that took rugby league to London. Wigan have won it more often than anyone. Amateur clubs still enter the early rounds, keeping the old idea that any team might meet the best.",
+            "es": "La copa reunió a 52 clubes en su primera temporada, de la Northern Union y de las ligas menores. Sus finales pasaron a Wembley en 1929, y se convirtió en el único partido del año que llevaba el rugby league a Londres. Wigan la ha ganado más veces que nadie. Los clubes amateurs todavía juegan las primeras rondas, y así se mantiene la vieja idea de que cualquier equipo puede enfrentarse a los mejores."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "First final",
+                "es": "Primera final"
+              },
+              "value": {
+                "en": "Batley 10–3 St Helens, 24 April 1897",
+                "es": "Batley 10-3 St Helens, 24 de abril de 1897"
+              }
+            },
+            {
+              "label": {
+                "en": "Crowd",
+                "es": "Público"
+              },
+              "value": {
+                "en": "13,492",
+                "es": "13 492 personas"
+              }
+            }
+          ],
+          "wiki": {
+            "en": "Challenge Cup",
+            "es": "Challenge Cup (rugby league)"
+          }
+        },
+        {
+          "id": "headingley",
+          "name": {
+            "en": "Headingley Stadium",
+            "es": "Estadio Headingley"
+          },
+          "type": "site",
+          "cat": "league",
+          "at": [
+            -1.5822,
+            53.8169
+          ],
+          "date": "1890",
+          "country": "GBR",
+          "place": {
+            "en": "Headingley, Leeds, England",
+            "es": "Headingley, Leeds, Inglaterra"
+          },
+          "text": {
+            "en": "The Leeds rugby ground, opened in 1890 back to back with a cricket ground. It staged the first Challenge Cup final in 1897 and the first rugby league test, in 1908.",
+            "es": "La cancha de rugby de Leeds, inaugurada en 1890 espalda con espalda con un campo de críquet. Fue sede de la primera final de la Challenge Cup en 1897 y del primer test de rugby league, en 1908."
+          },
+          "details": {
+            "en": "Headingley was built by the Leeds Cricket, Football and Athletic Company, with the rugby and cricket grounds sharing a stand between them. It has been the home of Leeds, now the Leeds Rhinos, since 1890. On 25 January 1908 it staged the first international match of rugby league, the Northern Union against the New Zealand All Golds, won 14–6 by the home side. The cricket ground next door is a famous test cricket venue.",
+            "es": "Headingley lo construyó la Leeds Cricket, Football and Athletic Company, con la cancha de rugby y el campo de críquet compartiendo una tribuna. Es la casa del Leeds, hoy Leeds Rhinos, desde 1890. El 25 de enero de 1908 fue sede del primer partido internacional de rugby league, la Northern Union contra los All Golds de Nueva Zelanda, que ganaron los locales 14-6. El campo de críquet vecino es una famosa sede de test matches de críquet."
+          },
+          "wiki": {
+            "en": "Headingley Rugby Stadium",
+            "es": ""
+          }
+        },
+        {
+          "id": "batley",
+          "name": {
+            "en": "Batley",
+            "es": "Batley (los Bulldogs)"
+          },
+          "type": "institution",
+          "cat": "league",
+          "at": [
+            -1.6317,
+            53.7072
+          ],
+          "date": "1880",
+          "country": "GBR",
+          "place": {
+            "en": "Mount Pleasant, Batley, England",
+            "es": "Mount Pleasant, Batley, Inglaterra"
+          },
+          "text": {
+            "en": "The Yorkshire club, the 'Gallant Youths', that won the first Challenge Cup in 1897 and two more by 1901. It still plays at Mount Pleasant.",
+            "es": "El club de Yorkshire, los «Gallant Youths», que ganó la primera Challenge Cup en 1897 y dos más hasta 1901. Todavía juega en Mount Pleasant."
+          },
+          "details": {
+            "en": "Batley, a wool town near Leeds, was one of the 21 founders of the Northern Union. Its team of the 1890s, nicknamed the Gallant Youths, was the first great cup side of rugby league. Its ground, Mount Pleasant, is known for its steep slope. Batley beat St Helens 10–3 in the first Challenge Cup final, in 1897, and won the cup again in 1898 and 1901. Today the club, called the Batley Bulldogs, plays below the top division.",
+            "es": "Batley, un pueblo lanero cerca de Leeds, fue uno de los 21 fundadores de la Northern Union. Su equipo de la década de 1890, apodado los Gallant Youths, fue el primer gran equipo de copa del rugby league. Su cancha, Mount Pleasant, es conocida por su fuerte pendiente. Batley venció 10-3 a St Helens en la primera final de la Challenge Cup, en 1897, y volvió a ganar la copa en 1898 y 1901. Hoy el club, llamado Batley Bulldogs, juega por debajo de la primera división."
+          },
+          "wiki": {
+            "en": "Batley Bulldogs",
+            "es": ""
+          }
+        }
+      ]
+    },
+    {
+      "date": "1906-06-12",
+      "title": {
+        "en": "Thirteen a side",
+        "es": "Trece por lado"
+      },
+      "camera": {
+        "lon": -1.66,
+        "lat": 53.71,
+        "zoom": 9.5
+      },
+      "text": {
+        "en": "In June 1906 the Northern Union cut teams from 15 to 13 and replaced the scrum after every tackle with the play-the-ball. Rugby league had become a game of its own.",
+        "es": "En junio de 1906 la Northern Union redujo los equipos de 15 a 13 jugadores y reemplazó el scrum después de cada tackle por el play-the-ball. El rugby league ya era un juego propio."
+      },
+      "details": {
+        "en": "Crowds had fallen as matches got bogged down in scrums and mauls. At the Northern Union's annual meeting in June 1906, Warrington, seconded by Leigh, proposed playing 13 a side, and the motion was carried by 43 votes to 18. Warrington's Harry Ashton argued that it would make a better game and save many clubs 'around £100 a year in wages'. The same year the play-the-ball was brought in: a tackled player got to his feet and played the ball back with his foot to a team-mate, instead of a scrum forming after every completed tackle. The game became faster and more open, with more running and more tries. In 1907–08 Hunslet, captained by Albert Goldthorpe, became the first club to win 'All Four Cups': the Challenge Cup, the championship, the Yorkshire Cup and the Yorkshire League.",
+        "es": "El público había disminuido porque los partidos se estancaban en scrums y mauls. En la asamblea anual de la Northern Union de junio de 1906, Warrington, con el apoyo de Leigh, propuso jugar con 13 por lado, y la moción se aprobó por 43 votos contra 18. Harry Ashton, de Warrington, sostuvo que daría un juego mejor y ahorraría a muchos clubes «unas 100 libras al año en salarios». Ese mismo año se introdujo el play-the-ball: el jugador tackleado se levantaba y jugaba la pelota hacia atrás con el pie a un compañero, en lugar de formarse un scrum tras cada tackle. El juego se volvió más rápido y abierto, con más carreras y más tries. En 1907-1908 Hunslet, capitaneado por Albert Goldthorpe, fue el primer club en ganar las «cuatro copas»: la Challenge Cup, el campeonato, la Yorkshire Cup y la liga de Yorkshire."
+      },
+      "places": [
+        {
+          "id": "thirteen-a-side-1906",
+          "name": {
+            "en": "Thirteen a side, 1906",
+            "es": "Trece por lado, 1906"
+          },
+          "type": "event",
+          "cat": "league",
+          "at": [
+            -1.784,
+            53.6494
+          ],
+          "date": "1906-06-12",
+          "country": "GBR",
+          "place": {
+            "en": "George Hotel, Huddersfield, England",
+            "es": "George Hotel, Huddersfield, Inglaterra"
+          },
+          "text": {
+            "en": "The Northern Union's annual meeting of June 1906 voted 43–18 to play 13 a side; with the play-the-ball, brought in the same year, it made rugby league a separate game.",
+            "es": "La asamblea anual de la Northern Union de junio de 1906 votó 43-18 jugar con 13 por lado; junto con el play-the-ball, introducido ese mismo año, convirtió al rugby league en un juego distinto."
+          },
+          "details": {
+            "en": "Earlier proposals for 12 a side had failed. The 13-a-side game dropped two forwards, leaving six in the scrum, and gave more space to the backs. The play-the-ball turned the tackle into a restart rather than a stoppage, and the problem it created, a team able to keep the ball indefinitely, would only be solved by the limited-tackle rule in 1966. Rugby union, meanwhile, kept 15 players and its rucks and mauls.",
+            "es": "Las propuestas anteriores de jugar con 12 habían fracasado. El juego de 13 eliminó a dos forwards, dejó seis en el scrum y dio más espacio a los backs. El play-the-ball convirtió el tackle en un reinicio en lugar de una detención, y el problema que creó, un equipo capaz de quedarse con la pelota indefinidamente, recién se resolvería con la regla de los tackles limitados en 1966. El rugby union, mientras tanto, conservó a sus 15 jugadores y sus rucks y mauls."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "Vote",
+                "es": "Votación"
+              },
+              "value": {
+                "en": "43 to 18",
+                "es": "43 a 18"
+              }
+            }
+          ],
+          "wiki": {
+            "en": "George Hotel, Huddersfield",
+            "es": ""
+          }
+        },
+        {
+          "id": "hunslet-fc",
+          "name": {
+            "en": "Hunslet FC",
+            "es": "Hunslet FC (Leeds)"
+          },
+          "type": "institution",
+          "cat": "league",
+          "at": [
+            -1.5423,
+            53.7696
+          ],
+          "date": "1883",
+          "country": "GBR",
+          "place": {
+            "en": "Parkside, Hunslet, Leeds, England",
+            "es": "Parkside, Hunslet, Leeds, Inglaterra"
+          },
+          "text": {
+            "en": "The club from Hunslet, a working-class district of Leeds, that in 1907–08 became the first to win rugby league's 'All Four Cups'.",
+            "es": "El club de Hunslet, un barrio obrero de Leeds, que en 1907-1908 fue el primero en ganar las «cuatro copas» del rugby league."
+          },
+          "details": {
+            "en": "Hunslet was one of the founders of the Northern Union and played at Parkside from 1888. Its pack in the All Four Cups season was nicknamed 'the Terrible Six'. The club sold Parkside and was wound up in 1973, a sign of hard times for league in the industrial north; a new Hunslet club was formed at once and still plays in south Leeds.",
+            "es": "Hunslet fue uno de los fundadores de la Northern Union y jugó en Parkside desde 1888. Su línea de forwards en la temporada de las cuatro copas recibió el apodo de «los Seis Terribles». El club vendió Parkside y se disolvió en 1973, una señal de los tiempos difíciles del league en el norte industrial; enseguida se formó un nuevo club de Hunslet, que todavía juega en el sur de Leeds."
+          },
+          "wiki": {
+            "en": "Hunslet F.C.",
+            "es": ""
+          }
+        },
+        {
+          "id": "albert-goldthorpe",
+          "name": {
+            "en": "Albert Goldthorpe",
+            "es": "Albert Goldthorpe"
+          },
+          "type": "person",
+          "cat": "league",
+          "at": [
+            -1.541,
+            53.7703
+          ],
+          "date": "1907",
+          "life": [
+            "1871-11-03",
+            "1943-01-08"
+          ],
+          "country": "GBR",
+          "place": {
+            "en": "Hunslet, Leeds, England",
+            "es": "Hunslet, Leeds, Inglaterra"
+          },
+          "text": {
+            "en": "Hunslet's captain and goal-kicker, 'Ahr Albert', who led the club to All Four Cups in 1907–08.",
+            "es": "El capitán y pateador de Hunslet, «Ahr Albert», que llevó al club a ganar las cuatro copas en 1907-1908."
+          },
+          "details": {
+            "en": "Goldthorpe played for Hunslet for more than 20 years, before and after the split of 1895, and was famous for his drop goals and his kicking. In 1907–08 he captained the Hunslet side that won all four cups open to it, and became the first player to kick 100 goals in a season. Since 2008 the Albert Goldthorpe Medal has been awarded to the best player of each Super League season.",
+            "es": "Goldthorpe jugó para Hunslet más de 20 años, antes y después de la ruptura de 1895, y era famoso por sus drops y sus patadas. En 1907-1908 capitaneó al equipo de Hunslet que ganó las cuatro copas que disputó, y fue el primer jugador en convertir 100 goles en una temporada. Desde 2008 la Medalla Albert Goldthorpe se entrega al mejor jugador de cada temporada de la Super League."
+          },
+          "wiki": {
+            "en": "Albert Goldthorpe",
+            "es": ""
+          }
+        }
+      ]
+    },
+    {
+      "date": "1907-10",
+      "title": {
+        "en": "The All Golds",
+        "es": "Los All Golds"
+      },
+      "camera": {
+        "lon": 110,
+        "lat": -5,
+        "zoom": 1
+      },
+      "text": {
+        "en": "In 1907 a professional New Zealand team, the 'All Golds', played in Sydney and then toured Britain, carrying the Northern Union game back to Australasia. They won the test series 2–1.",
+        "es": "En 1907 un equipo profesional neozelandés, los «All Golds», jugó en Sídney y luego recorrió Gran Bretaña, y llevó de vuelta a Australasia el juego de la Northern Union. Ganaron la serie de tests 2-1."
+      },
+      "details": {
+        "en": "The idea came from Albert Baskerville, a Wellington post office clerk, who saw that the Originals' tour of 1905 had made a fortune for everyone except the players. He signed up some of New Zealand's best players, among them several Originals, for a tour whose profits they would share; critics called them the 'All Golds', a jibe at their pay and a play on All Blacks. In August 1907 they played three matches in Sydney against a New South Wales team, under union rules, which helped launch league in Australia, and they recruited the Australian star Dally Messenger. They stopped to play in Ceylon on the way and reached England in the autumn. They learned the Northern Union rules quickly: after losing the first test 14–6 at Headingley, they won 18–6 at Stamford Bridge in London and 8–5 at Cheltenham. On the way home, in May 1908, Baskerville died of pneumonia in Brisbane, aged 25. Back in New Zealand the players founded clubs and the game took root, though union remained the national sport.",
+        "es": "La idea fue de Albert Baskerville, un empleado del correo de Wellington, que vio que la gira de los Originals de 1905 había dado una fortuna a todos menos a los jugadores. Contrató a algunos de los mejores jugadores de Nueva Zelanda, entre ellos varios Originals, para una gira cuyas ganancias compartirían; los críticos los llamaron los «All Golds», una burla por el dinero y un juego de palabras con All Blacks. En agosto de 1907 jugaron tres partidos en Sídney contra un equipo de Nueva Gales del Sur, con reglas de union, que ayudaron a lanzar el league en Australia, y sumaron a la estrella australiana Dally Messenger. Se detuvieron a jugar en Ceilán por el camino y llegaron a Inglaterra en otoño. Aprendieron rápido las reglas de la Northern Union: tras perder el primer test 14-6 en Headingley, ganaron 18-6 en Stamford Bridge, Londres, y 8-5 en Cheltenham. En el viaje de vuelta, en mayo de 1908, Baskerville murió de neumonía en Brisbane, a los 25 años. De regreso en Nueva Zelanda los jugadores fundaron clubes y el juego echó raíces, aunque el union siguió siendo el deporte nacional."
+      },
+      "moves": [
+        {
+          "side": "tours",
+          "path": [
+            [
+              174.83,
+              -41.37
+            ],
+            [
+              174.6,
+              -41.42
+            ],
+            [
+              174.45,
+              -41.25
+            ],
+            [
+              174.35,
+              -40.9
+            ],
+            [
+              173,
+              -40.2
+            ],
+            [
+              160,
+              -36.5
+            ],
+            [
+              151.35,
+              -33.84
+            ],
+            [
+              151.27,
+              -33.84
+            ]
+          ],
+          "by": "sea",
+          "label": {
+            "en": "All Golds to Sydney, 1907",
+            "es": "Los All Golds a Sídney, 1907"
+          }
+        },
+        {
+          "side": "tours",
+          "path": [
+            [
+              151.27,
+              -33.84
+            ],
+            [
+              151.4,
+              -34.2
+            ],
+            [
+              150.5,
+              -36.5
+            ],
+            [
+              150.2,
+              -37.6
+            ],
+            [
+              148.5,
+              -38.3
+            ],
+            [
+              146.6,
+              -39.4
+            ],
+            [
+              144.6,
+              -38.6
+            ],
+            [
+              143.5,
+              -39.1
+            ],
+            [
+              141,
+              -39
+            ],
+            [
+              136,
+              -36.4
+            ],
+            [
+              118,
+              -35.4
+            ],
+            [
+              114.6,
+              -34.8
+            ],
+            [
+              110,
+              -30
+            ],
+            [
+              80.5,
+              5.5
+            ],
+            [
+              79.95,
+              6
+            ],
+            [
+              79.6,
+              6.7
+            ],
+            [
+              79.84,
+              6.95
+            ],
+            [
+              79.6,
+              6.7
+            ],
+            [
+              76,
+              8
+            ],
+            [
+              65,
+              10
+            ],
+            [
+              53,
+              14
+            ],
+            [
+              51,
+              12.6
+            ],
+            [
+              45,
+              12.5
+            ],
+            [
+              43.35,
+              12.55
+            ],
+            [
+              42,
+              15
+            ],
+            [
+              38,
+              21
+            ],
+            [
+              35,
+              26
+            ],
+            [
+              34.1,
+              27.4
+            ],
+            [
+              33.75,
+              27.85
+            ],
+            [
+              33.35,
+              28.3
+            ],
+            [
+              33.1,
+              28.7
+            ],
+            [
+              32.8,
+              29.15
+            ],
+            [
+              32.57,
+              29.6
+            ],
+            [
+              32.55,
+              29.9
+            ]
+          ],
+          "by": "sea",
+          "label": {
+            "en": "All Golds to Britain",
+            "es": "Los All Golds a Gran Bretaña"
+          }
+        },
+        {
+          "side": "tours",
+          "path": [
+            [
+              32.3,
+              31.3
+            ],
+            [
+              28,
+              32.5
+            ],
+            [
+              22,
+              34
+            ],
+            [
+              15,
+              35.2
+            ],
+            [
+              11.5,
+              37.2
+            ],
+            [
+              9,
+              38.3
+            ],
+            [
+              5,
+              37.5
+            ],
+            [
+              -2.5,
+              36.2
+            ],
+            [
+              -5.6,
+              35.95
+            ],
+            [
+              -9.3,
+              36.8
+            ],
+            [
+              -9.8,
+              38.5
+            ],
+            [
+              -10,
+              42.5
+            ],
+            [
+              -9.8,
+              44
+            ],
+            [
+              -5.5,
+              48.5
+            ],
+            [
+              -3,
+              49.9
+            ],
+            [
+              -0.5,
+              50.4
+            ],
+            [
+              1,
+              50.8
+            ],
+            [
+              1.5,
+              51.05
+            ],
+            [
+              1.6,
+              51.4
+            ],
+            [
+              0.6,
+              51.48
+            ]
+          ],
+          "by": "sea"
+        }
+      ],
+      "places": [
+        {
+          "id": "all-golds-1907",
+          "name": {
+            "en": "The All Golds, 1907–08",
+            "es": "Los All Golds, 1907-1908"
+          },
+          "type": "event",
+          "cat": "league",
+          "at": [
+            174.7772,
+            -41.2889
+          ],
+          "date": "1907-08",
+          "end": "1908-06",
+          "country": "NZL",
+          "place": {
+            "en": "New Zealand, Australia and Britain (from Wellington)",
+            "es": "Nueva Zelanda, Australia y Gran Bretaña (desde Wellington)"
+          },
+          "text": {
+            "en": "New Zealand's first professional rugby team, which toured Australia and Britain in 1907–08 and spread the Northern Union game to the southern hemisphere.",
+            "es": "El primer equipo profesional de rugby de Nueva Zelanda, que recorrió Australia y Gran Bretaña en 1907-1908 y difundió el juego de la Northern Union en el hemisferio sur."
+          },
+          "details": {
+            "en": "The tour was guaranteed by the Northern Union, and each player put in money to be repaid from the profits. The team played dozens of matches in England and Wales from October 1907 to February 1908, drawing big crowds in the northern towns, and won the first ever rugby league test series. The New Zealand union banned the players for life. On the way home the All Golds played in Australia, where the new league was starting, and in 1908 the first rugby league matches were played in New Zealand.",
+            "es": "La gira la garantizó la Northern Union, y cada jugador puso dinero que se le devolvería de las ganancias. El equipo jugó decenas de partidos en Inglaterra y Gales de octubre de 1907 a febrero de 1908, atrajo multitudes en las ciudades del norte y ganó la primera serie de tests de la historia del rugby league. La unión neozelandesa suspendió de por vida a los jugadores. En el viaje de vuelta los All Golds jugaron en Australia, donde empezaba la nueva liga, y en 1908 se jugaron los primeros partidos de rugby league en Nueva Zelanda."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "Test series v the Northern Union",
+                "es": "Serie de tests contra la Northern Union"
+              },
+              "value": {
+                "en": "won 2–1 (14–6 loss at Headingley, 18–6 and 8–5 wins)",
+                "es": "ganada 2-1 (derrota 14-6 en Headingley, victorias 18-6 y 8-5)"
+              }
+            }
+          ],
+          "wiki": {
+            "en": "1907–08 New Zealand rugby tour of Australia and Great Britain",
+            "es": ""
+          }
+        },
+        {
+          "id": "albert-baskerville",
+          "name": {
+            "en": "Albert Baskerville",
+            "es": "Albert Baskerville"
+          },
+          "type": "person",
+          "cat": "league",
+          "at": [
+            174.7785,
+            -41.2878
+          ],
+          "date": "1907",
+          "life": [
+            "1883-01-15",
+            "1908-05-20"
+          ],
+          "country": "NZL",
+          "place": {
+            "en": "Wellington, New Zealand",
+            "es": "Wellington, Nueva Zelanda"
+          },
+          "text": {
+            "en": "The Wellington postal clerk who organised the All Golds tour of 1907–08. He died of pneumonia in Brisbane on the way home, aged 25.",
+            "es": "El empleado de correos de Wellington que organizó la gira de los All Golds de 1907-1908. Murió de neumonía en Brisbane en el viaje de vuelta, a los 25 años."
+          },
+          "details": {
+            "en": "Baskerville wrote to the Northern Union, which agreed to guarantee a tour, and secretly gathered players for it. He fell ill in Brisbane during the tour’s Australian matches in May 1908 and died within days. The players gave his mother a share of the profits. He is buried at Karori Cemetery in Wellington, and is remembered as the founder of rugby league in New Zealand.",
+            "es": "Baskerville escribió a la Northern Union, que aceptó garantizar una gira, y reunió en secreto a los jugadores. Se enfermó en Brisbane durante los partidos de la gira en Australia, en mayo de 1908, y murió en pocos días. Los jugadores dieron a su madre una parte de las ganancias. Está enterrado en el cementerio de Karori, en Wellington, y se lo recuerda como el fundador del rugby league en Nueva Zelanda."
+          },
+          "wiki": {
+            "en": "Albert Henry Baskerville",
+            "es": ""
+          }
+        },
+        {
+          "id": "dally-messenger",
+          "name": {
+            "en": "Dally Messenger",
+            "es": "Dally Messenger"
+          },
+          "type": "person",
+          "cat": "league",
+          "at": [
+            151.2247,
+            -33.8917
+          ],
+          "date": "1907-08",
+          "life": [
+            "1883-04-12",
+            "1959-11-24"
+          ],
+          "country": "AUS",
+          "place": {
+            "en": "Sydney, Australia",
+            "es": "Sídney, Australia"
+          },
+          "text": {
+            "en": "Australia's greatest rugby star of the 1900s, who switched to league in 1907, toured Britain with the All Golds and the first Kangaroos, and gave his name to the NRL's player-of-the-year medal.",
+            "es": "La mayor estrella del rugby australiano de la década de 1900, que se pasó al league en 1907, recorrió Gran Bretaña con los All Golds y con los primeros Kangaroos, y dio su nombre a la medalla al mejor jugador del año de la NRL."
+          },
+          "details": {
+            "en": "Herbert Henry 'Dally' Messenger was a brilliant runner and goal-kicker for Eastern Suburbs in union. His decision to play for New South Wales against the All Golds in August 1907 gave the new league instant credibility, and the New Zealanders took him to Britain as a guest. He then played for Eastern Suburbs in the first New South Wales premiership in 1908 and toured Britain with the first Kangaroos. The Dally M Medal, the award for the best player in the NRL, has been named after him since 1980.",
+            "es": "Herbert Henry «Dally» Messenger era un corredor y pateador brillante del Eastern Suburbs en el union. Su decisión de jugar para Nueva Gales del Sur contra los All Golds en agosto de 1907 dio credibilidad inmediata a la nueva liga, y los neozelandeses lo llevaron a Gran Bretaña como invitado. Después jugó para el Eastern Suburbs en el primer campeonato de Nueva Gales del Sur, en 1908, y recorrió Gran Bretaña con los primeros Kangaroos. La Medalla Dally M, el premio al mejor jugador de la NRL, lleva su nombre desde 1980."
+          },
+          "wiki": {
+            "en": "Dally Messenger",
+            "es": ""
+          }
+        }
+      ]
+    },
+    {
+      "date": "1908-04-20",
+      "title": {
+        "en": "League in Australia",
+        "es": "El rugby league en Australia"
+      },
+      "camera": {
+        "lon": 100,
+        "lat": -5,
+        "zoom": 1
+      },
+      "text": {
+        "en": "Sydney's rugby players, angry at the amateur union's treatment of the injured, formed the New South Wales Rugby League. Its first season began on 20 April 1908, and that year the first Kangaroos toured Britain.",
+        "es": "Los jugadores de rugby de Sídney, enojados por el trato de la unión amateur a los lesionados, formaron la New South Wales Rugby League. Su primera temporada empezó el 20 de abril de 1908, y ese año los primeros Kangaroos recorrieron Gran Bretaña."
+      },
+      "details": {
+        "en": "In 1907 Alex Burdon, a forward from Glebe, broke his shoulder playing for New South Wales and got no help from the amateur union with his lost wages or medical bills. The case became a cause. On 8 August 1907, at Bateman's Crystal Hotel in George Street, the cricketer Victor Trumper, the businessman James Giltinan and the politician Henry Hoyle formed the New South Wales Rugby Football League, promising players insurance and pay for time lost. After the All Golds' matches in Sydney that month, clubs were formed across the city, and the first round of the premiership was played on 20 April 1908. South Sydney won the first title, beating Eastern Suburbs 14–12 in the final. Queensland formed its own league in 1908. The first Kangaroos sailed for Britain that year; they drew the first test 22–22 at Park Royal in London on 12 December 1908, but lost the series and most of their money. Within a few years league had overtaken union as the main winter game in both states.",
+        "es": "En 1907 Alex Burdon, un forward de Glebe, se rompió el hombro jugando para Nueva Gales del Sur y no recibió ayuda de la unión amateur por sus salarios perdidos ni por sus gastos médicos. El caso se convirtió en una causa. El 8 de agosto de 1907, en el Bateman’s Crystal Hotel de George Street, el jugador de críquet Victor Trumper, el empresario James Giltinan y el político Henry Hoyle formaron la New South Wales Rugby Football League, que prometía a los jugadores un seguro y pago por el tiempo perdido. Después de los partidos de los All Golds en Sídney ese mes, se formaron clubes en toda la ciudad, y la primera fecha del campeonato se jugó el 20 de abril de 1908. South Sydney ganó el primer título al vencer 14-12 a Eastern Suburbs en la final. Queensland formó su propia liga en 1908. Los primeros Kangaroos zarparon ese año hacia Gran Bretaña; empataron 22-22 el primer test en Park Royal, Londres, el 12 de diciembre de 1908, pero perdieron la serie y casi todo su dinero. En pocos años el league superó al union como principal deporte de invierno en ambos estados."
+      },
+      "moves": [
+        {
+          "side": "tours",
+          "path": [
+            [
+              151.27,
+              -33.84
+            ],
+            [
+              151.4,
+              -34.2
+            ],
+            [
+              150.5,
+              -36.5
+            ],
+            [
+              150.2,
+              -37.6
+            ],
+            [
+              148.5,
+              -38.3
+            ],
+            [
+              146.6,
+              -39.4
+            ],
+            [
+              144.6,
+              -38.6
+            ],
+            [
+              143.5,
+              -39.1
+            ],
+            [
+              141,
+              -39
+            ],
+            [
+              136,
+              -36.4
+            ],
+            [
+              118,
+              -35.4
+            ],
+            [
+              114.6,
+              -34.8
+            ],
+            [
+              110,
+              -30
+            ],
+            [
+              80.5,
+              5.5
+            ],
+            [
+              79.95,
+              6
+            ],
+            [
+              79.6,
+              6.7
+            ],
+            [
+              79.84,
+              6.95
+            ],
+            [
+              79.6,
+              6.7
+            ],
+            [
+              76,
+              8
+            ],
+            [
+              65,
+              10
+            ],
+            [
+              53,
+              14
+            ],
+            [
+              51,
+              12.6
+            ],
+            [
+              45,
+              12.5
+            ],
+            [
+              43.35,
+              12.55
+            ],
+            [
+              42,
+              15
+            ],
+            [
+              38,
+              21
+            ],
+            [
+              35,
+              26
+            ],
+            [
+              34.1,
+              27.4
+            ],
+            [
+              33.75,
+              27.85
+            ],
+            [
+              33.35,
+              28.3
+            ],
+            [
+              33.1,
+              28.7
+            ],
+            [
+              32.8,
+              29.15
+            ],
+            [
+              32.57,
+              29.6
+            ],
+            [
+              32.55,
+              29.9
+            ]
+          ],
+          "by": "sea",
+          "label": {
+            "en": "First Kangaroos, 1908",
+            "es": "Primeros Kangaroos, 1908"
+          }
+        },
+        {
+          "side": "tours",
+          "path": [
+            [
+              32.3,
+              31.3
+            ],
+            [
+              28,
+              32.5
+            ],
+            [
+              22,
+              34
+            ],
+            [
+              15,
+              35.2
+            ],
+            [
+              11.5,
+              37.2
+            ],
+            [
+              9,
+              38.3
+            ],
+            [
+              5,
+              37.5
+            ],
+            [
+              -2.5,
+              36.2
+            ],
+            [
+              -5.6,
+              35.95
+            ],
+            [
+              -9.3,
+              36.8
+            ],
+            [
+              -9.8,
+              38.5
+            ],
+            [
+              -10,
+              42.5
+            ],
+            [
+              -9.8,
+              44
+            ],
+            [
+              -5.5,
+              48.5
+            ],
+            [
+              -3,
+              49.9
+            ],
+            [
+              -0.5,
+              50.4
+            ],
+            [
+              1,
+              50.8
+            ],
+            [
+              1.5,
+              51.05
+            ],
+            [
+              1.6,
+              51.4
+            ],
+            [
+              0.6,
+              51.48
+            ]
+          ],
+          "by": "sea"
+        }
+      ],
+      "places": [
+        {
+          "id": "new-south-wales-rugby-league",
+          "name": {
+            "en": "New South Wales Rugby League",
+            "es": "New South Wales Rugby League (NSWRL)"
+          },
+          "type": "institution",
+          "cat": "league",
+          "at": [
+            151.2069,
+            -33.87
+          ],
+          "date": "1907-08-08",
+          "country": "AUS",
+          "place": {
+            "en": "Bateman's Crystal Hotel, George Street, Sydney",
+            "es": "Bateman’s Crystal Hotel, George Street, Sídney"
+          },
+          "text": {
+            "en": "Founded in Sydney on 8 August 1907 to give players insurance and pay for lost time. Its premiership, first played in 1908, grew into today's National Rugby League.",
+            "es": "Fundada en Sídney el 8 de agosto de 1907 para dar a los jugadores un seguro y pago por el tiempo perdido. Su campeonato, jugado por primera vez en 1908, se convirtió en la actual National Rugby League."
+          },
+          "details": {
+            "en": "Eight Sydney clubs and Newcastle played the first premiership in 1908. The NSWRL ran the Sydney competition for almost 90 years, through the great St George team that won 11 premierships in a row from 1956 to 1966. In 1995 the competition, by then national and run by the Australian Rugby League, was split by the Super League war, and in 1998 it became the National Rugby League. The NSWRL still runs the game in the state and selects the New South Wales State of Origin team.",
+            "es": "Ocho clubes de Sídney y Newcastle jugaron el primer campeonato en 1908. La NSWRL dirigió la competencia de Sídney durante casi 90 años, incluida la época del gran St George, que ganó 11 campeonatos seguidos de 1956 a 1966. En 1995 la competencia, para entonces nacional y en manos de la Australian Rugby League, se partió por la guerra de la Super League, y en 1998 se convirtió en la National Rugby League. La NSWRL todavía dirige el juego en el estado y elige al equipo de Nueva Gales del Sur para el State of Origin."
+          },
+          "wiki": {
+            "en": "New South Wales Rugby League",
+            "es": ""
+          }
+        },
+        {
+          "id": "victor-trumper",
+          "name": {
+            "en": "Victor Trumper",
+            "es": "Victor Trumper"
+          },
+          "type": "person",
+          "cat": "league",
+          "at": [
+            151.2076,
+            -33.8707
+          ],
+          "date": "1907-08-08",
+          "life": [
+            "1877-11-02",
+            "1915-06-28"
+          ],
+          "country": "AUS",
+          "place": {
+            "en": "Sydney, Australia",
+            "es": "Sídney, Australia"
+          },
+          "text": {
+            "en": "Australia's most admired batsman of the age, and one of the founders of the New South Wales Rugby League in 1907.",
+            "es": "El bateador más admirado de Australia en su época, y uno de los fundadores de la New South Wales Rugby League en 1907."
+          },
+          "details": {
+            "en": "Trumper, famous for his graceful batting for Australia, had his own disputes with cricket's authorities over players' pay and control. He lent his name and prestige to the rebel rugby league, which gave it respectability in Sydney, and he served as the new league's treasurer. He died of kidney disease in 1915, aged 37, and thousands lined the streets for his funeral.",
+            "es": "Trumper, famoso por su elegante bateo para Australia, tenía sus propias disputas con las autoridades del críquet por el pago y el control de los jugadores. Prestó su nombre y su prestigio al rugby league rebelde, lo que le dio respetabilidad en Sídney, y fue tesorero de la nueva liga. Murió de una enfermedad renal en 1915, a los 37 años, y miles de personas llenaron las calles en su funeral."
+          },
+          "wiki": {
+            "en": "Victor Trumper",
+            "es": ""
+          }
+        },
+        {
+          "id": "south-sydney",
+          "name": {
+            "en": "South Sydney Rabbitohs",
+            "es": "South Sydney (los Rabbitohs)"
+          },
+          "type": "institution",
+          "cat": "league",
+          "at": [
+            151.2056,
+            -33.8925
+          ],
+          "date": "1908-01-17",
+          "country": "AUS",
+          "place": {
+            "en": "Redfern, Sydney, Australia",
+            "es": "Redfern, Sídney, Australia"
+          },
+          "text": {
+            "en": "The Redfern club, founded in January 1908, that won the first New South Wales premiership and has won more Sydney premierships than any other club.",
+            "es": "El club de Redfern, fundado en enero de 1908, que ganó el primer campeonato de Nueva Gales del Sur y ha ganado más títulos de Sídney que ningún otro club."
+          },
+          "details": {
+            "en": "Souths grew from the working-class inner suburbs of Redfern and Alexandria, and their nickname, the Rabbitohs, recalls the rabbit sellers who once cried their wares in the streets. The club has strong ties with Sydney's Aboriginal community. In 1999 the NRL cut it from the competition to reduce the number of clubs; tens of thousands of supporters marched through Sydney, the club won its case in court, and it returned in 2002.",
+            "es": "Souths nació en los barrios obreros de Redfern y Alexandria, y su apodo, los Rabbitohs, recuerda a los vendedores de conejos que pregonaban por las calles. El club tiene fuertes lazos con la comunidad aborigen de Sídney. En 1999 la NRL lo sacó de la competencia para reducir el número de clubes; decenas de miles de hinchas marcharon por Sídney, el club ganó el juicio y volvió en 2002."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "First premiership",
+                "es": "Primer título"
+              },
+              "value": {
+                "en": "1908: South Sydney 14–12 Eastern Suburbs",
+                "es": "1908: South Sydney 14-12 Eastern Suburbs"
+              }
+            }
+          ],
+          "wiki": {
+            "en": "South Sydney Rabbitohs",
+            "es": "South Sydney Rabbitohs"
+          }
+        },
+        {
+          "id": "kangaroo-tour-1908",
+          "name": {
+            "en": "First Kangaroo tour, 1908–09",
+            "es": "La primera gira de los Kangaroos, 1908-1909"
+          },
+          "type": "event",
+          "cat": "league",
+          "at": [
+            -0.2736,
+            51.5333
+          ],
+          "date": "1908-12-12",
+          "country": "AUS",
+          "place": {
+            "en": "Britain (first test at Park Royal, London)",
+            "es": "Gran Bretaña (primer test en Park Royal, Londres)"
+          },
+          "text": {
+            "en": "The first Australian rugby league tour of Britain, in 1908–09. The first test, at Park Royal in London on 12 December 1908, was drawn 22–22.",
+            "es": "La primera gira del rugby league australiano por Gran Bretaña, en 1908-1909. El primer test, en Park Royal, Londres, el 12 de diciembre de 1908, terminó empatado 22-22."
+          },
+          "details": {
+            "en": "The tourists played 46 matches in England, Wales and Scotland from October 1908 to March 1909, but crowds were poor in a cold winter and a trade slump, and the tour lost money. Only about 2,000 people watched the first test in London. The Northern Union won the next two, 15–5 at Newcastle and 6–5 at Villa Park in Birmingham. Australia’s touring teams have been called the Kangaroos ever since, and the series between Britain and Australia came to be called the Ashes.",
+            "es": "Los visitantes jugaron 46 partidos en Inglaterra, Gales y Escocia de octubre de 1908 a marzo de 1909, pero el público fue escaso en un invierno frío y en plena crisis económica, y la gira perdió dinero. Solo unas 2000 personas vieron el primer test en Londres. La Northern Union ganó los dos siguientes, 15-5 en Newcastle y 6-5 en Villa Park, Birmingham. Desde entonces las selecciones australianas de gira se llaman los Kangaroos, y la serie entre Gran Bretaña y Australia pasó a llamarse las Ashes."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "Test series",
+                "es": "Serie de tests"
+              },
+              "value": {
+                "en": "22–22, 5–15, 5–6: won by the Northern Union",
+                "es": "22-22, 5-15 y 5-6: la ganó la Northern Union"
+              }
+            }
+          ],
+          "wiki": {
+            "en": "1908–09 Kangaroo tour of Great Britain",
+            "es": ""
+          }
+        }
+      ]
+    },
+    {
+      "date": "1929-05-04",
+      "title": {
+        "en": "A day at Wembley",
+        "es": "Un día en Wembley"
+      },
+      "camera": {
+        "lon": -1.5,
+        "lat": 52.9,
+        "zoom": 5.6
+      },
+      "text": {
+        "en": "Renamed the Rugby Football League in 1922, the game took its Challenge Cup final to Wembley in 1929, where Wigan beat Dewsbury 13–2 before 41,500 people. The trip south became a northern ritual.",
+        "es": "Rebautizado Rugby Football League en 1922, el juego llevó la final de la Challenge Cup a Wembley en 1929, donde Wigan venció 13-2 a Dewsbury ante 41 500 personas. El viaje al sur se volvió un ritual del norte."
+      },
+      "details": {
+        "en": "In 1922 the Northern Union renamed itself the Rugby Football League, and its game became known as rugby league. Hoping to spread it beyond its heartlands, the league agreed to stage the Challenge Cup final at the Empire Stadium, Wembley, opened in 1923 for the FA Cup final. On 4 May 1929 Wigan beat Dewsbury 13–2 in the first Wembley final. Apart from 1932, when the final went back to Wigan, the war years and the rebuilding of the stadium, it has been played at Wembley ever since. Fans from the towns of Lancashire, Yorkshire and Cumberland travelled by special trains and coaches, and London Transport advertised the day out with posters. But one day a year in London did not make the game national: it remained the sport of the industrial north of England, and of Sydney and Brisbane.",
+        "es": "En 1922 la Northern Union pasó a llamarse Rugby Football League, y su juego empezó a conocerse como rugby league. Con la esperanza de difundirlo más allá de sus regiones, la liga aceptó jugar la final de la Challenge Cup en el Empire Stadium de Wembley, inaugurado en 1923 para la final de la FA Cup. El 4 de mayo de 1929, Wigan venció 13-2 a Dewsbury en la primera final en Wembley. Salvo en 1932, cuando la final volvió a Wigan, en los años de la guerra y durante la reconstrucción del estadio, se ha jugado en Wembley desde entonces. Los hinchas de los pueblos de Lancashire, Yorkshire y Cumberland viajaban en trenes y buses especiales, y el transporte de Londres anunciaba la excursión con carteles. Pero un día al año en Londres no hizo nacional al juego: siguió siendo el deporte del norte industrial de Inglaterra, y de Sídney y Brisbane."
+      },
+      "places": [
+        {
+          "id": "wembley-stadium",
+          "name": {
+            "en": "Wembley Stadium",
+            "es": "Estadio de Wembley"
+          },
+          "type": "site",
+          "cat": "league",
+          "at": [
+            -0.2797,
+            51.5556
+          ],
+          "date": "1923-04-28",
+          "country": "GBR",
+          "place": {
+            "en": "Wembley, London, England",
+            "es": "Wembley, Londres, Inglaterra"
+          },
+          "text": {
+            "en": "The Empire Stadium in north-west London, opened in 1923. From 1929 it was the home of the Challenge Cup final, rugby league's great day out in the capital.",
+            "es": "El Empire Stadium del noroeste de Londres, inaugurado en 1923. Desde 1929 fue la casa de la final de la Challenge Cup, el gran día del rugby league en la capital."
+          },
+          "details": {
+            "en": "Built for the British Empire Exhibition, the stadium opened with the 1923 FA Cup final. Rugby league's final came in 1929 and became the sport's showpiece, watched on television across Britain from the 1950s. The old stadium with its twin towers was demolished in 2003 and replaced by a new Wembley, which has staged the Challenge Cup final since 2007.",
+            "es": "Construido para la Exposición del Imperio Británico, el estadio se inauguró con la final de la FA Cup de 1923. La final del rugby league llegó en 1929 y se convirtió en la vidriera del deporte, transmitida por televisión a toda Gran Bretaña desde la década de 1950. El viejo estadio de las torres gemelas se demolió en 2003 y lo reemplazó un nuevo Wembley, sede de la final de la Challenge Cup desde 2007."
+          },
+          "wiki": {
+            "en": "Wembley Stadium (1923)",
+            "es": "Estadio de Wembley (1923)"
+          }
+        },
+        {
+          "id": "challenge-cup-final-1929",
+          "name": {
+            "en": "1929 Challenge Cup final",
+            "es": "Final de la Challenge Cup de 1929"
+          },
+          "type": "event",
+          "cat": "league",
+          "at": [
+            -0.2786,
+            51.5561
+          ],
+          "date": "1929-05-04",
+          "country": "GBR",
+          "place": {
+            "en": "Wembley Stadium, London, England",
+            "es": "Estadio de Wembley, Londres, Inglaterra"
+          },
+          "text": {
+            "en": "Wigan 13–2 Dewsbury: the first rugby league final at Wembley, watched by 41,500 people.",
+            "es": "Wigan 13-2 Dewsbury: la primera final de rugby league en Wembley, vista por 41 500 personas."
+          },
+          "details": {
+            "en": "Both finalists were small industrial towns, Wigan in Lancashire and Dewsbury in Yorkshire, and most of the crowd had travelled down from the north for the day. The match was a success, and the Rugby Football League made Wembley the permanent home of its final. Wigan won 13–2. Apart from the war years and the rebuilding of the stadium from 2000 to 2006, the final has been played there ever since, and the 'Wembley weekend' became a pilgrimage for northern fans.",
+            "es": "Los dos finalistas eran pequeñas ciudades industriales, Wigan en Lancashire y Dewsbury en Yorkshire, y la mayor parte del público había viajado desde el norte para pasar el día. El partido fue un éxito, y la Rugby Football League convirtió a Wembley en la sede permanente de su final. Wigan ganó 13-2. Salvo en los años de la guerra y durante la reconstrucción del estadio, de 2000 a 2006, la final se juega allí desde entonces, y el «fin de semana de Wembley» se volvió una peregrinación para los hinchas del norte."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "Crowd",
+                "es": "Público"
+              },
+              "value": {
+                "en": "41,500",
+                "es": "41 500 personas"
+              }
+            }
+          ],
+          "wiki": {
+            "en": "1928–29 Challenge Cup",
+            "es": ""
+          }
+        },
+        {
+          "id": "wigan-warriors",
+          "name": {
+            "en": "Wigan Warriors",
+            "es": "Wigan (los Warriors)"
+          },
+          "type": "institution",
+          "cat": "league",
+          "at": [
+            -2.6258,
+            53.5504
+          ],
+          "date": "1872",
+          "country": "GBR",
+          "place": {
+            "en": "Central Park, Wigan, England",
+            "es": "Central Park, Wigan, Inglaterra"
+          },
+          "text": {
+            "en": "The Lancashire club, founded in 1872, that won the first Wembley final and has won the Challenge Cup more often than any other.",
+            "es": "El club de Lancashire, fundado en 1872, que ganó la primera final en Wembley y ha ganado la Challenge Cup más veces que ningún otro."
+          },
+          "details": {
+            "en": "Wigan was among the clubs suspended by the RFU for paying players before 1895, and a founder of the Northern Union. It played at Central Park from 1902 to 1999. Its greatest era came after the game turned fully professional: it won eight Challenge Cups in a row from 1988 to 1995, and in 1996 it played the rugby union champions Bath at both codes.",
+            "es": "Wigan estuvo entre los clubes suspendidos por la RFU por pagar a sus jugadores antes de 1895, y fue fundador de la Northern Union. Jugó en Central Park de 1902 a 1999. Su mejor época llegó cuando el juego se hizo plenamente profesional: ganó ocho Challenge Cups seguidas de 1988 a 1995, y en 1996 jugó contra Bath, campeón del rugby union, con las reglas de ambos códigos."
+          },
+          "wiki": {
+            "en": "Wigan Warriors",
+            "es": "Wigan Warriors"
+          }
+        }
+      ]
+    },
+    {
+      "date": "1934-04-06",
+      "title": {
+        "en": "Jean Galia's France",
+        "es": "La Francia de Jean Galia"
+      },
+      "camera": {
+        "lon": 1,
+        "lat": 47.5,
+        "zoom": 4.8
+      },
+      "text": {
+        "en": "Banned by French rugby union for professionalism, Jean Galia turned to league. After an exhibition in Paris on 31 December 1933, the French league was founded on 6 April 1934 and grew fast in the south-west.",
+        "es": "Suspendido por el rugby union francés por profesionalismo, Jean Galia se pasó al league. Tras una exhibición en París el 31 de diciembre de 1933, la liga francesa se fundó el 6 de abril de 1934 y creció rápido en el suroeste."
+      },
+      "details": {
+        "en": "French rugby union was riddled with hidden payments and violence, and in 1931 France was thrown out of the Five Nations. The French federation tried to clean house, and it banned Jean Galia, a star forward of the national team, for professionalism. The Rugby Football League saw its chance. On 31 December 1933 Australia beat England 63–13 at the Stade Pershing in Paris before about 5,000 people, and in March 1934 Galia took a team of French players, nicknamed 'Les Chanticleers', to England to learn the game. The Ligue Française de Rugby à XIII was founded on 6 April 1934. Clubs sprang up across the south-west, where rugby was a passion: Villeneuve-sur-Lot, Perpignan, Carcassonne, Albi, Toulouse. Many union players, tired of the union's hypocrisy over money, crossed over, and within a few years league rivalled union in parts of the south. It was a short spring.",
+        "es": "El rugby union francés estaba plagado de pagos ocultos y violencia, y en 1931 Francia fue expulsada del Cinco Naciones. La federación francesa intentó poner orden y suspendió por profesionalismo a Jean Galia, un forward estrella de la selección. La Rugby Football League vio su oportunidad. El 31 de diciembre de 1933, Australia venció 63-13 a Inglaterra en el Estadio Pershing de París ante unas 5000 personas, y en marzo de 1934 Galia llevó a Inglaterra un equipo de jugadores franceses, apodado «Les Chanticleers», para aprender el juego. La Ligue Française de Rugby à XIII se fundó el 6 de abril de 1934. Surgieron clubes en todo el suroeste, donde el rugby era una pasión: Villeneuve-sur-Lot, Perpiñán, Carcasona, Albi, Toulouse. Muchos jugadores de union, cansados de la hipocresía de su deporte con el dinero, se pasaron, y en pocos años el league rivalizaba con el union en partes del sur. Fue una primavera corta."
+      },
+      "moves": [
+        {
+          "side": "spread",
+          "path": [
+            [
+              -1.55,
+              53.8
+            ],
+            [
+              -0.6,
+              52.6
+            ],
+            [
+              0.2,
+              51.5
+            ],
+            [
+              1.4,
+              51
+            ],
+            [
+              2.35,
+              48.86
+            ]
+          ],
+          "label": {
+            "en": "League crosses to France, 1933–34",
+            "es": "El league cruza a Francia, 1933-1934"
+          }
+        }
+      ],
+      "places": [
+        {
+          "id": "jean-galia",
+          "name": {
+            "en": "Jean Galia",
+            "es": "Jean Galia"
+          },
+          "type": "person",
+          "cat": "league",
+          "at": [
+            0.7042,
+            44.4069
+          ],
+          "date": "1934",
+          "life": [
+            "1905-03-20",
+            "1949-01-18"
+          ],
+          "country": "FRA",
+          "place": {
+            "en": "Villeneuve-sur-Lot, France",
+            "es": "Villeneuve-sur-Lot, Francia"
+          },
+          "text": {
+            "en": "The French union forward who, banned for professionalism, brought rugby league to France in 1934.",
+            "es": "El forward francés de rugby union que, suspendido por profesionalismo, llevó el rugby league a Francia en 1934."
+          },
+          "details": {
+            "en": "Galia was born in Ille-sur-Têt, in Catalan France, and was a forward for France and for Villeneuve-sur-Lot. After his ban he led the Chanticleers on their tour of England in March 1934, recruited players and helped found the French league and its clubs, Villeneuve among the first. He saw the game banned in 1941 and refounded after the war, and died in 1949, aged 43.",
+            "es": "Galia nació en Ille-sur-Têt, en la Cataluña francesa, y era forward de Francia y del Villeneuve-sur-Lot. Después de su suspensión encabezó la gira de los Chanticleers por Inglaterra en marzo de 1934, reclutó jugadores y ayudó a fundar la liga francesa y sus clubes, entre los primeros el de Villeneuve. Vio el juego prohibido en 1941 y refundado después de la guerra, y murió en 1949, a los 43 años."
+          },
+          "wiki": {
+            "en": "Jean Galia",
+            "es": ""
+          }
+        },
+        {
+          "id": "french-rugby-league-federation",
+          "name": {
+            "en": "French Rugby League Federation",
+            "es": "Federación Francesa de Rugby League"
+          },
+          "type": "institution",
+          "cat": "league",
+          "at": [
+            2.347,
+            48.87
+          ],
+          "date": "1934-04-06",
+          "country": "FRA",
+          "place": {
+            "en": "Paris, France",
+            "es": "París, Francia"
+          },
+          "text": {
+            "en": "Founded on 6 April 1934 as the Ligue Française de Rugby à XIII. The Vichy government dissolved it in 1941; it was refounded after the war and runs French rugby league today.",
+            "es": "Fundada el 6 de abril de 1934 como Ligue Française de Rugby à XIII. El gobierno de Vichy la disolvió en 1941; se refundó después de la guerra y hoy dirige el rugby league francés."
+          },
+          "details": {
+            "en": "The league grew quickly in the 1930s and organised a national championship from 1934–35. After the Vichy ban it was refounded in 1944, but its confiscated property was never returned, and for decades it had to call its game 'jeu à XIII' (the game of thirteen) rather than rugby. Its clubs are concentrated in the south, and the Catalans Dragons of Perpignan play in the English Super League.",
+            "es": "La liga creció rápido en la década de 1930 y organizó un campeonato nacional desde 1934-1935. Después de la prohibición de Vichy se refundó en 1944, pero sus bienes confiscados nunca se le devolvieron, y durante décadas tuvo que llamar a su juego «jeu à XIII» (el juego de trece) y no rugby. Sus clubes se concentran en el sur, y los Catalans Dragons de Perpiñán juegan en la Super League inglesa."
+          },
+          "wiki": {
+            "en": "French Rugby League Federation",
+            "es": ""
+          }
+        },
+        {
+          "id": "stade-pershing",
+          "name": {
+            "en": "Stade Pershing",
+            "es": "Estadio Pershing"
+          },
+          "type": "site",
+          "cat": "league",
+          "at": [
+            2.4565,
+            48.8304
+          ],
+          "date": "1919",
+          "country": "FRA",
+          "place": {
+            "en": "Bois de Vincennes, Paris, France",
+            "es": "Bosque de Vincennes, París, Francia"
+          },
+          "text": {
+            "en": "The Paris ground, built by the US Army in 1919, where France first saw rugby league: Australia 63–13 England on 31 December 1933.",
+            "es": "La cancha de París, construida por el ejército de Estados Unidos en 1919, donde Francia vio por primera vez el rugby league: Australia 63-13 Inglaterra, el 31 de diciembre de 1933."
+          },
+          "details": {
+            "en": "The stadium was built for the Inter-Allied Games held after the First World War and named after the American general John Pershing. The exhibition match of 1933 was played on a cold Sunday by the touring Kangaroos and an England team, and it persuaded French players and promoters that league could work. The ground is now a public sports field in the Bois de Vincennes.",
+            "es": "El estadio se construyó para los Juegos Interaliados celebrados después de la Primera Guerra Mundial y lleva el nombre del general estadounidense John Pershing. El partido de exhibición de 1933 lo jugaron un domingo frío los Kangaroos, que estaban de gira, y un equipo de Inglaterra, y convenció a jugadores y empresarios franceses de que el league podía funcionar. Hoy es un campo deportivo público en el Bosque de Vincennes."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "First league match in France",
+                "es": "Primer partido de league en Francia"
+              },
+              "value": {
+                "en": "Australia 63–13 England, 31 December 1933",
+                "es": "Australia 63-13 Inglaterra, 31 de diciembre de 1933"
+              }
+            }
+          ],
+          "wiki": {
+            "en": "Stade Pershing",
+            "es": "Stade Pershing"
+          }
+        }
+      ]
+    },
+    {
+      "date": "1941-12-19",
+      "title": {
+        "en": "Vichy bans the game",
+        "es": "Vichy prohíbe el juego"
+      },
+      "camera": {
+        "lon": 2.8,
+        "lat": 45,
+        "zoom": 5.6
+      },
+      "text": {
+        "en": "In 1941 the Vichy regime dissolved French rugby league and handed its clubs, grounds and money to the rugby union federation. It returned after the war, but was long forbidden to call itself rugby.",
+        "es": "En 1941 el régimen de Vichy disolvió el rugby league francés y entregó sus clubes, canchas y dinero a la federación de rugby union. Volvió después de la guerra, pero durante mucho tiempo se le prohibió llamarse rugby."
+      },
+      "details": {
+        "en": "After France's defeat in 1940, Marshal Pétain's government at Vichy set out to remake French sport around amateurism, discipline and state control. Its commissioner for sport, the tennis champion Jean Borotra, and his deputy and successor, Colonel Joseph Pascot, a former union international, treated professional league as a rival to be removed. A decree of 19 December 1941 dissolved the Ligue Française de Rugby à XIII; its assets were transferred to the union federation, and league players had to switch to union or stop playing. League was refounded after the Liberation in 1944, but its property was never returned, and for decades it was officially called 'jeu à XIII'. Even so, the years after the war were a golden age: in 1951, captained by the full-back Puig-Aubert, France won a test series in Australia, and in 1954 it hosted the first Rugby League World Cup.",
+        "es": "Tras la derrota de Francia en 1940, el gobierno del mariscal Pétain en Vichy se propuso rehacer el deporte francés en torno al amateurismo, la disciplina y el control del Estado. Su comisario de deportes, el campeón de tenis Jean Borotra, y su colaborador y sucesor, el coronel Joseph Pascot, exjugador de la selección de union, trataron al league profesional como un rival a eliminar. Un decreto del 19 de diciembre de 1941 disolvió la Ligue Française de Rugby à XIII; sus bienes pasaron a la federación de union, y los jugadores de league tuvieron que pasarse al union o dejar de jugar. El league se refundó después de la Liberación, en 1944, pero sus bienes nunca le fueron devueltos, y durante décadas se llamó oficialmente «jeu à XIII». Aun así, la posguerra fue una época dorada: en 1951, capitaneada por el fullback Puig-Aubert, Francia ganó una serie de tests en Australia, y en 1954 organizó la primera Copa del Mundo de Rugby League."
+      },
+      "places": [
+        {
+          "id": "vichy-ban-1941",
+          "name": {
+            "en": "Vichy's ban on rugby league",
+            "es": "La prohibición del rugby league por Vichy"
+          },
+          "type": "event",
+          "cat": "league",
+          "at": [
+            3.4258,
+            46.1269
+          ],
+          "date": "1941-12-19",
+          "country": "FRA",
+          "place": {
+            "en": "Vichy, France",
+            "es": "Vichy, Francia"
+          },
+          "text": {
+            "en": "The decree of 19 December 1941 that dissolved French rugby league and gave its assets to the rugby union federation.",
+            "es": "El decreto del 19 de diciembre de 1941 que disolvió el rugby league francés y entregó sus bienes a la federación de rugby union."
+          },
+          "details": {
+            "en": "League was the only sport banned outright by Vichy. Its supporters saw the hand of union leaders who had lost players and spectators to it in the 1930s; historians also stress the regime's drive to make sport amateur and obedient. Clubs, grounds, trophies and bank accounts went to union, and some clubs simply changed codes. After the war league asked for its property back but never received it, a grievance still felt in the south of France.",
+            "es": "El league fue el único deporte que Vichy prohibió por completo. Sus partidarios vieron la mano de los dirigentes del union, que habían perdido jugadores y público frente a él en la década de 1930; los historiadores también subrayan el afán del régimen por un deporte amateur y obediente. Clubes, canchas, trofeos y cuentas bancarias pasaron al union, y algunos clubes simplemente cambiaron de código. Después de la guerra el league pidió que se le devolvieran sus bienes, pero nunca los recibió, un agravio que todavía se siente en el sur de Francia."
+          },
+          "wiki": {
+            "en": "Rugby league in France",
+            "es": ""
+          }
+        },
+        {
+          "id": "jean-borotra",
+          "name": {
+            "en": "Jean Borotra",
+            "es": "Jean Borotra"
+          },
+          "type": "person",
+          "cat": "league",
+          "at": [
+            3.4275,
+            46.128
+          ],
+          "date": "1941",
+          "life": [
+            "1898-08-13",
+            "1994-07-17"
+          ],
+          "country": "FRA",
+          "place": {
+            "en": "Vichy, France",
+            "es": "Vichy, Francia"
+          },
+          "text": {
+            "en": "The French tennis champion, one of the 'Four Musketeers', who was Vichy's commissioner for sport when rugby league was banned.",
+            "es": "El campeón francés de tenis, uno de los «Cuatro Mosqueteros», que era comisario de deportes de Vichy cuando se prohibió el rugby league."
+          },
+          "details": {
+            "en": "Borotra won Wimbledon in 1924 and 1926 and helped France win the Davis Cup. As commissioner-general for sport from 1940 to 1942 he promoted amateur, national sport. He was later arrested by the Germans and held prisoner until 1945. Historians still debate how far he himself pushed the ban on league, which was carried through with his deputy Joseph Pascot.",
+            "es": "Borotra ganó Wimbledon en 1924 y 1926 y ayudó a Francia a ganar la Copa Davis. Como comisario general de deportes de 1940 a 1942 impulsó un deporte amateur y nacional. Después fue arrestado por los alemanes y estuvo prisionero hasta 1945. Los historiadores todavía discuten hasta qué punto impulsó él mismo la prohibición del league, que se llevó a cabo junto con su colaborador Joseph Pascot."
+          },
+          "wiki": {
+            "en": "Jean Borotra",
+            "es": "Jean Borotra"
+          }
+        },
+        {
+          "id": "puig-aubert",
+          "name": {
+            "en": "Puig-Aubert",
+            "es": "Puig-Aubert"
+          },
+          "type": "person",
+          "cat": "league",
+          "at": [
+            2.3644,
+            43.2179
+          ],
+          "date": "1951",
+          "life": [
+            "1925-03-24",
+            "1994-06-03"
+          ],
+          "country": "FRA",
+          "place": {
+            "en": "Carcassonne, France",
+            "es": "Carcasona, Francia"
+          },
+          "text": {
+            "en": "Robert Puig-Aubert, the Carcassonne full-back nicknamed 'Pipette', who captained France to a test series win in Australia in 1951.",
+            "es": "Robert Puig-Aubert, el fullback de Carcasona apodado «Pipette», que capitaneó a Francia en la serie de tests que ganó en Australia en 1951."
+          },
+          "details": {
+            "en": "A brilliant kicker who was said to smoke even at half-time, Puig-Aubert played for Carcassonne in the years when league drew big crowds in the south after the war. In 1951 he led France on its first tour of Australia, which won the test series 2–1 and was welcomed home as a national triumph. He became a symbol of the game's revival after the Vichy ban.",
+            "es": "Pateador brillante, del que se decía que fumaba hasta en el entretiempo, Puig-Aubert jugó para Carcasona en los años en que el league atraía multitudes en el sur después de la guerra. En 1951 encabezó la primera gira de Francia por Australia, que ganó la serie de tests 2-1 y fue recibida de vuelta como un triunfo nacional. Se convirtió en un símbolo del renacimiento del juego después de la prohibición de Vichy."
+          },
+          "wiki": {
+            "en": "Puig Aubert",
+            "es": ""
+          }
+        }
+      ]
+    },
+    {
+      "date": "1954-11-13",
+      "title": {
+        "en": "The first World Cup",
+        "es": "La primera Copa del Mundo"
+      },
+      "camera": {
+        "lon": 2.25,
+        "lat": 48.845,
+        "zoom": 12
+      },
+      "text": {
+        "en": "Rugby league held the first World Cup of any rugby code, in France in 1954. Great Britain beat France 16–12 in the final at the Parc des Princes in Paris before 30,368 people.",
+        "es": "El rugby league organizó la primera Copa del Mundo de cualquier código de rugby, en Francia en 1954. Gran Bretaña venció 16-12 a Francia en la final en el Parque de los Príncipes de París ante 30 368 personas."
+      },
+      "details": {
+        "en": "The idea came from Paul Barrière, the president of the French league, who wanted to show that the game Vichy had banned was back and modern. The French offered the trophy, and four teams took part: France, Great Britain, Australia and New Zealand. Many of Britain's best players declined to travel after a long tour of Australia, so the selectors sent a young team captained by the Scottish forward Dave Valentine, which few expected to win. Britain and France finished level at the top of the table, so a final was added, played in Paris on 13 November 1954. Gordon Brown was the tournament's top try scorer with six, and in all 138,329 people watched. The Rugby League World Cup came 33 years before rugby union's; Australia won the next, in 1957, and has won it most often since.",
+        "es": "La idea fue de Paul Barrière, presidente de la liga francesa, que quería mostrar que el juego prohibido por Vichy había vuelto y era moderno. Los franceses ofrecieron el trofeo, y participaron cuatro selecciones: Francia, Gran Bretaña, Australia y Nueva Zelanda. Muchos de los mejores jugadores británicos no quisieron viajar después de una larga gira por Australia, así que los seleccionadores enviaron un equipo joven capitaneado por el forward escocés Dave Valentine, al que pocos veían campeón. Gran Bretaña y Francia terminaron igualadas en lo alto de la tabla, así que se agregó una final, jugada en París el 13 de noviembre de 1954. Gordon Brown fue el máximo anotador de tries del torneo, con seis, y en total lo vieron 138 329 personas. La Copa del Mundo de Rugby League llegó 33 años antes que la del rugby union; Australia ganó la siguiente, en 1957, y es la que más veces la ha ganado desde entonces."
+      },
+      "places": [
+        {
+          "id": "rugby-league-world-cup",
+          "name": {
+            "en": "Rugby League World Cup",
+            "es": "Copa del Mundo de Rugby League"
+          },
+          "type": "institution",
+          "cat": "league",
+          "at": [
+            2.2518,
+            48.8425
+          ],
+          "date": "1954",
+          "place": {
+            "en": "France (first tournament, 1954)",
+            "es": "Francia (primer torneo, 1954)"
+          },
+          "text": {
+            "en": "The world championship of rugby league, first held in France in 1954: the first World Cup of any rugby code.",
+            "es": "El campeonato mundial de rugby league, celebrado por primera vez en Francia en 1954: la primera Copa del Mundo de cualquier código de rugby."
+          },
+          "details": {
+            "en": "Great Britain won the first, and again in 1960 and 1972. Australia has won most of the others. The tournament has been held at irregular intervals, and grew from four teams to 16 men's teams by 2000. Its 2021 edition, played in England in 2022 because of the pandemic, ran men's, women's and wheelchair World Cups side by side for the first time.",
+            "es": "Gran Bretaña ganó la primera, y otra vez en 1960 y 1972. Australia ganó la mayoría de las demás. El torneo se ha jugado a intervalos irregulares y pasó de cuatro selecciones a 16 masculinas en 2000. Su edición de 2021, jugada en Inglaterra en 2022 por la pandemia, reunió por primera vez las Copas del Mundo masculina, femenina y en silla de ruedas."
+          },
+          "wiki": {
+            "en": "Rugby League World Cup",
+            "es": "Copa del Mundo de Rugby League"
+          }
+        },
+        {
+          "id": "paul-barriere",
+          "name": {
+            "en": "Paul Barrière",
+            "es": "Paul Barrière"
+          },
+          "type": "person",
+          "cat": "league",
+          "at": [
+            2.348,
+            48.871
+          ],
+          "date": "1954",
+          "life": [
+            "1920-06-08",
+            "2008-05-29"
+          ],
+          "country": "FRA",
+          "place": {
+            "en": "Paris, France",
+            "es": "París, Francia"
+          },
+          "text": {
+            "en": "President of the French rugby league federation in the early 1950s, who proposed the first Rugby League World Cup.",
+            "es": "Presidente de la federación francesa de rugby league a comienzos de la década de 1950, que propuso la primera Copa del Mundo de Rugby League."
+          },
+          "details": {
+            "en": "Barrière led French league during its post-war revival, when France toured Australia with great success. He pressed the other nations to agree to a world tournament and found French backers to pay for it and for the trophy. He was in his early thirties when the World Cup was played. The trophy the French gave was stolen in England in 1970 and found again about 20 years later.",
+            "es": "Barrière dirigió el league francés durante su renacimiento de posguerra, cuando Francia hizo giras muy exitosas por Australia. Presionó a los demás países para que aceptaran un torneo mundial y consiguió patrocinadores franceses que pagaron el torneo y el trofeo. Tenía poco más de treinta años cuando se jugó la Copa del Mundo. El trofeo que donaron los franceses fue robado en Inglaterra en 1970 y apareció unos 20 años después."
+          },
+          "wiki": {
+            "en": "Paul Barrière",
+            "es": ""
+          }
+        },
+        {
+          "id": "rlwc-1954-final",
+          "name": {
+            "en": "1954 Rugby League World Cup final",
+            "es": "Final de la Copa del Mundo de Rugby League de 1954"
+          },
+          "type": "event",
+          "cat": "league",
+          "at": [
+            2.253,
+            48.8415
+          ],
+          "date": "1954-11-13",
+          "country": "FRA",
+          "place": {
+            "en": "Parc des Princes, Paris, France",
+            "es": "Parque de los Príncipes, París, Francia"
+          },
+          "text": {
+            "en": "Great Britain 16–12 France at the Parc des Princes: the first world champions of any rugby code.",
+            "es": "Gran Bretaña 16-12 Francia en el Parque de los Príncipes: los primeros campeones del mundo de cualquier código de rugby."
+          },
+          "details": {
+            "en": "The final was a play-off between the two teams that had finished level on points at the top of the table. A crowd of 30,368 filled the Parc des Princes, and the young British side, written off before the tournament, won. Dave Valentine lifted the trophy. The referee was Charlie Appleton of England. France reached the final again in 1968, and lost 20–2 to Australia in Sydney.",
+            "es": "La final fue un desempate entre los dos equipos que habían terminado igualados en puntos en lo alto de la tabla. Un público de 30 368 personas llenó el Parque de los Príncipes, y el joven equipo británico, al que nadie veía campeón antes del torneo, ganó. Dave Valentine levantó el trofeo. El árbitro fue el inglés Charlie Appleton. Francia volvió a llegar a la final en 1968 y perdió 20-2 con Australia en Sídney."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "Crowd",
+                "es": "Público"
+              },
+              "value": {
+                "en": "30,368",
+                "es": "30 368 personas"
+              }
+            }
+          ],
+          "wiki": {
+            "en": "1954 Rugby League World Cup final",
+            "es": ""
+          }
+        },
+        {
+          "id": "dave-valentine",
+          "name": {
+            "en": "Dave Valentine",
+            "es": "Dave Valentine"
+          },
+          "type": "person",
+          "cat": "league",
+          "at": [
+            2.2542,
+            48.8408
+          ],
+          "date": "1954-11-13",
+          "life": [
+            "1926-09-12",
+            "1976-08-14"
+          ],
+          "country": "GBR",
+          "place": {
+            "en": "Parc des Princes, Paris, France",
+            "es": "Parque de los Príncipes, París, Francia"
+          },
+          "text": {
+            "en": "The Scottish loose forward from Huddersfield who captained Great Britain to the first Rugby League World Cup in 1954.",
+            "es": "El forward escocés del Huddersfield que capitaneó a Gran Bretaña en la conquista de la primera Copa del Mundo de Rugby League, en 1954."
+          },
+          "details": {
+            "en": "Valentine, from Hawick in the Scottish Borders, played rugby union for Scotland before turning professional with Huddersfield; like every player who switched, he was banned from union for life. A tough, skilful loose forward, he played for Great Britain through the early 1950s and was chosen as captain for the World Cup when more experienced players stayed at home. He died in 1976, aged 49.",
+            "es": "Valentine, de Hawick, en los Borders escoceses, jugó rugby union para Escocia antes de hacerse profesional en el Huddersfield; como todos los que se pasaban, quedó suspendido de por vida del union. Forward duro y hábil, jugó para Gran Bretaña a comienzos de la década de 1950 y fue elegido capitán para la Copa del Mundo cuando los jugadores con más experiencia se quedaron en casa. Murió en 1976, a los 49 años."
+          },
+          "wiki": {
+            "en": "Dave Valentine",
+            "es": ""
+          }
+        }
+      ]
+    },
+    {
+      "date": "1966-10",
+      "title": {
+        "en": "Four tackles, then six",
+        "es": "Cuatro tackles, después seis"
+      },
+      "camera": {
+        "lon": -1.5,
+        "lat": 53.75,
+        "zoom": 9
+      },
+      "text": {
+        "en": "To stop teams keeping the ball for ever, league limited possession in 1966: a team had four tackles, then had to give the ball up. Six tackles followed in 1972.",
+        "es": "Para impedir que un equipo tuviera la pelota para siempre, el league limitó la posesión en 1966: un equipo tenía cuatro tackles y después debía ceder la pelota. En 1972 llegaron los seis tackles."
+      },
+      "details": {
+        "en": "With the play-the-ball, a strong pack could keep the ball for minute after minute by driving forward and playing it back, and many matches became dull. Bill Fallowfield, the Rugby Football League's secretary, proposed an American-football-style rule of four 'downs' at the international board in 1966; New Zealand's delegates amended it so that a scrum formed after the fourth tackle. It was tried first in the BBC2 Floodlit Trophy, a midweek competition shown on television, in October 1966, and from November it applied to all matches. In 1972 the limit was raised to six tackles to allow more structured attacking play, and in 1983 the scrum after the last tackle was replaced by a simple handover. Television shaped the game in other ways too: the BBC commentator Eddie Waring, with his Yorkshire voice and catchphrases, made rugby league familiar to viewers across Britain.",
+        "es": "Con el play-the-ball, unos forwards fuertes podían quedarse con la pelota minuto tras minuto avanzando y jugándola hacia atrás, y muchos partidos se volvieron aburridos. Bill Fallowfield, secretario de la Rugby Football League, propuso en 1966 ante el consejo internacional una regla de cuatro «downs» al estilo del fútbol americano; los delegados neozelandeses la modificaron para que se formara un scrum después del cuarto tackle. Se probó primero en el BBC2 Floodlit Trophy, una competencia de mitad de semana transmitida por televisión, en octubre de 1966, y desde noviembre se aplicó a todos los partidos. En 1972 el límite subió a seis tackles para permitir un ataque más elaborado, y en 1983 el scrum tras el último tackle se reemplazó por una simple entrega de la pelota. La televisión moldeó el juego también de otras maneras: el comentarista de la BBC Eddie Waring, con su acento de Yorkshire y sus muletillas, hizo del rugby league algo familiar para los televidentes de toda Gran Bretaña."
+      },
+      "places": [
+        {
+          "id": "limited-tackle-rule",
+          "name": {
+            "en": "The limited-tackle rule",
+            "es": "La regla de los tackles limitados"
+          },
+          "type": "event",
+          "cat": "league",
+          "at": [
+            -1.5345,
+            53.8175
+          ],
+          "date": "1966-10",
+          "country": "GBR",
+          "place": {
+            "en": "Rugby Football League, Leeds, England",
+            "es": "Rugby Football League, Leeds, Inglaterra"
+          },
+          "text": {
+            "en": "From 1966 a team could keep the ball for only four tackles, later six, before giving it up: the rule that shaped modern rugby league.",
+            "es": "Desde 1966 un equipo solo podía conservar la pelota durante cuatro tackles, luego seis, antes de cederla: la regla que dio forma al rugby league moderno."
+          },
+          "details": {
+            "en": "The rule turned league into a game of sets: a team uses its tackles to gain ground and then kicks, usually on the last tackle, to win position. It ended the long, grinding spells of possession of the 1950s and 1960s and made the game faster and more tactical. Australia, long against change, adopted it after St George’s run of 11 straight Sydney titles had shown how dull one-sided matches could be.",
+            "es": "La regla convirtió al league en un juego de series: un equipo usa sus tackles para ganar terreno y luego patea, por lo general en el último tackle, para ganar posición. Terminó con las largas y pesadas posesiones de las décadas de 1950 y 1960 e hizo el juego más rápido y táctico. Australia, durante mucho tiempo contraria al cambio, la adoptó después de que la racha de 11 títulos seguidos del St George en Sídney mostrara lo aburridos que podían ser los partidos desparejos."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "Four tackles",
+                "es": "Cuatro tackles"
+              },
+              "value": {
+                "en": "October 1966 (BBC2 Floodlit Trophy), all matches from November",
+                "es": "octubre de 1966 (BBC2 Floodlit Trophy), todos los partidos desde noviembre"
+              }
+            },
+            {
+              "label": {
+                "en": "Six tackles",
+                "es": "Seis tackles"
+              },
+              "value": {
+                "en": "1972",
+                "es": "1972"
+              }
+            }
+          ]
+        },
+        {
+          "id": "bill-fallowfield",
+          "name": {
+            "en": "Bill Fallowfield",
+            "es": "Bill Fallowfield"
+          },
+          "type": "person",
+          "cat": "league",
+          "at": [
+            -1.5332,
+            53.8183
+          ],
+          "date": "1966",
+          "life": [
+            "1914-07-20",
+            "1985-11-12"
+          ],
+          "country": "GBR",
+          "place": {
+            "en": "Leeds, England",
+            "es": "Leeds, Inglaterra"
+          },
+          "text": {
+            "en": "Secretary of the Rugby Football League from 1946 to 1974, who proposed limiting possession to four tackles.",
+            "es": "Secretario de la Rugby Football League de 1946 a 1974, que propuso limitar la posesión a cuatro tackles."
+          },
+          "details": {
+            "en": "Fallowfield, a former rugby union player, ran league's administration from Leeds for almost three decades after the Second World War. He welcomed television, backed the BBC2 Floodlit Trophy, and looked to American football for the idea of 'downs' that became the limited-tackle rule. A strong-willed administrator who kept a firm hold on the game's rules and money, he retired in 1974 and was succeeded by David Oxley.",
+            "es": "Fallowfield, exjugador de rugby union, dirigió la administración del league desde Leeds durante casi tres décadas después de la Segunda Guerra Mundial. Recibió con agrado a la televisión, apoyó el BBC2 Floodlit Trophy y tomó del fútbol americano la idea de los «downs» que se convirtió en la regla de los tackles limitados. Administrador de carácter fuerte, que controlaba con firmeza el reglamento y el dinero del juego, se retiró en 1974 y lo sucedió David Oxley."
+          },
+          "wiki": {
+            "en": "Bill Fallowfield",
+            "es": ""
+          }
+        },
+        {
+          "id": "bbc2-floodlit-trophy",
+          "name": {
+            "en": "BBC2 Floodlit Trophy",
+            "es": "Trofeo BBC2 Floodlit"
+          },
+          "type": "institution",
+          "cat": "league",
+          "at": [
+            -1.3408,
+            53.7297
+          ],
+          "date": "1965",
+          "country": "GBR",
+          "place": {
+            "en": "Wheldon Road, Castleford, England (first winners)",
+            "es": "Wheldon Road, Castleford, Inglaterra (primeros campeones)"
+          },
+          "text": {
+            "en": "A midweek floodlit competition created for BBC television in 1965. The four-tackle rule was first tried in it in October 1966.",
+            "es": "Una competencia nocturna de mitad de semana creada para la televisión de la BBC en 1965. La regla de los cuatro tackles se probó por primera vez en ella en octubre de 1966."
+          },
+          "details": {
+            "en": "Played under floodlights on weekday evenings from 1965 to 1980, it brought rugby league to a national audience on the BBC’s second channel. Castleford, from the Yorkshire coalfield, won the first final in 1966. The televised matches gave smaller clubs with floodlights a national stage, and the four-tackle rule tried in them was adopted for all matches within weeks. The competition ended when the BBC cut its sports budget.",
+            "es": "Se jugó bajo luz artificial en noches de semana de 1965 a 1980 y llevó el rugby league a un público nacional por el segundo canal de la BBC. Castleford, de la cuenca minera de Yorkshire, ganó la primera final en 1966. Los partidos televisados dieron a clubes chicos con iluminación una vidriera nacional, y la regla de los cuatro tackles que se probó en ellos se adoptó para todos los partidos en pocas semanas. La competencia terminó cuando la BBC recortó su presupuesto para deportes."
+          },
+          "wiki": {
+            "en": "BBC2 Floodlit Trophy",
+            "es": ""
+          }
+        },
+        {
+          "id": "eddie-waring",
+          "name": {
+            "en": "Eddie Waring",
+            "es": "Eddie Waring"
+          },
+          "type": "person",
+          "cat": "league",
+          "at": [
+            -1.629,
+            53.691
+          ],
+          "date": "1966",
+          "life": [
+            "1910-02-21",
+            "1986-10-28"
+          ],
+          "country": "GBR",
+          "place": {
+            "en": "Dewsbury, England",
+            "es": "Dewsbury, Inglaterra"
+          },
+          "text": {
+            "en": "The BBC's voice of rugby league from the 1950s to 1981, whose Yorkshire accent and catchphrases such as 'up and under' made him a national figure.",
+            "es": "La voz del rugby league en la BBC desde la década de 1950 hasta 1981, cuyo acento de Yorkshire y muletillas como «up and under» lo hicieron famoso en todo el país."
+          },
+          "details": {
+            "en": "Waring, from Dewsbury, managed the Dewsbury club during the Second World War before turning to journalism and broadcasting. For decades he commentated on the Wembley finals and the televised matches. Some in the game felt his comic style made league look like a northern novelty; to millions of viewers he was its friendly face. He also presented the BBC game show It’s a Knockout, which made him known far beyond rugby league.",
+            "es": "Waring, de Dewsbury, dirigió el club de su ciudad durante la Segunda Guerra Mundial antes de pasarse al periodismo y a la radio y la televisión. Durante décadas comentó las finales de Wembley y los partidos televisados. Algunos en el ambiente sentían que su estilo humorístico hacía ver al league como una curiosidad del norte; para millones de televidentes era su cara amable. También condujo el programa de juegos de la BBC It’s a Knockout, que lo hizo conocido mucho más allá del rugby league."
+          },
+          "wiki": {
+            "en": "Eddie Waring",
+            "es": ""
+          }
+        }
+      ]
+    },
+    {
+      "date": "1972-11-11",
+      "title": {
+        "en": "Clive Sullivan's World Cup",
+        "es": "La Copa del Mundo de Clive Sullivan"
+      },
+      "camera": {
+        "lon": 1.8,
+        "lat": 49.5,
+        "zoom": 4.6
+      },
+      "text": {
+        "en": "In 1972 the Hull wing Clive Sullivan became the first Black captain of a British national team in any major sport, and led Great Britain to the World Cup in France.",
+        "es": "En 1972 el wing del Hull Clive Sullivan fue el primer capitán negro de una selección nacional británica en un deporte importante, y llevó a Gran Bretaña a ganar la Copa del Mundo en Francia."
+      },
+      "details": {
+        "en": "Rugby league welcomed Black players long before most British sports. Lucius Banks, an African-American soldier, played for Hunslet in 1912; Roy Francis played for Wigan and Great Britain in the 1940s and became the first Black coach in British professional sport, at Hull; and Billy Boston, from Cardiff's docklands, scored hundreds of tries for Wigan in the 1950s and 1960s. Many of these men came from Wales, where rugby union offered them neither money nor, often, a fair chance. Clive Sullivan, also from Cardiff, joined Hull in 1961 and was made Great Britain captain for the 1972 World Cup. Britain won all three of its group matches, and the final against Australia at the Stade de Gerland in Lyon on 11 November ended 10–10 after extra time, before only 4,231 people; Britain took the title for its better record. It was Britain's last World Cup win.",
+        "es": "El rugby league recibió a jugadores negros mucho antes que la mayoría de los deportes británicos. Lucius Banks, un soldado afroestadounidense, jugó para Hunslet en 1912; Roy Francis jugó para Wigan y Gran Bretaña en la década de 1940 y fue el primer entrenador negro del deporte profesional británico, en el Hull; y Billy Boston, de la zona portuaria de Cardiff, marcó cientos de tries para Wigan en las décadas de 1950 y 1960. Muchos de estos hombres venían de Gales, donde el rugby union no les ofrecía dinero y a menudo tampoco una oportunidad justa. Clive Sullivan, también de Cardiff, llegó al Hull en 1961 y fue nombrado capitán de Gran Bretaña para la Copa del Mundo de 1972. Gran Bretaña ganó sus tres partidos de grupo, y la final contra Australia en el Estadio de Gerland, en Lyon, el 11 de noviembre, terminó 10-10 tras el tiempo suplementario, ante apenas 4231 personas; Gran Bretaña se quedó con el título por su mejor campaña. Fue la última Copa del Mundo que ganó."
+      },
+      "places": [
+        {
+          "id": "clive-sullivan",
+          "name": {
+            "en": "Clive Sullivan",
+            "es": "Clive Sullivan"
+          },
+          "type": "person",
+          "cat": "league",
+          "at": [
+            -0.3688,
+            53.7372
+          ],
+          "date": "1972-11-11",
+          "life": [
+            "1943-04-09",
+            "1985-10-08"
+          ],
+          "country": "GBR",
+          "place": {
+            "en": "Hull, England",
+            "es": "Hull, Inglaterra"
+          },
+          "text": {
+            "en": "The Welsh wing who in 1972 became the first Black captain of a British national team in a major sport, and led Great Britain to the Rugby League World Cup.",
+            "es": "El wing galés que en 1972 fue el primer capitán negro de una selección nacional británica en un deporte importante, y llevó a Gran Bretaña a ganar la Copa del Mundo de Rugby League."
+          },
+          "details": {
+            "en": "Sullivan, born in Cardiff, joined Hull FC in 1961 and became one of the fastest wings of his time. He later moved across the city to Hull Kingston Rovers, one of very few players loved on both sides of the Hull derby. He died of cancer in 1985, aged 42, and the main road into Hull, the A63, was named Clive Sullivan Way in his memory.",
+            "es": "Sullivan, nacido en Cardiff, llegó al Hull FC en 1961 y fue uno de los wings más rápidos de su época. Después se pasó al otro club de la ciudad, Hull Kingston Rovers, y fue uno de los pocos jugadores queridos por ambos lados del clásico de Hull. Murió de cáncer en 1985, a los 42 años, y la principal vía de entrada a Hull, la A63, se llamó Clive Sullivan Way en su memoria."
+          },
+          "wiki": {
+            "en": "Clive Sullivan",
+            "es": ""
+          }
+        },
+        {
+          "id": "hull-fc",
+          "name": {
+            "en": "Hull FC",
+            "es": "Hull FC (Hull, Inglaterra)"
+          },
+          "type": "institution",
+          "cat": "league",
+          "at": [
+            -0.37,
+            53.738
+          ],
+          "date": "1865",
+          "country": "GBR",
+          "place": {
+            "en": "The Boulevard, Hull, England",
+            "es": "The Boulevard, Hull, Inglaterra"
+          },
+          "text": {
+            "en": "The Hull club, founded in 1865 and a founder of the Northern Union, where Roy Francis became the first Black coach in British professional sport and Clive Sullivan began his career.",
+            "es": "El club de Hull, fundado en 1865 y fundador de la Northern Union, donde Roy Francis fue el primer entrenador negro del deporte profesional británico y Clive Sullivan empezó su carrera."
+          },
+          "details": {
+            "en": "Hull FC played for more than a century at the Boulevard, in the west of the city, known for its noisy terrace, before moving to a new stadium in 2003. Under Roy Francis in the 1950s it won the championship twice. The city's derby against Hull Kingston Rovers, from the east bank of the River Hull, is one of the fiercest in the game.",
+            "es": "El Hull FC jugó más de un siglo en el Boulevard, al oeste de la ciudad, famoso por su ruidosa tribuna, antes de mudarse a un estadio nuevo en 2003. Con Roy Francis, en la década de 1950, ganó dos veces el campeonato. El clásico de la ciudad contra Hull Kingston Rovers, de la orilla este del río Hull, es uno de los más feroces del juego."
+          },
+          "wiki": {
+            "en": "Hull F.C.",
+            "es": "Hull FC"
+          }
+        },
+        {
+          "id": "rlwc-1972-final",
+          "name": {
+            "en": "1972 Rugby League World Cup final",
+            "es": "Final de la Copa del Mundo de Rugby League de 1972"
+          },
+          "type": "event",
+          "cat": "league",
+          "at": [
+            4.8323,
+            45.7238
+          ],
+          "date": "1972-11-11",
+          "country": "FRA",
+          "place": {
+            "en": "Stade de Gerland, Lyon, France",
+            "es": "Estadio de Gerland, Lyon, Francia"
+          },
+          "text": {
+            "en": "Great Britain and Australia drew 10–10 at Lyon's Stade de Gerland; Britain took the title for its better record in the group. It was Britain's last World Cup win.",
+            "es": "Gran Bretaña y Australia empataron 10-10 en el Estadio de Gerland de Lyon; Gran Bretaña se quedó con el título por su mejor campaña en el grupo. Fue la última Copa del Mundo que ganó."
+          },
+          "details": {
+            "en": "Only 4,231 people watched in Lyon, a sign of how far French league had fallen from its post-war peak. Extra time could not separate the teams, and Britain, unbeaten in the tournament, were declared champions. Clive Sullivan scored a celebrated long-range try in the final. Since then the World Cup has been won by Australia, except in 2008, when New Zealand beat them in the final.",
+            "es": "Apenas 4231 personas lo vieron en Lyon, una señal de cuánto había caído el league francés desde su apogeo de posguerra. El tiempo suplementario no pudo separar a los equipos, y Gran Bretaña, invicta en el torneo, fue declarada campeona. Clive Sullivan marcó en la final un célebre try tras una larga carrera. Desde entonces la Copa del Mundo la ha ganado Australia, salvo en 2008, cuando Nueva Zelanda la venció en la final."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "Crowd",
+                "es": "Público"
+              },
+              "value": {
+                "en": "4,231",
+                "es": "4231 personas"
+              }
+            }
+          ],
+          "wiki": {
+            "en": "1972 Rugby League World Cup",
+            "es": "Copa Mundial de Rugby League de 1972"
+          }
+        }
+      ]
+    },
+    {
+      "date": "1980-07-08",
+      "title": {
+        "en": "State of Origin",
+        "es": "El State of Origin"
+      },
+      "camera": {
+        "lon": 151.5,
+        "lat": -30.5,
+        "zoom": 4.6
+      },
+      "text": {
+        "en": "On 8 July 1980 Queensland played New South Wales with players picked by the state where they began their careers. Queensland won 20–10 at Lang Park, and State of Origin was born.",
+        "es": "El 8 de julio de 1980, Queensland jugó contra Nueva Gales del Sur con jugadores elegidos según el estado donde habían empezado su carrera. Queensland ganó 20-10 en Lang Park, y así nació el State of Origin."
+      },
+      "details": {
+        "en": "For decades Queensland's best players had been lured south by Sydney's richer clubs, and then had to play for New South Wales against their home state, which lost interstate match after match. In 1980 Queensland's officials persuaded the authorities to try one match under 'state of origin' rules. Before 33,210 people at Lang Park in Brisbane, Queensland, captained by the 35-year-old Arthur Beetson, who had played for New South Wales many times, won 20–10. From 1982 Origin became a three-match series every year, and Wally Lewis, 'the King', led Queensland through the 1980s. Origin became the most-watched rugby league in Australia, followed with passion in Papua New Guinea too. Beetson was also the first Aboriginal Australian to captain his country in any sport, in 1973.",
+        "es": "Durante décadas los mejores jugadores de Queensland se iban al sur atraídos por los clubes más ricos de Sídney, y luego tenían que jugar para Nueva Gales del Sur contra su estado natal, que perdía partido tras partido. En 1980 los dirigentes de Queensland convencieron a las autoridades de probar un partido con reglas de «estado de origen». Ante 33 210 personas en Lang Park, Brisbane, Queensland, capitaneada por Arthur Beetson, de 35 años, que había jugado muchas veces para Nueva Gales del Sur, ganó 20-10. Desde 1982 el Origin pasó a ser una serie anual de tres partidos, y Wally Lewis, «el Rey», encabezó a Queensland durante la década de 1980. El Origin se convirtió en el rugby league más visto de Australia, seguido con pasión también en Papúa Nueva Guinea. Beetson fue además el primer aborigen australiano que capitaneó a su país en cualquier deporte, en 1973."
+      },
+      "places": [
+        {
+          "id": "state-of-origin",
+          "name": {
+            "en": "State of Origin",
+            "es": "State of Origin (Queensland contra Nueva Gales del Sur)"
+          },
+          "type": "institution",
+          "cat": "league",
+          "at": [
+            153.0106,
+            -27.464
+          ],
+          "date": "1980-07-08",
+          "country": "AUS",
+          "place": {
+            "en": "Lang Park, Brisbane, Australia",
+            "es": "Estadio Lang Park, Brisbane, Australia"
+          },
+          "text": {
+            "en": "The annual series between Queensland and New South Wales, with players chosen by the state where they first played senior rugby league. It began as a single match in 1980.",
+            "es": "La serie anual entre Queensland y Nueva Gales del Sur, con jugadores elegidos según el estado donde jugaron por primera vez al rugby league de primera. Empezó como un solo partido en 1980."
+          },
+          "details": {
+            "en": "Players qualify by the state where they first played senior rugby league, not where they play now, which brought Queensland's stars home from Sydney's clubs. Origin is played in three matches each winter, in Brisbane, Sydney and sometimes other cities, between Queensland's Maroons and New South Wales's Blues. Its intensity and rivalry have made it the biggest event in Australian rugby league, and a women's State of Origin has been played since 1999 and as a series since 2024.",
+            "es": "Los jugadores se eligen según el estado donde jugaron por primera vez al rugby league de primera, no donde juegan ahora, lo que devolvió a Queensland sus estrellas de los clubes de Sídney. El Origin se juega en tres partidos cada invierno, en Brisbane, Sídney y a veces otras ciudades, entre los Maroons de Queensland y los Blues de Nueva Gales del Sur. Su intensidad y su rivalidad lo convirtieron en el mayor acontecimiento del rugby league australiano, y desde 1999 se juega un State of Origin femenino, como serie desde 2024."
+          },
+          "wiki": {
+            "en": "State of Origin series",
+            "es": ""
+          }
+        },
+        {
+          "id": "state-of-origin-1980",
+          "name": {
+            "en": "State of Origin, 1980",
+            "es": "El State of Origin de 1980"
+          },
+          "type": "event",
+          "cat": "league",
+          "at": [
+            153.0094,
+            -27.4647
+          ],
+          "date": "1980-07-08",
+          "country": "AUS",
+          "place": {
+            "en": "Lang Park, Brisbane, Australia",
+            "es": "Estadio Lang Park, Brisbane, Australia"
+          },
+          "text": {
+            "en": "The first State of Origin match: Queensland 20–10 New South Wales at Lang Park, Brisbane, before 33,210 people.",
+            "es": "El primer partido del State of Origin: Queensland 20-10 Nueva Gales del Sur en Lang Park, Brisbane, ante 33 210 personas."
+          },
+          "details": {
+            "en": "It was the third match of that year's interstate series, which New South Wales had already won 2–0 under the old residence rules, so little seemed at stake. Many expected a mismatch, as New South Wales had won most interstate games. Instead Queensland's returning stars, with Beetson leading the pack, won comfortably in a fierce game. The English referee was Billy Thompson. The success of the experiment made the series permanent.",
+            "es": "Era el tercer partido de la serie interestatal de ese año, que Nueva Gales del Sur ya había ganado 2-0 con las viejas reglas de residencia, así que poco parecía estar en juego. Muchos esperaban un partido desparejo, porque Nueva Gales del Sur había ganado la mayoría de los partidos interestatales. En cambio, las estrellas que volvían a Queensland, con Beetson al frente de los forwards, ganaron con comodidad en un partido feroz. El árbitro fue el inglés Billy Thompson. El éxito del experimento hizo permanente la serie."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "Crowd",
+                "es": "Público"
+              },
+              "value": {
+                "en": "33,210",
+                "es": "33 210 personas"
+              }
+            }
+          ],
+          "wiki": {
+            "en": "1980 State of Origin game",
+            "es": ""
+          }
+        },
+        {
+          "id": "arthur-beetson",
+          "name": {
+            "en": "Arthur Beetson",
+            "es": "Arthur Beetson"
+          },
+          "type": "person",
+          "cat": "league",
+          "at": [
+            153.0082,
+            -27.4655
+          ],
+          "date": "1980-07-08",
+          "life": [
+            "1945-01-22",
+            "2011-12-01"
+          ],
+          "country": "AUS",
+          "place": {
+            "en": "Lang Park, Brisbane, Australia",
+            "es": "Estadio Lang Park, Brisbane, Australia"
+          },
+          "text": {
+            "en": "The Queensland forward who captained his state in the first State of Origin in 1980. In 1973 he became the first Aboriginal Australian to captain his country in any sport.",
+            "es": "El forward de Queensland que capitaneó a su estado en el primer State of Origin, en 1980. En 1973 fue el primer aborigen australiano en capitanear a su país en cualquier deporte."
+          },
+          "details": {
+            "en": "Beetson, born in Roma, Queensland, was a big, skilful forward who made his name with Balmain and Eastern Suburbs in Sydney. Near the end of his career he led Queensland in 1980, and he later coached Queensland and Australia. His leadership in 1980, at 35 and near the end of his career, is remembered as the moment that made the Origin idea work. He was named one of the 'Immortals' of Australian rugby league, and died in 2011, aged 66.",
+            "es": "Beetson, nacido en Roma, Queensland, era un forward grande y hábil que se hizo famoso con el Balmain y el Eastern Suburbs en Sídney. Cerca del final de su carrera capitaneó a Queensland en 1980, y luego dirigió a Queensland y a Australia. Su liderazgo en 1980, a los 35 años y cerca del final de su carrera, se recuerda como el momento que hizo funcionar la idea del Origin. Fue nombrado uno de los «Inmortales» del rugby league australiano, y murió en 2011, a los 66 años."
+          },
+          "wiki": {
+            "en": "Arthur Beetson",
+            "es": ""
+          }
+        },
+        {
+          "id": "wally-lewis",
+          "name": {
+            "en": "Wally Lewis",
+            "es": "Wally Lewis"
+          },
+          "type": "person",
+          "cat": "league",
+          "at": [
+            153.01,
+            -27.4655
+          ],
+          "date": "1980-07-08",
+          "life": [
+            "1959-12-01",
+            null
+          ],
+          "country": "AUS",
+          "place": {
+            "en": "Lang Park, Brisbane, Australia",
+            "es": "Estadio Lang Park, Brisbane, Australia"
+          },
+          "text": {
+            "en": "'The King', the Queensland five-eighth who played in the first State of Origin in 1980 and captained his state through the 1980s.",
+            "es": "«El Rey», el medio apertura de Queensland que jugó en el primer State of Origin, en 1980, y capitaneó a su estado durante la década de 1980."
+          },
+          "details": {
+            "en": "Lewis, from Brisbane, played in more than 30 Origin matches, nearly all of them as captain, won the man-of-the-match award more often than anyone in his era and also captained Australia. A statue of him stands outside Lang Park, now called Suncorp Stadium. In later life he spoke publicly about the dementia he believed was caused by the head knocks of his career.",
+            "es": "Lewis, de Brisbane, jugó más de 30 partidos del Origin, casi todos como capitán, fue elegido mejor jugador del partido más veces que nadie en su época y también capitaneó a Australia. Una estatua suya se alza frente a Lang Park, hoy llamado Suncorp Stadium. Ya mayor, habló en público de la demencia que creía causada por los golpes en la cabeza de su carrera."
+          },
+          "wiki": {
+            "en": "Wally Lewis",
+            "es": ""
+          }
+        }
+      ]
+    },
+    {
+      "date": "1998",
+      "title": {
+        "en": "War and peace",
+        "es": "Guerra y paz"
+      },
+      "camera": {
+        "lon": 70,
+        "lat": 10,
+        "zoom": 1
+      },
+      "text": {
+        "en": "In 1995 Rupert Murdoch's Super League split the game in Australia and moved British league to summer. After two years of war, the National Rugby League was formed in 1998.",
+        "es": "En 1995 la Super League de Rupert Murdoch dividió el juego en Australia y pasó el league británico al verano. Tras dos años de guerra, en 1998 se formó la National Rugby League."
+      },
+      "details": {
+        "en": "Pay television needed sport, and in 1995 Murdoch's News Limited launched Super League, signing players and whole clubs with huge contracts in a battle with the Australian Rugby League and its broadcast partners. Court cases delayed Super League until 1997, when Australia had two rival competitions. In Britain the Rugby Football League accepted £87 million from News for a European Super League played in summer from 1996, breaking a century of winter tradition; the first match, on 29 March 1996, saw Paris Saint-Germain beat Sheffield Eagles 30–24 at the Stade Charléty. In Australia peace came in 1998 with the National Rugby League, owned jointly by the ARL and News Limited, with 20 clubs; several old Sydney clubs merged or were cut. Meanwhile rugby union turned professional in August 1995, ending its century-old ban on league players. In 1996 Wigan, league's champions, beat union's champions Bath 82–6 under league rules at Maine Road, and lost 44–19 under union rules at Twickenham.",
+        "es": "La televisión paga necesitaba deportes, y en 1995 News Limited, de Murdoch, lanzó la Super League, que contrató jugadores y clubes enteros con contratos enormes en una pelea con la Australian Rugby League y sus socios televisivos. Los juicios demoraron la Super League hasta 1997, cuando Australia tuvo dos competencias rivales. En Gran Bretaña, la Rugby Football League aceptó 87 millones de libras de News por una Super League europea jugada en verano desde 1996, lo que rompió un siglo de tradición invernal; el primer partido, el 29 de marzo de 1996, vio al Paris Saint-Germain vencer 30-24 al Sheffield Eagles en el Estadio Charléty. En Australia la paz llegó en 1998 con la National Rugby League, de propiedad compartida entre la ARL y News Limited, con 20 clubes; varios clubes históricos de Sídney se fusionaron o quedaron afuera. Mientras tanto, el rugby union se hizo profesional en agosto de 1995 y terminó con su prohibición centenaria a los jugadores de league. En 1996 Wigan, campeón del league, venció 82-6 a Bath, campeón del union, con reglas de league en Maine Road, y perdió 44-19 con reglas de union en Twickenham."
+      },
+      "places": [
+        {
+          "id": "super-league-war",
+          "name": {
+            "en": "The Super League war",
+            "es": "La guerra de la Super League"
+          },
+          "type": "event",
+          "cat": "league",
+          "at": [
+            151.2093,
+            -33.8688
+          ],
+          "date": "1995-04",
+          "end": "1997-12",
+          "country": "AUS",
+          "place": {
+            "en": "Sydney, Australia",
+            "es": "Sídney, Australia"
+          },
+          "text": {
+            "en": "The battle of 1995–97 between Rupert Murdoch's Super League and the Australian Rugby League for control of the professional game. It ended with the NRL in 1998.",
+            "es": "La pelea de 1995-1997 entre la Super League de Rupert Murdoch y la Australian Rugby League por el control del juego profesional. Terminó con la NRL en 1998."
+          },
+          "details": {
+            "en": "News Limited wanted rugby league for its new pay-television channels; the ARL's rights were held by rival broadcasters. Players were offered fortunes to sign, clubs were split, and the courts first upheld the ARL's loyalty agreements, then overturned them on appeal. In 1997 Australia had two premierships and two sets of test teams. Crowds and sponsors fell, and both sides agreed to merge in the National Rugby League.",
+            "es": "News Limited quería el rugby league para sus nuevos canales de televisión paga; los derechos de la ARL estaban en manos de cadenas rivales. A los jugadores les ofrecían fortunas por firmar, los clubes se dividieron, y la justicia primero respaldó los acuerdos de lealtad de la ARL y después los anuló en apelación. En 1997 Australia tuvo dos campeonatos y dos selecciones. El público y los patrocinadores se alejaron, y ambos bandos acordaron fusionarse en la National Rugby League."
+          },
+          "wiki": {
+            "en": "Super League war",
+            "es": ""
+          }
+        },
+        {
+          "id": "super-league",
+          "name": {
+            "en": "Super League",
+            "es": "Super League (Europa)"
+          },
+          "type": "institution",
+          "cat": "league",
+          "at": [
+            2.3451,
+            48.8172
+          ],
+          "date": "1996-03-29",
+          "country": "GBR",
+          "place": {
+            "en": "Stade Charléty, Paris, France (first match)",
+            "es": "Estadio Charléty, París, Francia (primer partido)"
+          },
+          "text": {
+            "en": "Europe's top rugby league competition, played in summer since 1996. Its first match was Paris Saint-Germain against Sheffield Eagles at the Stade Charléty.",
+            "es": "La principal competencia de rugby league de Europa, jugada en verano desde 1996. Su primer partido fue Paris Saint-Germain contra Sheffield Eagles en el Estadio Charléty."
+          },
+          "details": {
+            "en": "News Corporation's money brought full-time professionalism to British league, and the switch to summer was meant to avoid football's season and suit television. Plans to merge historic clubs caused uproar and were dropped. The Paris club lasted only two seasons, but the Catalans Dragons of Perpignan joined in 2006 and Toulouse later, and Super League clubs still dominate the Challenge Cup.",
+            "es": "El dinero de News Corporation llevó el profesionalismo de tiempo completo al league británico, y el paso al verano buscaba evitar la temporada del fútbol y adaptarse a la televisión. Los planes de fusionar clubes históricos causaron un escándalo y se abandonaron. El club de París duró solo dos temporadas, pero los Catalans Dragons de Perpiñán se sumaron en 2006 y más tarde Toulouse, y los clubes de la Super League siguen dominando la Challenge Cup."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "First match",
+                "es": "Primer partido"
+              },
+              "value": {
+                "en": "Paris Saint-Germain 30–24 Sheffield Eagles, 29 March 1996",
+                "es": "Paris Saint-Germain 30-24 Sheffield Eagles, 29 de marzo de 1996"
+              }
+            }
+          ],
+          "wiki": {
+            "en": "Super League",
+            "es": "Super League"
+          }
+        },
+        {
+          "id": "national-rugby-league",
+          "name": {
+            "en": "National Rugby League",
+            "es": "National Rugby League (NRL)"
+          },
+          "type": "institution",
+          "cat": "league",
+          "at": [
+            151.2253,
+            -33.8892
+          ],
+          "date": "1998",
+          "country": "AUS",
+          "place": {
+            "en": "Sydney, Australia",
+            "es": "Sídney, Australia"
+          },
+          "text": {
+            "en": "Australia's professional rugby league competition, formed in 1998 to end the Super League war. It includes a New Zealand club and is to admit a team from Papua New Guinea.",
+            "es": "La competencia profesional de rugby league de Australia, formada en 1998 para terminar con la guerra de la Super League. Incluye un club de Nueva Zelanda y va a admitir un equipo de Papúa Nueva Guinea."
+          },
+          "details": {
+            "en": "The NRL began with 20 clubs and cut them to 14 within two years, ending or merging historic Sydney clubs; South Sydney fought its way back through the courts. Its grand final in Sydney is one of the biggest events in Australian sport, and its players come from across the Pacific: many have Samoan, Tongan, Fijian, Māori or Aboriginal heritage. A women’s competition, the NRLW, began in 2018.",
+            "es": "La NRL empezó con 20 clubes y los redujo a 14 en dos años, lo que eliminó o fusionó clubes históricos de Sídney; South Sydney volvió gracias a la justicia. Su gran final en Sídney es uno de los mayores acontecimientos del deporte australiano, y sus jugadores vienen de todo el Pacífico: muchos tienen raíces samoanas, tonganas, fiyianas, maoríes o aborígenes. Una competencia femenina, la NRLW, empezó en 2018."
+          },
+          "wiki": {
+            "en": "National Rugby League",
+            "es": "National Rugby League"
+          }
+        },
+        {
+          "id": "wigan-bath-1996",
+          "name": {
+            "en": "Wigan v Bath, 1996",
+            "es": "Wigan-Bath, 1996"
+          },
+          "type": "event",
+          "cat": "league",
+          "at": [
+            -2.2353,
+            53.4511
+          ],
+          "date": "1996-05-08",
+          "country": "GBR",
+          "place": {
+            "en": "Maine Road, Manchester, England",
+            "es": "Maine Road, Mánchester, Inglaterra"
+          },
+          "text": {
+            "en": "The first cross-code challenge: league champions Wigan beat union champions Bath 82–6 under league rules, then lost 44–19 under union rules at Twickenham.",
+            "es": "El primer desafío entre códigos: Wigan, campeón del league, venció 82-6 a Bath, campeón del union, con reglas de league, y luego perdió 44-19 con reglas de union en Twickenham."
+          },
+          "details": {
+            "en": "The matches were possible only because union had dropped its ban on league a few months earlier. Each side won easily at its own code, which showed how far the two games had grown apart in a hundred years. That spring Wigan also won the Middlesex Sevens, union's famous sevens tournament at Twickenham, and within months Wigan stars such as Jason Robinson were playing union for Bath in league's off-season, something unthinkable a year earlier.",
+            "es": "Los partidos fueron posibles solo porque el union había levantado su prohibición al league unos meses antes. Cada equipo ganó con facilidad en su propio código, lo que mostró cuánto se habían separado los dos juegos en cien años. Esa primavera Wigan también ganó el Middlesex Sevens, el famoso torneo de seven del union en Twickenham, y a los pocos meses estrellas del Wigan como Jason Robinson jugaban al union para Bath fuera de la temporada del league, algo impensable un año antes."
+          },
+          "wiki": {
+            "en": "Bath Rugby",
+            "es": "Bath Rugby"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2022-11-19",
+      "title": {
+        "en": "Women, wheelchairs and the Pacific",
+        "es": "Mujeres, sillas de ruedas y el Pacífico"
+      },
+      "camera": {
+        "lon": 75,
+        "lat": 15,
+        "zoom": 1
+      },
+      "text": {
+        "en": "New Zealand won the first women's World Cup in 2000. In 2022 men's, women's and wheelchair World Cups were played together in England, and league is Papua New Guinea's national sport.",
+        "es": "Nueva Zelanda ganó la primera Copa del Mundo femenina en 2000. En 2022 se jugaron juntas en Inglaterra las Copas del Mundo masculina, femenina y en silla de ruedas, y el league es el deporte nacional de Papúa Nueva Guinea."
+      },
+      "details": {
+        "en": "Women's rugby league teams grew up in the 1980s and 1990s in Britain, Australia and New Zealand, often with little money or support. The first Women's Rugby League World Cup was played in England in 2000, and New Zealand beat Great Britain 26–4 in the final at Warrington, before 1,262 people. Australia's NRL Women's Premiership began in 2018. The 2021 World Cup, delayed a year by the pandemic, put women's and wheelchair tournaments alongside the men's for the first time. On 19 November 2022, 67,502 people at Old Trafford saw Australia beat New Zealand 54–4 in the women's final and Samoa 30–10 in the men's; the day before, England beat France 28–24 in the wheelchair final in Manchester. In Papua New Guinea, where Australians brought the game in the colonial era, league is the national sport, the PNG Hunters joined Queensland's state competition in 2014, and the NRL has agreed to admit a team from the country. Samoa, Tonga and Fiji, with players raised in Australia and New Zealand, have become forces in the men's game.",
+        "es": "Los equipos femeninos de rugby league surgieron en las décadas de 1980 y 1990 en Gran Bretaña, Australia y Nueva Zelanda, a menudo con poco dinero y escaso apoyo. La primera Copa del Mundo Femenina de Rugby League se jugó en Inglaterra en 2000, y Nueva Zelanda venció 26-4 a Gran Bretaña en la final en Warrington, ante 1262 personas. La liga femenina de la NRL australiana empezó en 2018. La Copa del Mundo de 2021, demorada un año por la pandemia, reunió por primera vez los torneos femenino y en silla de ruedas con el masculino. El 19 de noviembre de 2022, 67 502 personas en Old Trafford vieron a Australia vencer 54-4 a Nueva Zelanda en la final femenina y 30-10 a Samoa en la masculina; el día anterior, Inglaterra venció 28-24 a Francia en la final en silla de ruedas, en Mánchester. En Papúa Nueva Guinea, adonde los australianos llevaron el juego en la época colonial, el league es el deporte nacional, los PNG Hunters se sumaron al campeonato estatal de Queensland en 2014 y la NRL aceptó admitir un equipo del país. Samoa, Tonga y Fiyi, con jugadores criados en Australia y Nueva Zelanda, se convirtieron en potencias del juego masculino."
+      },
+      "moves": [
+        {
+          "side": "spread",
+          "path": [
+            [
+              153.2,
+              -27.25
+            ],
+            [
+              153.3,
+              -26.9
+            ],
+            [
+              154,
+              -25.5
+            ],
+            [
+              153.5,
+              -23.5
+            ],
+            [
+              151.5,
+              -16
+            ],
+            [
+              148.5,
+              -11.5
+            ],
+            [
+              147.3,
+              -10.2
+            ],
+            [
+              147,
+              -9.6
+            ],
+            [
+              147.15,
+              -9.47
+            ]
+          ],
+          "by": "sea",
+          "label": {
+            "en": "League in Papua New Guinea",
+            "es": "El league en Papúa Nueva Guinea"
+          }
+        }
+      ],
+      "places": [
+        {
+          "id": "womens-rugby-league-world-cup",
+          "name": {
+            "en": "Women's Rugby League World Cup",
+            "es": "Copa del Mundo Femenina de Rugby League"
+          },
+          "type": "institution",
+          "cat": "league",
+          "at": [
+            -2.596,
+            53.39
+          ],
+          "date": "2000-11",
+          "place": {
+            "en": "England (first tournament; final at Warrington)",
+            "es": "Inglaterra (primer torneo; final en Warrington)"
+          },
+          "text": {
+            "en": "The women's world championship of rugby league, first played in England in 2000. New Zealand beat Great Britain 26–4 in the final at Warrington.",
+            "es": "El campeonato mundial femenino de rugby league, jugado por primera vez en Inglaterra en 2000. Nueva Zelanda venció 26-4 a Gran Bretaña en la final en Warrington."
+          },
+          "details": {
+            "en": "New Zealand won the first three tournaments, in 2000, 2003 and 2008, and Australia's Jillaroos the next three. The crowd for the first final was only 1,262; in 2022 the women's final was played at Old Trafford as part of a double-header before more than 67,000. Teams from Papua New Guinea, the Cook Islands, Canada, France and Brazil have taken part.",
+            "es": "Nueva Zelanda ganó los tres primeros torneos, en 2000, 2003 y 2008, y las Jillaroos de Australia los tres siguientes. El público de la primera final fue de apenas 1262 personas; en 2022 la final femenina se jugó en Old Trafford, en una doble jornada ante más de 67 000. Han participado selecciones de Papúa Nueva Guinea, las Islas Cook, Canadá, Francia y Brasil."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "First final",
+                "es": "Primera final"
+              },
+              "value": {
+                "en": "New Zealand 26–4 Great Britain, 24 November 2000",
+                "es": "Nueva Zelanda 26-4 Gran Bretaña, 24 de noviembre de 2000"
+              }
+            }
+          ],
+          "wiki": {
+            "en": "Women's Rugby League World Cup",
+            "es": "Copa Mundial Femenina de Rugby League"
+          }
+        },
+        {
+          "id": "rlwc-2021",
+          "name": {
+            "en": "2021 Rugby League World Cup",
+            "es": "Copa del Mundo de Rugby League 2021"
+          },
+          "type": "event",
+          "cat": "league",
+          "at": [
+            -2.2914,
+            53.4631
+          ],
+          "date": "2022-11-19",
+          "country": "GBR",
+          "place": {
+            "en": "Old Trafford, Manchester, England (finals)",
+            "es": "Old Trafford, Mánchester, Inglaterra (finales)"
+          },
+          "text": {
+            "en": "Delayed a year by the pandemic, the tournament played in England in 2022 held men's, women's and wheelchair World Cups side by side. Australia won the men's and women's titles at Old Trafford.",
+            "es": "Demorado un año por la pandemia, el torneo jugado en Inglaterra en 2022 reunió las Copas del Mundo masculina, femenina y en silla de ruedas. Australia ganó los títulos masculino y femenino en Old Trafford."
+          },
+          "details": {
+            "en": "The tournament was due in 2021 but was postponed when Australia and New Zealand withdrew over the risks of the pandemic. Sixteen men's teams, eight women's and eight wheelchair teams took part. Samoa reached its first men's final, and England's wheelchair team beat France 28–24 in a thrilling final. Wheelchair rugby league, in which disabled and non-disabled players play together, won new fans through the tournament's live television coverage.",
+            "es": "El torneo debía jugarse en 2021, pero se postergó cuando Australia y Nueva Zelanda se retiraron por los riesgos de la pandemia. Participaron dieciséis selecciones masculinas, ocho femeninas y ocho en silla de ruedas. Samoa llegó a su primera final masculina, y el equipo inglés en silla de ruedas venció 28-24 a Francia en una final emocionante. El rugby league en silla de ruedas, en el que juegan juntos jugadores con y sin discapacidad, ganó nuevos seguidores gracias a la transmisión en directo del torneo."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "Men's final",
+                "es": "Final masculina"
+              },
+              "value": {
+                "en": "Australia 30–10 Samoa",
+                "es": "Australia 30-10 Samoa"
+              }
+            },
+            {
+              "label": {
+                "en": "Women's final",
+                "es": "Final femenina"
+              },
+              "value": {
+                "en": "Australia 54–4 New Zealand",
+                "es": "Australia 54-4 Nueva Zelanda"
+              }
+            },
+            {
+              "label": {
+                "en": "Crowd at the double-header",
+                "es": "Público en la doble jornada"
+              },
+              "value": {
+                "en": "67,502",
+                "es": "67 502 personas"
+              }
+            }
+          ],
+          "wiki": {
+            "en": "2021 Rugby League World Cup",
+            "es": ""
+          }
+        },
+        {
+          "id": "rugby-league-papua-new-guinea",
+          "name": {
+            "en": "Rugby league in Papua New Guinea",
+            "es": "El rugby league en Papúa Nueva Guinea"
+          },
+          "type": "culture",
+          "cat": "league",
+          "at": [
+            147.1494,
+            -9.4789
+          ],
+          "date": "2014",
+          "country": "PNG",
+          "place": {
+            "en": "Port Moresby, Papua New Guinea",
+            "es": "Puerto Moresby, Papúa Nueva Guinea"
+          },
+          "text": {
+            "en": "Papua New Guinea is the only country where rugby league is the national sport. Its Kumuls play in World Cups, and the PNG Hunters joined Queensland's state competition in 2014.",
+            "es": "Papúa Nueva Guinea es el único país donde el rugby league es el deporte nacional. Sus Kumuls juegan Copas del Mundo, y los PNG Hunters se sumaron en 2014 al campeonato estatal de Queensland."
+          },
+          "details": {
+            "en": "Australians brought the game to the territory they governed, and after independence in 1975 it became a passion that cuts across the country's hundreds of languages and clans. State of Origin and NRL matches are followed with fervour, and the national team, the Kumuls, named after the bird of paradise, draw huge crowds in Port Moresby. In December 2024 the NRL and the Australian government agreed to admit a Papua New Guinea team to the NRL, planned for 2028.",
+            "es": "Los australianos llevaron el juego al territorio que gobernaban, y tras la independencia, en 1975, se convirtió en una pasión que atraviesa los cientos de lenguas y clanes del país. El State of Origin y los partidos de la NRL se siguen con fervor, y la selección nacional, los Kumuls, llamados así por el ave del paraíso, atrae multitudes en Puerto Moresby. En diciembre de 2024 la NRL y el gobierno australiano acordaron admitir en la NRL un equipo de Papúa Nueva Guinea, previsto para 2028."
+          },
+          "wiki": {
+            "en": "Rugby league in Papua New Guinea",
+            "es": ""
+          }
+        },
+        {
+          "id": "nrl-womens-premiership",
+          "name": {
+            "en": "NRL Women's Premiership",
+            "es": "NRL Women’s Premiership (NRLW)"
+          },
+          "type": "institution",
+          "cat": "league",
+          "at": [
+            151.224,
+            -33.893
+          ],
+          "date": "2018",
+          "country": "AUS",
+          "place": {
+            "en": "Sydney, Australia",
+            "es": "Sídney, Australia"
+          },
+          "text": {
+            "en": "Australia's professional women's rugby league competition, first played in 2018 with four teams; the Brisbane Broncos were the first champions.",
+            "es": "La competencia profesional de rugby league femenino de Australia, jugada por primera vez en 2018 con cuatro equipos; las Brisbane Broncos fueron las primeras campeonas."
+          },
+          "details": {
+            "en": "The NRLW began as a short season played alongside the men’s finals, with the Broncos, St George Illawarra Dragons, Sydney Roosters and New Zealand Warriors. It has since grown to more clubs and a longer season, and its players, many of whom also work or study, have won better pay in successive agreements. Its stars helped make women’s Origin and the women’s World Cup major events.",
+            "es": "La NRLW empezó como una temporada corta jugada junto con las finales masculinas, con las Broncos, St George Illawarra Dragons, Sydney Roosters y New Zealand Warriors. Desde entonces creció a más clubes y a una temporada más larga, y sus jugadoras, muchas de las cuales también trabajan o estudian, consiguieron mejores pagos en sucesivos acuerdos. Sus estrellas ayudaron a convertir el Origin femenino y la Copa del Mundo femenina en grandes acontecimientos."
+          },
+          "wiki": {
+            "en": "NRL Women's Premiership",
+            "es": ""
+          }
+        }
+      ]
+    }
+  ],
+  "outcome": {
+    "en": "Rugby league was born of a dispute about class and money, and it kept the loyalty of industrial towns in the north of England, of Sydney and Brisbane, of the south of France and of Papua New Guinea. For a century rugby union banned anyone who played it, and in France the Vichy regime took its property, never returned. Its own rule-makers kept changing the game to make it faster and more open, and it was the first rugby code to hold a World Cup, for men in 1954 and for women in 2000.",
+    "es": "El rugby league nació de una disputa de clase y de dinero, y conservó la lealtad de los pueblos industriales del norte de Inglaterra, de Sídney y Brisbane, del sur de Francia y de Papúa Nueva Guinea. Durante un siglo el rugby union prohibió a todo el que lo jugara, y en Francia el régimen de Vichy le quitó sus bienes, que nunca le devolvió. Sus propios reglamentistas cambiaron una y otra vez el juego para hacerlo más rápido y abierto, y fue el primer código de rugby en tener una Copa del Mundo, masculina en 1954 y femenina en 2000."
+  },
+  "sources": [
+    {
+      "title": "Rugby Football League: One night in Huddersfield, how rugby league was born",
+      "url": "https://www.rugby-league.com/article/23655/one-night-in-huddersfield-how-rugby-league-was-born"
+    },
+    {
+      "title": "Tony Collins, Rugby Reloaded: 1895, the aftermath",
+      "url": "https://tony-collins.squarespace.com/rugbyreloaded/2012/8/12/1895-the-aftermath"
+    },
+    {
+      "title": "Tony Collins, Rugby Reloaded: at the George, 131 years on",
+      "url": "https://tony-collins.squarespace.com/rugbyreloaded/2026/8/29/at-the-george-131-years-on"
+    },
+    {
+      "title": "Tony Collins, Rugby Reloaded: why is rugby league 13-a-side?",
+      "url": "https://tony-collins.squarespace.com/rugbyreloaded/2012/8/12/why-is-rugby-league-13-a-side"
+    },
+    {
+      "title": "Tony Collins, Rugby Reloaded: why six tackles in league?",
+      "url": "https://tony-collins.squarespace.com/rugbyreloaded/2012/8/12/why-six-tackles-in-league"
+    },
+    {
+      "title": "Tony Collins, Rugby Reloaded: all aboard for Wembley",
+      "url": "https://tony-collins.squarespace.com/rugbyreloaded/2012/8/21/all-aboard-for-wembley"
+    },
+    {
+      "title": "Tony Collins, Rugby Reloaded: what really happened at Vichy, with Dr Melissa McMahon",
+      "url": "https://tony-collins.squarespace.com/rugbyreloaded/2020/2/10/rugby-reloaded-98-what-really-happened-at-vichy-with-dr-melissa-mcmahon"
+    },
+    {
+      "title": "Rugby Football History: the schism of 1895",
+      "url": "https://www.rugbyfootballhistory.com/Schism.html"
+    },
+    {
+      "title": "Rugby League Project: Challenge Cup 1896–97 (Batley v St Helens)",
+      "url": "https://www.rugbyleagueproject.org/competitions/533/summary.html"
+    },
+    {
+      "title": "Rugby League Project: Northern Union v New Zealand, 1908",
+      "url": "https://www.rugbyleagueproject.org/competitions/299/summary.html"
+    },
+    {
+      "title": "Rugby League Project: Northern Union v Australia, 1908–09",
+      "url": "https://www.rugbyleagueproject.org/competitions/45/summary.html"
+    },
+    {
+      "title": "Rugby League Project: Challenge Cup 1928–29 (Wigan v Dewsbury at Wembley)",
+      "url": "https://www.rugbyleagueproject.org/competitions/501/summary.html"
+    },
+    {
+      "title": "Rugby League Project: Kangaroo tour matches of 1933, including the Stade Pershing",
+      "url": "https://www.rugbyleagueproject.org/competitions/2991/summary.html"
+    },
+    {
+      "title": "Rugby League Project: Women's World Cup 2000",
+      "url": "https://www.rugbyleagueproject.org/competitions/2149/summary.html"
+    },
+    {
+      "title": "Rugby League Project: World Cup 2021 (men)",
+      "url": "https://www.rugbyleagueproject.org/competitions/2344/summary.html"
+    },
+    {
+      "title": "Rugby League Project: World Cup 2021 (women)",
+      "url": "https://www.rugbyleagueproject.org/competitions/2345/summary.html"
+    },
+    {
+      "title": "Tony Collins, Rugby League in Twentieth Century Britain (Routledge, 2006)",
+      "url": "https://www.routledge.com/Rugby-League-in-Twentieth-Century-Britain-A-Social-and-Cultural-History/Collins/p/book/9780415396158"
+    },
+    {
+      "title": "Wikipedia: 1895 rugby football schism",
+      "url": "https://en.wikipedia.org/wiki/1895_rugby_football_schism"
+    },
+    {
+      "title": "Wikipedia: Super League war",
+      "url": "https://en.wikipedia.org/wiki/Super_League_war"
+    }
+  ]
+}

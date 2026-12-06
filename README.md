@@ -566,8 +566,8 @@ A backup made as Atlas Globe still opens.
   title, and a country's card gives its league, when it joined, its best results and a note, Britain's with England,
   Scotland, Wales and Northern Ireland one by one). Football is drawn for 219 countries, rugby union 131, American
   football 79, rugby league 57, Gaelic football 41, Australian rules 32, hurling 14, and Canadian football for
-  Canada. Three quizzes (Which sport is it from?, Where was it born? and Which came first?, sports), a Pin it pack
-  (sport's grounds and clubs) and a guided tour, Where the football codes were born. Bat, stick and racket sports
+  Canada. Three quizzes (Which sport?, Where is it from? and Which came first in sport?), a Pin it pack
+  (Sport: grounds and clubs) and a guided tour, Where the football codes were born. Bat, stick and racket sports
   come next, then court, combat, speed and water sports, each joining Sports today.
 - **Deep time (Explore → Deep time, v0.45.0):** the Earth from its first days to today on one animated, interactive
   timeline, joined with the plate tectonics of Pangea to today. The continents move (the plate model back to a
@@ -785,6 +785,12 @@ A backup made as Atlas Globe still opens.
     why it stayed away (Kazakhstan in 1980: part of the Soviet Union's team). Also the Women's World Cup from the
     1921 ban, a century of boycotts and bans, the Tour de France and the marathon, from Marathon to the first
     race under two hours.
+  - Sports through time: STORIES_COUNT. The ancient and folk ball games, how football got its rules,
+    the family tree of the football codes, football conquering the world, clubs, leagues and cups, women's
+    football, the Gaelic games, rugby union, rugby league, American and Canadian football and Australian rules.
+    Each item is coloured by its sport (Ancient and folk ball games, football, rugby union, rugby league, American
+    and Canadian football, Australian rules, Gaelic football, hurling and camogie). The Sports today filter, a
+    heat map of how each sport stands now, opens from the picker.
   - Journeys and trade routes: 14 stories, 216 steps and 627 items. Each step draws the next stretch of the
     journey, with the traveller (a ship, a caravan, a sledge) moving along it, and the way already travelled
     stays on the map as a faded trail; sea routes are dashed and kept at sea. The journeys of Xuanzang, Marco
