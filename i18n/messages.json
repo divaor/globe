@@ -23581,13 +23581,6 @@
    ]
   },
   {
-   "en": "No single world body",
-   "es": "Sin un organismo mundial único",
-   "where": [
-    "src/layers/packs/sports.ts:77"
-   ]
-  },
-  {
    "en": "No stars yet: complete darkness.",
    "es": "Aún no hay estrellas: oscuridad total.",
    "where": [
@@ -23627,6 +23620,13 @@
    "es": "Ninguna unidad cartografiada aquí",
    "where": [
     "src/layers/packs/geology.ts:174"
+   ]
+  },
+  {
+   "en": "No world body with member nations",
+   "es": "Sin un organismo mundial con países miembros",
+   "where": [
+    "src/layers/packs/sports.ts:77"
    ]
   },
   {
@@ -39063,8 +39063,8 @@
    ]
   },
   {
-   "en": "This sport has no single world body.",
-   "es": "Este deporte no tiene un organismo mundial único.",
+   "en": "This sport has no world body with member nations.",
+   "es": "Este deporte no tiene un organismo mundial con países miembros.",
    "where": [
     "src/layers/packs/sports.ts:155"
    ]
@@ -44466,6 +44466,7 @@
     "src/compare/model.ts:101",
     "src/deeptime/deeptime.ts:679",
     "src/layers/packs/facts.ts:66",
+    "src/layers/packs/sports.ts:95",
     "src/wild/cards.ts:90"
    ]
   },

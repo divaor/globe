@@ -39,6 +39,8 @@ function entry(c, where) {
   league(c.league, `${where}.league`);
   year(c.joined, `${where}.joined`, 1850);
   if (c.associate != null && typeof c.associate !== 'boolean') bad(where, 'associate is true or false');
+  if (c.member != null && c.member !== true) bad(where, 'member is true (a full member whose year of joining is not known)');
+  if (c.member && c.joined) bad(where, 'member: true is only for a member whose year of joining is not known; joined says it');
   text(c.best, `${where}.best`, false);
   text(c.note, `${where}.note`, false);
 }
@@ -74,7 +76,7 @@ for (const f of files) {
       if (k !== 'GBR' || !Array.isArray(c.parts)) bad(w, '"parts" is for Britain only, a list');
       for (const [i, p] of (c.parts ?? []).entries()) { text(p.name, `${w}.parts[${i}].name`); entry(p, `${w}.parts[${i}]`); }
     }
-    for (const x of Object.keys(c)) if (!['level', 'league', 'joined', 'associate', 'best', 'note', 'parts'].includes(x)) bad(w, `unknown field "${x}"`);
+    for (const x of Object.keys(c)) if (!['level', 'league', 'joined', 'member', 'associate', 'best', 'note', 'parts'].includes(x)) bad(w, `unknown field "${x}"`);
   }
   if (!Array.isArray(d.sources) || d.sources.length < 3) bad(where, 'sources: at least three { title, url }');
   for (const s of d.sources ?? []) if (!s?.title || !/^https?:\/\//.test(s?.url ?? '')) bad(where, `source ${JSON.stringify(s)} needs a title and a url`);

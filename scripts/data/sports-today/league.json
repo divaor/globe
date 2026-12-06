@@ -1,0 +1,204 @@
+{
+  "sport": "league",
+  "asOf": "2026-12",
+  "about": {
+    "text": {
+      "en": "Rugby league is Papua New Guinea's national sport and, through the NRL and State of Origin, one of Australia's two great football codes, leading in New South Wales and Queensland. In Europe its professional game is Super League, rooted in the north of England, with the Catalans Dragons and Toulouse from the south of France; the Pacific nations of Tonga, Samoa, Fiji and the Cook Islands are rising forces. Australia won a 13th men's World Cup and a fourth straight women's title in 2026.",
+      "es": "El rugby league es el deporte nacional de Papúa Nueva Guinea y, gracias a la NRL y al State of Origin, uno de los dos grandes códigos de fútbol de Australia, donde manda en Nueva Gales del Sur y Queensland. En Europa su liga profesional es la Super League, arraigada en el norte de Inglaterra, con los Catalans Dragons y Toulouse del sur de Francia; las naciones del Pacífico, Tonga, Samoa, Fiyi y las Islas Cook, son fuerzas en ascenso. Australia ganó en 2026 su decimotercera Copa del Mundo masculina y su cuarto título femenino seguido."
+    },
+    "body": {
+      "name": { "en": "International Rugby League (founded as the Rugby League International Federation)", "es": "International Rugby League (fundada como Rugby League International Federation)" },
+      "founded": 1998,
+      "members": 59,
+      "wiki": { "en": "International Rugby League", "es": "" }
+    },
+    "olympic": {
+      "status": "no",
+      "note": { "en": "Rugby league has never been on the Olympic programme.", "es": "El rugby league nunca ha estado en el programa olímpico." }
+    },
+    "pro": {
+      "since": 1895,
+      "note": {
+        "en": "The Northern Union broke away from the Rugby Football Union in 1895 to pay players for lost working time (broken time); professionalism followed in 1898, though for decades most players kept other jobs.",
+        "es": "La Northern Union se separó de la Rugby Football Union en 1895 para pagar a los jugadores el tiempo de trabajo perdido (broken time); el profesionalismo llegó en 1898, aunque durante décadas la mayoría de los jugadores tuvo otro empleo."
+      }
+    },
+    "competitions": [
+      { "name": { "en": "Rugby League World Cup", "es": "Copa del Mundo de Rugby League" }, "first": 1954, "every": 4,
+        "holder": { "en": "Australia (2026)", "es": "Australia (2026)" }, "wiki": { "en": "Rugby League World Cup", "es": "" } },
+      { "name": { "en": "Women's Rugby League World Cup", "es": "Copa del Mundo Femenina de Rugby League" }, "first": 2000, "every": 4,
+        "holder": { "en": "Australia (2026)", "es": "Australia (2026)" }, "wiki": { "en": "Women's Rugby League World Cup", "es": "" } },
+      { "name": { "en": "Wheelchair Rugby League World Cup", "es": "Copa del Mundo de Rugby League en Silla de Ruedas" }, "first": 2008, "every": 4,
+        "holder": { "en": "England (2026)", "es": "Inglaterra (2026)" }, "wiki": { "en": "Wheelchair Rugby League World Cup", "es": "" } },
+      { "name": { "en": "Pacific Championships", "es": "Pacific Championships" }, "first": 2023,
+        "holder": { "en": "New Zealand men, Australia women (2025)", "es": "Nueva Zelanda en hombres, Australia en mujeres (2025)" }, "wiki": { "en": "Rugby League Pacific Championships", "es": "" } },
+      { "name": { "en": "State of Origin", "es": "State of Origin" }, "first": 1980, "every": 1,
+        "holder": { "en": "New South Wales (2026)", "es": "Nueva Gales del Sur (2026)" }, "wiki": { "en": "State of Origin series", "es": "" } },
+      { "name": { "en": "World Club Challenge", "es": "World Club Challenge" }, "first": 1976, "every": 1,
+        "holder": { "en": "Hull KR (2026)", "es": "Hull KR (2026)" }, "wiki": { "en": "World Club Challenge", "es": "" } },
+      { "name": { "en": "National Rugby League (NSWRFL from 1908)", "es": "National Rugby League (NSWRFL desde 1908)" }, "first": 1908, "every": 1,
+        "holder": { "en": "Sydney Roosters (2026)", "es": "Sydney Roosters (2026)" }, "wiki": { "en": "National Rugby League", "es": "National Rugby League" } },
+      { "name": { "en": "Super League", "es": "Super League" }, "first": 1996, "every": 1,
+        "holder": { "en": "Wakefield Trinity (2026)", "es": "Wakefield Trinity (2026)" }, "wiki": { "en": "Super League", "es": "" } }
+    ]
+  },
+  "countries": {
+    "AUS": {
+      "level": 4,
+      "league": { "name": "National Rugby League (NRL)", "since": 1908, "pro": "pro" },
+      "joined": 1949,
+      "best": { "en": "World champions 13 times, last in 2026; women's world champions 2013, 2017, 2021 and 2026", "es": "Campeón del mundo 13 veces, la última en 2026; campeonas del mundo femeninas en 2013, 2017, 2021 y 2026" },
+      "note": { "en": "Leads in New South Wales and Queensland, Australian rules elsewhere; State of Origin draws huge TV audiences", "es": "Manda en Nueva Gales del Sur y Queensland, y el fútbol australiano en el resto; el State of Origin arrasa en televisión" }
+    },
+    "PNG": {
+      "level": 4,
+      "league": { "name": "Digicel-ExxonMobil Cup", "since": 1990 },
+      "best": { "en": "World Cup quarter-finals 2017 and 2021", "es": "Cuartos de final del Mundial en 2017 y 2021" },
+      "note": { "en": "The national sport; a Papua New Guinea club is due to join the NRL in 2028", "es": "El deporte nacional; un club de Papúa Nueva Guinea entrará en la NRL en 2028" }
+    },
+    "COK": {
+      "level": 4,
+      "best": { "en": "Played the World Cups of 2000, 2013, 2021 and 2026", "es": "Jugó los Mundiales de 2000, 2013, 2021 y 2026" },
+      "note": { "en": "The most popular sport in the Cook Islands, ahead of rugby union", "es": "El deporte más popular de las Islas Cook, por delante del rugby union" }
+    },
+    "NZL": {
+      "level": 3,
+      "joined": 1948,
+      "best": { "en": "World champions 2008; women's world champions 2000, 2003 and 2008", "es": "Campeón del mundo en 2008; campeonas del mundo femeninas en 2000, 2003 y 2008" },
+      "note": { "en": "Behind rugby union; the New Zealand Warriors play in Australia's NRL", "es": "Detrás del rugby union; los New Zealand Warriors juegan la NRL australiana" }
+    },
+    "TON": {
+      "level": 3,
+      "best": { "en": "World Cup semi-finals 2017 and 2026; beat Australia in 2019", "es": "Semifinales del Mundial en 2017 y 2026; venció a Australia en 2019" },
+      "note": { "en": "Rugby union is the national sport, but the Mate Ma'a Tonga stir huge passion", "es": "El rugby union es el deporte nacional, pero Mate Ma'a Tonga despierta una enorme pasión" }
+    },
+    "WSM": {
+      "level": 3,
+      "best": { "en": "World Cup runners-up 2021 (played in 2022); semi-finals 2026", "es": "Subcampeón del Mundial 2021 (jugado en 2022); semifinales en 2026" },
+      "note": { "en": "Rugby union is the national sport; many Samoan-heritage players star in the NRL", "es": "El rugby union es el deporte nacional; muchos jugadores de origen samoano brillan en la NRL" }
+    },
+    "GBR": {
+      "level": 3,
+      "best": { "en": "Great Britain were world champions in 1954, 1960 and 1972", "es": "Gran Bretaña fue campeona del mundo en 1954, 1960 y 1972" },
+      "note": { "en": "England, Scotland and Wales play separately, Northern Ireland with Ireland; heartland the north of England", "es": "Inglaterra, Escocia y Gales juegan por separado, e Irlanda del Norte con Irlanda; su cuna es el norte de Inglaterra" },
+      "parts": [
+        {
+          "name": { "en": "England", "es": "Inglaterra" },
+          "level": 3,
+          "league": { "name": "Super League", "since": 1895, "pro": "pro" },
+          "joined": 1948,
+          "best": { "en": "World Cup finals 1995 and 2017; wheelchair world champions 2013, 2021 and 2026", "es": "Finalista del Mundial en 1995 y 2017; campeón del mundo en silla de ruedas en 2013, 2021 y 2026" }
+        },
+        {
+          "name": { "en": "Wales", "es": "Gales" },
+          "level": 1,
+          "best": { "en": "World Cup semi-finals 1995 and 2000", "es": "Semifinales del Mundial en 1995 y 2000" }
+        },
+        {
+          "name": { "en": "Scotland", "es": "Escocia" },
+          "level": 1,
+          "associate": true,
+          "best": { "en": "World Cup quarter-final 2013", "es": "Cuartos de final del Mundial en 2013" }
+        }
+      ]
+    },
+    "FRA": {
+      "level": 2,
+      "league": { "name": "Elite 1", "since": 1934 },
+      "joined": 1948,
+      "best": { "en": "World Cup finals 1954 and 1968; wheelchair world champions 2008 and 2017", "es": "Finalista del Mundial en 1954 y 1968; campeón del mundo en silla de ruedas en 2008 y 2017" },
+      "note": { "en": "Strongest in the south (Perpignan, Toulouse, Carcassonne); Catalans Dragons and Toulouse play in Super League", "es": "Más fuerte en el sur (Perpiñán, Toulouse, Carcasona); Catalans Dragons y Toulouse juegan la Super League" }
+    },
+    "FJI": {
+      "level": 2,
+      "best": { "en": "World Cup semi-finals 2008, 2013 and 2017", "es": "Semifinales del Mundial en 2008, 2013 y 2017" },
+      "note": { "en": "Rugby union is the national sport", "es": "El rugby union es el deporte nacional" }
+    },
+    "LBN": {
+      "level": 1,
+      "associate": true,
+      "best": { "en": "World Cup quarter-finals 2017 and 2021; played the 2026 World Cup", "es": "Cuartos de final del Mundial en 2017 y 2021; jugó el Mundial 2026" },
+      "note": { "en": "An IRL affiliate member, downgraded from full membership in 2024", "es": "Miembro afiliado de la IRL, rebajado de miembro pleno en 2024" }
+    },
+    "JAM": {
+      "level": 1,
+      "best": { "en": "World Cup debut in 2021 (played in 2022)", "es": "Debut mundialista en 2021 (jugado en 2022)" },
+      "note": { "en": "A full IRL member", "es": "Miembro pleno de la IRL" }
+    },
+    "SRB": { "level": 1, "note": { "en": "A full IRL member", "es": "Miembro pleno de la IRL" } },
+    "UKR": { "level": 1, "note": { "en": "A full IRL member", "es": "Miembro pleno de la IRL" } },
+    "GHA": { "level": 1, "note": { "en": "A full IRL member", "es": "Miembro pleno de la IRL" } },
+    "KEN": { "level": 1, "note": { "en": "A full IRL member", "es": "Miembro pleno de la IRL" } },
+    "USA": {
+      "level": 1,
+      "associate": true,
+      "best": { "en": "World Cup quarter-final 2013", "es": "Cuartos de final del Mundial en 2013" },
+      "note": { "en": "An IRL affiliate member", "es": "Miembro afiliado de la IRL" }
+    },
+    "IRL": {
+      "level": 1,
+      "associate": true,
+      "best": { "en": "World Cup quarter-final 2000", "es": "Cuartos de final del Mundial en 2000" },
+      "note": { "en": "One team for the whole island, Northern Ireland included; an IRL affiliate member", "es": "Un solo equipo para toda la isla, Irlanda del Norte incluida; miembro afiliado de la IRL" }
+    },
+    "ITA": { "level": 1, "associate": true, "note": { "en": "An IRL affiliate member", "es": "Miembro afiliado de la IRL" } },
+    "GRC": { "level": 1, "associate": true, "note": { "en": "An IRL affiliate member; played the 2021 World Cup", "es": "Miembro afiliado de la IRL; jugó el Mundial 2021" } },
+    "CAN": { "level": 1, "associate": true, "note": { "en": "An IRL affiliate member", "es": "Miembro afiliado de la IRL" } },
+    "CZE": { "level": 1, "associate": true, "note": { "en": "An IRL affiliate member", "es": "Miembro afiliado de la IRL" } },
+    "DEU": { "level": 1, "associate": true, "note": { "en": "An IRL affiliate member", "es": "Miembro afiliado de la IRL" } },
+    "MLT": { "level": 1, "associate": true, "note": { "en": "An IRL affiliate member", "es": "Miembro afiliado de la IRL" } },
+    "NLD": { "level": 1, "associate": true, "note": { "en": "An IRL affiliate member", "es": "Miembro afiliado de la IRL" } },
+    "NGA": { "level": 1, "associate": true, "note": { "en": "An IRL affiliate member", "es": "Miembro afiliado de la IRL" } },
+    "NOR": { "level": 1, "associate": true, "note": { "en": "An IRL affiliate member", "es": "Miembro afiliado de la IRL" } },
+    "RUS": { "level": 1, "associate": true, "note": { "en": "An IRL affiliate member, run by an association of clubs", "es": "Miembro afiliado de la IRL, dirigido por una asociación de clubes" } },
+    "ZAF": { "level": 1, "associate": true, "note": { "en": "An IRL affiliate member, downgraded from full membership", "es": "Miembro afiliado de la IRL, rebajado de miembro pleno" } },
+    "ALB": { "level": 1, "associate": true, "note": { "en": "An IRL observer member", "es": "Miembro observador de la IRL" } },
+    "ARG": { "level": 1, "associate": true, "note": { "en": "An IRL observer member", "es": "Miembro observador de la IRL" } },
+    "BIH": { "level": 1, "associate": true, "note": { "en": "An IRL observer member", "es": "Miembro observador de la IRL" } },
+    "BRA": { "level": 1, "associate": true, "note": { "en": "An IRL observer member", "es": "Miembro observador de la IRL" } },
+    "BGR": { "level": 1, "associate": true, "note": { "en": "An IRL observer member", "es": "Miembro observador de la IRL" } },
+    "BDI": { "level": 1, "associate": true, "note": { "en": "An IRL observer member", "es": "Miembro observador de la IRL" } },
+    "CMR": { "level": 1, "associate": true, "note": { "en": "An IRL observer member", "es": "Miembro observador de la IRL" } },
+    "CHL": { "level": 1, "associate": true, "note": { "en": "An IRL observer member", "es": "Miembro observador de la IRL" } },
+    "COL": { "level": 1, "associate": true, "note": { "en": "An IRL observer member", "es": "Miembro observador de la IRL" } },
+    "COD": { "level": 1, "associate": true, "note": { "en": "An IRL observer member", "es": "Miembro observador de la IRL" } },
+    "CIV": { "level": 1, "associate": true, "note": { "en": "An IRL observer member", "es": "Miembro observador de la IRL" } },
+    "EST": { "level": 1, "associate": true, "note": { "en": "An IRL observer member; its body was founded in 2026", "es": "Miembro observador de la IRL; su federación se fundó en 2026" } },
+    "IND": { "level": 1, "associate": true, "note": { "en": "An IRL observer member", "es": "Miembro observador de la IRL" } },
+    "JPN": { "level": 1, "associate": true, "note": { "en": "An IRL observer member", "es": "Miembro observador de la IRL" } },
+    "LBY": { "level": 1, "associate": true, "note": { "en": "An IRL observer member", "es": "Miembro observador de la IRL" } },
+    "MNE": { "level": 1, "associate": true, "note": { "en": "An IRL observer member", "es": "Miembro observador de la IRL" } },
+    "MAR": { "level": 1, "associate": true, "note": { "en": "An IRL observer member", "es": "Miembro observador de la IRL" } },
+    "PSE": { "level": 1, "associate": true, "note": { "en": "An IRL observer member", "es": "Miembro observador de la IRL" } },
+    "PHL": { "level": 1, "associate": true, "note": { "en": "An IRL observer member", "es": "Miembro observador de la IRL" } },
+    "POL": { "level": 1, "associate": true, "note": { "en": "An IRL observer member", "es": "Miembro observador de la IRL" } },
+    "PRT": { "level": 1, "associate": true, "note": { "en": "An IRL observer member; its body was founded in 2026", "es": "Miembro observador de la IRL; su federación se fundó en 2026" } },
+    "SLE": { "level": 1, "associate": true, "note": { "en": "An IRL observer member", "es": "Miembro observador de la IRL" } },
+    "SGP": { "level": 1, "associate": true, "note": { "en": "An IRL observer member; its body was founded in 2026", "es": "Miembro observador de la IRL; su federación se fundó en 2026" } },
+    "SVK": { "level": 1, "associate": true, "note": { "en": "An IRL observer member", "es": "Miembro observador de la IRL" } },
+    "ESP": { "level": 1, "associate": true, "note": { "en": "An IRL observer member", "es": "Miembro observador de la IRL" } },
+    "SWE": { "level": 1, "associate": true, "note": { "en": "An IRL observer member", "es": "Miembro observador de la IRL" } },
+    "TUR": { "level": 1, "associate": true, "note": { "en": "An IRL observer member", "es": "Miembro observador de la IRL" } },
+    "UGA": { "level": 1, "associate": true, "note": { "en": "An IRL observer member", "es": "Miembro observador de la IRL" } },
+    "VUT": { "level": 1, "associate": true, "note": { "en": "An IRL observer member", "es": "Miembro observador de la IRL" } }
+  },
+  "sources": [
+    { "title": "International Rugby League: member nations (with full, affiliate and observer status)", "url": "https://www.intrl.sport/member-nations" },
+    { "title": "International Rugby League: about the IRL", "url": "https://www.intrl.sport/about/about-the-irl" },
+    { "title": "Total Rugby League: Scotland and Ireland lose IRL full member status (2024)", "url": "https://www.totalrl.com/?p=2881706" },
+    { "title": "International Rugby League: Kangaroos, Jillaroos and England Wheelchair crowned world champions (2026)", "url": "https://www.intrl.sport/news/kangaroos-jillaroos-england-wheelchair-crowned-world-champions/" },
+    { "title": "NRL.com: Kangaroos make it a World Cup four-peat (2026)", "url": "https://www.nrl.com/news/2026/11/15/kangaroos-stand-tall-to-make-it-a-world-cup-four-peat/" },
+    { "title": "SBS News: Rugby League World Cup finals 2026", "url": "https://www.sbs.com.au/news/article/rugby-league-world-cup-finals-2026-australia-new-zealand/60rsocbr4" },
+    { "title": "NRL.com: England take the wheelchair title (2026)", "url": "https://www.nrl.com/news/2026/11/13/coyd-brown-deliver-as-england-take-wheelchair-title/" },
+    { "title": "Love Rugby League: 2026 World Cup line-up completed", "url": "https://www.loverugbyleague.com/post/2026-rugby-league-world-cup-line-up-completed" },
+    { "title": "Love Rugby League: New Zealand win the 2025 Pacific Cup final", "url": "https://www.loverugbyleague.com/post/new-zealand-win-pacific-cup-final-2025" },
+    { "title": "Otago Daily Times: NSW win the 2026 State of Origin decider", "url": "https://www.odt.co.nz/sport/league/nsw-stun-queensland-win-state-origin-decider" },
+    { "title": "Sky Sports: Hull KR win the 2026 World Club Challenge", "url": "https://www.skysports.com/rugby-league/news/12040/13508884/world-club-challenge-2026-hull-kr-hold-off-brisbane-broncos-comeback-in-30-24-victory-to-make-more-super-league-history" },
+    { "title": "ABC News (AP): Sydney Roosters win the 2026 NRL grand final", "url": "https://abcnews.com/Sports/wireStory/sydney-roosters-wins-nrl-grand-final-19-18-136984323" },
+    { "title": "Yorkshire Post: Wakefield Trinity win the 2026 Super League Grand Final", "url": "https://www.yorkshirepost.co.uk/sport/rugby-league/warrington-wolves-10-wakefield-trinity-23-daryl-powells-side-complete-most-remarkable-story-in-super-league-history-as-hollywood-dream-comes-true-9263081" },
+    { "title": "Sky Sports: Super League 2026 teams and format", "url": "https://www.skysports.com/rugby-league/news/12040/13497080/super-league-2026-format-key-dates-schedule-teams-as-hull-kr-look-to-defend-their-title" },
+    { "title": "Te Ara, the Encyclopedia of New Zealand: rugby league", "url": "https://teara.govt.nz/mi/rugby-league/page-2" },
+    { "title": "NRL.com: the rise of Papua New Guinea talent and the 2028 NRL pathway", "url": "https://www.nrl.com/news/2025/09/13/every-metric-is-high-grand-final-to-showcase-rise-of-png-talent" },
+    { "title": "International Rugby League: rugby league in the Cook Islands", "url": "https://www.intrl.sport/member-profiles/cook-islands/" }
+  ]
+}

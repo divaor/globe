@@ -59,7 +59,10 @@ node scripts/data/sports-today/build-today.mjs --check    # CI: the sources are 
 - `league`: the top national league for men: its name (as it is known, in its own language or English), `since`
   (the year the league, under any name, began) and `pro`: `pro` (players are paid full-time), `semi`
   (semi-professional: some paid, most with other jobs) or `amateur`. Leave `pro` out when unsure.
-- `joined`: the year the national body joined the world body; `associate: true` for an associate member.
+- `joined`: the year the national body joined the world body; `member: true` for a full member when that year is not
+  known; `associate: true` for an associate member (or an affiliate or observer). Only for a sport with a world body
+  that has member nations (`about.body`); leave `about.body` out when there is none (Australian rules, the Gaelic
+  games: the GAA runs its clubs abroad itself), and say who governs the sport in `about.text`.
 - `best` (optional): the national team's top results, men's and women's (world titles, finals, continental titles).
 - `note` (optional): one sentence: where in the country it is played, a rival sport that leads, a famous club.
 - `parts` (Britain only): England, Scotland, Wales and Northern Ireland play as separate nations: a list of

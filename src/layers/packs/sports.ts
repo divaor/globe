@@ -14,7 +14,7 @@ import type { InfoRow, LayerDef, LayerInstance, Legend } from '../types';
 
 type T = { en: string; es: string };
 interface League { name: string; es?: string; since?: number; pro?: 'pro' | 'semi' | 'amateur' }
-interface Entry { level: 1 | 2 | 3 | 4; league?: League; joined?: number; associate?: boolean; best?: T; note?: T }
+interface Entry { level: 1 | 2 | 3 | 4; league?: League; joined?: number; member?: boolean; associate?: boolean; best?: T; note?: T }
 interface Country extends Entry { parts?: (Entry & { name: T })[] }
 interface Comp { name: T; first: number; every?: number; holder?: T }
 interface SportToday {
@@ -66,7 +66,7 @@ const RANK: Record<string, number> = { pro: 4, semi: 3, amateur: 2, league: 1, n
 function valueOf(c: Country, v: string): string {
   const all: Entry[] = [c, ...(c.parts ?? [])];
   if (v === 'league') return all.map(leagueKind).sort((a, b) => RANK[b] - RANK[a])[0];
-  if (v === 'member') return all.some((e) => e.joined && !e.associate) ? 'full' : all.some((e) => e.associate) ? 'associate' : 'not';
+  if (v === 'member') return all.some((e) => (e.joined || e.member) && !e.associate) ? 'full' : all.some((e) => e.associate) ? 'associate' : 'not';
   return String(Math.max(...all.map((e) => e.level)));
 }
 
@@ -74,7 +74,7 @@ const leagueText = (l: League) => [l.since ? L('{0} (since {1})', '{0} (desde {1
 /** "World body: FIFA (founded 1904, 211 members)". */
 function bodyLine(s: SportToday): string {
   const b = s.about.body;
-  if (!b) return L('No single world body', 'Sin un organismo mundial único');
+  if (!b) return L('No world body with member nations', 'Sin un organismo mundial con países miembros');
   const more = [b.founded ? L('founded {0}', 'fundado en {0}', b.founded) : '', b.members ? L('{0} members', '{0} miembros', b.members) : ''].filter(Boolean);
   return `${L('World body', 'Organismo mundial')}: ${tx(b.name)}${more.length ? ` (${more.join(', ')})` : ''}`;
 }
@@ -92,7 +92,7 @@ function rowsOf(s: SportToday, c: Country): InfoRow[] {
   const rows: InfoRow[] = [];
   const one = (e: Entry, pre = '') => {
     if (e.league) rows.push({ label: `${pre}${L('League', 'Liga')}`, value: leagueText(e.league), icon: '🏟️' });
-    if (e.joined) rows.push({ label: `${pre}${e.associate ? L('Associate member of {0}', 'Miembro asociado de {0}', bodyName(s)) : L('Member of {0}', 'Miembro de {0}', bodyName(s))}`, value: L('since {0}', 'desde {0}', e.joined), icon: '🌐' });
+    if (s.about.body && (e.joined || e.member || e.associate)) rows.push({ label: `${pre}${e.associate ? L('Associate member of {0}', 'Miembro asociado de {0}', bodyName(s)) : L('Member of {0}', 'Miembro de {0}', bodyName(s))}`, value: e.joined ? L('since {0}', 'desde {0}', e.joined) : L('Yes', 'Sí'), icon: '🌐' });
     if (e.best) rows.push({ label: `${pre}${L('Best results', 'Mejores resultados')}`, value: tx(e.best), icon: '🏆' });
     if (e.note) rows.push({ label: `${pre}${L('Note', 'Nota')}`, value: tx(e.note), icon: '📝' });
   };
@@ -152,7 +152,7 @@ export const sportsToday: LayerDef = {
       first ? `${tx(first.name)}: ${L('since {0}', 'desde {0}', first.first)}${first.holder ? ` (${tx(first.holder)})` : ''}` : '',
     ].filter(Boolean);
     const title = `${sp?.icon ?? ''} ${sp ? tx(sp.label) : ''} · ${v === 'league' ? L('National leagues', 'Ligas nacionales') : v === 'member' ? L('Members of {0}', 'Miembros de {0}', bodyName(s) || L('the world body', 'el organismo mundial')) : L('How popular it is', 'Qué tan popular es')}`;
-    const note = v === 'member' && !s.about.body ? L('This sport has no single world body.', 'Este deporte no tiene un organismo mundial único.') : '';
+    const note = v === 'member' && !s.about.body ? L('This sport has no world body with member nations.', 'Este deporte no tiene un organismo mundial con países miembros.') : '';
     return { ...lg, title, note: [note, tx(s.about.text), facts.join(' · '), L('Tap a country for its league and best results. As of {0}.', 'Toca un país para ver su liga y sus mejores resultados. Datos de {0}.', s.asOf)].filter(Boolean).join(' ') };
   },
   info(id, inst) {
