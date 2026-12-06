@@ -3,8 +3,8 @@
   "asOf": "2026-12",
   "about": {
     "text": {
-      "en": "Horse racing takes three forms: flat racing, jump racing over hurdles and fences, and harness racing (trotting), which leads in France, Scandinavia and Italy. Each country's racing is run by its national racing authority and paid for by betting; the IFHA, which grew out of the international conference of racing authorities first held in Paris in 1967, brings together 57 of them, plus affiliates, and sets common rules for breeding, racing and betting. Its heartlands are Britain and Ireland, France, the United States, Australia, Japan, whose racing has the world's largest betting turnover, and Hong Kong, where betting per race is the highest. In 2026 Daryz won a second straight Arc, Sovereignty the Breeders' Cup Classic and Point Of Law the Melbourne Cup.",
-      "es": "Las carreras de caballos tienen tres formas: las carreras planas, las de obstáculos, con vallas y setos, y las de trote con sulky, que predominan en Francia, Escandinavia e Italia. En cada país las organiza una autoridad hípica nacional y las financian las apuestas; la IFHA, nacida de la conferencia internacional de autoridades hípicas reunida por primera vez en París en 1967, agrupa a 57 de ellas, además de afiliadas, y fija normas comunes de cría, carreras y apuestas. Sus grandes centros son Gran Bretaña e Irlanda, Francia, Estados Unidos, Australia, Japón, cuya hípica mueve el mayor volumen de apuestas del mundo, y Hong Kong, donde se apuesta más por carrera. En 2026 Daryz ganó su segundo Arco de Triunfo seguido, Sovereignty la Breeders' Cup Classic y Point Of Law la Copa Melbourne."
+      "en": "Horse racing takes three forms: flat racing, jump racing over hurdles and fences, and harness racing (trotting), which leads in France, Scandinavia and Italy. Each country's racing is run by its national racing authority and paid for by betting; the IFHA, set up in Paris in 1993 out of the international conference of racing authorities first held there in 1967, brings together 57 of them, plus affiliates, and sets common rules for breeding, racing and betting. Its heartlands are Britain and Ireland, France, the United States, Australia, Japan, whose racing has the world's largest betting turnover, and Hong Kong, where betting per race is the highest. In 2026 Daryz won a second straight Arc, Sovereignty the Breeders' Cup Classic and Point Of Law the Melbourne Cup.",
+      "es": "Las carreras de caballos tienen tres formas: las carreras planas, las de obstáculos, con vallas y setos, y las de trote con sulky, que predominan en Francia, Escandinavia e Italia. En cada país las organiza una autoridad hípica nacional y las financian las apuestas; la IFHA, creada en París en 1993 a partir de la conferencia internacional de autoridades hípicas reunida allí por primera vez en 1967, agrupa a 57 de ellas, además de afiliadas, y fija normas comunes de cría, carreras y apuestas. Sus grandes centros son Gran Bretaña e Irlanda, Francia, Estados Unidos, Australia, Japón, cuya hípica mueve el mayor volumen de apuestas del mundo, y Hong Kong, donde se apuesta más por carrera. En 2026 Daryz ganó su segundo Arco de Triunfo seguido, Sovereignty la Breeders' Cup Classic y Point Of Law la Copa Melbourne."
     },
     "leagueKind": "competition",
     "body": {
@@ -12,7 +12,7 @@
         "en": "IFHA (International Federation of Horseracing Authorities)",
         "es": "IFHA (Federación Internacional de Autoridades Hípicas)"
       },
-      "founded": 1967,
+      "founded": 1993,
       "members": 57,
       "wiki": {
         "en": "International Federation of Horseracing Authorities",
@@ -138,6 +138,7 @@
       "league": {
         "name": "Emirates Racing Authority (Meydan)"
       },
+      "member": true,
       "best": {
         "en": "Godolphin, the Dubai ruler's stable, wins big races worldwide, including the 2026 Breeders' Cup Classic",
         "es": "Godolphin, la cuadra del soberano de Dubái, gana grandes carreras en todo el mundo, como la Breeders' Cup Classic 2026"
@@ -145,8 +146,7 @@
       "note": {
         "en": "Meydan hosts the Dubai World Cup (1996); betting is not allowed",
         "es": "Meydan recibe la Copa del Mundo de Dubái (1996); no se permiten apuestas"
-      },
-      "member": true
+      }
     },
     "ARG": {
       "level": 2,
@@ -154,6 +154,7 @@
         "name": "Argentine racing (Palermo and San Isidro)",
         "pro": "pro"
       },
+      "member": true,
       "best": {
         "en": "Invasor, bred in Argentina, won the Breeders' Cup Classic (2006) and the Dubai World Cup (2007)",
         "es": "Invasor, criado en la Argentina, ganó la Breeders' Cup Classic (2006) y la Copa del Mundo de Dubái (2007)"
@@ -161,8 +162,7 @@
       "note": {
         "en": "The Gran Premio Carlos Pellegrini at San Isidro is the great race",
         "es": "El Gran Premio Carlos Pellegrini, en San Isidro, es la gran carrera"
-      },
-      "member": true
+      }
     },
     "AUS": {
       "level": 3,
@@ -170,6 +170,7 @@
         "name": "Australian racing (Racing Australia)",
         "pro": "pro"
       },
+      "member": true,
       "best": {
         "en": "Phar Lap; Makybe Diva's 3 Melbourne Cups; Black Caviar unbeaten in 25 races; Winx 33 straight wins",
         "es": "Phar Lap; las 3 Copas Melbourne de Makybe Diva; Black Caviar, invicta en 25 carreras; Winx, 33 victorias seguidas"
@@ -177,8 +178,7 @@
       "note": {
         "en": "The Melbourne Cup is \"the race that stops a nation\", a public holiday in Melbourne",
         "es": "La Copa Melbourne es «la carrera que detiene a una nación» y día feriado en Melbourne"
-      },
-      "member": true
+      }
     },
     "AUT": {
       "level": 1,
@@ -201,11 +201,11 @@
       "league": {
         "name": "Jockey Club Brasileiro (Gávea)"
       },
+      "member": true,
       "best": {
         "en": "Glória de Campeão, bred in Brazil, won the Dubai World Cup in 2010",
         "es": "Glória de Campeão, criado en Brasil, ganó la Copa del Mundo de Dubái en 2010"
-      },
-      "member": true
+      }
     },
     "BRB": {
       "level": 2,
@@ -223,6 +223,7 @@
         "name": "Canadian racing (Woodbine)",
         "pro": "pro"
       },
+      "member": true,
       "best": {
         "en": "Northern Dancer won the Kentucky Derby in 1964 and became the great sire of the century",
         "es": "Northern Dancer ganó el Derby de Kentucky en 1964 y fue el gran semental del siglo"
@@ -230,16 +231,15 @@
       "note": {
         "en": "The King's Plate (1860) is North America's oldest race run without a break",
         "es": "El King's Plate (1860) es la carrera disputada sin interrupción más antigua de Norteamérica"
-      },
-      "member": true
+      }
     },
     "CHE": {
       "level": 1,
+      "member": true,
       "note": {
         "en": "The White Turf races on the frozen lake at St. Moritz (1907)",
         "es": "Las carreras White Turf sobre el lago helado de St. Moritz (1907)"
-      },
-      "member": true
+      }
     },
     "CHL": {
       "level": 2,
@@ -247,11 +247,11 @@
         "name": "Club Hípico de Santiago",
         "since": 1869
       },
+      "member": true,
       "note": {
         "en": "El Derby at Viña del Mar (1885) is the country's great race day",
         "es": "El Derby de Viña del Mar (1885) es la gran jornada hípica del país"
-      },
-      "member": true
+      }
     },
     "CHN": {
       "level": 1,
@@ -266,17 +266,18 @@
     },
     "CZE": {
       "level": 1,
+      "member": true,
       "note": {
         "en": "The Velká pardubická (1874) is one of Europe's toughest steeplechases",
         "es": "La Velká pardubická (1874) es una de las carreras de obstáculos más duras de Europa"
-      },
-      "member": true
+      }
     },
     "DEU": {
       "level": 2,
       "league": {
         "name": "German racing (Deutscher Galopp)"
       },
+      "member": true,
       "best": {
         "en": "Arc winners Star Appeal (1975), Danedream (2011) and Torquator Tasso (2021)",
         "es": "Ganadores del Arco: Star Appeal (1975), Danedream (2011) y Torquator Tasso (2021)"
@@ -284,8 +285,7 @@
       "note": {
         "en": "Iffezheim near Baden-Baden and the German Derby in Hamburg",
         "es": "Iffezheim, junto a Baden-Baden, y el Derby alemán de Hamburgo"
-      },
-      "member": true
+      }
     },
     "DNK": {
       "level": 1,
@@ -312,11 +312,11 @@
     },
     "ESP": {
       "level": 1,
+      "member": true,
       "note": {
         "en": "Beach races at Sanlúcar de Barrameda since 1845",
         "es": "Carreras en la playa de Sanlúcar de Barrameda desde 1845"
-      },
-      "member": true
+      }
     },
     "FIN": {
       "level": 2,
@@ -335,6 +335,7 @@
         "since": 1833,
         "pro": "pro"
       },
+      "member": true,
       "best": {
         "en": "Arc winners include Trêve (2013 and 2014) and Daryz (2025 and 2026)",
         "es": "Entre sus ganadores del Arco, Trêve (2013 y 2014) y Daryz (2025 y 2026)"
@@ -342,8 +343,7 @@
       "note": {
         "en": "About 230 racecourses, more than any other country; trotting's Prix d'Amérique draws big crowds",
         "es": "Unos 230 hipódromos, más que ningún otro país; el Prix d'Amérique de trote atrae multitudes"
-      },
-      "member": true
+      }
     },
     "GBR": {
       "level": 3,
@@ -352,6 +352,7 @@
         "since": 1750,
         "pro": "pro"
       },
+      "member": true,
       "best": {
         "en": "Frankel, unbeaten in 14 races; Red Rum, 3 Grand Nationals; Lester Piggott rode 9 Derby winners",
         "es": "Frankel, invicto en 14 carreras; Red Rum, 3 Grand National; Lester Piggott ganó 9 Derbies"
@@ -359,8 +360,7 @@
       "note": {
         "en": "The second biggest spectator sport after football; Royal Ascot, Cheltenham and the Grand National",
         "es": "El segundo deporte con más público tras el fútbol; Royal Ascot, Cheltenham y el Grand National"
-      },
-      "member": true
+      }
     },
     "GRC": {
       "level": 1,
@@ -373,6 +373,7 @@
         "since": 1884,
         "pro": "pro"
       },
+      "member": true,
       "best": {
         "en": "Romantic Warrior won Australia's Cox Plate in 2023",
         "es": "Romantic Warrior ganó la Cox Plate de Australia en 2023"
@@ -380,8 +381,7 @@
       "note": {
         "en": "Sha Tin and Happy Valley draw the highest betting per race in the world; the profits fund charities",
         "es": "Sha Tin y Happy Valley reciben las mayores apuestas por carrera del mundo; las ganancias van a obras benéficas"
-      },
-      "member": true
+      }
     },
     "HRV": {
       "level": 1,
@@ -389,11 +389,11 @@
     },
     "HUN": {
       "level": 1,
+      "member": true,
       "best": {
         "en": "Kincsem won all 54 of her races (1876–79)",
         "es": "Kincsem ganó sus 54 carreras (1876–79)"
-      },
-      "member": true
+      }
     },
     "IDN": {
       "level": 1
@@ -403,11 +403,11 @@
       "league": {
         "name": "Indian racing (Turf Authorities of India)"
       },
+      "member": true,
       "note": {
         "en": "Racing in Mumbai, Bengaluru, Kolkata, Pune and other cities; the Indian Derby (1943)",
         "es": "Carreras en Mumbai, Bengaluru, Calcuta, Pune y otras ciudades; el Derby indio (1943)"
-      },
-      "member": true
+      }
     },
     "IRL": {
       "level": 3,
@@ -415,6 +415,7 @@
         "name": "Irish racing (Horse Racing Ireland)",
         "pro": "pro"
       },
+      "member": true,
       "best": {
         "en": "Arkle, the greatest steeplechaser; Aidan O'Brien, record Derby-winning trainer, most recently with Christmas Day (2026)",
         "es": "Arkle, el mejor caballo de obstáculos; Aidan O'Brien, entrenador récord de Derbies, el último con Christmas Day (2026)"
@@ -422,8 +423,7 @@
       "note": {
         "en": "Irish stables dominate jump racing, including the Cheltenham Festival",
         "es": "Las cuadras irlandesas dominan las carreras de obstáculos, también en Cheltenham"
-      },
-      "member": true
+      }
     },
     "IRN": {
       "level": 1
@@ -433,6 +433,7 @@
       "league": {
         "name": "Italian racing (galoppo and trotto)"
       },
+      "member": true,
       "best": {
         "en": "Ribot, unbeaten in 16 races, won the Arc in 1955 and 1956; the trotter Varenne",
         "es": "Ribot, invicto en 16 carreras, ganó el Arco en 1955 y 1956; el trotón Varenne"
@@ -440,8 +441,7 @@
       "note": {
         "en": "Trotting rivals flat racing",
         "es": "El trote rivaliza con las carreras planas"
-      },
-      "member": true
+      }
     },
     "JAM": {
       "level": 2,
@@ -456,6 +456,7 @@
         "since": 1954,
         "pro": "pro"
       },
+      "member": true,
       "best": {
         "en": "Forever Young won the Breeders' Cup Classic in 2025; Equinox was rated the world's best racehorse in 2023",
         "es": "Forever Young ganó la Breeders' Cup Classic en 2025; Equinox fue elegido el mejor caballo del mundo en 2023"
@@ -463,8 +464,7 @@
       "note": {
         "en": "The world's largest betting turnover; local NAR racing runs alongside the JRA",
         "es": "El mayor volumen de apuestas del mundo; las carreras locales de la NAR completan las de la JRA"
-      },
-      "member": true
+      }
     },
     "KAZ": {
       "level": 1,
@@ -504,11 +504,11 @@
         "name": "Hipódromo de las Américas",
         "since": 1943
       },
+      "member": true,
       "best": {
         "en": "Victor Espinoza rode American Pharoah to the Triple Crown in 2015",
         "es": "Víctor Espinoza montó a American Pharoah en la Triple Corona de 2015"
-      },
-      "member": true
+      }
     },
     "MLT": {
       "level": 1,
@@ -522,11 +522,11 @@
       "league": {
         "name": "Naadam horse races"
       },
+      "associate": true,
       "note": {
         "en": "Races of 10 to 30 km with child jockeys are one of Naadam's three manly games",
         "es": "Las carreras de 10 a 30 km con jinetes niños son uno de los tres juegos viriles del Naadam"
-      },
-      "associate": true
+      }
     },
     "MUS": {
       "level": 3,
@@ -534,11 +534,11 @@
         "name": "Champ de Mars racing",
         "since": 1812
       },
+      "member": true,
       "note": {
         "en": "Racing at the Champ de Mars in Port Louis (1812) is the island's great spectator sport",
         "es": "Las carreras del Champ de Mars, en Port Louis (1812), son el gran espectáculo deportivo de la isla"
-      },
-      "member": true
+      }
     },
     "MYS": {
       "level": 1,
@@ -553,11 +553,11 @@
       "league": {
         "name": "Norwegian trotting (Det Norske Travselskap)"
       },
+      "member": true,
       "note": {
         "en": "Trotting is the main form",
         "es": "El trote es la forma principal"
-      },
-      "member": true
+      }
     },
     "NZL": {
       "level": 2,
@@ -565,11 +565,11 @@
         "name": "New Zealand racing (NZTR)",
         "pro": "pro"
       },
+      "member": true,
       "best": {
         "en": "Phar Lap and Sunline were bred in New Zealand",
         "es": "Phar Lap y Sunline nacieron en Nueva Zelanda"
-      },
-      "member": true
+      }
     },
     "OMN": {
       "level": 1,
@@ -584,22 +584,22 @@
       "league": {
         "name": "Hipódromo Presidente Remón"
       },
+      "member": true,
       "best": {
         "en": "Jockeys Laffit Pincay Jr., Braulio Baeza and Jorge Velásquez are in the US Hall of Fame",
         "es": "Los jinetes Laffit Pincay Jr., Braulio Baeza y Jorge Velásquez están en el Salón de la Fama de EE. UU."
-      },
-      "member": true
+      }
     },
     "PER": {
       "level": 2,
       "league": {
         "name": "Jockey Club del Perú (Monterrico)"
       },
+      "member": true,
       "best": {
         "en": "Edgar Prado, a Peruvian jockey, won the Kentucky Derby on Barbaro (2006)",
         "es": "Edgar Prado, jinete peruano, ganó el Derby de Kentucky con Barbaro (2006)"
-      },
-      "member": true
+      }
     },
     "PHL": {
       "level": 1,
@@ -635,11 +635,11 @@
       "league": {
         "name": "Jockey Club of Saudi Arabia"
       },
+      "member": true,
       "note": {
         "en": "Riyadh hosts the Saudi Cup (2020), one of the richest races",
         "es": "Riad recibe la Saudi Cup (2020), una de las carreras más ricas"
-      },
-      "member": true
+      }
     },
     "SRB": {
       "level": 1,
@@ -658,11 +658,11 @@
       "league": {
         "name": "Swedish trotting (Svensk Travsport)"
       },
+      "member": true,
       "note": {
         "en": "Trotting, with its V75 pool, is one of the most attended sports; Elitloppet at Solvalla (1952)",
         "es": "El trote, con su apuesta V75, es uno de los deportes con más público; el Elitloppet en Solvalla (1952)"
-      },
-      "member": true
+      }
     },
     "TCD": {
       "level": 1,
@@ -674,11 +674,11 @@
     },
     "TKM": {
       "level": 2,
+      "associate": true,
       "note": {
         "en": "The Akhal-Teke is a national symbol, honoured by a national holiday",
         "es": "El caballo ajal-teke es un símbolo nacional, honrado con un feriado"
-      },
-      "associate": true
+      }
     },
     "TTO": {
       "level": 1,
@@ -695,17 +695,18 @@
       "league": {
         "name": "Jockey Club of Turkey (TJK) racing"
       },
+      "member": true,
       "note": {
         "en": "The Gazi Race (1927) in Istanbul is the great day",
         "es": "La Carrera Gazi (1927), en Estambul, es la gran jornada"
-      },
-      "member": true
+      }
     },
     "URY": {
       "level": 2,
       "league": {
         "name": "Hipódromo de Maroñas"
       },
+      "member": true,
       "best": {
         "en": "Invasor won the Uruguayan Triple Crown (2005) before his wins in the US and Dubai",
         "es": "Invasor ganó la Triple Corona uruguaya (2005) antes de sus triunfos en EE. UU. y Dubái"
@@ -713,8 +714,7 @@
       "note": {
         "en": "The Gran Premio José Pedro Ramírez, every 6 January, is a national event",
         "es": "El Gran Premio José Pedro Ramírez, cada 6 de enero, es un acontecimiento nacional"
-      },
-      "member": true
+      }
     },
     "USA": {
       "level": 2,
@@ -722,6 +722,7 @@
         "name": "US racing (Triple Crown and Breeders' Cup)",
         "pro": "pro"
       },
+      "member": true,
       "best": {
         "en": "13 Triple Crown winners, from Sir Barton (1919) to Secretariat (1973) and Justify (2018)",
         "es": "13 ganadores de la Triple Corona, de Sir Barton (1919) a Secretariat (1973) y Justify (2018)"
@@ -729,14 +730,14 @@
       "note": {
         "en": "Behind the big team sports; the Kentucky Derby is the race of the year",
         "es": "Detrás de los grandes deportes de equipo; el Derby de Kentucky es la carrera del año"
-      },
-      "member": true
+      }
     },
     "VEN": {
       "level": 2,
       "league": {
         "name": "Hipódromo La Rinconada"
       },
+      "member": true,
       "best": {
         "en": "Cañonero II, trained in Venezuela, won the Kentucky Derby and the Preakness in 1971",
         "es": "Cañonero II, entrenado en Venezuela, ganó el Derby de Kentucky y el Preakness en 1971"
@@ -744,8 +745,7 @@
       "note": {
         "en": "Betting on the 5y6 is a national habit",
         "es": "Jugar el 5y6 es una costumbre nacional"
-      },
-      "member": true
+      }
     },
     "ZAF": {
       "level": 2,
@@ -753,11 +753,11 @@
         "name": "South African racing (NHA)",
         "pro": "pro"
       },
+      "member": true,
       "note": {
         "en": "The Durban July is the country's biggest race day",
         "es": "El Durban July es la gran jornada hípica del país"
-      },
-      "member": true
+      }
     },
     "ZWE": {
       "level": 1
