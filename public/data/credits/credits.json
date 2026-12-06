@@ -295,11 +295,11 @@
           "name": "GBIF",
           "by": "Global Biodiversity Information Facility, and the people and institutions who share their sightings (GBIF.org)",
           "what": {
-            "en": "Where each animal and plant lives, from sightings people shared, and any other species looked up live.",
-            "es": "Dónde vive cada animal y planta, según los avistamientos que compartió la gente, y cualquier otra especie consultada en vivo.",
-            "pt": "Onde vive cada animal e planta, a partir de avistamentos compartilhados, e qualquer outra espécie consultada ao vivo.",
-            "fr": "Où vit chaque animal et chaque plante, d’après les observations partagées, et toute autre espèce cherchée en direct.",
-            "de": "Wo jedes Tier und jede Pflanze lebt, nach geteilten Sichtungen, und jede andere Art, live nachgeschlagen."
+            "en": "Where animals and plants live, from shared sightings; species looked up live; and where the fossils in museums were found.",
+            "es": "Dónde viven animales y plantas, según avistamientos compartidos; especies consultadas en vivo; y dónde se hallaron los fósiles de museos.",
+            "pt": "Onde vivem animais e plantas, a partir de avistamentos compartilhados; espécies consultadas ao vivo; e onde os fósseis dos museus foram achados.",
+            "fr": "Où vivent animaux et plantes, d’après les observations partagées ; les espèces cherchées en direct ; et où ont été trouvés les fossiles des musées.",
+            "de": "Wo Tiere und Pflanzen leben, nach geteilten Sichtungen; live nachgeschlagene Arten; und wo die Fossilien der Museen gefunden wurden."
           },
           "licence": "CC0 and CC BY 4.0",
           "licenceUrl": "https://www.gbif.org/terms",
@@ -400,14 +400,43 @@
           "name": "CRUST1.0",
           "by": "Laske, Masters, Ma and Pasyanos (2013), University of California San Diego",
           "what": {
-            "en": "How thick the crust is under each place, when you dig down to the centre of the Earth.",
-            "es": "El grosor de la corteza bajo cada lugar, cuando cavas hasta el centro de la Tierra.",
-            "pt": "A espessura da crosta sob cada lugar, quando você cava até o centro da Terra.",
-            "fr": "L’épaisseur de la croûte sous chaque lieu, quand tu creuses jusqu’au centre de la Terre.",
-            "de": "Wie dick die Kruste an jedem Ort ist, wenn du bis zum Erdmittelpunkt gräbst."
+            "en": "How thick the crust and each of its layers are under each place: to peel the Earth’s skin, and when you dig down to the centre of the Earth.",
+            "es": "El grosor de la corteza y de cada una de sus capas bajo cada lugar: para pelar la piel de la Tierra, y cuando cavas hasta el centro de la Tierra.",
+            "pt": "A espessura da crosta e de cada uma de suas camadas sob cada lugar: para descascar a pele da Terra, e quando você cava até o centro da Terra.",
+            "fr": "L’épaisseur de la croûte et de chacune de ses couches sous chaque lieu : pour éplucher la peau de la Terre, et quand tu creuses jusqu’au centre de la Terre.",
+            "de": "Wie dick die Kruste und jede ihrer Schichten an jedem Ort ist: um die Haut der Erde zu schälen, und wenn du bis zum Erdmittelpunkt gräbst."
           },
           "licence": "Free to use with citation",
           "url": "https://igppweb.ucsd.edu/~gabi/crust1.html"
+        },
+        {
+          "id": "glim",
+          "name": "GLiM, the Global Lithological Map",
+          "by": "Jens Hartmann and Nils Moosdorf (2012), Universität Hamburg, through PANGAEA",
+          "what": {
+            "en": "The main kind of rock at the surface everywhere on land.",
+            "es": "El tipo principal de roca en la superficie de toda la tierra firme.",
+            "pt": "O principal tipo de rocha na superfície de toda a terra firme.",
+            "fr": "Le principal type de roche à la surface de toutes les terres.",
+            "de": "Die wichtigste Gesteinsart an der Oberfläche überall an Land."
+          },
+          "licence": "CC BY 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "url": "https://doi.org/10.1594/PANGAEA.788537"
+        },
+        {
+          "id": "usgs-major-deposits",
+          "name": "Major Mineral Deposits of the World",
+          "by": "U.S. Geological Survey (Open-File Report 2005-1294)",
+          "what": {
+            "en": "Where the world’s major deposits of metals and minerals are, what they hold and how they formed.",
+            "es": "Dónde están los grandes yacimientos de metales y minerales del mundo, qué contienen y cómo se formaron.",
+            "pt": "Onde estão as grandes jazidas de metais e minerais do mundo, o que contêm e como se formaram.",
+            "fr": "Où se trouvent les grands gisements de métaux et de minéraux du monde, ce qu’ils contiennent et comment ils se sont formés.",
+            "de": "Wo die großen Metall- und Mineralvorkommen der Welt liegen, was sie enthalten und wie sie entstanden sind."
+          },
+          "licence": "Public domain",
+          "url": "https://mrdata.usgs.gov/major-deposits/"
         },
         {
           "id": "world-magnetic-model",
@@ -1134,11 +1163,11 @@
           "name": "Macrostrat",
           "by": "Macrostrat (University of Wisconsin–Madison) and its partners",
           "what": {
-            "en": "The rocks under your feet wherever you dig down.",
-            "es": "Las rocas bajo tus pies dondequiera que caves.",
-            "pt": "As rochas sob seus pés onde quer que você cave.",
-            "fr": "Les roches sous tes pieds, là où tu creuses.",
-            "de": "Das Gestein unter deinen Füßen, wo immer du gräbst."
+            "en": "The rocks under your feet wherever you dig down or tap, and the geological map coloured by the age of the rocks.",
+            "es": "Las rocas bajo tus pies dondequiera que caves o toques, y el mapa geológico coloreado por la edad de las rocas.",
+            "pt": "As rochas sob seus pés onde quer que você cave ou toque, e o mapa geológico colorido pela idade das rochas.",
+            "fr": "Les roches sous tes pieds, là où tu creuses ou touches, et la carte géologique colorée selon l’âge des roches.",
+            "de": "Das Gestein unter deinen Füßen, wo immer du gräbst oder tippst, und die geologische Karte, nach dem Alter der Gesteine gefärbt."
           },
           "licence": "CC BY 4.0",
           "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",

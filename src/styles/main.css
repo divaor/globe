@@ -1558,6 +1558,32 @@ button.art-works-item:hover, button.art-works-item:focus-visible { background: c
 :root[data-theme='light'] .climb-no { color: #c92a2a; }
 :root[data-theme='light'] .climb-svg .climb-trop { fill: #1c7ed6; }
 .air-scale { margin: 14px 0 4px; }
+.geo-peel { display: flex; flex-direction: column; gap: 6px; margin: 10px 0; }
+.geo-peel .slider { width: 100%; }
+.geo-peel-ends { display: flex; justify-content: space-between; }
+.geo-bar { display: flex; height: 22px; border-radius: var(--r-xs); overflow: hidden; border: 1px solid var(--line); margin: 8px 0; }
+.geo-bar-part { min-width: 1px; display: flex; align-items: center; justify-content: center; font-size: var(--fs-xs); font-weight: 700; color: #111; }
+.geo-bar-part.peeled { opacity: .18; }
+.geo-card-bar .geo-bar { height: 16px; }
+.geo-rows { display: flex; flex-direction: column; gap: 3px; margin: 6px 0 10px; }
+.geo-row { display: flex; align-items: flex-start; gap: 8px; font-size: var(--fs-sm); }
+.geo-row > span:nth-child(2) { flex: 1; }
+.geo-row.peeled { opacity: .45; text-decoration: line-through; }
+.geo-row p { margin: 2px 0 6px; }
+.geo-sw { width: 14px; height: 14px; border-radius: var(--r-xs); flex: none; margin-top: 2px; border: 1px solid rgba(0,0,0,.25); }
+.geo-sw.round { border-radius: 50%; }
+.geo-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 10px; }
+.geo-chip { display: inline-flex; align-items: center; gap: 6px; font-size: var(--fs-xs); padding: 3px 8px; border: 1px solid var(--line); border-radius: var(--r-pill); background: none; color: inherit; }
+button.geo-chip { cursor: pointer; }
+.geo-item { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--line); }
+.geo-item p { margin: 4px 0 0; }
+.geo-item .pill { flex: none; }
+.geo-slice-wrap { margin: 0 0 8px; }
+.geo-slice { width: 100%; height: auto; display: block; margin: 4px 0 8px; background: rgba(0,0,0,.15); border-radius: var(--r-sm); }
+.geo-slice .geo-sea { stroke: rgba(255,255,255,.8); stroke-width: 1; stroke-dasharray: 4 3; }
+.geo-slice .geo-tick { stroke: currentColor; opacity: .6; }
+.geo-slice .geo-label { font-size: var(--fs-xs); fill: currentColor; opacity: .85; }
+.geo-slice .geo-here { stroke: #ffd43b; stroke-width: 1.5; stroke-dasharray: 3 3; }
 #app .waves-cv { position: static; display: block; margin: 6px auto; }
 .waves-clock { display: flex; flex-direction: column; gap: 2px; font-size: var(--fs-sm); text-align: center; margin: 4px 0 8px; }
 .waves-key { display: flex; align-items: center; gap: 8px; font-size: var(--fs-sm); margin: 3px 0; }

@@ -125,7 +125,7 @@ const KNOWN = [
   // Nature.
   'gbif', 'resolve', 'dinerstein', 'gebco', 'iho', 'wallace', 'olson', 'conservation international',
   // The Earth.
-  'space weather prediction center|swpc|ovation', 'anss|comcat', 'smithsonian|global volcanism program', 'crust1 0', 'laske', 'world magnetic model', 'gufm1', 'igrf', 'pb2002',
+  'space weather prediction center|swpc|ovation', 'glim|global lithological map', 'hartmann', 'major mineral deposits', 'anss|comcat', 'smithsonian|global volcanism program', 'crust1 0', 'laske', 'world magnetic model', 'gufm1', 'igrf', 'pb2002',
   'nordpil', 'ahlenius', 'bird 2003|peter bird', 'nnr morvel56', 'argus', 'merdith', 'gplates', 'chronostratigraphic', 'cgmw',
   'paleobiology database', 'planck', 'fixsen', 'gough', 'connelly', 'kruijer', 'dauphas', 'wang et al', 'era interim', 'ecmwf',
   'dee', 'gpcp', 'adler', 'huffman', 'ersst', 'huang', 'koppen', 'kottek', 'rubel', 'beck', 'koppen climate lookup', 'cru cl',

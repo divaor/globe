@@ -9654,6 +9654,129 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await ctx.close();
 }
 
+// 82. The rocks below (v0.72.0). Peel the Earth in the Caspian basin, north of the sea (over 15 km of
+// sediments): the panel's Peel tab with its column and slice, and its slider down to the mantle; the Rocks, Fossils and
+// Minerals tabs, each turning on its filter. The five filters: the Earth's layers (a tap's card), Rock types (GLiM's
+// class and Macrostrat's local map), Rocks by age (Macrostrat's tiles and its unit at a tap), Fossils (GBIF's map, a
+// famous site and the records near a tap) and Mines and minerals (USGS's deposits; Escondida's copper).
+{
+  const { page, errors, ctx } = await open({ viewport: { width: 1280, height: 800 } }, '#p=globe&l=political&c=50,40,1.2&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const wait = (ms) => page.waitForTimeout(ms);
+  const goTo = async (lon, lat, wz) => { await F(([lon, lat, wz]) => { const v = window.atlas.app.renderer.view; v.flyTo({ lon, lat, zoom: Math.min(v.maxZoom, v.zoom * 2 ** (wz - v.webZoom)) }, 300); }, [lon, lat, wz]); await wait(900); };
+  const tapAt = async (lon, lat) => { const sp = await F(([lon, lat]) => { const r = window.atlas.app.renderer, p = r.view.project(lon, lat), rect = r.canvasRect(); return p && { x: rect.left + p[0], y: rect.top + p[1] }; }, [lon, lat]); if (sp) await page.mouse.click(sp.x, sp.y); return !!sp; };
+  const card = () => F(() => document.querySelector('.country-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '');
+  const cardDone = (re) => page.waitForFunction((re) => { const t = document.querySelector('.country-card:not([hidden])')?.innerText ?? ''; return t && !new RegExp(re).test(t); }, re, { timeout: 30000 }).catch(() => {});
+  const ready = (id, ms = 40000) => page.waitForFunction((id) => { const l = window.atlas.app.instance(id); return l?.ready || l?.error; }, id, { timeout: ms }).catch(() => {});
+  const state = (id) => F((id) => { const l = window.atlas.app.instance(id); return l ? { error: l.error ?? l.state.error ?? null, options: { ...l.options }, legend: l.def.legend(l) } : null; }, id);
+
+  // Peel in the Caspian basin.
+  await F(() => window.atlas.rocks.peelAt(48.5, 49.5));
+  await page.waitForSelector('.geo-slice', { timeout: 15000 }).catch(() => {});
+  await ready('earth-layers');
+  await wait(800);
+  const p1 = await F(() => { const i = window.atlas.rocks.info; return { open: i.open, tab: i.tab, peel: i.peel, sed: i.column?.sed, moho: i.column?.moho, rects: document.querySelectorAll('.geo-slice rect').length, text: document.querySelector('.geo')?.innerText.replace(/\s+/g, ' ') ?? '' }; });
+  const l1 = await state('earth-layers');
+  check(p1.open && p1.tab === 'peel' && p1.peel === 'sediments' && p1.sed > 15 && p1.moho > 30 && p1.moho < 55 && p1.rects > 150 && /The crust here is [\d.]+ km thick; the mantle starts [\d.]+ km below sea level/.test(p1.text) && /depths stretched/.test(p1.text) && /^3\/7 · The sediments · how thick/.test(l1?.legend.title ?? ''),
+    `peel in the Caspian basin: ${p1.sed} km of sediments, the mantle ${p1.moho} km down, a slice of ${p1.rects} pieces; legend: ${l1?.legend.title}`);
+  await F(() => { const s = document.querySelector('[data-geo="peel"]'); s.value = '6'; s.dispatchEvent(new Event('input', { bubbles: true })); });
+  await wait(800);
+  const l2 = await state('earth-layers'), p2 = await F(() => ({ peel: window.atlas.rocks.info.peel, name: document.querySelector('.geo-peel-name')?.textContent, peeled: document.querySelectorAll('.geo-row.peeled').length }));
+  check(p2.peel === 'mantle' && l2?.options.peel === 'mantle' && /7\/7 · The mantle/.test(p2.name ?? '') && /^7\/7 · The mantle · how deep it starts/.test(l2?.legend.title ?? '') && p2.peeled >= 3,
+    `the slider down to the mantle: ${p2.name}, ${p2.peeled} layers peeled; legend: ${l2?.legend.title}`);
+
+  // The other tabs, each turning on its filter.
+  const tab = async (n) => { await F((n) => document.querySelectorAll('.geo .seg-btn')[n]?.click(), n); await wait(500); return F(() => document.querySelector('.geo')?.innerText.replace(/\s+/g, ' ') ?? ''); };
+  const rocksText = await tab(1);
+  await F(() => document.querySelector('[data-geo-rock="sedimentary"]')?.click());
+  await ready('rock-types');
+  const r1 = await state('rock-types');
+  await F(() => window.atlas.rocks.open('fossils'));
+  await wait(500);
+  const fossilsText = await F(() => document.querySelector('.geo')?.innerText.replace(/\s+/g, ' ') ?? '');
+  await F(() => document.querySelector('[data-geo-fossil="trilobites"]')?.click());
+  await ready('fossils');
+  const f1 = await state('fossils');
+  await F(() => window.atlas.rocks.open('minerals'));
+  await wait(500);
+  const mineralsText = await F(() => document.querySelector('.geo')?.innerText.replace(/\s+/g, ' ') ?? '');
+  await F(() => document.querySelector('[data-geo-mine="copper"]')?.click());
+  await ready('mines');
+  const m1 = await state('mines');
+  check(/Igneous: born from fire/.test(rocksText) && /Sedimentary: laid down in layers/.test(rocksText) && /Metamorphic/.test(rocksText) && r1?.options.show === 'sedimentary'
+    && /Burgess Shale/.test(fossilsText) && f1?.options.group === 'trilobites' && /Trilobites/.test(f1?.legend.title ?? '')
+    && /Oxygen/.test(mineralsText) && /Silicon/.test(mineralsText) && m1?.options.what === 'copper' && /^🟠 Copper · [\d,]+ deposits/.test(m1?.legend.title ?? ''),
+    `the tabs: Rocks → Rock types (${r1?.options.show}), Fossils → ${f1?.legend.title}, Minerals → ${m1?.legend.title}`);
+  for (const id of ['rock-types', 'fossils', 'mines']) await F((id) => window.atlas.app.deactivate(id), id);
+  await F(() => window.atlas.shell.sheet.close());
+  await wait(400);
+
+  // The Earth's layers: a tap's card (still peeled to the mantle).
+  await goTo(48.5, 49.5, 3);
+  await tapAt(48.5, 49.5);
+  await wait(600);
+  const c1 = await card();
+  check(/The layers here/.test(c1) && /The sediments [\d.]+ km/.test(c1) && /The mantle starts [\d.]+ km below sea level/.test(c1) && /The crust in all/.test(c1),
+    `the Earth's layers, a tap: ${c1.slice(0, 160)}…`);
+  await F(() => { window.atlas.shell.card.hide(); window.atlas.app.deactivate('earth-layers'); });
+
+  // Rock types: GLiM's class in Colorado, and Macrostrat's local map.
+  await F(() => window.atlas.app.activate('rock-types'));
+  await ready('rock-types');
+  const r2 = await state('rock-types');
+  await goTo(-105, 39.5, 4);
+  await tapAt(-105, 39.5);
+  await cardDone('Asking Macrostrat');
+  const c2 = await card();
+  check(!r2?.error && r2?.legend.items.length >= 12 && /Family/.test(c2) && /Dig down from here/.test(c2),
+    `Rock types: ${r2?.legend.items.length} classes; Colorado: ${c2.slice(0, 200)}…`);
+  await F(() => { window.atlas.shell.card.hide(); window.atlas.app.deactivate('rock-types'); });
+
+  // Rocks by age (Macrostrat's tiles): the unit at a tap in southern Germany.
+  await F(() => window.atlas.app.activate('rocks-age'));
+  await ready('rocks-age', 60000);
+  const a1 = await state('rocks-age');
+  await goTo(10, 48, 5);
+  await wait(1500);
+  await tapAt(10, 48);
+  await cardDone('Asking Macrostrat');
+  const c3 = await card();
+  check(!a1?.error && /The age of the rocks at the surface/.test(a1?.legend.title ?? '') && a1?.legend.items.length >= 10 && /Age/.test(c3) && /Period/.test(c3),
+    `Rocks by age: ${a1?.legend.items.length} periods; southern Germany: ${c3.slice(0, 200)}…${a1?.error ? `; error: ${a1.error}` : ''}`);
+  await F(() => { window.atlas.shell.card.hide(); window.atlas.app.deactivate('rocks-age'); });
+
+  // Fossils (GBIF): a famous site, then the records near a tap in the American West.
+  await F(() => window.atlas.app.activate('fossils'));
+  await ready('fossils', 60000);
+  const f2 = await state('fossils');
+  await goTo(-110, 47, 3.5);
+  await tapAt(-116.47, 51.43);
+  await wait(600);
+  const c4 = await card();
+  await F(() => window.atlas.shell.card.hide());
+  await goTo(-104, 43, 4);
+  await tapAt(-104, 43);
+  await cardDone('Asking GBIF');
+  const c5 = await card();
+  check(!f2?.error && /Burgess Shale/.test(c4) && /508 million years/.test(c4) && /Fossil records [\d,]+/.test(c5) && /See them on GBIF/.test(c5),
+    `Fossils: the Burgess Shale's card (${c4.slice(0, 80)}…); near a tap: ${c5.slice(0, 200)}…${f2?.error ? `; error: ${f2.error}` : ''}`);
+  await F(() => { window.atlas.shell.card.hide(); window.atlas.app.deactivate('fossils'); });
+
+  // Mines and minerals: Escondida, the biggest copper mine.
+  await F(() => window.atlas.app.activate('mines', { options: { what: 'copper' } }));
+  await ready('mines');
+  const esc = await F(() => fetch('data/geology/deposits.json').then((r) => r.json()).then((j) => j.d.find((d) => /Escondida/.test(d[0]))));
+  await goTo(esc?.[1] ?? -69.07, esc?.[2] ?? -24.27, 5);
+  await tapAt(esc?.[1] ?? -69.07, esc?.[2] ?? -24.27);
+  await wait(600);
+  const c6 = await card();
+  check(!!esc && /Escondida/.test(c6) && /Copper/.test(c6) && /Who mines the most/.test(c6),
+    `Mines and minerals: ${c6.slice(0, 200)}…`);
+  await F(() => { window.atlas.shell.card.hide(); window.atlas.app.deactivate('mines'); });
+  check(!errors.length, `no console errors (${errors.slice(0, 3).join(' | ')})`);
+  await ctx.close();
+}
+
 await browser.close();
 console.log(failures.length ? `\n${failures.length} check(s) failed` : '\nall checks passed');
 process.exit(failures.length ? 1 : 0);

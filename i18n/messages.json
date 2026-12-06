@@ -1,6 +1,6 @@
 {
  "about": "The app's texts, by their English (scripts/i18n/extract.mjs). A language file, public/data/i18n/<lang>.json, maps each \"en\" (or \"key\", for a text with a context: the same English with another meaning) to its translation; \"es\" is the Spanish, for reference.",
- "count": 6502,
+ "count": 6989,
  "messages": [
   {
    "en": " (below sea level)",
@@ -70,6 +70,13 @@
    "es": "(pero con tan pocas moléculas que se sentiría helado)",
    "where": [
     "src/air/climb.ts:83"
+   ]
+  },
+  {
+   "en": "(depths stretched {0} times)",
+   "es": "(profundidades estiradas {0} veces)",
+   "where": [
+    "src/geology/rocks.ts:224"
    ]
   },
   {
@@ -211,6 +218,13 @@
    "where": [
     "src/space/around.ts:63",
     "src/space/orrery.ts:41"
+   ]
+  },
+  {
+   "en": "1 · The oceans’ water",
+   "es": "1 · El agua de los océanos",
+   "where": [
+    "src/layers/packs/geology.ts:77"
    ]
   },
   {
@@ -435,6 +449,13 @@
    ]
   },
   {
+   "en": "2 · The ice sheets",
+   "es": "2 · Los mantos de hielo",
+   "where": [
+    "src/layers/packs/geology.ts:78"
+   ]
+  },
+  {
    "en": "20 to 30 minutes",
    "es": "de 20 a 30 minutos",
    "where": [
@@ -456,6 +477,13 @@
    ]
   },
   {
+   "en": "25 million years of Australia’s strange mammals: marsupial lions, giant platypuses. World Heritage.",
+   "es": "25 millones de años de los extraños mamíferos de Australia: leones marsupiales, ornitorrincos gigantes. Patrimonio Mundial.",
+   "where": [
+    "src/geology/data.ts:355"
+   ]
+  },
+  {
    "en": "25 right answers",
    "es": "25 respuestas correctas",
    "where": [
@@ -474,6 +502,13 @@
    "es": "de 3 a 5 minutos",
    "where": [
     "src/air/model.ts:76"
+   ]
+  },
+  {
+   "en": "3 · The sediments",
+   "es": "3 · Los sedimentos",
+   "where": [
+    "src/layers/packs/geology.ts:79"
    ]
   },
   {
@@ -542,6 +577,20 @@
    ]
   },
   {
+   "en": "4 · The upper crust",
+   "es": "4 · La corteza superior",
+   "where": [
+    "src/layers/packs/geology.ts:80"
+   ]
+  },
+  {
+   "en": "40,000 columns of basalt, cracked into hexagons as a lava flow cooled 60 million years ago.",
+   "es": "40 000 columnas de basalto, agrietadas en hexágonos al enfriarse una colada de lava hace 60 millones de años.",
+   "where": [
+    "src/geology/data.ts:372"
+   ]
+  },
+  {
    "en": "41,419 m: Alan Eustace jumped from under a balloon in 2014 and fell faster than sound before opening his parachute.",
    "es": "41 419 m: Alan Eustace saltó desde un globo en 2014 y cayó más rápido que el sonido antes de abrir su paracaídas.",
    "where": [
@@ -563,6 +612,13 @@
    ]
   },
   {
+   "en": "5 · The middle crust",
+   "es": "5 · La corteza media",
+   "where": [
+    "src/layers/packs/geology.ts:81"
+   ]
+  },
+  {
    "en": "5.5 and more",
    "es": "5,5 o más",
    "where": [
@@ -573,7 +629,7 @@
    "en": "500 Dobson units",
    "es": "500 unidades Dobson",
    "where": [
-    "src/layers/packs/air.ts:461"
+    "src/layers/packs/air.ts:439"
    ]
   },
   {
@@ -596,6 +652,13 @@
    "es": "53,7 km: un delgado globo de investigación japonés, 2013, lo más alto que ha volado un globo.",
    "where": [
     "src/air/model.ts:119"
+   ]
+  },
+  {
+   "en": "6 · The lower crust",
+   "es": "6 · La corteza inferior",
+   "where": [
+    "src/layers/packs/geology.ts:82"
    ]
   },
   {
@@ -631,6 +694,13 @@
    "es": "Buscador 6×30",
    "where": [
     "src/sky/scope-views.ts:244"
+   ]
+  },
+  {
+   "en": "7 · Down to the mantle",
+   "es": "7 · Hasta el manto",
+   "where": [
+    "src/layers/packs/geology.ts:83"
    ]
   },
   {
@@ -693,14 +763,14 @@
    "en": ": up to {0} old",
    "es": ": de hasta {0} de antigüedad",
    "where": [
-    "src/earth/inside.ts:258"
+    "src/earth/inside.ts:242"
    ]
   },
   {
    "en": ": {0} to {1} old",
    "es": ": de {0} a {1} de antigüedad",
    "where": [
-    "src/earth/inside.ts:259"
+    "src/earth/inside.ts:243"
    ]
   },
   {
@@ -1099,7 +1169,7 @@
    "en": "A faint chance of aurora",
    "es": "Una pequeña probabilidad de aurora",
    "where": [
-    "src/layers/packs/air.ts:291"
+    "src/layers/packs/air.ts:269"
    ]
   },
   {
@@ -1172,6 +1242,13 @@
    "where": [
     "src/fill/fill.ts:500",
     "src/master/master.ts:782"
+   ]
+  },
+  {
+   "en": "A fossil is what is left of a living thing in rock: a bone, a shell, a leaf, a footprint. Most living things rot away; a few are buried fast in mud or sand, and over millions of years minerals in the water fill or replace them, turning them to stone.",
+   "es": "Un fósil es lo que queda de un ser vivo en la roca: un hueso, una concha, una hoja, una huella. Casi todos los seres vivos se pudren; unos pocos quedan enterrados rápido en barro o arena, y durante millones de años los minerales del agua los rellenan o sustituyen, convirtiéndolos en piedra.",
+   "where": [
+    "src/geology/rocks.ts:269"
    ]
   },
   {
@@ -1446,7 +1523,7 @@
    "en": "A new region to fill in today",
    "es": "Una nueva región para colorear hoy",
    "where": [
-    "src/features.ts:194"
+    "src/features.ts:195"
    ]
   },
   {
@@ -1591,6 +1668,13 @@
    ]
   },
   {
+   "en": "A river cut 1.8 km into layers of sandstone, limestone and shale, down to rocks 1,800 million years old.",
+   "es": "Un río cortó 1,8 km en capas de arenisca, caliza y lutita, hasta rocas de 1800 millones de años.",
+   "where": [
+    "src/geology/data.ts:370"
+   ]
+  },
+  {
    "en": "A rough budget, the weather, festivals or closures on my dates, and safety and health advice.",
    "es": "Un presupuesto aproximado, el clima, fiestas o cierres en mis fechas, y consejos de seguridad y salud.",
    "where": [
@@ -1647,6 +1731,13 @@
    ]
   },
   {
+   "en": "A single block of sandstone 550 million years old, tilted on end; it goes on underground for kilometres.",
+   "es": "Un solo bloque de arenisca de 550 millones de años, inclinado de canto; sigue bajo tierra durante kilómetros.",
+   "where": [
+    "src/geology/data.ts:371"
+   ]
+  },
+  {
    "en": "A sixth extinction?",
    "es": "¿Una sexta extinción?",
    "where": [
@@ -1672,6 +1763,20 @@
    "es": "Un corte de la Tierra con un sismo arriba. Las ondas P empujan y tiran, y atraviesan roca y líquido. Las ondas S sacuden de lado a lado y no pueden cruzar un líquido: ninguna llega al otro lado, más allá de unos 104°. Esa sombra mostró que el núcleo externo es líquido.",
    "where": [
     "src/earth/waves.ts:99"
+   ]
+  },
+  {
+   "en": "A slice through the layers, west to east",
+   "es": "Un corte de las capas, de oeste a este",
+   "where": [
+    "src/geology/rocks.ts:199"
+   ]
+  },
+  {
+   "en": "A slice through the skin, west to east",
+   "es": "Un corte de la piel, de oeste a este",
+   "where": [
+    "src/geology/rocks.ts:223"
    ]
   },
   {
@@ -1897,6 +2002,13 @@
    "es": "Un pueblo o una pequeña ciudad en el lugar",
    "where": [
     "src/then/cities.ts:131"
+   ]
+  },
+  {
+   "en": "A wall of about 1,500 dinosaur bones, 150 million years old: Allosaurus, Stegosaurus, Diplodocus.",
+   "es": "Una pared con unos 1500 huesos de dinosaurio, de 150 millones de años: Allosaurus, Stegosaurus, Diplodocus.",
+   "where": [
+    "src/geology/data.ts:342"
    ]
   },
   {
@@ -2151,7 +2263,7 @@
    "en": "About 300 is normal: a layer 3 mm thick if squeezed to the pressure at the ground. Under 220 (purple and red) is the ozone hole. Grey: not measured, where the Sun is too low.",
    "es": "Unos 300 es lo normal: una capa de 3 mm si se apretara a la presión del suelo. Por debajo de 220 (morado y rojo) es el agujero de ozono. Gris: sin medir, donde el Sol está demasiado bajo.",
    "where": [
-    "src/layers/packs/air.ts:462"
+    "src/layers/packs/air.ts:440"
    ]
   },
   {
@@ -2286,7 +2398,7 @@
    "en": "About {0} above the sea",
    "es": "A unos {0} sobre el mar",
    "where": [
-    "src/layers/packs/air.ts:128"
+    "src/layers/packs/air.ts:106"
    ]
   },
   {
@@ -2392,6 +2504,13 @@
    "es": "Las llanuras abisales, grandes extensiones de fondo fangoso a entre 3 000 y 6 000 m, cubren más de la mitad del fondo oceánico. En la zona Clarion-Clipperton del Pacífico, unos 6 millones de km² entre Hawái y México, hay nódulos de roca ricos en manganeso, níquel, cobalto y cobre esparcidos sobre el fango. Un estudio de 2023 contó allí 5 578 clases de animales, nueve de cada diez aún sin nombre científico. La Autoridad Internacional de los Fondos Marinos ha dado contratos para explorar estos nódulos, y muchos científicos advierten que la minería podría dañar una vida que apenas conocemos.",
    "where": [
     "src/learn/tours.ts:65"
+   ]
+  },
+  {
+   "en": "Acasta Gneiss, Canada",
+   "es": "Gneis de Acasta, Canadá",
+   "where": [
+    "src/geology/data.ts:369"
    ]
   },
   {
@@ -2548,8 +2667,8 @@
    "es": "Complementos",
    "where": [
     "src/addons/panel.ts:68",
-    "src/features.ts:264",
-    "src/features.ts:265",
+    "src/features.ts:267",
+    "src/features.ts:268",
     "src/ui/filters.ts:19"
    ]
   },
@@ -2578,7 +2697,7 @@
    "en": "Addis Ababa",
    "es": "Adís Abeba",
    "where": [
-    "src/layers/packs/air.ts:80"
+    "src/layers/packs/air.ts:58"
    ]
   },
   {
@@ -2751,6 +2870,8 @@
    "es": "Edad",
    "where": [
     "src/green/cards.ts:111",
+    "src/layers/packs/geology.ts:177",
+    "src/layers/packs/geology.ts:293",
     "src/layers/packs/inside.ts:306",
     "src/layers/packs/inside.ts:553"
    ]
@@ -2884,6 +3005,16 @@
    ]
   },
   {
+   "en": "Alive today",
+   "es": "Vivos hoy",
+   "where": [
+    "src/geology/rocks.ts:266",
+    "src/layers/packs/geology.ts:347",
+    "src/layers/packs/geology.ts:444",
+    "src/layers/packs/geology.ts:456"
+   ]
+  },
+  {
    "en": "Alkaline (Lost City)",
    "es": "Alcalinas (Ciudad Perdida)",
    "where": [
@@ -3003,6 +3134,14 @@
    ]
   },
   {
+   "en": "All fossils",
+   "es": "Todos los fósiles",
+   "where": [
+    "src/geology/data.ts:288",
+    "src/layers/packs/geology.ts:394"
+   ]
+  },
+  {
    "en": "All night",
    "es": "Toda la noche",
    "where": [
@@ -3027,7 +3166,7 @@
    "en": "All of time since the Big Bang in one year: where today falls",
    "es": "Todo el tiempo desde el Big Bang en un año: dónde cae hoy",
    "where": [
-    "src/features.ts:241"
+    "src/features.ts:244"
    ]
   },
   {
@@ -3050,6 +3189,13 @@
    "where": [
     "src/layers/packs/green.ts:231",
     "src/layers/packs/green.ts:264"
+   ]
+  },
+  {
+   "en": "All rock types",
+   "es": "Todos los tipos de roca",
+   "where": [
+    "src/layers/packs/geology.ts:189"
    ]
   },
   {
@@ -3085,6 +3231,14 @@
    "es": "Toda la vida que conocemos, las nubes y el clima. Aves, insectos y arañas viajan con sus vientos; los ánsares indios cruzan el Himalaya a más de 7 km.",
    "where": [
     "src/air/sky.ts:27"
+   ]
+  },
+  {
+   "en": "All the major deposits",
+   "es": "Todos los grandes yacimientos",
+   "where": [
+    "src/geology/data.ts:260",
+    "src/layers/packs/geology.ts:510"
    ]
   },
   {
@@ -3273,6 +3427,29 @@
    ]
   },
   {
+   "en": "Aluminium",
+   "es": "Aluminio",
+   "where": [
+    "src/geology/data.ts:222",
+    "src/geology/rocks.ts:45"
+   ]
+  },
+  {
+   "en": "Aluminium (bauxite)",
+   "es": "Aluminio (bauxita)",
+   "where": [
+    "src/geology/data.ts:266",
+    "src/layers/packs/geology.ts:516"
+   ]
+  },
+  {
+   "en": "Alunite",
+   "es": "Alunita",
+   "where": [
+    "src/geology/data.ts:242"
+   ]
+  },
+  {
    "en": "Always on the GPU while the Earth moves: softer for a moment when zoomed in, never slower",
    "es": "Siempre con la GPU mientras la Tierra se mueve: más borroso por un momento de cerca, nunca más lento",
    "where": [
@@ -3287,10 +3464,24 @@
    ]
   },
   {
+   "en": "Amber",
+   "es": "Ámbar",
+   "where": [
+    "src/geology/data.ts:242"
+   ]
+  },
+  {
    "en": "Ambient mode",
    "es": "Modo ambiente",
    "where": [
     "src/app/i18n.ts:68"
+   ]
+  },
+  {
+   "en": "Amethyst",
+   "es": "Amatista",
+   "where": [
+    "src/geology/data.ts:235"
    ]
   },
   {
@@ -3301,10 +3492,26 @@
    ]
   },
   {
+   "en": "Ammonites, squid and nautilus",
+   "es": "Amonites, calamares y nautilos",
+   "where": [
+    "src/geology/data.ts:294",
+    "src/geology/data.ts:309",
+    "src/layers/packs/geology.ts:400"
+   ]
+  },
+  {
    "en": "Among them",
    "es": "Entre ellas",
    "where": [
     "src/artguide/cards.ts:84"
+   ]
+  },
+  {
+   "en": "Amphibians",
+   "es": "Anfibios",
+   "where": [
+    "src/geology/data.ts:307"
    ]
   },
   {
@@ -3456,10 +3663,38 @@
    ]
   },
   {
+   "en": "Andalusite",
+   "es": "Andalucita",
+   "where": [
+    "src/geology/data.ts:242"
+   ]
+  },
+  {
+   "en": "Andesite",
+   "es": "Andesita",
+   "where": [
+    "src/geology/data.ts:131"
+   ]
+  },
+  {
+   "en": "Andesite’s magma, cooled slowly underground: speckled black and white.",
+   "es": "El magma de la andesita, enfriado despacio bajo tierra: moteado de blanco y negro.",
+   "where": [
+    "src/geology/data.ts:135"
+   ]
+  },
+  {
    "en": "Andy Warhol’s Manhattan studio, the Factory, turned soup cans and film stars into art. His Campbell’s Soup Cans hang in the Museum of Modern Art.",
    "es": "El estudio de Andy Warhol en Manhattan, la Factory, convirtió latas de sopa y estrellas de cine en arte. Sus Latas de sopa Campbell están en el Museo de Arte Moderno.",
    "where": [
     "src/learn/tours.ts:190"
+   ]
+  },
+  {
+   "en": "Anhydrite",
+   "es": "Anhidrita",
+   "where": [
+    "src/geology/data.ts:241"
    ]
   },
   {
@@ -3491,6 +3726,13 @@
    ]
   },
   {
+   "en": "Animals of a swampy coast 309 million years ago kept in ironstone nodules, among them the puzzling Tully monster.",
+   "es": "Animales de una costa pantanosa de hace 309 millones de años guardados en nódulos de hierro, entre ellos el enigmático monstruo de Tully.",
+   "where": [
+    "src/geology/data.ts:334"
+   ]
+  },
+  {
    "en": "Animals of ours that live here:",
    "es": "Animales nuestros que viven aquí:",
    "where": [
@@ -3516,6 +3758,13 @@
    "es": "Animales que viven cerca de {0}:",
    "where": [
     "src/wild/finder.ts:304"
+   ]
+  },
+  {
+   "en": "Animals with their soft parts, 518 million years old, from the Cambrian explosion, when most animal groups appeared. World Heritage.",
+   "es": "Animales con sus partes blandas, de 518 millones de años, de la explosión cámbrica, cuando aparecieron casi todos los grupos de animales. Patrimonio Mundial.",
+   "where": [
+    "src/geology/data.ts:330"
    ]
   },
   {
@@ -3617,6 +3866,13 @@
    ]
   },
   {
+   "en": "Antarctica and Greenland are buried under ice up to 4.8 km thick, so heavy that it pushes the rock below the sea. Without it, West Antarctica would be islands.",
+   "es": "La Antártida y Groenlandia están enterradas bajo hielo de hasta 4,8 km de grosor, tan pesado que hunde la roca bajo el mar. Sin él, la Antártida Occidental serían islas.",
+   "where": [
+    "src/geology/data.ts:69"
+   ]
+  },
+  {
    "en": "Antarctica freezes",
    "es": "La Antártida se congela",
    "where": [
@@ -3638,6 +3894,13 @@
    ]
   },
   {
+   "en": "Antimony",
+   "es": "Antimonio",
+   "where": [
+    "src/geology/data.ts:228"
+   ]
+  },
+  {
    "en": "Antiquities",
    "es": "Antigüedades",
    "where": [
@@ -3656,6 +3919,13 @@
    "es": "Un país al azar",
    "where": [
     "src/onmap/onmap.ts:619"
+   ]
+  },
+  {
+   "en": "Any rock pushed deep under growing mountains is squeezed and baked without melting: its minerals grow again into new ones, often in bands.",
+   "es": "Cualquier roca empujada en lo profundo bajo montañas que crecen es apretada y cocida sin fundirse: sus minerales crecen de nuevo en otros, a menudo en bandas.",
+   "where": [
+    "src/geology/rocks.ts:39"
    ]
   },
   {
@@ -3793,6 +4063,13 @@
    ]
   },
   {
+   "en": "Aquamarine",
+   "es": "Aguamarina",
+   "where": [
+    "src/geology/data.ts:235"
+   ]
+  },
+  {
    "en": "Aquarium",
    "es": "Acuario",
    "where": [
@@ -3825,6 +4102,13 @@
    "es": "Aracataca y Macondo",
    "where": [
     "src/learn/tours.ts:695"
+   ]
+  },
+  {
+   "en": "Araripe, Brazil",
+   "es": "Araripe, Brasil",
+   "where": [
+    "src/geology/data.ts:346"
    ]
   },
   {
@@ -3871,10 +4155,24 @@
    ]
   },
   {
+   "en": "Archaeopteryx, half dinosaur and half bird, found in 1861 in fine limestone of a lagoon 150 million years old.",
+   "es": "Archaeopteryx, mitad dinosaurio y mitad ave, hallado en 1861 en la caliza fina de una laguna de hace 150 millones de años.",
+   "where": [
+    "src/geology/data.ts:341"
+   ]
+  },
+  {
    "en": "Archbishop of Buenos Aires from 1998, Jorge Bergoglio lived in a small flat, rode public transport and took the Church into the city’s shantytowns. He died on 21 April 2025, Easter Monday.",
    "es": "Arzobispo de Buenos Aires desde 1998, Jorge Bergoglio vivía en un pequeño departamento, viajaba en transporte público y llevó la Iglesia a las villas de la ciudad. Murió el 21 de abril de 2025, lunes de Pascua.",
    "where": [
     "src/learn/tours.ts:337"
+   ]
+  },
+  {
+   "en": "Archean",
+   "es": "Arcaico",
+   "where": [
+    "src/geology/data.ts:194"
    ]
   },
   {
@@ -3942,6 +4240,20 @@
    "es": "Argentinosaurus y Patagotitan, de más de 30 m, estuvieron entre los mayores animales terrestres que se conocen.",
    "where": [
     "src/learn/tours.ts:439"
+   ]
+  },
+  {
+   "en": "Argentinosaurus, maybe the heaviest land animal ever, about 70 tonnes, 95 million years old.",
+   "es": "Argentinosaurus, quizá el animal terrestre más pesado de la historia, de unas 70 toneladas, de 95 millones de años.",
+   "where": [
+    "src/geology/data.ts:348"
+   ]
+  },
+  {
+   "en": "Armoured fish",
+   "es": "Peces acorazados",
+   "where": [
+    "src/geology/data.ts:319"
    ]
   },
   {
@@ -4047,6 +4359,13 @@
    "es": "Las flechas muestran hacia dónde se mueve cada parte de una placa: cuanto más larga, más rápido (NNR-MORVEL56, de 1 a unos 10 cm al año). Toca una placa para ver cuánto se mueve ese lugar.",
    "where": [
     "src/layers/packs/earth.ts:129"
+   ]
+  },
+  {
+   "en": "Arsenic",
+   "es": "Arsénico",
+   "where": [
+    "src/geology/data.ts:234"
    ]
   },
   {
@@ -4182,6 +4501,20 @@
    ]
   },
   {
+   "en": "Asbestos",
+   "es": "Asbesto",
+   "where": [
+    "src/geology/data.ts:224"
+   ]
+  },
+  {
+   "en": "Ash and rock blown out by explosive eruptions, settled and hardened.",
+   "es": "Ceniza y roca lanzadas por erupciones explosivas, asentadas y endurecidas.",
+   "where": [
+    "src/geology/data.ts:133"
+   ]
+  },
+  {
    "en": "Asia",
    "es": "Asia",
    "where": [
@@ -4190,6 +4523,21 @@
     "src/play/hop.ts:32",
     "src/play/names.ts:23",
     "src/play/outline.ts:22"
+   ]
+  },
+  {
+   "en": "Asking GBIF…",
+   "es": "Consultando GBIF…",
+   "where": [
+    "src/layers/packs/geology.ts:359"
+   ]
+  },
+  {
+   "en": "Asking Macrostrat…",
+   "es": "Consultando Macrostrat…",
+   "where": [
+    "src/layers/packs/geology.ts:171",
+    "src/layers/packs/geology.ts:286"
    ]
   },
   {
@@ -4376,6 +4724,13 @@
    ]
   },
   {
+   "en": "At sea",
+   "es": "En el mar",
+   "where": [
+    "src/geology/rocks.ts:173"
+   ]
+  },
+  {
    "en": "At the Honjo Clothing Depot, an open ground where crowds had fled, a whirlwind of fire killed about 40,000 people in minutes. Today it is Yokoamichō Park, with memorials to them and to the murdered Koreans.",
    "es": "En el Depósito de Ropa de Honjo, un descampado donde se refugió la multitud, un torbellino de fuego mató a unas 40 000 personas en minutos. Hoy es el parque Yokoamichō, con monumentos a ellas y a los coreanos asesinados.",
    "where": [
@@ -4488,6 +4843,13 @@
    ]
   },
   {
+   "en": "Atapuerca, Spain",
+   "es": "Atapuerca, España",
+   "where": [
+    "src/geology/data.ts:360"
+   ]
+  },
+  {
    "en": "Athens 1896",
    "es": "Atenas 1896",
    "where": [
@@ -4563,7 +4925,7 @@
    "en": "Aurora low on the horizon",
    "es": "Aurora baja en el horizonte",
    "where": [
-    "src/layers/packs/air.ts:291"
+    "src/layers/packs/air.ts:269"
    ]
   },
   {
@@ -4571,23 +4933,23 @@
    "es": "Auroras ahora",
    "where": [
     "src/air/sky.ts:71",
-    "src/layers/packs/air.ts:194",
-    "src/layers/packs/air.ts:309",
-    "src/layers/packs/air.ts:309"
+    "src/layers/packs/air.ts:172",
+    "src/layers/packs/air.ts:287",
+    "src/layers/packs/air.ts:287"
    ]
   },
   {
    "en": "Aurora overhead",
    "es": "Aurora encima",
    "where": [
-    "src/layers/packs/air.ts:278"
+    "src/layers/packs/air.ts:256"
    ]
   },
   {
    "en": "Aurora overhead: {0} chance",
    "es": "Aurora encima: {0} de probabilidad",
    "where": [
-    "src/layers/packs/air.ts:290"
+    "src/layers/packs/air.ts:268"
    ]
   },
   {
@@ -4800,6 +5162,13 @@
    ]
   },
   {
+   "en": "Back to the layer above",
+   "es": "Volver a la capa de arriba",
+   "where": [
+    "src/layers/packs/geology.ts:133"
+   ]
+  },
+  {
    "en": "Back to the quiz",
    "es": "Volver al concurso",
    "where": [
@@ -4851,6 +5220,13 @@
    "es": "Bacterias en la estratosfera",
    "where": [
     "src/air/model.ts:134"
+   ]
+  },
+  {
+   "en": "Badlands with more than 50 kinds of dinosaur, 76 million years old. World Heritage.",
+   "es": "Tierras baldías con más de 50 tipos de dinosaurio, de 76 millones de años. Patrimonio Mundial.",
+   "where": [
+    "src/geology/data.ts:350"
    ]
   },
   {
@@ -4910,6 +5286,13 @@
    ]
   },
   {
+   "en": "Barberton Greenstone Belt, South Africa",
+   "es": "Cinturón de rocas verdes de Barberton, Sudáfrica",
+   "where": [
+    "src/geology/data.ts:379"
+   ]
+  },
+  {
    "en": "Barcelona 1992",
    "es": "Barcelona 1992",
    "where": [
@@ -4931,6 +5314,20 @@
    ]
   },
   {
+   "en": "Barite",
+   "es": "Barita",
+   "where": [
+    "src/geology/data.ts:224"
+   ]
+  },
+  {
+   "en": "Barium",
+   "es": "Bario",
+   "where": [
+    "src/geology/data.ts:231"
+   ]
+  },
+  {
    "en": "Barlow lens (1 for none)",
    "es": "Lente Barlow (1 si no tienes)",
    "where": [
@@ -4949,6 +5346,27 @@
    "es": "Barras: nubes",
    "where": [
     "src/sky/scope-extras.ts:266"
+   ]
+  },
+  {
+   "en": "Basalt",
+   "es": "Basalto",
+   "where": [
+    "src/geology/data.ts:130"
+   ]
+  },
+  {
+   "en": "Basalt, pumice and obsidian from lava; granite and gabbro from underground.",
+   "es": "Basalto, piedra pómez y obsidiana de la lava; granito y gabro de bajo tierra.",
+   "where": [
+    "src/geology/rocks.ts:30"
+   ]
+  },
+  {
+   "en": "Basalt’s magma, cooled slowly underground into big dark crystals.",
+   "es": "El magma del basalto, enfriado despacio bajo tierra en grandes cristales oscuros.",
+   "where": [
+    "src/geology/data.ts:134"
    ]
   },
   {
@@ -4987,6 +5405,14 @@
    ]
   },
   {
+   "en": "Battery metals: lithium, cobalt, nickel, graphite, manganese",
+   "es": "Metales de baterías: litio, cobalto, níquel, grafito, manganeso",
+   "where": [
+    "src/geology/data.ts:267",
+    "src/layers/packs/geology.ts:517"
+   ]
+  },
+  {
    "en": "Battery saver",
    "es": "Ahorro de batería",
    "where": [
@@ -4999,6 +5425,20 @@
    "where": [
     "src/app/i18n.ts:198",
     "src/play/pin.ts:23"
+   ]
+  },
+  {
+   "en": "Bauxite",
+   "es": "Bauxita",
+   "where": [
+    "src/geology/data.ts:236"
+   ]
+  },
+  {
+   "en": "Bay of Bengal",
+   "es": "Golfo de Bengala",
+   "where": [
+    "src/layers/packs/geology.ts:62"
    ]
   },
   {
@@ -5137,6 +5577,13 @@
    ]
   },
   {
+   "en": "Below the Moho, the boundary found in 1909 by Andrija Mohorovičić from earthquake waves, starts the mantle: hot, green rock (peridotite) that flows a few centimetres a year and carries the plates. It is about 10 km down under the oceans and up to 75 km under Tibet.",
+   "es": "Bajo el Moho, el límite que Andrija Mohorovičić halló en 1909 por las ondas de los terremotos, empieza el manto: roca caliente y verde (peridotita) que fluye unos centímetros al año y lleva las placas. Está a unos 10 km bajo los océanos y hasta 75 km bajo el Tíbet.",
+   "where": [
+    "src/geology/data.ts:99"
+   ]
+  },
+  {
    "en": "Below the horizon ({0}°), toward the {1}",
    "es": "Bajo el horizonte ({0}°), hacia {1}",
    "where": [
@@ -5148,6 +5595,13 @@
    "es": "Ahora está bajo el horizonte.",
    "where": [
     "src/sky/scope-guide.ts:131"
+   ]
+  },
+  {
+   "en": "Bentonite",
+   "es": "Bentonita",
+   "where": [
+    "src/geology/data.ts:227"
    ]
   },
   {
@@ -5211,6 +5665,27 @@
    "es": "Bernardo Buontalenti trabajó toda su vida para los Médici: diseñó la gruta del Jardín de Bóboli, organizó sus fiestas y fuegos artificiales y era experto en conservar el hielo durante el verano.",
    "where": [
     "src/learn/tours.ts:215"
+   ]
+  },
+  {
+   "en": "Bernissart, Belgium",
+   "es": "Bernissart, Bélgica",
+   "where": [
+    "src/geology/data.ts:344"
+   ]
+  },
+  {
+   "en": "Beryl",
+   "es": "Berilo",
+   "where": [
+    "src/geology/data.ts:237"
+   ]
+  },
+  {
+   "en": "Beryllium",
+   "es": "Berilio",
+   "where": [
+    "src/geology/data.ts:233"
    ]
   },
   {
@@ -5482,6 +5957,9 @@
    "en": "Birds",
    "es": "Aves",
    "where": [
+    "src/geology/data.ts:290",
+    "src/geology/data.ts:307",
+    "src/layers/packs/geology.ts:396",
     "src/wild/data.ts:36",
     "src/wild/finder.ts:58"
    ]
@@ -5491,6 +5969,13 @@
    "es": "Las aves son dinosaurios vivos, del zunzuncito de Cuba al avestruz.",
    "where": [
     "src/learn/tours.ts:444"
+   ]
+  },
+  {
+   "en": "Black Sea",
+   "es": "Mar Negro",
+   "where": [
+    "src/layers/packs/geology.ts:62"
    ]
   },
   {
@@ -5705,6 +6190,13 @@
    ]
   },
   {
+   "en": "Boron",
+   "es": "Boro",
+   "where": [
+    "src/geology/data.ts:227"
+   ]
+  },
+  {
    "en": "Borrowed from the past",
    "es": "Heredado del pasado",
    "where": [
@@ -5903,6 +6395,13 @@
    ]
   },
   {
+   "en": "Bristle worms",
+   "es": "Gusanos poliquetos",
+   "where": [
+    "src/geology/data.ts:320"
+   ]
+  },
+  {
    "en": "British troops burned the Library of Congress in August 1814; Thomas Jefferson sold Congress his own 6,487 books to start again. Today it is one of the largest libraries in the world.",
    "es": "Las tropas británicas incendiaron la Biblioteca del Congreso en agosto de 1814; Thomas Jefferson le vendió al Congreso sus propios 6487 libros para empezar de nuevo. Hoy es una de las mayores bibliotecas del mundo.",
    "where": [
@@ -5910,10 +6409,24 @@
    ]
   },
   {
+   "en": "Brittle stars",
+   "es": "Ofiuras",
+   "where": [
+    "src/geology/data.ts:320"
+   ]
+  },
+  {
    "en": "Broad Street, London, 1854",
    "es": "Broad Street, Londres, 1854",
    "where": [
     "src/learn/tours.ts:646"
+   ]
+  },
+  {
+   "en": "Bromine",
+   "es": "Bromo",
+   "where": [
+    "src/geology/data.ts:230"
    ]
   },
   {
@@ -6016,6 +6529,14 @@
    ]
   },
   {
+   "en": "Building and industry: clay, limestone, talc, sand…",
+   "es": "Construcción e industria: arcilla, caliza, talco, arena…",
+   "where": [
+    "src/geology/data.ts:275",
+    "src/layers/packs/geology.ts:525"
+   ]
+  },
+  {
    "en": "Buildings",
    "es": "Edificios",
    "where": [
@@ -6084,6 +6605,13 @@
    "es": "Se basó en",
    "where": [
     "src/legacy/legacy.ts:389"
+   ]
+  },
+  {
+   "en": "Burgess Shale, Canada",
+   "es": "Esquisto de Burgess, Canadá",
+   "where": [
+    "src/geology/data.ts:331"
    ]
   },
   {
@@ -6257,10 +6785,38 @@
    ]
   },
   {
+   "en": "Cadmium",
+   "es": "Cadmio",
+   "where": [
+    "src/geology/data.ts:239"
+   ]
+  },
+  {
+   "en": "Caesium",
+   "es": "Cesio",
+   "where": [
+    "src/geology/data.ts:242"
+   ]
+  },
+  {
    "en": "Cairo through time",
    "es": "El Cairo a través del tiempo",
    "where": [
     "src/learn/tours.ts:171"
+   ]
+  },
+  {
+   "en": "Calcite",
+   "es": "Calcita",
+   "where": [
+    "src/geology/data.ts:237"
+   ]
+  },
+  {
+   "en": "Calcium",
+   "es": "Calcio",
+   "where": [
+    "src/geology/rocks.ts:46"
    ]
   },
   {
@@ -6307,6 +6863,13 @@
    ]
   },
   {
+   "en": "Cambrian",
+   "es": "Cámbrico",
+   "where": [
+    "src/geology/data.ts:192"
+   ]
+  },
+  {
    "en": "Camel caravans carried frankincense and myrrh from southern Arabia north along the edge of the mountains to the oasis of Hegra.",
    "es": "Las caravanas de camellos llevaban incienso y mirra desde el sur de Arabia hacia el norte, por el borde de las montañas, hasta el oasis de Hegra.",
    "where": [
@@ -6332,6 +6895,13 @@
    "es": "Canadá, sin oros en los dos Juegos que había organizado antes, ganó un récord de 14, el último en el tiempo extra de la final de hockey masculino.",
    "where": [
     "src/learn/tours.ts:498"
+   ]
+  },
+  {
+   "en": "Canadian Shield",
+   "es": "Escudo canadiense",
+   "where": [
+    "src/layers/packs/geology.ts:63"
    ]
   },
   {
@@ -6434,6 +7004,13 @@
    ]
   },
   {
+   "en": "Carboniferous",
+   "es": "Carbonífero",
+   "where": [
+    "src/geology/data.ts:188"
+   ]
+  },
+  {
    "en": "Carnivorous and strange",
    "es": "Carnívoras y extrañas",
    "where": [
@@ -6459,6 +7036,13 @@
    "es": "Cartógrafo",
    "where": [
     "src/learn/progress.ts:131"
+   ]
+  },
+  {
+   "en": "Caspian basin",
+   "es": "Cuenca del Caspio",
+   "where": [
+    "src/layers/packs/geology.ts:62"
    ]
   },
   {
@@ -6511,6 +7095,20 @@
    "es": "Cuevas",
    "where": [
     "src/layers/packs/inside.ts:450"
+   ]
+  },
+  {
+   "en": "Caves with our relatives from 3.7 to 0.2 million years ago: Little Foot, Mrs Ples, Homo naledi. World Heritage.",
+   "es": "Cuevas con parientes nuestros de hace 3,7 a 0,2 millones de años: Little Foot, la señora Ples, Homo naledi. Patrimonio Mundial.",
+   "where": [
+    "src/geology/data.ts:357"
+   ]
+  },
+  {
+   "en": "Caves with over a million years of human relatives, the oldest in western Europe. World Heritage.",
+   "es": "Cuevas con más de un millón de años de parientes humanos, los más antiguos de Europa occidental. Patrimonio Mundial.",
+   "where": [
+    "src/geology/data.ts:360"
    ]
   },
   {
@@ -6579,6 +7177,13 @@
    ]
   },
   {
+   "en": "Chalk: the shells of tiny sea algae, piled up 100 to 70 million years ago.",
+   "es": "Creta: las conchas de algas marinas diminutas, apiladas hace 100 a 70 millones de años.",
+   "where": [
+    "src/geology/data.ts:374"
+   ]
+  },
+  {
    "en": "Challenge",
    "es": "Desafío",
    "where": [
@@ -6617,7 +7222,7 @@
    "en": "Chance overhead now",
    "es": "Probabilidad encima ahora",
    "where": [
-    "src/layers/packs/air.ts:293"
+    "src/layers/packs/air.ts:271"
    ]
   },
   {
@@ -6625,6 +7230,13 @@
    "es": "Cambiar",
    "where": [
     "src/sky/scope-guide.ts:101"
+   ]
+  },
+  {
+   "en": "Changed by heat and pressure",
+   "es": "Transformados por calor y presión",
+   "where": [
+    "src/geology/data.ts:212"
    ]
   },
   {
@@ -6728,6 +7340,13 @@
    "es": "Sustancias químicas (sin luz)",
    "where": [
     "src/deeptime/deeptime.ts:121"
+   ]
+  },
+  {
+   "en": "Chengjiang, China",
+   "es": "Chengjiang, China",
+   "where": [
+    "src/geology/data.ts:330"
    ]
   },
   {
@@ -6850,6 +7469,13 @@
    ]
   },
   {
+   "en": "Chromium",
+   "es": "Cromo",
+   "where": [
+    "src/geology/data.ts:220"
+   ]
+  },
+  {
    "en": "Chroniclers say the Inca summoned 20,000 men from the provinces to build it, though the Killke people may have built here first. Its walls lean slightly inward, which is thought to have helped them survive earthquakes.",
    "es": "Según los cronistas, los incas llamaron a 20 000 hombres de las provincias para construirla, aunque quizá los killke ya construyeron aquí. Sus muros se inclinan un poco hacia adentro, lo que quizá los ayudó a resistir terremotos.",
    "where": [
@@ -6938,10 +7564,24 @@
    ]
   },
   {
+   "en": "Clams, oysters and mussels",
+   "es": "Almejas, ostras y mejillones",
+   "where": [
+    "src/geology/data.ts:310"
+   ]
+  },
+  {
    "en": "Claude Chappe’s towers with movable arms carried news from the front at Lille to Paris, about 230 km, in less than an hour.",
    "es": "Las torres con brazos móviles de Claude Chappe llevaban noticias del frente de Lille a París, unos 230 km, en menos de una hora.",
    "where": [
     "src/learn/tours.ts:786"
+   ]
+  },
+  {
+   "en": "Clay",
+   "es": "Arcilla",
+   "where": [
+    "src/geology/data.ts:226"
    ]
   },
   {
@@ -6966,6 +7606,13 @@
    ]
   },
   {
+   "en": "Clear where there is none.",
+   "es": "Transparente donde no hay.",
+   "where": [
+    "src/layers/packs/geology.ts:130"
+   ]
+  },
+  {
    "en": "Clear, poor water",
    "es": "Agua clara y pobre",
    "where": [
@@ -6984,6 +7631,13 @@
    "es": "Claramente",
    "where": [
     "src/sky/scope-guide.ts:79"
+   ]
+  },
+  {
+   "en": "Cliffs with 185 million years of rock in a row; at Lyme Regis, Mary Anning found some of the first ichthyosaur and plesiosaur skeletons in the 1810s and 1820s. World Heritage.",
+   "es": "Acantilados con 185 millones de años de roca seguidos; en Lyme Regis, Mary Anning halló algunos de los primeros esqueletos de ictiosaurio y plesiosaurio en las décadas de 1810 y 1820. Patrimonio Mundial.",
+   "where": [
+    "src/geology/data.ts:339"
    ]
   },
   {
@@ -7040,7 +7694,7 @@
    "en": "Climb from the middle of the map",
    "es": "Subir desde el centro del mapa",
    "where": [
-    "src/layers/packs/air.ts:147"
+    "src/layers/packs/air.ts:125"
    ]
   },
   {
@@ -7086,8 +7740,8 @@
    "en": "Close the Earth",
    "es": "Cerrar la Tierra",
    "where": [
-    "src/earth/inside.ts:149",
-    "src/earth/inside.ts:149"
+    "src/earth/inside.ts:133",
+    "src/earth/inside.ts:133"
    ]
   },
   {
@@ -7164,7 +7818,7 @@
    "en": "Clouds hide it, and city lights wash it out: the darker and clearer the sky, the better.",
    "es": "Las nubes la tapan y las luces de la ciudad la apagan: cuanto más oscuro y despejado el cielo, mejor.",
    "where": [
-    "src/layers/packs/air.ts:298"
+    "src/layers/packs/air.ts:276"
    ]
   },
   {
@@ -7196,6 +7850,13 @@
    ]
   },
   {
+   "en": "Club mosses",
+   "es": "Licopodios",
+   "where": [
+    "src/geology/data.ts:316"
+   ]
+  },
+  {
    "en": "Clues",
    "es": "Pistas",
    "where": [
@@ -7217,10 +7878,24 @@
    ]
   },
   {
+   "en": "Coal",
+   "es": "Carbón",
+   "where": [
+    "src/geology/data.ts:239"
+   ]
+  },
+  {
    "en": "Coastline",
    "es": "Costa",
    "where": [
     "src/tools/tools.ts:191"
+   ]
+  },
+  {
+   "en": "Cobalt",
+   "es": "Cobalto",
+   "where": [
+    "src/geology/data.ts:222"
    ]
   },
   {
@@ -7313,7 +7988,7 @@
    "en": "Colour in the world, country by country",
    "es": "Colorea el mundo, país por país",
    "where": [
-    "src/features.ts:129"
+    "src/features.ts:130"
    ]
   },
   {
@@ -7324,11 +7999,25 @@
    ]
   },
   {
+   "en": "Coloured by how each deposit formed. The biggest known in 2005; tap one for what it holds.",
+   "es": "Coloreados según cómo se formó cada yacimiento. Los más grandes conocidos en 2005; toca uno para ver qué contiene.",
+   "where": [
+    "src/layers/packs/geology.ts:567"
+   ]
+  },
+  {
    "en": "Colours",
    "es": "Colores",
    "where": [
     "src/layers/packs/facts.ts:394",
     "src/mydata/panel.ts:129"
+   ]
+  },
+  {
+   "en": "Colours follow the geological time scale; the maps of each country use their own shades. The sea floor too: youngest at the ridges where it is made, older away from them. Thin lines are faults. Zoom in for more detail.",
+   "es": "Los colores siguen la escala del tiempo geológico; los mapas de cada país usan sus propios tonos. También el fondo del mar: más joven en las dorsales donde se forma, más antiguo lejos de ellas. Las líneas finas son fallas. Acércate para ver más detalle.",
+   "where": [
+    "src/layers/packs/geology.ts:304"
    ]
   },
   {
@@ -7400,6 +8089,13 @@
    "where": [
     "src/sky/tonight.ts:285",
     "src/sky/tonight.ts:305"
+   ]
+  },
+  {
+   "en": "Commodity",
+   "es": "Materia prima",
+   "where": [
+    "src/layers/packs/geology.ts:509"
    ]
   },
   {
@@ -7497,6 +8193,13 @@
    "es": "Vista conforme desde el lado opuesto de la Tierra.",
    "where": [
     "src/app/i18n.ts:154"
+   ]
+  },
+  {
+   "en": "Conifers",
+   "es": "Coníferas",
+   "where": [
+    "src/geology/data.ts:315"
    ]
   },
   {
@@ -7656,6 +8359,15 @@
    ]
   },
   {
+   "en": "Copper",
+   "es": "Cobre",
+   "where": [
+    "src/geology/data.ts:219",
+    "src/geology/data.ts:263",
+    "src/layers/packs/geology.ts:513"
+   ]
+  },
+  {
    "en": "Copy",
    "es": "Copiar",
    "where": [
@@ -7710,6 +8422,15 @@
    "es": "Copiar la tabla",
    "where": [
     "src/sky/scope-guide.ts:318"
+   ]
+  },
+  {
+   "en": "Corals",
+   "es": "Corales",
+   "where": [
+    "src/geology/data.ts:297",
+    "src/geology/data.ts:310",
+    "src/layers/packs/geology.ts:403"
    ]
   },
   {
@@ -7798,6 +8519,13 @@
    ]
   },
   {
+   "en": "Corundum",
+   "es": "Corindón",
+   "where": [
+    "src/geology/data.ts:238"
+   ]
+  },
+  {
    "en": "Cosmic calendar",
    "es": "Calendario cósmico",
    "where": [
@@ -7820,10 +8548,32 @@
    ]
   },
   {
+   "en": "Could not load the map ({0}).",
+   "es": "No se pudo cargar el mapa ({0}).",
+   "where": [
+    "src/layers/packs/geology.ts:463"
+   ]
+  },
+  {
    "en": "Could not load this filter’s data.",
    "es": "No se pudieron cargar los datos de este filtro.",
    "where": [
     "src/app/i18n.ts:162"
+   ]
+  },
+  {
+   "en": "Could not reach GBIF",
+   "es": "No se pudo consultar GBIF",
+   "where": [
+    "src/layers/packs/geology.ts:383"
+   ]
+  },
+  {
+   "en": "Could not reach Macrostrat",
+   "es": "No se pudo consultar Macrostrat",
+   "where": [
+    "src/layers/packs/geology.ts:179",
+    "src/layers/packs/geology.ts:297"
    ]
   },
   {
@@ -8011,8 +8761,8 @@
    "en": "Country of the day",
    "es": "País del día",
    "where": [
-    "src/features.ts:158",
-    "src/features.ts:197",
+    "src/features.ts:159",
+    "src/features.ts:198",
     "src/fill/states.ts:313",
     "src/fill/states.ts:553"
    ]
@@ -8051,6 +8801,20 @@
    "es": "Coventry, 2020",
    "where": [
     "src/learn/tours.ts:652"
+   ]
+  },
+  {
+   "en": "Crabs, lobsters and shrimps",
+   "es": "Cangrejos, langostas y gambas",
+   "where": [
+    "src/geology/data.ts:312"
+   ]
+  },
+  {
+   "en": "Cradle of Humankind, South Africa",
+   "es": "Cuna de la Humanidad, Sudáfrica",
+   "where": [
+    "src/geology/data.ts:357"
    ]
   },
   {
@@ -8110,6 +8874,13 @@
    ]
   },
   {
+   "en": "Cretaceous",
+   "es": "Cretácico",
+   "where": [
+    "src/geology/data.ts:184"
+   ]
+  },
+  {
    "en": "Crewed landing",
    "es": "Alunizaje tripulado",
    "where": [
@@ -8128,6 +8899,13 @@
    "es": "En peligro crítico",
    "where": [
     "src/wild/data.ts:49"
+   ]
+  },
+  {
+   "en": "Crocodiles",
+   "es": "Cocodrilos",
+   "where": [
+    "src/geology/data.ts:308"
    ]
   },
   {
@@ -8184,6 +8962,20 @@
    "es": "Cruz dirigía el instituto de Manguinhos, que hoy lleva su nombre. La vacunación obligatoria y la demolición de casas de los pobres causaron tanto enojo que en noviembre de 1904 hubo una semana de disturbios, con 30 muertos.",
    "where": [
     "src/learn/tours.ts:344"
+   ]
+  },
+  {
+   "en": "Cryolite",
+   "es": "Criolita",
+   "where": [
+    "src/geology/data.ts:243"
+   ]
+  },
+  {
+   "en": "Crystallised in magma as it cooled: chromium, platinum and nickel that sank to the bottom of magma chambers, and diamonds carried up from the mantle in kimberlite pipes.",
+   "es": "Cristalizados en el magma al enfriarse: cromo, platino y níquel que se hundieron al fondo de cámaras de magma, y diamantes subidos del manto en chimeneas de kimberlita.",
+   "where": [
+    "src/geology/data.ts:210"
    ]
   },
   {
@@ -8314,7 +9106,14 @@
    "en": "Cut where I look",
    "es": "Cortar donde miro",
    "where": [
-    "src/earth/inside.ts:217"
+    "src/earth/inside.ts:201"
+   ]
+  },
+  {
+   "en": "Cycads",
+   "es": "Cícadas",
+   "where": [
+    "src/geology/data.ts:318"
    ]
   },
   {
@@ -8412,8 +9211,8 @@
    "en": "Daily challenge",
    "es": "Reto del día",
    "where": [
-    "src/features.ts:182",
-    "src/features.ts:184",
+    "src/features.ts:183",
+    "src/features.ts:185",
     "src/learn/learn.ts:490",
     "src/learn/learn.ts:513",
     "src/learn/learn.ts:515"
@@ -8513,10 +9312,17 @@
    ]
   },
   {
+   "en": "Dark, runny lava that flows far. It makes the ocean floor and huge floods of lava, like India’s Deccan Traps.",
+   "es": "Lava oscura y fluida que corre lejos. Forma el fondo del océano y enormes mantos de lava, como las Traps del Decán en la India.",
+   "where": [
+    "src/geology/data.ts:130"
+   ]
+  },
+  {
    "en": "Dark: good to see it",
    "es": "Oscuro: bueno para verla",
    "where": [
-    "src/layers/packs/air.ts:295"
+    "src/layers/packs/air.ts:273"
    ]
   },
   {
@@ -8587,7 +9393,7 @@
    "en": "Day",
    "es": "Día",
    "where": [
-    "src/layers/packs/air.ts:423",
+    "src/layers/packs/air.ts:401",
     "src/sky/tonight.ts:536"
    ]
   },
@@ -8644,7 +9450,7 @@
    "en": "Daylight: too bright to see it",
    "es": "De día: demasiada luz para verla",
    "where": [
-    "src/layers/packs/air.ts:295"
+    "src/layers/packs/air.ts:273"
    ]
   },
   {
@@ -8804,7 +9610,7 @@
    "en": "Deepest hole ever dug: the Kola borehole, {0}: {1} % of the way to the centre.",
    "es": "El agujero más profundo jamás cavado: el pozo de Kola, {0}: el {1} % del camino al centro.",
    "where": [
-    "src/earth/inside.ts:281"
+    "src/earth/inside.ts:265"
    ]
   },
   {
@@ -8898,6 +9704,13 @@
    "es": "La democracia, 508 a. C.",
    "where": [
     "src/learn/tours.ts:198"
+   ]
+  },
+  {
+   "en": "Dense, dark rock like gabbro, at about 500 to 1,000 °C. No one has drilled this far: the deepest hole, in Russia, stopped at 12 km.",
+   "es": "Roca densa y oscura como el gabro, a unos 500–1000 °C. Nadie ha perforado tan hondo: el agujero más profundo, en Rusia, se detuvo a 12 km.",
+   "where": [
+    "src/geology/data.ts:93"
    ]
   },
   {
@@ -9019,6 +9832,13 @@
    ]
   },
   {
+   "en": "Devonian",
+   "es": "Devónico",
+   "where": [
+    "src/geology/data.ts:189"
+   ]
+  },
+  {
    "en": "Dew likely: cap the telescope when you stop, and keep the finder and eyepieces covered.",
    "es": "Probable rocío: tapa el telescopio cuando pares y mantén cubiertos el buscador y los oculares.",
    "where": [
@@ -9031,6 +9851,28 @@
    "where": [
     "src/layers/packs/inside.ts:552",
     "src/space/space.ts:360"
+   ]
+  },
+  {
+   "en": "Diamonds",
+   "es": "Diamantes",
+   "where": [
+    "src/geology/data.ts:223"
+   ]
+  },
+  {
+   "en": "Diamonds and gems",
+   "es": "Diamantes y gemas",
+   "where": [
+    "src/geology/data.ts:272",
+    "src/layers/packs/geology.ts:522"
+   ]
+  },
+  {
+   "en": "Diatomite",
+   "es": "Diatomita",
+   "where": [
+    "src/geology/data.ts:229"
    ]
   },
   {
@@ -9067,21 +9909,35 @@
    "en": "Dig down",
    "es": "Cavar",
    "where": [
-    "src/earth/inside.ts:186"
+    "src/earth/inside.ts:170"
    ]
   },
   {
    "en": "Dig down from here",
    "es": "Cavar desde aquí",
    "where": [
-    "src/earth/inside.ts:219"
+    "src/earth/inside.ts:203"
    ]
   },
   {
    "en": "Dig through",
    "es": "Atravesar",
    "where": [
-    "src/earth/inside.ts:275"
+    "src/earth/inside.ts:259"
+   ]
+  },
+  {
+   "en": "Dinosaur National Monument, USA",
+   "es": "Monumento Nacional de los Dinosaurios, EE. UU.",
+   "where": [
+    "src/geology/data.ts:342"
+   ]
+  },
+  {
+   "en": "Dinosaur Provincial Park, Canada",
+   "es": "Parque Provincial de los Dinosaurios, Canadá",
+   "where": [
+    "src/geology/data.ts:350"
    ]
   },
   {
@@ -9096,6 +9952,20 @@
    "es": "Dinosaurios por todas partes",
    "where": [
     "src/then/when.ts:116"
+   ]
+  },
+  {
+   "en": "Dinosaurs with feathers, early birds and mammals, buried by volcanic ash 125 million years ago.",
+   "es": "Dinosaurios con plumas, aves y mamíferos primitivos, sepultados por ceniza volcánica hace 125 millones de años.",
+   "where": [
+    "src/geology/data.ts:345"
+   ]
+  },
+  {
+   "en": "Diorite",
+   "es": "Diorita",
+   "where": [
+    "src/geology/data.ts:135"
    ]
   },
   {
@@ -9210,10 +10080,24 @@
    ]
   },
   {
+   "en": "Dmanisi, Georgia",
+   "es": "Dmanisi, Georgia",
+   "where": [
+    "src/geology/data.ts:359"
+   ]
+  },
+  {
    "en": "Do two facts about countries go together? Guess, then see the scatter plot.",
    "es": "¿Van juntos dos datos de los países? Adivina y luego mira el diagrama de dispersión.",
    "where": [
     "src/learn/learn.ts:437"
+   ]
+  },
+  {
+   "en": "Dolomite",
+   "es": "Dolomita",
+   "where": [
+    "src/geology/data.ts:232"
    ]
   },
   {
@@ -9333,6 +10217,13 @@
    "where": [
     "src/addons/panel.ts:124",
     "src/addons/panel.ts:312"
+   ]
+  },
+  {
+   "en": "Dozens of Iguanodons found in 1878 in a coal mine, 322 m down.",
+   "es": "Decenas de iguanodontes hallados en 1878 en una mina de carbón, a 322 m de profundidad.",
+   "where": [
+    "src/geology/data.ts:344"
    ]
   },
   {
@@ -9514,7 +10405,7 @@
    "en": "E",
    "es": "E",
    "where": [
-    "src/earth/inside.ts:279",
+    "src/earth/inside.ts:263",
     "src/layers/packs/coords.ts:60",
     "src/sky/scope-views.ts:46",
     "src/sky/sky.ts:42",
@@ -9609,7 +10500,7 @@
    "en": "Each southern spring, from September to November, gases from old sprays and fridges (CFCs) eat the ozone over Antarctica. They were banned in 1987 (the Montreal Protocol) and the hole is slowly healing: it should close by about 2066.",
    "es": "Cada primavera austral, de septiembre a noviembre, gases de viejos aerosoles y neveras (CFC) se comen el ozono sobre la Antártida. Se prohibieron en 1987 (el Protocolo de Montreal) y el agujero se va cerrando: debería cerrarse hacia 2066.",
    "where": [
-    "src/layers/packs/air.ts:445"
+    "src/layers/packs/air.ts:423"
    ]
   },
   {
@@ -9668,6 +10559,20 @@
    "es": "Más antiguo",
    "where": [
     "src/addons/player.ts:114"
+   ]
+  },
+  {
+   "en": "Early horses the size of dogs, bats and birds with their last meals, from a volcanic lake 47 million years ago. World Heritage.",
+   "es": "Caballos primitivos del tamaño de perros, murciélagos y aves con su última comida, de un lago volcánico de hace 47 millones de años. Patrimonio Mundial.",
+   "where": [
+    "src/geology/data.ts:352"
+   ]
+  },
+  {
+   "en": "Early humans and their stone tools, about 2 million years old.",
+   "es": "Humanos primitivos y sus herramientas de piedra, de unos 2 millones de años.",
+   "where": [
+    "src/geology/data.ts:358"
    ]
   },
   {
@@ -9793,6 +10698,13 @@
    ]
   },
   {
+   "en": "East Antarctica",
+   "es": "Antártida Oriental",
+   "where": [
+    "src/layers/packs/geology.ts:61"
+   ]
+  },
+  {
    "en": "East of the Mariana Islands, the old, cold Pacific plate sinks steeply under the Philippine Sea plate. Its trench holds the Challenger Deep, about 11 km below sea level, the deepest known point in the ocean. Water carried down by the sinking plate feeds the volcanoes of the Mariana Islands.",
    "es": "Al este de las islas Marianas, la placa del Pacífico, vieja y fría, se hunde con fuerte inclinación bajo la placa del Mar de Filipinas. Su fosa guarda el abismo Challenger, a unos 11 km bajo el nivel del mar, el punto más profundo conocido del océano. El agua que arrastra la placa al hundirse alimenta los volcanes de las islas Marianas.",
    "where": [
@@ -9872,6 +10784,13 @@
    ]
   },
   {
+   "en": "Ediacara Hills, Australia",
+   "es": "Colinas de Ediacara, Australia",
+   "where": [
+    "src/geology/data.ts:329"
+   ]
+  },
+  {
    "en": "Edit note",
    "es": "Editar nota",
    "where": [
@@ -9938,7 +10857,7 @@
    "en": "Eight questions, the same for everyone today",
    "es": "Ocho preguntas, las mismas para todos hoy",
    "where": [
-    "src/features.ts:184",
+    "src/features.ts:185",
     "src/learn/learn.ts:493",
     "src/learn/learn.ts:514"
    ]
@@ -10004,6 +10923,13 @@
    "es": "Galaxia elíptica",
    "where": [
     "src/sky/scope-data.ts:101"
+   ]
+  },
+  {
+   "en": "Emeralds",
+   "es": "Esmeraldas",
+   "where": [
+    "src/geology/data.ts:230"
    ]
   },
   {
@@ -10395,6 +11321,13 @@
    ]
   },
   {
+   "en": "Europe’s oldest rock, granite and gneiss up to 3,500 million years old, scraped bare by the ice sheets.",
+   "es": "La roca más antigua de Europa, granito y gneis de hasta 3500 millones de años, raspada por los mantos de hielo.",
+   "where": [
+    "src/geology/data.ts:378"
+   ]
+  },
+  {
    "en": "Even steps",
    "es": "Pasos iguales",
    "where": [
@@ -10655,6 +11588,13 @@
    ]
   },
   {
+   "en": "Every rock is one of three kinds, by how it was made, and each can become the others: the rock cycle. Mountains rise and wear away into sand; sand becomes sandstone; buried deep it bakes into metamorphic rock, or melts and rises again as magma. It turns over about every few hundred million years.",
+   "es": "Toda roca es de uno de tres tipos, según cómo se formó, y cada uno puede convertirse en los otros: el ciclo de las rocas. Las montañas se levantan y se desgastan en arena; la arena se vuelve arenisca; enterrada en lo profundo se cuece en roca metamórfica, o se funde y vuelve a subir como magma. Da una vuelta cada pocos cientos de millones de años.",
+   "where": [
+    "src/geology/rocks.ts:248"
+   ]
+  },
+  {
    "en": "Every site on UNESCO’s World Heritage List, by category and year listed, with the sites in danger.",
    "es": "Todos los sitios de la Lista del Patrimonio Mundial de la UNESCO, por tipo y año de inscripción, con los sitios en peligro.",
    "where": [
@@ -10709,6 +11649,13 @@
    "es": "Todo sobre",
    "where": [
     "src/app/i18n.ts:57"
+   ]
+  },
+  {
+   "en": "Everything else",
+   "es": "Todo lo demás",
+   "where": [
+    "src/geology/rocks.ts:284"
    ]
   },
   {
@@ -10885,7 +11832,7 @@
    "en": "Faint: a low chance",
    "es": "Tenue: poca probabilidad",
    "where": [
-    "src/layers/packs/air.ts:311"
+    "src/layers/packs/air.ts:289"
    ]
   },
   {
@@ -10938,6 +11885,13 @@
    ]
   },
   {
+   "en": "Family",
+   "es": "Familia",
+   "where": [
+    "src/layers/packs/geology.ts:221"
+   ]
+  },
+  {
    "en": "Famine in Yunnan",
    "es": "Hambruna en Yunnan",
    "where": [
@@ -10949,6 +11903,27 @@
    "es": "Conflictos famosos paso a paso: territorio, invasiones, batallas y su coste humano.",
    "where": [
     "src/app/i18n.ts:180"
+   ]
+  },
+  {
+   "en": "Famous fossil sites",
+   "es": "Yacimientos fósiles famosos",
+   "where": [
+    "src/layers/packs/geology.ts:410"
+   ]
+  },
+  {
+   "en": "Famous fossil sites, oldest first",
+   "es": "Yacimientos fósiles famosos, del más antiguo",
+   "where": [
+    "src/geology/rocks.ts:275"
+   ]
+  },
+  {
+   "en": "Famous rocks",
+   "es": "Rocas famosas",
+   "where": [
+    "src/geology/rocks.ts:252"
    ]
   },
   {
@@ -11034,6 +12009,35 @@
    "es": "Febrero · almendros en California",
    "where": [
     "src/learn/tours.ts:909"
+   ]
+  },
+  {
+   "en": "Feldspar",
+   "es": "Feldespato",
+   "where": [
+    "src/geology/data.ts:231"
+   ]
+  },
+  {
+   "en": "Feldspar sand",
+   "es": "Arena feldespática",
+   "where": [
+    "src/geology/data.ts:240"
+   ]
+  },
+  {
+   "en": "Ferns",
+   "es": "Helechos",
+   "where": [
+    "src/geology/data.ts:316"
+   ]
+  },
+  {
+   "en": "Fertilisers: phosphate and potash",
+   "es": "Fertilizantes: fosfato y potasa",
+   "where": [
+    "src/geology/data.ts:273",
+    "src/layers/packs/geology.ts:523"
    ]
   },
   {
@@ -11155,7 +12159,7 @@
    "es": "Llena el mapa",
    "where": [
     "src/addons/panel.ts:218",
-    "src/features.ts:129",
+    "src/features.ts:130",
     "src/fill/fill.ts:131",
     "src/fill/fill.ts:745",
     "src/fill/fill.ts:899"
@@ -11174,7 +12178,7 @@
    "en": "Fill the map: the region of the day",
    "es": "Llena el mapa: la región del día",
    "where": [
-    "src/features.ts:194"
+    "src/features.ts:195"
    ]
   },
   {
@@ -11203,7 +12207,7 @@
    "en": "Fill the states: the country of the day",
    "es": "Llena los estados: el país del día",
    "where": [
-    "src/features.ts:199"
+    "src/features.ts:200"
    ]
   },
   {
@@ -11498,6 +12502,13 @@
    ]
   },
   {
+   "en": "Fish in stone nodules, pterosaurs and insects, 110 million years old, kept in three dimensions.",
+   "es": "Peces en nódulos de piedra, pterosaurios e insectos, de 110 millones de años, conservados en tres dimensiones.",
+   "where": [
+    "src/geology/data.ts:346"
+   ]
+  },
+  {
    "en": "Fish walk onto land",
    "es": "Los peces salen a tierra",
    "where": [
@@ -11585,6 +12596,13 @@
    ]
   },
   {
+   "en": "Flaming Cliffs, Mongolia",
+   "es": "Acantilados Llameantes, Mongolia",
+   "where": [
+    "src/geology/data.ts:349"
+   ]
+  },
+  {
    "en": "Flashes above big thunderstorms, seen from a dark place 100 to 300 km away, or by astronauts looking down.",
    "es": "Destellos sobre grandes tormentas, vistos desde un lugar oscuro a 100–300 km, o por los astronautas mirando hacia abajo.",
    "where": [
@@ -11634,10 +12652,38 @@
    ]
   },
   {
+   "en": "Flowering plants",
+   "es": "Plantas con flores",
+   "where": [
+    "src/geology/data.ts:315"
+   ]
+  },
+  {
    "en": "Flowers",
    "es": "Flores",
    "where": [
     "src/green/data.ts:73"
+   ]
+  },
+  {
+   "en": "Fluorine",
+   "es": "Flúor",
+   "where": [
+    "src/geology/data.ts:230"
+   ]
+  },
+  {
+   "en": "Fluorite",
+   "es": "Fluorita",
+   "where": [
+    "src/geology/data.ts:228"
+   ]
+  },
+  {
+   "en": "Fluorspar",
+   "es": "Espato flúor",
+   "where": [
+    "src/geology/data.ts:225"
    ]
   },
   {
@@ -11840,6 +12886,23 @@
    ]
   },
   {
+   "en": "Forams: tiny shells",
+   "es": "Foraminíferos: conchas diminutas",
+   "where": [
+    "src/geology/data.ts:300",
+    "src/geology/data.ts:316",
+    "src/geology/data.ts:317",
+    "src/layers/packs/geology.ts:406"
+   ]
+  },
+  {
+   "en": "Forests of the coal age standing where they grew, 310 million years ago, with Hylonomus, one of the first reptiles, inside their hollow trunks. World Heritage.",
+   "es": "Bosques de la era del carbón en pie donde crecieron, hace 310 millones de años, con Hylonomus, uno de los primeros reptiles, dentro de sus troncos huecos. Patrimonio Mundial.",
+   "where": [
+    "src/geology/data.ts:333"
+   ]
+  },
+  {
    "en": "Forget my progress",
    "es": "Olvidar mi progreso",
    "where": [
@@ -11875,6 +12938,13 @@
    ]
   },
   {
+   "en": "Fossil Butte, USA",
+   "es": "Fossil Butte, EE. UU.",
+   "where": [
+    "src/geology/data.ts:353"
+   ]
+  },
+  {
    "en": "Fossil hunter",
    "es": "Cazador de fósiles",
    "where": [
@@ -11882,10 +12952,54 @@
    ]
   },
   {
+   "en": "Fossil records",
+   "es": "Registros de fósiles",
+   "where": [
+    "src/layers/packs/geology.ts:359",
+    "src/layers/packs/geology.ts:366",
+    "src/layers/packs/geology.ts:376"
+   ]
+  },
+  {
+   "en": "Fossil specimens kept in museums and collections that share their records through GBIF, by where they were found. The dinosaurs have no group of their own in GBIF’s list of species: look for them at the famous sites (★).",
+   "es": "Ejemplares fósiles de museos y colecciones que comparten sus registros a través de GBIF, según dónde se hallaron. Los dinosaurios no tienen grupo propio en la lista de especies de GBIF: búscalos en los yacimientos famosos (★).",
+   "where": [
+    "src/layers/packs/geology.ts:463"
+   ]
+  },
+  {
+   "en": "Fossils",
+   "es": "Fósiles",
+   "where": [
+    "src/geology/rocks.ts:137"
+   ]
+  },
+  {
    "en": "Fossils found at",
    "es": "Fósiles hallados en",
    "where": [
     "src/deeptime/deeptime.ts:976"
+   ]
+  },
+  {
+   "en": "Fossils from {0} ago",
+   "es": "Fósiles de hace {0}",
+   "where": [
+    "src/layers/packs/geology.ts:456"
+   ]
+  },
+  {
+   "en": "Fossils here",
+   "es": "Fósiles aquí",
+   "where": [
+    "src/layers/packs/geology.ts:354"
+   ]
+  },
+  {
+   "en": "Fossils: where they are found",
+   "es": "Fósiles: dónde se encuentran",
+   "where": [
+    "src/layers/packs/geology.ts:388"
    ]
   },
   {
@@ -12058,6 +13172,13 @@
    ]
   },
   {
+   "en": "From Macrostrat, which joins the geological maps of many surveys; the names are theirs, in English.",
+   "es": "De Macrostrat, que une los mapas geológicos de muchos servicios geológicos; los nombres son suyos, en inglés.",
+   "where": [
+    "src/layers/packs/geology.ts:296"
+   ]
+  },
+  {
    "en": "From Mundora’s travel guide. Weather: CRU CL 2.0, 1961–1990. Museums: Wikidata.",
    "es": "De la guía de viaje de Mundora. Clima: CRU CL 2.0, 1961–1990. Museos: Wikidata.",
    "where": [
@@ -12191,6 +13312,13 @@
    ]
   },
   {
+   "en": "From magma",
+   "es": "Del magma",
+   "where": [
+    "src/geology/data.ts:210"
+   ]
+  },
+  {
    "en": "From nearby countries",
    "es": "De países cercanos",
    "where": [
@@ -12216,6 +13344,13 @@
    "es": "Desde el espacio",
    "where": [
     "src/ui/mapstyle.ts:11"
+   ]
+  },
+  {
+   "en": "From the",
+   "es": "Del",
+   "where": [
+    "src/layers/packs/geology.ts:379"
    ]
   },
   {
@@ -12490,6 +13625,13 @@
    ]
   },
   {
+   "en": "Gabbro",
+   "es": "Gabro",
+   "where": [
+    "src/geology/data.ts:134"
+   ]
+  },
+  {
    "en": "Galaxies",
    "es": "Galaxias",
    "where": [
@@ -12658,6 +13800,13 @@
    ]
   },
   {
+   "en": "Garnet",
+   "es": "Granate",
+   "where": [
+    "src/geology/data.ts:231"
+   ]
+  },
+  {
    "en": "Gas and dust made by many stars before the Sun",
    "es": "Gas y polvo hechos por muchas estrellas antes del Sol",
    "where": [
@@ -12669,6 +13818,21 @@
    "es": "El gelato, 1565",
    "where": [
     "src/learn/tours.ts:215"
+   ]
+  },
+  {
+   "en": "Gems, formed in many ways.",
+   "es": "Gemas, formadas de muchas maneras.",
+   "where": [
+    "src/geology/data.ts:214"
+   ]
+  },
+  {
+   "en": "Gemstones",
+   "es": "Piedras preciosas",
+   "where": [
+    "src/geology/data.ts:214",
+    "src/geology/data.ts:228"
    ]
   },
   {
@@ -12749,6 +13913,13 @@
    ]
   },
   {
+   "en": "Giant logs turned to coloured quartz, 225 million years old.",
+   "es": "Troncos gigantes convertidos en cuarzo de colores, de 225 millones de años.",
+   "where": [
+    "src/geology/data.ts:338"
+   ]
+  },
+  {
    "en": "Giant ringed basin",
    "es": "Gran cuenca anillada",
    "where": [
@@ -12781,6 +13952,27 @@
    "es": "Gigantes de Morrison",
    "where": [
     "src/learn/tours.ts:435"
+   ]
+  },
+  {
+   "en": "Giant’s Causeway, Northern Ireland",
+   "es": "Calzada del Gigante, Irlanda del Norte",
+   "where": [
+    "src/geology/data.ts:372"
+   ]
+  },
+  {
+   "en": "Ginkgos",
+   "es": "Ginkgos",
+   "where": [
+    "src/geology/data.ts:318"
+   ]
+  },
+  {
+   "en": "Giraffatitan, one of the tallest dinosaurs, dug up by hand in 1909–1913: 250 tonnes of bones went to Berlin.",
+   "es": "Giraffatitan, uno de los dinosaurios más altos, excavado a mano en 1909–1913: 250 toneladas de huesos fueron a Berlín.",
+   "where": [
+    "src/geology/data.ts:343"
    ]
   },
   {
@@ -12854,6 +14046,21 @@
    ]
   },
   {
+   "en": "Gneiss, schist, slate and marble",
+   "es": "Gneis, esquisto, pizarra y mármol",
+   "where": [
+    "src/geology/data.ts:137"
+   ]
+  },
+  {
+   "en": "Go",
+   "es": "Ir",
+   "where": [
+    "src/geology/rocks.ts:243",
+    "src/geology/rocks.ts:264"
+   ]
+  },
+  {
    "en": "Go back in time and see how people lived: where you would have wanted to live, life expectancy, income, what people ate, who ruled and what languages they spoke, compared with home today.",
    "es": "Retrocede en el tiempo y mira cómo vivía la gente: dónde habrías querido vivir, la esperanza de vida, el ingreso, qué se comía, quién gobernaba y qué lenguas se hablaban, comparado con tu país hoy.",
    "where": [
@@ -12894,7 +14101,7 @@
    "en": "Go to the other side",
    "es": "Ir al otro lado",
    "where": [
-    "src/earth/inside.ts:267",
+    "src/earth/inside.ts:251",
     "src/tools/point.ts:181"
    ]
   },
@@ -12910,6 +14117,15 @@
    "es": "GoTo: tras alinear, elige {0} en el control de mano.",
    "where": [
     "src/sky/scope-guide.ts:140"
+   ]
+  },
+  {
+   "en": "Gold",
+   "es": "Oro",
+   "where": [
+    "src/geology/data.ts:219",
+    "src/geology/data.ts:261",
+    "src/layers/packs/geology.ts:511"
    ]
   },
   {
@@ -12938,6 +14154,13 @@
    "es": "El oro, el carbono, el hierro...: ¿qué proceso del cosmos formó la mayor parte?",
    "where": [
     "src/learn/learn.ts:436"
+   ]
+  },
+  {
+   "en": "Gold, copper or lithium are rare: a mine needs a place where nature gathered them hundreds or thousands of times above the usual. These ores form in a few ways:",
+   "es": "El oro, el cobre o el litio son raros: una mina necesita un lugar donde la naturaleza los reunió cientos o miles de veces por encima de lo normal. Estas menas se forman de unas pocas maneras:",
+   "where": [
+    "src/geology/rocks.ts:304"
    ]
   },
   {
@@ -13032,6 +14255,41 @@
     "src/play/menu.ts:30",
     "src/play/tour.ts:225",
     "src/play/tour.ts:260"
+   ]
+  },
+  {
+   "en": "Granite",
+   "es": "Granito",
+   "where": [
+    "src/geology/data.ts:136"
+   ]
+  },
+  {
+   "en": "Granite that cooled deep underground about 87 million years ago, bared and carved by glaciers.",
+   "es": "Granito que se enfrió en lo profundo hace unos 87 millones de años, descubierto y tallado por glaciares.",
+   "where": [
+    "src/geology/data.ts:373"
+   ]
+  },
+  {
+   "en": "Graphite",
+   "es": "Grafito",
+   "where": [
+    "src/geology/data.ts:224"
+   ]
+  },
+  {
+   "en": "Graptolites",
+   "es": "Graptolitos",
+   "where": [
+    "src/geology/data.ts:317"
+   ]
+  },
+  {
+   "en": "Grasses, palms and lilies",
+   "es": "Pastos, palmeras y lirios",
+   "where": [
+    "src/geology/data.ts:315"
    ]
   },
   {
@@ -13160,6 +14418,13 @@
    ]
   },
   {
+   "en": "Greenland",
+   "es": "Groenlandia",
+   "where": [
+    "src/layers/packs/geology.ts:61"
+   ]
+  },
+  {
    "en": "Greenland and Antarctica, about as today",
    "es": "Groenlandia y la Antártida, más o menos como hoy",
    "where": [
@@ -13227,6 +14492,7 @@
    "es": "Grupo",
    "where": [
     "src/green/cards.ts:65",
+    "src/layers/packs/geology.ts:393",
     "src/wild/cards.ts:58"
    ]
   },
@@ -13313,6 +14579,13 @@
    ]
   },
   {
+   "en": "Gulf of Mexico",
+   "es": "Golfo de México",
+   "where": [
+    "src/layers/packs/geology.ts:62"
+   ]
+  },
+  {
    "en": "Gunpowder goes west",
    "es": "La pólvora viaja al oeste",
    "where": [
@@ -13341,6 +14614,13 @@
    ]
   },
   {
+   "en": "Gypsum",
+   "es": "Yeso",
+   "where": [
+    "src/geology/data.ts:224"
+   ]
+  },
+  {
    "en": "Göbekli Tepe, about 9500 BC",
    "es": "Göbekli Tepe, hacia el 9500 a. C.",
    "where": [
@@ -13362,10 +14642,24 @@
    ]
   },
   {
+   "en": "Hadar, Ethiopia",
+   "es": "Hadar, Etiopía",
+   "where": [
+    "src/geology/data.ts:356"
+   ]
+  },
+  {
    "en": "Hagia Sophia, 537",
    "es": "Santa Sofía, 537",
    "where": [
     "src/learn/tours.ts:119"
+   ]
+  },
+  {
+   "en": "Half Dome, Yosemite, USA",
+   "es": "Half Dome, Yosemite, EE. UU.",
+   "where": [
+    "src/geology/data.ts:373"
    ]
   },
   {
@@ -13387,6 +14681,13 @@
    "es": "Cometa Halley",
    "where": [
     "src/space/orrery.ts:29"
+   ]
+  },
+  {
+   "en": "Halloysite",
+   "es": "Haloisita",
+   "where": [
+    "src/geology/data.ts:236"
    ]
   },
   {
@@ -13498,6 +14799,13 @@
    ]
   },
   {
+   "en": "Hectorite",
+   "es": "Hectorita",
+   "where": [
+    "src/geology/data.ts:234"
+   ]
+  },
+  {
    "en": "Height",
    "es": "Altura",
    "where": [
@@ -13534,7 +14842,7 @@
    "en": "Heights are averages over squares about 25 km wide, so peaks read lower than they are.",
    "es": "Las alturas son promedios de cuadros de unos 25 km de lado, así que las cumbres aparecen más bajas de lo que son.",
    "where": [
-    "src/layers/packs/air.ts:133"
+    "src/layers/packs/air.ts:111"
    ]
   },
   {
@@ -13570,6 +14878,13 @@
    "es": "Hell Creek",
    "where": [
     "src/learn/tours.ts:442"
+   ]
+  },
+  {
+   "en": "Hell Creek, USA",
+   "es": "Hell Creek, EE. UU.",
+   "where": [
+    "src/geology/data.ts:351"
    ]
   },
   {
@@ -13612,7 +14927,8 @@
    "es": "Aquí",
    "where": [
     "src/air/sky.ts:185",
-    "src/layers/packs/air.ts:131",
+    "src/geology/rocks.ts:173",
+    "src/layers/packs/air.ts:109",
     "src/tools/point.ts:151"
    ]
   },
@@ -13721,7 +15037,7 @@
    "en": "High: altitude sickness is common at first",
    "es": "Alto: el mal de altura es común al principio",
    "where": [
-    "src/layers/packs/air.ts:64"
+    "src/layers/packs/air.ts:42"
    ]
   },
   {
@@ -13947,6 +15263,13 @@
    ]
   },
   {
+   "en": "Holzmaden, Germany",
+   "es": "Holzmaden, Alemania",
+   "where": [
+    "src/geology/data.ts:340"
+   ]
+  },
+  {
    "en": "Home computers, 1977",
    "es": "Computadoras en casa, 1977",
    "where": [
@@ -13975,6 +15298,13 @@
    ]
   },
   {
+   "en": "Horseshoe crabs and sea scorpions",
+   "es": "Cangrejos herradura y escorpiones marinos",
+   "where": [
+    "src/geology/data.ts:319"
+   ]
+  },
+  {
    "en": "Hot springs",
    "es": "Aguas termales",
    "where": [
@@ -13986,6 +15316,13 @@
    "es": "Manantiales calientes en el fondo del mar: fumarolas negras a 400 °C, las torres blancas de la Ciudad Perdida, emanaciones frías y la vida que se alimenta de su química en lugar de la luz del sol.",
    "where": [
     "src/layers/packs/ocean.ts:379"
+   ]
+  },
+  {
+   "en": "Hot water",
+   "es": "Agua caliente",
+   "where": [
+    "src/geology/data.ts:208"
    ]
   },
   {
@@ -14021,6 +15358,13 @@
    "es": "Cada vez más caliente: de 500 a 2000 °C, calentada por los rayos X del Sol. Pero se sentiría helada: hay muy pocas moléculas para calentarte.",
    "where": [
     "src/air/sky.ts:52"
+   ]
+  },
+  {
+   "en": "Hotter rock, squeezed and folded, partly melted under young mountains. Under the oceans, the basalt’s roots: walls of rock where lava once rose.",
+   "es": "Roca más caliente, apretada y plegada, en parte fundida bajo las montañas jóvenes. Bajo los océanos, las raíces del basalto: muros de roca por donde subió la lava.",
+   "where": [
+    "src/geology/data.ts:87"
    ]
   },
   {
@@ -14112,7 +15456,14 @@
    "en": "How hot and squeezed: ",
    "es": "Qué tan caliente y comprimida: ",
    "where": [
-    "src/earth/inside.ts:211"
+    "src/earth/inside.ts:195"
+   ]
+  },
+  {
+   "en": "How it formed",
+   "es": "Cómo se formó",
+   "where": [
+    "src/layers/packs/geology.ts:499"
    ]
   },
   {
@@ -14147,7 +15498,7 @@
    "en": "How much ozone the air holds above each place, the shield against the Sun’s ultraviolet light, measured by satellite each day; where it is thin, and the hole over Antarctica each southern spring. Tap for the Dobson units.",
    "es": "Cuánto ozono tiene el aire sobre cada lugar, el escudo contra la luz ultravioleta del Sol, medido por satélite cada día; dónde es delgada, y el agujero sobre la Antártida cada primavera austral. Toca para ver las unidades Dobson.",
    "where": [
-    "src/layers/packs/air.ts:420"
+    "src/layers/packs/air.ts:398"
    ]
   },
   {
@@ -14203,7 +15554,7 @@
    "en": "How we know: ",
    "es": "Cómo lo sabemos: ",
    "where": [
-    "src/earth/inside.ts:213"
+    "src/earth/inside.ts:197"
    ]
   },
   {
@@ -14347,6 +15698,13 @@
    ]
   },
   {
+   "en": "Hydrozoans",
+   "es": "Hidrozoos",
+   "where": [
+    "src/geology/data.ts:317"
+   ]
+  },
+  {
    "en": "Hyperion · the tallest",
    "es": "Hyperion · el más alto",
    "where": [
@@ -14417,6 +15775,13 @@
    ]
   },
   {
+   "en": "Ice and glaciers",
+   "es": "Hielo y glaciares",
+   "where": [
+    "src/geology/data.ts:138"
+   ]
+  },
+  {
    "en": "Ice can hide a wreck as well as depth. In November 1915 the pack ice of the Weddell Sea crushed Ernest Shackleton's Endurance, and she sank to 3,008 m under a sea that is often covered in thick ice. In 2022 the Endurance22 expedition sent underwater robots down from the icebreaker S.A. Agulhas II. On 5 March they found her upright and well preserved, with her name still clear on the stern.",
    "es": "El hielo puede esconder un naufragio tanto como la profundidad. En noviembre de 1915 el hielo marino del mar de Weddell aplastó el Endurance de Ernest Shackleton, que se hundió hasta 3 008 m bajo un mar a menudo cubierto de hielo grueso. En 2022 la expedición Endurance22 envió robots submarinos desde el rompehielos S.A. Agulhas II. El 5 de marzo lo encontraron erguido y bien conservado, con su nombre todavía legible en la popa.",
    "where": [
@@ -14443,6 +15808,21 @@
    "es": "Capas de hielo",
    "where": [
     "src/then/machine.ts:822"
+   ]
+  },
+  {
+   "en": "Iceland",
+   "es": "Islandia",
+   "where": [
+    "src/layers/packs/geology.ts:65",
+    "src/layers/packs/geology.ts:66"
+   ]
+  },
+  {
+   "en": "Ichthyosaurs, some dying as they gave birth, with their skin outlines, 183 million years old.",
+   "es": "Ictiosaurios, algunos muertos al dar a luz, con el contorno de su piel, de 183 millones de años.",
+   "where": [
+    "src/geology/data.ts:340"
    ]
   },
   {
@@ -14479,6 +15859,34 @@
    "es": "Ignaz Semmelweis obligó a los médicos a lavarse las manos con cal clorada antes de examinar a las parturientas, y las muertes por fiebre puerperal bajaron del 18 % a cerca del 2 %.",
    "where": [
     "src/learn/tours.ts:645"
+   ]
+  },
+  {
+   "en": "Igneous rock: cooled underground",
+   "es": "Roca ígnea: enfriada bajo tierra",
+   "where": [
+    "src/geology/data.ts:144"
+   ]
+  },
+  {
+   "en": "Igneous rock: volcanic",
+   "es": "Roca ígnea: volcánica",
+   "where": [
+    "src/geology/data.ts:143"
+   ]
+  },
+  {
+   "en": "Igneous: born from fire",
+   "es": "Ígneas: nacidas del fuego",
+   "where": [
+    "src/geology/rocks.ts:28"
+   ]
+  },
+  {
+   "en": "Igneous: cooled from magma",
+   "es": "Ígneas: enfriadas del magma",
+   "where": [
+    "src/layers/packs/geology.ts:191"
    ]
   },
   {
@@ -15475,6 +16883,15 @@
    ]
   },
   {
+   "en": "Insects",
+   "es": "Insectos",
+   "where": [
+    "src/geology/data.ts:299",
+    "src/geology/data.ts:312",
+    "src/layers/packs/geology.ts:405"
+   ]
+  },
+  {
    "en": "Insects and other small creatures",
    "es": "Insectos y otros animales pequeños",
    "where": [
@@ -15513,9 +16930,9 @@
    "en": "Inside the Earth",
    "es": "El interior de la Tierra",
    "where": [
-    "src/earth/inside.ts:55",
-    "src/earth/inside.ts:151",
-    "src/earth/inside.ts:194"
+    "src/earth/inside.ts:39",
+    "src/earth/inside.ts:135",
+    "src/earth/inside.ts:178"
    ]
   },
   {
@@ -15682,6 +17099,23 @@
    ]
   },
   {
+   "en": "Iodine",
+   "es": "Yodo",
+   "where": [
+    "src/geology/data.ts:233"
+   ]
+  },
+  {
+   "en": "Iron",
+   "es": "Hierro",
+   "where": [
+    "src/geology/data.ts:219",
+    "src/geology/data.ts:264",
+    "src/geology/rocks.ts:45",
+    "src/layers/packs/geology.ts:514"
+   ]
+  },
+  {
    "en": "Iron from white dwarfs",
    "es": "Hierro de enanas blancas",
    "where": [
@@ -15700,6 +17134,13 @@
    "es": "Isabel la firmó en el antiguo palacio real. Los esclavistas, furiosos, se volvieron contra la monarquía, y el 15 de noviembre de 1889 unos militares proclamaron la república; la plaza del palacio lleva el nombre de ese día.",
    "where": [
     "src/learn/tours.ts:343"
+   ]
+  },
+  {
+   "en": "Ischigualasto, Argentina",
+   "es": "Ischigualasto, Argentina",
+   "where": [
+    "src/geology/data.ts:337"
    ]
   },
   {
@@ -16061,7 +17502,7 @@
    "en": "Its edge: overhead from here to the pole",
    "es": "Su borde: encima de aquí hacia el polo",
    "where": [
-    "src/layers/packs/air.ts:314"
+    "src/layers/packs/air.ts:292"
    ]
   },
   {
@@ -16160,6 +17601,13 @@
    ]
   },
   {
+   "en": "Its top is a piece of Africa: rock from the African plate pushed over Europe as the Alps rose.",
+   "es": "Su cumbre es un trozo de África: roca de la placa africana empujada sobre Europa al levantarse los Alpes.",
+   "where": [
+    "src/geology/data.ts:375"
+   ]
+  },
+  {
    "en": "Its two creators were Punjabi Hindu refugees from Peshawar, among the many people Partition brought to Delhi. In 2024 their families went to court over who invented the dish.",
    "es": "Sus dos creadores eran refugiados hindúes punyabíes de Peshawar, entre las muchas personas que la Partición llevó a Delhi. En 2024, sus familias fueron a juicio por quién inventó el plato.",
    "where": [
@@ -16185,6 +17633,20 @@
    "es": "Los jacarandás, traídos de Sudamérica hace más de un siglo, tiñen de violeta las avenidas de la ciudad en la temporada seca; suelen estar en su mejor momento en marzo.",
    "where": [
     "src/learn/tours.ts:910"
+   ]
+  },
+  {
+   "en": "Jack Hills, Australia",
+   "es": "Jack Hills, Australia",
+   "where": [
+    "src/geology/data.ts:368"
+   ]
+  },
+  {
+   "en": "Jade",
+   "es": "Jade",
+   "where": [
+    "src/geology/data.ts:233"
    ]
   },
   {
@@ -16248,6 +17710,13 @@
    "es": "Jobim y Vinicius de Moraes escribieron «Garota de Ipanema» en 1962 sobre Helô Pinheiro, de 17 años, que pasaba cada día frente al bar Veloso. Quizá solo «Yesterday» se ha grabado más veces entre las canciones pop.",
    "where": [
     "src/learn/tours.ts:349"
+   ]
+  },
+  {
+   "en": "Joggins Fossil Cliffs, Canada",
+   "es": "Acantilados fósiles de Joggins, Canadá",
+   "where": [
+    "src/geology/data.ts:333"
    ]
   },
   {
@@ -16369,6 +17838,13 @@
    ]
   },
   {
+   "en": "Jurassic",
+   "es": "Jurásico",
+   "where": [
+    "src/geology/data.ts:185"
+   ]
+  },
+  {
    "en": "Just look around",
    "es": "Solo mirar",
    "where": [
@@ -16395,6 +17871,13 @@
    "es": "Jōmon Sugi · Yakushima",
    "where": [
     "src/learn/tours.ts:902"
+   ]
+  },
+  {
+   "en": "Kaolin",
+   "es": "Caolín",
+   "where": [
+    "src/geology/data.ts:225"
    ]
   },
   {
@@ -16480,6 +17963,13 @@
    "es": "Bosques de kelp · {0}",
    "where": [
     "src/layers/packs/ocean.ts:635"
+   ]
+  },
+  {
+   "en": "Kem Kem, Morocco",
+   "es": "Kem Kem, Marruecos",
+   "where": [
+    "src/geology/data.ts:347"
    ]
   },
   {
@@ -16637,14 +18127,14 @@
    "en": "Kp index",
    "es": "Índice Kp",
    "where": [
-    "src/layers/packs/air.ts:296"
+    "src/layers/packs/air.ts:274"
    ]
   },
   {
    "en": "Kp, from 0 to 9, says how shaken the Earth’s magnetic field is.",
    "es": "El Kp, de 0 a 9, dice cuánto se agita el campo magnético de la Tierra.",
    "where": [
-    "src/layers/packs/air.ts:317"
+    "src/layers/packs/air.ts:295"
    ]
   },
   {
@@ -16669,6 +18159,13 @@
    ]
   },
   {
+   "en": "Kunzite",
+   "es": "Kunzita",
+   "where": [
+    "src/geology/data.ts:238"
+   ]
+  },
+  {
    "en": "Kyoto, about 1008",
    "es": "Kioto, hacia 1008",
    "where": [
@@ -16687,6 +18184,13 @@
    "es": "Zonas climáticas de Köppen",
    "where": [
     "src/learn/tours.ts:83"
+   ]
+  },
+  {
+   "en": "La Brea Tar Pits, USA",
+   "es": "Pozos de alquitrán de La Brea, EE. UU.",
+   "where": [
+    "src/geology/data.ts:363"
    ]
   },
   {
@@ -16725,6 +18229,20 @@
    ]
   },
   {
+   "en": "Laid down in layers",
+   "es": "Depositados en capas",
+   "where": [
+    "src/geology/data.ts:209"
+   ]
+  },
+  {
+   "en": "Laid down in old seas and lakes: iron, phosphate, salt and potash in layers, and copper carried by water into sediments.",
+   "es": "Depositados en mares y lagos antiguos: hierro, fosfato, sal y potasa en capas, y cobre llevado por el agua a los sedimentos.",
+   "where": [
+    "src/geology/data.ts:209"
+   ]
+  },
+  {
    "en": "Lake",
    "es": "Lago",
    "where": [
@@ -16742,6 +18260,7 @@
    "en": "Lakes",
    "es": "Lagos",
    "where": [
+    "src/geology/data.ts:139",
     "src/layers/landforms.ts:178"
    ]
   },
@@ -16757,6 +18276,17 @@
    "es": "Azimutal de Lambert",
    "where": [
     "src/app/i18n.ts:139"
+   ]
+  },
+  {
+   "en": "Lamp shells (brachiopods)",
+   "es": "Braquiópodos",
+   "where": [
+    "src/geology/data.ts:296",
+    "src/geology/data.ts:313",
+    "src/geology/data.ts:313",
+    "src/geology/data.ts:314",
+    "src/layers/packs/geology.ts:402"
    ]
   },
   {
@@ -16929,6 +18459,13 @@
    ]
   },
   {
+   "en": "Lapis lazuli",
+   "es": "Lapislázuli",
+   "where": [
+    "src/geology/data.ts:238"
+   ]
+  },
+  {
    "en": "Largest first",
    "es": "Más grandes primero",
    "where": [
@@ -17089,6 +18626,13 @@
    ]
   },
   {
+   "en": "Lava floods up to 2 km thick that poured out 66 million years ago, as the dinosaurs died out.",
+   "es": "Mantos de lava de hasta 2 km de grosor que brotaron hace 66 millones de años, cuando se extinguían los dinosaurios.",
+   "where": [
+    "src/geology/data.ts:376"
+   ]
+  },
+  {
    "en": "Lava flow",
    "es": "Colada de lava",
    "where": [
@@ -17106,14 +18650,30 @@
    "en": "Layer",
    "es": "Capa",
    "where": [
-    "src/air/sky.ts:201"
+    "src/air/sky.ts:201",
+    "src/layers/packs/geology.ts:76"
    ]
   },
   {
    "en": "Layers",
    "es": "Capas",
    "where": [
-    "src/earth/inside.ts:185"
+    "src/earth/inside.ts:169"
+   ]
+  },
+  {
+   "en": "Lead",
+   "es": "Plomo",
+   "where": [
+    "src/geology/data.ts:219"
+   ]
+  },
+  {
+   "en": "Lead and zinc",
+   "es": "Plomo y zinc",
+   "where": [
+    "src/geology/data.ts:265",
+    "src/layers/packs/geology.ts:515"
    ]
   },
   {
@@ -17167,6 +18727,13 @@
    ]
   },
   {
+   "en": "Left behind when seas and lakes dried up.",
+   "es": "Lo que quedó cuando se secaron mares y lagos.",
+   "where": [
+    "src/geology/data.ts:129"
+   ]
+  },
+  {
    "en": "Left: where you started the line. Down: depth. Dots: the earthquakes, coloured by depth, bigger when stronger.",
    "es": "Izquierda: donde empezaste la línea. Abajo: profundidad. Puntos: los terremotos, coloreados por profundidad, más grandes cuanto más fuertes.",
    "where": [
@@ -17212,7 +18779,7 @@
    "en": "Legacy of the day",
    "es": "Legado del día",
    "where": [
-    "src/features.ts:249"
+    "src/features.ts:252"
    ]
   },
   {
@@ -17340,6 +18907,13 @@
    "es": "Lhasa",
    "where": [
     "src/learn/tours.ts:579"
+   ]
+  },
+  {
+   "en": "Liaoning, China",
+   "es": "Liaoning, China",
+   "where": [
+    "src/geology/data.ts:345"
    ]
   },
   {
@@ -17506,14 +19080,14 @@
    "en": "Like the sea shore",
    "es": "Como en la costa",
    "where": [
-    "src/layers/packs/air.ts:62"
+    "src/layers/packs/air.ts:40"
    ]
   },
   {
    "en": "Likely",
    "es": "Probable",
    "where": [
-    "src/layers/packs/air.ts:312",
+    "src/layers/packs/air.ts:290",
     "src/legacy/legacy.ts:72"
    ]
   },
@@ -17522,6 +19096,20 @@
    "es": "Lillehammer 1994",
    "where": [
     "src/learn/tours.ts:497"
+   ]
+  },
+  {
+   "en": "Limestone",
+   "es": "Caliza",
+   "where": [
+    "src/geology/data.ts:225"
+   ]
+  },
+  {
+   "en": "Limestone and dolomite",
+   "es": "Caliza y dolomía",
+   "where": [
+    "src/geology/data.ts:128"
    ]
   },
   {
@@ -17705,6 +19293,20 @@
    ]
   },
   {
+   "en": "Lithium",
+   "es": "Litio",
+   "where": [
+    "src/geology/data.ts:225"
+   ]
+  },
+  {
+   "en": "Lithium mica",
+   "es": "Mica de litio",
+   "where": [
+    "src/geology/data.ts:239"
+   ]
+  },
+  {
    "en": "Little or no link",
    "es": "Casi ninguna relación",
    "where": [
@@ -17722,8 +19324,8 @@
    "en": "Live data unavailable ({0}). Retrying…",
    "es": "Datos en vivo no disponibles ({0}). Reintentando…",
    "where": [
-    "src/layers/packs/air.ts:305",
-    "src/layers/packs/air.ts:462",
+    "src/layers/packs/air.ts:283",
+    "src/layers/packs/air.ts:440",
     "src/layers/packs/live.ts:37"
    ]
   },
@@ -17795,6 +19397,20 @@
    ]
   },
   {
+   "en": "Living stromatolites in water twice as salty as the sea: what the oldest fossils looked like when alive.",
+   "es": "Estromatolitos vivos en agua el doble de salada que el mar: así eran los fósiles más antiguos cuando estaban vivos.",
+   "where": [
+    "src/geology/data.ts:327"
+   ]
+  },
+  {
+   "en": "Lizards and snakes",
+   "es": "Lagartos y serpientes",
+   "where": [
+    "src/geology/data.ts:308"
+   ]
+  },
+  {
    "en": "Loading data…",
    "es": "Cargando datos…",
    "where": [
@@ -17812,7 +19428,7 @@
    "en": "Loading live data…",
    "es": "Cargando datos en vivo…",
    "where": [
-    "src/layers/packs/air.ts:306",
+    "src/layers/packs/air.ts:284",
     "src/layers/packs/live.ts:39"
    ]
   },
@@ -17996,7 +19612,7 @@
    "en": "Look",
    "es": "Mira",
    "where": [
-    "src/layers/packs/air.ts:294"
+    "src/layers/packs/air.ts:272"
    ]
   },
   {
@@ -18038,7 +19654,7 @@
    "en": "Looking up the rocks here…",
    "es": "Buscando las rocas de aquí…",
    "where": [
-    "src/earth/inside.ts:243"
+    "src/earth/inside.ts:227"
    ]
   },
   {
@@ -18046,6 +19662,13 @@
    "es": "Buscando lo que se ha visto cerca de aquí…",
    "where": [
     "src/ocean/deep.ts:130"
+   ]
+  },
+  {
+   "en": "Loose sediments: sand, gravel and clay",
+   "es": "Sedimentos sueltos: arena, grava y arcilla",
+   "where": [
+    "src/geology/data.ts:125"
    ]
   },
   {
@@ -18108,14 +19731,14 @@
    "en": "Low in the north",
    "es": "Bajo, hacia el norte",
    "where": [
-    "src/layers/packs/air.ts:294"
+    "src/layers/packs/air.ts:272"
    ]
   },
   {
    "en": "Low in the south",
    "es": "Bajo, hacia el sur",
    "where": [
-    "src/layers/packs/air.ts:294"
+    "src/layers/packs/air.ts:272"
    ]
   },
   {
@@ -18143,7 +19766,7 @@
    "en": "Low on the horizon",
    "es": "Baja en el horizonte",
    "where": [
-    "src/layers/packs/air.ts:279"
+    "src/layers/packs/air.ts:257"
    ]
   },
   {
@@ -18193,6 +19816,13 @@
    "es": "Lucy",
    "where": [
     "src/learn/tours.ts:405"
+   ]
+  },
+  {
+   "en": "Lucy, who walked upright 3.2 million years ago, found in 1974.",
+   "es": "Lucy, que caminaba erguida hace 3,2 millones de años, hallada en 1974.",
+   "where": [
+    "src/geology/data.ts:356"
    ]
   },
   {
@@ -18288,6 +19918,27 @@
    ]
   },
   {
+   "en": "Made as rocks were changed by heat and pressure deep down: graphite, garnet, some gold.",
+   "es": "Formados al transformarse las rocas por el calor y la presión en lo profundo: grafito, granate, algo de oro.",
+   "where": [
+    "src/geology/data.ts:212"
+   ]
+  },
+  {
+   "en": "Made at the surface",
+   "es": "Formados en la superficie",
+   "where": [
+    "src/geology/data.ts:211"
+   ]
+  },
+  {
+   "en": "Made at the surface: rock rotted by tropical rain into bauxite and nickel laterite, or heavy minerals (gold, tin, titanium) washed into river and beach sands.",
+   "es": "Formados en la superficie: roca podrida por la lluvia tropical en bauxita y laterita de níquel, o minerales pesados (oro, estaño, titanio) arrastrados a arenas de ríos y playas.",
+   "where": [
+    "src/geology/data.ts:211"
+   ]
+  },
+  {
    "en": "Made by Mundora",
    "es": "Hecho por Mundora",
    "where": [
@@ -18314,6 +19965,13 @@
    "es": "Hecha en",
    "where": [
     "src/artguide/cards.ts:44"
+   ]
+  },
+  {
+   "en": "Made mostly of the shells and skeletons of sea life, on the floors of warm, shallow seas. Rain dissolves it into caves.",
+   "es": "Hecha sobre todo de conchas y esqueletos de vida marina, en el fondo de mares cálidos y poco profundos. La lluvia la disuelve en cuevas.",
+   "where": [
+    "src/geology/data.ts:128"
    ]
   },
   {
@@ -18366,10 +20024,53 @@
    ]
   },
   {
+   "en": "Magma rich in silica, cooled slowly deep underground: the heart of the continents, bared where mountains wore away.",
+   "es": "Magma rico en sílice, enfriado despacio en lo profundo: el corazón de los continentes, al descubierto donde se gastaron las montañas.",
+   "where": [
+    "src/geology/data.ts:136"
+   ]
+  },
+  {
+   "en": "Magma, rock melted deep down, cools and sets. Out of a volcano it cools fast into fine-grained lava rock; trapped underground it cools over thousands of years into big crystals.",
+   "es": "El magma, roca fundida en lo profundo, se enfría y solidifica. Si sale por un volcán se enfría rápido en roca de lava de grano fino; atrapado bajo tierra se enfría durante miles de años en grandes cristales.",
+   "where": [
+    "src/geology/rocks.ts:29"
+   ]
+  },
+  {
+   "en": "Magnesia",
+   "es": "Magnesia",
+   "where": [
+    "src/geology/data.ts:231"
+   ]
+  },
+  {
+   "en": "Magnesite",
+   "es": "Magnesita",
+   "where": [
+    "src/geology/data.ts:228"
+   ]
+  },
+  {
+   "en": "Magnesium",
+   "es": "Magnesio",
+   "where": [
+    "src/geology/data.ts:226",
+    "src/geology/rocks.ts:46"
+   ]
+  },
+  {
    "en": "Magnetic declination",
    "es": "Declinación magnética",
    "where": [
     "src/layers/packs/inside.ts:439"
+   ]
+  },
+  {
+   "en": "Magnetite",
+   "es": "Magnetita",
+   "where": [
+    "src/geology/data.ts:240"
    ]
   },
   {
@@ -18469,8 +20170,18 @@
    "en": "Mammals",
    "es": "Mamíferos",
    "where": [
+    "src/geology/data.ts:289",
+    "src/geology/data.ts:307",
+    "src/layers/packs/geology.ts:395",
     "src/wild/data.ts:35",
     "src/wild/finder.ts:57"
+   ]
+  },
+  {
+   "en": "Mammoths, woolly rhinos and cave lions frozen in the ground, some with their fur and flesh, 10,000 to 50,000 years old.",
+   "es": "Mamuts, rinocerontes lanudos y leones de las cavernas congelados en el suelo, algunos con su pelo y su carne, de 10 000 a 50 000 años.",
+   "where": [
+    "src/geology/data.ts:362"
    ]
   },
   {
@@ -18492,6 +20203,13 @@
    "es": "El sitio de Manco Inca, 1536",
    "where": [
     "src/learn/tours.ts:320"
+   ]
+  },
+  {
+   "en": "Manganese",
+   "es": "Manganeso",
+   "where": [
+    "src/geology/data.ts:223"
    ]
   },
   {
@@ -18595,8 +20313,8 @@
    "en": "Map games",
    "es": "Juegos en el mapa",
    "where": [
-    "src/features.ts:207",
-    "src/features.ts:209",
+    "src/features.ts:208",
+    "src/features.ts:210",
     "src/learn/progress.ts:379",
     "src/play/hop.ts:88",
     "src/play/menu.ts:86"
@@ -18661,6 +20379,13 @@
    ]
   },
   {
+   "en": "Marble",
+   "es": "Mármol",
+   "where": [
+    "src/geology/data.ts:232"
+   ]
+  },
+  {
    "en": "Marc Brunel and his son Isambard took 18 years, through floods and deaths, to dig the first tunnel under a navigable river. Trains still run through it.",
    "es": "Marc Brunel y su hijo Isambard tardaron 18 años, entre inundaciones y muertes, en excavar el primer túnel bajo un río navegable. Por él siguen pasando trenes.",
    "where": [
@@ -18707,6 +20432,13 @@
    "es": "Margaret Keenan, de 90 años, fue la primera persona fuera de los ensayos en recibir una vacuna aprobada contra la COVID-19. Era de ARNm, gracias a décadas de trabajo de Katalin Karikó y Drew Weissman.",
    "where": [
     "src/learn/tours.ts:652"
+   ]
+  },
+  {
+   "en": "Mariana Trench",
+   "es": "Fosa de las Marianas",
+   "where": [
+    "src/layers/packs/geology.ts:60"
    ]
   },
   {
@@ -18816,8 +20548,8 @@
    "es": "Domina el mundo",
    "where": [
     "src/addons/panel.ts:219",
-    "src/features.ts:144",
-    "src/features.ts:147",
+    "src/features.ts:145",
+    "src/features.ts:148",
     "src/fill/fill.ts:831",
     "src/learn/learn.ts:501"
    ]
@@ -18938,6 +20670,13 @@
    ]
   },
   {
+   "en": "Mazon Creek, USA",
+   "es": "Mazon Creek, EE. UU.",
+   "where": [
+    "src/geology/data.ts:334"
+   ]
+  },
+  {
    "en": "Mazu’s pilgrimage",
    "es": "La peregrinación de Mazu",
    "where": [
@@ -18984,14 +20723,14 @@
    "en": "Measured by",
    "es": "Medido por",
    "where": [
-    "src/layers/packs/air.ts:453"
+    "src/layers/packs/air.ts:431"
    ]
   },
   {
    "en": "Measured by {0}.",
    "es": "Medido por {0}.",
    "where": [
-    "src/layers/packs/air.ts:462"
+    "src/layers/packs/air.ts:440"
    ]
   },
   {
@@ -19144,11 +20883,11 @@
    "en": "Mercury",
    "es": "Mercurio",
    "where": [
+    "src/geology/data.ts:227",
     "src/learn/tours.ts:814",
     "src/sky/scope-extras.ts:24",
     "src/sky/sky.ts:30",
-    "src/sky/tonight.ts:55",
-    "src/space/orrery.ts:16"
+    "src/sky/tonight.ts:55"
    ]
   },
   {
@@ -19194,6 +20933,13 @@
    ]
   },
   {
+   "en": "Messel Pit, Germany",
+   "es": "Pozo de Messel, Alemania",
+   "where": [
+    "src/geology/data.ts:352"
+   ]
+  },
+  {
    "en": "Messier objects",
    "es": "Objetos Messier",
    "where": [
@@ -19229,6 +20975,29 @@
    ]
   },
   {
+   "en": "Metals for steel and electronics: chromium, tungsten, tin, titanium…",
+   "es": "Metales para acero y electrónica: cromo, wolframio, estaño, titanio…",
+   "where": [
+    "src/geology/data.ts:270",
+    "src/layers/packs/geology.ts:520"
+   ]
+  },
+  {
+   "en": "Metamorphic rock",
+   "es": "Roca metamórfica",
+   "where": [
+    "src/geology/data.ts:144"
+   ]
+  },
+  {
+   "en": "Metamorphic: changed by heat and pressure",
+   "es": "Metamórficas: transformadas por calor y presión",
+   "where": [
+    "src/geology/rocks.ts:38",
+    "src/layers/packs/geology.ts:192"
+   ]
+  },
+  {
    "en": "Methuselah · the oldest",
    "es": "Matusalén · el más viejo",
    "where": [
@@ -19239,7 +21008,7 @@
    "en": "Mexico City",
    "es": "Ciudad de México",
    "where": [
-    "src/layers/packs/air.ts:81"
+    "src/layers/packs/air.ts:59"
    ]
   },
   {
@@ -19271,6 +21040,13 @@
    ]
   },
   {
+   "en": "Mica",
+   "es": "Mica",
+   "where": [
+    "src/geology/data.ts:234"
+   ]
+  },
+  {
    "en": "Michelangelo painted the Sistine Chapel ceiling standing on a scaffold he designed himself, not lying on his back. Later he designed the dome of St Peter’s.",
    "es": "Miguel Ángel pintó el techo de la Capilla Sixtina de pie, sobre un andamio que él mismo diseñó, y no tumbado. Después diseñó la cúpula de San Pedro.",
    "where": [
@@ -19289,6 +21065,15 @@
    "es": "El David de Miguel Ángel, 1504",
    "where": [
     "src/learn/tours.ts:214"
+   ]
+  },
+  {
+   "en": "Mid-Atlantic Ridge",
+   "es": "Dorsal mesoatlántica",
+   "where": [
+    "src/layers/packs/geology.ts:60",
+    "src/layers/packs/geology.ts:62",
+    "src/layers/packs/geology.ts:66"
    ]
   },
   {
@@ -19385,6 +21170,13 @@
    ]
   },
   {
+   "en": "Millions of perfect fish from lakes 52 million years old, the Green River Formation.",
+   "es": "Millones de peces perfectos de lagos de hace 52 millones de años, la Formación Green River.",
+   "where": [
+    "src/geology/data.ts:353"
+   ]
+  },
+  {
    "en": "Mined ({0})",
    "es": "Producción ({0})",
    "where": [
@@ -19392,10 +21184,31 @@
    ]
   },
   {
+   "en": "Mineral deposit",
+   "es": "Yacimiento mineral",
+   "where": [
+    "src/layers/packs/geology.ts:556"
+   ]
+  },
+  {
+   "en": "Minerals",
+   "es": "Minerales",
+   "where": [
+    "src/geology/rocks.ts:138"
+   ]
+  },
+  {
    "en": "Mines",
    "es": "Minas",
    "where": [
     "src/layers/packs/inside.ts:454"
+   ]
+  },
+  {
+   "en": "Mines and minerals: major deposits",
+   "es": "Minas y minerales: grandes yacimientos",
+   "where": [
+    "src/layers/packs/geology.ts:505"
    ]
   },
   {
@@ -19420,6 +21233,13 @@
    ]
   },
   {
+   "en": "Mistaken Point, Canada",
+   "es": "Mistaken Point, Canadá",
+   "where": [
+    "src/geology/data.ts:328"
+   ]
+  },
+  {
    "en": "Mixed",
    "es": "Mixtos",
    "where": [
@@ -19431,6 +21251,13 @@
    "es": "Mixtos (culturales y naturales)",
    "where": [
     "src/layers/packs/heritage.ts:78"
+   ]
+  },
+  {
+   "en": "Mixed sedimentary rock",
+   "es": "Roca sedimentaria mixta",
+   "where": [
+    "src/geology/data.ts:127"
    ]
   },
   {
@@ -19460,6 +21287,13 @@
    "es": "Mollweide",
    "where": [
     "src/app/i18n.ts:135"
+   ]
+  },
+  {
+   "en": "Molybdenum",
+   "es": "Molibdeno",
+   "where": [
+    "src/geology/data.ts:221"
    ]
   },
   {
@@ -19495,6 +21329,13 @@
    "es": "Pastizales y matorrales de montaña",
    "where": [
     "src/green/data.ts:155"
+   ]
+  },
+  {
+   "en": "Monte San Giorgio, Switzerland and Italy",
+   "es": "Monte San Giorgio, Suiza e Italia",
+   "where": [
+    "src/geology/data.ts:336"
    ]
   },
   {
@@ -19670,6 +21511,21 @@
    ]
   },
   {
+   "en": "Moss animals (bryozoans)",
+   "es": "Briozoos",
+   "where": [
+    "src/geology/data.ts:314",
+    "src/geology/data.ts:314"
+   ]
+  },
+  {
+   "en": "Mosses",
+   "es": "Musgos",
+   "where": [
+    "src/geology/data.ts:318"
+   ]
+  },
+  {
    "en": "Most captives landed here came from Angola and other parts of Central and East Africa. In 1843 a new wharf for the emperor’s bride covered it; works for the 2016 Olympics found both, with African amulets.",
    "es": "La mayoría de los cautivos venía de Angola y de otras partes de África central y oriental. En 1843 lo tapó un muelle para la novia del emperador; las obras de los Juegos de 2016 hallaron ambos, con amuletos africanos.",
    "where": [
@@ -19748,6 +21604,13 @@
    ]
   },
   {
+   "en": "Mostly",
+   "es": "Sobre todo",
+   "where": [
+    "src/layers/packs/geology.ts:378"
+   ]
+  },
+  {
    "en": "Mostly hydrogen and helium; some atoms escape the Earth for good, about 3 kg every second.",
    "es": "Sobre todo hidrógeno y helio; algunos átomos escapan de la Tierra para siempre, unos 3 kg por segundo.",
    "where": [
@@ -19780,7 +21643,7 @@
    "es": "Monte Everest",
    "where": [
     "src/air/model.ts:110",
-    "src/layers/packs/air.ts:82"
+    "src/layers/packs/air.ts:60"
    ]
   },
   {
@@ -19835,6 +21698,20 @@
    ]
   },
   {
+   "en": "Mud becomes slate, then schist, then gneiss; limestone becomes marble; sandstone becomes quartzite.",
+   "es": "El barro se vuelve pizarra, luego esquisto, luego gneis; la caliza se vuelve mármol; la arenisca, cuarcita.",
+   "where": [
+    "src/geology/rocks.ts:40"
+   ]
+  },
+  {
+   "en": "Mud, sand, shells and salt piled up in layers, some pressed into rock: sandstone, shale and limestone. Almost all fossils, oil and gas are in them. Thin on the young ocean floor, up to 20 km in old basins like the Caspian.",
+   "es": "Barro, arena, conchas y sal apilados en capas, algunos prensados hasta volverse roca: arenisca, lutita y caliza. Casi todos los fósiles, el petróleo y el gas están en ellos. Finos en el fondo oceánico joven, hasta 20 km en cuencas antiguas como la del Caspio.",
+   "where": [
+    "src/geology/data.ts:75"
+   ]
+  },
+  {
    "en": "Mundora",
    "es": "Mundora",
    "where": [
@@ -19881,6 +21758,13 @@
    "es": "Murales y Frida, 1922",
    "where": [
     "src/learn/tours.ts:158"
+   ]
+  },
+  {
+   "en": "Muscovite",
+   "es": "Moscovita",
+   "where": [
+    "src/geology/data.ts:243"
    ]
   },
   {
@@ -20067,7 +21951,7 @@
    "en": "N",
    "es": "N",
    "where": [
-    "src/earth/inside.ts:279",
+    "src/earth/inside.ts:263",
     "src/layers/packs/coords.ts:57",
     "src/sky/scope-views.ts:46",
     "src/sky/sky.ts:42",
@@ -20108,7 +21992,7 @@
    "en": "NOAA’s forecast for {0}, updated {1}",
    "es": "Pronóstico de la NOAA para las {0}, actualizado {1}",
    "where": [
-    "src/layers/packs/air.ts:306"
+    "src/layers/packs/air.ts:284"
    ]
   },
   {
@@ -20209,7 +22093,7 @@
    "en": "Names on the cut",
    "es": "Nombres en el corte",
    "where": [
-    "src/earth/inside.ts:227"
+    "src/earth/inside.ts:211"
    ]
   },
   {
@@ -20690,10 +22574,24 @@
    ]
   },
   {
+   "en": "Neogene",
+   "es": "Neógeno",
+   "where": [
+    "src/geology/data.ts:182"
+   ]
+  },
+  {
    "en": "Neotropical",
    "es": "Neotropical",
    "where": [
     "src/layers/packs/fauna.ts:26"
+   ]
+  },
+  {
+   "en": "Nepheline syenite",
+   "es": "Sienita nefelínica",
+   "where": [
+    "src/geology/data.ts:234"
    ]
   },
   {
@@ -20809,7 +22707,7 @@
    "en": "New achievement",
    "es": "Nuevo logro",
    "where": [
-    "src/features.ts:263"
+    "src/features.ts:266"
    ]
   },
   {
@@ -20962,6 +22860,13 @@
    ]
   },
   {
+   "en": "Nickel",
+   "es": "Níquel",
+   "where": [
+    "src/geology/data.ts:221"
+   ]
+  },
+  {
    "en": "Night",
    "es": "Noche",
    "where": [
@@ -21003,6 +22908,20 @@
    "es": "Nínive, siglo VII a. C.",
    "where": [
     "src/learn/tours.ts:699"
+   ]
+  },
+  {
+   "en": "Niobium",
+   "es": "Niobio",
+   "where": [
+    "src/geology/data.ts:223"
+   ]
+  },
+  {
+   "en": "Nitrates",
+   "es": "Nitratos",
+   "where": [
+    "src/geology/data.ts:237"
    ]
   },
   {
@@ -21158,7 +23077,8 @@
    "en": "No data",
    "es": "Sin datos",
    "where": [
-    "src/app/i18n.ts:163"
+    "src/app/i18n.ts:163",
+    "src/geology/data.ts:140"
    ]
   },
   {
@@ -21190,6 +23110,20 @@
    ]
   },
   {
+   "en": "No fossils recorded here yet. Fossils are found where sedimentary rocks of the right age reach the surface and people have searched and shared what they found.",
+   "es": "Aún no hay fósiles registrados aquí. Se hallan donde rocas sedimentarias de la edad adecuada llegan a la superficie y alguien ha buscado y compartido lo hallado.",
+   "where": [
+    "src/layers/packs/geology.ts:367"
+   ]
+  },
+  {
+   "en": "No geological unit is mapped here.",
+   "es": "No hay ninguna unidad geológica cartografiada aquí.",
+   "where": [
+    "src/layers/packs/geology.ts:289"
+   ]
+  },
+  {
    "en": "No life matches.",
    "es": "Ninguna vida coincide.",
    "where": [
@@ -21214,7 +23148,7 @@
    "en": "No measurement here that day",
    "es": "No hay medida aquí ese día",
    "where": [
-    "src/layers/packs/air.ts:447"
+    "src/layers/packs/air.ts:425"
    ]
   },
   {
@@ -21373,6 +23307,13 @@
    ]
   },
   {
+   "en": "No unit mapped here",
+   "es": "Ninguna unidad cartografiada aquí",
+   "where": [
+    "src/layers/packs/geology.ts:174"
+   ]
+  },
+  {
    "en": "Nobody knew how to vault a space more than 40 metres wide. Brunelleschi built the dome as two shells, with bricks laid in a herringbone pattern and no wooden frame to hold it up.",
    "es": "Nadie sabía cubrir un espacio de más de 40 metros. Brunelleschi levantó la cúpula como dos cáscaras, con ladrillos en espiga y sin cimbra de madera que la sostuviera.",
    "where": [
@@ -21520,7 +23461,7 @@
    "es": "Normal",
    "where": [
     "src/guide/export.ts:22",
-    "src/layers/packs/air.ts:415",
+    "src/layers/packs/air.ts:393",
     "src/master/master.ts:83"
    ]
   },
@@ -21604,6 +23545,13 @@
    "es": "No es seguro",
    "where": [
     "src/app/i18n.ts:270"
+   ]
+  },
+  {
+   "en": "Not classified",
+   "es": "Sin clasificar",
+   "where": [
+    "src/geology/data.ts:213"
    ]
   },
   {
@@ -22213,6 +24161,20 @@
    ]
   },
   {
+   "en": "Olduvai Gorge, Tanzania",
+   "es": "Garganta de Olduvai, Tanzania",
+   "where": [
+    "src/geology/data.ts:358"
+   ]
+  },
+  {
+   "en": "Olivine",
+   "es": "Olivino",
+   "where": [
+    "src/geology/data.ts:233"
+   ]
+  },
+  {
    "en": "Olympia",
    "es": "Olimpia",
    "where": [
@@ -22643,7 +24605,7 @@
    "es": "Tal día como hoy",
    "where": [
     "src/addons/learn.ts:140",
-    "src/features.ts:175",
+    "src/features.ts:176",
     "src/learn/learn.ts:297",
     "src/learn/learn.ts:2932"
    ]
@@ -22702,6 +24664,13 @@
    "es": "Una de las mayores ciudades mayas. En 378 llegó aquí un general de Teotihuacan, y una nueva dinastía ocupó el trono.",
    "where": [
     "src/learn/tours.ts:429"
+   ]
+  },
+  {
+   "en": "One of the world’s major mineral deposits known in 2005 (USGS); some are worked out or closed, some not yet mined.",
+   "es": "Uno de los grandes yacimientos minerales del mundo conocidos en 2005 (USGS); algunos están agotados o cerrados, otros aún sin explotar.",
+   "where": [
+    "src/layers/packs/geology.ts:500"
    ]
   },
   {
@@ -22922,6 +24891,13 @@
    ]
   },
   {
+   "en": "Opal",
+   "es": "Ópalo",
+   "where": [
+    "src/geology/data.ts:238"
+   ]
+  },
+  {
    "en": "Open",
    "es": "Abrir",
    "where": [
@@ -23063,6 +25039,13 @@
    "es": "Orden, ritmo, escritura, sonidos y recordatorio",
    "where": [
     "src/master/master.ts:1313"
+   ]
+  },
+  {
+   "en": "Ordovician",
+   "es": "Ordovícico",
+   "where": [
+    "src/geology/data.ts:191"
    ]
   },
   {
@@ -23386,7 +25369,8 @@
    "en": "Oxygen",
    "es": "Oxígeno",
    "where": [
-    "src/deeptime/deeptime.ts:668"
+    "src/deeptime/deeptime.ts:668",
+    "src/geology/rocks.ts:45"
    ]
   },
   {
@@ -23408,14 +25392,14 @@
    "es": "Oxígeno en una respiración",
    "where": [
     "src/air/sky.ts:203",
-    "src/layers/packs/air.ts:129"
+    "src/layers/packs/air.ts:107"
    ]
   },
   {
    "en": "Oxygen in a breath, compared with the sea shore",
    "es": "Oxígeno en una respiración, comparado con la costa",
    "where": [
-    "src/layers/packs/air.ts:145"
+    "src/layers/packs/air.ts:123"
    ]
   },
   {
@@ -23451,7 +25435,7 @@
    "en": "Ozone stops most of the Sun’s ultraviolet light, which burns skin and harms eyes and plants. Where it is thin, more of it reaches the ground.",
    "es": "El ozono detiene casi toda la luz ultravioleta del Sol, que quema la piel y daña los ojos y las plantas. Donde es delgada, llega más al suelo.",
    "where": [
-    "src/layers/packs/air.ts:444"
+    "src/layers/packs/air.ts:422"
    ]
   },
   {
@@ -23533,6 +25517,13 @@
    ]
   },
   {
+   "en": "Pale, sticky lava rich in silica, from explosive volcanoes.",
+   "es": "Lava clara y espesa, rica en sílice, de volcanes explosivos.",
+   "where": [
+    "src/geology/data.ts:132"
+   ]
+  },
+  {
    "en": "Palearctic",
    "es": "Paleártico",
    "where": [
@@ -23544,6 +25535,13 @@
    "es": "Palenque, 1973",
    "where": [
     "src/learn/tours.ts:608"
+   ]
+  },
+  {
+   "en": "Paleogene",
+   "es": "Paleógeno",
+   "where": [
+    "src/geology/data.ts:183"
    ]
   },
   {
@@ -23561,10 +25559,24 @@
    ]
   },
   {
+   "en": "Palladium",
+   "es": "Paladio",
+   "where": [
+    "src/geology/data.ts:229"
+   ]
+  },
+  {
    "en": "Palus (a \"marsh\")",
    "es": "Palus (un «pantano»)",
    "where": [
     "src/space/worlds.ts:213"
+   ]
+  },
+  {
+   "en": "Palygorskite",
+   "es": "Paligorskita",
+   "where": [
+    "src/geology/data.ts:240"
    ]
   },
   {
@@ -23819,11 +25831,46 @@
    ]
   },
   {
+   "en": "Peel",
+   "es": "Pelar",
+   "where": [
+    "src/geology/rocks.ts:135"
+   ]
+  },
+  {
+   "en": "Peel it: show the next layer",
+   "es": "Pelarla: ver la capa siguiente",
+   "where": [
+    "src/layers/packs/geology.ts:132"
+   ]
+  },
+  {
+   "en": "Peel the Earth: its layers",
+   "es": "Pela la Tierra: sus capas",
+   "where": [
+    "src/layers/packs/geology.ts:72"
+   ]
+  },
+  {
+   "en": "Peel the layers",
+   "es": "Pelar las capas",
+   "where": [
+    "src/geology/rocks.ts:152"
+   ]
+  },
+  {
    "en": "Peel the layers away: ",
    "es": "Quitar capas: ",
    "where": [
-    "src/earth/inside.ts:225",
-    "src/earth/inside.ts:226"
+    "src/earth/inside.ts:209",
+    "src/earth/inside.ts:210"
+   ]
+  },
+  {
+   "en": "Peking Man, Homo erectus, who lived in these caves about 750,000 years ago. World Heritage.",
+   "es": "El Hombre de Pekín, Homo erectus, que vivió en estas cuevas hace unos 750 000 años. Patrimonio Mundial.",
+   "where": [
+    "src/geology/data.ts:361"
    ]
   },
   {
@@ -23959,11 +26006,32 @@
    ]
   },
   {
+   "en": "Peridot",
+   "es": "Peridoto",
+   "where": [
+    "src/geology/data.ts:243"
+   ]
+  },
+  {
    "en": "Period",
    "es": "Época",
    "where": [
     "src/layers/packs/artmap.ts:161",
     "src/layers/packs/heritage.ts:436"
+   ]
+  },
+  {
+   "en": "Perlite",
+   "es": "Perlita",
+   "where": [
+    "src/geology/data.ts:232"
+   ]
+  },
+  {
+   "en": "Permian",
+   "es": "Pérmico",
+   "where": [
+    "src/geology/data.ts:187"
    ]
   },
   {
@@ -24002,6 +26070,13 @@
    ]
   },
   {
+   "en": "Petrified Forest, USA",
+   "es": "Bosque Petrificado, EE. UU.",
+   "where": [
+    "src/geology/data.ts:338"
+   ]
+  },
+  {
    "en": "Phases of the Moon",
    "es": "Fases de la luna",
    "where": [
@@ -24016,6 +26091,13 @@
    ]
   },
   {
+   "en": "Phlogopite",
+   "es": "Flogopita",
+   "where": [
+    "src/geology/data.ts:241"
+   ]
+  },
+  {
    "en": "Phone wallpaper",
    "es": "Fondo para el celular",
    "where": [
@@ -24027,6 +26109,20 @@
    "es": "Teléfono: {0}° de altura, {1}°. Objetivo: {2}° de altura, {3}°.",
    "where": [
     "src/sky/scope-guide.ts:390"
+   ]
+  },
+  {
+   "en": "Phosphate",
+   "es": "Fosfato",
+   "where": [
+    "src/geology/data.ts:220"
+   ]
+  },
+  {
+   "en": "Phosphorus",
+   "es": "Fósforo",
+   "where": [
+    "src/geology/data.ts:226"
    ]
   },
   {
@@ -24270,6 +26366,13 @@
    ]
   },
   {
+   "en": "Pilbara, Australia",
+   "es": "Pilbara, Australia",
+   "where": [
+    "src/geology/data.ts:326"
+   ]
+  },
+  {
    "en": "Pilgrims’ ways",
    "es": "Caminos de peregrinos",
    "where": [
@@ -24496,7 +26599,9 @@
    "es": "Plantas",
    "where": [
     "src/deeptime/deeptime.ts:119",
-    "src/green/finder.ts:175"
+    "src/geology/data.ts:301",
+    "src/green/finder.ts:175",
+    "src/layers/packs/geology.ts:407"
    ]
   },
   {
@@ -24568,6 +26673,28 @@
    "where": [
     "src/layers/landforms.ts:13",
     "src/space/worlds.ts:216"
+   ]
+  },
+  {
+   "en": "Platinum",
+   "es": "Platino",
+   "where": [
+    "src/geology/data.ts:226"
+   ]
+  },
+  {
+   "en": "Platinum and palladium",
+   "es": "Platino y paladio",
+   "where": [
+    "src/geology/data.ts:269",
+    "src/layers/packs/geology.ts:519"
+   ]
+  },
+  {
+   "en": "Platinum-group metals",
+   "es": "Metales del grupo del platino",
+   "where": [
+    "src/geology/data.ts:220"
    ]
   },
   {
@@ -24668,6 +26795,13 @@
    "es": "Jugados {0} · resueltos {1} · a la primera {2}",
    "where": [
     "src/onmap/onmap.ts:633"
+   ]
+  },
+  {
+   "en": "Plaza Huincul, Argentina",
+   "es": "Plaza Huincul, Argentina",
+   "where": [
+    "src/geology/data.ts:348"
    ]
   },
   {
@@ -24831,6 +26965,21 @@
    ]
   },
   {
+   "en": "Potash",
+   "es": "Potasa",
+   "where": [
+    "src/geology/data.ts:223"
+   ]
+  },
+  {
+   "en": "Potassium",
+   "es": "Potasio",
+   "where": [
+    "src/geology/data.ts:230",
+    "src/geology/rocks.ts:46"
+   ]
+  },
+  {
    "en": "Potatoes for Paris, 1786",
    "es": "Papas para París, 1786",
    "where": [
@@ -24981,6 +27130,13 @@
    ]
   },
   {
+   "en": "Proterozoic",
+   "es": "Proterozoico",
+   "where": [
+    "src/geology/data.ts:193"
+   ]
+  },
+  {
    "en": "Protons, neutrons, electrons and light",
    "es": "Protones, neutrones, electrones y luz",
    "where": [
@@ -24999,6 +27155,13 @@
    "es": "Dominio público y CC BY-SA 4.0",
    "where": [
     "src/ui/credits.ts:28"
+   ]
+  },
+  {
+   "en": "Pumice",
+   "es": "Piedra pómez",
+   "where": [
+    "src/geology/data.ts:235"
    ]
   },
   {
@@ -25026,9 +27189,9 @@
    "en": "Put it on the map",
    "es": "Ponlo en el mapa",
    "where": [
-    "src/features.ts:130",
-    "src/features.ts:163",
-    "src/features.ts:202",
+    "src/features.ts:131",
+    "src/features.ts:164",
+    "src/features.ts:203",
     "src/onmap/onmap.ts:82",
     "src/onmap/onmap.ts:382"
    ]
@@ -25045,7 +27208,7 @@
    "en": "Put it on the map: today",
    "es": "Ponlo en el mapa: hoy",
    "where": [
-    "src/features.ts:204",
+    "src/features.ts:205",
     "src/onmap/onmap.ts:649"
    ]
   },
@@ -25092,10 +27255,24 @@
    ]
   },
   {
+   "en": "Pyrophyllite",
+   "es": "Pirofilita",
+   "where": [
+    "src/geology/data.ts:236"
+   ]
+  },
+  {
    "en": "Quarks, electrons and light",
    "es": "Quarks, electrones y luz",
    "where": [
     "src/deeptime/deeptime.ts:629"
+   ]
+  },
+  {
+   "en": "Quaternary",
+   "es": "Cuaternario",
+   "where": [
+    "src/geology/data.ts:181"
    ]
   },
   {
@@ -25208,6 +27385,15 @@
    ]
   },
   {
+   "en": "Rare earths",
+   "es": "Tierras raras",
+   "where": [
+    "src/geology/data.ts:221",
+    "src/geology/data.ts:268",
+    "src/layers/packs/geology.ts:518"
+   ]
+  },
+  {
    "en": "Rare rainbow-coloured clouds at 15 to 25 km, over the poles in winter, glowing after sunset. They help to make the ozone hole.",
    "es": "Raras nubes irisadas a 15–25 km, sobre los polos en invierno, que brillan tras la puesta del sol. Ayudan a formar el agujero de ozono.",
    "where": [
@@ -25215,10 +27401,24 @@
    ]
   },
   {
+   "en": "Ratfish",
+   "es": "Quimeras",
+   "where": [
+    "src/geology/data.ts:309"
+   ]
+  },
+  {
    "en": "Ratio",
    "es": "Cociente",
    "where": [
     "src/compare/compare.ts:485"
+   ]
+  },
+  {
+   "en": "Ray-finned fish",
+   "es": "Peces de aletas radiadas",
+   "where": [
+    "src/geology/data.ts:318"
    ]
   },
   {
@@ -25488,8 +27688,8 @@
    "en": "Region of the day",
    "es": "Región del día",
    "where": [
-    "src/features.ts:152",
-    "src/features.ts:192",
+    "src/features.ts:153",
+    "src/features.ts:193",
     "src/fill/fill.ts:490",
     "src/fill/fill.ts:883"
    ]
@@ -25580,42 +27780,42 @@
    "en": "Remind me of Put it on the map’s puzzle",
    "es": "Recuérdame el reto de Ponlo en el mapa",
    "where": [
-    "src/features.ts:203"
+    "src/features.ts:204"
    ]
   },
   {
    "en": "Remind me of the Daily challenge",
    "es": "Recuérdame el Reto del día",
    "where": [
-    "src/features.ts:183"
+    "src/features.ts:184"
    ]
   },
   {
    "en": "Remind me of the country of the day",
    "es": "Recuérdame el país del día",
    "where": [
-    "src/features.ts:198"
+    "src/features.ts:199"
    ]
   },
   {
    "en": "Remind me of the map games’ puzzles",
    "es": "Recuérdame los retos de los juegos en el mapa",
    "where": [
-    "src/features.ts:208"
+    "src/features.ts:209"
    ]
   },
   {
    "en": "Remind me of the region of the day",
    "es": "Recuérdame la región del día",
    "where": [
-    "src/features.ts:193"
+    "src/features.ts:194"
    ]
   },
   {
    "en": "Remind me to practise {0}",
    "es": "Recuérdame practicar {0}",
    "where": [
-    "src/features.ts:188"
+    "src/features.ts:189"
    ]
   },
   {
@@ -25631,7 +27831,7 @@
    "en": "Reminders",
    "es": "Recordatorios",
    "where": [
-    "src/features.ts:180",
+    "src/features.ts:181",
     "src/today/reminders.ts:375"
    ]
   },
@@ -25732,6 +27932,13 @@
    ]
   },
   {
+   "en": "Reptiles",
+   "es": "Reptiles",
+   "where": [
+    "src/geology/data.ts:319"
+   ]
+  },
+  {
    "en": "Reptiles and amphibians",
    "es": "Reptiles y anfibios",
    "where": [
@@ -25805,6 +28012,27 @@
    "es": "Rodas",
    "where": [
     "src/learn/tours.ts:360"
+   ]
+  },
+  {
+   "en": "Rhodochrosite",
+   "es": "Rodocrosita",
+   "where": [
+    "src/geology/data.ts:241"
+   ]
+  },
+  {
+   "en": "Rhynie, Scotland",
+   "es": "Rhynie, Escocia",
+   "where": [
+    "src/geology/data.ts:332"
+   ]
+  },
+  {
+   "en": "Rhyolite",
+   "es": "Riolita",
+   "where": [
+    "src/geology/data.ts:132"
    ]
   },
   {
@@ -26021,6 +28249,20 @@
    ]
   },
   {
+   "en": "Rivers, wind, ice and the sea wear rocks into sand and mud and lay them down in layers, with shells and bones; buried and pressed, they turn to stone. Each layer is a page of the Earth’s history, the oldest at the bottom.",
+   "es": "Ríos, viento, hielo y mar desgastan las rocas en arena y barro y los depositan en capas, con conchas y huesos; enterrados y prensados, se vuelven piedra. Cada capa es una página de la historia de la Tierra, la más antigua abajo.",
+   "where": [
+    "src/geology/rocks.ts:34"
+   ]
+  },
+  {
+   "en": "Riversleigh, Australia",
+   "es": "Riversleigh, Australia",
+   "where": [
+    "src/geology/data.ts:355"
+   ]
+  },
+  {
    "en": "Robert Koch announced that he had found the bacterium that causes tuberculosis. The day, 24 March, is now World Tuberculosis Day.",
    "es": "Robert Koch anunció que había hallado la bacteria que causa la tuberculosis. Ese día, el 24 de marzo, es hoy el Día Mundial de la Tuberculosis.",
    "where": [
@@ -26046,6 +28288,64 @@
    "es": "Roca y hielo",
    "where": [
     "src/green/data.ts:161"
+   ]
+  },
+  {
+   "en": "Rock formations",
+   "es": "Formaciones rocosas",
+   "where": [
+    "src/layers/packs/geology.ts:381"
+   ]
+  },
+  {
+   "en": "Rock types",
+   "es": "Tipos de roca",
+   "where": [
+    "src/layers/packs/geology.ts:305"
+   ]
+  },
+  {
+   "en": "Rock types at the surface",
+   "es": "Tipos de roca en la superficie",
+   "where": [
+    "src/layers/packs/geology.ts:184"
+   ]
+  },
+  {
+   "en": "Rocks",
+   "es": "Rocas",
+   "where": [
+    "src/geology/rocks.ts:136",
+    "src/layers/packs/geology.ts:176",
+    "src/layers/packs/geology.ts:292"
+   ]
+  },
+  {
+   "en": "Rocks are made of minerals, and minerals of elements. Just eight elements make up 99 % of the crust, by weight; most rocks are silicates, oxygen and silicon joined with metals, like quartz, feldspar and mica.",
+   "es": "Las rocas están hechas de minerales, y los minerales de elementos. Solo ocho elementos forman el 99 % de la corteza, en peso; casi todas las rocas son silicatos, oxígeno y silicio unidos a metales, como el cuarzo, el feldespato y la mica.",
+   "where": [
+    "src/geology/rocks.ts:301"
+   ]
+  },
+  {
+   "en": "Rocks by age",
+   "es": "Rocas por edad",
+   "where": [
+    "src/layers/packs/geology.ts:232"
+   ]
+  },
+  {
+   "en": "Rocks by age: the geological map",
+   "es": "Rocas por edad: el mapa geológico",
+   "where": [
+    "src/layers/packs/geology.ts:265"
+   ]
+  },
+  {
+   "en": "Rocks changed by heat and pressure in the roots of mountains, without melting. The oldest parts of the continents, the shields, are made of them.",
+   "es": "Rocas transformadas por el calor y la presión en las raíces de las montañas, sin fundirse. Las partes más antiguas de los continentes, los escudos, están hechas de ellas.",
+   "where": [
+    "src/geology/data.ts:137"
    ]
   },
   {
@@ -26142,6 +28442,20 @@
    ]
   },
   {
+   "en": "Rubidium",
+   "es": "Rubidio",
+   "where": [
+    "src/geology/data.ts:237"
+   ]
+  },
+  {
+   "en": "Rubies",
+   "es": "Rubíes",
+   "where": [
+    "src/geology/data.ts:233"
+   ]
+  },
+  {
    "en": "Ruins",
    "es": "Ruinas",
    "where": [
@@ -26212,7 +28526,7 @@
    "en": "S",
    "es": "S",
    "where": [
-    "src/earth/inside.ts:279",
+    "src/earth/inside.ts:263",
     "src/layers/packs/coords.ts:57",
     "src/sky/scope-views.ts:46",
     "src/sky/sky.ts:42",
@@ -26273,6 +28587,13 @@
    ]
   },
   {
+   "en": "Sabre-toothed cats, dire wolves and mammoths trapped in sticky asphalt in the middle of Los Angeles, 50,000 to 11,000 years ago.",
+   "es": "Tigres dientes de sable, lobos gigantes y mamuts atrapados en asfalto pegajoso en medio de Los Ángeles, de hace 50 000 a 11 000 años.",
+   "where": [
+    "src/geology/data.ts:363"
+   ]
+  },
+  {
    "en": "Sailing north, Cook came upon islands no European had recorded, and landed at Waimea on Kauaʻi.",
    "es": "Navegando hacia el norte, Cook encontró unas islas que ningún europeo había registrado, y desembarcó en Waimea, en Kauaʻi.",
    "where": [
@@ -26322,6 +28643,35 @@
    ]
   },
   {
+   "en": "Salar de Uyuni, Bolivia",
+   "es": "Salar de Uyuni, Bolivia",
+   "where": [
+    "src/geology/data.ts:377"
+   ]
+  },
+  {
+   "en": "Salt",
+   "es": "Sal",
+   "where": [
+    "src/geology/data.ts:221"
+   ]
+  },
+  {
+   "en": "Salt and gypsum",
+   "es": "Sal y yeso",
+   "where": [
+    "src/geology/data.ts:129"
+   ]
+  },
+  {
+   "en": "Salt, borates and soda",
+   "es": "Sal, boratos y soda",
+   "where": [
+    "src/geology/data.ts:274",
+    "src/layers/packs/geology.ts:524"
+   ]
+  },
+  {
    "en": "Samarkand and Baghdad",
    "es": "Samarcanda y Bagdad",
    "where": [
@@ -26347,6 +28697,34 @@
    "es": "San Bartolo, Guatemala",
    "where": [
     "src/learn/tours.ts:599"
+   ]
+  },
+  {
+   "en": "Sand and mud pressed and cemented into rock over millions of years.",
+   "es": "Arena y barro prensados y cementados hasta volverse roca durante millones de años.",
+   "where": [
+    "src/geology/data.ts:126"
+   ]
+  },
+  {
+   "en": "Sandstone and shale",
+   "es": "Arenisca y lutita",
+   "where": [
+    "src/geology/data.ts:126"
+   ]
+  },
+  {
+   "en": "Sandstone, shale and limestone in layers together.",
+   "es": "Arenisca, lutita y caliza en capas juntas.",
+   "where": [
+    "src/geology/data.ts:127"
+   ]
+  },
+  {
+   "en": "Sandstone, shale, limestone, chalk, coal, rock salt. Almost all fossils are in them.",
+   "es": "Arenisca, lutita, caliza, creta, carbón, sal gema. Casi todos los fósiles están en ellas.",
+   "where": [
+    "src/geology/rocks.ts:35"
    ]
   },
   {
@@ -26390,6 +28768,20 @@
    "es": "Santos-Dumont en París",
    "where": [
     "src/learn/tours.ts:804"
+   ]
+  },
+  {
+   "en": "Saponite",
+   "es": "Saponita",
+   "where": [
+    "src/geology/data.ts:240"
+   ]
+  },
+  {
+   "en": "Sapphires",
+   "es": "Zafiros",
+   "where": [
+    "src/geology/data.ts:232"
    ]
   },
   {
@@ -26596,6 +28988,13 @@
    ]
   },
   {
+   "en": "Scandium",
+   "es": "Escandio",
+   "where": [
+    "src/geology/data.ts:242"
+   ]
+  },
+  {
    "en": "Scarlet macaw · Tambopata",
    "es": "Guacamayo rojo · Tambopata",
    "where": [
@@ -26795,11 +29194,40 @@
    ]
   },
   {
+   "en": "Sea lilies",
+   "es": "Lirios de mar",
+   "where": [
+    "src/geology/data.ts:311"
+   ]
+  },
+  {
+   "en": "Sea reptiles and fish of a Triassic lagoon, 240 million years old. World Heritage.",
+   "es": "Reptiles marinos y peces de una laguna del Triásico, de 240 millones de años. Patrimonio Mundial.",
+   "where": [
+    "src/geology/data.ts:336"
+   ]
+  },
+  {
    "en": "Sea temperature",
    "es": "Temperatura del mar",
    "where": [
     "src/layers/packs/climate.ts:133",
     "src/layers/packs/climate.ts:138"
+   ]
+  },
+  {
+   "en": "Sea urchins",
+   "es": "Erizos de mar",
+   "where": [
+    "src/geology/data.ts:311"
+   ]
+  },
+  {
+   "en": "Sea urchins, starfish and sea lilies",
+   "es": "Erizos, estrellas y lirios de mar",
+   "where": [
+    "src/geology/data.ts:298",
+    "src/layers/packs/geology.ts:404"
    ]
   },
   {
@@ -26916,6 +29344,28 @@
    "es": "Secunderabad, 1897",
    "where": [
     "src/learn/tours.ts:649"
+   ]
+  },
+  {
+   "en": "Sedimentary rock",
+   "es": "Roca sedimentaria",
+   "where": [
+    "src/geology/data.ts:143"
+   ]
+  },
+  {
+   "en": "Sedimentary rocks cover about two thirds of the land, but they are a thin skin: below them, the crust is mostly igneous and metamorphic. ◆ famous rocks.",
+   "es": "Las rocas sedimentarias cubren unas dos terceras partes de la tierra, pero son una piel fina: debajo, la corteza es sobre todo ígnea y metamórfica. ◆ rocas famosas.",
+   "where": [
+    "src/layers/packs/geology.ts:231"
+   ]
+  },
+  {
+   "en": "Sedimentary: laid down in layers",
+   "es": "Sedimentarias: depositadas en capas",
+   "where": [
+    "src/geology/rocks.ts:33",
+    "src/layers/packs/geology.ts:190"
    ]
   },
   {
@@ -27116,6 +29566,20 @@
    ]
   },
   {
+   "en": "See them on GBIF",
+   "es": "Verlos en GBIF",
+   "where": [
+    "src/layers/packs/geology.ts:358"
+   ]
+  },
+  {
+   "en": "Seed shrimps",
+   "es": "Ostrácodos",
+   "where": [
+    "src/geology/data.ts:313"
+   ]
+  },
+  {
    "en": "Seeds for the world, 1944",
    "es": "Semillas para el mundo, 1944",
    "where": [
@@ -27154,7 +29618,7 @@
    "en": "Seen low on the horizon from here, on a dark clear night",
    "es": "Se ve baja en el horizonte desde aquí, en una noche oscura y despejada",
    "where": [
-    "src/layers/packs/air.ts:315"
+    "src/layers/packs/air.ts:293"
    ]
   },
   {
@@ -27182,7 +29646,14 @@
    "en": "Seismic waves",
    "es": "Ondas sísmicas",
    "where": [
-    "src/earth/inside.ts:187"
+    "src/earth/inside.ts:171"
+   ]
+  },
+  {
+   "en": "Selenium",
+   "es": "Selenio",
+   "where": [
+    "src/geology/data.ts:241"
    ]
   },
   {
@@ -27204,6 +29675,13 @@
    "es": "Seúl, hoy",
    "where": [
     "src/learn/tours.ts:741"
+   ]
+  },
+  {
+   "en": "Sepiolite",
+   "es": "Sepiolita",
+   "where": [
+    "src/geology/data.ts:236"
    ]
   },
   {
@@ -27293,6 +29771,13 @@
     "src/ui/shell.ts:201",
     "src/ui/shell.ts:201",
     "src/ui/shell.ts:324"
+   ]
+  },
+  {
+   "en": "Seven tenths of the Earth is under water, 3.7 km deep on average and 11 km at the deepest. Peel it away and the sea floor is the biggest landscape on the planet: plains, mountain ranges and trenches.",
+   "es": "Siete décimas partes de la Tierra están bajo el agua, de 3,7 km de profundidad media y 11 km en lo más hondo. Quítala y el fondo del mar es el paisaje más grande del planeta: llanuras, cordilleras y fosas.",
+   "where": [
+    "src/geology/data.ts:63"
    ]
   },
   {
@@ -27386,6 +29871,22 @@
    ]
   },
   {
+   "en": "Shark Bay, Australia",
+   "es": "Bahía Shark, Australia",
+   "where": [
+    "src/geology/data.ts:327"
+   ]
+  },
+  {
+   "en": "Sharks and rays",
+   "es": "Tiburones y rayas",
+   "where": [
+    "src/geology/data.ts:292",
+    "src/geology/data.ts:308",
+    "src/layers/packs/geology.ts:398"
+   ]
+  },
+  {
    "en": "Sharp eye",
    "es": "Buen ojo",
    "where": [
@@ -27418,6 +29919,14 @@
    "es": "Puntería",
    "where": [
     "src/learn/progress.ts:116"
+   ]
+  },
+  {
+   "en": "Shells: snails, clams and kin",
+   "es": "Conchas: caracoles, almejas y parientes",
+   "where": [
+    "src/geology/data.ts:295",
+    "src/layers/packs/geology.ts:401"
    ]
   },
   {
@@ -27527,7 +30036,7 @@
    "en": "Show day and night",
    "es": "Mostrar el día y la noche",
    "where": [
-    "src/layers/packs/air.ts:318"
+    "src/layers/packs/air.ts:296"
    ]
   },
   {
@@ -27767,10 +30276,47 @@
    ]
   },
   {
+   "en": "Silica sand",
+   "es": "Arena de sílice",
+   "where": [
+    "src/geology/data.ts:232"
+   ]
+  },
+  {
+   "en": "Silicon",
+   "es": "Silicio",
+   "where": [
+    "src/geology/rocks.ts:45"
+   ]
+  },
+  {
    "en": "Silk for Rome",
    "es": "Seda para Roma",
    "where": [
     "src/learn/tours.ts:560"
+   ]
+  },
+  {
+   "en": "Sillimanite",
+   "es": "Sillimanita",
+   "where": [
+    "src/geology/data.ts:239"
+   ]
+  },
+  {
+   "en": "Silurian",
+   "es": "Silúrico",
+   "where": [
+    "src/geology/data.ts:190"
+   ]
+  },
+  {
+   "en": "Silver",
+   "es": "Plata",
+   "where": [
+    "src/geology/data.ts:219",
+    "src/geology/data.ts:262",
+    "src/layers/packs/geology.ts:512"
    ]
   },
   {
@@ -27939,21 +30485,21 @@
    "en": "Six places in {0} to put on the map",
    "es": "Seis lugares de {0} para poner en el mapa",
    "where": [
-    "src/features.ts:204"
+    "src/features.ts:205"
    ]
   },
   {
    "en": "Six places of a country to put on the map, Wordle style",
    "es": "Seis lugares de un país para poner en el mapa, al estilo Wordle",
    "where": [
-    "src/features.ts:130"
+    "src/features.ts:131"
    ]
   },
   {
    "en": "Six places to put on the map",
    "es": "Seis lugares para poner en el mapa",
    "where": [
-    "src/features.ts:204"
+    "src/features.ts:205"
    ]
   },
   {
@@ -28122,6 +30668,13 @@
    ]
   },
   {
+   "en": "Snails",
+   "es": "Caracoles",
+   "where": [
+    "src/geology/data.ts:310"
+   ]
+  },
+  {
    "en": "Snow in June, 1816",
    "es": "Nieve en junio, 1816",
    "where": [
@@ -28152,6 +30705,13 @@
    ]
   },
   {
+   "en": "So fossils are found in sedimentary rock, where rock of the right age reaches the surface: in deserts and badlands with no plants to hide it, in sea cliffs, quarries and road cuts, and where people have looked. Peel the sediments to see where they are thickest.",
+   "es": "Por eso los fósiles se hallan en roca sedimentaria, donde roca de la edad adecuada llega a la superficie: en desiertos y tierras baldías sin plantas que la tapen, en acantilados, canteras y taludes, y donde alguien ha buscado. Pela los sedimentos para ver dónde son más gruesos.",
+   "where": [
+    "src/geology/rocks.ts:271"
+   ]
+  },
+  {
    "en": "So much carbon dioxide that breathing it would kill you.",
    "es": "Tanto dióxido de carbono que respirarlo te mataría.",
    "where": [
@@ -28170,6 +30730,35 @@
    "es": "Sócrates, 399 a. C.",
    "where": [
     "src/learn/tours.ts:202"
+   ]
+  },
+  {
+   "en": "Soda ash",
+   "es": "Carbonato de sodio",
+   "where": [
+    "src/geology/data.ts:226"
+   ]
+  },
+  {
+   "en": "Sodium",
+   "es": "Sodio",
+   "where": [
+    "src/geology/data.ts:233",
+    "src/geology/rocks.ts:46"
+   ]
+  },
+  {
+   "en": "Sodium sulfate",
+   "es": "Sulfato de sodio",
+   "where": [
+    "src/geology/data.ts:229"
+   ]
+  },
+  {
+   "en": "Soft-bodied animals like Dickinsonia, 555 million years old; a whole period of time is named after these hills.",
+   "es": "Animales de cuerpo blando como Dickinsonia, de 555 millones de años; todo un periodo geológico lleva el nombre de estas colinas.",
+   "where": [
+    "src/geology/data.ts:329"
    ]
   },
   {
@@ -28198,6 +30787,13 @@
    "es": "Solna 1958",
    "where": [
     "src/learn/tours.ts:477"
+   ]
+  },
+  {
+   "en": "Solnhofen, Germany",
+   "es": "Solnhofen, Alemania",
+   "where": [
+    "src/geology/data.ts:341"
    ]
   },
   {
@@ -28257,6 +30853,27 @@
    ]
   },
   {
+   "en": "Some of the best-kept rocks from 3,600 to 3,200 million years ago, with traces of early life and of giant asteroid impacts. World Heritage.",
+   "es": "Algunas de las rocas mejor conservadas de hace 3600 a 3200 millones de años, con rastros de vida temprana y de impactos de asteroides gigantes. Patrimonio Mundial.",
+   "where": [
+    "src/geology/data.ts:379"
+   ]
+  },
+  {
+   "en": "Some of the first dinosaurs, like Eoraptor and Herrerasaurus, 230 million years old, in the Valley of the Moon. World Heritage.",
+   "es": "Algunos de los primeros dinosaurios, como Eoraptor y Herrerasaurus, de 230 millones de años, en el Valle de la Luna. Patrimonio Mundial.",
+   "where": [
+    "src/geology/data.ts:337"
+   ]
+  },
+  {
+   "en": "Some of the first land plants, fungi and tiny animals, turned to stone by hot springs 407 million years ago.",
+   "es": "Algunas de las primeras plantas terrestres, hongos y animales diminutos, convertidos en piedra por aguas termales hace 407 millones de años.",
+   "where": [
+    "src/geology/data.ts:332"
+   ]
+  },
+  {
    "en": "Some stars; the Milky Way hidden",
    "es": "Algunas estrellas; la Vía Láctea oculta",
    "where": [
@@ -28274,7 +30891,7 @@
    "en": "Something from the past that we still use today",
    "es": "Algo del pasado que todavía usamos hoy",
    "where": [
-    "src/features.ts:249"
+    "src/features.ts:252"
    ]
   },
   {
@@ -28529,6 +31146,13 @@
    ]
   },
   {
+   "en": "Specimens in museums and collections that share their records with GBIF; many finds are not online yet.",
+   "es": "Ejemplares de museos y colecciones que comparten sus registros con GBIF; muchos hallazgos aún no están en línea.",
+   "where": [
+    "src/layers/packs/geology.ts:382"
+   ]
+  },
+  {
    "en": "Speed",
    "es": "Velocidad",
    "where": [
@@ -28546,10 +31170,31 @@
    ]
   },
   {
+   "en": "Spiders and scorpions",
+   "es": "Arañas y escorpiones",
+   "where": [
+    "src/geology/data.ts:312"
+   ]
+  },
+  {
+   "en": "Spinel",
+   "es": "Espinela",
+   "where": [
+    "src/geology/data.ts:239"
+   ]
+  },
+  {
    "en": "Spinosaurus",
    "es": "Spinosaurus",
    "where": [
     "src/learn/tours.ts:440"
+   ]
+  },
+  {
+   "en": "Spinosaurus, a dinosaur that hunted fish in great rivers, about 95 million years ago.",
+   "es": "Spinosaurus, un dinosaurio que cazaba peces en grandes ríos, hace unos 95 millones de años.",
+   "where": [
+    "src/geology/data.ts:347"
    ]
   },
   {
@@ -28564,6 +31209,13 @@
    "es": "Separa 10 estrellas dobles",
    "where": [
     "src/learn/progress.ts:161"
+   ]
+  },
+  {
+   "en": "Sponges",
+   "es": "Esponjas",
+   "where": [
+    "src/geology/data.ts:320"
    ]
   },
   {
@@ -28648,7 +31300,7 @@
    "en": "Squeezed to the pressure at the ground",
    "es": "Apretado a la presión del suelo",
    "where": [
-    "src/layers/packs/air.ts:452"
+    "src/layers/packs/air.ts:430"
    ]
   },
   {
@@ -28735,6 +31387,13 @@
    "es": "Polvo de estrellas",
    "where": [
     "src/learn/progress.ts:146"
+   ]
+  },
+  {
+   "en": "Starfish",
+   "es": "Estrellas de mar",
+   "where": [
+    "src/geology/data.ts:311"
    ]
   },
   {
@@ -29090,7 +31749,7 @@
    "en": "Straight through the centre you would come out at {0}°{1}, {2}°{3}: {4}. Falling down a tunnel through the Earth would take about {5} minutes.",
    "es": "Atravesando el centro saldrías en {0}°{1}, {2}°{3}: {4}. Caer por un túnel a través de la Tierra tomaría unos {5} minutos.",
    "where": [
-    "src/earth/inside.ts:276"
+    "src/earth/inside.ts:260"
    ]
   },
   {
@@ -29098,6 +31757,13 @@
    "es": "Estrecho",
    "where": [
     "src/space/worlds.ts:231"
+   ]
+  },
+  {
+   "en": "Strange Cambrian sea animals, 508 million years old, like five-eyed Opabinia and the hunter Anomalocaris, buried by mudslides. World Heritage.",
+   "es": "Extraños animales marinos del Cámbrico, de 508 millones de años, como Opabinia, de cinco ojos, y el cazador Anomalocaris, sepultados por coladas de barro. Patrimonio Mundial.",
+   "where": [
+    "src/geology/data.ts:331"
    ]
   },
   {
@@ -29143,6 +31809,13 @@
    ]
   },
   {
+   "en": "Stromatolites, mounds built by microbes 3,480 million years ago: among the oldest signs of life on Earth.",
+   "es": "Estromatolitos, montículos construidos por microbios hace 3480 millones de años: de las señales de vida más antiguas de la Tierra.",
+   "where": [
+    "src/geology/data.ts:326"
+   ]
+  },
+  {
    "en": "Stromboli: back to the surface",
    "es": "Stromboli: de regreso a la superficie",
    "where": [
@@ -29161,6 +31834,13 @@
    "es": "Fuerte: suben juntos",
    "where": [
     "src/learn/learn.ts:2416"
+   ]
+  },
+  {
+   "en": "Strontium",
+   "es": "Estroncio",
+   "where": [
+    "src/geology/data.ts:228"
    ]
   },
   {
@@ -29219,6 +31899,13 @@
    "es": "Solimán el Magnífico arrebató Bagdad a los safávidas en 1534. Salvo unos 15 años de dominio safávida en el siglo XVII, fue otomana hasta que la tomaron tropas británicas en la Primera Guerra Mundial.",
    "where": [
     "src/learn/tours.ts:271"
+   ]
+  },
+  {
+   "en": "Sulfur",
+   "es": "Azufre",
+   "where": [
+    "src/geology/data.ts:225"
    ]
   },
   {
@@ -29381,6 +32068,13 @@
    ]
   },
   {
+   "en": "Sylvite",
+   "es": "Silvita",
+   "where": [
+    "src/geology/data.ts:234"
+   ]
+  },
+  {
    "en": "Tahiti, 1769",
    "es": "Tahití, 1769",
    "where": [
@@ -29431,6 +32125,13 @@
    ]
   },
   {
+   "en": "Talc",
+   "es": "Talco",
+   "where": [
+    "src/geology/data.ts:227"
+   ]
+  },
+  {
    "en": "Tambora, April 1815",
    "es": "El Tambora, abril de 1815",
    "where": [
@@ -29470,6 +32171,13 @@
    "es": "Nace el tango",
    "where": [
     "src/learn/tours.ts:328"
+   ]
+  },
+  {
+   "en": "Tantalum",
+   "es": "Tantalio",
+   "where": [
+    "src/geology/data.ts:224"
    ]
   },
   {
@@ -29633,6 +32341,13 @@
    "es": "Toca cualquier país: ¿qué heredó del pasado?",
    "where": [
     "src/legacy/legacy.ts:274"
+   ]
+  },
+  {
+   "en": "Tap any place on the map to see its layers, and a slice through the Earth’s skin there.",
+   "es": "Toca cualquier lugar del mapa para ver sus capas, y un corte de la piel de la Tierra allí.",
+   "where": [
+    "src/geology/rocks.ts:168"
    ]
   },
   {
@@ -29827,7 +32542,7 @@
    "en": "Tap the globe where you want to dig.",
    "es": "Toca el globo donde quieras cavar.",
    "where": [
-    "src/earth/inside.ts:235"
+    "src/earth/inside.ts:219"
    ]
   },
   {
@@ -30039,6 +32754,13 @@
    ]
   },
   {
+   "en": "Tellurium",
+   "es": "Telurio",
+   "where": [
+    "src/geology/data.ts:241"
+   ]
+  },
+  {
    "en": "Telrad (three rings)",
    "es": "Telrad (tres anillos)",
    "where": [
@@ -30138,6 +32860,13 @@
    ]
   },
   {
+   "en": "Tendaguru, Tanzania",
+   "es": "Tendaguru, Tanzania",
+   "where": [
+    "src/geology/data.ts:343"
+   ]
+  },
+  {
    "en": "Tenochtitlan",
    "es": "Tenochtitlan",
    "where": [
@@ -30170,6 +32899,13 @@
    "es": "Unos terroristas estrellaron dos aviones secuestrados contra las torres, y casi 3000 personas murieron en los atentados de ese día. El One World Trade Center, de 541 m, abrió junto al lugar en 2014.",
    "where": [
     "src/learn/tours.ts:193"
+   ]
+  },
+  {
+   "en": "Tertiary",
+   "es": "Terciario",
+   "where": [
+    "src/layers/packs/geology.ts:373"
    ]
   },
   {
@@ -30382,6 +33118,10 @@
    "en": "The Andes",
    "es": "Los Andes",
    "where": [
+    "src/layers/packs/geology.ts:63",
+    "src/layers/packs/geology.ts:64",
+    "src/layers/packs/geology.ts:65",
+    "src/layers/packs/geology.ts:66",
     "src/learn/tours.ts:45"
    ]
   },
@@ -30502,6 +33242,13 @@
    "es": "El valle del Balsas",
    "where": [
     "src/learn/tours.ts:395"
+   ]
+  },
+  {
+   "en": "The Baltic Shield",
+   "es": "El escudo báltico",
+   "where": [
+    "src/geology/data.ts:378"
    ]
   },
   {
@@ -30751,6 +33498,13 @@
    ]
   },
   {
+   "en": "The Deccan Traps, India",
+   "es": "Las Traps del Decán, India",
+   "where": [
+    "src/geology/data.ts:376"
+   ]
+  },
+  {
    "en": "The Diamond Sutra, 868",
    "es": "El sutra del diamante, 868",
    "where": [
@@ -30779,7 +33533,7 @@
    "en": "The Earth cut open, to scale: an eighth of it taken out. Turn the globe and the cut turns with it; tap the globe to dig down anywhere.",
    "es": "La Tierra abierta, a escala: le falta una octava parte. Gira el globo y el corte gira con él; toca el globo para cavar en cualquier lugar.",
    "where": [
-    "src/earth/inside.ts:222"
+    "src/earth/inside.ts:206"
    ]
   },
   {
@@ -30804,6 +33558,13 @@
    ]
   },
   {
+   "en": "The Earth is not quite an onion: at the surface, rocks of every kind lie side by side like a patchwork (see Rocks). But going down, it really is in layers. Peel them one at a time: the map shows the layer you reach, coloured by how thick it is.",
+   "es": "La Tierra no es exactamente una cebolla: en la superficie, rocas de todo tipo están una junto a otra como un mosaico (mira Rocas). Pero hacia abajo, de verdad está en capas. Pélalas una a una: el mapa muestra la capa a la que llegas, coloreada según su grosor.",
+   "where": [
+    "src/geology/rocks.ts:156"
+   ]
+  },
+  {
    "en": "The Earth of the date: its borders, ice and coasts, or its continents",
    "es": "La Tierra de la fecha: sus fronteras, hielo y costas, o sus continentes",
    "where": [
@@ -30822,6 +33583,13 @@
    "es": "El campo magnético de la Tierra llega a 60 000 km hacia el Sol y mucho más por detrás, desviando el viento de partículas del Sol. Dos cinturones de partículas atrapadas, los cinturones de Van Allen, giran a unos 1000–6000 km y 13 000–60 000 km; las naves los cruzan deprisa.",
    "where": [
     "src/air/sky.ts:218"
+   ]
+  },
+  {
+   "en": "The Earth’s skin, one layer at a time: the oceans’ water, the ice sheets, the sediments, the upper, middle and lower crust, and how deep the mantle starts, coloured by how thick each is. Tap anywhere for the whole column there.",
+   "es": "La piel de la Tierra, capa por capa: el agua de los océanos, los mantos de hielo, los sedimentos, la corteza superior, media e inferior, y a qué profundidad empieza el manto, coloreados según su grosor. Toca cualquier lugar para ver la columna entera.",
+   "where": [
+    "src/layers/packs/geology.ts:73"
    ]
   },
   {
@@ -30927,6 +33695,13 @@
    "es": "El Templo Dorado",
    "where": [
     "src/learn/tours.ts:577"
+   ]
+  },
+  {
+   "en": "The Grand Canyon, USA",
+   "es": "El Gran Cañón, EE. UU.",
+   "where": [
+    "src/geology/data.ts:370"
    ]
   },
   {
@@ -31134,6 +33909,20 @@
    ]
   },
   {
+   "en": "The Jurassic Coast, England",
+   "es": "La Costa Jurásica, Inglaterra",
+   "where": [
+    "src/geology/data.ts:339"
+   ]
+  },
+  {
+   "en": "The Karoo, South Africa",
+   "es": "El Karoo, Sudáfrica",
+   "where": [
+    "src/geology/data.ts:335"
+   ]
+  },
+  {
    "en": "The Kassite king Kurigalzu I made this city, on the western edge of today’s Baghdad, his capital. Its ziggurat to the god Enlil long told caravans that Baghdad was near.",
    "es": "El rey casita Kurigalzu I hizo de esta ciudad, en el borde oeste de la actual Bagdad, su capital. Su zigurat al dios Enlil anunció por siglos a las caravanas que Bagdad estaba cerca.",
    "where": [
@@ -31272,6 +34061,13 @@
    "es": "La fosa de las Marianas se curva en el Pacífico occidental, donde la placa del Pacífico se hunde bajo la placa de las Marianas. En su extremo sur está el abismo Challenger, a unos 10 935 m, el punto más profundo conocido del océano: el monte Everest cabría dentro y aún le quedarían unos 2 km de agua encima. El agua aprieta allí con más de 1 000 veces la presión de la superficie. Las personas llegaron por primera vez al fondo en 1960, en el batiscafo Trieste.",
    "where": [
     "src/learn/tours.ts:66"
+   ]
+  },
+  {
+   "en": "The Matterhorn, Switzerland and Italy",
+   "es": "El Cervino, Suiza e Italia",
+   "where": [
+    "src/geology/data.ts:375"
    ]
   },
   {
@@ -31516,6 +34312,17 @@
    "es": "Los otomanos gobiernan desde Constantinopla, España acaba de llegar a América, y los imperios azteca e inca dominan gran parte de ella.",
    "where": [
     "src/learn/detective.ts:62"
+   ]
+  },
+  {
+   "en": "The Pacific",
+   "es": "El Pacífico",
+   "where": [
+    "src/layers/packs/geology.ts:60",
+    "src/layers/packs/geology.ts:63",
+    "src/layers/packs/geology.ts:64",
+    "src/layers/packs/geology.ts:65",
+    "src/layers/packs/geology.ts:66"
    ]
   },
   {
@@ -32036,6 +34843,13 @@
    ]
   },
   {
+   "en": "The age of the rocks at the surface",
+   "es": "La edad de las rocas en la superficie",
+   "where": [
+    "src/layers/packs/geology.ts:302"
+   ]
+  },
+  {
    "en": "The air around the globe to scale",
    "es": "El aire alrededor del globo a escala",
    "where": [
@@ -32046,7 +34860,7 @@
    "en": "The air has a fifth oxygen at any height, but up high it is thinner, so each breath holds less.",
    "es": "El aire tiene una quinta parte de oxígeno a cualquier altura, pero arriba es más ligero, así que cada respiración trae menos.",
    "where": [
-    "src/layers/packs/air.ts:146"
+    "src/layers/packs/air.ts:124"
    ]
   },
   {
@@ -32539,7 +35353,21 @@
    "en": "The crust here is about {0} km thick (CRUST1.0); below it, the Moho and the mantle. The centre is {1} km down.",
    "es": "Aquí la corteza mide unos {0} km (CRUST1.0); debajo, el Moho y el manto. El centro está a {1} km.",
    "where": [
-    "src/earth/inside.ts:271"
+    "src/earth/inside.ts:255"
+   ]
+  },
+  {
+   "en": "The crust here is {0} thick; the mantle starts {1} below sea level.",
+   "es": "La corteza aquí tiene {0} de grosor; el manto empieza {1} bajo el nivel del mar.",
+   "where": [
+    "src/geology/rocks.ts:181"
+   ]
+  },
+  {
+   "en": "The crust in all",
+   "es": "La corteza en total",
+   "where": [
+    "src/layers/packs/geology.ts:116"
    ]
   },
   {
@@ -32603,7 +35431,7 @@
    "es": "La zona de la muerte",
    "where": [
     "src/air/model.ts:111",
-    "src/layers/packs/air.ts:67"
+    "src/layers/packs/air.ts:45"
    ]
   },
   {
@@ -32969,6 +35797,13 @@
    "es": "Los primeros cafés, 1554",
    "where": [
     "src/learn/tours.ts:124"
+   ]
+  },
+  {
+   "en": "The first dinosaur nests known to science, found in 1923 with the first Velociraptor, 75 million years old.",
+   "es": "Los primeros nidos de dinosaurio conocidos por la ciencia, hallados en 1923 con el primer Velociraptor, de 75 millones de años.",
+   "where": [
+    "src/geology/data.ts:349"
    ]
   },
   {
@@ -33403,7 +36238,7 @@
    "en": "The hole at its biggest (1 October)",
    "es": "El agujero en su máximo (1 de octubre)",
    "where": [
-    "src/layers/packs/air.ts:425"
+    "src/layers/packs/air.ts:403"
    ]
   },
   {
@@ -33411,6 +36246,14 @@
    "es": "El mundo más caluroso",
    "where": [
     "src/then/when.ts:118"
+   ]
+  },
+  {
+   "en": "The human family (great apes)",
+   "es": "La familia humana (grandes simios)",
+   "where": [
+    "src/geology/data.ts:302",
+    "src/layers/packs/geology.ts:408"
    ]
   },
   {
@@ -33435,10 +36278,17 @@
    ]
   },
   {
+   "en": "The ice sheets",
+   "es": "Los mantos de hielo",
+   "where": [
+    "src/geology/data.ts:68"
+   ]
+  },
+  {
    "en": "The instrument reads sunlight scattered by the air, so it cannot measure where the Sun is too low, as in the polar night.",
    "es": "El instrumento lee la luz del Sol dispersada por el aire, así que no puede medir donde el Sol está demasiado bajo, como en la noche polar.",
    "where": [
-    "src/layers/packs/air.ts:447"
+    "src/layers/packs/air.ts:425"
    ]
   },
   {
@@ -33473,7 +36323,7 @@
    "en": "The land coloured by how much oxygen a breath holds there, from the sea shore to the death zone; where people live high up and where no one can. Tap the land for its height, its oxygen and where water boils.",
    "es": "La tierra coloreada según cuánto oxígeno hay en una respiración, de la costa a la zona de la muerte; dónde vive gente en las alturas y dónde nadie puede. Toca la tierra para ver su altura, su oxígeno y a qué temperatura hierve el agua.",
    "where": [
-    "src/layers/packs/air.ts:93"
+    "src/layers/packs/air.ts:71"
    ]
   },
   {
@@ -33488,6 +36338,13 @@
    "es": "El mayor desierto cálido: en algunos lugares solo llueve una vez en varios años.",
    "where": [
     "src/learn/tours.ts:85"
+   ]
+  },
+  {
+   "en": "The largest salt flat, 10,582 km², left by a dried lake; its brine holds much of the world’s lithium.",
+   "es": "El salar más grande, 10 582 km², dejado por un lago seco; su salmuera guarda buena parte del litio del mundo.",
+   "where": [
+    "src/geology/data.ts:377"
    ]
   },
   {
@@ -33522,7 +36379,14 @@
    "en": "The latest day measured",
    "es": "El último día medido",
    "where": [
-    "src/layers/packs/air.ts:424"
+    "src/layers/packs/air.ts:402"
+   ]
+  },
+  {
+   "en": "The lava of volcanoes above plates sinking into the mantle, as in the Andes, which gave it its name.",
+   "es": "La lava de los volcanes sobre placas que se hunden en el manto, como en los Andes, que le dieron su nombre.",
+   "where": [
+    "src/geology/data.ts:131"
    ]
   },
   {
@@ -33533,10 +36397,31 @@
    ]
   },
   {
+   "en": "The layers here",
+   "es": "Las capas aquí",
+   "where": [
+    "src/layers/packs/geology.ts:118"
+   ]
+  },
+  {
+   "en": "The layers here, to scale",
+   "es": "Las capas aquí, a escala",
+   "where": [
+    "src/geology/data.ts:109"
+   ]
+  },
+  {
    "en": "The layers on the way down",
    "es": "Las capas en el camino",
    "where": [
     "src/tools/point.ts:184"
+   ]
+  },
+  {
+   "en": "The layers where I look",
+   "es": "Las capas donde miro",
+   "where": [
+    "src/geology/rocks.ts:166"
    ]
   },
   {
@@ -33572,6 +36457,17 @@
    "es": "El océano vivo",
    "where": [
     "src/layers/packs/ocean.ts:547"
+   ]
+  },
+  {
+   "en": "The local geological map",
+   "es": "El mapa geológico local",
+   "where": [
+    "src/layers/packs/geology.ts:171",
+    "src/layers/packs/geology.ts:174",
+    "src/layers/packs/geology.ts:175",
+    "src/layers/packs/geology.ts:179",
+    "src/layers/packs/geology.ts:286"
    ]
   },
   {
@@ -33624,6 +36520,13 @@
    ]
   },
   {
+   "en": "The lower crust",
+   "es": "La corteza inferior",
+   "where": [
+    "src/geology/data.ts:92"
+   ]
+  },
+  {
    "en": "The magnetic Earth",
    "es": "La Tierra magnética",
    "where": [
@@ -33666,6 +36569,42 @@
    ]
   },
   {
+   "en": "The main rock at the surface",
+   "es": "La roca principal en la superficie",
+   "where": [
+    "src/layers/packs/geology.ts:230"
+   ]
+  },
+  {
+   "en": "The main rock at the surface everywhere on land, under the soil: sediments, limestone, basalt, granite, metamorphic rock and more, grouped as sedimentary, igneous and metamorphic. Tap for the rock and the local geological map.",
+   "es": "La roca principal en la superficie de toda la tierra firme, bajo el suelo: sedimentos, caliza, basalto, granito, roca metamórfica y más, agrupados en sedimentarias, ígneas y metamórficas. Toca para ver la roca y el mapa geológico local.",
+   "where": [
+    "src/layers/packs/geology.ts:185"
+   ]
+  },
+  {
+   "en": "The mammals’ ancestors, 265 to 200 million years old, before and after the greatest extinction of all.",
+   "es": "Los antepasados de los mamíferos, de 265 a 200 millones de años, antes y después de la mayor extinción de todas.",
+   "where": [
+    "src/geology/data.ts:335"
+   ]
+  },
+  {
+   "en": "The mantle",
+   "es": "El manto",
+   "where": [
+    "src/geology/data.ts:98",
+    "src/geology/rocks.ts:158"
+   ]
+  },
+  {
+   "en": "The mantle starts",
+   "es": "El manto empieza",
+   "where": [
+    "src/layers/packs/geology.ts:115"
+   ]
+  },
+  {
    "en": "The map",
    "es": "El mapa",
    "where": [
@@ -33694,6 +36633,13 @@
    ]
   },
   {
+   "en": "The map shows the main rock of squares about 55 km wide; the local map, where it exists, is much finer.",
+   "es": "El mapa muestra la roca principal de cuadros de unos 55 km; el mapa local, donde existe, es mucho más fino.",
+   "where": [
+    "src/layers/packs/geology.ts:222"
+   ]
+  },
+  {
    "en": "The map shows today’s land, greyed: the plate model goes back only 1000 million years. The markers are where the rocks are found today.",
    "es": "El mapa muestra las tierras de hoy, en gris: el modelo de placas solo llega a hace 1000 millones de años. Los marcadores indican dónde están hoy las rocas.",
    "where": [
@@ -33705,6 +36651,20 @@
    "es": "El microprocesador, 1971",
    "where": [
     "src/learn/tours.ts:388"
+   ]
+  },
+  {
+   "en": "The middle crust",
+   "es": "La corteza media",
+   "where": [
+    "src/geology/data.ts:86"
+   ]
+  },
+  {
+   "en": "The model averages each 1° square (about 110 km), so a deep trench or a high peak reads shallower or lower than it is.",
+   "es": "El modelo promedia cada cuadro de 1° (unos 110 km), así que una fosa profunda o una cumbre alta salen menos hondas o altas de lo que son.",
+   "where": [
+    "src/layers/packs/geology.ts:121"
    ]
   },
   {
@@ -33814,6 +36774,13 @@
    ]
   },
   {
+   "en": "The oceans",
+   "es": "Los océanos",
+   "where": [
+    "src/geology/data.ts:62"
+   ]
+  },
+  {
    "en": "The oceans coloured by how deep they are: the sunlit shelves, the twilight and midnight zones, the abyss and the trenches. Tap the sea for its depth. From NOAA’s ETOPO 2022.",
    "es": "Los océanos coloreados según su profundidad: las plataformas iluminadas, las zonas de penumbra y de medianoche, el abismo y las fosas. Toca el mar para ver su profundidad. Del ETOPO 2022 de la NOAA.",
    "where": [
@@ -33835,10 +36802,24 @@
    ]
   },
   {
+   "en": "The oldest humans found outside Africa, 1.8 million years old.",
+   "es": "Los humanos más antiguos hallados fuera de África, de 1,8 millones de años.",
+   "where": [
+    "src/geology/data.ts:359"
+   ]
+  },
+  {
    "en": "The oldest painted scene known: human-like figures around a wild pig, at least 51,200 years old.",
    "es": "La escena pintada más antigua que se conoce: figuras humanas alrededor de un cerdo salvaje, de al menos 51 200 años.",
    "where": [
     "src/learn/tours.ts:411"
+   ]
+  },
+  {
+   "en": "The oldest rock known, 4,030 million years old.",
+   "es": "La roca más antigua que se conoce, de 4030 millones de años.",
+   "where": [
+    "src/geology/data.ts:369"
    ]
   },
   {
@@ -33931,14 +36912,14 @@
    "en": "The ozone here",
    "es": "El ozono aquí",
    "where": [
-    "src/layers/packs/air.ts:451"
+    "src/layers/packs/air.ts:429"
    ]
   },
   {
    "en": "The ozone hole",
    "es": "El agujero de ozono",
    "where": [
-    "src/layers/packs/air.ts:415"
+    "src/layers/packs/air.ts:393"
    ]
   },
   {
@@ -33947,9 +36928,9 @@
    "where": [
     "src/air/model.ts:132",
     "src/air/sky.ts:72",
-    "src/layers/packs/air.ts:419",
-    "src/layers/packs/air.ts:460",
-    "src/layers/packs/air.ts:460"
+    "src/layers/packs/air.ts:397",
+    "src/layers/packs/air.ts:438",
+    "src/layers/packs/air.ts:438"
    ]
   },
   {
@@ -34119,6 +37100,33 @@
    "es": "El camino del oeste, 138 a. C.",
    "where": [
     "src/learn/tours.ts:279"
+   ]
+  },
+  {
+   "en": "The rock here",
+   "es": "La roca aquí",
+   "where": [
+    "src/layers/packs/geology.ts:286",
+    "src/layers/packs/geology.ts:289",
+    "src/layers/packs/geology.ts:297"
+   ]
+  },
+  {
+   "en": "The rock is hidden under the ice.",
+   "es": "La roca está escondida bajo el hielo.",
+   "where": [
+    "src/geology/data.ts:138"
+   ]
+  },
+  {
+   "en": "The rocks below",
+   "es": "Las rocas bajo nosotros",
+   "where": [
+    "src/geology/rocks.ts:59",
+    "src/geology/rocks.ts:141",
+    "src/layers/packs/geology.ts:134",
+    "src/layers/packs/geology.ts:232",
+    "src/layers/packs/geology.ts:464"
    ]
   },
   {
@@ -34299,6 +37307,13 @@
    ]
   },
   {
+   "en": "The sediments",
+   "es": "Los sedimentos",
+   "where": [
+    "src/geology/data.ts:74"
+   ]
+  },
+  {
    "en": "The separate inventions of writing, the journey of the alphabet, the scripts of East Asia and the scripts made by one person, the lost scripts and their code breakers, and how the great language families spread.",
    "es": "Las invenciones de la escritura, el viaje del alfabeto, las escrituras de Asia oriental y las creadas por una sola persona, las escrituras perdidas y quienes las descifraron, y cómo se extendieron las grandes familias de lenguas.",
    "where": [
@@ -34389,7 +37404,7 @@
    "en": "The sky here now",
    "es": "El cielo aquí ahora",
    "where": [
-    "src/layers/packs/air.ts:295"
+    "src/layers/packs/air.ts:273"
    ]
   },
   {
@@ -34542,10 +37557,24 @@
    ]
   },
   {
+   "en": "The surface",
+   "es": "La superficie",
+   "where": [
+    "src/geology/rocks.ts:158"
+   ]
+  },
+  {
    "en": "The surface is molten rock.",
    "es": "La superficie es roca fundida.",
    "where": [
     "src/deeptime/deeptime.ts:35"
+   ]
+  },
+  {
+   "en": "The survey did not say how it formed.",
+   "es": "El estudio no dice cómo se formó.",
+   "where": [
+    "src/geology/data.ts:213"
    ]
   },
   {
@@ -34700,6 +37729,13 @@
    "es": "La edad, la temperatura y el tamaño del universo: los resultados de 2018 del satélite Planck.",
    "where": [
     "src/deeptime/deeptime.ts:1093"
+   ]
+  },
+  {
+   "en": "The upper crust",
+   "es": "La corteza superior",
+   "where": [
+    "src/geology/data.ts:80"
    ]
   },
   {
@@ -34907,6 +37943,20 @@
    "es": "Las pinturas, esculturas y tesoros más conocidos del mundo donde se exhiben hoy, o donde se hicieron o se hallaron; un toque muestra el recorrido de cada uno.",
    "where": [
     "src/layers/packs/artmap.ts:151"
+   ]
+  },
+  {
+   "en": "The world’s geological maps joined into one, coloured by the age of the rocks at the surface, from the last ice age to over 2.5 billion years; lines are faults. Zoom in for more detail; tap for the rock and its age.",
+   "es": "Los mapas geológicos del mundo unidos en uno, coloreados por la edad de las rocas en la superficie, de la última glaciación a más de 2500 millones de años; las líneas son fallas. Acércate para ver más detalle; toca para ver la roca y su edad.",
+   "where": [
+    "src/layers/packs/geology.ts:266"
+   ]
+  },
+  {
+   "en": "The world’s major deposits of metals and minerals, over 3,000 of them, coloured by how they formed: from hot water, in layers, from magma, at the surface. Pick gold, copper, lithium, rare earths, diamonds… Tap one for what it holds.",
+   "es": "Los grandes yacimientos de metales y minerales del mundo, más de 3000, coloreados según cómo se formaron: por agua caliente, en capas, del magma, en la superficie. Elige oro, cobre, litio, tierras raras, diamantes… Toca uno para ver qué contiene.",
+   "where": [
+    "src/layers/packs/geology.ts:506"
    ]
   },
   {
@@ -35134,7 +38184,7 @@
    "en": "Thick",
    "es": "Gruesa",
    "where": [
-    "src/layers/packs/air.ts:415"
+    "src/layers/packs/air.ts:393"
    ]
   },
   {
@@ -35156,7 +38206,7 @@
    "es": "Delgada",
    "where": [
     "src/deeptime/deeptime.ts:679",
-    "src/layers/packs/air.ts:415"
+    "src/layers/packs/air.ts:393"
    ]
   },
   {
@@ -35170,7 +38220,7 @@
    "en": "Thin air: oxygen up high",
    "es": "Aire fino: el oxígeno en las alturas",
    "where": [
-    "src/layers/packs/air.ts:92"
+    "src/layers/packs/air.ts:70"
    ]
   },
   {
@@ -35578,6 +38628,13 @@
    ]
   },
   {
+   "en": "Thorium",
+   "es": "Torio",
+   "where": [
+    "src/geology/data.ts:236"
+   ]
+  },
+  {
    "en": "Those lives could not be loaded.",
    "es": "No se pudieron cargar esas vidas.",
    "where": [
@@ -35659,6 +38716,16 @@
    "es": "Los perezosos de tres dedos se mueven tan poco que les crecen algas en el pelo. Bajan de los árboles solo una vez a la semana, más o menos, para hacer sus necesidades.",
    "where": [
     "src/learn/tours.ts:882"
+   ]
+  },
+  {
+   "en": "Tibet",
+   "es": "Tíbet",
+   "where": [
+    "src/layers/packs/geology.ts:63",
+    "src/layers/packs/geology.ts:64",
+    "src/layers/packs/geology.ts:65",
+    "src/layers/packs/geology.ts:66"
    ]
   },
   {
@@ -35813,6 +38880,13 @@
    ]
   },
   {
+   "en": "Tin",
+   "es": "Estaño",
+   "where": [
+    "src/geology/data.ts:222"
+   ]
+  },
+  {
    "en": "Tiny and always near the Sun: look low in the twilight. Now {0}% lit.",
    "es": "Diminuto y siempre cerca del Sol: búscalo bajo, en el crepúsculo. Ahora iluminado al {0}%.",
    "where": [
@@ -35832,6 +38906,13 @@
    "where": [
     "src/learn/tours.ts:825",
     "src/space/worlds.ts:144"
+   ]
+  },
+  {
+   "en": "Titanium",
+   "es": "Titanio",
+   "where": [
+    "src/geology/data.ts:221"
    ]
   },
   {
@@ -35940,7 +39021,7 @@
    "en": "Today in deep time",
    "es": "Hoy en el tiempo profundo",
    "where": [
-    "src/features.ts:241"
+    "src/features.ts:244"
    ]
   },
   {
@@ -36066,7 +39147,7 @@
    "en": "Today’s goal: {0} of {1} answers",
    "es": "Meta de hoy: {0} de {1} respuestas",
    "where": [
-    "src/features.ts:145"
+    "src/features.ts:146"
    ]
   },
   {
@@ -36145,7 +39226,7 @@
    "es": "El cielo de esta noche",
    "where": [
     "src/air/sky.ts:75",
-    "src/features.ts:245",
+    "src/features.ts:248",
     "src/sky/sky.ts:362",
     "src/sky/tonight.ts:114",
     "src/sky/tonight.ts:121"
@@ -36184,7 +39265,7 @@
    "en": "Too high to live",
    "es": "Demasiado alto para vivir",
    "where": [
-    "src/layers/packs/air.ts:66"
+    "src/layers/packs/air.ts:44"
    ]
   },
   {
@@ -36244,6 +39325,20 @@
    ]
   },
   {
+   "en": "Top to bottom, to scale: water, ice, sediments, the three crusts, the mantle.",
+   "es": "De arriba abajo, a escala: agua, hielo, sedimentos, las tres cortezas, el manto.",
+   "where": [
+    "src/layers/packs/geology.ts:117"
+   ]
+  },
+  {
+   "en": "Topaz",
+   "es": "Topacio",
+   "where": [
+    "src/geology/data.ts:237"
+   ]
+  },
+  {
    "en": "Toronto, 1975",
    "es": "Toronto, 1975",
    "where": [
@@ -36277,6 +39372,13 @@
    "es": "Eclipse total de Sol",
    "where": [
     "src/sky/scope-extras.ts:63"
+   ]
+  },
+  {
+   "en": "Tourmaline",
+   "es": "Turmalina",
+   "where": [
+    "src/geology/data.ts:235"
    ]
   },
   {
@@ -36366,11 +39468,27 @@
    ]
   },
   {
+   "en": "Triassic",
+   "es": "Triásico",
+   "where": [
+    "src/geology/data.ts:186"
+   ]
+  },
+  {
    "en": "Tries",
    "es": "Intentos",
    "where": [
     "src/fill/fill.ts:526",
     "src/fill/states.ts:335"
+   ]
+  },
+  {
+   "en": "Trilobites",
+   "es": "Trilobites",
+   "where": [
+    "src/geology/data.ts:293",
+    "src/geology/data.ts:309",
+    "src/layers/packs/geology.ts:399"
    ]
   },
   {
@@ -36585,6 +39703,13 @@
    ]
   },
   {
+   "en": "Tungsten",
+   "es": "Wolframio",
+   "where": [
+    "src/geology/data.ts:222"
+   ]
+  },
+  {
    "en": "Turn freely",
    "es": "Girar libremente",
    "where": [
@@ -36671,6 +39796,22 @@
    ]
   },
   {
+   "en": "Turtles",
+   "es": "Tortugas",
+   "where": [
+    "src/geology/data.ts:291",
+    "src/geology/data.ts:307",
+    "src/layers/packs/geology.ts:397"
+   ]
+  },
+  {
+   "en": "Tusk shells",
+   "es": "Colmillos de mar",
+   "where": [
+    "src/geology/data.ts:320"
+   ]
+  },
+  {
    "en": "Twelve Genoese galleys from the East brought the Black Death to Sicily. In a few years it killed between 30 and 60 percent of Europe’s people.",
    "es": "Doce galeras genovesas llegadas de Oriente trajeron la peste negra a Sicilia. En pocos años mató entre el 30 y el 60 % de la población de Europa.",
    "where": [
@@ -36724,7 +39865,7 @@
    "en": "Twilight: only a bright one shows",
    "es": "Crepúsculo: solo se ve si es brillante",
    "where": [
-    "src/layers/packs/air.ts:295"
+    "src/layers/packs/air.ts:273"
    ]
   },
   {
@@ -36904,6 +40045,13 @@
    ]
   },
   {
+   "en": "Tyrannosaurus rex and Triceratops, the last dinosaurs, up to the layer of the asteroid that ended them 66 million years ago.",
+   "es": "Tyrannosaurus rex y Triceratops, los últimos dinosaurios, hasta la capa del asteroide que acabó con ellos hace 66 millones de años.",
+   "where": [
+    "src/geology/data.ts:351"
+   ]
+  },
+  {
    "en": "Túpac Amaru II, 1781",
    "es": "Túpac Amaru II, 1781",
    "where": [
@@ -36979,6 +40127,13 @@
    "es": "Uluru",
    "where": [
     "src/learn/tours.ts:581"
+   ]
+  },
+  {
+   "en": "Uluru, Australia",
+   "es": "Uluru, Australia",
+   "where": [
+    "src/geology/data.ts:371"
    ]
   },
   {
@@ -37077,6 +40232,13 @@
    "es": "Con el califa al-Mamún (813-833), la Casa de la Sabiduría reunió a sabios que tradujeron al árabe el saber griego, persa y siríaco, en papel que ya se fabricaba en Bagdad. Los mongoles la destruyeron en 1258.",
    "where": [
     "src/learn/tours.ts:701"
+   ]
+  },
+  {
+   "en": "Under the continents, granite and the rocks it baked into gneiss and schist, the oldest over 4 billion years old. Under the oceans, about 2 km of basalt lava, almost all younger than 200 million years.",
+   "es": "Bajo los continentes, granito y las rocas que coció hasta volverlas gneis y esquisto, las más antiguas de más de 4000 millones de años. Bajo los océanos, unos 2 km de lava basáltica, casi toda más joven que 200 millones de años.",
+   "where": [
+    "src/geology/data.ts:81"
    ]
   },
   {
@@ -37227,7 +40389,7 @@
    "en": "Up to {0}",
    "es": "Hasta {0}",
    "where": [
-    "src/layers/packs/air.ts:140"
+    "src/layers/packs/air.ts:118"
    ]
   },
   {
@@ -37270,6 +40432,21 @@
    "es": "Ingreso medio alto",
    "where": [
     "src/layers/basics.ts:21"
+   ]
+  },
+  {
+   "en": "Uranium",
+   "es": "Uranio",
+   "where": [
+    "src/geology/data.ts:223"
+   ]
+  },
+  {
+   "en": "Uranium and thorium",
+   "es": "Uranio y torio",
+   "where": [
+    "src/geology/data.ts:271",
+    "src/layers/packs/geology.ts:521"
    ]
   },
   {
@@ -37378,6 +40555,13 @@
    ]
   },
   {
+   "en": "Vanadium",
+   "es": "Vanadio",
+   "where": [
+    "src/geology/data.ts:227"
+   ]
+  },
+  {
    "en": "Vancouver 2010",
    "es": "Vancouver 2010",
    "where": [
@@ -37417,6 +40601,13 @@
    ]
   },
   {
+   "en": "Vermiculite",
+   "es": "Vermiculita",
+   "where": [
+    "src/geology/data.ts:229"
+   ]
+  },
+  {
    "en": "Verne's heroes go about 140 km down. The deepest hole people have actually made, the Kola Superdeep Borehole, stopped at 12,262 m in 1989, where the rock was about 180 °C. That is less than 0.2% of the way to the centre.",
    "es": "Los héroes de Verne bajan unos 140 km. El agujero más profundo que el ser humano ha hecho de verdad, el pozo superprofundo de Kola, se detuvo a 12 262 m en 1989, donde la roca estaba a unos 180 °C. Eso es menos del 0,2 % del camino hasta el centro.",
    "where": [
@@ -37448,7 +40639,7 @@
    "en": "Very high: only people adapted over generations live here",
    "es": "Muy alto: solo vive gente adaptada durante generaciones",
    "where": [
-    "src/layers/packs/air.ts:65"
+    "src/layers/packs/air.ts:43"
    ]
   },
   {
@@ -37462,7 +40653,7 @@
    "en": "Very likely and bright",
    "es": "Muy probable y brillante",
    "where": [
-    "src/layers/packs/air.ts:313"
+    "src/layers/packs/air.ts:291"
    ]
   },
   {
@@ -37635,6 +40826,13 @@
    ]
   },
   {
+   "en": "Volcanic ash and tuff",
+   "es": "Ceniza volcánica y toba",
+   "where": [
+    "src/geology/data.ts:133"
+   ]
+  },
+  {
    "en": "Volcanic ash in Liaoning kept even the feathers of dinosaurs that lived about 125 million years ago, beside some of the first flowers.",
    "es": "La ceniza volcánica de Liaoning conservó hasta las plumas de dinosaurios que vivieron hace unos 125 millones de años, junto a algunas de las primeras flores.",
    "where": [
@@ -37712,10 +40910,10 @@
    "es": "O",
    "where": [
     "src/air/sky.ts:186",
-    "src/earth/inside.ts:241",
-    "src/earth/inside.ts:279",
-    "src/layers/packs/air.ts:47",
-    "src/layers/packs/coords.ts:60"
+    "src/earth/inside.ts:225",
+    "src/earth/inside.ts:263",
+    "src/geology/data.ts:383",
+    "src/geology/rocks.ts:218"
    ]
   },
   {
@@ -37885,7 +41083,7 @@
    "en": "Water boils at",
    "es": "El agua hierve a",
    "where": [
-    "src/layers/packs/air.ts:130"
+    "src/layers/packs/air.ts:108"
    ]
   },
   {
@@ -37900,6 +41098,13 @@
    "es": "El agua no puede seguir líquida: hierve o se congela",
    "where": [
     "src/air/climb.ts:86"
+   ]
+  },
+  {
+   "en": "Water heated deep in the crust, often by magma, dissolved metals and left them in cracks as it cooled: most gold, copper, silver, lead and zinc.",
+   "es": "Agua calentada en lo profundo de la corteza, a menudo por magma, disolvió metales y los dejó en grietas al enfriarse: casi todo el oro, el cobre, la plata, el plomo y el zinc.",
+   "where": [
+    "src/geology/data.ts:208"
    ]
   },
   {
@@ -38022,6 +41227,13 @@
    ]
   },
   {
+   "en": "West Antarctica",
+   "es": "Antártida Occidental",
+   "where": [
+    "src/layers/packs/geology.ts:61"
+   ]
+  },
+  {
    "en": "West Germany beat Johan Cruyff’s Netherlands 2–1 and were the first to lift the new trophy.",
    "es": "Alemania Occidental venció 2-1 a los Países Bajos de Johan Cruyff y fue la primera en alzar la nueva copa.",
    "where": [
@@ -38040,6 +41252,20 @@
    "es": "Humedales",
    "where": [
     "src/layers/landforms.ts:21"
+   ]
+  },
+  {
+   "en": "Whale Valley, Egypt",
+   "es": "Valle de las Ballenas, Egipto",
+   "where": [
+    "src/geology/data.ts:354"
+   ]
+  },
+  {
+   "en": "Whales that still had small legs, 40 million years old, in the desert that was once sea. World Heritage.",
+   "es": "Ballenas que aún tenían patas pequeñas, de 40 millones de años, en el desierto que fue mar. Patrimonio Mundial.",
+   "where": [
+    "src/geology/data.ts:354"
    ]
   },
   {
@@ -38099,7 +41325,7 @@
    "en": "What happened on this day: events, births and deaths",
    "es": "Lo que pasó un día como hoy: hechos, nacimientos y muertes",
    "where": [
-    "src/features.ts:175"
+    "src/features.ts:176"
    ]
   },
   {
@@ -38126,6 +41352,13 @@
    ]
   },
   {
+   "en": "What it holds",
+   "es": "Qué contiene",
+   "where": [
+    "src/layers/packs/geology.ts:498"
+   ]
+  },
+  {
    "en": "What it is",
    "es": "Qué es",
    "where": [
@@ -38145,7 +41378,7 @@
    "en": "What it is: ",
    "es": "Qué es: ",
    "where": [
-    "src/earth/inside.ts:210"
+    "src/earth/inside.ts:194"
    ]
   },
   {
@@ -38228,6 +41461,13 @@
    "es": "Lo que cuentan de este lugar las historias de Viaje en el tiempo: toca una para abrirla en ese paso.",
    "where": [
     "src/guide/guide.ts:672"
+   ]
+  },
+  {
+   "en": "What the crust is made of",
+   "es": "De qué está hecha la corteza",
+   "where": [
+    "src/geology/rocks.ts:281"
    ]
   },
   {
@@ -38919,6 +42159,13 @@
    ]
   },
   {
+   "en": "Where on the map",
+   "es": "Dónde en el mapa",
+   "where": [
+    "src/geology/rocks.ts:233"
+   ]
+  },
+  {
    "en": "Where our food first grew",
    "es": "Dónde se cultivaron nuestros alimentos",
    "where": [
@@ -38970,6 +42217,13 @@
    ]
   },
   {
+   "en": "Where the fossils in the world’s museums were found, over ten million of them: all, or one group (mammals, trilobites, ammonites, plants, our own family…). Famous fossil sites, from the first life to the mammoths. Tap for what was found there.",
+   "es": "Dónde se hallaron los fósiles de los museos del mundo, más de diez millones: todos, o un grupo (mamíferos, trilobites, amonites, plantas, nuestra propia familia…). Yacimientos fósiles famosos, de la primera vida a los mamuts. Toca para ver qué se halló allí.",
+   "where": [
+    "src/layers/packs/geology.ts:389"
+   ]
+  },
+  {
    "en": "Where the magnetic poles were",
    "es": "Dónde estaban los polos magnéticos",
    "where": [
@@ -38977,10 +42231,17 @@
    ]
   },
   {
+   "en": "Where the major deposits are",
+   "es": "Dónde están los grandes yacimientos",
+   "where": [
+    "src/geology/rocks.ts:307"
+   ]
+  },
+  {
    "en": "Where the northern and southern lights are glowing now and for the next half hour: overhead inside the oval, low on the horizon a little further out. With the Kp index of the magnetic storm. From NOAA’s Space Weather Prediction Center.",
    "es": "Dónde brillan ahora las auroras boreales y australes y en la próxima media hora: encima dentro del óvalo, bajas en el horizonte un poco más afuera. Con el índice Kp de la tormenta magnética. Del Centro de Predicción del Clima Espacial de la NOAA.",
    "where": [
-    "src/layers/packs/air.ts:195"
+    "src/layers/packs/air.ts:173"
    ]
   },
   {
@@ -39030,6 +42291,13 @@
    "es": "Dónde están (o estaban en la fecha)",
    "where": [
     "src/layers/packs/artmap.ts:158"
+   ]
+  },
+  {
+   "en": "Where they are found, by group",
+   "es": "Dónde se hallan, por grupo",
+   "where": [
+    "src/geology/rocks.ts:273"
    ]
   },
   {
@@ -39837,6 +43105,13 @@
    ]
   },
   {
+   "en": "White Cliffs of Dover, England",
+   "es": "Acantilados Blancos de Dover, Inglaterra",
+   "where": [
+    "src/geology/data.ts:374"
+   ]
+  },
+  {
    "en": "White Sands",
    "es": "White Sands",
    "where": [
@@ -39940,6 +43215,13 @@
    ]
   },
   {
+   "en": "Who mines the most",
+   "es": "Quién extrae más",
+   "where": [
+    "src/layers/packs/geology.ts:569"
+   ]
+  },
+  {
    "en": "Who or what is it?",
    "es": "¿Quién o qué es?",
    "where": [
@@ -40002,6 +43284,13 @@
    "es": "¿Quién ganó?",
    "where": [
     "src/learn/learn.ts:408"
+   ]
+  },
+  {
+   "en": "Whole sea-floor communities of strange frond-like creatures, 565 million years old: the oldest large, complex life. World Heritage.",
+   "es": "Comunidades enteras del fondo marino de extrañas criaturas en forma de fronda, de 565 millones de años: la vida grande y compleja más antigua. Patrimonio Mundial.",
+   "where": [
+    "src/geology/data.ts:328"
    ]
   },
   {
@@ -40309,6 +43598,13 @@
    ]
   },
   {
+   "en": "Wollastonite",
+   "es": "Wollastonita",
+   "where": [
+    "src/geology/data.ts:230"
+   ]
+  },
+  {
    "en": "Women",
    "es": "Las mujeres",
    "where": [
@@ -40592,6 +43888,13 @@
    ]
   },
   {
+   "en": "Yakutia, Russia",
+   "es": "Yakutia, Rusia",
+   "where": [
+    "src/geology/data.ts:362"
+   ]
+  },
+  {
    "en": "Year",
    "es": "Año",
    "where": [
@@ -40670,7 +43973,7 @@
    "en": "You feel it on the stairs",
    "es": "Se nota al subir escaleras",
    "where": [
-    "src/layers/packs/air.ts:63"
+    "src/layers/packs/air.ts:41"
    ]
   },
   {
@@ -40700,6 +44003,13 @@
    "where": [
     "src/master/master.ts:884",
     "src/master/master.ts:886"
+   ]
+  },
+  {
+   "en": "Young sediments not yet turned to rock: river plains, deltas, deserts, and what the ice sheets left behind.",
+   "es": "Sedimentos jóvenes que aún no son roca: llanuras de ríos, deltas, desiertos y lo que dejaron los mantos de hielo.",
+   "where": [
+    "src/geology/data.ts:125"
    ]
   },
   {
@@ -40928,6 +44238,13 @@
    ]
   },
   {
+   "en": "Zeolites",
+   "es": "Zeolitas",
+   "where": [
+    "src/geology/data.ts:231"
+   ]
+  },
+  {
    "en": "Zero",
    "es": "Cero",
    "where": [
@@ -40953,6 +44270,41 @@
    "es": "Cae Zhongdu, 1215",
    "where": [
     "src/learn/tours.ts:162"
+   ]
+  },
+  {
+   "en": "Zhoukoudian, China",
+   "es": "Zhoukoudian, China",
+   "where": [
+    "src/geology/data.ts:361"
+   ]
+  },
+  {
+   "en": "Zinc",
+   "es": "Zinc",
+   "where": [
+    "src/geology/data.ts:220"
+   ]
+  },
+  {
+   "en": "Zircon",
+   "es": "Circón",
+   "where": [
+    "src/geology/data.ts:238"
+   ]
+  },
+  {
+   "en": "Zircon crystals 4,400 million years old, the oldest pieces of the Earth known: water was already on the surface.",
+   "es": "Cristales de circón de 4400 millones de años, los trozos de la Tierra más antiguos que se conocen: ya había agua en la superficie.",
+   "where": [
+    "src/geology/data.ts:368"
+   ]
+  },
+  {
+   "en": "Zirconium",
+   "es": "Circonio",
+   "where": [
+    "src/geology/data.ts:222"
    ]
   },
   {
@@ -41183,7 +44535,7 @@
    "en": "a magnetic storm: the aurora reaches further from the poles",
    "es": "una tormenta magnética: la aurora llega más lejos de los polos",
    "where": [
-    "src/layers/packs/air.ts:304"
+    "src/layers/packs/air.ts:282"
    ]
   },
   {
@@ -41480,7 +44832,7 @@
    "en": "active",
    "es": "activo",
    "where": [
-    "src/layers/packs/air.ts:304"
+    "src/layers/packs/air.ts:282"
    ]
   },
   {
@@ -41552,6 +44904,13 @@
    "es": "Todas",
    "where": [
     "src/layers/packs/green.ts:233"
+   ]
+  },
+  {
+   "en": "almost none",
+   "es": "casi nada",
+   "where": [
+    "src/layers/packs/geology.ts:107"
    ]
   },
   {
@@ -41763,6 +45122,13 @@
    "es": "entre {0} y {1}",
    "where": [
     "src/sky/sky.ts:1049"
+   ]
+  },
+  {
+   "en": "billion years",
+   "es": "mil millones de años",
+   "where": [
+    "src/layers/packs/geology.ts:303"
    ]
   },
   {
@@ -42161,6 +45527,13 @@
    ]
   },
   {
+   "en": "few",
+   "es": "pocos",
+   "where": [
+    "src/layers/packs/geology.ts:462"
+   ]
+  },
+  {
    "en": "finder",
    "es": "buscador",
    "where": [
@@ -42189,6 +45562,13 @@
    "es": "por rapidez",
    "where": [
     "src/play/hop.ts:448"
+   ]
+  },
+  {
+   "en": "fossil sites",
+   "es": "yacimientos fósiles",
+   "where": [
+    "src/layers/packs/geology.ts:458"
    ]
   },
   {
@@ -42237,6 +45617,15 @@
    ]
   },
   {
+   "ctx": "geology",
+   "key": "geology\u0004Period",
+   "en": "Period",
+   "es": "Periodo",
+   "where": [
+    "src/layers/packs/geology.ts:294"
+   ]
+  },
+  {
    "en": "gone, {0}",
    "es": "desaparecido, {0}",
    "where": [
@@ -42270,6 +45659,20 @@
    "es": "muy alto, a unos {0}° (dos tercios del camino hacia el cenit o más)",
    "where": [
     "src/sky/scope-guide.ts:43"
+   ]
+  },
+  {
+   "en": "how deep it starts, below sea level",
+   "es": "a qué profundidad empieza, bajo el nivel del mar",
+   "where": [
+    "src/layers/packs/geology.ts:128"
+   ]
+  },
+  {
+   "en": "how thick",
+   "es": "qué grosor",
+   "where": [
+    "src/layers/packs/geology.ts:128"
    ]
   },
   {
@@ -42903,6 +46306,13 @@
    ]
   },
   {
+   "en": "many",
+   "es": "muchos",
+   "where": [
+    "src/layers/packs/geology.ts:462"
+   ]
+  },
+  {
    "en": "mastered",
    "es": "dominados",
    "where": [
@@ -42966,9 +46376,17 @@
    "en": "million years",
    "es": "millones de años",
    "where": [
+    "src/layers/packs/geology.ts:303",
     "src/layers/packs/inside.ts:306",
     "src/layers/packs/inside.ts:314",
     "src/layers/packs/inside.ts:553"
+   ]
+  },
+  {
+   "en": "mines",
+   "es": "minas",
+   "where": [
+    "src/layers/packs/geology.ts:558"
    ]
   },
   {
@@ -43428,7 +46846,7 @@
    "en": "quiet",
    "es": "tranquilo",
    "where": [
-    "src/layers/packs/air.ts:304"
+    "src/layers/packs/air.ts:282"
    ]
   },
   {
@@ -43836,14 +47254,14 @@
    "en": "the ocean",
    "es": "el océano",
    "where": [
-    "src/earth/inside.ts:240"
+    "src/earth/inside.ts:224"
    ]
   },
   {
    "en": "the open ocean",
    "es": "el mar abierto",
    "where": [
-    "src/earth/inside.ts:265"
+    "src/earth/inside.ts:249"
    ]
   },
   {
@@ -44101,7 +47519,9 @@
    "en": "up to {0}",
    "es": "hasta {0}",
    "where": [
-    "src/green/data.ts:125"
+    "src/green/data.ts:125",
+    "src/layers/packs/geology.ts:177",
+    "src/layers/packs/geology.ts:293"
    ]
   },
   {
@@ -44559,7 +47979,7 @@
    "en": "{0} Dobson units",
    "es": "{0} unidades Dobson",
    "where": [
-    "src/layers/packs/air.ts:450"
+    "src/layers/packs/air.ts:428"
    ]
   },
   {
@@ -44592,6 +48012,15 @@
    ]
   },
   {
+   "en": "{0} ago",
+   "es": "hace {0}",
+   "where": [
+    "src/geology/rocks.ts:266",
+    "src/layers/packs/geology.ts:347",
+    "src/layers/packs/geology.ts:444"
+   ]
+  },
+  {
    "en": "{0} and its family, {1}, among our animals.",
    "es": "{0} y su familia, {1}, entre nuestros animales.",
    "where": [
@@ -44609,7 +48038,7 @@
    "en": "{0} and up",
    "es": "{0} o más",
    "where": [
-    "src/layers/packs/air.ts:140"
+    "src/layers/packs/air.ts:118"
    ]
   },
   {
@@ -44701,6 +48130,7 @@
    "en": "{0} below sea level",
    "es": "{0} bajo el nivel del mar",
    "where": [
+    "src/layers/packs/geology.ts:115",
     "src/learn/learn.ts:1502"
    ]
   },
@@ -44723,7 +48153,7 @@
    "es": "{0} mil millones de años",
    "where": [
     "src/deeptime/deeptime.ts:96",
-    "src/earth/inside.ts:36"
+    "src/geology/data.ts:175"
    ]
   },
   {
@@ -44917,6 +48347,13 @@
    ]
   },
   {
+   "en": "{0} deposits",
+   "es": "{0} yacimientos",
+   "where": [
+    "src/layers/packs/geology.ts:565"
+   ]
+  },
+  {
    "en": "{0} divided by {1}: who has the most for their size.",
    "es": "{0} dividido entre {1}: quién tiene más para su tamaño.",
    "where": [
@@ -44929,6 +48366,13 @@
    "where": [
     "src/play/chain.ts:83",
     "src/play/hop.ts:260"
+   ]
+  },
+  {
+   "en": "{0} down",
+   "es": "a {0}",
+   "where": [
+    "src/layers/packs/geology.ts:107"
    ]
   },
   {
@@ -45012,7 +48456,7 @@
    "en": "{0} h ago",
    "es": "hace {0} h",
    "where": [
-    "src/layers/packs/air.ts:189",
+    "src/layers/packs/air.ts:167",
     "src/layers/packs/live.ts:30"
    ]
   },
@@ -45386,7 +48830,7 @@
    "es": "{0} millones de años",
    "where": [
     "src/deeptime/deeptime.ts:95",
-    "src/earth/inside.ts:37"
+    "src/geology/data.ts:176"
    ]
   },
   {
@@ -45421,7 +48865,7 @@
    "en": "{0} min ago",
    "es": "hace {0} min",
    "where": [
-    "src/layers/packs/air.ts:188",
+    "src/layers/packs/air.ts:166",
     "src/layers/packs/live.ts:28"
    ]
   },
@@ -45457,7 +48901,7 @@
    "en": "{0} mm thick",
    "es": "{0} mm de grosor",
    "where": [
-    "src/layers/packs/air.ts:452"
+    "src/layers/packs/air.ts:430"
    ]
   },
   {
@@ -45520,14 +48964,14 @@
    "en": "{0} of the oxygen",
    "es": "{0} del oxígeno",
    "where": [
-    "src/layers/packs/air.ts:120"
+    "src/layers/packs/air.ts:98"
    ]
   },
   {
    "en": "{0} of the sea shore’s",
    "es": "{0} del de la costa",
    "where": [
-    "src/layers/packs/air.ts:129"
+    "src/layers/packs/air.ts:107"
    ]
   },
   {
@@ -45623,7 +49067,7 @@
    "en": "{0} or less",
    "es": "{0} o menos",
    "where": [
-    "src/layers/packs/air.ts:141"
+    "src/layers/packs/air.ts:119"
    ]
   },
   {
@@ -45689,7 +49133,7 @@
    "en": "{0} puzzles today: {1}…",
    "es": "{0} retos hoy: {1}…",
    "where": [
-    "src/features.ts:209"
+    "src/features.ts:210"
    ]
   },
   {
@@ -45789,7 +49233,7 @@
    "es": "{0} mil años",
    "where": [
     "src/deeptime/deeptime.ts:94",
-    "src/earth/inside.ts:38"
+    "src/geology/data.ts:177"
    ]
   },
   {
@@ -45866,7 +49310,7 @@
    "en": "{0} to review",
    "es": "{0} por repasar",
    "where": [
-    "src/features.ts:145"
+    "src/features.ts:146"
    ]
   },
   {
@@ -45887,7 +49331,7 @@
    "en": "{0} to {1} °C; {2} to {3} GPa; {4} to {5} g/cm³.",
    "es": "De {0} a {1} °C; de {2} a {3} GPa; de {4} a {5} g/cm³.",
    "where": [
-    "src/earth/inside.ts:212"
+    "src/earth/inside.ts:196"
    ]
   },
   {
@@ -46625,6 +50069,13 @@
    ]
   },
   {
+   "en": "⏳ Rocks by age",
+   "es": "⏳ Rocas por edad",
+   "where": [
+    "src/geology/rocks.ts:240"
+   ]
+  },
+  {
    "en": "⏸ Stop",
    "es": "⏸ Detener",
    "where": [
@@ -46697,6 +50148,20 @@
    ]
   },
   {
+   "en": "⚗️ Where the elements come from",
+   "es": "⚗️ De dónde vienen los elementos",
+   "where": [
+    "src/geology/rocks.ts:296"
+   ]
+  },
+  {
+   "en": "⚗️ {0} in the periodic table",
+   "es": "⚗️ {0} en la tabla periódica",
+   "where": [
+    "src/layers/packs/geology.ts:496"
+   ]
+  },
+  {
    "en": "⚠️ Could not load the sample (offline?).",
    "es": "⚠️ No se pudo cargar el ejemplo (¿sin conexión?).",
    "where": [
@@ -46708,6 +50173,30 @@
    "es": "⚠️ Este archivo es demasiado grande (más de 15 MB).",
    "where": [
     "src/mydata/panel.ts:64"
+   ]
+  },
+  {
+   "en": "⛏️ Dig down from here",
+   "es": "⛏️ Excavar desde aquí",
+   "where": [
+    "src/layers/packs/geology.ts:120",
+    "src/layers/packs/geology.ts:149",
+    "src/layers/packs/geology.ts:223",
+    "src/layers/packs/geology.ts:295"
+   ]
+  },
+  {
+   "en": "⛏️ Dig down to the centre",
+   "es": "⛏️ Excavar hasta el centro",
+   "where": [
+    "src/geology/rocks.ts:175"
+   ]
+  },
+  {
+   "en": "⛏️ Who mines the most: {0}",
+   "es": "⛏️ Quién extrae más: {0}",
+   "where": [
+    "src/layers/packs/geology.ts:490"
    ]
   },
   {
@@ -46788,6 +50277,13 @@
    ]
   },
   {
+   "en": "🌐 The mantle and the core",
+   "es": "🌐 El manto y el núcleo",
+   "where": [
+    "src/geology/rocks.ts:177"
+   ]
+  },
+  {
    "en": "🌐 Worldwide",
    "es": "🌐 Mundiales",
    "where": [
@@ -46798,7 +50294,7 @@
    "en": "🎈 Climb from here",
    "es": "🎈 Subir desde aquí",
    "where": [
-    "src/layers/packs/air.ts:132"
+    "src/layers/packs/air.ts:110"
    ]
   },
   {
@@ -46848,6 +50344,13 @@
    "es": "📊 ",
    "where": [
     "src/mydata/panel.ts:100"
+   ]
+  },
+  {
+   "en": "📊 Who mines the most",
+   "es": "📊 Quién extrae más",
+   "where": [
+    "src/geology/rocks.ts:298"
    ]
   },
   {
@@ -46904,7 +50407,7 @@
    "en": "🔭 Tonight’s sky here",
    "es": "🔭 El cielo de esta noche aquí",
    "where": [
-    "src/layers/packs/air.ts:297"
+    "src/layers/packs/air.ts:275"
    ]
   },
   {
@@ -46946,6 +50449,20 @@
    ]
   },
   {
+   "en": "🦴 Fossils recorded near here",
+   "es": "🦴 Fósiles registrados cerca",
+   "where": [
+    "src/layers/packs/geology.ts:348"
+   ]
+  },
+  {
+   "en": "🧅 Peel it in The rocks below",
+   "es": "🧅 Pelarla en Las rocas bajo nosotros",
+   "where": [
+    "src/layers/packs/geology.ts:119"
+   ]
+  },
+  {
    "en": "🧩 States",
    "es": "🧩 Estados",
    "where": [
@@ -46956,14 +50473,21 @@
    "en": "🪨 No geological map answered for this place (Macrostrat covers the land, best in North America; it needs the internet).",
    "es": "🪨 Ningún mapa geológico respondió para este lugar (Macrostrat cubre la tierra firme, mejor en Norteamérica; necesita internet).",
    "where": [
-    "src/earth/inside.ts:250"
+    "src/earth/inside.ts:234"
+   ]
+  },
+  {
+   "en": "🪨 Rock types at the surface",
+   "es": "🪨 Tipos de roca en la superficie",
+   "where": [
+    "src/geology/rocks.ts:238"
    ]
   },
   {
    "en": "🪨 Under your feet: {0}{1}{2}{3}. From Macrostrat's geological map.",
    "es": "🪨 Bajo tus pies: {0}{1}{2}{3}. Del mapa geológico de Macrostrat.",
    "where": [
-    "src/earth/inside.ts:260"
+    "src/earth/inside.ts:244"
    ]
   }
  ]
