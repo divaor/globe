@@ -1,0 +1,1414 @@
+{
+  "id": "polo",
+  "name": { "en": "Polo: the game of kings", "es": "El polo: el juego de los reyes" },
+  "icon": "🐎",
+  "era": "ancient",
+  "region": { "en": "Persia, Asia, Britain and Argentina", "es": "Persia, Asia, Gran Bretaña y Argentina" },
+  "start": "-600",
+  "end": "2026",
+  "summary": {
+    "en": "Polo was born among the horsemen of ancient Iran and Central Asia, though no one knows exactly when, and for two thousand years it was the game of shahs, emperors and sultans from Constantinople to China. British officers learned it from the people of Manipur in the 1850s, wrote its modern rules and carried it to England, the United States and Argentina, which became the greatest polo nation in the world.",
+    "es": "El polo nació entre los jinetes del antiguo Irán y de Asia Central, aunque nadie sabe exactamente cuándo, y durante dos mil años fue el juego de sahs, emperadores y sultanes desde Constantinopla hasta China. Los oficiales británicos lo aprendieron del pueblo de Manipur en la década de 1850, escribieron sus reglas modernas y lo llevaron a Inglaterra, Estados Unidos y Argentina, que se convirtió en la mayor potencia del polo en el mundo."
+  },
+  "camera": { "lon": 60, "lat": 35, "zoom": 2.5 },
+  "sides": [
+    { "id": "silkroad", "name": { "en": "Polo across Asia", "es": "El polo a través de Asia" }, "color": "#d4a017" },
+    { "id": "british", "name": { "en": "British officers and settlers", "es": "Oficiales y colonos británicos" }, "color": "#c0392b" },
+    { "id": "argentine", "name": { "en": "Argentine teams abroad", "es": "Equipos argentinos en el exterior" }, "color": "#2e6f9e" }
+  ],
+  "steps": [
+    {
+      "date": "-600",
+      "title": { "en": "Horsemen of ancient Iran", "es": "Jinetes del antiguo Irán" },
+      "text": {
+        "en": "Polo probably began among the riding peoples of ancient Iran and Central Asia, perhaps as early as the 6th century BC, as training for war. Its exact origins are unknown.",
+        "es": "El polo probablemente nació entre los pueblos jinetes del antiguo Irán y de Asia Central, quizá ya en el siglo VI a. C., como entrenamiento para la guerra. Su origen exacto se desconoce."
+      },
+      "details": {
+        "en": "No one knows when or where polo began. Most historians place its birth among the horse peoples of the Iranian plateau and Central Asia, at some time between the 6th century BC and the 1st century AD, when cavalry was the heart of every army there and a game of galloping, turning and striking a ball trained horse and rider for battle. Polo histories often say that the first recorded match, in about 600 BC, was won by the Turkomans against the Persians, but no ancient source for the story has ever been found, and it should be read as a legend. The Persian name of the game, chovgan, also meant the stick, a long cane with a curved end. Teams could be large, even a hundred a side in some accounts, and the ground long and open. A famous tale links the game to Alexander the Great: in the Alexander Romance, King Darius III of Persia sends the young conqueror a ball and a whip, mocking him as a boy who should go home and play; in later Persian retellings the gifts become a polo stick and ball. By the time polo appears clearly in Persian writing, under the Sasanian kings, it was already the game of kings.",
+        "es": "Nadie sabe cuándo ni dónde nació el polo. La mayoría de los historiadores sitúa su origen entre los pueblos jinetes de la meseta iraní y de Asia Central, en algún momento entre el siglo VI a. C. y el siglo I d. C., cuando la caballería era el corazón de todos los ejércitos de la región y un juego de galopar, girar y golpear una pelota entrenaba al caballo y al jinete para la batalla. Las historias del polo suelen decir que el primer partido registrado, hacia el 600 a. C., lo ganaron los turcomanos contra los persas, pero nunca se ha encontrado una fuente antigua que lo cuente, y conviene leerlo como una leyenda. El nombre persa del juego, chovgan, designaba también el palo, una caña larga con el extremo curvo. Los equipos podían ser grandes, hasta cien por bando según algunos relatos, y el terreno largo y abierto. Un relato famoso une el juego a Alejandro Magno: en el Romance de Alejandro, el rey Darío III de Persia le envía al joven conquistador una pelota y un látigo, burlándose de él como de un niño que debería volver a casa a jugar; en versiones persas posteriores, los regalos se convierten en un palo y una pelota de polo. Cuando el polo aparece con claridad en los escritos persas, bajo los reyes sasánidas, ya era el juego de los reyes."
+      },
+      "camera": { "lon": 56, "lat": 34, "zoom": 4.2 },
+      "places": [
+        {
+          "id": "chovgan",
+          "name": { "en": "Chovgan", "es": "Chovgan" },
+          "at": [53.0000, 33.0000],
+          "cat": "ancient",
+          "type": "culture",
+          "date": "-600",
+          "place": { "en": "Ancient Iran and Central Asia", "es": "Antiguo Irán y Asia Central" },
+          "country": "IRN",
+          "text": {
+            "en": "The Persian horseback game of stick and ball, the ancestor of polo; chovgan also meant the stick itself. It is still played in Iran and Azerbaijan, with music.",
+            "es": "El juego persa de palo y pelota a caballo, antepasado del polo; chovgan designaba también el propio palo. Todavía se juega en Irán y Azerbaiyán, con música."
+          },
+          "details": {
+            "en": "From Persia the game travelled with its name: tzykanion in Byzantine Greek, sawlajan in Arabic, chaugan in India. It was played on a long field with goals at each end, and a good player had to ride at full gallop, lean from the saddle and strike accurately. In Iran and in the Karabakh region of Azerbaijan the traditional game survives, played to the sound of drums and pipes. UNESCO added Azerbaijan’s chovgan to its list of heritage in need of urgent safeguarding in 2013, and Iran’s chogan, played with music and storytelling, to its representative list in 2017.",
+            "es": "Desde Persia, el juego viajó con su nombre: tzykanion en griego bizantino, sawlajan en árabe, chaugan en la India. Se jugaba en un campo largo con metas en cada extremo, y un buen jugador debía cabalgar a todo galope, inclinarse desde la montura y golpear con precisión. En Irán y en la región de Karabaj, en Azerbaiyán, el juego tradicional sobrevive, jugado al son de tambores y flautas. La UNESCO incluyó el chovgan de Azerbaiyán en su lista del patrimonio que requiere medidas urgentes de salvaguardia en 2013, y el chogan de Irán, jugado con música y relatos, en su lista representativa en 2017."
+          },
+          "facts": [
+            { "label": { "en": "The word", "es": "La palabra" }, "value": { "en": "Chovgan, the stick, gave tzykanion in Greek and chaugan in India", "es": "Chovgan, el palo, dio tzykanion en griego y chaugan en la India" } }
+          ],
+          "wiki": { "en": "Chovgan", "es": "Chovgan" }
+        },
+        {
+          "id": "turkoman-persian-match-legend",
+          "name": { "en": "Turkomans against Persians, a legend", "es": "Turcomanos contra persas, una leyenda" },
+          "at": [58.4000, 37.9000],
+          "cat": "ancient",
+          "type": "event",
+          "date": "-600",
+          "place": { "en": "Central Asia", "es": "Asia Central" },
+          "text": {
+            "en": "Polo histories often call a match between Turkomans and Persians in about 600 BC, won by the Turkomans, the first on record. No ancient source for it is known: it is a legend.",
+            "es": "Las historias del polo suelen llamar primer partido registrado a uno entre turcomanos y persas hacia el 600 a. C., ganado por los turcomanos. No se conoce ninguna fuente antigua: es una leyenda."
+          },
+          "details": {
+            "en": "The story is repeated by clubs, magazines and tourist guides, but it has no ancient text behind it, and the Turkomans as a people appear in history only many centuries later. What it does reflect is a real belief: that polo grew up on the frontier between the settled Iranian world and the horse nomads of the steppe, where riding skill decided wars.",
+            "es": "La historia la repiten clubes, revistas y guías turísticas, pero no tiene ningún texto antiguo detrás, y los turcomanos como pueblo aparecen en la historia muchos siglos después. Lo que sí refleja es una creencia real: que el polo creció en la frontera entre el mundo iraní sedentario y los nómadas jinetes de la estepa, donde la destreza a caballo decidía las guerras."
+          },
+          "wiki": { "en": "Polo", "es": "Polo (deporte)" }
+        },
+        {
+          "id": "darius-ball-and-stick-legend",
+          "name": { "en": "Darius sends Alexander a ball", "es": "Darío le envía una pelota a Alejandro" },
+          "at": [52.8916, 29.9353],
+          "cat": "ancient",
+          "type": "event",
+          "date": "-334",
+          "place": { "en": "Persepolis, Iran (in legend)", "es": "Persépolis, Irán (en la leyenda)" },
+          "text": {
+            "en": "In the Alexander Romance, Darius III sends the young Alexander a ball and a whip to tell him to go home and play. In Persian versions it becomes a polo stick and ball. A legend.",
+            "es": "En el Romance de Alejandro, Darío III le envía al joven Alejandro una pelota y un látigo para decirle que vuelva a casa a jugar. En las versiones persas se convierte en un palo y una pelota de polo. Una leyenda."
+          },
+          "details": {
+            "en": "The Alexander Romance, a collection of tales written in Greek in Egypt some centuries after Alexander’s death, was retold in many languages. In it, Alexander turns the insult round: the ball, he says, is the round world, which he will take. The Persian poets who retold the story made the gifts a chovgan and a ball, the toys of every Persian prince, which shows how deeply polo was tied to kingship in their minds.",
+            "es": "El Romance de Alejandro, una colección de relatos escrita en griego en Egipto algunos siglos después de la muerte de Alejandro, se volvió a contar en muchas lenguas. En él, Alejandro da vuelta el insulto: la pelota, dice, es el mundo redondo, que él va a conquistar. Los poetas persas que volvieron a contar la historia convirtieron los regalos en un chovgan y una pelota, los juguetes de todo príncipe persa, lo que muestra lo unido que estaba el polo a la realeza en su imaginación."
+          },
+          "wiki": { "en": "Alexander Romance", "es": "Novela de Alejandro" }
+        }
+      ]
+    },
+    {
+      "date": "309",
+      "title": { "en": "The Sasanian court", "es": "La corte sasánida" },
+      "text": {
+        "en": "Under the Sasanian kings of Persia (224–651) chovgan was part of every prince’s education. A Middle Persian tale shows young Ardashir, the dynasty’s founder, beating the Parthian king’s sons at it.",
+        "es": "Bajo los reyes sasánidas de Persia (224-651), el chovgan formaba parte de la educación de todo príncipe. Un relato en persa medio muestra al joven Ardacher, fundador de la dinastía, venciendo en él a los hijos del rey parto."
+      },
+      "details": {
+        "en": "The Sasanian Empire, founded by Ardashir I in 224 and ruled from Ctesiphon on the Tigris, gives us the first clear written evidence of polo. The Kārnāmag ī Ardaxšīr, the ‘Book of the Deeds of Ardashir’, a Middle Persian tale written down some centuries later, tells how the young Ardashir, serving at the court of the last Parthian king, Ardavan, outrode the king’s sons at chovgan and in the hunt, a sign that he was born to rule. Another Middle Persian text has a young page boast to King Khosrow of his skill at riding, archery and chovgan, the accomplishments of a noble. Later polo histories say that Shapur II, who was crowned as a baby in 309, learned the game at the age of seven. Kings played with their courtiers on great maidans, open grounds beside their palaces, and the best players won royal favour. The game was dangerous: falls, collisions and blows from the sticks could kill. When the Arab armies conquered Persia in the 7th century, polo did not die: the new rulers took it up, and it spread through the Islamic world, from Baghdad to Cairo.",
+        "es": "El Imperio sasánida, fundado por Ardacher I en 224 y gobernado desde Ctesifonte, a orillas del Tigris, nos da la primera prueba escrita clara del polo. El Kārnāmag ī Ardaxšīr, el «Libro de las hazañas de Ardacher», un relato en persa medio puesto por escrito algunos siglos después, cuenta cómo el joven Ardacher, al servicio de la corte del último rey parto, Artabano, superó a los hijos del rey en el chovgan y en la caza, señal de que había nacido para reinar. Otro texto en persa medio muestra a un joven paje que se jacta ante el rey Cosroes de su destreza para cabalgar, tirar con arco y jugar al chovgan, las virtudes de un noble. Historias posteriores del polo dicen que Sapor II, coronado de bebé en 309, aprendió el juego a los siete años. Los reyes jugaban con sus cortesanos en grandes maidanes, explanadas junto a sus palacios, y los mejores jugadores ganaban el favor real. El juego era peligroso: las caídas, los choques y los golpes de los palos podían matar. Cuando los ejércitos árabes conquistaron Persia en el siglo VII, el polo no murió: los nuevos gobernantes lo adoptaron y se extendió por el mundo islámico, de Bagdad a El Cairo."
+      },
+      "camera": { "lon": 49, "lat": 32, "zoom": 4.8 },
+      "places": [
+        {
+          "id": "karnamag-of-ardashir",
+          "name": { "en": "The Book of the Deeds of Ardashir", "es": "El Libro de las hazañas de Ardacher" },
+          "at": [52.5375, 28.8460],
+          "cat": "ancient",
+          "type": "work",
+          "date": "600",
+          "by": { "en": "Anonymous Sasanian writers", "es": "Escritores sasánidas anónimos" },
+          "place": { "en": "Fars, Iran", "es": "Fars, Irán" },
+          "country": "IRN",
+          "text": {
+            "en": "A Middle Persian tale of the rise of Ardashir I, founder of the Sasanian Empire, written down by about the 6th or 7th century. In it, young Ardashir shows his worth at chovgan.",
+            "es": "Un relato en persa medio sobre el ascenso de Ardacher I, fundador del Imperio sasánida, puesto por escrito hacia los siglos VI o VII. En él, el joven Ardacher demuestra su valía en el chovgan."
+          },
+          "details": {
+            "en": "The Kārnāmag mixes history and legend. Ardashir, a young man from Fars, is sent to the court of the Parthian king Ardavan, where he proves better than the princes at riding, hunting, chess and chovgan, angers the king, escapes with a royal maid and finally overthrows the Parthians in 224. It is one of the oldest texts to mention the game by name, and it shows that skill at polo was seen as proof of royal blood. Ardashir’s own city, Ardashir-Khwarrah, near today’s Firuzabad, still has the ruins of his palaces.",
+            "es": "El Kārnāmag mezcla historia y leyenda. Ardacher, un joven de Fars, es enviado a la corte del rey parto Artabano, donde demuestra ser mejor que los príncipes cabalgando, cazando, en el ajedrez y en el chovgan; enoja al rey, huye con una doncella real y finalmente derroca a los partos en 224. Es uno de los textos más antiguos que nombran el juego, y muestra que la destreza en el polo se consideraba prueba de sangre real. La ciudad del propio Ardacher, Ardashir-Khwarrah, cerca de la actual Firuzabad, conserva todavía las ruinas de sus palacios."
+          },
+          "wiki": { "en": "Ardashir I", "es": "Ardacher I" }
+        },
+        {
+          "id": "shapur-ii",
+          "name": { "en": "Shapur II", "es": "Sapor II" },
+          "at": [44.5806, 33.0936],
+          "cat": "ancient",
+          "type": "person",
+          "date": "316",
+          "life": ["309", "379"],
+          "place": { "en": "Ctesiphon, Iraq", "es": "Ctesifonte, Irak" },
+          "country": "IRQ",
+          "text": {
+            "en": "The Sasanian king who reigned for 70 years, from his birth in 309 to 379. Polo histories say he learned the game at seven, a sign of how early princes were trained.",
+            "es": "El rey sasánida que reinó 70 años, desde su nacimiento en 309 hasta 379. Las historias del polo dicen que aprendió el juego a los siete años, señal de lo temprano que se entrenaba a los príncipes."
+          },
+          "details": {
+            "en": "Shapur II was crowned, according to tradition, even before he was born, and grew up to be one of the greatest Sasanian kings, fighting the Roman emperors Constantius II and Julian. The story of his learning polo as a child comes from later sources and cannot be checked, but it fits what is known of the Persian court, where riding, archery and chovgan were the core of a royal education. His capital, Ctesiphon, near today’s Baghdad, had wide grounds for games and parades.",
+            "es": "Según la tradición, Sapor II fue coronado incluso antes de nacer, y llegó a ser uno de los más grandes reyes sasánidas, en guerra con los emperadores romanos Constancio II y Juliano. La historia de que aprendió polo de niño viene de fuentes posteriores y no puede comprobarse, pero encaja con lo que se sabe de la corte persa, donde cabalgar, tirar con arco y jugar al chovgan eran la base de la educación real. Su capital, Ctesifonte, cerca de la actual Bagdad, tenía amplios terrenos para juegos y desfiles."
+          },
+          "wiki": { "en": "Shapur II", "es": "Sapor II" }
+        },
+        {
+          "id": "ctesiphon",
+          "name": { "en": "Ctesiphon", "es": "Ctesifonte" },
+          "at": [44.5803, 33.0933],
+          "cat": "ancient",
+          "type": "place",
+          "date": "224",
+          "until": "637",
+          "place": { "en": "Near Baghdad, Iraq", "es": "Cerca de Bagdad, Irak" },
+          "country": "IRQ",
+          "text": {
+            "en": "The Sasanian capital on the Tigris, whose palaces and open grounds saw royal polo. Its great brick arch, the Taq Kasra, still stands.",
+            "es": "La capital sasánida a orillas del Tigris, cuyos palacios y explanadas vieron el polo de los reyes. Su gran arco de ladrillo, el Taq Kasra, sigue en pie."
+          },
+          "details": {
+            "en": "From Ctesiphon the Sasanian kings ruled an empire from Mesopotamia to Central Asia. Envoys, hostages and merchants from Byzantium, Arabia, India and the steppe passed through its court, and they took its fashions home, among them the game of chovgan. The city fell to the Arab armies in 637, and its people and court culture passed to the new rulers; Baghdad, founded nearby in 762, would become the next great centre of the game.",
+            "es": "Desde Ctesifonte, los reyes sasánidas gobernaron un imperio que iba de Mesopotamia a Asia Central. Enviados, rehenes y comerciantes de Bizancio, Arabia, la India y la estepa pasaban por su corte, y se llevaban sus modas a casa, entre ellas el juego del chovgan. La ciudad cayó ante los ejércitos árabes en 637, y su gente y su cultura cortesana pasaron a los nuevos gobernantes; Bagdad, fundada cerca en 762, sería el siguiente gran centro del juego."
+          },
+          "wiki": { "en": "Ctesiphon", "es": "Ctesifonte" }
+        }
+      ]
+    },
+    {
+      "date": "709",
+      "title": { "en": "Polo at the Tang court", "es": "El polo en la corte Tang" },
+      "text": {
+        "en": "Polo reached China along the Silk Road and became a passion of the Tang court. In 709 or 710 a team of four led by the future Emperor Xuanzong beat a Tibetan team at Chang’an.",
+        "es": "El polo llegó a China por la Ruta de la Seda y se convirtió en una pasión de la corte Tang. En 709 o 710, un equipo de cuatro encabezado por el futuro emperador Xuanzong venció a un equipo tibetano en Chang’an."
+      },
+      "details": {
+        "en": "The game travelled east with the merchants, envoys and soldiers of the Silk Road; after the fall of the Sasanians in 651, members of the Persian royal family took refuge at the Tang court. The Chinese called it jiju, ‘striking the ball’. In 709 or 710, according to a Tang writer, Tibetan envoys who had come to escort Princess Jincheng to her marriage in Tibet played at the court of Emperor Zhongzong and beat the Chinese players; the young prince Li Longji, the future Emperor Xuanzong, then rode out with three companions against a Tibetan side of ten and won. Polo grounds were built inside palaces and in the capital’s wards, and a stone found at the Daming Palace in 1956 records a polo ground built there in 831. The tomb of Prince Li Xian, decorated in 706, has a famous mural of riders chasing the ball with curved sticks. Women played too: Tang tombs held pottery figures of women polo players, and court ladies played a gentler version on donkeys. The game was dangerous, and some emperors were obsessed with it: Xizong (reigned 873–888) boasted that if polo were an examination he would come first. From China, polo passed to Korea and Japan, where it was called dakyu.",
+        "es": "El juego viajó hacia el este con los comerciantes, enviados y soldados de la Ruta de la Seda; después de la caída de los sasánidas, en 651, miembros de la familia real persa se refugiaron en la corte Tang. Los chinos lo llamaron jiju, «golpear la pelota». En 709 o 710, según un escritor Tang, unos enviados tibetanos que habían venido a escoltar a la princesa Jincheng a su boda en el Tíbet jugaron en la corte del emperador Zhongzong y vencieron a los jugadores chinos; el joven príncipe Li Longji, futuro emperador Xuanzong, salió entonces con tres compañeros contra un equipo tibetano de diez y ganó. Se construyeron canchas de polo dentro de los palacios y en los barrios de la capital, y una piedra hallada en el Palacio Daming en 1956 registra una cancha construida allí en 831. La tumba del príncipe Li Xian, decorada en 706, tiene un famoso mural de jinetes que persiguen la pelota con palos curvos. También jugaban las mujeres: en las tumbas Tang había figuras de cerámica de mujeres jugando al polo, y las damas de la corte jugaban una versión más suave sobre burros. El juego era peligroso, y algunos emperadores se obsesionaron con él: Xizong (reinó de 873 a 888) se jactaba de que, si el polo fuera un examen, sacaría el primer puesto. Desde China, el polo pasó a Corea y a Japón, donde se lo llamó dakyu."
+      },
+      "camera": { "lon": 112, "lat": 35, "zoom": 3.8 },
+      "moves": [
+        {
+          "side": "silkroad",
+          "path": [[44.58, 33.09], [51.4, 35.7], [58.8, 36.2], [61.84, 37.66], [66.97, 39.65], [75.99, 39.47], [80.3, 41.2], [88.0, 42.9], [94.66, 40.14], [98.5, 39.7], [103.8, 36.06], [108.94, 34.26]],
+          "by": "land",
+          "icon": "🐎",
+          "label": { "en": "Along the Silk Road to Chang’an", "es": "Por la Ruta de la Seda hasta Chang’an" }
+        }
+      ],
+      "places": [
+        {
+          "id": "tang-polo",
+          "name": { "en": "Jiju, polo in Tang China", "es": "Jiju, el polo en la China Tang" },
+          "at": [108.9650, 34.2900],
+          "cat": "polo",
+          "type": "culture",
+          "date": "650",
+          "place": { "en": "Chang’an (Xi’an), China", "es": "Chang’an (Xi’an), China" },
+          "country": "CHN",
+          "text": {
+            "en": "Polo as played at the Tang court and by its soldiers, officials and women. The Daming Palace in Chang’an had its own polo ground, recorded on a stone of 831.",
+            "es": "El polo tal como se jugaba en la corte Tang y entre sus soldados, funcionarios y mujeres. El Palacio Daming de Chang’an tenía su propia cancha de polo, registrada en una piedra de 831."
+          },
+          "details": {
+            "en": "Chinese polo used a light ball, often painted, and sticks shaped like a crescent moon, and grounds were levelled and sometimes oiled to keep the dust down. Army officers played to train cavalry, and poets wrote verses on the game. Polo stayed popular under the Song and the Liao, Jin and Yuan dynasties of the north, and Ming emperors still watched it, but it faded under the Qing.",
+            "es": "El polo chino usaba una pelota liviana, a menudo pintada, y palos con forma de media luna, y las canchas se nivelaban y a veces se untaban con aceite para evitar el polvo. Los oficiales del ejército jugaban para entrenar a la caballería, y los poetas escribían versos sobre el juego. El polo siguió siendo popular bajo los Song y bajo las dinastías Liao, Jin y Yuan del norte, y los emperadores Ming todavía lo miraban, pero se apagó bajo los Qing."
+          },
+          "wiki": { "en": "Daming Palace", "es": "Palacio Daming" }
+        },
+        {
+          "id": "tang-tibet-polo-match",
+          "name": { "en": "The match against the Tibetans", "es": "El partido contra los tibetanos" },
+          "at": [108.9400, 34.2600],
+          "cat": "polo",
+          "type": "event",
+          "date": "709",
+          "place": { "en": "Chang’an (Xi’an), China", "es": "Chang’an (Xi’an), China" },
+          "country": "CHN",
+          "text": {
+            "en": "Tibetan envoys beat the Chinese at polo in Chang’an in 709 or 710; then Prince Li Longji, the future Emperor Xuanzong, and three companions beat a Tibetan side of ten.",
+            "es": "Unos enviados tibetanos vencieron a los chinos al polo en Chang’an en 709 o 710; luego el príncipe Li Longji, futuro emperador Xuanzong, y tres compañeros vencieron a un equipo tibetano de diez."
+          },
+          "details": {
+            "en": "The envoys had come to take Princess Jincheng to marry the Tibetan king, a match meant to keep peace between the two empires. The story is told by Feng Yan, a Tang writer of the 8th century. Li Longji reigned as Xuanzong from 712 to 756, the high point of the Tang dynasty, and remained a keen player. The match shows that the Tibetans, too, played polo well, and some historians think the game reached China partly through them.",
+            "es": "Los enviados habían venido a llevarse a la princesa Jincheng para casarla con el rey del Tíbet, una boda que debía mantener la paz entre los dos imperios. La historia la cuenta Feng Yan, un escritor Tang del siglo VIII. Li Longji reinó como Xuanzong de 712 a 756, el apogeo de la dinastía Tang, y siguió siendo un gran jugador. El partido muestra que los tibetanos también jugaban bien al polo, y algunos historiadores creen que el juego llegó a China en parte a través de ellos."
+          },
+          "wiki": { "en": "Emperor Xuanzong of Tang", "es": "Xuanzong" }
+        },
+        {
+          "id": "li-xian-polo-mural",
+          "name": { "en": "The polo mural of Prince Li Xian’s tomb", "es": "El mural de polo de la tumba del príncipe Li Xian" },
+          "at": [108.2280, 34.5520],
+          "cat": "polo",
+          "type": "work",
+          "date": "706",
+          "by": { "en": "Tang court painters", "es": "Pintores de la corte Tang" },
+          "place": { "en": "Qianling, Shaanxi, China; now in the Shaanxi History Museum, Xi’an", "es": "Qianling, Shaanxi, China; hoy en el Museo de Historia de Shaanxi, Xi’an" },
+          "country": "CHN",
+          "text": {
+            "en": "A wall painting of more than twenty riders playing polo, made for the tomb of Prince Li Xian near the Qianling mausoleum in 706. It is the finest early picture of the game.",
+            "es": "Una pintura mural de más de veinte jinetes jugando al polo, hecha para la tumba del príncipe Li Xian, cerca del mausoleo de Qianling, en 706. Es la mejor imagen antigua del juego."
+          },
+          "details": {
+            "en": "Li Xian, a son of Empress Wu Zetian, was forced to kill himself in exile in 684; when his family returned to power in 706 he was reburied with honour near his parents’ tomb at Qianling. The mural shows riders on galloping horses with knotted tails, sticks raised, one turning in the saddle to strike the ball. It was found when the tomb was excavated in 1971 and removed to the museum in Xi’an.",
+            "es": "Li Xian, hijo de la emperatriz Wu Zetian, fue obligado a quitarse la vida en el exilio en 684; cuando su familia volvió al poder, en 706, fue enterrado de nuevo con honores cerca de la tumba de sus padres en Qianling. El mural muestra jinetes en caballos al galope con las colas anudadas, con los palos en alto, y uno que se gira en la montura para golpear la pelota. Se encontró al excavar la tumba en 1971 y se trasladó al museo de Xi’an."
+          },
+          "wiki": { "en": "Qianling Mausoleum", "es": "Mausoleo de Qianling" }
+        },
+        {
+          "id": "tang-women-polo-players",
+          "name": { "en": "Tang figures of women polo players", "es": "Figuras Tang de mujeres jugando al polo" },
+          "at": [108.9537, 34.2246],
+          "cat": "polo",
+          "type": "work",
+          "date": "750",
+          "by": { "en": "Tang potters", "es": "Alfareros Tang" },
+          "place": { "en": "Xi’an, China, and museums around the world", "es": "Xi’an, China, y museos de todo el mundo" },
+          "country": "CHN",
+          "text": {
+            "en": "Painted pottery figures of women on horseback swinging polo sticks, buried in Tang tombs of the 8th century. Women of the court and of rich families played the game.",
+            "es": "Figuras de cerámica pintada de mujeres a caballo que blanden palos de polo, enterradas en tumbas Tang del siglo VIII. Las mujeres de la corte y de las familias ricas jugaban al juego."
+          },
+          "details": {
+            "en": "Tang women of the upper classes rode astride, wore trousers and men’s riding clothes, and took part in hunting and polo, more freely than women of later Chinese dynasties. Their figures, made to accompany the dead, show them leaning from the saddle in the middle of a stroke. Some court ladies played lüju, polo on donkeys, which was safer. Such figures are among the earliest images anywhere of women playing a team sport.",
+            "es": "Las mujeres Tang de clase alta montaban a horcajadas, usaban pantalones y ropa de montar de hombre, y participaban en la caza y el polo con más libertad que las mujeres de dinastías chinas posteriores. Sus figuras, hechas para acompañar a los muertos, las muestran inclinadas desde la montura en pleno golpe. Algunas damas de la corte jugaban al lüju, polo sobre burros, que era más seguro. Estas figuras están entre las imágenes más antiguas del mundo de mujeres practicando un deporte de equipo."
+          },
+          "wiki": { "en": "Shaanxi History Museum", "es": "Museo de Historia de Shaanxi" }
+        },
+        {
+          "id": "dakyu",
+          "name": { "en": "Dakyu, Japanese polo", "es": "Dakyu, el polo japonés" },
+          "at": [135.8480, 34.6810],
+          "cat": "polo",
+          "type": "culture",
+          "date": "727",
+          "place": { "en": "Nara, Japan", "es": "Nara, Japón" },
+          "country": "JPN",
+          "text": {
+            "en": "The Japanese form of polo, taken from Tang China in the 8th century. Players scoop the ball with a small net on a stick; it is still played at a few shrines and by the Imperial Household.",
+            "es": "La forma japonesa del polo, tomada de la China Tang en el siglo VIII. Los jugadores recogen la pelota con una pequeña red en la punta de un palo; todavía se juega en algunos santuarios y en la Casa Imperial."
+          },
+          "details": {
+            "en": "An early record in the Man’yōshū, the oldest collection of Japanese poetry, tells of young nobles playing dakyu in the Kasuga fields of Nara in 727, when a sudden storm broke and they were punished for leaving the palace unguarded. The game was revived by the shogun Tokugawa Yoshimune in the 18th century as cavalry training. In dakyu the ball is not struck but scooped up and thrown into a goal, so it is a cousin rather than a copy of polo.",
+            "es": "Un registro temprano del Man’yōshū, la colección de poesía japonesa más antigua, cuenta que unos jóvenes nobles jugaban al dakyu en los campos de Kasuga, en Nara, en 727, cuando estalló una tormenta repentina y fueron castigados por dejar el palacio sin guardia. El shogún Tokugawa Yoshimune revivió el juego en el siglo XVIII como entrenamiento de caballería. En el dakyu, la pelota no se golpea sino que se recoge y se lanza a una meta, así que es un primo del polo más que una copia."
+          },
+          "wiki": { "en": "Dakyu", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "913-06-06",
+      "title": { "en": "Tzykanion in Constantinople", "es": "El tzykanion en Constantinopla" },
+      "text": {
+        "en": "The Byzantines took up polo as tzykanion and built a ground for it in the Great Palace of Constantinople. In 913 Emperor Alexander died after a game, and in 1238 an emperor of Trebizond was killed playing.",
+        "es": "Los bizantinos adoptaron el polo con el nombre de tzykanion y le construyeron una cancha en el Gran Palacio de Constantinopla. En 913, el emperador Alejandro murió después de un partido, y en 1238 un emperador de Trebisonda murió jugando."
+      },
+      "details": {
+        "en": "Polo reached the Eastern Roman Empire from Persia, its great rival and neighbour, and the Greek name, tzykanion, comes from the Persian chovgan. Emperor Theodosius II (408–450) built a tzykanisterion, a polo ground, inside the Great Palace of Constantinople, and later emperors rebuilt and enlarged it. In the 12th century the historian John Kinnamos described the game: two teams of riders, a leather ball about the size of an apple, and long sticks ending in a broad, rounded head strung with a net of gut. It was the sport of emperors and courtiers, and it could be deadly. Emperor Alexander, who reigned for only a year, collapsed after playing tzykanion in the summer heat and died on 6 June 913. Manuel I Komnenos (1143–1180) was badly hurt when his horse fell on him during a game. In 1238 John I Axouchos, emperor of Trebizond on the Black Sea, was thrown from his horse while playing and killed. The Crusaders and the peoples of the Caucasus knew the game too, but it did not take root in western Europe.",
+        "es": "El polo llegó al Imperio romano de Oriente desde Persia, su gran rival y vecino, y el nombre griego, tzykanion, viene del persa chovgan. El emperador Teodosio II (408-450) construyó un tzykanisterion, una cancha de polo, dentro del Gran Palacio de Constantinopla, y emperadores posteriores la reconstruyeron y ampliaron. En el siglo XII, el historiador Juan Cinamo describió el juego: dos equipos de jinetes, una pelota de cuero del tamaño de una manzana y palos largos que terminaban en una cabeza ancha y redondeada, con una red de tripa. Era el deporte de los emperadores y los cortesanos, y podía ser mortal. El emperador Alejandro, que reinó solo un año, se desplomó después de jugar al tzykanion con el calor del verano y murió el 6 de junio de 913. Manuel I Comneno (1143-1180) resultó gravemente herido cuando su caballo cayó sobre él durante un partido. En 1238, Juan I Axuch, emperador de Trebisonda, a orillas del mar Negro, cayó del caballo mientras jugaba y murió. Los cruzados y los pueblos del Cáucaso también conocieron el juego, pero no echó raíces en Europa occidental."
+      },
+      "camera": { "lon": 34, "lat": 40, "zoom": 5 },
+      "moves": [
+        {
+          "side": "silkroad",
+          "path": [[44.58, 33.09], [43.1, 36.3], [39.0, 37.0], [35.3, 37.0], [32.5, 37.9], [29.5, 40.0], [28.97, 41.01]],
+          "by": "land",
+          "icon": "🐎",
+          "label": { "en": "From Persia to Byzantium", "es": "De Persia a Bizancio" }
+        }
+      ],
+      "places": [
+        {
+          "id": "tzykanisterion",
+          "name": { "en": "The tzykanisterion of the Great Palace", "es": "El tzykanisterion del Gran Palacio" },
+          "at": [28.9770, 41.0050],
+          "cat": "polo",
+          "type": "site",
+          "date": "425",
+          "place": { "en": "Great Palace of Constantinople, Istanbul, Turkey", "es": "Gran Palacio de Constantinopla, Estambul, Turquía" },
+          "country": "TUR",
+          "text": {
+            "en": "The polo ground built by Emperor Theodosius II inside the Great Palace of Constantinople in the 5th century, rebuilt by later emperors. Nothing of it can be seen today.",
+            "es": "La cancha de polo construida por el emperador Teodosio II dentro del Gran Palacio de Constantinopla en el siglo V, reconstruida por emperadores posteriores. Hoy no se ve nada de ella."
+          },
+          "details": {
+            "en": "The Great Palace spread down the slope from the Hippodrome to the Sea of Marmara, a city of halls, churches and gardens. The polo ground lay among them, close enough for the emperor to play with his guards and courtiers. Basil I, in the 9th century, is said to have rebuilt it on a grander scale. The palace fell into ruin after the Fourth Crusade in 1204, and today its site lies under the Sultanahmet district, near the Blue Mosque.",
+            "es": "El Gran Palacio bajaba por la ladera desde el Hipódromo hasta el mar de Mármara, una ciudad de salones, iglesias y jardines. La cancha de polo estaba entre ellos, lo bastante cerca como para que el emperador jugara con sus guardias y cortesanos. Se dice que Basilio I, en el siglo IX, la reconstruyó a mayor escala. El palacio quedó en ruinas después de la Cuarta Cruzada, en 1204, y hoy su lugar está bajo el barrio de Sultanahmet, cerca de la Mezquita Azul."
+          },
+          "wiki": { "en": "Great Palace of Constantinople", "es": "Gran Palacio de Constantinopla" }
+        },
+        {
+          "id": "emperor-alexander-913",
+          "name": { "en": "Emperor Alexander", "es": "El emperador Alejandro" },
+          "at": [28.9760, 41.0065],
+          "cat": "polo",
+          "type": "person",
+          "date": "913-06-06",
+          "life": ["870", "913-06-06"],
+          "place": { "en": "Constantinople (Istanbul), Turkey", "es": "Constantinopla (Estambul), Turquía" },
+          "country": "TUR",
+          "text": {
+            "en": "The Byzantine emperor who ruled alone for just over a year and died on 6 June 913, after collapsing during or after a game of tzykanion, played after a heavy meal in the heat.",
+            "es": "El emperador bizantino que reinó solo durante poco más de un año y murió el 6 de junio de 913, tras desplomarse durante o después de un partido de tzykanion, jugado después de una comida copiosa y con calor."
+          },
+          "details": {
+            "en": "Alexander was the younger son of Basil I and shared the throne for years with his brother Leo VI. When Leo died in 912 he took power, dismissed his brother’s ministers and picked a quarrel with the Bulgarians. The chroniclers, who disliked him, said he died of exhaustion or a stroke after playing tzykanion. His nephew, the young Constantine VII, succeeded him.",
+            "es": "Alejandro era el hijo menor de Basilio I y compartió el trono durante años con su hermano León VI. Cuando León murió, en 912, tomó el poder, destituyó a los ministros de su hermano y provocó un conflicto con los búlgaros. Los cronistas, que no lo querían, dijeron que murió de agotamiento o de un ataque después de jugar al tzykanion. Lo sucedió su sobrino, el joven Constantino VII."
+          },
+          "wiki": { "en": "Alexander (Byzantine emperor)", "es": "Alejandro (emperador bizantino)" }
+        },
+        {
+          "id": "john-i-trebizond-1238",
+          "name": { "en": "Death of John I of Trebizond, 1238", "es": "La muerte de Juan I de Trebisonda, 1238" },
+          "at": [39.7178, 41.0027],
+          "cat": "polo",
+          "type": "event",
+          "date": "1238",
+          "place": { "en": "Trebizond (Trabzon), Turkey", "es": "Trebisonda (Trabzon), Turquía" },
+          "country": "TUR",
+          "text": {
+            "en": "John I Axouchos, emperor of Trebizond, was killed in 1238 when he fell from his horse during a game of tzykanion. Polo’s dangers were well known in the Middle Ages.",
+            "es": "Juan I Axuch, emperador de Trebisonda, murió en 1238 al caer de su caballo durante un partido de tzykanion. Los peligros del polo eran bien conocidos en la Edad Media."
+          },
+          "details": {
+            "en": "The Empire of Trebizond was a small Greek state on the southern shore of the Black Sea, founded in 1204 by members of the Komnenos family after the Crusaders took Constantinople. Its rulers kept the customs of the Byzantine court, polo among them. John I reigned for only three years. Several medieval rulers, from Byzantium to Delhi, died in polo accidents, a reminder that the game was a rough training for war.",
+            "es": "El Imperio de Trebisonda era un pequeño Estado griego en la costa sur del mar Negro, fundado en 1204 por miembros de la familia Comneno después de que los cruzados tomaran Constantinopla. Sus gobernantes conservaron las costumbres de la corte bizantina, entre ellas el polo. Juan I reinó solo tres años. Varios gobernantes medievales, de Bizancio a Delhi, murieron en accidentes de polo, un recordatorio de que el juego era un duro entrenamiento para la guerra."
+          },
+          "wiki": { "en": "John I of Trebizond", "es": "Juan I de Trebisonda" }
+        }
+      ]
+    },
+    {
+      "date": "1210",
+      "title": { "en": "Poets and sultans", "es": "Poetas y sultanes" },
+      "text": {
+        "en": "Ferdowsi’s Shahnameh (1010) is full of royal polo, and Nizami’s Shirin plays with her ladies against King Khosrow. In 1210 Qutb ud-Din Aibak, first sultan of Delhi, died in a fall at polo in Lahore.",
+        "es": "El Shahnameh de Ferdousí (1010) está lleno de polo real, y la Shirin de Nezamí juega con sus damas contra el rey Cosroes. En 1210, Qutb ud-Din Aibak, primer sultán de Delhi, murió en una caída jugando al polo en Lahore."
+      },
+      "details": {
+        "en": "After the Arab conquest of Persia, polo became the game of caliphs, emirs and sultans across the Islamic world. Persian poets made it a symbol of kingship and of life itself, with the ball tossed by fate. In the Shahnameh, the ‘Book of Kings’, which Ferdowsi finished in 1010, the hero Siyavash, a refugee at the court of the Turanian king Afrasiyab, outplays the Turanians at polo and strikes the ball so high it seems to vanish towards the moon. In Khosrow and Shirin, written by Nizami of Ganja in about 1180, the Armenian princess Shirin and her ladies ride out to play polo against King Khosrow and his men, one of the oldest descriptions of women playing. In Egypt and Syria the Mamluk sultans kept a polo master, the jukandar, and played on great maidans in Cairo. Turkic and Persian-speaking conquerors carried the game to India as chaugan. Qutb ud-Din Aibak, a former enslaved soldier from Central Asia who became the first sultan of Delhi in 1206, died in Lahore in 1210 when his horse fell on him during a game. His tomb stands in Lahore’s Anarkali bazaar.",
+        "es": "Después de la conquista árabe de Persia, el polo se convirtió en el juego de califas, emires y sultanes de todo el mundo islámico. Los poetas persas lo hicieron símbolo de la realeza y de la vida misma, con la pelota llevada de aquí para allá por el destino. En el Shahnameh, el «Libro de los Reyes», que Ferdousí terminó en 1010, el héroe Siyavash, refugiado en la corte del rey turanio Afrasiab, supera a los turanios al polo y golpea la pelota tan alto que parece desaparecer hacia la luna. En Josrow y Shirin, escrito por Nezamí de Ganja hacia 1180, la princesa armenia Shirin y sus damas salen a caballo a jugar al polo contra el rey Cosroes y sus hombres, una de las descripciones más antiguas de mujeres jugando. En Egipto y Siria, los sultanes mamelucos tenían un maestro de polo, el jukandar, y jugaban en grandes maidanes en El Cairo. Conquistadores turcos y de habla persa llevaron el juego a la India con el nombre de chaugan. Qutb ud-Din Aibak, un antiguo soldado esclavizado de Asia Central que se convirtió en el primer sultán de Delhi en 1206, murió en Lahore en 1210 cuando su caballo cayó sobre él durante un partido. Su tumba está en el bazar de Anarkali, en Lahore."
+      },
+      "camera": { "lon": 62, "lat": 34, "zoom": 3.8 },
+      "moves": [
+        {
+          "side": "silkroad",
+          "path": [[59.51, 36.46], [62.2, 34.35], [65.7, 31.6], [68.42, 33.55], [71.5, 34.0], [74.31, 31.58], [77.21, 28.63]],
+          "by": "land",
+          "icon": "🐎",
+          "label": { "en": "Chaugan comes to India", "es": "El chaugan llega a la India" }
+        }
+      ],
+      "places": [
+        {
+          "id": "shahnameh",
+          "name": { "en": "The Shahnameh", "es": "El Shahnameh" },
+          "at": [59.5130, 36.4630],
+          "cat": "ancient",
+          "type": "work",
+          "date": "1010",
+          "by": { "en": "Ferdowsi", "es": "Ferdousí" },
+          "place": { "en": "Tus, near Mashhad, Iran", "es": "Tus, cerca de Mashhad, Irán" },
+          "country": "IRN",
+          "text": {
+            "en": "The Persian ‘Book of Kings’, an epic of some 50,000 couplets completed by Ferdowsi in 1010. Its heroes and kings play polo to prove their worth, as Siyavash does at Afrasiyab’s court.",
+            "es": "El «Libro de los Reyes» persa, una epopeya de unos 50 000 dísticos que Ferdousí terminó en 1010. Sus héroes y reyes juegan al polo para demostrar su valía, como Siyavash en la corte de Afrasiab."
+          },
+          "details": {
+            "en": "Ferdowsi spent about thirty years telling the history of Iran from the creation of the world to the Arab conquest. Polo appears again and again: princes are tested on the polo ground, and matches between Iranians and Turanians stand in for war. Illustrated copies of the Shahnameh, made for later shahs and sultans, are full of polo scenes, among them some of the finest Persian miniatures. The poem is still recited in Iran, and Ferdowsi’s tomb at Tus is a place of pilgrimage.",
+            "es": "Ferdousí pasó unos treinta años contando la historia de Irán desde la creación del mundo hasta la conquista árabe. El polo aparece una y otra vez: los príncipes se ponen a prueba en la cancha, y los partidos entre iraníes y turanios reemplazan a la guerra. Las copias ilustradas del Shahnameh, hechas para sahs y sultanes posteriores, están llenas de escenas de polo, entre ellas algunas de las mejores miniaturas persas. El poema todavía se recita en Irán, y la tumba de Ferdousí en Tus es un lugar de peregrinación."
+          },
+          "wiki": { "en": "Shahnameh", "es": "Shahnameh" }
+        },
+        {
+          "id": "khosrow-and-shirin",
+          "name": { "en": "Khosrow and Shirin", "es": "Josrow y Shirin" },
+          "at": [46.3606, 40.6828],
+          "cat": "polo",
+          "type": "work",
+          "date": "1180",
+          "by": { "en": "Nizami Ganjavi", "es": "Nezamí Ganyaví" },
+          "place": { "en": "Ganja, Azerbaijan", "es": "Ganja, Azerbaiyán" },
+          "country": "AZE",
+          "text": {
+            "en": "A Persian romance written by Nizami in about 1180, in which the princess Shirin and her ladies play polo against King Khosrow II and his courtiers. Painters loved the scene.",
+            "es": "Un romance persa escrito por Nezamí hacia 1180, en el que la princesa Shirin y sus damas juegan al polo contra el rey Cosroes II y sus cortesanos. A los pintores les encantaba la escena."
+          },
+          "details": {
+            "en": "Nizami, who lived all his life in Ganja, in today’s Azerbaijan, told the love story of the Sasanian king Khosrow II (reigned 590–628) and the Armenian princess Shirin. In the polo scene, the women ride as boldly as the men and the match ends in a draw of hearts. Persian and Mughal artists painted it many times, giving us pictures of women polo players from the 15th to the 17th centuries.",
+            "es": "Nezamí, que vivió toda su vida en Ganja, en el actual Azerbaiyán, contó la historia de amor del rey sasánida Cosroes II (reinó de 590 a 628) y la princesa armenia Shirin. En la escena del polo, las mujeres cabalgan con tanta audacia como los hombres, y el partido termina en un empate de corazones. Los artistas persas y mogoles la pintaron muchas veces, y nos dejaron imágenes de mujeres jugando al polo de los siglos XV a XVII."
+          },
+          "wiki": { "en": "Khosrow and Shirin", "es": "Josrow y Shirin" }
+        },
+        {
+          "id": "qutb-ud-din-aibak",
+          "name": { "en": "Qutb ud-Din Aibak", "es": "Qutb ud-Din Aibak" },
+          "at": [74.3110, 31.5640],
+          "cat": "polo",
+          "type": "person",
+          "date": "1210",
+          "life": ["1150", "1210"],
+          "place": { "en": "Lahore, Pakistan", "es": "Lahore, Pakistán" },
+          "country": "PAK",
+          "text": {
+            "en": "The first sultan of Delhi (1206–1210), a former enslaved soldier, who died in Lahore in 1210 when his horse fell on him during a game of chaugan, or polo.",
+            "es": "El primer sultán de Delhi (1206-1210), un antiguo soldado esclavizado, que murió en Lahore en 1210 cuando su caballo cayó sobre él durante un partido de chaugan, el polo."
+          },
+          "details": {
+            "en": "Aibak was born in Central Asia, sold as a boy and rose in the service of the Ghurid sultan Muhammad of Ghor, who left him in charge of his Indian conquests. After his master’s death he ruled as sultan and began the Qutb Minar in Delhi. The saddle pommel is said to have pierced his chest when his horse fell. His death shows how firmly polo had become part of the Turkic and Persian courts that ruled northern India.",
+            "es": "Aibak nació en Asia Central, fue vendido de niño y ascendió al servicio del sultán gúrida Muhammad de Ghor, que lo dejó a cargo de sus conquistas en la India. Después de la muerte de su amo gobernó como sultán y comenzó el Qutb Minar de Delhi. Se dice que el arzón de la montura le atravesó el pecho cuando cayó su caballo. Su muerte muestra lo arraigado que estaba el polo en las cortes turcas y persas que gobernaban el norte de la India."
+          },
+          "wiki": { "en": "Qutb ud-Din Aibak", "es": "Qutb-ud-din Aibak" }
+        }
+      ]
+    },
+    {
+      "date": "1598",
+      "title": { "en": "Isfahan and the Mughals", "es": "Isfahán y los mogoles" },
+      "text": {
+        "en": "Shah Abbas I laid out Isfahan’s great square, Naqsh-e Jahan, with stone goalposts for polo, which still stand. In India the Mughal emperor Akbar played polo, even at night with a burning ball.",
+        "es": "El sah Abás I trazó la gran plaza de Isfahán, Naqsh-e Jahan, con postes de piedra para el polo, que siguen en pie. En la India, el emperador mogol Akbar jugaba al polo, incluso de noche con una pelota en llamas."
+      },
+      "details": {
+        "en": "In the 16th and 17th centuries polo was the game of two great Muslim empires. Shah Abbas I of Persia (reigned 1588–1629) moved his capital to Isfahan in 1598 and built at its heart the Naqsh-e Jahan Square, ‘Image of the World’, about 560 metres long and 160 metres wide. Around it stand two-storey arcades of shops, the Shah Mosque, the Sheikh Lotfollah Mosque, the gate of the great bazaar and the Ali Qapu palace, from whose high terrace the shah and his guests watched polo, horse races and parades. The stone goalposts at each end of the square are still there. In India, polo had come with the Delhi sultans, and the Mughal emperors loved it. Akbar (reigned 1556–1605) played often; his minister and chronicler Abu’l-Fazl, in the Ain-i-Akbari, describes the rules of chaugan and says Akbar played at night with balls of palas wood that were set alight so that they could be seen. Polo also flourished among the Rajput princes. As the Mughal Empire weakened in the 18th century, the game faded in the Indian plains and survived in the hills of the far north-east and north-west: in Manipur, and in Baltistan, Gilgit and Chitral.",
+        "es": "En los siglos XVI y XVII, el polo era el juego de dos grandes imperios musulmanes. El sah Abás I de Persia (reinó de 1588 a 1629) trasladó su capital a Isfahán en 1598 y construyó en su centro la plaza de Naqsh-e Jahan, «Imagen del mundo», de unos 560 metros de largo y 160 de ancho. A su alrededor se levantan arcadas de tiendas de dos pisos, la Mezquita del Sah, la Mezquita del jeque Lotfollah, la puerta del gran bazar y el palacio de Alí Qapú, desde cuya alta terraza el sah y sus invitados miraban el polo, las carreras de caballos y los desfiles. Los postes de piedra que servían de arcos en cada extremo de la plaza siguen allí. En la India, el polo había llegado con los sultanes de Delhi, y los emperadores mogoles lo adoraban. Akbar (reinó de 1556 a 1605) jugaba a menudo; su ministro y cronista Abu’l-Fazl, en el Ain-i-Akbari, describe las reglas del chaugan y cuenta que Akbar jugaba de noche con pelotas de madera de palas a las que se prendía fuego para poder verlas. El polo también floreció entre los príncipes rajputs. A medida que el Imperio mogol se debilitaba en el siglo XVIII, el juego se apagó en las llanuras de la India y sobrevivió en las montañas del extremo noreste y noroeste: en Manipur, y en Baltistán, Gilgit y Chitral."
+      },
+      "camera": { "lon": 65, "lat": 30, "zoom": 3.8 },
+      "places": [
+        {
+          "id": "naqsh-e-jahan-square",
+          "name": { "en": "Naqsh-e Jahan Square", "es": "Plaza de Naqsh-e Jahan" },
+          "at": [51.6777, 32.6575],
+          "cat": "polo",
+          "type": "site",
+          "date": "1598",
+          "end": "1629",
+          "place": { "en": "Isfahan, Iran", "es": "Isfahán, Irán" },
+          "country": "IRN",
+          "whs": 115,
+          "text": {
+            "en": "The great square of Isfahan, built by Shah Abbas I from 1598, about 560 by 160 metres. Its stone polo goalposts still stand at each end: one of the oldest polo grounds in the world.",
+            "es": "La gran plaza de Isfahán, construida por el sah Abás I desde 1598, de unos 560 por 160 metros. Sus postes de piedra para el polo siguen en pie en cada extremo: una de las canchas de polo más antiguas del mundo."
+          },
+          "details": {
+            "en": "The square was the stage of Safavid Persia: markets by day, polo, archery and festivals on great occasions. Foreign visitors described the shah playing with his nobles while musicians played from the gatehouses. It became a World Heritage site in 1979, as Meidan Emam. Today the square is a garden with pools and paths, but the two pairs of stone goalposts mark where the matches were played, and polo has occasionally been played there again for festivals.",
+            "es": "La plaza era el escenario de la Persia safávida: mercados de día, y polo, tiro con arco y fiestas en las grandes ocasiones. Los visitantes extranjeros describieron al sah jugando con sus nobles mientras los músicos tocaban desde los portales. Fue declarada Patrimonio de la Humanidad en 1979, con el nombre de Meidan Emam. Hoy la plaza es un jardín con estanques y senderos, pero los dos pares de postes de piedra marcan dónde se jugaban los partidos, y en ocasiones se ha vuelto a jugar al polo allí en algunas fiestas."
+          },
+          "facts": [
+            { "label": { "en": "Size", "es": "Tamaño" }, "value": { "en": "About 560 × 160 metres", "es": "Unos 560 × 160 metros" } }
+          ],
+          "wiki": { "en": "Naqsh-e Jahan Square", "es": "Plaza de Naqsh-e Jahan" }
+        },
+        {
+          "id": "abbas-the-great",
+          "name": { "en": "Shah Abbas I", "es": "Abás I el Grande" },
+          "at": [51.6756, 32.6573],
+          "cat": "polo",
+          "type": "person",
+          "date": "1598",
+          "life": ["1571-01-27", "1629-01-19"],
+          "place": { "en": "Isfahan, Iran", "es": "Isfahán, Irán" },
+          "country": "IRN",
+          "text": {
+            "en": "The Safavid shah of Persia (1588–1629) who made Isfahan his capital and built the Naqsh-e Jahan Square, where he watched and played polo from the Ali Qapu palace.",
+            "es": "El sah safávida de Persia (1588-1629) que hizo de Isfahán su capital y construyó la plaza de Naqsh-e Jahan, donde miraba y jugaba al polo desde el palacio de Alí Qapú."
+          },
+          "details": {
+            "en": "Abbas strengthened Persia against the Ottomans and the Uzbeks, built a standing army, and brought Armenian merchants and craftsmen to Isfahan, which grew into one of the great cities of the world. He was also ruthless, blinding or killing members of his own family whom he feared. Polo was part of the royal display he staged in his new square, together with hunts, races and receptions for foreign envoys.",
+            "es": "Abás fortaleció Persia frente a los otomanos y los uzbekos, formó un ejército permanente y llevó comerciantes y artesanos armenios a Isfahán, que creció hasta ser una de las grandes ciudades del mundo. También fue despiadado: cegó o mató a miembros de su propia familia a los que temía. El polo formaba parte del espectáculo real que montaba en su nueva plaza, junto con cacerías, carreras y recepciones para enviados extranjeros."
+          },
+          "wiki": { "en": "Abbas the Great", "es": "Abás el Grande" }
+        },
+        {
+          "id": "akbar",
+          "name": { "en": "Akbar", "es": "Akbar" },
+          "at": [77.6610, 27.0940],
+          "cat": "polo",
+          "type": "person",
+          "date": "1580",
+          "life": ["1542-10-15", "1605-10-27"],
+          "place": { "en": "Fatehpur Sikri, India", "es": "Fatehpur Sikri, India" },
+          "country": "IND",
+          "text": {
+            "en": "The Mughal emperor (1556–1605) who loved chaugan and played it even at night, with glowing balls of palas wood. His court chronicle describes the game in detail.",
+            "es": "El emperador mogol (1556-1605) que adoraba el chaugan y lo jugaba incluso de noche, con pelotas encendidas de madera de palas. La crónica de su corte describe el juego con detalle."
+          },
+          "details": {
+            "en": "Akbar, grandson of Babur, the founder of the Mughal dynasty, ruled most of northern India and built a new capital at Fatehpur Sikri. He used polo, like hunting, to test and train his nobles, and he is said to have judged men’s character by how they played. The burning balls of palas, a light wood that smoulders slowly, let games go on after dark. His court artists painted polo scenes in the margins of manuscripts.",
+            "es": "Akbar, nieto de Babur, el fundador de la dinastía mogol, gobernó casi todo el norte de la India y construyó una nueva capital en Fatehpur Sikri. Usaba el polo, como la caza, para poner a prueba y entrenar a sus nobles, y se dice que juzgaba el carácter de los hombres por su forma de jugar. Las pelotas en llamas de palas, una madera liviana que arde despacio, permitían seguir jugando después de oscurecer. Sus pintores de corte pintaban escenas de polo en los márgenes de los manuscritos."
+          },
+          "wiki": { "en": "Akbar", "es": "Akbar" }
+        },
+        {
+          "id": "ain-i-akbari",
+          "name": { "en": "The Ain-i-Akbari", "es": "El Ain-i-Akbari" },
+          "at": [74.3141, 31.5880],
+          "cat": "polo",
+          "type": "work",
+          "date": "1598",
+          "by": { "en": "Abu’l-Fazl", "es": "Abu’l-Fazl" },
+          "place": { "en": "Akbar’s court, Lahore, Pakistan", "es": "La corte de Akbar, Lahore, Pakistán" },
+          "country": "PAK",
+          "text": {
+            "en": "The ‘Institutes of Akbar’, a description of the Mughal empire written by Abu’l-Fazl in the 1590s. Its chapter on chaugan gives the rules of polo as played at Akbar’s court.",
+            "es": "Los «Institutos de Akbar», una descripción del Imperio mogol escrita por Abu’l-Fazl en la década de 1590. Su capítulo sobre el chaugan da las reglas del polo tal como se jugaba en la corte de Akbar."
+          },
+          "details": {
+            "en": "The Ain-i-Akbari is part of the Akbarnama, the official history of Akbar’s reign, and covers everything from taxes and coins to the imperial kitchens. On polo it describes teams of ten players, changes of horses, the role of the emperor, and the burning balls for night games. It was written while Akbar’s court was based at Lahore, from 1585 to 1598, and it is one of the fullest descriptions of polo before modern times.",
+            "es": "El Ain-i-Akbari forma parte del Akbarnama, la historia oficial del reinado de Akbar, y abarca desde los impuestos y las monedas hasta las cocinas imperiales. Sobre el polo describe equipos de diez jugadores, los cambios de caballo, el papel del emperador y las pelotas en llamas para los partidos nocturnos. Se escribió cuando la corte de Akbar estaba en Lahore, de 1585 a 1598, y es una de las descripciones más completas del polo antes de la época moderna."
+          },
+          "wiki": { "en": "Ain-i-Akbari", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1606",
+      "title": { "en": "Sagol kangjei in Manipur", "es": "El sagol kangjei en Manipur" },
+      "text": {
+        "en": "In the kingdom of Manipur polo, sagol kangjei, was everyone’s game as well as the king’s, played seven a side on small, tough ponies. The royal chronicle first mentions it in 1606.",
+        "es": "En el reino de Manipur, el polo, sagol kangjei, era el juego de todos además del juego del rey, jugado de a siete por bando en ponis pequeños y resistentes. La crónica real lo menciona por primera vez en 1606."
+      },
+      "details": {
+        "en": "In the hill-ringed valley of Manipur, between India and Burma, polo was not only a royal sport. Sagol kangjei, from sagol, ‘pony’, and kangjei, ‘stick’, was played by nobles and villagers alike, seven a side, on Manipuri ponies only about 12 hands high, with cane sticks and a ball of bamboo root. There were no goalposts: a goal was scored by driving the ball over the opponents’ end line, and a game went to an agreed number of goals, such as 13 or 17, not a fixed time. Meitei tradition gives it a divine origin: Marjing, a horse-riding god, is its patron, oral tradition tells of a game among the friends of King Nongda Lairen Pakhangba in 33 AD, and a treatise, the Kangjeirol, says King Kangba began it. The royal chronicle, the Cheitharol Kumbaba, first mentions polo in 1606, under King Khagemba. In 1819 a Burmese invasion began seven years of devastation, and many Manipuris fled to Cachar and Sylhet, where they kept playing. There, a generation later, British officers would see the game. The Mapal Kangjeibung in Imphal is claimed as the oldest polo ground in the world still in use.",
+        "es": "En el valle de Manipur, rodeado de montañas, entre la India y Birmania, el polo no era solo un deporte real. El sagol kangjei, de sagol, «poni», y kangjei, «palo», lo jugaban por igual nobles y aldeanos, de a siete por bando, en ponis de Manipur de apenas unos 12 palmos de alzada, con palos de caña y una pelota de raíz de bambú. No había arcos: se marcaba un gol llevando la pelota más allá de la línea de fondo rival, y un partido se jugaba hasta un número de goles acordado, como 13 o 17, no durante un tiempo fijo. La tradición meitei le da un origen divino: Marjing, un dios jinete, es su patrono; la tradición oral habla de un partido entre los amigos del rey Nongda Lairen Pakhangba en el año 33, y un tratado, el Kangjeirol, dice que lo inició el rey Kangba. La crónica real, el Cheitharol Kumbaba, menciona el polo por primera vez en 1606, bajo el rey Khagemba. En 1819, una invasión birmana dio comienzo a siete años de devastación, y muchos manipuríes huyeron a Cachar y a Sylhet, donde siguieron jugando. Allí, una generación después, lo verían los oficiales británicos. El Mapal Kangjeibung de Imfal se presenta como la cancha de polo más antigua del mundo todavía en uso."
+      },
+      "camera": { "lon": 93.6, "lat": 24.8, "zoom": 7 },
+      "places": [
+        {
+          "id": "sagol-kangjei",
+          "name": { "en": "Sagol kangjei", "es": "Sagol kangjei" },
+          "at": [93.9368, 24.8170],
+          "cat": "polo",
+          "type": "culture",
+          "date": "1606",
+          "place": { "en": "Imphal, Manipur, India", "es": "Imfal, Manipur, India" },
+          "country": "IND",
+          "text": {
+            "en": "The traditional polo of the Meitei people of Manipur, seven a side on Manipuri ponies, with no goalposts. British officers learned it here, and modern polo grew from it.",
+            "es": "El polo tradicional del pueblo meitei de Manipur, de a siete por bando en ponis de Manipur y sin arcos. Los oficiales británicos lo aprendieron aquí, y de él nació el polo moderno."
+          },
+          "details": {
+            "en": "Players wore protective guards on their legs, and the ponies were decorated for festivals. The game was played on open grounds at the royal palace of Kangla and in villages, and the best players were honoured by the king. Sagol kangjei is still played in Manipur, alongside modern polo, and since 2022 there has been a championship for the traditional game. A giant statue of a polo player on horseback, representing Marjing, stands on a hill at Heingang, near Imphal.",
+            "es": "Los jugadores usaban protecciones en las piernas, y los ponis se adornaban para las fiestas. El juego se practicaba en explanadas del palacio real de Kangla y en las aldeas, y el rey honraba a los mejores jugadores. El sagol kangjei se sigue jugando en Manipur, junto al polo moderno, y desde 2022 hay un campeonato del juego tradicional. Una estatua gigante de un jugador de polo a caballo, que representa a Marjing, se alza en una colina de Heingang, cerca de Imfal."
+          },
+          "facts": [
+            { "label": { "en": "Players", "es": "Jugadores" }, "value": { "en": "Seven a side", "es": "Siete por bando" } },
+            { "label": { "en": "The name", "es": "El nombre" }, "value": { "en": "Sagol, ‘pony’; kangjei, ‘stick’", "es": "Sagol, «poni»; kangjei, «palo»" } }
+          ],
+          "wiki": { "en": "Sagol Kangjei", "es": "" }
+        },
+        {
+          "id": "cheitharol-kumbaba",
+          "name": { "en": "The Cheitharol Kumbaba", "es": "El Cheitharol Kumbaba" },
+          "at": [93.9410, 24.8090],
+          "cat": "polo",
+          "type": "work",
+          "date": "1606",
+          "by": { "en": "The royal chroniclers of Manipur", "es": "Los cronistas reales de Manipur" },
+          "place": { "en": "Kangla, Imphal, Manipur, India", "es": "Kangla, Imfal, Manipur, India" },
+          "country": "IND",
+          "text": {
+            "en": "The royal chronicle of the kings of Manipur, kept at the palace of Kangla. It first mentions polo in 1606 and later records the first matches against British officers, in 1854 and 1855.",
+            "es": "La crónica real de los reyes de Manipur, llevada en el palacio de Kangla. Menciona el polo por primera vez en 1606 y luego registra los primeros partidos contra oficiales británicos, en 1854 y 1855."
+          },
+          "details": {
+            "en": "The chronicle, written in Meitei, notes the events of the court year by year: reigns, wars, floods, festivals and games. Its entries on polo show the game being played at royal occasions, and in the 1850s they record British officers coming from Cachar to play. It is one of the main sources for the history of Manipur before its annexation by Britain after the Anglo-Manipur War of 1891.",
+            "es": "La crónica, escrita en meitei, registra año por año los acontecimientos de la corte: reinados, guerras, inundaciones, fiestas y juegos. Sus entradas sobre el polo muestran el juego en las grandes ocasiones reales, y en la década de 1850 registran la llegada de oficiales británicos desde Cachar para jugar. Es una de las principales fuentes para la historia de Manipur antes de su anexión por Gran Bretaña después de la guerra anglo-manipurí de 1891."
+          },
+          "wiki": { "en": "Cheitharol Kumbaba", "es": "" }
+        },
+        {
+          "id": "manipuri-pony",
+          "name": { "en": "The Manipuri pony", "es": "El poni de Manipur" },
+          "at": [93.9500, 24.7900],
+          "cat": "polo",
+          "type": "animal",
+          "date": "1606",
+          "place": { "en": "Manipur, India", "es": "Manipur, India" },
+          "country": "IND",
+          "text": {
+            "en": "A small, hardy, quick-turning breed of pony, about 12 hands high, bred in Manipur for war and polo. The first polo ponies of the modern game were Manipuri.",
+            "es": "Una raza de poni pequeña, resistente y de giro rápido, de unos 12 palmos de alzada, criada en Manipur para la guerra y el polo. Los primeros ponis del polo moderno fueron de Manipur."
+          },
+          "details": {
+            "en": "The Manipuri pony carried the cavalry of the Manipur kings, famous across the region, and its agility made it ideal for polo. British players at first used these ponies, and the word ‘pony’ stuck: all polo horses are still called ponies, though most are full-sized horses today. The breed has become rare, and Manipur has set up reserves and breeding programmes to save it.",
+            "es": "El poni de Manipur llevaba a la caballería de los reyes de Manipur, famosa en toda la región, y su agilidad lo hacía ideal para el polo. Los jugadores británicos usaron al principio estos ponis, y la palabra «poni» quedó: todos los caballos de polo se siguen llamando ponis, aunque hoy la mayoría son caballos de tamaño normal. La raza se ha vuelto rara, y Manipur ha creado reservas y programas de cría para salvarla."
+          },
+          "wiki": { "en": "Manipuri pony", "es": "" }
+        },
+        {
+          "id": "manipur-seven-years-devastation",
+          "name": { "en": "The Seven Years’ Devastation, 1819", "es": "Los Siete Años de Devastación, 1819" },
+          "at": [93.9000, 24.8500],
+          "cat": "polo",
+          "type": "event",
+          "date": "1819",
+          "end": "1826",
+          "place": { "en": "Manipur, India", "es": "Manipur, India" },
+          "country": "IND",
+          "text": {
+            "en": "A Burmese invasion in 1819 began seven years of devastation in Manipur. Thousands fled west to Cachar and Sylhet, taking sagol kangjei with them.",
+            "es": "Una invasión birmana en 1819 dio comienzo a siete años de devastación en Manipur. Miles de personas huyeron al oeste, a Cachar y Sylhet, llevando consigo el sagol kangjei."
+          },
+          "details": {
+            "en": "The armies of the Burmese kingdom of Ava overran Manipur, and many of its people were killed or carried off to Burma. Refugees settled in Cachar, in the Surma valley, where Manipuri villages and their polo grounds took root. The Burmese were driven out with British help during the First Anglo-Burmese War, which ended in 1826, and Manipur came under growing British influence. The refugees’ game in Cachar was the one the British first saw.",
+            "es": "Los ejércitos del reino birmano de Ava invadieron Manipur, y muchos de sus habitantes fueron asesinados o llevados a Birmania. Los refugiados se asentaron en Cachar, en el valle del Surma, donde echaron raíces aldeas manipuríes con sus canchas de polo. Los birmanos fueron expulsados con ayuda británica durante la primera guerra anglo-birmana, que terminó en 1826, y Manipur quedó bajo una influencia británica cada vez mayor. El juego de los refugiados en Cachar fue el que vieron primero los británicos."
+          },
+          "wiki": { "en": "Chahi Taret Khuntakpa", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1859",
+      "title": { "en": "The officers of Cachar", "es": "Los oficiales de Cachar" },
+      "text": {
+        "en": "British officers in Cachar learned the game from Manipuris, and in 1859 they and the tea planters founded the first club of the modern game at Silchar. The Calcutta Polo Club followed in 1862.",
+        "es": "Los oficiales británicos de Cachar aprendieron el juego de los manipuríes, y en 1859 ellos y los plantadores de té fundaron en Silchar el primer club del juego moderno. El Calcutta Polo Club lo siguió en 1862."
+      },
+      "details": {
+        "en": "In the 1850s Cachar, in the Surma valley next to Manipur, was being turned into tea gardens, worked by labourers brought from other parts of India under harsh contracts. Its British officers and planters watched the Manipuris play. Lieutenant Joseph Sherer saw the game in 1854, and he and Captain Robert Stewart are named as the first Englishmen to play it. The Manipur chronicle records British officers travelling from Cachar to play in 1854, and on 29 January 1855 a match at Imphal between British soldiers and the Manipur Levy. In 1859 Stewart became deputy commissioner of Cachar and Sherer his assistant, and that year they founded the Silchar club with the planters; Sherer is often called the father of modern polo. In 1862 the Calcutta Polo Club was founded, the oldest polo club in the world still playing, and in 1863 written rules were adopted at Silchar. Cavalry regiments took up the game across India, and Indian princes, the Maharajas of Jodhpur, Jaipur and Patiala among them, built great teams. In 1869 a Manipuri team visited Calcutta and beat the British so heavily that they scored only one goal in two long matches.",
+        "es": "En la década de 1850, Cachar, en el valle del Surma, junto a Manipur, se estaba convirtiendo en una región de plantaciones de té, trabajadas por jornaleros traídos de otras partes de la India con contratos muy duros. Sus oficiales y plantadores británicos miraban jugar a los manipuríes. El teniente Joseph Sherer vio el juego en 1854, y él y el capitán Robert Stewart figuran como los primeros ingleses que lo jugaron. La crónica de Manipur registra que en 1854 unos oficiales británicos viajaron desde Cachar para jugar, y el 29 de enero de 1855 un partido en Imfal entre soldados británicos y la Leva de Manipur. En 1859, Stewart fue nombrado comisionado adjunto de Cachar y Sherer su ayudante, y ese año fundaron el club de Silchar con los plantadores; a Sherer se lo suele llamar el padre del polo moderno. En 1862 se fundó el Calcutta Polo Club, el club de polo más antiguo del mundo que sigue jugando, y en 1863 se adoptaron reglas escritas en Silchar. Los regimientos de caballería adoptaron el juego en toda la India, y los príncipes indios, entre ellos los maharajás de Jodhpur, Jaipur y Patiala, formaron grandes equipos. En 1869, un equipo de Manipur visitó Calcuta y venció a los británicos con tanta claridad que estos marcaron un solo gol en dos largos partidos."
+      },
+      "camera": { "lon": 90.8, "lat": 23.7, "zoom": 6 },
+      "moves": [
+        {
+          "side": "british",
+          "path": [[93.94, 24.81], [93.4, 24.75], [92.78, 24.83]],
+          "by": "land",
+          "icon": "🐎",
+          "label": { "en": "From Imphal to Silchar", "es": "De Imfal a Silchar" }
+        },
+        {
+          "side": "british",
+          "path": [[92.78, 24.83], [91.87, 24.9], [90.4, 23.8], [89.5, 23.2], [88.36, 22.57]],
+          "by": "land",
+          "label": { "en": "Polo reaches Calcutta", "es": "El polo llega a Calcuta" }
+        }
+      ],
+      "places": [
+        {
+          "id": "imphal-match-1855",
+          "name": { "en": "British soldiers against the Manipur Levy, 1855", "es": "Soldados británicos contra la Leva de Manipur, 1855" },
+          "at": [93.9400, 24.8100],
+          "cat": "polo",
+          "type": "event",
+          "date": "1855-01-29",
+          "place": { "en": "Imphal, Manipur, India", "es": "Imfal, Manipur, India" },
+          "country": "IND",
+          "text": {
+            "en": "On 29 January 1855, says the Manipur royal chronicle, British soldiers played the Manipur Levy at Imphal: perhaps the first polo match between two nations in modern times.",
+            "es": "El 29 de enero de 1855, según la crónica real de Manipur, soldados británicos jugaron contra la Leva de Manipur en Imfal: quizá el primer partido de polo entre dos naciones de la época moderna."
+          },
+          "details": {
+            "en": "The Manipur Levy was the kingdom’s army, organised with British support after the Burmese wars. British officers had already come from Cachar to play the year before. The Manipuris, on their own ponies and in their own game, were far better, and the officers learned from them the speed, the hitting and the riding off that became part of modern polo.",
+            "es": "La Leva de Manipur era el ejército del reino, organizado con apoyo británico después de las guerras birmanas. Los oficiales británicos ya habían venido desde Cachar a jugar el año anterior. Los manipuríes, con sus propios ponis y en su propio juego, eran muy superiores, y los oficiales aprendieron de ellos la velocidad, los golpes y la forma de desplazar al rival con el caballo que pasaron a formar parte del polo moderno."
+          },
+          "wiki": { "en": "Polo in India", "es": "" }
+        },
+        {
+          "id": "silchar-polo-club",
+          "name": { "en": "The Silchar polo club", "es": "El club de polo de Silchar" },
+          "at": [92.7789, 24.8333],
+          "cat": "polo",
+          "type": "institution",
+          "date": "1859",
+          "place": { "en": "Silchar, Cachar, Assam, India", "es": "Silchar, distrito de Cachar, Assam, India" },
+          "country": "IND",
+          "text": {
+            "en": "Founded in 1859 by Captain Robert Stewart, Lieutenant Joseph Sherer and the tea planters of Cachar, the first club of the modern game. Written rules were adopted there in 1863.",
+            "es": "Fundado en 1859 por el capitán Robert Stewart, el teniente Joseph Sherer y los plantadores de té de Cachar, fue el primer club del juego moderno. Allí se adoptaron reglas escritas en 1863."
+          },
+          "details": {
+            "en": "Sources call it the Silchar Kangjei Club, the Cachar Club or the Silchar Polo Club, and a few give earlier dates for a club at Silchar. Its members played with Manipuri players and ponies, and they learned the game’s rules from them before writing their own, with fewer players and set periods of play. The club no longer exists, but a memorial at Silchar recalls it as the birthplace of modern polo.",
+            "es": "Las fuentes lo llaman Silchar Kangjei Club, Cachar Club o Silchar Polo Club, y unas pocas dan fechas anteriores para un club en Silchar. Sus socios jugaban con jugadores y ponis de Manipur, y aprendieron de ellos las reglas del juego antes de escribir las suyas, con menos jugadores y períodos de juego fijos. El club ya no existe, pero un monumento en Silchar lo recuerda como la cuna del polo moderno."
+          },
+          "wiki": { "en": "Silchar", "es": "Silchar" }
+        },
+        {
+          "id": "calcutta-polo-club",
+          "name": { "en": "Calcutta Polo Club", "es": "Calcutta Polo Club" },
+          "at": [88.3400, 22.5420],
+          "cat": "polo",
+          "type": "institution",
+          "date": "1862",
+          "place": { "en": "Kolkata, India", "es": "Calcuta, India" },
+          "country": "IND",
+          "text": {
+            "en": "Founded in Calcutta in 1862 by officers including Robert Stewart and Joseph Sherer, it is the oldest polo club in the world still in existence.",
+            "es": "Fundado en Calcuta en 1862 por oficiales, entre ellos Robert Stewart y Joseph Sherer, es el club de polo más antiguo del mundo que sigue existiendo."
+          },
+          "details": {
+            "en": "Calcutta, then capital of British India, gave polo a home among the officers, officials and merchants of the empire, and from there it spread to cavalry stations across India. The club plays on the open ground of the Maidan, in the heart of the city, and holds one of the oldest polo trophies in the world, the Ezra Cup. In 1869 a Manipuri team came to Calcutta and taught its players a lesson in the game they had borrowed.",
+            "es": "Calcuta, entonces capital de la India británica, le dio al polo un hogar entre los oficiales, funcionarios y comerciantes del imperio, y desde allí se extendió a los cuarteles de caballería de toda la India. El club juega en la gran explanada del Maidan, en el corazón de la ciudad, y tiene uno de los trofeos de polo más antiguos del mundo, la Ezra Cup. En 1869, un equipo de Manipur vino a Calcuta y les dio a sus jugadores una lección en el juego que habían tomado prestado."
+          },
+          "wiki": { "en": "Calcutta Polo Club", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1874-06-06",
+      "title": { "en": "Hurlingham writes the rules", "es": "Hurlingham escribe las reglas" },
+      "text": {
+        "en": "In 1869 officers of the 10th Hussars, having read about the game, brought polo to England. In 1874 the Hurlingham Club in London held its first match and drew up the rules most of the world took up.",
+        "es": "En 1869, oficiales del 10.º de Húsares, que habían leído sobre el juego, llevaron el polo a Inglaterra. En 1874, el Hurlingham Club de Londres celebró su primer partido y redactó las reglas que adoptó casi todo el mundo."
+      },
+      "details": {
+        "en": "News of ‘hockey on horseback’ reached Britain with officers returning from India and through The Field magazine. In 1869 officers of the 10th Hussars at Aldershot, led by Edward ‘Chicken’ Hartopp, read an account of it and tried it out on their chargers; that year the Suez Canal opened, shortening the voyage from India. The first recorded match in England, between the 10th Hussars and the 9th Lancers, was played on Hounslow Heath in 1871. Clubs followed in Monmouthshire and in Ireland, where Captain John Watson of the 13th Hussars, an Irishman who had played in India, helped found the All Ireland Polo Club in Dublin’s Phoenix Park in 1872 and wrote rules of his own; he made the backhand a key stroke and is often called the father of modern polo too. The Hurlingham Club, a pigeon-shooting club in Fulham founded in 1869, held its first polo match on 6 June 1874, and its polo committee drew up the first code of English rules that year, limiting the number of players a side and the height of ponies. Hurlingham became the game’s headquarters and its committee, today the Hurlingham Polo Association, its governing body in Britain. Polo was a game for officers and the rich: a player needed a string of ponies.",
+        "es": "Las noticias del «hockey a caballo» llegaron a Gran Bretaña con los oficiales que volvían de la India y a través de la revista The Field. En 1869, oficiales del 10.º de Húsares en Aldershot, encabezados por Edward «Chicken» Hartopp, leyeron una crónica del juego y lo probaron con sus caballos de guerra; ese año se abrió el canal de Suez, que acortó el viaje desde la India. El primer partido registrado en Inglaterra, entre el 10.º de Húsares y el 9.º de Lanceros, se jugó en Hounslow Heath en 1871. Siguieron clubes en Monmouthshire y en Irlanda, donde el capitán John Watson, del 13.º de Húsares, un irlandés que había jugado en la India, ayudó a fundar el All Ireland Polo Club en el Phoenix Park de Dublín en 1872 y escribió sus propias reglas; hizo del revés un golpe clave y a menudo se lo llama también padre del polo moderno. El Hurlingham Club, un club de tiro al pichón de Fulham fundado en 1869, celebró su primer partido de polo el 6 de junio de 1874, y su comité de polo redactó ese año el primer código de reglas inglesas, que limitaba el número de jugadores por equipo y la alzada de los ponis. Hurlingham se convirtió en la sede del juego, y su comité, hoy la Hurlingham Polo Association, en su organismo rector en Gran Bretaña. El polo era un juego de oficiales y de ricos: un jugador necesitaba varios ponis."
+      },
+      "camera": { "lon": 30, "lat": 35, "zoom": 2.4 },
+      "moves": [
+        {
+          "side": "british",
+          "path": [[88.05, 21.75], [88.0, 21.3], [86.0, 16.0], [83.0, 7.5], [82.2, 6.2], [80.5, 5.6], [77.5, 7.2], [75.5, 10.0], [65.0, 15.0], [52.0, 13.0], [45.0, 12.3], [43.4, 12.6], [41.5, 15.0], [38.5, 19.5], [37.6, 22.0], [35.6, 25.5], [33.95, 27.6], [33.35, 28.4], [32.85, 29.1], [32.6, 29.75], [32.55, 29.95], [32.35, 30.6], [32.32, 31.25], [30.0, 32.0], [25.0, 34.0], [19.0, 36.0], [15.5, 36.5], [12.5, 37.1], [10.5, 37.6], [8.0, 37.8], [3.0, 37.4], [-1.5, 36.2], [-4.5, 36.0], [-5.6, 35.95], [-6.5, 35.95], [-9.3, 36.6], [-10.0, 39.0], [-10.5, 43.0], [-6.5, 48.0], [-5.5, 49.7], [-1.2, 50.45], [-0.95, 50.65], [-1.05, 50.73], [-1.30, 50.78], [-1.40, 50.88]],
+          "by": "sea",
+          "icon": "🚢",
+          "label": { "en": "Officers home from India, by Suez", "es": "Oficiales de regreso de la India, por Suez" }
+        }
+      ],
+      "places": [
+        {
+          "id": "polo-comes-to-england",
+          "name": { "en": "Polo comes to England", "es": "El polo llega a Inglaterra" },
+          "at": [-0.3900, 51.4600],
+          "cat": "polo",
+          "type": "event",
+          "date": "1869",
+          "place": { "en": "Aldershot and Hounslow Heath, England", "es": "Aldershot y Hounslow Heath, Inglaterra" },
+          "country": "GBR",
+          "text": {
+            "en": "In 1869 officers of the 10th Hussars at Aldershot tried out the Indian game after reading of it in The Field. The first recorded match in England, against the 9th Lancers, followed on Hounslow Heath in 1871.",
+            "es": "En 1869, oficiales del 10.º de Húsares en Aldershot probaron el juego indio después de leer sobre él en The Field. El primer partido registrado en Inglaterra, contra el 9.º de Lanceros, se jugó en Hounslow Heath en 1871."
+          },
+          "details": {
+            "en": "The story goes that the officers, idle on a wet afternoon, read the article and at once took their chargers out with walking sticks and a billiard ball. Sources disagree on the first match: some date the game on Hounslow Heath to 1869 or 1870, others to July 1871. In those early games teams had eight players a side. England celebrated 150 years of polo in 2019.",
+            "es": "Se cuenta que los oficiales, aburridos en una tarde de lluvia, leyeron el artículo y enseguida sacaron sus caballos con bastones y una bola de billar. Las fuentes no coinciden sobre el primer partido: algunas fechan el juego de Hounslow Heath en 1869 o 1870, y otras en julio de 1871. En esos primeros partidos los equipos tenían ocho jugadores por bando. Inglaterra celebró 150 años de polo en 2019."
+          },
+          "wiki": { "en": "10th Royal Hussars", "es": "" }
+        },
+        {
+          "id": "all-ireland-polo-club",
+          "name": { "en": "All Ireland Polo Club", "es": "Club de Polo All Ireland" },
+          "at": [-6.3300, 53.3580],
+          "cat": "polo",
+          "type": "institution",
+          "date": "1872",
+          "place": { "en": "Phoenix Park, Dublin, Ireland", "es": "Phoenix Park, Dublín, Irlanda" },
+          "country": "IRL",
+          "text": {
+            "en": "Founded in Dublin’s Phoenix Park in 1872 with the help of Captain John Watson, one of the oldest polo clubs in the world. It still plays on its ground in the park.",
+            "es": "Fundado en el Phoenix Park de Dublín en 1872 con ayuda del capitán John Watson, es uno de los clubes de polo más antiguos del mundo. Todavía juega en su cancha del parque."
+          },
+          "details": {
+            "en": "John Watson had learned polo with his regiment in India, and he was the dominant player of the early years in Britain and Ireland. He captained the Hurlingham team that won the first Westchester Cup in the United States in 1886. The Phoenix Park ground is public land, and anyone can watch matches there for free, unusual in a sport known for its exclusive clubs.",
+            "es": "John Watson había aprendido polo con su regimiento en la India, y fue el jugador dominante de los primeros años en Gran Bretaña e Irlanda. Capitaneó el equipo de Hurlingham que ganó la primera Westchester Cup en Estados Unidos, en 1886. La cancha del Phoenix Park es terreno público, y cualquiera puede ver allí los partidos gratis, algo poco común en un deporte conocido por sus clubes exclusivos."
+          },
+          "wiki": { "en": "All Ireland Polo Club", "es": "" }
+        },
+        {
+          "id": "hurlingham-club",
+          "name": { "en": "Hurlingham Club", "es": "Hurlingham Club" },
+          "at": [-0.2040, 51.4690],
+          "cat": "polo",
+          "type": "institution",
+          "date": "1869",
+          "place": { "en": "Fulham, London, England", "es": "Fulham, Londres, Inglaterra" },
+          "country": "GBR",
+          "text": {
+            "en": "A private club on the Thames in Fulham, founded in 1869. Polo was first played there on 6 June 1874, and its polo committee wrote the rules of the game and governed it in Britain.",
+            "es": "Un club privado a orillas del Támesis, en Fulham, fundado en 1869. Allí se jugó al polo por primera vez el 6 de junio de 1874, y su comité de polo escribió las reglas del juego y lo gobernó en Gran Bretaña."
+          },
+          "details": {
+            "en": "Hurlingham began as a club for pigeon shooting, then added polo, croquet, tennis and other games for London society. Its polo ground was the most famous in the world until the Second World War, when it was dug up for allotments and never returned to polo. The Hurlingham Polo Association, the governing body of British polo, kept the name. The club’s grounds and its Georgian house are still used for tennis, croquet and social events.",
+            "es": "Hurlingham empezó como un club de tiro al pichón y luego añadió polo, croquet, tenis y otros juegos para la alta sociedad londinense. Su cancha de polo fue la más famosa del mundo hasta la Segunda Guerra Mundial, cuando se convirtió en huertas y nunca volvió al polo. La Hurlingham Polo Association, el organismo rector del polo británico, conservó el nombre. Los terrenos del club y su casa georgiana se siguen usando para tenis, croquet y eventos sociales."
+          },
+          "wiki": { "en": "The Hurlingham Club", "es": "" }
+        },
+        {
+          "id": "hurlingham-polo-rules-1874",
+          "name": { "en": "The Hurlingham rules of polo", "es": "Las reglas del polo de Hurlingham" },
+          "at": [-0.2055, 51.4682],
+          "cat": "polo",
+          "type": "work",
+          "date": "1874",
+          "by": { "en": "The Hurlingham Club polo committee", "es": "El comité de polo del Hurlingham Club" },
+          "place": { "en": "Fulham, London, England", "es": "Fulham, Londres, Inglaterra" },
+          "country": "GBR",
+          "text": {
+            "en": "The first code of English polo rules, drawn up by the Hurlingham Club in 1874. It cut the size of teams and set a limit on the height of ponies; most of the world’s rules grew from it.",
+            "es": "El primer código de reglas inglesas del polo, redactado por el Hurlingham Club en 1874. Redujo el tamaño de los equipos y fijó un límite a la alzada de los ponis; de él nacieron casi todas las reglas del mundo."
+          },
+          "details": {
+            "en": "The rules were revised many times. Teams fell from five a side to four, the number used today; games were divided into periods called chukkas, from a Hindi word for a round; the line of the ball and the right of way became the heart of the rules, for safety. The pony height limit was later raised and then dropped after the First World War. Argentina and the United States wrote their own rules, but all trace back to Hurlingham and, through it, to Silchar and Manipur.",
+            "es": "Las reglas se revisaron muchas veces. Los equipos pasaron de cinco por bando a cuatro, el número actual; los partidos se dividieron en períodos llamados chukkers, de una palabra hindi que significa vuelta; la línea de la pelota y el derecho de paso se convirtieron en el centro de las reglas, por seguridad. El límite de alzada de los ponis se elevó después y se eliminó tras la Primera Guerra Mundial. Argentina y Estados Unidos escribieron sus propias reglas, pero todas vienen de Hurlingham y, a través de él, de Silchar y Manipur."
+          },
+          "wiki": { "en": "Hurlingham Polo Association", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1886-08",
+      "title": { "en": "The Westchester Cup", "es": "La Westchester Cup" },
+      "text": {
+        "en": "James Gordon Bennett Jr., a New York newspaper owner, brought polo to America in 1876. In 1886 a Hurlingham team crossed the Atlantic and beat the Americans at Newport for the new Westchester Cup.",
+        "es": "James Gordon Bennett Jr., dueño de un diario de Nueva York, llevó el polo a Estados Unidos en 1876. En 1886, un equipo de Hurlingham cruzó el Atlántico y venció a los estadounidenses en Newport por la nueva Westchester Cup."
+      },
+      "details": {
+        "en": "Bennett, the rich and eccentric publisher of the New York Herald, saw polo in England and in 1876 brought sticks and balls home. The first games were played indoors at Dickel’s Riding Academy in Manhattan and then at Jerome Park, and that spring the Westchester Polo Club, the first in America, was founded. The game spread among the rich of New York, Newport and Long Island. In 1886 Griswold Lorillard, dining with English players, suggested a match; a Hurlingham team captained by John Watson sailed to Newport, Rhode Island, and in August won both games against the Westchester club, taking home the $1,000 silver cup it had offered: the first international polo match outside India. In 1890 H. L. Herbert founded the United States Polo Association, which rated every player in goals, the handicap system still used around the world. In 1909 the American ‘Big Four’, led by Harry Payne Whitney, won the cup at Hurlingham with a fast, long-hitting game. Between the world wars international matches on Long Island drew crowds of tens of thousands, and Tommy Hitchcock Jr. became a national hero.",
+        "es": "Bennett, el rico y excéntrico editor del New York Herald, vio el polo en Inglaterra y en 1876 llevó palos y pelotas a su país. Los primeros partidos se jugaron bajo techo en la Dickel’s Riding Academy de Manhattan y luego en Jerome Park, y esa primavera se fundó el Westchester Polo Club, el primero de Estados Unidos. El juego se extendió entre los ricos de Nueva York, Newport y Long Island. En 1886, Griswold Lorillard, en una cena con jugadores ingleses, propuso un partido; un equipo de Hurlingham capitaneado por John Watson viajó por mar a Newport, Rhode Island, y en agosto ganó los dos partidos contra el club de Westchester, y se llevó la copa de plata de 1000 dólares que este había ofrecido: el primer partido internacional de polo fuera de la India. En 1890, H. L. Herbert fundó la Asociación de Polo de Estados Unidos, que calificaba a cada jugador en goles, el sistema de hándicap que todavía se usa en todo el mundo. En 1909, los «Cuatro Grandes» estadounidenses, encabezados por Harry Payne Whitney, ganaron la copa en Hurlingham con un juego rápido y de golpes largos. Entre las dos guerras mundiales, los partidos internacionales en Long Island reunían a decenas de miles de espectadores, y Tommy Hitchcock Jr. se convirtió en un héroe nacional."
+      },
+      "camera": { "lon": -38, "lat": 46, "zoom": 2.6 },
+      "moves": [
+        {
+          "side": "british",
+          "path": [[-1.40, 50.88], [-1.30, 50.78], [-1.05, 50.73], [-0.95, 50.65], [-1.2, 50.45], [-5.5, 49.6], [-30.0, 46.0], [-60.0, 41.0], [-70.0, 40.6], [-71.0, 41.2], [-71.35, 41.40], [-71.33, 41.47]],
+          "by": "sea",
+          "icon": "🚢",
+          "label": { "en": "The Hurlingham team sails to Newport", "es": "El equipo de Hurlingham navega a Newport" }
+        }
+      ],
+      "places": [
+        {
+          "id": "james-gordon-bennett-jr",
+          "name": { "en": "James Gordon Bennett Jr.", "es": "James Gordon Bennett hijo" },
+          "at": [-73.9800, 40.7520],
+          "cat": "polo",
+          "type": "person",
+          "date": "1876",
+          "life": ["1841-05-10", "1918-05-14"],
+          "place": { "en": "New York City, USA", "es": "Nueva York, Estados Unidos" },
+          "country": "USA",
+          "text": {
+            "en": "The publisher of the New York Herald who brought polo from England to the United States in 1876 and helped found the Westchester Polo Club, America’s first.",
+            "es": "El editor del New York Herald que llevó el polo de Inglaterra a Estados Unidos en 1876 y ayudó a fundar el Westchester Polo Club, el primero del país."
+          },
+          "details": {
+            "en": "Bennett was a great promoter of sport and adventure: his paper paid for Henry Morton Stanley’s search for David Livingstone in Africa, and he founded the Gordon Bennett Cups in motor racing, ballooning and aviation. He also played a part in tennis, as one of the founders of the Newport Casino, where the first US national tennis championships were held. He spent his later years in Paris.",
+            "es": "Bennett fue un gran promotor del deporte y la aventura: su diario pagó la búsqueda de David Livingstone en África por Henry Morton Stanley, y creó las Copas Gordon Bennett de automovilismo, globos y aviación. También tuvo un papel en el tenis, como uno de los fundadores del Newport Casino, donde se jugaron los primeros campeonatos nacionales de tenis de Estados Unidos. Pasó sus últimos años en París."
+          },
+          "wiki": { "en": "James Gordon Bennett Jr.", "es": "James Gordon Bennett Jr." }
+        },
+        {
+          "id": "westchester-polo-club",
+          "name": { "en": "Westchester Polo Club", "es": "Westchester Polo Club" },
+          "at": [-73.8900, 40.8780],
+          "cat": "polo",
+          "type": "institution",
+          "date": "1876",
+          "place": { "en": "Jerome Park, New York; later Newport, Rhode Island, USA", "es": "Jerome Park, Nueva York; luego Newport, Rhode Island, Estados Unidos" },
+          "country": "USA",
+          "text": {
+            "en": "The first polo club in the United States, founded in the spring of 1876 by James Gordon Bennett Jr. and his friends. It gave the cup for the first international match in 1886.",
+            "es": "El primer club de polo de Estados Unidos, fundado en la primavera de 1876 por James Gordon Bennett Jr. y sus amigos. Donó la copa del primer partido internacional, en 1886."
+          },
+          "details": {
+            "en": "Its members played at Jerome Park, a racecourse in what is now the Bronx, then in Westchester County, and in summer at Newport, where the rich of New York spent the season. Polo became one of the sports of America’s Gilded Age elite, played at Newport, on Long Island and later at Aiken and in California.",
+            "es": "Sus socios jugaban en Jerome Park, un hipódromo en lo que hoy es el Bronx, entonces parte del condado de Westchester, y en verano en Newport, donde los ricos de Nueva York pasaban la temporada. El polo se convirtió en uno de los deportes de la élite de la Edad Dorada estadounidense, jugado en Newport, en Long Island y luego en Aiken y en California."
+          },
+          "wiki": { "en": "Westchester Polo Club", "es": "" }
+        },
+        {
+          "id": "westchester-cup-1886",
+          "name": { "en": "The first Westchester Cup", "es": "La primera Westchester Cup" },
+          "at": [-71.3128, 41.4901],
+          "cat": "polo",
+          "type": "event",
+          "date": "1886-08",
+          "place": { "en": "Newport, Rhode Island, USA", "es": "Newport, Rhode Island, Estados Unidos" },
+          "country": "USA",
+          "text": {
+            "en": "The first international polo match outside India, played at Newport in August 1886. The Hurlingham team, captained by John Watson, beat the Westchester Polo Club in both games.",
+            "es": "El primer partido internacional de polo fuera de la India, jugado en Newport en agosto de 1886. El equipo de Hurlingham, capitaneado por John Watson, venció al Westchester Polo Club en los dos partidos."
+          },
+          "details": {
+            "en": "The British players were faster and used the backhand, which the Americans had not yet learned. The cup, now known as the International Polo Cup, was played between Britain and the United States at long intervals: Britain won it again in 1902, the Americans in 1909, and from then on the Americans won most meetings, often before huge crowds at Meadow Brook on Long Island. It is still played from time to time.",
+            "es": "Los jugadores británicos eran más rápidos y usaban el revés, que los estadounidenses todavía no habían aprendido. La copa, hoy conocida como International Polo Cup, se disputó entre Gran Bretaña y Estados Unidos con largos intervalos: Gran Bretaña volvió a ganarla en 1902, los estadounidenses en 1909, y desde entonces los estadounidenses ganaron la mayoría de los encuentros, a menudo ante multitudes en Meadow Brook, Long Island. Todavía se juega de vez en cuando."
+          },
+          "wiki": { "en": "International Polo Cup", "es": "" }
+        },
+        {
+          "id": "united-states-polo-association",
+          "name": { "en": "United States Polo Association", "es": "Asociación de Polo de Estados Unidos" },
+          "at": [-73.9850, 40.7480],
+          "cat": "polo",
+          "type": "institution",
+          "date": "1890",
+          "place": { "en": "New York City, USA; today based in Florida", "es": "Nueva York, Estados Unidos; hoy con sede en Florida" },
+          "country": "USA",
+          "text": {
+            "en": "The governing body of American polo, founded in 1890 by H. L. Herbert. Its handicap system, rating players from minus two to ten goals, spread around the world.",
+            "es": "El organismo rector del polo estadounidense, fundado en 1890 por H. L. Herbert. Su sistema de hándicaps, que califica a los jugadores de menos dos a diez goles, se extendió por todo el mundo."
+          },
+          "details": {
+            "en": "The handicap lets teams of mixed ability play on equal terms: the team with the lower total gets goals at the start. A ten-goal player is among the very best in the world. The USPA runs the US Open Polo Championship, first played in 1904. In 1972 it admitted women as playing members, beginning with Sue Sally Hale.",
+            "es": "El hándicap permite que equipos de distinto nivel jueguen en igualdad: el equipo con el total más bajo recibe goles al comienzo. Un jugador de diez goles está entre los mejores del mundo. La USPA organiza el Abierto de Polo de Estados Unidos, que se jugó por primera vez en 1904. En 1972 admitió mujeres como jugadoras, empezando por Sue Sally Hale."
+          },
+          "wiki": { "en": "United States Polo Association", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1893-04",
+      "title": { "en": "Polo on the pampas", "es": "El polo en la pampa" },
+      "text": {
+        "en": "British settlers brought polo to the Argentine pampas: the first recorded game was played at an estancia near Ranchos in 1875. The first Argentine Open was played at Hurlingham, near Buenos Aires, in 1893.",
+        "es": "Los colonos británicos llevaron el polo a la pampa argentina: el primer partido registrado se jugó en una estancia cerca de Ranchos en 1875. El primer Abierto Argentino se jugó en Hurlingham, cerca de Buenos Aires, en 1893."
+      },
+      "details": {
+        "en": "Argentina in the 1870s had thousands of British and Irish settlers, many raising sheep and cattle on the pampas, and a world of superb horsemen, the gauchos. On 30 August 1875 David Shennan, a Scottish-born sheep farmer, invited players from Buenos Aires to his estancia, Negrete, near Ranchos, for the first recorded match in the country, ‘Country’ against ‘City’; the game had already been tried at Caballito, in the city. Clubs grew up on British-owned estancias, and in 1888 British residents founded the Hurlingham Club near Buenos Aires, named after the London club. In April 1893 its ground hosted the River Plate Polo Championship, counted as the first Argentine Open. Argentina had what polo needs: open land, cheap grass, horses in their thousands and riders who had grown up on them. Gauchos and peones trained the ponies, and Argentine ponies, crosses of the criollo and the thoroughbred, became the best in the world. Argentine-born players, many of them sons and grandsons of British and Irish settlers, took over the game; in 1922 the Argentine Polo Association was formed, and in 1928 the Open moved to the new Campo Argentino de Polo in Palermo, Buenos Aires.",
+        "es": "Argentina tenía en la década de 1870 miles de colonos británicos e irlandeses, muchos de ellos criadores de ovejas y vacas en la pampa, y un mundo de jinetes extraordinarios, los gauchos. El 30 de agosto de 1875, David Shennan, un criador de ovejas nacido en Escocia, invitó a jugadores de Buenos Aires a su estancia, Negrete, cerca de Ranchos, para el primer partido registrado en el país, «Campo» contra «Ciudad»; el juego ya se había probado en Caballito, en la ciudad. Surgieron clubes en estancias de dueños británicos, y en 1888 residentes británicos fundaron el Hurlingham Club, cerca de Buenos Aires, con el nombre del club londinense. En abril de 1893, su cancha fue sede del River Plate Polo Championship, considerado el primer Abierto Argentino. Argentina tenía lo que el polo necesita: campo abierto, pasto barato, caballos por miles y jinetes que se habían criado sobre ellos. Gauchos y peones entrenaban a los caballos, y los petisos argentinos, cruzas de criollo y pura sangre, se convirtieron en los mejores del mundo. Los jugadores nacidos en Argentina, muchos de ellos hijos y nietos de colonos británicos e irlandeses, se adueñaron del juego; en 1922 se formó la Asociación Argentina de Polo, y en 1928 el Abierto se trasladó al nuevo Campo Argentino de Polo, en Palermo, Buenos Aires."
+      },
+      "camera": { "lon": -58.6, "lat": -35.0, "zoom": 7.5 },
+      "moves": [
+        {
+          "side": "british",
+          "path": [[-1.40, 50.88], [-1.30, 50.78], [-1.05, 50.73], [-0.95, 50.65], [-1.2, 50.45], [-5.3, 49.6], [-9.5, 46.0], [-10.5, 42.0], [-10.0, 37.0], [-18.5, 29.0], [-20.5, 13.0], [-33.5, -6.0], [-37.5, -15.0], [-40.0, -21.5], [-42.0, -23.3], [-47.0, -26.0], [-50.0, -31.0], [-53.0, -35.0], [-55.5, -35.25], [-57.2, -34.95], [-58.35, -34.6]],
+          "by": "sea",
+          "icon": "🚢",
+          "label": { "en": "British settlers to the River Plate", "es": "Colonos británicos al Río de la Plata" }
+        }
+      ],
+      "places": [
+        {
+          "id": "negrete-polo-1875",
+          "name": { "en": "The first polo match in Argentina", "es": "El primer partido de polo en la Argentina" },
+          "at": [-58.3172, -35.5156],
+          "cat": "polo",
+          "type": "event",
+          "date": "1875-08-30",
+          "place": { "en": "Estancia Negrete, near Ranchos, Buenos Aires province, Argentina", "es": "Estancia Negrete, cerca de Ranchos, provincia de Buenos Aires, Argentina" },
+          "country": "ARG",
+          "text": {
+            "en": "On 30 August 1875 David Shennan hosted ‘Country’ against ‘City’ at his estancia, Negrete, near Ranchos: the first recorded polo match in Argentina.",
+            "es": "El 30 de agosto de 1875, David Shennan organizó un partido de «Campo» contra «Ciudad» en su estancia, Negrete, cerca de Ranchos: el primer partido de polo registrado en la Argentina."
+          },
+          "details": {
+            "en": "The teams were uneven, and the City side was given an extra player, since handicaps did not yet exist; the Country team scored three goals in the first minutes. Sources disagree on some details, such as the exact location of the estancia. The match was reported in the English-language Buenos Aires press, and its anniversary is celebrated as the birth of Argentine polo: 150 years were marked in 2025.",
+            "es": "Los equipos eran desparejos, y al de la Ciudad se le dio un jugador más, porque todavía no existían los hándicaps; el equipo del Campo marcó tres goles en los primeros minutos. Las fuentes no coinciden en algunos detalles, como la ubicación exacta de la estancia. El partido lo informó la prensa en inglés de Buenos Aires, y su aniversario se celebra como el nacimiento del polo argentino: en 2025 se cumplieron 150 años."
+          },
+          "wiki": { "en": "Ranchos, Buenos Aires", "es": "Ranchos" }
+        },
+        {
+          "id": "hurlingham-club-argentina",
+          "name": { "en": "Hurlingham Club, Argentina", "es": "Hurlingham Club (Argentina)" },
+          "at": [-58.6390, -34.5880],
+          "cat": "polo",
+          "type": "institution",
+          "date": "1888",
+          "place": { "en": "Hurlingham, Buenos Aires province, Argentina", "es": "Hurlingham, provincia de Buenos Aires, Argentina" },
+          "country": "ARG",
+          "text": {
+            "en": "Founded in 1888 by British residents and named after the London club, it hosted the first Argentine Open in 1893. The town that grew around it took its name.",
+            "es": "Fundado en 1888 por residentes británicos y bautizado con el nombre del club londinense, fue sede del primer Abierto Argentino en 1893. La ciudad que creció a su alrededor tomó su nombre."
+          },
+          "details": {
+            "en": "The club offered polo, golf, cricket, racing and tennis to the British community, then very influential in Argentina’s railways, banks and estancias. Its Hurlingham Open, one of the three tournaments of Argentina’s ‘Triple Crown’ with the Tortugas and Argentine Opens, is still played on its grounds each spring, before the Open at Palermo.",
+            "es": "El club ofrecía polo, golf, críquet, carreras y tenis a la comunidad británica, entonces muy influyente en los ferrocarriles, los bancos y las estancias de la Argentina. Su Abierto de Hurlingham, uno de los tres torneos de la «Triple Corona» argentina junto con el de Tortugas y el Abierto Argentino, todavía se juega en sus canchas cada primavera, antes del Abierto de Palermo."
+          },
+          "wiki": { "en": "Hurlingham Club (Argentina)", "es": "Hurlingham Club (Argentina)" }
+        },
+        {
+          "id": "argentine-open-polo",
+          "name": { "en": "The Argentine Open", "es": "El Abierto Argentino de Polo" },
+          "at": [-58.6370, -34.5905],
+          "cat": "polo",
+          "type": "institution",
+          "date": "1893-04",
+          "place": { "en": "Hurlingham, Argentina; played at Palermo, Buenos Aires, since 1928", "es": "Hurlingham, Argentina; se juega en Palermo, Buenos Aires, desde 1928" },
+          "country": "ARG",
+          "text": {
+            "en": "The world’s most important polo tournament, first played as the River Plate Polo Championship at Hurlingham in 1893. It is the last and greatest leg of Argentina’s Triple Crown.",
+            "es": "El torneo de polo más importante del mundo, jugado por primera vez como River Plate Polo Championship en Hurlingham en 1893. Es la última y la mayor de las etapas de la Triple Corona argentina."
+          },
+          "details": {
+            "en": "Played every November and December by the best teams in the world, often with all four players rated at ten goals, the Open has been dominated by a few great teams: Coronel Suárez, with whom Juan Carlos Harriott Jr. won 20 titles; Ellerstina; and in this century La Dolfina, led by Adolfo Cambiaso. Since 2017 women have had an Argentine Open of their own.",
+            "es": "Lo juegan cada noviembre y diciembre los mejores equipos del mundo, a menudo con sus cuatro jugadores en diez goles de hándicap, y lo han dominado unos pocos grandes equipos: Coronel Suárez, con el que Juan Carlos Harriott hijo ganó 20 títulos; Ellerstina; y en este siglo La Dolfina, encabezada por Adolfo Cambiaso. Desde 2017, las mujeres tienen su propio Abierto Argentino."
+          },
+          "facts": [
+            { "label": { "en": "First winners, 1893", "es": "Primeros ganadores, 1893" }, "value": { "en": "Francisco J. Balfour, Frank Furber, J. C. Tetley and Hugo Scott Robson", "es": "Francisco J. Balfour, Frank Furber, J. C. Tetley y Hugo Scott Robson" } }
+          ],
+          "wiki": { "en": "Campeonato Argentino Abierto de Polo", "es": "Campeonato Argentino Abierto de Polo" }
+        },
+        {
+          "id": "campo-argentino-de-polo",
+          "name": { "en": "Palermo polo grounds (Campo Argentino de Polo)", "es": "Campo Argentino de Polo, Palermo" },
+          "at": [-58.4290, -34.5690],
+          "cat": "polo",
+          "type": "site",
+          "date": "1928",
+          "place": { "en": "Palermo, Buenos Aires, Argentina", "es": "Palermo, ciudad de Buenos Aires, Argentina" },
+          "country": "ARG",
+          "text": {
+            "en": "The polo grounds of Palermo, in the heart of Buenos Aires, home of the Argentine Open since 1928. Called the cathedral of polo, its main field holds about 30,000 spectators.",
+            "es": "Las canchas de polo de Palermo, en el corazón de Buenos Aires, sede del Abierto Argentino desde 1928. Llamado la catedral del polo, su cancha principal tiene capacidad para unos 30 000 espectadores."
+          },
+          "details": {
+            "en": "The fields lie on army land near the old Palermo racecourse, once marshes. The main field, Cancha 1, is famous for its perfect turf. Besides the Open, Palermo hosted the first World Polo Championship in 1987 and the first Women’s World Polo Championship in 2022. On final day, the stands fill with families and fans from across the country, not only the wealthy.",
+            "es": "Las canchas están en terrenos del ejército, cerca del viejo hipódromo de Palermo, en lo que antes eran bañados. La cancha principal, la Cancha 1, es famosa por su césped perfecto. Además del Abierto, Palermo fue sede del primer Campeonato Mundial de Polo, en 1987, y del primer Campeonato Mundial de Polo Femenino, en 2022. El día de la final, las tribunas se llenan de familias y aficionados de todo el país, no solo de gente adinerada."
+          },
+          "wiki": { "en": "Campo Argentino de Polo", "es": "Campo Argentino de Polo" }
+        }
+      ]
+    },
+    {
+      "date": "1936-08-07",
+      "title": { "en": "Olympic polo", "es": "El polo olímpico" },
+      "text": {
+        "en": "Polo was an Olympic sport five times, from 1900 to 1936. Argentina won gold in Paris in 1924 and in Berlin in 1936, beating Great Britain 11–0 in the final.",
+        "es": "El polo fue deporte olímpico cinco veces, de 1900 a 1936. Argentina ganó el oro en París en 1924 y en Berlín en 1936, cuando venció 11-0 a Gran Bretaña en la final."
+      },
+      "details": {
+        "en": "Polo entered the Olympics at Paris in 1900, at the Bagatelle polo ground in the Bois de Boulogne, where the gold went to the Foxhunters Hurlingham, a team of British and American players. It returned at London in 1908, when only British teams took part, and at Antwerp in 1920, again won by Britain. In Paris in 1924, Argentina, with Arturo Kenny, Juan Miles, Guillermo Naylor, Juan Nelson and Enrique Padilla, won the round-robin tournament, beating the United States 6–5 in the deciding match. Between the wars Indian princes built some of the best teams in the world: in 1933 the team of the young Maharaja of Jaipur, Man Singh II, won the main high-goal tournaments of the English season. At Berlin in 1936, Argentina (Luis Duggan, Roberto Cavanagh, Andrés Gazzotti and Manuel Andrada) beat Great Britain 11–0 in the final on 7 August on the Maifeld beside the Olympic Stadium; Mexico took bronze. It was polo’s last Olympics: too few nations played it, and moving hundreds of horses was costly. The Second World War, and armies that swapped horses for tanks, ended polo in many cavalry regiments, and the centre of the game moved to Argentina.",
+        "es": "El polo entró en los Juegos Olímpicos en París en 1900, en la cancha de polo de Bagatelle, en el Bois de Boulogne, donde el oro fue para los Foxhunters Hurlingham, un equipo de jugadores británicos y estadounidenses. Volvió en Londres en 1908, cuando solo participaron equipos británicos, y en Amberes en 1920, otra vez con victoria británica. En París en 1924, Argentina, con Arturo Kenny, Juan Miles, Guillermo Naylor, Juan Nelson y Enrique Padilla, ganó el torneo de todos contra todos al vencer 6-5 a Estados Unidos en el partido decisivo. Entre las dos guerras, los príncipes indios formaron algunos de los mejores equipos del mundo: en 1933, el equipo del joven maharajá de Jaipur, Man Singh II, ganó los principales torneos de alto hándicap de la temporada inglesa. En Berlín en 1936, Argentina (Luis Duggan, Roberto Cavanagh, Andrés Gazzotti y Manuel Andrada) venció 11-0 a Gran Bretaña en la final, el 7 de agosto, en el Maifeld, junto al Estadio Olímpico; México se llevó el bronce. Fueron los últimos Juegos Olímpicos del polo: lo jugaban muy pocos países, y trasladar cientos de caballos era costoso. La Segunda Guerra Mundial, y unos ejércitos que cambiaron los caballos por tanques, terminaron con el polo en muchos regimientos de caballería, y el centro del juego se trasladó a la Argentina."
+      },
+      "camera": { "lon": -20, "lat": 15, "zoom": 2 },
+      "moves": [
+        {
+          "side": "argentine",
+          "path": [[-58.35, -34.6], [-57.2, -34.95], [-55.5, -35.25], [-53.0, -35.0], [-50.0, -31.0], [-47.0, -26.0], [-42.0, -23.3], [-40.0, -21.5], [-37.5, -15.0], [-33.5, -6.0], [-20.5, 13.0], [-18.5, 29.0], [-10.0, 37.0], [-10.5, 42.0], [-6.5, 48.0], [-5.0, 49.2], [-1.5, 50.0], [-0.5, 49.7], [0.05, 49.5]],
+          "by": "sea",
+          "icon": "🚢",
+          "label": { "en": "The Argentine team sails for the Paris Olympics, 1924", "es": "El equipo argentino viaja a los Juegos de París, 1924" }
+        }
+      ],
+      "places": [
+        {
+          "id": "polo-1900-olympics",
+          "name": { "en": "Polo at the Paris Olympics, 1900", "es": "El polo en los Juegos de París, 1900" },
+          "at": [2.2440, 48.8690],
+          "cat": "polo",
+          "type": "event",
+          "date": "1900-05-28",
+          "end": "1900-06-02",
+          "place": { "en": "Bagatelle, Bois de Boulogne, Paris, France", "es": "Bagatelle, Bois de Boulogne, París, Francia" },
+          "country": "FRA",
+          "text": {
+            "en": "Polo’s first Olympic tournament, at the Bagatelle ground in Paris. The Foxhunters Hurlingham, a team of British and American players, won the gold.",
+            "es": "El primer torneo olímpico de polo, en la cancha de Bagatelle, en París. Los Foxhunters Hurlingham, un equipo de jugadores británicos y estadounidenses, ganaron el oro."
+          },
+          "details": {
+            "en": "The polo of 1900 was part of the sports of the Paris World’s Fair, and several tournaments were held that summer; historians count the Grand Prix International d’Exposition, played from 28 May to 2 June, as the Olympic event. Teams were made up of club players of different nationalities, so medals are hard to assign to countries. A team from Rugby took silver.",
+            "es": "El polo de 1900 formó parte de los deportes de la Exposición Universal de París, y ese verano se jugaron varios torneos; los historiadores consideran prueba olímpica el Grand Prix International d’Exposition, jugado del 28 de mayo al 2 de junio. Los equipos estaban formados por jugadores de club de distintas nacionalidades, así que es difícil asignar las medallas a países. Un equipo de Rugby se llevó la plata."
+          },
+          "wiki": { "en": "Polo at the 1900 Summer Olympics", "es": "" }
+        },
+        {
+          "id": "polo-1924-olympics",
+          "name": { "en": "Argentina’s first Olympic gold, Paris 1924", "es": "El primer oro olímpico de Argentina, París 1924" },
+          "at": [2.1800, 48.8600],
+          "cat": "polo",
+          "type": "event",
+          "date": "1924-06-28",
+          "end": "1924-07-12",
+          "place": { "en": "Saint-Cloud and Bagatelle, near Paris, France", "es": "Saint-Cloud y Bagatelle, cerca de París, Francia" },
+          "country": "FRA",
+          "text": {
+            "en": "Argentina won the polo tournament of the Paris Olympics of 1924, beating the United States 6–5 in the deciding match. It was the first Olympic gold medal won by Argentina in any sport.",
+            "es": "Argentina ganó el torneo de polo de los Juegos de París de 1924, al vencer 6-5 a Estados Unidos en el partido decisivo. Fue la primera medalla de oro olímpica de la Argentina en cualquier deporte."
+          },
+          "details": {
+            "en": "Five nations took part in a round-robin. The Argentine team, Arturo Kenny, Juan Miles, Guillermo Naylor, Juan Nelson and Enrique Padilla, had grown up on estancias, and several were of British or Irish descent. The United States took silver and Great Britain bronze. The victory made polo a source of national pride in Argentina, and the players were welcomed home as heroes.",
+            "es": "Cinco países jugaron un torneo de todos contra todos. El equipo argentino, Arturo Kenny, Juan Miles, Guillermo Naylor, Juan Nelson y Enrique Padilla, se había criado en estancias, y varios eran de ascendencia británica o irlandesa. Estados Unidos se llevó la plata y Gran Bretaña el bronce. La victoria convirtió al polo en motivo de orgullo nacional en la Argentina, y los jugadores fueron recibidos como héroes."
+          },
+          "wiki": { "en": "Polo at the 1924 Summer Olympics", "es": "" }
+        },
+        {
+          "id": "man-singh-ii",
+          "name": { "en": "Man Singh II of Jaipur", "es": "Man Singh II de Jaipur" },
+          "at": [75.8090, 26.8980],
+          "cat": "polo",
+          "type": "person",
+          "date": "1933",
+          "life": ["1912-08-21", "1970-06-24"],
+          "place": { "en": "Jaipur, Rajasthan, India; played in England", "es": "Jaipur, Rajastán, India; jugó en Inglaterra" },
+          "country": "IND",
+          "text": {
+            "en": "The Maharaja of Jaipur, one of the great players of the 1930s, whose team swept the English high-goal season of 1933. He died after a fall while playing polo in England in 1970.",
+            "es": "El maharajá de Jaipur, uno de los grandes jugadores de la década de 1930, cuyo equipo arrasó en la temporada inglesa de alto hándicap de 1933. Murió tras una caída jugando al polo en Inglaterra en 1970."
+          },
+          "details": {
+            "en": "Indian princes were among the best polo players of the British Raj, and the game was a bridge between them and British officers. Man Singh II, adopted as heir to Jaipur as a child, reached a nine-goal handicap. His team, with ponies shipped from India, won the main English tournaments of 1933. After independence he became governor of Rajasthan and later India’s ambassador to Spain. He died after collapsing during a match at Cirencester.",
+            "es": "Los príncipes indios estaban entre los mejores jugadores de polo del Raj británico, y el juego era un puente entre ellos y los oficiales británicos. Man Singh II, adoptado de niño como heredero de Jaipur, llegó a nueve goles de hándicap. Su equipo, con ponis llevados desde la India, ganó los principales torneos ingleses de 1933. Después de la independencia fue gobernador de Rajastán y luego embajador de la India en España. Murió tras desplomarse durante un partido en Cirencester."
+          },
+          "wiki": { "en": "Man Singh II", "es": "" }
+        },
+        {
+          "id": "polo-1936-olympics",
+          "name": { "en": "Argentina 11, Great Britain 0: Berlin 1936", "es": "Argentina 11, Gran Bretaña 0: Berlín 1936" },
+          "at": [13.2340, 52.5160],
+          "cat": "polo",
+          "type": "event",
+          "date": "1936-08-07",
+          "place": { "en": "Maifeld, Olympic Park, Berlin, Germany", "es": "Maifeld, Parque Olímpico, Berlín, Alemania" },
+          "country": "DEU",
+          "text": {
+            "en": "The last Olympic polo final, on 7 August 1936 on the Maifeld in Berlin. Argentina beat Great Britain 11–0; Mexico won bronze. Polo was then dropped from the Games.",
+            "es": "La última final olímpica de polo, el 7 de agosto de 1936, en el Maifeld de Berlín. Argentina venció 11-0 a Gran Bretaña; México ganó el bronce. Después, el polo salió de los Juegos."
+          },
+          "details": {
+            "en": "Only five teams took part, and the United States, the other great polo power, did not send one. The Argentines, Luis Duggan, Roberto Cavanagh, Andrés Gazzotti and Manuel Andrada, were far stronger. The Maifeld, a huge parade ground built for the Nazi regime’s rallies beside the Olympic Stadium, still exists. Since then polo has tried to return to the Olympics, without success so far.",
+            "es": "Solo participaron cinco equipos, y Estados Unidos, la otra gran potencia del polo, no envió ninguno. Los argentinos, Luis Duggan, Roberto Cavanagh, Andrés Gazzotti y Manuel Andrada, eran muy superiores. El Maifeld, una enorme explanada de desfiles construida para las concentraciones del régimen nazi junto al Estadio Olímpico, todavía existe. Desde entonces, el polo ha intentado volver a los Juegos Olímpicos, sin éxito hasta ahora."
+          },
+          "facts": [
+            { "label": { "en": "Final", "es": "Final" }, "value": { "en": "Argentina 11, Great Britain 0", "es": "Argentina 11, Gran Bretaña 0" } }
+          ],
+          "wiki": { "en": "Polo at the 1936 Summer Olympics", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1987",
+      "title": { "en": "A world championship", "es": "Un campeonato mundial" },
+      "text": {
+        "en": "In 1982 national associations founded the Federation of International Polo in Buenos Aires. Its first World Championship, in 1987, was won by Argentina, home of the world’s best players and ponies.",
+        "es": "En 1982, las asociaciones nacionales fundaron la Federación Internacional de Polo en Buenos Aires. Su primer Campeonato Mundial, en 1987, lo ganó Argentina, la tierra de los mejores jugadores y caballos del mundo."
+      },
+      "details": {
+        "en": "After the Olympics ended, polo’s great international meetings were matches between pairs of nations, such as the Cup of the Americas between the United States and Argentina. To give the game a world body, and to keep alive the hope of a return to the Olympics, national associations met in Buenos Aires on 25 November 1982 and founded the Federation of International Polo, with 11 founding members and Marcos Uranga of Argentina as its first president. So that smaller polo nations could compete, its World Championship is played by teams with a limited total handicap, which keeps out the ten-goal stars. The first, in 1987, was played in Buenos Aires and won by Argentina. The FIP had 86 member associations in 2026 and is recognised by the International Olympic Committee. The highest level of the game, though, is the professional high-goal season: the Argentine Open at Palermo, the Gold Cup in England and the US Open in Florida, where rich patrons hire the best Argentine professionals. Argentine breeders have even used embryo transfer and cloning to multiply their best mares.",
+        "es": "Después del fin del polo olímpico, los grandes encuentros internacionales fueron partidos entre pares de países, como la Copa de las Américas entre Estados Unidos y Argentina. Para darle al juego un organismo mundial, y mantener viva la esperanza de volver a los Juegos Olímpicos, las asociaciones nacionales se reunieron en Buenos Aires el 25 de noviembre de 1982 y fundaron la Federación Internacional de Polo, con 11 miembros fundadores y el argentino Marcos Uranga como primer presidente. Para que pudieran competir los países con menos tradición, su Campeonato Mundial lo juegan equipos con un hándicap total limitado, que deja afuera a las estrellas de diez goles. El primero, en 1987, se jugó en Buenos Aires y lo ganó Argentina. En 2026, la FIP tenía 86 asociaciones miembro y está reconocida por el Comité Olímpico Internacional. El nivel más alto del juego, sin embargo, es la temporada profesional de alto hándicap: el Abierto Argentino de Palermo, la Gold Cup en Inglaterra y el Abierto de Estados Unidos en Florida, donde ricos patrones contratan a los mejores profesionales argentinos. Los criadores argentinos han llegado a usar la transferencia de embriones y la clonación para multiplicar a sus mejores yeguas."
+      },
+      "camera": { "lon": -58.6, "lat": -34.8, "zoom": 8 },
+      "places": [
+        {
+          "id": "federation-of-international-polo",
+          "name": { "en": "Federation of International Polo (FIP)", "es": "Federación Internacional de Polo (FIP)" },
+          "at": [-58.3816, -34.6037],
+          "cat": "polo",
+          "type": "institution",
+          "date": "1982-11-25",
+          "place": { "en": "Buenos Aires, Argentina", "es": "Buenos Aires, Argentina" },
+          "country": "ARG",
+          "text": {
+            "en": "The world governing body of polo, founded in Buenos Aires on 25 November 1982 with 11 members. It runs the World Polo Championship and is recognised by the IOC.",
+            "es": "El organismo rector mundial del polo, fundado en Buenos Aires el 25 de noviembre de 1982 con 11 miembros. Organiza el Campeonato Mundial de Polo y está reconocido por el COI."
+          },
+          "details": {
+            "en": "Its first president, Marcos Uranga, led it until the late 1990s. The FIP works to spread polo beyond its traditional homes, with championships for each continent and, since 2022, a women’s world championship. Its dream of an Olympic return has not come true: polo is expensive, needs many horses and is played seriously in relatively few countries. Its members range from Argentina and England to Pakistan, India and Iran.",
+            "es": "Su primer presidente, Marcos Uranga, la dirigió hasta fines de la década de 1990. La FIP trabaja para extender el polo más allá de sus tierras tradicionales, con campeonatos por continente y, desde 2022, un mundial femenino. Su sueño de volver a los Juegos Olímpicos no se ha cumplido: el polo es caro, necesita muchos caballos y se juega en serio en relativamente pocos países. Sus miembros van de Argentina e Inglaterra a Pakistán, la India e Irán."
+          },
+          "facts": [
+            { "label": { "en": "Members", "es": "Miembros" }, "value": { "en": "11 at its founding; 86 in 2026", "es": "11 al fundarse; 86 en 2026" } }
+          ],
+          "wiki": { "en": "Federation of International Polo", "es": "" }
+        },
+        {
+          "id": "world-polo-championship-1987",
+          "name": { "en": "The first World Polo Championship", "es": "El primer Campeonato Mundial de Polo" },
+          "at": [-58.4310, -34.5705],
+          "cat": "polo",
+          "type": "event",
+          "date": "1987",
+          "place": { "en": "Buenos Aires, Argentina", "es": "Buenos Aires, Argentina" },
+          "country": "ARG",
+          "text": {
+            "en": "The first World Polo Championship of the FIP, played in Buenos Aires in 1987 and won by Argentina. It is held every three or four years by teams with a limited handicap.",
+            "es": "El primer Campeonato Mundial de Polo de la FIP, jugado en Buenos Aires en 1987 y ganado por Argentina. Se juega cada tres o cuatro años entre equipos con hándicap limitado."
+          },
+          "details": {
+            "en": "Limiting the handicap means that the championship is a test of national depth rather than of a few stars, and countries such as Brazil, Chile, Mexico and England have won it. Argentina has won the most titles. The championship has been played in South America, Europe, North America and Australia.",
+            "es": "Limitar el hándicap hace que el campeonato ponga a prueba la profundidad de cada país más que a unas pocas estrellas, y países como Brasil, Chile, México e Inglaterra lo han ganado. Argentina es la que más títulos tiene. El campeonato se ha jugado en América del Sur, Europa, América del Norte y Australia."
+          },
+          "wiki": { "en": "World Polo Championship", "es": "" }
+        },
+        {
+          "id": "adolfo-cambiaso",
+          "name": { "en": "Adolfo Cambiaso", "es": "Adolfo Cambiaso" },
+          "at": [-58.7600, -35.0500],
+          "cat": "polo",
+          "type": "person",
+          "date": "2000",
+          "life": ["1975-04-14", null],
+          "place": { "en": "Cañuelas, Buenos Aires province, Argentina", "es": "Cañuelas, provincia de Buenos Aires, Argentina" },
+          "country": "ARG",
+          "text": {
+            "en": "The Argentine ten-goal player and captain of La Dolfina, widely seen as the greatest polo player of modern times, with many Argentine Open titles.",
+            "es": "El jugador argentino de diez goles y capitán de La Dolfina, considerado por muchos el mejor jugador de polo de la época moderna, con muchos títulos del Abierto Argentino."
+          },
+          "details": {
+            "en": "Cambiaso reached a ten-goal handicap as a teenager and founded La Dolfina, his team and breeding farm at Cañuelas. He is famous for his vision of the game and for his horses: he pioneered the use of cloned polo ponies, copies of his champion mare Cuartetera, and has played the Open final alongside his son Poroto. His success has helped make Argentine players and horses the stars of polo around the world.",
+            "es": "Cambiaso llegó a los diez goles de hándicap de adolescente y fundó La Dolfina, su equipo y su haras en Cañuelas. Es famoso por su visión de juego y por sus caballos: fue pionero en el uso de ponis de polo clonados, copias de su yegua campeona Cuartetera, y ha jugado la final del Abierto junto a su hijo Poroto. Su éxito ha ayudado a convertir a los jugadores y caballos argentinos en las estrellas del polo en todo el mundo."
+          },
+          "wiki": { "en": "Adolfo Cambiaso", "es": "Adolfo Cambiaso" }
+        }
+      ]
+    },
+    {
+      "date": "2017-12",
+      "title": { "en": "The old games live on", "es": "Los juegos antiguos siguen vivos" },
+      "text": {
+        "en": "In the mountains of northern Pakistan free-style polo is still played, as at Shandur, the highest polo ground in the world. Horseback games like buzkashi and pato share polo’s world.",
+        "es": "En las montañas del norte de Pakistán todavía se juega al polo libre, como en Shandur, la cancha de polo más alta del mundo. Juegos a caballo como el buzkashi y el pato comparten el mundo del polo."
+      },
+      "details": {
+        "en": "Modern polo, with its rules, handicaps and umpires, is only one branch of a large family. In Gilgit-Baltistan and Chitral, in the Karakoram and Hindu Kush, men still play free-style polo: six a side, with few rules, no handicaps and a band of drums and pipes playing each player’s tune. The word polo itself comes from this region: in Balti, the Tibetan language of Baltistan, polo means ball. Every summer, teams from Chitral and Gilgit meet at the Shandur Pass, about 3,700 metres up, in a festival that began under the British political agent Evelyn Hey Cobb in the 1930s and now draws thousands of spectators. In Iran and Azerbaijan the old chovgan is still played to music, and UNESCO added it to its lists of intangible heritage in 2013 and 2017. Across Central Asia, riders play buzkashi, or kokpar, struggling to carry a goat carcass to a goal: it is the national game of Afghanistan, and the Kyrgyz form, kok-boru, joined UNESCO’s list in 2017. In Argentina, pato, once played with a live duck in a basket and banned for its violence, was revived with a leather ball with handles and declared the national game in 1953.",
+        "es": "El polo moderno, con sus reglas, hándicaps y árbitros, es solo una rama de una gran familia. En Gilgit-Baltistán y Chitral, en el Karakórum y el Hindu Kush, los hombres todavía juegan al polo libre: de a seis por bando, con pocas reglas, sin hándicaps y con una banda de tambores y flautas que toca la melodía de cada jugador. La palabra polo viene de esta región: en balti, la lengua tibetana de Baltistán, polo significa pelota. Cada verano, equipos de Chitral y Gilgit se enfrentan en el paso de Shandur, a unos 3700 metros de altura, en un festival que comenzó con el agente político británico Evelyn Hey Cobb en la década de 1930 y que hoy reúne a miles de espectadores. En Irán y Azerbaiyán todavía se juega con música el antiguo chovgan, y la UNESCO lo incluyó en sus listas del patrimonio inmaterial en 2013 y 2017. En toda Asia Central, los jinetes juegan al buzkashi, o kokpar, luchando por llevar el cuerpo de una cabra hasta una meta: es el juego nacional de Afganistán, y la forma kirguisa, el kok-boru, entró en la lista de la UNESCO en 2017. En la Argentina, el pato, que antes se jugaba con un pato vivo dentro de una canasta y fue prohibido por su violencia, se revivió con una pelota de cuero con asas y fue declarado juego nacional en 1953."
+      },
+      "camera": { "lon": 70, "lat": 37, "zoom": 5 },
+      "places": [
+        {
+          "id": "shandur-polo-festival",
+          "name": { "en": "Shandur Polo Festival", "es": "Festival de Polo de Shandur" },
+          "at": [72.5500, 36.0800],
+          "cat": "polo",
+          "type": "event",
+          "date": "1936",
+          "place": { "en": "Shandur Pass, Gilgit-Baltistan and Chitral, Pakistan", "es": "Paso de Shandur, Gilgit-Baltistán y Chitral, Pakistán" },
+          "country": "PAK",
+          "text": {
+            "en": "A free-style polo tournament between Chitral and Gilgit, held each summer on the Shandur Pass at about 3,700 metres, the highest polo ground in the world. It goes back to the 1930s.",
+            "es": "Un torneo de polo libre entre Chitral y Gilgit, que se celebra cada verano en el paso de Shandur, a unos 3700 metros, la cancha de polo más alta del mundo. Se remonta a la década de 1930."
+          },
+          "details": {
+            "en": "Sources disagree on its start: Major Evelyn Hey Cobb, the British political agent at Gilgit, is said to have had a polo ground made at Shandur in the mid-1930s, and the first tournament is usually dated to 1936. Today the festival lasts several days in early July, with camps of spectators, music and dancing, and the rivalry between the two valleys is fierce. Games are fast and rough, with few fouls called.",
+            "es": "Las fuentes no coinciden en su comienzo: se dice que el mayor Evelyn Hey Cobb, agente político británico en Gilgit, mandó hacer una cancha en Shandur a mediados de la década de 1930, y el primer torneo suele fecharse en 1936. Hoy el festival dura varios días a comienzos de julio, con campamentos de espectadores, música y baile, y la rivalidad entre los dos valles es feroz. Los partidos son rápidos y duros, y se cobran pocas faltas."
+          },
+          "wiki": { "en": "Shandur Polo Festival", "es": "" }
+        },
+        {
+          "id": "free-style-polo-gilgit-baltistan",
+          "name": { "en": "Free-style polo of Gilgit-Baltistan", "es": "El polo libre de Gilgit-Baltistán" },
+          "at": [74.3100, 35.9200],
+          "cat": "polo",
+          "type": "culture",
+          "date": "1800",
+          "place": { "en": "Gilgit-Baltistan and Chitral, Pakistan", "es": "Gilgit-Baltistán y Chitral, Pakistán" },
+          "country": "PAK",
+          "text": {
+            "en": "The traditional polo of the Karakoram valleys, played six a side with few rules and a band playing. The English word polo comes from Balti, the language of Baltistan, where it means ball.",
+            "es": "El polo tradicional de los valles del Karakórum, jugado de a seis por bando, con pocas reglas y una banda que toca. La palabra polo viene del balti, la lengua de Baltistán, donde significa pelota."
+          },
+          "details": {
+            "en": "Every town in Gilgit-Baltistan has its polo ground, often in the centre, and village teams play for pride. A match may begin with a player galloping down the field and striking the ball from his hand, the ‘tampuk’. The game survived here when it had died out in the plains of India, and British officers posted to Gilgit in the 19th century were among those who carried the name ‘polo’ into English.",
+            "es": "Cada pueblo de Gilgit-Baltistán tiene su cancha de polo, a menudo en el centro, y los equipos de las aldeas juegan por orgullo. Un partido puede empezar con un jugador que galopa por la cancha y golpea la pelota soltándola de su mano, el «tampuk». El juego sobrevivió aquí cuando ya había desaparecido de las llanuras de la India, y los oficiales británicos destinados a Gilgit en el siglo XIX estuvieron entre quienes llevaron la palabra «polo» al inglés."
+          },
+          "wiki": { "en": "Gilgit-Baltistan", "es": "Gilgit-Baltistán" }
+        },
+        {
+          "id": "buzkashi",
+          "name": { "en": "Buzkashi", "es": "Buzkashi" },
+          "at": [67.1100, 36.7090],
+          "cat": "ancient",
+          "type": "culture",
+          "date": "1200",
+          "place": { "en": "Afghanistan and Central Asia", "es": "Afganistán y Asia Central" },
+          "country": "AFG",
+          "text": {
+            "en": "‘Goat-grabbing’: a Central Asian horseback game in which riders fight to carry a goat carcass to a goal. Of unknown age, it is the national game of Afghanistan.",
+            "es": "«Arrastrar la cabra»: un juego a caballo de Asia Central en el que los jinetes luchan por llevar el cuerpo de una cabra hasta una meta. De edad desconocida, es el juego nacional de Afganistán."
+          },
+          "details": {
+            "en": "Buzkashi is often said to go back to the age of the Mongols, but no one knows how old it is. Games can involve hundreds of riders in a free-for-all or two teams with rules, and the best riders, the chapandaz, are famous. It is played in Afghanistan, Tajikistan, Uzbekistan, Kazakhstan (kokpar) and Kyrgyzstan (kok-boru). Unlike polo it has no stick or ball, but it comes from the same world of steppe horsemen and shows the kind of rough mounted game from which polo may have grown.",
+            "es": "Se suele decir que el buzkashi se remonta a la época de los mongoles, pero nadie sabe qué antigüedad tiene. En un partido puede haber cientos de jinetes en un todos contra todos, o dos equipos con reglas, y los mejores jinetes, los chapandaz, son famosos. Se juega en Afganistán, Tayikistán, Uzbekistán, Kazajistán (kokpar) y Kirguistán (kok-boru). A diferencia del polo no tiene palo ni pelota, pero viene del mismo mundo de jinetes de la estepa y muestra el tipo de juego a caballo, rudo, del que pudo nacer el polo."
+          },
+          "wiki": { "en": "Buzkashi", "es": "Buzkashi" }
+        },
+        {
+          "id": "pato",
+          "name": { "en": "Pato", "es": "Pato" },
+          "at": [-59.1000, -35.1000],
+          "cat": "ancient",
+          "type": "culture",
+          "date": "1953",
+          "place": { "en": "Buenos Aires province, Argentina", "es": "Provincia de Buenos Aires, Argentina" },
+          "country": "ARG",
+          "text": {
+            "en": "An Argentine horseback game, played since colonial times, in which two teams fight for a ball with handles. Once played with a duck, it was declared Argentina’s national game in 1953.",
+            "es": "Un juego argentino a caballo, jugado desde la época colonial, en el que dos equipos se disputan una pelota con asas. Antes se jugaba con un pato, y en 1953 fue declarado juego nacional de la Argentina."
+          },
+          "details": {
+            "en": "In the old game, gauchos fought over a duck sewn into a leather bag, galloping across the countryside, and fights and deaths led the authorities and the Church to ban it more than once. In the 1930s it was revived with rules, a field, goals with hoops, and a leather ball with six handles, and in 1953 a decree by President Juan Perón made it the national game. Polo is far more popular, and some argue that polo should take its place, but pato keeps its title.",
+            "es": "En el juego antiguo, los gauchos se disputaban un pato cosido dentro de una bolsa de cuero, galopando por el campo, y las peleas y las muertes llevaron a las autoridades y a la Iglesia a prohibirlo más de una vez. En la década de 1930 se revivió con reglas, una cancha, arcos con aros y una pelota de cuero con seis asas, y en 1953 un decreto del presidente Juan Perón lo convirtió en juego nacional. El polo es mucho más popular, y hay quienes piden que ocupe su lugar, pero el pato conserva el título."
+          },
+          "wiki": { "en": "Pato (sport)", "es": "Pato (deporte)" }
+        }
+      ]
+    },
+    {
+      "date": "2022-04",
+      "title": { "en": "Women take the reins", "es": "Las mujeres toman las riendas" },
+      "text": {
+        "en": "Women played polo in Tang China and in Persian poetry, but modern clubs kept them out. Sue Sally Hale played for years disguised as a man; in 2022 Buenos Aires hosted the first women’s world championship.",
+        "es": "Las mujeres jugaban al polo en la China Tang y en la poesía persa, pero los clubes modernos las dejaron afuera. Sue Sally Hale jugó durante años disfrazada de hombre; en 2022, Buenos Aires fue sede del primer mundial femenino."
+      },
+      "details": {
+        "en": "The modern game was born in British cavalry messes, and for most of the 20th century official tournaments in Britain, the United States and Argentina were closed to women, who played, if at all, in their own matches. In California, Sue Sally Hale played for some twenty years in the 1950s and 1960s disguised as a man, under the name ‘A. Jones’, hiding her hair under her helmet and her figure under loose clothes, while she pressed the US Polo Association to let women in. In 1972 the USPA admitted women as playing members, and she was the first. In 1990 the first U.S. Women’s Open was played at the Empire Polo Club in Indio, California, and won by Hale’s team, with her daughters Stormie and Sunny; Sunny Hale later became the first woman to win the U.S. Open Polo Championship, against men. Women’s polo has grown fast since: Argentina started a women’s Open in 2017, Manipur hosts an international women’s tournament on Manipuri ponies, and in April 2022 the FIP held its first Women’s World Polo Championship at the Campo Argentino de Polo in Palermo, where Argentina beat Ireland 7–3 in its opening match.",
+        "es": "El juego moderno nació en los comedores de oficiales de la caballería británica, y durante casi todo el siglo XX los torneos oficiales de Gran Bretaña, Estados Unidos y Argentina estuvieron cerrados a las mujeres, que jugaban, si lo hacían, en sus propios partidos. En California, Sue Sally Hale jugó durante unos veinte años, en las décadas de 1950 y 1960, disfrazada de hombre, con el nombre de «A. Jones», escondiendo el pelo bajo el casco y la figura bajo ropa holgada, mientras presionaba a la Asociación de Polo de Estados Unidos para que admitiera mujeres. En 1972, la USPA admitió a las mujeres como jugadoras, y ella fue la primera. En 1990 se jugó el primer Abierto Femenino de Estados Unidos en el Empire Polo Club de Indio, California, y lo ganó el equipo de Hale, con sus hijas Stormie y Sunny; Sunny Hale fue después la primera mujer en ganar el Abierto de Polo de Estados Unidos, contra hombres. Desde entonces, el polo femenino creció rápido: Argentina creó un Abierto femenino en 2017, Manipur organiza un torneo internacional femenino con ponis de Manipur, y en abril de 2022 la FIP celebró su primer Campeonato Mundial de Polo Femenino en el Campo Argentino de Polo de Palermo, donde Argentina venció 7-3 a Irlanda en su partido inaugural."
+      },
+      "camera": { "lon": -90, "lat": 5, "zoom": 2 },
+      "places": [
+        {
+          "id": "sue-sally-hale",
+          "name": { "en": "Sue Sally Hale", "es": "Sue Sally Hale" },
+          "at": [-118.5000, 34.2000],
+          "cat": "polo",
+          "type": "person",
+          "date": "1972-01-01",
+          "life": ["1937", "2003"],
+          "place": { "en": "Southern California, USA", "es": "Sur de California, Estados Unidos" },
+          "country": "USA",
+          "text": {
+            "en": "The Californian who played polo disguised as a man, as ‘A. Jones’, until the US Polo Association admitted women in 1972. She became its first woman member.",
+            "es": "La californiana que jugó al polo disfrazada de hombre, como «A. Jones», hasta que la Asociación de Polo de Estados Unidos admitió mujeres en 1972. Fue su primera socia."
+          },
+          "details": {
+            "en": "Hale learned to ride as a child and fell in love with polo, but tournaments were closed to women. Her disguise was an open secret among many players, who let her play because she was good. She wrote letter after letter to the USPA, which finally changed its rules. She went on to run a polo club and train players and ponies, and to win the first U.S. Women’s Open with her daughters in 1990.",
+            "es": "Hale aprendió a montar de niña y se enamoró del polo, pero los torneos estaban cerrados a las mujeres. Su disfraz era un secreto a voces entre muchos jugadores, que la dejaban jugar porque era buena. Escribió carta tras carta a la USPA, que finalmente cambió sus reglas. Después dirigió un club de polo, entrenó jugadores y caballos, y ganó con sus hijas el primer Abierto Femenino de Estados Unidos, en 1990."
+          },
+          "wiki": { "en": "Sue Sally Hale", "es": "" }
+        },
+        {
+          "id": "us-womens-open-polo-1990",
+          "name": { "en": "The first U.S. Women’s Open, 1990", "es": "El primer Abierto Femenino de Estados Unidos, 1990" },
+          "at": [-116.2370, 33.6800],
+          "cat": "polo",
+          "type": "event",
+          "date": "1990",
+          "place": { "en": "Empire Polo Club, Indio, California, USA", "es": "Empire Polo Club, Indio, California, Estados Unidos" },
+          "country": "USA",
+          "text": {
+            "en": "The first officially sanctioned U.S. Women’s Open polo championship, at the Empire Polo Club in Indio in 1990, won by the team of Sue Sally Hale and her daughters Stormie and Sunny.",
+            "es": "El primer Abierto Femenino de Polo de Estados Unidos con aval oficial, en el Empire Polo Club de Indio en 1990, ganado por el equipo de Sue Sally Hale y sus hijas Stormie y Sunny."
+          },
+          "details": {
+            "en": "Sunny Hale helped create a separate women’s handicap within the USPA, so that women’s polo could grow on its own terms, and she was later the first woman to win the U.S. Open Polo Championship. The Empire Polo Club, in the desert of the Coachella Valley, is better known today as the site of the Coachella music festival.",
+            "es": "Sunny Hale ayudó a crear un hándicap femenino propio dentro de la USPA, para que el polo de mujeres pudiera crecer a su manera, y luego fue la primera mujer en ganar el Abierto de Polo de Estados Unidos. El Empire Polo Club, en el desierto del valle de Coachella, es más conocido hoy como sede del festival de música Coachella."
+          },
+          "wiki": { "en": "Empire Polo Club", "es": "" }
+        },
+        {
+          "id": "womens-world-polo-championship-2022",
+          "name": { "en": "The first Women’s World Polo Championship", "es": "El primer Campeonato Mundial de Polo Femenino" },
+          "at": [-58.4305, -34.5672],
+          "cat": "polo",
+          "type": "event",
+          "date": "2022-04",
+          "place": { "en": "Palermo polo grounds, Buenos Aires, Argentina", "es": "Campo Argentino de Polo, Palermo, Buenos Aires, Argentina" },
+          "country": "ARG",
+          "text": {
+            "en": "The first women’s world championship of the FIP, played at Palermo in April 2022. In its opening match Argentina beat Ireland 7–3.",
+            "es": "El primer campeonato mundial femenino de la FIP, jugado en Palermo en abril de 2022. En su partido inaugural, Argentina venció 7-3 a Irlanda."
+          },
+          "details": {
+            "en": "Teams from the Americas, Europe and other regions took part on the field next to the cathedral of polo. The championship was a sign of how far women’s polo had come: from riders in disguise to national teams, professional players and a world title of their own. Mixed teams, in which women and men play together, are now common at every level except the very highest.",
+            "es": "Equipos de América, Europa y otras regiones jugaron en la cancha vecina a la catedral del polo. El campeonato mostró cuánto había avanzado el polo femenino: de jinetes disfrazadas a selecciones nacionales, jugadoras profesionales y un título mundial propio. Los equipos mixtos, en los que juegan juntos hombres y mujeres, son hoy comunes en todos los niveles salvo el más alto."
+          },
+          "wiki": { "en": "Campo Argentino de Polo", "es": "Campo Argentino de Polo" }
+        }
+      ]
+    }
+  ],
+  "outcome": {
+    "en": "From the maidans of Persia and the palaces of Tang China to the fields of Palermo, polo has been played for well over a thousand years, almost always by those who could afford horses: kings, nobles, officers and the rich. Its modern rules were written by British officers, but the game they learned came from the people of Manipur, and its name from the valleys of Baltistan. Today Argentina is its heartland, women play it at every level, and the old free-style games of Gilgit, Chitral, Manipur and Iran still keep alive the game as it was before the rule books.",
+    "es": "De los maidanes de Persia y los palacios de la China Tang a las canchas de Palermo, el polo se juega desde hace mucho más de mil años, casi siempre por quienes podían pagar caballos: reyes, nobles, oficiales y ricos. Sus reglas modernas las escribieron oficiales británicos, pero el juego que aprendieron venía del pueblo de Manipur, y su nombre de los valles de Baltistán. Hoy Argentina es su corazón, las mujeres lo juegan en todos los niveles, y los antiguos juegos libres de Gilgit, Chitral, Manipur e Irán mantienen vivo el juego tal como era antes de los reglamentos."
+  },
+  "sources": [
+    { "title": "The Tribune (India): Manipur’s horse hockey to modern polo", "url": "https://www.tribuneindia.com/news/features/manipurs-horse-hockey-to-modern-polo-468442" },
+    { "title": "Historic UK: The origins of polo", "url": "https://historic-uk.com/CultureUK/The-Origins-of-Polo" },
+    { "title": "Pololine: 150 years since the first polo match in Argentina", "url": "https://www.pololine.com/articles/150-years-since-the-first-polo-match-in-argentina" },
+    { "title": "El Gráfico: El primer tetracampeón y otras historias de 1875", "url": "https://elgrafico.com.ar/articulo/historia-del-deporte/9187/el-primer-tetracampeon-y-otras-historias-de-1875" },
+    { "title": "Olympedia: Polo at the Olympic Games", "url": "https://www.olympedia.org/sports/POL" },
+    { "title": "Olympedia: Polo at the 1900 Olympics", "url": "https://www.olympedia.org/editions/2/sports/POL" },
+    { "title": "Olympedia: Polo at the 1924 Olympics", "url": "https://www.olympedia.org/editions/8/sports/POL" },
+    { "title": "Olympedia: Argentina 11, Great Britain 0, Berlin 1936", "url": "https://www.olympedia.org/results/30937" },
+    { "title": "Federation of International Polo: About us", "url": "https://www.fippolo.com/about-us" },
+    { "title": "La Nación: Polo, la Argentina tuvo un debut triunfal en un Mundial femenino (2022)", "url": "https://www.lanacion.com.ar/deportes/polo/polo-la-argentina-tuvo-un-debut-triunfal-en-un-mundial-femenino-que-empieza-a-escribir-su-historia-nid09042022" },
+    { "title": "NPR: Remembering polo woman Sue Sally Hale", "url": "https://www.npr.org/2003/05/01/1249188/remembering-polo-woman-sue-sally-hale" },
+    { "title": "Museum of Polo: Sue Sally Hale", "url": "https://polomuseum.org/sue-sally-hale/" },
+    { "title": "Sports Illustrated Vault: A posh game in a posh town (Newport and the Westchester Cup)", "url": "https://vault.si.com/vault/1969/09/22/a-posh-game-in-a-posh-town" },
+    { "title": "Wikipedia: Polo", "url": "https://en.wikipedia.org/wiki/Polo" },
+    { "title": "Wikipedia: Polo in India", "url": "https://en.wikipedia.org/wiki/Polo_in_India" },
+    { "title": "Wikipedia: Calcutta Polo Club", "url": "https://en.wikipedia.org/wiki/Calcutta_Polo_Club" },
+    { "title": "Wikipedia: International Polo Cup", "url": "https://en.wikipedia.org/wiki/International_Polo_Cup" },
+    { "title": "Wikipedia: Shandur Polo Festival", "url": "https://en.wikipedia.org/wiki/Shandur_Polo_Festival" }
+  ]
+}
