@@ -567,8 +567,28 @@ A backup made as Atlas Globe still opens.
   Scotland, Wales and Northern Ireland one by one). Football is drawn for 219 countries, rugby union 131, American
   football 79, rugby league 57, Gaelic football 41, Australian rules 32, hurling 14, and Canadian football for
   Canada. Three quizzes (Which sport?, Where is it from? and Which came first in sport?), a Pin it pack
-  (Sport: grounds and clubs) and a guided tour, Where the football codes were born. Bat, stick and racket sports
-  come next, then court, combat, speed and water sports, each joining Sports today.
+  (Sport: grounds and clubs) and a guided tour, Where the football codes were born.
+- **Bat, stick and racket (Time travel → Sports through time, v0.74.0):** 11 more stories (175 steps, 606 new
+  items) bring the collection to 23 stories and 1,202 items. Cricket and its Laws (from "creckett" at Guildford in
+  1597 to Hambledon, Lord's, W. G. Grace, the first Test and the Ashes) and cricket going round the world (the
+  Aboriginal team of 1868, the Parsi pioneers, Bodyline, D'Oliveira, the first World Cups, women first, Packer, the
+  IPL, Afghanistan and Los Angeles 2028); baseball from rounders (the Knickerbockers, the Elysian Fields, the
+  Doubleday myth told as a myth, who was kept out) and baseball around the world (Cuba, Japan, the Negro leagues,
+  softball, the World Baseball Classic); tennis (from the jeu de paume and the Tennis Court Oath to the first
+  Wimbledon, Althea Gibson, the Open era and Billie Jean King) and the racket sports (badminton from Poona and
+  Badminton House, table tennis and ping-pong diplomacy, squash from Harrow to the Khans and Egypt); golf (chuiwan,
+  colf, the Scottish ban of 1457, the first Open, the Masters, women professionals and golf's colour bar); polo
+  (from ancient Iran and the Tang court to Manipur, Hurlingham and the pampas); field hockey (from the London
+  clubs to India's golden run and Zimbabwe's Golden Girls); ice hockey (the Victoria Rink, Lord Stanley's cup,
+  the Colored Hockey League, the Summit Series and the Miracle on Ice); and lacrosse, the Creator's game of the
+  Haudenosaunee and other Native nations, banned as "professional", and the Iroquois Nationals' passports. Each
+  sport is a new colour and choice in **Where sports were born**, and **Sports today** now draws 19 sports:
+  table tennis and tennis for 213 countries, badminton 195, golf 154, field hockey 143, cricket 122, squash 112,
+  baseball and softball 108, lacrosse 94, ice hockey 72 and polo 49, with the leagues, the members of the world
+  body (cricket's associates and tennis's non-voting members told apart) and a note for each. The three sports
+  quizzes and the Pin it pack (now 326 grounds and clubs) take in the new sports, and a guided tour, Bat, stick and
+  racket: where they began, goes from Paris and Edinburgh to Montreal, Melbourne, Wimbledon and Los Angeles 2028.
+  Court, combat, speed and water sports come next, each joining Sports today.
 - **Deep time (Explore → Deep time, v0.45.0):** the Earth from its first days to today on one animated, interactive
   timeline, joined with the plate tectonics of Pangea to today. The continents move (the plate model back to a
   billion years ago, an impression before that), and the planet's look changes with time: a magma ocean, an orange
@@ -785,12 +805,14 @@ A backup made as Atlas Globe still opens.
     why it stayed away (Kazakhstan in 1980: part of the Soviet Union's team). Also the Women's World Cup from the
     1921 ban, a century of boycotts and bans, the Tour de France and the marathon, from Marathon to the first
     race under two hours.
-  - Sports through time: 12 stories, 187 steps and 596 items. The ancient and folk ball games, how football got its rules,
+  - Sports through time: 23 stories, 362 steps and 1,202 items. The ancient and folk ball games, how football got its rules,
     the family tree of the football codes, football conquering the world, clubs, leagues and cups, women's
-    football, the Gaelic games, rugby union, rugby league, American and Canadian football and Australian rules.
-    Each item is coloured by its sport (Ancient and folk ball games, football, rugby union, rugby league, American
-    and Canadian football, Australian rules, Gaelic football, hurling and camogie). The Sports today filter, a
-    heat map of how each sport stands now, opens from the picker.
+    football, the Gaelic games, rugby union, rugby league, American and Canadian football and Australian rules;
+    then cricket (two stories), baseball (two), tennis, the racket sports, golf, polo, field hockey, ice hockey
+    and lacrosse. Each item is coloured by its sport (Ancient and folk ball games, football, rugby union, rugby
+    league, American and Canadian football, Australian rules, Gaelic football, hurling and camogie, cricket,
+    baseball and softball, tennis, badminton, table tennis, squash, golf, field hockey, ice hockey, lacrosse and
+    polo). The Sports today filter, a heat map of how each sport stands now, opens from the picker.
   - Journeys and trade routes: 14 stories, 216 steps and 627 items. Each step draws the next stretch of the
     journey, with the traveller (a ship, a caravan, a sledge) moving along it, and the way already travelled
     stays on the map as a faded trail; sea routes are dashed and kept at sea. The journeys of Xuanzang, Marco
