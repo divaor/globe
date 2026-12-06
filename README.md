@@ -589,6 +589,34 @@ A backup made as Atlas Globe still opens.
   quizzes and the Pin it pack (now 326 grounds and clubs) take in the new sports, and a guided tour, Bat, stick and
   racket: where they began, goes from Paris and Edinburgh to Montreal, Melbourne, Wimbledon and Los Angeles 2028.
   Court, combat, speed and water sports come next, each joining Sports today.
+- **Court, combat, speed and water (Time travel → Sports through time, v0.75.0):** 16 more stories (254 steps,
+  921 new items) bring the collection to 39 stories and 2,123 items. Basketball (Naismith's peach baskets, Senda
+  Berenson's game for women, the Black Fives and the Rens, Argentina's world title, Munich's three seconds, the
+  WNBA and 3x3), volleyball (mintonette in Holyoke, the set and spike from Manila, the Witches of the Orient,
+  sitting volleyball and the beach) and handball (from Ordrup and Berlin to the IHF, field and indoor, and the
+  Nordic, French and Egyptian teams); gymnastics (Jahn's Turnplatz, Ling, the Turners and Sokol, Čáslavská's
+  protest, Korbut, Nadia's perfect 10 and the survivors who spoke out); boxing (from the Bronze Age frescoes and
+  Olympia to Broughton's and Queensberry's rules, Jack Johnson, Joe Louis, Ali and women in the ring) and wrestling
+  (Beni Hasan, the zurkhaneh, the Naadam, Kırkpınar, Greco-Roman and freestyle, the Great Gama, lucha libre and
+  puroresu); the martial arts (jūjutsu, Okinawa's te, the Kodokan, karate's "empty hand", taekwondo from Korea, two
+  federations and the Olympics), fencing (from Medinet Habu and the fight books to the foil, the duel, the FIE,
+  Nedo Nadi and every weapon for women) and sumo (from the myths and the court to kanjin-zumo in Edo, the first
+  yokozuna, Akebono, the Mongolian era and women and the ring); athletics (Olympia, pedestrianism, the amateur rule,
+  the Flying Finns, women on the track, Jesse Owens, the four-minute mile, Mexico 1968, doping and East Africa's
+  runners), swimming (the Sahara's swimmers, the Ojibwe crawl in London, Webb and Ederle, Munich and East Germany's
+  secret plan) and surfing, he'e nalu of the Hawaiians, from Duke Kahanamoku to Nazaré and Teahupo'o; cycling
+  (Drais, the first races, Paris–Brest–Paris, Major Taylor, the Tour, Coppi and Bartali, Simpson on the Ventoux and
+  Festina), motor racing (Paris–Rouen, the first Grand Prix, Le Mans, Hellé Nice, NASCAR, the 1955 disaster, safety
+  and Imola 1994), horse racing (chariots, the Circus Maximus, the Palio, Newmarket, the Derby, the Grand National,
+  the Melbourne Cup and the Black jockeys pushed out) and skiing (the oldest skis, the Birkebeiners, Norheim,
+  Nansen, Holmenkollen, Zdarsky, Lunn's slalom, Chamonix 1924 and the Paralympics). Each sport is a new colour and
+  choice in **Where sports were born**, and **Sports today** now draws 37 sports: volleyball for 218 countries,
+  athletics and basketball 214, taekwondo 212, cycling 211, swimming 210, handball 204, judo 203, karate 196,
+  wrestling 189, boxing 187, gymnastics 170, fencing 160, motor racing 151, skiing 143, surfing 116, sumo 84 and
+  horse racing 76. For the individual sports the leagues view shows each country's national competitions (a
+  professional, semi-professional or amateur one, or none). The three sports quizzes and the Pin it pack (now 505
+  grounds and clubs) take in the new sports, and a guided tour, Court, combat, speed and water: where they began,
+  goes from the wrestlers of Beni Hasan and Olympia to Edo, Berlin, the Kodokan, Springfield and Ordrup.
 - **Deep time (Explore → Deep time, v0.45.0):** the Earth from its first days to today on one animated, interactive
   timeline, joined with the plate tectonics of Pangea to today. The continents move (the plate model back to a
   billion years ago, an impression before that), and the planet's look changes with time: a magma ocean, an orange
@@ -805,14 +833,18 @@ A backup made as Atlas Globe still opens.
     why it stayed away (Kazakhstan in 1980: part of the Soviet Union's team). Also the Women's World Cup from the
     1921 ban, a century of boycotts and bans, the Tour de France and the marathon, from Marathon to the first
     race under two hours.
-  - Sports through time: 23 stories, 362 steps and 1,202 items. The ancient and folk ball games, how football got its rules,
+  - Sports through time: 39 stories, 616 steps and 2,123 items. The ancient and folk ball games, how football got its rules,
     the family tree of the football codes, football conquering the world, clubs, leagues and cups, women's
     football, the Gaelic games, rugby union, rugby league, American and Canadian football and Australian rules;
     then cricket (two stories), baseball (two), tennis, the racket sports, golf, polo, field hockey, ice hockey
-    and lacrosse. Each item is coloured by its sport (Ancient and folk ball games, football, rugby union, rugby
-    league, American and Canadian football, Australian rules, Gaelic football, hurling and camogie, cricket,
-    baseball and softball, tennis, badminton, table tennis, squash, golf, field hockey, ice hockey, lacrosse and
-    polo). The Sports today filter, a heat map of how each sport stands now, opens from the picker.
+    and lacrosse; then basketball, volleyball, handball, gymnastics, boxing, wrestling, the martial arts, fencing,
+    sumo, athletics, swimming, surfing, cycling, motor racing, horse racing and skiing. Each item is coloured by its
+    sport (Ancient and folk ball games, football, rugby union, rugby league, American and Canadian football,
+    Australian rules, Gaelic football, hurling and camogie, cricket, baseball and softball, tennis, badminton, table
+    tennis, squash, golf, field hockey, ice hockey, lacrosse, polo, basketball, volleyball, handball, boxing,
+    wrestling, judo, karate, taekwondo, fencing, sumo, athletics, swimming, gymnastics, cycling, motor racing, horse
+    racing, skiing and surfing). The Sports today filter, a heat map of how each sport stands now, opens from the
+    picker.
   - Journeys and trade routes: 14 stories, 216 steps and 627 items. Each step draws the next stretch of the
     journey, with the traveller (a ship, a caravan, a sledge) moving along it, and the way already travelled
     stays on the map as a faded trail; sea routes are dashed and kept at sea. The journeys of Xuanzang, Marco
