@@ -351,7 +351,7 @@ function siteCard(s: (typeof SITES)[number], ui: LayerTapUi) {
 
 function fossilsNear(lon: number, lat: number, g: (typeof FOSSIL_GROUPS)[number] | null, ui: LayerTapUi, d: number) {
   const my = ++tapSeq;
-  const title = g && g.key ? `${g.e} ${g.name()}` : L('🦴 Fossils here', '🦴 Fósiles aquí');
+  const title = g && g.key ? `${g.e} ${g.name()}` : L('Fossils here', 'Fósiles aquí');
   const sub = `${coordText(lon, lat)} · ± ${fmtNumber(d, d < 1 ? 1 : 0)}°`;
   const box = `decimalLatitude=${(lat - d).toFixed(3)},${(lat + d).toFixed(3)}&decimalLongitude=${(lon - d).toFixed(3)},${(lon + d).toFixed(3)}`;
   const wkt = `POLYGON((${[[lon - d, lat - d], [lon + d, lat - d], [lon + d, lat + d], [lon - d, lat + d], [lon - d, lat - d]].map(([x, y]) => `${x.toFixed(3)} ${y.toFixed(3)}`).join(',')}))`;

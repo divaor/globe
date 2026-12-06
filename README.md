@@ -466,7 +466,7 @@ A backup made as Atlas Globe still opens.
   all of them and the time.
 - **The More menu:** Ambient mode, Your data, Settings and About sit at the top, with five groups that open in
   place, each row saying what is inside it in small type: **Explore** (Travel guide, Art and architecture, Nature,
-  Inside the Earth, Into the deep, The sky above), **Learn** (Master the world, Quiz, Guided tours, On this day), **Play** (Map games,
+  Inside the Earth, Into the deep, The sky above, The rocks below), **Learn** (Master the world, Quiz, Guided tours, On this day), **Play** (Map games,
   Fill the map, Put it on the map; the Map games panel lists all 14 games), **Tools**
   (Measure distance, Compare countries, True size of countries, Compare two filters) and **Save and share** (Save
   image, the 4K and phone wallpapers, Share view). A row at the top of a group (or Escape) goes back, and the menu
@@ -531,6 +531,24 @@ A backup made as Atlas Globe still opens.
   hour, its edge, the line from where it shows low on the horizon, the Kp index; a tap says whether the sky there is
   dark enough) and **The ozone layer** (NASA's daily total ozone in Dobson units, the latest day or the hole at its
   biggest on 1 October; the hole under 220 stands out, and a tap gives the number).
+- **The rocks below (Explore → The rocks below, v0.72.0):** geology and the life kept in stone. The Earth is not quite
+  an onion: at the surface, rocks of every kind lie side by side like a patchwork, but going down it really is in
+  layers, so the Peel tab peels the Earth's skin one layer at a time with a slider (the oceans, the ice sheets, the
+  sediments, the upper, middle and lower crust, down to the mantle), the map showing the layer you reach coloured by
+  how thick it is (from CRUST1.0). Tap any place for its column to scale and a slice 60° wide through it, west to east,
+  the peeled layers faded, with Dig down and The mantle and the core from Inside the Earth. The Rocks tab: igneous,
+  sedimentary and metamorphic, how each is made, its rocks, and 12 famous rocks to fly to (the Giant's Causeway,
+  Uluru, the White Cliffs of Dover, the Matterhorn…). Fossils: 15 groups (trilobites, ammonites, fish, mammals, the human
+  family…) and 38 famous fossil sites, oldest first (the Burgess Shale, Solnhofen, Hell Creek, Messel, Olduvai…).
+  Minerals: the elements the crust is made of (each opening the periodic table), how ore deposits form, and 16
+  groups of commodities. Five filters: **The Earth's layers** (the peel; a tap gives the column), **Rock types** (the
+  main rock at the surface in 14 classes, all or only the sedimentary, igneous or metamorphic, from GLiM; a tap adds
+  the local geological map from Macrostrat), **Rocks by age** (Macrostrat's geological map coloured by period, finer
+  as you zoom, the sea floor young at the ridges; a tap gives the unit, its rocks and age), **Fossils** (GBIF's fossil
+  specimens by where they were found, all or one group, with the famous sites; a tap counts the records near there,
+  what they are, their periods and rock formations) and **Mines and minerals** (the 3,168 major mineral deposits of
+  the world from the USGS, by commodity and coloured by how they formed; a tap says what each holds, opening who mines
+  the most and the element in the periodic table).
 - **Deep time (Explore → Deep time, v0.45.0):** the Earth from its first days to today on one animated, interactive
   timeline, joined with the plate tectonics of Pangea to today. The continents move (the plate model back to a
   billion years ago, an impression before that), and the planet's look changes with time: a magma ocean, an orange
@@ -1441,6 +1459,16 @@ public domain); the ozone from NASA GIBS (OMPS on Suomi NPP until 2 November 202
 from the days just before; public domain), turned back into Dobson units through the layer's own colour map. The
 heights of the people, machines, animals and sights in the column, and the layers' facts, were researched from NASA,
 NOAA, the FAI's records, the WMO and papers; where sources disagree the text says "about".
+
+**The rocks below** (`scripts/data/geology/build-geology.mjs` builds `public/data/geology/`, sources in its
+`SOURCES.md`; `--check` checks the built files and runs in `check:data`): the layers from CRUST1.0 (Laske, Masters, Ma
+and Pasyanos 2013; its three sediment layers summed) on a 1° grid, in one PNG of three bands; the rock types from
+GLiM, the Global Lithological Map (Hartmann and Moosdorf 2012, CC BY 3.0), its 0.5° grid kept as a grey PNG of class
+numbers; and the deposits from the USGS's Major Mineral Deposits of the World (Open-File Report 2005-1294, public
+domain): 3,168 deposits with their commodities and how they formed. Read live: Macrostrat's geological map tiles and
+its unit at a point (CC BY 4.0), and GBIF's fossil specimen map tiles and occurrence counts (each dataset under its own
+CC licence). The famous rocks and fossil sites, the families' texts and the deposit kinds were written for the app
+from geological surveys, museums and papers.
 
 **Fill the map's clues** (`scripts/data/fill/build-clues.mjs` builds `public/data/fill/clues.json` from the app's own
 data): national animals, flowers or trees, dishes, main exports, languages, highest and lowest points (from the country
