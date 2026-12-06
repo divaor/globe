@@ -1,6 +1,6 @@
 {
  "about": "The app's texts, by their English (scripts/i18n/extract.mjs). A language file, public/data/i18n/<lang>.json, maps each \"en\" (or \"key\", for a text with a context: the same English with another meaning) to its translation; \"es\" is the Spanish, for reference.",
- "count": 7030,
+ "count": 7069,
  "messages": [
   {
    "en": " (below sea level)",
@@ -1436,6 +1436,13 @@
    ]
   },
   {
+   "en": "A major sport",
+   "es": "Un deporte mayor",
+   "where": [
+    "src/layers/packs/sports.ts:47"
+   ]
+  },
+  {
    "en": "A map link",
    "es": "Un enlace de mapa",
    "where": [
@@ -1510,6 +1517,20 @@
    "es": "Un plato nacional",
    "where": [
     "src/fill/fill.ts:85"
+   ]
+  },
+  {
+   "en": "A national league",
+   "es": "Una liga nacional",
+   "where": [
+    "src/layers/packs/sports.ts:55"
+   ]
+  },
+  {
+   "en": "A national passion",
+   "es": "Una pasión nacional",
+   "where": [
+    "src/layers/packs/sports.ts:46"
    ]
   },
   {
@@ -1663,6 +1684,13 @@
    ]
   },
   {
+   "en": "A professional league",
+   "es": "Una liga profesional",
+   "where": [
+    "src/layers/packs/sports.ts:52"
+   ]
+  },
+  {
    "en": "A republic: only some could vote",
    "es": "Una república: solo algunos votaban",
    "where": [
@@ -1737,6 +1765,13 @@
    "es": "Un mar",
    "where": [
     "src/master/extra.ts:362"
+   ]
+  },
+  {
+   "en": "A semi-professional league",
+   "es": "Una liga semiprofesional",
+   "where": [
+    "src/layers/packs/sports.ts:53"
    ]
   },
   {
@@ -3495,6 +3530,13 @@
    ]
   },
   {
+   "en": "Amateur: players are not paid",
+   "es": "Amateur: no se les paga a los jugadores",
+   "where": [
+    "src/layers/packs/sports.ts:87"
+   ]
+  },
+  {
    "en": "Amber",
    "es": "Ámbar",
    "where": [
@@ -3512,7 +3554,8 @@
    "en": "American football",
    "es": "Fútbol americano",
    "where": [
-    "src/layers/packs/heritage.ts:597"
+    "src/layers/packs/heritage.ts:597",
+    "src/layers/packs/sports.ts:35"
    ]
   },
   {
@@ -3567,10 +3610,24 @@
    ]
   },
   {
+   "en": "An Olympic sport since {0}",
+   "es": "Deporte olímpico desde {0}",
+   "where": [
+    "src/layers/packs/sports.ts:82"
+   ]
+  },
+  {
    "en": "An add-on for Mundora: {0}",
    "es": "Un complemento para Mundora: {0}",
    "where": [
     "src/addons/panel.ts:294"
+   ]
+  },
+  {
+   "en": "An amateur league",
+   "es": "Una liga amateur",
+   "where": [
+    "src/layers/packs/sports.ts:54"
    ]
   },
   {
@@ -4597,6 +4654,20 @@
    ]
   },
   {
+   "en": "Associate member",
+   "es": "Miembro asociado",
+   "where": [
+    "src/layers/packs/sports.ts:60"
+   ]
+  },
+  {
+   "en": "Associate member of {0}",
+   "es": "Miembro asociado de {0}",
+   "where": [
+    "src/layers/packs/sports.ts:95"
+   ]
+  },
+  {
    "en": "Asteroid",
    "es": "Asteroide",
    "where": [
@@ -5008,7 +5079,8 @@
    "en": "Australian rules football",
    "es": "Fútbol australiano",
    "where": [
-    "src/layers/packs/heritage.ts:599"
+    "src/layers/packs/heritage.ts:599",
+    "src/layers/packs/sports.ts:37"
    ]
   },
   {
@@ -5838,6 +5910,13 @@
    "where": [
     "src/play/hop.ts:446",
     "src/play/tour.ts:248"
+   ]
+  },
+  {
+   "en": "Best results",
+   "es": "Mejores resultados",
+   "where": [
+    "src/layers/packs/sports.ts:96"
    ]
   },
   {
@@ -6962,7 +7041,8 @@
    "en": "Canadian football",
    "es": "Fútbol canadiense",
    "where": [
-    "src/layers/packs/heritage.ts:598"
+    "src/layers/packs/heritage.ts:598",
+    "src/layers/packs/sports.ts:36"
    ]
   },
   {
@@ -7780,7 +7860,7 @@
    "en": "Close and go back to the list",
    "es": "Cerrar y volver a la lista",
    "where": [
-    "src/modes/stories.ts:1664"
+    "src/modes/stories.ts:1673"
    ]
   },
   {
@@ -8142,6 +8222,13 @@
    "es": "Próximamente",
    "where": [
     "src/app/i18n.ts:355"
+   ]
+  },
+  {
+   "en": "Coming to the Olympics in {0}",
+   "es": "Llega a los Juegos Olímpicos en {0}",
+   "where": [
+    "src/layers/packs/sports.ts:83"
    ]
   },
   {
@@ -12895,7 +12982,8 @@
    "en": "Football (soccer)",
    "es": "Fútbol",
    "where": [
-    "src/layers/packs/heritage.ts:594"
+    "src/layers/packs/heritage.ts:594",
+    "src/layers/packs/sports.ts:32"
    ]
   },
   {
@@ -13610,6 +13698,13 @@
    ]
   },
   {
+   "en": "Full member",
+   "es": "Miembro pleno",
+   "where": [
+    "src/layers/packs/sports.ts:59"
+   ]
+  },
+  {
    "en": "Full moon",
    "es": "Luna llena",
    "where": [
@@ -13719,7 +13814,8 @@
    "en": "Gaelic football",
    "es": "Fútbol gaélico",
    "where": [
-    "src/layers/packs/heritage.ts:600"
+    "src/layers/packs/heritage.ts:600",
+    "src/layers/packs/sports.ts:38"
    ]
   },
   {
@@ -15621,6 +15717,21 @@
    ]
   },
   {
+   "en": "How popular",
+   "es": "Qué tan popular",
+   "where": [
+    "src/layers/packs/sports.ts:99"
+   ]
+  },
+  {
+   "en": "How popular it is",
+   "es": "Qué tan popular es",
+   "where": [
+    "src/layers/packs/sports.ts:117",
+    "src/layers/packs/sports.ts:154"
+   ]
+  },
+  {
    "en": "How protected",
    "es": "Cuánto está protegida",
    "where": [
@@ -15764,7 +15875,8 @@
    "en": "Hurling and camogie",
    "es": "Hurling y camogie",
    "where": [
-    "src/layers/packs/heritage.ts:601"
+    "src/layers/packs/heritage.ts:601",
+    "src/layers/packs/sports.ts:39"
    ]
   },
   {
@@ -18831,6 +18943,13 @@
    ]
   },
   {
+   "en": "League",
+   "es": "Liga",
+   "where": [
+    "src/layers/packs/sports.ts:94"
+   ]
+  },
+  {
    "en": "Learn",
    "es": "Aprender",
    "where": [
@@ -21001,10 +21120,31 @@
    ]
   },
   {
+   "en": "Member of {0}",
+   "es": "Miembro de {0}",
+   "where": [
+    "src/layers/packs/sports.ts:95"
+   ]
+  },
+  {
    "en": "Members",
    "es": "Miembros",
    "where": [
     "src/app/i18n.ts:210"
+   ]
+  },
+  {
+   "en": "Members of the world body",
+   "es": "Miembros del organismo mundial",
+   "where": [
+    "src/layers/packs/sports.ts:119"
+   ]
+  },
+  {
+   "en": "Members of {0}",
+   "es": "Miembros de {0}",
+   "where": [
+    "src/layers/packs/sports.ts:154"
    ]
   },
   {
@@ -22392,6 +22532,14 @@
    ]
   },
   {
+   "en": "National leagues",
+   "es": "Ligas nacionales",
+   "where": [
+    "src/layers/packs/sports.ts:118",
+    "src/layers/packs/sports.ts:154"
+   ]
+  },
+  {
    "en": "National park",
    "es": "Parque nacional",
    "where": [
@@ -22890,7 +23038,7 @@
     "src/green/cards.ts:64",
     "src/guide/guide.ts:155",
     "src/legacy/legacy.ts:200",
-    "src/modes/stories.ts:784"
+    "src/modes/stories.ts:793"
    ]
   },
   {
@@ -23433,6 +23581,13 @@
    ]
   },
   {
+   "en": "No single world body",
+   "es": "Sin un organismo mundial único",
+   "where": [
+    "src/layers/packs/sports.ts:77"
+   ]
+  },
+  {
    "en": "No stars yet: complete darkness.",
    "es": "Aún no hay estrellas: oscuridad total.",
    "where": [
@@ -23692,6 +23847,20 @@
     "src/sky/sky.ts:342",
     "src/sky/sky.ts:342",
     "src/sky/sky.ts:343"
+   ]
+  },
+  {
+   "en": "Not a member",
+   "es": "No es miembro",
+   "where": [
+    "src/layers/packs/sports.ts:61"
+   ]
+  },
+  {
+   "en": "Not an Olympic sport",
+   "es": "No es deporte olímpico",
+   "where": [
+    "src/layers/packs/sports.ts:86"
    ]
   },
   {
@@ -24094,7 +24263,7 @@
    "es": "Hoy en",
    "where": [
     "src/artguide/cards.ts:47",
-    "src/modes/stories.ts:1592"
+    "src/modes/stories.ts:1601"
    ]
   },
   {
@@ -26962,10 +27131,31 @@
    ]
   },
   {
+   "en": "Played at the Olympics in {0}",
+   "es": "Se jugó en los Juegos Olímpicos en {0}",
+   "where": [
+    "src/layers/packs/sports.ts:84"
+   ]
+  },
+  {
    "en": "Played {0} · solved {1} · at the first check {2}",
    "es": "Jugados {0} · resueltos {1} · a la primera {2}",
    "where": [
     "src/onmap/onmap.ts:633"
+   ]
+  },
+  {
+   "en": "Played, with no national league",
+   "es": "Se juega, sin liga nacional",
+   "where": [
+    "src/layers/packs/sports.ts:56"
+   ]
+  },
+  {
+   "en": "Played: a small community",
+   "es": "Se juega: una comunidad pequeña",
+   "where": [
+    "src/layers/packs/sports.ts:49"
    ]
   },
   {
@@ -27109,6 +27299,13 @@
    "es": "El papa Francisco, 2013",
    "where": [
     "src/learn/tours.ts:337"
+   ]
+  },
+  {
+   "en": "Popular, with a national league",
+   "es": "Popular, con liga nacional",
+   "where": [
+    "src/layers/packs/sports.ts:48"
    ]
   },
   {
@@ -27284,6 +27481,13 @@
    "es": "De capital privado",
    "where": [
     "src/companies/companies.ts:33"
+   ]
+  },
+  {
+   "en": "Professional since {0}",
+   "es": "Profesional desde {0}",
+   "where": [
+    "src/layers/packs/sports.ts:87"
    ]
   },
   {
@@ -27648,7 +27852,7 @@
     "src/addons/player.ts:597",
     "src/deeptime/deeptime.ts:1202",
     "src/learn/learn.ts:2807",
-    "src/modes/stories.ts:1790",
+    "src/modes/stories.ts:1799",
     "src/ui/ambient.ts:93"
    ]
   },
@@ -27691,7 +27895,7 @@
    "en": "Read more about it",
    "es": "Más información",
    "where": [
-    "src/modes/stories.ts:1588"
+    "src/modes/stories.ts:1597"
    ]
   },
   {
@@ -28631,14 +28835,16 @@
    "en": "Rugby league",
    "es": "Rugby league (rugby a 13)",
    "where": [
-    "src/layers/packs/heritage.ts:596"
+    "src/layers/packs/heritage.ts:596",
+    "src/layers/packs/sports.ts:34"
    ]
   },
   {
    "en": "Rugby union",
    "es": "Rugby",
    "where": [
-    "src/layers/packs/heritage.ts:595"
+    "src/layers/packs/heritage.ts:595",
+    "src/layers/packs/sports.ts:33"
    ]
   },
   {
@@ -30403,6 +30609,13 @@
    ]
   },
   {
+   "en": "Shown at the Olympics as a demonstration sport",
+   "es": "Se mostró en los Juegos Olímpicos como deporte de exhibición",
+   "where": [
+    "src/layers/packs/sports.ts:85"
+   ]
+  },
+  {
    "en": "Shown: {0}",
    "es": "Mostrados: {0}",
    "where": [
@@ -31419,8 +31632,9 @@
    "where": [
     "src/layers/packs/heritage.ts:590",
     "src/layers/packs/heritage.ts:686",
-    "src/learn/progress.ts:19",
-    "src/lives/born.ts:36"
+    "src/layers/packs/sports.ts:115",
+    "src/layers/packs/sports.ts:163",
+    "src/learn/progress.ts:19"
    ]
   },
   {
@@ -31445,6 +31659,20 @@
     "src/layers/packs/heritage.ts:697",
     "src/learn/learn.ts:2674",
     "src/modes/stories.ts:206"
+   ]
+  },
+  {
+   "en": "Sports today",
+   "es": "El deporte hoy",
+   "where": [
+    "src/layers/packs/sports.ts:110"
+   ]
+  },
+  {
+   "en": "Sports today: where each is played",
+   "es": "El deporte hoy: dónde se juega cada uno",
+   "where": [
+    "src/modes/stories.ts:560"
    ]
   },
   {
@@ -31892,7 +32120,7 @@
    "where": [
     "src/addons/player.ts:597",
     "src/learn/learn.ts:2807",
-    "src/modes/stories.ts:1790"
+    "src/modes/stories.ts:1799"
    ]
   },
   {
@@ -32413,6 +32641,13 @@
    "es": "Toca un país para ver detalles",
    "where": [
     "src/app/i18n.ts:168"
+   ]
+  },
+  {
+   "en": "Tap a country for its league and best results. As of {0}.",
+   "es": "Toca un país para ver su liga y sus mejores resultados. Datos de {0}.",
+   "where": [
+    "src/layers/packs/sports.ts:156"
    ]
   },
   {
@@ -35448,7 +35683,7 @@
    "where": [
     "src/artguide/cards.ts:53",
     "src/artguide/cards.ts:69",
-    "src/modes/stories.ts:1593"
+    "src/modes/stories.ts:1602"
    ]
   },
   {
@@ -38828,6 +39063,13 @@
    ]
   },
   {
+   "en": "This sport has no single world body.",
+   "es": "Este deporte no tiene un organismo mundial único.",
+   "where": [
+    "src/layers/packs/sports.ts:155"
+   ]
+  },
+  {
    "en": "This story could not be opened.",
    "es": "No se pudo abrir esta historia.",
    "where": [
@@ -42169,6 +42411,13 @@
    ]
   },
   {
+   "en": "Where each sport is most popular, where it has professional leagues, and who belongs to its world body: football, rugby, American football and more.",
+   "es": "Dónde es más popular cada deporte, dónde tiene ligas profesionales y quién pertenece a su organismo mundial: fútbol, rugby, fútbol americano y más.",
+   "where": [
+    "src/layers/packs/sports.ts:111"
+   ]
+  },
+  {
    "en": "Where each was made or first shown. Tap one for its card and its story.",
    "es": "Dónde se hizo o se mostró cada uno. Toca uno para ver su ficha y su historia.",
    "where": [
@@ -42439,7 +42688,8 @@
    "en": "Where sports were born",
    "es": "Dónde nacieron los deportes",
    "where": [
-    "src/layers/packs/heritage.ts:584"
+    "src/layers/packs/heritage.ts:584",
+    "src/modes/stories.ts:560"
    ]
   },
   {
@@ -44073,6 +44323,13 @@
    ]
   },
   {
+   "en": "World body",
+   "es": "Organismo mundial",
+   "where": [
+    "src/layers/packs/sports.ts:79"
+   ]
+  },
+  {
    "en": "Worlds",
    "es": "Mundos",
    "where": [
@@ -45465,7 +45722,7 @@
    "es": "h. ",
    "where": [
     "src/lives/lives.ts:25",
-    "src/modes/stories.ts:1877"
+    "src/modes/stories.ts:1886"
    ]
   },
   {
@@ -45876,6 +46133,13 @@
    "where": [
     "src/learn/learn.ts:1463",
     "src/learn/learn.ts:1472"
+   ]
+  },
+  {
+   "en": "founded {0}",
+   "es": "fundado en {0}",
+   "where": [
+    "src/layers/packs/sports.ts:78"
    ]
   },
   {
@@ -47275,7 +47539,9 @@
    "en": "since {0}",
    "es": "desde {0}",
    "where": [
-    "src/layers/packs/heritage.ts:352"
+    "src/layers/packs/heritage.ts:352",
+    "src/layers/packs/sports.ts:95",
+    "src/layers/packs/sports.ts:152"
    ]
   },
   {
@@ -47604,6 +47870,13 @@
    "es": "el mundo",
    "where": [
     "src/fill/fill.ts:178"
+   ]
+  },
+  {
+   "en": "the world body",
+   "es": "el organismo mundial",
+   "where": [
+    "src/layers/packs/sports.ts:154"
    ]
   },
   {
@@ -48225,6 +48498,13 @@
    "es": "{0} (mejor en {1})",
    "where": [
     "src/green/cards.ts:167"
+   ]
+  },
+  {
+   "en": "{0} (since {1})",
+   "es": "{0} (desde {1})",
+   "where": [
+    "src/layers/packs/sports.ts:73"
    ]
   },
   {
@@ -49084,6 +49364,13 @@
    "es": "{0} obras maestras, donde se hicieron o hallaron",
    "where": [
     "src/layers/packs/artmap.ts:200"
+   ]
+  },
+  {
+   "en": "{0} members",
+   "es": "{0} miembros",
+   "where": [
+    "src/layers/packs/sports.ts:78"
    ]
   },
   {

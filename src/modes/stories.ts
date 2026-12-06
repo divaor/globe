@@ -550,6 +550,15 @@ export class StoryMode {
       browse.addEventListener('click', () => void this.browseCollection());
       wrap.append(browse);
     }
+    // Sports through time (v0.73.0): the sports as they are today, and where every story's places are, on the map.
+    if (this.kind === 'sports') {
+      const filter = (id: string, ic: string, label: string) => {
+        const b = h('button', { type: 'button', class: 'pill story-browse-all', 'data-filter': id }, `${ic} ${label}`);
+        b.addEventListener('click', () => { this.shell.sheet.close(); void this.app.activate(id); });
+        return b;
+      };
+      wrap.append(h('div', { class: 'chip-row' }, filter('sports-today', '🏟️', L('Sports today: where each is played', 'El deporte hoy: dónde se juega cada uno')), filter('sports', '⚽', L('Where sports were born', 'Dónde nacieron los deportes'))));
+    }
     for (const era of ERAS) {
       const items = this.index.filter((c) => c.era === era);
       if (!items.length) continue;
