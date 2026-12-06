@@ -100,7 +100,9 @@ for (const file of files) {
         errors.push(`${where}: "${n}" is on no map${near.length ? ` (maybe ${near.map((x) => `"${x}"`).join(', ')})` : ''}`);
       } else if (e.last < p.from || e.first > p.to) warnings.push(`${where}: "${n}" is on the maps ${e.first}–${e.last}, outside ${p.from}–${p.to}`);
     }
-    for (const b of areas) if (!Array.isArray(b) || b.length !== 4 || !b.every(Number.isFinite) || b[0] >= b[2] || b[1] >= b[3] || b[0] < -180 || b[2] > 180 || b[1] < -90 || b[3] > 90) errors.push(`${where}: bad area ${JSON.stringify(b)}`);
+    const badBox = (b) => !Array.isArray(b) || b.length !== 4 || !b.every(Number.isFinite) || b[0] >= b[2] || b[1] >= b[3] || b[0] < -180 || b[2] > 180 || b[1] < -90 || b[3] > 90;
+    for (const b of areas) if (badBox(b)) errors.push(`${where}: bad area ${JSON.stringify(b)}`);
+    if (p.where != null && (!names.length || !Array.isArray(p.where) || !p.where.length || p.where.some(badBox))) errors.push(`${where}: "where" is a list of boxes, for a profile with names`);
     checkValues(`${where} base`, p.base ?? {});
     const eras = p.eras ?? [];
     if (!eras.length) errors.push(`${where}: needs eras`);
@@ -127,14 +129,19 @@ for (const p of profiles) { if (ids.has(p.id)) errors.push(`${p.file} ${p.id}: i
 // A name in two profiles for the same years.
 const byName = new Map();
 for (const p of profiles) for (const n of p.names ?? []) { if (!byName.has(n)) byName.set(n, []); byName.get(n).push(p); }
+// Unless both hold it only in boxes of their own (`where`): a map's name for far-apart places.
+const meet = (x, y) => x[0] <= y[2] && y[0] <= x[2] && x[1] <= y[3] && y[1] <= x[3];
 for (const [n, list] of byName) for (let i = 0; i < list.length; i++) for (let j = i + 1; j < list.length; j++) {
   const a = list[i], b = list[j];
-  if (a.from <= b.to && b.from <= a.to) errors.push(`"${n}" is in ${a.id} and ${b.id} for the same years`);
+  if (a.from > b.to || b.from > a.to) continue;
+  if (a.where && b.where && !a.where.some((x) => b.where.some((y) => meet(x, y)))) continue;
+  errors.push(`"${n}" is in ${a.id} and ${b.id} for the same years${a.where && b.where ? ' and places' : ''}`);
 }
 
 /** The profile of a polity of a map (the same rule as src/then/lifepast.ts). */
 export function profileOf(n, lp, year) {
-  for (const p of byName.get(n) ?? []) if (p.from <= year && year <= p.to) return p;
+  const inBox = (b) => lp[0] >= b[0] && lp[0] <= b[2] && lp[1] >= b[1] && lp[1] <= b[3];
+  for (const p of byName.get(n) ?? []) if (p.from <= year && year <= p.to && (!p.where || p.where.some(inBox))) return p;
   let best = null, bestA = Infinity;
   for (const p of profiles) {
     if (!p.areas || p.from > year || year > p.to) continue;
@@ -185,7 +192,7 @@ const past = {
   about: 'Life in the past (v0.69.0): how people lived in the polities of the border maps, written for the app from historians’ estimates (scripts/data/lifepast/past/*.json). gdp is in Gapminder’s 2017 international dollars (Maddison Project 2011 dollars × 1.34). See scripts/data/lifepast/README.md.',
   v: 1,
   p: profiles.sort((a, b) => a.from - b.from || a.id.localeCompare(b.id)).map((p) => ({
-    id: p.id, n: two(p.name), ...(p.names?.length ? { names: p.names } : {}), ...(p.areas?.length ? { areas: p.areas } : {}),
+    id: p.id, n: two(p.name), ...(p.names?.length ? { names: p.names } : {}), ...(p.areas?.length ? { areas: p.areas } : {}), ...(p.where ? { where: p.where } : {}),
     from: p.from, to: p.to, base: pack(p.base ?? {}), e: p.eras.map((e) => ({ f: e.from, ...pack(e) })), src: p.sources,
   })),
 };

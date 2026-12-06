@@ -47,7 +47,8 @@ node scripts/data/lifepast/build-lifepast.mjs                          # write p
 | --- | --- |
 | `id` | Unique, lowercase-with-dashes. |
 | `name` | The profile's own name, English and Spanish (`es` may be omitted only when it is the same word). |
-| `names` | Polity names exactly as the border maps write them (the lists in `.cache/lifepast/ents-<region>.json`). A polity with this name on a map whose year is within `from`–`to` takes this profile. A name may belong to several profiles only for years that do not overlap. |
+| `names` | Polity names exactly as the border maps write them (the lists in `.cache/lifepast/ents-<region>.json`). A polity with this name on a map whose year is within `from`–`to` takes this profile. A name may belong to several profiles only for years that do not overlap, or when each has a `where` that does not meet the other's. |
+| `where` | Optional boxes `[west, south, east, north]` that limit `names` to the parts of a polity inside them. For a name the source gives to faraway lands at once (the "Hunters-gatherers" of 8000 BC are Sardinia and Madagascar in one shape): each island or other part of the shape takes the profile whose box holds the centre of that part (v0.76.0). |
 | `areas` | Optional boxes `[west, south, east, north]` in degrees: any polity of a map within `from`–`to` that no profile names, whose label point is in a box, takes this profile. They are for the many small territories (the 1,100 Native nations of the 1492 map) and for land a map leaves unnamed. The smallest matching box wins. |
 | `from`, `to` | The years (of the maps) the profile is for. BC years are negative. `to` may be 2026 for a polity still on today's map. |
 | `base` | The values for all eras. |

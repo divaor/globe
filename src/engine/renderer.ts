@@ -18,7 +18,7 @@ import { mapView } from './style';
 import { loadRegions, regions } from './regions';
 
 export interface RenderSettings {
-  labels: { countries: boolean; capitals: boolean; cities: boolean; seas: boolean; values: boolean };
+  labels: { countries: boolean; capitals: boolean; cities: boolean; seas: boolean; values: boolean; islands?: boolean };
   labelScale: number;
   graticule: boolean;
   rivers: boolean;
@@ -44,6 +44,8 @@ const RAD = Math.PI / 180;
 interface WorldPart { land: boolean; layers: LayerInstance[]; top: boolean; lakeFill: string | null; key: string }
 type WorldPlan = { under: WorldPart | null; over: WorldPart };
 interface Marine { lon: number; lat: number; name: string; es: string | null; kind: string; sr: number }
+/** A named island or island group (v0.76.0): `ml` is the zoom its name shows from, `km2` its land. */
+interface Island { lon: number; lat: number; name: string; es: string | null; group: boolean; ml: number; km2: number }
 
 export type Ticker = (dt: number, now: number) => boolean;
 export type Overlay = (rc: RenderCtx) => void;
@@ -116,6 +118,7 @@ export class Renderer {
   private physical: Partial<Record<'50m' | '10m', Physical>> = {};
   private physicalLoading = new Set<string>();
   private marine: Marine[] = [];
+  private islands: Island[] = [];
 
   theme: Theme = THEMES.dark;
   lang: Lang = 'en';
@@ -139,7 +142,7 @@ export class Renderer {
   worldStyle: { glow: string | null } | null = null;
   moving = false;
   settings: RenderSettings = {
-    labels: { countries: true, capitals: true, cities: true, seas: true, values: true },
+    labels: { countries: true, capitals: true, cities: true, seas: true, values: true, islands: true },
     labelScale: 1, graticule: true, rivers: false, shading: true, quality: 'auto', motionResolution: true, gpuMotion: true, gpuAlways: false,
   };
   tickers = new Set<Ticker>();
@@ -200,6 +203,10 @@ export class Renderer {
     this.bgPath = geoPath(this.view.projection, this.bg);
     loadJSON<{ rows: unknown[][] }>('layers/marine.json').then((m) => {
       this.marine = m.rows.map((r) => ({ lon: r[0] as number, lat: r[1] as number, name: r[2] as string, es: (r[3] as string) || null, kind: r[4] as string, sr: r[5] as number }));
+    }).catch(() => {});
+    loadJSON<{ rows: unknown[][] }>('layers/islands.json').then((m) => {
+      this.islands = m.rows.map((r) => ({ lon: r[0] as number, lat: r[1] as number, name: r[2] as string, es: (r[3] as string) || null, group: r[4] === 'group', ml: r[5] as number, km2: r[6] as number }));
+      this.requestRender();
     }).catch(() => {});
   }
 
@@ -1104,6 +1111,7 @@ export class Renderer {
         if (++shown > 160) break;
       }
     }
+    this.islandLabels(rc);
     if (set.seas && this.marine.length) {
       for (const m of this.marine) {
         const need = m.kind === 'ocean' ? 0 : 1.2 + m.sr * 0.55;
@@ -1116,6 +1124,30 @@ export class Renderer {
           size: ocean ? 13 : 10.5, weight: 500, italic: true, caps: ocean, color: th.sea, halo: th.labelHalo,
         });
       }
+    }
+  }
+
+  /**
+   * Island names (v0.76.0), where an island is part of a country whose name says nothing of it (Sardinia, Hokkaidō,
+   * Tasmania): italic, in a warm colour of their own, an island group's in spaced small capitals, so neither reads as a
+   * country, a city or a sea. They go with the countries' names (a game that hides those hides these too), and the
+   * time machine shows them at past dates as well.
+   */
+  islandLabels(rc: RenderCtx) {
+    const set = this.settings.labels;
+    if (!set.countries || set.islands === false || !this.islands.length || this.worldStyle) return;
+    const { view, theme: th, labels } = rc;
+    const wz = view.webZoom;
+    for (const i of this.islands) {
+      if (wz < i.ml - 0.6) continue;
+      const p = rc.project(i.lon, i.lat);
+      if (!p || p[0] < -40 || p[1] < -20 || p[0] > view.w + 40 || p[1] > view.h + 20) continue;
+      const big = Math.min(3, Math.max(0, Math.log10(i.km2 + 1) - 3));
+      labels.add({
+        text: nm(i.name, i.es), x: p[0], y: p[1], priority: 560 + big * 25 - i.ml * 12 - (i.group ? 15 : 0),
+        size: i.group ? Math.max(9, Math.min(11.5, 9 + big * 0.8)) : Math.max(10, Math.min(13, 10 + big + (wz - i.ml) * 0.4)),
+        weight: i.group ? 500 : 600, italic: true, caps: i.group, color: th.island, halo: th.labelHalo,
+      });
     }
   }
 

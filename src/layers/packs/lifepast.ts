@@ -8,8 +8,11 @@ import { hereCountry, regionCountry, locateCountry } from '../../app/here';
 import { dateText, thenKey, thenYear } from '../../then/filters';
 import {
   loadLife, lifeReady, lifeOf, todayOf, scoreOf, lifeRows, sourcesOf, two, govName, foodName, familyName, money,
-  GOV, FOOD, FAMILY, type LifeThen,
+  GOV, FOOD, FAMILY, type LifeThen, profileOf, namePartly,
 } from '../../then/lifepast';
+import { geoArea, geoCentroid, geoContains } from 'd3-geo';
+import type { Feature, MultiPolygon, Polygon, Position } from 'geojson';
+import { bboxOf } from '../../data/store';
 import type { App } from '../../app/app';
 import type { HShape } from '../../modes/history';
 import type { LayerDef, LayerInstance, Legend, LegendItem, RenderCtx } from '../types';
@@ -28,7 +31,32 @@ const classOf = (v: number, breaks: number[]) => { let i = 0; while (i < breaks.
 const scoreColour = (s: number, lo: number, hi: number) => RDYLGN[Math.round(((s - lo) / Math.max(1, hi - lo)) * (RDYLGN.length - 1))];
 
 // ---- The places of the date, worked out once per date -------------------------------------------------------------
-interface Place { s: HShape; name: string; t: LifeThen | null; score: number | null }
+/** `src`: the map's polity; `s` is the polity itself, or the parts of it that one profile holds (v0.76.0). */
+interface Place { s: HShape; src: HShape; name: string; t: LifeThen | null; score: number | null }
+
+/**
+ * A polity of the map split by profile (v0.76.0): where a name's profiles hold only part of the world (`where`), each
+ * part of a polity of that name is matched on its own, and parts held by different profiles become places of their
+ * own (on the maps of 10,000 to 3000 BC, "Hunters-gatherers" is both Madagascar and Sardinia).
+ */
+function partsOf(s: HShape, n: string, mapYear: number): HShape[] {
+  const g = s.feature.geometry;
+  if (g.type !== 'MultiPolygon' || !namePartly(n)) return [s];
+  const groups = new Map<string, Position[][][]>();
+  for (const c of g.coordinates) {
+    const lp = geoCentroid({ type: 'Polygon', coordinates: c } as never) as [number, number];
+    const k = profileOf(n, lp, mapYear)?.id ?? '';
+    if (!groups.has(k)) groups.set(k, []);
+    groups.get(k)!.push(c);
+  }
+  if (groups.size < 2) return [s];
+  return [...groups.values()].map((cs) => {
+    const feature = { type: 'Feature', properties: s.feature.properties, geometry: cs.length > 1 ? { type: 'MultiPolygon', coordinates: cs } : { type: 'Polygon', coordinates: cs[0] } } as Feature<Polygon | MultiPolygon, typeof s.feature.properties>;
+    let best = cs[0], bestA = -1;
+    for (const c of cs) { const a = geoArea({ type: 'Polygon', coordinates: c } as never); if (a > bestA) { bestA = a; best = c; } }
+    return { ...s, feature, bbox: bboxOf(feature), area: geoArea(feature as never), lp: geoCentroid({ type: 'Polygon', coordinates: best } as never) as [number, number] } as HShape;
+  });
+}
 let cache: { key: string; places: Place[]; lo: number; hi: number } | null = null;
 function placesNow(): { places: Place[]; lo: number; hi: number; mapYear: number } | null {
   const pm = tm()?.polities(), y = thenYear();
@@ -39,8 +67,10 @@ function placesNow(): { places: Place[]; lo: number; hi: number; mapYear: number
     for (const s of pm.shapes) {
       const n = s.feature.properties.n;
       if (!n) continue;
-      const t = lifeOf(n, s.lp, pm.year, y);
-      places.push({ s, name: tm()!.polityLabel(s), t, score: t ? scoreOf(t.v, y) : null });
+      for (const part of partsOf(s, n, pm.year)) {
+        const t = lifeOf(n, part.lp, pm.year, y);
+        places.push({ s: part, src: s, name: tm()!.polityLabel(s), t, score: t ? scoreOf(t.v, y) : null });
+      }
     }
     const sc = places.map((p) => p.score).filter((x): x is number => x != null);
     cache = { key, places, lo: sc.length ? Math.min(...sc) : 0, hi: sc.length ? Math.max(...sc) : 100 };
@@ -231,7 +261,8 @@ export const lifePast: LayerDef = {
     if (y == null || !lifeReady() || tm()?.hasCityAt(ui.x, ui.y)) return false;
     const hit = tm()?.polityHit(lon, lat), now = placesNow();
     if (!hit || !now) return false;
-    const p = now.places.find((x) => x.s === hit);
+    const mine = now.places.filter((x) => x.src === hit);
+    const p = mine.length > 1 ? mine.find((x) => geoContains(x.s.feature as never, [lon, lat])) ?? mine[0] : mine[0];
     if (!p?.t) return false;
     placeCard(p, y, now.places);
     return true;

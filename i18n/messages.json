@@ -1,6 +1,6 @@
 {
  "about": "The app's texts, by their English (scripts/i18n/extract.mjs). A language file, public/data/i18n/<lang>.json, maps each \"en\" (or \"key\", for a text with a context: the same English with another meaning) to its translation; \"es\" is the Spanish, for reference.",
- "count": 7194,
+ "count": 7195,
  "messages": [
   {
    "en": " (below sea level)",
@@ -62,7 +62,7 @@
    "en": "${0} a year",
    "es": "{0} US$ al año",
    "where": [
-    "src/then/lifepast.ts:238"
+    "src/then/lifepast.ts:244"
    ]
   },
   {
@@ -288,7 +288,7 @@
    "en": "1066, 500 BC, 21,000 years ago, 66 Ma…",
    "es": "1066, 500 a. C., hace 21 000 años, 66 Ma…",
    "where": [
-    "src/then/machine.ts:703"
+    "src/then/machine.ts:705"
    ]
   },
   {
@@ -397,7 +397,7 @@
    "en": "1800–1945",
    "es": "1800–1945",
    "where": [
-    "src/app/i18n.ts:191"
+    "src/app/i18n.ts:192"
    ]
   },
   {
@@ -566,7 +566,7 @@
    "en": "3D shading",
    "es": "Sombreado 3D",
    "where": [
-    "src/app/i18n.ts:62"
+    "src/app/i18n.ts:63"
    ]
   },
   {
@@ -793,7 +793,7 @@
    "en": "; who reached 15 lived to about {0}",
    "es": "; quien llegaba a los 15 vivía hasta unos {0}",
    "where": [
-    "src/then/lifepast.ts:253"
+    "src/then/lifepast.ts:259"
    ]
   },
   {
@@ -814,7 +814,7 @@
    "en": "A 3D view of Earth as seen from space.",
    "es": "La Tierra en 3D, como se ve desde el espacio.",
    "where": [
-    "src/app/i18n.ts:141"
+    "src/app/i18n.ts:142"
    ]
   },
   {
@@ -828,7 +828,7 @@
    "en": "A CSV of countries, regions or places becomes a map.",
    "es": "Un CSV de países, regiones o lugares se vuelve un mapa.",
    "where": [
-    "src/app/i18n.ts:124"
+    "src/app/i18n.ts:125"
    ]
   },
   {
@@ -877,7 +877,7 @@
    "en": "A balanced classic for world atlases.",
    "es": "Un clásico equilibrado de los atlas.",
    "where": [
-    "src/app/i18n.ts:145"
+    "src/app/i18n.ts:146"
    ]
   },
   {
@@ -996,7 +996,7 @@
    "en": "A colony, ruled from overseas",
    "es": "Una colonia, gobernada desde ultramar",
    "where": [
-    "src/then/lifepast.ts:165"
+    "src/then/lifepast.ts:171"
    ]
   },
   {
@@ -1136,7 +1136,7 @@
    "en": "A democracy",
    "es": "Una democracia",
    "where": [
-    "src/then/lifepast.ts:163"
+    "src/then/lifepast.ts:169"
    ]
   },
   {
@@ -1157,7 +1157,7 @@
    "en": "A dictatorship or one party",
    "es": "Una dictadura o un partido único",
    "where": [
-    "src/then/lifepast.ts:166"
+    "src/then/lifepast.ts:172"
    ]
   },
   {
@@ -1411,7 +1411,7 @@
    "en": "A kingdom",
    "es": "Un reino",
    "where": [
-    "src/then/lifepast.ts:158"
+    "src/then/lifepast.ts:164"
    ]
   },
   {
@@ -1729,7 +1729,7 @@
    "en": "A republic: only some could vote",
    "es": "Una república: solo algunos votaban",
    "where": [
-    "src/then/lifepast.ts:162"
+    "src/then/lifepast.ts:168"
    ]
   },
   {
@@ -1785,7 +1785,7 @@
    "en": "A rounded compromise designed for small-scale maps.",
    "es": "Un compromiso redondeado para mapas del mundo.",
    "where": [
-    "src/app/i18n.ts:148"
+    "src/app/i18n.ts:149"
    ]
   },
   {
@@ -1911,7 +1911,7 @@
    "en": "A softer Mercator that shows the poles.",
    "es": "Un Mercator suavizado que muestra los polos.",
    "where": [
-    "src/app/i18n.ts:144"
+    "src/app/i18n.ts:145"
    ]
   },
   {
@@ -1925,7 +1925,7 @@
    "en": "A state or people of the time",
    "es": "Un estado o pueblo de la época",
    "where": [
-    "src/then/machine.ts:741"
+    "src/then/machine.ts:743"
    ]
   },
   {
@@ -2037,7 +2037,7 @@
    "en": "A tour of the great things people built: where, when, who built them, why and how.",
    "es": "Un recorrido por las grandes obras humanas: dónde, cuándo, quién las construyó, por qué y cómo.",
    "where": [
-    "src/app/i18n.ts:220"
+    "src/app/i18n.ts:221"
    ]
   },
   {
@@ -2080,7 +2080,7 @@
    "en": "A varied diet, with meat and sugar",
    "es": "Una dieta variada, con carne y azúcar",
    "where": [
-    "src/then/lifepast.ts:187"
+    "src/then/lifepast.ts:193"
    ]
   },
   {
@@ -2185,7 +2185,7 @@
    "en": "A year from 1900 to {0}",
    "es": "Un año de 1900 a {0}",
    "where": [
-    "src/then/machine.ts:892"
+    "src/then/machine.ts:894"
    ]
   },
   {
@@ -2214,7 +2214,7 @@
    "en": "A year, in 2017 dollars with prices adjusted. Bare survival is about $900.",
    "es": "Al año, en dólares de 2017 ajustados por precios. Sobrevivir apenas cuesta unos 900 dólares.",
    "where": [
-    "src/layers/packs/lifepast.ts:270"
+    "src/layers/packs/lifepast.ts:301"
    ]
   },
   {
@@ -2265,7 +2265,7 @@
    "en": "About",
    "es": "Sobre la batalla",
    "where": [
-    "src/app/i18n.ts:209"
+    "src/app/i18n.ts:210"
    ]
   },
   {
@@ -2461,7 +2461,7 @@
    "en": "About and credits",
    "es": "Acerca de y créditos",
    "where": [
-    "src/app/i18n.ts:80"
+    "src/app/i18n.ts:81"
    ]
   },
   {
@@ -2475,7 +2475,7 @@
    "en": "About today's",
    "es": "Casi como hoy",
    "where": [
-    "src/then/machine.ts:821"
+    "src/then/machine.ts:823"
    ]
   },
   {
@@ -2484,7 +2484,7 @@
    "where": [
     "src/then/cities.ts:165",
     "src/then/cities.ts:204",
-    "src/then/lifepast.ts:267"
+    "src/then/lifepast.ts:273"
    ]
   },
   {
@@ -2512,14 +2512,14 @@
    "en": "About {0} cm",
    "es": "Unos {0} cm",
    "where": [
-    "src/then/lifepast.ts:265"
+    "src/then/lifepast.ts:271"
    ]
   },
   {
    "en": "About {0} in 100",
    "es": "Unos {0} de cada 100",
    "where": [
-    "src/then/lifepast.ts:256"
+    "src/then/lifepast.ts:262"
    ]
   },
   {
@@ -2540,21 +2540,21 @@
    "en": "About {0} years",
    "es": "Unos {0} años",
    "where": [
-    "src/then/lifepast.ts:254"
+    "src/then/lifepast.ts:260"
    ]
   },
   {
    "en": "About {0}%",
    "es": "Cerca del {0} %",
    "where": [
-    "src/then/lifepast.ts:263"
+    "src/then/lifepast.ts:269"
    ]
   },
   {
    "en": "About {0}% of the people",
    "es": "Cerca del {0} % de la gente",
    "where": [
-    "src/then/lifepast.ts:264"
+    "src/then/lifepast.ts:270"
    ]
   },
   {
@@ -2752,7 +2752,7 @@
    "en": "Add your data",
    "es": "Agregar tus datos",
    "where": [
-    "src/app/i18n.ts:123"
+    "src/app/i18n.ts:124"
    ]
   },
   {
@@ -2811,7 +2811,7 @@
    "en": "Africa",
    "es": "África",
    "where": [
-    "src/app/i18n.ts:102",
+    "src/app/i18n.ts:103",
     "src/master/master.ts:73",
     "src/play/hop.ts:32",
     "src/play/names.ts:23",
@@ -2962,7 +2962,7 @@
    "en": "Aftermath",
    "es": "Después",
    "where": [
-    "src/app/i18n.ts:197"
+    "src/app/i18n.ts:198"
    ]
   },
   {
@@ -3210,7 +3210,7 @@
    "en": "All conflicts",
    "es": "Todos los conflictos",
    "where": [
-    "src/app/i18n.ts:182"
+    "src/app/i18n.ts:183"
    ]
   },
   {
@@ -3338,7 +3338,7 @@
    "en": "All stories",
    "es": "Todas las historias",
    "where": [
-    "src/app/i18n.ts:324"
+    "src/app/i18n.ts:325"
    ]
   },
   {
@@ -3568,7 +3568,7 @@
    "en": "Always on the GPU while the Earth moves: softer for a moment when zoomed in, never slower",
    "es": "Siempre con la GPU mientras la Tierra se mueve: más borroso por un momento de cerca, nunca más lento",
    "where": [
-    "src/ui/settings.ts:118"
+    "src/ui/settings.ts:119"
    ]
   },
   {
@@ -3596,7 +3596,7 @@
    "en": "Ambient mode",
    "es": "Modo ambiente",
    "where": [
-    "src/app/i18n.ts:68"
+    "src/app/i18n.ts:69"
    ]
   },
   {
@@ -3718,7 +3718,7 @@
    "en": "An empire",
    "es": "Un imperio",
    "where": [
-    "src/then/lifepast.ts:159"
+    "src/then/lifepast.ts:165"
    ]
   },
   {
@@ -4020,7 +4020,7 @@
    "en": "Antarctica",
    "es": "Antártida",
    "where": [
-    "src/app/i18n.ts:106"
+    "src/app/i18n.ts:107"
    ]
   },
   {
@@ -4069,7 +4069,7 @@
    "en": "Antiquity",
    "es": "Antigüedad",
    "where": [
-    "src/app/i18n.ts:188"
+    "src/app/i18n.ts:189"
    ]
   },
   {
@@ -4175,7 +4175,7 @@
    "en": "App updated",
    "es": "App actualizada",
    "where": [
-    "src/app/i18n.ts:98"
+    "src/app/i18n.ts:99"
    ]
   },
   {
@@ -4372,7 +4372,7 @@
    "en": "Area",
    "es": "Superficie",
    "where": [
-    "src/app/i18n.ts:85",
+    "src/app/i18n.ts:86",
     "src/green/cards.ts:136",
     "src/play/hop.ts:437",
     "src/tools/tools.ts:181",
@@ -4576,7 +4576,7 @@
    "en": "Art of the world",
    "es": "Arte del mundo",
    "where": [
-    "src/app/i18n.ts:258",
+    "src/app/i18n.ts:259",
     "src/learn/learn.ts:2674",
     "src/modes/stories.ts:214"
    ]
@@ -4676,7 +4676,7 @@
    "en": "Asia",
    "es": "Asia",
    "where": [
-    "src/app/i18n.ts:101",
+    "src/app/i18n.ts:102",
     "src/master/master.ts:73",
     "src/play/hop.ts:32",
     "src/play/names.ts:23",
@@ -5061,7 +5061,7 @@
    "en": "Athletes",
    "es": "Atletas",
    "where": [
-    "src/app/i18n.ts:312"
+    "src/app/i18n.ts:313"
    ]
   },
   {
@@ -5179,7 +5179,7 @@
    "en": "Auto",
    "es": "Auto",
    "where": [
-    "src/app/i18n.ts:65"
+    "src/app/i18n.ts:66"
    ]
   },
   {
@@ -5229,7 +5229,7 @@
    "es": "Temperatura media",
    "where": [
     "src/deeptime/deeptime.ts:670",
-    "src/then/machine.ts:836"
+    "src/then/machine.ts:838"
    ]
   },
   {
@@ -5278,7 +5278,7 @@
    "en": "Azimuthal equidistant",
    "es": "Azimutal equidistante",
    "where": [
-    "src/app/i18n.ts:138"
+    "src/app/i18n.ts:139"
    ]
   },
   {
@@ -5389,10 +5389,10 @@
    "en": "Back to today",
    "es": "Volver a hoy",
    "where": [
-    "src/then/machine.ts:543",
-    "src/then/machine.ts:543",
-    "src/then/machine.ts:594",
-    "src/then/machine.ts:594"
+    "src/then/machine.ts:545",
+    "src/then/machine.ts:545",
+    "src/then/machine.ts:596",
+    "src/then/machine.ts:596"
    ]
   },
   {
@@ -5407,7 +5407,7 @@
    "es": "Volver a {0}",
    "where": [
     "src/guide/guide.ts:344",
-    "src/then/machine.ts:794"
+    "src/then/machine.ts:796"
    ]
   },
   {
@@ -5478,7 +5478,7 @@
    "en": "Bands of families, no rulers",
    "es": "Grupos de familias, sin gobernantes",
    "where": [
-    "src/then/lifepast.ts:155"
+    "src/then/lifepast.ts:161"
    ]
   },
   {
@@ -5663,14 +5663,14 @@
    "en": "Battery saver",
    "es": "Ahorro de batería",
    "where": [
-    "src/app/i18n.ts:67"
+    "src/app/i18n.ts:68"
    ]
   },
   {
    "en": "Battles",
    "es": "Batallas",
    "where": [
-    "src/app/i18n.ts:198",
+    "src/app/i18n.ts:199",
     "src/play/pin.ts:23"
    ]
   },
@@ -5793,7 +5793,7 @@
    "en": "Beliefs",
    "es": "Creencias",
    "where": [
-    "src/then/lifepast.ts:262"
+    "src/then/lifepast.ts:268"
    ]
   },
   {
@@ -5954,7 +5954,7 @@
    "en": "Beside another life…",
    "es": "Junto a otra vida…",
    "where": [
-    "src/app/i18n.ts:280"
+    "src/app/i18n.ts:281"
    ]
   },
   {
@@ -6315,7 +6315,7 @@
    "en": "Books and writers",
    "es": "Libros y escritores",
    "where": [
-    "src/app/i18n.ts:255",
+    "src/app/i18n.ts:256",
     "src/learn/learn.ts:2674",
     "src/modes/stories.ts:213"
    ]
@@ -6379,16 +6379,16 @@
    "es": "Fronteras de {0}",
    "where": [
     "src/play/whenguess.ts:164",
-    "src/then/machine.ts:514",
-    "src/then/machine.ts:738",
-    "src/then/machine.ts:776"
+    "src/then/machine.ts:516",
+    "src/then/machine.ts:740",
+    "src/then/machine.ts:778"
    ]
   },
   {
    "en": "Borders through time",
    "es": "Fronteras en el tiempo",
    "where": [
-    "src/app/i18n.ts:176",
+    "src/app/i18n.ts:177",
     "src/modes/history.ts:60",
     "src/modes/history.ts:196"
    ]
@@ -6418,7 +6418,7 @@
    "en": "Born",
    "es": "Nació",
    "where": [
-    "src/app/i18n.ts:283",
+    "src/app/i18n.ts:284",
     "src/lives/born.ts:148"
    ]
   },
@@ -6553,7 +6553,7 @@
    "en": "Both in {place}",
    "es": "Ambos en {place}",
    "where": [
-    "src/app/i18n.ts:288"
+    "src/app/i18n.ts:289"
    ]
   },
   {
@@ -6731,14 +6731,14 @@
    "en": "Browse",
    "es": "Explorar",
    "where": [
-    "src/app/i18n.ts:327"
+    "src/app/i18n.ts:328"
    ]
   },
   {
    "en": "Browse everything",
    "es": "Explorarlo todo",
    "where": [
-    "src/app/i18n.ts:331"
+    "src/app/i18n.ts:332"
    ]
   },
   {
@@ -7058,8 +7058,8 @@
    "en": "CO₂ in the air",
    "es": "CO₂ en el aire",
    "where": [
-    "src/then/machine.ts:819",
-    "src/then/machine.ts:835"
+    "src/then/machine.ts:821",
+    "src/then/machine.ts:837"
    ]
   },
   {
@@ -7073,7 +7073,7 @@
    "en": "CO₂ {0} ppm",
    "es": "CO₂ {0} ppm",
    "where": [
-    "src/then/machine.ts:846"
+    "src/then/machine.ts:848"
    ]
   },
   {
@@ -7224,7 +7224,7 @@
    "where": [
     "src/addons/panel.ts:170",
     "src/app/backup.ts:132",
-    "src/app/i18n.ts:282",
+    "src/app/i18n.ts:283",
     "src/ui/terrain.ts:129"
    ]
   },
@@ -7246,7 +7246,7 @@
    "en": "Capital",
    "es": "Capital",
    "where": [
-    "src/app/i18n.ts:83",
+    "src/app/i18n.ts:84",
     "src/fill/fill.ts:87"
    ]
   },
@@ -7363,7 +7363,7 @@
    "en": "Casualties",
    "es": "Bajas",
    "where": [
-    "src/app/i18n.ts:206"
+    "src/app/i18n.ts:207"
    ]
   },
   {
@@ -7443,7 +7443,7 @@
    "en": "Cenozoic (since 66 million years ago)",
    "es": "Cenozoico (desde hace 66 millones de años)",
    "where": [
-    "src/app/i18n.ts:186"
+    "src/app/i18n.ts:187"
    ]
   },
   {
@@ -7529,7 +7529,7 @@
    "en": "Champions",
    "es": "Campeón",
    "where": [
-    "src/app/i18n.ts:303"
+    "src/app/i18n.ts:304"
    ]
   },
   {
@@ -7688,14 +7688,14 @@
    "en": "Chiefs and tribes",
    "es": "Jefes y tribus",
    "where": [
-    "src/then/lifepast.ts:156"
+    "src/then/lifepast.ts:162"
    ]
   },
   {
    "en": "Children dying before 5",
    "es": "Niños que morían antes de los 5",
    "where": [
-    "src/then/lifepast.ts:256"
+    "src/then/lifepast.ts:262"
    ]
   },
   {
@@ -7874,7 +7874,7 @@
    "en": "City-states",
    "es": "Ciudades-estado",
    "where": [
-    "src/then/lifepast.ts:157"
+    "src/then/lifepast.ts:163"
    ]
   },
   {
@@ -7972,7 +7972,7 @@
    "en": "Climate & weather",
    "es": "Clima y tiempo",
    "where": [
-    "src/app/i18n.ts:113"
+    "src/app/i18n.ts:114"
    ]
   },
   {
@@ -8029,7 +8029,7 @@
    "en": "Close",
    "es": "Cerrar",
    "where": [
-    "src/app/i18n.ts:81",
+    "src/app/i18n.ts:82",
     "src/guide/guide.ts:353",
     "src/guide/guide.ts:353",
     "src/space/around.ts:1189",
@@ -8309,7 +8309,7 @@
    "en": "Colour family = continent; every country has its own shade.",
    "es": "Familia de color = continente; cada país tiene su propio tono.",
    "where": [
-    "src/app/i18n.ts:108"
+    "src/app/i18n.ts:109"
    ]
   },
   {
@@ -8401,7 +8401,7 @@
    "en": "Coming soon",
    "es": "Próximamente",
    "where": [
-    "src/app/i18n.ts:355"
+    "src/app/i18n.ts:356"
    ]
   },
   {
@@ -8445,7 +8445,7 @@
    "en": "Compare",
    "es": "Comparar",
    "where": [
-    "src/app/i18n.ts:125",
+    "src/app/i18n.ts:126",
     "src/tools/tools.ts:52",
     "src/tools/tools.ts:150"
    ]
@@ -8478,7 +8478,7 @@
    "en": "Compare with where I am",
    "es": "Comparar con dónde estoy",
    "where": [
-    "src/layers/packs/lifepast.ts:110"
+    "src/layers/packs/lifepast.ts:140"
    ]
   },
   {
@@ -8492,7 +8492,7 @@
    "en": "Compromise",
    "es": "De compromiso",
    "where": [
-    "src/app/i18n.ts:157"
+    "src/app/i18n.ts:158"
    ]
   },
   {
@@ -8520,14 +8520,14 @@
    "en": "Conformal",
    "es": "Conforme",
    "where": [
-    "src/app/i18n.ts:155"
+    "src/app/i18n.ts:156"
    ]
   },
   {
    "en": "Conformal view from the opposite side of Earth.",
    "es": "Vista conforme desde el lado opuesto de la Tierra.",
    "where": [
-    "src/app/i18n.ts:154"
+    "src/app/i18n.ts:155"
    ]
   },
   {
@@ -8558,7 +8558,7 @@
    "en": "Continent",
    "es": "Continente",
    "where": [
-    "src/app/i18n.ts:86"
+    "src/app/i18n.ts:87"
    ]
   },
   {
@@ -8614,14 +8614,14 @@
    "en": "Continents",
    "es": "Continentes",
    "where": [
-    "src/app/i18n.ts:99"
+    "src/app/i18n.ts:100"
    ]
   },
   {
    "en": "Continents of {when}",
    "es": "Continentes de {when}",
    "where": [
-    "src/app/i18n.ts:225"
+    "src/app/i18n.ts:226"
    ]
   },
   {
@@ -8682,7 +8682,7 @@
    "where": [
     "src/play/hop.ts:391",
     "src/play/pin.ts:203",
-    "src/then/machine.ts:912"
+    "src/then/machine.ts:914"
    ]
   },
   {
@@ -8893,7 +8893,7 @@
    "en": "Could not load this filter’s data.",
    "es": "No se pudieron cargar los datos de este filtro.",
    "where": [
-    "src/app/i18n.ts:162"
+    "src/app/i18n.ts:163"
    ]
   },
   {
@@ -8922,7 +8922,7 @@
    "en": "Could read",
    "es": "Sabían leer",
    "where": [
-    "src/then/lifepast.ts:263"
+    "src/then/lifepast.ts:269"
    ]
   },
   {
@@ -9043,7 +9043,7 @@
    "en": "Countries are drawn with today’s borders: a team of the past (the Soviet Union, Yugoslavia) colours all the countries it is today. Tap a country for its result.",
    "es": "Los países se dibujan con sus fronteras de hoy: un equipo del pasado (la Unión Soviética, Yugoslavia) colorea todos los países que hoy lo forman. Toca un país para ver su resultado.",
    "where": [
-    "src/app/i18n.ts:319"
+    "src/app/i18n.ts:320"
    ]
   },
   {
@@ -9205,7 +9205,7 @@
    "en": "Credits",
    "es": "Créditos",
    "where": [
-    "src/ui/settings.ts:142"
+    "src/ui/settings.ts:143"
    ]
   },
   {
@@ -9375,7 +9375,7 @@
    "en": "Culture & society",
    "es": "Cultura y sociedad",
    "where": [
-    "src/app/i18n.ts:116"
+    "src/app/i18n.ts:117"
    ]
   },
   {
@@ -9389,7 +9389,7 @@
    "en": "Currency",
    "es": "Moneda",
    "where": [
-    "src/app/i18n.ts:89"
+    "src/app/i18n.ts:90"
    ]
   },
   {
@@ -9477,7 +9477,7 @@
    "en": "Cycle through filters",
    "es": "Ir cambiando de filtro",
    "where": [
-    "src/app/i18n.ts:72"
+    "src/app/i18n.ts:73"
    ]
   },
   {
@@ -9708,7 +9708,7 @@
    "en": "Data credits",
    "es": "Créditos de datos",
    "where": [
-    "src/app/i18n.ts:164"
+    "src/app/i18n.ts:165"
    ]
   },
   {
@@ -9729,7 +9729,7 @@
    "en": "Date",
    "es": "Fecha",
    "where": [
-    "src/app/i18n.ts:203",
+    "src/app/i18n.ts:204",
     "src/space/orrery.ts:98"
    ]
   },
@@ -9864,7 +9864,7 @@
    "en": "Deaths so far (estimate)",
    "es": "Muertes hasta ahora (estimación)",
    "where": [
-    "src/app/i18n.ts:211"
+    "src/app/i18n.ts:212"
    ]
   },
   {
@@ -10136,7 +10136,7 @@
    "en": "Detail",
    "es": "Detalle",
    "where": [
-    "src/app/i18n.ts:63",
+    "src/app/i18n.ts:64",
     "src/ui/terrain.ts:144"
    ]
   },
@@ -10151,14 +10151,14 @@
    "en": "Detailed terrain",
    "es": "Relieve detallado",
    "where": [
-    "src/ui/settings.ts:88"
+    "src/ui/settings.ts:89"
    ]
   },
   {
    "en": "Details",
    "es": "Detalles",
    "where": [
-    "src/app/i18n.ts:196"
+    "src/app/i18n.ts:197"
    ]
   },
   {
@@ -10244,7 +10244,7 @@
    "en": "Did not take part",
    "es": "No participó",
    "where": [
-    "src/app/i18n.ts:307"
+    "src/app/i18n.ts:308"
    ]
   },
   {
@@ -10258,7 +10258,7 @@
    "en": "Died",
    "es": "Murió",
    "where": [
-    "src/app/i18n.ts:284",
+    "src/app/i18n.ts:285",
     "src/lives/born.ts:149"
    ]
   },
@@ -10469,7 +10469,7 @@
    "en": "Donate on Ko-fi",
    "es": "Donar en Ko-fi",
    "where": [
-    "src/ui/settings.ts:154"
+    "src/ui/settings.ts:155"
    ]
   },
   {
@@ -10609,7 +10609,7 @@
    "en": "Drag back in time, or step through the important dates",
    "es": "Arrastra hacia el pasado o recorre las fechas importantes",
    "where": [
-    "src/then/machine.ts:769"
+    "src/then/machine.ts:771"
    ]
   },
   {
@@ -10693,7 +10693,7 @@
    "en": "Dry land, under the sea today ({0} m deep)",
    "es": "Tierra firme, hoy bajo el mar ({0} m de profundidad)",
    "where": [
-    "src/then/machine.ts:524"
+    "src/then/machine.ts:526"
    ]
   },
   {
@@ -10908,8 +10908,8 @@
    "en": "Earlier stop",
    "es": "Parada anterior",
    "where": [
-    "src/then/machine.ts:576",
-    "src/then/machine.ts:576"
+    "src/then/machine.ts:578",
+    "src/then/machine.ts:578"
    ]
   },
   {
@@ -10952,7 +10952,7 @@
    "en": "Early modern era",
    "es": "Edad Moderna",
    "where": [
-    "src/app/i18n.ts:190"
+    "src/app/i18n.ts:191"
    ]
   },
   {
@@ -10996,7 +10996,7 @@
    "en": "Earth science",
    "es": "Ciencias de la Tierra",
    "where": [
-    "src/app/i18n.ts:114"
+    "src/app/i18n.ts:115"
    ]
   },
   {
@@ -11117,14 +11117,14 @@
    "en": "Eckert IV",
    "es": "Eckert IV",
    "where": [
-    "src/app/i18n.ts:137"
+    "src/app/i18n.ts:138"
    ]
   },
   {
    "en": "Economy & energy",
    "es": "Economía y energía",
    "where": [
-    "src/app/i18n.ts:115"
+    "src/app/i18n.ts:116"
    ]
   },
   {
@@ -11245,7 +11245,7 @@
    "en": "Elections, but not free or fair",
    "es": "Elecciones, pero no libres ni justas",
    "where": [
-    "src/then/lifepast.ts:168"
+    "src/then/lifepast.ts:174"
    ]
   },
   {
@@ -11443,7 +11443,7 @@
    "en": "Enslaved or serfs",
    "es": "Esclavos o siervos",
    "where": [
-    "src/then/lifepast.ts:264"
+    "src/then/lifepast.ts:270"
    ]
   },
   {
@@ -11464,35 +11464,35 @@
    "en": "Equal Earth",
    "es": "Equal Earth",
    "where": [
-    "src/app/i18n.ts:133"
+    "src/app/i18n.ts:134"
    ]
   },
   {
    "en": "Equal-area",
    "es": "Equivalente",
    "where": [
-    "src/app/i18n.ts:156"
+    "src/app/i18n.ts:157"
    ]
   },
   {
    "en": "Equal-area ellipse, often used for global data.",
    "es": "Elipse de áreas iguales, usada para datos globales.",
    "where": [
-    "src/app/i18n.ts:149"
+    "src/app/i18n.ts:150"
    ]
   },
   {
    "en": "Equal-area rectangle: true sizes, stretched shapes.",
    "es": "Rectángulo de áreas iguales: tamaños reales, formas estiradas.",
    "where": [
-    "src/app/i18n.ts:150"
+    "src/app/i18n.ts:151"
    ]
   },
   {
    "en": "Equal-area with rounded poles.",
    "es": "Áreas iguales con polos redondeados.",
    "where": [
-    "src/app/i18n.ts:151"
+    "src/app/i18n.ts:152"
    ]
   },
   {
@@ -11534,7 +11534,7 @@
    "en": "Equidistant",
    "es": "Equidistante",
    "where": [
-    "src/app/i18n.ts:158"
+    "src/app/i18n.ts:159"
    ]
   },
   {
@@ -11548,7 +11548,7 @@
    "en": "Eras and ideas",
    "es": "Épocas e ideas",
    "where": [
-    "src/app/i18n.ts:213",
+    "src/app/i18n.ts:214",
     "src/modes/stories.ts:200"
    ]
   },
@@ -11699,7 +11699,7 @@
    "en": "Europe",
    "es": "Europa",
    "where": [
-    "src/app/i18n.ts:100",
+    "src/app/i18n.ts:101",
     "src/learn/tours.ts:91",
     "src/master/master.ts:73",
     "src/play/hop.ts:32",
@@ -11732,7 +11732,7 @@
    "es": "Acontecimientos",
    "where": [
     "src/addons/stories.ts:148",
-    "src/app/i18n.ts:199"
+    "src/app/i18n.ts:200"
    ]
   },
   {
@@ -11753,7 +11753,7 @@
    "en": "Every Olympics and every World Cup: the host city, the countries that took part, the medals, the champions and the boycotts; the Tour de France and the great marathons.",
    "es": "Todos los Juegos Olímpicos y todos los Mundiales: la ciudad sede, los países que participaron, las medallas, los campeones y los boicots; el Tour de Francia y los grandes maratones.",
    "where": [
-    "src/app/i18n.ts:232"
+    "src/app/i18n.ts:233"
    ]
   },
   {
@@ -12035,7 +12035,7 @@
    "en": "Everything about",
    "es": "Todo sobre",
    "where": [
-    "src/app/i18n.ts:57"
+    "src/app/i18n.ts:58"
    ]
   },
   {
@@ -12106,7 +12106,7 @@
    "en": "Explore {0} maps, travel through time with hundreds of stories, plan a trip with the travel guide, and learn every country, capital and flag with games and a challenge each day.",
    "es": "Explora {0} mapas, viaja en el tiempo con cientos de historias, planea un viaje con la guía y aprende todos los países, capitales y banderas con juegos y un reto cada día.",
    "where": [
-    "src/ui/settings.ts:131"
+    "src/ui/settings.ts:132"
    ]
   },
   {
@@ -12289,7 +12289,7 @@
    "en": "Famous conflicts step by step: territory, invasions, battles and their human cost.",
    "es": "Conflictos famosos paso a paso: territorio, invasiones, batallas y su coste humano.",
    "where": [
-    "src/app/i18n.ts:180"
+    "src/app/i18n.ts:181"
    ]
   },
   {
@@ -12374,7 +12374,7 @@
    "en": "Fauna",
    "es": "Fauna",
    "where": [
-    "src/app/i18n.ts:118"
+    "src/app/i18n.ts:119"
    ]
   },
   {
@@ -12653,7 +12653,7 @@
    "en": "Filter values under country names",
    "es": "Valores del filtro bajo los nombres de país",
    "where": [
-    "src/app/i18n.ts:56"
+    "src/app/i18n.ts:57"
    ]
   },
   {
@@ -12689,7 +12689,7 @@
    "en": "Final ranking",
    "es": "Clasificación final",
    "where": [
-    "src/app/i18n.ts:314"
+    "src/app/i18n.ts:315"
    ]
   },
   {
@@ -12901,7 +12901,7 @@
    "en": "Fish and sea mammals",
    "es": "Pescado y mamíferos marinos",
    "where": [
-    "src/then/lifepast.ts:185"
+    "src/then/lifepast.ts:191"
    ]
   },
   {
@@ -13023,7 +13023,7 @@
    "en": "Flora",
    "es": "Flora",
    "where": [
-    "src/app/i18n.ts:117"
+    "src/app/i18n.ts:118"
    ]
   },
   {
@@ -13093,7 +13093,7 @@
    "en": "Fly here",
    "es": "Volar aquí",
    "where": [
-    "src/app/i18n.ts:93"
+    "src/app/i18n.ts:94"
    ]
   },
   {
@@ -13150,7 +13150,7 @@
    "en": "Follow a life place by place: where they were born, studied and worked, their great works and moments, exile and death. Scientists, writers, artists, musicians, leaders and athletes, from Hatshepsut to our time.",
    "es": "Sigue una vida lugar por lugar: dónde nació, estudió y trabajó, sus grandes obras y momentos, el exilio y la muerte. Científicos, escritores, artistas, músicos, líderes y deportistas, desde Hatshepsut hasta nuestro tiempo.",
    "where": [
-    "src/app/i18n.ts:268"
+    "src/app/i18n.ts:269"
    ]
   },
   {
@@ -13178,7 +13178,7 @@
    "en": "Follow their life",
    "es": "Seguir su vida",
    "where": [
-    "src/app/i18n.ts:285",
+    "src/app/i18n.ts:286",
     "src/lives/born.ts:152"
    ]
   },
@@ -13221,7 +13221,7 @@
    "en": "Food through time",
    "es": "La comida en el tiempo",
    "where": [
-    "src/app/i18n.ts:216",
+    "src/app/i18n.ts:217",
     "src/modes/stories.ts:201"
    ]
   },
@@ -13324,7 +13324,7 @@
    "en": "Forget my year",
    "es": "Olvidar mi año",
    "where": [
-    "src/then/machine.ts:917"
+    "src/then/machine.ts:919"
    ]
   },
   {
@@ -13495,7 +13495,7 @@
    "en": "Fourth place",
    "es": "Cuarto lugar",
    "where": [
-    "src/app/i18n.ts:306"
+    "src/app/i18n.ts:307"
    ]
   },
   {
@@ -13516,14 +13516,14 @@
    "en": "Free elections",
    "es": "Elecciones libres",
    "where": [
-    "src/then/lifepast.ts:169"
+    "src/then/lifepast.ts:175"
    ]
   },
   {
    "en": "Free elections and strong rights",
    "es": "Elecciones libres y derechos firmes",
    "where": [
-    "src/then/lifepast.ts:170"
+    "src/then/lifepast.ts:176"
    ]
   },
   {
@@ -13558,7 +13558,7 @@
    "en": "From",
    "es": "Desde",
    "where": [
-    "src/app/i18n.ts:173",
+    "src/app/i18n.ts:174",
     "src/guide/export.ts:123"
    ]
   },
@@ -13566,7 +13566,7 @@
    "en": "From 1800, elections and rights by Regimes of the World (V-Dem), for places without a written history here.",
    "es": "Desde 1800, elecciones y derechos según Regimes of the World (V-Dem), para los lugares sin una historia escrita aquí.",
    "where": [
-    "src/layers/packs/lifepast.ts:278"
+    "src/layers/packs/lifepast.ts:309"
    ]
   },
   {
@@ -13755,7 +13755,7 @@
    "en": "From our earliest ancestors to the great civilizations: where people came from, where they went and what they built.",
    "es": "De nuestros primeros antepasados a las grandes civilizaciones: de dónde venimos, a dónde fuimos y qué construimos.",
    "where": [
-    "src/app/i18n.ts:321"
+    "src/app/i18n.ts:322"
    ]
   },
   {
@@ -13843,21 +13843,21 @@
    "en": "From the first farms to the world’s kitchens: where crops were tamed, how foods travelled and where dishes were born.",
    "es": "De las primeras granjas a las cocinas del mundo: dónde se domesticaron los cultivos, cómo viajaron los alimentos y dónde nacieron los platos.",
    "where": [
-    "src/app/i18n.ts:217"
+    "src/app/i18n.ts:218"
    ]
   },
   {
    "en": "From the first microbes to the dinosaurs, the Ice Age giants and the animals we live with, on the drifting continents.",
    "es": "De los primeros microbios a los dinosaurios, los gigantes de la Edad de Hielo y los animales con los que vivimos, sobre los continentes a la deriva.",
    "where": [
-    "src/app/i18n.ts:222"
+    "src/app/i18n.ts:223"
    ]
   },
   {
    "en": "From the first rockets to footprints on the Moon and rovers on Mars: the space race, robots to the planets, and the astronomers who mapped the sky.",
    "es": "De los primeros cohetes a las huellas en la Luna y los vehículos en Marte: la carrera espacial, los robots que viajaron a los planetas y los astrónomos que cartografiaron el cielo.",
    "where": [
-    "src/app/i18n.ts:293"
+    "src/app/i18n.ts:294"
    ]
   },
   {
@@ -13963,14 +13963,14 @@
    "en": "Full screen",
    "es": "Pantalla completa",
    "where": [
-    "src/app/i18n.ts:77"
+    "src/app/i18n.ts:78"
    ]
   },
   {
    "en": "Full-screen rotating globe with your filters",
    "es": "Globo girando a pantalla completa con tus filtros",
    "where": [
-    "src/app/i18n.ts:69"
+    "src/app/i18n.ts:70"
    ]
   },
   {
@@ -13984,7 +13984,7 @@
    "en": "Fun facts",
    "es": "Curiosidades",
    "where": [
-    "src/app/i18n.ts:121"
+    "src/app/i18n.ts:122"
    ]
   },
   {
@@ -14029,7 +14029,7 @@
    "en": "GDP",
    "es": "PIB",
    "where": [
-    "src/app/i18n.ts:90",
+    "src/app/i18n.ts:91",
     "src/tools/tools.ts:184"
    ]
   },
@@ -14037,7 +14037,7 @@
    "en": "GDP per person",
    "es": "PIB por persona",
    "where": [
-    "src/app/i18n.ts:91",
+    "src/app/i18n.ts:92",
     "src/layers/basics.ts:48",
     "src/tools/tools.ts:183"
    ]
@@ -14134,7 +14134,7 @@
    "en": "Gall–Peters",
    "es": "Gall-Peters",
    "where": [
-    "src/app/i18n.ts:136"
+    "src/app/i18n.ts:137"
    ]
   },
   {
@@ -14171,7 +14171,7 @@
    "en": "Games of the world",
    "es": "Juegos del mundo",
    "where": [
-    "src/app/i18n.ts:231",
+    "src/app/i18n.ts:232",
     "src/learn/learn.ts:2674",
     "src/modes/stories.ts:205"
    ]
@@ -14230,7 +14230,7 @@
    "en": "Gapminder (life expectancy, income, children), {0}",
    "es": "Gapminder (esperanza de vida, ingreso, niños), {0}",
    "where": [
-    "src/then/lifepast.ts:276"
+    "src/then/lifepast.ts:282"
    ]
   },
   {
@@ -14441,7 +14441,7 @@
    "en": "Globe",
    "es": "Globo",
    "where": [
-    "src/app/i18n.ts:127"
+    "src/app/i18n.ts:128"
    ]
   },
   {
@@ -14505,14 +14505,14 @@
    "en": "Go back in time and see how people lived: where you would have wanted to live, life expectancy, income, what people ate, who ruled and what languages they spoke, compared with home today.",
    "es": "Retrocede en el tiempo y mira cómo vivía la gente: dónde habrías querido vivir, la esperanza de vida, el ingreso, qué se comía, quién gobernaba y qué lenguas se hablaban, comparado con tu país hoy.",
    "where": [
-    "src/layers/packs/lifepast.ts:140"
+    "src/layers/packs/lifepast.ts:170"
    ]
   },
   {
    "en": "Go back in time to see what people ate in each place.",
    "es": "Retrocede en el tiempo para ver qué se comía en cada lugar.",
    "where": [
-    "src/layers/packs/lifepast.ts:217"
+    "src/layers/packs/lifepast.ts:247"
    ]
   },
   {
@@ -14615,7 +14615,7 @@
    "en": "Golden ages and big ideas: where they happened, the people, their works and how they spread.",
    "es": "Edades de oro y grandes ideas: dónde ocurrieron, sus protagonistas, sus obras y cómo se difundieron.",
    "where": [
-    "src/app/i18n.ts:214"
+    "src/app/i18n.ts:215"
    ]
   },
   {
@@ -14679,15 +14679,15 @@
    "en": "Government",
    "es": "Gobierno",
    "where": [
-    "src/layers/packs/lifepast.ts:133",
-    "src/then/lifepast.ts:260"
+    "src/layers/packs/lifepast.ts:163",
+    "src/then/lifepast.ts:266"
    ]
   },
   {
    "en": "Government, {0}",
    "es": "Gobierno, {0}",
    "where": [
-    "src/layers/packs/lifepast.ts:276"
+    "src/layers/packs/lifepast.ts:307"
    ]
   },
   {
@@ -14760,7 +14760,7 @@
    "en": "Great books where they take place, and their writers where they lived: epics, tales that travelled, novels, poetry, literature in Spanish and the story of the book, with lines in their own languages.",
    "es": "Grandes libros donde transcurren, y sus autores donde vivieron: epopeyas, cuentos que viajaron, novelas, poesía, la literatura en español y la historia del libro, con versos y frases en su propia lengua.",
    "where": [
-    "src/app/i18n.ts:256"
+    "src/app/i18n.ts:257"
    ]
   },
   {
@@ -14775,7 +14775,7 @@
    "en": "Great journeys, from Xuanzang, Marco Polo and Ibn Battuta to Cook and the race to the Poles, and the routes that carried silk, spices, gold and salt, and enslaved people across the Atlantic.",
    "es": "Grandes viajes, de Xuanzang, Marco Polo e Ibn Battuta a Cook y la carrera a los polos, y las rutas que llevaron seda, especias, oro y sal, y personas esclavizadas a través del Atlántico.",
    "where": [
-    "src/app/i18n.ts:238"
+    "src/app/i18n.ts:239"
    ]
   },
   {
@@ -14803,7 +14803,7 @@
    "en": "Great structures",
    "es": "Grandes construcciones",
    "where": [
-    "src/app/i18n.ts:219",
+    "src/app/i18n.ts:220",
     "src/guide/guide.ts:573",
     "src/guide/guide.ts:744",
     "src/modes/stories.ts:202",
@@ -15253,7 +15253,7 @@
    "en": "Has a recording",
    "es": "Tiene una grabación",
    "where": [
-    "src/app/i18n.ts:298"
+    "src/app/i18n.ts:299"
    ]
   },
   {
@@ -15320,7 +15320,7 @@
    "en": "Height of men",
    "es": "Estatura de los hombres",
    "where": [
-    "src/then/lifepast.ts:265"
+    "src/then/lifepast.ts:271"
    ]
   },
   {
@@ -15384,7 +15384,7 @@
    "en": "Hello. This is how the tours and stories will sound.",
    "es": "Hola. Así sonarán las visitas guiadas y las historias.",
    "where": [
-    "src/ui/settings.ts:179"
+    "src/ui/settings.ts:180"
    ]
   },
   {
@@ -15398,7 +15398,7 @@
    "en": "Help and support",
    "es": "Ayuda y soporte",
    "where": [
-    "src/ui/settings.ts:139"
+    "src/ui/settings.ts:140"
    ]
   },
   {
@@ -15492,8 +15492,8 @@
    "en": "Hide the bar (the date stays)",
    "es": "Ocultar la barra (la fecha se mantiene)",
    "where": [
-    "src/then/machine.ts:592",
-    "src/then/machine.ts:592"
+    "src/then/machine.ts:594",
+    "src/then/machine.ts:594"
    ]
   },
   {
@@ -15508,7 +15508,7 @@
    "en": "High",
    "es": "Alto",
    "where": [
-    "src/app/i18n.ts:66",
+    "src/app/i18n.ts:67",
     "src/guide/export.ts:23"
    ]
   },
@@ -15921,7 +15921,7 @@
    "en": "How",
    "es": "Cómo",
    "where": [
-    "src/app/i18n.ts:338",
+    "src/app/i18n.ts:339",
     "src/play/menu.ts:168"
    ]
   },
@@ -16048,7 +16048,7 @@
    "en": "How people lived in each place of the date’s map",
    "es": "Cómo vivía la gente en cada lugar del mapa de la fecha",
    "where": [
-    "src/layers/packs/lifepast.ts:143"
+    "src/layers/packs/lifepast.ts:173"
    ]
   },
   {
@@ -16077,7 +16077,7 @@
    "en": "How the world’s sports began and changed: the ancient ball games, the first rules, clubs and leagues, the trophies, the women who fought to play, and how one game split into many.",
    "es": "Cómo nacieron y cambiaron los deportes del mundo: los antiguos juegos de pelota, las primeras reglas, clubes y ligas, los trofeos, las mujeres que lucharon por jugar y cómo un juego se dividió en muchos.",
    "where": [
-    "src/app/i18n.ts:235"
+    "src/app/i18n.ts:236"
    ]
   },
   {
@@ -16133,7 +16133,7 @@
    "en": "Human cost",
    "es": "Coste humano",
    "where": [
-    "src/app/i18n.ts:201"
+    "src/app/i18n.ts:202"
    ]
   },
   {
@@ -16387,15 +16387,15 @@
    "en": "Ice sheet",
    "es": "Capa de hielo",
    "where": [
-    "src/then/machine.ts:743",
-    "src/then/machine.ts:749"
+    "src/then/machine.ts:745",
+    "src/then/machine.ts:751"
    ]
   },
   {
    "en": "Ice sheets",
    "es": "Capas de hielo",
    "where": [
-    "src/then/machine.ts:822"
+    "src/then/machine.ts:824"
    ]
   },
   {
@@ -16509,14 +16509,14 @@
    "en": "Imagery",
    "es": "Imágenes",
    "where": [
-    "src/app/i18n.ts:119"
+    "src/app/i18n.ts:120"
    ]
   },
   {
    "en": "Imagery is not available in this projection.",
    "es": "Las imágenes no están disponibles en esta proyección.",
    "where": [
-    "src/app/i18n.ts:160"
+    "src/app/i18n.ts:161"
    ]
   },
   {
@@ -16880,7 +16880,7 @@
    "en": "In between",
    "es": "En medio",
    "where": [
-    "src/layers/packs/lifepast.ts:255"
+    "src/layers/packs/lifepast.ts:286"
    ]
   },
   {
@@ -17411,7 +17411,7 @@
    "en": "In: {name}",
    "es": "En: {name}",
    "where": [
-    "src/app/i18n.ts:353"
+    "src/app/i18n.ts:354"
    ]
   },
   {
@@ -17432,7 +17432,7 @@
    "en": "Income group",
    "es": "Grupo de ingresos",
    "where": [
-    "src/app/i18n.ts:92"
+    "src/app/i18n.ts:93"
    ]
   },
   {
@@ -17446,14 +17446,14 @@
    "en": "Income per person",
    "es": "Ingreso por persona",
    "where": [
-    "src/then/lifepast.ts:257"
+    "src/then/lifepast.ts:263"
    ]
   },
   {
    "en": "Income per person, {0}",
    "es": "Ingreso por persona, {0}",
    "where": [
-    "src/layers/packs/lifepast.ts:268"
+    "src/layers/packs/lifepast.ts:299"
    ]
   },
   {
@@ -17612,7 +17612,7 @@
    "en": "Install app",
    "es": "Instalar app",
    "where": [
-    "src/app/i18n.ts:78"
+    "src/app/i18n.ts:79"
    ]
   },
   {
@@ -17626,7 +17626,7 @@
    "en": "Installed",
    "es": "Instalada",
    "where": [
-    "src/app/i18n.ts:79"
+    "src/app/i18n.ts:80"
    ]
   },
   {
@@ -17719,7 +17719,7 @@
    "en": "Inventions",
    "es": "Inventos",
    "where": [
-    "src/app/i18n.ts:261",
+    "src/app/i18n.ts:262",
     "src/layers/packs/heritage.ts:533",
     "src/learn/learn.ts:2674",
     "src/modes/stories.ts:215",
@@ -17820,6 +17820,13 @@
    "es": "Universos isla",
    "where": [
     "src/learn/progress.ts:158"
+   ]
+  },
+  {
+   "en": "Islands",
+   "es": "Islas",
+   "where": [
+    "src/app/i18n.ts:56"
    ]
   },
   {
@@ -18444,7 +18451,7 @@
    "en": "Journeys and trade routes",
    "es": "Viajes y rutas comerciales",
    "where": [
-    "src/app/i18n.ts:237",
+    "src/app/i18n.ts:238",
     "src/learn/learn.ts:2674",
     "src/modes/stories.ts:207"
    ]
@@ -18643,7 +18650,7 @@
    "en": "Keeps angles for navigation; greatly enlarges the poles.",
    "es": "Conserva los ángulos para navegar; agranda mucho los polos.",
    "where": [
-    "src/app/i18n.ts:143"
+    "src/app/i18n.ts:144"
    ]
   },
   {
@@ -18906,7 +18913,7 @@
    "en": "Label size",
    "es": "Tamaño de etiquetas",
    "where": [
-    "src/app/i18n.ts:59"
+    "src/app/i18n.ts:60"
    ]
   },
   {
@@ -18978,7 +18985,7 @@
    "en": "Lambert azimuthal",
    "es": "Azimutal de Lambert",
    "where": [
-    "src/app/i18n.ts:139"
+    "src/app/i18n.ts:140"
    ]
   },
   {
@@ -18996,7 +19003,7 @@
    "en": "Land",
    "es": "Tierra",
    "where": [
-    "src/then/machine.ts:750"
+    "src/then/machine.ts:752"
    ]
   },
   {
@@ -19046,7 +19053,7 @@
    "en": "Landforms & water",
    "es": "Relieve y agua",
    "where": [
-    "src/app/i18n.ts:112"
+    "src/app/i18n.ts:113"
    ]
   },
   {
@@ -19074,7 +19081,7 @@
    "en": "Lands of other humans",
    "es": "Tierras de otros humanos",
    "where": [
-    "src/then/machine.ts:751"
+    "src/then/machine.ts:753"
    ]
   },
   {
@@ -19098,7 +19105,7 @@
    "en": "Language families, {0}",
    "es": "Familias de lenguas, {0}",
    "where": [
-    "src/layers/packs/lifepast.ts:280"
+    "src/layers/packs/lifepast.ts:311"
    ]
   },
   {
@@ -19126,11 +19133,11 @@
    "en": "Languages",
    "es": "Idiomas",
    "where": [
-    "src/app/i18n.ts:88",
+    "src/app/i18n.ts:89",
     "src/fill/fill.ts:51",
     "src/guide/guide.ts:605",
     "src/layers/packs/facts.ts:85",
-    "src/layers/packs/lifepast.ts:134"
+    "src/layers/packs/lifepast.ts:164"
    ]
   },
   {
@@ -19267,8 +19274,8 @@
    "en": "Later stop",
    "es": "Parada siguiente",
    "where": [
-    "src/then/machine.ts:577",
-    "src/then/machine.ts:577"
+    "src/then/machine.ts:579",
+    "src/then/machine.ts:579"
    ]
   },
   {
@@ -19311,14 +19318,14 @@
    "en": "Latitude then",
    "es": "Latitud entonces",
    "where": [
-    "src/app/i18n.ts:224"
+    "src/app/i18n.ts:225"
    ]
   },
   {
    "en": "Latitude/longitude grid",
    "es": "Cuadrícula de latitud y longitud",
    "where": [
-    "src/app/i18n.ts:60"
+    "src/app/i18n.ts:61"
    ]
   },
   {
@@ -19488,7 +19495,7 @@
    "en": "Legacy",
    "es": "Legado",
    "where": [
-    "src/app/i18n.ts:325",
+    "src/app/i18n.ts:326",
     "src/legacy/legacy.ts:116"
    ]
   },
@@ -19503,7 +19510,7 @@
    "en": "Legend",
    "es": "Leyenda",
    "where": [
-    "src/app/i18n.ts:82"
+    "src/app/i18n.ts:83"
    ]
   },
   {
@@ -19546,7 +19553,7 @@
    "en": "Length of a day",
    "es": "Duración de un día",
    "where": [
-    "src/then/machine.ts:838"
+    "src/then/machine.ts:840"
    ]
   },
   {
@@ -19658,7 +19665,7 @@
    "en": "Life expectancy",
    "es": "Esperanza de vida",
    "where": [
-    "src/layers/packs/lifepast.ts:130",
+    "src/layers/packs/lifepast.ts:160",
     "src/tools/tools.ts:185"
    ]
   },
@@ -19666,14 +19673,14 @@
    "en": "Life expectancy at birth",
    "es": "Esperanza de vida al nacer",
    "where": [
-    "src/then/lifepast.ts:254"
+    "src/then/lifepast.ts:260"
    ]
   },
   {
    "en": "Life expectancy at birth, {0}",
    "es": "Esperanza de vida al nacer, {0}",
    "where": [
-    "src/layers/packs/lifepast.ts:261"
+    "src/layers/packs/lifepast.ts:292"
    ]
   },
   {
@@ -19687,22 +19694,22 @@
    "en": "Life expectancy, income, freedom, reading and peace together, out of 100. Tap a place to compare it with home.",
    "es": "La esperanza de vida, el ingreso, la libertad, la lectura y la paz juntas, sobre 100. Toca un lugar para compararlo con tu país.",
    "where": [
-    "src/layers/packs/lifepast.ts:256"
+    "src/layers/packs/lifepast.ts:287"
    ]
   },
   {
    "en": "Life in the past",
    "es": "La vida en el pasado",
    "where": [
-    "src/layers/packs/lifepast.ts:139",
-    "src/layers/packs/lifepast.ts:206"
+    "src/layers/packs/lifepast.ts:169",
+    "src/layers/packs/lifepast.ts:236"
    ]
   },
   {
    "en": "Life in {0}",
    "es": "La vida en {0}",
    "where": [
-    "src/layers/packs/lifepast.ts:116"
+    "src/layers/packs/lifepast.ts:146"
    ]
   },
   {
@@ -19731,7 +19738,7 @@
    "en": "Life through time",
    "es": "La vida en el tiempo",
    "where": [
-    "src/app/i18n.ts:221",
+    "src/app/i18n.ts:222",
     "src/learn/learn.ts:2674",
     "src/modes/stories.ts:204"
    ]
@@ -19876,7 +19883,7 @@
    "es": "Enlace copiado",
    "where": [
     "src/addons/panel.ts:295",
-    "src/app/i18n.ts:167",
+    "src/app/i18n.ts:168",
     "src/ui/playlists.ts:317"
    ]
   },
@@ -19926,14 +19933,14 @@
    "en": "Listed in {y}, removed in {x}",
    "es": "Inscrito en {y}, retirado en {x}",
    "where": [
-    "src/app/i18n.ts:346"
+    "src/app/i18n.ts:347"
    ]
   },
   {
    "en": "Listed in {y}; part of {into} since {m}",
    "es": "Inscrito en {y}; parte de {into} desde {m}",
    "where": [
-    "src/app/i18n.ts:347"
+    "src/app/i18n.ts:348"
    ]
   },
   {
@@ -20041,7 +20048,7 @@
    "en": "Live",
    "es": "En vivo",
    "where": [
-    "src/app/i18n.ts:120"
+    "src/app/i18n.ts:121"
    ]
   },
   {
@@ -20057,7 +20064,7 @@
    "en": "Lived",
    "es": "Vivió",
    "where": [
-    "src/app/i18n.ts:350",
+    "src/app/i18n.ts:351",
     "src/deeptime/deeptime.ts:975"
    ]
   },
@@ -20095,7 +20102,7 @@
    "en": "Lives on the map",
    "es": "Vidas en el mapa",
    "where": [
-    "src/app/i18n.ts:267",
+    "src/app/i18n.ts:268",
     "src/modes/stories.ts:218"
    ]
   },
@@ -20138,7 +20145,7 @@
    "en": "Loading data…",
    "es": "Cargando datos…",
    "where": [
-    "src/app/i18n.ts:161"
+    "src/app/i18n.ts:162"
    ]
   },
   {
@@ -20190,7 +20197,7 @@
    "where": [
     "src/addons/panel.ts:211",
     "src/guide/guide.ts:452",
-    "src/layers/packs/lifepast.ts:206",
+    "src/layers/packs/lifepast.ts:236",
     "src/sky/scope-guide.ts:49",
     "src/sky/scope-neoview.ts:69"
    ]
@@ -20220,7 +20227,7 @@
    "en": "Local time",
    "es": "Hora local",
    "where": [
-    "src/app/i18n.ts:96",
+    "src/app/i18n.ts:97",
     "src/layers/timezones.ts:96",
     "src/sky/scope-guide.ts:335"
    ]
@@ -20434,7 +20441,7 @@
    "en": "Lords and vassals",
    "es": "Señores y vasallos",
    "where": [
-    "src/then/lifepast.ts:161"
+    "src/then/lifepast.ts:167"
    ]
   },
   {
@@ -20723,7 +20730,7 @@
    "en": "Made by {0}.",
    "es": "Hecho por {0}.",
    "where": [
-    "src/ui/settings.ts:133"
+    "src/ui/settings.ts:134"
    ]
   },
   {
@@ -20915,7 +20922,7 @@
    "en": "Maize, beans and squash",
    "es": "Maíz, frijoles y calabaza",
    "where": [
-    "src/then/lifepast.ts:182"
+    "src/then/lifepast.ts:188"
    ]
   },
   {
@@ -21363,7 +21370,7 @@
    "en": "Masterpieces where they were made and where they are now, from cave paintings to modern art, and the works taken in war and by empires, and those returned.",
    "es": "Obras maestras donde se hicieron y donde están hoy, de las pinturas rupestres al arte moderno, y las obras que se llevaron las guerras y los imperios, y las que se devolvieron.",
    "where": [
-    "src/app/i18n.ts:259"
+    "src/app/i18n.ts:260"
    ]
   },
   {
@@ -21532,7 +21539,7 @@
    "en": "Meat and milk of herds",
    "es": "Carne y leche de los rebaños",
    "where": [
-    "src/then/lifepast.ts:184"
+    "src/then/lifepast.ts:190"
    ]
   },
   {
@@ -21546,15 +21553,15 @@
    "en": "Medal table",
    "es": "Medallero",
    "where": [
-    "src/app/i18n.ts:309",
-    "src/app/i18n.ts:315"
+    "src/app/i18n.ts:310",
+    "src/app/i18n.ts:316"
    ]
   },
   {
    "en": "Medals",
    "es": "Medallas",
    "where": [
-    "src/app/i18n.ts:308"
+    "src/app/i18n.ts:309"
    ]
   },
   {
@@ -21652,7 +21659,7 @@
    "en": "Members",
    "es": "Miembros",
    "where": [
-    "src/app/i18n.ts:210"
+    "src/app/i18n.ts:211"
    ]
   },
   {
@@ -21705,7 +21712,7 @@
    "en": "Mercator",
    "es": "Mercator",
    "where": [
-    "src/app/i18n.ts:129",
+    "src/app/i18n.ts:130",
     "src/learn/tours.ts:96"
    ]
   },
@@ -21759,7 +21766,7 @@
    "en": "Mesozoic (252–66 million years ago)",
    "es": "Mesozoico (hace 252–66 millones de años)",
    "where": [
-    "src/app/i18n.ts:185"
+    "src/app/i18n.ts:186"
    ]
   },
   {
@@ -21924,7 +21931,7 @@
    "en": "Middle Ages",
    "es": "Edad Media",
    "where": [
-    "src/app/i18n.ts:189",
+    "src/app/i18n.ts:190",
     "src/modes/history.ts:36",
     "src/then/when.ts:193"
    ]
@@ -21982,14 +21989,14 @@
    "en": "Miller",
    "es": "Miller",
    "where": [
-    "src/app/i18n.ts:130"
+    "src/app/i18n.ts:131"
    ]
   },
   {
    "en": "Millet and sorghum",
    "es": "Mijo y sorgo",
    "where": [
-    "src/then/lifepast.ts:181"
+    "src/then/lifepast.ts:187"
    ]
   },
   {
@@ -22116,7 +22123,7 @@
    "en": "Mollweide",
    "es": "Mollweide",
    "where": [
-    "src/app/i18n.ts:135"
+    "src/app/i18n.ts:136"
    ]
   },
   {
@@ -22401,7 +22408,7 @@
    "en": "Most of the gap with today is children: many died before 5. Those who grew up often lived into their 50s or 60s.",
    "es": "Casi toda la diferencia con hoy son los niños: muchos morían antes de los 5. Quienes crecían solían vivir hasta los 50 o 60.",
    "where": [
-    "src/layers/packs/lifepast.ts:263"
+    "src/layers/packs/lifepast.ts:294"
    ]
   },
   {
@@ -22581,7 +22588,7 @@
    "en": "Mundora is free and has no ads. If you enjoy it, you can buy me a coffee on Ko-fi: it helps pay for the app stores and the time to keep adding to the globe.",
    "es": "Mundora es gratis y no tiene anuncios. Si te gusta, puedes invitarme un café en Ko-fi: ayuda a pagar las tiendas de apps y el tiempo para seguir agregando cosas al globo.",
    "where": [
-    "src/ui/settings.ts:153"
+    "src/ui/settings.ts:154"
    ]
   },
   {
@@ -22595,7 +22602,7 @@
    "en": "Mundora is the world on one globe: its countries and cities, its nature, its history and its sky.",
    "es": "Mundora es el mundo en un solo globo: sus países y ciudades, su naturaleza, su historia y su cielo.",
    "where": [
-    "src/ui/settings.ts:130"
+    "src/ui/settings.ts:131"
    ]
   },
   {
@@ -22676,7 +22683,7 @@
    "en": "Music and dance",
    "es": "Música y baile",
    "where": [
-    "src/app/i18n.ts:252",
+    "src/app/i18n.ts:253",
     "src/learn/learn.ts:2674",
     "src/modes/stories.ts:212"
    ]
@@ -22708,14 +22715,14 @@
    "en": "Music on: each step with a recording plays a short clip of it.",
    "es": "Música activada: cada paso con una grabación toca un fragmento.",
    "where": [
-    "src/app/i18n.ts:296"
+    "src/app/i18n.ts:297"
    ]
   },
   {
    "en": "Music with the story",
    "es": "Música con la historia",
    "where": [
-    "src/app/i18n.ts:295"
+    "src/app/i18n.ts:296"
    ]
   },
   {
@@ -23044,7 +23051,7 @@
    "en": "Nation",
    "es": "País",
    "where": [
-    "src/app/i18n.ts:300"
+    "src/app/i18n.ts:301"
    ]
   },
   {
@@ -23058,7 +23065,7 @@
    "en": "National Geographic’s world map: low overall distortion.",
    "es": "El mapa de National Geographic: poca distorsión total.",
    "where": [
-    "src/app/i18n.ts:146"
+    "src/app/i18n.ts:147"
    ]
   },
   {
@@ -23146,14 +23153,14 @@
    "en": "Natural Earth",
    "es": "Natural Earth",
    "where": [
-    "src/app/i18n.ts:134"
+    "src/app/i18n.ts:135"
    ]
   },
   {
    "en": "Natural disasters",
    "es": "Desastres naturales",
    "where": [
-    "src/app/i18n.ts:249",
+    "src/app/i18n.ts:250",
     "src/learn/learn.ts:2674",
     "src/modes/stories.ts:211"
    ]
@@ -23734,7 +23741,7 @@
    "en": "Next step",
    "es": "Siguiente paso",
    "where": [
-    "src/app/i18n.ts:194",
+    "src/app/i18n.ts:195",
     "src/play/hop.ts:441"
    ]
   },
@@ -23844,7 +23851,7 @@
    "en": "No account and no ads. What you do stays on this device; to take it to another, use Settings → Your data on another device.",
    "es": "Sin cuenta y sin anuncios. Lo que haces se queda en este dispositivo; para llevarlo a otro, usa Ajustes → Tus datos en otro dispositivo.",
    "where": [
-    "src/ui/settings.ts:132"
+    "src/ui/settings.ts:133"
    ]
   },
   {
@@ -23964,7 +23971,7 @@
    "en": "No data",
    "es": "Sin datos",
    "where": [
-    "src/app/i18n.ts:163",
+    "src/app/i18n.ts:164",
     "src/geology/data.ts:140"
    ]
   },
@@ -24014,7 +24021,7 @@
    "en": "No life matches.",
    "es": "Ninguna vida coincide.",
    "where": [
-    "src/app/i18n.ts:277"
+    "src/app/i18n.ts:278"
    ]
   },
   {
@@ -24056,7 +24063,7 @@
    "en": "No one knows where the land was this long ago",
    "es": "Nadie sabe dónde estaba la tierra hace tanto tiempo",
    "where": [
-    "src/then/machine.ts:505"
+    "src/then/machine.ts:507"
    ]
   },
   {
@@ -24112,7 +24119,7 @@
    "en": "No real elections",
    "es": "Sin elecciones reales",
    "where": [
-    "src/then/lifepast.ts:167"
+    "src/then/lifepast.ts:173"
    ]
   },
   {
@@ -24176,7 +24183,7 @@
    "en": "No state or people on the map",
    "es": "Sin estado ni pueblo en el mapa",
    "where": [
-    "src/then/machine.ts:742"
+    "src/then/machine.ts:744"
    ]
   },
   {
@@ -24218,7 +24225,7 @@
    "en": "Nomad tribes under a khan",
    "es": "Tribus nómadas bajo un kan",
    "where": [
-    "src/then/lifepast.ts:164"
+    "src/then/lifepast.ts:170"
    ]
   },
   {
@@ -24370,7 +24377,7 @@
    "en": "North America",
    "es": "América del Norte",
    "where": [
-    "src/app/i18n.ts:103",
+    "src/app/i18n.ts:104",
     "src/play/hop.ts:32",
     "src/play/tour.ts:27"
    ]
@@ -24459,7 +24466,7 @@
    "en": "Not certain",
    "es": "No es seguro",
    "where": [
-    "src/app/i18n.ts:273"
+    "src/app/i18n.ts:274"
    ]
   },
   {
@@ -24663,7 +24670,7 @@
    "en": "Note",
    "es": "Nota",
    "where": [
-    "src/app/i18n.ts:208",
+    "src/app/i18n.ts:209",
     "src/guide/export.ts:45",
     "src/guide/export.ts:128",
     "src/layers/packs/regional.ts:236",
@@ -24723,7 +24730,7 @@
    "en": "Nothing found",
    "es": "No se ha encontrado nada",
    "where": [
-    "src/app/i18n.ts:351"
+    "src/app/i18n.ts:352"
    ]
   },
   {
@@ -24855,7 +24862,7 @@
    "en": "Now playing",
    "es": "Suena",
    "where": [
-    "src/app/i18n.ts:297"
+    "src/app/i18n.ts:298"
    ]
   },
   {
@@ -24949,7 +24956,7 @@
    "en": "Oceania",
    "es": "Oceanía",
    "where": [
-    "src/app/i18n.ts:105",
+    "src/app/i18n.ts:106",
     "src/master/master.ts:74",
     "src/play/names.ts:23",
     "src/play/outline.ts:23"
@@ -25023,7 +25030,7 @@
    "en": "Offline: showing saved data",
    "es": "Sin conexión: mostrando datos guardados",
    "where": [
-    "src/app/i18n.ts:97"
+    "src/app/i18n.ts:98"
    ]
   },
   {
@@ -25374,7 +25381,7 @@
    "en": "On the List of World Heritage in Danger",
    "es": "En la Lista del Patrimonio Mundial en Peligro",
    "where": [
-    "src/app/i18n.ts:349"
+    "src/app/i18n.ts:350"
    ]
   },
   {
@@ -25451,7 +25458,7 @@
    "en": "On the map",
    "es": "En el mapa",
    "where": [
-    "src/app/i18n.ts:326",
+    "src/app/i18n.ts:327",
     "src/artguide/artguide.ts:113",
     "src/green/finder.ts:78",
     "src/guide/guide.ts:432",
@@ -25620,7 +25627,7 @@
    "en": "One of your device’s own voices reads; the app records and sends nothing.",
    "es": "Lee una voz de tu dispositivo; la app no graba ni envía nada.",
    "where": [
-    "src/ui/settings.ts:184"
+    "src/ui/settings.ts:185"
    ]
   },
   {
@@ -25809,7 +25816,7 @@
    "en": "Only these",
    "es": "Solo estos",
    "where": [
-    "src/ui/filters.ts:98"
+    "src/ui/filters.ts:99"
    ]
   },
   {
@@ -25865,7 +25872,7 @@
    "en": "Open Deep time here",
    "es": "Abrir el tiempo profundo aquí",
    "where": [
-    "src/then/machine.ts:869"
+    "src/then/machine.ts:871"
    ]
   },
   {
@@ -25897,7 +25904,7 @@
    "en": "Open source (GPL-3.0). Every map and story names its sources; the data keep their own licences.",
    "es": "Código abierto (GPL-3.0). Cada mapa e historia nombra sus fuentes; los datos conservan sus propias licencias.",
    "where": [
-    "src/ui/settings.ts:134"
+    "src/ui/settings.ts:135"
    ]
   },
   {
@@ -25918,7 +25925,7 @@
    "en": "Open-ocean islands",
    "es": "Islas oceánicas",
    "where": [
-    "src/app/i18n.ts:107"
+    "src/app/i18n.ts:108"
    ]
   },
   {
@@ -26042,7 +26049,7 @@
    "en": "Other families",
    "es": "Otras familias",
    "where": [
-    "src/then/lifepast.ts:233"
+    "src/then/lifepast.ts:239"
    ]
   },
   {
@@ -26226,7 +26233,7 @@
    "en": "Outcome",
    "es": "Desenlace",
    "where": [
-    "src/app/i18n.ts:200"
+    "src/app/i18n.ts:201"
    ]
   },
   {
@@ -26357,7 +26364,7 @@
    "en": "Oxygen in the air",
    "es": "Oxígeno en el aire",
    "where": [
-    "src/then/machine.ts:834"
+    "src/then/machine.ts:836"
    ]
   },
   {
@@ -26499,7 +26506,7 @@
    "en": "Paleozoic (539–252 million years ago)",
    "es": "Paleozoico (hace 539–252 millones de años)",
    "where": [
-    "src/app/i18n.ts:184"
+    "src/app/i18n.ts:185"
    ]
   },
   {
@@ -26562,7 +26569,7 @@
    "en": "Pangea to today",
    "es": "De Pangea a hoy",
    "where": [
-    "src/app/i18n.ts:178"
+    "src/app/i18n.ts:179"
    ]
   },
   {
@@ -26688,7 +26695,7 @@
    "en": "Part of",
    "es": "Parte de",
    "where": [
-    "src/app/i18n.ts:95",
+    "src/app/i18n.ts:96",
     "src/modes/history.ts:349"
    ]
   },
@@ -26764,7 +26771,7 @@
     "src/learn/learn.ts:2792",
     "src/master/master.ts:920",
     "src/space/around.ts:1261",
-    "src/then/machine.ts:793"
+    "src/then/machine.ts:795"
    ]
   },
   {
@@ -26845,8 +26852,8 @@
     "src/fill/fill.ts:53",
     "src/guide/guide.ts:50",
     "src/layers/packs/heritage.ts:554",
-    "src/then/lifepast.ts:267",
-    "src/then/machine.ts:904"
+    "src/then/lifepast.ts:273",
+    "src/then/machine.ts:906"
    ]
   },
   {
@@ -26867,7 +26874,7 @@
    "en": "People in the world",
    "es": "Personas en el mundo",
    "where": [
-    "src/then/machine.ts:818"
+    "src/then/machine.ts:820"
    ]
   },
   {
@@ -26925,7 +26932,7 @@
    "en": "Peoples and civilizations",
    "es": "Pueblos y civilizaciones",
    "where": [
-    "src/app/i18n.ts:320",
+    "src/app/i18n.ts:321",
     "src/modes/stories.ts:203"
    ]
   },
@@ -27019,7 +27026,7 @@
    "en": "Perspective",
    "es": "Perspectiva",
    "where": [
-    "src/app/i18n.ts:159"
+    "src/app/i18n.ts:160"
    ]
   },
   {
@@ -27111,7 +27118,7 @@
    "en": "Pick a conflict to play it on the map. Tap a battle for its casualties, and \"Details\" for the full story of each step.",
    "es": "Elige un conflicto para verlo en el mapa. Toca una batalla para ver sus bajas y \"Detalles\" para la historia completa de cada paso.",
    "where": [
-    "src/app/i18n.ts:181"
+    "src/app/i18n.ts:182"
    ]
   },
   {
@@ -27125,7 +27132,7 @@
    "en": "Pick a life to follow it on the map. Each step is a place and a date, with the age they were, and the way from the last place is drawn. Tap a marker for its card, and \"Details\" for more.",
    "es": "Elige una vida para seguirla en el mapa. Cada paso es un lugar y una fecha, con la edad que tenía, y se dibuja el camino desde el lugar anterior. Toca un marcador para ver su ficha, y «Detalles» para saber más.",
    "where": [
-    "src/app/i18n.ts:269"
+    "src/app/i18n.ts:270"
    ]
   },
   {
@@ -27139,126 +27146,126 @@
    "en": "Pick a story to see it on the map. A step older than 5 million years shows the continents of its time, and every fossil moves with its continent. Tap a marker for its card, and \"Details\" for more.",
    "es": "Elige una historia para verla en el mapa. Un paso de hace más de 5 millones de años muestra los continentes de su época, y cada fósil se mueve con su continente. Toca un marcador para ver su ficha, y \"Detalles\" para saber más.",
    "where": [
-    "src/app/i18n.ts:223"
+    "src/app/i18n.ts:224"
    ]
   },
   {
    "en": "Pick a story to see it on the map. Each Games colours the countries by how they took part, with an arc from each to the host city. Tap a country for its medals or result, a marker for its card, and \"Details\" for the medal table.",
    "es": "Elige una historia para verla en el mapa. Cada edición colorea los países según cómo participaron, con un arco de cada uno a la ciudad sede. Toca un país para ver sus medallas o su resultado, un marcador para ver su ficha, y \"Detalles\" para el medallero.",
    "where": [
-    "src/app/i18n.ts:233"
+    "src/app/i18n.ts:234"
    ]
   },
   {
    "en": "Pick a story to see it on the map. Each marker is a place; its card says when it joined the World Heritage List and whether it is in danger. For every site on the list, turn on the World Heritage filter.",
    "es": "Elige una historia para verla en el mapa. Cada marcador es un lugar; su ficha dice cuándo entró en la Lista del Patrimonio Mundial y si está en peligro. Para ver todos los sitios de la lista, activa el filtro Patrimonio de la Humanidad.",
    "where": [
-    "src/app/i18n.ts:266"
+    "src/app/i18n.ts:267"
    ]
   },
   {
    "en": "Pick a story to see it on the map. Each marker is where a work was made; its card shows where it is now. Tap the picture to see it full screen and zoom in.",
    "es": "Elige una historia para verla en el mapa. Cada marcador está donde se hizo una obra; su ficha muestra dónde está hoy. Toca la imagen para verla en pantalla completa y acercarla.",
    "where": [
-    "src/app/i18n.ts:260"
+    "src/app/i18n.ts:261"
    ]
   },
   {
    "en": "Pick a story to see it on the map. Each marker is where something happened: a rule book written, a club founded, a trophy first played for. Arrows show how a game travelled. Tap a marker for its card.",
    "es": "Elige una historia para verla en el mapa. Cada marcador es donde algo pasó: un reglamento escrito, un club fundado, un trofeo disputado por primera vez. Las flechas muestran cómo viajó un juego. Toca un marcador para ver su ficha.",
    "where": [
-    "src/app/i18n.ts:236"
+    "src/app/i18n.ts:237"
    ]
   },
   {
    "en": "Pick a story to see it on the map. Each marker is where something was invented; arrows show how it travelled. Tap a marker for its card and who invented it.",
    "es": "Elige una historia para verla en el mapa. Cada marcador está donde se inventó algo; las flechas muestran cómo viajó. Toca un marcador para ver su ficha y quién lo inventó.",
    "where": [
-    "src/app/i18n.ts:263"
+    "src/app/i18n.ts:264"
    ]
   },
   {
    "en": "Pick a story to see it on the map. Each step draws the next stretch of the journey, and the way already travelled stays on the map. Tap a marker for its card, and \"Details\" for more.",
    "es": "Elige una historia para verla en el mapa. Cada paso dibuja el siguiente tramo del viaje, y el camino ya recorrido queda en el mapa. Toca un marcador para ver su ficha, y \"Detalles\" para saber más.",
    "where": [
-    "src/app/i18n.ts:239"
+    "src/app/i18n.ts:240"
    ]
   },
   {
    "en": "Pick a story to see it on the map. Each step shows what happened at that hour, day or year, and how far its effects reached. Tap a marker for its card, and \"Details\" for more.",
    "es": "Elige una historia para verla en el mapa. Cada paso muestra lo que pasó en esa hora, ese día o ese año, y hasta dónde llegaron sus efectos. Toca un marcador para ver su ficha y «Detalles» para saber más.",
    "where": [
-    "src/app/i18n.ts:251"
+    "src/app/i18n.ts:252"
    ]
   },
   {
    "en": "Pick a story to see it on the map. Each step shows where a disease had reached at that time, and how it travelled. Tap a marker for its card, and \"Details\" for more.",
    "es": "Elige una historia para verla en el mapa. Cada paso muestra hasta dónde había llegado una enfermedad en ese momento y cómo viajó. Toca un marcador para ver su ficha y «Detalles» para saber más.",
    "where": [
-    "src/app/i18n.ts:248"
+    "src/app/i18n.ts:249"
    ]
   },
   {
    "en": "Pick a story to see it on the map. Each step shows where a faith or a school of thought was followed at that time, and how it travelled. Tap a marker for its card, and \"Details\" for more.",
    "es": "Elige una historia para verla en el mapa. Cada paso muestra dónde se seguía una religión o una escuela de pensamiento en ese momento, y cómo viajó. Toca un marcador para ver su ficha, y \"Detalles\" para saber más.",
    "where": [
-    "src/app/i18n.ts:242"
+    "src/app/i18n.ts:243"
    ]
   },
   {
    "en": "Pick a story to see it on the map. Each step shows where a script was written or a language spoken at that time. Tap a marker for its card: scripts and languages show a sample in their own letters.",
    "es": "Elige una historia para verla en el mapa. Cada paso muestra dónde se escribía una escritura o se hablaba una lengua en ese momento. Toca un marcador para ver su ficha: las escrituras y las lenguas muestran un ejemplo en sus propias letras.",
    "where": [
-    "src/app/i18n.ts:245"
+    "src/app/i18n.ts:246"
    ]
   },
   {
    "en": "Pick a story to see it on the map. Each step shows where books were written and where they take place. Tap a marker for its card: many show a famous line in its own language.",
    "es": "Elige una historia para verla en el mapa. Cada paso muestra dónde se escribieron los libros y dónde transcurren. Toca un marcador para ver su ficha: muchas muestran una frase famosa en su propia lengua.",
    "where": [
-    "src/app/i18n.ts:257"
+    "src/app/i18n.ts:258"
    ]
   },
   {
    "en": "Pick a story to see it on the map. Some steps happen on the Moon or Mars: the globe turns into that world, with the landing sites and the rovers' routes.",
    "es": "Elige una historia para verla en el mapa. Algunos pasos ocurren en la Luna o en Marte: el globo se convierte en ese mundo, con los sitios de aterrizaje y las rutas de los vehículos.",
    "where": [
-    "src/app/i18n.ts:294"
+    "src/app/i18n.ts:295"
    ]
   },
   {
    "en": "Pick a story to see it on the map. Tap a marker for its card: many play a short clip of a free recording. Turn on ♪ in the story bar to hear each step’s music while the map moves.",
    "es": "Elige una historia para verla en el mapa. Toca un marcador para ver su ficha: muchas tocan un fragmento de una grabación libre. Activa ♪ en la barra de la historia para oír la música de cada paso mientras se mueve el mapa.",
    "where": [
-    "src/app/i18n.ts:254"
+    "src/app/i18n.ts:255"
    ]
   },
   {
    "en": "Pick a story to see it on the map. Tap a marker for the crop, find or dish, and \"Details\" for more.",
    "es": "Elige una historia para verla en el mapa. Toca un marcador para conocer el cultivo, el hallazgo o el plato, y \"Detalles\" para saber más.",
    "where": [
-    "src/app/i18n.ts:218"
+    "src/app/i18n.ts:219"
    ]
   },
   {
    "en": "Pick a story to see it on the map. Tap a marker for the find, the city or the people, and \"Details\" for more.",
    "es": "Elige una historia para verla en el mapa. Toca un marcador para conocer el hallazgo, la ciudad o el pueblo, y \"Detalles\" para saber más.",
    "where": [
-    "src/app/i18n.ts:322"
+    "src/app/i18n.ts:323"
    ]
   },
   {
    "en": "Pick a tour to see it on the map. Tap a marker for who built it, why and how, and \"Details\" for more.",
    "es": "Elige un recorrido para verlo en el mapa. Toca un marcador para saber quién lo construyó, por qué y cómo, y \"Detalles\" para saber más.",
    "where": [
-    "src/app/i18n.ts:323"
+    "src/app/i18n.ts:324"
    ]
   },
   {
    "en": "Pick an era to see it on the map. Tap a marker for the person, work or place, and \"Details\" for more.",
    "es": "Elige una época para verla en el mapa. Toca un marcador para conocer a la persona, la obra o el lugar, y \"Detalles\" para saber más.",
    "where": [
-    "src/app/i18n.ts:215"
+    "src/app/i18n.ts:216"
    ]
   },
   {
@@ -27272,7 +27279,7 @@
    "en": "Pick the life to set beside {name}",
    "es": "Elige la vida que quieres junto a {name}",
    "where": [
-    "src/app/i18n.ts:281"
+    "src/app/i18n.ts:282"
    ]
   },
   {
@@ -27447,7 +27454,7 @@
    "en": "Plagues and cures",
    "es": "Epidemias y curas",
    "where": [
-    "src/app/i18n.ts:246",
+    "src/app/i18n.ts:247",
     "src/learn/learn.ts:2674",
     "src/modes/stories.ts:210"
    ]
@@ -27624,7 +27631,7 @@
    "en": "Plate Carrée",
    "es": "Equirrectangular",
    "where": [
-    "src/app/i18n.ts:128"
+    "src/app/i18n.ts:129"
    ]
   },
   {
@@ -27638,7 +27645,7 @@
    "en": "Plate tectonics: watch the supercontinent break apart into today’s continents (and go back to Rodinia, 1 billion years ago).",
    "es": "Tectónica de placas: mira cómo el supercontinente se separa en los continentes actuales (y retrocede hasta Rodinia, hace 1000 millones de años).",
    "where": [
-    "src/app/i18n.ts:354"
+    "src/app/i18n.ts:355"
    ]
   },
   {
@@ -27704,7 +27711,7 @@
    "en": "Play from the start",
    "es": "Reproducir desde el inicio",
    "where": [
-    "src/app/i18n.ts:171"
+    "src/app/i18n.ts:172"
    ]
   },
   {
@@ -27760,8 +27767,8 @@
    "en": "Play through the stops",
    "es": "Recorrer las paradas",
    "where": [
-    "src/then/machine.ts:578",
-    "src/then/machine.ts:793"
+    "src/then/machine.ts:580",
+    "src/then/machine.ts:795"
    ]
   },
   {
@@ -27890,14 +27897,14 @@
    "en": "Pole star",
    "es": "Estrella polar",
    "where": [
-    "src/then/machine.ts:829"
+    "src/then/machine.ts:831"
    ]
   },
   {
    "en": "Political",
    "es": "Político",
    "where": [
-    "src/app/i18n.ts:110"
+    "src/app/i18n.ts:111"
    ]
   },
   {
@@ -27975,7 +27982,7 @@
    "en": "Population",
    "es": "Población",
    "where": [
-    "src/app/i18n.ts:84",
+    "src/app/i18n.ts:85",
     "src/layers/basics.ts:59",
     "src/play/hop.ts:437",
     "src/tools/tools.ts:180"
@@ -28021,7 +28028,7 @@
    "en": "Potatoes, cassava, yams, taro",
    "es": "Papas, yuca, ñame, taro",
    "where": [
-    "src/then/lifepast.ts:183"
+    "src/then/lifepast.ts:189"
    ]
   },
   {
@@ -28064,14 +28071,14 @@
    "en": "Precambrian (until 539 million years ago)",
    "es": "Precámbrico (hasta hace 539 millones de años)",
    "where": [
-    "src/app/i18n.ts:183"
+    "src/app/i18n.ts:184"
    ]
   },
   {
    "en": "Prehistory",
    "es": "Prehistoria",
    "where": [
-    "src/app/i18n.ts:187",
+    "src/app/i18n.ts:188",
     "src/modes/history.ts:34",
     "src/then/when.ts:191"
    ]
@@ -28115,7 +28122,7 @@
    "en": "Previous step",
    "es": "Paso anterior",
    "where": [
-    "src/app/i18n.ts:193"
+    "src/app/i18n.ts:194"
    ]
   },
   {
@@ -28143,7 +28150,7 @@
    "en": "Privacy policy",
    "es": "Política de privacidad",
    "where": [
-    "src/ui/settings.ts:138"
+    "src/ui/settings.ts:139"
    ]
   },
   {
@@ -28519,7 +28526,7 @@
    "en": "Read all of it",
    "es": "Leer todo",
    "where": [
-    "src/app/i18n.ts:330"
+    "src/app/i18n.ts:331"
    ]
   },
   {
@@ -28537,7 +28544,7 @@
    "en": "Read each ambient view aloud",
    "es": "Leer cada vista del modo ambiente en voz alta",
    "where": [
-    "src/ui/settings.ts:96"
+    "src/ui/settings.ts:97"
    ]
   },
   {
@@ -28586,7 +28593,7 @@
    "en": "Read tours and stories aloud",
    "es": "Leer en voz alta las visitas guiadas y las historias",
    "where": [
-    "src/ui/settings.ts:169"
+    "src/ui/settings.ts:170"
    ]
   },
   {
@@ -28600,7 +28607,7 @@
    "en": "Reading aloud",
    "es": "Lectura en voz alta",
    "where": [
-    "src/ui/settings.ts:90"
+    "src/ui/settings.ts:91"
    ]
   },
   {
@@ -28729,7 +28736,7 @@
    "en": "Region",
    "es": "Región",
    "where": [
-    "src/app/i18n.ts:87",
+    "src/app/i18n.ts:88",
     "src/layers/packs/regional.ts:234",
     "src/learn/learn.ts:485",
     "src/master/master.ts:1260",
@@ -28801,7 +28808,7 @@
    "en": "Religions and philosophies",
    "es": "Religiones y filosofías",
    "where": [
-    "src/app/i18n.ts:240",
+    "src/app/i18n.ts:241",
     "src/learn/learn.ts:2674",
     "src/modes/stories.ts:208"
    ]
@@ -29009,7 +29016,7 @@
    "en": "Reset view",
    "es": "Restablecer vista",
    "where": [
-    "src/app/i18n.ts:76"
+    "src/app/i18n.ts:77"
    ]
   },
   {
@@ -29025,8 +29032,8 @@
    "es": "Resultado",
    "where": [
     "src/addons/player.ts:429",
-    "src/app/i18n.ts:204",
-    "src/app/i18n.ts:311",
+    "src/app/i18n.ts:205",
+    "src/app/i18n.ts:312",
     "src/learn/learn.ts:2178",
     "src/play/hilo.ts:169"
    ]
@@ -29091,7 +29098,7 @@
    "en": "Rice",
    "es": "Arroz",
    "where": [
-    "src/then/lifepast.ts:180"
+    "src/then/lifepast.ts:186"
    ]
   },
   {
@@ -29268,7 +29275,7 @@
    "en": "Rivers",
    "es": "Ríos",
    "where": [
-    "src/app/i18n.ts:61",
+    "src/app/i18n.ts:62",
     "src/layers/landforms.ts:178"
    ]
   },
@@ -29326,7 +29333,7 @@
    "en": "Robinson",
    "es": "Robinson",
    "where": [
-    "src/app/i18n.ts:131"
+    "src/app/i18n.ts:132"
    ]
   },
   {
@@ -29468,7 +29475,7 @@
    "en": "Rotation speed",
    "es": "Velocidad de giro",
    "where": [
-    "src/app/i18n.ts:70",
+    "src/app/i18n.ts:71",
     "src/ui/playlists.ts:331",
     "src/ui/playlists.ts:331"
    ]
@@ -29477,7 +29484,7 @@
    "en": "Rough estimates. Sources: {0}",
    "es": "Estimaciones aproximadas. Fuentes: {0}",
    "where": [
-    "src/layers/packs/lifepast.ts:114"
+    "src/layers/packs/lifepast.ts:144"
    ]
   },
   {
@@ -29573,7 +29580,7 @@
    "en": "Ruled by priests or religious law",
    "es": "Gobernado por sacerdotes o la ley religiosa",
    "where": [
-    "src/then/lifepast.ts:160"
+    "src/then/lifepast.ts:166"
    ]
   },
   {
@@ -29595,7 +29602,7 @@
    "en": "Runners-up",
    "es": "Subcampeón",
    "where": [
-    "src/app/i18n.ts:304"
+    "src/app/i18n.ts:305"
    ]
   },
   {
@@ -30205,15 +30212,15 @@
    "en": "Sea",
    "es": "Mar",
    "where": [
-    "src/then/machine.ts:505",
-    "src/then/machine.ts:525"
+    "src/then/machine.ts:507",
+    "src/then/machine.ts:527"
    ]
   },
   {
    "en": "Sea as today",
    "es": "Mar como hoy",
    "where": [
-    "src/then/machine.ts:778"
+    "src/then/machine.ts:780"
    ]
   },
   {
@@ -30258,15 +30265,15 @@
    "where": [
     "src/deeptime/deeptime.ts:677",
     "src/layers/packs/ocean.ts:167",
-    "src/then/machine.ts:527"
+    "src/then/machine.ts:529"
    ]
   },
   {
    "en": "Sea level against today",
    "es": "Nivel del mar respecto de hoy",
    "where": [
-    "src/then/machine.ts:821",
-    "src/then/machine.ts:837"
+    "src/then/machine.ts:823",
+    "src/then/machine.ts:839"
    ]
   },
   {
@@ -30331,28 +30338,28 @@
    "en": "Sea {0} m higher",
    "es": "Mar {0} m más alto",
    "where": [
-    "src/then/machine.ts:778"
+    "src/then/machine.ts:780"
    ]
   },
   {
    "en": "Sea {0} m lower",
    "es": "Mar {0} m más bajo",
    "where": [
-    "src/then/machine.ts:778"
+    "src/then/machine.ts:780"
    ]
   },
   {
    "en": "Search",
    "es": "Buscar",
    "where": [
-    "src/app/i18n.ts:332"
+    "src/app/i18n.ts:333"
    ]
   },
   {
    "en": "Search a name, a field or a place…",
    "es": "Busca un nombre, un campo o un lugar…",
    "where": [
-    "src/app/i18n.ts:275"
+    "src/app/i18n.ts:276"
    ]
   },
   {
@@ -30546,7 +30553,7 @@
    "en": "See it",
    "es": "Verlo",
    "where": [
-    "src/then/machine.ts:889"
+    "src/then/machine.ts:891"
    ]
   },
   {
@@ -30615,7 +30622,7 @@
    "en": "See the continents move",
    "es": "Ver cómo se mueven los continentes",
    "where": [
-    "src/app/i18n.ts:229"
+    "src/app/i18n.ts:230"
    ]
   },
   {
@@ -30806,7 +30813,7 @@
    "en": "Set a date on the bar to see the world then.",
    "es": "Elige una fecha en la barra para ver el mundo de entonces.",
    "where": [
-    "src/then/machine.ts:849"
+    "src/then/machine.ts:851"
    ]
   },
   {
@@ -30956,7 +30963,7 @@
    "en": "Share view",
    "es": "Compartir vista",
    "where": [
-    "src/app/i18n.ts:166"
+    "src/app/i18n.ts:167"
    ]
   },
   {
@@ -31133,7 +31140,7 @@
    "en": "Show clock",
    "es": "Mostrar reloj",
    "where": [
-    "src/app/i18n.ts:73"
+    "src/app/i18n.ts:74"
    ]
   },
   {
@@ -31154,7 +31161,7 @@
    "en": "Show less",
    "es": "Ver menos",
    "where": [
-    "src/app/i18n.ts:58"
+    "src/app/i18n.ts:59"
    ]
   },
   {
@@ -31239,7 +31246,7 @@
    "en": "Show the frame rate (how fast the map draws)",
    "es": "Mostrar los cuadros por segundo (qué tan rápido se dibuja el mapa)",
    "where": [
-    "src/ui/settings.ts:87"
+    "src/ui/settings.ts:88"
    ]
   },
   {
@@ -31490,7 +31497,7 @@
    "en": "Since 1945",
    "es": "Desde 1945",
    "where": [
-    "src/app/i18n.ts:192"
+    "src/app/i18n.ts:193"
    ]
   },
   {
@@ -31534,14 +31541,14 @@
    "en": "Since then:",
    "es": "Desde entonces:",
    "where": [
-    "src/then/machine.ts:853"
+    "src/then/machine.ts:855"
    ]
   },
   {
    "en": "Since you were born:",
    "es": "Desde que naciste:",
    "where": [
-    "src/then/machine.ts:853"
+    "src/then/machine.ts:855"
    ]
   },
   {
@@ -31556,7 +31563,7 @@
    "en": "Since {y}",
    "es": "Desde {y}",
    "where": [
-    "src/app/i18n.ts:342"
+    "src/app/i18n.ts:343"
    ]
   },
   {
@@ -31619,7 +31626,7 @@
    "en": "Size",
    "es": "Tamaño",
    "where": [
-    "src/app/i18n.ts:339",
+    "src/app/i18n.ts:340",
     "src/deeptime/deeptime.ts:981",
     "src/layers/packs/earth.ts:409",
     "src/sky/galaxy.ts:362",
@@ -31785,7 +31792,7 @@
    "en": "Smooth motion: let the graphics chip (GPU) draw the map while it moves",
    "es": "Movimiento fluido: que el chip gráfico (GPU) dibuje el mapa mientras se mueve",
    "where": [
-    "src/app/i18n.ts:64"
+    "src/app/i18n.ts:65"
    ]
   },
   {
@@ -32098,7 +32105,7 @@
    "en": "Sources",
    "es": "Fuentes",
    "where": [
-    "src/app/i18n.ts:202",
+    "src/app/i18n.ts:203",
     "src/legacy/legacy.ts:545"
    ]
   },
@@ -32106,7 +32113,7 @@
    "en": "Sources: Our World in Data (HYDE, Gapminder, UN), NOAA ice cores and Mauna Loa, HadCRUT5, Kaufman et al. 2020, Spratt and Lisiecki 2016.",
    "es": "Fuentes: Our World in Data (HYDE, Gapminder, ONU), núcleos de hielo y Mauna Loa de la NOAA, HadCRUT5, Kaufman et al. 2020, Spratt y Lisiecki 2016.",
    "where": [
-    "src/then/machine.ts:876"
+    "src/then/machine.ts:878"
    ]
   },
   {
@@ -32120,7 +32127,7 @@
    "en": "South America",
    "es": "América del Sur",
    "where": [
-    "src/app/i18n.ts:104",
+    "src/app/i18n.ts:105",
     "src/master/master.ts:74",
     "src/play/hop.ts:32",
     "src/play/names.ts:23",
@@ -32183,7 +32190,7 @@
    "en": "Space exploration",
    "es": "Exploración espacial",
    "where": [
-    "src/app/i18n.ts:292",
+    "src/app/i18n.ts:293",
     "src/modes/stories.ts:217"
    ]
   },
@@ -32277,10 +32284,10 @@
    "en": "Speed",
    "es": "Velocidad",
    "where": [
-    "src/app/i18n.ts:172",
+    "src/app/i18n.ts:173",
     "src/space/around.ts:272",
     "src/ui/legend.ts:157",
-    "src/ui/settings.ts:182"
+    "src/ui/settings.ts:183"
    ]
   },
   {
@@ -32368,7 +32375,7 @@
    "en": "Sports through time",
    "es": "El deporte a través del tiempo",
    "where": [
-    "src/app/i18n.ts:234",
+    "src/app/i18n.ts:235",
     "src/layers/packs/heritage.ts:726",
     "src/learn/learn.ts:2674",
     "src/modes/stories.ts:206"
@@ -32512,7 +32519,7 @@
    "en": "Standard of living",
    "es": "Nivel de vida",
    "where": [
-    "src/layers/packs/lifepast.ts:131"
+    "src/layers/packs/lifepast.ts:161"
    ]
   },
   {
@@ -32733,7 +32740,7 @@
    "en": "Stayed away or kept out",
    "es": "Ausentes o excluidos",
    "where": [
-    "src/app/i18n.ts:318"
+    "src/app/i18n.ts:319"
    ]
   },
   {
@@ -32768,7 +32775,7 @@
    "en": "Stereographic",
    "es": "Estereográfica",
    "where": [
-    "src/app/i18n.ts:140"
+    "src/app/i18n.ts:141"
    ]
   },
   {
@@ -33218,7 +33225,7 @@
    "en": "Support Mundora",
    "es": "Apoya a Mundora",
    "where": [
-    "src/ui/settings.ts:152",
+    "src/ui/settings.ts:153",
     "src/ui/shell.ts:126"
    ]
   },
@@ -33422,7 +33429,7 @@
    "en": "Tap a country for details",
    "es": "Toca un país para ver detalles",
    "where": [
-    "src/app/i18n.ts:168"
+    "src/app/i18n.ts:169"
    ]
   },
   {
@@ -33501,21 +33508,21 @@
    "en": "Tap a place for what it was like then.",
    "es": "Toca un lugar para ver cómo era entonces.",
    "where": [
-    "src/then/machine.ts:756"
+    "src/then/machine.ts:758"
    ]
   },
   {
    "en": "Tap a place for who held it. Old borders are approximate.",
    "es": "Toca un lugar para ver quién lo tenía. Las fronteras antiguas son aproximadas.",
    "where": [
-    "src/then/machine.ts:739"
+    "src/then/machine.ts:741"
    ]
   },
   {
    "en": "Tap a place for who ruled and how.",
    "es": "Toca un lugar para ver quién gobernaba y cómo.",
    "where": [
-    "src/layers/packs/lifepast.ts:278"
+    "src/layers/packs/lifepast.ts:309"
    ]
   },
   {
@@ -33873,7 +33880,7 @@
    "en": "Tap to exit ambient mode",
    "es": "Toca para salir del modo ambiente",
    "where": [
-    "src/app/i18n.ts:71"
+    "src/app/i18n.ts:72"
    ]
   },
   {
@@ -33932,7 +33939,7 @@
    "en": "Team",
    "es": "Selección",
    "where": [
-    "src/app/i18n.ts:299"
+    "src/app/i18n.ts:300"
    ]
   },
   {
@@ -34059,7 +34066,7 @@
    "en": "Temperature against 1850–1900",
    "es": "Temperatura respecto de 1850–1900",
    "where": [
-    "src/then/machine.ts:820"
+    "src/then/machine.ts:822"
    ]
   },
   {
@@ -34194,7 +34201,7 @@
    "en": "That is not a date I can read. Try 1066, 500 BC, 21,000 years ago or 66 Ma.",
    "es": "No entiendo esa fecha. Prueba con 1066, 500 a. C., hace 21 000 años o 66 Ma.",
    "where": [
-    "src/then/machine.ts:710"
+    "src/then/machine.ts:712"
    ]
   },
   {
@@ -34558,7 +34565,7 @@
    "en": "The Black Death month by month, smallpox, cholera and John Snow, malaria, the 1918 flu, HIV and COVID-19, and the people who found the germs, the vaccines and the medicines that fight them.",
    "es": "La peste negra mes a mes, la viruela, el cólera y John Snow, la malaria, la gripe de 1918, el VIH y la COVID-19, y quienes descubrieron los microbios, las vacunas y los medicamentos que los combaten.",
    "where": [
-    "src/app/i18n.ts:247"
+    "src/app/i18n.ts:248"
    ]
   },
   {
@@ -36262,7 +36269,7 @@
    "en": "The best places then",
    "es": "Los mejores lugares entonces",
    "where": [
-    "src/layers/packs/lifepast.ts:255"
+    "src/layers/packs/lifepast.ts:286"
    ]
   },
   {
@@ -36572,7 +36579,7 @@
    "en": "The continents where they were then, with their seas. Tap the land for what lived there; Deep time tells the whole story.",
    "es": "Los continentes donde estaban entonces, con sus mares. Toca la tierra para ver qué vivía allí; Tiempo profundo cuenta toda la historia.",
    "where": [
-    "src/then/machine.ts:734"
+    "src/then/machine.ts:736"
    ]
   },
   {
@@ -36882,7 +36889,7 @@
    "en": "The family of the language most people spoke. Tap a place for the languages themselves.",
    "es": "La familia de la lengua que hablaba la mayoría. Toca un lugar para ver las lenguas.",
    "where": [
-    "src/layers/packs/lifepast.ts:281"
+    "src/layers/packs/lifepast.ts:312"
    ]
   },
   {
@@ -37450,7 +37457,7 @@
    "en": "The hardest places then",
    "es": "Los lugares más duros entonces",
    "where": [
-    "src/layers/packs/lifepast.ts:255"
+    "src/layers/packs/lifepast.ts:286"
    ]
   },
   {
@@ -37840,7 +37847,7 @@
    "en": "The main food of most people. Tap a place for what was on the table.",
    "es": "El alimento principal de la mayoría. Toca un lugar para ver qué había en la mesa.",
    "where": [
-    "src/layers/packs/lifepast.ts:274"
+    "src/layers/packs/lifepast.ts:305"
    ]
   },
   {
@@ -37904,7 +37911,7 @@
    "en": "The map shows the continents of {when}, where the plate model of \"Pangea to today\" puts them (Merdith et al., 2021). Their coastlines are today’s, moved with their plates, and each marker moves with its continent.",
    "es": "El mapa muestra los continentes de {when}, donde los sitúa el modelo de placas de \"De Pangea a hoy\" (Merdith et al., 2021). Sus costas son las de hoy, desplazadas con su placa, y cada marcador se mueve con su continente.",
    "where": [
-    "src/app/i18n.ts:227"
+    "src/app/i18n.ts:228"
    ]
   },
   {
@@ -37918,7 +37925,7 @@
    "en": "The map shows today’s land, greyed: the plate model goes back only 1000 million years. The markers are where the rocks are found today.",
    "es": "El mapa muestra las tierras de hoy, en gris: el modelo de placas solo llega a hace 1000 millones de años. Los marcadores indican dónde están hoy las rocas.",
    "where": [
-    "src/app/i18n.ts:228"
+    "src/app/i18n.ts:229"
    ]
   },
   {
@@ -38166,14 +38173,14 @@
    "en": "The others have nothing this far back.",
    "es": "Los demás no tienen nada de una fecha tan lejana.",
    "where": [
-    "src/ui/filters.ts:102"
+    "src/ui/filters.ts:103"
    ]
   },
   {
    "en": "The others show today.",
    "es": "Los demás muestran el presente.",
    "where": [
-    "src/ui/filters.ts:102"
+    "src/ui/filters.ts:103"
    ]
   },
   {
@@ -38247,7 +38254,7 @@
    "en": "The plain map: latitude and longitude as a grid.",
    "es": "El mapa simple: latitud y longitud como cuadrícula.",
    "where": [
-    "src/app/i18n.ts:142"
+    "src/app/i18n.ts:143"
    ]
   },
   {
@@ -38443,14 +38450,14 @@
    "en": "The score weighs life expectancy (35%), income (30%), freedom from slavery and serfdom (15%), reading (10%) and peace (10%).",
    "es": "La puntuación pondera la esperanza de vida (35 %), el ingreso (30 %), la libertad frente a la esclavitud y la servidumbre (15 %), la lectura (10 %) y la paz (10 %).",
    "where": [
-    "src/layers/packs/lifepast.ts:115"
+    "src/layers/packs/lifepast.ts:145"
    ]
   },
   {
    "en": "The screensaver’s playlists are in Explore → Ambient mode.",
    "es": "Las listas de reproducción del salvapantallas están en Explorar → Modo ambiente.",
    "where": [
-    "src/ui/settings.ts:99"
+    "src/ui/settings.ts:100"
    ]
   },
   {
@@ -38515,7 +38522,7 @@
    "en": "The sea was {0} m lower: the land past the dashed line was dry.",
    "es": "El mar estaba {0} m más bajo: la tierra más allá de la línea discontinua estaba seca.",
    "where": [
-    "src/then/machine.ts:755"
+    "src/then/machine.ts:757"
    ]
   },
   {
@@ -38592,7 +38599,7 @@
    "en": "The separate inventions of writing, the journey of the alphabet, the scripts of East Asia and the scripts made by one person, the lost scripts and their code breakers, and how the great language families spread.",
    "es": "Las invenciones de la escritura, el viaje del alfabeto, las escrituras de Asia oriental y las creadas por una sola persona, las escrituras perdidas y quienes las descifraron, y cómo se extendieron las grandes familias de lenguas.",
    "where": [
-    "src/app/i18n.ts:244"
+    "src/app/i18n.ts:245"
    ]
   },
   {
@@ -38686,14 +38693,14 @@
    "en": "The sky that night",
    "es": "El cielo esa noche",
    "where": [
-    "src/then/machine.ts:864"
+    "src/then/machine.ts:866"
    ]
   },
   {
    "en": "The sky that night: the Moon and the planets where they were, the stars turned by the slow wobble of the Earth’s axis (their own drift over the centuries is not shown).",
    "es": "El cielo esa noche: la Luna y los planetas donde estaban, las estrellas giradas por el lento bamboleo del eje de la Tierra (no se muestra su propia deriva a lo largo de los siglos).",
    "where": [
-    "src/then/machine.ts:874"
+    "src/then/machine.ts:876"
    ]
   },
   {
@@ -38751,7 +38758,7 @@
    "en": "The story of UNESCO’s World Heritage List: how saving Abu Simbel started it, sites destroyed and rebuilt, nature saved, and Latin America’s history in its heritage.",
    "es": "La historia de la Lista del Patrimonio Mundial de la UNESCO: cómo empezó al salvar Abu Simbel, sitios destruidos y reconstruidos, la naturaleza salvada y la historia de América Latina en su patrimonio.",
    "where": [
-    "src/app/i18n.ts:265"
+    "src/app/i18n.ts:266"
    ]
   },
   {
@@ -39124,7 +39131,7 @@
    "en": "The whole world in a circle with true areas.",
    "es": "Todo el mundo en un círculo con áreas reales.",
    "where": [
-    "src/app/i18n.ts:153"
+    "src/app/i18n.ts:154"
    ]
   },
   {
@@ -39173,30 +39180,30 @@
    "en": "The world in {0}, the year you were born",
    "es": "El mundo en {0}, el año en que naciste",
    "where": [
-    "src/then/machine.ts:877"
+    "src/then/machine.ts:879"
    ]
   },
   {
    "en": "The world the year I was born, {0}",
    "es": "El mundo el año en que nací, {0}",
    "where": [
-    "src/then/machine.ts:901"
+    "src/then/machine.ts:903"
    ]
   },
   {
    "en": "The world then",
    "es": "El mundo entonces",
    "where": [
-    "src/then/machine.ts:585",
-    "src/then/machine.ts:585",
-    "src/then/machine.ts:933"
+    "src/then/machine.ts:587",
+    "src/then/machine.ts:587",
+    "src/then/machine.ts:935"
    ]
   },
   {
    "en": "The world today",
    "es": "El mundo hoy",
    "where": [
-    "src/then/machine.ts:877"
+    "src/then/machine.ts:879"
    ]
   },
   {
@@ -39210,14 +39217,14 @@
    "en": "The world when you were born",
    "es": "El mundo cuando naciste",
    "where": [
-    "src/then/machine.ts:898"
+    "src/then/machine.ts:900"
    ]
   },
   {
    "en": "The world: {0}",
    "es": "El mundo: {0}",
    "where": [
-    "src/then/machine.ts:877"
+    "src/then/machine.ts:879"
    ]
   },
   {
@@ -39280,7 +39287,7 @@
    "en": "The year you were born",
    "es": "El año en que naciste",
    "where": [
-    "src/then/machine.ts:887"
+    "src/then/machine.ts:889"
    ]
   },
   {
@@ -39329,7 +39336,7 @@
    "en": "Their buildings",
    "es": "Sus edificios",
    "where": [
-    "src/app/i18n.ts:287"
+    "src/app/i18n.ts:288"
    ]
   },
   {
@@ -39343,7 +39350,7 @@
    "en": "Their paths cross",
    "es": "Sus caminos se cruzan",
    "where": [
-    "src/app/i18n.ts:274"
+    "src/app/i18n.ts:275"
    ]
   },
   {
@@ -39368,21 +39375,21 @@
     "src/then/cities.ts:174",
     "src/then/cities.ts:200",
     "src/then/cities.ts:201",
-    "src/then/machine.ts:506"
+    "src/then/machine.ts:508"
    ]
   },
   {
    "en": "Then and now: see today",
    "es": "Antes y ahora: ver hoy",
    "where": [
-    "src/then/machine.ts:794"
+    "src/then/machine.ts:796"
    ]
   },
   {
    "en": "Then and now: ⇄ goes back to {0}",
    "es": "Antes y ahora: ⇄ vuelve a {0}",
    "where": [
-    "src/then/machine.ts:768"
+    "src/then/machine.ts:770"
    ]
   },
   {
@@ -39516,7 +39523,7 @@
    "en": "Third place",
    "es": "Tercer lugar",
    "where": [
-    "src/app/i18n.ts:305"
+    "src/app/i18n.ts:306"
    ]
   },
   {
@@ -39530,7 +39537,7 @@
    "en": "This browser cannot read aloud.",
    "es": "Este navegador no puede leer en voz alta.",
    "where": [
-    "src/ui/settings.ts:162"
+    "src/ui/settings.ts:163"
    ]
   },
   {
@@ -39596,7 +39603,7 @@
    "en": "This device has no voices in {0}. You can add one in the system’s text-to-speech settings.",
    "es": "Este dispositivo no tiene voces en {0}. Puedes agregar una en los ajustes de texto a voz del sistema.",
    "where": [
-    "src/ui/settings.ts:171"
+    "src/ui/settings.ts:172"
    ]
   },
   {
@@ -39652,7 +39659,7 @@
    "en": "This filter shows the places of the border maps, from 10,000 BC.",
    "es": "Este filtro muestra los lugares de los mapas de fronteras, desde el 10 000 a. C.",
    "where": [
-    "src/layers/packs/lifepast.ts:221"
+    "src/layers/packs/lifepast.ts:251"
    ]
   },
   {
@@ -39785,7 +39792,7 @@
    "en": "This place, then",
    "es": "Este lugar, entonces",
    "where": [
-    "src/then/machine.ts:529"
+    "src/then/machine.ts:531"
    ]
   },
   {
@@ -40065,7 +40072,7 @@
    "en": "Time",
    "es": "Tiempo",
    "where": [
-    "src/app/i18n.ts:170"
+    "src/app/i18n.ts:171"
    ]
   },
   {
@@ -40100,15 +40107,15 @@
    "en": "Time machine",
    "es": "Máquina del tiempo",
    "where": [
-    "src/then/machine.ts:597",
-    "src/then/machine.ts:610"
+    "src/then/machine.ts:599",
+    "src/then/machine.ts:612"
    ]
   },
   {
    "en": "Time machine: the whole Earth at a date",
    "es": "Máquina del tiempo: toda la Tierra en una fecha",
    "where": [
-    "src/then/machine.ts:538"
+    "src/then/machine.ts:540"
    ]
   },
   {
@@ -40137,7 +40144,7 @@
    "es": "Viaje en el tiempo",
    "where": [
     "src/app/i18n.ts:35",
-    "src/app/i18n.ts:169"
+    "src/app/i18n.ts:170"
    ]
   },
   {
@@ -40313,8 +40320,8 @@
    "en": "Today",
    "es": "Hoy",
    "where": [
-    "src/app/i18n.ts:272",
-    "src/app/i18n.ts:340",
+    "src/app/i18n.ts:273",
+    "src/app/i18n.ts:341",
     "src/deeptime/deeptime.ts:128",
     "src/deeptime/deeptime.ts:328",
     "src/green/cards.ts:116"
@@ -40373,14 +40380,14 @@
    "en": "Today's coast",
    "es": "La costa de hoy",
    "where": [
-    "src/then/machine.ts:752"
+    "src/then/machine.ts:754"
    ]
   },
   {
    "en": "Today, by country. Go back in time to see how people lived then, and where you would have wanted to live.",
    "es": "Hoy, por país. Retrocede en el tiempo para ver cómo vivía la gente entonces y dónde habrías querido vivir.",
    "where": [
-    "src/layers/packs/lifepast.ts:216"
+    "src/layers/packs/lifepast.ts:246"
    ]
   },
   {
@@ -40408,7 +40415,7 @@
    "en": "Today’s borders",
    "es": "Las fronteras de hoy",
    "where": [
-    "src/then/machine.ts:725"
+    "src/then/machine.ts:727"
    ]
   },
   {
@@ -40457,7 +40464,7 @@
    "en": "Today’s land: older than the plate model",
    "es": "Tierras de hoy: más antiguo que el modelo de placas",
    "where": [
-    "src/app/i18n.ts:226"
+    "src/app/i18n.ts:227"
    ]
   },
   {
@@ -40680,8 +40687,8 @@
    "en": "Total",
    "es": "Total",
    "where": [
-    "src/app/i18n.ts:207",
-    "src/app/i18n.ts:301"
+    "src/app/i18n.ts:208",
+    "src/app/i18n.ts:302"
    ]
   },
   {
@@ -40918,14 +40925,14 @@
    "en": "True areas with a pleasing shape (2018).",
    "es": "Áreas reales con forma agradable (2018).",
    "where": [
-    "src/app/i18n.ts:147"
+    "src/app/i18n.ts:148"
    ]
   },
   {
    "en": "True distances from the centre (UN emblem style).",
    "es": "Distancias reales desde el centro (como el emblema de la ONU).",
    "where": [
-    "src/app/i18n.ts:152"
+    "src/app/i18n.ts:153"
    ]
   },
   {
@@ -41245,21 +41252,21 @@
    "en": "Two lives on one map, step by step in the order they happened. A handshake marks where their paths crossed.",
    "es": "Dos vidas en un mismo mapa, paso a paso en el orden en que ocurrieron. Un apretón de manos marca dónde se cruzaron sus caminos.",
    "where": [
-    "src/app/i18n.ts:290"
+    "src/app/i18n.ts:291"
    ]
   },
   {
    "en": "Two lives side by side",
    "es": "Dos vidas lado a lado",
    "where": [
-    "src/app/i18n.ts:278"
+    "src/app/i18n.ts:279"
    ]
   },
   {
    "en": "Two people on one map, in the same years, and where their paths crossed.",
    "es": "Dos personas en un mismo mapa, en los mismos años, y dónde se cruzaron sus caminos.",
    "where": [
-    "src/app/i18n.ts:279"
+    "src/app/i18n.ts:280"
    ]
   },
   {
@@ -41282,9 +41289,9 @@
    "en": "Type a date",
    "es": "Escribir una fecha",
    "where": [
-    "src/then/machine.ts:590",
-    "src/then/machine.ts:590",
-    "src/then/machine.ts:703"
+    "src/then/machine.ts:592",
+    "src/then/machine.ts:592",
+    "src/then/machine.ts:705"
    ]
   },
   {
@@ -41415,7 +41422,7 @@
    "en": "UNESCO",
    "es": "UNESCO",
    "where": [
-    "src/app/i18n.ts:348"
+    "src/app/i18n.ts:349"
    ]
   },
   {
@@ -41583,7 +41590,7 @@
    "en": "Under the ice sheet",
    "es": "Bajo la capa de hielo",
    "where": [
-    "src/then/machine.ts:521"
+    "src/then/machine.ts:523"
    ]
   },
   {
@@ -41963,7 +41970,7 @@
    "en": "Version",
    "es": "Versión",
    "where": [
-    "src/app/i18n.ts:165"
+    "src/app/i18n.ts:166"
    ]
   },
   {
@@ -42019,7 +42026,7 @@
    "en": "Vesuvius in AD 79, the Lisbon earthquake of 1755, Tambora and the year without a summer, Krakatoa, the 2004 tsunami and more: hour by hour, with their effects around the world.",
    "es": "El Vesubio en el año 79, el terremoto de Lisboa de 1755, el Tambora y el año sin verano, el Krakatoa, el tsunami de 2004 y más: hora a hora, con sus efectos en todo el mundo.",
    "where": [
-    "src/app/i18n.ts:250"
+    "src/app/i18n.ts:251"
    ]
   },
   {
@@ -42159,8 +42166,8 @@
    "en": "Voice",
    "es": "Voz",
    "where": [
-    "src/ui/settings.ts:174",
-    "src/ui/settings.ts:181"
+    "src/ui/settings.ts:175",
+    "src/ui/settings.ts:182"
    ]
   },
   {
@@ -42358,14 +42365,14 @@
    "en": "Warming",
    "es": "Calentamiento",
    "where": [
-    "src/then/machine.ts:906"
+    "src/then/machine.ts:908"
    ]
   },
   {
    "en": "Wars and conquests",
    "es": "Guerras y conquistas",
    "where": [
-    "src/app/i18n.ts:179",
+    "src/app/i18n.ts:180",
     "src/modes/stories.ts:199"
    ]
   },
@@ -42408,14 +42415,14 @@
    "en": "Watch the borders change from here",
    "es": "Ver cambiar las fronteras desde aquí",
    "where": [
-    "src/then/machine.ts:858"
+    "src/then/machine.ts:860"
    ]
   },
   {
    "en": "Watch the political map change from 123,000 BC to today. Pick a start and an end, then press play.",
    "es": "Mira cómo cambia el mapa político desde el 123 000 a. C. hasta hoy. Elige inicio y fin y toca reproducir.",
    "where": [
-    "src/app/i18n.ts:177"
+    "src/app/i18n.ts:178"
    ]
   },
   {
@@ -42649,7 +42656,7 @@
    "en": "What changed",
    "es": "Qué cambió",
    "where": [
-    "src/app/i18n.ts:175"
+    "src/app/i18n.ts:176"
    ]
   },
   {
@@ -42768,7 +42775,7 @@
    "where": [
     "src/deeptime/deeptime.ts:365",
     "src/deeptime/deeptime.ts:1067",
-    "src/then/machine.ts:763"
+    "src/then/machine.ts:765"
    ]
   },
   {
@@ -42790,16 +42797,16 @@
    "en": "What people ate",
    "es": "Qué se comía",
    "where": [
-    "src/layers/packs/lifepast.ts:132",
-    "src/layers/packs/lifepast.ts:217",
-    "src/then/lifepast.ts:258"
+    "src/layers/packs/lifepast.ts:162",
+    "src/layers/packs/lifepast.ts:247",
+    "src/then/lifepast.ts:264"
    ]
   },
   {
    "en": "What people ate in {0}",
    "es": "Qué se comía en {0}",
    "where": [
-    "src/layers/packs/lifepast.ts:273"
+    "src/layers/packs/lifepast.ts:304"
    ]
   },
   {
@@ -42905,7 +42912,7 @@
    "en": "Wheat and barley",
    "es": "Trigo y cebada",
    "where": [
-    "src/then/lifepast.ts:179"
+    "src/then/lifepast.ts:185"
    ]
   },
   {
@@ -42913,7 +42920,7 @@
    "es": "Cuándo",
    "where": [
     "src/addons/filters.ts:245",
-    "src/app/i18n.ts:334",
+    "src/app/i18n.ts:335",
     "src/deeptime/deeptime.ts:999",
     "src/green/cards.ts:173",
     "src/layers/packs/heritage.ts:523"
@@ -43089,7 +43096,7 @@
    "es": "Dónde",
    "where": [
     "src/addons/filters.ts:249",
-    "src/app/i18n.ts:335",
+    "src/app/i18n.ts:336",
     "src/green/cards.ts:114",
     "src/green/cards.ts:174",
     "src/green/cards.ts:191"
@@ -43127,7 +43134,7 @@
    "en": "Where I would want to live",
    "es": "Dónde querría vivir",
    "where": [
-    "src/layers/packs/lifepast.ts:129"
+    "src/layers/packs/lifepast.ts:159"
    ]
   },
   {
@@ -43515,7 +43522,7 @@
    "en": "Where life is best today",
    "es": "Dónde se vive mejor hoy",
    "where": [
-    "src/layers/packs/lifepast.ts:254"
+    "src/layers/packs/lifepast.ts:285"
    ]
   },
   {
@@ -43529,7 +43536,7 @@
    "en": "Where music and dance were born and how they travelled: the oldest flutes, classical music, the instruments of the world, jazz and blues, rock and hip hop, Latin rhythms and the dances of the world, with short clips of free recordings.",
    "es": "Dónde nacieron la música y el baile y cómo viajaron: las flautas más antiguas, la música clásica, los instrumentos del mundo, el jazz y el blues, el rock y el hip hop, los ritmos latinos y los bailes del mundo, con fragmentos de grabaciones libres.",
    "where": [
-    "src/app/i18n.ts:253"
+    "src/app/i18n.ts:254"
    ]
   },
   {
@@ -43665,14 +43672,14 @@
    "en": "Where the world’s faiths and schools of thought began and how they spread, told neutrally: Hinduism, Buddhism, Judaism, Christianity, Islam, Sikhism, the ways of East Asia, African faiths in the Americas and the first philosophers.",
    "es": "Dónde nacieron las religiones y las escuelas de pensamiento del mundo y cómo se extendieron, contado con neutralidad: el hinduismo, el budismo, el judaísmo, el cristianismo, el islam, el sijismo, las tradiciones de Asia oriental, las religiones africanas en América y los primeros filósofos.",
    "where": [
-    "src/app/i18n.ts:241"
+    "src/app/i18n.ts:242"
    ]
   },
   {
    "en": "Where their works are now",
    "es": "Dónde están hoy sus obras",
    "where": [
-    "src/app/i18n.ts:286"
+    "src/app/i18n.ts:287"
    ]
   },
   {
@@ -43721,7 +43728,7 @@
    "en": "Where things were invented and how they travelled: China’s four great inventions, clocks, lenses, flight, the telegraph and the Web, power, everyday things, disputed firsts and inventions from Latin America.",
    "es": "Dónde se inventaron las cosas y cómo viajaron: los cuatro grandes inventos de China, los relojes, las lentes, el vuelo, el telégrafo y la web, la energía, las cosas de todos los días, los primeros en disputa y los inventos de América Latina.",
    "where": [
-    "src/app/i18n.ts:262"
+    "src/app/i18n.ts:263"
    ]
   },
   {
@@ -43826,7 +43833,7 @@
    "en": "Where you would want to live in {0}",
    "es": "Dónde querrías vivir en {0}",
    "where": [
-    "src/layers/packs/lifepast.ts:254"
+    "src/layers/packs/lifepast.ts:285"
    ]
   },
   {
@@ -44547,7 +44554,7 @@
    "en": "Who",
    "es": "Quién",
    "where": [
-    "src/app/i18n.ts:336",
+    "src/app/i18n.ts:337",
     "src/space/surface.ts:263"
    ]
   },
@@ -44586,7 +44593,7 @@
    "en": "Who lived here",
    "es": "Quién vivía aquí",
    "where": [
-    "src/then/machine.ts:518"
+    "src/then/machine.ts:520"
    ]
   },
   {
@@ -44745,7 +44752,7 @@
    "en": "Why",
    "es": "Por qué",
    "where": [
-    "src/app/i18n.ts:337"
+    "src/app/i18n.ts:338"
    ]
   },
   {
@@ -44787,7 +44794,7 @@
    "en": "Wikipedia",
    "es": "Wikipedia",
    "where": [
-    "src/app/i18n.ts:94"
+    "src/app/i18n.ts:95"
    ]
   },
   {
@@ -44815,7 +44822,7 @@
    "en": "Wild plants and game",
    "es": "Plantas silvestres y caza",
    "where": [
-    "src/then/lifepast.ts:186"
+    "src/then/lifepast.ts:192"
    ]
   },
   {
@@ -44900,7 +44907,7 @@
    "en": "Winkel Tripel",
    "es": "Winkel Tripel",
    "where": [
-    "src/app/i18n.ts:132"
+    "src/app/i18n.ts:133"
    ]
   },
   {
@@ -45033,7 +45040,7 @@
    "en": "Women",
    "es": "Las mujeres",
    "where": [
-    "src/then/lifepast.ts:266"
+    "src/then/lifepast.ts:272"
    ]
   },
   {
@@ -45148,8 +45155,8 @@
    "en": "World Heritage",
    "es": "Patrimonio de la Humanidad",
    "where": [
-    "src/app/i18n.ts:264",
-    "src/app/i18n.ts:341",
+    "src/app/i18n.ts:265",
+    "src/app/i18n.ts:342",
     "src/fill/fill.ts:87",
     "src/guide/guide.ts:743",
     "src/layers/packs/heritage.ts:363"
@@ -45237,7 +45244,7 @@
    "en": "Would you want to live here?",
    "es": "¿Querrías vivir aquí?",
    "where": [
-    "src/layers/packs/lifepast.ts:104"
+    "src/layers/packs/lifepast.ts:134"
    ]
   },
   {
@@ -45273,7 +45280,7 @@
    "en": "Writing and languages",
    "es": "Escritura y lenguas",
    "where": [
-    "src/app/i18n.ts:243",
+    "src/app/i18n.ts:244",
     "src/learn/learn.ts:2674",
     "src/modes/stories.ts:209"
    ]
@@ -45346,7 +45353,7 @@
    "es": "Año",
    "where": [
     "src/mydata/mydata.ts:155",
-    "src/then/machine.ts:887",
+    "src/then/machine.ts:889",
     "src/ui/legend.ts:150"
    ]
   },
@@ -45499,7 +45506,7 @@
    "en": "Your data",
    "es": "Tus datos",
    "where": [
-    "src/app/i18n.ts:122",
+    "src/app/i18n.ts:123",
     "src/mydata/mydata.ts:164"
    ]
   },
@@ -45521,7 +45528,7 @@
    "en": "Your data on another device",
    "es": "Tus datos en otro dispositivo",
    "where": [
-    "src/ui/settings.ts:102",
+    "src/ui/settings.ts:103",
     "src/ui/shell.ts:119"
    ]
   },
@@ -45674,7 +45681,7 @@
    "en": "Your year stays on this device.",
    "es": "Tu año se queda en este dispositivo.",
    "where": [
-    "src/then/machine.ts:919"
+    "src/then/machine.ts:921"
    ]
   },
   {
@@ -45794,7 +45801,7 @@
    "en": "Zoom in",
    "es": "Acercar",
    "where": [
-    "src/app/i18n.ts:74"
+    "src/app/i18n.ts:75"
    ]
   },
   {
@@ -45808,7 +45815,7 @@
    "en": "Zoom out",
    "es": "Alejar",
    "where": [
-    "src/app/i18n.ts:75"
+    "src/app/i18n.ts:76"
    ]
   },
   {
@@ -45967,7 +45974,7 @@
    "en": "People",
    "es": "Población",
    "where": [
-    "src/app/i18n.ts:111"
+    "src/app/i18n.ts:112"
    ]
   },
   {
@@ -46159,7 +46166,7 @@
    "en": "about 1/{0}",
    "es": "cerca de 1/{0}",
    "where": [
-    "src/then/lifepast.ts:245"
+    "src/then/lifepast.ts:251"
    ]
   },
   {
@@ -46201,14 +46208,14 @@
    "en": "about half",
    "es": "cerca de la mitad",
    "where": [
-    "src/then/lifepast.ts:244"
+    "src/then/lifepast.ts:250"
    ]
   },
   {
    "en": "about the same",
    "es": "más o menos lo mismo",
    "where": [
-    "src/then/lifepast.ts:243"
+    "src/then/lifepast.ts:249"
    ]
   },
   {
@@ -46266,7 +46273,7 @@
    "en": "about {0} times as much",
    "es": "unas {0} veces más",
    "where": [
-    "src/then/lifepast.ts:242"
+    "src/then/lifepast.ts:248"
    ]
   },
   {
@@ -46287,7 +46294,7 @@
    "en": "add",
    "es": "agregar",
    "where": [
-    "src/ui/filters.ts:138"
+    "src/ui/filters.ts:139"
    ]
   },
   {
@@ -46310,14 +46317,14 @@
    "en": "aged about {n}",
    "es": "con unos {n} años",
    "where": [
-    "src/app/i18n.ts:271"
+    "src/app/i18n.ts:272"
    ]
   },
   {
    "en": "aged {n}",
    "es": "a los {n} años",
    "where": [
-    "src/app/i18n.ts:270"
+    "src/app/i18n.ts:271"
    ]
   },
   {
@@ -46342,7 +46349,7 @@
    "en": "All",
    "es": "Todas",
    "where": [
-    "src/app/i18n.ts:276"
+    "src/app/i18n.ts:277"
    ]
   },
   {
@@ -46813,14 +46820,14 @@
    "en": "cultural and natural site",
    "es": "sitio cultural y natural",
    "where": [
-    "src/app/i18n.ts:345"
+    "src/app/i18n.ts:346"
    ]
   },
   {
    "en": "cultural site",
    "es": "sitio cultural",
    "where": [
-    "src/app/i18n.ts:343"
+    "src/app/i18n.ts:344"
    ]
   },
   {
@@ -46864,7 +46871,7 @@
    "en": "dead so far",
    "es": "muertos hasta ahora",
    "where": [
-    "src/app/i18n.ts:212"
+    "src/app/i18n.ts:213"
    ]
   },
   {
@@ -46963,7 +46970,7 @@
    "en": "All",
    "es": "Todo",
    "where": [
-    "src/app/i18n.ts:333",
+    "src/app/i18n.ts:334",
     "src/artguide/data.ts:90"
    ]
   },
@@ -47360,7 +47367,7 @@
    "en": "A language on its own",
    "es": "Una lengua aislada",
    "where": [
-    "src/then/lifepast.ts:232"
+    "src/then/lifepast.ts:238"
    ]
   },
   {
@@ -47369,7 +47376,7 @@
    "en": "Afro-Asiatic",
    "es": "Afroasiáticas",
    "where": [
-    "src/then/lifepast.ts:205"
+    "src/then/lifepast.ts:211"
    ]
   },
   {
@@ -47378,7 +47385,7 @@
    "en": "Algic",
    "es": "Álgicas",
    "where": [
-    "src/then/lifepast.ts:220"
+    "src/then/lifepast.ts:226"
    ]
   },
   {
@@ -47387,7 +47394,7 @@
    "en": "Arawakan",
    "es": "Arahuacas",
    "where": [
-    "src/then/lifepast.ts:229"
+    "src/then/lifepast.ts:235"
    ]
   },
   {
@@ -47396,7 +47403,7 @@
    "en": "Australian Aboriginal",
    "es": "Aborígenes australianas",
    "where": [
-    "src/then/lifepast.ts:217"
+    "src/then/lifepast.ts:223"
    ]
   },
   {
@@ -47405,7 +47412,7 @@
    "en": "Austroasiatic",
    "es": "Austroasiáticas",
    "where": [
-    "src/then/lifepast.ts:208"
+    "src/then/lifepast.ts:214"
    ]
   },
   {
@@ -47414,7 +47421,7 @@
    "en": "Austronesian",
    "es": "Austronesias",
    "where": [
-    "src/then/lifepast.ts:210"
+    "src/then/lifepast.ts:216"
    ]
   },
   {
@@ -47423,7 +47430,7 @@
    "en": "Aymaran",
    "es": "Aimaras",
    "where": [
-    "src/then/lifepast.ts:228"
+    "src/then/lifepast.ts:234"
    ]
   },
   {
@@ -47432,7 +47439,7 @@
    "en": "Cariban",
    "es": "Caribes",
    "where": [
-    "src/then/lifepast.ts:230"
+    "src/then/lifepast.ts:236"
    ]
   },
   {
@@ -47441,7 +47448,7 @@
    "en": "Chibchan",
    "es": "Chibchas",
    "where": [
-    "src/then/lifepast.ts:226"
+    "src/then/lifepast.ts:232"
    ]
   },
   {
@@ -47450,7 +47457,7 @@
    "en": "Dravidian",
    "es": "Drávidas",
    "where": [
-    "src/then/lifepast.ts:211"
+    "src/then/lifepast.ts:217"
    ]
   },
   {
@@ -47459,7 +47466,7 @@
    "en": "Eskimo-Aleut",
    "es": "Esquimo-aleutianas",
    "where": [
-    "src/then/lifepast.ts:218"
+    "src/then/lifepast.ts:224"
    ]
   },
   {
@@ -47468,7 +47475,7 @@
    "en": "Indo-European",
    "es": "Indoeuropeas",
    "where": [
-    "src/then/lifepast.ts:200"
+    "src/then/lifepast.ts:206"
    ]
   },
   {
@@ -47477,7 +47484,7 @@
    "en": "Iroquoian",
    "es": "Iroquesas",
    "where": [
-    "src/then/lifepast.ts:221"
+    "src/then/lifepast.ts:227"
    ]
   },
   {
@@ -47486,7 +47493,7 @@
    "en": "Japonic",
    "es": "Japónicas",
    "where": [
-    "src/then/lifepast.ts:212"
+    "src/then/lifepast.ts:218"
    ]
   },
   {
@@ -47495,7 +47502,7 @@
    "en": "Kartvelian",
    "es": "Kartvelianas",
    "where": [
-    "src/then/lifepast.ts:206"
+    "src/then/lifepast.ts:212"
    ]
   },
   {
@@ -47504,7 +47511,7 @@
    "en": "Khoisan, with clicks",
    "es": "Joisanas, con chasquidos",
    "where": [
-    "src/then/lifepast.ts:216"
+    "src/then/lifepast.ts:222"
    ]
   },
   {
@@ -47513,7 +47520,7 @@
    "en": "Korean",
    "es": "Coreano",
    "where": [
-    "src/then/lifepast.ts:213"
+    "src/then/lifepast.ts:219"
    ]
   },
   {
@@ -47522,7 +47529,7 @@
    "en": "Kra-Dai",
    "es": "Kra-dai",
    "where": [
-    "src/then/lifepast.ts:209"
+    "src/then/lifepast.ts:215"
    ]
   },
   {
@@ -47531,7 +47538,7 @@
    "en": "Mayan",
    "es": "Mayas",
    "where": [
-    "src/then/lifepast.ts:224"
+    "src/then/lifepast.ts:230"
    ]
   },
   {
@@ -47540,7 +47547,7 @@
    "en": "Mongolic",
    "es": "Mongólicas",
    "where": [
-    "src/then/lifepast.ts:203"
+    "src/then/lifepast.ts:209"
    ]
   },
   {
@@ -47549,7 +47556,7 @@
    "en": "Na-Dene",
    "es": "Na-dené",
    "where": [
-    "src/then/lifepast.ts:219"
+    "src/then/lifepast.ts:225"
    ]
   },
   {
@@ -47558,7 +47565,7 @@
    "en": "Niger-Congo",
    "es": "Níger-Congo",
    "where": [
-    "src/then/lifepast.ts:214"
+    "src/then/lifepast.ts:220"
    ]
   },
   {
@@ -47567,7 +47574,7 @@
    "en": "Nilo-Saharan",
    "es": "Nilo-saharianas",
    "where": [
-    "src/then/lifepast.ts:215"
+    "src/then/lifepast.ts:221"
    ]
   },
   {
@@ -47576,7 +47583,7 @@
    "en": "Oto-Manguean",
    "es": "Otomangues",
    "where": [
-    "src/then/lifepast.ts:225"
+    "src/then/lifepast.ts:231"
    ]
   },
   {
@@ -47585,7 +47592,7 @@
    "en": "Quechuan",
    "es": "Quechuas",
    "where": [
-    "src/then/lifepast.ts:227"
+    "src/then/lifepast.ts:233"
    ]
   },
   {
@@ -47594,7 +47601,7 @@
    "en": "Sino-Tibetan",
    "es": "Sinotibetanas",
    "where": [
-    "src/then/lifepast.ts:207"
+    "src/then/lifepast.ts:213"
    ]
   },
   {
@@ -47603,7 +47610,7 @@
    "en": "Siouan",
    "es": "Siux",
    "where": [
-    "src/then/lifepast.ts:222"
+    "src/then/lifepast.ts:228"
    ]
   },
   {
@@ -47612,7 +47619,7 @@
    "en": "Tungusic",
    "es": "Tungúsicas",
    "where": [
-    "src/then/lifepast.ts:204"
+    "src/then/lifepast.ts:210"
    ]
   },
   {
@@ -47621,7 +47628,7 @@
    "en": "Tupian",
    "es": "Tupíes",
    "where": [
-    "src/then/lifepast.ts:231"
+    "src/then/lifepast.ts:237"
    ]
   },
   {
@@ -47630,7 +47637,7 @@
    "en": "Turkic",
    "es": "Túrquicas",
    "where": [
-    "src/then/lifepast.ts:202"
+    "src/then/lifepast.ts:208"
    ]
   },
   {
@@ -47639,7 +47646,7 @@
    "en": "Uralic",
    "es": "Urálicas",
    "where": [
-    "src/then/lifepast.ts:201"
+    "src/then/lifepast.ts:207"
    ]
   },
   {
@@ -47648,7 +47655,7 @@
    "en": "Uto-Aztecan",
    "es": "Yutoaztecas",
    "where": [
-    "src/then/lifepast.ts:223"
+    "src/then/lifepast.ts:229"
    ]
   },
   {
@@ -47678,7 +47685,7 @@
    "en": "less",
    "es": "menos",
    "where": [
-    "src/app/i18n.ts:329"
+    "src/app/i18n.ts:330"
    ]
   },
   {
@@ -47876,7 +47883,7 @@
    "en": "more",
    "es": "más",
    "where": [
-    "src/app/i18n.ts:328"
+    "src/app/i18n.ts:329"
    ]
   },
   {
@@ -47925,7 +47932,7 @@
    "en": "natural site",
    "es": "sitio natural",
    "where": [
-    "src/app/i18n.ts:344"
+    "src/app/i18n.ts:345"
    ]
   },
   {
@@ -48536,7 +48543,7 @@
    "en": "step {k} of {n}",
    "es": "paso {k} de {n}",
    "where": [
-    "src/app/i18n.ts:195"
+    "src/app/i18n.ts:196"
    ]
   },
   {
@@ -48817,7 +48824,7 @@
    "en": "to",
    "es": "hasta",
    "where": [
-    "src/app/i18n.ts:174"
+    "src/app/i18n.ts:175"
    ]
   },
   {
@@ -48873,9 +48880,9 @@
    "en": "today",
    "es": "hoy",
    "where": [
-    "src/app/i18n.ts:230",
+    "src/app/i18n.ts:231",
     "src/deeptime/deeptime.ts:341",
-    "src/layers/packs/lifepast.ts:243",
+    "src/layers/packs/lifepast.ts:274",
     "src/master/master.ts:968",
     "src/ui/filters.ts:40"
    ]
@@ -49117,7 +49124,7 @@
    "en": "your data csv",
    "es": "tus datos csv",
    "where": [
-    "src/ui/filters.ts:138"
+    "src/ui/filters.ts:139"
    ]
   },
   {
@@ -49231,7 +49238,7 @@
    "en": "{0, plural, one {# filter has} other {# filters have}} data for {1} (🕰️).",
    "es": "{0, plural, one {# filtro tiene} other {# filtros tienen}} datos de {1} (🕰️).",
    "where": [
-    "src/ui/filters.ts:101"
+    "src/ui/filters.ts:102"
    ]
   },
   {
@@ -49239,7 +49246,7 @@
    "es": "{0, plural, one {# filtro} other {# filtros}}",
    "where": [
     "src/addons/panel.ts:24",
-    "src/ui/filters.ts:130"
+    "src/ui/filters.ts:131"
    ]
   },
   {
@@ -49424,7 +49431,7 @@
    "en": "{0} (today)",
    "es": "{0} (hoy)",
    "where": [
-    "src/then/machine.ts:463"
+    "src/then/machine.ts:465"
    ]
   },
   {
@@ -49623,7 +49630,7 @@
    "en": "{0} billion",
    "es": "{0} mil millones",
    "where": [
-    "src/then/machine.ts:812"
+    "src/then/machine.ts:814"
    ]
   },
   {
@@ -50206,7 +50213,7 @@
    "en": "{0} m against today",
    "es": "{0} m respecto de hoy",
    "where": [
-    "src/then/machine.ts:527"
+    "src/then/machine.ts:529"
    ]
   },
   {
@@ -50283,7 +50290,7 @@
    "en": "{0} million",
    "es": "{0} millones",
    "where": [
-    "src/then/machine.ts:812"
+    "src/then/machine.ts:814"
    ]
   },
   {
@@ -50566,7 +50573,7 @@
    "en": "{0} out of 100: number {1} of {2} places in {3}",
    "es": "{0} de 100: el número {1} de {2} lugares en {3}",
    "where": [
-    "src/layers/packs/lifepast.ts:105"
+    "src/layers/packs/lifepast.ts:135"
    ]
   },
   {
@@ -50625,7 +50632,7 @@
    "en": "{0} polities as of {1}",
    "es": "{0} entidades políticas en {1}",
    "where": [
-    "src/then/machine.ts:826"
+    "src/then/machine.ts:828"
    ]
   },
   {
@@ -50781,7 +50788,7 @@
    "en": "{0} times as many people",
    "es": "{0} veces más personas",
    "where": [
-    "src/then/machine.ts:845"
+    "src/then/machine.ts:847"
    ]
   },
   {
@@ -50837,15 +50844,15 @@
    "en": "{0} today: {1}",
    "es": "{0} hoy: {1}",
    "where": [
-    "src/layers/packs/lifepast.ts:105",
-    "src/then/lifepast.ts:251"
+    "src/layers/packs/lifepast.ts:135",
+    "src/then/lifepast.ts:257"
    ]
   },
   {
    "en": "{0} today: {1}.",
    "es": "{0} hoy: {1}.",
    "where": [
-    "src/layers/packs/lifepast.ts:245"
+    "src/layers/packs/lifepast.ts:276"
    ]
   },
   {
@@ -50927,9 +50934,9 @@
    "where": [
     "src/deeptime/deeptime.ts:93",
     "src/green/data.ts:124",
-    "src/layers/packs/lifepast.ts:262",
-    "src/layers/packs/lifepast.ts:263",
-    "src/then/lifepast.ts:254"
+    "src/layers/packs/lifepast.ts:293",
+    "src/layers/packs/lifepast.ts:294",
+    "src/then/lifepast.ts:260"
    ]
   },
   {
@@ -50960,7 +50967,7 @@
    "en": "{0} yrs",
    "es": "{0} años",
    "where": [
-    "src/layers/packs/lifepast.ts:197"
+    "src/layers/packs/lifepast.ts:227"
    ]
   },
   {
@@ -50974,14 +50981,14 @@
    "en": "{0} °C cooler",
    "es": "{0} °C más frío",
    "where": [
-    "src/then/machine.ts:847"
+    "src/then/machine.ts:849"
    ]
   },
   {
    "en": "{0} °C warmer",
    "es": "{0} °C más cálido",
    "where": [
-    "src/then/machine.ts:847"
+    "src/then/machine.ts:849"
    ]
   },
   {
@@ -51330,21 +51337,21 @@
    "en": "{a} and {b}",
    "es": "{a} y {b}",
    "where": [
-    "src/app/i18n.ts:289"
+    "src/app/i18n.ts:290"
    ]
   },
   {
    "en": "{city}: the guide",
    "es": "{city}: la guía",
    "where": [
-    "src/app/i18n.ts:291"
+    "src/app/i18n.ts:292"
    ]
   },
   {
    "en": "{country} was part of",
    "es": "{country} formaba parte de",
    "where": [
-    "src/app/i18n.ts:313"
+    "src/app/i18n.ts:314"
    ]
   },
   {
@@ -51400,35 +51407,35 @@
    "en": "{n} nations took part",
    "es": "Participaron {n} países",
    "where": [
-    "src/app/i18n.ts:316"
+    "src/app/i18n.ts:317"
    ]
   },
   {
    "en": "{n} teams took part",
    "es": "Participaron {n} selecciones",
    "where": [
-    "src/app/i18n.ts:317"
+    "src/app/i18n.ts:318"
    ]
   },
   {
    "en": "{n} things",
    "es": "{n} elementos",
    "where": [
-    "src/app/i18n.ts:352"
+    "src/app/i18n.ts:353"
    ]
   },
   {
    "en": "{r} place",
    "es": "{r} lugar",
    "where": [
-    "src/app/i18n.ts:310"
+    "src/app/i18n.ts:311"
    ]
   },
   {
    "en": "{side} won",
    "es": "Victoria de {side}",
    "where": [
-    "src/app/i18n.ts:205"
+    "src/app/i18n.ts:206"
    ]
   },
   {
@@ -51564,7 +51571,7 @@
    "en": "…and {n} more in Details",
    "es": "…y {n} más en Detalles",
    "where": [
-    "src/app/i18n.ts:302"
+    "src/app/i18n.ts:303"
    ]
   },
   {
@@ -51601,7 +51608,7 @@
    "en": "▶ Try the voice",
    "es": "▶ Probar la voz",
    "where": [
-    "src/ui/settings.ts:178"
+    "src/ui/settings.ts:179"
    ]
   },
   {

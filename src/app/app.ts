@@ -30,7 +30,7 @@ interface Saved {
   themeAuto?: boolean;
   projection?: ProjectionId;
   active?: ActiveSpec[];
-  labels?: { countries: boolean; capitals: boolean; cities: boolean; seas: boolean; values?: boolean };
+  labels?: { countries: boolean; capitals: boolean; cities: boolean; seas: boolean; values?: boolean; islands?: boolean };
   graticule?: boolean;
   shading?: boolean;
   quality?: 'auto' | 'high' | 'low';
