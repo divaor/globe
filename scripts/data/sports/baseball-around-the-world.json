@@ -17,8 +17,8 @@
     "es": "Estudiantes, marineros, maestros y soldados llevaron el béisbol de Estados Unidos a Cuba, Japón y todo el Caribe, donde se convirtió en una pasión nacional y, en Cuba, en un símbolo de independencia. En su propio país el juego excluyó a los peloteros negros durante seis décadas, y el sóftbol, nacido en Chicago en 1887, dio a millones de mujeres un juego propio. Esta es la historia de cómo un pasatiempo de Nueva York se volvió un deporte mundial, de La Habana en 1864 al Clásico Mundial de Venezuela y los Juegos Olímpicos de Los Ángeles."
   },
   "camera": {
-    "lon": -150.0,
-    "lat": 25.0,
+    "lon": -150,
+    "lat": 25,
     "zoom": 1.5
   },
   "sides": [
@@ -79,9 +79,9 @@
         "es": "Cuba, todavía colonia española, comerciaba más con Estados Unidos que con España, y las familias cubanas acomodadas enviaban a sus hijos a escuelas estadounidenses. Nemesio Guilló estudió en el Spring Hill College, un colegio jesuita de Mobile, Alabama, y en 1864 volvió a casa con lo que los cubanos recuerdan como el primer bate y la primera pelota de la isla. Los marineros estadounidenses que cargaban azúcar en Matanzas también jugaban en los muelles en la década de 1860. Esteban Bellán, un muchacho habanero, entró en 1863 en el St. John's College de Fordham, en Nueva York, y jugó en su equipo antes de unirse a clubes profesionales. En 1868 Guilló, su hermano Ernesto y sus amigos fundaron el Habana Base Ball Club. Ese octubre estalló la Guerra de los Diez Años por la independencia de Cuba, y las autoridades españolas, que desconfiaban de todo lo estadounidense y de los jóvenes reunidos en grupo, prohibieron el juego en algunos momentos. El béisbol llegó a Cuba como el juego de los estudiantes y de los jóvenes modernos, y desde el principio tuvo un sentido político."
       },
       "camera": {
-        "lon": -79.0,
-        "lat": 30.0,
-        "zoom": 4.0
+        "lon": -79,
+        "lat": 30,
+        "zoom": 4
       },
       "moves": [
         {
@@ -96,8 +96,8 @@
               30.2
             ],
             [
-              -86.0,
-              28.0
+              -86,
+              28
             ],
             [
               -83.5,
@@ -136,11 +136,11 @@
             ],
             [
               -75.2,
-              35.0
+              35
             ],
             [
               -79.6,
-              30.0
+              30
             ],
             [
               -79.9,
@@ -280,7 +280,7 @@
       "camera": {
         "lon": 139.65,
         "lat": 35.6,
-        "zoom": 9.0
+        "zoom": 9
       },
       "moves": [
         {
@@ -295,15 +295,15 @@
               37.78
             ],
             [
-              -150.0,
-              42.0
+              -150,
+              42
             ],
             [
-              165.0,
-              40.0
+              165,
+              40
             ],
             [
-              142.0,
+              142,
               35.2
             ],
             [
@@ -471,7 +471,7 @@
       },
       "camera": {
         "lon": -81.9,
-        "lat": 23.0,
+        "lat": 23,
         "zoom": 7.5
       },
       "places": [
@@ -503,7 +503,7 @@
           "country": "CUB",
           "wiki": {
             "en": "Palmar de Junco",
-            "es": "Palmar de Junco"
+            "es": ""
           },
           "facts": [
             {
@@ -546,7 +546,7 @@
           "country": "CUB",
           "wiki": {
             "en": "Cuban League",
-            "es": "Liga Cubana de Béisbol Profesional"
+            "es": "Liga Cubana de Béisbol"
           },
           "facts": [
             {
@@ -613,7 +613,7 @@
         "es": "Fleetwood Walker, hijo de un médico de Ohio, había estudiado en el Oberlin College y en la Universidad de Míchigan, donde era receptor del equipo de béisbol. En 1884 su club, los Toledo Blue Stockings, entró en la American Association, entonces liga mayor, y él fue receptor en 42 partidos, casi sin protecciones y con lanzadores que a veces ignoraban sus señas. Su hermano Weldy se le unió en julio. Más tarde los investigadores descubrieron que William Edward White había jugado un partido con Providence en 1879, aunque pasaba por blanco. Walker enfrentó el odio del público y de los jugadores. Su rival más poderoso fue Cap Anson, capitán de los Chicago White Stockings, que en 1883 había amenazado con no jugar contra Toledo si Walker salía al campo, y que en julio de 1887 se negó a jugar contra el club de Newark si jugaba su lanzador negro George Stovey. Ese mismo día la International League votó no contratar más jugadores negros. En pocos años no quedaba ninguno, una exclusión que duró hasta 1947. Los jugadores negros formaron sus propios equipos, el primero de ellos los Cuban Giants de 1885."
       },
       "camera": {
-        "lon": -78.0,
+        "lon": -78,
         "lat": 41.3,
         "zoom": 5.3
       },
@@ -716,7 +716,7 @@
           "country": "USA",
           "wiki": {
             "en": "Cuban Giants",
-            "es": "Cuban Giants"
+            "es": ""
           }
         }
       ]
@@ -754,7 +754,7 @@
             ],
             [
               -91.5,
-              44.0
+              44
             ],
             [
               -93.265,
@@ -835,6 +835,10 @@
           "cat": "baseball",
           "type": "person",
           "date": "1887-11-24",
+          "life": [
+            "1861-03-01",
+            null
+          ],
           "place": {
             "en": "Chicago, Illinois, United States",
             "es": "Chicago, Illinois, Estados Unidos"
@@ -912,7 +916,7 @@
           "country": "USA",
           "wiki": {
             "en": "USA Softball",
-            "es": "USA Softball"
+            "es": ""
           }
         }
       ]
@@ -932,8 +936,8 @@
         "es": "Las guerras de independencia de Cuba dispersaron a miles de cubanos por el Caribe, y con ellos viajó el juego. A cubanos se les atribuye la fundación de los primeros equipos regulares en la República Dominicana, los hermanos Ignacio y Ubaldo Alomá hacia 1891, aunque las fuentes dan fechas de 1886 a 1891. En los ingenios azucareros alrededor de San Pedro de Macorís, trabajadores llegados de las islas británicas, llamados cocolos, que habían jugado al críquet, se aficionaron al béisbol, y la región se hizo famosa después por sus peloteros. Los cubanos también llevaron el juego a Puerto Rico en la década de 1890 y a Mérida y Yucatán, mientras que ferroviarios, mineros y marineros estadounidenses jugaban en el norte de México y en sus puertos. En Venezuela, los hermanos Franklin y otros jóvenes que habían estudiado en Estados Unidos fundaron el Caracas Base Ball Club en mayo de 1895 y organizaron el primer juego oficial del país; los petroleros estadounidenses lo difundieron aún más en la década de 1920. Los Tigres del Licey, fundados en Santo Domingo en 1907, son hoy el club profesional más antiguo de la República Dominicana, y la Liga Mexicana, fundada en 1925, llegó a ser durante un tiempo la liga profesional más fuerte fuera de Estados Unidos y Japón."
       },
       "camera": {
-        "lon": -77.0,
-        "lat": 18.0,
+        "lon": -77,
+        "lat": 18,
         "zoom": 4.2
       },
       "moves": [
@@ -949,16 +953,16 @@
               23.5
             ],
             [
-              -78.0,
-              23.0
+              -78,
+              23
             ],
             [
               -75.5,
               21.5
             ],
             [
-              -74.0,
-              20.0
+              -74,
+              20
             ],
             [
               -74.8,
@@ -973,7 +977,7 @@
               17.4
             ],
             [
-              -70.0,
+              -70,
               18.3
             ],
             [
@@ -1019,15 +1023,15 @@
           "side": "cuba",
           "path": [
             [
-              -78.0,
-              23.0
+              -78,
+              23
             ],
             [
               -75.5,
               21.5
             ],
             [
-              -72.0,
+              -72,
               20.4
             ],
             [
@@ -1062,16 +1066,16 @@
               40.1
             ],
             [
-              -70.0,
-              30.0
+              -70,
+              30
             ],
             [
               -63.5,
-              19.0
+              19
             ],
             [
               -64.5,
-              13.0
+              13
             ],
             [
               -66.93,
@@ -1221,8 +1225,8 @@
         "es": "Durante 35 años los equipos negros habían recorrido el país de pueblo en pueblo, jugando contra quien pagara. Rube Foster, un gran lanzador convertido en mánager y dueño de los Chicago American Giants, quería algo más estable, dirigido por hombres negros. Convocó a los dueños de los mejores equipos del Medio Oeste en Kansas City, y el 13 y 14 de febrero de 1920 fundaron la Negro National League, con ocho equipos, entre ellos los Kansas City Monarchs, los Indianapolis ABCs y los Cuban Stars. Su lema, de Foster, era «Somos el barco, todo lo demás es el mar». Siguieron otras ligas en el Este y el Sur, y cuando la primera NNL se hundió tras la enfermedad de Foster y la Gran Depresión, una segunda (1933–1948) y la Negro American League (1937–1960) tomaron su lugar. Estrellas como Josh Gibson, Satchel Paige, Oscar Charleston y Cool Papa Bell jugaron ante grandes multitudes, sobre todo en el Juego de Estrellas Este–Oeste de Chicago desde 1933. Jugadores de Cuba y del resto de América Latina, negros y blancos, jugaban junto a ellos, y en invierno iban al sur, a las ligas de Cuba, Puerto Rico, México y Venezuela. En 2020 las Grandes Ligas reconocieron como ligas mayores a siete ligas negras de 1920–1948, y en 2024 sumaron sus registros a los propios."
       },
       "camera": {
-        "lon": -89.0,
-        "lat": 40.0,
+        "lon": -89,
+        "lat": 40,
         "zoom": 4.8
       },
       "places": [
@@ -1258,7 +1262,7 @@
           "country": "USA",
           "wiki": {
             "en": "Rube Foster",
-            "es": "Rube Foster"
+            "es": ""
           }
         },
         {
@@ -1289,7 +1293,7 @@
           "country": "USA",
           "wiki": {
             "en": "Negro National League (1920–1931)",
-            "es": "Negro National League"
+            "es": ""
           },
           "facts": [
             {
@@ -1434,9 +1438,9 @@
         "es": "En Japón el béisbol escolar se convirtió en una pasión nacional. El diario Asahi creó un campeonato nacional de escuelas medias en 1915, y en 1924 el ferrocarril Hanshin abrió para él el estadio Koshien, cerca de Osaka, el mayor de Asia. También venían equipos de las colonias de Japón. En Corea, a un misionero estadounidense, Philip Gillett, de la YMCA, se le atribuye haber organizado el primer equipo en Seúl en 1905, aunque los historiadores coreanos han hallado partidos anteriores; el primer partido documentado se jugó el 11 de febrero de 1906. Después de que Japón se anexara Corea en 1910, funcionarios, escuelas y empresas japonesas difundieron el juego, y equipos escolares coreanos jugaron en Koshien. En Taiwán, colonia japonesa desde 1895, el béisbol se promovió en las escuelas como parte de una política para hacer japoneses a los colonizados. Aun así, el juego se volvió de los isleños. En 1931 la escuela Kano de Chiayi, dirigida por Kondō Hyōtarō y con jugadores taiwaneses han, indígenas amis y japoneses, llegó a la final de Koshien y solo perdió ante el Chukyo Commercial de Nagoya. Su historia todavía se cuenta en Taiwán, y en 2014 se hizo una película sobre ella, Kano."
       },
       "camera": {
-        "lon": 128.0,
+        "lon": 128,
         "lat": 30.5,
-        "zoom": 4.0
+        "zoom": 4
       },
       "moves": [
         {
@@ -1501,11 +1505,11 @@
               32.6
             ],
             [
-              127.0,
-              29.0
+              127,
+              29
             ],
             [
-              123.0,
+              123,
               26.5
             ],
             [
@@ -1581,7 +1585,7 @@
           "country": "JPN",
           "wiki": {
             "en": "Koshien Stadium",
-            "es": "Estadio Kōshien"
+            "es": "Estadio Koshien"
           }
         },
         {
@@ -1700,28 +1704,28 @@
               48.2
             ],
             [
-              -140.0,
+              -140,
               51.5
             ],
             [
-              -160.0,
+              -160,
               52.5
             ],
             [
-              -175.0,
+              -175,
               50.5
             ],
             [
-              170.0,
-              47.0
+              170,
+              47
             ],
             [
-              155.0,
-              41.0
+              155,
+              41
             ],
             [
-              145.0,
-              36.0
+              145,
+              36
             ],
             [
               140.2,
@@ -2140,7 +2144,7 @@
         "es": "Branch Rickey, presidente de los Brooklyn Dodgers, quería acabar con la barrera racial y ganar con el talento de las ligas negras. Eligió a Jackie Robinson, antiguo atleta de UCLA y oficial del ejército que jugaba con los Kansas City Monarchs, y en su primer encuentro, en agosto de 1945, le pidió que tuviera el valor de no responder a las agresiones. Robinson firmó con Montreal, el principal club de ligas menores de los Dodgers, en octubre de 1945, y en 1946 ganó el título de bateo de la Liga Internacional, aclamado por el público de Montreal. Su debut en las Grandes Ligas en el Ebbets Field, el 15 de abril de 1947, atrajo a 26 623 espectadores. Recibió amenazas de muerte, insultos desde el banco de los Phillies de Filadelfia y rumores de una huelga en su contra, pero bateó para .297, fue líder de la liga en bases robadas y fue nombrado el primer Novato del Año. Larry Doby llegó a Cleveland el 5 de julio, el primer pelotero negro de la Liga Americana, y el cubano Minnie Miñoso llegó a Cleveland en 1949. El cambio fue lento: los Medias Rojas de Boston esperaron hasta 1959, y las ligas negras perdieron a sus estrellas, a su público y por último a sus equipos. En 1997 todos los clubes de las Grandes Ligas retiraron el número 42 de Robinson."
       },
       "camera": {
-        "lon": -79.0,
+        "lon": -79,
         "lat": 39.5,
         "zoom": 4.6
       },
@@ -2154,11 +2158,11 @@
             ],
             [
               -84.5,
-              30.0
+              30
             ],
             [
               -86.5,
-              37.0
+              37
             ],
             [
               -87.63,
@@ -2353,25 +2357,25 @@
         "es": "Alrededor del Caribe habían crecido las ligas invernales, donde grandes ligas, estrellas de las ligas negras y peloteros locales se encontraban cuando terminaba la temporada del norte. En 1948 las ligas de Cuba, Puerto Rico, Venezuela y Panamá formaron la Confederación del Caribe, y la primera serie se jugó en el Gran Stadium de La Habana, en el barrio de El Cerro, del 20 al 25 de febrero de 1949. El Almendares, campeón cubano, ganó sus seis juegos. Los clubes cubanos ganaron siete de las primeras doce series, pero tras la serie de 1960, que ganó Cienfuegos, el gobierno de Fidel Castro abolió el deporte profesional, y en 1962 Cuba comenzó su propia Serie Nacional amateur. La Serie del Caribe se interrumpió y volvió en 1970 con Venezuela, Puerto Rico y la República Dominicana, y México se sumó al año siguiente. Mientras tanto el puertorriqueño Roberto Clemente, estrella de los Piratas de Pittsburgh desde 1955, se convirtió en el primer latinoamericano con 3000 hits. Los cubanos que querían jugar en las Grandes Ligas después de 1961 tuvieron que salir de su país, a menudo con gran riesgo, y Cuba no volvió a la Serie del Caribe hasta 2014."
       },
       "camera": {
-        "lon": -74.0,
-        "lat": 18.0,
-        "zoom": 4.0
+        "lon": -74,
+        "lat": 18,
+        "zoom": 4
       },
       "moves": [
         {
           "side": "majors",
           "path": [
             [
-              -66.0,
+              -66,
               18.44
             ],
             [
-              -70.0,
-              28.0
+              -70,
+              28
             ],
             [
-              -76.0,
-              36.0
+              -76,
+              36
             ],
             [
               -79.95,
@@ -2558,8 +2562,8 @@
         "es": "Las Pequeñas Ligas las fundó en 1939 Carl Stotz, un empleado de Williamsport, Pensilvania, para que los niños jugaran en un diamante más pequeño y con uniformes de verdad, y su Serie Mundial comenzó allí en 1947. Monterrey, México, fue en 1957 el primer campeón de fuera de Estados Unidos. En 1968 los niños de Hongye, una escuela de aldea del pueblo indígena bunun en Taitung, vencieron a un equipo campeón japonés de visita, y la fiebre del béisbol recorrió Taiwán. Un año después un equipo de Taichung ganó la Serie Mundial de Pequeñas Ligas, y los equipos taiwaneses la ganaron una y otra vez hasta 1996, aclamados por familias que se levantaban a medianoche para escuchar los juegos; después de 1971, cuando Taiwán perdió su lugar en las Naciones Unidas, las victorias significaron aún más. Las niñas pudieron jugar desde 1974, tras un juicio en Nueva Jersey. En Corea del Sur el gobierno militar de Chun Doo-hwan apoyó una liga profesional de seis equipos, y el primer juego de la KBO, el 27 de marzo de 1982 en el estadio Dongdaemun de Seúl, terminó con un grand slam en entradas extra. La Liga de Béisbol Profesional China de Taiwán jugó su primer partido en marzo de 1990. Ambas ligas envían hoy estrellas a las Grandes Ligas."
       },
       "camera": {
-        "lon": 130.0,
-        "lat": 31.0,
+        "lon": 130,
+        "lat": 31,
         "zoom": 3.3
       },
       "places": [
@@ -2748,8 +2752,8 @@
         "es": "El béisbol se había mostrado muchas veces en los Juegos Olímpicos como deporte de demostración o exhibición: en Estocolmo en 1912, en Berlín en 1936 ante una multitud enorme, en el Melbourne Cricket Ground en 1956, en Tokio en 1964, en el Dodger Stadium en 1984 y en Seúl en 1988. El Comité Olímpico Internacional lo convirtió en deporte con medallas para 1992, solo para amateurs, y en Barcelona Cuba, la gran potencia del béisbol amateur, ganó el oro por delante de Taipéi Chino y Japón. El sóftbol femenino de lanzamiento rápido se sumó en Atlanta 1996, donde Estados Unidos ganó el primer oro, y lo conservó en 2000 y 2004. Desde 2000 se permitió a los profesionales, pero las Grandes Ligas no detuvieron su temporada por los Juegos. En 2005 el COI votó sacar ambos deportes después de Pekín 2008, donde Corea del Sur ganó el béisbol y Japón venció a las estadounidenses en la final del sóftbol, con la lanzadora Yukiko Ueno, que hizo 413 lanzamientos en dos días. El béisbol y el sóftbol volvieron solo en Tokio 2020, celebrados en 2021, donde Japón ganó ambos oros, y quedaron fuera otra vez en París 2024."
       },
       "camera": {
-        "lon": 60.0,
-        "lat": 35.0,
+        "lon": 60,
+        "lat": 35,
         "zoom": 1.6
       },
       "places": [
@@ -2763,12 +2767,12 @@
             2.3431,
             48.8486
           ],
-          "cat": "baseball",
+          "cat": "tennis",
           "type": "institution",
           "date": "1894-06-23",
           "place": {
-            "en": "Founded at the Sorbonne, Paris, France; based today in Lausanne, Switzerland",
-            "es": "Fundado en la Sorbona, París, Francia; hoy con sede en Lausana, Suiza"
+            "en": "Founded at the Sorbonne, Paris; based in Lausanne, Switzerland, since 1915",
+            "es": "Fundado en la Sorbona, París; con sede en Lausana, Suiza, desde 1915"
           },
           "text": {
             "en": "The body that runs the Olympic Games, founded at the Sorbonne in Paris in 1894. It made baseball an Olympic sport in 1992 and softball in 1996, then dropped both.",
@@ -2955,9 +2959,9 @@
         "es": "Durante décadas los peloteros japoneses se quedaron en casa; solo Masanori Murakami había lanzado en las Grandes Ligas, con San Francisco en 1964 y 1965. En 1995 Hideo Nomo aprovechó un vacío en las reglas para retirarse de los Kintetsu Buffaloes y unirse a los Dodgers de Los Ángeles, donde su lanzamiento en «tornado» le valió el premio al Novato del Año y desató la «Nomomanía» a ambos lados del Pacífico. Ichiro Suzuki, de los Orix BlueWave, llegó a los Marineros de Seattle en 2001 y fue nombrado Novato del Año y Jugador Más Valioso; en 2004 conectó 262 hits, récord de una temporada. Coreanos como Park Chan-ho y peloteros de República Dominicana, Venezuela, Cuba, Puerto Rico, México y Panamá llenaron los equipos, y en la década de 2020 cerca de una cuarta parte de los grandes ligas había nacido en el extranjero. En marzo de 2006 las Grandes Ligas y su sindicato de peloteros organizaron el primer Clásico Mundial de Béisbol, con 16 selecciones. En la final en el Petco Park de San Diego, el 20 de marzo, Japón, con Ichiro y el lanzador Daisuke Matsuzaka, venció 10–6 a Cuba. En 2013 los organismos mundiales del béisbol y del sóftbol se fusionaron en la WBSC."
       },
       "camera": {
-        "lon": -170.0,
-        "lat": 38.0,
-        "zoom": 2.0
+        "lon": -170,
+        "lat": 38,
+        "zoom": 2
       },
       "moves": [
         {
@@ -2968,16 +2972,16 @@
               34.69
             ],
             [
-              160.0,
-              45.0
+              160,
+              45
             ],
             [
-              -160.0,
-              45.0
+              -160,
+              45
             ],
             [
-              -130.0,
-              38.0
+              -130,
+              38
             ],
             [
               -118.24,
@@ -2999,12 +3003,12 @@
               34.69
             ],
             [
-              165.0,
-              50.0
+              165,
+              50
             ],
             [
-              -150.0,
-              52.0
+              -150,
+              52
             ],
             [
               -122.33,
@@ -3216,8 +3220,8 @@
         "es": "El Clásico de 2026 mostró cuán lejos había viajado el juego. Venezuela, dirigida por Omar López, perdió un juego con la República Dominicana, luego eliminó al campeón defensor, Japón, y venció a Italia en la semifinal. En la final en el loanDepot park de Miami, ante 36 490 espectadores, el marcador estaba empatado 2–2 hasta que Eugenio Suárez conectó un doble en la parte alta de la novena entrada que impulsó la carrera de la victoria, y Maikel García fue elegido el jugador más valioso del torneo. «Nadie creía en Venezuela», dijo Suárez. Tres años antes Shohei Ohtani, que lanza y batea como el joven Babe Ruth, había ponchado a Mike Trout para ganar la final de 2023 para Japón. En octubre de 2023 el Comité Olímpico Internacional aprobó el béisbol y el sóftbol para Los Ángeles 2028, junto con el críquet, el flag football, el lacrosse y el squash. El béisbol se jugará en el Dodger Stadium, que acogió la exhibición olímpica de 1984. El sóftbol irá al Devon Park de Oklahoma City, la casa del sóftbol estadounidense, porque el mayor campo de sóftbol de Los Ángeles tiene capacidad para solo unas 2000 personas. Los Juegos se celebran del 14 al 30 de julio de 2028."
       },
       "camera": {
-        "lon": -98.0,
-        "lat": 31.0,
+        "lon": -98,
+        "lat": 31,
         "zoom": 3.6
       },
       "moves": [
@@ -3229,11 +3233,11 @@
               34.01
             ],
             [
-              -110.0,
+              -110,
               35.2
             ],
             [
-              -104.0,
+              -104,
               35.4
             ],
             [
@@ -3255,12 +3259,12 @@
               43.06
             ],
             [
-              170.0,
-              48.0
+              170,
+              48
             ],
             [
-              -150.0,
-              45.0
+              -150,
+              45
             ],
             [
               -117.88,
@@ -3458,13 +3462,13 @@
             -118.2879,
             34.0141
           ],
-          "cat": "baseball",
+          "cat": "cricket",
           "type": "event",
           "date": "2028-07-14",
           "end": "2028-07-30",
           "place": {
-            "en": "Los Angeles, United States (softball in Oklahoma City)",
-            "es": "Los Ángeles, Estados Unidos (el sóftbol en Oklahoma City)"
+            "en": "Los Angeles, California, United States",
+            "es": "Los Ángeles, California, Estados Unidos"
           },
           "text": {
             "en": "The Summer Olympics of 2028, where baseball and softball return after their absence from Paris 2024, alongside cricket, flag football, lacrosse and squash.",
