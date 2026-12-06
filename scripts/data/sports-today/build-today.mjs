@@ -80,7 +80,9 @@ for (const f of files) {
   }
   if (!Array.isArray(d.sources) || d.sources.length < 3) bad(where, 'sources: at least three { title, url }');
   for (const s of d.sources ?? []) if (!s?.title || !/^https?:\/\//.test(s?.url ?? '')) bad(where, `source ${JSON.stringify(s)} needs a title and a url`);
-  outs.set(id, JSON.stringify(d));
+  // The app does not show the sources (they are for checking): left out of what it loads.
+  const { sources, ...shown } = d;
+  outs.set(id, JSON.stringify(shown));
   const n = Object.keys(countries).length;
   index.push({ id, asOf: d.asOf, countries: n });
   console.log(`${id}: ${n} countries (${[4, 3, 2, 1].map((l) => Object.values(countries).filter((c) => c.level === l).length).join('/')} at levels 4/3/2/1)`);

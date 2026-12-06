@@ -9810,6 +9810,9 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   const goTo = async (lon, lat, z) => { await F(([lon, lat, z]) => { const r = window.atlas.app.renderer; r.view.flyTo({ lon, lat, zoom: z }, 0); r.requestRender(); }, [lon, lat, z]); await wait(1000); };
   const tapAt = async (lon, lat) => { const xy = await F(([lon, lat]) => window.atlas.app.renderer.view.project(lon, lat), [lon, lat]); if (xy) await page.touchscreen.tap(xy[0], xy[1]); return !!xy; };
   const card = () => F(() => document.querySelector('.country-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '');
+  // A country's card opens as a strip of three rows: its title opens the whole card.
+  const closeCard = () => F(() => { document.querySelector('.country-card:not([hidden]) .card-close')?.click(); window.atlas.shell.card.hide(); });
+  const fullCard = async () => { await F(() => document.querySelector('.country-card:not([hidden]) .cc-title')?.click()); await wait(500); return card(); };
   const ready = (id, ms = 30000) => page.waitForFunction((id) => { const l = window.atlas.app.instance(id); return l?.ready || l?.error; }, id, { timeout: ms }).catch(() => {});
   const state = (id) => F((id) => { const l = window.atlas.app.instance(id); return l ? { error: l.error ?? l.state.error ?? null, options: { ...l.options }, legend: l.def.legend(l) } : null; }, id);
   const openPicker = async () => {
@@ -9854,7 +9857,8 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   check(bar2.mode === 'sports' && sfc && bar2.title.length > 3, `"Open its story" opens Sheffield FC's story (${bar2.title})`);
   await F(() => document.querySelector('.warbar .wb-exit')?.click());
   await wait(1500);
-  await F(() => { window.atlas.shell.card.hide(); window.atlas.app.deactivate('sports'); });
+  await closeCard();
+  await F(() => window.atlas.app.deactivate('sports'));
 
   // Sports today, from the picker's other button: football's heat map and Brazil's card.
   await openPicker();
@@ -9864,11 +9868,11 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await goTo(-47.9, -12, 3);
   await tapAt(-47.9, -12);
   await wait(800);
-  const c2 = await card();
+  const c2 = await fullCard();
   check(!t1?.error && /^⚽ Football \(soccer\) · How popular it is/.test(t1?.legend.title ?? '') && t1?.legend.items.length === 4 && /World body: FIFA/.test(t1?.legend.note ?? '') && /Olympic/.test(t1?.legend.note ?? '') && /As of 2026-12/.test(t1?.legend.note ?? '')
     && /How popular\s*A national passion/.test(c2) && /League/.test(c2) && /Série A/.test(c2) && /Member of FIFA\s*since 19\d\d/.test(c2) && /Best results/.test(c2),
     `Sports today: ${t1?.legend.title}; Brazil: ${c2.slice(0, 220)}…`);
-  await F(() => window.atlas.shell.card.hide());
+  await closeCard();
   await F(() => window.atlas.app.setOption('sports-today', 'show', 'league'));
   await wait(400);
   const t2 = await state('sports-today');
@@ -9884,10 +9888,11 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await goTo(-2, 53, 4);
   await tapAt(-1.5, 52.5);
   await wait(800);
-  const c3 = await card();
+  const c3 = await fullCard();
   check(/^🏉 Rugby union · How popular it is/.test(t4?.legend.title ?? '') && /World Rugby/.test(t4?.legend.note ?? '') && /England/.test(c3) && /Scotland/.test(c3) && /Wales/.test(c3) && /Six Nations|Premiership/.test(c3),
     `rugby: ${t4?.legend.title}; Britain: ${c3.slice(0, 220)}…`);
-  await F(() => { window.atlas.shell.card.hide(); window.atlas.app.deactivate('sports-today'); });
+  await closeCard();
+  await F(() => window.atlas.app.deactivate('sports-today'));
 
   // The quizzes.
   for (const kind of ['sport', 'sportfrom']) {

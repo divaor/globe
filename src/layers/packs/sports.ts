@@ -158,9 +158,8 @@ export const sportsToday: LayerDef = {
   info(id, inst) {
     const s = sportOf(inst);
     const c = s?.countries[id] ?? (LC.data.meta[id]?.iso ? s?.countries[LC.data.meta[id].iso!] : undefined);
-    if (!s || !c) return null;
-    const sp = SPORTS.find((x) => x.value === s.sport);
-    return [{ label: L('Sport', 'Deporte'), value: sp ? tx(sp.label) : s.sport, icon: sp?.icon }, ...rowsOf(s, c)];
+    // The legend names the sport: the card's first rows (all a strip shows) are how popular it is and the league.
+    return s && c ? rowsOf(s, c) : null;
   },
 };
 
