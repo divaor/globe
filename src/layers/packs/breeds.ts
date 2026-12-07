@@ -238,7 +238,7 @@ export const tamedMap: LayerDef = {
   desc: { en: 'Where each animal was first tamed, and the breeders, clubs and shows that made its breeds, from the first dogs to the dog shows.', es: 'Dónde se domesticó por primera vez cada animal, y los criadores, clubes y exposiciones que hicieron sus razas, de los primeros perros a las exposiciones caninas.' },
   keywords: 'domestication tamed taming animals breeding breeders dogs wolves horses cattle sheep goats pigs chickens cats kennel club dog show domesticacion domesticar animales cria criadores perros lobos caballos vacas ovejas cabras cerdos gallinas gatos exposicion canina',
   credit: 'The Animals we tamed and bred stories of Time travel (Wikipedia)',
-  then: { what: { en: 'What had happened by then, with what was new at the time ringed', es: 'Lo que había pasado hasta entonces, con anillo lo que era nuevo en ese momento' }, from: -35000 },
+  then: { what: { en: 'What had happened by then, with what was new at the time ringed', es: 'Lo que había pasado hasta entonces, con anillo lo que era nuevo en ese momento' }, from: -36000 },
   options: [
     { id: 'animal', label: { en: 'Animal', es: 'Animal' }, type: 'select', default: 'all', choices: [
       { value: 'all', label: { en: 'All animals', es: 'Todos los animales' }, icon: '🐾' },
