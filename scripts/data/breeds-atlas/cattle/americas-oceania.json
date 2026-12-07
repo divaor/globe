@@ -1,0 +1,657 @@
+{
+  "animal": "cattle",
+  "region": { "en": "The Americas and Oceania", "es": "América y Oceanía" },
+  "breeds": [
+    {
+      "id": "brahman",
+      "qid": "Q897314",
+      "name": { "en": "Brahman", "es": "Brahman" },
+      "aka": { "en": ["American Brahman", "Brahma"], "es": ["Cebú Brahman"] },
+      "type": "zebu",
+      "at": [-96.1, 29.2],
+      "place": { "en": "The Gulf Coast of Texas, United States", "es": "La costa del golfo de Texas, Estados Unidos" },
+      "country": "USA",
+      "from": 1924,
+      "when": { "en": "1880s–1920s", "es": "De la década de 1880 a la de 1920" },
+      "bredFor": { "en": "Beef in heat, humidity and ticks", "es": "Carne con calor, humedad y garrapatas" },
+      "parents": ["gyr", "kankrej", "ongole", "krishna-valley"],
+      "ancestry": {
+        "en": "Zebu cattle of India (Gir, Guzerat or Kankrej, Nellore or Ongole, Krishna Valley) brought to Texas between 1885 and the 1920s, some by way of Brazil",
+        "es": "Cebúes de la India (Gyr, Guzerat o Kankrej, Nelore u Ongole, Krishna Valley) llevados a Texas entre 1885 y la década de 1920, algunos a través de Brasil"
+      },
+      "text": {
+        "en": "Ranchers on the Texas Gulf Coast found that Indian zebu cattle stood the heat, insects and ticks that weakened British breeds. Small groups were imported between 1885 and the 1920s, the largest in 1906, when about 50 bulls arrived from India for the Pierce estate; more came from Brazil. Crossed among themselves and with local cows, they became the Brahman, whose breeders’ association was formed in 1924.",
+        "es": "Los ganaderos de la costa del golfo de Texas vieron que los cebúes de la India soportaban el calor, los insectos y las garrapatas que debilitaban a las razas británicas. Se importaron pequeños grupos entre 1885 y la década de 1920, el mayor en 1906, cuando unos 50 toros llegaron de la India para la finca Pierce; otros vinieron de Brasil. Cruzados entre sí y con vacas locales, dieron el Brahman, cuya asociación nació en 1924."
+      },
+      "changed": {
+        "en": "Its grey or red cattle, with a hump, loose skin and drooping ears, became the base of new breeds such as the Santa Gertrudis, Brangus and Beefmaster. Taken to Australia from 1933, it now dominates the tropical north there and much of tropical America, prized for hybrid vigour in crosses.",
+        "es": "Sus animales grises o rojos, con giba, piel suelta y orejas caídas, fueron la base de nuevas razas como el Santa Gertrudis, el Brangus y el Beefmaster. Llevado a Australia desde 1933, hoy domina el norte tropical de ese país y gran parte de la América tropical, apreciado por el vigor híbrido de sus cruces."
+      },
+      "moments": [
+        { "year": 1906, "en": "About 50 zebu bulls arrive from India for the Pierce estate in Texas", "es": "Unos 50 toros cebú llegan de la India para la finca Pierce, en Texas" },
+        { "year": 1924, "en": "The American Brahman Breeders Association is formed", "es": "Se forma la American Brahman Breeders Association" },
+        { "year": 1933, "en": "The first Brahmans are taken to Australia", "es": "Se llevan los primeros Brahman a Australia" }
+      ],
+      "status": "common",
+      "wp": 37,
+      "wiki": { "en": "American Brahman", "es": "Brahman (raza bovina)" }
+    },
+    {
+      "id": "texas-longhorn",
+      "qid": "Q390214",
+      "name": { "en": "Texas Longhorn", "es": "Texas Longhorn" },
+      "aka": { "en": ["Longhorn"], "es": ["Longhorn de Texas"] },
+      "type": "criollo",
+      "at": [-98.4, 28.3],
+      "place": { "en": "South Texas, between the Nueces River and the Rio Grande, United States", "es": "El sur de Texas, entre el río Nueces y el río Bravo, Estados Unidos" },
+      "country": "USA",
+      "from": 1690,
+      "when": { "en": "1690s–1860s", "es": "De la década de 1690 a la de 1860" },
+      "bredFor": { "en": "Beef walked to market on the trail drives", "es": "Carne llevada a pie a los mercados en los grandes arreos" },
+      "ancestry": {
+        "en": "Iberian cattle brought by the Spanish through the Caribbean and Mexico, mixed with British cattle of American settlers",
+        "es": "Ganado ibérico traído por los españoles a través del Caribe y México, mezclado con ganado británico de los colonos estadounidenses"
+      },
+      "text": {
+        "en": "Spanish missions and ranches brought cattle into Texas from the 1690s; descended from Iberian stock that came through the Caribbean and Mexico, many ran wild. Mixed with cattle of American settlers, they became the lanky, long-horned Texas cattle. After the Civil War cowboys drove millions north to the railheads of Kansas. DNA shows it carries some zebu genes, probably from African cattle in its Iberian past.",
+        "es": "Misiones y ranchos españoles llevaron ganado a Texas desde la década de 1690; venía de ganado ibérico llegado por el Caribe y México, y mucho se volvió cimarrón. Mezclado con el de los colonos estadounidenses, dio el ganado tejano, flaco y de cuernos largos. Tras la guerra civil los vaqueros arrearon millones al norte, a los ferrocarriles de Kansas. El ADN muestra genes de cebú, quizá de ganado africano en su pasado ibérico."
+      },
+      "changed": {
+        "en": "Barbed wire, railways and British beef breeds nearly ended it; in 1927 the government saved a small herd on the Wichita Mountains refuge in Oklahoma, and a few ranchers kept others. A breed registry began in 1964. Breeders now select for ever-longer horns, over 2.5 metres from tip to tip.",
+        "es": "El alambre de púas, el ferrocarril y las razas británicas casi lo acaban; en 1927 el gobierno salvó un pequeño hato en el refugio de las montañas Wichita (Oklahoma), y algunos ganaderos guardaron otros. Su registro nació en 1964. Hoy se buscan cuernos cada vez más largos: más de 2,5 metros de punta a punta."
+      },
+      "moments": [
+        { "year": 1867, "en": "Herds start up the Chisholm Trail to the railhead at Abilene, Kansas", "es": "Los arreos empiezan a subir por la ruta Chisholm hasta Abilene, Kansas" },
+        { "year": 1927, "en": "A government herd is set up on the Wichita Mountains refuge", "es": "Se crea un hato del gobierno en el refugio de las montañas Wichita" },
+        { "year": 1964, "en": "The Texas Longhorn Breeders Association of America is founded", "es": "Se funda la Texas Longhorn Breeders Association of America" }
+      ],
+      "status": "revived",
+      "wp": 23,
+      "wiki": { "en": "Texas Longhorn", "es": "Texas Longhorn (raza bovina)" }
+    },
+    {
+      "id": "beefalo",
+      "qid": "Q176656",
+      "name": { "en": "Beefalo", "es": "Beefalo" },
+      "aka": { "en": ["Cattalo"], "es": [] },
+      "type": "beef",
+      "at": [-121.0, 37.6],
+      "place": { "en": "California, United States", "es": "California, Estados Unidos" },
+      "country": "USA",
+      "from": 1974,
+      "when": { "en": "1970s", "es": "Década de 1970" },
+      "bredFor": { "en": "Lean beef from a cross of cattle and bison", "es": "Carne magra de un cruce de vacuno y bisonte" },
+      "ancestry": {
+        "en": "Domestic cattle of several breeds crossed with the American bison, aiming at 3/8 bison and 5/8 cattle",
+        "es": "Vacunos de varias razas cruzados con el bisonte americano, buscando 3/8 de bisonte y 5/8 de vacuno"
+      },
+      "text": {
+        "en": "Ranchers tried crossing cattle with American bison from the late 1800s, hoping for hardy, lean beef, and Canada ran a long ‘cattalo’ experiment into the 1960s. In the early 1970s the Californian rancher Bud Basolo announced the Beefalo, said to be 3/8 bison, and in 1974 his bull Joe’s Pride sold for a record $2.5 million. Breeders’ associations followed.",
+        "es": "Desde fines del siglo XIX los ganaderos intentaron cruzar vacunos con bisontes americanos, buscando carne magra y animales rústicos, y Canadá hizo un largo experimento de cattalo hasta los años sesenta. A inicios de los setenta el ganadero californiano Bud Basolo presentó el Beefalo, con 3/8 de bisonte según él, y en 1974 su toro Joe’s Pride se vendió por un récord de 2,5 millones de dólares. Luego surgieron asociaciones."
+      },
+      "changed": {
+        "en": "Its breeders define a fullblood as 3/8 bison and 5/8 any cattle, but a 2024 genome study found no bison ancestry in most Beefalo it tested, including cattle from Basolo’s herd. The crosses also left cattle genes in many bison herds. It remains a minor breed, sold for lean meat.",
+        "es": "Sus criadores definen al puro como 3/8 de bisonte y 5/8 de cualquier vacuno, pero un estudio genómico de 2024 no halló bisonte en la mayoría de los Beefalo analizados, incluidos los del hato de Basolo. Los cruces dejaron además genes vacunos en muchas manadas de bisontes. Sigue siendo una raza menor."
+      },
+      "moments": [
+        { "year": 1974, "en": "The bull Joe’s Pride sells for a record $2.5 million", "es": "El toro Joe’s Pride se vende por un récord de 2,5 millones de dólares" },
+        { "year": 2024, "en": "A genome study finds no bison ancestry in most Beefalo tested", "es": "Un estudio genómico no halla bisonte en la mayoría de los Beefalo analizados" }
+      ],
+      "status": "rare",
+      "wp": 20,
+      "wiki": { "en": "Beefalo", "es": "Beefalo" }
+    },
+    {
+      "id": "nelore",
+      "qid": "Q1782942",
+      "name": { "en": "Nelore", "es": "Nelore" },
+      "aka": { "en": ["Nellore"], "es": ["Nellore"] },
+      "type": "zebu",
+      "at": [-47.93, -19.75],
+      "place": { "en": "Uberaba and the Triângulo Mineiro, Minas Gerais, Brazil", "es": "Uberaba y el Triângulo Mineiro, Minas Gerais, Brasil" },
+      "country": "BRA",
+      "from": 1868,
+      "when": { "en": "1868–1960s", "es": "De 1868 a la década de 1960" },
+      "bredFor": { "en": "Beef on tropical pastures", "es": "Carne en pastos tropicales" },
+      "parents": ["ongole"],
+      "ancestry": {
+        "en": "Ongole cattle of the Nellore district of Andhra Pradesh, India, imported to Brazil from 1868 to the early 1960s",
+        "es": "Ganado Ongole del distrito de Nellore, en Andhra Pradesh (India), importado a Brasil de 1868 a principios de los años sesenta"
+      },
+      "text": {
+        "en": "The breed is named after Nellore, in south-east India, home of the Ongole cattle it comes from. A first pair is said to have reached Bahia in 1868, and Brazilian ranchers imported more until the early 1960s; a few bulls of those last imports shaped the modern herd. Its records are kept by the zebu breeders’ association in Uberaba, Minas Gerais, the centre of Brazil’s zebu trade.",
+        "es": "La raza lleva el nombre de Nellore, en el sureste de la India, tierra del ganado Ongole del que viene. Se dice que una primera pareja llegó a Bahía en 1868, y los ganaderos brasileños importaron más hasta principios de los años sesenta; unos pocos toros de esas últimas importaciones formaron el hato moderno. Sus registros los lleva la asociación de criadores de cebú de Uberaba (Minas Gerais), centro del comercio de cebú en Brasil."
+      },
+      "changed": {
+        "en": "It spread from Minas Gerais to the new pastures of central and northern Brazil, and Nelore and its crosses now make up most of the country’s beef herd of over 200 million head. Breeders selected for white coats, fertility and growth, and also bred a polled Nelore.",
+        "es": "Se extendió de Minas Gerais a los nuevos pastos del centro y el norte de Brasil, y el Nelore y sus cruces forman hoy la mayor parte del hato de carne del país, de más de 200 millones de cabezas. Los criadores seleccionaron el pelaje blanco, la fertilidad y el crecimiento, y crearon también un Nelore mocho."
+      },
+      "status": "common",
+      "wp": 14,
+      "wiki": { "en": "Nelore", "es": "" }
+    },
+    {
+      "id": "santa-gertrudis",
+      "qid": "Q745204",
+      "name": { "en": "Santa Gertrudis", "es": "Santa Gertrudis" },
+      "type": "zebu",
+      "at": [-97.92, 27.52],
+      "place": { "en": "The King Ranch, Kingsville, Texas, United States", "es": "El King Ranch, Kingsville, Texas, Estados Unidos" },
+      "country": "USA",
+      "from": 1940,
+      "when": { "en": "1910–1940", "es": "De 1910 a 1940" },
+      "bredFor": { "en": "Beef on hot, dry Texas ranges", "es": "Carne en los campos cálidos y secos de Texas" },
+      "parents": ["brahman", "shorthorn"],
+      "ancestry": {
+        "en": "Shorthorn cows crossed with Brahman bulls, settled at about 5/8 Shorthorn and 3/8 Brahman",
+        "es": "Vacas Shorthorn cruzadas con toros Brahman, fijadas en cerca de 5/8 Shorthorn y 3/8 Brahman"
+      },
+      "text": {
+        "en": "On the King Ranch in south Texas, British cattle suffered in the heat and from ticks. From 1910 the ranch crossed Shorthorn cows with Brahman bulls, and in 1920 a cherry-red bull calf called Monkey was born; the breed descends from him. In 1940 the US Department of Agriculture recognised the Santa Gertrudis, named after the ranch’s original land grant, as the first beef breed made in the United States.",
+        "es": "En el King Ranch, en el sur de Texas, el ganado británico sufría el calor y las garrapatas. Desde 1910 el rancho cruzó vacas Shorthorn con toros Brahman, y en 1920 nació un ternero rojo cereza llamado Monkey, del que desciende la raza. En 1940 el Departamento de Agricultura de Estados Unidos reconoció el Santa Gertrudis, llamado así por la merced de tierras original del rancho, como la primera raza de carne creada en el país."
+      },
+      "changed": {
+        "en": "The deep red, loose-skinned cattle spread to Australia, southern Africa and Latin America, and their breeders formed an international society in 1951. Later breeders selected for higher fertility and polled cattle, and it became a parent of other breeds for the tropics.",
+        "es": "El ganado rojo oscuro y de piel suelta llegó a Australia, el sur de África y América Latina, y sus criadores formaron una sociedad internacional en 1951. Después se seleccionó por fertilidad y animales mochos, y fue a su vez base de otras razas para el trópico."
+      },
+      "moments": [
+        { "year": 1920, "en": "Monkey, the foundation bull, is born on the King Ranch", "es": "Nace en el King Ranch Monkey, el toro fundador" },
+        { "year": 1940, "en": "The USDA recognises it as the first beef breed made in the United States", "es": "El USDA la reconoce como la primera raza de carne creada en Estados Unidos" },
+        { "year": 1951, "en": "Santa Gertrudis Breeders International is formed", "es": "Se forma Santa Gertrudis Breeders International" }
+      ],
+      "status": "common",
+      "wp": 14,
+      "wiki": { "en": "Santa Gertrudis cattle", "es": "Santa Gertrudis (raza bovina)" }
+    },
+    {
+      "id": "brangus",
+      "qid": "Q2366573",
+      "name": { "en": "Brangus", "es": "Brangus" },
+      "type": "zebu",
+      "at": [-95.1, 36.65],
+      "place": { "en": "North-eastern Oklahoma, United States", "es": "El noreste de Oklahoma, Estados Unidos" },
+      "country": "USA",
+      "from": 1949,
+      "when": { "en": "1930s–1949", "es": "De la década de 1930 a 1949" },
+      "bredFor": { "en": "Beef in hot, humid country", "es": "Carne en tierras cálidas y húmedas" },
+      "parents": ["brahman", "aberdeen-angus"],
+      "ancestry": {
+        "en": "Aberdeen Angus crossed with Brahman, fixed at 5/8 Angus and 3/8 Brahman",
+        "es": "Aberdeen Angus cruzado con Brahman, fijado en 5/8 Angus y 3/8 Brahman"
+      },
+      "text": {
+        "en": "The US government station at Jeanerette, Louisiana, crossed Angus and Brahman cattle from 1912 to study their hybrid vigour. In the 1930s ranchers, notably at Clear Creek Ranch near Welch, Oklahoma, began breeding the crosses toward a fixed type of 5/8 Angus and 3/8 Brahman. The American Brangus Breeders Association, founded in 1949, kept the records.",
+        "es": "La estación del gobierno estadounidense en Jeanerette (Luisiana) cruzó ganado Angus y Brahman desde 1912 para estudiar su vigor híbrido. En los años treinta algunos ganaderos, sobre todo en el rancho Clear Creek, cerca de Welch (Oklahoma), empezaron a criar los cruces hacia un tipo fijo de 5/8 Angus y 3/8 Brahman. La American Brangus Breeders Association, fundada en 1949, llevó el registro."
+      },
+      "changed": {
+        "en": "It became a black, polled beef breed with a small hump and loose skin; a red type has its own Red Brangus registry. It spread through the southern United States, Argentina, Australia and South Africa, valued for growing well in heat while giving Angus-type meat.",
+        "es": "Se volvió una raza de carne negra y mocha, con giba pequeña y piel suelta; un tipo rojo tiene su propio registro, el Brangus colorado. Se extendió por el sur de Estados Unidos, Argentina, Australia y Sudáfrica, apreciada por crecer bien con calor y dar carne de tipo Angus."
+      },
+      "moments": [
+        { "year": 1912, "en": "Angus and Brahman crosses begin at the Jeanerette station, Louisiana", "es": "Empiezan los cruces Angus por Brahman en la estación de Jeanerette, Luisiana" },
+        { "year": 1949, "en": "The American Brangus Breeders Association is founded", "es": "Se funda la American Brangus Breeders Association" }
+      ],
+      "status": "common",
+      "wp": 8,
+      "wiki": { "en": "Brangus", "es": "Angus-Brangus" }
+    },
+    {
+      "id": "senepol",
+      "qid": "Q1479137",
+      "name": { "en": "Senepol", "es": "Senepol" },
+      "type": "beef",
+      "at": [-64.75, 17.73],
+      "place": { "en": "St Croix, US Virgin Islands", "es": "Saint Croix, Islas Vírgenes de los Estados Unidos" },
+      "country": "VIR",
+      "from": 1918,
+      "when": { "en": "1918–1950s", "es": "De 1918 a la década de 1950" },
+      "bredFor": { "en": "Hornless beef cattle for tropical heat", "es": "Ganado de carne sin cuernos para el calor tropical" },
+      "parents": ["ndama", "red-poll"],
+      "ancestry": {
+        "en": "N’Dama cattle from Senegal crossed with Red Poll bulls, with a little criollo and zebu blood",
+        "es": "Ganado N’Dama de Senegal cruzado con toros Red Poll, con algo de sangre criolla y de cebú"
+      },
+      "text": {
+        "en": "N’Dama cattle from Senegal were brought to St Croix in the 1800s, and the Nelthropp family kept a large purebred herd. In 1918 Bromley Nelthropp bought a Red Poll bull from Trinidad to cross with them, aiming at a hornless, red, heat-tolerant beef animal. The name Senepol, from Senegal and Red Poll, came later, and a breeders’ association was formed in the 1970s.",
+        "es": "En el siglo XIX se llevó ganado N’Dama de Senegal a Saint Croix, y la familia Nelthropp tenía un gran hato puro. En 1918 Bromley Nelthropp compró un toro Red Poll en Trinidad para cruzarlo con él, buscando un animal de carne rojo, sin cuernos y resistente al calor. El nombre Senepol, de Senegal y Red Poll, llegó después, y en los años setenta se formó una asociación de criadores."
+      },
+      "changed": {
+        "en": "DNA shows some criollo and a trace of zebu blood too. Taken to the US mainland in the late 1970s and later to Brazil, Australia and elsewhere, it is crossed with British breeds to give heat tolerance and the short ‘slick’ coat that a single gene of the breed passes on.",
+        "es": "El ADN muestra también algo de sangre criolla y un rastro de cebú. Llevado al territorio continental de Estados Unidos a fines de los setenta y luego a Brasil, Australia y otros países, se cruza con razas británicas para dar tolerancia al calor y el pelo corto y liso que transmite un solo gen de la raza."
+      },
+      "moments": [
+        { "year": 1918, "en": "A Red Poll bull from Trinidad is crossed with the N’Dama herd", "es": "Un toro Red Poll de Trinidad se cruza con el hato N’Dama" }
+      ],
+      "status": "common",
+      "wp": 8,
+      "wiki": { "en": "Senepol", "es": "Senepol" }
+    },
+    {
+      "id": "canchim",
+      "qid": "Q1032898",
+      "name": { "en": "Canchim", "es": "Canchim" },
+      "type": "zebu",
+      "at": [-47.89, -22.0],
+      "place": { "en": "The Canchim research farm, São Carlos, São Paulo, Brazil", "es": "La hacienda experimental Canchim, São Carlos, São Paulo, Brasil" },
+      "country": "BRA",
+      "from": 1940,
+      "when": { "en": "1940–1983", "es": "De 1940 a 1983" },
+      "bredFor": { "en": "Fast-growing beef cattle for the tropics", "es": "Ganado de carne de crecimiento rápido para el trópico" },
+      "parents": ["charolais", "nelore", "guzera"],
+      "ancestry": {
+        "en": "Charolais bulls crossed with zebu cows (Indubrasil, Guzerá and Nelore), aiming at 5/8 Charolais and 3/8 zebu",
+        "es": "Toros Charolais cruzados con vacas cebú (Indubrasil, Guzerá y Nelore), buscando 5/8 Charolais y 3/8 cebú"
+      },
+      "text": {
+        "en": "Brazil’s government imported French Charolais cattle in 1922 and moved them to its research farm at São Carlos, São Paulo, by 1936. From about 1940 researchers there crossed them with Indubrasil, Guzerá and Nelore cows, aiming at 5/8 Charolais and 3/8 zebu; the first such calves were born in 1953. The breed took the farm’s name, Canchim, from a local tree.",
+        "es": "El gobierno de Brasil importó ganado Charolais francés en 1922 y lo llevó a su hacienda experimental de São Carlos (São Paulo) hacia 1936. Desde cerca de 1940 los investigadores lo cruzaron con vacas Indubrasil, Guzerá y Nelore, buscando 5/8 Charolais y 3/8 cebú; los primeros terneros de ese tipo nacieron en 1953. La raza tomó el nombre de la hacienda, Canchim, que viene de un árbol del lugar."
+      },
+      "changed": {
+        "en": "A breeders’ association was formed in 1971, a herd book opened in 1972, and the Ministry of Agriculture recognised the breed in 1983. Nelore now supplies almost all of its zebu blood. Light cream in colour, it is used mostly for bulls to cross with Nelore herds for faster-growing calves.",
+        "es": "En 1971 se formó una asociación de criadores, en 1972 se abrió el libro genealógico y en 1983 el Ministerio de Agricultura reconoció la raza. Hoy casi toda su sangre cebú es Nelore. De color crema claro, se usa sobre todo para toros que se cruzan con hatos Nelore y dan terneros que crecen más rápido."
+      },
+      "moments": [
+        { "year": 1922, "en": "Brazil’s government imports Charolais cattle", "es": "El gobierno de Brasil importa ganado Charolais" },
+        { "year": 1953, "en": "The first 5/8 Charolais, 3/8 zebu calves are born", "es": "Nacen los primeros terneros 5/8 Charolais y 3/8 cebú" },
+        { "year": 1983, "en": "The Ministry of Agriculture recognises the breed", "es": "El Ministerio de Agricultura reconoce la raza" }
+      ],
+      "status": "rare",
+      "wp": 7,
+      "wiki": { "en": "Canchim", "es": "" }
+    },
+    {
+      "id": "corriente",
+      "qid": "Q641971",
+      "name": { "en": "Corriente", "es": "Corriente" },
+      "aka": { "en": ["Mexican Corriente", "Criollo"], "es": ["Ganado corriente", "Criollo"] },
+      "type": "criollo",
+      "at": [-106.08, 28.63],
+      "place": { "en": "Northern Mexico", "es": "El norte de México" },
+      "country": "MEX",
+      "from": 1982,
+      "when": { "en": "1500s–1982", "es": "Del siglo XVI a 1982" },
+      "bredFor": { "en": "Rodeo roping and steer wrestling", "es": "Lazo y derribo de novillos en el rodeo" },
+      "ancestry": {
+        "en": "The criollo cattle of Mexico, descended from Spanish cattle brought from the 1500s",
+        "es": "El ganado criollo de México, descendiente del ganado español traído desde el siglo XVI"
+      },
+      "text": {
+        "en": "‘Corriente’, ‘common’ in Spanish, was the name for the small, hardy criollo cattle of Mexico and the border, descended from Spanish stock of the 1500s. In the 1900s rodeos in the United States found these light, quick, long-horned cattle ideal for roping and steer wrestling and bought many from Mexico. The North American Corriente Association was founded in 1982 to register them.",
+        "es": "Corriente era el nombre del pequeño y rústico ganado criollo de México y la frontera, descendiente del ganado español del siglo XVI. En el siglo XX los rodeos de Estados Unidos vieron que estos animales ligeros, rápidos y de cuernos largos eran ideales para el lazo y el derribo de novillos, y compraron muchos en México. La North American Corriente Association se fundó en 1982 para registrarlos."
+      },
+      "changed": {
+        "en": "Once just the everyday cattle of Mexico, it became a sport animal, bred for horns, speed and agility rather than beef; many work a season or two in the arena and are then sold for meat. Registered herds keep the old criollo type while ordinary herds were crossed with beef breeds.",
+        "es": "De simple ganado de todos los días en México pasó a ser un animal de deporte, criado por sus cuernos, velocidad y agilidad más que por su carne; muchos trabajan una o dos temporadas en la arena y luego se venden para carne. Los hatos registrados conservan el viejo tipo criollo."
+      },
+      "moments": [
+        { "year": 1982, "en": "The North American Corriente Association is founded", "es": "Se funda la North American Corriente Association" }
+      ],
+      "status": "rare",
+      "wp": 7,
+      "wiki": { "en": "Corriente", "es": "" }
+    },
+    {
+      "id": "guzera",
+      "qid": "Q628621",
+      "name": { "en": "Guzerá", "es": "Guzerá" },
+      "aka": { "en": ["Guzerat", "Brazilian Guzerat"], "es": ["Guzerat"] },
+      "type": "zebu",
+      "at": [-44.5, -18.8],
+      "place": { "en": "Minas Gerais and north-eastern Brazil", "es": "Minas Gerais y el noreste de Brasil" },
+      "country": "BRA",
+      "from": 1870,
+      "when": { "en": "1870s–1930s", "es": "De la década de 1870 a la de 1930" },
+      "bredFor": { "en": "Milk, beef and draught in hot, dry country", "es": "Leche, carne y tiro en tierras cálidas y secas" },
+      "parents": ["kankrej"],
+      "ancestry": {
+        "en": "Kankrej cattle of Gujarat and Rajasthan, India, called Guzerat after Gujarat, imported to Brazil from the late 1800s",
+        "es": "Ganado Kankrej de Gujarat y Rajastán (India), llamado Guzerat por Gujarat, importado a Brasil desde fines del siglo XIX"
+      },
+      "text": {
+        "en": "Brazilians named it after Gujarat, the Indian state whose Kankrej cattle it comes from. Importers brought Kankrej cattle to Brazil from the late 1800s into the 1900s, and it was among the first zebu breeds bred pure there, prized as oxen, beef and milk cows. Guzerat cattle from Brazil and India also went to Texas, where they helped found the Brahman.",
+        "es": "Los brasileños la nombraron por Gujarat, el estado indio de cuyo ganado Kankrej viene. Los importadores llevaron ganado Kankrej a Brasil desde fines del siglo XIX hasta entrado el XX, y fue de las primeras razas cebú criadas puras allí, apreciada como buey, para carne y para leche. Ganado Guzerat de Brasil y de la India llegó también a Texas, donde ayudó a formar el Brahman."
+      },
+      "changed": {
+        "en": "It kept its silver-grey coat and lyre-shaped horns, but Brazilian breeders split it into beef and dairy lines; the dairy line is crossed with Holsteins for the tropics. It thrives in the dry north-east, though for beef the Nelore far outnumbers it.",
+        "es": "Conservó su pelaje gris plateado y sus cuernos en forma de lira, pero los criadores brasileños la dividieron en líneas de carne y de leche; la lechera se cruza con Holstein para el trópico. Prospera en el noreste seco, aunque en carne el Nelore la supera con creces."
+      },
+      "status": "common",
+      "wp": 7,
+      "wiki": { "en": "Guzerá", "es": "Guzerat" }
+    },
+    {
+      "id": "caracu",
+      "qid": "Q2937843",
+      "name": { "en": "Caracu", "es": "Caracu" },
+      "type": "criollo",
+      "at": [-46.56, -21.79],
+      "place": { "en": "Southern Minas Gerais and São Paulo state, Brazil", "es": "El sur de Minas Gerais y el estado de São Paulo, Brasil" },
+      "country": "BRA",
+      "from": 1532,
+      "when": { "en": "1530s–1800s", "es": "De la década de 1530 al siglo XIX" },
+      "bredFor": { "en": "Draught oxen and beef, now beef and milk", "es": "Bueyes de tiro y carne, hoy carne y leche" },
+      "ancestry": {
+        "en": "Cattle brought from Portugal from 1532 onwards, perhaps like today’s Minhota, Mirandesa or Alentejana",
+        "es": "Ganado traído de Portugal desde 1532, quizá parecido a la Minhota, la Mirandesa o la Alentejana de hoy"
+      },
+      "text": {
+        "en": "Portuguese settlers brought cattle to Brazil from 1532 onwards; their type is unknown, perhaps like today’s Minhota, Mirandesa or Alentejana. In southern Minas Gerais and São Paulo their descendants became the Caracu, a large, yellowish-red animal used as an ox and for beef. Unlike most cattle in Brazil, it has little or no zebu blood.",
+        "es": "Los colonos portugueses llevaron ganado a Brasil desde 1532; no se sabe de qué tipo era, quizá parecido a la Minhota, la Mirandesa o la Alentejana de hoy. En el sur de Minas Gerais y en São Paulo sus descendientes formaron el Caracu, un animal grande, rojo amarillento, usado como buey y para carne. A diferencia de casi todo el ganado de Brasil, tiene poca o ninguna sangre cebú."
+      },
+      "changed": {
+        "en": "Zebu crosses and inbreeding nearly ended it by about 1960. From 1976 a state research institute in São Paulo selected it again for growth, and numbers have risen since the 1980s. Breeders value it for crossing with Nelore, and a milkier ‘Caracu Caldeano’ line from Poços de Caldas has its own herd book.",
+        "es": "Los cruces con cebú y la consanguinidad casi lo acaban hacia 1960. Desde 1976 un instituto de investigación de São Paulo lo volvió a seleccionar por crecimiento, y su número sube desde los años ochenta. Se aprecia para cruzar con Nelore, y una línea más lechera, el Caracu Caldeano de Poços de Caldas, tiene libro propio."
+      },
+      "status": "rare",
+      "wp": 6,
+      "wiki": { "en": "Caracu", "es": "Caracu" }
+    },
+    {
+      "id": "australian-lowline",
+      "qid": "Q2872185",
+      "name": { "en": "Australian Lowline", "es": "Lowline australiano" },
+      "aka": { "en": ["Lowline", "American Aberdeen"], "es": ["Lowline"] },
+      "type": "beef",
+      "at": [147.98, -32.03],
+      "place": { "en": "Trangie Agricultural Research Centre, New South Wales, Australia", "es": "Centro de Investigación Agrícola de Trangie, Nueva Gales del Sur, Australia" },
+      "country": "AUS",
+      "from": 1974,
+      "when": { "en": "1929–1990s", "es": "De 1929 a la década de 1990" },
+      "bredFor": { "en": "Beef from small cattle on small farms", "es": "Carne de animales pequeños en granjas pequeñas" },
+      "parents": ["aberdeen-angus"],
+      "ancestry": {
+        "en": "The Aberdeen Angus herd of the Trangie research station, selected for low growth",
+        "es": "El hato Aberdeen Angus de la estación de Trangie, seleccionado por bajo crecimiento"
+      },
+      "text": {
+        "en": "In 1929 the New South Wales research station at Trangie started an Aberdeen Angus herd. From 1974 its scientists split it into high-growth, low-growth and control lines to test whether big or small cattle used feed better. The low-growth line, closed to outside blood, became much smaller than ordinary Angus; when the trial ended in the early 1990s it was sold to breeders as the Lowline.",
+        "es": "En 1929 la estación de investigación de Trangie, en Nueva Gales del Sur, inició un hato Aberdeen Angus. Desde 1974 sus científicos lo dividieron en líneas de alto y bajo crecimiento y una de control, para ver si el ganado grande o el pequeño aprovechaba mejor el alimento. La línea baja, cerrada a sangre de fuera, quedó mucho más pequeña que el Angus común; al acabar el ensayo, a inicios de los noventa, se vendió como Lowline."
+      },
+      "changed": {
+        "en": "It is about 60% of the size of a standard Angus, black or red and polled. It became popular with small farmers and hobby breeders in Australia and North America, where some breeders renamed it the American Aberdeen. Its small founding herd raises the risk of inbreeding.",
+        "es": "Mide cerca de un 60 % del tamaño de un Angus común y es negro o rojo y mocho. Se hizo popular entre pequeños granjeros y aficionados en Australia y Norteamérica, donde algunos criadores lo rebautizaron American Aberdeen. Su pequeño hato fundador eleva el riesgo de consanguinidad."
+      },
+      "moments": [
+        { "year": 1929, "en": "The Trangie research station starts its Angus herd", "es": "La estación de Trangie inicia su hato Angus" },
+        { "year": 1974, "en": "The herd is split into high- and low-growth lines", "es": "El hato se divide en líneas de alto y bajo crecimiento" }
+      ],
+      "status": "rare",
+      "wp": 6,
+      "wiki": { "en": "Australian Lowline", "es": "" }
+    },
+    {
+      "id": "argentine-criollo",
+      "qid": null,
+      "name": { "en": "Argentine Criollo", "es": "Criollo argentino" },
+      "aka": { "en": ["Bovino Criollo Argentino"], "es": ["Bovino criollo argentino"] },
+      "type": "criollo",
+      "at": [-65.31, -27.2],
+      "place": { "en": "Northern Argentina; its reserve herd at Leales, Tucumán", "es": "El norte de Argentina; su rodeo de reserva en Leales, Tucumán" },
+      "country": "ARG",
+      "from": 1550,
+      "when": { "en": "From the 1550s; conserved from 1959", "es": "Desde la década de 1550; conservado desde 1959" },
+      "bredFor": { "en": "Beef in the dry Chaco and the hills of the north-west", "es": "Carne en el Chaco seco y los cerros del noroeste" },
+      "ancestry": {
+        "en": "Spanish cattle brought into the lands of today’s Argentina from Paraguay, Peru and Chile in the 1500s",
+        "es": "Ganado español llegado a las tierras de la actual Argentina desde Paraguay, Perú y Chile en el siglo XVI"
+      },
+      "text": {
+        "en": "Spanish cattle reached the lands of today’s Argentina in the mid-1500s from Paraguay, Peru and Chile, and on the pampas they ran wild in vast herds hunted for their hides. From the late 1800s British breeds replaced them; by about 1920 pure criollos had vanished from the pampas, surviving only in the dry north-west, the Chaco and Patagonia.",
+        "es": "El ganado español llegó a las tierras de la actual Argentina a mediados del siglo XVI desde Paraguay, Perú y Chile, y en la pampa se volvió cimarrón, en enormes manadas que se cazaban por el cuero. Desde fines del siglo XIX las razas británicas lo reemplazaron; hacia 1920 el criollo puro había desaparecido de la pampa y solo quedaba en el noroeste seco, el Chaco y la Patagonia."
+      },
+      "changed": {
+        "en": "In 1959 the INTA research station at Leales, Tucumán, gathered a herd from Salta and nearby provinces to compare with zebu breeds; it proved hardy and fertile, and herds spread from there. A breeders’ association now promotes it, valued in the Chaco and for crossing with British breeds.",
+        "es": "En 1959 la estación del INTA en Leales (Tucumán) reunió un rodeo de Salta y provincias vecinas para compararlo con razas cebuinas; resultó rústico y fértil, y desde allí se difundió. Hoy lo promueve una asociación de criadores, y se valora en el Chaco y para cruzar con razas británicas."
+      },
+      "moments": [
+        { "year": 1959, "en": "INTA forms a criollo herd at Leales, Tucumán", "es": "El INTA forma un rodeo criollo en Leales, Tucumán" }
+      ],
+      "status": "revived",
+      "wp": 0,
+      "wiki": { "en": "", "es": "" }
+    },
+    {
+      "id": "romosinuano",
+      "qid": null,
+      "name": { "en": "Romosinuano", "es": "Romosinuano" },
+      "aka": { "en": ["Romo"], "es": ["Romo sinuano"] },
+      "type": "criollo",
+      "at": [-75.82, 8.85],
+      "place": { "en": "The Sinú valley, Córdoba, Colombia", "es": "El valle del Sinú, Córdoba, Colombia" },
+      "country": "COL",
+      "from": 1850,
+      "when": { "en": "1800s", "es": "Siglo XIX" },
+      "bredFor": { "en": "Beef in the hot, wet Caribbean lowlands", "es": "Carne en las tierras bajas cálidas y húmedas del Caribe" },
+      "ancestry": {
+        "en": "The horned Costeño con Cuernos criollo of the Caribbean coast; the hornless trait may come from Red Poll or Angus bulls of the 1800s",
+        "es": "El criollo Costeño con Cuernos de la costa caribe; lo mocho puede venir de toros Red Poll o Angus del siglo XIX"
+      },
+      "text": {
+        "en": "In the Sinú river valley of Colombia’s Caribbean lowlands, ranchers of the 1800s bred a hornless (‘romo’) red criollo from the local Costeño con Cuernos. Whether the polled trait came from a mutation or from Red Poll or Angus bulls brought in then is debated. Colombia’s agricultural research service has kept a herd at Turipaná, near Montería, since the mid-1900s.",
+        "es": "En el valle del río Sinú, en las tierras bajas del Caribe colombiano, los ganaderos del siglo XIX criaron un criollo rojo y romo (sin cuernos) a partir del Costeño con Cuernos local. Se discute si lo mocho vino de una mutación o de toros Red Poll o Angus traídos entonces. El servicio de investigación agrícola de Colombia mantiene un hato en Turipaná, cerca de Montería, desde mediados del siglo XX."
+      },
+      "changed": {
+        "en": "Zebu crossbreeding swamped it in the late 1900s, and few pure herds remain, kept by research stations and some ranchers. It was taken to Costa Rica, Venezuela and the United States, where scientists tested it as a docile, fertile, heat-tolerant cross for beef.",
+        "es": "El cruce con cebú lo absorbió a fines del siglo XX, y quedan pocos hatos puros, en estaciones de investigación y en manos de algunos ganaderos. Se llevó a Costa Rica, Venezuela y Estados Unidos, donde se probó como cruce dócil, fértil y tolerante al calor para carne."
+      },
+      "status": "rare",
+      "wp": 0,
+      "wiki": { "en": "Romosinuano", "es": "" }
+    },
+    {
+      "id": "blanco-orejinegro",
+      "qid": null,
+      "name": { "en": "Blanco Orejinegro", "es": "Blanco orejinegro" },
+      "aka": { "en": ["BON", "White Black-eared"], "es": ["BON"] },
+      "type": "criollo",
+      "at": [-75.0, 6.4],
+      "place": { "en": "The Andean slopes of Antioquia and Caldas, Colombia", "es": "Las laderas andinas de Antioquia y Caldas, Colombia" },
+      "country": "COL",
+      "from": 1550,
+      "when": { "en": "From the 1500s; a breed by the 1800s", "es": "Desde el siglo XVI; raza ya en el XIX" },
+      "bredFor": { "en": "Milk and beef on hot, humid mountain slopes", "es": "Leche y carne en laderas cálidas y húmedas" },
+      "ancestry": {
+        "en": "Spanish cattle brought to the Colombian Andes in the 1500s",
+        "es": "Ganado español llevado a los Andes colombianos en el siglo XVI"
+      },
+      "text": {
+        "en": "Spanish cattle reached the Andes of Colombia in the 1500s, and on the steep, wet slopes of Antioquia and Caldas a white type with black ears, muzzle and hooves took shape: the Blanco Orejinegro, or BON. Farmers kept it for milk, beef and as oxen. Its dark skin under a white coat protects it from the tropical sun, and it resists ticks better than European breeds.",
+        "es": "El ganado español llegó a los Andes de Colombia en el siglo XVI, y en las laderas empinadas y húmedas de Antioquia y Caldas se formó un tipo blanco de orejas, hocico y pezuñas negros: el Blanco orejinegro, o BON. Los campesinos lo criaban para leche, carne y como buey. Su piel oscura bajo el pelo blanco lo protege del sol tropical, y resiste las garrapatas mejor que las razas europeas."
+      },
+      "changed": {
+        "en": "Zebu and Holstein crosses pushed it aside in the 1900s, and it would have been lost without herds kept by Colombia’s research stations and a few breeders. It is now crossed with zebu for dual-purpose herds and studied for its resistance to ticks and disease.",
+        "es": "Los cruces con cebú y Holstein lo desplazaron en el siglo XX, y se habría perdido sin los hatos de las estaciones de investigación de Colombia y algunos criadores. Hoy se cruza con cebú para hatos de doble propósito y se estudia por su resistencia a garrapatas y enfermedades."
+      },
+      "status": "rare",
+      "wp": 0,
+      "wiki": { "en": "Blanco Orejinegro", "es": "Blanco orejinegro" }
+    },
+    {
+      "id": "pineywoods",
+      "qid": null,
+      "name": { "en": "Pineywoods", "es": "Pineywoods" },
+      "aka": { "en": ["Pineywoods cattle", "Piney Woods"], "es": [] },
+      "type": "criollo",
+      "at": [-89.3, 31.1],
+      "place": { "en": "The pine forests of southern Mississippi and Alabama, United States", "es": "Los pinares del sur de Misisipi y Alabama, Estados Unidos" },
+      "country": "USA",
+      "from": 1800,
+      "when": { "en": "1500s–1800s", "es": "Del siglo XVI al XIX" },
+      "bredFor": { "en": "Beef and draught oxen in the Gulf Coast forests", "es": "Carne y bueyes de tiro en los bosques de la costa del Golfo" },
+      "ancestry": {
+        "en": "Spanish cattle brought to the Gulf Coast and Florida from the 1500s, with some British cattle of later settlers",
+        "es": "Ganado español llevado a la costa del Golfo y a Florida desde el siglo XVI, con algo de ganado británico de colonos posteriores"
+      },
+      "text": {
+        "en": "Spanish cattle brought to the Gulf Coast from the 1500s mixed with cattle of later British settlers and lived half-wild on the open range of the longleaf pine forests. Families in southern Mississippi and Alabama kept their own closed lines for generations, some for over a century, using them for beef and as draught oxen for logging.",
+        "es": "El ganado español llevado a la costa del Golfo desde el siglo XVI se mezcló con el de colonos británicos posteriores y vivió semisalvaje en campo abierto, en los bosques de pino de hoja larga. Familias del sur de Misisipi y Alabama mantuvieron sus propias líneas cerradas durante generaciones, algunas por más de un siglo, para carne y como bueyes para sacar madera."
+      },
+      "changed": {
+        "en": "The end of the open range and crossbreeding with beef breeds left only a few family herds, each line with its own colours and size. A breed registry formed in the late 1990s, and The Livestock Conservancy lists the breed as at risk. Ox teams still appear at shows.",
+        "es": "El fin del campo abierto y el cruce con razas de carne dejaron solo unos pocos hatos familiares, cada línea con sus colores y tamaño. A fines de los años noventa se creó un registro, y The Livestock Conservancy la incluye entre las razas en riesgo. Aún se ven yuntas de bueyes en exposiciones."
+      },
+      "status": "vulnerable",
+      "wp": 0,
+      "wiki": { "en": "Pineywoods cattle", "es": "" }
+    },
+    {
+      "id": "murray-grey",
+      "qid": null,
+      "name": { "en": "Murray Grey", "es": "Murray Grey" },
+      "type": "beef",
+      "at": [147.4, -36.07],
+      "place": { "en": "Thologolong, on the upper Murray River, Victoria, Australia", "es": "Thologolong, en el alto río Murray, Victoria, Australia" },
+      "country": "AUS",
+      "from": 1905,
+      "when": { "en": "1905–1962", "es": "De 1905 a 1962" },
+      "bredFor": { "en": "Beef from grass", "es": "Carne a pasto" },
+      "parents": ["shorthorn", "aberdeen-angus"],
+      "ancestry": {
+        "en": "A light roan Shorthorn cow mated to Aberdeen Angus bulls, and the grey calves bred on",
+        "es": "Una vaca Shorthorn ruana clara cruzada con toros Aberdeen Angus, y los terneros grises criados entre sí"
+      },
+      "text": {
+        "en": "In 1905 a light roan, almost white Shorthorn cow on Thologolong station, by the upper Murray River, was mated to an Aberdeen Angus bull and gave the first of a run of grey calves. The Sutherland family who owned the station kept breeding them, and neighbours took up the greys. The Murray Grey Beef Cattle Society was formed in 1962.",
+        "es": "En 1905 una vaca Shorthorn ruana clara, casi blanca, de la estancia Thologolong, junto al alto río Murray, fue cruzada con un toro Aberdeen Angus y dio el primero de una serie de terneros grises. La familia Sutherland, dueña de la estancia, siguió criándolos, y los vecinos adoptaron los grises. La Murray Grey Beef Cattle Society se formó en 1962."
+      },
+      "changed": {
+        "en": "It grew from a curiosity into a leading Australian beef breed, silver-grey to dark dun, polled and quiet, known for fine-grained meat. It was exported to New Zealand, the United States and Britain from the 1970s, and breeders later made it larger and faster-growing.",
+        "es": "De curiosidad pasó a ser una de las principales razas de carne de Australia, de gris plateado a pardo oscuro, mocha y tranquila, conocida por su carne de grano fino. Se exportó a Nueva Zelanda, Estados Unidos y Gran Bretaña desde los años setenta, y luego se crió más grande y de crecimiento más rápido."
+      },
+      "moments": [
+        { "year": 1905, "en": "The first grey calves are born at Thologolong", "es": "Nacen en Thologolong los primeros terneros grises" },
+        { "year": 1962, "en": "The Murray Grey Beef Cattle Society is formed", "es": "Se forma la Murray Grey Beef Cattle Society" }
+      ],
+      "status": "common",
+      "wp": 0,
+      "wiki": { "en": "Murray Grey", "es": "" }
+    },
+    {
+      "id": "droughtmaster",
+      "qid": null,
+      "name": { "en": "Droughtmaster", "es": "Droughtmaster" },
+      "type": "zebu",
+      "at": [146.27, -20.07],
+      "place": { "en": "North Queensland, Australia", "es": "El norte de Queensland, Australia" },
+      "country": "AUS",
+      "from": 1962,
+      "when": { "en": "1930s–1962", "es": "De la década de 1930 a 1962" },
+      "bredFor": { "en": "Beef in tropical heat, drought and ticks", "es": "Carne con calor tropical, sequía y garrapatas" },
+      "parents": ["brahman", "shorthorn"],
+      "ancestry": {
+        "en": "Brahman bulls crossed with Shorthorn cows, about half zebu",
+        "es": "Toros Brahman cruzados con vacas Shorthorn, cerca de mitad cebú"
+      },
+      "text": {
+        "en": "Cattle ticks and heat ruined many British-breed herds in north Queensland, and from the 1930s graziers crossed Brahman bulls with their Shorthorn cows. They kept the best red crosses and bred them together for a tick-resistant, heat-tolerant beef animal. In 1962 the Droughtmaster Stud Breeders’ Society was formed, naming the breed for its toughness in dry years.",
+        "es": "Las garrapatas y el calor arruinaron muchos hatos de razas británicas en el norte de Queensland, y desde los años treinta los ganaderos cruzaron toros Brahman con sus vacas Shorthorn. Se quedaron con los mejores cruces rojos y los criaron entre sí, buscando un animal de carne resistente a garrapatas y calor. En 1962 se formó la sociedad de criadores, que la nombró por su dureza en años secos."
+      },
+      "changed": {
+        "en": "It became a red, mostly polled, tick-resistant breed of about half zebu blood, one of Australia’s main tropical beef breeds, and has been exported to South-East Asia and Africa.",
+        "es": "Se volvió una raza roja, casi siempre mocha y resistente a las garrapatas, de cerca de mitad sangre cebú, una de las principales razas de carne tropicales de Australia, y se ha exportado al Sudeste Asiático y a África."
+      },
+      "moments": [
+        { "year": 1962, "en": "The Droughtmaster Stud Breeders’ Society is formed", "es": "Se forma la Droughtmaster Stud Breeders’ Society" }
+      ],
+      "status": "common",
+      "wp": 0,
+      "wiki": { "en": "Droughtmaster", "es": "" }
+    },
+    {
+      "id": "beefmaster",
+      "qid": null,
+      "name": { "en": "Beefmaster", "es": "Beefmaster" },
+      "type": "zebu",
+      "at": [-98.14, 27.23],
+      "place": { "en": "The Lasater Ranch, Falfurrias, Texas, United States", "es": "El rancho Lasater, Falfurrias, Texas, Estados Unidos" },
+      "country": "USA",
+      "from": 1931,
+      "when": { "en": "1900s–1954", "es": "De principios del siglo XX a 1954" },
+      "bredFor": { "en": "Beef from hardy, fertile range cattle", "es": "Carne de ganado de campo rústico y fértil" },
+      "parents": ["brahman", "hereford", "shorthorn"],
+      "ancestry": {
+        "en": "About half Brahman and a quarter each Hereford and Shorthorn",
+        "es": "Cerca de mitad Brahman y un cuarto de Hereford y otro de Shorthorn"
+      },
+      "text": {
+        "en": "Ed Lasater began crossing Brahman bulls with Hereford and Shorthorn cows on his ranch at Falfurrias, south Texas, in the early 1900s. In 1931 his son Tom Lasater put the crosses together in one herd, about half Brahman and a quarter each Hereford and Shorthorn, and selected only for six traits: temper, fertility, weight, conformation, hardiness and milk. The USDA recognised the breed in 1954.",
+        "es": "Ed Lasater empezó a cruzar toros Brahman con vacas Hereford y Shorthorn en su rancho de Falfurrias, en el sur de Texas, a principios del siglo XX. En 1931 su hijo Tom Lasater reunió los cruces en un solo hato, de cerca de mitad Brahman y un cuarto de Hereford y otro de Shorthorn, y seleccionó solo por seis rasgos: carácter, fertilidad, peso, conformación, rusticidad y leche. El USDA reconoció la raza en 1954."
+      },
+      "changed": {
+        "en": "Tom Lasater moved the herd to Colorado in 1948 and culled any cow that failed to raise a calf each year. The breed spread through the southern United States, Mexico and South Africa; breeders now also select for polled cattle and for red or dun coats.",
+        "es": "Tom Lasater llevó el hato a Colorado en 1948 y descartaba toda vaca que no criara un ternero cada año. La raza se extendió por el sur de Estados Unidos, México y Sudáfrica; hoy también se seleccionan animales mochos y de pelaje rojo o bayo."
+      },
+      "moments": [
+        { "year": 1931, "en": "Tom Lasater forms the Beefmaster herd", "es": "Tom Lasater forma el hato Beefmaster" },
+        { "year": 1948, "en": "The herd moves to Colorado", "es": "El hato se traslada a Colorado" },
+        { "year": 1954, "en": "The USDA recognises the Beefmaster as a breed", "es": "El USDA reconoce el Beefmaster como raza" }
+      ],
+      "status": "common",
+      "wp": 0,
+      "wiki": { "en": "Beefmaster", "es": "" }
+    },
+    {
+      "id": "florida-cracker",
+      "qid": null,
+      "name": { "en": "Florida Cracker", "es": "Florida Cracker" },
+      "aka": { "en": ["Cracker cattle", "Florida Scrub"], "es": [] },
+      "type": "criollo",
+      "at": [-81.8, 28.3],
+      "place": { "en": "Central and northern Florida, United States", "es": "El centro y el norte de Florida, Estados Unidos" },
+      "country": "USA",
+      "from": 1565,
+      "when": { "en": "1500s–1800s", "es": "Del siglo XVI al XIX" },
+      "bredFor": { "en": "Beef on the open range, in heat and swamp", "es": "Carne en campo abierto, con calor y pantanos" },
+      "ancestry": {
+        "en": "Cattle brought by Spanish settlers from the 1500s, with some British cattle of later settlers",
+        "es": "Ganado traído por colonos españoles desde el siglo XVI, con algo de ganado británico de colonos posteriores"
+      },
+      "text": {
+        "en": "Spanish settlers brought cattle to Florida in the 1500s, and after St Augustine was founded in 1565 ranches spread across the north of the peninsula. Their small, hardy descendants ran on the open range, herded by ‘cracker’ cowmen, a name said to come from the crack of their whips, who shipped many to Cuba in the 1800s. Several old Florida families kept closed herds.",
+        "es": "Los colonos españoles llevaron ganado a Florida en el siglo XVI, y tras la fundación de San Agustín en 1565 los ranchos se extendieron por el norte de la península. Sus descendientes, pequeños y rústicos, vivían en campo abierto, arreados por vaqueros cracker, nombre que se dice viene del chasquido de sus látigos, que enviaron muchos a Cuba en el siglo XIX. Varias viejas familias de Florida mantuvieron hatos cerrados."
+      },
+      "changed": {
+        "en": "When Florida closed its open range in 1949 and ranchers turned to Brahman and British breeds, it nearly vanished. The state set up herds in the 1970s and breeders formed an association in the late 1980s; The Livestock Conservancy lists it as at risk. It is small, varied in colour and tolerant of heat.",
+        "es": "Cuando Florida cerró el campo abierto en 1949 y los ganaderos pasaron al Brahman y a las razas británicas, casi desapareció. El estado creó hatos en los setenta y a fines de los ochenta nació una asociación; The Livestock Conservancy la incluye entre las razas en riesgo. Es pequeña, de colores variados y tolera el calor."
+      },
+      "moments": [
+        { "year": 1565, "en": "St Augustine is founded; Spanish ranching spreads in Florida", "es": "Se funda San Agustín; la ganadería española se extiende por Florida" },
+        { "year": 1949, "en": "Florida ends the open range", "es": "Florida pone fin al campo abierto" }
+      ],
+      "status": "vulnerable",
+      "wp": 0,
+      "wiki": { "en": "Florida Cracker cattle", "es": "" }
+    },
+    {
+      "id": "girolando",
+      "qid": null,
+      "name": { "en": "Girolando", "es": "Girolando" },
+      "type": "dairy",
+      "at": [-43.35, -21.76],
+      "place": { "en": "Minas Gerais and the Paraíba valley, south-eastern Brazil", "es": "Minas Gerais y el valle del Paraíba, sureste de Brasil" },
+      "country": "BRA",
+      "from": 1996,
+      "when": { "en": "1940s–1996", "es": "De la década de 1940 a 1996" },
+      "bredFor": { "en": "Milk in the tropics", "es": "Leche en el trópico" },
+      "parents": ["gyr", "holstein-friesian"],
+      "ancestry": {
+        "en": "Holstein bulls crossed with Gyr cows, fixed at 5/8 Holstein and 3/8 Gyr",
+        "es": "Toros Holstein cruzados con vacas Gyr, fijados en 5/8 Holstein y 3/8 Gyr"
+      },
+      "text": {
+        "en": "From the 1940s dairy farmers in south-eastern Brazil crossed Holstein bulls with Gyr cows: the crosses gave far more milk than the zebu and stood heat and ticks far better than the Holstein. Over the decades breeders settled on 5/8 Holstein and 3/8 Gyr as the standard. A breeders’ association based in Uberaba registered them, and the Ministry of Agriculture recognised the breed in 1996.",
+        "es": "Desde los años cuarenta los lecheros del sureste de Brasil cruzaron toros Holstein con vacas Gyr: los cruces daban mucha más leche que el cebú y soportaban el calor y las garrapatas mucho mejor que la Holstein. Con los años los criadores fijaron el estándar en 5/8 Holstein y 3/8 Gyr. Una asociación de criadores con sede en Uberaba los registró, y el Ministerio de Agricultura reconoció la raza en 1996."
+      },
+      "changed": {
+        "en": "A national progeny test run with Embrapa since the late 1990s raised its yields fast. It is now the main dairy cow of Brazil’s tropical farms, which its breeders say give most of the country’s milk, and it has been exported across Latin America.",
+        "es": "Una prueba nacional de progenie con Embrapa, desde fines de los noventa, elevó rápido su producción. Hoy es la principal vaca lechera de las granjas tropicales de Brasil, que según sus criadores dan la mayor parte de la leche del país, y se ha exportado por América Latina."
+      },
+      "moments": [
+        { "year": 1996, "en": "Brazil’s Ministry of Agriculture recognises the breed", "es": "El Ministerio de Agricultura de Brasil reconoce la raza" }
+      ],
+      "status": "common",
+      "wp": 0,
+      "wiki": { "en": "Girolando", "es": "" }
+    }
+  ]
+}
