@@ -990,7 +990,7 @@ export class Learn {
       const name = (x: QItem) => `${x.name.en} ${x.name.es}`;
       const dog = animal === 'dog';
       const farm = animal === 'farm';
-      const [photo, known] = dog ? [15, 8] : farm ? [7, 6] : [8, 5];
+      const [photo, known] = dog ? [15, 8] : farm ? [10, 7] : [8, 5];
       const fromGiveaway = (x: QItem) => BREED_COUNTRY_GIVEAWAY.test(name(x)) || (animal === 'horse' && HORSE_COUNTRY_GIVEAWAY.test(name(x))) || (farm && FARM_COUNTRY_GIVEAWAY.test(name(x)));
       const kindGiveaway = dog ? BREED_GROUP_GIVEAWAY : farm ? FARM_GROUP_GIVEAWAY : HORSE_GROUP_GIVEAWAY;
       pool = kind === 'breed' || kind === 'horse' || kind === 'farm' ? all.filter((x) => !!x.img && (x.pop ?? 0) >= photo && this.breedById.get(x.id!)?.s !== 'lost')

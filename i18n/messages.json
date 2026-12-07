@@ -1,6 +1,6 @@
 {
  "about": "The app's texts, by their English (scripts/i18n/extract.mjs). A language file, public/data/i18n/<lang>.json, maps each \"en\" (or \"key\", for a text with a context: the same English with another meaning) to its translation; \"es\" is the Spanish, for reference.",
- "count": 7449,
+ "count": 7450,
  "messages": [
   {
    "en": " (below sea level)",
@@ -800,7 +800,7 @@
    "en": "?",
    "es": "?",
    "where": [
-    "src/play/pin.ts:158"
+    "src/play/pin.ts:159"
    ]
   },
   {
@@ -9040,7 +9040,7 @@
    "es": "Copiado: pégalo donde quieras.",
    "where": [
     "src/play/hop.ts:391",
-    "src/play/pin.ts:205",
+    "src/play/pin.ts:206",
     "src/then/machine.ts:914"
    ]
   },
@@ -9942,7 +9942,7 @@
    "en": "Daily Pin it",
    "es": "Pon el pin del día",
    "where": [
-    "src/play/pin.ts:141"
+    "src/play/pin.ts:142"
    ]
   },
   {
@@ -12862,6 +12862,13 @@
    "es": "El abuelo de Fanny, el filósofo Moses Mendelssohn, había entrado a Berlín en 1743, a los 14 años, por la única puerta de la ciudad abierta a los judíos. Dos generaciones después, su familia daba conciertos en casa.",
    "where": [
     "src/learn/tours.ts:237"
+   ]
+  },
+  {
+   "en": "Farm animals: where each breed began",
+   "es": "Animales de granja: dónde empezó cada raza",
+   "where": [
+    "src/play/pin.ts:31"
    ]
   },
   {
@@ -23491,7 +23498,7 @@
    "en": "Move it with another tap, or pin it here.",
    "es": "Muévelo con otro toque, o ponlo aquí.",
    "where": [
-    "src/play/pin.ts:161",
+    "src/play/pin.ts:162",
     "src/play/rounds.ts:175"
    ]
   },
@@ -24673,7 +24680,7 @@
    "en": "Next place",
    "es": "Siguiente lugar",
    "where": [
-    "src/play/pin.ts:172"
+    "src/play/pin.ts:173"
    ]
   },
   {
@@ -27218,7 +27225,7 @@
    "es": "De {0}",
    "where": [
     "src/play/lifeguess.ts:147",
-    "src/play/pin.ts:148",
+    "src/play/pin.ts:149",
     "src/play/rounds.ts:158",
     "src/play/whenguess.ts:176"
    ]
@@ -28409,15 +28416,15 @@
    "es": "Pon el pin",
    "where": [
     "src/play/menu.ts:28",
-    "src/play/pin.ts:141",
-    "src/play/pin.ts:151"
+    "src/play/pin.ts:142",
+    "src/play/pin.ts:152"
    ]
   },
   {
    "en": "Pin it here",
    "es": "Ponlo aquí",
    "where": [
-    "src/play/pin.ts:162",
+    "src/play/pin.ts:163",
     "src/play/rounds.ts:176"
    ]
   },
@@ -28425,7 +28432,7 @@
    "en": "Pin it needs its places; check your connection.",
    "es": "Pon el pin necesita sus lugares; revisa tu conexión.",
    "where": [
-    "src/play/pin.ts:62"
+    "src/play/pin.ts:63"
    ]
   },
   {
@@ -31327,8 +31334,8 @@
     "src/play/hilo.ts:201",
     "src/play/lifeguess.ts:172",
     "src/play/lifeguess.ts:182",
-    "src/play/pin.ts:165",
-    "src/play/pin.ts:174"
+    "src/play/pin.ts:166",
+    "src/play/pin.ts:175"
    ]
   },
   {
@@ -31830,7 +31837,7 @@
     "src/play/hilo.ts:197",
     "src/play/lifeguess.ts:180",
     "src/play/outline.ts:213",
-    "src/play/pin.ts:172",
+    "src/play/pin.ts:173",
     "src/play/rounds.ts:186"
    ]
   },
@@ -35093,7 +35100,7 @@
    "en": "Tap the map where you think it is.",
    "es": "Toca el mapa donde crees que está.",
    "where": [
-    "src/play/pin.ts:161",
+    "src/play/pin.ts:162",
     "src/play/rounds.ts:175"
    ]
   },
@@ -44887,7 +44894,7 @@
    "en": "Where is",
    "es": "¿Dónde está",
    "where": [
-    "src/play/pin.ts:158"
+    "src/play/pin.ts:159"
    ]
   },
   {
@@ -48184,7 +48191,7 @@
    "en": "away",
    "es": "de distancia",
    "where": [
-    "src/play/pin.ts:170",
+    "src/play/pin.ts:171",
     "src/play/rounds.ts:183"
    ]
   },
