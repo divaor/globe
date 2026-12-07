@@ -10295,6 +10295,19 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await F(() => document.querySelector('.warbar .wb-exit')?.click());
   await wait(1500);
   await closeCard();
+  // A breed of the stories: "On the Dog breeds map" opens that map with the breed chosen.
+  const br = items.find((x) => x.type === 'breed' && x.cat === 'dog' && byId.has(x.id));
+  await goTo(br.at[0], br.at[1], 9);
+  if (!(await tapDot('tamed', br.id))) await tapAt(br.at[0], br.at[1]);
+  await wait(800);
+  const c4 = await card();
+  await F(() => [...document.querySelectorAll('.country-card:not([hidden]) button')].find((b) => /On the Dog breeds map/.test(b.textContent))?.click());
+  await ready('dog-breeds');
+  await wait(1500);
+  const sel2 = await F(() => window.atlas.app.instance('dog-breeds')?.state.sel);
+  check(c4.includes(br.name.en) && /On the Dog breeds map/.test(c4) && sel2 === br.id, `${br.name.en}'s card in the stories: "On the Dog breeds map" opens that map with it chosen (${sel2})`);
+  await closeCard();
+  await F(() => window.atlas.app.deactivate('dog-breeds'));
   await F(() => window.atlas.app.deactivate('tamed'));
 
   // The quizzes.
