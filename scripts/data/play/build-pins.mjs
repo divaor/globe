@@ -53,6 +53,14 @@ packs.sports = items('sports', (x) => x.type === 'site' || x.type === 'instituti
 // Dog breeds (v0.77.0): the better-known breeds of the breeds atlas where each took shape, with the place and when.
 packs.dogs = read('breeds-atlas/dog.json').breeds.filter((b) => b.wp >= 12 && b.s !== 'lost')
   .map((b) => place(b.n, b.at, '🐕', [`${b.p[0]}, ${b.wh?.[0] ?? (b.y < 0 ? `${-b.y} BC` : b.y)}`, `${b.p[1]}, ${b.wh?.[1] ?? (b.y < 0 ? `${-b.y} a. C.` : b.y)}`]));
+// Horses and pack animals (v0.78.0): the better-known horse, pony, donkey, camel, llama, alpaca and reindeer breeds, likewise.
+{
+  const icon = { donkey: '🫏', hybrid: '🫏', dromedary: '🐪', bactrian: '🐫', llama: '🦙', alpaca: '🦙', reindeer: '🦌' };
+  const when = (b) => [b.wh?.[0] ?? (b.y < 0 ? `${-b.y} BC` : b.y), b.wh?.[1] ?? (b.y < 0 ? `${-b.y} a. C.` : b.y)];
+  packs.horses = [...read('breeds-atlas/horse.json').breeds.filter((b) => b.wp >= 6 && b.s !== 'lost').map((b) => [b, '🐎']),
+    ...read('breeds-atlas/pack.json').breeds.filter((b) => b.wp >= 4 && b.s !== 'lost').map((b) => [b, icon[b.t] ?? '🐪'])]
+    .map(([b, e]) => { const w = when(b); return place(b.n, b.at, e, [`${b.p[0]}, ${w[0]}`, `${b.p[1]}, ${w[1]}`]); });
+}
 // Masterpieces (v0.27.0): the art guide's best-known works where they hang, with the museum and its city.
 {
   const a = read('artguide/collections.json'), g = read('guide/index.json');
