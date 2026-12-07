@@ -1,0 +1,1295 @@
+{
+  "id": "the-cost-of-looks",
+  "name": { "en": "The cost of looks", "es": "El precio de la apariencia" },
+  "icon": "⚠️",
+  "era": "modern",
+  "region": { "en": "Britain, Europe and the United States", "es": "Gran Bretaña, Europa y Estados Unidos" },
+  "start": "1835",
+  "end": "2024-02-01",
+  "summary": {
+    "en": "Since the first dog shows of the 1850s, breeders have shaped dogs to written standards of how they should look: flatter faces, longer backs, smaller skulls, deeper wrinkles. This story follows what that cost the dogs, from the Bulldog and the Pug to the Cavalier and the German Shepherd, and how films, scientists, courts and lawmakers began to push back.",
+    "es": "Desde las primeras exposiciones caninas de la década de 1850, los criadores moldearon a los perros según estándares escritos de cómo debían verse: caras más planas, lomos más largos, cráneos más chicos, arrugas más profundas. Esta historia sigue lo que eso les costó a los perros, del bulldog y el pug al cavalier y el pastor alemán, y cómo documentales, científicos, tribunales y legisladores empezaron a ponerle freno."
+  },
+  "camera": { "lon": -1.5, "lat": 52.5, "zoom": 5 },
+  "sides": [
+    { "id": "flat", "name": { "en": "How flat-faced breeds spread", "es": "Cómo se difundieron las razas de cara plana" }, "color": "#c0392b" },
+    { "id": "bully", "name": { "en": "Fighting dogs and bully breeds", "es": "Perros de pelea y razas bully" }, "color": "#5d6d7e" }
+  ],
+  "steps": [
+    {
+      "date": "1835-09-09",
+      "title": { "en": "The end of bull-baiting", "es": "El fin del acoso de toros" },
+      "text": {
+        "en": "For centuries bulldogs were bred to seize a tethered bull by the nose. In 1835 Parliament banned baiting, and the old fighting dog lost its job.",
+        "es": "Durante siglos, los bulldogs se criaron para morder por el hocico a un toro atado. En 1835 el Parlamento prohibió el acoso de animales, y el viejo perro de pelea se quedó sin trabajo."
+      },
+      "details": {
+        "en": "For centuries English crowds set dogs on bulls tied to a stake: the dog had to seize the bull by the nose and hold on, and many towns believed that baiting made the meat tender. The bulldog was bred for this, and it was an athlete: taller, longer in the leg and longer in the muzzle than today's breed, as Abraham Cooper's painting of the bulldogs Crib and Rosa shows in 1817. Reformers found the sport cruel. The Society for the Prevention of Cruelty to Animals, founded in a London coffee house in 1824, pressed Parliament, and the Cruelty to Animals Act of 1835 banned keeping any pit or house for baiting or fighting bulls, bears, dogs and other animals. Dog fights went on in secret, and the pure bulldog almost vanished, kept alive by a few fanciers until the dog shows gave it a new job: to be looked at.",
+        "es": "Durante siglos, el público inglés azuzaba a los perros contra toros atados a una estaca: el perro debía morder al toro por el hocico y no soltarlo, y muchos pueblos creían que así la carne quedaba más tierna. El bulldog se crió para esto, y era un atleta: más alto, de patas más largas y de hocico más largo que la raza de hoy, como muestra el cuadro de Abraham Cooper con los bulldogs Crib y Rosa, de 1817. A los reformadores les parecía un espectáculo cruel. La Sociedad para la Prevención de la Crueldad contra los Animales, fundada en un café de Londres en 1824, presionó al Parlamento, y la Ley de Crueldad contra los Animales de 1835 prohibió tener fosos o locales para acosar o hacer pelear toros, osos, perros y otros animales. Las peleas de perros siguieron en secreto, y el bulldog puro casi desapareció; lo mantuvieron unos pocos aficionados hasta que las exposiciones caninas le dieron un nuevo trabajo: ser mirado."
+      },
+      "camera": { "lon": -1.2, "lat": 52.3, "zoom": 6 },
+      "places": [
+        {
+          "id": "crib-and-rosa",
+          "name": { "en": "Crib and Rosa", "es": "Crib y Rosa" },
+          "at": [-0.1337, 51.5085],
+          "cat": "dog",
+          "type": "work",
+          "date": "1817",
+          "place": { "en": "London, England", "es": "Londres, Inglaterra" },
+          "country": "GBR",
+          "by": { "en": "Abraham Cooper", "es": "Abraham Cooper" },
+          "text": {
+            "en": "Abraham Cooper's 1817 painting of two bulldogs, Crib and Rosa: the old baiting dog, taller and longer-legged than today's Bulldog, with a real muzzle.",
+            "es": "El cuadro de 1817 de Abraham Cooper con dos bulldogs, Crib y Rosa: el viejo perro de acoso, más alto y de patas más largas que el bulldog actual, con un hocico de verdad."
+          },
+          "details": {
+            "en": "Abraham Cooper (1787–1868), a London painter of horses, dogs and battle scenes, painted the bulldogs Crib and Rosa in 1817, and an engraving made the picture widely known. Rosa is lean and long-legged, with a short but clear muzzle and a level back: a dog built to run at a bull and hold on. Breed historians often set her beside a modern Bulldog to show how far the show ring changed the breed. Today's dog is lower and much heavier, with a wide chest, a huge head, a pushed-in face and deep wrinkles.",
+            "es": "Abraham Cooper (1787–1868), un pintor londinense de caballos, perros y batallas, pintó a los bulldogs Crib y Rosa en 1817, y un grabado hizo famosa la imagen. Rosa es delgada y de patas largas, con un hocico corto pero bien marcado y el lomo recto: un perro hecho para correr hacia un toro y no soltarlo. Los historiadores de la raza suelen ponerla junto a un bulldog moderno para mostrar cuánto cambió la raza en las exposiciones. El perro de hoy es más bajo y mucho más pesado, con el pecho ancho, una cabeza enorme, la cara hundida y arrugas profundas."
+          },
+          "wiki": { "en": "Crib and Rosa", "es": "" }
+        },
+        {
+          "id": "cruelty-to-animals-act-1835",
+          "name": { "en": "Cruelty to Animals Act 1835", "es": "Ley de Crueldad contra los Animales de 1835" },
+          "at": [-0.1246, 51.4995],
+          "cat": "dog",
+          "type": "event",
+          "date": "1835-09-09",
+          "place": { "en": "Westminster, London", "es": "Westminster, Londres" },
+          "country": "GBR",
+          "text": {
+            "en": "The law of 1835 that banned keeping any pit or house for baiting or fighting bulls, bears, dogs and other animals, ending public bull-baiting.",
+            "es": "La ley de 1835 que prohibió tener fosos o locales para acosar o hacer pelear toros, osos, perros y otros animales, y acabó con el acoso público de toros."
+          },
+          "details": {
+            "en": "Animal welfare law in Britain began with Richard Martin's act of 1822 against cruelty to cattle and horses. The 1835 act went further: it protected dogs too, and outlawed the places where animals were baited or made to fight. Bull-baiting, bear-baiting and public dog fights came to an end, although fights carried on in the back rooms of pubs. Some keepers crossed bulldogs with terriers for these secret pits, which gave rise to the bull terriers; others kept the pure bulldog as a curiosity, ready for the dog shows that began in 1859.",
+            "es": "Las leyes de bienestar animal en Gran Bretaña empezaron con la ley de Richard Martin de 1822 contra la crueldad con el ganado y los caballos. La ley de 1835 fue más allá: protegió también a los perros y prohibió los lugares donde se acosaba a los animales o se los hacía pelear. El acoso de toros y de osos y las peleas públicas de perros terminaron, aunque las peleas siguieron en las trastiendas de las tabernas. Algunos dueños cruzaron bulldogs con terriers para esos fosos secretos, de donde salieron los bull terriers; otros conservaron el bulldog puro como curiosidad, listo para las exposiciones caninas que empezaron en 1859."
+          },
+          "wiki": { "en": "Cruelty to Animals Act 1835", "es": "" }
+        },
+        {
+          "id": "rspca",
+          "name": { "en": "RSPCA", "es": "RSPCA" },
+          "at": [-0.1273, 51.5104],
+          "cat": "dog",
+          "type": "institution",
+          "date": "1824-06-16",
+          "place": { "en": "St Martin's Lane, London", "es": "St Martin's Lane, Londres" },
+          "country": "GBR",
+          "text": {
+            "en": "The world's first animal welfare charity, founded in a London coffee house in 1824; it pressed for the 1835 act, and in 2009 it criticised the breeding of dogs for looks.",
+            "es": "La primera organización de bienestar animal del mundo, fundada en un café de Londres en 1824; impulsó la ley de 1835 y en 2009 criticó la cría de perros por su apariencia."
+          },
+          "details": {
+            "en": "The Society for the Prevention of Cruelty to Animals was founded on 16 June 1824 at Old Slaughter's Coffee House in St Martin's Lane by a group that included the MP Richard Martin, the clergyman Arthur Broome and William Wilberforce. It paid inspectors to bring cruelty cases to court. Princess Victoria became its patron, and from 1840 it was the Royal Society. In 2009, after Pedigree Dogs Exposed, the RSPCA published a report on the welfare of pedigree dogs and withdrew from Crufts.",
+            "es": "La Sociedad para la Prevención de la Crueldad contra los Animales se fundó el 16 de junio de 1824 en el café Old Slaughter's de St Martin's Lane, por un grupo que incluía al diputado Richard Martin, al clérigo Arthur Broome y a William Wilberforce. Pagaba inspectores para llevar los casos de crueldad a los tribunales. La princesa Victoria fue su patrona, y desde 1840 es la Real Sociedad. En 2009, tras Pedigree Dogs Exposed, la RSPCA publicó un informe sobre el bienestar de los perros de raza y se retiró de Crufts."
+          },
+          "facts": [
+            { "label": { "en": "Founded", "es": "Fundación" }, "value": { "en": "16 June 1824", "es": "16 de junio de 1824" } },
+            { "label": { "en": "Royal Society", "es": "Real Sociedad" }, "value": { "en": "From 1840", "es": "Desde 1840" } }
+          ],
+          "wiki": { "en": "Royal Society for the Prevention of Cruelty to Animals", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1875",
+      "title": { "en": "Breeding to a standard", "es": "Criar según un estándar" },
+      "text": {
+        "en": "After the first dog show, in 1859, The Kennel Club (1873) and the breed clubs wrote standards of the perfect dog. Judges rewarded looks, and breeders bred from the winners.",
+        "es": "Tras la primera exposición canina, en 1859, The Kennel Club (1873) y los clubes de raza escribieron estándares del perro perfecto. Los jueces premiaban la apariencia, y los criadores criaban con los ganadores."
+      },
+      "details": {
+        "en": "The first dog show, held in Newcastle upon Tyne in June 1859, was only for pointers and setters, and it judged dogs on their looks in a hall rather than on their work in the field. Shows spread across Britain within a few years. The Kennel Club, founded in London in 1873, published a stud book of pedigrees from 1874 and in time registered only puppies whose parents were registered: each breed became a closed pool of genes. Breed clubs wrote standards that described the ideal dog point by point. The Bulldog Club of 1875 dwelt on the head: a massive skull, a short face, a broad, undershot jaw. Breeders bred again and again from the dogs that won, often from a few famous sires, so small differences grew with every generation. Within a few decades many breeds looked very different from the working dogs they came from, and inbreeding concentrated the faults hidden in their genes.",
+        "es": "La primera exposición canina, en Newcastle upon Tyne en junio de 1859, fue solo para pointers y setters, y juzgó a los perros por su aspecto en un salón y no por su trabajo en el campo. En pocos años las exposiciones se extendieron por toda Gran Bretaña. The Kennel Club, fundado en Londres en 1873, publicó desde 1874 un libro genealógico, y con el tiempo solo registró cachorros cuyos padres estuvieran registrados: cada raza se volvió un acervo genético cerrado. Los clubes de raza escribieron estándares que describían al perro ideal punto por punto. El Bulldog Club de 1875 se fijó sobre todo en la cabeza: cráneo enorme, cara corta, mandíbula ancha y prognata. Los criadores cruzaban una y otra vez a los perros ganadores, a menudo con unos pocos sementales famosos, y así las pequeñas diferencias crecían en cada generación. En pocas décadas muchas razas se veían muy distintas de los perros de trabajo de los que venían, y la consanguinidad concentró los defectos ocultos en sus genes."
+      },
+      "camera": { "lon": -1.2, "lat": 53.3, "zoom": 5.5 },
+      "places": [
+        {
+          "id": "newcastle-dog-show-1859",
+          "name": { "en": "The first dog show, Newcastle 1859", "es": "La primera exposición canina, Newcastle 1859" },
+          "at": [-1.6122, 54.9701],
+          "cat": "dog",
+          "type": "event",
+          "date": "1859-06-28",
+          "place": { "en": "Newcastle upon Tyne, England", "es": "Newcastle upon Tyne, Inglaterra" },
+          "country": "GBR",
+          "text": {
+            "en": "The world's first organised dog show, for pointers and setters, held in Newcastle upon Tyne on 28 and 29 June 1859: dogs judged on their looks.",
+            "es": "La primera exposición canina organizada del mundo, para pointers y setters, celebrada en Newcastle upon Tyne el 28 y 29 de junio de 1859: perros juzgados por su apariencia."
+          },
+          "details": {
+            "en": "About sixty pointers and setters were entered, and the prizes were sporting guns. Within months Birmingham held a show open to more breeds, and from then on shows spread across Britain and beyond. Judging dogs in a hall, against one another and later against a written standard, rather than by their work in the field, was the start of breeding for looks.",
+            "es": "Se inscribieron unos sesenta pointers y setters, y los premios fueron escopetas de caza. A los pocos meses Birmingham organizó una exposición abierta a más razas, y desde entonces las exposiciones se extendieron por Gran Bretaña y más allá. Juzgar a los perros en un salón, unos contra otros y más tarde contra un estándar escrito, y no por su trabajo en el campo, fue el comienzo de la cría por la apariencia."
+          },
+          "wiki": { "en": "Newcastle upon Tyne", "es": "Newcastle upon Tyne" }
+        },
+        {
+          "id": "the-kennel-club",
+          "name": { "en": "The Kennel Club", "es": "The Kennel Club" },
+          "at": [-0.1446, 51.5066],
+          "cat": "dog",
+          "type": "institution",
+          "date": "1873-04-04",
+          "place": { "en": "London, England", "es": "Londres, Inglaterra" },
+          "country": "GBR",
+          "text": {
+            "en": "Founded in London in 1873 to bring order to dog shows; its stud book and breed standards made the modern breeds, and after 2008 it had to answer for their health.",
+            "es": "Fundado en Londres en 1873 para poner orden en las exposiciones caninas; su libro genealógico y sus estándares crearon las razas modernas, y desde 2008 tuvo que responder por su salud."
+          },
+          "details": {
+            "en": "Sewallis Shirley and a dozen other gentlemen founded The Kennel Club on 4 April 1873. Its first stud book, in 1874, listed thousands of dogs shown since 1859. The club set the rules for shows, approved breed standards and kept the register. After Pedigree Dogs Exposed in 2008 it reviewed every breed standard, stopped registering puppies of parents mated to their offspring or to their brothers and sisters, and began health schemes, vet checks at Crufts and its Breed Watch list of visible problems in each breed.",
+            "es": "Sewallis Shirley y una docena de caballeros fundaron The Kennel Club el 4 de abril de 1873. Su primer libro genealógico, de 1874, incluía miles de perros exhibidos desde 1859. El club fijó las reglas de las exposiciones, aprobó los estándares de raza y llevó el registro. Tras Pedigree Dogs Exposed, en 2008, revisó todos los estándares, dejó de registrar cachorros de padres cruzados con sus hijos o entre hermanos, y puso en marcha programas de salud, controles veterinarios en Crufts y su lista Breed Watch de problemas visibles en cada raza."
+          },
+          "wiki": { "en": "The Kennel Club", "es": "The Kennel Club" }
+        },
+        {
+          "id": "bulldog-club",
+          "name": { "en": "The Bulldog Club", "es": "El Bulldog Club" },
+          "at": [-0.1310, 51.5150],
+          "cat": "dog",
+          "type": "institution",
+          "date": "1875",
+          "place": { "en": "London, England", "es": "Londres, Inglaterra" },
+          "country": "GBR",
+          "text": {
+            "en": "One of the first breed clubs, founded in London in 1875; its standard of the ideal Bulldog, with a massive head and a short face, guided breeders for generations.",
+            "es": "Uno de los primeros clubes de raza, fundado en Londres en 1875; su estándar del bulldog ideal, de cabeza enorme y cara corta, guió a los criadores durante generaciones."
+          },
+          "details": {
+            "en": "Earlier bulldog clubs had come and gone; the one founded in 1875 lasted. Its standard, based on one written in the 1860s under the pen name Philo-Kuon, described a dog with a massive skull, a short, upturned face, a broad, undershot jaw and a wide chest, and breeders chased these points. By the 20th century the Bulldog was lower, heavier and flatter-faced than the baiting dog it came from, and its head had grown so large that most puppies are now delivered by Caesarean section.",
+            "es": "Antes hubo clubes de bulldogs que aparecieron y desaparecieron; el fundado en 1875 perduró. Su estándar, basado en uno escrito en la década de 1860 con el seudónimo Philo-Kuon, describía un perro de cráneo enorme, cara corta y respingada, mandíbula ancha y prognata y pecho amplio, y los criadores persiguieron esos rasgos. En el siglo XX el bulldog ya era más bajo, más pesado y de cara más plana que el perro de acoso del que venía, y su cabeza había crecido tanto que hoy la mayoría de los cachorros nacen por cesárea."
+          },
+          "wiki": { "en": "Bulldog", "es": "Bulldog inglés" }
+        },
+        {
+          "id": "bulldog",
+          "name": { "en": "Bulldog", "es": "Bulldog inglés" },
+          "at": [-0.1276, 51.5072],
+          "cat": "dog",
+          "type": "breed",
+          "date": "1875",
+          "place": { "en": "England", "es": "Inglaterra" },
+          "country": "GBR",
+          "text": {
+            "en": "Britain's national dog, bred from the bull-baiting dog into a show breed; its big head, short face and heavy body now bring breathing, skin and birth problems.",
+            "es": "El perro nacional británico, convertido de perro de acoso de toros en raza de exposición; su cabeza grande, su cara corta y su cuerpo pesado le traen problemas respiratorios, de piel y de parto."
+          },
+          "details": {
+            "en": "The modern Bulldog is a gentle companion, a far cry from the dog that held bulls. But the standard's points, pushed to extremes, became health problems: a soft palate too long for a short face, narrow nostrils and windpipe, skin folds that get infected, eyes and joints that fail. A 2010 survey in Britain found that about 86% of Bulldog litters were born by Caesarean section. In 2022 the Royal Veterinary College found that English Bulldogs had about twice the odds of other dogs of having a disorder, and asked for the breed to be redefined toward a longer muzzle and less wrinkled skin.",
+            "es": "El bulldog moderno es un compañero tranquilo, muy lejos del perro que sujetaba toros. Pero los rasgos del estándar, llevados al extremo, se volvieron problemas de salud: un paladar blando demasiado largo para una cara corta, fosas nasales y tráquea estrechas, pliegues de piel que se infectan, ojos y articulaciones que fallan. Una encuesta británica de 2010 halló que cerca del 86 % de las camadas de bulldog nacían por cesárea. En 2022 el Royal Veterinary College comprobó que los bulldogs ingleses tenían el doble de probabilidades que otros perros de sufrir algún trastorno, y pidió redefinir la raza hacia un hocico más largo y una piel con menos arrugas."
+          },
+          "facts": [
+            { "label": { "en": "Litters by Caesarean", "es": "Camadas por cesárea" }, "value": { "en": "About 86% (British survey, 2010)", "es": "Cerca del 86 % (encuesta británica, 2010)" } },
+            { "label": { "en": "Median lifespan", "es": "Vida mediana" }, "value": { "en": "9.8 years (2024 study)", "es": "9,8 años (estudio de 2024)" } }
+          ],
+          "wiki": { "en": "Bulldog", "es": "Bulldog inglés" }
+        }
+      ]
+    },
+    {
+      "date": "1888",
+      "title": { "en": "Long backs, short legs", "es": "Lomos largos, patas cortas" },
+      "text": {
+        "en": "The Dachshund and the Basset Hound were bred low to follow game into burrows and thick cover. Show breeders made them lower and longer, and many suffer slipped discs.",
+        "es": "El dachshund y el basset hound se criaron bajos para seguir a la presa en madrigueras y matorrales. Los criadores de exposición los hicieron más bajos y largos, y muchos sufren hernias de disco."
+      },
+      "details": {
+        "en": "German foresters bred the Dachshund, the 'badger dog', to go underground after badgers and foxes, and French hunters bred bassets, low hounds they could follow on foot. Their short legs come from a kind of dwarfism, chondrodysplasia: in 2009 American scientists traced it to an extra copy of a gene, FGF4, shared by many short-legged breeds, and in 2017 a second copy of the same gene was linked to early wear of the discs between the vertebrae. In Germany a Dachshund club founded in 1888, the Deutscher Teckelklub, kept testing its dogs at work. In the show rings of Britain and America, though, the breeds grew longer, lower and heavier, with chests that nearly brush the ground. About one Dachshund in five develops back disease, sometimes with paralysis of the hind legs. Breed clubs now X-ray young dogs' spines, so that breeders can choose parents with healthier discs.",
+        "es": "Los guardabosques alemanes criaron al dachshund, el «perro tejonero», para meterse bajo tierra tras tejones y zorros, y los cazadores franceses criaron los basset, sabuesos bajos a los que podían seguir a pie. Sus patas cortas vienen de un tipo de enanismo, la condrodisplasia: en 2009 científicos estadounidenses la atribuyeron a una copia extra de un gen, FGF4, compartida por muchas razas de patas cortas, y en 2017 otra copia del mismo gen se vinculó al desgaste precoz de los discos entre las vértebras. En Alemania, un club del dachshund fundado en 1888, el Deutscher Teckelklub, siguió probando a sus perros en el trabajo. En las pistas de exposición de Gran Bretaña y Estados Unidos, en cambio, las razas se volvieron más largas, más bajas y más pesadas, con el pecho casi rozando el suelo. Cerca de uno de cada cinco dachshunds sufre enfermedad de la columna, a veces con parálisis de las patas traseras. Hoy los clubes de raza hacen radiografías de columna a los perros jóvenes para que los criadores elijan padres con discos más sanos."
+      },
+      "camera": { "lon": 4, "lat": 50.5, "zoom": 4.5 },
+      "places": [
+        {
+          "id": "dachshund",
+          "name": { "en": "Dachshund", "es": "Dachshund (perro salchicha)" },
+          "at": [10.4515, 51.1657],
+          "cat": "dog",
+          "type": "breed",
+          "date": "1888",
+          "place": { "en": "Germany", "es": "Alemania" },
+          "country": "DEU",
+          "text": {
+            "en": "Germany's badger dog, bred to go underground; its long back and short legs, exaggerated in the show ring, make slipped discs its commonest disease.",
+            "es": "El perro tejonero de Alemania, criado para meterse bajo tierra; su lomo largo y sus patas cortas, exagerados en las exposiciones, hacen de la hernia de disco su enfermedad más común."
+          },
+          "details": {
+            "en": "The name means 'badger dog' in German. Hunters in the German forests bred short-legged hounds to follow badgers and foxes into their earths, in smooth, long and wire coats and later in three sizes, which German breeders measure around the chest. The breed became a family favourite in Germany and Britain in the 1800s, and Queen Victoria kept several. German hunting clubs still test it at work, but show dogs elsewhere became lower, longer in the body and heavier in front, and disc disease is the breed's main health problem.",
+            "es": "Su nombre significa «perro tejonero» en alemán. Los cazadores de los bosques alemanes criaron sabuesos de patas cortas para seguir a tejones y zorros hasta sus madrigueras, con pelo corto, largo o duro, y más tarde en tres tamaños, que los criadores alemanes miden por el contorno del pecho. En el siglo XIX la raza se volvió favorita de las familias de Alemania y Gran Bretaña, y la reina Victoria tuvo varios. Los clubes de caza alemanes aún lo prueban en el trabajo, pero los perros de exposición de otros países se volvieron más bajos, más largos y más pesados por delante, y la enfermedad de los discos es su principal problema de salud."
+          },
+          "facts": [
+            { "label": { "en": "Back disease", "es": "Enfermedad de columna" }, "value": { "en": "About one dog in five", "es": "Cerca de uno de cada cinco perros" } }
+          ],
+          "wiki": { "en": "Dachshund", "es": "Dachshund" }
+        },
+        {
+          "id": "basset-hound",
+          "name": { "en": "Basset Hound", "es": "Basset hound" },
+          "at": [-1.0, 52.5],
+          "cat": "dog",
+          "type": "breed",
+          "date": "1874",
+          "place": { "en": "England, from French bassets", "es": "Inglaterra, a partir de los basset franceses" },
+          "country": "GBR",
+          "text": {
+            "en": "A French short-legged hound remade in England: heavier, lower, with longer ears and looser skin; its winner failed the first vet checks at Crufts in 2012.",
+            "es": "Un sabueso francés de patas cortas rehecho en Inglaterra: más pesado, más bajo, con orejas más largas y piel más suelta; su ganador no pasó los primeros controles veterinarios de Crufts en 2012."
+          },
+          "details": {
+            "en": "French hunters bred bassets, low hounds that followed hares and rabbits slowly enough for hunters on foot. In 1874 Everett Millais brought one, Model, from France to England, and English breeders later crossed bassets with Bloodhounds. Show breeding then made the Basset Hound ever heavier and lower, with ears that trail on the ground, a deep chest, loose skin and drooping lower eyelids that leave the eye open to infection. At Crufts in 2012 the breed's winner was one of six that failed the new veterinary checks.",
+            "es": "Los cazadores franceses criaron los basset, sabuesos bajos que seguían a liebres y conejos con la lentitud justa para cazadores a pie. En 1874 Everett Millais llevó uno, Model, de Francia a Inglaterra, y más tarde los criadores ingleses cruzaron bassets con sabuesos de San Huberto. La cría de exposición hizo al basset hound cada vez más pesado y bajo, con orejas que arrastran por el suelo, pecho profundo, piel suelta y párpados inferiores caídos que dejan el ojo expuesto a infecciones. En Crufts 2012, el ganador de la raza fue uno de los seis que no pasaron los nuevos controles veterinarios."
+          },
+          "wiki": { "en": "Basset Hound", "es": "Basset hound" }
+        },
+        {
+          "id": "everett-millais",
+          "name": { "en": "Everett Millais", "es": "Everett Millais" },
+          "at": [-0.1870, 51.5010],
+          "cat": "dog",
+          "type": "person",
+          "date": "1874",
+          "life": ["1856", "1897"],
+          "place": { "en": "London, England", "es": "Londres, Inglaterra" },
+          "country": "GBR",
+          "text": {
+            "en": "English breeder who brought the Basset to England in 1874, showed it from 1875 and crossed it with the Bloodhound, shaping the heavier English breed.",
+            "es": "Criador inglés que llevó el basset a Inglaterra en 1874, lo exhibió desde 1875 y lo cruzó con el sabueso de San Huberto, dando forma a la raza inglesa, más pesada."
+          },
+          "details": {
+            "en": "Everett Millais was the eldest son of the painter Sir John Everett Millais. He imported a basset named Model from France in 1874 and showed bassets at Wolverhampton in 1875, which made the breed known in Britain. To bring new blood into the few imported dogs, he crossed bassets with Bloodhounds, and he also experimented with artificial insemination in dogs. His crosses gave the English Basset Hound more bone and more skin, a path later breeders took much further.",
+            "es": "Everett Millais era el hijo mayor del pintor sir John Everett Millais. Importó de Francia un basset llamado Model en 1874 y exhibió bassets en Wolverhampton en 1875, lo que dio a conocer la raza en Gran Bretaña. Para dar sangre nueva a los pocos perros importados, cruzó bassets con sabuesos de San Huberto, y también experimentó con la inseminación artificial en perros. Sus cruces dieron al basset hound inglés más hueso y más piel, un camino que los criadores posteriores llevaron mucho más lejos."
+          },
+          "wiki": { "en": "Everett Millais", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1897",
+      "title": { "en": "Ever flatter faces", "es": "Caras cada vez más planas" },
+      "text": {
+        "en": "Hogarth's pug of 1745 still had a muzzle. Show breeding made the faces of the Pug and the new French Bulldog ever flatter, and many such dogs now struggle to breathe.",
+        "es": "El pug de Hogarth, de 1745, todavía tenía hocico. La cría de exposición hizo cada vez más planas las caras del pug y del nuevo bulldog francés, y hoy a muchos de estos perros les cuesta respirar."
+      },
+      "details": {
+        "en": "Short-faced dogs had long been kept in China, and Dutch traders brought the Pug to Europe. In William Hogarth's self-portrait of 1745 his pug Trump has a short but clear muzzle. In the 1800s fanciers in Paris made the French Bulldog from small bulldogs brought over by lace makers from Nottingham, and in 1897 Americans founded a club to defend its upright 'bat ears' after the Westminster show had favoured folded ones. Standards asked for ever shorter faces. But shortening the skull does not shrink the soft parts inside it: the soft palate, the tongue and the folds of the nose crowd a smaller space, and the nostrils are pinched. The result is brachycephalic obstructive airway syndrome: snoring, gasping, overheating, collapse after exercise, and trouble sleeping. Studies at the University of Cambridge have found breathing problems in a large share of Pugs, French Bulldogs and Bulldogs, many of them in dogs whose owners thought their snoring was normal.",
+        "es": "En China se criaban desde hacía mucho perros de cara corta, y los comerciantes holandeses llevaron el pug a Europa. En el autorretrato de William Hogarth de 1745, su pug Trump tiene un hocico corto pero bien marcado. En el siglo XIX, aficionados de París crearon el bulldog francés a partir de pequeños bulldogs llevados por encajeros de Nottingham, y en 1897 los estadounidenses fundaron un club para defender sus orejas erguidas «de murciélago», después de que la exposición de Westminster prefiriera las orejas plegadas. Los estándares pedían caras cada vez más cortas. Pero acortar el cráneo no achica las partes blandas que hay dentro: el paladar blando, la lengua y los pliegues de la nariz se apretujan en menos espacio, y las fosas nasales quedan estrechas. El resultado es el síndrome obstructivo de las vías respiratorias de los braquicéfalos: ronquidos, jadeos, golpes de calor, desmayos tras el ejercicio y problemas para dormir. Estudios de la Universidad de Cambridge han encontrado problemas respiratorios en una gran parte de los pugs, bulldogs franceses y bulldogs, muchas veces en perros cuyos dueños creían normales sus ronquidos."
+      },
+      "camera": { "lon": 10, "lat": 38, "zoom": 2 },
+      "moves": [
+        {
+          "side": "flat",
+          "by": "sea",
+          "icon": "⛵",
+          "label": { "en": "The Pug to Holland (1500s–1600s)", "es": "El pug a Holanda (siglos XVI–XVII)" },
+          "path": [[113.26, 23.12], [113.55, 22.1], [112, 18], [109.5, 11], [108, 4], [107.1, -2.2], [106.4, -5.2], [105.4, -6.2], [104.5, -7.5], [95, -15], [70, -28], [40, -37], [20, -36.5], [10, -28], [0, -10], [-15, 5], [-22, 22], [-14, 38], [-8, 45], [-5.6, 48.6], [-1.5, 50.2], [1.4, 50.9], [3.2, 51.6], [4.3, 52.3], [4.55, 52.47], [4.9, 52.37]]
+        },
+        {
+          "side": "flat",
+          "label": { "en": "Nottingham lace makers to France (1800s)", "es": "Los encajeros de Nottingham a Francia (siglo XIX)" },
+          "path": [[-1.15, 52.95], [-0.6, 52.2], [0.1, 51.6], [1.3, 51.13], [1.86, 50.95], [2.3, 50.3], [2.35, 48.86]]
+        },
+        {
+          "side": "flat",
+          "by": "sea",
+          "icon": "🚢",
+          "label": { "en": "French Bulldogs to New York (1890s)", "es": "Los bulldogs franceses a Nueva York (década de 1890)" },
+          "path": [[0.1, 49.48], [-1, 49.8], [-5.5, 49.3], [-30, 45], [-60, 41.5], [-73.8, 40.45], [-74.03, 40.61], [-74.01, 40.70]]
+        }
+      ],
+      "places": [
+        {
+          "id": "the-painter-and-his-pug",
+          "name": { "en": "The Painter and his Pug", "es": "El pintor y su pug" },
+          "at": [-0.1275, 51.4910],
+          "cat": "dog",
+          "type": "work",
+          "date": "1745",
+          "place": { "en": "Tate Britain, London", "es": "Tate Britain, Londres" },
+          "country": "GBR",
+          "by": { "en": "William Hogarth", "es": "William Hogarth" },
+          "text": {
+            "en": "Hogarth's 1745 self-portrait with his pug Trump, whose muzzle is far longer than a modern Pug's: a picture often used to show how the breed changed.",
+            "es": "El autorretrato de Hogarth de 1745 con su pug Trump, cuyo hocico es mucho más largo que el de un pug actual: una imagen muy usada para mostrar cuánto cambió la raza."
+          },
+          "details": {
+            "en": "William Hogarth painted himself in an oval frame resting on volumes of Shakespeare, Milton and Swift, with his pug Trump sitting in front. Hogarth was fond of pugs, and people joked about the likeness between the painter and his dog. Trump is a sturdy, long-legged little dog whose short muzzle still sticks out clearly from his face. Today's show Pug has almost no muzzle, a rounder skull, larger and more prominent eyes and a deep fold of skin over the nose.",
+            "es": "William Hogarth se pintó dentro de un marco ovalado apoyado sobre libros de Shakespeare, Milton y Swift, con su pug Trump sentado delante. A Hogarth le encantaban los pugs, y la gente bromeaba sobre el parecido entre el pintor y su perro. Trump es un perrito robusto y de patas largas, cuyo hocico corto todavía sobresale bien de la cara. El pug de exposición actual casi no tiene hocico, tiene el cráneo más redondo, los ojos más grandes y saltones y un pliegue profundo de piel sobre la nariz."
+          },
+          "wiki": { "en": "The Painter and his Pug", "es": "" }
+        },
+        {
+          "id": "pug",
+          "name": { "en": "Pug", "es": "Pug (carlino)" },
+          "at": [116.3972, 39.9163],
+          "cat": "dog",
+          "type": "breed",
+          "date": "1600",
+          "place": { "en": "China, then the Netherlands and England", "es": "China, y luego Países Bajos e Inglaterra" },
+          "country": "CHN",
+          "text": {
+            "en": "An old short-faced breed of China, brought to Europe by Dutch traders; bred ever flatter, it now has some of the worst breathing and eye problems of any dog.",
+            "es": "Una antigua raza china de cara corta, llevada a Europa por comerciantes holandeses; criada cada vez más plana, hoy tiene algunos de los peores problemas respiratorios y oculares de todos los perros."
+          },
+          "details": {
+            "en": "Small, short-muzzled dogs were kept in China for centuries, and by the 1500s and 1600s Dutch traders were bringing them to Europe, where the Pug became the dog of the House of Orange. Show breeding from the 1800s shortened the face further and made the eyes larger and rounder. A 2022 study by the Royal Veterinary College found that Pugs had nearly twice the odds of other dogs of having a disorder in a year, above all breathing problems, eye ulcers and skin-fold infections, and concluded that the Pug could no longer be considered a typical dog from a health point of view.",
+            "es": "En China se criaron durante siglos perros pequeños de hocico corto, y en los siglos XVI y XVII los comerciantes holandeses ya los llevaban a Europa, donde el pug se volvió el perro de la casa de Orange. Desde el siglo XIX, la cría de exposición acortó aún más la cara y agrandó y redondeó los ojos. Un estudio del Royal Veterinary College de 2022 halló que los pugs tenían casi el doble de probabilidades que otros perros de sufrir un trastorno en un año, sobre todo problemas respiratorios, úlceras en los ojos e infecciones en los pliegues de la piel, y concluyó que, en cuanto a su salud, el pug ya no podía considerarse un perro típico."
+          },
+          "wiki": { "en": "Pug", "es": "Pug" }
+        },
+        {
+          "id": "french-bulldog",
+          "name": { "en": "French Bulldog", "es": "Bulldog francés" },
+          "at": [2.3522, 48.8566],
+          "cat": "dog",
+          "type": "breed",
+          "date": "1880",
+          "place": { "en": "Paris, France", "es": "París, Francia" },
+          "country": "FRA",
+          "text": {
+            "en": "Made in Paris from small English bulldogs brought by Nottingham lace makers; now one of the world's most popular dogs, and one of the least healthy.",
+            "es": "Creado en París a partir de pequeños bulldogs ingleses llevados por encajeros de Nottingham; hoy es uno de los perros más populares del mundo, y uno de los menos sanos."
+          },
+          "details": {
+            "en": "In the 1800s lace makers from Nottingham who moved to northern France took toy bulldogs with them, and in Paris these were bred into the bouledogue français, a favourite of shopkeepers, coachmen and artists. Americans took up the breed in the 1890s and fixed its upright bat ears. Its popularity soared after 2010, in Britain and in the United States. Its flat face, narrow nostrils and screw tail bring breathing problems, spinal deformities and skin disease; most puppies are born by Caesarean section, and a 2024 study gave a median lifespan of 9.8 years.",
+            "es": "En el siglo XIX, los encajeros de Nottingham que se mudaron al norte de Francia llevaron consigo bulldogs miniatura, y en París se convirtieron en el bouledogue français, favorito de tenderos, cocheros y artistas. Los estadounidenses adoptaron la raza en la década de 1890 y fijaron sus orejas erguidas de murciélago. Su popularidad se disparó después de 2010, en Gran Bretaña y en Estados Unidos. Su cara plana, sus fosas nasales estrechas y su cola en tirabuzón le traen problemas respiratorios, deformaciones de la columna y enfermedades de la piel; la mayoría de los cachorros nacen por cesárea, y un estudio de 2024 calculó su vida mediana en 9,8 años."
+          },
+          "wiki": { "en": "French Bulldog", "es": "Bulldog francés" }
+        },
+        {
+          "id": "french-bull-dog-club-of-america",
+          "name": { "en": "French Bull Dog Club of America", "es": "French Bull Dog Club of America" },
+          "at": [-73.9857, 40.7484],
+          "cat": "dog",
+          "type": "institution",
+          "date": "1897",
+          "place": { "en": "New York, United States", "es": "Nueva York, Estados Unidos" },
+          "country": "USA",
+          "text": {
+            "en": "Founded in New York in 1897 to defend the French Bulldog's upright 'bat ears', which it wrote into the breed's standard.",
+            "es": "Fundado en Nueva York en 1897 para defender las orejas erguidas «de murciélago» del bulldog francés, que incluyó en el estándar de la raza."
+          },
+          "details": {
+            "en": "When the judging at the Westminster show of 1897 favoured French Bulldogs with folded 'rose' ears, like the English Bulldog's, American fanciers formed their own club and wrote a standard that asked for bat ears. In 1898 they held a show for the breed at the Waldorf-Astoria hotel. The bat ear won, and it is now the mark of the breed everywhere: an early example of a club deciding by vote what a breed should look like.",
+            "es": "Cuando los jueces de la exposición de Westminster de 1897 favorecieron a bulldogs franceses de orejas plegadas «en rosa», como las del bulldog inglés, los aficionados estadounidenses formaron su propio club y escribieron un estándar que exigía orejas de murciélago. En 1898 organizaron una exposición de la raza en el hotel Waldorf-Astoria. La oreja de murciélago ganó y hoy es la marca de la raza en todo el mundo: un ejemplo temprano de un club que decidía por votación cómo debía verse una raza."
+          },
+          "wiki": { "en": "French Bulldog", "es": "Bulldog francés" }
+        },
+        {
+          "id": "westminster-dog-show",
+          "name": { "en": "The Westminster Kennel Club Dog Show", "es": "La exposición del Westminster Kennel Club" },
+          "at": [-73.9874, 40.7427],
+          "cat": "dog",
+          "type": "event",
+          "date": "1877-05-08",
+          "place": { "en": "New York, United States", "es": "Nueva York, Estados Unidos" },
+          "country": "USA",
+          "text": {
+            "en": "America's best-known dog show, held in New York since 1877; in 1897 its judging of the French Bulldog's ears split the breed's fanciers.",
+            "es": "La exposición canina más famosa de Estados Unidos, celebrada en Nueva York desde 1877; en 1897 su juicio sobre las orejas del bulldog francés dividió a los aficionados de la raza."
+          },
+          "details": {
+            "en": "The Westminster Kennel Club, named after the hotel where its sporting founders met, held its first show at Gilmore's Garden in May 1877. It became the country's most famous show and was held at Madison Square Garden for well over a century. Like Crufts, it judges dogs against their breed standards, and like Crufts it has been criticised for rewarding exaggerated looks.",
+            "es": "El Westminster Kennel Club, llamado así por el hotel donde se reunían sus fundadores, aficionados a la caza, celebró su primera exposición en el Gilmore's Garden en mayo de 1877. Se convirtió en la exposición más famosa del país y se celebró en el Madison Square Garden durante más de un siglo. Como Crufts, juzga a los perros según los estándares de su raza y, como Crufts, ha sido criticada por premiar rasgos exagerados."
+          },
+          "wiki": { "en": "Westminster Kennel Club Dog Show", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1928",
+      "title": { "en": "A dog from old paintings", "es": "Un perro salido de cuadros antiguos" },
+      "text": {
+        "en": "From 1926 an American, Roswell Eldridge, offered a prize at Crufts for spaniels with the longer noses of old paintings. The Cavalier was born, with a skull too small and a weak heart.",
+        "es": "Desde 1926, el estadounidense Roswell Eldridge ofreció un premio en Crufts a los spaniels con el hocico más largo de los cuadros antiguos. Así nació el cavalier, con un cráneo demasiado chico y un corazón débil."
+      },
+      "details": {
+        "en": "The toy spaniels painted with Charles II in the 1600s had a pointed muzzle. By the 1900s show breeding had turned the King Charles Spaniel into a flat-faced dog with a domed head. In 1926 Roswell Eldridge, an American visitor, offered prizes of £25 at Crufts for five years for 'Blenheim spaniels of the old type, as shown in pictures of Charles II's time'. Breeders searched out long-nosed puppies, and in 1928 they founded the Cavalier King Charles Spaniel Club; The Kennel Club recognised the Cavalier as a breed of its own in 1945. It was built from very few dogs, and their genes still show it. Most Cavaliers develop mitral valve disease, a heart condition, often by middle age. Many have a skull too small for the brain, which is pushed toward the spinal canal and can cause syringomyelia: fluid-filled cavities in the spinal cord that may bring severe pain.",
+        "es": "Los spaniels miniatura pintados junto a Carlos II en el siglo XVII tenían el hocico puntiagudo. Hacia 1900, la cría de exposición había convertido al King Charles spaniel en un perro de cara plana y cabeza abombada. En 1926, Roswell Eldridge, un visitante estadounidense, ofreció en Crufts premios de 25 libras durante cinco años para los «spaniels Blenheim del tipo antiguo, como se ven en los cuadros de la época de Carlos II». Los criadores buscaron cachorros de hocico largo y en 1928 fundaron el Cavalier King Charles Spaniel Club; The Kennel Club reconoció al cavalier como raza propia en 1945. Se formó a partir de muy pocos perros, y sus genes todavía lo muestran. La mayoría de los cavaliers desarrollan enfermedad de la válvula mitral, una afección del corazón, muchas veces ya en la edad media. Muchos tienen un cráneo demasiado chico para el cerebro, que es empujado hacia el canal de la médula y puede causar siringomielia: cavidades llenas de líquido en la médula espinal que pueden provocar dolores intensos."
+      },
+      "camera": { "lon": -0.6, "lat": 51.6, "zoom": 7 },
+      "places": [
+        {
+          "id": "king-charles-spaniel",
+          "name": { "en": "King Charles Spaniel", "es": "King Charles spaniel" },
+          "at": [-0.1419, 51.5045],
+          "cat": "dog",
+          "type": "breed",
+          "date": "1660",
+          "place": { "en": "England", "es": "Inglaterra" },
+          "country": "GBR",
+          "text": {
+            "en": "The toy spaniel of the Stuart kings, bred in Victorian times into a flat-faced dog with a domed skull; the old type was later revived as the Cavalier.",
+            "es": "El spaniel miniatura de los reyes Estuardo, convertido en la época victoriana en un perro de cara plana y cráneo abombado; el tipo antiguo se recuperó después como cavalier."
+          },
+          "details": {
+            "en": "Small spaniels were court favourites in Tudor and Stuart England, and Charles II was so fond of them that they took his name. In the 1800s breeders favoured a rounder head, a shorter face and an upturned nose, and the breed came to look much like a long-coated Pug. Called the English Toy Spaniel in the United States, it is now rare in Britain, overshadowed by the Cavalier, and it shares the heart and skull problems of its cousin as well as those of other flat-faced dogs.",
+            "es": "Los spaniels pequeños eran favoritos de la corte en la Inglaterra de los Tudor y los Estuardo, y Carlos II los quería tanto que tomaron su nombre. En el siglo XIX los criadores prefirieron una cabeza más redonda, una cara más corta y una nariz respingada, y la raza llegó a parecer un pug de pelo largo. Llamado English Toy Spaniel en Estados Unidos, hoy es raro en Gran Bretaña, eclipsado por el cavalier, y comparte los problemas de corazón y de cráneo de su primo, además de los de otros perros de cara plana."
+          },
+          "wiki": { "en": "King Charles Spaniel", "es": "Toy spaniel inglés" }
+        },
+        {
+          "id": "cavalier-king-charles-spaniel",
+          "name": { "en": "Cavalier King Charles Spaniel", "es": "Cavalier King Charles spaniel" },
+          "at": [-0.1063, 51.5372],
+          "cat": "dog",
+          "type": "breed",
+          "date": "1928",
+          "place": { "en": "London, England", "es": "Londres, Inglaterra" },
+          "country": "GBR",
+          "text": {
+            "en": "The 'old type' King Charles Spaniel revived from 1928; a gentle companion, but most develop heart disease and many have a skull too small for the brain.",
+            "es": "El King Charles spaniel «del tipo antiguo», recuperado desde 1928; un compañero dulce, pero la mayoría sufre del corazón y muchos tienen un cráneo demasiado chico para el cerebro."
+          },
+          "details": {
+            "en": "Breeders shaped the Cavalier from long-nosed puppies born to King Charles Spaniels, and a dog called Ann's Son became the model for its standard. Rebuilt from a handful of dogs, it became one of Britain's favourite pets after the 1950s. Most Cavaliers develop mitral valve disease, and in one British study about seven in ten had syringomyelia on MRI scans by the age of six. Pedigree Dogs Exposed made the breed its leading example in 2008, and in 2022 a Norwegian court ruled that breeding it as before broke the country's welfare law.",
+            "es": "Los criadores formaron el cavalier a partir de cachorros de hocico largo nacidos de King Charles spaniels, y un perro llamado Ann's Son fue el modelo de su estándar. Rehecho a partir de un puñado de perros, después de la década de 1950 se volvió una de las mascotas favoritas de Gran Bretaña. La mayoría de los cavaliers desarrolla enfermedad de la válvula mitral, y en un estudio británico cerca de siete de cada diez tenían siringomielia en resonancias magnéticas a los seis años. Pedigree Dogs Exposed lo puso como ejemplo principal en 2008, y en 2022 un tribunal noruego dictaminó que criarlo como hasta entonces violaba la ley de bienestar animal del país."
+          },
+          "facts": [
+            { "label": { "en": "Club founded", "es": "Fundación del club" }, "value": { "en": "1928, at Crufts", "es": "1928, en Crufts" } },
+            { "label": { "en": "Recognised by The Kennel Club", "es": "Reconocido por The Kennel Club" }, "value": { "en": "1945", "es": "1945" } }
+          ],
+          "wiki": { "en": "Cavalier King Charles Spaniel", "es": "Cavalier King Charles spaniel" }
+        },
+        {
+          "id": "crufts",
+          "name": { "en": "Crufts", "es": "Crufts" },
+          "at": [-0.1056, 51.5376],
+          "cat": "dog",
+          "type": "event",
+          "date": "1891",
+          "place": { "en": "Islington, London (since 1991 Birmingham)", "es": "Islington, Londres (desde 1991, Birmingham)" },
+          "country": "GBR",
+          "text": {
+            "en": "Charles Cruft's dog show, first held in London in 1891 and now near Birmingham; its prizes helped shape breeds, and since 2008 it has faced hard questions about their health.",
+            "es": "La exposición canina de Charles Cruft, celebrada por primera vez en Londres en 1891 y hoy cerca de Birmingham; sus premios ayudaron a moldear las razas, y desde 2008 enfrenta preguntas duras sobre su salud."
+          },
+          "details": {
+            "en": "Charles Cruft, a salesman of dog biscuits, ran his first show under his own name at the Royal Agricultural Hall in Islington in 1891. After his death The Kennel Club took it over, and since 1991 it has been held at the National Exhibition Centre near Birmingham, with more than 20 000 dogs. It was at Crufts that Roswell Eldridge offered his prize for old-type spaniels in 1926. After Pedigree Dogs Exposed the BBC stopped broadcasting it, and from 2012 vets checked the winners of breeds with known problems before they could compete for Best in Show.",
+            "es": "Charles Cruft, vendedor de galletas para perros, organizó la primera exposición con su nombre en el Royal Agricultural Hall de Islington en 1891. Tras su muerte la tomó The Kennel Club, y desde 1991 se celebra en el National Exhibition Centre, cerca de Birmingham, con más de 20 000 perros. Fue en Crufts donde Roswell Eldridge ofreció en 1926 su premio para los spaniels del tipo antiguo. Tras Pedigree Dogs Exposed, la BBC dejó de transmitirla, y desde 2012 los veterinarios revisan a los ganadores de las razas con problemas conocidos antes de que puedan competir por el premio al mejor de la exposición."
+          },
+          "wiki": { "en": "Crufts", "es": "Crufts" }
+        },
+        {
+          "id": "cavalier-king-charles-spaniel-club",
+          "name": { "en": "The Cavalier King Charles Spaniel Club", "es": "El Cavalier King Charles Spaniel Club" },
+          "at": [-0.1068, 51.5368],
+          "cat": "dog",
+          "type": "institution",
+          "date": "1928",
+          "place": { "en": "Crufts, Islington, London", "es": "Crufts, Islington, Londres" },
+          "country": "GBR",
+          "text": {
+            "en": "Founded at Crufts in 1928 by breeders of the 'old type' spaniel; it wrote the Cavalier's standard, taking the dog Ann's Son as its model.",
+            "es": "Fundado en Crufts en 1928 por criadores del spaniel «del tipo antiguo»; escribió el estándar del cavalier, con el perro Ann's Son como modelo."
+          },
+          "details": {
+            "en": "Roswell Eldridge died a month before the 1928 show and never saw the breed he had inspired. The new club chose the word 'Cavalier' to set its dogs apart from the flat-faced King Charles, and agreed that the dogs should be shown with no trimming, as in the old paintings. The breed grew slowly until The Kennel Club gave it its own register in 1945.",
+            "es": "Roswell Eldridge murió un mes antes de la exposición de 1928 y no llegó a ver la raza que había inspirado. El nuevo club eligió la palabra «Cavalier» para distinguir a sus perros del King Charles de cara plana, y acordó que se exhibieran sin recortar el pelo, como en los cuadros antiguos. La raza creció despacio hasta que The Kennel Club le dio su propio registro en 1945."
+          },
+          "wiki": { "en": "Cavalier King Charles Spaniel", "es": "Cavalier King Charles spaniel" }
+        }
+      ]
+    },
+    {
+      "date": "1973",
+      "title": { "en": "Mending the Dalmatian", "es": "Reparar al dálmata" },
+      "text": {
+        "en": "Every purebred Dalmatian carried a gene that can cause bladder stones. In 1973 the geneticist Robert Schaible crossed a Dalmatian with a Pointer to bring the healthy gene back.",
+        "es": "Todos los dálmatas de raza pura tenían un gen que puede causar cálculos en la vejiga. En 1973 el genetista Robert Schaible cruzó un dálmata con un pointer para recuperar el gen sano."
+      },
+      "details": {
+        "en": "Dalmatians pass uric acid into their urine instead of breaking it down, and its crystals can form stones that block the bladder, above all in males. Because breeders had bred only from Dalmatians, the faulty gene had spread to every purebred dog: there was no healthy Dalmatian left to breed from. In 1973 Robert Schaible, an American geneticist, mated a Dalmatian to a Pointer, a short-coated dog of similar build, and then bred the puppies back to Dalmatians, generation after generation, keeping those with normal uric acid. After a few generations the dogs looked like any other Dalmatian. The American Kennel Club registered two of them in 1981, but stopped after Dalmatian breeders objected that they were not pure. In 2008 scientists at the University of California, Davis, found the gene, SLC2A9. Britain's Kennel Club accepted the low-uric-acid Dalmatians in 2010 and the American Kennel Club in 2011: a rare case of a closed breed opened for its health.",
+        "es": "Los dálmatas eliminan el ácido úrico por la orina en lugar de descomponerlo, y sus cristales pueden formar cálculos que tapan la vejiga, sobre todo en los machos. Como los criadores solo cruzaban dálmatas entre sí, el gen defectuoso se había extendido a todos los perros de raza pura: no quedaba ningún dálmata sano con el cual criar. En 1973 Robert Schaible, un genetista estadounidense, cruzó un dálmata con un pointer, un perro de pelo corto y de complexión parecida, y luego volvió a cruzar a los cachorros con dálmatas, generación tras generación, quedándose con los que tenían el ácido úrico normal. Tras unas pocas generaciones, los perros se veían como cualquier otro dálmata. El American Kennel Club registró dos en 1981, pero se detuvo cuando los criadores de dálmatas objetaron que no eran puros. En 2008, científicos de la Universidad de California en Davis encontraron el gen, SLC2A9. The Kennel Club británico aceptó a los dálmatas de ácido úrico bajo en 2010, y el American Kennel Club en 2011: un caso raro de una raza cerrada que se abrió por su salud."
+      },
+      "camera": { "lon": -40, "lat": 45, "zoom": 2.5 },
+      "places": [
+        {
+          "id": "dalmatian",
+          "name": { "en": "Dalmatian", "es": "Dálmata" },
+          "at": [16.4402, 43.5081],
+          "cat": "dog",
+          "type": "breed",
+          "date": "1790",
+          "place": { "en": "Named after Dalmatia, Croatia; shaped in England", "es": "Su nombre viene de Dalmacia, Croacia; se formó en Inglaterra" },
+          "country": "HRV",
+          "text": {
+            "en": "The spotted carriage dog, named after Dalmatia but shaped in England; every purebred dog came to carry a gene for urinary stones.",
+            "es": "El perro moteado de los carruajes, con nombre de Dalmacia pero formado en Inglaterra; todos los perros de raza pura llegaron a portar un gen de cálculos urinarios."
+          },
+          "details": {
+            "en": "Spotted dogs appear in Croatian church paintings of the 1700s, and the breed takes its name from Dalmatia on the Adriatic coast, but it was in England that it became the carriage dog, trotting beside coaches and horses, and in America the dog of the fire stations. Breed clubs of the 1890s fixed its standard: round, separate black or liver spots on a white coat. Besides the uric acid fault, the white coat brings deafness: a large share of Dalmatians are deaf in one or both ears.",
+            "es": "Los perros moteados aparecen en pinturas de iglesias croatas del siglo XVIII, y la raza toma su nombre de Dalmacia, en la costa del Adriático, pero fue en Inglaterra donde se volvió el perro de los carruajes, trotando junto a coches y caballos, y en Estados Unidos el perro de los cuarteles de bomberos. Los clubes de raza de la década de 1890 fijaron su estándar: manchas redondas y separadas, negras o hígado, sobre un pelaje blanco. Además del defecto del ácido úrico, el pelaje blanco trae sordera: una gran parte de los dálmatas es sorda de uno o de los dos oídos."
+          },
+          "wiki": { "en": "Dalmatian dog", "es": "Dálmata (perro)" }
+        },
+        {
+          "id": "pointer",
+          "name": { "en": "Pointer", "es": "Pointer inglés" },
+          "at": [-1.5, 53.0],
+          "cat": "dog",
+          "type": "breed",
+          "date": "1700",
+          "place": { "en": "England", "es": "Inglaterra" },
+          "country": "GBR",
+          "text": {
+            "en": "The English bird dog that freezes and points at hidden game; in 1973 one Pointer gave the Dalmatian back the healthy gene it had lost.",
+            "es": "El perro de aves inglés que se queda inmóvil señalando la presa escondida; en 1973 un pointer le devolvió al dálmata el gen sano que había perdido."
+          },
+          "details": {
+            "en": "The Pointer was shaped in Britain in the 1700s from old Spanish pointers and other hounds, to stand rigid with its nose toward hidden game birds. Robert Schaible chose it for the Dalmatian cross because it is a short-coated dog of similar size and build, and because its uric acid is normal. That single cross, diluted generation after generation, is in the pedigree of every low-uric-acid Dalmatian today.",
+            "es": "El pointer se formó en Gran Bretaña en el siglo XVIII a partir de viejos perros de muestra españoles y otros sabuesos, para quedarse rígido con la nariz apuntando a las aves escondidas. Robert Schaible lo eligió para el cruce con el dálmata porque es un perro de pelo corto, de tamaño y complexión parecidos, y porque su ácido úrico es normal. Ese único cruce, diluido generación tras generación, está en el pedigrí de todos los dálmatas de ácido úrico bajo de hoy."
+          },
+          "wiki": { "en": "Pointer (dog breed)", "es": "Pointer inglés" }
+        },
+        {
+          "id": "dalmatian-backcross-project",
+          "name": { "en": "The Dalmatian–Pointer backcross", "es": "La retrocruza dálmata–pointer" },
+          "at": [-86.1581, 39.7684],
+          "cat": "dog",
+          "type": "event",
+          "date": "1973",
+          "place": { "en": "United States", "es": "Estados Unidos" },
+          "country": "USA",
+          "text": {
+            "en": "Robert Schaible's 1973 cross of a Dalmatian with a Pointer, bred back to Dalmatians for generations, gave Dalmatians free of the gene for urinary stones.",
+            "es": "El cruce de 1973 de Robert Schaible entre un dálmata y un pointer, retrocruzado con dálmatas durante generaciones, dio dálmatas libres del gen de los cálculos urinarios."
+          },
+          "details": {
+            "en": "Schaible's dogs were known as low-uric-acid, or LUA, Dalmatians. For decades many breeders refused them, arguing that a drop of Pointer blood made them impure, while their supporters argued that a breed whose every member carried the same disease had no other way out. The test for the gene found in 2008 settled what each dog carried, and the kennel clubs' acceptance in 2010 and 2011 opened the way for other breeds to consider careful outcrosses.",
+            "es": "Los perros de Schaible se conocieron como dálmatas de ácido úrico bajo, o LUA. Durante décadas muchos criadores los rechazaron con el argumento de que una gota de sangre de pointer los hacía impuros, mientras sus defensores sostenían que una raza en la que todos portaban la misma enfermedad no tenía otra salida. La prueba del gen hallado en 2008 mostró qué llevaba cada perro, y la aceptación de los kennel clubs en 2010 y 2011 abrió el camino para que otras razas consideraran cruces cuidadosos con perros de fuera."
+          },
+          "wiki": { "en": "Dalmatian dog", "es": "Dálmata (perro)" }
+        }
+      ]
+    },
+    {
+      "date": "1991-07-25",
+      "title": { "en": "Banned for their breed", "es": "Prohibidos por su raza" },
+      "text": {
+        "en": "After a run of attacks, Britain's Dangerous Dogs Act of 1991 banned four types: the pit bull terrier, the Tosa, the Dogo Argentino and the Fila Brasileiro.",
+        "es": "Tras una serie de ataques, la Ley de Perros Peligrosos británica de 1991 prohibió cuatro tipos: el pit bull terrier, el tosa, el dogo argentino y el fila brasileiro."
+      },
+      "details": {
+        "en": "Pit bull terriers, bred in America from the fighting dogs of Britain and Ireland, became fashionable in British cities in the 1980s. After a run of attacks in 1991, among them one that badly injured six-year-old Rucksana Khan in Bradford, Parliament passed the Dangerous Dogs Act in a few weeks. It banned owning, breeding, selling or giving away four types bred for fighting or guarding: the pit bull terrier, the Japanese Tosa, the Dogo Argentino and the Fila Brasileiro. Dogs already owned could be kept only on a register of exempted dogs, neutered, muzzled and on a lead in public. Because a 'type' is judged by its looks and measurements, not by its pedigree, many dogs have been seized for their appearance. Germany's states, Denmark, Ontario and many other places passed similar lists, while vets and welfare charities argued that a dog's behaviour depends more on how it is raised and kept than on its breed.",
+        "es": "Los pit bull terriers, criados en Estados Unidos a partir de los perros de pelea de Gran Bretaña e Irlanda, se pusieron de moda en las ciudades británicas en la década de 1980. Tras una serie de ataques en 1991, entre ellos uno que hirió gravemente a Rucksana Khan, una niña de seis años, en Bradford, el Parlamento aprobó en pocas semanas la Ley de Perros Peligrosos. Prohibió tener, criar, vender o regalar cuatro tipos criados para pelear o vigilar: el pit bull terrier, el tosa japonés, el dogo argentino y el fila brasileiro. Los perros que ya tenían dueño solo podían conservarse inscritos en un registro de perros exentos, castrados, con bozal y con correa en público. Como un «tipo» se juzga por su aspecto y sus medidas, y no por su pedigrí, muchos perros han sido confiscados por su apariencia. Los estados de Alemania, Dinamarca, Ontario y muchos otros lugares aprobaron listas parecidas, mientras veterinarios y organizaciones de bienestar animal sostenían que la conducta de un perro depende más de cómo se lo cría y se lo cuida que de su raza."
+      },
+      "camera": { "lon": -20, "lat": 20, "zoom": 1.6 },
+      "moves": [
+        {
+          "side": "bully",
+          "by": "sea",
+          "icon": "🚢",
+          "label": { "en": "Fighting dogs to America (1800s)", "es": "Los perros de pelea a Estados Unidos (siglo XIX)" },
+          "path": [[-2.99, 53.4], [-3.4, 53.6], [-4.6, 53.8], [-5.6, 53.3], [-6.2, 52.2], [-8, 51.3], [-20, 50], [-50, 44], [-66, 40.8], [-73.8, 40.45], [-74.03, 40.61], [-74.01, 40.70]]
+        },
+        {
+          "side": "bully",
+          "by": "air",
+          "icon": "✈️",
+          "label": { "en": "Pit bulls to Britain (1980s)", "es": "Los pit bulls a Gran Bretaña (década de 1980)" },
+          "path": [[-73.78, 40.64], [-0.45, 51.47]]
+        }
+      ],
+      "places": [
+        {
+          "id": "dangerous-dogs-act-1991",
+          "name": { "en": "Dangerous Dogs Act 1991", "es": "Ley de Perros Peligrosos de 1991" },
+          "at": [-0.1252, 51.4990],
+          "cat": "dog",
+          "type": "event",
+          "date": "1991-07-25",
+          "place": { "en": "Westminster, London", "es": "Westminster, Londres" },
+          "country": "GBR",
+          "text": {
+            "en": "British law of 1991 that banned four types of dog by their looks and made a dog dangerously out of control a crime; the XL Bully was added in 2023.",
+            "es": "Ley británica de 1991 que prohibió cuatro tipos de perro por su apariencia y convirtió en delito tener un perro peligrosamente fuera de control; el XL Bully se añadió en 2023."
+          },
+          "details": {
+            "en": "The act was drafted and passed in weeks, under pressure from newspapers after a summer of attacks, and it has been criticised ever since as rushed. Its second part, which makes it a crime to let any dog be dangerously out of control, applies to every breed. Its list of banned types grew only once, in 2023, with the XL Bully. Courts decide whether a dog is of a banned type by comparing its looks with a written description, which is why owners have fought long cases over dogs with no fighting past.",
+            "es": "La ley se redactó y aprobó en semanas, bajo la presión de los diarios tras un verano de ataques, y desde entonces se la critica por apresurada. Su segunda parte, que castiga dejar a cualquier perro peligrosamente fuera de control, se aplica a todas las razas. Su lista de tipos prohibidos solo creció una vez, en 2023, con el XL Bully. Los tribunales deciden si un perro pertenece a un tipo prohibido comparando su aspecto con una descripción escrita, por eso algunos dueños han librado largos juicios por perros sin ningún pasado de pelea."
+          },
+          "wiki": { "en": "Dangerous Dogs Act 1991", "es": "" }
+        },
+        {
+          "id": "tosa",
+          "name": { "en": "Tosa", "es": "Tosa" },
+          "at": [133.5311, 33.5597],
+          "cat": "dog",
+          "type": "breed",
+          "date": "1872",
+          "place": { "en": "Kōchi (old Tosa province), Shikoku, Japan", "es": "Kōchi (antigua provincia de Tosa), Shikoku, Japón" },
+          "country": "JPN",
+          "text": {
+            "en": "Japan's fighting mastiff, bred in Tosa on Shikoku from local dogs crossed with Western breeds in the late 1800s; banned in Britain since 1991.",
+            "es": "El mastín de pelea de Japón, criado en Tosa, en Shikoku, a partir de perros locales cruzados con razas occidentales a fines del siglo XIX; prohibido en Gran Bretaña desde 1991."
+          },
+          "details": {
+            "en": "Dog fighting was an old tradition in the Tosa domain. From the late 1800s Japanese breeders crossed the local fighting dogs with Mastiffs, Bulldogs, Great Danes, St Bernards and others brought by Westerners, to make a bigger, heavier fighter that fights in silence under rules like those of sumo. Fights are still held in parts of Japan, and the Tosa is banned or restricted in many countries.",
+            "es": "Las peleas de perros eran una vieja tradición en el dominio de Tosa. Desde fines del siglo XIX, los criadores japoneses cruzaron los perros de pelea locales con mastines, bulldogs, gran daneses, san bernardos y otros perros llevados por los occidentales, para lograr un luchador más grande y pesado, que pelea en silencio con reglas parecidas a las del sumo. Todavía se organizan peleas en partes de Japón, y el tosa está prohibido o restringido en muchos países."
+          },
+          "wiki": { "en": "Tosa (dog breed)", "es": "Tosa Inu" }
+        },
+        {
+          "id": "dogo-argentino",
+          "name": { "en": "Dogo Argentino", "es": "Dogo argentino" },
+          "at": [-64.1888, -31.4201],
+          "cat": "dog",
+          "type": "breed",
+          "date": "1928",
+          "place": { "en": "Córdoba, Argentina", "es": "Córdoba, Argentina" },
+          "country": "ARG",
+          "text": {
+            "en": "Bred in Córdoba from 1928 by Antonio Nores Martínez and his brother to hunt wild boar and pumas in packs; banned in Britain since 1991.",
+            "es": "Criado en Córdoba desde 1928 por Antonio Nores Martínez y su hermano para cazar jabalíes y pumas en jauría; prohibido en Gran Bretaña desde 1991."
+          },
+          "details": {
+            "en": "Antonio Nores Martínez, a doctor, and his brother Agustín started from the old fighting dog of Córdoba, crossing it with the Great Dane, the Boxer, the Pointer, the Bull Terrier, the Irish Wolfhound and others to make a white, powerful hunting dog. The FCI recognised it in 1973 as the first Argentine breed. Its strength and fighting ancestry put it on Britain's banned list and others, and many Dogos are deaf on one or both sides, a fault linked to their white coats.",
+            "es": "Antonio Nores Martínez, médico, y su hermano Agustín partieron del viejo perro de pelea cordobés, y lo cruzaron con el gran danés, el bóxer, el pointer, el bull terrier, el lebrel irlandés y otros para lograr un perro de caza blanco y poderoso. La FCI lo reconoció en 1973 como la primera raza argentina. Su fuerza y su ascendencia de pelea lo pusieron en la lista de prohibidos de Gran Bretaña y otros países, y muchos dogos son sordos de uno o de los dos lados, un defecto ligado a su pelaje blanco."
+          },
+          "wiki": { "en": "Dogo Argentino", "es": "Dogo argentino" }
+        },
+        {
+          "id": "fila-brasileiro",
+          "name": { "en": "Fila Brasileiro", "es": "Fila brasileiro" },
+          "at": [-44.5550, -18.5122],
+          "cat": "dog",
+          "type": "breed",
+          "date": "1946",
+          "place": { "en": "Minas Gerais, Brazil", "es": "Minas Gerais, Brasil" },
+          "country": "BRA",
+          "text": {
+            "en": "Brazil's big tracking and guard dog, bred on plantations and ranches from mastiffs and bloodhounds brought by the Portuguese; banned in Britain since 1991.",
+            "es": "El gran perro rastreador y guardián de Brasil, criado en plantaciones y estancias a partir de mastines y sabuesos llevados por los portugueses; prohibido en Gran Bretaña desde 1991."
+          },
+          "details": {
+            "en": "Mastiffs, bloodhounds and bulldogs brought by Portuguese colonists were crossed on Brazil's plantations and cattle ranches into the Fila, a dog that tracks and holds. It was used to hunt jaguars, to drive cattle and, in the time of slavery, to hunt down people who had escaped from bondage. Its first standard was written in the 1940s. The breed's suspicion of strangers, which the standard calls ojeriza and asks for, is the reason it is banned in Britain and restricted elsewhere.",
+            "es": "Los mastines, sabuesos y bulldogs llevados por los colonos portugueses se cruzaron en las plantaciones y estancias ganaderas de Brasil hasta dar el fila, un perro que rastrea y sujeta. Se usó para cazar jaguares, para arrear ganado y, en tiempos de la esclavitud, para perseguir a las personas que escapaban del cautiverio. Su primer estándar se escribió en la década de 1940. Su desconfianza hacia los extraños, que el estándar llama ojeriza y exige, es la razón por la que está prohibido en Gran Bretaña y restringido en otros países."
+          },
+          "wiki": { "en": "Fila Brasileiro", "es": "Fila brasileiro" }
+        }
+      ]
+    },
+    {
+      "date": "2008-08-19",
+      "title": { "en": "Pedigree Dogs Exposed", "es": "Pedigree Dogs Exposed" },
+      "text": {
+        "en": "In 2008 a BBC documentary, Pedigree Dogs Exposed, showed dogs suffering from inbreeding and from being bred for looks. Sponsors left Crufts, and the BBC stopped showing it.",
+        "es": "En 2008 un documental de la BBC, Pedigree Dogs Exposed, mostró perros que sufrían por la consanguinidad y por ser criados para la apariencia. Los patrocinadores dejaron Crufts, y la BBC dejó de transmitirla."
+      },
+      "details": {
+        "en": "Jemima Harrison's film, shown on BBC One on 19 August 2008, opened with a Cavalier King Charles Spaniel shrieking in pain from syringomyelia, and showed Boxers with epilepsy, a Pekingese that had won Crufts after surgery to help it breathe, and breeders mating close relatives. Scientists in the film explained that inbreeding had left many breeds with tiny gene pools: a study at Imperial College London had found that Britain's 10 000 Pugs were as genetically varied as about 50 unrelated dogs. The Kennel Club at first called the film biased, but the public reaction was huge. The RSPCA and the sponsor Pedigree withdrew from Crufts, and the BBC, which had broadcast the show for decades, dropped it from 2009. The Kennel Club reviewed all its breed standards to remove anything that could harm a dog, and stopped registering puppies of parents mated to their offspring or to their brothers and sisters.",
+        "es": "El documental de Jemima Harrison, emitido por BBC One el 19 de agosto de 2008, empezaba con un cavalier King Charles spaniel que chillaba de dolor por la siringomielia, y mostraba bóxers con epilepsia, un pekinés que había ganado Crufts tras una operación para ayudarlo a respirar y criadores que cruzaban parientes cercanos. Los científicos del documental explicaban que la consanguinidad había dejado a muchas razas con acervos genéticos diminutos: un estudio del Imperial College de Londres había calculado que los 10 000 pugs de Gran Bretaña tenían la variedad genética de unos 50 perros no emparentados. The Kennel Club primero dijo que el documental era parcial, pero la reacción del público fue enorme. La RSPCA y el patrocinador Pedigree se retiraron de Crufts, y la BBC, que transmitía la exposición desde hacía décadas, la dejó a partir de 2009. The Kennel Club revisó todos sus estándares para quitar cualquier cosa que pudiera dañar a un perro, y dejó de registrar cachorros de padres cruzados con sus hijos o entre hermanos."
+      },
+      "camera": { "lon": -0.5, "lat": 51.7, "zoom": 6.5 },
+      "places": [
+        {
+          "id": "pedigree-dogs-exposed",
+          "name": { "en": "Pedigree Dogs Exposed", "es": "Pedigree Dogs Exposed" },
+          "at": [-0.2265, 51.5101],
+          "cat": "dog",
+          "type": "work",
+          "date": "2008-08-19",
+          "place": { "en": "BBC One, London", "es": "BBC One, Londres" },
+          "country": "GBR",
+          "by": { "en": "Jemima Harrison", "es": "Jemima Harrison" },
+          "text": {
+            "en": "Jemima Harrison's 2008 BBC documentary on the health cost of inbreeding and of breeding dogs for looks; it changed the rules of Britain's dog world.",
+            "es": "El documental de la BBC de 2008 de Jemima Harrison sobre el costo para la salud de la consanguinidad y de criar perros por su apariencia; cambió las reglas del mundo canino británico."
+          },
+          "details": {
+            "en": "Made by Harrison's company, Passionate Productions, the hour-long film took two years to make and drew on vets, geneticists and breeders. It led to three inquiries: by the RSPCA and by a group of MPs and peers on animal welfare in 2009, and by Professor Patrick Bateson in 2010. A follow-up, Pedigree Dogs Exposed: Three Years On, was shown in 2012. Harrison went on to campaign for health over looks, and the film is still the turning point in the story of pedigree dogs' welfare.",
+            "es": "Hecho por la productora de Harrison, Passionate Productions, el documental de una hora llevó dos años de trabajo y reunió a veterinarios, genetistas y criadores. Dio lugar a tres investigaciones: de la RSPCA y de un grupo de parlamentarios sobre bienestar animal en 2009, y del profesor Patrick Bateson en 2010. Una continuación, Pedigree Dogs Exposed: Three Years On, se emitió en 2012. Harrison siguió haciendo campaña por la salud antes que la apariencia, y el documental sigue siendo el punto de inflexión en la historia del bienestar de los perros de raza."
+          },
+          "facts": [
+            { "label": { "en": "First shown", "es": "Estreno" }, "value": { "en": "19 August 2008, BBC One", "es": "19 de agosto de 2008, BBC One" } }
+          ],
+          "wiki": { "en": "Pedigree Dogs Exposed", "es": "" }
+        },
+        {
+          "id": "pekingese",
+          "name": { "en": "Pekingese", "es": "Pekinés" },
+          "at": [116.3972, 39.9163],
+          "cat": "dog",
+          "type": "breed",
+          "date": "1860",
+          "place": { "en": "Beijing, China", "es": "Pekín, China" },
+          "country": "CHN",
+          "text": {
+            "en": "The lion dog of the Chinese palace, taken to Britain in 1860; bred shorter-legged, longer-coated and flatter-faced, it is among the breeds vets watch most closely.",
+            "es": "El perro león del palacio chino, llevado a Gran Bretaña en 1860; criado con patas más cortas, pelo más largo y cara más plana, es una de las razas que los veterinarios vigilan más de cerca."
+          },
+          "details": {
+            "en": "Small flat-faced dogs were bred at the Chinese court for centuries. British troops took several from the Summer Palace in Beijing in 1860, and one, Looty, was given to Queen Victoria. In Western shows the breed became shorter in the leg, heavier in coat and flatter in face, until some dogs could barely walk a show ring in summer. The Pekingese that won Crufts in 2003 had needed surgery to help it breathe, and in 2012 the breed's winner at Crufts failed the new vet checks.",
+            "es": "En la corte china se criaron durante siglos perros pequeños de cara plana. En 1860 las tropas británicas se llevaron varios del Palacio de Verano de Pekín, y uno, Looty, fue regalado a la reina Victoria. En las exposiciones occidentales la raza se volvió más corta de patas, de pelo más abundante y de cara más plana, hasta que algunos perros apenas podían recorrer la pista en verano. El pekinés que ganó Crufts en 2003 había necesitado una operación para respirar mejor, y en 2012 el ganador de la raza en Crufts no pasó los nuevos controles veterinarios."
+          },
+          "wiki": { "en": "Pekingese", "es": "Pekinés (raza de perro)" }
+        },
+        {
+          "id": "inbreeding-study-2008",
+          "name": { "en": "The 2008 study of inbreeding in pedigree dogs", "es": "El estudio de 2008 sobre la consanguinidad en los perros de raza" },
+          "at": [-0.1749, 51.4988],
+          "cat": "dog",
+          "type": "work",
+          "date": "2008",
+          "place": { "en": "Imperial College London", "es": "Imperial College de Londres" },
+          "country": "GBR",
+          "by": { "en": "Federico Calboli, David Balding and colleagues", "es": "Federico Calboli, David Balding y colegas" },
+          "text": {
+            "en": "A 2008 study of Kennel Club pedigrees showed how inbred ten breeds were: Britain's 10 000 Pugs were as genetically varied as about 50 unrelated dogs.",
+            "es": "Un estudio de 2008 de los pedigríes de The Kennel Club mostró cuán consanguíneas eran diez razas: los 10 000 pugs de Gran Bretaña tenían la variedad genética de unos 50 perros no emparentados."
+          },
+          "details": {
+            "en": "The researchers traced the registered pedigrees of ten breeds back over decades. They found that a few popular sires had fathered huge numbers of puppies, that close relatives were often mated, and that the 'effective population' of most breeds, a measure of genetic variety, was tiny: in the low hundreds or less. Such small pools make inherited diseases common and hard to breed out. Pedigree Dogs Exposed made the figures famous.",
+            "es": "Los investigadores siguieron hacia atrás, durante décadas, los pedigríes registrados de diez razas. Encontraron que unos pocos sementales populares habían engendrado enormes cantidades de cachorros, que a menudo se cruzaban parientes cercanos y que la «población efectiva» de la mayoría de las razas, una medida de la variedad genética, era diminuta: unos pocos cientos o menos. Acervos tan chicos hacen comunes las enfermedades hereditarias y difíciles de eliminar. Pedigree Dogs Exposed hizo famosas estas cifras."
+          }
+        }
+      ]
+    },
+    {
+      "date": "2010-01",
+      "title": { "en": "The inquiries", "es": "Las investigaciones" },
+      "text": {
+        "en": "Three inquiries followed. The biggest, by the Cambridge biologist Patrick Bateson in 2010, found real suffering from inbreeding and breeding for looks, and asked for an independent council.",
+        "es": "Siguieron tres investigaciones. La mayor, del biólogo de Cambridge Patrick Bateson en 2010, halló sufrimiento real por la consanguinidad y la cría por la apariencia, y pidió un consejo independiente."
+      },
+      "details": {
+        "en": "The RSPCA's report, by the scientists Nicola Rooney and David Sargan, came first, in 2009, and a group of MPs and peers on animal welfare reported later that year. The Kennel Club and the Dogs Trust then asked Patrick Bateson, a Cambridge professor of animal behaviour, to lead an independent inquiry, published in January 2010. It found that the welfare of many pedigree dogs suffered from inherited disease, from standards that rewarded harmful features and from the narrow gene pools of closed breeds, and also from puppy farms and from buyers who chose by looks alone. It recommended an independent advisory council on dog breeding, health tests before breeding, limits on how often popular sires are used, the licensing of breeders and better advice to buyers. The advisory council was set up that year, chaired by the vet Sheila Crispin, but with no power to enforce its advice. The Kennel Club added an inbreeding calculator, more health schemes and vet checks at its shows.",
+        "es": "El informe de la RSPCA, de los científicos Nicola Rooney y David Sargan, llegó primero, en 2009, y un grupo de parlamentarios sobre bienestar animal presentó el suyo ese mismo año. The Kennel Club y Dogs Trust pidieron entonces a Patrick Bateson, profesor de comportamiento animal en Cambridge, que dirigiera una investigación independiente, publicada en enero de 2010. Halló que el bienestar de muchos perros de raza se veía afectado por enfermedades hereditarias, por estándares que premiaban rasgos dañinos y por los acervos genéticos estrechos de las razas cerradas, y también por los criaderos masivos y por compradores que elegían solo por la apariencia. Recomendó un consejo asesor independiente sobre la cría de perros, pruebas de salud antes de criar, límites al uso de los sementales populares, licencias para los criadores y mejor información para los compradores. El consejo asesor se creó ese año, presidido por la veterinaria Sheila Crispin, pero sin poder para hacer cumplir sus consejos. The Kennel Club sumó una calculadora de consanguinidad, más programas de salud y controles veterinarios en sus exposiciones."
+      },
+      "camera": { "lon": -0.1, "lat": 51.9, "zoom": 7.5 },
+      "places": [
+        {
+          "id": "bateson-report",
+          "name": { "en": "The Bateson inquiry into dog breeding", "es": "La investigación Bateson sobre la cría de perros" },
+          "at": [0.1167, 52.2043],
+          "cat": "dog",
+          "type": "work",
+          "date": "2010-01",
+          "place": { "en": "Cambridge, England", "es": "Cambridge, Inglaterra" },
+          "country": "GBR",
+          "by": { "en": "Patrick Bateson", "es": "Patrick Bateson" },
+          "text": {
+            "en": "The Independent Inquiry into Dog Breeding of 2010: it found that inbreeding, harmful standards and puppy farming caused serious suffering, and set out how to change.",
+            "es": "La Investigación Independiente sobre la Cría de Perros de 2010: halló que la consanguinidad, los estándares dañinos y los criaderos masivos causaban un sufrimiento grave, y propuso cómo cambiar."
+          },
+          "details": {
+            "en": "Paid for by The Kennel Club and the Dogs Trust but run independently, the inquiry heard from vets, breeders, geneticists and welfare groups. Bateson concluded that much suffering could be prevented, and that the dog world should put health and welfare before appearance. He also turned to the trade in puppies: most dogs in Britain were not bred by kennel-club breeders at all, and he asked for rules that covered everyone who bred and sold dogs.",
+            "es": "Pagada por The Kennel Club y Dogs Trust pero llevada a cabo de forma independiente, la investigación escuchó a veterinarios, criadores, genetistas y organizaciones de bienestar animal. Bateson concluyó que gran parte del sufrimiento podía evitarse y que el mundo canino debía poner la salud y el bienestar antes que la apariencia. También se ocupó del comercio de cachorros: la mayoría de los perros de Gran Bretaña no los criaban criadores de kennel club, y pidió reglas para todos los que criaran y vendieran perros."
+          },
+          "wiki": { "en": "Patrick Bateson", "es": "" }
+        },
+        {
+          "id": "patrick-bateson",
+          "name": { "en": "Patrick Bateson", "es": "Patrick Bateson" },
+          "at": [0.1160, 52.2040],
+          "cat": "dog",
+          "type": "person",
+          "date": "2010",
+          "life": ["1938-03-31", "2017-08-01"],
+          "place": { "en": "Cambridge, England", "es": "Cambridge, Inglaterra" },
+          "country": "GBR",
+          "text": {
+            "en": "British biologist (1938–2017), an expert on how behaviour develops, who led the 2010 inquiry into dog breeding.",
+            "es": "Biólogo británico (1938–2017), experto en cómo se desarrolla la conducta, que dirigió la investigación de 2010 sobre la cría de perros."
+          },
+          "details": {
+            "en": "Patrick Bateson studied imprinting in birds and how behaviour develops in animals and people. He was Provost of King's College, Cambridge, and Biological Secretary of the Royal Society. In 1997 he had led a study for the National Trust on the stress suffered by red deer hunted with hounds, which led the Trust to ban stag hunting on its land. His dog-breeding inquiry brought the same careful, evidence-first approach to a heated subject.",
+            "es": "Patrick Bateson estudió la impronta en las aves y cómo se desarrolla la conducta en los animales y las personas. Fue rector del King's College de Cambridge y secretario de biología de la Royal Society. En 1997 había dirigido un estudio para el National Trust sobre el estrés de los ciervos cazados con jaurías, que llevó a esa organización a prohibir la caza del ciervo en sus tierras. Su investigación sobre la cría de perros aplicó el mismo enfoque cuidadoso, basado en la evidencia, a un tema candente."
+          },
+          "wiki": { "en": "Patrick Bateson", "es": "" }
+        },
+        {
+          "id": "dogs-trust",
+          "name": { "en": "Dogs Trust", "es": "Dogs Trust" },
+          "at": [-0.1276, 51.5080],
+          "cat": "dog",
+          "type": "institution",
+          "date": "1891",
+          "place": { "en": "London, England", "es": "Londres, Inglaterra" },
+          "country": "GBR",
+          "text": {
+            "en": "Britain's biggest dog welfare charity, founded in London in 1891 as the National Canine Defence League; it co-funded the Bateson inquiry.",
+            "es": "La mayor organización británica de bienestar canino, fundada en Londres en 1891 como National Canine Defence League; cofinanció la investigación Bateson."
+          },
+          "details": {
+            "en": "The National Canine Defence League campaigned in its early years against cruelty to dogs, including their use in vivisection, and for the welfare of working dogs. Its slogan 'A dog is for life, not just for Christmas', first used in 1978, became one of Britain's best known. It took the name Dogs Trust in 2003 and runs rehoming centres across Britain and Ireland. Its researchers led the 2024 study of British dogs' lifespans.",
+            "es": "La National Canine Defence League hizo campaña en sus primeros años contra la crueldad con los perros, incluido su uso en la vivisección, y por el bienestar de los perros de trabajo. Su lema «Un perro es para toda la vida, no solo para Navidad», usado por primera vez en 1978, se volvió uno de los más conocidos de Gran Bretaña. Adoptó el nombre Dogs Trust en 2003 y tiene centros de adopción en Gran Bretaña e Irlanda. Sus investigadores dirigieron el estudio de 2024 sobre la esperanza de vida de los perros británicos."
+          },
+          "wiki": { "en": "Dogs Trust", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "2016-03-13",
+      "title": { "en": "The German Shepherd's back", "es": "El lomo del pastor alemán" },
+      "text": {
+        "en": "From 2012 vets checked Crufts winners for signs of harm. In 2016 a German Shepherd with a steeply sloping back and unsteady hind legs won her breed, and viewers protested.",
+        "es": "Desde 2012 los veterinarios revisaban a los ganadores de Crufts en busca de daños. En 2016 una pastora alemana de lomo muy inclinado y patas traseras inestables ganó en su raza, y los televidentes protestaron."
+      },
+      "details": {
+        "en": "Max von Stephanitz bred the German Shepherd from 1899 as a working dog, and his club, the SV, tested dogs at herding, tracking and guarding before they could be bred. From the 1960s and 1970s, though, show breeders in Germany and America rewarded a dog that stood with its hind legs stretched far back and its back sloping down to the tail, and that moved in a long, flying trot. Working lines stayed straighter, and the two types drifted apart. At Crufts in 2012 vets began to check the best-of-breed winners of 15 breeds with known problems before they could go on to their group; six failed. In March 2016 the winning German Shepherd bitch, shown on television, moved with wobbling hocks, and thousands of viewers complained. The Kennel Club reviewed the case and how the breed was judged, and the debate between straighter and more angulated German Shepherds spread across Europe and America.",
+        "es": "Max von Stephanitz creó el pastor alemán desde 1899 como perro de trabajo, y su club, el SV, probaba a los perros en el pastoreo, el rastreo y la guardia antes de que pudieran criar. Pero desde las décadas de 1960 y 1970, los criadores de exposición de Alemania y Estados Unidos premiaron a un perro que se paraba con las patas traseras muy estiradas hacia atrás y el lomo cayendo hacia la cola, y que se movía con un trote largo y volador. Las líneas de trabajo siguieron más rectas, y los dos tipos se fueron separando. En Crufts 2012 los veterinarios empezaron a revisar a los mejores de raza de 15 razas con problemas conocidos antes de que pasaran a su grupo; seis no aprobaron. En marzo de 2016 la pastora alemana ganadora, vista por televisión, se movía con los corvejones tambaleantes, y miles de espectadores se quejaron. The Kennel Club revisó el caso y la forma de juzgar la raza, y el debate entre pastores alemanes más rectos y más angulados se extendió por Europa y Estados Unidos."
+      },
+      "camera": { "lon": 3, "lat": 51, "zoom": 4.8 },
+      "places": [
+        {
+          "id": "german-shepherd",
+          "name": { "en": "German Shepherd", "es": "Pastor alemán" },
+          "at": [8.4037, 49.0069],
+          "cat": "dog",
+          "type": "breed",
+          "date": "1899",
+          "place": { "en": "Karlsruhe, Germany", "es": "Karlsruhe, Alemania" },
+          "country": "DEU",
+          "text": {
+            "en": "Bred from 1899 by Max von Stephanitz as a working shepherd; show lines later gave it a steeply sloping back and bent hind legs that critics say harm its movement.",
+            "es": "Criado desde 1899 por Max von Stephanitz como perro pastor de trabajo; las líneas de exposición le dieron después un lomo muy inclinado y patas traseras flexionadas que, según sus críticos, dañan su movimiento."
+          },
+          "details": {
+            "en": "Von Stephanitz built the breed from the herding dogs of central and southern Germany, starting with a dog he named Horand von Grafrath, and ran it through the SV as a working dog. It became the world's police, army and guide dog, and one of its most popular breeds. Hip and elbow dysplasia are common in the breed, and clubs in Germany and Britain X-ray dogs before breeding. Show and working German Shepherds now look so different that many people take them for two breeds.",
+            "es": "Von Stephanitz formó la raza con los perros pastores del centro y el sur de Alemania, empezando por un perro al que llamó Horand von Grafrath, y la dirigió desde el SV como perro de trabajo. Se convirtió en el perro de la policía, el ejército y los guías de ciegos de todo el mundo, y en una de las razas más populares. La displasia de cadera y de codo es frecuente en la raza, y los clubes de Alemania y Gran Bretaña hacen radiografías a los perros antes de criarlos. Hoy los pastores alemanes de exposición y de trabajo son tan distintos que mucha gente los toma por dos razas."
+          },
+          "wiki": { "en": "German Shepherd", "es": "Pastor alemán" }
+        },
+        {
+          "id": "verein-fur-deutsche-schaferhunde",
+          "name": { "en": "Verein für Deutsche Schäferhunde (SV)", "es": "Verein für Deutsche Schäferhunde (SV)" },
+          "at": [8.4044, 49.0094],
+          "cat": "dog",
+          "type": "institution",
+          "date": "1899-04-22",
+          "place": { "en": "Karlsruhe, Germany", "es": "Karlsruhe, Alemania" },
+          "country": "DEU",
+          "text": {
+            "en": "The German Shepherd club founded at Karlsruhe in 1899 by Max von Stephanitz; one of the world's largest breed clubs, it decides which dogs may be bred.",
+            "es": "El club del pastor alemán, fundado en Karlsruhe en 1899 por Max von Stephanitz; uno de los mayores clubes de raza del mundo, decide qué perros pueden criar."
+          },
+          "details": {
+            "en": "The SV kept the breed's stud book and made breeding depend on tests: a working trial, a breed survey and, later, X-rays of the hips and elbows. Its yearly Sieger show crowned the breed's champions, and the taste of its show judges, for a dog with strong angulation and a sloping back, spread around the world. Critics inside and outside Germany have long asked it to put soundness first.",
+            "es": "El SV llevó el libro genealógico de la raza e hizo depender la cría de pruebas: una prueba de trabajo, una evaluación de cría y, más tarde, radiografías de cadera y codo. Su exposición anual, la Sieger, coronaba a los campeones de la raza, y el gusto de sus jueces, por un perro de mucha angulación y lomo inclinado, se difundió por todo el mundo. Críticos dentro y fuera de Alemania le piden desde hace tiempo que ponga primero la solidez física."
+          },
+          "wiki": { "en": "German Shepherd", "es": "Pastor alemán" }
+        },
+        {
+          "id": "crufts-vet-checks-2012",
+          "name": { "en": "The first vet checks at Crufts (2012)", "es": "Los primeros controles veterinarios en Crufts (2012)" },
+          "at": [-1.7175, 52.4538],
+          "cat": "dog",
+          "type": "event",
+          "date": "2012-03",
+          "place": { "en": "National Exhibition Centre, Birmingham", "es": "National Exhibition Centre, Birmingham" },
+          "country": "GBR",
+          "text": {
+            "en": "At Crufts in 2012 vets checked the best-of-breed winners of 15 breeds with known problems; six failed and could not compete for their group.",
+            "es": "En Crufts 2012 los veterinarios revisaron a los mejores de raza de 15 razas con problemas conocidos; seis no aprobaron y no pudieron competir en su grupo."
+          },
+          "details": {
+            "en": "The checks, a response to the inquiries of 2009 and 2010, looked for visible signs of pain or ill health caused by exaggeration: sore eyes, breathing trouble, lameness, damaged skin. The six winners that failed were the Bulldog, the Mastiff, the Neapolitan Mastiff, the Basset Hound, the Clumber Spaniel and the Pekingese. Some breeders protested; the checks became a fixed part of championship shows in Britain.",
+            "es": "Los controles, una respuesta a las investigaciones de 2009 y 2010, buscaban signos visibles de dolor o mala salud causados por la exageración: ojos irritados, problemas para respirar, cojera, piel dañada. Los seis ganadores que no aprobaron fueron el bulldog, el mastín inglés, el mastín napolitano, el basset hound, el clumber spaniel y el pekinés. Algunos criadores protestaron; los controles se volvieron parte fija de las exposiciones de campeonato en Gran Bretaña."
+          },
+          "wiki": { "en": "Crufts", "es": "Crufts" }
+        },
+        {
+          "id": "crufts-2016-german-shepherd",
+          "name": { "en": "The German Shepherd at Crufts (2016)", "es": "La pastora alemana de Crufts (2016)" },
+          "at": [-1.7168, 52.4531],
+          "cat": "dog",
+          "type": "event",
+          "date": "2016-03-13",
+          "place": { "en": "National Exhibition Centre, Birmingham", "es": "National Exhibition Centre, Birmingham" },
+          "country": "GBR",
+          "text": {
+            "en": "In 2016 the German Shepherd that won her breed at Crufts moved on unsteady, sharply angled hind legs; viewers' outrage made The Kennel Club review the breed's judging.",
+            "es": "En 2016, la pastora alemana que ganó en su raza en Crufts se movía sobre patas traseras inestables y muy anguladas; la indignación del público hizo que The Kennel Club revisara cómo se juzgaba la raza."
+          },
+          "details": {
+            "en": "Television viewers saw the bitch's hocks wobble as she moved around the ring, and many vets, trainers and owners said the breed had been changed for the worse. The Kennel Club said it would look at how German Shepherds were judged and at the breed's health. The case became a symbol of the gap between what wins in the ring and what a working dog needs.",
+            "es": "Los televidentes vieron cómo le temblaban los corvejones a la perra mientras recorría la pista, y muchos veterinarios, adiestradores y dueños dijeron que la raza había cambiado para mal. The Kennel Club dijo que revisaría cómo se juzgaba al pastor alemán y la salud de la raza. El caso se volvió un símbolo de la distancia entre lo que gana en la pista y lo que necesita un perro de trabajo."
+          },
+          "wiki": { "en": "Crufts", "es": "Crufts" }
+        }
+      ]
+    },
+    {
+      "date": "2019",
+      "title": { "en": "A rule for snouts", "es": "Una regla para los hocicos" },
+      "text": {
+        "en": "From 2014 Dutch law banned breeding pets in ways that harm their health. In 2019 it set a measure: flat-faced dogs with too short a muzzle or pinched nostrils may not be bred.",
+        "es": "Desde 2014 la ley neerlandesa prohíbe criar mascotas de forma que dañe su salud. En 2019 fijó una medida: no se puede criar con perros de cara plana con el hocico demasiado corto o las fosas nasales cerradas."
+      },
+      "details": {
+        "en": "The Netherlands' Animal Keepers Decree, in force from 2014, forbade breeding pets in a way that harms the welfare or health of the parents or of their offspring. It was hard to enforce until 2019, when the agriculture ministry adopted criteria for short-muzzled dogs drawn up by the vet school of Utrecht University. A dog may be bred only if its muzzle is at least 0.3 times the length of its cranium, its nostrils are not pinched, its eyelids close over its eyes and it breathes without noise, among other signs, checked in a 'traffic light' system. About a dozen breeds were named as most at risk, among them the Pug, the French Bulldog, the Bulldog and the Pekingese, and many of their dogs could no longer be bred without bringing in longer-nosed dogs. The same year in Britain, The Kennel Club and the University of Cambridge launched a breathing test for Pugs, French Bulldogs and Bulldogs, so that breeders could choose parents that breathe freely.",
+        "es": "El Decreto de Tenedores de Animales de los Países Bajos, vigente desde 2014, prohibió criar mascotas de una manera que dañe el bienestar o la salud de los padres o de sus crías. Fue difícil de aplicar hasta 2019, cuando el Ministerio de Agricultura adoptó criterios para los perros de hocico corto elaborados por la facultad de veterinaria de la Universidad de Utrecht. Un perro solo puede criar si su hocico mide al menos 0,3 veces el largo de su cráneo, si sus fosas nasales no están cerradas, si sus párpados cubren los ojos y si respira sin ruido, entre otros signos, evaluados con un sistema de «semáforo». Cerca de una docena de razas se señalaron como las de mayor riesgo, entre ellas el pug, el bulldog francés, el bulldog y el pekinés, y muchos de sus perros ya no podían criar sin cruzarse con perros de hocico más largo. Ese mismo año, en Gran Bretaña, The Kennel Club y la Universidad de Cambridge lanzaron una prueba respiratoria para pugs, bulldogs franceses y bulldogs, para que los criadores pudieran elegir padres que respiraran bien."
+      },
+      "camera": { "lon": 3, "lat": 52.2, "zoom": 6.3 },
+      "places": [
+        {
+          "id": "dutch-breeding-rules",
+          "name": { "en": "The Dutch ban on harmful breeding", "es": "La prohibición neerlandesa de la cría dañina" },
+          "at": [4.3007, 52.0705],
+          "cat": "dog",
+          "type": "event",
+          "date": "2014-07-01",
+          "place": { "en": "The Hague, Netherlands", "es": "La Haya, Países Bajos" },
+          "country": "NLD",
+          "text": {
+            "en": "From 2014 Dutch law forbade breeding pets in ways that harm the welfare or health of parents or offspring; in 2019 it gave flat-faced dogs a measurable test.",
+            "es": "Desde 2014 la ley neerlandesa prohíbe criar mascotas de formas que dañen el bienestar o la salud de los padres o las crías; en 2019 dio a los perros de cara plana una prueba medible."
+          },
+          "details": {
+            "en": "Article 3.4 of the Animal Keepers Decree made the Netherlands one of the first countries to write a ban on harmful breeding into law. Vets and welfare groups pushed for it to be enforced, and the 2019 criteria made it possible to judge a dog by measurement rather than opinion. The Netherlands later turned to cats too, and to adverts that use flat-faced dogs, and other European countries have looked at its example.",
+            "es": "El artículo 3.4 del Decreto de Tenedores de Animales hizo de los Países Bajos uno de los primeros países en escribir en la ley una prohibición de la cría dañina. Veterinarios y organizaciones de bienestar animal presionaron para que se aplicara, y los criterios de 2019 permitieron juzgar a un perro con mediciones y no con opiniones. Más tarde los Países Bajos se ocuparon también de los gatos y de los anuncios que usan perros de cara plana, y otros países europeos han mirado su ejemplo."
+          }
+        },
+        {
+          "id": "utrecht-snout-criteria",
+          "name": { "en": "The Utrecht criteria for short-muzzled dogs", "es": "Los criterios de Utrecht para perros de hocico corto" },
+          "at": [5.1679, 52.0870],
+          "cat": "dog",
+          "type": "work",
+          "date": "2019",
+          "place": { "en": "Faculty of Veterinary Medicine, Utrecht University, Netherlands", "es": "Facultad de Veterinaria, Universidad de Utrecht, Países Bajos" },
+          "country": "NLD",
+          "by": { "en": "Faculty of Veterinary Medicine, Utrecht University", "es": "Facultad de Veterinaria de la Universidad de Utrecht" },
+          "text": {
+            "en": "The 'traffic light' test of 2019: a muzzle at least 0.3 times the length of the cranium, open nostrils, closing eyelids and quiet breathing, or the dog may not be bred.",
+            "es": "La prueba de «semáforo» de 2019: un hocico de al menos 0,3 veces el largo del cráneo, fosas nasales abiertas, párpados que cierran y respiración silenciosa; si no, el perro no puede criar."
+          },
+          "details": {
+            "en": "The vets based their criteria on studies linking a short muzzle to breathing problems. Each feature scores green, orange or red, and a dog with a red score may not be bred. The measure of the muzzle against the skull, the craniofacial ratio, is simple to take, which made it the rule's best-known part. Breeders protested that whole breeds would vanish; supporters answered that the breeds could be bred back toward healthier, older types.",
+            "es": "Los veterinarios basaron sus criterios en estudios que relacionan el hocico corto con los problemas respiratorios. Cada rasgo puntúa verde, naranja o rojo, y un perro con una puntuación roja no puede criar. La medida del hocico respecto del cráneo, la proporción craneofacial, es fácil de tomar, y por eso es la parte más conocida de la regla. Los criadores protestaron que razas enteras desaparecerían; sus defensores respondieron que las razas podían volver, con la cría, a tipos más antiguos y sanos."
+          },
+          "wiki": { "en": "Utrecht University", "es": "Universidad de Utrecht" }
+        },
+        {
+          "id": "respiratory-function-grading-scheme",
+          "name": { "en": "The Cambridge breathing test", "es": "La prueba respiratoria de Cambridge" },
+          "at": [0.0918, 52.2112],
+          "cat": "dog",
+          "type": "institution",
+          "date": "2019",
+          "place": { "en": "Department of Veterinary Medicine, University of Cambridge", "es": "Departamento de Medicina Veterinaria, Universidad de Cambridge" },
+          "country": "GBR",
+          "text": {
+            "en": "Since 2019 The Kennel Club and the University of Cambridge have graded the breathing of Pugs, French Bulldogs and Bulldogs after a short exercise test.",
+            "es": "Desde 2019 The Kennel Club y la Universidad de Cambridge califican la respiración de pugs, bulldogs franceses y bulldogs tras una breve prueba de ejercicio."
+          },
+          "details": {
+            "en": "Researchers at Cambridge found that many owners did not recognise the signs of airway disease in their dogs, and that snoring was not normal. Their scheme has a vet listen to a dog's breathing before and after a few minutes of brisk trotting and give it a grade from 0, unaffected, to 3, severely affected. Breeders are advised to breed from dogs of grades 0 and 1, so that each generation breathes better than the last.",
+            "es": "Los investigadores de Cambridge comprobaron que muchos dueños no reconocían los signos de enfermedad respiratoria en sus perros, y que roncar no era normal. En su programa, un veterinario escucha la respiración del perro antes y después de unos minutos de trote rápido y le da una calificación de 0, sano, a 3, gravemente afectado. Se aconseja criar con perros de grado 0 y 1, para que cada generación respire mejor que la anterior."
+          },
+          "wiki": { "en": "Brachycephalic obstructive airway syndrome", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "2020-04-06",
+      "title": { "en": "Lucy's Law", "es": "La Ley de Lucy" },
+      "text": {
+        "en": "Lucy, a Cavalier rescued from a Welsh puppy farm, gave her name to a law: from April 2020 puppies in England may be sold only by their breeder, seen with their mother.",
+        "es": "Lucy, una cavalier rescatada de un criadero masivo de Gales, le dio su nombre a una ley: desde abril de 2020, en Inglaterra los cachorros solo puede venderlos su criador, junto a su madre."
+      },
+      "details": {
+        "en": "Puppy farms breed popular dogs in large numbers, often in sheds and cages, from mothers bred every season; the puppies are taken young from their mothers and sold through dealers, pet shops or online adverts, often sick and badly socialised. Lucy was rescued in 2013 from a farm in Wales, where she had been kept for years to breed; she had a curved spine from her cage, bald patches and epilepsy. After she died in 2016, her owner Lisa Garner and the vet Marc Abraham campaigned in her name. Lucy's Law banned the sale of puppies and kittens under six months in England by anyone but their breeder or a rescue centre from 6 April 2020, and Wales and Scotland adopted similar rules in 2021. It came just as the pandemic sent demand and prices soaring, and charities warned of puppies smuggled from Eastern Europe and of buyers choosing flat-faced breeds from photographs online.",
+        "es": "Los criaderos masivos crían perros populares en grandes cantidades, a menudo en galpones y jaulas, con madres que paren en cada celo; los cachorros se separan pronto de su madre y se venden por medio de intermediarios, tiendas de mascotas o avisos en internet, muchas veces enfermos y mal socializados. Lucy fue rescatada en 2013 de un criadero de Gales donde la habían tenido años para criar; tenía la columna curvada por la jaula, zonas sin pelo y epilepsia. Tras su muerte en 2016, su dueña, Lisa Garner, y el veterinario Marc Abraham hicieron campaña en su nombre. La Ley de Lucy prohibió en Inglaterra, desde el 6 de abril de 2020, que alguien que no fuera su criador o un refugio vendiera cachorros de perro y de gato de menos de seis meses, y Gales y Escocia adoptaron normas parecidas en 2021. Llegó justo cuando la pandemia disparó la demanda y los precios, y las organizaciones advirtieron sobre cachorros traídos de contrabando desde Europa del Este y sobre compradores que elegían razas de cara plana por fotos en internet."
+      },
+      "camera": { "lon": -2.6, "lat": 52, "zoom": 6.3 },
+      "places": [
+        {
+          "id": "lucy-the-cavalier",
+          "name": { "en": "Lucy, the Cavalier", "es": "Lucy, la cavalier" },
+          "at": [-4.3061, 51.8576],
+          "cat": "dog",
+          "type": "animal",
+          "date": "2013",
+          "place": { "en": "Rescued from a puppy farm in Wales", "es": "Rescatada de un criadero masivo de Gales" },
+          "country": "GBR",
+          "text": {
+            "en": "A Cavalier King Charles Spaniel used for years as a breeding dog on a Welsh puppy farm, rescued in 2013; she gave her name to Lucy's Law.",
+            "es": "Una cavalier King Charles spaniel usada durante años como reproductora en un criadero masivo de Gales, rescatada en 2013; le dio su nombre a la Ley de Lucy."
+          },
+          "details": {
+            "en": "When Lucy was rescued she could barely walk properly: years in a small cage had curved her spine, and she had lost fur and suffered from epilepsy. Adopted by Lisa Garner, she lived her last three years as a pet and became the face of the campaign against the puppy trade, with her picture shown to MPs and on a petition signed by well over 100 000 people. She died in December 2016.",
+            "es": "Cuando la rescataron, Lucy apenas podía caminar bien: años en una jaula chica le habían curvado la columna, había perdido pelo y sufría epilepsia. Adoptada por Lisa Garner, vivió sus últimos tres años como mascota y se convirtió en la cara de la campaña contra el comercio de cachorros, con su foto mostrada a los parlamentarios y en una petición firmada por mucho más de 100 000 personas. Murió en diciembre de 2016."
+          },
+          "wiki": { "en": "Lucy's Law", "es": "" }
+        },
+        {
+          "id": "lucys-law",
+          "name": { "en": "Lucy's Law", "es": "La Ley de Lucy" },
+          "at": [-0.1293, 51.4957],
+          "cat": "dog",
+          "type": "event",
+          "date": "2020-04-06",
+          "place": { "en": "England", "es": "Inglaterra" },
+          "country": "GBR",
+          "text": {
+            "en": "England's ban, from 6 April 2020, on selling puppies and kittens under six months through pet shops and dealers: buyers must go to the breeder or a rescue centre.",
+            "es": "La prohibición inglesa, desde el 6 de abril de 2020, de vender cachorros de perro y de gato de menos de seis meses en tiendas o por intermediarios: hay que comprarlos al criador o adoptarlos en un refugio."
+          },
+          "details": {
+            "en": "The law aimed to cut out the middlemen who kept the puppy farms hidden: a buyer who meets the puppy with its mother, where it was born, can see how it was bred. Licensed breeders must also show their licence number in adverts. Campaigners welcomed it but warned that it was only as good as its enforcement, since illegal sellers moved online and staged fake homes with borrowed 'mothers'.",
+            "es": "La ley buscaba eliminar a los intermediarios que mantenían ocultos los criaderos masivos: un comprador que conoce al cachorro con su madre, donde nació, puede ver cómo fue criado. Los criadores con licencia también deben poner su número de licencia en los avisos. Los activistas la celebraron, pero advirtieron que valía lo que valiera su control, porque los vendedores ilegales se pasaron a internet y montaron casas falsas con «madres» prestadas."
+          },
+          "wiki": { "en": "Lucy's Law", "es": "" }
+        },
+        {
+          "id": "puppy-farms-of-west-wales",
+          "name": { "en": "The puppy farms of west Wales", "es": "Los criaderos masivos del oeste de Gales" },
+          "at": [-4.20, 52.00],
+          "cat": "dog",
+          "type": "place",
+          "date": "2013",
+          "place": { "en": "Carmarthenshire, Ceredigion and Pembrokeshire, Wales", "es": "Carmarthenshire, Ceredigion y Pembrokeshire, Gales" },
+          "country": "GBR",
+          "text": {
+            "en": "Rural west Wales, with many licensed and unlicensed dog-breeding farms, has been called the puppy-farm capital of Britain; Lucy came from one.",
+            "es": "El oeste rural de Gales, con muchos criaderos de perros con y sin licencia, ha sido llamado la capital de los criaderos masivos de Gran Bretaña; Lucy salió de uno de ellos."
+          },
+          "details": {
+            "en": "When farming incomes fell, some farms turned barns and sheds over to breeding dogs, and the councils of west Wales licensed hundreds of breeding bitches on single premises. Investigations by charities and journalists found dogs kept in poor conditions, and Wales tightened its breeding rules in 2014 and banned third-party sales in 2021. Puppy farms are not only Welsh: Ireland, Eastern Europe and the American Midwest have their own.",
+            "es": "Cuando bajaron los ingresos del campo, algunas granjas dedicaron graneros y galpones a criar perros, y los ayuntamientos del oeste de Gales llegaron a dar licencias para cientos de perras reproductoras en un solo lugar. Investigaciones de organizaciones y periodistas encontraron perros en malas condiciones, y Gales endureció sus reglas de cría en 2014 y prohibió la venta por intermediarios en 2021. Los criaderos masivos no son solo galeses: Irlanda, Europa del Este y el Medio Oeste de Estados Unidos tienen los suyos."
+          },
+          "wiki": { "en": "Puppy mill", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "2022-01-31",
+      "title": { "en": "A court in Oslo", "es": "Un tribunal en Oslo" },
+      "text": {
+        "en": "In January 2022 a court in Oslo ruled that breeding Cavaliers and English Bulldogs as they were being bred broke Norway's animal welfare law.",
+        "es": "En enero de 2022 un tribunal de Oslo dictaminó que criar cavaliers y bulldogs ingleses como se venía haciendo violaba la ley de bienestar animal de Noruega."
+      },
+      "details": {
+        "en": "Animal Protection Norway brought the case against the Norwegian Kennel Club, two breed clubs and six breeders. Norway's Animal Welfare Act of 2009 says that breeding must promote healthy animals and forbids breeding that weakens animals' physical or mental functions. The Oslo District Court found that the inherited problems of both breeds, the Cavalier's heart and skull and the Bulldog's breathing, skin and joints, were so widespread that breeding them from within the breed broke the law. It did not ban owning them, only breeding them as before. The Kennel Club appealed, and in 2023 the appeal court partly overturned the ruling: it let the Bulldog judgment go but kept the one on the Cavalier. Norwegian breeders began crossbreeding projects to bring healthier genes into their dogs, and kennel clubs in other countries watched closely, since the same arguments could apply to many breeds.",
+        "es": "La organización Protección Animal de Noruega llevó el caso contra el Kennel Club noruego, dos clubes de raza y seis criadores. La Ley de Bienestar Animal noruega de 2009 dice que la cría debe promover animales sanos y prohíbe la cría que debilite las funciones físicas o mentales de los animales. El Tribunal de Distrito de Oslo halló que los problemas hereditarios de ambas razas, el corazón y el cráneo del cavalier y la respiración, la piel y las articulaciones del bulldog, estaban tan extendidos que criarlos solo dentro de la raza violaba la ley. No prohibió tenerlos, solo criarlos como hasta entonces. El Kennel Club apeló, y en 2023 el tribunal de apelación revocó en parte el fallo: dejó caer la sentencia sobre el bulldog pero mantuvo la del cavalier. Los criadores noruegos empezaron proyectos de cruce para llevar genes más sanos a sus perros, y los kennel clubs de otros países siguieron el caso de cerca, porque los mismos argumentos podían aplicarse a muchas razas."
+      },
+      "camera": { "lon": 10.75, "lat": 59.9, "zoom": 6 },
+      "places": [
+        {
+          "id": "oslo-court-ruling-2022",
+          "name": { "en": "The Oslo ruling on Cavaliers and Bulldogs", "es": "El fallo de Oslo sobre cavaliers y bulldogs" },
+          "at": [10.7388, 59.9156],
+          "cat": "dog",
+          "type": "event",
+          "date": "2022-01-31",
+          "place": { "en": "Oslo District Court, Norway", "es": "Tribunal de Distrito de Oslo, Noruega" },
+          "country": "NOR",
+          "text": {
+            "en": "The 2022 ruling that breeding Cavalier King Charles Spaniels and English Bulldogs from within their breeds broke Norway's Animal Welfare Act.",
+            "es": "El fallo de 2022 según el cual criar cavaliers King Charles spaniel y bulldogs ingleses solo dentro de su raza violaba la Ley de Bienestar Animal de Noruega."
+          },
+          "details": {
+            "en": "It was the first time a court had judged whole breeds by their health. The court relied on vets' evidence that almost every dog of the two breeds carried inherited problems, so that no careful choice of parents within the breed could produce healthy puppies. Supporters called it a turning point; the kennel club and many breeders called it a blow to responsible breeders, who would be replaced by unregulated ones.",
+            "es": "Fue la primera vez que un tribunal juzgó razas enteras por su salud. El tribunal se apoyó en pruebas veterinarias de que casi todos los perros de las dos razas tenían problemas hereditarios, de modo que ninguna elección cuidadosa de padres dentro de la raza podía dar cachorros sanos. Sus defensores lo llamaron un punto de inflexión; el kennel club y muchos criadores, un golpe para los criadores responsables, que serían reemplazados por otros sin control."
+          }
+        },
+        {
+          "id": "norwegian-kennel-club",
+          "name": { "en": "Norwegian Kennel Club", "es": "Kennel Club noruego" },
+          "at": [10.7522, 59.9139],
+          "cat": "dog",
+          "type": "institution",
+          "date": "1898",
+          "place": { "en": "Oslo, Norway", "es": "Oslo, Noruega" },
+          "country": "NOR",
+          "text": {
+            "en": "Norway's kennel club, founded in 1898; sued in 2022 over the breeding of Cavaliers and Bulldogs, it turned to crossbreeding to improve their health.",
+            "es": "El kennel club de Noruega, fundado en 1898; demandado en 2022 por la cría de cavaliers y bulldogs, recurrió a los cruces para mejorar su salud."
+          },
+          "details": {
+            "en": "Like other Nordic kennel clubs, the Norsk Kennel Klub had long been known for health programmes, such as hip X-rays and limits on how many litters a sire may father. After the ruling it backed projects to cross Cavaliers with other small spaniel-type breeds and to breed healthier Bulldogs, a step few kennel clubs had taken since the Dalmatian backcross.",
+            "es": "Como otros kennel clubs nórdicos, el Norsk Kennel Klub era conocido desde hacía tiempo por sus programas de salud, como las radiografías de cadera y los límites a las camadas que puede engendrar un semental. Tras el fallo apoyó proyectos para cruzar cavaliers con otras razas pequeñas de tipo spaniel y para criar bulldogs más sanos, un paso que pocos kennel clubs habían dado desde la retrocruza del dálmata."
+          }
+        }
+      ]
+    },
+    {
+      "date": "2022-04-29",
+      "title": { "en": "What the genes say", "es": "Lo que dicen los genes" },
+      "text": {
+        "en": "Genome studies drew the dogs' family tree and found that most breeds are young. In 2022 a study of 18 000 dogs found that breed explains only about a tenth of how a dog behaves.",
+        "es": "Los estudios del genoma dibujaron el árbol familiar de los perros y hallaron que la mayoría de las razas son jóvenes. En 2022 un estudio de 18 000 perros halló que la raza explica solo una décima parte de cómo se comporta un perro."
+      },
+      "details": {
+        "en": "The first full dog genome, read in 2005, came from Tasha, a Boxer: an inbred breed made the work easier. Comparing breeds then made it easy to find genes for short legs, coat types and hundreds of inherited diseases, which led to the DNA tests that careful breeders now use. In 2017 Heidi Parker and Elaine Ostrander, at the US National Human Genome Research Institute, compared 161 breeds and grouped them into 23 families, or clades, showing how Victorian breeders had built new breeds by crossing older ones. In 2022 Kathleen Morrill, Elinor Karlsson and colleagues used DNA from 2 155 dogs and surveys from the owners of 18 385, gathered by the Darwin's Ark project, and found that breed explained only about 9% of the differences in dogs' behaviour, far less than it explains of their looks. Each dog is an individual; what a breed really fixes is how it looks.",
+        "es": "El primer genoma completo de un perro, leído en 2005, fue el de Tasha, una bóxer: una raza consanguínea facilitaba el trabajo. Comparar razas permitió luego encontrar con facilidad genes de las patas cortas, de los tipos de pelaje y de cientos de enfermedades hereditarias, y de ahí salieron las pruebas de ADN que hoy usan los criadores cuidadosos. En 2017 Heidi Parker y Elaine Ostrander, del Instituto Nacional de Investigación del Genoma Humano de Estados Unidos, compararon 161 razas y las agruparon en 23 familias, o clados, y mostraron cómo los criadores victorianos crearon razas nuevas cruzando otras más viejas. En 2022 Kathleen Morrill, Elinor Karlsson y sus colegas usaron el ADN de 2155 perros y las encuestas de los dueños de 18 385, reunidos por el proyecto Darwin's Ark, y hallaron que la raza explicaba solo cerca del 9 % de las diferencias de conducta entre perros, mucho menos que en su aspecto. Cada perro es un individuo; lo que una raza fija de verdad es cómo se ve."
+      },
+      "camera": { "lon": -74, "lat": 41, "zoom": 5.5 },
+      "places": [
+        {
+          "id": "tasha-the-boxer",
+          "name": { "en": "Tasha, the Boxer", "es": "Tasha, la bóxer" },
+          "at": [-71.0874, 42.3628],
+          "cat": "dog",
+          "type": "animal",
+          "date": "2005-12-08",
+          "place": { "en": "Broad Institute, Cambridge, Massachusetts, United States", "es": "Instituto Broad, Cambridge, Massachusetts, Estados Unidos" },
+          "country": "USA",
+          "text": {
+            "en": "The Boxer whose DNA gave the first full dog genome, published in 2005 by a team led from the Broad Institute in Cambridge, Massachusetts.",
+            "es": "La bóxer cuyo ADN dio el primer genoma completo de un perro, publicado en 2005 por un equipo dirigido desde el Instituto Broad de Cambridge, Massachusetts."
+          },
+          "details": {
+            "en": "Tasha's genome, about 2.4 billion letters long with some 19 000 genes, was published in Nature in December 2005 by Kerstin Lindblad-Toh and colleagues. The team chose a Boxer because, in a highly inbred breed, the two copies of each chromosome differ less, which made the genome easier to piece together. The same paper showed that each breed is made of long blocks of shared DNA, the mark of descent from few founders, which makes the genes behind breed diseases easier to find.",
+            "es": "El genoma de Tasha, de unos 2400 millones de letras y unos 19 000 genes, se publicó en Nature en diciembre de 2005, de la mano de Kerstin Lindblad-Toh y sus colegas. El equipo eligió una bóxer porque, en una raza muy consanguínea, las dos copias de cada cromosoma se diferencian menos, lo que facilitaba armar el genoma. El mismo trabajo mostró que cada raza está hecha de largos bloques de ADN compartido, la marca de descender de pocos fundadores, lo que facilita encontrar los genes de las enfermedades de cada raza."
+          },
+          "wiki": { "en": "Boxer (dog breed)", "es": "Bóxer" }
+        },
+        {
+          "id": "dog-breed-family-tree-2017",
+          "name": { "en": "The dog breed family tree (2017)", "es": "El árbol familiar de las razas de perro (2017)" },
+          "at": [-77.1013, 38.9995],
+          "cat": "dog",
+          "type": "work",
+          "date": "2017-04-25",
+          "place": { "en": "National Human Genome Research Institute, Bethesda, Maryland, United States", "es": "Instituto Nacional de Investigación del Genoma Humano, Bethesda, Maryland, Estados Unidos" },
+          "country": "USA",
+          "by": { "en": "Heidi Parker, Elaine Ostrander and colleagues", "es": "Heidi Parker, Elaine Ostrander y colegas" },
+          "text": {
+            "en": "A 2017 study of 1 346 dogs from 161 breeds that grouped them into 23 families and showed how Victorian breeders mixed old types to make new ones.",
+            "es": "Un estudio de 2017 de 1346 perros de 161 razas que las agrupó en 23 familias y mostró cómo los criadores victorianos mezclaron tipos antiguos para crear otros nuevos."
+          },
+          "details": {
+            "en": "Published in Cell Reports, the study found that most breeds fall into clades of related breeds that share a job or a region, such as the herders, the retrievers or the mastiff-like dogs, and that breeders in the 1800s had crossed clades to make new breeds. It found traces of the dogs of the Americas from before Columbus in breeds like the Xoloitzcuintle and the Peruvian Hairless Dog, and showed how a disease mutation could pass from one breed to another through such crosses.",
+            "es": "Publicado en Cell Reports, el estudio halló que la mayoría de las razas forman clados de razas emparentadas que comparten un trabajo o una región, como los pastores, los cobradores o los perros de tipo mastín, y que los criadores del siglo XIX cruzaron clados para crear razas nuevas. Encontró rastros de los perros de América anteriores a Colón en razas como el xoloitzcuintle y el perro sin pelo del Perú, y mostró cómo una mutación causante de enfermedad podía pasar de una raza a otra a través de esos cruces."
+          }
+        },
+        {
+          "id": "breed-and-behaviour-2022",
+          "name": { "en": "Breed and behaviour (2022)", "es": "Raza y conducta (2022)" },
+          "at": [-71.7621, 42.2773],
+          "cat": "dog",
+          "type": "work",
+          "date": "2022-04-29",
+          "place": { "en": "UMass Chan Medical School, Worcester, Massachusetts, United States", "es": "Escuela de Medicina UMass Chan, Worcester, Massachusetts, Estados Unidos" },
+          "country": "USA",
+          "by": { "en": "Kathleen Morrill, Elinor Karlsson and colleagues", "es": "Kathleen Morrill, Elinor Karlsson y colegas" },
+          "text": {
+            "en": "A 2022 study in Science of the DNA of 2 155 dogs and the surveys of 18 385 owners: breed explained only about 9% of the differences in dogs' behaviour.",
+            "es": "Un estudio de 2022 en Science del ADN de 2155 perros y las encuestas de 18 385 dueños: la raza explicaba solo cerca del 9 % de las diferencias de conducta entre perros."
+          },
+          "details": {
+            "en": "The Darwin's Ark project, open to any dog owner, collected DNA and questionnaires from purebred and mixed-breed dogs. Some behaviours, such as how easily a dog can be trained or its urge to retrieve, were partly inherited, but they varied widely within every breed, and traits such as how easily a dog is provoked were barely linked to breed. Looks were another matter: coat, size and ear shape were tied closely to breed. The authors concluded that a breed label is a poor guide to one dog's temperament.",
+            "es": "El proyecto Darwin's Ark, abierto a cualquier dueño de perro, reunió ADN y cuestionarios de perros de raza y mestizos. Algunas conductas, como la facilidad para el adiestramiento o el impulso de cobrar, eran en parte hereditarias, pero variaban mucho dentro de cada raza, y rasgos como la facilidad con que un perro se irrita apenas se relacionaban con la raza. El aspecto era otra cosa: el pelaje, el tamaño y la forma de las orejas estaban muy ligados a la raza. Los autores concluyeron que la etiqueta de raza es una mala guía del carácter de un perro en particular."
+          },
+          "facts": [
+            { "label": { "en": "Dogs surveyed", "es": "Perros encuestados" }, "value": { "en": "18 385", "es": "18 385" } },
+            { "label": { "en": "Behaviour explained by breed", "es": "Conducta explicada por la raza" }, "value": { "en": "About 9%", "es": "Cerca del 9 %" } }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2024-02-01",
+      "title": { "en": "The price, counted", "es": "El precio, en cifras" },
+      "text": {
+        "en": "In 2023 the flat-faced French Bulldog became America's most registered breed. In 2024 a study found such breeds live shorter lives, and Britain banned the XL Bully, a dog defined by its looks.",
+        "es": "En 2023 el bulldog francés, de cara plana, pasó a ser la raza más registrada de Estados Unidos. En 2024 un estudio halló que estas razas viven menos, y Gran Bretaña prohibió el XL Bully, un perro definido por su aspecto."
+      },
+      "details": {
+        "en": "The American Kennel Club announced in March 2023 that the French Bulldog had overtaken the Labrador Retriever, top for 31 years, as the most registered breed of 2022. Vets warned that fashion was outrunning health. A study led from the Dogs Trust and published on 1 February 2024 measured the lifespans of 584 734 dogs in Britain: the median was 12.5 years, but flat-faced breeds lived 11.2 years against 12.8 for those with medium muzzles. The French Bulldog and the Bulldog had a median of 9.8 years, while the long-lived Lancashire Heeler reached 15.4. The same day, owning an XL Bully without an exemption certificate became a crime in England and Wales, after a series of deadly attacks. Bred in the United States from the 1990s from pit bull and other bully types for a huge, muscular look, the XL had no kennel-club standard, so the government defined it by its looks, starting with a height of at least 51 cm at the shoulder for males.",
+        "es": "El American Kennel Club anunció en marzo de 2023 que el bulldog francés había superado al labrador retriever, primero durante 31 años, como la raza más registrada de 2022. Los veterinarios advirtieron que la moda iba más rápido que la salud. Un estudio dirigido desde Dogs Trust y publicado el 1 de febrero de 2024 midió la vida de 584 734 perros en Gran Bretaña: la mediana era de 12,5 años, pero las razas de cara plana vivían 11,2 años frente a 12,8 las de hocico mediano. El bulldog francés y el bulldog tenían una mediana de 9,8 años, mientras que el longevo lancashire heeler llegaba a 15,4. Ese mismo día, tener un XL Bully sin certificado de exención pasó a ser delito en Inglaterra y Gales, tras una serie de ataques mortales. Criado en Estados Unidos desde la década de 1990 a partir del pit bull y otros tipos bully para lograr un aspecto enorme y musculoso, el XL no tenía estándar de kennel club, así que el gobierno lo definió por su apariencia, empezando por una altura a la cruz de al menos 51 cm en los machos."
+      },
+      "camera": { "lon": -35, "lat": 46, "zoom": 2.6 },
+      "moves": [
+        {
+          "side": "bully",
+          "by": "air",
+          "icon": "✈️",
+          "label": { "en": "American Bullies to Britain (2010s)", "es": "Los American Bully a Gran Bretaña (década de 2010)" },
+          "path": [[-118.41, 33.94], [-73.78, 40.64], [-0.45, 51.47]]
+        }
+      ],
+      "places": [
+        {
+          "id": "french-bulldog-tops-akc",
+          "name": { "en": "The French Bulldog tops the American list", "es": "El bulldog francés encabeza la lista estadounidense" },
+          "at": [-73.9779, 40.7509],
+          "cat": "dog",
+          "type": "event",
+          "date": "2023-03-15",
+          "place": { "en": "American Kennel Club, New York, United States", "es": "American Kennel Club, Nueva York, Estados Unidos" },
+          "country": "USA",
+          "text": {
+            "en": "In March 2023 the American Kennel Club announced that the French Bulldog was the most registered breed of 2022, ending the Labrador's 31 years on top.",
+            "es": "En marzo de 2023 el American Kennel Club anunció que el bulldog francés era la raza más registrada de 2022, y puso fin a 31 años del labrador en el primer lugar."
+          },
+          "details": {
+            "en": "The French Bulldog's rise had been fast: small, quiet and suited to city flats, it was favoured by celebrities and spread on social media. Its price drew in illegal breeders and even dog thieves. Vets and welfare groups asked buyers to think of its breathing, spine, skin and birth problems, and to choose dogs with longer muzzles and open nostrils.",
+            "es": "El ascenso del bulldog francés fue rápido: chico, tranquilo y adecuado para departamentos de ciudad, lo preferían las celebridades y se difundió por las redes sociales. Su precio atrajo a criadores ilegales y hasta a ladrones de perros. Veterinarios y organizaciones de bienestar animal pidieron a los compradores pensar en sus problemas respiratorios, de columna, de piel y de parto, y elegir perros de hocico más largo y fosas nasales abiertas."
+          },
+          "wiki": { "en": "French Bulldog", "es": "Bulldog francés" }
+        },
+        {
+          "id": "dog-lifespan-study-2024",
+          "name": { "en": "The longevity of dog breeds (2024)", "es": "La longevidad de las razas de perro (2024)" },
+          "at": [-0.1023, 51.5302],
+          "cat": "dog",
+          "type": "work",
+          "date": "2024-02-01",
+          "place": { "en": "Dogs Trust, London", "es": "Dogs Trust, Londres" },
+          "country": "GBR",
+          "by": { "en": "Kirsten McMillan and colleagues", "es": "Kirsten McMillan y colegas" },
+          "text": {
+            "en": "A 2024 study of 584 734 British dogs of 155 breeds: flat-faced breeds lived shorter lives, and medium-sized flat-faced males had the highest risk of dying early.",
+            "es": "Un estudio de 2024 de 584 734 perros británicos de 155 razas: las razas de cara plana vivían menos, y los machos medianos de cara plana tenían el mayor riesgo de morir antes."
+          },
+          "details": {
+            "en": "Published in Scientific Reports, the study pooled records from vets, insurers, breed clubs and charities. The median dog lived 12.5 years; mixed breeds lived slightly longer than purebreds overall. Medium-sized flat-faced males had a median of 9.1 years, against 13.3 for small, long-nosed females. The shortest-lived breed was the Caucasian Shepherd Dog, at 5.4 years. The authors hoped the figures would help buyers, breeders and lawmakers put health first.",
+            "es": "Publicado en Scientific Reports, el estudio reunió registros de veterinarios, aseguradoras, clubes de raza y organizaciones benéficas. El perro mediano vivía 12,5 años; en conjunto, los mestizos vivían algo más que los de raza. Los machos medianos de cara plana tenían una mediana de 9,1 años, frente a 13,3 de las hembras pequeñas de hocico largo. La raza de vida más corta era el pastor del Cáucaso, con 5,4 años. Los autores esperaban que las cifras ayudaran a compradores, criadores y legisladores a poner la salud primero."
+          },
+          "facts": [
+            { "label": { "en": "Median lifespan, all dogs", "es": "Vida mediana, todos los perros" }, "value": { "en": "12.5 years", "es": "12,5 años" } },
+            { "label": { "en": "Longest-lived breed", "es": "Raza más longeva" }, "value": { "en": "Lancashire Heeler, 15.4 years", "es": "Lancashire heeler, 15,4 años" } },
+            { "label": { "en": "French Bulldog and Bulldog", "es": "Bulldog francés y bulldog" }, "value": { "en": "9.8 years", "es": "9,8 años" } }
+          ]
+        },
+        {
+          "id": "xl-bully-ban",
+          "name": { "en": "The XL Bully ban", "es": "La prohibición del XL Bully" },
+          "at": [-0.1243, 51.4999],
+          "cat": "dog",
+          "type": "event",
+          "date": "2023-12-31",
+          "place": { "en": "England and Wales", "es": "Inglaterra y Gales" },
+          "country": "GBR",
+          "text": {
+            "en": "From 31 December 2023 breeding or selling XL Bully dogs was banned in England and Wales, and from 1 February 2024 owning one without an exemption certificate.",
+            "es": "Desde el 31 de diciembre de 2023 quedó prohibido criar o vender perros XL Bully en Inglaterra y Gales, y desde el 1 de febrero de 2024 tener uno sin certificado de exención."
+          },
+          "details": {
+            "en": "The type was added to the Dangerous Dogs Act after a run of deaths from dog attacks in 2022 and 2023. Owners who wanted to keep their dogs had to apply for a certificate, have them neutered, microchipped and insured, and keep them muzzled and on a lead in public; tens of thousands did so. Scotland brought in similar rules in 2024. As in 1991, vets and welfare charities warned that banning a look would not stop bites, while families of victims said the deaths could not be ignored.",
+            "es": "El tipo se agregó a la Ley de Perros Peligrosos tras una serie de muertes por ataques de perros en 2022 y 2023. Los dueños que querían conservar a sus perros tuvieron que pedir un certificado, castrarlos, ponerles microchip y seguro, y llevarlos con bozal y correa en público; decenas de miles lo hicieron. Escocia adoptó normas parecidas en 2024. Como en 1991, veterinarios y organizaciones de bienestar animal advirtieron que prohibir un aspecto no evitaría las mordeduras, mientras las familias de las víctimas decían que las muertes no podían ignorarse."
+          },
+          "wiki": { "en": "American Bully", "es": "American bully" }
+        }
+      ]
+    }
+  ],
+  "outcome": {
+    "en": "Breeding for looks made the breeds we know, and left many of them with pain, shorter lives and narrow gene pools. Since 2008 kennel clubs have added health tests, vet checks and careful outcrosses, and countries such as the Netherlands and Norway have used the law to put health first. Buyers still decide much of it: the flat-faced breeds remain among the most popular dogs in the world.",
+    "es": "La cría por la apariencia creó las razas que conocemos y dejó a muchas de ellas con dolor, vidas más cortas y acervos genéticos estrechos. Desde 2008 los kennel clubs sumaron pruebas de salud, controles veterinarios y cruces cuidadosos, y países como los Países Bajos y Noruega usaron la ley para poner la salud primero. Los compradores todavía deciden mucho: las razas de cara plana siguen entre los perros más populares del mundo."
+  },
+  "sources": [
+    { "title": "McMillan et al. (2024), Longevity of companion dog breeds: those at risk from early death, Scientific Reports", "url": "https://www.nature.com/articles/s41598-023-50458-w" },
+    { "title": "Bannasch et al. (2008), Mutations in the SLC2A9 gene cause hyperuricosuria and hyperuricemia in the dog, PLoS Genetics", "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1000246" },
+    { "title": "Parker et al. (2017), Genomic analyses reveal the influence of geographic origin, migration and hybridization on modern dog breed development, Cell Reports", "url": "https://doi.org/10.1016/j.celrep.2017.03.079" },
+    { "title": "Morrill et al. (2022), Ancestry-inclusive dog genomics challenges popular breed stereotypes, Science", "url": "https://doi.org/10.1126/science.abk0639" },
+    { "title": "Lindblad-Toh et al. (2005), Genome sequence, comparative analysis and haplotype structure of the domestic dog, Nature", "url": "https://doi.org/10.1038/nature04338" },
+    { "title": "GOV.UK: Ban on XL Bully dogs", "url": "https://www.gov.uk/guidance/ban-on-xl-bully-dogs" },
+    { "title": "legislation.gov.uk: Dangerous Dogs Act 1991", "url": "https://www.legislation.gov.uk/ukpga/1991/65" },
+    { "title": "Tate: William Hogarth, The Painter and his Pug (1745)", "url": "https://www.tate.org.uk/art/artworks/hogarth-the-painter-and-his-pug-n00112" },
+    { "title": "The Kennel Club", "url": "https://www.thekennelclub.org.uk/" },
+    { "title": "Wikipedia: Pedigree Dogs Exposed", "url": "https://en.wikipedia.org/wiki/Pedigree_Dogs_Exposed" },
+    { "title": "Wikipedia: Cavalier King Charles Spaniel", "url": "https://en.wikipedia.org/wiki/Cavalier_King_Charles_Spaniel" },
+    { "title": "Wikipedia: Brachycephalic obstructive airway syndrome", "url": "https://en.wikipedia.org/wiki/Brachycephalic_obstructive_airway_syndrome" },
+    { "title": "Wikipedia: Dalmatian dog", "url": "https://en.wikipedia.org/wiki/Dalmatian_dog" },
+    { "title": "Wikipedia: Cruelty to Animals Act 1835", "url": "https://en.wikipedia.org/wiki/Cruelty_to_Animals_Act_1835" },
+    { "title": "Wikipedia: Lucy's Law", "url": "https://en.wikipedia.org/wiki/Lucy%27s_Law" },
+    { "title": "Wikipedia: German Shepherd", "url": "https://en.wikipedia.org/wiki/German_Shepherd" },
+    { "title": "Wikipedia: Patrick Bateson", "url": "https://en.wikipedia.org/wiki/Patrick_Bateson" }
+  ]
+}
