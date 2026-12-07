@@ -186,20 +186,20 @@
         },
         {
           "id": "corriente",
-          "name": { "en": "Corriente", "es": "Ganado corriente" },
+          "name": { "en": "Corriente", "es": "Corriente" },
           "type": "breed",
           "cat": "cattle",
-          "at": [-106.0889, 28.6353],
-          "date": "1550",
+          "at": [-106.08,  28.63],
+          "date": "1982",
           "country": "MEX",
-          "place": { "en": "Northern Mexico (Chihuahua and the north)", "es": "El norte de México (Chihuahua y el norte)" },
+          "place": { "en": "Northern Mexico", "es": "El norte de México" },
           "text": {
             "en": "The small, hardy criollo cattle of Mexico, descended from the Spanish cattle of the 1500s with little later mixing. Today they are bred above all for rodeo and roping.",
             "es": "El ganado criollo de México, pequeño y resistente, descendiente de las vacas españolas del siglo XVI con poca mezcla posterior. Hoy se cría sobre todo para el rodeo y el lazo."
           },
           "details": {
-            "en": "Corriente means 'ordinary', the cattle of every ranch before imported breeds arrived. They are light, fast and long-lived, calve easily and live on poor range. In the 1900s most were crossed with zebu and British breeds, but pure herds survived in remote parts of Mexico and Baja California. Ranchers in the United States now buy them for team roping and charreada, and a North American breed association has kept a herd book since the 1980s.",
-            "es": "Corriente quiere decir común: el ganado de todas las haciendas antes de que llegaran las razas importadas. Es liviano, rápido y longevo, pare con facilidad y vive en campos pobres. En el siglo XX la mayoría se cruzó con cebú y razas británicas, pero quedaron hatos puros en zonas apartadas de México y Baja California. Hoy ganaderos de Estados Unidos lo compran para el lazo por equipos y la charreada, y una asociación norteamericana lleva un libro genealógico desde la década de 1980."
+            "en": "Corriente means 'ordinary', the cattle of every ranch before imported breeds arrived. They are light, fast and long-lived, calve easily and live on poor range. In the 1900s most were crossed with zebu and British breeds, but pure herds survived in remote parts of Mexico and Baja California. Ranchers in the United States now buy them for team roping and charreada, and a North American breed association has kept a herd book since 1982.",
+            "es": "Corriente quiere decir común: el ganado de todas las haciendas antes de que llegaran las razas importadas. Es liviano, rápido y longevo, pare con facilidad y vive en campos pobres. En el siglo XX la mayoría se cruzó con cebú y razas británicas, pero quedaron hatos puros en zonas apartadas de México y Baja California. Hoy ganaderos de Estados Unidos lo compran para el lazo por equipos y la charreada, y una asociación norteamericana lleva un libro genealógico desde 1982."
           },
           "wiki": { "en": "Corriente", "es": "" }
         }
@@ -312,13 +312,13 @@
         },
         {
           "id": "argentine-criollo",
-          "name": { "en": "Argentine Criollo cattle", "es": "Bovino criollo argentino" },
+          "name": { "en": "Argentine Criollo", "es": "Criollo argentino" },
           "type": "breed",
           "cat": "cattle",
-          "at": [-58.9, -34.9],
-          "date": "1600",
+          "at": [-65.31,  -27.2],
+          "date": "1550",
           "country": "ARG",
-          "place": { "en": "The pampas of Buenos Aires province, Argentina", "es": "La pampa de la provincia de Buenos Aires, Argentina" },
+          "place": { "en": "Northern Argentina; its reserve herd at Leales, Tucumán", "es": "El norte de Argentina; su rodeo de reserva en Leales, Tucumán" },
           "text": {
             "en": "The cattle of the gauchos, bred from the Spanish cattle that ran wild on the pampas from the 1500s. Crossed away after 1850, it survived in the north and is bred again today.",
             "es": "El ganado de los gauchos, nacido de las vacas españolas que se hicieron cimarronas en la pampa desde el siglo XVI. Desplazado por los cruces después de 1850, sobrevivió en el norte y hoy vuelve a criarse."
@@ -396,10 +396,10 @@
           "name": { "en": "Texas Longhorn", "es": "Texas Longhorn" },
           "type": "breed",
           "cat": "cattle",
-          "at": [-98.2, 28.0],
-          "date": "1850",
+          "at": [-98.4,  28.3],
+          "date": "1690",
           "country": "USA",
-          "place": { "en": "The brush country of South Texas, United States", "es": "Los matorrales del sur de Texas, Estados Unidos" },
+          "place": { "en": "South Texas, between the Nueces River and the Rio Grande, United States", "es": "El sur de Texas, entre el río Nueces y el río Bravo, Estados Unidos" },
           "text": {
             "en": "The cattle of the trail drives, bred by nature more than by people from Spanish criollo cattle and the cattle of Anglo settlers. Its horns can span more than 2 metres.",
             "es": "El ganado de los grandes arreos, criado más por la naturaleza que por la gente a partir del criollo español y del ganado de los colonos anglos. Sus cuernos pueden medir más de 2 metros de punta a punta."
@@ -823,10 +823,10 @@
           "name": { "en": "Aberdeen Angus", "es": "Aberdeen Angus" },
           "type": "breed",
           "cat": "cattle",
-          "at": [-3.14, 56.55],
+          "at": [-3.13,  56.56],
           "date": "1862",
           "country": "GBR",
-          "place": { "en": "Keillor, Angus, and Aberdeenshire, Scotland", "es": "Keillor, Angus, y Aberdeenshire, Escocia" },
+          "place": { "en": "Keillor, Angus, and Aberdeenshire, Scotland", "es": "Keillor (Angus) y Aberdeenshire, Escocia" },
           "text": {
             "en": "The black, hornless beef cattle of north-east Scotland, shaped by Hugh Watson and William McCombie and first recorded in a herd book in 1862. Today the best-known beef breed in the world.",
             "es": "El ganado de carne negro y sin cuernos del noreste de Escocia, formado por Hugh Watson y William McCombie y registrado por primera vez en un libro genealógico en 1862. Hoy es la raza de carne más conocida del mundo."
@@ -916,8 +916,8 @@
           "name": { "en": "Hereford", "es": "Hereford" },
           "type": "breed",
           "cat": "cattle",
-          "at": [-2.7154, 52.0565],
-          "date": "1846",
+          "at": [-2.716,  52.056],
+          "date": "1742",
           "country": "GBR",
           "place": { "en": "Herefordshire, England", "es": "Herefordshire, Inglaterra" },
           "text": {
@@ -989,10 +989,10 @@
           "name": { "en": "Santa Gertrudis", "es": "Santa Gertrudis" },
           "type": "breed",
           "cat": "cattle",
-          "at": [-97.905, 27.53],
+          "at": [-97.92,  27.52],
           "date": "1940",
           "country": "USA",
-          "place": { "en": "King Ranch, Kingsville, Texas, United States", "es": "King Ranch, Kingsville, Texas, Estados Unidos" },
+          "place": { "en": "The King Ranch, Kingsville, Texas, United States", "es": "El King Ranch, Kingsville, Texas, Estados Unidos" },
           "text": {
             "en": "Deep-red beef cattle bred on the King Ranch from Shorthorn and Brahman, recognised in 1940 as the first beef breed made in the United States. Built for heat and ticks.",
             "es": "Ganado de carne colorado oscuro creado en el King Ranch a partir de Shorthorn y Brahman, reconocido en 1940 como la primera raza de carne hecha en Estados Unidos. Hecha para el calor y las garrapatas."
@@ -1181,10 +1181,10 @@
           "name": { "en": "Nelore", "es": "Nelore" },
           "type": "breed",
           "cat": "cattle",
-          "at": [-47.9319, -19.7472],
-          "date": "1938",
+          "at": [-47.93,  -19.75],
+          "date": "1868",
           "country": "BRA",
-          "place": { "en": "Uberaba, Minas Gerais, Brazil (from the Ongole cattle of Andhra Pradesh, India)", "es": "Uberaba, Minas Gerais, Brasil (a partir del ganado Ongole de Andhra Pradesh, India)" },
+          "place": { "en": "Uberaba and the Triângulo Mineiro, Minas Gerais, Brazil", "es": "Uberaba y el Triângulo Mineiro, Minas Gerais, Brasil" },
           "text": {
             "en": "Brazil's white zebu, bred from Ongole cattle shipped from India between 1868 and 1962. Tough in heat and against ticks, it is the main beef breed of the tropics.",
             "es": "El cebú blanco de Brasil, criado a partir de ganado Ongole embarcado desde la India entre 1868 y 1962. Resistente al calor y a las garrapatas, es la principal raza de carne del trópico."
@@ -1205,8 +1205,8 @@
         "es": "Las vacas de Japón tiraron del arado durante siglos y casi no se comían. Después de 1872 se volvieron ganado de carne, criado en líneas cerradas para una carne veteada. En 1976 salieron de Japón los primeros toros Wagyu."
       },
       "details": {
-        "en": "Cattle reached Japan from the Korean peninsula about 2,000 years ago and were kept to work the rice fields. In 675 the emperor Tenmu banned eating cattle, horses, dogs, monkeys and chickens, and Buddhist teaching kept beef off most tables for twelve centuries. When Japan opened to the West, foreign merchants in Kobe, a treaty port from 1868, prized the beef of the small black cattle of Tajima, in the hills of northern Hyōgo, and in 1872 the Meiji emperor let it be known that he ate beef. Around 1900 Japan crossed its cattle with Brown Swiss, Shorthorns, Devons, Simmentals and others, then turned back to its own lines; by the 1940s and 1950s four breeds were defined, together called Wagyu, 'Japanese cattle'. Isolated valleys had kept small, closed herds, and in one of them, in 1939, a bull called Tajiri was born: a 2012 survey found that 99.9 per cent of Japanese Black cows descend from him. Fed for two years or more, Wagyu lay down fat within the muscle, the marbling called shimofuri. In 1976 two black and two red bulls were sent to the United States for research; by 1998 a few hundred cattle and thousands of straws of semen had followed, before Japan halted exports. From them, Wagyu herds grew in Australia and the Americas.",
-        "es": "Las vacas llegaron a Japón desde la península de Corea hace unos 2000 años y se criaban para trabajar los arrozales. En 675 el emperador Tenmu prohibió comer vacas, caballos, perros, monos y gallinas, y la enseñanza budista mantuvo la carne de res lejos de la mayoría de las mesas durante doce siglos. Cuando Japón se abrió a Occidente, los comerciantes extranjeros de Kobe, puerto abierto desde 1868, apreciaron la carne del pequeño ganado negro de Tajima, en los cerros del norte de Hyōgo, y en 1872 el emperador Meiji hizo saber que comía carne de res. Hacia 1900 Japón cruzó su ganado con Pardo Suizo, Shorthorn, Devon, Simmental y otras razas, y luego volvió a sus propias líneas; entre las décadas de 1940 y 1950 se definieron cuatro razas, llamadas en conjunto Wagyu, «ganado japonés». Los valles aislados habían conservado hatos pequeños y cerrados, y en uno de ellos nació en 1939 un toro llamado Tajiri: un estudio de 2012 halló que el 99,9 % de las vacas Negras Japonesas desciende de él. Alimentados durante dos años o más, los Wagyu acumulan grasa dentro del músculo, el veteado llamado shimofuri. En 1976 se enviaron a Estados Unidos dos toros negros y dos colorados para investigación; hasta 1998 siguieron unos cientos de animales y miles de pajuelas de semen, antes de que Japón detuviera las exportaciones. A partir de ellos crecieron hatos Wagyu en Australia y América."
+        "en": "Cattle reached Japan from the Korean peninsula about 2,000 years ago and were kept to work the rice fields. In 675 the emperor Tenmu banned eating cattle, horses, dogs, monkeys and chickens, and Buddhist teaching kept beef off most tables for twelve centuries. When Japan opened to the West, foreign merchants in Kobe prized the beef of the small black cattle of Tajima, in the hills of northern Hyōgo, and in 1872 the Meiji emperor let it be known that he ate beef. Around 1900 Japan crossed its cattle with Brown Swiss, Shorthorns, Devons, Simmentals and others, then turned back to its own lines; by the 1940s and 1950s four breeds were defined, together called Wagyu, 'Japanese cattle'. In 1939 a bull called Tajiri was born in Tajima: a 2012 survey found that 99.9 per cent of Japanese Black cows descend from him. Fed for two years or more, Wagyu lay down fat within the muscle, the marbling called shimofuri. In 1976 two black and two red bulls were sent to the United States for research; by 1998 a few hundred cattle and thousands of straws of semen had followed, before Japan halted exports. From them, Wagyu herds grew in Australia and the Americas.",
+        "es": "Las vacas llegaron a Japón desde la península de Corea hace unos 2000 años y se criaban para trabajar los arrozales. En 675 el emperador Tenmu prohibió comer vacas, caballos, perros, monos y gallinas, y la enseñanza budista mantuvo la carne de res lejos de la mayoría de las mesas durante doce siglos. Cuando Japón se abrió a Occidente, los comerciantes extranjeros de Kobe apreciaron la carne del pequeño ganado negro de Tajima, en los cerros del norte de Hyōgo, y en 1872 el emperador Meiji hizo saber que comía carne de res. Hacia 1900 Japón cruzó su ganado con Pardo Suizo, Shorthorn, Devon, Simmental y otras razas, y luego volvió a sus propias líneas; entre las décadas de 1940 y 1950 se definieron cuatro razas, llamadas en conjunto Wagyu, «ganado japonés». En 1939 nació en Tajima un toro llamado Tajiri: un estudio de 2012 halló que el 99,9 % de las vacas Negras Japonesas desciende de él. Alimentados durante dos años o más, los Wagyu acumulan grasa dentro del músculo, el veteado llamado shimofuri. En 1976 se enviaron a Estados Unidos dos toros negros y dos colorados para investigación; hasta 1998 siguieron unos cientos de animales y miles de pajuelas de semen, antes de que Japón detuviera las exportaciones. A partir de ellos crecieron hatos Wagyu en Australia y América."
       },
       "camera": { "lon": 136.5, "lat": 35.2, "zoom": 5.6 },
       "places": [
@@ -1275,10 +1275,10 @@
           "name": { "en": "Wagyu", "es": "Wagyu" },
           "type": "breed",
           "cat": "cattle",
-          "at": [134.55, 35.55],
+          "at": [133.5,  35.05],
           "date": "1944",
           "country": "JPN",
-          "place": { "en": "Japan; its most famous line comes from Tajima, northern Hyōgo", "es": "Japón; su línea más famosa viene de Tajima, en el norte de Hyōgo" },
+          "place": { "en": "The Chūgoku mountains of western Japan", "es": "Los montes de Chūgoku, en el oeste de Japón" },
           "text": {
             "en": "'Japanese cattle': four breeds, above all the Japanese Black, made from old draught cattle and bred for intensely marbled beef. Japan defined the breeds in the 1940s and 1950s.",
             "es": "«Ganado japonés»: cuatro razas, sobre todo la Negra Japonesa, formadas a partir del viejo ganado de tiro y criadas por una carne de veteado intenso. Japón definió las razas entre las décadas de 1940 y 1950."
@@ -1296,7 +1296,7 @@
       "title": { "en": "Ranches in the Amazon", "es": "Estancias en la Amazonia" },
       "text": {
         "en": "From the 1970s, roads and subsidies brought ranchers and their Nelore into the Amazon. Pasture now covers about 86 per cent of the forest land cleared there; in 2009 the big meatpackers pledged to stop buying from new clearings.",
-        "es": "Desde la década de 1970, las carreteras y los subsidios llevaron a los ganaderos y su Nelore a la Amazonia. Las pasturas ocupan hoy cerca del 86 % de la selva talada allí; en 2009 los grandes frigoríficos se comprometieron a no comprar de nuevos desmontes."
+        "es": "Desde la década de 1970, carreteras y subsidios llevaron a los ganaderos y su Nelore a la Amazonia. Las pasturas cubren cerca del 86 % de la selva talada; en 2009 los grandes frigoríficos prometieron no comprar de nuevos desmontes."
       },
       "details": {
         "en": "Brazil's military government saw the Amazon as empty land to be 'integrated'. Highways such as the Belém–Brasília and the Trans-Amazonian, and tax breaks from 1966 for big ranching projects, paid for clearing the forest. Cattle were the cheapest way to claim land: cut and burn the trees, sow grass, put in Nelore. Grileiros, land grabbers, forged titles and pushed out small farmers and Indigenous peoples, and conflicts over land killed hundreds. Deforestation in the Brazilian Amazon peaked at about 27,800 km² in 2004. Satellite monitoring, police raids, credit rules and new protected areas cut it by some four fifths by 2012. In June 2009 federal prosecutors in Pará sued ranches and the buyers of their cattle, and Greenpeace published 'Slaughtering the Amazon'; in October the largest meatpackers, JBS, Marfrig, Minerva and Bertin, signed pledges not to buy cattle from newly cleared farms, Indigenous lands or farms using slave labour. Cattle 'laundered' through intermediate farms still slip through, and clearing rose again after 2019. MapBiomas found that pasture covered 86 per cent of the land deforested in the Legal Amazon in 2021.",
