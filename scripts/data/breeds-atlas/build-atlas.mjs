@@ -60,9 +60,11 @@ function kmFrom(f, at) {
 }
 
 const outs = [];
+// No id in two atlases: the quizzes and the stories' map links find a breed by its id alone.
+const everyId = new Map();
 for (const [animal, def] of Object.entries(ANIMALS)) {
   const dir = path.join(SRC, def.dir);
-  if (!fs.existsSync(dir)) continue;
+  if (!fs.existsSync(dir) || (only && !only.startsWith(`${def.dir}/`))) continue;
   const all = [], ids = new Map();
   const regions = [];
   for (const file of fs.readdirSync(dir).filter((f) => f.endsWith('.json') && (!only || `${def.dir}/${f}` === only)).sort()) {
@@ -134,6 +136,7 @@ for (const [animal, def] of Object.entries(ANIMALS)) {
       return o;
     }),
   };
+  for (const b of all) { if (everyId.has(b.id) && everyId.get(b.id) !== animal) err(b.id, `also in the ${everyId.get(b.id)} atlas`); everyId.set(b.id, animal); }
   outs.push([animal, JSON.stringify(out) + '\n', all.length]);
 }
 
