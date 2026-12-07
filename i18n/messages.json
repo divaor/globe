@@ -1,6 +1,6 @@
 {
  "about": "The app's texts, by their English (scripts/i18n/extract.mjs). A language file, public/data/i18n/<lang>.json, maps each \"en\" (or \"key\", for a text with a context: the same English with another meaning) to its translation; \"es\" is the Spanish, for reference.",
- "count": 7195,
+ "count": 7198,
  "messages": [
   {
    "en": " (below sea level)",
@@ -2236,7 +2236,7 @@
    "en": "AD {0}",
    "es": "{0} d. C.",
    "where": [
-    "src/modes/stories.ts:366"
+    "src/modes/stories.ts:367"
    ]
   },
   {
@@ -3338,7 +3338,7 @@
    "en": "All stories",
    "es": "Todas las historias",
    "where": [
-    "src/app/i18n.ts:325"
+    "src/app/i18n.ts:328"
    ]
   },
   {
@@ -3916,6 +3916,15 @@
    "es": "Animales que viven cerca de {0}:",
    "where": [
     "src/wild/finder.ts:304"
+   ]
+  },
+  {
+   "en": "Animals we tamed and bred",
+   "es": "Los animales que domesticamos y criamos",
+   "where": [
+    "src/app/i18n.ts:238",
+    "src/learn/learn.ts:2674",
+    "src/modes/stories.ts:207"
    ]
   },
   {
@@ -4576,9 +4585,9 @@
    "en": "Art of the world",
    "es": "Arte del mundo",
    "where": [
-    "src/app/i18n.ts:259",
+    "src/app/i18n.ts:262",
     "src/learn/learn.ts:2674",
-    "src/modes/stories.ts:214"
+    "src/modes/stories.ts:215"
    ]
   },
   {
@@ -5061,7 +5070,7 @@
    "en": "Athletes",
    "es": "Atletas",
    "where": [
-    "src/app/i18n.ts:313"
+    "src/app/i18n.ts:316"
    ]
   },
   {
@@ -5954,7 +5963,7 @@
    "en": "Beside another life…",
    "es": "Junto a otra vida…",
    "where": [
-    "src/app/i18n.ts:281"
+    "src/app/i18n.ts:284"
    ]
   },
   {
@@ -6315,9 +6324,9 @@
    "en": "Books and writers",
    "es": "Libros y escritores",
    "where": [
-    "src/app/i18n.ts:256",
+    "src/app/i18n.ts:259",
     "src/learn/learn.ts:2674",
-    "src/modes/stories.ts:213"
+    "src/modes/stories.ts:214"
    ]
   },
   {
@@ -6418,7 +6427,7 @@
    "en": "Born",
    "es": "Nació",
    "where": [
-    "src/app/i18n.ts:284",
+    "src/app/i18n.ts:287",
     "src/lives/born.ts:148"
    ]
   },
@@ -6553,7 +6562,7 @@
    "en": "Both in {place}",
    "es": "Ambos en {place}",
    "where": [
-    "src/app/i18n.ts:289"
+    "src/app/i18n.ts:292"
    ]
   },
   {
@@ -6731,14 +6740,14 @@
    "en": "Browse",
    "es": "Explorar",
    "where": [
-    "src/app/i18n.ts:328"
+    "src/app/i18n.ts:331"
    ]
   },
   {
    "en": "Browse everything",
    "es": "Explorarlo todo",
    "where": [
-    "src/app/i18n.ts:332"
+    "src/app/i18n.ts:335"
    ]
   },
   {
@@ -7224,7 +7233,7 @@
    "where": [
     "src/addons/panel.ts:170",
     "src/app/backup.ts:132",
-    "src/app/i18n.ts:283",
+    "src/app/i18n.ts:286",
     "src/ui/terrain.ts:129"
    ]
   },
@@ -7529,7 +7538,7 @@
    "en": "Champions",
    "es": "Campeón",
    "where": [
-    "src/app/i18n.ts:304"
+    "src/app/i18n.ts:307"
    ]
   },
   {
@@ -8040,7 +8049,7 @@
    "en": "Close and go back to the list",
    "es": "Cerrar y volver a la lista",
    "where": [
-    "src/modes/stories.ts:1673"
+    "src/modes/stories.ts:1674"
    ]
   },
   {
@@ -8401,7 +8410,7 @@
    "en": "Coming soon",
    "es": "Próximamente",
    "where": [
-    "src/app/i18n.ts:356"
+    "src/app/i18n.ts:359"
    ]
   },
   {
@@ -9043,7 +9052,7 @@
    "en": "Countries are drawn with today’s borders: a team of the past (the Soviet Union, Yugoslavia) colours all the countries it is today. Tap a country for its result.",
    "es": "Los países se dibujan con sus fronteras de hoy: un equipo del pasado (la Unión Soviética, Yugoslavia) colorea todos los países que hoy lo forman. Toca un país para ver su resultado.",
    "where": [
-    "src/app/i18n.ts:320"
+    "src/app/i18n.ts:323"
    ]
   },
   {
@@ -9448,8 +9457,8 @@
    "where": [
     "src/addons/stories.ts:297",
     "src/addons/stories.ts:341",
-    "src/modes/stories.ts:219",
-    "src/modes/stories.ts:521"
+    "src/modes/stories.ts:220",
+    "src/modes/stories.ts:522"
    ]
   },
   {
@@ -10244,7 +10253,7 @@
    "en": "Did not take part",
    "es": "No participó",
    "where": [
-    "src/app/i18n.ts:308"
+    "src/app/i18n.ts:311"
    ]
   },
   {
@@ -10258,7 +10267,7 @@
    "en": "Died",
    "es": "Murió",
    "where": [
-    "src/app/i18n.ts:285",
+    "src/app/i18n.ts:288",
     "src/lives/born.ts:149"
    ]
   },
@@ -12689,7 +12698,7 @@
    "en": "Final ranking",
    "es": "Clasificación final",
    "where": [
-    "src/app/i18n.ts:315"
+    "src/app/i18n.ts:318"
    ]
   },
   {
@@ -13150,7 +13159,7 @@
    "en": "Follow a life place by place: where they were born, studied and worked, their great works and moments, exile and death. Scientists, writers, artists, musicians, leaders and athletes, from Hatshepsut to our time.",
    "es": "Sigue una vida lugar por lugar: dónde nació, estudió y trabajó, sus grandes obras y momentos, el exilio y la muerte. Científicos, escritores, artistas, músicos, líderes y deportistas, desde Hatshepsut hasta nuestro tiempo.",
    "where": [
-    "src/app/i18n.ts:269"
+    "src/app/i18n.ts:272"
    ]
   },
   {
@@ -13178,7 +13187,7 @@
    "en": "Follow their life",
    "es": "Seguir su vida",
    "where": [
-    "src/app/i18n.ts:286",
+    "src/app/i18n.ts:289",
     "src/lives/born.ts:152"
    ]
   },
@@ -13495,7 +13504,7 @@
    "en": "Fourth place",
    "es": "Cuarto lugar",
    "where": [
-    "src/app/i18n.ts:307"
+    "src/app/i18n.ts:310"
    ]
   },
   {
@@ -13755,7 +13764,7 @@
    "en": "From our earliest ancestors to the great civilizations: where people came from, where they went and what they built.",
    "es": "De nuestros primeros antepasados a las grandes civilizaciones: de dónde venimos, a dónde fuimos y qué construimos.",
    "where": [
-    "src/app/i18n.ts:322"
+    "src/app/i18n.ts:325"
    ]
   },
   {
@@ -13857,7 +13866,7 @@
    "en": "From the first rockets to footprints on the Moon and rovers on Mars: the space race, robots to the planets, and the astronomers who mapped the sky.",
    "es": "De los primeros cohetes a las huellas en la Luna y los vehículos en Marte: la carrera espacial, los robots que viajaron a los planetas y los astrónomos que cartografiaron el cielo.",
    "where": [
-    "src/app/i18n.ts:294"
+    "src/app/i18n.ts:297"
    ]
   },
   {
@@ -14760,7 +14769,7 @@
    "en": "Great books where they take place, and their writers where they lived: epics, tales that travelled, novels, poetry, literature in Spanish and the story of the book, with lines in their own languages.",
    "es": "Grandes libros donde transcurren, y sus autores donde vivieron: epopeyas, cuentos que viajaron, novelas, poesía, la literatura en español y la historia del libro, con versos y frases en su propia lengua.",
    "where": [
-    "src/app/i18n.ts:257"
+    "src/app/i18n.ts:260"
    ]
   },
   {
@@ -14775,7 +14784,7 @@
    "en": "Great journeys, from Xuanzang, Marco Polo and Ibn Battuta to Cook and the race to the Poles, and the routes that carried silk, spices, gold and salt, and enslaved people across the Atlantic.",
    "es": "Grandes viajes, de Xuanzang, Marco Polo e Ibn Battuta a Cook y la carrera a los polos, y las rutas que llevaron seda, especias, oro y sal, y personas esclavizadas a través del Atlántico.",
    "where": [
-    "src/app/i18n.ts:239"
+    "src/app/i18n.ts:242"
    ]
   },
   {
@@ -15253,7 +15262,7 @@
    "en": "Has a recording",
    "es": "Tiene una grabación",
    "where": [
-    "src/app/i18n.ts:299"
+    "src/app/i18n.ts:302"
    ]
   },
   {
@@ -15921,7 +15930,7 @@
    "en": "How",
    "es": "Cómo",
    "where": [
-    "src/app/i18n.ts:339",
+    "src/app/i18n.ts:342",
     "src/play/menu.ts:168"
    ]
   },
@@ -16049,6 +16058,13 @@
    "es": "Cómo vivía la gente en cada lugar del mapa de la fecha",
    "where": [
     "src/layers/packs/lifepast.ts:173"
+   ]
+  },
+  {
+   "en": "How people tamed wolves, wild cattle, horses, cats and many more, and bred them into the dogs, livestock and pets of today: where and when, how, and how they changed.",
+   "es": "Cómo la gente domesticó lobos, uros, caballos, gatos y muchos más, y los crió hasta hacerlos los perros, el ganado y las mascotas de hoy: dónde y cuándo, cómo y cómo cambiaron.",
+   "where": [
+    "src/app/i18n.ts:239"
    ]
   },
   {
@@ -17411,7 +17427,7 @@
    "en": "In: {name}",
    "es": "En: {name}",
    "where": [
-    "src/app/i18n.ts:354"
+    "src/app/i18n.ts:357"
    ]
   },
   {
@@ -17719,10 +17735,10 @@
    "en": "Inventions",
    "es": "Inventos",
    "where": [
-    "src/app/i18n.ts:262",
+    "src/app/i18n.ts:265",
     "src/layers/packs/heritage.ts:533",
     "src/learn/learn.ts:2674",
-    "src/modes/stories.ts:215",
+    "src/modes/stories.ts:216",
     "src/play/pin.ts:24"
    ]
   },
@@ -18451,9 +18467,9 @@
    "en": "Journeys and trade routes",
    "es": "Viajes y rutas comerciales",
    "where": [
-    "src/app/i18n.ts:238",
+    "src/app/i18n.ts:241",
     "src/learn/learn.ts:2674",
-    "src/modes/stories.ts:207"
+    "src/modes/stories.ts:208"
    ]
   },
   {
@@ -19495,7 +19511,7 @@
    "en": "Legacy",
    "es": "Legado",
    "where": [
-    "src/app/i18n.ts:326",
+    "src/app/i18n.ts:329",
     "src/legacy/legacy.ts:116"
    ]
   },
@@ -19933,14 +19949,14 @@
    "en": "Listed in {y}, removed in {x}",
    "es": "Inscrito en {y}, retirado en {x}",
    "where": [
-    "src/app/i18n.ts:347"
+    "src/app/i18n.ts:350"
    ]
   },
   {
    "en": "Listed in {y}; part of {into} since {m}",
    "es": "Inscrito en {y}; parte de {into} desde {m}",
    "where": [
-    "src/app/i18n.ts:348"
+    "src/app/i18n.ts:351"
    ]
   },
   {
@@ -20064,7 +20080,7 @@
    "en": "Lived",
    "es": "Vivió",
    "where": [
-    "src/app/i18n.ts:351",
+    "src/app/i18n.ts:354",
     "src/deeptime/deeptime.ts:975"
    ]
   },
@@ -20102,8 +20118,8 @@
    "en": "Lives on the map",
    "es": "Vidas en el mapa",
    "where": [
-    "src/app/i18n.ts:268",
-    "src/modes/stories.ts:218"
+    "src/app/i18n.ts:271",
+    "src/modes/stories.ts:219"
    ]
   },
   {
@@ -21370,7 +21386,7 @@
    "en": "Masterpieces where they were made and where they are now, from cave paintings to modern art, and the works taken in war and by empires, and those returned.",
    "es": "Obras maestras donde se hicieron y donde están hoy, de las pinturas rupestres al arte moderno, y las obras que se llevaron las guerras y los imperios, y las que se devolvieron.",
    "where": [
-    "src/app/i18n.ts:260"
+    "src/app/i18n.ts:263"
    ]
   },
   {
@@ -21553,15 +21569,15 @@
    "en": "Medal table",
    "es": "Medallero",
    "where": [
-    "src/app/i18n.ts:310",
-    "src/app/i18n.ts:316"
+    "src/app/i18n.ts:313",
+    "src/app/i18n.ts:319"
    ]
   },
   {
    "en": "Medals",
    "es": "Medallas",
    "where": [
-    "src/app/i18n.ts:309"
+    "src/app/i18n.ts:312"
    ]
   },
   {
@@ -22683,9 +22699,9 @@
    "en": "Music and dance",
    "es": "Música y baile",
    "where": [
-    "src/app/i18n.ts:253",
+    "src/app/i18n.ts:256",
     "src/learn/learn.ts:2674",
-    "src/modes/stories.ts:212"
+    "src/modes/stories.ts:213"
    ]
   },
   {
@@ -22715,14 +22731,14 @@
    "en": "Music on: each step with a recording plays a short clip of it.",
    "es": "Música activada: cada paso con una grabación toca un fragmento.",
    "where": [
-    "src/app/i18n.ts:297"
+    "src/app/i18n.ts:300"
    ]
   },
   {
    "en": "Music with the story",
    "es": "Música con la historia",
    "where": [
-    "src/app/i18n.ts:296"
+    "src/app/i18n.ts:299"
    ]
   },
   {
@@ -23051,7 +23067,7 @@
    "en": "Nation",
    "es": "País",
    "where": [
-    "src/app/i18n.ts:301"
+    "src/app/i18n.ts:304"
    ]
   },
   {
@@ -23160,9 +23176,9 @@
    "en": "Natural disasters",
    "es": "Desastres naturales",
    "where": [
-    "src/app/i18n.ts:250",
+    "src/app/i18n.ts:253",
     "src/learn/learn.ts:2674",
-    "src/modes/stories.ts:211"
+    "src/modes/stories.ts:212"
    ]
   },
   {
@@ -23616,7 +23632,7 @@
     "src/green/cards.ts:64",
     "src/guide/guide.ts:155",
     "src/legacy/legacy.ts:200",
-    "src/modes/stories.ts:793"
+    "src/modes/stories.ts:794"
    ]
   },
   {
@@ -24021,7 +24037,7 @@
    "en": "No life matches.",
    "es": "Ninguna vida coincide.",
    "where": [
-    "src/app/i18n.ts:278"
+    "src/app/i18n.ts:281"
    ]
   },
   {
@@ -24466,7 +24482,7 @@
    "en": "Not certain",
    "es": "No es seguro",
    "where": [
-    "src/app/i18n.ts:274"
+    "src/app/i18n.ts:277"
    ]
   },
   {
@@ -24730,7 +24746,7 @@
    "en": "Nothing found",
    "es": "No se ha encontrado nada",
    "where": [
-    "src/app/i18n.ts:352"
+    "src/app/i18n.ts:355"
    ]
   },
   {
@@ -24855,14 +24871,14 @@
    "es": "Hoy en",
    "where": [
     "src/artguide/cards.ts:47",
-    "src/modes/stories.ts:1601"
+    "src/modes/stories.ts:1602"
    ]
   },
   {
    "en": "Now playing",
    "es": "Suena",
    "where": [
-    "src/app/i18n.ts:298"
+    "src/app/i18n.ts:301"
    ]
   },
   {
@@ -25381,7 +25397,7 @@
    "en": "On the List of World Heritage in Danger",
    "es": "En la Lista del Patrimonio Mundial en Peligro",
    "where": [
-    "src/app/i18n.ts:350"
+    "src/app/i18n.ts:353"
    ]
   },
   {
@@ -25458,7 +25474,7 @@
    "en": "On the map",
    "es": "En el mapa",
    "where": [
-    "src/app/i18n.ts:327",
+    "src/app/i18n.ts:330",
     "src/artguide/artguide.ts:113",
     "src/green/finder.ts:78",
     "src/guide/guide.ts:432",
@@ -26932,7 +26948,7 @@
    "en": "Peoples and civilizations",
    "es": "Pueblos y civilizaciones",
    "where": [
-    "src/app/i18n.ts:321",
+    "src/app/i18n.ts:324",
     "src/modes/stories.ts:203"
    ]
   },
@@ -27132,7 +27148,7 @@
    "en": "Pick a life to follow it on the map. Each step is a place and a date, with the age they were, and the way from the last place is drawn. Tap a marker for its card, and \"Details\" for more.",
    "es": "Elige una vida para seguirla en el mapa. Cada paso es un lugar y una fecha, con la edad que tenía, y se dibuja el camino desde el lugar anterior. Toca un marcador para ver su ficha, y «Detalles» para saber más.",
    "where": [
-    "src/app/i18n.ts:270"
+    "src/app/i18n.ts:273"
    ]
   },
   {
@@ -27160,14 +27176,21 @@
    "en": "Pick a story to see it on the map. Each marker is a place; its card says when it joined the World Heritage List and whether it is in danger. For every site on the list, turn on the World Heritage filter.",
    "es": "Elige una historia para verla en el mapa. Cada marcador es un lugar; su ficha dice cuándo entró en la Lista del Patrimonio Mundial y si está en peligro. Para ver todos los sitios de la lista, activa el filtro Patrimonio de la Humanidad.",
    "where": [
-    "src/app/i18n.ts:267"
+    "src/app/i18n.ts:270"
    ]
   },
   {
    "en": "Pick a story to see it on the map. Each marker is where a work was made; its card shows where it is now. Tap the picture to see it full screen and zoom in.",
    "es": "Elige una historia para verla en el mapa. Cada marcador está donde se hizo una obra; su ficha muestra dónde está hoy. Toca la imagen para verla en pantalla completa y acercarla.",
    "where": [
-    "src/app/i18n.ts:261"
+    "src/app/i18n.ts:264"
+   ]
+  },
+  {
+   "en": "Pick a story to see it on the map. Each marker is where something happened: a first tamed animal, a breed shaped, a kennel club or a show. Arrows show how animals travelled with people. Tap a marker for its card.",
+   "es": "Elige una historia para verla en el mapa. Cada marcador es donde algo pasó: un primer animal domesticado, una raza formada, un club o una exposición. Las flechas muestran cómo viajaron los animales con la gente. Toca un marcador para ver su ficha.",
+   "where": [
+    "src/app/i18n.ts:240"
    ]
   },
   {
@@ -27181,63 +27204,63 @@
    "en": "Pick a story to see it on the map. Each marker is where something was invented; arrows show how it travelled. Tap a marker for its card and who invented it.",
    "es": "Elige una historia para verla en el mapa. Cada marcador está donde se inventó algo; las flechas muestran cómo viajó. Toca un marcador para ver su ficha y quién lo inventó.",
    "where": [
-    "src/app/i18n.ts:264"
+    "src/app/i18n.ts:267"
    ]
   },
   {
    "en": "Pick a story to see it on the map. Each step draws the next stretch of the journey, and the way already travelled stays on the map. Tap a marker for its card, and \"Details\" for more.",
    "es": "Elige una historia para verla en el mapa. Cada paso dibuja el siguiente tramo del viaje, y el camino ya recorrido queda en el mapa. Toca un marcador para ver su ficha, y \"Detalles\" para saber más.",
    "where": [
-    "src/app/i18n.ts:240"
+    "src/app/i18n.ts:243"
    ]
   },
   {
    "en": "Pick a story to see it on the map. Each step shows what happened at that hour, day or year, and how far its effects reached. Tap a marker for its card, and \"Details\" for more.",
    "es": "Elige una historia para verla en el mapa. Cada paso muestra lo que pasó en esa hora, ese día o ese año, y hasta dónde llegaron sus efectos. Toca un marcador para ver su ficha y «Detalles» para saber más.",
    "where": [
-    "src/app/i18n.ts:252"
+    "src/app/i18n.ts:255"
    ]
   },
   {
    "en": "Pick a story to see it on the map. Each step shows where a disease had reached at that time, and how it travelled. Tap a marker for its card, and \"Details\" for more.",
    "es": "Elige una historia para verla en el mapa. Cada paso muestra hasta dónde había llegado una enfermedad en ese momento y cómo viajó. Toca un marcador para ver su ficha y «Detalles» para saber más.",
    "where": [
-    "src/app/i18n.ts:249"
+    "src/app/i18n.ts:252"
    ]
   },
   {
    "en": "Pick a story to see it on the map. Each step shows where a faith or a school of thought was followed at that time, and how it travelled. Tap a marker for its card, and \"Details\" for more.",
    "es": "Elige una historia para verla en el mapa. Cada paso muestra dónde se seguía una religión o una escuela de pensamiento en ese momento, y cómo viajó. Toca un marcador para ver su ficha, y \"Detalles\" para saber más.",
    "where": [
-    "src/app/i18n.ts:243"
+    "src/app/i18n.ts:246"
    ]
   },
   {
    "en": "Pick a story to see it on the map. Each step shows where a script was written or a language spoken at that time. Tap a marker for its card: scripts and languages show a sample in their own letters.",
    "es": "Elige una historia para verla en el mapa. Cada paso muestra dónde se escribía una escritura o se hablaba una lengua en ese momento. Toca un marcador para ver su ficha: las escrituras y las lenguas muestran un ejemplo en sus propias letras.",
    "where": [
-    "src/app/i18n.ts:246"
+    "src/app/i18n.ts:249"
    ]
   },
   {
    "en": "Pick a story to see it on the map. Each step shows where books were written and where they take place. Tap a marker for its card: many show a famous line in its own language.",
    "es": "Elige una historia para verla en el mapa. Cada paso muestra dónde se escribieron los libros y dónde transcurren. Toca un marcador para ver su ficha: muchas muestran una frase famosa en su propia lengua.",
    "where": [
-    "src/app/i18n.ts:258"
+    "src/app/i18n.ts:261"
    ]
   },
   {
    "en": "Pick a story to see it on the map. Some steps happen on the Moon or Mars: the globe turns into that world, with the landing sites and the rovers' routes.",
    "es": "Elige una historia para verla en el mapa. Algunos pasos ocurren en la Luna o en Marte: el globo se convierte en ese mundo, con los sitios de aterrizaje y las rutas de los vehículos.",
    "where": [
-    "src/app/i18n.ts:295"
+    "src/app/i18n.ts:298"
    ]
   },
   {
    "en": "Pick a story to see it on the map. Tap a marker for its card: many play a short clip of a free recording. Turn on ♪ in the story bar to hear each step’s music while the map moves.",
    "es": "Elige una historia para verla en el mapa. Toca un marcador para ver su ficha: muchas tocan un fragmento de una grabación libre. Activa ♪ en la barra de la historia para oír la música de cada paso mientras se mueve el mapa.",
    "where": [
-    "src/app/i18n.ts:255"
+    "src/app/i18n.ts:258"
    ]
   },
   {
@@ -27251,14 +27274,14 @@
    "en": "Pick a story to see it on the map. Tap a marker for the find, the city or the people, and \"Details\" for more.",
    "es": "Elige una historia para verla en el mapa. Toca un marcador para conocer el hallazgo, la ciudad o el pueblo, y \"Detalles\" para saber más.",
    "where": [
-    "src/app/i18n.ts:323"
+    "src/app/i18n.ts:326"
    ]
   },
   {
    "en": "Pick a tour to see it on the map. Tap a marker for who built it, why and how, and \"Details\" for more.",
    "es": "Elige un recorrido para verlo en el mapa. Toca un marcador para saber quién lo construyó, por qué y cómo, y \"Detalles\" para saber más.",
    "where": [
-    "src/app/i18n.ts:324"
+    "src/app/i18n.ts:327"
    ]
   },
   {
@@ -27279,7 +27302,7 @@
    "en": "Pick the life to set beside {name}",
    "es": "Elige la vida que quieres junto a {name}",
    "where": [
-    "src/app/i18n.ts:282"
+    "src/app/i18n.ts:285"
    ]
   },
   {
@@ -27454,9 +27477,9 @@
    "en": "Plagues and cures",
    "es": "Epidemias y curas",
    "where": [
-    "src/app/i18n.ts:247",
+    "src/app/i18n.ts:250",
     "src/learn/learn.ts:2674",
-    "src/modes/stories.ts:210"
+    "src/modes/stories.ts:211"
    ]
   },
   {
@@ -27645,7 +27668,7 @@
    "en": "Plate tectonics: watch the supercontinent break apart into today’s continents (and go back to Rodinia, 1 billion years ago).",
    "es": "Tectónica de placas: mira cómo el supercontinente se separa en los continentes actuales (y retrocede hasta Rodinia, hace 1000 millones de años).",
    "where": [
-    "src/app/i18n.ts:355"
+    "src/app/i18n.ts:358"
    ]
   },
   {
@@ -28526,7 +28549,7 @@
    "en": "Read all of it",
    "es": "Leer todo",
    "where": [
-    "src/app/i18n.ts:331"
+    "src/app/i18n.ts:334"
    ]
   },
   {
@@ -28536,7 +28559,7 @@
     "src/addons/player.ts:597",
     "src/deeptime/deeptime.ts:1202",
     "src/learn/learn.ts:2807",
-    "src/modes/stories.ts:1799",
+    "src/modes/stories.ts:1800",
     "src/ui/ambient.ts:93"
    ]
   },
@@ -28579,7 +28602,7 @@
    "en": "Read more about it",
    "es": "Más información",
    "where": [
-    "src/modes/stories.ts:1597"
+    "src/modes/stories.ts:1598"
    ]
   },
   {
@@ -28808,9 +28831,9 @@
    "en": "Religions and philosophies",
    "es": "Religiones y filosofías",
    "where": [
-    "src/app/i18n.ts:241",
+    "src/app/i18n.ts:244",
     "src/learn/learn.ts:2674",
-    "src/modes/stories.ts:208"
+    "src/modes/stories.ts:209"
    ]
   },
   {
@@ -29033,7 +29056,7 @@
    "where": [
     "src/addons/player.ts:429",
     "src/app/i18n.ts:205",
-    "src/app/i18n.ts:312",
+    "src/app/i18n.ts:315",
     "src/learn/learn.ts:2178",
     "src/play/hilo.ts:169"
    ]
@@ -29602,7 +29625,7 @@
    "en": "Runners-up",
    "es": "Subcampeón",
    "where": [
-    "src/app/i18n.ts:305"
+    "src/app/i18n.ts:308"
    ]
   },
   {
@@ -30352,14 +30375,14 @@
    "en": "Search",
    "es": "Buscar",
    "where": [
-    "src/app/i18n.ts:333"
+    "src/app/i18n.ts:336"
    ]
   },
   {
    "en": "Search a name, a field or a place…",
    "es": "Busca un nombre, un campo o un lugar…",
    "where": [
-    "src/app/i18n.ts:276"
+    "src/app/i18n.ts:279"
    ]
   },
   {
@@ -31563,7 +31586,7 @@
    "en": "Since {y}",
    "es": "Desde {y}",
    "where": [
-    "src/app/i18n.ts:343"
+    "src/app/i18n.ts:346"
    ]
   },
   {
@@ -31626,7 +31649,7 @@
    "en": "Size",
    "es": "Tamaño",
    "where": [
-    "src/app/i18n.ts:340",
+    "src/app/i18n.ts:343",
     "src/deeptime/deeptime.ts:981",
     "src/layers/packs/earth.ts:409",
     "src/sky/galaxy.ts:362",
@@ -32190,8 +32213,8 @@
    "en": "Space exploration",
    "es": "Exploración espacial",
    "where": [
-    "src/app/i18n.ts:293",
-    "src/modes/stories.ts:217"
+    "src/app/i18n.ts:296",
+    "src/modes/stories.ts:218"
    ]
   },
   {
@@ -32392,7 +32415,7 @@
    "en": "Sports today: where each is played",
    "es": "El deporte hoy: dónde se juega cada uno",
    "where": [
-    "src/modes/stories.ts:560"
+    "src/modes/stories.ts:561"
    ]
   },
   {
@@ -32740,7 +32763,7 @@
    "en": "Stayed away or kept out",
    "es": "Ausentes o excluidos",
    "where": [
-    "src/app/i18n.ts:319"
+    "src/app/i18n.ts:322"
    ]
   },
   {
@@ -32862,7 +32885,7 @@
    "where": [
     "src/addons/player.ts:597",
     "src/learn/learn.ts:2807",
-    "src/modes/stories.ts:1799"
+    "src/modes/stories.ts:1800"
    ]
   },
   {
@@ -32898,7 +32921,7 @@
    "en": "Stories step by step.",
    "es": "Historias paso a paso.",
    "where": [
-    "src/modes/stories.ts:504"
+    "src/modes/stories.ts:505"
    ]
   },
   {
@@ -33939,7 +33962,7 @@
    "en": "Team",
    "es": "Selección",
    "where": [
-    "src/app/i18n.ts:300"
+    "src/app/i18n.ts:303"
    ]
   },
   {
@@ -34565,7 +34588,7 @@
    "en": "The Black Death month by month, smallpox, cholera and John Snow, malaria, the 1918 flu, HIV and COVID-19, and the people who found the germs, the vaccines and the medicines that fight them.",
    "es": "La peste negra mes a mes, la viruela, el cólera y John Snow, la malaria, la gripe de 1918, el VIH y la COVID-19, y quienes descubrieron los microbios, las vacunas y los medicamentos que los combaten.",
    "where": [
-    "src/app/i18n.ts:248"
+    "src/app/i18n.ts:251"
    ]
   },
   {
@@ -36495,7 +36518,7 @@
    "where": [
     "src/artguide/cards.ts:53",
     "src/artguide/cards.ts:69",
-    "src/modes/stories.ts:1602"
+    "src/modes/stories.ts:1603"
    ]
   },
   {
@@ -38599,7 +38622,7 @@
    "en": "The separate inventions of writing, the journey of the alphabet, the scripts of East Asia and the scripts made by one person, the lost scripts and their code breakers, and how the great language families spread.",
    "es": "Las invenciones de la escritura, el viaje del alfabeto, las escrituras de Asia oriental y las creadas por una sola persona, las escrituras perdidas y quienes las descifraron, y cómo se extendieron las grandes familias de lenguas.",
    "where": [
-    "src/app/i18n.ts:245"
+    "src/app/i18n.ts:248"
    ]
   },
   {
@@ -38758,7 +38781,7 @@
    "en": "The story of UNESCO’s World Heritage List: how saving Abu Simbel started it, sites destroyed and rebuilt, nature saved, and Latin America’s history in its heritage.",
    "es": "La historia de la Lista del Patrimonio Mundial de la UNESCO: cómo empezó al salvar Abu Simbel, sitios destruidos y reconstruidos, la naturaleza salvada y la historia de América Latina en su patrimonio.",
    "where": [
-    "src/app/i18n.ts:266"
+    "src/app/i18n.ts:269"
    ]
   },
   {
@@ -39336,7 +39359,7 @@
    "en": "Their buildings",
    "es": "Sus edificios",
    "where": [
-    "src/app/i18n.ts:288"
+    "src/app/i18n.ts:291"
    ]
   },
   {
@@ -39350,7 +39373,7 @@
    "en": "Their paths cross",
    "es": "Sus caminos se cruzan",
    "where": [
-    "src/app/i18n.ts:275"
+    "src/app/i18n.ts:278"
    ]
   },
   {
@@ -39523,7 +39546,7 @@
    "en": "Third place",
    "es": "Tercer lugar",
    "where": [
-    "src/app/i18n.ts:306"
+    "src/app/i18n.ts:309"
    ]
   },
   {
@@ -40320,8 +40343,8 @@
    "en": "Today",
    "es": "Hoy",
    "where": [
-    "src/app/i18n.ts:273",
-    "src/app/i18n.ts:341",
+    "src/app/i18n.ts:276",
+    "src/app/i18n.ts:344",
     "src/deeptime/deeptime.ts:128",
     "src/deeptime/deeptime.ts:328",
     "src/green/cards.ts:116"
@@ -40688,7 +40711,7 @@
    "es": "Total",
    "where": [
     "src/app/i18n.ts:208",
-    "src/app/i18n.ts:302"
+    "src/app/i18n.ts:305"
    ]
   },
   {
@@ -41252,21 +41275,21 @@
    "en": "Two lives on one map, step by step in the order they happened. A handshake marks where their paths crossed.",
    "es": "Dos vidas en un mismo mapa, paso a paso en el orden en que ocurrieron. Un apretón de manos marca dónde se cruzaron sus caminos.",
    "where": [
-    "src/app/i18n.ts:291"
+    "src/app/i18n.ts:294"
    ]
   },
   {
    "en": "Two lives side by side",
    "es": "Dos vidas lado a lado",
    "where": [
-    "src/app/i18n.ts:279"
+    "src/app/i18n.ts:282"
    ]
   },
   {
    "en": "Two people on one map, in the same years, and where their paths crossed.",
    "es": "Dos personas en un mismo mapa, en los mismos años, y dónde se cruzaron sus caminos.",
    "where": [
-    "src/app/i18n.ts:280"
+    "src/app/i18n.ts:283"
    ]
   },
   {
@@ -41422,7 +41445,7 @@
    "en": "UNESCO",
    "es": "UNESCO",
    "where": [
-    "src/app/i18n.ts:349"
+    "src/app/i18n.ts:352"
    ]
   },
   {
@@ -42026,7 +42049,7 @@
    "en": "Vesuvius in AD 79, the Lisbon earthquake of 1755, Tambora and the year without a summer, Krakatoa, the 2004 tsunami and more: hour by hour, with their effects around the world.",
    "es": "El Vesubio en el año 79, el terremoto de Lisboa de 1755, el Tambora y el año sin verano, el Krakatoa, el tsunami de 2004 y más: hora a hora, con sus efectos en todo el mundo.",
    "where": [
-    "src/app/i18n.ts:251"
+    "src/app/i18n.ts:254"
    ]
   },
   {
@@ -42920,7 +42943,7 @@
    "es": "Cuándo",
    "where": [
     "src/addons/filters.ts:245",
-    "src/app/i18n.ts:335",
+    "src/app/i18n.ts:338",
     "src/deeptime/deeptime.ts:999",
     "src/green/cards.ts:173",
     "src/layers/packs/heritage.ts:523"
@@ -43096,7 +43119,7 @@
    "es": "Dónde",
    "where": [
     "src/addons/filters.ts:249",
-    "src/app/i18n.ts:336",
+    "src/app/i18n.ts:339",
     "src/green/cards.ts:114",
     "src/green/cards.ts:174",
     "src/green/cards.ts:191"
@@ -43536,7 +43559,7 @@
    "en": "Where music and dance were born and how they travelled: the oldest flutes, classical music, the instruments of the world, jazz and blues, rock and hip hop, Latin rhythms and the dances of the world, with short clips of free recordings.",
    "es": "Dónde nacieron la música y el baile y cómo viajaron: las flautas más antiguas, la música clásica, los instrumentos del mundo, el jazz y el blues, el rock y el hip hop, los ritmos latinos y los bailes del mundo, con fragmentos de grabaciones libres.",
    "where": [
-    "src/app/i18n.ts:254"
+    "src/app/i18n.ts:257"
    ]
   },
   {
@@ -43572,7 +43595,7 @@
    "es": "Dónde nacieron los deportes",
    "where": [
     "src/layers/packs/heritage.ts:584",
-    "src/modes/stories.ts:560"
+    "src/modes/stories.ts:561"
    ]
   },
   {
@@ -43672,14 +43695,14 @@
    "en": "Where the world’s faiths and schools of thought began and how they spread, told neutrally: Hinduism, Buddhism, Judaism, Christianity, Islam, Sikhism, the ways of East Asia, African faiths in the Americas and the first philosophers.",
    "es": "Dónde nacieron las religiones y las escuelas de pensamiento del mundo y cómo se extendieron, contado con neutralidad: el hinduismo, el budismo, el judaísmo, el cristianismo, el islam, el sijismo, las tradiciones de Asia oriental, las religiones africanas en América y los primeros filósofos.",
    "where": [
-    "src/app/i18n.ts:242"
+    "src/app/i18n.ts:245"
    ]
   },
   {
    "en": "Where their works are now",
    "es": "Dónde están hoy sus obras",
    "where": [
-    "src/app/i18n.ts:287"
+    "src/app/i18n.ts:290"
    ]
   },
   {
@@ -43728,7 +43751,7 @@
    "en": "Where things were invented and how they travelled: China’s four great inventions, clocks, lenses, flight, the telegraph and the Web, power, everyday things, disputed firsts and inventions from Latin America.",
    "es": "Dónde se inventaron las cosas y cómo viajaron: los cuatro grandes inventos de China, los relojes, las lentes, el vuelo, el telégrafo y la web, la energía, las cosas de todos los días, los primeros en disputa y los inventos de América Latina.",
    "where": [
-    "src/app/i18n.ts:263"
+    "src/app/i18n.ts:266"
    ]
   },
   {
@@ -44554,7 +44577,7 @@
    "en": "Who",
    "es": "Quién",
    "where": [
-    "src/app/i18n.ts:337",
+    "src/app/i18n.ts:340",
     "src/space/surface.ts:263"
    ]
   },
@@ -44752,7 +44775,7 @@
    "en": "Why",
    "es": "Por qué",
    "where": [
-    "src/app/i18n.ts:338"
+    "src/app/i18n.ts:341"
    ]
   },
   {
@@ -45155,8 +45178,8 @@
    "en": "World Heritage",
    "es": "Patrimonio de la Humanidad",
    "where": [
-    "src/app/i18n.ts:265",
-    "src/app/i18n.ts:342",
+    "src/app/i18n.ts:268",
+    "src/app/i18n.ts:345",
     "src/fill/fill.ts:87",
     "src/guide/guide.ts:743",
     "src/layers/packs/heritage.ts:363"
@@ -45280,9 +45303,9 @@
    "en": "Writing and languages",
    "es": "Escritura y lenguas",
    "where": [
-    "src/app/i18n.ts:244",
+    "src/app/i18n.ts:247",
     "src/learn/learn.ts:2674",
-    "src/modes/stories.ts:209"
+    "src/modes/stories.ts:210"
    ]
   },
   {
@@ -46317,14 +46340,14 @@
    "en": "aged about {n}",
    "es": "con unos {n} años",
    "where": [
-    "src/app/i18n.ts:272"
+    "src/app/i18n.ts:275"
    ]
   },
   {
    "en": "aged {n}",
    "es": "a los {n} años",
    "where": [
-    "src/app/i18n.ts:271"
+    "src/app/i18n.ts:274"
    ]
   },
   {
@@ -46349,7 +46372,7 @@
    "en": "All",
    "es": "Todas",
    "where": [
-    "src/app/i18n.ts:277"
+    "src/app/i18n.ts:280"
    ]
   },
   {
@@ -46635,7 +46658,7 @@
    "es": "h. ",
    "where": [
     "src/lives/lives.ts:25",
-    "src/modes/stories.ts:1886"
+    "src/modes/stories.ts:1887"
    ]
   },
   {
@@ -46820,14 +46843,14 @@
    "en": "cultural and natural site",
    "es": "sitio cultural y natural",
    "where": [
-    "src/app/i18n.ts:346"
+    "src/app/i18n.ts:349"
    ]
   },
   {
    "en": "cultural site",
    "es": "sitio cultural",
    "where": [
-    "src/app/i18n.ts:344"
+    "src/app/i18n.ts:347"
    ]
   },
   {
@@ -46970,7 +46993,7 @@
    "en": "All",
    "es": "Todo",
    "where": [
-    "src/app/i18n.ts:334",
+    "src/app/i18n.ts:337",
     "src/artguide/data.ts:90"
    ]
   },
@@ -47685,7 +47708,7 @@
    "en": "less",
    "es": "menos",
    "where": [
-    "src/app/i18n.ts:330"
+    "src/app/i18n.ts:333"
    ]
   },
   {
@@ -47883,7 +47906,7 @@
    "en": "more",
    "es": "más",
    "where": [
-    "src/app/i18n.ts:329"
+    "src/app/i18n.ts:332"
    ]
   },
   {
@@ -47932,7 +47955,7 @@
    "en": "natural site",
    "es": "sitio natural",
    "where": [
-    "src/app/i18n.ts:345"
+    "src/app/i18n.ts:348"
    ]
   },
   {
@@ -51216,7 +51239,7 @@
    "es": "{0} a. C.",
    "where": [
     "src/legacy/legacy.ts:771",
-    "src/modes/stories.ts:366"
+    "src/modes/stories.ts:367"
    ]
   },
   {
@@ -51224,7 +51247,7 @@
    "es": "{0} a. C. – {1} d. C.",
    "where": [
     "src/legacy/legacy.ts:151",
-    "src/modes/stories.ts:390"
+    "src/modes/stories.ts:391"
    ]
   },
   {
@@ -51309,7 +51332,7 @@
    "es": "{0}–{1} a. C.",
    "where": [
     "src/legacy/legacy.ts:150",
-    "src/modes/stories.ts:389"
+    "src/modes/stories.ts:390"
    ]
   },
   {
@@ -51337,21 +51360,21 @@
    "en": "{a} and {b}",
    "es": "{a} y {b}",
    "where": [
-    "src/app/i18n.ts:290"
+    "src/app/i18n.ts:293"
    ]
   },
   {
    "en": "{city}: the guide",
    "es": "{city}: la guía",
    "where": [
-    "src/app/i18n.ts:292"
+    "src/app/i18n.ts:295"
    ]
   },
   {
    "en": "{country} was part of",
    "es": "{country} formaba parte de",
    "where": [
-    "src/app/i18n.ts:314"
+    "src/app/i18n.ts:317"
    ]
   },
   {
@@ -51407,28 +51430,28 @@
    "en": "{n} nations took part",
    "es": "Participaron {n} países",
    "where": [
-    "src/app/i18n.ts:317"
+    "src/app/i18n.ts:320"
    ]
   },
   {
    "en": "{n} teams took part",
    "es": "Participaron {n} selecciones",
    "where": [
-    "src/app/i18n.ts:318"
+    "src/app/i18n.ts:321"
    ]
   },
   {
    "en": "{n} things",
    "es": "{n} elementos",
    "where": [
-    "src/app/i18n.ts:353"
+    "src/app/i18n.ts:356"
    ]
   },
   {
    "en": "{r} place",
    "es": "{r} lugar",
    "where": [
-    "src/app/i18n.ts:311"
+    "src/app/i18n.ts:314"
    ]
   },
   {
@@ -51571,7 +51594,7 @@
    "en": "…and {n} more in Details",
    "es": "…y {n} más en Detalles",
    "where": [
-    "src/app/i18n.ts:303"
+    "src/app/i18n.ts:306"
    ]
   },
   {
