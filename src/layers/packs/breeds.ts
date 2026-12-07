@@ -19,6 +19,9 @@ import { BREED_STATUS, DOG_GROUPS, breedName, breedPicture, breedWhen, breedYear
 import { commons, summary, wikiHref, tx2, when, madeIn, sportWhen, NEW_RING, INVENTIONS_APART, inventionSize, type Cat, type SportItem } from './heritage';
 
 let APP: App | null = null;
+/** The dog breeds of the atlas (for the tamed map's cards), and a breed to select when the Dog breeds map opens. */
+let dogIds: Set<string> | null = null;
+let pendingBreed: string | null = null;
 
 // ---- Breeds of the world ------------------------------------------------------------------------------------------
 const SHOW = [
@@ -103,6 +106,7 @@ function breedsLayer(animal: string, o: { id: string; icon: string; name: { en: 
     },
     onOptionsChanged() { LC.requestRender(); },
     drawOverlay(rc, inst) {
+      if (pendingBreed && byId.has(pendingBreed)) { inst.state.sel = pendingBreed; pendingBreed = null; }
       const { ctx } = rc;
       const list = dots(rc, inst);
       const crowd = crowdOf<Breed>(inst, APART);
@@ -251,6 +255,7 @@ export const tamedMap: LayerDef = {
       loadJSON<{ items: SportItem[] }>('breeds/items.json'),
       loadJSON<{ categories?: Cat[] }>('breeds/index.json').catch(() => ({ categories: [] as Cat[] })),
     ]);
+    void loadAtlas('dog').then((a) => { dogIds = new Set(a.breeds.map((b) => b.id)); }).catch(() => undefined);
     tamedItems = items.items;
     tamedMade.clear();
     tamedCats = new Map((index.categories ?? []).map((c) => [c.id, c]));
@@ -331,7 +336,9 @@ function tamedCard(it: SportItem, ui: LayerTapUi) {
   if (it.wiki) links.push({ label: 'Wikipedia', href: wikiHref(it.wiki) });
   links.push({ label: L('Open its story', 'Abrir su historia'), onClick: () => APP?.emit('open-story', 'breeds', it.story, it.step) });
   // A breed of the breeds atlas: its own filter, with its card.
-  if (it.type === 'breed' && it.id && it.cat === 'dog') links.push({ label: L('On the Dog breeds map', 'En el mapa de Razas de perros'), onClick: () => void APP?.activate('dog-breeds') });
+  if (it.type === 'breed' && it.id && it.cat === 'dog' && dogIds?.has(it.id)) {
+    links.push({ label: L('On the Dog breeds map', 'En el mapa de Razas de perros'), onClick: () => { pendingBreed = it.id ?? null; void APP?.activate('dog-breeds'); LC.requestRender(); } });
+  }
   const image = it.img ? Promise.resolve(commons(it.img)) : it.wiki ? summary(it.wiki).then((x) => x?.thumb ?? null) : undefined;
   ui.card(it.icon, tx2(it.name), [cat ? `${cat.icon} ${tx2(cat.name)}` : '', L('Animals we tamed and bred', 'Los animales que domesticamos y criamos')].filter(Boolean).join(' · '), rows, links, notes, image);
 }
