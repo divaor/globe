@@ -69,53 +69,31 @@
       },
       "places": [
         {
-          "id": "maltese",
+          "id": "melitaean-dog",
           "name": {
-            "en": "Maltese",
-            "es": "Bichón maltés"
+            "en": "Melitaean dog",
+            "es": "Perro melitense"
           },
           "at": [
-            14.4033,
-            35.8864
+            14.4,
+            35.886
           ],
           "cat": "dog",
           "type": "breed",
           "date": "-500",
           "place": {
-            "en": "Malta (ancient Melita)",
-            "es": "Malta (la antigua Melita)"
+            "en": "Melite: Malta (today's Mdina) or the island of Mljet, Croatia",
+            "es": "Melita: Malta (hoy Mdina) o la isla de Mljet, Croacia"
           },
           "country": "MLT",
           "text": {
-            "en": "One of the oldest lapdog types of Europe, named after Melita. The modern Maltese, small, white and silky, was fixed in Britain and Italy in the 1800s; the FCI lists it under Italy.",
-            "es": "Uno de los tipos de perro faldero más antiguos de Europa, llamado así por Melita. El maltés moderno, pequeño, blanco y sedoso, se fijó en Gran Bretaña e Italia en el siglo XIX; la FCI lo registra bajo Italia."
+            "en": "The little long-haired lapdog of the Greek and Roman rich, named after Melite, probably Malta. A Greek vase of about 500 BC bears its name, and Aristotle and Strabo mention it.",
+            "es": "El perrito faldero de pelo largo de los ricos griegos y romanos, llamado así por Melite, probablemente Malta. Un vaso griego de hacia 500 a. C. lleva su nombre, y Aristóteles y Estrabón lo mencionan."
           },
           "details": {
-            "en": "The Maltese weighs about 3 to 4 kilograms and has a long, straight, pure white coat that reaches the ground if it is not cut. In Renaissance Europe such white dogs were ladies' pets from Italy to England, and the English physician John Caius in 1570 called them 'Melitaei', the comforters of dainty ladies. Early Victorian shows listed them as 'Maltese terriers', though they are not terriers at all. The FCI, which gives the breed's origin as the central Mediterranean, puts it under Italy's patronage. It belongs to the bichon family, with the Bolognese, the Bichon Frisé, the Havanese and the Coton de Tuléar, and has been a favourite toy dog for more than a century.",
-            "es": "El maltés pesa unos 3 a 4 kilos y tiene un pelaje largo, lacio y blanco puro que llega al suelo si no se corta. En la Europa del Renacimiento esos perros blancos eran mascotas de las damas, de Italia a Inglaterra, y el médico inglés John Caius los llamó en 1570 «Melitaei», los consoladores de las damas delicadas. Las primeras exposiciones victorianas los anotaban como «terriers malteses», aunque no son terriers. La FCI, que da como origen de la raza el Mediterráneo central, la pone bajo el patrocinio de Italia. Pertenece a la familia de los bichones, con el boloñés, el bichón frisé, el habanero y el cotón de Tulear, y es desde hace más de un siglo uno de los perros miniatura preferidos."
+            "en": "The Melitaean dog was the best-known pet dog of the classical world: small, with a long coat and a pointed muzzle, carried by women and played with by children on Greek vases and Roman reliefs. The philosopher Theophrastus, in his Characters, mocked a vain man who raised a tombstone for his little Melitaean dog. Roman ladies kept them too, and Martial's Issa may have been one. No line can be traced with certainty from these dogs to any modern breed, but breeders of the Maltese and the Bolognese claim them as forebears, and the type, a small, soft-coated dog bred only to be loved, is one of the oldest we know.",
+            "es": "El perro melitense fue el perro de compañía más conocido del mundo clásico: pequeño, de pelo largo y hocico puntiagudo, en brazos de mujeres y jugando con niños en vasos griegos y relieves romanos. El filósofo Teofrasto, en sus Caracteres, se burló de un hombre vanidoso que levantó una lápida para su perrito melitense. Las damas romanas también los tenían, y quizá Issa, la perrita de Marcial, era una de ellas. No se puede trazar con certeza una línea de estos perros a ninguna raza moderna, pero los criadores del maltés y del boloñés los reclaman como antepasados, y el tipo, un perro pequeño, de pelo suave, criado solo para ser querido, es uno de los más antiguos que conocemos."
           },
-          "facts": [
-            {
-              "label": {
-                "en": "FCI standard",
-                "es": "Estándar FCI"
-              },
-              "value": {
-                "en": "No. 65 (Italy)",
-                "es": "N.º 65 (Italia)"
-              }
-            },
-            {
-              "label": {
-                "en": "Weight",
-                "es": "Peso"
-              },
-              "value": {
-                "en": "About 3–4 kg",
-                "es": "Unos 3-4 kg"
-              }
-            }
-          ],
           "wiki": {
             "en": "Maltese dog",
             "es": "Bichón maltés"
@@ -190,7 +168,7 @@
               },
               "value": {
                 "en": "Issa est passere nequior Catulli",
-                "es": "Issa est passere nequior Catulli"
+                "es": "Issa est passere nequior Catulli («Issa es más traviesa que el gorrión de Catulo»)"
               }
             }
           ],
@@ -311,7 +289,7 @@
           "date": "624",
           "place": {
             "en": "Chang'an (Xi'an), Shaanxi, China",
-            "es": "Chang'an (Xi'an), Shaanxi, China"
+            "es": "Chang'an (la actual Xi'an), Shaanxi, China"
           },
           "country": "CHN",
           "text": {
@@ -439,12 +417,12 @@
             "es": "Papillón (spaniel continental enano)"
           },
           "at": [
-            2.3522,
-            48.8566
+            2.33,
+            48.855
           ],
           "cat": "dog",
           "type": "breed",
-          "date": "1500",
+          "date": "1550",
           "place": {
             "en": "France and Belgium",
             "es": "Francia y Bélgica"
@@ -476,14 +454,67 @@
           }
         },
         {
+          "id": "maltese",
+          "name": {
+            "en": "Maltese",
+            "es": "Bichón maltés"
+          },
+          "at": [
+            14.48,
+            35.9
+          ],
+          "cat": "dog",
+          "type": "breed",
+          "date": "1570",
+          "place": {
+            "en": "Malta and the central Mediterranean",
+            "es": "Malta y el Mediterráneo central"
+          },
+          "country": "MLT",
+          "text": {
+            "en": "The white, silky toy dog that John Caius called 'Melitaeus' in 1570, the comforter of ladies. The modern breed was fixed in Britain and Italy in the 1800s; the FCI lists it under Italy.",
+            "es": "El perrito blanco y sedoso que John Caius llamó «Melitaeus» en 1570, el consolador de las damas. La raza moderna se fijó en Gran Bretaña e Italia en el siglo XIX; la FCI la registra bajo Italia."
+          },
+          "details": {
+            "en": "The Maltese weighs about 3 to 4 kilograms and has a long, straight, pure white coat that reaches the ground if it is not cut. In Renaissance Europe such white dogs were ladies' pets from Italy to England, and the English physician John Caius, writing in 1570, gave them the old name 'Melitaeus', after the dogs of ancient Melita. Early Victorian shows listed them as 'Maltese terriers', though they are not terriers at all. The FCI, which gives the breed's origin as the central Mediterranean, puts it under Italy's patronage. It belongs to the bichon family, with the Bolognese, the Bichon Frisé, the Havanese and the Coton de Tuléar, and has been a favourite toy dog for more than a century.",
+            "es": "El maltés pesa unos 3 a 4 kilos y tiene un pelaje largo, lacio y blanco puro que llega al suelo si no se corta. En la Europa del Renacimiento esos perros blancos eran mascotas de las damas, de Italia a Inglaterra, y el médico inglés John Caius, en 1570, les dio el antiguo nombre de «Melitaeus», por los perros de la antigua Melita. Las primeras exposiciones victorianas los anotaban como «terriers malteses», aunque no son terriers. La FCI, que da como origen de la raza el Mediterráneo central, la pone bajo el patrocinio de Italia. Pertenece a la familia de los bichones, con el boloñés, el bichón frisé, el habanero y el cotón de Tulear, y es desde hace más de un siglo uno de los perros miniatura preferidos."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "FCI standard",
+                "es": "Estándar FCI"
+              },
+              "value": {
+                "en": "No. 65 (Italy)",
+                "es": "N.º 65 (Italia)"
+              }
+            },
+            {
+              "label": {
+                "en": "Weight",
+                "es": "Peso"
+              },
+              "value": {
+                "en": "About 3–4 kg",
+                "es": "Unos 3-4 kg"
+              }
+            }
+          ],
+          "wiki": {
+            "en": "Maltese dog",
+            "es": "Bichón maltés"
+          }
+        },
+        {
           "id": "bolognese",
           "name": {
             "en": "Bolognese",
             "es": "Bichón boloñés"
           },
           "at": [
-            11.3426,
-            44.4949
+            11.34,
+            44.49
           ],
           "cat": "dog",
           "type": "breed",
@@ -595,8 +626,20 @@
               -6.05
             ],
             [
-              105.8,
-              -6.2
+              106.4,
+              -5.85
+            ],
+            [
+              105.95,
+              -5.85
+            ],
+            [
+              105.6,
+              -6.3
+            ],
+            [
+              104.9,
+              -6.9
             ],
             [
               95.0,
@@ -768,20 +811,20 @@
             "es": "Pug (carlino)"
           },
           "at": [
-            116.3972,
-            39.9163
+            116.391,
+            39.922
           ],
           "cat": "dog",
           "type": "breed",
-          "date": "1600",
+          "date": "1500",
           "place": {
-            "en": "China",
-            "es": "China"
+            "en": "Imperial China (Beijing)",
+            "es": "China imperial (Pekín)"
           },
           "country": "CHN",
           "text": {
-            "en": "A short-faced, curly-tailed little dog of Chinese origin, brought to Europe by Dutch traders. The favourite of the House of Orange, it became the lapdog of 18th-century Europe.",
-            "es": "Un perrito de cara corta y cola enroscada, de origen chino, llevado a Europa por comerciantes holandeses. Favorito de la Casa de Orange, se convirtió en el perro faldero de la Europa del siglo XVIII."
+            "en": "A short-faced, curly-tailed little dog of the Chinese court, in Europe from the 1500s with Dutch traders. The favourite of the House of Orange, it became the lapdog of 18th-century Europe.",
+            "es": "Un perrito de cara corta y cola enroscada de la corte china, en Europa desde el siglo XVI con los comerciantes holandeses. Favorito de la Casa de Orange, se convirtió en el perro faldero de la Europa del siglo XVIII."
           },
           "details": {
             "en": "The pug's ancestors were short-muzzled dogs of the Chinese court, relatives of the Pekingese but with a short, smooth coat. In Europe it was called mopshond in Dutch, Mops in German and carlin in French. The first pugs in Europe were taller, with longer legs and longer noses than today's, as old paintings show; Victorian breeders gave them a rounder head and a flatter face. Black pugs, rare in Europe, were brought from China in the 1880s. The FCI lists the breed under China with Britain as its patron. The very short face that makes the modern pug so appealing also makes many of them struggle to breathe.",
@@ -833,15 +876,15 @@
             "es": "King Charles spaniel"
           },
           "at": [
-            -0.134,
-            51.5025
+            -0.126,
+            51.504
           ],
           "cat": "dog",
           "type": "breed",
           "date": "1660",
           "place": {
-            "en": "London, England",
-            "es": "Londres, Inglaterra"
+            "en": "The royal court, London, England",
+            "es": "La corte real, Londres, Inglaterra"
           },
           "country": "GBR",
           "text": {
@@ -876,8 +919,8 @@
             "es": "Carlos II de Inglaterra"
           },
           "at": [
-            -0.1262,
-            51.5045
+            -0.134,
+            51.5025
           ],
           "cat": "dog",
           "type": "person",
@@ -887,8 +930,8 @@
             "1685-02-06"
           ],
           "place": {
-            "en": "Palace of Whitehall, London, England",
-            "es": "Palacio de Whitehall, Londres, Inglaterra"
+            "en": "St James's Park and Whitehall, London, England",
+            "es": "Parque de St James y Whitehall, Londres, Inglaterra"
           },
           "country": "GBR",
           "text": {
@@ -1486,15 +1529,15 @@
             "es": "El saqueo del Palacio de Verano"
           },
           "at": [
-            116.3008,
-            40.0079
+            116.3105,
+            40.009
           ],
           "cat": "dog",
           "type": "event",
           "date": "1860-10-18",
           "place": {
-            "en": "Yuanmingyuan, Beijing, China",
-            "es": "Yuanmingyuan, Pekín, China"
+            "en": "Yuanmingyuan (the European palaces), Beijing, China",
+            "es": "Yuanmingyuan (los palacios europeos), Pekín, China"
           },
           "country": "CHN",
           "text": {
@@ -1561,20 +1604,20 @@
             "es": "Pekinés"
           },
           "at": [
-            116.3972,
-            39.9163
+            116.298,
+            40.008
           ],
           "cat": "dog",
           "type": "breed",
           "date": "1860",
           "place": {
-            "en": "Beijing, China",
-            "es": "Pekín, China"
+            "en": "The imperial palaces of Beijing, China",
+            "es": "Los palacios imperiales de Pekín, China"
           },
           "country": "CHN",
           "text": {
-            "en": "The 'lion dog' of the Qing palace, bred by eunuchs in the Forbidden City. Taken to Britain after 1860, it was shaped into a show breed with a flatter face and a longer coat.",
-            "es": "El «perro león» del palacio Qing, criado por los eunucos de la Ciudad Prohibida. Llevado a Gran Bretaña después de 1860, se convirtió en una raza de exposición de cara más chata y pelo más largo."
+            "en": "The 'lion dog' of the Qing palaces, bred by eunuchs for centuries. Taken to Britain from the Summer Palace in 1860, it was shaped into a show breed with a flatter face and a longer coat.",
+            "es": "El «perro león» de los palacios Qing, criado por eunucos durante siglos. Llevado a Gran Bretaña desde el Palacio de Verano en 1860, se convirtió en una raza de exposición de cara más chata y pelo más largo."
           },
           "details": {
             "en": "The Pekingese was bred to look like the guardian lions of Buddhist temples, short-legged, heavy in front and maned. Few left China before 1860, and more came after the Boxer Rising of 1900. In Britain the Goodwood dogs and later imports were shown from the 1890s, and breed clubs were founded in the early 1900s. Show breeders made the face ever flatter, the eyes larger and the coat so long that it hides the legs, which brings breathing, eye and spine problems. A Pekingese, Wasabi, won Best in Show at Westminster in 2021.",
@@ -1735,8 +1778,8 @@
             "es": "Bulldog francés"
           },
           "at": [
-            2.3488,
-            48.8534
+            2.343,
+            48.886
           ],
           "cat": "dog",
           "type": "breed",
@@ -1785,7 +1828,7 @@
           "id": "french-bull-dog-club-of-america",
           "name": {
             "en": "French Bull Dog Club of America",
-            "es": "French Bull Dog Club of America"
+            "es": "Club del Bulldog Francés de América"
           },
           "at": [
             -73.9857,
@@ -1869,20 +1912,20 @@
             "es": "Chihuahua"
           },
           "at": [
-            -106.0889,
-            28.6353
+            -106.09,
+            28.64
           ],
           "cat": "dog",
           "type": "breed",
-          "date": "1850",
+          "date": "1904",
           "place": {
             "en": "Chihuahua, Mexico",
             "es": "Chihuahua, México"
           },
           "country": "MEX",
           "text": {
-            "en": "The world's smallest breed, named after the Mexican state where Americans found it in the 1800s. DNA shows a thread of ancestry from the dogs of ancient Mexico.",
-            "es": "La raza más pequeña del mundo, que lleva el nombre del estado mexicano donde los estadounidenses la encontraron en el siglo XIX. El ADN muestra un hilo de ascendencia de los perros del México antiguo."
+            "en": "The world's smallest breed, named after the Mexican state where Americans found it in the 1800s, and registered as a breed in 1904. DNA shows a thread of ancestry from the dogs of ancient Mexico.",
+            "es": "La raza más pequeña del mundo, que lleva el nombre del estado mexicano donde la encontraron los estadounidenses en el siglo XIX, registrada como raza en 1904. El ADN muestra un hilo de ascendencia de los perros del México antiguo."
           },
           "details": {
             "en": "Chihuahuas come in two coats, smooth and long, and two head shapes argued over by breeders, the rounded 'apple head' of the show ring and the longer 'deer head' of many pets. The apple head can leave a soft spot in the skull, and tiny dogs suffer from dental, knee and heart problems. The FCI lists the breed under Mexico. Popular culture has made the Chihuahua a handbag dog, but it was the companion of ordinary Mexican and border families long before.",
@@ -1922,25 +1965,25 @@
             "es": "Techichi"
           },
           "at": [
-            -103.7241,
-            19.2452
+            -99.34,
+            20.06
           ],
           "cat": "dog",
           "type": "breed",
-          "date": "-300",
+          "date": "900",
           "until": "1600",
           "place": {
-            "en": "Western and central Mexico",
-            "es": "Occidente y centro de México"
+            "en": "Central and western Mexico (Tula, the Toltec capital)",
+            "es": "Centro y occidente de México (Tula, la capital tolteca)"
           },
           "country": "MEX",
           "text": {
-            "en": "A small, short-legged dog of ancient Mexico, kept and often eaten by the peoples of the west and later by the Toltecs and Aztecs. Pottery dogs from Colima show its plump shape.",
-            "es": "Un perrito de patas cortas del México antiguo, que criaban y a menudo comían los pueblos del occidente y luego los toltecas y los mexicas. Los perros de cerámica de Colima muestran su figura rolliza."
+            "en": "A small, short-legged dog of ancient Mexico, kept and often eaten by the peoples of the west and the centre, the Toltecs of Tula and later the Aztecs. It died out as a type after the Conquest.",
+            "es": "Un perrito de patas cortas del México antiguo, que criaban y a menudo comían los pueblos del occidente y del centro, los toltecas de Tula y luego los mexicas. Desapareció como tipo después de la Conquista."
           },
           "details": {
-            "en": "In the shaft tombs of Colima, from about 300 BC to AD 300, people buried hundreds of clay figures of fat, round little dogs, perhaps as guides for the dead and perhaps because dogs were raised for feasts. Hernán Cortés saw small dogs raised for eating sold at the great market of Tenochtitlan in 1519. After the Conquest, famine, Spanish settlers and their dogs made the old small dogs vanish as a type. Whether the techichi was a breed in the modern sense is doubtful, but some of its blood survives in the Chihuahua.",
-            "es": "En las tumbas de tiro de Colima, de hacia el 300 a. C. al 300 d. C., se enterraron cientos de figuras de barro de perritos gordos y redondos, quizá como guías de los muertos y quizá porque los perros se criaban para los banquetes. Hernán Cortés vio perritos criados para comer en venta en el gran mercado de Tenochtitlan en 1519. Después de la Conquista, el hambre, los colonos españoles y sus perros hicieron desaparecer a los antiguos perritos como tipo. Es dudoso que el techichi fuera una raza en el sentido moderno, pero algo de su sangre sobrevive en el chihuahua."
+            "en": "In the shaft tombs of Colima, from about 300 BC to AD 300, people buried hundreds of clay figures of fat, round little dogs, perhaps as guides for the dead and perhaps because dogs were raised for feasts. Later writers linked the name techichi with the Toltecs of Tula, about AD 900 to 1150. Hernán Cortés saw small dogs raised for eating sold at the great market of Tenochtitlan in 1519. After the Conquest, famine, Spanish settlers and their dogs made the old small dogs vanish as a type. Whether the techichi was a breed in the modern sense is doubtful, but some of its blood survives in the Chihuahua.",
+            "es": "En las tumbas de tiro de Colima, de hacia el 300 a. C. al 300 d. C., se enterraron cientos de figuras de barro de perritos gordos y redondos, quizá como guías de los muertos y quizá porque los perros se criaban para los banquetes. Autores posteriores relacionaron el nombre techichi con los toltecas de Tula, hacia el 900 al 1150 d. C. Hernán Cortés vio perritos criados para comer en venta en el gran mercado de Tenochtitlan en 1519. Después de la Conquista, el hambre, los colonos españoles y sus perros hicieron desaparecer a los antiguos perritos como tipo. Es dudoso que el techichi fuera una raza en el sentido moderno, pero algo de su sangre sobrevive en el chihuahua."
           },
           "wiki": {
             "en": "Techichi",
@@ -2012,20 +2055,20 @@
             "es": "Shih tzu"
           },
           "at": [
-            116.4074,
-            39.9042
+            116.397,
+            39.916
           ],
           "cat": "dog",
           "type": "breed",
-          "date": "1908",
+          "date": "1870",
           "place": {
-            "en": "Beijing, China",
-            "es": "Pekín, China"
+            "en": "The imperial palace, Beijing, China",
+            "es": "El palacio imperial, Pekín, China"
           },
           "country": "CHN",
           "text": {
-            "en": "The 'lion dog' of the Chinese court, bred in Beijing from small Tibetan dogs. It reached England in 1930 and became one of the most popular companion dogs in the world.",
-            "es": "El «perro león» de la corte china, criado en Pekín a partir de perritos tibetanos. Llegó a Inglaterra en 1930 y se convirtió en uno de los perros de compañía más populares del mundo."
+            "en": "The 'lion dog' of the Chinese court, bred in Beijing's palace from small Tibetan dogs in the late 1800s. It reached England in 1930 and became one of the most popular companions in the world.",
+            "es": "El «perro león» de la corte china, criado en el palacio de Pekín a partir de perritos tibetanos a fines del siglo XIX. Llegó a Inglaterra en 1930 y se convirtió en uno de los perros de compañía más populares del mundo."
           },
           "details": {
             "en": "The Shih Tzu has a long, flowing double coat, a short muzzle and a tail carried over its back, and weighs about 4.5 to 8 kilograms. The breed in the West grew from very few dogs: about a dozen imported to Britain in the 1930s, and an accidental cross with a Pekingese in 1952 was accepted into the bloodline. The FCI lists it under Tibet (China), with Britain as patron. Like other short-faced breeds it can suffer breathing and eye problems.",
@@ -2055,12 +2098,12 @@
             "es": "Lhasa apso"
           },
           "at": [
-            91.1172,
-            29.6578
+            91.13,
+            29.65
           ],
           "cat": "dog",
           "type": "breed",
-          "date": "1901",
+          "date": "1900",
           "place": {
             "en": "Lhasa, Tibet, China",
             "es": "Lhasa, Tíbet, China"
@@ -2121,8 +2164,8 @@
             "es": "Crufts"
           },
           "at": [
-            -0.1067,
-            51.5378
+            -0.1056,
+            51.5376
           ],
           "cat": "dog",
           "type": "event",
@@ -2152,15 +2195,15 @@
             "es": "Cavalier King Charles spaniel"
           },
           "at": [
-            -0.1276,
-            51.5072
+            -0.105,
+            51.537
           ],
           "cat": "dog",
           "type": "breed",
-          "date": "1928",
+          "date": "1926",
           "place": {
-            "en": "London, England",
-            "es": "Londres, Inglaterra"
+            "en": "London, England, through prizes at Crufts",
+            "es": "Londres, Inglaterra, gracias a premios en Crufts"
           },
           "country": "GBR",
           "text": {
@@ -2259,8 +2302,8 @@
             "es": "Bichón habanero"
           },
           "at": [
-            -82.3534,
-            23.1357
+            -82.37,
+            23.13
           ],
           "cat": "dog",
           "type": "breed",
@@ -2313,20 +2356,20 @@
             "es": "Bichón frisé"
           },
           "at": [
-            -16.2518,
-            28.4636
+            2.35,
+            48.86
           ],
           "cat": "dog",
           "type": "breed",
           "date": "1933",
           "place": {
-            "en": "Tenerife, Canary Islands, Spain, and France and Belgium",
-            "es": "Tenerife, Islas Canarias, España, y Francia y Bélgica"
+            "en": "France and Belgium (standard written in Paris)",
+            "es": "Francia y Bélgica (estándar redactado en París)"
           },
-          "country": "ESP",
+          "country": "FRA",
           "text": {
-            "en": "The curly white 'Tenerife dog' of French and Spanish nobles, later a street and circus dog. French and Belgian breeders fixed it as the Bichon Frisé in 1933.",
-            "es": "El blanco y rizado «perro de Tenerife» de los nobles franceses y españoles, luego perro callejero y de circo. Criadores franceses y belgas lo fijaron como bichón frisé en 1933."
+            "en": "The curly white 'Tenerife dog' of French and Spanish nobles, later a street and circus dog. French and Belgian breeders fixed it as the Bichon Frisé, with a standard written in Paris in 1933.",
+            "es": "El blanco y rizado «perro de Tenerife» de los nobles franceses y españoles, luego perro callejero y de circo. Criadores franceses y belgas lo fijaron como bichón frisé, con un estándar redactado en París en 1933."
           },
           "details": {
             "en": "After the fashion of the courts passed, the bichon became a dog of the street, the fair and the circus, often led by organ grinders. After the First World War breeders in France and Belgium took it in hand, and in 1933 the French kennel society adopted the name Bichon à poil frisé. Taken to the United States in the 1950s, it became popular there, groomed into the round powder-puff shape of the modern show ring. The FCI lists it under France and Belgium; its old name ties it to Tenerife.",
@@ -2356,8 +2399,8 @@
             "es": "Cotón de Tulear"
           },
           "at": [
-            43.6855,
-            -23.3568
+            43.67,
+            -23.35
           ],
           "cat": "dog",
           "type": "breed",
@@ -2454,14 +2497,14 @@
           },
           "at": [
             145.03,
-            -37.806
+            -37.81
           ],
           "cat": "dog",
           "type": "breed",
           "date": "1989",
           "place": {
             "en": "Kew, Melbourne, Victoria, Australia",
-            "es": "Kew, Melbourne, Victoria, Australia"
+            "es": "Kew, Melbourne, estado de Victoria, Australia"
           },
           "country": "AUS",
           "text": {
