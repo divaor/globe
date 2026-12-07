@@ -30,6 +30,7 @@ import { Sky } from './sky/sky';
 import { Galaxy } from './sky/galaxy';
 import { Elements } from './sky/elements';
 import { Tonight } from './sky/tonight';
+import { Seasons } from './seasons/panel';
 import { Around } from './space/around';
 import { SpaceTour, tourSettingsPanel } from './space/tour';
 import { worldHook } from './modes/stories';
@@ -61,7 +62,7 @@ import { attachLearn } from './addons/learn';
 import { progressExtras } from './learn/progress';
 
 
-declare global { interface Window { atlas?: { app: App; shell: Shell; time: TimeTravel; then: TimeMachine; tools: Tools; learn: Learn; personal: PersonalMaps; compare: Compare; terrain: TerrainUI; terrain3d: Terrain3D; space: Space; orrery: Orrery; sky: Sky; tonight: Tonight; around: Around; galaxy: Galaxy; elements: Elements; myData: MyData; addons: Addons; hop: BorderHop; play: MapGames; guide: TravelGuide; art: ArtGuide; lives: Lives; wild: Wild; plants: Plants; inside: InsideEarth; deep: DeepSea; air: SkyAbove; rocks: RocksBelow; legacy: Legacies; master: Master; fill: FillMap; onmap: PutOnMap; today: Today; reminders: Reminders; i18n: { L: typeof L; t: typeof t; tx: typeof tx; nm: typeof nm } } } }
+declare global { interface Window { atlas?: { app: App; shell: Shell; time: TimeTravel; then: TimeMachine; tools: Tools; learn: Learn; personal: PersonalMaps; compare: Compare; terrain: TerrainUI; terrain3d: Terrain3D; space: Space; orrery: Orrery; sky: Sky; tonight: Tonight; seasons: Seasons; around: Around; galaxy: Galaxy; elements: Elements; myData: MyData; addons: Addons; hop: BorderHop; play: MapGames; guide: TravelGuide; art: ArtGuide; lives: Lives; wild: Wild; plants: Plants; inside: InsideEarth; deep: DeepSea; air: SkyAbove; rocks: RocksBelow; legacy: Legacies; master: Master; fill: FillMap; onmap: PutOnMap; today: Today; reminders: Reminders; i18n: { L: typeof L; t: typeof t; tx: typeof tx; nm: typeof nm } } } }
 
 type Native = typeof import('./native/boot') | null;
 
@@ -84,6 +85,8 @@ export async function startFeatures(app: App, shell: Shell, shared: URLSearchPar
   // Tonight's sky (v0.49.0): the Moon now, the planets and what to see tonight from any place.
   const tonight = new Tonight(app, shell, space);
   tonight.skyView = sky;
+  // How the seasons work (v0.81.0): the tilted Earth beside the Sun, the seasons everywhere on any day, and why.
+  const seasons = new Seasons(app, shell);
   learn.sky = sky;
   learn.elements = elements;
   learn.space = space;
@@ -97,7 +100,7 @@ export async function startFeatures(app: App, shell: Shell, shared: URLSearchPar
   const tour = new SpaceTour(app, space, around);
   shell.ambient.tour = tour;
   shell.ambient.tourPanel = (start) => tourSettingsPanel(app, start);
-  around.enabled = () => !play.host.current && !learn.busy && (!app.ambient.on || tour.running) && !tonight.isOpen;
+  around.enabled = () => !play.host.current && !learn.busy && (!app.ambient.on || tour.running) && !tonight.isOpen && !seasons.isOpen;
   // The Time machine (v0.65.0): one date for the whole Earth, under the filters that are on; a game, a quiz or tour,
   // or the screensaver show today's map (but Guess the date's hidden date, and the Through time playlist's dates, v0.67.0).
   const then = new TimeMachine(app, shell, time);
@@ -279,7 +282,7 @@ export async function startFeatures(app: App, shell: Shell, shared: URLSearchPar
   attachLearn(addons, { app, shell, space, around, sky, orrery, time, today, learn, play });
   void addons.init();
   if (shared.get('addon')) setTimeout(() => void addonsPanel.fromLink(shared.get('addon')!), 600);
-  const atlas = { app, shell, time, then, tools, learn, personal, compare, terrain, terrain3d, space, orrery, sky, tonight, around, galaxy, elements, myData, addons, hop, play, guide, art, lives, wild, plants, inside, deep, air, rocks, legacy, master, fill, onmap, today, reminders, i18n: { L, t, tx, nm }, outside: { fetch: outside, inatLoad, clientName } };
+  const atlas = { app, shell, time, then, tools, learn, personal, compare, terrain, terrain3d, space, orrery, sky, tonight, seasons, around, galaxy, elements, myData, addons, hop, play, guide, art, lives, wild, plants, inside, deep, air, rocks, legacy, master, fill, onmap, today, reminders, i18n: { L, t, tx, nm }, outside: { fetch: outside, inatLoad, clientName } };
   await Promise.all(Object.values(packs).map(async (load) => {
     try {
       const mod = (await load()) as { default?: (app: App, shell: Shell) => void | Promise<void> };
@@ -344,6 +347,12 @@ export async function startFeatures(app: App, shell: Shell, shared: URLSearchPar
   if (tn != null) {
     const c = tn.split(',').map(Number);
     setTimeout(() => void tonight.open(c.length === 2 && c.every(isFinite) ? { lon: c[0], lat: c[1] } : undefined), 450);
+  }
+  // How the seasons work: #seasons=1, or #seasons=lon,lat (a place's card).
+  const ss = shared.get('seasons');
+  if (ss != null) {
+    const c = ss.split(',').map(Number);
+    setTimeout(() => void seasons.open(c.length === 2 && c.every(isFinite) ? { lon: c[0], lat: c[1] } : undefined), 450);
   }
   const skyAt = shared.get('sky'), galAt = shared.get('galaxy'), elAt = shared.get('element');
   if (skyAt != null) setTimeout(() => sky.open(skyAt && skyAt !== '1' ? { frame: 'celestial', target: skyAt } : {}), 400);

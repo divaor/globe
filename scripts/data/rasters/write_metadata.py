@@ -57,7 +57,8 @@ STATIC = {
     "etopo-4k.jpg": ETOPO,
 }
 ORDER = ["bluemarble-4k.jpg", "bluemarble-2k.jpg", "relief-8k.jpg", "relief-4k.jpg", "etopo-4k.jpg",
-         "population.png", "citylights.png", "lightpollution.png", "sst.png", "temperature.png", "precipitation.png", "koppen.png"]
+         "population.png", "citylights.png", "lightpollution.png", "sst.png", "temperature.png", "precipitation.png", "koppen.png",
+         "seasons-temp.png"]
 
 
 def main():
