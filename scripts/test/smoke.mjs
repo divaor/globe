@@ -10386,7 +10386,7 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   const h2 = await state('horse-breeds');
   const n1 = Number(/^(\d+)/.exec(h2?.legend.title ?? '')?.[1] ?? 0);
   const then = atlas.breeds.filter((b) => b.y <= -1000 && (b.l == null || b.l >= -1000)).length;
-  check(/^\d+ horse breeds by 1000 BC$/.test(h2?.legend.title ?? '') && n1 < n0 && Math.abs(n1 - then) <= Math.max(2, then * 0.1), `at 1000 BC: ${h2?.legend.title} (${then} begun by then)`);
+  check(/^\d+ horse breeds by 1,?000 BC$/.test(h2?.legend.title ?? '') && n1 < n0 && Math.abs(n1 - then) <= Math.max(2, then * 0.1), `at 1000 BC: ${h2?.legend.title} (${then} begun by then)`);
   await F(() => window.atlas.then.set(null));
   await wait(800);
   const hits = await F(() => { const l = window.atlas.app.instance('horse-breeds'); return l.def.search((s) => (s && /^akhal/i.test(s) ? 90 : 0), l, 'en').map((h) => `${h.label} · ${h.sub}`); });
