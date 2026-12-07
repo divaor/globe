@@ -3,7 +3,7 @@
   "name": { "en": "Dogs of the ancient world", "es": "Los perros del mundo antiguo" },
   "icon": "🏺",
   "era": "ancient",
-  "region": "Arabia, Egypt, the Near East, Greece, Rome, China and the Americas",
+  "region": { "en": "Arabia, Egypt, the Near East, Greece, Rome, China and the Americas", "es": "Arabia, Egipto, el Oriente Próximo, Grecia, Roma, China y América" },
   "start": "-6500",
   "end": "2004",
   "summary": {
@@ -417,8 +417,7 @@
           "details": {
             "en": "The hounds of Laconia, the land of Sparta, were the most famous hunting dogs of ancient Greece. Pindar praised the Laconian dog as the swiftest creature for the chase, Sophocles and Plato mention its keen nose, and Xenophon's guide to hunting describes hounds of the same kind. Aristotle repeated the belief that they came from crosses between dogs and foxes, which is legend. Roman poets kept praising Spartan hounds, and Shakespeare remembered them in A Midsummer Night's Dream: “My hounds are bred out of the Spartan kind.” No modern breed can be traced to them.",
             "es": "Los perros de Laconia, la tierra de Esparta, eran los perros de caza más famosos de la antigua Grecia. Píndaro elogió al perro laconio como la criatura más veloz para la caza, Sófocles y Platón mencionan su fino olfato, y la guía de caza de Jenofonte describe perros de ese mismo tipo. Aristóteles repitió la creencia de que venían de cruces de perros con zorros, lo que es leyenda. Los poetas romanos siguieron alabando a los perros espartanos, y Shakespeare los recordó en El sueño de una noche de verano: «Mis perros son de la raza espartana». Ninguna raza moderna puede vincularse con ellos."
-          },
-          "wiki": { "en": "", "es": "" }
+          }
         },
         {
           "id": "melitaean-dog",
