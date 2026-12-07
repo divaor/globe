@@ -1,6 +1,6 @@
 {
  "about": "The app's texts, by their English (scripts/i18n/extract.mjs). A language file, public/data/i18n/<lang>.json, maps each \"en\" (or \"key\", for a text with a context: the same English with another meaning) to its translation; \"es\" is the Spanish, for reference.",
- "count": 7642,
+ "count": 7643,
  "messages": [
   {
    "en": " (below sea level)",
@@ -800,7 +800,7 @@
    "en": "?",
    "es": "?",
    "where": [
-    "src/play/pin.ts:159"
+    "src/play/pin.ts:160"
    ]
   },
   {
@@ -9341,7 +9341,7 @@
    "es": "Copiado: pégalo donde quieras.",
    "where": [
     "src/play/hop.ts:391",
-    "src/play/pin.ts:206",
+    "src/play/pin.ts:207",
     "src/then/machine.ts:914"
    ]
   },
@@ -10285,7 +10285,7 @@
    "en": "Daily Pin it",
    "es": "Pon el pin del día",
    "where": [
-    "src/play/pin.ts:142"
+    "src/play/pin.ts:143"
    ]
   },
   {
@@ -24255,7 +24255,7 @@
    "en": "Move it with another tap, or pin it here.",
    "es": "Muévelo con otro toque, o ponlo aquí.",
    "where": [
-    "src/play/pin.ts:162",
+    "src/play/pin.ts:163",
     "src/play/rounds.ts:175"
    ]
   },
@@ -25465,7 +25465,7 @@
    "en": "Next place",
    "es": "Siguiente lugar",
    "where": [
-    "src/play/pin.ts:173"
+    "src/play/pin.ts:174"
    ]
   },
   {
@@ -28066,7 +28066,7 @@
    "es": "De {0}",
    "where": [
     "src/play/lifeguess.ts:147",
-    "src/play/pin.ts:149",
+    "src/play/pin.ts:150",
     "src/play/rounds.ts:158",
     "src/play/whenguess.ts:176"
    ]
@@ -28929,6 +28929,13 @@
    ]
   },
   {
+   "en": "Pets: where each breed began",
+   "es": "Mascotas: dónde empezó cada raza",
+   "where": [
+    "src/play/pin.ts:32"
+   ]
+  },
+  {
    "en": "Phases of the Moon",
    "es": "Fases de la luna",
    "where": [
@@ -29313,15 +29320,15 @@
    "es": "Pon el pin",
    "where": [
     "src/play/menu.ts:28",
-    "src/play/pin.ts:142",
-    "src/play/pin.ts:152"
+    "src/play/pin.ts:143",
+    "src/play/pin.ts:153"
    ]
   },
   {
    "en": "Pin it here",
    "es": "Ponlo aquí",
    "where": [
-    "src/play/pin.ts:163",
+    "src/play/pin.ts:164",
     "src/play/rounds.ts:176"
    ]
   },
@@ -29329,7 +29336,7 @@
    "en": "Pin it needs its places; check your connection.",
    "es": "Pon el pin necesita sus lugares; revisa tu conexión.",
    "where": [
-    "src/play/pin.ts:63"
+    "src/play/pin.ts:64"
    ]
   },
   {
@@ -32322,8 +32329,8 @@
     "src/play/hilo.ts:201",
     "src/play/lifeguess.ts:172",
     "src/play/lifeguess.ts:182",
-    "src/play/pin.ts:166",
-    "src/play/pin.ts:175"
+    "src/play/pin.ts:167",
+    "src/play/pin.ts:176"
    ]
   },
   {
@@ -32825,7 +32832,7 @@
     "src/play/hilo.ts:197",
     "src/play/lifeguess.ts:180",
     "src/play/outline.ts:213",
-    "src/play/pin.ts:173",
+    "src/play/pin.ts:174",
     "src/play/rounds.ts:186"
    ]
   },
@@ -36158,7 +36165,7 @@
    "en": "Tap the map where you think it is.",
    "es": "Toca el mapa donde crees que está.",
    "where": [
-    "src/play/pin.ts:162",
+    "src/play/pin.ts:163",
     "src/play/rounds.ts:175"
    ]
   },
@@ -46135,7 +46142,7 @@
    "en": "Where is",
    "es": "¿Dónde está",
    "where": [
-    "src/play/pin.ts:159"
+    "src/play/pin.ts:160"
    ]
   },
   {
@@ -49475,7 +49482,7 @@
    "en": "away",
    "es": "de distancia",
    "where": [
-    "src/play/pin.ts:171",
+    "src/play/pin.ts:172",
     "src/play/rounds.ts:183"
    ]
   },
