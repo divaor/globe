@@ -1,24 +1,51 @@
 {
   "id": "milk-and-the-dairy-cow",
-  "name": { "en": "Milk: from the first cheese to the Holstein", "es": "La leche: del primer queso a la Holstein" },
+  "name": {
+    "en": "Milk: from the first cheese to the Holstein",
+    "es": "La leche: del primer queso a la Holstein"
+  },
   "icon": "🥛",
   "era": "prehistory",
-  "region": { "en": "Europe, the Near East, Africa, North America and India", "es": "Europa, el Cercano Oriente, África, América del Norte e India" },
+  "region": {
+    "en": "Europe, the Near East, Africa, North America and India",
+    "es": "Europa, el Cercano Oriente, África, América del Norte e India"
+  },
   "start": "-6500",
   "end": "2023",
   "summary": {
     "en": "The first farmers of Anatolia were milking their animals some 8,500 years ago, long before most adults could digest milk. This story follows milk from the fats in Neolithic pots and the cheese strainers of Poland to the island cows of Jersey, the Danish co-operatives, artificial insemination and the Holstein, a cow bred so hard for milk that a few bulls are now the fathers of millions.",
     "es": "Los primeros agricultores de Anatolia ya ordeñaban a sus animales hace unos 8500 años, mucho antes de que la mayoría de los adultos pudiera digerir la leche. Esta historia sigue la leche desde las grasas de las vasijas neolíticas y los coladores de queso de Polonia hasta las vacas de la isla de Jersey, las cooperativas danesas, la inseminación artificial y la Holstein, una vaca criada con tanto empeño para dar leche que unos pocos toros son hoy padres de millones."
   },
-  "camera": { "lon": 10, "lat": 40, "zoom": 2 },
+  "camera": {
+    "lon": 10,
+    "lat": 40,
+    "zoom": 2
+  },
   "sides": [
-    { "id": "farmers", "name": { "en": "Dairying spreads with the first farmers", "es": "El ordeño se extiende con los primeros agricultores" }, "color": "#d4a017" },
-    { "id": "america", "name": { "en": "Dairy breeds cross to America", "es": "Las razas lecheras cruzan a América" }, "color": "#2e6f9e" }
+    {
+      "id": "farmers",
+      "name": {
+        "en": "Dairying spreads with the first farmers",
+        "es": "El ordeño se extiende con los primeros agricultores"
+      },
+      "color": "#d4a017"
+    },
+    {
+      "id": "america",
+      "name": {
+        "en": "Dairy breeds cross to America",
+        "es": "Las razas lecheras cruzan a América"
+      },
+      "color": "#2e6f9e"
+    }
   ],
   "steps": [
     {
       "date": "-6500",
-      "title": { "en": "Milk in the first pots", "es": "Leche en las primeras vasijas" },
+      "title": {
+        "en": "Milk in the first pots",
+        "es": "Leche en las primeras vasijas"
+      },
       "text": {
         "en": "Fats soaked into the clay of Neolithic pots show that farmers in north-western Anatolia were milking cattle, sheep and goats before 6500 BC, soon after the animals were tamed.",
         "es": "Las grasas que impregnaron la arcilla de las vasijas neolíticas muestran que los agricultores del noroeste de Anatolia ya ordeñaban vacas, ovejas y cabras antes del 6500 a. C., poco después de domesticarlas."
@@ -27,26 +54,74 @@
         "en": "Bones can show that animals were kept, but not that they were milked. In 2008 a team led by Richard Evershed of the University of Bristol looked inside the pots instead. Fats from cooking and storage soak into unglazed clay and survive for thousands of years, and the fats of milk carry a chemical signature, in the carbon isotopes of their fatty acids, different from the fats of meat. The team tested more than 2,200 vessels from south-eastern Europe, Anatolia and the Levant, from the seventh to the fifth millennium BC. Milk turned up from the seventh millennium BC on, far earlier than the evidence known before, and most of all in the villages of north-western Anatolia around the Sea of Marmara, a green country good for cattle. Milk was probably heated, soured or turned into yogurt, butter and cheese, which have less lactose, because adults then could not digest fresh milk. As farmers moved into Europe they took the habit with them: on the Dalmatian coast of Croatia, milk fats appear in the pots of the first farming villages by about 5700 BC.",
         "es": "Los huesos pueden mostrar que se criaban animales, pero no que se los ordeñaba. En 2008 un equipo dirigido por Richard Evershed, de la Universidad de Bristol, miró en cambio dentro de las vasijas. Las grasas de la cocina y el almacenamiento impregnan la arcilla sin vidriar y se conservan miles de años, y la grasa de la leche tiene una firma química, en los isótopos de carbono de sus ácidos grasos, distinta de la grasa de la carne. El equipo analizó más de 2200 vasijas del sureste de Europa, Anatolia y el Levante, de los milenios VII al V a. C. La leche apareció desde el VII milenio a. C., mucho antes que las pruebas conocidas, y sobre todo en las aldeas del noroeste de Anatolia, en torno al mar de Mármara, una tierra verde y buena para las vacas. La leche seguramente se calentaba, se agriaba o se convertía en yogur, mantequilla y queso, que tienen menos lactosa, porque los adultos de entonces no podían digerir la leche fresca. Cuando los agricultores avanzaron sobre Europa, se llevaron la costumbre: en la costa dálmata de Croacia, la grasa de leche aparece en las vasijas de las primeras aldeas agrícolas hacia el 5700 a. C."
       },
-      "camera": { "lon": 23, "lat": 41.5, "zoom": 4.5 },
+      "camera": {
+        "lon": 23,
+        "lat": 41.5,
+        "zoom": 4.5
+      },
       "moves": [
         {
           "side": "farmers",
-          "path": [[29.7, 40.2], [26.5, 41.6], [22.9, 40.6], [20.6, 41.1], [19.3, 42.4], [17.9, 43.3], [16.0217, 43.7925]],
+          "path": [
+            [
+              29.7,
+              40.2
+            ],
+            [
+              26.5,
+              41.6
+            ],
+            [
+              22.9,
+              40.6
+            ],
+            [
+              20.6,
+              41.1
+            ],
+            [
+              19.3,
+              42.4
+            ],
+            [
+              17.9,
+              43.3
+            ],
+            [
+              16.0217,
+              43.7925
+            ]
+          ],
           "by": "land",
-          "label": { "en": "Farmers and their herds move west, 6500–5700 BC", "es": "Los agricultores y sus rebaños avanzan al oeste, 6500-5700 a. C." }
+          "label": {
+            "en": "Farmers and their herds move west, 6500–5700 BC",
+            "es": "Los agricultores y sus rebaños avanzan al oeste, 6500-5700 a. C."
+          }
         }
       ],
       "places": [
         {
           "id": "milk-residues-2008",
-          "name": { "en": "The first milk in pots (2008)", "es": "La primera leche en las vasijas (2008)" },
+          "name": {
+            "en": "The first milk in pots (2008)",
+            "es": "La primera leche en las vasijas (2008)"
+          },
           "type": "work",
           "cat": "cattle",
-          "at": [29.7, 40.2],
+          "at": [
+            29.7,
+            40.2
+          ],
           "date": "2008-08-06",
-          "by": { "en": "Richard Evershed and colleagues (University of Bristol)", "es": "Richard Evershed y colaboradores (Universidad de Bristol)" },
+          "by": {
+            "en": "Richard Evershed and colleagues (University of Bristol)",
+            "es": "Richard Evershed y colaboradores (Universidad de Bristol)"
+          },
           "country": "TUR",
-          "place": { "en": "Neolithic villages of north-western Anatolia, around the Sea of Marmara, Turkey", "es": "Aldeas neolíticas del noroeste de Anatolia, en torno al mar de Mármara, Turquía" },
+          "place": {
+            "en": "Neolithic villages of north-western Anatolia, around the Sea of Marmara, Turkey",
+            "es": "Aldeas neolíticas del noroeste de Anatolia, en torno al mar de Mármara, Turquía"
+          },
           "text": {
             "en": "A study in Nature of fats in more than 2,200 ancient pots, which found milk in use by the seventh millennium BC, above all in north-western Anatolia: the earliest direct evidence of dairying.",
             "es": "Un estudio publicado en Nature sobre las grasas de más de 2200 vasijas antiguas, que halló leche en uso desde el VII milenio a. C., sobre todo en el noroeste de Anatolia: la prueba directa más antigua del ordeño."
@@ -56,19 +131,40 @@
             "es": "Los investigadores molieron pequeños trozos de vasijas, extrajeron las grasas y midieron los isótopos de carbono de dos ácidos grasos, que distinguen la grasa de la leche de la grasa del cuerpo. La leche era más común donde abundaban los huesos de vaca, y más rara en el Levante seco y el centro de Anatolia, donde dominaban ovejas y cabras. La agricultura temprana, concluyeron los autores, no era un paquete único, sino que tomó formas distintas en distintas regiones. El método se ha aplicado desde entonces a decenas de miles de vasijas de Europa, África y Asia."
           },
           "facts": [
-            { "label": { "en": "Published", "es": "Publicado" }, "value": { "en": "Nature, August 2008", "es": "Nature, agosto de 2008" } }
+            {
+              "label": {
+                "en": "Published",
+                "es": "Publicado"
+              },
+              "value": {
+                "en": "Nature, August 2008",
+                "es": "Nature, agosto de 2008"
+              }
+            }
           ],
-          "wiki": { "en": "Milk", "es": "Leche" }
+          "wiki": {
+            "en": "Milk",
+            "es": "Leche"
+          }
         },
         {
           "id": "pokrovnik",
-          "name": { "en": "Pokrovnik and Danilo Bitinj", "es": "Pokrovnik y Danilo Bitinj" },
+          "name": {
+            "en": "Pokrovnik and Danilo Bitinj",
+            "es": "Pokrovnik y Danilo Bitinj"
+          },
           "type": "site",
           "cat": "cattle",
-          "at": [16.0217, 43.7925],
+          "at": [
+            16.0217,
+            43.7925
+          ],
           "date": "-5700",
           "country": "HRV",
-          "place": { "en": "Between Šibenik and Drniš, Dalmatia, Croatia", "es": "Entre Šibenik y Drniš, Dalmacia, Croacia" },
+          "place": {
+            "en": "Between Šibenik and Drniš, Dalmatia, Croatia",
+            "es": "Entre Šibenik y Drniš, Dalmacia, Croacia"
+          },
           "text": {
             "en": "Two Neolithic villages of Dalmatia whose pots hold milk fats from about 5700 BC and, in later vessels from about 5200 BC, the earliest known traces of cheese in the Mediterranean.",
             "es": "Dos aldeas neolíticas de Dalmacia cuyas vasijas guardan grasa de leche de hacia el 5700 a. C. y, en recipientes posteriores de hacia el 5200 a. C., los rastros de queso más antiguos conocidos del Mediterráneo."
@@ -82,7 +178,10 @@
     },
     {
       "date": "-5200",
-      "title": { "en": "Cheese strainers of Kuyavia", "es": "Los coladores de queso de Cuyavia" },
+      "title": {
+        "en": "Cheese strainers of Kuyavia",
+        "es": "Los coladores de queso de Cuyavia"
+      },
       "text": {
         "en": "In Kuyavia, in Poland, farmers of about 7,000 years ago made clay sieves riddled with holes. The milk fats inside them are the oldest direct evidence of cheese-making in Europe's north.",
         "es": "En Cuyavia, en Polonia, agricultores de hace unos 7000 años hicieron coladores de barro llenos de agujeros. La grasa de leche que contienen es la prueba directa más antigua de la fabricación de queso en el norte de Europa."
@@ -91,25 +190,66 @@
         "en": "The Linear Pottery farmers who spread across central Europe in the sixth millennium BC kept cattle above all, and on the rich soils of Kuyavia, between the Vistula and the Noteć, they left odd pieces of pottery pierced with small holes. Archaeologists had long wondered whether they were for honey, beer or cheese. In 2012 a Bristol team led by Richard Evershed, with Mélanie Salque and the archaeologist Peter Bogucki, analysed the fats in dozens of these sieves and found milk in most of them, while ordinary pots held meat fats. Curdled milk poured through the holes would leave whey to drain away and curds behind: the start of cheese. Cheese was a way to store milk's food value for months, and it holds far less lactose than milk. 'Making cheese allowed them to reduce the lactose content of milk,' Bogucki said, at a time when, as ancient DNA shows, almost no adults could digest it. Cheese and yogurt may have let dairying move north and west into lands where it is now a staple.",
         "es": "Los agricultores de la cerámica de bandas que se extendieron por Europa central en el VI milenio a. C. criaban sobre todo vacas, y en los suelos fértiles de Cuyavia, entre el Vístula y el Noteć, dejaron unos extraños trozos de cerámica perforados con agujeritos. Los arqueólogos se preguntaban hacía tiempo si eran para miel, cerveza o queso. En 2012 un equipo de Bristol dirigido por Richard Evershed, con Mélanie Salque y el arqueólogo Peter Bogucki, analizó las grasas de decenas de estos coladores y halló leche en la mayoría, mientras que las ollas comunes tenían grasa de carne. La leche cuajada vertida por los agujeros dejaba escurrir el suero y retenía la cuajada: el comienzo del queso. El queso era una forma de guardar durante meses el alimento de la leche, y tiene mucha menos lactosa. «Hacer queso les permitió reducir el contenido de lactosa de la leche», dijo Bogucki, en una época en que, como muestra el ADN antiguo, casi ningún adulto podía digerirla. El queso y el yogur quizá permitieron que el ordeño avanzara al norte y al oeste, hacia tierras donde hoy es un alimento básico."
       },
-      "camera": { "lon": 20, "lat": 48.5, "zoom": 4.3 },
+      "camera": {
+        "lon": 20,
+        "lat": 48.5,
+        "zoom": 4.3
+      },
       "moves": [
         {
           "side": "farmers",
-          "path": [[26.5, 41.6], [23.3, 42.7], [20.5, 44.8], [19.0, 47.5], [18.3, 49.8], [18.9018, 52.6089]],
+          "path": [
+            [
+              26.5,
+              41.6
+            ],
+            [
+              23.3,
+              42.7
+            ],
+            [
+              20.5,
+              44.8
+            ],
+            [
+              19,
+              47.5
+            ],
+            [
+              18.3,
+              49.8
+            ],
+            [
+              18.9018,
+              52.6089
+            ]
+          ],
           "by": "land",
-          "label": { "en": "Cattle herders reach the north European plain, 5500–5200 BC", "es": "Los ganaderos llegan a la llanura del norte de Europa, 5500-5200 a. C." }
+          "label": {
+            "en": "Cattle herders reach the north European plain, 5500–5200 BC",
+            "es": "Los ganaderos llegan a la llanura del norte de Europa, 5500-5200 a. C."
+          }
         }
       ],
       "places": [
         {
           "id": "kuyavia-cheese-sieves",
-          "name": { "en": "The cheese strainers of Kuyavia", "es": "Los coladores de queso de Cuyavia" },
+          "name": {
+            "en": "The cheese strainers of Kuyavia",
+            "es": "Los coladores de queso de Cuyavia"
+          },
           "type": "site",
           "cat": "cattle",
-          "at": [18.9018, 52.6089],
+          "at": [
+            18.9018,
+            52.6089
+          ],
           "date": "-5200",
           "country": "POL",
-          "place": { "en": "Brześć Kujawski and nearby Neolithic villages, Kuyavia, Poland", "es": "Brześć Kujawski y aldeas neolíticas cercanas, Cuyavia, Polonia" },
+          "place": {
+            "en": "Brześć Kujawski and nearby Neolithic villages, Kuyavia, Poland",
+            "es": "Brześć Kujawski y aldeas neolíticas cercanas, Cuyavia, Polonia"
+          },
           "text": {
             "en": "Clay sieves of about 7,000 years ago from Neolithic villages in Kuyavia, Poland, whose milk fats, published in 2012, are among the earliest direct evidence of cheese-making.",
             "es": "Coladores de barro de hace unos 7000 años de aldeas neolíticas de Cuyavia, Polonia, cuya grasa de leche, publicada en 2012, está entre las pruebas directas más antiguas de la fabricación de queso."
@@ -119,19 +259,40 @@
             "es": "Los coladores se parecen a los que todavía se usan para el queso en algunas granjas. Los autores señalaron que el queso puede ser aún más antiguo, porque los coladores de tela o de cestería no dejarían rastro. Los resultados, publicados en Nature, se hicieron famosos como «el queso más antiguo», aunque lo que se conserva es solo grasa impregnada en el barro. Se conocen coladores parecidos en muchos sitios neolíticos de Europa central."
           },
           "facts": [
-            { "label": { "en": "Published", "es": "Publicado" }, "value": { "en": "Nature, December 2012 (Salque and colleagues)", "es": "Nature, diciembre de 2012 (Salque y colaboradores)" } }
+            {
+              "label": {
+                "en": "Published",
+                "es": "Publicado"
+              },
+              "value": {
+                "en": "Nature, December 2012 (Salque and colleagues)",
+                "es": "Nature, diciembre de 2012 (Salque y colaboradores)"
+              }
+            }
           ],
-          "wiki": { "en": "Kuyavia", "es": "Cuyavia" }
+          "wiki": {
+            "en": "Kuyavia",
+            "es": "Cuyavia"
+          }
         },
         {
           "id": "linear-pottery-culture",
-          "name": { "en": "Linear Pottery culture", "es": "Cultura de la cerámica de bandas" },
+          "name": {
+            "en": "Linear Pottery culture",
+            "es": "Cultura de la cerámica de bandas"
+          },
           "type": "culture",
           "cat": "cattle",
-          "at": [16.5, 50.3],
+          "at": [
+            16.5,
+            50.3
+          ],
           "date": "-5500",
           "until": "-4500",
-          "place": { "en": "Central Europe, from Ukraine and Poland to the Paris Basin", "es": "Europa central, de Ucrania y Polonia a la cuenca de París" },
+          "place": {
+            "en": "Central Europe, from Ukraine and Poland to the Paris Basin",
+            "es": "Europa central, de Ucrania y Polonia a la cuenca de París"
+          },
           "text": {
             "en": "The first farmers of central Europe, named for the bands on their pots. They kept cattle, built longhouses and spread from Hungary to France and Poland in a few centuries.",
             "es": "Los primeros agricultores de Europa central, llamados así por las bandas de sus vasijas. Criaban vacas, construían casas largas y se extendieron de Hungría a Francia y Polonia en pocos siglos."
@@ -140,13 +301,19 @@
             "en": "Their villages of timber longhouses, some 30 metres long, lined the river valleys on fertile loess soils. Ancient DNA shows they descended mostly from farmers of Anatolia, not from the hunters already living in Europe. Their cattle, more important to them than sheep and goats, gave meat, milk and traction. The culture ended around 4500 BC, in places with signs of violence and mass graves.",
             "es": "Sus aldeas de casas largas de madera, de unos 30 metros, bordeaban los valles de los ríos sobre suelos fértiles de loess. El ADN antiguo muestra que descendían sobre todo de agricultores de Anatolia, no de los cazadores que ya vivían en Europa. Sus vacas, más importantes para ellos que las ovejas y las cabras, daban carne, leche y tracción. La cultura terminó hacia el 4500 a. C., en algunos lugares con señales de violencia y fosas comunes."
           },
-          "wiki": { "en": "Linear Pottery culture", "es": "Cultura de la cerámica de bandas" }
+          "wiki": {
+            "en": "Linear Pottery culture",
+            "es": "Cultura de la cerámica de bandas"
+          }
         }
       ]
     },
     {
       "date": "-5200",
-      "title": { "en": "Dairying in the green Sahara", "es": "El ordeño en el Sahara verde" },
+      "title": {
+        "en": "Dairying in the green Sahara",
+        "es": "El ordeño en el Sahara verde"
+      },
       "text": {
         "en": "When the Sahara was grassland, its herders milked their cattle. Milk fats in pots from the Takarkori rock shelter in Libya date this to about 7,000 years ago.",
         "es": "Cuando el Sahara era una pradera, sus pastores ordeñaban a sus vacas. La grasa de leche en vasijas del abrigo rocoso de Takarkori, en Libia, lo fecha hace unos 7000 años."
@@ -155,17 +322,30 @@
         "en": "Between about 9,000 and 5,000 years ago, the monsoon reached far into North Africa, and the Sahara was a land of lakes, grass and trees. Herders with cattle, sheep and goats spread across it, and painted their herds on the rocks of the Tassili n'Ajjer and the Tadrart Acacus: hundreds of cattle with spotted coats and lyre-shaped horns, people and camps. Were these cattle milked? In 2012 Julie Dunne, Richard Evershed and colleagues, working with Italian archaeologists, analysed pots from the Takarkori rock shelter in the Acacus mountains of south-western Libya. Half of the fats came from milk, processed in the pots, and dated to about 5200 BC: the earliest dairying in Africa. As the Sahara dried after about 3000 BC, herders moved south to the Sahel and east to the Nile, carrying cattle and dairying with them. In East Africa, the Maasai and other pastoralists made milk a staple, and some of them evolved, apart from Europeans, the ability to digest it as adults.",
         "es": "Entre hace unos 9000 y 5000 años, el monzón llegaba muy adentro del norte de África, y el Sahara era una tierra de lagos, pastos y árboles. Pastores con vacas, ovejas y cabras se extendieron por ella, y pintaron sus rebaños en las rocas del Tassili n'Ajjer y del Tadrart Acacus: cientos de vacas de pelaje manchado y cuernos en forma de lira, personas y campamentos. ¿Se ordeñaban esas vacas? En 2012 Julie Dunne, Richard Evershed y sus colegas, trabajando con arqueólogos italianos, analizaron vasijas del abrigo rocoso de Takarkori, en los montes Acacus del suroeste de Libia. La mitad de las grasas venía de la leche, procesada en las vasijas, y databa de hacia el 5200 a. C.: el ordeño más antiguo de África. Cuando el Sahara se secó después del 3000 a. C., los pastores se fueron al sur, al Sahel, y al este, al Nilo, llevando consigo el ganado y el ordeño. En África oriental, los masái y otros pueblos pastores hicieron de la leche un alimento básico, y algunos desarrollaron, por su cuenta y no por herencia europea, la capacidad de digerirla de adultos."
       },
-      "camera": { "lon": 9.8, "lat": 25, "zoom": 5.5 },
+      "camera": {
+        "lon": 9.8,
+        "lat": 25,
+        "zoom": 5.5
+      },
       "places": [
         {
           "id": "takarkori",
-          "name": { "en": "Takarkori rock shelter", "es": "Abrigo rocoso de Takarkori" },
+          "name": {
+            "en": "Takarkori rock shelter",
+            "es": "Abrigo rocoso de Takarkori"
+          },
           "type": "site",
           "cat": "cattle",
-          "at": [10.4833, 24.8167],
+          "at": [
+            10.4833,
+            24.8167
+          ],
           "date": "-5200",
           "country": "LBY",
-          "place": { "en": "Tadrart Acacus, Fezzan, south-western Libya", "es": "Tadrart Acacus, Fezán, suroeste de Libia" },
+          "place": {
+            "en": "Tadrart Acacus, Fezzan, south-western Libya",
+            "es": "Tadrart Acacus, Fezán, suroeste de Libia"
+          },
           "text": {
             "en": "A rock shelter in the Acacus mountains, lived in by hunters and then herders of the green Sahara. Its pots gave the earliest evidence of dairying in Africa, about 5200 BC.",
             "es": "Un abrigo rocoso en los montes Acacus, habitado por cazadores y luego por pastores del Sahara verde. Sus vasijas dieron la prueba más antigua del ordeño en África, hacia el 5200 a. C."
@@ -175,18 +355,36 @@
             "es": "Excavado por un equipo de la Universidad Sapienza de Roma, Takarkori guarda capas de hace unos 10 000 a 4500 años, con fogones, reservas de cereales silvestres, cerámica y entierros. Los restos de leche se publicaron en Nature en 2012. En 2025, el ADN de dos mujeres enterradas allí hace unos 7000 años mostró que pertenecían a un antiguo linaje norteafricano que había vivido aislado durante decenas de miles de años: los pastores eran gente del lugar que adoptó el ganado y el ordeño, no recién llegados."
           },
           "facts": [
-            { "label": { "en": "Published", "es": "Publicado" }, "value": { "en": "Nature, June 2012 (Dunne and colleagues)", "es": "Nature, junio de 2012 (Dunne y colaboradores)" } }
+            {
+              "label": {
+                "en": "Published",
+                "es": "Publicado"
+              },
+              "value": {
+                "en": "Nature, June 2012 (Dunne and colleagues)",
+                "es": "Nature, junio de 2012 (Dunne y colaboradores)"
+              }
+            }
           ]
         },
         {
           "id": "tassili-n-ajjer",
-          "name": { "en": "Tassili n'Ajjer", "es": "Tassili n'Ajjer" },
-          "type": "place",
+          "name": {
+            "en": "Tassili n'Ajjer",
+            "es": "Tassili n'Ajjer"
+          },
+          "type": "site",
           "cat": "cattle",
-          "at": [9.48, 24.77],
+          "at": [
+            9,
+            25.6667
+          ],
           "date": "-5000",
           "country": "DZA",
-          "place": { "en": "Near Djanet, south-eastern Algeria", "es": "Cerca de Djanet, sureste de Argelia" },
+          "place": {
+            "en": "Near Djanet, south-eastern Algeria",
+            "es": "Cerca de Djanet, sureste de Argelia"
+          },
           "text": {
             "en": "A sandstone plateau of the Sahara whose rock paintings show the herds of the green Sahara: cattle by the hundred, with their herders, camps and dances.",
             "es": "Una meseta de arenisca del Sahara cuyas pinturas rupestres muestran los rebaños del Sahara verde: vacas por centenares, con sus pastores, campamentos y danzas."
@@ -195,14 +393,20 @@
             "en": "More than 15,000 drawings and engravings cover the rock shelters of the plateau. The 'pastoral' or 'bovidian' paintings, from about 7,000 to 4,000 years ago, show cattle with patterned coats and long horns, calves tied to a line, people seated by their huts. They are among the richest records of early herding anywhere. The plateau has been a World Heritage Site since 1982.",
             "es": "Más de 15 000 dibujos y grabados cubren los abrigos rocosos de la meseta. Las pinturas «pastorales» o «bovidianas», de hace unos 7000 a 4000 años, muestran vacas de pelaje dibujado y cuernos largos, terneros atados a una cuerda y personas sentadas junto a sus chozas. Están entre los registros más ricos del pastoreo temprano en todo el mundo. La meseta es Patrimonio Mundial desde 1982."
           },
-          "wiki": { "en": "Tassili n'Ajjer", "es": "Tassili n'Ajjer" },
+          "wiki": {
+            "en": "Tassili n'Ajjer",
+            "es": "Tassili n'Ajjer"
+          },
           "whs": 179
         }
       ]
     },
     {
       "date": "-2500",
-      "title": { "en": "Milking in Sumer", "es": "El ordeño en Sumer" },
+      "title": {
+        "en": "Milking in Sumer",
+        "es": "El ordeño en Sumer"
+      },
       "text": {
         "en": "On a temple frieze at Tell al-Ubaid, in southern Iraq, men milk cows from behind and pour the milk through a strainer: one of the oldest pictures of dairying, from about 2500 BC.",
         "es": "En un friso de templo de Tell al-Ubaid, en el sur de Irak, unos hombres ordeñan vacas desde atrás y vierten la leche por un colador: una de las imágenes más antiguas del ordeño, de hacia el 2500 a. C."
@@ -211,18 +415,34 @@
         "en": "Between 1919 and 1924 Harry Hall and Leonard Woolley excavated a small temple of the mother goddess Ninhursag at Tell al-Ubaid, near Ur. Its walls had been decorated with friezes of shell and white limestone set in black bitumen. One shows a reed cow-byre with calves coming out of it, men squatting behind cows to milk them, and others pouring milk from a jar through a strainer and rocking a large jar to churn butter. In Sumer, milk was turned into ghee, clarified butter that kept in the heat, and into cheese. Temple and palace herds were counted on clay tablets: the accounts of Ur in the century before 2000 BC record the cows, the calves and the butter and cheese owed by each herdsman. Sumerian poems speak of the shepherd god Dumuzi bringing milk and cream to the goddess Inanna. Cattle were still small and gave little milk, perhaps a few litres a day, and only while a calf was suckling; the calf at the cow's side on the frieze helped the milk flow.",
         "es": "Entre 1919 y 1924 Harry Hall y Leonard Woolley excavaron un pequeño templo de la diosa madre Ninhursag en Tell al-Ubaid, cerca de Ur. Sus muros estaban decorados con frisos de concha y piedra caliza blanca incrustados en betún negro. Uno muestra un establo de juncos del que salen terneros, hombres agachados detrás de las vacas para ordeñarlas y otros que vierten leche de una jarra por un colador y mecen una gran vasija para batir mantequilla. En Sumer, la leche se convertía en ghee, una mantequilla clarificada que se conservaba con el calor, y en queso. Los rebaños de templos y palacios se contaban en tablillas de arcilla: las cuentas de Ur del siglo anterior al 2000 a. C. registran las vacas, los terneros y la mantequilla y el queso que debía cada pastor. Los poemas sumerios cuentan que el dios pastor Dumuzi llevaba leche y crema a la diosa Inanna. Las vacas eran todavía pequeñas y daban poca leche, quizá unos pocos litros diarios, y solo mientras mamaba un ternero; el ternero junto a la vaca en el friso ayudaba a que bajara la leche."
       },
-      "camera": { "lon": 46.1, "lat": 31.2, "zoom": 6.5 },
+      "camera": {
+        "lon": 46.1,
+        "lat": 31.2,
+        "zoom": 6.5
+      },
       "places": [
         {
           "id": "ubaid-dairy-frieze",
-          "name": { "en": "The dairy frieze of Tell al-Ubaid", "es": "El friso de la lechería de Tell al-Ubaid" },
+          "name": {
+            "en": "The dairy frieze of Tell al-Ubaid",
+            "es": "El friso de la lechería de Tell al-Ubaid"
+          },
           "type": "work",
           "cat": "cattle",
-          "at": [46.03, 30.96],
+          "at": [
+            46.03,
+            30.96
+          ],
           "date": "-2500",
-          "by": { "en": "Sumerian artisans of the temple of Ninhursag", "es": "Artesanos sumerios del templo de Ninhursag" },
+          "by": {
+            "en": "Sumerian artisans of the temple of Ninhursag",
+            "es": "Artesanos sumerios del templo de Ninhursag"
+          },
           "country": "IRQ",
-          "place": { "en": "Tell al-Ubaid, near Ur, Dhi Qar, Iraq (now in the Iraq Museum, Baghdad)", "es": "Tell al-Ubaid, cerca de Ur, Dhi Qar, Irak (hoy en el Museo de Irak, Bagdad)" },
+          "place": {
+            "en": "Tell al-Ubaid, near Ur, Dhi Qar, Iraq (now in the Iraq Museum, Baghdad)",
+            "es": "Tell al-Ubaid, cerca de Ur, Dhi Qar, Irak (hoy en el Museo de Irak, Bagdad)"
+          },
           "text": {
             "en": "An inlaid frieze of about 2500 BC from the temple of Ninhursag, showing cows and calves at a reed byre, men milking, and milk being strained and churned.",
             "es": "Un friso con incrustaciones de hacia el 2500 a. C. del templo de Ninhursag, que muestra vacas y terneros junto a un establo de juncos, hombres ordeñando y leche que se cuela y se bate."
@@ -231,13 +451,19 @@
             "en": "The figures, cut from shell and set against black bitumen in a copper-framed panel, are only a few centimetres tall. The milkers sit behind the cows, as herders in parts of Africa and Asia still do. Archaeologists read the scene as a record of the temple's dairy, which supplied offerings to the goddess, whose name means 'lady of the sacred mountain' and who was called the mother of the land. Other parts of the temple's decoration, a copper relief of a lion-headed eagle and copper bulls, are in the British Museum.",
             "es": "Las figuras, recortadas en concha y montadas sobre betún negro en un panel con marco de cobre, miden apenas unos centímetros. Los ordeñadores se sientan detrás de las vacas, como todavía hacen pastores de partes de África y Asia. Los arqueólogos leen la escena como un registro de la lechería del templo, que daba ofrendas a la diosa, cuyo nombre significa «señora de la montaña sagrada» y a quien se llamaba madre de la tierra. Otras partes de la decoración del templo, un relieve de cobre de un águila con cabeza de león y toros de cobre, están en el Museo Británico."
           },
-          "wiki": { "en": "Tell al-'Ubaid", "es": "" }
+          "wiki": {
+            "en": "Tell al-'Ubaid",
+            "es": ""
+          }
         }
       ]
     },
     {
       "date": "-1000",
-      "title": { "en": "The milk gene", "es": "El gen de la leche" },
+      "title": {
+        "en": "The milk gene",
+        "es": "El gen de la leche"
+      },
       "text": {
         "en": "A few gene variants let some adults go on digesting milk. They arose separately in Europe, Africa and Arabia, but ancient DNA shows they spread late, long after people began drinking milk.",
         "es": "Algunas variantes genéticas dejan que ciertos adultos sigan digiriendo la leche. Surgieron por separado en Europa, África y Arabia, pero el ADN antiguo muestra que se extendieron mucho después de que empezara el ordeño."
@@ -246,18 +472,34 @@
         "en": "Babies make lactase, the enzyme that breaks down milk sugar, and in most mammals, and most people, it switches off after weaning. Adults who drink much fresh milk then get cramps, gas and diarrhoea. In some people a change near the lactase gene keeps it working: lactase persistence. In Europe one variant does this, in East Africa others, found by Sarah Tishkoff's team in 2006 among cattle-keeping peoples of Kenya and Tanzania, and in Arabia another: the same trait evolved several times where people herded milking animals. It was long thought that dairying and the gene spread together. But in 2022 a study led by Richard Evershed, George Davey Smith and Mark Thomas mapped milk residues from 554 sites and the DNA of more than 1,700 ancient Europeans. People across Europe were using milk for some 9,000 years, yet the gene was rare until about 1000 BC, and it then spread fast. The authors argue that in times of famine and epidemic disease, when milk was the last food and diarrhoea could kill, those who could digest it survived. Even today about two thirds of adults in the world cannot digest lactose well.",
         "es": "Los bebés producen lactasa, la enzima que descompone el azúcar de la leche, y en la mayoría de los mamíferos, y de las personas, se apaga después del destete. Los adultos que toman mucha leche fresca sufren entonces cólicos, gases y diarrea. En algunas personas, un cambio cerca del gen de la lactasa lo mantiene activo: la persistencia de la lactasa. En Europa lo hace una variante; en África oriental, otras, halladas por el equipo de Sarah Tishkoff en 2006 entre pueblos ganaderos de Kenia y Tanzania; y en Arabia, otra más: el mismo rasgo evolucionó varias veces donde la gente criaba animales lecheros. Durante mucho tiempo se pensó que el ordeño y el gen se habían extendido juntos. Pero en 2022 un estudio dirigido por Richard Evershed, George Davey Smith y Mark Thomas cartografió restos de leche de 554 sitios y el ADN de más de 1700 europeos antiguos. En toda Europa la gente usaba leche desde hacía unos 9000 años, y sin embargo el gen fue raro hasta cerca del 1000 a. C., y luego se extendió rápido. Los autores sostienen que en épocas de hambruna y epidemias, cuando la leche era el último alimento y una diarrea podía matar, sobrevivían quienes podían digerirla. Aún hoy, unos dos tercios de los adultos del mundo no digieren bien la lactosa."
       },
-      "camera": { "lon": 15, "lat": 25, "zoom": 2.2 },
+      "camera": {
+        "lon": 15,
+        "lat": 25,
+        "zoom": 2.2
+      },
       "places": [
         {
           "id": "lactase-persistence-2022",
-          "name": { "en": "Milk, famine and the lactase gene (2022)", "es": "La leche, el hambre y el gen de la lactasa (2022)" },
+          "name": {
+            "en": "Milk, famine and the lactase gene (2022)",
+            "es": "La leche, el hambre y el gen de la lactasa (2022)"
+          },
           "type": "work",
           "cat": "cattle",
-          "at": [-2.602, 51.4585],
+          "at": [
+            -2.602,
+            51.4585
+          ],
           "date": "2022-07-27",
-          "by": { "en": "Richard Evershed, George Davey Smith, Mark Thomas and more than 100 colleagues", "es": "Richard Evershed, George Davey Smith, Mark Thomas y más de 100 colaboradores" },
+          "by": {
+            "en": "Richard Evershed, George Davey Smith, Mark Thomas and more than 100 colleagues",
+            "es": "Richard Evershed, George Davey Smith, Mark Thomas y más de 100 colaboradores"
+          },
           "country": "GBR",
-          "place": { "en": "University of Bristol and University College London, England", "es": "Universidad de Bristol y University College London, Inglaterra" },
+          "place": {
+            "en": "University of Bristol and University College London, England",
+            "es": "Universidad de Bristol y University College London, Inglaterra"
+          },
           "text": {
             "en": "A study in Nature that combined milk residues in 13,000 potsherds with ancient DNA and found that Europeans drank milk for millennia before the lactase gene became common.",
             "es": "Un estudio en Nature que combinó restos de leche en 13 000 fragmentos de cerámica con ADN antiguo y halló que los europeos tomaron leche durante milenios antes de que el gen de la lactasa se volviera común."
@@ -266,18 +508,33 @@
             "en": "The team built a map of milk use in Europe over 9,000 years and compared it with the rise of the lactase-persistence variant in ancient genomes. The spread of the gene did not follow the amount of milk used; it followed signs of famine and of population crashes. Using the UK Biobank, they found that people today without the gene who drink milk show no ill effects in normal times. Healthy people without the gene who drink a lot of milk, Mark Thomas noted, may feel some discomfort but come to no real harm.",
             "es": "El equipo construyó un mapa del uso de la leche en Europa a lo largo de 9000 años y lo comparó con el ascenso de la variante de persistencia de la lactasa en genomas antiguos. La difusión del gen no siguió a la cantidad de leche consumida; siguió a las señales de hambrunas y de caídas de población. Con datos del UK Biobank, hallaron que las personas actuales sin el gen que toman leche no sufren daño en tiempos normales. Las personas sanas sin el gen que toman mucha leche, señaló Mark Thomas, pueden sentir alguna molestia, pero no sufren un daño real."
           },
-          "wiki": { "en": "Lactase persistence", "es": "" }
+          "wiki": {
+            "en": "Lactase persistence",
+            "es": ""
+          }
         },
         {
           "id": "lactase-persistence-africa",
-          "name": { "en": "The milk genes of Africa (2006)", "es": "Los genes de la leche de África (2006)" },
+          "name": {
+            "en": "The milk genes of Africa (2006)",
+            "es": "Los genes de la leche de África (2006)"
+          },
           "type": "work",
           "cat": "cattle",
-          "at": [36.8, -1.5],
+          "at": [
+            36.8,
+            -1.5
+          ],
           "date": "2006-12-10",
-          "by": { "en": "Sarah Tishkoff and colleagues", "es": "Sarah Tishkoff y colaboradores" },
+          "by": {
+            "en": "Sarah Tishkoff and colleagues",
+            "es": "Sarah Tishkoff y colaboradores"
+          },
           "country": "KEN",
-          "place": { "en": "Pastoral peoples of Kenya and Tanzania (study led from the University of Maryland, United States)", "es": "Pueblos pastores de Kenia y Tanzania (estudio dirigido desde la Universidad de Maryland, Estados Unidos)" },
+          "place": {
+            "en": "Pastoral peoples of Kenya and Tanzania (study led from the University of Maryland, United States)",
+            "es": "Pueblos pastores de Kenia y Tanzania (estudio dirigido desde la Universidad de Maryland, Estados Unidos)"
+          },
           "text": {
             "en": "A study of 43 East African peoples which found lactase-persistence variants different from Europe's in cattle-herding peoples: the same trait evolved separately in Africa and Europe.",
             "es": "Un estudio de 43 pueblos de África oriental que halló en los pueblos ganaderos variantes de persistencia de la lactasa distintas de la europea: el mismo rasgo evolucionó por separado en África y en Europa."
@@ -287,14 +544,26 @@
             "es": "El equipo midió la capacidad de digerir la leche y leyó el ADN cerca del gen de la lactasa en unas 470 personas. Entre los masái y otros pueblos pastores, una variante surgida hace unos pocos miles de años se había extendido bajo una de las selecciones naturales más fuertes jamás medidas en seres humanos. Es un caso de manual de evolución convergente: pueblos distintos, que criaban vacas y tomaban su leche, llegaron a la misma adaptación por mutaciones diferentes."
           },
           "facts": [
-            { "label": { "en": "Published", "es": "Publicado" }, "value": { "en": "Nature Genetics, December 2006", "es": "Nature Genetics, diciembre de 2006" } }
+            {
+              "label": {
+                "en": "Published",
+                "es": "Publicado"
+              },
+              "value": {
+                "en": "Nature Genetics, December 2006",
+                "es": "Nature Genetics, diciembre de 2006"
+              }
+            }
           ]
         }
       ]
     },
     {
       "date": "1789",
-      "title": { "en": "The island cows", "es": "Las vacas de las islas" },
+      "title": {
+        "en": "The island cows",
+        "es": "Las vacas de las islas"
+      },
       "text": {
         "en": "In 1789 the island of Jersey banned imports of cattle to keep its small, rich-milked cows pure. The Jersey and the Guernsey became the first dairy breeds famous across the world.",
         "es": "En 1789 la isla de Jersey prohibió importar ganado para mantener puras sus vacas pequeñas de leche rica. La Jersey y la Guernsey fueron las primeras razas lecheras famosas en todo el mundo."
@@ -303,18 +572,31 @@
         "en": "The Channel Islands, off the coast of Normandy, had small fawn cows related to the cattle of Brittany and Normandy, kept tethered in small fields and milked for butter. In the 1700s English buyers paid well for them, and dealers began to ship French cattle through Jersey to sell as Jerseys. In 1789 the States of Jersey banned the import of live cattle, with fines and the slaughter of any animal landed; Guernsey closed its own island too. For two centuries the breed was bred only from itself. The Royal Jersey Agricultural and Horticultural Society, founded in 1833, set a scale of points for the ideal cow and opened its herd book in 1866. Jerseys were shipped to England, then to the United States, where the American Jersey Cattle Club of 1868 began the first herd book of a dairy breed there, and on to New Zealand, Denmark, South Africa and Brazil. A Jersey gives less milk than a big Holstein, but it is rich in fat and protein, ideal for butter and cheese. The island first allowed in Jersey semen from abroad in 2008.",
         "es": "Las islas del Canal, frente a la costa de Normandía, tenían vacas pequeñas de color leonado, parientes del ganado de Bretaña y Normandía, que se ataban en campos chicos y se ordeñaban para hacer mantequilla. En el siglo XVIII los compradores ingleses pagaban bien por ellas, y los tratantes empezaron a pasar ganado francés por Jersey para venderlo como Jersey. En 1789 los Estados de Jersey prohibieron importar ganado vivo, con multas y el sacrificio de cualquier animal desembarcado; Guernsey cerró también su isla. Durante dos siglos la raza se crió solo consigo misma. La Real Sociedad Agrícola y Hortícola de Jersey, fundada en 1833, fijó una escala de puntos para la vaca ideal y abrió su libro genealógico en 1866. Las Jersey se embarcaron a Inglaterra, luego a Estados Unidos, donde el American Jersey Cattle Club de 1868 abrió el primer libro genealógico de una raza lechera en ese país, y después a Nueva Zelanda, Dinamarca, Sudáfrica y Brasil. Una Jersey da menos leche que una gran Holstein, pero rica en grasa y proteína, ideal para la mantequilla y el queso. La isla aceptó por primera vez semen de Jersey del exterior en 2008."
       },
-      "camera": { "lon": -2.4, "lat": 49.35, "zoom": 8.5 },
+      "camera": {
+        "lon": -2.4,
+        "lat": 49.35,
+        "zoom": 8.5
+      },
       "places": [
         {
           "id": "jersey-cattle-law-1789",
-          "name": { "en": "Jersey's ban on cattle imports", "es": "La prohibición de importar ganado en Jersey" },
+          "name": {
+            "en": "Jersey's ban on cattle imports",
+            "es": "La prohibición de importar ganado en Jersey"
+          },
           "type": "event",
           "cat": "cattle",
-          "at": [-2.1063, 49.1838],
+          "at": [
+            -2.1063,
+            49.1838
+          ],
           "date": "1789",
           "until": "2008",
           "country": "JEY",
-          "place": { "en": "The States of Jersey, St Helier, Jersey", "es": "Los Estados de Jersey, St Helier, Jersey" },
+          "place": {
+            "en": "The States of Jersey, St Helier, Jersey",
+            "es": "Los Estados de Jersey, St Helier, Jersey"
+          },
           "text": {
             "en": "The law of 1789 by which Jersey banned the landing of live cattle, to stop French cattle being sold as Jerseys. It kept the breed closed for more than two centuries.",
             "es": "La ley de 1789 por la que Jersey prohibió desembarcar ganado vivo, para impedir que se vendieran vacas francesas como Jersey. Mantuvo cerrada la raza durante más de dos siglos."
@@ -326,13 +608,22 @@
         },
         {
           "id": "jersey",
-          "name": { "en": "Jersey", "es": "Jersey" },
+          "name": {
+            "en": "Jersey",
+            "es": "Jersey"
+          },
           "type": "breed",
           "cat": "cattle",
-          "at": [-2.13,  49.215],
+          "at": [
+            -2.13,
+            49.215
+          ],
           "date": "1866",
           "country": "JEY",
-          "place": { "en": "The island of Jersey, Channel Islands", "es": "La isla de Jersey, islas del Canal" },
+          "place": {
+            "en": "The island of Jersey, Channel Islands",
+            "es": "La isla de Jersey, islas del Canal"
+          },
           "text": {
             "en": "The small fawn dairy cow of the island of Jersey, closed to outside cattle from 1789 and recorded in a herd book from 1866. Its milk is the richest of the common dairy breeds.",
             "es": "La pequeña vaca lechera de color leonado de la isla de Jersey, cerrada al ganado de afuera desde 1789 y registrada en un libro genealógico desde 1866. Su leche es la más rica de las razas lecheras comunes."
@@ -341,17 +632,29 @@
             "en": "Jerseys weigh about 400 kg, around two thirds of a Holstein, eat less and calve easily, and their milk carries about 5 per cent fat. They do well in hot climates. After the Holstein, the Jersey is the most widespread dairy breed in the world. Breeders selected it for a fine, deer-like head and dark eyes as well as for milk, and the island's show cows were famous for their looks.",
             "es": "Las Jersey pesan unos 400 kg, cerca de dos tercios de una Holstein, comen menos, paren con facilidad y su leche tiene alrededor de 5 % de grasa. Se adaptan bien a los climas cálidos. Después de la Holstein, la Jersey es la raza lechera más extendida del mundo. Los criadores la seleccionaron por una cabeza fina, como de ciervo, y ojos oscuros además de por la leche, y las vacas de exposición de la isla eran famosas por su belleza."
           },
-          "wiki": { "en": "Jersey cattle", "es": "Ganado Jersey" }
+          "wiki": {
+            "en": "Jersey cattle",
+            "es": "Ganado Jersey"
+          }
         },
         {
           "id": "guernsey",
-          "name": { "en": "Guernsey", "es": "Guernsey" },
+          "name": {
+            "en": "Guernsey",
+            "es": "Guernsey"
+          },
           "type": "breed",
           "cat": "cattle",
-          "at": [-2.575, 49.455],
+          "at": [
+            -2.575,
+            49.455
+          ],
           "date": "1877",
           "country": "GGY",
-          "place": { "en": "The island of Guernsey, Channel Islands", "es": "La isla de Guernsey, islas del Canal" },
+          "place": {
+            "en": "The island of Guernsey, Channel Islands",
+            "es": "La isla de Guernsey, islas del Canal"
+          },
           "text": {
             "en": "The fawn-and-white dairy cow of Guernsey, whose island, like Jersey, closed its herd to outside cattle. Its yellow, 'golden' milk is rich in butterfat and beta-carotene.",
             "es": "La vaca lechera leonada y blanca de Guernsey, cuya isla, como Jersey, cerró su rebaño al ganado de afuera. Su leche amarilla, «dorada», es rica en grasa y betacaroteno."
@@ -360,17 +663,29 @@
             "en": "Islanders say their cattle came from Normandy and Brittany with medieval monks, a tradition rather than record. A little larger than the Jersey, the Guernsey was shipped to England and America in the 1800s; the American Guernsey Cattle Club was founded in 1877 and the English Guernsey Cattle Society in 1884. Because it gives less milk than the Holstein, its numbers fell in the late 1900s, above all in the United States. The island herd is still closed to live cattle from outside.",
             "es": "Los isleños cuentan que su ganado llegó de Normandía y Bretaña con monjes medievales, una tradición más que un registro. Algo más grande que la Jersey, la Guernsey se embarcó a Inglaterra y América en el siglo XIX; el American Guernsey Cattle Club se fundó en 1877 y la English Guernsey Cattle Society en 1884. Como da menos leche que la Holstein, su número cayó a fines del siglo XX, sobre todo en Estados Unidos. El rebaño de la isla sigue cerrado al ganado vivo de afuera."
           },
-          "wiki": { "en": "Guernsey cattle", "es": "Guernsey (raza bovina)" }
+          "wiki": {
+            "en": "Guernsey cattle",
+            "es": "Guernsey (raza bovina)"
+          }
         },
         {
           "id": "royal-jersey-agricultural-society",
-          "name": { "en": "Royal Jersey Agricultural and Horticultural Society", "es": "Real Sociedad Agrícola y Hortícola de Jersey" },
+          "name": {
+            "en": "Royal Jersey Agricultural and Horticultural Society",
+            "es": "Real Sociedad Agrícola y Hortícola de Jersey"
+          },
           "type": "institution",
           "cat": "cattle",
-          "at": [-2.089, 49.236],
+          "at": [
+            -2.089,
+            49.236
+          ],
           "date": "1833",
           "country": "JEY",
-          "place": { "en": "Trinity, Jersey (its showground)", "es": "Trinity, Jersey (su predio de exposiciones)" },
+          "place": {
+            "en": "Trinity, Jersey (its showground)",
+            "es": "Trinity, Jersey (su predio de exposiciones)"
+          },
           "text": {
             "en": "The island society founded in 1833 to improve Jersey's cattle and crops. It drew up a scale of points for the perfect cow and opened the Jersey Herd Book in 1866.",
             "es": "La sociedad de la isla fundada en 1833 para mejorar el ganado y los cultivos de Jersey. Redactó una escala de puntos para la vaca perfecta y abrió el libro genealógico de la Jersey en 1866."
@@ -380,18 +695,36 @@
             "es": "Sus exposiciones juzgaban a las vacas según un ideal escrito, punto por punto, el mismo método que adoptaban los criadores de perros y caballos de la época. El libro genealógico, abierto el 3 de marzo de 1866 tras inspeccionar el ganado de la isla, admitía solo animales aprobados por sus jueces. La sociedad todavía lleva el libro genealógico y organiza las exposiciones de la isla."
           },
           "facts": [
-            { "label": { "en": "Herd book opened", "es": "Apertura del libro genealógico" }, "value": { "en": "3 March 1866", "es": "3 de marzo de 1866" } }
+            {
+              "label": {
+                "en": "Herd book opened",
+                "es": "Apertura del libro genealógico"
+              },
+              "value": {
+                "en": "3 March 1866",
+                "es": "3 de marzo de 1866"
+              }
+            }
           ]
         },
         {
           "id": "american-jersey-cattle-club",
-          "name": { "en": "American Jersey Cattle Club", "es": "El American Jersey Cattle Club" },
+          "name": {
+            "en": "American Jersey Cattle Club",
+            "es": "El American Jersey Cattle Club"
+          },
           "type": "institution",
           "cat": "cattle",
-          "at": [-74.006, 40.7128],
+          "at": [
+            -74.006,
+            40.7128
+          ],
           "date": "1868",
           "country": "USA",
-          "place": { "en": "New York, United States (now the American Jersey Cattle Association, Reynoldsburg, Ohio)", "es": "Nueva York, Estados Unidos (hoy la American Jersey Cattle Association, Reynoldsburg, Ohio)" },
+          "place": {
+            "en": "New York, United States (now the American Jersey Cattle Association, Reynoldsburg, Ohio)",
+            "es": "Nueva York, Estados Unidos (hoy la American Jersey Cattle Association, Reynoldsburg, Ohio)"
+          },
           "text": {
             "en": "The breeders' club founded in 1868 to keep a herd book of Jerseys in the United States, the oldest registry of a dairy breed in the country.",
             "es": "El club de criadores fundado en 1868 para llevar un libro genealógico de la Jersey en Estados Unidos, el registro de raza lechera más antiguo del país."
@@ -405,16 +738,51 @@
       "moves": [
         {
           "side": "america",
-          "path": [[-2.1, 49.15], [-3.5, 49.1], [-5.5, 49.0], [-40, 43], [-69, 40.3], [-73.8, 40.45], [-74.03, 40.6]],
+          "path": [
+            [
+              -2.1,
+              49.15
+            ],
+            [
+              -3.5,
+              49.1
+            ],
+            [
+              -5.5,
+              49
+            ],
+            [
+              -40,
+              43
+            ],
+            [
+              -69,
+              40.3
+            ],
+            [
+              -73.8,
+              40.45
+            ],
+            [
+              -74.03,
+              40.6
+            ]
+          ],
           "by": "sea",
           "icon": "🚢",
-          "label": { "en": "Jerseys to America, from the 1850s", "es": "Las Jersey hacia América, desde la década de 1850" }
+          "label": {
+            "en": "Jerseys to America, from the 1850s",
+            "es": "Las Jersey hacia América, desde la década de 1850"
+          }
         }
       ]
     },
     {
       "date": "1877",
-      "title": { "en": "Cows of the hills", "es": "Las vacas de las colinas" },
+      "title": {
+        "en": "Cows of the hills",
+        "es": "Las vacas de las colinas"
+      },
       "text": {
         "en": "In south-west Scotland, farmers bred the hardy red-and-white Ayrshire; in the Swiss Alps, the Braunvieh. Both got herd books in the 1870s and 1880s and were sent around the world.",
         "es": "En el suroeste de Escocia, los granjeros criaron la resistente Ayrshire roja y blanca; en los Alpes suizos, la Braunvieh. Ambas tuvieron libro genealógico en las décadas de 1870 y 1880 y se enviaron a todo el mundo."
@@ -423,26 +791,79 @@
         "en": "The dairy farms of Ayrshire, on the wet hills south of Glasgow, fed the city's milk trade. In the 1700s farmers there, among them the landlords of Dunlop, improved their local cattle, probably with bulls from other breeds, into a medium-sized, active cow that gave good milk on rough grazing and stood a cold winter. Known first as the Dunlop or Cunningham cattle, they were called Ayrshires from about 1814, and the Ayrshire Herd Book Society was founded in 1877. Their long, upswept horns became a trademark. Ayrshires went to Canada, the United States, Finland, Sweden, Kenya and New Zealand. In central Switzerland, around Schwyz, farmers had kept brown cattle for centuries, moving them to Alpine pastures in summer and making cheese. In 1869 Henry M. Clark of Belmont, Massachusetts, imported a bull and seven heifers, and an American herd book followed in 1880. In the United States the Brown Swiss was bred mainly for milk, rich in the proteins that make good cheese; in Europe the Braunvieh stayed a dual-purpose breed for milk and meat.",
         "es": "Los tambos de Ayrshire, en las colinas húmedas al sur de Glasgow, abastecían de leche a la ciudad. En el siglo XVIII los granjeros de allí, entre ellos los terratenientes de Dunlop, mejoraron su ganado local, probablemente con toros de otras razas, hasta lograr una vaca mediana y activa que daba buena leche en pasturas pobres y aguantaba el frío del invierno. Llamadas primero vacas de Dunlop o de Cunningham, desde cerca de 1814 se las llamó Ayrshire, y la Sociedad del Libro Genealógico de la Ayrshire se fundó en 1877. Sus cuernos largos y levantados se volvieron su sello. Las Ayrshire fueron a Canadá, Estados Unidos, Finlandia, Suecia, Kenia y Nueva Zelanda. En el centro de Suiza, en torno a Schwyz, los campesinos criaban ganado pardo desde hacía siglos, llevándolo en verano a los pastos alpinos y haciendo queso. En 1869 Henry M. Clark, de Belmont, Massachusetts, importó un toro y siete novillas, y en 1880 siguió un libro genealógico estadounidense. En Estados Unidos la Pardo Suiza se crió sobre todo para leche, rica en las proteínas que hacen buen queso; en Europa la Braunvieh siguió siendo una raza de doble propósito, para leche y carne."
       },
-      "camera": { "lon": -30, "lat": 48, "zoom": 2.3 },
+      "camera": {
+        "lon": -30,
+        "lat": 48,
+        "zoom": 2.3
+      },
       "moves": [
         {
           "side": "america",
-          "path": [[0.11, 49.49], [-1, 49.95], [-2.2, 49.85], [-5.5, 48.8], [-30, 45], [-62, 41.8], [-69.9, 42.2], [-70.7, 42.35], [-71.03, 42.36]],
+          "path": [
+            [
+              0.11,
+              49.49
+            ],
+            [
+              -1,
+              49.95
+            ],
+            [
+              -2.2,
+              49.85
+            ],
+            [
+              -5.5,
+              48.8
+            ],
+            [
+              -30,
+              45
+            ],
+            [
+              -62,
+              41.8
+            ],
+            [
+              -69.9,
+              42.2
+            ],
+            [
+              -70.7,
+              42.35
+            ],
+            [
+              -71.03,
+              42.36
+            ]
+          ],
           "by": "sea",
           "icon": "🚢",
-          "label": { "en": "Brown Swiss to Massachusetts, 1869", "es": "La Pardo Suiza a Massachusetts, 1869" }
+          "label": {
+            "en": "Brown Swiss to Massachusetts, 1869",
+            "es": "La Pardo Suiza a Massachusetts, 1869"
+          }
         }
       ],
       "places": [
         {
           "id": "ayrshire",
-          "name": { "en": "Ayrshire", "es": "Ayrshire" },
+          "name": {
+            "en": "Ayrshire",
+            "es": "Ayrshire"
+          },
           "type": "breed",
           "cat": "cattle",
-          "at": [-4.533,  55.712],
+          "at": [
+            -4.533,
+            55.712
+          ],
           "date": "1877",
           "country": "GBR",
-          "place": { "en": "Cunninghame, northern Ayrshire, Scotland", "es": "Cunninghame, en el norte de Ayrshire, Escocia" },
+          "place": {
+            "en": "Cunninghame, northern Ayrshire, Scotland",
+            "es": "Cunninghame, en el norte de Ayrshire, Escocia"
+          },
           "text": {
             "en": "The hardy red-and-white dairy cow of south-west Scotland, improved in the 1700s, named Ayrshire about 1814 and given a herd book society in 1877.",
             "es": "La resistente vaca lechera roja y blanca del suroeste de Escocia, mejorada en el siglo XVIII, llamada Ayrshire hacia 1814 y con sociedad de libro genealógico desde 1877."
@@ -451,17 +872,29 @@
             "en": "Ayrshires are known for long lives, good feet and the ability to forage, and their milk, with small fat globules, suits cheese and drinking. Finland's Ayrshire herd became the largest in the world, and the breed is still common in Scandinavia, Canada and East Africa. Elsewhere the Holstein has replaced it in most herds, and in Scotland, its home, it is now outnumbered by black-and-white cows.",
             "es": "Las Ayrshire son conocidas por su larga vida, sus buenas patas y su capacidad de buscar alimento, y su leche, de glóbulos de grasa pequeños, sirve para queso y para tomar. El rodeo Ayrshire de Finlandia llegó a ser el más grande del mundo, y la raza sigue siendo común en Escandinavia, Canadá y África oriental. En otros lugares la Holstein la ha reemplazado en la mayoría de los tambos, y en Escocia, su tierra, hoy la superan en número las vacas blanquinegras."
           },
-          "wiki": { "en": "Ayrshire cattle", "es": "Ayrshire (raza bovina)" }
+          "wiki": {
+            "en": "Ayrshire cattle",
+            "es": "Ayrshire (raza bovina)"
+          }
         },
         {
           "id": "brown-swiss",
-          "name": { "en": "Brown Swiss", "es": "Pardo suizo" },
+          "name": {
+            "en": "Brown Swiss",
+            "es": "Pardo suizo"
+          },
           "type": "breed",
           "cat": "cattle",
-          "at": [-71.8,  42.35],
+          "at": [
+            -71.8,
+            42.35
+          ],
           "date": "1880",
           "country": "USA",
-          "place": { "en": "Massachusetts, United States, from Swiss imports", "es": "Massachusetts, Estados Unidos, a partir de animales suizos importados" },
+          "place": {
+            "en": "Massachusetts, United States, from Swiss imports",
+            "es": "Massachusetts, Estados Unidos, a partir de animales suizos importados"
+          },
           "text": {
             "en": "The brown cattle of the central Swiss Alps, among the oldest dairy types of Europe. Sent to America in 1869, they were made into a milk breed there, with a herd book from 1880.",
             "es": "El ganado pardo de los Alpes del centro de Suiza, uno de los tipos lecheros más antiguos de Europa. Enviado a América en 1869, allí se convirtió en una raza lechera, con libro genealógico desde 1880."
@@ -470,17 +903,29 @@
             "en": "Claims that the monks of Einsiedeln Abbey bred these cattle a thousand years ago are tradition rather than record, but brown mountain cattle are old in the region. The Swiss breeders' federation was founded in 1897. Brown Swiss are big, calm and long-lived, with grey-brown coats and dark muzzles, and their milk is rich in the protein casein, prized by cheesemakers. They are kept from Mexico and Colombia to Iran and India.",
             "es": "Lo que se cuenta de que los monjes de la abadía de Einsiedeln criaban este ganado hace mil años es tradición más que registro, pero el ganado pardo de montaña es antiguo en la región. La federación suiza de criadores se fundó en 1897. La Pardo Suiza es grande, tranquila y longeva, de pelaje pardo grisáceo y hocico oscuro, y su leche es rica en caseína, la proteína que aprecian los queseros. Se cría desde México y Colombia hasta Irán e India."
           },
-          "wiki": { "en": "Brown Swiss cattle", "es": "Pardo suizo" }
+          "wiki": {
+            "en": "Brown Swiss cattle",
+            "es": "Pardo suizo"
+          }
         },
         {
           "id": "brown-swiss-to-america",
-          "name": { "en": "Brown Swiss reach America", "es": "La Pardo Suiza llega a América" },
+          "name": {
+            "en": "Brown Swiss reach America",
+            "es": "La Pardo Suiza llega a América"
+          },
           "type": "event",
           "cat": "cattle",
-          "at": [-71.1787, 42.3959],
+          "at": [
+            -71.1787,
+            42.3959
+          ],
           "date": "1869",
           "country": "USA",
-          "place": { "en": "Belmont, Massachusetts, United States", "es": "Belmont, Massachusetts, Estados Unidos" },
+          "place": {
+            "en": "Belmont, Massachusetts, United States",
+            "es": "Belmont, Massachusetts, Estados Unidos"
+          },
           "text": {
             "en": "In 1869 Henry M. Clark of Belmont, Massachusetts, imported one bull and seven heifers from Switzerland: the foundation of the Brown Swiss in the Americas.",
             "es": "En 1869 Henry M. Clark, de Belmont, Massachusetts, importó de Suiza un toro y siete novillas: la base de la Pardo Suiza en América."
@@ -494,7 +939,10 @@
     },
     {
       "date": "1882-06-10",
-      "title": { "en": "Denmark's co-operative dairies", "es": "Las cooperativas lecheras de Dinamarca" },
+      "title": {
+        "en": "Denmark's co-operative dairies",
+        "es": "Las cooperativas lecheras de Dinamarca"
+      },
       "text": {
         "en": "On 10 June 1882 farmers at Hjedding, in western Denmark, opened the first co-operative dairy, using the new cream separator. Within twenty years Denmark had more than a thousand.",
         "es": "El 10 de junio de 1882, agricultores de Hjedding, en el oeste de Dinamarca, abrieron la primera lechería cooperativa, con la nueva descremadora. En veinte años Dinamarca tenía más de mil."
@@ -503,17 +951,30 @@
         "en": "When cheap American grain flooded Europe in the 1870s, Danish farmers turned from selling wheat to selling butter and bacon to Britain. Butter made on each farm varied in quality. In 1878 the Swede Gustaf de Laval built a continuous centrifugal separator that spun cream from fresh milk in minutes, and it made a central dairy worthwhile. At Hjedding, near Ølgod in West Jutland, local farmers agreed to deliver all their milk to a dairy they owned together, run by a hired dairyman. Each was paid by the amount of milk, and soon by its fat, and each member had one vote, however many cows he owned. Skimmed milk went back to the farms to feed calves and pigs. The idea swept the country: by the early 1900s more than 1,000 co-operative dairies handled most of Denmark's milk, with co-operative slaughterhouses for the pigs. Danish butter, sold under the Lur mark from 1901, filled British shops. Danish red cows and a scientific approach to feeding and breeding went with it, and the co-operative model was copied in Ireland, New Zealand, the United States and, later, India.",
         "es": "Cuando el grano barato de Estados Unidos inundó Europa en la década de 1870, los agricultores daneses pasaron de vender trigo a vender mantequilla y tocino a Gran Bretaña. La mantequilla hecha en cada granja era de calidad desigual. En 1878 el sueco Gustaf de Laval construyó una descremadora centrífuga continua que separaba la crema de la leche fresca en minutos, y eso hizo rentable una lechería central. En Hjedding, cerca de Ølgod, en el oeste de Jutlandia, los agricultores del lugar acordaron entregar toda su leche a una lechería de propiedad común, a cargo de un lechero contratado. A cada uno se le pagaba por la cantidad de leche, y pronto por su grasa, y cada socio tenía un voto, sin importar cuántas vacas tuviera. La leche descremada volvía a las granjas para alimentar terneros y cerdos. La idea se extendió por todo el país: a comienzos del siglo XX más de 1000 lecherías cooperativas procesaban la mayor parte de la leche de Dinamarca, con mataderos cooperativos para los cerdos. La mantequilla danesa, vendida con la marca Lur desde 1901, llenó las tiendas británicas. Con ella llegaron las vacas rojas danesas y un enfoque científico de la alimentación y la cría, y el modelo cooperativo se copió en Irlanda, Nueva Zelanda, Estados Unidos y, más tarde, la India."
       },
-      "camera": { "lon": 11.5, "lat": 57, "zoom": 5 },
+      "camera": {
+        "lon": 11.5,
+        "lat": 57,
+        "zoom": 5
+      },
       "places": [
         {
           "id": "hjedding-dairy",
-          "name": { "en": "Hjedding co-operative dairy", "es": "Lechería cooperativa de Hjedding" },
+          "name": {
+            "en": "Hjedding co-operative dairy",
+            "es": "Lechería cooperativa de Hjedding"
+          },
           "type": "institution",
           "cat": "cattle",
-          "at": [8.6, 55.79],
+          "at": [
+            8.6,
+            55.79
+          ],
           "date": "1882-06-10",
           "country": "DNK",
-          "place": { "en": "Hjedding, near Ølgod, Varde, Denmark", "es": "Hjedding, cerca de Ølgod, Varde, Dinamarca" },
+          "place": {
+            "en": "Hjedding, near Ølgod, Varde, Denmark",
+            "es": "Hjedding, cerca de Ølgod, Varde, Dinamarca"
+          },
           "text": {
             "en": "Denmark's first co-operative dairy, founded by local farmers on 10 June 1882. Its original building has been a museum since 1948.",
             "es": "La primera lechería cooperativa de Dinamarca, fundada por los agricultores del lugar el 10 de junio de 1882. Su edificio original es un museo desde 1948."
@@ -522,18 +983,33 @@
             "en": "The farmers of the parish, smallholders on the poor sandy soils of West Jutland, shared the cost of the building, the steam engine and the separator. Their rules, one member one vote and payment by milk delivered, became the model for hundreds of dairies within a decade. The dairy moved to Ølgod in 1905, and the old building, with its machinery, was preserved as the Hjedding Dairy Museum.",
             "es": "Los agricultores de la parroquia, pequeños propietarios de los pobres suelos arenosos del oeste de Jutlandia, compartieron el costo del edificio, la máquina de vapor y la descremadora. Sus reglas, un socio un voto y pago según la leche entregada, fueron el modelo de cientos de lecherías en una década. La lechería se mudó a Ølgod en 1905, y el viejo edificio, con su maquinaria, se conservó como Museo Lechero de Hjedding."
           },
-          "wiki": { "en": "Hjedding Dairy Museum", "es": "" }
+          "wiki": {
+            "en": "Hjedding Dairy Museum",
+            "es": ""
+          }
         },
         {
           "id": "gustaf-de-laval",
-          "name": { "en": "Gustaf de Laval", "es": "Gustaf de Laval" },
+          "name": {
+            "en": "Gustaf de Laval",
+            "es": "Gustaf de Laval"
+          },
           "type": "person",
           "cat": "cattle",
-          "at": [18.0686, 59.3293],
+          "at": [
+            18.0686,
+            59.3293
+          ],
           "date": "1878",
-          "life": ["1845-05-09", "1913-02-02"],
+          "life": [
+            "1845-05-09",
+            "1913-02-02"
+          ],
           "country": "SWE",
-          "place": { "en": "Stockholm, Sweden", "es": "Estocolmo, Suecia" },
+          "place": {
+            "en": "Stockholm, Sweden",
+            "es": "Estocolmo, Suecia"
+          },
           "text": {
             "en": "The Swedish engineer who in 1878 built the first continuous centrifugal cream separator, which made the modern dairy, and its co-operatives, possible.",
             "es": "El ingeniero sueco que en 1878 construyó la primera descremadora centrífuga continua, que hizo posibles la lechería moderna y sus cooperativas."
@@ -542,17 +1018,29 @@
             "en": "Before the separator, cream rose slowly in shallow pans over a day or more, and much was lost. De Laval's machine spun milk at thousands of turns a minute, throwing the heavier skim milk outward and letting the cream flow from the centre. His company, AB Separator, later Alfa Laval, sold separators by the hundred thousand, hand-cranked for farms and steam-driven for dairies. He also designed a high-speed steam turbine, whose nozzle still bears his name.",
             "es": "Antes de la descremadora, la crema subía lentamente en bandejas bajas durante un día o más, y se perdía mucha. La máquina de De Laval hacía girar la leche a miles de vueltas por minuto, lanzando hacia afuera la leche descremada, más pesada, y dejando salir la crema por el centro. Su empresa, AB Separator, después Alfa Laval, vendió descremadoras por cientos de miles, a manivela para las granjas y a vapor para las lecherías. También diseñó una turbina de vapor de alta velocidad, cuya tobera todavía lleva su nombre."
           },
-          "wiki": { "en": "Gustaf de Laval", "es": "Gustaf de Laval" }
+          "wiki": {
+            "en": "Gustaf de Laval",
+            "es": ""
+          }
         },
         {
           "id": "lur-mark",
-          "name": { "en": "The Lur mark", "es": "La marca Lur" },
+          "name": {
+            "en": "The Lur mark",
+            "es": "La marca Lur"
+          },
           "type": "event",
           "cat": "cattle",
-          "at": [12.5683, 55.6761],
+          "at": [
+            12.5683,
+            55.6761
+          ],
           "date": "1901",
           "country": "DNK",
-          "place": { "en": "Copenhagen, Denmark", "es": "Copenhague, Dinamarca" },
+          "place": {
+            "en": "Copenhagen, Denmark",
+            "es": "Copenhague, Dinamarca"
+          },
           "text": {
             "en": "The quality mark, a pair of Bronze Age horns, stamped on Danish co-operative butter from 1901. It guaranteed the butter sold in Britain and became the Lurpak brand.",
             "es": "La marca de calidad, un par de trompetas de la Edad del Bronce, estampada en la mantequilla de las cooperativas danesas desde 1901. Garantizaba la mantequilla vendida en Gran Bretaña y dio origen a la marca Lurpak."
@@ -561,13 +1049,19 @@
             "en": "The lurs are long bronze horns found in Danish bogs, a symbol of the nation's ancient past. The dairies' associations allowed only butter that passed regular tests to carry the mark, protecting the reputation of Danish butter against cheaper rivals. By the early 1900s Denmark supplied a large share of the butter eaten in Britain. The mark, which became the Lurpak brand, still identifies Danish butter abroad.",
             "es": "Los lur son largas trompetas de bronce halladas en las turberas danesas, símbolo del pasado antiguo del país. Las asociaciones de lecherías solo dejaban llevar la marca a la mantequilla que pasaba controles regulares, para proteger la fama de la mantequilla danesa frente a rivales más baratos. A comienzos del siglo XX Dinamarca abastecía una gran parte de la mantequilla que se comía en Gran Bretaña. La marca, que se convirtió en Lurpak, todavía identifica a la mantequilla danesa en el exterior."
           },
-          "wiki": { "en": "Lurpak", "es": "" }
+          "wiki": {
+            "en": "Lurpak",
+            "es": ""
+          }
         }
       ]
     },
     {
       "date": "1885",
-      "title": { "en": "Black-and-white cows go west", "es": "Las vacas blanquinegras van al oeste" },
+      "title": {
+        "en": "Black-and-white cows go west",
+        "es": "Las vacas blanquinegras van al oeste"
+      },
       "text": {
         "en": "The black-and-white cows of Friesland and North Holland were shipped to America from 1852. In 1885 their breeders formed the Holstein-Friesian Association, and the Holstein began its rise.",
         "es": "Las vacas blanquinegras de Frisia y Holanda Septentrional se embarcaron a América desde 1852. En 1885 sus criadores formaron la Asociación Holstein-Friesian, y la Holstein inició su ascenso."
@@ -576,26 +1070,95 @@
         "en": "The wet, rich polders of Friesland and North Holland had long been dairy country, and their large black-and-white cows gave more milk than any others in Europe. Breed histories trace them to the cattle of the Batavians and Frisians of 2,000 years ago, a claim that cannot be checked. Cattle plagues of the 1700s killed hundreds of thousands of Dutch cattle, and herds were rebuilt from the survivors and from imports. In 1852 Winthrop Chenery, a farmer of Belmont, Massachusetts, bought a Dutch cow from the master of a ship that had carried her as its milk supply, and was so pleased that he imported more. Some of his imports of 1859 brought contagious bovine pleuropneumonia into Massachusetts, and the state had infected herds killed. Imports went on, about 8,000 head, mainly in the 1870s and 1880s, until disease rules stopped them. American breeders kept two rival herd books, 'Holstein' and 'Dutch-Friesian', which merged in 1885. In the Netherlands, herd books opened in 1874 and, for Friesland, in 1879. In America the cows were selected above all for the volume of milk, and grew taller and more angular than their Dutch cousins.",
         "es": "Los pólderes húmedos y fértiles de Frisia y Holanda Septentrional eran desde hacía mucho tierra lechera, y sus grandes vacas blanquinegras daban más leche que ninguna otra de Europa. Las historias de la raza las remontan al ganado de los bátavos y los frisones de hace 2000 años, algo que no se puede comprobar. Las pestes bovinas del siglo XVIII mataron cientos de miles de vacas neerlandesas, y los rodeos se rehicieron con las sobrevivientes y con importaciones. En 1852 Winthrop Chenery, granjero de Belmont, Massachusetts, compró una vaca neerlandesa al capitán de un barco que la había llevado para tener leche a bordo, y quedó tan contento que importó más. Algunas de sus importaciones de 1859 llevaron a Massachusetts la pleuroneumonía contagiosa bovina, y el estado hizo sacrificar los rodeos infectados. Las importaciones siguieron, unas 8000 cabezas, sobre todo en las décadas de 1870 y 1880, hasta que las normas sanitarias las detuvieron. Los criadores estadounidenses llevaban dos libros genealógicos rivales, «Holstein» y «Dutch-Friesian», que se fusionaron en 1885. En los Países Bajos, los libros genealógicos se abrieron en 1874 y, para Frisia, en 1879. En América las vacas se seleccionaron ante todo por la cantidad de leche, y se volvieron más altas y angulosas que sus primas neerlandesas."
       },
-      "camera": { "lon": -32, "lat": 48, "zoom": 2.3 },
+      "camera": {
+        "lon": -32,
+        "lat": 48,
+        "zoom": 2.3
+      },
       "moves": [
         {
           "side": "america",
-          "path": [[4.1, 51.98], [3.0, 51.7], [2.3, 51.42], [1.4, 50.9], [0.3, 50.6], [-1.0, 50.3], [-3.5, 49.9], [-5.5, 49.6], [-40, 45], [-65, 42.3], [-69.9, 42.2], [-70.7, 42.35], [-71.03, 42.36]],
+          "path": [
+            [
+              4.1,
+              51.98
+            ],
+            [
+              3,
+              51.7
+            ],
+            [
+              2.3,
+              51.42
+            ],
+            [
+              1.4,
+              50.9
+            ],
+            [
+              0.3,
+              50.6
+            ],
+            [
+              -1,
+              50.3
+            ],
+            [
+              -3.5,
+              49.9
+            ],
+            [
+              -5.5,
+              49.6
+            ],
+            [
+              -40,
+              45
+            ],
+            [
+              -65,
+              42.3
+            ],
+            [
+              -69.9,
+              42.2
+            ],
+            [
+              -70.7,
+              42.35
+            ],
+            [
+              -71.03,
+              42.36
+            ]
+          ],
           "by": "sea",
           "icon": "🚢",
-          "label": { "en": "Dutch cattle to New England, 1852–1880s", "es": "Ganado neerlandés a Nueva Inglaterra, 1852-década de 1880" }
+          "label": {
+            "en": "Dutch cattle to New England, 1852–1880s",
+            "es": "Ganado neerlandés a Nueva Inglaterra, 1852-década de 1880"
+          }
         }
       ],
       "places": [
         {
           "id": "holstein-friesian",
-          "name": { "en": "Holstein Friesian", "es": "Holstein" },
+          "name": {
+            "en": "Holstein Friesian",
+            "es": "Holstein"
+          },
           "type": "breed",
           "cat": "cattle",
-          "at": [5.8,  53.2],
+          "at": [
+            5.8,
+            53.2
+          ],
           "date": "1874",
           "country": "NLD",
-          "place": { "en": "Friesland and North Holland, Netherlands", "es": "Frisia y Holanda Septentrional, Países Bajos" },
+          "place": {
+            "en": "Friesland and North Holland, Netherlands",
+            "es": "Frisia y Holanda Septentrional, Países Bajos"
+          },
           "text": {
             "en": "The black-and-white dairy cow of the Netherlands, bred in North America into the world's great milk machine. Holsteins now give most of the milk of Europe and the Americas.",
             "es": "La vaca lechera blanquinegra de los Países Bajos, convertida en América del Norte en la gran máquina de leche del mundo. Hoy las Holstein dan la mayor parte de la leche de Europa y América."
@@ -604,17 +1167,29 @@
             "en": "A modern Holstein weighs about 700 kg and gives several times the milk of her ancestors, though with less fat than a Jersey. North American bulls, through artificial insemination, reshaped the black-and-white herds of Europe from the 1970s, and the Dutch Friesian became a rare breed in its own country. There is also a red-and-white form. In the United States about nine in ten dairy cows are Holsteins.",
             "es": "Una Holstein moderna pesa unos 700 kg y da varias veces la leche de sus antepasadas, aunque con menos grasa que una Jersey. Los toros norteamericanos, por inseminación artificial, transformaron los rodeos blanquinegros de Europa desde la década de 1970, y la Frisona neerlandesa se volvió una raza rara en su propio país. Hay también una variedad roja y blanca. En Estados Unidos, cerca de nueve de cada diez vacas lecheras son Holstein."
           },
-          "wiki": { "en": "Holstein Friesian", "es": "Holstein (raza bovina)" }
+          "wiki": {
+            "en": "Holstein Friesian",
+            "es": "Holstein (raza bovina)"
+          }
         },
         {
           "id": "friesch-rundvee-stamboek",
-          "name": { "en": "Friesian Cattle Herd Book", "es": "Libro genealógico del ganado frisón" },
+          "name": {
+            "en": "Friesian Cattle Herd Book",
+            "es": "Libro genealógico del ganado frisón"
+          },
           "type": "institution",
           "cat": "cattle",
-          "at": [5.7999, 53.2012],
+          "at": [
+            5.7999,
+            53.2012
+          ],
           "date": "1879",
           "country": "NLD",
-          "place": { "en": "Leeuwarden, Friesland, Netherlands", "es": "Leeuwarden, Frisia, Países Bajos" },
+          "place": {
+            "en": "Leeuwarden, Friesland, Netherlands",
+            "es": "Leeuwarden, Frisia, Países Bajos"
+          },
           "text": {
             "en": "The Friesch Rundvee-Stamboek, the herd book of Friesland's cattle, founded at Leeuwarden in 1879, five years after the Netherlands' national herd book.",
             "es": "El Friesch Rundvee-Stamboek, el libro genealógico del ganado de Frisia, fundado en Leeuwarden en 1879, cinco años después del libro genealógico nacional de los Países Bajos."
@@ -626,13 +1201,22 @@
         },
         {
           "id": "chenery-dutch-cow",
-          "name": { "en": "Winthrop Chenery's Dutch cow", "es": "La vaca neerlandesa de Winthrop Chenery" },
+          "name": {
+            "en": "Winthrop Chenery's Dutch cow",
+            "es": "La vaca neerlandesa de Winthrop Chenery"
+          },
           "type": "event",
           "cat": "cattle",
-          "at": [-71.176, 42.393],
+          "at": [
+            -71.176,
+            42.393
+          ],
           "date": "1852",
           "country": "USA",
-          "place": { "en": "Belmont, Massachusetts, United States", "es": "Belmont, Massachusetts, Estados Unidos" },
+          "place": {
+            "en": "Belmont, Massachusetts, United States",
+            "es": "Belmont, Massachusetts, Estados Unidos"
+          },
           "text": {
             "en": "In 1852 Winthrop Chenery bought a Dutch cow from a ship's master in Boston. She milked so well that he imported more, the start of the Holstein in America.",
             "es": "En 1852 Winthrop Chenery compró una vaca neerlandesa al capitán de un barco en Boston. Daba tanta leche que importó más: el comienzo de la Holstein en América."
@@ -646,7 +1230,10 @@
     },
     {
       "date": "1895",
-      "title": { "en": "Measuring the milk", "es": "Medir la leche" },
+      "title": {
+        "en": "Measuring the milk",
+        "es": "Medir la leche"
+      },
       "text": {
         "en": "In 1890 Stephen Babcock found a cheap test for the fat in milk, and in 1895 Danish farmers at Vejen founded the first milk-recording society. Breeders could now count what each cow gave.",
         "es": "En 1890 Stephen Babcock halló una prueba barata de la grasa de la leche, y en 1895 agricultores daneses de Vejen fundaron la primera sociedad de control lechero. Los criadores podían ahora contar lo que daba cada vaca."
@@ -655,18 +1242,34 @@
         "en": "Until the 1890s a cow was judged by her looks and by her owner's word. Creameries paid for milk by weight, which rewarded farmers who watered it or skimmed it. At the University of Wisconsin, the chemist Stephen Babcock found a simple way to measure butterfat: mix milk with sulphuric acid in a long-necked bottle, spin it, and read the fat that rose into the neck. He refused to patent it, and within a few years creameries everywhere used it to pay by fat. In Denmark, the farmers of the Vejen area joined in 1895 to hire an assistant who visited each farm regularly to weigh and test every cow's milk. These figures showed that in the same herd some cows gave twice as much as others, and that the daughters of some bulls were better than those of others. Cow-testing societies spread through Scandinavia, Germany, Britain and North America. Milk recording, joined later to artificial insemination, became the foundation of dairy breeding: a bull is judged by the milk of his daughters.",
         "es": "Hasta la década de 1890 una vaca se juzgaba por su aspecto y por la palabra de su dueño. Las lecherías pagaban la leche por peso, lo que premiaba a quienes la aguaban o la descremaban. En la Universidad de Wisconsin, el químico Stephen Babcock halló una forma sencilla de medir la grasa: mezclar la leche con ácido sulfúrico en una botella de cuello largo, centrifugarla y leer la grasa que subía al cuello. Se negó a patentarla, y en pocos años las lecherías de todas partes la usaban para pagar por grasa. En Dinamarca, los agricultores de la zona de Vejen se unieron en 1895 para contratar a un asistente que visitaba cada granja con regularidad para pesar y analizar la leche de cada vaca. Esas cifras mostraron que en un mismo rodeo algunas vacas daban el doble que otras, y que las hijas de algunos toros eran mejores que las de otros. Las sociedades de control lechero se extendieron por Escandinavia, Alemania, Gran Bretaña y América del Norte. El control lechero, unido después a la inseminación artificial, se volvió la base de la cría lechera: a un toro se lo juzga por la leche de sus hijas."
       },
-      "camera": { "lon": -40, "lat": 48, "zoom": 2.2 },
+      "camera": {
+        "lon": -40,
+        "lat": 48,
+        "zoom": 2.2
+      },
       "places": [
         {
           "id": "babcock-test",
-          "name": { "en": "The Babcock test", "es": "La prueba de Babcock" },
+          "name": {
+            "en": "The Babcock test",
+            "es": "La prueba de Babcock"
+          },
           "type": "invention",
           "cat": "cattle",
-          "at": [-89.4125, 43.0766],
+          "at": [
+            -89.4125,
+            43.0766
+          ],
           "date": "1890",
-          "by": { "en": "Stephen Moulton Babcock", "es": "Stephen Moulton Babcock" },
+          "by": {
+            "en": "Stephen Moulton Babcock",
+            "es": "Stephen Moulton Babcock"
+          },
           "country": "USA",
-          "place": { "en": "University of Wisconsin, Madison, United States", "es": "Universidad de Wisconsin, Madison, Estados Unidos" },
+          "place": {
+            "en": "University of Wisconsin, Madison, United States",
+            "es": "Universidad de Wisconsin, Madison, Estados Unidos"
+          },
           "text": {
             "en": "A cheap, quick test of the butterfat in milk, invented in 1890 by Stephen Babcock and left unpatented. It let dairies pay farmers by fat and ended much cheating.",
             "es": "Una prueba barata y rápida de la grasa de la leche, inventada en 1890 por Stephen Babcock y nunca patentada. Permitió a las lecherías pagar a los productores por la grasa y terminó con muchas trampas."
@@ -675,17 +1278,29 @@
             "en": "Babcock's bottles and hand centrifuges were cheap enough for any creamery, and the test took minutes. It helped make Wisconsin 'America's Dairyland' and gave breeders a measure for selecting cows. The university is said to have earned more goodwill than it could have from royalties; Babcock, a modest man, is also remembered for the 'single-grain experiment' of 1907–1911 that led towards the discovery of vitamins.",
             "es": "Las botellas y centrífugas manuales de Babcock eran tan baratas que cualquier lechería podía tenerlas, y la prueba llevaba minutos. Ayudó a que Wisconsin se convirtiera en «la tierra lechera de Estados Unidos» y dio a los criadores una medida para seleccionar vacas. Se dice que la universidad ganó más prestigio del que le habrían dado las regalías; a Babcock, un hombre modesto, también se lo recuerda por el «experimento del grano único» de 1907-1911, que encaminó el descubrimiento de las vitaminas."
           },
-          "wiki": { "en": "Babcock test", "es": "" }
+          "wiki": {
+            "en": "Babcock test",
+            "es": ""
+          }
         },
         {
           "id": "vejen-milk-recording",
-          "name": { "en": "The first milk-recording society", "es": "La primera sociedad de control lechero" },
+          "name": {
+            "en": "The first milk-recording society",
+            "es": "La primera sociedad de control lechero"
+          },
           "type": "institution",
           "cat": "cattle",
-          "at": [9.1428, 55.4806],
+          "at": [
+            9.1428,
+            55.4806
+          ],
           "date": "1895",
           "country": "DNK",
-          "place": { "en": "Vejen, Jutland, Denmark", "es": "Vejen, Jutlandia, Dinamarca" },
+          "place": {
+            "en": "Vejen, Jutland, Denmark",
+            "es": "Vejen, Jutlandia, Dinamarca"
+          },
           "text": {
             "en": "The society founded by farmers around Vejen in 1895 to weigh and test the milk of every cow regularly: the world's first milk recording, now done for tens of millions of cows.",
             "es": "La sociedad fundada por agricultores de los alrededores de Vejen en 1895 para pesar y analizar con regularidad la leche de cada vaca: el primer control lechero del mundo, que hoy se hace a decenas de millones de vacas."
@@ -699,7 +1314,10 @@
     },
     {
       "date": "1908",
-      "title": { "en": "Making milk safe", "es": "Una leche segura" },
+      "title": {
+        "en": "Making milk safe",
+        "es": "Una leche segura"
+      },
       "text": {
         "en": "City milk spread tuberculosis and killed babies. Heating it, pasteurisation, made it safe, and in 1908 Chicago became the first American city to require it.",
         "es": "La leche de las ciudades contagiaba tuberculosis y mataba bebés. Calentarla, la pasteurización, la hizo segura, y en 1908 Chicago fue la primera ciudad de Estados Unidos en exigirla."
@@ -708,17 +1326,30 @@
         "en": "As cities grew, cows were kept in crowded urban stables, and milk travelled warm and slowly. In New York in the 1850s many 'swill dairies' fed cows on the hot waste of whisky distilleries; their thin, bluish milk was whitened with chalk, and newspapers blamed it for thousands of infant deaths a year. Milk carried typhoid, scarlet fever, diphtheria and bovine tuberculosis, which infected the bones and glands of many children. Louis Pasteur had shown in the 1860s that gentle heating killed the microbes that spoiled wine; applied to milk, heating to about 60–70 °C for a time killed the germs while keeping the taste. Dairies in Denmark and Germany pasteurised by the 1880s. In New York the merchant Nathan Straus opened depots from 1893 selling pasteurised milk cheaply to poor mothers, and child deaths fell in the areas they served. Some doctors and farmers preferred 'certified' raw milk from inspected herds, a debate that still goes on. Chicago required pasteurisation of milk from untested herds in 1908; New York followed in 1912, and campaigns to test cattle for tuberculosis and slaughter reactors cleared most herds in the decades after.",
         "es": "A medida que crecían las ciudades, las vacas se encerraban en establos urbanos abarrotados, y la leche viajaba tibia y despacio. En Nueva York, en la década de 1850, muchos «tambos de bagazo» alimentaban a las vacas con los desechos calientes de las destilerías de whisky; su leche aguada y azulada se blanqueaba con tiza, y los periódicos la culpaban de miles de muertes de bebés al año. La leche transmitía tifoidea, escarlatina, difteria y tuberculosis bovina, que infectaba los huesos y los ganglios de muchos niños. Louis Pasteur había mostrado en la década de 1860 que un calentamiento suave mataba los microbios que echaban a perder el vino; aplicado a la leche, calentarla a unos 60-70 °C durante un tiempo mataba los gérmenes y conservaba el sabor. Las lecherías de Dinamarca y Alemania pasteurizaban en la década de 1880. En Nueva York el comerciante Nathan Straus abrió desde 1893 puestos que vendían leche pasteurizada barata a madres pobres, y la mortalidad infantil bajó en los barrios que atendían. Algunos médicos y productores preferían la leche cruda «certificada» de rodeos inspeccionados, un debate que sigue abierto. Chicago exigió en 1908 pasteurizar la leche de rodeos sin control; Nueva York la siguió en 1912, y las campañas para hacer la prueba de la tuberculosis al ganado y sacrificar a los positivos limpiaron la mayoría de los rodeos en las décadas siguientes."
       },
-      "camera": { "lon": -80, "lat": 41.5, "zoom": 4.6 },
+      "camera": {
+        "lon": -80,
+        "lat": 41.5,
+        "zoom": 4.6
+      },
       "places": [
         {
           "id": "swill-milk-scandal",
-          "name": { "en": "The swill milk scandal", "es": "El escándalo de la leche de bagazo" },
+          "name": {
+            "en": "The swill milk scandal",
+            "es": "El escándalo de la leche de bagazo"
+          },
           "type": "event",
           "cat": "cattle",
-          "at": [-74.006, 40.7436],
+          "at": [
+            -74.006,
+            40.7436
+          ],
           "date": "1858-05",
           "country": "USA",
-          "place": { "en": "Manhattan and Brooklyn, New York, United States", "es": "Manhattan y Brooklyn, Nueva York, Estados Unidos" },
+          "place": {
+            "en": "Manhattan and Brooklyn, New York, United States",
+            "es": "Manhattan y Brooklyn, Nueva York, Estados Unidos"
+          },
           "text": {
             "en": "The 1858 exposé by Frank Leslie's Illustrated Newspaper of New York dairies that fed cows on distillery waste and sold their sickly milk, blamed for thousands of child deaths.",
             "es": "La denuncia de 1858 del Frank Leslie's Illustrated Newspaper contra las lecherías de Nueva York que alimentaban a las vacas con desechos de destilería y vendían su leche enfermiza, a la que se culpó de miles de muertes infantiles."
@@ -727,18 +1358,33 @@
             "en": "Reporters and artists showed cows standing in filth, their tails rotted away, too sick to stand, being milked for sale as 'pure country milk'. The distilleries were next to the stables, and the cows ate the steaming mash. Politicians who protected the trade were mocked in cartoons. A law of 1862 banned swill milk in New York, but enforcement was weak for years.",
             "es": "Periodistas y dibujantes mostraron vacas paradas en la inmundicia, con la cola podrida, tan enfermas que no podían tenerse en pie, ordeñadas para vender la leche como «leche pura de campo». Las destilerías estaban junto a los establos, y las vacas comían el bagazo humeante. Las caricaturas se burlaron de los políticos que protegían el negocio. Una ley de 1862 prohibió la leche de bagazo en Nueva York, pero durante años se aplicó poco."
           },
-          "wiki": { "en": "Swill milk scandal", "es": "" }
+          "wiki": {
+            "en": "Swill milk scandal",
+            "es": ""
+          }
         },
         {
           "id": "nathan-straus",
-          "name": { "en": "Nathan Straus", "es": "Nathan Straus" },
+          "name": {
+            "en": "Nathan Straus",
+            "es": "Nathan Straus"
+          },
           "type": "person",
           "cat": "cattle",
-          "at": [-73.984, 40.715],
+          "at": [
+            -73.984,
+            40.715
+          ],
           "date": "1893",
-          "life": ["1848-01-31", "1931-01-13"],
+          "life": [
+            "1848-01-31",
+            "1931-01-13"
+          ],
           "country": "USA",
-          "place": { "en": "New York, United States", "es": "Nueva York, Estados Unidos" },
+          "place": {
+            "en": "New York, United States",
+            "es": "Nueva York, Estados Unidos"
+          },
           "text": {
             "en": "A co-owner of Macy's department store who from 1893 opened milk depots selling cheap pasteurised milk in New York's poor districts, and campaigned for pasteurisation worldwide.",
             "es": "Copropietario de la tienda Macy's que desde 1893 abrió puestos de leche pasteurizada barata en los barrios pobres de Nueva York, e hizo campaña por la pasteurización en todo el mundo."
@@ -747,17 +1393,29 @@
             "en": "Born in Bavaria and raised in Georgia, Straus is said to have been moved by the death of his own child. His depots sold or gave away millions of bottles of pasteurised milk for babies, first from a pier on the East River. He paid for similar stations in other American cities and abroad, including in Palestine, and lobbied city by city for laws requiring pasteurisation.",
             "es": "Nacido en Baviera y criado en Georgia, se dice que Straus actuó conmovido por la muerte de un hijo propio. Sus puestos vendieron o regalaron millones de botellas de leche pasteurizada para bebés, primero desde un muelle del East River. Pagó estaciones parecidas en otras ciudades de Estados Unidos y del exterior, entre ellas en Palestina, y presionó ciudad por ciudad por leyes que exigieran la pasteurización."
           },
-          "wiki": { "en": "Nathan Straus", "es": "" }
+          "wiki": {
+            "en": "Nathan Straus",
+            "es": ""
+          }
         },
         {
           "id": "chicago-pasteurisation-1908",
-          "name": { "en": "Chicago's pasteurisation law", "es": "La ley de pasteurización de Chicago" },
+          "name": {
+            "en": "Chicago's pasteurisation law",
+            "es": "La ley de pasteurización de Chicago"
+          },
           "type": "event",
           "cat": "cattle",
-          "at": [-87.6319, 41.8837],
+          "at": [
+            -87.6319,
+            41.8837
+          ],
           "date": "1908",
           "country": "USA",
-          "place": { "en": "Chicago City Hall, Illinois, United States", "es": "Ayuntamiento de Chicago, Illinois, Estados Unidos" },
+          "place": {
+            "en": "Chicago City Hall, Illinois, United States",
+            "es": "Ayuntamiento de Chicago, Illinois, Estados Unidos"
+          },
           "text": {
             "en": "The ordinance of 1908 by which Chicago required milk from cows not tested for tuberculosis to be pasteurised: the first such law in a large American city.",
             "es": "La ordenanza de 1908 por la que Chicago exigió pasteurizar la leche de vacas sin prueba de tuberculosis: la primera ley de ese tipo en una gran ciudad de Estados Unidos."
@@ -766,13 +1424,19 @@
             "en": "Chicago's health department, alarmed by infant deaths in summer, faced resistance from dairymen and from defenders of raw milk, and the law was enforced only gradually. Other cities followed in the 1910s. By the mid-1900s pasteurisation, refrigeration and the testing of cattle for tuberculosis had made milk one of the safest foods, and diseases once spread by milk became rare.",
             "es": "El departamento de salud de Chicago, alarmado por las muertes de bebés en verano, enfrentó la resistencia de los lecheros y de los defensores de la leche cruda, y la ley se aplicó solo de a poco. Otras ciudades siguieron en la década de 1910. A mediados del siglo XX, la pasteurización, la refrigeración y la prueba de la tuberculosis en el ganado habían hecho de la leche uno de los alimentos más seguros, y las enfermedades que antes transmitía se volvieron raras."
           },
-          "wiki": { "en": "Pasteurization", "es": "Pasteurización" }
+          "wiki": {
+            "en": "Pasteurization",
+            "es": "Pasteurización"
+          }
         }
       ]
     },
     {
       "date": "1938",
-      "title": { "en": "The bull in a straw", "es": "El toro en una pajuela" },
+      "title": {
+        "en": "The bull in a straw",
+        "es": "El toro en una pajuela"
+      },
       "text": {
         "en": "Artificial insemination let one bull sire thousands of calves. Danish farmers formed the first AI co-operative in 1936 and New Jersey's followed in 1938; from 1949 semen could be frozen.",
         "es": "La inseminación artificial permitió que un toro tuviera miles de crías. Los agricultores daneses formaron la primera cooperativa de inseminación en 1936 y la de Nueva Jersey siguió en 1938; desde 1949 el semen pudo congelarse."
@@ -781,18 +1445,34 @@
         "en": "From 1899 the Russian biologist Ilya Ivanov worked out ways to collect semen and inseminate horses, and in the Soviet Union of the 1930s AI was used on millions of sheep and cattle. In Denmark, the veterinarian Eduard Sørensen and local farmers set up the first co-operative for the artificial insemination of cattle in 1936. Enos J. Perry of Rutgers University saw it and in 1938 organised the first American co-operative in New Jersey. A good bull could now serve thousands of cows instead of a few dozen, and diseases spread by mating were curbed. But semen lived only a day or two. In 1949 Christopher Polge, Audrey Smith and Alan Parkes, at the National Institute for Medical Research near London, found that glycerol let sperm survive freezing, a discovery that began, they said, with a mislabelled bottle. In 1951 a calf named Frosty was born from frozen semen. Stored in liquid nitrogen at minus 196 °C in thin plastic straws, semen now keeps for decades and travels the world: a bull can father calves long after his death. By the 1960s most dairy cows in Europe and North America were bred by AI, which made the progeny testing of bulls possible, and their daughters' milk records the measure of their worth.",
         "es": "Desde 1899 el biólogo ruso Ilyá Ivánov desarrolló métodos para recoger semen e inseminar yeguas, y en la Unión Soviética de la década de 1930 la inseminación artificial se usó en millones de ovejas y vacas. En Dinamarca, el veterinario Eduard Sørensen y agricultores del lugar crearon en 1936 la primera cooperativa para la inseminación artificial del ganado. Enos J. Perry, de la Universidad Rutgers, la conoció y en 1938 organizó la primera cooperativa estadounidense en Nueva Jersey. Un buen toro podía ahora servir a miles de vacas en lugar de a unas pocas decenas, y se frenaron las enfermedades que se contagiaban en la monta. Pero el semen vivía apenas uno o dos días. En 1949 Christopher Polge, Audrey Smith y Alan Parkes, del Instituto Nacional de Investigación Médica cerca de Londres, descubrieron que el glicerol permitía que los espermatozoides sobrevivieran a la congelación, un hallazgo que, según contaron, empezó con un frasco mal etiquetado. En 1951 nació de semen congelado un ternero llamado Frosty. Guardado en nitrógeno líquido a 196 grados bajo cero en finas pajuelas de plástico, el semen hoy dura décadas y viaja por el mundo: un toro puede tener crías mucho después de muerto. En la década de 1960 la mayoría de las vacas lecheras de Europa y América del Norte se servía por inseminación artificial, lo que hizo posible la prueba de progenie de los toros, y los registros de leche de sus hijas pasaron a ser la medida de su valor."
       },
-      "camera": { "lon": -20, "lat": 50, "zoom": 2.3 },
+      "camera": {
+        "lon": -20,
+        "lat": 50,
+        "zoom": 2.3
+      },
       "places": [
         {
           "id": "ilya-ivanov",
-          "name": { "en": "Ilya Ivanov", "es": "Ilyá Ivánov" },
+          "name": {
+            "en": "Ilya Ivanov",
+            "es": "Iliá Ivánov"
+          },
           "type": "person",
           "cat": "cattle",
-          "at": [37.6173, 55.7558],
+          "at": [
+            30.3141,
+            59.9386
+          ],
           "date": "1899",
-          "life": ["1870-08-01", "1932-03-20"],
+          "life": [
+            "1870-08-01",
+            "1932-03-20"
+          ],
           "country": "RUS",
-          "place": { "en": "Moscow, Russia", "es": "Moscú, Rusia" },
+          "place": {
+            "en": "Moscow, Russia",
+            "es": "Moscú, Rusia"
+          },
           "text": {
             "en": "The Russian biologist who from 1899 developed artificial insemination for horses, then sheep and cattle. He is also remembered for failed attempts to cross humans and apes.",
             "es": "El biólogo ruso que desde 1899 desarrolló la inseminación artificial para caballos, y luego ovejas y vacas. También se lo recuerda por sus intentos fracasados de cruzar seres humanos y simios."
@@ -801,17 +1481,29 @@
             "en": "Ivanov showed that one stallion's semen, diluted, could inseminate many mares, and trained technicians for the state studs. In the 1920s he travelled to French Guinea to try to cross chimpanzees with humans, an experiment that failed and is now seen as unethical. Arrested in Stalin's purges in 1930, he was exiled to Alma-Ata, where he died. His methods were taken up for Soviet sheep and cattle on a huge scale.",
             "es": "Ivánov mostró que el semen de un padrillo, diluido, podía inseminar a muchas yeguas, y formó técnicos para los haras del Estado. En la década de 1920 viajó a la Guinea francesa para intentar cruzar chimpancés con humanos, un experimento que fracasó y que hoy se considera contrario a la ética. Detenido en las purgas de Stalin en 1930, fue desterrado a Almá-Atá, donde murió. Sus métodos se aplicaron en gran escala a las ovejas y vacas soviéticas."
           },
-          "wiki": { "en": "Ilya Ivanovich Ivanov", "es": "" }
+          "wiki": {
+            "en": "Ilya Ivanov",
+            "es": ""
+          }
         },
         {
           "id": "first-us-ai-cooperative",
-          "name": { "en": "The first American AI co-operative", "es": "La primera cooperativa de inseminación de Estados Unidos" },
+          "name": {
+            "en": "The first American AI co-operative",
+            "es": "La primera cooperativa de inseminación de Estados Unidos"
+          },
           "type": "institution",
           "cat": "cattle",
-          "at": [-74.4474, 40.5008],
+          "at": [
+            -74.4474,
+            40.5008
+          ],
           "date": "1938",
           "country": "USA",
-          "place": { "en": "New Jersey, organised from Rutgers University, New Brunswick, United States", "es": "Nueva Jersey, organizada desde la Universidad Rutgers, New Brunswick, Estados Unidos" },
+          "place": {
+            "en": "New Jersey, organised from Rutgers University, New Brunswick, United States",
+            "es": "Nueva Jersey, organizada desde la Universidad Rutgers, New Brunswick, Estados Unidos"
+          },
           "text": {
             "en": "The co-operative for the artificial insemination of dairy cows organised in New Jersey in 1938 by Enos J. Perry of Rutgers, on the Danish model: the first in the United States.",
             "es": "La cooperativa para la inseminación artificial de vacas lecheras organizada en Nueva Jersey en 1938 por Enos J. Perry, de Rutgers, según el modelo danés: la primera de Estados Unidos."
@@ -823,13 +1515,22 @@
         },
         {
           "id": "frozen-semen-1949",
-          "name": { "en": "Frozen semen revived (1949)", "es": "El semen congelado revive (1949)" },
+          "name": {
+            "en": "Frozen semen revived (1949)",
+            "es": "El semen congelado revive (1949)"
+          },
           "type": "event",
           "cat": "cattle",
-          "at": [-0.2394, 51.6181],
+          "at": [
+            -0.2394,
+            51.6181
+          ],
           "date": "1949-10",
           "country": "GBR",
-          "place": { "en": "National Institute for Medical Research, Mill Hill, London, England", "es": "Instituto Nacional de Investigación Médica, Mill Hill, Londres, Inglaterra" },
+          "place": {
+            "en": "National Institute for Medical Research, Mill Hill, London, England",
+            "es": "Instituto Nacional de Investigación Médica, Mill Hill, Londres, Inglaterra"
+          },
           "text": {
             "en": "The discovery by Christopher Polge, Audrey Smith and Alan Parkes that glycerol protects sperm from freezing damage, published in 1949. It made frozen semen, and later frozen embryos, possible.",
             "es": "El hallazgo de Christopher Polge, Audrey Smith y Alan Parkes de que el glicerol protege a los espermatozoides del daño de la congelación, publicado en 1949. Hizo posible el semen congelado y, más tarde, los embriones congelados."
@@ -838,17 +1539,29 @@
             "en": "The team was trying to freeze fowl sperm with sugar solutions without success. When they tried an old bottle that had been mislabelled, it worked: it held glycerol and albumen. Their short paper in Nature founded cryobiology, the science of keeping living cells frozen. Polge went on to Cambridge, where he worked on bull semen and later on embryos, and the method is still used for animal and human cells.",
             "es": "El equipo intentaba sin éxito congelar semen de gallo con soluciones de azúcar. Cuando probaron con un frasco viejo mal etiquetado, funcionó: contenía glicerol y albúmina. Su breve artículo en Nature fundó la criobiología, la ciencia de conservar células vivas congeladas. Polge siguió en Cambridge, donde trabajó con semen de toro y después con embriones, y el método todavía se usa para células animales y humanas."
           },
-          "wiki": { "en": "Christopher Polge", "es": "" }
+          "wiki": {
+            "en": "Christopher Polge",
+            "es": ""
+          }
         },
         {
           "id": "frosty-the-calf",
-          "name": { "en": "Frosty", "es": "Frosty" },
+          "name": {
+            "en": "Frosty",
+            "es": "Frosty"
+          },
           "type": "animal",
           "cat": "cattle",
-          "at": [0.1218, 52.2053],
+          "at": [
+            0.1218,
+            52.2053
+          ],
           "date": "1951",
           "country": "GBR",
-          "place": { "en": "Cambridge, England", "es": "Cambridge, Inglaterra" },
+          "place": {
+            "en": "Cambridge, England",
+            "es": "Cambridge, Inglaterra"
+          },
           "text": {
             "en": "The first calf born from frozen semen, in 1951, conceived with semen kept frozen with glycerol by Christopher Polge and his colleagues.",
             "es": "El primer ternero nacido de semen congelado, en 1951, concebido con semen conservado congelado con glicerol por Christopher Polge y sus colegas."
@@ -862,7 +1575,10 @@
     },
     {
       "date": "1962-05-09",
-      "title": { "en": "One bull, millions of daughters", "es": "Un toro, millones de hijas" },
+      "title": {
+        "en": "One bull, millions of daughters",
+        "es": "Un toro, millones de hijas"
+      },
       "text": {
         "en": "Pawnee Farm Arlinda Chief, a Holstein bull born in Nebraska in 1962, had 16,000 daughters and over 2 million great-granddaughters. He also passed on a hidden mutation that killed half a million calves.",
         "es": "Pawnee Farm Arlinda Chief, un toro Holstein nacido en Nebraska en 1962, tuvo 16 000 hijas y más de 2 millones de bisnietas. También transmitió una mutación oculta que mató a medio millón de terneros."
@@ -871,17 +1587,30 @@
         "en": "With artificial insemination and frozen semen, the most popular bulls could sire tens of thousands of daughters each, and breeders all used the same few. Chief was born on 9 May 1962 on Lester Fishler's Pawnee Farm near Central City, Nebraska, and his daughters' high yields made him one of the most used sires in history: 16,000 daughters, 500,000 granddaughters and more than 2 million great-granddaughters. His genes are worth billions of dollars in extra milk, and almost 14 per cent of the genome of today's American Holsteins comes from him. But in 2016 scientists at the University of California, Davis, found that he carried a mutation in a gene called APAF1. One copy did no harm; a calf with two copies died in the womb. Over some 35 years it caused about half a million miscarriages worldwide, at a cost of some 420 million dollars, until a genetic test let breeders avoid mating carriers. Chief and a handful of other bulls of the 1960s, such as Round Oak Rag Apple Elevation, became ancestors of nearly every Holstein alive, and the breed's diversity shrank with them.",
         "es": "Con la inseminación artificial y el semen congelado, los toros más populares podían tener decenas de miles de hijas cada uno, y todos los criadores usaban los mismos pocos. Chief nació el 9 de mayo de 1962 en la granja Pawnee de Lester Fishler, cerca de Central City, Nebraska, y la alta producción de sus hijas lo convirtió en uno de los toros más usados de la historia: 16 000 hijas, 500 000 nietas y más de 2 millones de bisnietas. Sus genes valen miles de millones de dólares en leche adicional, y casi el 14 % del genoma de las Holstein estadounidenses de hoy viene de él. Pero en 2016 científicos de la Universidad de California en Davis hallaron que llevaba una mutación en un gen llamado APAF1. Una copia no hacía daño; un ternero con dos copias moría en el útero. A lo largo de unos 35 años causó cerca de medio millón de abortos en el mundo, con un costo de unos 420 millones de dólares, hasta que una prueba genética permitió evitar cruzar portadores. Chief y un puñado de otros toros de la década de 1960, como Round Oak Rag Apple Elevation, se volvieron antepasados de casi todas las Holstein vivas, y la diversidad de la raza se achicó con ellos."
       },
-      "camera": { "lon": -108, "lat": 40, "zoom": 3.6 },
+      "camera": {
+        "lon": -108,
+        "lat": 40,
+        "zoom": 3.6
+      },
       "places": [
         {
           "id": "pawnee-farm-arlinda-chief",
-          "name": { "en": "Pawnee Farm Arlinda Chief", "es": "El toro Pawnee Farm Arlinda Chief" },
+          "name": {
+            "en": "Pawnee Farm Arlinda Chief",
+            "es": "El toro Pawnee Farm Arlinda Chief"
+          },
           "type": "animal",
           "cat": "cattle",
-          "at": [-97.9973, 41.1158],
+          "at": [
+            -97.9973,
+            41.1158
+          ],
           "date": "1962-05-09",
           "country": "USA",
-          "place": { "en": "Pawnee Farm, Central City, Nebraska, United States", "es": "Granja Pawnee, Central City, Nebraska, Estados Unidos" },
+          "place": {
+            "en": "Pawnee Farm, Central City, Nebraska, United States",
+            "es": "Granja Pawnee, Central City, Nebraska, Estados Unidos"
+          },
           "text": {
             "en": "The Holstein bull, born in 1962, with 16,000 daughters, 500,000 granddaughters and over 2 million great-granddaughters: about 14 per cent of the genes of American Holsteins today.",
             "es": "El toro Holstein, nacido en 1962, con 16 000 hijas, 500 000 nietas y más de 2 millones de bisnietas: cerca del 14 % de los genes de las Holstein estadounidenses de hoy."
@@ -891,19 +1620,40 @@
             "es": "Lo crió Lester Fishler de la vaca Pawnee Farm Glenvue Beauty y el toro Pawnee Farm Reflection Admiral, y se compró de joven por unos 4300 dólares. Después su semen se vendió en todo el mundo. Fue un caso clásico del efecto del «semental popular», en el que los genes de un solo animal, buenos y malos, se extienden por toda una raza en pocas generaciones."
           },
           "facts": [
-            { "label": { "en": "Descendants", "es": "Descendencia" }, "value": { "en": "16,000 daughters; 500,000 granddaughters; over 2 million great-granddaughters", "es": "16 000 hijas; 500 000 nietas; más de 2 millones de bisnietas" } }
+            {
+              "label": {
+                "en": "Descendants",
+                "es": "Descendencia"
+              },
+              "value": {
+                "en": "16,000 daughters; 500,000 granddaughters; over 2 million great-granddaughters",
+                "es": "16 000 hijas; 500 000 nietas; más de 2 millones de bisnietas"
+              }
+            }
           ]
         },
         {
           "id": "apaf1-study-2016",
-          "name": { "en": "The bull who cost half a million calves (2016)", "es": "El toro que costó medio millón de terneros (2016)" },
+          "name": {
+            "en": "The bull who cost half a million calves (2016)",
+            "es": "El toro que costó medio millón de terneros (2016)"
+          },
           "type": "work",
           "cat": "cattle",
-          "at": [-121.7617, 38.5382],
+          "at": [
+            -121.7617,
+            38.5382
+          ],
           "date": "2016-08",
-          "by": { "en": "Harris Lewin and colleagues", "es": "Harris Lewin y colaboradores" },
+          "by": {
+            "en": "Harris Lewin and colleagues",
+            "es": "Harris Lewin y colaboradores"
+          },
           "country": "USA",
-          "place": { "en": "University of California, Davis, United States", "es": "Universidad de California en Davis, Estados Unidos" },
+          "place": {
+            "en": "University of California, Davis, United States",
+            "es": "Universidad de California en Davis, Estados Unidos"
+          },
           "text": {
             "en": "A study in the Journal of Dairy Science that traced a fatal mutation in the gene APAF1 to Arlinda Chief and estimated it caused 500,000 miscarriages worldwide.",
             "es": "Un estudio en el Journal of Dairy Science que atribuyó a Arlinda Chief una mutación mortal en el gen APAF1 y estimó que causó 500 000 abortos en el mundo."
@@ -917,7 +1667,10 @@
     },
     {
       "date": "2009-01",
-      "title": { "en": "Choosing bulls by their genes", "es": "Elegir toros por sus genes" },
+      "title": {
+        "en": "Choosing bulls by their genes",
+        "es": "Elegir toros por sus genes"
+      },
       "text": {
         "en": "In 2009 the cattle genome was published, and the United States issued the first official genomic evaluations of dairy bulls. A calf's worth could now be read in its DNA at birth.",
         "es": "En 2009 se publicó el genoma bovino, y Estados Unidos emitió las primeras evaluaciones genómicas oficiales de toros lecheros. El valor de un ternero ya podía leerse en su ADN al nacer."
@@ -926,17 +1679,30 @@
         "en": "Progeny testing was slow: a young bull's semen was used on a few hundred cows, and breeders waited about five years for his daughters to calve and give milk before knowing his worth. In April 2009 an international consortium of some 300 scientists published the genome of a Hereford cow called L1 Dominette 01449, from a government research herd in Montana. Chips that read about 50,000 markers across the genome had already appeared, and geneticists compared the markers of thousands of proven bulls with their daughters' records. In January 2009 the United States Department of Agriculture released the first official genomic evaluations for Holstein, Jersey and Brown Swiss bulls. Breeders could now pick the best bull calves from a blood or hair sample and use them as soon as they were fertile. The time between generations fell by more than half, and the yearly gain in milk and other traits roughly doubled. Breeding goals widened beyond milk to health, fertility and long life. The risk is that the same few families are chosen even faster, so geneticists now also track inbreeding in the genome.",
         "es": "La prueba de progenie era lenta: el semen de un toro joven se usaba en unos cientos de vacas, y los criadores esperaban unos cinco años a que sus hijas parieran y dieran leche antes de conocer su valor. En abril de 2009 un consorcio internacional de unos 300 científicos publicó el genoma de una vaca Hereford llamada L1 Dominette 01449, de un rodeo de investigación del gobierno en Montana. Ya existían chips que leían unos 50 000 marcadores en todo el genoma, y los genetistas compararon los marcadores de miles de toros probados con los registros de sus hijas. En enero de 2009 el Departamento de Agricultura de Estados Unidos publicó las primeras evaluaciones genómicas oficiales de toros Holstein, Jersey y Pardo Suizo. Los criadores podían ahora elegir a los mejores terneros machos con una muestra de sangre o de pelo y usarlos apenas fueran fértiles. El tiempo entre generaciones bajó a menos de la mitad, y el avance anual en leche y otros rasgos casi se duplicó. Los objetivos de la cría se ampliaron más allá de la leche, a la salud, la fertilidad y la vida larga. El riesgo es que se elijan aún más rápido las mismas pocas familias, por eso los genetistas también siguen ahora la consanguinidad en el genoma."
       },
-      "camera": { "lon": -92, "lat": 37, "zoom": 3.6 },
+      "camera": {
+        "lon": -92,
+        "lat": 37,
+        "zoom": 3.6
+      },
       "places": [
         {
           "id": "genomic-evaluations-2009",
-          "name": { "en": "The first genomic evaluations", "es": "Las primeras evaluaciones genómicas" },
+          "name": {
+            "en": "The first genomic evaluations",
+            "es": "Las primeras evaluaciones genómicas"
+          },
           "type": "event",
           "cat": "cattle",
-          "at": [-76.929, 39.03],
+          "at": [
+            -76.929,
+            39.03
+          ],
           "date": "2009-01",
           "country": "USA",
-          "place": { "en": "USDA Animal Improvement Programs Laboratory, Beltsville, Maryland, United States", "es": "Laboratorio de Programas de Mejora Animal del USDA, Beltsville, Maryland, Estados Unidos" },
+          "place": {
+            "en": "USDA Animal Improvement Programs Laboratory, Beltsville, Maryland, United States",
+            "es": "Laboratorio de Programas de Mejora Animal del USDA, Beltsville, Maryland, Estados Unidos"
+          },
           "text": {
             "en": "In January 2009 the US Department of Agriculture issued the first official genomic evaluations of dairy bulls, ranking them by their DNA as well as by their daughters' milk.",
             "es": "En enero de 2009 el Departamento de Agricultura de Estados Unidos emitió las primeras evaluaciones genómicas oficiales de toros lecheros, que los clasificaban por su ADN además de por la leche de sus hijas."
@@ -948,14 +1714,26 @@
         },
         {
           "id": "bovine-genome-2009",
-          "name": { "en": "The cattle genome (2009)", "es": "El genoma bovino (2009)" },
+          "name": {
+            "en": "The cattle genome (2009)",
+            "es": "El genoma bovino (2009)"
+          },
           "type": "work",
           "cat": "cattle",
-          "at": [-105.878, 46.38],
+          "at": [
+            -105.878,
+            46.38
+          ],
           "date": "2009-04-24",
-          "by": { "en": "The Bovine Genome Sequencing and Analysis Consortium", "es": "El Consorcio de Secuenciación y Análisis del Genoma Bovino" },
+          "by": {
+            "en": "The Bovine Genome Sequencing and Analysis Consortium",
+            "es": "El Consorcio de Secuenciación y Análisis del Genoma Bovino"
+          },
           "country": "USA",
-          "place": { "en": "From a Hereford cow of the Fort Keogh research station, Miles City, Montana, United States", "es": "De una vaca Hereford de la estación de investigación de Fort Keogh, Miles City, Montana, Estados Unidos" },
+          "place": {
+            "en": "From a Hereford cow of the Fort Keogh research station, Miles City, Montana, United States",
+            "es": "De una vaca Hereford de la estación de investigación de Fort Keogh, Miles City, Montana, Estados Unidos"
+          },
           "text": {
             "en": "The first sequence of the cattle genome, published in Science in April 2009 by some 300 scientists from 25 countries, from the DNA of a Hereford cow, L1 Dominette 01449.",
             "es": "La primera secuencia del genoma bovino, publicada en Science en abril de 2009 por unos 300 científicos de 25 países, a partir del ADN de una vaca Hereford, L1 Dominette 01449."
@@ -969,7 +1747,10 @@
     },
     {
       "date": "2023",
-      "title": { "en": "The dairy cow today", "es": "La vaca lechera hoy" },
+      "title": {
+        "en": "The dairy cow today",
+        "es": "La vaca lechera hoy"
+      },
       "text": {
         "en": "An American cow gave about 2,400 kg of milk a year in 1950 and nearly 11,000 kg today. The price is narrow genes, hard-worked bodies and short lives. India, mostly on small farms, now makes the most milk.",
         "es": "En 1950 una vaca estadounidense daba unos 2400 kg de leche al año; hoy, casi 11 000. El precio: una base genética estrecha, cuerpos exigidos y vidas cortas. India, con sus granjas pequeñas, es hoy el mayor productor."
@@ -978,17 +1759,30 @@
         "en": "Breeding, feeding, AI and genomics multiplied the yield of the dairy cow. In 1950 the average American cow gave some 5,300 lb (about 2,400 kg) of milk a year; by 2023 it was more than 24,000 lb (about 11,000 kg), and the record cow, Selz-Pralle Aftershock of Wisconsin, gave over 35,000 kg in a year. The costs are counted too. Millions of Holsteins carry the genes of so few bulls that their effective population, a measure of genetic diversity, is under a hundred. Fertility fell for decades as yields rose, and lameness and mastitis are common. A cow can live twenty years, but most dairy cows are culled at five or six, after about three lactations. Most calves are taken from their mothers within a day. Holstein crosses are replacing hardy local cattle in Africa, Asia and Latin America, where they often suffer in the heat. Yet most of the world's milk does not come from big herds. India, where co-operatives like Amul gather milk from millions of small farmers with a few cows and buffaloes each, became the largest milk producer in the world in 1998 and now makes about a quarter of it.",
         "es": "La cría, la alimentación, la inseminación y la genómica multiplicaron la producción de la vaca lechera. En 1950 la vaca estadounidense promedio daba unas 5300 libras (unos 2400 kg) de leche al año; en 2023 eran más de 24 000 libras (unos 11 000 kg), y la vaca récord, Selz-Pralle Aftershock, de Wisconsin, dio más de 35 000 kg en un año. También se cuentan los costos. Millones de Holstein llevan los genes de tan pocos toros que su población efectiva, una medida de la diversidad genética, es de menos de cien. La fertilidad cayó durante décadas mientras subía la producción, y las cojeras y la mastitis son comunes. Una vaca puede vivir veinte años, pero la mayoría de las lecheras se descarta a los cinco o seis, tras unas tres lactancias. A la mayoría de los terneros se los separa de su madre en el primer día. Las cruzas de Holstein están reemplazando al resistente ganado local de África, Asia y América Latina, donde a menudo sufren con el calor. Sin embargo, la mayor parte de la leche del mundo no sale de grandes rodeos. India, donde cooperativas como Amul juntan la leche de millones de pequeños productores con unas pocas vacas y búfalas cada uno, se volvió en 1998 el mayor productor de leche del mundo y hoy produce cerca de una cuarta parte."
       },
-      "camera": { "lon": -20, "lat": 32, "zoom": 1.6 },
+      "camera": {
+        "lon": -20,
+        "lat": 32,
+        "zoom": 1.6
+      },
       "places": [
         {
           "id": "selz-pralle-aftershock",
-          "name": { "en": "Selz-Pralle Aftershock", "es": "Selz-Pralle Aftershock" },
+          "name": {
+            "en": "Selz-Pralle Aftershock",
+            "es": "Selz-Pralle Aftershock"
+          },
           "type": "animal",
           "cat": "cattle",
-          "at": [-90.889, 44.528],
+          "at": [
+            -90.889,
+            44.528
+          ],
           "date": "2017",
           "country": "USA",
-          "place": { "en": "Selz-Pralle Dairy, Humbird, Wisconsin, United States", "es": "Granja lechera Selz-Pralle, Humbird, Wisconsin, Estados Unidos" },
+          "place": {
+            "en": "Selz-Pralle Dairy, Humbird, Wisconsin, United States",
+            "es": "Granja lechera Selz-Pralle, Humbird, Wisconsin, Estados Unidos"
+          },
           "text": {
             "en": "A Holstein cow of Wisconsin that in 2017 set a world record of 78,170 lb (35,457 kg) of milk in 365 days, about 97 kg a day, many times what her ancestors gave.",
             "es": "Una vaca Holstein de Wisconsin que en 2017 fijó un récord mundial de 78 170 libras (35 457 kg) de leche en 365 días, unos 97 kg por día, muchas veces lo que daban sus antepasadas."
@@ -998,18 +1792,36 @@
             "es": "Las vacas récord se ordeñan tres o cuatro veces por día y comen raciones ricas, y su producción es excepcional incluso entre las Holstein: la vaca estadounidense promedio da menos de un tercio de lo que dio ella. Récords como el suyo muestran lo que pueden los genes de la raza, y también cuánto se ha exigido a la vaca lechera desde el animal que antes daba unos pocos litros diarios para su ternero y su pastor."
           },
           "facts": [
-            { "label": { "en": "Record", "es": "Récord" }, "value": { "en": "78,170 lb (35,457 kg) in 365 days", "es": "78 170 libras (35 457 kg) en 365 días" } }
+            {
+              "label": {
+                "en": "Record",
+                "es": "Récord"
+              },
+              "value": {
+                "en": "78,170 lb (35,457 kg) in 365 days",
+                "es": "78 170 libras (35 457 kg) en 365 días"
+              }
+            }
           ]
         },
         {
           "id": "amul",
-          "name": { "en": "Amul", "es": "Amul" },
+          "name": {
+            "en": "Amul",
+            "es": "Amul"
+          },
           "type": "institution",
           "cat": "cattle",
-          "at": [72.9289, 22.5645],
+          "at": [
+            72.9289,
+            22.5645
+          ],
           "date": "1946-12-14",
           "country": "IND",
-          "place": { "en": "Anand, Gujarat, India", "es": "Anand, Gujarat, India" },
+          "place": {
+            "en": "Anand, Gujarat, India",
+            "es": "Anand, Gujarat, India"
+          },
           "text": {
             "en": "The dairy co-operative of Kaira district founded in 1946 by farmers of Anand, Gujarat. Its model, copied across India, made the country the world's largest milk producer.",
             "es": "La cooperativa lechera del distrito de Kaira fundada en 1946 por productores de Anand, Gujarat. Su modelo, copiado en toda la India, convirtió al país en el mayor productor de leche del mundo."
@@ -1018,18 +1830,33 @@
             "en": "Farmers who sold milk to a private dairy for a pittance went on strike in 1946, encouraged by Sardar Vallabhbhai Patel, and formed their own union. Village societies collected milk twice a day from members with one or two buffaloes or cows, paid by fat content. In 1955 its engineers made milk powder from buffalo milk, which experts had said was impossible. From 1970 the national programme Operation Flood copied the Anand model across India. The Amul brand, from a Sanskrit word for 'priceless', now gathers milk from more than 3 million farmers.",
             "es": "Los productores que vendían leche a una lechería privada por casi nada hicieron huelga en 1946, alentados por Sardar Vallabhbhai Patel, y formaron su propia unión. Las sociedades de aldea juntaban la leche dos veces por día de socios con una o dos búfalas o vacas, a quienes se pagaba según la grasa. En 1955 sus ingenieros hicieron leche en polvo con leche de búfala, algo que los expertos decían imposible. Desde 1970 el programa nacional Operación Inundación copió el modelo de Anand en toda la India. La marca Amul, de una palabra sánscrita que significa «invaluable», reúne hoy la leche de más de 3 millones de productores."
           },
-          "wiki": { "en": "Amul", "es": "" }
+          "wiki": {
+            "en": "Amul",
+            "es": ""
+          }
         },
         {
           "id": "verghese-kurien",
-          "name": { "en": "Verghese Kurien", "es": "Verghese Kurien" },
+          "name": {
+            "en": "Verghese Kurien",
+            "es": "Verghese Kurien"
+          },
           "type": "person",
           "cat": "cattle",
-          "at": [72.95, 22.55],
+          "at": [
+            72.95,
+            22.55
+          ],
           "date": "1970",
-          "life": ["1921-11-26", "2012-09-09"],
+          "life": [
+            "1921-11-26",
+            "2012-09-09"
+          ],
           "country": "IND",
-          "place": { "en": "Anand, Gujarat, India", "es": "Anand, Gujarat, India" },
+          "place": {
+            "en": "Anand, Gujarat, India",
+            "es": "Anand, Gujarat, India"
+          },
           "text": {
             "en": "The engineer who ran Amul from 1950 and led Operation Flood from 1970, the 'White Revolution' that made India the world's largest milk producer by 1998.",
             "es": "El ingeniero que dirigió Amul desde 1950 y encabezó desde 1970 la Operación Inundación, la «Revolución Blanca» que hizo de India el mayor productor de leche del mundo en 1998."
@@ -1038,7 +1865,10 @@
             "en": "Sent to Anand by the government in 1949 to run a creamery, Kurien stayed to work for the farmers' co-operative. As chairman of the National Dairy Development Board from 1965, he used European milk donated as aid to fund co-operatives across India, linking villages to city markets. He insisted that the co-operatives belong to the farmers, many of them women and landless families. Fittingly for this story, he did not drink milk himself.",
             "es": "Enviado a Anand por el gobierno en 1949 para dirigir una lechería, Kurien se quedó a trabajar para la cooperativa de productores. Como presidente de la Junta Nacional de Desarrollo Lechero desde 1965, usó leche europea donada como ayuda para financiar cooperativas en toda la India, uniendo las aldeas con los mercados de las ciudades. Insistió en que las cooperativas fueran de los productores, muchos de ellos mujeres y familias sin tierra. Como corresponde a esta historia, él mismo no tomaba leche."
           },
-          "wiki": { "en": "Verghese Kurien", "es": "" }
+          "wiki": {
+            "en": "Verghese Kurien",
+            "es": ""
+          }
         }
       ]
     }
@@ -1048,22 +1878,73 @@
     "es": "La leche nació como una forma de los primeros pastores de sacar de sus animales más alimento que la carne, convertida en queso, mantequilla y yogur porque los adultos no podían digerirla. A lo largo de milenios cambió la gente, a medida que se extendía el gen de la lactasa, y cambió el ganado, de vacas pequeñas que daban unos litros para su ternero a la Holstein que da cincuenta. Las herramientas de la lechería, los libros genealógicos, el control lechero, la inseminación artificial, el semen congelado y la genómica, se volvieron el modelo para criar a todos los animales de granja, y también sus costos: un puñado de toros detrás de millones de vacas, la pérdida de las razas locales y animales exigidos al límite."
   },
   "sources": [
-    { "title": "University of Bristol: A potted history of milk (Evershed and colleagues, Nature 2008)", "url": "https://www.bristol.ac.uk/news/2008/5845.html" },
-    { "title": "Evershed and colleagues, Earliest date for milk use in the Near East and southeastern Europe linked to cattle herding, Nature 455 (2008)", "url": "https://pubmed.ncbi.nlm.nih.gov/18690215/" },
-    { "title": "University of Bristol: Earliest evidence of cheese-making (Salque and colleagues, Nature 2012)", "url": "https://bristol.ac.uk/news/2012/9008.html" },
-    { "title": "Salque and colleagues, Earliest evidence for cheese making in the sixth millennium BC in northern Europe, Nature 493 (2013)", "url": "https://www.nature.com/nature/journal/v493/n7433/abs/nature11698.html" },
-    { "title": "Royal Jersey Agricultural and Horticultural Society: history of the Jersey breed", "url": "https://royaljersey.co.uk/_files/ugd/35ef7e_77cc45ab261a43e2ad8142ce16660550.pdf" },
-    { "title": "American Jersey Cattle Association: history", "url": "https://ww2.usjersey.com/Portals/0/AJCA/2_Docs/History/history2.pdf" },
-    { "title": "UC Davis: Genetic mutation from one bull caused loss of half a million calves worldwide (2016)", "url": "https://www.ucdavis.edu/news/genetic-mutation-1-bull-caused-loss-half-million-calves-worldwide" },
-    { "title": "The Bullvine: The Pawnee Farm Arlinda Chief story", "url": "https://www.thebullvine.com/sire-spotlight/the-4300-gamble-that-reshaped-global-dairy-industry-the-pawnee-farm-arlinda-chief-story/" },
-    { "title": "Wikipedia: Hjedding Dairy Museum", "url": "https://en.wikipedia.org/wiki/Hjedding_Dairy_Museum" },
-    { "title": "Wikipedia: Lactase persistence", "url": "https://en.wikipedia.org/wiki/Lactase_persistence" },
-    { "title": "Dunne and colleagues, First dairying in green Saharan Africa in the fifth millennium BC, Nature 486 (2012)", "url": "https://www.nature.com/articles/nature11186" },
-    { "title": "Wikipedia: Holstein Friesian", "url": "https://en.wikipedia.org/wiki/Holstein_Friesian" },
-    { "title": "Wikipedia: Babcock test", "url": "https://en.wikipedia.org/wiki/Babcock_test" },
-    { "title": "Wikipedia: Swill milk scandal", "url": "https://en.wikipedia.org/wiki/Swill_milk_scandal" },
-    { "title": "Wikipedia: Christopher Polge", "url": "https://en.wikipedia.org/wiki/Christopher_Polge" },
-    { "title": "Wikipedia: Amul", "url": "https://en.wikipedia.org/wiki/Amul" },
-    { "title": "Wikipedia: Verghese Kurien", "url": "https://en.wikipedia.org/wiki/Verghese_Kurien" }
+    {
+      "title": "University of Bristol: A potted history of milk (Evershed and colleagues, Nature 2008)",
+      "url": "https://www.bristol.ac.uk/news/2008/5845.html"
+    },
+    {
+      "title": "Evershed and colleagues, Earliest date for milk use in the Near East and southeastern Europe linked to cattle herding, Nature 455 (2008)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18690215/"
+    },
+    {
+      "title": "University of Bristol: Earliest evidence of cheese-making (Salque and colleagues, Nature 2012)",
+      "url": "https://bristol.ac.uk/news/2012/9008.html"
+    },
+    {
+      "title": "Salque and colleagues, Earliest evidence for cheese making in the sixth millennium BC in northern Europe, Nature 493 (2013)",
+      "url": "https://www.nature.com/nature/journal/v493/n7433/abs/nature11698.html"
+    },
+    {
+      "title": "Royal Jersey Agricultural and Horticultural Society: history of the Jersey breed",
+      "url": "https://royaljersey.co.uk/_files/ugd/35ef7e_77cc45ab261a43e2ad8142ce16660550.pdf"
+    },
+    {
+      "title": "American Jersey Cattle Association: history",
+      "url": "https://ww2.usjersey.com/Portals/0/AJCA/2_Docs/History/history2.pdf"
+    },
+    {
+      "title": "UC Davis: Genetic mutation from one bull caused loss of half a million calves worldwide (2016)",
+      "url": "https://www.ucdavis.edu/news/genetic-mutation-1-bull-caused-loss-half-million-calves-worldwide"
+    },
+    {
+      "title": "The Bullvine: The Pawnee Farm Arlinda Chief story",
+      "url": "https://www.thebullvine.com/sire-spotlight/the-4300-gamble-that-reshaped-global-dairy-industry-the-pawnee-farm-arlinda-chief-story/"
+    },
+    {
+      "title": "Wikipedia: Hjedding Dairy Museum",
+      "url": "https://en.wikipedia.org/wiki/Hjedding_Dairy_Museum"
+    },
+    {
+      "title": "Wikipedia: Lactase persistence",
+      "url": "https://en.wikipedia.org/wiki/Lactase_persistence"
+    },
+    {
+      "title": "Dunne and colleagues, First dairying in green Saharan Africa in the fifth millennium BC, Nature 486 (2012)",
+      "url": "https://www.nature.com/articles/nature11186"
+    },
+    {
+      "title": "Wikipedia: Holstein Friesian",
+      "url": "https://en.wikipedia.org/wiki/Holstein_Friesian"
+    },
+    {
+      "title": "Wikipedia: Babcock test",
+      "url": "https://en.wikipedia.org/wiki/Babcock_test"
+    },
+    {
+      "title": "Wikipedia: Swill milk scandal",
+      "url": "https://en.wikipedia.org/wiki/Swill_milk_scandal"
+    },
+    {
+      "title": "Wikipedia: Christopher Polge",
+      "url": "https://en.wikipedia.org/wiki/Christopher_Polge"
+    },
+    {
+      "title": "Wikipedia: Amul",
+      "url": "https://en.wikipedia.org/wiki/Amul"
+    },
+    {
+      "title": "Wikipedia: Verghese Kurien",
+      "url": "https://en.wikipedia.org/wiki/Verghese_Kurien"
+    }
   ]
 }
