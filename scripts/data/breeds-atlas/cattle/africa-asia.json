@@ -8,6 +8,7 @@
     {
       "id": "wagyu",
       "qid": "Q1757956",
+      "img": "Wagyu.jpg",
       "name": {
         "en": "Wagyu",
         "es": "Wagyu"
@@ -76,6 +77,7 @@
     {
       "id": "japanese-black",
       "qid": "Q11678387",
+      "img": "Tajimagyu2.jpg",
       "name": {
         "en": "Japanese Black",
         "es": "Negro japonés"
@@ -149,6 +151,7 @@
     {
       "id": "japanese-brown",
       "qid": "Q4700375",
+      "img": "10th Wagyukyoshinkai Shinsa, Japanese Brown.jpg",
       "name": {
         "en": "Japanese Brown",
         "es": "Pardo japonés"
@@ -210,6 +213,7 @@
     {
       "id": "japanese-polled",
       "qid": "Q11567505",
+      "img": "Japanese Polled = 世界の牛 無角和種（雄） (35896549093) (cropped).jpg",
       "name": {
         "en": "Japanese Polled",
         "es": "Mocho japonés"
@@ -268,6 +272,7 @@
     {
       "id": "japanese-shorthorn",
       "qid": "Q11508693",
+      "img": "Japanese Shorthorn = 世界の牛 日本短角種（雌）(36660258406) (cropped).jpg",
       "name": {
         "en": "Japanese Shorthorn",
         "es": "Shorthorn japonés"
@@ -283,7 +288,7 @@
       "type": "beef",
       "at": [
         141.3,
-        40.0
+        40
       ],
       "place": {
         "en": "The old Nambu country of Iwate, northern Honshū, Japan",
@@ -325,6 +330,7 @@
     {
       "id": "hanwoo",
       "qid": "Q705520",
+      "img": "Hanu 4.jpg",
       "name": {
         "en": "Hanwoo",
         "es": "Hanwoo"
@@ -447,6 +453,7 @@
     {
       "id": "yakutian",
       "qid": "Q4537263",
+      "img": "Yakutian Cattle 01 - Head-on.jpeg",
       "name": {
         "en": "Yakutian cattle",
         "es": "Vaca yakuta"
@@ -501,6 +508,7 @@
     {
       "id": "kalmyk",
       "qid": "Q1365100",
+      "img": "1896. 17.Вол Калмык Калмыцкой породы, выращенный в имении Кулешова .jpg",
       "name": {
         "en": "Kalmyk",
         "es": "Calmuca"
@@ -664,6 +672,7 @@
     {
       "id": "kostroma",
       "qid": "Q1416239",
+      "img": "Braunvieh06.JPG",
       "name": {
         "en": "Kostroma",
         "es": "Kostromá"
@@ -955,6 +964,7 @@
     {
       "id": "kazakh-whiteheaded",
       "qid": "Q1734808",
+      "img": "Kuray cow in the evening.jpg",
       "name": {
         "en": "Kazakh Whiteheaded",
         "es": "Kazaja de cabeza blanca"
@@ -968,7 +978,7 @@
       },
       "type": "beef",
       "at": [
-        52.0,
+        52,
         50.6
       ],
       "place": {
@@ -1134,8 +1144,8 @@
       },
       "type": "sanga",
       "at": [
-        39.0,
-        9.0
+        39,
+        9
       ],
       "place": {
         "en": "The Horn of Africa and East Africa (shown in the Ethiopian highlands)",
@@ -1173,6 +1183,7 @@
     {
       "id": "ankole-watusi",
       "qid": "Q1464021",
+      "img": "Watusi Thoiry 1982.jpg",
       "name": {
         "en": "Ankole-Watusi",
         "es": "Ankole-Watusi"
@@ -1233,6 +1244,7 @@
     {
       "id": "afrikaner",
       "qid": "Q1879954",
+      "img": "Kuh in transkei.jpg",
       "name": {
         "en": "Afrikaner",
         "es": "Afrikaner"
@@ -1305,7 +1317,8 @@
     },
     {
       "id": "bonsmara",
-      "qid": null,
+      "qid": "Q2910363",
+      "img": "Bonsmara.jpg",
       "name": {
         "en": "Bonsmara",
         "es": "Bonsmara"
@@ -1359,7 +1372,7 @@
         }
       ],
       "status": "common",
-      "wp": 0,
+      "wp": 5,
       "wiki": {
         "en": "Bonsmara",
         "es": ""
@@ -1367,7 +1380,8 @@
     },
     {
       "id": "drakensberger",
-      "qid": null,
+      "qid": "Q48773708",
+      "img": "Drakensberger = 世界の牛 ドラーケンスベルガー（雄） (36706366645).jpg",
       "name": {
         "en": "Drakensberger",
         "es": "Drakensberger"
@@ -1380,7 +1394,7 @@
       },
       "type": "sanga",
       "at": [
-        30.0,
+        30,
         -27.8
       ],
       "place": {
@@ -1417,7 +1431,7 @@
         }
       ],
       "status": "common",
-      "wp": 0,
+      "wp": 3,
       "wiki": {
         "en": "Drakensberger",
         "es": ""
@@ -1426,6 +1440,7 @@
     {
       "id": "nguni",
       "qid": "Q3339348",
+      "img": "Nguni Cows.jpg",
       "name": {
         "en": "Nguni",
         "es": "Nguni"
@@ -1480,7 +1495,8 @@
     },
     {
       "id": "tuli",
-      "qid": null,
+      "qid": "Q2459457",
+      "img": "CSIRO ScienceImage 107 Tuli Bull.jpg",
       "name": {
         "en": "Tuli",
         "es": "Tuli"
@@ -1537,7 +1553,7 @@
         }
       ],
       "status": "common",
-      "wp": 0,
+      "wp": 5,
       "wiki": {
         "en": "Tuli cattle",
         "es": ""
@@ -1546,6 +1562,7 @@
     {
       "id": "boran",
       "qid": "Q2910606",
+      "img": "Boran cattle in Kenya.jpg",
       "name": {
         "en": "Boran",
         "es": "Boran"
@@ -1607,6 +1624,7 @@
     {
       "id": "abigar",
       "qid": "Q933071",
+      "img": "Cattle Wau Sudan.jpg",
       "name": {
         "en": "Abigar",
         "es": "Abigar"
@@ -1664,6 +1682,7 @@
     {
       "id": "ndama",
       "qid": "Q3141195",
+      "img": "N'Dama herd in West Africa.jpg",
       "name": {
         "en": "N’Dama",
         "es": "N’Dama"
@@ -1734,7 +1753,7 @@
       "type": "sanga",
       "at": [
         8.52,
-        12.0
+        12
       ],
       "place": {
         "en": "The savannas of northern Nigeria",
@@ -1770,8 +1789,9 @@
       }
     },
     {
-      "id": "kuri",
-      "qid": null,
+      "id": "kuri-cattle",
+      "qid": "Q3199324",
+      "img": "La vache kouri au musée national du Niger.jpg",
       "name": {
         "en": "Kuri",
         "es": "Kuri"
@@ -1818,7 +1838,7 @@
         "es": "Al encogerse el lago Chad tras las sequías de los años setenta y ochenta, los rebaños de cebúes ocuparon el fondo seco y muchos Kuri se cruzaron con ellos. La inseguridad en torno al lago ha sumado pérdidas, y hoy el Kuri puro está amenazado."
       },
       "status": "vulnerable",
-      "wp": 0,
+      "wp": 3,
       "wiki": {
         "en": "Kuri cattle",
         "es": ""
@@ -1827,6 +1847,7 @@
     {
       "id": "madura",
       "qid": "Q17278684",
+      "img": "Sapi Madura - panoramio.jpg",
       "name": {
         "en": "Madura",
         "es": "Madura"
@@ -2022,8 +2043,8 @@
       },
       "type": "buffalo",
       "at": [
-        101.0,
-        22.0
+        101,
+        22
       ],
       "place": {
         "en": "The borderlands of south-western China and northern Indochina",
@@ -2061,6 +2082,7 @@
     {
       "id": "carabao",
       "qid": "Q773939",
+      "img": "Carabao.jpg",
       "name": {
         "en": "Carabao",
         "es": "Carabao"
@@ -2142,7 +2164,7 @@
       },
       "type": "yak",
       "at": [
-        92.0,
+        92,
         29.1
       ],
       "place": {

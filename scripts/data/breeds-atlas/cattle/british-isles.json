@@ -1,19 +1,44 @@
 {
   "animal": "cattle",
-  "region": { "en": "Britain and Ireland", "es": "Gran Bretaña e Irlanda" },
+  "region": {
+    "en": "Britain and Ireland",
+    "es": "Gran Bretaña e Irlanda"
+  },
   "breeds": [
     {
       "id": "hereford",
       "qid": "Q737173",
-      "name": { "en": "Hereford", "es": "Hereford" },
-      "aka": { "en": ["Hereford cattle", "Whiteface"], "es": [] },
+      "img": "Hereford bull large.jpg",
+      "name": {
+        "en": "Hereford",
+        "es": "Hereford"
+      },
+      "aka": {
+        "en": [
+          "Hereford cattle",
+          "Whiteface"
+        ],
+        "es": []
+      },
       "type": "beef",
-      "at": [-2.716, 52.056],
-      "place": { "en": "Herefordshire, England", "es": "Herefordshire, Inglaterra" },
+      "at": [
+        -2.716,
+        52.056
+      ],
+      "place": {
+        "en": "Herefordshire, England",
+        "es": "Herefordshire, Inglaterra"
+      },
       "country": "GBR",
       "from": 1742,
-      "when": { "en": "1740s–1840s", "es": "De la década de 1740 a la de 1840" },
-      "bredFor": { "en": "Beef from grass, and once draught oxen", "es": "Carne a pasto y, antes, bueyes de tiro" },
+      "when": {
+        "en": "1740s–1840s",
+        "es": "De la década de 1740 a la de 1840"
+      },
+      "bredFor": {
+        "en": "Beef from grass, and once draught oxen",
+        "es": "Carne a pasto y, antes, bueyes de tiro"
+      },
       "ancestry": {
         "en": "The red draught cattle of Herefordshire and the Welsh borders",
         "es": "El ganado rojo de tiro de Herefordshire y de la frontera con Gales"
@@ -27,28 +52,77 @@
         "es": "De buey de tiro pasó a ser el novillo gordo de las exposiciones del siglo XIX y luego el animal bajo y compacto de los años cincuenta, cuando el enanismo se extendió en los hatos de Estados Unidos; después volvió a crecer. El Hereford mocho, criado en Iowa desde 1901, se extendió por el mundo."
       },
       "moments": [
-        { "year": 1742, "en": "Benjamin Tomkins begins his herd, the start of the breed", "es": "Benjamin Tomkins inicia su hato, comienzo de la raza" },
-        { "year": 1817, "en": "Henry Clay takes the first Herefords to Kentucky", "es": "Henry Clay lleva los primeros Hereford a Kentucky" },
-        { "year": 1846, "en": "T. C. Eyton publishes the first Hereford herd book", "es": "T. C. Eyton publica el primer libro genealógico Hereford" },
-        { "year": 1878, "en": "The Hereford Herd Book Society is founded", "es": "Se funda la Hereford Herd Book Society" },
-        { "year": 1901, "en": "Warren Gammon starts breeding polled Herefords in Iowa", "es": "Warren Gammon empieza a criar Hereford mochos en Iowa" }
+        {
+          "year": 1742,
+          "en": "Benjamin Tomkins begins his herd, the start of the breed",
+          "es": "Benjamin Tomkins inicia su hato, comienzo de la raza"
+        },
+        {
+          "year": 1817,
+          "en": "Henry Clay takes the first Herefords to Kentucky",
+          "es": "Henry Clay lleva los primeros Hereford a Kentucky"
+        },
+        {
+          "year": 1846,
+          "en": "T. C. Eyton publishes the first Hereford herd book",
+          "es": "T. C. Eyton publica el primer libro genealógico Hereford"
+        },
+        {
+          "year": 1878,
+          "en": "The Hereford Herd Book Society is founded",
+          "es": "Se funda la Hereford Herd Book Society"
+        },
+        {
+          "year": 1901,
+          "en": "Warren Gammon starts breeding polled Herefords in Iowa",
+          "es": "Warren Gammon empieza a criar Hereford mochos en Iowa"
+        }
       ],
       "status": "common",
       "wp": 49,
-      "wiki": { "en": "Hereford cattle", "es": "Hereford (raza bovina)" }
+      "wiki": {
+        "en": "Hereford cattle",
+        "es": "Hereford (raza bovina)"
+      }
     },
     {
       "id": "aberdeen-angus",
       "qid": "Q212348",
-      "name": { "en": "Aberdeen Angus", "es": "Aberdeen Angus" },
-      "aka": { "en": ["Angus", "Black Angus", "Doddies"], "es": ["Angus", "Angus negro"] },
+      "img": "Angus cattle 10.jpg",
+      "name": {
+        "en": "Aberdeen Angus",
+        "es": "Aberdeen Angus"
+      },
+      "aka": {
+        "en": [
+          "Angus",
+          "Black Angus",
+          "Doddies"
+        ],
+        "es": [
+          "Angus",
+          "Angus negro"
+        ]
+      },
       "type": "beef",
-      "at": [-3.13, 56.56],
-      "place": { "en": "Keillor, Angus, and Aberdeenshire, Scotland", "es": "Keillor (Angus) y Aberdeenshire, Escocia" },
+      "at": [
+        -3.13,
+        56.56
+      ],
+      "place": {
+        "en": "Keillor, Angus, and Aberdeenshire, Scotland",
+        "es": "Keillor (Angus) y Aberdeenshire, Escocia"
+      },
       "country": "GBR",
       "from": 1862,
-      "when": { "en": "Early 1800s–1860s", "es": "De principios del siglo XIX a la década de 1860" },
-      "bredFor": { "en": "Marbled beef from hardy hornless cattle", "es": "Carne marmoleada de ganado mocho y rústico" },
+      "when": {
+        "en": "Early 1800s–1860s",
+        "es": "De principios del siglo XIX a la década de 1860"
+      },
+      "bredFor": {
+        "en": "Marbled beef from hardy hornless cattle",
+        "es": "Carne marmoleada de ganado mocho y rústico"
+      },
       "ancestry": {
         "en": "The black hornless cattle of Angus and Aberdeenshire, called ‘doddies’ and ‘hummlies’",
         "es": "El ganado negro sin cuernos de Angus y Aberdeenshire, llamado doddies y hummlies"
@@ -62,27 +136,72 @@
         "es": "La selección de animales pequeños y precoces dio el Angus compacto, propenso al enanismo, de los años cincuenta; luego se crió más alto y grande. En Estados Unidos no se registraban terneros rojos, y el Angus rojo tuvo registro propio en 1954. Hoy es la principal raza de carne de Estados Unidos y de muchos otros países."
       },
       "moments": [
-        { "year": 1824, "en": "Grannie, the first cow of the herd book, is born at Keillor", "es": "Nace en Keillor Grannie, la primera vaca del libro genealógico" },
-        { "year": 1862, "en": "The first Polled Herd Book is published", "es": "Se publica el primer Polled Herd Book" },
-        { "year": 1873, "en": "George Grant takes four Angus bulls to Kansas", "es": "George Grant lleva cuatro toros Angus a Kansas" },
-        { "year": 1954, "en": "Red Angus gets its own registry in the United States", "es": "El Angus rojo tiene su propio registro en Estados Unidos" }
+        {
+          "year": 1824,
+          "en": "Grannie, the first cow of the herd book, is born at Keillor",
+          "es": "Nace en Keillor Grannie, la primera vaca del libro genealógico"
+        },
+        {
+          "year": 1862,
+          "en": "The first Polled Herd Book is published",
+          "es": "Se publica el primer Polled Herd Book"
+        },
+        {
+          "year": 1873,
+          "en": "George Grant takes four Angus bulls to Kansas",
+          "es": "George Grant lleva cuatro toros Angus a Kansas"
+        },
+        {
+          "year": 1954,
+          "en": "Red Angus gets its own registry in the United States",
+          "es": "El Angus rojo tiene su propio registro en Estados Unidos"
+        }
       ],
       "status": "common",
       "wp": 46,
-      "wiki": { "en": "Aberdeen Angus", "es": "Aberdeen angus" }
+      "wiki": {
+        "en": "Aberdeen Angus",
+        "es": "Aberdeen angus"
+      }
     },
     {
       "id": "highland-cattle",
       "qid": "Q58903",
-      "name": { "en": "Highland", "es": "Highland" },
-      "aka": { "en": ["Highland cattle", "Kyloe", "Heilan coo"], "es": ["Vaca de las tierras altas", "Vaca escocesa"] },
+      "img": "Schottisches Hochlandrind.jpg",
+      "name": {
+        "en": "Highland",
+        "es": "Highland"
+      },
+      "aka": {
+        "en": [
+          "Highland cattle",
+          "Kyloe",
+          "Heilan coo"
+        ],
+        "es": [
+          "Vaca de las tierras altas",
+          "Vaca escocesa"
+        ]
+      },
       "type": "heritage",
-      "at": [-5.47, 56.41],
-      "place": { "en": "The West Highlands and the Hebrides, Scotland", "es": "Las Tierras Altas del oeste y las Hébridas, Escocia" },
+      "at": [
+        -5.47,
+        56.41
+      ],
+      "place": {
+        "en": "The West Highlands and the Hebrides, Scotland",
+        "es": "Las Tierras Altas del oeste y las Hébridas, Escocia"
+      },
       "country": "GBR",
       "from": 1885,
-      "when": { "en": "Kept for centuries; herd book 1885", "es": "Criada durante siglos; libro genealógico en 1885" },
-      "bredFor": { "en": "Beef from the poorest hill and island grazing", "es": "Carne de los pastos más pobres de montes e islas" },
+      "when": {
+        "en": "Kept for centuries; herd book 1885",
+        "es": "Criada durante siglos; libro genealógico en 1885"
+      },
+      "bredFor": {
+        "en": "Beef from the poorest hill and island grazing",
+        "es": "Carne de los pastos más pobres de montes e islas"
+      },
       "ancestry": {
         "en": "The native cattle of the Highlands: the small, mostly black kyloes of the islands and a larger, often red mainland type",
         "es": "El ganado nativo de las Tierras Altas: los pequeños kyloes de las islas, casi siempre negros, y un tipo más grande y a menudo rojo de tierra firme"
@@ -96,24 +215,51 @@
         "es": "Antes casi siempre negra, hoy es sobre todo roja, amarilla o parda, porque criadores y compradores prefirieron esos colores; los cuernos largos y el doble pelaje se quedaron. Acabó el comercio de los arrieros, pero se extendió a fincas, pastoreo de conservación y granjas de Canadá a Australia, y es un símbolo de Escocia."
       },
       "moments": [
-        { "year": 1884, "en": "The Highland Cattle Society is founded", "es": "Se funda la Highland Cattle Society" },
-        { "year": 1885, "en": "The first Highland herd book is published", "es": "Se publica el primer libro genealógico de la raza" }
+        {
+          "year": 1884,
+          "en": "The Highland Cattle Society is founded",
+          "es": "Se funda la Highland Cattle Society"
+        },
+        {
+          "year": 1885,
+          "en": "The first Highland herd book is published",
+          "es": "Se publica el primer libro genealógico de la raza"
+        }
       ],
       "status": "common",
       "wp": 46,
-      "wiki": { "en": "Highland cattle", "es": "Vaca de las tierras altas" }
+      "wiki": {
+        "en": "Highland cattle",
+        "es": "Vaca de las tierras altas"
+      }
     },
     {
       "id": "jersey",
       "qid": "Q987965",
-      "name": { "en": "Jersey", "es": "Jersey" },
+      "img": "Grouville - Vache jersiaise 20181231.jpg",
+      "name": {
+        "en": "Jersey",
+        "es": "Jersey"
+      },
       "type": "dairy",
-      "at": [-2.13, 49.215],
-      "place": { "en": "The island of Jersey, Channel Islands", "es": "La isla de Jersey, islas del Canal" },
+      "at": [
+        -2.13,
+        49.215
+      ],
+      "place": {
+        "en": "The island of Jersey, Channel Islands",
+        "es": "La isla de Jersey, islas del Canal"
+      },
       "country": "JEY",
       "from": 1866,
-      "when": { "en": "1700s–1860s", "es": "Del siglo XVIII a la década de 1860" },
-      "bredFor": { "en": "Rich milk for butter and cream", "es": "Leche rica para mantequilla y crema" },
+      "when": {
+        "en": "1700s–1860s",
+        "es": "Del siglo XVIII a la década de 1860"
+      },
+      "bredFor": {
+        "en": "Rich milk for butter and cream",
+        "es": "Leche rica para mantequilla y crema"
+      },
       "ancestry": {
         "en": "The cattle of the island, related to those of nearby Normandy and Brittany",
         "es": "El ganado de la isla, emparentado con el de la vecina Normandía y Bretaña"
@@ -127,27 +273,68 @@
         "es": "Siguió siendo pequeña, pero su producción se multiplicó, con la leche más rica de las razas comunes, cerca de un 5 % de grasa. Es la segunda raza lechera del mundo tras la Holstein, fuerte en Nueva Zelanda, Dinamarca y Estados Unidos. Un acervo genético pequeño y el uso intenso de pocos toros elevaron la consanguinidad."
       },
       "moments": [
-        { "year": 1789, "en": "Jersey bans the import of cattle from abroad", "es": "Jersey prohíbe importar ganado de fuera" },
-        { "year": 1833, "en": "The Royal Jersey Agricultural and Horticultural Society is founded", "es": "Se funda la Royal Jersey Agricultural and Horticultural Society" },
-        { "year": 1866, "en": "The island’s herd book begins", "es": "Comienza el libro genealógico de la isla" },
-        { "year": 1868, "en": "The American Jersey Cattle Club is founded", "es": "Se funda el American Jersey Cattle Club" }
+        {
+          "year": 1789,
+          "en": "Jersey bans the import of cattle from abroad",
+          "es": "Jersey prohíbe importar ganado de fuera"
+        },
+        {
+          "year": 1833,
+          "en": "The Royal Jersey Agricultural and Horticultural Society is founded",
+          "es": "Se funda la Royal Jersey Agricultural and Horticultural Society"
+        },
+        {
+          "year": 1866,
+          "en": "The island’s herd book begins",
+          "es": "Comienza el libro genealógico de la isla"
+        },
+        {
+          "year": 1868,
+          "en": "The American Jersey Cattle Club is founded",
+          "es": "Se funda el American Jersey Cattle Club"
+        }
       ],
       "status": "common",
       "wp": 35,
-      "wiki": { "en": "Jersey cattle", "es": "Ganado Jersey" }
+      "wiki": {
+        "en": "Jersey cattle",
+        "es": "Ganado Jersey"
+      }
     },
     {
       "id": "ayrshire",
       "qid": "Q793281",
-      "name": { "en": "Ayrshire", "es": "Ayrshire" },
-      "aka": { "en": ["Dunlop", "Cunninghame"], "es": [] },
+      "img": "Biggle cow book (Plate III) (6835787694).jpg",
+      "name": {
+        "en": "Ayrshire",
+        "es": "Ayrshire"
+      },
+      "aka": {
+        "en": [
+          "Dunlop",
+          "Cunninghame"
+        ],
+        "es": []
+      },
       "type": "dairy",
-      "at": [-4.533, 55.712],
-      "place": { "en": "Cunninghame, northern Ayrshire, Scotland", "es": "Cunninghame, en el norte de Ayrshire, Escocia" },
+      "at": [
+        -4.533,
+        55.712
+      ],
+      "place": {
+        "en": "Cunninghame, northern Ayrshire, Scotland",
+        "es": "Cunninghame, en el norte de Ayrshire, Escocia"
+      },
       "country": "GBR",
       "from": 1877,
-      "when": { "en": "Late 1700s–1870s", "es": "De fines del siglo XVIII a la década de 1870" },
-      "bredFor": { "en": "Milk and cheese on wet western farms", "es": "Leche y queso en las granjas húmedas del oeste" },
+      "when": {
+        "en": "Late 1700s–1870s",
+        "es": "De fines del siglo XVIII a la década de 1870"
+      },
+      "bredFor": {
+        "en": "Milk and cheese on wet western farms",
+        "es": "Leche y queso en las granjas húmedas del oeste"
+      },
       "ancestry": {
         "en": "Small local cattle of Ayrshire, probably crossed with Teeswater, Dutch and Channel Island cattle in the 1700s",
         "es": "Pequeño ganado local de Ayrshire, probablemente cruzado con ganado Teeswater, holandés y de las islas del Canal en el siglo XVIII"
@@ -161,25 +348,60 @@
         "es": "Se volvió una vaca mediana, roja y blanca, de cuernos finos y levantados, orgullo de las ferias escocesas; hoy casi todas se descornan. Dio a Finlandia, Suecia y Noruega la base de sus razas lecheras rojas. En Gran Bretaña la Holstein la desplazó, pero sigue conocida por su rusticidad, longevidad y buenas patas."
       },
       "moments": [
-        { "year": 1822, "en": "The first Ayrshires reach the United States, in Connecticut", "es": "Las primeras Ayrshire llegan a Estados Unidos, a Connecticut" },
-        { "year": 1877, "en": "The Ayrshire herd book society is founded", "es": "Se funda la sociedad del libro genealógico Ayrshire" }
+        {
+          "year": 1822,
+          "en": "The first Ayrshires reach the United States, in Connecticut",
+          "es": "Las primeras Ayrshire llegan a Estados Unidos, a Connecticut"
+        },
+        {
+          "year": 1877,
+          "en": "The Ayrshire herd book society is founded",
+          "es": "Se funda la sociedad del libro genealógico Ayrshire"
+        }
       ],
       "status": "common",
       "wp": 28,
-      "wiki": { "en": "Ayrshire cattle", "es": "Ayrshire (raza bovina)" }
+      "wiki": {
+        "en": "Ayrshire cattle",
+        "es": "Ayrshire (raza bovina)"
+      }
     },
     {
       "id": "shorthorn",
       "qid": "Q1724379",
-      "name": { "en": "Shorthorn", "es": "Shorthorn" },
-      "aka": { "en": ["Durham", "Teeswater"], "es": ["Durham"] },
+      "img": "Red Shorthorn Bull IMG 0077.jpg",
+      "name": {
+        "en": "Shorthorn",
+        "es": "Shorthorn"
+      },
+      "aka": {
+        "en": [
+          "Durham",
+          "Teeswater"
+        ],
+        "es": [
+          "Durham"
+        ]
+      },
       "type": "dual",
-      "at": [-1.48, 54.56],
-      "place": { "en": "The Tees valley around Darlington, County Durham, England", "es": "El valle del Tees, en torno a Darlington, condado de Durham, Inglaterra" },
+      "at": [
+        -1.48,
+        54.56
+      ],
+      "place": {
+        "en": "The Tees valley around Darlington, County Durham, England",
+        "es": "El valle del Tees, en torno a Darlington, condado de Durham, Inglaterra"
+      },
       "country": "GBR",
       "from": 1822,
-      "when": { "en": "1780s–1820s", "es": "De la década de 1780 a la de 1820" },
-      "bredFor": { "en": "Beef and milk on lowland farms", "es": "Carne y leche en granjas de llanura" },
+      "when": {
+        "en": "1780s–1820s",
+        "es": "De la década de 1780 a la de 1820"
+      },
+      "bredFor": {
+        "en": "Beef and milk on lowland farms",
+        "es": "Carne y leche en granjas de llanura"
+      },
       "ancestry": {
         "en": "The big Teeswater or Durham cattle of the Tees valley, with Dutch cattle in their past",
         "es": "El gran ganado Teeswater o Durham del valle del Tees, con ganado holandés en su pasado"
@@ -193,28 +415,70 @@
         "es": "En el siglo XIX fue la raza favorita del mundo y ayudó a formar decenas de razas, del Santa Gertrudis al Illawarra. Los criadores la dividieron en líneas de carne y de leche, que se separaron en el siglo XX. Quedan los pelajes rojo, blanco y ruano, pero el viejo Shorthorn de doble propósito ya es poco común."
       },
       "moments": [
-        { "year": 1796, "en": "The Durham Ox is born; it later tours England in a carriage", "es": "Nace el Buey de Durham, que luego recorre Inglaterra en un carruaje" },
-        { "year": 1810, "en": "The bull Comet sells for 1,000 guineas", "es": "El toro Comet se vende por 1000 guineas" },
-        { "year": 1822, "en": "Coates’s Herd Book, the first for any cattle breed", "es": "El Herd Book de Coates, el primero de una raza bovina" },
-        { "year": 1875, "en": "The Shorthorn Society is founded", "es": "Se funda la Shorthorn Society" }
+        {
+          "year": 1796,
+          "en": "The Durham Ox is born; it later tours England in a carriage",
+          "es": "Nace el Buey de Durham, que luego recorre Inglaterra en un carruaje"
+        },
+        {
+          "year": 1810,
+          "en": "The bull Comet sells for 1,000 guineas",
+          "es": "El toro Comet se vende por 1000 guineas"
+        },
+        {
+          "year": 1822,
+          "en": "Coates’s Herd Book, the first for any cattle breed",
+          "es": "El Herd Book de Coates, el primero de una raza bovina"
+        },
+        {
+          "year": 1875,
+          "en": "The Shorthorn Society is founded",
+          "es": "Se funda la Shorthorn Society"
+        }
       ],
       "status": "common",
       "wp": 22,
-      "wiki": { "en": "Shorthorn", "es": "Shorthorn" }
+      "wiki": {
+        "en": "Shorthorn",
+        "es": "Shorthorn"
+      }
     },
     {
       "id": "beef-shorthorn",
-      "qid": null,
-      "name": { "en": "Beef Shorthorn", "es": "Shorthorn de carne" },
-      "aka": { "en": ["Scotch Shorthorn"], "es": [] },
+      "qid": "Q1956934",
+      "img": "Beef Shorthorn Bull.jpg",
+      "name": {
+        "en": "Beef Shorthorn",
+        "es": "Shorthorn de carne"
+      },
+      "aka": {
+        "en": [
+          "Scotch Shorthorn"
+        ],
+        "es": []
+      },
       "type": "beef",
-      "at": [-2.27, 57.28],
-      "place": { "en": "Sittyton, Aberdeenshire, Scotland", "es": "Sittyton, Aberdeenshire, Escocia" },
+      "at": [
+        -2.27,
+        57.28
+      ],
+      "place": {
+        "en": "Sittyton, Aberdeenshire, Scotland",
+        "es": "Sittyton, Aberdeenshire, Escocia"
+      },
       "country": "GBR",
       "from": 1837,
-      "when": { "en": "1837–1900s", "es": "De 1837 al siglo XX" },
-      "bredFor": { "en": "Beef from thick, early-maturing cattle", "es": "Carne de animales gruesos y precoces" },
-      "parents": ["shorthorn"],
+      "when": {
+        "en": "1837–1900s",
+        "es": "De 1837 al siglo XX"
+      },
+      "bredFor": {
+        "en": "Beef from thick, early-maturing cattle",
+        "es": "Carne de animales gruesos y precoces"
+      },
+      "parents": [
+        "shorthorn"
+      ],
       "ancestry": {
         "en": "Shorthorns chosen for flesh rather than pedigree fashion, bred on in north-east Scotland",
         "es": "Shorthorn elegidos por su carne y no por la moda de los pedigrís, criados en el noreste de Escocia"
@@ -228,24 +492,49 @@
         "es": "Hacia los años setenta se había quedado pequeño para el mercado y su número cayó mucho. Los criadores introdujeron sangre Maine-Anjou para darle tamaño, lo que los dividió; la “Original Population”, sin mezcla, se lleva aparte. Desde entonces es una de las razas de carne que más crecen en Gran Bretaña."
       },
       "moments": [
-        { "year": 1837, "en": "Amos Cruickshank starts his herd at Sittyton", "es": "Amos Cruickshank inicia su hato en Sittyton" }
+        {
+          "year": 1837,
+          "en": "Amos Cruickshank starts his herd at Sittyton",
+          "es": "Amos Cruickshank inicia su hato en Sittyton"
+        }
       ],
       "status": "common",
-      "wp": 0,
-      "wiki": { "en": "Beef Shorthorn", "es": "" }
+      "wp": 5,
+      "wiki": {
+        "en": "Beef Shorthorn",
+        "es": ""
+      }
     },
     {
       "id": "dairy-shorthorn",
-      "qid": null,
-      "name": { "en": "Dairy Shorthorn", "es": "Shorthorn lechero" },
+      "qid": "Q6858093",
+      "img": "Dairy Shorthorn cow at Tullamore Show.jpg",
+      "name": {
+        "en": "Dairy Shorthorn",
+        "es": "Shorthorn lechero"
+      },
       "type": "dairy",
-      "at": [-1.33, 54.48],
-      "place": { "en": "Kirklevington, North Yorkshire, and the dairy counties of England", "es": "Kirklevington (North Yorkshire) y los condados lecheros de Inglaterra" },
+      "at": [
+        -1.33,
+        54.48
+      ],
+      "place": {
+        "en": "Kirklevington, North Yorkshire, and the dairy counties of England",
+        "es": "Kirklevington (North Yorkshire) y los condados lecheros de Inglaterra"
+      },
       "country": "GBR",
       "from": 1905,
-      "when": { "en": "1800s–1905", "es": "Del siglo XIX a 1905" },
-      "bredFor": { "en": "Milk, with beef from its calves", "es": "Leche, y carne de sus terneros" },
-      "parents": ["shorthorn"],
+      "when": {
+        "en": "1800s–1905",
+        "es": "Del siglo XIX a 1905"
+      },
+      "bredFor": {
+        "en": "Milk, with beef from its calves",
+        "es": "Leche, y carne de sus terneros"
+      },
+      "parents": [
+        "shorthorn"
+      ],
       "ancestry": {
         "en": "The milking lines of the Shorthorn, above all Thomas Bates’s Duchess family",
         "es": "Las líneas lecheras del Shorthorn, sobre todo la familia Duchess de Thomas Bates"
@@ -259,23 +548,46 @@
         "es": "La Frisona blanca y negra y luego la Holstein la reemplazaron tras la Segunda Guerra Mundial. Se cruzó con razas rojas escandinavas y con la Illawarra australiana para subir la producción, y quedan pocas vacas sin mezcla; estas Dairy Shorthorn “Original Population” están en la lista británica de razas en riesgo."
       },
       "moments": [
-        { "year": 1905, "en": "The Dairy Shorthorn Association is formed", "es": "Se forma la Dairy Shorthorn Association" }
+        {
+          "year": 1905,
+          "en": "The Dairy Shorthorn Association is formed",
+          "es": "Se forma la Dairy Shorthorn Association"
+        }
       ],
       "status": "rare",
-      "wp": 0,
-      "wiki": { "en": "Dairy Shorthorn", "es": "" }
+      "wp": 3,
+      "wiki": {
+        "en": "Dairy Shorthorn",
+        "es": ""
+      }
     },
     {
       "id": "galloway",
       "qid": "Q935155",
-      "name": { "en": "Galloway", "es": "Galloway" },
+      "img": "Galloway.jpg",
+      "name": {
+        "en": "Galloway",
+        "es": "Galloway"
+      },
       "type": "heritage",
-      "at": [-3.93, 54.94],
-      "place": { "en": "Galloway, south-west Scotland", "es": "Galloway, suroeste de Escocia" },
+      "at": [
+        -3.93,
+        54.94
+      ],
+      "place": {
+        "en": "Galloway, south-west Scotland",
+        "es": "Galloway, suroeste de Escocia"
+      },
       "country": "GBR",
       "from": 1877,
-      "when": { "en": "1700s–1870s", "es": "Del siglo XVIII a la década de 1870" },
-      "bredFor": { "en": "Beef from rough, wet hill grazing", "es": "Carne en pastos de monte ásperos y húmedos" },
+      "when": {
+        "en": "1700s–1870s",
+        "es": "Del siglo XVIII a la década de 1870"
+      },
+      "bredFor": {
+        "en": "Beef from rough, wet hill grazing",
+        "es": "Carne en pastos de monte ásperos y húmedos"
+      },
       "ancestry": {
         "en": "The black hornless cattle of Kirkcudbrightshire and Wigtownshire",
         "es": "El ganado negro sin cuernos de Kirkcudbrightshire y Wigtownshire"
@@ -289,27 +601,67 @@
         "es": "Siguió siendo una raza de monte rústica y de crecimiento lento, negra, parda, roja o blanca, mientras razas más rápidas ocupaban las llanuras. Cruzada con el Shorthorn blanco da la Blue-Grey, la clásica vaca de cría de las tierras altas. El sacrificio por la fiebre aftosa de 2001 golpeó mucho a sus hatos de origen."
       },
       "moments": [
-        { "year": 1862, "en": "Galloways enter the first Polled Herd Book, with the Angus", "es": "Los Galloway entran en el primer Polled Herd Book, con el Angus" },
-        { "year": 1877, "en": "The Galloway Cattle Society is founded", "es": "Se funda la Galloway Cattle Society" },
-        { "year": 2001, "en": "Foot-and-mouth disease culls many herds in Galloway", "es": "La fiebre aftosa obliga a sacrificar muchos hatos en Galloway" }
+        {
+          "year": 1862,
+          "en": "Galloways enter the first Polled Herd Book, with the Angus",
+          "es": "Los Galloway entran en el primer Polled Herd Book, con el Angus"
+        },
+        {
+          "year": 1877,
+          "en": "The Galloway Cattle Society is founded",
+          "es": "Se funda la Galloway Cattle Society"
+        },
+        {
+          "year": 2001,
+          "en": "Foot-and-mouth disease culls many herds in Galloway",
+          "es": "La fiebre aftosa obliga a sacrificar muchos hatos en Galloway"
+        }
       ],
       "status": "common",
       "wp": 21,
-      "wiki": { "en": "Galloway cattle", "es": "Galloway cattle" }
+      "wiki": {
+        "en": "Galloway cattle",
+        "es": "Galloway cattle"
+      }
     },
     {
       "id": "belted-galloway",
       "qid": "Q816198",
-      "name": { "en": "Belted Galloway", "es": "Belted Galloway" },
-      "aka": { "en": ["Beltie"], "es": ["Galloway de cinturón"] },
+      "img": "Belted Galloway cow J4.jpg",
+      "name": {
+        "en": "Belted Galloway",
+        "es": "Belted Galloway"
+      },
+      "aka": {
+        "en": [
+          "Beltie"
+        ],
+        "es": [
+          "Galloway de cinturón"
+        ]
+      },
       "type": "heritage",
-      "at": [-4.18, 54.88],
-      "place": { "en": "Galloway, south-west Scotland", "es": "Galloway, suroeste de Escocia" },
+      "at": [
+        -4.18,
+        54.88
+      ],
+      "place": {
+        "en": "Galloway, south-west Scotland",
+        "es": "Galloway, suroeste de Escocia"
+      },
       "country": "GBR",
       "from": 1921,
-      "when": { "en": "1700s–1921", "es": "Del siglo XVIII a 1921" },
-      "bredFor": { "en": "Beef from hill and coastal grazing", "es": "Carne en pastos de monte y de costa" },
-      "parents": ["galloway"],
+      "when": {
+        "en": "1700s–1921",
+        "es": "Del siglo XVIII a 1921"
+      },
+      "bredFor": {
+        "en": "Beef from hill and coastal grazing",
+        "es": "Carne en pastos de monte y de costa"
+      },
+      "parents": [
+        "galloway"
+      ],
       "ancestry": {
         "en": "Galloway cattle with a white belt; a cross with Dutch Lakenvelder cattle is often suggested but not proven",
         "es": "Ganado Galloway con una faja blanca; se suele proponer un cruce con el ganado Lakenvelder holandés, sin pruebas"
@@ -323,24 +675,55 @@
         "es": "La faja no está fijada: algunos terneros nacen sin ella o con ella cortada. Antes raza de trabajo de monte, hoy la quieren pequeños granjeros, parques y reservas naturales, y su aspecto llamativo la hizo popular en Estados Unidos. Además de negros hay Belted pardos y rojos."
       },
       "moments": [
-        { "year": 1921, "en": "The Belted Galloway Cattle Society is founded", "es": "Se funda la Belted Galloway Cattle Society" }
+        {
+          "year": 1921,
+          "en": "The Belted Galloway Cattle Society is founded",
+          "es": "Se funda la Belted Galloway Cattle Society"
+        }
       ],
       "status": "rare",
       "wp": 11,
-      "wiki": { "en": "Belted Galloway", "es": "Belted Galloway" }
+      "wiki": {
+        "en": "Belted Galloway",
+        "es": "Belted Galloway"
+      }
     },
     {
       "id": "english-longhorn",
       "qid": "Q3259108",
-      "name": { "en": "English Longhorn", "es": "Longhorn inglés" },
-      "aka": { "en": ["Longhorn", "Lancashire"], "es": ["Longhorn"] },
+      "img": "English Longhorn cow and calf.jpg",
+      "name": {
+        "en": "English Longhorn",
+        "es": "Longhorn inglés"
+      },
+      "aka": {
+        "en": [
+          "Longhorn",
+          "Lancashire"
+        ],
+        "es": [
+          "Longhorn"
+        ]
+      },
       "type": "heritage",
-      "at": [-1.236, 52.79],
-      "place": { "en": "Dishley, Leicestershire, England", "es": "Dishley, Leicestershire, Inglaterra" },
+      "at": [
+        -1.236,
+        52.79
+      ],
+      "place": {
+        "en": "Dishley, Leicestershire, England",
+        "es": "Dishley, Leicestershire, Inglaterra"
+      },
       "country": "GBR",
       "from": 1760,
-      "when": { "en": "1760s–1790s", "es": "De la década de 1760 a la de 1790" },
-      "bredFor": { "en": "Beef and tallow, milk and draught", "es": "Carne y sebo, leche y tiro" },
+      "when": {
+        "en": "1760s–1790s",
+        "es": "De la década de 1760 a la de 1790"
+      },
+      "bredFor": {
+        "en": "Beef and tallow, milk and draught",
+        "es": "Carne y sebo, leche y tiro"
+      },
       "ancestry": {
         "en": "The longhorned cattle of the Midlands, Lancashire and the north of England",
         "es": "El ganado de cuernos largos de los Midlands, Lancashire y el norte de Inglaterra"
@@ -354,24 +737,55 @@
         "es": "El Shorthorn pronto lo superó en carne y leche, y en los años setenta quedaban pocos hatos; fue de las primeras razas que ayudó el Rare Breeds Survival Trust. Hoy es una raza de carne de parques y pastoreo de conservación, atigrada, con una línea blanca en el lomo y cuernos largos curvados hacia abajo junto a la cara."
       },
       "moments": [
-        { "year": 1973, "en": "The Rare Breeds Survival Trust is founded, with the Longhorn among its breeds at risk", "es": "Se funda el Rare Breeds Survival Trust, con el Longhorn entre las razas en riesgo" }
+        {
+          "year": 1973,
+          "en": "The Rare Breeds Survival Trust is founded, with the Longhorn among its breeds at risk",
+          "es": "Se funda el Rare Breeds Survival Trust, con el Longhorn entre las razas en riesgo"
+        }
       ],
       "status": "revived",
       "wp": 10,
-      "wiki": { "en": "English Longhorn", "es": "Longhorn (raza bovina)" }
+      "wiki": {
+        "en": "English Longhorn",
+        "es": "Longhorn (raza bovina)"
+      }
     },
     {
       "id": "north-devon",
       "qid": "Q3025525",
-      "name": { "en": "North Devon", "es": "North Devon" },
-      "aka": { "en": ["Devon", "Red Ruby"], "es": ["Devon"] },
+      "img": "Devon Bull . p33 . Brett's Colonists' Guide 1883.tif",
+      "name": {
+        "en": "North Devon",
+        "es": "North Devon"
+      },
+      "aka": {
+        "en": [
+          "Devon",
+          "Red Ruby"
+        ],
+        "es": [
+          "Devon"
+        ]
+      },
       "type": "beef",
-      "at": [-3.72, 51.03],
-      "place": { "en": "Molland, on the edge of Exmoor, north Devon, England", "es": "Molland, al borde de Exmoor, norte de Devon, Inglaterra" },
+      "at": [
+        -3.72,
+        51.03
+      ],
+      "place": {
+        "en": "Molland, on the edge of Exmoor, north Devon, England",
+        "es": "Molland, al borde de Exmoor, norte de Devon, Inglaterra"
+      },
       "country": "GBR",
       "from": 1851,
-      "when": { "en": "1790s–1850s", "es": "De la década de 1790 a la de 1850" },
-      "bredFor": { "en": "Draught oxen and beef from grass", "es": "Bueyes de tiro y carne a pasto" },
+      "when": {
+        "en": "1790s–1850s",
+        "es": "De la década de 1790 a la de 1850"
+      },
+      "bredFor": {
+        "en": "Draught oxen and beef from grass",
+        "es": "Bueyes de tiro y carne a pasto"
+      },
       "ancestry": {
         "en": "The deep red cattle of north Devon and west Somerset",
         "es": "El ganado rojo oscuro del norte de Devon y el oeste de Somerset"
@@ -385,23 +799,46 @@
         "es": "Su pasado de trabajo le dio un carácter tranquilo; los bueyes Devon araban en Inglaterra y en la América colonial. Con los tractores y las razas continentales se volvió una raza de carne que engorda solo con pasto. El American Milking Devon desciende del viejo tipo de trabajo."
       },
       "moments": [
-        { "year": 1851, "en": "The Devon herd book begins", "es": "Comienza el libro genealógico Devon" }
+        {
+          "year": 1851,
+          "en": "The Devon herd book begins",
+          "es": "Comienza el libro genealógico Devon"
+        }
       ],
       "status": "rare",
       "wp": 9,
-      "wiki": { "en": "North Devon cattle", "es": "" }
+      "wiki": {
+        "en": "North Devon cattle",
+        "es": ""
+      }
     },
     {
       "id": "kerry",
       "qid": "Q3195492",
-      "name": { "en": "Kerry", "es": "Kerry" },
+      "img": "Irishbull.jpg",
+      "name": {
+        "en": "Kerry",
+        "es": "Kerry"
+      },
       "type": "heritage",
-      "at": [-9.51, 52.06],
-      "place": { "en": "County Kerry, south-west Ireland", "es": "Condado de Kerry, suroeste de Irlanda" },
+      "at": [
+        -9.51,
+        52.06
+      ],
+      "place": {
+        "en": "County Kerry, south-west Ireland",
+        "es": "Condado de Kerry, suroeste de Irlanda"
+      },
       "country": "IRL",
       "from": 1887,
-      "when": { "en": "Kept for centuries; herd book 1887", "es": "Criada durante siglos; libro genealógico en 1887" },
-      "bredFor": { "en": "Milk from poor mountain grazing", "es": "Leche de pastos pobres de montaña" },
+      "when": {
+        "en": "Kept for centuries; herd book 1887",
+        "es": "Criada durante siglos; libro genealógico en 1887"
+      },
+      "bredFor": {
+        "en": "Milk from poor mountain grazing",
+        "es": "Leche de pastos pobres de montaña"
+      },
       "ancestry": {
         "en": "The small black cattle of the mountains of south-west Ireland",
         "es": "El pequeño ganado negro de las montañas del suroeste de Irlanda"
@@ -415,25 +852,54 @@
         "es": "Las Frisonas y Holstein la reemplazaron en las lecherías irlandesas, y en 1983 solo quedaban unas 200 Kerry de pedigrí en el mundo. Criadores y ayudas la recuperaron, pero sigue siendo rara, criada para leche y carne en pequeñas granjas de Irlanda, Gran Bretaña y Norteamérica."
       },
       "moments": [
-        { "year": 1887, "en": "The Royal Dublin Society establishes a Kerry and Dexter herd book", "es": "La Royal Dublin Society establece un libro genealógico Kerry y Dexter" },
-        { "year": 1983, "en": "Only about 200 pedigree Kerry cattle are left", "es": "Solo quedan unas 200 vacas Kerry de pedigrí" }
+        {
+          "year": 1887,
+          "en": "The Royal Dublin Society establishes a Kerry and Dexter herd book",
+          "es": "La Royal Dublin Society establece un libro genealógico Kerry y Dexter"
+        },
+        {
+          "year": 1983,
+          "en": "Only about 200 pedigree Kerry cattle are left",
+          "es": "Solo quedan unas 200 vacas Kerry de pedigrí"
+        }
       ],
       "status": "vulnerable",
       "wp": 7,
-      "wiki": { "en": "Kerry cattle", "es": "" }
+      "wiki": {
+        "en": "Kerry cattle",
+        "es": ""
+      }
     },
     {
       "id": "dexter",
       "qid": "Q1207227",
-      "name": { "en": "Dexter", "es": "Dexter" },
+      "img": "Deyrah06.jpg",
+      "name": {
+        "en": "Dexter",
+        "es": "Dexter"
+      },
       "type": "heritage",
-      "at": [-10.15, 51.93],
-      "place": { "en": "South-west County Kerry, Ireland", "es": "Suroeste del condado de Kerry, Irlanda" },
+      "at": [
+        -10.15,
+        51.93
+      ],
+      "place": {
+        "en": "South-west County Kerry, Ireland",
+        "es": "Suroeste del condado de Kerry, Irlanda"
+      },
       "country": "IRL",
       "from": 1842,
-      "when": { "en": "Late 1700s–1880s", "es": "De fines del siglo XVIII a la década de 1880" },
-      "bredFor": { "en": "Milk and beef for small farms", "es": "Leche y carne para pequeñas granjas" },
-      "parents": ["kerry"],
+      "when": {
+        "en": "Late 1700s–1880s",
+        "es": "De fines del siglo XVIII a la década de 1880"
+      },
+      "bredFor": {
+        "en": "Milk and beef for small farms",
+        "es": "Leche y carne para pequeñas granjas"
+      },
+      "parents": [
+        "kerry"
+      ],
       "ancestry": {
         "en": "Short-legged, stout cattle of the Kerry type; a cross with the Devon has been suggested",
         "es": "Ganado robusto y de patas cortas del tipo Kerry; se ha propuesto un cruce con el Devon"
@@ -447,25 +913,55 @@
         "es": "Casi desapareció en Irlanda pero sobrevivió en hatos ingleses, y luego se extendió a pequeñas granjas de Gran Bretaña, Norteamérica y Australia. Algunas líneas de patas cortas llevan un gen de enanismo (condrodisplasia) que puede matar a los terneros; una prueba de ADN permite evitarlo."
       },
       "moments": [
-        { "year": 1842, "en": "David Low describes the short-legged Kerry cattle", "es": "David Low describe las vacas Kerry de patas cortas" },
-        { "year": 1887, "en": "Dexters enter the Royal Dublin Society’s herd book", "es": "Las Dexter entran en el libro genealógico de la Royal Dublin Society" }
+        {
+          "year": 1842,
+          "en": "David Low describes the short-legged Kerry cattle",
+          "es": "David Low describe las vacas Kerry de patas cortas"
+        },
+        {
+          "year": 1887,
+          "en": "Dexters enter the Royal Dublin Society’s herd book",
+          "es": "Las Dexter entran en el libro genealógico de la Royal Dublin Society"
+        }
       ],
       "status": "revived",
       "wp": 15,
-      "wiki": { "en": "Dexter cattle", "es": "" }
+      "wiki": {
+        "en": "Dexter cattle",
+        "es": ""
+      }
     },
     {
       "id": "luing",
       "qid": "Q1720712",
-      "name": { "en": "Luing", "es": "Luing" },
+      "img": "Luing Cattle.jpg",
+      "name": {
+        "en": "Luing",
+        "es": "Luing"
+      },
       "type": "beef",
-      "at": [-5.64, 56.23],
-      "place": { "en": "The isle of Luing, Argyll, Scotland", "es": "La isla de Luing, Argyll, Escocia" },
+      "at": [
+        -5.64,
+        56.23
+      ],
+      "place": {
+        "en": "The isle of Luing, Argyll, Scotland",
+        "es": "La isla de Luing, Argyll, Escocia"
+      },
       "country": "GBR",
       "from": 1947,
-      "when": { "en": "1947–1965", "es": "De 1947 a 1965" },
-      "bredFor": { "en": "Beef from hardy cows on hill and island farms", "es": "Carne de vacas rústicas en granjas de monte e isla" },
-      "parents": ["beef-shorthorn", "highland-cattle"],
+      "when": {
+        "en": "1947–1965",
+        "es": "De 1947 a 1965"
+      },
+      "bredFor": {
+        "en": "Beef from hardy cows on hill and island farms",
+        "es": "Carne de vacas rústicas en granjas de monte e isla"
+      },
+      "parents": [
+        "beef-shorthorn",
+        "highland-cattle"
+      ],
       "text": {
         "en": "The Cadzow brothers bought the small island of Luing, off Argyll, in 1947 and began breeding from crosses of Beef Shorthorn bulls and Highland cows, selecting the best and breeding them together. They wanted a cow as hardy as the Highland but faster-growing and easier to sell. In 1965 the British government recognised the Luing as a breed, one of the few made in Britain in the 1900s.",
         "es": "Los hermanos Cadzow compraron la pequeña isla de Luing, frente a Argyll, en 1947 y empezaron a criar a partir de cruces de toros Shorthorn de carne y vacas Highland, eligiendo los mejores y cruzándolos entre sí. Querían una vaca tan rústica como la Highland pero de crecimiento más rápido y más fácil de vender. En 1965 el gobierno británico reconoció la Luing como raza, una de las pocas creadas en Gran Bretaña en el siglo XX."
@@ -475,25 +971,57 @@
         "es": "Es una vaca roja o ruana, de pelo espeso, que inverna al aire libre en tierras pobres y se cruza con toros continentales para terneros de carne. Sus hatos llegaron de los montes escoceses a Canadá y Nueva Zelanda."
       },
       "moments": [
-        { "year": 1947, "en": "The Cadzow brothers buy the isle of Luing", "es": "Los hermanos Cadzow compran la isla de Luing" },
-        { "year": 1965, "en": "The government recognises the Luing as a breed", "es": "El gobierno reconoce la Luing como raza" }
+        {
+          "year": 1947,
+          "en": "The Cadzow brothers buy the isle of Luing",
+          "es": "Los hermanos Cadzow compran la isla de Luing"
+        },
+        {
+          "year": 1965,
+          "en": "The government recognises the Luing as a breed",
+          "es": "El gobierno reconoce la Luing como raza"
+        }
       ],
       "status": "rare",
       "wp": 7,
-      "wiki": { "en": "Luing cattle", "es": "" }
+      "wiki": {
+        "en": "Luing cattle",
+        "es": ""
+      }
     },
     {
       "id": "red-poll",
       "qid": "Q1479180",
-      "name": { "en": "Red Poll", "es": "Red Poll" },
-      "aka": { "en": ["Red Polled"], "es": [] },
+      "img": "Red Poll Cambridge.jpg",
+      "name": {
+        "en": "Red Poll",
+        "es": "Red Poll"
+      },
+      "aka": {
+        "en": [
+          "Red Polled"
+        ],
+        "es": []
+      },
       "type": "dual",
-      "at": [1.1, 52.6],
-      "place": { "en": "Norfolk and Suffolk, East Anglia, England", "es": "Norfolk y Suffolk, East Anglia, Inglaterra" },
+      "at": [
+        1.1,
+        52.6
+      ],
+      "place": {
+        "en": "Norfolk and Suffolk, East Anglia, England",
+        "es": "Norfolk y Suffolk, East Anglia, Inglaterra"
+      },
       "country": "GBR",
       "from": 1874,
-      "when": { "en": "Early 1800s–1880s", "es": "De principios del siglo XIX a la década de 1880" },
-      "bredFor": { "en": "Milk and beef on East Anglian farms", "es": "Leche y carne en las granjas de East Anglia" },
+      "when": {
+        "en": "Early 1800s–1880s",
+        "es": "De principios del siglo XIX a la década de 1880"
+      },
+      "bredFor": {
+        "en": "Milk and beef on East Anglian farms",
+        "es": "Leche y carne en las granjas de East Anglia"
+      },
       "ancestry": {
         "en": "The horned, beefy Norfolk Red crossed with the hornless, milky Suffolk Dun",
         "es": "El Norfolk Red, con cuernos y de carne, cruzado con el Suffolk Dun, sin cuernos y lechero"
@@ -507,25 +1035,57 @@
         "es": "Antes vaca lechera común en el este de Inglaterra, perdió terreno ante razas especializadas de leche y de carne y se volvió rara en Gran Bretaña. Sobrevive como vaca de cría para carne, dócil y longeva, y en el Caribe sus genes ayudaron a formar el Senepol y el Jamaica Red."
       },
       "moments": [
-        { "year": 1874, "en": "Henry Euren’s first Red Poll herd book", "es": "Primer libro genealógico Red Poll, de Henry Euren" },
-        { "year": 1888, "en": "The Red Polled Cattle Society is formed", "es": "Se forma la Red Polled Cattle Society" }
+        {
+          "year": 1874,
+          "en": "Henry Euren’s first Red Poll herd book",
+          "es": "Primer libro genealógico Red Poll, de Henry Euren"
+        },
+        {
+          "year": 1888,
+          "en": "The Red Polled Cattle Society is formed",
+          "es": "Se forma la Red Polled Cattle Society"
+        }
       ],
       "status": "rare",
       "wp": 7,
-      "wiki": { "en": "Red Poll", "es": "Red Poll" }
+      "wiki": {
+        "en": "Red Poll",
+        "es": "Red Poll"
+      }
     },
     {
       "id": "sussex-cattle",
       "qid": "Q2157691",
-      "name": { "en": "Sussex", "es": "Sussex" },
-      "aka": { "en": ["Sussex cattle"], "es": [] },
+      "img": "Sussex cow 3.JPG",
+      "name": {
+        "en": "Sussex",
+        "es": "Sussex"
+      },
+      "aka": {
+        "en": [
+          "Sussex cattle"
+        ],
+        "es": []
+      },
       "type": "beef",
-      "at": [0.26, 50.97],
-      "place": { "en": "The Weald of Sussex and Kent, England", "es": "El Weald de Sussex y Kent, Inglaterra" },
+      "at": [
+        0.26,
+        50.97
+      ],
+      "place": {
+        "en": "The Weald of Sussex and Kent, England",
+        "es": "El Weald de Sussex y Kent, Inglaterra"
+      },
       "country": "GBR",
       "from": 1879,
-      "when": { "en": "1700s–1870s", "es": "Del siglo XVIII a la década de 1870" },
-      "bredFor": { "en": "Pulling ploughs on heavy clay, then beef", "es": "Tirar del arado en suelos de arcilla y luego carne" },
+      "when": {
+        "en": "1700s–1870s",
+        "es": "Del siglo XVIII a la década de 1870"
+      },
+      "bredFor": {
+        "en": "Pulling ploughs on heavy clay, then beef",
+        "es": "Tirar del arado en suelos de arcilla y luego carne"
+      },
       "ancestry": {
         "en": "The red draught cattle of the Weald, probably related to the Devon",
         "es": "El ganado rojo de tiro del Weald, probablemente emparentado con el Devon"
@@ -540,20 +1100,46 @@
       },
       "status": "rare",
       "wp": 7,
-      "wiki": { "en": "Sussex cattle", "es": "" }
+      "wiki": {
+        "en": "Sussex cattle",
+        "es": ""
+      }
     },
     {
       "id": "welsh-black",
       "qid": "Q634352",
-      "name": { "en": "Welsh Black", "es": "Welsh Black" },
-      "aka": { "en": ["Welsh Black cattle"], "es": ["Negro galés"] },
+      "img": "Welsh Black Cattle Aberdare Blog.jpg",
+      "name": {
+        "en": "Welsh Black",
+        "es": "Welsh Black"
+      },
+      "aka": {
+        "en": [
+          "Welsh Black cattle"
+        ],
+        "es": [
+          "Negro galés"
+        ]
+      },
       "type": "beef",
-      "at": [-3.95, 52.45],
-      "place": { "en": "Wales, from Anglesey to Pembrokeshire", "es": "Gales, de Anglesey a Pembrokeshire" },
+      "at": [
+        -3.95,
+        52.45
+      ],
+      "place": {
+        "en": "Wales, from Anglesey to Pembrokeshire",
+        "es": "Gales, de Anglesey a Pembrokeshire"
+      },
       "country": "GBR",
       "from": 1874,
-      "when": { "en": "1700s–1904", "es": "Del siglo XVIII a 1904" },
-      "bredFor": { "en": "Beef and milk from the Welsh hills", "es": "Carne y leche de los montes de Gales" },
+      "when": {
+        "en": "1700s–1904",
+        "es": "Del siglo XVIII a 1904"
+      },
+      "bredFor": {
+        "en": "Beef and milk from the Welsh hills",
+        "es": "Carne y leche de los montes de Gales"
+      },
       "ancestry": {
         "en": "The black cattle of Wales: the stocky North Wales and Anglesey type and the milkier Castlemartin type of Pembrokeshire",
         "es": "El ganado negro de Gales: el tipo robusto del norte y de Anglesey y el tipo más lechero de Castlemartin, en Pembrokeshire"
@@ -567,24 +1153,52 @@
         "es": "De vaca de doble propósito que daba leche, mantequilla y carne pasó a ser una rústica raza de cría para carne que puede vivir en los montes todo el año. Su número cayó en los años setenta pero se recuperó; algunos hatos ya son mochos, y también se cría en Norteamérica y Australia."
       },
       "moments": [
-        { "year": 1904, "en": "The Welsh Black Cattle Society joins the north and south herd books", "es": "La Welsh Black Cattle Society une los libros del norte y del sur" }
+        {
+          "year": 1904,
+          "en": "The Welsh Black Cattle Society joins the north and south herd books",
+          "es": "La Welsh Black Cattle Society une los libros del norte y del sur"
+        }
       ],
       "status": "common",
       "wp": 7,
-      "wiki": { "en": "Welsh Black cattle", "es": "" }
+      "wiki": {
+        "en": "Welsh Black cattle",
+        "es": ""
+      }
     },
     {
       "id": "white-park",
       "qid": "Q2566954",
-      "name": { "en": "White Park", "es": "White Park" },
-      "aka": { "en": ["Ancient White Park"], "es": [] },
+      "img": "Chatelherault Country Park - geograph.org.uk - 434953.jpg",
+      "name": {
+        "en": "White Park",
+        "es": "White Park"
+      },
+      "aka": {
+        "en": [
+          "Ancient White Park"
+        ],
+        "es": []
+      },
       "type": "heritage",
-      "at": [-4.02, 51.88],
-      "place": { "en": "Dinefwr (Dynevor) Park, Carmarthenshire, Wales, and other old parks", "es": "Parque de Dinefwr (Dynevor), Carmarthenshire, Gales, y otros parques antiguos" },
+      "at": [
+        -4.02,
+        51.88
+      ],
+      "place": {
+        "en": "Dinefwr (Dynevor) Park, Carmarthenshire, Wales, and other old parks",
+        "es": "Parque de Dinefwr (Dynevor), Carmarthenshire, Gales, y otros parques antiguos"
+      },
       "country": "GBR",
       "from": 1918,
-      "when": { "en": "Middle Ages–1918", "es": "De la Edad Media a 1918" },
-      "bredFor": { "en": "Beef, and an ornament of noble parks", "es": "Carne y adorno de parques nobles" },
+      "when": {
+        "en": "Middle Ages–1918",
+        "es": "De la Edad Media a 1918"
+      },
+      "bredFor": {
+        "en": "Beef, and an ornament of noble parks",
+        "es": "Carne y adorno de parques nobles"
+      },
       "ancestry": {
         "en": "White cattle with black or red ears and muzzles, kept half-wild in the parks of great estates",
         "es": "Ganado blanco de orejas y hocico negros o rojos, criado semisalvaje en los parques de grandes fincas"
@@ -598,25 +1212,57 @@
         "es": "Casi todas las manadas de parque desaparecieron; en 1940 se enviaron algunos animales a Norteamérica para salvarlos de la guerra, y en los años sesenta quedaban pocas en Gran Bretaña. El Rare Breeds Survival Trust la apoyó desde los setenta. El ADN la une a otras razas británicas antiguas, no a Chillingham."
       },
       "moments": [
-        { "year": 1918, "en": "The Park Cattle Society is formed", "es": "Se forma la Park Cattle Society" },
-        { "year": 1940, "en": "Some White Park cattle are shipped to North America for safety", "es": "Se envían algunos White Park a Norteamérica para protegerlos" }
+        {
+          "year": 1918,
+          "en": "The Park Cattle Society is formed",
+          "es": "Se forma la Park Cattle Society"
+        },
+        {
+          "year": 1940,
+          "en": "Some White Park cattle are shipped to North America for safety",
+          "es": "Se envían algunos White Park a Norteamérica para protegerlos"
+        }
       ],
       "status": "vulnerable",
       "wp": 7,
-      "wiki": { "en": "White Park cattle", "es": "" }
+      "wiki": {
+        "en": "White Park cattle",
+        "es": ""
+      }
     },
     {
       "id": "glamorgan",
       "qid": "Q522793",
-      "name": { "en": "Glamorgan", "es": "Glamorgan" },
-      "aka": { "en": ["Glamorgan cattle"], "es": [] },
+      "img": "Da morgannwgbach.jpg",
+      "name": {
+        "en": "Glamorgan",
+        "es": "Glamorgan"
+      },
+      "aka": {
+        "en": [
+          "Glamorgan cattle"
+        ],
+        "es": []
+      },
       "type": "heritage",
-      "at": [-3.45, 51.45],
-      "place": { "en": "The Vale of Glamorgan, south Wales", "es": "El valle de Glamorgan, sur de Gales" },
+      "at": [
+        -3.45,
+        51.45
+      ],
+      "place": {
+        "en": "The Vale of Glamorgan, south Wales",
+        "es": "El valle de Glamorgan, sur de Gales"
+      },
       "country": "GBR",
       "from": 1790,
-      "when": { "en": "1700s", "es": "Siglo XVIII" },
-      "bredFor": { "en": "Milk, beef and the plough on lowland Welsh farms", "es": "Leche, carne y arado en las granjas de llanura de Gales" },
+      "when": {
+        "en": "1700s",
+        "es": "Siglo XVIII"
+      },
+      "bredFor": {
+        "en": "Milk, beef and the plough on lowland Welsh farms",
+        "es": "Leche, carne y arado en las granjas de llanura de Gales"
+      },
       "ancestry": {
         "en": "Native cattle of south Wales, dark red or brown with a white line along the back",
         "es": "Ganado nativo del sur de Gales, rojo oscuro o pardo, con una línea blanca en el lomo"
@@ -630,24 +1276,52 @@
         "es": "En 1979 salió a la venta en East Sussex un hato que se decía que incluía vacas Glamorgan; el consejo de West Glamorgan las compró para el parque de Margam, donde se reconstruye la raza. No se sabe cuán puras son, porque el hato tenía también ganado Gloucester y Pembroke."
       },
       "moments": [
-        { "year": 1979, "en": "A remnant herd is bought for Margam Country Park", "es": "Se compra un hato superviviente para el parque de Margam" }
+        {
+          "year": 1979,
+          "en": "A remnant herd is bought for Margam Country Park",
+          "es": "Se compra un hato superviviente para el parque de Margam"
+        }
       ],
       "status": "revived",
       "wp": 6,
-      "wiki": { "en": "Glamorgan cattle", "es": "" }
+      "wiki": {
+        "en": "Glamorgan cattle",
+        "es": ""
+      }
     },
     {
       "id": "irish-moiled",
       "qid": "Q1672866",
-      "name": { "en": "Irish Moiled", "es": "Irish Moiled" },
-      "aka": { "en": ["Moiled"], "es": [] },
+      "img": "Irish moiled.jpg",
+      "name": {
+        "en": "Irish Moiled",
+        "es": "Irish Moiled"
+      },
+      "aka": {
+        "en": [
+          "Moiled"
+        ],
+        "es": []
+      },
       "type": "heritage",
-      "at": [-6.95, 54.6],
-      "place": { "en": "Ulster, Northern Ireland", "es": "Úlster, Irlanda del Norte" },
+      "at": [
+        -6.95,
+        54.6
+      ],
+      "place": {
+        "en": "Ulster, Northern Ireland",
+        "es": "Úlster, Irlanda del Norte"
+      },
       "country": "GBR",
       "from": 1926,
-      "when": { "en": "An old Irish type; society 1926", "es": "Tipo irlandés antiguo; sociedad en 1926" },
-      "bredFor": { "en": "Milk and beef on small farms", "es": "Leche y carne en pequeñas granjas" },
+      "when": {
+        "en": "An old Irish type; society 1926",
+        "es": "Tipo irlandés antiguo; sociedad en 1926"
+      },
+      "bredFor": {
+        "en": "Milk and beef on small farms",
+        "es": "Leche y carne en pequeñas granjas"
+      },
       "ancestry": {
         "en": "The hornless native cattle once found across Ireland",
         "es": "El ganado nativo sin cuernos que antes había en toda Irlanda"
@@ -661,26 +1335,62 @@
         "es": "Las razas especializadas de leche y carne la desplazaron; la sociedad se disolvió en 1966 y en los años setenta quedaban menos de 30 hembras. Unos pocos granjeros del Úlster la mantuvieron, la sociedad renació en 1982 y la raza ha crecido desde entonces, aunque sigue en riesgo."
       },
       "moments": [
-        { "year": 1926, "en": "The Irish Moiled Cattle Society is formed", "es": "Se forma la Irish Moiled Cattle Society" },
-        { "year": 1966, "en": "The society is disbanded as numbers fall", "es": "La sociedad se disuelve al caer el número de animales" },
-        { "year": 1982, "en": "The society is revived", "es": "La sociedad renace" }
+        {
+          "year": 1926,
+          "en": "The Irish Moiled Cattle Society is formed",
+          "es": "Se forma la Irish Moiled Cattle Society"
+        },
+        {
+          "year": 1966,
+          "en": "The society is disbanded as numbers fall",
+          "es": "La sociedad se disuelve al caer el número de animales"
+        },
+        {
+          "year": 1982,
+          "en": "The society is revived",
+          "es": "La sociedad renace"
+        }
       ],
       "status": "vulnerable",
       "wp": 6,
-      "wiki": { "en": "Irish Moiled", "es": "Irish Moiled" }
+      "wiki": {
+        "en": "Irish Moiled",
+        "es": "Irish Moiled"
+      }
     },
     {
       "id": "south-devon",
       "qid": "Q641951",
-      "name": { "en": "South Devon", "es": "South Devon" },
-      "aka": { "en": ["South Hams"], "es": [] },
+      "img": "South devon bull.jpg",
+      "name": {
+        "en": "South Devon",
+        "es": "South Devon"
+      },
+      "aka": {
+        "en": [
+          "South Hams"
+        ],
+        "es": []
+      },
       "type": "beef",
-      "at": [-3.78, 50.32],
-      "place": { "en": "The South Hams, south Devon, England", "es": "South Hams, sur de Devon, Inglaterra" },
+      "at": [
+        -3.78,
+        50.32
+      ],
+      "place": {
+        "en": "The South Hams, south Devon, England",
+        "es": "South Hams, sur de Devon, Inglaterra"
+      },
       "country": "GBR",
       "from": 1891,
-      "when": { "en": "1700s–1891", "es": "Del siglo XVIII a 1891" },
-      "bredFor": { "en": "Beef, and once milk for clotted cream", "es": "Carne y, antes, leche para crema cuajada" },
+      "when": {
+        "en": "1700s–1891",
+        "es": "Del siglo XVIII a 1891"
+      },
+      "bredFor": {
+        "en": "Beef, and once milk for clotted cream",
+        "es": "Carne y, antes, leche para crema cuajada"
+      },
       "ancestry": {
         "en": "The big light red cattle of the South Hams; links to Normandy or Guernsey cattle are suggested but not proven",
         "es": "El gran ganado rojo claro de South Hams; se proponen lazos con ganado de Normandía o Guernsey, sin pruebas"
@@ -694,24 +1404,52 @@
         "es": "Es la más grande de las razas nativas británicas. Tras la Segunda Guerra Mundial casi todas las granjas dejaron de ordeñarla y se volvió una raza de carne, apreciada por su carácter tranquilo y su rápido crecimiento a pasto."
       },
       "moments": [
-        { "year": 1891, "en": "The South Devon Herd Book Society is founded", "es": "Se funda la South Devon Herd Book Society" }
+        {
+          "year": 1891,
+          "en": "The South Devon Herd Book Society is founded",
+          "es": "Se funda la South Devon Herd Book Society"
+        }
       ],
       "status": "common",
       "wp": 6,
-      "wiki": { "en": "South Devon cattle", "es": "" }
+      "wiki": {
+        "en": "South Devon cattle",
+        "es": ""
+      }
     },
     {
       "id": "chillingham-cattle",
-      "qid": null,
-      "name": { "en": "Chillingham cattle", "es": "Ganado de Chillingham" },
-      "aka": { "en": ["Chillingham wild cattle"], "es": [] },
+      "qid": "Q587003",
+      "img": "Chillingham Bull - geograph.org.uk - 223440.jpg",
+      "name": {
+        "en": "Chillingham cattle",
+        "es": "Ganado de Chillingham"
+      },
+      "aka": {
+        "en": [
+          "Chillingham wild cattle"
+        ],
+        "es": []
+      },
       "type": "heritage",
-      "at": [-1.905, 55.526],
-      "place": { "en": "Chillingham Park, Northumberland, England", "es": "Parque de Chillingham, Northumberland, Inglaterra" },
+      "at": [
+        -1.905,
+        55.526
+      ],
+      "place": {
+        "en": "Chillingham Park, Northumberland, England",
+        "es": "Parque de Chillingham, Northumberland, Inglaterra"
+      },
       "country": "GBR",
       "from": 1600,
-      "when": { "en": "Recorded since the 1600s; said to be older", "es": "Registrado desde el siglo XVII; se dice que es más antiguo" },
-      "bredFor": { "en": "Kept as a half-wild herd in a castle park", "es": "Se mantiene como manada semisalvaje en el parque de un castillo" },
+      "when": {
+        "en": "Recorded since the 1600s; said to be older",
+        "es": "Registrado desde el siglo XVII; se dice que es más antiguo"
+      },
+      "bredFor": {
+        "en": "Kept as a half-wild herd in a castle park",
+        "es": "Se mantiene como manada semisalvaje en el parque de un castillo"
+      },
       "ancestry": {
         "en": "White cattle with red ears, shut in the park of Chillingham Castle; their origin is unknown",
         "es": "Ganado blanco de orejas rojas, encerrado en el parque del castillo de Chillingham; su origen es desconocido"
@@ -725,26 +1463,60 @@
         "es": "El ADN casi no muestra variación genética tras siglos de consanguinidad, y aun así la manada sigue sana. El duro invierno de 1947 dejó solo 13 animales; en los años setenta se creó una manada de reserva en Escocia, y la fiebre aftosa estuvo cerca en 1967 y 2001. Hoy son unos 100."
       },
       "moments": [
-        { "year": 1947, "en": "A hard winter leaves only 13 animals", "es": "Un invierno duro deja solo 13 animales" },
-        { "year": 2001, "en": "Foot-and-mouth disease comes close to the park", "es": "La fiebre aftosa llega cerca del parque" }
+        {
+          "year": 1947,
+          "en": "A hard winter leaves only 13 animals",
+          "es": "Un invierno duro deja solo 13 animales"
+        },
+        {
+          "year": 2001,
+          "en": "Foot-and-mouth disease comes close to the park",
+          "es": "La fiebre aftosa llega cerca del parque"
+        }
       ],
       "status": "vulnerable",
-      "wp": 0,
-      "wiki": { "en": "Chillingham cattle", "es": "" }
+      "wp": 5,
+      "wiki": {
+        "en": "Chillingham cattle",
+        "es": ""
+      }
     },
     {
       "id": "lincoln-red",
-      "qid": null,
-      "name": { "en": "Lincoln Red", "es": "Lincoln Red" },
-      "aka": { "en": ["Lincolnshire Red Shorthorn"], "es": [] },
+      "qid": "Q3241313",
+      "img": "Lincoln Reds - geograph.org.uk - 432106.jpg",
+      "name": {
+        "en": "Lincoln Red",
+        "es": "Lincoln Red"
+      },
+      "aka": {
+        "en": [
+          "Lincolnshire Red Shorthorn"
+        ],
+        "es": []
+      },
       "type": "beef",
-      "at": [-0.54, 53.23],
-      "place": { "en": "Lincolnshire, England", "es": "Lincolnshire, Inglaterra" },
+      "at": [
+        -0.54,
+        53.23
+      ],
+      "place": {
+        "en": "Lincolnshire, England",
+        "es": "Lincolnshire, Inglaterra"
+      },
       "country": "GBR",
       "from": 1895,
-      "when": { "en": "Late 1700s–1895", "es": "De fines del siglo XVIII a 1895" },
-      "bredFor": { "en": "Beef and milk on big arable farms, now beef", "es": "Carne y leche en grandes granjas de cultivo, hoy carne" },
-      "parents": ["shorthorn"],
+      "when": {
+        "en": "Late 1700s–1895",
+        "es": "De fines del siglo XVIII a 1895"
+      },
+      "bredFor": {
+        "en": "Beef and milk on big arable farms, now beef",
+        "es": "Carne y leche en grandes granjas de cultivo, hoy carne"
+      },
+      "parents": [
+        "shorthorn"
+      ],
       "ancestry": {
         "en": "The big red working cattle of Lincolnshire, crossed with Shorthorns from the late 1700s",
         "es": "El gran ganado rojo de trabajo de Lincolnshire, cruzado con Shorthorn desde fines del siglo XVIII"
@@ -758,20 +1530,39 @@
         "es": "A mediados del siglo XX los criadores la convirtieron en raza de carne, crearon una línea sin cuernos y abreviaron su nombre a Lincoln Red. Después muchos hatos recibieron sangre continental, y la “Original Population”, sin mezcla, es hoy rara."
       },
       "status": "rare",
-      "wp": 0,
-      "wiki": { "en": "Lincoln Red", "es": "" }
+      "wp": 3,
+      "wiki": {
+        "en": "Lincoln Red",
+        "es": ""
+      }
     },
     {
       "id": "guernsey",
       "qid": "Q890780",
-      "name": { "en": "Guernsey", "es": "Guernsey" },
+      "img": "Guernsey cattle.jpg",
+      "name": {
+        "en": "Guernsey",
+        "es": "Guernsey"
+      },
       "type": "dairy",
-      "at": [-2.575, 49.455],
-      "place": { "en": "The island of Guernsey, Channel Islands", "es": "La isla de Guernsey, islas del Canal" },
+      "at": [
+        -2.575,
+        49.455
+      ],
+      "place": {
+        "en": "The island of Guernsey, Channel Islands",
+        "es": "La isla de Guernsey, islas del Canal"
+      },
       "country": "GGY",
       "from": 1877,
-      "when": { "en": "1700s–1870s", "es": "Del siglo XVIII a la década de 1870" },
-      "bredFor": { "en": "Rich golden milk for butter", "es": "Leche rica y dorada para mantequilla" },
+      "when": {
+        "en": "1700s–1870s",
+        "es": "Del siglo XVIII a la década de 1870"
+      },
+      "bredFor": {
+        "en": "Rich golden milk for butter",
+        "es": "Leche rica y dorada para mantequilla"
+      },
       "ancestry": {
         "en": "Cattle of the island, said to come from Norman and Breton cattle (the Isigny and the Froment du Léon)",
         "es": "Ganado de la isla, que se dice viene de ganado normando y bretón (el Isigny y el Froment du Léon)"
@@ -785,25 +1576,56 @@
         "es": "Da una leche amarilla, “dorada”, rica en grasa y betacaroteno, pero menos que la Holstein, y su número cayó a fines del siglo XX, sobre todo en Estados Unidos. La isla sigue cerrada al ganado vivo de fuera, y pequeños hatos la mantienen en Gran Bretaña, América y el sur de África."
       },
       "moments": [
-        { "year": 1877, "en": "The American Guernsey Cattle Club is founded", "es": "Se funda el American Guernsey Cattle Club" },
-        { "year": 1884, "en": "The English Guernsey Cattle Society is founded", "es": "Se funda la English Guernsey Cattle Society" }
+        {
+          "year": 1877,
+          "en": "The American Guernsey Cattle Club is founded",
+          "es": "Se funda el American Guernsey Cattle Club"
+        },
+        {
+          "year": 1884,
+          "en": "The English Guernsey Cattle Society is founded",
+          "es": "Se funda la English Guernsey Cattle Society"
+        }
       ],
       "status": "common",
       "wp": 19,
-      "wiki": { "en": "Guernsey cattle", "es": "Guernsey (raza bovina)" }
+      "wiki": {
+        "en": "Guernsey cattle",
+        "es": "Guernsey (raza bovina)"
+      }
     },
     {
       "id": "gloucester",
       "qid": null,
-      "name": { "en": "Gloucester", "es": "Gloucester" },
-      "aka": { "en": ["Gloucester cattle"], "es": [] },
+      "name": {
+        "en": "Gloucester",
+        "es": "Gloucester"
+      },
+      "aka": {
+        "en": [
+          "Gloucester cattle"
+        ],
+        "es": []
+      },
       "type": "heritage",
-      "at": [-2.46, 51.69],
-      "place": { "en": "The Vale of Berkeley and the Severn vale, Gloucestershire, England", "es": "El valle de Berkeley y el valle del Severn, Gloucestershire, Inglaterra" },
+      "at": [
+        -2.46,
+        51.69
+      ],
+      "place": {
+        "en": "The Vale of Berkeley and the Severn vale, Gloucestershire, England",
+        "es": "El valle de Berkeley y el valle del Severn, Gloucestershire, Inglaterra"
+      },
       "country": "GBR",
       "from": 1700,
-      "when": { "en": "Known by the 1700s", "es": "Conocida ya en el siglo XVIII" },
-      "bredFor": { "en": "Milk for Single and Double Gloucester cheese", "es": "Leche para los quesos Single y Double Gloucester" },
+      "when": {
+        "en": "Known by the 1700s",
+        "es": "Conocida ya en el siglo XVIII"
+      },
+      "bredFor": {
+        "en": "Milk for Single and Double Gloucester cheese",
+        "es": "Leche para los quesos Single y Double Gloucester"
+      },
       "ancestry": {
         "en": "The native cattle of the Severn vale: dark mahogany with a white line along the back and a white tail",
         "es": "El ganado nativo del valle del Severn: caoba oscuro, con una línea blanca en el lomo y la cola blanca"
@@ -817,23 +1639,45 @@
         "es": "Los Shorthorn y luego las Frisonas la reemplazaron, y a comienzos de los años setenta solo quedaba un hato. Su sociedad renació en los setenta y su número ha crecido despacio, aunque sigue en la lista británica de razas en riesgo; algunos queseros vuelven a usar su leche para el Gloucester tradicional."
       },
       "moments": [
-        { "year": 1796, "en": "Jenner’s first smallpox vaccination uses cowpox from Blossom, a Gloucester cow", "es": "La primera vacuna de Jenner usa viruela bovina de Blossom, una vaca Gloucester" }
+        {
+          "year": 1796,
+          "en": "Jenner’s first smallpox vaccination uses cowpox from Blossom, a Gloucester cow",
+          "es": "La primera vacuna de Jenner usa viruela bovina de Blossom, una vaca Gloucester"
+        }
       ],
       "status": "vulnerable",
       "wp": 0,
-      "wiki": { "en": "Gloucester cattle", "es": "" }
+      "wiki": {
+        "en": "Gloucester cattle",
+        "es": ""
+      }
     },
     {
       "id": "british-white",
       "qid": null,
-      "name": { "en": "British White", "es": "British White" },
+      "name": {
+        "en": "British White",
+        "es": "British White"
+      },
       "type": "beef",
-      "at": [-2.41, 53.82],
-      "place": { "en": "Whalley and Gisburne Park, Lancashire, England", "es": "Whalley y el parque de Gisburne, Lancashire, Inglaterra" },
+      "at": [
+        -2.41,
+        53.82
+      ],
+      "place": {
+        "en": "Whalley and Gisburne Park, Lancashire, England",
+        "es": "Whalley y el parque de Gisburne, Lancashire, Inglaterra"
+      },
       "country": "GBR",
       "from": 1918,
-      "when": { "en": "1500s–1918", "es": "Del siglo XVI a 1918" },
-      "bredFor": { "en": "Beef, and once milk, from hornless park cattle", "es": "Carne y, antes, leche de ganado de parque sin cuernos" },
+      "when": {
+        "en": "1500s–1918",
+        "es": "Del siglo XVI a 1918"
+      },
+      "bredFor": {
+        "en": "Beef, and once milk, from hornless park cattle",
+        "es": "Carne y, antes, leche de ganado de parque sin cuernos"
+      },
       "ancestry": {
         "en": "Hornless white park cattle with black ears and muzzles, kept on estates in Lancashire, Cheshire and Norfolk",
         "es": "Ganado de parque blanco y sin cuernos, de orejas y hocico negros, criado en fincas de Lancashire, Cheshire y Norfolk"
@@ -847,11 +1691,18 @@
         "es": "De ganado de parque semisalvaje pasó a ser raza lechera y luego de carne en las granjas. Su número cayó mucho tras la Segunda Guerra Mundial, pero hoy es una vaca de carne rústica y de partos fáciles, blanca con orejas, hocico y patas negros o a veces rojos, criada en Gran Bretaña, Estados Unidos y Australia."
       },
       "moments": [
-        { "year": 1918, "en": "The Park Cattle Society is formed, with polled and horned herds", "es": "Se forma la Park Cattle Society, con hatos mochos y astados" }
+        {
+          "year": 1918,
+          "en": "The Park Cattle Society is formed, with polled and horned herds",
+          "es": "Se forma la Park Cattle Society, con hatos mochos y astados"
+        }
       ],
       "status": "rare",
       "wp": 0,
-      "wiki": { "en": "British White", "es": "" }
+      "wiki": {
+        "en": "British White",
+        "es": ""
+      }
     }
   ]
 }
