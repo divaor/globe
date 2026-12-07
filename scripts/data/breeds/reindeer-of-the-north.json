@@ -1,0 +1,2350 @@
+{
+  "id": "reindeer-of-the-north",
+  "name": {
+    "en": "Reindeer of the north",
+    "es": "Los renos del norte"
+  },
+  "icon": "🦌",
+  "era": "prehistory",
+  "region": {
+    "en": "The Arctic and the northern forests: Fennoscandia, Siberia, Mongolia, Alaska, Canada and Scotland",
+    "es": "El Ártico y los bosques del norte: Fenoscandia, Siberia, Mongolia, Alaska, Canadá y Escocia"
+  },
+  "start": "-13000",
+  "end": "2026",
+  "summary": {
+    "en": "Reindeer are the only deer herded on a large scale, and in the far north they gave whole peoples their food, clothing, transport and wealth. This story follows them from the Ice Age hunters to the Sámi, Nenets, Evenk, Even, Chukchi, Tozhu and Dukha herders, the reindeer taken to Alaska, Canada and Scotland, and the threats of fallout, gas fields and a warming Arctic.",
+    "es": "Los renos son los únicos ciervos que se crían en rebaños a gran escala, y en el extremo norte dieron a pueblos enteros su comida, su ropa, su transporte y su riqueza. Esta historia los sigue desde los cazadores de la Edad de Hielo hasta los pastores sami, nenets, evenkis, evenos, chukchis, tozhu y dukha, los renos llevados a Alaska, Canadá y Escocia, y las amenazas de la radiactividad, los yacimientos de gas y un Ártico que se calienta."
+  },
+  "camera": {
+    "lon": 40,
+    "lat": 66,
+    "zoom": 1.6
+  },
+  "sides": [
+    {
+      "id": "alaska",
+      "name": {
+        "en": "Reindeer and herders to Alaska",
+        "es": "Renos y pastores hacia Alaska"
+      },
+      "color": "#2e6f9e"
+    },
+    {
+      "id": "drive",
+      "name": {
+        "en": "The great reindeer drive to Canada, 1929–1935",
+        "es": "El gran arreo de renos hacia Canadá, 1929-1935"
+      },
+      "color": "#c0392b"
+    },
+    {
+      "id": "dukha",
+      "name": {
+        "en": "Tuvan herders in the Mongolian taiga",
+        "es": "Pastores tuvanos en la taiga mongola"
+      },
+      "color": "#7d3c98"
+    },
+    {
+      "id": "scotland",
+      "name": {
+        "en": "Swedish reindeer to Scotland, 1952",
+        "es": "Renos suecos a Escocia, 1952"
+      },
+      "color": "#16a085"
+    },
+    {
+      "id": "yamal",
+      "name": {
+        "en": "The Nenets' yearly migration on Yamal",
+        "es": "La migración anual de los nenets en Yamal"
+      },
+      "color": "#d4a017"
+    }
+  ],
+  "steps": [
+    {
+      "date": "-13000",
+      "title": {
+        "en": "Hunters of the Ice Age",
+        "es": "Cazadores de la Edad de Hielo"
+      },
+      "camera": {
+        "lon": 12,
+        "lat": 57,
+        "zoom": 3
+      },
+      "text": {
+        "en": "About 13,000 years ago, at the end of the Ice Age, reindeer roamed as far south as France and Spain, and hunters followed their herds. An artist carved two of them swimming on a mammoth tusk.",
+        "es": "Hace unos 13 000 años, al final de la Edad de Hielo, los renos llegaban por el sur hasta Francia y España, y los cazadores seguían sus manadas. Un artista talló a dos de ellos nadando en la punta de un colmillo de mamut."
+      },
+      "details": {
+        "en": "During the last Ice Age wild reindeer lived across the cold steppes and tundra of Europe, from Spain to the Urals, and for many hunters they were the main prey: meat and fat, hides for clothes and tents, sinew for thread, antler and bone for tools. In the rock shelters of south-west France the Magdalenian hunters left thousands of reindeer bones and so many carvings of the animal that nineteenth-century archaeologists called the period 'the Age of the Reindeer'. As the ice melted, the herds moved north and the hunters went with them. At Stellmoor, near Hamburg, about 12,000 years ago, people ambushed reindeer at a lake on their migration route and left behind the arrows that killed them. About 6,000 years ago the rock carvings of Alta, in the far north of Norway, show reindeer, elk and what may be fences used to drive and catch them. People hunted wild reindeer for thousands of years; taming them came much later.",
+        "es": "Durante la última Edad de Hielo, los renos salvajes vivían en las estepas y tundras frías de Europa, de España a los Urales, y para muchos cazadores eran la presa principal: carne y grasa, cueros para ropa y tiendas, tendones para hilo, asta y hueso para herramientas. En los abrigos rocosos del suroeste de Francia, los cazadores magdalenienses dejaron miles de huesos de reno y tantas tallas del animal que los arqueólogos del siglo XIX llamaron a esa época «la Edad del Reno». Cuando el hielo se derritió, las manadas se fueron hacia el norte y los cazadores con ellas. En Stellmoor, cerca de Hamburgo, hace unos 12 000 años, la gente emboscaba a los renos junto a un lago de su ruta migratoria y dejó allí las flechas con que los mataba. Hace unos 6000 años, los grabados rupestres de Alta, en el extremo norte de Noruega, mostraban renos, alces y lo que podrían ser cercos para arrearlos y atraparlos. La gente cazó renos salvajes durante miles de años; su domesticación llegó mucho después."
+      },
+      "places": [
+        {
+          "id": "swimming-reindeer",
+          "name": {
+            "en": "Swimming Reindeer",
+            "es": "Los renos nadando"
+          },
+          "at": [
+            1.66,
+            44.05
+          ],
+          "cat": "reindeer",
+          "type": "work",
+          "date": "-13000",
+          "by": {
+            "en": "A Magdalenian artist",
+            "es": "Un artista magdaleniense"
+          },
+          "place": {
+            "en": "Montastruc rock shelter, Bruniquel, France; now in the British Museum, London",
+            "es": "Abrigo de Montastruc, Bruniquel, Francia; hoy en el Museo Británico, Londres"
+          },
+          "country": "FRA",
+          "text": {
+            "en": "A carving of two reindeer swimming one behind the other, made about 13,000 years ago from the tip of a mammoth tusk and found in 1866 near Bruniquel, in southern France.",
+            "es": "Una talla de dos renos que nadan uno detrás del otro, hecha hace unos 13 000 años en la punta de un colmillo de mamut y hallada en 1866 cerca de Bruniquel, en el sur de Francia."
+          },
+          "details": {
+            "en": "A male with large antlers follows a female, their heads raised and their legs stretched out as if swimming across a river, perhaps on the autumn migration, when reindeer are fat and their coats at their best for hunters. The carving is about 20 cm long, and what it was for is not known. It was found by the railway engineer Peccadeau de l'Isle in a rock shelter by the river Aveyron, in two pieces that were only later recognised as a single carving. It is now one of the treasures of the British Museum.",
+            "es": "Un macho de grandes astas sigue a una hembra, con las cabezas levantadas y las patas estiradas como si cruzaran un río a nado, quizá en la migración de otoño, cuando los renos están gordos y su pelaje es el mejor para los cazadores. La talla mide unos 20 cm, y no se sabe para qué servía. La encontró el ingeniero ferroviario Peccadeau de l'Isle en un abrigo rocoso junto al río Aveyron, en dos piezas que solo más tarde se reconocieron como una misma talla. Hoy es uno de los tesoros del Museo Británico."
+          },
+          "wiki": {
+            "en": "Swimming Reindeer",
+            "es": ""
+          }
+        },
+        {
+          "id": "stellmoor",
+          "name": {
+            "en": "Stellmoor",
+            "es": "Stellmoor"
+          },
+          "at": [
+            10.2,
+            53.66
+          ],
+          "cat": "reindeer",
+          "type": "site",
+          "date": "-12000",
+          "place": {
+            "en": "Ahrensburg tunnel valley, near Hamburg, Germany",
+            "es": "Valle glaciar de Ahrensburg, cerca de Hamburgo, Alemania"
+          },
+          "country": "DEU",
+          "text": {
+            "en": "A lakeside hunting place near Hamburg where, about 12,000 years ago, hunters of the Ahrensburg culture killed hundreds of migrating reindeer and left some of the oldest arrows ever found.",
+            "es": "Un lugar de caza junto a un lago, cerca de Hamburgo, donde hace unos 12 000 años cazadores de la cultura de Ahrensburg mataron cientos de renos en migración y dejaron algunas de las flechas más antiguas halladas."
+          },
+          "details": {
+            "en": "The site, dug by Alfred Rust in the 1930s, lies in a narrow valley that the reindeer crossed each autumn. The hunters waited where the animals had to pass a lake and shot them at close range; some bones still show the holes made by arrowheads. Waterlogged peat preserved about a hundred wooden arrow shafts of pine. Almost every part of the animals was used, and the hunters came back year after year. It shows how closely the lives of northern people were already tied to the reindeer's migrations, thousands of years before anyone herded them.",
+            "es": "El sitio, excavado por Alfred Rust en la década de 1930, está en un valle estrecho que los renos cruzaban cada otoño. Los cazadores esperaban donde los animales tenían que pasar junto a un lago y les disparaban de cerca; algunos huesos todavía muestran los agujeros que dejaron las puntas de flecha. La turba empapada conservó un centenar de astiles de flecha de pino. Se aprovechaba casi todo el animal, y los cazadores volvían año tras año. Muestra cuán unida estaba ya la vida de la gente del norte a las migraciones del reno, miles de años antes de que alguien lo pastoreara."
+          },
+          "wiki": {
+            "en": "Ahrensburg culture",
+            "es": ""
+          }
+        },
+        {
+          "id": "alta-rock-art",
+          "name": {
+            "en": "Rock Art of Alta",
+            "es": "Arte rupestre de Alta"
+          },
+          "at": [
+            23.19,
+            69.95
+          ],
+          "cat": "reindeer",
+          "type": "site",
+          "date": "-4200",
+          "end": "-500",
+          "whs": 352,
+          "place": {
+            "en": "Hjemmeluft, Alta, Finnmark, Norway",
+            "es": "Hjemmeluft, Alta, Finnmark, Noruega"
+          },
+          "country": "NOR",
+          "text": {
+            "en": "Thousands of rock carvings by the fjord at Alta, in the far north of Norway, made between about 4200 and 500 BC; reindeer are among the commonest animals in them.",
+            "es": "Miles de grabados rupestres junto al fiordo de Alta, en el extremo norte de Noruega, hechos entre el 4200 y el 500 a. C. aproximadamente; los renos están entre los animales más frecuentes."
+          },
+          "details": {
+            "en": "The carvings were found in the early 1970s and are now a UNESCO World Heritage site. As the land rose after the Ice Age, new rock emerged from the sea and the carvers moved down to it, so the oldest pictures are the highest up. They show hunters, boats, bears, elk, fish and many reindeer, some of them apparently inside fences or corrals. Archaeologists debate whether these were traps for wild herds or an early way of keeping reindeer. The carvers were hunters and fishers; whether they were ancestors of the Sámi is not known.",
+            "es": "Los grabados se descubrieron a comienzos de la década de 1970 y hoy son Patrimonio de la Humanidad de la UNESCO. A medida que la tierra se elevaba después de la Edad de Hielo, nuevas rocas emergían del mar y los grabadores bajaban hacia ellas, así que las imágenes más antiguas son las que están más arriba. Muestran cazadores, barcas, osos, alces, peces y muchos renos, algunos al parecer dentro de cercos o corrales. Los arqueólogos discuten si eran trampas para manadas salvajes o una forma temprana de tener renos. Los grabadores eran cazadores y pescadores; no se sabe si fueron antepasados de los sami."
+          },
+          "wiki": {
+            "en": "Rock Art of Alta",
+            "es": "Arte rupestre de Alta"
+          }
+        }
+      ]
+    },
+    {
+      "date": "-100",
+      "title": {
+        "en": "Taming the reindeer",
+        "es": "La domesticación del reno"
+      },
+      "camera": {
+        "lon": 45,
+        "lat": 64,
+        "zoom": 2.6
+      },
+      "text": {
+        "en": "About 2,000 years ago, at Ust-Polui on the lower Ob, people were already training reindeer to pull sledges. Herding probably began in several places across the north, and more than once.",
+        "es": "Hace unos 2000 años, en Ust-Polui, en el bajo Obi, la gente ya entrenaba renos para tirar de trineos. El pastoreo probablemente empezó en varios lugares del norte, y más de una vez."
+      },
+      "details": {
+        "en": "Unlike horses or cattle, reindeer were never changed much by people: tame and wild reindeer still interbreed, and a herded reindeer can go wild within a few generations. That makes the start of herding hard to see in bones. The oldest clear evidence comes from harness parts at Ust-Polui, about 2,000 years old. Some scholars think the idea began in the Sayan mountains of southern Siberia, where people who rode horses may have learnt to ride reindeer too; others think it grew among hunters who kept a few tame decoys. DNA points to at least two beginnings: in 2008 a Norwegian team found that the tame reindeer of Fennoscandia carry genetic lines rare in Russia's herds, so the Sámi probably tamed wild reindeer of their own. For many centuries herds stayed small, a few animals for transport, milk and decoys. The great herds of thousands came only from the 1600s and 1700s.",
+        "es": "A diferencia de los caballos o las vacas, los renos nunca fueron muy cambiados por la gente: los renos mansos y los salvajes todavía se cruzan, y un reno de rebaño puede volverse salvaje en pocas generaciones. Por eso el comienzo del pastoreo es difícil de ver en los huesos. La prueba clara más antigua son las piezas de arnés de Ust-Polui, de unos 2000 años. Algunos estudiosos creen que la idea nació en los montes Sayanes, en el sur de Siberia, donde gente que montaba a caballo pudo aprender a montar también renos; otros creen que surgió entre cazadores que tenían unos pocos renos mansos como señuelo. El ADN apunta al menos a dos comienzos: en 2008 un equipo noruego halló que los renos mansos de Fenoscandia llevan linajes genéticos raros en los rebaños de Rusia, así que los sami probablemente domesticaron renos salvajes propios. Durante muchos siglos los rebaños fueron pequeños, unos pocos animales para el transporte, la leche y la caza con señuelo. Los grandes rebaños de miles llegaron recién en los siglos XVII y XVIII."
+      },
+      "places": [
+        {
+          "id": "ust-polui",
+          "name": {
+            "en": "Ust-Polui",
+            "es": "Ust-Polui"
+          },
+          "at": [
+            66.62,
+            66.56
+          ],
+          "cat": "reindeer",
+          "type": "site",
+          "date": "-100",
+          "place": {
+            "en": "Salekhard, Yamal-Nenets Autonomous Okrug, Russia",
+            "es": "Salejard, distrito autónomo de Yamalia-Nenetsia, Rusia"
+          },
+          "country": "RUS",
+          "text": {
+            "en": "A ritual site and settlement on the lower Ob, about 2,000 years old, whose reindeer harness parts are among the oldest evidence of tamed reindeer pulling sledges.",
+            "es": "Un sitio ritual y asentamiento en el bajo Obi, de unos 2000 años, cuyas piezas de arnés de reno están entre las pruebas más antiguas de renos domesticados tirando de trineos."
+          },
+          "details": {
+            "en": "Ust-Polui lies within today's town of Salekhard, almost on the Arctic Circle. Its frozen ground kept thousands of objects of bone, antler and wood, among them sledge parts and pieces of reindeer headgear. Robert Losey of the University of Alberta and his Russian colleagues showed replicas to Nenets herders, who explained that the studded pieces were used to train young reindeer to pull. Their 2020 study argued that domestication is also the learning of new skills by animals and people together.",
+            "es": "Ust-Polui está dentro de la actual ciudad de Salejard, casi sobre el círculo polar ártico. Su suelo helado conservó miles de objetos de hueso, asta y madera, entre ellos partes de trineos y piezas de arneses de cabeza para renos. Robert Losey, de la Universidad de Alberta, y sus colegas rusos mostraron réplicas a pastores nenets, que explicaron que las piezas con púas servían para entrenar a renos jóvenes a tirar. Su estudio de 2020 sostuvo que la domesticación es también el aprendizaje de nuevas destrezas por animales y personas juntos."
+          },
+          "wiki": {
+            "en": "Salekhard",
+            "es": "Salejard"
+          }
+        },
+        {
+          "id": "reindeer-dna-2008",
+          "name": {
+            "en": "Røed's reindeer DNA study (2008)",
+            "es": "El estudio de ADN de renos de Røed (2008)"
+          },
+          "at": [
+            10.73,
+            59.93
+          ],
+          "cat": "reindeer",
+          "type": "work",
+          "date": "2008",
+          "by": {
+            "en": "Knut H. Røed and colleagues",
+            "es": "Knut H. Røed y sus colegas"
+          },
+          "place": {
+            "en": "Norwegian School of Veterinary Science, Oslo, Norway",
+            "es": "Escuela Noruega de Ciencias Veterinarias, Oslo, Noruega"
+          },
+          "country": "NOR",
+          "text": {
+            "en": "A genetic study led by Knut Røed in Oslo that compared wild and tame reindeer across Eurasia and concluded that reindeer were domesticated more than once, in Fennoscandia and in Russia.",
+            "es": "Un estudio genético dirigido por Knut Røed en Oslo que comparó renos salvajes y mansos de toda Eurasia y concluyó que el reno fue domesticado más de una vez, en Fenoscandia y en Rusia."
+          },
+          "details": {
+            "en": "The team read mitochondrial DNA, which passes from mothers to their young, from reindeer of herds across northern Eurasia. Most lines were shared by wild and tame animals, as expected for animals that still interbreed. But one cluster was found mainly in the tame reindeer of Fennoscandia, which suggested that the Sámi had tamed local wild reindeer rather than receiving tame ones from Siberia. The study appeared in the Proceedings of the Royal Society B. Scientists still argue about when and where taming began, and studies of ancient DNA keep changing the picture.",
+            "es": "El equipo leyó el ADN mitocondrial, que pasa de las madres a sus crías, de renos de rebaños de todo el norte de Eurasia. La mayoría de los linajes los compartían animales salvajes y mansos, como era de esperar en animales que todavía se cruzan. Pero un grupo aparecía sobre todo en los renos mansos de Fenoscandia, lo que sugería que los sami habían domesticado renos salvajes de la zona en lugar de recibir renos mansos de Siberia. El estudio se publicó en la revista Proceedings of the Royal Society B. Los científicos todavía discuten cuándo y dónde empezó la domesticación, y los estudios de ADN antiguo siguen cambiando el panorama."
+          },
+          "wiki": {
+            "en": "Reindeer",
+            "es": "Rangifer tarandus"
+          }
+        }
+      ]
+    },
+    {
+      "date": "890",
+      "title": {
+        "en": "Ohthere's tame reindeer",
+        "es": "Los renos mansos de Ohthere"
+      },
+      "camera": {
+        "lon": 12,
+        "lat": 62,
+        "zoom": 3
+      },
+      "text": {
+        "en": "About 890 the Norwegian chieftain Ohthere told King Alfred of Wessex that he owned 600 tame reindeer: one of the first written records of herding, in the land of the Sámi.",
+        "es": "Hacia 890 el jefe noruego Ohthere le contó al rey Alfredo de Wessex que tenía 600 renos mansos: uno de los primeros registros escritos del pastoreo, en la tierra de los sami."
+      },
+      "details": {
+        "en": "Ohthere's account, written down in Old English at Alfred's court, describes a north in which the Sámi, whom he called Finnas, hunted, fished and paid tribute in furs and hides, while he, a Norse farmer, counted his wealth in reindeer. His six decoy reindeer, used to lure wild ones, show that tame reindeer were already a tool of the hunt. For centuries afterwards the Sámi kept small herds of tame reindeer to pull sledges, carry loads and serve as decoys, while they hunted wild herds with pitfalls and fences. From the 1500s, as wild reindeer grew scarce and the kings of Sweden, Denmark–Norway and Russia demanded taxes, some Sámi turned to herding large numbers, following their animals between winter pastures in the forests and summer pastures in the mountains or by the coast. Reindeer herding became the heart of Sámi life and identity, though most Sámi lived, and still live, by fishing, farming and other work.",
+        "es": "El relato de Ohthere, escrito en inglés antiguo en la corte de Alfredo, describe un norte en el que los sami, a quienes él llamaba Finnas, cazaban, pescaban y pagaban tributo en pieles y cueros, mientras que él, un campesino nórdico, contaba su riqueza en renos. Sus seis renos señuelo, usados para atraer a los salvajes, muestran que los renos mansos ya eran una herramienta de caza. Durante siglos los sami tuvieron pequeños rebaños de renos mansos para tirar de trineos, llevar cargas y servir de señuelo, mientras cazaban las manadas salvajes con fosas y cercos. Desde el siglo XVI, cuando los renos salvajes escasearon y los reyes de Suecia, Dinamarca-Noruega y Rusia exigieron impuestos, algunos sami pasaron a criar grandes números, siguiendo a sus animales entre las pasturas de invierno en los bosques y las de verano en las montañas o en la costa. El pastoreo de renos se volvió el centro de la vida y la identidad sami, aunque la mayoría de los sami vivía, y vive, de la pesca, la agricultura y otros trabajos."
+      },
+      "places": [
+        {
+          "id": "ohthere",
+          "name": {
+            "en": "Ohthere of Hålogaland",
+            "es": "Ohthere de Hålogaland"
+          },
+          "at": [
+            18.9,
+            69.3
+          ],
+          "cat": "reindeer",
+          "type": "person",
+          "date": "890",
+          "place": {
+            "en": "Hålogaland, northern Norway",
+            "es": "Hålogaland, norte de Noruega"
+          },
+          "country": "NOR",
+          "text": {
+            "en": "A Norwegian chieftain who visited King Alfred of Wessex about 890 and told of his 600 tame reindeer, among them six prized decoy reindeer for catching wild ones.",
+            "es": "Un jefe noruego que visitó al rey Alfredo de Wessex hacia 890 y le habló de sus 600 renos mansos, entre ellos seis valiosos renos señuelo para atrapar renos salvajes."
+          },
+          "details": {
+            "en": "Ohthere's account was written into the Old English translation of Orosius made at Alfred's court. He said he lived 'northmost of all Northmen', had only 20 cattle, 20 sheep and 20 pigs and ploughed a little with horses, but that his wealth lay in reindeer and in the tribute of furs, feathers, whalebone and ship ropes of walrus and seal hide paid by the Sámi. His six decoy reindeer, he said, were very dear among the Sámi, because with them they caught wild reindeer. It is one of the oldest written records of reindeer herding.",
+            "es": "El relato de Ohthere quedó escrito en la traducción al inglés antiguo de Orosio hecha en la corte de Alfredo. Dijo que vivía «el más al norte de todos los hombres del norte», que tenía solo 20 vacas, 20 ovejas y 20 cerdos y araba un poco con caballos, pero que su riqueza estaba en los renos y en el tributo de pieles, plumas, barbas de ballena y cuerdas de barco de cuero de morsa y de foca que pagaban los sami. Sus seis renos señuelo, dijo, eran muy apreciados entre los sami, porque con ellos atrapaban renos salvajes. Es uno de los registros escritos más antiguos del pastoreo de renos."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "His herd",
+                "es": "Su rebaño"
+              },
+              "value": {
+                "en": "600 tame reindeer, 6 of them decoys",
+                "es": "600 renos mansos, 6 de ellos señuelos"
+              }
+            }
+          ],
+          "wiki": {
+            "en": "Ohthere of Hålogaland",
+            "es": "Ohthere de Hålogaland"
+          }
+        },
+        {
+          "id": "old-english-orosius",
+          "name": {
+            "en": "Old English Orosius",
+            "es": "El Orosio en inglés antiguo"
+          },
+          "at": [
+            -0.1276,
+            51.53
+          ],
+          "cat": "reindeer",
+          "type": "work",
+          "date": "890",
+          "by": {
+            "en": "Scholars at the court of King Alfred of Wessex",
+            "es": "Eruditos de la corte del rey Alfredo de Wessex"
+          },
+          "place": {
+            "en": "Written in Wessex; manuscripts in the British Library, London",
+            "es": "Escrito en Wessex; manuscritos en la Biblioteca Británica, Londres"
+          },
+          "country": "GBR",
+          "text": {
+            "en": "An Old English version of the Latin world history of Orosius, made at King Alfred's court about 890, into which the voyages of Ohthere and of Wulfstan were added.",
+            "es": "Una versión en inglés antiguo de la historia universal en latín de Orosio, hecha en la corte del rey Alfredo hacia 890, a la que se sumaron los viajes de Ohthere y de Wulfstan."
+          },
+          "details": {
+            "en": "Paulus Orosius wrote his 'Seven Books of History against the Pagans' in the early 400s. Alfred's scholars translated and reshaped it, and added a new description of northern Europe with the travellers' tales of Ohthere, who sailed round the North Cape to the White Sea, and Wulfstan, who sailed in the Baltic. Two early manuscripts survive, both in the British Library. Its few lines on reindeer are among the oldest written words about the animal and the people who herded it.",
+            "es": "Paulo Orosio escribió sus «Siete libros de historia contra los paganos» a comienzos del siglo V. Los eruditos de Alfredo lo tradujeron y lo rehicieron, y le agregaron una nueva descripción del norte de Europa con los relatos de viaje de Ohthere, que navegó rodeando el cabo Norte hasta el mar Blanco, y de Wulfstan, que navegó por el Báltico. Se conservan dos manuscritos antiguos, ambos en la Biblioteca Británica. Sus pocas líneas sobre los renos están entre las palabras escritas más antiguas sobre el animal y la gente que lo pastoreaba."
+          },
+          "wiki": {
+            "en": "Old English Orosius",
+            "es": ""
+          }
+        },
+        {
+          "id": "sami-reindeer",
+          "name": {
+            "en": "Sámi reindeer",
+            "es": "Reno sami"
+          },
+          "at": [
+            23.04,
+            69.01
+          ],
+          "cat": "reindeer",
+          "type": "breed",
+          "date": "890",
+          "place": {
+            "en": "Kautokeino (Guovdageaidnu), Finnmark, Norway, a centre of Sámi herding in Norway, Sweden and Finland",
+            "es": "Kautokeino (Guovdageaidnu), Finnmark, Noruega, un centro del pastoreo sami en Noruega, Suecia y Finlandia"
+          },
+          "country": "NOR",
+          "text": {
+            "en": "The reindeer of the Sámi herders of Norway, Sweden, Finland and Russia's Kola Peninsula: small, hardy animals herded in the far north of Europe for more than a thousand years.",
+            "es": "Los renos de los pastores sami de Noruega, Suecia, Finlandia y la península de Kola, en Rusia: animales pequeños y resistentes, pastoreados en el extremo norte de Europa desde hace más de mil años."
+          },
+          "details": {
+            "en": "Sámi reindeer are not a formal breed but local herds shaped by people and by nature. Each herder marks his or her animals with a cut in the ear, a family sign passed down the generations. Today more than 600,000 reindeer graze in Norway, Sweden and Finland after the autumn slaughter. In Norway and Sweden herding is, with a few exceptions, a right of the Sámi, while in Finland any resident of the herding area may own reindeer. Kautokeino, on the Finnmark plateau, is one of the great herding centres, where families still move their herds to the coast each spring.",
+            "es": "Los renos sami no son una raza formal sino rebaños locales formados por la gente y por la naturaleza. Cada pastor marca a sus animales con un corte en la oreja, un signo familiar que pasa de generación en generación. Hoy más de 600 000 renos pastan en Noruega, Suecia y Finlandia después de la faena de otoño. En Noruega y Suecia el pastoreo es, con pocas excepciones, un derecho de los sami, mientras que en Finlandia cualquier habitante de la zona de pastoreo puede tener renos. Kautokeino, en la meseta de Finnmark, es uno de los grandes centros del pastoreo, donde las familias todavía llevan sus rebaños a la costa cada primavera."
+          },
+          "wiki": {
+            "en": "Reindeer herding",
+            "es": ""
+          }
+        }
+      ]
+    },
+    {
+      "date": "1751",
+      "title": {
+        "en": "Herders between kingdoms",
+        "es": "Pastores entre reinos"
+      },
+      "camera": {
+        "lon": 18,
+        "lat": 64,
+        "zoom": 3.6
+      },
+      "text": {
+        "en": "As kings drew borders across the north, they also wrote about the Sámi. Schefferus's 'Lapponia' (1673) showed Europe reindeer sledges, and in 1751 a treaty let herders cross the new border.",
+        "es": "Mientras los reyes trazaban fronteras en el norte, también escribían sobre los sami. «Lapponia» (1673), de Schefferus, mostró a Europa los trineos de renos, y en 1751 un tratado dejó a los pastores cruzar la nueva frontera."
+      },
+      "details": {
+        "en": "In the 1600s the kings of Sweden wanted the silver, furs and taxes of the north, and they set up markets and churches in Sámi lands, such as the winter market at Jokkmokk, first held in 1605. To answer claims abroad that Sweden won its wars with the help of Sámi sorcery, the chancellor Magnus de la Gardie had the Uppsala professor Johannes Schefferus write a book about the Sámi. His 'Lapponia', published in Latin in 1673 and soon translated, showed Europe pictures of Sámi in reindeer sledges and made the reindeer the emblem of the far north. In 1751, when Sweden and Denmark–Norway fixed their border in the north, an addition to the treaty, the Lapp Codicil, guaranteed that Sámi herders could keep moving their reindeer across it as they always had; it is often called the Magna Carta of the Sámi. Over the next centuries, though, settlers, mines, dams and closed borders took more and more of their pastures, and Sámi religion and language were suppressed.",
+        "es": "En el siglo XVII los reyes de Suecia querían la plata, las pieles y los impuestos del norte, y crearon mercados e iglesias en tierras sami, como el mercado de invierno de Jokkmokk, celebrado por primera vez en 1605. Para responder a quienes decían en el extranjero que Suecia ganaba sus guerras con ayuda de la brujería sami, el canciller Magnus de la Gardie encargó al profesor de Upsala Johannes Schefferus un libro sobre los sami. Su «Lapponia», publicada en latín en 1673 y traducida enseguida, mostró a Europa imágenes de sami en trineos de renos e hizo del reno el emblema del extremo norte. En 1751, cuando Suecia y Dinamarca-Noruega fijaron su frontera en el norte, un anexo del tratado, el codicilo lapón, garantizó que los pastores sami pudieran seguir cruzándola con sus renos como siempre; a menudo se lo llama la Carta Magna de los sami. En los siglos siguientes, sin embargo, los colonos, las minas, las represas y las fronteras cerradas se quedaron con cada vez más pasturas, y la religión y la lengua sami fueron reprimidas."
+      },
+      "places": [
+        {
+          "id": "lapponia",
+          "name": {
+            "en": "Lapponia",
+            "es": "Lapponia"
+          },
+          "at": [
+            17.6389,
+            59.8586
+          ],
+          "cat": "reindeer",
+          "type": "work",
+          "date": "1673",
+          "by": {
+            "en": "Johannes Schefferus",
+            "es": "Johannes Schefferus"
+          },
+          "place": {
+            "en": "Uppsala, Sweden",
+            "es": "Upsala, Suecia"
+          },
+          "country": "SWE",
+          "text": {
+            "en": "A Latin book on the Sámi by the Uppsala professor Johannes Schefferus, published in 1673, whose pictures of reindeer sledges shaped how Europe imagined the far north for centuries.",
+            "es": "Un libro en latín sobre los sami del profesor de Upsala Johannes Schefferus, publicado en 1673, cuyas imágenes de trineos de renos moldearon durante siglos cómo Europa imaginaba el extremo norte."
+          },
+          "details": {
+            "en": "Schefferus never travelled to Sámi lands himself; he worked from the reports of priests who served there, one of them the Sámi priest Olaus Sirma, who also gave him two Sámi songs. The book describes reindeer herding, hunting, clothes, drums and beliefs, and it was translated into English, German, French and Dutch within a few years. It is a valuable record, but it was written by outsiders for foreign readers, and it fed an exotic image of the Sámi as a people of magic.",
+            "es": "Schefferus nunca viajó a las tierras sami; trabajó con los informes de sacerdotes que servían allí, uno de ellos el sacerdote sami Olaus Sirma, que además le dio dos canciones sami. El libro describe el pastoreo de renos, la caza, la ropa, los tambores y las creencias, y en pocos años se tradujo al inglés, al alemán, al francés y al neerlandés. Es un registro valioso, pero lo escribieron forasteros para lectores extranjeros, y alimentó una imagen exótica de los sami como un pueblo de magia."
+          },
+          "wiki": {
+            "en": "Johannes Schefferus",
+            "es": ""
+          }
+        },
+        {
+          "id": "jokkmokk",
+          "name": {
+            "en": "Jokkmokk",
+            "es": "Jokkmokk"
+          },
+          "at": [
+            19.8286,
+            66.6066
+          ],
+          "cat": "reindeer",
+          "type": "place",
+          "date": "1605",
+          "place": {
+            "en": "Jokkmokk, Norrbotten, Sweden",
+            "es": "Jokkmokk, Norrbotten, Suecia"
+          },
+          "country": "SWE",
+          "text": {
+            "en": "A Sámi town just north of the Arctic Circle in Sweden, whose winter market has been held every February since 1605; reindeer and sledges still fill its streets.",
+            "es": "Un pueblo sami justo al norte del círculo polar ártico, en Suecia, cuyo mercado de invierno se celebra cada febrero desde 1605; los renos y los trineos todavía llenan sus calles."
+          },
+          "details": {
+            "en": "The market was set up by King Charles IX so that the crown could trade with and tax the Sámi, and it grew into a great meeting place of the north, where Sámi families traded furs, reindeer and handicrafts. It is still held in early February, with a reindeer caravan, reindeer races and a festival of Sámi culture. Jokkmokk is also home to Ájtte, the Swedish museum of the mountains and of Sámi culture.",
+            "es": "El mercado lo creó el rey Carlos IX para que la corona pudiera comerciar con los sami y cobrarles impuestos, y se convirtió en un gran lugar de encuentro del norte, donde las familias sami cambiaban pieles, renos y artesanías. Todavía se celebra a comienzos de febrero, con una caravana de renos, carreras de renos y una fiesta de la cultura sami. En Jokkmokk está también Ájtte, el museo sueco de las montañas y de la cultura sami."
+          },
+          "wiki": {
+            "en": "Jokkmokk",
+            "es": "Jokkmokk"
+          }
+        },
+        {
+          "id": "lapp-codicil",
+          "name": {
+            "en": "The Lapp Codicil",
+            "es": "El codicilo lapón"
+          },
+          "at": [
+            11.1667,
+            58.9395
+          ],
+          "cat": "reindeer",
+          "type": "event",
+          "date": "1751",
+          "place": {
+            "en": "Treaty of Strömstad, Sweden",
+            "es": "Tratado de Strömstad, Suecia"
+          },
+          "country": "SWE",
+          "text": {
+            "en": "An addition to the 1751 border treaty between Sweden and Denmark–Norway that let Sámi herders keep moving their reindeer across the new border; it is often called the Magna Carta of the Sámi.",
+            "es": "Un anexo del tratado de fronteras de 1751 entre Suecia y Dinamarca-Noruega que permitió a los pastores sami seguir cruzando la nueva frontera con sus renos; a menudo se lo llama la Carta Magna de los sami."
+          },
+          "details": {
+            "en": "Until 1751 large parts of the north had no fixed border, and some Sámi families paid taxes to two or even three kingdoms. The Treaty of Strömstad divided the land, and its codicil recognised that the herders needed the land of both kingdoms, so they could cross with their reindeer in spring and autumn as of old. It still underlies the grazing agreements between Norway and Sweden, though later the closing of borders, such as that between Norway and Russian-ruled Finland in 1852, cut the old routes of many families.",
+            "es": "Hasta 1751 gran parte del norte no tenía una frontera fija, y algunas familias sami pagaban impuestos a dos y hasta tres reinos. El Tratado de Strömstad dividió la tierra, y su codicilo reconoció que los pastores necesitaban las tierras de ambos reinos, así que podían cruzar con sus renos en primavera y otoño como antes. Todavía es la base de los acuerdos de pastoreo entre Noruega y Suecia, aunque más tarde el cierre de fronteras, como la de Noruega con la Finlandia gobernada por Rusia en 1852, cortó las viejas rutas de muchas familias."
+          },
+          "wiki": {
+            "en": "Lapp Codicil",
+            "es": ""
+          }
+        }
+      ]
+    },
+    {
+      "date": "1892-07",
+      "title": {
+        "en": "Reindeer for Alaska",
+        "es": "Renos para Alaska"
+      },
+      "camera": {
+        "lon": -169,
+        "lat": 65,
+        "zoom": 4.6
+      },
+      "text": {
+        "en": "In 1892 the missionary Sheldon Jackson shipped 171 reindeer from Siberia to Port Clarence, Alaska, with Chukchi herders. Sámi herders from Norway followed, to teach the Iñupiat.",
+        "es": "En 1892 el misionero Sheldon Jackson llevó en barco 171 renos de Siberia a Port Clarence, Alaska, con pastores chukchis. Después llegaron pastores sami de Noruega para enseñar a los iñupiat."
+      },
+      "details": {
+        "en": "By the 1880s commercial whalers and walrus hunters had emptied the seas off north-western Alaska, and the Iñupiat and Yupik who lived by hunting faced hunger. Sheldon Jackson, the Presbyterian missionary in charge of education in Alaska, proposed a remedy: reindeer, which Chukchi herders kept by the thousand just across the Bering Strait. Congress at first would not pay, so he raised money from churches and the public, bought reindeer along the Siberian coast from the revenue cutter Bear, and in 1892 landed 171 at Port Clarence, where he founded the Teller Reindeer Station. Four Chukchi herders came to tend them, and from 1894 Sámi herders were hired in Norway to teach Iñupiat apprentices, who earned reindeer of their own. By 1902, when Russia stopped the trade, about 1,280 reindeer had been brought over. The herds grew fast, to perhaps 600,000 by the 1930s. But the scheme also served Jackson's aim of assimilating Native Alaskans, and much of the stock went to missions, to Sámi herders and later to a white-owned company.",
+        "es": "En la década de 1880 los balleneros y cazadores de morsas comerciales habían vaciado los mares del noroeste de Alaska, y los iñupiat y yupik, que vivían de la caza, pasaban hambre. Sheldon Jackson, el misionero presbiteriano encargado de la educación en Alaska, propuso un remedio: los renos, que los pastores chukchis tenían por miles al otro lado del estrecho de Bering. El Congreso al principio no quiso pagar, así que él reunió dinero de iglesias y del público, compró renos en la costa siberiana desde el guardacostas Bear y en 1892 desembarcó 171 en Port Clarence, donde fundó la Estación de Renos de Teller. Cuatro pastores chukchis llegaron para cuidarlos, y desde 1894 se contrató en Noruega a pastores sami para enseñar a aprendices iñupiat, que ganaban renos propios. Hacia 1902, cuando Rusia cortó el comercio, se habían llevado unos 1280 renos. Los rebaños crecieron rápido, quizá hasta 600 000 en la década de 1930. Pero el plan también servía al objetivo de Jackson de asimilar a los nativos de Alaska, y gran parte de los animales terminó en manos de misiones, de pastores sami y luego de una empresa de dueños blancos."
+      },
+      "moves": [
+        {
+          "side": "alaska",
+          "path": [
+            [
+              -173.2,
+              64.4
+            ],
+            [
+              -171.5,
+              64.9
+            ],
+            [
+              -169,
+              65.2
+            ],
+            [
+              -167.2,
+              65.15
+            ],
+            [
+              -166.6,
+              65.2
+            ],
+            [
+              -166.36,
+              65.26
+            ]
+          ],
+          "by": "sea",
+          "label": {
+            "en": "171 reindeer from Siberia to Port Clarence, 1892",
+            "es": "171 renos de Siberia a Port Clarence, 1892"
+          }
+        }
+      ],
+      "places": [
+        {
+          "id": "sheldon-jackson",
+          "name": {
+            "en": "Sheldon Jackson",
+            "es": "Sheldon Jackson"
+          },
+          "at": [
+            -135.33,
+            57.053
+          ],
+          "cat": "reindeer",
+          "type": "person",
+          "date": "1892",
+          "life": [
+            "1834",
+            "1909"
+          ],
+          "place": {
+            "en": "Sitka, Alaska, and Washington, D.C., United States",
+            "es": "Sitka, Alaska, y Washington D. C., Estados Unidos"
+          },
+          "country": "USA",
+          "text": {
+            "en": "A Presbyterian missionary and Alaska's General Agent of Education from 1885, who brought reindeer from Siberia to Alaska between 1891 and 1902 to feed and convert its Native peoples.",
+            "es": "Un misionero presbiteriano y agente general de educación de Alaska desde 1885, que llevó renos de Siberia a Alaska entre 1891 y 1902 para alimentar y convertir a sus pueblos nativos."
+          },
+          "details": {
+            "en": "Jackson (1834–1909) founded schools and missions across the American West and Alaska. He saw reindeer as a way to turn hunters into herders settled near schools and missions, and he lobbied tirelessly in Washington for money. Historians now see the scheme as both a real help in hard times and a tool of assimilation, run by missionaries who also tried to stamp out Native languages and beliefs. The Sheldon Jackson Museum in Sitka holds the Native objects he collected.",
+            "es": "Jackson (1834-1909) fundó escuelas y misiones en todo el oeste de Estados Unidos y en Alaska. Veía en los renos una forma de convertir a cazadores en pastores asentados cerca de escuelas y misiones, y presionó sin descanso en Washington para conseguir dinero. Los historiadores ven hoy el plan como una ayuda real en tiempos difíciles y a la vez como una herramienta de asimilación, dirigida por misioneros que también intentaban borrar las lenguas y creencias nativas. El Museo Sheldon Jackson de Sitka guarda los objetos nativos que él reunió."
+          },
+          "wiki": {
+            "en": "Sheldon Jackson",
+            "es": ""
+          }
+        },
+        {
+          "id": "teller-reindeer-station",
+          "name": {
+            "en": "Teller Reindeer Station",
+            "es": "Estación de Renos de Teller"
+          },
+          "at": [
+            -166.3606,
+            65.2636
+          ],
+          "cat": "reindeer",
+          "type": "institution",
+          "date": "1892-07",
+          "place": {
+            "en": "Port Clarence (Teller), Seward Peninsula, Alaska",
+            "es": "Port Clarence (Teller), península de Seward, Alaska"
+          },
+          "country": "USA",
+          "text": {
+            "en": "The first reindeer station in Alaska, founded in 1892 at Port Clarence on the Seward Peninsula and named after Senator Henry Teller; here Iñupiat apprentices learnt to herd.",
+            "es": "La primera estación de renos de Alaska, fundada en 1892 en Port Clarence, en la península de Seward, y llamada así por el senador Henry Teller; allí los aprendices iñupiat aprendieron a pastorear."
+          },
+          "details": {
+            "en": "The station had a few log buildings, corrals and a school. Its first herders were Chukchi from Siberia; from 1894 Sámi families from Norway were paid to teach. Apprentices served for some years and then received a herd of their own on loan, and new stations were opened along the coast as the herds spread. The village of Teller grew up nearby, and it is still home to Iñupiat families.",
+            "es": "La estación tenía algunos edificios de troncos, corrales y una escuela. Sus primeros pastores fueron chukchis de Siberia; desde 1894 se pagó a familias sami de Noruega para enseñar. Los aprendices servían algunos años y luego recibían un rebaño propio en préstamo, y a medida que los rebaños se extendían se abrieron nuevas estaciones a lo largo de la costa. Cerca creció el pueblo de Teller, donde todavía viven familias iñupiat."
+          },
+          "wiki": {
+            "en": "Teller Reindeer Station",
+            "es": ""
+          }
+        },
+        {
+          "id": "alaska-reindeer",
+          "name": {
+            "en": "Alaska reindeer",
+            "es": "Reno de Alaska"
+          },
+          "at": [
+            -166.36,
+            65.26
+          ],
+          "cat": "reindeer",
+          "type": "breed",
+          "date": "1892",
+          "place": {
+            "en": "Teller (Port Clarence), Seward Peninsula, Alaska, United States",
+            "es": "Teller (Port Clarence), península de Seward, Alaska, Estados Unidos"
+          },
+          "country": "USA",
+          "text": {
+            "en": "The herds descended from about 1,280 Siberian reindeer brought to Alaska between 1892 and 1902; they grew to some 600,000 in the 1930s and then collapsed.",
+            "es": "Los rebaños que descienden de unos 1280 renos siberianos llevados a Alaska entre 1892 y 1902; llegaron a unos 600 000 en la década de 1930 y luego se derrumbaron."
+          },
+          "details": {
+            "en": "The imported reindeer, of the Chukchi type, spread along the coasts of western and northern Alaska. Overgrazing of the slow-growing lichen, wolves, poor management and the end of close herding brought the herds down to a few tens of thousands by 1950, and many tame reindeer ran off with passing caribou. In the 1990s the Western Arctic caribou herd swept across the Seward Peninsula and carried away thousands more. A few herds, owned by Iñupiat families, still graze there and supply meat across Alaska.",
+            "es": "Los renos importados, del tipo chukchi, se extendieron por las costas del oeste y el norte de Alaska. El sobrepastoreo del liquen, que crece despacio, los lobos, el mal manejo y el fin del pastoreo cercano redujeron los rebaños a unas pocas decenas de miles hacia 1950, y muchos renos mansos se fueron con los caribúes que pasaban. En la década de 1990 la manada de caribúes del Ártico occidental cruzó la península de Seward y se llevó miles más. Unos pocos rebaños, de familias iñupiat, todavía pastan allí y abastecen de carne a toda Alaska."
+          },
+          "wiki": {
+            "en": "Reindeer herding",
+            "es": ""
+          }
+        },
+        {
+          "id": "sinrock-mary",
+          "name": {
+            "en": "Sinrock Mary",
+            "es": "Sinrock Mary"
+          },
+          "at": [
+            -166,
+            64.58
+          ],
+          "cat": "reindeer",
+          "type": "person",
+          "date": "1900",
+          "life": [
+            "1870",
+            "1948"
+          ],
+          "place": {
+            "en": "Sinrock, west of Nome, Alaska",
+            "es": "Sinrock, al oeste de Nome, Alaska"
+          },
+          "country": "USA",
+          "text": {
+            "en": "Mary Antisarlook, an Iñupiaq herder who fought to keep her reindeer after her husband's death in 1900 and became one of the richest women in Alaska, known as the Reindeer Queen.",
+            "es": "Mary Antisarlook, una pastora iñupiaq que luchó por conservar sus renos después de la muerte de su marido en 1900 y llegó a ser una de las mujeres más ricas de Alaska, conocida como la Reina de los Renos."
+          },
+          "details": {
+            "en": "Mary and her husband Charlie Antisarlook, who had worked as an interpreter at the Teller station, received one of the first loan herds given to Iñupiat herders, in 1895, and kept them at Sinrock, west of Nome. When Charlie died in the epidemic of 1900, relatives and the mission tried to take the reindeer, since a woman was not expected to own them. Mary fought for years and kept much of the herd. She trained young herders, adopted children and lent reindeer to others. Her life shows how Iñupiat families made herding their own.",
+            "es": "Mary y su marido, Charlie Antisarlook, que había trabajado como intérprete en la estación de Teller, recibieron en 1895 uno de los primeros rebaños prestados a pastores iñupiat, y lo tuvieron en Sinrock, al oeste de Nome. Cuando Charlie murió en la epidemia de 1900, parientes y la misión intentaron quedarse con los renos, porque no se esperaba que una mujer los tuviera. Mary luchó durante años y conservó buena parte del rebaño. Formó a pastores jóvenes, adoptó niños y prestó renos a otros. Su vida muestra cómo las familias iñupiat hicieron suyo el pastoreo."
+          },
+          "wiki": {
+            "en": "Sinrock Mary",
+            "es": ""
+          }
+        }
+      ]
+    },
+    {
+      "date": "1898-03-28",
+      "title": {
+        "en": "The reindeer relief expedition",
+        "es": "La expedición de socorro con renos"
+      },
+      "camera": {
+        "lon": -60,
+        "lat": 57,
+        "zoom": 1.7
+      },
+      "text": {
+        "en": "In 1898 the US government shipped 538 reindeer and 113 Sámi, Norwegian and Finnish herders and family members from Norway to Alaska, to carry food to the Klondike miners. It ended in disaster.",
+        "es": "En 1898 el gobierno de Estados Unidos llevó de Noruega a Alaska 538 renos y 113 pastores sami, noruegos y finlandeses con sus familias, para llevar comida a los mineros del Klondike. Terminó en desastre."
+      },
+      "details": {
+        "en": "In the winter of 1897 Congress feared that the thousands of miners who had rushed to the Klondike would starve, and voted $200,000 for relief. Sheldon Jackson and William Kjellmann, a Norwegian who had run the Teller station, proposed reindeer: they could haul supplies over snow and be eaten on arrival. Kjellmann went to Finnmark and hired herders, and on 4 February 1898 the steamer Manitoban sailed from Norway with 538 reindeer, 418 sledges and the herders and their families. They crossed the Atlantic to New York, travelled across the United States by train and sailed north from Seattle, reaching Haines on 28 March. But there was no lichen at the coast, the lichen they had brought from Norway was running out, and the reindeer died by the hundred. By then the miners no longer needed rescue. The 114 survivors reached Circle City in February 1899. Many of the herders stayed in Alaska: some found gold at Nome, others taught Iñupiat and Yupik apprentices.",
+        "es": "En el invierno de 1897 el Congreso temió que los miles de mineros que habían corrido al Klondike murieran de hambre, y votó 200 000 dólares para socorrerlos. Sheldon Jackson y William Kjellmann, un noruego que había dirigido la estación de Teller, propusieron renos: podían arrastrar provisiones sobre la nieve y comerse al llegar. Kjellmann fue a Finnmark y contrató pastores, y el 4 de febrero de 1898 el vapor Manitoban zarpó de Noruega con 538 renos, 418 trineos y los pastores con sus familias. Cruzaron el Atlántico hasta Nueva York, atravesaron Estados Unidos en tren y navegaron hacia el norte desde Seattle, hasta llegar a Haines el 28 de marzo. Pero en la costa no había liquen, el que habían traído de Noruega se acababa y los renos morían por centenares. Para entonces los mineros ya no necesitaban rescate. Los 114 sobrevivientes llegaron a Circle City en febrero de 1899. Muchos de los pastores se quedaron en Alaska: algunos encontraron oro en Nome, otros enseñaron a aprendices iñupiat y yupik."
+      },
+      "moves": [
+        {
+          "side": "alaska",
+          "path": [
+            [
+              23.27,
+              69.97
+            ],
+            [
+              22.9,
+              70.25
+            ],
+            [
+              21.5,
+              70.6
+            ],
+            [
+              18,
+              70.4
+            ],
+            [
+              14.5,
+              69.3
+            ],
+            [
+              11.5,
+              67.5
+            ],
+            [
+              8,
+              64
+            ],
+            [
+              4,
+              61.5
+            ],
+            [
+              3.5,
+              59.5
+            ],
+            [
+              0,
+              59.3
+            ],
+            [
+              -1.5,
+              59.5
+            ],
+            [
+              -6,
+              59.3
+            ],
+            [
+              -15,
+              57
+            ],
+            [
+              -35,
+              50
+            ],
+            [
+              -55,
+              43
+            ],
+            [
+              -68,
+              40.5
+            ],
+            [
+              -73.9,
+              40.5
+            ],
+            [
+              -74.02,
+              40.69
+            ]
+          ],
+          "by": "sea",
+          "label": {
+            "en": "From Finnmark to New York on the Manitoban, February 1898",
+            "es": "De Finnmark a Nueva York en el Manitoban, febrero de 1898"
+          }
+        },
+        {
+          "side": "alaska",
+          "path": [
+            [
+              -74.07,
+              40.72
+            ],
+            [
+              -80,
+              40.44
+            ],
+            [
+              -87.63,
+              41.88
+            ],
+            [
+              -93.27,
+              44.98
+            ],
+            [
+              -100.78,
+              46.81
+            ],
+            [
+              -111,
+              45.7
+            ],
+            [
+              -117.4,
+              47.66
+            ],
+            [
+              -122.35,
+              47.67
+            ]
+          ],
+          "by": "land",
+          "label": {
+            "en": "By train to Seattle",
+            "es": "En tren a Seattle"
+          }
+        },
+        {
+          "side": "alaska",
+          "path": [
+            [
+              -122.4,
+              47.66
+            ],
+            [
+              -122.5,
+              47.95
+            ],
+            [
+              -122.75,
+              48.15
+            ],
+            [
+              -123.2,
+              48.6
+            ],
+            [
+              -123.8,
+              49.3
+            ],
+            [
+              -124.9,
+              50
+            ],
+            [
+              -125.3,
+              50.3
+            ],
+            [
+              -126.2,
+              50.5
+            ],
+            [
+              -127.6,
+              50.9
+            ],
+            [
+              -128.4,
+              51.6
+            ],
+            [
+              -129.3,
+              52.7
+            ],
+            [
+              -130.3,
+              53.8
+            ],
+            [
+              -131.2,
+              54.3
+            ],
+            [
+              -132.5,
+              54.45
+            ],
+            [
+              -133.9,
+              55.2
+            ],
+            [
+              -135.1,
+              56.4
+            ],
+            [
+              -136.2,
+              57.5
+            ],
+            [
+              -136.6,
+              58.1
+            ],
+            [
+              -135.9,
+              58.3
+            ],
+            [
+              -135.2,
+              58.3
+            ],
+            [
+              -135.05,
+              58.6
+            ],
+            [
+              -135.2,
+              58.95
+            ],
+            [
+              -135.445,
+              59.236
+            ]
+          ],
+          "by": "sea",
+          "label": {
+            "en": "North to Haines, March 1898",
+            "es": "Al norte, hasta Haines, marzo de 1898"
+          }
+        }
+      ],
+      "places": [
+        {
+          "id": "yukon-relief-expedition",
+          "name": {
+            "en": "The Yukon Relief Expedition",
+            "es": "La expedición de socorro al Yukón"
+          },
+          "at": [
+            -135.445,
+            59.2358
+          ],
+          "cat": "reindeer",
+          "type": "event",
+          "date": "1898-02-04",
+          "end": "1899-02-28",
+          "place": {
+            "en": "Haines, Alaska (from Finnmark, Norway)",
+            "es": "Haines, Alaska (desde Finnmark, Noruega)"
+          },
+          "country": "USA",
+          "text": {
+            "en": "The 1898 attempt to bring food to the Klondike miners with reindeer and herders from Norway. Most of the 538 reindeer died, but many of the herders made new lives in Alaska.",
+            "es": "El intento de 1898 de llevar comida a los mineros del Klondike con renos y pastores de Noruega. La mayoría de los 538 renos murió, pero muchos de los pastores rehicieron su vida en Alaska."
+          },
+          "details": {
+            "en": "Most of the herders were Sámi from Finnmark, hired on contracts of two years. Their journey of more than 12,000 km by sea, rail and sea again, with reindeer in the hold and in freight cars, was followed by the American press, and in Seattle the reindeer rested at Woodland Park. After the losses at Haines, the survivors were driven inland in stages and reached Circle City, on the Yukon, the following winter. Among those who came with the expedition was the Norwegian Jafet Lindeberg, one of the 'Three Lucky Swedes' who struck gold at Nome in 1898.",
+            "es": "La mayoría de los pastores eran sami de Finnmark, contratados por dos años. Su viaje de más de 12 000 km por mar, tren y otra vez mar, con renos en la bodega y en vagones de carga, lo siguió la prensa estadounidense, y en Seattle los renos descansaron en el parque Woodland. Después de las pérdidas en Haines, los sobrevivientes fueron arreados tierra adentro por etapas y llegaron a Circle City, sobre el Yukón, el invierno siguiente. Entre quienes llegaron con la expedición estaba el noruego Jafet Lindeberg, uno de los «tres suecos afortunados» que encontraron oro en Nome en 1898."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "Shipped from Norway",
+                "es": "Embarcados en Noruega"
+              },
+              "value": {
+                "en": "538 reindeer, 418 sledges, 113 people",
+                "es": "538 renos, 418 trineos, 113 personas"
+              }
+            },
+            {
+              "label": {
+                "en": "Reached Circle City",
+                "es": "Llegaron a Circle City"
+              },
+              "value": {
+                "en": "114 reindeer, February 1899",
+                "es": "114 renos, febrero de 1899"
+              }
+            }
+          ],
+          "wiki": {
+            "en": "Klondike Gold Rush",
+            "es": "Fiebre del oro de Klondike"
+          }
+        },
+        {
+          "id": "circle-city",
+          "name": {
+            "en": "Circle City",
+            "es": "Circle City"
+          },
+          "at": [
+            -144.0606,
+            65.8256
+          ],
+          "cat": "reindeer",
+          "type": "place",
+          "date": "1899-02-28",
+          "place": {
+            "en": "Circle, Alaska, on the Yukon River",
+            "es": "Circle, Alaska, sobre el río Yukón"
+          },
+          "country": "USA",
+          "text": {
+            "en": "A gold-mining town on the Yukon in Alaska, where the 114 surviving reindeer of the relief expedition arrived on 28 February 1899, eleven months after landing at Haines.",
+            "es": "Un pueblo minero de oro sobre el Yukón, en Alaska, adonde los 114 renos sobrevivientes de la expedición de socorro llegaron el 28 de febrero de 1899, once meses después de desembarcar en Haines."
+          },
+          "details": {
+            "en": "Founded in 1893 after gold was found nearby, Circle City was for a few years the largest town on the Yukon, until the Klondike strike of 1896 drew most of its miners to Dawson. By the time the reindeer arrived, the town was half empty and the food crisis was over. Circle, as it is now called, is a small village at the end of the Steese Highway. Miners named it because they thought it lay on the Arctic Circle, which is in fact about 80 km to the north.",
+            "es": "Fundado en 1893 tras el hallazgo de oro en la zona, Circle City fue durante algunos años el pueblo más grande sobre el Yukón, hasta que el hallazgo del Klondike, en 1896, se llevó a la mayoría de sus mineros a Dawson. Cuando llegaron los renos, el pueblo estaba medio vacío y la crisis de alimentos había pasado. Circle, como se llama hoy, es una pequeña aldea al final de la carretera Steese. Los mineros le pusieron ese nombre porque creían que estaba sobre el círculo polar ártico, que en realidad queda unos 80 km más al norte."
+          },
+          "wiki": {
+            "en": "Circle, Alaska",
+            "es": ""
+          }
+        }
+      ]
+    },
+    {
+      "date": "1931",
+      "title": {
+        "en": "Soviet collective herds",
+        "es": "Los rebaños colectivos soviéticos"
+      },
+      "camera": {
+        "lon": 70,
+        "lat": 65.5,
+        "zoom": 3.4
+      },
+      "text": {
+        "en": "From about 1930 the Soviet state took the reindeer of Siberia's herders into collective farms. Rich herders were persecuted, and in 1931 the Khanty and Nenets of the Kazym rose in revolt.",
+        "es": "Desde alrededor de 1930 el Estado soviético pasó los renos de los pastores de Siberia a granjas colectivas. Los pastores ricos fueron perseguidos, y en 1931 los janti y los nenets del Kazym se rebelaron."
+      },
+      "details": {
+        "en": "At the census of 1926 Siberia's peoples owned about 2.2 million reindeer, nearly all in private family herds, some of them very large. The Soviet government divided the northern peoples into 'poor' herders and 'kulaks', confiscated the big herds and pushed families into collective farms, the kolkhozes. Many herders slaughtered their animals rather than give them up, and reindeer numbers fell. Shamans and rich herders were arrested, and children were sent to boarding schools far from their families. In the basin of the Kazym river, Khanty and Forest Nenets resisted from 1931; in 1933 they killed a group of Soviet officials at a sacred lake, and the rising was crushed in 1934. New national districts, such as the Yamalo-Nenets district created in 1930, put the northern peoples on the map, but did not give them control of their herds. From the 1960s the kolkhozes were merged into big state farms, the sovkhozes. Herders became salaried workers, and the herds grew again, to about 2.4 million by the 1980s.",
+        "es": "En el censo de 1926 los pueblos de Siberia tenían unos 2,2 millones de renos, casi todos en rebaños familiares privados, algunos muy grandes. El gobierno soviético dividió a los pueblos del norte en pastores «pobres» y «kulaks», confiscó los grandes rebaños y empujó a las familias a granjas colectivas, los koljoses. Muchos pastores mataron a sus animales antes que entregarlos, y el número de renos cayó. Chamanes y pastores ricos fueron arrestados, y los niños fueron enviados a internados lejos de sus familias. En la cuenca del río Kazym, los janti y los nenets del bosque resistieron desde 1931; en 1933 mataron a un grupo de funcionarios soviéticos junto a un lago sagrado, y la rebelión fue aplastada en 1934. Los nuevos distritos nacionales, como el de Yamalia-Nenetsia, creado en 1930, pusieron a los pueblos del norte en el mapa, pero no les dieron el control de sus rebaños. Desde la década de 1960 los koljoses se fusionaron en grandes granjas estatales, los sovjoses. Los pastores pasaron a ser asalariados, y los rebaños volvieron a crecer, hasta unos 2,4 millones en la década de 1980."
+      },
+      "places": [
+        {
+          "id": "kazym-rebellion",
+          "name": {
+            "en": "The Kazym rebellion",
+            "es": "La rebelión del Kazym"
+          },
+          "at": [
+            67,
+            63.8
+          ],
+          "cat": "reindeer",
+          "type": "event",
+          "date": "1931",
+          "end": "1934",
+          "place": {
+            "en": "Kazym river basin, Khanty-Mansi region, Russia",
+            "es": "Cuenca del río Kazym, región de Janti-Mansi, Rusia"
+          },
+          "country": "RUS",
+          "text": {
+            "en": "An uprising of Khanty and Forest Nenets herders, hunters and fishers in western Siberia from 1931 to 1934 against collectivisation, the seizure of reindeer and the boarding schools.",
+            "es": "Un levantamiento de pastores, cazadores y pescadores janti y nenets del bosque en el oeste de Siberia, de 1931 a 1934, contra la colectivización, la confiscación de renos y los internados."
+          },
+          "details": {
+            "en": "The trouble began when Soviet officials at the Kazym 'culture base' took children to boarding school, banned shamans and taxed herders heavily. The Khanty met in councils, refused to hand over furs, fish and reindeer, and finally killed several officials. The army and the secret police put down the rising; dozens of people were arrested, and some were shot or died in prison. For decades the revolt was a forbidden subject, and only recently have Khanty families been able to tell its story openly.",
+            "es": "El conflicto empezó cuando los funcionarios soviéticos de la «base cultural» del Kazym llevaron a los niños a internados, prohibieron a los chamanes y cobraron fuertes impuestos a los pastores. Los janti se reunieron en consejos, se negaron a entregar pieles, pescado y renos y al final mataron a varios funcionarios. El ejército y la policía secreta aplastaron el levantamiento; decenas de personas fueron arrestadas, y algunas fueron fusiladas o murieron en prisión. Durante décadas la rebelión fue un tema prohibido, y solo hace poco las familias janti han podido contar su historia abiertamente."
+          },
+          "wiki": {
+            "en": "Kazym rebellion",
+            "es": ""
+          }
+        },
+        {
+          "id": "yamalo-nenets",
+          "name": {
+            "en": "Yamalo-Nenets Okrug",
+            "es": "Yamalia-Nenetsia"
+          },
+          "at": [
+            70.85,
+            66.86
+          ],
+          "cat": "reindeer",
+          "type": "place",
+          "date": "1930-12-10",
+          "place": {
+            "en": "Yar-Sale, the centre of the Yamal district, Yamalo-Nenets region, Russia",
+            "es": "Yar-Sale, centro del distrito de Yamal, región de Yamalia-Nenetsia, Rusia"
+          },
+          "country": "RUS",
+          "text": {
+            "en": "The Yamalo-Nenets region of north-western Siberia, created in 1930: home of the largest reindeer herds in the world and, since the 1960s, of Russia's greatest gas fields.",
+            "es": "La región de Yamalia-Nenetsia, en el noroeste de Siberia, creada en 1930: hogar de los mayores rebaños de renos del mundo y, desde la década de 1960, de los mayores yacimientos de gas de Rusia."
+          },
+          "details": {
+            "en": "The Yamal peninsula, whose name means 'the end of the land' in Nenets, and the tundra around it hold some 600,000 or more domestic reindeer, many of them in private family herds that survived Soviet rule. Nenets families move with their herds and live in conical tents called chums. The region's capital is Salekhard, on the Arctic Circle; Yar-Sale is the centre of the Yamal district, where herders come to trade and to send their children to school.",
+            "es": "La península de Yamal, cuyo nombre significa «el fin de la tierra» en nenets, y la tundra que la rodea tienen unos 600 000 renos domésticos o más, muchos de ellos en rebaños familiares privados que sobrevivieron al régimen soviético. Las familias nenets se trasladan con sus rebaños y viven en tiendas cónicas llamadas chum. La capital de la región es Salejard, sobre el círculo polar ártico; Yar-Sale es el centro del distrito de Yamal, adonde los pastores van a comerciar y a mandar a sus hijos a la escuela."
+          },
+          "wiki": {
+            "en": "Yamalo-Nenets Autonomous Okrug",
+            "es": "Distrito autónomo de Yamalia-Nenetsia"
+          }
+        }
+      ]
+    },
+    {
+      "date": "1935-03-06",
+      "title": {
+        "en": "The great reindeer drive",
+        "es": "El gran arreo de renos"
+      },
+      "camera": {
+        "lon": -150,
+        "lat": 68.5,
+        "zoom": 3.6
+      },
+      "text": {
+        "en": "In March 1935, after more than five years on the trail across Arctic Alaska, Sámi and Iñupiat herders delivered 2,370 reindeer to the Mackenzie Delta, to start herding in Canada.",
+        "es": "En marzo de 1935, después de más de cinco años de camino por el Ártico de Alaska, pastores sami e iñupiat entregaron 2370 renos en el delta del Mackenzie para iniciar el pastoreo en Canadá."
+      },
+      "details": {
+        "en": "Canada's government, worried about food for the Inuvialuit and other northern peoples as the caribou declined, bought 3,000 reindeer in 1929 from the Lomen Company of Nome, which had come to own most of Alaska's herds. The drive was expected to take eighteen months. It was led by Andrew Bahr, a Sámi herder who had come to Alaska in 1898, with a crew of Sámi and Iñupiat herders. Blizzards, wolves, mountains and the reindeer's own urge to turn back towards their home pastures slowed them down; many animals were lost and others were born on the way, so that many of those that arrived had been born on the trail. In Canada the herd was kept at Reindeer Station, and Sámi herders trained Inuvialuit apprentices. In 1937, in Alaska, the Reindeer Industry Act ruled that only Alaska Natives could own reindeer there, and the government bought out the herds of the Lomen Company and the missions.",
+        "es": "El gobierno de Canadá, preocupado por la comida de los inuvialuit y otros pueblos del norte a medida que disminuían los caribúes, compró en 1929 3000 renos a la Lomen Company de Nome, que había llegado a ser dueña de la mayoría de los rebaños de Alaska. Se esperaba que el arreo durara dieciocho meses. Lo dirigió Andrew Bahr, un pastor sami que había llegado a Alaska en 1898, con un equipo de pastores sami e iñupiat. Las ventiscas, los lobos, las montañas y el propio impulso de los renos de volver a sus pasturas de origen los demoraron; muchos animales se perdieron y otros nacieron en el camino, así que muchos de los que llegaron habían nacido durante el viaje. En Canadá el rebaño se instaló en Reindeer Station, y pastores sami formaron a aprendices inuvialuit. En 1937, en Alaska, la Ley de la Industria del Reno dispuso que solo los nativos de Alaska podían tener renos allí, y el gobierno compró los rebaños de la Lomen Company y de las misiones."
+      },
+      "moves": [
+        {
+          "side": "drive",
+          "path": [
+            [
+              -161.4,
+              66.25
+            ],
+            [
+              -160,
+              67.6
+            ],
+            [
+              -156,
+              69.2
+            ],
+            [
+              -151,
+              70.2
+            ],
+            [
+              -146,
+              70
+            ],
+            [
+              -141,
+              69.6
+            ],
+            [
+              -138,
+              69.2
+            ],
+            [
+              -135.5,
+              68.95
+            ],
+            [
+              -134.13,
+              68.71
+            ]
+          ],
+          "by": "land",
+          "label": {
+            "en": "Kotzebue Sound to the Mackenzie Delta, 1929–1935",
+            "es": "Del estrecho de Kotzebue al delta del Mackenzie, 1929-1935"
+          }
+        }
+      ],
+      "places": [
+        {
+          "id": "canadian-reindeer-drive",
+          "name": {
+            "en": "The Canadian reindeer drive",
+            "es": "El arreo de renos hacia Canadá"
+          },
+          "at": [
+            -134.13,
+            68.71
+          ],
+          "cat": "reindeer",
+          "type": "event",
+          "date": "1929-12",
+          "end": "1935-03-06",
+          "place": {
+            "en": "From Kotzebue Sound, Alaska, to Reindeer Station, Mackenzie Delta, Northwest Territories, Canada",
+            "es": "Del estrecho de Kotzebue, Alaska, a Reindeer Station, delta del Mackenzie, Territorios del Noroeste, Canadá"
+          },
+          "country": "CAN",
+          "text": {
+            "en": "A drive of reindeer from Kotzebue Sound in Alaska to the Mackenzie Delta in Canada, well over 2,000 km, which began in December 1929 and ended in March 1935.",
+            "es": "Un arreo de renos desde el estrecho de Kotzebue, en Alaska, hasta el delta del Mackenzie, en Canadá, de mucho más de 2000 km, que empezó en diciembre de 1929 y terminó en marzo de 1935."
+          },
+          "details": {
+            "en": "The herd was meant to cross the Brooks Range and the Arctic coast in a year and a half. Instead it was driven back by storms, lost hundreds of animals to wolves and stampedes, and had to wait out whole seasons while fawns were born and grew. Andrew Bahr, then over sixty, kept going. In early 1935 the reindeer were finally driven across the ice of the Mackenzie's channels. A small herd descended from them still grazes near Inuvik.",
+            "es": "El rebaño debía cruzar la cordillera Brooks y la costa ártica en un año y medio. En cambio, las tormentas lo hicieron retroceder, perdió cientos de animales por los lobos y las estampidas y tuvo que esperar estaciones enteras mientras nacían y crecían las crías. Andrew Bahr, que ya pasaba los sesenta años, siguió adelante. A comienzos de 1935 los renos cruzaron por fin el hielo de los brazos del Mackenzie. Un pequeño rebaño que desciende de ellos todavía pasta cerca de Inuvik."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "Bought",
+                "es": "Comprados"
+              },
+              "value": {
+                "en": "3,000 reindeer, 1929",
+                "es": "3000 renos, 1929"
+              }
+            },
+            {
+              "label": {
+                "en": "Delivered",
+                "es": "Entregados"
+              },
+              "value": {
+                "en": "2,370 reindeer, March 1935",
+                "es": "2370 renos, marzo de 1935"
+              }
+            }
+          ],
+          "wiki": {
+            "en": "Reindeer Station",
+            "es": ""
+          }
+        },
+        {
+          "id": "reindeer-act-1937",
+          "name": {
+            "en": "The Reindeer Industry Act of 1937",
+            "es": "La Ley de la Industria del Reno de 1937"
+          },
+          "at": [
+            -165.4064,
+            64.5011
+          ],
+          "cat": "reindeer",
+          "type": "event",
+          "date": "1937-09-01",
+          "place": {
+            "en": "Nome, Alaska",
+            "es": "Nome, Alaska"
+          },
+          "country": "USA",
+          "text": {
+            "en": "A US law of 1 September 1937 that allowed only Alaska Natives to own reindeer in Alaska, after a white-owned company had built up the largest herds.",
+            "es": "Una ley de Estados Unidos del 1 de septiembre de 1937 que permitió solo a los nativos de Alaska tener renos en Alaska, después de que una empresa de dueños blancos formara los rebaños más grandes."
+          },
+          "details": {
+            "en": "From 1914 Carl Lomen and his family firm in Nome bought reindeer, built slaughterhouses and shipped meat south, promoting it with Santa Claus parades. Native herders complained that the company's herds swallowed theirs. The act made reindeer herding in Alaska a Native industry, and the government bought out the non-Native herds. But the herds were already collapsing, and by the 1950s only a fraction remained. Today the reindeer of the Seward Peninsula belong to Iñupiat families organised in the Kawerak Reindeer Herders Association.",
+            "es": "Desde 1914 Carl Lomen y su empresa familiar de Nome compraron renos, construyeron mataderos y enviaron carne al sur, promocionándola con desfiles de Papá Noel. Los pastores nativos se quejaban de que los rebaños de la empresa se tragaban los suyos. La ley convirtió el pastoreo de renos de Alaska en una actividad nativa, y el gobierno compró los rebaños no nativos. Pero los rebaños ya se estaban derrumbando, y hacia la década de 1950 solo quedaba una parte. Hoy los renos de la península de Seward pertenecen a familias iñupiat organizadas en la Asociación de Pastores de Renos Kawerak."
+          }
+        }
+      ]
+    },
+    {
+      "date": "1944",
+      "title": {
+        "en": "The Dukha, cut off by a border",
+        "es": "Los dukha, separados por una frontera"
+      },
+      "camera": {
+        "lon": 97.8,
+        "lat": 51.9,
+        "zoom": 6
+      },
+      "text": {
+        "en": "When the Soviet Union annexed Tuva in 1944, the border with Mongolia closed. Tuvan reindeer herders on the Mongolian side became the Dukha, the last reindeer herders of Mongolia.",
+        "es": "Cuando la Unión Soviética anexó Tuvá en 1944, la frontera con Mongolia se cerró. Los pastores de renos tuvanos del lado mongol se convirtieron en los dukha, los últimos pastores de renos de Mongolia."
+      },
+      "details": {
+        "en": "The Sayan mountains, where Russia, Tuva and Mongolia meet, are among the southernmost homes of reindeer herding. Here the Tozhu (Todzha) Tuvans and their neighbours have ridden reindeer for centuries, sitting forward over the animals' shoulders, and some scholars think reindeer riding was first copied here from horse riding. The herders moved freely across the mountains until Tuva, independent since 1921, was absorbed into the Soviet Union in 1944. Families on the Mongolian side, in the taiga of Khövsgöl, were cut off from their relatives. Mongolians call them Tsaatan, 'those with reindeer'; they call themselves Dukha. In Mongolia's socialist years they worked in state fishing and hunting cooperatives, which also managed their herds; after 1990 they lost that support and many reindeer. On the Russian side, the Tozhu herds also fell sharply after the Soviet Union collapsed. Both peoples now live partly from tourism, and their herds are small and inbred.",
+        "es": "Los montes Sayanes, donde se encuentran Rusia, Tuvá y Mongolia, están entre los hogares más australes del pastoreo de renos. Aquí los tuvanos tozhu (todzha) y sus vecinos montan renos desde hace siglos, sentados hacia adelante sobre los hombros del animal, y algunos estudiosos creen que la monta de renos se copió aquí por primera vez de la monta de caballos. Los pastores se movían libremente por las montañas hasta que Tuvá, independiente desde 1921, fue absorbida por la Unión Soviética en 1944. Las familias del lado mongol, en la taiga de Khövsgöl, quedaron separadas de sus parientes. Los mongoles los llaman tsaatan, «los que tienen renos»; ellos se llaman a sí mismos dukha. En los años socialistas de Mongolia trabajaron en cooperativas estatales de pesca y caza, que también manejaban sus rebaños; después de 1990 perdieron ese apoyo y muchos renos. Del lado ruso, los rebaños tozhu también cayeron mucho tras el derrumbe de la Unión Soviética. Ambos pueblos viven hoy en parte del turismo, y sus rebaños son pequeños y endogámicos."
+      },
+      "moves": [
+        {
+          "side": "dukha",
+          "path": [
+            [
+              96,
+              52.47
+            ],
+            [
+              97.4,
+              52
+            ],
+            [
+              98.6,
+              51.6
+            ],
+            [
+              99.35,
+              51.36
+            ]
+          ],
+          "by": "land",
+          "label": {
+            "en": "From the Todzha basin to the Mongolian taiga",
+            "es": "De la cuenca de Todzha a la taiga mongola"
+          }
+        }
+      ],
+      "places": [
+        {
+          "id": "dukha-reindeer",
+          "name": {
+            "en": "Dukha reindeer",
+            "es": "Reno dukha"
+          },
+          "at": [
+            99.35,
+            51.36
+          ],
+          "cat": "reindeer",
+          "type": "breed",
+          "date": "1944",
+          "place": {
+            "en": "The taiga west of the Darkhad valley, Khövsgöl, Mongolia",
+            "es": "La taiga al oeste del valle de Darkhad, Khövsgöl, Mongolia"
+          },
+          "country": "MNG",
+          "text": {
+            "en": "The reindeer of the Dukha (Tsaatan) of northern Mongolia, ridden, milked and used to carry loads in the taiga; a few thousand animals kept by a few dozen families.",
+            "es": "Los renos de los dukha (tsaatan) del norte de Mongolia, que se montan, se ordeñan y llevan cargas en la taiga; unos pocos miles de animales en manos de unas pocas decenas de familias."
+          },
+          "details": {
+            "en": "Dukha families live in the East and West Taiga of Tsagaannuur district, moving camp several times a year to find lichen and to escape the summer heat and insects. They milk their reindeer and make cheese, ride them and use them to carry their tents, but rarely kill them for meat, which used to come from hunting. Since hunting bans and protected areas limited their hunting in the 2010s, the state pays them a small allowance, and many families earn money from tourists. Inbreeding has weakened the herds, and vets and aid groups work with the herders to treat disease.",
+            "es": "Las familias dukha viven en la Taiga Este y la Taiga Oeste del distrito de Tsagaannuur, y mudan su campamento varias veces al año para buscar liquen y escapar del calor y los insectos del verano. Ordeñan a sus renos y hacen queso, los montan y los usan para llevar sus tiendas, pero rara vez los matan para comer: la carne venía de la caza. Desde que las prohibiciones de caza y las áreas protegidas limitaron su caza en la década de 2010, el Estado les paga una pequeña asignación, y muchas familias ganan dinero con los turistas. La endogamia ha debilitado los rebaños, y veterinarios y grupos de ayuda trabajan con los pastores para tratar enfermedades."
+          },
+          "wiki": {
+            "en": "Dukha",
+            "es": ""
+          }
+        },
+        {
+          "id": "tozhu-reindeer",
+          "name": {
+            "en": "Tozhu reindeer",
+            "es": "Reno tozhu"
+          },
+          "at": [
+            96,
+            52.47
+          ],
+          "cat": "reindeer",
+          "type": "breed",
+          "date": "1700",
+          "place": {
+            "en": "The Todzha (Tozhu) basin, north-east Tuva, Russia",
+            "es": "La cuenca de Todzha (Tozhu), noreste de Tuvá, Rusia"
+          },
+          "country": "RUS",
+          "text": {
+            "en": "The reindeer of the Tozhu Tuvans of the Sayan mountains, among the southernmost reindeer herded anywhere, ridden and used to carry loads through the mountain taiga.",
+            "es": "Los renos de los tuvanos tozhu de los montes Sayanes, de los renos pastoreados más australes del mundo, que se montan y llevan cargas por la taiga de montaña."
+          },
+          "details": {
+            "en": "Reindeer herding in Tuva may be very old, perhaps going back to the first millennium BC, though the evidence is thin. The Tozhu ride with a saddle placed over the shoulders, use the reindeer to carry loads when they move camp and milk the does. In Soviet times their herds were gathered into state farms; after 1991 numbers fell steeply through poaching, wolves and the loss of state support. Efforts to bring back herding in Todzha have had mixed success.",
+            "es": "El pastoreo de renos en Tuvá puede ser muy antiguo, quizá del primer milenio a. C., aunque las pruebas son escasas. Los tozhu montan con una silla colocada sobre los hombros, usan los renos para llevar cargas cuando mudan el campamento y ordeñan a las hembras. En tiempos soviéticos sus rebaños se reunieron en granjas estatales; después de 1991 el número cayó en picada por la caza furtiva, los lobos y la pérdida del apoyo estatal. Los esfuerzos por recuperar el pastoreo en Todzha han tenido resultados desiguales."
+          },
+          "wiki": {
+            "en": "Todzhinsky District",
+            "es": ""
+          }
+        }
+      ]
+    },
+    {
+      "date": "1952-04-12",
+      "title": {
+        "en": "Reindeer in new lands",
+        "es": "Renos en tierras nuevas"
+      },
+      "camera": {
+        "lon": 2,
+        "lat": 57.5,
+        "zoom": 3.6
+      },
+      "text": {
+        "en": "On 12 April 1952 the Sámi herder Mikel Utsi brought seven reindeer from Sweden to Scotland. Their descendants still roam the Cairngorms, where wild reindeer died out thousands of years ago.",
+        "es": "El 12 de abril de 1952 el pastor sami Mikel Utsi llevó siete renos de Suecia a Escocia. Sus descendientes todavía recorren los Cairngorms, donde los renos salvajes desaparecieron hace miles de años."
+      },
+      "details": {
+        "en": "Utsi first saw the Cairngorm mountains in 1947 and thought their high plateau, with its lichens and cold, much like his native Lapland. With his wife, the anthropologist Ethel Lindgren, he brought two bulls and five cows by ship, kept them in quarantine at Edinburgh Zoo and released them in the Cairngorms; more animals followed. Reindeer had once lived wild in Scotland, but how long ago is disputed. A saga tells of Orkney earls hunting them in Caithness in the 1100s, but most scholars doubt it, since the youngest reindeer bones found in Scotland are many thousands of years old. Reindeer have been taken to other new lands too. Norwegian whalers brought them to the sub-Antarctic island of South Georgia from 1911, for meat and sport; they spread and damaged the native plants, and were removed in 2013–2014. Reindeer brought to Alaska, Canada, Iceland and Greenland founded herds that still live there.",
+        "es": "Utsi vio por primera vez los montes Cairngorm en 1947 y le pareció que su meseta alta, con sus líquenes y su frío, se parecía mucho a su Laponia natal. Con su esposa, la antropóloga Ethel Lindgren, llevó en barco dos machos y cinco hembras, los tuvo en cuarentena en el zoológico de Edimburgo y los soltó en los Cairngorms; después llegaron más animales. Los renos habían vivido en estado salvaje en Escocia, pero se discute hasta cuándo. Una saga cuenta que los condes de las Orcadas los cazaban en Caithness en el siglo XII, pero la mayoría de los estudiosos lo duda, porque los huesos de reno más recientes hallados en Escocia tienen muchos miles de años. Los renos también fueron llevados a otras tierras nuevas. Los balleneros noruegos los llevaron a la isla subantártica de Georgia del Sur desde 1911, para tener carne y caza; se multiplicaron y dañaron la vegetación nativa, y fueron retirados en 2013-2014. Los renos llevados a Alaska, Canadá, Islandia y Groenlandia fundaron rebaños que todavía viven allí."
+      },
+      "moves": [
+        {
+          "side": "scotland",
+          "path": [
+            [
+              11.85,
+              57.68
+            ],
+            [
+              11.3,
+              57.7
+            ],
+            [
+              10.9,
+              58
+            ],
+            [
+              8,
+              57.9
+            ],
+            [
+              4,
+              57.2
+            ],
+            [
+              0,
+              56.5
+            ],
+            [
+              -2,
+              56.1
+            ],
+            [
+              -3.17,
+              55.99
+            ]
+          ],
+          "by": "sea",
+          "label": {
+            "en": "Seven reindeer by sea to Leith, 1952",
+            "es": "Siete renos por mar a Leith, 1952"
+          }
+        },
+        {
+          "side": "scotland",
+          "path": [
+            [
+              -3.17,
+              55.99
+            ],
+            [
+              -3.27,
+              55.94
+            ],
+            [
+              -3.43,
+              56.4
+            ],
+            [
+              -3.73,
+              56.7
+            ],
+            [
+              -4.2,
+              56.93
+            ],
+            [
+              -3.83,
+              57.19
+            ],
+            [
+              -3.68,
+              57.17
+            ]
+          ],
+          "by": "land",
+          "label": {
+            "en": "Quarantine at Edinburgh, then the Cairngorms",
+            "es": "Cuarentena en Edimburgo y luego los Cairngorms"
+          }
+        }
+      ],
+      "places": [
+        {
+          "id": "cairngorm-reindeer",
+          "name": {
+            "en": "Cairngorm reindeer herd",
+            "es": "Rebaño de renos de Cairngorm"
+          },
+          "at": [
+            -3.68,
+            57.17
+          ],
+          "cat": "reindeer",
+          "type": "breed",
+          "date": "1952",
+          "place": {
+            "en": "Glenmore, in the Cairngorms, Scottish Highlands",
+            "es": "Glenmore, en los Cairngorms, Tierras Altas de Escocia"
+          },
+          "country": "GBR",
+          "text": {
+            "en": "Britain's only free-ranging reindeer herd, started in 1952 with Swedish reindeer; about 150 animals graze the high Cairngorm mountains and are a favourite with visitors.",
+            "es": "El único rebaño de renos en libertad de Gran Bretaña, iniciado en 1952 con renos suecos; unos 150 animales pastan en las alturas de los montes Cairngorm y son los favoritos de los visitantes."
+          },
+          "details": {
+            "en": "The herd is run from Glenmore, near Aviemore, and roams the high ground of the Cairngorms and, in a second group, the Cromdale hills. After Utsi and Lindgren died, the herd passed to Alan and Tilly Smith, who had worked with it, and their family still runs it. Visitors walk up the hill with the herders to see the reindeer, which are tame and handled every day, and each has a name. In winter some of them take part in Christmas events around Britain.",
+            "es": "El rebaño se maneja desde Glenmore, cerca de Aviemore, y recorre las alturas de los Cairngorms y, en un segundo grupo, las colinas de Cromdale. Cuando murieron Utsi y Lindgren, el rebaño pasó a Alan y Tilly Smith, que habían trabajado con él, y su familia todavía lo dirige. Los visitantes suben la colina con los pastores para ver a los renos, que son mansos y se manejan a diario, y cada uno tiene nombre. En invierno algunos participan en actos navideños en distintos lugares de Gran Bretaña."
+          },
+          "wiki": {
+            "en": "Cairngorm reindeer herd",
+            "es": ""
+          }
+        },
+        {
+          "id": "mikel-utsi",
+          "name": {
+            "en": "Mikel Utsi",
+            "es": "Mikel Utsi"
+          },
+          "at": [
+            -3.7,
+            57.17
+          ],
+          "cat": "reindeer",
+          "type": "person",
+          "date": "1952",
+          "life": [
+            "1908",
+            "1979"
+          ],
+          "place": {
+            "en": "Glenmore, Scotland (from Swedish Lapland)",
+            "es": "Glenmore, Escocia (de la Laponia sueca)"
+          },
+          "country": "SWE",
+          "text": {
+            "en": "A Sámi reindeer herder from Sweden who in 1952 brought reindeer back to Scotland and founded the Cairngorm herd with his wife, Ethel Lindgren.",
+            "es": "Un pastor sami de renos de Suecia que en 1952 devolvió los renos a Escocia y fundó el rebaño de Cairngorm con su esposa, Ethel Lindgren."
+          },
+          "details": {
+            "en": "Mikel Utsi grew up in a herding family in Swedish Lapland and worked as a herder before he met Ethel Lindgren there, where she had gone to study Sámi life. He settled with her in Cambridge and spent the rest of his life between England and the Cairngorms, herding his reindeer and arguing for the value of Sámi knowledge. The couple also founded the Reindeer Council of the United Kingdom to promote the study of reindeer.",
+            "es": "Mikel Utsi creció en una familia de pastores de la Laponia sueca y trabajó como pastor antes de conocer allí a Ethel Lindgren, que había ido a estudiar la vida sami. Se instaló con ella en Cambridge y pasó el resto de su vida entre Inglaterra y los Cairngorms, cuidando sus renos y defendiendo el valor del saber sami. La pareja fundó además el Consejo del Reno del Reino Unido para promover el estudio de los renos."
+          }
+        },
+        {
+          "id": "ethel-lindgren",
+          "name": {
+            "en": "Ethel John Lindgren",
+            "es": "Ethel John Lindgren"
+          },
+          "at": [
+            0.1218,
+            52.2053
+          ],
+          "cat": "reindeer",
+          "type": "person",
+          "date": "1952",
+          "life": [
+            "1905",
+            "1988"
+          ],
+          "place": {
+            "en": "Cambridge, England, and the Cairngorms",
+            "es": "Cambridge, Inglaterra, y los Cairngorms"
+          },
+          "country": "GBR",
+          "text": {
+            "en": "An American-born anthropologist at Cambridge who studied the reindeer-herding Evenki of Manchuria and, with Mikel Utsi, founded the Cairngorm reindeer herd in 1952.",
+            "es": "Una antropóloga nacida en Estados Unidos y radicada en Cambridge que estudió a los evenkis pastores de renos de Manchuria y que, con Mikel Utsi, fundó en 1952 el rebaño de renos de Cairngorm."
+          },
+          "details": {
+            "en": "Lindgren travelled in the 1920s and 1930s to north-western Manchuria, where she lived among the Reindeer Evenki, then often called the Reindeer Tungus, and wrote about their herding and shamanism. After Utsi's death she ran the herd until her own. Her photographs and notes on the Evenki are among the few records of a herding people of China before the revolution; a small group of their descendants still herds reindeer at Aoluguya, in Inner Mongolia.",
+            "es": "Lindgren viajó en las décadas de 1920 y 1930 al noroeste de Manchuria, donde vivió entre los evenkis de los renos, entonces a menudo llamados tunguses de los renos, y escribió sobre su pastoreo y su chamanismo. Tras la muerte de Utsi dirigió el rebaño hasta su propia muerte. Sus fotos y notas sobre los evenkis están entre los pocos registros de un pueblo pastor de China antes de la revolución; un pequeño grupo de sus descendientes todavía cría renos en Aoluguya, en Mongolia Interior."
+          },
+          "wiki": {
+            "en": "Ethel John Lindgren",
+            "es": ""
+          }
+        },
+        {
+          "id": "south-georgia-reindeer",
+          "name": {
+            "en": "The reindeer of South Georgia",
+            "es": "Los renos de Georgia del Sur"
+          },
+          "at": [
+            -36.5092,
+            -54.2811
+          ],
+          "cat": "reindeer",
+          "type": "event",
+          "date": "1911",
+          "end": "2014",
+          "place": {
+            "en": "Grytviken, South Georgia, South Atlantic",
+            "es": "Grytviken, Georgia del Sur, Atlántico Sur"
+          },
+          "country": "SGS",
+          "text": {
+            "en": "Reindeer taken from Norway to the sub-Antarctic island of South Georgia by whalers from 1911; they grew to thousands, damaged the island's plants and were removed in 2013–2014.",
+            "es": "Renos llevados de Noruega a la isla subantártica de Georgia del Sur por balleneros desde 1911; llegaron a miles, dañaron la vegetación de la isla y fueron retirados en 2013-2014."
+          },
+          "details": {
+            "en": "The Norwegian whaling stations, such as Grytviken, wanted fresh meat and hunting. Glaciers kept the reindeer in separate herds, which grew for a century with no predators, eating the tussock grass that seabirds need for nesting. As the glaciers retreated and the reindeer threatened to spread across the island, the territory's government decided to remove them. Sámi herders from Norway helped to round them up, and the rest were shot by marksmen.",
+            "es": "Las estaciones balleneras noruegas, como Grytviken, querían carne fresca y caza. Los glaciares mantenían a los renos en rebaños separados, que crecieron durante un siglo sin depredadores, comiendo el pasto tussock que las aves marinas necesitan para anidar. Cuando los glaciares retrocedieron y los renos amenazaron con extenderse por toda la isla, el gobierno del territorio decidió retirarlos. Pastores sami de Noruega ayudaron a reunirlos, y el resto fue abatido por tiradores."
+          },
+          "wiki": {
+            "en": "Grytviken",
+            "es": "Grytviken"
+          }
+        }
+      ]
+    },
+    {
+      "date": "1985-08-23",
+      "title": {
+        "en": "Four Soviet breeds",
+        "es": "Cuatro razas soviéticas"
+      },
+      "camera": {
+        "lon": 120,
+        "lat": 66,
+        "zoom": 2.4
+      },
+      "text": {
+        "en": "In 1985 the Soviet Ministry of Agriculture registered four breeds of reindeer, the Nenets, Chukotka, Evenk and Even, each shaped by a different people and landscape.",
+        "es": "En 1985 el Ministerio de Agricultura soviético registró cuatro razas de renos, la nenets, la de Chukotka, la evenki y la even, cada una formada por un pueblo y un paisaje distintos."
+      },
+      "details": {
+        "en": "Soviet scientists had studied reindeer for decades, at an institute of reindeer herding founded in Leningrad in 1931 and on experimental farms across the north. After some fifteen years of work, on 23 August 1985 four breeds were officially approved, each described by its size, build and use. The Nenets reindeer of the tundra west of the Yenisei is a strong sled animal; the Chukotka reindeer of the far north-east, also known as the khargin, was bred for meat; the Evenk reindeer of the Siberian taiga, the largest, is ridden and carries packs; the Even reindeer of the mountains of Yakutia and the Okhotsk coast is ridden and milked. Other herds, such as those of the Dolgan of Taimyr, who pull their wooden sledge-houses with reindeer, or of the Tozhu, were never given a breed name. After the Soviet Union fell in 1991 the state farms collapsed, and Russia's reindeer fell from about 2.2 million to about 1.2 million by 2000; they have since recovered to around 1.7 million, most of them Nenets reindeer.",
+        "es": "Los científicos soviéticos habían estudiado los renos durante décadas, en un instituto de pastoreo de renos fundado en Leningrado en 1931 y en granjas experimentales de todo el norte. Tras unos quince años de trabajo, el 23 de agosto de 1985 se aprobaron oficialmente cuatro razas, cada una descrita por su tamaño, su conformación y su uso. El reno nenezo de la tundra al oeste del Yeniséi es un fuerte animal de trineo; el reno de Chukotka, del extremo noreste, también llamado khargin, se crió para carne; el reno evenki de la taiga siberiana, el más grande, se monta y lleva cargas; el reno even de las montañas de Yakutia y la costa de Ojotsk se monta y se ordeña. Otros rebaños, como los de los dolganos de Taimyr, que tiran de sus casas-trineo de madera con renos, o los de los tozhu, nunca recibieron nombre de raza. Tras la caída de la Unión Soviética en 1991, las granjas estatales se derrumbaron, y los renos de Rusia bajaron de unos 2,2 millones a unos 1,2 millones hacia 2000; desde entonces se recuperaron hasta cerca de 1,7 millones, la mayoría renos nenezos."
+      },
+      "places": [
+        {
+          "id": "nenets-reindeer",
+          "name": {
+            "en": "Nenets reindeer",
+            "es": "Reno nenezo"
+          },
+          "at": [
+            69.5,
+            70
+          ],
+          "cat": "reindeer",
+          "type": "breed",
+          "date": "1700",
+          "place": {
+            "en": "The Yamal peninsula, Yamalo-Nenets region, Russia",
+            "es": "La península de Yamal, región de Yamalia-Nenetsia, Rusia"
+          },
+          "country": "RUS",
+          "text": {
+            "en": "The tundra reindeer of the Nenets, herded in huge numbers from the White Sea to the Yenisei; about 1.4 million of them make it by far the most numerous reindeer breed.",
+            "es": "El reno de tundra de los nenets, criado en enormes cantidades desde el mar Blanco hasta el Yeniséi; con unos 1,4 millones de animales es, por lejos, la raza de renos más numerosa."
+          },
+          "details": {
+            "en": "The Nenets built up great herds in the 1700s and 1800s, when some rich families owned thousands of animals. Their reindeer are medium-sized, strong and hardy, bred for pulling sledges over the snow and for meat and hides. Nenets herders train sled reindeer from a young age and harness them three to five abreast, with a trusted castrated male as leader. More than a third of Russia's reindeer live in the Yamalo-Nenets region alone, many in private family herds.",
+            "es": "Los nenets formaron grandes rebaños en los siglos XVIII y XIX, cuando algunas familias ricas tenían miles de animales. Sus renos son de tamaño mediano, fuertes y resistentes, criados para tirar de trineos sobre la nieve y para carne y cueros. Los pastores nenets entrenan a los renos de trineo desde jóvenes y los enganchan de tres a cinco en fila, uno al lado del otro, con un macho castrado de confianza como guía. Más de un tercio de los renos de Rusia vive solo en la región de Yamalia-Nenetsia, muchos en rebaños familiares privados."
+          },
+          "wiki": {
+            "en": "Nenets people",
+            "es": ""
+          }
+        },
+        {
+          "id": "chukotka-reindeer",
+          "name": {
+            "en": "Chukotka reindeer",
+            "es": "Reno de Chukotka"
+          },
+          "at": [
+            174,
+            65.5
+          ],
+          "cat": "reindeer",
+          "type": "breed",
+          "date": "1700",
+          "place": {
+            "en": "The tundra of Chukotka, Russia",
+            "es": "La tundra de Chukotka, Rusia"
+          },
+          "country": "RUS",
+          "text": {
+            "en": "The reindeer of the Chukchi and Koryak herders of Russia's far north-east, a compact, heavy animal bred above all for meat; also known as the khargin.",
+            "es": "El reno de los pastores chukchis y koriakos del extremo noreste de Rusia, un animal compacto y pesado criado sobre todo para carne; también llamado khargin."
+          },
+          "details": {
+            "en": "The reindeer Chukchi, as distinct from the coastal Chukchi who hunted sea mammals, held large herds by the 1700s and resisted Russian conquest for decades. Their reindeer were the ones Sheldon Jackson bought for Alaska. In Soviet times Chukotka had about half a million reindeer; after 1991 the herds crashed to under 100,000 as state farms failed and herders left. They have recovered only in part, to a little over 200,000.",
+            "es": "Los chukchis de los renos, a diferencia de los chukchis de la costa, que cazaban mamíferos marinos, tenían grandes rebaños ya en el siglo XVIII y resistieron durante décadas la conquista rusa. Sus renos fueron los que Sheldon Jackson compró para Alaska. En tiempos soviéticos Chukotka tenía cerca de medio millón de renos; después de 1991 los rebaños se derrumbaron a menos de 100 000, cuando fracasaron las granjas estatales y los pastores se fueron. Solo se han recuperado en parte, hasta poco más de 200 000."
+          },
+          "wiki": {
+            "en": "Chukchi people",
+            "es": ""
+          }
+        },
+        {
+          "id": "evenk-reindeer",
+          "name": {
+            "en": "Evenk reindeer",
+            "es": "Reno evenki"
+          },
+          "at": [
+            100.2,
+            64.3
+          ],
+          "cat": "reindeer",
+          "type": "breed",
+          "date": "1600",
+          "place": {
+            "en": "The taiga of Evenkia, around Tura, Krasnoyarsk region, Russia",
+            "es": "La taiga de Evenkia, en torno a Tura, región de Krasnoyarsk, Rusia"
+          },
+          "country": "RUS",
+          "text": {
+            "en": "The large taiga reindeer of the Evenk, ridden and used as pack animals across the forests of central and eastern Siberia; the Evenk saddle sits over the shoulders.",
+            "es": "El gran reno de taiga de los evenkis, que se monta y se usa como animal de carga en los bosques del centro y el este de Siberia; la silla evenki va sobre los hombros."
+          },
+          "details": {
+            "en": "The Evenk, spread across a huge area of Siberia from the Yenisei to the Pacific, were hunters who used reindeer to travel. A reindeer's back is weak, so the Evenk saddle rests on its shoulders, and the rider mounts from the right with the help of a long staff that also keeps him or her balanced. Herds were small, a few dozen animals per family, and the does were milked. The breed counts only about 20,000 animals today and is considered rare.",
+            "es": "Los evenkis, repartidos por una enorme región de Siberia, del Yeniséi al Pacífico, eran cazadores que usaban renos para viajar. El lomo del reno es débil, así que la silla evenki se apoya sobre sus hombros, y el jinete monta por la derecha con ayuda de un largo bastón que también le da equilibrio. Los rebaños eran pequeños, unas pocas decenas de animales por familia, y las hembras se ordeñaban. La raza cuenta hoy con solo unos 20 000 animales y se considera rara."
+          },
+          "wiki": {
+            "en": "Evenks",
+            "es": ""
+          }
+        },
+        {
+          "id": "even-reindeer",
+          "name": {
+            "en": "Even reindeer",
+            "es": "Reno even"
+          },
+          "at": [
+            130,
+            66.5
+          ],
+          "cat": "reindeer",
+          "type": "breed",
+          "date": "1600",
+          "place": {
+            "en": "The Verkhoyansk mountains, Yakutia, Russia",
+            "es": "Los montes de Verjoyansk, Yakutia, Rusia"
+          },
+          "country": "RUS",
+          "text": {
+            "en": "The reindeer of the Even of Yakutia and the Okhotsk coast, small, tough mountain animals that are ridden, milked and used to carry loads; there are about 90,000.",
+            "es": "Los renos de los evenos de Yakutia y la costa de Ojotsk, animales de montaña pequeños y duros que se montan, se ordeñan y llevan cargas; hay unos 90 000."
+          },
+          "details": {
+            "en": "The Even, close relatives of the Evenk, herd in the mountains of north-eastern Siberia, where winter temperatures can fall below -60 °C. Their reindeer carry riders and packs over rough ground and dig for lichen under deep snow. In Soviet times Even herders were gathered into state farms; after 1991 many herds were lost, and the Even now herd mostly in family and clan communities called obshchinas.",
+            "es": "Los evenos, parientes cercanos de los evenkis, pastorean en las montañas del noreste de Siberia, donde en invierno la temperatura puede bajar de -60 °C. Sus renos llevan jinetes y cargas por terreno difícil y escarban en busca de liquen bajo la nieve profunda. En tiempos soviéticos los pastores evenos fueron reunidos en granjas estatales; después de 1991 se perdieron muchos rebaños, y hoy los evenos pastorean sobre todo en comunidades familiares y de clan llamadas obshchinas."
+          },
+          "wiki": {
+            "en": "Evens",
+            "es": ""
+          }
+        }
+      ]
+    },
+    {
+      "date": "1986-04-26",
+      "title": {
+        "en": "Chernobyl's fallout",
+        "es": "La lluvia radiactiva de Chernóbil"
+      },
+      "camera": {
+        "lon": 20,
+        "lat": 59,
+        "zoom": 3.2
+      },
+      "text": {
+        "en": "In April 1986 the Chernobyl reactor exploded, and rain carried its fallout onto the pastures of central Norway and Sweden. The lichen soaked it up, and the Southern Sámi's reindeer became radioactive.",
+        "es": "En abril de 1986 explotó el reactor de Chernóbil, y la lluvia llevó su polvo radiactivo a las pasturas del centro de Noruega y Suecia. El liquen lo absorbió, y los renos de los sami del sur se volvieron radiactivos."
+      },
+      "details": {
+        "en": "Lichens have no roots and take their food from the air and the rain, so they trapped the caesium-137 that fell from the Chernobyl cloud in late April and May 1986. Reindeer eat lichen all winter, and by autumn some had tens of thousands of becquerels of caesium per kilogram of meat. Sweden first applied a limit of 300 becquerels per kilogram, and that season about three-quarters of the reindeer slaughtered there were condemned; much of the meat was buried or fed to animals on fur farms. Sweden then raised the limit for reindeer meat, which people eat less often, to 1,500 becquerels, and Norway also raised its limits. Herders in Jämtland, Trøndelag and southern Lapland moved their slaughter earlier, fed their animals clean fodder before slaughter and gave them salt licks with a compound that binds caesium. The state paid compensation, but many Southern Sámi felt that a disaster they had nothing to do with had struck at the heart of their way of life. Caesium levels have fallen slowly since, but in some years they still rise.",
+        "es": "Los líquenes no tienen raíces y toman su alimento del aire y de la lluvia, así que atraparon el cesio 137 que cayó de la nube de Chernóbil a fines de abril y en mayo de 1986. Los renos comen liquen todo el invierno, y para el otoño algunos tenían decenas de miles de becquerelios de cesio por kilo de carne. Suecia aplicó primero un límite de 300 becquerelios por kilo, y esa temporada cerca de tres cuartas partes de los renos faenados allí fueron descartados; mucha de esa carne se enterró o se usó para alimentar animales de criaderos de pieles. Luego Suecia subió el límite para la carne de reno, que se come con menos frecuencia, a 1500 becquerelios, y Noruega también subió sus límites. Los pastores de Jämtland, Trøndelag y el sur de Laponia adelantaron la faena, alimentaron a sus animales con forraje limpio antes de matarlos y les dieron bloques de sal con un compuesto que retiene el cesio. El Estado pagó indemnizaciones, pero muchos sami del sur sintieron que un desastre ajeno había golpeado el corazón de su forma de vida. Los niveles de cesio han bajado despacio desde entonces, pero algunos años todavía suben."
+      },
+      "places": [
+        {
+          "id": "chernobyl-disaster",
+          "name": {
+            "en": "Chernobyl disaster",
+            "es": "Accidente de Chernóbil"
+          },
+          "at": [
+            30.0997,
+            51.3894
+          ],
+          "cat": "reindeer",
+          "type": "event",
+          "date": "1986-04-26",
+          "place": {
+            "en": "Chernobyl nuclear power plant, near Pripyat, Ukraine",
+            "es": "Central nuclear de Chernóbil, cerca de Prípiat, Ucrania"
+          },
+          "country": "UKR",
+          "text": {
+            "en": "The explosion of reactor 4 of the Chernobyl nuclear power plant in Soviet Ukraine on 26 April 1986, which spread radioactive fallout across much of Europe.",
+            "es": "La explosión del reactor 4 de la central nuclear de Chernóbil, en la Ucrania soviética, el 26 de abril de 1986, que esparció polvo radiactivo por gran parte de Europa."
+          },
+          "details": {
+            "en": "The radioactive cloud drifted north-west over Belarus and the Baltic towards Scandinavia, where the alarm was raised on 28 April when workers at a Swedish nuclear plant set off its radiation monitors. Where rain fell as the cloud passed, the fallout came down to the ground. Farmers and herders across Europe, from the hill sheep farms of Wales to the reindeer pastures of Scandinavia, lived with it for years; restrictions on some Welsh sheep farms lasted until 2012.",
+            "es": "La nube radiactiva fue hacia el noroeste, sobre Bielorrusia y el Báltico, hasta Escandinavia, donde se dio la alarma el 28 de abril, cuando trabajadores de una central nuclear sueca hicieron sonar sus detectores de radiación. Donde llovió al pasar la nube, el polvo radiactivo cayó al suelo. Granjeros y pastores de toda Europa, desde las granjas de ovejas de las colinas de Gales hasta las pasturas de renos de Escandinavia, convivieron con él durante años; las restricciones en algunas granjas de ovejas galesas duraron hasta 2012."
+          },
+          "wiki": {
+            "en": "Chernobyl disaster",
+            "es": "Accidente de Chernóbil"
+          }
+        },
+        {
+          "id": "chernobyl-fallout-sami",
+          "name": {
+            "en": "Fallout on the Southern Sámi pastures",
+            "es": "La lluvia radiactiva sobre las pasturas de los sami del sur"
+          },
+          "at": [
+            14.5,
+            63.5
+          ],
+          "cat": "reindeer",
+          "type": "event",
+          "date": "1986-05",
+          "place": {
+            "en": "Jämtland, Sweden, and Trøndelag, Norway: the Southern Sámi lands",
+            "es": "Jämtland, Suecia, y Trøndelag, Noruega: las tierras de los sami del sur"
+          },
+          "country": "SWE",
+          "text": {
+            "en": "The caesium that fell on the reindeer pastures of Jämtland and Trøndelag in 1986, which made the meat of whole herds unfit to eat and changed how the Southern Sámi herd.",
+            "es": "El cesio que cayó sobre las pasturas de renos de Jämtland y Trøndelag en 1986, que volvió incomible la carne de rebaños enteros y cambió la forma de pastorear de los sami del sur."
+          },
+          "details": {
+            "en": "The Southern Sámi, a small group with their own language, were the herders worst hit, though fallout also reached other parts of Sweden and Norway. For years every reindeer slaughtered in the worst areas was measured. Herders learnt to move herds to cleaner pastures and to keep them on fodder in the weeks before slaughter, which made herding costlier and more like farming. Mushrooms also take up caesium, so in a good mushroom year, when reindeer eat many of them in late summer, levels in the meat can jump again.",
+            "es": "Los sami del sur, un grupo pequeño con su propia lengua, fueron los pastores más afectados, aunque el polvo radiactivo llegó también a otras partes de Suecia y Noruega. Durante años se midió cada reno faenado en las zonas más afectadas. Los pastores aprendieron a llevar los rebaños a pasturas más limpias y a darles forraje en las semanas previas a la faena, lo que encareció el pastoreo y lo hizo más parecido a la ganadería. Los hongos también absorben cesio, así que en un buen año de hongos, cuando los renos comen muchos a fines del verano, los niveles en la carne pueden volver a subir."
+          },
+          "wiki": {
+            "en": "Effects of the Chernobyl disaster",
+            "es": ""
+          }
+        }
+      ]
+    },
+    {
+      "date": "2013-11",
+      "title": {
+        "en": "Ice, gas and a warming Yamal",
+        "es": "Hielo, gas y un Yamal más cálido"
+      },
+      "camera": {
+        "lon": 69.5,
+        "lat": 69.2,
+        "zoom": 4.8
+      },
+      "text": {
+        "en": "In November 2013 rain fell on snow across Yamal and froze into a hard crust. Locked out of their food, some 61,000 reindeer starved that winter, one of the worst die-offs on record.",
+        "es": "En noviembre de 2013 llovió sobre la nieve en todo Yamal y el agua se congeló en una costra dura. Sin poder llegar a su alimento, unos 61 000 renos murieron de hambre ese invierno, una de las peores mortandades registradas."
+      },
+      "details": {
+        "en": "Every year Nenets herders on the Yamal peninsula take their herds north in spring to the summer pastures by the Kara Sea, and back south to the edge of the forest in autumn; some families travel more than 1,000 km a year. In winter the reindeer dig through the snow for lichen. But in November 2013 a spell of warm, wet air brought rain, which froze into a layer of ice their hooves could not break, and tens of thousands of animals died. A smaller event in 2006 had killed some 20,000. Scientists led by Bruce Forbes linked both to the loss of sea ice in the Barents and Kara seas, which lets more moisture reach the land. A warmer climate brought other dangers: in the hot summer of 2016 thawing permafrost released anthrax that killed more than 2,000 reindeer and a boy. Meanwhile gas fields, roads, pipelines and a railway cut across the old migration routes. The herders have adapted with great skill, but each new shock narrows their room to move.",
+        "es": "Cada año los pastores nenets de la península de Yamal llevan sus rebaños al norte en primavera, hasta las pasturas de verano junto al mar de Kara, y de vuelta al sur, al borde del bosque, en otoño; algunas familias recorren más de 1000 km al año. En invierno los renos escarban la nieve en busca de liquen. Pero en noviembre de 2013 una ola de aire cálido y húmedo trajo lluvia, que se congeló en una capa de hielo que sus pezuñas no podían romper, y murieron decenas de miles de animales. Un episodio menor, en 2006, había matado a unos 20 000. Científicos dirigidos por Bruce Forbes vincularon ambos a la pérdida de hielo marino en los mares de Barents y de Kara, que deja llegar más humedad a la tierra. Un clima más cálido trajo otros peligros: en el caluroso verano de 2016, el deshielo del permafrost liberó ántrax, que mató a más de 2000 renos y a un niño. Mientras tanto, yacimientos de gas, caminos, gasoductos y un ferrocarril atravesaron las viejas rutas migratorias. Los pastores se han adaptado con gran habilidad, pero cada nuevo golpe reduce su margen de movimiento."
+      },
+      "moves": [
+        {
+          "side": "yamal",
+          "path": [
+            [
+              70.5,
+              66.3
+            ],
+            [
+              70.8,
+              66.9
+            ],
+            [
+              70,
+              67.8
+            ],
+            [
+              69,
+              68.8
+            ],
+            [
+              68.6,
+              69.8
+            ],
+            [
+              69,
+              70.6
+            ],
+            [
+              69.8,
+              71.5
+            ]
+          ],
+          "by": "land",
+          "label": {
+            "en": "Spring migration to the Kara Sea pastures",
+            "es": "Migración de primavera hacia las pasturas del mar de Kara"
+          }
+        }
+      ],
+      "places": [
+        {
+          "id": "yamal-die-off-2013",
+          "name": {
+            "en": "The Yamal die-off of 2013–2014",
+            "es": "La mortandad de Yamal de 2013-2014"
+          },
+          "at": [
+            69.5,
+            68.6
+          ],
+          "cat": "reindeer",
+          "type": "event",
+          "date": "2013-11",
+          "end": "2014-05",
+          "place": {
+            "en": "Yamal peninsula, Russia",
+            "es": "Península de Yamal, Rusia"
+          },
+          "country": "RUS",
+          "text": {
+            "en": "The death of about 61,000 reindeer on the Yamal peninsula in the winter of 2013–2014, after rain on snow froze into ice that kept them from their lichen.",
+            "es": "La muerte de unos 61 000 renos en la península de Yamal en el invierno de 2013-2014, después de que la lluvia sobre la nieve se congelara en un hielo que les impedía llegar al liquen."
+          },
+          "details": {
+            "en": "The ice crust covered huge areas of the central and southern Yamal. Herders moved their animals as far as they could, but many brigades lost a large part of their herds, and some families lost almost everything. Forbes and his colleagues, who have worked with Nenets herders for years, published their study in 2016, warning that such events may become more common as the Arctic warms and the sea ice shrinks. After 2016 the authorities also planned large culls, saying that the Yamal pastures were overgrazed.",
+            "es": "La costra de hielo cubrió enormes zonas del centro y el sur de Yamal. Los pastores llevaron a sus animales tan lejos como pudieron, pero muchas brigadas perdieron gran parte de sus rebaños, y algunas familias lo perdieron casi todo. Forbes y sus colegas, que trabajan desde hace años con pastores nenets, publicaron su estudio en 2016 y advirtieron que estos episodios podrían volverse más frecuentes a medida que el Ártico se calienta y el hielo marino se reduce. Después de 2016 las autoridades también planearon grandes sacrificios de renos, alegando que las pasturas de Yamal estaban sobrepastoreadas."
+          },
+          "wiki": {
+            "en": "Yamal Peninsula",
+            "es": "Península de Yamal"
+          }
+        },
+        {
+          "id": "yamal-anthrax-2016",
+          "name": {
+            "en": "The Yamal anthrax outbreak of 2016",
+            "es": "El brote de ántrax de Yamal de 2016"
+          },
+          "at": [
+            70.2,
+            68.1
+          ],
+          "cat": "reindeer",
+          "type": "event",
+          "date": "2016-07",
+          "place": {
+            "en": "Yamal district, Yamalo-Nenets region, Russia",
+            "es": "Distrito de Yamal, región de Yamalia-Nenetsia, Rusia"
+          },
+          "country": "RUS",
+          "text": {
+            "en": "An outbreak of anthrax on the Yamal tundra in the heatwave of July 2016, the first there since 1941, which killed about 2,350 reindeer and a 12-year-old Nenets boy.",
+            "es": "Un brote de ántrax en la tundra de Yamal durante la ola de calor de julio de 2016, el primero allí desde 1941, que mató a unos 2350 renos y a un niño nenets de 12 años."
+          },
+          "details": {
+            "en": "Temperatures above 30 °C thawed the permafrost deeper than usual, and scientists think the spores came from the frozen carcass of a reindeer that had died of anthrax decades before. Vaccination had been stopped some years earlier, as the disease seemed to be gone. Dozens of herders, many of them children, were taken to hospital, families were evacuated, and soldiers trained in chemical defence burned the carcasses. Vaccination then resumed across the region.",
+            "es": "Las temperaturas de más de 30 °C descongelaron el permafrost más hondo que de costumbre, y los científicos creen que las esporas salieron del cadáver congelado de un reno muerto de ántrax décadas atrás. La vacunación se había suspendido algunos años antes, porque la enfermedad parecía haber desaparecido. Decenas de pastores, muchos de ellos niños, fueron hospitalizados, se evacuó a las familias y soldados entrenados en defensa química quemaron los cadáveres. Después se retomó la vacunación en toda la región."
+          },
+          "wiki": {
+            "en": "Anthrax",
+            "es": ""
+          }
+        },
+        {
+          "id": "bovanenkovo",
+          "name": {
+            "en": "Bovanenkovo gas field",
+            "es": "Yacimiento de gas de Bovanenkovo"
+          },
+          "at": [
+            68.38,
+            70.42
+          ],
+          "cat": "reindeer",
+          "type": "place",
+          "date": "2012",
+          "place": {
+            "en": "Yamal peninsula, Russia",
+            "es": "Península de Yamal, Rusia"
+          },
+          "country": "RUS",
+          "text": {
+            "en": "Russia's great gas field on the Yamal peninsula, producing since 2012 and linked to the south by a railway and pipelines that cross the herders' migration routes.",
+            "es": "El gran yacimiento de gas de Rusia en la península de Yamal, en producción desde 2012 y unido al sur por un ferrocarril y gasoductos que cruzan las rutas migratorias de los pastores."
+          },
+          "details": {
+            "en": "The field lies in the middle of the summer pastures and migration corridors of many Nenets brigades. Gazprom built crossings over its railway and pipelines for the reindeer, and herders now pass through a landscape of roads, quarries and drilling sites. Some families find work, trade and help at the gas camps, while others have lost pastures and see water and land polluted. Researchers who travelled with the herders found them adapting with great flexibility, but warned that there are limits.",
+            "es": "El yacimiento está en medio de las pasturas de verano y los corredores migratorios de muchas brigadas nenets. Gazprom construyó pasos sobre su ferrocarril y sus gasoductos para los renos, y los pastores atraviesan hoy un paisaje de caminos, canteras y pozos. Algunas familias encuentran trabajo, comercio y ayuda en los campamentos del gas, mientras que otras han perdido pasturas y ven contaminadas el agua y la tierra. Los investigadores que viajaron con los pastores vieron que se adaptaban con gran flexibilidad, pero advirtieron que hay límites."
+          },
+          "wiki": {
+            "en": "Bovanenkovo gas field",
+            "es": ""
+          }
+        }
+      ]
+    },
+    {
+      "date": "2021-10-11",
+      "title": {
+        "en": "The right to herd",
+        "es": "El derecho a pastorear"
+      },
+      "camera": {
+        "lon": 16,
+        "lat": 66,
+        "zoom": 3.8
+      },
+      "text": {
+        "en": "On 11 October 2021 Norway's Supreme Court ruled that two wind farms on the Fosen peninsula violated the rights of Sámi reindeer herders. Sweden's Supreme Court had also upheld Sámi rights.",
+        "es": "El 11 de octubre de 2021 el Tribunal Supremo de Noruega falló que dos parques eólicos de la península de Fosen violaban los derechos de pastores sami de renos. El de Suecia ya había respaldado derechos sami."
+      },
+      "details": {
+        "en": "In the late twentieth century the Sámi won back a political voice. Norway's Sámi Parliament opened in 1989, after protests against a dam on the Alta river, and Sweden and Finland created their own. Yet herders keep losing pastures to mines, roads, dams, holiday cabins and now wind farms, as the green transition reaches the north. At Fosen, near Trondheim, 151 turbines were built on the winter pastures of Southern Sámi herders. The Supreme Court found that the licences broke the herders' right to practise their culture under the UN International Covenant on Civil and Political Rights, but it did not say what should happen to the turbines, which kept turning. Young Sámi, joined by Greta Thunberg, protested in Oslo in 2023, and the government apologised and began talks with the herders. In Sweden, the Supreme Court had ruled in January 2020 that the Girjas Sámi village, not the state, controls hunting and fishing on its lands.",
+        "es": "A fines del siglo XX los sami recuperaron una voz política. El Parlamento sami de Noruega se inauguró en 1989, después de las protestas contra una represa en el río Alta, y Suecia y Finlandia crearon los suyos. Aun así, los pastores siguen perdiendo pasturas por minas, caminos, represas, cabañas de veraneo y ahora parques eólicos, a medida que la transición verde llega al norte. En Fosen, cerca de Trondheim, se levantaron 151 aerogeneradores en las pasturas de invierno de pastores sami del sur. El Tribunal Supremo halló que las licencias violaban el derecho de los pastores a practicar su cultura según el Pacto Internacional de Derechos Civiles y Políticos de la ONU, pero no dijo qué debía pasar con los aerogeneradores, que siguieron girando. Jóvenes sami, junto con Greta Thunberg, protestaron en Oslo en 2023, y el gobierno pidió disculpas y abrió conversaciones con los pastores. En Suecia, el Tribunal Supremo había fallado en enero de 2020 que la aldea sami de Girjas, y no el Estado, controla la caza y la pesca en sus tierras."
+      },
+      "places": [
+        {
+          "id": "fosen-ruling",
+          "name": {
+            "en": "The Fosen ruling",
+            "es": "El fallo de Fosen"
+          },
+          "at": [
+            10.2,
+            63.9
+          ],
+          "cat": "reindeer",
+          "type": "event",
+          "date": "2021-10-11",
+          "place": {
+            "en": "Fosen peninsula, Trøndelag, Norway",
+            "es": "Península de Fosen, Trøndelag, Noruega"
+          },
+          "country": "NOR",
+          "text": {
+            "en": "The Norwegian Supreme Court's ruling of 11 October 2021 that the Roan and Storheia wind farms at Fosen violated the cultural rights of Southern Sámi reindeer herders.",
+            "es": "El fallo del Tribunal Supremo de Noruega del 11 de octubre de 2021 según el cual los parques eólicos de Roan y Storheia, en Fosen, violaban los derechos culturales de pastores sami del sur."
+          },
+          "details": {
+            "en": "The two wind farms, among the largest onshore wind projects in Europe, were built on the winter grazing land of two herding groups, whose reindeer avoid the turbines and roads. The herders had challenged the licences in the courts for years while construction went ahead. After the ruling the turbines kept running for more than 500 days with no remedy, until protests in Oslo in early 2023 led the government to apologise and open talks with the herders.",
+            "es": "Los dos parques eólicos, de los mayores parques terrestres de Europa, se construyeron en las tierras de pastoreo de invierno de dos grupos de pastores, cuyos renos evitan los aerogeneradores y los caminos. Los pastores habían impugnado las licencias en los tribunales durante años mientras avanzaba la construcción. Después del fallo, los aerogeneradores siguieron funcionando más de 500 días sin ninguna reparación, hasta que las protestas en Oslo a comienzos de 2023 llevaron al gobierno a pedir disculpas y abrir conversaciones con los pastores."
+          },
+          "wiki": {
+            "en": "Fosen",
+            "es": ""
+          }
+        },
+        {
+          "id": "girjas-ruling",
+          "name": {
+            "en": "The Girjas ruling",
+            "es": "El fallo de Girjas"
+          },
+          "at": [
+            20.5,
+            67.6
+          ],
+          "cat": "reindeer",
+          "type": "event",
+          "date": "2020-01-23",
+          "place": {
+            "en": "Girjas Sámi village, between Kiruna and Gällivare, Sweden",
+            "es": "Aldea sami de Girjas, entre Kiruna y Gällivare, Suecia"
+          },
+          "country": "SWE",
+          "text": {
+            "en": "The Swedish Supreme Court's ruling of 23 January 2020 that the Girjas Sámi village, not the state, has the right to manage hunting and fishing on its lands, by right of ancient use.",
+            "es": "El fallo del Tribunal Supremo de Suecia del 23 de enero de 2020 según el cual la aldea sami de Girjas, y no el Estado, tiene derecho a administrar la caza y la pesca en sus tierras, por su uso desde tiempos inmemoriales."
+          },
+          "details": {
+            "en": "Girjas, a reindeer-herding community in Norrbotten, sued the Swedish state in 2009. The court found that the Sámi had used the land since long before the state claimed it, and that this 'immemorial prescription' gave them rights that a law of 1993, which had opened the mountains to hunting by anyone, could not take away. The ruling was celebrated by Sámi across the north, but it angered some local hunters, and Girjas herders received threats.",
+            "es": "Girjas, una comunidad de pastores de renos de Norrbotten, demandó al Estado sueco en 2009. El tribunal halló que los sami usaban la tierra desde mucho antes de que el Estado la reclamara, y que esa «prescripción inmemorial» les daba derechos que una ley de 1993, que había abierto las montañas a la caza para cualquiera, no podía quitarles. El fallo fue celebrado por los sami de todo el norte, pero enojó a algunos cazadores locales, y los pastores de Girjas recibieron amenazas."
+          }
+        },
+        {
+          "id": "sami-parliament-norway",
+          "name": {
+            "en": "Sámi Parliament of Norway",
+            "es": "Parlamento sami de Noruega"
+          },
+          "at": [
+            25.511,
+            69.472
+          ],
+          "cat": "reindeer",
+          "type": "institution",
+          "date": "1989-10-09",
+          "place": {
+            "en": "Karasjok (Kárášjohka), Finnmark, Norway",
+            "es": "Karasjok (Kárášjohka), Finnmark, Noruega"
+          },
+          "country": "NOR",
+          "text": {
+            "en": "The elected assembly of the Sámi in Norway, opened in Karasjok in 1989 after the Alta dam protests; it speaks for Sámi herders, language and culture.",
+            "es": "La asamblea electa de los sami de Noruega, inaugurada en Karasjok en 1989 después de las protestas contra la represa de Alta; habla por los pastores, la lengua y la cultura sami."
+          },
+          "details": {
+            "en": "The fight over a hydroelectric dam on the Alta river, which threatened Sámi lands and reindeer pastures, led to hunger strikes and protests in Oslo around 1980. The dam was built, but the government set up a commission on Sámi rights, which led to the Sámi Act of 1987 and to the parliament, the Sámediggi, opened by King Olav V. Sweden's Sámi Parliament followed in 1993 and Finland's in 1996. The parliament has a say in reindeer-herding policy and in the use of land in Sámi areas.",
+            "es": "La lucha contra una represa hidroeléctrica en el río Alta, que amenazaba tierras sami y pasturas de renos, llevó a huelgas de hambre y protestas en Oslo hacia 1980. La represa se construyó, pero el gobierno creó una comisión sobre los derechos sami, que llevó a la Ley Sami de 1987 y al parlamento, el Sámediggi, inaugurado por el rey Olaf V. El Parlamento sami de Suecia llegó en 1993 y el de Finlandia en 1996. El parlamento tiene voz en la política de pastoreo de renos y en el uso de la tierra en las zonas sami."
+          },
+          "wiki": {
+            "en": "Sámi Parliament of Norway",
+            "es": ""
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026",
+      "title": {
+        "en": "Wild reindeer and caribou",
+        "es": "Renos salvajes y caribúes"
+      },
+      "camera": {
+        "lon": -30,
+        "lat": 68,
+        "zoom": 1.5
+      },
+      "text": {
+        "en": "Wild reindeer and caribou have declined by about 40% in three decades, and the species is now listed as Vulnerable. Some herds have collapsed, and the peoples who hunt them face hard choices.",
+        "es": "Los renos salvajes y los caribúes disminuyeron cerca de un 40 % en tres décadas, y la especie figura hoy como vulnerable. Algunas manadas se derrumbaron, y los pueblos que las cazan enfrentan decisiones difíciles."
+      },
+      "details": {
+        "en": "Wild reindeer, called caribou in North America, still live in their millions across the tundra and forests of Alaska, Canada, Greenland and Siberia, and some herds travel farther each year than any other land mammal. They have fed the Inuit, the Innu, the Gwich'in, the Dene, the Cree, the Nganasan and many others for thousands of years. But in 2015 the IUCN listed the species as Vulnerable after a decline of about 40% over three generations. Herds rise and fall naturally, but warmer winters, icing, roads, mines, logging and the spread of predators now push many down at once. The George River herd of Quebec and Labrador fell from about 800,000 to a few thousand, and Taimyr's from about a million to less than half that. In Norway, home to Europe's last wild mountain reindeer, chronic wasting disease, a fatal brain disease, appeared in 2016. Domestic reindeer, some 2.4 million in Eurasia, carry on the herders' way of life, but face the same warming north.",
+        "es": "Los renos salvajes, llamados caribúes en América del Norte, todavía viven por millones en las tundras y bosques de Alaska, Canadá, Groenlandia y Siberia, y algunas manadas recorren cada año distancias mayores que cualquier otro mamífero terrestre. Han alimentado durante miles de años a los inuit, los innu, los gwich'in, los dene, los cree, los nganasan y muchos otros. Pero en 2015 la UICN clasificó la especie como vulnerable, tras una disminución de cerca del 40 % en tres generaciones. Las manadas suben y bajan de forma natural, pero los inviernos más cálidos, las capas de hielo, los caminos, las minas, la tala y la expansión de los depredadores ahora empujan muchas hacia abajo al mismo tiempo. La manada del río George, en Quebec y Labrador, cayó de unos 800 000 animales a unos pocos miles, y la de Taimyr, de cerca de un millón a menos de la mitad. En Noruega, hogar de los últimos renos salvajes de montaña de Europa, apareció en 2016 la caquexia crónica, una enfermedad cerebral mortal. Los renos domésticos, unos 2,4 millones en Eurasia, mantienen la forma de vida de los pastores, pero enfrentan el mismo norte que se calienta."
+      },
+      "places": [
+        {
+          "id": "george-river-herd",
+          "name": {
+            "en": "George River caribou herd",
+            "es": "Manada de caribúes del río George"
+          },
+          "at": [
+            -65.5,
+            56.5
+          ],
+          "cat": "reindeer",
+          "type": "place",
+          "date": "1993",
+          "place": {
+            "en": "Northern Quebec and Labrador, Canada",
+            "es": "Norte de Quebec y Labrador, Canadá"
+          },
+          "country": "CAN",
+          "text": {
+            "en": "A migratory caribou herd of northern Quebec and Labrador that grew to about 800,000 in the early 1990s and fell to about 5,500 by 2018, one of the steepest declines ever recorded.",
+            "es": "Una manada migratoria de caribúes del norte de Quebec y Labrador que llegó a unos 800 000 animales a comienzos de la década de 1990 y cayó a unos 5500 hacia 2018, una de las caídas más bruscas registradas."
+          },
+          "details": {
+            "en": "The herd is named after the George River, which flows north into Ungava Bay. Its collapse hit the Innu, Inuit, Naskapi and Cree, who have hunted it for generations. Overgrazing of its summer range, harsher weather, predators, disease and hunting probably all played a part. Quebec and Newfoundland and Labrador banned hunting of the herd from 2012, and Indigenous governments set their own rules. Its future remains uncertain.",
+            "es": "La manada lleva el nombre del río George, que corre hacia el norte hasta la bahía de Ungava. Su derrumbe golpeó a los innu, inuit, naskapi y cree, que la cazan desde hace generaciones. El sobrepastoreo de sus tierras de verano, un clima más duro, los depredadores, las enfermedades y la caza probablemente influyeron. Quebec y Terranova y Labrador prohibieron cazarla desde 2012, y los gobiernos indígenas fijaron sus propias reglas. Su futuro sigue siendo incierto."
+          },
+          "wiki": {
+            "en": "George River (Quebec)",
+            "es": ""
+          }
+        },
+        {
+          "id": "taimyr-herd",
+          "name": {
+            "en": "Taimyr wild reindeer herd",
+            "es": "Manada de renos salvajes de Taimyr"
+          },
+          "at": [
+            95,
+            72.5
+          ],
+          "cat": "reindeer",
+          "type": "place",
+          "date": "2000",
+          "place": {
+            "en": "Taimyr peninsula, Krasnoyarsk region, Russia",
+            "es": "Península de Taimyr, región de Krasnoyarsk, Rusia"
+          },
+          "country": "RUS",
+          "text": {
+            "en": "Eurasia's largest herd of wild reindeer, on the Taimyr peninsula of Arctic Siberia; it numbered about a million around 2000 and has since fallen by more than half.",
+            "es": "La mayor manada de renos salvajes de Eurasia, en la península de Taimyr, en la Siberia ártica; tenía cerca de un millón de animales hacia 2000 y desde entonces se redujo a menos de la mitad."
+          },
+          "details": {
+            "en": "Each spring the herd migrates north to calve on the tundra of Taimyr, the northernmost mainland in the world, and returns south to the forest edge in autumn, swimming across great rivers on the way. The Nganasan, Dolgan, Nenets and Evenk have hunted it for centuries, and the Dolgan also keep domestic reindeer here. Commercial hunting at river crossings, poaching, the pollution of the Norilsk mining region and a changing climate are blamed for its decline.",
+            "es": "Cada primavera la manada migra al norte para parir en la tundra de Taimyr, la tierra firme más septentrional del mundo, y vuelve al sur, al borde del bosque, en otoño, cruzando a nado grandes ríos en el camino. Los nganasan, dolganos, nenets y evenkis la cazan desde hace siglos, y los dolganos también tienen aquí renos domésticos. La caza comercial en los cruces de ríos, la caza furtiva, la contaminación de la región minera de Norilsk y un clima que cambia se señalan como causas de su disminución."
+          },
+          "wiki": {
+            "en": "Taymyr Peninsula",
+            "es": ""
+          }
+        },
+        {
+          "id": "hardangervidda",
+          "name": {
+            "en": "Hardangervidda",
+            "es": "Hardangervidda"
+          },
+          "at": [
+            7.5,
+            60.1
+          ],
+          "cat": "reindeer",
+          "type": "place",
+          "date": "2016",
+          "place": {
+            "en": "Hardangervidda plateau, southern Norway",
+            "es": "Meseta de Hardangervidda, sur de Noruega"
+          },
+          "country": "NOR",
+          "text": {
+            "en": "Europe's largest mountain plateau and home of its largest herd of wild reindeer; Norway, the last refuge of wild mountain reindeer in Europe, is fighting a brain disease there.",
+            "es": "La mayor meseta de montaña de Europa y hogar de su mayor manada de renos salvajes; Noruega, último refugio de los renos salvajes de montaña de Europa, combate allí una enfermedad cerebral."
+          },
+          "details": {
+            "en": "Several thousand wild reindeer winter here, part of about two dozen herds in southern Norway descended from the reindeer of the Ice Age. In 2016 chronic wasting disease, a fatal brain disease of deer, was found for the first time in Europe, in the Nordfjella area, and Norway killed the whole herd there, some 2,000 animals, to stop it. In 2020 it was found on Hardangervidda. Roads, cabins and power lines also split the herds, and in 2021 Norway's wild reindeer were added to the national red list.",
+            "es": "Varios miles de renos salvajes pasan el invierno aquí, parte de unas dos docenas de manadas del sur de Noruega que descienden de los renos de la Edad de Hielo. En 2016 se halló por primera vez en Europa la caquexia crónica, una enfermedad cerebral mortal de los ciervos, en la zona de Nordfjella, y Noruega sacrificó toda la manada de allí, unos 2000 animales, para frenarla. En 2020 apareció en Hardangervidda. Los caminos, las cabañas y los tendidos eléctricos también dividen las manadas, y en 2021 los renos salvajes de Noruega entraron en la lista roja nacional."
+          },
+          "wiki": {
+            "en": "Hardangervidda",
+            "es": ""
+          }
+        },
+        {
+          "id": "porcupine-caribou",
+          "name": {
+            "en": "Porcupine caribou herd",
+            "es": "Manada de caribúes de Porcupine"
+          },
+          "at": [
+            -143,
+            69.6
+          ],
+          "cat": "reindeer",
+          "type": "place",
+          "date": "1988",
+          "place": {
+            "en": "Arctic National Wildlife Refuge, Alaska, and the northern Yukon, Canada",
+            "es": "Refugio Nacional de Vida Silvestre del Ártico, Alaska, y el norte del Yukón, Canadá"
+          },
+          "country": "USA",
+          "text": {
+            "en": "A herd of some 200,000 caribou that migrates between Alaska and Canada's Yukon; the Gwich'in, who call themselves the caribou people, have fought for decades to protect its calving grounds.",
+            "es": "Una manada de unos 200 000 caribúes que migra entre Alaska y el Yukón canadiense; los gwich'in, que se llaman a sí mismos el pueblo del caribú, luchan desde hace décadas para proteger sus zonas de parición."
+          },
+          "details": {
+            "en": "The herd calves on the coastal plain of the Arctic National Wildlife Refuge, which the Gwich'in call the sacred place where life begins. Since the 1980s they have opposed drilling for oil there; in 1988 Gwich'in from Alaska and Canada met at Arctic Village and formed a steering committee to defend the herd. Oil leases on the coastal plain have been fought over in Washington and in the courts ever since. Unlike many herds, the Porcupine herd has grown in recent decades.",
+            "es": "La manada pare en la llanura costera del Refugio Nacional de Vida Silvestre del Ártico, que los gwich'in llaman el lugar sagrado donde comienza la vida. Desde la década de 1980 se oponen a que se perfore allí en busca de petróleo; en 1988 gwich'in de Alaska y de Canadá se reunieron en Arctic Village y formaron un comité para defender la manada. Desde entonces las concesiones petroleras en la llanura costera se disputan en Washington y en los tribunales. A diferencia de muchas manadas, la de Porcupine creció en las últimas décadas."
+          },
+          "wiki": {
+            "en": "Porcupine caribou",
+            "es": ""
+          }
+        }
+      ]
+    }
+  ],
+  "outcome": {
+    "en": "Reindeer remain the life of many northern peoples: some 2.4 million are herded across Eurasia, most of them in Russia, by the Nenets, Sámi, Chukchi, Evenk, Even, Komi and others, and wild reindeer and caribou still feed hunters from Labrador to Taimyr. Herding survived conquest, new borders, Soviet collectivisation and fallout because herders adapted their skills again and again. Its future depends on pastures left whole and on a climate that does not turn the snow to ice.",
+    "es": "Los renos siguen siendo la vida de muchos pueblos del norte: unos 2,4 millones se pastorean en Eurasia, la mayoría en Rusia, en manos de nenets, sami, chukchis, evenkis, evenos, komis y otros, y los renos salvajes y los caribúes todavía alimentan a cazadores desde Labrador hasta Taimyr. El pastoreo sobrevivió a la conquista, a las nuevas fronteras, a la colectivización soviética y a la radiactividad porque los pastores adaptaron sus destrezas una y otra vez. Su futuro depende de que las pasturas queden enteras y de un clima que no convierta la nieve en hielo."
+  },
+  "sources": [
+    {
+      "title": "Losey, R. J. et al., 'Domestication as enskilment: harnessing reindeer in Arctic Siberia', Journal of Archaeological Method and Theory (2021)",
+      "url": "https://doi.org/10.1007/s10816-020-09455-w"
+    },
+    {
+      "title": "Røed, K. H. et al., 'Genetic analyses reveal independent domestication origins of Eurasian reindeer', Proceedings of the Royal Society B (2008)",
+      "url": "https://doi.org/10.1098/rspb.2008.0332"
+    },
+    {
+      "title": "UNESCO World Heritage Centre: Rock Art of Alta",
+      "url": "https://whc.unesco.org/en/list/352/"
+    },
+    {
+      "title": "Swimming Reindeer (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Swimming_Reindeer"
+    },
+    {
+      "title": "Library of Congress, In Custodia Legis: The teaching contract that brought Sámi reindeer to Alaska",
+      "url": "https://blogs.loc.gov/law/2020/02/the-teaching-contract-that-brought-sami-reindeer-to-alaska/"
+    },
+    {
+      "title": "National Park Service, Alaska Park Science: reindeer herding in Alaska",
+      "url": "https://www.nps.gov/articles/000/aps-20-2-5.htm"
+    },
+    {
+      "title": "National Park Service, Klondike Gold Rush: the reindeer relief expedition",
+      "url": "https://www.nps.gov/articles/klgo-reindeer-rescue.htm"
+    },
+    {
+      "title": "Canada's History: The Great Canadian Reindeer Project",
+      "url": "https://canadashistory.ca/explore/environment/the-great-canadian-reindeer-project"
+    },
+    {
+      "title": "NWT Timeline: Reindeer arrive in the Mackenzie Delta, 1935",
+      "url": "https://www.nwttimeline.ca/1925/Reindeer_1935.htm"
+    },
+    {
+      "title": "Kazym rebellion (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kazym_rebellion"
+    },
+    {
+      "title": "The Cairngorm Reindeer Herd: History",
+      "url": "https://www.cairngormreindeer.co.uk/history/"
+    },
+    {
+      "title": "Swedish University of Agricultural Sciences (SLU): Radioactive contamination of reindeer and environment",
+      "url": "https://slu.se/en/departments/animal-nutrition-management/research/reindeer/radioactive-contamination-of-reindeer-and-environment"
+    },
+    {
+      "title": "Pastoralism: Research, Policy and Practice (2025): the reindeer breeds of Russia",
+      "url": "https://www.frontierspartnerships.org/journals/pastoralism-research-policy-and-practice/articles/10.3389/past.2025.14962/full"
+    },
+    {
+      "title": "Forbes, B. C. et al., 'Sea ice, rain-on-snow and tundra reindeer nomadism in Arctic Russia', Biology Letters (2016)",
+      "url": "https://doi.org/10.1098/rsbl.2016.0466"
+    },
+    {
+      "title": "Al Jazeera: Mongolia's reindeer herders defend their way of life (2017)",
+      "url": "https://www.aljazeera.com/features/2017/3/18/mongolias-reindeer-herders-defend-their-way-of-life"
+    },
+    {
+      "title": "World Economic Forum (Reuters): Mongolia's reindeer herders fear lost identity under hunting ban",
+      "url": "https://www.weforum.org/stories/2018/05/mongolias-reindeer-herders-fear-lost-identity-under-hunting-ban/"
+    },
+    {
+      "title": "IUCN Red List: Rangifer tarandus",
+      "url": "https://www.iucnredlist.org/species/29742/22167140"
+    }
+  ]
+}
