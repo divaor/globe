@@ -1,5 +1,6 @@
-// Animals we tamed and bred on the map (v0.77.0; horses and pack animals v0.78.0; farm animals v0.79.0).
-// - Dog breeds, Horse breeds, the pack animals' breeds, and Cattle, Sheep and goat, and Pig and poultry breeds: every breed of an animal's breeds atlas
+// Animals we tamed and bred on the map (v0.77.0; horses and pack animals v0.78.0; farm animals v0.79.0; pets v0.80.0).
+// - Dog breeds, Horse breeds, the pack animals' breeds, Cattle, Sheep and goat, and Pig and poultry breeds, and the pets' (Cat
+//   breeds, Rabbits and small pets, Pigeons and cage birds, Goldfish, koi and bred fish): every breed of an animal's breeds atlas
 //   (data/breeds-atlas/<animal>.json, made by scripts/data/breeds-atlas/build-atlas.mjs) where it took shape, coloured by its group and sized by how well known
 //   it is. At a past date (the Time machine) the breeds there were by then, the ones new at the time ringed; the lost
 //   breeds are hollow, and gone after they died out. A tap opens its card: its picture, where, when and what for it was
@@ -15,7 +16,7 @@ import type { InfoRow, LayerDef, LayerHit, LayerInstance, LayerTapUi, LegendItem
 import { crowdOf, type Placed } from '../crowd';
 import { begunBy, dateText, happeningAt, thenKey, thenPlace, thenYear } from '../../then/filters';
 import { portrait } from '../../lives/born';
-import { BREED_STATUS, CATTLE_GROUPS, DOG_GROUPS, FARMYARD_GROUPS, HORSE_GROUPS, PACK_GROUPS, SHEEP_GROUPS, breedName, breedPicture, breedWhen, breedYear, loadAtlas, pick2, type Atlas, type Breed, type BreedGroup } from '../breeds-data';
+import { BIRD_GROUPS, BREED_STATUS, CAT_GROUPS, CATTLE_GROUPS, DOG_GROUPS, FARMYARD_GROUPS, FISH_GROUPS, HORSE_GROUPS, PACK_GROUPS, SHEEP_GROUPS, SMALLPET_GROUPS, breedName, breedPicture, breedWhen, breedYear, loadAtlas, pick2, type Atlas, type Breed, type BreedGroup } from '../breeds-data';
 import { commons, summary, wikiHref, tx2, when, madeIn, sportWhen, NEW_RING, INVENTIONS_APART, inventionSize, type Cat, type SportItem } from './heritage';
 
 let APP: App | null = null;
@@ -32,7 +33,7 @@ const SHOW = (icon: string) => [
 ];
 
 /** A breeds layer of one animal (v0.77.0 the dogs; v0.78.0 the horses and the pack animals; v0.79.0 cattle, sheep
- *  and goats, pigs and poultry; pets follow). */
+ *  and goats, pigs and poultry; v0.80.0 the pets: cats, rabbits and small pets, pigeons and cage birds, fish). */
 function breedsLayer(animal: string, o: { id: string; icon: string; name: { en: string; es: string }; desc: { en: string; es: string }; keywords: string; groups: BreedGroup[]; title: (n: number, y: number | null) => string; from: number }): LayerDef {
   let atlas: Atlas | null = null;
   let byId = new Map<string, Breed>();
@@ -233,6 +234,38 @@ export const farmyardBreeds = breedsLayer('farmyard', {
   title: (n, y) => (y == null ? L('{0} pig and poultry breeds', '{0} razas de cerdos y aves de corral', n) : L('{0} pig and poultry breeds by {1}', '{0} razas de cerdos y aves de corral hasta {1}', n, dateText(y))),
 });
 
+export const catBreeds = breedsLayer('cat', {
+  id: 'cat-breeds', icon: '🐈', groups: CAT_GROUPS, from: -7500,
+  name: { en: 'Cat breeds', es: 'Razas de gatos' },
+  desc: { en: 'Where each breed of cat took shape, when and how: the wildcats house cats come from, the natural breeds of a land, the longhairs and shorthairs of the cat shows, the Siamese and Oriental cats, the curly, hairless, folded and tailless mutations, and the wild hybrids.', es: 'Dónde tomó forma cada raza de gato, cuándo y cómo: los gatos monteses de los que vienen los domésticos, las razas naturales de una tierra, los gatos de pelo largo y de pelo corto de las exposiciones, los siameses y orientales, las mutaciones rizadas, sin pelo, de orejas plegadas y sin cola, y los híbridos con felinos salvajes.' },
+  keywords: 'cat cats kitten kittens feline breed breeds cat fancy cat show persian siamese maine coon bengal sphynx ragdoll british shorthair norwegian forest abyssinian burmese scottish fold manx rex angora wildcat gato gatos gatito felino raza razas exposicion felina persa siames gato montes',
+  title: (n, y) => (y == null ? L('{0} cat breeds', '{0} razas de gatos', n) : L('{0} cat breeds by {1}', '{0} razas de gatos hasta {1}', n, dateText(y))),
+});
+
+export const smallpetBreeds = breedsLayer('smallpet', {
+  id: 'smallpet-breeds', icon: '🐇', groups: SMALLPET_GROUPS, from: -3000,
+  name: { en: 'Rabbit and small-pet breeds', es: 'Razas de conejos y mascotas pequeñas' },
+  desc: { en: 'Where each breed of rabbit, guinea pig and small pet took shape, when and what for: meat, fur and wool rabbits, fancy, dwarf and lop rabbits, the guinea pigs of the Andes, the hamsters, rats, mice, gerbils and chinchillas, and the ferrets.', es: 'Dónde tomó forma cada raza de conejo, cuy y mascota pequeña, cuándo y para qué: conejos de carne, de piel y de lana, conejos de exposición, enanos y belier, los cuyes de los Andes, los hámsteres, ratas, ratones, jerbos y chinchillas, y los hurones.' },
+  keywords: 'rabbit rabbits bunny bunnies lop angora rex flemish giant netherland dwarf lionhead guinea pig guinea pigs cavy cavies cuy hamster hamsters rat rats mouse mice fancy rat fancy mouse gerbil gerbils chinchilla chinchillas ferret ferrets polecat mink silver fox breed breeds conejo conejos belier gigante de flandes cuy cuyes cobaya cobayo conejillo de indias hamster rata ratas raton ratones jerbo jerbos chinchilla huron hurones raza razas',
+  title: (n, y) => (y == null ? L('{0} rabbit and small-pet breeds', '{0} razas de conejos y mascotas pequeñas', n) : L('{0} rabbit and small-pet breeds by {1}', '{0} razas de conejos y mascotas pequeñas hasta {1}', n, dateText(y))),
+});
+
+export const birdBreeds = breedsLayer('bird', {
+  id: 'bird-breeds', icon: '🕊️', groups: BIRD_GROUPS, from: -3000,
+  name: { en: 'Pigeon and cage-bird breeds', es: 'Razas de palomas y aves de jaula' },
+  desc: { en: 'Where each breed of pigeon, canary and cage bird took shape, when and what for: homing and racing pigeons, tumblers and highflyers, pouters, fantails, owls and Jacobins, pigeons for the table, the canaries bred for song, colour and shape, and the budgerigars and finches.', es: 'Dónde tomó forma cada raza de paloma, canario y ave de jaula, cuándo y para qué: palomas mensajeras y de carreras, volteadoras y de alto vuelo, buchonas, colipavas, lechuzas y capuchinas, palomas de carne, los canarios criados por su canto, su color y su forma, y los periquitos y pinzones.' },
+  keywords: 'pigeon pigeons dove doves homing pigeon racing pigeon carrier tumbler roller highflyer pouter cropper fantail jacobin owl frill pigeon fancy squab canary canaries budgerigar budgie budgies parakeet zebra finch bengalese finch society finch cockatiel lovebird cage bird breed breeds paloma palomas mensajera de carreras buchona colipava capuchina pichon canario canarios periquito periquitos perico diamante mandarin ninfa agaporni ave de jaula raza razas',
+  title: (n, y) => (y == null ? L('{0} pigeon and cage-bird breeds', '{0} razas de palomas y aves de jaula', n) : L('{0} pigeon and cage-bird breeds by {1}', '{0} razas de palomas y aves de jaula hasta {1}', n, dateText(y))),
+});
+
+export const fishBreeds = breedsLayer('fish', {
+  id: 'fish-breeds', icon: '🐟', groups: FISH_GROUPS, from: -1000,
+  name: { en: 'Goldfish, koi and bred fish', es: 'Peces dorados, koi y peces de criadero' },
+  desc: { en: 'Where each variety of goldfish, koi and bred fish took shape, when and how: the common and single-tailed goldfish, the fancy goldfish of China and Japan, the koi of Niigata, the carp and other fish farmed for food, and the fighting fish, guppies and other aquarium fish.', es: 'Dónde tomó forma cada variedad de pez dorado, koi y pez de criadero, cuándo y cómo: los peces dorados comunes y de cola simple, los de fantasía de China y Japón, los koi de Niigata, las carpas y otros peces criados para comer, y los peces luchadores, guppys y otros peces de acuario.' },
+  keywords: 'fish goldfish koi nishikigoi carp mirror carp fancy goldfish oranda ranchu lionhead comet shubunkin telescope bubble eye celestial fantail veiltail kohaku sanke showa betta siamese fighting fish guppy guppies swordtail platy molly angelfish discus tilapia trout salmon fish farm aquarium pond pez peces pez dorado carpa koi carpa espejo pez luchador guppy pez de acuario acuario estanque piscifactoria trucha tilapia salmon variedad variedades',
+  title: (n, y) => (y == null ? L('{0} goldfish, koi and bred fish', '{0} peces dorados, koi y peces de criadero', n) : L('{0} goldfish, koi and bred fish by {1}', '{0} peces dorados, koi y peces de criadero hasta {1}', n, dateText(y))),
+});
+
 export const dogBreeds = breedsLayer('dog', {
   id: 'dog-breeds', icon: '🐕', groups: DOG_GROUPS, from: -3200,
   name: { en: 'Dog breeds', es: 'Razas de perros' },
@@ -372,6 +405,8 @@ const BREED_MAPS: Record<string, [string, string, { en: string; es: string }]> =
   sheep: ['sheep-breeds', 'sheep', sheepBreeds.name], goat: ['sheep-breeds', 'sheep', sheepBreeds.name],
   pig: ['farmyard-breeds', 'farmyard', farmyardBreeds.name], chicken: ['farmyard-breeds', 'farmyard', farmyardBreeds.name],
   duck: ['farmyard-breeds', 'farmyard', farmyardBreeds.name], turkey: ['farmyard-breeds', 'farmyard', farmyardBreeds.name],
+  cat: ['cat-breeds', 'cat', catBreeds.name], rabbit: ['smallpet-breeds', 'smallpet', smallpetBreeds.name],
+  rodent: ['smallpet-breeds', 'smallpet', smallpetBreeds.name], bird: ['bird-breeds', 'bird', birdBreeds.name], fish: ['fish-breeds', 'fish', fishBreeds.name],
 };
 
 /** A tamed-animals item's card, which can open the story it comes from. */
@@ -400,5 +435,5 @@ function tamedCard(it: SportItem, ui: LayerTapUi) {
 
 export default function register(app: App) {
   APP = app;
-  app.register([dogBreeds, horseBreeds, packBreeds, cattleBreeds, sheepBreeds, farmyardBreeds, tamedMap]);
+  app.register([dogBreeds, horseBreeds, packBreeds, cattleBreeds, sheepBreeds, farmyardBreeds, catBreeds, smallpetBreeds, birdBreeds, fishBreeds, tamedMap]);
 }

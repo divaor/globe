@@ -61,7 +61,7 @@ function seeded(seed: number): () => number {
 /** FNV-1a: a number from a string (the day). */
 const hash = (str: string) => { let x = 0x811c9dc5; for (let i = 0; i < str.length; i++) { x ^= str.charCodeAt(i); x = Math.imul(x, 0x01000193); } return x >>> 0; };
 
-type QuizKind = 'seafeature' | 'zone' | 'find' | 'flag' | 'capital' | 'where' | 'when' | 'dish' | 'era' | 'civ' | 'period' | 'region' | 'champion' | 'link' | 'journey' | 'faith' | 'script' | 'family' | 'plague' | 'disaster' | 'listen' | 'opening' | 'artist' | 'site' | 'inventor' | 'order' | 'detective' | 'daily' | 'world' | 'landed' | 'constellation' | 'element' | 'hop' | 'museum' | 'habitat' | 'lives' | 'grows' | 'season' | 'deep' | 'layers' | 'legacy' | 'deeporder' | 'cofrom' | 'coold' | 'coowner' | 'sport' | 'sportfrom' | 'sportorder' | 'breed' | 'breedfrom' | 'breedjob' | 'horse' | 'horsefrom' | 'horsejob' | 'farm' | 'farmfrom' | 'farmjob';
+type QuizKind = 'seafeature' | 'zone' | 'find' | 'flag' | 'capital' | 'where' | 'when' | 'dish' | 'era' | 'civ' | 'period' | 'region' | 'champion' | 'link' | 'journey' | 'faith' | 'script' | 'family' | 'plague' | 'disaster' | 'listen' | 'opening' | 'artist' | 'site' | 'inventor' | 'order' | 'detective' | 'daily' | 'world' | 'landed' | 'constellation' | 'element' | 'hop' | 'museum' | 'habitat' | 'lives' | 'grows' | 'season' | 'deep' | 'layers' | 'legacy' | 'deeporder' | 'cofrom' | 'coold' | 'coowner' | 'sport' | 'sportfrom' | 'sportorder' | 'breed' | 'breedfrom' | 'breedjob' | 'horse' | 'horsefrom' | 'horsejob' | 'farm' | 'farmfrom' | 'farmjob' | 'pet' | 'petfrom' | 'petjob';
 /** An item of a story collection, tagged with its collection. */
 interface QItem extends CollectionItem { kind: StoryKind; pop?: number }
 /** A site of data/layers/heritage.json (scripts/data/world-heritage/build.py). */
@@ -108,7 +108,7 @@ interface Link { a: string; b: string; rho: number; n: number }
 /** Today's challenge as far as it went (v0.43.2). */
 const DAILY_RUN = 'atlas-globe:daily-run';
 interface DailyRun { day: string; qs: Q[]; i: number; score: number; answered: boolean }
-const ITEM_QUIZZES: QuizKind[] = ['where', 'when', 'dish', 'era', 'civ', 'period', 'champion', 'journey', 'faith', 'script', 'plague', 'disaster', 'listen', 'opening', 'artist', 'site', 'inventor', 'sport', 'sportfrom', 'breed', 'breedfrom', 'breedjob', 'horse', 'horsefrom', 'horsejob', 'farm', 'farmfrom', 'farmjob'];
+const ITEM_QUIZZES: QuizKind[] = ['where', 'when', 'dish', 'era', 'civ', 'period', 'champion', 'journey', 'faith', 'script', 'plague', 'disaster', 'listen', 'opening', 'artist', 'site', 'inventor', 'sport', 'sportfrom', 'breed', 'breedfrom', 'breedjob', 'horse', 'horsefrom', 'horsejob', 'farm', 'farmfrom', 'farmjob', 'pet', 'petfrom', 'petjob'];
 /**
  * "Which sport?" (v0.73.0) leaves out the games of old (their answer would always be the same) and anything whose
  * name gives its sport away ("Rugby Football Union", "Canadian Football League", "the first Super Bowl").
@@ -129,13 +129,18 @@ const HORSE_GROUP_GIVEAWAY = /pony|poni|draught|draft|heavy|tiro|pesad|warmblood
 const FARM_COUNTRY_GIVEAWAY = /afric|zeal|zeland|jersey|guernsey|alderney|norman|bret[oó]n|breton|flemish|flamenc|fris|holstein|basque|vasc|iberi|ib[eé]ric|castil|andal|extremad|asturi|tuscan|toscan|sicil|sardin|sard[oa]|corsic|c[oó]rcega|swabi|suab|saxon|saj[oó]n|westphal|thuring|franconi|styri|estiri|transylv|moravi|silesi|pomerani|sloven|esloven|albani|macedon|cypr|chipr|syria|siria|persia|iran|iraq|irak|arab|[aá]rabe|yemen|somali|ethiop|et[ií]op|sudan|nubia|nigeri|ghana|senegal|keny|ugand|tanzan|zambia|zimbabw|namib|madagas|malgach|boer|afrikan|java|bali|sumatr|philipp|filipin|malay|indones|vietnam|burm|birman|bangla|bengal|ceyl|ceil[aá]n|sri lank|punjab|sindh|gujar|rajasth|haryan|kashmir|bhutan|but[aá]n|manchu|hainan|yunnan|sichuan|uzbek|kyrgyz|kirgu|turkmen|tajik|tayik|azerb|kalmyk|calmuc|bashkir|tatar|texas|florida|louisian|hawai|carib|caribe|cuban|jamaic|venezuel|colombi|ecuador|bolivi|paraguay|urugua|costa ric|guatemal|hondur|nicaragu|panam|puerto ric|dominic|haiti|belgian|belga|austria|luxemb|liechten|faroe|fero|lithuan|letton|polon|hungr/i;
 /** Farm breed names that say what kind they are (v0.79.0). */
 const FARM_GROUP_GIVEAWAY = /dairy|milk|lech|beef|meat|carne|dual|doble|draught|draft|tiro|highland|hill|mountain|monta|island|isla|fight|lidia|toro|bull|criollo|longhorn|cuernilarg|zeb[uú]|ceb[uú]|sanga|merino|fine.?wool|lana|wool|down|fat.?tail|fat.?rump|cola|hair|pelo|primitive|primitiv|layer|ponedor|broiler|table|mesa|game|pelea|combat|crow|canto|bantam|enan|ornament|frizzle|rizad/i;
+/** Pet breed names that say where they come from (v0.80.0), on top of BREED_COUNTRY_GIVEAWAY. */
+const PET_COUNTRY_GIVEAWAY = /persia|persa|siam|burm|birman|birmania|abyssin|abisin|singapur|kurili|karelia|neva|ural|aegean|egeo|cypr|chipr|aphrodit|van\b|angora|ankara|anatol|manx|cymric|cornish|devon|selkirk|california|florida|new zealand|zelanda|maine|nebelung|bali|javan|tonkin|havana|habana|himala|korat|sokoke|mekong|flemish|flandes|netherland|holland|vienn|wien|thuring|turing|rhineland|renan|gotland|bourbonn|bourgogne|borgo[nñ]a|lorrain|lorena|hotot|termonde|bouscat|sint|liptov|antwerp|amberes|ghent|gante|voorburg|cologne|colonia|budapest|danzig|gda[nń]sk|k[oö]nigsberg|stralsund|stargard|komorn|saxon|saj[oó]n|altenburg|dresde|pomerani|lahore|bokhara|bujar|damasc|kiev|kyiv|galatz|gala[tț]i|chistopol|norwich|birmingham|soultz|lucerne|lucerna|schmalkalden|aachen|aquisgr|coburg|brno|br[uü]nn|valenci|granad|gaditan|c[aá]diz|harz|waterslag|malinois|yorkshire|lancashire|gloster|fife|parisi|paris|border|tosa|tsugaru|nankin|edo|shonai|ryuky|taish|showa|niigata|tr[eě]bo[nň]|aischgr|galici|danub|jayanti|nile|nilo|trinidad/i;
+/** Pet breed names that say what kind they are (v0.80.0). */
+const PET_GROUP_GIVEAWAY = /short.?hair|pelo corto|long.?hair|pelo largo|rex|bob.?tail|curl|fold|plegad|wire.?hair|hairless|sin pelo|sphynx|esfinge|bald|orient|siam|tumbler|volteador|roller|rodador|high.?fl|alto vuelo|sky|pouter|cropper|buch[oó]n|homer|carrier|mensajer|racer|carrera|owl|lechuz|fantail|colipav|frill|rizad|jacobin|capuchin|trumpeter|trompeter|runt|giant|gigante|mondain|king|strasser|carneau|swallow|golondrin|shield|escudo|nun|monja|monk|monje|lark|alondra|wild|salvaje|mau|spotted|moteado|tiger|tigre|leopard|leopardo|bengal|savannah|ocicat|toyger|serengeti|chausie|lykoi|munchkin|forest|bosque|natural/i;
 const BREED_GROUP_GIVEAWAY = /terrier|retriever|spaniel|setter|pointer|hound|sabueso|lebrel|galgo|greyhound|shepherd|pastor|sheepdog|collie|cattle|boyero|mastiff|mast[ií]n|molos|bulldog|bull|schnauzer|pinscher|spitz|husky|laika|lajka|malamute|sled|trineo|water dog|agua|toy|enano|braco|bracco|perdiguero|cobrador|caza|hunting|dachs|teckel|basset|beagle|wolfhound|lobero|deerhound|bloodhound|sighthound|coursing|guardian|guardi[aá]n|herder|herding|pariah|paria|village|aldea|hairless|sin pelo|griffon|grif[oó]n|ovcharka|owczarek|vizsla|weimaraner|kelpie|corgi|heeler|pug|carlino|poodle|caniche|lapdog|faldero|companion|compa[nñ][ií]a/i;
 /** The quizzes whose question is a clip, a line or a picture, its name hidden until the answer: what are you hearing,
  * which book is it from, who made it. */
-const HIDDEN_NAME: QuizKind[] = ['listen', 'opening', 'artist', 'site', 'breed', 'horse', 'farm'];
-/** The breed quizzes (v0.77.0 dogs, v0.78.0 horses, v0.79.0 farm animals): their animal in the breeds atlas ('farm' is the cattle, sheep and farmyard atlases together). */
-type QuizAnimal = 'dog' | 'horse' | 'farm';
-const BREED_QUIZ: Partial<Record<QuizKind, QuizAnimal>> = { breed: 'dog', breedfrom: 'dog', breedjob: 'dog', horse: 'horse', horsefrom: 'horse', horsejob: 'horse', farm: 'farm', farmfrom: 'farm', farmjob: 'farm' };
+const HIDDEN_NAME: QuizKind[] = ['listen', 'opening', 'artist', 'site', 'breed', 'horse', 'farm', 'pet'];
+/** The breed quizzes (v0.77.0 dogs, v0.78.0 horses, v0.79.0 farm animals, v0.80.0 pets): their animal in the breeds atlas ('farm' is the cattle, sheep and
+ *  farmyard atlases together, 'pet' the cat, small-pet, bird and fish atlases). */
+type QuizAnimal = 'dog' | 'horse' | 'farm' | 'pet';
+const BREED_QUIZ: Partial<Record<QuizKind, QuizAnimal>> = { breed: 'dog', breedfrom: 'dog', breedjob: 'dog', horse: 'horse', horsefrom: 'horse', horsejob: 'horse', farm: 'farm', farmfrom: 'farm', farmjob: 'farm', pet: 'pet', petfrom: 'pet', petjob: 'pet' };
 /** The farm atlases (v0.79.0). */
 const FARM_ATLASES = ['cattle', 'sheep', 'farmyard'];
 /** The animal each farm group belongs to: the photo quiz offers breeds of the same animal, and the "What kind?" quiz the groups of the same animal. */
@@ -150,6 +155,23 @@ const FARM_JOBS: Record<string, { groups: string[]; icon: string }> = {
   cow: { groups: ['dairy', 'beef', 'dual', 'heritage', 'fighting', 'criollo', 'zebu', 'sanga'], icon: '🐄' },
   sheep: { groups: ['finewool', 'longwool', 'meat', 'hill', 'primitive', 'fattail', 'dairysheep', 'hair'], icon: '🐑' },
   hen: { groups: ['layer', 'table', 'gamefowl', 'fancy'], icon: '🐔' },
+};
+/** The pets' atlases (v0.80.0), the animal each of their groups belongs to, and the animals with four or more kinds. */
+const PET_ATLASES = ['cat', 'smallpet', 'bird', 'fish'];
+const PET_FAMILY: Record<string, string> = {
+  wild: 'cat', natural: 'cat', longhair: 'cat', shorthair: 'cat', oriental: 'cat', mutation: 'cat', hybrid: 'cat',
+  rabbit: 'rabbit', fancyrabbit: 'rabbit', lop: 'rabbit', cavy: 'cavy', rodent: 'rodent', ferret: 'ferret',
+  homer: 'pigeon', tumbler: 'pigeon', pouter: 'pigeon', fancypigeon: 'pigeon', utility: 'pigeon', canary: 'canary', cagebird: 'cagebird',
+  goldfish: 'goldfish', fancygoldfish: 'goldfish', koi: 'koi', food: 'food', aquarium: 'aquarium',
+};
+const PET_JOBS: Record<string, { groups: string[]; icon: string }> = {
+  cat: { groups: ['natural', 'longhair', 'shorthair', 'oriental', 'mutation', 'hybrid'], icon: '🐈' },
+  pigeon: { groups: ['homer', 'tumbler', 'pouter', 'fancypigeon', 'utility'], icon: '🕊️' },
+};
+/** The quizzes over several atlases: their atlases, families and kinds. */
+const MULTI_ATLAS: Partial<Record<QuizAnimal, { atlases: string[]; family: Record<string, string>; jobs: Record<string, { groups: string[]; icon: string }> }>> = {
+  farm: { atlases: FARM_ATLASES, family: FARM_FAMILY, jobs: FARM_JOBS },
+  pet: { atlases: PET_ATLASES, family: PET_FAMILY, jobs: PET_JOBS },
 };
 /** "Who made it?" leaves out works by unknown or many hands, and makers' names too long for a button. */
 const ANONYMOUS = /unknown|anonymous|traditional|workshop|artists|craftsmen|makers|people|desconocid|anónim/i;
@@ -191,7 +213,7 @@ const MAP_QUIZZES: QuizKind[] = ['find', 'where', 'region', 'detective', 'hop', 
 /** The daily challenge: the same eight questions for everyone on a day (by the local date); the eighth's quiz changes daily. */
 const DAILY_FIRST = Date.UTC(2026, 10, 13);
 export const dailyNumber = (day: string) => { const [y, m, d] = day.split('-').map(Number); return Math.round((Date.UTC(y, m - 1, d) - DAILY_FIRST) / 864e5) + 1; };
-const DAILY_ROTATE: QuizKind[] = ['site', 'inventor', 'artist', 'habitat', 'dish', 'champion', 'era', 'civ', 'lives', 'journey', 'faith', 'plague', 'disaster', 'habitat', 'script', 'opening', 'period', 'lives', 'grows', 'season', 'legacy', 'sport', 'sportfrom', 'breed', 'breedfrom', 'horse', 'horsefrom', 'farm', 'farmfrom'];
+const DAILY_ROTATE: QuizKind[] = ['site', 'inventor', 'artist', 'habitat', 'dish', 'champion', 'era', 'civ', 'lives', 'journey', 'faith', 'plague', 'disaster', 'habitat', 'script', 'opening', 'period', 'lives', 'grows', 'season', 'legacy', 'sport', 'sportfrom', 'breed', 'breedfrom', 'horse', 'horsefrom', 'farm', 'farmfrom', 'pet', 'petfrom'];
 const marksOf = (qs: { ok?: boolean; review?: boolean }[]) => qs.filter((x) => !x.review).map((x) => (x.ok ? '🟩' : '🟥')).join('');
 /** The questions everyone gets (the Daily challenge's review question is the reader's own). */
 const shared = <T extends { review?: boolean }>(qs: T[]) => qs.filter((x) => !x.review);
@@ -460,6 +482,9 @@ export class Learn {
       ['farm', '🐄', L('Which farm breed is this?', '¿Qué raza de granja es esta?'), L('A photo of a cow, a sheep, a goat, a pig or a hen: pick its breed from four.', 'La foto de una vaca, una oveja, una cabra, un cerdo o una gallina: elige su raza entre cuatro.')],
       ['farmfrom', '🌍', L('Where is this farm breed from?', '¿De dónde es esta raza de granja?'), L('The Hereford, the Merino, the Leghorn...: which country did each cattle, sheep, pig or poultry breed come from?', 'La Hereford, la merino, la Leghorn...: ¿de qué país viene cada raza de vaca, oveja, cerdo o ave de corral?')],
       ['farmjob', '🎯', L('What kind of farm breed is it?', '¿Qué tipo de raza de granja es?'), L('Milk or beef, fine wool or long wool, eggs or the table: which kind is each cattle, sheep or chicken breed?', 'Leche o carne, lana fina o lana larga, huevos o carne: ¿de qué tipo es cada raza de vaca, oveja o gallina?')],
+      ['pet', '🐈', L('Which pet breed is this?', '¿Qué raza de mascota es esta?'), L('A photo of a cat, a rabbit, a pigeon, a canary or a goldfish: pick its breed from four.', 'La foto de un gato, un conejo, una paloma, un canario o un pez dorado: elige su raza entre cuatro.')],
+      ['petfrom', '🌍', L('Where is this pet breed from?', '¿De dónde es esta raza de mascota?'), L('The Maine Coon, the Holland Lop, the Jacobin pigeon...: which country did each cat, rabbit, pigeon or fish breed come from?', 'El Maine Coon, el Holland Lop, la paloma capuchina...: ¿de qué país viene cada raza de gato, conejo, paloma o pez?')],
+      ['petjob', '🎯', L('What kind of pet breed is it?', '¿Qué tipo de raza de mascota es?'), L('Longhair or Oriental, a mutation or a wild hybrid; a tumbler, a pouter or a homer: which kind is each cat or pigeon breed?', 'De pelo largo u oriental, de una mutación o híbrido salvaje; volteadora, buchona o mensajera: ¿de qué tipo es cada raza de gato o de paloma?')],
       ['journey', '🧭', L('Which journey?', '¿Qué viaje?'), L('Match places, people and goods to the great journey or trade route they belong to.', 'Relaciona lugares, personas y mercancías con el gran viaje o la ruta comercial a la que pertenecen.')],
       ['faith', '🛐', L('Which faith?', '¿Qué religión?'), L('Match sacred places, texts and teachers to the faith or school of thought they belong to.', 'Relaciona lugares sagrados, textos y maestros con la religión o la escuela de pensamiento a la que pertenecen.')],
       ['plague', '🦠', L('Which epidemic?', '¿Qué epidemia?'), L('Match places, people and discoveries to the epidemic they belong to: the Black Death, smallpox, cholera, the 1918 flu...', 'Relaciona lugares, personas y descubrimientos con la epidemia a la que pertenecen: la peste negra, la viruela, el cólera, la gripe de 1918...')],
@@ -989,14 +1014,15 @@ export class Learn {
       const all = await this.breedPool(animal);
       const name = (x: QItem) => `${x.name.en} ${x.name.es}`;
       const dog = animal === 'dog';
-      const farm = animal === 'farm';
+      const farm = animal === 'farm', pet = animal === 'pet';
+      const multi = MULTI_ATLAS[animal];
       const [photo, known] = dog ? [15, 8] : farm ? [10, 7] : [8, 5];
-      const fromGiveaway = (x: QItem) => BREED_COUNTRY_GIVEAWAY.test(name(x)) || (animal === 'horse' && HORSE_COUNTRY_GIVEAWAY.test(name(x))) || (farm && FARM_COUNTRY_GIVEAWAY.test(name(x)));
-      const kindGiveaway = dog ? BREED_GROUP_GIVEAWAY : farm ? FARM_GROUP_GIVEAWAY : HORSE_GROUP_GIVEAWAY;
-      pool = kind === 'breed' || kind === 'horse' || kind === 'farm' ? all.filter((x) => !!x.img && (x.pop ?? 0) >= photo && this.breedById.get(x.id!)?.s !== 'lost')
-        : kind === 'breedfrom' || kind === 'horsefrom' || kind === 'farmfrom' ? all.filter((x) => (x.pop ?? 0) >= known && !!this.app.data.meta[x.country ?? ''] && !fromGiveaway(x)
+      const fromGiveaway = (x: QItem) => BREED_COUNTRY_GIVEAWAY.test(name(x)) || (animal === 'horse' && HORSE_COUNTRY_GIVEAWAY.test(name(x))) || (farm && FARM_COUNTRY_GIVEAWAY.test(name(x))) || (pet && PET_COUNTRY_GIVEAWAY.test(name(x)));
+      const kindGiveaway = dog ? BREED_GROUP_GIVEAWAY : farm ? FARM_GROUP_GIVEAWAY : pet ? PET_GROUP_GIVEAWAY : HORSE_GROUP_GIVEAWAY;
+      pool = kind === 'breed' || kind === 'horse' || kind === 'farm' || kind === 'pet' ? all.filter((x) => !!x.img && (x.pop ?? 0) >= photo && this.breedById.get(x.id!)?.s !== 'lost')
+        : kind === 'breedfrom' || kind === 'horsefrom' || kind === 'farmfrom' || kind === 'petfrom' ? all.filter((x) => (x.pop ?? 0) >= known && !!this.app.data.meta[x.country ?? ''] && !fromGiveaway(x)
           && ![this.app.data.name(x.country!, 'en'), this.app.data.name(x.country!, 'es')].some((c) => name(x).includes(c)))
-        : all.filter((x) => (x.pop ?? 0) >= known && x.cat !== 'landrace' && (!farm || FARM_JOBS[FARM_FAMILY[x.cat]]?.groups.includes(x.cat)) && !kindGiveaway.test(name(x)));
+        : all.filter((x) => (x.pop ?? 0) >= known && x.cat !== 'landrace' && (!multi || multi.jobs[multi.family[x.cat]]?.groups.includes(x.cat)) && !kindGiveaway.test(name(x)));
     }
     if (HIDDEN_NAME.includes(kind) || kind === 'inventor') {
       this.optNames = new Map(pool.map((x) => kind === 'artist' || kind === 'inventor' ? [x.by!.en, x.by!] : [x.id ?? x.name.en, x.name]));
@@ -1006,7 +1032,7 @@ export class Learn {
     const countries = [...new Set(pool.map((x) => x.country).filter((c): c is string => !!c))];
     const qs: Q[] = picks.map((it) => {
       if (kind === 'when') { const y = yearOf(it.end ?? it.date); return { id: String(y), item: it, options: yearOptions(y).map(String) }; }
-      if (kind === 'dish' || kind === 'sportfrom' || kind === 'breedfrom' || kind === 'horsefrom' || kind === 'farmfrom') return { id: it.country!, item: it, options: shuffle([it.country!, ...shuffle(countries.filter((c) => c !== it.country)).slice(0, 3)]) };
+      if (kind === 'dish' || kind === 'sportfrom' || kind === 'breedfrom' || kind === 'horsefrom' || kind === 'farmfrom' || kind === 'petfrom') return { id: it.country!, item: it, options: shuffle([it.country!, ...shuffle(countries.filter((c) => c !== it.country)).slice(0, 3)]) };
       if (kind === 'sport') return { id: it.cat, item: it, options: shuffle([it.cat, ...shuffle([...this.sportCats.keys()].filter((c) => c !== it.cat)).slice(0, 3)]) };
       // The wrong answers leave out the other stories that tell the same item (`also`).
       const others = (keys: Iterable<string>) => shuffle([...keys].filter((x) => x !== it.story && !it.also?.includes(x))).slice(0, 3);
@@ -1023,13 +1049,14 @@ export class Learn {
         const rest = like.length >= 3 ? like : pool.filter((x) => (x.id ?? x.name.en) !== id);
         return { id, item: it, options: shuffle([id, ...shuffle([...new Set(rest.map((x) => x.id ?? x.name.en))]).slice(0, 3)]) };
       }
-      if (kind === 'farmjob') return { id: it.cat, item: it, options: shuffle([it.cat, ...shuffle(FARM_JOBS[FARM_FAMILY[it.cat]].groups.filter((g) => g !== it.cat)).slice(0, 3)]) };
+      if (kind === 'farmjob' || kind === 'petjob') { const m = MULTI_ATLAS[BREED_QUIZ[kind]!]!; return { id: it.cat, item: it, options: shuffle([it.cat, ...shuffle(m.jobs[m.family[it.cat]].groups.filter((g) => g !== it.cat)).slice(0, 3)]) }; }
       if (kind === 'breedjob' || kind === 'horsejob') return { id: it.cat, item: it, options: shuffle([it.cat, ...shuffle(BREED_GROUPS[BREED_QUIZ[kind]!].map((g) => g.value).filter((g) => g !== it.cat && g !== 'landrace')).slice(0, 3)]) };
-      if (kind === 'breed' || kind === 'horse' || kind === 'farm') {
+      if (kind === 'breed' || kind === 'horse' || kind === 'farm' || kind === 'pet') {
         // Three other breeds of the same group (else of the same animal, else any), of about the same fame.
         const id = it.id!;
         const same = pool.filter((x) => x.id !== id && x.cat === it.cat);
-        const kin = kind === 'farm' ? pool.filter((x) => x.id !== id && FARM_FAMILY[x.cat] === FARM_FAMILY[it.cat]) : [];
+        const fam = MULTI_ATLAS[BREED_QUIZ[kind]!]?.family;
+        const kin = fam ? pool.filter((x) => x.id !== id && fam[x.cat] === fam[it.cat]) : [];
         const near = (same.length >= 5 ? same : kin.length >= 3 ? kin : pool.filter((x) => x.id !== id)).map((x) => [x.id!, Math.abs((x.pop ?? 0) - (it.pop ?? 0))] as const)
           .sort((a, b) => a[1] - b[1]).slice(0, 8).map(([n]) => n);
         return { id, item: it, options: shuffle([id, ...shuffle(near).slice(0, 3)]) };
@@ -1792,14 +1819,14 @@ export class Learn {
   }
 
   private heritageSites: QItem[] | null = null;
-  /** The breeds of an animal's atlas, as quiz items (dogs v0.77.0, horses v0.78.0, the three farm atlases v0.79.0), and all of them by id (no id is in two atlases). */
+  /** The breeds of an animal's atlas, as quiz items (dogs v0.77.0, horses v0.78.0, the three farm atlases v0.79.0, the four pet atlases v0.80.0), and all of them by id (no id is in two atlases). */
   private breedItems = new Map<string, QItem[]>();
   private breedById = new Map<string, Breed>();
   private async breedPool(animal: QuizAnimal): Promise<QItem[]> {
     let items = this.breedItems.get(animal);
     if (!items) {
       try {
-        const names = animal === 'farm' ? FARM_ATLASES : [animal];
+        const names = MULTI_ATLAS[animal]?.atlases ?? [animal];
         const atlases = (await Promise.allSettled(names.map((a) => loadAtlas(a)))).map((r, i) => [names[i], r.status === 'fulfilled' ? r.value.breeds : []] as const);
         for (const [, breeds] of atlases) for (const b of breeds) this.breedById.set(b.id, b);
         items = atlases.flatMap(([a, breeds]) => breeds.map((b) => ({
@@ -1905,6 +1932,9 @@ export class Learn {
     if (kind === 'farm') return L('Which farm breed is this?', '¿Qué raza de granja es esta?');
     if (kind === 'farmfrom') return L('Which country does this farm breed come from?', '¿De qué país viene esta raza de granja?');
     if (kind === 'farmjob') return L('What kind of breed is it?', '¿Qué tipo de raza es?');
+    if (kind === 'pet') return L('Which pet breed is this?', '¿Qué raza de mascota es esta?');
+    if (kind === 'petfrom') return L('Which country does this pet breed come from?', '¿De qué país viene esta raza de mascota?');
+    if (kind === 'petjob') return L('What kind of breed is it?', '¿Qué tipo de raza es?');
     if (kind === 'sportfrom') return ty === 'event' ? L('In which country did it happen?', '¿En qué país ocurrió?') : ty === 'site' ? L('In which country is it?', '¿En qué país está?') : ty === 'culture' ? L('In which country was this game played?', '¿En qué país se jugaba este juego?') : ty === 'work' ? L('In which country was it written?', '¿En qué país se escribió?') : L('Which country is it from?', '¿De qué país es?');
     return L('Which era does this belong to?', '¿A qué época pertenece?');
   }
@@ -1915,9 +1945,9 @@ export class Learn {
     if (kind === 'constellation') { const c = this.sky?.loaded?.cons.find((x) => x.id === o); return c ? tr(c.name) : o; }
     if (kind === 'element') return originName(o);
     if (kind === 'when') return fmtWhen(o, Math.min(...(q.options ?? [o]).map(Number)));
-    if (kind === 'farmjob') { const g = FARM_ATLASES.flatMap((a) => BREED_GROUPS[a]).find((x) => x.value === o); return g ? `${g.icon} ${tx(g.label)}` : o; }
+    if (kind === 'farmjob' || kind === 'petjob') { const g = MULTI_ATLAS[BREED_QUIZ[kind]!]!.atlases.flatMap((a) => BREED_GROUPS[a]).find((x) => x.value === o); return g ? `${g.icon} ${tx(g.label)}` : o; }
     if (kind === 'breedjob' || kind === 'horsejob') { const g = BREED_GROUPS[BREED_QUIZ[kind]!].find((x) => x.value === o); return g ? `${g.icon} ${tx(g.label)}` : o; }
-    if (kind === 'dish' || kind === 'sportfrom' || kind === 'breedfrom' || kind === 'horsefrom' || kind === 'farmfrom') return `${flagEmoji(this.app.data.meta[o]?.a2)} ${this.app.data.name(o, lang())}`;
+    if (kind === 'dish' || kind === 'sportfrom' || kind === 'breedfrom' || kind === 'horsefrom' || kind === 'farmfrom' || kind === 'petfrom') return `${flagEmoji(this.app.data.meta[o]?.a2)} ${this.app.data.name(o, lang())}`;
     if (kind === 'sport') { const c = this.sportCats.get(o); return c ? `${c.icon} ${tx(c.name)}` : o; }
     if (kind === 'era') { const e = this.eras.get(o); return e ? `${e.icon} ${tx(e.name)}` : o; }
     if (kind === 'civ') { const e = this.civs.get(o); return e ? `${e.icon} ${tx(e.name)}` : o; }
@@ -2087,13 +2117,13 @@ export class Learn {
     // "Which script?": the sample is the question; its name, its reading and the picture wait for the answer.
     const script = kind === 'script' && !!it.sample;
     // Which sport?: the item's icon is its sport's (⚽, 🏉, 🏈), so it waits for the answer.
-    const named = h('div', { class: 'quiz-item' }, `${kind === 'sport' && !q.answered ? '🏅' : kind === 'breedjob' && !q.answered ? '🐕' : kind === 'horsejob' && !q.answered ? '🐎' : kind === 'farmjob' && !q.answered ? FARM_JOBS[FARM_FAMILY[it.cat]]?.icon ?? '🐄' : it.icon} ${tx(it.name)}`);
+    const named = h('div', { class: 'quiz-item' }, `${kind === 'sport' && !q.answered ? '🏅' : kind === 'breedjob' && !q.answered ? '🐕' : kind === 'horsejob' && !q.answered ? '🐎' : kind === 'farmjob' && !q.answered ? FARM_JOBS[FARM_FAMILY[it.cat]]?.icon ?? '🐄' : kind === 'petjob' && !q.answered ? PET_JOBS[PET_FAMILY[it.cat]]?.icon ?? '🐈' : it.icon} ${tx(it.name)}`);
     let what: HTMLElement | null = script ? sampleEl(q.answered ? it.sample! : { text: it.sample!.text }) : named;
     let pic = script && !q.answered ? null : zoomable(img);
     // A clip, a line or a work's picture: its name (and the recording's credit, the line's source) wait for the answer.
     if (kind === 'listen') { what = h('div', null, q.answered ? named : null, clipEl(it.audio!, { title: q.answered ? tx(it.name) : '', credit: q.answered })); if (!q.answered) pic = null; }
     if (kind === 'opening') { what = h('div', null, q.answered ? named : null, quoteEl(q.answered ? it.quote! : { ...it.quote!, from: undefined })); if (!q.answered) pic = null; }
-    if (kind === 'artist' || kind === 'site' || kind === 'breed' || kind === 'horse' || kind === 'farm') what = q.answered ? named : null;
+    if (kind === 'artist' || kind === 'site' || kind === 'breed' || kind === 'horse' || kind === 'farm' || kind === 'pet') what = q.answered ? named : null;
     add(this.card, h('div', { class: 'quiz-q' }, this.itemQuestion(kind, it)), what, pic);
     if (cur.options) {
       const opts = h('div', { class: 'quiz-opts' });
@@ -2186,7 +2216,7 @@ export class Learn {
       if (kind === 'artist') { this.renderQuiz({ ok, text: `${ok ? L('Correct! ', '¡Correcto! ') : ''}${tx(it.name)}: ${tx(it.by!)}${it.status ? ` · ${tx(it.status)}` : ''}` }); return; }
       const breed = it.kind === 'breeds' ? this.breedById.get(it.id ?? '') : undefined;
       if (breed && BREED_QUIZ[kind]) {
-        const head = kind === 'breed' || kind === 'horse' || kind === 'farm' ? `${ok ? L('Correct! ', '¡Correcto! ') : L('It was: ', 'Era: ')}${tx(it.name)}` : `${ok ? L('Correct! ', '¡Correcto! ') : ''}${tx(it.name)}: ${right}`;
+        const head = kind === 'breed' || kind === 'horse' || kind === 'farm' || kind === 'pet' ? `${ok ? L('Correct! ', '¡Correcto! ') : L('It was: ', 'Era: ')}${tx(it.name)}` : `${ok ? L('Correct! ', '¡Correcto! ') : ''}${tx(it.name)}: ${right}`;
         this.renderQuiz({ ok, text: `${head} · ${pick2(breed.p)}, ${breedWhen(breed)} · ${L('Bred for: {0}', 'Criada para: {0}', lower1(pick2(breed.f)))}` });
         return;
       }
@@ -2279,7 +2309,7 @@ export class Learn {
   /** The result: the score, then every question, right or wrong, with a small picture; a tap shows it on the map. */
   private renderResult() {
     const q = this.quiz!;
-    const top = q.kind === 'legacy' ? L('Heir of the ages! 🏺', '¡Heredero de los siglos! 🏺') : q.kind === 'cofrom' || q.kind === 'coold' || q.kind === 'coowner' ? L('Business whiz! 💼', '¡Experto en empresas! 💼') : q.kind === 'seafeature' || q.kind === 'zone' ? L('Ocean explorer! 🌊', '¡Explorador del océano! 🌊') : q.kind === 'deep' || q.kind === 'layers' ? L('Deep digger! ⛏️', '¡Gran excavador! ⛏️') : q.kind === 'habitat' || q.kind === 'lives' ? L('Nature expert! 🐾', '¡Experto en naturaleza! 🐾') : q.kind === 'grows' || q.kind === 'season' ? L('Green thumb! 🌿', '¡Mano verde! 🌿') : q.kind === 'order' ? L('Time keeper! ⏳', '¡Guardián del tiempo! ⏳') : q.kind === 'detective' ? L('Master detective! 🕵️', '¡Gran detective! 🕵️') : q.kind === 'site' ? L('Heritage explorer! 🏛️', '¡Explorador del patrimonio! 🏛️') : q.kind === 'breed' || q.kind === 'breedfrom' || q.kind === 'breedjob' ? L('Dog expert! 🐕', '¡Experto en perros! 🐕') : q.kind === 'horse' || q.kind === 'horsefrom' || q.kind === 'horsejob' ? L('Horse expert! 🐎', '¡Experto en caballos! 🐎') : q.kind === 'farm' || q.kind === 'farmfrom' || q.kind === 'farmjob' ? L('Farm expert! 🚜', '¡Experto en la granja! 🚜') : q.kind === 'world' || q.kind === 'landed' ? L('Space explorer! 🚀', '¡Explorador del espacio! 🚀') : q.kind === 'constellation' || q.kind === 'element' ? L('Star gazer! ✨', '¡Observador de estrellas! ✨') : q.kind === 'inventor' ? L('Inventive mind! 💡', '¡Mente inventiva! 💡') : q.kind === 'champion' ? L('Sports master! 🏆', '¡Maestro del deporte! 🏆') : q.kind === 'family' || q.kind === 'script' ? L('Language master! 🗣️', '¡Maestro de las lenguas! 🗣️') : q.kind === 'link' ? L('Data master! 📊', '¡Maestro de los datos! 📊') : q.kind === 'plague' ? L('Disease detective! 🔬', '¡Detective de epidemias! 🔬') : q.kind === 'disaster' ? L('Disaster expert! 🌋', '¡Experto en desastres! 🌋') : q.kind === 'listen' ? L('Golden ears! 🎧', '¡Oído de oro! 🎧') : q.kind === 'opening' ? L('Bookworm! 📚', '¡Ratón de biblioteca! 📚') : q.kind === 'artist' ? L('Art expert! 🎨', '¡Experto en arte! 🎨') : ITEM_QUIZZES.includes(q.kind) ? L('History master! 🏆', '¡Maestro de la historia! 🏆') : L('Geography master! 🏆', '¡Maestro de la geografía! 🏆');
+    const top = q.kind === 'legacy' ? L('Heir of the ages! 🏺', '¡Heredero de los siglos! 🏺') : q.kind === 'cofrom' || q.kind === 'coold' || q.kind === 'coowner' ? L('Business whiz! 💼', '¡Experto en empresas! 💼') : q.kind === 'seafeature' || q.kind === 'zone' ? L('Ocean explorer! 🌊', '¡Explorador del océano! 🌊') : q.kind === 'deep' || q.kind === 'layers' ? L('Deep digger! ⛏️', '¡Gran excavador! ⛏️') : q.kind === 'habitat' || q.kind === 'lives' ? L('Nature expert! 🐾', '¡Experto en naturaleza! 🐾') : q.kind === 'grows' || q.kind === 'season' ? L('Green thumb! 🌿', '¡Mano verde! 🌿') : q.kind === 'order' ? L('Time keeper! ⏳', '¡Guardián del tiempo! ⏳') : q.kind === 'detective' ? L('Master detective! 🕵️', '¡Gran detective! 🕵️') : q.kind === 'site' ? L('Heritage explorer! 🏛️', '¡Explorador del patrimonio! 🏛️') : q.kind === 'breed' || q.kind === 'breedfrom' || q.kind === 'breedjob' ? L('Dog expert! 🐕', '¡Experto en perros! 🐕') : q.kind === 'horse' || q.kind === 'horsefrom' || q.kind === 'horsejob' ? L('Horse expert! 🐎', '¡Experto en caballos! 🐎') : q.kind === 'farm' || q.kind === 'farmfrom' || q.kind === 'farmjob' ? L('Farm expert! 🚜', '¡Experto en la granja! 🚜') : q.kind === 'pet' || q.kind === 'petfrom' || q.kind === 'petjob' ? L('Pet expert! 🐾', '¡Experto en mascotas! 🐾') : q.kind === 'world' || q.kind === 'landed' ? L('Space explorer! 🚀', '¡Explorador del espacio! 🚀') : q.kind === 'constellation' || q.kind === 'element' ? L('Star gazer! ✨', '¡Observador de estrellas! ✨') : q.kind === 'inventor' ? L('Inventive mind! 💡', '¡Mente inventiva! 💡') : q.kind === 'champion' ? L('Sports master! 🏆', '¡Maestro del deporte! 🏆') : q.kind === 'family' || q.kind === 'script' ? L('Language master! 🗣️', '¡Maestro de las lenguas! 🗣️') : q.kind === 'link' ? L('Data master! 📊', '¡Maestro de los datos! 📊') : q.kind === 'plague' ? L('Disease detective! 🔬', '¡Detective de epidemias! 🔬') : q.kind === 'disaster' ? L('Disaster expert! 🌋', '¡Experto en desastres! 🌋') : q.kind === 'listen' ? L('Golden ears! 🎧', '¡Oído de oro! 🎧') : q.kind === 'opening' ? L('Bookworm! 📚', '¡Ratón de biblioteca! 📚') : q.kind === 'artist' ? L('Art expert! 🎨', '¡Experto en arte! 🎨') : ITEM_QUIZZES.includes(q.kind) ? L('History master! 🏆', '¡Maestro de la historia! 🏆') : L('Geography master! 🏆', '¡Maestro de la geografía! 🏆');
     const msg = q.score >= 9 ? top : q.score >= 6 ? L('Great job! 🌍', '¡Muy bien! 🌍') : L('Keep exploring! 🧭', '¡Sigue explorando! 🧭');
     if (q.kind === 'daily') { this.renderDailyResult(); return; }
     add(this.card, this.quizHead(`${L('Result', 'Resultado')} ${q.score}/${q.qs.length}`, ''));

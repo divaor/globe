@@ -713,6 +713,37 @@ A backup made as Atlas Globe still opens.
   guided tours: Cows, sheep and goats (17 stops, from Çayönü to St Croix) and Pigs, poultry and bees (17 stops, from
   Hallan Çemi to Shenyang). The political map's "At a past date" option now shows only at a past date, where it
   changes something. Pets and the science of breeding come next.
+- **Pets and the science of breeding (Animals we tamed and bred, v0.80.0):** 13 new stories (184 steps, 588 items) on
+  cats, rabbits, guinea pigs and other small pets, pigeons, cage birds, goldfish, koi and farmed fish, and on how
+  breeding became a science. The cats who tamed themselves (wildcats at the granary, the cat buried at
+  Shillourokambos, the leopard cats of Quanhucun, Bastet's mummified cats, Emperor Uda's black cat, Vox in Rama, Trim
+  the ship's cat, the cat genome), The cat fancy (the first cat show at the Crystal Palace, Pho and Mia from Siam,
+  Cosey at Madison Square Garden, the registries, Wong Mau's kittens, the Persian kidney gene), Curly, hairless and
+  folded (the Manx, Kallibunker and the rex cats, Susie the first Scottish Fold, Prune and the Sphynx, the Munchkin,
+  Flanders' ban on folded ears), Rabbits: from the warren to the hutch (rabbity Celtiberia, the Fishbourne rabbit, the
+  Pope Gregory myth, Thomas Austin's 24 rabbits, the Rabbit-Proof Fence, myxomatosis, house rabbits), Guinea pigs: the
+  cuy of the Andes (the offerings of Lo Demás, Gessner, the cuy at the Last Supper in Cusco, Lavoisier's guinea pig in
+  ice, Koch, vitamin C, the Guinea Pig Club), Mice, rats, hamsters and ferrets (the mice of Ain Mallaha, Japan's fancy
+  mice of 1787, rat pits, Abbie Lathrop's mouse farm, the Wistar rat, Aharoni's hamsters, the Three Rs, the
+  OncoMouse), Pigeons: messengers and fanciers (Nur ad-Din's pigeon post, Akbar's twenty thousand pigeons, the towers
+  of Isfahan, Darwin's pigeon clubs, the siege of Paris, Cher Ami and the Dickin Medal, Armando), Canaries,
+  budgerigars and cage birds (the Harz Rollers, the canary in the coal mine, the first blue budgerigars, the red
+  factor canary, CITES), Goldfish and koi (the red fish of Mount Lu, the Song emperors' goldfish, goldfish reach Japan
+  and Portugal, the koi of Niigata, the Chūetsu earthquake, S Legend), Carp ponds, fish farms and the aquarium
+  (Jiahu's carp, Fan Li, the ponds of Bohemia, Siamese fighting fish, the Fish House at London Zoo, Mr Guppy's fish,
+  the salmon pens of Hitra, GIFT tilapia, the AquAdvantage salmon), Darwin and the breeders (questions for breeders,
+  the letter from Ternate, Variation under Domestication, Galton and eugenics, Belyaev's foxes), Mendel and the
+  science of breeding (the abbey garden in Brno, de Vries, Bateson names genetics, the fly room, Fisher, frozen semen,
+  the double helix, Dolly, CRISPR) and Pets: from working animals to family (Abuwtiyuw, Pangur Bán, Lady with an
+  Ermine, my cat Jeoffry, Martin's Act, kitty litter, pythons in the Everglades, the pandemic pet boom). Four new map
+  filters, like Cattle breeds: **Cat breeds** places 91 breeds in 7 groups (wildcats and the first house cats,
+  natural, longhair, shorthair and Oriental breeds, mutations, wild hybrids), **Rabbit and small-pet breeds** 87
+  rabbit, guinea pig, hamster, rat, mouse, gerbil, chinchilla and ferret breeds in 6 groups, **Pigeon and cage-bird
+  breeds** 119 homers, tumblers, pouters, fancy and table pigeons, canaries and cage birds in 7 groups and **Goldfish,
+  koi and bred fish** 67 varieties in 5 groups, from 48 countries in all; 286 of the 364 have a photo. Three new
+  quizzes (Which pet breed is this?, Where is this pet breed from? and What kind of pet breed is it?), a Pin it pack
+  of 221 pet breeds, and two guided tours: Cats, rabbits and small pets (17 stops, from Shillourokambos to Flanders)
+  and Pigeons, goldfish and genes (17 stops, from Jiahu to Hiroshima). How the seasons work comes next.
 - **Deep time (Explore → Deep time, v0.45.0):** the Earth from its first days to today on one animated, interactive
   timeline, joined with the plate tectonics of Pangea to today. The continents move (the plate model back to a
   billion years ago, an impression before that), and the planet's look changes with time: a magma ocean, an orange

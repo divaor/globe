@@ -3,8 +3,8 @@
 // capitals (the app's cities), World Heritage sites (the World Heritage list), great structures, battles (every
 // war in Time travel), dishes, inventions and museums (the stories' items), masterpieces (the art guide's
 // best-known works where they hang today, v0.27.0), animals (each at the best park to see it, v0.30.0) and famous
-// trees (v0.31.0), sport's grounds and clubs (v0.73.0), dog breeds (v0.77.0), horse and pack-animal breeds (v0.78.0) and
-// farm breeds (v0.79.0). Each place: its name in English and
+// trees (v0.31.0), sport's grounds and clubs (v0.73.0), dog breeds (v0.77.0), horse and pack-animal breeds (v0.78.0),
+// farm breeds (v0.79.0) and pet breeds (v0.80.0). Each place: its name in English and
 // Spanish, where it is, an icon, and what is said after the answer (its country, or the place and date).
 // Usage: node scripts/data/play/build-pins.mjs [--check]
 import fs from 'node:fs';
@@ -64,6 +64,11 @@ packs.dogs = read('breeds-atlas/dog.json').breeds.filter((b) => b.wp >= 12 && b.
   // Farm animals (v0.79.0): the better-known cattle, buffalo, yak, sheep, goat, pig and poultry breeds, likewise.
   const farm = { yak: '🐂', buffalo: '🐃', wild: '🐂', dairygoat: '🐐', meatgoat: '🐐', fibregoat: '🐐', pig: '🐖', heritagepig: '🐖', layer: '🐓', table: '🐓', gamefowl: '🐓', fancy: '🐓', duck: '🦆', goose: '🪿', turkey: '🦃', otherbird: '🐦' };
   packs.farm = [['cattle', '🐄'], ['sheep', '🐑'], ['farmyard', '🐓']].flatMap(([a, e]) => read(`breeds-atlas/${a}.json`).breeds.filter((b) => b.wp >= 10 && b.s !== 'lost').map((b) => [b, farm[b.t] ?? e]))
+    .map(([b, e]) => { const w = when(b); return place(b.n, b.at, e, [`${b.p[0]}, ${w[0]}`, `${b.p[1]}, ${w[1]}`]); });
+  // Pets (v0.80.0): the better-known cat, rabbit, guinea pig, small pet, pigeon, cage bird, goldfish, koi and aquarium fish breeds, likewise.
+  const pet = { rabbit: '🐇', fancyrabbit: '🐇', lop: '🐇', cavy: '🐹', rodent: '🐭', ferret: '🦦', canary: '🐤', cagebird: '🦜', koi: '🎏', aquarium: '🐠', fancygoldfish: '🐠' };
+  const petMin = {"cat":12,"smallpet":8,"bird":6,"fish":6};
+  packs.pets = [['cat', '🐈'], ['smallpet', '🐇'], ['bird', '🕊️'], ['fish', '🐟']].flatMap(([a, e]) => read(`breeds-atlas/${a}.json`).breeds.filter((b) => b.wp >= petMin[a] && b.s !== 'lost').map((b) => [b, pet[b.t] ?? e]))
     .map(([b, e]) => { const w = when(b); return place(b.n, b.at, e, [`${b.p[0]}, ${w[0]}`, `${b.p[1]}, ${w[1]}`]); });
 }
 // Masterpieces (v0.27.0): the art guide's best-known works where they hang, with the museum and its city.

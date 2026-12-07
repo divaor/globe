@@ -1,4 +1,4 @@
-// Breeds of the world (v0.77.0; horses and pack animals v0.78.0): checks the hand-written breed files of scripts/data/breeds-atlas/<animal>s/*.json
+// Breeds of the world (v0.77.0; horses and pack animals v0.78.0; farm animals v0.79.0; pets v0.80.0): checks the hand-written breed files of scripts/data/breeds-atlas/<animal>s/*.json
 // (the format is in README.md) and joins each animal's into public/data/breeds-atlas/<animal>.json, for the map filter
 // of Animals we tamed and bred.
 //
@@ -53,6 +53,28 @@ export const ANIMALS = {
     dir: 'farmyard',
     types: ['pig', 'heritagepig', 'layer', 'table', 'gamefowl', 'fancy', 'duck', 'goose', 'turkey', 'otherbird'],
     about: 'breed societies, poultry clubs and the poultry standards (the DAD-IS breed list of the FAO)',
+  },
+  // v0.80.0: the pets. Cats; rabbits, guinea pigs, the small rodents and ferrets; pigeons and cage birds; goldfish, koi and
+  // the other bred fish.
+  cat: {
+    dir: 'cats',
+    types: ['wild', 'natural', 'longhair', 'shorthair', 'oriental', 'mutation', 'hybrid'],
+    about: 'the cat fancy\'s registries (GCCF, CFA, TICA, FIFe, WCF)',
+  },
+  smallpet: {
+    dir: 'smallpets',
+    types: ['rabbit', 'fancyrabbit', 'lop', 'cavy', 'rodent', 'ferret'],
+    about: 'rabbit and cavy clubs (the BRC and the ARBA, the European standard) and the fancies of the small pets',
+  },
+  bird: {
+    dir: 'birds',
+    types: ['homer', 'tumbler', 'pouter', 'fancypigeon', 'utility', 'canary', 'cagebird'],
+    about: 'pigeon and cage-bird societies (the European list of pigeon breeds, the canary and budgerigar societies)',
+  },
+  fish: {
+    dir: 'fish',
+    types: ['goldfish', 'fancygoldfish', 'koi', 'food', 'aquarium'],
+    about: 'goldfish and koi societies, fish farms and the aquarium trade',
   },
 };
 const STATUS = ['common', 'rare', 'vulnerable', 'lost', 'revived'];
