@@ -1,30 +1,67 @@
 {
   "id": "knights-and-warhorses",
-  "name": { "en": "Knights and warhorses", "es": "Caballeros y caballos de guerra" },
+  "name": {
+    "en": "Knights and warhorses",
+    "es": "Caballeros y caballos de guerra"
+  },
   "icon": "🛡️",
   "era": "medieval",
-  "region": { "en": "Europe, with wars in Africa, the Middle East and Asia", "es": "Europa, con guerras en África, Oriente Medio y Asia" },
+  "region": {
+    "en": "Europe, with wars in Africa, the Middle East and Asia",
+    "es": "Europa, con guerras en África, Oriente Medio y Asia"
+  },
   "start": "1066-10-14",
   "end": "2022-12-01",
   "summary": {
     "en": "From the Norman knights of 1066 to a Marine Corps mare in Korea, this is the story of horses at war and at court: the knight's warhorse and what its bones say about its real size, the Spanish horse and the Habsburg studs of Kladruby and Lipica, the riding school of Vienna, the famous chargers of Waterloo and Balaclava, the millions of horses that died in the world wars, and the Lipizzaners saved in 1945.",
     "es": "De los caballeros normandos de 1066 a una yegua de los marines en Corea, esta es la historia de los caballos en la guerra y en la corte: el caballo del caballero y lo que sus huesos dicen de su tamaño real, el caballo español y las yeguadas de los Habsburgo en Kladruby y Lipica, la escuela de equitación de Viena, los famosos corceles de Waterloo y Balaclava, los millones de caballos que murieron en las guerras mundiales y los lipizanos salvados en 1945."
   },
-  "camera": { "lon": 10, "lat": 48, "zoom": 3.5 },
+  "camera": {
+    "lon": 10,
+    "lat": 48,
+    "zoom": 3.5
+  },
   "sides": [
-    { "id": "norman", "name": { "en": "William's crossing, 1066", "es": "La travesía de Guillermo, 1066" }, "color": "#2e6f9e" },
+    {
+      "id": "norman",
+      "name": {
+        "en": "William's crossing, 1066",
+        "es": "La travesía de Guillermo, 1066"
+      },
+      "color": "#2e6f9e"
+    },
     {
       "id": "spanish",
-      "name": { "en": "Spanish horses to the courts of Europe", "es": "Caballos españoles para las cortes de Europa" },
+      "name": {
+        "en": "Spanish horses to the courts of Europe",
+        "es": "Caballos españoles para las cortes de Europa"
+      },
       "color": "#c0392b"
     },
-    { "id": "remounts", "name": { "en": "Horses shipped to war", "es": "Caballos embarcados hacia la guerra" }, "color": "#8e5a2b" },
-    { "id": "rescue", "name": { "en": "The Lipizzaners in war, 1942–1945", "es": "Los lipizanos en la guerra, 1942-1945" }, "color": "#16a085" }
+    {
+      "id": "remounts",
+      "name": {
+        "en": "Horses shipped to war",
+        "es": "Caballos embarcados hacia la guerra"
+      },
+      "color": "#8e5a2b"
+    },
+    {
+      "id": "rescue",
+      "name": {
+        "en": "The Lipizzaners in war, 1942–1945",
+        "es": "Los lipizanos en la guerra, 1942-1945"
+      },
+      "color": "#16a085"
+    }
   ],
   "steps": [
     {
       "date": "1066-10-14",
-      "title": { "en": "Horses of the Norman Conquest", "es": "Los caballos de la conquista normanda" },
+      "title": {
+        "en": "Horses of the Norman Conquest",
+        "es": "Los caballos de la conquista normanda"
+      },
       "text": {
         "en": "In 1066 William of Normandy shipped horses across the Channel to conquer England. The Bayeux Tapestry shows them landing at Pevensey and charging at Hastings, where knights beat an army on foot.",
         "es": "En 1066 Guillermo de Normandía embarcó caballos a través del canal de la Mancha para conquistar Inglaterra. El tapiz de Bayeux los muestra desembarcando en Pevensey y cargando en Hastings, donde los caballeros vencieron a un ejército de a pie."
@@ -33,7 +70,11 @@
         "en": "In September 1066 Duke William gathered his army and fleet at Saint-Valery, at the mouth of the Somme, and crossed to Pevensey on the night of 27–28 September. Historians guess he shipped some 2,000 to 3,000 horses, a huge task: they had to be calmed, fed and watered in open boats and led ashore fit to fight. The Bayeux Tapestry, embroidered within a few years of the battle, shows their heads above the sides of the ships and the animals stepping onto the beach. At Hastings on 14 October King Harold's men fought on foot in a shield wall along a ridge. The Norman knights charged it again and again, some throwing their spears and some holding them under the arm, and pretended to flee to draw the English down. By evening Harold was dead. The horses of the Tapestry are stallions of moderate size, not giants: the riders' feet hang well below their bellies.",
         "es": "En septiembre de 1066 el duque Guillermo reunió su ejército y su flota en Saint-Valery, en la desembocadura del Somme, y cruzó a Pevensey en la noche del 27 al 28 de septiembre. Los historiadores calculan que embarcó unos 2000 a 3000 caballos, una tarea enorme: había que calmarlos, alimentarlos y darles agua en barcos abiertos y desembarcarlos en condiciones de pelear. El tapiz de Bayeux, bordado pocos años después de la batalla, muestra sus cabezas asomando sobre la borda y a los animales pisando la playa. En Hastings, el 14 de octubre, los hombres del rey Haroldo pelearon a pie en un muro de escudos sobre una loma. Los caballeros normandos cargaron una y otra vez, unos arrojando sus lanzas y otros sujetándolas bajo el brazo, y fingieron huir para atraer a los ingleses cuesta abajo. Al anochecer Haroldo había muerto. Los caballos del tapiz son sementales de tamaño mediano, no gigantes: los pies de los jinetes cuelgan muy por debajo de sus vientres."
       },
-      "camera": { "lon": 0.3, "lat": 50.3, "zoom": 6.5 },
+      "camera": {
+        "lon": 0.3,
+        "lat": 50.3,
+        "zoom": 6.5
+      },
       "moves": [
         {
           "side": "norman",
@@ -43,20 +84,53 @@
             "en": "The Norman fleet with its horses, 27–28 September 1066",
             "es": "La flota normanda con sus caballos, 27-28 de septiembre de 1066"
           },
-          "path": [[1.63, 50.19], [1.45, 50.28], [1, 50.55], [0.6, 50.72], [0.34, 50.8]]
+          "path": [
+            [
+              1.63,
+              50.19
+            ],
+            [
+              1.45,
+              50.28
+            ],
+            [
+              1,
+              50.55
+            ],
+            [
+              0.6,
+              50.72
+            ],
+            [
+              0.34,
+              50.8
+            ]
+          ]
         }
       ],
       "places": [
         {
           "id": "bayeux-tapestry",
-          "name": { "en": "Bayeux Tapestry", "es": "Tapiz de Bayeux" },
+          "name": {
+            "en": "Bayeux Tapestry",
+            "es": "Tapiz de Bayeux"
+          },
           "type": "work",
           "cat": "horse",
-          "at": [-0.7004, 49.2745],
+          "at": [
+            -0.7004,
+            49.2745
+          ],
           "date": "1070",
           "country": "FRA",
-          "place": { "en": "Bayeux Museum, Normandy, France", "es": "Museo de Bayeux, Normandía, Francia" },
-          "by": { "en": "English embroiderers, probably in Canterbury", "es": "Bordadoras inglesas, probablemente de Canterbury" },
+          "place": {
+            "en": "Bayeux Museum, Normandy, France",
+            "es": "Museo de Bayeux, Normandía, Francia"
+          },
+          "by": {
+            "en": "English embroiderers, probably in Canterbury",
+            "es": "Bordadoras inglesas, probablemente de Canterbury"
+          },
           "text": {
             "en": "The 70-metre embroidered story of the Norman conquest of England, made in the 1070s. Among its hundreds of horses is one pulling a harrow, one of the oldest pictures of a horse at field work in Europe.",
             "es": "La historia bordada de 70 metros de la conquista normanda de Inglaterra, hecha en la década de 1070. Entre sus cientos de caballos hay uno que tira de una rastra, una de las imágenes más antiguas de un caballo en trabajos de campo en Europa."
@@ -65,16 +139,28 @@
             "en": "Most of the tapestry's horses are warhorses, shipped across the Channel and ridden into battle at Hastings in 1066. In its lower border, among scenes of daily life, a man sows seed while a horse, with a collar-like harness, draws a harrow behind him, and a mule or donkey pulls a plough. Historians of farming often point to this little scene as early evidence that horses were working the fields of northern France and England.",
             "es": "La mayoría de los caballos del tapiz son caballos de guerra, cruzados por el canal y montados en la batalla de Hastings en 1066. En su borde inferior, entre escenas de la vida diaria, un hombre siembra mientras un caballo, con un arnés parecido a un collar, arrastra una rastra detrás de él, y una mula o un burro tira de un arado. Los historiadores de la agricultura suelen señalar esta pequeña escena como prueba temprana de que los caballos ya trabajaban los campos del norte de Francia y de Inglaterra."
           },
-          "wiki": { "en": "Bayeux Tapestry", "es": "Tapiz de Bayeux" }
+          "wiki": {
+            "en": "Bayeux Tapestry",
+            "es": "Tapiz de Bayeux"
+          }
         },
         {
           "id": "battle-of-hastings",
-          "name": { "en": "Battle of Hastings", "es": "Batalla de Hastings" },
-          "at": [0.4875, 50.9118],
+          "name": {
+            "en": "Battle of Hastings",
+            "es": "Batalla de Hastings"
+          },
+          "at": [
+            0.4875,
+            50.9118
+          ],
           "cat": "horse",
           "type": "event",
           "date": "1066-10-14",
-          "place": { "en": "Battle, East Sussex, England", "es": "Battle, Sussex Oriental, Inglaterra" },
+          "place": {
+            "en": "Battle, East Sussex, England",
+            "es": "Battle, Sussex Oriental, Inglaterra"
+          },
           "country": "GBR",
           "text": {
             "en": "The battle of 14 October 1066 in which William of Normandy's knights and archers defeated King Harold's English army, which fought on foot, and won the crown of England.",
@@ -84,17 +170,32 @@
             "en": "It was fought on a ridge where the town of Battle now stands; William later founded an abbey there. It lasted most of the day, which was unusual. The Norman horsemen could not break the English shield wall by charging, but feigned retreats drew some English down the slope, where they were cut off, and Harold was killed late in the day. Knights on trained horses would dominate warfare in England for the next three centuries.",
             "es": "Se libró en una loma donde hoy está el pueblo de Battle; Guillermo fundó allí después una abadía. Duró casi todo el día, algo poco común. Los jinetes normandos no pudieron romper el muro de escudos inglés con sus cargas, pero las retiradas fingidas atrajeron a algunos ingleses cuesta abajo, donde quedaron aislados, y Haroldo murió al final del día. Los caballeros en caballos entrenados dominarían la guerra en Inglaterra durante los tres siglos siguientes."
           },
-          "wiki": { "en": "Battle of Hastings", "es": "Batalla de Hastings" }
+          "wiki": {
+            "en": "Battle of Hastings",
+            "es": "Batalla de Hastings"
+          }
         },
         {
           "id": "william-the-conqueror",
-          "name": { "en": "William the Conqueror", "es": "Guillermo el Conquistador" },
-          "at": [-0.3725, 49.1814],
+          "name": {
+            "en": "William the Conqueror",
+            "es": "Guillermo el Conquistador"
+          },
+          "at": [
+            -0.3725,
+            49.1814
+          ],
           "cat": "horse",
           "type": "person",
           "date": "1066-12-25",
-          "life": ["1028", "1087-09-09"],
-          "place": { "en": "Caen, Normandy, France (his tomb)", "es": "Caen, Normandía, Francia (su tumba)" },
+          "life": [
+            "1028",
+            "1087-09-09"
+          ],
+          "place": {
+            "en": "Caen, Normandy, France (his tomb)",
+            "es": "Caen, Normandía, Francia (su tumba)"
+          },
           "country": "FRA",
           "text": {
             "en": "Duke of Normandy from 1035 and King of England from 1066, who planned the crossing with horses and won at Hastings. He is buried in Caen.",
@@ -104,13 +205,19 @@
             "en": "William, the son of Duke Robert of Normandy, born out of wedlock, grew up among feuds and learned war young. For 1066 he had ships built that could carry horses as well as men, and chroniclers praised the warhorses his barons brought. He was crowned in Westminster Abbey on Christmas Day 1066. He died at Rouen in 1087, reportedly of an injury suffered when his horse stumbled as his troops burned the town of Mantes.",
             "es": "Guillermo, hijo del duque Roberto de Normandía nacido fuera del matrimonio, creció entre luchas de familias y aprendió la guerra de joven. Para 1066 mandó construir barcos que pudieran llevar caballos además de hombres, y los cronistas elogiaron los caballos de guerra que llevaron sus barones. Fue coronado en la abadía de Westminster el día de Navidad de 1066. Murió en Ruan en 1087, según se cuenta por una herida que sufrió cuando su caballo tropezó mientras sus tropas incendiaban la ciudad de Mantes."
           },
-          "wiki": { "en": "William the Conqueror", "es": "Guillermo el Conquistador" }
+          "wiki": {
+            "en": "William the Conqueror",
+            "es": "Guillermo el Conquistador"
+          }
         }
       ]
     },
     {
       "date": "1346-08-26",
-      "title": { "en": "How big was the great horse?", "es": "¿Qué tan grande era el gran caballo?" },
+      "title": {
+        "en": "How big was the great horse?",
+        "es": "¿Qué tan grande era el gran caballo?"
+      },
       "text": {
         "en": "Legend gives knights giant horses like today's Shires. Bones and records say otherwise: in a 2021 study most medieval English horses stood under 14.2 hands, and warhorses of 15 hands were rare.",
         "es": "La leyenda da a los caballeros caballos gigantes como los shire actuales. Los huesos y los registros dicen otra cosa: en un estudio de 2021, la mayoría de los caballos medievales ingleses medía menos de 1,48 m, y los de guerra de 1,52 m eran raros."
@@ -119,17 +226,33 @@
         "en": "Medieval writers named horses by their work. The destrier, from the Latin for 'right hand', since a squire led it on his right, was the knight's costly war stallion; the courser was a fast horse for battle; the palfrey, a smooth-gaited horse for travel; the rouncey, an everyday horse for squires and archers. Victorian writers imagined the destrier as a giant that carried a knight in heavy plate armour, and saw it as the ancestor of the Shire. Sir Walter Gilbey's book The Great Horse spread the idea. In 2021 a team led from the University of Exeter estimated the height of horses from bones found at 171 English sites dated AD 300 to 1650: most stood under 14.2 hands, the size of a pony today, and even the tallest of the Norman period was about 15 hands. Records show that the king's studs chose warhorses for strength, temperament and training more than for height. At Crécy in 1346 English longbowmen and men-at-arms on foot cut down the charges of the French knights, and the horses were the archers' first targets.",
         "es": "Los escritores medievales nombraban a los caballos por su trabajo. El destrero, del latín para «mano derecha», porque el escudero lo llevaba a su derecha, era el costoso semental de guerra del caballero; el corcel era un caballo veloz para la batalla; el palafrén, un caballo de andar suave para viajar; el rocín, un caballo de todos los días para escuderos y arqueros. Los escritores victorianos imaginaron el destrero como un gigante que llevaba a un caballero con pesada armadura de placas, y lo vieron como el antepasado del shire. El libro de sir Walter Gilbey El gran caballo difundió la idea. En 2021 un equipo dirigido desde la Universidad de Exeter calculó la alzada de los caballos a partir de huesos hallados en 171 sitios ingleses fechados entre el 300 y el 1650 d. C.: la mayoría medía menos de 14,2 palmos (1,48 m), lo que hoy es un poni, y aun el más alto del período normando rondaba los 15 palmos (1,52 m). Los registros muestran que las yeguadas del rey elegían los caballos de guerra por su fuerza, su carácter y su entrenamiento más que por su alzada. En Crécy, en 1346, los arqueros ingleses y los hombres de armas a pie destrozaron las cargas de los caballeros franceses, y los caballos eran el primer blanco de los arqueros."
       },
-      "camera": { "lon": -0.5, "lat": 51.3, "zoom": 5.2 },
+      "camera": {
+        "lon": -0.5,
+        "lat": 51.3,
+        "zoom": 5.2
+      },
       "places": [
         {
           "id": "warhorse-study-2021",
-          "name": { "en": "The medieval warhorse study (2021)", "es": "El estudio del caballo de guerra medieval (2021)" },
-          "at": [-3.534, 50.7365],
+          "name": {
+            "en": "The medieval warhorse study (2021)",
+            "es": "El estudio del caballo de guerra medieval (2021)"
+          },
+          "at": [
+            -3.534,
+            50.7365
+          ],
           "cat": "horse",
           "type": "work",
           "date": "2021",
-          "by": { "en": "Carly Ameen, Helene Benkert, Alan Outram and colleagues", "es": "Carly Ameen, Helene Benkert, Alan Outram y colegas" },
-          "place": { "en": "University of Exeter, England", "es": "Universidad de Exeter, Inglaterra" },
+          "by": {
+            "en": "Carly Ameen, Helene Benkert, Alan Outram and colleagues",
+            "es": "Carly Ameen, Helene Benkert, Alan Outram y colegas"
+          },
+          "place": {
+            "en": "University of Exeter, England",
+            "es": "Universidad de Exeter, Inglaterra"
+          },
           "country": "GBR",
           "text": {
             "en": "A study of horse bones from 171 English sites dated AD 300 to 1650, which found that most medieval horses, warhorses included, were small by modern standards.",
@@ -142,13 +265,25 @@
         },
         {
           "id": "walter-gilbey",
-          "name": { "en": "Sir Walter Gilbey", "es": "Sir Walter Gilbey" },
-          "at": [0.2338, 51.9165],
+          "name": {
+            "en": "Sir Walter Gilbey",
+            "es": "Sir Walter Gilbey"
+          },
+          "at": [
+            0.2338,
+            51.9165
+          ],
           "cat": "horse",
           "type": "person",
           "date": "1888",
-          "life": ["1831-05-02", "1914-11-12"],
-          "place": { "en": "Elsenham Hall, Essex, England", "es": "Elsenham Hall, Essex, Inglaterra" },
+          "life": [
+            "1831-05-02",
+            "1914-11-12"
+          ],
+          "place": {
+            "en": "Elsenham Hall, Essex, England",
+            "es": "Elsenham Hall, Essex, Inglaterra"
+          },
           "country": "GBR",
           "text": {
             "en": "An English wine merchant and horse breeder who championed the Shire and wrote The Great Horse, which spread the idea that medieval knights rode giant horses.",
@@ -158,16 +293,28 @@
             "en": "Gilbey made his fortune importing wine and spirits and spent much of it on horses, breeding Shires, Hackneys and ponies at Elsenham in Essex and leading several breed societies. His books, written to promote British breeds, traced the Shire back to the medieval warhorse through old laws and pictures. Later historians showed that he read his evidence too freely, but his picture of the knight on a giant horse lives on in films and museums.",
             "es": "Gilbey hizo su fortuna importando vinos y licores y gastó buena parte de ella en caballos: crió shires, hackneys y ponis en Elsenham, en Essex, y dirigió varias sociedades de razas. Sus libros, escritos para promover las razas británicas, remontaban el shire al caballo de guerra medieval a través de viejas leyes e imágenes. Historiadores posteriores mostraron que interpretó sus pruebas con demasiada libertad, pero su imagen del caballero sobre un caballo gigante sigue viva en películas y museos."
           },
-          "wiki": { "en": "Sir Walter Gilbey, 1st Baronet", "es": "" }
+          "wiki": {
+            "en": "Sir Walter Gilbey, 1st Baronet",
+            "es": ""
+          }
         },
         {
           "id": "battle-of-crecy",
-          "name": { "en": "Battle of Crécy", "es": "Batalla de Crécy" },
-          "at": [1.887, 50.256],
+          "name": {
+            "en": "Battle of Crécy",
+            "es": "Batalla de Crécy"
+          },
+          "at": [
+            1.887,
+            50.256
+          ],
           "cat": "horse",
           "type": "event",
           "date": "1346-08-26",
-          "place": { "en": "Crécy-en-Ponthieu, Somme, France", "es": "Crécy-en-Ponthieu, Somme, Francia" },
+          "place": {
+            "en": "Crécy-en-Ponthieu, Somme, France",
+            "es": "Crécy-en-Ponthieu, Somme, Francia"
+          },
           "country": "FRA",
           "text": {
             "en": "The battle of 26 August 1346 in which Edward III's English army, fighting on foot with longbows, defeated wave after wave of French knights on horseback.",
@@ -177,13 +324,19 @@
             "en": "Edward's men took a slope near the village and waited. The French attacked late in the day, first with Genoese crossbowmen and then with charge after charge of mounted knights, who rode into the arrows and over their own fallen men and horses. Thousands of French nobles and soldiers died. Crécy, and later Agincourt in 1415, showed that well-placed archers and men on foot could beat armoured horsemen, though knights stayed at the heart of war for two more centuries.",
             "es": "Los hombres de Eduardo ocuparon una ladera cerca del pueblo y esperaron. Los franceses atacaron al final del día, primero con ballesteros genoveses y luego con carga tras carga de caballeros montados, que se metieron entre las flechas y sobre sus propios hombres y caballos caídos. Murieron miles de nobles y soldados franceses. Crécy, y después Azincourt en 1415, mostraron que arqueros bien ubicados y hombres a pie podían vencer a jinetes con armadura, aunque los caballeros siguieron en el centro de la guerra dos siglos más."
           },
-          "wiki": { "en": "Battle of Crécy", "es": "Batalla de Crécy" }
+          "wiki": {
+            "en": "Battle of Crécy",
+            "es": "Batalla de Crécy"
+          }
         }
       ]
     },
     {
       "date": "1540",
-      "title": { "en": "The king who wanted big horses", "es": "El rey que quería caballos grandes" },
+      "title": {
+        "en": "The king who wanted big horses",
+        "es": "El rey que quería caballos grandes"
+      },
       "text": {
         "en": "Henry VIII wanted taller warhorses. Laws of 1535 and 1540 made park owners keep big mares and banned small stallions from common land. Yet English riders soon turned to fast, light horses.",
         "es": "Enrique VIII quería caballos de guerra más altos. Leyes de 1535 y 1540 obligaron a los dueños de parques a tener yeguas grandes y prohibieron los sementales pequeños en las tierras comunales. Pero pronto los jinetes ingleses prefirieron caballos rápidos y ligeros."
@@ -192,16 +345,29 @@
         "en": "Henry VIII loved horses and war. He bought horses from Italy, Spain and Flanders for royal studs such as Eltham and Hampton Court, and jousted until a heavy fall at Greenwich on 24 January 1536, when his armoured horse came down on him, left him unconscious for some two hours. Worried that English horses were too small to carry armoured men, he had Parliament pass two acts. The act of 1535 told owners of deer parks to keep two mares of at least 13 hands for breeding. The Horses Act of 1540 banned stallions under 15 hands from running on commons, forests and moors, and ordered yearly drives to remove 'unlikely' horses. The laws were hard to enforce and were eased under Elizabeth I in 1566. Firearms were already ending the armoured knight. The great horse moved into the riding school, while English gentlemen bred light, fast horses for hunting and racing; from 1605 James I made Newmarket their meeting place.",
         "es": "Enrique VIII amaba los caballos y la guerra. Compró caballos en Italia, España y Flandes para yeguadas reales como Eltham y Hampton Court, y participó en justas hasta que una dura caída en Greenwich el 24 de enero de 1536, cuando su caballo acorazado se le vino encima, lo dejó inconsciente unas dos horas. Preocupado porque los caballos ingleses eran demasiado pequeños para llevar hombres con armadura, hizo aprobar al Parlamento dos leyes. La de 1535 ordenó a los dueños de parques de venados tener dos yeguas de al menos 13 palmos para la cría. La ley de caballos de 1540 prohibió que los sementales de menos de 15 palmos anduvieran por tierras comunales, bosques y páramos, y ordenó arreos anuales para retirar los caballos «inútiles». Las leyes eran difíciles de aplicar y se suavizaron con Isabel I en 1566. Las armas de fuego ya estaban acabando con el caballero acorazado. El gran caballo pasó a la escuela de equitación, mientras los caballeros ingleses criaban caballos ligeros y rápidos para la caza y las carreras; desde 1605 Jacobo I hizo de Newmarket su lugar de reunión."
       },
-      "camera": { "lon": 0, "lat": 51.9, "zoom": 6.3 },
+      "camera": {
+        "lon": 0,
+        "lat": 51.9,
+        "zoom": 6.3
+      },
       "places": [
         {
           "id": "horses-acts-1535-1540",
-          "name": { "en": "Henry VIII's horse acts (1535 and 1540)", "es": "Las leyes de caballos de Enrique VIII (1535 y 1540)" },
-          "at": [-0.1246, 51.4995],
+          "name": {
+            "en": "Henry VIII's horse acts (1535 and 1540)",
+            "es": "Las leyes de caballos de Enrique VIII (1535 y 1540)"
+          },
+          "at": [
+            -0.1246,
+            51.4995
+          ],
           "cat": "horse",
           "type": "event",
           "date": "1540",
-          "place": { "en": "Parliament, Westminster, London, England", "es": "Parlamento, Westminster, Londres, Inglaterra" },
+          "place": {
+            "en": "Parliament, Westminster, London, England",
+            "es": "Parlamento, Westminster, Londres, Inglaterra"
+          },
           "country": "GBR",
           "text": {
             "en": "Two Tudor laws meant to breed bigger warhorses: one made park owners keep mares of 13 hands or more, the other banned stallions under 15 hands from common grazing.",
@@ -211,17 +377,32 @@
             "en": "Under the 1540 act the commons were to be driven every year around Michaelmas, and mares, foals and geldings judged too small or weak to breed useful horses were to be put down or taken away. The aim was to stop small stallions mating with the mares that grazed freely on the commons. The acts show both the Tudor wish for a strong cavalry and how far English horses then fell short of it. They were partly repealed in 1566 and later fell out of use.",
             "es": "Según la ley de 1540, las tierras comunales debían recorrerse cada año hacia la fiesta de San Miguel, y las yeguas, potros y caballos castrados que se juzgaran demasiado pequeños o débiles para criar caballos útiles debían sacrificarse o retirarse. El objetivo era impedir que los sementales pequeños cubrieran a las yeguas que pastaban libres en las tierras comunales. Las leyes muestran tanto el deseo de los Tudor de tener una caballería fuerte como lo lejos que estaban de ella los caballos ingleses de entonces. Se derogaron en parte en 1566 y luego cayeron en desuso."
           },
-          "wiki": { "en": "Breed of Horses Act 1535 & Horses Act 1540", "es": "" }
+          "wiki": {
+            "en": "Breed of Horses Act 1535 & Horses Act 1540",
+            "es": ""
+          }
         },
         {
           "id": "henry-viii",
-          "name": { "en": "Henry VIII", "es": "Enrique VIII" },
-          "at": [-0.0058, 51.4828],
+          "name": {
+            "en": "Henry VIII",
+            "es": "Enrique VIII"
+          },
+          "at": [
+            -0.0058,
+            51.4828
+          ],
           "cat": "horse",
           "type": "person",
           "date": "1536-01-24",
-          "life": ["1491-06-28", "1547-01-28"],
-          "place": { "en": "Greenwich Palace, London, England", "es": "Palacio de Greenwich, Londres, Inglaterra" },
+          "life": [
+            "1491-06-28",
+            "1547-01-28"
+          ],
+          "place": {
+            "en": "Greenwich Palace, London, England",
+            "es": "Palacio de Greenwich, Londres, Inglaterra"
+          },
           "country": "GBR",
           "whs": 795,
           "text": {
@@ -232,16 +413,28 @@
             "en": "Henry kept hundreds of horses, among them coursers sent by the Gonzaga of Mantua and Spanish and Barbary horses, and armours made for him and his horses survive in the Royal Armouries. His fall at a tournament at Greenwich in 1536 is often linked to his later ill health. Greenwich Palace, where he was born, stood where the Old Royal Naval College is today.",
             "es": "Enrique tenía cientos de caballos, entre ellos corceles enviados por los Gonzaga de Mantua y caballos españoles y berberiscos, y en las Royal Armouries se conservan armaduras hechas para él y para sus caballos. Su caída en un torneo en Greenwich en 1536 suele relacionarse con su mala salud posterior. El palacio de Greenwich, donde nació, estaba donde hoy se alza el Old Royal Naval College."
           },
-          "wiki": { "en": "Henry VIII", "es": "Enrique VIII de Inglaterra" }
+          "wiki": {
+            "en": "Henry VIII",
+            "es": "Enrique VIII de Inglaterra"
+          }
         },
         {
           "id": "newmarket",
-          "name": { "en": "Newmarket", "es": "Newmarket" },
-          "at": [0.404, 52.245],
+          "name": {
+            "en": "Newmarket",
+            "es": "Newmarket"
+          },
+          "at": [
+            0.404,
+            52.245
+          ],
           "cat": "horse",
           "type": "place",
           "date": "1605",
-          "place": { "en": "Suffolk, England", "es": "Suffolk, Inglaterra" },
+          "place": {
+            "en": "Suffolk, England",
+            "es": "Suffolk, Inglaterra"
+          },
           "country": "GBR",
           "text": {
             "en": "A Suffolk market town on a chalk heath that became the home of English racing under the Stuart kings, and is still the heart of Thoroughbred racing and breeding in Britain.",
@@ -252,16 +445,40 @@
             "es": "El césped elástico del brezal, sobre una tiza que drena rápido, es ideal para caballos al galope. Alrededor del pueblo crecieron los salones del Jockey Club, los rematadores de caballos Tattersalls, que trasladaron aquí sus ventas desde Londres, el National Stud, el Museo Nacional de las Carreras de Caballos en el Palace House de Carlos II, decenas de cuadras de entrenamiento y unas sesenta yeguadas. Aquí se entrenan unos 3000 caballos de carrera, y las filas que cruzan las calles al amanecer forman parte de la vida diaria. Newmarket también dio su nombre al primer hipódromo de Norteamérica, trazado en Long Island en la década de 1660."
           },
           "facts": [
-            { "label": { "en": "Horses in training", "es": "Caballos en entrenamiento" }, "value": { "en": "About 3,000", "es": "Unos 3000" } },
-            { "label": { "en": "First recorded race", "es": "Primera carrera registrada" }, "value": { "en": "1622", "es": "1622" } }
+            {
+              "label": {
+                "en": "Horses in training",
+                "es": "Caballos en entrenamiento"
+              },
+              "value": {
+                "en": "About 3,000",
+                "es": "Unos 3000"
+              }
+            },
+            {
+              "label": {
+                "en": "First recorded race",
+                "es": "Primera carrera registrada"
+              },
+              "value": {
+                "en": "1622",
+                "es": "1622"
+              }
+            }
           ],
-          "wiki": { "en": "Newmarket, Suffolk", "es": "Newmarket" }
+          "wiki": {
+            "en": "Newmarket, Suffolk",
+            "es": "Newmarket"
+          }
         }
       ]
     },
     {
       "date": "1567",
-      "title": { "en": "Philip II's Spanish horse", "es": "El caballo español de Felipe II" },
+      "title": {
+        "en": "Philip II's Spanish horse",
+        "es": "El caballo español de Felipe II"
+      },
       "text": {
         "en": "In 1567 Philip II ordered royal stables built in Córdoba to breed the ideal Spanish horse from Andalusian mares. It became the pride of Europe's courts and the mount of the conquistadores.",
         "es": "En 1567 Felipe II mandó construir caballerizas reales en Córdoba para criar el caballo español ideal a partir de yeguas andaluzas. Se convirtió en el orgullo de las cortes de Europa y en la montura de los conquistadores."
@@ -270,16 +487,29 @@
         "en": "Spain's horses had long been famous. Medieval Spain bred the jennet, a light, nimble horse ridden in the jineta style, and heavier horses that carried knights in the wars against al-Andalus. After 1492 Spanish horses crossed the Atlantic with the conquest of the Americas, where they gave the invaders a terrible advantage over peoples who had never seen a horse, and later ran wild and founded the horses of the Americas. In 1567 Philip II ordered the Royal Stables built in Córdoba beside the Alcázar and put Diego López de Haro in charge of choosing mares from across Andalusia. The aim was a horse of noble bearing, with a strong arched neck, a round croup and high, rhythmic action: the 'Spanish horse', prized for war, parades and the new art of high-school riding. Habsburg cousins, Italian princes and French kings sought them as gifts. In later centuries war, plunder and crossing with other breeds harmed the breed, and its stud book was opened in 1912.",
         "es": "Los caballos de España eran famosos desde hacía mucho. La España medieval criaba el jinete, un caballo ligero y ágil que se montaba a la jineta, y caballos más pesados que llevaban a los caballeros en las guerras contra al-Ándalus. Después de 1492 los caballos españoles cruzaron el Atlántico con la conquista de América, donde dieron a los invasores una ventaja terrible sobre pueblos que nunca habían visto un caballo, y luego se volvieron cimarrones y fundaron los caballos de América. En 1567 Felipe II mandó construir las Caballerizas Reales en Córdoba, junto al Alcázar, y encargó a Diego López de Haro elegir yeguas de toda Andalucía. El objetivo era un caballo de porte noble, con cuello fuerte y arqueado, grupa redonda y movimientos altos y rítmicos: el «caballo español», apreciado para la guerra, los desfiles y el nuevo arte de la alta escuela. Los primos Habsburgo, los príncipes italianos y los reyes de Francia los buscaban como regalo. En los siglos siguientes, la guerra, el saqueo y el cruce con otras razas dañaron la raza, y su libro genealógico se abrió en 1912."
       },
-      "camera": { "lon": -4, "lat": 39, "zoom": 5.5 },
+      "camera": {
+        "lon": -4,
+        "lat": 39,
+        "zoom": 5.5
+      },
       "places": [
         {
           "id": "caballerizas-reales-cordoba",
-          "name": { "en": "Royal Stables of Córdoba", "es": "Caballerizas Reales de Córdoba" },
-          "at": [-4.7837, 37.8771],
+          "name": {
+            "en": "Royal Stables of Córdoba",
+            "es": "Caballerizas Reales de Córdoba"
+          },
+          "at": [
+            -4.7837,
+            37.8771
+          ],
           "cat": "horse",
           "type": "institution",
           "date": "1567",
-          "place": { "en": "Córdoba, Andalusia, Spain", "es": "Córdoba, Andalucía, España" },
+          "place": {
+            "en": "Córdoba, Andalusia, Spain",
+            "es": "Córdoba, Andalucía, España"
+          },
           "country": "ESP",
           "whs": 313,
           "text": {
@@ -290,16 +520,28 @@
             "en": "Building began in 1570 on land of the old Alcázar, with long stone halls under vaults and arches. The stables bred and trained horses for the Crown, and later the army's horse-breeding service used them for centuries. Today visitors watch shows of Andalusian horses and riding there, and breeders call the stables the cradle of the Pura Raza Española, the breed's official name.",
             "es": "Las obras empezaron en 1570 en terrenos del antiguo Alcázar, con largas naves de piedra bajo bóvedas y arcos. Las caballerizas criaban y domaban caballos para la Corona, y después el servicio de cría caballar del ejército las usó durante siglos. Hoy los visitantes ven allí espectáculos de caballos andaluces y de equitación, y los criadores llaman a las caballerizas la cuna de la Pura Raza Española, el nombre oficial de la raza."
           },
-          "wiki": { "en": "Royal Stables of Córdoba", "es": "Caballerizas Reales de Córdoba" }
+          "wiki": {
+            "en": "Royal Stables of Córdoba",
+            "es": "Caballerizas Reales de Córdoba"
+          }
         },
         {
           "id": "andalusian",
-          "name": { "en": "Andalusian", "es": "Pura raza española" },
-          "at": [-4.783, 37.877],
+          "name": {
+            "en": "Andalusian",
+            "es": "Pura raza española"
+          },
+          "at": [
+            -4.783,
+            37.877
+          ],
           "cat": "horse",
           "type": "breed",
           "date": "1567",
-          "place": { "en": "Andalusia, Spain", "es": "Andalucía, España" },
+          "place": {
+            "en": "Andalusia, Spain",
+            "es": "Andalucía, España"
+          },
           "country": "ESP",
           "text": {
             "en": "The horse of Spain, bred for war, parade and high-school riding: compact, strong and proud, with an arched neck and high action. It shaped many breeds of Europe and the Americas.",
@@ -309,17 +551,32 @@
             "en": "Spain's horse took shape from Iberian horses mixed over centuries with Barb and other blood. Its official Spanish name is Pura Raza Española (PRE); outside Spain it is often called the Andalusian. Most are grey, some bay or black. Its blood is in the Lipizzaner, the Kladruber, the Lusitano, the Criollo, the Paso Fino and many more. The Carthusian monks of Jerez kept a famous line, the Cartujano, which legend says they saved from royal orders to cross it with foreign horses.",
             "es": "El caballo de España se formó con caballos ibéricos mezclados durante siglos con sangre berberisca y de otros orígenes. Su nombre oficial en España es Pura Raza Española (PRE); fuera de España suele llamarse caballo andaluz. La mayoría son tordos, algunos castaños o negros. Su sangre está en el lipizano, el kladruber, el lusitano, el criollo, el paso fino y muchos más. Los monjes cartujos de Jerez conservaron una línea famosa, la cartujana, que según la leyenda salvaron de las órdenes reales de cruzarla con caballos extranjeros."
           },
-          "wiki": { "en": "Andalusian horse", "es": "Pura raza española" }
+          "wiki": {
+            "en": "Andalusian horse",
+            "es": "Pura raza española"
+          }
         },
         {
           "id": "philip-ii",
-          "name": { "en": "Philip II of Spain", "es": "Felipe II de España" },
-          "at": [-3.7142, 40.4179],
+          "name": {
+            "en": "Philip II of Spain",
+            "es": "Felipe II de España"
+          },
+          "at": [
+            -3.7142,
+            40.4179
+          ],
           "cat": "horse",
           "type": "person",
           "date": "1567",
-          "life": ["1527-05-21", "1598-09-13"],
-          "place": { "en": "Royal Alcázar of Madrid, Spain", "es": "Real Alcázar de Madrid, España" },
+          "life": [
+            "1527-05-21",
+            "1598-09-13"
+          ],
+          "place": {
+            "en": "Royal Alcázar of Madrid, Spain",
+            "es": "Real Alcázar de Madrid, España"
+          },
           "country": "ESP",
           "text": {
             "en": "King of Spain from 1556 to 1598, ruler of a world empire, who founded the royal stables of Córdoba in 1567 to breed a Spanish horse worthy of his court.",
@@ -329,13 +586,19 @@
             "en": "Philip ruled Spain, much of Italy, the Low Countries and the Americas, and from 1580 Portugal. He wanted horses for his court, his cavalry and his gifts to other princes, since a fine Spanish horse was a diplomatic present of the first rank. His Habsburg cousins in Austria, who founded the studs of Kladruby and Lipica, bred from Spanish stock.",
             "es": "Felipe gobernó España, buena parte de Italia, los Países Bajos y América, y desde 1580 Portugal. Quería caballos para su corte, su caballería y sus regalos a otros príncipes, pues un buen caballo español era un regalo diplomático de primer orden. Sus primos Habsburgo de Austria, que fundaron las yeguadas de Kladruby y Lipica, criaron a partir de caballos españoles."
           },
-          "wiki": { "en": "Philip II of Spain", "es": "Felipe II de España" }
+          "wiki": {
+            "en": "Philip II of Spain",
+            "es": "Felipe II de España"
+          }
         }
       ]
     },
     {
       "date": "1580",
-      "title": { "en": "Spanish horses for the Habsburgs", "es": "Caballos españoles para los Habsburgo" },
+      "title": {
+        "en": "Spanish horses for the Habsburgs",
+        "es": "Caballos españoles para los Habsburgo"
+      },
       "text": {
         "en": "The Austrian Habsburgs founded studs for Spanish-bred horses: Kladruby in Bohemia, a court stud from 1579, for carriage horses, and Lipica near Trieste in 1580, home of the white Lipizzaner.",
         "es": "Los Habsburgo de Austria fundaron yeguadas para caballos de origen español: Kladruby, en Bohemia, yeguada de la corte desde 1579, para caballos de carruaje, y Lipica, cerca de Trieste, en 1580, cuna del lipizano blanco."
@@ -344,32 +607,153 @@
         "en": "The Habsburgs of Vienna and Madrid were one family, and Spanish horses travelled between their courts. In 1579 Emperor Rudolf II made the stud at Kladruby, on the Elbe in Bohemia, an imperial court stud. It bred the Kladruber, a big, high-stepping carriage horse in grey and black for the court's processions, and its landscape of pastures, avenues and woods, shaped for breeding, became a World Heritage site in 2019. In 1580 Archduke Charles II of Inner Austria bought the estate of Lipica, on the limestone Karst above Trieste, from the Bishop of Trieste and stocked it with Spanish horses, crossed with the tough local Karst horses. Over two centuries breeders added Neapolitan, Danish, Kladruber and Arabian stallions, from which come the six classic Lipizzaner lines: Pluto, Conversano, Neapolitano, Favory, Maestoso and Siglavy. Lipizzaner foals are born dark and turn white over six to ten years. War forced the herd to flee again and again: from Napoleon's armies, in the First World War and in the Second.",
         "es": "Los Habsburgo de Viena y de Madrid eran una sola familia, y los caballos españoles viajaban entre sus cortes. En 1579 el emperador Rodolfo II convirtió la yeguada de Kladruby, junto al Elba en Bohemia, en yeguada imperial de la corte. Allí se crió el kladruber, un gran caballo de carruaje de paso alto, tordo o negro, para las procesiones de la corte, y su paisaje de pastos, avenidas y bosques, moldeado para la cría, fue declarado patrimonio mundial en 2019. En 1580 el archiduque Carlos II de Austria Interior compró al obispo de Trieste la finca de Lipica, en el Karst calizo sobre Trieste, y la pobló con caballos españoles, cruzados con los resistentes caballos locales del Karst. En dos siglos, los criadores sumaron sementales napolitanos, daneses, kladruber y árabes, de los que vienen las seis líneas clásicas del lipizano: Pluto, Conversano, Neapolitano, Favory, Maestoso y Siglavy. Los potros lipizanos nacen oscuros y se vuelven blancos entre los seis y los diez años. La guerra obligó a la manada a huir una y otra vez: ante los ejércitos de Napoleón, en la Primera Guerra Mundial y en la Segunda."
       },
-      "camera": { "lon": 8, "lat": 44.5, "zoom": 3.8 },
+      "camera": {
+        "lon": 8,
+        "lat": 44.5,
+        "zoom": 3.8
+      },
       "moves": [
         {
           "side": "spanish",
           "by": "land",
           "icon": "🐎",
-          "label": { "en": "Spanish horses to Lipica, from 1580", "es": "Caballos españoles hacia Lipica, desde 1580" },
-          "path": [[-4.78, 37.88], [-3.7, 40.42], [-0.88, 41.65], [2.17, 41.39], [2.9, 42.7], [4.83, 43.95], [7.27, 43.7], [8.93, 44.41], [9.19, 45.46], [10.99, 45.44], [12.25, 45.67], [13.24, 45.95], [13.78, 45.65], [13.88, 45.67]]
+          "label": {
+            "en": "Spanish horses to Lipica, from 1580",
+            "es": "Caballos españoles hacia Lipica, desde 1580"
+          },
+          "path": [
+            [
+              -4.78,
+              37.88
+            ],
+            [
+              -3.7,
+              40.42
+            ],
+            [
+              -0.88,
+              41.65
+            ],
+            [
+              2.17,
+              41.39
+            ],
+            [
+              2.9,
+              42.7
+            ],
+            [
+              4.83,
+              43.95
+            ],
+            [
+              7.27,
+              43.7
+            ],
+            [
+              8.93,
+              44.41
+            ],
+            [
+              9.19,
+              45.46
+            ],
+            [
+              10.99,
+              45.44
+            ],
+            [
+              12.25,
+              45.67
+            ],
+            [
+              13.24,
+              45.95
+            ],
+            [
+              13.78,
+              45.65
+            ],
+            [
+              13.88,
+              45.67
+            ]
+          ]
         },
         {
           "side": "spanish",
           "by": "land",
           "icon": "🐎",
-          "label": { "en": "…and to Kladruby in Bohemia", "es": "…y a Kladruby, en Bohemia" },
-          "path": [[10.99, 45.44], [11.12, 46.07], [11.35, 46.5], [11.5, 47], [11.39, 47.26], [12.1, 47.85], [13.04, 47.8], [14.29, 48.31], [14.47, 48.97], [14.42, 50.09], [15.49, 50.06]]
+          "label": {
+            "en": "…and to Kladruby in Bohemia",
+            "es": "…y a Kladruby, en Bohemia"
+          },
+          "path": [
+            [
+              10.99,
+              45.44
+            ],
+            [
+              11.12,
+              46.07
+            ],
+            [
+              11.35,
+              46.5
+            ],
+            [
+              11.5,
+              47
+            ],
+            [
+              11.39,
+              47.26
+            ],
+            [
+              12.1,
+              47.85
+            ],
+            [
+              13.04,
+              47.8
+            ],
+            [
+              14.29,
+              48.31
+            ],
+            [
+              14.47,
+              48.97
+            ],
+            [
+              14.42,
+              50.09
+            ],
+            [
+              15.49,
+              50.06
+            ]
+          ]
         }
       ],
       "places": [
         {
           "id": "kladruby-stud",
-          "name": { "en": "Kladruby nad Labem stud", "es": "Yeguada de Kladruby" },
-          "at": [15.4867, 50.0583],
+          "name": {
+            "en": "Kladruby nad Labem stud",
+            "es": "Yeguada de Kladruby"
+          },
+          "at": [
+            15.4867,
+            50.0583
+          ],
           "cat": "horse",
           "type": "institution",
           "date": "1579",
-          "place": { "en": "Kladruby nad Labem, Pardubice Region, Czech Republic", "es": "Kladruby nad Labem, región de Pardubice, República Checa" },
+          "place": {
+            "en": "Kladruby nad Labem, Pardubice Region, Czech Republic",
+            "es": "Kladruby nad Labem, región de Pardubice, República Checa"
+          },
           "country": "CZE",
           "whs": 1589,
           "text": {
@@ -380,16 +764,28 @@
             "en": "Kladruby bred grey horses for the state coaches of the Vienna court and black ones for church dignitaries. The court's ceremonial horses had to be big, calm and showy, with a high, rounded trot. After 1918 the stud passed to Czechoslovakia, and in the 20th century both colour lines came close to dying out before breeders rebuilt them. Today the national stud keeps the greys at Kladruby and the blacks at nearby Slatiňany.",
             "es": "Kladruby criaba caballos tordos para las carrozas de gala de la corte de Viena y negros para los dignatarios de la Iglesia. Los caballos de ceremonia de la corte debían ser grandes, tranquilos y vistosos, con un trote alto y redondo. Después de 1918 la yeguada pasó a Checoslovaquia, y en el siglo XX las dos líneas de color estuvieron a punto de desaparecer antes de que los criadores las recuperaran. Hoy la yeguada nacional tiene los tordos en Kladruby y los negros en la cercana Slatiňany."
           },
-          "wiki": { "en": "Landscape for Breeding and Training of Ceremonial Carriage Horses at Kladruby nad Labem", "es": "" }
+          "wiki": {
+            "en": "Landscape for Breeding and Training of Ceremonial Carriage Horses at Kladruby nad Labem",
+            "es": ""
+          }
         },
         {
           "id": "kladruber",
-          "name": { "en": "Kladruber", "es": "Kladruber" },
-          "at": [15.48, 50.06],
+          "name": {
+            "en": "Kladruber",
+            "es": "Kladruber"
+          },
+          "at": [
+            15.48,
+            50.06
+          ],
           "cat": "horse",
           "type": "breed",
           "date": "1579",
-          "place": { "en": "Kladruby nad Labem, Czech Republic", "es": "Kladruby nad Labem, República Checa" },
+          "place": {
+            "en": "Kladruby nad Labem, Czech Republic",
+            "es": "Kladruby nad Labem, República Checa"
+          },
           "country": "CZE",
           "text": {
             "en": "The oldest Czech breed, a large, calm carriage horse with a convex face and high action, bred at Kladruby in grey and black for the Habsburg court since the 1500s.",
@@ -399,16 +795,28 @@
             "en": "Kladrubers descend from Spanish and Italian horses of the 1500s and kept the baroque type after other breeds changed. They pulled the coaches of coronations, weddings and funerals in Vienna. Two Kladruby stallions, Maestoso and Favory, founded Lipizzaner lines. Today they are driven in carriage sport and state ceremonies, and some serve as mounted police horses.",
             "es": "Los kladruber descienden de caballos españoles e italianos del siglo XVI y conservaron el tipo barroco cuando otras razas cambiaron. Tiraban de las carrozas de coronaciones, bodas y funerales en Viena. Dos sementales de Kladruby, Maestoso y Favory, fundaron líneas del lipizano. Hoy se enganchan en deportes de carruaje y ceremonias de Estado, y algunos sirven como caballos de la policía montada."
           },
-          "wiki": { "en": "Kladruber", "es": "Kladruber" }
+          "wiki": {
+            "en": "Kladruber",
+            "es": "Kladruber"
+          }
         },
         {
           "id": "lipica-stud",
-          "name": { "en": "Lipica stud", "es": "Yeguada de Lipica" },
-          "at": [13.8826, 45.6683],
+          "name": {
+            "en": "Lipica stud",
+            "es": "Yeguada de Lipica"
+          },
+          "at": [
+            13.8826,
+            45.6683
+          ],
           "cat": "horse",
           "type": "institution",
           "date": "1580",
-          "place": { "en": "Lipica, Karst, Slovenia", "es": "Lipica, Karst, Eslovenia" },
+          "place": {
+            "en": "Lipica, Karst, Slovenia",
+            "es": "Lipica, Karst, Eslovenia"
+          },
           "country": "SVN",
           "text": {
             "en": "The stud founded in 1580 by Archduke Charles II of Inner Austria on the Karst above Trieste, the birthplace of the Lipizzaner. It now belongs to Slovenia.",
@@ -418,16 +826,28 @@
             "en": "The stony, windy Karst made tough, sure-footed horses. Lipica supplied the Vienna court and its riding school for more than three centuries, though its herd had to flee several times, from French invasions and later wars. After 1918 the region went to Italy and the herd was divided between Italy and Austria, whose share went to Piber. In 1943 the German army took the horses to Hostau in Bohemia. Few came back after the war, and Yugoslavia, then Slovenia, rebuilt the stud, which breeds Lipizzaners and welcomes visitors.",
             "es": "El Karst pedregoso y ventoso formaba caballos duros y de pie firme. Lipica abasteció a la corte de Viena y a su escuela de equitación durante más de tres siglos, aunque su manada tuvo que huir varias veces, ante las invasiones francesas y en guerras posteriores. Después de 1918 la región pasó a Italia y la manada se dividió entre Italia y Austria, cuya parte fue a Piber. En 1943 el ejército alemán se llevó los caballos a Hostau, en Bohemia. Pocos volvieron después de la guerra, y Yugoslavia, y luego Eslovenia, reconstruyeron la yeguada, que cría lipizanos y recibe visitantes."
           },
-          "wiki": { "en": "Lipica Stud Farm", "es": "" }
+          "wiki": {
+            "en": "Lipica Stud Farm",
+            "es": ""
+          }
         },
         {
           "id": "lipizzaner",
-          "name": { "en": "Lipizzaner", "es": "Lipizano" },
-          "at": [13.88, 45.667],
+          "name": {
+            "en": "Lipizzaner",
+            "es": "Lipizano"
+          },
+          "at": [
+            13.88,
+            45.667
+          ],
           "cat": "horse",
           "type": "breed",
           "date": "1580",
-          "place": { "en": "Lipica, Slovenia", "es": "Lipica, Eslovenia" },
+          "place": {
+            "en": "Lipica, Slovenia",
+            "es": "Lipica, Eslovenia"
+          },
           "country": "SVN",
           "text": {
             "en": "The white horse of the Habsburgs, bred at Lipica from Spanish, Italian and Karst horses and famous for the high school of the Spanish Riding School. Foals are born dark.",
@@ -437,13 +857,19 @@
             "en": "Lipizzaners are compact, strong and intelligent, slow to mature and long-lived, often working into their twenties. The six classic stallion lines and a few mare families go back to the 1700s and early 1800s; Croatia, Hungary and Romania keep further lines such as Tulipan and Incitato. Not all are grey: a few bays are kept by tradition. Studs in Austria, Slovenia, Italy, Croatia, Hungary, Slovakia, Romania and Bosnia and Herzegovina breed them.",
             "es": "Los lipizanos son compactos, fuertes e inteligentes, maduran despacio y viven mucho, y a menudo trabajan pasados los veinte años. Las seis líneas clásicas de sementales y algunas familias de yeguas se remontan al siglo XVIII y comienzos del XIX; Croacia, Hungría y Rumania conservan otras líneas, como Tulipan e Incitato. No todos son tordos: por tradición se conservan algunos castaños. Los crían yeguadas de Austria, Eslovenia, Italia, Croacia, Hungría, Eslovaquia, Rumania y Bosnia y Herzegovina."
           },
-          "wiki": { "en": "Lipizzan", "es": "Lipizzano" }
+          "wiki": {
+            "en": "Lipizzan",
+            "es": "Lipizzano"
+          }
         }
       ]
     },
     {
       "date": "1735",
-      "title": { "en": "The riding school of the emperors", "es": "La escuela de equitación de los emperadores" },
+      "title": {
+        "en": "The riding school of the emperors",
+        "es": "La escuela de equitación de los emperadores"
+      },
       "text": {
         "en": "Renaissance masters made riding an art, the haute école. In Vienna the Spanish Riding School, first recorded in 1565, got its baroque Winter Riding School in 1735, where Lipizzaners still perform.",
         "es": "Los maestros del Renacimiento hicieron de la equitación un arte, la alta escuela. En Viena, la Escuela Española de Equitación, documentada desde 1565, recibió en 1735 su barroco Picadero de Invierno, donde los lipizanos todavía actúan."
@@ -452,16 +878,29 @@
         "en": "In the 1500s Italian masters, led by Federico Grisone in Naples, wrote the first printed manuals on training horses in the ring, though some of their methods were harsh. Antoine de Pluvinel took the art to the French court and taught gentler ways, and the English Duke of Newcastle, an exile in Antwerp after the civil war, ran a riding school in the house of the painter Rubens and published a famous book in 1658. In 1733 François Robichon de La Guérinière's School of Cavalry set out the method still used in Vienna, with the shoulder-in as a key exercise. The emperors' riding school, named for its Spanish horses, is first recorded in a document of 20 September 1565. Charles VI had the Winter Riding School built in the Hofburg in 1729–1735, designed by Johann Bernhard Fischer von Erlach and built by his son Joseph Emanuel. Its airs above the ground, the levade, courbette and capriole, are often said to come from war, though there is little evidence they were used in battle.",
         "es": "En el siglo XVI, maestros italianos, encabezados por Federico Grisone en Nápoles, escribieron los primeros manuales impresos sobre la doma de caballos en el picadero, aunque algunos de sus métodos eran duros. Antoine de Pluvinel llevó el arte a la corte francesa y enseñó formas más suaves, y el duque inglés de Newcastle, exiliado en Amberes tras la guerra civil, dirigió una escuela de equitación en la casa del pintor Rubens y publicó un libro famoso en 1658. En 1733 la Escuela de caballería de François Robichon de La Guérinière fijó el método que todavía se usa en Viena, con la espalda adentro como ejercicio clave. La escuela de equitación de los emperadores, llamada así por sus caballos españoles, aparece por primera vez en un documento del 20 de septiembre de 1565. Carlos VI mandó construir el Picadero de Invierno en el Hofburg en 1729-1735, diseñado por Johann Bernhard Fischer von Erlach y construido por su hijo Joseph Emanuel. Sus aires por encima del suelo, la levade, la courbette y la cabriola, suelen atribuirse a la guerra, aunque hay pocas pruebas de que se usaran en batalla."
       },
-      "camera": { "lon": 9, "lat": 47, "zoom": 4 },
+      "camera": {
+        "lon": 9,
+        "lat": 47,
+        "zoom": 4
+      },
       "places": [
         {
           "id": "spanish-riding-school",
-          "name": { "en": "Spanish Riding School", "es": "Escuela Española de Equitación de Viena" },
-          "at": [16.3667, 48.2077],
+          "name": {
+            "en": "Spanish Riding School",
+            "es": "Escuela Española de Equitación de Viena"
+          },
+          "at": [
+            16.3667,
+            48.2077
+          ],
           "cat": "horse",
           "type": "institution",
           "date": "1565-09-20",
-          "place": { "en": "Hofburg, Vienna, Austria", "es": "Hofburg, Viena, Austria" },
+          "place": {
+            "en": "Hofburg, Vienna, Austria",
+            "es": "Hofburg, Viena, Austria"
+          },
           "country": "AUT",
           "whs": 1033,
           "text": {
@@ -472,17 +911,32 @@
             "en": "Its riders, in brown tailcoats and bicorne hats, train the stallions for years before they perform in the white baroque hall of the Winter Riding School. The school survived the end of the monarchy in 1918 and the Second World War, when its director Alois Podhajsky took the stallions out of Vienna. It returned to the Hofburg in 1955, with a first performance on 26 October. In 2008 it admitted its first women riders.",
             "es": "Sus jinetes, con frac marrón y bicornio, entrenan a los sementales durante años antes de que actúen en la blanca sala barroca del Picadero de Invierno. La escuela sobrevivió al fin de la monarquía en 1918 y a la Segunda Guerra Mundial, cuando su director, Alois Podhajsky, sacó a los sementales de Viena. Volvió al Hofburg en 1955, con una primera función el 26 de octubre. En 2008 admitió a sus primeras amazonas."
           },
-          "wiki": { "en": "Spanish Riding School", "es": "Escuela Española de Equitación de Viena" }
+          "wiki": {
+            "en": "Spanish Riding School",
+            "es": "Escuela Española de Equitación de Viena"
+          }
         },
         {
           "id": "gli-ordini-di-cavalcare",
-          "name": { "en": "Gli ordini di cavalcare (The rules of riding)", "es": "Gli ordini di cavalcare (Las reglas de montar)" },
-          "at": [14.2681, 40.8518],
+          "name": {
+            "en": "Gli ordini di cavalcare (The rules of riding)",
+            "es": "Gli ordini di cavalcare (Las reglas de montar)"
+          },
+          "at": [
+            14.2681,
+            40.8518
+          ],
           "cat": "horse",
           "type": "work",
           "date": "1550",
-          "by": { "en": "Federico Grisone", "es": "Federico Grisone" },
-          "place": { "en": "Naples, Italy", "es": "Nápoles, Italia" },
+          "by": {
+            "en": "Federico Grisone",
+            "es": "Federico Grisone"
+          },
+          "place": {
+            "en": "Naples, Italy",
+            "es": "Nápoles, Italia"
+          },
           "country": "ITA",
           "text": {
             "en": "The first printed manual of Renaissance riding, written by the Neapolitan nobleman Federico Grisone in 1550. It made Naples the school of Europe's riding masters.",
@@ -492,17 +946,32 @@
             "en": "Grisone taught how to make a horse obedient in the ring, with turns, leaps and the paces of war and parade, and his book was reprinted and translated across Europe. It also recommended rough methods, such as severe bits and punishments, to master difficult horses, which later masters rejected. Students came to Naples from all over Europe, and the Neapolitan horse, bred in southern Italy from Spanish and local stock, became a favourite of the riding schools.",
             "es": "Grisone enseñó a hacer obediente a un caballo en el picadero, con vueltas, saltos y los aires de la guerra y del desfile, y su libro se reimprimió y tradujo en toda Europa. También recomendaba métodos rudos, como bocados severos y castigos, para dominar a los caballos difíciles, que los maestros posteriores rechazaron. Llegaban alumnos a Nápoles de toda Europa, y el caballo napolitano, criado en el sur de Italia a partir de caballos españoles y locales, se volvió uno de los favoritos de las escuelas de equitación."
           },
-          "wiki": { "en": "Federico Grisone", "es": "" }
+          "wiki": {
+            "en": "Federico Grisone",
+            "es": ""
+          }
         },
         {
           "id": "william-cavendish-newcastle",
-          "name": { "en": "William Cavendish, Duke of Newcastle", "es": "William Cavendish, duque de Newcastle" },
-          "at": [4.4106, 51.2172],
+          "name": {
+            "en": "William Cavendish, Duke of Newcastle",
+            "es": "William Cavendish, duque de Newcastle"
+          },
+          "at": [
+            4.4106,
+            51.2172
+          ],
           "cat": "horse",
           "type": "person",
           "date": "1658",
-          "life": ["1592", "1676-12-25"],
-          "place": { "en": "Rubens House, Antwerp, Belgium", "es": "Casa de Rubens, Amberes, Bélgica" },
+          "life": [
+            "1592",
+            "1676-12-25"
+          ],
+          "place": {
+            "en": "Rubens House, Antwerp, Belgium",
+            "es": "Casa de Rubens, Amberes, Bélgica"
+          },
           "country": "BEL",
           "text": {
             "en": "An English royalist general and horseman who, in exile after the civil war, ran a riding school in Rubens's house in Antwerp and in 1658 published a famous book on training horses.",
@@ -512,17 +981,32 @@
             "en": "Newcastle commanded the king's army in the north of England until the defeat at Marston Moor in 1644, then fled abroad. In Antwerp he trained horses in the painter's courtyard, and his lavish book, with engravings of himself riding the airs above the ground, appeared in French in 1658 and in English in 1667. He favoured patient training and the cavesson over harsh bits, and his ideas reached La Guérinière.",
             "es": "Newcastle dirigió el ejército del rey en el norte de Inglaterra hasta la derrota de Marston Moor en 1644, y luego huyó al extranjero. En Amberes domaba caballos en el patio del pintor, y su lujoso libro, con grabados de él mismo ejecutando los aires por encima del suelo, apareció en francés en 1658 y en inglés en 1667. Prefería la doma paciente y el cabezón a los bocados duros, y sus ideas llegaron a La Guérinière."
           },
-          "wiki": { "en": "William Cavendish, 1st Duke of Newcastle", "es": "" }
+          "wiki": {
+            "en": "William Cavendish, 1st Duke of Newcastle",
+            "es": ""
+          }
         },
         {
           "id": "ecole-de-cavalerie",
-          "name": { "en": "School of Cavalry (École de cavalerie)", "es": "Escuela de caballería (École de cavalerie)" },
-          "at": [2.3275, 48.8635],
+          "name": {
+            "en": "School of Cavalry (École de cavalerie)",
+            "es": "Escuela de caballería (École de cavalerie)"
+          },
+          "at": [
+            2.3275,
+            48.8635
+          ],
           "cat": "horse",
           "type": "work",
           "date": "1733",
-          "by": { "en": "François Robichon de La Guérinière", "es": "El maestro francés François Robichon de La Guérinière" },
-          "place": { "en": "Paris, France", "es": "París, Francia" },
+          "by": {
+            "en": "François Robichon de La Guérinière",
+            "es": "El maestro francés François Robichon de La Guérinière"
+          },
+          "place": {
+            "en": "Paris, France",
+            "es": "París, Francia"
+          },
           "country": "FRA",
           "text": {
             "en": "The 1733 treatise by the French master La Guérinière, who taught a gentle, gradual training of the horse. It is still the basis of the Spanish Riding School's method.",
@@ -532,13 +1016,19 @@
             "en": "La Guérinière ran a riding academy in Paris and from 1730 the royal riding school of the Tuileries. He described the shoulder-in, an exercise to supple and balance the horse, and urged riders to work with the horse's nature, not against it. His book went through many editions, and the German and Austrian cavalry schools, and through them modern dressage, were built on it.",
             "es": "La Guérinière dirigió una academia de equitación en París y desde 1730 el picadero real de las Tullerías. Describió la espalda adentro, un ejercicio para flexibilizar y equilibrar al caballo, y pidió a los jinetes trabajar con la naturaleza del caballo, no contra ella. Su libro tuvo muchas ediciones, y las escuelas de caballería alemanas y austríacas, y a través de ellas la doma moderna, se basaron en él."
           },
-          "wiki": { "en": "François Robichon de La Guérinière", "es": "" }
+          "wiki": {
+            "en": "François Robichon de La Guérinière",
+            "es": ""
+          }
         }
       ]
     },
     {
       "date": "1815-06-18",
-      "title": { "en": "Marengo and Copenhagen", "es": "Marengo y Copenhague" },
+      "title": {
+        "en": "Marengo and Copenhagen",
+        "es": "Marengo y Copenhague"
+      },
       "text": {
         "en": "At Waterloo on 18 June 1815 Napoleon rode the small grey Marengo and Wellington the chestnut Copenhagen. Thousands of unnamed horses died on the field, as many more had in Napoleon's wars.",
         "es": "En Waterloo, el 18 de junio de 1815, Napoleón montó al pequeño tordo Marengo y Wellington al alazán Copenhague. Miles de caballos sin nombre murieron en el campo, como muchos más en las guerras de Napoleón."
@@ -547,16 +1037,29 @@
         "en": "Napoleon's wars used horses on a vast scale, for cavalry, artillery and supply. In the 1812 invasion of Russia his army lost almost all its horses, well over 100,000, to hunger, cold and exhaustion, and France never fully replaced them. Officers' horses became famous. Marengo, a grey of Arab type said to have come from Egypt, was named after Napoleon's victory of 1800; British soldiers captured him at Waterloo and showed him in London, and his skeleton is in the National Army Museum. Historians doubt parts of his story: Napoleon rode many greys, and not every legend fits one horse. Copenhagen, a chestnut part-Thoroughbred whose grandsire was Eclipse, carried Wellington for some 17 hours on the day of the battle and is said to have kicked out at the duke when he dismounted. He lived out his life at Stratfield Saye and was buried there with military honours in 1836. At Waterloo the British heavy cavalry charged and broke a French corps, then rode on too far and were cut to pieces.",
         "es": "Las guerras de Napoleón usaron caballos a una escala enorme, para la caballería, la artillería y el abastecimiento. En la invasión de Rusia de 1812 su ejército perdió casi todos sus caballos, muchos más de 100 000, por el hambre, el frío y el agotamiento, y Francia nunca los reemplazó del todo. Los caballos de los oficiales se hicieron famosos. Marengo, un tordo de tipo árabe que según se dice vino de Egipto, recibió el nombre de la victoria de Napoleón de 1800; soldados británicos lo capturaron en Waterloo y lo exhibieron en Londres, y su esqueleto está en el Museo Nacional del Ejército. Los historiadores dudan de partes de su historia: Napoleón montó muchos tordos, y no todas las leyendas encajan en un solo caballo. Copenhague, un alazán en parte pura sangre cuyo abuelo era Eclipse, llevó a Wellington unas 17 horas el día de la batalla y, según se cuenta, le tiró una coz al duque cuando este desmontó. Vivió el resto de su vida en Stratfield Saye y fue enterrado allí con honores militares en 1836. En Waterloo la caballería pesada británica cargó y deshizo un cuerpo francés, pero siguió demasiado lejos y fue destrozada."
       },
-      "camera": { "lon": 2, "lat": 50.8, "zoom": 5.6 },
+      "camera": {
+        "lon": 2,
+        "lat": 50.8,
+        "zoom": 5.6
+      },
       "places": [
         {
           "id": "battle-of-waterloo",
-          "name": { "en": "Battle of Waterloo", "es": "Batalla de Waterloo" },
-          "at": [4.4044, 50.6786],
+          "name": {
+            "en": "Battle of Waterloo",
+            "es": "Batalla de Waterloo"
+          },
+          "at": [
+            4.4044,
+            50.6786
+          ],
           "cat": "horse",
           "type": "event",
           "date": "1815-06-18",
-          "place": { "en": "Near Waterloo, Walloon Brabant, Belgium", "es": "Cerca de Waterloo, Brabante Valón, Bélgica" },
+          "place": {
+            "en": "Near Waterloo, Walloon Brabant, Belgium",
+            "es": "Cerca de Waterloo, Brabante Valón, Bélgica"
+          },
           "country": "BEL",
           "text": {
             "en": "The battle of 18 June 1815 south of Brussels in which Wellington's allied army and Blücher's Prussians defeated Napoleon, ending his rule. Great cavalry charges marked the day.",
@@ -566,17 +1069,32 @@
             "en": "In the afternoon Marshal Ney led massed French cavalry against the allied infantry squares without infantry or enough artillery in support, and the squares held. Many thousands of horses were killed or wounded during the day, and their bodies lay on the field among the human dead for days. The battlefield is marked today by the Lion's Mound, raised in 1826, and by a memorial centre.",
             "es": "Por la tarde, el mariscal Ney lanzó la caballería francesa en masa contra los cuadros de infantería aliados sin el apoyo de la infantería ni de suficiente artillería, y los cuadros resistieron. Muchos miles de caballos murieron o quedaron heridos durante el día, y sus cuerpos quedaron días en el campo entre los muertos. Hoy el campo de batalla está marcado por la Colina del León, levantada en 1826, y por un centro de memoria."
           },
-          "wiki": { "en": "Battle of Waterloo", "es": "Batalla de Waterloo" }
+          "wiki": {
+            "en": "Battle of Waterloo",
+            "es": "Batalla de Waterloo"
+          }
         },
         {
           "id": "marengo",
-          "name": { "en": "Marengo", "es": "Marengo" },
-          "at": [-0.1597, 51.4859],
+          "name": {
+            "en": "Marengo",
+            "es": "Marengo"
+          },
+          "at": [
+            -0.1597,
+            51.4859
+          ],
           "cat": "horse",
           "type": "animal",
           "date": "1815-06-18",
-          "life": ["1793", "1831"],
-          "place": { "en": "National Army Museum, Chelsea, London", "es": "Museo Nacional del Ejército, Chelsea, Londres" },
+          "life": [
+            "1793",
+            "1831"
+          ],
+          "place": {
+            "en": "National Army Museum, Chelsea, London",
+            "es": "Museo Nacional del Ejército, Chelsea, Londres"
+          },
           "country": "GBR",
           "text": {
             "en": "A small grey Arab-type stallion said to have been Napoleon's favourite horse, captured at Waterloo and taken to England. His skeleton is in London's National Army Museum.",
@@ -586,17 +1104,32 @@
             "en": "He was said to have been brought from Egypt in 1799 and to have carried Napoleon at Austerlitz, Jena, Wagram and Waterloo. In England he was shown to the public and later used as a stallion, with little success, until his death in 1831. One of his hooves was made into a snuffbox. Historians note that several of Napoleon's greys may have been merged into one famous name.",
             "es": "Se decía que lo trajeron de Egipto en 1799 y que llevó a Napoleón en Austerlitz, Jena, Wagram y Waterloo. En Inglaterra se exhibió al público y después se usó como semental, con poco éxito, hasta su muerte en 1831. Uno de sus cascos se convirtió en una tabaquera. Los historiadores señalan que varios tordos de Napoleón quizá se fundieron en un solo nombre famoso."
           },
-          "wiki": { "en": "Marengo (horse)", "es": "" }
+          "wiki": {
+            "en": "Marengo (horse)",
+            "es": ""
+          }
         },
         {
           "id": "copenhagen",
-          "name": { "en": "Copenhagen", "es": "Copenhague" },
-          "at": [-1.0049, 51.3437],
+          "name": {
+            "en": "Copenhagen",
+            "es": "Copenhague"
+          },
+          "at": [
+            -1.0049,
+            51.3437
+          ],
           "cat": "horse",
           "type": "animal",
           "date": "1815-06-18",
-          "life": ["1808", "1836-02-12"],
-          "place": { "en": "Stratfield Saye House, Hampshire, England", "es": "Stratfield Saye House, Hampshire, Inglaterra" },
+          "life": [
+            "1808",
+            "1836-02-12"
+          ],
+          "place": {
+            "en": "Stratfield Saye House, Hampshire, England",
+            "es": "Stratfield Saye House, Hampshire, Inglaterra"
+          },
           "country": "GBR",
           "text": {
             "en": "The Duke of Wellington's chestnut stallion, who carried him through the Battle of Waterloo. He was buried with military honours at Stratfield Saye in 1836.",
@@ -606,13 +1139,19 @@
             "en": "Named after the British siege of Copenhagen in 1807, he raced for a short time before being sold as an officer's horse in Spain, where Wellington bought him. He was known as tough and bad-tempered, and the duke said he ate lying down. In retirement visitors took hairs from his mane and tail as souvenirs, and his grave lies under a tree on the estate.",
             "es": "Con el nombre del sitio británico de Copenhague de 1807, corrió poco tiempo antes de venderse como caballo de oficial en España, donde Wellington lo compró. Tenía fama de duro y de mal carácter, y el duque decía que comía echado. En su retiro, los visitantes se llevaban pelos de sus crines y su cola como recuerdo, y su tumba está bajo un árbol de la finca."
           },
-          "wiki": { "en": "Copenhagen (horse)", "es": "" }
+          "wiki": {
+            "en": "Copenhagen (horse)",
+            "es": ""
+          }
         }
       ]
     },
     {
       "date": "1854-10-25",
-      "title": { "en": "The Charge of the Light Brigade", "es": "La carga de la Brigada Ligera" },
+      "title": {
+        "en": "The Charge of the Light Brigade",
+        "es": "La carga de la Brigada Ligera"
+      },
       "text": {
         "en": "At Balaclava on 25 October 1854 a confused order sent about 670 British light cavalry down a valley ringed by Russian guns. About 110 men were killed and some 375 horses lost.",
         "es": "En Balaclava, el 25 de octubre de 1854, una orden confusa lanzó a unos 670 jinetes de la caballería ligera británica por un valle rodeado de cañones rusos. Murieron unos 110 hombres y se perdieron unos 375 caballos."
@@ -621,16 +1160,29 @@
         "en": "In the Crimean War Britain, France and the Ottoman Empire fought Russia around the naval base of Sevastopol. During the Battle of Balaclava the British commander, Lord Raglan, sent an order to stop the Russians carrying off captured guns. Carried by Captain Louis Nolan and understood differently by Lord Lucan, it sent the Light Brigade under Lord Cardigan down the wrong valley, with Russian cannon and riflemen on three sides. The brigade reached the guns at the far end and had to ride back through the same fire. Nolan was killed at the start. Some 110 men were killed and about 160 wounded, and the horses suffered worse than the men. The winter that followed was harder still: with too little fodder, the horses on the heights above Balaclava starved, and soldiers wrote of them gnawing each other's manes and tails. A French general watching the charge said: 'It is magnificent, but it is not war.'",
         "es": "En la guerra de Crimea, Gran Bretaña, Francia y el Imperio otomano combatieron a Rusia en torno a la base naval de Sebastopol. Durante la batalla de Balaclava, el comandante británico, lord Raglan, envió una orden para impedir que los rusos se llevaran unos cañones capturados. Llevada por el capitán Louis Nolan y entendida de otro modo por lord Lucan, la orden lanzó a la Brigada Ligera, al mando de lord Cardigan, por el valle equivocado, con cañones y tiradores rusos en tres lados. La brigada llegó a los cañones del fondo y tuvo que volver bajo el mismo fuego. Nolan murió al comienzo. Murieron unos 110 hombres y hubo unos 160 heridos, y los caballos sufrieron más que los hombres. El invierno siguiente fue aún más duro: con poco forraje, los caballos de las alturas de Balaclava se morían de hambre, y los soldados escribieron que se comían las crines y las colas unos a otros. Un general francés que vio la carga dijo: «Es magnífico, pero no es la guerra»."
       },
-      "camera": { "lon": 33.6, "lat": 44.6, "zoom": 8 },
+      "camera": {
+        "lon": 33.6,
+        "lat": 44.6,
+        "zoom": 8
+      },
       "places": [
         {
           "id": "charge-of-the-light-brigade",
-          "name": { "en": "Charge of the Light Brigade", "es": "Carga de la Brigada Ligera" },
-          "at": [33.63, 44.53],
+          "name": {
+            "en": "Charge of the Light Brigade",
+            "es": "Carga de la Brigada Ligera"
+          },
+          "at": [
+            33.63,
+            44.53
+          ],
           "cat": "horse",
           "type": "event",
           "date": "1854-10-25",
-          "place": { "en": "The North Valley, Balaclava, Crimea", "es": "El valle Norte, Balaclava, Crimea" },
+          "place": {
+            "en": "The North Valley, Balaclava, Crimea",
+            "es": "El valle Norte, Balaclava, Crimea"
+          },
           "country": "UKR",
           "text": {
             "en": "The British light cavalry's charge into a valley commanded by Russian guns at Balaclava, in the Crimea, on 25 October 1854: brave, costly and caused by a misread order.",
@@ -640,17 +1192,32 @@
             "en": "The brigade of five regiments of light dragoons, hussars and lancers rode more than 2 km under fire. Its survivors were honoured, and the charge became a symbol both of courage and of blundering commanders. The Crimean War also brought early war photographs and reports sent home by telegraph, and the newspaper accounts of the suffering of men and horses angered the public in Britain.",
             "es": "La brigada de cinco regimientos de dragones ligeros, húsares y lanceros cabalgó más de 2 km bajo el fuego. Sus sobrevivientes fueron honrados, y la carga se volvió símbolo tanto del coraje como de los errores de los mandos. La guerra de Crimea trajo además algunas de las primeras fotografías de guerra y noticias enviadas por telégrafo, y los relatos de la prensa sobre el sufrimiento de hombres y caballos indignaron al público británico."
           },
-          "wiki": { "en": "Charge of the Light Brigade", "es": "Carga de la Brigada Ligera" }
+          "wiki": {
+            "en": "Charge of the Light Brigade",
+            "es": "Carga de la Brigada Ligera"
+          }
         },
         {
           "id": "charge-of-the-light-brigade-poem",
-          "name": { "en": "The Charge of the Light Brigade (poem)", "es": "La carga de la Brigada Ligera (poema)" },
-          "at": [-1.523, 50.683],
+          "name": {
+            "en": "The Charge of the Light Brigade (poem)",
+            "es": "La carga de la Brigada Ligera (poema)"
+          },
+          "at": [
+            -1.523,
+            50.683
+          ],
           "cat": "horse",
           "type": "work",
           "date": "1854-12-09",
-          "by": { "en": "Alfred, Lord Tennyson", "es": "Alfred, lord Tennyson" },
-          "place": { "en": "Farringford, Isle of Wight, England", "es": "Farringford, isla de Wight, Inglaterra" },
+          "by": {
+            "en": "Alfred, Lord Tennyson",
+            "es": "Alfred, lord Tennyson"
+          },
+          "place": {
+            "en": "Farringford, Isle of Wight, England",
+            "es": "Farringford, isla de Wight, Inglaterra"
+          },
           "country": "GBR",
           "text": {
             "en": "Tennyson's poem on the charge, published on 9 December 1854, weeks after the battle: 'Into the valley of Death / Rode the six hundred.'",
@@ -660,17 +1227,32 @@
             "en": "Tennyson, the Poet Laureate, wrote it quickly after reading a report in The Times that spoke of 'some hideous blunder'. Its galloping rhythm imitates the horses' hooves, and its lines 'Some one had blunder'd' and 'Theirs not to reason why' entered the language. Copies were later printed and sent to the soldiers in the Crimea. Recordings of Tennyson reading it survive from 1890.",
             "es": "Tennyson, poeta laureado, lo escribió rápido después de leer un informe de The Times que hablaba de «algún error espantoso». Su ritmo de galope imita los cascos de los caballos, y sus versos «Alguien se había equivocado» y «No les tocaba preguntar por qué» entraron en el idioma inglés. Más tarde se imprimieron copias que se enviaron a los soldados en Crimea. Se conservan grabaciones de 1890 de Tennyson leyéndolo."
           },
-          "wiki": { "en": "The Charge of the Light Brigade (poem)", "es": "" }
+          "wiki": {
+            "en": "The Charge of the Light Brigade (poem)",
+            "es": ""
+          }
         },
         {
           "id": "lord-cardigan",
-          "name": { "en": "James Brudenell, Lord Cardigan", "es": "James Brudenell, lord Cardigan" },
-          "at": [-0.6181, 52.5197],
+          "name": {
+            "en": "James Brudenell, Lord Cardigan",
+            "es": "James Brudenell, lord Cardigan"
+          },
+          "at": [
+            -0.6181,
+            52.5197
+          ],
           "cat": "horse",
           "type": "person",
           "date": "1854-10-25",
-          "life": ["1797-10-16", "1868-03-28"],
-          "place": { "en": "Deene Park, Northamptonshire, England", "es": "Deene Park, Northamptonshire, Inglaterra" },
+          "life": [
+            "1797-10-16",
+            "1868-03-28"
+          ],
+          "place": {
+            "en": "Deene Park, Northamptonshire, England",
+            "es": "Deene Park, Northamptonshire, Inglaterra"
+          },
           "country": "GBR",
           "text": {
             "en": "The vain, quarrelsome officer who led the Light Brigade's charge on his chestnut Ronald and survived. The knitted cardigan is named after him.",
@@ -680,13 +1262,19 @@
             "en": "Cardigan had bought his command, as rich officers then could, and spent a fortune on his regiment's uniforms and horses. At Balaclava he led from the front, reached the guns and rode back to the British lines. Ronald, his horse, lived out his life at Deene Park, the family house in Northamptonshire, where relics of him are still kept, and he appears in paintings of the charge.",
             "es": "Cardigan había comprado su mando, como entonces podían hacerlo los oficiales ricos, y gastó una fortuna en los uniformes y los caballos de su regimiento. En Balaclava encabezó la carga, llegó a los cañones y volvió a las líneas británicas. Ronald, su caballo, vivió el resto de su vida en Deene Park, la casa de la familia en Northamptonshire, donde todavía se guardan recuerdos de él, y aparece en las pinturas de la carga."
           },
-          "wiki": { "en": "James Brudenell, 7th Earl of Cardigan", "es": "" }
+          "wiki": {
+            "en": "James Brudenell, 7th Earl of Cardigan",
+            "es": ""
+          }
         }
       ]
     },
     {
       "date": "1900",
-      "title": { "en": "Remounts for South Africa", "es": "Remontas para Sudáfrica" },
+      "title": {
+        "en": "Remounts for South Africa",
+        "es": "Remontas para Sudáfrica"
+      },
       "text": {
         "en": "For the war in South Africa of 1899–1902 Britain shipped horses and mules from across the world. More than 300,000 horses died, most from disease, hunger and overwork.",
         "es": "Para la guerra de Sudáfrica de 1899-1902, Gran Bretaña embarcó caballos y mulas de todo el mundo. Murieron más de 300 000 caballos, la mayoría por enfermedad, hambre y exceso de trabajo."
@@ -695,39 +1283,232 @@
         "en": "The Boers fought as mounted riflemen on small, hardy local horses, the ancestors of today's Boerperd, and the Basotho ponies of the highlands were prized too. To catch them Britain needed mounted troops on an unheard-of scale, and its remount department bought horses in Britain, Ireland, Hungary, the United States, Canada, Argentina and Australia. Ships carried them for weeks across the oceans to ports such as Port Elizabeth, Cape Town and Durban, and they were often sent straight up country with no time to recover or get used to the climate and the grass. Many were overloaded and underfed, and horse sickness, glanders and exhaustion killed them by the thousand. An inquiry criticised the waste, and in 1906 the army created a veterinary corps. In Port Elizabeth, now Gqeberha, citizens paid for a memorial, unveiled in 1905, in which a soldier kneels to give water to his horse.",
         "es": "Los bóeres peleaban como fusileros a caballo en caballos locales pequeños y resistentes, antepasados del actual boerperd, y también se apreciaban los ponis basotos de las tierras altas. Para alcanzarlos, Gran Bretaña necesitó tropas montadas en una escala nunca vista, y su servicio de remonta compró caballos en Gran Bretaña, Irlanda, Hungría, Estados Unidos, Canadá, Argentina y Australia. Los barcos los llevaban durante semanas a través de los océanos hasta puertos como Port Elizabeth, Ciudad del Cabo y Durban, y a menudo se los enviaba directo al interior sin tiempo para recuperarse ni acostumbrarse al clima y al pasto. Muchos iban sobrecargados y mal alimentados, y la peste equina, el muermo y el agotamiento los mataron por miles. Una investigación criticó el derroche, y en 1906 el ejército creó un cuerpo veterinario. En Port Elizabeth, hoy Gqeberha, los vecinos pagaron un monumento, inaugurado en 1905, en el que un soldado se arrodilla para dar agua a su caballo."
       },
-      "camera": { "lon": 20, "lat": -25, "zoom": 1.6 },
+      "camera": {
+        "lon": 20,
+        "lat": -25,
+        "zoom": 1.6
+      },
       "moves": [
         {
           "side": "remounts",
           "by": "sea",
           "icon": "🚢",
-          "label": { "en": "Walers from Sydney to Port Elizabeth", "es": "Walers de Sídney a Port Elizabeth" },
-          "path": [[151.25, -33.85], [151.6, -34.5], [150.2, -37.6], [148.5, -38.5], [146.5, -39.4], [144, -39.5], [141, -39], [136, -36.8], [130, -36], [120, -37], [100, -37], [80, -37], [60, -36], [40, -35.5], [30, -34.6], [26.5, -34.3], [25.65, -33.97]]
+          "label": {
+            "en": "Walers from Sydney to Port Elizabeth",
+            "es": "Walers de Sídney a Port Elizabeth"
+          },
+          "path": [
+            [
+              151.25,
+              -33.85
+            ],
+            [
+              151.6,
+              -34.5
+            ],
+            [
+              150.2,
+              -37.6
+            ],
+            [
+              148.5,
+              -38.5
+            ],
+            [
+              146.5,
+              -39.4
+            ],
+            [
+              144,
+              -39.5
+            ],
+            [
+              141,
+              -39
+            ],
+            [
+              136,
+              -36.8
+            ],
+            [
+              130,
+              -36
+            ],
+            [
+              120,
+              -37
+            ],
+            [
+              100,
+              -37
+            ],
+            [
+              80,
+              -37
+            ],
+            [
+              60,
+              -36
+            ],
+            [
+              40,
+              -35.5
+            ],
+            [
+              30,
+              -34.6
+            ],
+            [
+              26.5,
+              -34.3
+            ],
+            [
+              25.65,
+              -33.97
+            ]
+          ]
         },
         {
           "side": "remounts",
           "by": "sea",
           "icon": "🚢",
-          "label": { "en": "Mules and horses from New Orleans", "es": "Mulas y caballos de Nueva Orleans" },
-          "path": [[-89.25, 29.05], [-87, 26], [-84, 24], [-81, 24.1], [-79.9, 25], [-79.6, 27], [-75, 30], [-50, 25], [-30, 10], [-15, -10], [0, -25], [10, -32], [18, -33.8], [18.43, -33.9]]
+          "label": {
+            "en": "Mules and horses from New Orleans",
+            "es": "Mulas y caballos de Nueva Orleans"
+          },
+          "path": [
+            [
+              -89.25,
+              29.05
+            ],
+            [
+              -87,
+              26
+            ],
+            [
+              -84,
+              24
+            ],
+            [
+              -81,
+              24.1
+            ],
+            [
+              -79.9,
+              25
+            ],
+            [
+              -79.6,
+              27
+            ],
+            [
+              -75,
+              30
+            ],
+            [
+              -50,
+              25
+            ],
+            [
+              -30,
+              10
+            ],
+            [
+              -15,
+              -10
+            ],
+            [
+              0,
+              -25
+            ],
+            [
+              10,
+              -32
+            ],
+            [
+              18,
+              -33.8
+            ],
+            [
+              18.43,
+              -33.9
+            ]
+          ]
         },
         {
           "side": "remounts",
           "by": "sea",
           "icon": "🚢",
-          "label": { "en": "Horses from Buenos Aires", "es": "Caballos de Buenos Aires" },
-          "path": [[-58.36, -34.6], [-58.2, -34.6], [-57.6, -34.85], [-56.8, -35.1], [-55.5, -35.3], [-40, -36], [-20, -36], [0, -35], [15, -34.5], [18, -33.8], [18.43, -33.9]]
+          "label": {
+            "en": "Horses from Buenos Aires",
+            "es": "Caballos de Buenos Aires"
+          },
+          "path": [
+            [
+              -58.36,
+              -34.6
+            ],
+            [
+              -58.2,
+              -34.6
+            ],
+            [
+              -57.6,
+              -34.85
+            ],
+            [
+              -56.8,
+              -35.1
+            ],
+            [
+              -55.5,
+              -35.3
+            ],
+            [
+              -40,
+              -36
+            ],
+            [
+              -20,
+              -36
+            ],
+            [
+              0,
+              -35
+            ],
+            [
+              15,
+              -34.5
+            ],
+            [
+              18,
+              -33.8
+            ],
+            [
+              18.43,
+              -33.9
+            ]
+          ]
         }
       ],
       "places": [
         {
           "id": "horse-memorial-port-elizabeth",
-          "name": { "en": "The Horse Memorial, Port Elizabeth", "es": "El Monumento al Caballo, Port Elizabeth" },
-          "at": [25.6001, -33.9608],
+          "name": {
+            "en": "The Horse Memorial, Port Elizabeth",
+            "es": "El Monumento al Caballo, Port Elizabeth"
+          },
+          "at": [
+            25.6001,
+            -33.9608
+          ],
           "cat": "horse",
           "type": "structure",
           "date": "1905-02-11",
-          "place": { "en": "Cape Road, Gqeberha (Port Elizabeth), South Africa", "es": "Cape Road, Gqeberha (Port Elizabeth), Sudáfrica" },
+          "place": {
+            "en": "Cape Road, Gqeberha (Port Elizabeth), South Africa",
+            "es": "Cape Road, Gqeberha (Port Elizabeth), Sudáfrica"
+          },
           "country": "ZAF",
           "text": {
             "en": "A memorial unveiled in Port Elizabeth on 11 February 1905 to the horses that died in the South African War. A soldier kneels to give water to his horse.",
@@ -737,16 +1518,28 @@
             "en": "Paid for by public subscription and made by the sculptor Joseph Whitehead, it was unveiled by the mayor, Alexander Fettes. Its inscription reads: 'The greatness of a nation consists not so much in the number of its people or the extent of its territory as in the extent and justice of its compassion.' Port Elizabeth was a main landing port for remounts. The statue now stands on Cape Road and has been damaged by vandals and restored.",
             "es": "Pagado por suscripción pública y hecho por el escultor Joseph Whitehead, lo inauguró el alcalde Alexander Fettes. Su inscripción dice: «La grandeza de una nación no consiste tanto en el número de su gente o la extensión de su territorio como en la extensión y la justicia de su compasión». Port Elizabeth fue uno de los principales puertos de desembarco de las remontas. La estatua está hoy en Cape Road y ha sido dañada por vándalos y restaurada."
           },
-          "wiki": { "en": "Horse Memorial", "es": "" }
+          "wiki": {
+            "en": "Horse Memorial",
+            "es": ""
+          }
         },
         {
           "id": "waler",
-          "name": { "en": "Waler", "es": "Waler" },
-          "at": [149.6, -33.4],
+          "name": {
+            "en": "Waler",
+            "es": "Waler"
+          },
+          "at": [
+            149.6,
+            -33.4
+          ],
           "cat": "horse",
           "type": "breed",
           "date": "1850",
-          "place": { "en": "New South Wales, Australia", "es": "Nueva Gales del Sur, Australia" },
+          "place": {
+            "en": "New South Wales, Australia",
+            "es": "Nueva Gales del Sur, Australia"
+          },
           "country": "AUS",
           "text": {
             "en": "The Australian saddle and army horse, bred in New South Wales from Thoroughbred, Arabian and other horses. Walers carried soldiers in the Boer War and the First World War.",
@@ -756,16 +1549,28 @@
             "en": "The name comes from New South Wales. From the 1840s Australia sold Walers to India as cavalry remounts, a trade that grew to thousands a year. Thousands went to the Boer War and more than 130,000 to the First World War, where they carried the Light Horse in Palestine and pulled guns in France. Quarantine rules and cost kept nearly all of them from coming home. Breeders still keep the old type, and Walers stand in war memorials across Australia.",
             "es": "El nombre viene de Nueva Gales del Sur. Desde la década de 1840 Australia vendió walers a la India como remontas de caballería, un comercio que llegó a miles por año. Miles fueron a la guerra de los bóeres y más de 130 000 a la Primera Guerra Mundial, donde llevaron a la caballería ligera australiana en Palestina y tiraron de cañones en Francia. Las reglas de cuarentena y el costo impidieron que casi todos volvieran. Los criadores todavía conservan el tipo antiguo, y hay walers en monumentos de guerra de toda Australia."
           },
-          "wiki": { "en": "Waler horse", "es": "" }
+          "wiki": {
+            "en": "Waler horse",
+            "es": ""
+          }
         },
         {
           "id": "basuto-pony",
-          "name": { "en": "Basuto pony", "es": "Poni basuto" },
-          "at": [27.68, -29.37],
+          "name": {
+            "en": "Basuto pony",
+            "es": "Poni basuto"
+          },
+          "at": [
+            27.68,
+            -29.37
+          ],
           "cat": "horse",
           "type": "breed",
           "date": "1830",
-          "place": { "en": "Highlands of Lesotho", "es": "Tierras altas de Lesoto" },
+          "place": {
+            "en": "Highlands of Lesotho",
+            "es": "Tierras altas de Lesoto"
+          },
           "country": "LSO",
           "text": {
             "en": "The hardy mountain pony of Lesotho, bred from Cape horses taken into the Basotho highlands in the 1800s. The British bought thousands for the Boer War.",
@@ -775,13 +1580,19 @@
             "en": "Horses reached the Basotho in the 1820s and 1830s through trade and raids from the Cape Colony, where horses of Arabian, Barb and Spanish descent had been bred since the 1600s. In the steep mountains they became small, sure-footed and enduring, and King Moshoeshoe I's people became a nation of horsemen. The losses of the Boer War and crossing with larger horses weakened the breed, which Lesotho has worked to restore at a national stud.",
             "es": "Los caballos llegaron a los basotos en las décadas de 1820 y 1830 por el comercio y las incursiones desde la Colonia del Cabo, donde se criaban caballos de origen árabe, berberisco y español desde el siglo XVII. En las montañas empinadas se volvieron pequeños, de pie firme y resistentes, y el pueblo del rey Moshoeshoe I se convirtió en una nación de jinetes. Las pérdidas de la guerra de los bóeres y el cruce con caballos más grandes debilitaron la raza, que Lesoto ha buscado recuperar en una yeguada nacional."
           },
-          "wiki": { "en": "Basotho pony", "es": "" }
+          "wiki": {
+            "en": "Basotho pony",
+            "es": ""
+          }
         }
       ]
     },
     {
       "date": "1917-10-31",
-      "title": { "en": "Eight million horses", "es": "Ocho millones de caballos" },
+      "title": {
+        "en": "Eight million horses",
+        "es": "Ocho millones de caballos"
+      },
       "text": {
         "en": "About eight million horses, donkeys and mules died in the First World War. At Beersheba on 31 October 1917 the Australian Light Horse charged on Walers; of over 130,000 sent abroad, one came home.",
         "es": "En la Primera Guerra Mundial murieron unos ocho millones de caballos, burros y mulas. En Beerseba, el 31 de octubre de 1917, la caballería ligera australiana cargó en walers; de más de 130 000 enviados, volvió uno."
@@ -790,32 +1601,197 @@
         "en": "Every army of 1914 relied on horses: to pull guns, ambulances and supply wagons, and to carry cavalry. On the Western Front, trenches, wire and machine guns made cavalry charges rare, and most horses hauled loads through mud under shellfire, while gas, disease and exhaustion killed as many as bullets. Britain bought hundreds of thousands of horses and mules in North America and shipped them across the Atlantic. In the deserts of Palestine, horses still mattered in battle. At Beersheba, at dusk on 31 October 1917, the 4th and 12th Light Horse Regiments galloped across open ground into the Ottoman trenches and took the town and its wells, vital for watering the horses. After the war Australia did not bring its horses home: most were sold, handed to other armies, or shot by their own riders. Only Sandy, the horse of General William Bridges, killed at Gallipoli, returned.",
         "es": "Todos los ejércitos de 1914 dependían de los caballos: para tirar de cañones, ambulancias y carros de abastecimiento, y para llevar a la caballería. En el frente occidental, las trincheras, el alambre de púas y las ametralladoras hicieron raras las cargas de caballería, y la mayoría de los caballos arrastraba cargas por el barro bajo los bombardeos, mientras el gas, las enfermedades y el agotamiento mataban tanto como las balas. Gran Bretaña compró cientos de miles de caballos y mulas en Norteamérica y los embarcó a través del Atlántico. En los desiertos de Palestina, los caballos todavía pesaban en la batalla. En Beerseba, al atardecer del 31 de octubre de 1917, los regimientos 4.º y 12.º de la caballería ligera galoparon a campo abierto hasta las trincheras otomanas y tomaron la ciudad y sus pozos, vitales para dar de beber a los caballos. Tras la guerra, Australia no repatrió a sus caballos: la mayoría se vendió, se entregó a otros ejércitos o fue sacrificada por sus propios jinetes. Solo volvió Sandy, el caballo del general William Bridges, muerto en Galípoli."
       },
-      "camera": { "lon": 40, "lat": 15, "zoom": 1.6 },
+      "camera": {
+        "lon": 40,
+        "lat": 15,
+        "zoom": 1.6
+      },
       "moves": [
         {
           "side": "remounts",
           "by": "sea",
           "icon": "🚢",
-          "label": { "en": "Walers to Egypt, by way of Albany", "es": "Walers a Egipto, pasando por Albany" },
-          "path": [[151.25, -33.85], [151.6, -34.5], [150.2, -37.6], [148.5, -38.5], [146.5, -39.4], [144, -39.5], [141, -39], [136, -36.8], [130, -34.8], [124, -34.6], [118.5, -35.3], [117.93, -35.05], [115, -35.5], [100, -25], [80, -5], [60, 10], [51.5, 12.6], [45, 12.4], [43.4, 12.6], [42, 14.5], [39, 18.5], [37.8, 21.5], [36, 24.5], [34.8, 26.5], [33.8, 27.6], [33, 28.7], [32.6, 29.6], [32.55, 29.94]]
+          "label": {
+            "en": "Walers to Egypt, by way of Albany",
+            "es": "Walers a Egipto, pasando por Albany"
+          },
+          "path": [
+            [
+              151.25,
+              -33.85
+            ],
+            [
+              151.6,
+              -34.5
+            ],
+            [
+              150.2,
+              -37.6
+            ],
+            [
+              148.5,
+              -38.5
+            ],
+            [
+              146.5,
+              -39.4
+            ],
+            [
+              144,
+              -39.5
+            ],
+            [
+              141,
+              -39
+            ],
+            [
+              136,
+              -36.8
+            ],
+            [
+              130,
+              -34.8
+            ],
+            [
+              124,
+              -34.6
+            ],
+            [
+              118.5,
+              -35.3
+            ],
+            [
+              117.93,
+              -35.05
+            ],
+            [
+              115,
+              -35.5
+            ],
+            [
+              100,
+              -25
+            ],
+            [
+              80,
+              -5
+            ],
+            [
+              60,
+              10
+            ],
+            [
+              51.5,
+              12.6
+            ],
+            [
+              45,
+              12.4
+            ],
+            [
+              43.4,
+              12.6
+            ],
+            [
+              42,
+              14.5
+            ],
+            [
+              39,
+              18.5
+            ],
+            [
+              37.8,
+              21.5
+            ],
+            [
+              36,
+              24.5
+            ],
+            [
+              34.8,
+              26.5
+            ],
+            [
+              33.8,
+              27.6
+            ],
+            [
+              33,
+              28.7
+            ],
+            [
+              32.6,
+              29.6
+            ],
+            [
+              32.55,
+              29.94
+            ]
+          ]
         },
         {
           "side": "remounts",
           "by": "sea",
           "icon": "🚢",
-          "label": { "en": "American horses and mules to France", "es": "Caballos y mulas estadounidenses a Francia" },
-          "path": [[-76.42, 36.98], [-76, 36.95], [-75.5, 36.9], [-60, 40], [-30, 45], [-10, 46.5], [-2.5, 47.1], [-2.2, 47.26]]
+          "label": {
+            "en": "American horses and mules to France",
+            "es": "Caballos y mulas estadounidenses a Francia"
+          },
+          "path": [
+            [
+              -76.42,
+              36.98
+            ],
+            [
+              -76,
+              36.95
+            ],
+            [
+              -75.5,
+              36.9
+            ],
+            [
+              -60,
+              40
+            ],
+            [
+              -30,
+              45
+            ],
+            [
+              -10,
+              46.5
+            ],
+            [
+              -2.5,
+              47.1
+            ],
+            [
+              -2.2,
+              47.26
+            ]
+          ]
         }
       ],
       "places": [
         {
           "id": "battle-of-beersheba",
-          "name": { "en": "Battle of Beersheba (1917)", "es": "Batalla de Beerseba (1917)" },
-          "at": [34.7913, 31.252],
+          "name": {
+            "en": "Battle of Beersheba (1917)",
+            "es": "Batalla de Beerseba (1917)"
+          },
+          "at": [
+            34.7913,
+            31.252
+          ],
           "cat": "horse",
           "type": "event",
           "date": "1917-10-31",
-          "place": { "en": "Beersheba, Israel", "es": "Beerseba, Israel" },
+          "place": {
+            "en": "Beersheba, Israel",
+            "es": "Beerseba, Israel"
+          },
           "country": "ISR",
           "text": {
             "en": "The battle of 31 October 1917 in which British Empire forces took Beersheba from the Ottoman army, ended by the Australian Light Horse's charge at dusk to seize the wells.",
@@ -825,16 +1801,28 @@
             "en": "The attack opened the way to Gaza and Jerusalem, which fell in December. The charge, made by about 800 riders of the 4th Light Horse Brigade holding their bayonets like swords, is remembered in Australia as one of the last great cavalry charges, though the Light Horse were mounted infantry. A park in Beersheba with a statue of a Light Horseman honours them.",
             "es": "El ataque abrió el camino a Gaza y Jerusalén, que cayó en diciembre. La carga, hecha por unos 800 jinetes de la 4.ª Brigada de Caballería Ligera que empuñaban sus bayonetas como espadas, se recuerda en Australia como una de las últimas grandes cargas de caballería, aunque la caballería ligera era infantería montada. Un parque de Beerseba con la estatua de un jinete australiano los honra."
           },
-          "wiki": { "en": "Battle of Beersheba (1917)", "es": "" }
+          "wiki": {
+            "en": "Battle of Beersheba (1917)",
+            "es": ""
+          }
         },
         {
           "id": "sandy-waler",
-          "name": { "en": "Sandy", "es": "Sandy" },
-          "at": [144.885, -37.775],
+          "name": {
+            "en": "Sandy",
+            "es": "Sandy"
+          },
+          "at": [
+            144.885,
+            -37.775
+          ],
           "cat": "horse",
           "type": "animal",
           "date": "1918",
-          "place": { "en": "Remount depot, Maribyrnong, Melbourne, Australia", "es": "Depósito de remonta, Maribyrnong, Melbourne, Australia" },
+          "place": {
+            "en": "Remount depot, Maribyrnong, Melbourne, Australia",
+            "es": "Depósito de remonta, Maribyrnong, Melbourne, Australia"
+          },
           "country": "AUS",
           "text": {
             "en": "The only Australian war horse of the First World War to come home: the horse of Major General William Bridges, who was killed at Gallipoli in 1915. He returned in 1918.",
@@ -847,13 +1835,25 @@
         },
         {
           "id": "warrior-horse",
-          "name": { "en": "Warrior", "es": "Warrior" },
-          "at": [2.505, 49.785],
+          "name": {
+            "en": "Warrior",
+            "es": "Warrior"
+          },
+          "at": [
+            2.505,
+            49.785
+          ],
           "cat": "horse",
           "type": "animal",
           "date": "1918-03-30",
-          "life": ["1908", "1941"],
-          "place": { "en": "Moreuil Wood, Somme, France", "es": "Bosque de Moreuil, Somme, Francia" },
+          "life": [
+            "1908",
+            "1941"
+          ],
+          "place": {
+            "en": "Moreuil Wood, Somme, France",
+            "es": "Bosque de Moreuil, Somme, Francia"
+          },
           "country": "FRA",
           "text": {
             "en": "The horse of the British general Jack Seely, who went to France in 1914 and survived four years of war, including the cavalry charge at Moreuil Wood in 1918.",
@@ -863,17 +1863,32 @@
             "en": "Seely commanded the Canadian Cavalry Brigade, which charged German troops at Moreuil Wood on 30 March 1918 in one of the war's last great cavalry actions. Warrior lived through shellfire and was nearly lost in the mud of Passchendaele. Seely's book My Horse Warrior (1934) made him famous, and in 2014 he received an honorary Dickin Medal, the animals' award for bravery. He died on the Isle of Wight in 1941.",
             "es": "Seely mandaba la Brigada de Caballería Canadiense, que cargó contra tropas alemanas en el bosque de Moreuil el 30 de marzo de 1918, en una de las últimas grandes acciones de caballería de la guerra. Warrior sobrevivió a los bombardeos y casi se perdió en el barro de Passchendaele. El libro de Seely Mi caballo Warrior (1934) lo hizo famoso, y en 2014 recibió una Medalla Dickin honoraria, el premio a la valentía de los animales. Murió en la isla de Wight en 1941."
           },
-          "wiki": { "en": "Warrior (horse)", "es": "" }
+          "wiki": {
+            "en": "Warrior (horse)",
+            "es": ""
+          }
         },
         {
           "id": "war-horse-novel",
-          "name": { "en": "War Horse (novel)", "es": "Caballo de batalla (novela)" },
-          "at": [-4.0378, 50.8576],
+          "name": {
+            "en": "War Horse (novel)",
+            "es": "Caballo de batalla (novela)"
+          },
+          "at": [
+            -4.0378,
+            50.8576
+          ],
           "cat": "horse",
           "type": "work",
           "date": "1982",
-          "by": { "en": "Michael Morpurgo", "es": "Michael Morpurgo" },
-          "place": { "en": "Iddesleigh, Devon, England", "es": "Iddesleigh, Devon, Inglaterra" },
+          "by": {
+            "en": "Michael Morpurgo",
+            "es": "Michael Morpurgo"
+          },
+          "place": {
+            "en": "Iddesleigh, Devon, England",
+            "es": "Iddesleigh, Devon, Inglaterra"
+          },
           "country": "GBR",
           "text": {
             "en": "Michael Morpurgo's 1982 novel about Joey, a Devon farm horse sold to the army in 1914, told by the horse. As a play and a film, it made millions think of the war's lost horses.",
@@ -883,13 +1898,19 @@
             "en": "Morpurgo wrote it in the village of Iddesleigh in Devon after talking with old soldiers in the pub, one of whom had served with horses in the war, and after seeing a painting of cavalry charging into barbed wire. The National Theatre's 2007 stage version, with life-size puppet horses, played around the world, and Steven Spielberg filmed the story in 2011.",
             "es": "Morpurgo la escribió en el pueblo de Iddesleigh, en Devon, después de conversar en el pub con viejos soldados, uno de los cuales había servido con caballos en la guerra, y de ver una pintura de caballería cargando contra alambre de púas. La versión teatral del National Theatre de 2007, con caballos títeres de tamaño real, se presentó en todo el mundo, y Steven Spielberg llevó la historia al cine en 2011."
           },
-          "wiki": { "en": "War Horse (novel)", "es": "" }
+          "wiki": {
+            "en": "War Horse (novel)",
+            "es": ""
+          }
         }
       ]
     },
     {
       "date": "1934",
-      "title": { "en": "The horses left behind", "es": "Los caballos que se quedaron" },
+      "title": {
+        "en": "The horses left behind",
+        "es": "Los caballos que se quedaron"
+      },
       "text": {
         "en": "In Cairo in 1930 Dorothy Brooke found old British army horses, sold off after the war, working in misery. She bought back about 5,000 and in 1934 opened a hospital, which grew into the Brooke charity.",
         "es": "En El Cairo, en 1930, Dorothy Brooke halló viejos caballos del ejército británico, vendidos tras la guerra, trabajando en la miseria. Recompró unos 5000 y en 1934 abrió un hospital, origen de la organización Brooke."
@@ -898,16 +1919,29 @@
         "en": "At the end of the First World War the British army had thousands of horses and mules in Egypt and Palestine. Rather than ship them home, it sold many locally, and they ended their lives pulling carts and carrying loads, often old, lame and starving. Dorothy Brooke, wife of a British cavalry officer posted to Cairo in 1930, began to search for them. A letter she wrote to the Morning Post in 1931 brought in donations, and she and her helpers bought back about 5,000 horses, most so worn out that they were humanely put down. In 1934 she founded the Old War Horse Memorial Hospital in Cairo, which also treated the city's working animals for free. The charity that grew from it, the Brooke, now works for working horses, donkeys and mules in Africa, Asia and Latin America.",
         "es": "Al terminar la Primera Guerra Mundial, el ejército británico tenía miles de caballos y mulas en Egipto y Palestina. En lugar de llevarlos de vuelta, vendió muchos allí mismo, y terminaron sus vidas tirando de carros y llevando cargas, a menudo viejos, cojos y hambrientos. Dorothy Brooke, esposa de un oficial de caballería británico destinado en El Cairo en 1930, empezó a buscarlos. Una carta suya al Morning Post en 1931 atrajo donaciones, y ella y sus ayudantes recompraron unos 5000 caballos, la mayoría tan agotados que se los sacrificó sin dolor. En 1934 fundó en El Cairo el Hospital en Memoria de los Viejos Caballos de Guerra, que también atendía gratis a los animales de trabajo de la ciudad. La organización que nació de él, la Brooke, trabaja hoy por los caballos, burros y mulas de trabajo en África, Asia y América Latina."
       },
-      "camera": { "lon": 31.24, "lat": 30.05, "zoom": 9 },
+      "camera": {
+        "lon": 31.24,
+        "lat": 30.05,
+        "zoom": 9
+      },
       "places": [
         {
-          "id": "brooke-hospital",
-          "name": { "en": "Old War Horse Memorial Hospital (the Brooke)", "es": "Hospital en Memoria de los Viejos Caballos de Guerra (la Brooke)" },
-          "at": [31.25, 30.04],
+          "id": "brooke",
+          "name": {
+            "en": "Old War Horse Memorial Hospital (the Brooke)",
+            "es": "Hospital en Memoria de los Viejos Caballos de Guerra (la Brooke)"
+          },
+          "at": [
+            31.2357,
+            30.0444
+          ],
           "cat": "horse",
           "type": "institution",
           "date": "1934",
-          "place": { "en": "Cairo, Egypt", "es": "El Cairo, Egipto" },
+          "place": {
+            "en": "Cairo, Egypt",
+            "es": "El Cairo, Egipto"
+          },
           "country": "EGY",
           "text": {
             "en": "The hospital opened in Cairo in 1934 by Dorothy Brooke for ex-army horses and the city's working animals. It grew into the Brooke, an international charity.",
@@ -917,17 +1951,32 @@
             "en": "The hospital offered free treatment to the horses and donkeys of Cairo's carters and carriage drivers, and taught their owners how to care for them. The Brooke now works with vets, farriers, owners and governments, and estimates that about 100 million working horses, donkeys and mules support the livelihoods of hundreds of millions of people.",
             "es": "El hospital atendía gratis a los caballos y burros de los carreteros y cocheros de El Cairo, y enseñaba a sus dueños a cuidarlos. La Brooke trabaja hoy con veterinarios, herradores, dueños y gobiernos, y calcula que unos 100 millones de caballos, burros y mulas de trabajo sostienen el sustento de cientos de millones de personas."
           },
-          "wiki": { "en": "Brooke (charity)", "es": "" }
+          "wiki": {
+            "en": "Brooke Hospital for Animals",
+            "es": ""
+          }
         },
         {
           "id": "dorothy-brooke",
-          "name": { "en": "Dorothy Brooke", "es": "Dorothy Brooke" },
-          "at": [31.2357, 30.0444],
+          "name": {
+            "en": "Dorothy Brooke",
+            "es": "Dorothy Brooke"
+          },
+          "at": [
+            31.2357,
+            30.0444
+          ],
           "cat": "horse",
           "type": "person",
           "date": "1930",
-          "life": ["1883", "1955"],
-          "place": { "en": "Cairo, Egypt", "es": "El Cairo, Egipto" },
+          "life": [
+            "1883",
+            "1955"
+          ],
+          "place": {
+            "en": "Cairo, Egypt",
+            "es": "El Cairo, Egipto"
+          },
           "country": "EGY",
           "text": {
             "en": "A British animal welfare pioneer who, living in Cairo from 1930, rescued thousands of ex-army horses and founded the hospital that became the Brooke.",
@@ -937,13 +1986,19 @@
             "en": "Brooke was a skilled horsewoman married to Geoffrey Brooke, a cavalry officer who rose to major general. Shocked by what she saw in Cairo's streets, she spent years tracing the old war horses with the help of local vets and grooms, paying their owners and giving many a quiet end. She died in 1955, and after her death the work spread to Pakistan, India, Jordan and many other countries.",
             "es": "Brooke era una amazona experta casada con Geoffrey Brooke, un oficial de caballería que llegó a general de división. Conmovida por lo que vio en las calles de El Cairo, pasó años buscando a los viejos caballos de guerra con ayuda de veterinarios y mozos locales, pagando a sus dueños y dando a muchos un final tranquilo. Murió en 1955, y después de su muerte la obra se extendió a Pakistán, la India, Jordania y muchos otros países."
           },
-          "wiki": { "en": "Dorothy Brooke", "es": "" }
+          "wiki": {
+            "en": "Dorothy Brooke",
+            "es": ""
+          }
         }
       ]
     },
     {
       "date": "1942-08-24",
-      "title": { "en": "The last cavalry charges", "es": "Las últimas cargas de caballería" },
+      "title": {
+        "en": "The last cavalry charges",
+        "es": "Las últimas cargas de caballería"
+      },
       "text": {
         "en": "Millions of horses still went to war in 1939–1945. Polish uhlans charged at Krojanty in 1939, US cavalry at Morong in 1942, and Italian dragoons at Izbushensky, by the Don, in August 1942.",
         "es": "Millones de caballos todavía fueron a la guerra en 1939-1945. Los ulanos polacos cargaron en Krojanty en 1939, la caballería estadounidense en Morong en 1942 y los dragones italianos en Izbushensky, junto al Don, en agosto de 1942."
@@ -952,16 +2007,29 @@
         "en": "The armies of 1939 were less motorised than their newsreels suggested. Germany's army used about 2.75 million horses in the war, mostly to pull artillery and supply wagons, and the Soviet army used even more; hundreds of thousands died in the Russian winters and the retreats. Cavalry also still fought. On the first day of the war, 1 September 1939, the Polish 18th Uhlan Regiment charged German infantry at Krojanty and scattered it, before armoured cars arrived and shot down the riders; German and Italian propaganda turned this into the myth of Polish lancers charging tanks. On 16 January 1942 the US 26th Cavalry, Philippine Scouts, made the US Army's last mounted charge, at Morong on Bataan, and later ate their horses when food ran out on the besieged peninsula. On 24 August 1942 the Italian Savoia Cavalleria regiment charged Soviet infantry near Izbushensky on the Don and broke through. The Soviet army kept cavalry corps until the end of the war.",
         "es": "Los ejércitos de 1939 estaban menos motorizados de lo que mostraban sus noticieros. El ejército alemán usó unos 2,75 millones de caballos en la guerra, sobre todo para tirar de la artillería y de los carros de abastecimiento, y el soviético usó todavía más; cientos de miles murieron en los inviernos rusos y en las retiradas. La caballería también siguió combatiendo. El primer día de la guerra, el 1 de septiembre de 1939, el 18.º Regimiento de Ulanos polaco cargó contra infantería alemana en Krojanty y la dispersó, antes de que llegaran autos blindados y abatieran a los jinetes; la propaganda alemana e italiana convirtió esto en el mito de los lanceros polacos cargando contra tanques. El 16 de enero de 1942 el 26.º de Caballería estadounidense, de exploradores filipinos, hizo la última carga montada del ejército de Estados Unidos, en Morong, en Bataán, y después se comió sus caballos cuando se acabó la comida en la península sitiada. El 24 de agosto de 1942 el regimiento italiano Savoia Cavalleria cargó contra infantería soviética cerca de Izbushensky, junto al Don, y rompió sus líneas. El ejército soviético mantuvo cuerpos de caballería hasta el final de la guerra."
       },
-      "camera": { "lon": 60, "lat": 40, "zoom": 1.6 },
+      "camera": {
+        "lon": 60,
+        "lat": 40,
+        "zoom": 1.6
+      },
       "places": [
         {
           "id": "charge-at-krojanty",
-          "name": { "en": "Charge at Krojanty", "es": "Carga de Krojanty" },
-          "at": [17.62, 53.71],
+          "name": {
+            "en": "Charge at Krojanty",
+            "es": "Carga de Krojanty"
+          },
+          "at": [
+            17.62,
+            53.71
+          ],
           "cat": "horse",
           "type": "event",
           "date": "1939-09-01",
-          "place": { "en": "Krojanty, near Chojnice, Poland", "es": "Krojanty, cerca de Chojnice, Polonia" },
+          "place": {
+            "en": "Krojanty, near Chojnice, Poland",
+            "es": "Krojanty, cerca de Chojnice, Polonia"
+          },
           "country": "POL",
           "text": {
             "en": "A Polish cavalry charge on 1 September 1939 against German infantry, wrongly remembered as lancers charging tanks, a myth spread by wartime propaganda.",
@@ -971,16 +2039,28 @@
             "en": "The 18th Pomeranian Uhlans surprised a German infantry battalion resting in a clearing and charged with sabres, scattering it. German armoured cars then appeared and opened fire, killing the regiment's commander, Colonel Kazimierz Mastalerz, and about 20 riders. Foreign reporters who saw the dead men and horses next to the armoured vehicles wrote that the Poles had charged tanks, a story German propaganda was glad to repeat.",
             "es": "Los 18.º Ulanos de Pomerania sorprendieron a un batallón de infantería alemán que descansaba en un claro y cargaron con sables, dispersándolo. Luego aparecieron autos blindados alemanes y abrieron fuego, matando al comandante del regimiento, el coronel Kazimierz Mastalerz, y a unos 20 jinetes. Periodistas extranjeros que vieron a los hombres y caballos muertos junto a los vehículos blindados escribieron que los polacos habían cargado contra tanques, una historia que la propaganda alemana repitió con gusto."
           },
-          "wiki": { "en": "Charge at Krojanty", "es": "" }
+          "wiki": {
+            "en": "Charge at Krojanty",
+            "es": ""
+          }
         },
         {
           "id": "charge-at-morong",
-          "name": { "en": "The charge at Morong, 1942", "es": "La carga de Morong, 1942" },
-          "at": [120.27, 14.68],
+          "name": {
+            "en": "The charge at Morong, 1942",
+            "es": "La carga de Morong, 1942"
+          },
+          "at": [
+            120.27,
+            14.68
+          ],
           "cat": "horse",
           "type": "event",
           "date": "1942-01-16",
-          "place": { "en": "Morong, Bataan, Philippines", "es": "Morong, Bataán, Filipinas" },
+          "place": {
+            "en": "Morong, Bataan, Philippines",
+            "es": "Morong, Bataán, Filipinas"
+          },
           "country": "PHL",
           "text": {
             "en": "The last mounted charge of the US Army, made by the 26th Cavalry Regiment, Philippine Scouts, against Japanese troops at Morong on 16 January 1942.",
@@ -990,12 +2070,21 @@
             "en": "Lieutenant Edwin Ramsey led a troop of Filipino scouts on horseback into Japanese soldiers entering the village and drove them back. As the siege of Bataan dragged on and food ran out, the regiment's horses and mules were slaughtered to feed the troops. The 26th Cavalry fought until Bataan surrendered in April 1942, and many of its men died in the death march that followed.",
             "es": "El teniente Edwin Ramsey encabezó una tropa de exploradores filipinos a caballo contra soldados japoneses que entraban en el pueblo y los hizo retroceder. A medida que el sitio de Bataán se alargaba y se acababa la comida, los caballos y mulas del regimiento se sacrificaron para alimentar a las tropas. El 26.º de Caballería combatió hasta la rendición de Bataán en abril de 1942, y muchos de sus hombres murieron en la marcha de la muerte que siguió."
           },
-          "wiki": { "en": "26th Cavalry Regiment (Philippine Scouts)", "es": "" }
+          "wiki": {
+            "en": "26th Cavalry Regiment (Philippine Scouts)",
+            "es": ""
+          }
         },
         {
           "id": "charge-at-izbushensky",
-          "name": { "en": "Charge at Izbushensky", "es": "Carga de Izbushensky" },
-          "at": [42.6, 49.6],
+          "name": {
+            "en": "Charge at Izbushensky",
+            "es": "Carga de Izbushensky"
+          },
+          "at": [
+            42.6,
+            49.6
+          ],
           "cat": "horse",
           "type": "event",
           "date": "1942-08-24",
@@ -1012,13 +2101,19 @@
             "en": "Surprised at dawn by Soviet troops hidden in the sunflower and wheat fields, the regiment's squadrons charged with sabres drawn and hand grenades, broke the Soviet lines and took hundreds of prisoners. Dozens of Italian riders and around a hundred horses were killed. It became a legend in Italy, but a few months later the Italian army on the Don was destroyed in the Soviet winter offensive.",
             "es": "Sorprendidos al amanecer por tropas soviéticas ocultas en campos de girasol y trigo, los escuadrones del regimiento cargaron con sables y granadas de mano, rompieron las líneas soviéticas y tomaron cientos de prisioneros. Murieron decenas de jinetes italianos y un centenar de caballos. Se volvió una leyenda en Italia, pero pocos meses después el ejército italiano del Don fue destruido en la ofensiva soviética de invierno."
           },
-          "wiki": { "en": "Charge of the Savoia Cavalleria at Izbushensky", "es": "" }
+          "wiki": {
+            "en": "Charge of the Savoia Cavalleria at Izbushensky",
+            "es": ""
+          }
         }
       ]
     },
     {
       "date": "1945-04-28",
-      "title": { "en": "Operation Cowboy", "es": "Operación Cowboy" },
+      "title": {
+        "en": "Operation Cowboy",
+        "es": "Operación Cowboy"
+      },
       "text": {
         "en": "In 1945 Alois Podhajsky took the Spanish Riding School's stallions out of Vienna, and on 28 April US cavalry reached Hostau in Bohemia to rescue the Lipizzaner mares and other horses held there.",
         "es": "En 1945 Alois Podhajsky sacó de Viena a los sementales de la Escuela Española de Equitación, y el 28 de abril la caballería estadounidense llegó a Hostau, en Bohemia, para rescatar a las yeguas lipizanas y a otros caballos retenidos allí."
@@ -1027,39 +2122,132 @@
         "en": "The Lipizzaners had fled war before, but never so far. From 1942 Gustav Rau, the German official in charge of horse breeding, gathered Lipizzaners from Piber, Lipica and the studs of Italy and Yugoslavia at Hostau in Bohemia, with Arabians and other horses taken from occupied countries, among them Witez II from Poland. As the Soviet army closed in in spring 1945, German officers at Hostau made contact with the US 2nd Cavalry Group of Colonel Charles Reed. Reed got permission to act, and on 28 April American troops, with German help, took Hostau. In mid-May they led the horses into Bavaria, behind American lines. In Vienna the school's director, Alois Podhajsky, had moved the stallions in March 1945 to St. Martin im Innkreis in Upper Austria. On 7 May he showed them to General George Patton, a former Olympic athlete and keen horseman, who placed the school under US protection. Disney's 1963 film Miracle of the White Stallions told the story.",
         "es": "Los lipizanos ya habían huido de la guerra, pero nunca tan lejos. Desde 1942 Gustav Rau, el funcionario alemán a cargo de la cría caballar, reunió en Hostau, en Bohemia, lipizanos de Piber, Lipica y las yeguadas de Italia y Yugoslavia, junto con árabes y otros caballos tomados en los países ocupados, entre ellos Witez II de Polonia. Cuando el ejército soviético se acercaba en la primavera de 1945, oficiales alemanes de Hostau contactaron al 2.º Grupo de Caballería estadounidense del coronel Charles Reed. Reed obtuvo permiso para actuar, y el 28 de abril las tropas estadounidenses, con ayuda alemana, tomaron Hostau. A mediados de mayo llevaron los caballos a Baviera, detrás de las líneas estadounidenses. En Viena, el director de la escuela, Alois Podhajsky, había trasladado a los sementales en marzo de 1945 a St. Martin im Innkreis, en la Alta Austria. El 7 de mayo se los mostró al general George Patton, antiguo atleta olímpico y gran jinete, que puso la escuela bajo protección estadounidense. La película de Disney de 1963 Miracle of the White Stallions contó la historia."
       },
-      "camera": { "lon": 14.5, "lat": 48.3, "zoom": 5.5 },
+      "camera": {
+        "lon": 14.5,
+        "lat": 48.3,
+        "zoom": 5.5
+      },
       "moves": [
         {
           "side": "rescue",
           "by": "land",
           "icon": "🚂",
-          "label": { "en": "Lipica's horses taken to Hostau, 1943", "es": "Los caballos de Lipica llevados a Hostau, 1943" },
-          "path": [[13.88, 45.67], [14.2, 45.85], [14.5, 46.05], [14.1, 46.4], [13.85, 46.62], [13.04, 47.8], [14.29, 48.31], [14.47, 48.97], [13.38, 49.75], [12.77, 49.56]]
+          "label": {
+            "en": "Lipica's horses taken to Hostau, 1943",
+            "es": "Los caballos de Lipica llevados a Hostau, 1943"
+          },
+          "path": [
+            [
+              13.88,
+              45.67
+            ],
+            [
+              14.2,
+              45.85
+            ],
+            [
+              14.5,
+              46.05
+            ],
+            [
+              14.1,
+              46.4
+            ],
+            [
+              13.85,
+              46.62
+            ],
+            [
+              13.04,
+              47.8
+            ],
+            [
+              14.29,
+              48.31
+            ],
+            [
+              14.47,
+              48.97
+            ],
+            [
+              13.38,
+              49.75
+            ],
+            [
+              12.77,
+              49.56
+            ]
+          ]
         },
         {
           "side": "rescue",
           "by": "land",
           "icon": "🐎",
-          "label": { "en": "The school's stallions leave Vienna, March 1945", "es": "Los sementales de la escuela dejan Viena, marzo de 1945" },
-          "path": [[16.367, 48.208], [15.62, 48.2], [14.29, 48.31], [13.44, 48.29]]
+          "label": {
+            "en": "The school's stallions leave Vienna, March 1945",
+            "es": "Los sementales de la escuela dejan Viena, marzo de 1945"
+          },
+          "path": [
+            [
+              16.367,
+              48.208
+            ],
+            [
+              15.62,
+              48.2
+            ],
+            [
+              14.29,
+              48.31
+            ],
+            [
+              13.44,
+              48.29
+            ]
+          ]
         },
         {
           "side": "rescue",
           "by": "land",
           "icon": "🐎",
-          "label": { "en": "Led into Bavaria, May 1945", "es": "Llevados a Baviera, mayo de 1945" },
-          "path": [[12.77, 49.56], [12.85, 49.4], [12.855, 49.177]]
+          "label": {
+            "en": "Led into Bavaria, May 1945",
+            "es": "Llevados a Baviera, mayo de 1945"
+          },
+          "path": [
+            [
+              12.77,
+              49.56
+            ],
+            [
+              12.85,
+              49.4
+            ],
+            [
+              12.855,
+              49.177
+            ]
+          ]
         }
       ],
       "places": [
         {
           "id": "operation-cowboy",
-          "name": { "en": "Operation Cowboy", "es": "Operación Cowboy" },
-          "at": [12.772, 49.56],
+          "name": {
+            "en": "Operation Cowboy",
+            "es": "Operación Cowboy"
+          },
+          "at": [
+            12.772,
+            49.56
+          ],
           "cat": "horse",
           "type": "event",
           "date": "1945-04-28",
-          "place": { "en": "Hostouň (Hostau), Domažlice District, Czech Republic", "es": "Hostouň (Hostau), distrito de Domažlice, República Checa" },
+          "place": {
+            "en": "Hostouň (Hostau), Domažlice District, Czech Republic",
+            "es": "Hostouň (Hostau), distrito de Domažlice, República Checa"
+          },
           "country": "CZE",
           "text": {
             "en": "The US Army's rescue on 28 April 1945 of the Lipizzaner mares and hundreds of other horses gathered by the German army at Hostau in Bohemia, just before the war ended.",
@@ -1069,17 +2257,32 @@
             "en": "Reports speak of about 1,200 horses at Hostau, including some 300 to 375 Lipizzaners, as well as Arabians, Thoroughbreds and Cossack horses. Since Hostau would fall in the Soviet zone, the Americans drove and trucked the horses across the border into Bavaria in May. The Lipizzaner mares were returned to Austria and Italy, while many Arabians and other horses were shipped to the United States as war booty. Hostouň still marks the rescue.",
             "es": "Los informes hablan de unos 1200 caballos en Hostau, entre ellos unos 300 a 375 lipizanos, además de árabes, pura sangre y caballos cosacos. Como Hostau quedaría en la zona soviética, los estadounidenses llevaron los caballos a pie y en camiones a través de la frontera hacia Baviera en mayo. Las yeguas lipizanas volvieron a Austria e Italia, mientras muchos árabes y otros caballos se enviaron a Estados Unidos como botín de guerra. Hostouň todavía recuerda el rescate."
           },
-          "wiki": { "en": "Operation Cowboy", "es": "" }
+          "wiki": {
+            "en": "Operation Cowboy",
+            "es": ""
+          }
         },
         {
           "id": "alois-podhajsky",
-          "name": { "en": "Alois Podhajsky", "es": "Alois Podhajsky" },
-          "at": [13.44, 48.29],
+          "name": {
+            "en": "Alois Podhajsky",
+            "es": "Alois Podhajsky"
+          },
+          "at": [
+            13.44,
+            48.29
+          ],
           "cat": "horse",
           "type": "person",
           "date": "1945-05-07",
-          "life": ["1898-02-24", "1973-05-23"],
-          "place": { "en": "St. Martin im Innkreis, Upper Austria", "es": "St. Martin im Innkreis, Alta Austria" },
+          "life": [
+            "1898-02-24",
+            "1973-05-23"
+          ],
+          "place": {
+            "en": "St. Martin im Innkreis, Upper Austria",
+            "es": "St. Martin im Innkreis, Alta Austria"
+          },
           "country": "AUT",
           "text": {
             "en": "An Austrian cavalry officer and Olympic rider who directed the Spanish Riding School from 1939 to 1964 and saved its stallions in 1945.",
@@ -1089,17 +2292,32 @@
             "en": "Podhajsky won the bronze medal in individual dressage at the 1936 Berlin Olympics. He kept the school going through the war, moved the stallions to Upper Austria as the front neared Vienna, and asked Patton to protect them. After the war he took the school on tours abroad, and it returned to Vienna in 1955. His books on classical riding are still read. He died in Vienna in 1973.",
             "es": "Podhajsky ganó la medalla de bronce en doma individual en los Juegos Olímpicos de Berlín de 1936. Mantuvo la escuela durante la guerra, llevó a los sementales a la Alta Austria cuando el frente se acercaba a Viena y le pidió a Patton que los protegiera. Después de la guerra llevó la escuela de gira por el extranjero, y esta volvió a Viena en 1955. Sus libros sobre equitación clásica todavía se leen. Murió en Viena en 1973."
           },
-          "wiki": { "en": "Alois Podhajsky", "es": "" }
+          "wiki": {
+            "en": "Alois Podhajsky",
+            "es": ""
+          }
         },
         {
           "id": "witez-ii",
-          "name": { "en": "Witez II", "es": "Witez II" },
-          "at": [-117.8195, 34.0585],
+          "name": {
+            "en": "Witez II",
+            "es": "Witez II"
+          },
+          "at": [
+            -117.8195,
+            34.0585
+          ],
           "cat": "horse",
           "type": "animal",
           "date": "1945",
-          "life": ["1938", "1965"],
-          "place": { "en": "Kellogg Ranch, Pomona, California, United States", "es": "Rancho Kellogg, Pomona, California, Estados Unidos" },
+          "life": [
+            "1938",
+            "1965"
+          ],
+          "place": {
+            "en": "Kellogg Ranch, Pomona, California, United States",
+            "es": "Rancho Kellogg, Pomona, California, Estados Unidos"
+          },
           "country": "POL",
           "text": {
             "en": "A bay Polish Arabian stallion foaled at Janów in 1938, rescued by US cavalry at Hostau in 1945 and taken to America, where he sired 215 foals.",
@@ -1109,13 +2327,19 @@
             "en": "He was one of four famous sons of Ofir, the stallion lost to the Soviets in 1939. Shipped with other captured horses to the US Army remount station at the old Kellogg Arabian ranch in Pomona, he was later sold to private breeders. Poland asked for him back without success. His story inspired books, and he is among the most influential sires of American Arabians.",
             "es": "Fue uno de los cuatro famosos hijos de Ofir, el semental perdido ante los soviéticos en 1939. Enviado con otros caballos capturados a la estación de remonta del ejército en el viejo rancho árabe de Kellogg, en Pomona, más tarde se vendió a criadores privados. Polonia pidió su devolución sin éxito. Su historia inspiró libros, y está entre los sementales más influyentes de los árabes estadounidenses."
           },
-          "wiki": { "en": "Witez II", "es": "" }
+          "wiki": {
+            "en": "Witez II",
+            "es": ""
+          }
         }
       ]
     },
     {
       "date": "1953-03-26",
-      "title": { "en": "Sergeant Reckless", "es": "La sargento Reckless" },
+      "title": {
+        "en": "Sergeant Reckless",
+        "es": "La sargento Reckless"
+      },
       "text": {
         "en": "In Korea a small mare bought by US Marines in 1952 carried ammunition to the front. In the fight for Outpost Vegas in March 1953 she made 51 trips in a day under fire; she was later made a sergeant.",
         "es": "En Corea, una pequeña yegua comprada por marines estadounidenses en 1952 llevaba munición al frente. En la lucha por el puesto Vegas, en marzo de 1953, hizo 51 viajes en un día bajo el fuego; luego la nombraron sargento."
@@ -1124,17 +2348,33 @@
         "en": "In October 1952 Lieutenant Eric Pedersen of the 5th Marines' recoilless rifle platoon bought a chestnut mare from a Korean stable boy, Kim Huk Moon, for $250; the boy sold her to buy an artificial leg for his sister. The Marines named her Reckless, after their 'reckless rifles', and taught her to carry the heavy shells up steep hills, to step over wire and to lie down under fire. She shared their tents and ate almost anything, from scrambled eggs to Coca-Cola. During the battle for Outpost Vegas in late March 1953 she made 51 trips in a single day, mostly alone, carrying 386 shells, about 4 tonnes, over some 56 km, and was wounded twice. She was promoted to sergeant in 1954 and staff sergeant in 1959, and lived out her life at Camp Pendleton, California, where she died in 1968. Horses and mules still carried loads for armies in Korea, and later in Afghanistan.",
         "es": "En octubre de 1952 el teniente Eric Pedersen, del pelotón de fusiles sin retroceso del 5.º de Marines, compró una yegua alazana a un mozo de cuadra coreano, Kim Huk Moon, por 250 dólares; el muchacho la vendió para comprarle una pierna ortopédica a su hermana. Los marines la llamaron Reckless, por sus «fusiles temerarios», y le enseñaron a cargar los pesados proyectiles por cerros empinados, a pasar sobre el alambre y a echarse bajo el fuego. Compartía sus carpas y comía casi de todo, de huevos revueltos a Coca-Cola. Durante la batalla por el puesto Vegas, a fines de marzo de 1953, hizo 51 viajes en un solo día, casi siempre sola, llevando 386 proyectiles, unas 4 toneladas, a lo largo de unos 56 km, y fue herida dos veces. La ascendieron a sargento en 1954 y a sargento primero en 1959, y vivió el resto de su vida en Camp Pendleton, California, donde murió en 1968. Los caballos y las mulas siguieron llevando cargas para los ejércitos en Corea, y después en Afganistán."
       },
-      "camera": { "lon": 160, "lat": 36, "zoom": 2 },
+      "camera": {
+        "lon": 160,
+        "lat": 36,
+        "zoom": 2
+      },
       "places": [
         {
           "id": "sergeant-reckless",
-          "name": { "en": "Sergeant Reckless", "es": "Sargento Reckless" },
-          "at": [-117.35, 33.3],
+          "name": {
+            "en": "Sergeant Reckless",
+            "es": "Sargento Reckless"
+          },
+          "at": [
+            -117.35,
+            33.3
+          ],
           "cat": "horse",
           "type": "animal",
           "date": "1953-03-26",
-          "life": ["1948", "1968-05-13"],
-          "place": { "en": "Camp Pendleton, California, United States", "es": "Camp Pendleton, California, Estados Unidos" },
+          "life": [
+            "1948",
+            "1968-05-13"
+          ],
+          "place": {
+            "en": "Camp Pendleton, California, United States",
+            "es": "Camp Pendleton, California, Estados Unidos"
+          },
           "country": "USA",
           "text": {
             "en": "A Korean mare who carried ammunition for the US Marines in the Korean War and was made a staff sergeant. Statues of her stand in Virginia, California and Kentucky.",
@@ -1144,12 +2384,21 @@
             "en": "Reckless was probably a Korean racehorse. Her story was made famous by a 1954 magazine article and a book by her officer Andrew Geer. Among her honours were two Purple Hearts and, in 2016, the Dickin Medal. Statues of her stand at the National Museum of the Marine Corps in Virginia, at Camp Pendleton and at the Kentucky Horse Park, and the Marines still tell her story to recruits.",
             "es": "Reckless probablemente era una yegua de carreras coreana. Su historia se hizo famosa por un artículo de revista de 1954 y un libro de su oficial Andrew Geer. Entre sus honores hubo dos Corazones Púrpura y, en 2016, la Medalla Dickin. Hay estatuas suyas en el Museo Nacional del Cuerpo de Marines en Virginia, en Camp Pendleton y en el Kentucky Horse Park, y los marines todavía cuentan su historia a los reclutas."
           },
-          "wiki": { "en": "Sergeant Reckless", "es": "" }
+          "wiki": {
+            "en": "Sergeant Reckless",
+            "es": ""
+          }
         },
         {
           "id": "outpost-vegas-1953",
-          "name": { "en": "The fight for Outpost Vegas, 1953", "es": "La lucha por el puesto Vegas, 1953" },
-          "at": [126.85, 37.96],
+          "name": {
+            "en": "The fight for Outpost Vegas, 1953",
+            "es": "La lucha por el puesto Vegas, 1953"
+          },
+          "at": [
+            126.85,
+            37.96
+          ],
           "cat": "horse",
           "type": "event",
           "date": "1953-03-26",
@@ -1169,12 +2418,21 @@
         },
         {
           "id": "dickin-medal",
-          "name": { "en": "The Dickin Medal", "es": "La Medalla Dickin" },
-          "at": [-0.06, 51.52],
+          "name": {
+            "en": "The Dickin Medal",
+            "es": "La Medalla Dickin"
+          },
+          "at": [
+            -0.06,
+            51.52
+          ],
           "cat": "bird",
           "type": "event",
           "date": "1943-12-02",
-          "place": { "en": "London, England", "es": "Londres, Inglaterra" },
+          "place": {
+            "en": "London, England",
+            "es": "Londres, Inglaterra"
+          },
           "country": "GBR",
           "text": {
             "en": "A British medal for animals' bravery in war, created in 1943 by Maria Dickin of the charity PDSA; pigeons have won more of them than any other animal.",
@@ -1184,13 +2442,19 @@
             "en": "The first three Dickin Medals, in December 1943, went to pigeons that had carried messages from aircraft that had ditched at sea, helping rescuers find the crews. Of the 54 medals given between 1943 and 1949, 32 went to pigeons, 18 to dogs, 3 to horses and 1 to a ship's cat. Maria Dickin had founded the PDSA, a free veterinary clinic for the pets of the poor, in Whitechapel in 1917.",
             "es": "Las tres primeras Medallas Dickin, en diciembre de 1943, fueron para palomas que llevaron mensajes de aviones caídos al mar, y ayudaron a los rescatistas a encontrar a las tripulaciones. De las 54 medallas entregadas entre 1943 y 1949, 32 fueron para palomas, 18 para perros, 3 para caballos y 1 para el gato de un barco. Maria Dickin había fundado la PDSA, una clínica veterinaria gratuita para las mascotas de los pobres, en Whitechapel en 1917."
           },
-          "wiki": { "en": "Dickin Medal", "es": "Medalla Dickin" }
+          "wiki": {
+            "en": "Dickin Medal",
+            "es": "Medalla Dickin"
+          }
         }
       ]
     },
     {
       "date": "2022-12-01",
-      "title": { "en": "White horses, living heritage", "es": "Caballos blancos, patrimonio vivo" },
+      "title": {
+        "en": "White horses, living heritage",
+        "es": "Caballos blancos, patrimonio vivo"
+      },
       "text": {
         "en": "Horses left the battlefield but not the parade ground. In 2022 UNESCO listed the Lipizzaner breeding traditions of eight countries as world heritage, and the Spanish Riding School still performs.",
         "es": "Los caballos dejaron el campo de batalla, pero no los desfiles. En 2022 la UNESCO declaró patrimonio de la humanidad las tradiciones de cría del lipizano de ocho países, y la Escuela Española de Equitación todavía actúa."
@@ -1199,16 +2463,29 @@
         "en": "After 1945 the Spanish Riding School's stallions waited ten years in Upper Austria before returning to Vienna in 1955. Its Lipizzaners are bred at Piber in Styria, a stud first recorded in 1798 that became the school's breeding farm in 1920, after Lipica passed to Italy. In 2015 the classical riding and high school of the Spanish Riding School were added to Austria's national register of intangible heritage, and on 1 December 2022 UNESCO inscribed the Lipizzan horse breeding traditions of Austria, Bosnia and Herzegovina, Croatia, Hungary, Italy, Romania, Slovakia and Slovenia. Kladruby's landscape had become a World Heritage site in 2019. Armies today keep horses mostly for ceremony, such as Britain's Household Cavalry and France's Republican Guard, but in late 2001 US special forces rode with Afghan allies in the first weeks of the war in Afghanistan, and mules still carry loads for armies in the mountains.",
         "es": "Después de 1945, los sementales de la Escuela Española de Equitación esperaron diez años en la Alta Austria antes de volver a Viena en 1955. Sus lipizanos se crían en Piber, en Estiria, una yeguada documentada desde 1798 que se convirtió en la yeguada de la escuela en 1920, cuando Lipica pasó a Italia. En 2015 la equitación clásica y la alta escuela de la Escuela Española de Equitación entraron en el registro nacional austríaco del patrimonio inmaterial, y el 1 de diciembre de 2022 la UNESCO inscribió las tradiciones de cría del caballo lipizano de Austria, Bosnia y Herzegovina, Croacia, Hungría, Italia, Rumania, Eslovaquia y Eslovenia. El paisaje de Kladruby ya era patrimonio mundial desde 2019. Hoy los ejércitos mantienen caballos sobre todo para las ceremonias, como la Household Cavalry británica y la Guardia Republicana francesa, pero a fines de 2001 fuerzas especiales estadounidenses cabalgaron con aliados afganos en las primeras semanas de la guerra de Afganistán, y las mulas todavía llevan cargas para los ejércitos en las montañas."
       },
-      "camera": { "lon": 20, "lat": 44, "zoom": 3 },
+      "camera": {
+        "lon": 20,
+        "lat": 44,
+        "zoom": 3
+      },
       "places": [
         {
           "id": "piber-stud",
-          "name": { "en": "Piber Federal Stud", "es": "Yeguada federal de Piber" },
-          "at": [15.0844, 47.0818],
+          "name": {
+            "en": "Piber Federal Stud",
+            "es": "Yeguada federal de Piber"
+          },
+          "at": [
+            15.0844,
+            47.0818
+          ],
           "cat": "horse",
           "type": "institution",
           "date": "1798",
-          "place": { "en": "Piber, Köflach, Styria, Austria", "es": "Piber, Köflach, Estiria, Austria" },
+          "place": {
+            "en": "Piber, Köflach, Styria, Austria",
+            "es": "Piber, Köflach, Estiria, Austria"
+          },
           "country": "AUT",
           "text": {
             "en": "The Austrian federal stud in Styria where the Spanish Riding School's Lipizzaners are bred. Founded as a military stud, it has bred Lipizzaners since 1920.",
@@ -1218,16 +2495,28 @@
             "en": "Piber is first recorded in 1798 as a stud of the Habsburg army. When the empire broke up after 1918 and Lipica went to Italy, part of the Lipica herd came to Piber, which became the school's own stud. The foals grow up on mountain pastures in summer, and the young stallions go to Vienna at about four years old to begin their training. Visitors can tour the stud and its castle.",
             "es": "Piber aparece por primera vez en 1798 como yeguada del ejército de los Habsburgo. Cuando el imperio se deshizo después de 1918 y Lipica pasó a Italia, parte de la manada de Lipica llegó a Piber, que se convirtió en la yeguada propia de la escuela. Los potros crecen en pastos de montaña en verano, y los sementales jóvenes van a Viena hacia los cuatro años para empezar su entrenamiento. Los visitantes pueden recorrer la yeguada y su castillo."
           },
-          "wiki": { "en": "Piber Federal Stud", "es": "" }
+          "wiki": {
+            "en": "Piber Federal Stud",
+            "es": ""
+          }
         },
         {
           "id": "lipizzan-unesco-2022",
-          "name": { "en": "Lipizzan breeding traditions (UNESCO, 2022)", "es": "Tradiciones de cría del lipizano (UNESCO, 2022)" },
-          "at": [13.879, 45.665],
+          "name": {
+            "en": "Lipizzan breeding traditions (UNESCO, 2022)",
+            "es": "Tradiciones de cría del lipizano (UNESCO, 2022)"
+          },
+          "at": [
+            13.879,
+            45.665
+          ],
           "cat": "horse",
           "type": "event",
           "date": "2022-12-01",
-          "place": { "en": "Lipica and seven other countries' studs", "es": "Lipica y las yeguadas de otros siete países" },
+          "place": {
+            "en": "Lipica and seven other countries' studs",
+            "es": "Lipica y las yeguadas de otros siete países"
+          },
           "country": "SVN",
           "text": {
             "en": "On 1 December 2022 UNESCO listed the Lipizzan horse breeding traditions of eight countries as intangible cultural heritage of humanity.",
@@ -1240,12 +2529,21 @@
         },
         {
           "id": "horse-soldiers-2001",
-          "name": { "en": "The horse soldiers of Afghanistan, 2001", "es": "Los soldados a caballo de Afganistán, 2001" },
-          "at": [67.3, 35.9],
+          "name": {
+            "en": "The horse soldiers of Afghanistan, 2001",
+            "es": "Los soldados a caballo de Afganistán, 2001"
+          },
+          "at": [
+            67.3,
+            35.9
+          ],
           "cat": "horse",
           "type": "event",
           "date": "2001-10",
-          "place": { "en": "Mountains south of Mazar-i-Sharif, Afghanistan", "es": "Montañas al sur de Mazar-i-Sharif, Afganistán" },
+          "place": {
+            "en": "Mountains south of Mazar-i-Sharif, Afghanistan",
+            "es": "Montañas al sur de Mazar-i-Sharif, Afganistán"
+          },
           "country": "AFG",
           "text": {
             "en": "In October and November 2001 small teams of US special forces rode horses with the Afghan Northern Alliance against the Taliban, calling in air strikes from the saddle.",
@@ -1268,7 +2566,10 @@
       "title": "Spanish Riding School Vienna: history (first record 1565; the Winter Riding School, 1729–1735; Piber; Podhajsky)",
       "url": "https://www.srs.at/en/about-us/history/"
     },
-    { "title": "Lipica Stud Farm: history", "url": "https://www.lipica.org/en/lipica-stud-farm/history" },
+    {
+      "title": "Lipica Stud Farm: history",
+      "url": "https://www.lipica.org/en/lipica-stud-farm/history"
+    },
     {
       "title": "University of East Anglia: The Warhorse: Medieval Horses and Horsemanship (research project)",
       "url": "https://www.uea.ac.uk/research/research-archive/warhorse"
@@ -1293,18 +2594,45 @@
       "title": "Polskie Araby: From the Caucasus to America, the war wanderings of the Janów horses (Witez II and Hostau)",
       "url": "https://polskiearaby.com/en/breeding/3202-from-caucasus-to-america-the-war-wanderings"
     },
-    { "title": "IOL: the Horse Memorial in Port Elizabeth", "url": "https://www.iol.co.za/news/opinion/horse-memorial-attack-makes-no-sense-1843494" },
-    { "title": "Wikipedia: Destrier", "url": "https://en.wikipedia.org/wiki/Destrier" },
-    { "title": "Wikipedia: Bayeux Tapestry", "url": "https://en.wikipedia.org/wiki/Bayeux_Tapestry" },
+    {
+      "title": "IOL: the Horse Memorial in Port Elizabeth",
+      "url": "https://www.iol.co.za/news/opinion/horse-memorial-attack-makes-no-sense-1843494"
+    },
+    {
+      "title": "Wikipedia: Destrier",
+      "url": "https://en.wikipedia.org/wiki/Destrier"
+    },
+    {
+      "title": "Wikipedia: Bayeux Tapestry",
+      "url": "https://en.wikipedia.org/wiki/Bayeux_Tapestry"
+    },
     {
       "title": "Wikipedia: Breed of Horses Act 1535 & Horses Act 1540",
       "url": "https://en.wikipedia.org/wiki/Breed_of_Horses_Act_1535_%26_Horses_Act_1540"
     },
-    { "title": "Wikipedia: Kladruber", "url": "https://en.wikipedia.org/wiki/Kladruber" },
-    { "title": "Wikipedia: Copenhagen (horse) and Marengo (horse)", "url": "https://en.wikipedia.org/wiki/Copenhagen_(horse)" },
-    { "title": "Wikipedia: Charge of the Light Brigade", "url": "https://en.wikipedia.org/wiki/Charge_of_the_Light_Brigade" },
-    { "title": "Wikipedia: Horses in World War I", "url": "https://en.wikipedia.org/wiki/Horses_in_World_War_I" },
-    { "title": "Wikipedia: Operation Cowboy", "url": "https://en.wikipedia.org/wiki/Operation_Cowboy" },
-    { "title": "Wikipedia: Sergeant Reckless", "url": "https://en.wikipedia.org/wiki/Sergeant_Reckless" }
+    {
+      "title": "Wikipedia: Kladruber",
+      "url": "https://en.wikipedia.org/wiki/Kladruber"
+    },
+    {
+      "title": "Wikipedia: Copenhagen (horse) and Marengo (horse)",
+      "url": "https://en.wikipedia.org/wiki/Copenhagen_(horse)"
+    },
+    {
+      "title": "Wikipedia: Charge of the Light Brigade",
+      "url": "https://en.wikipedia.org/wiki/Charge_of_the_Light_Brigade"
+    },
+    {
+      "title": "Wikipedia: Horses in World War I",
+      "url": "https://en.wikipedia.org/wiki/Horses_in_World_War_I"
+    },
+    {
+      "title": "Wikipedia: Operation Cowboy",
+      "url": "https://en.wikipedia.org/wiki/Operation_Cowboy"
+    },
+    {
+      "title": "Wikipedia: Sergeant Reckless",
+      "url": "https://en.wikipedia.org/wiki/Sergeant_Reckless"
+    }
   ]
 }
