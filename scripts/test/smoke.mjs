@@ -10226,7 +10226,7 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   const idx = await F(() => fetch('data/breeds/index.json').then((r) => r.json()));
   const list = idx.conflicts ?? idx.stories ?? [];
   const pk = await F(() => ({ cards: [...document.querySelectorAll('.war-card')].map((c) => c.dataset.war), filters: [...document.querySelectorAll('[data-filter]')].map((b) => b.dataset.filter) }));
-  check(list.length >= 12 && pk.cards.length === list.length && pk.filters.join() === 'dog-breeds,tamed', `the Animals we tamed and bred picker: ${pk.cards.length} stories (${list.length} in the index); filters ${pk.filters.join(', ')}`);
+  check(list.length >= 12 && pk.cards.length === list.length && pk.filters.join() === 'dog-breeds,horse-breeds,pack-breeds,tamed', `the Animals we tamed and bred picker: ${pk.cards.length} stories (${list.length} in the index); filters ${pk.filters.join(', ')}`);
   const first = list.find((s) => s.id === 'wolf-to-dog') ?? list[0];
   await F((id) => document.querySelector(`.war-card[data-war="${id}"]`)?.click(), first?.id);
   await page.waitForSelector('.warbar', { timeout: 20000 }).catch(() => {});

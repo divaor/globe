@@ -1,4 +1,4 @@
-// Breeds of the world (v0.77.0): checks the hand-written breed files of scripts/data/breeds-atlas/<animal>s/*.json
+// Breeds of the world (v0.77.0; horses and pack animals v0.78.0): checks the hand-written breed files of scripts/data/breeds-atlas/<animal>s/*.json
 // (the format is in README.md) and joins each animal's into public/data/breeds-atlas/<animal>.json, for the map filter
 // of Animals we tamed and bred.
 //
@@ -25,6 +25,18 @@ export const ANIMALS = {
   dog: {
     dir: 'dogs',
     types: ['herding', 'guardian', 'pinscher', 'terrier', 'spitz', 'scenthound', 'pointer', 'retriever', 'companion', 'sighthound', 'landrace'],
+    about: 'kennel clubs (FCI, The Kennel Club, AKC)',
+  },
+  // v0.78.0: horses and ponies, and the pack animals (donkeys, mules, camels, llamas, alpacas and reindeer).
+  horse: {
+    dir: 'horses',
+    types: ['oriental', 'racing', 'warmblood', 'baroque', 'draught', 'pony', 'gaited', 'stock', 'native', 'feral'],
+    about: 'breed societies and stud books (the DAD-IS breed list of the FAO)',
+  },
+  pack: {
+    dir: 'pack',
+    types: ['donkey', 'hybrid', 'dromedary', 'bactrian', 'llama', 'alpaca', 'reindeer'],
+    about: 'breed societies and herders\' associations (the DAD-IS breed list of the FAO)',
   },
 };
 const STATUS = ['common', 'rare', 'vulnerable', 'lost', 'revived'];
@@ -104,7 +116,7 @@ for (const [animal, def] of Object.entries(ANIMALS)) {
   // Compact output: one row a breed, texts by language.
   all.sort((a, b) => b.wp - a.wp || a.id.localeCompare(b.id));
   const out = {
-    animal, about: 'Breeds of the world: written for Animals we tamed and bred from breed clubs, kennel clubs (FCI, The Kennel Club, AKC) and the histories they cite; Wikidata for the items and their pictures.',
+    animal, about: `Breeds of the world: written for Animals we tamed and bred from breed clubs, ${def.about} and the histories they cite; Wikidata for the items and their pictures.`,
     regions,
     breeds: all.map((b) => {
       const o = { id: b.id, n: [b.name.en, b.name.es], t: b.type, at: b.at.map((v) => Math.round(v * 1000) / 1000), c: b.country, y: b.from, s: b.status, wp: b.wp,

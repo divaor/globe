@@ -1,6 +1,6 @@
-// The breeds atlas (v0.77.0): what the Dog breeds filter, its quizzes and the Pin it pack share. The data is
-// public/data/breeds-atlas/<animal>.json, made by scripts/data/breeds-atlas/build-atlas.mjs (its README has the
-// long names of the fields).
+// The breeds atlas (v0.77.0; horses and pack animals v0.78.0): what the breeds filters, their quizzes and the Pin it
+// packs share. The data is public/data/breeds-atlas/<animal>.json, made by scripts/data/breeds-atlas/build-atlas.mjs
+// (its README has the long names of the fields).
 import { L, fmtNumber, tx } from '../app/i18n';
 import { loadJSON } from '../data/store';
 
@@ -29,6 +29,29 @@ export const DOG_GROUPS: BreedGroup[] = [
   { value: 'companion', icon: '🛋️', color: '#ec407a', label: { en: 'Companion and toy dogs', es: 'Perros de compañía' } },
   { value: 'sighthound', icon: '💨', color: '#5c6bc0', label: { en: 'Sighthounds', es: 'Lebreles' } },
   { value: 'landrace', icon: '🏘️', color: '#9e9d24', label: { en: 'Village dogs and landraces', es: 'Perros de aldea y razas locales' } },
+];
+/** The groups of horse and pony breeds (v0.78.0). */
+export const HORSE_GROUPS: BreedGroup[] = [
+  { value: 'oriental', icon: '🏜️', color: '#ef6c00', label: { en: 'Arabians and desert horses', es: 'Árabes y caballos del desierto' } },
+  { value: 'racing', icon: '🏇', color: '#c62828', label: { en: 'Thoroughbreds and racehorses', es: 'Pura sangre y caballos de carreras' } },
+  { value: 'warmblood', icon: '🏆', color: '#5c6bc0', label: { en: 'Warmbloods and sport horses', es: 'Caballos de sangre caliente y de deporte' } },
+  { value: 'baroque', icon: '👑', color: '#7b1fa2', label: { en: 'Iberian and baroque horses', es: 'Caballos ibéricos y barrocos' } },
+  { value: 'draught', icon: '🌾', color: '#8d6e63', label: { en: 'Draught horses', es: 'Caballos de tiro' } },
+  { value: 'pony', icon: '🐴', color: '#ec407a', label: { en: 'Ponies', es: 'Ponis' } },
+  { value: 'gaited', icon: '🎵', color: '#00897b', label: { en: 'Gaited and saddle horses', es: 'Caballos de paso y de silla' } },
+  { value: 'stock', icon: '🤠', color: '#fbc02d', label: { en: 'Ranch and stock horses', es: 'Caballos de rancho y de trabajo con ganado' } },
+  { value: 'native', icon: '🏔️', color: '#43a047', label: { en: 'Steppe and native horses', es: 'Caballos de la estepa y razas locales' } },
+  { value: 'feral', icon: '🌿', color: '#78909c', label: { en: 'Wild and feral horses', es: 'Caballos salvajes y cimarrones' } },
+];
+/** The groups of the pack animals' breeds (v0.78.0): donkeys and mules, camels, llamas and alpacas, reindeer. */
+export const PACK_GROUPS: BreedGroup[] = [
+  { value: 'donkey', icon: '🫏', color: '#8d6e63', label: { en: 'Donkeys', es: 'Burros' } },
+  { value: 'hybrid', icon: '🔀', color: '#78909c', label: { en: 'Mules and other crosses', es: 'Mulas y otros cruces' } },
+  { value: 'dromedary', icon: '🐪', color: '#ef6c00', label: { en: 'Dromedaries (one hump)', es: 'Dromedarios (una joroba)' } },
+  { value: 'bactrian', icon: '🐫', color: '#c62828', label: { en: 'Bactrian camels (two humps)', es: 'Camellos bactrianos (dos jorobas)' } },
+  { value: 'llama', icon: '🦙', color: '#43a047', label: { en: 'Llamas', es: 'Llamas' } },
+  { value: 'alpaca', icon: '🧶', color: '#ec407a', label: { en: 'Alpacas', es: 'Alpacas' } },
+  { value: 'reindeer', icon: '🦌', color: '#29b6f6', label: { en: 'Reindeer', es: 'Renos' } },
 ];
 export const groupOf = (b: Breed, groups = DOG_GROUPS) => groups.find((g) => g.value === b.t) ?? groups[groups.length - 1];
 

@@ -1,8 +1,9 @@
 # Breeds of the world
 
 Where each breed of a tamed animal began, when and why it was bred, which animals it came from and how it changed:
-the map filters of **Animals we tamed and bred** (Time travel). v0.77.0 has the dogs; horses, farm animals and pets
-follow.
+the map filters of **Animals we tamed and bred** (Time travel). v0.77.0 has the dogs (`dogs/`); v0.78.0 the horses and
+ponies (`horses/`, `"animal": "horse"`) and the pack animals (`pack/`, `"animal": "pack"`: donkeys, mules, camels,
+llamas, alpacas and reindeer); farm animals and pets follow.
 
 One folder per animal (`dogs/`), one file per region of the world in it (`dogs/british-isles.json`...), checked and
 joined into `public/data/breeds-atlas/<animal>.json` by `build-atlas.mjs` (`--check` in CI).
@@ -68,6 +69,33 @@ The FCI's ten groups, with the dachshunds among the scent hounds and room for th
 | `companion` | Companion and toy dogs (bred to be with people), and today's crossbreeds such as the Labradoodle | 9 |
 | `sighthound` | Sighthounds (greyhounds, salukis, borzois) | 10 |
 | `landrace` | Village dogs and landraces no kennel club shaped (Indian pariah dog, Africanis, Kurī) | — |
+
+### Horses and ponies (`horses/`)
+
+| `type` | Group |
+|---|---|
+| `oriental` | Arabians and desert horses, the "hot bloods" (Arabian, Barb, Akhal-Teke, Turkoman, Kathiawari, Marwari) |
+| `racing` | Thoroughbreds and racehorses (Thoroughbred, Anglo-Arab, Standardbred and the trotters, Orlov Trotter) |
+| `warmblood` | Warmbloods and sport horses (Hanoverian, Holsteiner, Trakehner, KWPN, Selle Français, Irish Sport Horse) |
+| `baroque` | Iberian and baroque horses (Andalusian, Lusitano, Lipizzaner, Kladruber, Friesian, Frederiksborg) |
+| `draught` | Draught horses (Shire, Clydesdale, Percheron, Belgian, Suffolk Punch, Ardennais, Noriker) |
+| `pony` | Ponies (Shetland, Welsh, Connemara, Exmoor, Haflinger, Fjord, Falabella) |
+| `gaited` | Gaited and saddle horses (Tennessee Walking Horse, Saddlebred, Paso Fino, Peruvian Paso, Mangalarga Marchador) |
+| `stock` | Ranch and stock horses (Quarter Horse, Appaloosa, Paint, Criollo, Australian Stock Horse, Camargue) |
+| `native` | Steppe and native horses no stud book shaped for long (Mongolian, Kazakh, Yakut, Hucul, Konik, Tibetan) |
+| `feral` | Wild and feral horses (Przewalski's horse, Mustang, Brumby, Namib Desert horse, Sable Island horse, Tarpan) |
+
+### Pack animals (`pack/`)
+
+| `type` | Group |
+|---|---|
+| `donkey` | Donkeys (Poitou, Andalusian, Catalan, Zamorano-Leonés, American Mammoth Jack, Miniature Mediterranean) |
+| `hybrid` | Mules and other crosses (the mule, the hinny, the Poitevin mule, the cama) |
+| `dromedary` | Dromedaries, the one-humped camels (Majaheem, Anafi, Bishari, Mehari, Bikaneri) |
+| `bactrian` | Bactrian camels, the two-humped (Kalmyk, Mongolian, Kazakh Bactrian) |
+| `llama` | Llamas (Ccara, Chaku) |
+| `alpaca` | Alpacas (Huacaya, Suri) |
+| `reindeer` | Reindeer (Nenets, Evenk, Chukotka, Even, the Sámi herds) |
 
 ## Writing the entries
 

@@ -1,6 +1,6 @@
-// Animals we tamed and bred on the map (v0.77.0).
-// - Dog breeds: every breed of the breeds atlas (data/breeds-atlas/dog.json, made by
-//   scripts/data/breeds-atlas/build-atlas.mjs) where it took shape, coloured by its group and sized by how well known
+// Animals we tamed and bred on the map (v0.77.0; horses and pack animals v0.78.0).
+// - Dog breeds, Horse breeds and the pack animals' breeds: every breed of an animal's breeds atlas
+//   (data/breeds-atlas/<animal>.json, made by scripts/data/breeds-atlas/build-atlas.mjs) where it took shape, coloured by its group and sized by how well known
 //   it is. At a past date (the Time machine) the breeds there were by then, the ones new at the time ringed; the lost
 //   breeds are hollow, and gone after they died out. A tap opens its card: its picture, where, when and what for it was
 //   bred, the breeds it came from and those made from it (tap to go), how it changed, and its Wikipedia article; the
@@ -15,23 +15,24 @@ import type { InfoRow, LayerDef, LayerHit, LayerInstance, LayerTapUi, LegendItem
 import { crowdOf, type Placed } from '../crowd';
 import { begunBy, dateText, happeningAt, thenKey, thenPlace, thenYear } from '../../then/filters';
 import { portrait } from '../../lives/born';
-import { BREED_STATUS, DOG_GROUPS, breedName, breedPicture, breedWhen, breedYear, loadAtlas, pick2, type Atlas, type Breed, type BreedGroup } from '../breeds-data';
+import { BREED_STATUS, DOG_GROUPS, HORSE_GROUPS, PACK_GROUPS, breedName, breedPicture, breedWhen, breedYear, loadAtlas, pick2, type Atlas, type Breed, type BreedGroup } from '../breeds-data';
 import { commons, summary, wikiHref, tx2, when, madeIn, sportWhen, NEW_RING, INVENTIONS_APART, inventionSize, type Cat, type SportItem } from './heritage';
 
 let APP: App | null = null;
-/** The dog breeds of the atlas (for the tamed map's cards), and a breed to select when the Dog breeds map opens. */
-let dogIds: Set<string> | null = null;
-let pendingBreed: string | null = null;
+/** Each atlas's breeds (for the tamed map's cards), and a breed to select when a breeds map opens (by layer id). */
+const atlasIds = new Map<string, Set<string>>();
+const pendingBreed = new Map<string, string>();
 
 // ---- Breeds of the world ------------------------------------------------------------------------------------------
-const SHOW = [
+const SHOW = (icon: string) => [
   { value: 'all', icon: '🐾', label: { en: 'All breeds', es: 'Todas las razas' } },
-  { value: 'living', icon: '🐕', label: { en: 'Breeds alive today', es: 'Razas que existen hoy' } },
+  { value: 'living', icon, label: { en: 'Breeds alive today', es: 'Razas que existen hoy' } },
   { value: 'saved', icon: '🛟', label: { en: 'Rare, and saved from dying out', es: 'Escasas, y salvadas de desaparecer' } },
   { value: 'lost', icon: '🪦', label: { en: 'Lost breeds', es: 'Razas desaparecidas' } },
 ];
 
-/** A breeds layer of one animal (v0.77.0 the dogs; the horses, farm animals and pets follow). */
+/** A breeds layer of one animal (v0.77.0 the dogs; v0.78.0 the horses and the pack animals; farm animals and pets
+ *  follow). */
 function breedsLayer(animal: string, o: { id: string; icon: string; name: { en: string; es: string }; desc: { en: string; es: string }; keywords: string; groups: BreedGroup[]; title: (n: number, y: number | null) => string; from: number }): LayerDef {
   let atlas: Atlas | null = null;
   let byId = new Map<string, Breed>();
@@ -94,7 +95,7 @@ function breedsLayer(animal: string, o: { id: string; icon: string; name: { en: 
         { value: 'all', label: { en: 'All groups', es: 'Todos los grupos' }, icon: o.icon },
         ...o.groups.map(({ value, icon, label }) => ({ value, icon, label })),
       ] },
-      { id: 'show', label: { en: 'Show', es: 'Mostrar' }, type: 'select', default: 'all', choices: SHOW },
+      { id: 'show', label: { en: 'Show', es: 'Mostrar' }, type: 'select', default: 'all', choices: SHOW(o.icon) },
       { id: 'lines', label: { en: 'Lines to the breeds each came from', es: 'Líneas a las razas de las que viene cada una' }, type: 'toggle', default: false },
     ],
     async load() {
@@ -106,7 +107,8 @@ function breedsLayer(animal: string, o: { id: string; icon: string; name: { en: 
     },
     onOptionsChanged() { LC.requestRender(); },
     drawOverlay(rc, inst) {
-      if (pendingBreed && byId.has(pendingBreed)) { inst.state.sel = pendingBreed; pendingBreed = null; }
+      const pend = pendingBreed.get(o.id);
+      if (pend && byId.has(pend)) { inst.state.sel = pend; pendingBreed.delete(o.id); }
       const { ctx } = rc;
       const list = dots(rc, inst);
       const crowd = crowdOf<Breed>(inst, APART);
@@ -191,6 +193,22 @@ function breedsLayer(animal: string, o: { id: string; icon: string; name: { en: 
   return def;
 }
 
+export const horseBreeds = breedsLayer('horse', {
+  id: 'horse-breeds', icon: '🐎', groups: HORSE_GROUPS, from: -3500,
+  name: { en: 'Horse breeds', es: 'Razas de caballos' },
+  desc: { en: 'Where each horse and pony breed took shape, when and what for: Arabians, Thoroughbreds, warmbloods, Iberian horses, draught horses, ponies, gaited and ranch horses, and the wild and feral herds.', es: 'Dónde tomó forma cada raza de caballo y de poni, cuándo y para qué: árabes, pura sangre, caballos de deporte, caballos ibéricos, de tiro, ponis, caballos de paso y de rancho, y las manadas salvajes y cimarronas.' },
+  keywords: 'horse horses pony ponies breed breeds stud book arabian thoroughbred warmblood draught draft shire percheron andalusian lipizzaner mustang quarter horse appaloosa criollo przewalski caballo caballos poni ponis yegua potro raza razas pura sangre arabe andaluz percheron mustang criollo',
+  title: (n, y) => (y == null ? L('{0} horse breeds', '{0} razas de caballos', n) : L('{0} horse breeds by {1}', '{0} razas de caballos hasta {1}', n, dateText(y))),
+});
+
+export const packBreeds = breedsLayer('pack', {
+  id: 'pack-breeds', icon: '🐪', groups: PACK_GROUPS, from: -3000,
+  name: { en: 'Donkey, camel, llama and reindeer breeds', es: 'Razas de burros, camellos, llamas y renos' },
+  desc: { en: 'Where the breeds of the pack animals took shape: donkeys and mules, one- and two-humped camels, llamas and alpacas, and the reindeer of the north.', es: 'Dónde tomaron forma las razas de los animales de carga: burros y mulas, camellos de una y dos jorobas, llamas y alpacas, y los renos del norte.' },
+  keywords: 'donkey donkeys ass mule mules hinny camel camels dromedary bactrian llama llamas alpaca alpacas reindeer pack animal caravan burro burros asno mula mulas camello camellos dromedario bactriano llama alpaca reno renos animal de carga caravana',
+  title: (n, y) => (y == null ? L('{0} breeds of pack animals', '{0} razas de animales de carga', n) : L('{0} breeds of pack animals by {1}', '{0} razas de animales de carga hasta {1}', n, dateText(y))),
+});
+
 export const dogBreeds = breedsLayer('dog', {
   id: 'dog-breeds', icon: '🐕', groups: DOG_GROUPS, from: -3200,
   name: { en: 'Dog breeds', es: 'Razas de perros' },
@@ -235,7 +253,7 @@ const ANIMALS: [string, string, string, string][] = [
 export const tamedMap: LayerDef = {
   id: 'tamed', category: 'fauna', icon: '🐾', kind: 'overlay', stackOrder: 4,
   name: { en: 'Where animals were tamed', es: 'Dónde se domesticaron los animales' },
-  desc: { en: 'Where each animal was first tamed, and the breeders, clubs and shows that made its breeds, from the first dogs to the dog shows.', es: 'Dónde se domesticó por primera vez cada animal, y los criadores, clubes y exposiciones que hicieron sus razas, de los primeros perros a las exposiciones caninas.' },
+  desc: { en: 'Where each animal was first tamed, and the breeders, studs, clubs and shows that made its breeds, from the first dogs and horses to today.', es: 'Dónde se domesticó por primera vez cada animal, y los criadores, yeguadas, clubes y exposiciones que hicieron sus razas, de los primeros perros y caballos a hoy.' },
   keywords: 'domestication tamed taming animals breeding breeders dogs wolves horses cattle sheep goats pigs chickens cats kennel club dog show domesticacion domesticar animales cria criadores perros lobos caballos vacas ovejas cabras cerdos gallinas gatos exposicion canina',
   credit: 'The Animals we tamed and bred stories of Time travel (Wikipedia)',
   then: { what: { en: 'What had happened by then, with what was new at the time ringed', es: 'Lo que había pasado hasta entonces, con anillo lo que era nuevo en ese momento' }, from: -36000 },
@@ -255,7 +273,7 @@ export const tamedMap: LayerDef = {
       loadJSON<{ items: SportItem[] }>('breeds/items.json'),
       loadJSON<{ categories?: Cat[] }>('breeds/index.json').catch(() => ({ categories: [] as Cat[] })),
     ]);
-    void loadAtlas('dog').then((a) => { dogIds = new Set(a.breeds.map((b) => b.id)); }).catch(() => undefined);
+    for (const a of new Set(Object.values(BREED_MAPS).map(([, animal]) => animal))) void loadAtlas(a).then((x) => { atlasIds.set(a, new Set(x.breeds.map((b) => b.id))); }).catch(() => undefined);
     tamedItems = items.items;
     tamedMade.clear();
     tamedCats = new Map((index.categories ?? []).map((c) => [c.id, c]));
@@ -321,6 +339,13 @@ export const tamedMap: LayerDef = {
   },
 };
 
+/** The breeds maps of the animals of the stories: their layer, their atlas and the map's name. */
+const BREED_MAPS: Record<string, [string, string, { en: string; es: string }]> = {
+  dog: ['dog-breeds', 'dog', dogBreeds.name], horse: ['horse-breeds', 'horse', horseBreeds.name],
+  donkey: ['pack-breeds', 'pack', packBreeds.name], camel: ['pack-breeds', 'pack', packBreeds.name],
+  llama: ['pack-breeds', 'pack', packBreeds.name], reindeer: ['pack-breeds', 'pack', packBreeds.name],
+};
+
 /** A tamed-animals item's card, which can open the story it comes from. */
 function tamedCard(it: SportItem, ui: LayerTapUi) {
   const cat = tamedCats.get(it.cat);
@@ -335,9 +360,11 @@ function tamedCard(it: SportItem, ui: LayerTapUi) {
   const links: { label: string; href?: string; onClick?: () => void }[] = [];
   if (it.wiki) links.push({ label: 'Wikipedia', href: wikiHref(it.wiki) });
   links.push({ label: L('Open its story', 'Abrir su historia'), onClick: () => APP?.emit('open-story', 'breeds', it.story, it.step) });
-  // A breed of the breeds atlas: its own filter, with its card.
-  if (it.type === 'breed' && it.id && it.cat === 'dog' && dogIds?.has(it.id)) {
-    links.push({ label: L('On the Dog breeds map', 'En el mapa de Razas de perros'), onClick: () => { pendingBreed = it.id ?? null; void APP?.activate('dog-breeds'); LC.requestRender(); } });
+  // A breed of a breeds atlas: its own filter, with its card.
+  const map = BREED_MAPS[it.cat];
+  if (it.type === 'breed' && it.id && map && atlasIds.get(map[1])?.has(it.id)) {
+    const [layer, , label] = map, id = it.id;
+    links.push({ label: L('On the {0} map', 'En el mapa de {0}', tx2(label)), onClick: () => { pendingBreed.set(layer, id); void APP?.activate(layer); LC.requestRender(); } });
   }
   const image = it.img ? Promise.resolve(commons(it.img)) : it.wiki ? summary(it.wiki).then((x) => x?.thumb ?? null) : undefined;
   ui.card(it.icon, tx2(it.name), [cat ? `${cat.icon} ${tx2(cat.name)}` : '', L('Animals we tamed and bred', 'Los animales que domesticamos y criamos')].filter(Boolean).join(' · '), rows, links, notes, image);
@@ -345,5 +372,5 @@ function tamedCard(it: SportItem, ui: LayerTapUi) {
 
 export default function register(app: App) {
   APP = app;
-  app.register([dogBreeds, tamedMap]);
+  app.register([dogBreeds, horseBreeds, packBreeds, tamedMap]);
 }
