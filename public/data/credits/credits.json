@@ -583,6 +583,20 @@
           "url": "https://www.ncei.noaa.gov/products/extended-reconstructed-sst"
         },
         {
+          "id": "ncep-reanalysis",
+          "name": "NCEP/NCAR Reanalysis 1",
+          "by": "NOAA NCEP and NCAR, via NOAA PSL (Kalnay et al. 1996)",
+          "what": {
+            "en": "The air temperature month by month, averaged over 1991 to 2020, for How the seasons work.",
+            "es": "La temperatura del aire mes a mes, con el promedio de 1991 a 2020, para Cómo funcionan las estaciones.",
+            "pt": "A temperatura do ar mês a mês, com a média de 1991 a 2020, para Como funcionam as estações.",
+            "fr": "La température de l’air mois par mois, en moyenne de 1991 à 2020, pour Comment fonctionnent les saisons.",
+            "de": "Die Lufttemperatur Monat für Monat, gemittelt über 1991 bis 2020, für Wie die Jahreszeiten entstehen."
+          },
+          "licence": "Public domain",
+          "url": "https://psl.noaa.gov/data/gridded/data.ncep.reanalysis.html"
+        },
+        {
           "id": "koppen-geiger",
           "name": "Köppen–Geiger climate map",
           "by": "Kottek et al. (2006) and Rubel et al. (2017), University of Veterinary Medicine Vienna; colours after Beck et al. (2018); through the koppen-climate-lookup package",

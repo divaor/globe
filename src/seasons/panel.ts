@@ -5,7 +5,7 @@
 // on the globe: its day, its noon Sun and its warmth through the year, and why its seasons are big or small.
 import { SunSnow, Play, Pause, ChevronLeft, ChevronRight, RotateCcw, LocateFixed, CalendarDays } from 'lucide';
 import { h, icon, clear } from '../ui/dom';
-import { L, appLocale, fmtNumber } from '../app/i18n';
+import { L, Lc, tx, appLocale, fmtNumber } from '../app/i18n';
 import type { App } from '../app/app';
 import type { Shell } from '../ui/shell';
 import { model, changed, dayOfYear, realTilt, type Show, type SunMode, type Place } from './model';
@@ -15,7 +15,7 @@ import { drawOrbit, orbitDrag } from './orbit';
 import { STEPS, type Step } from './steps';
 
 const SHEET = 'seasons';
-const tr = (t: { en: string; es: string }) => L(t.en, t.es);
+const tr = (t: { en: string; es: string }) => tx(t);
 
 export class Seasons {
   private body: HTMLElement | null = null;
@@ -213,7 +213,7 @@ export class Seasons {
       h('div', { class: 'ss-play' }, speed),
       steps,
       h('div', { class: 'sec-title' }, L('Colour the globe by', 'Colorear el globo según')), showSeg,
-      h('div', { class: 'sec-title' }, L('The Sun', 'El sol')), sunSeg,
+      h('div', { class: 'sec-title' }, L('The Sun', 'El Sol')), sunSeg,
       h('div', { class: 'sec-title ss-tilt-title' }, h('span', null, L('Tilt of the axis', 'Inclinación del eje')), tiltLabel), tilt,
       h('div', { class: 'chip-row' }, reset), tiltNote,
       h('div', { class: 'sec-title ss-place-title' }, h('span', null, L('A place', 'Un lugar')), me), place,
@@ -231,8 +231,8 @@ export class Seasons {
       return box;
     }
     const s: Step = STEPS[this.step];
-    const prev = h('button', { type: 'button', class: 'icon-btn sm', 'data-seasons': 'prev', 'aria-label': L('Back', 'Atrás') }, icon(ChevronLeft, 18));
-    const next = h('button', { type: 'button', class: 'pill sm primary', 'data-seasons': 'next' }, this.step === STEPS.length - 1 ? L('Done', 'Listo') : L('Next', 'Siguiente'), icon(ChevronRight, 16));
+    const prev = h('button', { type: 'button', class: 'icon-btn sm', 'data-seasons': 'prev', 'aria-label': L('Back', 'Volver') }, icon(ChevronLeft, 18));
+    const next = h('button', { type: 'button', class: 'pill sm primary', 'data-seasons': 'next' }, this.step === STEPS.length - 1 ? Lc('a button: finish', 'Done', 'Terminar') : L('Next', 'Siguiente'), icon(ChevronRight, 16));
     (prev as HTMLButtonElement).disabled = this.step === 0;
     prev.addEventListener('click', () => this.go(this.step! - 1));
     next.addEventListener('click', () => {
