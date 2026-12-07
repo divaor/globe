@@ -10730,6 +10730,96 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   check(!errors.length, `no console errors (${errors.slice(0, 3).join(' | ')})`);
   await ctx.close();
 }
+// 91. How the seasons work (v0.81.0), on a phone. From the Explore menu: the panel opens with the Seasons filter on
+// (its legend a date with the year's player). Step by step: the tilt, June (north summer, the Sun over 23.4° N),
+// December (the other way round), and in the tropics Singapore's day stays near 12 hours and its warmth within a few
+// degrees (wet and dry seasons), inland Yakutsk swings by tens of degrees, Longyearbyen has no day in December, and
+// with no tilt the Sun stays over the equator. A tap on the globe picks a place; the slider, the player and the tilt
+// move things; closing puts the filter away. On its own the filter colours by temperature and its tap rows say so;
+// the search finds it.
+{
+  const { page, errors } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=0,20,1&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const wait = (ms) => page.waitForTimeout(ms);
+  const info = () => F(() => JSON.parse(JSON.stringify(window.atlas.seasons.info)));
+  const chips = () => F(() => [...document.querySelectorAll('.seasons .ss-chip')].map((c) => c.textContent).join(' / '));
+  const click = (sel) => F((sel) => document.querySelector(sel)?.click(), sel);
+  const ready = (id, ms = 30000) => page.waitForFunction((id) => { const l = window.atlas.app.instance(id); return l?.ready || l?.error; }, id, { timeout: ms }).catch(() => {});
+
+  await F(() => window.__menu('How the seasons work'));
+  await page.waitForSelector('.seasons [data-seasons="orbit"]', { timeout: 15000 }).catch(() => {});
+  await ready('seasons');
+  const leg0 = await F(() => { const l = window.atlas.app.instance('seasons'); return l ? { title: l.def.legend(l).title, player: !!l.def.legend(l).player, error: l.error ?? null } : null; });
+  const i0 = await info();
+  check(i0.open && !leg0?.error && /\d/.test(leg0?.title ?? '') && leg0?.player && i0.orbit > 0 && i0.show === 'seasons', `the panel opens with the Seasons filter: legend "${leg0?.title}", player ${leg0?.player}, orbit drawn ${i0.orbit}×`);
+
+  // Step by step.
+  await click('.seasons [data-seasons="start"]'); await wait(400);
+  const s1 = await info();
+  await click('.seasons [data-seasons="next"]'); await wait(500);
+  const s2 = await info(), c2 = await chips();
+  check(s1.step === 'tilt' && s2.step === 'june' && /-06-2[01]$/.test(s2.day) && Math.abs(s2.dec - 23.44) < 0.05 && /North: summer/.test(c2) && /South: winter/.test(c2), `June: ${s2.day}, Sun over ${s2.dec}°, ${c2}`);
+  await click('.seasons [data-seasons="next"]'); await wait(500);
+  const s3 = await info(), c3 = await chips();
+  check(s3.step === 'december' && /-12-2[12]$/.test(s3.day) && Math.abs(s3.dec + 23.44) < 0.05 && /North: winter/.test(c3), `December: ${s3.day}, Sun over ${s3.dec}°, ${c3}`);
+  await F(() => window.atlas.seasons.go(5));
+  await page.waitForFunction(() => window.atlas.seasons.info.place?.swing != null, null, { timeout: 20000 }).catch(() => {});
+  const s6 = await info();
+  check(s6.step === 'tropics' && s6.place?.band === 'tropics' && s6.place.day > 12 && s6.place.day < 12.3 && s6.place.swing != null && s6.place.swing < 4 && /wet and dry/.test(s6.place.note) && s6.show === 'temp',
+    `the tropics: ${s6.place?.label}, ${s6.place?.day} h of day, a swing of ${s6.place?.swing} °C: "${s6.place?.note.slice(0, 80)}…"`);
+  await click('.seasons [data-seasons="next"]'); await wait(600);
+  const s7 = await info();
+  check(s7.step === 'inland' && s7.place?.label === 'Yakutsk' && s7.place.swing > 40 && /Far from the sea/.test(s7.place.note), `far from the sea: ${s7.place?.label} swings ${s7.place?.swing} °C`);
+  await click('.seasons [data-seasons="next"]'); await wait(600);
+  const s8 = await info();
+  check(s8.step === 'poles' && s8.place?.band === 'polar' && s8.place.day === 0 && s8.place.noon < 0, `the poles: ${s8.place?.label} in December, ${s8.place?.day} h of day, noon Sun ${s8.place?.noon}°`);
+  await click('.seasons [data-seasons="next"]'); await wait(600);
+  const s9 = await info();
+  check(s9.step === 'notilt' && s9.tilt === 0 && Math.abs(s9.dec) < 0.01 && s9.place?.day >= 12 && s9.place.day < 12.7 && s9.show === 'sun', `no tilt: the Sun over ${s9.dec}°, ${s9.place?.day} h of day in ${s9.place?.label} (a little over 12: the air bends the light)`);
+  await click('.seasons [data-seasons="next"]'); await wait(400);
+  const s10 = await info();
+  check(s10.step === null && s10.tilt === 23.44 && (await F(() => !!document.querySelector('.seasons [data-seasons="start"]'))), `done: back to the Earth's tilt (${s10.tilt}°)`);
+
+  // A tap on the globe picks a place (Buenos Aires, near the top of the map).
+  await F(() => { const r = window.atlas.app.renderer; r.view.flyTo({ lon: -58.4, lat: -42, zoom: 2.5 }, 0); r.requestRender(); });
+  await wait(1200);
+  const sp = await F(() => { const r = window.atlas.app.renderer, p = r.view.project(-58.4, -34.6), rect = r.canvasRect(); return p && { x: rect.left + p[0], y: rect.top + p[1] }; });
+  if (sp) await page.touchscreen.tap(sp.x, sp.y);
+  await wait(800);
+  const t1 = await info();
+  check(/Argentina|Uruguay/.test(t1.place?.label ?? '') && t1.place.band === 'middle' && t1.open, `a tap picks a place: ${t1.place?.label}, ${t1.place?.season}, the panel still open`);
+
+  // The slider, the player and the tilt.
+  await F(() => { const r = document.querySelector('.seasons [data-seasons="slider"]'); r.value = '354'; r.dispatchEvent(new Event('input', { bubbles: true })); });
+  await wait(300);
+  const d1 = (await info()).day;
+  await click('.seasons [data-seasons="play"]'); await wait(1600);
+  const d2 = (await info()).day;
+  await click('.seasons [data-seasons="play"]'); await wait(300);
+  check(/-12-2[01]$/.test(d1) && d2 !== d1, `the slider goes to ${d1}; playing moves on to ${d2}`);
+  await F(() => { const r = document.querySelector('.seasons [data-seasons="tilt"]'); r.value = '45'; r.dispatchEvent(new Event('input', { bubbles: true })); });
+  await wait(300);
+  const k = await info(), note = await F(() => document.querySelector('.seasons .ss-tilt-note')?.textContent ?? '');
+  check(k.tilt === 45 && /Tropics at 45/.test(note), `the tilt at ${k.tilt}°: "${note}"`);
+  await F(() => window.atlas.seasons.close());
+  await wait(500);
+  const off = await F(() => ({ on: window.atlas.app.isActive('seasons'), open: window.atlas.seasons.info.open }));
+  check(!off.on && !off.open, `closing puts the Seasons filter away (${JSON.stringify(off)})`);
+
+  // On its own: by temperature, the tap's rows; and the search.
+  await F(() => window.atlas.app.activate('seasons', { options: { show: 'temp' } }));
+  await ready('seasons');
+  await wait(1500);
+  const solo = await F(() => { const l = window.atlas.app.instance('seasons'); const lg = l.def.legend(l); return { kind: lg.kind, note: lg.note, action: lg.actions?.[0]?.label ?? '', rows: (l.def.pick(129.7, 62, l, 'en') ?? []).map((r) => `${r.label}: ${r.value}`) }; });
+  check(solo.kind === 'gradient' && /1991–2020/.test(solo.note ?? '') && /How the seasons work/.test(solo.action) && solo.rows.some((r) => /^This time of year: -?−?\d+ °C/.test(r)) && solo.rows.some((r) => /^Daylight:/.test(r)),
+    `the filter by temperature: ${solo.rows.join(' · ')}`);
+  await F(() => window.atlas.app.deactivate('seasons'));
+  const hits = await F(() => window.atlas.shell.search.extra.flatMap((f) => f('solstice', (s) => (/solstice/i.test(s) ? 80 : 0))).map((h) => h.label));
+  check(hits.includes('How the seasons work'), `the search finds it from "solstice": ${hits.join(', ')}`);
+  check(errors.length === 0, `no console errors (${errors.slice(0, 3).join(' | ')})`);
+  await page.context().close();
+}
+
 await browser.close();
 console.log(failures.length ? `\n${failures.length} check(s) failed` : '\nall checks passed');
 process.exit(failures.length ? 1 : 0);
