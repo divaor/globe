@@ -1,6 +1,6 @@
 {
  "about": "The app's texts, by their English (scripts/i18n/extract.mjs). A language file, public/data/i18n/<lang>.json, maps each \"en\" (or \"key\", for a text with a context: the same English with another meaning) to its translation; \"es\" is the Spanish, for reference.",
- "count": 7393,
+ "count": 7520,
  "messages": [
   {
    "en": " (below sea level)",
@@ -120,7 +120,7 @@
    "en": ".",
    "es": ",",
    "where": [
-    "src/learn/learn.ts:1831"
+    "src/learn/learn.ts:1860"
    ]
   },
   {
@@ -245,7 +245,7 @@
    "en": "10 questions",
    "es": "10 preguntas",
    "where": [
-    "src/learn/learn.ts:732"
+    "src/learn/learn.ts:755"
    ]
   },
   {
@@ -800,7 +800,7 @@
    "en": "?",
    "es": "?",
    "where": [
-    "src/play/pin.ts:158"
+    "src/play/pin.ts:159"
    ]
   },
   {
@@ -933,14 +933,14 @@
    "en": "A canyon system about 4,000 km long and up to 7 km deep: it would cross the United States from coast to coast.",
    "es": "Un sistema de cañones de unos 4000 km de largo y hasta 7 km de profundidad: cruzaría Estados Unidos de costa a costa.",
    "where": [
-    "src/learn/tours.ts:927"
+    "src/learn/tours.ts:965"
    ]
   },
   {
    "en": "A cave, a mine, a trench, a wreck, a dive: which of two goes deeper?",
    "es": "Una cueva, una mina, una fosa, un naufragio, un buceo: ¿cuál de dos llega más hondo?",
    "where": [
-    "src/learn/learn.ts:454"
+    "src/learn/learn.ts:477"
    ]
   },
   {
@@ -989,21 +989,21 @@
    "en": "A club, a ground, a famous match or a game of old: which country is it from?",
    "es": "Un club, una cancha, un partido famoso o un juego antiguo: ¿de qué país es?",
    "where": [
-    "src/learn/learn.ts:432"
+    "src/learn/learn.ts:452"
    ]
   },
   {
    "en": "A club, a ground, a rule book or a player: does it belong to football, rugby, Gaelic football, Australian rules...?",
    "es": "Un club, una cancha, un reglamento o un jugador: ¿es del fútbol, del rugby, del fútbol gaélico, del australiano...?",
    "where": [
-    "src/learn/learn.ts:431"
+    "src/learn/learn.ts:451"
    ]
   },
   {
    "en": "A coast redwood found in 2006 in California’s Redwood National Park is the tallest known living tree, about 116 m. Where it stands is kept secret, and since 2022 going there can bring a fine.",
    "es": "Una secuoya roja hallada en 2006 en el Parque Nacional Redwood, en California, es el árbol vivo más alto que se conoce: unos 116 m. Dónde está se mantiene en secreto y, desde 2022, ir allí puede costar una multa.",
    "where": [
-    "src/learn/tours.ts:1004"
+    "src/learn/tours.ts:1042"
    ]
   },
   {
@@ -1066,7 +1066,7 @@
    "en": "A constellation’s stars and figure, with no names: which one is it?",
    "es": "Las estrellas y la figura de una constelación, sin nombres: ¿cuál es?",
    "where": [
-    "src/learn/learn.ts:466"
+    "src/learn/learn.ts:489"
    ]
   },
   {
@@ -1192,14 +1192,14 @@
    "en": "A dwarf planet in the Kuiper Belt. Its bright \"heart\" holds Sputnik Planitia, a vast plain of nitrogen ice that slowly churns.",
    "es": "Un planeta enano del cinturón de Kuiper. Su «corazón» brillante guarda Sputnik Planitia, una inmensa llanura de hielo de nitrógeno que se remueve despacio.",
    "where": [
-    "src/learn/tours.ts:938"
+    "src/learn/tours.ts:976"
    ]
   },
   {
    "en": "A dying star’s last breath",
    "es": "El último aliento de una estrella",
    "where": [
-    "src/learn/tours.ts:956"
+    "src/learn/tours.ts:994"
    ]
   },
   {
@@ -1248,7 +1248,7 @@
    "en": "A famous line in its own language: which book or poem is it from?",
    "es": "Una frase famosa en su propia lengua: ¿de qué libro o poema es?",
    "where": [
-    "src/learn/learn.ts:447"
+    "src/learn/learn.ts:470"
    ]
   },
   {
@@ -1334,21 +1334,21 @@
    "en": "A giant of gas more than 11 times wider than the Earth, striped by winds. The Great Red Spot is a storm bigger than our planet.",
    "es": "Un gigante de gas más de 11 veces más ancho que la Tierra, rayado por los vientos. La Gran Mancha Roja es una tormenta más grande que nuestro planeta.",
    "where": [
-    "src/learn/tours.ts:929"
+    "src/learn/tours.ts:967"
    ]
   },
   {
    "en": "A giant that will explode",
    "es": "Una gigante que estallará",
    "where": [
-    "src/learn/tours.ts:957"
+    "src/learn/tours.ts:995"
    ]
   },
   {
    "en": "A grand tour of the solar system",
    "es": "Gran viaje por el sistema solar",
    "where": [
-    "src/learn/tours.ts:921"
+    "src/learn/tours.ts:959"
    ]
   },
   {
@@ -1495,14 +1495,14 @@
    "en": "A map of old borders with no names on it: when is it from?",
    "es": "Un mapa de fronteras antiguas sin nombres: ¿de cuándo es?",
    "where": [
-    "src/learn/learn.ts:423"
+    "src/learn/learn.ts:443"
    ]
   },
   {
    "en": "A masterpiece: which museum holds it today?",
    "es": "Una obra maestra: ¿qué museo la tiene hoy?",
    "where": [
-    "src/learn/learn.ts:450"
+    "src/learn/learn.ts:473"
    ]
   },
   {
@@ -1555,6 +1555,13 @@
    ]
   },
   {
+   "en": "A national contest sought the “Chicken of Tomorrow”, broad-breasted and fast-growing on little feed. Its winners became the parents of nearly every broiler on Earth.",
+   "es": "Un concurso nacional buscó el «pollo del mañana», de pechuga ancha y crecimiento rápido con poco alimento. Sus ganadores fueron los padres de casi todos los pollos de engorde del planeta.",
+   "where": [
+    "src/learn/tours.ts:954"
+   ]
+  },
+  {
    "en": "A national dish",
    "es": "Un plato nacional",
    "where": [
@@ -1588,14 +1595,14 @@
    "where": [
     "src/addons/player.ts:183",
     "src/addons/player.ts:446",
-    "src/learn/learn.ts:2280"
+    "src/learn/learn.ts:2313"
    ]
   },
   {
    "en": "A new challenge tomorrow.",
    "es": "Mañana hay un reto nuevo.",
    "where": [
-    "src/learn/learn.ts:1747"
+    "src/learn/learn.ts:1775"
    ]
   },
   {
@@ -1623,7 +1630,7 @@
    "en": "A night under the Southern sky",
    "es": "Una noche bajo el cielo del sur",
    "where": [
-    "src/learn/tours.ts:965"
+    "src/learn/tours.ts:1003"
    ]
   },
   {
@@ -1655,31 +1662,38 @@
    ]
   },
   {
+   "en": "A photo of a cow, a sheep, a goat, a pig or a hen: pick its breed from four.",
+   "es": "La foto de una vaca, una oveja, una cabra, un cerdo o una gallina: elige su raza entre cuatro.",
+   "where": [
+    "src/learn/learn.ts:460"
+   ]
+  },
+  {
    "en": "A photo of a dog: pick its breed from four.",
    "es": "La foto de un perro: elige su raza entre cuatro.",
    "where": [
-    "src/learn/learn.ts:434"
+    "src/learn/learn.ts:454"
    ]
   },
   {
    "en": "A photo of a horse or a pony: pick its breed from four.",
    "es": "La foto de un caballo o un poni: elige su raza entre cuatro.",
    "where": [
-    "src/learn/learn.ts:437"
+    "src/learn/learn.ts:457"
    ]
   },
   {
    "en": "A photo of a plant: tap a place on the globe where it grows wild.",
    "es": "La foto de una planta: toca en el globo un lugar donde crece silvestre.",
    "where": [
-    "src/learn/learn.ts:453"
+    "src/learn/learn.ts:476"
    ]
   },
   {
    "en": "A photo of an animal: tap a place on the globe where it lives in the wild.",
    "es": "La foto de un animal: toca en el globo un lugar donde vive en libertad.",
    "where": [
-    "src/learn/learn.ts:451"
+    "src/learn/learn.ts:474"
    ]
   },
   {
@@ -1693,7 +1707,7 @@
    "en": "A pin under the sea: is it the Mariana Trench, the Mid-Atlantic Ridge or the Hawaiian–Emperor chain?",
    "es": "Un alfiler bajo el mar: ¿es la fosa de las Marianas, la dorsal mesoatlántica o la cadena Hawái-Emperador?",
    "where": [
-    "src/learn/learn.ts:457"
+    "src/learn/learn.ts:480"
    ]
   },
   {
@@ -1707,7 +1721,7 @@
    "en": "A planet, a moon or a dwarf planet turns on the globe, with no names: which one is it?",
    "es": "Un planeta, una luna o un planeta enano gira en el globo, sin nombres: ¿cuál es?",
    "where": [
-    "src/learn/learn.ts:464"
+    "src/learn/learn.ts:487"
    ]
   },
   {
@@ -1771,7 +1785,14 @@
    "en": "A racehorse, a draught horse, a pony or a horse of the steppe: which kind is each breed?",
    "es": "Un caballo de carreras, uno de tiro, un poni o un caballo de la estepa: ¿de qué tipo es cada raza?",
    "where": [
-    "src/learn/learn.ts:439"
+    "src/learn/learn.ts:459"
+   ]
+  },
+  {
+   "en": "A relief in King Nyuserre’s sun temple shows the oldest known beekeeping: workers blowing smoke into stacked clay hives and sealing honey into jars.",
+   "es": "Un relieve del templo solar del rey Niuserra muestra la apicultura más antigua que se conoce: trabajadores que echan humo en colmenas de barro apiladas y guardan la miel en jarras.",
+   "where": [
+    "src/learn/tours.ts:942"
    ]
   },
   {
@@ -1939,7 +1960,7 @@
    "en": "A small icy moon that shoots jets of water vapour from cracks near its south pole, the \"tiger stripes\", from an ocean below.",
    "es": "Una pequeña luna de hielo que lanza chorros de vapor de agua desde grietas cerca de su polo sur, las «rayas de tigre», desde un océano interior.",
    "where": [
-    "src/learn/tours.ts:935"
+    "src/learn/tours.ts:973"
    ]
   },
   {
@@ -1967,7 +1988,7 @@
    "en": "A spot on the Moon or Mars: which mission landed there?",
    "es": "Un punto en la Luna o en Marte: ¿qué misión aterrizó allí?",
    "where": [
-    "src/learn/learn.ts:465"
+    "src/learn/learn.ts:488"
    ]
   },
   {
@@ -2136,7 +2157,7 @@
    "en": "A vast cloud where stars are being born, about 7,500 light-years away and four times wider than the Orion Nebula. Inside it Eta Carinae, a pair of huge stars, flared in the 1840s to become the second-brightest star in the sky.",
    "es": "Una enorme nube donde nacen estrellas, a unos 7500 años luz y cuatro veces más ancha que la Nebulosa de Orión. En ella, Eta Carinae, una pareja de estrellas enormes, se encendió en la década de 1840 hasta ser la segunda estrella más brillante del cielo.",
    "where": [
-    "src/learn/tours.ts:969"
+    "src/learn/tours.ts:1007"
    ]
   },
   {
@@ -2178,7 +2199,7 @@
    "en": "A weak link",
    "es": "Una relación débil",
    "where": [
-    "src/learn/learn.ts:2535"
+    "src/learn/learn.ts:2568"
    ]
   },
   {
@@ -2220,7 +2241,7 @@
    "en": "A word or a few letters in one of the world’s scripts: which script is it?",
    "es": "Una palabra o unas letras en una de las escrituras del mundo: ¿cuál es?",
    "where": [
-    "src/learn/learn.ts:444"
+    "src/learn/learn.ts:467"
    ]
   },
   {
@@ -2255,8 +2276,8 @@
    "en": "A year of blossoms",
    "es": "Un año de floraciones",
    "where": [
-    "src/learn/tours.ts:1015",
-    "src/learn/tours.ts:1016"
+    "src/learn/tours.ts:1053",
+    "src/learn/tours.ts:1054"
    ]
   },
   {
@@ -2277,7 +2298,7 @@
    "en": "AD {0}",
    "es": "{0} d. C.",
    "where": [
-    "src/layers/breeds-data.ts:73",
+    "src/layers/breeds-data.ts:114",
     "src/layers/packs/heritage.ts:395",
     "src/then/filters.ts:14"
    ]
@@ -2302,6 +2323,13 @@
    "es": "Abebe Bikila corrió descalzo el maratón, con llegada de noche junto al Arco de Constantino, y fue el primer campeón olímpico de Etiopía.",
    "where": [
     "src/learn/tours.ts:464"
+   ]
+  },
+  {
+   "en": "Abilene, 1867",
+   "es": "Abilene, 1867",
+   "where": [
+    "src/learn/tours.ts:931"
    ]
   },
   {
@@ -2618,7 +2646,7 @@
    "en": "Above Sagittarius the Milky Way is brightest and widest: we are looking toward the centre of our galaxy, about 27,000 light-years away and hidden by dust. It holds a black hole of 4 million Suns.",
    "es": "Sobre Sagitario la Vía Láctea es más brillante y ancha: miramos hacia el centro de nuestra galaxia, a unos 27 000 años luz y oculto por el polvo. Allí hay un agujero negro de 4 millones de soles.",
    "where": [
-    "src/learn/tours.ts:972"
+    "src/learn/tours.ts:1010"
    ]
   },
   {
@@ -2633,6 +2661,13 @@
    "es": "Por encima del límite de Armstrong: el agua hierve a la temperatura del cuerpo, así que solo un traje presurizado o una cabina sellada te mantienen con vida.",
    "where": [
     "src/air/model.ts:90"
+   ]
+  },
+  {
+   "en": "Abu Gurob, about 2400 BC",
+   "es": "Abu Gurob, hacia 2400 a. C.",
+   "where": [
+    "src/learn/tours.ts:942"
    ]
   },
   {
@@ -2667,7 +2702,7 @@
    "en": "Abyss (4 000–6 000 m)",
    "es": "Abismo (4 000–6 000 m)",
    "where": [
-    "src/learn/learn.ts:1604"
+    "src/learn/learn.ts:1632"
    ]
   },
   {
@@ -2709,7 +2744,7 @@
    "en": "Across the countries of the world, how are these two linked?",
    "es": "En los países del mundo, ¿cómo se relacionan estos dos?",
    "where": [
-    "src/learn/learn.ts:2561"
+    "src/learn/learn.ts:2594"
    ]
   },
   {
@@ -2893,7 +2928,21 @@
    "en": "African buffalo live in herds of hundreds, sometimes thousands, and defend each other against lions. South Africa’s Kruger National Park has tens of thousands of them.",
    "es": "Los búfalos africanos viven en manadas de cientos, a veces miles, y se defienden juntos de los leones. El Parque Nacional Kruger, en Sudáfrica, tiene decenas de miles.",
    "where": [
-    "src/learn/tours.ts:981"
+    "src/learn/tours.ts:1019"
+   ]
+  },
+  {
+   "en": "African cattle",
+   "es": "Ganado africano",
+   "where": [
+    "src/layers/breeds-data.ts:65"
+   ]
+  },
+  {
+   "en": "African swine fever, out of Africa and across Russia, was confirmed near this city. Within a year China, home to half the world’s pigs, had lost about a quarter of them.",
+   "es": "La peste porcina africana, salida de África y llegada a través de Rusia, se confirmó cerca de esta ciudad. En un año, China, que tenía la mitad de los cerdos del mundo, había perdido cerca de una cuarta parte.",
+   "where": [
+    "src/learn/tours.ts:955"
    ]
   },
   {
@@ -2936,6 +2985,13 @@
    "es": "Desde 1922 llegaron de Turquía más de un millón de refugiados griegos, y muchos se instalaron en torno a Atenas, en barrios nuevos como Nea Smirni, «Nueva Esmirna». Con sus recetas trajeron la música rebética.",
    "where": [
     "src/learn/tours.ts:206"
+   ]
+  },
+  {
+   "en": "After 1990 Mongolia’s goats rose from about 5 million to nearly 20 million, for cashmere. Overgrazed pastures and the dzud winter of 2009–2010, which killed millions of animals, showed the cost.",
+   "es": "Después de 1990, las cabras de Mongolia pasaron de unos 5 millones a casi 20 millones, por el cachemir. Los pastos sobreexplotados y el dzud, el invierno de 2009–2010 que mató a millones de animales, mostraron el precio.",
+   "where": [
+    "src/learn/tours.ts:934"
    ]
   },
   {
@@ -3012,14 +3068,14 @@
    "en": "After the first rains, thousands of leafless guayacán trees near Mangahurco flower at once in bright yellow. The show lasts about a week, so the date is never certain.",
    "es": "Tras las primeras lluvias, miles de guayacanes sin hojas cerca de Mangahurco florecen a la vez de amarillo intenso. El espectáculo dura una semana, así que la fecha nunca es segura.",
    "where": [
-    "src/learn/tours.ts:1017"
+    "src/learn/tours.ts:1055"
    ]
   },
   {
    "en": "After the monsoon, a bare rocky plateau in India’s Western Ghats bursts into carpets of pink, purple and yellow flowers, many found nowhere else.",
    "es": "Tras el monzón, una meseta rocosa de los Ghats Occidentales de la India se cubre de alfombras de flores rosadas, moradas y amarillas, muchas únicas en el mundo.",
    "where": [
-    "src/learn/tours.ts:1025"
+    "src/learn/tours.ts:1063"
    ]
   },
   {
@@ -3190,6 +3246,13 @@
    ]
   },
   {
+   "en": "Alfonso X united the sheep owners of Castile in the Mesta. Its flocks walked hundreds of kilometres between summer and winter pastures and became the Merinos, whose fine wool made Spain rich.",
+   "es": "Alfonso X reunió a los dueños de ovejas de Castilla en la Mesta. Sus rebaños recorrían cientos de kilómetros entre los pastos de verano y los de invierno, y de ellos salieron los merinos, cuya lana fina enriqueció a España.",
+   "where": [
+    "src/learn/tours.ts:927"
+   ]
+  },
+  {
    "en": "Algebra, 820",
    "es": "El álgebra, 820",
    "where": [
@@ -3250,7 +3313,7 @@
    "en": "All animals",
    "es": "Todos los animales",
    "where": [
-    "src/layers/packs/breeds.ts:262",
+    "src/layers/packs/breeds.ts:286",
     "src/layers/packs/wild.ts:178",
     "src/layers/packs/wild.ts:212"
    ]
@@ -3367,7 +3430,7 @@
    "en": "All of them",
    "es": "Todos",
    "where": [
-    "src/learn/learn.ts:732"
+    "src/learn/learn.ts:755"
    ]
   },
   {
@@ -3568,7 +3631,7 @@
    "en": "Almost all of the Earth’s gold sank to its core. Mines work the little left near the surface: South Africa’s Witwatersrand basin has given more than anywhere else. Today China, Russia and Australia mine the most.",
    "es": "Casi todo el oro de la Tierra se hundió hasta su núcleo. Las minas explotan lo poco que quedó cerca de la superficie: la cuenca de Witwatersrand, en Sudáfrica, es la que más oro ha dado. Hoy China, Rusia y Australia son los mayores productores.",
    "where": [
-    "src/learn/tours.ts:962"
+    "src/learn/tours.ts:1000"
    ]
   },
   {
@@ -3804,7 +3867,7 @@
    "en": "An animal of the sea: does it live in the sunlit zone, the twilight, the midnight zone, the abyss or the trenches?",
    "es": "Un animal del mar: ¿vive en la zona iluminada, la penumbra, la zona de medianoche, el abismo o las fosas?",
    "where": [
-    "src/learn/learn.ts:458"
+    "src/learn/learn.ts:481"
    ]
   },
   {
@@ -3987,8 +4050,8 @@
    "en": "Animal",
    "es": "Animal",
    "where": [
-    "src/layers/packs/breeds.ts:261",
-    "src/layers/packs/breeds.ts:354",
+    "src/layers/packs/breeds.ts:285",
+    "src/layers/packs/breeds.ts:382",
     "src/layers/packs/fauna.ts:185"
    ]
   },
@@ -4031,7 +4094,7 @@
    "en": "Animals of the Amazon",
    "es": "Animales de la Amazonía",
    "where": [
-    "src/learn/tours.ts:985"
+    "src/learn/tours.ts:1023"
    ]
   },
   {
@@ -4053,8 +4116,8 @@
    "es": "Los animales que domesticamos y criamos",
    "where": [
     "src/app/i18n.ts:238",
-    "src/layers/packs/breeds.ts:370",
-    "src/learn/learn.ts:2748",
+    "src/layers/packs/breeds.ts:398",
+    "src/learn/learn.ts:2781",
     "src/modes/stories.ts:207"
    ]
   },
@@ -4146,14 +4209,14 @@
    "en": "Antarctic krill",
    "es": "Kril antártico",
    "where": [
-    "src/learn/tours.ts:999"
+    "src/learn/tours.ts:1037"
    ]
   },
   {
    "en": "Antarctic krill, shrimp-like animals about 6 cm long, live in vast swarms. Whales, seals, penguins and fish all depend on them.",
    "es": "El kril antártico, unos animalitos parecidos a camarones de unos 6 cm, vive en enormes enjambres. Ballenas, focas, pingüinos y peces dependen de él.",
    "where": [
-    "src/learn/tours.ts:999"
+    "src/learn/tours.ts:1037"
    ]
   },
   {
@@ -4280,35 +4343,35 @@
    "en": "Apollo 11, 1969",
    "es": "Apolo 11, 1969",
    "where": [
-    "src/learn/tours.ts:944"
+    "src/learn/tours.ts:982"
    ]
   },
   {
    "en": "Apollo 12 landed a short walk from Surveyor 3, a robot that had arrived two and a half years before, and brought pieces of it home.",
    "es": "El Apolo 12 alunizó a poca distancia de la Surveyor 3, un robot que había llegado dos años y medio antes, y trajo piezas de ella a casa.",
    "where": [
-    "src/learn/tours.ts:945"
+    "src/learn/tours.ts:983"
    ]
   },
   {
    "en": "Apollo 12, 1969",
    "es": "Apolo 12, 1969",
    "where": [
-    "src/learn/tours.ts:945"
+    "src/learn/tours.ts:983"
    ]
   },
   {
    "en": "Apollo 15, 1971",
    "es": "Apolo 15, 1971",
    "where": [
-    "src/learn/tours.ts:947"
+    "src/learn/tours.ts:985"
    ]
   },
   {
    "en": "Apollo 17, 1972",
    "es": "Apolo 17, 1972",
    "where": [
-    "src/learn/tours.ts:948"
+    "src/learn/tours.ts:986"
    ]
   },
   {
@@ -4357,7 +4420,7 @@
    "en": "April · cherry blossom in Kyoto",
    "es": "Abril · cerezos en flor en Kioto",
    "where": [
-    "src/learn/tours.ts:1020"
+    "src/learn/tours.ts:1058"
    ]
   },
   {
@@ -4702,7 +4765,7 @@
    "en": "Art expert! 🎨",
    "es": "¡Experto en arte! 🎨",
    "where": [
-    "src/learn/learn.ts:2249"
+    "src/learn/learn.ts:2282"
    ]
   },
   {
@@ -4724,7 +4787,7 @@
    "es": "Arte del mundo",
    "where": [
     "src/app/i18n.ts:262",
-    "src/learn/learn.ts:2748",
+    "src/learn/learn.ts:2781",
     "src/modes/stories.ts:215"
    ]
   },
@@ -4795,7 +4858,7 @@
    "en": "As the snow melts, Europe’s largest high-alpine meadow, the Alpe di Siusi, fills with gentians, orchids and alpine roses.",
    "es": "Con el deshielo, la mayor pradera alpina de Europa, el Alpe di Siusi, se llena de gencianas, orquídeas y rosas alpinas.",
    "where": [
-    "src/learn/tours.ts:1022"
+    "src/learn/tours.ts:1060"
    ]
   },
   {
@@ -5130,7 +5193,7 @@
    "en": "At the clay licks of Peru’s Tambopata reserve, macaws and parrots gather in the morning to eat clay from the riverbanks.",
    "es": "En las colpas de la reserva de Tambopata, en Perú, guacamayos y loros se reúnen por la mañana para comer arcilla de las orillas del río.",
    "where": [
-    "src/learn/tours.ts:989"
+    "src/learn/tours.ts:1027"
    ]
   },
   {
@@ -5265,7 +5328,7 @@
    "en": "August · the Valley of Flowers",
    "es": "Agosto · el Valle de las Flores",
    "where": [
-    "src/learn/tours.ts:1024"
+    "src/learn/tours.ts:1062"
    ]
   },
   {
@@ -5453,7 +5516,7 @@
    "en": "BC",
    "es": "a. C.",
    "where": [
-    "src/learn/learn.ts:3061",
+    "src/learn/learn.ts:3094",
     "src/space/orrery.ts:55"
    ]
   },
@@ -5543,7 +5606,7 @@
    "es": "Volver al concurso",
    "where": [
     "src/addons/player.ts:215",
-    "src/learn/learn.ts:1953"
+    "src/learn/learn.ts:1986"
    ]
   },
   {
@@ -5640,6 +5703,13 @@
    "es": "Equilibrado: los más conocidos primero, uno menos conocido cada cuatro",
    "where": [
     "src/master/master.ts:77"
+   ]
+  },
+  {
+   "en": "Ban Non Wat, about 1650 BC",
+   "es": "Ban Non Wat, hacia 1650 a. C.",
+   "where": [
+    "src/learn/tours.ts:943"
    ]
   },
   {
@@ -5868,6 +5938,13 @@
    "es": "Los frijoles trepan por los tallos del maíz y abonan el suelo, y las hojas de la calabaza frenan las malas hierbas. El maíz alimentó a Cahokia, la mayor ciudad al norte de México.",
    "where": [
     "src/learn/tours.ts:397"
+   ]
+  },
+  {
+   "en": "Beef cattle",
+   "es": "Ganado de carne",
+   "where": [
+    "src/layers/breeds-data.ts:59"
    ]
   },
   {
@@ -6157,7 +6234,7 @@
    "en": "Beside it, the two bright “pointers” of Centaurus lead the eye to the Cross. The brighter, Alpha Centauri, is the nearest star system to the Sun, 4.4 light-years away.",
    "es": "A su lado, los dos «punteros» brillantes del Centauro guían la vista hasta la Cruz. El más brillante, Alfa Centauri, es el sistema estelar más cercano al Sol, a 4,4 años luz.",
    "where": [
-    "src/learn/tours.ts:967"
+    "src/learn/tours.ts:1005"
    ]
   },
   {
@@ -6165,8 +6242,8 @@
    "es": "Récord",
    "where": [
     "src/addons/learn.ts:70",
-    "src/learn/learn.ts:494",
-    "src/learn/learn.ts:729",
+    "src/learn/learn.ts:517",
+    "src/learn/learn.ts:752",
     "src/play/hop.ts:115",
     "src/play/hop.ts:122"
    ]
@@ -6298,7 +6375,7 @@
    "en": "Betelgeuse, Orion’s red shoulder, is a supergiant star. Within the next 100,000 years or so it will collapse and explode as a supernova, scattering the elements it has made.",
    "es": "Betelgeuse, el hombro rojo de Orión, es una estrella supergigante. En los próximos 100 000 años, más o menos, colapsará y estallará como supernova, y esparcirá los elementos que formó.",
    "where": [
-    "src/learn/tours.ts:957"
+    "src/learn/tours.ts:995"
    ]
   },
   {
@@ -6326,7 +6403,7 @@
    "en": "Beyond Earth",
    "es": "Más allá de la Tierra",
    "where": [
-    "src/learn/learn.ts:2748",
+    "src/learn/learn.ts:2781",
     "src/space/space.ts:189"
    ]
   },
@@ -6334,7 +6411,7 @@
    "en": "Beyond Neptune, dwarf planets such as Eris and Makemake take centuries to go round the Sun, and Halley’s Comet swings in every 76 years or so.",
    "es": "Más allá de Neptuno, planetas enanos como Eris y Makemake tardan siglos en dar la vuelta al Sol, y el cometa Halley vuelve cada 76 años más o menos.",
    "where": [
-    "src/learn/tours.ts:939"
+    "src/learn/tours.ts:977"
    ]
   },
   {
@@ -6364,6 +6441,13 @@
    "es": "Grandes ciudades",
    "where": [
     "src/master/master.ts:52"
+   ]
+  },
+  {
+   "en": "Big, feathery fowl from Shanghai set off a craze, “hen fever”. The Zoological Gardens held the first poultry show, and a single bird could sell for more than a labourer earned in a year.",
+   "es": "Unas aves grandes y emplumadas de Shanghái desataron una locura, la «fiebre de las gallinas». El Jardín Zoológico organizó la primera exposición avícola, y un solo ejemplar podía venderse por más de lo que un jornalero ganaba en un año.",
+   "where": [
+    "src/learn/tours.ts:950"
    ]
   },
   {
@@ -6476,7 +6560,7 @@
    "en": "Blossoms frame temples, canals and wooden streets, usually peaking in the first days of April. People gather under the trees to watch them, a custom called hanami.",
    "es": "Las flores enmarcan templos, canales y calles de madera, y suelen llegar al máximo a principios de abril. La gente se reúne bajo los árboles para contemplarlas, una costumbre llamada hanami.",
    "where": [
-    "src/learn/tours.ts:1020"
+    "src/learn/tours.ts:1058"
    ]
   },
   {
@@ -6511,7 +6595,7 @@
    "en": "Books and studies",
    "es": "Libros y estudios",
    "where": [
-    "src/layers/packs/breeds.ts:229"
+    "src/layers/packs/breeds.ts:253"
    ]
   },
   {
@@ -6519,7 +6603,7 @@
    "es": "Libros y escritores",
    "where": [
     "src/app/i18n.ts:259",
-    "src/learn/learn.ts:2748",
+    "src/learn/learn.ts:2781",
     "src/modes/stories.ts:214"
    ]
   },
@@ -6534,7 +6618,7 @@
    "en": "Bookworm! 📚",
    "es": "¡Ratón de biblioteca! 📚",
    "where": [
-    "src/learn/learn.ts:2249"
+    "src/learn/learn.ts:2282"
    ]
   },
   {
@@ -6650,7 +6734,7 @@
    "en": "Born in the stars",
    "es": "Nacidos de las estrellas",
    "where": [
-    "src/learn/tours.ts:952"
+    "src/learn/tours.ts:990"
    ]
   },
   {
@@ -6777,7 +6861,7 @@
    "en": "Botswana has more elephants than any other country, about 130,000, many of them along the Chobe River and in the Okavango Delta.",
    "es": "Botsuana tiene más elefantes que ningún otro país, unos 130 000, muchos a lo largo del río Chobe y en el delta del Okavango.",
    "where": [
-    "src/learn/tours.ts:980"
+    "src/learn/tours.ts:1018"
    ]
   },
   {
@@ -6862,14 +6946,14 @@
    "en": "Bred for: {0}",
    "es": "Criada para: {0}",
    "where": [
-    "src/learn/learn.ts:2157"
+    "src/learn/learn.ts:2190"
    ]
   },
   {
    "en": "Breeders and scientists",
    "es": "Criadores y científicos",
    "where": [
-    "src/layers/packs/breeds.ts:227"
+    "src/layers/packs/breeds.ts:251"
    ]
   },
   {
@@ -6883,7 +6967,7 @@
    "en": "Breeds and animals",
    "es": "Razas y animales",
    "where": [
-    "src/layers/packs/breeds.ts:226"
+    "src/layers/packs/breeds.ts:250"
    ]
   },
   {
@@ -7061,7 +7145,7 @@
    "en": "Buffalo · Kruger",
    "es": "Búfalo · Kruger",
    "where": [
-    "src/learn/tours.ts:981"
+    "src/learn/tours.ts:1019"
    ]
   },
   {
@@ -7168,7 +7252,7 @@
    "en": "Business whiz! 💼",
    "es": "¡Experto en empresas! 💼",
    "where": [
-    "src/learn/learn.ts:2249"
+    "src/learn/learn.ts:2282"
    ]
   },
   {
@@ -7184,7 +7268,7 @@
    "where": [
     "src/addons/filters.ts:254",
     "src/artguide/cards.ts:42",
-    "src/layers/packs/breeds.ts:358",
+    "src/layers/packs/breeds.ts:386",
     "src/layers/packs/heritage.ts:719"
    ]
   },
@@ -7396,7 +7480,7 @@
    "en": "California grows most of the world’s almonds, and from mid-February its Central Valley orchards become a sea of white blossom.",
    "es": "California produce la mayoría de las almendras del mundo, y desde mediados de febrero los huertos del Valle Central se vuelven un mar de flores blancas.",
    "where": [
-    "src/learn/tours.ts:1018"
+    "src/learn/tours.ts:1056"
    ]
   },
   {
@@ -7539,7 +7623,7 @@
     "src/app/i18n.ts:53",
     "src/fill/fill.ts:46",
     "src/fill/states.ts:27",
-    "src/learn/learn.ts:418",
+    "src/learn/learn.ts:438",
     "src/master/master.ts:46"
    ]
   },
@@ -7596,7 +7680,7 @@
    "en": "Carbon from dying small stars",
    "es": "Carbono de estrellas pequeñas al morir",
    "where": [
-    "src/learn/tours.ts:955"
+    "src/learn/tours.ts:993"
    ]
   },
   {
@@ -7642,6 +7726,13 @@
    ]
   },
   {
+   "en": "Castile, 1273",
+   "es": "Castilla, 1273",
+   "where": [
+    "src/learn/tours.ts:927"
+   ]
+  },
+  {
    "en": "Casualties",
    "es": "Bajas",
    "where": [
@@ -7680,6 +7771,20 @@
    ]
   },
   {
+   "en": "Cattle breeds",
+   "es": "Razas de ganado vacuno",
+   "where": [
+    "src/layers/packs/breeds.ts:214"
+   ]
+  },
+  {
+   "en": "Cattle breeds: where each began",
+   "es": "Razas de ganado vacuno: dónde empezó cada una",
+   "where": [
+    "src/modes/stories.ts:574"
+   ]
+  },
+  {
    "en": "Cavalry officers who had read about the game played in India brought polo to England in 1869. The Hurlingham Club in London drew up the rules that most of the world took up.",
    "es": "Oficiales de caballería que habían leído sobre el juego que se jugaba en la India llevaron el polo a Inglaterra en 1869. El Hurlingham Club de Londres redactó las reglas que adoptó casi todo el mundo.",
    "where": [
@@ -7715,6 +7820,13 @@
    ]
   },
   {
+   "en": "Cecile Steele raised 500 chicks just for meat and sold them at a profit. Within years, broiler farms spread across Delmarva and the American South.",
+   "es": "Cecile Steele crió 500 pollitos solo para carne y los vendió con ganancia. En pocos años, las granjas de pollos de engorde se extendieron por Delmarva y el sur de Estados Unidos.",
+   "where": [
+    "src/learn/tours.ts:953"
+   ]
+  },
+  {
    "en": "Cenozoic",
    "es": "Cenozoico",
    "where": [
@@ -7736,6 +7848,13 @@
    ]
   },
   {
+   "en": "Central City, 1962",
+   "es": "Central City, 1962",
+   "where": [
+    "src/learn/tours.ts:933"
+   ]
+  },
+  {
    "en": "Centre it in the finder.",
    "es": "Céntrala en el buscador.",
    "where": [
@@ -7753,7 +7872,7 @@
    "en": "Ceres",
    "es": "Ceres",
    "where": [
-    "src/learn/tours.ts:928",
+    "src/learn/tours.ts:966",
     "src/space/orrery.ts:20",
     "src/space/worlds.ts:105"
    ]
@@ -7939,8 +8058,8 @@
    "en": "Check",
    "es": "Comprobar",
    "where": [
-    "src/learn/learn.ts:1685",
-    "src/learn/learn.ts:2375",
+    "src/learn/learn.ts:1713",
+    "src/learn/learn.ts:2408",
     "src/master/master.ts:792",
     "src/onmap/onmap.ts:407"
    ]
@@ -7970,7 +8089,7 @@
    "en": "Cherry blossom in Kyoto, the wildebeest crossing the Mara…: pick the best month to see it.",
    "es": "Los cerezos en flor de Kioto, los ñus cruzando el Mara…: elige el mejor mes para verlo.",
    "where": [
-    "src/learn/learn.ts:456"
+    "src/learn/learn.ts:479"
    ]
   },
   {
@@ -7978,6 +8097,13 @@
    "es": "Chichén Itzá",
    "where": [
     "src/learn/tours.ts:748"
+   ]
+  },
+  {
+   "en": "Chickens come from the red junglefowl of Southeast Asia’s forests. The oldest sure bones of tame chickens, from this Thai village, are only about 3,600 years old, far younger than once thought.",
+   "es": "Las gallinas vienen del gallo bankiva de los bosques del Sudeste Asiático. Los huesos seguros más antiguos de gallinas domésticas, de esta aldea tailandesa, tienen solo unos 3600 años, mucho menos de lo que se creía.",
+   "where": [
+    "src/learn/tours.ts:943"
    ]
   },
   {
@@ -8068,7 +8194,7 @@
    "en": "Chosen by Wikipedia",
    "es": "Elegidos por Wikipedia",
    "where": [
-    "src/learn/learn.ts:3049"
+    "src/learn/learn.ts:3082"
    ]
   },
   {
@@ -8139,7 +8265,7 @@
    "en": "Cities through time",
    "es": "Ciudades a través del tiempo",
    "where": [
-    "src/learn/learn.ts:2748"
+    "src/learn/learn.ts:2781"
    ]
   },
   {
@@ -8336,7 +8462,7 @@
    "en": "Close and go back to the list",
    "es": "Cerrar y volver a la lista",
    "where": [
-    "src/modes/stories.ts:1686"
+    "src/modes/stories.ts:1689"
    ]
   },
   {
@@ -8484,7 +8610,7 @@
    "en": "Clubs, shows and events",
    "es": "Clubes, exposiciones y sucesos",
    "where": [
-    "src/layers/packs/breeds.ts:228"
+    "src/layers/packs/breeds.ts:252"
    ]
   },
   {
@@ -8673,6 +8799,13 @@
    ]
   },
   {
+   "en": "Columbus’s settlers bought eight sows here on their way to Hispaniola. With few rivals, their offspring soon ran wild across the Caribbean.",
+   "es": "Los colonos de Colón compraron aquí ocho cerdas camino de La Española. Casi sin competidores, sus crías pronto se volvieron salvajes en todo el Caribe.",
+   "where": [
+    "src/learn/tours.ts:947"
+   ]
+  },
+  {
    "en": "Column",
    "es": "Columna",
    "where": [
@@ -8747,7 +8880,7 @@
    "en": "Common",
    "es": "Común",
    "where": [
-    "src/layers/breeds-data.ts:61"
+    "src/layers/breeds-data.ts:102"
    ]
   },
   {
@@ -8755,7 +8888,7 @@
    "es": "Empresas del mundo",
    "where": [
     "src/layers/packs/companies.ts:101",
-    "src/learn/learn.ts:507"
+    "src/learn/learn.ts:530"
    ]
   },
   {
@@ -8866,6 +8999,13 @@
    "es": "Constantinopla, 542",
    "where": [
     "src/learn/tours.ts:634"
+   ]
+  },
+  {
+   "en": "Constantinople, about 552",
+   "es": "Constantinopla, hacia 552",
+   "where": [
+    "src/learn/tours.ts:946"
    ]
   },
   {
@@ -8997,7 +9137,7 @@
    "en": "Copied: paste it anywhere",
    "es": "Copiado: pégalo donde quieras",
    "where": [
-    "src/learn/learn.ts:1761"
+    "src/learn/learn.ts:1789"
    ]
   },
   {
@@ -9005,7 +9145,7 @@
    "es": "Copiado: pégalo donde quieras.",
    "where": [
     "src/play/hop.ts:391",
-    "src/play/pin.ts:205",
+    "src/play/pin.ts:206",
     "src/then/machine.ts:914"
    ]
   },
@@ -9112,47 +9252,47 @@
    "en": "Correct! ",
    "es": "¡Correcto! ",
    "where": [
-    "src/learn/learn.ts:1082",
-    "src/learn/learn.ts:1089",
-    "src/learn/learn.ts:1164",
-    "src/learn/learn.ts:1169",
-    "src/learn/learn.ts:1924"
+    "src/learn/learn.ts:1110",
+    "src/learn/learn.ts:1117",
+    "src/learn/learn.ts:1192",
+    "src/learn/learn.ts:1197",
+    "src/learn/learn.ts:1957"
    ]
   },
   {
    "en": "Correct! All four in order.",
    "es": "¡Correcto! Los cuatro en orden.",
    "where": [
-    "src/learn/learn.ts:2408"
+    "src/learn/learn.ts:2441"
    ]
   },
   {
    "en": "Correct! It came from: {0}.",
    "es": "¡Correcto! Vino de: {0}.",
    "where": [
-    "src/learn/learn.ts:2105"
+    "src/learn/learn.ts:2138"
    ]
   },
   {
    "en": "Correct! That's {0}.",
    "es": "¡Correcto! Es {0}.",
    "where": [
-    "src/learn/learn.ts:836",
-    "src/learn/learn.ts:2209"
+    "src/learn/learn.ts:859",
+    "src/learn/learn.ts:2242"
    ]
   },
   {
    "en": "Correct! {0} {1}",
    "es": "¡Correcto! {0} {1}",
    "where": [
-    "src/learn/learn.ts:2195"
+    "src/learn/learn.ts:2228"
    ]
   },
   {
    "en": "Correct! {0}.",
    "es": "¡Correcto! {0}.",
    "where": [
-    "src/learn/learn.ts:2131"
+    "src/learn/learn.ts:2164"
    ]
   },
   {
@@ -9175,6 +9315,13 @@
    "es": "Cortés y Moctezuma, 1519",
    "where": [
     "src/learn/tours.ts:153"
+   ]
+  },
+  {
+   "en": "Cortés’s soldiers saw great numbers of turkeys for sale in the markets of the Aztec capital. Shipped to Seville, turkeys reached Italy, France, Germany and England within a generation.",
+   "es": "Los soldados de Cortés vieron gran cantidad de pavos a la venta en los mercados de la capital azteca. Enviados a Sevilla, en una generación llegaron a Italia, Francia, Alemania e Inglaterra.",
+   "where": [
+    "src/learn/tours.ts:948"
    ]
   },
   {
@@ -9388,7 +9535,7 @@
    "en": "Countries, capitals, flags, cities, landmarks and more, learned for good: a little each day",
    "es": "Países, capitales, banderas, ciudades, monumentos y más, aprendidos para siempre: un poco cada día",
    "where": [
-    "src/learn/learn.ts:533"
+    "src/learn/learn.ts:556"
    ]
   },
   {
@@ -9467,6 +9614,13 @@
    "es": "Coventry, 2020",
    "where": [
     "src/learn/tours.ts:652"
+   ]
+  },
+  {
+   "en": "Cows, sheep and goats",
+   "es": "Vacas, ovejas y cabras",
+   "where": [
+    "src/learn/tours.ts:919"
    ]
   },
   {
@@ -9573,6 +9727,13 @@
    "es": "El críquet creció en el sureste de Inglaterra. En 1787 Thomas Lord abrió un campo en Marylebone para el club que se convirtió en el MCC, el guardián de las Leyes del críquet. Lord’s, su tercer campo, sigue siendo su casa.",
    "where": [
     "src/learn/tours.ts:831"
+   ]
+  },
+  {
+   "en": "Criollo cattle and longhorns",
+   "es": "Ganado criollo y cuernilargo",
+   "where": [
+    "src/layers/breeds-data.ts:63"
    ]
   },
   {
@@ -9900,7 +10061,7 @@
    "en": "Daily Pin it",
    "es": "Pon el pin del día",
    "where": [
-    "src/play/pin.ts:141"
+    "src/play/pin.ts:142"
    ]
   },
   {
@@ -9923,9 +10084,9 @@
    "where": [
     "src/features.ts:183",
     "src/features.ts:185",
-    "src/learn/learn.ts:521",
     "src/learn/learn.ts:544",
-    "src/learn/learn.ts:546"
+    "src/learn/learn.ts:567",
+    "src/learn/learn.ts:569"
    ]
   },
   {
@@ -9963,6 +10124,27 @@
     "src/play/hop.ts:109",
     "src/play/hop.ts:380",
     "src/play/hop.ts:402"
+   ]
+  },
+  {
+   "en": "Dairy cattle",
+   "es": "Vacas lecheras",
+   "where": [
+    "src/layers/breeds-data.ts:58"
+   ]
+  },
+  {
+   "en": "Dairy goats",
+   "es": "Cabras lecheras",
+   "where": [
+    "src/layers/breeds-data.ts:80"
+   ]
+  },
+  {
+   "en": "Dairy sheep",
+   "es": "Ovejas lecheras",
+   "where": [
+    "src/layers/breeds-data.ts:78"
    ]
   },
   {
@@ -10067,7 +10249,7 @@
    "en": "Data master! 📊",
    "es": "¡Maestro de los datos! 📊",
    "where": [
-    "src/learn/learn.ts:2249"
+    "src/learn/learn.ts:2282"
    ]
   },
   {
@@ -10252,7 +10434,7 @@
    "en": "December · New Zealand’s Christmas tree",
    "es": "Diciembre · el árbol de Navidad de Nueva Zelanda",
    "where": [
-    "src/learn/tours.ts:1028"
+    "src/learn/tours.ts:1066"
    ]
   },
   {
@@ -10287,14 +10469,14 @@
    "en": "Deep digger! ⛏️",
    "es": "¡Gran excavador! ⛏️",
    "where": [
-    "src/learn/learn.ts:2249"
+    "src/learn/learn.ts:2282"
    ]
   },
   {
    "en": "Deep in the mossy forests of Yakushima, Japan’s greatest cedar has a trunk 16 m around. Estimates of its age run from about 2,000 to over 7,000 years.",
    "es": "En lo profundo de los bosques musgosos de Yakushima, el mayor cedro de Japón tiene un tronco de 16 m de contorno. Los cálculos de su edad van de unos 2000 a más de 7000 años.",
    "where": [
-    "src/learn/tours.ts:1011"
+    "src/learn/tours.ts:1049"
    ]
   },
   {
@@ -10710,7 +10892,7 @@
    "en": "Disaster expert! 🌋",
    "es": "¡Experto en desastres! 🌋",
    "where": [
-    "src/learn/learn.ts:2249"
+    "src/learn/learn.ts:2282"
    ]
   },
   {
@@ -10734,7 +10916,7 @@
    "en": "Disease detective! 🔬",
    "es": "¡Detective de epidemias! 🔬",
    "where": [
-    "src/learn/learn.ts:2249"
+    "src/learn/learn.ts:2282"
    ]
   },
   {
@@ -10755,7 +10937,14 @@
    "en": "Dishes of the world",
    "es": "Platos del mundo",
    "where": [
-    "src/learn/learn.ts:426"
+    "src/learn/learn.ts:446"
+   ]
+  },
+  {
+   "en": "Dishley, 1760",
+   "es": "Dishley, 1760",
+   "where": [
+    "src/learn/tours.ts:929"
    ]
   },
   {
@@ -10814,14 +11003,14 @@
    "en": "Do two facts about countries go together? Guess, then see the scatter plot.",
    "es": "¿Van juntos dos datos de los países? Adivina y luego mira el diagrama de dispersión.",
    "where": [
-    "src/learn/learn.ts:468"
+    "src/learn/learn.ts:491"
    ]
   },
   {
    "en": "Dog breeds",
    "es": "Razas de perros",
    "where": [
-    "src/layers/packs/breeds.ts:214"
+    "src/layers/packs/breeds.ts:238"
    ]
   },
   {
@@ -10836,7 +11025,7 @@
    "en": "Dog expert! 🐕",
    "es": "¡Experto en perros! 🐕",
    "where": [
-    "src/learn/learn.ts:2249"
+    "src/learn/learn.ts:2282"
    ]
   },
   {
@@ -10867,8 +11056,8 @@
     "src/addons/player.ts:174",
     "src/fill/fill.ts:884",
     "src/fill/states.ts:554",
-    "src/learn/learn.ts:523",
-    "src/learn/learn.ts:545"
+    "src/learn/learn.ts:546",
+    "src/learn/learn.ts:568"
    ]
   },
   {
@@ -10954,7 +11143,7 @@
    "en": "Down to the core",
    "es": "Hasta el núcleo",
    "where": [
-    "src/learn/learn.ts:455"
+    "src/learn/learn.ts:478"
    ]
   },
   {
@@ -11025,7 +11214,7 @@
    "en": "Drag the sky to look around it.",
    "es": "Arrastra el cielo para mirar alrededor.",
    "where": [
-    "src/learn/learn.ts:1140"
+    "src/learn/learn.ts:1168"
    ]
   },
   {
@@ -11127,6 +11316,13 @@
    ]
   },
   {
+   "en": "Dual-purpose and draught cattle",
+   "es": "Ganado de doble propósito y de tiro",
+   "where": [
+    "src/layers/breeds-data.ts:60"
+   ]
+  },
+  {
    "en": "Dubai, 2010",
    "es": "Dubái, 2010",
    "where": [
@@ -11138,6 +11334,13 @@
    "es": "Dublín, 16 de junio de 1904",
    "where": [
     "src/learn/tours.ts:692"
+   ]
+  },
+  {
+   "en": "Ducks",
+   "es": "Patos",
+   "where": [
+    "src/layers/breeds-data.ts:92"
    ]
   },
   {
@@ -11225,7 +11428,7 @@
    "en": "Each colour is a state, an empire or a people of the time. Their names appear when you answer.",
    "es": "Cada color es un Estado, un imperio o un pueblo de la época. Sus nombres aparecen cuando respondes.",
    "where": [
-    "src/learn/learn.ts:2457"
+    "src/learn/learn.ts:2490"
    ]
   },
   {
@@ -11666,7 +11869,7 @@
    "en": "Eight planets, their moons, dwarf planets and comets all circle the Sun, the inner ones fast and the outer ones slowly. Tap any of them for its facts.",
    "es": "Ocho planetas, sus lunas, planetas enanos y cometas giran alrededor del Sol, los de dentro deprisa y los de fuera despacio. Toca cualquiera para ver sus datos.",
    "where": [
-    "src/learn/tours.ts:922"
+    "src/learn/tours.ts:960"
    ]
   },
   {
@@ -11674,8 +11877,15 @@
    "es": "Ocho preguntas, las mismas para todos hoy",
    "where": [
     "src/features.ts:185",
-    "src/learn/learn.ts:524",
-    "src/learn/learn.ts:545"
+    "src/learn/learn.ts:547",
+    "src/learn/learn.ts:568"
+   ]
+  },
+  {
+   "en": "El Mirador, about 300 BC",
+   "es": "El Mirador, hacia 300 a. C.",
+   "where": [
+    "src/learn/tours.ts:945"
    ]
   },
   {
@@ -11703,7 +11913,7 @@
    "en": "Elephant · Chobe",
    "es": "Elefante · Chobe",
    "where": [
-    "src/learn/tours.ts:980"
+    "src/learn/tours.ts:1018"
    ]
   },
   {
@@ -11787,14 +11997,14 @@
    "en": "Emperor penguin",
    "es": "Pingüino emperador",
    "where": [
-    "src/learn/tours.ts:998"
+    "src/learn/tours.ts:1036"
    ]
   },
   {
    "en": "Emperor penguins breed on the sea ice in the dark Antarctic winter. While the females feed at sea, each male keeps the egg warm on his feet for about two months.",
    "es": "Los pingüinos emperador crían sobre el hielo marino en el oscuro invierno antártico. Mientras las hembras se alimentan en el mar, cada macho mantiene el huevo caliente sobre sus patas durante unos dos meses.",
    "where": [
-    "src/learn/tours.ts:998"
+    "src/learn/tours.ts:1036"
    ]
   },
   {
@@ -11829,7 +12039,7 @@
    "en": "Enceladus",
    "es": "Encélado",
    "where": [
-    "src/learn/tours.ts:935",
+    "src/learn/tours.ts:973",
     "src/space/worlds.ts:149"
    ]
   },
@@ -12127,7 +12337,7 @@
    "en": "Europa",
    "es": "Europa",
    "where": [
-    "src/learn/tours.ts:931",
+    "src/learn/tours.ts:969",
     "src/sky/tonight.ts:63",
     "src/space/worlds.ts:125"
    ]
@@ -12176,7 +12386,7 @@
    "en": "Events from Wikipedia (CC BY-SA).",
    "es": "Acontecimientos de Wikipedia (CC BY-SA).",
    "where": [
-    "src/learn/learn.ts:3114"
+    "src/learn/learn.ts:3147"
    ]
   },
   {
@@ -12225,7 +12435,7 @@
    "en": "Every autumn polar bears gather near Churchill, in Canada, waiting for Hudson Bay to freeze so they can hunt seals on the ice.",
    "es": "Cada otoño los osos polares se reúnen cerca de Churchill, en Canadá, esperando a que la bahía de Hudson se congele para cazar focas sobre el hielo.",
    "where": [
-    "src/learn/tours.ts:995"
+    "src/learn/tours.ts:1033"
    ]
   },
   {
@@ -12358,7 +12568,7 @@
    "en": "Every crewed landing was on the side of the Moon that faces us, so the astronauts could talk to Earth. Tap a marker for its mission.",
    "es": "Todos los alunizajes tripulados fueron en la cara de la Luna que mira hacia nosotros, para poder hablar con la Tierra. Toca un marcador para ver su misión.",
    "where": [
-    "src/learn/tours.ts:942"
+    "src/learn/tours.ts:980"
    ]
   },
   {
@@ -12463,7 +12673,7 @@
    "en": "Everything",
    "es": "Todo",
    "where": [
-    "src/layers/packs/breeds.ts:266",
+    "src/layers/packs/breeds.ts:290",
     "src/layers/packs/heritage.ts:633",
     "src/layers/packs/inside.ts:492",
     "src/onmap/onmap.ts:43"
@@ -12788,6 +12998,34 @@
    ]
   },
   {
+   "en": "Farm animals: where each breed began",
+   "es": "Animales de granja: dónde empezó cada raza",
+   "where": [
+    "src/play/pin.ts:31"
+   ]
+  },
+  {
+   "en": "Farm expert! 🚜",
+   "es": "¡Experto en la granja! 🚜",
+   "where": [
+    "src/learn/learn.ts:2282"
+   ]
+  },
+  {
+   "en": "Farmers here bred the Senepol, a beef breed with a short, slick coat that bears the heat. In 2022 the United States cleared beef cattle edited to carry its coat gene: breeding for a hotter world.",
+   "es": "Los ganaderos de aquí criaron la senepol, una raza de carne de pelo corto y liso que aguanta el calor. En 2022, Estados Unidos aprobó vacas de carne editadas para llevar su gen del pelo: crianza para un mundo más caliente.",
+   "where": [
+    "src/learn/tours.ts:936"
+   ]
+  },
+  {
+   "en": "Farmers in Poland made clay sieves full of holes. The milk fats left inside are the oldest direct evidence of cheese-making in northern Europe: a way to keep milk for months.",
+   "es": "Unos agricultores de Polonia hicieron coladores de barro llenos de agujeros. Las grasas de leche que quedaron dentro son la prueba directa más antigua de elaboración de queso en el norte de Europa: una forma de guardar la leche durante meses.",
+   "where": [
+    "src/learn/tours.ts:923"
+   ]
+  },
+  {
    "en": "Farthest north, 1895",
    "es": "Más al norte que nadie, 1895",
    "where": [
@@ -12799,6 +13037,13 @@
    "es": "Rápido",
    "where": [
     "src/master/master.ts:84"
+   ]
+  },
+  {
+   "en": "Fat-tailed sheep",
+   "es": "Ovejas de cola gorda",
+   "where": [
+    "src/layers/breeds-data.ts:77"
    ]
   },
   {
@@ -12833,7 +13078,7 @@
    "en": "February · almonds in California",
    "es": "Febrero · almendros en California",
    "where": [
-    "src/learn/tours.ts:1018"
+    "src/learn/tours.ts:1056"
    ]
   },
   {
@@ -12937,6 +13182,13 @@
    "es": "Cincuenta y cincuenta",
    "where": [
     "src/master/master.ts:89"
+   ]
+  },
+  {
+   "en": "Fighting and festival cattle",
+   "es": "Toros de lidia y de fiesta",
+   "where": [
+    "src/layers/breeds-data.ts:62"
    ]
   },
   {
@@ -13218,7 +13470,7 @@
    "en": "Find the country",
    "es": "Encuentra el país",
    "where": [
-    "src/learn/learn.ts:416"
+    "src/learn/learn.ts:436"
    ]
   },
   {
@@ -13431,7 +13683,7 @@
    "es": "Banderas",
    "where": [
     "src/fill/fill.ts:47",
-    "src/learn/learn.ts:417",
+    "src/learn/learn.ts:437",
     "src/master/master.ts:47",
     "src/master/world.ts:17"
    ]
@@ -13696,7 +13948,7 @@
    "en": "Footprints on the Moon",
    "es": "Huellas en la Luna",
    "where": [
-    "src/learn/tours.ts:941"
+    "src/learn/tours.ts:979"
    ]
   },
   {
@@ -13711,6 +13963,13 @@
    "es": "Durante casi diez años, Hachikō, un akita, fue cada tarde a la estación a esperar a su amo, que había muerto. Su estatua es uno de los puntos de encuentro más conocidos de Tokio, y su historia hizo famoso al akita en todo el mundo.",
    "where": [
     "src/learn/tours.ts:876"
+   ]
+  },
+  {
+   "en": "For centuries silk crossed Asia while the silkworm stayed in China. Then, the story goes, monks brought its eggs here hidden in their canes, and Byzantium began to make its own silk.",
+   "es": "Durante siglos, la seda cruzó Asia mientras el gusano de seda se quedaba en China. Entonces, según se cuenta, unos monjes trajeron aquí sus huevos escondidos en sus bastones, y Bizancio empezó a hacer su propia seda.",
+   "where": [
+    "src/learn/tours.ts:946"
    ]
   },
   {
@@ -13891,7 +14150,7 @@
    "es": "Fundado",
    "where": [
     "src/green/cards.ts:90",
-    "src/layers/packs/breeds.ts:356",
+    "src/layers/packs/breeds.ts:384",
     "src/layers/packs/heritage.ts:717"
    ]
   },
@@ -13913,35 +14172,35 @@
    "en": "Four companies: which one was founded first?",
    "es": "Cuatro empresas: ¿cuál se fundó primero?",
    "where": [
-    "src/learn/learn.ts:462"
+    "src/learn/learn.ts:485"
    ]
   },
   {
    "en": "Four moments of deep time, such as the first fish, the asteroid and the first flowers: put them in order, oldest first.",
    "es": "Cuatro momentos del tiempo profundo, como los primeros peces, el asteroide y las primeras flores: ordénalos, del más antiguo al más reciente.",
    "where": [
-    "src/learn/learn.ts:421"
+    "src/learn/learn.ts:441"
    ]
   },
   {
    "en": "Four moments of sport, such as the first FA Cup final, the first Super Bowl and the founding of the GAA: put them in order, oldest first.",
    "es": "Cuatro momentos del deporte, como la primera final de la FA Cup, el primer Super Bowl y la fundación de la GAA: ordénalos, del más antiguo al más reciente.",
    "where": [
-    "src/learn/learn.ts:433"
+    "src/learn/learn.ts:453"
    ]
   },
   {
    "en": "Four things from the stories, such as a temple, an invention and a painting: put them in time, oldest first.",
    "es": "Cuatro cosas de las historias, como un templo, un invento y una pintura: ordénalas en el tiempo, de la más antigua a la más reciente.",
    "where": [
-    "src/learn/learn.ts:422"
+    "src/learn/learn.ts:442"
    ]
   },
   {
    "en": "Four things under our feet, from a metro station to the inner core: put them in order, shallowest first.",
    "es": "Cuatro cosas bajo nuestros pies, de una estación de metro al núcleo interno: ordénalas de la menos a la más profunda.",
    "where": [
-    "src/learn/learn.ts:455"
+    "src/learn/learn.ts:478"
    ]
   },
   {
@@ -14359,7 +14618,7 @@
    "en": "From which period are its fossils?",
    "es": "¿De qué periodo son sus fósiles?",
    "where": [
-    "src/learn/learn.ts:1848"
+    "src/learn/learn.ts:1877"
    ]
   },
   {
@@ -14608,8 +14867,15 @@
    "en": "Game",
    "es": "Juego",
    "where": [
-    "src/learn/learn.ts:504",
+    "src/learn/learn.ts:527",
     "src/play/host.ts:158"
+   ]
+  },
+  {
+   "en": "Game fowl and long-crowers",
+   "es": "Gallos de pelea y de canto largo",
+   "where": [
+    "src/layers/breeds-data.ts:90"
    ]
   },
   {
@@ -14639,7 +14905,7 @@
    "es": "Juegos del mundo",
    "where": [
     "src/app/i18n.ts:232",
-    "src/learn/learn.ts:2748",
+    "src/learn/learn.ts:2781",
     "src/modes/stories.ts:205"
    ]
   },
@@ -14647,7 +14913,7 @@
    "en": "Games of time",
    "es": "Juegos del tiempo",
    "where": [
-    "src/learn/learn.ts:505"
+    "src/learn/learn.ts:528"
    ]
   },
   {
@@ -14672,6 +14938,13 @@
    ]
   },
   {
+   "en": "Ganj Dareh, about 8000 BC",
+   "es": "Ganj Dareh, hacia 8000 a. C.",
+   "where": [
+    "src/learn/tours.ts:921"
+   ]
+  },
+  {
    "en": "Ganymede",
    "es": "Ganimedes",
    "where": [
@@ -14683,14 +14956,14 @@
    "en": "Ganymede and Callisto",
    "es": "Ganimedes y Calisto",
    "where": [
-    "src/learn/tours.ts:932"
+    "src/learn/tours.ts:970"
    ]
   },
   {
    "en": "Ganymede is the largest moon in the solar system, bigger than Mercury, and the only one with its own magnetic field.",
    "es": "Ganimedes es la luna más grande del sistema solar, mayor que Mercurio, y la única con un campo magnético propio.",
    "where": [
-    "src/learn/tours.ts:932"
+    "src/learn/tours.ts:970"
    ]
   },
   {
@@ -14722,6 +14995,13 @@
    ]
   },
   {
+   "en": "Geese",
+   "es": "Gansos",
+   "where": [
+    "src/layers/breeds-data.ts:93"
+   ]
+  },
+  {
    "en": "Gelato, 1565",
    "es": "El gelato, 1565",
    "where": [
@@ -14747,7 +15027,7 @@
    "en": "General Sherman · the biggest",
    "es": "General Sherman · el más grande",
    "where": [
-    "src/learn/tours.ts:1005"
+    "src/learn/tours.ts:1043"
    ]
   },
   {
@@ -14775,7 +15055,7 @@
    "en": "Geography master! 🏆",
    "es": "¡Maestro de la geografía! 🏆",
    "where": [
-    "src/learn/learn.ts:2249"
+    "src/learn/learn.ts:2282"
    ]
   },
   {
@@ -14783,6 +15063,13 @@
    "es": "Georgios Averof, un empresario griego que vivía en Egipto, pagó la reconstrucción del antiguo estadio de mármol, y unas 60 000 personas lo llenaron. En 2004 volvieron los Juegos, y el maratón terminó aquí otra vez.",
    "where": [
     "src/learn/tours.ts:205"
+   ]
+  },
+  {
+   "en": "Georgetown, 1948",
+   "es": "Georgetown, 1948",
+   "where": [
+    "src/learn/tours.ts:954"
    ]
   },
   {
@@ -14845,7 +15132,7 @@
    "en": "Giants and ancients: the great trees",
    "es": "Gigantes y ancianos: los grandes árboles",
    "where": [
-    "src/learn/tours.ts:1002"
+    "src/learn/tours.ts:1040"
    ]
   },
   {
@@ -14964,7 +15251,7 @@
    "en": "Gnarled pōhutukawa trees clinging to cliffs and beaches burst into crimson flowers in December, so New Zealanders call them their Christmas tree.",
    "es": "Los retorcidos pōhutukawa, aferrados a acantilados y playas, se cubren de flores carmesí en diciembre, por eso los neozelandeses los llaman su árbol de Navidad.",
    "where": [
-    "src/learn/tours.ts:1028"
+    "src/learn/tours.ts:1066"
    ]
   },
   {
@@ -15061,21 +15348,21 @@
    "en": "Gold from colliding neutron stars",
    "es": "Oro de estrellas de neutrones que chocan",
    "where": [
-    "src/learn/tours.ts:961"
+    "src/learn/tours.ts:999"
    ]
   },
   {
    "en": "Gold on Earth",
    "es": "El oro en la Tierra",
    "where": [
-    "src/learn/tours.ts:962"
+    "src/learn/tours.ts:1000"
    ]
   },
   {
    "en": "Gold, carbon, iron...: which cosmic process made most of it?",
    "es": "El oro, el carbono, el hierro...: ¿qué proceso del cosmos formó la mayor parte?",
    "where": [
-    "src/learn/learn.ts:467"
+    "src/learn/learn.ts:490"
    ]
   },
   {
@@ -15103,7 +15390,7 @@
    "en": "Golden ears! 🎧",
    "es": "¡Oído de oro! 🎧",
    "where": [
-    "src/learn/learn.ts:2249"
+    "src/learn/learn.ts:2282"
    ]
   },
   {
@@ -15256,7 +15543,7 @@
    "es": "¡Muy bien! 🌍",
    "where": [
     "src/addons/player.ts:444",
-    "src/learn/learn.ts:2250"
+    "src/learn/learn.ts:2283"
    ]
   },
   {
@@ -15323,7 +15610,7 @@
    "en": "Green anaconda",
    "es": "Anaconda verde",
    "where": [
-    "src/learn/tours.ts:990"
+    "src/learn/tours.ts:1028"
    ]
   },
   {
@@ -15344,7 +15631,7 @@
    "en": "Green thumb! 🌿",
    "es": "¡Mano verde! 🌿",
    "where": [
-    "src/learn/learn.ts:2249"
+    "src/learn/learn.ts:2282"
    ]
   },
   {
@@ -15459,7 +15746,7 @@
    "en": "Grown from a cutting of the tree under which the Buddha was enlightened, this sacred fig in Anuradhapura, Sri Lanka, is the oldest planted tree with a known planting date.",
    "es": "Nacida de un esqueje del árbol bajo el cual el Buda alcanzó la iluminación, esta higuera sagrada de Anuradhapura, en Sri Lanka, es el árbol plantado más antiguo con fecha de plantación conocida.",
    "where": [
-    "src/learn/tours.ts:1013"
+    "src/learn/tours.ts:1051"
    ]
   },
   {
@@ -15510,7 +15797,7 @@
    "en": "Guess the link",
    "es": "Adivina la relación",
    "where": [
-    "src/learn/learn.ts:468"
+    "src/learn/learn.ts:491"
    ]
   },
   {
@@ -15518,8 +15805,8 @@
    "es": "Visitas guiadas",
    "where": [
     "src/addons/panel.ts:216",
-    "src/learn/learn.ts:318",
-    "src/learn/learn.ts:2761",
+    "src/learn/learn.ts:338",
+    "src/learn/learn.ts:2794",
     "src/learn/progress.ts:385"
    ]
   },
@@ -15528,6 +15815,13 @@
    "es": "Guillermo González Camarena, de 23 años, patentó en México un sistema de televisión a color que enviaba por turnos imágenes rojas, verdes y azules.",
    "where": [
     "src/learn/tours.ts:805"
+   ]
+  },
+  {
+   "en": "Guinea fowl and quail",
+   "es": "Gallinas de Guinea y codornices",
+   "where": [
+    "src/layers/breeds-data.ts:95"
    ]
   },
   {
@@ -15623,6 +15917,13 @@
    ]
   },
   {
+   "en": "Hair sheep",
+   "es": "Ovejas de pelo",
+   "where": [
+    "src/layers/breeds-data.ts:79"
+   ]
+  },
+  {
    "en": "Half Dome, Yosemite, USA",
    "es": "Half Dome, Yosemite, EE. UU.",
    "where": [
@@ -15641,6 +15942,13 @@
    "es": "Halicarnaso",
    "where": [
     "src/learn/tours.ts:359"
+   ]
+  },
+  {
+   "en": "Hallan Çemi, about 9800 BC",
+   "es": "Hallan Çemi, hacia 9800 a. C.",
+   "where": [
+    "src/learn/tours.ts:939"
    ]
   },
   {
@@ -15859,7 +16167,7 @@
    "en": "Heir of the ages! 🏺",
    "es": "¡Heredero de los siglos! 🏺",
    "where": [
-    "src/learn/learn.ts:2249"
+    "src/learn/learn.ts:2282"
    ]
   },
   {
@@ -15929,7 +16237,7 @@
    "en": "Herding sheep, hunting by scent, keeping someone company...: what was each dog breed made for?",
    "es": "Arrear ovejas, cazar por el olfato, hacer compañía...: ¿para qué se hizo cada raza de perro?",
    "where": [
-    "src/learn/learn.ts:436"
+    "src/learn/learn.ts:456"
    ]
   },
   {
@@ -15953,7 +16261,7 @@
    "en": "Here is {0}.",
    "es": "Aquí está {0}.",
    "where": [
-    "src/learn/learn.ts:2209"
+    "src/learn/learn.ts:2242"
    ]
   },
   {
@@ -15981,7 +16289,7 @@
    "en": "Heritage explorer! 🏛️",
    "es": "¡Explorador del patrimonio! 🏛️",
    "where": [
-    "src/learn/learn.ts:2249"
+    "src/learn/learn.ts:2282"
    ]
   },
   {
@@ -16018,7 +16326,7 @@
    "es": "Ocultar el texto",
    "where": [
     "src/addons/player.ts:612",
-    "src/learn/learn.ts:2872"
+    "src/learn/learn.ts:2905"
    ]
   },
   {
@@ -16132,6 +16440,20 @@
    ]
   },
   {
+   "en": "Hill and mountain sheep",
+   "es": "Ovejas de montaña",
+   "where": [
+    "src/layers/breeds-data.ts:75"
+   ]
+  },
+  {
+   "en": "Hill, island and heritage cattle",
+   "es": "Ganado de montaña, de islas y razas antiguas",
+   "where": [
+    "src/layers/breeds-data.ts:61"
+   ]
+  },
+  {
    "en": "Hills",
    "es": "Colinas",
    "where": [
@@ -16213,7 +16535,7 @@
    "en": "History and culture",
    "es": "Historia y cultura",
    "where": [
-    "src/learn/learn.ts:2748"
+    "src/learn/learn.ts:2781"
    ]
   },
   {
@@ -16227,14 +16549,14 @@
    "en": "History master! 🏆",
    "es": "¡Maestro de la historia! 🏆",
    "where": [
-    "src/learn/learn.ts:2249"
+    "src/learn/learn.ts:2282"
    ]
   },
   {
    "en": "History, culture, life, sport and travel",
    "es": "Historia, cultura, vida, deporte y viajes",
    "where": [
-    "src/learn/learn.ts:506"
+    "src/learn/learn.ts:529"
    ]
   },
   {
@@ -16360,7 +16682,7 @@
    "en": "Horse expert! 🐎",
    "es": "¡Experto en caballos! 🐎",
    "where": [
-    "src/learn/learn.ts:2249"
+    "src/learn/learn.ts:2282"
    ]
   },
   {
@@ -16516,7 +16838,7 @@
    "en": "How deep?",
    "es": "¿Qué tan hondo?",
    "where": [
-    "src/learn/learn.ts:454"
+    "src/learn/learn.ts:477"
    ]
   },
   {
@@ -16769,7 +17091,7 @@
    "en": "Hungarian, Swahili, Malagasy...: which family does each language belong to?",
    "es": "Húngaro, suajili, malgache...: ¿a qué familia pertenece cada lengua?",
    "where": [
-    "src/learn/learn.ts:445"
+    "src/learn/learn.ts:468"
    ]
   },
   {
@@ -16797,7 +17119,7 @@
    "en": "Hunters once named the five animals hardest and most dangerous to hunt on foot: the lion, the leopard, the elephant, the African buffalo and the rhinoceros. Today visitors come to see them with cameras.",
    "es": "Los cazadores llamaron así a los cinco animales más difíciles y peligrosos de cazar a pie: el león, el leopardo, el elefante, el búfalo africano y el rinoceronte. Hoy los visitantes vienen a verlos con sus cámaras.",
    "where": [
-    "src/learn/tours.ts:978"
+    "src/learn/tours.ts:1016"
    ]
   },
   {
@@ -16875,7 +17197,7 @@
    "en": "Hyperion · the tallest",
    "es": "Hyperion · el más alto",
    "where": [
-    "src/learn/tours.ts:1004"
+    "src/learn/tours.ts:1042"
    ]
   },
   {
@@ -17166,7 +17488,7 @@
    "en": "In 1572 Tycho Brahe watched a new star in Cassiopeia. It was a white dwarf blowing itself apart. Explosions like it made most of the iron in the Earth, and in your blood.",
    "es": "En 1572 Tycho Brahe vio una estrella nueva en Casiopea. Era una enana blanca que estallaba. Explosiones como esa formaron la mayor parte del hierro de la Tierra, y de tu sangre.",
    "where": [
-    "src/learn/tours.ts:960"
+    "src/learn/tours.ts:998"
    ]
   },
   {
@@ -17341,7 +17663,7 @@
    "en": "In California’s White Mountains, a Great Basin bristlecone pine called Methuselah is about 4,850 years old: it was a seedling when the pyramids of Giza were young. Its exact place is secret.",
    "es": "En las Montañas Blancas de California, un pino longevo llamado Matusalén tiene unos 4850 años: era un retoño cuando las pirámides de Guiza eran jóvenes. Su lugar exacto es secreto.",
    "where": [
-    "src/learn/tours.ts:1007"
+    "src/learn/tours.ts:1045"
    ]
   },
   {
@@ -17383,14 +17705,14 @@
    "en": "In January 2019 China’s Chang’e 4 made the first landing on the far side, in Von Kármán crater, and its rover Yutu-2 set off across it.",
    "es": "En enero de 2019 la china Chang’e 4 logró el primer alunizaje en la cara oculta, en el cráter Von Kármán, y su vehículo Yutu-2 salió a recorrerlo.",
    "where": [
-    "src/learn/tours.ts:949"
+    "src/learn/tours.ts:987"
    ]
   },
   {
    "en": "In July 1054 Chinese astronomers recorded a “guest star” bright enough to see by day for weeks. Its debris is the Crab Nebula, still spreading out from the spinning neutron star left behind.",
    "es": "En julio de 1054, astrónomos chinos registraron una «estrella invitada» tan brillante que se vio de día durante semanas. Sus restos son la Nebulosa del Cangrejo, que sigue expandiéndose alrededor de la estrella de neutrones que quedó.",
    "where": [
-    "src/learn/tours.ts:959"
+    "src/learn/tours.ts:997"
    ]
   },
   {
@@ -17418,7 +17740,7 @@
    "en": "In Santa María del Tule, in Oaxaca, a Montezuma cypress has the stoutest trunk of any tree: about 42 m around. It is thought to be well over a thousand years old.",
    "es": "En Santa María del Tule, en Oaxaca, un ahuehuete tiene el tronco más grueso de todos los árboles: unos 42 m de contorno. Se cree que tiene bastante más de mil años.",
    "where": [
-    "src/learn/tours.ts:1006"
+    "src/learn/tours.ts:1044"
    ]
   },
   {
@@ -17439,7 +17761,7 @@
    "en": "In Utah, some 47,000 quaking aspen trunks are all one living thing, joined by one root system over 43 hectares. It may be the heaviest organism on Earth, about 6,000 tonnes.",
    "es": "En Utah, unos 47 000 troncos de álamo temblón son un solo ser vivo, unidos por un mismo sistema de raíces en 43 hectáreas. Puede ser el organismo más pesado de la Tierra: unas 6000 toneladas.",
    "where": [
-    "src/learn/tours.ts:1009"
+    "src/learn/tours.ts:1047"
    ]
   },
   {
@@ -17617,21 +17939,21 @@
    "en": "In the Indian Himalaya, a high valley is carpeted with wildflowers during the monsoon: at its peak more than 500 species can be in bloom.",
    "es": "En el Himalaya indio, un alto valle se cubre de flores silvestres durante el monzón: en su mejor momento pueden florecer más de 500 especies.",
    "where": [
-    "src/learn/tours.ts:1024"
+    "src/learn/tours.ts:1062"
    ]
   },
   {
    "en": "In the Map style the countries are in one colour. For a colour per country, choose Atlas in Map → Map style and states.",
    "es": "En el estilo Mapa, los países van en un solo color. Para un color por país, elige Atlas en Mapa → Estilo del mapa y estados.",
    "where": [
-    "src/layers/political.ts:49"
+    "src/layers/political.ts:50"
    ]
   },
   {
    "en": "In the Orion Nebula, about 1,300 light-years away, clouds of hydrogen collapse into new stars. In their cores hydrogen fuses into helium: the first step toward heavier atoms.",
    "es": "En la Nebulosa de Orión, a unos 1300 años luz, nubes de hidrógeno se contraen y forman estrellas nuevas. En su centro el hidrógeno se fusiona en helio: el primer paso hacia átomos más pesados.",
    "where": [
-    "src/learn/tours.ts:954"
+    "src/learn/tours.ts:992"
    ]
   },
   {
@@ -17677,6 +17999,13 @@
    ]
   },
   {
+   "en": "In the Zagros Mountains of Iran, villagers killed mostly young male goats and let the females live to breed, as herders do. Every domestic goat descends from the wild bezoar of these mountains.",
+   "es": "En los montes Zagros de Irán, los aldeanos mataban sobre todo cabras macho jóvenes y dejaban vivir a las hembras para criar, como hacen los pastores. Todas las cabras domésticas descienden de la cabra bezoar salvaje de estas montañas.",
+   "where": [
+    "src/learn/tours.ts:921"
+   ]
+  },
+  {
    "en": "In the air",
    "es": "En el aire",
    "where": [
@@ -17708,7 +18037,7 @@
    "en": "In the early 1900s fewer than a hundred southern white rhinos survived, around today’s Hluhluwe–iMfolozi Park. Protected there and moved to other parks, they grew to about 16,000, though poaching is again a threat.",
    "es": "A principios del siglo XX quedaban menos de cien rinocerontes blancos del sur, en torno al actual parque Hluhluwe–iMfolozi. Protegidos allí y llevados a otros parques, llegaron a unos 16 000, aunque la caza furtiva vuelve a amenazarlos.",
    "where": [
-    "src/learn/tours.ts:983"
+    "src/learn/tours.ts:1021"
    ]
   },
   {
@@ -17751,14 +18080,14 @@
    "en": "In the first minutes after the Big Bang, about 13.8 billion years ago, the universe made hydrogen, helium and a trace of lithium. Every other element came later, from stars.",
    "es": "En los primeros minutos después del Big Bang, hace unos 13 800 millones de años, el universo formó hidrógeno, helio y una pizca de litio. Todos los demás elementos llegaron después, de las estrellas.",
    "where": [
-    "src/learn/tours.ts:953"
+    "src/learn/tours.ts:991"
    ]
   },
   {
    "en": "In the flood season the boto, the pink river dolphin, swims among the trees of the flooded forest, as here in Brazil’s Mamirauá reserve.",
    "es": "En la temporada de crecidas, el bufeo o delfín rosado nada entre los árboles del bosque inundado, como aquí, en la reserva de Mamirauá, en Brasil.",
    "where": [
-    "src/learn/tours.ts:988"
+    "src/learn/tours.ts:1026"
    ]
   },
   {
@@ -17780,6 +18109,13 @@
    "es": "Bajo tierra, aún sin encontrar ({0})",
    "where": [
     "src/layers/packs/artmap.ts:210"
+   ]
+  },
+  {
+   "en": "In the hills of eastern Anatolia, villagers were managing wild boar, killing mostly young males and sparing the sows, long before their pigs looked any different from wild ones.",
+   "es": "En las colinas del este de Anatolia, los aldeanos ya manejaban jabalíes, matando sobre todo machos jóvenes y respetando a las hembras, mucho antes de que sus cerdos se vieran distintos de los salvajes.",
+   "where": [
+    "src/learn/tours.ts:939"
    ]
   },
   {
@@ -17870,7 +18206,7 @@
    "en": "In the stories",
    "es": "En las historias",
    "where": [
-    "src/learn/learn.ts:3048"
+    "src/learn/learn.ts:3081"
    ]
   },
   {
@@ -17891,7 +18227,7 @@
    "en": "In the valley of Taurus–Littrow, Gene Cernan and the geologist Harrison Schmitt were, in December 1972, the last people to walk on the Moon.",
    "es": "En el valle de Taurus-Littrow, Gene Cernan y el geólogo Harrison Schmitt fueron, en diciembre de 1972, las últimas personas en caminar por la Luna.",
    "where": [
-    "src/learn/tours.ts:948"
+    "src/learn/tours.ts:986"
    ]
   },
   {
@@ -17905,42 +18241,42 @@
    "en": "In which country did it happen?",
    "es": "¿En qué país ocurrió?",
    "where": [
-    "src/learn/learn.ts:1876"
+    "src/learn/learn.ts:1908"
    ]
   },
   {
    "en": "In which country is it?",
    "es": "¿En qué país está?",
    "where": [
-    "src/learn/learn.ts:1876"
+    "src/learn/learn.ts:1908"
    ]
   },
   {
    "en": "In which country was it written?",
    "es": "¿En qué país se escribió?",
    "where": [
-    "src/learn/learn.ts:1876"
+    "src/learn/learn.ts:1908"
    ]
   },
   {
    "en": "In which country was this game played?",
    "es": "¿En qué país se jugaba este juego?",
    "where": [
-    "src/learn/learn.ts:1876"
+    "src/learn/learn.ts:1908"
    ]
   },
   {
    "en": "In which period did it live?",
    "es": "¿En qué periodo vivió?",
    "where": [
-    "src/learn/learn.ts:1848"
+    "src/learn/learn.ts:1877"
    ]
   },
   {
    "en": "In years of unusual rain, the Atacama, the driest desert on Earth, bursts into fuchsia, purple and yellow flowers.",
    "es": "En años de lluvias poco comunes, el Atacama, el desierto más seco de la Tierra, se cubre de flores fucsias, moradas y amarillas.",
    "where": [
-    "src/learn/tours.ts:1026"
+    "src/learn/tours.ts:1064"
    ]
   },
   {
@@ -18103,7 +18439,7 @@
    "en": "India’s Chandrayaan-3 landed in August 2023 farther south than any mission before it, near where ice may hide in craters always in shadow.",
    "es": "La india Chandrayaan-3 alunizó en agosto de 2023 más al sur que ninguna misión anterior, cerca de donde puede haber hielo en cráteres siempre a la sombra.",
    "where": [
-    "src/learn/tours.ts:950"
+    "src/learn/tours.ts:988"
    ]
   },
   {
@@ -18343,7 +18679,7 @@
    "where": [
     "src/app/i18n.ts:265",
     "src/layers/packs/heritage.ts:533",
-    "src/learn/learn.ts:2748",
+    "src/learn/learn.ts:2781",
     "src/modes/stories.ts:216",
     "src/play/pin.ts:24"
    ]
@@ -18359,14 +18695,14 @@
    "en": "Inventive mind! 💡",
    "es": "¡Mente inventiva! 💡",
    "where": [
-    "src/learn/learn.ts:2249"
+    "src/learn/learn.ts:2282"
    ]
   },
   {
    "en": "Io",
    "es": "Ío",
    "where": [
-    "src/learn/tours.ts:930",
+    "src/learn/tours.ts:968",
     "src/sky/tonight.ts:63",
     "src/space/worlds.ts:120"
    ]
@@ -18392,7 +18728,7 @@
    "en": "Iron from white dwarfs",
    "es": "Hierro de enanas blancas",
    "where": [
-    "src/learn/tours.ts:960"
+    "src/learn/tours.ts:998"
    ]
   },
   {
@@ -18490,7 +18826,7 @@
    "en": "It came from: {0}.",
    "es": "Vino de: {0}.",
    "where": [
-    "src/learn/learn.ts:2105"
+    "src/learn/learn.ts:2138"
    ]
   },
   {
@@ -18539,7 +18875,7 @@
    "en": "It is best in {0}. ",
    "es": "Su mejor mes es {1}. ",
    "where": [
-    "src/learn/learn.ts:2169"
+    "src/learn/learn.ts:2202"
    ]
   },
   {
@@ -18554,7 +18890,7 @@
    "es": "Está en {0}.",
    "where": [
     "src/fill/fill.ts:600",
-    "src/learn/learn.ts:2183",
+    "src/learn/learn.ts:2216",
     "src/play/outline.ts:116"
    ]
   },
@@ -18624,7 +18960,7 @@
    "en": "It is: ",
    "es": "Es: ",
    "where": [
-    "src/learn/learn.ts:2149"
+    "src/learn/learn.ts:2182"
    ]
   },
   {
@@ -18638,7 +18974,7 @@
    "en": "It is: {0}. ",
    "es": "Es: {0}. ",
    "where": [
-    "src/learn/learn.ts:2116"
+    "src/learn/learn.ts:2149"
    ]
   },
   {
@@ -18680,9 +19016,9 @@
    "en": "It was ",
    "es": "Era ",
    "where": [
-    "src/learn/learn.ts:1082",
-    "src/learn/learn.ts:1089",
-    "src/learn/learn.ts:1164"
+    "src/learn/learn.ts:1110",
+    "src/learn/learn.ts:1117",
+    "src/learn/learn.ts:1192"
    ]
   },
   {
@@ -18696,8 +19032,8 @@
    "en": "It was {0}.",
    "es": "Era {0}.",
    "where": [
-    "src/learn/learn.ts:2131",
-    "src/learn/learn.ts:2196",
+    "src/learn/learn.ts:2164",
+    "src/learn/learn.ts:2229",
     "src/play/lifeguess.ts:176",
     "src/play/outline.ts:212",
     "src/play/whenguess.ts:206"
@@ -18707,16 +19043,16 @@
    "en": "It was: ",
    "es": "Era: ",
    "where": [
-    "src/learn/learn.ts:2150",
-    "src/learn/learn.ts:2151",
-    "src/learn/learn.ts:2156"
+    "src/learn/learn.ts:2183",
+    "src/learn/learn.ts:2184",
+    "src/learn/learn.ts:2189"
    ]
   },
   {
    "en": "It was: {0}. ",
    "es": "Era: {0}. ",
    "where": [
-    "src/learn/learn.ts:2142"
+    "src/learn/learn.ts:2175"
    ]
   },
   {
@@ -18920,7 +19256,7 @@
    "en": "Jacarandas, brought from South America over a century ago, turn the city’s avenues violet in the dry season, usually at their best in March.",
    "es": "Los jacarandás, traídos de Sudamérica hace más de un siglo, tiñen de violeta las avenidas de la ciudad en la temporada seca; suelen estar en su mejor momento en marzo.",
    "where": [
-    "src/learn/tours.ts:1019"
+    "src/learn/tours.ts:1057"
    ]
   },
   {
@@ -18941,7 +19277,14 @@
    "en": "Jaguar",
    "es": "Jaguar",
    "where": [
-    "src/learn/tours.ts:987"
+    "src/learn/tours.ts:1025"
+   ]
+  },
+  {
+   "en": "Jaktorów, 1627",
+   "es": "Jaktorów, 1627",
+   "where": [
+    "src/learn/tours.ts:928"
    ]
   },
   {
@@ -18969,7 +19312,7 @@
    "en": "January · guayacanes of Ecuador",
    "es": "Enero · los guayacanes de Ecuador",
    "where": [
-    "src/learn/tours.ts:1017"
+    "src/learn/tours.ts:1055"
    ]
   },
   {
@@ -19050,6 +19393,13 @@
    ]
   },
   {
+   "en": "Joseph McCoy built cattle pens beside the new railway. Texans drove their Longhorns north up the Chisholm Trail, and over 3 million head left Abilene by 1871.",
+   "es": "Joseph McCoy construyó corrales junto al nuevo ferrocarril. Los texanos arrearon sus longhorns hacia el norte por la ruta de Chisholm, y más de 3 millones de reses salieron de Abilene hasta 1871.",
+   "where": [
+    "src/learn/tours.ts:931"
+   ]
+  },
+  {
    "en": "Journey",
    "es": "Viaje",
    "where": [
@@ -19075,7 +19425,7 @@
    "es": "Viajes y rutas comerciales",
    "where": [
     "src/app/i18n.ts:241",
-    "src/learn/learn.ts:2748",
+    "src/learn/learn.ts:2781",
     "src/modes/stories.ts:208"
    ]
   },
@@ -19105,7 +19455,7 @@
    "en": "July · lavender in Provence",
    "es": "Julio · lavanda en Provenza",
    "where": [
-    "src/learn/tours.ts:1023"
+    "src/learn/tours.ts:1061"
    ]
   },
   {
@@ -19126,7 +19476,7 @@
    "en": "June · alpine meadows of the Dolomites",
    "es": "Junio · las praderas alpinas de las Dolomitas",
    "where": [
-    "src/learn/tours.ts:1022"
+    "src/learn/tours.ts:1060"
    ]
   },
   {
@@ -19134,7 +19484,7 @@
    "es": "Júpiter",
    "where": [
     "src/deeptime/deeptime.ts:504",
-    "src/learn/tours.ts:929",
+    "src/learn/tours.ts:967",
     "src/sky/scope-extras.ts:25",
     "src/sky/sky.ts:33",
     "src/sky/tonight.ts:58"
@@ -19173,7 +19523,7 @@
    "en": "Jōmon Sugi · Yakushima",
    "es": "Jōmon Sugi · Yakushima",
    "where": [
-    "src/learn/tours.ts:1011"
+    "src/learn/tours.ts:1049"
    ]
   },
   {
@@ -19266,7 +19616,7 @@
    "es": "¡Sigue explorando! 🧭",
    "where": [
     "src/addons/player.ts:444",
-    "src/learn/learn.ts:2250"
+    "src/learn/learn.ts:2283"
    ]
   },
   {
@@ -19295,6 +19645,13 @@
    "es": "Conserva los ángulos para navegar; agranda mucho los polos.",
    "where": [
     "src/app/i18n.ts:144"
+   ]
+  },
+  {
+   "en": "Keighley, the 1700s",
+   "es": "Keighley, siglo XVIII",
+   "where": [
+    "src/learn/tours.ts:949"
    ]
   },
   {
@@ -19414,6 +19771,13 @@
    ]
   },
   {
+   "en": "Knossos, about 1450 BC",
+   "es": "Cnosos, hacia 1450 a. C.",
+   "where": [
+    "src/learn/tours.ts:926"
+   ]
+  },
+  {
    "en": "Knots that keep records",
    "es": "Nudos que guardan registros",
    "where": [
@@ -19512,6 +19876,13 @@
    ]
   },
   {
+   "en": "Kuyavia, about 5200 BC",
+   "es": "Cuyavia, hacia 5200 a. C.",
+   "where": [
+    "src/learn/tours.ts:923"
+   ]
+  },
+  {
    "en": "Kyoto, about 1008",
    "es": "Kioto, hacia 1008",
    "where": [
@@ -19537,6 +19908,13 @@
    "es": "Pozos de alquitrán de La Brea, EE. UU.",
    "where": [
     "src/geology/data.ts:363"
+   ]
+  },
+  {
+   "en": "La Gomera, 1493",
+   "es": "La Gomera, 1493",
+   "where": [
+    "src/learn/tours.ts:947"
    ]
   },
   {
@@ -19777,7 +20155,7 @@
    "en": "Language master! 🗣️",
    "es": "¡Maestro de las lenguas! 🗣️",
    "where": [
-    "src/learn/learn.ts:2249"
+    "src/learn/learn.ts:2282"
    ]
   },
   {
@@ -19831,6 +20209,20 @@
    "es": "Lapislázuli",
    "where": [
     "src/geology/data.ts:238"
+   ]
+  },
+  {
+   "en": "Lapita voyagers sailed east from the islands off New Guinea with pigs, dogs and chickens in their canoes. Their Polynesian descendants carried them on to Tahiti and Hawaii.",
+   "es": "Los navegantes lapita partieron hacia el este desde las islas cercanas a Nueva Guinea con cerdos, perros y gallinas en sus canoas. Sus descendientes polinesios los llevaron hasta Tahití y Hawái.",
+   "where": [
+    "src/learn/tours.ts:944"
+   ]
+  },
+  {
+   "en": "Lard, forest and heritage pigs",
+   "es": "Cerdos de manteca, de bosque y razas antiguas",
+   "where": [
+    "src/layers/breeds-data.ts:87"
    ]
   },
   {
@@ -20027,6 +20419,13 @@
    "es": "Capas",
    "where": [
     "src/earth/inside.ts:169"
+   ]
+  },
+  {
+   "en": "Laying hens",
+   "es": "Gallinas ponedoras",
+   "where": [
+    "src/layers/breeds-data.ts:88"
    ]
   },
   {
@@ -20246,14 +20645,14 @@
    "en": "Leopard · Sabi Sand",
    "es": "Leopardo · Sabi Sand",
    "where": [
-    "src/learn/tours.ts:982"
+    "src/learn/tours.ts:1020"
    ]
   },
   {
    "en": "Leopards are secretive and hunt mostly at night, often hauling their prey up into a tree. They live across most of Africa and much of southern Asia, one of the widest ranges of any wild cat.",
    "es": "Los leopardos son sigilosos y cazan sobre todo de noche; a menudo suben su presa a un árbol. Viven en casi toda África y gran parte del sur de Asia, una de las áreas más amplias de cualquier felino salvaje.",
    "where": [
-    "src/learn/tours.ts:982"
+    "src/learn/tours.ts:1020"
    ]
   },
   {
@@ -20323,7 +20722,7 @@
    "en": "Life",
    "es": "Vida",
    "where": [
-    "src/layers/packs/breeds.ts:355",
+    "src/layers/packs/breeds.ts:383",
     "src/layers/packs/heritage.ts:716"
    ]
   },
@@ -20382,7 +20781,7 @@
    "en": "Life on the ice",
    "es": "La vida en el hielo",
    "where": [
-    "src/learn/tours.ts:993"
+    "src/learn/tours.ts:1031"
    ]
   },
   {
@@ -20405,7 +20804,7 @@
    "es": "La vida en el tiempo",
    "where": [
     "src/app/i18n.ts:222",
-    "src/learn/learn.ts:2748",
+    "src/learn/learn.ts:2781",
     "src/modes/stories.ts:204"
    ]
   },
@@ -20571,14 +20970,14 @@
    "en": "Lion · the Serengeti",
    "es": "León · el Serengueti",
    "where": [
-    "src/learn/tours.ts:979"
+    "src/learn/tours.ts:1017"
    ]
   },
   {
    "en": "Lions are the only cats that live in groups, called prides. The Serengeti, in Tanzania, has one of the largest lion populations in Africa, about 3,000.",
    "es": "Los leones son los únicos felinos que viven en grupo, en manadas. El Serengueti, en Tanzania, tiene una de las mayores poblaciones de leones de África, unos 3000.",
    "where": [
-    "src/learn/tours.ts:979"
+    "src/learn/tours.ts:1017"
    ]
   },
   {
@@ -20651,7 +21050,7 @@
    "en": "Listen to a short clip of an instrument, a piece or a style of music, and name it.",
    "es": "Escucha un fragmento de un instrumento, una obra o un estilo musical, y di cuál es.",
    "where": [
-    "src/learn/learn.ts:446"
+    "src/learn/learn.ts:469"
    ]
   },
   {
@@ -20714,7 +21113,7 @@
    "en": "Little or no link",
    "es": "Casi ninguna relación",
    "where": [
-    "src/learn/learn.ts:2536"
+    "src/learn/learn.ts:2569"
    ]
   },
   {
@@ -21013,6 +21412,13 @@
    ]
   },
   {
+   "en": "London, 1845",
+   "es": "Londres, 1845",
+   "where": [
+    "src/learn/tours.ts:950"
+   ]
+  },
+  {
    "en": "London, 1863",
    "es": "Londres, 1863",
    "where": [
@@ -21041,6 +21447,13 @@
    ]
   },
   {
+   "en": "Long Island, 1873",
+   "es": "Long Island, 1873",
+   "where": [
+    "src/learn/tours.ts:952"
+   ]
+  },
+  {
    "en": "Long before Europeans came, Native nations from the Great Lakes to the Gulf of Mexico played ball with sticks. For the Haudenosaunee the game was a gift of the Creator, and it became lacrosse.",
    "es": "Mucho antes de que llegaran los europeos, las naciones indígenas, de los Grandes Lagos al golfo de México, jugaban a la pelota con palos. Para los haudenosaunee, el juego era un regalo del Creador, y se convirtió en el lacrosse.",
    "where": [
@@ -21062,6 +21475,13 @@
    ]
   },
   {
+   "en": "Longwool sheep",
+   "es": "Ovejas de lana larga",
+   "where": [
+    "src/layers/breeds-data.ts:73"
+   ]
+  },
+  {
    "en": "Look",
    "es": "Mira",
    "where": [
@@ -21072,14 +21492,14 @@
    "en": "Look at a masterpiece and pick the artist who made it.",
    "es": "Mira una obra maestra y elige al artista que la hizo.",
    "where": [
-    "src/learn/learn.ts:448"
+    "src/learn/learn.ts:471"
    ]
   },
   {
    "en": "Look at a picture of a World Heritage site and name it.",
    "es": "Mira la foto de un sitio del Patrimonio Mundial y di cuál es.",
    "where": [
-    "src/learn/learn.ts:449"
+    "src/learn/learn.ts:472"
    ]
   },
   {
@@ -21146,6 +21566,13 @@
    ]
   },
   {
+   "en": "Lorenzo Langstroth patented a hive of movable frames set one “bee space” apart. Beekeepers could now open a hive without breaking it, and keep bees by the thousand.",
+   "es": "Lorenzo Langstroth patentó una colmena de cuadros móviles separados por un «espacio de abeja». Los apicultores ya podían abrir una colmena sin romperla y criar abejas por miles.",
+   "where": [
+    "src/learn/tours.ts:951"
+   ]
+  },
+  {
    "en": "Los Angeles 2028",
    "es": "Los Ángeles 2028",
    "where": [
@@ -21156,7 +21583,7 @@
    "en": "Lost",
    "es": "Desaparecida",
    "where": [
-    "src/layers/breeds-data.ts:64"
+    "src/layers/breeds-data.ts:105"
    ]
   },
   {
@@ -21233,7 +21660,7 @@
    "en": "Low in the south glow two small galaxies that orbit our own, about 160,000 and 200,000 light-years away. They are named after Magellan’s voyage, but the peoples of the south knew them long before.",
    "es": "Bajas en el sur brillan dos pequeñas galaxias que giran alrededor de la nuestra, a unos 160 000 y 200 000 años luz. Llevan el nombre del viaje de Magallanes, pero los pueblos del sur las conocían desde mucho antes.",
    "where": [
-    "src/learn/tours.ts:973"
+    "src/learn/tours.ts:1011"
    ]
   },
   {
@@ -21331,14 +21758,14 @@
    "en": "Luna 9, 1966",
    "es": "Luna 9, 1966",
    "where": [
-    "src/learn/tours.ts:943"
+    "src/learn/tours.ts:981"
    ]
   },
   {
    "en": "Lunokhod 1, 1970",
    "es": "Lunojod 1, 1970",
    "where": [
-    "src/learn/tours.ts:946"
+    "src/learn/tours.ts:984"
    ]
   },
   {
@@ -21466,7 +21893,7 @@
    "en": "Made of star stuff",
    "es": "Hechos de estrellas",
    "where": [
-    "src/learn/tours.ts:963"
+    "src/learn/tours.ts:1001"
    ]
   },
   {
@@ -21793,7 +22220,7 @@
    "where": [
     "src/addons/player.ts:217",
     "src/compare/compare.ts:342",
-    "src/learn/learn.ts:1955",
+    "src/learn/learn.ts:1988",
     "src/play/host.ts:158",
     "src/ui/mapstyle.ts:10"
    ]
@@ -21899,7 +22326,7 @@
    "en": "March · jacarandas of Mexico City",
    "es": "Marzo · los jacarandás de la Ciudad de México",
    "where": [
-    "src/learn/tours.ts:1019"
+    "src/learn/tours.ts:1057"
    ]
   },
   {
@@ -21945,14 +22372,14 @@
    "en": "Mars: Olympus Mons",
    "es": "Marte: el monte Olimpo",
    "where": [
-    "src/learn/tours.ts:926"
+    "src/learn/tours.ts:964"
    ]
   },
   {
    "en": "Mars: Valles Marineris",
    "es": "Marte: Valles Marineris",
    "where": [
-    "src/learn/tours.ts:927"
+    "src/learn/tours.ts:965"
    ]
   },
   {
@@ -21960,6 +22387,13 @@
    "es": "Los dragones marinos de Mary Anning",
    "where": [
     "src/learn/tours.ts:434"
+   ]
+  },
+  {
+   "en": "Massawa, 1887",
+   "es": "Massaua, 1887",
+   "where": [
+    "src/learn/tours.ts:932"
    ]
   },
   {
@@ -21994,7 +22428,7 @@
    "en": "Master detective! 🕵️",
    "es": "¡Gran detective! 🕵️",
    "where": [
-    "src/learn/learn.ts:2249"
+    "src/learn/learn.ts:2282"
    ]
   },
   {
@@ -22040,7 +22474,7 @@
     "src/features.ts:145",
     "src/features.ts:148",
     "src/fill/fill.ts:831",
-    "src/learn/learn.ts:532"
+    "src/learn/learn.ts:555"
    ]
   },
   {
@@ -22099,49 +22533,49 @@
    "en": "Match finds, works and rulers to their civilization.",
    "es": "Relaciona hallazgos, obras y gobernantes con su civilización.",
    "where": [
-    "src/learn/learn.ts:428"
+    "src/learn/learn.ts:448"
    ]
   },
   {
    "en": "Match fossils and ancient animals to their geologic period.",
    "es": "Relaciona fósiles y animales antiguos con su periodo geológico.",
    "where": [
-    "src/learn/learn.ts:429"
+    "src/learn/learn.ts:449"
    ]
   },
   {
    "en": "Match people, works and inventions to their era.",
    "es": "Relaciona personas, obras e inventos con su época.",
    "where": [
-    "src/learn/learn.ts:427"
+    "src/learn/learn.ts:447"
    ]
   },
   {
    "en": "Match places, people and discoveries to the epidemic they belong to: the Black Death, smallpox, cholera, the 1918 flu...",
    "es": "Relaciona lugares, personas y descubrimientos con la epidemia a la que pertenecen: la peste negra, la viruela, el cólera, la gripe de 1918...",
    "where": [
-    "src/learn/learn.ts:442"
+    "src/learn/learn.ts:465"
    ]
   },
   {
    "en": "Match places, people and goods to the great journey or trade route they belong to.",
    "es": "Relaciona lugares, personas y mercancías con el gran viaje o la ruta comercial a la que pertenecen.",
    "where": [
-    "src/learn/learn.ts:440"
+    "src/learn/learn.ts:463"
    ]
   },
   {
    "en": "Match sacred places, texts and teachers to the faith or school of thought they belong to.",
    "es": "Relaciona lugares sagrados, textos y maestros con la religión o la escuela de pensamiento a la que pertenecen.",
    "where": [
-    "src/learn/learn.ts:441"
+    "src/learn/learn.ts:464"
    ]
   },
   {
    "en": "Match towns, witnesses and discoveries to the eruption, earthquake or tsunami they belong to.",
    "es": "Relaciona pueblos, testigos y descubrimientos con la erupción, el terremoto o el tsunami al que pertenecen.",
    "where": [
-    "src/learn/learn.ts:443"
+    "src/learn/learn.ts:466"
    ]
   },
   {
@@ -22162,7 +22596,7 @@
    "en": "May · the saguaro’s crown",
    "es": "Mayo · la corona del saguaro",
    "where": [
-    "src/learn/tours.ts:1021"
+    "src/learn/tours.ts:1059"
    ]
   },
   {
@@ -22247,7 +22681,7 @@
    "en": "Measured down from the ground, or from the sea’s surface for trenches, wrecks and dives.",
    "es": "Medido desde el suelo, o desde la superficie del mar para fosas, naufragios y buceos.",
    "where": [
-    "src/learn/learn.ts:2022"
+    "src/learn/learn.ts:2055"
    ]
   },
   {
@@ -22258,10 +22692,24 @@
    ]
   },
   {
+   "en": "Meat and Down sheep",
+   "es": "Ovejas de carne",
+   "where": [
+    "src/layers/breeds-data.ts:74"
+   ]
+  },
+  {
    "en": "Meat and milk of herds",
    "es": "Carne y leche de los rebaños",
    "where": [
     "src/then/lifepast.ts:190"
+   ]
+  },
+  {
+   "en": "Meat and village goats",
+   "es": "Cabras de carne y de aldea",
+   "where": [
+    "src/layers/breeds-data.ts:81"
    ]
   },
   {
@@ -22350,6 +22798,13 @@
    ]
   },
   {
+   "en": "Mehrgarh, about 6500 BC",
+   "es": "Mehrgarh, hacia 6500 a. C.",
+   "where": [
+    "src/learn/tours.ts:922"
+   ]
+  },
+  {
    "en": "Melbourne, 1859",
    "es": "Melbourne, 1859",
    "where": [
@@ -22413,6 +22868,13 @@
    ]
   },
   {
+   "en": "Memphis, about 3000 BC",
+   "es": "Menfis, hacia 3000 a. C.",
+   "where": [
+    "src/learn/tours.ts:925"
+   ]
+  },
+  {
    "en": "Men from about a dozen clubs and schools met at the Freemasons’ Tavern and founded the Football Association. Its laws became the football most of the world plays.",
    "es": "Representantes de una docena de clubes y escuelas se reunieron en la Freemasons’ Tavern y fundaron la Football Association. Sus reglas se volvieron el fútbol que juega casi todo el mundo.",
    "where": [
@@ -22443,7 +22905,7 @@
    "es": "Mercurio",
    "where": [
     "src/geology/data.ts:227",
-    "src/learn/tours.ts:923",
+    "src/learn/tours.ts:961",
     "src/sky/scope-extras.ts:24",
     "src/sky/sky.ts:30",
     "src/sky/tonight.ts:55"
@@ -22454,6 +22916,20 @@
    "es": "Choques de estrellas de neutrones",
    "where": [
     "src/sky/elements.ts:33"
+   ]
+  },
+  {
+   "en": "Merinos and fine-wool sheep",
+   "es": "Merinos y ovejas de lana fina",
+   "where": [
+    "src/layers/breeds-data.ts:72"
+   ]
+  },
+  {
+   "en": "Merinos shipped from the Cape reached Sydney, and John and Elizabeth Macarthur bought some. Elizabeth ran the flocks for years while John was away, and Australia became the great land of wool.",
+   "es": "Unos merinos llevados desde El Cabo llegaron a Sídney, y John y Elizabeth Macarthur compraron algunos. Elizabeth manejó los rebaños durante años mientras John estaba lejos, y Australia se convirtió en la gran tierra de la lana.",
+   "where": [
+    "src/learn/tours.ts:930"
    ]
   },
   {
@@ -22560,7 +23036,7 @@
    "en": "Methuselah · the oldest",
    "es": "Matusalén · el más viejo",
    "where": [
-    "src/learn/tours.ts:1007"
+    "src/learn/tours.ts:1045"
    ]
   },
   {
@@ -22676,7 +23152,7 @@
    "en": "Midnight zone (1 000–4 000 m)",
    "es": "Zona de medianoche (1 000–4 000 m)",
    "where": [
-    "src/learn/learn.ts:1604"
+    "src/learn/learn.ts:1632"
    ]
   },
   {
@@ -22698,6 +23174,13 @@
    "es": "Milanesa a la napolitana",
    "where": [
     "src/learn/tours.ts:332"
+   ]
+  },
+  {
+   "en": "Milk or beef, fine wool or long wool, eggs or the table: which kind is each cattle, sheep or chicken breed?",
+   "es": "Leche o carne, lana fina o lana larga, huevos o carne: ¿de qué tipo es cada raza de vaca, oveja o gallina?",
+   "where": [
+    "src/learn/learn.ts:462"
    ]
   },
   {
@@ -22835,6 +23318,13 @@
    ]
   },
   {
+   "en": "Mohair and cashmere goats",
+   "es": "Cabras de mohair y de cachemira",
+   "where": [
+    "src/layers/breeds-data.ts:82"
+   ]
+  },
+  {
    "en": "Mohenjo-daro",
    "es": "Mohenjo-daro",
    "where": [
@@ -22881,6 +23371,13 @@
    "es": "Mongolia hoy",
    "where": [
     "src/learn/tours.ts:900"
+   ]
+  },
+  {
+   "en": "Mongolia, 2010",
+   "es": "Mongolia, 2010",
+   "where": [
+    "src/learn/tours.ts:934"
    ]
   },
   {
@@ -23151,7 +23648,7 @@
    "en": "Most of the oxygen we breathe, and much of the silicon in rocks, was made inside massive stars and thrown out when they exploded.",
    "es": "La mayor parte del oxígeno que respiramos, y buena parte del silicio de las rocas, se formó dentro de estrellas masivas y salió despedido cuando estallaron.",
    "where": [
-    "src/learn/tours.ts:958"
+    "src/learn/tours.ts:996"
    ]
   },
   {
@@ -23295,7 +23792,7 @@
    "en": "Move it with another tap, or pin it here.",
    "es": "Muévelo con otro toque, o ponlo aquí.",
    "where": [
-    "src/play/pin.ts:161",
+    "src/play/pin.ts:162",
     "src/play/rounds.ts:175"
    ]
   },
@@ -23359,7 +23856,7 @@
    "en": "Mundora · Daily challenge",
    "es": "Mundora · Reto del día",
    "where": [
-    "src/learn/learn.ts:1757"
+    "src/learn/learn.ts:1785"
    ]
   },
   {
@@ -23434,7 +23931,7 @@
    "es": "Música y baile",
    "where": [
     "src/app/i18n.ts:256",
-    "src/learn/learn.ts:2748",
+    "src/learn/learn.ts:2781",
     "src/modes/stories.ts:213"
    ]
   },
@@ -23667,7 +24164,7 @@
    "en": "Name the sea feature",
    "es": "Nombra la forma submarina",
    "where": [
-    "src/learn/learn.ts:457"
+    "src/learn/learn.ts:480"
    ]
   },
   {
@@ -23794,7 +24291,7 @@
    "en": "Narwhal · Baffin Bay",
    "es": "Narval · bahía de Baffin",
    "where": [
-    "src/learn/tours.ts:997"
+    "src/learn/tours.ts:1035"
    ]
   },
   {
@@ -23888,7 +24385,7 @@
    "en": "Native to northern Argentina, the jacaranda is the city’s signature tree, and in the southern spring it paints squares and avenues violet.",
    "es": "Nativo del norte de Argentina, el jacarandá es el árbol distintivo de la ciudad, y en la primavera austral tiñe de violeta plazas y avenidas.",
    "where": [
-    "src/learn/tours.ts:1027"
+    "src/learn/tours.ts:1065"
    ]
   },
   {
@@ -23911,7 +24408,7 @@
    "es": "Desastres naturales",
    "where": [
     "src/app/i18n.ts:253",
-    "src/learn/learn.ts:2748",
+    "src/learn/learn.ts:2781",
     "src/modes/stories.ts:212"
    ]
   },
@@ -23972,7 +24469,7 @@
    "en": "Nature expert! 🐾",
    "es": "¡Experto en naturaleza! 🐾",
    "where": [
-    "src/learn/learn.ts:2249"
+    "src/learn/learn.ts:2282"
    ]
   },
   {
@@ -24041,10 +24538,17 @@
    ]
   },
   {
+   "en": "Near Lake Tai, farmers of the Liangzhu culture left the oldest silk cloth yet found. Legend credits the empress Leizu, who saw a cocoon unwind in her tea.",
+   "es": "Cerca del lago Tai, agricultores de la cultura Liangzhu dejaron la tela de seda más antigua hallada hasta hoy. La leyenda se la atribuye a la emperatriz Leizu, que vio un capullo deshacerse en su té.",
+   "where": [
+    "src/learn/tours.ts:941"
+   ]
+  },
+  {
    "en": "Near Morondava, in Madagascar, Grandidier’s baobabs up to 30 m tall line a dirt road. Some are about 800 years old; the forest they grew in is long gone.",
    "es": "Cerca de Morondava, en Madagascar, baobabs de Grandidier de hasta 30 m bordean un camino de tierra. Algunos tienen unos 800 años; el bosque en que crecieron desapareció hace mucho.",
    "where": [
-    "src/learn/tours.ts:1010"
+    "src/learn/tours.ts:1048"
    ]
   },
   {
@@ -24060,6 +24564,13 @@
    "where": [
     "src/green/finder.ts:86",
     "src/wild/finder.ts:136"
+   ]
+  },
+  {
+   "en": "Near the Tigris, villagers began to keep the aurochs, a wild bull that could kill a man. Their cattle grew smaller, and DNA suggests all humpless cattle descend from perhaps 80 wild cows.",
+   "es": "Cerca del Tigris, los aldeanos empezaron a criar el uro, un toro salvaje capaz de matar a un hombre. Su ganado se hizo más pequeño, y el ADN sugiere que todas las vacas sin joroba descienden de quizá 80 vacas salvajes.",
+   "where": [
+    "src/learn/tours.ts:920"
    ]
   },
   {
@@ -24080,7 +24591,7 @@
    "en": "Near the south pole",
    "es": "Cerca del polo sur",
    "where": [
-    "src/learn/tours.ts:950"
+    "src/learn/tours.ts:988"
    ]
   },
   {
@@ -24179,14 +24690,14 @@
    "en": "Needs an internet connection ({0}).",
    "es": "Necesita conexión a internet ({0}).",
    "where": [
-    "src/learn/learn.ts:3118"
+    "src/learn/learn.ts:3151"
    ]
   },
   {
    "en": "Needs an internet connection.",
    "es": "Necesita conexión a internet.",
    "where": [
-    "src/learn/learn.ts:3117"
+    "src/learn/learn.ts:3150"
    ]
   },
   {
@@ -24239,7 +24750,7 @@
    "en": "Neptune’s big moon orbits backwards, so it was probably captured. Voyager 2 saw dark plumes rising from its frozen surface.",
    "es": "La gran luna de Neptuno gira al revés, así que probablemente fue capturada. La Voyager 2 vio penachos oscuros que se elevaban de su superficie helada.",
    "where": [
-    "src/learn/tours.ts:937"
+    "src/learn/tours.ts:975"
    ]
   },
   {
@@ -24306,6 +24817,13 @@
    ]
   },
   {
+   "en": "New South Wales, 1797",
+   "es": "Nueva Gales del Sur, 1797",
+   "where": [
+    "src/learn/tours.ts:930"
+   ]
+  },
+  {
    "en": "New York falls, 1776",
    "es": "Cae Nueva York, 1776",
    "where": [
@@ -24337,7 +24855,7 @@
    "en": "New Zealand’s largest kauri, in the Waipoua Forest, is 51 m tall with a trunk almost 14 m around. Its Māori name means lord of the forest; it may be 2,000 years old.",
    "es": "El mayor kauri de Nueva Zelanda, en el bosque de Waipoua, mide 51 m y su tronco tiene casi 14 m de contorno. Su nombre maorí significa señor del bosque; podría tener 2000 años.",
    "where": [
-    "src/learn/tours.ts:1012"
+    "src/learn/tours.ts:1050"
    ]
   },
   {
@@ -24353,7 +24871,7 @@
    "where": [
     "src/fill/fill.ts:440",
     "src/fill/states.ts:266",
-    "src/learn/learn.ts:400",
+    "src/learn/learn.ts:420",
     "src/master/master.ts:575",
     "src/master/master.ts:727"
    ]
@@ -24366,7 +24884,7 @@
     "src/green/cards.ts:64",
     "src/guide/guide.ts:155",
     "src/legacy/legacy.ts:200",
-    "src/modes/stories.ts:806"
+    "src/modes/stories.ts:809"
    ]
   },
   {
@@ -24396,7 +24914,7 @@
    "es": "¡Nuevo récord personal!",
    "where": [
     "src/addons/player.ts:446",
-    "src/learn/learn.ts:2261"
+    "src/learn/learn.ts:2294"
    ]
   },
   {
@@ -24477,7 +24995,7 @@
    "en": "Next place",
    "es": "Siguiente lugar",
    "where": [
-    "src/play/pin.ts:172"
+    "src/play/pin.ts:173"
    ]
   },
   {
@@ -24545,6 +25063,13 @@
    "es": "Sushi nigiri, 1824",
    "where": [
     "src/learn/tours.ts:303"
+   ]
+  },
+  {
+   "en": "Nine white ducks from China survived a voyage of 124 days to New York. Their descendants made Long Island the duck capital of America, and the Pekin the world’s main meat duck.",
+   "es": "Nueve patos blancos de China sobrevivieron a un viaje de 124 días hasta Nueva York. Sus descendientes hicieron de Long Island la capital del pato de Estados Unidos, y del pekinés el principal pato de carne del mundo.",
+   "where": [
+    "src/learn/tours.ts:952"
    ]
   },
   {
@@ -25343,7 +25868,7 @@
    "en": "Not quite. ",
    "es": "No exactamente. ",
    "where": [
-    "src/learn/learn.ts:1169"
+    "src/learn/learn.ts:1197"
    ]
   },
   {
@@ -25606,7 +26131,7 @@
    "en": "November · jacarandas of Buenos Aires",
    "es": "Noviembre · los jacarandás de Buenos Aires",
    "where": [
-    "src/learn/tours.ts:1027"
+    "src/learn/tours.ts:1065"
    ]
   },
   {
@@ -25633,7 +26158,7 @@
    "es": "Hoy en",
    "where": [
     "src/artguide/cards.ts:47",
-    "src/modes/stories.ts:1614"
+    "src/modes/stories.ts:1617"
    ]
   },
   {
@@ -25696,6 +26221,13 @@
    ]
   },
   {
+   "en": "Ocean View, 1923",
+   "es": "Ocean View, 1923",
+   "where": [
+    "src/learn/tours.ts:953"
+   ]
+  },
+  {
    "en": "Ocean convergent",
    "es": "Convergente oceánica",
    "where": [
@@ -25713,7 +26245,7 @@
    "en": "Ocean explorer! 🌊",
    "es": "¡Explorador del océano! 🌊",
    "where": [
-    "src/learn/learn.ts:2249"
+    "src/learn/learn.ts:2282"
    ]
   },
   {
@@ -25772,7 +26304,7 @@
    "en": "October · the flowering desert",
    "es": "Octubre · el desierto florido",
    "where": [
-    "src/learn/tours.ts:1026"
+    "src/learn/tours.ts:1064"
    ]
   },
   {
@@ -25793,14 +26325,14 @@
    "en": "Official in {0}",
    "es": "Oficial en {0}",
    "where": [
-    "src/learn/learn.ts:2675"
+    "src/learn/learn.ts:2708"
    ]
   },
   {
    "en": "Official in {0} and {1} more",
    "es": "Oficial en {0} y {1} más",
    "where": [
-    "src/learn/learn.ts:2674"
+    "src/learn/learn.ts:2707"
    ]
   },
   {
@@ -25850,7 +26382,7 @@
    "en": "Old Tjikko · older roots",
    "es": "Old Tjikko · raíces más viejas",
    "where": [
-    "src/learn/tours.ts:1008"
+    "src/learn/tours.ts:1046"
    ]
   },
   {
@@ -25871,7 +26403,7 @@
    "en": "Oldest first:",
    "es": "Del más antiguo al más reciente:",
    "where": [
-    "src/learn/learn.ts:2350"
+    "src/learn/learn.ts:2383"
    ]
   },
   {
@@ -25928,7 +26460,7 @@
    "en": "Omega Centauri",
    "es": "Omega Centauri",
    "where": [
-    "src/learn/tours.ts:970"
+    "src/learn/tours.ts:1008"
    ]
   },
   {
@@ -25991,7 +26523,7 @@
    "en": "On 17 August 2017, detectors caught gravitational waves from two neutron stars colliding about 130 million light-years away, and telescopes saw the glow of freshly made heavy elements. Collisions like this made most of the gold and platinum.",
    "es": "El 17 de agosto de 2017, los detectores captaron ondas gravitacionales de dos estrellas de neutrones que chocaron a unos 130 millones de años luz, y los telescopios vieron el brillo de elementos pesados recién formados. Choques como ese formaron la mayor parte del oro y el platino.",
    "where": [
-    "src/learn/tours.ts:961"
+    "src/learn/tours.ts:999"
    ]
   },
   {
@@ -26005,7 +26537,7 @@
    "en": "On 20 July 1969 Neil Armstrong and Buzz Aldrin landed in the Sea of Tranquility, while Michael Collins circled overhead.",
    "es": "El 20 de julio de 1969 Neil Armstrong y Buzz Aldrin alunizaron en el Mar de la Tranquilidad, mientras Michael Collins daba vueltas en órbita.",
    "where": [
-    "src/learn/tours.ts:944"
+    "src/learn/tours.ts:982"
    ]
   },
   {
@@ -26089,7 +26621,7 @@
    "en": "On Fulufjället mountain in Sweden, a small Norway spruce grows from roots dated to about 9,500 years ago. Its trunk is young: the tree keeps regrowing from the same roots.",
    "es": "En el monte Fulufjället, en Suecia, una pequeña pícea crece de raíces datadas en unos 9500 años. Su tronco es joven: el árbol vuelve a brotar una y otra vez de las mismas raíces.",
    "where": [
-    "src/learn/tours.ts:1008"
+    "src/learn/tours.ts:1046"
    ]
   },
   {
@@ -26104,6 +26636,13 @@
    "es": "En la costa del Golfo de México, los pueblos convertían el látex del árbol del hule en pelotas que rebotaban mezclándolo con jugo de una enredadera, unos 3400 años antes de Goodyear.",
    "where": [
     "src/learn/tours.ts:798"
+   ]
+  },
+  {
+   "en": "On Minoan Crete, young men and women grasped charging bulls and vaulted over them, as the palace frescoes show. Later Greeks told of the Minotaur in the labyrinth.",
+   "es": "En la Creta minoica, muchachos y muchachas tomaban por los cuernos a toros que embestían y saltaban sobre ellos, como muestran los frescos del palacio. Más tarde, los griegos contaron la historia del Minotauro en el laberinto.",
+   "where": [
+    "src/learn/tours.ts:926"
    ]
   },
   {
@@ -26187,7 +26726,7 @@
    "en": "On the Valensole Plateau, rows of lavender stretch to the horizon beside golden wheat, in full colour from late June to mid-July, before the harvest.",
    "es": "En la meseta de Valensole, hileras de lavanda se extienden hasta el horizonte junto al trigo dorado, en pleno color de fines de junio a mediados de julio, antes de la cosecha.",
    "where": [
-    "src/learn/tours.ts:1023"
+    "src/learn/tours.ts:1061"
    ]
   },
   {
@@ -26209,6 +26748,13 @@
    "es": "En el borde del desierto, al oeste del actual El Cairo, tres faraones construyeron las pirámides de Guiza entre el 2600 y el 2500 a. C. aproximadamente, con la Gran Esfinge al lado.",
    "where": [
     "src/learn/tours.ts:172"
+   ]
+  },
+  {
+   "en": "On the edge of the Indus plain, people tamed a second wild cattle, the Indian aurochs. Its humped descendant, the zebu, bears heat, drought and ticks better than any European cow.",
+   "es": "En el borde de la llanura del Indo, la gente domesticó otro bovino salvaje, el uro indio. Su descendiente con joroba, el cebú, soporta el calor, la sequía y las garrapatas mejor que cualquier vaca europea.",
+   "where": [
+    "src/learn/tours.ts:922"
    ]
   },
   {
@@ -26339,7 +26885,7 @@
    "en": "On the {0} map",
    "es": "En el mapa de {0}",
    "where": [
-    "src/layers/packs/breeds.ts:367"
+    "src/layers/packs/breeds.ts:395"
    ]
   },
   {
@@ -26348,8 +26894,8 @@
    "where": [
     "src/addons/learn.ts:140",
     "src/features.ts:176",
-    "src/learn/learn.ts:319",
-    "src/learn/learn.ts:3050"
+    "src/learn/learn.ts:339",
+    "src/learn/learn.ts:3083"
    ]
   },
   {
@@ -26695,7 +27241,7 @@
     "src/deeptime/deeptime.ts:988",
     "src/deeptime/deeptime.ts:1015",
     "src/green/cards.ts:200",
-    "src/layers/packs/breeds.ts:362",
+    "src/layers/packs/breeds.ts:390",
     "src/layers/packs/heritage.ts:530"
    ]
   },
@@ -26813,6 +27359,13 @@
    ]
   },
   {
+   "en": "Ornamental chickens and bantams",
+   "es": "Gallinas ornamentales y enanas",
+   "where": [
+    "src/layers/breeds-data.ts:91"
+   ]
+  },
+  {
    "en": "Oslo 1952",
    "es": "Oslo 1952",
    "where": [
@@ -26897,7 +27450,7 @@
    "en": "Our Moon always shows us the same face. Its dark \"seas\" are old lava plains; twelve people walked on it between 1969 and 1972.",
    "es": "Nuestra Luna siempre nos muestra la misma cara. Sus «mares» oscuros son antiguas llanuras de lava; doce personas caminaron sobre ella entre 1969 y 1972.",
    "where": [
-    "src/learn/tours.ts:925"
+    "src/learn/tours.ts:963"
    ]
   },
   {
@@ -26955,7 +27508,7 @@
    "en": "Our planet",
    "es": "Nuestro planeta",
    "where": [
-    "src/learn/learn.ts:2748"
+    "src/learn/learn.ts:2781"
    ]
   },
   {
@@ -27015,7 +27568,7 @@
    "es": "De {0}",
    "where": [
     "src/play/lifeguess.ts:147",
-    "src/play/pin.ts:148",
+    "src/play/pin.ts:149",
     "src/play/rounds.ts:158",
     "src/play/whenguess.ts:176"
    ]
@@ -27024,7 +27577,7 @@
    "en": "Out to Eris",
    "es": "Hasta Eris",
    "where": [
-    "src/learn/tours.ts:939",
+    "src/learn/tours.ts:977",
     "src/space/orrery.ts:35"
    ]
   },
@@ -27084,7 +27637,7 @@
    "en": "Over Paranal, in Chile’s Atacama Desert, one of the darkest skies on Earth, the Southern Cross shines in the south. Its long bar points toward the south celestial pole.",
    "es": "Sobre Paranal, en el desierto de Atacama, en Chile, uno de los cielos más oscuros de la Tierra, brilla al sur la Cruz del Sur. Su brazo largo apunta hacia el polo sur celeste.",
    "where": [
-    "src/learn/tours.ts:966"
+    "src/learn/tours.ts:1004"
    ]
   },
   {
@@ -27134,7 +27687,7 @@
    "en": "Oxygen from exploding giants",
    "es": "Oxígeno de gigantes que estallan",
    "where": [
-    "src/learn/tours.ts:958"
+    "src/learn/tours.ts:996"
    ]
   },
   {
@@ -27354,7 +27907,7 @@
    "en": "Pando · one tree, a whole forest",
    "es": "Pando · un árbol, todo un bosque",
    "where": [
-    "src/learn/tours.ts:1009"
+    "src/learn/tours.ts:1047"
    ]
   },
   {
@@ -27403,7 +27956,7 @@
    "en": "Paper, algebra, the 365-day year, the tomato…: which past civilization gave it to us?",
    "es": "El papel, el álgebra, el año de 365 días, el tomate…: ¿qué civilización del pasado nos lo dio?",
    "where": [
-    "src/learn/learn.ts:459"
+    "src/learn/learn.ts:482"
    ]
   },
   {
@@ -27574,10 +28127,17 @@
    "es": "Pausa",
    "where": [
     "src/addons/player.ts:590",
-    "src/learn/learn.ts:2866",
+    "src/learn/learn.ts:2899",
     "src/master/master.ts:920",
     "src/space/around.ts:1261",
     "src/then/machine.ts:795"
+   ]
+  },
+  {
+   "en": "Pawnee Farm Arlinda Chief, a Holstein bull born here, had 16,000 daughters through artificial insemination. He also passed on a hidden mutation that killed half a million calves.",
+   "es": "Pawnee Farm Arlinda Chief, un toro holstein nacido aquí, tuvo 16 000 hijas gracias a la inseminación artificial. También transmitió una mutación oculta que mató a medio millón de terneros.",
+   "where": [
+    "src/learn/tours.ts:933"
    ]
   },
   {
@@ -27864,6 +28424,13 @@
    ]
   },
   {
+   "en": "Philadelphia, 1852",
+   "es": "Filadelfia, 1852",
+   "where": [
+    "src/learn/tours.ts:951"
+   ]
+  },
+  {
    "en": "Philip II ordered royal stables built here to breed the ideal Spanish horse from Andalusian mares. Spanish horses became the pride of Europe’s courts, and ancestors of breeds from the Lipizzaner to the Criollo.",
    "es": "Felipe II mandó construir aquí unas caballerizas reales para criar el caballo español ideal a partir de yeguas andaluzas. Los caballos españoles fueron el orgullo de las cortes europeas y antepasados de razas que van del lipizano al criollo.",
    "where": [
@@ -28106,14 +28673,14 @@
    "en": "Pick the right capital city.",
    "es": "Elige la capital correcta.",
    "where": [
-    "src/learn/learn.ts:418"
+    "src/learn/learn.ts:438"
    ]
   },
   {
    "en": "Pick the year it was built, made or first recorded.",
    "es": "Elige el año en que se construyó, se hizo o aparece por primera vez.",
    "where": [
-    "src/learn/learn.ts:425"
+    "src/learn/learn.ts:445"
    ]
   },
   {
@@ -28167,6 +28734,34 @@
    ]
   },
   {
+   "en": "Pig and poultry breeds",
+   "es": "Razas de cerdos y aves de corral",
+   "where": [
+    "src/layers/packs/breeds.ts:230"
+   ]
+  },
+  {
+   "en": "Pigs and poultry: their breeds",
+   "es": "Cerdos y aves de corral: sus razas",
+   "where": [
+    "src/modes/stories.ts:576"
+   ]
+  },
+  {
+   "en": "Pigs for pork and bacon",
+   "es": "Cerdos de carne",
+   "where": [
+    "src/layers/breeds-data.ts:86"
+   ]
+  },
+  {
+   "en": "Pigs, poultry and bees",
+   "es": "Cerdos, aves de corral y abejas",
+   "where": [
+    "src/learn/tours.ts:938"
+   ]
+  },
+  {
    "en": "Pilbara, Australia",
    "es": "Pilbara, Australia",
    "where": [
@@ -28185,15 +28780,15 @@
    "es": "Pon el pin",
    "where": [
     "src/play/menu.ts:28",
-    "src/play/pin.ts:141",
-    "src/play/pin.ts:151"
+    "src/play/pin.ts:142",
+    "src/play/pin.ts:152"
    ]
   },
   {
    "en": "Pin it here",
    "es": "Ponlo aquí",
    "where": [
-    "src/play/pin.ts:162",
+    "src/play/pin.ts:163",
     "src/play/rounds.ts:176"
    ]
   },
@@ -28201,7 +28796,7 @@
    "en": "Pin it needs its places; check your connection.",
    "es": "Pon el pin necesita sus lugares; revisa tu conexión.",
    "where": [
-    "src/play/pin.ts:62"
+    "src/play/pin.ts:63"
    ]
   },
   {
@@ -28229,7 +28824,7 @@
    "en": "Pink river dolphin · Mamirauá",
    "es": "Delfín rosado · Mamirauá",
    "where": [
-    "src/learn/tours.ts:988"
+    "src/learn/tours.ts:1026"
    ]
   },
   {
@@ -28282,7 +28877,7 @@
    "es": "Epidemias y curas",
    "where": [
     "src/app/i18n.ts:250",
-    "src/learn/learn.ts:2748",
+    "src/learn/learn.ts:2781",
     "src/modes/stories.ts:211"
    ]
   },
@@ -28529,7 +29124,7 @@
    "where": [
     "src/addons/player.ts:440",
     "src/fill/fill.ts:665",
-    "src/learn/learn.ts:2254",
+    "src/learn/learn.ts:2287",
     "src/master/master.ts:956",
     "src/master/master.ts:964"
    ]
@@ -28673,7 +29268,7 @@
    "en": "Pluto",
    "es": "Plutón",
    "where": [
-    "src/learn/tours.ts:938",
+    "src/learn/tours.ts:976",
     "src/space/orrery.ts:25",
     "src/space/worlds.ts:169"
    ]
@@ -28717,7 +29312,7 @@
    "en": "Polar bear · Churchill",
    "es": "Oso polar · Churchill",
    "where": [
-    "src/learn/tours.ts:995"
+    "src/learn/tours.ts:1033"
    ]
   },
   {
@@ -28988,6 +29583,13 @@
    ]
   },
   {
+   "en": "Primitive and island sheep",
+   "es": "Ovejas primitivas y de islas",
+   "where": [
+    "src/layers/breeds-data.ts:76"
+   ]
+  },
+  {
    "en": "Print",
    "es": "Imprimir",
    "where": [
@@ -29137,7 +29739,7 @@
    "en": "Put them in order",
    "es": "Ordénalos en el tiempo",
    "where": [
-    "src/learn/learn.ts:422"
+    "src/learn/learn.ts:442"
    ]
   },
   {
@@ -29151,14 +29753,14 @@
    "en": "Put them in order: tap the oldest first.",
    "es": "Ordénalos: toca primero el más antiguo.",
    "where": [
-    "src/learn/learn.ts:2350"
+    "src/learn/learn.ts:2383"
    ]
   },
   {
    "en": "Put them in order: tap the shallowest first.",
    "es": "Ordénalas: toca primero la menos profunda.",
    "where": [
-    "src/learn/learn.ts:1662"
+    "src/learn/learn.ts:1690"
    ]
   },
   {
@@ -29183,6 +29785,13 @@
    ]
   },
   {
+   "en": "Qianshanyang, about 2700 BC",
+   "es": "Qianshanyang, hacia 2700 a. C.",
+   "where": [
+    "src/learn/tours.ts:941"
+   ]
+  },
+  {
    "en": "Quarks, electrons and light",
    "es": "Quarks, electrones y luz",
    "where": [
@@ -29201,7 +29810,7 @@
    "es": "Pregunta",
    "where": [
     "src/addons/player.ts:255",
-    "src/learn/learn.ts:1988"
+    "src/learn/learn.ts:2021"
    ]
   },
   {
@@ -29209,9 +29818,9 @@
    "es": "Concurso",
    "where": [
     "src/addons/player.ts:217",
-    "src/learn/learn.ts:317",
-    "src/learn/learn.ts:510",
-    "src/learn/learn.ts:1955"
+    "src/learn/learn.ts:337",
+    "src/learn/learn.ts:533",
+    "src/learn/learn.ts:1988"
    ]
   },
   {
@@ -29323,7 +29932,7 @@
    "en": "Rare",
    "es": "Escasa",
    "where": [
-    "src/layers/breeds-data.ts:62"
+    "src/layers/breeds-data.ts:103"
    ]
   },
   {
@@ -29425,8 +30034,8 @@
    "where": [
     "src/addons/player.ts:597",
     "src/deeptime/deeptime.ts:1202",
-    "src/learn/learn.ts:2881",
-    "src/modes/stories.ts:1812",
+    "src/learn/learn.ts:2914",
+    "src/modes/stories.ts:1815",
     "src/ui/ambient.ts:93"
    ]
   },
@@ -29469,7 +30078,7 @@
    "en": "Read more about it",
    "es": "Más información",
    "where": [
-    "src/modes/stories.ts:1610"
+    "src/modes/stories.ts:1613"
    ]
   },
   {
@@ -29628,7 +30237,7 @@
    "where": [
     "src/app/i18n.ts:88",
     "src/layers/packs/regional.ts:234",
-    "src/learn/learn.ts:504",
+    "src/learn/learn.ts:527",
     "src/master/master.ts:1260",
     "src/mydata/mydata.ts:264"
    ]
@@ -29706,7 +30315,7 @@
    "es": "Religiones y filosofías",
    "where": [
     "src/app/i18n.ts:244",
-    "src/learn/learn.ts:2748",
+    "src/learn/learn.ts:2781",
     "src/modes/stories.ts:209"
    ]
   },
@@ -29931,7 +30540,7 @@
     "src/addons/player.ts:429",
     "src/app/i18n.ts:205",
     "src/app/i18n.ts:315",
-    "src/learn/learn.ts:2252",
+    "src/learn/learn.ts:2285",
     "src/play/hilo.ts:169"
    ]
   },
@@ -29967,7 +30576,7 @@
    "en": "Rhinoceros · Hluhluwe–iMfolozi",
    "es": "Rinoceronte · Hluhluwe–iMfolozi",
    "where": [
-    "src/learn/tours.ts:983"
+    "src/learn/tours.ts:1021"
    ]
   },
   {
@@ -30003,6 +30612,13 @@
    "es": "Arroz",
    "where": [
     "src/then/lifepast.ts:186"
+   ]
+  },
+  {
+   "en": "Rice farmers near the mouth of the Yangtze were raising geese 7,000 years ago. Wild geese only winter there, so these goslings were hatched by people: the goose may be the oldest tamed bird.",
+   "es": "Unos cultivadores de arroz cerca de la desembocadura del Yangtsé criaban gansos hace 7000 años. Los gansos salvajes solo pasan allí el invierno, así que esas crías nacieron en manos humanas: el ganso quizá sea el ave domesticada más antigua.",
+   "where": [
+    "src/learn/tours.ts:940"
    ]
   },
   {
@@ -30079,14 +30695,14 @@
    "en": "Right where it grows! ",
    "es": "¡Justo donde crece! ",
    "where": [
-    "src/learn/learn.ts:1923"
+    "src/learn/learn.ts:1956"
    ]
   },
   {
    "en": "Right where it lives! ",
    "es": "¡Justo donde vive! ",
    "where": [
-    "src/learn/learn.ts:1928"
+    "src/learn/learn.ts:1961"
    ]
   },
   {
@@ -30119,11 +30735,18 @@
    ]
   },
   {
+   "en": "Rinderpest arrived here, probably with cattle for an Italian army. In ten years it swept to the Cape, killing up to nine in ten cattle and leaving herding peoples to starve.",
+   "es": "La peste bovina llegó aquí, probablemente con ganado para un ejército italiano. En diez años llegó hasta El Cabo, mató hasta nueve de cada diez reses y dejó a los pueblos ganaderos en la hambruna.",
+   "where": [
+    "src/learn/tours.ts:932"
+   ]
+  },
+  {
    "en": "Ringed: new at the time ({0})",
    "es": "Con anillo: nuevos en ese momento ({0})",
    "where": [
     "src/layers/packs/breeds.ts:159",
-    "src/layers/packs/breeds.ts:313",
+    "src/layers/packs/breeds.ts:337",
     "src/layers/packs/heritage.ts:492",
     "src/layers/packs/heritage.ts:680"
    ]
@@ -30233,6 +30856,13 @@
    "es": "Riversleigh, Australia",
    "where": [
     "src/geology/data.ts:355"
+   ]
+  },
+  {
+   "en": "Robert Bakewell kept the animals that fattened fastest on the least food and mated close relatives to fix what he wanted. His New Leicester sheep and Longhorn cattle began modern breeding.",
+   "es": "Robert Bakewell se quedó con los animales que engordaban más rápido con menos alimento y cruzó parientes cercanos para fijar lo que buscaba. Sus ovejas New Leicester y sus vacas Longhorn dieron comienzo a la cría moderna.",
+   "where": [
+    "src/learn/tours.ts:929"
    ]
   },
   {
@@ -30389,6 +31019,13 @@
    "es": "Roma a través del tiempo",
    "where": [
     "src/learn/tours.ts:129"
+   ]
+  },
+  {
+   "en": "Rome, 2011",
+   "es": "Roma, 2011",
+   "where": [
+    "src/learn/tours.ts:935"
    ]
   },
   {
@@ -30577,7 +31214,7 @@
    "en": "SEAT, Pixar, KFC…: which company owns each one?",
    "es": "SEAT, Pixar, KFC…: ¿qué empresa es dueña de cada una?",
    "where": [
-    "src/learn/learn.ts:463"
+    "src/learn/learn.ts:486"
    ]
   },
   {
@@ -30848,7 +31485,7 @@
    "en": "Saturn",
    "es": "Saturno",
    "where": [
-    "src/learn/tours.ts:933",
+    "src/learn/tours.ts:971",
     "src/sky/scope-extras.ts:25",
     "src/sky/sky.ts:34",
     "src/sky/tonight.ts:59",
@@ -30859,7 +31496,7 @@
    "en": "Saturn is so light it would float in a big enough bathtub. Its rings are made of countless chunks of ice, from grains to houses.",
    "es": "Saturno es tan ligero que flotaría en una bañera lo bastante grande. Sus anillos son incontables trozos de hielo, de granos a casas.",
    "where": [
-    "src/learn/tours.ts:933"
+    "src/learn/tours.ts:971"
    ]
   },
   {
@@ -30951,7 +31588,7 @@
    "en": "Saved from dying out",
    "es": "Salvada de desaparecer",
    "where": [
-    "src/layers/breeds-data.ts:65"
+    "src/layers/breeds-data.ts:106"
    ]
   },
   {
@@ -31022,7 +31659,7 @@
    "en": "Scarlet macaw · Tambopata",
    "es": "Guacamayo rojo · Tambopata",
    "where": [
-    "src/learn/tours.ts:989"
+    "src/learn/tours.ts:1027"
    ]
   },
   {
@@ -31096,22 +31733,22 @@
     "src/play/hilo.ts:201",
     "src/play/lifeguess.ts:172",
     "src/play/lifeguess.ts:182",
-    "src/play/pin.ts:165",
-    "src/play/pin.ts:174"
+    "src/play/pin.ts:166",
+    "src/play/pin.ts:175"
    ]
   },
   {
    "en": "Scorpius",
    "es": "Escorpio",
    "where": [
-    "src/learn/tours.ts:971"
+    "src/learn/tours.ts:1009"
    ]
   },
   {
    "en": "Scorpius climbs high over the Atacama on June nights. Antares, its red heart, is a supergiant so big that, in the Sun’s place, it would reach past the orbit of Mars.",
    "es": "Escorpio sube alto sobre Atacama en las noches de junio. Antares, su corazón rojo, es una supergigante tan grande que, en lugar del Sol, llegaría más allá de la órbita de Marte.",
    "where": [
-    "src/learn/tours.ts:971"
+    "src/learn/tours.ts:1009"
    ]
   },
   {
@@ -31512,7 +32149,7 @@
    "en": "See it in the story",
    "es": "Verlo en la historia",
    "where": [
-    "src/learn/learn.ts:2081"
+    "src/learn/learn.ts:2114"
    ]
   },
   {
@@ -31520,14 +32157,14 @@
    "es": "Verlo en el mapa",
    "where": [
     "src/addons/cards.ts:67",
-    "src/learn/learn.ts:2574"
+    "src/learn/learn.ts:2607"
    ]
   },
   {
    "en": "See it on the timeline",
    "es": "Verlo en la línea de tiempo",
    "where": [
-    "src/learn/learn.ts:2469"
+    "src/learn/learn.ts:2502"
    ]
   },
   {
@@ -31535,7 +32172,7 @@
    "es": "Ver resultado",
    "where": [
     "src/addons/player.ts:345",
-    "src/learn/learn.ts:1964"
+    "src/learn/learn.ts:1997"
    ]
   },
   {
@@ -31563,7 +32200,7 @@
    "en": "See the families on the map",
    "es": "Ver las familias en el mapa",
    "where": [
-    "src/learn/learn.ts:2701"
+    "src/learn/learn.ts:2734"
    ]
   },
   {
@@ -31581,7 +32218,7 @@
    "where": [
     "src/addons/player.ts:215",
     "src/compare/compare.ts:340",
-    "src/learn/learn.ts:1953",
+    "src/learn/learn.ts:1986",
     "src/play/host.ts:156"
    ]
   },
@@ -31599,7 +32236,7 @@
     "src/play/hilo.ts:197",
     "src/play/lifeguess.ts:180",
     "src/play/outline.ts:213",
-    "src/play/pin.ts:172",
+    "src/play/pin.ts:173",
     "src/play/rounds.ts:186"
    ]
   },
@@ -31740,7 +32377,7 @@
    "en": "September · the Kaas Plateau",
    "es": "Septiembre · la meseta de Kaas",
    "where": [
-    "src/learn/tours.ts:1025"
+    "src/learn/tours.ts:1063"
    ]
   },
   {
@@ -31857,7 +32494,7 @@
    "en": "Shallowest first:",
    "es": "De la menos a la más profunda:",
    "where": [
-    "src/learn/learn.ts:1662"
+    "src/learn/learn.ts:1690"
    ]
   },
   {
@@ -31967,6 +32604,27 @@
    ]
   },
   {
+   "en": "Sheep and goat breeds",
+   "es": "Razas de ovejas y cabras",
+   "where": [
+    "src/layers/packs/breeds.ts:222"
+   ]
+  },
+  {
+   "en": "Sheep and goats: their breeds",
+   "es": "Ovejas y cabras: sus razas",
+   "where": [
+    "src/modes/stories.ts:575"
+   ]
+  },
+  {
+   "en": "Sheep with long woolly fleeces had spread in Mesopotamia. Among the oldest written tablets from Uruk are accounts of sheep, wool and cloth.",
+   "es": "Las ovejas de vellón largo y lanudo se habían extendido por Mesopotamia. Entre las tablillas escritas más antiguas de Uruk hay cuentas de ovejas, lana y telas.",
+   "where": [
+    "src/learn/tours.ts:924"
+   ]
+  },
+  {
    "en": "Sheepdogs and cattle dogs",
    "es": "Perros pastores y boyeros",
    "where": [
@@ -31986,6 +32644,13 @@
    "where": [
     "src/geology/data.ts:295",
     "src/layers/packs/geology.ts:401"
+   ]
+  },
+  {
+   "en": "Shenyang, 2018",
+   "es": "Shenyang, 2018",
+   "where": [
+    "src/learn/tours.ts:955"
    ]
   },
   {
@@ -32014,6 +32679,13 @@
    "es": "Los barcos ya llevaban gran parte del comercio de Asia. Cuando los otomanos tomaron Constantinopla en 1453, los europeos empezaron a buscar su propia ruta marítima a Asia.",
    "where": [
     "src/learn/tours.ts:530"
+   ]
+  },
+  {
+   "en": "Ships of the China trade brought small, fat, fertile Chinese pigs to Britain. Crossed with local pigs, they helped make the Large White, bred around Keighley, and most modern breeds.",
+   "es": "Los barcos del comercio con China trajeron a Gran Bretaña cerdos chinos pequeños, gordos y muy prolíficos. Cruzados con los cerdos locales, ayudaron a crear el Large White, criado en torno a Keighley, y la mayoría de las razas modernas.",
+   "where": [
+    "src/learn/tours.ts:949"
    ]
   },
   {
@@ -32081,7 +32753,7 @@
     "src/layers/packs/artmap.ts:157",
     "src/layers/packs/born.ts:112",
     "src/layers/packs/breeds.ts:98",
-    "src/layers/packs/breeds.ts:265"
+    "src/layers/packs/breeds.ts:289"
    ]
   },
   {
@@ -32126,8 +32798,8 @@
     "src/addons/player.ts:282",
     "src/fill/fill.ts:527",
     "src/fill/states.ts:336",
-    "src/learn/learn.ts:854",
-    "src/learn/learn.ts:2040"
+    "src/learn/learn.ts:877",
+    "src/learn/learn.ts:2073"
    ]
   },
   {
@@ -32230,7 +32902,7 @@
    "es": "Mostrar el texto",
    "where": [
     "src/addons/player.ts:612",
-    "src/learn/learn.ts:2872"
+    "src/learn/learn.ts:2905"
    ]
   },
   {
@@ -32560,7 +33232,7 @@
    "en": "Sites and finds",
    "es": "Sitios y hallazgos",
    "where": [
-    "src/layers/packs/breeds.ts:225"
+    "src/layers/packs/breeds.ts:249"
    ]
   },
   {
@@ -32761,7 +33433,7 @@
    "en": "Smoking does not lengthen life: in richer countries, where people live longer, more adults also smoke. A third factor, wealth, links the two.",
    "es": "Fumar no alarga la vida: en los países más ricos, donde se vive más, también fuman más adultos. Un tercer factor, la riqueza, une a ambos.",
    "where": [
-    "src/learn/learn.ts:223"
+    "src/learn/learn.ts:243"
    ]
   },
   {
@@ -33016,14 +33688,14 @@
    "en": "Something we still use today.",
    "es": "Algo que todavía usamos hoy.",
    "where": [
-    "src/learn/learn.ts:2024"
+    "src/learn/learn.ts:2057"
    ]
   },
   {
    "en": "Somewhere on Earth, something is always in flower. Follow the blossoms through the year, month by month, from the dry forests of Ecuador to New Zealand’s Christmas tree.",
    "es": "En algún lugar de la Tierra siempre hay algo en flor. Sigue las floraciones a lo largo del año, mes a mes, de los bosques secos de Ecuador al árbol de Navidad de Nueva Zelanda.",
    "where": [
-    "src/learn/tours.ts:1016"
+    "src/learn/tours.ts:1054"
    ]
   },
   {
@@ -33174,7 +33846,7 @@
    "en": "Space explorer! 🚀",
    "es": "¡Explorador del espacio! 🚀",
    "where": [
-    "src/learn/learn.ts:2249"
+    "src/learn/learn.ts:2282"
    ]
   },
   {
@@ -33358,7 +34030,7 @@
    "en": "Sports master! 🏆",
    "es": "¡Maestro del deporte! 🏆",
    "where": [
-    "src/learn/learn.ts:2249"
+    "src/learn/learn.ts:2282"
    ]
   },
   {
@@ -33367,7 +34039,7 @@
    "where": [
     "src/app/i18n.ts:235",
     "src/layers/packs/heritage.ts:726",
-    "src/learn/learn.ts:2748",
+    "src/learn/learn.ts:2781",
     "src/modes/stories.ts:206"
    ]
   },
@@ -33474,7 +34146,14 @@
    "en": "Sri Maha Bodhi · planted 288 BC",
    "es": "Sri Maha Bodhi · plantado en 288 a. C.",
    "where": [
-    "src/learn/tours.ts:1013"
+    "src/learn/tours.ts:1051"
+   ]
+  },
+  {
+   "en": "St Croix, 2022",
+   "es": "Saint Croix, 2022",
+   "where": [
+    "src/learn/tours.ts:936"
    ]
   },
   {
@@ -33553,7 +34232,7 @@
    "en": "Star gazer! ✨",
    "es": "¡Observador de estrellas! ✨",
    "where": [
-    "src/learn/learn.ts:2249"
+    "src/learn/learn.ts:2282"
    ]
   },
   {
@@ -33602,7 +34281,7 @@
    "en": "Stars like the Sun end by puffing off their outer layers. They give the galaxy much of its carbon and nitrogen, and heavy atoms such as lead and barium, built slowly one neutron at a time.",
    "es": "Las estrellas como el Sol terminan expulsando sus capas exteriores. Dan a la galaxia buena parte de su carbono y su nitrógeno, y átomos pesados como el plomo y el bario, formados poco a poco, un neutrón a la vez.",
    "where": [
-    "src/learn/tours.ts:955"
+    "src/learn/tours.ts:993"
    ]
   },
   {
@@ -33624,7 +34303,7 @@
    "es": "Empezar de nuevo",
    "where": [
     "src/addons/player.ts:590",
-    "src/learn/learn.ts:2866"
+    "src/learn/learn.ts:2899"
    ]
   },
   {
@@ -33667,8 +34346,8 @@
    "es": "Empezar de nuevo",
    "where": [
     "src/fill/states.ts:535",
-    "src/learn/learn.ts:1683",
-    "src/learn/learn.ts:2373",
+    "src/learn/learn.ts:1711",
+    "src/learn/learn.ts:2406",
     "src/master/master.ts:960"
    ]
   },
@@ -33720,8 +34399,8 @@
    "en": "States and provinces",
    "es": "Estados y provincias",
    "where": [
-    "src/learn/learn.ts:419",
-    "src/learn/learn.ts:759",
+    "src/learn/learn.ts:439",
+    "src/learn/learn.ts:782",
     "src/ui/mapstyle.ts:75"
    ]
   },
@@ -33865,8 +34544,8 @@
    "es": "Dejar de leer en voz alta",
    "where": [
     "src/addons/player.ts:597",
-    "src/learn/learn.ts:2881",
-    "src/modes/stories.ts:1812"
+    "src/learn/learn.ts:2914",
+    "src/modes/stories.ts:1815"
    ]
   },
   {
@@ -33986,7 +34665,7 @@
    "en": "Streaks and badges for each subject · {0} of {1} badges",
    "es": "Rachas e insignias por tema · {0} de {1} insignias",
    "where": [
-    "src/learn/learn.ts:529"
+    "src/learn/learn.ts:552"
    ]
   },
   {
@@ -34014,14 +34693,14 @@
    "en": "Strong: one rises, the other falls",
    "es": "Fuerte: uno sube y el otro baja",
    "where": [
-    "src/learn/learn.ts:2537"
+    "src/learn/learn.ts:2570"
    ]
   },
   {
    "en": "Strong: they rise together",
    "es": "Fuerte: suben juntos",
    "where": [
-    "src/learn/learn.ts:2534"
+    "src/learn/learn.ts:2567"
    ]
   },
   {
@@ -34165,7 +34844,7 @@
    "en": "Sunlit zone (0–200 m)",
    "es": "Zona iluminada (0–200 m)",
    "where": [
-    "src/learn/learn.ts:1604"
+    "src/learn/learn.ts:1632"
    ]
   },
   {
@@ -34301,6 +34980,13 @@
    ]
   },
   {
+   "en": "Table and dual-purpose chickens",
+   "es": "Pollos de carne y de doble propósito",
+   "where": [
+    "src/layers/breeds-data.ts:89"
+   ]
+  },
+  {
    "en": "Table tennis",
    "es": "Tenis de mesa",
    "where": [
@@ -34395,6 +35081,13 @@
    ]
   },
   {
+   "en": "Tamed wild cattle and the aurochs",
+   "es": "Bovinos salvajes amansados y el uro",
+   "where": [
+    "src/layers/breeds-data.ts:68"
+   ]
+  },
+  {
    "en": "Tang Chang’an",
    "es": "La Chang’an de los Tang",
    "where": [
@@ -34433,7 +35126,7 @@
    "en": "Tap a colour on the map to see its name.",
    "es": "Toca un color en el mapa para ver su nombre.",
    "where": [
-    "src/learn/learn.ts:2477"
+    "src/learn/learn.ts:2510"
    ]
   },
   {
@@ -34504,8 +35197,8 @@
    "en": "Tap a numbered one to take it back.",
    "es": "Toca uno con número para quitarlo.",
    "where": [
-    "src/learn/learn.ts:1697",
-    "src/learn/learn.ts:2378"
+    "src/learn/learn.ts:1725",
+    "src/learn/learn.ts:2411"
    ]
   },
   {
@@ -34547,14 +35240,14 @@
    "en": "Tap a place where it grows wild (within 300 km of its range to score).",
    "es": "Toca un lugar donde crece silvestre (a menos de 300 km de su área para puntuar).",
    "where": [
-    "src/learn/learn.ts:2077"
+    "src/learn/learn.ts:2110"
    ]
   },
   {
    "en": "Tap a place where it lives (within 300 km of its range to score).",
    "es": "Toca un lugar donde vive (a menos de 300 km de su área para puntuar).",
    "where": [
-    "src/learn/learn.ts:2077"
+    "src/learn/learn.ts:2110"
    ]
   },
   {
@@ -34653,7 +35346,7 @@
    "en": "Tap it on the globe (labels hidden).",
    "es": "Tócalo en el globo (sin etiquetas).",
    "where": [
-    "src/learn/learn.ts:416"
+    "src/learn/learn.ts:436"
    ]
   },
   {
@@ -34669,7 +35362,7 @@
    "en": "Tap it on the map. You can move and zoom the map.",
    "es": "Tócalo en el mapa. Puedes mover y acercar el mapa.",
    "where": [
-    "src/learn/learn.ts:856"
+    "src/learn/learn.ts:879"
    ]
   },
   {
@@ -34684,7 +35377,7 @@
    "en": "Tap on the globe where a monument, a work, a dish or a fossil comes from.",
    "es": "Toca en el globo de dónde es un monumento, una obra, un plato o un fósil.",
    "where": [
-    "src/learn/learn.ts:424"
+    "src/learn/learn.ts:444"
    ]
   },
   {
@@ -34768,7 +35461,7 @@
    "en": "Tap the country on the globe.",
    "es": "Toca el país en el globo.",
    "where": [
-    "src/learn/learn.ts:2042"
+    "src/learn/learn.ts:2075"
    ]
   },
   {
@@ -34834,7 +35527,7 @@
    "en": "Tap the map where you think it is.",
    "es": "Toca el mapa donde crees que está.",
    "where": [
-    "src/play/pin.ts:161",
+    "src/play/pin.ts:162",
     "src/play/rounds.ts:175"
    ]
   },
@@ -34842,7 +35535,7 @@
    "en": "Tap the place on the globe (within 500 km to score).",
    "es": "Toca el lugar en el globo (a menos de 500 km para puntuar).",
    "where": [
-    "src/learn/learn.ts:2077"
+    "src/learn/learn.ts:2110"
    ]
   },
   {
@@ -34863,7 +35556,7 @@
    "en": "Tap the state or province in the United States, Mexico, Canada and 45 more countries.",
    "es": "Toca el estado o la provincia en Estados Unidos, México, Canadá y 45 países más.",
    "where": [
-    "src/learn/learn.ts:419"
+    "src/learn/learn.ts:439"
    ]
   },
   {
@@ -34999,7 +35692,7 @@
    "en": "Telescopes in the desert",
    "es": "Telescopios en el desierto",
    "where": [
-    "src/learn/tours.ts:974"
+    "src/learn/tours.ts:1012"
    ]
   },
   {
@@ -35159,6 +35852,13 @@
    ]
   },
   {
+   "en": "Tenochtitlan, 1519",
+   "es": "Tenochtitlan, 1519",
+   "where": [
+    "src/learn/tours.ts:948"
+   ]
+  },
+  {
    "en": "Tenochtitlan, 1520",
    "es": "Tenochtitlan, 1520",
    "where": [
@@ -35219,7 +35919,7 @@
    "en": "That darkness and dry air are why ESO’s Very Large Telescope stands on Cerro Paranal, and why the Extremely Large Telescope, with a mirror 39 metres across, is being built on Cerro Armazones nearby.",
    "es": "Por esa oscuridad y ese aire seco el Very Large Telescope de ESO está en el cerro Paranal, y el Telescopio Extremadamente Grande, con un espejo de 39 metros, se construye cerca, en el cerro Armazones.",
    "where": [
-    "src/learn/tours.ts:974"
+    "src/learn/tours.ts:1012"
    ]
   },
   {
@@ -35368,14 +36068,14 @@
    "en": "The Akhal-Teke, the Percheron, the Criollo...: which country did each horse breed come from?",
    "es": "El akhal-teke, el percherón, el criollo...: ¿de qué país viene cada raza de caballo?",
    "where": [
-    "src/learn/learn.ts:438"
+    "src/learn/learn.ts:458"
    ]
   },
   {
    "en": "The Akita, the Dalmatian, the Basenji...: which country did each dog breed come from?",
    "es": "El akita, el dálmata, el basenji...: ¿de qué país viene cada raza de perro?",
    "where": [
-    "src/learn/learn.ts:435"
+    "src/learn/learn.ts:455"
    ]
   },
   {
@@ -35389,7 +36089,7 @@
    "en": "The Amazon",
    "es": "La Amazonía",
    "where": [
-    "src/learn/tours.ts:986"
+    "src/learn/tours.ts:1024"
    ]
   },
   {
@@ -35403,7 +36103,7 @@
    "en": "The Amazon rainforest spreads over nine countries and is home to around one in ten of the world’s known species.",
    "es": "La selva amazónica se extiende por nueve países y alberga alrededor de una de cada diez especies conocidas del mundo.",
    "where": [
-    "src/learn/tours.ts:986"
+    "src/learn/tours.ts:1024"
    ]
   },
   {
@@ -35446,6 +36146,13 @@
    ]
   },
   {
+   "en": "The Apis bull, chosen by its markings, lived beside the temple of Ptah as a living god. When it died, all Egypt mourned, and it was mummified and buried at Saqqara.",
+   "es": "El toro Apis, elegido por sus marcas, vivía junto al templo de Ptah como un dios vivo. Cuando moría, todo Egipto le guardaba luto, y lo momificaban y enterraban en Saqqara.",
+   "where": [
+    "src/learn/tours.ts:925"
+   ]
+  },
+  {
    "en": "The Appian Way, 312 BC",
    "es": "La Vía Apia, 312 a. C.",
    "where": [
@@ -35477,7 +36184,7 @@
    "en": "The Arctic is an ocean surrounded by land; Antarctica is land surrounded by ocean. Different animals live on the ice at each end: there are no penguins in the north and no polar bears in the south.",
    "es": "El Ártico es un océano rodeado de tierra; la Antártida, una tierra rodeada de océano. En cada extremo viven animales distintos: no hay pingüinos en el norte ni osos polares en el sur.",
    "where": [
-    "src/learn/tours.ts:994"
+    "src/learn/tours.ts:1032"
    ]
   },
   {
@@ -35512,7 +36219,7 @@
    "en": "The Avenue of the Baobabs",
    "es": "La Avenida de los Baobabs",
    "where": [
-    "src/learn/tours.ts:1010"
+    "src/learn/tours.ts:1048"
    ]
   },
   {
@@ -35583,14 +36290,14 @@
    "en": "The Big Five",
    "es": "Los Cinco Grandes",
    "where": [
-    "src/learn/tours.ts:978"
+    "src/learn/tours.ts:1016"
    ]
   },
   {
    "en": "The Big Five safari",
    "es": "El safari de los Cinco Grandes",
    "where": [
-    "src/learn/tours.ts:977"
+    "src/learn/tours.ts:1015"
    ]
   },
   {
@@ -35723,7 +36430,7 @@
    "en": "The Carina Nebula",
    "es": "La Nebulosa de Carina",
    "where": [
-    "src/learn/tours.ts:969"
+    "src/learn/tours.ts:1007"
    ]
   },
   {
@@ -35744,7 +36451,7 @@
    "en": "The Coalsack",
    "es": "El Saco de Carbón",
    "where": [
-    "src/learn/tours.ts:968"
+    "src/learn/tours.ts:1006"
    ]
   },
   {
@@ -35881,7 +36588,7 @@
    "en": "The Earth of the date: its borders, ice and coasts, or its continents",
    "es": "La Tierra de la fecha: sus fronteras, hielo y costas, o sus continentes",
    "where": [
-    "src/layers/political.ts:35"
+    "src/layers/political.ts:36"
    ]
   },
   {
@@ -35931,6 +36638,13 @@
    "es": "La Enciclopedia, 1751",
    "where": [
     "src/learn/tours.ts:110"
+   ]
+  },
+  {
+   "en": "The FAO declared rinderpest wiped out worldwide; Walter Plowright’s vaccine, made in Kenya, had made it possible. It was only the second disease ever eradicated, after smallpox.",
+   "es": "La FAO declaró erradicada la peste bovina en todo el mundo; la vacuna de Walter Plowright, creada en Kenia, lo había hecho posible. Fue la segunda enfermedad erradicada de la historia, después de la viruela.",
+   "where": [
+    "src/learn/tours.ts:935"
    ]
   },
   {
@@ -36107,6 +36821,13 @@
    "es": "El Harmandir Sahib, el gurdwara más sagrado de los sijs, se alza en medio de su estanque en Amritsar. Gurú Arjan colocó dentro la escritura sij en 1604, y sus cuatro puertas acogen a personas de toda casta y religión.",
    "where": [
     "src/learn/tours.ts:577"
+   ]
+  },
+  {
+   "en": "The Hereford, the Merino, the Leghorn...: which country did each cattle, sheep, pig or poultry breed come from?",
+   "es": "La Hereford, la merino, la Leghorn...: ¿de qué país viene cada raza de vaca, oveja, cerdo o ave de corral?",
+   "where": [
+    "src/learn/learn.ts:461"
    ]
   },
   {
@@ -36337,7 +37058,7 @@
    "en": "The Magellanic Clouds",
    "es": "Las Nubes de Magallanes",
    "where": [
-    "src/learn/tours.ts:973"
+    "src/learn/tours.ts:1011"
    ]
   },
   {
@@ -36504,7 +37225,7 @@
    "where": [
     "src/deeptime/deeptime.ts:505",
     "src/deeptime/deeptime.ts:676",
-    "src/learn/tours.ts:925",
+    "src/learn/tours.ts:963",
     "src/sky/tonight.ts:276",
     "src/space/worlds.ts:85"
    ]
@@ -36661,6 +37382,13 @@
    ]
   },
   {
+   "en": "The Pacific, from 1350 BC",
+   "es": "El Pacífico, desde 1350 a. C.",
+   "where": [
+    "src/learn/tours.ts:944"
+   ]
+  },
+  {
    "en": "The Paris Observatory, 1667",
    "es": "El Observatorio de París, 1667",
    "where": [
@@ -36748,7 +37476,7 @@
    "en": "The Ring Nebula, about 2,500 light-years away, is the shell of gas a Sun-like star blew away a few thousand years ago. The Sun will do the same in about 5 billion years.",
    "es": "La Nebulosa del Anillo, a unos 2500 años luz, es la cáscara de gas que una estrella como el Sol expulsó hace unos miles de años. El Sol hará lo mismo dentro de unos 5000 millones de años.",
    "where": [
-    "src/learn/tours.ts:956"
+    "src/learn/tours.ts:994"
    ]
   },
   {
@@ -36812,7 +37540,7 @@
    "en": "The Satellite style shows the Earth from space. For a colour per country, choose Atlas in Map → Map style and states.",
    "es": "En el estilo Satélite se ve la Tierra desde el espacio. Para un color por país, elige Atlas en Mapa → Estilo del mapa y estados.",
    "where": [
-    "src/layers/political.ts:50"
+    "src/layers/political.ts:51"
    ]
   },
   {
@@ -36861,7 +37589,7 @@
    "en": "The Southern Cross",
    "es": "La Cruz del Sur",
    "where": [
-    "src/learn/tours.ts:966"
+    "src/learn/tours.ts:1004"
    ]
   },
   {
@@ -36875,7 +37603,7 @@
    "en": "The Soviet Luna 9 made the first soft landing on the Moon on 3 February 1966, in the Ocean of Storms, and sent back the first pictures from its surface.",
    "es": "La soviética Luna 9 hizo el primer alunizaje suave el 3 de febrero de 1966, en el Océano de las Tormentas, y envió las primeras fotos desde la superficie.",
    "where": [
-    "src/learn/tours.ts:943"
+    "src/learn/tours.ts:981"
    ]
   },
   {
@@ -36928,7 +37656,7 @@
    "en": "The Sun and its family",
    "es": "El Sol y su familia",
    "where": [
-    "src/learn/tours.ts:922"
+    "src/learn/tours.ts:960"
    ]
   },
   {
@@ -37291,6 +38019,13 @@
    ]
   },
   {
+   "en": "The aurochs survived longest here, as royal game of the Polish kings. Cattle from nearby villages probably spread disease, and the last one, a cow, died in 1627.",
+   "es": "El uro sobrevivió aquí más que en ningún otro lugar, como caza real de los reyes de Polonia. El ganado de las aldeas cercanas probablemente le contagió enfermedades, y el último, una vaca, murió en 1627.",
+   "where": [
+    "src/learn/tours.ts:928"
+   ]
+  },
+  {
    "en": "The aurora glows here, 100 to 300 km up, and radio waves bounce off its charged air, the ionosphere, round the curve of the Earth.",
    "es": "Aquí brillan las auroras, a 100–300 km, y las ondas de radio rebotan en su aire cargado, la ionosfera, alrededor de la curva de la Tierra.",
    "where": [
@@ -37483,7 +38218,7 @@
    "en": "The capital of {0} is {1}.",
    "es": "La capital de {0} es {1}.",
    "where": [
-    "src/learn/learn.ts:2196"
+    "src/learn/learn.ts:2229"
    ]
   },
   {
@@ -37504,7 +38239,7 @@
    "en": "The carbon in your body, the oxygen you breathe and the iron in your blood were made by stars across the Milky Way, long before the Sun was born 4.6 billion years ago.",
    "es": "El carbono de tu cuerpo, el oxígeno que respiras y el hierro de tu sangre se formaron en estrellas de toda la Vía Láctea, mucho antes de que naciera el Sol, hace 4600 millones de años.",
    "where": [
-    "src/learn/tours.ts:963"
+    "src/learn/tours.ts:1001"
    ]
   },
   {
@@ -37576,7 +38311,7 @@
    "where": [
     "src/artguide/cards.ts:53",
     "src/artguide/cards.ts:69",
-    "src/modes/stories.ts:1615"
+    "src/modes/stories.ts:1618"
    ]
   },
   {
@@ -37751,21 +38486,21 @@
    "en": "The dark patch beside the Cross is a cloud of dust about 600 light-years away that hides the stars behind it. The Inca saw figures in these dark clouds of the Milky Way; for them the Coalsack was Yutu, a tinamou bird.",
    "es": "La mancha oscura junto a la Cruz es una nube de polvo, a unos 600 años luz, que oculta las estrellas de detrás. Los incas veían figuras en estas nubes oscuras de la Vía Láctea; para ellos el Saco de Carbón era Yutu, una perdiz andina.",
    "where": [
-    "src/learn/tours.ts:968"
+    "src/learn/tours.ts:1006"
    ]
   },
   {
    "en": "The day after",
    "es": "El día siguiente",
    "where": [
-    "src/learn/learn.ts:3041"
+    "src/learn/learn.ts:3074"
    ]
   },
   {
    "en": "The day before",
    "es": "El día anterior",
    "where": [
-    "src/learn/learn.ts:3039"
+    "src/learn/learn.ts:3072"
    ]
   },
   {
@@ -37998,7 +38733,7 @@
    "en": "The far side: Chang’e 4",
    "es": "La cara oculta: Chang’e 4",
    "where": [
-    "src/learn/tours.ts:949"
+    "src/learn/tours.ts:987"
    ]
   },
   {
@@ -38075,7 +38810,7 @@
    "en": "The first Lunar Roving Vehicle carried David Scott and James Irwin along Hadley Rille, at the foot of the Apennine mountains.",
    "es": "El primer vehículo lunar llevó a David Scott y James Irwin junto a la Rima Hadley, al pie de los montes Apeninos.",
    "where": [
-    "src/learn/tours.ts:947"
+    "src/learn/tours.ts:985"
    ]
   },
   {
@@ -38117,7 +38852,7 @@
    "en": "The first atoms",
    "es": "Los primeros átomos",
    "where": [
-    "src/learn/tours.ts:953"
+    "src/learn/tours.ts:991"
    ]
   },
   {
@@ -38243,7 +38978,7 @@
    "en": "The first rover on another world, driven from Earth by a Soviet team, roamed the Sea of Rains for ten months.",
    "es": "El primer vehículo en otro mundo, conducido desde la Tierra por un equipo soviético, recorrió el Mar de las Lluvias durante diez meses.",
    "where": [
-    "src/learn/tours.ts:946"
+    "src/learn/tours.ts:984"
    ]
   },
   {
@@ -38391,14 +39126,14 @@
    "en": "The globe flies to a place: which of four animals lives there?",
    "es": "El globo vuela a un lugar: ¿cuál de cuatro animales vive allí?",
    "where": [
-    "src/learn/learn.ts:452"
+    "src/learn/learn.ts:475"
    ]
   },
   {
    "en": "The globe shows the place.",
    "es": "El globo muestra el lugar.",
    "where": [
-    "src/learn/learn.ts:2021"
+    "src/learn/learn.ts:2054"
    ]
   },
   {
@@ -38461,7 +39196,7 @@
    "en": "The great trees",
    "es": "Los grandes árboles",
    "where": [
-    "src/learn/tours.ts:1003"
+    "src/learn/tours.ts:1041"
    ]
   },
   {
@@ -38475,7 +39210,7 @@
    "en": "The green anaconda is the heaviest snake in the world: big females can weigh more than 70 kg. It spends most of its life in water.",
    "es": "La anaconda verde es la serpiente más pesada del mundo: las hembras grandes pueden pesar más de 70 kg. Pasa casi toda su vida en el agua.",
    "where": [
-    "src/learn/tours.ts:990"
+    "src/learn/tours.ts:1028"
    ]
   },
   {
@@ -38559,7 +39294,7 @@
    "en": "The heart of the Milky Way",
    "es": "El corazón de la Vía Láctea",
    "where": [
-    "src/learn/tours.ts:972"
+    "src/learn/tours.ts:1010"
    ]
   },
   {
@@ -38644,7 +39379,7 @@
    "en": "The ice giants. Uranus spins tipped on its side; Neptune, the farthest planet, has winds of over 2,000 km/h.",
    "es": "Los gigantes helados. Urano gira tumbado de costado; Neptuno, el planeta más lejano, tiene vientos de más de 2000 km/h.",
    "where": [
-    "src/learn/tours.ts:936"
+    "src/learn/tours.ts:974"
    ]
   },
   {
@@ -38672,7 +39407,7 @@
    "en": "The jaguar is the largest cat in the Americas. Unlike most cats it loves water: it swims well and hunts caimans and turtles.",
    "es": "El jaguar es el felino más grande de América. A diferencia de casi todos los felinos, le gusta el agua: nada muy bien y caza caimanes y tortugas.",
    "where": [
-    "src/learn/tours.ts:987"
+    "src/learn/tours.ts:1025"
    ]
   },
   {
@@ -38700,7 +39435,7 @@
    "en": "The largest body in the asteroid belt is a dwarf planet. The bright spots in Occator crater are salts left by brine from below.",
    "es": "El mayor cuerpo del cinturón de asteroides es un planeta enano. Las manchas brillantes del cráter Occator son sales que dejó la salmuera que subió de dentro.",
    "where": [
-    "src/learn/tours.ts:928"
+    "src/learn/tours.ts:966"
    ]
   },
   {
@@ -39062,7 +39797,7 @@
    "en": "The most volcanic world we know: Jupiter’s pull squeezes it and heats it inside. Loki Patera is a lake of lava about 200 km across.",
    "es": "El mundo más volcánico que conocemos: la atracción de Júpiter lo aprieta y lo calienta por dentro. Loki Patera es un lago de lava de unos 200 km.",
    "where": [
-    "src/learn/tours.ts:930"
+    "src/learn/tours.ts:968"
    ]
   },
   {
@@ -39076,7 +39811,7 @@
    "en": "The names are hidden: tap each state or province on the map. You can move and zoom the map.",
    "es": "Los nombres están ocultos: toca cada estado o provincia en el mapa. Puedes mover y acercar el mapa.",
    "where": [
-    "src/learn/learn.ts:725"
+    "src/learn/learn.ts:748"
    ]
   },
   {
@@ -39090,7 +39825,7 @@
    "en": "The narwhal’s tusk is a tooth that can grow longer than 2.5 m. Most of the world’s narwhals live around Baffin Bay, between Canada and Greenland.",
    "es": "El colmillo del narval es un diente que puede medir más de 2,5 m. La mayoría de los narvales del mundo vive en torno a la bahía de Baffin, entre Canadá y Groenlandia.",
    "where": [
-    "src/learn/tours.ts:997"
+    "src/learn/tours.ts:1035"
    ]
   },
   {
@@ -39104,7 +39839,7 @@
    "en": "The near side",
    "es": "La cara visible",
    "where": [
-    "src/learn/tours.ts:942"
+    "src/learn/tours.ts:980"
    ]
   },
   {
@@ -39210,14 +39945,14 @@
    "en": "The one founded first.",
    "es": "La que se fundó primero.",
    "where": [
-    "src/learn/learn.ts:1523"
+    "src/learn/learn.ts:1551"
    ]
   },
   {
    "en": "The only moon with a thick atmosphere, and the only other world with seas on its surface: of liquid methane. Kraken Mare is the largest.",
    "es": "La única luna con una atmósfera espesa y el único otro mundo con mares en la superficie: de metano líquido. Kraken Mare es el mayor.",
    "where": [
-    "src/learn/tours.ts:934"
+    "src/learn/tours.ts:972"
    ]
   },
   {
@@ -39391,7 +40126,7 @@
    "en": "The pointers",
    "es": "Los punteros",
    "where": [
-    "src/learn/tours.ts:967"
+    "src/learn/tours.ts:1005"
    ]
   },
   {
@@ -39809,7 +40544,7 @@
    "en": "The smallest planet and the closest to the Sun, scarred by craters. The Caloris basin, 1,500 km across, was blasted out by a huge impact.",
    "es": "El planeta más pequeño y el más cercano al Sol, lleno de cráteres. La cuenca de Caloris, de 1500 km, la abrió un enorme impacto.",
    "where": [
-    "src/learn/tours.ts:923"
+    "src/learn/tours.ts:961"
    ]
   },
   {
@@ -39853,14 +40588,14 @@
    "en": "The stories need a connection the first time.",
    "es": "Las historias necesitan conexión la primera vez.",
    "where": [
-    "src/learn/learn.ts:3066"
+    "src/learn/learn.ts:3099"
    ]
   },
   {
    "en": "The stories tell nothing of this day yet.",
    "es": "Las historias aún no cuentan nada de este día.",
    "where": [
-    "src/learn/learn.ts:3067"
+    "src/learn/learn.ts:3100"
    ]
   },
   {
@@ -39944,7 +40679,7 @@
    "en": "The supernova of 1054",
    "es": "La supernova de 1054",
    "where": [
-    "src/learn/tours.ts:959"
+    "src/learn/tours.ts:997"
    ]
   },
   {
@@ -39986,7 +40721,7 @@
    "en": "The tallest volcano in the solar system, about 22 km above its plains and as wide as Arizona.",
    "es": "El volcán más alto del sistema solar, unos 22 km sobre sus llanuras y tan ancho como Arizona.",
    "where": [
-    "src/learn/tours.ts:926"
+    "src/learn/tours.ts:964"
    ]
   },
   {
@@ -40007,7 +40742,7 @@
    "en": "The telephone, paper, the World Wide Web...: pick who invented it.",
    "es": "El teléfono, el papel, la World Wide Web...: elige quién lo inventó.",
    "where": [
-    "src/learn/learn.ts:460"
+    "src/learn/learn.ts:483"
    ]
   },
   {
@@ -40070,7 +40805,7 @@
    "en": "The trenches (below 6 000 m)",
    "es": "Las fosas (más de 6 000 m)",
    "where": [
-    "src/learn/learn.ts:1604"
+    "src/learn/learn.ts:1632"
    ]
   },
   {
@@ -40282,7 +41017,7 @@
    "en": "The world in {0}",
    "es": "El mundo en {0}",
    "where": [
-    "src/learn/learn.ts:2476"
+    "src/learn/learn.ts:2509"
    ]
   },
   {
@@ -40596,7 +41331,7 @@
    "en": "Thick clouds of sulphuric acid hide a surface hot enough to melt lead. Radar from the Magellan probe mapped it, up to the peaks of Maxwell Montes.",
    "es": "Nubes espesas de ácido sulfúrico ocultan un suelo tan caliente que derretiría el plomo. El radar de la sonda Magallanes lo cartografió, hasta las cumbres de Maxwell Montes.",
    "where": [
-    "src/learn/tours.ts:924"
+    "src/learn/tours.ts:962"
    ]
   },
   {
@@ -40800,7 +41535,7 @@
    "en": "This game needs its maps; check your connection.",
    "es": "Este juego necesita sus mapas; revisa tu conexión.",
    "where": [
-    "src/learn/learn.ts:567",
+    "src/learn/learn.ts:590",
     "src/play/whenguess.ts:52",
     "src/play/whenguess.ts:71"
    ]
@@ -40816,7 +41551,7 @@
    "en": "This giant sequoia is the largest single tree on Earth by volume: about 1,500 m³ of wood, 84 m tall, and about 2,200 years old.",
    "es": "Esta secuoya gigante es el árbol más grande de la Tierra por volumen: unos 1500 m³ de madera, 84 m de altura y unos 2200 años de edad.",
    "where": [
-    "src/learn/tours.ts:1005"
+    "src/learn/tours.ts:1043"
    ]
   },
   {
@@ -40915,7 +41650,7 @@
    "en": "This quiz could not load its questions; try again in a moment.",
    "es": "Este concurso no pudo cargar sus preguntas; vuelve a intentarlo en un momento.",
    "where": [
-    "src/learn/learn.ts:1974"
+    "src/learn/learn.ts:2007"
    ]
   },
   {
@@ -40929,65 +41664,65 @@
    "en": "This quiz needs its map data; check your connection.",
    "es": "Este concurso necesita sus datos de mapa; revisa tu conexión.",
    "where": [
-    "src/learn/learn.ts:719",
-    "src/learn/learn.ts:769"
+    "src/learn/learn.ts:742",
+    "src/learn/learn.ts:792"
    ]
   },
   {
    "en": "This quiz needs the animal data; check your connection.",
    "es": "Este concurso necesita los datos de animales; revisa tu conexión.",
    "where": [
-    "src/learn/learn.ts:567"
+    "src/learn/learn.ts:590"
    ]
   },
   {
    "en": "This quiz needs the art guide; check your connection.",
    "es": "Este concurso necesita la guía de arte; revisa tu conexión.",
    "where": [
-    "src/learn/learn.ts:567"
+    "src/learn/learn.ts:590"
    ]
   },
   {
    "en": "This quiz needs the border data; check your connection.",
    "es": "Este concurso necesita los datos de fronteras; revisa tu conexión.",
    "where": [
-    "src/learn/learn.ts:567"
+    "src/learn/learn.ts:590"
    ]
   },
   {
    "en": "This quiz needs the companies; check your connection.",
    "es": "Este concurso necesita las empresas; revisa tu conexión.",
    "where": [
-    "src/learn/learn.ts:567"
+    "src/learn/learn.ts:590"
    ]
   },
   {
    "en": "This quiz needs the country data; check your connection.",
    "es": "Este concurso necesita los datos de los países; revisa tu conexión.",
    "where": [
-    "src/learn/learn.ts:2507",
-    "src/learn/learn.ts:2604"
+    "src/learn/learn.ts:2540",
+    "src/learn/learn.ts:2637"
    ]
   },
   {
    "en": "This quiz needs the legacies; check your connection.",
    "es": "Este concurso necesita los legados; revisa tu conexión.",
    "where": [
-    "src/learn/learn.ts:567"
+    "src/learn/learn.ts:590"
    ]
   },
   {
    "en": "This quiz needs the plant data; check your connection.",
    "es": "Este concurso necesita los datos de plantas; revisa tu conexión.",
    "where": [
-    "src/learn/learn.ts:567"
+    "src/learn/learn.ts:590"
    ]
   },
   {
    "en": "This quiz needs the story collections; check your connection.",
    "es": "Este concurso necesita las colecciones de historias; revisa tu conexión.",
    "where": [
-    "src/learn/learn.ts:696"
+    "src/learn/learn.ts:719"
    ]
   },
   {
@@ -41141,14 +41876,14 @@
    "en": "Three-toed sloth",
    "es": "Perezoso de tres dedos",
    "where": [
-    "src/learn/tours.ts:991"
+    "src/learn/tours.ts:1029"
    ]
   },
   {
    "en": "Three-toed sloths move so little that algae grow in their fur. They climb down from the trees only about once a week, to relieve themselves.",
    "es": "Los perezosos de tres dedos se mueven tan poco que les crecen algas en el pelo. Bajan de los árboles solo una vez a la semana, más o menos, para hacer sus necesidades.",
    "where": [
-    "src/learn/tours.ts:991"
+    "src/learn/tours.ts:1029"
    ]
   },
   {
@@ -41156,6 +41891,13 @@
    "es": "Thurles, 1884",
    "where": [
     "src/learn/tours.ts:819"
+   ]
+  },
+  {
+   "en": "Tianluoshan, about 5000 BC",
+   "es": "Tianluoshan, hacia 5000 a. C.",
+   "where": [
+    "src/learn/tours.ts:940"
    ]
   },
   {
@@ -41223,7 +41965,7 @@
    "en": "Time detective",
    "es": "Detective del tiempo",
    "where": [
-    "src/learn/learn.ts:423"
+    "src/learn/learn.ts:443"
    ]
   },
   {
@@ -41237,7 +41979,7 @@
    "en": "Time keeper! ⏳",
    "es": "¡Guardián del tiempo! ⏳",
    "where": [
-    "src/learn/learn.ts:2249"
+    "src/learn/learn.ts:2282"
    ]
   },
   {
@@ -41351,7 +42093,7 @@
    "en": "Titan",
    "es": "Titán",
    "where": [
-    "src/learn/tours.ts:934",
+    "src/learn/tours.ts:972",
     "src/space/worlds.ts:144"
    ]
   },
@@ -41450,7 +42192,7 @@
    "en": "To the eye it looks like a fuzzy star. It is a ball of about 10 million stars, about 17,000 light-years away: the biggest globular cluster of the Milky Way, perhaps the core of a small galaxy it swallowed.",
    "es": "A simple vista parece una estrella borrosa. Es una bola de unos 10 millones de estrellas, a unos 17 000 años luz: el cúmulo globular más grande de la Vía Láctea, quizá el núcleo de una pequeña galaxia que esta engulló.",
    "where": [
-    "src/learn/tours.ts:970"
+    "src/learn/tours.ts:1008"
    ]
   },
   {
@@ -41881,7 +42623,7 @@
    "en": "Toyota, Nestlé, Samsung, Bimbo…: which country is each company from?",
    "es": "Toyota, Nestlé, Samsung, Bimbo…: ¿de qué país es cada empresa?",
    "where": [
-    "src/learn/learn.ts:461"
+    "src/learn/learn.ts:484"
    ]
   },
   {
@@ -41946,7 +42688,7 @@
    "en": "Trees are the largest and some of the oldest living things on Earth. Follow the record holders, from the tallest to the oldest; the green squares show where each kind grows wild.",
    "es": "Los árboles son los seres vivos más grandes y algunos de los más antiguos de la Tierra. Sigue a los que tienen récords, del más alto al más viejo; los cuadros verdes muestran dónde crece cada especie en estado silvestre.",
    "where": [
-    "src/learn/tours.ts:1003"
+    "src/learn/tours.ts:1041"
    ]
   },
   {
@@ -41991,7 +42733,7 @@
    "en": "Triton",
    "es": "Tritón",
    "where": [
-    "src/learn/tours.ts:937",
+    "src/learn/tours.ts:975",
     "src/space/worlds.ts:164"
    ]
   },
@@ -42192,6 +42934,20 @@
    ]
   },
   {
+   "en": "Turkeys",
+   "es": "Pavos",
+   "where": [
+    "src/layers/breeds-data.ts:94"
+   ]
+  },
+  {
+   "en": "Turkeys were tamed in southern Mexico. The oldest domestic ones were found in this Maya city in Guatemala, far outside the wild turkey’s range: they had been brought there by trade.",
+   "es": "Los pavos se domesticaron en el sur de México. Los domésticos más antiguos se hallaron en esta ciudad maya de Guatemala, muy lejos de donde vive el pavo salvaje: habían llegado por comercio.",
+   "where": [
+    "src/learn/tours.ts:945"
+   ]
+  },
+  {
    "en": "Turn freely",
    "es": "Girar libremente",
    "where": [
@@ -42245,7 +43001,7 @@
    "en": "Turn the globe to look around.",
    "es": "Gira el globo para mirar.",
    "where": [
-    "src/learn/learn.ts:1061"
+    "src/learn/learn.ts:1089"
    ]
   },
   {
@@ -42340,7 +43096,7 @@
    "en": "Twilight zone (200–1 000 m)",
    "es": "Penumbra (200–1 000 m)",
    "where": [
-    "src/learn/learn.ts:1604"
+    "src/learn/learn.ts:1632"
    ]
   },
   {
@@ -42382,7 +43138,7 @@
    "en": "Two countries that do not touch, and one country between them: which one do you cross?",
    "es": "Dos países que no se tocan y un país entre ellos: ¿cuál cruzas?",
    "where": [
-    "src/learn/learn.ts:420"
+    "src/learn/learn.ts:440"
    ]
   },
   {
@@ -42396,7 +43152,7 @@
    "en": "Two ends of the world",
    "es": "Los dos extremos del mundo",
    "where": [
-    "src/learn/tours.ts:994"
+    "src/learn/tours.ts:1032"
    ]
   },
   {
@@ -42558,7 +43314,7 @@
    "en": "Tāne Mahuta · lord of the forest",
    "es": "Tāne Mahuta · señor del bosque",
    "where": [
-    "src/learn/tours.ts:1012"
+    "src/learn/tours.ts:1050"
    ]
   },
   {
@@ -42657,7 +43413,7 @@
    "en": "Under a crust of ice, Europa hides an ocean of salty water: one of the best places to look for life beyond Earth.",
    "es": "Bajo una corteza de hielo, Europa esconde un océano de agua salada: uno de los mejores lugares para buscar vida fuera de la Tierra.",
    "where": [
-    "src/learn/tours.ts:931"
+    "src/learn/tours.ts:969"
    ]
   },
   {
@@ -42960,7 +43716,7 @@
    "en": "Uranus and Neptune",
    "es": "Urano y Neptuno",
    "where": [
-    "src/learn/tours.ts:936"
+    "src/learn/tours.ts:974"
    ]
   },
   {
@@ -42975,6 +43731,13 @@
    "es": "Uruk",
    "where": [
     "src/learn/tours.ts:419"
+   ]
+  },
+  {
+   "en": "Uruk, about 3200 BC",
+   "es": "Uruk, hacia 3200 a. C.",
+   "where": [
+    "src/learn/tours.ts:924"
    ]
   },
   {
@@ -43089,7 +43852,7 @@
    "en": "Venus",
    "es": "Venus",
    "where": [
-    "src/learn/tours.ts:924",
+    "src/learn/tours.ts:962",
     "src/sky/scope-extras.ts:24",
     "src/sky/sky.ts:31",
     "src/sky/tonight.ts:56",
@@ -43427,7 +44190,7 @@
    "en": "Vulnerable: few born each year",
    "es": "Vulnerable: nacen pocos cada año",
    "where": [
-    "src/layers/breeds-data.ts:63"
+    "src/layers/breeds-data.ts:104"
    ]
   },
   {
@@ -43452,14 +44215,14 @@
    "en": "Walrus",
    "es": "Morsa",
    "where": [
-    "src/learn/tours.ts:996"
+    "src/learn/tours.ts:1034"
    ]
   },
   {
    "en": "Walruses use their tusks to haul themselves onto the ice. When the summer ice melts away, thousands rest together on the beaches.",
    "es": "Las morsas usan sus colmillos para subirse al hielo. Cuando el hielo del verano se derrite, miles descansan juntas en las playas.",
    "where": [
-    "src/learn/tours.ts:996"
+    "src/learn/tours.ts:1034"
    ]
   },
   {
@@ -43623,6 +44386,13 @@
    "es": "El agua hierve a {0} °C",
    "where": [
     "src/air/climb.ts:86"
+   ]
+  },
+  {
+   "en": "Water buffalo",
+   "es": "Búfalos de agua",
+   "where": [
+    "src/layers/breeds-data.ts:67"
    ]
   },
   {
@@ -43827,8 +44597,8 @@
    "es": "¿Qué estás oyendo?",
    "where": [
     "src/addons/player.ts:118",
-    "src/learn/learn.ts:446",
-    "src/learn/learn.ts:1864"
+    "src/learn/learn.ts:469",
+    "src/learn/learn.ts:1893"
    ]
   },
   {
@@ -43857,7 +44627,7 @@
    "en": "What had happened by then, with what was new at the time ringed",
    "es": "Lo que había pasado hasta entonces, con anillo lo que era nuevo en ese momento",
    "where": [
-    "src/layers/packs/breeds.ts:259",
+    "src/layers/packs/breeds.ts:283",
     "src/layers/packs/heritage.ts:588"
    ]
   },
@@ -43872,7 +44642,7 @@
    "en": "What is the capital of {0}?",
    "es": "¿Cuál es la capital de {0}?",
    "where": [
-    "src/learn/learn.ts:2018",
+    "src/learn/learn.ts:2051",
     "src/master/master.ts:852"
    ]
   },
@@ -43888,7 +44658,7 @@
    "en": "What is under the pin?",
    "es": "¿Qué hay bajo el alfiler?",
    "where": [
-    "src/learn/learn.ts:1596"
+    "src/learn/learn.ts:1624"
    ]
   },
   {
@@ -43936,11 +44706,25 @@
    ]
   },
   {
+   "en": "What kind of breed is it?",
+   "es": "¿Qué tipo de raza es?",
+   "where": [
+    "src/learn/learn.ts:1907"
+   ]
+  },
+  {
+   "en": "What kind of farm breed is it?",
+   "es": "¿Qué tipo de raza de granja es?",
+   "where": [
+    "src/learn/learn.ts:462"
+   ]
+  },
+  {
    "en": "What kind of horse is it?",
    "es": "¿Qué tipo de caballo es?",
    "where": [
-    "src/learn/learn.ts:439",
-    "src/learn/learn.ts:1875"
+    "src/learn/learn.ts:459",
+    "src/learn/learn.ts:1904"
    ]
   },
   {
@@ -44064,8 +44848,8 @@
    "en": "What was it bred for?",
    "es": "¿Para qué se crió?",
    "where": [
-    "src/learn/learn.ts:436",
-    "src/learn/learn.ts:1872"
+    "src/learn/learn.ts:456",
+    "src/learn/learn.ts:1901"
    ]
   },
   {
@@ -44119,36 +44903,36 @@
     "src/app/i18n.ts:338",
     "src/deeptime/deeptime.ts:999",
     "src/green/cards.ts:173",
-    "src/layers/packs/breeds.ts:356"
+    "src/layers/packs/breeds.ts:384"
    ]
   },
   {
    "en": "When did it happen?",
    "es": "¿Cuándo ocurrió?",
    "where": [
-    "src/learn/learn.ts:1856"
+    "src/learn/learn.ts:1885"
    ]
   },
   {
    "en": "When is it?",
    "es": "¿Cuándo es?",
    "where": [
-    "src/learn/learn.ts:456"
+    "src/learn/learn.ts:479"
    ]
   },
   {
    "en": "When is the best month to see it?",
    "es": "¿Cuál es el mejor mes para verlo?",
    "where": [
-    "src/learn/learn.ts:2027"
+    "src/learn/learn.ts:2060"
    ]
   },
   {
    "en": "When is this map from?",
    "es": "¿De cuándo es este mapa?",
    "where": [
-    "src/learn/learn.ts:1999",
-    "src/learn/learn.ts:2455"
+    "src/learn/learn.ts:2032",
+    "src/learn/learn.ts:2488"
    ]
   },
   {
@@ -44228,49 +45012,49 @@
    "en": "When was it built?",
    "es": "¿Cuándo se construyó?",
    "where": [
-    "src/learn/learn.ts:1856"
+    "src/learn/learn.ts:1885"
    ]
   },
   {
    "en": "When was it completed?",
    "es": "¿Cuándo se terminó?",
    "where": [
-    "src/learn/learn.ts:1856"
+    "src/learn/learn.ts:1885"
    ]
   },
   {
    "en": "When was it first recorded?",
    "es": "¿Cuándo aparece por primera vez?",
    "where": [
-    "src/learn/learn.ts:1856"
+    "src/learn/learn.ts:1885"
    ]
   },
   {
    "en": "When was it invented?",
    "es": "¿Cuándo se inventó?",
    "where": [
-    "src/learn/learn.ts:1856"
+    "src/learn/learn.ts:1885"
    ]
   },
   {
    "en": "When was it made?",
    "es": "¿Cuándo se hizo?",
    "where": [
-    "src/learn/learn.ts:1856"
+    "src/learn/learn.ts:1885"
    ]
   },
   {
    "en": "When was it written?",
    "es": "¿Cuándo se escribió?",
    "where": [
-    "src/learn/learn.ts:1854"
+    "src/learn/learn.ts:1883"
    ]
   },
   {
    "en": "When was it?",
    "es": "¿Cuándo fue?",
    "where": [
-    "src/learn/learn.ts:425"
+    "src/learn/learn.ts:445"
    ]
   },
   {
@@ -44359,8 +45143,8 @@
    "en": "Where animals were tamed",
    "es": "Dónde se domesticaron los animales",
    "where": [
-    "src/layers/packs/breeds.ts:255",
-    "src/modes/stories.ts:573"
+    "src/layers/packs/breeds.ts:279",
+    "src/modes/stories.ts:576"
    ]
   },
   {
@@ -44395,7 +45179,7 @@
    "en": "Where did this happen?",
    "es": "¿Dónde ocurrió?",
    "where": [
-    "src/learn/learn.ts:1855"
+    "src/learn/learn.ts:1884"
    ]
   },
   {
@@ -44431,77 +45215,98 @@
    "es": "¿Dónde crece?",
    "where": [
     "src/green/finder.ts:120",
-    "src/learn/learn.ts:453"
+    "src/learn/learn.ts:476"
    ]
   },
   {
    "en": "Where does it live most often?",
    "es": "¿Dónde vive más a menudo?",
    "where": [
-    "src/learn/learn.ts:1616"
+    "src/learn/learn.ts:1644"
    ]
   },
   {
    "en": "Where does it live?",
    "es": "¿Dónde vive?",
    "where": [
-    "src/learn/learn.ts:451"
+    "src/learn/learn.ts:474"
    ]
   },
   {
    "en": "Where does this animal live in the wild?",
    "es": "¿Dónde vive este animal en libertad?",
    "where": [
-    "src/learn/learn.ts:1838"
+    "src/learn/learn.ts:1867"
    ]
   },
   {
    "en": "Where does this dish come from?",
    "es": "¿De dónde es este plato?",
    "where": [
-    "src/learn/learn.ts:1855"
+    "src/learn/learn.ts:1884"
    ]
   },
   {
    "en": "Where does this drink come from?",
    "es": "¿De dónde es esta bebida?",
    "where": [
-    "src/learn/learn.ts:1843"
+    "src/learn/learn.ts:1872"
    ]
   },
   {
    "en": "Where does this instrument come from?",
    "es": "¿De dónde es este instrumento?",
    "where": [
-    "src/learn/learn.ts:1853"
+    "src/learn/learn.ts:1882"
    ]
   },
   {
    "en": "Where does this plant grow wild?",
    "es": "¿Dónde crece silvestre esta planta?",
    "where": [
-    "src/learn/learn.ts:1839"
+    "src/learn/learn.ts:1868"
    ]
   },
   {
    "en": "Where does this spice or sauce come from?",
    "es": "¿De dónde es esta especia o salsa?",
    "where": [
-    "src/learn/learn.ts:1844"
+    "src/learn/learn.ts:1873"
    ]
   },
   {
    "en": "Where each animal was first tamed, and the breeders, studs, clubs and shows that made its breeds, from the first dogs and horses to today.",
    "es": "Dónde se domesticó por primera vez cada animal, y los criadores, yeguadas, clubes y exposiciones que hicieron sus razas, de los primeros perros y caballos a hoy.",
    "where": [
-    "src/layers/packs/breeds.ts:256"
+    "src/layers/packs/breeds.ts:280"
    ]
   },
   {
    "en": "Where each animal was tamed, and where its breeders, clubs and shows were. Tap one for its card and its story.",
    "es": "Dónde se domesticó cada animal, y dónde estaban sus criadores, clubes y exposiciones. Toca uno para ver su ficha y su historia.",
    "where": [
-    "src/layers/packs/breeds.ts:316"
+    "src/layers/packs/breeds.ts:340"
+   ]
+  },
+  {
+   "en": "Where each breed of cattle took shape, when and what for: dairy and beef cattle, the plough oxen, the hill and island breeds, the fighting bulls, the criollo longhorns, the humped zebu, the African cattle, the yak and the water buffalo.",
+   "es": "Dónde tomó forma cada raza de ganado vacuno, cuándo y para qué: vacas lecheras y de carne, bueyes de arado, razas de montaña y de islas, toros de lidia, el ganado criollo cuernilargo, el cebú con giba, el ganado africano, el yak y el búfalo de agua.",
+   "where": [
+    "src/layers/packs/breeds.ts:215"
+   ]
+  },
+  {
+   "en": "Where each breed of pig, chicken, duck, goose and turkey took shape, when and what for: pork, bacon and lard pigs, laying hens and table birds, game fowl and fancy bantams, and the ducks, geese, turkeys, guinea fowl and quail.",
+   "es": "Dónde tomó forma cada raza de cerdo, gallina, pato, ganso y pavo, cuándo y para qué: cerdos de carne, de tocino y de manteca, gallinas ponedoras y pollos de carne, gallos de pelea y gallinas enanas de adorno, y los patos, gansos, pavos, gallinas de Guinea y codornices.",
+   "where": [
+    "src/layers/packs/breeds.ts:231"
+   ]
+  },
+  {
+   "en": "Where each breed of sheep and goat took shape, when and what for: the Merinos and the longwools, meat, hill, island, fat-tailed, dairy and hair sheep, and the dairy, meat, mohair and cashmere goats.",
+   "es": "Dónde tomó forma cada raza de oveja y de cabra, cuándo y para qué: los merinos y las ovejas de lana larga, ovejas de carne, de montaña, de islas, de cola gorda, lecheras y de pelo, y las cabras lecheras, de carne, de mohair y de cachemira.",
+   "where": [
+    "src/layers/packs/breeds.ts:223"
    ]
   },
   {
@@ -44515,7 +45320,7 @@
    "en": "Where each dog breed took shape, when and what for: herders, hounds, terriers, guardians, companions and the village dogs, and the breeds they came from.",
    "es": "Dónde tomó forma cada raza de perro, cuándo y para qué: pastores, sabuesos, terriers, guardianes, perros de compañía y perros de aldea, y las razas de las que vienen.",
    "where": [
-    "src/layers/packs/breeds.ts:215"
+    "src/layers/packs/breeds.ts:239"
    ]
   },
   {
@@ -44558,21 +45363,21 @@
    "en": "Where in the world is this?",
    "es": "¿Dónde está?",
    "where": [
-    "src/learn/learn.ts:1855"
+    "src/learn/learn.ts:1884"
    ]
   },
   {
    "en": "Where in the world?",
    "es": "¿Dónde está?",
    "where": [
-    "src/learn/learn.ts:424"
+    "src/learn/learn.ts:444"
    ]
   },
   {
    "en": "Where is",
    "es": "¿Dónde está",
    "where": [
-    "src/play/pin.ts:158"
+    "src/play/pin.ts:159"
    ]
   },
   {
@@ -44586,7 +45391,7 @@
    "en": "Where is it from?",
    "es": "¿De dónde es?",
    "where": [
-    "src/learn/learn.ts:432"
+    "src/learn/learn.ts:452"
    ]
   },
   {
@@ -44635,22 +45440,29 @@
    "en": "Where is this breed from?",
    "es": "¿De dónde es esta raza?",
    "where": [
-    "src/learn/learn.ts:435"
+    "src/learn/learn.ts:455"
    ]
   },
   {
    "en": "Where is this company from?",
    "es": "¿De dónde es esta empresa?",
    "where": [
-    "src/learn/learn.ts:461",
-    "src/learn/learn.ts:1514"
+    "src/learn/learn.ts:484",
+    "src/learn/learn.ts:1542"
+   ]
+  },
+  {
+   "en": "Where is this farm breed from?",
+   "es": "¿De dónde es esta raza de granja?",
+   "where": [
+    "src/learn/learn.ts:461"
    ]
   },
   {
    "en": "Where is this horse from?",
    "es": "¿De dónde es este caballo?",
    "where": [
-    "src/learn/learn.ts:438"
+    "src/learn/learn.ts:458"
    ]
   },
   {
@@ -44658,10 +45470,10 @@
    "es": "¿Dónde está {0}?",
    "where": [
     "src/fill/fill.ts:569",
-    "src/learn/learn.ts:851",
-    "src/learn/learn.ts:1993",
-    "src/learn/learn.ts:1998",
-    "src/learn/learn.ts:2015"
+    "src/learn/learn.ts:874",
+    "src/learn/learn.ts:2026",
+    "src/learn/learn.ts:2031",
+    "src/learn/learn.ts:2048"
    ]
   },
   {
@@ -44825,7 +45637,7 @@
    "en": "Where stars are born",
    "es": "Donde nacen las estrellas",
    "where": [
-    "src/learn/tours.ts:954"
+    "src/learn/tours.ts:992"
    ]
   },
   {
@@ -45002,70 +45814,70 @@
    "en": "Where was most of this element made?",
    "es": "¿Dónde se formó la mayor parte de este elemento?",
    "where": [
-    "src/learn/learn.ts:1143"
+    "src/learn/learn.ts:1171"
    ]
   },
   {
    "en": "Where was this World Cup’s final played?",
    "es": "¿Dónde se jugó la final de este Mundial?",
    "where": [
-    "src/learn/learn.ts:1851"
+    "src/learn/learn.ts:1880"
    ]
   },
   {
    "en": "Where was this animal first tamed?",
    "es": "¿Dónde se domesticó primero este animal?",
    "where": [
-    "src/learn/learn.ts:1847"
+    "src/learn/learn.ts:1876"
    ]
   },
   {
    "en": "Where was this civilization centred?",
    "es": "¿Dónde tenía su centro esta civilización?",
    "where": [
-    "src/learn/learn.ts:1855"
+    "src/learn/learn.ts:1884"
    ]
   },
   {
    "en": "Where was this element made?",
    "es": "¿Dónde se formó este elemento?",
    "where": [
-    "src/learn/learn.ts:467"
+    "src/learn/learn.ts:490"
    ]
   },
   {
    "en": "Where was this found?",
    "es": "¿Dónde se encontró?",
    "where": [
-    "src/learn/learn.ts:1855"
+    "src/learn/learn.ts:1884"
    ]
   },
   {
    "en": "Where was this invented?",
    "es": "¿Dónde se inventó?",
    "where": [
-    "src/learn/learn.ts:1855"
+    "src/learn/learn.ts:1884"
    ]
   },
   {
    "en": "Where was this made?",
    "es": "¿Dónde se hizo?",
    "where": [
-    "src/learn/learn.ts:1855"
+    "src/learn/learn.ts:1884"
    ]
   },
   {
    "en": "Where was this style born?",
    "es": "¿Dónde nació este estilo?",
    "where": [
-    "src/learn/learn.ts:1852"
+    "src/learn/learn.ts:1881"
    ]
   },
   {
    "en": "Where were these Games held?",
    "es": "¿Dónde se celebraron estos Juegos?",
    "where": [
-    "src/learn/learn.ts:1851"
+    "src/learn/learn.ts:1880"
    ]
   },
   {
@@ -45135,14 +45947,14 @@
    "en": "Which World Heritage site is this?",
    "es": "¿Qué sitio del Patrimonio Mundial es este?",
    "where": [
-    "src/learn/learn.ts:1867"
+    "src/learn/learn.ts:1896"
    ]
   },
   {
    "en": "Which World Heritage site?",
    "es": "¿Qué sitio del Patrimonio Mundial?",
    "where": [
-    "src/learn/learn.ts:449"
+    "src/learn/learn.ts:472"
    ]
   },
   {
@@ -45163,36 +45975,36 @@
    "en": "Which book is it from?",
    "es": "¿De qué libro es?",
    "where": [
-    "src/learn/learn.ts:447"
+    "src/learn/learn.ts:470"
    ]
   },
   {
    "en": "Which book or poem is this line from?",
    "es": "¿De qué libro o poema es esta frase?",
    "where": [
-    "src/learn/learn.ts:1865"
+    "src/learn/learn.ts:1894"
    ]
   },
   {
    "en": "Which breed is this?",
    "es": "¿Qué raza es esta?",
    "where": [
-    "src/learn/learn.ts:434",
-    "src/learn/learn.ts:1870"
+    "src/learn/learn.ts:454",
+    "src/learn/learn.ts:1899"
    ]
   },
   {
    "en": "Which came first in sport?",
    "es": "¿Qué fue primero en el deporte?",
    "where": [
-    "src/learn/learn.ts:433"
+    "src/learn/learn.ts:453"
    ]
   },
   {
    "en": "Which came first?",
    "es": "¿Qué fue primero?",
    "where": [
-    "src/learn/learn.ts:421"
+    "src/learn/learn.ts:441"
    ]
   },
   {
@@ -45220,86 +46032,93 @@
    "en": "Which civilization does this belong to?",
    "es": "¿A qué civilización pertenece?",
    "where": [
-    "src/learn/learn.ts:1858"
+    "src/learn/learn.ts:1887"
    ]
   },
   {
    "en": "Which civilization?",
    "es": "¿Qué civilización?",
    "where": [
-    "src/learn/learn.ts:428"
+    "src/learn/learn.ts:448"
    ]
   },
   {
    "en": "Which company is the oldest?",
    "es": "¿Qué empresa es la más antigua?",
    "where": [
-    "src/learn/learn.ts:462"
+    "src/learn/learn.ts:485"
    ]
   },
   {
    "en": "Which constellation is this?",
    "es": "¿Qué constelación es esta?",
    "where": [
-    "src/learn/learn.ts:1139"
+    "src/learn/learn.ts:1167"
    ]
   },
   {
    "en": "Which constellation?",
    "es": "¿Qué constelación?",
    "where": [
-    "src/learn/learn.ts:466"
+    "src/learn/learn.ts:489"
    ]
   },
   {
    "en": "Which country do you cross from {0} to {1}?",
    "es": "¿Qué país cruzas para ir de {0} a {1}?",
    "where": [
-    "src/learn/learn.ts:1327"
+    "src/learn/learn.ts:1355"
    ]
   },
   {
    "en": "Which country does this breed come from?",
    "es": "¿De qué país viene esta raza?",
    "where": [
-    "src/learn/learn.ts:1871"
+    "src/learn/learn.ts:1900"
    ]
   },
   {
    "en": "Which country does this dish come from?",
    "es": "¿De qué país es este plato?",
    "where": [
-    "src/learn/learn.ts:426",
-    "src/learn/learn.ts:1857"
+    "src/learn/learn.ts:446",
+    "src/learn/learn.ts:1886"
    ]
   },
   {
    "en": "Which country does this drink come from?",
    "es": "¿De qué país es esta bebida?",
    "where": [
-    "src/learn/learn.ts:1845"
+    "src/learn/learn.ts:1874"
+   ]
+  },
+  {
+   "en": "Which country does this farm breed come from?",
+   "es": "¿De qué país viene esta raza de granja?",
+   "where": [
+    "src/learn/learn.ts:1906"
    ]
   },
   {
    "en": "Which country does this horse breed come from?",
    "es": "¿De qué país viene esta raza de caballo?",
    "where": [
-    "src/learn/learn.ts:1874"
+    "src/learn/learn.ts:1903"
    ]
   },
   {
    "en": "Which country does this spice or sauce come from?",
    "es": "¿De qué país es esta especia o salsa?",
    "where": [
-    "src/learn/learn.ts:1846"
+    "src/learn/learn.ts:1875"
    ]
   },
   {
    "en": "Which country has this flag?",
    "es": "¿De qué país es esta bandera?",
    "where": [
-    "src/learn/learn.ts:417",
-    "src/learn/learn.ts:2016"
+    "src/learn/learn.ts:437",
+    "src/learn/learn.ts:2049"
    ]
   },
   {
@@ -45320,14 +46139,14 @@
    "en": "Which country in between?",
    "es": "¿Qué país hay en medio?",
    "where": [
-    "src/learn/learn.ts:420"
+    "src/learn/learn.ts:440"
    ]
   },
   {
    "en": "Which country is it from?",
    "es": "¿De qué país es?",
    "where": [
-    "src/learn/learn.ts:1876",
+    "src/learn/learn.ts:1908",
     "src/master/packs.ts:79"
    ]
   },
@@ -45385,14 +46204,14 @@
    "en": "Which disaster is it part of?",
    "es": "¿De qué desastre forma parte?",
    "where": [
-    "src/learn/learn.ts:1862"
+    "src/learn/learn.ts:1891"
    ]
   },
   {
    "en": "Which disaster?",
    "es": "¿Qué desastre?",
    "where": [
-    "src/learn/learn.ts:443"
+    "src/learn/learn.ts:466"
    ]
   },
   {
@@ -45406,21 +46225,21 @@
    "en": "Which epidemic is it part of?",
    "es": "¿De qué epidemia forma parte?",
    "where": [
-    "src/learn/learn.ts:1861"
+    "src/learn/learn.ts:1890"
    ]
   },
   {
    "en": "Which epidemic?",
    "es": "¿Qué epidemia?",
    "where": [
-    "src/learn/learn.ts:442"
+    "src/learn/learn.ts:465"
    ]
   },
   {
    "en": "Which era does this belong to?",
    "es": "¿A qué época pertenece?",
    "where": [
-    "src/learn/learn.ts:1877"
+    "src/learn/learn.ts:1909"
    ]
   },
   {
@@ -45455,29 +46274,37 @@
    "en": "Which era?",
    "es": "¿Qué época?",
    "where": [
-    "src/learn/learn.ts:427"
+    "src/learn/learn.ts:447"
    ]
   },
   {
    "en": "Which faith or school of thought does it belong to?",
    "es": "¿A qué religión o escuela de pensamiento pertenece?",
    "where": [
-    "src/learn/learn.ts:1860"
+    "src/learn/learn.ts:1889"
    ]
   },
   {
    "en": "Which faith?",
    "es": "¿Qué religión?",
    "where": [
-    "src/learn/learn.ts:441"
+    "src/learn/learn.ts:464"
+   ]
+  },
+  {
+   "en": "Which farm breed is this?",
+   "es": "¿Qué raza de granja es esta?",
+   "where": [
+    "src/learn/learn.ts:460",
+    "src/learn/learn.ts:1905"
    ]
   },
   {
    "en": "Which goes deeper?",
    "es": "¿Cuál llega más hondo?",
    "where": [
-    "src/learn/learn.ts:2022",
-    "src/learn/learn.ts:2301"
+    "src/learn/learn.ts:2055",
+    "src/learn/learn.ts:2334"
    ]
   },
   {
@@ -45561,15 +46388,15 @@
    "en": "Which horse breed is this?",
    "es": "¿Qué raza de caballo es esta?",
    "where": [
-    "src/learn/learn.ts:437",
-    "src/learn/learn.ts:1873"
+    "src/learn/learn.ts:457",
+    "src/learn/learn.ts:1902"
    ]
   },
   {
    "en": "Which instrument are you hearing?",
    "es": "¿Qué instrumento estás oyendo?",
    "where": [
-    "src/learn/learn.ts:1864"
+    "src/learn/learn.ts:1893"
    ]
   },
   {
@@ -45611,14 +46438,14 @@
    "en": "Which journey or trade route is it from?",
    "es": "¿De qué viaje o ruta comercial es?",
    "where": [
-    "src/learn/learn.ts:1859"
+    "src/learn/learn.ts:1888"
    ]
   },
   {
    "en": "Which journey?",
    "es": "¿Qué viaje?",
    "where": [
-    "src/learn/learn.ts:440"
+    "src/learn/learn.ts:463"
    ]
   },
   {
@@ -45632,14 +46459,14 @@
    "en": "Which language family does it belong to?",
    "es": "¿A qué familia de lenguas pertenece?",
    "where": [
-    "src/learn/learn.ts:2690"
+    "src/learn/learn.ts:2723"
    ]
   },
   {
    "en": "Which language family?",
    "es": "¿Qué familia de lenguas?",
    "where": [
-    "src/learn/learn.ts:445"
+    "src/learn/learn.ts:468"
    ]
   },
   {
@@ -45667,15 +46494,15 @@
    "en": "Which museum is it in?",
    "es": "¿En qué museo está?",
    "where": [
-    "src/learn/learn.ts:450",
-    "src/learn/learn.ts:1404"
+    "src/learn/learn.ts:473",
+    "src/learn/learn.ts:1432"
    ]
   },
   {
    "en": "Which nation topped the medal table?",
    "es": "¿Qué país encabezó el medallero?",
    "where": [
-    "src/learn/learn.ts:1850"
+    "src/learn/learn.ts:1879"
    ]
   },
   {
@@ -45689,21 +46516,21 @@
    "en": "Which ocean zone?",
    "es": "¿Qué zona del océano?",
    "where": [
-    "src/learn/learn.ts:458"
+    "src/learn/learn.ts:481"
    ]
   },
   {
    "en": "Which of these animals lives here, in the wild?",
    "es": "¿Cuál de estos animales vive aquí, en libertad?",
    "where": [
-    "src/learn/learn.ts:2021"
+    "src/learn/learn.ts:2054"
    ]
   },
   {
    "en": "Which of these companies is the oldest?",
    "es": "¿Cuál de estas empresas es la más antigua?",
    "where": [
-    "src/learn/learn.ts:1523"
+    "src/learn/learn.ts:1551"
    ]
   },
   {
@@ -45724,14 +46551,14 @@
    "en": "Which period?",
    "es": "¿Qué periodo?",
    "where": [
-    "src/learn/learn.ts:429"
+    "src/learn/learn.ts:449"
    ]
   },
   {
    "en": "Which piece are you hearing?",
    "es": "¿Qué obra estás oyendo?",
    "where": [
-    "src/learn/learn.ts:1864"
+    "src/learn/learn.ts:1893"
    ]
   },
   {
@@ -45752,14 +46579,14 @@
    "en": "Which script is this?",
    "es": "¿Qué escritura es esta?",
    "where": [
-    "src/learn/learn.ts:1863"
+    "src/learn/learn.ts:1892"
    ]
   },
   {
    "en": "Which script?",
    "es": "¿Qué escritura?",
    "where": [
-    "src/learn/learn.ts:444"
+    "src/learn/learn.ts:467"
    ]
   },
   {
@@ -45773,21 +46600,21 @@
    "en": "Which sport did they play or shape?",
    "es": "¿Qué deporte jugó o ayudó a formar?",
    "where": [
-    "src/learn/learn.ts:1869"
+    "src/learn/learn.ts:1898"
    ]
   },
   {
    "en": "Which sport does it belong to?",
    "es": "¿De qué deporte es?",
    "where": [
-    "src/learn/learn.ts:1869"
+    "src/learn/learn.ts:1898"
    ]
   },
   {
    "en": "Which sport?",
    "es": "¿Qué deporte?",
    "where": [
-    "src/learn/learn.ts:431"
+    "src/learn/learn.ts:451"
    ]
   },
   {
@@ -45801,15 +46628,15 @@
    "en": "Which style of music is this?",
    "es": "¿Qué estilo de música es este?",
    "where": [
-    "src/learn/learn.ts:1864"
+    "src/learn/learn.ts:1893"
    ]
   },
   {
    "en": "Which world is this?",
    "es": "¿Qué mundo es este?",
    "where": [
-    "src/learn/learn.ts:464",
-    "src/learn/learn.ts:1058"
+    "src/learn/learn.ts:487",
+    "src/learn/learn.ts:1086"
    ]
   },
   {
@@ -45830,7 +46657,7 @@
    "en": "White flowers open on the tips of giant saguaro cacti after sunset and wilt by the next afternoon. Bats visit them by night, birds and bees by day.",
    "es": "Flores blancas abren al anochecer en la punta de los saguaros gigantes y se marchitan al día siguiente. De noche las visitan murciélagos; de día, aves y abejas.",
    "where": [
-    "src/learn/tours.ts:1021"
+    "src/learn/tours.ts:1059"
    ]
   },
   {
@@ -45845,8 +46672,8 @@
    "en": "Who gave us this?",
    "es": "¿Quién nos dio esto?",
    "where": [
-    "src/learn/learn.ts:459",
-    "src/learn/learn.ts:2024",
+    "src/learn/learn.ts:482",
+    "src/learn/learn.ts:2057",
     "src/legacy/legacy.ts:311"
    ]
   },
@@ -45854,22 +46681,22 @@
    "en": "Who invented it?",
    "es": "¿Quién lo inventó?",
    "where": [
-    "src/learn/learn.ts:460",
-    "src/learn/learn.ts:1868"
+    "src/learn/learn.ts:483",
+    "src/learn/learn.ts:1897"
    ]
   },
   {
    "en": "Who landed here, on {0}?",
    "es": "¿Quién aterrizó aquí, en {0}?",
    "where": [
-    "src/learn/learn.ts:1059"
+    "src/learn/learn.ts:1087"
    ]
   },
   {
    "en": "Who landed here?",
    "es": "¿Quién aterrizó aquí?",
    "where": [
-    "src/learn/learn.ts:465"
+    "src/learn/learn.ts:488"
    ]
   },
   {
@@ -45883,14 +46710,14 @@
    "en": "Who lives here?",
    "es": "¿Quién vive aquí?",
    "where": [
-    "src/learn/learn.ts:452"
+    "src/learn/learn.ts:475"
    ]
   },
   {
    "en": "Who made it?",
    "es": "¿Quién lo hizo?",
    "where": [
-    "src/learn/learn.ts:448",
+    "src/learn/learn.ts:471",
     "src/master/packs.ts:78"
    ]
   },
@@ -45898,7 +46725,7 @@
    "en": "Who made this?",
    "es": "¿Quién hizo esta obra?",
    "where": [
-    "src/learn/learn.ts:1866"
+    "src/learn/learn.ts:1895"
    ]
   },
   {
@@ -45948,8 +46775,8 @@
    "en": "Who owns it?",
    "es": "¿De quién es?",
    "where": [
-    "src/learn/learn.ts:463",
-    "src/learn/learn.ts:1532"
+    "src/learn/learn.ts:486",
+    "src/learn/learn.ts:1560"
    ]
   },
   {
@@ -45984,14 +46811,14 @@
    "en": "Who won this World Cup?",
    "es": "¿Quién ganó este Mundial?",
    "where": [
-    "src/learn/learn.ts:1850"
+    "src/learn/learn.ts:1879"
    ]
   },
   {
    "en": "Who won?",
    "es": "¿Quién ganó?",
    "where": [
-    "src/learn/learn.ts:430"
+    "src/learn/learn.ts:450"
    ]
   },
   {
@@ -46126,7 +46953,7 @@
    "en": "Wild world",
    "es": "Mundo salvaje",
    "where": [
-    "src/learn/learn.ts:2748"
+    "src/learn/learn.ts:2781"
    ]
   },
   {
@@ -46442,7 +47269,7 @@
    "en": "World",
    "es": "Mundo",
    "where": [
-    "src/learn/learn.ts:479",
+    "src/learn/learn.ts:502",
     "src/master/master.ts:73",
     "src/play/hop.ts:32",
     "src/then/population.ts:37"
@@ -46459,7 +47286,7 @@
    "en": "World Cup champions, and the countries that topped each Olympics’ medal table.",
    "es": "Los campeones del Mundial y los países que encabezaron el medallero de cada Olimpiada.",
    "where": [
-    "src/learn/learn.ts:430"
+    "src/learn/learn.ts:450"
    ]
   },
   {
@@ -46599,7 +47426,7 @@
    "es": "Escritura y lenguas",
    "where": [
     "src/app/i18n.ts:247",
-    "src/learn/learn.ts:2748",
+    "src/learn/learn.ts:2781",
     "src/modes/stories.ts:210"
    ]
   },
@@ -46657,6 +47484,13 @@
    "es": "Xuanzang vio en Bamiyán dos Budas gigantes tallados en el acantilado, relucientes de oro. Se mantuvieron en pie hasta 2001.",
    "where": [
     "src/learn/tours.ts:522"
+   ]
+  },
+  {
+   "en": "Yaks",
+   "es": "Yaks",
+   "where": [
+    "src/layers/breeds-data.ts:66"
    ]
   },
   {
@@ -46760,14 +47594,14 @@
    "en": "You tapped {0}, {1} km away.",
    "es": "Tocaste {0}, a {1} km.",
    "where": [
-    "src/learn/learn.ts:2213"
+    "src/learn/learn.ts:2246"
    ]
   },
   {
    "en": "You tapped {0}. {1} is in yellow, {2} km away.",
    "es": "Tocaste {0}. {1} está en amarillo, a {2} km.",
    "where": [
-    "src/learn/learn.ts:839"
+    "src/learn/learn.ts:862"
    ]
   },
   {
@@ -46912,9 +47746,9 @@
    "en": "Your progress",
    "es": "Tu progreso",
    "where": [
-    "src/learn/learn.ts:321",
-    "src/learn/learn.ts:528",
-    "src/learn/learn.ts:552",
+    "src/learn/learn.ts:341",
+    "src/learn/learn.ts:551",
+    "src/learn/learn.ts:575",
     "src/master/master.ts:1290",
     "src/sky/scope-views.ts:365"
    ]
@@ -46930,7 +47764,7 @@
    "en": "Your review · Master the world",
    "es": "Tu repaso · Domina el mundo",
    "where": [
-    "src/learn/learn.ts:2004"
+    "src/learn/learn.ts:2037"
    ]
   },
   {
@@ -47015,6 +47849,13 @@
    "where": [
     "src/play/hop.ts:447",
     "src/play/tour.ts:248"
+   ]
+  },
+  {
+   "en": "Zebu, the humped cattle",
+   "es": "Cebúes, el ganado con giba",
+   "where": [
+    "src/layers/breeds-data.ts:64"
    ]
   },
   {
@@ -47185,8 +48026,8 @@
    "es": "Terminar",
    "where": [
     "src/addons/player.ts:432",
-    "src/learn/learn.ts:2256",
-    "src/learn/learn.ts:2272"
+    "src/learn/learn.ts:2289",
+    "src/learn/learn.ts:2305"
    ]
   },
   {
@@ -47362,7 +48203,7 @@
    "en": "a new one tomorrow",
    "es": "mañana hay otro",
    "where": [
-    "src/learn/learn.ts:523"
+    "src/learn/learn.ts:546"
    ]
   },
   {
@@ -47817,7 +48658,7 @@
    "en": "atomic number",
    "es": "número atómico",
    "where": [
-    "src/learn/learn.ts:1144"
+    "src/learn/learn.ts:1172"
    ]
   },
   {
@@ -47833,7 +48674,7 @@
    "en": "away",
    "es": "de distancia",
    "where": [
-    "src/play/pin.ts:170",
+    "src/play/pin.ts:171",
     "src/play/rounds.ts:183"
    ]
   },
@@ -47863,7 +48704,7 @@
    "en": "based in {0}",
    "es": "con sede en {0}",
    "where": [
-    "src/learn/learn.ts:1505"
+    "src/learn/learn.ts:1533"
    ]
   },
   {
@@ -47974,7 +48815,7 @@
    "es": "h. ",
    "where": [
     "src/lives/lives.ts:25",
-    "src/modes/stories.ts:1899"
+    "src/modes/stories.ts:1902"
    ]
   },
   {
@@ -48109,7 +48950,7 @@
    "es": "países",
    "where": [
     "src/compare/compare.ts:40",
-    "src/learn/learn.ts:2579",
+    "src/learn/learn.ts:2612",
     "src/master/master.ts:257"
    ]
   },
@@ -48263,7 +49104,7 @@
    "en": "domestication sites and breeders",
    "es": "sitios de domesticación y criadores",
    "where": [
-    "src/layers/packs/breeds.ts:325"
+    "src/layers/packs/breeds.ts:349"
    ]
   },
   {
@@ -48390,8 +49231,8 @@
    "en": "founded in {0}",
    "es": "fundada en {0}",
    "where": [
-    "src/learn/learn.ts:1505",
-    "src/learn/learn.ts:1514"
+    "src/learn/learn.ts:1533",
+    "src/learn/learn.ts:1542"
    ]
   },
   {
@@ -48407,7 +49248,7 @@
    "en": "Correct! All four in order.",
    "es": "¡Correcto! Las cuatro en orden.",
    "where": [
-    "src/learn/learn.ts:1694"
+    "src/learn/learn.ts:1722"
    ]
   },
   {
@@ -48634,7 +49475,7 @@
    "en": "it grows wild in the green squares",
    "es": "crece silvestre en los cuadros verdes",
    "where": [
-    "src/learn/learn.ts:1924"
+    "src/learn/learn.ts:1957"
    ]
   },
   {
@@ -48655,7 +49496,7 @@
    "en": "it lives in the orange squares",
    "es": "vive en los cuadros naranjas",
    "where": [
-    "src/learn/learn.ts:1929"
+    "src/learn/learn.ts:1962"
    ]
   },
   {
@@ -49292,11 +50133,11 @@
    "en": "no answer",
    "es": "sin respuesta",
    "where": [
-    "src/learn/learn.ts:835",
-    "src/learn/learn.ts:1094",
-    "src/learn/learn.ts:1175",
-    "src/learn/learn.ts:1918",
-    "src/learn/learn.ts:2206"
+    "src/learn/learn.ts:858",
+    "src/learn/learn.ts:1122",
+    "src/learn/learn.ts:1203",
+    "src/learn/learn.ts:1951",
+    "src/learn/learn.ts:2239"
    ]
   },
   {
@@ -49453,7 +50294,7 @@
    "en": "on the list since {0}",
    "es": "en la lista desde {0}",
    "where": [
-    "src/learn/learn.ts:2151"
+    "src/learn/learn.ts:2184"
    ]
   },
   {
@@ -49717,11 +50558,11 @@
    "en": "right",
    "es": "correcto",
    "where": [
-    "src/learn/learn.ts:869",
-    "src/learn/learn.ts:1098",
-    "src/learn/learn.ts:1179",
-    "src/learn/learn.ts:2321",
-    "src/learn/learn.ts:2434"
+    "src/learn/learn.ts:892",
+    "src/learn/learn.ts:1126",
+    "src/learn/learn.ts:1207",
+    "src/learn/learn.ts:2354",
+    "src/learn/learn.ts:2467"
    ]
   },
   {
@@ -49807,7 +50648,7 @@
    "en": "since {0} million years ago",
    "es": "desde hace {0} millones de años",
    "where": [
-    "src/learn/learn.ts:1832"
+    "src/learn/learn.ts:1861"
    ]
   },
   {
@@ -49897,7 +50738,7 @@
    "es": "paradas",
    "where": [
     "src/addons/learn.ts:85",
-    "src/learn/learn.ts:2755"
+    "src/learn/learn.ts:2788"
    ]
   },
   {
@@ -50196,7 +51037,7 @@
    "es": "Reproducir",
    "where": [
     "src/addons/player.ts:590",
-    "src/learn/learn.ts:2866",
+    "src/learn/learn.ts:2899",
     "src/space/around.ts:1261",
     "src/ui/legend.ts:145"
    ]
@@ -50425,11 +51266,11 @@
    "en": "wrong",
    "es": "incorrecto",
    "where": [
-    "src/learn/learn.ts:869",
-    "src/learn/learn.ts:1098",
-    "src/learn/learn.ts:1179",
-    "src/learn/learn.ts:2321",
-    "src/learn/learn.ts:2434"
+    "src/learn/learn.ts:892",
+    "src/learn/learn.ts:1126",
+    "src/learn/learn.ts:1207",
+    "src/learn/learn.ts:2354",
+    "src/learn/learn.ts:2467"
    ]
   },
   {
@@ -50451,19 +51292,19 @@
    "en": "you said {0}",
    "es": "dijiste {0}",
    "where": [
-    "src/learn/learn.ts:1094",
-    "src/learn/learn.ts:1175",
-    "src/learn/learn.ts:2298",
-    "src/learn/learn.ts:2305",
-    "src/learn/learn.ts:2433"
+    "src/learn/learn.ts:1122",
+    "src/learn/learn.ts:1203",
+    "src/learn/learn.ts:2331",
+    "src/learn/learn.ts:2338",
+    "src/learn/learn.ts:2466"
    ]
   },
   {
    "en": "you: {0}",
    "es": "tú: {0}",
    "where": [
-    "src/learn/learn.ts:1671",
-    "src/learn/learn.ts:2367"
+    "src/learn/learn.ts:1699",
+    "src/learn/learn.ts:2400"
    ]
   },
   {
@@ -50536,7 +51377,7 @@
     "src/addons/filters.ts:372",
     "src/legacy/legacy.ts:414",
     "src/mydata/mydata.ts:374",
-    "src/ui/legend.ts:210"
+    "src/ui/legend.ts:211"
    ]
   },
   {
@@ -50557,7 +51398,7 @@
    "en": "{0, plural, one {# day} other {# days}} in a row",
    "es": "{0, plural, one {# día seguido} other {# días seguidos}}",
    "where": [
-    "src/learn/learn.ts:179",
+    "src/learn/learn.ts:199",
     "src/master/master.ts:1149",
     "src/master/master.ts:1358",
     "src/master/master.ts:1401",
@@ -50648,7 +51489,7 @@
    "where": [
     "src/addons/learn.ts:74",
     "src/addons/panel.ts:19",
-    "src/learn/learn.ts:510"
+    "src/learn/learn.ts:533"
    ]
   },
   {
@@ -50686,7 +51527,7 @@
    "where": [
     "src/addons/learn.ts:89",
     "src/addons/panel.ts:20",
-    "src/learn/learn.ts:2761"
+    "src/learn/learn.ts:2794"
    ]
   },
   {
@@ -50954,7 +51795,7 @@
    "en": "{0} belongs to {1}.",
    "es": "{0} pertenece a {1}.",
    "where": [
-    "src/learn/learn.ts:1534"
+    "src/learn/learn.ts:1562"
    ]
   },
   {
@@ -50962,7 +51803,7 @@
    "es": "{0} bajo el nivel del mar",
    "where": [
     "src/layers/packs/geology.ts:115",
-    "src/learn/learn.ts:1583"
+    "src/learn/learn.ts:1611"
    ]
   },
   {
@@ -51069,6 +51910,20 @@
    "es": "{0} según {1}: cada punto es un país y la barra, la mediana de su grupo.",
    "where": [
     "src/compare/compare.ts:440"
+   ]
+  },
+  {
+   "en": "{0} cattle breeds",
+   "es": "{0} razas de ganado vacuno",
+   "where": [
+    "src/layers/packs/breeds.ts:217"
+   ]
+  },
+  {
+   "en": "{0} cattle breeds by {1}",
+   "es": "{0} razas de ganado vacuno hasta {1}",
+   "where": [
+    "src/layers/packs/breeds.ts:217"
    ]
   },
   {
@@ -51217,14 +52072,14 @@
    "en": "{0} dog breeds",
    "es": "{0} razas de perros",
    "where": [
-    "src/layers/packs/breeds.ts:217"
+    "src/layers/packs/breeds.ts:241"
    ]
   },
   {
    "en": "{0} dog breeds by {1}",
    "es": "{0} razas de perros hasta {1}",
    "where": [
-    "src/layers/packs/breeds.ts:217"
+    "src/layers/packs/breeds.ts:241"
    ]
   },
   {
@@ -51445,7 +52300,7 @@
    "en": "{0} is in yellow.",
    "es": "{0} está en amarillo.",
    "where": [
-    "src/learn/learn.ts:836"
+    "src/learn/learn.ts:859"
    ]
   },
   {
@@ -51487,7 +52342,7 @@
    "en": "{0} km",
    "es": "{0} km",
    "where": [
-    "src/learn/learn.ts:373",
+    "src/learn/learn.ts:393",
     "src/sky/neo-words.ts:28",
     "src/sky/neo-words.ts:40",
     "src/sky/sky.ts:769",
@@ -51516,28 +52371,28 @@
     "src/addons/player.ts:396",
     "src/addons/player.ts:443",
     "src/deeptime/deeptime.ts:676",
-    "src/learn/learn.ts:1918"
+    "src/learn/learn.ts:1951"
    ]
   },
   {
    "en": "{0} km away. ",
    "es": "A {0} km. ",
    "where": [
-    "src/learn/learn.ts:1921"
+    "src/learn/learn.ts:1954"
    ]
   },
   {
    "en": "{0} km from where it grows. ",
    "es": "A {0} km de donde crece. ",
    "where": [
-    "src/learn/learn.ts:1923"
+    "src/learn/learn.ts:1956"
    ]
   },
   {
    "en": "{0} km from where it lives. ",
    "es": "A {0} km de donde vive. ",
    "where": [
-    "src/learn/learn.ts:1928"
+    "src/learn/learn.ts:1961"
    ]
   },
   {
@@ -51587,7 +52442,7 @@
    "en": "{0} lives here: its range is in orange.",
    "es": "{0} vive aquí: su área está en naranja.",
    "where": [
-    "src/learn/learn.ts:2176"
+    "src/learn/learn.ts:2209"
    ]
   },
   {
@@ -51902,8 +52757,8 @@
    "en": "{0} of {1} in the right place.",
    "es": "{0} de {1} en su lugar.",
    "where": [
-    "src/learn/learn.ts:1694",
-    "src/learn/learn.ts:2408"
+    "src/learn/learn.ts:1722",
+    "src/learn/learn.ts:2441"
    ]
   },
   {
@@ -51988,6 +52843,20 @@
    ]
   },
   {
+   "en": "{0} pig and poultry breeds",
+   "es": "{0} razas de cerdos y aves de corral",
+   "where": [
+    "src/layers/packs/breeds.ts:233"
+   ]
+  },
+  {
+   "en": "{0} pig and poultry breeds by {1}",
+   "es": "{0} razas de cerdos y aves de corral hasta {1}",
+   "where": [
+    "src/layers/packs/breeds.ts:233"
+   ]
+  },
+  {
    "en": "{0} places",
    "es": "{0} lugares",
    "where": [
@@ -52013,14 +52882,14 @@
    "en": "{0} places in the story of tamed animals",
    "es": "{0} lugares en la historia de los animales domésticos",
    "where": [
-    "src/layers/packs/breeds.ts:311"
+    "src/layers/packs/breeds.ts:335"
    ]
   },
   {
    "en": "{0} places in the story of tamed animals by {1}",
    "es": "{0} lugares en la historia de los animales domésticos hasta {1}",
    "where": [
-    "src/layers/packs/breeds.ts:311"
+    "src/layers/packs/breeds.ts:335"
    ]
   },
   {
@@ -52098,6 +52967,20 @@
    "es": "{0} segundos después del Big Bang",
    "where": [
     "src/deeptime/deeptime.ts:79"
+   ]
+  },
+  {
+   "en": "{0} sheep and goat breeds",
+   "es": "{0} razas de ovejas y cabras",
+   "where": [
+    "src/layers/packs/breeds.ts:225"
+   ]
+  },
+  {
+   "en": "{0} sheep and goat breeds by {1}",
+   "es": "{0} razas de ovejas y cabras hasta {1}",
+   "where": [
+    "src/layers/packs/breeds.ts:225"
    ]
   },
   {
@@ -52482,7 +53365,7 @@
    "en": "{0}: a language of the {1} family{2, select, none {} other {, like {2}}}.",
    "es": "{0}: una lengua de la familia {1}{2, select, none {} other {, como {2}}}.",
    "where": [
-    "src/learn/learn.ts:2663"
+    "src/learn/learn.ts:2696"
    ]
   },
   {
@@ -52525,7 +53408,7 @@
    "en": "{0}: most often about {1} down, from {2} to {3}. {4}",
    "es": "{0}: casi siempre a unos {1}, de {2} a {3}. {4}",
    "where": [
-    "src/learn/learn.ts:1617"
+    "src/learn/learn.ts:1645"
    ]
   },
   {
@@ -52703,7 +53586,7 @@
    "en": "{0}–{1} million years ago",
    "es": "hace {0}–{1} millones de años",
    "where": [
-    "src/learn/learn.ts:1832"
+    "src/learn/learn.ts:1861"
    ]
   },
   {
@@ -52844,7 +53727,14 @@
    "en": "Árbol del Tule · the stoutest",
    "es": "Árbol del Tule · el más grueso",
    "where": [
-    "src/learn/tours.ts:1006"
+    "src/learn/tours.ts:1044"
+   ]
+  },
+  {
+   "en": "Çayönü, about 8500 BC",
+   "es": "Çayönü, hacia 8500 a. C.",
+   "where": [
+    "src/learn/tours.ts:920"
    ]
   },
   {

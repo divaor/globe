@@ -190,6 +190,7 @@ export class LegendCard {
     for (const o of inst.def.options ?? []) {
       if (o.type !== 'select' || o.choices.length < 2) continue;
       if (past && inst.def.then?.hide?.includes(o.id)) continue;
+      if (!past && inst.def.then?.only?.includes(o.id)) continue;
       const sel = h('select', { class: 'lg-select', 'aria-label': tx(o.label) }) as HTMLSelectElement;
       fillSelect(sel, o.choices.map((c) => ({ value: c.value, label: `${c.icon ? c.icon + ' ' : ''}${tx(c.label)}`, group: c.group ? tx(c.group) : undefined })));
       sel.value = String(inst.options[o.id] ?? o.default);

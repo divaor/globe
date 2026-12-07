@@ -1,0 +1,2034 @@
+{
+  "id": "sheep-and-wool",
+  "name": {
+    "en": "Sheep and the wool trade",
+    "es": "Las ovejas y el comercio de la lana"
+  },
+  "icon": "🐑",
+  "era": "prehistory",
+  "region": {
+    "en": "The Near East, Europe, the Americas, Australia, New Zealand, Patagonia and southern Africa",
+    "es": "Cercano Oriente, Europa, América, Australia, Nueva Zelanda, la Patagonia y el sur de África"
+  },
+  "start": "-9000",
+  "end": "2018-10-01",
+  "summary": {
+    "en": "Sheep were tamed from the wild mouflon for meat, milk and hides; wool came thousands of years later, and then it built cities, churches and empires. This story follows the fleece from the first woolly sheep of Mesopotamia to the Merino of Castile, England's wool trade, the sheep runs of Australia, New Zealand and Patagonia, and the fall of wool in the age of nylon.",
+    "es": "Las ovejas se domesticaron a partir del muflón salvaje por su carne, su leche y su cuero; la lana llegó miles de años después, y entonces levantó ciudades, iglesias e imperios. Esta historia sigue el vellón desde las primeras ovejas lanudas de Mesopotamia hasta la merina de Castilla, el comercio de la lana de Inglaterra, las estancias de Australia, Nueva Zelanda y la Patagonia, y la caída de la lana en la era del nailon."
+  },
+  "camera": {
+    "lon": 20,
+    "lat": 30,
+    "zoom": 1.6
+  },
+  "sides": [
+    {
+      "id": "farmers",
+      "name": {
+        "en": "Sheep with the first farmers",
+        "es": "Ovejas con los primeros agricultores"
+      },
+      "color": "#2e6f9e"
+    },
+    {
+      "id": "wool",
+      "name": {
+        "en": "Wool to the weavers of Flanders",
+        "es": "Lana para los tejedores de Flandes"
+      },
+      "color": "#d4a017"
+    },
+    {
+      "id": "americas",
+      "name": {
+        "en": "Spanish sheep into the Americas",
+        "es": "Ovejas españolas hacia América"
+      },
+      "color": "#c0392b"
+    },
+    {
+      "id": "merino",
+      "name": {
+        "en": "The Merino leaves Spain",
+        "es": "La merina sale de España"
+      },
+      "color": "#7d3c98"
+    },
+    {
+      "id": "frontier",
+      "name": {
+        "en": "Sheep to new frontiers",
+        "es": "Ovejas hacia nuevas fronteras"
+      },
+      "color": "#16a085"
+    },
+    {
+      "id": "meat",
+      "name": {
+        "en": "Frozen meat to Britain",
+        "es": "Carne congelada para Gran Bretaña"
+      },
+      "color": "#8e5a2b"
+    }
+  ],
+  "steps": [
+    {
+      "date": "-9000",
+      "title": {
+        "en": "The mouflon tamed",
+        "es": "El muflón domesticado"
+      },
+      "text": {
+        "en": "In the hills of the Fertile Crescent, from about 9000 BC, people began to herd the Asiatic mouflon, a wild sheep with a short hairy coat. They wanted meat, milk and hides, not wool.",
+        "es": "En las colinas de la Media Luna Fértil, desde hacia 9000 a. C., la gente empezó a pastorear al muflón asiático, una oveja salvaje de pelaje corto y áspero. Buscaba carne, leche y cueros, no lana."
+      },
+      "details": {
+        "en": "Every domestic sheep descends from the Asiatic mouflon of the mountains between eastern Turkey and Iran: DNA rules out the urial and the argali that older books named. Herding left its mark in bones before it changed the animals. At villages of the Taurus and Zagros foothills people began to kill young rams and keep ewes alive for years, and at Aşıklı Höyük in Cappadocia the dung and urine of penned flocks built up between the houses. Mitochondrial DNA shows several lines of ewes in today's sheep, so wild females were taken into herds more than once. These first sheep looked like their wild parents: brown, with a coat of hair over a thin woolly undercoat that they shed each spring. Farmers took them by boat to Cyprus and Crete, and then along the Mediterranean and up the Danube into Europe. Some ran wild again: the mouflons of Corsica and Sardinia are the feral heirs of those early flocks.",
+        "es": "Todas las ovejas domésticas descienden del muflón asiático de las montañas entre el este de Turquía e Irán: el ADN descarta al urial y al argalí que nombraban libros más antiguos. El pastoreo dejó su marca en los huesos antes de cambiar a los animales. En aldeas de las estribaciones del Tauro y los Zagros la gente empezó a matar a los carneros jóvenes y a mantener vivas a las ovejas durante años, y en Aşıklı Höyük, en Capadocia, el estiércol y la orina de los rebaños encerrados se acumularon entre las casas. El ADN mitocondrial muestra varios linajes de hembras en las ovejas actuales, así que se sumaron hembras salvajes a los rebaños más de una vez. Estas primeras ovejas se parecían a sus padres salvajes: pardas, con una capa de pelo sobre una fina borra lanosa que mudaban cada primavera. Los agricultores las llevaron en barco a Chipre y Creta, y luego por el Mediterráneo y Danubio arriba hacia Europa. Algunas volvieron a la vida salvaje: los muflones de Córcega y Cerdeña son herederos asilvestrados de aquellos primeros rebaños."
+      },
+      "camera": {
+        "lon": 25,
+        "lat": 40,
+        "zoom": 3.6
+      },
+      "moves": [
+        {
+          "side": "farmers",
+          "by": "land",
+          "icon": "🐑",
+          "label": {
+            "en": "Into Europe by the Danube (from about 6500 BC)",
+            "es": "Hacia Europa por el Danubio (desde hacia 6500 a. C.)"
+          },
+          "path": [[34.2, 38.3], [32.5, 39.3], [29.5, 40.1], [26.5, 41.7], [23.3, 42.7], [21.0, 44.5], [19.0, 46.0], [16.4, 48.2], [12.0, 49.8], [8.5, 50.3]]
+        },
+        {
+          "side": "farmers",
+          "by": "sea",
+          "icon": "⛵",
+          "label": {
+            "en": "Along the Mediterranean (from about 6000 BC)",
+            "es": "Por el Mediterráneo (desde hacia 6000 a. C.)"
+          },
+          "path": [[22.5, 36.3], [19.5, 37.5], [16.6, 37.6], [15.6, 36.9], [15.1, 36.5], [14.2, 36.85], [12.9, 37.3], [12.0, 37.5], [10.5, 38.0], [8.0, 38.7], [7.5, 40.5], [6.0, 42.6], [4.5, 43.0], [3.4, 42.0], [2.6, 41.4], [1.5, 41.0], [0.3, 39.5], [-0.33, 39.45]]
+        }
+      ],
+      "places": [
+        {
+          "id": "asiatic-mouflon",
+          "name": {
+            "en": "Asiatic mouflon",
+            "es": "Muflón asiático"
+          },
+          "at": [45.5, 36.5],
+          "cat": "sheep",
+          "type": "species",
+          "date": "-9000",
+          "place": {
+            "en": "The mountains from eastern Turkey to Iran",
+            "es": "Las montañas del este de Turquía a Irán"
+          },
+          "text": {
+            "en": "The wild sheep of the mountains from eastern Turkey to Iran, ancestor of every domestic sheep. Its coat is coarse hair over a short woolly undercoat that it sheds each spring.",
+            "es": "La oveja salvaje de las montañas del este de Turquía a Irán, antepasada de todas las ovejas domésticas. Su pelaje es pelo áspero sobre una borra lanosa corta que muda cada primavera."
+          },
+          "details": {
+            "en": "The mouflon (Ovis gmelini) is a red-brown sheep with a pale saddle patch, the rams carrying heavy horns that curl back in a circle. Herds still live in the Zagros of Iran, in eastern Turkey and in Armenia, though hunting has made them rare in many places. Genetic studies of domestic sheep from around the world all lead back to it, which is why the urial of Central Asia and the argali of the Altai are no longer counted as ancestors. Its woolly undercoat, a few centimetres long, was the raw material from which herders would later select the long, unshed fleece.",
+            "es": "El muflón (Ovis gmelini) es una oveja de color pardo rojizo con una mancha clara en el lomo, y los carneros llevan cuernos pesados que se curvan hacia atrás en círculo. Todavía viven rebaños en los Zagros de Irán, en el este de Turquía y en Armenia, aunque la caza los ha vuelto escasos en muchos lugares. Los estudios genéticos de ovejas domésticas de todo el mundo llevan a él, por eso ya no se cuenta como antepasados al urial de Asia Central ni al argalí del Altái. Su borra lanosa, de pocos centímetros, fue la materia prima a partir de la cual los pastores seleccionarían después el vellón largo que no se muda."
+          },
+          "wiki": {
+            "en": "Mouflon",
+            "es": ""
+          }
+        },
+        {
+          "id": "asikli-hoyuk",
+          "name": {
+            "en": "Aşıklı Höyük",
+            "es": "Aşıklı Höyük"
+          },
+          "at": [34.23, 38.349],
+          "cat": "sheep",
+          "type": "site",
+          "date": "-8300",
+          "country": "TUR",
+          "place": {
+            "en": "Aksaray Province, Cappadocia, Turkey",
+            "es": "Provincia de Aksaray, Capadocia, Turquía"
+          },
+          "text": {
+            "en": "A village in Cappadocia, lived in from about 8300 BC, where layers of dung and urine salts show sheep penned among the houses as hunters became herders.",
+            "es": "Una aldea de Capadocia, habitada desde hacia 8300 a. C., donde capas de estiércol y de sales de orina muestran ovejas encerradas entre las casas mientras los cazadores se volvían pastores."
+          },
+          "details": {
+            "en": "Over about a thousand years the bones at Aşıklı Höyük shift from many kinds of hunted game to mostly sheep and goats. A study published in 2019 measured the salts left by urine in the layers of the mound and found they rose sharply as people kept more animals in pens inside the village, before the flocks were moved out to graze. Ancient DNA shows that the village's sheep were a local herd, taken from the wild mouflons of central Anatolia.",
+            "es": "A lo largo de unos mil años, los huesos de Aşıklı Höyük pasan de muchos tipos de presas a sobre todo ovejas y cabras. Un estudio publicado en 2019 midió las sales que dejó la orina en las capas del montículo y halló que aumentaron mucho a medida que la gente encerraba más animales en corrales dentro de la aldea, antes de que los rebaños salieran a pastar. El ADN antiguo muestra que las ovejas de la aldea eran un rebaño local, tomado de los muflones salvajes del centro de Anatolia."
+          },
+          "wiki": {
+            "en": "Aşıklı Höyük",
+            "es": "Asikli Höyük"
+          }
+        },
+        {
+          "id": "european-mouflon",
+          "name": {
+            "en": "European mouflon",
+            "es": "Muflón europeo"
+          },
+          "at": [9.25, 40.05],
+          "cat": "sheep",
+          "type": "species",
+          "date": "-6000",
+          "place": {
+            "en": "The mountains of Sardinia and Corsica",
+            "es": "Las montañas de Cerdeña y Córcega"
+          },
+          "text": {
+            "en": "The 'wild' sheep of Sardinia and Corsica descend from early domestic sheep that farmers shipped to the islands about 6000 BC and that later ran wild.",
+            "es": "Las ovejas «salvajes» de Cerdeña y Córcega descienden de ovejas domésticas antiguas que los agricultores llevaron a las islas hacia 6000 a. C. y que después se asilvestraron."
+          },
+          "details": {
+            "en": "No wild sheep ever lived on the Mediterranean islands before people. The mouflons of Sardinia and Corsica, like those of Cyprus, are a living record of the first flocks carried west: short-tailed, brown, hairy and moulting. From the islands they were taken to mainland Europe from the 1700s as game for hunting parks, and today they roam forests from Spain to Ukraine. Their DNA places them close to the roots of the domestic sheep's family tree.",
+            "es": "Antes de la gente nunca hubo ovejas salvajes en las islas del Mediterráneo. Los muflones de Cerdeña y Córcega, como los de Chipre, son un registro vivo de los primeros rebaños llevados al oeste: de cola corta, pardos, de pelo áspero y con muda. Desde las islas se llevaron al continente europeo desde el siglo XVIII como presas para cotos de caza, y hoy recorren bosques de España a Ucrania. Su ADN los sitúa cerca de las raíces del árbol familiar de la oveja doméstica."
+          },
+          "wiki": {
+            "en": "European mouflon",
+            "es": ""
+          }
+        }
+      ]
+    },
+    {
+      "date": "-3200",
+      "title": {
+        "en": "Wool and the first cities",
+        "es": "La lana y las primeras ciudades"
+      },
+      "text": {
+        "en": "Between about 4000 and 3000 BC sheep with long woolly fleeces spread in Mesopotamia. In Uruk and Ur, the first writing counted flocks, wool and cloth.",
+        "es": "Entre hacia 4000 y 3000 a. C. se difundieron en Mesopotamia ovejas de vellón largo y lanoso. En Uruk y Ur, la primera escritura contaba rebaños, lana y telas."
+      },
+      "details": {
+        "en": "For four or five thousand years sheep were kept for meat, milk and skins. Then herders selected animals whose undercoat kept growing instead of being shed, and whose coarse hairs grew fine. When and where this happened is still argued: some see signs of wool before 4000 BC in Iran and Anatolia, but in Mesopotamian art woolly sheep only become common around 3000 BC. The archaeologist Andrew Sherratt called the turn to milk, wool and ploughing a 'secondary products revolution'. Wool could be spun and dyed far better than flax, and it made fortunes. Among the oldest tablets from Uruk, of about 3200 BC, are accounts of sheep, wool and cloth. A thousand years later the kings of Ur's Third Dynasty ran flocks of hundreds of thousands and textile workshops with thousands of women weavers; wool was traded for the metal, timber and stone that Mesopotamia lacked. DNA suggests woolly sheep then spread into Europe in a second wave, replacing most of the hairy first flocks.",
+        "es": "Durante cuatro o cinco mil años las ovejas se criaron por la carne, la leche y el cuero. Luego los pastores eligieron animales cuya borra seguía creciendo en vez de mudarse, y cuyos pelos ásperos se volvían finos. Cuándo y dónde ocurrió todavía se discute: algunos ven indicios de lana antes de 4000 a. C. en Irán y Anatolia, pero en el arte mesopotámico las ovejas lanudas solo se vuelven comunes hacia 3000 a. C. El arqueólogo Andrew Sherratt llamó «revolución de los productos secundarios» al paso a la leche, la lana y el arado. La lana podía hilarse y teñirse mucho mejor que el lino, e hizo fortunas. Entre las tablillas más antiguas de Uruk, de hacia 3200 a. C., hay cuentas de ovejas, lana y telas. Mil años después, los reyes de la Tercera Dinastía de Ur manejaban rebaños de cientos de miles de cabezas y talleres con miles de tejedoras; la lana se cambiaba por el metal, la madera y la piedra que faltaban en Mesopotamia. El ADN sugiere que las ovejas lanudas entraron luego en Europa en una segunda oleada, que reemplazó a casi todos los primeros rebaños de pelo."
+      },
+      "camera": {
+        "lon": 45.8,
+        "lat": 31.5,
+        "zoom": 6
+      },
+      "places": [
+        {
+          "id": "uruk-trough",
+          "name": {
+            "en": "The Uruk Trough",
+            "es": "La pila de Uruk"
+          },
+          "at": [45.6372, 31.3242],
+          "cat": "sheep",
+          "type": "work",
+          "date": "-3300",
+          "by": {
+            "en": "Sumerian sculptors of Uruk",
+            "es": "Escultores sumerios de Uruk"
+          },
+          "country": "IRQ",
+          "place": {
+            "en": "Found at Uruk, Iraq; now in the British Museum, London",
+            "es": "Hallada en Uruk, Irak; hoy en el Museo Británico de Londres"
+          },
+          "text": {
+            "en": "A carved stone trough of about 3300–3000 BC: a reed byre with lambs coming out, and rams and ewes walking towards it, the sacred flock of the goddess Inanna.",
+            "es": "Una pila de piedra tallada de hacia 3300–3000 a. C.: un establo de juncos del que salen corderos, y carneros y ovejas que caminan hacia él, el rebaño sagrado de la diosa Inanna."
+          },
+          "details": {
+            "en": "The trough was probably not for water: it may have stood in a temple of Inanna, whose reed-bundle symbol rises from the byre. It shows how central flocks were to the first city of the world, where the temple owned and counted thousands of animals. The same temple's scribes made some of the oldest written tablets, many of them lists of sheep, lambs, wool and woven cloth, with signs for their kinds and ages.",
+            "es": "La pila probablemente no era para agua: quizá estuvo en un templo de Inanna, cuyo símbolo de haces de juncos se alza sobre el establo. Muestra cuán importantes eran los rebaños en la primera ciudad del mundo, donde el templo poseía y contaba miles de animales. Los escribas del mismo templo hicieron algunas de las tablillas escritas más antiguas, muchas de ellas listas de ovejas, corderos, lana y telas, con signos para sus tipos y edades."
+          },
+          "wiki": {
+            "en": "Uruk Trough",
+            "es": ""
+          }
+        },
+        {
+          "id": "ur-wool-accounts",
+          "name": {
+            "en": "The wool accounts of Ur",
+            "es": "Las cuentas de lana de Ur"
+          },
+          "at": [46.1031, 30.9626],
+          "cat": "sheep",
+          "type": "work",
+          "date": "-2100",
+          "end": "-2004",
+          "by": {
+            "en": "Scribes of the Third Dynasty of Ur",
+            "es": "Escribas de la Tercera Dinastía de Ur"
+          },
+          "country": "IRQ",
+          "place": {
+            "en": "Ur and the cities of its kingdom, southern Iraq",
+            "es": "Ur y las ciudades de su reino, sur de Irak"
+          },
+          "text": {
+            "en": "Tens of thousands of clay tablets of the kingdom of Ur, about 2100–2000 BC, record flocks, shearing, rations and weaving workshops: wool was the state's great industry.",
+            "es": "Decenas de miles de tablillas de arcilla del reino de Ur, de hacia 2100–2000 a. C., registran rebaños, esquilas, raciones y talleres de tejido: la lana era la gran industria del Estado."
+          },
+          "details": {
+            "en": "The Third Dynasty of Ur kept perhaps the most detailed accounts of any ancient state. Shepherds received flocks and had to return a set amount of wool and lambs each year; the wool was then graded into several qualities. In the province of Lagash, workshops employed thousands of women and children to spin and weave, paid in barley, oil and wool. Fleeces at this time were plucked, not shorn: iron shears came only in the first millennium BC.",
+            "es": "La Tercera Dinastía de Ur llevó quizá las cuentas más detalladas de cualquier Estado antiguo. Los pastores recibían rebaños y debían devolver cada año una cantidad fija de lana y de corderos; luego la lana se clasificaba en varias calidades. En la provincia de Lagash, los talleres empleaban a miles de mujeres y niños para hilar y tejer, pagados con cebada, aceite y lana. En esa época el vellón se arrancaba, no se esquilaba: las tijeras de hierro llegaron recién en el primer milenio a. C."
+          },
+          "wiki": {
+            "en": "Third Dynasty of Ur",
+            "es": ""
+          }
+        },
+        {
+          "id": "secondary-products-revolution",
+          "name": {
+            "en": "The secondary products revolution",
+            "es": "La revolución de los productos secundarios"
+          },
+          "at": [-1.2601, 51.7555],
+          "cat": "sheep",
+          "type": "work",
+          "date": "1981",
+          "by": {
+            "en": "Andrew Sherratt",
+            "es": "Andrew Sherratt"
+          },
+          "country": "GBR",
+          "place": {
+            "en": "Ashmolean Museum, Oxford, England",
+            "es": "Museo Ashmolean, Oxford, Inglaterra"
+          },
+          "text": {
+            "en": "Andrew Sherratt's 1981 idea that people first kept animals for meat and only later for milk, wool and pulling ploughs and carts, a change that remade farming.",
+            "es": "La idea de Andrew Sherratt, de 1981, de que la gente crió animales primero por la carne y solo después por la leche, la lana y para tirar de arados y carros, un cambio que transformó la agricultura."
+          },
+          "details": {
+            "en": "Sherratt, an archaeologist at Oxford's Ashmolean Museum, argued that these 'secondary products', which can be taken again and again from a living animal, spread together in the fourth millennium BC. Later finds pushed milk much earlier: fats in pots show dairying by about 7000 BC. Wool, though, still seems to belong to the late fourth millennium, so his timing for the fleece has held up better than for milk.",
+            "es": "Sherratt, arqueólogo del Museo Ashmolean de Oxford, sostuvo que estos «productos secundarios», que pueden obtenerse una y otra vez de un animal vivo, se difundieron juntos en el cuarto milenio a. C. Hallazgos posteriores adelantaron mucho la leche: grasas en vasijas muestran producción lechera hacia 7000 a. C. La lana, en cambio, todavía parece pertenecer a fines del cuarto milenio, así que su cronología resistió mejor para el vellón que para la leche."
+          },
+          "wiki": {
+            "en": "Secondary products revolution",
+            "es": ""
+          }
+        }
+      ]
+    },
+    {
+      "date": "60",
+      "title": {
+        "en": "Rome's fine-wooled sheep",
+        "es": "Ovejas de lana fina en Roma"
+      },
+      "text": {
+        "en": "Roman farmers prized the soft wool of Tarentine sheep, so fine that the sheep wore leather jackets. Columella, a farmer's son from Cádiz, told how his uncle crossed them with African rams.",
+        "es": "Los agricultores romanos apreciaban la lana suave de las ovejas tarentinas, tan fina que las ovejas llevaban abrigos de cuero. Columela, hijo de agricultores de Cádiz, contó cómo su tío las cruzó con carneros africanos."
+      },
+      "details": {
+        "en": "Roman writers on farming ranked wools like wines. Pliny the Elder put the wool of Apulia and Tarentum (Taranto) at the top. Varro, writing in 37 BC, described the 'covered sheep' of Tarentum and Attica, dressed in skins so their fleece stayed clean for fine cloth, and the great flocks that walked each summer from the plains of Apulia to the mountains of Samnium. Around AD 60 Columella, born in Gades (Cádiz), wrote the longest Roman book on farming. He told how his uncle Marcus, who farmed in Baetica, bought wild rams of a wonderful colour that had been shipped from Africa for the games, crossed them with covered ewes, and then crossed their lambs with Tarentine rams, getting wool with the fineness of one and the colour of the other. Some historians have seen in this a forerunner of the Merino; it is a guess, not a proven line. Roman roads and garrisons carried sheep and wool-working across the empire, as far as Britain.",
+        "es": "Los escritores romanos de agricultura clasificaban las lanas como los vinos. Plinio el Viejo puso en lo más alto la lana de Apulia y de Tarento. Varrón, que escribía en 37 a. C., describió las «ovejas cubiertas» de Tarento y del Ática, vestidas con pieles para que el vellón quedara limpio para telas finas, y los grandes rebaños que caminaban cada verano de las llanuras de Apulia a las montañas del Samnio. Hacia el año 60, Columela, nacido en Gades (Cádiz), escribió el libro romano de agricultura más extenso. Contó que su tío Marco, que tenía tierras en la Bética, compró carneros salvajes de un color maravilloso, traídos de África para los juegos, los cruzó con ovejas cubiertas y luego cruzó sus corderos con carneros tarentinos, con lo que obtuvo una lana con la finura de unos y el color de otros. Algunos historiadores han visto en esto un antecedente de la merina; es una conjetura, no un linaje probado. Los caminos y las guarniciones romanas llevaron ovejas y el trabajo de la lana por todo el imperio, hasta Britania."
+      },
+      "camera": {
+        "lon": 8,
+        "lat": 40,
+        "zoom": 4.6
+      },
+      "places": [
+        {
+          "id": "tarentine-sheep",
+          "name": {
+            "en": "Tarentine sheep",
+            "es": "Oveja tarentina"
+          },
+          "at": [17.247, 40.4644],
+          "cat": "sheep",
+          "type": "breed",
+          "date": "-200",
+          "until": "500",
+          "country": "ITA",
+          "place": {
+            "en": "Taranto, Apulia, Italy",
+            "es": "Tarento, Apulia, Italia"
+          },
+          "text": {
+            "en": "The fine-wooled sheep of Tarentum in southern Italy, the best wool of Rome, kept clean under leather coats. The type is long lost.",
+            "es": "La oveja de lana fina de Tarento, en el sur de Italia, la mejor lana de Roma, que se mantenía limpia bajo abrigos de cuero. El tipo se perdió hace mucho."
+          },
+          "details": {
+            "en": "Greek colonists founded Taras (Taranto) in the 700s BC, and its sheep grazed the plain along the Galaesus river, famous in Latin poetry. Varro and Columella say the 'covered' ewes were housed, fed with care and combed, and that their fleeces were washed and oiled. Tarentine wool was dyed with the purple of the same coast. When Roman markets collapsed the type faded; no living breed can be traced to it with certainty.",
+            "es": "Colonos griegos fundaron Taras (Tarento) en el siglo VIII a. C., y sus ovejas pastaban en la llanura del río Galeso, famosa en la poesía latina. Varrón y Columela cuentan que las ovejas «cubiertas» se guardaban bajo techo, se alimentaban con cuidado y se peinaban, y que su vellón se lavaba y aceitaba. La lana tarentina se teñía con la púrpura de la misma costa. Cuando se hundieron los mercados romanos el tipo se fue perdiendo; ninguna raza viva puede vincularse a él con certeza."
+          }
+        },
+        {
+          "id": "varro",
+          "name": {
+            "en": "Varro",
+            "es": "Varrón"
+          },
+          "at": [12.8628, 42.404],
+          "cat": "sheep",
+          "type": "person",
+          "date": "-37",
+          "life": ["-116", "-27"],
+          "country": "ITA",
+          "place": {
+            "en": "Reate (Rieti), Italy, where he was born",
+            "es": "Reate (Rieti), Italia, donde nació"
+          },
+          "text": {
+            "en": "Rome's most learned writer, who at about 80 wrote a farming book in three parts, one on livestock: how to buy, breed, shear and move sheep.",
+            "es": "El escritor más erudito de Roma, que a los casi 80 años escribió un libro de agricultura en tres partes, una sobre el ganado: cómo comprar, criar, esquilar y trasladar ovejas."
+          },
+          "details": {
+            "en": "Varro owned flocks that spent the winter in Apulia and the summer in the mountains around Reate, hundreds of kilometres apart, so he wrote from experience. His Rerum rusticarum (37 BC) advises choosing rams by the lambs they sire, shearing in late spring and plucking fleeces where shears were not used. He describes the long transhumance roads of central Italy, which still crossed the same hills when the Tratturo Magno was mapped in the 1400s.",
+            "es": "Varrón tenía rebaños que pasaban el invierno en Apulia y el verano en las montañas de Reate, a cientos de kilómetros, así que escribía por experiencia. Su Rerum rusticarum (37 a. C.) aconseja elegir a los carneros por los corderos que engendran, esquilar a fines de la primavera y arrancar el vellón donde no se usaban tijeras. Describe los largos caminos de trashumancia del centro de Italia, que seguían cruzando las mismas colinas cuando se trazó el Tratturo Magno en el siglo XV."
+          },
+          "wiki": {
+            "en": "Marcus Terentius Varro",
+            "es": ""
+          }
+        },
+        {
+          "id": "columella",
+          "name": {
+            "en": "Columella",
+            "es": "Columela"
+          },
+          "at": [-6.2924, 36.5298],
+          "cat": "sheep",
+          "type": "person",
+          "date": "60",
+          "life": ["4", "70"],
+          "country": "ESP",
+          "place": {
+            "en": "Gades (Cádiz), Spain, where he was born",
+            "es": "Gades (Cádiz), España, donde nació"
+          },
+          "text": {
+            "en": "Lucius Junius Moderatus Columella, born in Cádiz, wrote De re rustica in twelve books, with the story of his uncle's African rams crossed with fine-wooled ewes.",
+            "es": "Lucio Junio Moderato Columela, nacido en Cádiz, escribió De re rustica en doce libros, con la historia de los carneros africanos de su tío cruzados con ovejas de lana fina."
+          },
+          "details": {
+            "en": "Columella served as a soldier in Syria and then farmed near Rome. His seventh book, on small livestock, says that white wool is the most valuable because it can be dyed any colour, that rams should be chosen with soft, white, plentiful fleece, even on the belly and legs, and that covered sheep need more care and better feed. His account of crossing breeds to combine their qualities is one of the oldest descriptions of deliberate sheep breeding.",
+            "es": "Columela fue soldado en Siria y luego cultivó tierras cerca de Roma. Su séptimo libro, sobre el ganado menor, dice que la lana blanca es la más valiosa porque puede teñirse de cualquier color, que hay que elegir carneros de vellón suave, blanco y abundante, incluso en la panza y las patas, y que las ovejas cubiertas requieren más cuidado y mejor alimento. Su relato de cruzar razas para unir sus cualidades es una de las descripciones más antiguas de la cría deliberada de ovejas."
+          },
+          "wiki": {
+            "en": "Columella",
+            "es": ""
+          }
+        }
+      ]
+    },
+    {
+      "date": "1273",
+      "title": {
+        "en": "The Mesta and the Merino",
+        "es": "La Mesta y la merina"
+      },
+      "text": {
+        "en": "In 1273 Alfonso X united Castile's sheep owners in the Mesta. Its migrating flocks became the Merinos, whose fine wool was Spain's richest export for three centuries.",
+        "es": "En 1273 Alfonso X reunió a los dueños de ovejas de Castilla en la Mesta. Sus rebaños trashumantes se convirtieron en las merinas, cuya lana fina fue la exportación más rica de España durante tres siglos."
+      },
+      "details": {
+        "en": "Every autumn millions of sheep walked south along the cañadas reales, the royal drove roads, from the summer grass of León, Segovia, Soria and Cuenca to the winter pastures of Extremadura and Andalusia, and every spring they walked back. The Mesta defended their right of way against towns and farmers. Out of these flocks came the Merino, a sheep with a dense, very fine, white fleece that grew all over its body. Where it came from is debated: some point to Roman fine-wooled sheep, others to North African sheep brought in the 1300s, and the name may come from the Benimerines (the Marinid Berber dynasty) or from the merino, a royal official who oversaw pastures. Merino wool went by cart to Burgos, whose merchants' guild was chartered in 1494, then by sea from Bilbao and Santander to Bruges and the looms of Flanders. The Crown forbade taking Merinos out of the kingdom, and for three centuries it kept that monopoly.",
+        "es": "Cada otoño, millones de ovejas caminaban hacia el sur por las cañadas reales, desde los pastos de verano de León, Segovia, Soria y Cuenca hasta los invernaderos de Extremadura y Andalucía, y cada primavera volvían. La Mesta defendía su paso frente a pueblos y labradores. De estos rebaños salió la merina, una oveja de vellón denso, muy fino y blanco que le crecía por todo el cuerpo. Su origen se discute: unos apuntan a las ovejas romanas de lana fina, otros a ovejas norteafricanas traídas en el siglo XIV, y el nombre puede venir de los benimerines (la dinastía bereber de los meriníes) o del merino, un oficial real que vigilaba los pastos. La lana merina iba en carreta a Burgos, cuyo Consulado de mercaderes recibió su carta en 1494, y luego por mar desde Bilbao y Santander hacia Brujas y los telares de Flandes. La Corona prohibió sacar merinas del reino y mantuvo ese monopolio durante tres siglos."
+      },
+      "camera": {
+        "lon": -2.5,
+        "lat": 44.5,
+        "zoom": 4.4
+      },
+      "moves": [
+        {
+          "side": "wool",
+          "by": "land",
+          "label": {
+            "en": "Wool carts from Burgos to the coast",
+            "es": "Carretas de lana de Burgos a la costa"
+          },
+          "path": [[-3.7, 42.34], [-3.4, 42.8], [-2.93, 43.26]]
+        },
+        {
+          "side": "wool",
+          "by": "sea",
+          "icon": "⛵",
+          "label": {
+            "en": "Spanish wool to Bruges",
+            "es": "Lana española hacia Brujas"
+          },
+          "path": [[-2.93, 43.4], [-3.0, 44.2], [-5.5, 47.5], [-5.8, 48.6], [-3.0, 49.8], [-1.0, 50.2], [1.0, 50.65], [1.55, 51.05], [2.6, 51.35], [3.2247, 51.2093]]
+        }
+      ],
+      "places": [
+        {
+          "id": "mesta",
+          "name": {
+            "en": "The Mesta",
+            "es": "La Mesta"
+          },
+          "at": [-4.1184, 40.9429],
+          "cat": "sheep",
+          "type": "institution",
+          "date": "1273",
+          "until": "1836",
+          "country": "ESP",
+          "place": {
+            "en": "Castile, Spain (its flocks came from León, Segovia, Soria and Cuenca)",
+            "es": "Castilla, España (sus rebaños venían de León, Segovia, Soria y Cuenca)"
+          },
+          "text": {
+            "en": "The Honrado Concejo de la Mesta, the guild of Castile's sheep owners, founded under Alfonso X in 1273. It ruled the long seasonal walks of the Merino flocks until 1836.",
+            "es": "El Honrado Concejo de la Mesta, la asociación de los dueños de ovejas de Castilla, fundada bajo Alfonso X en 1273. Rigió los largos viajes de temporada de los rebaños merinos hasta 1836."
+          },
+          "details": {
+            "en": "The Mesta met twice a year, judged quarrels between shepherds and kept the cañadas open, some of them 75 metres wide. At its height in the early 1500s it counted well over two and a half million sheep. Its privileges made the Crown rich through wool taxes but angered farmers whose crops the flocks trampled, and historians still argue whether it held back Castilian farming. It lost its powers in the 1830s, after war had scattered the flocks.",
+            "es": "La Mesta se reunía dos veces al año, juzgaba los pleitos entre pastores y mantenía abiertas las cañadas, algunas de 75 metros de ancho. En su apogeo, a comienzos del siglo XVI, contaba bastante más de dos millones y medio de ovejas. Sus privilegios enriquecieron a la Corona con los impuestos de la lana, pero irritaban a los labradores cuyos cultivos pisoteaban los rebaños, y los historiadores todavía discuten si frenó la agricultura castellana. Perdió sus poderes en la década de 1830, cuando la guerra ya había dispersado los rebaños."
+          },
+          "wiki": {
+            "en": "Mesta",
+            "es": "Concejo de la Mesta"
+          }
+        },
+        {
+          "id": "consulado-de-burgos",
+          "name": {
+            "en": "The Consulado of Burgos",
+            "es": "El Consulado de Burgos"
+          },
+          "at": [-3.7008, 42.3414],
+          "cat": "sheep",
+          "type": "institution",
+          "date": "1494",
+          "country": "ESP",
+          "place": {
+            "en": "Burgos, Castile, Spain",
+            "es": "Burgos, Castilla, España"
+          },
+          "text": {
+            "en": "The guild of Burgos's wool merchants, chartered by the Catholic Monarchs in 1494 to run the export of Merino wool by sea to Flanders, France and England.",
+            "es": "El gremio de los mercaderes de lana de Burgos, creado por los Reyes Católicos en 1494 para dirigir la exportación por mar de lana merina hacia Flandes, Francia e Inglaterra."
+          },
+          "details": {
+            "en": "Burgos lay inland, but its merchants controlled the wool fleets that sailed each year from Bilbao, Santander and the other Cantabrian ports, and they kept factors in Bruges, Antwerp, Nantes and Rouen. Sacks of washed wool were sorted by quality at washing places near Segovia and Burgos before the journey. The trade peaked in the mid-1500s, when tens of thousands of sacks left each year, and faded with the wars in Flanders.",
+            "es": "Burgos estaba tierra adentro, pero sus mercaderes controlaban las flotas laneras que zarpaban cada año de Bilbao, Santander y los demás puertos cantábricos, y tenían agentes en Brujas, Amberes, Nantes y Ruan. Las sacas de lana lavada se clasificaban por calidad en los lavaderos de Segovia y Burgos antes del viaje. El comercio alcanzó su apogeo a mediados del siglo XVI, cuando salían decenas de miles de sacas al año, y decayó con las guerras de Flandes."
+          }
+        },
+        {
+          "id": "bruges-wool-market",
+          "name": {
+            "en": "Bruges, the wool market",
+            "es": "Brujas, el mercado de la lana"
+          },
+          "at": [3.2247, 51.2093],
+          "cat": "sheep",
+          "type": "place",
+          "date": "1300",
+          "country": "BEL",
+          "place": {
+            "en": "Bruges, West Flanders, Belgium",
+            "es": "Brujas, Flandes Occidental, Bélgica"
+          },
+          "text": {
+            "en": "The great market of northern Europe in the Middle Ages, where English and then Spanish wool was landed for the weavers of Flanders. The Castilian merchants kept a consulate there.",
+            "es": "El gran mercado del norte de Europa en la Edad Media, donde se desembarcaba la lana inglesa y luego la española para los tejedores de Flandes. Los mercaderes castellanos tenían allí un consulado."
+          },
+          "details": {
+            "en": "Ships reached Bruges through the Zwin inlet and its outports, and merchants of the Hanse, Italy, England and Castile kept houses and lodges in the city. Flemish cloth towns needed far more wool than Flanders could grow. When the Zwin silted up and most trade moved to Antwerp around 1500, the Castilian 'nation' stayed, and Spanish wool kept Bruges going through much of the 1500s; the Spanish quay, the Spaanse Loskaai, is still named for it.",
+            "es": "Los barcos llegaban a Brujas por la ensenada del Zwin y sus antepuertos, y mercaderes de la Hansa, Italia, Inglaterra y Castilla tenían casas y lonjas en la ciudad. Las ciudades pañeras de Flandes necesitaban mucha más lana de la que Flandes podía producir. Cuando el Zwin se cegó y la mayor parte del comercio pasó a Amberes hacia 1500, la «nación» castellana se quedó, y la lana española mantuvo a Brujas durante buena parte del siglo XVI; el muelle de los españoles, el Spaanse Loskaai, todavía lleva su nombre."
+          },
+          "wiki": {
+            "en": "Bruges",
+            "es": "Brujas"
+          }
+        }
+      ]
+    },
+    {
+      "date": "1340",
+      "title": {
+        "en": "England's wool and the Woolsack",
+        "es": "La lana inglesa y el Woolsack"
+      },
+      "text": {
+        "en": "England's monks and lords grew the wool that Flanders and Florence wove. Its taxes paid for Edward III's wars, and in Parliament a sack of wool became a seat.",
+        "es": "Los monjes y señores de Inglaterra producían la lana que tejían Flandes y Florencia. Sus impuestos pagaron las guerras de Eduardo III, y en el Parlamento un saco de lana se convirtió en asiento."
+      },
+      "details": {
+        "en": "Cistercian monks, who came to England in the 1120s and 1130s, took up remote valleys such as those of Fountains and Rievaulx in Yorkshire and ran great sheep farms worked by lay brothers. They sold their wool years ahead to Flemish and Italian merchants; a Florentine handbook of about 1340, Pegolotti's Pratica della mercatura, priced the wool of nearly 200 English and Scottish monasteries. Around 1300 England sent abroad more than 30,000 sacks of wool a year, each sack the fleeces of some 200 sheep, mostly to the cloth towns of Flanders: Bruges, Ghent and Ypres. Edward III taxed, borrowed against and even seized the wool to pay for the Hundred Years' War, and from 1363 all exports had to pass through the staple at Calais. In his reign, by tradition, the Lord Chancellor began to sit in the House of Lords on a seat stuffed with wool, the Woolsack, to show where England's wealth came from.",
+        "es": "Los monjes cistercienses, que llegaron a Inglaterra en las décadas de 1120 y 1130, ocuparon valles apartados como los de Fountains y Rievaulx, en Yorkshire, y manejaron grandes granjas de ovejas trabajadas por hermanos legos. Vendían su lana con años de anticipación a mercaderes flamencos e italianos; un manual florentino de hacia 1340, la Pratica della mercatura de Pegolotti, ponía precio a la lana de casi 200 monasterios ingleses y escoceses. Hacia 1300 Inglaterra enviaba al exterior más de 30 000 sacas de lana al año, cada una con los vellones de unas 200 ovejas, sobre todo a las ciudades pañeras de Flandes: Brujas, Gante e Ypres. Eduardo III gravó la lana, pidió préstamos a cuenta de ella y hasta la confiscó para pagar la guerra de los Cien Años, y desde 1363 toda exportación debía pasar por la Staple de Calais. En su reinado, según la tradición, el lord canciller empezó a sentarse en la Cámara de los Lores sobre un asiento relleno de lana, el Woolsack, para mostrar de dónde venía la riqueza de Inglaterra."
+      },
+      "camera": {
+        "lon": 0.5,
+        "lat": 52.6,
+        "zoom": 5.3
+      },
+      "moves": [
+        {
+          "side": "wool",
+          "by": "sea",
+          "icon": "⛵",
+          "label": {
+            "en": "English wool from Boston to Bruges",
+            "es": "Lana inglesa de Boston a Brujas"
+          },
+          "path": [[-0.0266, 52.9789], [0.3, 53.0], [1.0, 53.2], [2.0, 52.8], [2.4, 52.0], [2.3, 51.5], [2.9, 51.35], [3.2247, 51.2093]]
+        }
+      ],
+      "places": [
+        {
+          "id": "fountains-abbey",
+          "name": {
+            "en": "Fountains Abbey",
+            "es": "Abadía de Fountains"
+          },
+          "at": [-1.5822, 54.1098],
+          "cat": "sheep",
+          "type": "site",
+          "date": "1132",
+          "until": "1539",
+          "country": "GBR",
+          "place": {
+            "en": "Near Ripon, North Yorkshire, England",
+            "es": "Cerca de Ripon, Yorkshire del Norte, Inglaterra"
+          },
+          "text": {
+            "en": "A Cistercian abbey founded in 1132 that grew rich on wool from its granges on the Yorkshire moors, until Henry VIII closed it in 1539. Its ruins are a World Heritage site.",
+            "es": "Una abadía cisterciense fundada en 1132 que se enriqueció con la lana de sus granjas en los páramos de Yorkshire, hasta que Enrique VIII la cerró en 1539. Sus ruinas son patrimonio de la humanidad."
+          },
+          "details": {
+            "en": "Thirteen monks founded Fountains in a wild valley and joined the Cistercian order, which forbade rents and tithes and so farmed its own land. Granges, outlying farms worked by lay brothers, spread across the Dales, and the abbey's flocks ran into many thousands of sheep. Italian merchants paid in advance for its wool, and when prices fell or murrain struck the flocks, the abbey ran deep into debt. Its great tower and cloister are the largest monastic ruins in Britain.",
+            "es": "Trece monjes fundaron Fountains en un valle agreste y se sumaron a la orden del Císter, que prohibía cobrar rentas y diezmos y por eso trabajaba sus propias tierras. Las granjas, explotaciones apartadas trabajadas por hermanos legos, se extendieron por los valles de los Dales, y los rebaños de la abadía llegaron a muchos miles de ovejas. Mercaderes italianos pagaban su lana por adelantado, y cuando los precios caían o una peste atacaba los rebaños, la abadía se endeudaba mucho. Su gran torre y su claustro son las ruinas monásticas más grandes de Gran Bretaña."
+          },
+          "wiki": {
+            "en": "Fountains Abbey",
+            "es": "Abadía de Fountains"
+          },
+          "whs": 372
+        },
+        {
+          "id": "woolsack",
+          "name": {
+            "en": "The Woolsack",
+            "es": "El Woolsack"
+          },
+          "at": [-0.1246, 51.4987],
+          "cat": "sheep",
+          "type": "institution",
+          "date": "1340",
+          "country": "GBR",
+          "place": {
+            "en": "House of Lords, Palace of Westminster, London",
+            "es": "Cámara de los Lores, Palacio de Westminster, Londres"
+          },
+          "text": {
+            "en": "The wool-stuffed seat of the presiding officer of the House of Lords, said to date from Edward III's reign in the 1300s, when wool was England's greatest wealth.",
+            "es": "El asiento relleno de lana de quien preside la Cámara de los Lores, que según la tradición data del reinado de Eduardo III, en el siglo XIV, cuando la lana era la mayor riqueza de Inglaterra."
+          },
+          "details": {
+            "en": "The Woolsack is a large square cushion with no back or arms, covered in red cloth. For centuries the Lord Chancellor sat on it; since 2006 the Lord Speaker does. In 1938 it was found to be stuffed with horsehair, so it was refilled with wool from across Britain and the Commonwealth as a sign of unity. The judges' woolsacks in front of it recall the time when royal judges advised the Lords.",
+            "es": "El Woolsack es un gran almohadón cuadrado, sin respaldo ni brazos, forrado de tela roja. Durante siglos se sentó en él el lord canciller; desde 2006 lo hace el lord presidente. En 1938 se descubrió que estaba relleno de crin de caballo, así que se rellenó con lana de toda Gran Bretaña y de la Mancomunidad como señal de unidad. Los sacos de lana de los jueces, delante de él, recuerdan la época en que los jueces del rey aconsejaban a los Lores."
+          },
+          "wiki": {
+            "en": "Woolsack",
+            "es": ""
+          }
+        },
+        {
+          "id": "ypres-cloth-hall",
+          "name": {
+            "en": "Cloth Hall, Ypres",
+            "es": "Lonja de los Paños de Ypres"
+          },
+          "at": [2.8851, 50.8509],
+          "cat": "sheep",
+          "type": "structure",
+          "date": "1200",
+          "end": "1304",
+          "country": "BEL",
+          "place": {
+            "en": "Ypres (Ieper), West Flanders, Belgium",
+            "es": "Ypres (Ieper), Flandes Occidental, Bélgica"
+          },
+          "text": {
+            "en": "The huge hall where Ypres sold its woollen cloth, built from about 1200 to 1304, more than 125 metres long. Flanders wove England's and Spain's wool into the finest cloth in Europe.",
+            "es": "La enorme lonja donde Ypres vendía sus paños de lana, construida de hacia 1200 a 1304, de más de 125 metros de largo. Flandes tejía la lana de Inglaterra y de España en los mejores paños de Europa."
+          },
+          "details": {
+            "en": "Boats brought bales up the river Ieperlee into the hall, where cloth was stored, inspected and sold. Flemish cities depended so heavily on English wool that when Edward III cut off supplies in 1336 they sided with him against France. Ypres declined in the late Middle Ages as English weavers took over. Shelled to ruins in the First World War, the hall was rebuilt by 1967; its belfry is part of a World Heritage site.",
+            "es": "Las barcas subían los fardos por el río Ieperlee hasta la lonja, donde los paños se guardaban, se inspeccionaban y se vendían. Las ciudades flamencas dependían tanto de la lana inglesa que, cuando Eduardo III cortó los envíos en 1336, se pusieron de su lado contra Francia. Ypres decayó a fines de la Edad Media, cuando los tejedores ingleses tomaron la delantera. Reducida a escombros por los bombardeos de la Primera Guerra Mundial, la lonja se reconstruyó hacia 1967; su campanario forma parte de un sitio del patrimonio mundial."
+          },
+          "wiki": {
+            "en": "Ypres Cloth Hall",
+            "es": ""
+          },
+          "whs": 943
+        }
+      ]
+    },
+    {
+      "date": "1516",
+      "title": {
+        "en": "Sheep that ate men",
+        "es": "Ovejas que devoraban hombres"
+      },
+      "text": {
+        "en": "Rich clothiers built England's 'wool churches' while landlords fenced fields for sheep. In Utopia (1516) Thomas More wrote that the sheep 'eat up and swallow down the very men themselves'.",
+        "es": "Ricos pañeros levantaron las «iglesias de la lana» de Inglaterra mientras los señores cercaban campos para las ovejas. En Utopía (1516) Tomás Moro escribió que las ovejas «devoran y tragan a los mismos hombres»."
+      },
+      "details": {
+        "en": "By the 1400s England sold more woollen cloth than raw wool, and its weaving villages grew rich. In Suffolk and the Cotswolds, clothiers and wool merchants paid for huge parish churches, far too big for their villages: Lavenham, Long Melford, Northleach and Chipping Campden. The big white Cotswold sheep, the 'Cotswold Lion', gave a long, heavy fleece. Wool paid better than grain, so many landlords turned ploughland and commons into sheep pasture behind hedges, and evicted the tenants: hundreds of villages emptied. Laws from 1489 onwards tried to stop the 'pulling down of towns', and one of 1533 limited a man to 2,400 sheep, with little effect. In Utopia Thomas More's traveller complains that sheep, once 'so meek and tame, and so small eaters', had become so wild that they 'eat up and swallow down the very men themselves'. A saying of the time ran: 'I thank God and ever shall, it is the sheep hath paid for all.'",
+        "es": "En el siglo XV Inglaterra ya vendía más paño de lana que lana cruda, y sus aldeas tejedoras se enriquecieron. En Suffolk y los Cotswolds, pañeros y mercaderes de lana pagaron enormes iglesias parroquiales, demasiado grandes para sus pueblos: Lavenham, Long Melford, Northleach y Chipping Campden. La gran oveja blanca de los Cotswolds, el «león de los Cotswolds», daba un vellón largo y pesado. La lana rendía más que el grano, así que muchos señores convirtieron tierras de labranza y comunales en pastos para ovejas detrás de setos y expulsaron a los arrendatarios: cientos de aldeas se vaciaron. Leyes desde 1489 intentaron frenar el «derribo de pueblos», y una de 1533 limitó a 2400 las ovejas que podía tener un hombre, con poco efecto. En Utopía, el viajero de Tomás Moro se queja de que las ovejas, antes «tan mansas y tan poco comedoras», se habían vuelto tan salvajes que «devoran y tragan a los mismos hombres». Un dicho de la época rezaba: «Doy gracias a Dios, y siempre lo haré: es la oveja la que lo pagó todo»."
+      },
+      "camera": {
+        "lon": -0.6,
+        "lat": 52.0,
+        "zoom": 6.2
+      },
+      "places": [
+        {
+          "id": "lavenham",
+          "name": {
+            "en": "Lavenham, the wool town",
+            "es": "Lavenham, el pueblo de la lana"
+          },
+          "at": [0.7972, 52.1083],
+          "cat": "sheep",
+          "type": "place",
+          "date": "1485",
+          "end": "1525",
+          "country": "GBR",
+          "place": {
+            "en": "Lavenham, Suffolk, England",
+            "es": "Lavenham, Suffolk, Inglaterra"
+          },
+          "text": {
+            "en": "A Suffolk village made rich by its blue woollen cloth, whose huge church was rebuilt in about 1485–1525 with the money of the clothier Thomas Spring.",
+            "es": "Un pueblo de Suffolk enriquecido por su paño de lana azul, cuya enorme iglesia se reconstruyó hacia 1485–1525 con el dinero del pañero Thomas Spring."
+          },
+          "details": {
+            "en": "In the early 1500s Lavenham was among the twenty richest towns in England by tax paid, and Thomas Spring III was one of the wealthiest commoners in the kingdom. Its 'Lavenham blue' broadcloth was sold across Europe. The church of St Peter and St Paul, with a tower 43 metres high, was paid for by Spring and the Earl of Oxford. When the cloth trade moved elsewhere the town was left too poor to rebuild, which is why its timber-framed houses and guildhall of 1529 survive.",
+            "es": "A comienzos del siglo XVI Lavenham estaba entre los veinte pueblos más ricos de Inglaterra por los impuestos que pagaba, y Thomas Spring III era uno de los plebeyos más acaudalados del reino. Su paño azul de Lavenham se vendía por toda Europa. La iglesia de San Pedro y San Pablo, con una torre de 43 metros, la pagaron Spring y el conde de Oxford. Cuando el comercio del paño se fue a otra parte, el pueblo quedó demasiado pobre para reconstruirse, y por eso sobreviven sus casas de entramado de madera y su casa gremial de 1529."
+          },
+          "wiki": {
+            "en": "Lavenham",
+            "es": ""
+          }
+        },
+        {
+          "id": "cotswold",
+          "name": {
+            "en": "Cotswold",
+            "es": "Oveja Cotswold"
+          },
+          "at": [-1.837, 51.83],
+          "cat": "sheep",
+          "type": "breed",
+          "date": "1300",
+          "country": "GBR",
+          "place": {
+            "en": "Northleach and the Cotswold Hills, Gloucestershire, England",
+            "es": "Northleach y las colinas de los Cotswolds, Gloucestershire, Inglaterra"
+          },
+          "text": {
+            "en": "The 'Cotswold Lion', a big white longwool whose heavy fleece made the Cotswolds rich in the Middle Ages. By the 1960s it had nearly vanished.",
+            "es": "El «león de los Cotswolds», una gran oveja blanca de lana larga cuyo vellón pesado enriqueció a los Cotswolds en la Edad Media. Para la década de 1960 casi había desaparecido."
+          },
+          "details": {
+            "en": "Cotswold wool, long and lustrous, was sold through Northleach and Chipping Campden, where merchants' brasses show them with their feet on sheep and woolsacks. In the 1700s the breed was crossed with Bakewell's Leicesters to make it fatten faster. As wool lost value and smaller, quicker breeds took over, Cotswold flocks dwindled to a handful in the mid-1900s. Farmers and the new rare-breed movement brought it back, and it now grazes the hills again.",
+            "es": "La lana de los Cotswolds, larga y brillante, se vendía en Northleach y Chipping Campden, donde las placas funerarias de bronce muestran a los mercaderes con los pies sobre ovejas y sacos de lana. En el siglo XVIII la raza se cruzó con las Leicester de Bakewell para que engordara más rápido. Cuando la lana perdió valor y se impusieron razas más pequeñas y precoces, los rebaños de Cotswold se redujeron a unos pocos a mediados del siglo XX. Granjeros y el nuevo movimiento de las razas raras la recuperaron, y hoy vuelve a pastar en las colinas."
+          },
+          "wiki": {
+            "en": "Cotswold sheep",
+            "es": ""
+          }
+        },
+        {
+          "id": "utopia-more",
+          "name": {
+            "en": "Utopia",
+            "es": "Utopía"
+          },
+          "at": [4.7005, 50.8798],
+          "cat": "sheep",
+          "type": "work",
+          "date": "1516-12",
+          "by": {
+            "en": "Thomas More",
+            "es": "Tomás Moro"
+          },
+          "country": "BEL",
+          "place": {
+            "en": "Printed in Leuven (Louvain), Belgium",
+            "es": "Impreso en Lovaina, Bélgica"
+          },
+          "text": {
+            "en": "Thomas More's book of 1516 about an ideal island, which opens with a bitter attack on English landlords who turned farms into sheep pasture and drove out the poor.",
+            "es": "El libro de Tomás Moro de 1516 sobre una isla ideal, que empieza con un ataque amargo a los señores ingleses que convertían granjas en pastos para ovejas y echaban a los pobres."
+          },
+          "details": {
+            "en": "More wrote Utopia in Latin while on a trade mission to Flanders, and it was printed by Dirk Martens in Leuven. In its first book the traveller Raphael Hythloday explains why England hangs so many thieves: enclosure for sheep has left families without land or work, so they wander, beg and steal. The passage about sheep 'devouring men' became the most famous protest against enclosure.",
+            "es": "Moro escribió Utopía en latín durante una misión comercial en Flandes, y la imprimió Dirk Martens en Lovaina. En su primer libro, el viajero Rafael Hitlodeo explica por qué Inglaterra ahorca a tantos ladrones: los cercamientos para ovejas dejaron a las familias sin tierra ni trabajo, así que vagan, mendigan y roban. El pasaje de las ovejas que «devoran a los hombres» se convirtió en la protesta más famosa contra los cercamientos."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "The famous line",
+                "es": "La frase famosa"
+              },
+              "value": {
+                "en": "'Your sheep, that were wont to be so meek and tame, and so small eaters, now be become so great devourers and so wild, that they eat up and swallow down the very men themselves' (English translation of 1551)",
+                "es": "«Vuestras ovejas, que solían ser tan mansas y tan poco comedoras, se han vuelto tan voraces y tan salvajes que devoran y tragan a los mismos hombres» (según la traducción inglesa de 1551)"
+              }
+            }
+          ],
+          "wiki": {
+            "en": "Utopia (book)",
+            "es": ""
+          }
+        }
+      ]
+    },
+    {
+      "date": "1598-07",
+      "title": {
+        "en": "Churro sheep and the Navajo",
+        "es": "Las ovejas churras y los navajos"
+      },
+      "text": {
+        "en": "Spanish colonists brought the hardy Churra sheep to the Americas. From the flocks driven into New Mexico in 1598, the Navajo built herds and a weaving tradition of their own.",
+        "es": "Los colonos españoles llevaron a América la resistente oveja churra. A partir de los rebaños llevados a Nuevo México en 1598, los navajos formaron sus propios rebaños y una tradición textil propia."
+      },
+      "details": {
+        "en": "Columbus's second fleet carried sheep to Hispaniola in 1493, and Spanish flocks soon spread over the grasslands of Mexico, often onto Indigenous fields. These were not Merinos, which Spain kept at home, but Churras, the coarse-wooled, hardy sheep of Castile and León. In 1598 Juan de Oñate led colonists up the Camino Real into the land of the Pueblo peoples, driving thousands of sheep, goats, cattle and horses. Through trade, raids and refugees after the Pueblo Revolt of 1680, the Navajo (Diné) took up sheep; by the 1700s Navajo women were weaving blankets prized across the West from the long, low-grease churro wool. The flocks paid dearly in the following centuries: US troops destroyed them during the Long Walk of 1864, and in the 1930s a federal livestock reduction programme killed hundreds of thousands of Navajo sheep and goats to stop soil erosion, a trauma still remembered. The old churro type nearly vanished under Rambouillet crosses, until a rescue began in 1977.",
+        "es": "La segunda flota de Colón llevó ovejas a La Española en 1493, y los rebaños españoles pronto se extendieron por los pastizales de México, a menudo sobre las milpas indígenas. No eran merinas, que España guardaba en casa, sino churras, las ovejas resistentes y de lana basta de Castilla y León. En 1598 Juan de Oñate llevó colonos por el Camino Real a la tierra de los pueblos indígenas del Río Grande, arreando miles de ovejas, cabras, vacas y caballos. Mediante el comercio, los asaltos y los refugiados tras la rebelión de los indios pueblo de 1680, los navajos (diné) adoptaron las ovejas; en el siglo XVIII las mujeres navajas tejían mantas apreciadas en todo el Oeste con la lana larga y poco grasosa de la churra. Los rebaños pagaron caro los siglos siguientes: las tropas de Estados Unidos los destruyeron durante la Larga Marcha de 1864, y en la década de 1930 un programa federal de reducción del ganado mató cientos de miles de ovejas y cabras navajas para frenar la erosión, un trauma que todavía se recuerda. El antiguo tipo churro casi desapareció bajo los cruces con Rambouillet, hasta que en 1977 empezó su rescate."
+      },
+      "camera": {
+        "lon": -60,
+        "lat": 28,
+        "zoom": 2.4
+      },
+      "moves": [
+        {
+          "side": "americas",
+          "by": "sea",
+          "icon": "⛵",
+          "label": {
+            "en": "Columbus's second voyage, 1493",
+            "es": "El segundo viaje de Colón, 1493"
+          },
+          "path": [[-6.4, 36.3], [-10.0, 33.0], [-16.0, 27.0], [-40.0, 20.0], [-61.0, 16.5], [-66.0, 18.9], [-70.0, 20.2], [-71.0797, 19.8885]]
+        },
+        {
+          "side": "americas",
+          "by": "land",
+          "icon": "🐑",
+          "label": {
+            "en": "Up El Camino Real de Tierra Adentro, 1598",
+            "es": "Por el Camino Real de Tierra Adentro, 1598"
+          },
+          "path": [[-99.13, 19.43], [-100.39, 20.59], [-102.58, 22.77], [-104.66, 24.02], [-106.08, 28.63], [-106.49, 31.76], [-106.89, 34.06], [-106.65, 35.08], [-106.0767, 36.0539]]
+        }
+      ],
+      "places": [
+        {
+          "id": "churra",
+          "name": {
+            "en": "Churra",
+            "es": "Churra"
+          },
+          "at": [-4.9, 42],
+          "cat": "sheep",
+          "type": "breed",
+          "date": "1400",
+          "country": "ESP",
+          "place": {
+            "en": "The Duero basin of Castile and León (Tierra de Campos), Spain",
+            "es": "La cuenca del Duero de Castilla y León (Tierra de Campos), España"
+          },
+          "text": {
+            "en": "An old, hardy sheep of Castile and León with coarse wool and black spots on its face and legs, kept for milk and meat. Its kin crossed the Atlantic as the first sheep of the Americas.",
+            "es": "Una oveja antigua y resistente de Castilla y León, de lana basta y manchas negras en la cara y las patas, criada por la leche y la carne. Sus parientes cruzaron el Atlántico como las primeras ovejas de América."
+          },
+          "details": {
+            "en": "Spanish writers set the churra, with its long, coarse wool, against the fine-wooled merina. Common villagers kept it, while the Mesta's great flocks were Merino. Its milk goes into the cheeses of Castile, and its suckling lambs, the lechazo, are roasted in Segovia and Valladolid. The same sturdy type, shipped from Seville and Cádiz, became the criollo sheep of Mexico, the Andes and the Río de la Plata.",
+            "es": "Los escritores españoles oponían la churra, de lana larga y basta, a la merina de lana fina. La criaban los vecinos de los pueblos, mientras que los grandes rebaños de la Mesta eran merinos. Su leche va a los quesos de Castilla, y sus corderos lechales, el lechazo, se asan en Segovia y Valladolid. El mismo tipo robusto, embarcado en Sevilla y Cádiz, se convirtió en la oveja criolla de México, los Andes y el Río de la Plata."
+          },
+          "wiki": {
+            "en": "Churra",
+            "es": "Oveja churra"
+          }
+        },
+        {
+          "id": "onate-expedition-1598",
+          "name": {
+            "en": "Oñate's colonists reach New Mexico",
+            "es": "Los colonos de Oñate llegan a Nuevo México"
+          },
+          "at": [-106.0767, 36.0539],
+          "cat": "sheep",
+          "type": "event",
+          "date": "1598-07",
+          "country": "USA",
+          "place": {
+            "en": "Ohkay Owingeh (San Juan Pueblo), New Mexico, United States",
+            "es": "Ohkay Owingeh (pueblo de San Juan), Nuevo México, Estados Unidos"
+          },
+          "text": {
+            "en": "In 1598 Juan de Oñate led about 500 colonists and soldiers up the Camino Real to the Rio Grande, with thousands of sheep, goats and cattle: the start of sheep farming in what is now the United States.",
+            "es": "En 1598 Juan de Oñate llevó unos 500 colonos y soldados por el Camino Real hasta el río Grande, con miles de ovejas, cabras y vacas: el comienzo de la cría de ovejas en lo que hoy es Estados Unidos."
+          },
+          "details": {
+            "en": "Oñate set up his first capital beside the Tewa town of Ohkay Owingeh, which the Spanish called San Juan. His rule was brutal: after a fight at Acoma in 1599 his men killed hundreds of its people and maimed survivors. The colony's sheep, though, outlasted him. Flocks of the missions and haciendas grew into the hundreds of thousands, and sheep were driven south each year to the silver mines of Chihuahua and Zacatecas.",
+            "es": "Oñate instaló su primera capital junto al pueblo tewa de Ohkay Owingeh, que los españoles llamaron San Juan. Su gobierno fue brutal: tras un combate en Acoma en 1599, sus hombres mataron a cientos de sus habitantes y mutilaron a los sobrevivientes. Las ovejas de la colonia, en cambio, lo sobrevivieron. Los rebaños de las misiones y las haciendas llegaron a cientos de miles, y cada año se arreaban ovejas al sur, hacia las minas de plata de Chihuahua y Zacatecas."
+          },
+          "wiki": {
+            "en": "Juan de Oñate",
+            "es": "Juan de Oñate"
+          }
+        },
+        {
+          "id": "navajo-churro",
+          "name": {
+            "en": "Navajo-Churro",
+            "es": "Navajo churro"
+          },
+          "at": [-109.53, 36.15],
+          "cat": "sheep",
+          "type": "breed",
+          "date": "1598",
+          "country": "USA",
+          "place": {
+            "en": "The Navajo country around Canyon de Chelly, Arizona, USA",
+            "es": "El país navajo en torno al cañón de Chelly, Arizona, Estados Unidos"
+          },
+          "text": {
+            "en": "The sheep of the Navajo, bred from the Spanish churros brought in 1598: lean and hardy, often with four horns, with long, low-grease wool ideal for hand-spun weaving.",
+            "es": "La oveja de los navajos, criada a partir de las churras españolas llegadas en 1598: magra y resistente, a menudo con cuatro cuernos, de lana larga y poco grasosa, ideal para el tejido hilado a mano."
+          },
+          "details": {
+            "en": "Navajo families chose their sheep for the canyons and deserts of the Colorado Plateau and for the wool their weavers wanted: a soft inner coat and a long, lustrous outer coat, in white, brown, black and grey. After the 1930s livestock reduction and the push for heavier wool breeds, only a few hundred of the old type were left. In 1977 Lyle McNeal began the Navajo Sheep Project to gather them, and a breed association followed in 1986. Navajo weavers again spin churro wool for rugs.",
+            "es": "Las familias navajas eligieron sus ovejas para los cañones y desiertos de la meseta del Colorado y por la lana que querían sus tejedoras: una capa interior suave y otra exterior larga y brillante, blanca, marrón, negra y gris. Tras la reducción del ganado de los años treinta y el empuje de razas de lana más pesada, solo quedaban unos cientos del tipo antiguo. En 1977 Lyle McNeal fundó el Navajo Sheep Project para reunirlas, y en 1986 se creó una asociación de la raza. Las tejedoras navajas vuelven a hilar lana churra para sus alfombras."
+          },
+          "wiki": {
+            "en": "Navajo-Churro",
+            "es": "Navajo churro"
+          }
+        },
+        {
+          "id": "navajo-livestock-reduction",
+          "name": {
+            "en": "The Navajo livestock reduction",
+            "es": "La reducción del ganado navajo"
+          },
+          "at": [-109.0526, 35.6806],
+          "cat": "sheep",
+          "type": "event",
+          "date": "1933",
+          "end": "1946",
+          "country": "USA",
+          "place": {
+            "en": "The Navajo Nation (Window Rock, Arizona)",
+            "es": "La Nación Navaja (Window Rock, Arizona)"
+          },
+          "text": {
+            "en": "From 1933 the US government forced the Navajo to cut their flocks to save eroded land, killing or taking hundreds of thousands of sheep, goats and horses, often in front of their owners.",
+            "es": "Desde 1933 el gobierno de Estados Unidos obligó a los navajos a reducir sus rebaños para salvar tierras erosionadas, y mató o se llevó cientos de miles de ovejas, cabras y caballos, muchas veces delante de sus dueños."
+          },
+          "details": {
+            "en": "Officials blamed overgrazing for the silt filling the new Boulder Dam's lake, and set limits on how many animals each family could keep. Herds were shot and left to rot, or driven off to be sold for a pittance. For the Diné, whose wealth, food and identity lay in their sheep, it was a disaster: many families fell into poverty and dependence on wage work. Elders still speak of it as one of the darkest times after the Long Walk.",
+            "es": "Los funcionarios culpaban al sobrepastoreo del sedimento que llenaba el lago de la nueva represa Boulder, y fijaron límites a los animales que podía tener cada familia. Rebaños enteros fueron fusilados y dejados pudrirse, o llevados para venderlos a precio vil. Para los diné, cuya riqueza, comida e identidad estaban en sus ovejas, fue un desastre: muchas familias cayeron en la pobreza y la dependencia del trabajo asalariado. Los ancianos todavía hablan de aquello como uno de los tiempos más oscuros después de la Larga Marcha."
+          },
+          "wiki": {
+            "en": "Navajo Livestock Reduction",
+            "es": ""
+          }
+        }
+      ]
+    },
+    {
+      "date": "1760",
+      "title": {
+        "en": "Bakewell's new sheep",
+        "es": "Las nuevas ovejas de Bakewell"
+      },
+      "text": {
+        "en": "At Dishley in Leicestershire, Robert Bakewell bred his best sheep to close relatives to fix what he wanted. His New Leicester fattened fast, and he hired out its rams for fortunes.",
+        "es": "En Dishley, en Leicestershire, Robert Bakewell cruzó a sus mejores ovejas con parientes cercanos para fijar lo que buscaba. Su New Leicester engordaba rápido, y alquilaba sus carneros por fortunas."
+      },
+      "details": {
+        "en": "England's open fields, shared strips and common grazing made controlled breeding almost impossible: every farmer's rams ran with everyone's ewes. Between about 1750 and 1850 thousands of Acts of Parliament enclosed the open fields and commons into private, hedged farms. It made the 'improvement' of livestock possible, but cottagers who had kept a cow or a few sheep on the common lost them. On his enclosed farm at Dishley, Robert Bakewell chose sheep for the meat they would give, not for wool, and bred father to daughter and brother to sister to fix the type: small bones, a barrel body, and fat by two years old instead of three or four. Instead of selling his best rams he let them out for a season, for hundreds of guineas each by the late 1780s, and in 1783 he and his clients formed the Dishley Society to keep the blood among members. Critics said his mutton was more fat than meat, but his method of selection, close breeding and testing sires by their offspring spread to cattle, pigs and every breeder after him.",
+        "es": "Los campos abiertos de Inglaterra, con sus parcelas compartidas y pastos comunales, hacían casi imposible una cría controlada: los carneros de todos andaban con las ovejas de todos. Entre hacia 1750 y 1850, miles de leyes del Parlamento cercaron los campos abiertos y los comunales en granjas privadas rodeadas de setos. Eso hizo posible la «mejora» del ganado, pero los campesinos que tenían una vaca o unas pocas ovejas en el comunal las perdieron. En su granja cercada de Dishley, Robert Bakewell eligió ovejas por la carne que darían, no por la lana, y cruzó padre con hija y hermano con hermana para fijar el tipo: huesos finos, cuerpo de tonel y gordura a los dos años en vez de a los tres o cuatro. En vez de vender sus mejores carneros los alquilaba por una temporada, por cientos de guineas cada uno a fines de la década de 1780, y en 1783 él y sus clientes formaron la Dishley Society para mantener la sangre entre los socios. Los críticos decían que su cordero era más grasa que carne, pero su método de selección, cría consanguínea y prueba de los padres por sus crías pasó al ganado vacuno, a los cerdos y a todos los criadores que vinieron después."
+      },
+      "camera": {
+        "lon": -1.2,
+        "lat": 52.9,
+        "zoom": 7
+      },
+      "places": [
+        {
+          "id": "robert-bakewell",
+          "name": {
+            "en": "Robert Bakewell",
+            "es": "Robert Bakewell"
+          },
+          "at": [-1.206, 52.772],
+          "cat": "sheep",
+          "type": "person",
+          "date": "1770",
+          "life": ["1725-05-23", "1795-10-01"],
+          "country": "GBR",
+          "place": {
+            "en": "Loughborough, Leicestershire, England (his farm was Dishley Grange, just outside)",
+            "es": "Loughborough, Leicestershire, Inglaterra (su granja, Dishley Grange, estaba en las afueras)"
+          },
+          "text": {
+            "en": "The Leicestershire farmer who made selective breeding a method in the 1700s. His New Leicester sheep were bred for fast-growing meat, and his rams were hired out across England.",
+            "es": "El granjero de Leicestershire que en el siglo XVIII convirtió la cría selectiva en un método. Sus ovejas New Leicester se criaron para dar carne rápido, y sus carneros se alquilaban en toda Inglaterra."
+          },
+          "details": {
+            "en": "Bakewell took over Dishley Grange from his father and turned it into a laboratory: he flooded meadows to grow more grass, kept records, and pickled joints of his best animals to compare them. Visitors from Russia, France and America came to see his sheep, cattle and black cart horses. He never married, entertained lavishly and went bankrupt in 1776, yet his ideas outlived his debts. Darwin cited him as proof of what selection can do.",
+            "es": "Bakewell heredó Dishley Grange de su padre y la convirtió en un laboratorio: inundaba los prados para que creciera más pasto, llevaba registros y conservaba en salmuera piezas de sus mejores animales para compararlas. Llegaban visitantes de Rusia, Francia y América a ver sus ovejas, sus vacas y sus caballos negros de tiro. Nunca se casó, agasajaba a lo grande y quebró en 1776, pero sus ideas sobrevivieron a sus deudas. Darwin lo citó como prueba de lo que puede lograr la selección."
+          },
+          "wiki": {
+            "en": "Robert Bakewell (agriculturalist)",
+            "es": "Robert Bakewell"
+          }
+        },
+        {
+          "id": "leicester-longwool",
+          "name": {
+            "en": "Leicester Longwool",
+            "es": "Oveja Leicester Longwool"
+          },
+          "at": [-1.235, 52.79],
+          "cat": "sheep",
+          "type": "breed",
+          "date": "1760",
+          "country": "GBR",
+          "place": {
+            "en": "Dishley Grange, near Loughborough, Leicestershire, England",
+            "es": "Dishley Grange, cerca de Loughborough, Leicestershire, Inglaterra"
+          },
+          "text": {
+            "en": "Bakewell's New Leicester, or Dishley Leicester, the first sheep bred to a plan: quick to fatten, fine-boned and long-wooled. It went into dozens of breeds around the world.",
+            "es": "La New Leicester o Dishley Leicester de Bakewell, la primera oveja criada según un plan: de engorde rápido, huesos finos y lana larga. Entró en decenas de razas de todo el mundo."
+          },
+          "details": {
+            "en": "Leicester rams were crossed with Cotswolds, Lincolns, Wensleydales and Border sheep to make them mature faster, and they went to Australia and New Zealand with the first settlers. The Border Leicester, bred from them in the Scottish Borders, became one of the most used crossing rams of the 1800s. The original breed, overtaken by its own offspring, became rare and is now kept by a few enthusiasts in Britain and at Colonial Williamsburg in Virginia.",
+            "es": "Los carneros Leicester se cruzaron con Cotswold, Lincoln, Wensleydale y ovejas de los Borders para que maduraran antes, y viajaron a Australia y Nueva Zelanda con los primeros colonos. La Border Leicester, criada a partir de ellos en los Borders escoceses, se convirtió en uno de los carneros de cruce más usados del siglo XIX. La raza original, superada por sus propias descendientes, se volvió rara y hoy la mantienen unos pocos entusiastas en Gran Bretaña y en Colonial Williamsburg, en Virginia."
+          },
+          "wiki": {
+            "en": "Leicester Longwool",
+            "es": ""
+          }
+        },
+        {
+          "id": "laxton-open-fields",
+          "name": {
+            "en": "Laxton, the last open fields",
+            "es": "Laxton, los últimos campos abiertos"
+          },
+          "at": [-0.9178, 53.1939],
+          "cat": "sheep",
+          "type": "place",
+          "date": "1760",
+          "country": "GBR",
+          "place": {
+            "en": "Laxton, Nottinghamshire, England",
+            "es": "Laxton, Nottinghamshire, Inglaterra"
+          },
+          "text": {
+            "en": "The only village in England still farmed in open fields of strips, as nearly all were before the enclosure acts of about 1750–1850 fenced them into private farms.",
+            "es": "La única aldea de Inglaterra que todavía se cultiva en campos abiertos divididos en franjas, como casi todas antes de que las leyes de cercamiento de hacia 1750–1850 las convirtieran en granjas privadas."
+          },
+          "details": {
+            "en": "At Laxton three great fields are still divided into long strips held by different farmers, with a court leet that meets each year to settle boundaries and grazing. Elsewhere, enclosure commissioners redrew whole parishes into compact farms, raising yields and rents and making selective breeding possible, but cottagers lost their grazing rights and many became labourers or moved to the towns. Laxton escaped because its landowners never agreed to enclose.",
+            "es": "En Laxton, tres grandes campos siguen divididos en largas franjas de distintos granjeros, con un tribunal señorial que se reúne cada año para fijar linderos y pastos. En otros lugares, los comisionados del cercamiento redibujaron parroquias enteras en granjas compactas, lo que subió las cosechas y las rentas e hizo posible la cría selectiva, pero los campesinos perdieron sus derechos de pastoreo y muchos se volvieron jornaleros o se fueron a las ciudades. Laxton se salvó porque sus terratenientes nunca se pusieron de acuerdo para cercar."
+          },
+          "wiki": {
+            "en": "Laxton, Nottinghamshire",
+            "es": ""
+          }
+        }
+      ]
+    },
+    {
+      "date": "1786-10-12",
+      "title": {
+        "en": "The Merino leaves Spain",
+        "es": "La merina sale de España"
+      },
+      "text": {
+        "en": "Spain had kept its Merinos at home for centuries. Then its kings gave flocks away: to Saxony in 1765, to Louis XVI's farm at Rambouillet in 1786. After 1808, war scattered the rest.",
+        "es": "España había guardado sus merinas durante siglos. Luego sus reyes regalaron rebaños: a Sajonia en 1765 y a la granja de Luis XVI en Rambouillet en 1786. Después de 1808, la guerra dispersó al resto."
+      },
+      "details": {
+        "en": "The export ban began to crack in the 1700s through royal gifts and smuggling. In 1765 Charles III sent 92 rams and 128 ewes to Saxony, where breeders selected for ever finer wool; by the early 1800s Saxon wool was the finest in Europe, and the 'Electoral' Merinos fetched great prices. In 1786 a flock of over 350 Merinos chosen from the best Spanish cabañas left Segovia on 15 June and walked about 1,500 km to Louis XVI's new experimental farm at Rambouillet, arriving on 12 October. The French bred them bigger and heavier, and the Rambouillet flock has been kept there, closed to outside blood, ever since. When Napoleon invaded Spain in 1808, the great flocks were sold, seized and shipped abroad: thousands went to England and Portugal, and in 1810–1811 the American consul in Lisbon, William Jarvis, sent several thousand to the United States, setting off a 'Merino mania' in New England. In 1836 Spain abolished the Mesta.",
+        "es": "La prohibición de exportar empezó a resquebrajarse en el siglo XVIII con los regalos reales y el contrabando. En 1765 Carlos III envió 92 carneros y 128 ovejas a Sajonia, donde los criadores seleccionaron una lana cada vez más fina; a comienzos del siglo XIX la lana sajona era la más fina de Europa, y las merinas «electorales» alcanzaban grandes precios. En 1786 un rebaño de más de 350 merinas elegidas de las mejores cabañas españolas salió de Segovia el 15 de junio y caminó unos 1500 km hasta la nueva granja experimental de Luis XVI en Rambouillet, adonde llegó el 12 de octubre. Los franceses las criaron más grandes y pesadas, y el rebaño de Rambouillet se ha mantenido allí, cerrado a sangre de fuera, desde entonces. Cuando Napoleón invadió España en 1808, los grandes rebaños se vendieron, se confiscaron y se embarcaron al exterior: miles fueron a Inglaterra y Portugal, y en 1810–1811 el cónsul estadounidense en Lisboa, William Jarvis, envió varios miles a Estados Unidos y desató una «fiebre de las merinas» en Nueva Inglaterra. En 1836 España abolió la Mesta."
+      },
+      "camera": {
+        "lon": -25,
+        "lat": 44,
+        "zoom": 2.6
+      },
+      "moves": [
+        {
+          "side": "merino",
+          "by": "land",
+          "icon": "🐑",
+          "label": {
+            "en": "To Saxony, 1765",
+            "es": "A Sajonia, 1765"
+          },
+          "path": [[-4.12, 40.95], [-1.64, 42.81], [1.44, 43.6], [4.83, 45.76], [7.59, 47.56], [9.18, 48.78], [11.08, 49.45], [13.74, 51.05], [14.0828, 51.0489]]
+        },
+        {
+          "side": "merino",
+          "by": "land",
+          "icon": "🐑",
+          "label": {
+            "en": "Segovia to Rambouillet on foot, June to October 1786",
+            "es": "De Segovia a Rambouillet a pie, de junio a octubre de 1786"
+          },
+          "path": [[-4.12, 40.95], [-3.7, 42.34], [-1.47, 43.49], [-0.58, 44.84], [0.34, 46.58], [0.69, 47.39], [1.49, 48.45], [1.8299, 48.6436]]
+        },
+        {
+          "side": "merino",
+          "by": "sea",
+          "icon": "⛵",
+          "label": {
+            "en": "From Lisbon to New England, 1810–1811",
+            "es": "De Lisboa a Nueva Inglaterra, 1810–1811"
+          },
+          "path": [[-9.2, 38.68], [-12.0, 39.0], [-40.0, 42.0], [-66.0, 41.5], [-70.5, 42.4], [-71.05, 42.36]]
+        }
+      ],
+      "places": [
+        {
+          "id": "merino",
+          "name": {
+            "en": "Merino",
+            "es": "Merino"
+          },
+          "at": [-4.118, 40.948],
+          "cat": "sheep",
+          "type": "breed",
+          "date": "1300",
+          "country": "ESP",
+          "place": {
+            "en": "The sheepwalks of Castile, Spain",
+            "es": "Las cañadas de Castilla, España"
+          },
+          "text": {
+            "en": "The fine-wool sheep of Spain's migrating flocks, which took shape between the 1200s and the 1400s. Its soft, crimped wool became the world's most valued, and nearly every fine-wool breed descends from it.",
+            "es": "La oveja de lana fina de los rebaños trashumantes de España, que tomó forma entre los siglos XIII y XV. Su lana suave y rizada pasó a ser la más valorada del mundo, y casi todas las razas de lana fina descienden de ella."
+          },
+          "details": {
+            "en": "A Spanish Merino of the 1700s gave perhaps 2 kg of wool a year, with fibres around 20 microns, far finer than other European wool. Flocks belonged to great nobles, monasteries such as El Escorial and Guadalupe, and the Crown, and were known by their owners' names. Once the export ban broke in the late 1700s, Merinos were bred bigger and woollier in Saxony, France, the United States and Australia; a modern Australian Merino can give 5 kg or more. Spain's own transhumant Merinos dwindled, though a few flocks still walk the cañadas.",
+            "es": "Una merina española del siglo XVIII daba quizá 2 kg de lana al año, con fibras de unas 20 micras, mucho más finas que las de otras lanas europeas. Los rebaños pertenecían a grandes nobles, a monasterios como El Escorial y Guadalupe y a la Corona, y se conocían por el nombre de sus dueños. Cuando la prohibición de exportar se rompió a fines del siglo XVIII, las merinas se criaron más grandes y lanudas en Sajonia, Francia, Estados Unidos y Australia; una merina australiana moderna puede dar 5 kg o más. Las merinas trashumantes de España fueron disminuyendo, aunque algunos rebaños todavía recorren las cañadas."
+          },
+          "wiki": {
+            "en": "Merino",
+            "es": "Oveja merina"
+          }
+        },
+        {
+          "id": "merinos-to-saxony-1765",
+          "name": {
+            "en": "Merinos for Saxony",
+            "es": "Merinas para Sajonia"
+          },
+          "at": [14.0828, 51.0489],
+          "cat": "sheep",
+          "type": "event",
+          "date": "1765",
+          "country": "DEU",
+          "place": {
+            "en": "Stolpen, near Dresden, Saxony, Germany",
+            "es": "Stolpen, cerca de Dresde, Sajonia, Alemania"
+          },
+          "text": {
+            "en": "In 1765 Charles III of Spain sent 92 Merino rams and 128 ewes to Saxony. Bred for ever finer fleece, the Saxon Merino gave the finest wool in the world by the early 1800s.",
+            "es": "En 1765 Carlos III de España envió 92 carneros y 128 ovejas merinas a Sajonia. Criada para un vellón cada vez más fino, la merina sajona daba la lana más fina del mundo a comienzos del siglo XIX."
+          },
+          "details": {
+            "en": "The flock was a gift to the regent of Saxony, Prince Xaver, whose sister was Charles III's queen. A state stud at Stolpen and later others spread the rams to Saxon estates and schooled shepherds in breeding. Saxon breeders selected so hard for fineness that their sheep became small and delicate, and from the 1820s Saxon rams were sent to Silesia, Hungary, Russia and Australia, where they shaped the early fine-wool flocks of Tasmania and Victoria.",
+            "es": "El rebaño fue un regalo al regente de Sajonia, el príncipe Javier, cuya hermana era la reina de Carlos III. Un criadero estatal en Stolpen y luego otros llevaron los carneros a las fincas sajonas y formaron a los pastores en la cría. Los criadores sajones seleccionaron tanto la finura que sus ovejas se volvieron pequeñas y delicadas, y desde la década de 1820 se enviaron carneros sajones a Silesia, Hungría, Rusia y Australia, donde formaron los primeros rebaños de lana fina de Tasmania y Victoria."
+          }
+        },
+        {
+          "id": "rambouillet",
+          "name": {
+            "en": "Rambouillet",
+            "es": "Rambouillet"
+          },
+          "at": [1.835, 48.645],
+          "cat": "sheep",
+          "type": "breed",
+          "date": "1786",
+          "country": "FRA",
+          "place": {
+            "en": "The royal sheepfold of Rambouillet, near Paris, France",
+            "es": "La granja real de Rambouillet, cerca de París, Francia"
+          },
+          "text": {
+            "en": "The French Merino, bred since 1786 from Spanish sheep on the king's farm at Rambouillet: bigger and heavier than its Spanish parents. The original flock is still kept there.",
+            "es": "La merina francesa, criada desde 1786 con ovejas españolas en la granja del rey en Rambouillet: más grande y pesada que sus padres españoles. El rebaño original todavía se mantiene allí."
+          },
+          "details": {
+            "en": "Louis XVI bought the Rambouillet estate in 1783 and built a model farm there. The Spanish flock survived the Revolution, when the farm became the Bergerie nationale, a school for shepherds and a breeding centre. Rambouillet rams were sold across France and Europe, and from the 1840s to the United States, where the American Rambouillet became the main fine-wool breed of the western ranges. In Rambouillet the descendants of the 1786 sheep still graze, never crossed with other blood.",
+            "es": "Luis XVI compró la finca de Rambouillet en 1783 y construyó allí una granja modelo. El rebaño español sobrevivió a la Revolución, cuando la granja se convirtió en la Bergerie nationale, una escuela de pastores y un centro de cría. Los carneros de Rambouillet se vendieron por toda Francia y Europa, y desde la década de 1840 a Estados Unidos, donde la Rambouillet americana pasó a ser la principal raza de lana fina de los campos del Oeste. En Rambouillet todavía pastan las descendientes de las ovejas de 1786, nunca cruzadas con otra sangre."
+          },
+          "wiki": {
+            "en": "Rambouillet (French sheep breed)",
+            "es": "Merina de Rambouillet"
+          }
+        },
+        {
+          "id": "merino-mania",
+          "name": {
+            "en": "Merino mania",
+            "es": "La fiebre de las merinas"
+          },
+          "at": [-72.4717, 43.387],
+          "cat": "sheep",
+          "type": "event",
+          "date": "1810",
+          "end": "1812",
+          "country": "USA",
+          "place": {
+            "en": "Weathersfield, Vermont, United States",
+            "es": "Weathersfield, Vermont, Estados Unidos"
+          },
+          "text": {
+            "en": "A craze of 1810–1811, when Merinos shipped from war-torn Spain sold in New England for over a thousand dollars a ram. Vermont filled with sheep.",
+            "es": "Una locura de 1810–1811, cuando las merinas embarcadas desde la España en guerra se vendían en Nueva Inglaterra a más de mil dólares el carnero. Vermont se llenó de ovejas."
+          },
+          "details": {
+            "en": "William Jarvis, the US consul in Lisbon, bought Merinos from the broken-up Spanish flocks and shipped thousands to America, keeping some on his farm at Weathersfield. Embargoes on British cloth during the war of 1812 made home-grown wool valuable, and prices soared before they crashed. By 1840 Vermont had about 1.7 million sheep, nearly six for every person, and its hillsides were cleared of forest for pasture. When the railways brought cheaper western wool, the sheep left and the trees came back.",
+            "es": "William Jarvis, cónsul de Estados Unidos en Lisboa, compró merinas de los rebaños españoles desarmados y envió miles a América, y guardó algunas en su granja de Weathersfield. Los embargos sobre el paño británico durante la guerra de 1812 dieron valor a la lana del país, y los precios se dispararon antes de derrumbarse. En 1840 Vermont tenía cerca de 1,7 millones de ovejas, casi seis por habitante, y sus laderas se desmontaron para hacer pastos. Cuando los ferrocarriles trajeron lana más barata del Oeste, las ovejas se fueron y los árboles volvieron."
+          }
+        }
+      ]
+    },
+    {
+      "date": "1797-06",
+      "title": {
+        "en": "Merinos for New South Wales",
+        "es": "Merinas para Nueva Gales del Sur"
+      },
+      "text": {
+        "en": "In 1797 two navy ships brought Merinos from the Cape to Sydney. John and Elizabeth Macarthur bought some, and Elizabeth ran the flocks for years while John was in England.",
+        "es": "En 1797 dos barcos de la marina llevaron merinas del Cabo a Sídney. John y Elizabeth Macarthur compraron algunas, y Elizabeth manejó los rebaños durante años mientras John estaba en Inglaterra."
+      },
+      "details": {
+        "en": "In 1789 the Dutch government sent Spanish Merinos to the Cape of Good Hope, where Colonel Robert Gordon kept them. After his death his widow sold them, and in 1797 Captains Henry Waterhouse and William Kent shipped some to Sydney. John Macarthur, an officer of the New South Wales Corps, and the Reverend Samuel Marsden bought a few. Macarthur was quarrelsome: sent to England in 1801 after wounding his commanding officer in a duel, he came back in 1805 with Merinos from George III's flock and a grant of 5,000 acres at the Cowpastures, which he named Camden Park; after the Rum Rebellion of 1808 he was away again until 1817. Elizabeth ran the farms and flocks, culling, selling and shipping wool, and the first small cargoes reached London in 1807. Fine wool made Australia's fortune: by about 1850 it was Britain's main supplier. The sheep runs spread over the lands of Aboriginal peoples, who lost their country, their food and often their lives: at Appin, near Camden, soldiers killed at least 14 Dharawal and Gundungurra people in 1816.",
+        "es": "En 1789 el gobierno neerlandés envió merinas españolas al cabo de Buena Esperanza, donde las tuvo el coronel Robert Gordon. A su muerte su viuda las vendió, y en 1797 los capitanes Henry Waterhouse y William Kent embarcaron algunas a Sídney. John Macarthur, oficial del Cuerpo de Nueva Gales del Sur, y el reverendo Samuel Marsden compraron unas pocas. Macarthur era pendenciero: enviado a Inglaterra en 1801 tras herir en duelo a su comandante, volvió en 1805 con merinas del rebaño de Jorge III y una concesión de 5000 acres en los Cowpastures, que llamó Camden Park; tras la Rebelión del Ron de 1808 estuvo fuera otra vez hasta 1817. Elizabeth manejó las granjas y los rebaños, descartando, vendiendo y embarcando lana, y los primeros pequeños cargamentos llegaron a Londres en 1807. La lana fina hizo la fortuna de Australia: hacia 1850 era la principal proveedora de Gran Bretaña. Las estancias ovejeras se extendieron sobre las tierras de los pueblos aborígenes, que perdieron su territorio, su comida y a menudo la vida: en Appin, cerca de Camden, los soldados mataron en 1816 al menos a 14 personas dharawal y gundungurra."
+      },
+      "camera": {
+        "lon": 135,
+        "lat": -36,
+        "zoom": 3
+      },
+      "moves": [
+        {
+          "side": "merino",
+          "by": "sea",
+          "icon": "⛵",
+          "label": {
+            "en": "From the Cape to Sydney, 1797",
+            "es": "Del Cabo a Sídney, 1797"
+          },
+          "path": [[18.42, -33.92], [20.0, -36.5], [40.0, -40.0], [80.0, -42.0], [115.0, -38.0], [130.0, -37.0], [140.0, -42.0], [147.0, -44.5], [151.5, -40.0], [152.0, -35.0], [151.29, -33.83]]
+        }
+      ],
+      "places": [
+        {
+          "id": "elizabeth-macarthur",
+          "name": {
+            "en": "Elizabeth Macarthur",
+            "es": "Elizabeth Macarthur"
+          },
+          "at": [151.0186, -33.8167],
+          "cat": "sheep",
+          "type": "person",
+          "date": "1797",
+          "life": ["1766-08-14", "1850-02-10"],
+          "country": "AUS",
+          "place": {
+            "en": "Elizabeth Farm, Parramatta, New South Wales, Australia",
+            "es": "Elizabeth Farm, Parramatta, Nueva Gales del Sur, Australia"
+          },
+          "text": {
+            "en": "The Devon-born farmer who managed the Macarthur flocks and estates for years while her husband was away, and did much of the work of building Australia's fine-wool trade.",
+            "es": "La granjera nacida en Devon que manejó los rebaños y las fincas de los Macarthur durante años mientras su marido estaba lejos, e hizo buena parte del trabajo de levantar el comercio australiano de lana fina."
+          },
+          "details": {
+            "en": "Elizabeth Veale married John Macarthur in 1788 and sailed with him to Sydney in 1790. Their house at Parramatta, Elizabeth Farm, begun in 1793, is one of the oldest surviving European buildings in Australia. In her letters she describes running the farms, overseeing convict workers and choosing which sheep to keep and sell. Histories long gave the credit to John; today she is remembered as a founder of the industry in her own right.",
+            "es": "Elizabeth Veale se casó con John Macarthur en 1788 y viajó con él a Sídney en 1790. Su casa de Parramatta, Elizabeth Farm, iniciada en 1793, es uno de los edificios europeos más antiguos que se conservan en Australia. En sus cartas describe cómo manejaba las granjas, vigilaba a los trabajadores convictos y elegía qué ovejas conservar y cuáles vender. Las historias dieron durante mucho tiempo el mérito a John; hoy se la recuerda como fundadora de la industria por derecho propio."
+          },
+          "wiki": {
+            "en": "Elizabeth Macarthur",
+            "es": ""
+          }
+        },
+        {
+          "id": "john-macarthur",
+          "name": {
+            "en": "John Macarthur",
+            "es": "John Macarthur"
+          },
+          "at": [150.7083, -34.075],
+          "cat": "sheep",
+          "type": "person",
+          "date": "1805",
+          "life": ["1767", "1834-04-11"],
+          "country": "AUS",
+          "place": {
+            "en": "Camden Park, New South Wales, Australia",
+            "es": "Camden Park, Nueva Gales del Sur, Australia"
+          },
+          "text": {
+            "en": "An officer, trader and rebel of early Sydney who bought some of the first Merinos in 1797 and pushed the British government to back fine wool from New South Wales.",
+            "es": "Oficial, comerciante y rebelde de los primeros tiempos de Sídney, que compró algunas de las primeras merinas en 1797 y presionó al gobierno británico para que apoyara la lana fina de Nueva Gales del Sur."
+          },
+          "details": {
+            "en": "Born near Plymouth, Macarthur came to Sydney with the New South Wales Corps in 1790 and grew rich on land, trade and rum. In London in 1803 he showed wool samples that impressed manufacturers, and won his grant at Camden, on Dharawal land. He helped overthrow Governor William Bligh in 1808. He is often called the father of the Australian wool industry, but his wife, other breeders and later Saxon and Peppin Merinos did as much to shape it.",
+            "es": "Nacido cerca de Plymouth, Macarthur llegó a Sídney con el Cuerpo de Nueva Gales del Sur en 1790 y se enriqueció con tierras, comercio y ron. En Londres, en 1803, mostró muestras de lana que impresionaron a los fabricantes y obtuvo su concesión en Camden, en tierra dharawal. Ayudó a derrocar al gobernador William Bligh en 1808. Se lo llama a menudo padre de la industria lanera australiana, pero su esposa, otros criadores y después las merinas sajonas y las de Peppin hicieron tanto como él para formarla."
+          },
+          "wiki": {
+            "en": "Elizabeth Farm",
+            "es": ""
+          }
+        },
+        {
+          "id": "australian-merino",
+          "name": {
+            "en": "Australian Merino",
+            "es": "Merino australiano"
+          },
+          "at": [150.72, -34.07],
+          "cat": "sheep",
+          "type": "breed",
+          "date": "1797",
+          "country": "AUS",
+          "place": {
+            "en": "Camden Park, near Sydney, New South Wales, Australia",
+            "es": "Camden Park, cerca de Sídney, Nueva Gales del Sur, Australia"
+          },
+          "text": {
+            "en": "The Merino of Australia, bred from 1797 at Camden and Parramatta from Spanish, Saxon and French stock, and made bigger from 1861 by the Peppins of Wanganella. It grows most of the world's fine wool.",
+            "es": "La merina de Australia, criada desde 1797 en Camden y Parramatta con sangre española, sajona y francesa, y agrandada desde 1861 por los Peppin de Wanganella. Produce la mayor parte de la lana fina del mundo."
+          },
+          "details": {
+            "en": "Early flocks were small, fine-wooled Saxon types that suffered in the heat and drought of the inland. On the Riverina plains, the Peppin family at Wanganella bred a larger, hardier sheep with a heavier fleece, and their 'Peppin' Merino came to dominate the vast western runs. Breeders later chased weight of wool by selecting for wrinkled skin, which made shearing hard and fed blowflies. Today's Merinos are bred plainer-bodied again, and Australia still produces most of the world's Merino wool.",
+            "es": "Los primeros rebaños eran de tipo sajón, pequeños y de lana fina, y sufrían con el calor y la sequía del interior. En las llanuras de la Riverina, la familia Peppin, en Wanganella, crió una oveja más grande y resistente, de vellón más pesado, y su merina «Peppin» llegó a dominar las enormes estancias del oeste. Después los criadores buscaron más lana seleccionando una piel arrugada, lo que dificultaba la esquila y atraía a las moscas. Las merinas actuales se crían otra vez de cuerpo más liso, y Australia sigue produciendo la mayor parte de la lana merina del mundo."
+          },
+          "wiki": {
+            "en": "Australian Merino",
+            "es": ""
+          }
+        },
+        {
+          "id": "appin-massacre",
+          "name": {
+            "en": "The Appin massacre",
+            "es": "La masacre de Appin"
+          },
+          "at": [150.7865, -34.2006],
+          "cat": "sheep",
+          "type": "event",
+          "date": "1816-04-17",
+          "country": "AUS",
+          "place": {
+            "en": "Near Appin, New South Wales, Australia",
+            "es": "Cerca de Appin, Nueva Gales del Sur, Australia"
+          },
+          "text": {
+            "en": "On 17 April 1816 soldiers sent by Governor Macquarie killed at least 14 Dharawal and Gundungurra people near Appin, as settlers' farms and flocks spread over their lands.",
+            "es": "El 17 de abril de 1816 soldados enviados por el gobernador Macquarie mataron al menos a 14 personas dharawal y gundungurra cerca de Appin, mientras las granjas y los rebaños de los colonos se extendían sobre sus tierras."
+          },
+          "details": {
+            "en": "A drought had driven Aboriginal people onto the farms of the Cowpastures, and settlers and Aboriginal people had been killed on both sides. Macquarie ordered troops to take prisoners and shoot those who resisted. At dawn they attacked a camp by the Cataract River gorge; people were shot or driven over the cliffs, among them women and children. It is one of the first recorded massacres of the frontier wars that went with the spread of sheep and cattle across Australia.",
+            "es": "Una sequía había empujado a los aborígenes hacia las granjas de los Cowpastures, y había habido muertos de ambos lados, colonos y aborígenes. Macquarie ordenó a las tropas tomar prisioneros y fusilar a quienes resistieran. Al amanecer atacaron un campamento junto a la garganta del río Cataract; hubo personas fusiladas o empujadas por los acantilados, entre ellas mujeres y niños. Es una de las primeras masacres registradas de las guerras de frontera que acompañaron la expansión de las ovejas y las vacas por Australia."
+          },
+          "wiki": {
+            "en": "Appin massacre",
+            "es": ""
+          }
+        }
+      ]
+    },
+    {
+      "date": "1814-06",
+      "title": {
+        "en": "Sheep for the Highlands",
+        "es": "Ovejas para las Tierras Altas"
+      },
+      "text": {
+        "en": "Highland landlords cleared their tenants to make room for big Cheviot and Blackface flocks. In 1814 the homes of Strathnaver were burned, and whole glens emptied.",
+        "es": "Los terratenientes de las Tierras Altas expulsaron a sus arrendatarios para dejar sitio a grandes rebaños de Cheviot y Blackface. En 1814 se quemaron las casas de Strathnaver, y valles enteros se vaciaron."
+      },
+      "details": {
+        "en": "In the late 1700s southern sheep farmers offered Highland landlords far higher rents than the small tenants could pay. Hardy breeds from the Borders, the Blackface and the improved Cheviot, could winter on the hills, so glens where families had grown oats and kept black cattle were leased as sheep walks. In 1792, the Bliadhna nan Caorach or Year of the Sheep, tenants in Ross-shire rounded up the new flocks to drive them out of the county, until troops stopped them. On the vast Sutherland estates of the Countess of Sutherland, some 15,000 people were moved from the inland straths to crofts on the coast between 1807 and 1821. In June 1814 the factor Patrick Sellar, who had leased the land for his own sheep farm, cleared Strathnaver, burning houses; he was tried for culpable homicide in 1816 and acquitted. Many of the cleared families emigrated to Canada, Australia and New Zealand, where some became shepherds on new sheep runs.",
+        "es": "A fines del siglo XVIII, los criadores de ovejas del sur ofrecían a los terratenientes de las Tierras Altas rentas mucho más altas que las que podían pagar los pequeños arrendatarios. Razas resistentes de los Borders, la Blackface y la Cheviot mejorada, podían pasar el invierno en los cerros, así que los valles donde las familias cultivaban avena y criaban ganado negro se arrendaron como pastos de ovejas. En 1792, el Bliadhna nan Caorach o Año de las Ovejas, los arrendatarios de Ross-shire reunieron los nuevos rebaños para sacarlos del condado, hasta que las tropas los detuvieron. En las enormes fincas de la condesa de Sutherland, unas 15 000 personas fueron trasladadas de los valles del interior a pequeñas parcelas en la costa entre 1807 y 1821. En junio de 1814 el administrador Patrick Sellar, que había arrendado la tierra para su propia granja de ovejas, desalojó Strathnaver quemando casas; fue juzgado por homicidio culposo en 1816 y absuelto. Muchas familias desalojadas emigraron a Canadá, Australia y Nueva Zelanda, donde algunas se hicieron pastores en nuevas estancias ovejeras."
+      },
+      "camera": {
+        "lon": -3.8,
+        "lat": 57.0,
+        "zoom": 5.6
+      },
+      "moves": [
+        {
+          "side": "frontier",
+          "by": "land",
+          "icon": "🐑",
+          "label": {
+            "en": "Cheviots go north",
+            "es": "Las Cheviot van al norte"
+          },
+          "path": [[-2.2, 55.45], [-3.2, 56.0], [-3.9, 56.5], [-4.2, 57.4], [-4.35, 57.75], [-4.22, 58.38]]
+        }
+      ],
+      "places": [
+        {
+          "id": "cheviot",
+          "name": {
+            "en": "Cheviot",
+            "es": "Oveja Cheviot"
+          },
+          "at": [-2.2, 55.43],
+          "cat": "sheep",
+          "type": "breed",
+          "date": "1791",
+          "country": "GBR",
+          "place": {
+            "en": "The Cheviot Hills, on the border of England and Scotland",
+            "es": "Los montes Cheviot, en la frontera de Inglaterra y Escocia"
+          },
+          "text": {
+            "en": "A white-faced hill sheep of the Cheviot Hills, improved in the late 1700s and spread over the Highlands as the sheep of the Clearances.",
+            "es": "Una oveja de montaña de cara blanca de las colinas Cheviot, mejorada a fines del siglo XVIII y extendida por las Tierras Altas como la oveja de los Desalojos."
+          },
+          "details": {
+            "en": "Border farmers crossed their hill ewes with Leicester rams to make the Cheviot bigger and quicker to fatten, while keeping its hardiness and good wool, which gave its name to cheviot tweed. Sir John Sinclair's British Wool Society praised it in the 1790s as the most profitable sheep for the hills. A larger strain, the North Country Cheviot, was bred in Caithness and Sutherland on the land of the cleared tenants.",
+            "es": "Los granjeros de la frontera cruzaron sus ovejas de montaña con carneros Leicester para hacer la Cheviot más grande y precoz, conservando su rusticidad y su buena lana, que dio nombre al tweed cheviot. La Sociedad Británica de la Lana de sir John Sinclair la alabó en la década de 1790 como la oveja más rentable para los cerros. Una variedad más grande, la North Country Cheviot, se crió en Caithness y Sutherland, en la tierra de los arrendatarios desalojados."
+          },
+          "wiki": {
+            "en": "Cheviot sheep",
+            "es": ""
+          }
+        },
+        {
+          "id": "year-of-the-sheep-1792",
+          "name": {
+            "en": "The Year of the Sheep",
+            "es": "El Año de las Ovejas"
+          },
+          "at": [-4.35, 57.75],
+          "cat": "sheep",
+          "type": "event",
+          "date": "1792-08",
+          "country": "GBR",
+          "place": {
+            "en": "Strathrusdale and Easter Ross, Scotland",
+            "es": "Strathrusdale y Easter Ross, Escocia"
+          },
+          "text": {
+            "en": "In the summer of 1792, Bliadhna nan Caorach in Gaelic, Highland tenants in Ross-shire gathered thousands of the landlords' sheep to drive them south, until soldiers stopped them.",
+            "es": "En el verano de 1792, Bliadhna nan Caorach en gaélico, los arrendatarios de Ross-shire reunieron miles de ovejas de los terratenientes para arrearlas al sur, hasta que los soldados los detuvieron."
+          },
+          "details": {
+            "en": "After a meeting at a wedding in Strathrusdale, men from several glens rounded up the sheep that had replaced their cattle and began herding them towards the boundary of the county. The Black Watch regiment was sent; the drovers scattered, and a few leaders were tried and sentenced, though they escaped from jail. It was the only large organised resistance to the Clearances, and it failed.",
+            "es": "Tras reunirse en una boda en Strathrusdale, hombres de varios valles juntaron las ovejas que habían reemplazado a su ganado y empezaron a arrearlas hacia el límite del condado. Se envió al regimiento Black Watch; los arrieros se dispersaron, y unos pocos cabecillas fueron juzgados y condenados, aunque escaparon de la cárcel. Fue la única gran resistencia organizada a los Desalojos, y fracasó."
+          }
+        },
+        {
+          "id": "strathnaver-clearances",
+          "name": {
+            "en": "The Strathnaver clearances",
+            "es": "Los desalojos de Strathnaver"
+          },
+          "at": [-4.22, 58.38],
+          "cat": "sheep",
+          "type": "event",
+          "date": "1814-06",
+          "end": "1819",
+          "country": "GBR",
+          "place": {
+            "en": "Strathnaver, Sutherland, Scotland",
+            "es": "Strathnaver, Sutherland, Escocia"
+          },
+          "text": {
+            "en": "In 1814 and 1819 the people of Strathnaver were evicted and their houses burned to make way for sheep farms, the most notorious of the Highland Clearances.",
+            "es": "En 1814 y 1819 los habitantes de Strathnaver fueron desalojados y sus casas quemadas para dar paso a granjas de ovejas, el más tristemente famoso de los Desalojos de las Tierras Altas."
+          },
+          "details": {
+            "en": "Patrick Sellar, the Sutherland estate's factor, took the lease of Strathnaver himself and cleared it in June 1814; roofs were burned so people could not return, and an old woman, Margaret Mackay, died soon after being carried from her burning house. Sellar's acquittal in 1816 did not end the anger. A second clearance in 1819 emptied the rest of the strath. Ruined townships still dot the valley, and the story is told at the Strathnaver Museum in Bettyhill.",
+            "es": "Patrick Sellar, administrador de las fincas de Sutherland, tomó él mismo el arriendo de Strathnaver y lo desalojó en junio de 1814; se quemaban los techos para que la gente no pudiera volver, y una anciana, Margaret Mackay, murió poco después de ser sacada de su casa en llamas. La absolución de Sellar en 1816 no acabó con la indignación. Un segundo desalojo en 1819 vació el resto del valle. Ruinas de aldeas salpican todavía el valle, y la historia se cuenta en el Museo de Strathnaver, en Bettyhill."
+          },
+          "wiki": {
+            "en": "Highland Clearances",
+            "es": ""
+          }
+        }
+      ]
+    },
+    {
+      "date": "1882-05-24",
+      "title": {
+        "en": "Frozen meat from New Zealand",
+        "es": "Carne congelada de Nueva Zelanda"
+      },
+      "text": {
+        "en": "On 15 February 1882 the Dunedin sailed from Port Chalmers with about 5,000 frozen sheep carcasses. They reached London 98 days later in good condition, and New Zealand became Britain's farm.",
+        "es": "El 15 de febrero de 1882 el Dunedin zarpó de Port Chalmers con unas 5000 reses de oveja congeladas. Llegaron a Londres 98 días después en buen estado, y Nueva Zelanda se convirtió en la granja de Gran Bretaña."
+      },
+      "details": {
+        "en": "In the 1860s and 1870s New Zealand's sheep runs, carved from the tussock grasslands of Canterbury and Otago, much of them bought cheaply from Ngāi Tahu, grew wool for Britain; surplus sheep were boiled down for tallow. William Soltau Davidson of the New Zealand and Australian Land Company bet on refrigeration. The sailing ship Dunedin was fitted with a coal-fired Bell-Coleman freezing machine, and sheep were killed at the company's Totara Estate near Oamaru. The cargo, mostly mutton with some lamb, reached London on 24 May 1882 and sold at a good profit. Frozen meat changed what farmers bred: they wanted sheep that gave both wool and meat. James Little's Corriedale, crossing Merinos with Lincoln and Leicester rams, and the English Romney became the country's main breeds. By 1982 New Zealand had about 70 million sheep, some 22 for every person; today it has a third as many. The Dunedin herself vanished at sea in 1890.",
+        "es": "En las décadas de 1860 y 1870, las estancias ovejeras de Nueva Zelanda, abiertas en los pastizales de Canterbury y Otago, en buena parte compradas a bajo precio a los ngāi tahu, producían lana para Gran Bretaña; las ovejas sobrantes se hervían para sacar sebo. William Soltau Davidson, de la New Zealand and Australian Land Company, apostó por la refrigeración. Al velero Dunedin se le instaló una máquina congeladora Bell-Coleman a carbón, y las ovejas se faenaron en Totara Estate, la finca de la compañía cerca de Oamaru. La carga, sobre todo carne de oveja con algo de cordero, llegó a Londres el 24 de mayo de 1882 y se vendió con buena ganancia. La carne congelada cambió lo que criaban los granjeros: querían ovejas que dieran lana y carne. La Corriedale de James Little, que cruzaba merinas con carneros Lincoln y Leicester, y la Romney inglesa pasaron a ser las principales razas del país. En 1982 Nueva Zelanda tenía unos 70 millones de ovejas, unas 22 por habitante; hoy tiene un tercio. El propio Dunedin desapareció en el mar en 1890."
+      },
+      "camera": {
+        "lon": 171,
+        "lat": -44.5,
+        "zoom": 5.2
+      },
+      "moves": [
+        {
+          "side": "meat",
+          "by": "sea",
+          "icon": "⛵",
+          "label": {
+            "en": "The Dunedin's voyage, February to May 1882",
+            "es": "El viaje del Dunedin, de febrero a mayo de 1882"
+          },
+          "path": [[170.72, -45.8], [176.0, -48.0], [-170.0, -52.0], [-140.0, -56.0], [-100.0, -57.0], [-70.0, -57.5], [-60.0, -54.5], [-40.0, -35.0], [-25.0, -5.0], [-28.0, 20.0], [-15.0, 42.0], [-8.0, 48.0], [-4.0, 49.8], [-1.0, 50.2], [1.0, 50.65], [1.55, 51.05], [1.65, 51.45], [0.9, 51.52], [0.4, 51.46]]
+        }
+      ],
+      "places": [
+        {
+          "id": "dunedin-ship",
+          "name": {
+            "en": "The Dunedin",
+            "es": "El Dunedin"
+          },
+          "at": [170.62, -45.8167],
+          "cat": "sheep",
+          "type": "ship",
+          "date": "1882-02-15",
+          "end": "1882-05-24",
+          "country": "NZL",
+          "place": {
+            "en": "Port Chalmers, Otago, New Zealand, to London",
+            "es": "De Port Chalmers, Otago, Nueva Zelanda, a Londres"
+          },
+          "text": {
+            "en": "The sailing ship that carried the first cargo of frozen meat from New Zealand to Britain in 1882, opening a trade that remade the country's farming.",
+            "es": "El velero que llevó el primer cargamento de carne congelada de Nueva Zelanda a Gran Bretaña en 1882 y abrió un comercio que transformó la ganadería del país."
+          },
+          "details": {
+            "en": "The Dunedin was a three-masted ship of about 1,200 tons, built in Scotland in 1874 for the emigrant trade. For the 1882 voyage its hold was insulated and cooled by a steam-driven machine that blew chilled air over the carcasses. Sparks from the machine set the sails alight more than once, and the captain crawled into the frozen hold to fix the air ducts. Only one carcass was condemned in London. Steamers soon took over the trade.",
+            "es": "El Dunedin era un barco de tres palos de unas 1200 toneladas, construido en Escocia en 1874 para llevar emigrantes. Para el viaje de 1882 su bodega se aisló y se enfrió con una máquina de vapor que soplaba aire helado sobre las reses. Las chispas de la máquina incendiaron las velas más de una vez, y el capitán se metió a gatas en la bodega congelada para arreglar los conductos de aire. En Londres solo se rechazó una res. Pronto los vapores tomaron el comercio."
+          },
+          "wiki": {
+            "en": "Dunedin (1874 ship)",
+            "es": ""
+          }
+        },
+        {
+          "id": "totara-estate",
+          "name": {
+            "en": "Totara Estate",
+            "es": "Totara Estate"
+          },
+          "at": [170.927, -45.158],
+          "cat": "sheep",
+          "type": "site",
+          "date": "1882",
+          "country": "NZL",
+          "place": {
+            "en": "Near Oamaru, North Otago, New Zealand",
+            "es": "Cerca de Oamaru, Otago del Norte, Nueva Zelanda"
+          },
+          "text": {
+            "en": "The farm near Oamaru where the sheep for the Dunedin's cargo were killed and dressed in 1882, the birthplace of New Zealand's frozen meat industry. Its stone buildings are a museum.",
+            "es": "La granja cerca de Oamaru donde en 1882 se faenaron las ovejas del cargamento del Dunedin, cuna de la industria de la carne congelada de Nueva Zelanda. Sus edificios de piedra son un museo."
+          },
+          "details": {
+            "en": "Thomas Brydone, the company's manager in New Zealand, chose the estate's limestone buildings, near the railway to Port Chalmers, for the slaughter. Carcasses were cooled overnight, sewn into cotton bags and sent by train to the ship. Within a few years freezing works were built across the country, and towns grew around them. The surviving granary and stables are cared for by Heritage New Zealand.",
+            "es": "Thomas Brydone, gerente de la compañía en Nueva Zelanda, eligió los edificios de piedra caliza de la finca, cerca del ferrocarril a Port Chalmers, para la faena. Las reses se enfriaban durante la noche, se cosían en bolsas de algodón y se enviaban en tren al barco. En pocos años se construyeron frigoríficos por todo el país, y crecieron pueblos a su alrededor. El granero y los establos que se conservan están a cargo de Heritage New Zealand."
+          },
+          "wiki": {
+            "en": "Totara Estate",
+            "es": ""
+          }
+        },
+        {
+          "id": "corriedale",
+          "name": {
+            "en": "Corriedale",
+            "es": "Corriedale"
+          },
+          "at": [170.84, -45.17],
+          "cat": "sheep",
+          "type": "breed",
+          "date": "1868",
+          "country": "NZL",
+          "place": {
+            "en": "Corriedale estate, North Otago, New Zealand",
+            "es": "Finca Corriedale, Otago del Norte, Nueva Zelanda"
+          },
+          "text": {
+            "en": "A sheep for both wool and meat, bred from 1868 by James Little in North Otago by crossing Merino ewes with Lincoln and Leicester rams. It spread to Patagonia and around the world.",
+            "es": "Una oveja de lana y carne, criada desde 1868 por James Little en Otago del Norte al cruzar ovejas merinas con carneros Lincoln y Leicester. Se extendió a la Patagonia y a todo el mundo."
+          },
+          "details": {
+            "en": "James Little, a Scottish shepherd, managed the Corriedale estate and then bred his own flock, interbreeding the half-breds rather than going back to either parent until the type held true. Similar crosses were made in Australia. The Corriedale gives a medium wool and a good carcass, so it suited the frozen-meat era. It became a leading breed in Argentina, Uruguay and Chile, where it still grazes the steppes of Patagonia.",
+            "es": "James Little, un pastor escocés, administró la finca Corriedale y luego crió su propio rebaño, cruzando los mestizos entre sí en vez de volver a uno de los padres, hasta que el tipo se mantuvo. En Australia se hicieron cruces parecidos. La Corriedale da una lana mediana y una buena res, así que se adaptó a la era de la carne congelada. Pasó a ser una de las razas principales de Argentina, Uruguay y Chile, donde todavía pasta en las estepas de la Patagonia."
+          },
+          "wiki": {
+            "en": "Corriedale",
+            "es": ""
+          }
+        }
+      ]
+    },
+    {
+      "date": "1893",
+      "title": {
+        "en": "Sheep runs of Patagonia",
+        "es": "Las estancias ovejeras de la Patagonia"
+      },
+      "text": {
+        "en": "From 1877 sheep spread from the Strait of Magellan over Patagonia and Tierra del Fuego. Companies took the land, and the Selk'nam, who hunted the sheep, were hunted and killed.",
+        "es": "Desde 1877 las ovejas se extendieron desde el estrecho de Magallanes por la Patagonia y Tierra del Fuego. Las compañías se quedaron con la tierra, y los selk'nam, que cazaban las ovejas, fueron perseguidos y asesinados."
+      },
+      "details": {
+        "en": "In 1877 the governor of Magallanes, Diego Dublé Almeyda, had a few hundred sheep shipped from the Falkland Islands to Elizabeth Island in the Strait. They thrived on the windy steppe, and within twenty years Chile and Argentina had leased or sold millions of hectares to ranchers: Spanish, British, Croatian and Falkland Islanders, with Chilote workers and gauchos doing the herding and shearing. In 1893 the Sociedad Explotadora de Tierra del Fuego was founded on a concession of about a million hectares; with the Menéndez and Braun families it came to control most of the region's land and sheep. The Selk'nam (Ona) of Tierra del Fuego, perhaps 4,000 people in the 1880s, lived by hunting guanaco, which the sheep displaced. They treated the sheep as game; ranchers paid armed men to hunt them, by some accounts per head killed, and others were sent to the Salesian mission on Dawson Island, where many died of disease. By the early 1900s only a few hundred remained. Chile recognised the Selk'nam as an Indigenous people in 2023.",
+        "es": "En 1877 el gobernador de Magallanes, Diego Dublé Almeyda, hizo traer unos cientos de ovejas desde las islas Malvinas a la isla Isabel, en el estrecho. Prosperaron en la estepa ventosa, y en veinte años Chile y Argentina habían arrendado o vendido millones de hectáreas a estancieros españoles, británicos, croatas y malvinenses, con trabajadores chilotes y gauchos que arreaban y esquilaban. En 1893 se fundó la Sociedad Explotadora de Tierra del Fuego sobre una concesión de cerca de un millón de hectáreas; junto con las familias Menéndez y Braun llegó a controlar la mayor parte de la tierra y las ovejas de la región. Los selk'nam (onas) de Tierra del Fuego, quizá 4000 personas en la década de 1880, vivían de cazar guanacos, a los que las ovejas desplazaron. Trataban a las ovejas como presas; los estancieros pagaron a hombres armados para cazarlos, según algunos relatos por cabeza, y a otros los enviaron a la misión salesiana de isla Dawson, donde muchos murieron de enfermedades. A comienzos del siglo XX quedaban solo unos cientos. Chile reconoció a los selk'nam como pueblo indígena en 2023."
+      },
+      "camera": {
+        "lon": -69.5,
+        "lat": -53,
+        "zoom": 5.4
+      },
+      "moves": [
+        {
+          "side": "frontier",
+          "by": "sea",
+          "icon": "⛵",
+          "label": {
+            "en": "Falkland sheep to the Strait of Magellan, 1877",
+            "es": "Ovejas malvinenses al estrecho de Magallanes, 1877"
+          },
+          "path": [[-57.85, -51.69], [-58.5, -52.7], [-66.0, -52.6], [-68.35, -52.5], [-69.4, -52.5], [-70.0, -52.7], [-70.73, -52.88]]
+        }
+      ],
+      "places": [
+        {
+          "id": "isabel-island-sheep-1877",
+          "name": {
+            "en": "The first sheep of the Strait",
+            "es": "Las primeras ovejas del estrecho"
+          },
+          "at": [-70.73, -52.88],
+          "cat": "sheep",
+          "type": "event",
+          "date": "1877",
+          "country": "CHL",
+          "place": {
+            "en": "Isabel (Elizabeth) Island, Strait of Magellan, Chile",
+            "es": "Isla Isabel, estrecho de Magallanes, Chile"
+          },
+          "text": {
+            "en": "In 1877 a few hundred sheep from the Falkland Islands were landed on Isabel Island near Punta Arenas. Their success started the sheep boom of southern Patagonia.",
+            "es": "En 1877 se desembarcaron en la isla Isabel, cerca de Punta Arenas, unos cientos de ovejas de las islas Malvinas. Su éxito desató el auge ovejero del sur de la Patagonia."
+          },
+          "details": {
+            "en": "Punta Arenas had been a small penal colony. The governor gave the sheep to a British settler, Henry Reynard, to look after on the island, safe from pumas. Within a few years settlers were taking flocks to the mainland, and the town became the port for wool, tallow and hides, with mansions built by the wool barons. The steppe was soon overgrazed in many places, and the native guanaco herds shrank.",
+            "es": "Punta Arenas había sido una pequeña colonia penal. El gobernador entregó las ovejas a un colono británico, Henry Reynard, para que las cuidara en la isla, a salvo de los pumas. En pocos años los colonos llevaban rebaños al continente, y la ciudad se volvió el puerto de la lana, el sebo y los cueros, con mansiones levantadas por los barones de la lana. La estepa pronto quedó sobrepastoreada en muchos lugares, y las manadas de guanacos se redujeron."
+          }
+        },
+        {
+          "id": "sociedad-explotadora",
+          "name": {
+            "en": "The Sociedad Explotadora de Tierra del Fuego",
+            "es": "La Sociedad Explotadora de Tierra del Fuego"
+          },
+          "at": [-70.9089, -53.1625],
+          "cat": "sheep",
+          "type": "institution",
+          "date": "1893",
+          "country": "CHL",
+          "place": {
+            "en": "Punta Arenas, Magallanes Region, Chile",
+            "es": "Punta Arenas, región de Magallanes, Chile"
+          },
+          "text": {
+            "en": "The sheep-ranching company founded in 1893 on a government concession of about a million hectares in Tierra del Fuego. It grew into one of the biggest sheep enterprises in the world.",
+            "es": "La compañía ovejera fundada en 1893 sobre una concesión estatal de cerca de un millón de hectáreas en Tierra del Fuego. Llegó a ser una de las mayores empresas ovejeras del mundo."
+          },
+          "details": {
+            "en": "The concession had been granted in 1890 to José Nogueira, and after his death the company was set up by his widow Sara Braun, her brother Mauricio Braun and partners. With estancias on both sides of the Strait and in Argentina, it ran well over a million sheep at its peak and exported wool and frozen meat. Its estancias were among the places where the Selk'nam were driven off and killed. Chile's land reform broke up its holdings in the late 1960s and 1970s.",
+            "es": "La concesión se había otorgado en 1890 a José Nogueira, y tras su muerte la compañía la formaron su viuda Sara Braun, el hermano de ella, Mauricio Braun, y otros socios. Con estancias a ambos lados del estrecho y en Argentina, llegó a tener bastante más de un millón de ovejas en su apogeo y exportaba lana y carne congelada. Sus estancias estuvieron entre los lugares de donde los selk'nam fueron expulsados y asesinados. La reforma agraria chilena desarmó sus propiedades a fines de los años sesenta y en los setenta."
+          },
+          "wiki": {
+            "en": "Sociedad Explotadora de Tierra del Fuego",
+            "es": "Sociedad Explotadora de Tierra del Fuego"
+          }
+        },
+        {
+          "id": "selknam-genocide",
+          "name": {
+            "en": "The Selk'nam genocide",
+            "es": "El genocidio selk'nam"
+          },
+          "at": [-68.8, -53.8],
+          "cat": "sheep",
+          "type": "event",
+          "date": "1884",
+          "end": "1910",
+          "place": {
+            "en": "Isla Grande de Tierra del Fuego, Chile and Argentina",
+            "es": "Isla Grande de Tierra del Fuego, Chile y Argentina"
+          },
+          "wiki": { "en": "Julius Popper", "es": "Genocidio selknam" },
+          "text": {
+            "en": "The killing and removal of the Selk'nam of Tierra del Fuego from the 1880s to the 1910s, as gold miners and sheep ranchers took their land. Their numbers fell from about 4,000 to a few hundred.",
+            "es": "La matanza y el desplazamiento de los selk'nam de Tierra del Fuego entre la década de 1880 y la de 1910, cuando buscadores de oro y estancieros les quitaron la tierra. Pasaron de unas 4000 personas a unos pocos cientos."
+          },
+          "details": {
+            "en": "Gold prospectors such as Julius Popper and the men hired by sheep companies hunted Selk'nam families who took sheep from the new estancias, which stood on their hunting grounds. Survivors were taken to missions on Dawson Island and at Río Grande, where measles and tuberculosis killed most of them. A few families lived on at the Bridges family's estancia at Viamonte, on the Argentine side, and elsewhere. Their descendants have revived the Selk'nam name, and their story is now taught as a genocide.",
+            "es": "Buscadores de oro como Julius Popper y los hombres contratados por las compañías ovejeras persiguieron a las familias selk'nam que tomaban ovejas de las nuevas estancias, levantadas en sus territorios de caza. Los sobrevivientes fueron llevados a misiones en isla Dawson y en Río Grande, donde el sarampión y la tuberculosis mataron a la mayoría. Unas pocas familias sobrevivieron en la estancia Viamonte de la familia Bridges, del lado argentino, y en otros lugares. Sus descendientes han revivido el nombre selk'nam, y su historia se enseña hoy como un genocidio."
+          }
+        }
+      ]
+    },
+    {
+      "date": "1907-09-24",
+      "title": {
+        "en": "Karakul lambs for fur",
+        "es": "Corderos karakul para pieles"
+      },
+      "text": {
+        "en": "On 24 September 1907 twelve Karakul sheep from Central Asia landed at Swakopmund in German South West Africa. Their newborn lambs' curly pelts, sold as Persian lamb, made fortunes.",
+        "es": "El 24 de septiembre de 1907 doce ovejas karakul de Asia Central llegaron a Swakopmund, en el África del Sudoeste alemana. Las pieles rizadas de sus corderos recién nacidos, vendidas como astracán, hicieron fortunas."
+      },
+      "details": {
+        "en": "The Karakul is a fat-tailed sheep of the Bukhara oasis, in today's Uzbekistan. Its lambs are born with tight, glossy black curls that open out within days, so for the fur trade they are killed a day or two after birth; the pelts were sold as karakul, astrakhan or Persian lamb, a luxury in Europe and Russia. German colonial officials brought the breed to South West Africa (now Namibia) as an experiment for the dry south, at the height of the genocide of the Herero and Nama peoples, whose land and cattle the colony had seized. The sheep did well on desert scrub, and white farmers built a trade around them; after 1960 the pelts were sold as Swakara, from 'South West Africa Karakul'. Numbers in Namibia and South Africa peaked at more than five million in 1979, before campaigns against fur and changing fashion brought the market down.",
+        "es": "La karakul es una oveja de cola gorda del oasis de Bujará, en el actual Uzbekistán. Sus corderos nacen con rizos negros, apretados y brillantes que se abren en pocos días, así que para la peletería se los mata uno o dos días después de nacer; las pieles se vendían como karakul, astracán o cordero persa, un lujo en Europa y Rusia. Los funcionarios coloniales alemanes llevaron la raza al África del Sudoeste (hoy Namibia) como experimento para el sur seco, en pleno genocidio de los pueblos herero y nama, cuyas tierras y ganado había tomado la colonia. Las ovejas se adaptaron bien a los matorrales del desierto, y los granjeros blancos montaron un comercio en torno a ellas; después de 1960 las pieles se vendieron como Swakara, de «South West Africa Karakul». En Namibia y Sudáfrica llegaron a más de cinco millones en 1979, antes de que las campañas contra las pieles y los cambios de la moda hundieran el mercado."
+      },
+      "camera": {
+        "lon": 40,
+        "lat": 10,
+        "zoom": 2.2
+      },
+      "places": [
+        {
+          "id": "karakul",
+          "name": {
+            "en": "Karakul",
+            "es": "Karakul"
+          },
+          "at": [63.83, 39.5],
+          "cat": "sheep",
+          "type": "breed",
+          "date": "1700",
+          "country": "UZB",
+          "place": {
+            "en": "The oasis of Qorakoʻl, near Bukhara, Uzbekistan",
+            "es": "El oasis de Qorakoʻl, cerca de Bujará, Uzbekistán"
+          },
+          "text": {
+            "en": "A fat-tailed sheep of the Bukhara oasis, named after the town of Qorakoʻl. Its newborn lambs' curly black pelts are the fur called karakul, astrakhan or Persian lamb.",
+            "es": "Una oveja de cola gorda del oasis de Bujará, llamada así por el pueblo de Qorakoʻl. Las pieles negras y rizadas de sus corderos recién nacidos son la piel llamada karakul, astracán o cordero persa."
+          },
+          "details": {
+            "en": "Breeders sometimes claim the Karakul is the oldest sheep breed in the world; that is legend, but its pelts were traded across Central Asia and to Persia and Russia for centuries. The fat tail stores energy for lean seasons in the desert. Karakul lamb hats were worn across Central Asia and Afghanistan. Besides Uzbekistan and Namibia, the breed is kept in Afghanistan, Turkmenistan and Kazakhstan, and its wool is used for carpets and felt.",
+            "es": "Los criadores a veces dicen que la karakul es la raza de oveja más antigua del mundo; es una leyenda, pero sus pieles se comerciaron durante siglos por Asia Central y hacia Persia y Rusia. La cola gorda guarda energía para las temporadas de escasez en el desierto. Los gorros de piel de karakul se llevaban en toda Asia Central y Afganistán. Además de en Uzbekistán y Namibia, la raza se cría en Afganistán, Turkmenistán y Kazajistán, y su lana se usa para alfombras y fieltro."
+          },
+          "wiki": {
+            "en": "Karakul sheep",
+            "es": "Caracul (oveja)"
+          }
+        },
+        {
+          "id": "karakul-to-namibia-1907",
+          "name": {
+            "en": "Karakul sheep reach South West Africa",
+            "es": "Las karakul llegan al África del Sudoeste"
+          },
+          "at": [14.5272, -22.6784],
+          "cat": "sheep",
+          "type": "event",
+          "date": "1907-09-24",
+          "country": "NAM",
+          "place": {
+            "en": "Swakopmund, Namibia",
+            "es": "Swakopmund, Namibia"
+          },
+          "text": {
+            "en": "On 24 September 1907 the first twelve Karakul sheep, imported by the German government, came ashore at Swakopmund. Namibia's Swakara pelt trade grew from them.",
+            "es": "El 24 de septiembre de 1907 las primeras doce ovejas karakul, importadas por el gobierno alemán, desembarcaron en Swakopmund. El comercio de pieles Swakara de Namibia nació de ellas."
+          },
+          "details": {
+            "en": "The fur traders of Leipzig, then the centre of the world fur trade, hoped for a colonial supply of pelts, and colonial officials wanted farming for land taken in the war of 1904–1908. More Karakuls followed, and government studs crossed the rams with local fat-tailed ewes. After South Africa took over the territory in 1915, the industry grew on large white-owned farms in the south, worked by Nama and other Black herders. Namibia still produces Swakara pelts, now in much smaller numbers.",
+            "es": "Los peleteros de Leipzig, entonces el centro del comercio mundial de pieles, esperaban una fuente colonial de pieles, y los funcionarios coloniales querían cultivar las tierras tomadas en la guerra de 1904–1908. Llegaron más karakul, y los criaderos del gobierno cruzaron los carneros con ovejas locales de cola gorda. Cuando Sudáfrica se hizo con el territorio en 1915, la industria creció en grandes granjas de dueños blancos del sur, trabajadas por pastores nama y otros pastores negros. Namibia todavía produce pieles Swakara, hoy en cantidades mucho menores."
+          }
+        },
+        {
+          "id": "herero-and-nama-genocide",
+          "name": {
+            "en": "The Herero and Nama genocide",
+            "es": "El genocidio herero y nama"
+          },
+          "at": [17.25, -20.52],
+          "cat": "sheep",
+          "type": "event",
+          "date": "1904",
+          "end": "1908",
+          "country": "NAM",
+          "place": {
+            "en": "Waterberg and across central and southern Namibia",
+            "es": "Waterberg y todo el centro y el sur de Namibia"
+          },
+          "text": {
+            "en": "Germany's war of extermination against the Herero and Nama, 1904–1908, which killed most of the Herero and about half of the Nama and took their land and herds for settlers.",
+            "es": "La guerra de exterminio de Alemania contra los herero y los nama, de 1904 a 1908, que mató a la mayoría de los herero y a cerca de la mitad de los nama y les quitó tierras y rebaños para los colonos."
+          },
+          "details": {
+            "en": "The Herero were cattle herders whose pastures settlers were taking. After they rose in 1904, General Lothar von Trotha drove them into the Omaheke desert after the battle of Waterberg and ordered that any Herero found in German territory be shot. Survivors and Nama prisoners died in concentration camps such as Shark Island. Their land was confiscated, and Herero and Nama were forbidden to own cattle. In 2021 Germany acknowledged the killings as genocide.",
+            "es": "Los herero eran pastores de ganado cuyas tierras estaban tomando los colonos. Tras su levantamiento de 1904, el general Lothar von Trotha los empujó al desierto de Omaheke después de la batalla de Waterberg y ordenó fusilar a todo herero que se encontrara en territorio alemán. Los sobrevivientes y los prisioneros nama murieron en campos de concentración como el de la isla Shark. Sus tierras fueron confiscadas, y se prohibió a herero y nama tener ganado. En 2021 Alemania reconoció las matanzas como genocidio."
+          },
+          "wiki": {
+            "en": "Herero and Nama genocide",
+            "es": ""
+          }
+        }
+      ]
+    },
+    {
+      "date": "2018-10-01",
+      "title": {
+        "en": "Wool's fall and mulesing",
+        "es": "Caída de la lana y mulesing"
+      },
+      "text": {
+        "en": "Nylon and polyester pushed wool aside, and in 1991 Australia's wool floor price collapsed with 4.7 million bales unsold. In 2018 New Zealand banned mulesing, cutting skin from lambs against flies.",
+        "es": "El nailon y el poliéster desplazaron a la lana, y en 1991 el precio mínimo australiano se derrumbó con 4,7 millones de fardos sin vender. En 2018 Nueva Zelanda prohibió el mulesing, cortar piel a los corderos contra las moscas."
+      },
+      "details": {
+        "en": "Synthetic fibres arrived in a rush: nylon in 1935, polyester in 1941, acrylic soon after. They were cheap, easy to wash and endlessly copied wool's look. The wool countries fought back with research and marketing, launching the Woolmark logo in 1964. Australia's Wool Corporation bought up wool to hold a minimum price, but in February 1991 the scheme collapsed with a stockpile of 4.7 million bales, and millions of sheep were shot as prices crashed. Australia's flock, 180 million in 1970, is now well under 80 million, and wool makes up about 1% of the world's textile fibres. Another debate turned on the Merino's wrinkled skin, bred for extra wool: in damp, dirty wrinkles blowflies lay eggs, and maggots eat the living sheep. In the late 1920s the South Australian farmer John Mules devised mulesing, cutting strips of skin from around a lamb's tail, long done without pain relief. Campaigns from 2004 led retailers to shun mulesed wool. New Zealand banned the practice from 1 October 2018; Australian breeders are turning to plain-skinned, fly-resistant sheep. The most famous sheep of these years, Dolly, cloned in Scotland in 1996, belongs to another story.",
+        "es": "Las fibras sintéticas llegaron de golpe: el nailon en 1935, el poliéster en 1941 y el acrílico poco después. Eran baratas, fáciles de lavar y copiaban una y otra vez el aspecto de la lana. Los países laneros respondieron con investigación y publicidad, y en 1964 lanzaron el logotipo Woolmark. La Corporación Australiana de la Lana compraba lana para sostener un precio mínimo, pero en febrero de 1991 el sistema se derrumbó con 4,7 millones de fardos almacenados, y millones de ovejas fueron sacrificadas a tiros cuando los precios se hundieron. El rebaño australiano, de 180 millones en 1970, hoy está muy por debajo de 80 millones, y la lana es cerca del 1 % de las fibras textiles del mundo. Otro debate giró en torno a la piel arrugada de la merina, criada para dar más lana: en los pliegues húmedos y sucios las moscas ponen huevos, y las larvas se comen a la oveja viva. A fines de la década de 1920 el granjero de Australia Meridional John Mules ideó el mulesing, cortar tiras de piel alrededor de la cola del cordero, durante mucho tiempo sin alivio del dolor. Campañas desde 2004 llevaron a tiendas y marcas a rechazar la lana con mulesing. Nueva Zelanda prohibió la práctica desde el 1 de octubre de 2018; los criadores australianos se vuelcan a ovejas de piel lisa y resistentes a las moscas. La oveja más famosa de estos años, Dolly, clonada en Escocia en 1996, pertenece a otra historia."
+      },
+      "camera": {
+        "lon": 160,
+        "lat": -36,
+        "zoom": 3.2
+      },
+      "places": [
+        {
+          "id": "nylon",
+          "name": {
+            "en": "Nylon",
+            "es": "Nailon"
+          },
+          "at": [-75.5757, 39.7782],
+          "cat": "sheep",
+          "type": "invention",
+          "date": "1935-02-28",
+          "by": {
+            "en": "Wallace Carothers and the DuPont team",
+            "es": "Wallace Carothers y el equipo de DuPont"
+          },
+          "country": "USA",
+          "place": {
+            "en": "DuPont Experimental Station, Wilmington, Delaware, United States",
+            "es": "Estación Experimental de DuPont, Wilmington, Delaware, Estados Unidos"
+          },
+          "text": {
+            "en": "The first fully synthetic fibre, made at DuPont in 1935 and sold as stockings from 1940. With polyester and acrylic, it began wool's long retreat.",
+            "es": "La primera fibra totalmente sintética, creada en DuPont en 1935 y vendida como medias desde 1940. Con el poliéster y el acrílico, inició el largo retroceso de la lana."
+          },
+          "details": {
+            "en": "Wallace Carothers's team drew nylon from a polymer made from coal, air and water, as the advertising put it. It went first into toothbrushes and stockings, then into parachutes in the Second World War. After the war, nylon, polyester (first made in Manchester in 1941) and acrylic flooded into carpets, jumpers, suits and blankets, markets that wool had owned. Synthetics now make up most of the world's fibre, and wool a small, luxury share.",
+            "es": "El equipo de Wallace Carothers obtuvo el nailon de un polímero hecho, como decía la publicidad, de carbón, aire y agua. Primero se usó en cepillos de dientes y medias, luego en paracaídas durante la Segunda Guerra Mundial. Después de la guerra, el nailon, el poliéster (fabricado por primera vez en Mánchester en 1941) y el acrílico inundaron las alfombras, los suéteres, los trajes y las frazadas, mercados que habían sido de la lana. Hoy las sintéticas son la mayor parte de las fibras del mundo, y la lana una pequeña parte de lujo."
+          },
+          "wiki": {
+            "en": "Nylon",
+            "es": "Nailon"
+          }
+        },
+        {
+          "id": "woolmark",
+          "name": {
+            "en": "The Woolmark",
+            "es": "El sello Woolmark"
+          },
+          "at": [-0.1276, 51.5072],
+          "cat": "sheep",
+          "type": "institution",
+          "date": "1964",
+          "country": "GBR",
+          "place": {
+            "en": "International Wool Secretariat, London",
+            "es": "Secretariado Internacional de la Lana, Londres"
+          },
+          "text": {
+            "en": "The wool-quality logo launched in 1964 by the International Wool Secretariat, funded by the wool growers of Australia, New Zealand and South Africa to fight the synthetics.",
+            "es": "El logotipo de calidad de la lana lanzado en 1964 por el Secretariado Internacional de la Lana, financiado por los productores de Australia, Nueva Zelanda y Sudáfrica para pelear contra las sintéticas."
+          },
+          "details": {
+            "en": "The Secretariat, set up in 1937, ran research labs and advertising to keep wool in fashion. Its logo, a loop like a skein of yarn designed by the Italian artist Francesco Saroglia, was stamped on garments of pure new wool, and became one of the best-known trademarks in the world. Wool researchers also made machine-washable and shrink-resistant wool. The trademark now belongs to the Woolmark Company, owned by Australian woolgrowers.",
+            "es": "El Secretariado, creado en 1937, tenía laboratorios de investigación y campañas publicitarias para mantener la lana de moda. Su logotipo, un lazo como una madeja de hilo diseñado por el artista italiano Francesco Saroglia, se estampaba en las prendas de lana virgen, y se volvió una de las marcas más conocidas del mundo. Los investigadores de la lana también crearon lana lavable a máquina e inencogible. La marca pertenece hoy a la Woolmark Company, propiedad de los productores australianos."
+          },
+          "wiki": {
+            "en": "Woolmark",
+            "es": ""
+          }
+        },
+        {
+          "id": "wool-stockpile-1991",
+          "name": {
+            "en": "The wool mountain",
+            "es": "La montaña de lana"
+          },
+          "at": [144.9631, -37.8136],
+          "cat": "sheep",
+          "type": "event",
+          "date": "1991-02-11",
+          "country": "AUS",
+          "place": {
+            "en": "Australian Wool Corporation, Melbourne, Australia",
+            "es": "Corporación Australiana de la Lana, Melbourne, Australia"
+          },
+          "text": {
+            "en": "On 11 February 1991 Australia abandoned its wool reserve price, with 4.7 million bales unsold in store. Prices halved and the country's flock began a long fall.",
+            "es": "El 11 de febrero de 1991 Australia abandonó su precio de reserva de la lana, con 4,7 millones de fardos sin vender en depósito. Los precios cayeron a la mitad y el rebaño del país empezó una larga caída."
+          },
+          "details": {
+            "en": "From 1974 the Australian Wool Corporation bought any wool offered below a floor price. In the late 1980s it raised the floor sharply, growers produced record clips, and buyers, above all in China and the Soviet Union, stopped buying. The stockpile took until 2001 to sell. In the crash, farmers shot and buried sheep they could not sell, and many turned to cattle, cropping or meat sheep.",
+            "es": "Desde 1974 la Corporación Australiana de la Lana compraba toda la lana que se ofreciera por debajo de un precio mínimo. A fines de los años ochenta subió mucho ese mínimo, los productores lograron esquilas récord y los compradores, sobre todo China y la Unión Soviética, dejaron de comprar. Vender lo almacenado llevó hasta 2001. En el derrumbe, los granjeros mataron a tiros y enterraron ovejas que no podían vender, y muchos se pasaron a las vacas, la agricultura o las ovejas de carne."
+          }
+        },
+        {
+          "id": "mulesing",
+          "name": {
+            "en": "Mulesing",
+            "es": "Mulesing"
+          },
+          "at": [138.6, -34.9],
+          "cat": "sheep",
+          "type": "invention",
+          "date": "1929",
+          "by": {
+            "en": "John Mules",
+            "es": "John Mules"
+          },
+          "country": "AUS",
+          "place": {
+            "en": "South Australia",
+            "es": "Australia Meridional"
+          },
+          "text": {
+            "en": "The removal of wrinkled skin from around a Merino lamb's tail to prevent flystrike, devised by John Mules in the late 1920s. Long done without pain relief, it was banned in New Zealand in 2018.",
+            "es": "Cortar la piel arrugada de la cola del cordero merino para evitar la miasis, método ideado por John Mules a fines de la década de 1920. Hecho mucho tiempo sin calmar el dolor, se prohibió en Nueva Zelanda en 2018."
+          },
+          "details": {
+            "en": "Mules noticed that a ewe he had cut by accident while shearing was not struck by flies once the wound healed into smooth skin. Scientists tested the method in the 1930s and it spread across Australia. Flystrike is a real torment, and many farmers saw mulesing as the lesser evil. From 2004 animal-welfare campaigns and retailers' boycotts pushed the industry towards pain relief, breeding plain-bodied sheep and other methods. Victoria made pain relief compulsory from 2020.",
+            "es": "Mules notó que una oveja que había cortado sin querer al esquilarla dejó de ser atacada por las moscas cuando la herida cicatrizó en piel lisa. Los científicos probaron el método en los años treinta y se extendió por Australia. La miasis es un tormento real, y muchos granjeros vieron el mulesing como el mal menor. Desde 2004 las campañas por el bienestar animal y los boicots de las tiendas empujaron a la industria hacia el alivio del dolor, la cría de ovejas de piel lisa y otros métodos. Victoria hizo obligatorio el alivio del dolor desde 2020."
+          },
+          "wiki": {
+            "en": "Mulesing",
+            "es": ""
+          }
+        }
+      ]
+    }
+  ],
+  "outcome": {
+    "en": "There are more than a billion sheep in the world today, most in China, India, Australia and Africa, and wool built much of the wealth of Mesopotamia, Castile, England, Australia and New Zealand. The Merino, carried from Spain to every sheep country, became the most widespread breed, while synthetics turned wool into a small, luxury fibre and meat became the main reason to keep sheep. The trade's costs, from enclosed commons and cleared glens to the Aboriginal, Selk'nam, Herero and Nama peoples who lost their lands, are part of its history.",
+    "es": "Hoy hay más de mil millones de ovejas en el mundo, la mayoría en China, India, Australia y África, y la lana levantó buena parte de la riqueza de Mesopotamia, Castilla, Inglaterra, Australia y Nueva Zelanda. La merina, llevada de España a todos los países ovejeros, se convirtió en la raza más difundida, mientras que las sintéticas hicieron de la lana una fibra pequeña y de lujo y la carne pasó a ser la razón principal para criar ovejas. Los costos del comercio, desde los comunales cercados y los valles desalojados hasta los pueblos aborígenes, selk'nam, herero y nama que perdieron sus tierras, son parte de su historia."
+  },
+  "sources": [
+    {
+      "title": "Chessa et al., Revealing the history of sheep domestication using retrovirus integrations, Science (2009)",
+      "url": "https://www.science.org/doi/10.1126/science.1170587"
+    },
+    {
+      "title": "British Museum: the Uruk Trough",
+      "url": "https://www.britishmuseum.org/collection/object/W_1928-0110-1"
+    },
+    {
+      "title": "Columella, De re rustica, Book VII (LacusCurtius)",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Columella/de_Re_Rustica/7*.html"
+    },
+    {
+      "title": "Varro, Rerum rusticarum libri III, Book II (LacusCurtius)",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Varro/de_Re_Rustica/2*.html"
+    },
+    {
+      "title": "Mesta (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mesta"
+    },
+    {
+      "title": "English Heritage and UNESCO: Studley Royal Park including the Ruins of Fountains Abbey",
+      "url": "https://whc.unesco.org/en/list/372"
+    },
+    {
+      "title": "UK Parliament: the Woolsack",
+      "url": "https://www.parliament.uk/site-information/glossary/woolsack/"
+    },
+    {
+      "title": "Thomas More, Utopia (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/2130"
+    },
+    {
+      "title": "Navajo-Churro Sheep Association",
+      "url": "https://navajo-churrosheep.com/"
+    },
+    {
+      "title": "Bergerie nationale de Rambouillet: the Merino flock",
+      "url": "https://www.bergerie-nationale.fr/"
+    },
+    {
+      "title": "Australian Dictionary of Biography: John Macarthur",
+      "url": "https://adb.anu.edu.au/biography/macarthur-john-2390"
+    },
+    {
+      "title": "Australian Dictionary of Biography: Elizabeth Macarthur",
+      "url": "https://adb.anu.edu.au/biography/macarthur-elizabeth-2387"
+    },
+    {
+      "title": "Highland Clearances (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Highland_Clearances"
+    },
+    {
+      "title": "Heritage New Zealand: Totara Estate",
+      "url": "https://www.heritage.org.nz/places/places-to-visit/otago-region/totara-estate"
+    },
+    {
+      "title": "Te Ara, the Encyclopedia of New Zealand: Sheep farming",
+      "url": "https://teara.govt.nz/en/sheep-farming"
+    },
+    {
+      "title": "Memoria Chilena: la ganadería ovina en Magallanes",
+      "url": "https://www.memoriachilena.gob.cl/602/w3-article-598945.html"
+    },
+    {
+      "title": "Selk'nam genocide (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Selk%27nam_genocide"
+    },
+    {
+      "title": "The Namibian: Karakul, the oldest sheep breed (the 1907 import)",
+      "url": "https://www.namibian.com.na/karakul-the-oldest-sheep-breed"
+    },
+    {
+      "title": "Mulesing (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mulesing"
+    }
+  ]
+}

@@ -226,6 +226,8 @@ function activeRow(app: App, inst: LayerInstance): HTMLElement {
     h('div', { class: 'arow-opacity' }, h('span', { class: 'small muted' }, t('opacity')),
       slider(inst.opacity, 0.1, 1, 0.05, (v) => app.setOpacity(d.id, v), t('opacity'))));
   for (const o of d.options ?? []) {
+    // An option for a past date only (the political map's "At a past date") is left out today (v0.79.0).
+    if (app.renderer.whenShown == null && d.then?.only?.includes(o.id)) continue;
     if (o.type === 'select') {
       const sel = h('select', { class: 'select' }) as HTMLSelectElement;
       fillSelect(sel, o.choices.map((c) => ({ value: c.value, label: `${c.icon ? c.icon + ' ' : ''}${tx(c.label)}`, group: c.group ? tx(c.group) : undefined })));

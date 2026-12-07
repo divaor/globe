@@ -1,4 +1,4 @@
-// The breeds atlas (v0.77.0; horses and pack animals v0.78.0): what the breeds filters, their quizzes and the Pin it
+// The breeds atlas (v0.77.0; horses and pack animals v0.78.0; farm animals v0.79.0): what the breeds filters, their quizzes and the Pin it
 // packs share. The data is public/data/breeds-atlas/<animal>.json, made by scripts/data/breeds-atlas/build-atlas.mjs
 // (its README has the long names of the fields).
 import { L, fmtNumber, tx } from '../app/i18n';
@@ -53,8 +53,49 @@ export const PACK_GROUPS: BreedGroup[] = [
   { value: 'alpaca', icon: '🧶', color: '#ec407a', label: { en: 'Alpacas', es: 'Alpacas' } },
   { value: 'reindeer', icon: '🦌', color: '#29b6f6', label: { en: 'Reindeer', es: 'Renos' } },
 ];
+/** The groups of cattle breeds (v0.79.0), with the zebu, the yak and the water buffalo. */
+export const CATTLE_GROUPS: BreedGroup[] = [
+  { value: 'dairy', icon: '🥛', color: '#29b6f6', label: { en: 'Dairy cattle', es: 'Vacas lecheras' } },
+  { value: 'beef', icon: '🥩', color: '#c62828', label: { en: 'Beef cattle', es: 'Ganado de carne' } },
+  { value: 'dual', icon: '🌾', color: '#8d6e63', label: { en: 'Dual-purpose and draught cattle', es: 'Ganado de doble propósito y de tiro' } },
+  { value: 'heritage', icon: '🏔️', color: '#43a047', label: { en: 'Hill, island and heritage cattle', es: 'Ganado de montaña, de islas y razas antiguas' } },
+  { value: 'fighting', icon: '🐂', color: '#212121', label: { en: 'Fighting and festival cattle', es: 'Toros de lidia y de fiesta' } },
+  { value: 'criollo', icon: '🤠', color: '#fbc02d', label: { en: 'Criollo cattle and longhorns', es: 'Ganado criollo y cuernilargo' } },
+  { value: 'zebu', icon: '🐄', color: '#ef6c00', label: { en: 'Zebu, the humped cattle', es: 'Cebúes, el ganado con giba' } },
+  { value: 'sanga', icon: '🌍', color: '#7b1fa2', label: { en: 'African cattle', es: 'Ganado africano' } },
+  { value: 'yak', icon: '❄️', color: '#5c6bc0', label: { en: 'Yaks', es: 'Yaks' } },
+  { value: 'buffalo', icon: '🐃', color: '#455a64', label: { en: 'Water buffalo', es: 'Búfalos de agua' } },
+  { value: 'wild', icon: '🦬', color: '#9e9d24', label: { en: 'Tamed wild cattle and the aurochs', es: 'Bovinos salvajes amansados y el uro' } },
+];
+/** The groups of sheep and goat breeds (v0.79.0). */
+export const SHEEP_GROUPS: BreedGroup[] = [
+  { value: 'finewool', icon: '🧶', color: '#fbc02d', label: { en: 'Merinos and fine-wool sheep', es: 'Merinos y ovejas de lana fina' } },
+  { value: 'longwool', icon: '〰️', color: '#ec407a', label: { en: 'Longwool sheep', es: 'Ovejas de lana larga' } },
+  { value: 'meat', icon: '🍖', color: '#c62828', label: { en: 'Meat and Down sheep', es: 'Ovejas de carne' } },
+  { value: 'hill', icon: '🏔️', color: '#43a047', label: { en: 'Hill and mountain sheep', es: 'Ovejas de montaña' } },
+  { value: 'primitive', icon: '🏝️', color: '#8d6e63', label: { en: 'Primitive and island sheep', es: 'Ovejas primitivas y de islas' } },
+  { value: 'fattail', icon: '🏜️', color: '#ef6c00', label: { en: 'Fat-tailed sheep', es: 'Ovejas de cola gorda' } },
+  { value: 'dairysheep', icon: '🧀', color: '#29b6f6', label: { en: 'Dairy sheep', es: 'Ovejas lecheras' } },
+  { value: 'hair', icon: '☀️', color: '#9e9d24', label: { en: 'Hair sheep', es: 'Ovejas de pelo' } },
+  { value: 'dairygoat', icon: '🥛', color: '#5c6bc0', label: { en: 'Dairy goats', es: 'Cabras lecheras' } },
+  { value: 'meatgoat', icon: '🐐', color: '#7b1fa2', label: { en: 'Meat and village goats', es: 'Cabras de carne y de aldea' } },
+  { value: 'fibregoat', icon: '🪡', color: '#78909c', label: { en: 'Mohair and cashmere goats', es: 'Cabras de mohair y de cachemira' } },
+];
+/** The groups of pig and poultry breeds (v0.79.0). */
+export const FARMYARD_GROUPS: BreedGroup[] = [
+  { value: 'pig', icon: '🐖', color: '#ec407a', label: { en: 'Pigs for pork and bacon', es: 'Cerdos de carne' } },
+  { value: 'heritagepig', icon: '🌳', color: '#8d6e63', label: { en: 'Lard, forest and heritage pigs', es: 'Cerdos de manteca, de bosque y razas antiguas' } },
+  { value: 'layer', icon: '🥚', color: '#fbc02d', label: { en: 'Laying hens', es: 'Gallinas ponedoras' } },
+  { value: 'table', icon: '🍗', color: '#ef6c00', label: { en: 'Table and dual-purpose chickens', es: 'Pollos de carne y de doble propósito' } },
+  { value: 'gamefowl', icon: '🐓', color: '#c62828', label: { en: 'Game fowl and long-crowers', es: 'Gallos de pelea y de canto largo' } },
+  { value: 'fancy', icon: '🎀', color: '#7b1fa2', label: { en: 'Ornamental chickens and bantams', es: 'Gallinas ornamentales y enanas' } },
+  { value: 'duck', icon: '🦆', color: '#43a047', label: { en: 'Ducks', es: 'Patos' } },
+  { value: 'goose', icon: '🪿', color: '#29b6f6', label: { en: 'Geese', es: 'Gansos' } },
+  { value: 'turkey', icon: '🦃', color: '#5c6bc0', label: { en: 'Turkeys', es: 'Pavos' } },
+  { value: 'otherbird', icon: '🐦', color: '#78909c', label: { en: 'Guinea fowl and quail', es: 'Gallinas de Guinea y codornices' } },
+];
 /** Each atlas's groups. */
-export const BREED_GROUPS: Record<string, BreedGroup[]> = { dog: DOG_GROUPS, horse: HORSE_GROUPS, pack: PACK_GROUPS };
+export const BREED_GROUPS: Record<string, BreedGroup[]> = { dog: DOG_GROUPS, horse: HORSE_GROUPS, pack: PACK_GROUPS, cattle: CATTLE_GROUPS, sheep: SHEEP_GROUPS, farmyard: FARMYARD_GROUPS };
 export const groupOf = (b: Breed, groups = DOG_GROUPS) => groups.find((g) => g.value === b.t) ?? groups[groups.length - 1];
 
 export const BREED_STATUS: Record<Breed['s'], { en: string; es: string }> = {

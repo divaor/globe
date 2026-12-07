@@ -38,6 +38,22 @@ export const ANIMALS = {
     types: ['donkey', 'hybrid', 'dromedary', 'bactrian', 'llama', 'alpaca', 'reindeer'],
     about: 'breed societies and herders\' associations (the DAD-IS breed list of the FAO)',
   },
+  // v0.79.0: the farm animals. Cattle with the zebu, the yak and the water buffalo; sheep and goats; pigs and poultry.
+  cattle: {
+    dir: 'cattle',
+    types: ['dairy', 'beef', 'dual', 'heritage', 'fighting', 'criollo', 'zebu', 'sanga', 'yak', 'buffalo', 'wild'],
+    about: 'breed societies and herd books (the DAD-IS breed list of the FAO)',
+  },
+  sheep: {
+    dir: 'sheep',
+    types: ['finewool', 'longwool', 'meat', 'hill', 'primitive', 'fattail', 'dairysheep', 'hair', 'dairygoat', 'meatgoat', 'fibregoat'],
+    about: 'breed societies and flock books (the DAD-IS breed list of the FAO)',
+  },
+  farmyard: {
+    dir: 'farmyard',
+    types: ['pig', 'heritagepig', 'layer', 'table', 'gamefowl', 'fancy', 'duck', 'goose', 'turkey', 'otherbird'],
+    about: 'breed societies, poultry clubs and the poultry standards (the DAD-IS breed list of the FAO)',
+  },
 };
 const STATUS = ['common', 'rare', 'vulnerable', 'lost', 'revived'];
 const ID = /^[a-z0-9]+(-[a-z0-9]+)*$/;

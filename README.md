@@ -680,6 +680,39 @@ A backup made as Atlas Globe still opens.
   camel, llama and reindeer breeds, and two guided tours: Riding through history (18 stops, from Chauvet to the
   Naadam races) and Caravans and herds (15 stops, from the donkeys of Abydos to Addis Ababa). Farm animals come
   next, then pets and the science of breeding.
+- **Farm animals (Animals we tamed and bred, v0.79.0):** 14 new stories (198 steps, 584 items) on cattle, sheep,
+  goats, pigs, poultry, silkworms and bees. From the aurochs to cattle (the bulls of Lascaux, Çayönü's 80 wild
+  cows, the zebu tamed apart at Mehrgarh, the last aurochs of Jaktorów, the Heck brothers' breeding back, rewilding),
+  Sacred cows and cattle peoples (the Apis bull, the bull-leapers of Knossos, the Vedic hymns, the Fulani crossing at
+  Diafarabé, Shaka's herds, the Xhosa cattle-killing, the great rinderpest and its eradication in 2011), Yaks,
+  buffalo and zebu (the buffalo of the Indus and the rice paddies, butter tea, mozzarella, Ongole cattle in Brazil,
+  Marajó, the Toda, the Brahman, the carabao, jallikattu), Beef and the cattle drives (Columbus's cattle, the
+  vaqueros, the wild cattle of the pampas, the Chisholm Trail, Chicago's stockyards, frozen meat, the Big Die-Up,
+  feedlots, Wagyu, ranches in the Amazon), Milk: from the first cheese to the Holstein (Kuyavia's cheese strainers,
+  the milk gene, the island cows of Jersey and Guernsey, Danish co-operatives, pasteurisation, artificial insemination,
+  Arlinda Chief's millions of daughters, genomic selection), Bakewell and the improvers (Dishley, the Durham Ox, the
+  first herd book, Hereford and Angus, Darwin's breeders, pedigree mania), Sheep and the wool trade (the mouflon, Uruk's
+  wool accounts, the Mesta and the Merino, the Woolsack, the Navajo-Churro, the Macarthurs, the Highland clearances,
+  frozen lamb from New Zealand, Patagonia), Goats, the first herd (Ganj Dareh, Angora and cashmere, Selkirk's goats,
+  the Boer goat, the goats cleared from the Galápagos, Mongolia's dzud), Rare breeds and how they were saved
+  (Chillingham's wild cattle, the seaweed sheep of North Ronaldsay, the Longhorns of the Wichita Mountains, Soay
+  sheep, the Mangalica, foot-and-mouth and the Herdwick), Pigs: from the wild boar to bacon (Hallan Çemi, China's own
+  pig, the pigs of the Lapita canoes, Columbus's eight sows, Chinese pigs in England, Porkopolis, Danish bacon, Haiti's
+  lost Creole pigs, swine fever in China, a pig's heart in a man), Chickens, from the jungle to the world (Ban Non Wat,
+  the 2022 redating, hen fever, the first broilers, the Chicken of Tomorrow, out of the battery cage), Ducks, geese and
+  turkeys (the geese of Tianluoshan and Meidum, the Capitoline geese, the turkeys of El Mirador and the Ancestral
+  Puebloans, Pekin ducks on Long Island, quail in space), Silkworms and honeybees (Leizu's silk, the first hives,
+  the silkworm eggs smuggled to Byzantium, the bee space, Pasteur and the sick silkworms, Brother Adam's bees, varroa)
+  and Factory farms and the future (Animal Machines, mad cow disease, Dolly, bird flu, Livestock's Long Shadow, the lab
+  burger, gene-edited cattle and pigs). Three new map filters, like Horse breeds: **Cattle breeds** places 234 cattle,
+  buffalo and yak breeds in 11 groups (dairy, beef, dual-purpose and draught, hill and heritage, fighting and festival,
+  criollo and longhorns, zebu, African, yaks, water buffalo, tamed wild cattle), **Sheep and goat breeds** 173 breeds
+  in 11 groups and **Pig and poultry breeds** 197 pig, chicken, duck, goose, turkey, guinea fowl and quail breeds in
+  10 groups, from 86 countries in all; 515 of the 604 breeds have a photo. Three new quizzes (Which farm breed is
+  this?, Where is this farm breed from? and What kind of farm breed is it?), a Pin it pack of 217 farm breeds, and two
+  guided tours: Cows, sheep and goats (17 stops, from Çayönü to St Croix) and Pigs, poultry and bees (17 stops, from
+  Hallan Çemi to Shenyang). The political map's "At a past date" option now shows only at a past date, where it
+  changes something. Pets and the science of breeding come next.
 - **Deep time (Explore → Deep time, v0.45.0):** the Earth from its first days to today on one animated, interactive
   timeline, joined with the plate tectonics of Pangea to today. The continents move (the plate model back to a
   billion years ago, an impression before that), and the planet's look changes with time: a magma ocean, an orange

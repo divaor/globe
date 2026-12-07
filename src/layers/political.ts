@@ -32,7 +32,8 @@ export const political: LayerDef = {
       { value: 'none', label: { en: 'Only the old map', es: 'Solo el mapa antiguo' }, icon: '🗺️' },
     ] },
   ],
-  then: { what: { en: 'The Earth of the date: its borders, ice and coasts, or its continents', es: 'La Tierra de la fecha: sus fronteras, hielo y costas, o sus continentes' } },
+  // The "At a past date" option only shows at a past date: today it would change nothing (v0.79.0).
+  then: { what: { en: 'The Earth of the date: its borders, ice and coasts, or its continents', es: 'La Tierra de la fecha: sus fronteras, hielo y costas, o sus continentes' }, only: ['past'] },
   countryColor(id, _inst, rc) {
     const m = LC.data.meta[id];
     if (!m) return null;
