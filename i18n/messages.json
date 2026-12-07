@@ -1,6 +1,6 @@
 {
  "about": "The app's texts, by their English (scripts/i18n/extract.mjs). A language file, public/data/i18n/<lang>.json, maps each \"en\" (or \"key\", for a text with a context: the same English with another meaning) to its translation; \"es\" is the Spanish, for reference.",
- "count": 7393,
+ "count": 7440,
  "messages": [
   {
    "en": " (below sea level)",
@@ -2277,7 +2277,7 @@
    "en": "AD {0}",
    "es": "{0} d. C.",
    "where": [
-    "src/layers/breeds-data.ts:73",
+    "src/layers/breeds-data.ts:114",
     "src/layers/packs/heritage.ts:395",
     "src/then/filters.ts:14"
    ]
@@ -2897,6 +2897,13 @@
    ]
   },
   {
+   "en": "African cattle",
+   "es": "Ganado africano",
+   "where": [
+    "src/layers/breeds-data.ts:65"
+   ]
+  },
+  {
    "en": "Africa’s donkeys were being killed for their skins, sold to make ejiao in China, faster than they could breed. The leaders of the African Union agreed a 15-year ban.",
    "es": "Los burros de África eran sacrificados por su piel, vendida para hacer ejiao en China, más rápido de lo que podían reproducirse. Los líderes de la Unión Africana acordaron una prohibición de 15 años.",
    "where": [
@@ -3250,7 +3257,7 @@
    "en": "All animals",
    "es": "Todos los animales",
    "where": [
-    "src/layers/packs/breeds.ts:262",
+    "src/layers/packs/breeds.ts:286",
     "src/layers/packs/wild.ts:178",
     "src/layers/packs/wild.ts:212"
    ]
@@ -3987,8 +3994,8 @@
    "en": "Animal",
    "es": "Animal",
    "where": [
-    "src/layers/packs/breeds.ts:261",
-    "src/layers/packs/breeds.ts:354",
+    "src/layers/packs/breeds.ts:285",
+    "src/layers/packs/breeds.ts:382",
     "src/layers/packs/fauna.ts:185"
    ]
   },
@@ -4053,7 +4060,7 @@
    "es": "Los animales que domesticamos y criamos",
    "where": [
     "src/app/i18n.ts:238",
-    "src/layers/packs/breeds.ts:370",
+    "src/layers/packs/breeds.ts:398",
     "src/learn/learn.ts:2748",
     "src/modes/stories.ts:207"
    ]
@@ -5871,6 +5878,13 @@
    ]
   },
   {
+   "en": "Beef cattle",
+   "es": "Ganado de carne",
+   "where": [
+    "src/layers/breeds-data.ts:59"
+   ]
+  },
+  {
    "en": "Been there",
    "es": "He estado",
    "where": [
@@ -6511,7 +6525,7 @@
    "en": "Books and studies",
    "es": "Libros y estudios",
    "where": [
-    "src/layers/packs/breeds.ts:229"
+    "src/layers/packs/breeds.ts:253"
    ]
   },
   {
@@ -6869,7 +6883,7 @@
    "en": "Breeders and scientists",
    "es": "Criadores y científicos",
    "where": [
-    "src/layers/packs/breeds.ts:227"
+    "src/layers/packs/breeds.ts:251"
    ]
   },
   {
@@ -6883,7 +6897,7 @@
    "en": "Breeds and animals",
    "es": "Razas y animales",
    "where": [
-    "src/layers/packs/breeds.ts:226"
+    "src/layers/packs/breeds.ts:250"
    ]
   },
   {
@@ -7184,7 +7198,7 @@
    "where": [
     "src/addons/filters.ts:254",
     "src/artguide/cards.ts:42",
-    "src/layers/packs/breeds.ts:358",
+    "src/layers/packs/breeds.ts:386",
     "src/layers/packs/heritage.ts:719"
    ]
   },
@@ -7677,6 +7691,20 @@
    "es": "Cathy Freeman encendió el pebetero y luego ganó los 400 metros, y los atletas de las dos Coreas desfilaron juntos.",
    "where": [
     "src/learn/tours.ts:469"
+   ]
+  },
+  {
+   "en": "Cattle breeds",
+   "es": "Razas de ganado vacuno",
+   "where": [
+    "src/layers/packs/breeds.ts:214"
+   ]
+  },
+  {
+   "en": "Cattle breeds: where each began",
+   "es": "Razas de ganado vacuno: dónde empezó cada una",
+   "where": [
+    "src/modes/stories.ts:574"
    ]
   },
   {
@@ -8336,7 +8364,7 @@
    "en": "Close and go back to the list",
    "es": "Cerrar y volver a la lista",
    "where": [
-    "src/modes/stories.ts:1686"
+    "src/modes/stories.ts:1689"
    ]
   },
   {
@@ -8484,7 +8512,7 @@
    "en": "Clubs, shows and events",
    "es": "Clubes, exposiciones y sucesos",
    "where": [
-    "src/layers/packs/breeds.ts:228"
+    "src/layers/packs/breeds.ts:252"
    ]
   },
   {
@@ -8747,7 +8775,7 @@
    "en": "Common",
    "es": "Común",
    "where": [
-    "src/layers/breeds-data.ts:61"
+    "src/layers/breeds-data.ts:102"
    ]
   },
   {
@@ -9576,6 +9604,13 @@
    ]
   },
   {
+   "en": "Criollo cattle and longhorns",
+   "es": "Ganado criollo y cuernilargo",
+   "where": [
+    "src/layers/breeds-data.ts:63"
+   ]
+  },
+  {
    "en": "Criteria",
    "es": "Criterios",
    "where": [
@@ -9963,6 +9998,27 @@
     "src/play/hop.ts:109",
     "src/play/hop.ts:380",
     "src/play/hop.ts:402"
+   ]
+  },
+  {
+   "en": "Dairy cattle",
+   "es": "Vacas lecheras",
+   "where": [
+    "src/layers/breeds-data.ts:58"
+   ]
+  },
+  {
+   "en": "Dairy goats",
+   "es": "Cabras lecheras",
+   "where": [
+    "src/layers/breeds-data.ts:80"
+   ]
+  },
+  {
+   "en": "Dairy sheep",
+   "es": "Ovejas lecheras",
+   "where": [
+    "src/layers/breeds-data.ts:78"
    ]
   },
   {
@@ -10821,7 +10877,7 @@
    "en": "Dog breeds",
    "es": "Razas de perros",
    "where": [
-    "src/layers/packs/breeds.ts:214"
+    "src/layers/packs/breeds.ts:238"
    ]
   },
   {
@@ -11127,6 +11183,13 @@
    ]
   },
   {
+   "en": "Dual-purpose and draught cattle",
+   "es": "Ganado de doble propósito y de tiro",
+   "where": [
+    "src/layers/breeds-data.ts:60"
+   ]
+  },
+  {
    "en": "Dubai, 2010",
    "es": "Dubái, 2010",
    "where": [
@@ -11138,6 +11201,13 @@
    "es": "Dublín, 16 de junio de 1904",
    "where": [
     "src/learn/tours.ts:692"
+   ]
+  },
+  {
+   "en": "Ducks",
+   "es": "Patos",
+   "where": [
+    "src/layers/breeds-data.ts:92"
    ]
   },
   {
@@ -12463,7 +12533,7 @@
    "en": "Everything",
    "es": "Todo",
    "where": [
-    "src/layers/packs/breeds.ts:266",
+    "src/layers/packs/breeds.ts:290",
     "src/layers/packs/heritage.ts:633",
     "src/layers/packs/inside.ts:492",
     "src/onmap/onmap.ts:43"
@@ -12802,6 +12872,13 @@
    ]
   },
   {
+   "en": "Fat-tailed sheep",
+   "es": "Ovejas de cola gorda",
+   "where": [
+    "src/layers/breeds-data.ts:77"
+   ]
+  },
+  {
    "en": "Fatimid Cairo, 969",
    "es": "El Cairo fatimí, 969",
    "where": [
@@ -12937,6 +13014,13 @@
    "es": "Cincuenta y cincuenta",
    "where": [
     "src/master/master.ts:89"
+   ]
+  },
+  {
+   "en": "Fighting and festival cattle",
+   "es": "Toros de lidia y de fiesta",
+   "where": [
+    "src/layers/breeds-data.ts:62"
    ]
   },
   {
@@ -13891,7 +13975,7 @@
    "es": "Fundado",
    "where": [
     "src/green/cards.ts:90",
-    "src/layers/packs/breeds.ts:356",
+    "src/layers/packs/breeds.ts:384",
     "src/layers/packs/heritage.ts:717"
    ]
   },
@@ -14613,6 +14697,13 @@
    ]
   },
   {
+   "en": "Game fowl and long-crowers",
+   "es": "Gallos de pelea y de canto largo",
+   "where": [
+    "src/layers/breeds-data.ts:90"
+   ]
+  },
+  {
    "en": "Games",
    "es": "Juegos",
    "where": [
@@ -14719,6 +14810,13 @@
    "es": "Gas y polvo hechos por muchas estrellas antes del Sol",
    "where": [
     "src/deeptime/deeptime.ts:631"
+   ]
+  },
+  {
+   "en": "Geese",
+   "es": "Gansos",
+   "where": [
+    "src/layers/breeds-data.ts:93"
    ]
   },
   {
@@ -15531,6 +15629,13 @@
    ]
   },
   {
+   "en": "Guinea fowl and quail",
+   "es": "Gallinas de Guinea y codornices",
+   "where": [
+    "src/layers/breeds-data.ts:95"
+   ]
+  },
+  {
    "en": "Guisachan, 1868",
    "es": "Guisachan, 1868",
    "where": [
@@ -15620,6 +15725,13 @@
    "es": "Santa Sofía, 537",
    "where": [
     "src/learn/tours.ts:119"
+   ]
+  },
+  {
+   "en": "Hair sheep",
+   "es": "Ovejas de pelo",
+   "where": [
+    "src/layers/breeds-data.ts:79"
    ]
   },
   {
@@ -16129,6 +16241,20 @@
    "es": "Resaltar",
    "where": [
     "src/layers/packs/green.ts:531"
+   ]
+  },
+  {
+   "en": "Hill and mountain sheep",
+   "es": "Ovejas de montaña",
+   "where": [
+    "src/layers/breeds-data.ts:75"
+   ]
+  },
+  {
+   "en": "Hill, island and heritage cattle",
+   "es": "Ganado de montaña, de islas y razas antiguas",
+   "where": [
+    "src/layers/breeds-data.ts:61"
    ]
   },
   {
@@ -19834,6 +19960,13 @@
    ]
   },
   {
+   "en": "Lard, forest and heritage pigs",
+   "es": "Cerdos de manteca, de bosque y razas antiguas",
+   "where": [
+    "src/layers/breeds-data.ts:87"
+   ]
+  },
+  {
    "en": "Largest first",
    "es": "Más grandes primero",
    "where": [
@@ -20027,6 +20160,13 @@
    "es": "Capas",
    "where": [
     "src/earth/inside.ts:169"
+   ]
+  },
+  {
+   "en": "Laying hens",
+   "es": "Gallinas ponedoras",
+   "where": [
+    "src/layers/breeds-data.ts:88"
    ]
   },
   {
@@ -20323,7 +20463,7 @@
    "en": "Life",
    "es": "Vida",
    "where": [
-    "src/layers/packs/breeds.ts:355",
+    "src/layers/packs/breeds.ts:383",
     "src/layers/packs/heritage.ts:716"
    ]
   },
@@ -21062,6 +21202,13 @@
    ]
   },
   {
+   "en": "Longwool sheep",
+   "es": "Ovejas de lana larga",
+   "where": [
+    "src/layers/breeds-data.ts:73"
+   ]
+  },
+  {
    "en": "Look",
    "es": "Mira",
    "where": [
@@ -21156,7 +21303,7 @@
    "en": "Lost",
    "es": "Desaparecida",
    "where": [
-    "src/layers/breeds-data.ts:64"
+    "src/layers/breeds-data.ts:105"
    ]
   },
   {
@@ -22258,10 +22405,24 @@
    ]
   },
   {
+   "en": "Meat and Down sheep",
+   "es": "Ovejas de carne",
+   "where": [
+    "src/layers/breeds-data.ts:74"
+   ]
+  },
+  {
    "en": "Meat and milk of herds",
    "es": "Carne y leche de los rebaños",
    "where": [
     "src/then/lifepast.ts:190"
+   ]
+  },
+  {
+   "en": "Meat and village goats",
+   "es": "Cabras de carne y de aldea",
+   "where": [
+    "src/layers/breeds-data.ts:81"
    ]
   },
   {
@@ -22454,6 +22615,13 @@
    "es": "Choques de estrellas de neutrones",
    "where": [
     "src/sky/elements.ts:33"
+   ]
+  },
+  {
+   "en": "Merinos and fine-wool sheep",
+   "es": "Merinos y ovejas de lana fina",
+   "where": [
+    "src/layers/breeds-data.ts:72"
    ]
   },
   {
@@ -22832,6 +23000,13 @@
    "where": [
     "src/modes/history.ts:38",
     "src/then/when.ts:195"
+   ]
+  },
+  {
+   "en": "Mohair and cashmere goats",
+   "es": "Cabras de mohair y de cachemira",
+   "where": [
+    "src/layers/breeds-data.ts:82"
    ]
   },
   {
@@ -24366,7 +24541,7 @@
     "src/green/cards.ts:64",
     "src/guide/guide.ts:155",
     "src/legacy/legacy.ts:200",
-    "src/modes/stories.ts:806"
+    "src/modes/stories.ts:809"
    ]
   },
   {
@@ -25633,7 +25808,7 @@
    "es": "Hoy en",
    "where": [
     "src/artguide/cards.ts:47",
-    "src/modes/stories.ts:1614"
+    "src/modes/stories.ts:1617"
    ]
   },
   {
@@ -26339,7 +26514,7 @@
    "en": "On the {0} map",
    "es": "En el mapa de {0}",
    "where": [
-    "src/layers/packs/breeds.ts:367"
+    "src/layers/packs/breeds.ts:395"
    ]
   },
   {
@@ -26695,7 +26870,7 @@
     "src/deeptime/deeptime.ts:988",
     "src/deeptime/deeptime.ts:1015",
     "src/green/cards.ts:200",
-    "src/layers/packs/breeds.ts:362",
+    "src/layers/packs/breeds.ts:390",
     "src/layers/packs/heritage.ts:530"
    ]
   },
@@ -26810,6 +26985,13 @@
    "es": "Origen",
    "where": [
     "src/sky/sky.ts:956"
+   ]
+  },
+  {
+   "en": "Ornamental chickens and bantams",
+   "es": "Gallinas ornamentales y enanas",
+   "where": [
+    "src/layers/breeds-data.ts:91"
    ]
   },
   {
@@ -28167,6 +28349,27 @@
    ]
   },
   {
+   "en": "Pig and poultry breeds",
+   "es": "Razas de cerdos y aves de corral",
+   "where": [
+    "src/layers/packs/breeds.ts:230"
+   ]
+  },
+  {
+   "en": "Pigs and poultry: their breeds",
+   "es": "Cerdos y aves de corral: sus razas",
+   "where": [
+    "src/modes/stories.ts:576"
+   ]
+  },
+  {
+   "en": "Pigs for pork and bacon",
+   "es": "Cerdos de carne",
+   "where": [
+    "src/layers/breeds-data.ts:86"
+   ]
+  },
+  {
    "en": "Pilbara, Australia",
    "es": "Pilbara, Australia",
    "where": [
@@ -28988,6 +29191,13 @@
    ]
   },
   {
+   "en": "Primitive and island sheep",
+   "es": "Ovejas primitivas y de islas",
+   "where": [
+    "src/layers/breeds-data.ts:76"
+   ]
+  },
+  {
    "en": "Print",
    "es": "Imprimir",
    "where": [
@@ -29323,7 +29533,7 @@
    "en": "Rare",
    "es": "Escasa",
    "where": [
-    "src/layers/breeds-data.ts:62"
+    "src/layers/breeds-data.ts:103"
    ]
   },
   {
@@ -29426,7 +29636,7 @@
     "src/addons/player.ts:597",
     "src/deeptime/deeptime.ts:1202",
     "src/learn/learn.ts:2881",
-    "src/modes/stories.ts:1812",
+    "src/modes/stories.ts:1815",
     "src/ui/ambient.ts:93"
    ]
   },
@@ -29469,7 +29679,7 @@
    "en": "Read more about it",
    "es": "Más información",
    "where": [
-    "src/modes/stories.ts:1610"
+    "src/modes/stories.ts:1613"
    ]
   },
   {
@@ -30123,7 +30333,7 @@
    "es": "Con anillo: nuevos en ese momento ({0})",
    "where": [
     "src/layers/packs/breeds.ts:159",
-    "src/layers/packs/breeds.ts:313",
+    "src/layers/packs/breeds.ts:337",
     "src/layers/packs/heritage.ts:492",
     "src/layers/packs/heritage.ts:680"
    ]
@@ -30951,7 +31161,7 @@
    "en": "Saved from dying out",
    "es": "Salvada de desaparecer",
    "where": [
-    "src/layers/breeds-data.ts:65"
+    "src/layers/breeds-data.ts:106"
    ]
   },
   {
@@ -31967,6 +32177,20 @@
    ]
   },
   {
+   "en": "Sheep and goat breeds",
+   "es": "Razas de ovejas y cabras",
+   "where": [
+    "src/layers/packs/breeds.ts:222"
+   ]
+  },
+  {
+   "en": "Sheep and goats: their breeds",
+   "es": "Ovejas y cabras: sus razas",
+   "where": [
+    "src/modes/stories.ts:575"
+   ]
+  },
+  {
    "en": "Sheepdogs and cattle dogs",
    "es": "Perros pastores y boyeros",
    "where": [
@@ -32081,7 +32305,7 @@
     "src/layers/packs/artmap.ts:157",
     "src/layers/packs/born.ts:112",
     "src/layers/packs/breeds.ts:98",
-    "src/layers/packs/breeds.ts:265"
+    "src/layers/packs/breeds.ts:289"
    ]
   },
   {
@@ -32560,7 +32784,7 @@
    "en": "Sites and finds",
    "es": "Sitios y hallazgos",
    "where": [
-    "src/layers/packs/breeds.ts:225"
+    "src/layers/packs/breeds.ts:249"
    ]
   },
   {
@@ -33866,7 +34090,7 @@
    "where": [
     "src/addons/player.ts:597",
     "src/learn/learn.ts:2881",
-    "src/modes/stories.ts:1812"
+    "src/modes/stories.ts:1815"
    ]
   },
   {
@@ -34301,6 +34525,13 @@
    ]
   },
   {
+   "en": "Table and dual-purpose chickens",
+   "es": "Pollos de carne y de doble propósito",
+   "where": [
+    "src/layers/breeds-data.ts:89"
+   ]
+  },
+  {
    "en": "Table tennis",
    "es": "Tenis de mesa",
    "where": [
@@ -34392,6 +34623,13 @@
    "es": "Domesticado",
    "where": [
     "src/legacy/legacy.ts:42"
+   ]
+  },
+  {
+   "en": "Tamed wild cattle and the aurochs",
+   "es": "Bovinos salvajes amansados y el uro",
+   "where": [
+    "src/layers/breeds-data.ts:68"
    ]
   },
   {
@@ -37576,7 +37814,7 @@
    "where": [
     "src/artguide/cards.ts:53",
     "src/artguide/cards.ts:69",
-    "src/modes/stories.ts:1615"
+    "src/modes/stories.ts:1618"
    ]
   },
   {
@@ -42192,6 +42430,13 @@
    ]
   },
   {
+   "en": "Turkeys",
+   "es": "Pavos",
+   "where": [
+    "src/layers/breeds-data.ts:94"
+   ]
+  },
+  {
    "en": "Turn freely",
    "es": "Girar libremente",
    "where": [
@@ -43427,7 +43672,7 @@
    "en": "Vulnerable: few born each year",
    "es": "Vulnerable: nacen pocos cada año",
    "where": [
-    "src/layers/breeds-data.ts:63"
+    "src/layers/breeds-data.ts:104"
    ]
   },
   {
@@ -43623,6 +43868,13 @@
    "es": "El agua hierve a {0} °C",
    "where": [
     "src/air/climb.ts:86"
+   ]
+  },
+  {
+   "en": "Water buffalo",
+   "es": "Búfalos de agua",
+   "where": [
+    "src/layers/breeds-data.ts:67"
    ]
   },
   {
@@ -43857,7 +44109,7 @@
    "en": "What had happened by then, with what was new at the time ringed",
    "es": "Lo que había pasado hasta entonces, con anillo lo que era nuevo en ese momento",
    "where": [
-    "src/layers/packs/breeds.ts:259",
+    "src/layers/packs/breeds.ts:283",
     "src/layers/packs/heritage.ts:588"
    ]
   },
@@ -44119,7 +44371,7 @@
     "src/app/i18n.ts:338",
     "src/deeptime/deeptime.ts:999",
     "src/green/cards.ts:173",
-    "src/layers/packs/breeds.ts:356"
+    "src/layers/packs/breeds.ts:384"
    ]
   },
   {
@@ -44359,8 +44611,8 @@
    "en": "Where animals were tamed",
    "es": "Dónde se domesticaron los animales",
    "where": [
-    "src/layers/packs/breeds.ts:255",
-    "src/modes/stories.ts:573"
+    "src/layers/packs/breeds.ts:279",
+    "src/modes/stories.ts:576"
    ]
   },
   {
@@ -44494,14 +44746,35 @@
    "en": "Where each animal was first tamed, and the breeders, studs, clubs and shows that made its breeds, from the first dogs and horses to today.",
    "es": "Dónde se domesticó por primera vez cada animal, y los criadores, yeguadas, clubes y exposiciones que hicieron sus razas, de los primeros perros y caballos a hoy.",
    "where": [
-    "src/layers/packs/breeds.ts:256"
+    "src/layers/packs/breeds.ts:280"
    ]
   },
   {
    "en": "Where each animal was tamed, and where its breeders, clubs and shows were. Tap one for its card and its story.",
    "es": "Dónde se domesticó cada animal, y dónde estaban sus criadores, clubes y exposiciones. Toca uno para ver su ficha y su historia.",
    "where": [
-    "src/layers/packs/breeds.ts:316"
+    "src/layers/packs/breeds.ts:340"
+   ]
+  },
+  {
+   "en": "Where each breed of cattle took shape, when and what for: dairy and beef cattle, the plough oxen, the hill and island breeds, the fighting bulls, the criollo longhorns, the humped zebu, the African cattle, the yak and the water buffalo.",
+   "es": "Dónde tomó forma cada raza de ganado vacuno, cuándo y para qué: vacas lecheras y de carne, bueyes de arado, razas de montaña y de islas, toros de lidia, el ganado criollo cuernilargo, el cebú con giba, el ganado africano, el yak y el búfalo de agua.",
+   "where": [
+    "src/layers/packs/breeds.ts:215"
+   ]
+  },
+  {
+   "en": "Where each breed of pig, chicken, duck, goose and turkey took shape, when and what for: pork, bacon and lard pigs, laying hens and table birds, game fowl and fancy bantams, and the ducks, geese, turkeys, guinea fowl and quail.",
+   "es": "Dónde tomó forma cada raza de cerdo, gallina, pato, ganso y pavo, cuándo y para qué: cerdos de carne, de tocino y de manteca, gallinas ponedoras y pollos de carne, gallos de pelea y gallinas enanas de adorno, y los patos, gansos, pavos, gallinas de Guinea y codornices.",
+   "where": [
+    "src/layers/packs/breeds.ts:231"
+   ]
+  },
+  {
+   "en": "Where each breed of sheep and goat took shape, when and what for: the Merinos and the longwools, meat, hill, island, fat-tailed, dairy and hair sheep, and the dairy, meat, mohair and cashmere goats.",
+   "es": "Dónde tomó forma cada raza de oveja y de cabra, cuándo y para qué: los merinos y las ovejas de lana larga, ovejas de carne, de montaña, de islas, de cola gorda, lecheras y de pelo, y las cabras lecheras, de carne, de mohair y de cachemira.",
+   "where": [
+    "src/layers/packs/breeds.ts:223"
    ]
   },
   {
@@ -44515,7 +44788,7 @@
    "en": "Where each dog breed took shape, when and what for: herders, hounds, terriers, guardians, companions and the village dogs, and the breeds they came from.",
    "es": "Dónde tomó forma cada raza de perro, cuándo y para qué: pastores, sabuesos, terriers, guardianes, perros de compañía y perros de aldea, y las razas de las que vienen.",
    "where": [
-    "src/layers/packs/breeds.ts:215"
+    "src/layers/packs/breeds.ts:239"
    ]
   },
   {
@@ -46660,6 +46933,13 @@
    ]
   },
   {
+   "en": "Yaks",
+   "es": "Yaks",
+   "where": [
+    "src/layers/breeds-data.ts:66"
+   ]
+  },
+  {
    "en": "Yakutia, Russia",
    "es": "Yakutia, Rusia",
    "where": [
@@ -47015,6 +47295,13 @@
    "where": [
     "src/play/hop.ts:447",
     "src/play/tour.ts:248"
+   ]
+  },
+  {
+   "en": "Zebu, the humped cattle",
+   "es": "Cebúes, el ganado con giba",
+   "where": [
+    "src/layers/breeds-data.ts:64"
    ]
   },
   {
@@ -47974,7 +48261,7 @@
    "es": "h. ",
    "where": [
     "src/lives/lives.ts:25",
-    "src/modes/stories.ts:1899"
+    "src/modes/stories.ts:1902"
    ]
   },
   {
@@ -48263,7 +48550,7 @@
    "en": "domestication sites and breeders",
    "es": "sitios de domesticación y criadores",
    "where": [
-    "src/layers/packs/breeds.ts:325"
+    "src/layers/packs/breeds.ts:349"
    ]
   },
   {
@@ -51072,6 +51359,20 @@
    ]
   },
   {
+   "en": "{0} cattle breeds",
+   "es": "{0} razas de ganado vacuno",
+   "where": [
+    "src/layers/packs/breeds.ts:217"
+   ]
+  },
+  {
+   "en": "{0} cattle breeds by {1}",
+   "es": "{0} razas de ganado vacuno hasta {1}",
+   "where": [
+    "src/layers/packs/breeds.ts:217"
+   ]
+  },
+  {
    "en": "{0} checked sightings on iNaturalist. Most in {1}.",
    "es": "{0} avistamientos verificados en iNaturalist. La mayoría en {1}.",
    "where": [
@@ -51217,14 +51518,14 @@
    "en": "{0} dog breeds",
    "es": "{0} razas de perros",
    "where": [
-    "src/layers/packs/breeds.ts:217"
+    "src/layers/packs/breeds.ts:241"
    ]
   },
   {
    "en": "{0} dog breeds by {1}",
    "es": "{0} razas de perros hasta {1}",
    "where": [
-    "src/layers/packs/breeds.ts:217"
+    "src/layers/packs/breeds.ts:241"
    ]
   },
   {
@@ -51988,6 +52289,20 @@
    ]
   },
   {
+   "en": "{0} pig and poultry breeds",
+   "es": "{0} razas de cerdos y aves de corral",
+   "where": [
+    "src/layers/packs/breeds.ts:233"
+   ]
+  },
+  {
+   "en": "{0} pig and poultry breeds by {1}",
+   "es": "{0} razas de cerdos y aves de corral hasta {1}",
+   "where": [
+    "src/layers/packs/breeds.ts:233"
+   ]
+  },
+  {
    "en": "{0} places",
    "es": "{0} lugares",
    "where": [
@@ -52013,14 +52328,14 @@
    "en": "{0} places in the story of tamed animals",
    "es": "{0} lugares en la historia de los animales domésticos",
    "where": [
-    "src/layers/packs/breeds.ts:311"
+    "src/layers/packs/breeds.ts:335"
    ]
   },
   {
    "en": "{0} places in the story of tamed animals by {1}",
    "es": "{0} lugares en la historia de los animales domésticos hasta {1}",
    "where": [
-    "src/layers/packs/breeds.ts:311"
+    "src/layers/packs/breeds.ts:335"
    ]
   },
   {
@@ -52098,6 +52413,20 @@
    "es": "{0} segundos después del Big Bang",
    "where": [
     "src/deeptime/deeptime.ts:79"
+   ]
+  },
+  {
+   "en": "{0} sheep and goat breeds",
+   "es": "{0} razas de ovejas y cabras",
+   "where": [
+    "src/layers/packs/breeds.ts:225"
+   ]
+  },
+  {
+   "en": "{0} sheep and goat breeds by {1}",
+   "es": "{0} razas de ovejas y cabras hasta {1}",
+   "where": [
+    "src/layers/packs/breeds.ts:225"
    ]
   },
   {

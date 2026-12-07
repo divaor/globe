@@ -1,5 +1,5 @@
-// Animals we tamed and bred on the map (v0.77.0; horses and pack animals v0.78.0).
-// - Dog breeds, Horse breeds and the pack animals' breeds: every breed of an animal's breeds atlas
+// Animals we tamed and bred on the map (v0.77.0; horses and pack animals v0.78.0; farm animals v0.79.0).
+// - Dog breeds, Horse breeds, the pack animals' breeds, and Cattle, Sheep and goat, and Pig and poultry breeds: every breed of an animal's breeds atlas
 //   (data/breeds-atlas/<animal>.json, made by scripts/data/breeds-atlas/build-atlas.mjs) where it took shape, coloured by its group and sized by how well known
 //   it is. At a past date (the Time machine) the breeds there were by then, the ones new at the time ringed; the lost
 //   breeds are hollow, and gone after they died out. A tap opens its card: its picture, where, when and what for it was
@@ -15,7 +15,7 @@ import type { InfoRow, LayerDef, LayerHit, LayerInstance, LayerTapUi, LegendItem
 import { crowdOf, type Placed } from '../crowd';
 import { begunBy, dateText, happeningAt, thenKey, thenPlace, thenYear } from '../../then/filters';
 import { portrait } from '../../lives/born';
-import { BREED_STATUS, DOG_GROUPS, HORSE_GROUPS, PACK_GROUPS, breedName, breedPicture, breedWhen, breedYear, loadAtlas, pick2, type Atlas, type Breed, type BreedGroup } from '../breeds-data';
+import { BREED_STATUS, CATTLE_GROUPS, DOG_GROUPS, FARMYARD_GROUPS, HORSE_GROUPS, PACK_GROUPS, SHEEP_GROUPS, breedName, breedPicture, breedWhen, breedYear, loadAtlas, pick2, type Atlas, type Breed, type BreedGroup } from '../breeds-data';
 import { commons, summary, wikiHref, tx2, when, madeIn, sportWhen, NEW_RING, INVENTIONS_APART, inventionSize, type Cat, type SportItem } from './heritage';
 
 let APP: App | null = null;
@@ -31,8 +31,8 @@ const SHOW = (icon: string) => [
   { value: 'lost', icon: '🪦', label: { en: 'Lost breeds', es: 'Razas desaparecidas' } },
 ];
 
-/** A breeds layer of one animal (v0.77.0 the dogs; v0.78.0 the horses and the pack animals; farm animals and pets
- *  follow). */
+/** A breeds layer of one animal (v0.77.0 the dogs; v0.78.0 the horses and the pack animals; v0.79.0 cattle, sheep
+ *  and goats, pigs and poultry; pets follow). */
 function breedsLayer(animal: string, o: { id: string; icon: string; name: { en: string; es: string }; desc: { en: string; es: string }; keywords: string; groups: BreedGroup[]; title: (n: number, y: number | null) => string; from: number }): LayerDef {
   let atlas: Atlas | null = null;
   let byId = new Map<string, Breed>();
@@ -209,6 +209,30 @@ export const packBreeds = breedsLayer('pack', {
   title: (n, y) => (y == null ? L('{0} breeds of pack animals', '{0} razas de animales de carga', n) : L('{0} breeds of pack animals by {1}', '{0} razas de animales de carga hasta {1}', n, dateText(y))),
 });
 
+export const cattleBreeds = breedsLayer('cattle', {
+  id: 'cattle-breeds', icon: '🐄', groups: CATTLE_GROUPS, from: -8500,
+  name: { en: 'Cattle breeds', es: 'Razas de ganado vacuno' },
+  desc: { en: 'Where each breed of cattle took shape, when and what for: dairy and beef cattle, the plough oxen, the hill and island breeds, the fighting bulls, the criollo longhorns, the humped zebu, the African cattle, the yak and the water buffalo.', es: 'Dónde tomó forma cada raza de ganado vacuno, cuándo y para qué: vacas lecheras y de carne, bueyes de arado, razas de montaña y de islas, toros de lidia, el ganado criollo cuernilargo, el cebú con giba, el ganado africano, el yak y el búfalo de agua.' },
+  keywords: 'cattle cow cows bull bulls ox oxen calf breed breeds herd book dairy beef holstein friesian jersey angus hereford charolais longhorn zebu brahman nelore yak buffalo water buffalo aurochs wagyu vaca vacas toro toros buey bueyes ternero raza razas ganado vacuno lechera carne cebu yak bufalo uro toro de lidia',
+  title: (n, y) => (y == null ? L('{0} cattle breeds', '{0} razas de ganado vacuno', n) : L('{0} cattle breeds by {1}', '{0} razas de ganado vacuno hasta {1}', n, dateText(y))),
+});
+
+export const sheepBreeds = breedsLayer('sheep', {
+  id: 'sheep-breeds', icon: '🐑', groups: SHEEP_GROUPS, from: -9000,
+  name: { en: 'Sheep and goat breeds', es: 'Razas de ovejas y cabras' },
+  desc: { en: 'Where each breed of sheep and goat took shape, when and what for: the Merinos and the longwools, meat, hill, island, fat-tailed, dairy and hair sheep, and the dairy, meat, mohair and cashmere goats.', es: 'Dónde tomó forma cada raza de oveja y de cabra, cuándo y para qué: los merinos y las ovejas de lana larga, ovejas de carne, de montaña, de islas, de cola gorda, lecheras y de pelo, y las cabras lecheras, de carne, de mohair y de cachemira.' },
+  keywords: 'sheep ewe ram lamb wool fleece merino flock book breed breeds suffolk texel cheviot soay karakul awassi dorper goat goats kid nanny billy dairy goat saanen nubian boer angora mohair cashmere oveja ovejas carnero cordero lana vellon merino raza razas cabra cabras chivo cabrito lechera angora mohair cachemira',
+  title: (n, y) => (y == null ? L('{0} sheep and goat breeds', '{0} razas de ovejas y cabras', n) : L('{0} sheep and goat breeds by {1}', '{0} razas de ovejas y cabras hasta {1}', n, dateText(y))),
+});
+
+export const farmyardBreeds = breedsLayer('farmyard', {
+  id: 'farmyard-breeds', icon: '🐓', groups: FARMYARD_GROUPS, from: -8500,
+  name: { en: 'Pig and poultry breeds', es: 'Razas de cerdos y aves de corral' },
+  desc: { en: 'Where each breed of pig, chicken, duck, goose and turkey took shape, when and what for: pork, bacon and lard pigs, laying hens and table birds, game fowl and fancy bantams, and the ducks, geese, turkeys, guinea fowl and quail.', es: 'Dónde tomó forma cada raza de cerdo, gallina, pato, ganso y pavo, cuándo y para qué: cerdos de carne, de tocino y de manteca, gallinas ponedoras y pollos de carne, gallos de pelea y gallinas enanas de adorno, y los patos, gansos, pavos, gallinas de Guinea y codornices.' },
+  keywords: 'pig pigs hog hogs boar sow piglet pork bacon lard breed breeds berkshire duroc large white landrace mangalica iberian meishan chicken chickens hen hens rooster cockerel poultry bantam leghorn silkie orpington duck ducks pekin runner goose geese turkey turkeys guinea fowl quail cerdo cerdos puerco chancho cochino jabali lechon cerdo iberico gallina gallinas gallo pollo aves de corral pato patos ganso gansos pavo pavos guajolote gallina de guinea codorniz raza razas',
+  title: (n, y) => (y == null ? L('{0} pig and poultry breeds', '{0} razas de cerdos y aves de corral', n) : L('{0} pig and poultry breeds by {1}', '{0} razas de cerdos y aves de corral hasta {1}', n, dateText(y))),
+});
+
 export const dogBreeds = breedsLayer('dog', {
   id: 'dog-breeds', icon: '🐕', groups: DOG_GROUPS, from: -3200,
   name: { en: 'Dog breeds', es: 'Razas de perros' },
@@ -344,6 +368,10 @@ const BREED_MAPS: Record<string, [string, string, { en: string; es: string }]> =
   dog: ['dog-breeds', 'dog', dogBreeds.name], horse: ['horse-breeds', 'horse', horseBreeds.name],
   donkey: ['pack-breeds', 'pack', packBreeds.name], camel: ['pack-breeds', 'pack', packBreeds.name],
   llama: ['pack-breeds', 'pack', packBreeds.name], reindeer: ['pack-breeds', 'pack', packBreeds.name],
+  cattle: ['cattle-breeds', 'cattle', cattleBreeds.name], buffalo: ['cattle-breeds', 'cattle', cattleBreeds.name],
+  sheep: ['sheep-breeds', 'sheep', sheepBreeds.name], goat: ['sheep-breeds', 'sheep', sheepBreeds.name],
+  pig: ['farmyard-breeds', 'farmyard', farmyardBreeds.name], chicken: ['farmyard-breeds', 'farmyard', farmyardBreeds.name],
+  duck: ['farmyard-breeds', 'farmyard', farmyardBreeds.name], turkey: ['farmyard-breeds', 'farmyard', farmyardBreeds.name],
 };
 
 /** A tamed-animals item's card, which can open the story it comes from. */
@@ -372,5 +400,5 @@ function tamedCard(it: SportItem, ui: LayerTapUi) {
 
 export default function register(app: App) {
   APP = app;
-  app.register([dogBreeds, horseBreeds, packBreeds, tamedMap]);
+  app.register([dogBreeds, horseBreeds, packBreeds, cattleBreeds, sheepBreeds, farmyardBreeds, tamedMap]);
 }

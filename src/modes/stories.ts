@@ -560,8 +560,8 @@ export class StoryMode {
       };
       wrap.append(h('div', { class: 'chip-row' }, filter('sports-today', '🏟️', L('Sports today: where each is played', 'El deporte hoy: dónde se juega cada uno')), filter('sports', '⚽', L('Where sports were born', 'Dónde nacieron los deportes'))));
     }
-    // Animals we tamed and bred (v0.77.0; horses and pack animals v0.78.0): the breeds where each took shape, and the
-    // stories' places, on the map.
+    // Animals we tamed and bred (v0.77.0; horses and pack animals v0.78.0; farm animals v0.79.0): the breeds where each
+    // took shape, and the stories' places, on the map.
     if (this.kind === 'breeds') {
       const filter = (id: string, ic: string, label: string) => {
         const b = h('button', { type: 'button', class: 'pill story-browse-all', 'data-filter': id }, `${ic} ${label}`);
@@ -570,7 +570,10 @@ export class StoryMode {
       };
       wrap.append(h('div', { class: 'chip-row' }, filter('dog-breeds', '🐕', L('Dog breeds: where each began', 'Razas de perros: dónde empezó cada una')),
         filter('horse-breeds', '🐎', L('Horse breeds: where each began', 'Razas de caballos: dónde empezó cada una')),
-        filter('pack-breeds', '🐪', L('Donkeys, camels, llamas and reindeer: their breeds', 'Burros, camellos, llamas y renos: sus razas')), filter('tamed', '🐾', L('Where animals were tamed', 'Dónde se domesticaron los animales'))));
+        filter('pack-breeds', '🐪', L('Donkeys, camels, llamas and reindeer: their breeds', 'Burros, camellos, llamas y renos: sus razas')),
+        filter('cattle-breeds', '🐄', L('Cattle breeds: where each began', 'Razas de ganado vacuno: dónde empezó cada una')),
+        filter('sheep-breeds', '🐑', L('Sheep and goats: their breeds', 'Ovejas y cabras: sus razas')),
+        filter('farmyard-breeds', '🐓', L('Pigs and poultry: their breeds', 'Cerdos y aves de corral: sus razas')), filter('tamed', '🐾', L('Where animals were tamed', 'Dónde se domesticaron los animales'))));
     }
     for (const era of ERAS) {
       const items = this.index.filter((c) => c.era === era);

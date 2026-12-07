@@ -3,7 +3,9 @@
 Where each breed of a tamed animal began, when and why it was bred, which animals it came from and how it changed:
 the map filters of **Animals we tamed and bred** (Time travel). v0.77.0 has the dogs (`dogs/`); v0.78.0 the horses and
 ponies (`horses/`, `"animal": "horse"`) and the pack animals (`pack/`, `"animal": "pack"`: donkeys, mules, camels,
-llamas, alpacas and reindeer); farm animals and pets follow.
+llamas, alpacas and reindeer); v0.79.0 the farm animals: cattle (`cattle/`, with the zebu, the yak and the water buffalo),
+sheep and goats (`sheep/`, `"animal": "sheep"`) and pigs and poultry (`farmyard/`, `"animal": "farmyard"`: pigs,
+chickens, ducks, geese, turkeys, guinea fowl and quail); pets follow.
 
 One folder per animal (`dogs/`), one file per region of the world in it (`dogs/british-isles.json`...), checked and
 joined into `public/data/breeds-atlas/<animal>.json` by `build-atlas.mjs` (`--check` in CI).
@@ -96,6 +98,55 @@ The FCI's ten groups, with the dachshunds among the scent hounds and room for th
 | `llama` | Llamas (Ccara, Chaku) |
 | `alpaca` | Alpacas (Huacaya, Suri) |
 | `reindeer` | Reindeer (Nenets, Evenk, Chukotka, Even, the Sámi herds) |
+
+### Cattle (`cattle/`)
+
+Taurine cattle by their main use, then the humped and the other cattle:
+
+| `type` | Group |
+|---|---|
+| `dairy` | Dairy cattle (Holstein Friesian, Jersey, Guernsey, Brown Swiss, Ayrshire, Montbéliarde) |
+| `beef` | Beef cattle (Aberdeen Angus, Hereford, Charolais, Limousin, Belgian Blue, Wagyu) |
+| `dual` | Dual-purpose and draught cattle: milk, meat and the plough (Shorthorn, Simmental, Normande, Chianina, Podolica) |
+| `heritage` | Hill, island and heritage cattle (Highland, Galloway, Dexter, Kerry, White Park, Chillingham) |
+| `fighting` | Fighting, sport and festival cattle (the Spanish fighting bull, the Camargue bull, the Hérens) |
+| `criollo` | Criollo cattle of the Americas and their longhorns (Texas Longhorn, Criollo, Romosinuano, Florida Cracker) |
+| `zebu` | Zebu, the humped cattle of India and their crosses (Gir, Sahiwal, Ongole, Nelore, Brahman) |
+| `sanga` | African cattle: sanga and the other native breeds (Ankole, Boran, N'Dama, Nguni, Afrikaner, Kuri) |
+| `yak` | Yaks and their crosses (the Tibetan, Mongolian and Tianzhu White yaks, the dzo) |
+| `buffalo` | Water buffalo (Murrah, Nili-Ravi, the Mediterranean Italian buffalo, the swamp buffalo, the carabao) |
+| `wild` | Tamed wild cattle and the aurochs brought back (the aurochs, Heck cattle, Tauros, the gayal, Bali cattle) |
+
+### Sheep and goats (`sheep/`)
+
+| `type` | Group |
+|---|---|
+| `finewool` | Fine-wool sheep: the Merinos (Spanish, Saxon, Rambouillet, Australian Merino, Booroola) |
+| `longwool` | Longwool and lustre sheep (Leicester Longwool, Lincoln, Wensleydale, Romney, Cotswold, Border Leicester) |
+| `meat` | Meat and Down sheep (Suffolk, Texel, Southdown, Hampshire Down, Dorset, Charollais, Île-de-France) |
+| `hill` | Hill and mountain sheep (Scottish Blackface, Herdwick, Swaledale, Welsh Mountain, Cheviot, Churra) |
+| `primitive` | Northern short-tailed and primitive sheep (Soay, North Ronaldsay, Icelandic, Shetland, Hebridean, Manx Loaghtan) |
+| `fattail` | Fat-tailed and fat-rumped sheep (Awassi, Karakul, Tuj, Edilbaev, Damara, Somali) |
+| `dairysheep` | Dairy sheep (East Friesian, Lacaune, Assaf, Manchega, Sarda, Chios) |
+| `hair` | Hair sheep, which shed instead of being shorn (Dorper, Katahdin, Barbados Blackbelly, Pelibuey, Red Maasai) |
+| `dairygoat` | Dairy goats (Saanen, Toggenburg, Alpine, Anglo-Nubian, Damascus, LaMancha, Murciano-Granadina) |
+| `meatgoat` | Meat goats and village goats (Boer, Kiko, Black Bengal, Kalahari Red, the Spanish goat, the West African Dwarf) |
+| `fibregoat` | Fibre goats: mohair and cashmere (Angora, Changthangi, the Inner Mongolian and the Zalaa Jinst White cashmere goats) |
+
+### Pigs and poultry (`farmyard/`)
+
+| `type` | Group |
+|---|---|
+| `pig` | Pigs for pork and bacon, the breeds of today's farms (Large White, Landrace, Duroc, Pietrain, Hampshire, Berkshire) |
+| `heritagepig` | Lard, forest and heritage pigs (Mangalica, Iberian, Meishan, Gloucestershire Old Spots, Kunekune, Cinta Senese) |
+| `layer` | Laying hens (Leghorn, Minorca, Ancona, Hamburg, Araucana, the hybrids of today's farms) |
+| `table` | Table and dual-purpose chickens (Cornish, Plymouth Rock, Rhode Island Red, Orpington, Sussex, Brahma, Bresse) |
+| `gamefowl` | Game fowl and long-crowers (Aseel, Shamo, Malay, Old English Game, Onagadori, Denizli) |
+| `fancy` | Ornamental chickens and bantams (Silkie, Polish, Sebright, Frizzle, Ayam Cemani, Phoenix) |
+| `duck` | Ducks (Pekin, Indian Runner, Khaki Campbell, Rouen, Aylesbury, Muscovy, Call duck) |
+| `goose` | Geese (Toulouse, Embden, Chinese, African, Pilgrim, Sebastopol) |
+| `turkey` | Turkeys (Broad Breasted White, Bronze, Narragansett, Bourbon Red, Norfolk Black) |
+| `otherbird` | Guinea fowl and quail (the helmeted guinea fowl's farm breeds, the Japanese quail) |
 
 ## Writing the entries
 
