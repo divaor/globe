@@ -1,6 +1,6 @@
 # Eras and ideas, Food through time, Great structures, Peoples and civilizations, Life through time, Games of the world, Journeys and trade routes, Religions and philosophies, Writing and languages, Plagues and cures, Natural disasters: authoring guide
 
-Twelve time-travel collections share the story format of Wars and conquests:
+The time-travel collections share the story format of Wars and conquests:
 
 | Collection | Folder | What a story shows |
 |---|---|---|
@@ -11,6 +11,7 @@ Twelve time-travel collections share the story format of Wars and conquests:
 | Life through time | `scripts/data/life/` | the story of life on the drifting continents: first life, fossils, extinctions, dinosaurs, mammals, the Ice Age, tamed animals, species then and now (see [Life through time](#life-through-time) below) |
 | Games of the world | `scripts/data/games/` | every Summer and Winter Olympics and every men's and women's World Cup, with the countries that took part, medals, champions and boycotts; the Tour de France and the great marathons (see [Games of the world](#games-of-the-world) below) |
 | Sports through time | `scripts/data/sports/` | how the world's sports began and changed: the ancient and folk ball games, the first written rules, clubs, leagues and governing bodies, the trophies, the women who fought to play, and how one game split into many (see [Sports through time](#sports-through-time) below) |
+| Animals we tamed and bred | `scripts/data/breeds/` | how people tamed animals and bred them: where and when each was first kept, how it travelled with people, how breeds were made, by whom and for what, and how they changed; with the breeds of the world on the map (see [Animals we tamed and bred](#animals-we-tamed-and-bred) below) |
 | Journeys and trade routes | `scripts/data/journeys/` | great journeys followed leg by leg (Marco Polo, Ibn Battuta, Zheng He, Cook, the race to the Poles...) and the trade routes that carried silk, spices, gold, salt and silver, and enslaved people across the Atlantic (see [Journeys and trade routes](#journeys-and-trade-routes) below) |
 | Religions and philosophies | `scripts/data/beliefs/` | where faiths and schools of thought began and how they spread, told neutrally: founders and teachers, sacred places, texts, missions and pilgrimages, councils and reforms, persecutions, and where each is followed today (see [Religions and philosophies](#religions-and-philosophies) below) |
 | Writing and languages | `scripts/data/writing/` | the separate inventions of writing, how scripts spread and changed, the people who made and deciphered them, and how the great language families spread (see [Writing and languages](#writing-and-languages) below) |
@@ -274,6 +275,34 @@ the story (the ball games of the ancient world, how football split into codes, t
   apartheid sport and its boycotts), Aboriginal players and racism, Bloody Sunday at Croke Park in 1920, deaths and
   head injuries (1905 in American football, CTE), and workers who built stadiums. Credit the many places games came
   from: the Olmec, Maya and Aztec ballgame, China's cuju, Japan's kemari, Aboriginal and Native American games.
+
+## Animals we tamed and bred
+
+`scripts/data/breeds/` tells how people tamed animals and bred them. Each story follows one animal, or one turn of the
+story (wolves to dogs, the sheepdogs, the Victorian kennel clubs, the cost of breeding for looks). The breeds
+themselves, one by one, are in the breed atlas (`scripts/data/breeds-atlas/`, its own format in
+`scripts/data/breeds-atlas/README.md`), drawn by the map filter "Dog breeds" (v0.77.0).
+
+- **What a story tells:** where and when the wild animal was first kept, and what the evidence is (bones, DNA, burials,
+  art); how people and animals changed each other; how the animal travelled with farmers, traders and conquerors
+  (`moves`, from where it was taken to where it took root); the old working types; the breeders, clubs, shows and
+  standards that made the modern breeds; breeds lost and saved; and the animal today.
+- **Items** carry the animal as their `cat` (`dog`, `horse`, `cattle`...), whatever they are, and `type` says what:
+  `site` (an archaeological site: a burial, a cave, a settlement), `breed` (a breed or type where it took shape: use
+  its breed-atlas id as the item id, so the two meet), `person` (a breeder, a scientist; `life`, and `country`: their
+  ISO A3 code), `institution` (a kennel club, a breed club, a stud book, a research centre: `date` its founding),
+  `event` (a show, a trial, a ban, a discovery, a famous journey), `animal` (a famous single animal: Barry, Hachikō,
+  Balto, Laika; `life` its dates), `work` (a book, a painting, a study) and `place` (a town or region known for it).
+- **One thing, one id.** The same site, breed, club or person keeps one id in every story: `bonn-oberkassel`,
+  `the-kennel-club`, `american-kennel-club`, `fci`, `newcastle-dog-show-1859`, `crufts`, `max-von-stephanitz`,
+  `charles-darwin`; breeds by their atlas id (`border-collie`, `german-shepherd`).
+- **Be accurate about the science.** Where and when dogs were first tamed is still debated: give the evidence and the
+  competing ideas (one or more origins, Siberia or East Asia or Europe), the dates as ranges, and say "about". Many
+  breeds claim great age that DNA studies do not support; say what is legend and what is record.
+- **Be fair.** Name the harm as well as the achievement: breeding for looks (flat faces, sloping backs, inherited
+  diseases), dogs used against people (enslaved people hunted with dogs, the Conquest), breed bans, puppy farms, and
+  the native dogs lost when colonists' dogs replaced them (the Kurī, the Salish Wool Dog). Credit the peoples who
+  shaped animals: the Chukchi's sled dogs, the Tuareg's Azawakh, the Inca's llamas.
 
 ## Journeys and trade routes
 
