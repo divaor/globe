@@ -1,20 +1,46 @@
 {
   "animal": "horse",
-  "region": { "en": "France, the Low Countries and Switzerland", "es": "Francia, los Países Bajos, Bélgica y Suiza" },
+  "region": {
+    "en": "France, the Low Countries and Switzerland",
+    "es": "Francia, los Países Bajos, Bélgica y Suiza"
+  },
   "breeds": [
     {
       "id": "percheron",
-      "qid": null,
-      "name": { "en": "Percheron", "es": "Percherón" },
-      "aka": { "en": [], "es": ["Percheron"] },
+      "qid": "Q1232528",
+      "img": "Percherons attelés mondial du cheval percheron 2011Cl J Weber15 (24000846981).jpg",
+      "name": {
+        "en": "Percheron",
+        "es": "Percherón"
+      },
+      "aka": {
+        "en": [],
+        "es": [
+          "Percheron"
+        ]
+      },
       "type": "draught",
-      "at": [0.548, 48.52],
-      "place": { "en": "The Perche, around Mortagne-au-Perche, Orne, France", "es": "El Perche, en torno a Mortagne-au-Perche, Orne, Francia" },
+      "at": [
+        0.548,
+        48.52
+      ],
+      "place": {
+        "en": "The Perche, around Mortagne-au-Perche, Orne, France",
+        "es": "El Perche, en torno a Mortagne-au-Perche, Orne, Francia"
+      },
       "country": "FRA",
       "from": 1883,
-      "when": { "en": "Late 1700s–1880s", "es": "De fines del siglo XVIII a la década de 1880" },
-      "bredFor": { "en": "Pulling stagecoaches at the trot, then heavy farm work", "es": "Tirar de diligencias al trote, y luego trabajo pesado de granja" },
-      "parents": ["arabian"],
+      "when": {
+        "en": "Late 1700s–1880s",
+        "es": "De fines del siglo XVIII a la década de 1880"
+      },
+      "bredFor": {
+        "en": "Pulling stagecoaches at the trot, then heavy farm work",
+        "es": "Tirar de diligencias al trote, y luego trabajo pesado de granja"
+      },
+      "parents": [
+        "arabian"
+      ],
       "ancestry": {
         "en": "Horses of the Perche, with Arabian stallions in the late 1700s and early 1800s and heavier draught blood later",
         "es": "Caballos del Perche, con sementales árabes a fines del siglo XVIII y principios del XIX y luego sangre de tiro más pesada"
@@ -28,26 +54,65 @@
         "es": "Cuando los compradores estadounidenses pidieron tamaño, se crió más pesado y se volvió el clásico caballo de granja tordo o negro; miles cruzaron el Atlántico. Los tractores redujeron su número, pero sigue siendo común en Norteamérica, y en Francia tira de carros en granjas y ciudades."
       },
       "moments": [
-        { "year": 1823, "en": "Jean le Blanc, ancestor of all Percherons, is foaled", "es": "Nace Jean le Blanc, antepasado de todos los percherones" },
-        { "year": 1839, "en": "The first Percherons are shipped to the United States", "es": "Se envían los primeros percherones a Estados Unidos" },
-        { "year": 1883, "en": "The Société hippique percheronne opens its stud book", "es": "La Société hippique percheronne abre su libro genealógico" }
+        {
+          "year": 1823,
+          "en": "Jean le Blanc, ancestor of all Percherons, is foaled",
+          "es": "Nace Jean le Blanc, antepasado de todos los percherones"
+        },
+        {
+          "year": 1839,
+          "en": "The first Percherons are shipped to the United States",
+          "es": "Se envían los primeros percherones a Estados Unidos"
+        },
+        {
+          "year": 1883,
+          "en": "The Société hippique percheronne opens its stud book",
+          "es": "La Société hippique percheronne abre su libro genealógico"
+        }
       ],
       "status": "common",
-      "wp": 0,
-      "wiki": { "en": "Percheron", "es": "Percherón" }
+      "wp": 35,
+      "wiki": {
+        "en": "Percheron",
+        "es": "Percherón"
+      }
     },
     {
       "id": "boulonnais",
-      "qid": null,
-      "name": { "en": "Boulonnais", "es": "Boulonnais" },
-      "aka": { "en": ["Boulonnais horse", "White Marble Horse"], "es": ["Boulonés"] },
+      "qid": "Q588252",
+      "img": "Jument boulonnaise.jpg",
+      "name": {
+        "en": "Boulonnais",
+        "es": "Boulonnais"
+      },
+      "aka": {
+        "en": [
+          "Boulonnais horse",
+          "White Marble Horse"
+        ],
+        "es": [
+          "Boulonés"
+        ]
+      },
       "type": "draught",
-      "at": [1.745, 50.638],
-      "place": { "en": "The Boulonnais, around Boulogne-sur-Mer, Pas-de-Calais, France", "es": "El Boulonnais, en torno a Boulogne-sur-Mer, Paso de Calais, Francia" },
+      "at": [
+        1.745,
+        50.638
+      ],
+      "place": {
+        "en": "The Boulonnais, around Boulogne-sur-Mer, Pas-de-Calais, France",
+        "es": "El Boulonnais, en torno a Boulogne-sur-Mer, Paso de Calais, Francia"
+      },
       "country": "FRA",
       "from": 1886,
-      "when": { "en": "1700s–1880s", "es": "Del siglo XVIII a la década de 1880" },
-      "bredFor": { "en": "Carrying fresh fish from Boulogne to Paris; farm work", "es": "Llevar pescado fresco de Boulogne a París; trabajo de granja" },
+      "when": {
+        "en": "1700s–1880s",
+        "es": "Del siglo XVIII a la década de 1880"
+      },
+      "bredFor": {
+        "en": "Carrying fresh fish from Boulogne to Paris; farm work",
+        "es": "Llevar pescado fresco de Boulogne a París; trabajo de granja"
+      },
       "ancestry": {
         "en": "Local heavy horses of the Boulonnais; claims of Arab blood from Roman times or the Crusades are legend",
         "es": "Caballos pesados locales del Boulonnais; la sangre árabe de época romana o de las Cruzadas es leyenda"
@@ -61,25 +126,60 @@
         "es": "El pescado pasó al tren y el mareyeur ligero desapareció. La guerra y los tractores casi acabaron con la raza, y a fines del siglo XX se crió más pesada para carne. Hoy, rara y protegida, se usa para paseos en coche y en ferias agrícolas."
       },
       "moments": [
-        { "year": 1886, "en": "The Boulonnais stud book is opened", "es": "Se abre el libro genealógico del Boulonnais" }
+        {
+          "year": 1886,
+          "en": "The Boulonnais stud book is opened",
+          "es": "Se abre el libro genealógico del Boulonnais"
+        }
       ],
       "status": "vulnerable",
-      "wp": 0,
-      "wiki": { "en": "Boulonnais horse", "es": "" }
+      "wp": 16,
+      "wiki": {
+        "en": "Boulonnais horse",
+        "es": "Boulonnais (caballo)"
+      }
     },
     {
       "id": "ardennais",
-      "qid": null,
-      "name": { "en": "Ardennais", "es": "Ardenés" },
-      "aka": { "en": ["Ardennes horse", "Ardennes"], "es": ["Ardennais", "Caballo de las Ardenas"] },
+      "qid": "Q638976",
+      "img": "Etalon race ardennaise 1.jpg",
+      "name": {
+        "en": "Ardennais",
+        "es": "Ardenés"
+      },
+      "aka": {
+        "en": [
+          "Ardennes horse",
+          "Ardennes"
+        ],
+        "es": [
+          "Ardennais",
+          "Caballo de las Ardenas"
+        ]
+      },
       "type": "draught",
-      "at": [5.38, 49.92],
-      "place": { "en": "The Ardennes uplands of Belgium, Luxembourg and France", "es": "Las tierras altas de las Ardenas, en Bélgica, Luxemburgo y Francia" },
+      "at": [
+        5.38,
+        49.92
+      ],
+      "place": {
+        "en": "The Ardennes uplands of Belgium, Luxembourg and France",
+        "es": "Las tierras altas de las Ardenas, en Bélgica, Luxemburgo y Francia"
+      },
       "country": "BEL",
       "from": 1900,
-      "when": { "en": "Ardennes horses for centuries; stud books from about 1900", "es": "Caballos de las Ardenas desde hace siglos; libros genealógicos desde hacia 1900" },
-      "bredFor": { "en": "Farm work, artillery and forestry in rough uplands", "es": "Trabajo de granja, artillería y labores forestales en tierras altas" },
-      "parents": ["belgian-draught", "arabian"],
+      "when": {
+        "en": "Ardennes horses for centuries; stud books from about 1900",
+        "es": "Caballos de las Ardenas desde hace siglos; libros genealógicos desde hacia 1900"
+      },
+      "bredFor": {
+        "en": "Farm work, artillery and forestry in rough uplands",
+        "es": "Trabajo de granja, artillería y labores forestales en tierras altas"
+      },
+      "parents": [
+        "belgian-draught",
+        "arabian"
+      ],
       "ancestry": {
         "en": "Hardy horses of the Ardennes uplands, with some Arab and Thoroughbred blood in the 1800s and much Brabant blood later",
         "es": "Caballos resistentes de las Ardenas, con algo de sangre árabe y pura sangre en el siglo XIX y mucha sangre brabanzona después"
@@ -93,22 +193,57 @@
         "es": "De un caballo vivo de alrededor de 1,50 m pasó a ser un caballo de tiro macizo, castaño o ruano, criado en gran parte para carne a fines del siglo XX. Hoy se aprecia en el trabajo forestal, los viñedos y el ocio, y dio origen a razas pesadas hasta en Suecia y Rusia."
       },
       "status": "common",
-      "wp": 0,
-      "wiki": { "en": "Ardennais", "es": "" }
+      "wp": 23,
+      "wiki": {
+        "en": "Ardennais",
+        "es": "Ardenner (caballo)"
+      }
     },
     {
       "id": "breton-horse",
-      "qid": null,
-      "name": { "en": "Breton", "es": "Bretón" },
-      "aka": { "en": ["Breton horse", "Trait Breton", "Postier Breton"], "es": ["Trait breton", "Postier bretón", "Caballo bretón"] },
+      "qid": "Q514553",
+      "img": "Reine de Since.jpg",
+      "name": {
+        "en": "Breton",
+        "es": "Bretón"
+      },
+      "aka": {
+        "en": [
+          "Breton horse",
+          "Trait Breton",
+          "Postier Breton"
+        ],
+        "es": [
+          "Trait breton",
+          "Postier bretón",
+          "Caballo bretón"
+        ]
+      },
       "type": "draught",
-      "at": [-4.07, 48.51],
-      "place": { "en": "Brittany, from the north of Finistère to the national stud at Lamballe, France", "es": "Bretaña, del norte de Finisterre a la yeguada nacional de Lamballe, Francia" },
+      "at": [
+        -4.07,
+        48.51
+      ],
+      "place": {
+        "en": "Brittany, from the north of Finistère to the national stud at Lamballe, France",
+        "es": "Bretaña, del norte de Finisterre a la yeguada nacional de Lamballe, Francia"
+      },
       "country": "FRA",
       "from": 1909,
-      "when": { "en": "1800s–1909", "es": "Del siglo XIX a 1909" },
-      "bredFor": { "en": "Farm work, and pulling artillery and post carriages", "es": "Trabajo de granja y tiro de artillería y coches de posta" },
-      "parents": ["percheron", "ardennais", "boulonnais", "norfolk-trotter"],
+      "when": {
+        "en": "1800s–1909",
+        "es": "Del siglo XIX a 1909"
+      },
+      "bredFor": {
+        "en": "Farm work, and pulling artillery and post carriages",
+        "es": "Trabajo de granja y tiro de artillería y coches de posta"
+      },
+      "parents": [
+        "percheron",
+        "ardennais",
+        "boulonnais",
+        "norfolk-trotter"
+      ],
       "ancestry": {
         "en": "Small native Breton horses, with Percheron, Ardennais and Boulonnais blood for the heavy type and Norfolk Trotter blood for the Postier",
         "es": "Pequeños caballos nativos bretones, con sangre percherona, ardenesa y boulonnais en el tipo pesado y de trotón de Norfolk en el Postier"
@@ -122,26 +257,61 @@
         "es": "El Postier tiró de los cañones franceses en las guerras mundiales. Con los tractores, el bretón se crió más pesado, sobre todo para carne. Casi siempre alazán, es una de las razas de tiro francesas más numerosas, y se ha llevado a Japón para criar caballos de carreras de trineos pesados."
       },
       "moments": [
-        { "year": 1825, "en": "The national stud of Lamballe is founded", "es": "Se funda la yeguada nacional de Lamballe" },
-        { "year": 1909, "en": "The Breton stud book is opened", "es": "Se abre el libro genealógico del bretón" }
+        {
+          "year": 1825,
+          "en": "The national stud of Lamballe is founded",
+          "es": "Se funda la yeguada nacional de Lamballe"
+        },
+        {
+          "year": 1909,
+          "en": "The Breton stud book is opened",
+          "es": "Se abre el libro genealógico del bretón"
+        }
       ],
       "status": "common",
-      "wp": 0,
-      "wiki": { "en": "Breton horse", "es": "" }
+      "wp": 15,
+      "wiki": {
+        "en": "Breton horse",
+        "es": "Caballo bretón"
+      }
     },
     {
       "id": "comtois",
       "qid": null,
-      "name": { "en": "Comtois", "es": "Comtois" },
-      "aka": { "en": ["Comtois horse"], "es": ["Caballo comtois"] },
+      "name": {
+        "en": "Comtois",
+        "es": "Comtois"
+      },
+      "aka": {
+        "en": [
+          "Comtois horse"
+        ],
+        "es": [
+          "Caballo comtois"
+        ]
+      },
       "type": "draught",
-      "at": [6.8, 47.25],
-      "place": { "en": "The Jura mountains of Franche-Comté, around Maîche, Doubs, France", "es": "Las montañas del Jura, en el Franco Condado, en torno a Maîche, Doubs, Francia" },
+      "at": [
+        6.8,
+        47.25
+      ],
+      "place": {
+        "en": "The Jura mountains of Franche-Comté, around Maîche, Doubs, France",
+        "es": "Las montañas del Jura, en el Franco Condado, en torno a Maîche, Doubs, Francia"
+      },
       "country": "FRA",
       "from": 1919,
-      "when": { "en": "Mountain horses for centuries; stud book 1919", "es": "Caballos de montaña desde hace siglos; libro genealógico en 1919" },
-      "bredFor": { "en": "Farm and forest work in the mountains", "es": "Trabajo agrícola y forestal en la montaña" },
-      "parents": ["ardennais"],
+      "when": {
+        "en": "Mountain horses for centuries; stud book 1919",
+        "es": "Caballos de montaña desde hace siglos; libro genealógico en 1919"
+      },
+      "bredFor": {
+        "en": "Farm and forest work in the mountains",
+        "es": "Trabajo agrícola y forestal en la montaña"
+      },
+      "parents": [
+        "ardennais"
+      ],
       "ancestry": {
         "en": "Horses of the Jura, said to descend from horses brought by the Burgundians in the 400s, with Ardennais blood in the early 1900s",
         "es": "Caballos del Jura, que según se dice descienden de los traídos por los burgundios en el siglo V, con sangre ardenesa a principios del XX"
@@ -155,25 +325,59 @@
         "es": "Criado más pesado para carne cuando los tractores le quitaron el trabajo, después se seleccionó de nuevo hacia un tipo más ligero y vivo para el trabajo forestal, los viñedos y los paseos en coche. Es una de las razas de tiro francesas más numerosas."
       },
       "moments": [
-        { "year": 1919, "en": "The Comtois stud book is opened", "es": "Se abre el libro genealógico del comtois" }
+        {
+          "year": 1919,
+          "en": "The Comtois stud book is opened",
+          "es": "Se abre el libro genealógico del comtois"
+        }
       ],
       "status": "common",
       "wp": 0,
-      "wiki": { "en": "Comtois horse", "es": "" }
+      "wiki": {
+        "en": "Comtois horse",
+        "es": ""
+      }
     },
     {
       "id": "auxois",
       "qid": null,
-      "name": { "en": "Auxois", "es": "Auxois" },
-      "aka": { "en": ["Auxois horse"], "es": ["Caballo auxois"] },
+      "name": {
+        "en": "Auxois",
+        "es": "Auxois"
+      },
+      "aka": {
+        "en": [
+          "Auxois horse"
+        ],
+        "es": [
+          "Caballo auxois"
+        ]
+      },
       "type": "draught",
-      "at": [4.334, 47.491],
-      "place": { "en": "The Auxois, around Semur-en-Auxois, Côte-d’Or, Burgundy, France", "es": "El Auxois, en torno a Semur-en-Auxois, Côte-d’Or, Borgoña, Francia" },
+      "at": [
+        4.334,
+        47.491
+      ],
+      "place": {
+        "en": "The Auxois, around Semur-en-Auxois, Côte-d’Or, Burgundy, France",
+        "es": "El Auxois, en torno a Semur-en-Auxois, Côte-d’Or, Borgoña, Francia"
+      },
       "country": "FRA",
       "from": 1913,
-      "when": { "en": "1800s–1913", "es": "Del siglo XIX a 1913" },
-      "bredFor": { "en": "Farm work on the heavy soils of Burgundy", "es": "Trabajo de granja en las tierras pesadas de Borgoña" },
-      "parents": ["ardennais", "trait-du-nord", "percheron", "boulonnais"],
+      "when": {
+        "en": "1800s–1913",
+        "es": "Del siglo XIX a 1913"
+      },
+      "bredFor": {
+        "en": "Farm work on the heavy soils of Burgundy",
+        "es": "Trabajo de granja en las tierras pesadas de Borgoña"
+      },
+      "parents": [
+        "ardennais",
+        "trait-du-nord",
+        "percheron",
+        "boulonnais"
+      ],
       "ancestry": {
         "en": "The old farm horse of Burgundy, crossed with Percheron and Boulonnais and then above all Ardennais and Trait du Nord stallions",
         "es": "El viejo caballo de granja de Borgoña, cruzado con sementales percherones y boulonnais y luego sobre todo ardeneses y Trait du Nord"
@@ -188,21 +392,52 @@
       },
       "status": "vulnerable",
       "wp": 0,
-      "wiki": { "en": "Auxois horse", "es": "" }
+      "wiki": {
+        "en": "Auxois horse",
+        "es": ""
+      }
     },
     {
       "id": "trait-du-nord",
-      "qid": null,
-      "name": { "en": "Trait du Nord", "es": "Trait du Nord" },
-      "aka": { "en": ["Ardennais du Nord", "Northern Draught"], "es": ["Tiro del norte"] },
+      "qid": "Q1432465",
+      "img": "Trait du nord02 SDA2010.JPG",
+      "name": {
+        "en": "Trait du Nord",
+        "es": "Trait du Nord"
+      },
+      "aka": {
+        "en": [
+          "Ardennais du Nord",
+          "Northern Draught"
+        ],
+        "es": [
+          "Tiro del norte"
+        ]
+      },
       "type": "draught",
-      "at": [3.3, 50.45],
-      "place": { "en": "French Flanders and Hainaut, Nord, on the Belgian border, France", "es": "Flandes francés y Henao, Nord, junto a la frontera belga, Francia" },
+      "at": [
+        3.3,
+        50.45
+      ],
+      "place": {
+        "en": "French Flanders and Hainaut, Nord, on the Belgian border, France",
+        "es": "Flandes francés y Henao, Nord, junto a la frontera belga, Francia"
+      },
       "country": "FRA",
       "from": 1919,
-      "when": { "en": "1800s–early 1900s", "es": "Del siglo XIX a principios del XX" },
-      "bredFor": { "en": "Heavy farm work on the rich northern plains", "es": "Trabajo pesado de granja en las ricas llanuras del norte" },
-      "parents": ["belgian-draught", "ardennais", "boulonnais"],
+      "when": {
+        "en": "1800s–early 1900s",
+        "es": "Del siglo XIX a principios del XX"
+      },
+      "bredFor": {
+        "en": "Heavy farm work on the rich northern plains",
+        "es": "Trabajo pesado de granja en las ricas llanuras del norte"
+      },
+      "parents": [
+        "belgian-draught",
+        "ardennais",
+        "boulonnais"
+      ],
       "ancestry": {
         "en": "Heavy farm horses of French Flanders and Hainaut, with Brabant, Ardennais and Boulonnais blood",
         "es": "Caballos de granja pesados de Flandes francés y Henao, con sangre brabanzona, ardenesa y boulonnais"
@@ -216,21 +451,50 @@
         "es": "Una de las razas francesas más pesadas, se crió para carne cuando llegaron los tractores y bajó a unos cientos de animales. Hoy, rara y protegida, trabaja en huertas y bosques y se muestra en ferias agrícolas."
       },
       "status": "vulnerable",
-      "wp": 0,
-      "wiki": { "en": "Trait du Nord", "es": "" }
+      "wp": 10,
+      "wiki": {
+        "en": "Trait du Nord",
+        "es": ""
+      }
     },
     {
       "id": "poitevin-mulassier",
-      "qid": null,
-      "name": { "en": "Poitevin mulassier", "es": "Poitevin mulassier" },
-      "aka": { "en": ["Poitevin horse", "Trait mulassier", "Mulassier"], "es": ["Mulassier", "Caballo poitevino"] },
+      "qid": "Q250799",
+      "img": "Poitevin-mulassier01 SDA2012.JPG",
+      "name": {
+        "en": "Poitevin mulassier",
+        "es": "Poitevin mulassier"
+      },
+      "aka": {
+        "en": [
+          "Poitevin horse",
+          "Trait mulassier",
+          "Mulassier"
+        ],
+        "es": [
+          "Mulassier",
+          "Caballo poitevino"
+        ]
+      },
       "type": "draught",
-      "at": [-0.46, 46.32],
-      "place": { "en": "The Poitou marshes and plains, around Niort, Deux-Sèvres, France", "es": "Las marismas y llanuras del Poitou, en torno a Niort, Deux-Sèvres, Francia" },
+      "at": [
+        -0.46,
+        46.32
+      ],
+      "place": {
+        "en": "The Poitou marshes and plains, around Niort, Deux-Sèvres, France",
+        "es": "Las marismas y llanuras del Poitou, en torno a Niort, Deux-Sèvres, Francia"
+      },
       "country": "FRA",
       "from": 1884,
-      "when": { "en": "1600s–1884", "es": "Del siglo XVII a 1884" },
-      "bredFor": { "en": "Bearing mules by Poitou donkey jacks", "es": "Dar mulas cruzadas con garañones del Poitou" },
+      "when": {
+        "en": "1600s–1884",
+        "es": "Del siglo XVII a 1884"
+      },
+      "bredFor": {
+        "en": "Bearing mules by Poitou donkey jacks",
+        "es": "Dar mulas cruzadas con garañones del Poitou"
+      },
       "ancestry": {
         "en": "Heavy Flemish and Dutch horses brought by the Dutch engineers who drained the Poitou marshes in the 1600s",
         "es": "Caballos pesados flamencos y holandeses traídos por los ingenieros holandeses que drenaron las marismas del Poitou en el siglo XVII"
@@ -244,25 +508,58 @@
         "es": "Las mulas perdieron su trabajo ante las máquinas tras la Segunda Guerra Mundial, y la raza casi desapareció. La conservación de las últimas décadas ha salvado unos cientos, a menudo bayos, castaños o negros, de cascos grandes; algunas aún dan mulas y otras trabajan en granjas y en el ocio."
       },
       "moments": [
-        { "year": 1884, "en": "The stud book for mule-breeding mares is opened", "es": "Se abre el libro genealógico de las yeguas muleras" }
+        {
+          "year": 1884,
+          "en": "The stud book for mule-breeding mares is opened",
+          "es": "Se abre el libro genealógico de las yeguas muleras"
+        }
       ],
       "status": "vulnerable",
-      "wp": 0,
-      "wiki": { "en": "Poitevin horse", "es": "" }
+      "wp": 12,
+      "wiki": {
+        "en": "Poitevin horse",
+        "es": ""
+      }
     },
     {
       "id": "cob-normand",
       "qid": null,
-      "name": { "en": "Cob Normand", "es": "Cob normando" },
-      "aka": { "en": ["Norman Cob"], "es": ["Cob Normand"] },
+      "name": {
+        "en": "Cob Normand",
+        "es": "Cob normando"
+      },
+      "aka": {
+        "en": [
+          "Norman Cob"
+        ],
+        "es": [
+          "Cob Normand"
+        ]
+      },
       "type": "draught",
-      "at": [-1.09, 49.116],
-      "place": { "en": "The national stud at Saint-Lô, Manche, Normandy, France", "es": "La yeguada nacional de Saint-Lô, Mancha, Normandía, Francia" },
+      "at": [
+        -1.09,
+        49.116
+      ],
+      "place": {
+        "en": "The national stud at Saint-Lô, Manche, Normandy, France",
+        "es": "La yeguada nacional de Saint-Lô, Mancha, Normandía, Francia"
+      },
       "country": "FRA",
       "from": 1950,
-      "when": { "en": "1800s–1950", "es": "Del siglo XIX a 1950" },
-      "bredFor": { "en": "Pulling carriages, army wagons and farm carts", "es": "Tirar de carruajes, carros del ejército y carretas de granja" },
-      "parents": ["anglo-norman", "thoroughbred", "norfolk-trotter"],
+      "when": {
+        "en": "1800s–1950",
+        "es": "Del siglo XIX a 1950"
+      },
+      "bredFor": {
+        "en": "Pulling carriages, army wagons and farm carts",
+        "es": "Tirar de carruajes, carros del ejército y carretas de granja"
+      },
+      "parents": [
+        "anglo-norman",
+        "thoroughbred",
+        "norfolk-trotter"
+      ],
       "ancestry": {
         "en": "The heavier carriage type of the Anglo-Norman, from Norman mares and Thoroughbred and Norfolk Trotter stallions",
         "es": "El tipo de carruaje más pesado del anglonormando, de yeguas normandas y sementales pura sangre y trotones de Norfolk"
@@ -276,25 +573,62 @@
         "es": "Más pesado que el viejo cob del ejército pero más ligero que otras razas de tiro francesas, perdió su trabajo militar y agrícola y hoy es raro. Se cría para concursos de enganche, ocio y ferias, y Saint-Lô aún guarda sus sementales."
       },
       "moments": [
-        { "year": 1950, "en": "The Cob Normand stud book is opened", "es": "Se abre el libro genealógico del Cob normando" }
+        {
+          "year": 1950,
+          "en": "The Cob Normand stud book is opened",
+          "es": "Se abre el libro genealógico del Cob normando"
+        }
       ],
       "status": "vulnerable",
       "wp": 0,
-      "wiki": { "en": "Cob Normand", "es": "" }
+      "wiki": {
+        "en": "Cob Normand",
+        "es": ""
+      }
     },
     {
       "id": "selle-francais",
-      "qid": null,
-      "name": { "en": "Selle Français", "es": "Silla francés" },
-      "aka": { "en": ["French Saddle Horse", "SF"], "es": ["Selle Français", "Caballo de silla francés"] },
+      "qid": "Q1070901",
+      "img": "CHI Genève 2013 - 20131212 - Eric Lamaze et Quelmec du Gery.jpg",
+      "name": {
+        "en": "Selle Français",
+        "es": "Silla francés"
+      },
+      "aka": {
+        "en": [
+          "French Saddle Horse",
+          "SF"
+        ],
+        "es": [
+          "Selle Français",
+          "Caballo de silla francés"
+        ]
+      },
       "type": "warmblood",
-      "at": [0.144, 48.742],
-      "place": { "en": "Normandy; the national stud of Le Pin, Orne, France", "es": "Normandía; la yeguada nacional de Le Pin, Orne, Francia" },
+      "at": [
+        0.144,
+        48.742
+      ],
+      "place": {
+        "en": "Normandy; the national stud of Le Pin, Orne, France",
+        "es": "Normandía; la yeguada nacional de Le Pin, Orne, Francia"
+      },
       "country": "FRA",
       "from": 1958,
-      "when": { "en": "1800s–1958", "es": "Del siglo XIX a 1958" },
-      "bredFor": { "en": "Show jumping and riding; once the cavalry", "es": "Salto y monta; antes la caballería" },
-      "parents": ["anglo-norman", "thoroughbred", "anglo-arab", "french-trotter"],
+      "when": {
+        "en": "1800s–1958",
+        "es": "Del siglo XIX a 1958"
+      },
+      "bredFor": {
+        "en": "Show jumping and riding; once the cavalry",
+        "es": "Salto y monta; antes la caballería"
+      },
+      "parents": [
+        "anglo-norman",
+        "thoroughbred",
+        "anglo-arab",
+        "french-trotter"
+      ],
       "ancestry": {
         "en": "French half-blood saddle horses, above all the Anglo-Norman, with Thoroughbred, Anglo-Arab and trotter blood",
         "es": "Caballos de silla mestizos franceses, sobre todo el anglonormando, con sangre pura sangre, angloárabe y trotona"
@@ -308,28 +642,76 @@
         "es": "Más alto y ligero que los viejos caballos de caballería, se volvió uno de los grandes caballos de salto del mundo. Su libro admite hoy también sangre de warmbloods extranjeros, y la cría, antes en manos de las yeguadas del Estado, pasó a criadores privados."
       },
       "moments": [
-        { "year": 1715, "en": "The royal stud of Le Pin is founded in Normandy", "es": "Se funda la yeguada real de Le Pin, en Normandía" },
-        { "year": 1958, "en": "The regional saddle horses are joined as the Selle Français", "es": "Los caballos de silla regionales se unen como Selle Français" },
-        { "year": 1988, "en": "Jappeloup wins Olympic show-jumping gold in Seoul", "es": "Jappeloup gana el oro olímpico de salto en Seúl" },
-        { "year": 2004, "en": "Baloubet du Rouet wins Olympic show-jumping gold in Athens", "es": "Baloubet du Rouet gana el oro olímpico de salto en Atenas" }
+        {
+          "year": 1715,
+          "en": "The royal stud of Le Pin is founded in Normandy",
+          "es": "Se funda la yeguada real de Le Pin, en Normandía"
+        },
+        {
+          "year": 1958,
+          "en": "The regional saddle horses are joined as the Selle Français",
+          "es": "Los caballos de silla regionales se unen como Selle Français"
+        },
+        {
+          "year": 1988,
+          "en": "Jappeloup wins Olympic show-jumping gold in Seoul",
+          "es": "Jappeloup gana el oro olímpico de salto en Seúl"
+        },
+        {
+          "year": 2004,
+          "en": "Baloubet du Rouet wins Olympic show-jumping gold in Athens",
+          "es": "Baloubet du Rouet gana el oro olímpico de salto en Atenas"
+        }
       ],
       "status": "common",
-      "wp": 0,
-      "wiki": { "en": "Selle Français", "es": "Silla francés" }
+      "wp": 18,
+      "wiki": {
+        "en": "Selle Français",
+        "es": "Silla francés"
+      }
     },
     {
       "id": "french-trotter",
-      "qid": null,
-      "name": { "en": "French Trotter", "es": "Trotón francés" },
-      "aka": { "en": ["Trotteur Français"], "es": ["Trotador francés", "Trotteur français"] },
+      "qid": "Q1452492",
+      "img": "Prix de Belesta 2016 - Toulouse La Cépière, trot monté 8758.jpg",
+      "name": {
+        "en": "French Trotter",
+        "es": "Trotón francés"
+      },
+      "aka": {
+        "en": [
+          "Trotteur Français"
+        ],
+        "es": [
+          "Trotador francés",
+          "Trotteur français"
+        ]
+      },
       "type": "racing",
-      "at": [-1.62, 49.635],
-      "place": { "en": "Normandy, from the first trotting races at Cherbourg, France", "es": "Normandía, desde las primeras carreras al trote en Cherburgo, Francia" },
+      "at": [
+        -1.62,
+        49.635
+      ],
+      "place": {
+        "en": "Normandy, from the first trotting races at Cherbourg, France",
+        "es": "Normandía, desde las primeras carreras al trote en Cherburgo, Francia"
+      },
       "country": "FRA",
       "from": 1836,
-      "when": { "en": "1830s–1906", "es": "De la década de 1830 a 1906" },
-      "bredFor": { "en": "Trotting races, in harness and under saddle", "es": "Carreras al trote, enganchado y montado" },
-      "parents": ["anglo-norman", "norfolk-trotter", "thoroughbred", "standardbred"],
+      "when": {
+        "en": "1830s–1906",
+        "es": "De la década de 1830 a 1906"
+      },
+      "bredFor": {
+        "en": "Trotting races, in harness and under saddle",
+        "es": "Carreras al trote, enganchado y montado"
+      },
+      "parents": [
+        "anglo-norman",
+        "norfolk-trotter",
+        "thoroughbred",
+        "standardbred"
+      ],
       "ancestry": {
         "en": "Norman mares crossed with Norfolk Trotter and Thoroughbred stallions; some American Standardbred blood later",
         "es": "Yeguas normandas cruzadas con sementales trotones de Norfolk y pura sangre; luego algo de Standardbred americano"
@@ -343,29 +725,79 @@
         "es": "Desde fines del siglo XX entró algo de sangre Standardbred americana que lo hizo más rápido, pero sigue siendo más grande y fuerte que el Standardbred y corre distancias más largas. Muchos trotones retirados pasan a ser caballos de monta y de deporte."
       },
       "moments": [
-        { "year": 1836, "en": "First trotting races at Cherbourg", "es": "Primeras carreras al trote en Cherburgo" },
-        { "year": 1883, "en": "Fuschia, the breed’s great sire, is foaled", "es": "Nace Fuschia, el gran semental de la raza" },
-        { "year": 1906, "en": "The French Trotter stud book is opened", "es": "Se abre el libro genealógico del trotón francés" },
-        { "year": 1920, "en": "First Prix d’Amérique at Vincennes", "es": "Primer Prix d’Amérique, en Vincennes" },
-        { "year": 1990, "en": "Ourasi wins his fourth Prix d’Amérique", "es": "Ourasi gana su cuarto Prix d’Amérique" }
+        {
+          "year": 1836,
+          "en": "First trotting races at Cherbourg",
+          "es": "Primeras carreras al trote en Cherburgo"
+        },
+        {
+          "year": 1883,
+          "en": "Fuschia, the breed’s great sire, is foaled",
+          "es": "Nace Fuschia, el gran semental de la raza"
+        },
+        {
+          "year": 1906,
+          "en": "The French Trotter stud book is opened",
+          "es": "Se abre el libro genealógico del trotón francés"
+        },
+        {
+          "year": 1920,
+          "en": "First Prix d’Amérique at Vincennes",
+          "es": "Primer Prix d’Amérique, en Vincennes"
+        },
+        {
+          "year": 1990,
+          "en": "Ourasi wins his fourth Prix d’Amérique",
+          "es": "Ourasi gana su cuarto Prix d’Amérique"
+        }
       ],
       "status": "common",
-      "wp": 0,
-      "wiki": { "en": "French Trotter", "es": "" }
+      "wp": 11,
+      "wiki": {
+        "en": "French Trotter",
+        "es": ""
+      }
     },
     {
       "id": "anglo-arab",
-      "qid": null,
-      "name": { "en": "Anglo-Arab", "es": "Angloárabe" },
-      "aka": { "en": ["Anglo-Arabian", "French Anglo-Arab"], "es": ["Anglo-árabe"] },
+      "qid": "Q541046",
+      "img": "Etalon Anglo-arabe.JPG",
+      "name": {
+        "en": "Anglo-Arab",
+        "es": "Angloárabe"
+      },
+      "aka": {
+        "en": [
+          "Anglo-Arabian",
+          "French Anglo-Arab"
+        ],
+        "es": [
+          "Anglo-árabe"
+        ]
+      },
       "type": "racing",
-      "at": [1.383, 45.398],
-      "place": { "en": "The national stud of Pompadour, Corrèze, France", "es": "La yeguada nacional de Pompadour, Corrèze, Francia" },
+      "at": [
+        1.383,
+        45.398
+      ],
+      "place": {
+        "en": "The national stud of Pompadour, Corrèze, France",
+        "es": "La yeguada nacional de Pompadour, Corrèze, Francia"
+      },
       "country": "FRA",
       "from": 1843,
-      "when": { "en": "1820s–1850s", "es": "De la década de 1820 a la de 1850" },
-      "bredFor": { "en": "Riding and the cavalry; later eventing", "es": "Monta y caballería; luego concurso completo" },
-      "parents": ["arabian", "thoroughbred"],
+      "when": {
+        "en": "1820s–1850s",
+        "es": "De la década de 1820 a la de 1850"
+      },
+      "bredFor": {
+        "en": "Riding and the cavalry; later eventing",
+        "es": "Monta y caballería; luego concurso completo"
+      },
+      "parents": [
+        "arabian",
+        "thoroughbred"
+      ],
       "ancestry": {
         "en": "Arabian and Thoroughbred horses crossed at the French national studs",
         "es": "Caballos árabes y pura sangre cruzados en las yeguadas nacionales francesas"
@@ -379,25 +811,59 @@
         "es": "Ya sin caballería, se volvió un buen caballo de concurso completo y de monta, y su sangre pasó al Selle Français. Hoy se crían menos, porque los criadores prefieren los warmbloods."
       },
       "moments": [
-        { "year": 1843, "en": "Eugène Gayot takes charge of the Pompadour stud", "es": "Eugène Gayot asume la dirección de la yeguada de Pompadour" }
+        {
+          "year": 1843,
+          "en": "Eugène Gayot takes charge of the Pompadour stud",
+          "es": "Eugène Gayot asume la dirección de la yeguada de Pompadour"
+        }
       ],
       "status": "common",
-      "wp": 0,
-      "wiki": { "en": "Anglo-Arabian", "es": "Angloárabe" }
+      "wp": 23,
+      "wiki": {
+        "en": "Anglo-Arabian",
+        "es": "Angloárabe"
+      }
     },
     {
       "id": "camargue-horse",
-      "qid": null,
-      "name": { "en": "Camargue horse", "es": "Caballo de la Camarga" },
-      "aka": { "en": ["Camargue"], "es": ["Camargue", "Camargués"] },
+      "qid": "Q846312",
+      "img": "White Horse of the Camargue.jpg",
+      "name": {
+        "en": "Camargue horse",
+        "es": "Caballo de la Camarga"
+      },
+      "aka": {
+        "en": [
+          "Camargue"
+        ],
+        "es": [
+          "Camargue",
+          "Camargués"
+        ]
+      },
       "type": "native",
-      "at": [4.5, 43.55],
-      "place": { "en": "The Camargue, the Rhône delta, Provence, France", "es": "La Camarga, el delta del Ródano, Provenza, Francia" },
+      "at": [
+        4.5,
+        43.55
+      ],
+      "place": {
+        "en": "The Camargue, the Rhône delta, Provence, France",
+        "es": "La Camarga, el delta del Ródano, Provenza, Francia"
+      },
       "country": "FRA",
       "from": 1978,
-      "when": { "en": "Delta horses for centuries; stud book 1978", "es": "Caballos del delta desde hace siglos; libro genealógico en 1978" },
-      "bredFor": { "en": "Herding black bulls in the marshes", "es": "Arrear toros negros en las marismas" },
-      "parents": ["barb", "arabian"],
+      "when": {
+        "en": "Delta horses for centuries; stud book 1978",
+        "es": "Caballos del delta desde hace siglos; libro genealógico en 1978"
+      },
+      "bredFor": {
+        "en": "Herding black bulls in the marshes",
+        "es": "Arrear toros negros en las marismas"
+      },
+      "parents": [
+        "barb",
+        "arabian"
+      ],
       "ancestry": {
         "en": "Horses of the Rhône delta, with some Arab, Barb and other stallions in the 1800s; a pure line from prehistoric horses is legend",
         "es": "Caballos del delta del Ródano, con algunos sementales árabes, berberiscos y otros en el siglo XIX; una línea pura desde caballos prehistóricos es leyenda"
@@ -411,26 +877,65 @@
         "es": "Algunas manadas aún viven todo el año en las marismas y se reúnen una vez al año, pero la mayoría de los caballos llevan hoy turistas por el delta o compiten en pruebas de monta camarguesa. La película Crin blanca (1953) los hizo famosos."
       },
       "moments": [
-        { "year": 1953, "en": "The film White Mane (Crin-Blanc) makes the horses famous", "es": "La película Crin blanca hace famosos a estos caballos" },
-        { "year": 1978, "en": "France recognises the breed and opens its stud book", "es": "Francia reconoce la raza y abre su libro genealógico" }
+        {
+          "year": 1953,
+          "en": "The film White Mane (Crin-Blanc) makes the horses famous",
+          "es": "La película Crin blanca hace famosos a estos caballos"
+        },
+        {
+          "year": 1978,
+          "en": "France recognises the breed and opens its stud book",
+          "es": "Francia reconoce la raza y abre su libro genealógico"
+        }
       ],
       "status": "common",
-      "wp": 0,
-      "wiki": { "en": "Camargue horse", "es": "Camargue (caballo)" }
+      "wp": 23,
+      "wiki": {
+        "en": "Camargue horse",
+        "es": "Camargue (caballo)"
+      }
     },
     {
       "id": "pottok",
-      "qid": null,
-      "name": { "en": "Pottok", "es": "Pottoka" },
-      "aka": { "en": ["Pottoka", "Basque pony"], "es": ["Pottok", "Poni vasco"] },
+      "qid": "Q1890204",
+      "img": "2016 biriatu xoldokogaina 09.jpg",
+      "name": {
+        "en": "Pottok",
+        "es": "Pottoka"
+      },
+      "aka": {
+        "en": [
+          "Pottoka",
+          "Basque pony"
+        ],
+        "es": [
+          "Pottok",
+          "Poni vasco"
+        ]
+      },
       "type": "pony",
-      "at": [-1.444, 43.341],
-      "place": { "en": "The hills of the French Basque Country, around Espelette, Pyrénées-Atlantiques, France", "es": "Los montes del País Vasco francés, en torno a Espelette, Pirineos Atlánticos, Francia" },
+      "at": [
+        -1.444,
+        43.341
+      ],
+      "place": {
+        "en": "The hills of the French Basque Country, around Espelette, Pyrénées-Atlantiques, France",
+        "es": "Los montes del País Vasco francés, en torno a Espelette, Pirineos Atlánticos, Francia"
+      },
       "country": "FRA",
       "from": 1970,
-      "when": { "en": "Hill ponies for centuries; stud book 1970", "es": "Ponis de monte desde hace siglos; libro genealógico en 1970" },
-      "bredFor": { "en": "Living free on the hills; pack work, mines and riding", "es": "Vivir libres en los montes; carga, minas y monta" },
-      "parents": ["welsh-pony-and-cob", "arabian"],
+      "when": {
+        "en": "Hill ponies for centuries; stud book 1970",
+        "es": "Ponis de monte desde hace siglos; libro genealógico en 1970"
+      },
+      "bredFor": {
+        "en": "Living free on the hills; pack work, mines and riding",
+        "es": "Vivir libres en los montes; carga, minas y monta"
+      },
+      "parents": [
+        "welsh-pony-and-cob",
+        "arabian"
+      ],
       "ancestry": {
         "en": "Half-wild ponies of the Basque hills; their likeness to horses in Ice Age cave art does not prove descent",
         "es": "Ponis semisalvajes de los montes vascos; su parecido con los caballos del arte rupestre no prueba que desciendan de ellos"
@@ -444,21 +949,49 @@
         "es": "Muchos se cruzaron con ponis galeses y árabes para hacer un poni de monta más grande, y el tipo puro de monte se volvió raro. Hoy manadas puras pastan en los montes para controlar el matorral, y la pottoka es un símbolo del País Vasco."
       },
       "status": "vulnerable",
-      "wp": 0,
-      "wiki": { "en": "Pottok", "es": "Pottoka" }
+      "wp": 16,
+      "wiki": {
+        "en": "Pottok",
+        "es": "Pottoka"
+      }
     },
     {
       "id": "merens",
-      "qid": null,
-      "name": { "en": "Mérens", "es": "Mérens" },
-      "aka": { "en": ["Mérens horse", "Ariégeois pony"], "es": ["Merens", "Caballo de Mérens"] },
+      "qid": "Q605306",
+      "img": "Nickel de Vives.jpg",
+      "name": {
+        "en": "Mérens",
+        "es": "Mérens"
+      },
+      "aka": {
+        "en": [
+          "Mérens horse",
+          "Ariégeois pony"
+        ],
+        "es": [
+          "Merens",
+          "Caballo de Mérens"
+        ]
+      },
       "type": "pony",
-      "at": [1.833, 42.654],
-      "place": { "en": "Mérens-les-Vals, upper Ariège valley, Pyrenees, France", "es": "Mérens-les-Vals, alto valle del Ariège, Pirineos, Francia" },
+      "at": [
+        1.833,
+        42.654
+      ],
+      "place": {
+        "en": "Mérens-les-Vals, upper Ariège valley, Pyrenees, France",
+        "es": "Mérens-les-Vals, alto valle del Ariège, Pirineos, Francia"
+      },
       "country": "FRA",
       "from": 1948,
-      "when": { "en": "Mountain horses for centuries; stud book 1948", "es": "Caballos de montaña desde hace siglos; libro genealógico en 1948" },
-      "bredFor": { "en": "Pack, farm and forest work in the mountains", "es": "Carga y trabajo agrícola y forestal en la montaña" },
+      "when": {
+        "en": "Mountain horses for centuries; stud book 1948",
+        "es": "Caballos de montaña desde hace siglos; libro genealógico en 1948"
+      },
+      "bredFor": {
+        "en": "Pack, farm and forest work in the mountains",
+        "es": "Carga y trabajo agrícola y forestal en la montaña"
+      },
       "ancestry": {
         "en": "Black mountain horses of the eastern Pyrenees; their likeness to horses drawn in the cave of Niaux is noted, not proven",
         "es": "Caballos negros de montaña de los Pirineos orientales; su parecido con los caballos dibujados en la cueva de Niaux se señala, pero no está probado"
@@ -472,26 +1005,65 @@
         "es": "Las máquinas dejaron muy pocos hacia la década de 1970, pero los criadores lo recuperaron, y hoy es un caballo popular de monta, excursiones y enganche, siempre negro. Muchas manadas aún pasan el verano libres en los pastos de altura."
       },
       "moments": [
-        { "year": 1933, "en": "The breeders’ association is formed", "es": "Se forma la asociación de criadores" },
-        { "year": 1948, "en": "The Mérens stud book is created", "es": "Se crea el libro genealógico del Mérens" }
+        {
+          "year": 1933,
+          "en": "The breeders’ association is formed",
+          "es": "Se forma la asociación de criadores"
+        },
+        {
+          "year": 1948,
+          "en": "The Mérens stud book is created",
+          "es": "Se crea el libro genealógico del Mérens"
+        }
       ],
       "status": "revived",
-      "wp": 0,
-      "wiki": { "en": "Mérens horse", "es": "" }
+      "wp": 13,
+      "wiki": {
+        "en": "Mérens horse",
+        "es": "Caballo de Merens"
+      }
     },
     {
       "id": "landais-pony",
-      "qid": null,
-      "name": { "en": "Landais pony", "es": "Poni landés" },
-      "aka": { "en": ["Barthais pony", "Poney landais"], "es": ["Poney landais", "Poni barthais"] },
+      "qid": "Q910340",
+      "img": "Poney landais ninja pre.jpg",
+      "name": {
+        "en": "Landais pony",
+        "es": "Poni landés"
+      },
+      "aka": {
+        "en": [
+          "Barthais pony",
+          "Poney landais"
+        ],
+        "es": [
+          "Poney landais",
+          "Poni barthais"
+        ]
+      },
       "type": "pony",
-      "at": [-0.5, 43.89],
-      "place": { "en": "The Landes of Gascony, around Mont-de-Marsan, France", "es": "Las Landas de Gascuña, en torno a Mont-de-Marsan, Francia" },
+      "at": [
+        -0.5,
+        43.89
+      ],
+      "place": {
+        "en": "The Landes of Gascony, around Mont-de-Marsan, France",
+        "es": "Las Landas de Gascuña, en torno a Mont-de-Marsan, Francia"
+      },
       "country": "FRA",
       "from": 1967,
-      "when": { "en": "Heathland ponies for centuries; stud book 1967", "es": "Ponis de los brezales desde hace siglos; libro genealógico en 1967" },
-      "bredFor": { "en": "Living free on heath and marsh; light farm work and riding", "es": "Vivir libres en brezales y marismas; trabajo ligero y monta" },
-      "parents": ["arabian", "welsh-pony-and-cob"],
+      "when": {
+        "en": "Heathland ponies for centuries; stud book 1967",
+        "es": "Ponis de los brezales desde hace siglos; libro genealógico en 1967"
+      },
+      "bredFor": {
+        "en": "Living free on heath and marsh; light farm work and riding",
+        "es": "Vivir libres en brezales y marismas; trabajo ligero y monta"
+      },
+      "parents": [
+        "arabian",
+        "welsh-pony-and-cob"
+      ],
       "ancestry": {
         "en": "Half-wild ponies of the Landes heaths and the Adour marshes, with Arab and later Welsh blood",
         "es": "Ponis semisalvajes de los brezales de las Landas y las marismas del Adour, con sangre árabe y luego galesa"
@@ -505,21 +1077,51 @@
         "es": "De poni semisalvaje de los brezales pasó a ser un fino poni de monta para niños, de aspecto árabe. Sigue siendo muy raro."
       },
       "status": "vulnerable",
-      "wp": 0,
-      "wiki": { "en": "Landais pony", "es": "" }
+      "wp": 9,
+      "wiki": {
+        "en": "Landais pony",
+        "es": ""
+      }
     },
     {
       "id": "belgian-draught",
-      "qid": null,
-      "name": { "en": "Belgian Draught (Brabant)", "es": "Caballo de tiro belga (Brabanzón)" },
-      "aka": { "en": ["Brabant", "Belgian", "Belgian Heavy Draught"], "es": ["Brabanzón", "Belga", "Brabante"] },
+      "qid": "Q896476",
+      "img": "Belgisch trekpaard.jpg",
+      "name": {
+        "en": "Belgian Draught (Brabant)",
+        "es": "Caballo de tiro belga (Brabanzón)"
+      },
+      "aka": {
+        "en": [
+          "Brabant",
+          "Belgian",
+          "Belgian Heavy Draught"
+        ],
+        "es": [
+          "Brabanzón",
+          "Belga",
+          "Brabante"
+        ]
+      },
       "type": "draught",
-      "at": [4.33, 50.6],
-      "place": { "en": "Brabant and Hainaut, central Belgium", "es": "Brabante y Henao, centro de Bélgica" },
+      "at": [
+        4.33,
+        50.6
+      ],
+      "place": {
+        "en": "Brabant and Hainaut, central Belgium",
+        "es": "Brabante y Henao, centro de Bélgica"
+      },
       "country": "BEL",
       "from": 1886,
-      "when": { "en": "1800s–1886", "es": "Del siglo XIX a 1886" },
-      "bredFor": { "en": "Ploughing heavy soils and pulling heavy loads", "es": "Arar suelos pesados y tirar de grandes cargas" },
+      "when": {
+        "en": "1800s–1886",
+        "es": "Del siglo XIX a 1886"
+      },
+      "bredFor": {
+        "en": "Ploughing heavy soils and pulling heavy loads",
+        "es": "Arar suelos pesados y tirar de grandes cargas"
+      },
       "ancestry": {
         "en": "The Flemish horses of the Low Countries, often called the medieval Great Horse, a link that is legend",
         "es": "Los caballos flamencos de los Países Bajos, a menudo llamados el gran caballo medieval, un vínculo que es leyenda"
@@ -533,25 +1135,64 @@
         "es": "En Estados Unidos se volvió más alto y ligero, casi siempre alazán con crines claras, y sigue siendo uno de los caballos de tiro más comunes allí. En Bélgica siguió más macizo, castaño o ruano, se crió sobre todo para carne tras los tractores y su número bajó mucho."
       },
       "moments": [
-        { "year": 1886, "en": "The Belgian draught horse stud book is opened", "es": "Se abre el libro genealógico del caballo de tiro belga" }
+        {
+          "year": 1886,
+          "en": "The Belgian draught horse stud book is opened",
+          "es": "Se abre el libro genealógico del caballo de tiro belga"
+        }
       ],
       "status": "common",
-      "wp": 0,
-      "wiki": { "en": "Belgian Draught", "es": "" }
+      "wp": 27,
+      "wiki": {
+        "en": "Belgian Draught",
+        "es": "Caballo belga de tiro"
+      }
     },
     {
       "id": "belgian-warmblood",
-      "qid": null,
-      "name": { "en": "Belgian Warmblood", "es": "Caballo de deporte belga" },
-      "aka": { "en": ["BWP", "Belgisch Warmbloedpaard"], "es": ["BWP", "Warmblood belga", "Sangre caliente belga"] },
+      "qid": "Q792317",
+      "img": "CSIO4 Linzer Pferdefestival 2017-Thomas Velin-Chopin van het Moleneind-6116.jpg",
+      "name": {
+        "en": "Belgian Warmblood",
+        "es": "Caballo de deporte belga"
+      },
+      "aka": {
+        "en": [
+          "BWP",
+          "Belgisch Warmbloedpaard"
+        ],
+        "es": [
+          "BWP",
+          "Warmblood belga",
+          "Sangre caliente belga"
+        ]
+      },
       "type": "warmblood",
-      "at": [3.9, 51.0],
-      "place": { "en": "Flanders, Belgium", "es": "Flandes, Bélgica" },
+      "at": [
+        3.9,
+        51
+      ],
+      "place": {
+        "en": "Flanders, Belgium",
+        "es": "Flandes, Bélgica"
+      },
       "country": "BEL",
       "from": 1955,
-      "when": { "en": "1937–1955", "es": "De 1937 a 1955" },
-      "bredFor": { "en": "Show jumping and dressage", "es": "Salto y doma" },
-      "parents": ["holsteiner", "hanoverian", "selle-francais", "anglo-arab", "thoroughbred"],
+      "when": {
+        "en": "1937–1955",
+        "es": "De 1937 a 1955"
+      },
+      "bredFor": {
+        "en": "Show jumping and dressage",
+        "es": "Salto y doma"
+      },
+      "parents": [
+        "holsteiner",
+        "hanoverian",
+        "selle-francais",
+        "anglo-arab",
+        "thoroughbred"
+      ],
       "ancestry": {
         "en": "Belgian farm-bred mares crossed with Holsteiner, Hanoverian, Selle Français, Anglo-Arab and Thoroughbred stallions",
         "es": "Yeguas de granja belgas cruzadas con sementales holsteiner, hannoverianos, Selle Français, angloárabes y pura sangre"
@@ -565,26 +1206,64 @@
         "es": "Abierto a los mejores sementales extranjeros, en pocas décadas se volvió uno de los libros de salto más destacados del mundo. Sementales como Darco fueron grandes padres de saltadores, y los caballos belgas llenan las grandes pruebas internacionales."
       },
       "moments": [
-        { "year": 1937, "en": "The rural riding clubs, the stud book’s forerunner, are founded", "es": "Se fundan los clubes rurales de equitación, precursores del libro" },
-        { "year": 1955, "en": "The Belgian Warmblood stud book is founded", "es": "Se funda el libro genealógico del caballo de deporte belga" }
+        {
+          "year": 1937,
+          "en": "The rural riding clubs, the stud book’s forerunner, are founded",
+          "es": "Se fundan los clubes rurales de equitación, precursores del libro"
+        },
+        {
+          "year": 1955,
+          "en": "The Belgian Warmblood stud book is founded",
+          "es": "Se funda el libro genealógico del caballo de deporte belga"
+        }
       ],
       "status": "common",
-      "wp": 0,
-      "wiki": { "en": "Belgian Warmblood", "es": "" }
+      "wp": 8,
+      "wiki": {
+        "en": "Belgian Warmblood",
+        "es": ""
+      }
     },
     {
       "id": "friesian",
-      "qid": null,
-      "name": { "en": "Friesian", "es": "Frisón" },
-      "aka": { "en": ["Friesian horse", "Frisian"], "es": ["Caballo frisón", "Frisio"] },
+      "qid": "Q388952",
+      "img": "Bibi Pferdemarkt Friese nach links.jpg",
+      "name": {
+        "en": "Friesian",
+        "es": "Frisón"
+      },
+      "aka": {
+        "en": [
+          "Friesian horse",
+          "Frisian"
+        ],
+        "es": [
+          "Caballo frisón",
+          "Frisio"
+        ]
+      },
       "type": "baroque",
-      "at": [5.8, 53.2],
-      "place": { "en": "Friesland, the Netherlands", "es": "Frisia, Países Bajos" },
+      "at": [
+        5.8,
+        53.2
+      ],
+      "place": {
+        "en": "Friesland, the Netherlands",
+        "es": "Frisia, Países Bajos"
+      },
       "country": "NLD",
       "from": 1879,
-      "when": { "en": "1500s–1879", "es": "Del siglo XVI a 1879" },
-      "bredFor": { "en": "Farm work, carriages and trotting races", "es": "Trabajo de granja, carruajes y carreras al trote" },
-      "parents": ["andalusian"],
+      "when": {
+        "en": "1500s–1879",
+        "es": "Del siglo XVI a 1879"
+      },
+      "bredFor": {
+        "en": "Farm work, carriages and trotting races",
+        "es": "Trabajo de granja, carruajes y carreras al trote"
+      },
+      "parents": [
+        "andalusian"
+      ],
       "ancestry": {
         "en": "Native horses of Friesland, with Spanish and eastern blood in the 1500s and 1600s",
         "es": "Caballos nativos de Frisia, con sangre española y oriental en los siglos XVI y XVII"
@@ -598,27 +1277,77 @@
         "es": "Al borde de la extinción a principios del siglo XX, la raza se salvó y luego se crió más alta y vistosa para enganche, doma y cine. Solo se registran caballos negros. Su pequeña base de fundadores trae consanguinidad y males hereditarios como el enanismo y la hidrocefalia."
       },
       "moments": [
-        { "year": 1879, "en": "The Friesian stud book is founded", "es": "Se funda el libro genealógico del frisón" },
-        { "year": 1913, "en": "Only three approved breeding stallions are left", "es": "Quedan solo tres sementales aprobados" },
-        { "year": 1954, "en": "The stud book society receives the title Royal", "es": "La sociedad del libro recibe el título de Real" }
+        {
+          "year": 1879,
+          "en": "The Friesian stud book is founded",
+          "es": "Se funda el libro genealógico del frisón"
+        },
+        {
+          "year": 1913,
+          "en": "Only three approved breeding stallions are left",
+          "es": "Quedan solo tres sementales aprobados"
+        },
+        {
+          "year": 1954,
+          "en": "The stud book society receives the title Royal",
+          "es": "La sociedad del libro recibe el título de Real"
+        }
       ],
       "status": "common",
-      "wp": 0,
-      "wiki": { "en": "Friesian horse", "es": "" }
+      "wp": 48,
+      "wiki": {
+        "en": "Friesian horse",
+        "es": "Frisón (caballo)"
+      }
     },
     {
       "id": "kwpn",
-      "qid": null,
-      "name": { "en": "Dutch Warmblood (KWPN)", "es": "Caballo de deporte neerlandés (KWPN)" },
-      "aka": { "en": ["KWPN", "Dutch Warmblood", "Royal Dutch Sport Horse"], "es": ["KWPN", "Warmblood holandés", "Sangre caliente holandés"] },
+      "qid": "Q1468737",
+      "img": "Ubility.jpg",
+      "name": {
+        "en": "Dutch Warmblood (KWPN)",
+        "es": "Caballo de deporte neerlandés (KWPN)"
+      },
+      "aka": {
+        "en": [
+          "KWPN",
+          "Dutch Warmblood",
+          "Royal Dutch Sport Horse"
+        ],
+        "es": [
+          "KWPN",
+          "Warmblood holandés",
+          "Sangre caliente holandés"
+        ]
+      },
       "type": "warmblood",
-      "at": [5.62, 52.3],
-      "place": { "en": "The Netherlands; the KWPN is based in Ermelo, Gelderland", "es": "Países Bajos; el KWPN tiene su sede en Ermelo, Güeldres" },
+      "at": [
+        5.62,
+        52.3
+      ],
+      "place": {
+        "en": "The Netherlands; the KWPN is based in Ermelo, Gelderland",
+        "es": "Países Bajos; el KWPN tiene su sede en Ermelo, Güeldres"
+      },
       "country": "NLD",
       "from": 1969,
-      "when": { "en": "1960s–1980s", "es": "De la década de 1960 a la de 1980" },
-      "bredFor": { "en": "Show jumping, dressage and driving", "es": "Salto, doma y enganche" },
-      "parents": ["gelderlander", "groningen-horse", "thoroughbred", "holsteiner", "hanoverian", "trakehner", "selle-francais"],
+      "when": {
+        "en": "1960s–1980s",
+        "es": "De la década de 1960 a la de 1980"
+      },
+      "bredFor": {
+        "en": "Show jumping, dressage and driving",
+        "es": "Salto, doma y enganche"
+      },
+      "parents": [
+        "gelderlander",
+        "groningen-horse",
+        "thoroughbred",
+        "holsteiner",
+        "hanoverian",
+        "trakehner",
+        "selle-francais"
+      ],
       "ancestry": {
         "en": "Gelderlander and Groningen horses, with Thoroughbred, Holsteiner, Hanoverian, Trakehner and Selle Français stallions",
         "es": "Caballos de Güeldres y Groninga, con sementales pura sangre, holsteiner, hannoverianos, trakehner y Selle Français"
@@ -632,27 +1361,72 @@
         "es": "En pocas décadas se volvió uno de los caballos de deporte más exitosos del mundo: Hickstead ganó el oro olímpico de salto en 2008 y Valegro el de doma en 2012 y 2016. Se cría en tipos de salto, doma, Gelderlander y enganche."
       },
       "moments": [
-        { "year": 1969, "en": "The regional stud books merge into one Dutch Warmblood stud book", "es": "Los libros regionales se unen en un solo libro del caballo neerlandés" },
-        { "year": 2008, "en": "Hickstead wins Olympic show-jumping gold", "es": "Hickstead gana el oro olímpico de salto" },
-        { "year": 2012, "en": "Valegro wins Olympic dressage gold in London", "es": "Valegro gana el oro olímpico de doma en Londres" }
+        {
+          "year": 1969,
+          "en": "The regional stud books merge into one Dutch Warmblood stud book",
+          "es": "Los libros regionales se unen en un solo libro del caballo neerlandés"
+        },
+        {
+          "year": 2008,
+          "en": "Hickstead wins Olympic show-jumping gold",
+          "es": "Hickstead gana el oro olímpico de salto"
+        },
+        {
+          "year": 2012,
+          "en": "Valegro wins Olympic dressage gold in London",
+          "es": "Valegro gana el oro olímpico de doma en Londres"
+        }
       ],
       "status": "common",
-      "wp": 0,
-      "wiki": { "en": "Dutch Warmblood", "es": "" }
+      "wp": 15,
+      "wiki": {
+        "en": "Dutch Warmblood",
+        "es": ""
+      }
     },
     {
       "id": "gelderlander",
-      "qid": null,
-      "name": { "en": "Gelderlander", "es": "Gelderlander" },
-      "aka": { "en": ["Gelderland horse", "Gelders paard"], "es": ["Caballo de Güeldres"] },
+      "qid": "Q1008894",
+      "img": "Gelderlander.jpg",
+      "name": {
+        "en": "Gelderlander",
+        "es": "Gelderlander"
+      },
+      "aka": {
+        "en": [
+          "Gelderland horse",
+          "Gelders paard"
+        ],
+        "es": [
+          "Caballo de Güeldres"
+        ]
+      },
       "type": "warmblood",
-      "at": [5.9, 52.05],
-      "place": { "en": "Gelderland, the Netherlands", "es": "Güeldres, Países Bajos" },
+      "at": [
+        5.9,
+        52.05
+      ],
+      "place": {
+        "en": "Gelderland, the Netherlands",
+        "es": "Güeldres, Países Bajos"
+      },
       "country": "NLD",
       "from": 1900,
-      "when": { "en": "Mid-1800s–early 1900s", "es": "De mediados del siglo XIX a principios del XX" },
-      "bredFor": { "en": "Farm work and pulling carriages", "es": "Trabajo de granja y tiro de carruajes" },
-      "parents": ["norfolk-trotter", "oldenburg", "holsteiner", "anglo-norman", "thoroughbred"],
+      "when": {
+        "en": "Mid-1800s–early 1900s",
+        "es": "De mediados del siglo XIX a principios del XX"
+      },
+      "bredFor": {
+        "en": "Farm work and pulling carriages",
+        "es": "Trabajo de granja y tiro de carruajes"
+      },
+      "parents": [
+        "norfolk-trotter",
+        "oldenburg",
+        "holsteiner",
+        "anglo-norman",
+        "thoroughbred"
+      ],
       "ancestry": {
         "en": "Local Gelderland mares crossed with stallions from England, Germany and Normandy",
         "es": "Yeguas locales de Güeldres cruzadas con sementales de Inglaterra, Alemania y Normandía"
@@ -666,22 +1440,50 @@
         "es": "Con los tractores se cruzó con pura sangre y otros para hacer el caballo de deporte neerlandés, y en 1969 su libro se unió al que sería el KWPN, donde sigue como tipo Gelderlander. El tipo antiguo es hoy raro; se cría para enganche y como base del caballo de tiro ligero neerlandés."
       },
       "status": "rare",
-      "wp": 0,
-      "wiki": { "en": "Gelderlander", "es": "" }
+      "wp": 10,
+      "wiki": {
+        "en": "Gelderlander",
+        "es": ""
+      }
     },
     {
       "id": "groningen-horse",
-      "qid": null,
-      "name": { "en": "Groningen horse", "es": "Caballo de Groninga" },
-      "aka": { "en": ["Groninger"], "es": ["Groninger"] },
+      "qid": "Q1547347",
+      "img": "Groningen.jpg",
+      "name": {
+        "en": "Groningen horse",
+        "es": "Caballo de Groninga"
+      },
+      "aka": {
+        "en": [
+          "Groninger"
+        ],
+        "es": [
+          "Groninger"
+        ]
+      },
       "type": "warmblood",
-      "at": [6.65, 53.25],
-      "place": { "en": "Groningen province, the Netherlands", "es": "Provincia de Groninga, Países Bajos" },
+      "at": [
+        6.65,
+        53.25
+      ],
+      "place": {
+        "en": "Groningen province, the Netherlands",
+        "es": "Provincia de Groninga, Países Bajos"
+      },
       "country": "NLD",
       "from": 1900,
-      "when": { "en": "1800s–early 1900s", "es": "Del siglo XIX a principios del XX" },
-      "bredFor": { "en": "Heavy farm work on clay and pulling carriages", "es": "Trabajo pesado de granja en arcilla y tiro de carruajes" },
-      "parents": ["oldenburg"],
+      "when": {
+        "en": "1800s–early 1900s",
+        "es": "Del siglo XIX a principios del XX"
+      },
+      "bredFor": {
+        "en": "Heavy farm work on clay and pulling carriages",
+        "es": "Trabajo pesado de granja en arcilla y tiro de carruajes"
+      },
+      "parents": [
+        "oldenburg"
+      ],
       "ancestry": {
         "en": "Farm horses of the northern clay country, close to the East Frisian and Oldenburg horses across the German border",
         "es": "Caballos de granja de las tierras arcillosas del norte, cercanos a los frisones orientales y oldenburgueses del otro lado de la frontera alemana"
@@ -695,22 +1497,54 @@
         "es": "Tras la unión de 1969 se cruzó hacia el caballo de deporte y el tipo antiguo casi desapareció, con muy pocos sementales. Los criadores lo recuperaron con su propio libro, y hoy es un caballo raro de enganche, doma y ocio."
       },
       "status": "vulnerable",
-      "wp": 0,
-      "wiki": { "en": "Groninger", "es": "" }
+      "wp": 9,
+      "wiki": {
+        "en": "Groninger",
+        "es": ""
+      }
     },
     {
       "id": "dutch-draught",
-      "qid": null,
-      "name": { "en": "Dutch Draught", "es": "Caballo de tiro neerlandés" },
-      "aka": { "en": ["Dutch Draft", "Zeeland horse", "Nederlands Trekpaard"], "es": ["Caballo de Zelanda", "Trekpaard"] },
+      "qid": "Q45775",
+      "img": "Oogstdag 2018 Wentelploeg.jpg",
+      "name": {
+        "en": "Dutch Draught",
+        "es": "Caballo de tiro neerlandés"
+      },
+      "aka": {
+        "en": [
+          "Dutch Draft",
+          "Zeeland horse",
+          "Nederlands Trekpaard"
+        ],
+        "es": [
+          "Caballo de Zelanda",
+          "Trekpaard"
+        ]
+      },
       "type": "draught",
-      "at": [3.89, 51.5],
-      "place": { "en": "Zeeland and the clay farms of the south-western Netherlands", "es": "Zelanda y las granjas arcillosas del suroeste de los Países Bajos" },
+      "at": [
+        3.89,
+        51.5
+      ],
+      "place": {
+        "en": "Zeeland and the clay farms of the south-western Netherlands",
+        "es": "Zelanda y las granjas arcillosas del suroeste de los Países Bajos"
+      },
       "country": "NLD",
       "from": 1914,
-      "when": { "en": "Late 1800s–1914", "es": "De fines del siglo XIX a 1914" },
-      "bredFor": { "en": "Ploughing heavy sea clay", "es": "Arar la pesada arcilla marina" },
-      "parents": ["belgian-draught", "ardennais"],
+      "when": {
+        "en": "Late 1800s–1914",
+        "es": "De fines del siglo XIX a 1914"
+      },
+      "bredFor": {
+        "en": "Ploughing heavy sea clay",
+        "es": "Arar la pesada arcilla marina"
+      },
+      "parents": [
+        "belgian-draught",
+        "ardennais"
+      ],
       "ancestry": {
         "en": "Heavy farm mares of Zeeland (the Zeeland horse) crossed with Belgian Brabant and Ardennais stallions",
         "es": "Yeguas de granja pesadas de Zelanda (el caballo de Zelanda) cruzadas con sementales brabanzones y ardeneses belgas"
@@ -724,25 +1558,56 @@
         "es": "Desde la década de 1950 los tractores le quitaron el trabajo y su número cayó mucho. Los criadores lo mantuvieron como caballo de exposición y afición, que se muestra con arreos pesados en ferias, y hoy es raro."
       },
       "moments": [
-        { "year": 1914, "en": "The Dutch Draught stud book is founded", "es": "Se funda el libro genealógico del caballo de tiro neerlandés" }
+        {
+          "year": 1914,
+          "en": "The Dutch Draught stud book is founded",
+          "es": "Se funda el libro genealógico del caballo de tiro neerlandés"
+        }
       ],
       "status": "rare",
-      "wp": 0,
-      "wiki": { "en": "Dutch Draft", "es": "" }
+      "wp": 10,
+      "wiki": {
+        "en": "Dutch Draft",
+        "es": ""
+      }
     },
     {
       "id": "franches-montagnes",
       "qid": null,
-      "name": { "en": "Franches-Montagnes", "es": "Franches-Montagnes" },
-      "aka": { "en": ["Freiberger"], "es": ["Freiberger"] },
+      "name": {
+        "en": "Franches-Montagnes",
+        "es": "Franches-Montagnes"
+      },
+      "aka": {
+        "en": [
+          "Freiberger"
+        ],
+        "es": [
+          "Freiberger"
+        ]
+      },
       "type": "draught",
-      "at": [7.0, 47.256],
-      "place": { "en": "Saignelégier, the Franches-Montagnes plateau, Jura, Switzerland", "es": "Saignelégier, la meseta de las Franches-Montagnes, Jura, Suiza" },
+      "at": [
+        7,
+        47.256
+      ],
+      "place": {
+        "en": "Saignelégier, the Franches-Montagnes plateau, Jura, Switzerland",
+        "es": "Saignelégier, la meseta de las Franches-Montagnes, Jura, Suiza"
+      },
       "country": "CHE",
       "from": 1897,
-      "when": { "en": "Late 1800s–1920s", "es": "De fines del siglo XIX a la década de 1920" },
-      "bredFor": { "en": "Farm work and army pack and draught work in the mountains", "es": "Trabajo de granja y de carga y tiro para el ejército en la montaña" },
-      "parents": ["anglo-norman"],
+      "when": {
+        "en": "Late 1800s–1920s",
+        "es": "De fines del siglo XIX a la década de 1920"
+      },
+      "bredFor": {
+        "en": "Farm work and army pack and draught work in the mountains",
+        "es": "Trabajo de granja y de carga y tiro para el ejército en la montaña"
+      },
+      "parents": [
+        "anglo-norman"
+      ],
       "ancestry": {
         "en": "Jura farm horses, with Anglo-Norman and some English trotter blood around 1900, and a little Arab blood later",
         "es": "Caballos de granja del Jura, con sangre anglonormanda y algo de trotón inglés hacia 1900, y un poco de sangre árabe después"
@@ -756,26 +1621,64 @@
         "es": "Cuando el ejército suizo abandonó la caballería en 1972 y las granjas adoptaron tractores, se crió más ligero y elegante para monta y enganche. Llamado la última raza nativa suiza, sigue siendo común, aunque se vigila la consanguinidad; el ejército mantuvo algunos como caballos de carga."
       },
       "moments": [
-        { "year": 1897, "en": "The first Marché-Concours horse fair is held at Saignelégier", "es": "Se celebra en Saignelégier la primera feria del Marché-Concours" },
-        { "year": 1972, "en": "The Swiss army gives up its cavalry", "es": "El ejército suizo abandona la caballería" }
+        {
+          "year": 1897,
+          "en": "The first Marché-Concours horse fair is held at Saignelégier",
+          "es": "Se celebra en Saignelégier la primera feria del Marché-Concours"
+        },
+        {
+          "year": 1972,
+          "en": "The Swiss army gives up its cavalry",
+          "es": "El ejército suizo abandona la caballería"
+        }
       ],
       "status": "common",
       "wp": 0,
-      "wiki": { "en": "Franches-Montagnes horse", "es": "" }
+      "wiki": {
+        "en": "Franches-Montagnes horse",
+        "es": ""
+      }
     },
     {
       "id": "einsiedler",
       "qid": null,
-      "name": { "en": "Einsiedler", "es": "Einsiedler" },
-      "aka": { "en": ["Swiss Warmblood", "Schweizer Warmblut", "CH Sport Horse"], "es": ["Sangre caliente suizo", "Caballo de deporte suizo"] },
+      "name": {
+        "en": "Einsiedler",
+        "es": "Einsiedler"
+      },
+      "aka": {
+        "en": [
+          "Swiss Warmblood",
+          "Schweizer Warmblut",
+          "CH Sport Horse"
+        ],
+        "es": [
+          "Sangre caliente suizo",
+          "Caballo de deporte suizo"
+        ]
+      },
       "type": "warmblood",
-      "at": [8.752, 47.127],
-      "place": { "en": "Einsiedeln Abbey, Schwyz, Switzerland", "es": "Abadía de Einsiedeln, Schwyz, Suiza" },
+      "at": [
+        8.752,
+        47.127
+      ],
+      "place": {
+        "en": "Einsiedeln Abbey, Schwyz, Switzerland",
+        "es": "Abadía de Einsiedeln, Schwyz, Suiza"
+      },
       "country": "CHE",
       "from": 1064,
-      "when": { "en": "Abbey stud since 1064; Swiss Warmblood in the 1900s", "es": "Yeguada de la abadía desde 1064; caballo de deporte suizo en el siglo XX" },
-      "bredFor": { "en": "Riding, carriages and the cavalry; today sport", "es": "Monta, carruajes y caballería; hoy deporte" },
-      "parents": ["anglo-norman"],
+      "when": {
+        "en": "Abbey stud since 1064; Swiss Warmblood in the 1900s",
+        "es": "Yeguada de la abadía desde 1064; caballo de deporte suizo en el siglo XX"
+      },
+      "bredFor": {
+        "en": "Riding, carriages and the cavalry; today sport",
+        "es": "Monta, carruajes y caballería; hoy deporte"
+      },
+      "parents": [
+        "anglo-norman"
+      ],
       "ancestry": {
         "en": "Horses bred by the monks of Einsiedeln, with Anglo-Norman stallions from the 1800s and later Swedish, German and French warmbloods",
         "es": "Caballos criados por los monjes de Einsiedeln, con sementales anglonormandos desde el siglo XIX y luego warmbloods suecos, alemanes y franceses"
@@ -789,25 +1692,60 @@
         "es": "Su sangre se mezcla hoy en el caballo de deporte suizo, criado con sementales suecos, alemanes y franceses. La abadía aún mantiene una pequeña yeguada de la vieja línea Einsiedler, hoy rara."
       },
       "moments": [
-        { "year": 1064, "en": "First record of horse breeding at Einsiedeln Abbey", "es": "Primera noticia de cría de caballos en la abadía de Einsiedeln" }
+        {
+          "year": 1064,
+          "en": "First record of horse breeding at Einsiedeln Abbey",
+          "es": "Primera noticia de cría de caballos en la abadía de Einsiedeln"
+        }
       ],
       "status": "rare",
       "wp": 0,
-      "wiki": { "en": "Einsiedler horse", "es": "" }
+      "wiki": {
+        "en": "Einsiedler horse",
+        "es": ""
+      }
     },
     {
       "id": "anglo-norman",
-      "qid": null,
-      "name": { "en": "Anglo-Norman", "es": "Anglonormando" },
-      "aka": { "en": ["Anglo-Norman horse", "Anglo-Normand"], "es": ["Anglo-normando", "Anglo-normand"] },
+      "qid": "Q164220",
+      "img": "Hardy (1882 - ) Anglo-normand par Edmond Gast.jpg",
+      "name": {
+        "en": "Anglo-Norman",
+        "es": "Anglonormando"
+      },
+      "aka": {
+        "en": [
+          "Anglo-Norman horse",
+          "Anglo-Normand"
+        ],
+        "es": [
+          "Anglo-normando",
+          "Anglo-normand"
+        ]
+      },
       "type": "warmblood",
-      "at": [-0.6, 49.15],
-      "place": { "en": "Lower Normandy (Calvados and Manche), France", "es": "Baja Normandía (Calvados y Mancha), Francia" },
+      "at": [
+        -0.6,
+        49.15
+      ],
+      "place": {
+        "en": "Lower Normandy (Calvados and Manche), France",
+        "es": "Baja Normandía (Calvados y Mancha), Francia"
+      },
       "country": "FRA",
       "from": 1830,
-      "when": { "en": "1830s–1958", "es": "De la década de 1830 a 1958" },
-      "bredFor": { "en": "The cavalry, carriages and trotting", "es": "Caballería, carruajes y trote" },
-      "parents": ["thoroughbred", "norfolk-trotter"],
+      "when": {
+        "en": "1830s–1958",
+        "es": "De la década de 1830 a 1958"
+      },
+      "bredFor": {
+        "en": "The cavalry, carriages and trotting",
+        "es": "Caballería, carruajes y trote"
+      },
+      "parents": [
+        "thoroughbred",
+        "norfolk-trotter"
+      ],
       "ancestry": {
         "en": "Big Norman carriage mares crossed with Thoroughbred and Norfolk Trotter stallions",
         "es": "Grandes yeguas normandas de carruaje cruzadas con sementales pura sangre y trotones de Norfolk"
@@ -821,12 +1759,19 @@
         "es": "Sus ramas se volvieron razas propias: el trotón francés, el Cob normando y, en 1958, el Selle Français, que absorbió la línea de silla y acabó con el nombre. Su sangre también pasó a razas suizas como el Franches-Montagnes."
       },
       "moments": [
-        { "year": 1958, "en": "The saddle Anglo-Norman is merged into the new Selle Français", "es": "El anglonormando de silla se integra en el nuevo Selle Français" }
+        {
+          "year": 1958,
+          "en": "The saddle Anglo-Norman is merged into the new Selle Français",
+          "es": "El anglonormando de silla se integra en el nuevo Selle Français"
+        }
       ],
       "status": "lost",
       "lost": 1958,
-      "wp": 0,
-      "wiki": { "en": "Anglo-Norman horse", "es": "" }
+      "wp": 8,
+      "wiki": {
+        "en": "Anglo-Norman horse",
+        "es": ""
+      }
     }
   ]
 }

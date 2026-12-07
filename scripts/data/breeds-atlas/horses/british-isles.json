@@ -1,20 +1,52 @@
 {
   "animal": "horse",
-  "region": { "en": "Britain and Ireland", "es": "Gran Bretaña e Irlanda" },
+  "region": {
+    "en": "Britain and Ireland",
+    "es": "Gran Bretaña e Irlanda"
+  },
   "breeds": [
     {
       "id": "thoroughbred",
-      "qid": null,
-      "name": { "en": "Thoroughbred", "es": "Pura sangre inglés" },
-      "aka": { "en": ["English Thoroughbred"], "es": ["Purasangre", "Pura sangre"] },
+      "qid": "Q210826",
+      "img": "Horseracing Churchill Downs.jpg",
+      "name": {
+        "en": "Thoroughbred",
+        "es": "Pura sangre inglés"
+      },
+      "aka": {
+        "en": [
+          "English Thoroughbred"
+        ],
+        "es": [
+          "Purasangre",
+          "Pura sangre"
+        ]
+      },
       "type": "racing",
-      "at": [-0.403, 52.245],
-      "place": { "en": "Newmarket, Suffolk, England", "es": "Newmarket, Suffolk, Inglaterra" },
+      "at": [
+        -0.403,
+        52.245
+      ],
+      "place": {
+        "en": "Newmarket, Suffolk, England",
+        "es": "Newmarket, Suffolk, Inglaterra"
+      },
       "country": "GBR",
       "from": 1791,
-      "when": { "en": "1680s–1790s", "es": "De la década de 1680 a la de 1790" },
-      "bredFor": { "en": "Racing at the gallop", "es": "Correr carreras al galope" },
-      "parents": ["arabian", "barb", "turkoman-horse", "irish-hobby"],
+      "when": {
+        "en": "1680s–1790s",
+        "es": "De la década de 1680 a la de 1790"
+      },
+      "bredFor": {
+        "en": "Racing at the gallop",
+        "es": "Correr carreras al galope"
+      },
+      "parents": [
+        "arabian",
+        "barb",
+        "turkoman-horse",
+        "irish-hobby"
+      ],
       "ancestry": {
         "en": "English running horses and native mares (Galloways and Irish Hobbies among them), crossed with imported Arabian, Barb and Turkoman stallions",
         "es": "Caballos de carreras y yeguas nativas inglesas (entre ellas galloways y hobbies irlandeses), cruzados con sementales árabes, berberiscos y turcomanos importados"
@@ -28,28 +60,73 @@
         "es": "Creció y ganó velocidad al acortarse las carreras: de mangas de cuatro millas para adultos a pruebas cortas para potros de dos y tres años. El ADN muestra que casi todos los sementales actuales descienden por línea paterna del Darley Arabian. El libro cerrado elevó la consanguinidad; solo se admite la monta natural."
       },
       "moments": [
-        { "year": 1704, "en": "The Darley Arabian arrives in England from Aleppo", "es": "El Darley Arabian llega a Inglaterra desde Alepo" },
-        { "year": 1764, "en": "Eclipse, the unbeaten racehorse, is foaled", "es": "Nace Eclipse, el caballo de carreras invicto" },
-        { "year": 1780, "en": "First running of the Derby, at Epsom", "es": "Se corre el primer Derby, en Epsom" },
-        { "year": 1791, "en": "Weatherby’s Introduction to a General Stud Book is published", "es": "Se publica la Introduction to a General Stud Book de Weatherby" }
+        {
+          "year": 1704,
+          "en": "The Darley Arabian arrives in England from Aleppo",
+          "es": "El Darley Arabian llega a Inglaterra desde Alepo"
+        },
+        {
+          "year": 1764,
+          "en": "Eclipse, the unbeaten racehorse, is foaled",
+          "es": "Nace Eclipse, el caballo de carreras invicto"
+        },
+        {
+          "year": 1780,
+          "en": "First running of the Derby, at Epsom",
+          "es": "Se corre el primer Derby, en Epsom"
+        },
+        {
+          "year": 1791,
+          "en": "Weatherby’s Introduction to a General Stud Book is published",
+          "es": "Se publica la Introduction to a General Stud Book de Weatherby"
+        }
       ],
       "status": "common",
-      "wp": 0,
-      "wiki": { "en": "Thoroughbred", "es": "Pura sangre inglés" }
+      "wp": 51,
+      "wiki": {
+        "en": "Thoroughbred",
+        "es": "Pura sangre inglés"
+      }
     },
     {
       "id": "shire",
-      "qid": null,
-      "name": { "en": "Shire", "es": "Shire" },
-      "aka": { "en": ["Shire horse", "English Cart Horse"], "es": ["Caballo Shire"] },
+      "qid": "Q40728",
+      "img": "Dyfed Shire Horse Farm - geograph.org.uk - 13986.jpg",
+      "name": {
+        "en": "Shire",
+        "es": "Shire"
+      },
+      "aka": {
+        "en": [
+          "Shire horse",
+          "English Cart Horse"
+        ],
+        "es": [
+          "Caballo Shire"
+        ]
+      },
       "type": "draught",
-      "at": [-1.436, 52.729],
-      "place": { "en": "Leicestershire and the English Midlands, England", "es": "Leicestershire y los Midlands ingleses, Inglaterra" },
+      "at": [
+        -1.436,
+        52.729
+      ],
+      "place": {
+        "en": "Leicestershire and the English Midlands, England",
+        "es": "Leicestershire y los Midlands ingleses, Inglaterra"
+      },
       "country": "GBR",
       "from": 1878,
-      "when": { "en": "1700s–1880s", "es": "Del siglo XVIII a la década de 1880" },
-      "bredFor": { "en": "Pulling ploughs, wagons and brewers’ drays", "es": "Tirar de arados, carros y carretas de cerveceros" },
-      "parents": ["old-english-black"],
+      "when": {
+        "en": "1700s–1880s",
+        "es": "Del siglo XVIII a la década de 1880"
+      },
+      "bredFor": {
+        "en": "Pulling ploughs, wagons and brewers’ drays",
+        "es": "Tirar de arados, carros y carretas de cerveceros"
+      },
+      "parents": [
+        "old-english-black"
+      ],
       "ancestry": {
         "en": "The black cart horses of the Midlands and the Fens (the Old English Black), with Flemish and Friesian blood brought over in the 1500s and 1600s",
         "es": "Los caballos negros de tiro de los Midlands y los Fens (el Old English Black), con sangre flamenca y frisona traída en los siglos XVI y XVII"
@@ -63,26 +140,59 @@
         "es": "Se crió cada vez más grande para el campo y las carretas urbanas; Sampson, nacido en 1846, es el caballo más alto registrado. Tras la Segunda Guerra Mundial, tractores y camiones dejaron solo unos miles. Cerveceras, exposiciones y trabajo forestal lo mantuvieron, con más blanco y más pelo sedoso en las patas."
       },
       "moments": [
-        { "year": 1846, "en": "Sampson, later called Mammoth, is foaled: the tallest horse on record", "es": "Nace Sampson, luego llamado Mammoth, el caballo más alto registrado" },
-        { "year": 1878, "en": "The English Cart Horse Society is founded", "es": "Se funda la English Cart Horse Society" },
-        { "year": 1884, "en": "It is renamed the Shire Horse Society", "es": "Pasa a llamarse Shire Horse Society" }
+        {
+          "year": 1846,
+          "en": "Sampson, later called Mammoth, is foaled: the tallest horse on record",
+          "es": "Nace Sampson, luego llamado Mammoth, el caballo más alto registrado"
+        },
+        {
+          "year": 1878,
+          "en": "The English Cart Horse Society is founded",
+          "es": "Se funda la English Cart Horse Society"
+        },
+        {
+          "year": 1884,
+          "en": "It is renamed the Shire Horse Society",
+          "es": "Pasa a llamarse Shire Horse Society"
+        }
       ],
       "status": "vulnerable",
-      "wp": 0,
-      "wiki": { "en": "Shire horse", "es": "Shire (caballo)" }
+      "wp": 32,
+      "wiki": {
+        "en": "Shire horse",
+        "es": "Shire (caballo)"
+      }
     },
     {
       "id": "clydesdale",
-      "qid": null,
-      "name": { "en": "Clydesdale", "es": "Clydesdale" },
+      "qid": "Q844058",
+      "img": "3 Clydesdale horses.JPG",
+      "name": {
+        "en": "Clydesdale",
+        "es": "Clydesdale"
+      },
       "type": "draught",
-      "at": [-3.78, 55.673],
-      "place": { "en": "Lanarkshire, the valley of the Clyde, Scotland", "es": "Lanarkshire, el valle del Clyde, Escocia" },
+      "at": [
+        -3.78,
+        55.673
+      ],
+      "place": {
+        "en": "Lanarkshire, the valley of the Clyde, Scotland",
+        "es": "Lanarkshire, el valle del Clyde, Escocia"
+      },
       "country": "GBR",
       "from": 1877,
-      "when": { "en": "1700s–1870s", "es": "Del siglo XVIII a la década de 1870" },
-      "bredFor": { "en": "Farm work and heavy haulage in Scottish towns", "es": "Trabajo de granja y acarreo pesado en ciudades escocesas" },
-      "parents": ["shire"],
+      "when": {
+        "en": "1700s–1870s",
+        "es": "Del siglo XVIII a la década de 1870"
+      },
+      "bredFor": {
+        "en": "Farm work and heavy haulage in Scottish towns",
+        "es": "Trabajo de granja y acarreo pesado en ciudades escocesas"
+      },
+      "parents": [
+        "shire"
+      ],
       "ancestry": {
         "en": "Lanarkshire farm mares crossed with Flemish stallions in the 1700s, with much Shire blood in the 1800s",
         "es": "Yeguas de granja de Lanarkshire cruzadas con sementales flamencos en el siglo XVIII, con mucha sangre Shire en el XIX"
@@ -96,25 +206,60 @@
         "es": "Los criadores lo hicieron más alto y de paso más elevado, con más blanco y largo pelo sedoso en las patas. Los tractores redujeron tanto su número que está en la lista británica de razas en riesgo, pero sigue siendo el favorito en exposiciones, concursos de arado y tiros de cerveceras en Norteamérica."
       },
       "moments": [
-        { "year": 1826, "en": "The name Clydesdale is used at a show in Glasgow", "es": "Se usa el nombre Clydesdale en una exposición en Glasgow" },
-        { "year": 1877, "en": "The Clydesdale Horse Society is founded", "es": "Se funda la Clydesdale Horse Society" }
+        {
+          "year": 1826,
+          "en": "The name Clydesdale is used at a show in Glasgow",
+          "es": "Se usa el nombre Clydesdale en una exposición en Glasgow"
+        },
+        {
+          "year": 1877,
+          "en": "The Clydesdale Horse Society is founded",
+          "es": "Se funda la Clydesdale Horse Society"
+        }
       ],
       "status": "vulnerable",
-      "wp": 0,
-      "wiki": { "en": "Clydesdale horse", "es": "Clydesdale (caballo)" }
+      "wp": 41,
+      "wiki": {
+        "en": "Clydesdale horse",
+        "es": "Clydesdale (caballo)"
+      }
     },
     {
       "id": "suffolk-punch",
-      "qid": null,
-      "name": { "en": "Suffolk Punch", "es": "Suffolk Punch" },
-      "aka": { "en": ["Suffolk Horse", "Suffolk Sorrel"], "es": ["Suffolk"] },
+      "qid": "Q788030",
+      "img": "Suffolk Plow Team.jpg",
+      "name": {
+        "en": "Suffolk Punch",
+        "es": "Suffolk Punch"
+      },
+      "aka": {
+        "en": [
+          "Suffolk Horse",
+          "Suffolk Sorrel"
+        ],
+        "es": [
+          "Suffolk"
+        ]
+      },
       "type": "draught",
-      "at": [1.355, 52.125],
-      "place": { "en": "Ufford, near Woodbridge, Suffolk, England", "es": "Ufford, cerca de Woodbridge, Suffolk, Inglaterra" },
+      "at": [
+        1.355,
+        52.125
+      ],
+      "place": {
+        "en": "Ufford, near Woodbridge, Suffolk, England",
+        "es": "Ufford, cerca de Woodbridge, Suffolk, Inglaterra"
+      },
       "country": "GBR",
       "from": 1768,
-      "when": { "en": "1700s–1880s", "es": "Del siglo XVIII a la década de 1880" },
-      "bredFor": { "en": "Ploughing the heavy clay farms of East Anglia", "es": "Arar las pesadas tierras arcillosas de East Anglia" },
+      "when": {
+        "en": "1700s–1880s",
+        "es": "Del siglo XVIII a la década de 1880"
+      },
+      "bredFor": {
+        "en": "Ploughing the heavy clay farms of East Anglia",
+        "es": "Arar las pesadas tierras arcillosas de East Anglia"
+      },
       "ancestry": {
         "en": "Local East Anglian farm horses; every Suffolk goes back in the male line to one stallion foaled in 1768",
         "es": "Caballos de granja de East Anglia; todos los Suffolk descienden por línea paterna de un semental nacido en 1768"
@@ -128,25 +273,61 @@
         "es": "Los tractores, tras la Segunda Guerra Mundial, casi acabaron con él: en la década de 1960 solo se registraban unos pocos potros al año. Criadores y museos agrícolas lo mantuvieron, pero sigue siendo una de las razas más raras de Gran Bretaña, en la lista prioritaria del Rare Breeds Survival Trust."
       },
       "moments": [
-        { "year": 1768, "en": "Crisp’s Horse of Ufford, sire of the whole breed, is foaled", "es": "Nace Crisp’s Horse of Ufford, padre de toda la raza" },
-        { "year": 1877, "en": "The Suffolk Horse Society is founded", "es": "Se funda la Suffolk Horse Society" }
+        {
+          "year": 1768,
+          "en": "Crisp’s Horse of Ufford, sire of the whole breed, is foaled",
+          "es": "Nace Crisp’s Horse of Ufford, padre de toda la raza"
+        },
+        {
+          "year": 1877,
+          "en": "The Suffolk Horse Society is founded",
+          "es": "Se funda la Suffolk Horse Society"
+        }
       ],
       "status": "vulnerable",
-      "wp": 0,
-      "wiki": { "en": "Suffolk Punch", "es": "" }
+      "wp": 17,
+      "wiki": {
+        "en": "Suffolk Punch",
+        "es": "Suffolk Punch"
+      }
     },
     {
       "id": "shetland-pony",
-      "qid": null,
-      "name": { "en": "Shetland pony", "es": "Poni Shetland" },
-      "aka": { "en": ["Shetland", "Sheltie"], "es": ["Shetland", "Pony Shetland"] },
+      "qid": "Q214720",
+      "img": "Shetland pony (2).jpg",
+      "name": {
+        "en": "Shetland pony",
+        "es": "Poni Shetland"
+      },
+      "aka": {
+        "en": [
+          "Shetland",
+          "Sheltie"
+        ],
+        "es": [
+          "Shetland",
+          "Pony Shetland"
+        ]
+      },
       "type": "pony",
-      "at": [-1.27, 60.3],
-      "place": { "en": "The Shetland Islands, Scotland", "es": "Las islas Shetland, Escocia" },
+      "at": [
+        -1.27,
+        60.3
+      ],
+      "place": {
+        "en": "The Shetland Islands, Scotland",
+        "es": "Las islas Shetland, Escocia"
+      },
       "country": "GBR",
       "from": 1890,
-      "when": { "en": "Island ponies for centuries; stud book from 1890", "es": "Ponis isleños desde hace siglos; libro genealógico desde 1890" },
-      "bredFor": { "en": "Carrying peat and seaweed; later hauling coal in mines", "es": "Cargar turba y algas; luego arrastrar carbón en las minas" },
+      "when": {
+        "en": "Island ponies for centuries; stud book from 1890",
+        "es": "Ponis isleños desde hace siglos; libro genealógico desde 1890"
+      },
+      "bredFor": {
+        "en": "Carrying peat and seaweed; later hauling coal in mines",
+        "es": "Cargar turba y algas; luego arrastrar carbón en las minas"
+      },
       "ancestry": {
         "en": "Small ponies kept on the islands for many centuries, of uncertain origin",
         "es": "Pequeños ponis criados en las islas desde hace muchos siglos, de origen incierto"
@@ -160,26 +341,69 @@
         "es": "De poni minero pasó a ser poni de monta para niños, de enganche y mascota, a menudo sobrealimentada. En Estados Unidos, los cruces con Hackney dieron el Shetland americano, más alto y fino, y se criaron líneas miniatura muy pequeñas. En las islas, los ponis aún pastan en las colinas."
       },
       "moments": [
-        { "year": 1842, "en": "The Mines Act sends Shetland ponies down the coal pits", "es": "La ley de minas lleva a los ponis Shetland a las minas de carbón" },
-        { "year": 1890, "en": "The Shetland Pony Stud-Book Society is founded", "es": "Se funda la Shetland Pony Stud-Book Society" }
+        {
+          "year": 1842,
+          "en": "The Mines Act sends Shetland ponies down the coal pits",
+          "es": "La ley de minas lleva a los ponis Shetland a las minas de carbón"
+        },
+        {
+          "year": 1890,
+          "en": "The Shetland Pony Stud-Book Society is founded",
+          "es": "Se funda la Shetland Pony Stud-Book Society"
+        }
       ],
       "status": "common",
-      "wp": 0,
-      "wiki": { "en": "Shetland pony", "es": "Poni Shetland" }
+      "wp": 42,
+      "wiki": {
+        "en": "Shetland pony",
+        "es": "Poni Shetland"
+      }
     },
     {
       "id": "welsh-pony-and-cob",
-      "qid": null,
-      "name": { "en": "Welsh Pony and Cob", "es": "Poni y cob galés" },
-      "aka": { "en": ["Welsh Mountain Pony", "Welsh pony", "Welsh Cob"], "es": ["Poni galés", "Cob galés", "Welsh"] },
+      "qid": "Q1096752",
+      "img": "Welshb shangri-la.JPG",
+      "name": {
+        "en": "Welsh Pony and Cob",
+        "es": "Poni y cob galés"
+      },
+      "aka": {
+        "en": [
+          "Welsh Mountain Pony",
+          "Welsh pony",
+          "Welsh Cob"
+        ],
+        "es": [
+          "Poni galés",
+          "Cob galés",
+          "Welsh"
+        ]
+      },
       "type": "pony",
-      "at": [-3.85, 52.25],
-      "place": { "en": "The hills of mid-Wales", "es": "Las colinas del centro de Gales" },
+      "at": [
+        -3.85,
+        52.25
+      ],
+      "place": {
+        "en": "The hills of mid-Wales",
+        "es": "Las colinas del centro de Gales"
+      },
       "country": "GBR",
       "from": 1901,
-      "when": { "en": "Hill ponies for centuries; society from 1901", "es": "Ponis de montaña desde hace siglos; asociación desde 1901" },
-      "bredFor": { "en": "Farm, mine and mail work; riding and driving", "es": "Trabajo en granjas, minas y correo; monta y enganche" },
-      "parents": ["arabian", "thoroughbred", "norfolk-trotter", "hackney"],
+      "when": {
+        "en": "Hill ponies for centuries; society from 1901",
+        "es": "Ponis de montaña desde hace siglos; asociación desde 1901"
+      },
+      "bredFor": {
+        "en": "Farm, mine and mail work; riding and driving",
+        "es": "Trabajo en granjas, minas y correo; monta y enganche"
+      },
+      "parents": [
+        "arabian",
+        "thoroughbred",
+        "norfolk-trotter",
+        "hackney"
+      ],
       "ancestry": {
         "en": "Welsh hill ponies, with Arab and Thoroughbred blood in the ponies and Norfolk Trotter and Hackney blood in the cobs",
         "es": "Ponis de las colinas galesas, con sangre árabe y pura sangre en los ponis y de trotón de Norfolk y Hackney en los cobs"
@@ -193,27 +417,71 @@
         "es": "De ponis de trabajo de granjas y minas pasaron a ser ponis de exposición, monta y enganche en todo el mundo. El poni de montaña adoptó una cara más fina y cóncava, de tipo árabe; el cob conservó su fuerza y su trote alto. Solo el poni de la sección B está en la lista británica de razas en riesgo."
       },
       "moments": [
-        { "year": 1894, "en": "Dyoll Starlight, a founding sire of the Mountain Pony, is foaled", "es": "Nace Dyoll Starlight, semental fundador del poni de montaña" },
-        { "year": 1901, "en": "The Welsh Pony and Cob Society is founded", "es": "Se funda la Welsh Pony and Cob Society" },
-        { "year": 1902, "en": "The first volume of its stud book is published", "es": "Se publica el primer volumen de su libro genealógico" }
+        {
+          "year": 1894,
+          "en": "Dyoll Starlight, a founding sire of the Mountain Pony, is foaled",
+          "es": "Nace Dyoll Starlight, semental fundador del poni de montaña"
+        },
+        {
+          "year": 1901,
+          "en": "The Welsh Pony and Cob Society is founded",
+          "es": "Se funda la Welsh Pony and Cob Society"
+        },
+        {
+          "year": 1902,
+          "en": "The first volume of its stud book is published",
+          "es": "Se publica el primer volumen de su libro genealógico"
+        }
       ],
       "status": "common",
-      "wp": 0,
-      "wiki": { "en": "Welsh Pony and Cob", "es": "" }
+      "wp": 21,
+      "wiki": {
+        "en": "Welsh Pony and Cob",
+        "es": "Poni galés"
+      }
     },
     {
       "id": "connemara-pony",
-      "qid": null,
-      "name": { "en": "Connemara pony", "es": "Poni Connemara" },
-      "aka": { "en": ["Connemara"], "es": ["Connemara"] },
+      "qid": "Q848812",
+      "img": "Gentle Dancer Irlande.jpg",
+      "name": {
+        "en": "Connemara pony",
+        "es": "Poni Connemara"
+      },
+      "aka": {
+        "en": [
+          "Connemara"
+        ],
+        "es": [
+          "Connemara"
+        ]
+      },
       "type": "pony",
-      "at": [-10.02, 53.49],
-      "place": { "en": "Connemara, County Galway, Ireland", "es": "Connemara, condado de Galway, Irlanda" },
+      "at": [
+        -10.02,
+        53.49
+      ],
+      "place": {
+        "en": "Connemara, County Galway, Ireland",
+        "es": "Connemara, condado de Galway, Irlanda"
+      },
       "country": "IRL",
       "from": 1923,
-      "when": { "en": "Ponies of the west for centuries; society from 1923", "es": "Ponis del oeste desde hace siglos; asociación desde 1923" },
-      "bredFor": { "en": "Carrying turf and seaweed on small western farms", "es": "Cargar turba y algas en pequeñas granjas del oeste" },
-      "parents": ["irish-hobby", "arabian", "thoroughbred", "welsh-pony-and-cob", "irish-draught"],
+      "when": {
+        "en": "Ponies of the west for centuries; society from 1923",
+        "es": "Ponis del oeste desde hace siglos; asociación desde 1923"
+      },
+      "bredFor": {
+        "en": "Carrying turf and seaweed on small western farms",
+        "es": "Cargar turba y algas en pequeñas granjas del oeste"
+      },
+      "parents": [
+        "irish-hobby",
+        "arabian",
+        "thoroughbred",
+        "welsh-pony-and-cob",
+        "irish-draught"
+      ],
       "ancestry": {
         "en": "Native ponies of the west of Ireland, with Arab, Thoroughbred, Welsh Cob and Irish Draught stallions from the late 1800s",
         "es": "Ponis nativos del oeste de Irlanda, con sementales árabes, pura sangre, cobs galeses e Irish Draught desde fines del siglo XIX"
@@ -227,25 +495,59 @@
         "es": "Antes solía ser bayo; hoy es casi siempre tordo y más alto, hasta unos 148 cm. De poni de granja pasó a ser uno de los mejores ponis de salto y concurso completo del mundo para niños y adultos pequeños, criado en Europa y Norteamérica."
       },
       "moments": [
-        { "year": 1923, "en": "The Connemara Pony Breeders’ Society is founded", "es": "Se funda la Connemara Pony Breeders’ Society" },
-        { "year": 1926, "en": "The first volume of its stud book appears", "es": "Sale el primer volumen de su libro genealógico" }
+        {
+          "year": 1923,
+          "en": "The Connemara Pony Breeders’ Society is founded",
+          "es": "Se funda la Connemara Pony Breeders’ Society"
+        },
+        {
+          "year": 1926,
+          "en": "The first volume of its stud book appears",
+          "es": "Sale el primer volumen de su libro genealógico"
+        }
       ],
       "status": "common",
-      "wp": 0,
-      "wiki": { "en": "Connemara pony", "es": "" }
+      "wp": 22,
+      "wiki": {
+        "en": "Connemara pony",
+        "es": ""
+      }
     },
     {
       "id": "exmoor-pony",
-      "qid": null,
-      "name": { "en": "Exmoor pony", "es": "Poni Exmoor" },
-      "aka": { "en": ["Exmoor"], "es": ["Exmoor"] },
+      "qid": "Q971182",
+      "img": "Exmoor PonyWindswept.jpg",
+      "name": {
+        "en": "Exmoor pony",
+        "es": "Poni Exmoor"
+      },
+      "aka": {
+        "en": [
+          "Exmoor"
+        ],
+        "es": [
+          "Exmoor"
+        ]
+      },
       "type": "pony",
-      "at": [-3.65, 51.11],
-      "place": { "en": "Exmoor, Somerset and Devon, England", "es": "Exmoor, Somerset y Devon, Inglaterra" },
+      "at": [
+        -3.65,
+        51.11
+      ],
+      "place": {
+        "en": "Exmoor, Somerset and Devon, England",
+        "es": "Exmoor, Somerset y Devon, Inglaterra"
+      },
       "country": "GBR",
       "from": 1921,
-      "when": { "en": "Moorland ponies for centuries; society from 1921", "es": "Ponis del páramo desde hace siglos; asociación desde 1921" },
-      "bredFor": { "en": "Living free on the moor; riding and carrying for hill farmers", "es": "Vivir libres en el páramo; monta y carga para granjeros de las colinas" },
+      "when": {
+        "en": "Moorland ponies for centuries; society from 1921",
+        "es": "Ponis del páramo desde hace siglos; asociación desde 1921"
+      },
+      "bredFor": {
+        "en": "Living free on the moor; riding and carrying for hill farmers",
+        "es": "Vivir libres en el páramo; monta y carga para granjeros de las colinas"
+      },
       "ancestry": {
         "en": "The native ponies of the moor; the claim of an unbroken line from Ice Age wild ponies is not proven",
         "es": "Los ponis nativos del páramo; la idea de una línea ininterrumpida desde los ponis salvajes de la Edad de Hielo no está probada"
@@ -259,27 +561,69 @@
         "es": "La Segunda Guerra Mundial casi acabó con él: robaron ponis para carne y el páramo se volvió campo de entrenamiento, y quedaron unos 50. Los criadores lo recuperaron, pero sigue en la lista prioritaria del Rare Breeds Survival Trust. Muchos pastan hoy en reservas naturales de toda Gran Bretaña."
       },
       "moments": [
-        { "year": 1818, "en": "Exmoor forest is sold; Sir Thomas Acland keeps the Anchor herd", "es": "Se vende el bosque de Exmoor; sir Thomas Acland conserva la manada Anchor" },
-        { "year": 1921, "en": "The Exmoor Pony Society is founded", "es": "Se funda la Exmoor Pony Society" },
-        { "year": 1945, "en": "About 50 ponies are left after the war", "es": "Quedan unos 50 ponis tras la guerra" }
+        {
+          "year": 1818,
+          "en": "Exmoor forest is sold; Sir Thomas Acland keeps the Anchor herd",
+          "es": "Se vende el bosque de Exmoor; sir Thomas Acland conserva la manada Anchor"
+        },
+        {
+          "year": 1921,
+          "en": "The Exmoor Pony Society is founded",
+          "es": "Se funda la Exmoor Pony Society"
+        },
+        {
+          "year": 1945,
+          "en": "About 50 ponies are left after the war",
+          "es": "Quedan unos 50 ponis tras la guerra"
+        }
       ],
       "status": "vulnerable",
-      "wp": 0,
-      "wiki": { "en": "Exmoor pony", "es": "" }
+      "wp": 21,
+      "wiki": {
+        "en": "Exmoor pony",
+        "es": ""
+      }
     },
     {
       "id": "dartmoor-pony",
-      "qid": null,
-      "name": { "en": "Dartmoor pony", "es": "Poni Dartmoor" },
-      "aka": { "en": ["Dartmoor"], "es": ["Dartmoor"] },
+      "qid": "Q656152",
+      "img": "Dartmoor Pony at Rame Head.jpg",
+      "name": {
+        "en": "Dartmoor pony",
+        "es": "Poni Dartmoor"
+      },
+      "aka": {
+        "en": [
+          "Dartmoor"
+        ],
+        "es": [
+          "Dartmoor"
+        ]
+      },
       "type": "pony",
-      "at": [-3.99, 50.545],
-      "place": { "en": "Dartmoor, Devon, England", "es": "Dartmoor, Devon, Inglaterra" },
+      "at": [
+        -3.99,
+        50.545
+      ],
+      "place": {
+        "en": "Dartmoor, Devon, England",
+        "es": "Dartmoor, Devon, Inglaterra"
+      },
       "country": "GBR",
       "from": 1899,
-      "when": { "en": "Moor ponies since at least 1012; stud book from 1899", "es": "Ponis del páramo al menos desde 1012; libro genealógico desde 1899" },
-      "bredFor": { "en": "Carrying tin and granite; work on moorland farms", "es": "Cargar estaño y granito; trabajo en granjas del páramo" },
-      "parents": ["shetland-pony", "arabian", "welsh-pony-and-cob"],
+      "when": {
+        "en": "Moor ponies since at least 1012; stud book from 1899",
+        "es": "Ponis del páramo al menos desde 1012; libro genealógico desde 1899"
+      },
+      "bredFor": {
+        "en": "Carrying tin and granite; work on moorland farms",
+        "es": "Cargar estaño y granito; trabajo en granjas del páramo"
+      },
+      "parents": [
+        "shetland-pony",
+        "arabian",
+        "welsh-pony-and-cob"
+      ],
       "ancestry": {
         "en": "Ponies of the moor, with Shetland crosses for the mines in the 1800s and Arab and Welsh blood in the 1900s",
         "es": "Ponis del páramo, con cruces de Shetland para las minas en el siglo XIX y sangre árabe y galesa en el XX"
@@ -293,27 +637,74 @@
         "es": "Los ponis del páramo disminuyeron mucho en el siglo XX, y la mayoría de las manadas de allí son hoy mestizas. El Dartmoor registrado se volvió un elegante poni para niños de hasta 127 cm, casi siempre castaño, marrón o negro. Está en la lista británica de razas en riesgo."
       },
       "moments": [
-        { "year": 1012, "en": "A bishop’s will mentions the ponies of Dartmoor", "es": "El testamento de un obispo menciona los ponis de Dartmoor" },
-        { "year": 1899, "en": "The Polo Pony Society opens a Dartmoor section", "es": "La Polo Pony Society abre una sección Dartmoor" },
-        { "year": 1925, "en": "The Dartmoor Pony Society is founded", "es": "Se funda la Dartmoor Pony Society" }
+        {
+          "year": 1012,
+          "en": "A bishop’s will mentions the ponies of Dartmoor",
+          "es": "El testamento de un obispo menciona los ponis de Dartmoor"
+        },
+        {
+          "year": 1899,
+          "en": "The Polo Pony Society opens a Dartmoor section",
+          "es": "La Polo Pony Society abre una sección Dartmoor"
+        },
+        {
+          "year": 1925,
+          "en": "The Dartmoor Pony Society is founded",
+          "es": "Se funda la Dartmoor Pony Society"
+        }
       ],
       "status": "vulnerable",
-      "wp": 0,
-      "wiki": { "en": "Dartmoor pony", "es": "" }
+      "wp": 16,
+      "wiki": {
+        "en": "Dartmoor pony",
+        "es": ""
+      }
     },
     {
       "id": "new-forest-pony",
-      "qid": null,
-      "name": { "en": "New Forest pony", "es": "Poni New Forest" },
-      "aka": { "en": ["New Forest"], "es": ["New Forest"] },
+      "qid": "Q1469817",
+      "img": "Winter Feed for the Ponies - geograph.org.uk - 333192.jpg",
+      "name": {
+        "en": "New Forest pony",
+        "es": "Poni New Forest"
+      },
+      "aka": {
+        "en": [
+          "New Forest"
+        ],
+        "es": [
+          "New Forest"
+        ]
+      },
       "type": "pony",
-      "at": [-1.575, 50.872],
-      "place": { "en": "The New Forest, Hampshire, England", "es": "El New Forest, Hampshire, Inglaterra" },
+      "at": [
+        -1.575,
+        50.872
+      ],
+      "place": {
+        "en": "The New Forest, Hampshire, England",
+        "es": "El New Forest, Hampshire, Inglaterra"
+      },
       "country": "GBR",
       "from": 1891,
-      "when": { "en": "Forest ponies since the Middle Ages; society from 1891", "es": "Ponis del bosque desde la Edad Media; asociación desde 1891" },
-      "bredFor": { "en": "Grazing the forest; work and riding for commoners", "es": "Pastar en el bosque; trabajo y monta para los comuneros" },
-      "parents": ["thoroughbred", "arabian", "welsh-pony-and-cob", "highland-pony", "dartmoor-pony", "exmoor-pony", "fell-pony", "dales-pony"],
+      "when": {
+        "en": "Forest ponies since the Middle Ages; society from 1891",
+        "es": "Ponis del bosque desde la Edad Media; asociación desde 1891"
+      },
+      "bredFor": {
+        "en": "Grazing the forest; work and riding for commoners",
+        "es": "Pastar en el bosque; trabajo y monta para los comuneros"
+      },
+      "parents": [
+        "thoroughbred",
+        "arabian",
+        "welsh-pony-and-cob",
+        "highland-pony",
+        "dartmoor-pony",
+        "exmoor-pony",
+        "fell-pony",
+        "dales-pony"
+      ],
       "ancestry": {
         "en": "The commoners’ ponies of the forest, with Thoroughbred and Arab stallions and, around 1900, stallions of other British pony breeds",
         "es": "Los ponis de los comuneros del bosque, con sementales pura sangre y árabes y, hacia 1900, sementales de otras razas británicas de poni"
@@ -327,26 +718,62 @@
         "es": "Se volvió un poni de monta y enganche más grande y uniforme, de hasta 148 cm, criado en muchos países. Varios miles de ponis aún recorren el bosque, propiedad de los comuneros, y dan forma a sus brezales; el tráfico mata a muchos cada año. Está en la lista británica de razas en riesgo."
       },
       "moments": [
-        { "year": 1891, "en": "A society to improve New Forest ponies is founded", "es": "Se funda una sociedad para mejorar los ponis del New Forest" },
-        { "year": 1910, "en": "The first New Forest stud book", "es": "Primer libro genealógico del New Forest" }
+        {
+          "year": 1891,
+          "en": "A society to improve New Forest ponies is founded",
+          "es": "Se funda una sociedad para mejorar los ponis del New Forest"
+        },
+        {
+          "year": 1910,
+          "en": "The first New Forest stud book",
+          "es": "Primer libro genealógico del New Forest"
+        }
       ],
       "status": "vulnerable",
-      "wp": 0,
-      "wiki": { "en": "New Forest pony", "es": "" }
+      "wp": 19,
+      "wiki": {
+        "en": "New Forest pony",
+        "es": ""
+      }
     },
     {
       "id": "fell-pony",
-      "qid": null,
-      "name": { "en": "Fell pony", "es": "Poni Fell" },
-      "aka": { "en": ["Fell"], "es": ["Fell"] },
+      "qid": "Q946221",
+      "img": "Fellpony.jpg",
+      "name": {
+        "en": "Fell pony",
+        "es": "Poni Fell"
+      },
+      "aka": {
+        "en": [
+          "Fell"
+        ],
+        "es": [
+          "Fell"
+        ]
+      },
       "type": "pony",
-      "at": [-2.59, 54.47],
-      "place": { "en": "The fells of Cumbria, northern England", "es": "Los montes de Cumbria, norte de Inglaterra" },
+      "at": [
+        -2.59,
+        54.47
+      ],
+      "place": {
+        "en": "The fells of Cumbria, northern England",
+        "es": "Los montes de Cumbria, norte de Inglaterra"
+      },
       "country": "GBR",
       "from": 1898,
-      "when": { "en": "Pack ponies for centuries; breed committee from 1898", "es": "Ponis de carga desde hace siglos; comité de la raza desde 1898" },
-      "bredFor": { "en": "Carrying lead, wool and goods in pack trains; farm work", "es": "Llevar plomo, lana y mercancías en recuas; trabajo de granja" },
-      "parents": ["galloway-pony"],
+      "when": {
+        "en": "Pack ponies for centuries; breed committee from 1898",
+        "es": "Ponis de carga desde hace siglos; comité de la raza desde 1898"
+      },
+      "bredFor": {
+        "en": "Carrying lead, wool and goods in pack trains; farm work",
+        "es": "Llevar plomo, lana y mercancías en recuas; trabajo de granja"
+      },
+      "parents": [
+        "galloway-pony"
+      ],
       "ancestry": {
         "en": "Native ponies of the northern fells, close kin of the Dales pony and the lost Galloway",
         "es": "Ponis nativos de los montes del norte, parientes cercanos del poni Dales y del desaparecido Galloway"
@@ -360,26 +787,64 @@
         "es": "El tren acabó con las recuas y los tractores con el trabajo de granja. El Fell pasó a ser poni de monta, excursiones y enganche, casi siempre negro y de menos de 142 cm. La reina Isabel II crió y condujo ponis Fell. Está en la lista británica de razas en riesgo."
       },
       "moments": [
-        { "year": 1898, "en": "A Fell Pony committee is set up", "es": "Se crea un comité del poni Fell" },
-        { "year": 2022, "en": "Emma, Queen Elizabeth II’s Fell pony, stands at Windsor as her coffin passes", "es": "Emma, la poni Fell de Isabel II, aguarda en Windsor al paso de su féretro" }
+        {
+          "year": 1898,
+          "en": "A Fell Pony committee is set up",
+          "es": "Se crea un comité del poni Fell"
+        },
+        {
+          "year": 2022,
+          "en": "Emma, Queen Elizabeth II’s Fell pony, stands at Windsor as her coffin passes",
+          "es": "Emma, la poni Fell de Isabel II, aguarda en Windsor al paso de su féretro"
+        }
       ],
       "status": "vulnerable",
-      "wp": 0,
-      "wiki": { "en": "Fell pony", "es": "" }
+      "wp": 14,
+      "wiki": {
+        "en": "Fell pony",
+        "es": ""
+      }
     },
     {
       "id": "dales-pony",
       "qid": null,
-      "name": { "en": "Dales pony", "es": "Poni Dales" },
-      "aka": { "en": ["Dales"], "es": ["Dales"] },
+      "name": {
+        "en": "Dales pony",
+        "es": "Poni Dales"
+      },
+      "aka": {
+        "en": [
+          "Dales"
+        ],
+        "es": [
+          "Dales"
+        ]
+      },
       "type": "pony",
-      "at": [-2.18, 54.735],
-      "place": { "en": "The upper dales of the eastern Pennines (Weardale, Teesdale, Allendale), England", "es": "Los altos valles del este de los Peninos (Weardale, Teesdale, Allendale), Inglaterra" },
+      "at": [
+        -2.18,
+        54.735
+      ],
+      "place": {
+        "en": "The upper dales of the eastern Pennines (Weardale, Teesdale, Allendale), England",
+        "es": "Los altos valles del este de los Peninos (Weardale, Teesdale, Allendale), Inglaterra"
+      },
       "country": "GBR",
       "from": 1916,
-      "when": { "en": "Pack ponies for centuries; society from 1916", "es": "Ponis de carga desde hace siglos; asociación desde 1916" },
-      "bredFor": { "en": "Carrying lead ore from the Pennine mines; farm work", "es": "Llevar mineral de plomo de las minas de los Peninos; trabajo de granja" },
-      "parents": ["galloway-pony", "welsh-pony-and-cob", "norfolk-trotter", "clydesdale"],
+      "when": {
+        "en": "Pack ponies for centuries; society from 1916",
+        "es": "Ponis de carga desde hace siglos; asociación desde 1916"
+      },
+      "bredFor": {
+        "en": "Carrying lead ore from the Pennine mines; farm work",
+        "es": "Llevar mineral de plomo de las minas de los Peninos; trabajo de granja"
+      },
+      "parents": [
+        "galloway-pony",
+        "welsh-pony-and-cob",
+        "norfolk-trotter",
+        "clydesdale"
+      ],
       "ancestry": {
         "en": "Native Pennine pack ponies of Galloway type, with Welsh Cob and trotting blood in the 1800s and Clydesdale blood in the early 1900s",
         "es": "Ponis de carga de los Peninos, de tipo Galloway, con sangre de cob galés y de trotones en el siglo XIX y de Clydesdale a principios del XX"
@@ -393,25 +858,60 @@
         "es": "Los cruces con Clydesdale lo hicieron más pesado, y el ejército se llevó muchos en la Segunda Guerra Mundial. Hacia 1950 casi había desaparecido; un registro de recuperación en los años 60 lo salvó. Hoy es poni de monta y enganche, casi siempre negro, en la lista prioritaria del Rare Breeds Survival Trust."
       },
       "moments": [
-        { "year": 1916, "en": "The Dales Pony Improvement Society is founded", "es": "Se funda la Dales Pony Improvement Society" }
+        {
+          "year": 1916,
+          "en": "The Dales Pony Improvement Society is founded",
+          "es": "Se funda la Dales Pony Improvement Society"
+        }
       ],
       "status": "vulnerable",
       "wp": 0,
-      "wiki": { "en": "Dales pony", "es": "" }
+      "wiki": {
+        "en": "Dales pony",
+        "es": ""
+      }
     },
     {
       "id": "highland-pony",
-      "qid": null,
-      "name": { "en": "Highland pony", "es": "Poni Highland" },
-      "aka": { "en": ["Garron", "Highland"], "es": ["Garron", "Poni de las Tierras Altas"] },
+      "qid": "Q1617933",
+      "img": "Platier oye poney highland bis.JPG",
+      "name": {
+        "en": "Highland pony",
+        "es": "Poni Highland"
+      },
+      "aka": {
+        "en": [
+          "Garron",
+          "Highland"
+        ],
+        "es": [
+          "Garron",
+          "Poni de las Tierras Altas"
+        ]
+      },
       "type": "pony",
-      "at": [-3.85, 56.765],
-      "place": { "en": "The Scottish Highlands and Western Isles", "es": "Las Tierras Altas y las islas occidentales de Escocia" },
+      "at": [
+        -3.85,
+        56.765
+      ],
+      "place": {
+        "en": "The Scottish Highlands and Western Isles",
+        "es": "Las Tierras Altas y las islas occidentales de Escocia"
+      },
       "country": "GBR",
       "from": 1923,
-      "when": { "en": "Highland ponies for centuries; society from 1923", "es": "Ponis de las Tierras Altas desde hace siglos; asociación desde 1923" },
-      "bredFor": { "en": "Carrying deer, peat and loads on Highland estates and crofts", "es": "Cargar ciervos, turba y fardos en fincas y granjas de las Tierras Altas" },
-      "parents": ["clydesdale", "arabian"],
+      "when": {
+        "en": "Highland ponies for centuries; society from 1923",
+        "es": "Ponis de las Tierras Altas desde hace siglos; asociación desde 1923"
+      },
+      "bredFor": {
+        "en": "Carrying deer, peat and loads on Highland estates and crofts",
+        "es": "Cargar ciervos, turba y fardos en fincas y granjas de las Tierras Altas"
+      },
+      "parents": [
+        "clydesdale",
+        "arabian"
+      ],
       "ancestry": {
         "en": "Native ponies of the Highlands and islands, with some Arab and Clydesdale blood added in the 1800s",
         "es": "Ponis nativos de las Tierras Altas y las islas, con algo de sangre árabe y Clydesdale añadida en el siglo XIX"
@@ -425,23 +925,45 @@
         "es": "Su trabajo en granjas y bosques casi ha desaparecido, aunque algunos aún cargan ciervos en fincas de las Tierras Altas. Hoy es poni de excursiones, monta y enganche, a menudo bayo con una raya oscura en el lomo, y está en la lista británica de razas en riesgo."
       },
       "moments": [
-        { "year": 1923, "en": "The Highland Pony Society is founded", "es": "Se funda la Highland Pony Society" }
+        {
+          "year": 1923,
+          "en": "The Highland Pony Society is founded",
+          "es": "Se funda la Highland Pony Society"
+        }
       ],
       "status": "vulnerable",
-      "wp": 0,
-      "wiki": { "en": "Highland pony", "es": "" }
+      "wp": 15,
+      "wiki": {
+        "en": "Highland pony",
+        "es": ""
+      }
     },
     {
       "id": "eriskay-pony",
       "qid": null,
-      "name": { "en": "Eriskay pony", "es": "Poni Eriskay" },
+      "name": {
+        "en": "Eriskay pony",
+        "es": "Poni Eriskay"
+      },
       "type": "pony",
-      "at": [-7.285, 57.075],
-      "place": { "en": "Eriskay, Outer Hebrides, Scotland", "es": "Eriskay, Hébridas Exteriores, Escocia" },
+      "at": [
+        -7.285,
+        57.075
+      ],
+      "place": {
+        "en": "Eriskay, Outer Hebrides, Scotland",
+        "es": "Eriskay, Hébridas Exteriores, Escocia"
+      },
       "country": "GBR",
       "from": 1972,
-      "when": { "en": "Hebridean ponies for centuries; saved from the 1970s", "es": "Ponis de las Hébridas desde hace siglos; salvados desde la década de 1970" },
-      "bredFor": { "en": "Carrying peat and seaweed for crofters", "es": "Cargar turba y algas para los campesinos" },
+      "when": {
+        "en": "Hebridean ponies for centuries; saved from the 1970s",
+        "es": "Ponis de las Hébridas desde hace siglos; salvados desde la década de 1970"
+      },
+      "bredFor": {
+        "en": "Carrying peat and seaweed for crofters",
+        "es": "Cargar turba y algas para los campesinos"
+      },
       "ancestry": {
         "en": "The old native ponies of the Western Isles",
         "es": "Los antiguos ponis nativos de las islas occidentales de Escocia"
@@ -456,21 +978,52 @@
       },
       "status": "vulnerable",
       "wp": 0,
-      "wiki": { "en": "Eriskay pony", "es": "" }
+      "wiki": {
+        "en": "Eriskay pony",
+        "es": ""
+      }
     },
     {
       "id": "hackney",
-      "qid": null,
-      "name": { "en": "Hackney", "es": "Hackney" },
-      "aka": { "en": ["Hackney Horse", "Hackney Pony"], "es": ["Hackney"] },
+      "qid": "Q635926",
+      "img": "Hackney horse.jpg",
+      "name": {
+        "en": "Hackney",
+        "es": "Hackney"
+      },
+      "aka": {
+        "en": [
+          "Hackney Horse",
+          "Hackney Pony"
+        ],
+        "es": [
+          "Hackney"
+        ]
+      },
       "type": "warmblood",
-      "at": [1.297, 52.63],
-      "place": { "en": "Norfolk and Yorkshire, England (centred on Norwich)", "es": "Norfolk y Yorkshire, Inglaterra (con centro en Norwich)" },
+      "at": [
+        1.297,
+        52.63
+      ],
+      "place": {
+        "en": "Norfolk and Yorkshire, England (centred on Norwich)",
+        "es": "Norfolk y Yorkshire, Inglaterra (con centro en Norwich)"
+      },
       "country": "GBR",
       "from": 1883,
-      "when": { "en": "1750s–1880s", "es": "De la década de 1750 a la de 1880" },
-      "bredFor": { "en": "Pulling carriages fast and in high style", "es": "Tirar de carruajes con rapidez y elegancia" },
-      "parents": ["norfolk-trotter", "thoroughbred", "fell-pony"],
+      "when": {
+        "en": "1750s–1880s",
+        "es": "De la década de 1750 a la de 1880"
+      },
+      "bredFor": {
+        "en": "Pulling carriages fast and in high style",
+        "es": "Tirar de carruajes con rapidez y elegancia"
+      },
+      "parents": [
+        "norfolk-trotter",
+        "thoroughbred",
+        "fell-pony"
+      ],
       "ancestry": {
         "en": "Norfolk and Yorkshire trotting horses descended from Original Shales; the Hackney Pony also from Fell ponies",
         "es": "Trotones de Norfolk y Yorkshire que descienden de Original Shales; el Hackney poni, también de ponis Fell"
@@ -484,26 +1037,62 @@
         "es": "Los automóviles acabaron con su trabajo en los caminos. Criado para una acción de rodillas y corvejones cada vez más alta y vistosa, pasó a ser caballo y poni de enganche de exposición, popular en Norteamérica. El caballo y el poni están en la lista prioritaria del Rare Breeds Survival Trust."
       },
       "moments": [
-        { "year": 1755, "en": "Original Shales, founder of the line, is foaled", "es": "Nace Original Shales, fundador de la línea" },
-        { "year": 1883, "en": "The Hackney Horse Society is founded", "es": "Se funda la Hackney Horse Society" }
+        {
+          "year": 1755,
+          "en": "Original Shales, founder of the line, is foaled",
+          "es": "Nace Original Shales, fundador de la línea"
+        },
+        {
+          "year": 1883,
+          "en": "The Hackney Horse Society is founded",
+          "es": "Se funda la Hackney Horse Society"
+        }
       ],
       "status": "vulnerable",
-      "wp": 0,
-      "wiki": { "en": "Hackney horse", "es": "" }
+      "wp": 25,
+      "wiki": {
+        "en": "Hackney horse",
+        "es": "Caballo Hackney"
+      }
     },
     {
       "id": "cleveland-bay",
-      "qid": null,
-      "name": { "en": "Cleveland Bay", "es": "Cleveland Bay" },
-      "aka": { "en": ["Chapman horse"], "es": [] },
+      "qid": "Q284617",
+      "img": "Cleveland Bay hw.jpg",
+      "name": {
+        "en": "Cleveland Bay",
+        "es": "Cleveland Bay"
+      },
+      "aka": {
+        "en": [
+          "Chapman horse"
+        ],
+        "es": []
+      },
       "type": "warmblood",
-      "at": [-1.05, 54.535],
-      "place": { "en": "Cleveland, North Yorkshire, England", "es": "Cleveland, Yorkshire del Norte, Inglaterra" },
+      "at": [
+        -1.05,
+        54.535
+      ],
+      "place": {
+        "en": "Cleveland, North Yorkshire, England",
+        "es": "Cleveland, Yorkshire del Norte, Inglaterra"
+      },
       "country": "GBR",
       "from": 1884,
-      "when": { "en": "1600s–1880s", "es": "Del siglo XVII a la década de 1880" },
-      "bredFor": { "en": "Carrying packs, ploughing and pulling coaches", "es": "Llevar cargas, arar y tirar de coches de caballos" },
-      "parents": ["barb", "andalusian", "thoroughbred"],
+      "when": {
+        "en": "1600s–1880s",
+        "es": "Del siglo XVII a la década de 1880"
+      },
+      "bredFor": {
+        "en": "Carrying packs, ploughing and pulling coaches",
+        "es": "Llevar cargas, arar y tirar de coches de caballos"
+      },
+      "parents": [
+        "barb",
+        "andalusian",
+        "thoroughbred"
+      ],
       "ancestry": {
         "en": "Chapman packhorses of north-east Yorkshire, said to have been crossed with Barb and Spanish stallions in the 1600s, with a little Thoroughbred blood in the 1700s",
         "es": "Caballos de carga de los buhoneros del noreste de Yorkshire, cruzados según se dice con sementales berberiscos y españoles en el siglo XVII, con algo de sangre pura sangre en el XVIII"
@@ -517,26 +1106,65 @@
         "es": "Cruzado con pura sangre dio el Yorkshire Coach Horse y buenos caballos de caza. Los automóviles casi acabaron con él: en la década de 1960 quedaban pocos sementales puros. Las caballerizas reales aún usan Cleveland Bay en sus carruajes, pero está en la lista prioritaria del Rare Breeds Survival Trust."
       },
       "moments": [
-        { "year": 1884, "en": "The Cleveland Bay Horse Society is founded", "es": "Se funda la Cleveland Bay Horse Society" },
-        { "year": 1962, "en": "Queen Elizabeth II buys the stallion Mulgrave Supreme, keeping him from export", "es": "Isabel II compra el semental Mulgrave Supreme y evita su exportación" }
+        {
+          "year": 1884,
+          "en": "The Cleveland Bay Horse Society is founded",
+          "es": "Se funda la Cleveland Bay Horse Society"
+        },
+        {
+          "year": 1962,
+          "en": "Queen Elizabeth II buys the stallion Mulgrave Supreme, keeping him from export",
+          "es": "Isabel II compra el semental Mulgrave Supreme y evita su exportación"
+        }
       ],
       "status": "vulnerable",
-      "wp": 0,
-      "wiki": { "en": "Cleveland Bay", "es": "" }
+      "wp": 20,
+      "wiki": {
+        "en": "Cleveland Bay",
+        "es": "Cleveland Bay"
+      }
     },
     {
       "id": "irish-draught",
-      "qid": null,
-      "name": { "en": "Irish Draught", "es": "Caballo de tiro irlandés" },
-      "aka": { "en": ["Irish Draft"], "es": ["Irish Draught"] },
+      "qid": "Q1672841",
+      "img": "Bridon Belfrey, RID, Irish Draught Stallion.jpg",
+      "name": {
+        "en": "Irish Draught",
+        "es": "Caballo de tiro irlandés"
+      },
+      "aka": {
+        "en": [
+          "Irish Draft"
+        ],
+        "es": [
+          "Irish Draught"
+        ]
+      },
       "type": "draught",
-      "at": [-7.9, 52.5],
-      "place": { "en": "The farms of southern and central Ireland", "es": "Las granjas del sur y el centro de Irlanda" },
+      "at": [
+        -7.9,
+        52.5
+      ],
+      "place": {
+        "en": "The farms of southern and central Ireland",
+        "es": "Las granjas del sur y el centro de Irlanda"
+      },
       "country": "IRL",
       "from": 1917,
-      "when": { "en": "1700s–1917", "es": "Del siglo XVIII a 1917" },
-      "bredFor": { "en": "All work on small farms, and carrying the farmer hunting", "es": "Todo el trabajo de las pequeñas granjas, y llevar al granjero de caza" },
-      "parents": ["irish-hobby", "thoroughbred", "connemara-pony", "clydesdale"],
+      "when": {
+        "en": "1700s–1917",
+        "es": "Del siglo XVIII a 1917"
+      },
+      "bredFor": {
+        "en": "All work on small farms, and carrying the farmer hunting",
+        "es": "Todo el trabajo de las pequeñas granjas, y llevar al granjero de caza"
+      },
+      "parents": [
+        "irish-hobby",
+        "thoroughbred",
+        "connemara-pony",
+        "clydesdale"
+      ],
       "ancestry": {
         "en": "Irish farm horses, with Thoroughbred and Connemara blood and some Clydesdale and Shire",
         "es": "Caballos de granja irlandeses, con sangre pura sangre y Connemara y algo de Clydesdale y Shire"
@@ -550,26 +1178,65 @@
         "es": "Los tractores le quitaron el trabajo, y a mediados del siglo XX muchos se vendieron al extranjero para carne. En 1976 se fundó la Irish Draught Horse Society. Hoy se valora sobre todo como madre del caballo de deporte irlandés, aunque los puros siguen siendo pocos."
       },
       "moments": [
-        { "year": 1917, "en": "The state opens a register of Irish Draught horses", "es": "El Estado abre un registro de caballos Irish Draught" },
-        { "year": 1922, "en": "The first records burn in the Four Courts fire in Dublin", "es": "Los primeros registros arden en el incendio de los Four Courts, en Dublín" }
+        {
+          "year": 1917,
+          "en": "The state opens a register of Irish Draught horses",
+          "es": "El Estado abre un registro de caballos Irish Draught"
+        },
+        {
+          "year": 1922,
+          "en": "The first records burn in the Four Courts fire in Dublin",
+          "es": "Los primeros registros arden en el incendio de los Four Courts, en Dublín"
+        }
       ],
       "status": "rare",
-      "wp": 0,
-      "wiki": { "en": "Irish Draught", "es": "" }
+      "wp": 13,
+      "wiki": {
+        "en": "Irish Draught",
+        "es": ""
+      }
     },
     {
       "id": "irish-sport-horse",
-      "qid": null,
-      "name": { "en": "Irish Sport Horse", "es": "Caballo de deporte irlandés" },
-      "aka": { "en": ["Irish Hunter", "Irish Horse"], "es": ["Hunter irlandés"] },
+      "qid": "Q1665430",
+      "img": "Chippison (ISH) – Dublin 2008.jpg",
+      "name": {
+        "en": "Irish Sport Horse",
+        "es": "Caballo de deporte irlandés"
+      },
+      "aka": {
+        "en": [
+          "Irish Hunter",
+          "Irish Horse"
+        ],
+        "es": [
+          "Hunter irlandés"
+        ]
+      },
       "type": "warmblood",
-      "at": [-6.91, 53.16],
-      "place": { "en": "County Kildare and the hunting country of Ireland", "es": "El condado de Kildare y las tierras de caza de Irlanda" },
+      "at": [
+        -6.91,
+        53.16
+      ],
+      "place": {
+        "en": "County Kildare and the hunting country of Ireland",
+        "es": "El condado de Kildare y las tierras de caza de Irlanda"
+      },
       "country": "IRL",
       "from": 1970,
-      "when": { "en": "Irish hunters since the 1800s; state register from the 1970s", "es": "Hunters irlandeses desde el siglo XIX; registro estatal desde la década de 1970" },
-      "bredFor": { "en": "Hunting, eventing and show jumping", "es": "Caza, concurso completo y salto" },
-      "parents": ["irish-draught", "thoroughbred", "connemara-pony"],
+      "when": {
+        "en": "Irish hunters since the 1800s; state register from the 1970s",
+        "es": "Hunters irlandeses desde el siglo XIX; registro estatal desde la década de 1970"
+      },
+      "bredFor": {
+        "en": "Hunting, eventing and show jumping",
+        "es": "Caza, concurso completo y salto"
+      },
+      "parents": [
+        "irish-draught",
+        "thoroughbred",
+        "connemara-pony"
+      ],
       "ancestry": {
         "en": "Irish Draught mares crossed with Thoroughbred stallions, later also with continental warmbloods",
         "es": "Yeguas Irish Draught cruzadas con sementales pura sangre, y luego también con warmbloods del continente"
@@ -583,24 +1250,54 @@
         "es": "De caballo de caza y de remonta del ejército pasó a ser un gran caballo de concurso completo, líder de las clasificaciones mundiales durante años. Desde los años 90 muchos criadores usan sementales warmblood del continente para salto, y algunos temen que se pierda el viejo tipo Irish Draught."
       },
       "moments": [
-        { "year": 1970, "en": "Bord na gCapall, the Irish Horse Board, is set up", "es": "Se crea Bord na gCapall, la junta irlandesa del caballo" }
+        {
+          "year": 1970,
+          "en": "Bord na gCapall, the Irish Horse Board, is set up",
+          "es": "Se crea Bord na gCapall, la junta irlandesa del caballo"
+        }
       ],
       "status": "common",
-      "wp": 0,
-      "wiki": { "en": "Irish Sport Horse", "es": "" }
+      "wp": 12,
+      "wiki": {
+        "en": "Irish Sport Horse",
+        "es": ""
+      }
     },
     {
       "id": "kerry-bog-pony",
-      "qid": null,
-      "name": { "en": "Kerry Bog pony", "es": "Poni Kerry Bog" },
-      "aka": { "en": ["Irish Heritage Pony"], "es": ["Poni de las turberas de Kerry"] },
+      "qid": "Q3031152",
+      "img": "Kerry bog pony stallion.jpg",
+      "name": {
+        "en": "Kerry Bog pony",
+        "es": "Poni Kerry Bog"
+      },
+      "aka": {
+        "en": [
+          "Irish Heritage Pony"
+        ],
+        "es": [
+          "Poni de las turberas de Kerry"
+        ]
+      },
       "type": "pony",
-      "at": [-9.94, 52.06],
-      "place": { "en": "Glenbeigh and the bogs of County Kerry, Ireland", "es": "Glenbeigh y las turberas del condado de Kerry, Irlanda" },
+      "at": [
+        -9.94,
+        52.06
+      ],
+      "place": {
+        "en": "Glenbeigh and the bogs of County Kerry, Ireland",
+        "es": "Glenbeigh y las turberas del condado de Kerry, Irlanda"
+      },
       "country": "IRL",
       "from": 1994,
-      "when": { "en": "Bog ponies for centuries; saved from 1994", "es": "Ponis de turbera desde hace siglos; salvados desde 1994" },
-      "bredFor": { "en": "Carrying turf and seaweed across soft bogland", "es": "Cargar turba y algas por turberas blandas" },
+      "when": {
+        "en": "Bog ponies for centuries; saved from 1994",
+        "es": "Ponis de turbera desde hace siglos; salvados desde 1994"
+      },
+      "bredFor": {
+        "en": "Carrying turf and seaweed across soft bogland",
+        "es": "Cargar turba y algas por turberas blandas"
+      },
       "ancestry": {
         "en": "The small working ponies of the Kerry bogs; claims of Spanish ancestry are unproven",
         "es": "Los pequeños ponis de trabajo de las turberas de Kerry; su supuesto origen español no está probado"
@@ -614,22 +1311,60 @@
         "es": "De poni de trabajo pasó a ser atracción de raza rara y poni para niños y de enganche, cuidado por una cooperativa y algunos criadores en el extranjero, incluso en Estados Unidos. Ya son unos cientos, aún de menos de unos 117 cm."
       },
       "status": "vulnerable",
-      "wp": 0,
-      "wiki": { "en": "Kerry Bog Pony", "es": "" }
+      "wp": 10,
+      "wiki": {
+        "en": "Kerry Bog Pony",
+        "es": ""
+      }
     },
     {
       "id": "gypsy-cob",
-      "qid": null,
-      "name": { "en": "Gypsy Cob", "es": "Cob gitano" },
-      "aka": { "en": ["Irish Cob", "Gypsy Vanner", "Tinker", "Traditional Cob", "Coloured Cob"], "es": ["Cob irlandés", "Gypsy Vanner", "Tinker"] },
+      "qid": "Q516970",
+      "img": "Irish Tinker horse 2.JPG",
+      "name": {
+        "en": "Gypsy Cob",
+        "es": "Cob gitano"
+      },
+      "aka": {
+        "en": [
+          "Irish Cob",
+          "Gypsy Vanner",
+          "Tinker",
+          "Traditional Cob",
+          "Coloured Cob"
+        ],
+        "es": [
+          "Cob irlandés",
+          "Gypsy Vanner",
+          "Tinker"
+        ]
+      },
       "type": "draught",
-      "at": [-2.493, 54.578],
-      "place": { "en": "Appleby-in-Westmorland, Cumbria, home of the Appleby Horse Fair, England", "es": "Appleby-in-Westmorland, Cumbria, sede de la feria de caballos de Appleby, Inglaterra" },
+      "at": [
+        -2.493,
+        54.578
+      ],
+      "place": {
+        "en": "Appleby-in-Westmorland, Cumbria, home of the Appleby Horse Fair, England",
+        "es": "Appleby-in-Westmorland, Cumbria, sede de la feria de caballos de Appleby, Inglaterra"
+      },
       "country": "GBR",
       "from": 1996,
-      "when": { "en": "Bred from the 1940s; stud books from 1996", "es": "Criado desde la década de 1940; libros genealógicos desde 1996" },
-      "bredFor": { "en": "Pulling the bow-top wagons of Romany families", "es": "Tirar de las carretas de toldo de las familias gitanas" },
-      "parents": ["shire", "clydesdale", "dales-pony", "fell-pony", "welsh-pony-and-cob"],
+      "when": {
+        "en": "Bred from the 1940s; stud books from 1996",
+        "es": "Criado desde la década de 1940; libros genealógicos desde 1996"
+      },
+      "bredFor": {
+        "en": "Pulling the bow-top wagons of Romany families",
+        "es": "Tirar de las carretas de toldo de las familias gitanas"
+      },
+      "parents": [
+        "shire",
+        "clydesdale",
+        "dales-pony",
+        "fell-pony",
+        "welsh-pony-and-cob"
+      ],
       "ancestry": {
         "en": "Shire and Clydesdale crossed with Dales, Fell and Welsh ponies",
         "es": "Shire y Clydesdale cruzados con ponis Dales, Fell y galeses"
@@ -643,22 +1378,51 @@
         "es": "De caballo de trabajo familiar pasó a ser un preciado caballo de exposición y ocio en Norteamérica y Europa, con cada vez más pelo y color. Varias asociaciones lo registran con nombres distintos. En la feria de Appleby aún se lavan los caballos en el río y se muestran al trote."
       },
       "status": "common",
-      "wp": 0,
-      "wiki": { "en": "Gypsy horse", "es": "" }
+      "wp": 19,
+      "wiki": {
+        "en": "Gypsy horse",
+        "es": ""
+      }
     },
     {
       "id": "norfolk-trotter",
-      "qid": null,
-      "name": { "en": "Norfolk Trotter", "es": "Trotón de Norfolk" },
-      "aka": { "en": ["Norfolk Roadster", "Roadster"], "es": ["Norfolk Roadster"] },
+      "qid": "Q3030340",
+      "img": "Confidence-Norfolk Trotter.jpg",
+      "name": {
+        "en": "Norfolk Trotter",
+        "es": "Trotón de Norfolk"
+      },
+      "aka": {
+        "en": [
+          "Norfolk Roadster",
+          "Roadster"
+        ],
+        "es": [
+          "Norfolk Roadster"
+        ]
+      },
       "type": "racing",
-      "at": [0.94, 52.68],
-      "place": { "en": "Norfolk, England", "es": "Norfolk, Inglaterra" },
+      "at": [
+        0.94,
+        52.68
+      ],
+      "place": {
+        "en": "Norfolk, England",
+        "es": "Norfolk, Inglaterra"
+      },
       "country": "GBR",
       "from": 1755,
-      "when": { "en": "1700s–1800s", "es": "Siglos XVIII y XIX" },
-      "bredFor": { "en": "Carrying riders fast at the trot on country roads", "es": "Llevar jinetes al trote rápido por caminos rurales" },
-      "parents": ["thoroughbred"],
+      "when": {
+        "en": "1700s–1800s",
+        "es": "Siglos XVIII y XIX"
+      },
+      "bredFor": {
+        "en": "Carrying riders fast at the trot on country roads",
+        "es": "Llevar jinetes al trote rápido por caminos rurales"
+      },
+      "parents": [
+        "thoroughbred"
+      ],
       "ancestry": {
         "en": "English trotting road horses (roadsters) and Thoroughbred stallions",
         "es": "Trotones ingleses de camino (roadsters) y sementales pura sangre"
@@ -672,27 +1436,66 @@
         "es": "El tren acabó con su trabajo en los caminos, y desde 1883 se integró en el libro genealógico del Hackney; hacia 1900 había desaparecido como raza aparte. Su sangre sigue en el Hackney, el Standardbred americano, el trotón francés y varias razas europeas."
       },
       "moments": [
-        { "year": 1755, "en": "Original Shales, founder of the line, is foaled", "es": "Nace Original Shales, fundador de la línea" },
-        { "year": 1822, "en": "The stallion Bellfounder is exported to the United States", "es": "El semental Bellfounder se exporta a Estados Unidos" },
-        { "year": 1883, "en": "It is taken into the new Hackney stud book", "es": "Se integra en el nuevo libro genealógico del Hackney" }
+        {
+          "year": 1755,
+          "en": "Original Shales, founder of the line, is foaled",
+          "es": "Nace Original Shales, fundador de la línea"
+        },
+        {
+          "year": 1822,
+          "en": "The stallion Bellfounder is exported to the United States",
+          "es": "El semental Bellfounder se exporta a Estados Unidos"
+        },
+        {
+          "year": 1883,
+          "en": "It is taken into the new Hackney stud book",
+          "es": "Se integra en el nuevo libro genealógico del Hackney"
+        }
       ],
       "status": "lost",
       "lost": 1900,
-      "wp": 0,
-      "wiki": { "en": "Norfolk Trotter", "es": "" }
+      "wp": 8,
+      "wiki": {
+        "en": "Norfolk Trotter",
+        "es": ""
+      }
     },
     {
       "id": "galloway-pony",
-      "qid": null,
-      "name": { "en": "Galloway pony", "es": "Poni Galloway" },
-      "aka": { "en": ["Galloway", "Galloway nag"], "es": ["Galloway"] },
+      "qid": "Q5230023",
+      "img": "Galloway pony.jpg",
+      "name": {
+        "en": "Galloway pony",
+        "es": "Poni Galloway"
+      },
+      "aka": {
+        "en": [
+          "Galloway",
+          "Galloway nag"
+        ],
+        "es": [
+          "Galloway"
+        ]
+      },
       "type": "pony",
-      "at": [-4.3, 54.95],
-      "place": { "en": "Galloway, south-west Scotland", "es": "Galloway, suroeste de Escocia" },
+      "at": [
+        -4.3,
+        54.95
+      ],
+      "place": {
+        "en": "Galloway, south-west Scotland",
+        "es": "Galloway, suroeste de Escocia"
+      },
       "country": "GBR",
       "from": 1500,
-      "when": { "en": "Known by the 1500s; gone by the mid-1800s", "es": "Conocido ya en el siglo XVI; desaparecido a mediados del XIX" },
-      "bredFor": { "en": "Fast riding, racing and pack work", "es": "Monta rápida, carreras y carga" },
+      "when": {
+        "en": "Known by the 1500s; gone by the mid-1800s",
+        "es": "Conocido ya en el siglo XVI; desaparecido a mediados del XIX"
+      },
+      "bredFor": {
+        "en": "Fast riding, racing and pack work",
+        "es": "Monta rápida, carreras y carga"
+      },
       "ancestry": {
         "en": "Native ponies of south-west Scotland and northern England",
         "es": "Ponis nativos del suroeste de Escocia y el norte de Inglaterra"
@@ -707,20 +1510,40 @@
       },
       "status": "lost",
       "lost": 1850,
-      "wp": 0,
-      "wiki": { "en": "Galloway pony", "es": "" }
+      "wp": 9,
+      "wiki": {
+        "en": "Galloway pony",
+        "es": ""
+      }
     },
     {
       "id": "lundy-pony",
-      "qid": null,
-      "name": { "en": "Lundy pony", "es": "Poni Lundy" },
+      "qid": "Q2381430",
+      "img": "LundyPony1.jpg",
+      "name": {
+        "en": "Lundy pony",
+        "es": "Poni Lundy"
+      },
       "type": "pony",
-      "at": [-4.625, 51.13],
-      "place": { "en": "Lundy Island, off Hartland Point, Devon, England", "es": "Isla de Lundy, frente a Hartland Point, Devon, Inglaterra" },
+      "at": [
+        -4.625,
+        51.13
+      ],
+      "place": {
+        "en": "Lundy Island, off Hartland Point, Devon, England",
+        "es": "Isla de Lundy, frente a Hartland Point, Devon, Inglaterra"
+      },
       "country": "GBR",
       "from": 1928,
-      "bredFor": { "en": "Living free on a windswept island; riding", "es": "Vivir libres en una isla ventosa; monta" },
-      "parents": ["new-forest-pony", "welsh-pony-and-cob", "connemara-pony"],
+      "bredFor": {
+        "en": "Living free on a windswept island; riding",
+        "es": "Vivir libres en una isla ventosa; monta"
+      },
+      "parents": [
+        "new-forest-pony",
+        "welsh-pony-and-cob",
+        "connemara-pony"
+      ],
       "ancestry": {
         "en": "New Forest mares, with Welsh, Connemara and more New Forest stallions",
         "es": "Yeguas New Forest, con sementales galeses, Connemara y otros New Forest"
@@ -734,26 +1557,63 @@
         "es": "Muchos ponis Lundy se crían hoy en tierra firme, y una pequeña manada sigue pastando en la isla. Sigue siendo una de las razas de poni más raras de Gran Bretaña."
       },
       "moments": [
-        { "year": 1928, "en": "The first ponies are shipped to Lundy", "es": "Llegan a Lundy los primeros ponis" },
-        { "year": 1984, "en": "The Lundy Pony Breed Society is formed", "es": "Se forma la Lundy Pony Breed Society" }
+        {
+          "year": 1928,
+          "en": "The first ponies are shipped to Lundy",
+          "es": "Llegan a Lundy los primeros ponis"
+        },
+        {
+          "year": 1984,
+          "en": "The Lundy Pony Breed Society is formed",
+          "es": "Se forma la Lundy Pony Breed Society"
+        }
       ],
       "status": "rare",
-      "wp": 0,
-      "wiki": { "en": "Lundy Pony", "es": "" }
+      "wp": 9,
+      "wiki": {
+        "en": "Lundy Pony",
+        "es": ""
+      }
     },
     {
       "id": "old-english-black",
-      "qid": null,
-      "name": { "en": "Old English Black", "es": "Old English Black" },
-      "aka": { "en": ["English Black", "Lincolnshire Black"], "es": ["Negro inglés antiguo"] },
+      "qid": "Q3350189",
+      "img": "EnglishBlack.jpg",
+      "name": {
+        "en": "Old English Black",
+        "es": "Old English Black"
+      },
+      "aka": {
+        "en": [
+          "English Black",
+          "Lincolnshire Black"
+        ],
+        "es": [
+          "Negro inglés antiguo"
+        ]
+      },
       "type": "draught",
-      "at": [-1.24, 52.79],
-      "place": { "en": "Dishley, Leicestershire, and the English Midlands and Fens", "es": "Dishley, Leicestershire, y los Midlands y los Fens ingleses" },
+      "at": [
+        -1.24,
+        52.79
+      ],
+      "place": {
+        "en": "Dishley, Leicestershire, and the English Midlands and Fens",
+        "es": "Dishley, Leicestershire, y los Midlands y los Fens ingleses"
+      },
       "country": "GBR",
       "from": 1700,
-      "when": { "en": "1600s–1870s", "es": "Del siglo XVII a la década de 1870" },
-      "bredFor": { "en": "Heavy farm and carting work", "es": "Trabajo pesado de granja y acarreo" },
-      "parents": ["friesian"],
+      "when": {
+        "en": "1600s–1870s",
+        "es": "Del siglo XVII a la década de 1870"
+      },
+      "bredFor": {
+        "en": "Heavy farm and carting work",
+        "es": "Trabajo pesado de granja y acarreo"
+      },
+      "parents": [
+        "friesian"
+      ],
       "ancestry": {
         "en": "The heavy English horse of the Middle Ages, with Flemish and Friesian horses brought in the 1500s and 1600s",
         "es": "El caballo pesado inglés de la Edad Media, con caballos flamencos y frisones traídos en los siglos XVI y XVII"
@@ -768,21 +1628,47 @@
       },
       "status": "lost",
       "lost": 1878,
-      "wp": 0,
-      "wiki": { "en": "Old English Black", "es": "" }
+      "wp": 5,
+      "wiki": {
+        "en": "Old English Black",
+        "es": ""
+      }
     },
     {
       "id": "irish-hobby",
-      "qid": null,
-      "name": { "en": "Irish Hobby", "es": "Hobby irlandés" },
-      "aka": { "en": ["Hobby", "Hobbie"], "es": ["Hobby"] },
+      "qid": "Q3040564",
+      "name": {
+        "en": "Irish Hobby",
+        "es": "Hobby irlandés"
+      },
+      "aka": {
+        "en": [
+          "Hobby",
+          "Hobbie"
+        ],
+        "es": [
+          "Hobby"
+        ]
+      },
       "type": "native",
-      "at": [-7.6, 53.25],
-      "place": { "en": "Ireland", "es": "Irlanda" },
+      "at": [
+        -7.6,
+        53.25
+      ],
+      "place": {
+        "en": "Ireland",
+        "es": "Irlanda"
+      },
       "country": "IRL",
       "from": 1300,
-      "when": { "en": "Recorded from about 1300; gone by the 1700s or 1800s", "es": "Registrado desde hacia 1300; desaparecido en el siglo XVIII o XIX" },
-      "bredFor": { "en": "Light cavalry and fast riding at the amble", "es": "Caballería ligera y monta rápida al paso de andadura" },
+      "when": {
+        "en": "Recorded from about 1300; gone by the 1700s or 1800s",
+        "es": "Registrado desde hacia 1300; desaparecido en el siglo XVIII o XIX"
+      },
+      "bredFor": {
+        "en": "Light cavalry and fast riding at the amble",
+        "es": "Caballería ligera y monta rápida al paso de andadura"
+      },
       "ancestry": {
         "en": "The light native horses of medieval Ireland",
         "es": "Los caballos nativos ligeros de la Irlanda medieval"
@@ -797,8 +1683,11 @@
       },
       "status": "lost",
       "lost": 1800,
-      "wp": 0,
-      "wiki": { "en": "Irish Hobby", "es": "" }
+      "wp": 6,
+      "wiki": {
+        "en": "Irish Hobby",
+        "es": ""
+      }
     }
   ]
 }
