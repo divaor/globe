@@ -625,6 +625,31 @@ A backup made as Atlas Globe still opens.
   labels (Settings and the map's filters). Island countries (Iceland, Madagascar, Cuba…) keep their own name.
   Also: in **Life in the past**, a polity the border map draws over faraway islands now gets a profile for each
   one, so Sardinia at 8000 BC shows its own foragers and no longer Madagascar's.
+- **Animals we tamed and bred (Time travel → Animals we tamed and bred, v0.77.0):** a new collection on how people
+  tamed animals and then bred them into new kinds, starting with the dog. 14 stories (197 steps, 559 items): From
+  wolf to dog (Goyet and the dogs before dogs, the Oberkassel puppy, Zhokhov's sled dogs, the dingo's crossing and
+  what ancient genomes say), Dogs of the ancient world (Abuwtiyuw, Ashkelon's dog cemetery, Anubis's millions,
+  Colima's dogs, cave canem and the dogs of the Chinese court, the Andes and the Aztecs), Sheepdogs and herders
+  (the Mesta, Reul's 117 dogs, Horand, Old Hemp, Rin Tin Tin and Lassie), Mastiffs and guardians (Molossians,
+  the war dogs of the Conquest, bear gardens, Barry of the Great St Bernard, the Dogo Argentino), Spitz and sled
+  dogs (the Thule people's dogs, Samoyeds on polar ships, the serum run to Nome, Hachikō and Laika), Hounds of the
+  chase, Terriers, Gundogs (Nous and Belle at Guisachan, the Labrador), Lapdogs and companions (Melita, Looty and
+  the Summer Palace, Cixi's lion dogs, the Cavalier and the Labradoodle), The age of dog shows (Newcastle 1859,
+  Darwin and the breeders, The Kennel Club, Westminster, Crufts, the FCI), The cost of looks (flat faces, long
+  backs, Pedigree Dogs Exposed, Lucy's Law and the Oslo court), Breeds lost and saved (the Talbot, the turnspit,
+  Mutton and the Salish woolly dogs, the Fuegian dog, the xolo and the singing dog found again), The first tamed
+  animals (sheep, goats, cattle, pigs, cats, llamas, horses, donkeys, buffalo, chickens, camels and reindeer, where
+  and when each was tamed) and Animals for every need (silkworms, goldfish, rabbits, koi, canaries, hamsters and
+  the tame foxes). The **Dog breeds** map filter places 427 breeds from 71 countries where each took shape, the
+  better known bigger, in 11 groups (sheepdogs, mastiffs, terriers, spitz, scent hounds, pointers, retrievers and
+  water dogs, companions, sighthounds…), with Show for common, rare, vulnerable, lost and saved breeds and lines
+  to the breeds each came from. Tap one for its card: a photo (421 have one), where and when it began, what it
+  was bred for, how it changed, its life span and its FCI and AKC standards. At a past date it shows the breeds
+  there were by then. **Where animals were tamed** maps the stories' places by animal (and links a breed to the
+  Dog breeds map when it is there). Three new quizzes (Which breed is this?, Where is this breed from? and What was
+  it bred for?), a Pin it pack of 392 dogs, and a guided tour, From wolf to dog, from Oberkassel 14,200 years ago
+  to Giza, Pompeii, the Great St Bernard, Newcastle, Guisachan, Nome, Shibuya and Baikonur. Horses, donkeys,
+  camels and llamas come next, then farm animals and pets.
 - **Deep time (Explore → Deep time, v0.45.0):** the Earth from its first days to today on one animated, interactive
   timeline, joined with the plate tectonics of Pangea to today. The continents move (the plate model back to a
   billion years ago, an impression before that), and the planet's look changes with time: a magma ocean, an orange
