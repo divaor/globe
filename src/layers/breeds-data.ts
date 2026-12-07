@@ -1,4 +1,4 @@
-// The breeds atlas (v0.77.0; horses and pack animals v0.78.0; farm animals v0.79.0): what the breeds filters, their quizzes and the Pin it
+// The breeds atlas (v0.77.0; horses and pack animals v0.78.0; farm animals v0.79.0; pets v0.80.0): what the breeds filters, their quizzes and the Pin it
 // packs share. The data is public/data/breeds-atlas/<animal>.json, made by scripts/data/breeds-atlas/build-atlas.mjs
 // (its README has the long names of the fields).
 import { L, fmtNumber, tx } from '../app/i18n';
@@ -94,8 +94,45 @@ export const FARMYARD_GROUPS: BreedGroup[] = [
   { value: 'turkey', icon: '🦃', color: '#5c6bc0', label: { en: 'Turkeys', es: 'Pavos' } },
   { value: 'otherbird', icon: '🐦', color: '#78909c', label: { en: 'Guinea fowl and quail', es: 'Gallinas de Guinea y codornices' } },
 ];
+/** The groups of cat breeds (v0.80.0). */
+export const CAT_GROUPS: BreedGroup[] = [
+  { value: 'wild', icon: '🐾', color: '#9e9d24', label: { en: 'Wildcats and the first house cats', es: 'Gatos monteses y los primeros gatos domésticos' } },
+  { value: 'natural', icon: '🌍', color: '#43a047', label: { en: 'Natural breeds of a land', es: 'Razas naturales de una tierra' } },
+  { value: 'longhair', icon: '🦁', color: '#fbc02d', label: { en: 'Longhaired cats', es: 'Gatos de pelo largo' } },
+  { value: 'shorthair', icon: '🐈', color: '#5c6bc0', label: { en: 'Shorthaired cats', es: 'Gatos de pelo corto' } },
+  { value: 'oriental', icon: '🏯', color: '#ec407a', label: { en: 'Siamese and Oriental cats', es: 'Gatos siameses y orientales' } },
+  { value: 'mutation', icon: '➰', color: '#7b1fa2', label: { en: 'Curly, hairless, folded and tailless cats', es: 'Gatos rizados, sin pelo, de orejas plegadas y sin cola' } },
+  { value: 'hybrid', icon: '🐆', color: '#ef6c00', label: { en: 'Wild hybrids and spotted cats', es: 'Híbridos con felinos salvajes y gatos moteados' } },
+];
+/** The groups of rabbit and small-pet breeds (v0.80.0): rabbits, guinea pigs, the small rodents and ferrets. */
+export const SMALLPET_GROUPS: BreedGroup[] = [
+  { value: 'rabbit', icon: '🐇', color: '#8d6e63', label: { en: 'Meat, fur and wool rabbits', es: 'Conejos de carne, de piel y de lana' } },
+  { value: 'fancyrabbit', icon: '🎀', color: '#ec407a', label: { en: 'Fancy and dwarf rabbits', es: 'Conejos de exposición y enanos' } },
+  { value: 'lop', icon: '👂', color: '#fbc02d', label: { en: 'Lop rabbits', es: 'Conejos belier' } },
+  { value: 'cavy', icon: '🐹', color: '#ef6c00', label: { en: 'Guinea pigs', es: 'Cuyes' } },
+  { value: 'rodent', icon: '🐭', color: '#5c6bc0', label: { en: 'Hamsters, rats, mice, gerbils and chinchillas', es: 'Hámsteres, ratas, ratones, jerbos y chinchillas' } },
+  { value: 'ferret', icon: '🦦', color: '#455a64', label: { en: 'Ferrets, and foxes and mink of the fur farms', es: 'Hurones, y zorros y visones de las granjas peleteras' } },
+];
+/** The groups of pigeon and cage-bird breeds (v0.80.0). */
+export const BIRD_GROUPS: BreedGroup[] = [
+  { value: 'homer', icon: '🕊️', color: '#29b6f6', label: { en: 'Homing, racing and carrier pigeons', es: 'Palomas mensajeras, de carreras y carriers' } },
+  { value: 'tumbler', icon: '🌀', color: '#5c6bc0', label: { en: 'Tumblers, rollers and highflyers', es: 'Palomas volteadoras, rodadoras y de alto vuelo' } },
+  { value: 'pouter', icon: '🎈', color: '#ec407a', label: { en: 'Pouters and croppers', es: 'Palomas buchonas' } },
+  { value: 'fancypigeon', icon: '🎀', color: '#7b1fa2', label: { en: 'Fancy pigeons: fantails, owls, frills and Jacobins', es: 'Palomas de fantasía: colipavas, lechuzas, rizadas y capuchinas' } },
+  { value: 'utility', icon: '🍽️', color: '#8d6e63', label: { en: 'Utility pigeons, bred for the table', es: 'Palomas de carne' } },
+  { value: 'canary', icon: '🐤', color: '#fdd835', label: { en: 'Canaries', es: 'Canarios' } },
+  { value: 'cagebird', icon: '🦜', color: '#43a047', label: { en: 'Budgerigars, finches and other cage birds', es: 'Periquitos, pinzones y otras aves de jaula' } },
+];
+/** The groups of fish breeds and varieties (v0.80.0). */
+export const FISH_GROUPS: BreedGroup[] = [
+  { value: 'goldfish', icon: '🐟', color: '#fb8c00', label: { en: 'Common and single-tailed goldfish', es: 'Peces dorados comunes y de cola simple' } },
+  { value: 'fancygoldfish', icon: '🐠', color: '#e53935', label: { en: 'Fancy goldfish', es: 'Peces dorados de fantasía' } },
+  { value: 'koi', icon: '🎏', color: '#ec407a', label: { en: 'Koi', es: 'Koi' } },
+  { value: 'food', icon: '🍽️', color: '#8d6e63', label: { en: 'Carp and other farmed fish', es: 'Carpas y otros peces de criadero' } },
+  { value: 'aquarium', icon: '🫧', color: '#29b6f6', label: { en: 'Fighting fish, guppies and other aquarium fish', es: 'Peces luchadores, guppys y otros peces de acuario' } },
+];
 /** Each atlas's groups. */
-export const BREED_GROUPS: Record<string, BreedGroup[]> = { dog: DOG_GROUPS, horse: HORSE_GROUPS, pack: PACK_GROUPS, cattle: CATTLE_GROUPS, sheep: SHEEP_GROUPS, farmyard: FARMYARD_GROUPS };
+export const BREED_GROUPS: Record<string, BreedGroup[]> = { dog: DOG_GROUPS, horse: HORSE_GROUPS, pack: PACK_GROUPS, cattle: CATTLE_GROUPS, sheep: SHEEP_GROUPS, farmyard: FARMYARD_GROUPS, cat: CAT_GROUPS, smallpet: SMALLPET_GROUPS, bird: BIRD_GROUPS, fish: FISH_GROUPS };
 export const groupOf = (b: Breed, groups = DOG_GROUPS) => groups.find((g) => g.value === b.t) ?? groups[groups.length - 1];
 
 export const BREED_STATUS: Record<Breed['s'], { en: string; es: string }> = {
