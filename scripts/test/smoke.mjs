@@ -10197,6 +10197,130 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await ctx.close();
 }
 
+// 87. Animals we tamed and bred and the Dog breeds map (v0.77.0), on a phone. Explore → Time travel → Animals we
+// tamed and bred lists its stories with two buttons for its map filters, and a story opens with its bar. Dog breeds:
+// the legend counts the breeds by group; a breed's card says where, since when and what it was bred for, how it
+// changed and the breeds it came from (a tap on one opens its card); at 1800 the map has fewer breeds; the search
+// finds a breed. Where animals were tamed: its legend, and a site's card opens its story. The quizzes Which breed is
+// this?, Where is this breed from? and What was it bred for?, and Pin it's dog breeds pack.
+{
+  const { page, errors, ctx } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=0,40,1.4&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const wait = (ms) => page.waitForTimeout(ms);
+  const goTo = async (lon, lat, z) => { await F(([lon, lat, z]) => { const r = window.atlas.app.renderer; r.view.flyTo({ lon, lat, zoom: z }, 0); r.requestRender(); }, [lon, lat, z]); await wait(1200); };
+  const tapAt = async (lon, lat) => { const sp = await F(([lon, lat]) => { const r = window.atlas.app.renderer, p = r.view.project(lon, lat), rect = r.canvasRect(); return p && { x: rect.left + p[0], y: rect.top + p[1] }; }, [lon, lat]); if (sp) await page.touchscreen.tap(sp.x, sp.y); return !!sp; };
+  // A dot of a filter's crowd, wherever the crowd moved it.
+  const tapDot = async (layer, id) => { const sp = await F(([layer, id]) => { const l = window.atlas.app.instance(layer), p = l?.state.crowd?.placed.find((d) => d.it.id === id), rect = window.atlas.app.renderer.canvasRect(); return p && { x: rect.left + p.x, y: rect.top + p.y }; }, [layer, id]); if (sp) await page.touchscreen.tap(sp.x, sp.y); return !!sp; };
+  const card = () => F(() => document.querySelector('.country-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '');
+  const closeCard = () => F(() => { document.querySelector('.country-card:not([hidden]) .card-close')?.click(); window.atlas.shell.card.hide(); });
+  const ready = (id, ms = 30000) => page.waitForFunction((id) => { const l = window.atlas.app.instance(id); return l?.ready || l?.error; }, id, { timeout: ms }).catch(() => {});
+  const state = (id) => F((id) => { const l = window.atlas.app.instance(id); return l ? { error: l.error ?? l.state.error ?? null, options: { ...l.options }, legend: l.def.legend(l) } : null; }, id);
+  const openPicker = async () => {
+    await page.tap('[data-dock="explore"]'); await wait(250); await page.tap('.menu [data-menu="time"]'); await wait(300);
+    await F(() => [...document.querySelectorAll('.mode-card')].find((c) => /Animals we tamed and bred/.test(c.textContent))?.click());
+    await page.waitForSelector('.war-card', { timeout: 15000 }).catch(() => {});
+  };
+
+  // The picker: every story, and the two filters; a story opens.
+  await openPicker();
+  const idx = await F(() => fetch('data/breeds/index.json').then((r) => r.json()));
+  const list = idx.conflicts ?? idx.stories ?? [];
+  const pk = await F(() => ({ cards: [...document.querySelectorAll('.war-card')].map((c) => c.dataset.war), filters: [...document.querySelectorAll('[data-filter]')].map((b) => b.dataset.filter) }));
+  check(list.length >= 12 && pk.cards.length === list.length && pk.filters.join() === 'dog-breeds,tamed', `the Animals we tamed and bred picker: ${pk.cards.length} stories (${list.length} in the index); filters ${pk.filters.join(', ')}`);
+  const first = list.find((s) => s.id === 'wolf-to-dog') ?? list[0];
+  await F((id) => document.querySelector(`.war-card[data-war="${id}"]`)?.click(), first?.id);
+  await page.waitForSelector('.warbar', { timeout: 20000 }).catch(() => {});
+  await wait(1500);
+  const bar = await F(() => ({ mode: window.atlas.app.mode, title: document.querySelector('.warbar .wb-title')?.textContent ?? '' }));
+  check(bar.mode === 'breeds' && bar.title.length > 3, `a story opens: ${bar.mode}, "${bar.title}"`);
+  await F(() => document.querySelector('.warbar .wb-exit')?.click());
+  await wait(1500);
+
+  // Dog breeds, from the picker's button: the legend, a breed's card and the breed it came from.
+  await openPicker();
+  await F(() => document.querySelector('[data-filter="dog-breeds"]')?.click());
+  await ready('dog-breeds');
+  const d1 = await state('dog-breeds');
+  const atlas = await F(() => fetch('data/breeds-atlas/dog.json').then((r) => r.json()));
+  const n0 = Number(/^(\d+)/.exec(d1?.legend.title ?? '')?.[1] ?? 0);
+  check(!d1?.error && /^\d+ dog breeds$/.test(d1?.legend.title ?? '') && n0 === atlas.breeds.length && n0 >= 350 && d1.legend.items.filter((i) => /\(\d+\)$/.test(i.label)).length >= 10 && d1.legend.items.some((i) => /^Hollow: lost breeds/.test(i.label)),
+    `Dog breeds: ${d1?.legend.title}; ${d1?.legend.items.map((i) => i.label).join(', ')}`);
+  const byId = new Map(atlas.breeds.map((b) => [b.id, b]));
+  const kid = atlas.breeds.find((b) => b.wp >= 30 && b.pa?.some((p) => byId.has(p)) && b.s !== 'lost');
+  const parent = byId.get(kid?.pa.find((p) => byId.has(p)));
+  await goTo(kid?.at[0] ?? 0, kid?.at[1] ?? 50, 9);
+  await tapDot('dog-breeds', kid?.id);
+  await wait(800);
+  const c1 = await card();
+  check(!!kid && c1.includes(kid.n[0]) && /Where/.test(c1) && /Since/.test(c1) && /Bred for/.test(c1) && /How it changed:/.test(c1) && /Wikipedia/.test(c1) && c1.includes(`← ${parent?.n[0]}`),
+    `${kid?.n[0]}'s card: ${c1.slice(0, 200)}…`);
+  await F((name) => [...document.querySelectorAll('.country-card:not([hidden]) button, .country-card:not([hidden]) a')].find((b) => b.textContent === `← ${name}`)?.click(), parent?.n[0]);
+  await wait(600);
+  const c2 = await card();
+  const sel = await F(() => window.atlas.app.instance('dog-breeds')?.state.sel);
+  check(c2.includes(parent?.n[0] ?? '?') && c2.includes(`→ ${kid?.n[0]}`) && sel === parent?.id, `the breed it came from: ${parent?.n[0]}'s card (${c2.slice(0, 120)}…), its lines drawn (${sel})`);
+  await closeCard();
+  // At 1800, fewer breeds; the search finds a breed.
+  await F(() => window.atlas.then.set(1800));
+  await wait(1200);
+  const d2 = await state('dog-breeds');
+  const n1 = Number(/^(\d+)/.exec(d2?.legend.title ?? '')?.[1] ?? 0);
+  const then = atlas.breeds.filter((b) => b.y <= 1800 && (b.l == null || b.l >= 1800)).length;
+  check(/^\d+ dog breeds by 1800$/.test(d2?.legend.title ?? '') && n1 > 20 && n1 < n0 && Math.abs(n1 - then) <= then * 0.1, `at 1800: ${d2?.legend.title} (${then} begun and not lost by then)`);
+  await F(() => window.atlas.then.set(null));
+  await wait(800);
+  const hits = await F(() => { const l = window.atlas.app.instance('dog-breeds'); return l.def.search((s) => (s && /^akita/i.test(s) ? 90 : 0), l, 'en').map((h) => `${h.label} · ${h.sub}`); });
+  check(hits.length >= 1 && /Japan/.test(hits.join()), `the search finds the Akita: ${hits.join(' | ')}`);
+  await F(() => window.atlas.app.deactivate('dog-breeds'));
+
+  // Where animals were tamed, from the picker's other button: a site's card opens its story.
+  await openPicker();
+  await F(() => document.querySelector('[data-filter="tamed"]')?.click());
+  await ready('tamed');
+  const t1 = await state('tamed');
+  const items = await F(() => fetch('data/breeds/items.json').then((r) => r.json()).then((j) => j.items));
+  const site = items.find((x) => x.id === 'bonn-oberkassel') ?? items.find((x) => x.type === 'site');
+  await goTo(site.at[0], site.at[1], 40);
+  await tapAt(site.at[0], site.at[1]);
+  await wait(800);
+  const c3 = await card();
+  check(!t1?.error && /^\d+ places in the story of tamed animals$/.test(t1?.legend.title ?? '') && Number(/^\d+/.exec(t1?.legend.title ?? '')?.[0]) >= 300 && t1.legend.items.length >= 15
+    && c3.includes(site.name.en) && /Open its story/.test(c3),
+    `Where animals were tamed: ${t1?.legend.title}, ${t1?.legend.items.length} animals; ${site.name.en}: ${c3.slice(0, 120)}…`);
+  await F(() => [...document.querySelectorAll('.country-card:not([hidden]) button')].find((b) => /Open its story/.test(b.textContent))?.click());
+  await page.waitForSelector('.warbar', { timeout: 20000 }).catch(() => {});
+  await wait(1500);
+  const bar2 = await F(() => ({ mode: window.atlas.app.mode, title: document.querySelector('.warbar .wb-title')?.textContent ?? '' }));
+  check(bar2.mode === 'breeds' && bar2.title.length > 3, `"Open its story" opens ${site.name.en}'s story (${bar2.title})`);
+  await F(() => document.querySelector('.warbar .wb-exit')?.click());
+  await wait(1500);
+  await closeCard();
+  await F(() => window.atlas.app.deactivate('tamed'));
+
+  // The quizzes.
+  for (const kind of ['breed', 'breedfrom', 'breedjob']) {
+    await F((k) => window.atlas.learn.startQuiz(k, 'world'), kind);
+    await page.waitForSelector('.learn-card:not([hidden]) .quiz-opt', { timeout: 30000 }).catch(() => {});
+    const q = await F(() => ({ head: document.querySelector('.learn-card .tool-head')?.textContent ?? '', q: document.querySelector('.learn-card .quiz-q')?.textContent ?? '', item: document.querySelector('.learn-card .quiz-item')?.textContent ?? '', img: !!document.querySelector('.learn-card .quiz-img'), opts: [...document.querySelectorAll('.learn-card .quiz-opt')].map((b) => b.textContent) }));
+    await F(() => document.querySelector('.learn-card .quiz-opt')?.click());
+    await wait(400);
+    const fb = await F(() => document.querySelector('.learn-card .quiz-fb')?.textContent ?? '');
+    check(/1\/10/.test(q.head) && q.opts.length === 4 && new Set(q.opts).size === 4 && (kind === 'breed' ? !q.item && q.img : !!q.item) && /Bred for: /.test(fb), `quiz "${kind}": ${q.q} ${q.item} (${q.opts.join(' / ')}) → ${fb.slice(0, 90)}`);
+    await F(() => window.atlas.learn.stopQuiz?.());
+    await wait(300);
+  }
+
+  // Pin it's dog breeds pack.
+  await F(() => window.atlas.play.pin.start({ pack: 'dogs' }));
+  await page.waitForFunction(() => !!window.atlas.play.pin.info, null, { timeout: 15000 }).catch(() => {});
+  const pin = await F(() => { const i = window.atlas.play.pin.info; return i && { pack: i.pack, place: i.place?.[0] }; });
+  const pins = await F(() => fetch('data/play/pins.json').then((r) => r.json()).then((j) => (j.packs ?? j).dogs?.length ?? 0));
+  check(pin?.pack === 'dogs' && !!pin.place && pins >= 150, `Pin it, dog breeds: ${pins} breeds; first "${pin?.place}"`);
+  await F(() => window.atlas.play.pin.stop?.());
+  check(!errors.length, `no console errors (${errors.slice(0, 3).join(' | ')})`);
+  await ctx.close();
+}
+
 await browser.close();
 console.log(failures.length ? `\n${failures.length} check(s) failed` : '\nall checks passed');
 process.exit(failures.length ? 1 : 0);
