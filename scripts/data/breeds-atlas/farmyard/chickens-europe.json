@@ -1,0 +1,3411 @@
+{
+  "animal": "farmyard",
+  "region": {
+    "en": "Chickens of Europe",
+    "es": "Gallinas de Europa"
+  },
+  "breeds": [
+    {
+      "id": "leghorn",
+      "qid": "Q636806",
+      "name": {
+        "en": "Leghorn",
+        "es": "Gallina Leghorn"
+      },
+      "aka": {
+        "en": [
+          "Livorno",
+          "Italian"
+        ],
+        "es": [
+          "Livorno",
+          "Livornesa",
+          "Leghorn"
+        ]
+      },
+      "type": "layer",
+      "at": [
+        10.31,
+        43.55
+      ],
+      "place": {
+        "en": "Livorno and the Tuscan countryside, Italy",
+        "es": "Livorno y el campo de la Toscana, Italia"
+      },
+      "country": "ITA",
+      "from": 1850,
+      "when": {
+        "en": "Mid-1800s",
+        "es": "Mediados del siglo XIX"
+      },
+      "bredFor": {
+        "en": "Laying white eggs",
+        "es": "Poner huevos blancos"
+      },
+      "ancestry": {
+        "en": "The small, light farm hens of Tuscany, shipped from the port of Livorno (Leghorn in English)",
+        "es": "Las gallinas de campo pequeñas y ligeras de la Toscana, embarcadas en el puerto de Livorno (Leghorn en inglés)"
+      },
+      "text": {
+        "en": "Small, active farm hens of Tuscany were shipped from the port of Livorno, called Leghorn in English, to the United States in the mid-1800s and sold at first as ‘Italians’. American and then British breeders made them a breed: White and Brown Leghorns were in the first American Standard of 1874. In Italy the home type is kept as the Livorno.",
+        "es": "Gallinas de campo pequeñas y vivaces de la Toscana se embarcaron en el puerto de Livorno, Leghorn en inglés, hacia Estados Unidos a mediados del siglo XIX, y al principio se vendían como ‘italianas’. Criadores estadounidenses y luego británicos las hicieron raza: las Leghorn blanca y parda figuraban en el primer estándar estadounidense, de 1874. En Italia el tipo local se conserva como Livorno."
+      },
+      "changed": {
+        "en": "Selection for eggs made the White Leghorn the hen of the egg industry: nearly all white-egg hybrids descend from it and lay over 300 eggs a year. British show Leghorns grew bigger, with heavier combs, than the working birds.",
+        "es": "La selección para huevos hizo de la Leghorn blanca la gallina de la industria del huevo: casi todas las híbridas de huevo blanco descienden de ella y ponen más de 300 huevos al año. Las Leghorn de exposición británicas son más grandes y de cresta más pesada que las de trabajo."
+      },
+      "moments": [
+        {
+          "year": 1874,
+          "en": "White and Brown Leghorns enter the first American Standard of Excellence",
+          "es": "Las Leghorn blanca y parda entran en el primer estándar de la American Poultry Association"
+        }
+      ],
+      "status": "common",
+      "wp": 42,
+      "wiki": {
+        "en": "Leghorn chicken",
+        "es": ""
+      }
+    },
+    {
+      "id": "ancona-chicken",
+      "qid": "Q760303",
+      "name": {
+        "en": "Ancona",
+        "es": "Ancona"
+      },
+      "aka": {
+        "en": [],
+        "es": [
+          "Gallina Ancona"
+        ]
+      },
+      "type": "layer",
+      "at": [
+        13.51,
+        43.6
+      ],
+      "place": {
+        "en": "Ancona and the Marche, Italy",
+        "es": "Ancona y las Marcas, Italia"
+      },
+      "country": "ITA",
+      "from": 1850,
+      "when": {
+        "en": "Mid-1800s",
+        "es": "Mediados del siglo XIX"
+      },
+      "bredFor": {
+        "en": "Laying white eggs",
+        "es": "Poner huevos blancos"
+      },
+      "parents": [
+        "leghorn"
+      ],
+      "ancestry": {
+        "en": "Mottled farm hens of the Marche, close kin of the Livorno hens behind the Leghorn",
+        "es": "Gallinas de campo moteadas de las Marcas, parientes cercanas de las de Livorno que dieron la Leghorn"
+      },
+      "text": {
+        "en": "Farm hens of the Marche, black with white tips to some feathers, were shipped to England from the port of Ancona in the mid-1800s. English breeders made them a breed of the Leghorn type but mottled, light and quick to mature. From Britain they went to the United States, where single- and rose-combed forms were standardised.",
+        "es": "Gallinas de campo de las Marcas, negras con la punta de algunas plumas blanca, se embarcaron hacia Inglaterra desde el puerto de Ancona a mediados del siglo XIX. Criadores ingleses las hicieron raza, del tipo Leghorn pero moteada, ligera y precoz. Desde Gran Bretaña pasaron a Estados Unidos, donde se fijaron formas de cresta sencilla y de cresta en rosa."
+      },
+      "changed": {
+        "en": "Show breeding made the mottling more even, with a white tip on about one feather in three. As a layer it was overtaken by the White Leghorn and then by hybrids, and it is now a rare heritage breed, kept mostly in Britain and North America.",
+        "es": "La cría de exposición hizo el moteado más regular, con punta blanca en una de cada tres plumas más o menos. Como ponedora la superó la Leghorn blanca y luego las híbridas, y hoy es una raza patrimonial rara, criada sobre todo en Gran Bretaña y Norteamérica."
+      },
+      "status": "rare",
+      "wp": 17,
+      "wiki": {
+        "en": "Ancona chicken",
+        "es": ""
+      }
+    },
+    {
+      "id": "padovana",
+      "qid": "Q13425797",
+      "name": {
+        "en": "Padovana",
+        "es": "Padovana"
+      },
+      "aka": {
+        "en": [
+          "Padua",
+          "Paduan"
+        ],
+        "es": [
+          "Paduana",
+          "Gallina de Padua"
+        ]
+      },
+      "type": "fancy",
+      "at": [
+        11.88,
+        45.41
+      ],
+      "place": {
+        "en": "Padua and the Veneto, Italy",
+        "es": "Padua y el Véneto, Italia"
+      },
+      "country": "ITA",
+      "from": 1600,
+      "when": {
+        "en": "Described about 1600",
+        "es": "Descrita hacia 1600"
+      },
+      "bredFor": {
+        "en": "Ornament: a huge crest and beard",
+        "es": "Adorno: un gran copete y barba"
+      },
+      "parents": [
+        "polish-chicken"
+      ],
+      "ancestry": {
+        "en": "Crested, bearded fowl of northern Italy, of the same stock as the Polish and the Polverara",
+        "es": "Gallinas moñudas y barbudas del norte de Italia, del mismo tronco que la Polaca y la Polverara"
+      },
+      "text": {
+        "en": "Legend says Count Giovanni Dondi dall’Orologio brought crested hens to Padua from Poland in the 1300s; no record shows it. Crested, bearded hens appear in Italian books of about 1600, such as those of the Bolognese naturalist Ulisse Aldrovandi. The Padovana grew from them in the Venetian countryside, related to the Polish and the Polverara.",
+        "es": "La leyenda cuenta que el conde Giovanni Dondi dall’Orologio llevó gallinas moñudas de Polonia a Padua en el siglo XIV; ningún documento lo prueba. Gallinas con copete y barba aparecen en libros italianos de hacia 1600, como los del naturalista boloñés Ulisse Aldrovandi. La Padovana salió de ellas en el campo véneto, emparentada con la Polaca y la Polverara."
+      },
+      "changed": {
+        "en": "Once a farm hen, it became an ornamental breed with a huge round crest and a full beard, in many colours. The crest hides its eyes, so the birds startle easily, and the skull is domed beneath it. It is rare even in Italy.",
+        "es": "De gallina de granja pasó a raza ornamental, con un enorme copete redondo y barba poblada, en muchos colores. El copete le tapa los ojos, por lo que se asusta con facilidad, y el cráneo es abombado bajo él. Es rara incluso en Italia."
+      },
+      "status": "rare",
+      "wp": 11,
+      "wiki": {
+        "en": "Padovana chicken",
+        "es": ""
+      }
+    },
+    {
+      "id": "castellana-negra",
+      "qid": "Q3400247",
+      "name": {
+        "en": "Castellana Negra",
+        "es": "Castellana negra"
+      },
+      "aka": {
+        "en": [
+          "Black Castilian"
+        ],
+        "es": [
+          "Gallina castellana negra"
+        ]
+      },
+      "type": "layer",
+      "at": [
+        -4.72,
+        41.65
+      ],
+      "place": {
+        "en": "The Castilian plateau, central Spain",
+        "es": "La meseta castellana, centro de España"
+      },
+      "country": "ESP",
+      "from": 1500,
+      "when": {
+        "en": "Centuries old",
+        "es": "Varios siglos de antigüedad"
+      },
+      "bredFor": {
+        "en": "Laying white eggs on the farm",
+        "es": "Poner huevos blancos en el campo"
+      },
+      "ancestry": {
+        "en": "Black farm hens of Castile; tradition links them to the Moors, with no record",
+        "es": "Gallinas de campo negras de Castilla; la tradición las vincula con los moros, sin documentos"
+      },
+      "text": {
+        "en": "The black farm hen of the Castilian plateau is thought to be one of the oldest Mediterranean breeds and a forerunner of the Minorca and the White-faced Black Spanish. Some say the Moors brought it to Spain in the Middle Ages; no record shows it. It is a light, black hen with a large single comb and white earlobes that lays white eggs and rarely goes broody.",
+        "es": "La gallina negra de la meseta castellana pasa por una de las razas mediterráneas más antiguas y antecesora de la Menorquina y la Española carablanca. Hay quien dice que la trajeron los moros en la Edad Media; ningún documento lo prueba. Es una gallina negra y ligera, de cresta sencilla grande y orejillas blancas, que pone huevos blancos y casi nunca se echa a incubar."
+      },
+      "changed": {
+        "en": "Leghorns and hybrids nearly replaced it in the 1900s. From the 1970s a Spanish state conservation programme at El Encín, near Alcalá de Henares, gathered the last farm flocks. It is on Spain’s official list of breeds in danger and is slowly recovering.",
+        "es": "Las Leghorn y las híbridas casi la sustituyeron en el siglo XX. Desde la década de 1970 un programa estatal de conservación en El Encín, cerca de Alcalá de Henares, reunió los últimos lotes de granja. Figura en el catálogo oficial español como raza en peligro y se recupera poco a poco."
+      },
+      "status": "vulnerable",
+      "wp": 9,
+      "wiki": {
+        "en": "Castellana Negra",
+        "es": "Castellana negra"
+      }
+    },
+    {
+      "id": "minorca",
+      "qid": "Q902393",
+      "name": {
+        "en": "Minorca",
+        "es": "Menorquina"
+      },
+      "aka": {
+        "en": [
+          "Red-faced Black Spanish"
+        ],
+        "es": [
+          "Gallina de Menorca",
+          "Minorca"
+        ]
+      },
+      "type": "layer",
+      "at": [
+        4.09,
+        39.98
+      ],
+      "place": {
+        "en": "The island of Menorca, Balearic Islands, Spain",
+        "es": "La isla de Menorca, islas Baleares, España"
+      },
+      "country": "ESP",
+      "from": 1830,
+      "when": {
+        "en": "Early 1800s",
+        "es": "Principios del siglo XIX"
+      },
+      "bredFor": {
+        "en": "Large white eggs",
+        "es": "Huevos blancos grandes"
+      },
+      "parents": [
+        "castellana-negra"
+      ],
+      "ancestry": {
+        "en": "Black Mediterranean hens of Menorca, kin of the Castilian black hen",
+        "es": "Gallinas negras mediterráneas de Menorca, parientes de la castellana negra"
+      },
+      "text": {
+        "en": "The black hens of the Balearic island of Menorca, kin of the Castilian black, reached England in the early 1800s. Breeders in the West Country took them up as layers of very large white eggs and, in the show pens of the later 1800s, made them a breed with a huge single comb and big white earlobes. At first they were called Red-faced Black Spanish.",
+        "es": "Las gallinas negras de la isla balear de Menorca, parientes de la castellana negra, llegaron a Inglaterra a principios del siglo XIX. Criadores del suroeste inglés las adoptaron como ponedoras de huevos blancos muy grandes y, en las exposiciones de finales de siglo, las hicieron raza, con una cresta sencilla enorme y grandes orejillas blancas. Al principio se llamaron Española negra de cara roja."
+      },
+      "changed": {
+        "en": "English breeders made it much bigger and heavier than the island hen, with one of the largest combs of any breed. By 1900 it had lost its place as a layer to the Leghorn. On Menorca the native type became rare and is now being conserved.",
+        "es": "Los criadores ingleses la hicieron mucho más grande y pesada que la gallina de la isla, con una de las crestas más grandes de todas las razas. Hacia 1900 perdió su lugar como ponedora frente a la Leghorn. En Menorca el tipo nativo se volvió raro y hoy se conserva."
+      },
+      "status": "rare",
+      "wp": 21,
+      "wiki": {
+        "en": "Minorca chicken",
+        "es": "Menorca (gallina)"
+      }
+    },
+    {
+      "id": "blue-andalusian",
+      "qid": "Q489766",
+      "name": {
+        "en": "Blue Andalusian",
+        "es": "Andaluza azul"
+      },
+      "aka": {
+        "en": [
+          "Andalusian"
+        ],
+        "es": [
+          "Gallina andaluza azul"
+        ]
+      },
+      "type": "layer",
+      "at": [
+        -5.98,
+        37.39
+      ],
+      "place": {
+        "en": "Andalusia, Spain, and the show pens of England",
+        "es": "Andalucía, España, y las exposiciones de Inglaterra"
+      },
+      "country": "ESP",
+      "from": 1850,
+      "when": {
+        "en": "Mid-1800s",
+        "es": "Mediados del siglo XIX"
+      },
+      "bredFor": {
+        "en": "Laying white eggs, and beauty",
+        "es": "Poner huevos blancos, y belleza"
+      },
+      "parents": [
+        "castellana-negra"
+      ],
+      "ancestry": {
+        "en": "Slate-blue Mediterranean farm hens of Andalusia, kin of the Castilian black",
+        "es": "Gallinas de campo mediterráneas de color pizarra de Andalucía, parientes de la castellana negra"
+      },
+      "text": {
+        "en": "Slate-blue farm hens of Andalusia reached England in the mid-1800s, where breeders shaped them into a show and laying breed with even blue feathers laced in black. The colour puzzled them: it never breeds true, because blue is a single copy of a gene that makes black, so two blues give about half blue, a quarter black and a quarter splashed white chicks.",
+        "es": "Gallinas de campo azul pizarra de Andalucía llegaron a Inglaterra a mediados del siglo XIX, donde los criadores las convirtieron en raza de exposición y de puesta, con plumas azules ribeteadas de negro. El color los desconcertaba: nunca se fija, porque el azul es una sola copia de un gen que da el negro, y dos azules dan más o menos mitad de pollitos azules, un cuarto negros y un cuarto blancos salpicados."
+      },
+      "changed": {
+        "en": "This made it a classic example of incomplete dominance in genetics books after 1900. English and American show birds grew bigger and more evenly laced than the Spanish farm hen; in Spain the Andaluza azul became rare and is kept by fanciers.",
+        "es": "Eso la hizo un ejemplo clásico de dominancia incompleta en los libros de genética después de 1900. Las aves de exposición inglesas y estadounidenses son más grandes y de ribete más regular que la gallina de campo española; en España la Andaluza azul se volvió rara y la conservan aficionados."
+      },
+      "status": "rare",
+      "wp": 13,
+      "wiki": {
+        "en": "Blue Andalusian",
+        "es": "Gallina andaluza azul"
+      }
+    },
+    {
+      "id": "white-faced-black-spanish",
+      "qid": "Q2118444",
+      "name": {
+        "en": "White-faced Black Spanish",
+        "es": "Española carablanca"
+      },
+      "aka": {
+        "en": [
+          "Spanish"
+        ],
+        "es": [
+          "Gallina española de cara blanca"
+        ]
+      },
+      "type": "layer",
+      "at": [
+        -1.5,
+        51.6
+      ],
+      "place": {
+        "en": "England, from black fowl of Spain and the Netherlands",
+        "es": "Inglaterra, a partir de gallinas negras de España y de los Países Bajos"
+      },
+      "country": "GBR",
+      "from": 1750,
+      "when": {
+        "en": "1700s–1800s",
+        "es": "Siglos XVIII y XIX"
+      },
+      "bredFor": {
+        "en": "Large white eggs, then the white face for shows",
+        "es": "Huevos blancos grandes, y luego la cara blanca para exposición"
+      },
+      "parents": [
+        "castellana-negra"
+      ],
+      "ancestry": {
+        "en": "Black Mediterranean fowl of Spanish origin, brought to England directly and by way of the Netherlands",
+        "es": "Gallinas negras mediterráneas de origen español, llevadas a Inglaterra directamente y a través de los Países Bajos"
+      },
+      "text": {
+        "en": "Black ‘Spanish’ fowl are recorded in England from the late 1500s, with later imports from Spain and the Netherlands. In the 1700s and 1800s English breeders selected them for an ever larger white face, grown out from the white earlobes, and they were among the most admired fowl before poultry shows began. The name set it apart from the red-faced Minorca. No Spanish record describes the white face.",
+        "es": "En Inglaterra hay gallinas negras ‘españolas’ documentadas desde finales del siglo XVI, con más llegadas de España y los Países Bajos. En los siglos XVIII y XIX los criadores ingleses las seleccionaron por una cara blanca cada vez mayor, que crece desde las orejillas, y fueron muy admiradas antes de las exposiciones. El nombre la distingue de la Menorquina, de cara roja. Ningún documento español describe la cara blanca."
+      },
+      "changed": {
+        "en": "The white face was bred so large that it covers the cheeks, and laying was neglected for looks; by about 1900 Minorcas and Leghorns had replaced it. It is now very rare: The Livestock Conservancy lists it as critical.",
+        "es": "La cara blanca se crió tan grande que cubre las mejillas, y la puesta se descuidó por la estética; hacia 1900 la Menorquina y la Leghorn la habían reemplazado. Hoy es muy rara: The Livestock Conservancy la clasifica como en situación crítica."
+      },
+      "moments": [
+        {
+          "year": 1874,
+          "en": "Admitted to the first American Standard of Excellence",
+          "es": "Se admite en el primer estándar de la American Poultry Association"
+        }
+      ],
+      "status": "vulnerable",
+      "wp": 11,
+      "wiki": {
+        "en": "White-faced Black Spanish",
+        "es": "Española carablanca"
+      }
+    },
+    {
+      "id": "pita-pinta-asturiana",
+      "qid": "Q4811758",
+      "name": {
+        "en": "Pita Pinta Asturiana",
+        "es": "Pita pinta asturiana"
+      },
+      "aka": {
+        "en": [
+          "Asturian Painted Hen"
+        ],
+        "es": [
+          "Pita pinta"
+        ]
+      },
+      "type": "table",
+      "at": [
+        -5.85,
+        43.36
+      ],
+      "place": {
+        "en": "Asturias, northern Spain",
+        "es": "Asturias, norte de España"
+      },
+      "country": "ESP",
+      "from": 1800,
+      "when": {
+        "en": "Old farm hen, recovered from the 1990s",
+        "es": "Gallina de campo antigua, recuperada desde la década de 1990"
+      },
+      "bredFor": {
+        "en": "Meat and brown eggs on small farms",
+        "es": "Carne y huevos morenos en pequeñas granjas"
+      },
+      "ancestry": {
+        "en": "The mottled farm hens of the Asturian countryside",
+        "es": "Las gallinas pintas del campo asturiano"
+      },
+      "text": {
+        "en": "The ‘painted hen’ of the Asturian countryside is a big, calm farm hen, mottled with white on black, red or blue. Farmers kept it for meat and brown eggs. By the late 1900s it had almost vanished, and in the 1990s a breeders’ association began to gather the last birds from farms and drew up a standard.",
+        "es": "La pita pinta del campo asturiano es una gallina de granja grande y tranquila, moteada de blanco sobre negro, rojo o azul. Los campesinos la criaban por la carne y los huevos morenos. A finales del siglo XX casi había desaparecido, y en la década de 1990 una asociación de criadores empezó a reunir las últimas aves de las caserías y redactó un estándar."
+      },
+      "changed": {
+        "en": "It is now on Spain’s official list of breeds in danger. Numbers are slowly rising, and it is raised again for slow-grown, free-range meat.",
+        "es": "Hoy figura en el catálogo oficial español como raza en peligro. Su número crece despacio, y se cría de nuevo para carne de crecimiento lento y al aire libre."
+      },
+      "status": "vulnerable",
+      "wp": 9,
+      "wiki": {
+        "en": "Pita Pinta Asturiana",
+        "es": "Pita Pinta Asturiana"
+      }
+    },
+    {
+      "id": "bresse-chicken",
+      "qid": null,
+      "name": {
+        "en": "Bresse",
+        "es": "Bresse"
+      },
+      "aka": {
+        "en": [
+          "Bresse Gauloise",
+          "Poulet de Bresse"
+        ],
+        "es": [
+          "Pollo de Bresse",
+          "Bresse gauloise"
+        ]
+      },
+      "type": "table",
+      "at": [
+        5.225,
+        46.205
+      ],
+      "place": {
+        "en": "Bourg-en-Bresse and the Bresse plain, eastern France",
+        "es": "Bourg-en-Bresse y la llanura de Bresse, este de Francia"
+      },
+      "country": "FRA",
+      "from": 1591,
+      "when": {
+        "en": "Recorded from the late 1500s",
+        "es": "Documentado desde finales del siglo XVI"
+      },
+      "bredFor": {
+        "en": "Fine table meat",
+        "es": "Carne fina de mesa"
+      },
+      "ancestry": {
+        "en": "The farm fowl of the Bresse plain, of the old Gauloise type",
+        "es": "Las gallinas de granja de la llanura de Bresse, del antiguo tipo galo"
+      },
+      "text": {
+        "en": "Farms of the Bresse plain, around Bourg-en-Bresse, raised chickens on grass, maize and milk, and their fame reached Paris: the gastronome Brillat-Savarin called it the queen of poultry and the poultry of kings. The town’s records mention its fowl in the late 1500s. The classic bird is the white Bresse Gauloise, with blue legs and a red comb, the colours of the French flag.",
+        "es": "Las granjas de la llanura de Bresse, en torno a Bourg-en-Bresse, criaban pollos con pasto, maíz y leche, y su fama llegó a París: el gastrónomo Brillat-Savarin la llamó reina de las aves y ave de reyes. Los registros de la ciudad mencionan sus aves a finales del siglo XVI. El ave clásica es la Bresse gauloise blanca, de patas azules y cresta roja, los colores de la bandera francesa."
+      },
+      "changed": {
+        "en": "In 1957 it became the only poultry with a French protected origin: only white birds raised on grass in a set area, then finished in cages on maize and milk, may be sold as Bresse. Black, grey and blue forms are kept too. Abroad it is a costly heritage table bird.",
+        "es": "En 1957 se convirtió en la única ave con denominación de origen francesa: solo las aves blancas criadas en pasto en una zona fijada, y engordadas al final en jaula con maíz y leche, se venden como Bresse. Hay también formas negra, gris y azul. Fuera de Francia es un ave de mesa cara."
+      },
+      "moments": [
+        {
+          "year": 1957,
+          "en": "A French law gives Bresse poultry a protected origin (AOC)",
+          "es": "Una ley francesa da a las aves de Bresse denominación de origen (AOC)"
+        }
+      ],
+      "status": "common",
+      "wp": 0,
+      "wiki": {
+        "en": "Bresse chicken",
+        "es": ""
+      }
+    },
+    {
+      "id": "houdan",
+      "qid": "Q902376",
+      "name": {
+        "en": "Houdan",
+        "es": "Gallina Houdan"
+      },
+      "aka": {
+        "en": [],
+        "es": [
+          "Houdan"
+        ]
+      },
+      "type": "table",
+      "at": [
+        1.6,
+        48.79
+      ],
+      "place": {
+        "en": "Houdan, west of Paris, France",
+        "es": "Houdan, al oeste de París, Francia"
+      },
+      "country": "FRA",
+      "from": 1850,
+      "when": {
+        "en": "By the 1850s",
+        "es": "Hacia la década de 1850"
+      },
+      "bredFor": {
+        "en": "Table fowl for the Paris market",
+        "es": "Aves de mesa para el mercado de París"
+      },
+      "parents": [
+        "polish-chicken",
+        "dorking"
+      ],
+      "ancestry": {
+        "en": "Crested farm fowl of the Île-de-France, thought to come from Polish-type crested fowl and five-toed Dorkings",
+        "es": "Gallinas moñudas de la Isla de Francia, que se cree vienen de aves moñudas de tipo Polaca y Dorking de cinco dedos"
+      },
+      "text": {
+        "en": "Houdan, west of Paris, was a market town that sent poultry to the capital. Its farmers kept crested, bearded, five-toed fowl, mottled black and white, that grew fast and gave fine white meat. The breed was known by the 1850s and is thought to come from crested Polish-type fowl and five-toed Dorkings.",
+        "es": "Houdan, al oeste de París, era un pueblo de mercado que enviaba aves a la capital. Sus granjeros tenían gallinas moñudas, barbudas y de cinco dedos, moteadas de negro y blanco, que crecían rápido y daban una carne blanca y fina. La raza era conocida hacia la década de 1850 y se cree que viene de aves moñudas de tipo Polaca y de Dorking de cinco dedos."
+      },
+      "changed": {
+        "en": "Once one of France’s leading table fowl, it lost the market to faster-growing birds and to the Faverolles it helped to make. British and American breeders made it an ornamental bird with a fuller crest. It is now rare in France.",
+        "es": "Fue una de las principales aves de mesa de Francia, pero perdió el mercado frente a aves de crecimiento más rápido y frente a la Faverolles, que ayudó a crear. Criadores británicos y estadounidenses la hicieron ornamental, con más copete. Hoy es rara en Francia."
+      },
+      "status": "rare",
+      "wp": 15,
+      "wiki": {
+        "en": "Houdan chicken",
+        "es": "Gallina Houdan"
+      }
+    },
+    {
+      "id": "faverolles",
+      "qid": "Q2734599",
+      "name": {
+        "en": "Faverolles",
+        "es": "Faverolles"
+      },
+      "aka": {
+        "en": [],
+        "es": [
+          "Gallina Faverolles"
+        ]
+      },
+      "type": "table",
+      "at": [
+        1.58,
+        48.69
+      ],
+      "place": {
+        "en": "Faverolles, Eure-et-Loir, west of Paris, France",
+        "es": "Faverolles, Eure y Loir, al oeste de París, Francia"
+      },
+      "country": "FRA",
+      "from": 1860,
+      "when": {
+        "en": "1860s",
+        "es": "Década de 1860"
+      },
+      "bredFor": {
+        "en": "Winter table fowl and eggs for Paris",
+        "es": "Aves de mesa en invierno y huevos para París"
+      },
+      "parents": [
+        "houdan",
+        "dorking",
+        "brahma",
+        "cochin"
+      ],
+      "ancestry": {
+        "en": "Houdans and Dorkings crossed with the Asian Brahma and Cochin",
+        "es": "Houdan y Dorking cruzadas con las asiáticas Brahma y Cochinchina"
+      },
+      "text": {
+        "en": "Farmers around the villages of Faverolles and Houdan, west of Paris, crossed Houdans and Dorkings with Brahmas and Cochins in the 1860s to supply the Paris market with big table fowl and eggs through the winter. The result had a beard, muffs, feathered legs and five toes, and was standardised in France in the late 1800s.",
+        "es": "Los granjeros de los pueblos de Faverolles y Houdan, al oeste de París, cruzaron Houdan y Dorking con Brahma y Cochinchina en la década de 1860 para dar al mercado de París aves de mesa grandes y huevos durante el invierno. El resultado tenía barba, patillas, patas emplumadas y cinco dedos, y se fijó como raza en Francia a finales del siglo XIX."
+      },
+      "changed": {
+        "en": "The Paris trade turned to faster-growing birds and the utility Faverolles faded. British breeders, who took it up in the 1890s, made the salmon variety a heavier, fluffier show bird with a bigger beard; it is now a gentle garden hen.",
+        "es": "El mercado de París pasó a aves de crecimiento más rápido y la Faverolles de producción decayó. Los criadores británicos, que la adoptaron en la década de 1890, hicieron de la variedad salmón un ave de exposición más pesada y esponjosa, con más barba; hoy es una gallina de jardín mansa."
+      },
+      "status": "common",
+      "wp": 15,
+      "wiki": {
+        "en": "Faverolles chicken",
+        "es": ""
+      }
+    },
+    {
+      "id": "la-fleche",
+      "qid": "Q902367",
+      "name": {
+        "en": "La Flèche",
+        "es": "La Flèche"
+      },
+      "type": "table",
+      "at": [
+        -0.075,
+        47.7
+      ],
+      "place": {
+        "en": "La Flèche, Sarthe, France",
+        "es": "La Flèche, Sarthe, Francia"
+      },
+      "country": "FRA",
+      "from": 1850,
+      "when": {
+        "en": "Old; a breed by the mid-1800s",
+        "es": "Antigua; raza a mediados del siglo XIX"
+      },
+      "bredFor": {
+        "en": "Fattened poulardes and capons for Paris",
+        "es": "Pulardas y capones cebados para París"
+      },
+      "parents": [
+        "crevecoeur"
+      ],
+      "ancestry": {
+        "en": "Black table fowl of the Loir valley, perhaps related to the Crèvecœur",
+        "es": "Aves de mesa negras del valle del Loir, quizá emparentadas con la Crèvecœur"
+      },
+      "text": {
+        "en": "Farms of the Loir valley around La Flèche, in the Sarthe, fattened poulardes and capons for the tables of Paris, prized for their fine white flesh. Their tall black fowl, with a V-shaped comb like two small horns, was shown as a breed in the 1800s. It may share its roots with the Crèvecœur of Normandy.",
+        "es": "Las granjas del valle del Loir en torno a La Flèche, en la Sarthe, cebaban pulardas y capones para las mesas de París, apreciados por su carne blanca y fina. Su gallina negra y alta, con cresta en V como dos cuernecillos, se exhibió como raza en el siglo XIX. Puede compartir raíces con la Crèvecœur de Normandía."
+      },
+      "changed": {
+        "en": "Slow to mature, it lost the Paris trade to faster breeds and then to broilers in the 1900s, and became very rare. French, British and American fanciers keep it, mostly for shows.",
+        "es": "De maduración lenta, perdió el comercio de París frente a razas más rápidas y luego frente a los pollos de engorde en el siglo XX, y se volvió muy rara. La conservan aficionados franceses, británicos y estadounidenses, sobre todo para exposición."
+      },
+      "status": "rare",
+      "wp": 11,
+      "wiki": {
+        "en": "La Flèche chicken",
+        "es": ""
+      }
+    },
+    {
+      "id": "crevecoeur",
+      "qid": "Q781335",
+      "name": {
+        "en": "Crèvecœur",
+        "es": "Crèvecœur"
+      },
+      "type": "table",
+      "at": [
+        0.02,
+        49.105
+      ],
+      "place": {
+        "en": "Crèvecœur-en-Auge, Pays d’Auge, Normandy, France",
+        "es": "Crèvecœur-en-Auge, país de Auge, Normandía, Francia"
+      },
+      "country": "FRA",
+      "from": 1800,
+      "when": {
+        "en": "Old; a breed by the mid-1800s",
+        "es": "Antigua; raza a mediados del siglo XIX"
+      },
+      "bredFor": {
+        "en": "Fine table meat for Paris",
+        "es": "Carne fina de mesa para París"
+      },
+      "ancestry": {
+        "en": "Black crested farm fowl of the Pays d’Auge",
+        "es": "Gallinas negras moñudas de granja del país de Auge"
+      },
+      "text": {
+        "en": "A black, crested and bearded fowl of the Pays d’Auge in Normandy, named after the village of Crèvecœur-en-Auge. It may be one of the oldest French breeds. In the 1800s it was among France’s finest table fowl, fattened for the Paris markets for its fine white meat; its V-shaped comb sits in front of the crest.",
+        "es": "Una gallina negra, moñuda y barbuda del país de Auge, en Normandía, que lleva el nombre del pueblo de Crèvecœur-en-Auge. Puede ser una de las razas francesas más antiguas. En el siglo XIX estaba entre las mejores aves de mesa de Francia, cebada para los mercados de París por su carne blanca y fina; su cresta en V se alza delante del copete."
+      },
+      "changed": {
+        "en": "Faster-growing breeds and broilers ended its trade, and it became one of the rarest French breeds. Fanciers in France, Britain and the United States keep it, mostly for shows; The Livestock Conservancy lists it as critical.",
+        "es": "Las razas de crecimiento rápido y los pollos de engorde acabaron con su comercio, y se volvió una de las razas francesas más raras. La conservan aficionados de Francia, Gran Bretaña y Estados Unidos, sobre todo para exposición; The Livestock Conservancy la clasifica como en situación crítica."
+      },
+      "status": "vulnerable",
+      "wp": 9,
+      "wiki": {
+        "en": "Crèvecœur chicken",
+        "es": ""
+      }
+    },
+    {
+      "id": "marans",
+      "qid": "Q672001",
+      "name": {
+        "en": "Marans",
+        "es": "Marans"
+      },
+      "aka": {
+        "en": [
+          "Black Copper Marans"
+        ],
+        "es": [
+          "Marans negra cobriza"
+        ]
+      },
+      "type": "layer",
+      "at": [
+        -0.995,
+        46.307
+      ],
+      "place": {
+        "en": "Marans, near La Rochelle, Charente-Maritime, France",
+        "es": "Marans, cerca de La Rochelle, Charente Marítimo, Francia"
+      },
+      "country": "FRA",
+      "from": 1930,
+      "when": {
+        "en": "Late 1800s–1930s",
+        "es": "De finales del siglo XIX a la década de 1930"
+      },
+      "bredFor": {
+        "en": "Very dark brown eggs, and meat",
+        "es": "Huevos marrón muy oscuro, y carne"
+      },
+      "parents": [
+        "croad-langshan",
+        "brahma"
+      ],
+      "ancestry": {
+        "en": "Feather-legged farm hens of the marshes round Marans, crossed with game fowl and with Langshans and Brahmas",
+        "es": "Gallinas de patas emplumadas de las marismas de Marans, cruzadas con aves de pelea y con Langshan y Brahma"
+      },
+      "text": {
+        "en": "Farm hens of the marshes around Marans, near La Rochelle, were crossed in the late 1800s with game cocks, said to come off ships in the port, and with Langshans and Brahmas. In the 1920s and 1930s French breeders selected the local fowl for its very dark, reddish-brown eggs and standardised it.",
+        "es": "Las gallinas de las marismas de Marans, cerca de La Rochelle, se cruzaron a finales del siglo XIX con gallos de pelea, que según se cuenta llegaban en barcos al puerto, y con Langshan y Brahma. En las décadas de 1920 y 1930 los criadores franceses seleccionaron esta gallina local por sus huevos marrón rojizo muy oscuro y fijaron su estándar."
+      },
+      "changed": {
+        "en": "Egg colour is its fame, and it varies: hens lay darkest early in the season. The British Marans, imported in the 1930s, lost its feathered legs; the French type keeps them. In Ian Fleming’s novels James Bond eats only Marans eggs.",
+        "es": "Su fama es el color del huevo, que varía: las gallinas ponen los más oscuros al inicio de la temporada. La Marans británica, importada en la década de 1930, perdió las patas emplumadas; el tipo francés las conserva. En las novelas de Ian Fleming, James Bond solo come huevos de Marans."
+      },
+      "status": "common",
+      "wp": 21,
+      "wiki": {
+        "en": "Marans",
+        "es": ""
+      }
+    },
+    {
+      "id": "isa-brown",
+      "qid": "Q46271",
+      "name": {
+        "en": "ISA Brown",
+        "es": "ISA Brown"
+      },
+      "type": "layer",
+      "at": [
+        2.4,
+        46.6
+      ],
+      "place": {
+        "en": "France (the ISA breeding company)",
+        "es": "Francia (la empresa de genética ISA)"
+      },
+      "country": "FRA",
+      "from": 1978,
+      "when": {
+        "en": "1978–today",
+        "es": "De 1978 a hoy"
+      },
+      "bredFor": {
+        "en": "Brown eggs on commercial farms",
+        "es": "Huevos morenos en granjas comerciales"
+      },
+      "parents": [
+        "rhode-island-red"
+      ],
+      "ancestry": {
+        "en": "Company parent lines kept secret, built mainly from Rhode Island Red and Rhode Island White stock",
+        "es": "Líneas parentales secretas de la empresa, formadas sobre todo con Rhode Island Red y Rhode Island White"
+      },
+      "text": {
+        "en": "The ISA Brown is not a breed but a commercial hybrid: a cross of parent lines owned by a company, first sold in 1978 by the Institut de Sélection Animale (ISA), a French poultry-breeding firm now part of Hendrix Genetics of the Netherlands. Its lines come mainly from Rhode Island Red and Rhode Island White stock, and its offspring do not breed true.",
+        "es": "La ISA Brown no es una raza sino una híbrida comercial: un cruce de líneas parentales propiedad de una empresa, vendida desde 1978 por el Institut de Sélection Animale (ISA), una firma francesa de genética avícola que hoy forma parte de Hendrix Genetics, de los Países Bajos. Sus líneas vienen sobre todo de Rhode Island Red y Rhode Island White, y su descendencia no sale igual."
+      },
+      "changed": {
+        "en": "Selection on huge numbers of hens raised laying to over 300 eggs in the first year from a hen of about 2 kg. Chicks are sexed by down colour at hatching. It is one of the world’s most widespread layers; spent hens are often rehomed as garden pets.",
+        "es": "La selección sobre enormes cantidades de gallinas elevó la puesta a más de 300 huevos el primer año, con gallinas de unos 2 kg. Los pollitos se sexan por el color del plumón al nacer. Es una de las ponedoras más extendidas del mundo; las gallinas retiradas a menudo se adoptan como mascotas."
+      },
+      "status": "common",
+      "wp": 9,
+      "wiki": {
+        "en": "ISA Brown",
+        "es": ""
+      }
+    },
+    {
+      "id": "dorking",
+      "qid": "Q11156455",
+      "name": {
+        "en": "Dorking",
+        "es": "Dorking"
+      },
+      "aka": {
+        "en": [],
+        "es": [
+          "Gallina Dorking"
+        ]
+      },
+      "type": "table",
+      "at": [
+        -0.333,
+        51.232
+      ],
+      "place": {
+        "en": "Dorking and the Weald, Surrey, England",
+        "es": "Dorking y el Weald, Surrey, Inglaterra"
+      },
+      "country": "GBR",
+      "from": 1845,
+      "when": {
+        "en": "Old table fowl; shown from 1845",
+        "es": "Ave de mesa antigua; en exposiciones desde 1845"
+      },
+      "bredFor": {
+        "en": "Fat table fowl for the London market",
+        "es": "Aves de mesa cebadas para el mercado de Londres"
+      },
+      "ancestry": {
+        "en": "Five-toed table fowl of the Weald; legend links them to hens of the Romans",
+        "es": "Aves de mesa de cinco dedos del Weald; la leyenda las une a gallinas de los romanos"
+      },
+      "text": {
+        "en": "Dorking, in Surrey, was the market for fat table fowl raised in the Weald, with five toes on each foot. Legend makes them hens of the Romans, because the Roman writer Columella praised five-toed hens; no record links the two. Dorkings were shown at Britain’s first poultry show, in London in 1845, in dark, silver-grey, red, white and cuckoo colours.",
+        "es": "Dorking, en Surrey, era el mercado de las aves de mesa cebadas del Weald, con cinco dedos en cada pata. La leyenda las hace gallinas de los romanos, porque el escritor romano Columela elogiaba las gallinas de cinco dedos; ningún documento une ambas cosas. Las Dorking estuvieron en la primera exposición avícola británica, en Londres en 1845, en colores oscuro, gris plata, rojo, blanco y cuco."
+      },
+      "changed": {
+        "en": "Victorian show breeders made it very big and long-bodied, prized for white flesh; it helped make the Faverolles, the Houdan and the Sussex. Faster breeds and then broilers replaced it, and it is now a rare breed kept by fanciers.",
+        "es": "Los criadores victorianos la hicieron muy grande y de cuerpo largo, apreciada por su carne blanca; ayudó a crear la Faverolles, la Houdan y la Sussex. Razas más rápidas y luego los pollos de engorde la desplazaron, y hoy es una raza rara en manos de aficionados."
+      },
+      "moments": [
+        {
+          "year": 1845,
+          "en": "Dorkings are shown at Britain’s first poultry show, in London",
+          "es": "Las Dorking se exhiben en la primera exposición avícola británica, en Londres"
+        }
+      ],
+      "status": "rare",
+      "wp": 15,
+      "wiki": {
+        "en": "Dorking chicken",
+        "es": ""
+      }
+    },
+    {
+      "id": "sussex-chicken",
+      "qid": "Q1049353",
+      "name": {
+        "en": "Sussex",
+        "es": "Gallina Sussex"
+      },
+      "aka": {
+        "en": [
+          "Light Sussex",
+          "Speckled Sussex"
+        ],
+        "es": [
+          "Sussex",
+          "Sussex armiñada"
+        ]
+      },
+      "type": "table",
+      "at": [
+        0.26,
+        50.97
+      ],
+      "place": {
+        "en": "The Weald of Sussex, around Heathfield, England",
+        "es": "El Weald de Sussex, en torno a Heathfield, Inglaterra"
+      },
+      "country": "GBR",
+      "from": 1903,
+      "when": {
+        "en": "1800s–1903",
+        "es": "Del siglo XIX a 1903"
+      },
+      "bredFor": {
+        "en": "Table birds for London, and eggs",
+        "es": "Aves de mesa para Londres, y huevos"
+      },
+      "parents": [
+        "dorking",
+        "brahma",
+        "cochin"
+      ],
+      "ancestry": {
+        "en": "Old farm fowl of the Sussex Weald, with Dorking blood, and Brahma and Cochin in the Light variety",
+        "es": "Viejas gallinas de granja del Weald de Sussex, con sangre Dorking, y Brahma y Cochinchina en la variedad armiñada"
+      },
+      "text": {
+        "en": "Farmers of the Sussex Weald fattened chickens for the London market for generations, and the Sussex grew from their table fowl. The Sussex Poultry Club, formed in 1903, drew up a standard for the speckled, red and light varieties; the Light Sussex, white with a black neck and tail, took in Brahma and Cochin blood. Buff, silver, white and other colours followed.",
+        "es": "Los granjeros del Weald de Sussex cebaban pollos para el mercado de Londres desde hacía generaciones, y la Sussex salió de sus aves de mesa. El Sussex Poultry Club, fundado en 1903, redactó un estándar para las variedades moteada, roja y armiñada; la armiñada, blanca con cuello y cola negros, recibió sangre Brahma y Cochinchina. Después llegaron la leonada, la plateada, la blanca y otros colores."
+      },
+      "changed": {
+        "en": "From a farm table bird, the Light Sussex became, crossed with the Rhode Island Red, the base of Britain’s colour-sexed hybrid chicks and early broilers. Show birds grew bigger; it remains one of the most popular garden breeds.",
+        "es": "De ave de mesa de granja, la Sussex armiñada pasó a ser, cruzada con la Rhode Island Red, la base de los pollitos híbridos sexables por el color y de los primeros pollos de engorde británicos. Las aves de exposición crecieron; sigue siendo de las razas de jardín más populares."
+      },
+      "moments": [
+        {
+          "year": 1903,
+          "en": "The Sussex Poultry Club is founded",
+          "es": "Se funda el Sussex Poultry Club"
+        }
+      ],
+      "status": "common",
+      "wp": 23,
+      "wiki": {
+        "en": "Sussex chicken",
+        "es": "Gallina sussex"
+      }
+    },
+    {
+      "id": "orpington-chicken",
+      "qid": "Q1049383",
+      "name": {
+        "en": "Orpington",
+        "es": "Orpington"
+      },
+      "aka": {
+        "en": [
+          "Buff Orpington"
+        ],
+        "es": [
+          "Orpington leonada"
+        ]
+      },
+      "type": "table",
+      "at": [
+        0.098,
+        51.375
+      ],
+      "place": {
+        "en": "Orpington, Kent (now in London), England",
+        "es": "Orpington, Kent (hoy parte de Londres), Inglaterra"
+      },
+      "country": "GBR",
+      "from": 1886,
+      "bredFor": {
+        "en": "Eggs and meat on the farm, then the show pen",
+        "es": "Huevos y carne en la granja, y luego exposiciones"
+      },
+      "parents": [
+        "minorca",
+        "plymouth-rock",
+        "croad-langshan",
+        "hamburg",
+        "dorking",
+        "cochin"
+      ],
+      "ancestry": {
+        "en": "Minorcas, Black Plymouth Rocks and Langshans for the Black; Hamburgs, Dorkings and Cochins for the Buff",
+        "es": "Menorquinas, Plymouth Rock negras y Langshan para la negra; Hamburgo, Dorking y Cochinchina para la leonada"
+      },
+      "text": {
+        "en": "William Cook, a poultry breeder of Orpington in Kent, crossed Minorcas, black Plymouth Rocks and Langshans to make a black farm hen good for both eggs and meat, launched in 1886. The Buff Orpington, from Hamburgs, Dorkings and Cochins, followed in 1894, then white, blue and other colours. Cook promoted them in his books and they spread across the world.",
+        "es": "William Cook, un criador de aves de Orpington, en Kent, cruzó Menorquinas, Plymouth Rock negras y Langshan para obtener una gallina de granja negra buena para huevos y carne, presentada en 1886. La Orpington leonada, de Hamburgo, Dorking y Cochinchina, llegó en 1894, y luego la blanca, la azul y otros colores. Cook las promocionó en sus libros y se extendieron por todo el mundo."
+      },
+      "changed": {
+        "en": "Show breeders made it much bigger and fluffier, with loose, deep feathering over a smaller body; show birds lay far fewer eggs than Cook’s utility hens. Australians kept the black utility type and made the Australorp. The Buff is now a calm garden favourite.",
+        "es": "Las exposiciones la hicieron mucho más grande y esponjosa, con plumaje suelto y abundante sobre un cuerpo menor, y ponen mucho menos que las gallinas de Cook. Los australianos conservaron el tipo negro productivo y crearon la Australorp. La leonada es hoy una tranquila favorita de jardín."
+      },
+      "moments": [
+        {
+          "year": 1886,
+          "en": "William Cook launches the Black Orpington",
+          "es": "William Cook presenta la Orpington negra"
+        },
+        {
+          "year": 1894,
+          "en": "The Buff Orpington is launched",
+          "es": "Se presenta la Orpington leonada"
+        }
+      ],
+      "status": "common",
+      "wp": 24,
+      "wiki": {
+        "en": "Orpington chicken",
+        "es": "Orpington (gallina)"
+      }
+    },
+    {
+      "id": "cornish-chicken",
+      "qid": "Q677692",
+      "name": {
+        "en": "Indian Game",
+        "es": "Cornish"
+      },
+      "aka": {
+        "en": [
+          "Cornish",
+          "Cornish Game"
+        ],
+        "es": [
+          "Indian Game",
+          "Gallina Cornish"
+        ]
+      },
+      "type": "table",
+      "at": [
+        -4.72,
+        50.47
+      ],
+      "place": {
+        "en": "Cornwall, England",
+        "es": "Cornualles, Inglaterra"
+      },
+      "country": "GBR",
+      "from": 1820,
+      "when": {
+        "en": "Early 1800s",
+        "es": "Principios del siglo XIX"
+      },
+      "bredFor": {
+        "en": "Fighting at first, then broad-breasted table birds",
+        "es": "Primero la pelea, luego aves de mesa de pecho ancho"
+      },
+      "parents": [
+        "asil",
+        "malay-game",
+        "old-english-game"
+      ],
+      "ancestry": {
+        "en": "Asil and Malay fighting cocks from Asia crossed with Old English Game",
+        "es": "Gallos de pelea asiáticos Aseel y Malayo cruzados con el Combatiente inglés antiguo"
+      },
+      "text": {
+        "en": "Breeders in Cornwall in the early 1800s crossed Asil and Malay fighting cocks from Asia with Old English Game, hoping for a stronger fighter. The bird was too slow for the pit but carried a huge, broad breast of meat. Called Indian Game in Britain and Cornish in America, it was standardised as a table breed in the late 1800s.",
+        "es": "Criadores de Cornualles cruzaron a principios del siglo XIX gallos de pelea asiáticos Aseel y Malayo con el Combatiente inglés antiguo, buscando un luchador más fuerte. El ave resultó lenta para la pelea, pero tenía una pechuga enorme y ancha. Llamada Indian Game en Gran Bretaña y Cornish en América, se fijó como raza de mesa a finales del siglo XIX."
+      },
+      "changed": {
+        "en": "In the United States from the 1940s, crossing the Cornish with the White Plymouth Rock gave the ‘Cornish Cross’, the broiler that reaches table weight in about six weeks; that is a commercial line, not the breed. The pure Indian Game is a heavy, slow-growing, rare bird.",
+        "es": "En Estados Unidos, desde la década de 1940, el cruce de Cornish con Plymouth Rock blanca dio el ‘Cornish Cross’, el pollo de engorde que llega al peso de mesa en unas seis semanas: es una línea comercial, no la raza. La Indian Game pura es un ave pesada, de crecimiento lento y rara."
+      },
+      "status": "rare",
+      "wp": 19,
+      "wiki": {
+        "en": "Indian Game (poultry)",
+        "es": ""
+      }
+    },
+    {
+      "id": "old-english-game",
+      "qid": "Q437118",
+      "name": {
+        "en": "Old English Game",
+        "es": "Combatiente inglés antiguo"
+      },
+      "aka": {
+        "en": [
+          "OEG"
+        ],
+        "es": [
+          "Old English Game"
+        ]
+      },
+      "type": "gamefowl",
+      "at": [
+        -1.6,
+        52.4
+      ],
+      "place": {
+        "en": "England (the Oxford type and the northern Carlisle type)",
+        "es": "Inglaterra (el tipo Oxford y el tipo Carlisle del norte)"
+      },
+      "country": "GBR",
+      "from": 1850,
+      "when": {
+        "en": "Fighting cocks for centuries; a show breed from the mid-1800s",
+        "es": "Gallos de pelea durante siglos; raza de exposición desde mediados del siglo XIX"
+      },
+      "bredFor": {
+        "en": "Cockfighting, then shows",
+        "es": "Peleas de gallos, y luego exposiciones"
+      },
+      "ancestry": {
+        "en": "English fighting cocks; that they came with the Romans or the Phoenicians is legend",
+        "es": "Gallos de pelea ingleses; que llegaran con los romanos o los fenicios es leyenda"
+      },
+      "text": {
+        "en": "Julius Caesar wrote that the Britons kept hens for pleasure, not to eat, and cockfighting is recorded in London by the 1100s; that the breed came with the Romans or the Phoenicians is legend. For centuries English gentry and working men bred fighting cocks for courage and strength. After cockfighting was outlawed in England and Wales in the mid-1800s, breeders kept the old type for shows.",
+        "es": "Julio César escribió que los britanos criaban gallinas por gusto, no para comerlas, y hay peleas de gallos documentadas en Londres en el siglo XII; que la raza llegara con los romanos o los fenicios es leyenda. Durante siglos, nobles y trabajadores ingleses criaron gallos de pelea por su bravura. Prohibidas las peleas en Inglaterra y Gales a mediados del siglo XIX, se conservó el tipo antiguo para exposición."
+      },
+      "changed": {
+        "en": "Shown by looks, it split into the Oxford type, kept close to the old fighting bird, and the shorter, broader Carlisle type. It comes in dozens of colours, and its bantam is among Britain’s most popular. Its temper remains: cocks fight if kept together.",
+        "es": "Juzgado por su aspecto, se dividió en el tipo Oxford, cercano al antiguo gallo de pelea, y el tipo Carlisle, más corto y ancho. Tiene decenas de colores, y su versión enana es de las más populares de Gran Bretaña. Conserva el carácter: los gallos pelean si conviven."
+      },
+      "status": "common",
+      "wp": 9,
+      "wiki": {
+        "en": "Old English Game",
+        "es": ""
+      }
+    },
+    {
+      "id": "modern-game",
+      "qid": "Q904836",
+      "name": {
+        "en": "Modern Game",
+        "es": "Combatiente inglés moderno"
+      },
+      "aka": {
+        "en": [],
+        "es": [
+          "Modern Game"
+        ]
+      },
+      "type": "gamefowl",
+      "at": [
+        -1.9,
+        52.48
+      ],
+      "place": {
+        "en": "The show pens of England",
+        "es": "Las exposiciones de Inglaterra"
+      },
+      "country": "GBR",
+      "from": 1850,
+      "when": {
+        "en": "1850s–1900",
+        "es": "De la década de 1850 a 1900"
+      },
+      "bredFor": {
+        "en": "Exhibition: height and a tight, upright figure",
+        "es": "Exposición: altura y una figura erguida y ceñida"
+      },
+      "parents": [
+        "old-english-game",
+        "malay-game"
+      ],
+      "ancestry": {
+        "en": "Old English Game fowl crossed with the tall Malay",
+        "es": "Combatiente inglés antiguo cruzado con el alto Malayo"
+      },
+      "text": {
+        "en": "After cockfighting was outlawed in England and Wales in the mid-1800s, many breeders of fighting cocks turned to shows. Judged by looks, the game fowl was bred taller and slimmer, with Malay blood for height, until the Modern Game stood upright on very long legs, with short, hard, tight feathers. It was made purely for exhibition and never fought.",
+        "es": "Prohibidas las peleas de gallos en Inglaterra y Gales a mediados del siglo XIX, muchos criadores de gallos de pelea se pasaron a las exposiciones. Juzgado por su aspecto, el combatiente se crió más alto y delgado, con sangre Malaya para la altura, hasta que el Modern Game quedó erguido sobre patas larguísimas, con plumas cortas, duras y ceñidas. Se hizo solo para exposición y nunca peleó."
+      },
+      "changed": {
+        "en": "Selection for height and tight feathering went so far that the birds need shelter from cold and wet. Fashionable around 1900, it then faded; the bantam is now far more often kept than the large fowl.",
+        "es": "La selección por altura y plumaje ceñido llegó tan lejos que las aves necesitan refugio del frío y la humedad. De moda hacia 1900, luego decayó; hoy la versión enana se cría mucho más que la grande."
+      },
+      "status": "rare",
+      "wp": 11,
+      "wiki": {
+        "en": "Modern Game",
+        "es": ""
+      }
+    },
+    {
+      "id": "sebright",
+      "qid": "Q1087454",
+      "name": {
+        "en": "Sebright",
+        "es": "Sebright"
+      },
+      "aka": {
+        "en": [],
+        "es": [
+          "Gallina Sebright"
+        ]
+      },
+      "type": "fancy",
+      "at": [
+        -0.468,
+        51.833
+      ],
+      "place": {
+        "en": "Beechwood Park, Hertfordshire, England",
+        "es": "Beechwood Park, Hertfordshire, Inglaterra"
+      },
+      "country": "GBR",
+      "from": 1810,
+      "when": {
+        "en": "Early 1800s",
+        "es": "Principios del siglo XIX"
+      },
+      "bredFor": {
+        "en": "Beauty: a laced bantam for the show pen",
+        "es": "Belleza: una gallina enana ribeteada para exposición"
+      },
+      "parents": [
+        "rosecomb"
+      ],
+      "ancestry": {
+        "en": "Bantams of the time, said to include Nankins and Rosecombs, with a laced Polish; the recipe was never written down",
+        "es": "Gallinas enanas de la época, entre ellas, según se dice, Nankín y Rosecomb, con una Polaca ribeteada; la receta nunca se escribió"
+      },
+      "text": {
+        "en": "Sir John Sebright, a baronet and Member of Parliament who wrote on animal breeding, set out in the early 1800s at his estate of Beechwood Park to make a tiny bantam with every feather laced in black. He and his friends formed the Sebright Bantam Club, often called the first club for a single poultry breed. Charles Darwin cited his breeding work.",
+        "es": "Sir John Sebright, baronet y diputado que escribió sobre la cría de animales, se propuso a principios del siglo XIX, en su finca de Beechwood Park, crear una gallina enana diminuta con todas las plumas ribeteadas de negro. Con sus amigos fundó el Sebright Bantam Club, considerado a menudo el primer club de una sola raza avícola. Charles Darwin citó su trabajo de cría."
+      },
+      "changed": {
+        "en": "Its cocks are hen-feathered, without the long sickle and neck feathers of other cocks, a trait of hormone action in the skin that goes with low fertility, so the breed has always been hard to keep. Gold and silver remain the main colours.",
+        "es": "Sus gallos tienen plumaje de gallina, sin las largas plumas de la cola y del cuello de otros gallos, un rasgo hormonal de la piel que va unido a baja fertilidad, por lo que la raza siempre ha sido difícil de criar. Dorado y plateado siguen siendo los colores principales."
+      },
+      "status": "common",
+      "wp": 18,
+      "wiki": {
+        "en": "Sebright chicken",
+        "es": ""
+      }
+    },
+    {
+      "id": "rosecomb",
+      "qid": "Q806971",
+      "name": {
+        "en": "Rosecomb",
+        "es": "Rosecomb"
+      },
+      "aka": {
+        "en": [
+          "Rosecomb Bantam"
+        ],
+        "es": [
+          "Gallina enana Rosecomb"
+        ]
+      },
+      "type": "fancy",
+      "at": [
+        -1.2,
+        53.0
+      ],
+      "place": {
+        "en": "England",
+        "es": "Inglaterra"
+      },
+      "country": "GBR",
+      "from": 1800,
+      "when": {
+        "en": "Old; a show breed from the 1800s",
+        "es": "Antigua; raza de exposición desde el siglo XIX"
+      },
+      "bredFor": {
+        "en": "Beauty in the show pen",
+        "es": "Belleza en la exposición"
+      },
+      "ancestry": {
+        "en": "Small rose-combed fowl of unrecorded origin",
+        "es": "Pequeñas aves de cresta en rosa de origen no documentado"
+      },
+      "text": {
+        "en": "One of the oldest true bantams, with no large form: a tiny black, white or blue bird with a broad rose comb ending in a spike, big round white earlobes and a long, full tail. Its early history is unrecorded, and tales that kings kept it in the 1400s are legend. English fanciers fixed it as a show breed in the 1800s.",
+        "es": "Una de las gallinas enanas verdaderas más antiguas, sin forma grande: un ave diminuta negra, blanca o azul, con cresta en rosa ancha terminada en púa, grandes orejillas blancas y redondas y una cola larga y poblada. Su historia temprana no está documentada, y los relatos de reyes que la criaban en el siglo XV son leyenda. Los aficionados ingleses la fijaron como raza de exposición en el siglo XIX."
+      },
+      "changed": {
+        "en": "Bred only for shows, it was selected for ever larger white earlobes and a perfect comb, which lowered fertility in some strains. It remains a favourite show bantam in Britain and North America.",
+        "es": "Criada solo para exposición, se seleccionó por orejillas blancas cada vez mayores y una cresta perfecta, lo que bajó la fertilidad en algunas líneas. Sigue siendo una enana de exposición favorita en Gran Bretaña y Norteamérica."
+      },
+      "status": "common",
+      "wp": 9,
+      "wiki": {
+        "en": "Rosecomb",
+        "es": ""
+      }
+    },
+    {
+      "id": "hamburg",
+      "qid": "Q939795",
+      "name": {
+        "en": "Hamburg",
+        "es": "Hamburgo"
+      },
+      "aka": {
+        "en": [
+          "Hamburgh",
+          "Dutch Everyday Layer"
+        ],
+        "es": [
+          "Gallina de Hamburgo"
+        ]
+      },
+      "type": "layer",
+      "at": [
+        -2.1,
+        53.72
+      ],
+      "place": {
+        "en": "Lancashire and Yorkshire, northern England",
+        "es": "Lancashire y Yorkshire, norte de Inglaterra"
+      },
+      "country": "GBR",
+      "from": 1850,
+      "when": {
+        "en": "1700s–1850s",
+        "es": "Del siglo XVIII a la década de 1850"
+      },
+      "bredFor": {
+        "en": "Many small white eggs, then shows",
+        "es": "Muchos huevos blancos pequeños, y luego exposiciones"
+      },
+      "ancestry": {
+        "en": "Pencilled Dutch farm hens (the Dutch everyday layers) and the spangled Pheasant Fowl and Moonies of Lancashire and Yorkshire",
+        "es": "Gallinas de granja neerlandesas de pluma lapizada y las Pheasant Fowl y Moonies lentejueladas de Lancashire y Yorkshire"
+      },
+      "text": {
+        "en": "Two old kinds of small, prolific layer were joined under one name: pencilled hens from the Netherlands, known as Dutch everyday layers, and the spangled Pheasant Fowl and Moonies kept by fanciers in Lancashire and Yorkshire. In the mid-1800s English show committees called them all Hamburghs, perhaps after a port they were shipped from; the breed owes little to Hamburg.",
+        "es": "Dos tipos antiguos de ponedora pequeña y prolífica se unieron bajo un nombre: gallinas lapizadas de los Países Bajos, conocidas como ponedoras de todos los días, y las Pheasant Fowl y Moonies lentejueladas de los aficionados de Lancashire y Yorkshire. A mediados del siglo XIX los comités de exposición ingleses las llamaron a todas Hamburgo, quizá por un puerto de embarque; la raza debe poco a Hamburgo."
+      },
+      "changed": {
+        "en": "Show breeding sharpened the spangles and pencilling and refined the rose comb, while laying fell. Germany and the Netherlands keep their own forms. Once valued as an everyday layer, it is now a show and garden bird.",
+        "es": "La cría de exposición afinó las lentejuelas y el lapizado y pulió la cresta en rosa, mientras bajaba la puesta. Alemania y los Países Bajos conservan sus propias formas. Antes apreciada como ponedora diaria, hoy es un ave de exposición y de jardín."
+      },
+      "status": "common",
+      "wp": 13,
+      "wiki": {
+        "en": "Hamburg chicken",
+        "es": ""
+      }
+    },
+    {
+      "id": "derbyshire-redcap",
+      "qid": "Q1748251",
+      "name": {
+        "en": "Derbyshire Redcap",
+        "es": "Derbyshire Redcap"
+      },
+      "aka": {
+        "en": [
+          "Redcap"
+        ],
+        "es": [
+          "Redcap"
+        ]
+      },
+      "type": "layer",
+      "at": [
+        -1.68,
+        53.21
+      ],
+      "place": {
+        "en": "The Peak District, Derbyshire, England",
+        "es": "El Peak District, Derbyshire, Inglaterra"
+      },
+      "country": "GBR",
+      "from": 1800,
+      "when": {
+        "en": "Old farm fowl of the 1700s–1800s",
+        "es": "Ave de granja antigua de los siglos XVIII y XIX"
+      },
+      "bredFor": {
+        "en": "Eggs on hill farms",
+        "es": "Huevos en granjas de montaña"
+      },
+      "parents": [
+        "hamburg"
+      ],
+      "ancestry": {
+        "en": "Northern English farm fowl, kin of the spangled Hamburgs and Pheasant Fowl",
+        "es": "Aves de granja del norte de Inglaterra, parientes de las Hamburgo lentejueladas y las Pheasant Fowl"
+      },
+      "text": {
+        "en": "A hardy farm hen of the Derbyshire hills and the southern Pennines, kept for its eggs and its ability to find its own food. It is known for its huge rose comb, ending in a spike, and its brown plumage spangled with black. It is thought to share ancestry with the spangled Hamburgs and the old Pheasant Fowl of the north.",
+        "es": "Una gallina de granja resistente de las colinas de Derbyshire y los Peninos del sur, criada por sus huevos y por buscar su propio alimento. Es famosa por su enorme cresta en rosa, terminada en púa, y su plumaje marrón lentejuelado de negro. Se cree que comparte origen con las Hamburgo lentejueladas y las antiguas Pheasant Fowl del norte."
+      },
+      "changed": {
+        "en": "A good layer of white eggs on free range, it lost favour as hybrids took over the farms in the 1900s. It became very rare, kept by a few breeders, mostly in Britain.",
+        "es": "Buena ponedora de huevos blancos en libertad, perdió terreno cuando las híbridas ocuparon las granjas en el siglo XX. Se volvió muy rara, en manos de unos pocos criadores, sobre todo en Gran Bretaña."
+      },
+      "status": "rare",
+      "wp": 9,
+      "wiki": {
+        "en": "Derbyshire Redcap",
+        "es": ""
+      }
+    },
+    {
+      "id": "legbar",
+      "qid": "Q4992642",
+      "name": {
+        "en": "Legbar",
+        "es": "Legbar"
+      },
+      "aka": {
+        "en": [
+          "Cream Legbar",
+          "Cotswold Legbar"
+        ],
+        "es": [
+          "Cream Legbar"
+        ]
+      },
+      "type": "layer",
+      "at": [
+        0.12,
+        52.2
+      ],
+      "place": {
+        "en": "Cambridge, England",
+        "es": "Cambridge, Inglaterra"
+      },
+      "country": "GBR",
+      "from": 1929,
+      "when": {
+        "en": "Late 1920s–1950s",
+        "es": "De finales de la década de 1920 a la de 1950"
+      },
+      "bredFor": {
+        "en": "Eggs, with chicks sexed by colour at hatching",
+        "es": "Huevos, con pollitos que se sexan por el color al nacer"
+      },
+      "parents": [
+        "leghorn",
+        "plymouth-rock",
+        "araucana"
+      ],
+      "ancestry": {
+        "en": "Brown Leghorns crossed with Barred Plymouth Rocks; the Cream Legbar also has Araucana blood",
+        "es": "Leghorn parda cruzada con Plymouth Rock barrada; la Cream Legbar tiene además sangre Araucana"
+      },
+      "text": {
+        "en": "The geneticists Reginald Punnett and Michael Pease bred it at Cambridge from the late 1920s, crossing Brown Leghorns with Barred Plymouth Rocks to make the first autosexing breed: the barring gene makes day-old cockerels paler than pullets, so they can be told apart. The Cream Legbar, with Araucana blood for a crest and blue eggs, followed after the Second World War.",
+        "es": "Los genetistas Reginald Punnett y Michael Pease la criaron en Cambridge desde finales de la década de 1920, cruzando Leghorn parda con Plymouth Rock barrada para crear la primera raza autosexable: el gen del barrado hace que los pollitos machos sean más claros que las hembras al nacer. La Cream Legbar, con sangre Araucana que le da copete y huevos azules, llegó tras la Segunda Guerra Mundial."
+      },
+      "changed": {
+        "en": "Hybrids sexed by feather colour made autosexing breeds less needed, and the Legbar faded until the 2000s, when its blue eggs became fashionable in British shops and gardens. The Gold and Silver Legbars are rare; the Cream is common.",
+        "es": "Las híbridas sexables por el color de la pluma hicieron menos necesarias las razas autosexables, y la Legbar decayó hasta la década de 2000, cuando sus huevos azules se pusieron de moda en tiendas y jardines británicos. Las Legbar dorada y plateada son raras; la crema es común."
+      },
+      "status": "common",
+      "wp": 9,
+      "wiki": {
+        "en": "Legbar",
+        "es": ""
+      }
+    },
+    {
+      "id": "polish-chicken",
+      "qid": "Q385059",
+      "name": {
+        "en": "Polish",
+        "es": "Polaca"
+      },
+      "aka": {
+        "en": [
+          "Poland",
+          "Polish Crested"
+        ],
+        "es": [
+          "Gallina polaca",
+          "Moñuda polaca"
+        ]
+      },
+      "type": "fancy",
+      "at": [
+        4.9,
+        52.37
+      ],
+      "place": {
+        "en": "The Netherlands",
+        "es": "Países Bajos"
+      },
+      "country": "NLD",
+      "from": 1600,
+      "when": {
+        "en": "1500s–1600s (in art)",
+        "es": "Siglos XVI y XVII (en el arte)"
+      },
+      "bredFor": {
+        "en": "Ornament: a great round crest",
+        "es": "Adorno: un gran copete redondo"
+      },
+      "ancestry": {
+        "en": "Crested fowl of the Low Countries and northern Italy, of unknown older origin",
+        "es": "Aves moñudas de los Países Bajos y del norte de Italia, de origen más antiguo desconocido"
+      },
+      "text": {
+        "en": "Despite the name, nothing ties the breed to Poland: the name may come from the crest, likened to a Polish soldier’s feathered cap, or from the English word poll, head. Crested hens appear in Dutch and Italian art of the 1500s and 1600s. The breed took shape in the Netherlands and was refined by English fanciers in the 1800s.",
+        "es": "Pese al nombre, nada la une a Polonia: puede venir del copete, comparado con el gorro emplumado de los soldados polacos, o de la palabra inglesa poll, cabeza. Gallinas moñudas aparecen en el arte neerlandés e italiano de los siglos XVI y XVII. La raza se formó en los Países Bajos y la refinaron aficionados ingleses en el siglo XIX."
+      },
+      "changed": {
+        "en": "Once a farm layer of white eggs, it became a show bird: crests grew so big that the birds see poorly and startle easily, and the skull beneath has a bony dome. Bearded, frizzled and many coloured varieties were added.",
+        "es": "Antes ponedora de huevos blancos en las granjas, se volvió ave de exposición: los copetes crecieron tanto que las aves ven mal y se asustan con facilidad, y el cráneo bajo ellos tiene una cúpula ósea. Se añadieron variedades barbudas, rizadas y de muchos colores."
+      },
+      "status": "common",
+      "wp": 18,
+      "wiki": {
+        "en": "Polish chicken",
+        "es": ""
+      }
+    },
+    {
+      "id": "dutch-bantam",
+      "qid": "Q3181437",
+      "name": {
+        "en": "Dutch Bantam",
+        "es": "Enana holandesa"
+      },
+      "aka": {
+        "en": [
+          "Hollandse Kriel"
+        ],
+        "es": [
+          "Hollandse kriel",
+          "Bantam holandés"
+        ]
+      },
+      "type": "fancy",
+      "at": [
+        5.12,
+        52.09
+      ],
+      "place": {
+        "en": "The Netherlands",
+        "es": "Países Bajos"
+      },
+      "country": "NLD",
+      "from": 1900,
+      "when": {
+        "en": "Old farm bantam; standardised in the early 1900s",
+        "es": "Enana de granja antigua; estándar a principios del siglo XX"
+      },
+      "bredFor": {
+        "en": "Small eggs on farms, then shows and gardens",
+        "es": "Huevos pequeños en la granja, y luego exposición y jardín"
+      },
+      "ancestry": {
+        "en": "Small farm bantams of the Netherlands; the tale that they came from Java is unproven",
+        "es": "Pequeñas gallinas enanas de granja neerlandesas; que vinieran de Java no está probado"
+      },
+      "text": {
+        "en": "A true bantam, with no large form, kept on Dutch farms for its small eggs and as a pet. Legend says Dutch sailors brought such birds from Bantam, a port in Java that gave bantams their name; no record shows it for this breed. Dutch fanciers standardised it in the early 1900s.",
+        "es": "Una gallina enana verdadera, sin forma grande, criada en granjas neerlandesas por sus huevos pequeños y como mascota. La leyenda cuenta que marinos neerlandeses trajeron aves así de Bantam, un puerto de Java que dio nombre a las gallinas enanas; ningún documento lo prueba para esta raza. Los aficionados neerlandeses fijaron su estándar a principios del siglo XX."
+      },
+      "changed": {
+        "en": "One of the smallest breeds, with a single comb, white earlobes and a short back, it is now bred in more than a dozen colours. A popular show bantam in the Netherlands, it has spread to Britain and North America as a garden pet.",
+        "es": "Una de las razas más pequeñas, de cresta sencilla, orejillas blancas y espalda corta, hoy se cría en más de una docena de colores. Enana de exposición popular en los Países Bajos, se ha extendido a Gran Bretaña y Norteamérica como mascota de jardín."
+      },
+      "status": "common",
+      "wp": 10,
+      "wiki": {
+        "en": "Dutch Bantam",
+        "es": ""
+      }
+    },
+    {
+      "id": "brabanter",
+      "qid": "Q848819",
+      "name": {
+        "en": "Brabanter",
+        "es": "Brabanter"
+      },
+      "aka": {
+        "en": [
+          "Brabant chicken"
+        ],
+        "es": [
+          "Gallina de Brabante"
+        ]
+      },
+      "type": "fancy",
+      "at": [
+        5.3,
+        51.6
+      ],
+      "place": {
+        "en": "Brabant, southern Netherlands",
+        "es": "Brabante, sur de los Países Bajos"
+      },
+      "country": "NLD",
+      "from": 1600,
+      "when": {
+        "en": "1600s (in Dutch paintings)",
+        "es": "Siglo XVII (en pinturas neerlandesas)"
+      },
+      "bredFor": {
+        "en": "Eggs on farms, now ornament",
+        "es": "Huevos en la granja, hoy adorno"
+      },
+      "ancestry": {
+        "en": "Crested, bearded farm fowl of the Low Countries",
+        "es": "Gallinas moñudas y barbudas de granja de los Países Bajos"
+      },
+      "text": {
+        "en": "A crested, bearded hen with a V-shaped comb and a narrow, upright crest, kept as a layer on farms of the Low Countries, especially in Brabant. Hens of this look seem to appear in Dutch paintings of the 1600s, such as the farmyards of Melchior d’Hondecoeter, so the type is probably at least that old.",
+        "es": "Una gallina moñuda y barbuda, de cresta en V y copete estrecho y erguido, criada como ponedora en las granjas de los Países Bajos, sobre todo en Brabante. Gallinas de este aspecto parecen aparecer en pinturas neerlandesas del siglo XVII, como los corrales de Melchior d’Hondecoeter, de modo que el tipo es probablemente al menos así de antiguo."
+      },
+      "changed": {
+        "en": "Leghorns and then hybrids took its place as a layer in the 1900s and it became very rare. Fanciers in the Netherlands, Belgium and Britain keep it as a show and garden bird in several colours, with a bantam.",
+        "es": "Las Leghorn y luego las híbridas la sustituyeron como ponedora en el siglo XX y se volvió muy rara. Aficionados de los Países Bajos, Bélgica y Gran Bretaña la conservan como ave de exposición y de jardín en varios colores, con versión enana."
+      },
+      "status": "rare",
+      "wp": 10,
+      "wiki": {
+        "en": "Brabanter",
+        "es": ""
+      }
+    },
+    {
+      "id": "barnevelder",
+      "qid": "Q790706",
+      "name": {
+        "en": "Barnevelder",
+        "es": "Barnevelder"
+      },
+      "type": "layer",
+      "at": [
+        5.585,
+        52.14
+      ],
+      "place": {
+        "en": "Barneveld, Gelderland, Netherlands",
+        "es": "Barneveld, Güeldres, Países Bajos"
+      },
+      "country": "NLD",
+      "from": 1921,
+      "when": {
+        "en": "1850s–1920s",
+        "es": "De la década de 1850 a la de 1920"
+      },
+      "bredFor": {
+        "en": "Dark brown eggs in winter, for export",
+        "es": "Huevos marrón oscuro en invierno, para exportar"
+      },
+      "parents": [
+        "cochin",
+        "brahma",
+        "croad-langshan"
+      ],
+      "ancestry": {
+        "en": "Local farm hens of the Veluwe crossed with Cochins, Brahmas and Langshans",
+        "es": "Gallinas de granja de la Veluwe cruzadas con Cochinchina, Brahma y Langshan"
+      },
+      "text": {
+        "en": "Barneveld, on the edge of the Veluwe in Gelderland, became a busy egg market in the 1800s. Local farm hens were crossed with the Asian breeds of the time, Cochins, Brahmas and then Langshans, to get hens that laid dark brown eggs through the winter, many sold to England. A breed club and standard followed around 1921.",
+        "es": "Barneveld, en el borde de la Veluwe, en Güeldres, se convirtió en un activo mercado de huevos en el siglo XIX. Las gallinas locales se cruzaron con las razas asiáticas de la época, Cochinchina, Brahma y luego Langshan, para obtener gallinas que pusieran huevos marrón oscuro todo el invierno, muchos vendidos a Inglaterra. Hacia 1921 llegaron un club de raza y un estándar."
+      },
+      "changed": {
+        "en": "Show breeders fixed its double-laced brown plumage but chose looks over laying, so the eggs grew paler and fewer. Barneveld turned to hybrids and now has the Dutch poultry museum. A popular garden hen in Britain, it comes in several colours.",
+        "es": "Los criadores de exposición fijaron su plumaje marrón de doble ribete pero prefirieron la estética a la puesta, y los huevos se aclararon y escasearon. Barneveld pasó a las híbridas y hoy tiene el museo avícola neerlandés. Popular gallina de jardín en Gran Bretaña, tiene varios colores."
+      },
+      "status": "common",
+      "wp": 17,
+      "wiki": {
+        "en": "Barnevelder",
+        "es": ""
+      }
+    },
+    {
+      "id": "welsummer",
+      "qid": "Q1464806",
+      "name": {
+        "en": "Welsummer",
+        "es": "Welsummer"
+      },
+      "type": "layer",
+      "at": [
+        6.12,
+        52.34
+      ],
+      "place": {
+        "en": "Welsum, near Deventer, Overijssel, Netherlands",
+        "es": "Welsum, cerca de Deventer, Overijssel, Países Bajos"
+      },
+      "country": "NLD",
+      "from": 1920,
+      "when": {
+        "en": "1900s–1920s",
+        "es": "De 1900 a la década de 1920"
+      },
+      "bredFor": {
+        "en": "Large, dark speckled brown eggs",
+        "es": "Huevos grandes marrón oscuro y moteados"
+      },
+      "parents": [
+        "barnevelder",
+        "cochin",
+        "wyandotte",
+        "leghorn",
+        "rhode-island-red"
+      ],
+      "ancestry": {
+        "en": "Partridge farm hens of the IJssel valley crossed with Cochins, Wyandottes, Barnevelders, Leghorns and Rhode Island Reds",
+        "es": "Gallinas aperdizadas del valle del IJssel cruzadas con Cochinchina, Wyandotte, Barnevelder, Leghorn y Rhode Island Red"
+      },
+      "text": {
+        "en": "Farmers around the village of Welsum, near Deventer, crossed their partridge-coloured farm hens with Cochins, Wyandottes, Barnevelders, Leghorns and Rhode Island Reds in the early 1900s, keeping the hens that laid big, dark, speckled eggs for the egg trade. The breed was standardised in the Netherlands in the 1920s and soon went to Britain.",
+        "es": "Los granjeros del pueblo de Welsum, cerca de Deventer, cruzaron sus gallinas aperdizadas con Cochinchina, Wyandotte, Barnevelder, Leghorn y Rhode Island Red a principios del siglo XX, y se quedaron con las que ponían huevos grandes, oscuros y moteados para el comercio. La raza se fijó en los Países Bajos en la década de 1920 y pronto pasó a Gran Bretaña."
+      },
+      "changed": {
+        "en": "Breeders kept the terracotta egg with dark speckles, though it pales as the season goes on. A Welsummer cock is said to be the model for the rooster on Kellogg’s Corn Flakes. A bantam and a gold variety were made; it is a popular garden hen.",
+        "es": "Los criadores mantuvieron el huevo color terracota con motas oscuras, aunque se aclara a lo largo de la temporada. Se dice que un gallo Welsummer sirvió de modelo para el gallo de los Corn Flakes de Kellogg’s. Se crearon una enana y una variedad dorada; es una gallina de jardín popular."
+      },
+      "status": "common",
+      "wp": 16,
+      "wiki": {
+        "en": "Welsummer",
+        "es": ""
+      }
+    },
+    {
+      "id": "friesian-chicken",
+      "qid": "Q839111",
+      "name": {
+        "en": "Friesian",
+        "es": "Frisona"
+      },
+      "aka": {
+        "en": [
+          "Friese hoen",
+          "Frisian"
+        ],
+        "es": [
+          "Gallina frisona",
+          "Friese hoen"
+        ]
+      },
+      "type": "layer",
+      "at": [
+        5.8,
+        53.2
+      ],
+      "place": {
+        "en": "Friesland, northern Netherlands",
+        "es": "Frisia, norte de los Países Bajos"
+      },
+      "country": "NLD",
+      "from": 1900,
+      "when": {
+        "en": "Old farm hen; standardised in the 1900s",
+        "es": "Gallina de granja antigua; estándar en el siglo XX"
+      },
+      "bredFor": {
+        "en": "Many small white eggs",
+        "es": "Muchos huevos blancos pequeños"
+      },
+      "ancestry": {
+        "en": "The small pencilled farm hens of the Dutch and German North Sea coast",
+        "es": "Las pequeñas gallinas lapizadas de la costa neerlandesa y alemana del mar del Norte"
+      },
+      "text": {
+        "en": "A small, light, pencilled farm hen of Friesland in the northern Netherlands, one of the oldest Dutch breeds. It foraged on the farms and dykes and laid many small white eggs. It is close kin to the Ostfriesische Möwe of Germany and to the Hamburg, which may partly descend from such Dutch hens.",
+        "es": "Una gallina de granja pequeña, ligera y lapizada de Frisia, en el norte de los Países Bajos, una de las razas neerlandesas más antiguas. Buscaba su alimento en granjas y diques y ponía muchos huevos blancos pequeños. Es pariente cercana de la Ostfriesische Möwe alemana y de la Hamburgo, que en parte puede descender de gallinas neerlandesas como ella."
+      },
+      "changed": {
+        "en": "Dutch fanciers standardised it in gold, silver and other pencilled colours, with a bantam. Replaced on farms by hybrids, it is rare and kept by fanciers in the Netherlands and Britain.",
+        "es": "Los aficionados neerlandeses fijaron su estándar en dorado, plateado y otros colores lapizados, con versión enana. Desplazada de las granjas por las híbridas, es rara y la conservan aficionados de los Países Bajos y Gran Bretaña."
+      },
+      "status": "rare",
+      "wp": 9,
+      "wiki": {
+        "en": "Friesian chicken",
+        "es": ""
+      }
+    },
+    {
+      "id": "kraienkopp",
+      "qid": "Q902384",
+      "name": {
+        "en": "Kraienkopp",
+        "es": "Kraienkopp"
+      },
+      "aka": {
+        "en": [
+          "Twentse",
+          "Twents Hoen",
+          "Kraienköppe"
+        ],
+        "es": [
+          "Twentse"
+        ]
+      },
+      "type": "layer",
+      "at": [
+        6.93,
+        52.31
+      ],
+      "place": {
+        "en": "Twente, on the Dutch-German border, Netherlands",
+        "es": "Twente, en la frontera germano-neerlandesa, Países Bajos"
+      },
+      "country": "NLD",
+      "from": 1920,
+      "when": {
+        "en": "Late 1800s–1920",
+        "es": "De finales del siglo XIX a 1920"
+      },
+      "bredFor": {
+        "en": "Hardy farm hens for eggs and meat",
+        "es": "Gallinas de granja resistentes para huevos y carne"
+      },
+      "parents": [
+        "malay-game",
+        "leghorn"
+      ],
+      "ancestry": {
+        "en": "Farm hens of Twente and Bentheim crossed with Malay game fowl, later with Silver Duckwing Leghorns",
+        "es": "Gallinas de granja de Twente y Bentheim cruzadas con el gallo de pelea Malayo, y después con Leghorn plateadas"
+      },
+      "text": {
+        "en": "Farmers on both sides of the Dutch-German border, in Twente and the county of Bentheim, crossed their farm hens with Malay game fowl in the late 1800s, getting a hardy, upright bird with a small walnut comb; Leghorns were crossed in later. It was first shown in the Netherlands in 1920, as the Twentse, and in Germany in 1925 as the Kraienkopp, ‘crow’s head’.",
+        "es": "Granjeros de ambos lados de la frontera germano-neerlandesa, en Twente y el condado de Bentheim, cruzaron sus gallinas con gallos de pelea malayos a finales del siglo XIX y obtuvieron un ave resistente y erguida, de pequeña cresta en nuez; más tarde se cruzaron Leghorn. Se exhibió por primera vez en los Países Bajos en 1920, como Twentse, y en Alemania en 1925, como Kraienkopp, ‘cabeza de corneja’."
+      },
+      "changed": {
+        "en": "Bred to forage and stay hardy, it kept its game-bird build and lively temper. Silver and gold are the main colours, with a bantam. It is rare in both countries and in Britain.",
+        "es": "Criada para buscar su alimento y resistir, conservó su figura de ave de pelea y su carácter vivo. Plateado y dorado son los colores principales, con versión enana. Es rara en ambos países y en Gran Bretaña."
+      },
+      "moments": [
+        {
+          "year": 1920,
+          "en": "First shown in the Netherlands, as the Twentse",
+          "es": "Se exhibe por primera vez en los Países Bajos, como Twentse"
+        },
+        {
+          "year": 1925,
+          "en": "First shown in Germany, as the Kraienkopp",
+          "es": "Se exhibe por primera vez en Alemania, como Kraienkopp"
+        }
+      ],
+      "status": "rare",
+      "wp": 12,
+      "wiki": {
+        "en": "Kraienkopp",
+        "es": "Kraienkopp"
+      }
+    },
+    {
+      "id": "braekel",
+      "qid": "Q528387",
+      "name": {
+        "en": "Braekel",
+        "es": "Braekel"
+      },
+      "aka": {
+        "en": [
+          "Brakel"
+        ],
+        "es": [
+          "Brakel"
+        ]
+      },
+      "type": "layer",
+      "at": [
+        3.76,
+        50.8
+      ],
+      "place": {
+        "en": "Nederbrakel, East Flanders, Belgium",
+        "es": "Nederbrakel, Flandes Oriental, Bélgica"
+      },
+      "country": "BEL",
+      "from": 1880,
+      "when": {
+        "en": "Old farm hen; standardised in the late 1800s",
+        "es": "Gallina de granja antigua; estándar a finales del siglo XIX"
+      },
+      "bredFor": {
+        "en": "Eggs and meat on Flemish farms",
+        "es": "Huevos y carne en granjas flamencas"
+      },
+      "parents": [
+        "campine"
+      ],
+      "ancestry": {
+        "en": "Pencilled farm hens of Flanders, kin of the Campine",
+        "es": "Gallinas lapizadas de granja de Flandes, parientes de la Campine"
+      },
+      "text": {
+        "en": "A farm hen of the hills around Nederbrakel, in East Flanders, after which it is named, kept for generations for its eggs and meat. It is close to the Campine of the Kempen but heavier, as it was raised on richer land. Belgian breeders standardised it in the late 1800s, in silver and gold pencilled colours.",
+        "es": "Una gallina de granja de las colinas de Nederbrakel, en Flandes Oriental, de donde toma el nombre, criada durante generaciones por sus huevos y su carne. Es cercana a la Campine de la Campiña pero más pesada, porque se criaba en tierras más ricas. Los criadores belgas fijaron su estándar a finales del siglo XIX, en colores lapizados plateado y dorado."
+      },
+      "changed": {
+        "en": "Once a main farm hen of Flanders, it became rare after the World Wars as Leghorns and hybrids took over. A few Belgian, Dutch and British breeders keep it.",
+        "es": "Antes una de las principales gallinas de granja de Flandes, se volvió rara tras las guerras mundiales, cuando se impusieron las Leghorn y las híbridas. La conservan unos pocos criadores belgas, neerlandeses y británicos."
+      },
+      "status": "rare",
+      "wp": 16,
+      "wiki": {
+        "en": "Braekel",
+        "es": ""
+      }
+    },
+    {
+      "id": "campine",
+      "qid": "Q5028379",
+      "name": {
+        "en": "Campine",
+        "es": "Campine"
+      },
+      "aka": {
+        "en": [
+          "Kempisch hoen"
+        ],
+        "es": [
+          "Kempisch hoen",
+          "Gallina de la Campiña"
+        ]
+      },
+      "type": "layer",
+      "at": [
+        4.95,
+        51.32
+      ],
+      "place": {
+        "en": "The Kempen (Campine), around Turnhout, Belgium",
+        "es": "La Campiña (Kempen), en torno a Turnhout, Bélgica"
+      },
+      "country": "BEL",
+      "from": 1850,
+      "when": {
+        "en": "Old farm hen; known abroad from the late 1800s",
+        "es": "Gallina de granja antigua; conocida fuera desde finales del siglo XIX"
+      },
+      "bredFor": {
+        "en": "White eggs on poor heathland farms",
+        "es": "Huevos blancos en granjas de brezal pobre"
+      },
+      "ancestry": {
+        "en": "Pencilled farm hens of the Kempen heaths",
+        "es": "Gallinas lapizadas de granja de los brezales de la Campiña"
+      },
+      "text": {
+        "en": "A small, active layer of white eggs from the sandy heaths of the Kempen in northern Belgium, near the Dutch border. It is close to the Braekel of Flanders but lighter, suited to poor land. It reached Britain in the late 1800s, and English breeders made its cocks hen-feathered, like the hens, to give the same even barring in both sexes.",
+        "es": "Una ponedora pequeña y activa de huevos blancos de los brezales arenosos de la Campiña, en el norte de Bélgica, junto a la frontera neerlandesa. Es cercana a la Braekel de Flandes pero más ligera, adaptada a tierras pobres. Llegó a Gran Bretaña a finales del siglo XIX, y los criadores ingleses dieron a sus gallos plumaje de gallina para lograr el mismo barrado regular en ambos sexos."
+      },
+      "changed": {
+        "en": "The British and American Campine thus differ from the Belgian Kempisch hoen, whose cocks keep normal feathering. Leghorns took its place on farms, and it is now rare everywhere.",
+        "es": "Así, la Campine británica y estadounidense difiere de la Kempisch hoen belga, cuyos gallos conservan el plumaje normal. Las Leghorn la sustituyeron en las granjas, y hoy es rara en todas partes."
+      },
+      "status": "rare",
+      "wp": 10,
+      "wiki": {
+        "en": "Campine chicken",
+        "es": ""
+      }
+    },
+    {
+      "id": "ardennaise",
+      "qid": "Q325039",
+      "name": {
+        "en": "Ardennaise",
+        "es": "Ardennaise"
+      },
+      "aka": {
+        "en": [
+          "Ardenner",
+          "Ardennes chicken"
+        ],
+        "es": [
+          "Gallina de las Ardenas"
+        ]
+      },
+      "type": "layer",
+      "at": [
+        5.72,
+        50.0
+      ],
+      "place": {
+        "en": "The Ardennes, southern Belgium (and the French Ardennes)",
+        "es": "Las Ardenas, sur de Bélgica (y las Ardenas francesas)"
+      },
+      "country": "BEL",
+      "from": 1850,
+      "when": {
+        "en": "Old landrace of the Ardennes",
+        "es": "Raza local antigua de las Ardenas"
+      },
+      "bredFor": {
+        "en": "Eggs and meat from a self-reliant forest hen",
+        "es": "Huevos y carne de una gallina de bosque autosuficiente"
+      },
+      "ancestry": {
+        "en": "Half-wild farm fowl of the Ardennes forests",
+        "es": "Gallinas de granja semisalvajes de los bosques de las Ardenas"
+      },
+      "text": {
+        "en": "A small, half-wild farm hen of the forested Ardennes hills of southern Belgium and northern France, left to forage for itself and to roost in trees. It flies well and is wary, almost like a pheasant. Dark plumage, a dark face and dark eyes are typical.",
+        "es": "Una gallina de granja pequeña y semisalvaje de las colinas boscosas de las Ardenas, en el sur de Bélgica y el norte de Francia, que buscaba su comida y dormía en los árboles. Vuela bien y es desconfiada, casi como un faisán. Son típicos el plumaje oscuro, la cara oscura y los ojos oscuros."
+      },
+      "changed": {
+        "en": "Farm hens of the Ardennes gave way to modern breeds and hybrids in the 1900s, and the Ardennaise became very rare. Belgian fanciers keep it, with a rumpless form and a bantam.",
+        "es": "Las gallinas de granja de las Ardenas dejaron paso a razas modernas e híbridas en el siglo XX, y la Ardennaise se volvió muy rara. La conservan aficionados belgas, con una forma sin rabadilla y una enana."
+      },
+      "status": "rare",
+      "wp": 9,
+      "wiki": {
+        "en": "Ardennaise",
+        "es": ""
+      }
+    },
+    {
+      "id": "barbu-danvers",
+      "qid": "Q221018",
+      "name": {
+        "en": "Barbu d’Anvers",
+        "es": "Barbu d’Anvers"
+      },
+      "aka": {
+        "en": [
+          "Antwerp Belgian Bearded Bantam",
+          "Belgian Bearded d’Anvers"
+        ],
+        "es": [
+          "Enana barbuda de Amberes"
+        ]
+      },
+      "type": "fancy",
+      "at": [
+        4.4,
+        51.22
+      ],
+      "place": {
+        "en": "Antwerp, Belgium",
+        "es": "Amberes, Bélgica"
+      },
+      "country": "BEL",
+      "from": 1850,
+      "when": {
+        "en": "1800s or earlier",
+        "es": "Siglo XIX o antes"
+      },
+      "bredFor": {
+        "en": "Beauty: a bearded bantam",
+        "es": "Belleza: una gallina enana barbuda"
+      },
+      "ancestry": {
+        "en": "Small bearded fowl of Flanders",
+        "es": "Pequeñas gallinas barbudas de Flandes"
+      },
+      "text": {
+        "en": "A true bantam, with no large form, from the city and province of Antwerp. Small bearded fowl are said to appear in Flemish paintings of the 1600s, but the breed is recorded with certainty only from the 1800s, when Belgian fanciers standardised it. It has a rose comb, a full beard and muffs, and a proud, upright stance.",
+        "es": "Una gallina enana verdadera, sin forma grande, de la ciudad y la provincia de Amberes. Se dice que pequeñas gallinas barbudas aparecen en pinturas flamencas del siglo XVII, pero la raza solo está documentada con certeza desde el siglo XIX, cuando los aficionados belgas fijaron su estándar. Tiene cresta en rosa, barba y patillas pobladas y una postura erguida y orgullosa."
+      },
+      "changed": {
+        "en": "Fanciers added many colours, the quail being the classic one. With the booted Sabelpoot bantam it gave rise to the Barbu d’Uccle. It is a common show and garden bantam.",
+        "es": "Los aficionados añadieron muchos colores; el codorniz es el clásico. Con la enana calzada Sabelpoot dio origen a la Barbu d’Uccle. Es una enana de exposición y de jardín común."
+      },
+      "status": "common",
+      "wp": 13,
+      "wiki": {
+        "en": "Barbu d'Anvers",
+        "es": ""
+      }
+    },
+    {
+      "id": "barbu-duccle",
+      "qid": "Q2870224",
+      "name": {
+        "en": "Barbu d’Uccle",
+        "es": "Barbu d’Uccle"
+      },
+      "aka": {
+        "en": [
+          "Belgian d’Uccle",
+          "Mille Fleur d’Uccle"
+        ],
+        "es": [
+          "Enana barbuda de Uccle"
+        ]
+      },
+      "type": "fancy",
+      "at": [
+        4.335,
+        50.8
+      ],
+      "place": {
+        "en": "Uccle, Brussels, Belgium",
+        "es": "Uccle, Bruselas, Bélgica"
+      },
+      "country": "BEL",
+      "from": 1900,
+      "when": {
+        "en": "About 1900",
+        "es": "Hacia 1900"
+      },
+      "bredFor": {
+        "en": "Beauty: a bearded, booted bantam",
+        "es": "Belleza: una gallina enana barbuda y calzada"
+      },
+      "parents": [
+        "barbu-danvers"
+      ],
+      "ancestry": {
+        "en": "The Barbu d’Anvers crossed with the booted Sabelpoot bantam",
+        "es": "La Barbu d’Anvers cruzada con la enana calzada Sabelpoot"
+      },
+      "text": {
+        "en": "Michel Van Gelder, a fancier of Uccle on the edge of Brussels, crossed the bearded Barbu d’Anvers with the booted Sabelpoot bantam around 1900 to make a bearded bantam with heavily feathered feet and a single comb. Belgian fanciers standardised it in the early 1900s.",
+        "es": "Michel Van Gelder, un aficionado de Uccle, en las afueras de Bruselas, cruzó hacia 1900 la barbuda Barbu d’Anvers con la enana calzada Sabelpoot para crear una enana barbuda de patas muy emplumadas y cresta sencilla. Los aficionados belgas fijaron su estándar a principios del siglo XX."
+      },
+      "changed": {
+        "en": "Its mille fleur variety, chestnut with white-tipped black spangles, made it famous and spread it worldwide; porcelain, black and many other colours followed. It is now one of the most popular show and garden bantams.",
+        "es": "Su variedad mil flores, castaña con lentejuelas negras de punta blanca, la hizo famosa y la llevó por todo el mundo; luego llegaron la porcelana, la negra y muchos otros colores. Hoy es una de las enanas de exposición y de jardín más populares."
+      },
+      "status": "common",
+      "wp": 9,
+      "wiki": {
+        "en": "Barbu d'Uccle",
+        "es": ""
+      }
+    },
+    {
+      "id": "bergische-kraher",
+      "qid": "Q793468",
+      "name": {
+        "en": "Bergische Kräher",
+        "es": "Berger cantador"
+      },
+      "aka": {
+        "en": [
+          "Bergische Crower"
+        ],
+        "es": [
+          "Bergische Kräher"
+        ]
+      },
+      "type": "gamefowl",
+      "at": [
+        7.2,
+        51.12
+      ],
+      "place": {
+        "en": "The Bergisches Land, east of Düsseldorf and Cologne, Germany",
+        "es": "El Bergisches Land, al este de Düsseldorf y Colonia, Alemania"
+      },
+      "country": "DEU",
+      "from": 1700,
+      "when": {
+        "en": "Several centuries old, by local tradition",
+        "es": "Varios siglos, según la tradición local"
+      },
+      "bredFor": {
+        "en": "Crowing contests: the longest crow",
+        "es": "Concursos de canto: el canto más largo"
+      },
+      "ancestry": {
+        "en": "Local farm fowl of the Bergisches Land, perhaps with a long-crowing cock from the Balkans or the Near East, as legend says",
+        "es": "Gallinas de granja del Bergisches Land, quizá con un gallo cantor llegado de los Balcanes o de Oriente Próximo, según la leyenda"
+      },
+      "text": {
+        "en": "In the hills of the Bergisches Land, east of Düsseldorf and Cologne, people have long held contests to see whose cock crows longest. Legend says the first long-crowing cock was brought from the Balkans or the Near East, some say at the time of the Crusades, and crossed with local hens; no record shows it. It is counted among Germany’s oldest breeds.",
+        "es": "En las colinas del Bergisches Land, al este de Düsseldorf y Colonia, desde hace mucho se celebran concursos para ver qué gallo canta más largo. La leyenda dice que el primer gallo cantor llegó de los Balcanes o de Oriente Próximo, algunos dicen que en tiempos de las Cruzadas, y se cruzó con gallinas locales; ningún documento lo prueba. Se cuenta entre las razas más antiguas de Alemania."
+      },
+      "changed": {
+        "en": "The farm hen of the region gave way to modern layers in the 1900s, and the breed shrank to a few fanciers. It is bred in a black-and-gold pattern with a deep, drawn-out crow, far longer than an ordinary cock’s, and crowing contests are still held.",
+        "es": "La gallina de granja de la región dejó paso a las ponedoras modernas en el siglo XX, y la raza quedó en manos de pocos aficionados. Se cría en un dibujo negro y dorado, con un canto grave y prolongado, mucho más largo que el de un gallo común, y aún se celebran concursos de canto."
+      },
+      "status": "vulnerable",
+      "wp": 27,
+      "wiki": {
+        "en": "Bergische Kräher",
+        "es": "Berger cantador"
+      }
+    },
+    {
+      "id": "lakenvelder-chicken",
+      "qid": "Q240806",
+      "name": {
+        "en": "Lakenvelder",
+        "es": "Lakenvelder"
+      },
+      "aka": {
+        "en": [
+          "Lakenfelder"
+        ],
+        "es": [
+          "Lakenfelder"
+        ]
+      },
+      "type": "layer",
+      "at": [
+        8.36,
+        52.43
+      ],
+      "place": {
+        "en": "Dielingen, near the Dümmer lake, Westphalia, Germany",
+        "es": "Dielingen, cerca del lago Dümmer, Westfalia, Alemania"
+      },
+      "country": "DEU",
+      "from": 1800,
+      "when": {
+        "en": "1700s–1800s",
+        "es": "Siglos XVIII y XIX"
+      },
+      "bredFor": {
+        "en": "Eggs on small farms",
+        "es": "Huevos en pequeñas granjas"
+      },
+      "parents": [
+        "campine"
+      ],
+      "ancestry": {
+        "en": "Farm hens of the Dutch-German borderlands, perhaps with Campine blood",
+        "es": "Gallinas de granja de la frontera germano-neerlandesa, quizá con sangre Campine"
+      },
+      "text": {
+        "en": "Germany and the Netherlands both claim it. Its name is Dutch: perhaps from the village of Lakerveld, near which black-and-white fowl were noted in the 1700s, or from laken, sheet, for a black neck and tail on a white body, like a shadow on a sheet. German breeders around Dielingen in Westphalia shaped the modern breed in the 1800s, some say with the Campine.",
+        "es": "Alemania y los Países Bajos se la disputan. Su nombre es neerlandés: quizá del pueblo de Lakerveld, donde se anotaron aves blancas y negras en el siglo XVIII, o de laken, sábana, por el cuello y la cola negros sobre un cuerpo blanco, como una sombra sobre una sábana. Criadores alemanes de Dielingen, en Westfalia, formaron la raza moderna en el siglo XIX, algunos dicen que con la Campine."
+      },
+      "changed": {
+        "en": "Its pattern, a pure white body with black hackles and tail, is hard to breed true, so few birds are perfect. Once a farm layer of white or cream eggs, it is now a rare show and garden bird, with a bantam; the Vorwerk took its pattern in buff.",
+        "es": "Su dibujo, cuerpo blanco puro con cuello y cola negros, es difícil de fijar, y pocas aves son perfectas. Antes ponedora de granja de huevos blancos o crema, hoy es un ave rara de exposición y de jardín, con enana; la Vorwerk tomó su dibujo en leonado."
+      },
+      "status": "rare",
+      "wp": 13,
+      "wiki": {
+        "en": "Lakenvelder",
+        "es": ""
+      }
+    },
+    {
+      "id": "vorwerk",
+      "qid": "Q1520225",
+      "name": {
+        "en": "Vorwerk",
+        "es": "Vorwerk"
+      },
+      "aka": {
+        "en": [
+          "Vorwerkhuhn"
+        ],
+        "es": [
+          "Vorwerkhuhn"
+        ]
+      },
+      "type": "table",
+      "at": [
+        10.0,
+        53.55
+      ],
+      "place": {
+        "en": "Hamburg, Germany",
+        "es": "Hamburgo, Alemania"
+      },
+      "country": "DEU",
+      "from": 1900,
+      "when": {
+        "en": "1900–1912",
+        "es": "De 1900 a 1912"
+      },
+      "bredFor": {
+        "en": "A thrifty hen for eggs and meat",
+        "es": "Una gallina económica para huevos y carne"
+      },
+      "parents": [
+        "lakenvelder-chicken",
+        "orpington-chicken"
+      ],
+      "ancestry": {
+        "en": "Lakenvelders crossed with Buff Orpingtons and other breeds",
+        "es": "Lakenvelder cruzadas con Orpington leonadas y otras razas"
+      },
+      "text": {
+        "en": "Oskar Vorwerk, a poultry breeder of Hamburg, set out around 1900 to make a thrifty, medium-sized hen for both eggs and meat, with the Lakenvelder’s pattern turned buff: a golden body with a black neck and tail. He used Lakenvelders, Buff Orpingtons and other breeds, and the bird was first shown around 1912.",
+        "es": "Oskar Vorwerk, un criador de aves de Hamburgo, se propuso hacia 1900 crear una gallina económica y mediana, para huevos y carne, con el dibujo de la Lakenvelder en leonado: cuerpo dorado con cuello y cola negros. Usó Lakenvelder, Orpington leonadas y otras razas, y el ave se exhibió por primera vez hacia 1912."
+      },
+      "changed": {
+        "en": "Popular between the wars as a farm hen, it faded with the rise of commercial hybrids. A bantam was made later. It is now kept by fanciers as a hardy, calm garden hen, and is rare.",
+        "es": "Popular entre las dos guerras como gallina de granja, decayó con el auge de las híbridas comerciales. Más tarde se creó una enana. Hoy la crían aficionados como gallina de jardín resistente y tranquila, y es rara."
+      },
+      "status": "rare",
+      "wp": 14,
+      "wiki": {
+        "en": "Vorwerk chicken",
+        "es": ""
+      }
+    },
+    {
+      "id": "ostfriesische-mowe",
+      "qid": "Q1244999",
+      "name": {
+        "en": "Ostfriesische Möwe",
+        "es": "Ostfriesische Möwe"
+      },
+      "aka": {
+        "en": [
+          "East Frisian Gull"
+        ],
+        "es": [
+          "Gaviota de Frisia Oriental"
+        ]
+      },
+      "type": "layer",
+      "at": [
+        7.48,
+        53.47
+      ],
+      "place": {
+        "en": "East Frisia, Lower Saxony, Germany",
+        "es": "Frisia Oriental, Baja Sajonia, Alemania"
+      },
+      "country": "DEU",
+      "from": 1900,
+      "when": {
+        "en": "Old farm hen of the North Sea coast",
+        "es": "Gallina de granja antigua de la costa del mar del Norte"
+      },
+      "bredFor": {
+        "en": "Eggs on the marsh farms",
+        "es": "Huevos en las granjas de marisma"
+      },
+      "parents": [
+        "friesian-chicken"
+      ],
+      "ancestry": {
+        "en": "The small pencilled farm hens of the North Sea coast",
+        "es": "Las pequeñas gallinas lapizadas de la costa del mar del Norte"
+      },
+      "text": {
+        "en": "A small, pencilled farm hen of East Frisia on Germany’s North Sea coast, close kin to the Friesian of Dutch Friesland and to the Hamburg. Hardy in wind and wet, it foraged on the marsh farms and laid well. German fanciers standardised it in silver and gold pencilled colours.",
+        "es": "Una gallina de granja pequeña y lapizada de Frisia Oriental, en la costa alemana del mar del Norte, pariente cercana de la Frisona de la Frisia neerlandesa y de la Hamburgo. Resistente al viento y la humedad, buscaba su alimento en las granjas de marisma y ponía bien. Los aficionados alemanes fijaron su estándar en lapizado plateado y dorado."
+      },
+      "changed": {
+        "en": "Hybrids and bigger breeds pushed it aside in the 1900s, and it is now rare, kept by fanciers in Germany, with a bantam.",
+        "es": "Las híbridas y las razas más grandes la desplazaron en el siglo XX, y hoy es rara, en manos de aficionados alemanes, con versión enana."
+      },
+      "status": "rare",
+      "wp": 9,
+      "wiki": {
+        "en": "Ostfriesische Möwe",
+        "es": ""
+      }
+    },
+    {
+      "id": "bielefelder-kennhuhn",
+      "qid": "Q373821",
+      "name": {
+        "en": "Bielefelder",
+        "es": "Bielefelder"
+      },
+      "aka": {
+        "en": [
+          "Bielefelder Kennhuhn"
+        ],
+        "es": [
+          "Bielefelder Kennhuhn"
+        ]
+      },
+      "type": "table",
+      "at": [
+        8.53,
+        52.02
+      ],
+      "place": {
+        "en": "Bielefeld, Westphalia, Germany",
+        "es": "Bielefeld, Westfalia, Alemania"
+      },
+      "country": "DEU",
+      "from": 1980,
+      "when": {
+        "en": "1970s–1980",
+        "es": "De la década de 1970 a 1980"
+      },
+      "bredFor": {
+        "en": "Eggs and meat, with chicks sexed by colour at hatching",
+        "es": "Huevos y carne, con pollitos que se sexan por el color al nacer"
+      },
+      "parents": [
+        "new-hampshire-red",
+        "plymouth-rock",
+        "welsummer",
+        "mechelen"
+      ],
+      "ancestry": {
+        "en": "New Hampshires, Barred Plymouth Rocks, Welsummers and Malines",
+        "es": "New Hampshire, Plymouth Rock barradas, Welsummer y Malinas"
+      },
+      "text": {
+        "en": "Gerd Roth, a poultry breeder of Bielefeld in Westphalia, set out in the 1970s to make a big, calm farm hen whose chicks could be sexed by their down colour on the day they hatch; Kennhuhn means ‘sexing hen’. He crossed New Hampshires, Barred Plymouth Rocks, Welsummers and Malines, and the breed was recognised in Germany around 1980.",
+        "es": "Gerd Roth, un criador de Bielefeld, en Westfalia, se propuso en la década de 1970 crear una gallina de granja grande y tranquila cuyos pollitos se pudieran sexar por el color del plumón el día que nacen; Kennhuhn significa ‘gallina que se reconoce’. Cruzó New Hampshire, Plymouth Rock barradas, Welsummer y Malinas, y la raza se reconoció en Alemania hacia 1980."
+      },
+      "changed": {
+        "en": "Small farms and garden keepers took it up as an alternative to hybrids: a dual-purpose bird whose cockerels are worth raising for meat instead of being culled. It has spread to Britain and North America.",
+        "es": "Pequeñas granjas y aficionados la adoptaron como alternativa a las híbridas: un ave de doble propósito cuyos machos vale la pena criar para carne en vez de sacrificarlos. Se ha extendido a Gran Bretaña y Norteamérica."
+      },
+      "status": "common",
+      "wp": 12,
+      "wiki": {
+        "en": "Bielefelder Kennhuhn",
+        "es": ""
+      }
+    },
+    {
+      "id": "german-langshan",
+      "qid": "Q840205",
+      "name": {
+        "en": "German Langshan",
+        "es": "Langshan alemana"
+      },
+      "aka": {
+        "en": [
+          "Deutsche Langschan"
+        ],
+        "es": [
+          "Langshan alemán"
+        ]
+      },
+      "type": "table",
+      "at": [
+        10.45,
+        51.16
+      ],
+      "place": {
+        "en": "Germany",
+        "es": "Alemania"
+      },
+      "country": "DEU",
+      "from": 1880,
+      "when": {
+        "en": "1880s–1900s",
+        "es": "De la década de 1880 a principios del siglo XX"
+      },
+      "bredFor": {
+        "en": "Meat and brown eggs, then shows",
+        "es": "Carne y huevos morenos, y luego exposiciones"
+      },
+      "parents": [
+        "croad-langshan"
+      ],
+      "ancestry": {
+        "en": "Langshans from China brought to Germany by way of England",
+        "es": "Langshan de China llevadas a Alemania a través de Inglaterra"
+      },
+      "text": {
+        "en": "Langshans from China reached Germany by way of England around 1880. German breeders selected them for height and long legs, with clean, unfeathered shanks, a short back and a high tail, so that the German Langshan became a very tall, upright bird, quite unlike the feather-legged Croad type kept in England.",
+        "es": "Las Langshan de China llegaron a Alemania a través de Inglaterra hacia 1880. Los criadores alemanes las seleccionaron por altura y patas largas, sin plumas en los tarsos, espalda corta y cola alta, de modo que la Langshan alemana se volvió un ave muy alta y erguida, muy distinta del tipo Croad de patas emplumadas que se criaba en Inglaterra."
+      },
+      "changed": {
+        "en": "Bred as a big dual-purpose fowl laying brown eggs, it became mostly a show breed; its bantam is popular in Germany. It is rare outside Germany.",
+        "es": "Criada como ave grande de doble propósito y huevos morenos, se volvió sobre todo una raza de exposición; su enana es popular en Alemania. Es rara fuera de Alemania."
+      },
+      "status": "rare",
+      "wp": 9,
+      "wiki": {
+        "en": "German Langshan",
+        "es": ""
+      }
+    },
+    {
+      "id": "phoenix",
+      "qid": "Q1006819",
+      "name": {
+        "en": "Phoenix",
+        "es": "Fénix"
+      },
+      "aka": {
+        "en": [
+          "Phönix"
+        ],
+        "es": [
+          "Phoenix",
+          "Gallina fénix"
+        ]
+      },
+      "type": "fancy",
+      "at": [
+        10.52,
+        52.27
+      ],
+      "place": {
+        "en": "Braunschweig, Lower Saxony, Germany",
+        "es": "Brunswick, Baja Sajonia, Alemania"
+      },
+      "country": "DEU",
+      "from": 1880,
+      "when": {
+        "en": "1870s–1880s",
+        "es": "Décadas de 1870 y 1880"
+      },
+      "bredFor": {
+        "en": "Ornament: a very long tail",
+        "es": "Adorno: una cola muy larga"
+      },
+      "ancestry": {
+        "en": "Long-tailed Japanese fowl (of the types behind the Onagadori) crossed with European game and farm fowl",
+        "es": "Aves japonesas de cola larga (de los tipos que dieron el Onagadori) cruzadas con aves de pelea y de granja europeas"
+      },
+      "text": {
+        "en": "Long-tailed fowl from Japan reached Europe in the 1860s and 1870s. They were few, so German fanciers, led by Hugo du Roi of Braunschweig, crossed them with game and farm fowl to keep them going, and named the result Phönix. It has a single comb, long saddle hackles and a long, flowing tail.",
+        "es": "Aves de cola larga de Japón llegaron a Europa en las décadas de 1860 y 1870. Eran pocas, así que los aficionados alemanes, encabezados por Hugo du Roi, de Brunswick, las cruzaron con aves de pelea y de granja para mantenerlas, y llamaron al resultado Phönix. Tiene cresta sencilla, largas plumas de silla y una cola larga y suelta."
+      },
+      "changed": {
+        "en": "Unlike the Japanese Onagadori, which grows its tail for years without moulting, the Phoenix moults every year, so its tail stays far shorter. British and American breeders crossed in more game blood. It is a rare show bird.",
+        "es": "A diferencia del Onagadori japonés, que deja crecer la cola durante años sin mudarla, el Fénix muda cada año, por lo que su cola es mucho más corta. Criadores británicos y estadounidenses añadieron más sangre de pelea. Es un ave rara de exposición."
+      },
+      "status": "rare",
+      "wp": 17,
+      "wiki": {
+        "en": "Phoenix chicken",
+        "es": ""
+      }
+    },
+    {
+      "id": "yokohama",
+      "qid": "Q289829",
+      "name": {
+        "en": "Yokohama",
+        "es": "Yokohama"
+      },
+      "type": "fancy",
+      "at": [
+        9.4,
+        51.3
+      ],
+      "place": {
+        "en": "Germany",
+        "es": "Alemania"
+      },
+      "country": "DEU",
+      "from": 1880,
+      "when": {
+        "en": "1860s–1880s",
+        "es": "De la década de 1860 a la de 1880"
+      },
+      "bredFor": {
+        "en": "Ornament: long saddle and tail feathers",
+        "es": "Adorno: largas plumas de silla y de cola"
+      },
+      "ancestry": {
+        "en": "Long-tailed Japanese fowl, white or red-saddled, shipped from the port of Yokohama",
+        "es": "Aves japonesas de cola larga, blancas o de silla roja, embarcadas en el puerto de Yokohama"
+      },
+      "text": {
+        "en": "Long-tailed Japanese fowl, white or white with a red saddle, were shipped from the port of Yokohama to Europe in the 1860s. German fanciers bred them on, crossing in other fowl as the imports were few, and named the result after the port. It has a walnut comb, saddle hackles that reach the ground and a long, flowing tail.",
+        "es": "Aves japonesas de cola larga, blancas o blancas con silla roja, se embarcaron en el puerto de Yokohama hacia Europa en la década de 1860. Los aficionados alemanes siguieron criándolas, cruzando otras aves porque las importadas eran pocas, y le dieron el nombre del puerto. Tiene cresta en nuez, plumas de silla que llegan al suelo y una cola larga y suelta."
+      },
+      "changed": {
+        "en": "It moults its tail every year, unlike the Onagadori, so the tail never reaches the Japanese bird’s length. It remains a rare show bird, more often kept as a bantam.",
+        "es": "Muda la cola cada año, a diferencia del Onagadori, así que nunca alcanza el largo del ave japonesa. Sigue siendo un ave rara de exposición, más a menudo criada como enana."
+      },
+      "status": "rare",
+      "wp": 13,
+      "wiki": {
+        "en": "Yokohama chicken",
+        "es": ""
+      }
+    },
+    {
+      "id": "appenzeller-barthuhn",
+      "qid": "Q620966",
+      "name": {
+        "en": "Appenzeller Barthuhn",
+        "es": "Barthuhn de Appenzell"
+      },
+      "aka": {
+        "en": [
+          "Appenzell Bearded Hen"
+        ],
+        "es": [
+          "Appenzeller Barthuhn",
+          "Gallina barbuda de Appenzell"
+        ]
+      },
+      "type": "layer",
+      "at": [
+        9.6,
+        47.44
+      ],
+      "place": {
+        "en": "The Vorderland of Appenzell Ausserrhoden, Switzerland",
+        "es": "El Vorderland de Appenzell Rodas Exteriores, Suiza"
+      },
+      "country": "CHE",
+      "from": 1860,
+      "when": {
+        "en": "From about 1860",
+        "es": "Desde hacia 1860"
+      },
+      "bredFor": {
+        "en": "Eggs on cold mountain farms",
+        "es": "Huevos en frías granjas de montaña"
+      },
+      "ancestry": {
+        "en": "Uncertain: perhaps Italian hens, the Polverara and Russian bearded fowl, crossed with local hens",
+        "es": "Incierta: quizá gallinas italianas, la Polverara y aves barbudas rusas, cruzadas con gallinas locales"
+      },
+      "text": {
+        "en": "A breeder named Züst, of the Vorderland district of Appenzell Ausserrhoden in north-east Switzerland, did much of the work from about 1860 to make a hardy, bearded hen for cold mountain farms. Its forebears are uncertain: Italian hens, the Polverara and Russian bearded fowl may be among them. Its small rose comb and beard bear frost well.",
+        "es": "Un criador llamado Züst, del distrito del Vorderland, en Appenzell Rodas Exteriores, en el noreste de Suiza, hizo gran parte del trabajo desde hacia 1860 para crear una gallina barbuda y resistente para las frías granjas de montaña. Sus antepasados son inciertos: entre ellos pueden estar gallinas italianas, la Polverara y aves barbudas rusas. Su pequeña cresta en rosa y su barba aguantan bien la helada."
+      },
+      "changed": {
+        "en": "By the early 1950s it had almost died out as farms bought modern layers. The Swiss foundation ProSpecieRara took on the last birds in the 1980s and coordinates its breeding. It is still rare, kept mostly in eastern Switzerland, in black, partridge and blue.",
+        "es": "A principios de la década de 1950 casi había desaparecido, porque las granjas compraban ponedoras modernas. La fundación suiza ProSpecieRara se hizo cargo de las últimas aves en la década de 1980 y coordina su cría. Sigue siendo rara, criada sobre todo en el este de Suiza, en negro, perdiz y azul."
+      },
+      "status": "vulnerable",
+      "wp": 15,
+      "wiki": {
+        "en": "Appenzeller Barthuhn",
+        "es": ""
+      }
+    },
+    {
+      "id": "altsteirer",
+      "qid": "Q445706",
+      "name": {
+        "en": "Altsteirer",
+        "es": "Altsteirer"
+      },
+      "aka": {
+        "en": [
+          "Old Styrian"
+        ],
+        "es": [
+          "Estiria antigua"
+        ]
+      },
+      "type": "table",
+      "at": [
+        15.54,
+        46.78
+      ],
+      "place": {
+        "en": "Styria, south-east Austria (and Lower Styria, now in Slovenia)",
+        "es": "Estiria, sureste de Austria (y la Baja Estiria, hoy en Eslovenia)"
+      },
+      "country": "AUT",
+      "from": 1880,
+      "when": {
+        "en": "Old landrace, standardised from the late 1800s",
+        "es": "Raza local antigua, con estándar desde finales del siglo XIX"
+      },
+      "bredFor": {
+        "en": "Eggs, capons and poulards",
+        "es": "Huevos, capones y pulardas"
+      },
+      "ancestry": {
+        "en": "The old farm hen of Styria",
+        "es": "La antigua gallina de granja de Estiria"
+      },
+      "text": {
+        "en": "The farm hen of Styria, in south-east Austria and today’s north-east Slovenia, was kept for centuries for eggs and meat, and gave the capons and poulards sold in Graz and Vienna. In the late 1800s breeders began to select and standardise it. Its wheaten and white varieties have a small tuft of crest at the back of the head.",
+        "es": "La gallina de granja de Estiria, en el sureste de Austria y el noreste de la actual Eslovenia, se criaba desde hacía siglos por sus huevos y su carne, y daba los capones y pulardas que se vendían en Graz y Viena. A finales del siglo XIX los criadores empezaron a seleccionarla y a fijar su estándar. Sus variedades trigueña y blanca tienen un pequeño copete en la nuca."
+      },
+      "changed": {
+        "en": "Crossed with heavier breeds, it gave rise to the Sulmtaler. With commercial hybrids after 1945 it almost vanished; Austrian conservation programmes now keep it, and Slovenia keeps its own form, the Štajerka.",
+        "es": "Cruzada con razas más pesadas, dio origen a la Sulmtaler. Con las híbridas comerciales después de 1945 casi desapareció; hoy la mantienen programas de conservación austriacos, y Eslovenia conserva su propia forma, la Štajerka."
+      },
+      "status": "vulnerable",
+      "wp": 11,
+      "wiki": {
+        "en": "Altsteirer",
+        "es": ""
+      }
+    },
+    {
+      "id": "sulmtaler",
+      "qid": "Q1785495",
+      "name": {
+        "en": "Sulmtaler",
+        "es": "Sulmtaler"
+      },
+      "type": "table",
+      "at": [
+        15.4,
+        46.76
+      ],
+      "place": {
+        "en": "The Sulm valley, Styria, Austria",
+        "es": "El valle del Sulm, Estiria, Austria"
+      },
+      "country": "AUT",
+      "from": 1900,
+      "when": {
+        "en": "Late 1800s–early 1900s",
+        "es": "De finales del siglo XIX a principios del XX"
+      },
+      "bredFor": {
+        "en": "Fattened capons and poulards",
+        "es": "Capones y pulardas cebados"
+      },
+      "parents": [
+        "altsteirer",
+        "houdan",
+        "dorking",
+        "cochin"
+      ],
+      "ancestry": {
+        "en": "The Altsteirer crossed with Houdans, Dorkings and Cochins",
+        "es": "La Altsteirer cruzada con Houdan, Dorking y Cochinchina"
+      },
+      "text": {
+        "en": "The Sulm valley in southern Styria was known for fattened capons and poulards, sold as far as Vienna. In the late 1800s farmers crossed the local Altsteirer hen with Houdans, Dorkings and Cochins to get a heavier wheaten bird with a small crest, a full breast and fine meat. It was standardised in the early 1900s.",
+        "es": "El valle del Sulm, en el sur de Estiria, era famoso por sus capones y pulardas cebados, que se vendían hasta en Viena. A finales del siglo XIX los granjeros cruzaron la gallina local Altsteirer con Houdan, Dorking y Cochinchina para obtener un ave trigueña más pesada, de pequeño copete, pechuga llena y carne fina. Se fijó como raza a principios del siglo XX."
+      },
+      "changed": {
+        "en": "Its slow growth could not compete with broilers after 1945, and it nearly died out. Breeders and Austrian conservation programmes have kept it going, and it is prized again for capons.",
+        "es": "Su crecimiento lento no pudo competir con los pollos de engorde después de 1945, y estuvo a punto de desaparecer. Criadores y programas de conservación austriacos la han mantenido, y vuelve a apreciarse para capones."
+      },
+      "status": "vulnerable",
+      "wp": 10,
+      "wiki": {
+        "en": "Sulmtaler",
+        "es": "Sulmtaler"
+      }
+    },
+    {
+      "id": "lohmann-brown",
+      "qid": "Q10436300",
+      "name": {
+        "en": "Lohmann Brown",
+        "es": "Lohmann Brown"
+      },
+      "type": "layer",
+      "at": [
+        8.69,
+        53.86
+      ],
+      "place": {
+        "en": "Cuxhaven, Lower Saxony, Germany (Lohmann Tierzucht)",
+        "es": "Cuxhaven, Baja Sajonia, Alemania (Lohmann Tierzucht)"
+      },
+      "country": "DEU",
+      "from": 1970,
+      "when": {
+        "en": "Late 1900s–today",
+        "es": "De finales del siglo XX a hoy"
+      },
+      "bredFor": {
+        "en": "Brown eggs on commercial farms",
+        "es": "Huevos morenos en granjas comerciales"
+      },
+      "parents": [
+        "rhode-island-red"
+      ],
+      "ancestry": {
+        "en": "Company parent lines kept secret, built mainly from Rhode Island Red and other brown-egg stock",
+        "es": "Líneas parentales secretas de la empresa, formadas sobre todo con Rhode Island Red y otras aves de huevo moreno"
+      },
+      "text": {
+        "en": "The Lohmann Brown is not a breed but a commercial hybrid: a cross of closely guarded parent lines owned by Lohmann Tierzucht, a poultry-breeding company of Cuxhaven in northern Germany, now part of the EW Group. Farmers buy the hens as day-old chicks, and their offspring do not breed true. The lines come mainly from Rhode Island Red and other brown-egg stock.",
+        "es": "La Lohmann Brown no es una raza sino una híbrida comercial: un cruce de líneas parentales muy guardadas, propiedad de Lohmann Tierzucht, una empresa de genética avícola de Cuxhaven, en el norte de Alemania, hoy parte del EW Group. Los granjeros compran las gallinas como pollitas de un día, y su descendencia no sale igual. Sus líneas vienen sobre todo de Rhode Island Red y otras aves de huevo moreno."
+      },
+      "changed": {
+        "en": "Selection on huge numbers of hens raised laying to over 300 eggs a year, with less feed per egg and longer laying lives. Chicks are sexed by down colour. Such hybrids lay most of the world’s brown eggs; spent hens are often rehomed as garden birds.",
+        "es": "La selección sobre enormes cantidades de gallinas elevó la puesta a más de 300 huevos al año, con menos pienso por huevo y más tiempo de puesta. Los pollitos se sexan por el color del plumón. Estas híbridas ponen la mayoría de los huevos morenos del mundo; las gallinas retiradas a menudo se adoptan."
+      },
+      "status": "common",
+      "wp": 14,
+      "wiki": {
+        "en": "Lohmann Brown",
+        "es": ""
+      }
+    },
+    {
+      "id": "danish-hen",
+      "qid": "Q3400292",
+      "name": {
+        "en": "Danish Hen",
+        "es": "Gallina danesa"
+      },
+      "aka": {
+        "en": [
+          "Danish Landrace",
+          "Dansk Landhøne"
+        ],
+        "es": [
+          "Dansk landhøne"
+        ]
+      },
+      "type": "layer",
+      "at": [
+        9.5,
+        55.7
+      ],
+      "place": {
+        "en": "Denmark",
+        "es": "Dinamarca"
+      },
+      "country": "DNK",
+      "from": 1900,
+      "when": {
+        "en": "Old landrace; standardised around 1900",
+        "es": "Raza local antigua; estándar hacia 1900"
+      },
+      "bredFor": {
+        "en": "Eggs on Danish farms",
+        "es": "Huevos en las granjas danesas"
+      },
+      "ancestry": {
+        "en": "The old farm hens of Denmark",
+        "es": "Las antiguas gallinas de granja de Dinamarca"
+      },
+      "text": {
+        "en": "The old farm hen of Denmark is a light, hardy landrace kept for centuries on Danish farms, the brown, partridge-coloured type being the classic. Around 1900, as Leghorns spread through Danish egg farming, breeders began to save and standardise it.",
+        "es": "La antigua gallina de granja de Dinamarca es una raza local ligera y resistente, criada durante siglos en las granjas danesas, con el tipo pardo aperdizado como clásico. Hacia 1900, cuando las Leghorn se extendían por la avicultura danesa, los criadores empezaron a salvarla y a fijar su estándar."
+      },
+      "changed": {
+        "en": "Leghorns and later hybrids almost replaced it. Danish fanciers keep it as a lively, wild-looking hen that lays well on free range, with a bantam form.",
+        "es": "Las Leghorn y luego las híbridas casi la sustituyeron. Los aficionados daneses la conservan como una gallina viva, de aspecto silvestre, que pone bien en libertad, con versión enana."
+      },
+      "status": "rare",
+      "wp": 9,
+      "wiki": {
+        "en": "Danish hen",
+        "es": ""
+      }
+    },
+    {
+      "id": "jaerhons",
+      "qid": "Q3045376",
+      "name": {
+        "en": "Jærhøns",
+        "es": "Jærhøns"
+      },
+      "aka": {
+        "en": [
+          "Norwegian Jærhøn",
+          "Jaerhon"
+        ],
+        "es": [
+          "Gallina de Jæren"
+        ]
+      },
+      "type": "layer",
+      "at": [
+        5.65,
+        58.73
+      ],
+      "place": {
+        "en": "Jæren, near Bryne, Rogaland, Norway",
+        "es": "Jæren, cerca de Bryne, Rogaland, Noruega"
+      },
+      "country": "NOR",
+      "from": 1916,
+      "bredFor": {
+        "en": "Eggs on Norwegian farms",
+        "es": "Huevos en las granjas noruegas"
+      },
+      "ancestry": {
+        "en": "The old Norwegian landrace hen of the Jæren district",
+        "es": "La antigua gallina local noruega del distrito de Jæren"
+      },
+      "text": {
+        "en": "Norway’s only native breed comes from the old landrace hen of Jæren, the flat coastal district south of Stavanger. In 1916 a state breeding station near Bryne began to select the local hens as a small, hardy layer for Norwegian farms. The station ran until 1973, when the stock moved to the agricultural college at Hvam.",
+        "es": "La única raza autóctona de Noruega viene de la antigua gallina local de Jæren, el llano distrito costero al sur de Stavanger. En 1916 una estación estatal de cría cerca de Bryne empezó a seleccionar las gallinas locales como ponedora pequeña y resistente para las granjas noruegas. La estación funcionó hasta 1973, cuando las aves pasaron a la escuela agrícola de Hvam."
+      },
+      "changed": {
+        "en": "A small, light, barred yellow-brown hen whose chicks can be sexed at hatching, it was replaced on farms by hybrids. A gene bank and fanciers keep it, and it has spread to Britain and North America.",
+        "es": "Una gallina pequeña y ligera, barrada en pardo amarillento, cuyos pollitos se pueden sexar al nacer; las híbridas la sustituyeron en las granjas. La conservan un banco de genes y aficionados, y se ha extendido a Gran Bretaña y Norteamérica."
+      },
+      "moments": [
+        {
+          "year": 1916,
+          "en": "A state breeding station at Jæren begins selecting the local hens",
+          "es": "Una estación estatal de cría en Jæren empieza a seleccionar las gallinas locales"
+        },
+        {
+          "year": 1973,
+          "en": "The station closes and the stock moves to the college at Hvam",
+          "es": "La estación cierra y las aves pasan a la escuela de Hvam"
+        }
+      ],
+      "status": "rare",
+      "wp": 10,
+      "wiki": {
+        "en": "Jærhøns",
+        "es": ""
+      }
+    },
+    {
+      "id": "icelandic-chicken",
+      "qid": "Q3480515",
+      "name": {
+        "en": "Icelandic chicken",
+        "es": "Gallina islandesa"
+      },
+      "aka": {
+        "en": [
+          "Íslenska landnámshænan",
+          "Settlement hen"
+        ],
+        "es": [
+          "Landnámshæna"
+        ]
+      },
+      "type": "layer",
+      "at": [
+        -21.9,
+        64.0
+      ],
+      "place": {
+        "en": "Iceland",
+        "es": "Islandia"
+      },
+      "country": "ISL",
+      "from": 900,
+      "when": {
+        "en": "Brought by settlers, perhaps from the 900s",
+        "es": "Traída por los colonos, quizá desde el siglo X"
+      },
+      "bredFor": {
+        "en": "Eggs and meat on isolated farms",
+        "es": "Huevos y carne en granjas aisladas"
+      },
+      "ancestry": {
+        "en": "Nordic farm hens, by tradition those of the Norse settlers",
+        "es": "Gallinas de granja nórdicas, según la tradición las de los colonos nórdicos"
+      },
+      "text": {
+        "en": "Iceland’s farm hen is a landrace never bred to a standard: small, hardy, good foragers, in every colour and comb. Its Icelandic name, landnámshæna, settlement hen, reflects the belief that it came with the Norse settlers of the 800s and 900s. Hens were kept in Viking-age Iceland, but that today’s birds descend only from them is tradition, not proof.",
+        "es": "La gallina de granja de Islandia es una raza local nunca criada según un estándar: pequeña, resistente, buena buscadora de alimento, de todos los colores y crestas. Su nombre islandés, landnámshæna, gallina de la colonización, refleja la creencia de que llegó con los colonos nórdicos de los siglos IX y X. Había gallinas en la Islandia vikinga, pero que las actuales desciendan solo de ellas es tradición, no prueba."
+      },
+      "changed": {
+        "en": "Imported layers almost replaced it in the 1900s, and by the 1970s few were left. Enthusiasts began to conserve it, numbers have grown to a few thousand, and it is now valued for its variety and hardiness.",
+        "es": "Las ponedoras importadas casi la sustituyeron en el siglo XX, y en la década de 1970 quedaban pocas. Los aficionados empezaron a conservarla, su número ha crecido a unos pocos miles y hoy se valora por su variedad y su resistencia."
+      },
+      "status": "revived",
+      "wp": 10,
+      "wiki": {
+        "en": "Icelandic chicken",
+        "es": ""
+      }
+    },
+    {
+      "id": "naked-neck",
+      "qid": "Q990357",
+      "name": {
+        "en": "Naked Neck",
+        "es": "Cuello pelado"
+      },
+      "aka": {
+        "en": [
+          "Transylvanian Naked Neck",
+          "Turken"
+        ],
+        "es": [
+          "Gallina piroca",
+          "Gallina de cuello desnudo"
+        ]
+      },
+      "type": "table",
+      "at": [
+        24.56,
+        46.54
+      ],
+      "place": {
+        "en": "Transylvania, Romania",
+        "es": "Transilvania, Rumania"
+      },
+      "country": "ROU",
+      "from": 1850,
+      "when": {
+        "en": "1800s",
+        "es": "Siglo XIX"
+      },
+      "bredFor": {
+        "en": "Meat and eggs on small farms",
+        "es": "Carne y huevos en granjas pequeñas"
+      },
+      "ancestry": {
+        "en": "Village hens of Transylvania carrying the naked-neck gene, a trait also found in hens of Africa, Asia and Latin America",
+        "es": "Gallinas de aldea de Transilvania con el gen del cuello desnudo, un rasgo que también tienen gallinas de África, Asia y América Latina"
+      },
+      "text": {
+        "en": "The bare neck comes from a single dominant gene and is found in village hens from Africa to Latin America, where the gallina piroca has it. The breed took shape in Transylvania, then part of Hungary, and was standardised by German and Austrian fanciers in the 1800s as the Transylvanian Naked Neck.",
+        "es": "El cuello pelado se debe a un solo gen dominante y aparece en gallinas de aldea de África a América Latina, donde lo tiene la gallina piroca. La raza se formó en Transilvania, entonces parte de Hungría, y aficionados alemanes y austriacos fijaron su estándar en el siglo XIX como Cuello pelado de Transilvania."
+      },
+      "changed": {
+        "en": "With about half the feathers of other hens, it was a curiosity at shows and mocked as a turkey-chicken cross, which it is not. In hot countries the same gene is now prized in village and slow-growing meat strains, because it helps birds bear the heat.",
+        "es": "Con cerca de la mitad de plumas que otras gallinas, fue una curiosidad en las exposiciones y se tomó en broma por cruce de pavo y gallina, que no es. En países cálidos el mismo gen se aprecia hoy en gallinas de aldea y en líneas de carne de crecimiento lento, porque ayuda a soportar el calor."
+      },
+      "status": "common",
+      "wp": 20,
+      "wiki": {
+        "en": "Naked Neck",
+        "es": "Gallina piroca"
+      }
+    },
+    {
+      "id": "kosovo-longcrower",
+      "qid": "Q279061",
+      "name": {
+        "en": "Kosovo Longcrower",
+        "es": "Kosovo Longcrower"
+      },
+      "aka": {
+        "en": [
+          "Kosova Longcrower",
+          "Drenica rooster"
+        ],
+        "es": [
+          "Gallo cantor de Kosovo"
+        ]
+      },
+      "type": "gamefowl",
+      "at": [
+        20.83,
+        42.7
+      ],
+      "place": {
+        "en": "Drenica, central Kosovo",
+        "es": "Drenica, centro de Kosovo"
+      },
+      "country": "XKX",
+      "from": 1800,
+      "when": {
+        "en": "Old village landrace; its age is unrecorded",
+        "es": "Raza aldeana antigua; su edad no consta"
+      },
+      "bredFor": {
+        "en": "A long, deep crow",
+        "es": "Un canto largo y grave"
+      },
+      "ancestry": {
+        "en": "Village fowl of Kosovo; a Turkish origin, like the Denizli’s, is claimed but unproven",
+        "es": "Gallinas de aldea de Kosovo; se afirma un origen turco, como el del Denizli, pero no está probado"
+      },
+      "text": {
+        "en": "Villagers of the Drenica valleys of central Kosovo bred these cocks for a long, deep crow, and still time them against each other. Albanian speakers call it the rooster of Drenica, and it is also linked with Pristina and Gjakova. Some say it came from Turkey, like the Denizli long-crower; no record supports this. It is a small, upright, lightly built bird.",
+        "es": "Los aldeanos de los valles de Drenica, en el centro de Kosovo, criaron estos gallos por su canto largo y grave, y aún los cronometran en competencia. Los albanohablantes lo llaman gallo de Drenica, y también se asocia con Pristina y Gjakova. Hay quien dice que vino de Turquía, como el gallo cantor de Denizli; ningún documento lo apoya. Es un ave pequeña, erguida y de constitución ligera."
+      },
+      "changed": {
+        "en": "A village bird for generations, it was rarely kept outside Kosovo until the early 2000s, when fanciers spread it across Europe. The best cocks crow far longer than ordinary roosters.",
+        "es": "Ave de aldea durante generaciones, casi no se criaba fuera de Kosovo hasta principios de la década de 2000, cuando los aficionados la extendieron por Europa. Los mejores gallos cantan mucho más que los gallos comunes."
+      },
+      "status": "rare",
+      "wp": 14,
+      "wiki": {
+        "en": "Kosovo Longcrower",
+        "es": ""
+      }
+    },
+    {
+      "id": "mechelen",
+      "qid": null,
+      "name": {
+        "en": "Mechelen",
+        "es": "Malinas"
+      },
+      "aka": {
+        "en": [
+          "Malines",
+          "Coucou de Malines",
+          "Mechelse Koekoek",
+          "Cuckoo of Malines"
+        ],
+        "es": [
+          "Coucou de Malines",
+          "Malines"
+        ]
+      },
+      "type": "table",
+      "at": [
+        4.48,
+        51.03
+      ],
+      "place": {
+        "en": "Mechelen (Malines), between Antwerp and Brussels, Belgium",
+        "es": "Malinas (Mechelen), entre Amberes y Bruselas, Bélgica"
+      },
+      "country": "BEL",
+      "from": 1850,
+      "when": {
+        "en": "Mid-1800s",
+        "es": "Mediados del siglo XIX"
+      },
+      "bredFor": {
+        "en": "Big table birds for the Brussels market",
+        "es": "Aves de mesa grandes para el mercado de Bruselas"
+      },
+      "parents": [
+        "cochin",
+        "brahma"
+      ],
+      "ancestry": {
+        "en": "Cuckoo-barred farm hens of the Mechelen area crossed with Cochins and Brahmas",
+        "es": "Gallinas de granja cucos de la zona de Malinas cruzadas con Cochinchina y Brahma"
+      },
+      "text": {
+        "en": "Farmers around Mechelen (Malines), between Antwerp and Brussels, crossed their cuckoo-barred farm hens with big Asian breeds such as the Cochin and Brahma in the mid-1800s, to fatten for the Brussels market. The result, the Coucou de Malines, was one of the heaviest European chickens, with feathered legs and fine white meat.",
+        "es": "Los granjeros de los alrededores de Malinas (Mechelen), entre Amberes y Bruselas, cruzaron a mediados del siglo XIX sus gallinas cucos con grandes razas asiáticas como la Cochinchina y la Brahma, para cebarlas para el mercado de Bruselas. El resultado, el Coucou de Malines, fue una de las gallinas más pesadas de Europa, de patas emplumadas y carne blanca y fina."
+      },
+      "changed": {
+        "en": "Broilers took its trade in the later 1900s and it became rare, but Belgian breeders kept it. In recent decades it has come back as a slow-grown, quality table bird. Cuckoo is the classic colour; others and a bantam followed.",
+        "es": "Los pollos de engorde le quitaron el mercado a finales del siglo XX y se volvió rara, pero los criadores belgas la mantuvieron. En las últimas décadas ha vuelto como ave de mesa de calidad y crecimiento lento. El cuco es el color clásico; después llegaron otros y una enana."
+      },
+      "status": "rare",
+      "wp": 0,
+      "wiki": {
+        "en": "",
+        "es": ""
+      }
+    },
+    {
+      "id": "penedesenca",
+      "qid": null,
+      "name": {
+        "en": "Penedesenca",
+        "es": "Penedesenca"
+      },
+      "aka": {
+        "en": [
+          "Penedès hen"
+        ],
+        "es": [
+          "Gallina del Penedès",
+          "Gallina penedesenca"
+        ]
+      },
+      "type": "layer",
+      "at": [
+        1.7,
+        41.35
+      ],
+      "place": {
+        "en": "The Penedès, Catalonia, Spain",
+        "es": "El Penedès, Cataluña, España"
+      },
+      "country": "ESP",
+      "from": 1980,
+      "when": {
+        "en": "Old farm hen; rebuilt as a breed in the 1980s",
+        "es": "Gallina de campo antigua; recuperada como raza en la década de 1980"
+      },
+      "bredFor": {
+        "en": "Very dark eggs",
+        "es": "Huevos muy oscuros"
+      },
+      "ancestry": {
+        "en": "The farm hens of the Penedès",
+        "es": "Las gallinas de campo del Penedès"
+      },
+      "text": {
+        "en": "The farm hen of the Penedès wine country, west of Barcelona, lays some of the darkest eggs of any breed, a deep reddish brown. Its comb is a ‘carnation’ or king’s comb, with extra points at the back. By the 1980s only scattered farm birds were left; Catalan agricultural researchers gathered them and rebuilt the breed with a standard.",
+        "es": "La gallina de campo del Penedès, tierra de viñedos al oeste de Barcelona, pone algunos de los huevos más oscuros de todas las razas, de un marrón rojizo intenso. Su cresta es de clavel, o cresta de rey, con puntas de más atrás. En la década de 1980 solo quedaban aves sueltas en las masías; investigadores agrarios catalanes las reunieron y rehicieron la raza con un estándar."
+      },
+      "changed": {
+        "en": "From a few birds it has spread to fanciers in Spain, Britain and North America, prized for its very dark eggs; the black is the best known of its colours. It is on Spain’s official list of breeds in danger.",
+        "es": "A partir de pocas aves se ha extendido entre aficionados de España, Gran Bretaña y Norteamérica, apreciada por sus huevos muy oscuros; la negra es la más conocida de sus variedades. Figura en el catálogo oficial español como raza en peligro."
+      },
+      "status": "vulnerable",
+      "wp": 0,
+      "wiki": {
+        "en": "Penedesenca",
+        "es": ""
+      }
+    },
+    {
+      "id": "appenzeller-spitzhauben",
+      "qid": null,
+      "name": {
+        "en": "Appenzeller Spitzhauben",
+        "es": "Appenzeller Spitzhauben"
+      },
+      "aka": {
+        "en": [
+          "Appenzell Pointed Hood"
+        ],
+        "es": [
+          "Gallina de Appenzell"
+        ]
+      },
+      "type": "layer",
+      "at": [
+        9.41,
+        47.33
+      ],
+      "place": {
+        "en": "Appenzell, north-east Switzerland",
+        "es": "Appenzell, noreste de Suiza"
+      },
+      "country": "CHE",
+      "from": 1800,
+      "when": {
+        "en": "Old farm hen of unrecorded age",
+        "es": "Gallina de granja antigua, de edad no documentada"
+      },
+      "bredFor": {
+        "en": "Eggs on mountain farms",
+        "es": "Huevos en granjas de montaña"
+      },
+      "ancestry": {
+        "en": "Crested farm hens of eastern Switzerland",
+        "es": "Gallinas moñudas de granja del este de Suiza"
+      },
+      "text": {
+        "en": "The crested farm hen of the Appenzell hills in north-east Switzerland is named after the pointed lace bonnet of local women’s costume, which its forward-leaning crest resembles. A light, hardy bird with a V-shaped comb, it lays well on mountain farms and roosts in trees. It is often called Switzerland’s national chicken; its early history is unrecorded.",
+        "es": "La gallina moñuda de las colinas de Appenzell, en el noreste de Suiza, lleva el nombre de la cofia puntiaguda de encaje del traje de las mujeres de la zona, a la que se parece su copete inclinado hacia delante. Ave ligera y resistente, de cresta en V, pone bien en las granjas de montaña y duerme en los árboles. Se la llama a menudo la gallina nacional suiza; su historia temprana no está documentada."
+      },
+      "changed": {
+        "en": "Modern layers almost ended it in the 1900s. Swiss breeders and the foundation ProSpecieRara keep it, and it has spread to Germany, Britain and North America; silver spangled is the best-known colour.",
+        "es": "Las ponedoras modernas casi acabaron con ella en el siglo XX. La conservan criadores suizos y la fundación ProSpecieRara, y se ha extendido a Alemania, Gran Bretaña y Norteamérica; la plateada lentejuelada es la variedad más conocida."
+      },
+      "status": "rare",
+      "wp": 0,
+      "wiki": {
+        "en": "Appenzeller Spitzhauben",
+        "es": ""
+      }
+    },
+    {
+      "id": "swedish-flower-hen",
+      "qid": null,
+      "name": {
+        "en": "Swedish Flower Hen",
+        "es": "Gallina flor sueca"
+      },
+      "aka": {
+        "en": [
+          "Skånsk blommehöna"
+        ],
+        "es": [
+          "Skånsk blommehöna"
+        ]
+      },
+      "type": "layer",
+      "at": [
+        13.6,
+        55.85
+      ],
+      "place": {
+        "en": "Skåne, southern Sweden",
+        "es": "Escania, sur de Suecia"
+      },
+      "country": "SWE",
+      "from": 1985,
+      "when": {
+        "en": "Old landrace; found again in the 1980s",
+        "es": "Raza local antigua; redescubierta en la década de 1980"
+      },
+      "bredFor": {
+        "en": "Eggs and meat on village farms",
+        "es": "Huevos y carne en granjas de aldea"
+      },
+      "ancestry": {
+        "en": "The old landrace hens of Skåne",
+        "es": "Las antiguas gallinas locales de Escania"
+      },
+      "text": {
+        "en": "A landrace hen of the farms of Skåne, in southern Sweden, kept for centuries without any standard, so it varies in colour but most often has white-tipped ‘flower’ spots. By the 1980s modern breeds had replaced it almost everywhere, until Swedish poultry conservationists found a few surviving village flocks and began to conserve it.",
+        "es": "Una gallina local de las granjas de Escania, en el sur de Suecia, criada durante siglos sin estándar, por lo que varía de color, aunque lo más común son las manchas de punta blanca, sus ‘flores’. En la década de 1980 las razas modernas la habían sustituido casi en todas partes, hasta que conservacionistas suecos hallaron unos pocos lotes en aldeas y empezaron a conservarla."
+      },
+      "changed": {
+        "en": "From those few flocks it has spread, and since the 2010s it has become fashionable with garden keepers in Sweden and North America. It is still bred as a landrace, without selection for one look, to keep its variety.",
+        "es": "A partir de esos pocos lotes se ha extendido, y desde la década de 2010 está de moda entre los aficionados de Suecia y Norteamérica. Se sigue criando como raza local, sin seleccionar un solo aspecto, para mantener su variedad."
+      },
+      "status": "revived",
+      "wp": 0,
+      "wiki": {
+        "en": "Swedish Flower Hen",
+        "es": ""
+      }
+    },
+    {
+      "id": "croad-langshan",
+      "qid": null,
+      "name": {
+        "en": "Croad Langshan",
+        "es": "Croad Langshan"
+      },
+      "aka": {
+        "en": [
+          "Langshan"
+        ],
+        "es": [
+          "Langshan"
+        ]
+      },
+      "type": "table",
+      "at": [
+        -0.37,
+        50.82
+      ],
+      "place": {
+        "en": "Sussex, England, from birds of China",
+        "es": "Sussex, Inglaterra, a partir de aves de China"
+      },
+      "country": "GBR",
+      "from": 1872,
+      "bredFor": {
+        "en": "Meat and eggs, and shows",
+        "es": "Carne y huevos, y exposiciones"
+      },
+      "ancestry": {
+        "en": "Black feather-legged fowl from China, said to come from the Langshan district near the mouth of the Yangtze",
+        "es": "Aves negras de patas emplumadas de China, que se dice venían de la zona de Langshan, cerca de la desembocadura del Yangtsé"
+      },
+      "text": {
+        "en": "Major F. T. Croad brought black, feather-legged fowl from China to England in 1872 and showed them; they were named Langshan, after the area they were said to come from. Critics called them black Cochins until breeders showed they were distinct. His niece, Miss A. C. Croad, championed the original type, which took the family name.",
+        "es": "El mayor F. T. Croad llevó aves negras de patas emplumadas de China a Inglaterra en 1872 y las exhibió; se llamaron Langshan, por la zona de la que se decía que venían. Los críticos las llamaban Cochinchinas negras hasta que los criadores probaron que eran distintas. Su sobrina, la señorita A. C. Croad, defendió el tipo original, que tomó el apellido familiar."
+      },
+      "changed": {
+        "en": "Show breeders made a taller, leggier Modern Langshan, and Germans the clean-legged German Langshan, so in 1904 a Croad Langshan Club formed to keep the original type. It gave blood to the Orpington, Barnevelder and Marans. It is now rare, a calm hen laying plum-tinted brown eggs.",
+        "es": "Las exposiciones dieron una Langshan moderna más alta y zancuda, y los alemanes la Langshan alemana de patas limpias; en 1904 se fundó un club para conservar el tipo original. Aportó sangre a la Orpington, la Barnevelder y la Marans. Hoy es rara: una gallina tranquila de huevos morenos con tono ciruela."
+      },
+      "moments": [
+        {
+          "year": 1872,
+          "en": "Major Croad’s Langshans from China are shown in England",
+          "es": "Las Langshan del mayor Croad, traídas de China, se exhiben en Inglaterra"
+        },
+        {
+          "year": 1904,
+          "en": "The Croad Langshan Club is founded",
+          "es": "Se funda el club de la Croad Langshan"
+        }
+      ],
+      "status": "rare",
+      "wp": 0,
+      "wiki": {
+        "en": "Croad Langshan",
+        "es": ""
+      }
+    },
+    {
+      "id": "green-legged-partridge",
+      "qid": null,
+      "name": {
+        "en": "Green-legged Partridge",
+        "es": "Perdiz de patas verdes"
+      },
+      "aka": {
+        "en": [
+          "Polish Green-legged Partridge",
+          "Zielononóżka kuropatwiana"
+        ],
+        "es": [
+          "Zielononóżka kuropatwiana",
+          "Gallina de patas verdes"
+        ]
+      },
+      "type": "layer",
+      "at": [
+        20.99,
+        50.01
+      ],
+      "place": {
+        "en": "Galicia, southern Poland",
+        "es": "Galitzia, sur de Polonia"
+      },
+      "country": "POL",
+      "from": 1879,
+      "when": {
+        "en": "Late 1800s–1920s",
+        "es": "De finales del siglo XIX a la década de 1920"
+      },
+      "bredFor": {
+        "en": "Eggs and meat on small farms",
+        "es": "Huevos y carne en pequeñas granjas"
+      },
+      "ancestry": {
+        "en": "The old ‘Galician hens’ of southern Poland",
+        "es": "Las antiguas ‘gallinas de Galitzia’ del sur de Polonia"
+      },
+      "text": {
+        "en": "A light, partridge-coloured farm hen with yellowish-green legs, separated as a breed from the old ‘Galician hens’ of southern Poland. It was first described in 1879, shown at an exhibition in Lviv in 1894 and given a standard in the early 1920s. By the 1930s it was the commonest hen on Polish farms.",
+        "es": "Una gallina de granja ligera, de color perdiz y patas verde amarillento, separada como raza de las antiguas ‘gallinas de Galitzia’ del sur de Polonia. Se describió por primera vez en 1879, se exhibió en Leópolis en 1894 y recibió un estándar a principios de la década de 1920. En la década de 1930 era la gallina más común de las granjas polacas."
+      },
+      "changed": {
+        "en": "Its laying was uneven and it did not suit intensive farms, so after the Second World War it almost vanished. Polish institutes have kept conservation flocks since the 1970s, and its eggs and meat are now sold as a free-range speciality.",
+        "es": "Su puesta era irregular y no se adaptaba a las granjas intensivas, así que tras la Segunda Guerra Mundial casi desapareció. Institutos polacos mantienen lotes de conservación desde la década de 1970, y hoy sus huevos y su carne se venden como producto de campo."
+      },
+      "moments": [
+        {
+          "year": 1879,
+          "en": "First described as a breed",
+          "es": "Primera descripción como raza"
+        },
+        {
+          "year": 1894,
+          "en": "Shown at the General Provincial Exhibition in Lviv",
+          "es": "Se exhibe en la Exposición General Provincial de Leópolis"
+        }
+      ],
+      "status": "vulnerable",
+      "wp": 0,
+      "wiki": {
+        "en": "Green-legged Partridge",
+        "es": ""
+      }
+    }
+  ]
+}
