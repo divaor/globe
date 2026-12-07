@@ -726,7 +726,7 @@ html.mode-time.mode-story .zoombar { bottom: calc(var(--wb-h, 200px) + 96px + va
   .sheet-grip { display: block; width: 44px; height: 5px; border-radius: var(--r-xs); background: var(--line-strong); background-clip: content-box; padding: 8px 40px 6px; margin: 0 auto; box-sizing: content-box; cursor: ns-resize; touch-action: none; }
   .sheet-head { touch-action: none; }
   /* Panels that sit over the globe start lower, so the globe shows above them (the reader can drag them taller). */
-  .sheet[data-sheet='inside'], .sheet[data-sheet='deep'], .sheet[data-sheet='legacy'] { height: 56vh; }
+  .sheet[data-sheet='inside'], .sheet[data-sheet='deep'], .sheet[data-sheet='legacy'], .sheet[data-sheet='seasons'] { height: 56vh; }
   /* The height the reader dragged it to (the grip), kept for each panel. */
   .sheet.sized { height: var(--sheet-h); max-height: none; }
   .country-card { left: 8px; right: 8px; top: auto; bottom: calc(80px + var(--safe-b)); width: auto; max-height: 52vh; z-index: 3; }
@@ -1860,6 +1860,38 @@ html.dt-cosmos .brand-name { color: #f2f5fa; text-shadow: 0 1px 6px rgba(0,0,0,.
 .about .about-donate .sec-title { margin-top: var(--sp-2); }
 
 /* Tonight's sky (v0.49.0): the Moon now, where to look, the planets, what to point a telescope at, the dark hours. */
+/* How the seasons work (v0.81.0) */
+.seasons { display: flex; flex-direction: column; gap: var(--sp-2); }
+.seasons .ss-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.seasons .ss-when { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.seasons .ss-date { font-size: var(--fs-lg); font-weight: 750; }
+.seasons .ss-btns { display: flex; gap: 6px; flex-wrap: wrap; }
+.seasons .ss-chip { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: var(--r-pill); background: var(--chip); font-size: var(--fs-sm); font-weight: 650; }
+.seasons .ss-chip::before { content: ''; width: 10px; height: 10px; border-radius: 50%; background: var(--ss); }
+.seasons .ss-orbit { width: 100%; height: 200px; display: block; touch-action: none; cursor: grab; border-radius: var(--r-md); background: var(--chip); }
+.seasons .ss-range { width: 100%; margin: 2px 0; }
+.seasons .ss-hint { margin: 0; }
+.seasons .ss-play { display: flex; justify-content: flex-end; }
+.seasons .ss-speed { font: inherit; font-size: var(--fs-sm); color: var(--text); background: var(--chip); border: 1px solid var(--line); border-radius: var(--r-sm); padding: 4px 6px; }
+.seasons .ss-steps { display: flex; flex-direction: column; gap: 8px; padding: 10px 12px; border-radius: var(--r-md); border: 1px solid var(--line); background: var(--chip); }
+.seasons .ss-steps > .pill { align-self: stretch; }
+.seasons .ss-step-head { display: flex; flex-direction: column; gap: 2px; }
+.seasons .ss-step-head strong { font-size: var(--fs-md); }
+.seasons .ss-step-text { margin: 0; font-size: var(--fs-sm); line-height: 1.5; }
+.seasons .ss-step-nav { display: flex; justify-content: space-between; align-items: center; }
+.seasons .ss-tilt-title, .seasons .ss-place-title { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.seasons .ss-tilt-v { font-size: var(--fs-md); letter-spacing: 0; text-transform: none; color: var(--text); }
+.seasons .ss-tilt-note { margin: 0; }
+.seasons .ss-place-title .pill { text-transform: none; letter-spacing: 0; }
+.seasons .ss-place { display: flex; flex-direction: column; gap: 6px; }
+.seasons .ss-place-name { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.seasons .ss-band { font-size: var(--fs-xs); font-weight: 700; padding: 2px 8px; border-radius: var(--r-pill); background: var(--chip-on); color: var(--accent); }
+.seasons .ss-rows { display: grid; grid-template-columns: auto 1fr; gap: 3px 10px; margin: 0; font-size: var(--fs-sm); }
+.seasons .ss-rows dt { color: var(--muted); }
+.seasons .ss-rows dd { margin: 0; font-weight: 600; }
+.seasons .ss-sub { font-size: var(--fs-xs); font-weight: 750; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin-top: 4px; }
+.seasons .ss-chart { width: 100%; height: 130px; display: block; color: var(--text); }
+.seasons .ss-why { margin: 0; font-size: var(--fs-sm); line-height: 1.5; }
 .tonight { display: flex; flex-direction: column; gap: var(--sp-2); }
 .tonight .tn-place .chip-row { flex-wrap: wrap; }
 .tonight .tn-where { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
@@ -1869,7 +1901,7 @@ html.dt-cosmos .brand-name { color: #f2f5fa; text-shadow: 0 1px 6px rgba(0,0,0,.
 .tonight .tn-time-btns { display: inline-flex; align-items: center; gap: 6px; }
 .tonight .tn-date { font: inherit; font-size: var(--fs-sm); color: var(--text); background: var(--chip); border: 1px solid var(--line); border-radius: var(--r-sm); padding: 6px 8px; min-height: 36px; }
 .tonight .tn-bar { position: relative; height: 30px; border-radius: var(--r-sm); overflow: hidden; }
-#app .tonight canvas { position: static; inset: auto; }
+#app .tonight canvas, #app .seasons canvas { position: static; inset: auto; }
 #app .tonight .tn-bar-canvas { position: absolute; inset: 0; display: block; }
 .tonight .tn-range { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
 .tonight .tn-ticks { position: relative; height: 16px; font-size: var(--fs-xs); color: var(--muted); }

@@ -743,7 +743,27 @@ A backup made as Atlas Globe still opens.
   koi and bred fish** 67 varieties in 5 groups, from 48 countries in all; 286 of the 364 have a photo. Three new
   quizzes (Which pet breed is this?, Where is this pet breed from? and What kind of pet breed is it?), a Pin it pack
   of 221 pet breeds, and two guided tours: Cats, rabbits and small pets (17 stops, from Shillourokambos to Flanders)
-  and Pigeons, goldfish and genes (17 stops, from Jiahu to Hiroshima). How the seasons work comes next.
+  and Pigeons, goldfish and genes (17 stops, from Jiahu to Hiroshima).
+- **How the seasons work (Explore → How the seasons work, v0.81.0):** why there are seasons, and where each one is on
+  any day of the year. It starts with the whole globe and the Sun shining on it from beside it, half the Earth lit,
+  with the night drawn in, the equator, the tropics, the polar circles and the line where the Sun stands overhead that
+  day, and each half coloured by its season (spring, summer, autumn, winter; paler where the year barely changes), with
+  the midnight sun and the polar night named while they last. Above it, the Earth on its orbit seen from a little
+  above: its axis leaning 23.4° the same way all year, lit on the Sun's side, the equinoxes and solstices with their
+  dates, how far it is from the Sun and the nearest and farthest days (early January and early July: it isn't the
+  distance). Drag the Earth round its orbit or the slider through the year, or play the year at a day to a month a
+  second. Colour the globe by the season, by the sunshine (a day's sunshine against the place's yearly average, worked
+  out on the device) or by the temperature (this time of year against the year's average, from the NCEP/NCAR Reanalysis
+  1 monthly means of 1991–2020); draw the Sun beside the globe or where it is at that time of day. Change the tilt from
+  0° to 90°: with none, every day is an equinox and the seasons disappear; with a big one the tropics and polar circles
+  overlap. Zoom in anywhere and tap a place, or use your own location, for its season, the length of its day, sunrise
+  and sunset, how high the noon Sun climbs and the shadow of a 1 m stick, its sunshine and warmth against the year, its
+  daylight and monthly temperatures through the year, and why its seasons are as they are (the tropics, the middle
+  latitudes or beyond the polar circles, and whether the sea keeps them mild or the land makes them swing). Why are
+  there seasons? walks through it in nine steps: a tilted Earth, June, December, the equinoxes, it isn't the distance,
+  why the tropics barely change (Singapore's day goes from 12 h 3 min to 12 h 12 min), far from the sea, bigger swings
+  (Yakutsk, −39 °C to +19 °C), months of day and night near the poles (Longyearbyen) and no tilt, no seasons (Uranus,
+  tipped over at 98°). The globe's colours are also a filter, **Seasons** (Climate), with its own player.
 - **Deep time (Explore → Deep time, v0.45.0):** the Earth from its first days to today on one animated, interactive
   timeline, joined with the plate tectonics of Pangea to today. The continents move (the plate model back to a
   billion years ago, an impression before that), and the planet's look changes with time: a magma ocean, an orange
@@ -1520,10 +1540,10 @@ All data are pre-built and committed under `public/data/`; the scripts that buil
 Every source, library and font is in `public/data/credits/credits.json` (v0.47.0), in five languages, shown in About
 and credits; `scripts/test/credits.mjs` (in `check:data`) fails when a source named in a `SOURCES.md`, this README, a
 filter's credit line, an outside website the code calls, a library or a font is missing from it.
-Main sources: Natural Earth (public domain), NASA Blue Marble and GIBS, NOAA ETOPO1 and ERSST, ECMWF ERA-Interim,
-GPCP, Köppen–Geiger (Kottek/Rubel), GeoNames (CC BY 4.0), aourednik/historical-basemaps (GPL-3.0),
-Merdith et al. 2021 plate model (CC BY 4.0), PB2002 plates (ODC-By), CIA World Factbook, World Bank,
-Our World in Data (CC BY 4.0), mledoze/countries (ODbL), Unicode CLDR, flag-icons (MIT).
+Main sources: Natural Earth (public domain), NASA Blue Marble and GIBS, NOAA ETOPO1 and ERSST, NCEP/NCAR Reanalysis 1,
+ECMWF ERA-Interim, GPCP, Köppen–Geiger (Kottek/Rubel), GeoNames (CC BY 4.0), aourednik/historical-basemaps (GPL-3.0),
+Merdith et al. 2021 plate model (CC BY 4.0), PB2002 plates (ODC-By), CIA World Factbook, World Bank, Our World in Data
+(CC BY 4.0), mledoze/countries (ODbL), Unicode CLDR, flag-icons (MIT).
 
 **Western Sahara** (v0.43.6) is drawn whole. Natural Earth (since v5) puts the part Morocco administers, west of the
 sand wall, inside Morocco and keeps only the strip east of it as Western Sahara. `scripts/data/build-base.mjs` cuts
@@ -1784,6 +1804,9 @@ are worked out with astronomy-engine (Don Cross, MIT). The asteroids passing clo
 from 1900 to 2200, come from NASA JPL's Small-Body Database Close-Approach Data and Horizons (public domain,
 `scripts/data/sky/build-neo.mjs`); the light pollution map
 is worked out from GeoNames' towns and Natural Earth's countries (`scripts/data/rasters/build_lightpollution.py`).
+How the seasons work's monthly temperatures are the NCEP/NCAR Reanalysis 1 means of 1991–2020 (Kalnay et al. 1996,
+NOAA PSL, public domain; `scripts/data/rasters/build_seasons.py`); the Sun's place, the length of the day and the
+sunshine are worked out on the device.
 The samples for "Your data" are Our World in Data's life expectancy (CC BY 4.0) and tables made from the app's own
 cities and World Heritage list (`scripts/data/samples/`, `public/data/samples/SOURCES.md`).
 The script samples use subsets of the Noto fonts (SIL Open Font License 1.1) and, for rare Chinese characters,

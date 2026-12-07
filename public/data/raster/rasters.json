@@ -199,5 +199,23 @@
   "note": "Modelled sky glow (Walker's law, fitted to reference skies within about 0.4 mag rms), not satellite data: scripts/data/rasters/build_lightpollution.py.",
   "bytes": 369473,
   "mode": "L"
+ },
+ "seasons-temp.png": {
+  "path": "data/raster/seasons-temp.png",
+  "width": 144,
+  "height": 876,
+  "encoding": "gray-linear",
+  "min": -64.0,
+  "max": 44.0,
+  "units": "°C",
+  "decode": "T = min + (v-1)/254 * (max - min); 12 months stacked, January on top, each 144 x 73",
+  "grid": "native 2.5°: rows are latitudes 90 to -90 (pixel centres, poles included), columns longitudes -180 to 177.5",
+  "period": "1991-2020 long-term monthly means (a WMO 30-year normal)",
+  "method": "NCEP/NCAR Reanalysis 1 air temperature at sigma 0.995, its native grid re-ordered to start at -180; the yearly swing (warmest month minus coldest) runs from 0.3 to 53.6 °C",
+  "source": "NOAA PSL, NCEP/NCAR Reanalysis 1, file air.sig995.mon.ltm.1991-2020.nc (downloads.psl.noaa.gov/Datasets/ncep.reanalysis.derived/surface/)",
+  "license": "NOAA data, free to use without restriction; NOAA PSL asks for the credit below",
+  "attribution": "NCEP-NCAR Reanalysis 1 data provided by the NOAA PSL, Boulder, Colorado, USA, from their website at https://psl.noaa.gov (Kalnay et al., 1996)",
+  "bytes": 45837,
+  "mode": "L"
  }
 }

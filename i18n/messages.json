@@ -1,6 +1,6 @@
 {
  "about": "The app's texts, by their English (scripts/i18n/extract.mjs). A language file, public/data/i18n/<lang>.json, maps each \"en\" (or \"key\", for a text with a context: the same English with another meaning) to its translation; \"es\" is the Spanish, for reference.",
- "count": 7643,
+ "count": 7751,
  "messages": [
   {
    "en": " (below sea level)",
@@ -66,6 +66,13 @@
    ]
   },
   {
+   "en": "(Sun time)",
+   "es": "(hora solar)",
+   "where": [
+    "src/seasons/panel.ts:310"
+   ]
+  },
+  {
    "en": "(but so few molecules that it would feel freezing)",
    "es": "(pero con tan pocas moléculas que se sentiría helado)",
    "where": [
@@ -124,6 +131,13 @@
    ]
   },
   {
+   "en": "0 h (the Sun never rises)",
+   "es": "0 h (el sol no sale)",
+   "where": [
+    "src/seasons/layer.ts:371"
+   ]
+  },
+  {
    "en": "0–35 km deep",
    "es": "0–35 km de profundidad",
    "where": [
@@ -149,6 +163,14 @@
    "es": "1 país en medio",
    "where": [
     "src/play/hop.ts:369"
+   ]
+  },
+  {
+   "en": "1 day a second",
+   "es": "1 día por segundo",
+   "where": [
+    "src/seasons/layer.ts:330",
+    "src/seasons/panel.ts:175"
    ]
   },
   {
@@ -180,6 +202,14 @@
    "es": "1 min/s",
    "where": [
     "src/sky/sky.ts:24"
+   ]
+  },
+  {
+   "en": "1 month a second",
+   "es": "1 mes por segundo",
+   "where": [
+    "src/seasons/layer.ts:330",
+    "src/seasons/panel.ts:175"
    ]
   },
   {
@@ -476,6 +506,13 @@
    "es": "Dobson de 200 mm (f/6)",
    "where": [
     "src/sky/scope-store.ts:24"
+   ]
+  },
+  {
+   "en": "24 h (the Sun never sets)",
+   "es": "24 h (el sol no se pone)",
+   "where": [
+    "src/seasons/layer.ts:370"
    ]
   },
   {
@@ -916,6 +953,13 @@
    ]
   },
   {
+   "en": "A big tilt: the tropics and the polar circles overlap, and almost everywhere has both a midnight sun and a polar night.",
+   "es": "Una gran inclinación: los trópicos y los círculos polares se superponen, y casi todo el mundo tiene sol de medianoche y noche polar.",
+   "where": [
+    "src/seasons/panel.ts:274"
+   ]
+  },
+  {
    "en": "A bit of everything",
    "es": "Un poco de todo",
    "where": [
@@ -1144,6 +1188,13 @@
    "es": "Un itinerario día por día, en el orden de las ciudades (ajústalo si conviene otro), con los lugares de cada día agrupados por cercanía.",
    "where": [
     "src/guide/export.ts:65"
+   ]
+  },
+  {
+   "en": "A day’s sunshine against the place’s yearly average. Near the equator it hardly changes; near the poles it swings from none to more than at the equator.",
+   "es": "El sol de un día frente a la media anual del lugar. Cerca del ecuador apenas cambia; cerca de los polos pasa de nada a más que en el ecuador.",
+   "where": [
+    "src/seasons/layer.ts:336"
    ]
   },
   {
@@ -1637,7 +1688,7 @@
    "en": "A new region to fill in today",
    "es": "Una nueva región para colorear hoy",
    "where": [
-    "src/features.ts:195"
+    "src/features.ts:198"
    ]
   },
   {
@@ -1736,6 +1787,13 @@
    "es": "Un alfiler bajo el mar: ¿es la fosa de las Marianas, la dorsal mesoatlántica o la cadena Hawái-Emperador?",
    "where": [
     "src/learn/learn.ts:505"
+   ]
+  },
+  {
+   "en": "A place",
+   "es": "Un lugar",
+   "where": [
+    "src/seasons/panel.ts:219"
    ]
   },
   {
@@ -2115,6 +2173,13 @@
    "es": "Empate con los {0} de tu amigo.",
    "where": [
     "src/play/hop.ts:451"
+   ]
+  },
+  {
+   "en": "A tilted Earth",
+   "es": "Una Tierra inclinada",
+   "where": [
+    "src/seasons/steps.ts:23"
    ]
   },
   {
@@ -2915,8 +2980,8 @@
    "es": "Complementos",
    "where": [
     "src/addons/panel.ts:68",
-    "src/features.ts:267",
-    "src/features.ts:268",
+    "src/features.ts:270",
+    "src/features.ts:271",
     "src/ui/filters.ts:19"
    ]
   },
@@ -3500,7 +3565,7 @@
    "en": "All of time since the Big Bang in one year: where today falls",
    "es": "Todo el tiempo desde el Big Bang en un año: dónde cae hoy",
    "where": [
-    "src/features.ts:244"
+    "src/features.ts:247"
    ]
   },
   {
@@ -4272,7 +4337,8 @@
    "en": "Antarctic Circle",
    "es": "Círculo polar antártico",
    "where": [
-    "src/layers/packs/coords.ts:18"
+    "src/layers/packs/coords.ts:18",
+    "src/seasons/layer.ts:186"
    ]
   },
   {
@@ -4645,7 +4711,8 @@
    "en": "Arctic Circle",
    "es": "Círculo polar ártico",
    "where": [
-    "src/layers/packs/coords.ts:17"
+    "src/layers/packs/coords.ts:17",
+    "src/seasons/layer.ts:185"
    ]
   },
   {
@@ -4706,6 +4773,20 @@
    "es": "Hacia el 1250 a. C., los reyes Shang hacían preguntas a sus antepasados en huesos de buey y caparazones de tortuga. Estos huesos oraculares son la escritura china más antigua, y sus signos son los antepasados de los caracteres actuales.",
    "where": [
     "src/learn/tours.ts:598"
+   ]
+  },
+  {
+   "en": "Around 20 March and 22 or 23 September neither half leans towards the Sun. It stands overhead at the equator, the line between day and night runs from pole to pole, and day and night last about 12 hours everywhere. Spring begins in one half of the world and autumn in the other.",
+   "es": "Hacia el 20 de marzo y el 22 o 23 de septiembre ninguna mitad se inclina hacia el sol. El sol queda en el cénit sobre el ecuador, la línea entre el día y la noche va de polo a polo, y el día y la noche duran unas 12 horas en todas partes. En una mitad del mundo empieza la primavera y en la otra, el otoño.",
+   "where": [
+    "src/seasons/steps.ts:48"
+   ]
+  },
+  {
+   "en": "Around 21 June the north leans towards the Sun. The Sun stands overhead on the Tropic of Cancer, and the north gets long days and a high noon Sun: summer. Beyond the Arctic Circle the Sun does not set at all. The south gets short days and a low Sun: winter.",
+   "es": "Hacia el 21 de junio el norte se inclina hacia el sol. El sol queda en el cénit sobre el trópico de Cáncer, y el norte tiene días largos y un sol alto al mediodía: es verano. Más allá del círculo polar ártico el sol no se pone. El sur tiene días cortos y un sol bajo: es invierno.",
+   "where": [
+    "src/seasons/steps.ts:32"
    ]
   },
   {
@@ -4929,6 +5010,13 @@
    "es": "Con el deshielo, la mayor pradera alpina de Europa, el Alpe di Siusi, se llena de gencianas, orquídeas y rosas alpinas.",
    "where": [
     "src/learn/tours.ts:1098"
+   ]
+  },
+  {
+   "en": "As usual",
+   "es": "Como de costumbre",
+   "where": [
+    "src/seasons/layer.ts:336"
    ]
   },
   {
@@ -5302,6 +5390,13 @@
    ]
   },
   {
+   "en": "At the time of day",
+   "es": "A la hora del día",
+   "where": [
+    "src/seasons/panel.ts:195"
+   ]
+  },
+  {
    "en": "At the top of the group",
    "es": "A la cabeza del grupo",
    "where": [
@@ -5619,6 +5714,7 @@
     "src/app/i18n.ts:37",
     "src/deeptime/deeptime.ts:1199",
     "src/legacy/legacy.ts:231",
+    "src/seasons/panel.ts:234",
     "src/ui/welcome.ts:83"
    ]
   },
@@ -6343,6 +6439,13 @@
    ]
   },
   {
+   "en": "Beside the globe",
+   "es": "Junto al globo",
+   "where": [
+    "src/seasons/panel.ts:195"
+   ]
+  },
+  {
    "en": "Besieged by the Prussians, Paris sent pigeons out by balloon to fly messages back in. René Dagron shrank thousands of letters onto tiny films that one pigeon could carry.",
    "es": "Sitiada por los prusianos, París sacaba palomas en globo para que volvieran con mensajes. René Dagron redujo miles de cartas a películas diminutas que una sola paloma podía llevar.",
    "where": [
@@ -6512,6 +6615,13 @@
    ]
   },
   {
+   "en": "Between the tropics the noon Sun is high all year (it passes overhead twice a year) and the day stays close to 12 hours, so the sunshine barely changes. The seasons are wet and dry, set by where the tropical rain belt is, not warm and cold.",
+   "es": "Entre los trópicos el sol del mediodía está alto todo el año (pasa por el cénit dos veces al año) y el día dura casi 12 horas, así que la luz del sol apenas cambia. Las estaciones son de lluvias y de secas, según dónde esté el cinturón de lluvias tropicales, no de calor y de frío.",
+   "where": [
+    "src/seasons/panel.ts:339"
+   ]
+  },
+  {
    "en": "Beyond Earth",
    "es": "Más allá de la Tierra",
    "where": [
@@ -6531,6 +6641,20 @@
    "es": "Más allá del aire: el escudo magnético",
    "where": [
     "src/air/sky.ts:217"
+   ]
+  },
+  {
+   "en": "Beyond the polar circle the Sun stays up for whole days in summer and stays down for whole days in winter: the biggest change in sunshine on Earth.",
+   "es": "Más allá del círculo polar el sol no se pone durante días enteros en verano y no sale durante días enteros en invierno: el mayor cambio de luz solar de la Tierra.",
+   "where": [
+    "src/seasons/panel.ts:340"
+   ]
+  },
+  {
+   "en": "Beyond the polar circles the Sun stays up for weeks in summer and below the horizon for weeks in winter. In Longyearbyen, on Svalbard, it does not rise from late October to mid-February, and does not set from about 20 April to 23 August. At the poles themselves the year is one long day and one long night.",
+   "es": "Más allá de los círculos polares el sol no se pone durante semanas en verano y no sale durante semanas en invierno. En Longyearbyen, en Svalbard, no sale desde fines de octubre hasta mediados de febrero, y no se pone desde el 20 de abril hasta el 23 de agosto, más o menos. En los polos mismos, el año es un largo día y una larga noche.",
+   "where": [
+    "src/seasons/steps.ts:83"
    ]
   },
   {
@@ -7487,6 +7611,13 @@
    "es": "Junto al río Ohio",
    "where": [
     "src/learn/tours.ts:696"
+   ]
+  },
+  {
+   "en": "By the sky: from equinox to solstice. Paler where the year barely changes.",
+   "es": "Según el cielo: de equinoccio a solsticio. Más pálido donde el año apenas cambia.",
+   "where": [
+    "src/seasons/layer.ts:344"
    ]
   },
   {
@@ -8927,7 +9058,8 @@
    "where": [
     "src/layers/packs/companies.ts:107",
     "src/layers/packs/green.ts:525",
-    "src/layers/packs/heritage.ts:188"
+    "src/layers/packs/heritage.ts:188",
+    "src/seasons/layer.ts:280"
    ]
   },
   {
@@ -8941,7 +9073,14 @@
    "en": "Colour in the world, country by country",
    "es": "Colorea el mundo, país por país",
    "where": [
-    "src/features.ts:130"
+    "src/features.ts:133"
+   ]
+  },
+  {
+   "en": "Colour the globe by",
+   "es": "Colorear el globo según",
+   "where": [
+    "src/seasons/panel.ts:215"
    ]
   },
   {
@@ -9626,6 +9765,7 @@
    "where": [
     "src/green/finder.ts:91",
     "src/legacy/legacy.ts:174",
+    "src/seasons/panel.ts:123",
     "src/sky/tonight.ts:166",
     "src/wild/finder.ts:141"
    ]
@@ -9763,8 +9903,8 @@
    "en": "Country of the day",
    "es": "País del día",
    "where": [
-    "src/features.ts:159",
-    "src/features.ts:198",
+    "src/features.ts:162",
+    "src/features.ts:201",
     "src/fill/states.ts:313",
     "src/fill/states.ts:553"
    ]
@@ -10306,8 +10446,8 @@
    "en": "Daily challenge",
    "es": "Reto del día",
    "where": [
-    "src/features.ts:183",
-    "src/features.ts:185",
+    "src/features.ts:186",
+    "src/features.ts:188",
     "src/learn/learn.ts:569",
     "src/learn/learn.ts:592",
     "src/learn/learn.ts:594"
@@ -10542,6 +10682,13 @@
    ]
   },
   {
+   "en": "Day of the year",
+   "es": "Día del año",
+   "where": [
+    "src/seasons/panel.ts:182"
+   ]
+  },
+  {
    "en": "Day trips",
    "es": "Excursiones",
    "where": [
@@ -10559,7 +10706,17 @@
    "en": "Daylight",
    "es": "Luz del día",
    "where": [
+    "src/seasons/layer.ts:359",
+    "src/seasons/panel.ts:309",
+    "src/seasons/panel.ts:317",
     "src/sky/sky.ts:352"
+   ]
+  },
+  {
+   "en": "Daylight and temperature through the year",
+   "es": "Luz del día y temperatura a lo largo del año",
+   "where": [
+    "src/seasons/panel.ts:322"
    ]
   },
   {
@@ -10658,6 +10815,7 @@
    "en": "December solstice",
    "es": "Solsticio de diciembre",
    "where": [
+    "src/seasons/orbit.ts:92",
     "src/sky/scope-extras.ts:96"
    ]
   },
@@ -10666,6 +10824,13 @@
    "es": "Diciembre · el árbol de Navidad de Nueva Zelanda",
    "where": [
     "src/learn/tours.ts:1104"
+   ]
+  },
+  {
+   "en": "December: the south’s turn",
+   "es": "Diciembre: le toca al sur",
+   "where": [
+    "src/seasons/steps.ts:39"
    ]
   },
   {
@@ -11456,6 +11621,13 @@
    ]
   },
   {
+   "en": "Drag the Earth round its orbit, or the slider through the year. Tap anywhere on the globe to see its seasons.",
+   "es": "Arrastra la Tierra por su órbita, o el control a lo largo del año. Toca cualquier lugar del globo para ver sus estaciones.",
+   "where": [
+    "src/seasons/panel.ts:212"
+   ]
+  },
+  {
    "en": "Drag the sky to look around it.",
    "es": "Arrastra el cielo para mirar alrededor.",
    "where": [
@@ -11643,9 +11815,9 @@
    "where": [
     "src/earth/inside.ts:263",
     "src/layers/packs/coords.ts:60",
+    "src/seasons/panel.ts:114",
     "src/sky/scope-views.ts:46",
-    "src/sky/sky.ts:42",
-    "src/sky/tonight.ts:68"
+    "src/sky/sky.ts:42"
    ]
   },
   {
@@ -12128,7 +12300,7 @@
    "en": "Eight questions, the same for everyone today",
    "es": "Ocho preguntas, las mismas para todos hoy",
    "where": [
-    "src/features.ts:185",
+    "src/features.ts:188",
     "src/learn/learn.ts:572",
     "src/learn/learn.ts:593"
    ]
@@ -12405,7 +12577,8 @@
    "en": "Equator",
    "es": "Ecuador",
    "where": [
-    "src/layers/packs/coords.ts:14"
+    "src/layers/packs/coords.ts:14",
+    "src/seasons/layer.ts:179"
    ]
   },
   {
@@ -12441,6 +12614,13 @@
    "es": "Equidistante",
    "where": [
     "src/app/i18n.ts:159"
+   ]
+  },
+  {
+   "en": "Equinox",
+   "es": "Equinoccio",
+   "where": [
+    "src/seasons/panel.ts:45"
    ]
   },
   {
@@ -13278,6 +13458,20 @@
    ]
   },
   {
+   "en": "Far from the sea, bigger swings",
+   "es": "Lejos del mar, cambios más grandes",
+   "where": [
+    "src/seasons/steps.ts:73"
+   ]
+  },
+  {
+   "en": "Far from the sea, it swings more than most places this far from the equator: land heats up and cools down fast.",
+   "es": "Lejos del mar, aquí cambia más que en la mayoría de los lugares a esta distancia del ecuador: la tierra se calienta y se enfría rápido.",
+   "where": [
+    "src/seasons/panel.ts:349"
+   ]
+  },
+  {
    "en": "Farm animals: where each breed began",
    "es": "Animales de granja: dónde empezó cada raza",
    "where": [
@@ -13553,7 +13747,7 @@
    "es": "Llena el mapa",
    "where": [
     "src/addons/panel.ts:218",
-    "src/features.ts:130",
+    "src/features.ts:133",
     "src/fill/fill.ts:131",
     "src/fill/fill.ts:745",
     "src/fill/fill.ts:899"
@@ -13572,7 +13766,7 @@
    "en": "Fill the map: the region of the day",
    "es": "Llena el mapa: la región del día",
    "where": [
-    "src/features.ts:195"
+    "src/features.ts:198"
    ]
   },
   {
@@ -13601,7 +13795,7 @@
    "en": "Fill the states: the country of the day",
    "es": "Llena los estados: el país del día",
    "where": [
-    "src/features.ts:200"
+    "src/features.ts:203"
    ]
   },
   {
@@ -16268,6 +16462,13 @@
    ]
   },
   {
+   "en": "Half a year later the Earth is on the other side of the Sun, still leaning the same way, so now the south leans in. It is summer in Sydney, Buenos Aires and Cape Town, and winter in Europe, North America and most of Asia. At the North Pole it is night all day.",
+   "es": "Medio año después la Tierra está del otro lado del sol, inclinada hacia el mismo lado, así que ahora es el sur el que se inclina hacia el sol. Es verano en Sídney, Buenos Aires y Ciudad del Cabo, e invierno en Europa, América del Norte y casi toda Asia. En el polo norte es de noche todo el día.",
+   "where": [
+    "src/seasons/steps.ts:40"
+   ]
+  },
+  {
    "en": "Half protected",
    "es": "Protegida en la mitad",
    "where": [
@@ -16388,6 +16589,13 @@
    "es": "Difícil: las siluetas están giradas",
    "where": [
     "src/play/menu.ts:176"
+   ]
+  },
+  {
+   "en": "Hardly any change",
+   "es": "Casi sin cambios",
+   "where": [
+    "src/seasons/layer.ts:220"
    ]
   },
   {
@@ -17359,6 +17567,17 @@
    "es": "Cuánto está protegida",
    "where": [
     "src/layers/packs/green.ts:528"
+   ]
+  },
+  {
+   "en": "How the seasons work",
+   "es": "Cómo funcionan las estaciones",
+   "where": [
+    "src/seasons/layer.ts:333",
+    "src/seasons/panel.ts:37",
+    "src/seasons/panel.ts:45",
+    "src/seasons/panel.ts:49",
+    "src/seasons/panel.ts:62"
    ]
   },
   {
@@ -18519,6 +18738,20 @@
    ]
   },
   {
+   "en": "In the middle latitudes the tilt makes the seasons: in December the south leans towards the Sun, so the days are long and the Sun high (summer); in June it leans away (winter).",
+   "es": "En las latitudes medias la inclinación hace las estaciones: en diciembre el sur se inclina hacia el sol, así que los días son largos y el sol está alto (verano); en junio se aleja (invierno).",
+   "where": [
+    "src/seasons/panel.ts:343"
+   ]
+  },
+  {
+   "en": "In the middle latitudes the tilt makes the seasons: in June the north leans towards the Sun, so the days are long and the Sun high (summer); in December it leans away (winter).",
+   "es": "En las latitudes medias la inclinación hace las estaciones: en junio el norte se inclina hacia el sol, así que los días son largos y el sol está alto (verano); en diciembre se aleja (invierno).",
+   "where": [
+    "src/seasons/panel.ts:342"
+   ]
+  },
+  {
    "en": "In the monasteries and towns of northern France, players hit a ball with the palm of the hand: the jeu de paume. Rackets came later, and the game became real tennis, the ancestor of lawn tennis.",
    "es": "En los monasterios y las ciudades del norte de Francia se golpeaba la pelota con la palma de la mano: el jeu de paume. Las raquetas llegaron después, y el juego se convirtió en el tenis real, el antepasado del tenis sobre césped.",
    "where": [
@@ -19378,6 +19611,13 @@
    ]
   },
   {
+   "en": "It isn’t the distance",
+   "es": "No es la distancia",
+   "where": [
+    "src/seasons/steps.ts:55"
+   ]
+  },
+  {
    "en": "It lies apart from the rest.",
    "es": "Está apartado del resto.",
    "where": [
@@ -19876,6 +20116,7 @@
    "en": "June solstice",
    "es": "Solsticio de junio",
    "where": [
+    "src/seasons/orbit.ts:91",
     "src/sky/scope-extras.ts:96"
    ]
   },
@@ -19884,6 +20125,13 @@
    "es": "Junio · las praderas alpinas de las Dolomitas",
    "where": [
     "src/learn/tours.ts:1098"
+   ]
+  },
+  {
+   "en": "June: the north leans in",
+   "es": "Junio: el norte se inclina hacia el sol",
+   "where": [
+    "src/seasons/steps.ts:31"
    ]
   },
   {
@@ -20981,7 +21229,7 @@
    "en": "Legacy of the day",
    "es": "Legado del día",
    "where": [
-    "src/features.ts:252"
+    "src/features.ts:255"
    ]
   },
   {
@@ -21088,6 +21336,13 @@
    "es": "Menos",
    "where": [
     "src/legacy/legacy.ts:391"
+   ]
+  },
+  {
+   "en": "Less sun",
+   "es": "Menos sol",
+   "where": [
+    "src/seasons/layer.ts:336"
    ]
   },
   {
@@ -21924,6 +22179,13 @@
    ]
   },
   {
+   "en": "Longyearbyen, Svalbard",
+   "es": "Longyearbyen, Svalbard",
+   "where": [
+    "src/seasons/steps.ts:81"
+   ]
+  },
+  {
    "en": "Look",
    "es": "Mira",
    "where": [
@@ -22678,8 +22940,8 @@
    "en": "Map games",
    "es": "Juegos en el mapa",
    "where": [
-    "src/features.ts:208",
-    "src/features.ts:210",
+    "src/features.ts:211",
+    "src/features.ts:213",
     "src/learn/progress.ts:379",
     "src/play/hop.ts:88",
     "src/play/menu.ts:86"
@@ -22768,6 +23030,7 @@
    "en": "March equinox",
    "es": "Equinoccio de marzo",
    "where": [
+    "src/seasons/orbit.ts:91",
     "src/sky/scope-extras.ts:96"
    ]
   },
@@ -22927,8 +23190,8 @@
    "es": "Domina el mundo",
    "where": [
     "src/addons/panel.ts:219",
-    "src/features.ts:145",
     "src/features.ts:148",
+    "src/features.ts:151",
     "src/fill/fill.ts:831",
     "src/learn/learn.ts:580"
    ]
@@ -23598,10 +23861,25 @@
    ]
   },
   {
+   "en": "Middle latitudes",
+   "es": "Latitudes medias",
+   "where": [
+    "src/seasons/panel.ts:356"
+   ]
+  },
+  {
    "en": "Midnight",
    "es": "La medianoche",
    "where": [
     "src/play/rounds.ts:400"
+   ]
+  },
+  {
+   "en": "Midnight sun",
+   "es": "Sol de medianoche",
+   "where": [
+    "src/seasons/layer.ts:202",
+    "src/seasons/panel.ts:45"
    ]
   },
   {
@@ -23932,6 +24210,13 @@
    ]
   },
   {
+   "en": "Monthly temperature",
+   "es": "Temperatura mensual",
+   "where": [
+    "src/seasons/panel.ts:319"
+   ]
+  },
+  {
    "en": "Montreal, 1875",
    "es": "Montreal, 1875",
    "where": [
@@ -24041,6 +24326,13 @@
    "where": [
     "src/master/master.ts:1187",
     "src/master/master.ts:1326"
+   ]
+  },
+  {
+   "en": "More sun",
+   "es": "Más sol",
+   "where": [
+    "src/seasons/layer.ts:336"
    ]
   },
   {
@@ -24529,9 +24821,9 @@
    "where": [
     "src/earth/inside.ts:263",
     "src/layers/packs/coords.ts:57",
-    "src/sky/scope-views.ts:46",
-    "src/sky/sky.ts:42",
-    "src/sky/tonight.ts:68"
+    "src/seasons/layer.ts:192",
+    "src/seasons/orbit.ts:143",
+    "src/seasons/panel.ts:114"
    ]
   },
   {
@@ -25051,10 +25343,24 @@
    ]
   },
   {
+   "en": "Near the equator the noon Sun is high all year and the day always lasts about 12 hours: in Singapore, from 12 h 3 min to 12 h 12 min. So the sunshine hardly changes, and neither does the warmth, which stays within about 2 °C. The seasons here are wet and dry, brought by the rains, not warm and cold.",
+   "es": "Cerca del ecuador el sol del mediodía está alto todo el año y el día dura siempre unas 12 horas: en Singapur, entre 12 h 3 min y 12 h 12 min. Así, la luz del sol casi no cambia, y el calor tampoco: varía unos 2 °C. Aquí las estaciones son de lluvias y de secas, no de calor y de frío.",
+   "where": [
+    "src/seasons/steps.ts:65"
+   ]
+  },
+  {
    "en": "Near the poles on dark, clear nights, strongest a few days after a storm on the Sun. The map shows where it is glowing now and where you could see it.",
    "es": "Cerca de los polos en noches oscuras y despejadas, más fuertes unos días después de una tormenta en el Sol. El mapa muestra dónde brilla ahora y desde dónde se vería.",
    "where": [
     "src/air/sky.ts:71"
+   ]
+  },
+  {
+   "en": "Near the poles: months of day, months of night",
+   "es": "Cerca de los polos: meses de día y meses de noche",
+   "where": [
+    "src/seasons/steps.ts:82"
    ]
   },
   {
@@ -25111,6 +25417,13 @@
    "es": "Estrellas cercanas",
    "where": [
     "src/sky/galaxy.ts:29"
+   ]
+  },
+  {
+   "en": "Nearest {0}, farthest {1}",
+   "es": "Más cerca el {0}, más lejos el {1}",
+   "where": [
+    "src/seasons/orbit.ts:52"
    ]
   },
   {
@@ -25332,7 +25645,7 @@
    "en": "New achievement",
    "es": "Nuevo logro",
    "where": [
-    "src/features.ts:266"
+    "src/features.ts:269"
    ]
   },
   {
@@ -25946,6 +26259,13 @@
    ]
   },
   {
+   "en": "No tilt: the Sun always over the equator, 12 hours of day everywhere, no seasons.",
+   "es": "Sin inclinación: el sol siempre sobre el ecuador, 12 horas de día en todas partes y sin estaciones.",
+   "where": [
+    "src/seasons/panel.ts:273"
+   ]
+  },
+  {
    "en": "No tour found here; try another place.",
    "es": "No hay vuelta aquí; prueba otro lugar.",
    "where": [
@@ -26124,6 +26444,22 @@
    ]
   },
   {
+   "en": "Noon Sun",
+   "es": "Sol del mediodía",
+   "where": [
+    "src/seasons/layer.ts:360",
+    "src/seasons/panel.ts:311",
+    "src/seasons/panel.ts:318"
+   ]
+  },
+  {
+   "en": "Noon shadow of a 1 m stick",
+   "es": "Sombra de un palo de 1 m al mediodía",
+   "where": [
+    "src/seasons/panel.ts:312"
+   ]
+  },
+  {
    "en": "Normal",
    "es": "Normal",
    "where": [
@@ -26196,6 +26532,14 @@
    "es": "Norte o Centroamérica",
    "where": [
     "src/play/outline.ts:23"
+   ]
+  },
+  {
+   "en": "North: {0}",
+   "es": "Norte: {0}",
+   "where": [
+    "src/seasons/layer.ts:346",
+    "src/seasons/panel.ts:262"
    ]
   },
   {
@@ -27391,7 +27735,7 @@
    "es": "Tal día como hoy",
    "where": [
     "src/addons/learn.ts:140",
-    "src/features.ts:176",
+    "src/features.ts:179",
     "src/learn/learn.ts:361",
     "src/learn/learn.ts:3113"
    ]
@@ -28146,6 +28490,13 @@
    ]
   },
   {
+   "en": "Over the year",
+   "es": "A lo largo del año",
+   "where": [
+    "src/seasons/panel.ts:326"
+   ]
+  },
+  {
    "en": "Overseas regions count (French Guiana, Ceuta and Melilla)",
    "es": "Cuentan las regiones de ultramar (Guayana Francesa, Ceuta y Melilla)",
    "where": [
@@ -28634,8 +28985,8 @@
     "src/addons/player.ts:590",
     "src/learn/learn.ts:2929",
     "src/master/master.ts:920",
-    "src/space/around.ts:1261",
-    "src/then/machine.ts:795"
+    "src/seasons/panel.ts:266",
+    "src/space/around.ts:1261"
    ]
   },
   {
@@ -29726,6 +30077,14 @@
    ]
   },
   {
+   "en": "Play the year",
+   "es": "Reproducir el año",
+   "where": [
+    "src/seasons/panel.ts:170",
+    "src/seasons/panel.ts:266"
+   ]
+  },
+  {
    "en": "Play through the stops",
    "es": "Recorrer las paradas",
    "where": [
@@ -29845,7 +30204,8 @@
    "en": "Polar",
    "es": "Polar",
    "where": [
-    "src/layers/packs/climate.ts:50"
+    "src/layers/packs/climate.ts:50",
+    "src/seasons/panel.ts:356"
    ]
   },
   {
@@ -29856,10 +30216,39 @@
    ]
   },
   {
+   "en": "Polar circle, {0} N",
+   "es": "Círculo polar, {0} N",
+   "where": [
+    "src/seasons/layer.ts:185"
+   ]
+  },
+  {
+   "en": "Polar circle, {0} S",
+   "es": "Círculo polar, {0} S",
+   "where": [
+    "src/seasons/layer.ts:186"
+   ]
+  },
+  {
    "en": "Polar circles: 66.6° N and S, with days without night",
    "es": "Círculos polares: 66,6° N y S, con días sin noche",
    "where": [
     "src/layers/packs/coords.ts:208"
+   ]
+  },
+  {
+   "en": "Polar circles: a day without night",
+   "es": "Círculos polares: un día sin noche",
+   "where": [
+    "src/seasons/layer.ts:349"
+   ]
+  },
+  {
+   "en": "Polar night",
+   "es": "Noche polar",
+   "where": [
+    "src/seasons/layer.ts:203",
+    "src/seasons/panel.ts:45"
    ]
   },
   {
@@ -30259,9 +30648,9 @@
    "en": "Put it on the map",
    "es": "Ponlo en el mapa",
    "where": [
-    "src/features.ts:131",
-    "src/features.ts:164",
-    "src/features.ts:203",
+    "src/features.ts:134",
+    "src/features.ts:167",
+    "src/features.ts:206",
     "src/onmap/onmap.ts:82",
     "src/onmap/onmap.ts:382"
    ]
@@ -30278,7 +30667,7 @@
    "en": "Put it on the map: today",
    "es": "Ponlo en el mapa: hoy",
    "where": [
-    "src/features.ts:205",
+    "src/features.ts:208",
     "src/onmap/onmap.ts:649"
    ]
   },
@@ -30821,8 +31210,8 @@
    "en": "Region of the day",
    "es": "Región del día",
    "where": [
-    "src/features.ts:153",
-    "src/features.ts:193",
+    "src/features.ts:156",
+    "src/features.ts:196",
     "src/fill/fill.ts:490",
     "src/fill/fill.ts:883"
    ]
@@ -30920,42 +31309,42 @@
    "en": "Remind me of Put it on the map’s puzzle",
    "es": "Recuérdame el reto de Ponlo en el mapa",
    "where": [
-    "src/features.ts:204"
+    "src/features.ts:207"
    ]
   },
   {
    "en": "Remind me of the Daily challenge",
    "es": "Recuérdame el Reto del día",
    "where": [
-    "src/features.ts:184"
+    "src/features.ts:187"
    ]
   },
   {
    "en": "Remind me of the country of the day",
    "es": "Recuérdame el país del día",
    "where": [
-    "src/features.ts:199"
+    "src/features.ts:202"
    ]
   },
   {
    "en": "Remind me of the map games’ puzzles",
    "es": "Recuérdame los retos de los juegos en el mapa",
    "where": [
-    "src/features.ts:209"
+    "src/features.ts:212"
    ]
   },
   {
    "en": "Remind me of the region of the day",
    "es": "Recuérdame la región del día",
    "where": [
-    "src/features.ts:194"
+    "src/features.ts:197"
    ]
   },
   {
    "en": "Remind me to practise {0}",
    "es": "Recuérdame practicar {0}",
    "where": [
-    "src/features.ts:189"
+    "src/features.ts:192"
    ]
   },
   {
@@ -30971,7 +31360,7 @@
    "en": "Reminders",
    "es": "Recordatorios",
    "where": [
-    "src/features.ts:181",
+    "src/features.ts:184",
     "src/today/reminders.ts:375"
    ]
   },
@@ -31778,9 +32167,9 @@
    "where": [
     "src/earth/inside.ts:263",
     "src/layers/packs/coords.ts:57",
-    "src/sky/scope-views.ts:46",
-    "src/sky/sky.ts:42",
-    "src/sky/tonight.ts:68"
+    "src/seasons/layer.ts:192",
+    "src/seasons/panel.ts:114",
+    "src/sky/scope-views.ts:46"
    ]
   },
   {
@@ -32579,6 +32968,24 @@
    ]
   },
   {
+   "en": "Season",
+   "es": "Estación",
+   "where": [
+    "src/seasons/layer.ts:358",
+    "src/seasons/panel.ts:194",
+    "src/seasons/panel.ts:308"
+   ]
+  },
+  {
+   "en": "Seasons",
+   "es": "Estaciones",
+   "where": [
+    "src/seasons/layer.ts:276",
+    "src/seasons/panel.ts:45",
+    "src/seasons/panel.ts:49"
+   ]
+  },
+  {
    "en": "Second World War",
    "es": "Segunda Guerra Mundial",
    "where": [
@@ -32966,6 +33373,7 @@
    "en": "September equinox",
    "es": "Equinoccio de septiembre",
    "where": [
+    "src/seasons/orbit.ts:92",
     "src/sky/scope-extras.ts:96"
    ]
   },
@@ -33825,6 +34233,13 @@
    ]
   },
   {
+   "en": "Singapore",
+   "es": "Singapur",
+   "where": [
+    "src/seasons/steps.ts:63"
+   ]
+  },
+  {
    "en": "Sino-Tibetan",
    "es": "El sinotibetano",
    "where": [
@@ -33870,21 +34285,21 @@
    "en": "Six places in {0} to put on the map",
    "es": "Seis lugares de {0} para poner en el mapa",
    "where": [
-    "src/features.ts:205"
+    "src/features.ts:208"
    ]
   },
   {
    "en": "Six places of a country to put on the map, Wordle style",
    "es": "Seis lugares de un país para poner en el mapa, al estilo Wordle",
    "where": [
-    "src/features.ts:131"
+    "src/features.ts:134"
    ]
   },
   {
    "en": "Six places to put on the map",
    "es": "Seis lugares para poner en el mapa",
    "where": [
-    "src/features.ts:205"
+    "src/features.ts:208"
    ]
   },
   {
@@ -34197,6 +34612,13 @@
    ]
   },
   {
+   "en": "Solstice",
+   "es": "Solsticio",
+   "where": [
+    "src/seasons/panel.ts:45"
+   ]
+  },
+  {
    "en": "Solve a Put it on the map puzzle",
    "es": "Resuelve un reto de Ponlo en el mapa",
    "where": [
@@ -34291,7 +34713,7 @@
    "en": "Something from the past that we still use today",
    "es": "Algo del pasado que todavía usamos hoy",
    "where": [
-    "src/features.ts:252"
+    "src/features.ts:255"
    ]
   },
   {
@@ -34418,6 +34840,14 @@
    "es": "Polo sur magnético",
    "where": [
     "src/layers/packs/inside.ts:342"
+   ]
+  },
+  {
+   "en": "South: {0}",
+   "es": "Sur: {0}",
+   "where": [
+    "src/seasons/layer.ts:347",
+    "src/seasons/panel.ts:262"
    ]
   },
   {
@@ -34578,6 +35008,7 @@
    "es": "Velocidad",
    "where": [
     "src/app/i18n.ts:173",
+    "src/seasons/panel.ts:174",
     "src/space/around.ts:272",
     "src/ui/legend.ts:157",
     "src/ui/settings.ts:183"
@@ -35086,6 +35517,13 @@
    ]
   },
   {
+   "en": "Step {0} of {1}",
+   "es": "Paso {0} de {1}",
+   "where": [
+    "src/seasons/panel.ts:243"
+   ]
+  },
+  {
    "en": "Steppe and native horses",
    "es": "Caballos de la estepa y razas locales",
    "where": [
@@ -35428,6 +35866,13 @@
    ]
   },
   {
+   "en": "Summer and winter",
+   "es": "Verano e invierno",
+   "where": [
+    "src/seasons/panel.ts:45"
+   ]
+  },
+  {
    "en": "Sumo",
    "es": "Sumo",
    "where": [
@@ -35455,6 +35900,20 @@
    "es": "Sol en el cénit sobre",
    "where": [
     "src/layers/daynight.ts:45"
+   ]
+  },
+  {
+   "en": "Sun overhead today",
+   "es": "Sol en el cénit hoy",
+   "where": [
+    "src/seasons/layer.ts:350"
+   ]
+  },
+  {
+   "en": "Sun overhead: {0} {1}",
+   "es": "Sol en el cénit: {0} {1}",
+   "where": [
+    "src/seasons/layer.ts:192"
    ]
   },
   {
@@ -35493,6 +35952,13 @@
    ]
   },
   {
+   "en": "Sunrise and sunset",
+   "es": "Salida y puesta del sol",
+   "where": [
+    "src/seasons/panel.ts:310"
+   ]
+  },
+  {
    "en": "Sunrise and sunset today",
    "es": "Amanecer y atardecer hoy",
    "where": [
@@ -35519,6 +35985,27 @@
    "es": "Puesta del sol {0} · salida del sol {1}",
    "where": [
     "src/sky/tonight.ts:518"
+   ]
+  },
+  {
+   "en": "Sunshine",
+   "es": "Sol",
+   "where": [
+    "src/seasons/panel.ts:194"
+   ]
+  },
+  {
+   "en": "Sunshine against the year",
+   "es": "Sol frente al año",
+   "where": [
+    "src/seasons/layer.ts:282"
+   ]
+  },
+  {
+   "en": "Sunshine today",
+   "es": "Sol de hoy",
+   "where": [
+    "src/seasons/panel.ts:313"
    ]
   },
   {
@@ -35865,6 +36352,13 @@
    "es": "Toca un lugar para ver quién gobernaba y cómo.",
    "where": [
     "src/layers/packs/lifepast.ts:309"
+   ]
+  },
+  {
+   "en": "Tap a place on the globe to see its day, its noon Sun and its warmth through the year.",
+   "es": "Toca un lugar del globo para ver su día, su sol del mediodía y su calor a lo largo del año.",
+   "where": [
+    "src/seasons/panel.ts:291"
    ]
   },
   {
@@ -36408,6 +36902,7 @@
    "es": "Temperatura",
    "where": [
     "src/air/sky.ts:202",
+    "src/seasons/panel.ts:194",
     "src/space/space.ts:370"
    ]
   },
@@ -36416,6 +36911,13 @@
    "es": "Temperatura respecto de 1850–1900",
    "where": [
     "src/then/machine.ts:822"
+   ]
+  },
+  {
+   "en": "Temperature against the year",
+   "es": "Temperatura frente al año",
+   "where": [
+    "src/seasons/layer.ts:283"
    ]
   },
   {
@@ -37258,6 +37760,13 @@
    ]
   },
   {
+   "en": "The Earth on its orbit round the Sun",
+   "es": "La Tierra en su órbita alrededor del sol",
+   "where": [
+    "src/seasons/panel.ts:180"
+   ]
+  },
+  {
    "en": "The Earth: inside, climate and deep time",
    "es": "La Tierra: por dentro, el clima y el tiempo profundo",
    "where": [
@@ -37265,10 +37774,31 @@
    ]
   },
   {
+   "en": "The Earth’s 23.4°",
+   "es": "Los 23,4° de la Tierra",
+   "where": [
+    "src/seasons/panel.ts:200"
+   ]
+  },
+  {
+   "en": "The Earth’s axis leans 23.4° from upright against its path round the Sun, and it keeps pointing the same way in space all year, towards the Pole Star. So for half the year the north leans towards the Sun, and for the other half the south does. That is all it takes to make the seasons.",
+   "es": "El eje de la Tierra está inclinado 23,4° respecto de su camino alrededor del sol, y apunta siempre hacia el mismo lado del espacio durante todo el año, hacia la estrella Polar. Así, durante medio año el norte se inclina hacia el sol, y durante el otro medio lo hace el sur. Eso basta para que haya estaciones.",
+   "where": [
+    "src/seasons/steps.ts:24"
+   ]
+  },
+  {
    "en": "The Earth’s magnetic field reaches 60,000 km towards the Sun and much further behind, turning aside the wind of particles from the Sun. Two belts of trapped particles, the Van Allen belts, circle at about 1,000 to 6,000 km and 13,000 to 60,000 km; spacecraft cross them quickly.",
    "es": "El campo magnético de la Tierra llega a 60 000 km hacia el Sol y mucho más por detrás, desviando el viento de partículas del Sol. Dos cinturones de partículas atrapadas, los cinturones de Van Allen, giran a unos 1000–6000 km y 13 000–60 000 km; las naves los cruzan deprisa.",
    "where": [
     "src/air/sky.ts:218"
+   ]
+  },
+  {
+   "en": "The Earth’s orbit is almost a circle. We are nearest the Sun in early January, about 147 million km away, during the north’s winter, and farthest in early July, about 152 million km away. That changes the sunshine by about 7%, far less than the tilt does.",
+   "es": "La órbita de la Tierra es casi un círculo. Estamos más cerca del sol a principios de enero, a unos 147 millones de km, en pleno invierno del norte, y más lejos a principios de julio, a unos 152 millones de km. Eso cambia la luz del sol en un 7 % más o menos, mucho menos que la inclinación.",
+   "where": [
+    "src/seasons/steps.ts:56"
    ]
   },
   {
@@ -38326,10 +38856,10 @@
    "es": "El Sol",
    "where": [
     "src/deeptime/deeptime.ts:672",
+    "src/seasons/panel.ts:216",
     "src/space/around.ts:795",
     "src/space/around.ts:936",
-    "src/space/tour.ts:188",
-    "src/space/worlds.ts:66"
+    "src/space/tour.ts:188"
    ]
   },
   {
@@ -39329,6 +39859,13 @@
    "es": "El fin de la glaciación",
    "where": [
     "src/then/when.ts:127"
+   ]
+  },
+  {
+   "en": "The equinoxes: day and night alike",
+   "es": "Los equinoccios: día y noche iguales",
+   "where": [
+    "src/seasons/steps.ts:47"
    ]
   },
   {
@@ -41036,6 +41573,13 @@
    ]
   },
   {
+   "en": "The sea nearby keeps its seasons mild: water warms up and cools down slowly.",
+   "es": "El mar cercano suaviza sus estaciones: el agua se calienta y se enfría despacio.",
+   "where": [
+    "src/seasons/panel.ts:350"
+   ]
+  },
+  {
    "en": "The sea takes over, 1453",
    "es": "El mar toma el relevo, 1453",
    "where": [
@@ -41103,6 +41647,20 @@
    "es": "El mar: {0}",
    "where": [
     "src/tools/point.ts:142"
+   ]
+  },
+  {
+   "en": "The season",
+   "es": "La estación",
+   "where": [
+    "src/seasons/layer.ts:281"
+   ]
+  },
+  {
+   "en": "The seasons on any day of the year, and why: the tilted Earth, the tropics, the polar circles and the Sun overhead.",
+   "es": "Las estaciones en cualquier día del año, y por qué: la Tierra inclinada, los trópicos, los círculos polares y el sol en el cénit.",
+   "where": [
+    "src/seasons/layer.ts:277"
    ]
   },
   {
@@ -41433,10 +41991,38 @@
    ]
   },
   {
+   "en": "The temperatures are the real Earth’s: with another tilt, the sunshine is shown.",
+   "es": "Las temperaturas son las de la Tierra real: con otra inclinación se muestra el sol.",
+   "where": [
+    "src/seasons/layer.ts:343"
+   ]
+  },
+  {
    "en": "The theatre was pulled down in 1870, after the new Court Opera, today’s State Opera, was finished beside it. When Beethoven died in 1827, some 10,000 people followed his coffin through Vienna.",
    "es": "El teatro se derribó en 1870, cuando a su lado ya estaba terminada la nueva Ópera de la Corte, hoy Ópera Estatal. Cuando Beethoven murió en 1827, unas 10 000 personas siguieron su ataúd por Viena.",
    "where": [
     "src/learn/tours.ts:253"
+   ]
+  },
+  {
+   "en": "The tilt sets everything: the Sun overhead between the tropics, a day without night beyond the polar circles.",
+   "es": "La inclinación lo decide todo: el sol en el cénit entre los trópicos y un día sin noche más allá de los círculos polares.",
+   "where": [
+    "src/seasons/panel.ts:272"
+   ]
+  },
+  {
+   "en": "The tilt sets how much sunshine a place gets; land and sea decide how much it feels it. Water warms up and cools down slowly, so coasts and islands have mild seasons. In the middle of Siberia, Yakutsk goes from about −39 °C in January to about +19 °C in July, one of the biggest swings of any city on Earth.",
+   "es": "La inclinación decide cuánto sol recibe un lugar; la tierra y el mar, cuánto se nota. El agua se calienta y se enfría despacio, así que las costas y las islas tienen estaciones suaves. En el centro de Siberia, Yakutsk pasa de unos −39 °C en enero a unos +19 °C en julio, uno de los mayores cambios de cualquier ciudad del mundo.",
+   "where": [
+    "src/seasons/steps.ts:74"
+   ]
+  },
+  {
+   "en": "The tilted Earth, the Sun and the seasons everywhere",
+   "es": "La Tierra inclinada, el sol y las estaciones en todas partes",
+   "where": [
+    "src/seasons/panel.ts:49"
    ]
   },
   {
@@ -42125,6 +42711,7 @@
    "es": "Este dispositivo no puede saber dónde estás.",
    "where": [
     "src/green/finder.ts:89",
+    "src/seasons/panel.ts:119",
     "src/sky/tonight.ts:162",
     "src/wild/finder.ts:139"
    ]
@@ -42462,6 +43049,20 @@
    ]
   },
   {
+   "en": "This time of year",
+   "es": "En esta época",
+   "where": [
+    "src/seasons/layer.ts:363"
+   ]
+  },
+  {
+   "en": "This time of year against the year’s average (1991–2020). Small near the equator and over the sea; huge in the middle of the big continents.",
+   "es": "Esta época del año frente a la media del año (1991–2020). Poco cerca del ecuador y sobre el mar; muchísimo en el centro de los grandes continentes.",
+   "where": [
+    "src/seasons/layer.ts:337"
+   ]
+  },
+  {
    "en": "Thomas Austin had 24 wild rabbits shipped from England to his estate in Victoria, for hunting. They became the fastest-spreading mammal ever recorded, a plague on a whole continent.",
    "es": "Thomas Austin hizo traer desde Inglaterra 24 conejos salvajes a su finca de Victoria, para cazarlos. Se convirtieron en el mamífero de expansión más rápida jamás registrada, una plaga para todo un continente.",
    "where": [
@@ -42617,6 +43218,21 @@
    "es": "Tilly Smith, una niña de diez años que estaba de vacaciones, había aprendido en la escuela las señales de un tsunami. Cuando el mar se retiró, su aviso ayudó a despejar la playa de unas 100 personas antes de que llegara la ola.",
    "where": [
     "src/learn/tours.ts:661"
+   ]
+  },
+  {
+   "en": "Tilt of the Earth",
+   "es": "Inclinación de la Tierra",
+   "where": [
+    "src/seasons/panel.ts:45"
+   ]
+  },
+  {
+   "en": "Tilt of the axis",
+   "es": "Inclinación del eje",
+   "where": [
+    "src/seasons/panel.ts:198",
+    "src/seasons/panel.ts:217"
    ]
   },
   {
@@ -42918,7 +43534,7 @@
    "en": "Today in deep time",
    "es": "Hoy en el tiempo profundo",
    "where": [
-    "src/features.ts:244"
+    "src/features.ts:247"
    ]
   },
   {
@@ -43044,7 +43660,7 @@
    "en": "Today’s goal: {0} of {1} answers",
    "es": "Meta de hoy: {0} de {1} respuestas",
    "where": [
-    "src/features.ts:146"
+    "src/features.ts:149"
    ]
   },
   {
@@ -43130,7 +43746,7 @@
    "es": "El cielo de esta noche",
    "where": [
     "src/air/sky.ts:75",
-    "src/features.ts:248",
+    "src/features.ts:251",
     "src/sky/sky.ts:362",
     "src/sky/tonight.ts:114",
     "src/sky/tonight.ts:121"
@@ -43435,14 +44051,30 @@
    "en": "Tropic of Cancer",
    "es": "Trópico de Cáncer",
    "where": [
-    "src/layers/packs/coords.ts:15"
+    "src/layers/packs/coords.ts:15",
+    "src/seasons/layer.ts:182"
    ]
   },
   {
    "en": "Tropic of Capricorn",
    "es": "Trópico de Capricornio",
    "where": [
-    "src/layers/packs/coords.ts:16"
+    "src/layers/packs/coords.ts:16",
+    "src/seasons/layer.ts:183"
+   ]
+  },
+  {
+   "en": "Tropic, {0} N",
+   "es": "Trópico, {0} N",
+   "where": [
+    "src/seasons/layer.ts:182"
+   ]
+  },
+  {
+   "en": "Tropic, {0} S",
+   "es": "Trópico, {0} S",
+   "where": [
+    "src/seasons/layer.ts:183"
    ]
   },
   {
@@ -43481,10 +44113,31 @@
    ]
   },
   {
+   "en": "Tropics",
+   "es": "Trópicos",
+   "where": [
+    "src/seasons/panel.ts:356"
+   ]
+  },
+  {
+   "en": "Tropics at {0}°, polar circles at {1}°.",
+   "es": "Trópicos a {0}°, círculos polares a {1}°.",
+   "where": [
+    "src/seasons/panel.ts:275"
+   ]
+  },
+  {
    "en": "Tropics: 23.4° N and S, where the sun can be straight overhead",
    "es": "Trópicos: 23,4° N y S, donde el sol puede estar justo encima",
    "where": [
     "src/layers/packs/coords.ts:207"
+   ]
+  },
+  {
+   "en": "Tropics: the Sun overhead some days",
+   "es": "Trópicos: el sol en el cénit algunos días",
+   "where": [
+    "src/seasons/layer.ts:348"
    ]
   },
   {
@@ -44473,6 +45126,7 @@
    "en": "Use my location",
    "es": "Usar mi ubicación",
    "where": [
+    "src/seasons/panel.ts:207",
     "src/sky/sky.ts:258",
     "src/sky/sky.ts:273",
     "src/sky/tonight.ts:352"
@@ -45040,6 +45694,13 @@
    ]
   },
   {
+   "en": "Warmth this time of year",
+   "es": "Calor en esta época",
+   "where": [
+    "src/seasons/panel.ts:314"
+   ]
+  },
+  {
    "en": "Wars and conquests",
    "es": "Guerras y conquistas",
    "where": [
@@ -45364,7 +46025,7 @@
    "en": "What happened on this day: events, births and deaths",
    "es": "Lo que pasó un día como hoy: hechos, nacimientos y muertes",
    "where": [
-    "src/features.ts:176"
+    "src/features.ts:179"
    ]
   },
   {
@@ -47653,6 +48314,13 @@
    ]
   },
   {
+   "en": "Why are there seasons? Step by step",
+   "es": "¿Por qué hay estaciones? Paso a paso",
+   "where": [
+    "src/seasons/panel.ts:228"
+   ]
+  },
+  {
    "en": "Why maps lie about size",
    "es": "Por qué los mapas mienten sobre el tamaño",
    "where": [
@@ -47664,6 +48332,13 @@
    "es": "Por qué el cielo es azul",
    "where": [
     "src/air/sky.ts:78"
+   ]
+  },
+  {
+   "en": "Why the tropics barely change",
+   "es": "Por qué los trópicos casi no cambian",
+   "where": [
+    "src/seasons/steps.ts:64"
    ]
   },
   {
@@ -47892,6 +48567,13 @@
    ]
   },
   {
+   "en": "With no tilt, the day here would be 12 hours long all year, and the noon Sun would stand at the same height every day: no seasons at all.",
+   "es": "Sin inclinación, aquí el día duraría 12 horas todo el año y el sol del mediodía estaría siempre a la misma altura: no habría estaciones.",
+   "where": [
+    "src/seasons/panel.ts:337"
+   ]
+  },
+  {
    "en": "With the Moon down, at {0}: {1}.",
    "es": "Con la Luna abajo, a las {0}: {1}.",
    "where": [
@@ -47910,6 +48592,13 @@
    "es": "Con el diagonal la imagen está reflejada: las cartas se pueden voltear para coincidir.",
    "where": [
     "src/sky/scope-views.ts:317"
+   ]
+  },
+  {
+   "en": "With the tilt at 0°, the Sun stays over the equator all year: every day is like an equinox, every place has 12 hours of day, and the seasons disappear. Try other tilts with the slider. Uranus, tipped over at 98°, has the most extreme seasons among the planets, each about 21 years long.",
+   "es": "Con la inclinación en 0°, el sol se queda sobre el ecuador todo el año: cada día es como un equinoccio, todos los lugares tienen 12 horas de día y las estaciones desaparecen. Prueba otras inclinaciones con el control. Urano, volcado a 98°, tiene las estaciones más extremas de los planetas, de unos 21 años cada una.",
+   "where": [
+    "src/seasons/steps.ts:91"
    ]
   },
   {
@@ -47959,6 +48648,13 @@
    "es": "Sin el manto: el núcleo",
    "where": [
     "src/earth/inside.ts:21"
+   ]
+  },
+  {
+   "en": "Without the tilt, no seasons",
+   "es": "Sin inclinación, no hay estaciones",
+   "where": [
+    "src/seasons/steps.ts:90"
    ]
   },
   {
@@ -48309,6 +49005,13 @@
    ]
   },
   {
+   "en": "Yakutsk",
+   "es": "Yakutsk",
+   "where": [
+    "src/seasons/steps.ts:72"
+   ]
+  },
+  {
    "en": "Year",
    "es": "Año",
    "where": [
@@ -48524,6 +49227,7 @@
    "en": "Your location",
    "es": "Tu ubicación",
    "where": [
+    "src/seasons/panel.ts:121",
     "src/sky/sky.ts:318",
     "src/sky/tonight.ts:137",
     "src/sky/tonight.ts:152"
@@ -48835,7 +49539,8 @@
    "where": [
     "src/addons/player.ts:432",
     "src/learn/learn.ts:2319",
-    "src/learn/learn.ts:2335"
+    "src/learn/learn.ts:2335",
+    "src/seasons/panel.ts:235"
    ]
   },
   {
@@ -49258,6 +49963,13 @@
    ]
   },
   {
+   "en": "above the horizon",
+   "es": "sobre el horizonte",
+   "where": [
+    "src/seasons/panel.ts:311"
+   ]
+  },
+  {
    "en": "above {0}{1}",
    "es": "más de {0}{1}",
    "where": [
@@ -49479,6 +50191,13 @@
    ]
   },
   {
+   "en": "autumn",
+   "es": "otoño",
+   "where": [
+    "src/seasons/layer.ts:30"
+   ]
+  },
+  {
    "en": "away",
    "es": "de distancia",
    "where": [
@@ -49509,6 +50228,13 @@
    ]
   },
   {
+   "en": "barely felt here",
+   "es": "casi no se nota aquí",
+   "where": [
+    "src/seasons/panel.ts:308"
+   ]
+  },
+  {
    "en": "based in {0}",
    "es": "con sede en {0}",
    "where": [
@@ -49528,6 +50254,13 @@
    "where": [
     "src/sky/scope-views.ts:104",
     "src/sky/tonight.ts:74"
+   ]
+  },
+  {
+   "en": "below the horizon all day",
+   "es": "bajo el horizonte todo el día",
+   "where": [
+    "src/seasons/panel.ts:311"
    ]
   },
   {
@@ -51512,6 +52245,13 @@
    ]
   },
   {
+   "en": "spring",
+   "es": "primavera",
+   "where": [
+    "src/seasons/layer.ts:30"
+   ]
+  },
+  {
    "en": "stars to magnitude {0} overhead",
    "es": "estrellas hasta magnitud {0} sobre tu cabeza",
    "where": [
@@ -51568,6 +52308,13 @@
    "es": "de las afueras",
    "where": [
     "src/sky/scope-yoursky.ts:45"
+   ]
+  },
+  {
+   "en": "summer",
+   "es": "verano",
+   "where": [
+    "src/seasons/layer.ts:30"
    ]
   },
   {
@@ -52057,6 +52804,13 @@
    ]
   },
   {
+   "en": "winter",
+   "es": "invierno",
+   "where": [
+    "src/seasons/layer.ts:30"
+   ]
+  },
+  {
    "en": "words like {0}",
    "es": "palabras como {0}",
    "where": [
@@ -52079,6 +52833,13 @@
     "src/learn/learn.ts:1234",
     "src/learn/learn.ts:2384",
     "src/learn/learn.ts:2497"
+   ]
+  },
+  {
+   "en": "year",
+   "es": "año",
+   "where": [
+    "src/seasons/layer.ts:363"
    ]
   },
   {
@@ -52460,6 +53221,13 @@
    "es": "{0} unidades Dobson",
    "where": [
     "src/layers/packs/air.ts:428"
+   ]
+  },
+  {
+   "en": "{0} W/m² (year’s average {1})",
+   "es": "{0} W/m² (media del año {1})",
+   "where": [
+    "src/seasons/panel.ts:313"
    ]
   },
   {
@@ -52852,6 +53620,14 @@
    "es": "{0} cultivos donde se cultivaron por primera vez",
    "where": [
     "src/layers/packs/green.ts:870"
+   ]
+  },
+  {
+   "en": "{0} days a second",
+   "es": "{0} días por segundo",
+   "where": [
+    "src/seasons/layer.ts:330",
+    "src/seasons/panel.ts:175"
    ]
   },
   {
@@ -53389,6 +54165,13 @@
    ]
   },
   {
+   "en": "{0} million km from the Sun",
+   "es": "A {0} millones de km del sol",
+   "where": [
+    "src/seasons/orbit.ts:51"
+   ]
+  },
+  {
    "en": "{0} million people",
    "es": "{0} millones de personas",
    "where": [
@@ -53760,7 +54543,7 @@
    "en": "{0} puzzles today: {1}…",
    "es": "{0} retos hoy: {1}…",
    "where": [
-    "src/features.ts:210"
+    "src/features.ts:213"
    ]
   },
   {
@@ -53965,7 +54748,7 @@
    "en": "{0} to review",
    "es": "{0} por repasar",
    "where": [
-    "src/features.ts:146"
+    "src/features.ts:149"
    ]
   },
   {
@@ -54127,6 +54910,13 @@
    ]
   },
   {
+   "en": "{0} °C (year’s average {1} °C)",
+   "es": "{0} °C (media del año {1} °C)",
+   "where": [
+    "src/seasons/panel.ts:314"
+   ]
+  },
+  {
    "en": "{0} °C cooler",
    "es": "{0} °C más frío",
    "where": [
@@ -54145,6 +54935,13 @@
    "es": "{0} · la capital de {1}",
    "where": [
     "src/master/master.ts:888"
+   ]
+  },
+  {
+   "en": "{0} → {1} °C (a swing of {2} °C)",
+   "es": "{0} → {1} °C (una diferencia de {2} °C)",
+   "where": [
+    "src/seasons/panel.ts:319"
    ]
   },
   {
