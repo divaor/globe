@@ -650,6 +650,36 @@ A backup made as Atlas Globe still opens.
   it bred for?), a Pin it pack of 392 dogs, and a guided tour, From wolf to dog, from Oberkassel 14,200 years ago
   to Giza, Pompeii, the Great St Bernard, Newcastle, Guisachan, Nome, Shibuya and Baikonur. Horses, donkeys,
   camels and llamas come next, then farm animals and pets.
+- **Horses and pack animals (Animals we tamed and bred, v0.78.0):** 14 new stories (204 steps, 577 items) on the
+  horse, the donkey and mule, the camel, the llama and alpaca and the reindeer. Taming the horse (the horses of
+  Chauvet, Botai's mare's milk, the DOM2 horses of the Volga–Don that every horse alive descends from, Sintashta's
+  spoked wheels, the gait keeper), Chariots and cavalry (Kadesh, Kikkuli's training plan, the Shang chariot pits,
+  Pazyryk, Bucephalus, the heavenly horses of Ferghana, the stirrup, the Tang horses), Horse peoples of the steppe
+  (the Xiongnu and the Huns, horses for silk and tea, the Mongol yam, kumis, the Yakut horse, the takhi come home,
+  Naadam), The Arabian and the desert horses (the Barb, the Bedouin's spoken pedigrees, the Marwari, Abbas Pasha,
+  Crabbet Park, the Akhal-Teke's ride to Moscow, the Caspian horse found again), The Thoroughbred (Newmarket, the
+  Byerley Turk, the Darley and Godolphin Arabians, Eclipse, the General Stud Book, the Orlov and the Standardbred
+  trotters, Northern Dancer, what the genes say), Knights and warhorses (how big the great horse really was,
+  Córdoba's royal stables, Lipica and Kladruby, the Spanish Riding School, Marengo and Copenhagen, eight million
+  horses dead in the First World War, Operation Cowboy, Sergeant Reckless), Horses of the Americas (gone at the end
+  of the Ice Age, back with Columbus, the Pueblo Revolt, the Comanche and the Nez Perce, Tschiffely's ride, the
+  Quarter Horse, the mustang), Horses that pulled the world (the collar, the Percheron, the Suffolk Punch, horse
+  buses, peak horse and the tractor), Ponies and island horses (Iceland's ban of 982, Exmoor, the pit ponies, the
+  Chincoteague swim, Sable Island), From the cavalry to the Olympics (Trakehnen and the trek of 1945, Saumur,
+  Caprilli, warmbloods, Prometea the first cloned horse, polo's clones), Donkeys and mules (Abydos, the Hittite
+  laws, Royal Gift, the twenty-mule teams, the Chindits' mules, the donkey-skin trade and Africa's ban of 2024),
+  Camels of the deserts (Timna, the North Arabian saddle, the Saharan caravans, the US Camel Corps, Australia's
+  cameleers, robot jockeys), Llamas and alpacas (Telarmachay, Tiwanaku's caravans, the Inca herds, alpaca cloth,
+  the vicuña saved) and Reindeer of the north (Ust-Polui, Ohthere's 600 reindeer, Sámi herders, reindeer for
+  Alaska, Chernobyl's fallout, the Yamal die-offs). Two new map filters, like Dog breeds: **Horse breeds** places
+  251 horse and pony breeds from 70 countries where each took shape, in 10 groups (Arabians and desert horses,
+  Thoroughbreds and racehorses, warmbloods, Iberian and baroque horses, draught horses, ponies, gaited horses,
+  stock horses, steppe and native horses, feral horses), and **Donkey, camel, llama and reindeer breeds** places
+  72 more; 249 of the 323 breeds have a photo. A breed of the stories links to its map. Three new quizzes (Which horse
+  breed is this?, Where is this horse from? and What kind of horse is it?), a Pin it pack of 231 horse, donkey,
+  camel, llama and reindeer breeds, and two guided tours: Riding through history (18 stops, from Chauvet to the
+  Naadam races) and Caravans and herds (15 stops, from the donkeys of Abydos to Addis Ababa). Farm animals come
+  next, then pets and the science of breeding.
 - **Deep time (Explore → Deep time, v0.45.0):** the Earth from its first days to today on one animated, interactive
   timeline, joined with the plate tectonics of Pangea to today. The continents move (the plate model back to a
   billion years ago, an impression before that), and the planet's look changes with time: a magma ocean, an orange
