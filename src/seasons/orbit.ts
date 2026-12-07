@@ -12,8 +12,13 @@ const ELEV = 24;
 
 interface Geo { w: number; h: number; cx: number; cy: number; D: number }
 
+/** The room kept at the bottom for the distance and the nearest and farthest days: one line, or two when they don't
+ *  fit side by side (as last drawn, so a drag finds the orbit where it is). */
+let foot = 0;
+
 function geo(w: number, h: number): Geo {
-  return { w, h, cx: w / 2, cy: h / 2 - 2, D: Math.min(w * 0.34, (h * 0.36) / Math.sin(ELEV * RAD)) };
+  const hh = h - foot;
+  return { w, h, cx: w / 2, cy: hh / 2 + 4, D: Math.min(w * 0.34, (hh * 0.4) / Math.sin(ELEV * RAD)) };
 }
 
 /** A point of the orbit's plane (x towards where the Sun is seen at the June solstice, y away from the reader, z up)
@@ -37,12 +42,18 @@ export function drawOrbit(c: HTMLCanvasElement, dark: boolean) {
   const ctx = c.getContext('2d')!;
   ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
   ctx.clearRect(0, 0, w, h);
-  const g = geo(w, h);
-  const ink = dark ? '#dfe6f2' : '#26324a', faint = dark ? 'rgba(223,230,242,0.5)' : 'rgba(38,50,74,0.5)', halo = dark ? 'rgba(24,30,44,0.9)' : 'rgba(246,247,250,0.9)';
+  ctx.font = '600 10.5px system-ui, sans-serif';
   const y = sunYear(model.jd);
   const { year } = dayOfYear();
   const marks = yearMarks(year);
-  ctx.font = '600 10.5px system-ui, sans-serif';
+  const dayFmt = new Intl.DateTimeFormat(appLocale(), { day: 'numeric', month: 'short', timeZone: 'UTC' });
+  const km = (r: number) => (r * 149.598).toLocaleString(appLocale(), { maximumFractionDigits: 1, minimumFractionDigits: 1 });
+  const far = L('{0} million km from the Sun', 'A {0} millones de km del sol', km(y.r));
+  const ends = L('Nearest {0}, farthest {1}', 'Más cerca el {0}, más lejos el {1}', dayFmt.format(new Date(msOf(marks.perihelion))), dayFmt.format(new Date(msOf(marks.aphelion))));
+  const twoLines = ctx.measureText(far).width + ctx.measureText(ends).width + 24 > w;
+  foot = twoLines ? 32 : 16;
+  const g = geo(w, h);
+  const ink = dark ? '#dfe6f2' : '#26324a', faint = dark ? 'rgba(223,230,242,0.5)' : 'rgba(38,50,74,0.5)', halo = dark ? 'rgba(24,30,44,0.9)' : 'rgba(246,247,250,0.9)';
   ctx.textBaseline = 'middle';
 
   // The orbit (its real shape: a circle to the eye), and the months on it.
@@ -80,7 +91,6 @@ export function drawOrbit(c: HTMLCanvasElement, dark: boolean) {
     [marks.march, L('March equinox', 'Equinoccio de marzo')], [marks.june, L('June solstice', 'Solsticio de junio')],
     [marks.september, L('September equinox', 'Equinoccio de septiembre')], [marks.december, L('December solstice', 'Solsticio de diciembre')],
   ];
-  const dayFmt = new Intl.DateTimeFormat(appLocale(), { day: 'numeric', month: 'short', timeZone: 'UTC' });
   for (const [jd, label] of markList) {
     const yy = sunYear(jd);
     const [x, z0] = earthAt(yy.L, yy.r);
@@ -136,11 +146,14 @@ export function drawOrbit(c: HTMLCanvasElement, dark: boolean) {
   for (const it of items) it.draw();
 
   // How far from the Sun, and the nearest and farthest days.
-  ctx.textAlign = 'left'; ctx.fillStyle = faint;
-  const km = (r: number) => (r * 149.598).toLocaleString(appLocale(), { maximumFractionDigits: 1, minimumFractionDigits: 1 });
-  ctx.fillText(L('{0} million km from the Sun', 'A {0} millones de km del sol', km(y.r)), 6, h - 9);
-  ctx.textAlign = 'right';
-  ctx.fillText(L('Nearest {0}, farthest {1}', 'Más cerca el {0}, más lejos el {1}', dayFmt.format(new Date(msOf(marks.perihelion))), dayFmt.format(new Date(msOf(marks.aphelion)))), w - 6, h - 9);
+  ctx.fillStyle = faint;
+  if (twoLines) {
+    ctx.textAlign = 'center';
+    ctx.fillText(far, w / 2, h - 20); ctx.fillText(ends, w / 2, h - 8);
+  } else {
+    ctx.textAlign = 'left'; ctx.fillText(far, 6, h - 8);
+    ctx.textAlign = 'right'; ctx.fillText(ends, w - 6, h - 8);
+  }
 }
 
 /** Drag round the orbit to move the date. */

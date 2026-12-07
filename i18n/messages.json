@@ -1,6 +1,6 @@
 {
  "about": "The app's texts, by their English (scripts/i18n/extract.mjs). A language file, public/data/i18n/<lang>.json, maps each \"en\" (or \"key\", for a text with a context: the same English with another meaning) to its translation; \"es\" is the Spanish, for reference.",
- "count": 7749,
+ "count": 7751,
  "messages": [
   {
    "en": " (below sea level)",
@@ -69,7 +69,7 @@
    "en": "(Sun time)",
    "es": "(hora solar)",
    "where": [
-    "src/seasons/panel.ts:309"
+    "src/seasons/panel.ts:310"
    ]
   },
   {
@@ -134,7 +134,7 @@
    "en": "0 h (the Sun never rises)",
    "es": "0 h (el sol no sale)",
    "where": [
-    "src/seasons/layer.ts:368"
+    "src/seasons/layer.ts:371"
    ]
   },
   {
@@ -169,7 +169,7 @@
    "en": "1 day a second",
    "es": "1 día por segundo",
    "where": [
-    "src/seasons/layer.ts:327",
+    "src/seasons/layer.ts:330",
     "src/seasons/panel.ts:175"
    ]
   },
@@ -208,7 +208,7 @@
    "en": "1 month a second",
    "es": "1 mes por segundo",
    "where": [
-    "src/seasons/layer.ts:327",
+    "src/seasons/layer.ts:330",
     "src/seasons/panel.ts:175"
    ]
   },
@@ -512,7 +512,7 @@
    "en": "24 h (the Sun never sets)",
    "es": "24 h (el sol no se pone)",
    "where": [
-    "src/seasons/layer.ts:367"
+    "src/seasons/layer.ts:370"
    ]
   },
   {
@@ -956,7 +956,7 @@
    "en": "A big tilt: the tropics and the polar circles overlap, and almost everywhere has both a midnight sun and a polar night.",
    "es": "Una gran inclinación: los trópicos y los círculos polares se superponen, y casi todo el mundo tiene sol de medianoche y noche polar.",
    "where": [
-    "src/seasons/panel.ts:273"
+    "src/seasons/panel.ts:274"
    ]
   },
   {
@@ -1194,7 +1194,7 @@
    "en": "A day’s sunshine against the place’s yearly average. Near the equator it hardly changes; near the poles it swings from none to more than at the equator.",
    "es": "El sol de un día frente a la media anual del lugar. Cerca del ecuador apenas cambia; cerca de los polos pasa de nada a más que en el ecuador.",
    "where": [
-    "src/seasons/layer.ts:333"
+    "src/seasons/layer.ts:336"
    ]
   },
   {
@@ -4338,7 +4338,7 @@
    "es": "Círculo polar antártico",
    "where": [
     "src/layers/packs/coords.ts:18",
-    "src/seasons/layer.ts:183"
+    "src/seasons/layer.ts:186"
    ]
   },
   {
@@ -4712,7 +4712,7 @@
    "es": "Círculo polar ártico",
    "where": [
     "src/layers/packs/coords.ts:17",
-    "src/seasons/layer.ts:182"
+    "src/seasons/layer.ts:185"
    ]
   },
   {
@@ -5016,7 +5016,7 @@
    "en": "As usual",
    "es": "Como de costumbre",
    "where": [
-    "src/seasons/layer.ts:333"
+    "src/seasons/layer.ts:336"
    ]
   },
   {
@@ -6618,7 +6618,7 @@
    "en": "Between the tropics the noon Sun is high all year (it passes overhead twice a year) and the day stays close to 12 hours, so the sunshine barely changes. The seasons are wet and dry, set by where the tropical rain belt is, not warm and cold.",
    "es": "Entre los trópicos el sol del mediodía está alto todo el año (pasa por el cénit dos veces al año) y el día dura casi 12 horas, así que la luz del sol apenas cambia. Las estaciones son de lluvias y de secas, según dónde esté el cinturón de lluvias tropicales, no de calor y de frío.",
    "where": [
-    "src/seasons/panel.ts:338"
+    "src/seasons/panel.ts:339"
    ]
   },
   {
@@ -6647,7 +6647,7 @@
    "en": "Beyond the polar circle the Sun stays up for whole days in summer and stays down for whole days in winter: the biggest change in sunshine on Earth.",
    "es": "Más allá del círculo polar el sol no se pone durante días enteros en verano y no sale durante días enteros en invierno: el mayor cambio de luz solar de la Tierra.",
    "where": [
-    "src/seasons/panel.ts:339"
+    "src/seasons/panel.ts:340"
    ]
   },
   {
@@ -7617,7 +7617,7 @@
    "en": "By the sky: from equinox to solstice. Paler where the year barely changes.",
    "es": "Según el cielo: de equinoccio a solsticio. Más pálido donde el año apenas cambia.",
    "where": [
-    "src/seasons/layer.ts:341"
+    "src/seasons/layer.ts:344"
    ]
   },
   {
@@ -9059,7 +9059,7 @@
     "src/layers/packs/companies.ts:107",
     "src/layers/packs/green.ts:525",
     "src/layers/packs/heritage.ts:188",
-    "src/seasons/layer.ts:277"
+    "src/seasons/layer.ts:280"
    ]
   },
   {
@@ -10706,9 +10706,9 @@
    "en": "Daylight",
    "es": "Luz del día",
    "where": [
-    "src/seasons/layer.ts:356",
-    "src/seasons/panel.ts:308",
-    "src/seasons/panel.ts:316",
+    "src/seasons/layer.ts:359",
+    "src/seasons/panel.ts:309",
+    "src/seasons/panel.ts:317",
     "src/sky/sky.ts:352"
    ]
   },
@@ -10716,7 +10716,7 @@
    "en": "Daylight and temperature through the year",
    "es": "Luz del día y temperatura a lo largo del año",
    "where": [
-    "src/seasons/panel.ts:321"
+    "src/seasons/panel.ts:322"
    ]
   },
   {
@@ -10815,7 +10815,7 @@
    "en": "December solstice",
    "es": "Solsticio de diciembre",
    "where": [
-    "src/seasons/orbit.ts:81",
+    "src/seasons/orbit.ts:92",
     "src/sky/scope-extras.ts:96"
    ]
   },
@@ -12578,7 +12578,7 @@
    "es": "Ecuador",
    "where": [
     "src/layers/packs/coords.ts:14",
-    "src/seasons/layer.ts:176"
+    "src/seasons/layer.ts:179"
    ]
   },
   {
@@ -13468,7 +13468,7 @@
    "en": "Far from the sea, it swings more than most places this far from the equator: land heats up and cools down fast.",
    "es": "Lejos del mar, aquí cambia más que en la mayoría de los lugares a esta distancia del ecuador: la tierra se calienta y se enfría rápido.",
    "where": [
-    "src/seasons/panel.ts:348"
+    "src/seasons/panel.ts:349"
    ]
   },
   {
@@ -16595,7 +16595,7 @@
    "en": "Hardly any change",
    "es": "Casi sin cambios",
    "where": [
-    "src/seasons/layer.ts:217"
+    "src/seasons/layer.ts:220"
    ]
   },
   {
@@ -17573,7 +17573,7 @@
    "en": "How the seasons work",
    "es": "Cómo funcionan las estaciones",
    "where": [
-    "src/seasons/layer.ts:330",
+    "src/seasons/layer.ts:333",
     "src/seasons/panel.ts:37",
     "src/seasons/panel.ts:45",
     "src/seasons/panel.ts:49",
@@ -18741,14 +18741,14 @@
    "en": "In the middle latitudes the tilt makes the seasons: in December the south leans towards the Sun, so the days are long and the Sun high (summer); in June it leans away (winter).",
    "es": "En las latitudes medias la inclinación hace las estaciones: en diciembre el sur se inclina hacia el sol, así que los días son largos y el sol está alto (verano); en junio se aleja (invierno).",
    "where": [
-    "src/seasons/panel.ts:342"
+    "src/seasons/panel.ts:343"
    ]
   },
   {
    "en": "In the middle latitudes the tilt makes the seasons: in June the north leans towards the Sun, so the days are long and the Sun high (summer); in December it leans away (winter).",
    "es": "En las latitudes medias la inclinación hace las estaciones: en junio el norte se inclina hacia el sol, así que los días son largos y el sol está alto (verano); en diciembre se aleja (invierno).",
    "where": [
-    "src/seasons/panel.ts:341"
+    "src/seasons/panel.ts:342"
    ]
   },
   {
@@ -20116,7 +20116,7 @@
    "en": "June solstice",
    "es": "Solsticio de junio",
    "where": [
-    "src/seasons/orbit.ts:80",
+    "src/seasons/orbit.ts:91",
     "src/sky/scope-extras.ts:96"
    ]
   },
@@ -21342,7 +21342,7 @@
    "en": "Less sun",
    "es": "Menos sol",
    "where": [
-    "src/seasons/layer.ts:333"
+    "src/seasons/layer.ts:336"
    ]
   },
   {
@@ -23030,7 +23030,7 @@
    "en": "March equinox",
    "es": "Equinoccio de marzo",
    "where": [
-    "src/seasons/orbit.ts:80",
+    "src/seasons/orbit.ts:91",
     "src/sky/scope-extras.ts:96"
    ]
   },
@@ -23864,7 +23864,7 @@
    "en": "Middle latitudes",
    "es": "Latitudes medias",
    "where": [
-    "src/seasons/panel.ts:355"
+    "src/seasons/panel.ts:356"
    ]
   },
   {
@@ -23878,7 +23878,7 @@
    "en": "Midnight sun",
    "es": "Sol de medianoche",
    "where": [
-    "src/seasons/layer.ts:199",
+    "src/seasons/layer.ts:202",
     "src/seasons/panel.ts:45"
    ]
   },
@@ -24213,7 +24213,7 @@
    "en": "Monthly temperature",
    "es": "Temperatura mensual",
    "where": [
-    "src/seasons/panel.ts:318"
+    "src/seasons/panel.ts:319"
    ]
   },
   {
@@ -24332,7 +24332,7 @@
    "en": "More sun",
    "es": "Más sol",
    "where": [
-    "src/seasons/layer.ts:333"
+    "src/seasons/layer.ts:336"
    ]
   },
   {
@@ -24821,8 +24821,8 @@
    "where": [
     "src/earth/inside.ts:263",
     "src/layers/packs/coords.ts:57",
-    "src/seasons/layer.ts:189",
-    "src/seasons/orbit.ts:133",
+    "src/seasons/layer.ts:192",
+    "src/seasons/orbit.ts:143",
     "src/seasons/panel.ts:114"
    ]
   },
@@ -25423,7 +25423,7 @@
    "en": "Nearest {0}, farthest {1}",
    "es": "Más cerca el {0}, más lejos el {1}",
    "where": [
-    "src/seasons/orbit.ts:143"
+    "src/seasons/orbit.ts:52"
    ]
   },
   {
@@ -26262,7 +26262,7 @@
    "en": "No tilt: the Sun always over the equator, 12 hours of day everywhere, no seasons.",
    "es": "Sin inclinación: el sol siempre sobre el ecuador, 12 horas de día en todas partes y sin estaciones.",
    "where": [
-    "src/seasons/panel.ts:272"
+    "src/seasons/panel.ts:273"
    ]
   },
   {
@@ -26447,16 +26447,16 @@
    "en": "Noon Sun",
    "es": "Sol del mediodía",
    "where": [
-    "src/seasons/layer.ts:357",
-    "src/seasons/panel.ts:310",
-    "src/seasons/panel.ts:317"
+    "src/seasons/layer.ts:360",
+    "src/seasons/panel.ts:311",
+    "src/seasons/panel.ts:318"
    ]
   },
   {
    "en": "Noon shadow of a 1 m stick",
    "es": "Sombra de un palo de 1 m al mediodía",
    "where": [
-    "src/seasons/panel.ts:311"
+    "src/seasons/panel.ts:312"
    ]
   },
   {
@@ -26479,8 +26479,6 @@
    "en": "North",
    "es": "Norte",
    "where": [
-    "src/seasons/layer.ts:343",
-    "src/seasons/panel.ts:259",
     "src/tools/point.ts:164"
    ]
   },
@@ -26534,6 +26532,14 @@
    "es": "Norte o Centroamérica",
    "where": [
     "src/play/outline.ts:23"
+   ]
+  },
+  {
+   "en": "North: {0}",
+   "es": "Norte: {0}",
+   "where": [
+    "src/seasons/layer.ts:346",
+    "src/seasons/panel.ts:262"
    ]
   },
   {
@@ -28487,7 +28493,7 @@
    "en": "Over the year",
    "es": "A lo largo del año",
    "where": [
-    "src/seasons/panel.ts:325"
+    "src/seasons/panel.ts:326"
    ]
   },
   {
@@ -28979,7 +28985,7 @@
     "src/addons/player.ts:590",
     "src/learn/learn.ts:2929",
     "src/master/master.ts:920",
-    "src/seasons/panel.ts:265",
+    "src/seasons/panel.ts:266",
     "src/space/around.ts:1261"
    ]
   },
@@ -30075,7 +30081,7 @@
    "es": "Reproducir el año",
    "where": [
     "src/seasons/panel.ts:170",
-    "src/seasons/panel.ts:265"
+    "src/seasons/panel.ts:266"
    ]
   },
   {
@@ -30199,7 +30205,7 @@
    "es": "Polar",
    "where": [
     "src/layers/packs/climate.ts:50",
-    "src/seasons/panel.ts:355"
+    "src/seasons/panel.ts:356"
    ]
   },
   {
@@ -30213,14 +30219,14 @@
    "en": "Polar circle, {0} N",
    "es": "Círculo polar, {0} N",
    "where": [
-    "src/seasons/layer.ts:182"
+    "src/seasons/layer.ts:185"
    ]
   },
   {
    "en": "Polar circle, {0} S",
    "es": "Círculo polar, {0} S",
    "where": [
-    "src/seasons/layer.ts:183"
+    "src/seasons/layer.ts:186"
    ]
   },
   {
@@ -30234,14 +30240,14 @@
    "en": "Polar circles: a day without night",
    "es": "Círculos polares: un día sin noche",
    "where": [
-    "src/seasons/layer.ts:346"
+    "src/seasons/layer.ts:349"
    ]
   },
   {
    "en": "Polar night",
    "es": "Noche polar",
    "where": [
-    "src/seasons/layer.ts:200",
+    "src/seasons/layer.ts:203",
     "src/seasons/panel.ts:45"
    ]
   },
@@ -32161,7 +32167,7 @@
    "where": [
     "src/earth/inside.ts:263",
     "src/layers/packs/coords.ts:57",
-    "src/seasons/layer.ts:189",
+    "src/seasons/layer.ts:192",
     "src/seasons/panel.ts:114",
     "src/sky/scope-views.ts:46"
    ]
@@ -32965,16 +32971,16 @@
    "en": "Season",
    "es": "Estación",
    "where": [
-    "src/seasons/layer.ts:355",
+    "src/seasons/layer.ts:358",
     "src/seasons/panel.ts:194",
-    "src/seasons/panel.ts:307"
+    "src/seasons/panel.ts:308"
    ]
   },
   {
    "en": "Seasons",
    "es": "Estaciones",
    "where": [
-    "src/seasons/layer.ts:273",
+    "src/seasons/layer.ts:276",
     "src/seasons/panel.ts:45",
     "src/seasons/panel.ts:49"
    ]
@@ -33367,7 +33373,7 @@
    "en": "September equinox",
    "es": "Equinoccio de septiembre",
    "where": [
-    "src/seasons/orbit.ts:81",
+    "src/seasons/orbit.ts:92",
     "src/sky/scope-extras.ts:96"
    ]
   },
@@ -34808,8 +34814,6 @@
    "en": "South",
    "es": "Sur",
    "where": [
-    "src/seasons/layer.ts:344",
-    "src/seasons/panel.ts:259",
     "src/tools/point.ts:164"
    ]
   },
@@ -34836,6 +34840,14 @@
    "es": "Polo sur magnético",
    "where": [
     "src/layers/packs/inside.ts:342"
+   ]
+  },
+  {
+   "en": "South: {0}",
+   "es": "Sur: {0}",
+   "where": [
+    "src/seasons/layer.ts:347",
+    "src/seasons/panel.ts:262"
    ]
   },
   {
@@ -35894,14 +35906,14 @@
    "en": "Sun overhead today",
    "es": "Sol en el cénit hoy",
    "where": [
-    "src/seasons/layer.ts:347"
+    "src/seasons/layer.ts:350"
    ]
   },
   {
    "en": "Sun overhead: {0} {1}",
    "es": "Sol en el cénit: {0} {1}",
    "where": [
-    "src/seasons/layer.ts:189"
+    "src/seasons/layer.ts:192"
    ]
   },
   {
@@ -35943,7 +35955,7 @@
    "en": "Sunrise and sunset",
    "es": "Salida y puesta del sol",
    "where": [
-    "src/seasons/panel.ts:309"
+    "src/seasons/panel.ts:310"
    ]
   },
   {
@@ -35986,14 +35998,14 @@
    "en": "Sunshine against the year",
    "es": "Sol frente al año",
    "where": [
-    "src/seasons/layer.ts:279"
+    "src/seasons/layer.ts:282"
    ]
   },
   {
    "en": "Sunshine today",
    "es": "Sol de hoy",
    "where": [
-    "src/seasons/panel.ts:312"
+    "src/seasons/panel.ts:313"
    ]
   },
   {
@@ -36346,7 +36358,7 @@
    "en": "Tap a place on the globe to see its day, its noon Sun and its warmth through the year.",
    "es": "Toca un lugar del globo para ver su día, su sol del mediodía y su calor a lo largo del año.",
    "where": [
-    "src/seasons/panel.ts:290"
+    "src/seasons/panel.ts:291"
    ]
   },
   {
@@ -36905,7 +36917,7 @@
    "en": "Temperature against the year",
    "es": "Temperatura frente al año",
    "where": [
-    "src/seasons/layer.ts:280"
+    "src/seasons/layer.ts:283"
    ]
   },
   {
@@ -41564,7 +41576,7 @@
    "en": "The sea nearby keeps its seasons mild: water warms up and cools down slowly.",
    "es": "El mar cercano suaviza sus estaciones: el agua se calienta y se enfría despacio.",
    "where": [
-    "src/seasons/panel.ts:349"
+    "src/seasons/panel.ts:350"
    ]
   },
   {
@@ -41641,14 +41653,14 @@
    "en": "The season",
    "es": "La estación",
    "where": [
-    "src/seasons/layer.ts:278"
+    "src/seasons/layer.ts:281"
    ]
   },
   {
    "en": "The seasons on any day of the year, and why: the tilted Earth, the tropics, the polar circles and the Sun overhead.",
    "es": "Las estaciones en cualquier día del año, y por qué: la Tierra inclinada, los trópicos, los círculos polares y el sol en el cénit.",
    "where": [
-    "src/seasons/layer.ts:274"
+    "src/seasons/layer.ts:277"
    ]
   },
   {
@@ -41982,7 +41994,7 @@
    "en": "The temperatures are the real Earth’s: with another tilt, the sunshine is shown.",
    "es": "Las temperaturas son las de la Tierra real: con otra inclinación se muestra el sol.",
    "where": [
-    "src/seasons/layer.ts:340"
+    "src/seasons/layer.ts:343"
    ]
   },
   {
@@ -41996,7 +42008,7 @@
    "en": "The tilt sets everything: the Sun overhead between the tropics, a day without night beyond the polar circles.",
    "es": "La inclinación lo decide todo: el sol en el cénit entre los trópicos y un día sin noche más allá de los círculos polares.",
    "where": [
-    "src/seasons/panel.ts:271"
+    "src/seasons/panel.ts:272"
    ]
   },
   {
@@ -43040,14 +43052,14 @@
    "en": "This time of year",
    "es": "En esta época",
    "where": [
-    "src/seasons/layer.ts:360"
+    "src/seasons/layer.ts:363"
    ]
   },
   {
    "en": "This time of year against the year’s average (1991–2020). Small near the equator and over the sea; huge in the middle of the big continents.",
    "es": "Esta época del año frente a la media del año (1991–2020). Poco cerca del ecuador y sobre el mar; muchísimo en el centro de los grandes continentes.",
    "where": [
-    "src/seasons/layer.ts:334"
+    "src/seasons/layer.ts:337"
    ]
   },
   {
@@ -44040,7 +44052,7 @@
    "es": "Trópico de Cáncer",
    "where": [
     "src/layers/packs/coords.ts:15",
-    "src/seasons/layer.ts:179"
+    "src/seasons/layer.ts:182"
    ]
   },
   {
@@ -44048,21 +44060,21 @@
    "es": "Trópico de Capricornio",
    "where": [
     "src/layers/packs/coords.ts:16",
-    "src/seasons/layer.ts:180"
+    "src/seasons/layer.ts:183"
    ]
   },
   {
    "en": "Tropic, {0} N",
    "es": "Trópico, {0} N",
    "where": [
-    "src/seasons/layer.ts:179"
+    "src/seasons/layer.ts:182"
    ]
   },
   {
    "en": "Tropic, {0} S",
    "es": "Trópico, {0} S",
    "where": [
-    "src/seasons/layer.ts:180"
+    "src/seasons/layer.ts:183"
    ]
   },
   {
@@ -44104,14 +44116,14 @@
    "en": "Tropics",
    "es": "Trópicos",
    "where": [
-    "src/seasons/panel.ts:355"
+    "src/seasons/panel.ts:356"
    ]
   },
   {
    "en": "Tropics at {0}°, polar circles at {1}°.",
    "es": "Trópicos a {0}°, círculos polares a {1}°.",
    "where": [
-    "src/seasons/panel.ts:274"
+    "src/seasons/panel.ts:275"
    ]
   },
   {
@@ -44125,7 +44137,7 @@
    "en": "Tropics: the Sun overhead some days",
    "es": "Trópicos: el sol en el cénit algunos días",
    "where": [
-    "src/seasons/layer.ts:345"
+    "src/seasons/layer.ts:348"
    ]
   },
   {
@@ -45685,7 +45697,7 @@
    "en": "Warmth this time of year",
    "es": "Calor en esta época",
    "where": [
-    "src/seasons/panel.ts:313"
+    "src/seasons/panel.ts:314"
    ]
   },
   {
@@ -48558,7 +48570,7 @@
    "en": "With no tilt, the day here would be 12 hours long all year, and the noon Sun would stand at the same height every day: no seasons at all.",
    "es": "Sin inclinación, aquí el día duraría 12 horas todo el año y el sol del mediodía estaría siempre a la misma altura: no habría estaciones.",
    "where": [
-    "src/seasons/panel.ts:336"
+    "src/seasons/panel.ts:337"
    ]
   },
   {
@@ -49954,7 +49966,7 @@
    "en": "above the horizon",
    "es": "sobre el horizonte",
    "where": [
-    "src/seasons/panel.ts:310"
+    "src/seasons/panel.ts:311"
    ]
   },
   {
@@ -50182,7 +50194,7 @@
    "en": "autumn",
    "es": "otoño",
    "where": [
-    "src/seasons/layer.ts:27"
+    "src/seasons/layer.ts:30"
    ]
   },
   {
@@ -50219,7 +50231,7 @@
    "en": "barely felt here",
    "es": "casi no se nota aquí",
    "where": [
-    "src/seasons/panel.ts:307"
+    "src/seasons/panel.ts:308"
    ]
   },
   {
@@ -50248,7 +50260,7 @@
    "en": "below the horizon all day",
    "es": "bajo el horizonte todo el día",
    "where": [
-    "src/seasons/panel.ts:310"
+    "src/seasons/panel.ts:311"
    ]
   },
   {
@@ -52236,7 +52248,7 @@
    "en": "spring",
    "es": "primavera",
    "where": [
-    "src/seasons/layer.ts:27"
+    "src/seasons/layer.ts:30"
    ]
   },
   {
@@ -52302,7 +52314,7 @@
    "en": "summer",
    "es": "verano",
    "where": [
-    "src/seasons/layer.ts:27"
+    "src/seasons/layer.ts:30"
    ]
   },
   {
@@ -52795,7 +52807,7 @@
    "en": "winter",
    "es": "invierno",
    "where": [
-    "src/seasons/layer.ts:27"
+    "src/seasons/layer.ts:30"
    ]
   },
   {
@@ -52827,7 +52839,7 @@
    "en": "year",
    "es": "año",
    "where": [
-    "src/seasons/layer.ts:360"
+    "src/seasons/layer.ts:363"
    ]
   },
   {
@@ -53215,7 +53227,7 @@
    "en": "{0} W/m² (year’s average {1})",
    "es": "{0} W/m² (media del año {1})",
    "where": [
-    "src/seasons/panel.ts:312"
+    "src/seasons/panel.ts:313"
    ]
   },
   {
@@ -53614,7 +53626,7 @@
    "en": "{0} days a second",
    "es": "{0} días por segundo",
    "where": [
-    "src/seasons/layer.ts:327",
+    "src/seasons/layer.ts:330",
     "src/seasons/panel.ts:175"
    ]
   },
@@ -54156,7 +54168,7 @@
    "en": "{0} million km from the Sun",
    "es": "A {0} millones de km del sol",
    "where": [
-    "src/seasons/orbit.ts:141"
+    "src/seasons/orbit.ts:51"
    ]
   },
   {
@@ -54901,7 +54913,7 @@
    "en": "{0} °C (year’s average {1} °C)",
    "es": "{0} °C (media del año {1} °C)",
    "where": [
-    "src/seasons/panel.ts:313"
+    "src/seasons/panel.ts:314"
    ]
   },
   {
@@ -54929,7 +54941,7 @@
    "en": "{0} → {1} °C (a swing of {2} °C)",
    "es": "{0} → {1} °C (una diferencia de {2} °C)",
    "where": [
-    "src/seasons/panel.ts:318"
+    "src/seasons/panel.ts:319"
    ]
   },
   {

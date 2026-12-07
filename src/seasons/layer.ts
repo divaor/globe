@@ -23,6 +23,9 @@ const ALPHA = 0.86;
 const mix = (a: [number, number, number], b: [number, number, number], t: number): [number, number, number] => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, a[2] + (b[2] - a[2]) * t];
 const hex = (c: [number, number, number]) => `#${c.map((v) => v.toString(16).padStart(2, '0')).join('')}`;
 
+/** A temperature in whole degrees (never “−0”). */
+export const deg0 = (t: number) => fmtNumber(Math.round(t) || 0, 0);
+
 export const seasonName = (s: Season, cap = true) => {
   const n = { spring: L('spring', 'primavera'), summer: L('summer', 'verano'), autumn: L('autumn', 'otoño'), winter: L('winter', 'invierno') }[s];
   return cap ? n.charAt(0).toUpperCase() + n.slice(1) : n;
@@ -340,8 +343,8 @@ export const seasonsLayer: LayerDef = {
         ? L('The temperatures are the real Earth’s: with another tilt, the sunshine is shown.', 'Las temperaturas son las de la Tierra real: con otra inclinación se muestra el sol.')
         : L('By the sky: from equinox to solstice. Paler where the year barely changes.', 'Según el cielo: de equinoccio a solsticio. Más pálido donde el año apenas cambia.'),
       items: [
-        { color: hex(SEASON_COLOR[n]), label: `${L('North', 'Norte')}: ${seasonName(n, false)}`, shape: 'square' },
-        { color: hex(SEASON_COLOR[s]), label: `${L('South', 'Sur')}: ${seasonName(s, false)}`, shape: 'square' },
+        { color: hex(SEASON_COLOR[n]), label: L('North: {0}', 'Norte: {0}', seasonName(n, false)), shape: 'square' },
+        { color: hex(SEASON_COLOR[s]), label: L('South: {0}', 'Sur: {0}', seasonName(s, false)), shape: 'square' },
         { color: '#e8901e', label: L('Tropics: the Sun overhead some days', 'Trópicos: el sol en el cénit algunos días'), shape: 'dash' },
         { color: '#4a90e6', label: L('Polar circles: a day without night', 'Círculos polares: un día sin noche'), shape: 'dash' },
         { color: '#ffcd28', label: L('Sun overhead today', 'Sol en el cénit hoy'), shape: 'dash' },
@@ -357,7 +360,7 @@ export const seasonsLayer: LayerDef = {
       { label: L('Noon Sun', 'Sol del mediodía'), value: `${fmtNumber(Math.max(0, noonHeight(lat, dec)), 0)}°`, icon: '📐' },
     ];
     const tn = realTilt() ? tempNow(lon, lat) : null;
-    if (tn) rows.push({ label: L('This time of year', 'En esta época'), value: `${fmtNumber(tn.t, 0)} °C (${L('year', 'año')} ${fmtNumber(tn.mean, 0)} °C)`, icon: '🌡️' });
+    if (tn) rows.push({ label: L('This time of year', 'En esta época'), value: `${deg0(tn.t)}\u00a0°C (${L('year', 'año')} ${deg0(tn.mean)}\u00a0°C)`, icon: '🌡️' });
     return rows;
   },
 };

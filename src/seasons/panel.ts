@@ -10,7 +10,7 @@ import type { App } from '../app/app';
 import type { Shell } from '../ui/shell';
 import { model, changed, dayOfYear, realTilt, type Show, type SunMode, type Place } from './model';
 import { TILT, sunYear, declination, dayLength, riseSet, noonHeight, sunshine, noonShadow, yearAt, yearMarks, seasonOf, bandOf, julianOf, msOf } from './sun';
-import { seasonsLayer, drawSunBeside, hooks, play, setDay, fmtDay, seasonName, loadTemps, tempNow, monthsAt, hours, SEASON_COLOR, SPEEDS, shown } from './layer';
+import { seasonsLayer, drawSunBeside, hooks, play, setDay, fmtDay, seasonName, deg0, loadTemps, tempNow, monthsAt, hours, SEASON_COLOR, SPEEDS, shown } from './layer';
 import { drawOrbit, orbitDrag } from './orbit';
 import { STEPS, type Step } from './steps';
 
@@ -256,10 +256,11 @@ export class Seasons {
     const { day } = dayOfYear();
     u.date.textContent = fmtDay(model.jd, { weekday: undefined, day: 'numeric', month: 'long', year: 'numeric' });
     clear(u.chips);
-    for (const [half, lat] of [[L('North', 'Norte'), 1], [L('South', 'Sur'), -1]] as const) {
+    for (const lat of [1, -1]) {
       const s = seasonOf(y.L, lat);
       const c = SEASON_COLOR[s];
-      u.chips.append(h('span', { class: 'ss-chip', style: `--ss:rgb(${c.join(',')})` }, `${half}: ${seasonName(s, false)}`));
+      const text = lat > 0 ? L('North: {0}', 'Norte: {0}', seasonName(s, false)) : L('South: {0}', 'Sur: {0}', seasonName(s, false));
+      u.chips.append(h('span', { class: 'ss-chip', style: `--ss:rgb(${c.join(',')})` }, text));
     }
     clear(u.playBtn);
     u.playBtn.append(icon(play.on ? Pause : Play, 15), play.on ? L('Pause', 'Pausa') : L('Play the year', 'Reproducir el año'));
@@ -310,12 +311,12 @@ export class Seasons {
       [L('Noon Sun', 'Sol del mediodía'), noon > 0 ? `${fmtNumber(noon, 0)}° ${L('above the horizon', 'sobre el horizonte')}` : L('below the horizon all day', 'bajo el horizonte todo el día')],
       ...(shadow != null ? [[L('Noon shadow of a 1 m stick', 'Sombra de un palo de 1 m al mediodía'), `${fmtNumber(shadow, shadow < 10 ? 2 : 0)} m`] as [string, string]] : []),
       [L('Sunshine today', 'Sol de hoy'), L('{0} W/m² (year’s average {1})', '{0} W/m² (media del año {1})', fmtNumber(q, 0), fmtNumber(yr.qMean, 0))],
-      ...(tn ? [[L('Warmth this time of year', 'Calor en esta época'), L('{0} °C (year’s average {1} °C)', '{0} °C (media del año {1} °C)', fmtNumber(tn.t, 0), fmtNumber(tn.mean, 0))] as [string, string]] : []),
+      ...(tn ? [[L('Warmth this time of year', 'Calor en esta época'), L('{0} °C (year’s average {1} °C)', '{0} °C (media del año {1} °C)', deg0(tn.t), deg0(tn.mean))] as [string, string]] : []),
     ];
     const year: [string, string][] = [
       [L('Daylight', 'Luz del día'), `${hours(yr.dMin)} → ${hours(yr.dMax)}`],
       [L('Noon Sun', 'Sol del mediodía'), `${fmtNumber(Math.max(0, yr.hMin), 0)}° → ${fmtNumber(Math.min(90, yr.hMax), 0)}°`],
-      ...(months && swing != null ? [[L('Monthly temperature', 'Temperatura mensual'), L('{0} → {1} °C (a swing of {2} °C)', '{0} → {1} °C (una diferencia de {2} °C)', fmtNumber(Math.min(...months), 0), fmtNumber(Math.max(...months), 0), fmtNumber(swing, 0))] as [string, string]] : []),
+      ...(months && swing != null ? [[L('Monthly temperature', 'Temperatura mensual'), L('{0} → {1} °C (a swing of {2} °C)', '{0} → {1} °C (una diferencia de {2} °C)', deg0(Math.min(...months)), deg0(Math.max(...months)), deg0(swing))] as [string, string]] : []),
     ];
     const note = this.why(lat, band, swing);
     const chart = h('canvas', { class: 'ss-chart', 'data-seasons': 'chart', role: 'img', 'aria-label': L('Daylight and temperature through the year', 'Luz del día y temperatura a lo largo del año') }) as HTMLCanvasElement;
@@ -356,7 +357,7 @@ const bandName = (b: 'tropics' | 'middle' | 'polar') => b === 'tropics' ? L('Tro
 
 function table(rows: [string, string][]): HTMLElement {
   const t = h('dl', { class: 'ss-rows' });
-  for (const [k, v] of rows) t.append(h('dt', null, k), h('dd', null, v));
+  for (const [k, v] of rows) t.append(h('dt', null, k), h('dd', null, v.replace(/(\d) (°C|W\/m²|h|min|m)(?=[\s),.]|$)/g, '$1\u00a0$2')));
   return t;
 }
 
