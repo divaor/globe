@@ -188,7 +188,7 @@ function breedsLayer(animal: string, o: { id: string; icon: string; name: { en: 
 }
 
 export const dogBreeds = breedsLayer('dog', {
-  id: 'dog-breeds', icon: '🐕', groups: DOG_GROUPS, from: -15000,
+  id: 'dog-breeds', icon: '🐕', groups: DOG_GROUPS, from: -3200,
   name: { en: 'Dog breeds', es: 'Razas de perros' },
   desc: { en: 'Where each dog breed took shape, when and what for: herders, hounds, terriers, guardians, companions and the village dogs, and the breeds they came from.', es: 'Dónde tomó forma cada raza de perro, cuándo y para qué: pastores, sabuesos, terriers, guardianes, perros de compañía y perros de aldea, y las razas de las que vienen.' },
   keywords: 'dog dogs breed breeds puppy kennel club fci akc herding sheepdog collie shepherd hound terrier retriever spaniel pointer setter mastiff bulldog spitz husky sled poodle chihuahua greyhound dachshund perro perros raza razas cachorro pastor sabueso galgo lebrel mastin caniche',
