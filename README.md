@@ -742,7 +742,7 @@ A backup made as Atlas Globe still opens.
   breeds** 119 homers, tumblers, pouters, fancy and table pigeons, canaries and cage birds in 7 groups and **Goldfish,
   koi and bred fish** 67 varieties in 5 groups, from 48 countries in all; 286 of the 364 have a photo. Three new
   quizzes (Which pet breed is this?, Where is this pet breed from? and What kind of pet breed is it?), a Pin it pack
-  of 220 pet breeds, and two guided tours: Cats, rabbits and small pets (17 stops, from Shillourokambos to Flanders)
+  of 221 pet breeds, and two guided tours: Cats, rabbits and small pets (17 stops, from Shillourokambos to Flanders)
   and Pigeons, goldfish and genes (17 stops, from Jiahu to Hiroshima). How the seasons work comes next.
 - **Deep time (Explore → Deep time, v0.45.0):** the Earth from its first days to today on one animated, interactive
   timeline, joined with the plate tectonics of Pangea to today. The continents move (the plate model back to a

@@ -67,7 +67,7 @@ packs.dogs = read('breeds-atlas/dog.json').breeds.filter((b) => b.wp >= 12 && b.
     .map(([b, e]) => { const w = when(b); return place(b.n, b.at, e, [`${b.p[0]}, ${w[0]}`, `${b.p[1]}, ${w[1]}`]); });
   // Pets (v0.80.0): the better-known cat, rabbit, guinea pig, small pet, pigeon, cage bird, goldfish, koi and aquarium fish breeds, likewise.
   const pet = { rabbit: '🐇', fancyrabbit: '🐇', lop: '🐇', cavy: '🐹', rodent: '🐭', ferret: '🦦', canary: '🐤', cagebird: '🦜', koi: '🎏', aquarium: '🐠', fancygoldfish: '🐠' };
-  const petMin = {"cat":12,"smallpet":5,"bird":5,"fish":3};
+  const petMin = {"cat":12,"smallpet":8,"bird":6,"fish":6};
   packs.pets = [['cat', '🐈'], ['smallpet', '🐇'], ['bird', '🕊️'], ['fish', '🐟']].flatMap(([a, e]) => read(`breeds-atlas/${a}.json`).breeds.filter((b) => b.wp >= petMin[a] && b.s !== 'lost').map((b) => [b, pet[b.t] ?? e]))
     .map(([b, e]) => { const w = when(b); return place(b.n, b.at, e, [`${b.p[0]}, ${w[0]}`, `${b.p[1]}, ${w[1]}`]); });
 }
