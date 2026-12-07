@@ -53,6 +53,8 @@ export const PACK_GROUPS: BreedGroup[] = [
   { value: 'alpaca', icon: '🧶', color: '#ec407a', label: { en: 'Alpacas', es: 'Alpacas' } },
   { value: 'reindeer', icon: '🦌', color: '#29b6f6', label: { en: 'Reindeer', es: 'Renos' } },
 ];
+/** Each atlas's groups. */
+export const BREED_GROUPS: Record<string, BreedGroup[]> = { dog: DOG_GROUPS, horse: HORSE_GROUPS, pack: PACK_GROUPS };
 export const groupOf = (b: Breed, groups = DOG_GROUPS) => groups.find((g) => g.value === b.t) ?? groups[groups.length - 1];
 
 export const BREED_STATUS: Record<Breed['s'], { en: string; es: string }> = {
