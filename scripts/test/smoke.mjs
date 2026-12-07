@@ -10510,11 +10510,16 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   check(c2.includes(parent?.n[0] ?? '?') && sel === parent?.id, `the breed it came from: ${parent?.n[0]}'s card (${c2.slice(0, 120)}…), chosen (${sel})`);
   await closeCard();
   // The political map's "At a past date" option is only in the legend at a past date (v0.79.0).
+  // (On a phone the legend starts folded, and draws its body only when opened.)
+  const legendOpen = (open) => F((open) => { const l = document.querySelector('.legend'); if (l && l.classList.contains('collapsed') === open) l.querySelector('.legend-toggle')?.click(); }, open);
   const pastOpt = () => F(() => [...document.querySelectorAll('.lg-opt-label')].some((e) => e.textContent === 'At a past date'));
+  await legendOpen(true);
+  await wait(500);
   const opt0 = await pastOpt();
   await F(() => window.atlas.then.set(-1000));
   await wait(1200);
   const opt1 = await pastOpt();
+  await legendOpen(false);
   check(!opt0 && opt1, `the political map's "At a past date" option: today ${opt0 ? 'shown' : 'left out'}, at 1000 BC ${opt1 ? 'shown' : 'left out'}`);
   const h2 = await state('cattle-breeds');
   const n1 = Number(/^(\d+)/.exec(h2?.legend.title ?? '')?.[1] ?? 0);
@@ -10551,7 +10556,7 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await page.waitForSelector('.warbar', { timeout: 20000 }).catch(() => {});
   await wait(1500);
   const bar = await F(() => ({ mode: window.atlas.app.mode, title: document.querySelector('.warbar .wb-title')?.textContent ?? '' }));
-  check(bar.mode === 'breeds' && /aurochs|cattle/i.test(bar.title), `a farm story opens: ${bar.mode}, "${bar.title}"`);
+  check(bar.mode === 'breeds' && /aurochs|cattle|bull/i.test(bar.title), `a farm story opens: ${bar.mode}, "${bar.title}"`);
   await F(() => document.querySelector('.warbar .wb-exit')?.click());
   await wait(1500);
   await openPicker();

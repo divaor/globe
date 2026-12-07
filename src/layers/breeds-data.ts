@@ -61,7 +61,7 @@ export const CATTLE_GROUPS: BreedGroup[] = [
   { value: 'heritage', icon: '🏔️', color: '#43a047', label: { en: 'Hill, island and heritage cattle', es: 'Ganado de montaña, de islas y razas antiguas' } },
   { value: 'fighting', icon: '🐂', color: '#212121', label: { en: 'Fighting and festival cattle', es: 'Toros de lidia y de fiesta' } },
   { value: 'criollo', icon: '🤠', color: '#fbc02d', label: { en: 'Criollo cattle and longhorns', es: 'Ganado criollo y cuernilargo' } },
-  { value: 'zebu', icon: '🐫', color: '#ef6c00', label: { en: 'Zebu, the humped cattle', es: 'Cebúes, el ganado con giba' } },
+  { value: 'zebu', icon: '🐄', color: '#ef6c00', label: { en: 'Zebu, the humped cattle', es: 'Cebúes, el ganado con giba' } },
   { value: 'sanga', icon: '🌍', color: '#7b1fa2', label: { en: 'African cattle', es: 'Ganado africano' } },
   { value: 'yak', icon: '❄️', color: '#5c6bc0', label: { en: 'Yaks', es: 'Yaks' } },
   { value: 'buffalo', icon: '🐃', color: '#455a64', label: { en: 'Water buffalo', es: 'Búfalos de agua' } },
