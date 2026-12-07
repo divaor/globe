@@ -65,6 +65,7 @@ for (const [animal, def] of Object.entries(ANIMALS)) {
       if (ids.has(b.id)) err(w, `id also used in ${ids.get(b.id)}`);
       ids.set(b.id, where);
       if (b.qid != null && !/^Q\d+$/.test(b.qid)) err(w, 'qid: a Wikidata id (Q123)');
+      if (b.img != null && (typeof b.img !== 'string' || !b.img.trim() || /[/|]/.test(b.img))) err(w, 'img: a Wikimedia Commons file name ("Border Collie 600.jpg")');
       for (const k of ['name', 'place', 'bredFor', 'text', 'changed']) if (!T(b[k])) err(w, `needs ${k} { en, es }`);
       if (!def.types.includes(b.type)) err(w, `type "${b.type}": one of ${def.types.join(', ')}`);
       if (!Array.isArray(b.at) || b.at.length !== 2 || !b.at.every(Number.isFinite) || Math.abs(b.at[0]) > 180 || Math.abs(b.at[1]) > 90) err(w, 'at: [lon, lat]');
@@ -109,6 +110,7 @@ for (const [animal, def] of Object.entries(ANIMALS)) {
       const o = { id: b.id, n: [b.name.en, b.name.es], t: b.type, at: b.at.map((v) => Math.round(v * 1000) / 1000), c: b.country, y: b.from, s: b.status, wp: b.wp,
         p: [b.place.en, b.place.es], f: [b.bredFor.en, b.bredFor.es], tx: [b.text.en, b.text.es], ch: [b.changed.en, b.changed.es], w: [b.wiki.en, b.wiki.es] };
       if (b.qid) o.q = b.qid;
+      if (b.img) o.i = b.img;
       if (b.when) o.wh = [b.when.en, b.when.es];
       if (b.lost) o.l = b.lost;
       if (b.aka && (b.aka.en.length || b.aka.es.length)) o.k = [b.aka.en, b.aka.es];

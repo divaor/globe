@@ -21,7 +21,9 @@ node scripts/data/breeds-atlas/build-atlas.mjs --check    # CI: the sources are 
   "breeds": [
     {
       "id": "border-collie",                  // lowercase, hyphens; the same id wherever the breed is named
-      "qid": "Q38708",                        // its Wikidata item: the card shows its picture, asked live
+      "qid": "Q38708",                        // its Wikidata item
+      "img": "Border Collie 600.jpg",         // optional: its picture, a Wikimedia Commons file (Wikidata's P18); else
+                                              // the card asks Wikidata for one live
       "name": { "en": "Border Collie", "es": "Border collie" },
       "aka": { "en": ["Scotch Sheep Dog"], "es": [] },          // optional: other names (searched)
       "type": "herding",                      // its group (see below)

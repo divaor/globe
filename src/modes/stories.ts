@@ -560,6 +560,15 @@ export class StoryMode {
       };
       wrap.append(h('div', { class: 'chip-row' }, filter('sports-today', '🏟️', L('Sports today: where each is played', 'El deporte hoy: dónde se juega cada uno')), filter('sports', '⚽', L('Where sports were born', 'Dónde nacieron los deportes'))));
     }
+    // Animals we tamed and bred (v0.77.0): the breeds where each took shape, and the stories' places, on the map.
+    if (this.kind === 'breeds') {
+      const filter = (id: string, ic: string, label: string) => {
+        const b = h('button', { type: 'button', class: 'pill story-browse-all', 'data-filter': id }, `${ic} ${label}`);
+        b.addEventListener('click', () => { this.shell.sheet.close(); void this.app.activate(id); });
+        return b;
+      };
+      wrap.append(h('div', { class: 'chip-row' }, filter('dog-breeds', '🐕', L('Dog breeds: where each began', 'Razas de perros: dónde empezó cada una')), filter('tamed', '🐾', L('Where animals were tamed', 'Dónde se domesticaron los animales'))));
+    }
     for (const era of ERAS) {
       const items = this.index.filter((c) => c.era === era);
       if (!items.length) continue;

@@ -1,9 +1,9 @@
 // Pin it's places (v0.25.0): what the game asks you to pin, gathered from the app's own data into one small file
-// (public/data/play/pins.json), so a phone does not load every story to play. Eleven packs:
+// (public/data/play/pins.json), so a phone does not load every story to play. Twelve packs:
 // capitals (the app's cities), World Heritage sites (the World Heritage list), great structures, battles (every
 // war in Time travel), dishes, inventions and museums (the stories' items), masterpieces (the art guide's
 // best-known works where they hang today, v0.27.0), animals (each at the best park to see it, v0.30.0) and famous
-// trees (v0.31.0), and sport's grounds and clubs (v0.73.0). Each place: its name in English and
+// trees (v0.31.0), sport's grounds and clubs (v0.73.0) and dog breeds (v0.77.0). Each place: its name in English and
 // Spanish, where it is, an icon, and what is said after the answer (its country, or the place and date).
 // Usage: node scripts/data/play/build-pins.mjs [--check]
 import fs from 'node:fs';
@@ -50,6 +50,9 @@ packs.inventions = items('inventions', (x) => x.type === 'invention');
 packs.museums = items('art', (x) => x.cat === 'museum' && x.type === 'institution');
 // Sport (v0.73.0): the grounds and stadiums of Sports through time, and its clubs and bodies where they were founded.
 packs.sports = items('sports', (x) => x.type === 'site' || x.type === 'institution');
+// Dog breeds (v0.77.0): the better-known breeds of the breeds atlas where each took shape, with the place and when.
+packs.dogs = read('breeds-atlas/dog.json').breeds.filter((b) => b.wp >= 12 && b.s !== 'lost')
+  .map((b) => place(b.n, b.at, '🐕', [`${b.p[0]}, ${b.wh?.[0] ?? (b.y < 0 ? `${-b.y} BC` : b.y)}`, `${b.p[1]}, ${b.wh?.[1] ?? (b.y < 0 ? `${-b.y} a. C.` : b.y)}`]));
 // Masterpieces (v0.27.0): the art guide's best-known works where they hang, with the museum and its city.
 {
   const a = read('artguide/collections.json'), g = read('guide/index.json');

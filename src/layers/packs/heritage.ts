@@ -26,10 +26,10 @@ import { fromAstro, yearOfAgo } from '../../then/when';
 let APP: App | null = null;
 
 // ---- Shared: pictures and Wikipedia summaries ---------------------------------------------------------------------
-const commons = (file: string, w = 330) => `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(file.replace(/ /g, '_'))}?width=${w}`;
+export const commons = (file: string, w = 330) => `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(file.replace(/ /g, '_'))}?width=${w}`;
 const summaries = new Map<string, Promise<{ extract: string; thumb: string | null } | null>>();
 /** An article's summary in the reader's language (else English): its first lines and its picture. */
-function summary(titles: { en: string; es: string }) {
+export function summary(titles: { en: string; es: string }) {
   const l = lang() === 'es' && titles.es ? 'es' : 'en';
   const title = titles[l] || titles.en;
   if (!title) return Promise.resolve(null);
@@ -44,7 +44,7 @@ function summary(titles: { en: string; es: string }) {
   }
   return p;
 }
-const wikiHref = (titles: { en: string; es: string }) => {
+export const wikiHref = (titles: { en: string; es: string }) => {
   const l = lang() === 'es' && titles.es ? 'es' : 'en';
   return `https://${l}.wikipedia.org/wiki/${encodeURIComponent((titles[l] || titles.en).replace(/ /g, '_'))}`;
 };
@@ -56,7 +56,7 @@ function shorten(s: string, max = 420): string {
   return end > 120 ? cut.slice(0, end + 1) : `${cut.replace(/\s+\S*$/, '')}…`;
 }
 /** A paragraph that fills itself with the summary when it arrives. */
-function summaryEl(titles: { en: string; es: string }): HTMLElement | null {
+export function summaryEl(titles: { en: string; es: string }): HTMLElement | null {
   if (!titles.en && !titles.es) return null;
   const p = h('p', { class: 'card-note card-summary' });
   void summary(titles).then((s) => { if (s?.extract) p.textContent = shorten(s.extract); else p.remove(); });
@@ -365,13 +365,13 @@ function siteCard(s: Site, ui: LayerTapUi) {
 }
 
 // ---- Inventions map -----------------------------------------------------------------------------------------------
-interface Invention {
+export interface Invention {
   id?: string; name: { en: string; es: string }; at: [number, number]; cat: string; icon: string; date: string; t: number;
   type?: string; place?: { en: string; es: string }; text: { en: string; es: string }; details?: { en: string; es: string };
   by?: { en: string; es: string }; wiki?: { en: string; es: string }; img?: string; story: string; step: number;
   whs?: { ref: number; y: number };
 }
-interface Cat { id: string; name: { en: string; es: string }; icon: string; color: string }
+export interface Cat { id: string; name: { en: string; es: string }; icon: string; color: string }
 let inventions: Invention[] = [];
 let invCats = new Map<string, Cat>();
 const AGES: { value: string; label: { en: string; es: string }; from: number; to: number }[] = [
@@ -383,11 +383,11 @@ const AGES: { value: string; label: { en: string; es: string }; from: number; to
   { value: '1900s', label: { en: '1900–2000', es: '1900–2000' }, from: 1900, to: 2000 },
   { value: 'now', label: { en: 'Since 2000', es: 'Desde 2000' }, from: 2000, to: Infinity },
 ];
-const tx2 = (x?: { en: string; es: string }) => (x ? (tx(x)) : '');
+export const tx2 = (x?: { en: string; es: string }) => (x ? (tx(x)) : '');
 /** Years of a date string, for "12,000 years ago" or "1876". */
 /** An invention's year as its story says it: from its date ("-36" is 36 BC; `t`, the year on a line with no year
  * zero, is one more for the years BC, so it read "35 BC" for the Long Count). */
-function when(it: Invention): string {
+export function when(it: Invention): string {
   const y = Number.parseInt(it.date, 10);
   if (!Number.isFinite(y)) return String(Math.floor(it.t));
   if (y < -10000) return L('{0} years ago', 'hace {0} años', fmtNumber(-y));
@@ -399,7 +399,7 @@ function when(it: Invention): string {
  * The year an invention was made, as the Time machine counts (then/when.ts): its date read as when() reads it (a date
  * before 10,000 BC is a time ago: "-3300000" is 3.3 million years ago; "-36" is 36 BC).
  */
-function madeIn(it: Invention): number {
+export function madeIn(it: Invention): number {
   const y = Number.parseInt(it.date, 10);
   if (!Number.isFinite(y)) return fromAstro(Math.floor(it.t));
   return y < -10000 ? yearOfAgo(-y) : y;
@@ -417,11 +417,11 @@ function shownInventions(inst: LayerInstance): Invention[] {
 const newThen = (it: Invention) => happeningAt(madeOf(it), null, thenYear());
 /** Where an invention's place was at the date (in the deep past its continent has moved), or null: not drawn. */
 const whereThen = (it: Invention) => thenPlace.at(it.at[0], it.at[1]);
-const NEW_RING = '#ffd43b';
+export const NEW_RING = '#ffd43b';
 
 /** The zoom from which inventions that overlap move apart (their markers are big: a city's would cover a country from far). */
-const INVENTIONS_APART = 7.5;
-const inventionSize = (z: number) => Math.max(15, Math.min(30, 11 + z * 3));
+export const INVENTIONS_APART = 7.5;
+export const inventionSize = (z: number) => Math.max(15, Math.min(30, 11 + z * 3));
 /** This frame's markers. */
 const inventionDots = (rc: RenderCtx, inst: LayerInstance): Placed<Invention>[] => {
   const r = inventionSize(rc.webZoom) * 0.5;
@@ -534,7 +534,7 @@ function inventionCard(it: Invention, ui: LayerTapUi) {
 }
 
 // ---- Sports map (v0.73.0) -----------------------------------------------------------------------------------------
-type SportItem = Invention & { country?: string; life?: [string, string | null] };
+export type SportItem = Invention & { country?: string; life?: [string, string | null] };
 let sportItems: SportItem[] = [];
 let sportCats = new Map<string, Cat>();
 const SPORT_AGES: typeof AGES = [
@@ -556,7 +556,7 @@ const SPORT_KINDS: { value: string; icon: string; label: { en: string; es: strin
 ];
 const sportKindOf = (it: SportItem) => SPORT_KINDS.find((k) => k.types.includes(it.type ?? ''))?.value ?? 'event';
 /** An item's date as its story gives it: "26 October 1863", "May 1859", "1858", "1400 BC". */
-function sportWhen(it: SportItem): string {
+export function sportWhen(it: SportItem): string {
   const m = /^(\d{4})-(\d{2})(?:-(\d{2}))?$/.exec(it.date);
   if (m) {
     const d = new Date(Date.UTC(Number(m[1]), Number(m[2]) - 1, Number(m[3] ?? 1)));
