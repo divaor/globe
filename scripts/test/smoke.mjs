@@ -10509,8 +10509,13 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   const sel = await F(() => window.atlas.app.instance('cattle-breeds')?.state.sel);
   check(c2.includes(parent?.n[0] ?? '?') && sel === parent?.id, `the breed it came from: ${parent?.n[0]}'s card (${c2.slice(0, 120)}…), chosen (${sel})`);
   await closeCard();
+  // The political map's "At a past date" option is only in the legend at a past date (v0.79.0).
+  const pastOpt = () => F(() => [...document.querySelectorAll('.lg-opt-label')].some((e) => e.textContent === 'At a past date'));
+  const opt0 = await pastOpt();
   await F(() => window.atlas.then.set(-1000));
   await wait(1200);
+  const opt1 = await pastOpt();
+  check(!opt0 && opt1, `the political map's "At a past date" option: today ${opt0 ? 'shown' : 'left out'}, at 1000 BC ${opt1 ? 'shown' : 'left out'}`);
   const h2 = await state('cattle-breeds');
   const n1 = Number(/^(\d+)/.exec(h2?.legend.title ?? '')?.[1] ?? 0);
   const then = atlas.breeds.filter((b) => b.y <= -1000 && (b.l == null || b.l >= -1000)).length;

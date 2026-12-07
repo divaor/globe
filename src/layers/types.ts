@@ -203,9 +203,11 @@ export interface LayerDef {
    * The filter shows the Time machine's date (v0.65.0): what it shows at a past date, and the oldest date it has
    * anything for (a historical year; before it the filter is not drawn and its chip says "not yet"; none: any date).
    * Filters without it show today at any date, with a "today" mark; before the ice ages they are not drawn. `hide`:
-   * options that only mean something today ("Erupted since 1900"), left out of the legend at a past date.
+   * options that only mean something today ("Erupted since 1900"), left out of the legend at a past date. `only`: options
+   * that only mean something at a past date (the political map's "At a past date"), left out of the legend and the
+   * filter's row today (v0.79.0).
    */
-  then?: { what: I18nText; from?: number | null; hide?: string[] };
+  then?: { what: I18nText; from?: number | null; hide?: string[]; only?: string[] };
   /** The Time machine's date changed (LC.when()): rebuild what depends on it. */
   onWhen?(inst: LayerInstance): void;
   /** Called when the filter is turned off (stop timers, polling...). */
