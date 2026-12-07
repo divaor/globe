@@ -1,0 +1,1110 @@
+{
+  "id": "rare-breeds-saved",
+  "name": { "en": "Rare breeds and how they were saved", "es": "Razas raras y cómo se salvaron" },
+  "icon": "🛟",
+  "era": "early-modern",
+  "region": {
+    "en": "Britain, the United States, Hungary, New Zealand, India and the world",
+    "es": "Gran Bretaña, Estados Unidos, Hungría, Nueva Zelanda, la India y el mundo"
+  },
+  "start": "1646",
+  "end": "2014-12",
+  "summary": {
+    "en": "As a few 'improved' breeds took over the world's farms, hundreds of local breeds of cattle, sheep, goats, pigs and poultry dwindled and many vanished. This story follows the herds that survived by chance on islands and in parks, the people and societies who set out to save the rest from the 1970s, and the gene banks, markets and restaurants that keep them going.",
+    "es": "A medida que unas pocas razas «mejoradas» se adueñaron de las granjas del mundo, cientos de razas locales de vacas, ovejas, cabras, cerdos y aves menguaron y muchas desaparecieron. Esta historia sigue a los rebaños que sobrevivieron por azar en islas y parques, a las personas y sociedades que desde los años setenta se propusieron salvar al resto, y a los bancos de genes, mercados y restaurantes que hoy los mantienen."
+  },
+  "camera": { "lon": -20, "lat": 40, "zoom": 1.6 },
+  "sides": [
+    { "id": "rescue", "name": { "en": "Animals moved to safety", "es": "Animales llevados a lugar seguro" }, "color": "#16a085" }
+  ],
+  "steps": [
+    {
+      "date": "1646",
+      "title": { "en": "A wild herd in a park", "es": "Un rebaño salvaje en un parque" },
+      "text": {
+        "en": "White cattle with red ears have lived half-wild in the walled park of Chillingham Castle, in Northumberland, since at least 1646. No outside animal has been added, as far as records go.",
+        "es": "Vacas blancas de orejas rojas viven medio salvajes en el parque amurallado del castillo de Chillingham, en Northumberland, al menos desde 1646. Hasta donde llegan los registros, nunca se sumó un animal de fuera."
+      },
+      "details": {
+        "en": "Many great English and Welsh estates once kept herds of white park cattle, half-wild, for hunting and show. Chillingham's is the only one never mixed with other cattle. The first written mention dates from 1646; stories that the cattle were shut in when the park was walled in the 1200s, or that they come straight from the wild aurochs, are legend. The cattle are not handled, fed only hay in hard winters, and the dominant bulls father the calves. In the hard winter of 1946–1947 the herd fell to just 13 animals, eight cows and five bulls, and it recovered to about a hundred. Every animal is so inbred that they are almost genetically identical, yet the herd seems healthy: studies suggest centuries of inbreeding have purged harmful genes. To guard against a single disaster, a reserve herd was set up in north-east Scotland in the 1970s. In 2001 foot-and-mouth disease came close but did not reach the park. Other park herds, such as Dynevor's in Wales, became the White Park breed.",
+        "es": "Muchas grandes fincas de Inglaterra y Gales tuvieron rebaños de ganado blanco de parque, medio salvaje, para la caza y la exhibición. El de Chillingham es el único que nunca se mezcló con otro ganado. La primera mención escrita es de 1646; los relatos de que las vacas quedaron encerradas cuando se amuralló el parque en el siglo XIII, o de que vienen directamente del uro salvaje, son leyenda. No se las maneja, solo se les da heno en los inviernos duros, y los toros dominantes engendran los terneros. En el crudo invierno de 1946–1947 el rebaño quedó reducido a 13 animales, ocho vacas y cinco toros, y se recuperó hasta unos cien. Todos los animales son tan consanguíneos que son casi idénticos en lo genético, pero el rebaño parece sano: los estudios sugieren que siglos de consanguinidad eliminaron los genes dañinos. Para protegerse de un único desastre, en los años setenta se formó un rebaño de reserva en el noreste de Escocia. En 2001 la fiebre aftosa se acercó, pero no llegó al parque. Otros rebaños de parque, como el de Dynevor en Gales, dieron origen a la raza White Park."
+      },
+      "camera": { "lon": -2.6, "lat": 55.3, "zoom": 5.4 },
+      "moves": [
+        {
+          "side": "rescue",
+          "by": "land",
+          "icon": "🐄",
+          "label": { "en": "A reserve herd to north-east Scotland, 1970s", "es": "Un rebaño de reserva al noreste de Escocia, años setenta" },
+          "path": [[-1.905, 55.526], [-2.3, 55.8], [-3.2, 55.95], [-3.43, 56.4], [-2.97, 56.46], [-2.5, 56.9], [-2.3, 57.2]]
+        }
+      ],
+      "places": [
+        {
+          "id": "chillingham-cattle",
+          "name": { "en": "Chillingham cattle", "es": "Ganado de Chillingham" },
+          "at": [-1.905, 55.526],
+          "cat": "cattle",
+          "type": "breed",
+          "date": "1600",
+          "country": "GBR",
+          "place": { "en": "Chillingham Park, Northumberland, England", "es": "Parque de Chillingham, Northumberland, Inglaterra" },
+          "text": {
+            "en": "A herd of white, red-eared cattle kept half-wild in the park of Chillingham Castle for centuries, on record since 1646, never crossed with other cattle and never handled.",
+            "es": "Un rebaño de vacas blancas de orejas rojas que vive medio salvaje en el parque del castillo de Chillingham desde hace siglos, registrado desde 1646, nunca cruzado con otro ganado y nunca manejado."
+          },
+          "details": {
+            "en": "The herd numbers about a hundred. Visitors may watch only with a warden, as the cattle can be dangerous. Bulls fight for the right to breed, and a cow hides her newborn calf in the bracken for days. Charles Darwin and many naturalists wrote about the herd. Its owners, the Earls of Tankerville, kept it through the centuries; since 1939 an association of supporters has cared for it.",
+            "es": "El rebaño cuenta con unos cien animales. Los visitantes solo pueden observarlos con un guarda, porque las vacas pueden ser peligrosas. Los toros pelean por el derecho a reproducirse, y la vaca esconde a su ternero recién nacido entre los helechos durante días. Charles Darwin y muchos naturalistas escribieron sobre el rebaño. Sus dueños, los condes de Tankerville, lo mantuvieron durante siglos; desde 1939 lo cuida una asociación de amigos."
+          },
+          "wiki": { "en": "Chillingham cattle", "es": "" }
+        },
+        {
+          "id": "bewick-chillingham-bull",
+          "name": { "en": "The Chillingham Bull", "es": "El toro de Chillingham" },
+          "at": [-1.6131, 54.9714],
+          "cat": "cattle",
+          "type": "work",
+          "date": "1789",
+          "by": { "en": "Thomas Bewick", "es": "Thomas Bewick" },
+          "country": "GBR",
+          "place": { "en": "Engraved in Newcastle upon Tyne, England", "es": "Grabado en Newcastle upon Tyne, Inglaterra" },
+          "text": {
+            "en": "Thomas Bewick's wood engraving of 1789 of a wild bull of Chillingham, one of the finest animal prints of its age, made after he watched the herd in the park.",
+            "es": "El grabado en madera de Thomas Bewick, de 1789, de un toro salvaje de Chillingham, una de las mejores estampas de animales de su época, hecho después de observar al rebaño en el parque."
+          },
+          "details": {
+            "en": "Bewick, the great wood engraver of Newcastle, was commissioned by Marmaduke Tunstall to draw the bull. He had to sketch it from behind a tree, since the cattle would not let anyone near. Only a few prints were pulled before the block cracked, so early impressions are prized. The image made the Chillingham herd famous across Britain.",
+            "es": "Bewick, el gran grabador en madera de Newcastle, recibió de Marmaduke Tunstall el encargo de dibujar el toro. Tuvo que hacer el boceto detrás de un árbol, porque las vacas no dejaban que nadie se acercara. Solo se sacaron unas pocas copias antes de que el taco se rajara, así que las primeras impresiones son muy apreciadas. La imagen hizo famoso al rebaño de Chillingham en toda Gran Bretaña."
+          },
+          "wiki": { "en": "Thomas Bewick", "es": "Thomas Bewick" }
+        },
+        {
+          "id": "chillingham-wild-cattle-association",
+          "name": { "en": "Chillingham Wild Cattle Association", "es": "Chillingham Wild Cattle Association" },
+          "at": [-1.9037, 55.526],
+          "cat": "cattle",
+          "type": "institution",
+          "date": "1939",
+          "country": "GBR",
+          "place": { "en": "Chillingham, Northumberland, England", "es": "Chillingham, Northumberland, Inglaterra" },
+          "text": {
+            "en": "The charity formed in 1939 to look after the Chillingham herd. It saw the cattle through the winter of 1947, when only 13 were left.",
+            "es": "La organización benéfica formada en 1939 para cuidar al rebaño de Chillingham. Llevó a las vacas a través del invierno de 1947, cuando solo quedaban 13."
+          },
+          "details": {
+            "en": "The association took on the herd as the Tankerville estate's fortunes declined. It employs a warden, keeps records of births and deaths, and works with scientists who study the cattle's behaviour and genes. It helped set up the reserve herd in Scotland and keeps the park closed to outside cattle, so the herd stays as it has been for centuries.",
+            "es": "La asociación se hizo cargo del rebaño cuando decayó la fortuna de la finca de los Tankerville. Emplea a un guarda, registra nacimientos y muertes y trabaja con científicos que estudian el comportamiento y los genes de las vacas. Ayudó a formar el rebaño de reserva en Escocia y mantiene el parque cerrado a ganado de fuera, para que el rebaño siga como ha estado durante siglos."
+          }
+        },
+        {
+          "id": "white-park",
+          "name": { "en": "White Park", "es": "White Park" },
+          "at": [-4.02, 51.88],
+          "cat": "cattle",
+          "type": "breed",
+          "date": "1918",
+          "country": "GBR",
+          "place": { "en": "Dinefwr (Dynevor) Park, Carmarthenshire, Wales, and other old parks", "es": "Parque de Dinefwr (Dynevor), Carmarthenshire, Gales, y otros parques antiguos" },
+          "text": {
+            "en": "The white, black- or red-eared cattle of the old parks of Britain, given a herd book in 1918. By the 1970s only a few dozen breeding cows were left; rare-breed breeders brought them back.",
+            "es": "El ganado blanco, de orejas negras o rojas, de los antiguos parques de Gran Bretaña, con libro genealógico desde 1918. En los años setenta quedaban solo unas pocas decenas de vacas de cría; los criadores de razas raras las recuperaron."
+          },
+          "details": {
+            "en": "Welsh laws of the Middle Ages valued white cattle with red ears, and herds lived half-wild in the parks of Dynevor, Chartley, Vaynol and other estates. Unlike Chillingham, they were mixed and later farmed. During the Second World War a few were shipped to America for safekeeping. The Rare Breeds Survival Trust counted the White Park among its first priorities, and it is now raised for beef again.",
+            "es": "Las leyes galesas de la Edad Media valoraban el ganado blanco de orejas rojas, y había rebaños medio salvajes en los parques de Dynevor, Chartley, Vaynol y otras fincas. A diferencia de Chillingham, se mezclaron y luego se criaron en granjas. Durante la Segunda Guerra Mundial se enviaron unos pocos a América para protegerlos. La Rare Breeds Survival Trust contó a la White Park entre sus primeras prioridades, y hoy vuelve a criarse para carne."
+          },
+          "wiki": { "en": "White Park cattle", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1832",
+      "title": { "en": "The seaweed sheep", "es": "Las ovejas que comen algas" },
+      "text": {
+        "en": "In 1832 the people of North Ronaldsay, in Orkney, built a stone dyke around their island to keep their sheep on the shore. Living on seaweed, the old Orkney sheep survived there.",
+        "es": "En 1832 los habitantes de North Ronaldsay, en las Orcadas, levantaron un muro de piedra alrededor de su isla para dejar a sus ovejas en la costa. Viviendo de algas, la antigua oveja de las Orcadas sobrevivió allí."
+      },
+      "details": {
+        "en": "Orkney's native sheep were small, short-tailed and hardy, of the Northern short-tailed type brought by early farmers and Norse settlers. As landlords 'improved' their farms in the 1800s, these sheep were crossed or replaced elsewhere. On North Ronaldsay, the most northerly island, the islanders built a dyke of drystone about 1.8 metres high and some 20 km long right around the island, so that the land inside could grow crops and feed cattle. The sheep were left outside on the shore, where they learned to live on seaweed, and their bodies changed: they absorb copper so efficiently that grass-fed, they can be poisoned by it. A sheep court of islanders still runs the flock in common and gathers it for shearing in stone pens called punds. In 1974 the new Rare Breeds Survival Trust bought the small island of Linga Holm and moved a reserve flock there. Islands saved other breeds too: the tiny black sheep of Ouessant, in Brittany, survived in island flocks and parks.",
+        "es": "Las ovejas nativas de las Orcadas eran pequeñas, de cola corta y resistentes, del tipo norteño de cola corta que llevaron los primeros agricultores y los colonos nórdicos. Cuando los terratenientes «mejoraron» sus granjas en el siglo XIX, en otros lugares esas ovejas se cruzaron o se reemplazaron. En North Ronaldsay, la isla más al norte, los isleños construyeron un muro de piedra seca de unos 1,8 metros de alto y unos 20 km de largo alrededor de toda la isla, para que la tierra de adentro diera cultivos y alimentara al ganado. Las ovejas quedaron afuera, en la costa, donde aprendieron a vivir de algas, y su cuerpo cambió: absorben el cobre con tanta eficacia que, si comen pasto, pueden intoxicarse. Un tribunal de isleños todavía maneja el rebaño en común y lo junta para la esquila en corrales de piedra llamados punds. En 1974 la nueva Rare Breeds Survival Trust compró la pequeña isla de Linga Holm y llevó allí un rebaño de reserva. Las islas salvaron también otras razas: la diminuta oveja negra de Ouessant, en Bretaña, sobrevivió en rebaños isleños y en parques."
+      },
+      "camera": { "lon": -3.5, "lat": 55, "zoom": 3.8 },
+      "places": [
+        {
+          "id": "north-ronaldsay",
+          "name": { "en": "North Ronaldsay", "es": "Oveja de North Ronaldsay" },
+          "at": [-2.43, 59.37],
+          "cat": "sheep",
+          "type": "breed",
+          "date": "1832",
+          "country": "GBR",
+          "place": { "en": "North Ronaldsay, Orkney, Scotland", "es": "North Ronaldsay, Orcadas, Escocia" },
+          "text": {
+            "en": "The old short-tailed sheep of Orkney, which since 1832 has lived on the shore of North Ronaldsay outside a stone dyke, eating mostly seaweed.",
+            "es": "La antigua oveja de cola corta de las Orcadas, que desde 1832 vive en la costa de North Ronaldsay, fuera de un muro de piedra, comiendo sobre todo algas."
+          },
+          "details": {
+            "en": "A few thousand sheep live on the island's shore, grazing the seaweed at low tide and resting at high tide. They are small, in many colours, with fine wool spun on the island. Flocks on the mainland must be fed carefully to avoid copper poisoning. Scientists study them for how animals adapt to unusual diets.",
+            "es": "Unos pocos miles de ovejas viven en la costa de la isla, comen algas con la marea baja y descansan con la marea alta. Son pequeñas, de muchos colores, con una lana fina que se hila en la isla. Los rebaños de tierra firme deben alimentarse con cuidado para evitar la intoxicación por cobre. Los científicos las estudian para ver cómo se adaptan los animales a dietas inusuales."
+          },
+          "wiki": { "en": "North Ronaldsay sheep", "es": "Oveja de North Ronaldsay" }
+        },
+        {
+          "id": "north-ronaldsay-sheep-dyke",
+          "name": { "en": "The North Ronaldsay sheep dyke", "es": "El muro de las ovejas de North Ronaldsay" },
+          "at": [-2.381, 59.388],
+          "cat": "sheep",
+          "type": "structure",
+          "date": "1832",
+          "country": "GBR",
+          "place": { "en": "Around the whole shore of North Ronaldsay, Orkney, Scotland", "es": "Alrededor de toda la costa de North Ronaldsay, Orcadas, Escocia" },
+          "text": {
+            "en": "A drystone wall about 1.8 metres high and some 20 km long, built round the island in 1832 to keep the sheep on the foreshore. Storms knock it down and volunteers rebuild it.",
+            "es": "Un muro de piedra seca de unos 1,8 metros de alto y unos 20 km de largo, levantado alrededor de la isla en 1832 para dejar a las ovejas en la orilla. Los temporales lo derriban y los voluntarios lo reconstruyen."
+          },
+          "details": {
+            "en": "The dyke was built when the price of kelp, burned for soda, collapsed and the island's landlord turned to farming its fields. Keeping it up has always needed the whole community. As the island's population fell to a few dozen, the work grew too much, and since the 2010s volunteers from across the world have come to rebuild fallen stretches. Without the dyke, the sheep would mix and lose their seaweed way of life.",
+            "es": "El muro se levantó cuando se hundió el precio del kelp, las algas que se quemaban para obtener sosa, y el dueño de la isla se volcó a cultivar sus campos. Mantenerlo siempre exigió a toda la comunidad. Cuando la población de la isla bajó a unas pocas decenas, el trabajo se volvió excesivo, y desde la década de 2010 llegan voluntarios de todo el mundo a reconstruir los tramos caídos. Sin el muro, las ovejas se mezclarían y perderían su vida de algas."
+          }
+        },
+        {
+          "id": "ouessant",
+          "name": { "en": "Ouessant", "es": "Oveja de Ouessant" },
+          "at": [-5.09, 48.458],
+          "cat": "sheep",
+          "type": "breed",
+          "date": "1800",
+          "country": "FRA",
+          "place": { "en": "The island of Ouessant (Ushant), Brittany, France", "es": "La isla de Ouessant (Ushant), Bretaña, Francia" },
+          "text": {
+            "en": "One of the smallest sheep in the world, mostly black, from the windswept island of Ouessant off Brittany. It nearly vanished on its island and survived in parks and gardens on the mainland.",
+            "es": "Una de las ovejas más pequeñas del mundo, casi siempre negra, de la ventosa isla de Ouessant, frente a Bretaña. Casi desapareció en su isla y sobrevivió en parques y jardines del continente."
+          },
+          "details": {
+            "en": "On Ouessant the women farmed while the men were at sea, and the sheep grazed the short island turf, tethered in pairs. As islanders left in the 1900s and other sheep came in, the pure type died out on the island. Owners of estates on the mainland had kept small flocks as lawnmowers, and from them breeders revived it, with a breed society since the 1970s.",
+            "es": "En Ouessant las mujeres trabajaban la tierra mientras los hombres estaban en el mar, y las ovejas pastaban el césped corto de la isla, atadas de a pares. Cuando los isleños se fueron en el siglo XX y llegaron otras ovejas, el tipo puro desapareció de la isla. Dueños de fincas del continente habían tenido pequeños rebaños como cortadoras de césped, y a partir de ellos los criadores la recuperaron, con una asociación de raza desde los años setenta."
+          },
+          "wiki": { "en": "Ouessant sheep", "es": "Oveja de Ouessant" }
+        }
+      ]
+    },
+    {
+      "date": "1927-08",
+      "title": { "en": "Saving the Longhorn", "es": "Salvar al Longhorn" },
+      "text": {
+        "en": "By the 1920s the Texas Longhorn, the cattle of the great drives, had been crossed almost out of existence. In 1927 the US Forest Service gathered a small herd for a refuge in Oklahoma.",
+        "es": "Hacia la década de 1920, el Texas Longhorn, el ganado de los grandes arreos, casi había desaparecido por los cruces. En 1927 el Servicio Forestal de Estados Unidos reunió un pequeño rebaño para un refugio en Oklahoma."
+      },
+      "details": {
+        "en": "The Longhorn descends from cattle brought by Spanish colonists, which ran wild in the brush of South Texas. Millions were driven north to the railheads after 1866. Then barbed wire, railways and the fashion for beefier British breeds such as the Hereford and Shorthorn led ranchers to cross them out. In 1927 Congress gave $3,000 to save some. Will C. Barnes and John H. Hatton of the Forest Service searched South Texas, looked at more than 30,000 cattle, and picked 20 cows, 3 bulls, 3 steers and 4 calves of the old type. They were shipped by rail to the Wichita Mountains Wildlife Refuge, where bison from the Bronx Zoo had been brought in 1907. A few Texas ranchers, among them Graves Peeler and the writer J. Frank Dobie, kept old-type herds too. From the 1960s breeders formed associations and the Longhorn came back, prized for lean beef and its horns. Most Longhorns today carry the genes of the refuge herd.",
+        "es": "El Longhorn desciende del ganado traído por los colonos españoles, que se volvió cimarrón en los montes del sur de Texas. Millones fueron arreados al norte, hacia las estaciones de ferrocarril, después de 1866. Luego el alambre de púas, los ferrocarriles y la moda de razas británicas más carniceras, como la Hereford y la Shorthorn, llevaron a los estancieros a cruzarlos hasta hacerlos desaparecer. En 1927 el Congreso dio 3000 dólares para salvar algunos. Will C. Barnes y John H. Hatton, del Servicio Forestal, recorrieron el sur de Texas, vieron más de 30 000 cabezas y eligieron 20 vacas, 3 toros, 3 novillos y 4 terneros del tipo antiguo. Los enviaron en tren al refugio de vida silvestre de las montañas Wichita, adonde en 1907 se habían llevado bisontes del zoológico del Bronx. Unos pocos estancieros de Texas, entre ellos Graves Peeler y el escritor J. Frank Dobie, también conservaron rebaños del tipo antiguo. Desde los años sesenta los criadores formaron asociaciones y el Longhorn volvió, apreciado por su carne magra y sus cuernos. La mayoría de los Longhorn actuales lleva genes del rebaño del refugio."
+      },
+      "camera": { "lon": -95, "lat": 32, "zoom": 4.4 },
+      "moves": [
+        {
+          "side": "rescue",
+          "by": "land",
+          "icon": "🚂",
+          "label": { "en": "Longhorns to the Wichita refuge, 1927", "es": "Longhorns hacia el refugio de Wichita, 1927" },
+          "path": [[-98.4, 28.3], [-98.49, 29.42], [-97.74, 30.27], [-97.33, 32.75], [-98.49, 33.91], [-98.7, 34.74]]
+        }
+      ],
+      "places": [
+        {
+          "id": "texas-longhorn",
+          "name": { "en": "Texas Longhorn", "es": "Texas Longhorn" },
+          "at": [-98.4, 28.3],
+          "cat": "cattle",
+          "type": "breed",
+          "date": "1690",
+          "country": "USA",
+          "place": { "en": "South Texas, between the Nueces River and the Rio Grande, United States", "es": "El sur de Texas, entre el río Nueces y el río Bravo, Estados Unidos" },
+          "text": {
+            "en": "The rangy, long-horned cattle of South Texas, bred from Spanish cattle gone wild. Driven north by the million after the Civil War, they were nearly crossed out of existence by the 1920s.",
+            "es": "El ganado larguirucho y de cuernos largos del sur de Texas, nacido de vacas españolas que se volvieron cimarronas. Arreado al norte por millones tras la guerra de Secesión, casi desapareció por los cruces en la década de 1920."
+          },
+          "details": {
+            "en": "Longhorns are hardy, resist ticks and disease, calve easily and live long, qualities that the early breeders' push for heavier, faster-fattening cattle ignored. Their horns can span more than two metres. After the rescue herds, the Texas Longhorn Breeders Association of America was formed in 1964, and today the breed numbers in the hundreds of thousands, though many are crossbred.",
+            "es": "Los Longhorn son rústicos, resisten garrapatas y enfermedades, paren con facilidad y viven mucho, cualidades que ignoró el afán de los criadores por un ganado más pesado y de engorde más rápido. Sus cuernos pueden medir más de dos metros de punta a punta. Después de los rebaños de rescate, en 1964 se formó la Texas Longhorn Breeders Association of America, y hoy la raza suma cientos de miles de cabezas, aunque muchas son cruzas."
+          },
+          "wiki": { "en": "Texas Longhorn", "es": "Texas Longhorn (raza bovina)" }
+        },
+        {
+          "id": "wichita-mountains-longhorns",
+          "name": { "en": "The Longhorns of the Wichita Mountains", "es": "Los Longhorn de las montañas Wichita" },
+          "at": [-98.7, 34.74],
+          "cat": "cattle",
+          "type": "event",
+          "date": "1927-08",
+          "country": "USA",
+          "place": { "en": "Wichita Mountains Wildlife Refuge, Oklahoma, United States", "es": "Refugio de vida silvestre de las montañas Wichita, Oklahoma, Estados Unidos" },
+          "text": {
+            "en": "In August 1927 thirty Longhorns chosen from over 30,000 Texas cattle reached the Wichita Mountains refuge, where a herd of their descendants still grazes.",
+            "es": "En agosto de 1927 treinta Longhorn elegidos entre más de 30 000 cabezas de Texas llegaron al refugio de las montañas Wichita, donde todavía pasta un rebaño de sus descendientes."
+          },
+          "details": {
+            "en": "The refuge keeps its herd at a few hundred head, about what the range can carry, and sells the surplus at auction, so the refuge's bloodlines have spread to ranches across the country. It was one of the first times a government set out to save a domestic breed rather than a wild species, alongside the bison that share the same grassland.",
+            "es": "El refugio mantiene su rebaño en unos pocos cientos de cabezas, más o menos lo que soporta el campo, y vende el excedente en remate, así que sus linajes se han extendido a estancias de todo el país. Fue una de las primeras veces en que un gobierno se propuso salvar una raza doméstica y no una especie salvaje, junto a los bisontes que comparten el mismo pastizal."
+          },
+          "wiki": { "en": "Wichita Mountains Wildlife Refuge", "es": "" }
+        },
+        {
+          "id": "pineywoods",
+          "name": { "en": "Pineywoods", "es": "Pineywoods" },
+          "at": [-89.3, 31.1],
+          "cat": "cattle",
+          "type": "breed",
+          "date": "1800",
+          "country": "USA",
+          "place": { "en": "The pine forests of southern Mississippi and Alabama, United States", "es": "Los pinares del sur de Misisipi y Alabama, Estados Unidos" },
+          "text": {
+            "en": "Small, hardy cattle of Spanish descent, kept on the open range of the Gulf Coast pine woods for centuries and saved by a few families who never crossed their herds.",
+            "es": "Ganado pequeño y rústico de origen español, criado durante siglos en campo abierto en los pinares de la costa del Golfo y salvado por unas pocas familias que nunca cruzaron sus rebaños."
+          },
+          "details": {
+            "en": "Like the Longhorn, Pineywoods cattle came from Spanish stock and lived on poor forage in heat, insects and humidity. When open range ended in the mid-1900s, most were crossed with Brahman and British breeds. A handful of family herds in Mississippi and Alabama, kept pure for generations and known by their owners' names, became the base of the breed's recovery with help from The Livestock Conservancy.",
+            "es": "Como el Longhorn, el ganado Pineywoods venía de vacas españolas y vivía con pasto pobre, calor, insectos y humedad. Cuando se acabó el campo abierto a mediados del siglo XX, la mayoría se cruzó con Brahman y razas británicas. Unos pocos rebaños familiares de Misisipi y Alabama, mantenidos puros durante generaciones y conocidos por el apellido de sus dueños, fueron la base de la recuperación de la raza con ayuda de The Livestock Conservancy."
+          },
+          "wiki": { "en": "Pineywoods cattle", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1932",
+      "title": { "en": "The sheep of St Kilda", "es": "Las ovejas de San Kilda" },
+      "text": {
+        "en": "In 1930 the last people of St Kilda left their islands. In 1932, 107 Soay sheep, a breed like the first sheep of Europe, were moved from Soay to the main island, Hirta, where they still run wild.",
+        "es": "En 1930 los últimos habitantes de San Kilda dejaron sus islas. En 1932, 107 ovejas de Soay, una raza parecida a las primeras ovejas de Europa, fueron llevadas de Soay a la isla principal, Hirta, donde todavía viven libres."
+      },
+      "details": {
+        "en": "St Kilda, 64 km west of the Outer Hebrides, was lived in for thousands of years. Its people fished, caught seabirds and kept sheep. On the cliff island of Soay, whose Norse name means 'sheep island', lived small, brown, short-tailed sheep that shed their wool each year and look much like Neolithic sheep. On Boreray, the islanders kept a later, blackfaced flock. On 29 August 1930, at their own request, the last 36 islanders were taken off to the mainland. The Boreray sheep were left to go wild. In 1932 the new owner, Lord Dumfries, had 107 Soays moved to Hirta, where they took over the empty pastures. Since 1955 scientists have studied them, and since 1985 almost every sheep in Village Bay has been tagged and followed for life, one of the longest studies of a wild mammal. Their numbers rise and crash every few years. Soays were also taken to parks on the mainland, and both breeds are on the rare-breed lists.",
+        "es": "San Kilda, a 64 km al oeste de las Hébridas Exteriores, estuvo habitada durante miles de años. Su gente pescaba, cazaba aves marinas y criaba ovejas. En la isla acantilada de Soay, cuyo nombre nórdico significa «isla de las ovejas», vivían ovejas pequeñas, pardas y de cola corta que mudan la lana cada año y se parecen mucho a las ovejas del Neolítico. En Boreray, los isleños tenían un rebaño más reciente, de cara negra. El 29 de agosto de 1930, a pedido propio, los últimos 36 isleños fueron llevados a tierra firme. Las ovejas de Boreray quedaron libres. En 1932 el nuevo dueño, lord Dumfries, hizo llevar 107 ovejas de Soay a Hirta, donde ocuparon los pastos vacíos. Desde 1955 los científicos las estudian, y desde 1985 casi todas las ovejas de Village Bay se marcan y se siguen toda la vida, uno de los estudios más largos de un mamífero salvaje. Su número crece y se desploma cada pocos años. También se llevaron ovejas de Soay a parques del continente, y ambas razas figuran en las listas de razas raras."
+      },
+      "camera": { "lon": -8.58, "lat": 57.83, "zoom": 10.5 },
+      "moves": [
+        {
+          "side": "rescue",
+          "by": "sea",
+          "icon": "⛵",
+          "label": { "en": "107 Soays to Hirta, 1932", "es": "107 ovejas de Soay a Hirta, 1932" },
+          "path": [[-8.635, 57.862], [-8.665, 57.835], [-8.63, 57.8], [-8.585, 57.797], [-8.57, 57.805]]
+        }
+      ],
+      "places": [
+        {
+          "id": "soay",
+          "name": { "en": "Soay", "es": "Oveja de Soay" },
+          "at": [-8.62, 57.815],
+          "cat": "sheep",
+          "type": "breed",
+          "date": "900",
+          "country": "GBR",
+          "place": { "en": "Soay and Hirta, St Kilda, Scotland", "es": "Soay e Hirta, San Kilda, Escocia" },
+          "text": {
+            "en": "Small, brown, short-tailed sheep that look much like the first sheep farmed in Europe, wild on St Kilda since at least Viking times. They moult their wool, which was plucked rather than shorn.",
+            "es": "Ovejas pequeñas, pardas y de cola corta, muy parecidas a las primeras ovejas criadas en Europa, salvajes en San Kilda al menos desde la época vikinga. Mudan la lana, que se arrancaba en vez de esquilarse."
+          },
+          "details": {
+            "en": "When the Soay reached its island is unknown; DNA studies suggest it also carries a little of an old Hebridean breed crossed in during the 1800s. The Hirta flock, studied for decades, has taught biologists much about how weather, parasites and food shape a wild population, and about how climate change has made the sheep smaller as winters grew milder.",
+            "es": "No se sabe cuándo llegó la oveja de Soay a su isla; los estudios de ADN sugieren que también lleva algo de una antigua raza de las Hébridas cruzada en el siglo XIX. El rebaño de Hirta, estudiado durante décadas, ha enseñado mucho a los biólogos sobre cómo el clima, los parásitos y el alimento moldean una población salvaje, y sobre cómo el cambio climático ha hecho más pequeñas a las ovejas a medida que los inviernos se volvieron más suaves."
+          },
+          "wiki": { "en": "Soay sheep", "es": "Oveja de Soay" }
+        },
+        {
+          "id": "st-kilda-evacuation",
+          "name": { "en": "The evacuation of St Kilda", "es": "La evacuación de San Kilda" },
+          "at": [-8.57, 57.81],
+          "cat": "sheep",
+          "type": "event",
+          "date": "1930-08-29",
+          "country": "GBR",
+          "place": { "en": "Village Bay, Hirta, St Kilda, Scotland", "es": "Village Bay, Hirta, San Kilda, Escocia" },
+          "text": {
+            "en": "On 29 August 1930 the last 36 people of St Kilda left for the mainland at their own request, after illness, emigration and failing harvests had emptied their village.",
+            "es": "El 29 de agosto de 1930 los últimos 36 habitantes de San Kilda se fueron a tierra firme a pedido propio, después de que las enfermedades, la emigración y las malas cosechas vaciaran su aldea."
+          },
+          "details": {
+            "en": "The islanders sold most of their sheep before leaving, and the Boreray and Soay flocks were left behind. The islands were bought by Lord Dumfries in 1931 and passed to the National Trust for Scotland in 1957. St Kilda is a World Heritage site for both its nature and its culture, including the stone cleits where islanders stored food and the dykes of their sheep.",
+            "es": "Los isleños vendieron la mayoría de sus ovejas antes de irse, y los rebaños de Boreray y Soay quedaron atrás. Las islas fueron compradas por lord Dumfries en 1931 y pasaron al National Trust for Scotland en 1957. San Kilda es patrimonio de la humanidad por su naturaleza y por su cultura, incluidos los cleits de piedra donde los isleños guardaban comida y los muros de sus ovejas."
+          },
+          "wiki": { "en": "St Kilda, Scotland", "es": "San Kilda" },
+          "whs": 387
+        },
+        {
+          "id": "boreray-blackface",
+          "name": { "en": "Boreray", "es": "Oveja de Boreray" },
+          "at": [-8.49, 57.87],
+          "cat": "sheep",
+          "type": "breed",
+          "date": "1850",
+          "country": "GBR",
+          "place": { "en": "Boreray, St Kilda, Scotland", "es": "Boreray, San Kilda, Escocia" },
+          "text": {
+            "en": "The sheep of the St Kildans, left on the steep island of Boreray in 1930 and wild ever since. Only a few hundred live there, with small flocks kept on the mainland.",
+            "es": "La oveja de los habitantes de San Kilda, dejada en la empinada isla de Boreray en 1930 y salvaje desde entonces. Allí viven solo unos pocos cientos, y hay pequeños rebaños en tierra firme."
+          },
+          "details": {
+            "en": "The Boreray descends from the old Scottish Dunface crossed with early Blackface sheep in the 1800s. No one shears it, so it moults its wool on the cliffs. A few were brought off the island in the 1970s to start flocks on the mainland, and it is among the rarest sheep in Britain.",
+            "es": "La oveja de Boreray desciende de la antigua Dunface escocesa cruzada con las primeras ovejas Blackface en el siglo XIX. Nadie la esquila, así que muda la lana en los acantilados. En los años setenta se sacaron unas pocas de la isla para iniciar rebaños en tierra firme, y está entre las ovejas más raras de Gran Bretaña."
+          },
+          "wiki": { "en": "Boreray Blackface", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1955",
+      "title": { "en": "Breeds lost", "es": "Razas perdidas" },
+      "text": {
+        "en": "After the Second World War, governments urged farmers to keep only the most productive breeds. In 1955 a British report on pigs backed just three, and old pig breeds went extinct.",
+        "es": "Después de la Segunda Guerra Mundial, los gobiernos instaron a los granjeros a criar solo las razas más productivas. En 1955 un informe británico sobre los cerdos apoyó solo a tres, y razas antiguas de cerdos se extinguieron."
+      },
+      "details": {
+        "en": "Wartime hunger left Britain set on producing as much food as possible. The Howitt Report of 1955, by a government committee on pig production, recommended that farmers concentrate on the Large White, the Landrace and the Welsh, which suited the new bacon factories. The fat, slow-growing old breeds lost their markets. The Cumberland pig died out around 1960; the Lincolnshire Curly Coat, a huge lard pig with a woolly coat that had been sent as far as Hungary and Russia, followed in about 1972. The Dorset Gold Tip, the Yorkshire Blue and White and others had already gone. Cattle and sheep breeds shrank too, as artificial insemination spread a few bulls of a few breeds. By the early 1970s more than twenty British farm breeds had been lost since 1900. The same happened across Europe and soon the world, as Holstein cows, Large White pigs and white hybrid hens took over.",
+        "es": "El hambre de la guerra dejó a Gran Bretaña decidida a producir tanta comida como fuera posible. El informe Howitt de 1955, de un comité del gobierno sobre la producción porcina, recomendó que los granjeros se concentraran en el Large White, el Landrace y el Welsh, que convenían a las nuevas fábricas de tocino. Las razas antiguas, grasas y de crecimiento lento, perdieron sus mercados. El cerdo de Cumberland se extinguió hacia 1960; el Lincolnshire Curly Coat, un enorme cerdo de manteca con pelaje lanudo que se había enviado hasta Hungría y Rusia, lo siguió hacia 1972. El Dorset Gold Tip, el Yorkshire Blue and White y otros ya habían desaparecido. También se redujeron las razas de vacas y ovejas, a medida que la inseminación artificial difundía unos pocos toros de unas pocas razas. A comienzos de los años setenta, más de veinte razas de granja británicas se habían perdido desde 1900. Lo mismo ocurrió en toda Europa y pronto en el mundo, cuando las vacas Holstein, los cerdos Large White y las gallinas híbridas blancas se impusieron."
+      },
+      "camera": { "lon": -1.8, "lat": 53.4, "zoom": 5.6 },
+      "places": [
+        {
+          "id": "howitt-report",
+          "name": { "en": "The Howitt Report", "es": "El informe Howitt" },
+          "at": [-0.1269, 51.5035],
+          "cat": "pig",
+          "type": "work",
+          "date": "1955",
+          "by": { "en": "The Advisory Committee on the Development of Pig Production, chaired by Harold Howitt", "es": "El Comité Asesor para el Desarrollo de la Producción Porcina, presidido por Harold Howitt" },
+          "country": "GBR",
+          "place": { "en": "London, England", "es": "Londres, Inglaterra" },
+          "text": {
+            "en": "A British government report of 1955 that urged pig farmers to concentrate on three breeds, the Large White, the Landrace and the Welsh, hastening the decline of the old breeds.",
+            "es": "Un informe del gobierno británico de 1955 que instó a los criadores de cerdos a concentrarse en tres razas, el Large White, el Landrace y el Welsh, lo que aceleró el declive de las razas antiguas."
+          },
+          "details": {
+            "en": "The committee wanted lean pigs of uniform size for bacon and pork, to compete with Danish imports. Its advice was followed by breeders, by government grading schemes and by the new pig companies. The Tamworth, the Large Black, the Middle White, the Berkshire and the Gloucestershire Old Spots all became rare within two decades, and some breeds were lost before anyone thought to save them.",
+            "es": "El comité quería cerdos magros y de tamaño uniforme para tocino y carne, para competir con las importaciones danesas. Su consejo lo siguieron los criadores, los sistemas de clasificación del gobierno y las nuevas empresas porcinas. El Tamworth, el Large Black, el Middle White, el Berkshire y el Gloucestershire Old Spots se volvieron raros en dos décadas, y algunas razas se perdieron antes de que alguien pensara en salvarlas."
+          }
+        },
+        {
+          "id": "lincolnshire-curly-coat",
+          "name": { "en": "Lincolnshire Curly Coat", "es": "Lincolnshire Curly Coat" },
+          "at": [-0.35, 53.1],
+          "cat": "pig",
+          "type": "breed",
+          "date": "1850",
+          "until": "1972",
+          "country": "GBR",
+          "place": { "en": "Lincolnshire, England", "es": "Lincolnshire, Inglaterra" },
+          "text": {
+            "en": "A huge white lard pig with a curly, woolly coat that kept it warm in the fens and wolds of Lincolnshire. It went extinct in about 1972.",
+            "es": "Un enorme cerdo blanco de manteca, de pelaje rizado y lanudo que lo abrigaba en los pantanos y colinas de Lincolnshire. Se extinguió hacia 1972."
+          },
+          "details": {
+            "en": "Farm workers valued it because a single pig could give a family fat and bacon for a winter. Its hardiness won it buyers abroad, and it was crossed into breeds in Hungary and elsewhere. When fat went out of fashion and the post-war push for lean pigs came, it had no place. Its loss became one of the warnings that led to the rare-breed movement.",
+            "es": "Los peones de campo lo apreciaban porque un solo cerdo podía dar a una familia grasa y tocino para todo un invierno. Su rusticidad le ganó compradores en el exterior, y se cruzó con razas de Hungría y otros lugares. Cuando la grasa pasó de moda y llegó el empuje de posguerra por los cerdos magros, no tuvo lugar. Su pérdida fue una de las advertencias que dieron origen al movimiento de las razas raras."
+          },
+          "wiki": { "en": "Lincolnshire Curly Coat", "es": "" }
+        },
+        {
+          "id": "cumberland-pig",
+          "name": { "en": "Cumberland pig", "es": "Cerdo de Cumberland" },
+          "at": [-2.93, 54.89],
+          "cat": "pig",
+          "type": "breed",
+          "date": "1850",
+          "until": "1960",
+          "country": "GBR",
+          "place": { "en": "Cumberland (now Cumbria), England", "es": "Cumberland (hoy Cumbria), Inglaterra" },
+          "text": {
+            "en": "A white, lop-eared pig of the north-west of England, the source of Cumberland sausage and ham. It died out around 1960.",
+            "es": "Un cerdo blanco de orejas caídas del noroeste de Inglaterra, origen del embutido y el jamón de Cumberland. Se extinguió hacia 1960."
+          },
+          "details": {
+            "en": "Cottagers and farmers in Cumberland kept these pigs to cure into hams and the long coiled sausage that still bears the county's name. The breed was never organised and gained no place in the new pig industry. The last known boar died about 1960. Cumberland sausage lives on, made from other breeds.",
+            "es": "Los campesinos y granjeros de Cumberland criaban estos cerdos para curar jamones y el largo embutido enrollado que todavía lleva el nombre del condado. La raza nunca se organizó y no encontró lugar en la nueva industria porcina. El último verraco conocido murió hacia 1960. El embutido de Cumberland sigue vivo, hecho con otras razas."
+          },
+          "wiki": { "en": "Cumberland pig", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1973",
+      "title": { "en": "The Rare Breeds Survival Trust", "es": "La Rare Breeds Survival Trust" },
+      "text": {
+        "en": "In 1973 farmers, zoo people and enthusiasts founded the Rare Breeds Survival Trust in Britain, led by Joe Henson. No native British farm breed has been lost since.",
+        "es": "En 1973 granjeros, gente de zoológicos y aficionados fundaron la Rare Breeds Survival Trust en Gran Bretaña, encabezados por Joe Henson. Desde entonces no se ha perdido ninguna raza de granja británica."
+      },
+      "details": {
+        "en": "In the late 1960s a working party of the Zoological Society of London and the Royal Agricultural Society listed breeds in danger and began collecting animals, some kept at Whipsnade Zoo. Joe Henson, a farmer and vet's son, had in 1971 opened the Cotswold Farm Park near Guiting Power, the first farm park to show the public rare breeds: Cotswold sheep, Gloucester cattle, Old Spots pigs. In 1973 he became the first chairman of the new Rare Breeds Survival Trust, a charity that keeps a watchlist of breeds by number of breeding females, runs a gene bank, and links breeders. It bought Linga Holm in Orkney for a North Ronaldsay reserve flock, supported shows and sales, and encouraged farmers to keep pure breeding stock. The Cotswold sheep, down to a few hundred, and the White Park and Gloucester cattle came back. Similar groups followed across Europe, the Americas and Australia.",
+        "es": "A fines de los años sesenta, un grupo de trabajo de la Sociedad Zoológica de Londres y la Real Sociedad Agrícola listó las razas en peligro y empezó a reunir animales, algunos en el zoológico de Whipsnade. Joe Henson, granjero e hijo de veterinario, había abierto en 1971 el Cotswold Farm Park, cerca de Guiting Power, el primer parque granja que mostraba razas raras al público: ovejas Cotswold, vacas Gloucester, cerdos Old Spots. En 1973 fue el primer presidente de la nueva Rare Breeds Survival Trust, una entidad benéfica que lleva una lista de vigilancia de las razas según el número de hembras de cría, mantiene un banco de genes y pone en contacto a los criadores. Compró Linga Holm, en las Orcadas, para un rebaño de reserva de North Ronaldsay, apoyó exposiciones y ventas y animó a los granjeros a mantener animales puros para la cría. La oveja Cotswold, reducida a unos pocos cientos, y las vacas White Park y Gloucester se recuperaron. Siguieron grupos parecidos en Europa, América y Australia."
+      },
+      "camera": { "lon": -1.7, "lat": 52.1, "zoom": 7.6 },
+      "places": [
+        {
+          "id": "joe-henson",
+          "name": { "en": "Joe Henson", "es": "Joe Henson" },
+          "at": [-1.857, 51.917],
+          "cat": "sheep",
+          "type": "person",
+          "date": "1973",
+          "life": ["1932", "2011"],
+          "country": "GBR",
+          "place": { "en": "Cotswold Farm Park, Guiting Power, Gloucestershire, England", "es": "Cotswold Farm Park, Guiting Power, Gloucestershire, Inglaterra" },
+          "text": {
+            "en": "A Gloucestershire farmer who opened the Cotswold Farm Park in 1971 and was the founding chairman of the Rare Breeds Survival Trust in 1973.",
+            "es": "Un granjero de Gloucestershire que abrió el Cotswold Farm Park en 1971 y fue el primer presidente de la Rare Breeds Survival Trust en 1973."
+          },
+          "details": {
+            "en": "Henson began collecting rare breeds in the 1960s, when they were being sent to slaughter as unprofitable, and saw that the public would pay to see them, which could fund their keep. He was an early champion of the idea that old breeds hold genes farming may need in the future: hardiness, mothering ability, resistance to disease. His family still runs the farm park.",
+            "es": "Henson empezó a reunir razas raras en los años sesenta, cuando se las mandaba al matadero por poco rentables, y vio que el público pagaría por verlas, lo que podía costear su cuidado. Fue uno de los primeros en defender la idea de que las razas antiguas guardan genes que la ganadería puede necesitar en el futuro: rusticidad, buena crianza, resistencia a enfermedades. Su familia todavía maneja el parque granja."
+          }
+        },
+        {
+          "id": "cotswold-farm-park",
+          "name": { "en": "Cotswold Farm Park", "es": "Cotswold Farm Park" },
+          "at": [-1.8645, 51.9235],
+          "cat": "sheep",
+          "type": "site",
+          "date": "1971",
+          "country": "GBR",
+          "place": { "en": "Near Guiting Power, Gloucestershire, England", "es": "Cerca de Guiting Power, Gloucestershire, Inglaterra" },
+          "text": {
+            "en": "Opened in 1971, the first farm park in Britain to show rare breeds of farm animals to the public, a model copied across the country.",
+            "es": "Abierto en 1971, el primer parque granja de Gran Bretaña que mostró al público razas raras de animales de granja, un modelo copiado en todo el país."
+          },
+          "details": {
+            "en": "Visitors could see sheep, cattle, pigs, goats and poultry of breeds that had vanished from ordinary farms, with signs explaining where they came from and why they mattered. Income from visitors helped pay for keeping the animals. Dozens of rare-breed farm parks followed in Britain and abroad, and RBST later accredited them.",
+            "es": "Los visitantes podían ver ovejas, vacas, cerdos, cabras y aves de razas que habían desaparecido de las granjas comunes, con carteles que explicaban de dónde venían y por qué importaban. Lo que pagaban los visitantes ayudaba a costear el cuidado de los animales. Siguieron decenas de parques granja de razas raras en Gran Bretaña y el exterior, y la RBST los acreditó después."
+          }
+        },
+        {
+          "id": "rare-breeds-survival-trust",
+          "name": { "en": "Rare Breeds Survival Trust", "es": "Rare Breeds Survival Trust" },
+          "at": [-1.516, 52.344],
+          "cat": "sheep",
+          "type": "institution",
+          "date": "1973",
+          "country": "GBR",
+          "place": { "en": "Stoneleigh Park, Warwickshire, England", "es": "Stoneleigh Park, Warwickshire, Inglaterra" },
+          "text": {
+            "en": "The British charity founded in 1973 to save native breeds of farm animals. It keeps a watchlist of breeds at risk and a gene bank of frozen semen and embryos.",
+            "es": "La entidad benéfica británica fundada en 1973 para salvar las razas nativas de animales de granja. Lleva una lista de vigilancia de las razas en riesgo y un banco de genes de semen y embriones congelados."
+          },
+          "details": {
+            "en": "The trust ranks breeds by how many registered breeding females they have, from critical to at risk, and updates its watchlist each year. It runs approved conservation farms, markets and a gene bank, and campaigns for rare breeds in farm policy. Its claim that no British breed has gone extinct since its founding is its proudest boast, though some, such as the Vaynol cattle, came very close.",
+            "es": "La fundación clasifica las razas según cuántas hembras de cría registradas tienen, de críticas a en riesgo, y actualiza su lista cada año. Gestiona granjas de conservación aprobadas, mercados y un banco de genes, y hace campaña por las razas raras en la política agraria. Su mayor orgullo es que ninguna raza británica se ha extinguido desde su fundación, aunque algunas, como el ganado Vaynol, estuvieron muy cerca."
+          },
+          "wiki": { "en": "Rare Breeds Survival Trust", "es": "" }
+        },
+        {
+          "id": "cotswold",
+          "name": { "en": "Cotswold", "es": "Oveja Cotswold" },
+          "at": [-1.837, 51.83],
+          "cat": "sheep",
+          "type": "breed",
+          "date": "1300",
+          "country": "GBR",
+          "place": { "en": "Northleach and the Cotswold Hills, Gloucestershire, England", "es": "Northleach y las colinas de los Cotswolds, Gloucestershire, Inglaterra" },
+          "text": {
+            "en": "The 'Cotswold Lion', the big longwool sheep whose fleece made the Cotswolds rich in the Middle Ages, down to a few hundred by the 1960s and brought back by rare-breed farmers.",
+            "es": "El «león de los Cotswolds», la gran oveja de lana larga cuyo vellón enriqueció a los Cotswolds en la Edad Media, reducida a unos pocos cientos en los años sesenta y recuperada por criadores de razas raras."
+          },
+          "details": {
+            "en": "In the 1960s only one large flock, at Aldsworth, kept the breed going. Henson and a few others bought ewes and rams and spread them among farms, and the Cotswold Sheep Society was revived. The breed is still on the watchlist but secure enough that its wool is again spun and sold, and it appears on the logo of the Cotswolds National Landscape.",
+            "es": "En los años sesenta solo un gran rebaño, en Aldsworth, mantenía viva la raza. Henson y unos pocos más compraron ovejas y carneros y los repartieron entre granjas, y se reavivó la Cotswold Sheep Society. La raza sigue en la lista de vigilancia, pero lo bastante segura como para que su lana vuelva a hilarse y venderse, y aparece en el logotipo del paisaje nacional de los Cotswolds."
+          },
+          "wiki": { "en": "Cotswold sheep", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1977-03-16",
+      "title": { "en": "The Livestock Conservancy", "es": "The Livestock Conservancy" },
+      "text": {
+        "en": "On 16 March 1977 American farmers and scientists founded the American Minor Breeds Conservancy in Vermont, now The Livestock Conservancy. The same year a Utah scientist set out to save the Navajo-Churro.",
+        "es": "El 16 de marzo de 1977 granjeros y científicos estadounidenses fundaron en Vermont la American Minor Breeds Conservancy, hoy The Livestock Conservancy. Ese mismo año un científico de Utah se propuso salvar a la oveja navajo-churro."
+      },
+      "details": {
+        "en": "American farms had lost their old breeds as fast as Britain's. The new conservancy, renamed The American Livestock Breeds Conservancy in 1993 and The Livestock Conservancy in 2013, moved to Pittsboro, North Carolina, in 1985. Its census of breeds produced the Conservation Priority List, which ranks cattle, sheep, goats, pigs, horses, donkeys, rabbits and poultry from critical to recovering, and it tracks down old herds and flocks, such as the Pineywoods cattle of Mississippi and the feral Ossabaw hogs of Georgia's coast. In 1977 Lyle McNeal, an animal scientist at Utah State University, began the Navajo Sheep Project to gather the last old-type churro sheep, which had nearly vanished after the livestock reductions of the 1930s, and to return breeding stock to Navajo families and weavers. The conservancy's motto is that a breed is saved by being used: kept on farms, eaten, ridden or spun.",
+        "es": "Las granjas de Estados Unidos habían perdido sus razas antiguas tan rápido como las de Gran Bretaña. La nueva organización, que pasó a llamarse American Livestock Breeds Conservancy en 1993 y The Livestock Conservancy en 2013, se mudó a Pittsboro, Carolina del Norte, en 1985. Su censo de razas dio lugar a la Lista de Prioridades de Conservación, que clasifica vacas, ovejas, cabras, cerdos, caballos, burros, conejos y aves de críticas a en recuperación, y rastrea rebaños antiguos, como el ganado Pineywoods de Misisipi y los cerdos asilvestrados de Ossabaw, en la costa de Georgia. En 1977 Lyle McNeal, zootecnista de la Universidad Estatal de Utah, inició el Navajo Sheep Project para reunir las últimas ovejas churras del tipo antiguo, que casi habían desaparecido tras las reducciones de ganado de los años treinta, y devolver animales de cría a familias y tejedoras navajas. El lema de la organización es que una raza se salva usándola: criándola en granjas, comiéndola, montándola o hilando su lana."
+      },
+      "camera": { "lon": -95, "lat": 37, "zoom": 3.4 },
+      "places": [
+        {
+          "id": "livestock-conservancy",
+          "name": { "en": "The Livestock Conservancy", "es": "The Livestock Conservancy" },
+          "at": [-79.1772, 35.7202],
+          "cat": "cattle",
+          "type": "institution",
+          "date": "1977",
+          "country": "USA",
+          "place": { "en": "Pittsboro, North Carolina, United States", "es": "Pittsboro, Carolina del Norte, Estados Unidos" },
+          "text": {
+            "en": "The American charity founded in Vermont on 16 March 1977 as the American Minor Breeds Conservancy, which keeps the Conservation Priority List of rare livestock and poultry breeds.",
+            "es": "La organización estadounidense fundada en Vermont el 16 de marzo de 1977 como American Minor Breeds Conservancy, que lleva la Lista de Prioridades de Conservación de las razas raras de ganado y aves."
+          },
+          "details": {
+            "en": "The conservancy studies breeds' histories and numbers, keeps herd books for some, and helps breeders find markets. It has counted more than 150 breeds on its list. Among its successes are breeds that have moved from critical to recovering, such as the Dexter and Tamworth, while others, like the Pineywoods cattle and the Ossabaw hog, remain rare.",
+            "es": "La organización estudia la historia y el número de las razas, lleva libros genealógicos de algunas y ayuda a los criadores a encontrar mercados. Ha contado más de 150 razas en su lista. Entre sus logros hay razas que pasaron de críticas a en recuperación, como la Dexter y el Tamworth, mientras que otras, como el ganado Pineywoods y el cerdo de Ossabaw, siguen siendo raras."
+          },
+          "wiki": { "en": "The Livestock Conservancy", "es": "" }
+        },
+        {
+          "id": "navajo-sheep-project",
+          "name": { "en": "The Navajo Sheep Project", "es": "El Navajo Sheep Project" },
+          "at": [-111.8133, 41.7452],
+          "cat": "sheep",
+          "type": "event",
+          "date": "1977",
+          "country": "USA",
+          "place": { "en": "Utah State University, Logan, Utah, United States", "es": "Universidad Estatal de Utah, Logan, Utah, Estados Unidos" },
+          "text": {
+            "en": "Lyle McNeal's project, begun in 1977, to gather the last old-type churro sheep from remote corners of the Navajo Nation and give breeding stock back to Navajo families.",
+            "es": "El proyecto de Lyle McNeal, iniciado en 1977, para reunir las últimas ovejas churras del tipo antiguo en rincones apartados de la Nación Navaja y devolver animales de cría a familias navajas."
+          },
+          "details": {
+            "en": "McNeal searched the reservation for sheep with the old churro traits: long, low-grease wool, many colours and often four horns. With a few dozen animals he started a breeding flock and lent rams and ewes to Navajo families. A breed association followed in 1986. Navajo weavers and Diné-run groups now lead much of the work, and churro wool rugs again fetch high prices.",
+            "es": "McNeal recorrió la reserva buscando ovejas con los rasgos churros antiguos: lana larga y poco grasosa, muchos colores y a menudo cuatro cuernos. Con unas pocas decenas de animales formó un rebaño de cría y prestó carneros y ovejas a familias navajas. En 1986 siguió una asociación de la raza. Hoy las tejedoras navajas y grupos dirigidos por diné encabezan buena parte del trabajo, y las alfombras de lana churra vuelven a alcanzar precios altos."
+          }
+        },
+        {
+          "id": "navajo-churro",
+          "name": { "en": "Navajo-Churro", "es": "Navajo churro" },
+          "at": [-109.53, 36.15],
+          "cat": "sheep",
+          "type": "breed",
+          "date": "1598",
+          "country": "USA",
+          "place": { "en": "The Navajo country around Canyon de Chelly, Arizona, USA", "es": "El país navajo en torno al cañón de Chelly, Arizona, Estados Unidos" },
+          "text": {
+            "en": "The sheep of the Navajo, bred from Spanish churros brought to New Mexico in 1598. Down to a few hundred of the old type by the 1970s, it has been brought back.",
+            "es": "La oveja de los navajos, criada a partir de las churras españolas llevadas a Nuevo México en 1598. Reducida a unos pocos cientos del tipo antiguo en los años setenta, se ha recuperado."
+          },
+          "details": {
+            "en": "Navajo families had kept churros for three centuries, but US troops destroyed flocks in 1864 and federal programmes in the 1930s killed hundreds of thousands and pushed heavier-wooled breeds. The surviving churros lived in remote canyons. Since 1977 the breed has grown to thousands of registered sheep, and it is now listed as recovering.",
+            "es": "Las familias navajas habían criado churras durante tres siglos, pero las tropas de Estados Unidos destruyeron rebaños en 1864 y los programas federales de los años treinta mataron cientos de miles e impusieron razas de lana más pesada. Las churras sobrevivientes vivían en cañones apartados. Desde 1977 la raza ha crecido a miles de ovejas registradas, y hoy figura como en recuperación."
+          },
+          "wiki": { "en": "Navajo-Churro", "es": "Navajo churro" }
+        },
+        {
+          "id": "ossabaw-island-hog",
+          "name": { "en": "Ossabaw Island Hog", "es": "Cerdo de la isla Ossabaw" },
+          "at": [-81.09, 31.78],
+          "cat": "pig",
+          "type": "breed",
+          "date": "1550",
+          "country": "USA",
+          "place": { "en": "Ossabaw Island, Georgia, USA", "es": "Isla Ossabaw, Georgia, Estados Unidos" },
+          "text": {
+            "en": "Small, hairy feral pigs descended from pigs left by the Spanish on Georgia's coast in the 1500s. Lean seasons on their island made them experts at storing fat.",
+            "es": "Cerdos asilvestrados, pequeños y peludos, descendientes de los cerdos que dejaron los españoles en la costa de Georgia en el siglo XVI. Las temporadas de escasez en su isla los hicieron expertos en almacenar grasa."
+          },
+          "details": {
+            "en": "Ossabaw's hogs are a problem on their island, where they dig up turtle nests, and the state has culled them. Breeders took some to the mainland, where they are kept for meat prized by chefs and studied by scientists for their 'thrifty' metabolism, which resembles type 2 diabetes in people. They show how a feral population can be both a pest and a rare breed.",
+            "es": "Los cerdos de Ossabaw son un problema en su isla, donde escarban los nidos de tortugas, y el estado los ha sacrificado. Los criadores llevaron algunos al continente, donde se crían por su carne, apreciada por los cocineros, y los científicos los estudian por su metabolismo «ahorrador», parecido a la diabetes tipo 2 de las personas. Muestran cómo una población asilvestrada puede ser a la vez una plaga y una raza rara."
+          },
+          "wiki": { "en": "Ossabaw Island Hog", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1991",
+      "title": { "en": "The Mangalica comes back", "es": "La vuelta de la Mangalica" },
+      "text": {
+        "en": "Hungary's curly-coated lard pig, the Mangalica, once numbered in millions. By 1991 fewer than 200 were left, when a geneticist and a Spanish ham maker set out to save it.",
+        "es": "El cerdo de manteca de pelo rizado de Hungría, la Mangalica, llegó a contarse por millones. En 1991 quedaban menos de 200, cuando un genetista y un fabricante de jamón español se propusieron salvarlo."
+      },
+      "details": {
+        "en": "The Mangalica was made in the 1830s on Archduke Joseph's estate at Kisjenő, by crossing Serbian Šumadija pigs with Hungarian breeds. Hardy and very fat, it became the great lard pig of the Carpathian Basin, sent to Vienna and Budapest by the trainload. After the Second World War, collective farms switched to lean, fast-growing breeds, vegetable oil replaced lard, and the Mangalica nearly vanished. In 1991 the Hungarian geneticist Péter Tóth, with Juan Vicente Olmos of the Spanish ham firm Monte Nevado, bought up the last herds. Olmos saw that the fat, marbled meat suited dry-cured ham like that of Spain's Iberian pig. A breeders' association was refounded, the breed was declared a national treasure in 2004, and numbers grew into the tens of thousands, with Mangalica ham and sausage sold around the world. Hungary's grey cattle and Racka sheep went through similar rescues.",
+        "es": "La Mangalica se formó en la década de 1830 en la finca del archiduque José en Kisjenő, cruzando cerdos serbios de Šumadija con razas húngaras. Rústica y muy grasa, se convirtió en el gran cerdo de manteca de la cuenca de los Cárpatos, enviada a Viena y Budapest en trenes enteros. Después de la Segunda Guerra Mundial, las granjas colectivas pasaron a razas magras de crecimiento rápido, el aceite vegetal reemplazó a la manteca, y la Mangalica casi desapareció. En 1991 el genetista húngaro Péter Tóth, junto con Juan Vicente Olmos, de la empresa española de jamones Monte Nevado, compró los últimos rebaños. Olmos vio que su carne grasa y veteada servía para el jamón curado, como la del cerdo ibérico de España. Se refundó una asociación de criadores, la raza fue declarada tesoro nacional en 2004 y su número creció hasta decenas de miles, con jamón y embutidos de Mangalica vendidos en todo el mundo. Las vacas grises y las ovejas racka de Hungría pasaron por rescates parecidos."
+      },
+      "camera": { "lon": 20.5, "lat": 46.8, "zoom": 6.2 },
+      "places": [
+        {
+          "id": "mangalica",
+          "name": { "en": "Mangalica", "es": "Mangalica" },
+          "at": [21.516, 46.523],
+          "cat": "pig",
+          "type": "breed",
+          "date": "1833",
+          "country": "ROU",
+          "place": { "en": "Archduke Joseph’s estate at Kisjenő (now Chișineu-Criș, Romania), on the Hungarian plain", "es": "La finca del archiduque José en Kisjenő (hoy Chișineu-Criș, Rumania), en la llanura húngara" },
+          "text": {
+            "en": "A curly-coated lard pig, blonde, black or red, bred in Hungary from 1833. Once the commonest pig of the Carpathian Basin, it fell below 200 animals in 1991 and has been revived.",
+            "es": "Un cerdo de manteca de pelo rizado, rubio, negro o rojo, criado en Hungría desde 1833. Antes el cerdo más común de la cuenca de los Cárpatos, bajó de 200 animales en 1991 y se ha recuperado."
+          },
+          "details": {
+            "en": "The Mangalica's woolly coat lets it live outdoors in cold winters, and it grows slowly, reaching slaughter weight in more than a year, against a few months for a modern pig. Its fat is rich in unsaturated fatty acids. Breeders now keep it mostly outdoors in herds on the plains of Hungary, and in Austria, Romania, Spain and Britain.",
+            "es": "El pelaje lanudo de la Mangalica le permite vivir al aire libre en inviernos fríos, y crece despacio: llega al peso de faena en más de un año, frente a unos pocos meses de un cerdo moderno. Su grasa es rica en ácidos grasos insaturados. Los criadores la tienen hoy sobre todo al aire libre, en piaras de las llanuras de Hungría, y en Austria, Rumania, España y Gran Bretaña."
+          },
+          "wiki": { "en": "Mangalica", "es": "Mangalica" }
+        },
+        {
+          "id": "mangalica-rescue-1991",
+          "name": { "en": "The Mangalica rescue", "es": "El rescate de la Mangalica" },
+          "at": [20.15, 46.25],
+          "cat": "pig",
+          "type": "event",
+          "date": "1991",
+          "country": "HUN",
+          "place": { "en": "The Great Hungarian Plain, Hungary", "es": "La gran llanura húngara, Hungría" },
+          "text": {
+            "en": "In 1991 Péter Tóth and the Spanish ham maker Juan Vicente Olmos bought most of the fewer than 200 Mangalica pigs left in Hungary and began breeding them for cured ham.",
+            "es": "En 1991 Péter Tóth y el fabricante de jamón español Juan Vicente Olmos compraron la mayoría de los menos de 200 cerdos Mangalica que quedaban en Hungría y empezaron a criarlos para jamón curado."
+          },
+          "details": {
+            "en": "Their company built a market first in Spain and then worldwide, paying farmers to raise Mangalicas under contract. It showed that a rare breed could be saved by giving it a valuable product. Hungary later honoured the work, and the Mangalica became one of its 'Hungaricums', national treasures. Critics note that the boom brought crossbreds sold as pure Mangalica.",
+            "es": "Su empresa abrió un mercado primero en España y luego en el mundo, y pagaba a granjeros para criar Mangalicas por contrato. Demostró que una raza rara podía salvarse dándole un producto valioso. Hungría reconoció después ese trabajo, y la Mangalica pasó a ser uno de sus «hungaricum», tesoros nacionales. Los críticos señalan que el auge trajo cruzas vendidas como Mangalica pura."
+          }
+        },
+        {
+          "id": "hungarian-grey",
+          "name": { "en": "Hungarian Grey", "es": "Gris húngaro" },
+          "at": [21.15, 47.58],
+          "cat": "cattle",
+          "type": "breed",
+          "date": "1500",
+          "country": "HUN",
+          "place": { "en": "The Hortobágy puszta, Great Hungarian Plain, Hungary", "es": "La puszta de Hortobágy, gran llanura húngara, Hungría" },
+          "text": {
+            "en": "The grey, long-horned cattle of the Hungarian plain, driven in great herds to Vienna and Venice from the 1500s. Down to a few hundred by the 1960s, they were saved as a living heritage.",
+            "es": "El ganado gris de cuernos largos de la llanura húngara, arreado en grandes manadas a Viena y Venecia desde el siglo XVI. Reducido a unos pocos cientos en los años sesenta, se salvó como patrimonio vivo."
+          },
+          "details": {
+            "en": "Legend says the Magyars brought these cattle in the 800s; that is not proven. Once used as draught oxen and for beef, they lost their place to tractors and to Simmental cattle. State farms kept small herds, and in the Hortobágy National Park they now graze the puszta again, with herdsmen and their dogs, a sight for visitors and a store of hardy genes.",
+            "es": "La leyenda dice que los magiares trajeron este ganado en el siglo IX; no está probado. Usado como bueyes de tiro y para carne, perdió su lugar ante los tractores y las vacas Simmental. Las granjas estatales mantuvieron pequeños rebaños, y en el Parque Nacional de Hortobágy vuelve a pastar en la puszta, con sus pastores y sus perros, un espectáculo para los visitantes y una reserva de genes rústicos."
+          },
+          "wiki": { "en": "Hungarian Grey", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1998-07",
+      "title": { "en": "Elsie, the cloned cow", "es": "Elsie, la vaca clonada" },
+      "text": {
+        "en": "Cattle left on remote Enderby Island ran wild for a century. When the last cow was rescued, scientists cloned her: Elsie, born in July 1998, saved a breed with a single animal.",
+        "es": "Unas vacas dejadas en la remota isla Enderby vivieron salvajes durante un siglo. Cuando se rescató a la última vaca, los científicos la clonaron: Elsie, nacida en julio de 1998, salvó una raza a partir de un solo animal."
+      },
+      "details": {
+        "en": "Enderby Island, in the sub-Antarctic Auckland Islands 465 km south of New Zealand, was briefly farmed in the 1890s. When the lease was given up, a few cattle were left behind, and by the 1990s about 50 lived wild in the scrub, cut off from all other cattle. To protect the islands' rare plants and seabirds, the Department of Conservation decided to remove them. Before they were shot, members of the Rare Breeds Conservation Society of New Zealand got permission to save what they could. In 1993 they brought off a cow, Lady, and her calf, which died. Scientists at AgResearch's Ruakura centre in Hamilton collected eggs and frozen semen, and in July 1998 Dr David Wells's team produced Elsie, a clone made from one of Lady's cells. Further clones, and a bull calf bred by embryo transfer, made a small herd. Enderby Island cattle now live on a few farms in New Zealand, among the rarest cattle in the world.",
+        "es": "La isla Enderby, en las islas subantárticas Auckland, a 465 km al sur de Nueva Zelanda, tuvo una breve explotación ganadera en la década de 1890. Cuando se abandonó el arriendo, quedaron unas pocas vacas, y en los años noventa unas 50 vivían salvajes entre los matorrales, aisladas de cualquier otro ganado. Para proteger las plantas raras y las aves marinas de las islas, el Departamento de Conservación decidió eliminarlas. Antes de que se las sacrificara, miembros de la Rare Breeds Conservation Society de Nueva Zelanda obtuvieron permiso para salvar lo que pudieran. En 1993 sacaron a una vaca, Lady, y a su ternera, que murió. Científicos del centro Ruakura de AgResearch, en Hamilton, recogieron óvulos y semen congelado, y en julio de 1998 el equipo del doctor David Wells obtuvo a Elsie, un clon hecho a partir de una célula de Lady. Nuevos clones, y un ternero macho logrado por transferencia de embriones, formaron un pequeño rebaño. Las vacas de la isla Enderby viven hoy en unas pocas granjas de Nueva Zelanda, entre las vacas más raras del mundo."
+      },
+      "camera": { "lon": 171, "lat": -43, "zoom": 4.2 },
+      "moves": [
+        {
+          "side": "rescue",
+          "by": "sea",
+          "icon": "🚢",
+          "label": { "en": "Lady, the last cow, brought to the mainland, 1993", "es": "Lady, la última vaca, llevada a tierra firme, 1993" },
+          "path": [[166.29, -50.495], [166.5, -49.0], [168.6, -47.3], [168.35, -46.62]]
+        }
+      ],
+      "places": [
+        {
+          "id": "enderby-island-cattle",
+          "name": { "en": "Enderby Island cattle", "es": "Ganado de la isla Enderby" },
+          "at": [166.29, -50.495],
+          "cat": "cattle",
+          "type": "breed",
+          "date": "1894",
+          "country": "NZL",
+          "place": { "en": "Enderby Island, Auckland Islands, New Zealand", "es": "Isla Enderby, islas Auckland, Nueva Zelanda" },
+          "text": {
+            "en": "Cattle left on sub-Antarctic Enderby Island in the 1890s that lived wild and alone for a century. The island herd was removed in the 1990s; a breed saved by cloning survives.",
+            "es": "Vacas dejadas en la isla subantártica Enderby en la década de 1890 que vivieron salvajes y aisladas durante un siglo. El rebaño de la isla se eliminó en los años noventa; sobrevive una raza salvada por clonación."
+          },
+          "details": {
+            "en": "The cattle were probably of Shorthorn type, and a century of isolation in wind, cold and poor grazing made them small and hardy. Their genes are unlike those of any other New Zealand cattle. Their removal helped the recovery of the island's megaherbs, and of yellow-eyed penguins and sea lions. The surviving herd is kept by a handful of breeders.",
+            "es": "Las vacas eran probablemente de tipo Shorthorn, y un siglo de aislamiento con viento, frío y pasto pobre las volvió pequeñas y rústicas. Sus genes no se parecen a los de ningún otro ganado de Nueva Zelanda. Su retiro ayudó a recuperar las megahierbas de la isla, los pingüinos de ojo amarillo y los lobos marinos. El rebaño sobreviviente lo mantiene un puñado de criadores."
+          },
+          "wiki": { "en": "Enderby Island cattle", "es": "" }
+        },
+        {
+          "id": "elsie-the-cow",
+          "name": { "en": "Elsie, the cloned cow", "es": "Elsie, la vaca clonada" },
+          "at": [175.317, -37.773],
+          "cat": "cattle",
+          "type": "animal",
+          "date": "1998-07",
+          "country": "NZL",
+          "place": { "en": "AgResearch Ruakura, Hamilton, New Zealand", "es": "AgResearch Ruakura, Hamilton, Nueva Zelanda" },
+          "text": {
+            "en": "A clone of Lady, the last Enderby Island cow, born in July 1998 at Ruakura: the first time cloning was used to save a rare breed from extinction.",
+            "es": "Un clon de Lady, la última vaca de la isla Enderby, nacido en julio de 1998 en Ruakura: la primera vez que se usó la clonación para salvar una raza rara de la extinción."
+          },
+          "details": {
+            "en": "Elsie was made by nuclear transfer, the method that had produced Dolly the sheep in Scotland two years before: the nucleus of one of Lady's body cells was put into an egg cell whose own nucleus had been removed. The team reported it in a scientific journal in 1998. Elsie and later clones went on to have calves, and cloning has since been offered as a tool for gene banks, though it remains costly and rarely used.",
+            "es": "Elsie se obtuvo por transferencia nuclear, el método con el que dos años antes se había creado la oveja Dolly en Escocia: el núcleo de una célula del cuerpo de Lady se puso en un óvulo al que se le había quitado su propio núcleo. El equipo lo informó en una revista científica en 1998. Elsie y los clones posteriores tuvieron terneros, y desde entonces la clonación se ha propuesto como herramienta para los bancos de genes, aunque sigue siendo cara y poco usada."
+          }
+        }
+      ]
+    },
+    {
+      "date": "2001-02-20",
+      "title": { "en": "Foot-and-mouth and the Herdwick", "es": "La fiebre aftosa y la Herdwick" },
+      "text": {
+        "en": "In 2001 foot-and-mouth disease swept Britain, and more than six million animals were killed. In the Lake District, whole flocks of hefted Herdwick sheep were lost, along with their knowledge of the fells.",
+        "es": "En 2001 la fiebre aftosa arrasó Gran Bretaña, y se mataron más de seis millones de animales. En el Distrito de los Lagos se perdieron rebaños enteros de ovejas Herdwick apegadas a su cerro, con todo lo que sabían de la montaña."
+      },
+      "details": {
+        "en": "On 19 February 2001 a vet found foot-and-mouth disease in pigs at an abattoir in Essex; it was confirmed the next day. By then sheep sold through markets had spread it across the country. To stamp it out, the government ordered the killing of infected herds and of animals on neighbouring farms, sometimes healthy ones. More than six million cattle, sheep and pigs were killed, by some counts many more, and pyres of carcasses burned in the countryside. Cumbria was hit hardest. Herdwick flocks are 'hefted': each knows its own stretch of open fell, a knowledge passed from ewe to lamb, and a flock cannot simply be replaced with bought sheep. Rare breeds clustered in a few herds were at special risk, and some breeds' only flocks lay in culling zones. Afterwards the government allowed exemptions for rare breeds, and RBST expanded its gene bank. Beatrix Potter, who farmed Herdwicks and left her fell farms to the National Trust, had helped save the breed once before.",
+        "es": "El 19 de febrero de 2001 un veterinario halló fiebre aftosa en cerdos de un matadero de Essex; se confirmó al día siguiente. Para entonces, ovejas vendidas en ferias ya la habían extendido por todo el país. Para cortarla, el gobierno ordenó matar los rebaños infectados y los animales de las granjas vecinas, a veces sanos. Se mataron más de seis millones de vacas, ovejas y cerdos, según algunos cálculos muchos más, y ardieron piras de reses en el campo. Cumbria fue la más golpeada. Los rebaños de Herdwick están «apegados al cerro»: cada uno conoce su propio tramo de montaña abierta, un saber que pasa de la oveja al cordero, y un rebaño no puede reemplazarse sin más con ovejas compradas. Las razas raras concentradas en pocos rebaños corrían un riesgo especial, y los únicos rebaños de algunas razas estaban en zonas de sacrificio. Después el gobierno permitió excepciones para las razas raras, y la RBST amplió su banco de genes. Beatrix Potter, que criaba Herdwick y dejó sus granjas de montaña al National Trust, ya había ayudado a salvar la raza una vez."
+      },
+      "camera": { "lon": -2.2, "lat": 53.4, "zoom": 5.4 },
+      "places": [
+        {
+          "id": "foot-and-mouth-2001",
+          "name": { "en": "The foot-and-mouth outbreak of 2001", "es": "El brote de fiebre aftosa de 2001" },
+          "at": [0.308, 51.59],
+          "cat": "sheep",
+          "type": "event",
+          "date": "2001-02-20",
+          "end": "2001-09-30",
+          "country": "GBR",
+          "place": { "en": "First found at Little Warley, Essex; worst in Cumbria and Devon, England", "es": "Hallado primero en Little Warley, Essex; lo peor en Cumbria y Devon, Inglaterra" },
+          "text": {
+            "en": "An epidemic of foot-and-mouth disease in Britain in 2001, with over 2,000 infected farms. More than six million animals were killed to stop it, and rare-breed flocks were put at risk.",
+            "es": "Una epidemia de fiebre aftosa en Gran Bretaña en 2001, con más de 2000 granjas infectadas. Para frenarla se mataron más de seis millones de animales, y los rebaños de razas raras quedaron en riesgo."
+          },
+          "details": {
+            "en": "The outbreak cost Britain's farming and tourism billions of pounds, closed footpaths across the countryside and postponed a general election. Inquiries criticised the slow early response and the scale of the culling of healthy animals. It taught breed societies not to keep all of a rare breed in one place, and pushed governments to build gene banks of frozen semen and embryos.",
+            "es": "El brote costó miles de millones de libras a la ganadería y al turismo británicos, cerró los senderos de todo el campo y aplazó unas elecciones generales. Las investigaciones criticaron la lenta respuesta inicial y la magnitud del sacrificio de animales sanos. Enseñó a las asociaciones de raza a no tener todos los animales de una raza rara en un solo lugar, y empujó a los gobiernos a crear bancos de genes de semen y embriones congelados."
+          },
+          "wiki": { "en": "2001 United Kingdom foot-and-mouth outbreak", "es": "" }
+        },
+        {
+          "id": "herdwick",
+          "name": { "en": "Herdwick", "es": "Oveja Herdwick" },
+          "at": [-3.15, 54.43],
+          "cat": "sheep",
+          "type": "breed",
+          "date": "1600",
+          "country": "GBR",
+          "place": { "en": "The central fells of the Lake District, Cumbria, England", "es": "Las montañas centrales del Distrito de los Lagos, Cumbria, Inglaterra" },
+          "text": {
+            "en": "The grey-fleeced hill sheep of the Lake District, each flock 'hefted' to its own stretch of open fell. Tens of thousands were culled in 2001.",
+            "es": "La oveja de montaña de vellón gris del Distrito de los Lagos, cada rebaño apegado a su propio tramo de cerro abierto. En 2001 se sacrificaron decenas de miles."
+          },
+          "details": {
+            "en": "Herdwicks are born black and turn grey with age. They live on the high fells all year, eating rough grass and heather. Their coarse wool is used for carpets and tweed. Tales link them to Norse settlers or to shipwrecked Armada sheep; what is recorded is fell farming here since at least the 1100s. The Lake District became a World Heritage site in 2017 partly for this farming.",
+            "es": "Las Herdwick nacen negras y se vuelven grises con la edad. Viven en los cerros altos todo el año, comiendo pasto duro y brezo. Su lana áspera se usa para alfombras y tweed. Los relatos las vinculan con colonos nórdicos o con ovejas de barcos naufragados de la Armada; lo que está registrado es la ganadería de montaña aquí al menos desde el siglo XII. El Distrito de los Lagos es patrimonio de la humanidad desde 2017, en parte por esta ganadería."
+          },
+          "wiki": { "en": "Herdwick", "es": "" }
+        },
+        {
+          "id": "beatrix-potter",
+          "name": { "en": "Beatrix Potter", "es": "Beatrix Potter" },
+          "at": [-2.9715, 54.353],
+          "cat": "sheep",
+          "type": "person",
+          "date": "1930",
+          "life": ["1866-07-28", "1943-12-22"],
+          "country": "GBR",
+          "place": { "en": "Hill Top, Near Sawrey, Cumbria, England", "es": "Hill Top, Near Sawrey, Cumbria, Inglaterra" },
+          "text": {
+            "en": "The author of Peter Rabbit, who became a prize-winning Herdwick breeder and left 14 farms and some 4,000 acres to the National Trust, to be kept with Herdwick flocks.",
+            "es": "La autora de Peter Rabbit, que se convirtió en una criadora premiada de Herdwick y dejó 14 granjas y unos 4000 acres al National Trust, para que se mantuvieran con rebaños de Herdwick."
+          },
+          "details": {
+            "en": "With the money from her books Potter bought Hill Top in 1905 and then farm after farm, including the large Troutbeck Park, to save them from development. Guided by her shepherd Tom Storey, she bred Herdwicks that won at local shows, and she was elected president of the Herdwick Sheep Breeders' Association in 1943, though she died before taking office. Her bequest still keeps Herdwick farming alive on the fells.",
+            "es": "Con el dinero de sus libros Potter compró Hill Top en 1905 y luego una granja tras otra, entre ellas la gran Troutbeck Park, para salvarlas de la urbanización. Guiada por su pastor Tom Storey, crió Herdwick que ganaron en ferias locales, y en 1943 fue elegida presidenta de la asociación de criadores de Herdwick, aunque murió antes de asumir. Su legado todavía mantiene viva la cría de Herdwick en los cerros."
+          },
+          "wiki": { "en": "Beatrix Potter", "es": "Beatrix Potter" }
+        }
+      ]
+    },
+    {
+      "date": "2007-09",
+      "title": { "en": "Counting the world's breeds", "es": "Contar las razas del mundo" },
+      "text": {
+        "en": "In 2007 the FAO's first world report counted 7,616 livestock breeds and found about one in five at risk. At Interlaken that September, countries agreed a plan to save them.",
+        "es": "En 2007 el primer informe mundial de la FAO contó 7616 razas de ganado y halló que cerca de una de cada cinco estaba en riesgo. En Interlaken, en septiembre, los países acordaron un plan para salvarlas."
+      },
+      "details": {
+        "en": "The FAO had begun a world inventory of livestock breeds in the 1990s, asking each country to report its breeds and their numbers. The State of the World's Animal Genetic Resources, published in 2007, found that of 7,616 breeds, about 20% were at risk, and that 62 breeds had become extinct between 1999 and 2006, nearly one a month; for many more, no one knew. Most losses were in Europe and the Caucasus, where industrial farming came first, but the pressure was moving to Asia, Africa and Latin America. In September 2007, at the first International Technical Conference on Animal Genetic Resources in Interlaken, Switzerland, 109 countries adopted a Global Plan of Action: to count and describe breeds, use them sustainably, conserve them in herds and in gene banks, and build each country's capacity. Gene banks had been growing since the 1990s: the United States set up a National Animal Germplasm Program in 1999, and in 2004 British scientists launched the Frozen Ark to store cells of endangered animals.",
+        "es": "La FAO había empezado un inventario mundial de las razas de ganado en los años noventa, pidiendo a cada país que informara de sus razas y su número. La Situación de los Recursos Zoogenéticos Mundiales, publicada en 2007, halló que de 7616 razas cerca del 20 % estaba en riesgo, y que 62 razas se habían extinguido entre 1999 y 2006, casi una por mes; de muchas más no se sabía nada. La mayoría de las pérdidas estaban en Europa y el Cáucaso, donde la ganadería industrial llegó primero, pero la presión se trasladaba a Asia, África y América Latina. En septiembre de 2007, en la primera Conferencia Técnica Internacional sobre los Recursos Zoogenéticos, en Interlaken, Suiza, 109 países adoptaron un Plan de Acción Mundial: contar y describir las razas, usarlas de forma sostenible, conservarlas en rebaños y en bancos de genes, y fortalecer la capacidad de cada país. Los bancos de genes habían crecido desde los años noventa: Estados Unidos creó en 1999 un Programa Nacional de Germoplasma Animal, y en 2004 científicos británicos lanzaron el Frozen Ark para guardar células de animales en peligro."
+      },
+      "camera": { "lon": -30, "lat": 45, "zoom": 2.0 },
+      "places": [
+        {
+          "id": "fao-state-of-animal-genetic-resources-2007",
+          "name": { "en": "The State of the World's Animal Genetic Resources", "es": "La situación de los recursos zoogenéticos mundiales" },
+          "at": [12.4893, 41.8836],
+          "cat": "cattle",
+          "type": "work",
+          "date": "2007",
+          "by": { "en": "FAO Commission on Genetic Resources for Food and Agriculture", "es": "Comisión de Recursos Genéticos para la Alimentación y la Agricultura de la FAO" },
+          "country": "ITA",
+          "place": { "en": "FAO headquarters, Rome, Italy", "es": "Sede de la FAO, Roma, Italia" },
+          "text": {
+            "en": "The FAO's first global report on livestock breeds, of 2007, built from reports by 169 countries. It counted 7,616 breeds and found about a fifth at risk of extinction.",
+            "es": "El primer informe mundial de la FAO sobre las razas de ganado, de 2007, hecho con informes de 169 países. Contó 7616 razas y halló que cerca de una quinta parte estaba en riesgo de extinción."
+          },
+          "details": {
+            "en": "The report showed how a handful of breeds, the Holstein-Friesian cow, the Large White pig and a few commercial chicken lines, had spread to almost every country, while local breeds declined. A second report in 2015 found little improvement, and the FAO's breed database, DAD-IS, now tracks the status of breeds worldwide. Of local breeds whose status is known, a majority are listed as at risk.",
+            "es": "El informe mostró cómo un puñado de razas, la vaca Holstein-Friesian, el cerdo Large White y unas pocas líneas comerciales de pollos, se habían extendido a casi todos los países, mientras las razas locales declinaban. Un segundo informe, de 2015, halló pocas mejoras, y la base de datos de razas de la FAO, DAD-IS, sigue hoy la situación de las razas en todo el mundo. De las razas locales cuya situación se conoce, la mayoría figura en riesgo."
+          }
+        },
+        {
+          "id": "interlaken-conference-2007",
+          "name": { "en": "The Interlaken conference", "es": "La conferencia de Interlaken" },
+          "at": [7.8632, 46.6863],
+          "cat": "cattle",
+          "type": "event",
+          "date": "2007-09-03",
+          "end": "2007-09-07",
+          "country": "CHE",
+          "place": { "en": "Interlaken, Switzerland", "es": "Interlaken, Suiza" },
+          "text": {
+            "en": "The first International Technical Conference on Animal Genetic Resources, in September 2007, where countries adopted the Interlaken Declaration and a Global Plan of Action for livestock breeds.",
+            "es": "La primera Conferencia Técnica Internacional sobre los Recursos Zoogenéticos, en septiembre de 2007, donde los países adoptaron la Declaración de Interlaken y un Plan de Acción Mundial para las razas de ganado."
+          },
+          "details": {
+            "en": "The plan has 23 strategic priorities, from breed inventories to gene banks and the rights of pastoralists and small farmers who keep many local breeds. It is not binding, and progress depends on each country's will and money. Its goals were later folded into the UN Sustainable Development Goals, which since 2015 track the share of local breeds at risk.",
+            "es": "El plan tiene 23 prioridades estratégicas, desde los inventarios de razas hasta los bancos de genes y los derechos de los pastores y pequeños productores que mantienen muchas razas locales. No es obligatorio, y su avance depende de la voluntad y el dinero de cada país. Sus metas se incorporaron luego a los Objetivos de Desarrollo Sostenible de la ONU, que desde 2015 siguen la proporción de razas locales en riesgo."
+          }
+        },
+        {
+          "id": "national-animal-germplasm-program",
+          "name": { "en": "National Animal Germplasm Program", "es": "Programa Nacional de Germoplasma Animal" },
+          "at": [-105.0844, 40.5853],
+          "cat": "cattle",
+          "type": "institution",
+          "date": "1999",
+          "country": "USA",
+          "place": { "en": "USDA Agricultural Research Service, Fort Collins, Colorado, United States", "es": "Servicio de Investigación Agrícola del USDA, Fort Collins, Colorado, Estados Unidos" },
+          "text": {
+            "en": "The US national gene bank for livestock, begun in 1999, which stores frozen semen, embryos and tissue from hundreds of breeds of cattle, pigs, sheep, goats, poultry and fish.",
+            "es": "El banco nacional de genes de ganado de Estados Unidos, iniciado en 1999, que guarda semen, embriones y tejidos congelados de cientos de razas de vacas, cerdos, ovejas, cabras, aves y peces."
+          },
+          "details": {
+            "en": "Samples are kept in liquid nitrogen at −196 °C, where they can last for many decades. The collection holds over a million samples, many from rare breeds and from historic bulls of commercial breeds. Breeders have used stored semen to bring lost lines back into living herds. Similar banks exist in France, the Netherlands, Britain and other countries.",
+            "es": "Las muestras se guardan en nitrógeno líquido a −196 °C, donde pueden durar muchas décadas. La colección tiene más de un millón de muestras, muchas de razas raras y de toros históricos de razas comerciales. Los criadores han usado semen guardado para devolver linajes perdidos a rebaños vivos. Hay bancos parecidos en Francia, los Países Bajos, Gran Bretaña y otros países."
+          }
+        },
+        {
+          "id": "frozen-ark",
+          "name": { "en": "The Frozen Ark", "es": "El Frozen Ark" },
+          "at": [-1.1966, 52.9385],
+          "cat": "cattle",
+          "type": "institution",
+          "date": "2004",
+          "country": "GBR",
+          "place": { "en": "University of Nottingham, England", "es": "Universidad de Nottingham, Inglaterra" },
+          "text": {
+            "en": "A project launched in Britain in 2004 to collect and freeze DNA and living cells of endangered animals, wild and domestic, before they disappear.",
+            "es": "Un proyecto lanzado en Gran Bretaña en 2004 para reunir y congelar ADN y células vivas de animales en peligro, salvajes y domésticos, antes de que desaparezcan."
+          },
+          "details": {
+            "en": "The Frozen Ark was founded by Ann Clarke, Bryan Clarke and others, with the Natural History Museum and the Zoological Society of London as partners. It links a network of zoos, museums and laboratories around the world. Frozen cells cannot replace living herds, but they keep a record of a breed's genes and may one day help restore lost diversity.",
+            "es": "El Frozen Ark fue fundado por Ann Clarke, Bryan Clarke y otros, con el Museo de Historia Natural y la Sociedad Zoológica de Londres como socios. Une una red de zoológicos, museos y laboratorios de todo el mundo. Las células congeladas no pueden reemplazar a los rebaños vivos, pero guardan un registro de los genes de una raza y algún día podrían ayudar a recuperar la diversidad perdida."
+          },
+          "wiki": { "en": "Frozen Ark", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "2010",
+      "title": { "en": "Eat them to save them", "es": "Comerlas para salvarlas" },
+      "text": {
+        "en": "Many rare breeds were saved by markets: chefs, butchers and shoppers who paid more for their meat. In 2010 the EU registered Gloucestershire Old Spots pork as a traditional speciality.",
+        "es": "Muchas razas raras se salvaron gracias a los mercados: cocineros, carniceros y compradores que pagaron más por su carne. En 2010 la UE registró la carne de cerdo Gloucestershire Old Spots como especialidad tradicional."
+      },
+      "details": {
+        "en": "Conservationists learned that a breed kept only as a curiosity stays fragile, while a breed that earns money spreads. Slow Food, the movement founded in Italy in 1986, launched its Ark of Taste in 1996 to list foods at risk of being lost, including meats, cheeses and wools of local breeds, and its Presidia support the farmers who make them. Protected names helped too: the black-and-white Cinta Senese pig of Tuscany, painted in Siena's town hall in 1338 and down to a few herds by the 1980s, gained a protected designation for its meat, and its numbers rose. In Britain, butchers' schemes for rare-breed meat paid farmers more, and in 2010 the Old Spots, the orchard pig of Gloucestershire, gained the EU's Traditional Speciality Guaranteed status. Critics warn that luxury markets favour a few fashionable breeds, and that 'heritage' labels can be misused, but for many breeds a good price has been the surest protection.",
+        "es": "Los conservacionistas aprendieron que una raza que se mantiene solo como curiosidad sigue siendo frágil, mientras que una raza que da dinero se extiende. Slow Food, el movimiento fundado en Italia en 1986, lanzó en 1996 su Arca del Gusto para listar alimentos en riesgo de perderse, entre ellos carnes, quesos y lanas de razas locales, y sus Baluartes apoyan a los productores que los elaboran. Los nombres protegidos también ayudaron: el cerdo blanco y negro Cinta Senese de Toscana, pintado en el palacio comunal de Siena en 1338 y reducido a unas pocas piaras en los años ochenta, obtuvo una denominación protegida para su carne, y su número creció. En Gran Bretaña, los sistemas de carnicerías para carne de razas raras pagaron más a los granjeros, y en 2010 el Old Spots, el cerdo de los huertos de Gloucestershire, obtuvo la condición de Especialidad Tradicional Garantizada de la UE. Los críticos advierten que los mercados de lujo favorecen unas pocas razas de moda y que las etiquetas «patrimoniales» pueden usarse mal, pero para muchas razas un buen precio ha sido la protección más segura."
+      },
+      "camera": { "lon": 3, "lat": 47.5, "zoom": 4.4 },
+      "places": [
+        {
+          "id": "slow-food-ark-of-taste",
+          "name": { "en": "Slow Food's Ark of Taste", "es": "El Arca del Gusto de Slow Food" },
+          "at": [7.8547, 44.7006],
+          "cat": "pig",
+          "type": "institution",
+          "date": "1996",
+          "country": "ITA",
+          "place": { "en": "Slow Food headquarters, Bra, Piedmont, Italy", "es": "Sede de Slow Food, Bra, Piamonte, Italia" },
+          "text": {
+            "en": "A catalogue, begun in 1996 by the Slow Food movement, of foods at risk of disappearing, among them the meat, milk and wool of hundreds of local breeds.",
+            "es": "Un catálogo, iniciado en 1996 por el movimiento Slow Food, de alimentos en riesgo de desaparecer, entre ellos la carne, la leche y la lana de cientos de razas locales."
+          },
+          "details": {
+            "en": "Slow Food grew from a protest against a fast-food restaurant in Rome in 1986, and its headquarters is in the small town of Bra. The Ark now lists thousands of foods from more than 150 countries. By linking breeds to dishes and cheeses, it gives cooks and shoppers a reason to seek them out, and its Presidia projects help groups of producers meet standards and reach markets.",
+            "es": "Slow Food nació de una protesta contra un restaurante de comida rápida en Roma en 1986, y su sede está en la pequeña ciudad de Bra. El Arca incluye hoy miles de alimentos de más de 150 países. Al vincular las razas con platos y quesos, da a cocineros y compradores un motivo para buscarlas, y sus Baluartes ayudan a grupos de productores a cumplir normas y llegar a los mercados."
+          },
+          "wiki": { "en": "Ark of Taste", "es": "Arca del Gusto" }
+        },
+        {
+          "id": "gloucestershire-old-spots",
+          "name": { "en": "Gloucestershire Old Spots", "es": "Gloucestershire Old Spots" },
+          "at": [-2.46, 51.69],
+          "cat": "pig",
+          "type": "breed",
+          "date": "1913",
+          "country": "GBR",
+          "place": { "en": "The Vale of Berkeley, Gloucestershire, England", "es": "El valle de Berkeley, Gloucestershire, Inglaterra" },
+          "text": {
+            "en": "The white, black-spotted, lop-eared 'orchard pig' of Gloucestershire, fattened on windfall apples and whey. Rare by the 1970s, it was revived through the rare-meat trade.",
+            "es": "El «cerdo de los huertos» de Gloucestershire, blanco con manchas negras y orejas caídas, engordado con manzanas caídas y suero. Raro en los años setenta, se recuperó gracias al comercio de carne de razas raras."
+          },
+          "details": {
+            "en": "Folklore says its spots are bruises from falling apples. A breed society was founded in 1913, and the pig was popular until the post-war turn to lean breeds left it with only a few breeders. Today it is one of the most widely kept rare pigs in Britain, and the protected name requires the pork to come from registered pigs.",
+            "es": "El folclore dice que sus manchas son moretones de las manzanas que caen. En 1913 se fundó una asociación de la raza, y el cerdo fue popular hasta que el giro de posguerra hacia razas magras lo dejó con muy pocos criadores. Hoy es uno de los cerdos raros más criados de Gran Bretaña, y el nombre protegido exige que la carne venga de cerdos registrados."
+          },
+          "wiki": { "en": "Gloucestershire Old Spots", "es": "" }
+        },
+        {
+          "id": "cinta-senese",
+          "name": { "en": "Cinta Senese", "es": "Cinta senese" },
+          "at": [11.22, 43.32],
+          "cat": "pig",
+          "type": "breed",
+          "date": "1338",
+          "country": "ITA",
+          "place": { "en": "The Montagnola Senese hills near Siena, Tuscany, Italy", "es": "Las colinas de la Montagnola Senese, cerca de Siena, Toscana, Italia" },
+          "text": {
+            "en": "A black pig with a white belt, painted by Ambrogio Lorenzetti in Siena in 1338. Down to a few herds in the 1980s, it now has a protected name and thousands of breeding sows.",
+            "es": "Un cerdo negro con un cinturón blanco, pintado por Ambrogio Lorenzetti en Siena en 1338. Reducido a unas pocas piaras en los años ochenta, hoy tiene un nombre protegido y miles de cerdas de cría."
+          },
+          "details": {
+            "en": "For centuries the Cinta grazed half-wild in the oak and chestnut woods around Siena. Modern pig farming nearly finished it, until Tuscan farmers, the regional government and butchers built a market for its cured meats: prosciutto, salami and lardo. It is a model of how a breed tied to a landscape and a cuisine can come back.",
+            "es": "Durante siglos la Cinta pastó medio salvaje en los bosques de robles y castaños de Siena. La porcicultura moderna casi acabó con ella, hasta que granjeros toscanos, el gobierno regional y los carniceros crearon un mercado para sus fiambres: prosciutto, salame y lardo. Es un modelo de cómo puede volver una raza ligada a un paisaje y a una cocina."
+          },
+          "wiki": { "en": "Cinta Senese", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "2014-12",
+      "title": { "en": "Native cattle and the Holstein", "es": "El ganado nativo y la Holstein" },
+      "text": {
+        "en": "Across India and Africa, farmers crossed their local cattle with Holsteins for more milk, and native breeds shrank. In December 2014 India launched a national mission to conserve its own breeds.",
+        "es": "En la India y en África, los ganaderos cruzaron sus vacas locales con Holstein para tener más leche, y las razas nativas se redujeron. En diciembre de 2014 la India lanzó una misión nacional para conservar sus propias razas."
+      },
+      "details": {
+        "en": "India has dozens of named zebu breeds, shaped over centuries for heat, ticks, poor fodder and draught work. From the 1970s, programmes to raise milk output spread Holstein-Friesian and Jersey semen, and crossbreds came to make up a large share of the milking herd. Some native breeds collapsed: the tiny Vechur cow of Kerala was down to a few dozen when a vet, Sosamma Iype, and her students began rescuing it in 1989. Meanwhile, Indian breeds flourished abroad: Brazil built huge herds of Gir from imports in the 1900s and now sells Gir semen back to India, and the Sahiwal is milked in Kenya and Australia. In December 2014 the government launched the Rashtriya Gokul Mission to conserve and improve indigenous breeds through breeding centres, semen of native bulls and village herds. In Africa the long-horned Ankole cattle of Uganda, the pride of herders, are being crossed with Holsteins on smaller farms, and scientists warn that hardiness to drought and disease may be lost before anyone measures it.",
+        "es": "La India tiene decenas de razas de cebú con nombre propio, formadas durante siglos para el calor, las garrapatas, el forraje pobre y el tiro. Desde los años setenta, los programas para aumentar la producción de leche difundieron semen de Holstein-Friesian y Jersey, y las cruzas pasaron a ser una gran parte del rebaño lechero. Algunas razas nativas se derrumbaron: la diminuta vaca Vechur de Kerala había quedado reducida a unas pocas decenas cuando una veterinaria, Sosamma Iype, y sus alumnos empezaron a rescatarla en 1989. Mientras tanto, razas indias prosperaron en el exterior: Brasil formó enormes rebaños de Gir con importaciones del siglo XX y hoy vende semen de Gir a la India, y la Sahiwal se ordeña en Kenia y Australia. En diciembre de 2014 el gobierno lanzó la Rashtriya Gokul Mission para conservar y mejorar las razas indígenas con centros de cría, semen de toros nativos y rebaños de aldea. En África, el ganado Ankole de cuernos largos de Uganda, orgullo de los pastores, se cruza con Holstein en granjas más pequeñas, y los científicos advierten que su resistencia a la sequía y las enfermedades puede perderse antes de que alguien la mida."
+      },
+      "camera": { "lon": 55, "lat": 10, "zoom": 2.4 },
+      "places": [
+        {
+          "id": "rashtriya-gokul-mission",
+          "name": { "en": "The Rashtriya Gokul Mission", "es": "La Rashtriya Gokul Mission" },
+          "at": [77.209, 28.6139],
+          "cat": "cattle",
+          "type": "institution",
+          "date": "2014-12",
+          "country": "IND",
+          "place": { "en": "Government of India, New Delhi", "es": "Gobierno de la India, Nueva Delhi" },
+          "text": {
+            "en": "India's national programme, launched in December 2014, to conserve and improve native cattle and buffalo breeds, with breeding centres, native-bull semen and village herds.",
+            "es": "El programa nacional de la India, lanzado en diciembre de 2014, para conservar y mejorar las razas nativas de vacas y búfalos, con centros de cría, semen de toros nativos y rebaños de aldea."
+          },
+          "details": {
+            "en": "The mission set up Gokul Grams, breeding centres for native cattle, and promoted sexed semen of indigenous bulls so that farmers get more female calves. Supporters say native breeds suit India's climate and small farms; critics note that it is also bound up with the politics of the sacred cow, and that crossbreds still give far more milk. Its results are debated.",
+            "es": "La misión creó los Gokul Grams, centros de cría de ganado nativo, y promovió semen sexado de toros indígenas para que los ganaderos tengan más terneras. Sus defensores dicen que las razas nativas se adaptan al clima y a las pequeñas granjas de la India; los críticos señalan que también está ligada a la política de la vaca sagrada, y que las cruzas todavía dan mucha más leche. Sus resultados se discuten."
+          }
+        },
+        {
+          "id": "vechur",
+          "name": { "en": "Vechur", "es": "Vechur" },
+          "at": [76.42, 9.67],
+          "cat": "cattle",
+          "type": "breed",
+          "date": "1900",
+          "country": "IND",
+          "place": { "en": "Vechoor, near Vaikom, Kottayam, Kerala, India", "es": "Vechoor, cerca de Vaikom, Kottayam, Kerala, India" },
+          "text": {
+            "en": "One of the smallest cattle in the world, from Kerala, under a metre tall. Nearly lost to crossbreeding, it was rescued from 1989 by Sosamma Iype and her students.",
+            "es": "Una de las vacas más pequeñas del mundo, de Kerala, de menos de un metro de alto. Casi perdida por los cruces, fue rescatada desde 1989 por Sosamma Iype y sus alumnos."
+          },
+          "details": {
+            "en": "Kerala's breeding policy of the 1960s favoured crossing local cows with exotic bulls, and the Vechur nearly vanished. Iype, a professor at the Kerala Agricultural University, searched villages for pure animals and began a conservation herd; the Vechur Conservation Trust followed in 1998. She received the Padma Shri in 2022. The breed's rich milk and low feed needs have made it popular with small farmers again.",
+            "es": "La política de cría de Kerala de los años sesenta favoreció el cruce de vacas locales con toros exóticos, y la Vechur casi desapareció. Iype, profesora de la Universidad Agrícola de Kerala, recorrió aldeas buscando animales puros e inició un rebaño de conservación; en 1998 siguió el Vechur Conservation Trust. Recibió el Padma Shri en 2022. La leche rica y las escasas necesidades de alimento de la raza la han vuelto popular otra vez entre los pequeños ganaderos."
+          },
+          "wiki": { "en": "Vechur cattle", "es": "" }
+        },
+        {
+          "id": "gyr",
+          "name": { "en": "Gir", "es": "Gyr" },
+          "at": [70.6, 21.17],
+          "cat": "cattle",
+          "type": "breed",
+          "date": "1800",
+          "country": "IND",
+          "place": { "en": "The Gir hills and forest, Saurashtra, Gujarat, India", "es": "Las colinas y el bosque de Gir, Saurashtra, Guyarat, India" },
+          "text": {
+            "en": "A dairy zebu of Gujarat with a domed forehead and long, curled ears. Brazil built great herds of it in the 1900s and now sells Gir semen back to India.",
+            "es": "Un cebú lechero de Guyarat de frente abombada y orejas largas y enroscadas. Brasil formó grandes rebaños en el siglo XX y hoy vende semen de Gyr a la India."
+          },
+          "details": {
+            "en": "Gir cattle were kept by the Maldhari herders of the Gir forest, alongside its lions. In India their numbers fell as crossbreeding spread, while in Brazil breeders selected them for milk and crossed them with Holsteins into the Girolando, the backbone of Brazil's tropical dairies. That India now imports the genes of its own breed is one of the oddities of the modern cattle trade.",
+            "es": "El ganado Gir lo criaban los pastores maldhari del bosque de Gir, junto a sus leones. En la India su número cayó con la expansión de los cruces, mientras que en Brasil los criadores lo seleccionaron para la leche y lo cruzaron con Holstein para formar la Girolando, la columna de los tambos tropicales de Brasil. Que la India hoy importe los genes de su propia raza es una de las rarezas del comercio ganadero moderno."
+          },
+          "wiki": { "en": "Gyr cattle", "es": "Gyr (raza bovina)" }
+        },
+        {
+          "id": "sahiwal",
+          "name": { "en": "Sahiwal", "es": "Sahiwal" },
+          "at": [73.106, 30.664],
+          "cat": "cattle",
+          "type": "breed",
+          "date": "1900",
+          "country": "PAK",
+          "place": { "en": "Montgomery (now Sahiwal), Punjab, Pakistan", "es": "Montgomery (hoy Sahiwal), Panyab, Pakistán" },
+          "text": {
+            "en": "The best milking zebu of South Asia, from the Punjab, heat- and tick-tolerant. Many of its herds have been crossed with Holsteins, while Kenya and Australia breed it too.",
+            "es": "El mejor cebú lechero del sur de Asia, del Panyab, tolerante al calor y a las garrapatas. Muchos de sus rebaños se han cruzado con Holstein, mientras que Kenia y Australia también lo crían."
+          },
+          "details": {
+            "en": "Sahiwals were bred by Punjabi herders, and British-era government farms selected them for milk. They were exported to Kenya, Jamaica, Australia and elsewhere, where they were used to make heat-tolerant dairy crosses. In Pakistan and India pure herds are now kept mainly on government and research farms.",
+            "es": "Los pastores del Panyab criaron la Sahiwal, y las granjas estatales de la época británica la seleccionaron para la leche. Se exportó a Kenia, Jamaica, Australia y otros lugares, donde se usó para formar cruzas lecheras tolerantes al calor. En Pakistán y la India los rebaños puros se mantienen hoy sobre todo en granjas estatales y de investigación."
+          },
+          "wiki": { "en": "Sahiwal cattle", "es": "" }
+        },
+        {
+          "id": "ankole-watusi",
+          "name": { "en": "Ankole-Watusi", "es": "Ankole-Watusi" },
+          "at": [30.66, -0.61],
+          "cat": "cattle",
+          "type": "breed",
+          "date": "1500",
+          "country": "UGA",
+          "place": { "en": "Ankole (Nkore), western Uganda", "es": "Ankole (Nkore), oeste de Uganda" },
+          "text": {
+            "en": "The long-horned cattle of the Great Lakes, kept by the Bahima of Ankole and other herding peoples for milk and prestige. On smaller farms they are being crossed with Holsteins.",
+            "es": "El ganado de cuernos larguísimos de los Grandes Lagos, criado por los bahima de Ankole y otros pueblos pastores por la leche y el prestigio. En granjas más pequeñas se cruza con Holstein."
+          },
+          "details": {
+            "en": "Ankole horns can be more than a metre long, and help cool the animal's blood. The cattle survive drought, ticks and poor grazing, but give little milk. As land was divided and dairy markets grew, many farmers in south-western Uganda turned to Holstein crosses. Researchers and herders now work to keep pure Ankole herds, which remain common but are shrinking.",
+            "es": "Los cuernos del Ankole pueden medir más de un metro y ayudan a enfriar la sangre del animal. Este ganado sobrevive a la sequía, las garrapatas y el pasto pobre, pero da poca leche. Al dividirse la tierra y crecer los mercados lecheros, muchos ganaderos del suroeste de Uganda se pasaron a las cruzas con Holstein. Investigadores y pastores trabajan hoy para mantener rebaños puros de Ankole, que siguen siendo comunes pero se reducen."
+          },
+          "wiki": { "en": "Ankole-Watusi", "es": "Ankole-Watusi (raza bovina)" }
+        }
+      ]
+    }
+  ],
+  "outcome": {
+    "en": "Since the 1970s no native British farm breed has been lost, the Longhorn, the Mangalica, the Cotswold and many others have come back, and gene banks hold frozen semen and embryos of thousands of breeds. Yet across the world local breeds are still declining: the FAO counts most of those whose status is known as at risk, and for many no one knows. The breeds that do best are those that are used, by farmers who earn a living from them, in markets that value them, and on islands and in parks where chance kept them apart.",
+    "es": "Desde los años setenta no se ha perdido ninguna raza de granja británica, el Longhorn, la Mangalica, la Cotswold y muchas otras se han recuperado, y los bancos de genes guardan semen y embriones congelados de miles de razas. Aun así, en el mundo las razas locales siguen en declive: la FAO cuenta como en riesgo a la mayoría de aquellas cuya situación se conoce, y de muchas nadie sabe nada. Las razas a las que mejor les va son las que se usan, por ganaderos que viven de ellas, en mercados que las valoran, y en islas y parques donde el azar las mantuvo aparte."
+  },
+  "sources": [
+    { "title": "Hall and Bunce, The use of cameras in a study of the Chillingham wild cattle (Ecology and Evolution, 2019)", "url": "https://onlinelibrary.wiley.com/journal/20457758" },
+    { "title": "Chillingham Wild Cattle Association", "url": "https://www.chillinghamwildcattle.com/" },
+    { "title": "Rare Breeds Survival Trust: watchlist and history", "url": "https://www.rbst.org.uk/" },
+    { "title": "The Livestock Conservancy: history and Conservation Priority List", "url": "https://livestockconservancy.org/" },
+    { "title": "US Fish and Wildlife Service: Wichita Mountains Wildlife Refuge, Texas Longhorns", "url": "https://www.fws.gov/refuge/wichita-mountains" },
+    { "title": "National Trust for Scotland: St Kilda", "url": "https://www.nts.org.uk/visit/places/st-kilda" },
+    { "title": "St Kilda Soay Sheep Project (University of Edinburgh)", "url": "https://soaysheep.biology.ed.ac.uk/" },
+    { "title": "North Ronaldsay Sheep Fostering and the sheep dyke", "url": "https://www.northronaldsay.co.uk/" },
+    { "title": "Wells, Misica and Tervit, Production of cloned calves following nuclear transfer with cultured adult mural granulosa cells (Biology of Reproduction, 1999)", "url": "https://academic.oup.com/biolreprod" },
+    { "title": "FAO: The State of the World's Animal Genetic Resources for Food and Agriculture (2007)", "url": "https://www.fao.org/4/a1250e/a1250e00.htm" },
+    { "title": "FAO: Interlaken Declaration and Global Plan of Action for Animal Genetic Resources", "url": "https://www.fao.org/animal-genetics/global-plan-of-action/en/" },
+    { "title": "FAO Domestic Animal Diversity Information System (DAD-IS)", "url": "https://www.fao.org/dad-is/en/" },
+    { "title": "USDA ARS National Animal Germplasm Program", "url": "https://www.ars.usda.gov/plains-area/fort-collins-co/center-for-agricultural-resources-research/plant-and-animal-genetic-resources-preservation/" },
+    { "title": "The Frozen Ark", "url": "https://www.frozenark.org/" },
+    { "title": "Slow Food Foundation for Biodiversity: Ark of Taste", "url": "https://www.fondazioneslowfood.com/en/what-we-do/the-ark-of-taste/" },
+    { "title": "Rashtriya Gokul Mission, Department of Animal Husbandry and Dairying, Government of India", "url": "https://dahd.gov.in/" },
+    { "title": "National Trust: Beatrix Potter and Herdwick sheep", "url": "https://www.nationaltrust.org.uk/visit/lake-district/hill-top" }
+  ]
+}
