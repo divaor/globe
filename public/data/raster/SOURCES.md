@@ -89,6 +89,12 @@ and `co2` cover only January–June 1850 (historical) and January–June 2015
 (ssp370) for CanESM5, MIROC6 and CESM2-WACCM, which is not enough for an annual
 climatology.
 
+## The seasons (v0.81.0; 8-bit grayscale, 144×876, the native grid)
+
+| File | Encoding | Source | Licence |
+|---|---|---|---|
+| `seasons-temp.png` | linear, −64 to 44 °C (0.43 °C a step), global; the **12 monthly means stacked**, January on top, each 144×73 (rows: latitudes 90 to −90 every 2.5°, poles included; columns: longitudes −180 to 177.5) | NCEP/NCAR Reanalysis 1 (Kalnay et al. 1996), air temperature at sigma 0.995 (about 40 m up), **1991–2020 long-term monthly means**. File `air.sig995.mon.ltm.1991-2020.nc` from NOAA PSL (downloads.psl.noaa.gov). Not upsampled: How the seasons work interpolates between the pixel centres. | NOAA data, free to use; credit "NCEP-NCAR Reanalysis 1 data provided by the NOAA PSL, Boulder, Colorado, USA" |
+
 ## Related layers in `../layers/`
 
 | File | Content | Source | Licence |
@@ -106,6 +112,7 @@ climatology.
 - Dee, D. P. et al. (2011). The ERA-Interim reanalysis. *Q. J. R. Meteorol. Soc.* 137, 553–597.
 - Huang, B. et al. (2017). Extended Reconstructed Sea Surface Temperature, Version 5 (ERSSTv5). *J. Climate* 30, 8179–8205.
 - Huffman, G. J. et al. (2009). Improving the global precipitation record: GPCP Version 2.1. *Geophys. Res. Lett.* 36, L17808.
+- Kalnay, E. et al. (1996). The NCEP/NCAR 40-Year Reanalysis Project. *Bull. Amer. Meteor. Soc.* 77, 437–471.
 - Kottek, M. et al. (2006). World Map of the Köppen-Geiger climate classification updated. *Meteorol. Z.* 15, 259–263.
 - Rubel, F. et al. (2017). The climate of the European Alps: Shift of very high resolution Köppen-Geiger climate zones 1800–2100. *Meteorol. Z.* 26, 115–125.
 - Stöckli, R. et al. (2005). The Blue Marble Next Generation. NASA Earth Observatory.
