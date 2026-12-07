@@ -10811,7 +10811,7 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await ready('seasons');
   await wait(1500);
   const solo = await F(() => { const l = window.atlas.app.instance('seasons'); const lg = l.def.legend(l); return { kind: lg.kind, note: lg.note, action: lg.actions?.[0]?.label ?? '', rows: (l.def.pick(129.7, 62, l, 'en') ?? []).map((r) => `${r.label}: ${r.value}`) }; });
-  check(solo.kind === 'gradient' && /1991–2020/.test(solo.note ?? '') && /How the seasons work/.test(solo.action) && solo.rows.some((r) => /^This time of year: -?−?\d+ °C/.test(r)) && solo.rows.some((r) => /^Daylight:/.test(r)),
+  check(solo.kind === 'gradient' && /1991–2020/.test(solo.note ?? '') && /How the seasons work/.test(solo.action) && solo.rows.some((r) => /^This time of year: -?−?\d+\s°C/.test(r)) && solo.rows.some((r) => /^Daylight:/.test(r)),
     `the filter by temperature: ${solo.rows.join(' · ')}`);
   await F(() => window.atlas.app.deactivate('seasons'));
   const hits = await F(() => window.atlas.shell.search.extra.flatMap((f) => f('solstice', (s) => (/solstice/i.test(s) ? 80 : 0))).map((h) => h.label));
