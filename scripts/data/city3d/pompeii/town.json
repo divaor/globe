@@ -322,6 +322,236 @@
     "fr": "Elles sont toujours là à la plupart des carrefours de la ville fouillée. On ne sait pas où elles se trouvent exactement dans la partie encore enfouie : ici, elles sont placées à quelques mètres de chaque carrefour, comme aux carrefours fouillés.",
     "de": "Sie liegen noch an den meisten Kreuzungen der ausgegrabenen Stadt. Wo genau sie im noch verschütteten Teil liegen, weiß man nicht: Hier liegen sie ein paar Meter von jeder Kreuzung entfernt, wie an den ausgegrabenen Kreuzungen."
    }
+  },
+  "room-fauces": {
+   "name": {
+    "en": "Entrance passage (fauces)",
+    "es": "Pasillo de entrada (fauces)",
+    "pt": "Corredor de entrada (fauces)",
+    "fr": "Couloir d’entrée (fauces)",
+    "de": "Eingangsflur (fauces)"
+   },
+   "text": {
+    "en": "The fauces, the house’s “throat”, led from the street door to the atrium. Its floor could greet the visitor: HAVE, “welcome”, at the House of the Faun; a chained dog and CAVE CANEM, “beware of the dog”, at the House of the Tragic Poet.",
+    "es": "Las fauces, la “garganta” de la casa, llevaban de la puerta de la calle al atrio. Su suelo podía saludar al visitante: HAVE, “bienvenido”, en la Casa del Fauno; un perro encadenado y CAVE CANEM, “cuidado con el perro”, en la Casa del Poeta Trágico.",
+    "pt": "As fauces, a “garganta” da casa, levavam da porta da rua ao átrio. Seu piso podia saudar o visitante: HAVE, “bem-vindo”, na Casa do Fauno; um cão acorrentado e CAVE CANEM, “cuidado com o cão”, na Casa do Poeta Trágico.",
+    "fr": "Les fauces, la « gorge » de la maison, menaient de la porte de la rue à l’atrium. Leur sol pouvait saluer le visiteur : HAVE, « bienvenue », à la maison du Faune ; un chien enchaîné et CAVE CANEM, « attention au chien », à la maison du Poète tragique.",
+    "de": "Die fauces, der „Schlund“ des Hauses, führten von der Straßentür ins Atrium. Ihr Boden konnte den Besucher grüßen: HAVE, „willkommen“, im Haus des Fauns; ein angeketteter Hund und CAVE CANEM, „Vorsicht vor dem Hund“, im Haus des tragischen Dichters."
+   },
+   "today": {
+    "en": "Many passages survive with their stone thresholds, which still show the holes where the door leaves turned.",
+    "es": "Muchos pasillos se conservan con sus umbrales de piedra, que aún muestran los agujeros donde giraban las hojas de la puerta.",
+    "pt": "Muitos corredores se conservam com suas soleiras de pedra, que ainda mostram os furos onde giravam as folhas da porta.",
+    "fr": "Beaucoup de couloirs ont gardé leur seuil de pierre, qui montre encore les trous où tournaient les battants de la porte.",
+    "de": "Viele Flure haben ihre steinernen Schwellen bewahrt, die noch die Löcher zeigen, in denen sich die Türflügel drehten."
+   }
+  },
+  "room-atrium": {
+   "name": {
+    "en": "Atrium",
+    "es": "Atrio",
+    "pt": "Átrio",
+    "fr": "Atrium",
+    "de": "Atrium"
+   },
+   "text": {
+    "en": "The heart of the house and its public face. The roof sloped in to an opening, the compluvium, and the rain fell into the basin below it, the impluvium, which fed a cistern under the floor. Here the owner received his clients each morning; the family’s shrine and the strongbox often stood here too.",
+    "es": "El corazón de la casa y su cara pública. El tejado se inclinaba hacia una abertura, el compluvium, y la lluvia caía en el estanque de debajo, el impluvium, que llenaba una cisterna bajo el suelo. Aquí el dueño recibía cada mañana a sus clientes; el altar de la familia y el cofre del dinero solían estar aquí también.",
+    "pt": "O coração da casa e sua face pública. O telhado descia até uma abertura, o compluvium, e a chuva caía no tanque embaixo dela, o impluvium, que enchia uma cisterna sob o piso. Aqui o dono recebia seus clientes toda manhã; o altar da família e o cofre do dinheiro muitas vezes ficavam aqui também.",
+    "fr": "Le cœur de la maison et son visage public. Le toit descendait vers une ouverture, le compluvium, et la pluie tombait dans le bassin en dessous, l’impluvium, qui remplissait une citerne sous le sol. Ici, le maître recevait ses clients chaque matin ; l’autel de la famille et le coffre-fort s’y trouvaient souvent aussi.",
+    "de": "Das Herz des Hauses und sein öffentliches Gesicht. Das Dach neigte sich zu einer Öffnung, dem compluvium, und der Regen fiel in das Becken darunter, das impluvium, das eine Zisterne unter dem Boden füllte. Hier empfing der Hausherr jeden Morgen seine Klienten; auch der Hausaltar und die Geldtruhe standen oft hier."
+   },
+   "today": {
+    "en": "Most basins survive, many with their marble edges; the roofs are gone, so the atria lie open to the sky.",
+    "es": "La mayoría de los estanques se conservan, muchos con sus bordes de mármol; los tejados han desaparecido, así que los atrios están abiertos al cielo.",
+    "pt": "A maioria dos tanques se conserva, muitos com suas bordas de mármore; os telhados desapareceram, então os átrios estão abertos para o céu.",
+    "fr": "La plupart des bassins sont conservés, beaucoup avec leurs bords de marbre ; les toits ont disparu, et les atriums sont ouverts au ciel.",
+    "de": "Die meisten Becken sind erhalten, viele mit ihren Marmorrändern; die Dächer sind verschwunden, die Atrien liegen offen unter dem Himmel."
+   }
+  },
+  "room-ala": {
+   "name": {
+    "en": "Ala (side bay)",
+    "es": "Ala (nicho lateral)",
+    "pt": "Ala (nicho lateral)",
+    "fr": "Ala (alcôve latérale)",
+    "de": "Ala (Seitennische)"
+   },
+   "text": {
+    "en": "An open bay on each side at the far end of the atrium. Old families kept the wax masks of their ancestors in cupboards in the atrium; by Pompeii’s last years the alae served as waiting rooms or stores.",
+    "es": "Un nicho abierto a cada lado al fondo del atrio. Las familias antiguas guardaban en armarios del atrio las máscaras de cera de sus antepasados; en los últimos años de Pompeya, las alas servían de salas de espera o de almacenes.",
+    "pt": "Um nicho aberto de cada lado no fundo do átrio. As famílias antigas guardavam em armários do átrio as máscaras de cera de seus antepassados; nos últimos anos de Pompeia, as alas serviam de salas de espera ou de depósitos.",
+    "fr": "Une alcôve ouverte de chaque côté au fond de l’atrium. Les vieilles familles gardaient dans des armoires de l’atrium les masques de cire de leurs ancêtres ; dans les dernières années de Pompéi, les alae servaient de salles d’attente ou de réserves.",
+    "de": "Eine offene Nische auf jeder Seite am hinteren Ende des Atriums. Alte Familien bewahrten in Schränken im Atrium die Wachsmasken ihrer Ahnen auf; in Pompejis letzten Jahren dienten die alae als Warteräume oder Vorratskammern."
+   },
+   "today": {
+    "en": "Many keep their painted walls.",
+    "es": "Muchas conservan sus paredes pintadas.",
+    "pt": "Muitas conservam suas paredes pintadas.",
+    "fr": "Beaucoup ont gardé leurs murs peints.",
+    "de": "Viele haben ihre bemalten Wände bewahrt."
+   }
+  },
+  "room-cubiculum": {
+   "name": {
+    "en": "Bedroom (cubiculum)",
+    "es": "Dormitorio (cubiculum)",
+    "pt": "Quarto (cubiculum)",
+    "fr": "Chambre (cubiculum)",
+    "de": "Schlafraum (cubiculum)"
+   },
+   "text": {
+    "en": "A small closed room off the atrium or the peristyle: a bedroom, but also a place to rest by day, to keep valuables or to talk with a friend in private. A recess in the wall or a raised strip of floor often shows where the bed stood.",
+    "es": "Una pequeña sala cerrada junto al atrio o al peristilo: un dormitorio, pero también un lugar para descansar de día, guardar objetos de valor o hablar con un amigo en privado. Un hueco en la pared o una franja de suelo elevada suele indicar dónde estaba la cama.",
+    "pt": "Uma pequena sala fechada junto ao átrio ou ao peristilo: um quarto, mas também um lugar para descansar de dia, guardar objetos de valor ou conversar com um amigo em particular. Um recuo na parede ou uma faixa de piso elevada muitas vezes mostra onde ficava a cama.",
+    "fr": "Une petite pièce fermée donnant sur l’atrium ou le péristyle : une chambre, mais aussi un lieu pour se reposer le jour, garder des objets de valeur ou parler en privé avec un ami. Un renfoncement dans le mur ou une bande de sol surélevée montre souvent où était le lit.",
+    "de": "Ein kleiner geschlossener Raum am Atrium oder am Peristyl: ein Schlafraum, aber auch ein Ort, um tagsüber zu ruhen, Wertsachen aufzubewahren oder unter vier Augen mit einem Freund zu sprechen. Eine Nische in der Wand oder ein erhöhter Bodenstreifen zeigt oft, wo das Bett stand."
+   },
+   "today": {
+    "en": "Their walls are often painted; in many, the bed’s recess can still be seen.",
+    "es": "Sus paredes suelen estar pintadas; en muchos aún se ve el hueco de la cama.",
+    "pt": "Suas paredes muitas vezes são pintadas; em muitos ainda se vê o recuo da cama.",
+    "fr": "Leurs murs sont souvent peints ; dans beaucoup, on voit encore le renfoncement du lit.",
+    "de": "Ihre Wände sind oft bemalt; in vielen sieht man noch die Bettnische."
+   }
+  },
+  "room-tablinum": {
+   "name": {
+    "en": "Tablinum",
+    "es": "Tablinum",
+    "pt": "Tablinum",
+    "fr": "Tablinum",
+    "de": "Tablinum"
+   },
+   "text": {
+    "en": "The owner’s office, across the atrium from the street door, open to it and often to the garden behind. Here he kept his records and received visitors; from the door, a visitor saw right through the house to the garden.",
+    "es": "El despacho del dueño, frente a la puerta de la calle al otro lado del atrio, abierto a él y a menudo también al jardín de atrás. Aquí guardaba sus registros y recibía visitas; desde la puerta, el visitante veía la casa de punta a punta hasta el jardín.",
+    "pt": "O escritório do dono, do outro lado do átrio, de frente para a porta da rua, aberto para ele e muitas vezes também para o jardim atrás. Aqui ele guardava seus registros e recebia visitas; da porta, o visitante via a casa de ponta a ponta até o jardim.",
+    "fr": "Le bureau du maître, en face de la porte de la rue, de l’autre côté de l’atrium, ouvert sur lui et souvent aussi sur le jardin derrière. Il y gardait ses archives et y recevait ses visiteurs ; depuis la porte, le visiteur voyait la maison de bout en bout jusqu’au jardin.",
+    "de": "Das Arbeitszimmer des Hausherrn, gegenüber der Straßentür auf der anderen Seite des Atriums, zu ihm hin offen und oft auch zum Garten dahinter. Hier bewahrte er seine Unterlagen auf und empfing Besucher; von der Tür aus sah man durch das ganze Haus bis in den Garten."
+   },
+   "today": {
+    "en": "Its wide openings and painted walls survive in many houses.",
+    "es": "Sus amplias aberturas y sus paredes pintadas se conservan en muchas casas.",
+    "pt": "Suas amplas aberturas e paredes pintadas se conservam em muitas casas.",
+    "fr": "Ses larges ouvertures et ses murs peints sont conservés dans beaucoup de maisons.",
+    "de": "Seine weiten Öffnungen und bemalten Wände sind in vielen Häusern erhalten."
+   }
+  },
+  "room-triclinium": {
+   "name": {
+    "en": "Dining room (triclinium)",
+    "es": "Comedor (triclinium)",
+    "pt": "Sala de jantar (triclinium)",
+    "fr": "Salle à manger (triclinium)",
+    "de": "Speisezimmer (triclinium)"
+   },
+   "text": {
+    "en": "The dining room, named after its three couches set round a low table: guests ate lying on their left elbow, three to a couch, nine in all. The grandest houses had several, for summer and for winter.",
+    "es": "El comedor, llamado así por sus tres lechos dispuestos en torno a una mesa baja: los invitados comían recostados sobre el codo izquierdo, tres por lecho, nueve en total. Las casas más ricas tenían varios, para el verano y para el invierno.",
+    "pt": "A sala de jantar, chamada assim por seus três leitos dispostos em volta de uma mesa baixa: os convidados comiam reclinados sobre o cotovelo esquerdo, três por leito, nove ao todo. As casas mais ricas tinham várias, para o verão e para o inverno.",
+    "fr": "La salle à manger, nommée d’après ses trois lits disposés autour d’une table basse : les invités mangeaient allongés sur le coude gauche, trois par lit, neuf en tout. Les plus grandes maisons en avaient plusieurs, pour l’été et pour l’hiver.",
+    "de": "Das Speisezimmer, benannt nach seinen drei Liegen um einen niedrigen Tisch: Die Gäste aßen auf den linken Ellbogen gestützt, drei je Liege, neun insgesamt. Die reichsten Häuser hatten mehrere, für den Sommer und für den Winter."
+   },
+   "today": {
+    "en": "Some keep their couches of masonry, in the gardens above all; the paintings of the finest are among Pompeii’s best.",
+    "es": "Algunos conservan sus lechos de obra, sobre todo en los jardines; las pinturas de los mejores están entre las más bellas de Pompeya.",
+    "pt": "Alguns conservam seus leitos de alvenaria, sobretudo nos jardins; as pinturas dos melhores estão entre as mais belas de Pompeia.",
+    "fr": "Certains ont gardé leurs lits maçonnés, surtout dans les jardins ; les peintures des plus beaux sont parmi les plus belles de Pompéi.",
+    "de": "Manche haben ihre gemauerten Liegen bewahrt, vor allem in den Gärten; die Malereien der schönsten gehören zu den besten Pompejis."
+   }
+  },
+  "room-peristyle": {
+   "name": {
+    "en": "Peristyle",
+    "es": "Peristilo",
+    "pt": "Peristilo",
+    "fr": "Péristyle",
+    "de": "Peristyl"
+   },
+   "text": {
+    "en": "A garden surrounded by a colonnade, an idea from the Greek world. Shaded walks led round it to the dining rooms and the best rooms; in the garden grew trees, flowers and herbs, among fountains, statues and paintings of more gardens on the walls.",
+    "es": "Un jardín rodeado de columnas, una idea del mundo griego. Galerías a la sombra llevaban alrededor a los comedores y a las mejores salas; en el jardín crecían árboles, flores y hierbas, entre fuentes, estatuas y pinturas de más jardines en las paredes.",
+    "pt": "Um jardim cercado de colunas, uma ideia do mundo grego. Galerias à sombra levavam em volta às salas de jantar e às melhores salas; no jardim cresciam árvores, flores e ervas, entre fontes, estátuas e pinturas de mais jardins nas paredes.",
+    "fr": "Un jardin entouré d’une colonnade, une idée venue du monde grec. Des galeries ombragées menaient tout autour aux salles à manger et aux plus belles pièces ; dans le jardin poussaient des arbres, des fleurs et des herbes, parmi des fontaines, des statues et des peintures d’autres jardins sur les murs.",
+    "de": "Ein Garten mit einem Säulengang ringsum, eine Idee aus der griechischen Welt. Schattige Gänge führten rundherum zu den Speisezimmern und den schönsten Räumen; im Garten wuchsen Bäume, Blumen und Kräuter, zwischen Brunnen, Statuen und gemalten Gärten an den Wänden."
+   },
+   "today": {
+    "en": "Columns stand in most. Archaeologists replanted some gardens, using casts of the hollows the roots left in the ash.",
+    "es": "En la mayoría siguen en pie las columnas. Los arqueólogos replantaron algunos jardines con moldes de los huecos que las raíces dejaron en la ceniza.",
+    "pt": "Na maioria as colunas continuam de pé. Os arqueólogos replantaram alguns jardins usando moldes dos buracos que as raízes deixaram nas cinzas.",
+    "fr": "Dans la plupart, les colonnes sont debout. Les archéologues ont replanté certains jardins grâce à des moulages des creux que les racines ont laissés dans la cendre.",
+    "de": "In den meisten stehen die Säulen noch. Archäologen haben einige Gärten neu bepflanzt, nach Abgüssen der Hohlräume, die die Wurzeln in der Asche hinterließen."
+   }
+  },
+  "room-exedra": {
+   "name": {
+    "en": "Exedra",
+    "es": "Exedra",
+    "pt": "Êxedra",
+    "fr": "Exèdre",
+    "de": "Exedra"
+   },
+   "text": {
+    "en": "A room open to the garden along its whole front, for talking and taking the air. In the House of the Faun, the exedra between its two peristyles had the Alexander Mosaic on its floor: Alexander the Great in battle against the Persian king Darius, in well over a million tiny stones.",
+    "es": "Una sala abierta al jardín en todo su frente, para conversar y tomar el aire. En la Casa del Fauno, la exedra entre sus dos peristilos tenía en el suelo el mosaico de Alejandro: Alejandro Magno en batalla contra el rey persa Darío, con mucho más de un millón de piedrecitas.",
+    "pt": "Uma sala aberta para o jardim em toda a frente, para conversar e tomar ar. Na Casa do Fauno, a êxedra entre seus dois peristilos tinha no piso o mosaico de Alexandre: Alexandre, o Grande, em batalha contra o rei persa Dario, com bem mais de um milhão de pedrinhas.",
+    "fr": "Une pièce ouverte sur le jardin sur tout son devant, pour converser et prendre l’air. Dans la maison du Faune, l’exèdre entre ses deux péristyles avait au sol la mosaïque d’Alexandre : Alexandre le Grand au combat contre le roi perse Darius, en bien plus d’un million de petites pierres.",
+    "de": "Ein Raum, der zum Garten hin auf ganzer Breite offen war, zum Gespräch und um frische Luft zu schöpfen. Im Haus des Fauns lag in der Exedra zwischen den beiden Peristylen das Alexandermosaik: Alexander der Große in der Schlacht gegen den Perserkönig Dareios, aus weit über einer Million kleiner Steinchen."
+   },
+   "today": {
+    "en": "The Alexander Mosaic is in the National Archaeological Museum of Naples; a copy lies in the House of the Faun.",
+    "es": "El mosaico de Alejandro está en el Museo Arqueológico Nacional de Nápoles; en la Casa del Fauno hay una copia.",
+    "pt": "O mosaico de Alexandre está no Museu Arqueológico Nacional de Nápoles; na Casa do Fauno há uma cópia.",
+    "fr": "La mosaïque d’Alexandre est au Musée archéologique national de Naples ; une copie est en place dans la maison du Faune.",
+    "de": "Das Alexandermosaik ist im Archäologischen Nationalmuseum Neapel; im Haus des Fauns liegt eine Kopie."
+   }
+  },
+  "room-hortus": {
+   "name": {
+    "en": "Kitchen garden (hortus)",
+    "es": "Huerto (hortus)",
+    "pt": "Horta (hortus)",
+    "fr": "Potager (hortus)",
+    "de": "Nutzgarten (hortus)"
+   },
+   "text": {
+    "en": "A walled garden behind the house, open to the sky: vegetables, fruit trees, vines and herbs for the kitchen, sometimes for sale. Smaller houses had one where the grand ones had a peristyle.",
+    "es": "Un jardín amurallado detrás de la casa, abierto al cielo: verduras, frutales, vides y hierbas para la cocina, a veces para vender. Las casas más pequeñas tenían uno donde las grandes tenían un peristilo.",
+    "pt": "Um jardim murado atrás da casa, aberto para o céu: verduras, árvores frutíferas, videiras e ervas para a cozinha, às vezes para vender. As casas menores tinham um onde as grandes tinham um peristilo.",
+    "fr": "Un jardin clos derrière la maison, ouvert au ciel : légumes, arbres fruitiers, vignes et herbes pour la cuisine, parfois pour la vente. Les maisons plus modestes en avaient un là où les grandes avaient un péristyle.",
+    "de": "Ein ummauerter Garten hinter dem Haus, offen zum Himmel: Gemüse, Obstbäume, Weinstöcke und Kräuter für die Küche, manchmal zum Verkauf. Kleinere Häuser hatten einen, wo die großen ein Peristyl hatten."
+   },
+   "today": {
+    "en": "Excavators found the holes of vine stakes and the hollows of tree roots in many; some are planted again.",
+    "es": "Los excavadores hallaron en muchos los agujeros de los postes de las vides y los huecos de las raíces de los árboles; algunos se han vuelto a plantar.",
+    "pt": "Os escavadores encontraram em muitos os buracos das estacas das videiras e os vazios das raízes das árvores; alguns foram plantados de novo.",
+    "fr": "Les fouilleurs y ont souvent trouvé les trous des tuteurs de vigne et les creux des racines des arbres ; certains ont été replantés.",
+    "de": "Ausgräber fanden in vielen die Löcher der Rebpfähle und die Hohlräume von Baumwurzeln; manche sind neu bepflanzt."
+   }
+  },
+  "room-garden": {
+   "name": {
+    "en": "Garden",
+    "es": "Jardín",
+    "pt": "Jardim",
+    "fr": "Jardin",
+    "de": "Garten"
+   },
+   "text": {
+    "en": "A garden inside the house, open to the sky, as the excavations found it: plants, a basin or a fountain, and the rooms around it taking its light and air.",
+    "es": "Un jardín dentro de la casa, abierto al cielo, tal como lo encontraron las excavaciones: plantas, un estanque o una fuente, y las salas de alrededor tomando de él la luz y el aire.",
+    "pt": "Um jardim dentro da casa, aberto para o céu, como as escavações o encontraram: plantas, um tanque ou uma fonte, e as salas em volta recebendo dele luz e ar.",
+    "fr": "Un jardin dans la maison, ouvert au ciel, tel que les fouilles l’ont trouvé : des plantes, un bassin ou une fontaine, et les pièces autour qui en recevaient la lumière et l’air.",
+    "de": "Ein Garten im Haus, offen zum Himmel, wie ihn die Ausgrabungen fanden: Pflanzen, ein Becken oder ein Brunnen, und die Räume ringsum bekamen von ihm Licht und Luft."
+   },
+   "today": {
+    "en": "Many gardens are planted again; their plants are known from the hollows their roots left in the ash.",
+    "es": "Muchos jardines se han vuelto a plantar; sus plantas se conocen por los huecos que sus raíces dejaron en la ceniza.",
+    "pt": "Muitos jardins foram plantados de novo; suas plantas são conhecidas pelos vazios que as raízes deixaram nas cinzas.",
+    "fr": "Beaucoup de jardins ont été replantés ; on connaît leurs plantes grâce aux creux que leurs racines ont laissés dans la cendre.",
+    "de": "Viele Gärten sind neu bepflanzt; ihre Pflanzen kennt man aus den Hohlräumen, die ihre Wurzeln in der Asche hinterließen."
+   }
   }
  },
  "tower": {
@@ -802,11 +1032,11 @@
     "de": "Isistempel"
    },
    "text": {
-    "en": "A temple of the Egyptian goddess Isis, rebuilt after the earthquake of AD 62 in the name of a six-year-old boy, Numerius Popidius Celsinus, whose father was a freed slave. Found in 1764, it fascinated Europe; the young Mozart came to see it.",
-    "es": "Un templo de la diosa egipcia Isis, reconstruido después del terremoto del 62 d. C. a nombre de un niño de seis años, Numerio Popidio Celsino, cuyo padre era un esclavo liberado. Descubierto en 1764, fascinó a Europa; el joven Mozart vino a verlo.",
-    "pt": "Um templo da deusa egípcia Ísis, reconstruído depois do terremoto de 62 d.C. em nome de um menino de seis anos, Numério Popídio Celsino, cujo pai era um escravo liberto. Descoberto em 1764, fascinou a Europa; o jovem Mozart veio vê-lo.",
-    "fr": "Un temple de la déesse égyptienne Isis, rebâti après le séisme de 62 apr. J.-C. au nom d’un garçon de six ans, Numerius Popidius Celsinus, dont le père était un esclave affranchi. Découvert en 1764, il a fasciné l’Europe ; le jeune Mozart est venu le voir.",
-    "de": "Ein Tempel der ägyptischen Göttin Isis, nach dem Erdbeben von 62 n. Chr. im Namen eines sechsjährigen Jungen, Numerius Popidius Celsinus, wieder aufgebaut; sein Vater war ein freigelassener Sklave. 1764 entdeckt, begeisterte er Europa; auch der junge Mozart kam ihn ansehen."
+    "en": "A temple of the Egyptian goddess Isis, rebuilt after the earthquake of AD 62 in the name of a six-year-old boy, Numerius Popidius Celsinus, whose father was a freed slave. Found in 1764, it fascinated Europe; the young Mozart came to see it. In its court a small roofed building, the purgatorium, sheltered steps down to a basin of holy water, taken to be water of the Nile.",
+    "es": "Un templo de la diosa egipcia Isis, reconstruido después del terremoto del 62 d. C. a nombre de un niño de seis años, Numerio Popidio Celsino, cuyo padre era un esclavo liberado. Descubierto en 1764, fascinó a Europa; el joven Mozart vino a verlo. En su patio, un pequeño edificio techado, el purgatorium, cubría unos escalones que bajaban a una pila de agua sagrada, tenida por agua del Nilo.",
+    "pt": "Um templo da deusa egípcia Ísis, reconstruído depois do terremoto de 62 d.C. em nome de um menino de seis anos, Numério Popídio Celsino, cujo pai era um escravo liberto. Descoberto em 1764, fascinou a Europa; o jovem Mozart veio vê-lo. No pátio, um pequeno edifício coberto, o purgatorium, abrigava degraus que desciam até um tanque de água sagrada, tida como água do Nilo.",
+    "fr": "Un temple de la déesse égyptienne Isis, rebâti après le séisme de 62 apr. J.-C. au nom d’un garçon de six ans, Numerius Popidius Celsinus, dont le père était un esclave affranchi. Découvert en 1764, il a fasciné l’Europe ; le jeune Mozart est venu le voir. Dans sa cour, un petit édifice couvert, le purgatorium, abritait des marches qui descendaient vers un bassin d’eau sacrée, tenue pour de l’eau du Nil.",
+    "de": "Ein Tempel der ägyptischen Göttin Isis, nach dem Erdbeben von 62 n. Chr. im Namen eines sechsjährigen Jungen, Numerius Popidius Celsinus, wieder aufgebaut; sein Vater war ein freigelassener Sklave. 1764 entdeckt, begeisterte er Europa; auch der junge Mozart kam ihn ansehen. In seinem Hof barg ein kleiner überdachter Bau, das Purgatorium, Stufen hinab zu einem Becken mit heiligem Wasser, das als Nilwasser galt."
    },
    "today": {
     "en": "One of the best kept temples in Pompeii; its paintings are in Naples.",
@@ -1081,7 +1311,13 @@
    },
    "spot": 130,
    "label": 800,
-   "h": 9
+   "h": 9,
+   "domus": {
+    "front": "Fortuna",
+    "atria": 2,
+    "statue": "faun",
+    "tetrastyle": true
+   }
   },
   {
    "match": "^Casa dei Vettii",
@@ -1108,7 +1344,12 @@
    },
    "spot": 120,
    "label": 700,
-   "h": 9
+   "h": 9,
+   "domus": {
+    "front": "Vetti",
+    "peristyle": true,
+    "tablinum": false
+   }
   },
   {
    "match": "^Casa del Poeta Tragico",

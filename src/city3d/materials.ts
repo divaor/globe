@@ -11,7 +11,9 @@ export const MATS = ['plaster-out', 'plaster-in', 'ruin', 'roof', 'paving', 'sid
   // v0.83.0, the whole town: the fields over the buried parts, trees, the town wall's stone, the arena's sand, the forum's slabs.
   'meadow', 'tree', 'ashlar', 'sand', 'slabs',
   // v0.84.0, the street level: the notices painted on the walls.
-  'notice'] as const;
+  'notice',
+  // v0.85.0, the houses to walk into: their statues' bronze.
+  'bronze'] as const;
 
 /** How sure we are, as colours for the "How sure are we?" view: survives, excavated and recorded, like other
  * buildings of the time, imagined. */
@@ -294,6 +296,10 @@ vec3 cityColor() {
   }
   vec3 inkC = black > .5 ? vec3(.13, .11, .1) : vec3(.62, .12, .08);
   c = mix(c, inkC, ink * (1. - far * .55));
+#elif MAT == 28
+  // Bronze (v0.85.0): the statues in the houses; dark brown, brighter where it faces the sky.
+  c = mix(vec3(.3, .21, .11), vec3(.52, .38, .2), fbm(uv * 6. + seed * 3.));
+  c *= .85 + .35 * smoothstep(.2, 1., vWNrm.y);
 #endif
   if (uSure > .5) {
     int k = int(vExt.z + .5);

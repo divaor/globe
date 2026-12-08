@@ -359,6 +359,17 @@ A backup made as Atlas Globe still opens.
     Theatre its stage front with three doors and two storeys of columns, and stairs up through the seats; the
     amphitheatre its blind arches, a parapet round the top and the two double stairs up its west side. Tap a
     fountain, a shrine, a notice or the stepping stones for their story.
+    **Houses to walk into and more landmarks in detail (v0.85.0):** walk in through the doors of nearly 500 houses:
+    the narrow passage from the street, the atrium with its opening in the roof and the basin under it, the bedrooms
+    and side rooms round it, the tablinum, the dining rooms and, in the larger houses, a garden behind, many with a
+    colonnade round it. Where OpenStreetMap maps a house's courts they are used; the rest follow the usual plan. The
+    House of the Faun has its two atria, the dancing faun in its basin and the four columns of its second atrium; the
+    House of the Vettii its atrium open onto the colonnaded garden. Tap a room for what it was. More landmarks in
+    detail: the Temple of Isis with its altar and the purgatorium over its holy water; the Small Theatre with windows
+    along its sides, a wooden ceiling and three doors in its stage front; the Macellum with the shrine of the emperors
+    up its steps, the fish counters and the shops along its side; the baths with their sanded exercise yards and
+    colonnades and the round cold room rising over their roofs, the Stabian Baths with their swimming pool beside the
+    yard; and the marble kerb round the Large Palaestra's pool.
   - **Today's cities at past dates (v0.69.0):** today's big cities that already existed then appear too, in their
     own colour, with their names of the time (New Amsterdam before 1664, York before 1834, Edo before 1868, Bombay,
     Leningrad): the app's cities of 300,000 people or more and its capitals, each with the year it began as a town
@@ -1649,6 +1660,16 @@ windows, balconies, notices), finds where the streets meet (fountains at the bur
 corners, stepping stones), turns the way OpenStreetMap maps round the forum into its porticoes, and builds the
 landmarks from OpenStreetMap's columns where it maps them (the forum, the basilica, the Temple of Apollo, the Samnite
 Palaestra), the rest at their spacing; `city.bin` is now about 9.4 MB gzipped.
+Houses to walk into and more landmarks (v0.85.0): `build-city.mjs` plans the rooms of every house with a street door,
+in the house's own frame (OpenStreetMap's courts and the holes in its outlines become gardens; the rest by rule:
+passage, atrium, side rooms, tablinum, dining rooms, garden and colonnade; a few houses have options in `town.json`,
+such as the Faun's two atria), draws their walls, doorways and floors into a file of their own (`city-in.bin`, about
+3.2 MB gzipped, loaded once the town is on the screen) and lists the rooms in `city.json` for their cards. The
+landmarks gain the Temple of Isis's altar and purgatorium, the Small Theatre's windows, ceiling and stage doors, the
+Macellum's shrine, fish counters and shops, the baths' yards, colonnades and round rooms, and the kerb of the Large
+Palaestra's pool. The Stabian Baths stand wholly inside the crossroads' square, so `build.mjs` now draws their sanded
+yard, their pool (along the yard's west side) and their round room, and the whole town leaves them to it; `city.bin` is
+about 9.0 MB gzipped.
 
 **Today's cities at past dates** (`scripts/data/cities/build-modern.mjs` builds `public/data/cities/modern.json`,
 v0.69.0; the format in `scripts/data/cities/modern/README.md`): the cities of `modern-pick.mjs` (the app's cities of
