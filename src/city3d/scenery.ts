@@ -33,7 +33,9 @@ const smooth = (a: number, b: number, x: number) => { const t = Math.max(0, Math
 const wobble = (x: number, z: number) => Math.sin(x / 1700 + Math.sin(z / 2300) * 2) * 0.5 + Math.sin(z / 1300 - x / 3100) * 0.3 + Math.sin((x + z) / 700) * 0.2;
 
 /** Pompeii's surroundings, in metres east (x) and south (z) of the crossroads; heights above the street. */
-function pompeii(epoch: Epoch, half: number) {
+function pompeii(epoch: Epoch, half: number, ring?: P2[]) {
+  // The town wall's ring in the land's coordinates (x east, z south).
+  const wallRing = ring?.map(([x, y]) => [x, -y] as P2);
   // The coast, south-east round the bay: Torre del Greco, Torre Annunziata (the shore a kilometre nearer the town in
   // AD 79), Castellammare, Vico Equense, Sorrento, round the peninsula, the Amalfi coast.
   const land: P2[] = [[-40000, -40000], [-40000, -12000], [-20000, -11000], [-10000, -4400], epoch === 'then' ? [-2200, 400] : [-3200, 0], [-700, 5500],
@@ -47,8 +49,12 @@ function pompeii(epoch: Epoch, half: number) {
     const r = Math.hypot(x, z);
     let h = -3 + 14 * wobble(x, z) * smooth(1500, 4500, r);
     h = Math.min(h, -3 + (shore - 300) / 60);
-    // Around the modelled part of the town the land comes up to the street, so the model sits in it, not on a plinth.
-    h += (-0.25 - h) * smooth(half * 1.45 + 260, half * 1.45 + 40, r);
+    // Around the modelled part of the town the land comes up to the street, so the model sits in it, not on a plinth:
+    // round the whole town up to the foot of its wall (v0.83.0), and inside it just below the town's floors.
+    if (wallRing) {
+      if (inRing(p, wallRing)) return -0.6;
+      h += (-0.25 - h) * smooth(260, 30, edgeDist(p, wallRing));
+    } else h += (-0.25 - h) * smooth(half * 1.45 + 260, half * 1.45 + 40, r);
     let v: number;
     if (epoch === 'then') {
       // One broad mountain with a flattish, ash-grey top (as Strabo described it).
@@ -86,8 +92,8 @@ function pompeii(epoch: Epoch, half: number) {
   return { height, colour, labels };
 }
 
-function terrain(epoch: Epoch, half: number) {
-  const site = pompeii(epoch, half);
+function terrain(epoch: Epoch, half: number, ring?: P2[]) {
+  const site = pompeii(epoch, half, ring);
   const X0 = -27000, X1 = 17000, Z0 = -27000, Z1 = 24000;
   // Finer near the town than far away: the grid's lines are spaced along a curve.
   const axis = (a: number, b: number, n: number) => Array.from({ length: n + 1 }, (_, i) => { const t = i / n * 2 - 1; const s = Math.sign(t) * Math.pow(Math.abs(t), 1.6); return s < 0 ? -s * a : s * b; });
@@ -154,9 +160,9 @@ function sky(fog: THREE.FogExp2) {
   };
 }
 
-export function scenery(_city: string, plan: Plan) {
+export function scenery(_city: string, plan: Plan, ring?: P2[]) {
   const fog = new THREE.FogExp2(0xc9dcec, 0.000125);
-  const then = terrain('then', plan.half), now = terrain('now', plan.half);
+  const then = terrain('then', plan.half, ring), now = terrain('now', plan.half, ring);
   const sea = new THREE.Mesh(new THREE.PlaneGeometry(90000, 90000).rotateX(-Math.PI / 2), new THREE.MeshLambertMaterial({ color: new THREE.Color().setRGB(0.2, 0.38, 0.5, THREE.SRGBColorSpace) }));
   sea.position.y = -6;
   sea.layers.enableAll();

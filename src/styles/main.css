@@ -1111,6 +1111,7 @@ html.t3d-open .zoombar, html.t3d-open .dock, html.t3d-open .chips, html.t3d-open
 .c3d-close { margin-left: auto; flex: none; }
 .c3d-bar { position: absolute; top: calc(74px + var(--safe-t)); left: 12px; right: 12px; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; pointer-events: none; }
 .c3d-bar .seg { pointer-events: auto; background: var(--glass-strong); box-shadow: var(--shadow); }
+.c3d-bar .seg-btn { white-space: nowrap; }
 .c3d-foot { position: absolute; left: 12px; right: 12px; bottom: calc(12px + var(--safe-b, 0px)); max-width: 560px; margin: 0 auto; padding: 10px 14px; border-radius: var(--r-md); display: flex; flex-direction: column; gap: 6px; }
 .c3d-row { display: flex; align-items: center; gap: 10px; font-size: var(--fs-md); font-weight: 650; }
 .c3d-row2 { justify-content: space-between; }
@@ -2192,3 +2193,6 @@ html.dt-cosmos .brand-name { color: #f2f5fa; text-shadow: 0 1px 6px rgba(0,0,0,.
 .city-pop-now { stroke: var(--accent); stroke-width: 2; stroke-dasharray: 3 2; }
 .city-pop-axis { display: flex; justify-content: space-between; gap: 8px; font-size: var(--fs-xs); color: var(--muted); }
 .city-src { font-size: var(--fs-xs); color: var(--muted); margin-top: 6px; }
+/* The whole town's Go to list (v0.83.0). */
+.c3d-goto { pointer-events: auto; background: var(--glass-strong); box-shadow: var(--shadow); border: 0; border-radius: var(--r-pill); padding: 0 12px; height: 36px; font: inherit; font-size: var(--fs-sm); font-weight: 600; color: inherit; max-width: 200px; }
+.c3d-goto[hidden] { display: none; }
