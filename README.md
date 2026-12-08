@@ -334,7 +334,9 @@ A backup made as Atlas Globe still opens.
     has one peak in AD 79 and Monte Somma beside today's cone. **Fly** over it or **Walk** its streets (tap the ground
     to go there; walls stop you), and tap a building for what it was and what is left of it. **How sure are we?**
     colours everything by what survives today, what was excavated and recorded, what is like other buildings of the
-    time and what is imagined (after the London Charter and the Seville Principles).
+    time and what is imagined (after the London Charter and the Seville Principles). Since v0.82.1 the land comes up
+    to the street around the model, nothing of a house that runs past its edge is left standing in the fields, and the
+    time has its own line above the slider ("after sunset" at the end of the day).
   - **Today's cities at past dates (v0.69.0):** today's big cities that already existed then appear too, in their
     own colour, with their names of the time (New Amsterdam before 1664, York before 1834, Edo before 1868, Bombay,
     Leningrad): the app's cities of 300,000 people or more and its capitals, each with the year it began as a town
@@ -1410,7 +1412,10 @@ the donation markers the English has. The English page sends a reader to their b
 says `?lang=en`; `?app=1` (links from the apps) hides the donation parts. The Ko-fi page's name is in
 `src/app/donate.json`: with none, nothing about donations shows anywhere. `src/ui/donate.ts` gives the button (never in
 the apps) and the pages' addresses. Where the reader is: `src/app/here.ts` turns the device's location into a country
-on the device and keeps only the country.
+on the device and keeps only the country. Every **Use my location** (Seasons, Tonight's sky, the sky, the Point tool,
+What grows here?, What lives here?) goes through `src/app/locate.ts` (v0.82.1): an approximate place, asked again once
+when the phone is slow, a message saying what went wrong (the app not allowed, the phone's location off, too slow), and
+the last place found, kept on the device only, when no new one comes.
 
 **The design kit** (v0.40.0):
 - The tokens are at the top of `src/styles/main.css`: `--fs-*`, `--icon-*`, `--r-*`, `--sp-*`, `--shadow-*` and `--hue-*`. `node scripts/tools/css-tokens.mjs --check` (in `check:data`) fails on a px font size or radius off the kit; without `--check`, it puts them on the kit.

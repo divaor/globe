@@ -6,6 +6,7 @@
 import { SunSnow, Play, Pause, ChevronLeft, ChevronRight, RotateCcw, LocateFixed, CalendarDays } from 'lucide';
 import { h, icon, clear } from '../ui/dom';
 import { L, Lc, tx, appLocale, fmtNumber } from '../app/i18n';
+import { locateMe } from '../app/locate';
 import type { App } from '../app/app';
 import type { Shell } from '../ui/shell';
 import { model, changed, dayOfYear, realTilt, type Show, type SunMode, type Place } from './model';
@@ -26,6 +27,7 @@ export class Seasons {
   private insetSet = false;
   private raf = 0;
   private tick = 0;
+  private chart: HTMLCanvasElement | null = null;
   /** For the smoke test: what is shown. */
   info = { open: false, step: null as string | null, day: '', dec: 0, tilt: TILT, show: '' as string, sun: '' as string, orbit: 0,
     place: null as null | { label: string; day: number; noon: number; swing: number | null; band: string; season: string; note: string } };
@@ -116,11 +118,11 @@ export class Seasons {
   }
 
   private locate() {
-    if (!navigator.geolocation) { this.shell.toast(L('This device can’t tell where you are.', 'Este dispositivo no puede saber dónde estás.')); return; }
-    navigator.geolocation.getCurrentPosition((p) => {
-      this.setPlace(p.coords.longitude, p.coords.latitude, L('Your location', 'Tu ubicación'));
-      this.app.renderer.view.flyTo({ lon: p.coords.longitude, lat: p.coords.latitude, zoom: Math.max(this.app.renderer.view.zoom, 2) }, 1200);
-    }, () => this.shell.toast(L('Couldn’t find where you are.', 'No se pudo saber dónde estás.')), { timeout: 12000, maximumAge: 600000, enableHighAccuracy: false });
+    void locateMe({ toast: (m) => this.shell.toast(m), fallback: true }).then((p) => {
+      if (!p || !this.body) return;
+      this.setPlace(p.lon, p.lat, p.old ? undefined : L('Your location', 'Tu ubicación'));
+      this.app.renderer.view.flyTo({ lon: p.lon, lat: p.lat, zoom: Math.max(this.app.renderer.view.zoom, 2) }, 1200);
+    });
   }
 
   // ---- the walk through why --------------------------------------------------------------------------------------
@@ -319,7 +321,10 @@ export class Seasons {
       ...(months && swing != null ? [[L('Monthly temperature', 'Temperatura mensual'), L('{0} → {1} °C (a swing of {2} °C)', '{0} → {1} °C (una diferencia de {2} °C)', deg0(Math.min(...months)), deg0(Math.max(...months)), deg0(swing))] as [string, string]] : []),
     ];
     const note = this.why(lat, band, swing);
-    const chart = h('canvas', { class: 'ss-chart', 'data-seasons': 'chart', role: 'img', 'aria-label': L('Daylight and temperature through the year', 'Luz del día y temperatura a lo largo del año') }) as HTMLCanvasElement;
+    // The same chart is kept from one update to the next and drawn at once: a new one each time stayed blank until the
+    // next frame, so while the year played it flashed.
+    const chart = (this.chart ??= h('canvas', { class: 'ss-chart', 'data-seasons': 'chart', role: 'img' }) as HTMLCanvasElement);
+    chart.setAttribute('aria-label', L('Daylight and temperature through the year', 'Luz del día y temperatura a lo largo del año'));
     box.append(
       h('div', { class: 'ss-place-name' }, h('strong', null, p.label), h('span', { class: 'ss-band' }, bandName(band))),
       table(rows),
@@ -328,7 +333,8 @@ export class Seasons {
       chart,
       h('p', { class: 'ss-why', 'data-seasons': 'why' }, note),
     );
-    requestAnimationFrame(() => drawChart(chart, lat, months));
+    if (chart.isConnected && chart.clientWidth) drawChart(chart, lat, months);
+    else requestAnimationFrame(() => drawChart(chart, lat, months));
     this.info.place = { label: p.label, day: Math.round(len * 100) / 100, noon: Math.round(noon * 10) / 10, swing: swing == null ? null : Math.round(swing * 10) / 10, band, season: s, note };
   }
 

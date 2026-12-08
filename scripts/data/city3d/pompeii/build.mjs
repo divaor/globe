@@ -202,7 +202,8 @@ for (const pl of places.filter((p) => p.kind === 'house' && p.poly && p.area > 1
   const Dm = Math.max(...pr.map((p) => p[0])), l0 = Math.min(...pr.map((p) => p[1])), l1 = Math.max(...pr.map((p) => p[1]));
   const W = l1 - l0;
   if (Dm < 9 || W < 6) continue;
-  const inner = grow([[pl.poly]], -1.6);
+  // Inside the house, and inside the part of the town that is modelled (a house can run past its edge).
+  const inner = inter(grow([[pl.poly]], -1.6), blocks);
   const dc = Math.max(5.5, Math.min(10, 0.3 * Dm)), od = Math.max(2.2, Math.min(4, 0.14 * Dm)), ow = Math.max(2.2, Math.min(4.5, 0.2 * W));
   const lc = Math.max(l0 + ow / 2 + 2, Math.min(l1 - ow / 2 - 2, 0));
   const comp = [rect(o, f, l, dc - od / 2, dc + od / 2, lc - ow / 2, lc + ow / 2)];
@@ -237,6 +238,11 @@ for (const c of courts.filter((x) => x.kind === 'peristyle' && x.src === 'osm'))
   const known = union(...places.filter((p) => p.poly && (p.kind === 'house' || p.kind === 'baths')).map((p) => [[p.poly]]), ...courts.map((c) => c.mp));
   const deep = diff(diff(blocks, band), known);
   for (const poly of deep) { const g = grow([poly], -0.6); if (mpArea(g) > 30) courts.push({ mp: g, kind: 'garden', src: 'rule', cols: [] }); }
+}
+// Nothing outside the modelled part of the town (a house running past its edge once left a colonnade in the fields).
+{
+  const near = grow(blocks, 0.5);
+  for (const c of courts) for (const p of [...c.cols, ...(c.basin ? [c.basin.o] : [])]) if (!inMP(p, near)) throw new Error(`a ${c.kind} outside the model at ${p.map((v) => v.toFixed(1))}`);
 }
 const open = union(...courts.map((c) => c.mp));
 const covered = diff(blocks, open);
@@ -436,6 +442,8 @@ for (const u of units) {
   const n = u.nin;
   const ang = Math.atan2(d[1], d[0]);
   const at = (along, depth) => { const { p } = pointAt(r, Math.max(0, Math.min(r.L, u.mid + along))); return [p[0] + n[0] * depth, p[1] + n[1] * depth]; };
+  // Only on the model's own ground: a shallow shop at the edge of the modelled part has nothing behind it.
+  const inside = (p) => inMP(p, blocks);
   const known = !!u.place && u.place.kind === u.use;
   const cert = known ? SURE.survives : SURE.imagined;
   const seed = Math.floor(rand() * 255);
@@ -445,6 +453,7 @@ for (const u of units) {
   shops.push({ at: at(0, -1.1).map((v) => Math.round(v * 100) / 100), face: Math.round(Math.atan2(n[1], n[0]) * 100) / 100, kind: u.use, w: Math.round(ow * 10) / 10 });
   if (u.use === 'bar' && ow > 1.8) {
     const cl = ow - 1.2;
+    if (!inside(at(-0.3, 1.75))) continue;
     box(M, 'counter', 'both', at(-0.3, 0.85), FLOOR, cl, 0.6, 0.95, ang, [seed, 2, cert, 0]);
     box(M, 'counter', 'both', at(-0.3 + cl / 2 - 0.3, 1.75), FLOOR, 0.6, 1.2, 0.95, ang, [seed, 2, cert, 0]);
     const nj = Math.max(2, Math.floor(cl / 0.9));
@@ -452,6 +461,7 @@ for (const u of units) {
     props.counters++;
   } else if (u.use === 'bakery') {
     const ov = at(Math.min(1, ow / 4), 4.0);
+    if (!inside(at(Math.min(1, ow / 4), 5.2))) continue;
     box(M, 'oven', 'both', ov, FLOOR, 2.4, 2.2, 1.0, ang, [seed, 2, cert, 0]);
     lathe(M, 'oven', 'both', ov, FLOOR + 1.0, [[1.05, 0], [1.0, 0.35], [0.85, 0.7], [0.55, 1.0], [0.001, 1.15]], 16, [seed, 2, cert, 0]);
     props.ovens++;
@@ -463,7 +473,7 @@ for (const u of units) {
       props.mills++;
     }
   } else if (u.use === 'fullery') {
-    for (let k = 0; k < 3; k++) box(M, 'counter', 'both', at((k - 1) * 1.1, 2.6), FLOOR, 0.95, 0.95, 0.75, ang, [seed, 2, cert, 1]);
+    for (let k = 0; k < 3; k++) if (inside(at((k - 1) * 1.1, 3.1))) box(M, 'counter', 'both', at((k - 1) * 1.1, 2.6), FLOOR, 0.95, 0.95, 0.75, ang, [seed, 2, cert, 1]);
   } else if (u.use === 'shrine') {
     // The altar on the pavement against the front, the gods painted above it.
     box(M, 'counter', 'both', at(0, -0.55), FLOOR, 1.1, 0.6, 1.0, ang, [seed, 2, SURE.survives, 0]);
@@ -471,10 +481,13 @@ for (const u of units) {
     quad(M, 'fresco', 'then', [[...p0, FLOOR + 1.2], [...p1, FLOOR + 1.2], [...p1, FLOOR + 2.8], [...p0, FLOOR + 2.8]], [-n[0], -n[1], 0], [[0, 0], [1, 0], [1, 1], [0, 1]], [seed, 0, SURE.similar, 0]);
     quad(M, 'fresco', 'now', [[...p0, FLOOR + 1.2], [...p1, FLOOR + 1.2], [...p1, FLOOR + 2.8], [...p0, FLOOR + 2.8]], [-n[0], -n[1], 0], [[0, 0], [1, 0], [1, 1], [0, 1]], [seed, 0, SURE.survives, 1]);
   } else if (u.use === 'shop' || u.use === 'workshop') {
-    if (rand() < 0.4 && ow > 1.8) { box(M, 'counter', 'both', at(-ow / 2 + 0.6, 1.0), FLOOR, 0.6, 1.6, 0.9, ang, [seed, 2, SURE.imagined, 0]); props.counters++; }
+    if (rand() < 0.4 && ow > 1.8 && inside(at(-ow / 2 + 0.6, 1.9))) { box(M, 'counter', 'both', at(-ow / 2 + 0.6, 1.0), FLOOR, 0.6, 1.6, 0.9, ang, [seed, 2, SURE.imagined, 0]); props.counters++; }
     // Goods: amphorae standing at the back (AD 79 only: nothing portable survived in place).
     const na = Math.floor(rand() * 5);
-    for (let k = 0; k < na; k++) { lathe(M, 'amphora', 'then', at(-ow / 2 + 0.5 + k * 0.42, 4.6 + (k % 2) * 0.3), FLOOR, [[0.001, 0], [0.06, 0.05], [0.17, 0.35], [0.2, 0.6], [0.16, 0.8], [0.06, 0.95], [0.05, 1.08], [0.001, 1.1]], 7, [seed, 2, SURE.imagined, 0]); props.amphorae++; }
+    // As far back as the shop goes, up to 4.6 m in.
+    const back = [4.6, 3.6, 2.6].find((dd) => inside(at(-ow / 2 + 0.5, dd + 0.8)) && inside(at(-ow / 2 + 0.5 + (na - 1) * 0.42, dd + 0.8)));
+    if (back == null) continue;
+    for (let k = 0; k < na; k++) { lathe(M, 'amphora', 'then', at(-ow / 2 + 0.5 + k * 0.42, back + (k % 2) * 0.3), FLOOR, [[0.001, 0], [0.06, 0.05], [0.17, 0.35], [0.2, 0.6], [0.16, 0.8], [0.06, 0.95], [0.05, 1.08], [0.001, 1.1]], 7, [seed, 2, SURE.imagined, 0]); props.amphorae++; }
   }
 }
 // The atrium's basin: a stone rim and, in AD 79, rainwater.

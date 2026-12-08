@@ -8,6 +8,7 @@ import { MoonStar, LocateFixed, Play, Pause, Telescope, Sparkles } from 'lucide'
 import { geoCircle } from 'd3-geo';
 import { h, icon, clear } from '../ui/dom';
 import { L, appLocale, fmtNumber } from '../app/i18n';
+import { locateMe } from '../app/locate';
 import { loadJSON, shapesFrom, type Shape } from '../data/store';
 import { nightPolygons } from '../layers/daynight';
 import { julian, type V3 } from './astro';
@@ -159,11 +160,11 @@ export class Tonight {
 
   /** The reader's location, used on the device only. */
   locate(ask = true) {
-    if (!navigator.geolocation) { if (ask) this.shell.toast(L('This device can’t tell where you are.', 'Este dispositivo no puede saber dónde estás.')); return; }
-    navigator.geolocation.getCurrentPosition((p) => {
-      this.setPlace(p.coords.longitude, p.coords.latitude, true);
-      this.app.renderer.view.flyTo({ lon: p.coords.longitude, lat: p.coords.latitude }, 1200);
-    }, () => { if (ask) this.shell.toast(L('Couldn’t find where you are.', 'No se pudo saber dónde estás.')); }, { timeout: 12000, maximumAge: 600000, enableHighAccuracy: false });
+    void locateMe({ toast: ask ? (m) => this.shell.toast(m) : undefined, fallback: ask }).then((p) => {
+      if (!p) return;
+      this.setPlace(p.lon, p.lat, !p.old);
+      this.app.renderer.view.flyTo({ lon: p.lon, lat: p.lat }, 1200);
+    });
   }
 
   setTime(jd: number, live = false) {

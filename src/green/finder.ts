@@ -9,6 +9,7 @@ import type { Shell } from '../ui/shell';
 import { h, clear } from '../ui/dom';
 import { planStar } from '../guide/plan';
 import { lang, fmtCompact, L, dataLang, Lc, tx, inatLocale } from '../app/i18n';
+import { locateMe } from '../app/locate';
 import { matcher } from '../ui/match';
 import { liveRange, natureTabs, type Live, type Wild } from '../wild/finder';
 import { cellAt } from '../layers/carpet';
@@ -86,9 +87,8 @@ export class Plants {
     const near = h('button', { type: 'button', class: 'pill', 'data-green': 'here-near' }, `📍 ${L('Near me', 'Cerca de mí')}`);
     tap.addEventListener('click', () => { this.shell.sheet.close(); this.picking = true; this.shell.toast(L('Tap anywhere on the map: what grows there?', 'Toca cualquier lugar del mapa: ¿qué crece allí?'), 3500); });
     near.addEventListener('click', () => {
-      if (!navigator.geolocation) { this.shell.toast(L('This device can’t tell where you are.', 'Este dispositivo no puede saber dónde estás.')); return; }
       // Your place, to about 10 km (v0.43.0): the nature services never get more than that.
-      navigator.geolocation.getCurrentPosition((p) => void this.whatGrowsHere([Math.round(p.coords.longitude * 10) / 10, Math.round(p.coords.latitude * 10) / 10]), () => this.shell.toast(L('Couldn’t find where you are.', 'No se pudo saber dónde estás.')), { timeout: 10000, maximumAge: 600000 });
+      void locateMe({ toast: (m) => this.shell.toast(m), fallback: true }).then((p) => { if (p) void this.whatGrowsHere([Math.round(p.lon * 10) / 10, Math.round(p.lat * 10) / 10]); });
     });
     body.append(h('h3', { class: 'sec-title' }, L('What grows here?', '¿Qué crece aquí?')), h('p', { class: 'muted small' }, L('The plants people have seen most within 50 km of a place, with photos.', 'Las plantas más vistas a menos de 50 km de un lugar, con fotos.')), h('div', { class: 'chip-row' }, tap, near));
     // The finder.
