@@ -1,0 +1,1638 @@
+{
+ "about": "Card texts for the whole town of Pompeii in 3D (v0.83.0): kinds of place, the landmarks, the gates and famous houses, matched by build-city.mjs to OpenStreetMap names. Written for Atlas from published descriptions; en, es, pt, fr, de.",
+ "kinds": {
+  "wall": {
+   "name": {
+    "en": "Town wall",
+    "es": "Muralla",
+    "pt": "Muralha",
+    "fr": "Rempart",
+    "de": "Stadtmauer"
+   },
+   "text": {
+    "en": "Pompeii’s wall ran for about 3.2 kilometres round the town, with eight gates and twelve towers. The Samnites began it in the 6th century BC and rebuilt it in tuff and limestone; the Roman general Sulla besieged it in 89 BC. Under Rome there was peace, and by AD 79 houses had been built over it in places.",
+    "es": "La muralla de Pompeya rodeaba la ciudad a lo largo de unos 3,2 kilómetros, con ocho puertas y doce torres. Los samnitas la comenzaron en el siglo VI a. C. y la reconstruyeron en toba y caliza; el general romano Sila la sitió en el 89 a. C. Bajo Roma hubo paz, y hacia el 79 d. C. en algunos tramos se habían construido casas encima.",
+    "pt": "A muralha de Pompeia contornava a cidade por cerca de 3,2 quilômetros, com oito portas e doze torres. Os samnitas a começaram no século VI a.C. e a reconstruíram em tufo e calcário; o general romano Sila a sitiou em 89 a.C. Sob Roma houve paz, e em 79 d.C. em alguns trechos já se tinham construído casas por cima.",
+    "fr": "Le rempart de Pompéi faisait le tour de la ville sur environ 3,2 kilomètres, avec huit portes et douze tours. Les Samnites l’ont commencé au VIe siècle av. J.-C. et l’ont rebâti en tuf et en calcaire ; le général romain Sylla l’a assiégé en 89 av. J.-C. Sous Rome, la paix est revenue, et en 79 apr. J.-C. des maisons avaient été bâties dessus par endroits.",
+    "de": "Pompejis Mauer lief auf etwa 3,2 Kilometern um die Stadt, mit acht Toren und zwölf Türmen. Die Samniten begannen sie im 6. Jahrhundert v. Chr. und bauten sie in Tuff und Kalkstein neu; der römische Feldherr Sulla belagerte sie 89 v. Chr. Unter Rom herrschte Frieden, und 79 n. Chr. standen stellenweise schon Häuser auf ihr."
+   },
+   "today": {
+    "en": "Long stretches survive, some still buried. Near the Vesuvius Gate the stone is still pitted by the stone balls of Sulla’s siege.",
+    "es": "Se conservan largos tramos, algunos aún enterrados. Cerca de la Puerta del Vesubio la piedra sigue marcada por las bolas de piedra del asedio de Sila.",
+    "pt": "Restam longos trechos, alguns ainda soterrados. Perto da Porta do Vesúvio a pedra ainda tem as marcas das bolas de pedra do cerco de Sila.",
+    "fr": "De longs tronçons subsistent, certains encore enfouis. Près de la porte du Vésuve, la pierre porte encore les impacts des boulets du siège de Sylla.",
+    "de": "Lange Abschnitte sind erhalten, manche noch verschüttet. Nahe dem Vesuvtor zeigt der Stein noch die Einschläge der Steinkugeln aus Sullas Belagerung."
+   }
+  },
+  "gate": {
+   "name": {
+    "en": "Town gate",
+    "es": "Puerta de la ciudad",
+    "pt": "Porta da cidade",
+    "fr": "Porte de la ville",
+    "de": "Stadttor"
+   },
+   "text": {
+    "en": "A vaulted passage through the town wall, closed with wooden doors at night.",
+    "es": "Un paso abovedado a través de la muralla, que de noche se cerraba con puertas de madera.",
+    "pt": "Uma passagem abobadada através da muralha, fechada à noite com portas de madeira.",
+    "fr": "Un passage voûté à travers le rempart, fermé la nuit par des portes en bois.",
+    "de": "Ein überwölbter Durchgang durch die Stadtmauer, nachts mit hölzernen Türen verschlossen."
+   },
+   "today": {
+    "en": "Its stones, and the ruts worn by carts.",
+    "es": "Sus piedras y los surcos que dejaron los carros.",
+    "pt": "Suas pedras e os sulcos deixados pelas carroças.",
+    "fr": "Ses pierres, et les ornières creusées par les chars.",
+    "de": "Seine Steine und die von Karren ausgefahrenen Spurrillen."
+   }
+  },
+  "tower": {
+   "name": {
+    "en": "Tower",
+    "es": "Torre",
+    "pt": "Torre",
+    "fr": "Tour",
+    "de": "Turm"
+   },
+   "text": {
+    "en": "One of twelve towers added to the wall around 100 BC, numbered today from I to XII. Each had three floors, with windows for archers and catapults and doors onto the walk along the top of the wall.",
+    "es": "Una de las doce torres que se añadieron a la muralla hacia el 100 a. C., numeradas hoy del I al XII. Cada una tenía tres pisos, con ventanas para arqueros y catapultas y puertas al camino de ronda.",
+    "pt": "Uma das doze torres acrescentadas à muralha por volta de 100 a.C., numeradas hoje de I a XII. Cada uma tinha três andares, com janelas para arqueiros e catapultas e portas para o caminho de ronda.",
+    "fr": "L’une des douze tours ajoutées au rempart vers 100 av. J.-C., numérotées aujourd’hui de I à XII. Chacune avait trois étages, avec des fenêtres pour les archers et les catapultes et des portes donnant sur le chemin de ronde.",
+    "de": "Einer von zwölf Türmen, die um 100 v. Chr. an die Mauer gebaut wurden, heute von I bis XII nummeriert. Jeder hatte drei Stockwerke, mit Fenstern für Bogenschützen und Katapulte und Türen zum Wehrgang."
+   },
+   "today": {
+    "en": "Most stand to part of their height; some have been rebuilt.",
+    "es": "La mayoría conserva parte de su altura; algunas se han reconstruido.",
+    "pt": "A maioria conserva parte da altura; algumas foram reconstruídas.",
+    "fr": "La plupart gardent une partie de leur hauteur ; certaines ont été reconstruites.",
+    "de": "Die meisten stehen noch zum Teil; einige wurden wieder aufgebaut."
+   }
+  },
+  "street": {
+   "name": {
+    "en": "Street",
+    "es": "Calle",
+    "pt": "Rua",
+    "fr": "Rue",
+    "de": "Straße"
+   },
+   "text": {
+    "en": "Pompeii’s streets were paved with big blocks of grey lava, with raised pavements on both sides and stepping stones for crossing when rain and waste ran down them. Cart wheels wore deep ruts into the paving.",
+    "es": "Las calles de Pompeya estaban pavimentadas con grandes bloques de lava gris, con aceras elevadas a ambos lados y piedras pasaderas para cruzar cuando bajaban por ellas la lluvia y los desechos. Las ruedas de los carros abrieron surcos profundos en el pavimento.",
+    "pt": "As ruas de Pompeia eram calçadas com grandes blocos de lava cinzenta, com calçadas elevadas dos dois lados e pedras de passagem para atravessar quando a chuva e os detritos desciam por elas. As rodas das carroças cavaram sulcos fundos no calçamento.",
+    "fr": "Les rues de Pompéi étaient pavées de gros blocs de lave grise, avec des trottoirs surélevés des deux côtés et des pierres de passage pour traverser quand la pluie et les eaux sales y coulaient. Les roues des chars ont creusé de profondes ornières dans le pavé.",
+    "de": "Pompejis Straßen waren mit großen Blöcken aus grauer Lava gepflastert, mit erhöhten Gehwegen auf beiden Seiten und Trittsteinen zum Überqueren, wenn Regen und Abwasser hindurchliefen. Karrenräder gruben tiefe Rillen ins Pflaster."
+   },
+   "today": {
+    "en": "The paving is still there, ruts and all.",
+    "es": "El pavimento sigue ahí, surcos incluidos.",
+    "pt": "O calçamento continua lá, com sulcos e tudo.",
+    "fr": "Le pavé est toujours là, ornières comprises.",
+    "de": "Das Pflaster ist noch da, samt Spurrillen."
+   }
+  },
+  "lot": {
+   "name": {
+    "en": "House or workshop",
+    "es": "Casa o taller",
+    "pt": "Casa ou oficina",
+    "fr": "Maison ou atelier",
+    "de": "Haus oder Werkstatt"
+   },
+   "text": {
+    "en": "Most of the town was houses, many with shops or workshops on the street and rooms let out upstairs. Nobody has named this one; its outline here is drawn by rule along the street, with a roof like those of other houses of the time.",
+    "es": "La mayor parte de la ciudad eran casas, muchas con tiendas o talleres hacia la calle y cuartos de alquiler arriba. Esta no tiene nombre; su contorno está trazado aquí por regla a lo largo de la calle, con un tejado como los de otras casas de la época.",
+    "pt": "A maior parte da cidade era de casas, muitas com lojas ou oficinas voltadas para a rua e quartos de aluguel no andar de cima. Esta não tem nome; seu contorno aqui é traçado por regra ao longo da rua, com um telhado como os de outras casas da época.",
+    "fr": "La plus grande partie de la ville était faite de maisons, souvent avec des boutiques ou des ateliers sur la rue et des pièces louées à l’étage. Celle-ci n’a pas de nom ; son contour est tracé ici selon une règle le long de la rue, avec un toit comme ceux d’autres maisons de l’époque.",
+    "de": "Der größte Teil der Stadt bestand aus Häusern, viele mit Läden oder Werkstätten zur Straße und vermieteten Zimmern oben. Dieses hier hat keinen Namen; sein Umriss ist nach einer Regel entlang der Straße gezeichnet, mit einem Dach wie bei anderen Häusern der Zeit."
+   },
+   "today": {
+    "en": "Its ruined walls, often only waist-high.",
+    "es": "Sus muros en ruinas, a menudo solo hasta la cintura.",
+    "pt": "Suas paredes em ruínas, muitas vezes só até a cintura.",
+    "fr": "Ses murs en ruine, souvent à hauteur de taille seulement.",
+    "de": "Seine Mauerreste, oft nur hüfthoch."
+   }
+  },
+  "buried": {
+   "name": {
+    "en": "Still buried",
+    "es": "Aún enterrado",
+    "pt": "Ainda soterrado",
+    "fr": "Encore enfoui",
+    "de": "Noch verschüttet"
+   },
+   "text": {
+    "en": "About a third of the town inside the walls has never been dug. What you see here in AD 79 is a guess: houses drawn by rule along streets that are known or likely.",
+    "es": "Alrededor de un tercio de la ciudad dentro de las murallas nunca se ha excavado. Lo que ves aquí en el 79 d. C. es una suposición: casas trazadas por regla a lo largo de calles conocidas o probables.",
+    "pt": "Cerca de um terço da cidade dentro das muralhas nunca foi escavado. O que você vê aqui em 79 d.C. é uma suposição: casas traçadas por regra ao longo de ruas conhecidas ou prováveis.",
+    "fr": "Environ un tiers de la ville à l’intérieur des remparts n’a jamais été fouillé. Ce que tu vois ici en 79 apr. J.-C. est une hypothèse : des maisons tracées selon une règle le long de rues connues ou probables.",
+    "de": "Etwa ein Drittel der Stadt innerhalb der Mauern wurde nie ausgegraben. Was du hier für 79 n. Chr. siehst, ist eine Vermutung: Häuser, nach einer Regel entlang bekannter oder wahrscheinlicher Straßen gezeichnet."
+   },
+   "today": {
+    "en": "Fields, vineyards and trees grow over the buried town. Archaeologists now mostly leave it for the future, when there will be better ways to dig it and to protect what is found.",
+    "es": "Sobre la ciudad enterrada crecen campos, viñedos y árboles. Hoy los arqueólogos prefieren en general dejarla para el futuro, cuando haya mejores maneras de excavarla y de proteger lo que se encuentre.",
+    "pt": "Sobre a cidade soterrada crescem campos, vinhedos e árvores. Hoje os arqueólogos preferem em geral deixá-la para o futuro, quando houver maneiras melhores de escavá-la e de proteger o que for encontrado.",
+    "fr": "Des champs, des vignes et des arbres poussent sur la ville enfouie. Aujourd’hui, les archéologues préfèrent surtout la laisser pour l’avenir, quand on saura mieux la fouiller et protéger ce qu’on y trouvera.",
+    "de": "Über der verschütteten Stadt wachsen Felder, Weinberge und Bäume. Heute lassen Archäologen sie meist für die Zukunft liegen, wenn man sie besser ausgraben und das Gefundene besser schützen kann."
+   }
+  },
+  "brothel": {
+   "name": {
+    "en": "Brothel",
+    "es": "Burdel",
+    "pt": "Bordel",
+    "fr": "Lupanar",
+    "de": "Bordell"
+   },
+   "text": {
+    "en": "A tavern with small rooms where prostitutes worked; there were several in Pompeii.",
+    "es": "Una taberna con cuartos pequeños donde trabajaban prostitutas; había varias en Pompeya.",
+    "pt": "Uma taberna com quartos pequenos onde trabalhavam prostitutas; havia várias em Pompeia.",
+    "fr": "Une taverne avec de petites chambres où travaillaient des prostituées ; il y en avait plusieurs à Pompéi.",
+    "de": "Eine Schenke mit kleinen Kammern, in denen Prostituierte arbeiteten; davon gab es in Pompeji mehrere."
+   },
+   "today": {
+    "en": "The small rooms, some with graffiti on the walls.",
+    "es": "Los cuartos pequeños, algunos con grafitis en las paredes.",
+    "pt": "Os quartos pequenos, alguns com grafites nas paredes.",
+    "fr": "Les petites chambres, certaines avec des graffitis sur les murs.",
+    "de": "Die kleinen Kammern, manche mit Kritzeleien an den Wänden."
+   }
+  },
+  "arch": {
+   "name": {
+    "en": "Arch",
+    "es": "Arco",
+    "pt": "Arco",
+    "fr": "Arc",
+    "de": "Bogen"
+   },
+   "text": {
+    "en": "An honorary arch of brick faced with marble, with statues of the emperor’s family on top.",
+    "es": "Un arco honorífico de ladrillo revestido de mármol, con estatuas de la familia del emperador encima.",
+    "pt": "Um arco honorário de tijolo revestido de mármore, com estátuas da família do imperador no alto.",
+    "fr": "Un arc honorifique en brique revêtu de marbre, surmonté de statues de la famille de l’empereur.",
+    "de": "Ein Ehrenbogen aus Ziegeln mit Marmorverkleidung, oben Statuen der kaiserlichen Familie."
+   },
+   "today": {
+    "en": "Its brick core; the marble and the statues are gone.",
+    "es": "Su núcleo de ladrillo; el mármol y las estatuas desaparecieron.",
+    "pt": "Seu núcleo de tijolo; o mármore e as estátuas desapareceram.",
+    "fr": "Son cœur de brique ; le marbre et les statues ont disparu.",
+    "de": "Sein Ziegelkern; Marmor und Statuen sind verschwunden."
+   }
+  },
+  "baths": {
+   "name": {
+    "en": "Public baths",
+    "es": "Termas públicas",
+    "pt": "Termas públicas",
+    "fr": "Thermes publics",
+    "de": "Öffentliche Thermen"
+   },
+   "text": {
+    "en": "Public baths: changing rooms, cold, warm and hot rooms heated from below, and often an exercise court.",
+    "es": "Termas públicas: vestuarios, salas frías, templadas y calientes caldeadas desde abajo, y a menudo un patio de ejercicios.",
+    "pt": "Termas públicas: vestiários, salas frias, mornas e quentes aquecidas por baixo, e muitas vezes um pátio de exercícios.",
+    "fr": "Des thermes publics : vestiaires, salles froides, tièdes et chaudes chauffées par en dessous, et souvent une cour d’exercice.",
+    "de": "Öffentliche Thermen: Umkleiden, kalte, laue und heiße Räume mit Fußbodenheizung, oft ein Sporthof."
+   },
+   "today": {
+    "en": "The walls and the heated floors.",
+    "es": "Los muros y los suelos con calefacción.",
+    "pt": "As paredes e os pisos aquecidos.",
+    "fr": "Les murs et les sols chauffés.",
+    "de": "Die Mauern und die beheizten Böden."
+   }
+  },
+  "public": {
+   "name": {
+    "en": "Public building",
+    "es": "Edificio público",
+    "pt": "Edifício público",
+    "fr": "Bâtiment public",
+    "de": "Öffentliches Gebäude"
+   },
+   "text": {
+    "en": "A public building of the town.",
+    "es": "Un edificio público de la ciudad.",
+    "pt": "Um edifício público da cidade.",
+    "fr": "Un bâtiment public de la ville.",
+    "de": "Ein öffentliches Gebäude der Stadt."
+   },
+   "today": {
+    "en": "Its ruined walls.",
+    "es": "Sus muros en ruinas.",
+    "pt": "Suas paredes em ruínas.",
+    "fr": "Ses murs en ruine.",
+    "de": "Seine Mauerreste."
+   }
+  }
+ },
+ "tower": {
+  "name": {
+   "en": "Tower {0}",
+   "es": "Torre {0}",
+   "pt": "Torre {0}",
+   "fr": "Tour {0}",
+   "de": "Turm {0}"
+  },
+  "mercury": {
+   "en": "Tower XI, of Mercury",
+   "es": "Torre XI, de Mercurio",
+   "pt": "Torre XI, de Mercúrio",
+   "fr": "Tour XI, de Mercure",
+   "de": "Turm XI, des Merkur"
+  }
+ },
+ "crossroads": {
+  "en": "The crossroads, in detail",
+  "es": "El cruce, en detalle",
+  "pt": "O cruzamento, em detalhe",
+  "fr": "Le carrefour, en détail",
+  "de": "Die Kreuzung, im Detail"
+ },
+ "places": [
+  {
+   "match": "^Foro di Pompei",
+   "name": {
+    "en": "Forum",
+    "es": "Foro",
+    "pt": "Fórum",
+    "fr": "Forum",
+    "de": "Forum"
+   },
+   "text": {
+    "en": "The heart of the town: a square of about 140 by 38 metres, paved with travertine, closed to carts and lined on three sides by a two-storey colonnade. Round it stood the temples, the basilica, the market and the council buildings, with statues of the town’s worthies on tall bases. The earthquake of AD 62 had damaged it, and it was still being repaired in 79.",
+    "es": "El corazón de la ciudad: una plaza de unos 140 por 38 metros, pavimentada con travertino, cerrada a los carros y rodeada en tres lados por una columnata de dos pisos. Alrededor estaban los templos, la basílica, el mercado y los edificios del gobierno, con estatuas de los ciudadanos notables sobre pedestales altos. El terremoto del 62 d. C. la había dañado, y en el 79 todavía se estaba reparando.",
+    "pt": "O coração da cidade: uma praça de cerca de 140 por 38 metros, calçada com travertino, fechada às carroças e cercada em três lados por uma colunata de dois andares. Ao redor ficavam os templos, a basílica, o mercado e os edifícios do governo, com estátuas dos cidadãos notáveis sobre pedestais altos. O terremoto de 62 d.C. a havia danificado, e em 79 ainda estava em reparos.",
+    "fr": "Le cœur de la ville : une place d’environ 140 mètres sur 38, pavée de travertin, fermée aux chars et bordée sur trois côtés d’une colonnade à deux étages. Autour se dressaient les temples, la basilique, le marché et les bâtiments du conseil, avec des statues des notables sur de hauts socles. Le séisme de 62 apr. J.-C. l’avait endommagée, et on la réparait encore en 79.",
+    "de": "Das Herz der Stadt: ein Platz von etwa 140 mal 38 Metern, mit Travertin gepflastert, für Karren gesperrt und an drei Seiten von einer zweistöckigen Säulenhalle gesäumt. Ringsum standen die Tempel, die Basilika, der Markt und die Amtsgebäude, dazu Statuen verdienter Bürger auf hohen Sockeln. Das Erdbeben von 62 n. Chr. hatte ihn beschädigt, und 79 wurde noch daran gebaut."
+   },
+   "today": {
+    "en": "The paving, the bases of the statues and the stumps of the colonnade, with Vesuvius rising behind the Temple of Jupiter.",
+    "es": "El pavimento, los pedestales de las estatuas y los restos de la columnata, con el Vesubio alzándose detrás del Templo de Júpiter.",
+    "pt": "O calçamento, os pedestais das estátuas e os restos da colunata, com o Vesúvio se erguendo atrás do Templo de Júpiter.",
+    "fr": "Le pavement, les socles des statues et les tronçons de la colonnade, avec le Vésuve qui se dresse derrière le temple de Jupiter.",
+    "de": "Das Pflaster, die Statuensockel und die Säulenstümpfe, dahinter erhebt sich der Vesuv über dem Jupitertempel."
+   },
+   "spot": 260,
+   "label": 2400,
+   "h": 14
+  },
+  {
+   "match": "^Tempio di Giove",
+   "name": {
+    "en": "Temple of Jupiter",
+    "es": "Templo de Júpiter",
+    "pt": "Templo de Júpiter",
+    "fr": "Temple de Jupiter",
+    "de": "Jupitertempel"
+   },
+   "text": {
+    "en": "The temple of Jupiter, Juno and Minerva, Rome’s three great gods, on a tall podium at the north end of the forum, built in the 2nd century BC. Damaged in AD 62, it was still being repaired when Vesuvius erupted.",
+    "es": "El templo de Júpiter, Juno y Minerva, los tres grandes dioses de Roma, sobre un podio alto en el extremo norte del foro, construido en el siglo II a. C. Dañado en el 62 d. C., todavía estaba en obras cuando hizo erupción el Vesubio.",
+    "pt": "O templo de Júpiter, Juno e Minerva, os três grandes deuses de Roma, sobre um pódio alto na ponta norte do fórum, construído no século II a.C. Danificado em 62 d.C., ainda estava em obras quando o Vesúvio entrou em erupção.",
+    "fr": "Le temple de Jupiter, Junon et Minerve, les trois grands dieux de Rome, sur un haut podium au nord du forum, bâti au IIe siècle av. J.-C. Endommagé en 62 apr. J.-C., il était encore en travaux quand le Vésuve est entré en éruption.",
+    "de": "Der Tempel von Jupiter, Juno und Minerva, den drei großen Göttern Roms, auf einem hohen Podium am Nordende des Forums, erbaut im 2. Jahrhundert v. Chr. 62 n. Chr. beschädigt, wurde er noch repariert, als der Vesuv ausbrach."
+   },
+   "today": {
+    "en": "The podium and the stumps of its columns, framed by Vesuvius.",
+    "es": "El podio y los restos de sus columnas, enmarcados por el Vesubio.",
+    "pt": "O pódio e os restos de suas colunas, emoldurados pelo Vesúvio.",
+    "fr": "Le podium et les tronçons de ses colonnes, avec le Vésuve en fond.",
+    "de": "Das Podium und die Säulenstümpfe, vor dem Vesuv."
+   },
+   "label": 700,
+   "h": 20
+  },
+  {
+   "match": "^Tempio di Apollo",
+   "name": {
+    "en": "Temple of Apollo",
+    "es": "Templo de Apolo",
+    "pt": "Templo de Apolo",
+    "fr": "Temple d’Apollon",
+    "de": "Apollontempel"
+   },
+   "text": {
+    "en": "One of the oldest sanctuaries in Pompeii: a temple ringed by columns on a high podium, in a court with a colonnade of 48 columns. Bronze statues of Apollo and Diana stood in it, and a sundial on a tall column.",
+    "es": "Uno de los santuarios más antiguos de Pompeya: un templo rodeado de columnas sobre un podio alto, en un patio con una columnata de 48 columnas. Había estatuas de bronce de Apolo y Diana, y un reloj de sol sobre una columna alta.",
+    "pt": "Um dos santuários mais antigos de Pompeia: um templo cercado de colunas sobre um pódio alto, num pátio com uma colunata de 48 colunas. Havia estátuas de bronze de Apolo e Diana, e um relógio de sol sobre uma coluna alta.",
+    "fr": "L’un des plus anciens sanctuaires de Pompéi : un temple entouré de colonnes sur un haut podium, dans une cour bordée de 48 colonnes. On y voyait des statues en bronze d’Apollon et de Diane, et un cadran solaire sur une haute colonne.",
+    "de": "Eines der ältesten Heiligtümer Pompejis: ein von Säulen umgebener Tempel auf einem hohen Podium, in einem Hof mit 48 Säulen. Darin standen Bronzestatuen von Apollon und Diana und eine Sonnenuhr auf einer hohen Säule."
+   },
+   "today": {
+    "en": "The podium, a few columns standing again, and copies of the bronze statues (the originals are in Naples).",
+    "es": "El podio, algunas columnas levantadas de nuevo y copias de las estatuas de bronce (los originales están en Nápoles).",
+    "pt": "O pódio, algumas colunas reerguidas e cópias das estátuas de bronze (os originais estão em Nápoles).",
+    "fr": "Le podium, quelques colonnes redressées et des copies des statues en bronze (les originaux sont à Naples).",
+    "de": "Das Podium, einige wieder aufgerichtete Säulen und Kopien der Bronzestatuen (die Originale sind in Neapel)."
+   },
+   "spot": 150,
+   "label": 900,
+   "h": 16
+  },
+  {
+   "match": "^Basilica",
+   "name": {
+    "en": "Basilica",
+    "es": "Basílica",
+    "pt": "Basílica",
+    "fr": "Basilique",
+    "de": "Basilika"
+   },
+   "text": {
+    "en": "Built about 120 BC, one of the oldest basilicas known: a great hall for the law courts and for business, with 28 tall brick columns round its middle and a raised tribunal at the far end.",
+    "es": "Construida hacia el 120 a. C., es una de las basílicas más antiguas que se conocen: una gran sala para los tribunales y los negocios, con 28 altas columnas de ladrillo en el centro y una tribuna elevada al fondo.",
+    "pt": "Construída por volta de 120 a.C., é uma das basílicas mais antigas que se conhecem: um grande salão para os tribunais e os negócios, com 28 altas colunas de tijolo no centro e uma tribuna elevada no fundo.",
+    "fr": "Bâtie vers 120 av. J.-C., c’est l’une des plus anciennes basiliques connues : une grande salle pour les tribunaux et les affaires, avec 28 hautes colonnes de brique au centre et une tribune surélevée au fond.",
+    "de": "Um 120 v. Chr. erbaut, eine der ältesten bekannten Basiliken: eine große Halle für Gericht und Geschäfte, mit 28 hohen Ziegelsäulen in der Mitte und einer erhöhten Tribüne am hinteren Ende."
+   },
+   "today": {
+    "en": "The lower parts of the columns and the walls, with graffiti scratched into them.",
+    "es": "La parte baja de las columnas y los muros, con grafitis rayados en ellos.",
+    "pt": "A parte de baixo das colunas e as paredes, com grafites riscados nelas.",
+    "fr": "Le bas des colonnes et les murs, couverts de graffitis gravés.",
+    "de": "Die unteren Teile der Säulen und die Mauern, mit eingeritzten Kritzeleien."
+   },
+   "spot": 170,
+   "label": 900,
+   "h": 18
+  },
+  {
+   "match": "^Tempio di Vespasiano",
+   "name": {
+    "en": "Temple of Vespasian",
+    "es": "Templo de Vespasiano",
+    "pt": "Templo de Vespasiano",
+    "fr": "Temple de Vespasien",
+    "de": "Vespasiantempel"
+   },
+   "text": {
+    "en": "A small temple to the cult of the emperor on the east side of the forum, behind a walled court. Its marble altar shows a bull being led to sacrifice.",
+    "es": "Un pequeño templo dedicado al culto del emperador en el lado este del foro, detrás de un patio amurallado. Su altar de mármol muestra un toro llevado al sacrificio.",
+    "pt": "Um pequeno templo dedicado ao culto do imperador no lado leste do fórum, atrás de um pátio murado. Seu altar de mármore mostra um touro levado ao sacrifício.",
+    "fr": "Un petit temple du culte impérial sur le côté est du forum, derrière une cour fermée. Son autel en marbre montre un taureau mené au sacrifice.",
+    "de": "Ein kleiner Tempel für den Kaiserkult an der Ostseite des Forums, hinter einem ummauerten Hof. Sein Marmoraltar zeigt einen Stier, der zum Opfer geführt wird."
+   },
+   "today": {
+    "en": "The altar with its carved sacrifice still stands in the court.",
+    "es": "El altar con su sacrificio tallado sigue en el patio.",
+    "pt": "O altar com seu sacrifício esculpido continua no pátio.",
+    "fr": "L’autel et sa scène de sacrifice sculptée sont toujours dans la cour.",
+    "de": "Der Altar mit der gemeißelten Opferszene steht noch im Hof."
+   },
+   "h": 12
+  },
+  {
+   "match": "^Santuario dei Lari",
+   "name": {
+    "en": "Sanctuary of the Public Lares",
+    "es": "Santuario de los Lares Públicos",
+    "pt": "Santuário dos Lares Públicos",
+    "fr": "Sanctuaire des Lares publics",
+    "de": "Heiligtum der öffentlichen Laren"
+   },
+   "text": {
+    "en": "A court open to the forum with a great apse at the back, perhaps for the town’s guardian gods, the Lares, and for the emperor. It may have been built after the earthquake of AD 62.",
+    "es": "Un patio abierto al foro con un gran ábside al fondo, quizá para los dioses protectores de la ciudad, los Lares, y para el emperador. Pudo construirse después del terremoto del 62 d. C.",
+    "pt": "Um pátio aberto para o fórum com uma grande abside no fundo, talvez para os deuses protetores da cidade, os Lares, e para o imperador. Pode ter sido construído depois do terremoto de 62 d.C.",
+    "fr": "Une cour ouverte sur le forum avec une grande abside au fond, peut-être pour les dieux protecteurs de la ville, les Lares, et pour l’empereur. Elle a peut-être été bâtie après le séisme de 62 apr. J.-C.",
+    "de": "Ein zum Forum offener Hof mit einer großen Apsis an der Rückseite, vielleicht für die Schutzgötter der Stadt, die Laren, und für den Kaiser. Er wurde wohl nach dem Erdbeben von 62 n. Chr. gebaut."
+   },
+   "today": {
+    "en": "Its brick walls and the big apse, stripped of their marble.",
+    "es": "Sus muros de ladrillo y el gran ábside, sin su mármol.",
+    "pt": "Suas paredes de tijolo e a grande abside, sem o mármore.",
+    "fr": "Ses murs de brique et la grande abside, dépouillés de leur marbre.",
+    "de": "Seine Ziegelmauern und die große Apsis, ohne ihren Marmor."
+   },
+   "h": 12
+  },
+  {
+   "match": "^Tempio della Fortuna",
+   "name": {
+    "en": "Temple of Fortuna Augusta",
+    "es": "Templo de la Fortuna Augusta",
+    "pt": "Templo da Fortuna Augusta",
+    "fr": "Temple de Fortuna Augusta",
+    "de": "Tempel der Fortuna Augusta"
+   },
+   "text": {
+    "en": "A temple to the good fortune of the emperor Augustus, built by Marcus Tullius on his own land around AD 3.",
+    "es": "Un templo a la buena fortuna del emperador Augusto, construido por Marco Tulio en un terreno propio hacia el 3 d. C.",
+    "pt": "Um templo à boa fortuna do imperador Augusto, construído por Marco Túlio num terreno próprio por volta de 3 d.C.",
+    "fr": "Un temple dédié à la bonne fortune de l’empereur Auguste, bâti par Marcus Tullius sur son propre terrain vers 3 apr. J.-C.",
+    "de": "Ein Tempel für das Glück des Kaisers Augustus, um 3 n. Chr. von Marcus Tullius auf eigenem Grund erbaut."
+   },
+   "today": {
+    "en": "The podium and part of its walls.",
+    "es": "El podio y parte de sus muros.",
+    "pt": "O pódio e parte das paredes.",
+    "fr": "Le podium et une partie de ses murs.",
+    "de": "Das Podium und ein Teil der Mauern."
+   },
+   "h": 12
+  },
+  {
+   "match": "^Edificio di Eumachia",
+   "name": {
+    "en": "Building of Eumachia",
+    "es": "Edificio de Eumaquia",
+    "pt": "Edifício de Eumáquia",
+    "fr": "Édifice d’Eumachia",
+    "de": "Gebäude der Eumachia"
+   },
+   "text": {
+    "en": "A big building on the forum paid for by Eumachia, a priestess and patron of the fullers, the cloth workers: a court with a colonnade, perhaps a hall for the wool and cloth trade. Its doorway is framed in marble carved with acanthus scrolls.",
+    "es": "Un gran edificio del foro pagado por Eumaquia, sacerdotisa y patrona de los bataneros, los trabajadores del paño: un patio con columnata, quizá una sala para el comercio de lana y telas. Su puerta está enmarcada en mármol tallado con hojas de acanto.",
+    "pt": "Um grande edifício do fórum pago por Eumáquia, sacerdotisa e patrona dos pisoeiros, os trabalhadores do pano: um pátio com colunata, talvez um salão para o comércio de lã e tecidos. Sua porta tem uma moldura de mármore esculpida com folhas de acanto.",
+    "fr": "Un grand édifice du forum payé par Eumachia, prêtresse et patronne des foulons, les ouvriers du drap : une cour à colonnade, peut-être une halle pour le commerce de la laine et des tissus. Sa porte est encadrée de marbre sculpté de rinceaux d’acanthe.",
+    "de": "Ein großes Gebäude am Forum, bezahlt von Eumachia, Priesterin und Schutzherrin der Walker, der Tuchmacher: ein Hof mit Säulenhalle, vielleicht eine Halle für den Woll- und Tuchhandel. Sein Eingang ist mit Marmor voller Akanthusranken gerahmt."
+   },
+   "today": {
+    "en": "The marble doorframe, and a copy of Eumachia’s statue (the original is in Naples).",
+    "es": "El marco de mármol de la puerta y una copia de la estatua de Eumaquia (el original está en Nápoles).",
+    "pt": "A moldura de mármore da porta e uma cópia da estátua de Eumáquia (o original está em Nápoles).",
+    "fr": "L’encadrement de marbre de la porte et une copie de la statue d’Eumachia (l’original est à Naples).",
+    "de": "Der marmorne Türrahmen und eine Kopie der Statue der Eumachia (das Original ist in Neapel)."
+   },
+   "label": 600,
+   "h": 12
+  },
+  {
+   "match": "^Macellum",
+   "name": {
+    "en": "Macellum (market)",
+    "es": "Macellum (mercado)",
+    "pt": "Macellum (mercado)",
+    "fr": "Macellum (marché)",
+    "de": "Macellum (Markt)"
+   },
+   "text": {
+    "en": "The food market: shops round a court, with a round roofed pavilion of twelve columns in the middle, where fish scales have been found, and a shrine to the emperors at the back.",
+    "es": "El mercado de alimentos: tiendas alrededor de un patio, con un pabellón redondo y techado de doce columnas en el centro, donde se han hallado escamas de pescado, y un santuario a los emperadores al fondo.",
+    "pt": "O mercado de alimentos: lojas ao redor de um pátio, com um pavilhão redondo e coberto de doze colunas no centro, onde foram achadas escamas de peixe, e um santuário aos imperadores no fundo.",
+    "fr": "Le marché alimentaire : des boutiques autour d’une cour, avec au centre un pavillon rond et couvert de douze colonnes, où l’on a trouvé des écailles de poisson, et un sanctuaire des empereurs au fond.",
+    "de": "Der Lebensmittelmarkt: Läden um einen Hof, in der Mitte ein runder, überdachter Pavillon mit zwölf Säulen, in dem man Fischschuppen fand, und hinten ein Heiligtum für die Kaiser."
+   },
+   "today": {
+    "en": "Walls with paintings of food and of myths, and the bases of the round pavilion.",
+    "es": "Muros con pinturas de alimentos y de mitos, y las bases del pabellón redondo.",
+    "pt": "Paredes com pinturas de alimentos e de mitos, e as bases do pavilhão redondo.",
+    "fr": "Des murs peints de nourriture et de scènes mythologiques, et les bases du pavillon rond.",
+    "de": "Wände mit Bildern von Speisen und Mythen und die Sockel des runden Pavillons."
+   },
+   "label": 600,
+   "h": 12
+  },
+  {
+   "match": "^Granai del Foro",
+   "name": {
+    "en": "Forum granary",
+    "es": "Granero del Foro",
+    "pt": "Celeiro do Fórum",
+    "fr": "Greniers du forum",
+    "de": "Speicher am Forum"
+   },
+   "text": {
+    "en": "A market hall for grain and other goods on the forum, still unfinished in AD 79.",
+    "es": "Un mercado cubierto para el grano y otras mercancías en el foro, aún sin terminar en el 79 d. C.",
+    "pt": "Um mercado coberto para grãos e outras mercadorias no fórum, ainda inacabado em 79 d.C.",
+    "fr": "Une halle pour le grain et d’autres marchandises sur le forum, encore inachevée en 79 apr. J.-C.",
+    "de": "Eine Markthalle für Getreide und andere Waren am Forum, 79 n. Chr. noch unvollendet."
+   },
+   "today": {
+    "en": "A store for finds: rows of amphorae and plaster casts of victims of the eruption, behind railings.",
+    "es": "Un depósito de hallazgos: filas de ánforas y moldes de yeso de víctimas de la erupción, detrás de una reja.",
+    "pt": "Um depósito de achados: fileiras de ânforas e moldes de gesso de vítimas da erupção, atrás de grades.",
+    "fr": "Un dépôt de trouvailles : des rangées d’amphores et des moulages en plâtre de victimes de l’éruption, derrière des grilles.",
+    "de": "Ein Fundlager: Reihen von Amphoren und Gipsabgüsse von Opfern des Ausbruchs hinter Gittern."
+   },
+   "h": 12
+  },
+  {
+   "match": "^Mensa Ponderaria",
+   "name": {
+    "en": "Table of measures",
+    "es": "Mesa de medidas",
+    "pt": "Mesa de medidas",
+    "fr": "Table des mesures",
+    "de": "Eichtisch"
+   },
+   "text": {
+    "en": "The town’s official measures: a stone counter with hollows of fixed sizes for checking quantities of grain, oil and wine.",
+    "es": "Las medidas oficiales de la ciudad: un mostrador de piedra con huecos de tamaños fijos para comprobar cantidades de grano, aceite y vino.",
+    "pt": "As medidas oficiais da cidade: um balcão de pedra com cavidades de tamanhos fixos para conferir quantidades de grãos, azeite e vinho.",
+    "fr": "Les mesures officielles de la ville : un comptoir en pierre creusé de cavités de tailles fixes pour vérifier les quantités de grain, d’huile et de vin.",
+    "de": "Die amtlichen Maße der Stadt: ein Steintisch mit Mulden fester Größe zum Prüfen von Getreide-, Öl- und Weinmengen."
+   },
+   "today": {
+    "en": "A copy of the stone table; the original is in Naples.",
+    "es": "Una copia de la mesa de piedra; el original está en Nápoles.",
+    "pt": "Uma cópia da mesa de pedra; o original está em Nápoles.",
+    "fr": "Une copie de la table en pierre ; l’original est à Naples.",
+    "de": "Eine Kopie des Steintischs; das Original ist in Neapel."
+   },
+   "h": 12
+  },
+  {
+   "match": "^Terme del Foro",
+   "name": {
+    "en": "Forum Baths",
+    "es": "Termas del Foro",
+    "pt": "Termas do Fórum",
+    "fr": "Thermes du forum",
+    "de": "Forumsthermen"
+   },
+   "text": {
+    "en": "Public baths of the early 1st century BC behind the Temple of Jupiter, with rooms for men and for women. Terracotta giants (telamones) hold up the shelf of the warm room; the hot room has a marble basin.",
+    "es": "Termas públicas de principios del siglo I a. C. detrás del Templo de Júpiter, con salas para hombres y para mujeres. Gigantes de terracota (telamones) sostienen la repisa de la sala templada; la sala caliente tiene una pila de mármol.",
+    "pt": "Termas públicas do início do século I a.C. atrás do Templo de Júpiter, com salas para homens e para mulheres. Gigantes de terracota (telamões) sustentam a prateleira da sala morna; a sala quente tem uma bacia de mármore.",
+    "fr": "Des thermes publics du début du Ier siècle av. J.-C., derrière le temple de Jupiter, avec des salles pour les hommes et pour les femmes. Des géants en terre cuite (télamons) portent l’étagère de la salle tiède ; la salle chaude a une vasque en marbre.",
+    "de": "Öffentliche Thermen aus dem frühen 1. Jahrhundert v. Chr. hinter dem Jupitertempel, mit Räumen für Männer und für Frauen. Riesen aus Terrakotta (Telamonen) tragen das Wandbord im lauen Raum; im heißen Raum steht ein Marmorbecken."
+   },
+   "today": {
+    "en": "Some of the best kept rooms in Pompeii: the stucco vaults and the telamones are still there.",
+    "es": "Algunas de las salas mejor conservadas de Pompeya: las bóvedas de estuco y los telamones siguen ahí.",
+    "pt": "Algumas das salas mais bem conservadas de Pompeia: as abóbadas de estuque e os telamões continuam lá.",
+    "fr": "Certaines des salles les mieux conservées de Pompéi : les voûtes en stuc et les télamons sont toujours là.",
+    "de": "Einige der besterhaltenen Räume Pompejis: Die Stuckgewölbe und die Telamonen sind noch da."
+   },
+   "label": 600,
+   "h": 12
+  },
+  {
+   "match": "^Terme centrali",
+   "name": {
+    "en": "Central Baths",
+    "es": "Termas Centrales",
+    "pt": "Termas Centrais",
+    "fr": "Thermes centraux",
+    "de": "Zentralthermen"
+   },
+   "text": {
+    "en": "New public baths, larger and lighter than the old ones, with big windows and an exercise court. They were still being built in AD 79.",
+    "es": "Unas termas públicas nuevas, más grandes y luminosas que las antiguas, con grandes ventanas y un patio de ejercicios. En el 79 d. C. todavía estaban en construcción.",
+    "pt": "Termas públicas novas, maiores e mais claras que as antigas, com janelas grandes e um pátio de exercícios. Em 79 d.C. ainda estavam em construção.",
+    "fr": "De nouveaux thermes publics, plus grands et plus clairs que les anciens, avec de grandes fenêtres et une cour d’exercice. En 79 apr. J.-C., ils étaient encore en chantier.",
+    "de": "Neue öffentliche Thermen, größer und heller als die alten, mit großen Fenstern und einem Sporthof. 79 n. Chr. wurden sie noch gebaut."
+   },
+   "today": {
+    "en": "The walls of the unfinished building.",
+    "es": "Los muros del edificio sin terminar.",
+    "pt": "As paredes do edifício inacabado.",
+    "fr": "Les murs du bâtiment inachevé.",
+    "de": "Die Mauern des unvollendeten Baus."
+   },
+   "label": 700,
+   "h": 12
+  },
+  {
+   "match": "^Terme Stabiane",
+   "spot": 150,
+   "label": 700,
+   "h": 12
+  },
+  {
+   "match": "^Terme Repubblicane",
+   "name": {
+    "en": "Republican Baths",
+    "es": "Termas Republicanas",
+    "pt": "Termas Republicanas",
+    "fr": "Thermes républicains",
+    "de": "Republikanische Thermen"
+   },
+   "text": {
+    "en": "Small public baths of the 1st century BC, given up long before AD 79 and partly built over by a house.",
+    "es": "Unas pequeñas termas públicas del siglo I a. C., abandonadas mucho antes del 79 d. C. y en parte cubiertas por una casa.",
+    "pt": "Pequenas termas públicas do século I a.C., abandonadas muito antes de 79 d.C. e em parte cobertas por uma casa.",
+    "fr": "De petits thermes publics du Ier siècle av. J.-C., abandonnés bien avant 79 apr. J.-C. et en partie recouverts par une maison.",
+    "de": "Kleine öffentliche Thermen aus dem 1. Jahrhundert v. Chr., lange vor 79 n. Chr. aufgegeben und zum Teil von einem Haus überbaut."
+   },
+   "today": {
+    "en": "Their remains, under the later house.",
+    "es": "Sus restos, bajo la casa posterior.",
+    "pt": "Seus restos, sob a casa posterior.",
+    "fr": "Leurs vestiges, sous la maison plus tardive.",
+    "de": "Ihre Reste, unter dem späteren Haus."
+   },
+   "h": 12
+  },
+  {
+   "match": "^Palestra Sannitica",
+   "name": {
+    "en": "Samnite Palaestra",
+    "es": "Palestra Samnita",
+    "pt": "Palestra Samnita",
+    "fr": "Palestre samnite",
+    "de": "Samnitische Palästra"
+   },
+   "text": {
+    "en": "A small exercise court with a colonnade, built in the 2nd century BC for the young men of the town. A Roman copy of the Doryphoros, the Spear-Bearer, a famous Greek statue, was found here.",
+    "es": "Un pequeño patio de ejercicios con columnata, construido en el siglo II a. C. para los jóvenes de la ciudad. Aquí se halló una copia romana del Doríforo, el Portador de la lanza, una famosa estatua griega.",
+    "pt": "Um pequeno pátio de exercícios com colunata, construído no século II a.C. para os rapazes da cidade. Aqui foi achada uma cópia romana do Doríforo, o Portador da lança, uma famosa estátua grega.",
+    "fr": "Une petite cour d’exercice à colonnade, bâtie au IIe siècle av. J.-C. pour les jeunes gens de la ville. On y a trouvé une copie romaine du Doryphore, le Porteur de lance, une célèbre statue grecque.",
+    "de": "Ein kleiner Sporthof mit Säulenhalle, im 2. Jahrhundert v. Chr. für die jungen Männer der Stadt gebaut. Hier fand man eine römische Kopie des Doryphoros, des Speerträgers, einer berühmten griechischen Statue."
+   },
+   "today": {
+    "en": "The colonnade and the base where the statue stood.",
+    "es": "La columnata y la base donde estaba la estatua.",
+    "pt": "A colunata e a base onde ficava a estátua.",
+    "fr": "La colonnade et le socle où se dressait la statue.",
+    "de": "Die Säulenhalle und der Sockel, auf dem die Statue stand."
+   },
+   "h": 12
+  },
+  {
+   "match": "^Foro Triangolare",
+   "name": {
+    "en": "Triangular Forum",
+    "es": "Foro Triangular",
+    "pt": "Fórum Triangular",
+    "fr": "Forum triangulaire",
+    "de": "Dreieckiges Forum"
+   },
+   "text": {
+    "en": "A sacred court on the edge of the old lava ridge, looking out over the plain to the sea, entered through a gateway of Ionic columns and lined by colonnades. In it stood the town’s oldest temple.",
+    "es": "Un patio sagrado al borde de la antigua colada de lava, con vista sobre la llanura hasta el mar, al que se entraba por un pórtico de columnas jónicas y rodeado de columnatas. En él estaba el templo más antiguo de la ciudad.",
+    "pt": "Um pátio sagrado na beira da antiga crista de lava, com vista sobre a planície até o mar, com entrada por um pórtico de colunas jônicas e cercado de colunatas. Nele ficava o templo mais antigo da cidade.",
+    "fr": "Une cour sacrée au bord de l’ancienne coulée de lave, avec vue sur la plaine jusqu’à la mer, où l’on entrait par un portique de colonnes ioniques et bordée de colonnades. Le plus ancien temple de la ville s’y dressait.",
+    "de": "Ein heiliger Hof am Rand des alten Lavarückens mit Blick über die Ebene bis zum Meer, betreten durch ein Tor aus ionischen Säulen und von Säulenhallen gesäumt. Darin stand der älteste Tempel der Stadt."
+   },
+   "today": {
+    "en": "The columns of the colonnade, the gateway and the temple’s foundations.",
+    "es": "Las columnas de la columnata, el pórtico de entrada y los cimientos del templo.",
+    "pt": "As colunas da colunata, o pórtico de entrada e os alicerces do templo.",
+    "fr": "Les colonnes de la colonnade, le portique d’entrée et les fondations du temple.",
+    "de": "Die Säulen der Säulenhalle, das Eingangstor und die Fundamente des Tempels."
+   },
+   "spot": 220,
+   "label": 1100,
+   "h": 8
+  },
+  {
+   "match": "^Tempioa? Dorico",
+   "name": {
+    "en": "Doric Temple",
+    "es": "Templo Dórico",
+    "pt": "Templo Dórico",
+    "fr": "Temple dorique",
+    "de": "Dorischer Tempel"
+   },
+   "text": {
+    "en": "The oldest temple in Pompeii, built in the 6th century BC in the Greek Doric style, probably for Athena and Hercules. By AD 79 it was very old and perhaps partly ruined, so how it looked then is uncertain.",
+    "es": "El templo más antiguo de Pompeya, construido en el siglo VI a. C. en estilo dórico griego, probablemente para Atenea y Hércules. En el 79 d. C. era muy viejo y quizá estaba en parte en ruinas, así que no se sabe bien cómo se veía entonces.",
+    "pt": "O templo mais antigo de Pompeia, construído no século VI a.C. em estilo dórico grego, provavelmente para Atena e Hércules. Em 79 d.C. era muito velho e talvez estivesse em parte em ruínas, então não se sabe bem como era naquela época.",
+    "fr": "Le plus ancien temple de Pompéi, bâti au VIe siècle av. J.-C. dans le style dorique grec, sans doute pour Athéna et Hercule. En 79 apr. J.-C., il était très vieux et peut-être en partie ruiné : on ne sait pas bien à quoi il ressemblait alors.",
+    "de": "Der älteste Tempel Pompejis, im 6. Jahrhundert v. Chr. im griechisch-dorischen Stil erbaut, wohl für Athene und Herakles. 79 n. Chr. war er sehr alt und vielleicht teilweise verfallen, wie er damals aussah, ist daher unsicher."
+   },
+   "today": {
+    "en": "Its foundations, a few column drums and an altar.",
+    "es": "Sus cimientos, algunos tambores de columna y un altar.",
+    "pt": "Seus alicerces, alguns tambores de coluna e um altar.",
+    "fr": "Ses fondations, quelques tambours de colonnes et un autel.",
+    "de": "Seine Fundamente, einige Säulentrommeln und ein Altar."
+   },
+   "h": 12
+  },
+  {
+   "match": "^Tempio d.Iside",
+   "name": {
+    "en": "Temple of Isis",
+    "es": "Templo de Isis",
+    "pt": "Templo de Ísis",
+    "fr": "Temple d’Isis",
+    "de": "Isistempel"
+   },
+   "text": {
+    "en": "A temple of the Egyptian goddess Isis, rebuilt after the earthquake of AD 62 in the name of a six-year-old boy, Numerius Popidius Celsinus, whose father was a freed slave. Found in 1764, it fascinated Europe; the young Mozart came to see it.",
+    "es": "Un templo de la diosa egipcia Isis, reconstruido después del terremoto del 62 d. C. a nombre de un niño de seis años, Numerio Popidio Celsino, cuyo padre era un esclavo liberado. Descubierto en 1764, fascinó a Europa; el joven Mozart vino a verlo.",
+    "pt": "Um templo da deusa egípcia Ísis, reconstruído depois do terremoto de 62 d.C. em nome de um menino de seis anos, Numério Popídio Celsino, cujo pai era um escravo liberto. Descoberto em 1764, fascinou a Europa; o jovem Mozart veio vê-lo.",
+    "fr": "Un temple de la déesse égyptienne Isis, rebâti après le séisme de 62 apr. J.-C. au nom d’un garçon de six ans, Numerius Popidius Celsinus, dont le père était un esclave affranchi. Découvert en 1764, il a fasciné l’Europe ; le jeune Mozart est venu le voir.",
+    "de": "Ein Tempel der ägyptischen Göttin Isis, nach dem Erdbeben von 62 n. Chr. im Namen eines sechsjährigen Jungen, Numerius Popidius Celsinus, wieder aufgebaut; sein Vater war ein freigelassener Sklave. 1764 entdeckt, begeisterte er Europa; auch der junge Mozart kam ihn ansehen."
+   },
+   "today": {
+    "en": "One of the best kept temples in Pompeii; its paintings are in Naples.",
+    "es": "Uno de los templos mejor conservados de Pompeya; sus pinturas están en Nápoles.",
+    "pt": "Um dos templos mais bem conservados de Pompeia; suas pinturas estão em Nápoles.",
+    "fr": "L’un des temples les mieux conservés de Pompéi ; ses peintures sont à Naples.",
+    "de": "Einer der besterhaltenen Tempel Pompejis; seine Malereien sind in Neapel."
+   },
+   "spot": 110,
+   "label": 650,
+   "h": 12
+  },
+  {
+   "match": "^Teatro Grande",
+   "name": {
+    "en": "Large Theatre",
+    "es": "Teatro Grande",
+    "pt": "Teatro Grande",
+    "fr": "Grand Théâtre",
+    "de": "Großes Theater"
+   },
+   "text": {
+    "en": "Built into the hillside in the 2nd century BC and enlarged under Augustus, it seated about 5,000 people for plays, under a canvas awning against the sun.",
+    "es": "Construido en la ladera en el siglo II a. C. y ampliado bajo Augusto, tenía lugar para unas 5.000 personas, que veían las obras bajo un toldo contra el sol.",
+    "pt": "Construído na encosta no século II a.C. e ampliado sob Augusto, tinha lugar para cerca de 5.000 pessoas, que assistiam às peças sob um toldo contra o sol.",
+    "fr": "Bâti à flanc de colline au IIe siècle av. J.-C. et agrandi sous Auguste, il accueillait environ 5 000 spectateurs, abrités du soleil par une toile tendue.",
+    "de": "Im 2. Jahrhundert v. Chr. in den Hang gebaut und unter Augustus erweitert, bot es etwa 5000 Menschen Platz, die unter einem Sonnensegel den Stücken zusahen."
+   },
+   "today": {
+    "en": "Restored, it hosts plays and concerts again in summer.",
+    "es": "Restaurado, vuelve a acoger obras y conciertos en verano.",
+    "pt": "Restaurado, volta a receber peças e concertos no verão.",
+    "fr": "Restauré, il accueille de nouveau des pièces et des concerts en été.",
+    "de": "Restauriert, gibt es dort im Sommer wieder Theater und Konzerte."
+   },
+   "spot": 190,
+   "label": 1500,
+   "h": 16
+  },
+  {
+   "match": "^Teatro Piccolo",
+   "name": {
+    "en": "Small Theatre",
+    "es": "Teatro Pequeño",
+    "pt": "Teatro Pequeno",
+    "fr": "Petit Théâtre",
+    "de": "Kleines Theater"
+   },
+   "text": {
+    "en": "A small roofed theatre, or odeon, of about 80 BC, for music and recitations, with about 1,500 seats. Kneeling giants (telamones) carved in tuff close the ends of the rows.",
+    "es": "Un pequeño teatro techado, u odeón, de hacia el 80 a. C., para música y recitales, con unos 1.500 asientos. Gigantes arrodillados (telamones) tallados en toba cierran los extremos de las filas.",
+    "pt": "Um pequeno teatro coberto, ou odeão, de cerca de 80 a.C., para música e recitais, com uns 1.500 lugares. Gigantes ajoelhados (telamões) esculpidos em tufo fecham as pontas das fileiras.",
+    "fr": "Un petit théâtre couvert, ou odéon, d’environ 80 av. J.-C., pour la musique et les lectures, avec environ 1 500 places. Des géants agenouillés (télamons) sculptés dans le tuf ferment les bouts des rangées.",
+    "de": "Ein kleines überdachtes Theater, ein Odeon, um 80 v. Chr., für Musik und Lesungen, mit etwa 1500 Plätzen. Kniende Riesen (Telamonen) aus Tuff schließen die Sitzreihen ab."
+   },
+   "today": {
+    "en": "The seats and the telamones; the roof is gone.",
+    "es": "Los asientos y los telamones; el techo ya no está.",
+    "pt": "Os assentos e os telamões; o teto não existe mais.",
+    "fr": "Les gradins et les télamons ; le toit a disparu.",
+    "de": "Die Sitzreihen und die Telamonen; das Dach ist verschwunden."
+   },
+   "label": 700,
+   "h": 12
+  },
+  {
+   "match": "^Quadriportico",
+   "kind": "quadriporticus",
+   "name": {
+    "en": "Quadriporticus (gladiators’ barracks)",
+    "es": "Cuadripórtico (cuartel de gladiadores)",
+    "pt": "Quadripórtico (quartel dos gladiadores)",
+    "fr": "Quadriportique (caserne des gladiateurs)",
+    "de": "Quadriporticus (Gladiatorenkaserne)"
+   },
+   "text": {
+    "en": "A great court with 74 columns behind the stage of the Large Theatre, where people strolled between acts. After the earthquake of AD 62 it became the gladiators’ barracks: their decorated helmets and armour were found here.",
+    "es": "Un gran patio con 74 columnas detrás del escenario del Teatro Grande, donde la gente paseaba entre acto y acto. Después del terremoto del 62 d. C. se convirtió en cuartel de gladiadores: aquí se hallaron sus cascos y armaduras decorados.",
+    "pt": "Um grande pátio com 74 colunas atrás do palco do Teatro Grande, onde as pessoas passeavam entre um ato e outro. Depois do terremoto de 62 d.C. virou quartel dos gladiadores: aqui foram achados seus capacetes e armaduras decorados.",
+    "fr": "Une grande cour de 74 colonnes derrière la scène du Grand Théâtre, où l’on se promenait entre les actes. Après le séisme de 62 apr. J.-C., elle est devenue la caserne des gladiateurs : on y a trouvé leurs casques et armures décorés.",
+    "de": "Ein großer Hof mit 74 Säulen hinter der Bühne des Großen Theaters, in dem man zwischen den Akten spazieren ging. Nach dem Erdbeben von 62 n. Chr. wurde er zur Gladiatorenkaserne: Hier fand man ihre verzierten Helme und Rüstungen."
+   },
+   "today": {
+    "en": "The colonnade, partly set up again.",
+    "es": "La columnata, en parte levantada de nuevo.",
+    "pt": "A colunata, em parte reerguida.",
+    "fr": "La colonnade, en partie redressée.",
+    "de": "Die Säulenhalle, zum Teil wieder aufgerichtet."
+   },
+   "label": 800,
+   "h": 8
+  },
+  {
+   "match": "^Anfiteatro",
+   "name": {
+    "en": "Amphitheatre",
+    "es": "Anfiteatro",
+    "pt": "Anfiteatro",
+    "fr": "Amphithéâtre",
+    "de": "Amphitheater"
+   },
+   "text": {
+    "en": "The oldest stone amphitheatre known, built around 70 BC, with seats for about 20,000 people. In AD 59 a brawl between Pompeians and visitors from Nuceria ended in deaths, and Rome banned games here for ten years.",
+    "es": "El anfiteatro de piedra más antiguo que se conoce, construido hacia el 70 a. C., con asientos para unas 20.000 personas. En el 59 d. C. una pelea entre pompeyanos y visitantes de Nuceria terminó con muertos, y Roma prohibió aquí los juegos durante diez años.",
+    "pt": "O anfiteatro de pedra mais antigo que se conhece, construído por volta de 70 a.C., com lugares para cerca de 20.000 pessoas. Em 59 d.C. uma briga entre pompeianos e visitantes de Nucéria terminou em mortes, e Roma proibiu os jogos aqui por dez anos.",
+    "fr": "Le plus ancien amphithéâtre en pierre connu, bâti vers 70 av. J.-C., avec des places pour environ 20 000 personnes. En 59 apr. J.-C., une rixe entre Pompéiens et visiteurs de Nucérie a fait des morts, et Rome y a interdit les jeux pendant dix ans.",
+    "de": "Das älteste bekannte Amphitheater aus Stein, um 70 v. Chr. erbaut, mit Plätzen für etwa 20.000 Menschen. 59 n. Chr. endete eine Schlägerei zwischen Pompejanern und Besuchern aus Nuceria mit Toten, und Rom verbot hier zehn Jahre lang die Spiele."
+   },
+   "today": {
+    "en": "Its seats and its grassy arena. Pink Floyd played here to an empty arena in 1971.",
+    "es": "Sus gradas y su arena cubierta de pasto. Pink Floyd tocó aquí ante una arena vacía en 1971.",
+    "pt": "Suas arquibancadas e sua arena coberta de grama. O Pink Floyd tocou aqui para uma arena vazia em 1971.",
+    "fr": "Ses gradins et son arène herbeuse. Pink Floyd y a joué devant une arène vide en 1971.",
+    "de": "Seine Ränge und die grasbewachsene Arena. Pink Floyd spielte hier 1971 vor leeren Rängen."
+   },
+   "spot": 300,
+   "label": 2600,
+   "h": 16
+  },
+  {
+   "match": "^Palestra Grande",
+   "kind": "palaestra-large",
+   "name": {
+    "en": "Large Palaestra",
+    "es": "Gran Palestra",
+    "pt": "Grande Palestra",
+    "fr": "Grande Palestre",
+    "de": "Große Palästra"
+   },
+   "text": {
+    "en": "A huge exercise ground of the time of Augustus, about 140 by 105 metres: a lawn with a swimming pool in the middle, shaded by two rows of plane trees and closed by colonnades on three sides.",
+    "es": "Un enorme campo de ejercicios de la época de Augusto, de unos 140 por 105 metros: un prado con una piscina en el centro, a la sombra de dos hileras de plátanos y cerrado por columnatas en tres lados.",
+    "pt": "Um enorme campo de exercícios da época de Augusto, de cerca de 140 por 105 metros: um gramado com uma piscina no centro, à sombra de duas fileiras de plátanos e fechado por colunatas em três lados.",
+    "fr": "Un immense terrain d’exercice de l’époque d’Auguste, d’environ 140 mètres sur 105 : une pelouse avec une piscine au centre, ombragée par deux rangées de platanes et fermée par des colonnades sur trois côtés.",
+    "de": "Ein riesiger Sportplatz aus der Zeit des Augustus, etwa 140 mal 105 Meter: ein Rasen mit einem Schwimmbecken in der Mitte, beschattet von zwei Reihen Platanen und an drei Seiten von Säulenhallen umschlossen."
+   },
+   "today": {
+    "en": "The lawn and the plane trees, replanted where the casts of their roots were found, and the pool.",
+    "es": "El prado y los plátanos, replantados donde se hallaron los moldes de sus raíces, y la piscina.",
+    "pt": "O gramado e os plátanos, replantados onde foram achados os moldes de suas raízes, e a piscina.",
+    "fr": "La pelouse et les platanes, replantés là où l’on a retrouvé les moulages de leurs racines, et la piscine.",
+    "de": "Der Rasen und die Platanen, dort neu gepflanzt, wo man die Abdrücke ihrer Wurzeln fand, und das Becken."
+   },
+   "spot": 320,
+   "label": 2200,
+   "h": 10
+  },
+  {
+   "match": "^Castellum Aquae",
+   "name": {
+    "en": "Water tower",
+    "es": "Castillo de agua",
+    "pt": "Castelo d’água",
+    "fr": "Château d’eau",
+    "de": "Wasserschloss"
+   },
+   "text": {
+    "en": "The water tower at the highest point of the town, by the Vesuvius Gate, where the aqueduct arrived. Here the water was split into pipes for the fountains, the baths and private houses.",
+    "es": "La torre de agua en el punto más alto de la ciudad, junto a la Puerta del Vesubio, adonde llegaba el acueducto. Aquí el agua se repartía en tuberías para las fuentes, las termas y las casas.",
+    "pt": "A torre de água no ponto mais alto da cidade, junto à Porta do Vesúvio, aonde chegava o aqueduto. Aqui a água se dividia em canos para as fontes, as termas e as casas.",
+    "fr": "Le château d’eau au point le plus haut de la ville, près de la porte du Vésuve, où arrivait l’aqueduc. L’eau y était répartie dans des tuyaux vers les fontaines, les thermes et les maisons.",
+    "de": "Der Wasserverteiler am höchsten Punkt der Stadt, beim Vesuvtor, wo die Wasserleitung ankam. Hier wurde das Wasser auf Rohre zu den Brunnen, den Thermen und den Häusern verteilt."
+   },
+   "today": {
+    "en": "The brick building still stands.",
+    "es": "El edificio de ladrillo sigue en pie.",
+    "pt": "O edifício de tijolo continua de pé.",
+    "fr": "Le bâtiment en brique est toujours debout.",
+    "de": "Der Ziegelbau steht noch."
+   },
+   "h": 12
+  },
+  {
+   "match": "^Tempio di Venere",
+   "name": {
+    "en": "Temple of Venus",
+    "es": "Templo de Venus",
+    "pt": "Templo de Vênus",
+    "fr": "Temple de Vénus",
+    "de": "Venustempel"
+   },
+   "text": {
+    "en": "The sanctuary of Venus, the patron goddess of the Roman colony, on a terrace above the sea by the Marina Gate. Damaged in AD 62, it was being rebuilt in marble in 79.",
+    "es": "El santuario de Venus, la diosa protectora de la colonia romana, en una terraza sobre el mar junto a la Puerta Marina. Dañado en el 62 d. C., se estaba reconstruyendo en mármol en el 79.",
+    "pt": "O santuário de Vênus, a deusa protetora da colônia romana, num terraço sobre o mar junto à Porta Marina. Danificado em 62 d.C., estava sendo reconstruído em mármore em 79.",
+    "fr": "Le sanctuaire de Vénus, déesse protectrice de la colonie romaine, sur une terrasse dominant la mer près de la porte Marine. Endommagé en 62 apr. J.-C., on le rebâtissait en marbre en 79.",
+    "de": "Das Heiligtum der Venus, der Schutzgöttin der römischen Kolonie, auf einer Terrasse über dem Meer beim Marinetor. 62 n. Chr. beschädigt, wurde es 79 in Marmor neu gebaut."
+   },
+   "today": {
+    "en": "Its terrace and the foundations of the temple.",
+    "es": "Su terraza y los cimientos del templo.",
+    "pt": "Seu terraço e os alicerces do templo.",
+    "fr": "Sa terrasse et les fondations du temple.",
+    "de": "Seine Terrasse und die Fundamente des Tempels."
+   },
+   "h": 12
+  },
+  {
+   "match": "^Comitium",
+   "name": {
+    "en": "Comitium",
+    "es": "Comicio",
+    "pt": "Comício",
+    "fr": "Comitium",
+    "de": "Comitium"
+   },
+   "text": {
+    "en": "Probably the place where the citizens voted each year for the town’s magistrates.",
+    "es": "Probablemente el lugar donde los ciudadanos votaban cada año a los magistrados de la ciudad.",
+    "pt": "Provavelmente o lugar onde os cidadãos votavam todos os anos nos magistrados da cidade.",
+    "fr": "Sans doute le lieu où les citoyens élisaient chaque année les magistrats de la ville.",
+    "de": "Wahrscheinlich der Ort, an dem die Bürger jedes Jahr die Beamten der Stadt wählten."
+   },
+   "today": {
+    "en": "Its walls, by the forum.",
+    "es": "Sus muros, junto al foro.",
+    "pt": "Suas paredes, junto ao fórum.",
+    "fr": "Ses murs, près du forum.",
+    "de": "Seine Mauern, am Forum."
+   },
+   "h": 12
+  },
+  {
+   "match": "^Lupanare \\(VII\\.12",
+   "name": {
+    "en": "Lupanar",
+    "es": "Lupanar",
+    "pt": "Lupanar",
+    "fr": "Lupanar",
+    "de": "Lupanar"
+   },
+   "text": {
+    "en": "The only building in Pompeii that seems to have been built as a brothel: ten small rooms with stone beds, erotic paintings on the walls and graffiti left by the clients.",
+    "es": "El único edificio de Pompeya que parece construido como burdel: diez cuartos pequeños con camas de piedra, pinturas eróticas en las paredes y grafitis de los clientes.",
+    "pt": "O único edifício de Pompeia que parece ter sido construído como bordel: dez quartos pequenos com camas de pedra, pinturas eróticas nas paredes e grafites dos clientes.",
+    "fr": "Le seul bâtiment de Pompéi qui semble avoir été construit comme maison close : dix petites chambres avec des lits de pierre, des peintures érotiques aux murs et des graffitis laissés par les clients.",
+    "de": "Das einzige Gebäude Pompejis, das wohl eigens als Bordell gebaut wurde: zehn kleine Kammern mit Steinbetten, erotische Malereien an den Wänden und Kritzeleien der Kunden."
+   },
+   "today": {
+    "en": "One of the most visited buildings in Pompeii.",
+    "es": "Uno de los edificios más visitados de Pompeya.",
+    "pt": "Um dos edifícios mais visitados de Pompeia.",
+    "fr": "L’un des bâtiments les plus visités de Pompéi.",
+    "de": "Eines der meistbesuchten Gebäude Pompejis."
+   },
+   "spot": 90,
+   "label": 420,
+   "h": 10
+  },
+  {
+   "match": "^Casa del Fauno",
+   "name": {
+    "en": "House of the Faun",
+    "es": "Casa del Fauno",
+    "pt": "Casa do Fauno",
+    "fr": "Maison du Faune",
+    "de": "Haus des Fauns"
+   },
+   "text": {
+    "en": "One of the largest and richest houses of the town, about 3,000 square metres, built in the 2nd century BC. It is named after the bronze dancing faun in its atrium; one of its floors held the Alexander Mosaic, the battle of Alexander the Great and the Persian king Darius.",
+    "es": "Una de las casas más grandes y ricas de la ciudad, de unos 3.000 metros cuadrados, construida en el siglo II a. C. Debe su nombre al fauno danzante de bronce de su atrio; uno de sus suelos tenía el Mosaico de Alejandro, la batalla de Alejandro Magno contra el rey persa Darío.",
+    "pt": "Uma das casas maiores e mais ricas da cidade, com cerca de 3.000 metros quadrados, construída no século II a.C. Seu nome vem do fauno dançante de bronze do átrio; um de seus pisos tinha o Mosaico de Alexandre, a batalha de Alexandre, o Grande, contra o rei persa Dario.",
+    "fr": "L’une des maisons les plus grandes et les plus riches de la ville, environ 3 000 mètres carrés, bâtie au IIe siècle av. J.-C. Elle doit son nom au faune dansant en bronze de son atrium ; l’un de ses sols portait la mosaïque d’Alexandre, la bataille d’Alexandre le Grand contre le roi perse Darius.",
+    "de": "Eines der größten und reichsten Häuser der Stadt, etwa 3000 Quadratmeter, im 2. Jahrhundert v. Chr. erbaut. Benannt ist es nach dem tanzenden Bronzefaun im Atrium; in einem Boden lag das Alexandermosaik, die Schlacht Alexanders des Großen gegen den Perserkönig Dareios."
+   },
+   "today": {
+    "en": "Copies of the faun and of the mosaic; the originals are in Naples.",
+    "es": "Copias del fauno y del mosaico; los originales están en Nápoles.",
+    "pt": "Cópias do fauno e do mosaico; os originais estão em Nápoles.",
+    "fr": "Des copies du faune et de la mosaïque ; les originaux sont à Naples.",
+    "de": "Kopien des Fauns und des Mosaiks; die Originale sind in Neapel."
+   },
+   "spot": 130,
+   "label": 800,
+   "h": 9
+  },
+  {
+   "match": "^Casa dei Vettii",
+   "name": {
+    "en": "House of the Vettii",
+    "es": "Casa de los Vettii",
+    "pt": "Casa dos Vettii",
+    "fr": "Maison des Vettii",
+    "de": "Haus der Vettier"
+   },
+   "text": {
+    "en": "The home of two brothers, Aulus Vettius Restitutus and Aulus Vettius Conviva, freed slaves who grew rich in trade. Its rooms have some of the finest paintings in Pompeii, with friezes of cupids at work.",
+    "es": "La casa de dos hermanos, Aulo Vettio Restituto y Aulo Vettio Conviva, esclavos liberados que se enriquecieron con el comercio. Sus salas tienen algunas de las mejores pinturas de Pompeya, con frisos de cupidos trabajando.",
+    "pt": "A casa de dois irmãos, Aulo Vétio Restituto e Aulo Vétio Conviva, escravos libertos que enriqueceram com o comércio. Suas salas têm algumas das melhores pinturas de Pompeia, com frisos de cupidos trabalhando.",
+    "fr": "La maison de deux frères, Aulus Vettius Restitutus et Aulus Vettius Conviva, esclaves affranchis enrichis par le commerce. Ses pièces ont certaines des plus belles peintures de Pompéi, avec des frises d’amours au travail.",
+    "de": "Das Haus zweier Brüder, Aulus Vettius Restitutus und Aulus Vettius Conviva, Freigelassener, die durch Handel reich wurden. Seine Räume haben einige der schönsten Malereien Pompejis, mit Friesen arbeitender Amoretten."
+   },
+   "today": {
+    "en": "Reopened in 2023 after twenty years of restoration.",
+    "es": "Reabierta en 2023 tras veinte años de restauración.",
+    "pt": "Reaberta em 2023 depois de vinte anos de restauração.",
+    "fr": "Rouverte en 2023 après vingt ans de restauration.",
+    "de": "2023 nach zwanzig Jahren Restaurierung wieder geöffnet."
+   },
+   "spot": 120,
+   "label": 700,
+   "h": 9
+  },
+  {
+   "match": "^Casa del Poeta Tragico",
+   "name": {
+    "en": "House of the Tragic Poet",
+    "es": "Casa del Poeta Trágico",
+    "pt": "Casa do Poeta Trágico",
+    "fr": "Maison du Poète tragique",
+    "de": "Haus des tragischen Dichters"
+   },
+   "text": {
+    "en": "A modest house famous for the mosaic of a dog on a chain at its door, with the words CAVE CANEM, “beware of the dog”. It is named after a mosaic of actors getting ready for a play.",
+    "es": "Una casa modesta, famosa por el mosaico de un perro encadenado a la entrada con las palabras CAVE CANEM, «cuidado con el perro». Debe su nombre a un mosaico de actores preparándose para una obra.",
+    "pt": "Uma casa modesta, famosa pelo mosaico de um cachorro acorrentado na entrada com as palavras CAVE CANEM, “cuidado com o cão”. Seu nome vem de um mosaico de atores se preparando para uma peça.",
+    "fr": "Une maison modeste, célèbre pour la mosaïque d’un chien enchaîné à l’entrée, avec les mots CAVE CANEM, « attention au chien ». Elle doit son nom à une mosaïque d’acteurs qui se préparent pour une pièce.",
+    "de": "Ein bescheidenes Haus, berühmt für das Mosaik eines angeketteten Hundes am Eingang mit den Worten CAVE CANEM, „Vorsicht vor dem Hund“. Benannt ist es nach einem Mosaik von Schauspielern, die sich auf ein Stück vorbereiten."
+   },
+   "today": {
+    "en": "The dog mosaic is still at the entrance, behind glass.",
+    "es": "El mosaico del perro sigue en la entrada, detrás de un vidrio.",
+    "pt": "O mosaico do cachorro continua na entrada, atrás de um vidro.",
+    "fr": "La mosaïque du chien est toujours à l’entrée, derrière une vitre.",
+    "de": "Das Hundemosaik liegt noch am Eingang, hinter Glas."
+   },
+   "label": 500,
+   "h": 9
+  },
+  {
+   "match": "^Casa del Menandro",
+   "name": {
+    "en": "House of Menander",
+    "es": "Casa de Menandro",
+    "pt": "Casa de Menandro",
+    "fr": "Maison de Ménandre",
+    "de": "Haus des Menander"
+   },
+   "text": {
+    "en": "A great house named after a painting of the Greek playwright Menander. In 1930 a treasure of 118 silver vessels was found in its cellar.",
+    "es": "Una gran casa que debe su nombre a una pintura del dramaturgo griego Menandro. En 1930 se halló en su sótano un tesoro de 118 piezas de plata.",
+    "pt": "Uma grande casa cujo nome vem de uma pintura do dramaturgo grego Menandro. Em 1930 foi achado em seu porão um tesouro de 118 peças de prata.",
+    "fr": "Une grande maison nommée d’après une peinture du poète grec Ménandre. En 1930, on a trouvé dans sa cave un trésor de 118 pièces d’argenterie.",
+    "de": "Ein großes Haus, benannt nach einem Bild des griechischen Dichters Menander. 1930 fand man in seinem Keller einen Schatz aus 118 Silbergefäßen."
+   },
+   "today": {
+    "en": "Paintings, mosaics and the house’s own small baths.",
+    "es": "Pinturas, mosaicos y las pequeñas termas de la propia casa.",
+    "pt": "Pinturas, mosaicos e as pequenas termas da própria casa.",
+    "fr": "Des peintures, des mosaïques et les petits thermes privés de la maison.",
+    "de": "Malereien, Mosaiken und das eigene kleine Bad des Hauses."
+   },
+   "spot": 130,
+   "label": 600,
+   "h": 9
+  },
+  {
+   "match": "^Casa di Sallustio",
+   "name": {
+    "en": "House of Sallust",
+    "es": "Casa de Salustio",
+    "pt": "Casa de Salústio",
+    "fr": "Maison de Salluste",
+    "de": "Haus des Sallust"
+   },
+   "text": {
+    "en": "One of the oldest houses in Pompeii, built of big blocks of tuff in the 2nd century BC, with a small garden at the back.",
+    "es": "Una de las casas más antiguas de Pompeya, construida con grandes bloques de toba en el siglo II a. C., con un pequeño jardín al fondo.",
+    "pt": "Uma das casas mais antigas de Pompeia, construída com grandes blocos de tufo no século II a.C., com um pequeno jardim nos fundos.",
+    "fr": "L’une des plus anciennes maisons de Pompéi, bâtie en gros blocs de tuf au IIe siècle av. J.-C., avec un petit jardin au fond.",
+    "de": "Eines der ältesten Häuser Pompejis, im 2. Jahrhundert v. Chr. aus großen Tuffblöcken gebaut, mit einem kleinen Garten hinten."
+   },
+   "today": {
+    "en": "Bombs hit it in 1943, and much of it has been rebuilt.",
+    "es": "Las bombas la alcanzaron en 1943 y gran parte se ha reconstruido.",
+    "pt": "As bombas a atingiram em 1943, e boa parte foi reconstruída.",
+    "fr": "Des bombes l’ont touchée en 1943, et une grande partie a été reconstruite.",
+    "de": "1943 trafen sie Bomben; vieles wurde wieder aufgebaut."
+   },
+   "h": 9
+  },
+  {
+   "match": "^Casa di Pansa",
+   "name": {
+    "en": "House of Pansa",
+    "es": "Casa de Pansa",
+    "pt": "Casa de Pansa",
+    "fr": "Maison de Pansa",
+    "de": "Haus des Pansa"
+   },
+   "text": {
+    "en": "A whole block owned by one man: a grand house in the middle, with shops, flats to let and a bakery round it and a large garden behind. A painted notice advertised its shops and rooms for rent.",
+    "es": "Una manzana entera de un solo dueño: una gran casa en el centro, rodeada de tiendas, departamentos de alquiler y una panadería, con un gran jardín detrás. Un aviso pintado anunciaba sus tiendas y cuartos en alquiler.",
+    "pt": "Um quarteirão inteiro de um só dono: uma grande casa no centro, cercada de lojas, apartamentos de aluguel e uma padaria, com um grande jardim atrás. Um aviso pintado anunciava suas lojas e quartos para alugar.",
+    "fr": "Un îlot entier appartenant à un seul homme : une grande maison au centre, entourée de boutiques, de logements à louer et d’une boulangerie, avec un grand jardin derrière. Une annonce peinte proposait ses boutiques et ses chambres à louer.",
+    "de": "Ein ganzer Block in der Hand eines Mannes: in der Mitte ein großes Haus, ringsum Läden, Mietwohnungen und eine Bäckerei, dahinter ein großer Garten. Eine gemalte Anzeige bot Läden und Zimmer zur Miete an."
+   },
+   "today": {
+    "en": "The outline of the house and the shops round it.",
+    "es": "El contorno de la casa y las tiendas que la rodean.",
+    "pt": "O contorno da casa e as lojas ao redor.",
+    "fr": "Le plan de la maison et les boutiques autour.",
+    "de": "Der Grundriss des Hauses und die Läden ringsum."
+   },
+   "h": 9
+  },
+  {
+   "match": "^Casa del Chirurgo",
+   "name": {
+    "en": "House of the Surgeon",
+    "es": "Casa del Cirujano",
+    "pt": "Casa do Cirurgião",
+    "fr": "Maison du Chirurgien",
+    "de": "Haus des Chirurgen"
+   },
+   "text": {
+    "en": "One of the oldest houses in Pompeii, built in the 4th or 3rd century BC with big blocks of limestone. It is named after the surgical instruments found in it.",
+    "es": "Una de las casas más antiguas de Pompeya, construida en el siglo IV o III a. C. con grandes bloques de caliza. Debe su nombre a los instrumentos quirúrgicos hallados en ella.",
+    "pt": "Uma das casas mais antigas de Pompeia, construída no século IV ou III a.C. com grandes blocos de calcário. Seu nome vem dos instrumentos cirúrgicos encontrados nela.",
+    "fr": "L’une des plus anciennes maisons de Pompéi, bâtie au IVe ou au IIIe siècle av. J.-C. en gros blocs de calcaire. Elle doit son nom aux instruments de chirurgie qu’on y a trouvés.",
+    "de": "Eines der ältesten Häuser Pompejis, im 4. oder 3. Jahrhundert v. Chr. aus großen Kalksteinblöcken gebaut. Benannt nach den chirurgischen Instrumenten, die man darin fand."
+   },
+   "today": {
+    "en": "Its limestone front on the street.",
+    "es": "Su fachada de caliza hacia la calle.",
+    "pt": "Sua fachada de calcário voltada para a rua.",
+    "fr": "Sa façade en calcaire sur la rue.",
+    "de": "Seine Kalksteinfassade zur Straße."
+   },
+   "h": 9
+  },
+  {
+   "match": "^Casa di Ottavio Quartione",
+   "name": {
+    "en": "House of Octavius Quartio",
+    "es": "Casa de Octavio Quartio",
+    "pt": "Casa de Otávio Quártio",
+    "fr": "Maison d’Octavius Quartio",
+    "de": "Haus des Octavius Quartio"
+   },
+   "text": {
+    "en": "A house with a long garden laid out like a small country villa, with water channels, fountains, pergolas and painted walls.",
+    "es": "Una casa con un largo jardín diseñado como una pequeña villa de campo, con canales de agua, fuentes, pérgolas y paredes pintadas.",
+    "pt": "Uma casa com um longo jardim planejado como uma pequena vila de campo, com canais de água, fontes, pérgulas e paredes pintadas.",
+    "fr": "Une maison avec un long jardin aménagé comme une petite villa de campagne, avec des canaux, des fontaines, des pergolas et des murs peints.",
+    "de": "Ein Haus mit einem langen Garten wie bei einer kleinen Landvilla, mit Wasserrinnen, Brunnen, Pergolen und bemalten Wänden."
+   },
+   "today": {
+    "en": "The garden has been replanted.",
+    "es": "El jardín se ha vuelto a plantar.",
+    "pt": "O jardim foi replantado.",
+    "fr": "Le jardin a été replanté.",
+    "de": "Der Garten wurde neu bepflanzt."
+   },
+   "label": 500,
+   "h": 9
+  },
+  {
+   "match": "^Praedia di Giulia Felice",
+   "name": {
+    "en": "Estate of Julia Felix",
+    "es": "Predios de Julia Félix",
+    "pt": "Propriedade de Júlia Félix",
+    "fr": "Domaine de Julia Felix",
+    "de": "Anwesen der Julia Felix"
+   },
+   "text": {
+    "en": "A large estate owned by a woman, Julia Felix. After the earthquake of AD 62 she let out parts of it: a painted notice offered baths, shops and flats for rent. Its garden had pools lined with marble.",
+    "es": "Una gran propiedad de una mujer, Julia Félix. Después del terremoto del 62 d. C. alquiló partes de ella: un aviso pintado ofrecía baños, tiendas y departamentos en alquiler. Su jardín tenía estanques revestidos de mármol.",
+    "pt": "Uma grande propriedade de uma mulher, Júlia Félix. Depois do terremoto de 62 d.C. ela alugou partes dela: um aviso pintado oferecia banhos, lojas e apartamentos para alugar. Seu jardim tinha tanques revestidos de mármore.",
+    "fr": "Un grand domaine appartenant à une femme, Julia Felix. Après le séisme de 62 apr. J.-C., elle en a loué des parties : une annonce peinte proposait des bains, des boutiques et des logements. Son jardin avait des bassins revêtus de marbre.",
+    "de": "Ein großes Anwesen im Besitz einer Frau, Julia Felix. Nach dem Erdbeben von 62 n. Chr. vermietete sie Teile davon: Eine gemalte Anzeige bot Bäder, Läden und Wohnungen an. Im Garten lagen mit Marmor ausgekleidete Becken."
+   },
+   "today": {
+    "en": "The garden and its long pool.",
+    "es": "El jardín y su largo estanque.",
+    "pt": "O jardim e seu longo tanque.",
+    "fr": "Le jardin et son long bassin.",
+    "de": "Der Garten mit seinem langen Becken."
+   },
+   "label": 600,
+   "h": 9
+  },
+  {
+   "match": "^Casa degli Amorini Dorati",
+   "name": {
+    "en": "House of the Golden Cupids",
+    "es": "Casa de los Amorcillos Dorados",
+    "pt": "Casa dos Cupidos Dourados",
+    "fr": "Maison des Amours dorés",
+    "de": "Haus der vergoldeten Amoretten"
+   },
+   "text": {
+    "en": "Named after the cupids in gold leaf set in glass discs in one of its bedrooms. Its garden was decorated with marble masks and reliefs.",
+    "es": "Debe su nombre a los cupidos de pan de oro en discos de vidrio de uno de sus dormitorios. Su jardín estaba adornado con máscaras y relieves de mármol.",
+    "pt": "Seu nome vem dos cupidos em folha de ouro em discos de vidro de um de seus quartos. Seu jardim era enfeitado com máscaras e relevos de mármore.",
+    "fr": "Elle doit son nom aux amours en feuille d’or sertis dans des disques de verre d’une de ses chambres. Son jardin était orné de masques et de reliefs en marbre.",
+    "de": "Benannt nach den Amoretten aus Blattgold in Glasscheiben in einem der Schlafzimmer. Sein Garten war mit Marmormasken und Reliefs geschmückt."
+   },
+   "today": {
+    "en": "The garden with its marble pieces back in place.",
+    "es": "El jardín, con sus piezas de mármol de nuevo en su lugar.",
+    "pt": "O jardim, com suas peças de mármore de volta ao lugar.",
+    "fr": "Le jardin, avec ses marbres remis en place.",
+    "de": "Der Garten mit seinen Marmorstücken wieder an ihrem Platz."
+   },
+   "h": 9
+  },
+  {
+   "match": "^Casa della Fontana Piccola",
+   "name": {
+    "en": "House of the Small Fountain",
+    "es": "Casa de la Fuente Pequeña",
+    "pt": "Casa da Fonte Pequena",
+    "fr": "Maison de la Petite Fontaine",
+    "de": "Haus des kleinen Brunnens"
+   },
+   "text": {
+    "en": "Named after its garden fountain covered in a mosaic of coloured glass and shells; the garden walls are painted with landscapes.",
+    "es": "Debe su nombre a la fuente del jardín, cubierta con un mosaico de vidrio de colores y conchas; las paredes del jardín están pintadas con paisajes.",
+    "pt": "Seu nome vem da fonte do jardim, coberta com um mosaico de vidro colorido e conchas; as paredes do jardim são pintadas com paisagens.",
+    "fr": "Elle doit son nom à la fontaine du jardin, couverte d’une mosaïque de verre coloré et de coquillages ; les murs du jardin sont peints de paysages.",
+    "de": "Benannt nach dem Gartenbrunnen mit einem Mosaik aus buntem Glas und Muscheln; die Gartenwände sind mit Landschaften bemalt."
+   },
+   "today": {
+    "en": "The fountain is still there.",
+    "es": "La fuente sigue ahí.",
+    "pt": "A fonte continua lá.",
+    "fr": "La fontaine est toujours là.",
+    "de": "Der Brunnen ist noch da."
+   },
+   "h": 9
+  },
+  {
+   "match": "^(House of the Large Fountain|Casa della Fontana Grande)",
+   "name": {
+    "en": "House of the Large Fountain",
+    "es": "Casa de la Fuente Grande",
+    "pt": "Casa da Fonte Grande",
+    "fr": "Maison de la Grande Fontaine",
+    "de": "Haus des großen Brunnens"
+   },
+   "text": {
+    "en": "Named after the large fountain at the back of its garden, covered in a mosaic of coloured glass and shells, with two theatre masks.",
+    "es": "Debe su nombre a la gran fuente al fondo del jardín, cubierta con un mosaico de vidrio de colores y conchas, con dos máscaras de teatro.",
+    "pt": "Seu nome vem da grande fonte no fundo do jardim, coberta com um mosaico de vidro colorido e conchas, com duas máscaras de teatro.",
+    "fr": "Elle doit son nom à la grande fontaine au fond du jardin, couverte d’une mosaïque de verre coloré et de coquillages, avec deux masques de théâtre.",
+    "de": "Benannt nach dem großen Brunnen hinten im Garten, mit einem Mosaik aus buntem Glas und Muscheln und zwei Theatermasken."
+   },
+   "today": {
+    "en": "The fountain is still there.",
+    "es": "La fuente sigue ahí.",
+    "pt": "A fonte continua lá.",
+    "fr": "La fontaine est toujours là.",
+    "de": "Der Brunnen ist noch da."
+   },
+   "h": 9
+  },
+  {
+   "match": "^Casa della Venere in Conchiglia",
+   "name": {
+    "en": "House of Venus in the Shell",
+    "es": "Casa de la Venus en la Concha",
+    "pt": "Casa da Vênus na Concha",
+    "fr": "Maison de Vénus à la coquille",
+    "de": "Haus der Venus in der Muschel"
+   },
+   "text": {
+    "en": "Named after the painting on its garden wall: Venus lying in a seashell between two cupids.",
+    "es": "Debe su nombre a la pintura del muro del jardín: Venus recostada en una concha entre dos cupidos.",
+    "pt": "Seu nome vem da pintura no muro do jardim: Vênus deitada numa concha entre dois cupidos.",
+    "fr": "Elle doit son nom à la peinture du mur du jardin : Vénus allongée dans une coquille entre deux amours.",
+    "de": "Benannt nach dem Bild an der Gartenwand: Venus, in einer Muschel liegend, zwischen zwei Amoretten."
+   },
+   "today": {
+    "en": "The painting is still on the wall.",
+    "es": "La pintura sigue en el muro.",
+    "pt": "A pintura continua no muro.",
+    "fr": "La peinture est toujours sur le mur.",
+    "de": "Das Bild ist noch an der Wand."
+   },
+   "h": 9
+  },
+  {
+   "match": "^Casa di Meleagro",
+   "name": {
+    "en": "House of Meleager",
+    "es": "Casa de Meleagro",
+    "pt": "Casa de Meleagro",
+    "fr": "Maison de Méléagre",
+    "de": "Haus des Meleager"
+   },
+   "text": {
+    "en": "A large house named after a painting of the hero Meleager and the huntress Atalanta, with a garden court with a fountain and a pool.",
+    "es": "Una casa grande que debe su nombre a una pintura del héroe Meleagro y la cazadora Atalanta, con un patio ajardinado con fuente y estanque.",
+    "pt": "Uma casa grande cujo nome vem de uma pintura do herói Meleagro e da caçadora Atalanta, com um pátio ajardinado com fonte e tanque.",
+    "fr": "Une grande maison nommée d’après une peinture du héros Méléagre et de la chasseresse Atalante, avec une cour-jardin, une fontaine et un bassin.",
+    "de": "Ein großes Haus, benannt nach einem Bild des Helden Meleager und der Jägerin Atalante, mit einem Gartenhof mit Brunnen und Becken."
+   },
+   "today": {
+    "en": "The garden court and its pool.",
+    "es": "El patio ajardinado y su estanque.",
+    "pt": "O pátio ajardinado e seu tanque.",
+    "fr": "La cour-jardin et son bassin.",
+    "de": "Der Gartenhof und sein Becken."
+   },
+   "h": 9
+  },
+  {
+   "match": "^Casa del Centenario",
+   "name": {
+    "en": "House of the Centenary",
+    "es": "Casa del Centenario",
+    "pt": "Casa do Centenário",
+    "fr": "Maison du Centenaire",
+    "de": "Haus des Hundertjahrfestes"
+   },
+   "text": {
+    "en": "Dug in 1879, 1800 years after the eruption, hence its name. Its household shrine had a painting of Bacchus beside a mountain covered in vines, perhaps the oldest picture of Vesuvius.",
+    "es": "Excavada en 1879, 1800 años después de la erupción, de ahí su nombre. Su altar doméstico tenía una pintura de Baco junto a una montaña cubierta de viñas, quizá la imagen más antigua del Vesubio.",
+    "pt": "Escavada em 1879, 1800 anos depois da erupção, daí o nome. Seu altar doméstico tinha uma pintura de Baco ao lado de uma montanha coberta de vinhas, talvez a imagem mais antiga do Vesúvio.",
+    "fr": "Fouillée en 1879, 1800 ans après l’éruption, d’où son nom. Son autel domestique portait une peinture de Bacchus à côté d’une montagne couverte de vignes, peut-être la plus ancienne image du Vésuve.",
+    "de": "1879 ausgegraben, 1800 Jahre nach dem Ausbruch, daher der Name. Sein Hausaltar zeigte Bacchus neben einem mit Reben bedeckten Berg, vielleicht das älteste Bild des Vesuvs."
+   },
+   "today": {
+    "en": "The painting of Bacchus and Vesuvius is in Naples.",
+    "es": "La pintura de Baco y el Vesubio está en Nápoles.",
+    "pt": "A pintura de Baco e o Vesúvio está em Nápoles.",
+    "fr": "La peinture de Bacchus et du Vésuve est à Naples.",
+    "de": "Das Bild von Bacchus und dem Vesuv ist in Neapel."
+   },
+   "h": 9
+  },
+  {
+   "match": "^Casa di Marco Lucrezio Frontone",
+   "name": {
+    "en": "House of Marcus Lucretius Fronto",
+    "es": "Casa de Marco Lucrecio Frontón",
+    "pt": "Casa de Marco Lucrécio Frontão",
+    "fr": "Maison de Marcus Lucretius Fronto",
+    "de": "Haus des Marcus Lucretius Fronto"
+   },
+   "text": {
+    "en": "A small house with some of the finest wall paintings in Pompeii, in black, red and gold.",
+    "es": "Una casa pequeña con algunas de las pinturas murales más finas de Pompeya, en negro, rojo y oro.",
+    "pt": "Uma casa pequena com algumas das pinturas murais mais finas de Pompeia, em preto, vermelho e dourado.",
+    "fr": "Une petite maison avec certaines des plus belles peintures murales de Pompéi, en noir, rouge et or.",
+    "de": "Ein kleines Haus mit einigen der feinsten Wandmalereien Pompejis, in Schwarz, Rot und Gold."
+   },
+   "today": {
+    "en": "Its paintings, well kept.",
+    "es": "Sus pinturas, bien conservadas.",
+    "pt": "Suas pinturas, bem conservadas.",
+    "fr": "Ses peintures, bien conservées.",
+    "de": "Seine Malereien, gut erhalten."
+   },
+   "h": 9
+  },
+  {
+   "match": "^Casa di Lucio Cecilio Giocondo",
+   "name": {
+    "en": "House of Caecilius Iucundus",
+    "es": "Casa de Cecilio Jocundo",
+    "pt": "Casa de Cecílio Jocundo",
+    "fr": "Maison de Caecilius Iucundus",
+    "de": "Haus des Caecilius Iucundus"
+   },
+   "text": {
+    "en": "The house of the banker Lucius Caecilius Iucundus. 154 wax tablets with his receipts were found here, and a carving in his household shrine shows the earthquake of AD 62 shaking the forum.",
+    "es": "La casa del banquero Lucio Cecilio Jocundo. Aquí se hallaron 154 tablillas de cera con sus recibos, y un relieve de su altar doméstico muestra el terremoto del 62 d. C. sacudiendo el foro.",
+    "pt": "A casa do banqueiro Lúcio Cecílio Jocundo. Aqui foram achadas 154 tabuinhas de cera com seus recibos, e um relevo de seu altar doméstico mostra o terremoto de 62 d.C. sacudindo o fórum.",
+    "fr": "La maison du banquier Lucius Caecilius Iucundus. On y a trouvé 154 tablettes de cire avec ses reçus, et un relief de son autel domestique montre le séisme de 62 apr. J.-C. secouant le forum.",
+    "de": "Das Haus des Bankiers Lucius Caecilius Iucundus. Hier fand man 154 Wachstafeln mit seinen Quittungen, und ein Relief an seinem Hausaltar zeigt, wie das Erdbeben von 62 n. Chr. das Forum erschüttert."
+   },
+   "today": {
+    "en": "The atrium and the household shrine.",
+    "es": "El atrio y el altar doméstico.",
+    "pt": "O átrio e o altar doméstico.",
+    "fr": "L’atrium et l’autel domestique.",
+    "de": "Das Atrium und der Hausaltar."
+   },
+   "h": 9
+  },
+  {
+   "match": "^Casa di Giulio Polibio",
+   "name": {
+    "en": "House of Julius Polybius",
+    "es": "Casa de Julio Polibio",
+    "pt": "Casa de Júlio Políbio",
+    "fr": "Maison de Julius Polybius",
+    "de": "Haus des Julius Polybius"
+   },
+   "text": {
+    "en": "The house of Gaius Julius Polybius, who stood for election as a magistrate: notices asking for votes for him were painted on the walls of the street.",
+    "es": "La casa de Cayo Julio Polibio, que se presentó a las elecciones de magistrado: en los muros de la calle se pintaron avisos que pedían el voto para él.",
+    "pt": "A casa de Caio Júlio Políbio, que se candidatou a magistrado: nos muros da rua foram pintados avisos pedindo votos para ele.",
+    "fr": "La maison de Caius Julius Polybius, candidat aux élections de magistrat : des annonces appelant à voter pour lui étaient peintes sur les murs de la rue.",
+    "de": "Das Haus des Gaius Julius Polybius, der für ein Amt kandidierte: An die Wände der Straße waren Aufrufe gemalt, ihn zu wählen."
+   },
+   "today": {
+    "en": "Its paintings; the remains of people who sheltered inside were found here.",
+    "es": "Sus pinturas; aquí se hallaron los restos de personas que se refugiaron dentro.",
+    "pt": "Suas pinturas; aqui foram achados os restos de pessoas que se abrigaram lá dentro.",
+    "fr": "Ses peintures ; on y a trouvé les restes de personnes qui s’y étaient abritées.",
+    "de": "Seine Malereien; hier fand man die Überreste von Menschen, die darin Schutz gesucht hatten."
+   },
+   "h": 9
+  },
+  {
+   "match": "^Fullonica di Stephanus",
+   "name": {
+    "en": "Fullery of Stephanus",
+    "es": "Batán de Stephanus",
+    "pt": "Pisoaria de Stephanus",
+    "fr": "Foulerie de Stephanus",
+    "de": "Walkerei des Stephanus"
+   },
+   "text": {
+    "en": "A laundry and cloth works set up in a house: cloth was trodden in tubs of water mixed with urine, rinsed, and pressed.",
+    "es": "Una lavandería y taller de paños instalado en una casa: la tela se pisaba en tinas de agua mezclada con orina, se enjuagaba y se prensaba.",
+    "pt": "Uma lavanderia e oficina de panos montada numa casa: o tecido era pisado em tinas de água misturada com urina, enxaguado e prensado.",
+    "fr": "Une blanchisserie et un atelier de drap installés dans une maison : on foulait le tissu dans des cuves d’eau mêlée d’urine, puis on le rinçait et le pressait.",
+    "de": "Eine Wäscherei und Tuchwerkstatt in einem Wohnhaus: Der Stoff wurde in Bottichen mit Wasser und Urin getreten, gespült und gepresst."
+   },
+   "today": {
+    "en": "The washing basins are still there.",
+    "es": "Las pilas de lavado siguen ahí.",
+    "pt": "Os tanques de lavagem continuam lá.",
+    "fr": "Les bassins de lavage sont toujours là.",
+    "de": "Die Waschbecken sind noch da."
+   },
+   "h": 9
+  }
+ ],
+ "gates": {
+  "Porta Marina": {
+   "name": {
+    "en": "Marina Gate",
+    "es": "Puerta Marina",
+    "pt": "Porta Marina",
+    "fr": "Porte Marine",
+    "de": "Marinetor"
+   },
+   "text": {
+    "en": "The gate towards the sea, at the top of a steep road, with two passages: a narrow one for people on foot and a wider one for pack animals.",
+    "es": "La puerta hacia el mar, en lo alto de un camino empinado, con dos pasos: uno estrecho para la gente a pie y otro más ancho para los animales de carga.",
+    "pt": "A porta voltada para o mar, no alto de um caminho íngreme, com duas passagens: uma estreita para quem ia a pé e outra mais larga para os animais de carga.",
+    "fr": "La porte vers la mer, en haut d’une route raide, avec deux passages : un étroit pour les piétons et un plus large pour les bêtes de somme.",
+    "de": "Das Tor zum Meer, oben an einer steilen Straße, mit zwei Durchgängen: einem schmalen für Fußgänger und einem breiteren für Lasttiere."
+   },
+   "today": {
+    "en": "Still the main way in for visitors.",
+    "es": "Sigue siendo la entrada principal de los visitantes.",
+    "pt": "Continua sendo a entrada principal dos visitantes.",
+    "fr": "C’est toujours la principale entrée des visiteurs.",
+    "de": "Noch heute der Haupteingang für Besucher."
+   }
+  },
+  "Porta di Ercolano": {
+   "name": {
+    "en": "Herculaneum Gate",
+    "es": "Puerta de Herculano",
+    "pt": "Porta de Herculano",
+    "fr": "Porte d’Herculanum",
+    "de": "Herculaner Tor"
+   },
+   "text": {
+    "en": "The gate on the road to Herculaneum and Naples. Outside it the road was lined with tombs, and further on stood villas such as the Villa of the Mysteries.",
+    "es": "La puerta del camino a Herculano y Nápoles. Fuera, el camino estaba bordeado de tumbas, y más allá había villas como la Villa de los Misterios.",
+    "pt": "A porta da estrada para Herculano e Nápoles. Do lado de fora, a estrada era ladeada de túmulos, e mais adiante ficavam vilas como a Vila dos Mistérios.",
+    "fr": "La porte de la route d’Herculanum et de Naples. Au-dehors, la route était bordée de tombeaux, et plus loin se trouvaient des villas comme la villa des Mystères.",
+    "de": "Das Tor an der Straße nach Herculaneum und Neapel. Draußen säumten Gräber die Straße, weiter weg lagen Villen wie die Mysterienvilla."
+   },
+   "today": {
+    "en": "The Street of Tombs runs outside it.",
+    "es": "Fuera sigue la Vía de los Sepulcros.",
+    "pt": "Do lado de fora segue a Rua dos Túmulos.",
+    "fr": "La rue des Tombeaux s’étend au-dehors.",
+    "de": "Draußen verläuft die Gräberstraße."
+   }
+  },
+  "Porta Vesuvio": {
+   "name": {
+    "en": "Vesuvius Gate",
+    "es": "Puerta del Vesubio",
+    "pt": "Porta do Vesúvio",
+    "fr": "Porte du Vésuve",
+    "de": "Vesuvtor"
+   },
+   "text": {
+    "en": "The gate on the road north, towards the farms on the slopes of Vesuvius, beside the water tower.",
+    "es": "La puerta del camino hacia el norte, hacia las granjas en las laderas del Vesubio, junto a la torre de agua.",
+    "pt": "A porta da estrada para o norte, rumo às fazendas nas encostas do Vesúvio, ao lado da torre de água.",
+    "fr": "La porte de la route du nord, vers les fermes sur les pentes du Vésuve, à côté du château d’eau.",
+    "de": "Das Tor an der Straße nach Norden, zu den Höfen an den Hängen des Vesuvs, neben dem Wasserverteiler."
+   },
+   "today": {
+    "en": "Partly rebuilt; tombs stand outside it.",
+    "es": "En parte reconstruida; fuera hay tumbas.",
+    "pt": "Em parte reconstruída; do lado de fora há túmulos.",
+    "fr": "En partie reconstruite ; des tombeaux se dressent au-dehors.",
+    "de": "Teilweise wieder aufgebaut; draußen stehen Gräber."
+   }
+  },
+  "Porta di Capua": {
+   "name": {
+    "en": "Capua Gate",
+    "es": "Puerta de Capua",
+    "pt": "Porta de Cápua",
+    "fr": "Porte de Capoue",
+    "de": "Capuaner Tor"
+   },
+   "text": {
+    "en": "A gate thought to have stood here, on the road to Capua; it has never been found for certain.",
+    "es": "Una puerta que se cree que estaba aquí, en el camino a Capua; nunca se ha hallado con seguridad.",
+    "pt": "Uma porta que se acredita ter ficado aqui, na estrada para Cápua; nunca foi encontrada com certeza.",
+    "fr": "Une porte qui se serait trouvée ici, sur la route de Capoue ; on ne l’a jamais retrouvée avec certitude.",
+    "de": "Ein Tor, das hier vermutet wird, an der Straße nach Capua; sicher gefunden wurde es nie."
+   },
+   "today": {
+    "en": "Nothing to see: this stretch of the wall is still buried.",
+    "es": "No hay nada que ver: este tramo de la muralla sigue enterrado.",
+    "pt": "Não há nada para ver: este trecho da muralha continua soterrado.",
+    "fr": "Rien à voir : ce tronçon du rempart est encore enfoui.",
+    "de": "Nichts zu sehen: Dieser Mauerabschnitt ist noch verschüttet."
+   }
+  },
+  "Porta Nola": {
+   "name": {
+    "en": "Nola Gate",
+    "es": "Puerta de Nola",
+    "pt": "Porta de Nola",
+    "fr": "Porte de Nola",
+    "de": "Nolaner Tor"
+   },
+   "text": {
+    "en": "The gate on the road to Nola, with a head of Minerva carved on the keystone of its arch.",
+    "es": "La puerta del camino a Nola, con una cabeza de Minerva tallada en la clave del arco.",
+    "pt": "A porta da estrada para Nola, com uma cabeça de Minerva esculpida no fecho do arco.",
+    "fr": "La porte de la route de Nola, avec une tête de Minerve sculptée sur la clé de voûte.",
+    "de": "Das Tor an der Straße nach Nola, mit einem Minervakopf auf dem Schlussstein des Bogens."
+   },
+   "today": {
+    "en": "Its tuff vault still stands.",
+    "es": "Su bóveda de toba sigue en pie.",
+    "pt": "Sua abóbada de tufo continua de pé.",
+    "fr": "Sa voûte en tuf est toujours debout.",
+    "de": "Sein Tuffgewölbe steht noch."
+   }
+  },
+  "Porta Sarno": {
+   "name": {
+    "en": "Sarno Gate",
+    "es": "Puerta del Sarno",
+    "pt": "Porta do Sarno",
+    "fr": "Porte du Sarno",
+    "de": "Sarnotor"
+   },
+   "text": {
+    "en": "The gate at the east end of Via dell’Abbondanza, on the road to the valley of the river Sarno.",
+    "es": "La puerta al extremo este de la Vía de la Abundancia, en el camino al valle del río Sarno.",
+    "pt": "A porta na ponta leste da Via da Abundância, na estrada para o vale do rio Sarno.",
+    "fr": "La porte au bout est de la via dell’Abbondanza, sur la route de la vallée du Sarno.",
+    "de": "Das Tor am Ostende der Via dell’Abbondanza, an der Straße ins Tal des Sarno."
+   },
+   "today": {
+    "en": "Its remains, partly still buried.",
+    "es": "Sus restos, en parte aún enterrados.",
+    "pt": "Seus restos, em parte ainda soterrados.",
+    "fr": "Ses vestiges, en partie encore enfouis.",
+    "de": "Seine Reste, zum Teil noch verschüttet."
+   }
+  },
+  "Porta Nocera": {
+   "name": {
+    "en": "Nuceria Gate",
+    "es": "Puerta de Nuceria",
+    "pt": "Porta de Nucéria",
+    "fr": "Porte de Nucérie",
+    "de": "Nucerinisches Tor"
+   },
+   "text": {
+    "en": "The gate on the road to Nuceria. Outside it lay a cemetery of many tombs, dug in the 1950s.",
+    "es": "La puerta del camino a Nuceria. Fuera había un cementerio con muchas tumbas, excavado en los años cincuenta.",
+    "pt": "A porta da estrada para Nucéria. Do lado de fora havia um cemitério com muitos túmulos, escavado nos anos 1950.",
+    "fr": "La porte de la route de Nucérie. Au-dehors s’étendait un cimetière aux nombreux tombeaux, fouillé dans les années 1950.",
+    "de": "Das Tor an der Straße nach Nuceria. Draußen lag ein Friedhof mit vielen Gräbern, in den 1950er-Jahren ausgegraben."
+   },
+   "today": {
+    "en": "The tombs outside the gate can be visited.",
+    "es": "Se pueden visitar las tumbas fuera de la puerta.",
+    "pt": "Os túmulos fora da porta podem ser visitados.",
+    "fr": "On peut visiter les tombeaux hors de la porte.",
+    "de": "Die Gräber vor dem Tor kann man besichtigen."
+   }
+  },
+  "Porta di Stabia": {
+   "name": {
+    "en": "Stabiae Gate",
+    "es": "Puerta de Estabia",
+    "pt": "Porta de Estábia",
+    "fr": "Porte de Stabies",
+    "de": "Stabianer Tor"
+   },
+   "text": {
+    "en": "The gate on the road south to Stabiae and to the river harbour. An inscription records that two magistrates paved the road up to it.",
+    "es": "La puerta del camino hacia el sur, a Estabia y al puerto del río. Una inscripción cuenta que dos magistrados pavimentaron el camino hasta ella.",
+    "pt": "A porta da estrada para o sul, rumo a Estábia e ao porto do rio. Uma inscrição conta que dois magistrados calçaram a estrada até ela.",
+    "fr": "La porte de la route du sud vers Stabies et le port fluvial. Une inscription rappelle que deux magistrats ont pavé la route jusqu’à elle.",
+    "de": "Das Tor an der Straße nach Süden, nach Stabiae und zum Flusshafen. Eine Inschrift berichtet, dass zwei Beamte die Straße bis hierher pflastern ließen."
+   },
+   "today": {
+    "en": "The road through it, deeply rutted.",
+    "es": "El camino que la atraviesa, con surcos profundos.",
+    "pt": "A estrada que passa por ela, com sulcos fundos.",
+    "fr": "La route qui la traverse, profondément creusée d’ornières.",
+    "de": "Die Straße hindurch, mit tiefen Spurrillen."
+   }
+  }
+ }
+}

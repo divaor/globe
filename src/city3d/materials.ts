@@ -7,7 +7,9 @@ import * as THREE from 'three';
 
 /** The materials of the plan's meshes, numbered for the shader. */
 export const MATS = ['plaster-out', 'plaster-in', 'ruin', 'roof', 'paving', 'sidewalk', 'kerb', 'floor', 'garden', 'marble', 'ruinfloor',
-  'plinth', 'stone', 'amphora', 'counter', 'oven', 'mill', 'fresco', 'jar', 'water', 'column', 'wood'] as const;
+  'plinth', 'stone', 'amphora', 'counter', 'oven', 'mill', 'fresco', 'jar', 'water', 'column', 'wood',
+  // v0.83.0, the whole town: the fields over the buried parts, trees, the town wall's stone, the arena's sand, the forum's slabs.
+  'meadow', 'tree', 'ashlar', 'sand', 'slabs'] as const;
 
 /** How sure we are, as colours for the "How sure are we?" view: survives, excavated and recorded, like other
  * buildings of the time, imagined. */
@@ -212,6 +214,48 @@ vec3 cityColor() {
 #endif
 #elif MAT == 21
   c = vec3(.45, .3, .18) * (.8 + .25 * vnoise(vec2(uv.x * 2., uv.y * 30.)));
+#elif MAT == 22
+  // Over the parts still buried: grass and scrub, dry patches, the grey-brown ash and pumice showing on the banks.
+  float f = fbm(xz * .25);
+  c = mix(vec3(.42, .5, .26), vec3(.33, .43, .2), smoothstep(.35, .65, f));
+  c = mix(c, vec3(.62, .58, .42), step(.68, fbm(xz * .5 + 3.)) * .55);
+  c = mix(c, vec3(.5, .45, .4), (1. - smoothstep(.72, .93, vWNrm.y)) * .85);
+  c *= .9 + .15 * vnoise(xz * 2.);
+#elif MAT == 23
+  // Leaves: olives, fruit trees and pines; cypresses darker.
+  c = mix(vec3(.24, .34, .15), vec3(.33, .42, .2), seed);
+  if (vExt.w > .5) c = vec3(.14, .25, .13);
+  c *= .78 + .3 * vnoise(xz * 3. + y * 2.);
+  c *= .72 + .38 * smoothstep(-.4, 1., vWNrm.y);
+#elif MAT == 24
+  // The town wall: courses of big squared blocks of tuff and limestone.
+  float row = floor(y / .62);
+  float u = uv.x + mod(row, 2.) * .6;
+  vec2 id = vec2(floor(u / 1.25), row);
+  c = mix(vec3(.74, .68, .55), vec3(.63, .61, .56), h12(id));
+  float j = max(line(fract(y / .62) - .5, .03), line(fract(u / 1.25) - .5, .015));
+  c = mix(c, vec3(.47, .44, .4), j * (1. - far));
+  c *= .88 + .2 * fbm(vec2(u, y) * 2.);
+  if (face > 1.5 && face < 2.5) c = vec3(.6, .57, .5) * (.85 + .2 * fbm(xz));
+#ifdef NOW
+  c = mix(c, c * vec3(.82, .84, .78), .6 * fbm(vec2(u, y) * .7));
+#endif
+#elif MAT == 25
+  // The arena: sand; today trodden earth and grass.
+  c = mix(vec3(.84, .74, .56), vec3(.77, .67, .5), fbm(xz * .6)) * (.92 + .1 * vnoise(xz * 8.));
+#ifdef NOW
+  c = mix(vec3(.55, .5, .4), vec3(.45, .52, .3), smoothstep(.4, .65, fbm(xz * .3)));
+#endif
+#elif MAT == 26
+  // The forum's paving: slabs of travertine in rows.
+  vec2 g = xz / vec2(1.6, .9);
+  g.x += mod(floor(g.y), 2.) * .5;
+  vec2 id = floor(g), f = fract(g);
+  c = mix(vec3(.87, .84, .76), vec3(.78, .75, .68), h12(id));
+  c = mix(c, vec3(.55, .52, .46), max(line(f.x, .02), line(f.y, .035)) * (1. - far));
+#ifdef NOW
+  c = mix(c * .92, vec3(.5, .55, .35), step(.72, fbm(xz * .4)) * .5);
+#endif
 #endif
   if (uSure > .5) {
     int k = int(vExt.z + .5);

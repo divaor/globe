@@ -5,26 +5,38 @@
 // (ext): a seed (0-255, for colours that differ wall by wall), the face (0 outside, 1 inside, 2 top or plain, 3 the
 // side of an opening), how sure we are (0 survives today, 1 excavated and recorded, 2 reconstructed from similar
 // buildings, 3 imagined) and one more for the material (aux).
+// A big model (the whole town, v0.83.0) is cut into tiles: `M.at(x, y)` picks the tile a building is in, and the tile's
+// meshes hold positions relative to its middle (written in the index as `o`), so centimetres in 16 bits still reach.
 import { ShapeUtils, Vector2 } from 'three';
 import { inter, grow, inMP, edges, SegIndex, mpArea } from './geom.mjs';
 
 const MAXV = 65000;
 
 export class Meshes {
-  constructor() { this.parts = new Map(); }
+  /** grid: {x0, y0, w, h}, tiles of w by h metres from x0, y0 (v0.83.0); none for one small model. */
+  constructor(grid = null) { this.parts = new Map(); this.grid = grid; this.tile = ''; this.o = [0, 0]; }
+  /** The tile of a plan point: what is made next goes into it, relative to its middle. */
+  at(x, y) {
+    const g = this.grid;
+    if (!g) return this;
+    const i = Math.floor((x - g.x0) / g.w), j = Math.floor((y - g.y0) / g.h);
+    this.tile = `${i},${j}`;
+    this.o = [g.x0 + (i + 0.5) * g.w, g.y0 + (j + 0.5) * g.h];
+    return this;
+  }
   /** The buffer for a material in a layer ('then', 'now' or 'both'); a new one when the last is full. */
   buf(mat, layer, need = 4) {
-    const key = `${mat}|${layer}`;
+    const key = `${mat}|${layer}|${this.tile}`;
     let l = this.parts.get(key);
     if (!l) this.parts.set(key, (l = []));
     let b = l.at(-1);
-    if (!b || b.n + need > MAXV) l.push((b = { mat, layer, n: 0, pos: [], nrm: [], uv: [], ext: [], idx: [] }));
+    if (!b || b.n + need > MAXV) l.push((b = { mat, layer, n: 0, ox: this.o[0], oy: this.o[1], pos: [], nrm: [], uv: [], ext: [], idx: [] }));
     return b;
   }
 }
 
 const v3 = (b, x, y, h, n, u, v, e) => {
-  b.pos.push(x, h, -y); b.nrm.push(n[0], n[2], -n[1]); b.uv.push(u, v); b.ext.push(e[0], e[1], e[2], e[3] ?? 0);
+  b.pos.push(x - b.ox, h, -(y - b.oy)); b.nrm.push(n[0], n[2], -n[1]); b.uv.push(u, v); b.ext.push(e[0], e[1], e[2], e[3] ?? 0);
   return b.n++;
 };
 const sub = (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]];
@@ -62,7 +74,9 @@ export function wall(M, a, b, o) {
   const at = (s, side) => [a[0] + d[0] * s + n[0] * t2 * side, a[1] + d[1] * s + n[1] * t2 * side];
   const ops = (o.openings ?? []).filter((q) => q.t1 > q.t0 + 0.05).sort((p, q) => p.t0 - q.t0);
   const br = new Set([0, L]);
-  for (let s = 1; s < L; s += 1) br.add(s);
+  // Cut every metre (or every `step` metres): the surviving height changes along a wall, and so does the light.
+  const step = o.step ?? 1;
+  for (let s = step; s < L; s += step) br.add(s);
   for (const q of ops) { br.add(Math.max(0, q.t0)); br.add(Math.min(L, q.t1)); }
   const S = [...br].sort((x, y) => x - y);
   const top = (s) => Math.max(base + 0.05, o.top(s));
@@ -77,7 +91,8 @@ export function wall(M, a, b, o) {
     if (hi[0] > u0_[0] + 0.01 || hi[1] > u0_[1] + 0.01) out.push([u0_[0], u0_[1], Math.max(u0_[0], hi[0]), Math.max(u0_[1], hi[1]), o.certHigh ?? 2]);
     return out;
   };
-  const sides = [[1, 0], [-1, 1]];
+  // Both faces, or only the left (one: 0) or the right (one: 1) one when the other is never seen (v0.83.0).
+  const sides = [[1, 0], [-1, 1]].filter(([, si]) => o.one === undefined || o.one === si);
   for (let k = 1; k < S.length; k++) {
     const s0 = S[k - 1], s1 = S[k];
     if (s1 - s0 < 1e-4) continue;
@@ -98,15 +113,16 @@ export function wall(M, a, b, o) {
       quad(M, o.mats[si], layer, [[...p0, l0], [...p1, l1], [...p1, h1], [...p0, h0]], [n[0] * side, n[1] * side, 0],
         [[u0 + s0, l0], [u0 + s1, l1], [u0 + s1, h1], [u0 + s0, h0]], [o.seed ?? 0, o.faces?.[si] ?? 1, cert, o.aux ?? 0]);
     }
-    // The top of the wall, where the wall reaches up to it.
-    if (!op || T[0] > op.head + 0.01) {
+    // The top of the wall, where the wall reaches up to it (none when a roof hides it: noTop).
+    if (!o.noTop && (!op || T[0] > op.head + 0.01)) {
       const tc = o.survive ? (o.certHigh ?? 2) : (o.cert ?? 2);
       quad(M, o.mats[0], layer, [[...at(s0, 1), T[0]], [...at(s1, 1), T[1]], [...at(s1, -1), T[1]], [...at(s0, -1), T[0]]], [0, 0, 1],
         [[u0 + s0, 0], [u0 + s1, 0], [u0 + s1, t2 * 2], [u0 + s0, t2 * 2]], [o.seed ?? 0, 2, tc, o.aux ?? 0]);
     }
   }
   // The ends.
-  if (o.caps !== false) for (const [s, dir] of [[0, -1], [L, 1]]) {
+  if (o.caps !== false) for (const [s, dir, k] of [[0, -1, 0], [L, 1, 1]]) {
+    if (Array.isArray(o.caps) && !o.caps[k]) continue;
     if (ops.some((q) => s >= q.t0 - 1e-3 && s <= q.t1 + 1e-3)) continue;
     const h = top(s);
     quad(M, o.mats[0], layer, [[...at(s, 1), base], [...at(s, -1), base], [...at(s, -1), h], [...at(s, 1), h]], [d[0] * dir, d[1] * dir, 0],
@@ -159,34 +175,42 @@ export function roofField(zone, { eave, slope, cap }) {
   return { at, zone };
 }
 
-/** A roof over a zone of the plan (MultiPolygon), with an overhang of `over` metres, cut into cells of `cell` metres. */
+/** A roof over a zone of the plan (MultiPolygon), with an overhang of `over` metres, cut into cells of `cell` metres.
+ * frame: {o, u, cu, cv} lays the cells along the unit direction u from the point o, cu by cv metres (v0.83.0: a plot's
+ * roof gridded along its own front has whole cells and its ridge on a row of corners). */
 export function roof(M, zone, o) {
   const { mat = 'roof', layer = 'then', cell = 0.6, over = 0.45 } = o;
   const field = o.field ?? roofField(zone, o);
-  const cover = zone;
+  const fr = o.frame;
+  const toL = fr ? (p) => { const x = p[0] - fr.o[0], y = p[1] - fr.o[1]; return [x * fr.u[0] + y * fr.u[1], -x * fr.u[1] + y * fr.u[0]]; } : null;
+  const toW = fr ? (x, y) => [fr.o[0] + x * fr.u[0] - y * fr.u[1], fr.o[1] + x * fr.u[1] + y * fr.u[0]] : null;
+  const cover = fr ? zone.map((poly) => poly.map((r) => r.map(toL))) : zone;
+  const cx = fr ? fr.cu : cell, cy = fr ? fr.cv : cell;
   if (!cover.length) return field;
   let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
   for (const p of cover) for (const [x, y] of p[0]) { x0 = Math.min(x0, x); y0 = Math.min(y0, y); x1 = Math.max(x1, x); y1 = Math.max(y1, y); }
-  x0 = Math.floor(x0 / cell) * cell; y0 = Math.floor(y0 / cell) * cell;
+  if (!fr) { x0 = Math.floor(x0 / cell) * cell; y0 = Math.floor(y0 / cell) * cell; }
   const shared = new Map();
   const e = [o.seed ?? 0, 2, o.cert ?? 2, o.aux ?? 0];
   const T = 10;
-  const vert = (b, x, y) => { const f = field.at([x, y]); return v3(b, x, y, f.h, f.n, x, y, e); };
-  for (let ty = y0; ty < y1; ty += cell * T) for (let tx = x0; tx < x1; tx += cell * T) {
-    const box = [[[tx, ty], [tx + cell * T, ty], [tx + cell * T, ty + cell * T], [tx, ty + cell * T], [tx, ty]]];
+  const vert = fr
+    ? (b, x, y) => { const [wx, wy] = toW(x, y); const f = field.at([wx, wy]); return v3(b, wx, wy, f.h, f.n, wx - b.ox, wy - b.oy, e); }
+    : (b, x, y) => { const f = field.at([x, y]); return v3(b, x, y, f.h, f.n, x - b.ox, y - b.oy, e); };
+  for (let ty = y0; ty < y1; ty += cy * T) for (let tx = x0; tx < x1; tx += cx * T) {
+    const box = [[[tx, ty], [tx + cx * T, ty], [tx + cx * T, ty + cy * T], [tx, ty + cy * T], [tx, ty]]];
     const tile = inter(box, cover);
     if (!tile.length) continue;
-    const full = Math.abs(mpArea(tile) - (cell * T) ** 2) < 1e-3;
+    const full = Math.abs(mpArea(tile) - cx * cy * T * T) < 1e-3;
     for (let j = 0; j < T; j++) for (let i = 0; i < T; i++) {
-      const cx = tx + i * cell, cy = ty + j * cell;
-      const sq = [[[cx, cy], [cx + cell, cy], [cx + cell, cy + cell], [cx, cy + cell], [cx, cy]]];
+      const gx0 = tx + i * cx, gy0 = ty + j * cy;
+      const sq = [[[gx0, gy0], [gx0 + cx, gy0], [gx0 + cx, gy0 + cy], [gx0, gy0 + cy], [gx0, gy0]]];
       const part = full ? sq : inter(sq, tile);
       if (!part.length) continue;
       const b = M.buf(mat, layer, 64);
-      if (full || Math.abs(mpArea(part) - cell * cell) < 1e-4) {
+      if (full || Math.abs(mpArea(part) - cx * cy) < 1e-4) {
         // A whole cell: four corners shared with the cells around it.
-        const id = (gx, gy) => { const k = `${b.n0 ?? 0}:${Math.round(gx / cell)},${Math.round(gy / cell)}`; let v = shared.get(k); if (v === undefined || v.b !== b) { v = { b, i: vert(b, gx, gy) }; shared.set(k, v); } return v.i; };
-        const i00 = id(cx, cy), i10 = id(cx + cell, cy), i11 = id(cx + cell, cy + cell), i01 = id(cx, cy + cell);
+        const id = (gx, gy) => { const k = `${b.n0 ?? 0}:${Math.round((gx - (fr ? x0 : 0)) / cx)},${Math.round((gy - (fr ? y0 : 0)) / cy)}`; let v = shared.get(k); if (v === undefined || v.b !== b) { v = { b, i: vert(b, gx, gy) }; shared.set(k, v); } return v.i; };
+        const i00 = id(gx0, gy0), i10 = id(gx0 + cx, gy0), i11 = id(gx0 + cx, gy0 + cy), i01 = id(gx0, gy0 + cy);
         b.idx.push(i00, i10, i11, i00, i11, i01);
         continue;
       }
@@ -222,7 +246,7 @@ export function roof(M, zone, o) {
     void k;
     const nrm = norm([n[0] * o.slope, n[1] * o.slope, 1]);
     quad(M, mat, layer, [[...a, ha], [...b2, hb], [...bo, hb - o.slope * over], [...ao, ha - o.slope * over]], nrm,
-      [[a[0], a[1]], [b2[0], b2[1]], [bo[0], bo[1]], [ao[0], ao[1]]], e);
+      [a, b2, bo, ao].map((p) => [p[0] - M.o[0], p[1] - M.o[1]]), e);
   }
   return field;
 }
@@ -237,7 +261,7 @@ export function floor(M, mp, h, mat, layer, e, uvOf) {
     const tris = ShapeUtils.triangulateShape(contour, holes);
     let b = M.buf(mat, layer, all.length);
     if (all.length > MAXV - 10) throw new Error('floor polygon too big');
-    const ids = all.map((p) => { const uv = uvOf ? uvOf(p.x, p.y) : [p.x, p.y]; return v3(b, p.x, p.y, h, [0, 0, 1], uv[0], uv[1], e); });
+    const ids = all.map((p) => { const uv = uvOf ? uvOf(p.x, p.y) : [p.x - b.ox, p.y - b.oy]; return v3(b, p.x, p.y, h, [0, 0, 1], uv[0], uv[1], e); });
     for (const [p, q, r] of tris) {
       const A = all[p], B = all[q], C = all[r];
       const up = (B.x - A.x) * (C.y - A.y) - (B.y - A.y) * (C.x - A.x) > 0;
@@ -314,7 +338,7 @@ export function lathe(M, mat, layer, c, h0, profile, seg, e, sx = 1, sy = 1, ang
 
 /** The binary file: each part's positions (Int16, centimetres), normals (Int8), texture coordinates (Int16, 1/64 m)
  * and ext (Uint8 × 4), then its indices (Uint16), every block on a 4-byte boundary. */
-export function pack(M) {
+export function pack(M, noUV = new Set()) {
   const parts = [];
   for (const l of M.parts.values()) for (const p of l) if (p.n) parts.push(p);
   const chunks = [], index = [];
@@ -324,10 +348,11 @@ export function pack(M) {
   for (const p of parts) {
     const pos = Int16Array.from(p.pos, (v) => clampI(v * 100, -32767, 32767));
     const nrm = Int8Array.from({ length: p.n * 4 }, (_, i) => (i % 4 === 3 ? 0 : clampI(p.nrm[(i >> 2) * 3 + (i % 4)] * 127, -127, 127)));
-    const uv = Int16Array.from(p.uv, (v) => clampI(v * 64, -32767, 32767));
+    // Materials whose colours come from the world position alone need no texture coordinates (v0.83.0).
+    const uv = noUV.has(p.mat) ? null : Int16Array.from(p.uv, (v) => clampI(v * 64, -32767, 32767));
     const ext = Uint8Array.from(p.ext, (v) => clampI(v, 0, 255));
     const idx = Uint16Array.from(p.idx);
-    index.push({ mat: p.mat, layer: p.layer, n: p.n, ni: p.idx.length, pos: put(pos), nrm: put(nrm), uv: put(uv), ext: put(ext), idx: put(idx) });
+    index.push({ mat: p.mat, layer: p.layer, ...(p.ox || p.oy ? { o: [p.ox, p.oy] } : {}), n: p.n, ni: p.idx.length, pos: put(pos), nrm: put(nrm), ...(uv ? { uv: put(uv) } : {}), ext: put(ext), idx: put(idx) });
   }
   const buf = new Uint8Array(off);
   let o = 0;

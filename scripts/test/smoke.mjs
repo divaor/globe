@@ -10842,7 +10842,9 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
 // and draws AD 79 with its people and names. Today shows the ruins (title "Pompeii today"), Compare splits the screen
 // with a line the arrow keys move, "How sure are we?" shows its four colours, the time slider gives the Roman hour, a
 // tap on a house opens its card (what it was in AD 79 and what is left), Walk puts the eye on the street and a tap on
-// the ground walks there; back closes it. The search finds "Pompeii in 3D".
+// the ground walks there; back closes it. The search finds "Pompeii in 3D". v0.83.0: the whole town round the crossroads
+// (every block, the wall and its gates, the landmarks) loads with it; its Go to list flies to the forum, a tap there gives
+// the forum's card, and the part never dug says it is still buried.
 {
   const { page, errors } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=14.485,40.749,8&lang=en');
   const F = (fn, arg) => page.evaluate(fn, arg);
@@ -10863,6 +10865,21 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   const i0 = await info(), title = await F(() => document.querySelector('.c3d-title strong')?.textContent ?? '');
   check(i0?.state === 'ready' && i0.meshes >= 20 && i0.triangles > 100000 && i0.people > 50 && i0.labels > 0 && /Pompeii, AD 79/.test(title) && i0.bytes > 3e6,
     `the 3D view opens: "${title}", ${i0?.meshes} meshes, ${Math.round(i0?.triangles ?? 0)} triangles, ${i0?.people} people, ${i0?.labels} names, ${Math.round((i0?.bytes ?? 0) / 1e6 * 10) / 10} MB unzipped in ${i0?.loadMs} ms, ${i0?.fps} fps here ${i0?.error ?? ''}`);
+  const town = await F(() => { const v = window.atlas.city3d.view; return { places: v.town?.places.length ?? 0, spots: [...document.querySelectorAll('.c3d-goto option')].map((o) => o.textContent) }; });
+  check(i0.meshes > 250 && i0.triangles > 500000 && town.places > 300 && town.spots.length >= 10 && town.spots.includes('Forum') && town.spots.includes('Amphitheatre'),
+    `the whole town: ${town.places} places to tap; Go to: ${town.spots.slice(1, 6).join(', ')}…`);
+  await F(() => { const s = document.querySelector('.c3d-goto'); s.value = [...s.options].find((o) => o.textContent === 'Forum').value; s.dispatchEvent(new Event('change')); });
+  await wait(4500);
+  const fl = await F(() => { const v = window.atlas.city3d.view; const t = v.controls.target; const f = v.town.places.find((p) => p.name.en === 'Forum'); return { d: Math.hypot(t.x - f.at[0], -t.z - f.at[1]), labels: [...document.querySelectorAll('.c3d-label')].filter((l) => l.style.display !== 'none').map((l) => l.textContent) }; });
+  check(fl.d < 5 && fl.labels.includes('Forum'), `Go to Forum flies there (${fl.d.toFixed(1)} m off); names shown: ${fl.labels.slice(0, 5).join(', ')}`);
+  const mid = await F(() => { const b = document.querySelector('.c3d-canvas').getBoundingClientRect(); return { x: b.left + b.width / 2, y: b.top + b.height / 2 }; });
+  await page.touchscreen.tap(mid.x, mid.y);
+  await wait(800);
+  const fc = await F(() => document.querySelector('.c3d-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '');
+  check(/^Forum/.test(fc) && /travertine/.test(fc) && /Today: .*Temple of Jupiter/.test(fc), `a tap on the forum: ${fc.slice(0, 160)}`);
+  const bur = await F(() => { window.atlas.city3d.view.showCard([300, 300], 'then'); return document.querySelector('.c3d-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? ''; });
+  check(/^Still buried/.test(bur) && /never been dug/.test(bur), `the part never dug: ${bur.slice(0, 120)}`);
+  await F(() => window.atlas.city3d.view.hideCard());
   await seg('Today'); await wait(800);
   const i1 = await info(), t1 = await F(() => document.querySelector('.c3d-title strong')?.textContent ?? '');
   check(i1.epoch === 'now' && /Pompeii today/.test(t1), `Today: ${i1.epoch}, "${t1}"`);

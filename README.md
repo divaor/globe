@@ -337,6 +337,16 @@ A backup made as Atlas Globe still opens.
     time and what is imagined (after the London Charter and the Seville Principles). Since v0.82.1 the land comes up
     to the street around the model, nothing of a house that runs past its edge is left standing in the fields, and the
     time has its own line above the slider ("after sunset" at the end of the day).
+    **The whole town (v0.83.0):** the view opens on all of Pompeii inside its walls from the air, Vesuvius behind it:
+    every block, cut into houses and shops along the streets (OpenStreetMap's own outlines where it has them), the
+    town wall with its eight gates, twelve towers and battlements, and the landmarks in simple forms: the forum and
+    its colonnade, the temples on their podiums (Jupiter, Apollo, Isis…), the basilica, the market, the baths, the two
+    theatres (the small one roofed), the amphitheatre with its sand, the Large Palaestra with its pool and plane trees,
+    and the Quadriporticus. **Today** shows the ruins wall by wall where the town is dug, and fields, vineyards and
+    trees over the third still buried; **Compare** works over the whole town. Every building has a card (58 with their
+    own story: the landmarks, the gates and famous houses such as the Faun's and the Vettii's; the rest say what kind
+    of place they were, or that they are still buried), names float over the landmarks, and **Go to…** flies to them.
+    The crossroads keeps its detailed model and its people.
   - **Today's cities at past dates (v0.69.0):** today's big cities that already existed then appear too, in their
     own colour, with their names of the time (New Amsterdam before 1664, York before 1834, Edo before 1868, Bombay,
     Leningrad): the app's cities of 300,000 people or more and its capitals, each with the year it began as a town
@@ -1613,6 +1623,14 @@ bar, bakery, workshop, door, shrine), two storeys on the main streets, atria and
 over any plan, and the ruins of today at the heights that survive. Every vertex says how sure we are of it. The plan
 (`crossroads.json`, with the texts in five languages from `places.json`) and the gzipped meshes (`crossroads.bin`,
 about 2 MB) are under the ODbL; the viewer (`src/city3d/`, three.js, MIT) is loaded only when the view opens.
+The whole town (v0.83.0): `extract-city.mjs` keeps OpenStreetMap's map of everything inside the walls (`osm-city.json`:
+the wall's line, gates and towers, streets, walls, named places and points, gardens and lawns), and `build-city.mjs`
+builds `city.json` and `city.bin` (about 6.4 MB gzipped) from it: streets carried on where the map stops, blocks cut by
+lanes into plots 11 to 17 metres wide, houses with atria and peristyles, the part that is dug (near mapped walls or
+places) and the part still buried, the landmarks from their outlines (temples on podiums with porches and gables,
+colonnaded courts, stepped seats for the theatres and the amphitheatre), the wall, towers and gates, and the cards
+from `town.json` (texts in five languages, matched to OpenStreetMap's names). The meshes come in tiles, each with its
+own origin, so the far side of the town stays steady on a phone's graphics.
 
 **Today's cities at past dates** (`scripts/data/cities/build-modern.mjs` builds `public/data/cities/modern.json`,
 v0.69.0; the format in `scripts/data/cities/modern/README.md`): the cities of `modern-pick.mjs` (the app's cities of
