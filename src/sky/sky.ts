@@ -13,6 +13,7 @@ import type { Space } from '../space/space';
 import type { InfoRow } from '../layers/types';
 import type { Hit } from '../ui/search';
 import { appLocale, dataLang, wikiHref } from '../app/i18n';
+import { locateMe } from '../app/locate';
 import { loadScope, loadFaint, nameOf, catalogueOf, sizeOf, kindOf, iconOf, type ScopeData, type Deep, type Faint } from './scope-data';
 import { myScope, telescope } from './scope-store';
 import { finderSpec, trueField, NELM, fmtRA, fmtDec } from './scope-astro';
@@ -313,12 +314,13 @@ export class Sky {
   }
 
   private locate() {
-    if (!navigator.geolocation) return;
-    navigator.geolocation.getCurrentPosition((p) => {
-      this.setPlace(p.coords.longitude, p.coords.latitude, L('Your location', 'Tu ubicación'));
+    // Refused or unavailable: the place stays as it is.
+    void locateMe().then((p) => {
+      if (!p) return;
+      this.setPlace(p.lon, p.lat, L('Your location', 'Tu ubicación'));
       this.frame = 'horizon';
       this.renderFoot(); this.dirty();
-    }, () => { /* refused or unavailable: keep the place */ }, { maximumAge: 600000, timeout: 15000 });
+    });
   }
 
   private renderFoot() {

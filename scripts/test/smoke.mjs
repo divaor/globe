@@ -10793,10 +10793,27 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await F(() => { const r = document.querySelector('.seasons [data-seasons="slider"]'); r.value = '354'; r.dispatchEvent(new Event('input', { bubbles: true })); });
   await wait(300);
   const d1 = (await info()).day;
+  await F(() => { document.querySelector('.seasons [data-seasons="chart"]').dataset.kept = '1'; });
   await click('.seasons [data-seasons="play"]'); await wait(1600);
   const d2 = (await info()).day;
+  // v0.82.1: while the year plays the chart is the same one, drawn at once each time (a new one flashed blank).
+  const kept = await F(() => { const c = document.querySelector('.seasons [data-seasons="chart"]'); const px = c.getContext('2d').getImageData(0, 0, c.width, c.height).data; let ink = 0; for (let i = 3; i < px.length; i += 4) if (px[i]) ink++; return { same: c.dataset.kept === '1', ink }; });
   await click('.seasons [data-seasons="play"]'); await wait(300);
   check(/-12-2[01]$/.test(d1) && d2 !== d1, `the slider goes to ${d1}; playing moves on to ${d2}`);
+  check(kept.same && kept.ink > 500, `while it plays the year chart stays drawn, not made again (same: ${kept.same}, ${kept.ink} pixels drawn)`);
+  // v0.82.1: "Use my location" says what went wrong, and falls back to the last place found.
+  await F(() => { const geo = (ok, fail) => (o) => ({ getCurrentPosition: (a, b) => (ok ? a({ coords: { latitude: 19.43, longitude: -99.13 }, timestamp: Date.now() }) : b(fail)) }); window.__geo = geo;
+    Object.defineProperty(navigator, 'geolocation', { configurable: true, value: geo(false, { code: 2, message: 'Location services are not enabled.' })() }); localStorage.removeItem('atlas-globe:last-place'); });
+  await click('.seasons [data-seasons="locate"]'); await wait(600);
+  const off1 = await F(() => document.querySelector('.toast')?.textContent ?? '');
+  await F(() => Object.defineProperty(navigator, 'geolocation', { configurable: true, value: window.__geo(true)() }));
+  await click('.seasons [data-seasons="locate"]'); await wait(800);
+  const got = (await info()).place?.label ?? '';
+  await F(() => Object.defineProperty(navigator, 'geolocation', { configurable: true, value: window.__geo(false, { code: 3, message: 'Timeout expired' })() }));
+  await click('.seasons [data-seasons="locate"]'); await wait(800);
+  const off2 = await F(() => document.querySelector('.toast')?.textContent ?? ''), last = (await info()).place?.label ?? '';
+  check(/location is turned off/.test(off1) && got === 'Your location' && /took too long/.test(off2) && /last found/.test(off2) && /Mexico/.test(last),
+    `Use my location: "${off1}"; found: ${got}; slow: "${off2}" → ${last}`);
   await F(() => { const r = document.querySelector('.seasons [data-seasons="tilt"]'); r.value = '45'; r.dispatchEvent(new Event('input', { bubbles: true })); });
   await wait(300);
   const k = await info(), note = await F(() => document.querySelector('.seasons .ss-tilt-note')?.textContent ?? '');
@@ -10862,6 +10879,9 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await wait(300);
   const clock = await F(() => document.querySelector('.c3d-clock')?.textContent ?? '');
   check(/^15:00 · Roman hour (9|10) of 12$/.test(clock), `the time slider: "${clock}"`);
+  // v0.82.1: past sunset the time says so, and the slider keeps its width (beside it, the shorter text made it jump).
+  const dusk = await F(() => { const r = document.querySelector('.c3d-slider'); const w0 = r.getBoundingClientRect().width; r.value = r.max; r.dispatchEvent(new Event('input', { bubbles: true })); return { w0, w1: r.getBoundingClientRect().width, text: document.querySelector('.c3d-clock')?.textContent ?? '' }; });
+  check(/after sunset$/.test(dusk.text) && Math.abs(dusk.w1 - dusk.w0) < 0.5, `at the end of the day: "${dusk.text}", the slider ${Math.round(dusk.w0)} → ${Math.round(dusk.w1)} px`);
   await seg('AD 79'); await wait(600);
   // A tap on the House of the Citharist's roof, the camera turned to look down on it.
   await F(() => { const v = window.atlas.city3d.view; const p = v.plan.places.find((x) => x.name.en === 'House of the Citharist'); v.controls.target.set(p.at[0], 0, -p.at[1]); v.camera.position.set(p.at[0] + 10, 70, -p.at[1] + 30); v.controls.update(); });

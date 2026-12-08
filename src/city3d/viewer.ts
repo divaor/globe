@@ -77,6 +77,7 @@ export class City3DView {
   private labelsEl: HTMLElement;
   private cardEl: HTMLElement;
   private clockEl: HTMLElement;
+  private sunIconEl: HTMLElement;
   private hintEl: HTMLElement;
   private splitEl: HTMLElement;
   private legendEl: HTMLElement;
@@ -110,6 +111,7 @@ export class City3DView {
     this.labelsEl = h('div', { class: 'c3d-labels' });
     this.cardEl = h('div', { class: 'c3d-card glass', hidden: true });
     this.clockEl = h('span', { class: 'c3d-clock' });
+    this.sunIconEl = h('span', { 'aria-hidden': 'true' }, '☀️');
     this.hintEl = h('div', { class: 'muted small c3d-hint' });
     this.legendEl = h('div', { class: 'c3d-legend', hidden: true },
       ...[L('Survives today', 'Se conserva hoy'), L('Excavated and recorded', 'Excavado y documentado'), L('Like other buildings of the time', 'Como otros edificios de la época'), L('Imagined', 'Imaginado')]
@@ -132,7 +134,9 @@ export class City3DView {
       h('div', { class: 'c3d-bar' }, epochSeg, viewSeg),
       this.cardEl,
       h('div', { class: 'c3d-foot glass' },
-        h('label', { class: 'c3d-row' }, h('span', { 'aria-hidden': 'true' }, '☀️'), time, this.clockEl),
+        // The time on its own line: its text changes length (no Roman hour after sunset), and beside the slider that
+        // made the slider wider and narrower under the finger, so the time jumped back and forth near the end.
+        h('label', { class: 'c3d-time' }, h('span', { class: 'c3d-row' }, this.sunIconEl, this.clockEl), time),
         h('div', { class: 'c3d-row c3d-row2' }, sure), this.legendEl, this.status, this.hintEl));
     document.documentElement.classList.add('t3d-open', 'c3d-open');
     this.app.root.append(this.el);
@@ -294,10 +298,12 @@ export class City3DView {
     this.sunLight.position.copy(dir).multiplyScalar(400);
     this.sunLight.target.position.set(0, 0, 0);
     this.sky?.update(dir, alt);
-    const hh = Math.floor(this.info.hour), mm = Math.round((this.info.hour - hh) * 60);
-    const clock = `${hh}:${String(mm === 60 ? 0 : mm).padStart(2, '0')}`;
+    const mins = Math.round(this.info.hour * 60), hh = Math.floor(mins / 60), mm = mins % 60;
+    const clock = `${hh}:${String(mm).padStart(2, '0')}`;
     const rh = this.sun.romanHour(this.info.hour);
-    this.clockEl.textContent = rh ? L('{0} · Roman hour {1} of 12', '{0} · hora romana {1} de 12', clock, rh) : clock;
+    this.clockEl.textContent = rh ? L('{0} · Roman hour {1} of 12', '{0} · hora romana {1} de 12', clock, rh)
+      : this.info.hour < this.sun.rise ? L('{0} · before sunrise', '{0} · antes de la salida del sol', clock) : L('{0} · after sunset', '{0} · después de la puesta del sol', clock);
+    this.sunIconEl.textContent = rh ? '☀️' : '🌅';
     this.clockEl.title = this.def.dayName();
   }
 

@@ -1114,7 +1114,8 @@ html.t3d-open .zoombar, html.t3d-open .dock, html.t3d-open .chips, html.t3d-open
 .c3d-foot { position: absolute; left: 12px; right: 12px; bottom: calc(12px + var(--safe-b, 0px)); max-width: 560px; margin: 0 auto; padding: 10px 14px; border-radius: var(--r-md); display: flex; flex-direction: column; gap: 6px; }
 .c3d-row { display: flex; align-items: center; gap: 10px; font-size: var(--fs-md); font-weight: 650; }
 .c3d-row2 { justify-content: space-between; }
-.c3d-slider { flex: 1; min-width: 0; accent-color: var(--accent); }
+.c3d-time { display: flex; flex-direction: column; gap: 2px; }
+.c3d-slider { flex: 1; min-width: 0; width: 100%; margin: 0; accent-color: var(--accent); }
 .c3d-clock { flex: none; font-variant-numeric: tabular-nums; font-weight: 800; font-size: var(--fs-sm); }
 .c3d-status:empty { display: none; }
 .c3d-status { font-size: var(--fs-sm); font-weight: 650; }

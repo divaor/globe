@@ -8,6 +8,7 @@ import { geoDistance } from 'd3-geo';
 import { Info, LocateFixed, ArrowLeftRight, Copy } from 'lucide';
 import { h, icon } from '../ui/dom';
 import { L, fmtNumber, lang, nm } from '../app/i18n';
+import { locateMe } from '../app/locate';
 import { loadJSON } from '../data/store';
 import { subsolarPoint } from '../layers/sun';
 import { declination, type WMM } from '../earth/wmm';
@@ -211,9 +212,7 @@ export function pointTool(host: PointHost) {
 
   /** The device's location, once (not kept). */
   const locate = () => {
-    if (!navigator.geolocation) { shell.toast(L('This device cannot tell where it is.', 'Este dispositivo no puede decir dónde está.')); return; }
-    navigator.geolocation.getCurrentPosition((pos) => { set(pos.coords.longitude, pos.coords.latitude); fly([pos.coords.latitude, pos.coords.longitude]); },
-      () => shell.toast(L('The location is not available.', 'La ubicación no está disponible.')), { enableHighAccuracy: true, timeout: 15000, maximumAge: 60000 });
+    void locateMe({ toast: (m) => shell.toast(m), fallback: true }).then((p) => { if (p) { set(p.lon, p.lat); fly([p.lat, p.lon]); } });
   };
 
   const set = (lon: number, lat: number) => {
