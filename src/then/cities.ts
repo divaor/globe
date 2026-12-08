@@ -10,6 +10,7 @@ import type { InfoRow, LayerTapUi } from '../layers/types';
 import { dateText, thenYear } from './filters';
 import { commons, wikiOf } from '../artguide/data';
 import { creditEl } from '../artguide/cards';
+import { city3dOf } from '../city3d/cities';
 
 export type Two = [string, string | 0];
 /** A city as ancient.json has it (scripts/data/cities/build-cities.mjs). */
@@ -232,6 +233,7 @@ export function cityCard(ui: Pick<LayerTapUi, 'card'>, c: City, go?: (y: number)
     if (next) notes.push(L('Later: {0}', 'Después: {0}', ev(next)));
   }
   const links: { label: string; href?: string; onClick?: () => void }[] = [];
+  if (city3dOf(c.id)) links.push({ label: L('🏛️ Walk through it in 3D (preview)', '🏛️ Recórrela en 3D (avance)'), onClick: () => void window.atlas?.city3d.open(c.id) });
   if (go && py !== y) links.push({ label: L('See it at its height ({0})', 'Verla en su apogeo ({0})', dateText(py)), onClick: () => { go(py); cityCard(ui, c, go); } });
   if (c.q) links.push({ label: 'Wikipedia', href: wikiOf(c.q) });
   const extra = h('div', null, chart(c, y), creditEl(c.img ?? null) ?? '', h('div', { class: 'city-src' }, L('Estimates from: {0}', 'Estimaciones de: {0}', c.src.join('; '))));

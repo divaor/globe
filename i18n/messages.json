@@ -1,6 +1,6 @@
 {
  "about": "The app's texts, by their English (scripts/i18n/extract.mjs). A language file, public/data/i18n/<lang>.json, maps each \"en\" (or \"key\", for a text with a context: the same English with another meaning) to its translation; \"es\" is the Spanish, for reference.",
- "count": 7751,
+ "count": 7784,
  "messages": [
   {
    "en": " (below sea level)",
@@ -600,6 +600,13 @@
    ]
   },
   {
+   "en": "3D (preview)",
+   "es": "3D (avance)",
+   "where": [
+    "src/city3d/cities.ts:52"
+   ]
+  },
+  {
    "en": "3D shading",
    "es": "Sombreado 3D",
    "where": [
@@ -908,6 +915,13 @@
    "es": "Un comandante romano le exigió 4000 camellos a esta ciudad del norte de África. En Oriente Medio y el norte de África, los camellos fueron reemplazando poco a poco a los carros de ruedas.",
    "where": [
     "src/learn/tours.ts:907"
+   ]
+  },
+  {
+   "en": "A Roman town in 3D",
+   "es": "Una ciudad romana en 3D",
+   "where": [
+    "src/city3d/cities.ts:49"
    ]
   },
   {
@@ -1688,7 +1702,7 @@
    "en": "A new region to fill in today",
    "es": "Una nueva región para colorear hoy",
    "where": [
-    "src/features.ts:198"
+    "src/features.ts:201"
    ]
   },
   {
@@ -2214,8 +2228,8 @@
    "en": "A town from",
    "es": "Ciudad desde",
    "where": [
-    "src/then/cities.ts:180",
-    "src/then/cities.ts:221"
+    "src/then/cities.ts:181",
+    "src/then/cities.ts:222"
    ]
   },
   {
@@ -2271,7 +2285,7 @@
    "en": "A village or small town on the site",
    "es": "Un pueblo o una pequeña ciudad en el lugar",
    "where": [
-    "src/then/cities.ts:131"
+    "src/then/cities.ts:132"
    ]
   },
   {
@@ -2392,6 +2406,13 @@
    "es": "A →",
    "where": [
     "src/compare/compare.ts:161"
+   ]
+  },
+  {
+   "en": "AD 79",
+   "es": "79 d. C.",
+   "where": [
+    "src/city3d/cities.ts:36"
    ]
   },
   {
@@ -2674,8 +2695,8 @@
    "en": "About {0} (an estimate)",
    "es": "Unos {0} (una estimación)",
    "where": [
-    "src/then/cities.ts:165",
-    "src/then/cities.ts:204",
+    "src/then/cities.ts:166",
+    "src/then/cities.ts:205",
     "src/then/lifepast.ts:273"
    ]
   },
@@ -2683,14 +2704,14 @@
    "en": "About {0} (between the counts of {1} and {2})",
    "es": "Unos {0} (entre los conteos de {1} y {2})",
    "where": [
-    "src/then/cities.ts:167"
+    "src/then/cities.ts:168"
    ]
   },
   {
    "en": "About {0} (the count of {1})",
    "es": "Unos {0} (el conteo de {1})",
    "where": [
-    "src/then/cities.ts:168"
+    "src/then/cities.ts:169"
    ]
   },
   {
@@ -2725,7 +2746,7 @@
    "en": "About {0} people in {1}",
    "es": "Unos {0} habitantes en {1}",
    "where": [
-    "src/then/cities.ts:219"
+    "src/then/cities.ts:220"
    ]
   },
   {
@@ -2980,8 +3001,8 @@
    "es": "Complementos",
    "where": [
     "src/addons/panel.ts:68",
-    "src/features.ts:270",
-    "src/features.ts:271",
+    "src/features.ts:273",
+    "src/features.ts:274",
     "src/ui/filters.ts:19"
    ]
   },
@@ -3565,7 +3586,7 @@
    "en": "All of time since the Big Bang in one year: where today falls",
    "es": "Todo el tiempo desde el Big Bang en un año: dónde cae hoy",
    "where": [
-    "src/features.ts:247"
+    "src/features.ts:250"
    ]
   },
   {
@@ -3808,7 +3829,7 @@
    "en": "Already gone",
    "es": "Ya desaparecido",
    "where": [
-    "src/then/cities.ts:211"
+    "src/then/cities.ts:212"
    ]
   },
   {
@@ -5239,7 +5260,7 @@
    "en": "At its height",
    "es": "En su apogeo",
    "where": [
-    "src/then/cities.ts:219"
+    "src/then/cities.ts:220"
    ]
   },
   {
@@ -6118,6 +6139,13 @@
    "es": "Golfo de Bengala",
    "where": [
     "src/layers/packs/geology.ts:62"
+   ]
+  },
+  {
+   "en": "Bay of Naples",
+   "es": "Golfo de Nápoles",
+   "where": [
+    "src/city3d/scenery.ts:165"
    ]
   },
   {
@@ -7467,7 +7495,7 @@
    "en": "Built by",
    "es": "Construida por",
    "where": [
-    "src/then/cities.ts:222"
+    "src/then/cities.ts:223"
    ]
   },
   {
@@ -8164,7 +8192,7 @@
    "en": "Censuses from Wikidata; estimates from: {0}",
    "es": "Censos de Wikidata; estimaciones de: {0}",
    "where": [
-    "src/then/cities.ts:188"
+    "src/then/cities.ts:189"
    ]
   },
   {
@@ -8772,9 +8800,9 @@
    "es": "Cerrar",
    "where": [
     "src/app/i18n.ts:82",
+    "src/city3d/viewer.ts:451",
     "src/guide/guide.ts:353",
     "src/guide/guide.ts:353",
-    "src/space/around.ts:1189",
     "src/space/around.ts:1189"
    ]
   },
@@ -8796,6 +8824,7 @@
    "en": "Close the 3D view",
    "es": "Cerrar la vista 3D",
    "where": [
+    "src/city3d/viewer.ts:121",
     "src/ui/terrain3d.ts:158"
    ]
   },
@@ -9073,7 +9102,7 @@
    "en": "Colour in the world, country by country",
    "es": "Colorea el mundo, país por país",
    "where": [
-    "src/features.ts:133"
+    "src/features.ts:136"
    ]
   },
   {
@@ -9238,6 +9267,7 @@
    "es": "Comparar",
    "where": [
     "src/app/i18n.ts:126",
+    "src/city3d/viewer.ts:123",
     "src/tools/tools.ts:52",
     "src/tools/tools.ts:150"
    ]
@@ -9903,8 +9933,8 @@
    "en": "Country of the day",
    "es": "País del día",
    "where": [
-    "src/features.ts:162",
-    "src/features.ts:201",
+    "src/features.ts:165",
+    "src/features.ts:204",
     "src/fill/states.ts:313",
     "src/fill/states.ts:553"
    ]
@@ -10446,8 +10476,8 @@
    "en": "Daily challenge",
    "es": "Reto del día",
    "where": [
-    "src/features.ts:186",
-    "src/features.ts:188",
+    "src/features.ts:189",
+    "src/features.ts:191",
     "src/learn/learn.ts:569",
     "src/learn/learn.ts:592",
     "src/learn/learn.ts:594"
@@ -11642,6 +11672,13 @@
    ]
   },
   {
+   "en": "Drag to move · two fingers or right-drag to turn · pinch or scroll to zoom · tap a building to read about it",
+   "es": "Arrastra para moverte · dos dedos o arrastre derecho para girar · pellizca o usa la rueda para acercar · toca un edificio para saber qué era",
+   "where": [
+    "src/city3d/viewer.ts:350"
+   ]
+  },
+  {
    "en": "Drag to spin the globe, pinch to zoom, and tap a country to learn about it.",
    "es": "Arrastra para girar el globo, pellizca para acercarte y toca un país para conocerlo.",
    "where": [
@@ -12300,7 +12337,7 @@
    "en": "Eight questions, the same for everyone today",
    "es": "Ocho preguntas, las mismas para todos hoy",
    "where": [
-    "src/features.ts:188",
+    "src/features.ts:191",
     "src/learn/learn.ts:572",
     "src/learn/learn.ts:593"
    ]
@@ -12747,7 +12784,7 @@
    "en": "Estimates from: {0}",
    "es": "Estimaciones de: {0}",
    "where": [
-    "src/then/cities.ts:237"
+    "src/then/cities.ts:239"
    ]
   },
   {
@@ -13137,6 +13174,13 @@
    "es": "Todo lo que guarda este dispositivo se reemplaza por lo del archivo.",
    "where": [
     "src/app/backup.ts:144"
+   ]
+  },
+  {
+   "en": "Excavated and recorded",
+   "es": "Excavado y documentado",
+   "where": [
+    "src/city3d/viewer.ts:115"
    ]
   },
   {
@@ -13747,7 +13791,7 @@
    "es": "Llena el mapa",
    "where": [
     "src/addons/panel.ts:218",
-    "src/features.ts:133",
+    "src/features.ts:136",
     "src/fill/fill.ts:131",
     "src/fill/fill.ts:745",
     "src/fill/fill.ts:899"
@@ -13766,7 +13810,7 @@
    "en": "Fill the map: the region of the day",
    "es": "Llena el mapa: la región del día",
    "where": [
-    "src/features.ts:198"
+    "src/features.ts:201"
    ]
   },
   {
@@ -13795,7 +13839,7 @@
    "en": "Fill the states: the country of the day",
    "es": "Llena los estados: el país del día",
    "where": [
-    "src/features.ts:203"
+    "src/features.ts:206"
    ]
   },
   {
@@ -14286,6 +14330,13 @@
    "es": "Espato flúor",
    "where": [
     "src/geology/data.ts:225"
+   ]
+  },
+  {
+   "en": "Fly",
+   "es": "Volar",
+   "where": [
+    "src/city3d/viewer.ts:124"
    ]
   },
   {
@@ -17570,6 +17621,13 @@
    ]
   },
   {
+   "en": "How sure are we?",
+   "es": "¿Qué tan seguros estamos?",
+   "where": [
+    "src/city3d/viewer.ts:127"
+   ]
+  },
+  {
    "en": "How the seasons work",
    "es": "Cómo funcionan las estaciones",
    "where": [
@@ -18038,6 +18096,13 @@
    "es": "Las imágenes no están disponibles en esta proyección.",
    "where": [
     "src/app/i18n.ts:161"
+   ]
+  },
+  {
+   "en": "Imagined",
+   "es": "Imaginado",
+   "where": [
+    "src/city3d/viewer.ts:115"
    ]
   },
   {
@@ -19823,7 +19888,14 @@
    "en": "Its names",
    "es": "Sus nombres",
    "where": [
-    "src/then/cities.ts:181"
+    "src/then/cities.ts:182"
+   ]
+  },
+  {
+   "en": "Its outline is from the excavations, as OpenStreetMap maps them; the rooms, roofs and upper floors are reconstructed.",
+   "es": "Su contorno viene de las excavaciones, tal como las recoge OpenStreetMap; las habitaciones, los tejados y los pisos altos están reconstruidos.",
+   "where": [
+    "src/city3d/viewer.ts:449"
    ]
   },
   {
@@ -20471,7 +20543,7 @@
    "en": "Known for",
    "es": "Conocida por",
    "where": [
-    "src/then/cities.ts:216"
+    "src/then/cities.ts:217"
    ]
   },
   {
@@ -21001,7 +21073,7 @@
    "en": "Later: {0}",
    "es": "Después: {0}",
    "where": [
-    "src/then/cities.ts:232"
+    "src/then/cities.ts:233"
    ]
   },
   {
@@ -21052,6 +21124,13 @@
    "es": "Latitud: al norte o al sur del ecuador, de 0° a 90°. Longitud: al este o al oeste de Greenwich, de 0° a 180°. Un grado de latitud mide unos 111 km; las líneas se acercan al hacer zoom. Pega unas coordenadas en la búsqueda para encontrarlas.",
    "where": [
     "src/layers/packs/coords.ts:214"
+   ]
+  },
+  {
+   "en": "Lattari mountains",
+   "es": "Montes Lattari",
+   "where": [
+    "src/city3d/scenery.ts:166"
    ]
   },
   {
@@ -21229,7 +21308,7 @@
    "en": "Legacy of the day",
    "es": "Legado del día",
    "where": [
-    "src/features.ts:255"
+    "src/features.ts:258"
    ]
   },
   {
@@ -21546,6 +21625,13 @@
    "es": "Como mi teléfono",
    "where": [
     "src/ui/welcome.ts:38"
+   ]
+  },
+  {
+   "en": "Like other buildings of the time",
+   "es": "Como otros edificios de la época",
+   "where": [
+    "src/city3d/viewer.ts:115"
    ]
   },
   {
@@ -21940,6 +22026,13 @@
    ]
   },
   {
+   "en": "Loading the town…",
+   "es": "Cargando la ciudad…",
+   "where": [
+    "src/city3d/viewer.ts:109"
+   ]
+  },
+  {
    "en": "Loading the world…",
    "es": "Cargando el mundo…",
    "where": [
@@ -22329,7 +22422,7 @@
    "en": "Lost: where it stood isn’t known for sure",
    "es": "Perdida: no se sabe con certeza dónde estaba",
    "where": [
-    "src/then/cities.ts:134"
+    "src/then/cities.ts:135"
    ]
   },
   {
@@ -22940,8 +23033,8 @@
    "en": "Map games",
    "es": "Juegos en el mapa",
    "where": [
-    "src/features.ts:211",
-    "src/features.ts:213",
+    "src/features.ts:214",
+    "src/features.ts:216",
     "src/learn/progress.ts:379",
     "src/play/hop.ts:88",
     "src/play/menu.ts:86"
@@ -23190,8 +23283,8 @@
    "es": "Domina el mundo",
    "where": [
     "src/addons/panel.ts:219",
-    "src/features.ts:148",
     "src/features.ts:151",
+    "src/features.ts:154",
     "src/fill/fill.ts:831",
     "src/learn/learn.ts:580"
    ]
@@ -24439,7 +24532,7 @@
    "en": "Most: about {0} in {1}",
    "es": "Máximo: unos {0} en {1}",
    "where": [
-    "src/then/cities.ts:156"
+    "src/then/cities.ts:157"
    ]
   },
   {
@@ -24549,6 +24642,13 @@
    "where": [
     "src/play/pin.ts:163",
     "src/play/rounds.ts:175"
+   ]
+  },
+  {
+   "en": "Move the line between AD 79 and today",
+   "es": "Mueve la línea entre el 79 d. C. y hoy",
+   "where": [
+    "src/city3d/viewer.ts:119"
    ]
   },
   {
@@ -25645,7 +25745,7 @@
    "en": "New achievement",
    "es": "Nuevo logro",
    "where": [
-    "src/features.ts:269"
+    "src/features.ts:272"
    ]
   },
   {
@@ -26583,7 +26683,7 @@
    "en": "Not built yet",
    "es": "Aún sin construir",
    "where": [
-    "src/then/cities.ts:214"
+    "src/then/cities.ts:215"
    ]
   },
   {
@@ -26604,15 +26704,15 @@
    "en": "Not counted yet: a small town (first count: {0} in {1})",
    "es": "Aún sin contar: un pueblo (primer conteo: {0} en {1})",
    "where": [
-    "src/then/cities.ts:162"
+    "src/then/cities.ts:163"
    ]
   },
   {
    "en": "Not founded yet: it began {0}",
    "es": "Aún no fundada: comenzó {0}",
    "where": [
-    "src/then/cities.ts:174",
-    "src/then/cities.ts:200"
+    "src/then/cities.ts:175",
+    "src/then/cities.ts:201"
    ]
   },
   {
@@ -26640,7 +26740,7 @@
    "en": "Not known: a small town",
    "es": "No se sabe: un pueblo",
    "where": [
-    "src/then/cities.ts:163"
+    "src/then/cities.ts:164"
    ]
   },
   {
@@ -27735,7 +27835,7 @@
    "es": "Tal día como hoy",
    "where": [
     "src/addons/learn.ts:140",
-    "src/features.ts:179",
+    "src/features.ts:182",
     "src/learn/learn.ts:361",
     "src/learn/learn.ts:3113"
    ]
@@ -28929,6 +29029,13 @@
    ]
   },
   {
+   "en": "Part of: {0}",
+   "es": "Parte de: {0}",
+   "where": [
+    "src/city3d/viewer.ts:446"
+   ]
+  },
+  {
    "en": "Partial eclipse of the Moon",
    "es": "Eclipse parcial de Luna",
    "where": [
@@ -29110,14 +29217,14 @@
    "en": "People over time (counts and estimates)",
    "es": "Habitantes a lo largo del tiempo (censos y estimaciones)",
    "where": [
-    "src/then/cities.ts:154"
+    "src/then/cities.ts:155"
    ]
   },
   {
    "en": "People over time (estimates)",
    "es": "Habitantes a lo largo del tiempo (estimaciones)",
    "where": [
-    "src/then/cities.ts:154"
+    "src/then/cities.ts:155"
    ]
   },
   {
@@ -29132,8 +29239,8 @@
    "en": "People then",
    "es": "Habitantes entonces",
    "where": [
-    "src/then/cities.ts:176",
-    "src/then/cities.ts:204"
+    "src/then/cities.ts:177",
+    "src/then/cities.ts:205"
    ]
   },
   {
@@ -30302,6 +30409,13 @@
    ]
   },
   {
+   "en": "Pompeii",
+   "es": "Pompeya",
+   "where": [
+    "src/city3d/cities.ts:28"
+   ]
+  },
+  {
    "en": "Pompeii, AD 79",
    "es": "Pompeya, 79 d. C.",
    "where": [
@@ -30498,6 +30612,13 @@
    ]
   },
   {
+   "en": "Preview",
+   "es": "Avance",
+   "where": [
+    "src/city3d/viewer.ts:130"
+   ]
+  },
+  {
    "en": "Previous",
    "es": "Anterior",
    "where": [
@@ -30648,9 +30769,9 @@
    "en": "Put it on the map",
    "es": "Ponlo en el mapa",
    "where": [
-    "src/features.ts:134",
-    "src/features.ts:167",
-    "src/features.ts:206",
+    "src/features.ts:137",
+    "src/features.ts:170",
+    "src/features.ts:209",
     "src/onmap/onmap.ts:82",
     "src/onmap/onmap.ts:382"
    ]
@@ -30667,7 +30788,7 @@
    "en": "Put it on the map: today",
    "es": "Ponlo en el mapa: hoy",
    "where": [
-    "src/features.ts:208",
+    "src/features.ts:211",
     "src/onmap/onmap.ts:649"
    ]
   },
@@ -31210,8 +31331,8 @@
    "en": "Region of the day",
    "es": "Región del día",
    "where": [
-    "src/features.ts:156",
-    "src/features.ts:196",
+    "src/features.ts:159",
+    "src/features.ts:199",
     "src/fill/fill.ts:490",
     "src/fill/fill.ts:883"
    ]
@@ -31309,42 +31430,42 @@
    "en": "Remind me of Put it on the map’s puzzle",
    "es": "Recuérdame el reto de Ponlo en el mapa",
    "where": [
-    "src/features.ts:207"
+    "src/features.ts:210"
    ]
   },
   {
    "en": "Remind me of the Daily challenge",
    "es": "Recuérdame el Reto del día",
    "where": [
-    "src/features.ts:187"
+    "src/features.ts:190"
    ]
   },
   {
    "en": "Remind me of the country of the day",
    "es": "Recuérdame el país del día",
    "where": [
-    "src/features.ts:202"
+    "src/features.ts:205"
    ]
   },
   {
    "en": "Remind me of the map games’ puzzles",
    "es": "Recuérdame los retos de los juegos en el mapa",
    "where": [
-    "src/features.ts:212"
+    "src/features.ts:215"
    ]
   },
   {
    "en": "Remind me of the region of the day",
    "es": "Recuérdame la región del día",
    "where": [
-    "src/features.ts:197"
+    "src/features.ts:200"
    ]
   },
   {
    "en": "Remind me to practise {0}",
    "es": "Recuérdame practicar {0}",
    "where": [
-    "src/features.ts:192"
+    "src/features.ts:195"
    ]
   },
   {
@@ -31360,7 +31481,7 @@
    "en": "Reminders",
    "es": "Recordatorios",
    "where": [
-    "src/features.ts:184",
+    "src/features.ts:187",
     "src/today/reminders.ts:375"
    ]
   },
@@ -32085,8 +32206,8 @@
    "es": "Ruinas",
    "where": [
     "src/layers/packs/ancient.ts:56",
-    "src/then/cities.ts:129",
-    "src/then/cities.ts:238"
+    "src/then/cities.ts:130",
+    "src/then/cities.ts:240"
    ]
   },
   {
@@ -32100,22 +32221,22 @@
    "en": "Ruins, by {0}",
    "es": "Ruinas, junto a {0}",
    "where": [
-    "src/then/cities.ts:129"
+    "src/then/cities.ts:130"
    ]
   },
   {
    "en": "Ruins: left {0}",
    "es": "Ruinas: abandonada {0}",
    "where": [
-    "src/then/cities.ts:201"
+    "src/then/cities.ts:202"
    ]
   },
   {
    "en": "Ruled by",
    "es": "Gobernada por",
    "where": [
-    "src/then/cities.ts:178",
-    "src/then/cities.ts:206"
+    "src/then/cities.ts:179",
+    "src/then/cities.ts:207"
    ]
   },
   {
@@ -33134,7 +33255,7 @@
    "en": "See it at its height ({0})",
    "es": "Verla en su apogeo ({0})",
    "where": [
-    "src/then/cities.ts:235"
+    "src/then/cities.ts:237"
    ]
   },
   {
@@ -34285,21 +34406,21 @@
    "en": "Six places in {0} to put on the map",
    "es": "Seis lugares de {0} para poner en el mapa",
    "where": [
-    "src/features.ts:208"
+    "src/features.ts:211"
    ]
   },
   {
    "en": "Six places of a country to put on the map, Wordle style",
    "es": "Seis lugares de un país para poner en el mapa, al estilo Wordle",
    "where": [
-    "src/features.ts:134"
+    "src/features.ts:137"
    ]
   },
   {
    "en": "Six places to put on the map",
    "es": "Seis lugares para poner en el mapa",
    "where": [
-    "src/features.ts:208"
+    "src/features.ts:211"
    ]
   },
   {
@@ -34713,7 +34834,7 @@
    "en": "Something from the past that we still use today",
    "es": "Algo del pasado que todavía usamos hoy",
    "where": [
-    "src/features.ts:255"
+    "src/features.ts:258"
    ]
   },
   {
@@ -35271,7 +35392,7 @@
    "en": "Standing then",
    "es": "En pie entonces",
    "where": [
-    "src/then/cities.ts:210"
+    "src/then/cities.ts:211"
    ]
   },
   {
@@ -35548,7 +35669,7 @@
    "en": "Still a city",
    "es": "Todavía una ciudad",
    "where": [
-    "src/then/cities.ts:130"
+    "src/then/cities.ts:131"
    ]
   },
   {
@@ -36051,6 +36172,13 @@
    "where": [
     "src/layers/packs/heritage.ts:630",
     "src/layers/packs/sports.ts:72"
+   ]
+  },
+  {
+   "en": "Survives today",
+   "es": "Se conserva hoy",
+   "where": [
+    "src/city3d/viewer.ts:115"
    ]
   },
   {
@@ -36627,6 +36755,13 @@
    ]
   },
   {
+   "en": "Tap the ground to walk there · drag to look around · tap a building to read about it",
+   "es": "Toca el suelo para caminar hasta allí · arrastra para mirar alrededor · toca un edificio para saber qué era",
+   "where": [
+    "src/city3d/viewer.ts:349"
+   ]
+  },
+  {
    "en": "Tap the largest country left",
    "es": "Toca el país más grande que queda",
    "where": [
@@ -37174,6 +37309,13 @@
    "es": "Los 36 lugares con más especies únicas y amenazadas.",
    "where": [
     "src/layers/packs/fauna.ts:360"
+   ]
+  },
+  {
+   "en": "The 3D view could not be loaded; check the connection and try again.",
+   "es": "No se pudo cargar la vista 3D; revisa la conexión y vuelve a intentarlo.",
+   "where": [
+    "src/city3d/cities.ts:67"
    ]
   },
   {
@@ -39658,6 +39800,13 @@
    ]
   },
   {
+   "en": "The crossroads of Via dell’Abbondanza and Via Stabiana",
+   "es": "El cruce de la Via dell’Abbondanza y la Via Stabiana",
+   "where": [
+    "src/city3d/cities.ts:29"
+   ]
+  },
+  {
    "en": "The crust here is about {0} km thick (CRUST1.0); below it, the Moho and the mantle. The centre is {1} km down.",
    "es": "Aquí la corteza mide unos {0} km (CRUST1.0); debajo, el Moho y el manto. El centro está a {1} km.",
    "where": [
@@ -42033,6 +42182,13 @@
    ]
   },
   {
+   "en": "The town could not be loaded; check the connection and try again.",
+   "es": "No se pudo cargar la ciudad; revisa la conexión y vuelve a intentarlo.",
+   "where": [
+    "src/city3d/viewer.ts:178"
+   ]
+  },
+  {
    "en": "The transistor did a vacuum tube’s job with no heat, no glass and no warming up. A phone chip today holds billions of them.",
    "es": "El transistor hacía el trabajo de una válvula sin calor, sin vidrio y sin tener que calentarse. Hoy un chip de teléfono contiene miles de millones.",
    "where": [
@@ -42489,9 +42645,9 @@
    "es": "Entonces",
    "where": [
     "src/artguide/cards.ts:46",
-    "src/then/cities.ts:174",
-    "src/then/cities.ts:200",
+    "src/then/cities.ts:175",
     "src/then/cities.ts:201",
+    "src/then/cities.ts:202",
     "src/then/machine.ts:508"
    ]
   },
@@ -42696,6 +42852,7 @@
    "en": "This device cannot draw 3D (WebGL 2 is needed).",
    "es": "Este dispositivo no puede dibujar en 3D (hace falta WebGL 2).",
    "where": [
+    "src/city3d/viewer.ts:158",
     "src/ui/terrain3d.ts:178"
    ]
   },
@@ -43308,6 +43465,13 @@
    ]
   },
   {
+   "en": "Time of day",
+   "es": "Hora del día",
+   "where": [
+    "src/city3d/viewer.ts:125"
+   ]
+  },
+  {
    "en": "Time of night",
    "es": "Hora de la noche",
    "where": [
@@ -43525,16 +43689,16 @@
    "where": [
     "src/app/i18n.ts:276",
     "src/app/i18n.ts:344",
-    "src/deeptime/deeptime.ts:128",
-    "src/deeptime/deeptime.ts:328",
-    "src/green/cards.ts:116"
+    "src/city3d/viewer.ts:118",
+    "src/city3d/viewer.ts:123",
+    "src/city3d/viewer.ts:456"
    ]
   },
   {
    "en": "Today in deep time",
    "es": "Hoy en el tiempo profundo",
    "where": [
-    "src/features.ts:247"
+    "src/features.ts:250"
    ]
   },
   {
@@ -43576,7 +43740,7 @@
    "en": "Today {0}",
    "es": "Hoy {0}",
    "where": [
-    "src/then/cities.ts:189"
+    "src/then/cities.ts:190"
    ]
   },
   {
@@ -43653,14 +43817,14 @@
    "en": "Today’s city",
    "es": "Ciudad de hoy",
    "where": [
-    "src/then/cities.ts:189"
+    "src/then/cities.ts:190"
    ]
   },
   {
    "en": "Today’s goal: {0} of {1} answers",
    "es": "Meta de hoy: {0} de {1} respuestas",
    "where": [
-    "src/features.ts:149"
+    "src/features.ts:152"
    ]
   },
   {
@@ -43746,7 +43910,7 @@
    "es": "El cielo de esta noche",
    "where": [
     "src/air/sky.ts:75",
-    "src/features.ts:251",
+    "src/features.ts:254",
     "src/sky/sky.ts:362",
     "src/sky/tonight.ts:114",
     "src/sky/tonight.ts:121"
@@ -44795,7 +44959,7 @@
    "en": "Under a later town",
    "es": "Bajo una ciudad posterior",
    "where": [
-    "src/then/cities.ts:133"
+    "src/then/cities.ts:134"
    ]
   },
   {
@@ -44886,7 +45050,7 @@
    "en": "Under the sea",
    "es": "Bajo el mar",
    "where": [
-    "src/then/cities.ts:132"
+    "src/then/cities.ts:133"
    ]
   },
   {
@@ -44900,7 +45064,7 @@
    "en": "Under the sea, off {0}",
    "es": "Bajo el mar, frente a {0}",
    "where": [
-    "src/then/cities.ts:132"
+    "src/then/cities.ts:133"
    ]
   },
   {
@@ -44928,7 +45092,7 @@
    "en": "Under {0}",
    "es": "Bajo {0}",
    "where": [
-    "src/then/cities.ts:133"
+    "src/then/cities.ts:134"
    ]
   },
   {
@@ -45313,6 +45477,14 @@
    ]
   },
   {
+   "en": "Vesuvius",
+   "es": "Vesubio",
+   "where": [
+    "src/city3d/scenery.ts:82",
+    "src/city3d/scenery.ts:83"
+   ]
+  },
+  {
    "en": "Vesuvius buried a library here in AD 79 and turned its scrolls to charcoal. In 2023 and 2024, X-ray scans and machine learning read whole columns inside a rolled scroll.",
    "es": "El Vesubio sepultó aquí una biblioteca en el 79 d. C. y convirtió sus rollos en carbón. En 2023 y 2024, escáneres de rayos X y el aprendizaje automático permitieron leer columnas enteras dentro de un rollo cerrado.",
    "where": [
@@ -45585,6 +45757,20 @@
     "src/earth/inside.ts:263",
     "src/geology/data.ts:383",
     "src/geology/rocks.ts:218"
+   ]
+  },
+  {
+   "en": "Walk",
+   "es": "Caminar",
+   "where": [
+    "src/city3d/viewer.ts:124"
+   ]
+  },
+  {
+   "en": "Walk through {0}",
+   "es": "Recorrer {0}",
+   "where": [
+    "src/city3d/cities.ts:49"
    ]
   },
   {
@@ -46025,7 +46211,7 @@
    "en": "What happened on this day: events, births and deaths",
    "es": "Lo que pasó un día como hoy: hechos, nacimientos y muertes",
    "where": [
-    "src/features.ts:179"
+    "src/features.ts:182"
    ]
   },
   {
@@ -46768,6 +46954,13 @@
    "es": "Dónde se hizo o se mostró cada uno. Toca uno para ver su ficha y su historia.",
    "where": [
     "src/layers/packs/heritage.ts:495"
+   ]
+  },
+  {
+   "en": "Where exactly its walls and rooms were is reconstructed from other buildings of the time.",
+   "es": "Dónde estaban exactamente sus paredes y habitaciones está reconstruido a partir de otros edificios de la época.",
+   "where": [
+    "src/city3d/viewer.ts:450"
    ]
   },
   {
@@ -49639,6 +49832,13 @@
    ]
   },
   {
+   "en": "a day in October, AD 79",
+   "es": "un día de octubre del 79 d. C.",
+   "where": [
+    "src/city3d/cities.ts:35"
+   ]
+  },
+  {
    "en": "a faint blue glow",
    "es": "un tenue brillo azul",
    "where": [
@@ -49836,7 +50036,7 @@
    "es": "hacia {0}",
    "where": [
     "src/artguide/journeys.ts:119",
-    "src/then/cities.ts:83"
+    "src/then/cities.ts:84"
    ]
   },
   {
@@ -52711,7 +52911,7 @@
    "en": "until {0}",
    "es": "hasta {0}",
    "where": [
-    "src/then/cities.ts:181"
+    "src/then/cities.ts:182"
    ]
   },
   {
@@ -53180,7 +53380,7 @@
    "en": "{0} (the census of {1})",
    "es": "{0} (el censo de {1})",
    "where": [
-    "src/then/cities.ts:165"
+    "src/then/cities.ts:166"
    ]
   },
   {
@@ -53843,6 +54043,15 @@
    ]
   },
   {
+   "en": "{0} in 3D",
+   "es": "{0} en 3D",
+   "where": [
+    "src/city3d/cities.ts:49",
+    "src/city3d/cities.ts:52",
+    "src/city3d/viewer.ts:128"
+   ]
+  },
+  {
    "en": "{0} in a row of {1}",
    "es": "{0} seguidos de {1}",
    "where": [
@@ -53867,7 +54076,7 @@
    "en": "{0} in {1}",
    "es": "{0} en {1}",
    "where": [
-    "src/then/cities.ts:220"
+    "src/then/cities.ts:221"
    ]
   },
   {
@@ -54543,7 +54752,7 @@
    "en": "{0} puzzles today: {1}…",
    "es": "{0} retos hoy: {1}…",
    "where": [
-    "src/features.ts:213"
+    "src/features.ts:216"
    ]
   },
   {
@@ -54748,7 +54957,7 @@
    "en": "{0} to review",
    "es": "{0} por repasar",
    "where": [
-    "src/features.ts:149"
+    "src/features.ts:152"
    ]
   },
   {
@@ -54770,6 +54979,13 @@
    "es": "De {0} a {1} °C; de {2} a {3} GPa; de {4} a {5} g/cm³.",
    "where": [
     "src/earth/inside.ts:196"
+   ]
+  },
+  {
+   "en": "{0} today",
+   "es": "{0} hoy",
+   "where": [
+    "src/city3d/viewer.ts:312"
    ]
   },
   {
@@ -54931,6 +55147,13 @@
    ]
   },
   {
+   "en": "{0} · Roman hour {1} of 12",
+   "es": "{0} · hora romana {1} de 12",
+   "where": [
+    "src/city3d/viewer.ts:300"
+   ]
+  },
+  {
    "en": "{0} · the capital of {1}",
    "es": "{0} · la capital de {1}",
    "where": [
@@ -54984,14 +55207,14 @@
    "en": "{0}, a city still",
    "es": "{0}, todavía una ciudad",
    "where": [
-    "src/then/cities.ts:130"
+    "src/then/cities.ts:131"
    ]
   },
   {
    "en": "{0}, a village or small town",
    "es": "{0}, un pueblo o una pequeña ciudad",
    "where": [
-    "src/then/cities.ts:131"
+    "src/then/cities.ts:132"
    ]
   },
   {
@@ -55006,6 +55229,13 @@
    "es": "{0}, la capital de {1}.",
    "where": [
     "src/master/master.ts:887"
+   ]
+  },
+  {
+   "en": "{0}, {1} and today",
+   "es": "{0}, {1} y hoy",
+   "where": [
+    "src/city3d/viewer.ts:312"
    ]
   },
   {
@@ -55033,14 +55263,14 @@
    "en": "{0}: about {1} people in its urban area",
    "es": "{0}: unos {1} habitantes en su área urbana",
    "where": [
-    "src/then/cities.ts:185"
+    "src/then/cities.ts:186"
    ]
   },
   {
    "en": "{0}: about {1} people in its urban area, {2} times as many",
    "es": "{0}: unos {1} habitantes en su área urbana, {2} veces más",
    "where": [
-    "src/then/cities.ts:184"
+    "src/then/cities.ts:185"
    ]
   },
   {
@@ -55768,6 +55998,13 @@
    "es": "🏔️ Eurasia",
    "where": [
     "src/layers/packs/facts.ts:458"
+   ]
+  },
+  {
+   "en": "🏛️ Walk through it in 3D (preview)",
+   "es": "🏛️ Recórrela en 3D (avance)",
+   "where": [
+    "src/then/cities.ts:236"
    ]
   },
   {

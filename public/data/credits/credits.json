@@ -994,6 +994,21 @@
           },
           "licence": "Cited as a source",
           "url": "https://github.com/divaor/globe"
+        },
+        {
+          "id": "openstreetmap",
+          "name": "OpenStreetMap",
+          "by": "OpenStreetMap contributors",
+          "what": {
+            "en": "Its map of Pompeii’s ruins, wall by wall, from which the 3D town is built.",
+            "es": "Su mapa de las ruinas de Pompeya, muro a muro, con el que se construye la ciudad en 3D.",
+            "pt": "Seu mapa das ruínas de Pompeia, parede por parede, com o qual a cidade em 3D é construída.",
+            "fr": "Sa carte des ruines de Pompéi, mur par mur, d’où est tirée la ville en 3D.",
+            "de": "Seine Karte der Ruinen von Pompeji, Mauer für Mauer, aus der die 3D-Stadt gebaut wird."
+          },
+          "licence": "ODbL 1.0",
+          "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+          "url": "https://www.openstreetmap.org/copyright"
         }
       ]
     },
@@ -1331,11 +1346,11 @@
           "name": "Astronomy Engine",
           "by": "Don Cross",
           "what": {
-            "en": "Works out the coming eclipses, the Moon passing planets and stars, oppositions and the meteor showers’ peaks.",
-            "es": "Calcula los próximos eclipses, la Luna junto a planetas y estrellas, las oposiciones y los máximos de las lluvias de meteoros.",
-            "pt": "Calcula os próximos eclipses, a Lua junto a planetas e estrelas, as oposições e os picos das chuvas de meteoros.",
-            "fr": "Calcule les prochaines éclipses, la Lune près des planètes et des étoiles, les oppositions et les pics des étoiles filantes.",
-            "de": "Berechnet die kommenden Finsternisse, den Mond bei Planeten und Sternen, Oppositionen und die Maxima der Meteorströme."
+            "en": "Works out the coming eclipses, the Moon passing planets and stars, the meteor showers’ peaks and the Sun over Pompeii in AD 79.",
+            "es": "Calcula los próximos eclipses, la Luna junto a planetas y estrellas, los máximos de las lluvias de meteoros y el Sol sobre Pompeya en el 79 d. C.",
+            "pt": "Calcula os próximos eclipses, a Lua junto a planetas e estrelas, os picos das chuvas de meteoros e o Sol sobre Pompeia em 79 d.C.",
+            "fr": "Calcule les prochaines éclipses, la Lune près des planètes et des étoiles, les pics des étoiles filantes et le Soleil sur Pompéi en 79 apr. J.-C.",
+            "de": "Berechnet die kommenden Finsternisse, den Mond bei Planeten und Sternen, die Maxima der Meteorströme und die Sonne über Pompeji im Jahr 79 n. Chr."
           },
           "licence": "MIT",
           "licenceUrl": "https://spdx.org/licenses/MIT.html",
@@ -1370,6 +1385,21 @@
           "licence": "CC0",
           "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
           "url": "https://kamichikoichi.github.io/jigmo/"
+        },
+        {
+          "id": "three",
+          "name": "three.js",
+          "by": "Ricardo Cabello (mrdoob) and the three.js authors",
+          "what": {
+            "en": "Draws the cities of the past in 3D: the buildings, the Sun’s light and shadows, the people in the streets.",
+            "es": "Dibuja las ciudades del pasado en 3D: los edificios, la luz y las sombras del Sol, la gente en las calles.",
+            "pt": "Desenha as cidades do passado em 3D: os edifícios, a luz e as sombras do Sol, as pessoas nas ruas.",
+            "fr": "Dessine les villes du passé en 3D : les bâtiments, la lumière et les ombres du Soleil, les gens dans les rues.",
+            "de": "Zeichnet die Städte der Vergangenheit in 3D: die Gebäude, Licht und Schatten der Sonne, die Menschen auf den Straßen."
+          },
+          "licence": "MIT",
+          "licenceUrl": "https://spdx.org/licenses/MIT.html",
+          "url": "https://threejs.org"
         }
       ]
     }

@@ -323,6 +323,18 @@ A backup made as Atlas Globe still opens.
     next, its height, its size, what it is today and its World Heritage site, with a chart of its people over time and
     See it at its height, which takes the date there. A city still lived in has its height from its past (up to 1800).
     The search finds a city by any of its names.
+  - **Walk through Pompeii in 3D (preview, v0.82.0):** Pompeii's card has **Walk through it in 3D**: the crossroads
+    of Via dell’Abbondanza and Via Stabiana as it was in AD 79 and as its ruins are today, built from OpenStreetMap's
+    map of the ruins, wall by wall. **AD 79** shows the town painted and roofed: shop fronts and food bars along the
+    main streets, with counters, jars, ovens and mills, houses with an atrium and a garden, the Stabian Baths' exercise
+    court, basalt paving with the carts' ruts and stepping stones, and people walking about their day, stopping at
+    shops, in tunics, long dresses, a toga or workers' clothes. **Today** shows the same walls as ruins, with tourists
+    behind their guides; **Compare** splits the screen between the two with a line to drag. The Sun stands where it
+    stood on a day in October AD 79 (astronomy-engine), with a slider for the time of day and the Roman hour; Vesuvius
+    has one peak in AD 79 and Monte Somma beside today's cone. **Fly** over it or **Walk** its streets (tap the ground
+    to go there; walls stop you), and tap a building for what it was and what is left of it. **How sure are we?**
+    colours everything by what survives today, what was excavated and recorded, what is like other buildings of the
+    time and what is imagined (after the London Charter and the Seville Principles).
   - **Today's cities at past dates (v0.69.0):** today's big cities that already existed then appear too, in their
     own colour, with their names of the time (New Amsterdam before 1664, York before 1834, Edo before 1868, Bombay,
     Leningrad): the app's cities of 300,000 people or more and its capitals, each with the year it began as a town
@@ -1588,6 +1600,14 @@ with the years they were built and destroyed, moments of history and what they a
 (`--check-file`) catches years out of order, missing Spanish, a place outside the file's region and a name used twice.
 Each city's Wikidata (CC0) item, matched by its name and place through QLever (`fetch-cities.mjs`), gives its picture
 and its names in Portuguese, French and German.
+**Pompeii in 3D** (v0.82.0, `public/data/city3d/SOURCES.md`): `scripts/data/city3d/pompeii/extract.mjs` keeps what
+OpenStreetMap (© OpenStreetMap contributors, ODbL 1.0) maps around the crossroads (walls, buildings with their
+archaeological addresses, kerbs, streets, gardens; `--fetch` downloads it from the OSM API), and `build.mjs` builds the
+town from it: blocks between the streets, shop fronts cut between the mapped party walls, a use for each (shop, food
+bar, bakery, workshop, door, shrine), two storeys on the main streets, atria and gardens in the big houses, tiled roofs
+over any plan, and the ruins of today at the heights that survive. Every vertex says how sure we are of it. The plan
+(`crossroads.json`, with the texts in five languages from `places.json`) and the gzipped meshes (`crossroads.bin`,
+about 2 MB) are under the ODbL; the viewer (`src/city3d/`, three.js, MIT) is loaded only when the view opens.
 
 **Today's cities at past dates** (`scripts/data/cities/build-modern.mjs` builds `public/data/cities/modern.json`,
 v0.69.0; the format in `scripts/data/cities/modern/README.md`): the cities of `modern-pick.mjs` (the app's cities of
