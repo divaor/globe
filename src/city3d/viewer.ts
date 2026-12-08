@@ -1,0 +1,608 @@
+// A past city in 3D (v0.82.0), first Pompeii's Holconius crossroads: the town as it was in AD 79 and its ruins today,
+// side by side or one at a time, under the Sun of that day. Fly over it or walk its streets; tap a building to read
+// what it was and what is left of it; "How sure are we?" colours everything by what survives, what was excavated and
+// recorded, what is like other buildings of the time and what is imagined.
+// The model is made at build time (scripts/data/city3d) from OpenStreetMap's map of the ruins and rules about Roman
+// houses: data/city3d/<city>/<area>.json (the plan: streets, places, shops) and .bin (the meshes, gzipped).
+import * as THREE from 'three';
+import { MapControls } from 'three/examples/jsm/controls/MapControls.js';
+import { X } from 'lucide';
+import { h, icon, segmented, toggle } from '../ui/dom';
+import { L, lang } from '../app/i18n';
+import { dataUrl } from '../data/store';
+import type { App } from '../app/app';
+import { cityMaterial, sureUniforms, SURE_COLOURS } from './materials';
+import { SunDay } from './sun';
+import { scenery } from './scenery';
+import type { City3DDef } from './cities';
+
+type Lang5 = 'en' | 'es' | 'pt' | 'fr' | 'de';
+export type T5 = Record<Lang5, string>;
+export type XY = [number, number];
+export interface Place { id: string; kind: string; name: T5; own?: string; addr?: string; q?: string; text: T5; today: T5; at: XY; poly?: XY[][] }
+export interface Shop { at: XY; face: number; kind: string; w: number }
+interface MeshIdx { mat: string; layer: 'then' | 'now' | 'both'; n: number; ni: number; pos: number; nrm: number; uv: number; ext: number; idx: number }
+export interface Plan {
+  origin: XY; angle: number; half: number; floor: number;
+  streets: { name: string; cls: string; c: number; f: number; lines: XY[][] }[];
+  crossings: { a: XY; b: XY }[];
+  places: Place[]; kinds: Record<string, { name: T5; text: T5; today: T5 }>;
+  shops: Shop[]; gardens: { kind: string; rings: XY[][] }[]; blocks: XY[][];
+  meshes: MeshIdx[]; bin: string;
+}
+export type Epoch = 'then' | 'now' | 'compare';
+export type View = 'fly' | 'walk';
+/** three.js layers: AD 79 and today. A mesh on both is on both. */
+export const THEN = 1, NOW = 2;
+const GROUND_MATS = new Set(['paving', 'sidewalk', 'stone', 'floor', 'ruinfloor', 'garden', 'marble', 'kerb']);
+export const t5 = (t: T5 | undefined) => (t ? t[lang() as Lang5] ?? t.en : '');
+const EYE = 1.6;
+
+function inRing(p: XY, r: XY[]) {
+  let inside = false;
+  for (let i = 0, j = r.length - 1; i < r.length; j = i++) {
+    const [xi, yi] = r[i], [xj, yj] = r[j];
+    if ((yi > p[1]) !== (yj > p[1]) && p[0] < ((xj - xi) * (p[1] - yi)) / (yj - yi) + xi) inside = !inside;
+  }
+  return inside;
+}
+function ringArea(r: XY[]) { let a = 0; for (let i = 1; i < r.length; i++) a += r[i - 1][0] * r[i][1] - r[i][0] * r[i - 1][1]; return Math.abs(a / 2); }
+function segDist(p: XY, a: XY, b: XY) {
+  const dx = b[0] - a[0], dy = b[1] - a[1], L2 = dx * dx + dy * dy;
+  const t = L2 ? Math.max(0, Math.min(1, ((p[0] - a[0]) * dx + (p[1] - a[1]) * dy) / L2)) : 0;
+  return { d: Math.hypot(p[0] - (a[0] + t * dx), p[1] - (a[1] + t * dy)), q: [a[0] + t * dx, a[1] + t * dy] as XY, dir: Math.atan2(dy, dx) };
+}
+
+/** The bytes of the model: gzipped as stored, unless the server already unzipped them. */
+async function loadBin(url: string): Promise<ArrayBuffer> {
+  const r = await fetch(url);
+  if (!r.ok) throw new Error(`HTTP ${r.status}`);
+  const raw = await r.arrayBuffer();
+  const u8 = new Uint8Array(raw, 0, 2);
+  if (u8[0] !== 0x1f || u8[1] !== 0x8b) return raw;
+  if (typeof DecompressionStream === 'undefined') throw new Error('no DecompressionStream');
+  return new Response(new Blob([raw]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
+}
+
+export class City3DView {
+  /** For tests (scripts/smoke): what the view is showing. */
+  readonly info = {
+    state: 'loading' as 'loading' | 'ready' | 'error', error: '', epoch: 'then' as Epoch, view: 'fly' as View, sure: false, hour: 10.5,
+    meshes: 0, triangles: 0, fps: 0, frames: 0, card: null as string | null, labels: 0, people: 0, split: 0.5, bytes: 0, loadMs: 0,
+  };
+  plan: Plan | null = null;
+  private el: HTMLElement;
+  private canvas: HTMLCanvasElement;
+  private status: HTMLElement;
+  private labelsEl: HTMLElement;
+  private cardEl: HTMLElement;
+  private clockEl: HTMLElement;
+  private hintEl: HTMLElement;
+  private splitEl: HTMLElement;
+  private legendEl: HTMLElement;
+  private titleEl!: HTMLElement;
+  private renderer: THREE.WebGLRenderer | null = null;
+  readonly scene = new THREE.Scene();
+  readonly camera = new THREE.PerspectiveCamera(55, 1, 0.3, 45000);
+  private controls: MapControls | null = null;
+  private sunLight = new THREE.DirectionalLight(0xffffff, 2.4);
+  private hemi = new THREE.HemisphereLight(0xcfe0f5, 0x8a7458, 1.0);
+  private sky: { update: (sunDir: THREE.Vector3, alt: number) => void; mesh: THREE.Mesh } | null = null;
+  private sun: SunDay;
+  private meshes: THREE.Mesh[] = [];
+  private ground: THREE.Mesh[] = [];
+  private labels: { el: HTMLElement; at: THREE.Vector3; far: number; epoch?: 'then' | 'now' }[] = [];
+  private raf = 0;
+  private cleanup: (() => void)[] = [];
+  private closed = false;
+  private walk = { yaw: 0, pitch: -0.05, pos: new THREE.Vector3(), goal: null as THREE.Vector3 | null, keys: new Set<string>(), fly: null as { pos: THREE.Vector3; target: THREE.Vector3 } | null };
+  private ray = new THREE.Raycaster();
+  private last = performance.now();
+  private fpsT = 0; private fpsN = 0;
+  /** Things that move each frame (the people, v0.82.0). */
+  readonly tickers: ((dt: number, t: number) => void)[] = [];
+
+  constructor(private app: App, readonly def: City3DDef, private onClosed: () => void) {
+    this.sun = new SunDay(def.lat, def.lon, ...def.day);
+    this.info.hour = Math.round((this.sun.rise + 3.5) * 4) / 4;
+    this.canvas = h('canvas', { class: 'c3d-canvas' });
+    this.status = h('div', { class: 'c3d-status' }, L('Loading the town…', 'Cargando la ciudad…'));
+    this.labelsEl = h('div', { class: 'c3d-labels' });
+    this.cardEl = h('div', { class: 'c3d-card glass', hidden: true });
+    this.clockEl = h('span', { class: 'c3d-clock' });
+    this.hintEl = h('div', { class: 'muted small c3d-hint' });
+    this.legendEl = h('div', { class: 'c3d-legend', hidden: true },
+      ...[L('Survives today', 'Se conserva hoy'), L('Excavated and recorded', 'Excavado y documentado'), L('Like other buildings of the time', 'Como otros edificios de la época'), L('Imagined', 'Imaginado')]
+        .map((t, i) => h('span', { class: 'c3d-key' }, h('i', { style: { background: SURE_COLOURS[i] } }), t)));
+    const thenLabel = h('span', { class: 'c3d-side c3d-side-l' }, def.then());
+    const nowLabel = h('span', { class: 'c3d-side c3d-side-r' }, L('Today', 'Hoy'));
+    this.splitEl = h('div', { class: 'c3d-split', hidden: true, role: 'slider', 'aria-label': L('Move the line between AD 79 and today', 'Mueve la línea entre el 79 d. C. y hoy'), tabindex: '0' },
+      h('div', { class: 'c3d-split-line' }), h('div', { class: 'c3d-split-knob' }, '⇆'), thenLabel, nowLabel);
+    const close = h('button', { type: 'button', class: 'icon-btn c3d-close', 'aria-label': L('Close the 3D view', 'Cerrar la vista 3D') }, icon(X, 20));
+    close.addEventListener('click', () => this.close());
+    const epochSeg = segmented<Epoch>('then', [{ value: 'then', label: def.then() }, { value: 'now', label: L('Today', 'Hoy') }, { value: 'compare', label: L('Compare', 'Comparar') }], (v) => this.setEpoch(v));
+    const viewSeg = segmented<View>('fly', [{ value: 'fly', label: L('Fly', 'Volar') }, { value: 'walk', label: L('Walk', 'Caminar') }], (v) => this.setView(v));
+    const time = h('input', { type: 'range', class: 'c3d-slider', min: String(Math.floor((this.sun.rise - 0.25) * 4) / 4), max: String(Math.ceil((this.sun.set + 0.25) * 4) / 4), step: '0.05', value: String(this.info.hour), 'aria-label': L('Time of day', 'Hora del día') }) as HTMLInputElement;
+    time.addEventListener('input', () => { this.info.hour = Number(time.value); this.placeSun(); });
+    const sure = toggle(false, (v) => { this.info.sure = v; sureUniforms.uSure.value = v ? 1 : 0; this.legendEl.hidden = !v; }, L('How sure are we?', '¿Qué tan seguros estamos?'));
+    this.el = h('div', { class: 'c3d', role: 'dialog', 'aria-label': L('{0} in 3D', '{0} en 3D', def.name()) }, this.canvas, this.labelsEl, this.splitEl,
+      h('div', { class: 'c3d-head glass' },
+        h('div', { class: 'c3d-title' }, (this.titleEl = h('strong', null, `🏛️ ${def.name()}, ${def.then()}`)), h('span', { class: 'c3d-pre' }, L('Preview', 'Avance')), h('span', { class: 'c3d-area muted small' }, def.area())),
+        close),
+      h('div', { class: 'c3d-bar' }, epochSeg, viewSeg),
+      this.cardEl,
+      h('div', { class: 'c3d-foot glass' },
+        h('label', { class: 'c3d-row' }, h('span', { 'aria-hidden': 'true' }, '☀️'), time, this.clockEl),
+        h('div', { class: 'c3d-row c3d-row2' }, sure), this.legendEl, this.status, this.hintEl));
+    document.documentElement.classList.add('t3d-open', 'c3d-open');
+    this.app.root.append(this.el);
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') { if (!this.cardEl.hidden) this.hideCard(); else this.close(); return; }
+      if ((e.target as HTMLElement)?.closest?.('input,textarea')) return;
+      if (this.info.view === 'walk') this.walk.keys.add(e.key.toLowerCase());
+    };
+    const onKeyUp = (e: KeyboardEvent) => this.walk.keys.delete(e.key.toLowerCase());
+    window.addEventListener('keydown', onKey);
+    window.addEventListener('keyup', onKeyUp);
+    this.cleanup.push(() => { window.removeEventListener('keydown', onKey); window.removeEventListener('keyup', onKeyUp); });
+    this.setHint();
+    void this.start();
+  }
+
+  private async start() {
+    const t0 = performance.now();
+    let renderer: THREE.WebGLRenderer;
+    try {
+      renderer = new THREE.WebGLRenderer({ canvas: this.canvas, antialias: true, powerPreference: 'high-performance' });
+    } catch {
+      return this.fail(L('This device cannot draw 3D (WebGL 2 is needed).', 'Este dispositivo no puede dibujar en 3D (hace falta WebGL 2).'));
+    }
+    this.renderer = renderer;
+    const small = Math.min(screen.width, screen.height) < 600;
+    renderer.setPixelRatio(Math.min(devicePixelRatio || 1, small ? 1.5 : 2));
+    renderer.shadowMap.enabled = true;
+    renderer.shadowMap.type = THREE.PCFShadowMap;
+    renderer.outputColorSpace = THREE.SRGBColorSpace;
+    this.resize();
+    const ro = new ResizeObserver(() => this.resize());
+    ro.observe(this.el);
+    this.cleanup.push(() => ro.disconnect());
+
+    let plan: Plan, buf: ArrayBuffer;
+    try {
+      [plan, buf] = await Promise.all([
+        fetch(dataUrl(`${this.def.file}.json`)).then((r) => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json() as Promise<Plan>; }),
+        loadBin(dataUrl(`${this.def.file}.bin`)),
+      ]);
+    } catch (e) {
+      return this.fail(L('The town could not be loaded; check the connection and try again.', 'No se pudo cargar la ciudad; revisa la conexión y vuelve a intentarlo.'), String(e));
+    }
+    if (this.closed) return;
+    this.plan = plan;
+    this.info.bytes = buf.byteLength;
+
+    // ---- the town
+    const mats = new Map<string, THREE.Material>();
+    for (const m of plan.meshes) {
+      const g = new THREE.BufferGeometry();
+      g.setAttribute('position', new THREE.BufferAttribute(new Int16Array(buf, m.pos, m.n * 3), 3));
+      g.setAttribute('normal', new THREE.InterleavedBufferAttribute(new THREE.InterleavedBuffer(new Int8Array(buf, m.nrm, m.n * 4), 4), 3, 0, true));
+      g.setAttribute('uv', new THREE.BufferAttribute(new Int16Array(buf, m.uv, m.n * 2), 2));
+      g.setAttribute('ext', new THREE.BufferAttribute(new Uint8Array(buf, m.ext, m.n * 4), 4));
+      g.setIndex(new THREE.BufferAttribute(new Uint16Array(buf, m.idx, m.ni), 1));
+      g.computeBoundingSphere();
+      const key = `${m.mat}|${m.layer}`;
+      let mat = mats.get(key);
+      if (!mat) mats.set(key, (mat = cityMaterial(m.mat, m.layer)));
+      const mesh = new THREE.Mesh(g, mat);
+      mesh.scale.setScalar(0.01); // centimetres to metres
+      mesh.matrixAutoUpdate = false; mesh.updateMatrix();
+      mesh.layers.mask = m.layer === 'then' ? 1 << THEN : m.layer === 'now' ? 1 << NOW : (1 << THEN) | (1 << NOW);
+      mesh.castShadow = !GROUND_MATS.has(m.mat) && m.mat !== 'water' && m.mat !== 'plinth';
+      mesh.receiveShadow = true;
+      mesh.userData.mat = m.mat;
+      this.scene.add(mesh);
+      this.meshes.push(mesh);
+      if (GROUND_MATS.has(m.mat)) this.ground.push(mesh);
+      this.info.triangles += m.ni / 3;
+    }
+    this.info.meshes = this.meshes.length;
+
+    // ---- the light, the sky and the land around
+    this.sunLight.layers.enableAll();
+    this.hemi.layers.enableAll();
+    this.sunLight.castShadow = true;
+    const sz = small ? 1024 : 2048;
+    this.sunLight.shadow.mapSize.set(sz, sz);
+    const sc = this.sunLight.shadow.camera;
+    const R = plan.half * 1.45;
+    sc.left = -R; sc.right = R; sc.top = R; sc.bottom = -R; sc.near = 1; sc.far = 900;
+    this.sunLight.shadow.bias = -0.0004;
+    this.sunLight.shadow.normalBias = 0.04;
+    this.scene.add(this.sunLight, this.sunLight.target, this.hemi);
+    const land = scenery(this.def.id, plan);
+    this.sky = land.sky;
+    this.scene.add(...land.objects);
+    this.scene.fog = land.fog;
+    for (const l of land.labels) this.addLabel(l.text, l.at, l.far, l.epoch);
+
+    // ---- names on the map: the two main streets, the known buildings
+    for (const s of plan.streets) {
+      if (s.cls !== 'main') continue;
+      const line = s.lines.reduce((a, b) => (b.length > a.length ? b : a));
+      // About 35 m from the crossing, clear of the crossroads.
+      let best: XY = line[0], bd = Infinity;
+      for (const p of line) { const d = Math.abs(Math.hypot(p[0], p[1]) - 35); if (d < bd) { bd = d; best = p; } }
+      this.addLabel(s.name, new THREE.Vector3(best[0], 1.5, -best[1]), 320);
+    }
+    // Only the places with their own name and story (not "Shop (VIII.4.19)").
+    for (const p of plan.places) if (p.addr && !p.name.en.includes('(')) this.addLabel(t5(p.name), new THREE.Vector3(p.at[0], p.poly ? 10 : 3.5, -p.at[1]), 260);
+
+    // ---- the camera: from the south-east, looking up the street towards Vesuvius
+    const controls = new MapControls(this.camera, this.canvas);
+    controls.enableDamping = true;
+    controls.dampingFactor = 0.08;
+    controls.screenSpacePanning = false;
+    controls.maxPolarAngle = THREE.MathUtils.degToRad(84);
+    controls.minDistance = 6;
+    controls.maxDistance = 420;
+    controls.zoomToCursor = true;
+    controls.addEventListener('change', () => {
+      const t = controls.target, lim = plan.half + 20;
+      t.x = Math.max(-lim, Math.min(lim, t.x)); t.z = Math.max(-lim, Math.min(lim, t.z)); t.y = 0;
+    });
+    this.controls = controls;
+    this.camera.position.set(78, 42, 122);
+    controls.target.set(0, 0, 0);
+    controls.update();
+
+    this.bindPointer();
+    this.placeSun();
+    this.info.loadMs = Math.round(performance.now() - t0);
+    this.info.state = 'ready';
+    this.status.textContent = '';
+    const people = await import('./people').catch(() => null);
+    if (people && !this.closed) people.addPeople(this);
+    this.loop();
+  }
+
+  private fail(msg: string, err = '') {
+    this.info.state = 'error';
+    this.info.error = err || msg;
+    this.status.textContent = msg;
+  }
+
+  private resize() {
+    const r = this.renderer;
+    if (!r) return;
+    const w = this.el.clientWidth || innerWidth, hgt = this.el.clientHeight || innerHeight;
+    r.setSize(w, hgt, false);
+    this.camera.aspect = w / Math.max(1, hgt);
+    this.camera.updateProjectionMatrix();
+  }
+
+  /** The Sun at the slider's hour: its direction, its colour (warmer when low), the sky's colours. */
+  private placeSun() {
+    const { alt, az } = this.sun.at(this.info.hour);
+    const a = THREE.MathUtils.degToRad(alt), z = THREE.MathUtils.degToRad(az);
+    const dir = new THREE.Vector3(Math.sin(z) * Math.cos(a), Math.sin(a), -Math.cos(z) * Math.cos(a));
+    const up = Math.max(0, Math.min(1, (alt + 2) / 14));
+    const warm = Math.max(0, Math.min(1, alt / 30));
+    this.sunLight.color.setRGB(1, 0.6 + 0.36 * warm, 0.38 + 0.52 * warm, THREE.SRGBColorSpace);
+    this.sunLight.intensity = 2.5 * up;
+    this.hemi.intensity = 0.35 + 0.75 * Math.max(0, Math.min(1, (alt + 6) / 20));
+    this.sunLight.position.copy(dir).multiplyScalar(400);
+    this.sunLight.target.position.set(0, 0, 0);
+    this.sky?.update(dir, alt);
+    const hh = Math.floor(this.info.hour), mm = Math.round((this.info.hour - hh) * 60);
+    const clock = `${hh}:${String(mm === 60 ? 0 : mm).padStart(2, '0')}`;
+    const rh = this.sun.romanHour(this.info.hour);
+    this.clockEl.textContent = rh ? L('{0} · Roman hour {1} of 12', '{0} · hora romana {1} de 12', clock, rh) : clock;
+    this.clockEl.title = this.def.dayName();
+  }
+
+  private addLabel(text: string, at: THREE.Vector3, far: number, epoch?: 'then' | 'now') {
+    const el = h('div', { class: 'c3d-label' }, text);
+    this.labelsEl.append(el);
+    this.labels.push({ el, at, far, epoch });
+  }
+
+  setEpoch(e: Epoch) {
+    this.info.epoch = e;
+    this.titleEl.textContent = `🏛️ ${e === 'now' ? L('{0} today', '{0} hoy', this.def.name()) : e === 'compare' ? L('{0}, {1} and today', '{0}, {1} y hoy', this.def.name(), this.def.then()) : `${this.def.name()}, ${this.def.then()}`}`;
+    this.splitEl.hidden = e !== 'compare';
+    this.hideCard();
+  }
+
+  setView(v: View) {
+    if (v === this.info.view) return;
+    this.info.view = v;
+    this.hideCard();
+    const c = this.controls!;
+    if (v === 'walk') {
+      this.walk.fly = { pos: this.camera.position.clone(), target: c.target.clone() };
+      c.enabled = false;
+      // Start on the street nearest to the middle of the screen (not at its very end), looking along its longer part.
+      const p: XY = [c.target.x, -c.target.z];
+      let best = { d: Infinity, line: null as XY[] | null, s: 0 };
+      for (const st of this.plan?.streets ?? []) for (const l of st.lines) {
+        let acc = 0;
+        for (let i = 1; i < l.length; i++) {
+          const r = segDist(p, l[i - 1], l[i]), L_ = Math.hypot(l[i][0] - l[i - 1][0], l[i][1] - l[i - 1][1]);
+          if (r.d < best.d) best = { d: r.d, line: l, s: acc + Math.hypot(r.q[0] - l[i - 1][0], r.q[1] - l[i - 1][1]) };
+          acc += L_;
+        }
+      }
+      const line = best.line ?? [[0, 0], [1, 0]] as XY[];
+      const cum = [0];
+      for (let i = 1; i < line.length; i++) cum.push(cum[i - 1] + Math.hypot(line[i][0] - line[i - 1][0], line[i][1] - line[i - 1][1]));
+      const total = cum[cum.length - 1];
+      const s0 = total > 14 ? Math.max(6, Math.min(total - 6, best.s)) : total / 2;
+      const along = (s: number) => {
+        let i = 1;
+        while (i < line.length - 1 && cum[i] < s) i++;
+        const a = line[i - 1], b = line[i], t = (s - cum[i - 1]) / ((cum[i] - cum[i - 1]) || 1);
+        return { x: a[0] + (b[0] - a[0]) * t, y: a[1] + (b[1] - a[1]) * t, dir: Math.atan2(b[1] - a[1], b[0] - a[0]) };
+      };
+      const q = along(s0), forward = total - s0 >= s0;
+      this.walk.pos.set(q.x, 0, -q.y);
+      // Plan direction (x east, y north) to the camera's yaw (0 looks north, along -z; turning left is positive).
+      const dir = forward ? q.dir : q.dir + Math.PI;
+      this.walk.yaw = dir - Math.PI / 2;
+      this.walk.pitch = -0.04;
+      this.walk.goal = null;
+      this.camera.fov = 68;
+    } else {
+      c.enabled = true;
+      if (this.walk.fly) { this.camera.position.copy(this.walk.fly.pos); c.target.copy(this.walk.fly.target); }
+      this.camera.fov = 55;
+      this.camera.up.set(0, 1, 0);
+      c.update();
+    }
+    this.camera.updateProjectionMatrix();
+    this.setHint();
+  }
+
+  private setHint() {
+    this.hintEl.textContent = this.info.view === 'walk'
+      ? L('Tap the ground to walk there · drag to look around · tap a building to read about it', 'Toca el suelo para caminar hasta allí · arrastra para mirar alrededor · toca un edificio para saber qué era')
+      : L('Drag to move · two fingers or right-drag to turn · pinch or scroll to zoom · tap a building to read about it', 'Arrastra para moverte · dos dedos o arrastre derecho para girar · pellizca o usa la rueda para acercar · toca un edificio para saber qué era');
+  }
+
+  /** The layers the camera shows: at x (CSS pixels) in Compare, the side x is on. */
+  private epochAt(x: number): 'then' | 'now' {
+    if (this.info.epoch !== 'compare') return this.info.epoch;
+    return x < this.canvas.clientWidth * this.info.split ? 'then' : 'now';
+  }
+
+  private bindPointer() {
+    const cv = this.canvas;
+    let down: { x: number; y: number; t: number; yaw: number; pitch: number; id: number } | null = null;
+    const onDown = (e: PointerEvent) => {
+      if (down && e.pointerId !== down.id) { down = null; return; } // a second finger: a pinch, not a tap
+      down = { x: e.clientX, y: e.clientY, t: performance.now(), yaw: this.walk.yaw, pitch: this.walk.pitch, id: e.pointerId };
+      if (this.info.view === 'walk') cv.setPointerCapture(e.pointerId);
+    };
+    const onMove = (e: PointerEvent) => {
+      if (!down || e.pointerId !== down.id || this.info.view !== 'walk') return;
+      const k = 3.2 / Math.max(300, cv.clientHeight);
+      this.walk.yaw = down.yaw + (e.clientX - down.x) * k;
+      this.walk.pitch = Math.max(-1.2, Math.min(1.2, down.pitch + (e.clientY - down.y) * k));
+    };
+    const onUp = (e: PointerEvent) => {
+      if (!down || e.pointerId !== down.id) return;
+      const moved = Math.hypot(e.clientX - down.x, e.clientY - down.y), dt = performance.now() - down.t;
+      down = null;
+      if (moved < 8 && dt < 500) this.tap(e.clientX, e.clientY);
+    };
+    cv.addEventListener('pointerdown', onDown);
+    cv.addEventListener('pointermove', onMove);
+    cv.addEventListener('pointerup', onUp);
+    cv.addEventListener('pointercancel', () => { down = null; });
+    // The line between AD 79 and today: drag it (or the arrow keys).
+    const sp = this.splitEl;
+    let dragging = false;
+    const setSplit = (x: number) => { this.info.split = Math.max(0.04, Math.min(0.96, x / Math.max(1, this.el.clientWidth))); this.placeSplit(); };
+    sp.addEventListener('pointerdown', (e) => { dragging = true; sp.setPointerCapture(e.pointerId); e.stopPropagation(); });
+    sp.addEventListener('pointermove', (e) => { if (dragging) setSplit(e.clientX - this.el.getBoundingClientRect().left); });
+    sp.addEventListener('pointerup', () => { dragging = false; });
+    sp.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { this.info.split = Math.max(0.04, Math.min(0.96, this.info.split + (e.key === 'ArrowLeft' ? -0.05 : 0.05))); this.placeSplit(); e.preventDefault(); }
+    });
+    this.placeSplit();
+  }
+
+  private placeSplit() {
+    this.splitEl.style.left = `${this.info.split * 100}%`;
+    this.splitEl.setAttribute('aria-valuenow', String(Math.round(this.info.split * 100)));
+  }
+
+  /** What is under a point of the screen, in the layers shown there. */
+  private hit(x: number, y: number, only?: THREE.Object3D[]) {
+    const r = this.canvas.getBoundingClientRect();
+    const ndc = new THREE.Vector2(((x - r.left) / r.width) * 2 - 1, -((y - r.top) / r.height) * 2 + 1);
+    this.ray.setFromCamera(ndc, this.camera);
+    this.ray.layers.set(this.epochAt(x - r.left) === 'then' ? THEN : NOW);
+    this.ray.far = 2000;
+    return this.ray.intersectObjects(only ?? this.meshes, false)[0] ?? null;
+  }
+
+  private tap(x: number, y: number) {
+    const hit = this.hit(x, y);
+    if (!hit) { this.hideCard(); return; }
+    const mat = (hit.object as THREE.Mesh).userData.mat as string;
+    const n = hit.face ? hit.face.normal.clone().transformDirection(hit.object.matrixWorld) : new THREE.Vector3(0, 1, 0);
+    if (this.info.view === 'walk' && GROUND_MATS.has(mat) && n.y > 0.7 && mat !== 'kerb') {
+      this.walk.goal = hit.point.clone();
+      this.hideCard();
+      return;
+    }
+    // A wall's face: the building is on the far side of it.
+    const p: XY = [hit.point.x - n.x * 0.3, -(hit.point.z - n.z * 0.3)];
+    this.showCard(p, this.epochAt(x - this.canvas.getBoundingClientRect().left));
+  }
+
+  /** The card of what is at a plan point: a known place (a house, the baths, a bakery), else the shop or workshop
+   * whose front it is, else the house it belongs to. */
+  showCard(p: XY, epoch: 'then' | 'now') {
+    const plan = this.plan;
+    if (!plan) return;
+    let place: Place | null = null, area = Infinity;
+    for (const pl of plan.places) {
+      if (!pl.poly) continue;
+      for (const r of pl.poly) if (inRing(p, r)) { const a = ringArea(r); if (a < area) { area = a; place = pl; } }
+    }
+    let shop: Shop | null = null, sd = 3.4;
+    for (const s of plan.shops) { const d = Math.hypot(s.at[0] - p[0], s.at[1] - p[1]); if (d < sd) { sd = d; shop = s; } }
+    let name: string, kindName = '', text: string, today: string, own = '', addr = '';
+    if (place && (place.kind !== 'house' || !shop)) {
+      name = t5(place.name); text = t5(place.text); today = t5(place.today); own = place.own ?? ''; addr = place.addr ?? '';
+      const k = plan.kinds[place.kind];
+      if (k && t5(k.name) !== name && !name.startsWith(t5(k.name))) kindName = t5(k.name);
+    } else if (shop && plan.kinds[shop.kind]) {
+      const k = plan.kinds[shop.kind];
+      name = t5(k.name); text = t5(k.text); today = t5(k.today);
+      if (place) kindName = L('Part of: {0}', 'Parte de: {0}', t5(place.name));
+    } else { this.hideCard(); return; }
+    const sureNote = place?.id.startsWith('w') && place.poly
+      ? L('Its outline is from the excavations, as OpenStreetMap maps them; the rooms, roofs and upper floors are reconstructed.', 'Su contorno viene de las excavaciones, tal como las recoge OpenStreetMap; las habitaciones, los tejados y los pisos altos están reconstruidos.')
+      : L('Where exactly its walls and rooms were is reconstructed from other buildings of the time.', 'Dónde estaban exactamente sus paredes y habitaciones está reconstruido a partir de otros edificios de la época.');
+    const x = h('button', { type: 'button', class: 'icon-btn c3d-card-x', 'aria-label': L('Close', 'Cerrar') }, icon(X, 18));
+    x.addEventListener('click', () => this.hideCard());
+    this.cardEl.replaceChildren(
+      h('div', { class: 'c3d-card-head' }, h('div', null, h('h3', null, name), own || addr ? h('div', { class: 'muted small' }, [own, addr].filter(Boolean).join(' · ')) : null, kindName ? h('div', { class: 'muted small' }, kindName) : null), x),
+      h('p', { class: epoch === 'then' ? 'c3d-now' : '' }, h('strong', null, `${this.def.then()}: `), text),
+      h('p', { class: epoch === 'now' ? 'c3d-now' : '' }, h('strong', null, `${L('Today', 'Hoy')}: `), today),
+      h('p', { class: 'muted small' }, sureNote));
+    this.cardEl.hidden = false;
+    this.info.card = name;
+  }
+
+  hideCard() { this.cardEl.hidden = true; this.info.card = null; }
+
+  /** The ground's height under a point (in the layers of `epoch`), or null off the model. */
+  groundAt(x: number, z: number, epoch: 'then' | 'now'): number | null {
+    this.ray.set(new THREE.Vector3(x, 12, z), new THREE.Vector3(0, -1, 0));
+    this.ray.layers.set(epoch === 'then' ? THEN : NOW);
+    this.ray.far = 30;
+    const g = this.ray.intersectObjects(this.ground, false)[0];
+    return g ? g.point.y : null;
+  }
+
+  private stepWalk(dt: number) {
+    const w = this.walk, epoch = this.info.epoch === 'now' ? 'now' : 'then';
+    const fwd = new THREE.Vector3(-Math.sin(w.yaw), 0, -Math.cos(w.yaw)), right = new THREE.Vector3(-fwd.z, 0, fwd.x);
+    const move = new THREE.Vector3();
+    const k = w.keys;
+    if (k.has('w') || k.has('arrowup')) move.add(fwd);
+    if (k.has('s') || k.has('arrowdown')) move.sub(fwd);
+    if (k.has('a')) move.sub(right);
+    if (k.has('d')) move.add(right);
+    if (k.has('arrowleft')) w.yaw += dt * 1.6;
+    if (k.has('arrowright')) w.yaw -= dt * 1.6;
+    const speed = 3.2;
+    if (move.lengthSq() > 0) { w.goal = null; move.normalize().multiplyScalar(speed * dt); }
+    else if (w.goal) {
+      const d = new THREE.Vector3(w.goal.x - w.pos.x, 0, w.goal.z - w.pos.z);
+      const L_ = d.length();
+      if (L_ < 0.15) w.goal = null;
+      else {
+        move.copy(d).multiplyScalar(Math.min(1, (speed * dt) / L_));
+        // Turn gently towards where we are going.
+        const want = Math.atan2(-d.x, -d.z);
+        let dy = want - w.yaw; dy = Math.atan2(Math.sin(dy), Math.cos(dy));
+        w.yaw += dy * Math.min(1, dt * 3);
+      }
+    }
+    if (move.lengthSq() > 0) {
+      // Walls stop us: a ray at knee height in the direction of the step.
+      const L_ = move.length();
+      this.ray.set(new THREE.Vector3(w.pos.x, w.pos.y + 0.6, w.pos.z), move.clone().normalize());
+      this.ray.layers.set(epoch === 'then' ? THEN : NOW);
+      this.ray.far = L_ + 0.35;
+      const block = this.ray.intersectObjects(this.meshes.filter((m) => !GROUND_MATS.has(m.userData.mat as string)), false)[0];
+      if (block) w.goal = null;
+      else {
+        const nx = w.pos.x + move.x, nz = w.pos.z + move.z;
+        const g = this.groundAt(nx, nz, epoch);
+        if (g !== null && g - w.pos.y < 0.45) w.pos.set(nx, g, nz);
+        else w.goal = null;
+      }
+    } else {
+      const g = this.groundAt(w.pos.x, w.pos.z, epoch);
+      if (g !== null) w.pos.y = g;
+    }
+    this.camera.position.set(w.pos.x, w.pos.y + EYE, w.pos.z);
+    this.camera.rotation.set(w.pitch, w.yaw, 0, 'YXZ');
+  }
+
+  private placeLabels() {
+    const W = this.el.clientWidth, H = this.el.clientHeight;
+    const v = new THREE.Vector3();
+    let n = 0;
+    for (const l of this.labels) {
+      v.copy(l.at);
+      const d = v.distanceTo(this.camera.position);
+      const shown = (!l.epoch || this.info.epoch === 'compare' || l.epoch === this.info.epoch) && d < (this.info.view === 'walk' ? Math.min(l.far, 90) : l.far);
+      v.project(this.camera);
+      const vis = shown && v.z < 1 && Math.abs(v.x) < 1.1 && Math.abs(v.y) < 1.1;
+      l.el.style.display = vis ? '' : 'none';
+      if (!vis) continue;
+      n++;
+      l.el.style.transform = `translate(${((v.x + 1) / 2) * W}px, ${((1 - v.y) / 2) * H}px)`;
+    }
+    this.info.labels = n;
+  }
+
+  private loop = () => {
+    if (this.closed) return;
+    this.raf = requestAnimationFrame(this.loop);
+    if (document.hidden || !this.renderer) return;
+    const now = performance.now();
+    const dt = Math.min(0.1, (now - this.last) / 1000);
+    this.last = now;
+    if (this.info.view === 'walk') this.stepWalk(dt);
+    else this.controls?.update();
+    for (const f of this.tickers) f(dt, now / 1000);
+    this.sky?.mesh.position.copy(this.camera.position);
+    const r = this.renderer;
+    const W = this.el.clientWidth, H = this.el.clientHeight;
+    if (this.info.epoch === 'compare') {
+      const sx = Math.round(W * this.info.split);
+      r.setScissorTest(true);
+      this.camera.layers.set(THEN);
+      r.setScissor(0, 0, sx, H); r.setViewport(0, 0, W, H); r.render(this.scene, this.camera);
+      this.camera.layers.set(NOW);
+      r.setScissor(sx, 0, W - sx, H); r.render(this.scene, this.camera);
+      r.setScissorTest(false);
+    } else {
+      this.camera.layers.set(this.info.epoch === 'then' ? THEN : NOW);
+      r.render(this.scene, this.camera);
+    }
+    this.placeLabels();
+    this.info.frames++;
+    this.fpsN++; this.fpsT += dt;
+    if (this.fpsT >= 1) { this.info.fps = Math.round(this.fpsN / this.fpsT); this.fpsN = 0; this.fpsT = 0; }
+  };
+
+  close() {
+    if (this.closed) return;
+    this.closed = true;
+    cancelAnimationFrame(this.raf);
+    for (const f of this.cleanup) f();
+    this.controls?.dispose();
+    const mats = new Set<THREE.Material>();
+    this.scene.traverse((o) => {
+      const m = o as THREE.Mesh;
+      if (m.geometry) m.geometry.dispose();
+      if (m.material) for (const x of Array.isArray(m.material) ? m.material : [m.material]) mats.add(x);
+    });
+    for (const m of mats) m.dispose();
+    this.sunLight.shadow.map?.dispose();
+    this.renderer?.dispose();
+    this.renderer?.forceContextLoss();
+    this.el.remove();
+    document.documentElement.classList.remove('t3d-open', 'c3d-open');
+    this.onClosed();
+  }
+}

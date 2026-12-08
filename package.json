@@ -1,7 +1,7 @@
 {
   "name": "globe",
   "private": true,
-  "version": "0.81.0",
+  "version": "0.82.0",
   "description": "Atlas Globe: a detailed, colorful, installable world globe with many map filters, projections, a political timeline and a Pangea animation.",
   "type": "module",
   "license": "GPL-3.0-or-later",
@@ -77,6 +77,7 @@
     "d3-interpolate": "^3.0.2",
     "d3-scale-chromatic": "^3.1.1",
     "lucide": "^1.68.0",
+    "three": "^0.187.0",
     "topojson-client": "^3.1.0"
   },
   "devDependencies": {
@@ -89,6 +90,7 @@
     "@types/d3-interpolate": "^3.0.4",
     "@types/d3-scale-chromatic": "^3.1.0",
     "@types/geojson": "^7946.0.16",
+    "@types/three": "^0.187.0",
     "@types/topojson-client": "^3.1.5",
     "@types/topojson-specification": "^1.0.5",
     "flag-icons": "^7.6.0",

@@ -1,0 +1,310 @@
+{
+ "about": "Texts for the places of the Pompeii crossroads in 3D (v0.82.0), by kind and by address, in English, Spanish, Portuguese, French and German; read by scripts/data/city3d/pompeii/build.mjs.",
+ "kinds": {
+  "shop": {
+   "name": {
+    "en": "Shop",
+    "es": "Tienda",
+    "pt": "Loja",
+    "fr": "Boutique",
+    "de": "Laden"
+   },
+   "text": {
+    "en": "A shop (taberna) opening onto the street: one room behind a wide doorway that was closed at night with wooden boards, often with a counter, and sometimes with a mezzanine where the shopkeeper lived.",
+    "es": "Una tienda (taberna) abierta a la calle: un cuarto tras una puerta ancha que de noche se cerraba con tablas de madera, a menudo con un mostrador y a veces con un altillo donde vivía el tendero.",
+    "pt": "Uma loja (taberna) aberta para a rua: um cômodo atrás de uma porta larga que à noite se fechava com tábuas de madeira, muitas vezes com um balcão e às vezes com um mezanino onde o lojista morava.",
+    "fr": "Une boutique (taberna) ouverte sur la rue : une pièce derrière une large baie qu’on fermait la nuit avec des planches de bois, souvent avec un comptoir et parfois une mezzanine où logeait le commerçant.",
+    "de": "Ein Laden (Taberna) zur Straße hin: ein Raum hinter einer breiten Öffnung, die nachts mit Holzbrettern verschlossen wurde, oft mit einer Theke und manchmal mit einem Zwischengeschoss, in dem der Ladeninhaber wohnte."
+   },
+   "today": {
+    "en": "The walls survive, and often the threshold with the groove the boards slid in.",
+    "es": "Se conservan los muros y a menudo el umbral con la ranura por donde corrían las tablas.",
+    "pt": "Restam as paredes e muitas vezes a soleira com a ranhura por onde corriam as tábuas.",
+    "fr": "Les murs sont conservés, et souvent le seuil avec la rainure où glissaient les planches.",
+    "de": "Die Mauern sind erhalten, oft auch die Schwelle mit der Rille, in der die Bretter liefen."
+   }
+  },
+  "bar": {
+   "name": {
+    "en": "Food bar",
+    "es": "Bar de comidas",
+    "pt": "Bar de comidas",
+    "fr": "Buvette",
+    "de": "Garküche"
+   },
+   "text": {
+    "en": "A food bar (thermopolium): a masonry counter facing the street, with big jars set into it for food and drink. Many people in Pompeii had no kitchen at home and bought hot food and wine at bars like this one.",
+    "es": "Un bar de comidas (thermopolium): un mostrador de obra frente a la calle, con grandes tinajas empotradas para la comida y la bebida. Mucha gente en Pompeya no tenía cocina en casa y compraba comida caliente y vino en bares como este.",
+    "pt": "Um bar de comidas (thermopolium): um balcão de alvenaria voltado para a rua, com grandes jarros embutidos para comida e bebida. Muita gente em Pompeia não tinha cozinha em casa e comprava comida quente e vinho em bares como este.",
+    "fr": "Une buvette (thermopolium) : un comptoir maçonné face à la rue, avec de grandes jarres encastrées pour la nourriture et la boisson. Beaucoup d’habitants de Pompéi n’avaient pas de cuisine chez eux et achetaient des plats chauds et du vin dans des buvettes comme celle-ci.",
+    "de": "Eine Garküche (Thermopolium): eine gemauerte Theke zur Straße hin, mit eingelassenen großen Krügen für Essen und Getränke. Viele Menschen in Pompeji hatten zu Hause keine Küche und kauften warmes Essen und Wein an Theken wie dieser."
+   },
+   "today": {
+    "en": "Counters like this, with their jars, are still in place all over Pompeii.",
+    "es": "Mostradores como este, con sus tinajas, siguen en su sitio por toda Pompeya.",
+    "pt": "Balcões como este, com seus jarros, continuam no lugar por toda Pompeia.",
+    "fr": "Des comptoirs comme celui-ci, avec leurs jarres, sont encore en place partout à Pompéi.",
+    "de": "Theken wie diese stehen mit ihren Krügen noch überall in Pompeji."
+   }
+  },
+  "bakery": {
+   "name": {
+    "en": "Bakery",
+    "es": "Panadería",
+    "pt": "Padaria",
+    "fr": "Boulangerie",
+    "de": "Bäckerei"
+   },
+   "text": {
+    "en": "A bakery (pistrinum) that ground its own flour: donkeys turned the hourglass-shaped lava mills, and the bread was baked in a domed oven. The loaves were round and scored into eight wedges.",
+    "es": "Una panadería (pistrinum) que molía su propia harina: los burros hacían girar los molinos de lava en forma de reloj de arena y el pan se cocía en un horno de cúpula. Las hogazas eran redondas y se marcaban en ocho porciones.",
+    "pt": "Uma padaria (pistrinum) que moía a própria farinha: burros giravam os moinhos de lava em forma de ampulheta, e o pão era assado num forno de cúpula. Os pães eram redondos e marcados em oito fatias.",
+    "fr": "Une boulangerie (pistrinum) qui moulait sa propre farine : des ânes faisaient tourner les meules de lave en forme de sablier, et le pain cuisait dans un four en coupole. Les miches étaient rondes et marquées de huit parts.",
+    "de": "Eine Bäckerei (Pistrinum), die ihr Mehl selbst mahlte: Esel drehten die sanduhrförmigen Mühlen aus Lava, und das Brot wurde in einem Kuppelofen gebacken. Die Brote waren rund und in acht Stücke eingekerbt."
+   },
+   "today": {
+    "en": "In many of Pompeii’s bakeries the mills and the oven still stand where they were.",
+    "es": "En muchas panaderías de Pompeya los molinos y el horno siguen donde estaban.",
+    "pt": "Em muitas padarias de Pompeia os moinhos e o forno continuam onde estavam.",
+    "fr": "Dans beaucoup de boulangeries de Pompéi, les meules et le four sont toujours à leur place.",
+    "de": "In vielen Bäckereien Pompejis stehen Mühlen und Ofen noch an ihrem Platz."
+   }
+  },
+  "fullery": {
+   "name": {
+    "en": "Fullery",
+    "es": "Lavandería",
+    "pt": "Lavanderia",
+    "fr": "Foulonnerie",
+    "de": "Walkerei"
+   },
+   "text": {
+    "en": "A fullery (fullonica) cleaned and finished woollen cloth. Workers trod the cloth in tubs of water mixed with urine, collected from passers-by in jars, then rinsed, brushed and pressed it.",
+    "es": "Una lavandería (fullonica) lavaba y acababa los paños de lana. Los operarios pisaban la tela en tinas de agua mezclada con orina, que se recogía en vasijas de los transeúntes, y luego la enjuagaban, la cepillaban y la prensaban.",
+    "pt": "Uma lavanderia (fullonica) lavava e dava acabamento aos tecidos de lã. Os trabalhadores pisavam o pano em tinas de água misturada com urina, recolhida dos passantes em jarros, e depois o enxaguavam, escovavam e prensavam.",
+    "fr": "Une foulonnerie (fullonica) nettoyait et apprêtait les draps de laine. Les ouvriers foulaient le tissu aux pieds dans des cuves d’eau mêlée d’urine, recueillie auprès des passants dans des jarres, puis le rinçaient, le brossaient et le pressaient.",
+    "de": "Eine Walkerei (Fullonica) reinigte und veredelte Wollstoffe. Die Arbeiter traten den Stoff in Bottichen mit Wasser und Urin, den man in Krügen bei Passanten sammelte, und spülten, bürsteten und pressten ihn dann."
+   },
+   "today": {
+    "en": "The tubs and basins of Pompeii’s fulleries survive.",
+    "es": "Se conservan las tinas y los estanques de las lavanderías de Pompeya.",
+    "pt": "As tinas e os tanques das lavanderias de Pompeia sobreviveram.",
+    "fr": "Les cuves et les bassins des foulonneries de Pompéi sont conservés.",
+    "de": "Die Bottiche und Becken der Walkereien Pompejis sind erhalten."
+   }
+  },
+  "house": {
+   "name": {
+    "en": "House",
+    "es": "Casa",
+    "pt": "Casa",
+    "fr": "Maison",
+    "de": "Haus"
+   },
+   "text": {
+    "en": "A house built around an atrium, a hall with an opening in its roof that let in light and rainwater, which was collected in a basin below. Larger houses had a garden with a colonnade behind it. The rooms on the street were often let out as shops.",
+    "es": "Una casa construida en torno a un atrio, una sala con una abertura en el techo por la que entraban la luz y el agua de lluvia, que se recogía en un estanque debajo. Las casas más grandes tenían detrás un jardín con columnas. Los cuartos que daban a la calle a menudo se alquilaban como tiendas.",
+    "pt": "Uma casa construída em torno de um átrio, um salão com uma abertura no teto por onde entravam a luz e a água da chuva, recolhida num tanque logo abaixo. As casas maiores tinham atrás um jardim com colunas. Os cômodos voltados para a rua muitas vezes eram alugados como lojas.",
+    "fr": "Une maison bâtie autour d’un atrium, une salle dont le toit s’ouvrait au centre pour laisser entrer la lumière et l’eau de pluie, recueillie dans un bassin en dessous. Les plus grandes maisons avaient derrière un jardin entouré de colonnes. Les pièces sur la rue étaient souvent louées comme boutiques.",
+    "de": "Ein Haus um ein Atrium, eine Halle mit einer Öffnung im Dach, durch die Licht und Regenwasser hereinkamen; das Wasser sammelte sich in einem Becken darunter. Größere Häuser hatten dahinter einen Garten mit Säulengang. Die Räume zur Straße wurden oft als Läden vermietet."
+   },
+   "today": {
+    "en": "The walls survive, most far below their old height; the roofs and upper floors are gone.",
+    "es": "Se conservan los muros, la mayoría muy por debajo de su altura original; los techos y los pisos altos desaparecieron.",
+    "pt": "As paredes sobreviveram, a maioria bem abaixo da altura original; os telhados e os andares de cima desapareceram.",
+    "fr": "Les murs sont conservés, la plupart bien en dessous de leur hauteur d’origine ; les toits et les étages ont disparu.",
+    "de": "Die Mauern sind erhalten, die meisten weit unter ihrer einstigen Höhe; Dächer und Obergeschosse sind verschwunden."
+   }
+  },
+  "workshop": {
+   "name": {
+    "en": "Workshop",
+    "es": "Taller",
+    "pt": "Oficina",
+    "fr": "Atelier",
+    "de": "Werkstatt"
+   },
+   "text": {
+    "en": "A workshop (officina), where goods were made and sold: cloth, metalwork, lamps, perfumes. Craftsmen worked at the front, in view of the street.",
+    "es": "Un taller (officina), donde se fabricaban y vendían mercancías: telas, metales, lámparas, perfumes. Los artesanos trabajaban en la parte delantera, a la vista de la calle.",
+    "pt": "Uma oficina (officina), onde se faziam e vendiam mercadorias: tecidos, metais, lamparinas, perfumes. Os artesãos trabalhavam na frente, à vista da rua.",
+    "fr": "Un atelier (officina), où l’on fabriquait et vendait des marchandises : tissus, objets en métal, lampes, parfums. Les artisans travaillaient sur le devant, à la vue de la rue.",
+    "de": "Eine Werkstatt (Officina), in der Waren hergestellt und verkauft wurden: Stoffe, Metallwaren, Lampen, Duftöle. Die Handwerker arbeiteten vorn, zur Straße hin sichtbar."
+   },
+   "today": {
+    "en": "The walls survive; the tools and goods were carried off or decayed.",
+    "es": "Se conservan los muros; las herramientas y las mercancías se perdieron o se deshicieron.",
+    "pt": "As paredes sobreviveram; as ferramentas e as mercadorias se perderam ou se desfizeram.",
+    "fr": "Les murs sont conservés ; les outils et les marchandises ont été emportés ou ont pourri.",
+    "de": "Die Mauern sind erhalten; Werkzeug und Waren wurden fortgetragen oder sind zerfallen."
+   }
+  },
+  "inn": {
+   "name": {
+    "en": "Inn",
+    "es": "Posada",
+    "pt": "Hospedaria",
+    "fr": "Auberge",
+    "de": "Herberge"
+   },
+   "text": {
+    "en": "An inn (hospitium) with a bar at the front and rooms for travellers, many of whom came to Pompeii to trade.",
+    "es": "Una posada (hospitium) con un bar delante y cuartos para viajeros, muchos de los cuales venían a Pompeya a comerciar.",
+    "pt": "Uma hospedaria (hospitium) com um bar na frente e quartos para viajantes, muitos dos quais vinham a Pompeia para negociar.",
+    "fr": "Une auberge (hospitium) avec un comptoir sur le devant et des chambres pour les voyageurs, dont beaucoup venaient à Pompéi pour commercer.",
+    "de": "Eine Herberge (Hospitium) mit einem Ausschank vorn und Zimmern für Reisende, von denen viele zum Handeln nach Pompeji kamen."
+   },
+   "today": {
+    "en": "The walls survive.",
+    "es": "Se conservan los muros.",
+    "pt": "As paredes sobreviveram.",
+    "fr": "Les murs sont conservés.",
+    "de": "Die Mauern sind erhalten."
+   }
+  },
+  "stable": {
+   "name": {
+    "en": "Stable",
+    "es": "Establo",
+    "pt": "Estábulo",
+    "fr": "Écurie",
+    "de": "Stall"
+   },
+   "text": {
+    "en": "A stable for the mules and donkeys that pulled carts and turned mills.",
+    "es": "Un establo para las mulas y los burros que tiraban de los carros y movían los molinos.",
+    "pt": "Um estábulo para as mulas e os burros que puxavam carroças e giravam os moinhos.",
+    "fr": "Une écurie pour les mules et les ânes qui tiraient les charrettes et faisaient tourner les meules.",
+    "de": "Ein Stall für die Maultiere und Esel, die Karren zogen und Mühlen drehten."
+   },
+   "today": {
+    "en": "The walls survive.",
+    "es": "Se conservan los muros.",
+    "pt": "As paredes sobreviveram.",
+    "fr": "Les murs sont conservés.",
+    "de": "Die Mauern sind erhalten."
+   }
+  },
+  "temple": {
+   "name": {
+    "en": "Temple",
+    "es": "Templo",
+    "pt": "Templo",
+    "fr": "Temple",
+    "de": "Tempel"
+   },
+   "text": {
+    "en": "A temple: the house of a god, whose statue stood inside. People worshipped at the altar in front of it.",
+    "es": "Un templo: la casa de un dios, cuya estatua estaba dentro. La gente rendía culto en el altar que había delante.",
+    "pt": "Um templo: a casa de um deus, cuja estátua ficava lá dentro. As pessoas faziam o culto no altar em frente.",
+    "fr": "Un temple : la maison d’un dieu, dont la statue se trouvait à l’intérieur. On rendait le culte sur l’autel placé devant.",
+    "de": "Ein Tempel: das Haus eines Gottes, dessen Statue darin stand. Verehrt wurde er am Altar davor."
+   },
+   "today": {
+    "en": "The podium and some columns survive.",
+    "es": "Se conservan el podio y algunas columnas.",
+    "pt": "Restam o pódio e algumas colunas.",
+    "fr": "Le podium et quelques colonnes sont conservés.",
+    "de": "Das Podium und einige Säulen sind erhalten."
+   }
+  }
+ },
+ "places": {
+  "VII.1.8": {
+   "kind": "baths",
+   "name": {
+    "en": "Stabian Baths",
+    "es": "Termas Estabianas",
+    "pt": "Termas Estabianas",
+    "fr": "Thermes de Stabies",
+    "de": "Stabianer Thermen"
+   },
+   "text": {
+    "en": "The oldest public baths in Pompeii, begun in the 2nd century BC. Bathers went from the changing room through warm and hot rooms heated from below, in separate sections for men and women, beside an exercise court (palaestra) with a swimming pool. Shops lined the outside, on the streets.",
+    "es": "Las termas públicas más antiguas de Pompeya, comenzadas en el siglo II a. C. Los bañistas pasaban del vestuario a salas templadas y calientes, caldeadas desde abajo, en secciones separadas para hombres y mujeres, junto a un patio de ejercicios (palestra) con piscina. Por fuera, hacia las calles, había tiendas.",
+    "pt": "As termas públicas mais antigas de Pompeia, iniciadas no século II a.C. Os banhistas passavam do vestiário a salas mornas e quentes, aquecidas por baixo, em seções separadas para homens e mulheres, ao lado de um pátio de exercícios (palestra) com piscina. Do lado de fora, voltadas para as ruas, havia lojas.",
+    "fr": "Les plus anciens bains publics de Pompéi, commencés au IIe siècle av. J.-C. Les baigneurs passaient du vestiaire à des salles tièdes et chaudes, chauffées par en dessous, dans des sections séparées pour les hommes et pour les femmes, à côté d’une cour d’exercice (palestre) avec une piscine. Des boutiques bordaient l’extérieur, sur les rues.",
+    "de": "Die ältesten öffentlichen Thermen Pompejis, begonnen im 2. Jahrhundert v. Chr. Die Badenden gingen vom Umkleideraum durch laue und heiße Räume, die von unten beheizt wurden, in getrennten Abteilungen für Männer und Frauen, neben einem Übungshof (Palästra) mit Schwimmbecken. Außen, zu den Straßen hin, lagen Läden."
+   },
+   "today": {
+    "en": "Much of the baths survives, including vaulted rooms with their stucco decoration.",
+    "es": "Se conserva buena parte de las termas, incluidas salas abovedadas con su decoración de estuco.",
+    "pt": "Boa parte das termas sobreviveu, inclusive salas abobadadas com sua decoração em estuque.",
+    "fr": "Une grande partie des thermes est conservée, dont des salles voûtées avec leur décor de stuc.",
+    "de": "Ein großer Teil der Thermen ist erhalten, darunter gewölbte Räume mit ihrem Stuckschmuck."
+   }
+  },
+  "I.4.25": {
+   "kind": "house",
+   "name": {
+    "en": "House of the Citharist",
+    "es": "Casa del Citarista",
+    "pt": "Casa do Citarista",
+    "fr": "Maison du Cithariste",
+    "de": "Haus des Kitharöden"
+   },
+   "text": {
+    "en": "One of the largest houses in Pompeii, made by joining older houses together, with three gardens surrounded by columns. It is named after a bronze statue of Apollo playing the cithara (a kind of lyre) found here, now in the Naples Archaeological Museum.",
+    "es": "Una de las casas más grandes de Pompeya, formada uniendo casas más antiguas, con tres jardines rodeados de columnas. Debe su nombre a una estatua de bronce de Apolo tocando la cítara (una especie de lira) que se encontró aquí y que está en el Museo Arqueológico de Nápoles.",
+    "pt": "Uma das maiores casas de Pompeia, formada pela união de casas mais antigas, com três jardins cercados de colunas. Seu nome vem de uma estátua de bronze de Apolo tocando a cítara (uma espécie de lira) encontrada aqui, hoje no Museu Arqueológico de Nápoles.",
+    "fr": "L’une des plus grandes maisons de Pompéi, formée en réunissant des maisons plus anciennes, avec trois jardins entourés de colonnes. Elle doit son nom à une statue en bronze d’Apollon jouant de la cithare (une sorte de lyre) trouvée ici, aujourd’hui au Musée archéologique de Naples.",
+    "de": "Eines der größten Häuser Pompejis, aus älteren Häusern zusammengelegt, mit drei von Säulen umgebenen Gärten. Benannt ist es nach einer hier gefundenen Bronzestatue des Apollon mit der Kithara (einer Art Leier), die heute im Archäologischen Nationalmuseum Neapel steht."
+   },
+   "today": {
+    "en": "The walls and many columns survive; the roofs and the upper floors are gone.",
+    "es": "Se conservan los muros y muchas columnas; los techos y los pisos altos desaparecieron.",
+    "pt": "As paredes e muitas colunas sobreviveram; os telhados e os andares de cima desapareceram.",
+    "fr": "Les murs et de nombreuses colonnes sont conservés ; les toits et les étages ont disparu.",
+    "de": "Die Mauern und viele Säulen sind erhalten; die Dächer und Obergeschosse sind verschwunden."
+   }
+  },
+  "VIII.4.24": {
+   "kind": "shrine",
+   "name": {
+    "en": "Shrine of the crossroads gods",
+    "es": "Altar de los dioses de la encrucijada",
+    "pt": "Altar dos deuses da encruzilhada",
+    "fr": "Autel des dieux du carrefour",
+    "de": "Altar der Kreuzungsgötter"
+   },
+   "text": {
+    "en": "Altars like this one stood at street corners for the Lares Compitales, the gods who guarded the crossroads, who were painted on the wall above. The people of the neighbourhood made offerings here and held a festival for them every winter, the Compitalia.",
+    "es": "En las esquinas había altares como este para los lares compitales, los dioses que protegían las encrucijadas, pintados en la pared de encima. La gente del barrio les hacía ofrendas aquí y cada invierno les dedicaba una fiesta, las Compitalia.",
+    "pt": "Nas esquinas havia altares como este para os lares compitais, os deuses que protegiam as encruzilhadas, pintados na parede acima. O povo do bairro fazia oferendas aqui e todo inverno lhes dedicava uma festa, as Compitália.",
+    "fr": "Aux coins des rues se dressaient des autels comme celui-ci pour les lares compitales, les dieux protecteurs des carrefours, peints sur le mur au-dessus. Les habitants du quartier y faisaient des offrandes et leur consacraient chaque hiver une fête, les Compitalia.",
+    "de": "An Straßenecken standen Altäre wie dieser für die Lares Compitales, die Schutzgötter der Kreuzungen, die auf die Wand darüber gemalt waren. Die Leute aus der Nachbarschaft brachten hier Opfer dar und feierten jeden Winter ein Fest für sie, die Compitalia."
+   },
+   "today": {
+    "en": "The altar survives; the painting has faded.",
+    "es": "El altar se conserva; la pintura se ha desvanecido.",
+    "pt": "O altar sobreviveu; a pintura desbotou.",
+    "fr": "L’autel est conservé ; la peinture s’est effacée.",
+    "de": "Der Altar ist erhalten; die Malerei ist verblasst."
+   }
+  },
+  "VIII.4.4": {
+   "kind": "house",
+   "name": {
+    "en": "House of Holconius Rufus",
+    "es": "Casa de Holconio Rufo",
+    "pt": "Casa de Holcônio Rufo",
+    "fr": "Maison d’Holconius Rufus",
+    "de": "Haus des Holconius Rufus"
+   },
+   "text": {
+    "en": "It is called the House of Holconius Rufus, after Marcus Holconius Rufus, the town’s leading citizen in the time of the emperor Augustus, who paid to rebuild the Large Theatre nearby. His statue stood at this crossroads, which is named after him.",
+    "es": "Se la llama Casa de Holconio Rufo, por Marco Holconio Rufo, el ciudadano más destacado de la ciudad en tiempos del emperador Augusto, que pagó la reconstrucción del Teatro Grande, aquí cerca. Su estatua se alzaba en esta encrucijada, que lleva su nombre.",
+    "pt": "É chamada de Casa de Holcônio Rufo, por Marco Holcônio Rufo, o cidadão mais importante da cidade no tempo do imperador Augusto, que pagou a reconstrução do Teatro Grande, aqui perto. Sua estátua ficava nesta encruzilhada, que leva o seu nome.",
+    "fr": "On l’appelle la maison d’Holconius Rufus, d’après Marcus Holconius Rufus, le premier citoyen de la ville au temps de l’empereur Auguste, qui fit reconstruire à ses frais le Grand Théâtre tout proche. Sa statue se dressait à ce carrefour, qui porte son nom.",
+    "de": "Es heißt Haus des Holconius Rufus, nach Marcus Holconius Rufus, dem ersten Bürger der Stadt zur Zeit des Kaisers Augustus, der den Wiederaufbau des nahen Großen Theaters bezahlte. Seine Statue stand an dieser Kreuzung, die nach ihm benannt ist."
+   },
+   "today": {
+    "en": "The walls survive.",
+    "es": "Se conservan los muros.",
+    "pt": "As paredes sobreviveram.",
+    "fr": "Les murs sont conservés.",
+    "de": "Die Mauern sind erhalten."
+   }
+  }
+ }
+}

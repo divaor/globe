@@ -1,0 +1,336 @@
+// Meshes for the 3D city builder (v0.82.0): walls with openings, roofs over any plan, floors, props, written to one
+// binary file the viewer (src/city3d) loads as it is.
+// Plan coordinates are metres east (x) and north (y), with heights (h); the file holds three.js coordinates
+// (x east, y up, z south). Every vertex carries a position, a normal, a texture coordinate and four small numbers
+// (ext): a seed (0-255, for colours that differ wall by wall), the face (0 outside, 1 inside, 2 top or plain, 3 the
+// side of an opening), how sure we are (0 survives today, 1 excavated and recorded, 2 reconstructed from similar
+// buildings, 3 imagined) and one more for the material (aux).
+import { ShapeUtils, Vector2 } from 'three';
+import { inter, grow, inMP, edges, SegIndex, mpArea } from './geom.mjs';
+
+const MAXV = 65000;
+
+export class Meshes {
+  constructor() { this.parts = new Map(); }
+  /** The buffer for a material in a layer ('then', 'now' or 'both'); a new one when the last is full. */
+  buf(mat, layer, need = 4) {
+    const key = `${mat}|${layer}`;
+    let l = this.parts.get(key);
+    if (!l) this.parts.set(key, (l = []));
+    let b = l.at(-1);
+    if (!b || b.n + need > MAXV) l.push((b = { mat, layer, n: 0, pos: [], nrm: [], uv: [], ext: [], idx: [] }));
+    return b;
+  }
+}
+
+const v3 = (b, x, y, h, n, u, v, e) => {
+  b.pos.push(x, h, -y); b.nrm.push(n[0], n[2], -n[1]); b.uv.push(u, v); b.ext.push(e[0], e[1], e[2], e[3] ?? 0);
+  return b.n++;
+};
+const sub = (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]];
+const cross = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
+const dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
+const norm = (a) => { const l = Math.hypot(...a) || 1; return [a[0] / l, a[1] / l, a[2] / l]; };
+
+/** A quad (plan points with heights: [x, y, h]) facing `n`, with texture coordinates for each corner. */
+export function quad(M, mat, layer, P, n, uvs, e) {
+  const b = M.buf(mat, layer, 4);
+  const f = cross(sub(P[1], P[0]), sub(P[2], P[0]));
+  const flip = dot(f, n) < 0;
+  const i = P.map((p, k) => v3(b, p[0], p[1], p[2], n, uvs[k][0], uvs[k][1], e));
+  if (!flip) b.idx.push(i[0], i[1], i[2], i[0], i[2], i[3]); else b.idx.push(i[0], i[2], i[1], i[0], i[3], i[2]);
+}
+/** A triangle facing roughly `n` (its own normal, turned to face that way), or with per-corner normals `ns`. */
+export function tri(M, mat, layer, P, n, uvs, e, ns) {
+  const b = M.buf(mat, layer, 3);
+  const f = cross(sub(P[1], P[0]), sub(P[2], P[0]));
+  const flip = dot(f, n) < 0;
+  const i = P.map((p, k) => v3(b, p[0], p[1], p[2], ns ? ns[k] : norm(flip ? [-f[0], -f[1], -f[2]] : f), uvs[k][0], uvs[k][1], e));
+  if (!flip) b.idx.push(i[0], i[1], i[2]); else b.idx.push(i[0], i[2], i[1]);
+}
+
+/**
+ * A wall from plan point a to b. o: {t thickness, base, top(s) its height at s metres from a, openings [{t0, t1, sill,
+ * head}], survive(s) the height that survives today (splits the faces: below it 'certLow', above 'certHigh'), mats
+ * [left, right] (left of the direction a→b), faces [left, right], seed, cert, layer, u0 (texture offset), caps}.
+ */
+export function wall(M, a, b, o) {
+  const L = Math.hypot(b[0] - a[0], b[1] - a[1]);
+  if (L < 0.05) return;
+  const d = [(b[0] - a[0]) / L, (b[1] - a[1]) / L], n = [-d[1], d[0]];
+  const t2 = (o.t ?? 0.45) / 2, base = o.base ?? 0.3, layer = o.layer ?? 'then', u0 = o.u0 ?? 0;
+  const at = (s, side) => [a[0] + d[0] * s + n[0] * t2 * side, a[1] + d[1] * s + n[1] * t2 * side];
+  const ops = (o.openings ?? []).filter((q) => q.t1 > q.t0 + 0.05).sort((p, q) => p.t0 - q.t0);
+  const br = new Set([0, L]);
+  for (let s = 1; s < L; s += 1) br.add(s);
+  for (const q of ops) { br.add(Math.max(0, q.t0)); br.add(Math.min(L, q.t1)); }
+  const S = [...br].sort((x, y) => x - y);
+  const top = (s) => Math.max(base + 0.05, o.top(s));
+  const certOf = (lo, hi, s) => {
+    // Below the surviving height: certLow; above: certHigh. Returns sub-ranges [lo0, lo1, hi0, hi1, cert].
+    if (!o.survive) return [[...lo, ...hi, o.cert ?? 2]];
+    const hs = o.survive(s);
+    const out = [];
+    const l0 = [Math.min(hi[0], hs), Math.min(hi[1], hs)];
+    if (l0[0] > lo[0] + 0.01 || l0[1] > lo[1] + 0.01) out.push([lo[0], lo[1], Math.max(lo[0], l0[0]), Math.max(lo[1], l0[1]), o.certLow ?? 0]);
+    const u0_ = [Math.max(lo[0], hs), Math.max(lo[1], hs)];
+    if (hi[0] > u0_[0] + 0.01 || hi[1] > u0_[1] + 0.01) out.push([u0_[0], u0_[1], Math.max(u0_[0], hi[0]), Math.max(u0_[1], hi[1]), o.certHigh ?? 2]);
+    return out;
+  };
+  const sides = [[1, 0], [-1, 1]];
+  for (let k = 1; k < S.length; k++) {
+    const s0 = S[k - 1], s1 = S[k];
+    if (s1 - s0 < 1e-4) continue;
+    const m = (s0 + s1) / 2;
+    // The openings over this stretch (a door below a window): the wall between and around them.
+    const cov = ops.filter((q) => m > q.t0 && m < q.t1).sort((p, q) => p.sill - q.sill);
+    const T = [top(s0), top(s1)];
+    const ranges = [];
+    let cur = base;
+    for (const q of cov) {
+      if (q.sill > cur + 0.01 && (T[0] > cur + 0.01 || T[1] > cur + 0.01)) ranges.push([[cur, cur], [Math.max(cur, Math.min(q.sill, T[0])), Math.max(cur, Math.min(q.sill, T[1]))]]);
+      cur = Math.max(cur, q.head);
+    }
+    if (T[0] > cur + 0.01 || T[1] > cur + 0.01) ranges.push([[cur, cur], [Math.max(cur, T[0]), Math.max(cur, T[1])]]);
+    const op = cov.length ? { head: cur } : null;
+    for (const [lo, hi] of ranges) for (const [l0, l1, h0, h1, cert] of certOf(lo, hi, m)) for (const [side, si] of sides) {
+      const p0 = at(s0, side), p1 = at(s1, side);
+      quad(M, o.mats[si], layer, [[...p0, l0], [...p1, l1], [...p1, h1], [...p0, h0]], [n[0] * side, n[1] * side, 0],
+        [[u0 + s0, l0], [u0 + s1, l1], [u0 + s1, h1], [u0 + s0, h0]], [o.seed ?? 0, o.faces?.[si] ?? 1, cert, o.aux ?? 0]);
+    }
+    // The top of the wall, where the wall reaches up to it.
+    if (!op || T[0] > op.head + 0.01) {
+      const tc = o.survive ? (o.certHigh ?? 2) : (o.cert ?? 2);
+      quad(M, o.mats[0], layer, [[...at(s0, 1), T[0]], [...at(s1, 1), T[1]], [...at(s1, -1), T[1]], [...at(s0, -1), T[0]]], [0, 0, 1],
+        [[u0 + s0, 0], [u0 + s1, 0], [u0 + s1, t2 * 2], [u0 + s0, t2 * 2]], [o.seed ?? 0, 2, tc, o.aux ?? 0]);
+    }
+  }
+  // The ends.
+  if (o.caps !== false) for (const [s, dir] of [[0, -1], [L, 1]]) {
+    if (ops.some((q) => s >= q.t0 - 1e-3 && s <= q.t1 + 1e-3)) continue;
+    const h = top(s);
+    quad(M, o.mats[0], layer, [[...at(s, 1), base], [...at(s, -1), base], [...at(s, -1), h], [...at(s, 1), h]], [d[0] * dir, d[1] * dir, 0],
+      [[0, base], [t2 * 2, base], [t2 * 2, h], [0, h]], [o.seed ?? 0, 2, o.cert ?? 2, o.aux ?? 0]);
+  }
+  // The sides of the openings: jambs, the underside of the lintel, the sill.
+  for (const q of ops) {
+    const hj = (s) => Math.min(q.head, top(s));
+    for (const [s, dir] of [[q.t0, 1], [q.t1, -1]]) {
+      if (s <= 0.001 || s >= L - 0.001) continue;
+      const lo = Math.max(base, q.sill), hi = hj(s);
+      if (hi <= lo) continue;
+      quad(M, o.reveal ?? o.mats[0], layer, [[...at(s, 1), lo], [...at(s, -1), lo], [...at(s, -1), hi], [...at(s, 1), hi]], [d[0] * dir, d[1] * dir, 0],
+        [[0, lo], [t2 * 2, lo], [t2 * 2, hi], [0, hi]], [o.seed ?? 0, 3, o.cert ?? 2, o.aux ?? 0]);
+    }
+    if (top(q.t0) > q.head + 0.01 && top(q.t1) > q.head + 0.01) {
+      quad(M, o.lintel ?? o.reveal ?? o.mats[0], layer, [[...at(q.t0, 1), q.head], [...at(q.t1, 1), q.head], [...at(q.t1, -1), q.head], [...at(q.t0, -1), q.head]], [0, 0, -1],
+        [[q.t0, 0], [q.t1, 0], [q.t1, t2 * 2], [q.t0, t2 * 2]], [o.seed ?? 0, 3, o.cert ?? 2, o.aux ?? 0]);
+    }
+    if (q.sill > base + 0.01) {
+      quad(M, o.reveal ?? o.mats[0], layer, [[...at(q.t0, 1), q.sill], [...at(q.t1, 1), q.sill], [...at(q.t1, -1), q.sill], [...at(q.t0, -1), q.sill]], [0, 0, 1],
+        [[q.t0, 0], [q.t1, 0], [q.t1, t2 * 2], [q.t0, t2 * 2]], [o.seed ?? 0, 3, o.cert ?? 2, o.aux ?? 0]);
+    }
+  }
+}
+
+/** The height of a roof over a plan: rising from every edge of `zone` (eaves at `eave`) by `slope` metres per metre,
+ * up to `cap` metres in; beyond the edge (the overhang) it goes on falling. */
+export function roofField(zone, { eave, slope, cap }) {
+  const segs = edges(zone);
+  const idx = new SegIndex(segs, 3);
+  const at = (p) => {
+    const nb = idx.near(p, cap + 0.6);
+    const inside = inMP(p, zone);
+    let d, g = [0, 0];
+    if (!nb) d = inside ? cap : -cap;
+    else {
+      const [a, b] = segs[nb.i];
+      const q = [a[0] + (b[0] - a[0]) * nb.t, a[1] + (b[1] - a[1]) * nb.t];
+      d = inside ? Math.min(cap, nb.d) : -nb.d;
+      const l = nb.d || 1;
+      g = [(p[0] - q[0]) / l, (p[1] - q[1]) / l];
+      if (!inside) g = [-g[0], -g[1]];
+      if (inside && nb.d >= cap) g = [0, 0];
+    }
+    const h = eave + slope * d;
+    const nrm = norm([-slope * g[0], -slope * g[1], 1]);
+    return { h, n: nrm };
+  };
+  return { at, zone };
+}
+
+/** A roof over a zone of the plan (MultiPolygon), with an overhang of `over` metres, cut into cells of `cell` metres. */
+export function roof(M, zone, o) {
+  const { mat = 'roof', layer = 'then', cell = 0.6, over = 0.45 } = o;
+  const field = o.field ?? roofField(zone, o);
+  const cover = zone;
+  if (!cover.length) return field;
+  let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+  for (const p of cover) for (const [x, y] of p[0]) { x0 = Math.min(x0, x); y0 = Math.min(y0, y); x1 = Math.max(x1, x); y1 = Math.max(y1, y); }
+  x0 = Math.floor(x0 / cell) * cell; y0 = Math.floor(y0 / cell) * cell;
+  const shared = new Map();
+  const e = [o.seed ?? 0, 2, o.cert ?? 2, o.aux ?? 0];
+  const T = 10;
+  const vert = (b, x, y) => { const f = field.at([x, y]); return v3(b, x, y, f.h, f.n, x, y, e); };
+  for (let ty = y0; ty < y1; ty += cell * T) for (let tx = x0; tx < x1; tx += cell * T) {
+    const box = [[[tx, ty], [tx + cell * T, ty], [tx + cell * T, ty + cell * T], [tx, ty + cell * T], [tx, ty]]];
+    const tile = inter(box, cover);
+    if (!tile.length) continue;
+    const full = Math.abs(mpArea(tile) - (cell * T) ** 2) < 1e-3;
+    for (let j = 0; j < T; j++) for (let i = 0; i < T; i++) {
+      const cx = tx + i * cell, cy = ty + j * cell;
+      const sq = [[[cx, cy], [cx + cell, cy], [cx + cell, cy + cell], [cx, cy + cell], [cx, cy]]];
+      const part = full ? sq : inter(sq, tile);
+      if (!part.length) continue;
+      const b = M.buf(mat, layer, 64);
+      if (full || Math.abs(mpArea(part) - cell * cell) < 1e-4) {
+        // A whole cell: four corners shared with the cells around it.
+        const id = (gx, gy) => { const k = `${b.n0 ?? 0}:${Math.round(gx / cell)},${Math.round(gy / cell)}`; let v = shared.get(k); if (v === undefined || v.b !== b) { v = { b, i: vert(b, gx, gy) }; shared.set(k, v); } return v.i; };
+        const i00 = id(cx, cy), i10 = id(cx + cell, cy), i11 = id(cx + cell, cy + cell), i01 = id(cx, cy + cell);
+        b.idx.push(i00, i10, i11, i00, i11, i01);
+        continue;
+      }
+      for (const poly of part) {
+        const contour = poly[0].slice(0, -1).map(([x, y]) => new Vector2(x, y));
+        const holes = poly.slice(1).map((h) => h.slice(0, -1).map(([x, y]) => new Vector2(x, y)));
+        if (contour.length < 3) continue;
+        const all = [...contour, ...holes.flat()];
+        const tris = ShapeUtils.triangulateShape(contour, holes);
+        const ids = all.map((p) => vert(b, p.x, p.y));
+        for (const [p, q, r] of tris) {
+          // Facing up: counter-clockwise in plan (x east, y north) is up; the file's z is south, so check in plan.
+          const A = all[p], B = all[q], C = all[r];
+          const up = (B.x - A.x) * (C.y - A.y) - (B.y - A.y) * (C.x - A.x) > 0;
+          b.idx.push(...(up ? [ids[p], ids[q], ids[r]] : [ids[p], ids[r], ids[q]]));
+        }
+      }
+    }
+  }
+  // The eaves: a strip along every edge, reaching `over` metres out and falling with the roof.
+  if (over > 0) for (const poly of zone) for (const ring of poly) for (let i = 1; i < ring.length; i++) {
+    const a = ring[i - 1], b2 = ring[i];
+    const L = Math.hypot(b2[0] - a[0], b2[1] - a[1]);
+    if (L < 0.05) continue;
+    let n = [-(b2[1] - a[1]) / L, (b2[0] - a[0]) / L];
+    const m = [(a[0] + b2[0]) / 2, (a[1] + b2[1]) / 2];
+    if (inMP([m[0] + n[0] * 0.05, m[1] + n[1] * 0.05], zone)) n = [-n[0], -n[1]];
+    const ha = field.at([a[0] - n[0] * 0.02, a[1] - n[1] * 0.02]).h, hb = field.at([b2[0] - n[0] * 0.02, b2[1] - n[1] * 0.02]).h;
+    // Ends pulled in a little at the corners so neighbouring strips meet rather than cross.
+    const k = Math.min(over, L / 2);
+    const d = [(b2[0] - a[0]) / L, (b2[1] - a[1]) / L];
+    const ao = [a[0] + n[0] * over - d[0] * 0, a[1] + n[1] * over - d[1] * 0], bo = [b2[0] + n[0] * over, b2[1] + n[1] * over];
+    void k;
+    const nrm = norm([n[0] * o.slope, n[1] * o.slope, 1]);
+    quad(M, mat, layer, [[...a, ha], [...b2, hb], [...bo, hb - o.slope * over], [...ao, ha - o.slope * over]], nrm,
+      [[a[0], a[1]], [b2[0], b2[1]], [bo[0], bo[1]], [ao[0], ao[1]]], e);
+  }
+  return field;
+}
+
+/** A flat floor over a MultiPolygon at height h (texture coordinates: x and y in metres, or uvOf(x, y)). */
+export function floor(M, mp, h, mat, layer, e, uvOf) {
+  for (const poly of mp) {
+    const contour = poly[0].slice(0, -1).map(([x, y]) => new Vector2(x, y));
+    const holes = poly.slice(1).map((r) => r.slice(0, -1).map(([x, y]) => new Vector2(x, y)));
+    if (contour.length < 3) continue;
+    const all = [...contour, ...holes.flat()];
+    const tris = ShapeUtils.triangulateShape(contour, holes);
+    let b = M.buf(mat, layer, all.length);
+    if (all.length > MAXV - 10) throw new Error('floor polygon too big');
+    const ids = all.map((p) => { const uv = uvOf ? uvOf(p.x, p.y) : [p.x, p.y]; return v3(b, p.x, p.y, h, [0, 0, 1], uv[0], uv[1], e); });
+    for (const [p, q, r] of tris) {
+      const A = all[p], B = all[q], C = all[r];
+      const up = (B.x - A.x) * (C.y - A.y) - (B.y - A.y) * (C.x - A.x) > 0;
+      b.idx.push(...(up ? [ids[p], ids[q], ids[r]] : [ids[p], ids[r], ids[q]]));
+    }
+  }
+}
+
+/** Upright faces along the rings of a MultiPolygon, from h0 to h1, facing out of it (out = true) or into it. */
+export function rim(M, mp, h0, h1, mat, layer, e, out = true) {
+  for (const poly of mp) for (let r = 0; r < poly.length; r++) {
+    const ring = poly[r];
+    let s = 0;
+    for (let i = 1; i < ring.length; i++) {
+      const a = ring[i - 1], b = ring[i];
+      const L = Math.hypot(b[0] - a[0], b[1] - a[1]);
+      if (L < 1e-3) continue;
+      // Outward: test a point just to one side.
+      const n = [-(b[1] - a[1]) / L, (b[0] - a[0]) / L];
+      const m = [(a[0] + b[0]) / 2 + n[0] * 0.01, (a[1] + b[1]) / 2 + n[1] * 0.01];
+      const left = inMP(m, [poly]);
+      let nn = left ? [-n[0], -n[1]] : n;
+      if (!out) nn = [-nn[0], -nn[1]];
+      quad(M, mat, layer, [[...a, h0], [...b, h0], [...b, h1], [...a, h1]], [nn[0], nn[1], 0], [[s, h0], [s + L, h0], [s + L, h1], [s, h1]], e);
+      s += L;
+    }
+  }
+}
+
+/** A box: centre (plan) and base height, sizes along its own axes (w along `ang`, d across, h up). */
+export function box(M, mat, layer, c, h0, w, d, h, ang, e, faces = 'all') {
+  const cu = Math.cos(ang), su = Math.sin(ang);
+  const P = (u, v) => [c[0] + u * cu - v * su, c[1] + u * su + v * cu];
+  const W = w / 2, D = d / 2;
+  const q = (pts, n, uvs) => quad(M, mat, layer, pts, n, uvs, e);
+  const c4 = [P(-W, -D), P(W, -D), P(W, D), P(-W, D)];
+  const top = h0 + h;
+  q(c4.map((p) => [...p, top]), [0, 0, 1], [[0, 0], [w, 0], [w, d], [0, d]]);
+  if (faces === 'all') q([...c4].reverse().map((p) => [...p, h0]), [0, 0, -1], [[0, 0], [0, d], [w, d], [w, 0]]);
+  const sides = [[0, 1, [su, -cu]], [1, 2, [cu, su]], [2, 3, [-su, cu]], [3, 0, [-cu, -su]]];
+  for (const [i, j, n] of sides) {
+    const L = i % 2 === 0 ? w : d;
+    q([[...c4[i], h0], [...c4[j], h0], [...c4[j], top], [...c4[i], top]], [n[0], n[1], 0], [[0, h0], [L, h0], [L, top], [0, top]]);
+  }
+}
+
+/** A solid of revolution: profile [[radius, height], ...] from the bottom up, around a plan point, `seg` sides;
+ * sx and sy stretch it (ellipses). */
+export function lathe(M, mat, layer, c, h0, profile, seg, e, sx = 1, sy = 1, ang = 0) {
+  const b = M.buf(mat, layer, (seg + 1) * profile.length);
+  const cu = Math.cos(ang), su = Math.sin(ang);
+  const ids = [];
+  for (let k = 0; k <= seg; k++) {
+    const a = (k / seg) * Math.PI * 2, ca = Math.cos(a), sa = Math.sin(a);
+    const row = [];
+    for (let j = 0; j < profile.length; j++) {
+      const [r, h] = profile[j];
+      const pr = profile[Math.max(0, j - 1)], nx = profile[Math.min(profile.length - 1, j + 1)];
+      const dr = nx[0] - pr[0], dh = nx[1] - pr[1];
+      const ln = Math.hypot(dr, dh) || 1;
+      const nr = dh / ln, nh = -dr / ln;
+      const lx = ca * r * sx, ly = sa * r * sy;
+      const x = c[0] + lx * cu - ly * su, y = c[1] + lx * su + ly * cu;
+      const nxp = ca * nr * cu - sa * nr * su, nyp = ca * nr * su + sa * nr * cu;
+      row.push(v3(b, x, y, h0 + h, norm([nxp, nyp, nh]), k / seg, h, e));
+    }
+    ids.push(row);
+  }
+  for (let k = 0; k < seg; k++) for (let j = 1; j < profile.length; j++) {
+    const a = ids[k][j - 1], bb = ids[k + 1][j - 1], c2 = ids[k + 1][j], d = ids[k][j];
+    b.idx.push(a, bb, c2, a, c2, d);
+  }
+}
+
+/** The binary file: each part's positions (Int16, centimetres), normals (Int8), texture coordinates (Int16, 1/64 m)
+ * and ext (Uint8 × 4), then its indices (Uint16), every block on a 4-byte boundary. */
+export function pack(M) {
+  const parts = [];
+  for (const l of M.parts.values()) for (const p of l) if (p.n) parts.push(p);
+  const chunks = [], index = [];
+  let off = 0;
+  const put = (arr) => { const u8 = new Uint8Array(arr.buffer); chunks.push(u8); const o = off; off += u8.byteLength; const pad = (4 - (off % 4)) % 4; if (pad) { chunks.push(new Uint8Array(pad)); off += pad; } return o; };
+  const clampI = (v, lo, hi) => Math.max(lo, Math.min(hi, Math.round(v)));
+  for (const p of parts) {
+    const pos = Int16Array.from(p.pos, (v) => clampI(v * 100, -32767, 32767));
+    const nrm = Int8Array.from({ length: p.n * 4 }, (_, i) => (i % 4 === 3 ? 0 : clampI(p.nrm[(i >> 2) * 3 + (i % 4)] * 127, -127, 127)));
+    const uv = Int16Array.from(p.uv, (v) => clampI(v * 64, -32767, 32767));
+    const ext = Uint8Array.from(p.ext, (v) => clampI(v, 0, 255));
+    const idx = Uint16Array.from(p.idx);
+    index.push({ mat: p.mat, layer: p.layer, n: p.n, ni: p.idx.length, pos: put(pos), nrm: put(nrm), uv: put(uv), ext: put(ext), idx: put(idx) });
+  }
+  const buf = new Uint8Array(off);
+  let o = 0;
+  for (const c of chunks) { buf.set(c, o); o += c.byteLength; }
+  return { buf, index };
+}

@@ -10820,6 +10820,75 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await page.context().close();
 }
 
+// 92. Pompeii in 3D (v0.82.0, preview), on a phone. Pompeii's card in Cities of the past has "Walk through it in 3D":
+// the crossroads of Via dell'Abbondanza and Via Stabiana loads (the plan and the gzipped meshes, three.js on demand)
+// and draws AD 79 with its people and names. Today shows the ruins (title "Pompeii today"), Compare splits the screen
+// with a line the arrow keys move, "How sure are we?" shows its four colours, the time slider gives the Roman hour, a
+// tap on a house opens its card (what it was in AD 79 and what is left), Walk puts the eye on the street and a tap on
+// the ground walks there; back closes it. The search finds "Pompeii in 3D".
+{
+  const { page, errors } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=14.485,40.749,8&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const wait = (ms) => page.waitForTimeout(ms);
+  const info = () => F(() => JSON.parse(JSON.stringify(window.atlas.city3d.info ?? null)));
+  const seg = (label) => F((label) => [...document.querySelectorAll('.c3d .seg-btn')].find((b) => b.textContent === label)?.click(), label);
+  await F(() => window.atlas.app.activate('ancient-cities'));
+  await page.waitForFunction(() => window.atlas.app.instance('ancient-cities')?.ready, null, { timeout: 20000 }).catch(() => {});
+  // As a search result would: the filter's hit for Pompeii, flown to with its card.
+  await F(() => { const l = window.atlas.app.instance('ancient-cities'); const h = l.def.search((s) => (/^pompeii$/i.test(s) ? 10 : 0)).find((x) => /Pompeii/.test(x.label)); window.atlas.shell.search.onLayerHit?.(l.def, l, h); });
+  await page.waitForSelector('.country-card:not([hidden])', { timeout: 8000 }).catch(() => {});
+  await wait(500);
+  const btn = await F(() => [...document.querySelectorAll('.country-card:not([hidden]) a, .country-card:not([hidden]) button')].find((b) => /Walk through it in 3D/.test(b.textContent))?.textContent ?? '');
+  check(/Walk through it in 3D \(preview\)/.test(btn), `Pompeii's card has "${btn.trim()}"`);
+  await F(() => [...document.querySelectorAll('.country-card:not([hidden]) a, .country-card:not([hidden]) button')].find((b) => /Walk through it in 3D/.test(b.textContent))?.click());
+  await page.waitForFunction(() => { const i = window.atlas.city3d.info; return i && i.state !== 'loading' && i.frames > 3; }, null, { timeout: 90000 }).catch(() => {});
+  await wait(1500);
+  const i0 = await info(), title = await F(() => document.querySelector('.c3d-title strong')?.textContent ?? '');
+  check(i0?.state === 'ready' && i0.meshes >= 20 && i0.triangles > 100000 && i0.people > 50 && i0.labels > 0 && /Pompeii, AD 79/.test(title) && i0.bytes > 3e6,
+    `the 3D view opens: "${title}", ${i0?.meshes} meshes, ${Math.round(i0?.triangles ?? 0)} triangles, ${i0?.people} people, ${i0?.labels} names, ${Math.round((i0?.bytes ?? 0) / 1e6 * 10) / 10} MB unzipped in ${i0?.loadMs} ms, ${i0?.fps} fps here ${i0?.error ?? ''}`);
+  await seg('Today'); await wait(800);
+  const i1 = await info(), t1 = await F(() => document.querySelector('.c3d-title strong')?.textContent ?? '');
+  check(i1.epoch === 'now' && /Pompeii today/.test(t1), `Today: ${i1.epoch}, "${t1}"`);
+  await seg('Compare'); await wait(500);
+  await F(() => { const s = document.querySelector('.c3d-split'); s.focus(); s.dispatchEvent(new KeyboardEvent('keydown', { key: 'ArrowLeft', bubbles: true })); });
+  await wait(500);
+  const i2 = await info(), split = await F(() => ({ shown: !document.querySelector('.c3d-split').hidden, sides: [...document.querySelectorAll('.c3d-side')].map((x) => x.textContent).join(' | ') }));
+  check(i2.epoch === 'compare' && split.shown && Math.abs(i2.split - 0.45) < 0.01 && /AD 79 \| Today/.test(split.sides), `Compare: the line at ${i2.split}, sides ${split.sides}`);
+  await F(() => document.querySelector('.c3d .switch-input').click()); await wait(400);
+  const keys = await F(() => [...document.querySelectorAll('.c3d-legend:not([hidden]) .c3d-key')].map((k) => k.textContent));
+  check((await info()).sure && keys.length === 4 && /Survives today/.test(keys[0]) && /Imagined/.test(keys[3]), `How sure are we?: ${keys.join(', ')}`);
+  await F(() => document.querySelector('.c3d .switch-input').click());
+  await F(() => { const r = document.querySelector('.c3d-slider'); r.value = '15'; r.dispatchEvent(new Event('input', { bubbles: true })); });
+  await wait(300);
+  const clock = await F(() => document.querySelector('.c3d-clock')?.textContent ?? '');
+  check(/^15:00 · Roman hour (9|10) of 12$/.test(clock), `the time slider: "${clock}"`);
+  await seg('AD 79'); await wait(600);
+  // A tap on the House of the Citharist's roof, the camera turned to look down on it.
+  await F(() => { const v = window.atlas.city3d.view; const p = v.plan.places.find((x) => x.name.en === 'House of the Citharist'); v.controls.target.set(p.at[0], 0, -p.at[1]); v.camera.position.set(p.at[0] + 10, 70, -p.at[1] + 30); v.controls.update(); });
+  await wait(600);
+  const sp = await F(() => { const v = window.atlas.city3d.view; const p = v.plan.places.find((x) => x.name.en === 'House of the Citharist'); const q = v.camera.position.clone().set(p.at[0], 6.5, -p.at[1]).project(v.camera); const r = document.querySelector('.c3d-canvas').getBoundingClientRect(); return { x: r.left + ((q.x + 1) / 2) * r.width, y: r.top + ((1 - q.y) / 2) * r.height }; });
+  await page.touchscreen.tap(sp.x, sp.y);
+  await wait(800);
+  const card = await F(() => document.querySelector('.c3d-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '');
+  check(/House of the Citharist/.test(card) && /AD 79: .*cithara/.test(card) && /Today: /.test(card), `a tap on a house: ${card.slice(0, 200)}`);
+  await seg('Walk'); await wait(800);
+  const w0 = await F(() => { const c = window.atlas.city3d.view.camera.position; return [c.x, c.y, c.z]; });
+  const r = await F(() => { const b = document.querySelector('.c3d-canvas').getBoundingClientRect(); return { x: b.left + b.width / 2, y: b.top + b.height * 0.66 }; });
+  await page.touchscreen.tap(r.x, r.y);
+  await wait(2500);
+  const w1 = await F(() => { const c = window.atlas.city3d.view.camera.position; return [c.x, c.y, c.z]; });
+  const moved = Math.hypot(w1[0] - w0[0], w1[2] - w0[2]);
+  check((await info()).view === 'walk' && w0[1] > 1.4 && w0[1] < 2.2 && moved > 1, `Walk: the eye at ${w0[1].toFixed(2)} m; a tap on the street walks ${moved.toFixed(1)} m`);
+  await F(() => window.atlas.shell.back());
+  await wait(500);
+  const closed = await F(() => ({ open: window.atlas.city3d.isOpen, el: !!document.querySelector('.c3d'), cls: document.documentElement.classList.contains('c3d-open') }));
+  check(!closed.open && !closed.el && !closed.cls, `back closes the 3D view (${JSON.stringify(closed)})`);
+  const hits = await F(() => window.atlas.shell.search.extra.flatMap((f) => f('pompeii 3d', (s) => (/Pompeii in 3D/i.test(s) ? 80 : 0))).map((h) => h.label));
+  check(hits.includes('Pompeii in 3D'), `the search finds it: ${hits.join(', ')}`);
+  check(errors.length === 0, `no console errors (${errors.slice(0, 3).join(' | ')})`);
+  await page.context().close();
+}
+
 await browser.close();
 console.log(failures.length ? `\n${failures.length} check(s) failed` : '\nall checks passed');
 process.exit(failures.length ? 1 : 0);

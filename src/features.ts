@@ -24,6 +24,7 @@ import { PersonalMaps } from './personal/personal';
 import { Compare } from './compare/compare';
 import { TerrainUI } from './ui/terrain';
 import { Terrain3D } from './ui/terrain3d';
+import { Cities3D } from './city3d/cities';
 import { Space } from './space/space';
 import { Orrery } from './space/orrery';
 import { Sky } from './sky/sky';
@@ -62,7 +63,7 @@ import { attachLearn } from './addons/learn';
 import { progressExtras } from './learn/progress';
 
 
-declare global { interface Window { atlas?: { app: App; shell: Shell; time: TimeTravel; then: TimeMachine; tools: Tools; learn: Learn; personal: PersonalMaps; compare: Compare; terrain: TerrainUI; terrain3d: Terrain3D; space: Space; orrery: Orrery; sky: Sky; tonight: Tonight; seasons: Seasons; around: Around; galaxy: Galaxy; elements: Elements; myData: MyData; addons: Addons; hop: BorderHop; play: MapGames; guide: TravelGuide; art: ArtGuide; lives: Lives; wild: Wild; plants: Plants; inside: InsideEarth; deep: DeepSea; air: SkyAbove; rocks: RocksBelow; legacy: Legacies; master: Master; fill: FillMap; onmap: PutOnMap; today: Today; reminders: Reminders; i18n: { L: typeof L; t: typeof t; tx: typeof tx; nm: typeof nm } } } }
+declare global { interface Window { atlas?: { app: App; shell: Shell; time: TimeTravel; then: TimeMachine; tools: Tools; learn: Learn; personal: PersonalMaps; compare: Compare; terrain: TerrainUI; terrain3d: Terrain3D; city3d: Cities3D; space: Space; orrery: Orrery; sky: Sky; tonight: Tonight; seasons: Seasons; around: Around; galaxy: Galaxy; elements: Elements; myData: MyData; addons: Addons; hop: BorderHop; play: MapGames; guide: TravelGuide; art: ArtGuide; lives: Lives; wild: Wild; plants: Plants; inside: InsideEarth; deep: DeepSea; air: SkyAbove; rocks: RocksBelow; legacy: Legacies; master: Master; fill: FillMap; onmap: PutOnMap; today: Today; reminders: Reminders; i18n: { L: typeof L; t: typeof t; tx: typeof tx; nm: typeof nm } } } }
 
 type Native = typeof import('./native/boot') | null;
 
@@ -77,6 +78,8 @@ export async function startFeatures(app: App, shell: Shell, shared: URLSearchPar
   const compare = new Compare(app, shell, time);
   const terrain = new TerrainUI(app, shell);
   const terrain3d = new Terrain3D(app, shell, terrain);
+  // Cities of the past in 3D (v0.82.0): Pompeii's crossroads in AD 79 and today; three.js loads only when opened.
+  const city3d = new Cities3D(app, shell);
   const space = new Space(app, shell, time);
   const orrery = new Orrery(app, shell, space);
   const sky = new Sky(app, shell, space);
@@ -282,7 +285,7 @@ export async function startFeatures(app: App, shell: Shell, shared: URLSearchPar
   attachLearn(addons, { app, shell, space, around, sky, orrery, time, today, learn, play });
   void addons.init();
   if (shared.get('addon')) setTimeout(() => void addonsPanel.fromLink(shared.get('addon')!), 600);
-  const atlas = { app, shell, time, then, tools, learn, personal, compare, terrain, terrain3d, space, orrery, sky, tonight, seasons, around, galaxy, elements, myData, addons, hop, play, guide, art, lives, wild, plants, inside, deep, air, rocks, legacy, master, fill, onmap, today, reminders, i18n: { L, t, tx, nm }, outside: { fetch: outside, inatLoad, clientName } };
+  const atlas = { app, shell, time, then, tools, learn, personal, compare, terrain, terrain3d, city3d, space, orrery, sky, tonight, seasons, around, galaxy, elements, myData, addons, hop, play, guide, art, lives, wild, plants, inside, deep, air, rocks, legacy, master, fill, onmap, today, reminders, i18n: { L, t, tx, nm }, outside: { fetch: outside, inatLoad, clientName } };
   await Promise.all(Object.values(packs).map(async (load) => {
     try {
       const mod = (await load()) as { default?: (app: App, shell: Shell) => void | Promise<void> };
