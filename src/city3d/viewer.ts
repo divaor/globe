@@ -44,12 +44,20 @@ export interface Town {
   /** The dug-out part of the town (outer rings). */
   dug: XY[][];
   meshes: MeshIdx[]; bin: string;
+  /** The insides of the houses to walk into (v0.85.0): a file of their own, loaded once the town is on the screen. */
+  inside?: { meshes: MeshIdx[]; bin: string };
+  /** The houses to walk into (v0.85.0): each in its own frame (o on its front, f inwards, l along it), the place it is
+   * (h), its street doors and its rooms as [kind (an index in rooms), d0, d1, q0, q1, 1 if OpenStreetMap maps it]. */
+  rooms?: string[];
+  houses?: { h?: string; o: XY; f: XY; l: XY; doors: XY[]; r: number[][] }[];
 }
 export type Epoch = 'then' | 'now' | 'compare';
 export type View = 'fly' | 'walk';
 /** three.js layers: AD 79 and today. A mesh on both is on both. */
 export const THEN = 1, NOW = 2;
 const STREET_MATS = new Set(['paving', 'sidewalk', 'kerb']);
+/** What a house shows outside: a tap on it is the house's card, not a room's (v0.85.0). */
+const OUTSIDE_MATS = new Set(['roof', 'plaster-out', 'ruin', 'ruinfloor', 'meadow', 'tree']);
 /** The kinds of the town's landmarks, drawn in simple forms (v0.83.0). */
 const LANDMARK_KINDS = new Set(['forum', 'temple', 'basilica', 'theatre', 'amphitheatre', 'baths', 'palaestra', 'public', 'water', 'arch', 'quadriporticus', 'palaestra-large', 'gate', 'tower']);
 const GROUND_MATS = new Set(['paving', 'sidewalk', 'stone', 'floor', 'ruinfloor', 'garden', 'marble', 'kerb', 'meadow', 'sand', 'slabs']);
@@ -87,9 +95,12 @@ export class City3DView {
   readonly info = {
     state: 'loading' as 'loading' | 'ready' | 'error', error: '', epoch: 'then' as Epoch, view: 'fly' as View, sure: false, hour: 10.5,
     meshes: 0, triangles: 0, fps: 0, frames: 0, card: null as string | null, labels: 0, people: 0, split: 0.5, bytes: 0, loadMs: 0,
+    /** The houses' insides (v0.85.0): 'none' (no such file), 'loading', 'ready' or 'error'. */
+    inside: 'none' as 'none' | 'loading' | 'ready' | 'error',
   };
   plan: Plan | null = null;
   town: Town | null = null;
+  private mats = new Map<string, THREE.Material>();
   private el: HTMLElement;
   private canvas: HTMLCanvasElement;
   private status: HTMLElement;
@@ -220,7 +231,7 @@ export class City3DView {
     this.info.bytes = buf.byteLength + (tbuf?.byteLength ?? 0);
 
     // ---- the town: the crossroads in detail and (v0.83.0) the rest of it, in tiles
-    const mats = new Map<string, THREE.Material>();
+    const mats = this.mats;
     this.addMeshes(plan.meshes, buf, mats, false);
     if (town && tbuf) this.addMeshes(town.meshes, tbuf, mats, true);
     this.info.meshes = this.meshes.length;
@@ -251,8 +262,9 @@ export class City3DView {
       for (const p of line) { const d = Math.abs(Math.hypot(p[0], p[1]) - 35); if (d < bd) { bd = d; best = p; } }
       this.addLabel(s.name, new THREE.Vector3(best[0], 1.5, -best[1]), 320);
     }
-    // Only the places with their own name and story (not "Shop (VIII.4.19)").
-    for (const p of plan.places) if (p.addr && !p.name.en.includes('(')) this.addLabel(t5(p.name), new THREE.Vector3(p.at[0], p.poly ? 10 : 3.5, -p.at[1]), 260);
+    // Only the places with their own name and story (not "Shop (VIII.4.19)"), and not those the town names too.
+    const townNames = new Set((town?.labels ?? []).map((l) => l.text.en));
+    for (const p of plan.places) if (p.addr && !p.name.en.includes('(') && !townNames.has(p.name.en)) this.addLabel(t5(p.name), new THREE.Vector3(p.at[0], p.poly ? 10 : 3.5, -p.at[1]), 260);
     // The whole town's names: the landmarks, the gates, the main streets, the famous houses (v0.83.0).
     for (const l of town?.labels ?? []) this.addLabel(t5(l.text), new THREE.Vector3(l.at[0], l.h, -l.at[1]), l.far);
     if (town?.spots.length) {
@@ -295,6 +307,24 @@ export class City3DView {
     const people = await import('./people').catch(() => null);
     if (people && !this.closed) people.addPeople(this);
     this.loop();
+    if (town?.inside && this.def.town) void this.loadInside(this.def.town, town.inside);
+  }
+
+  /** The insides of the houses to walk into: after the town is on the screen, so it shows sooner. */
+  private async loadInside(townFile: string, inside: { meshes: MeshIdx[]; bin: string }) {
+    this.info.inside = 'loading';
+    try {
+      const buf = await loadBin(dataUrl(townFile.slice(0, townFile.lastIndexOf('/') + 1) + inside.bin));
+      if (this.closed) return;
+      this.addMeshes(inside.meshes, buf, this.mats, true);
+      this.info.meshes = this.meshes.length;
+      this.info.bytes += buf.byteLength;
+      if (this.renderer) this.renderer.shadowMap.needsUpdate = true;
+      this.info.inside = 'ready';
+    } catch {
+      // The town is whole without them: its houses stay shut.
+      this.info.inside = 'error';
+    }
   }
 
   private addMeshes(list: MeshIdx[], buf: ArrayBuffer, mats: Map<string, THREE.Material>, inTown: boolean) {
@@ -592,6 +622,22 @@ export class City3DView {
     const streetD = (q: XY) => { let d = Infinity; for (const st of town.streets) for (const l of st.lines) for (let i = 1; i < l.length; i++) d = Math.min(d, segDist(q, l[i - 1], l[i]).d); return d; };
     const own = place?.kind === 'fountain' || place?.kind === 'shrine';
     const matKind = own ? '' : mat === 'notice' ? 'notice' : mat === 'fresco' ? 'shrine' : mat === 'stone' && streetD(p) < 2.2 ? 'stones' : '';
+    // Inside a house to walk into (v0.85.0): the room, in AD 79 (not its roof, nor its walls to the street).
+    if (!matKind && epoch === 'then' && !OUTSIDE_MATS.has(mat) && !STREET_MATS.has(mat)) {
+      const room = this.roomAt(p);
+      if (room) {
+        const k = town.kinds[`room-${room.kind}`];
+        const host = room.house.h ? town.places.find((q) => q.id === room.house.h) : undefined;
+        this.renderCard({
+          name: t5(k?.name), sub: [L('Part of: {0}', 'Parte de: {0}', host ? t5(host.name) : t5(town.kinds.lot?.name))], text: t5(k?.text), today: t5(k?.today),
+          note: room.mapped
+            ? L('The garden is from the excavations, as OpenStreetMap maps it; the rooms round it are laid out by rule.', 'El jardín viene de las excavaciones, tal como lo recoge OpenStreetMap; las salas de alrededor están dispuestas según la regla.')
+            : L('The rooms are laid out the way Roman houses usually were: the atrium behind the street door, bedrooms round it, the tablinum facing the door, a garden behind. Where they were in this house exactly is reconstructed.', 'Las salas están dispuestas como solían estarlo las casas romanas: el atrio tras la puerta de la calle, los dormitorios alrededor, el tablinum frente a la puerta y un jardín detrás. Dónde estaban exactamente en esta casa está reconstruido.'),
+        }, epoch);
+        this.info.card = `room-${room.kind}`;
+        return;
+      }
+    }
     if (matKind) { kind = matKind; place = null; }
     else if (place) kind = place.kind;
     else if (STREET_MATS.has(mat)) {
@@ -619,6 +665,25 @@ export class City3DView {
     this.renderCard({ name, sub: [place?.addr ?? '', sub], text, today, note }, epoch);
   }
 
+  /** The room of a house to walk into at a plan point (the smallest that holds it), if any. */
+  roomAt(p: XY): { kind: string; house: NonNullable<Town['houses']>[number]; mapped: boolean } | null {
+    const town = this.town;
+    if (!town?.houses || !town.rooms) return null;
+    let best: { kind: string; house: NonNullable<Town['houses']>[number]; mapped: boolean } | null = null, area = Infinity;
+    for (const hs of town.houses) {
+      const dx = p[0] - hs.o[0], dy = p[1] - hs.o[1];
+      if (Math.abs(dx) > 140 || Math.abs(dy) > 140) continue;
+      const d = dx * hs.f[0] + dy * hs.f[1], q = dx * hs.l[0] + dy * hs.l[1];
+      for (const r of hs.r) {
+        if (d < r[1] || d > r[2] || q < r[3] || q > r[4]) continue;
+        // The smallest room that holds the point; the gardens (drawn by their outline's box) give way to rooms.
+        const kind = town.rooms[r[0]], a = (r[2] - r[1]) * (r[4] - r[3]) * (kind === 'peristyle' || kind === 'garden' ? 4 : 1);
+        if (a < area) { area = a; best = { kind, house: hs, mapped: r[5] === 1 }; }
+      }
+    }
+    return best;
+  }
+
   /** Fly the camera to a place, keeping the direction it looks from. */
   flyTo(at: XY, dist: number) {
     const c = this.controls;
@@ -643,9 +708,10 @@ export class City3DView {
     return { x: t.x, z: t.z, dist: this.camera.position.distanceTo(t) };
   }
 
-  /** The ground's height under a point (in the layers of `epoch`), or null off the model. */
-  groundAt(x: number, z: number, epoch: 'then' | 'now'): number | null {
-    this.ray.set(new THREE.Vector3(x, 12, z), new THREE.Vector3(0, -1, 0));
+  /** The ground's height under a point (in the layers of `epoch`), or null off the model. `from`: how high to look
+   * down from (v0.85.0: a walker looks from just above the head, so a gallery's floor overhead is not the ground). */
+  groundAt(x: number, z: number, epoch: 'then' | 'now', from = 12): number | null {
+    this.ray.set(new THREE.Vector3(x, from, z), new THREE.Vector3(0, -1, 0));
     this.ray.layers.set(epoch === 'then' ? THEN : NOW);
     this.ray.far = 30;
     const g = this.ray.intersectObjects(this.ground, false)[0];
@@ -687,12 +753,12 @@ export class City3DView {
       if (block) w.goal = null;
       else {
         const nx = w.pos.x + move.x, nz = w.pos.z + move.z;
-        const g = this.groundAt(nx, nz, epoch);
+        const g = this.groundAt(nx, nz, epoch, w.pos.y + 1.5);
         if (g !== null && g - w.pos.y < 0.45) w.pos.set(nx, g, nz);
         else w.goal = null;
       }
     } else {
-      const g = this.groundAt(w.pos.x, w.pos.z, epoch);
+      const g = this.groundAt(w.pos.x, w.pos.z, epoch, w.pos.y + 1.5);
       if (g !== null) w.pos.y = g;
     }
     this.camera.position.set(w.pos.x, w.pos.y + EYE, w.pos.z);

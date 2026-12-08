@@ -114,13 +114,15 @@ export function wall(M, a, b, o) {
         [[u0 + s0, l0], [u0 + s1, l1], [u0 + s1, h1], [u0 + s0, h0]], [o.seed ?? 0, o.faces?.[si] ?? 1, cert, o.aux ?? 0]);
     }
     // The top of the wall, where the wall reaches up to it (none when a roof hides it: noTop).
-    if (!o.noTop && (!op || T[0] > op.head + 0.01)) {
+    if (!o.noTop && !o.facesOnly && (!op || T[0] > op.head + 0.01)) {
       const tc = o.survive ? (o.certHigh ?? 2) : (o.cert ?? 2);
       quad(M, o.mats[0], layer, [[...at(s0, 1), T[0]], [...at(s1, 1), T[1]], [...at(s1, -1), T[1]], [...at(s0, -1), T[0]]], [0, 0, 1],
         [[u0 + s0, 0], [u0 + s1, 0], [u0 + s1, t2 * 2], [u0 + s0, t2 * 2]], [o.seed ?? 0, 2, tc, o.aux ?? 0]);
     }
   }
   // The ends.
+  // (facesOnly: the faces alone, the rest drawn with the other face, v0.85.0.)
+  if (o.facesOnly) return;
   if (o.caps !== false) for (const [s, dir, k] of [[0, -1, 0], [L, 1, 1]]) {
     if (Array.isArray(o.caps) && !o.caps[k]) continue;
     if (ops.some((q) => s >= q.t0 - 1e-3 && s <= q.t1 + 1e-3)) continue;

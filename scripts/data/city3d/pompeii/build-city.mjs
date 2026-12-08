@@ -243,6 +243,8 @@ const dugAt = (p) => inMP(p, DUG);
 // ---- Tiles -------------------------------------------------------------------------------------------------------------
 const GRID = { x0: -600, y0: -240, w: 320, h: 240 };
 const M = new Meshes(GRID);
+// The insides of the houses to walk into (v0.85.0): a file of their own, loaded after the town is on the screen.
+const MI = new Meshes(GRID);
 const TILES = [];
 for (let j = 0; j < 3; j++) for (let i = 0; i < 4; i++) { const x0 = GRID.x0 + i * GRID.w, y0 = GRID.y0 + j * GRID.h; TILES.push({ c: [x0 + GRID.w / 2, y0 + GRID.h / 2], box: [[[x0, y0], [x0 + GRID.w, y0], [x0 + GRID.w, y0 + GRID.h], [x0, y0 + GRID.h], [x0, y0]]] }); }
 /** A big shape cut by the tiles, each piece made in its own tile. */
@@ -375,6 +377,29 @@ for (const lot of lots) {
   lot.cert = lot.place ? SURE.recorded : lot.dug ? SURE.similar : SURE.imagined;
 }
 
+// A few big houses open on a street that is not the nearest to their middle (v0.85.0): the House of the Faun on Via
+// della Fortuna, the Vettii on their lane. town.json says which.
+const DOMUS_CUR = JSON.parse(readFileSync(`${SRC}/town.json`, 'utf8')).places.filter((p) => p.domus);
+for (const lot of lots) {
+  const cur = lot.place && DOMUS_CUR.find((p) => new RegExp(p.match).test(lot.place.name));
+  if (!cur) continue;
+  lot.cur = cur.domus;
+  if (!cur.domus.front) continue;
+  const re = new RegExp(cur.domus.front);
+  let best = null;
+  for (const fr of lot.block.fronts) {
+    // The street outside this edge (the fronts' n points into the block).
+    const m = [(fr.a[0] + fr.c[0]) / 2 - fr.n[0] * 3, (fr.a[1] + fr.c[1]) / 2 - fr.n[1] * 3];
+    let st = null, sd = 12;
+    for (const s of streets) for (let i = 1; i < s.pts.length; i++) { const d = segDist(m, s.pts[i - 1], s.pts[i]).d; if (d < sd) { sd = d; st = s; } }
+    if (!st || !re.test(st.name)) continue;
+    const d = segDist(lot.at, fr.a, fr.c).d;
+    if (!best || d < best.d) best = { d, fr };
+  }
+  if (!best) { console.warn(`no front on ${cur.domus.front} for ${lot.place.name}`); continue; }
+  const fr = best.fr, t = (lot.at[0] - fr.a[0]) * fr.d[0] + (lot.at[1] - fr.a[1]) * fr.d[1];
+  lot.fr = fr; lot.o = [fr.a[0] + fr.d[0] * t, fr.a[1] + fr.d[1] * t]; lot.f = fr.n; lot.l = fr.d;
+}
 // ---- Courtyards: an atrium open to the sky, a garden behind in the deeper plots ------------------------------------------
 const rect = (o, f, l, d0, d1, l0, l1) => [[[0, 0], [1, 0], [1, 1], [0, 1], [0, 0]].map(([a, b]) => { const d = d0 + (d1 - d0) * b, q = l0 + (l1 - l0) * a; return [o[0] + f[0] * d + l[0] * q, o[1] + f[1] * d + l[1] * q]; })];
 const gardenOpens = union(...D.opens.filter((o) => o.kind === 'garden' || o.kind === 'grass').map((o) => [[close(o.poly)]]));
@@ -382,8 +407,15 @@ for (const lot of lots) {
   lot.courts = [];
   const kind = lot.place?.kind;
   if (kind && kind !== 'house' && kind !== 'other') continue;
+  // OpenStreetMap draws some houses' courtyards as holes in their outline (the House of the Vettii's peristyle): the
+  // hole is the house's own garden (v0.85.0).
+  const holes = lot.mp.flatMap((p) => p.slice(1)).filter((r) => Math.abs(ringArea(r)) > 25);
+  if (holes.length) {
+    lot.mp = lot.mp.map((p) => [p[0]]);
+    for (const r of holes) lot.courts.push({ mp: [[r]], kind: 'garden', src: 'osm', cols: [] });
+  }
   // OpenStreetMap's gardens in it.
-  const og = inter(lot.mp, gardenOpens);
+  const og = holes.length ? diff(inter(lot.mp, gardenOpens), union(...lot.courts.map((c) => c.mp))) : inter(lot.mp, gardenOpens);
   for (const poly of og) if (mpArea([poly]) > 25) lot.courts.push({ mp: [poly], kind: 'garden', src: 'osm', cols: [] });
   const { o, f, l } = lot;
   const pr = lot.mp[0][0].map((p) => [(p[0] - o[0]) * f[0] + (p[1] - o[1]) * f[1], (p[0] - o[0]) * l[0] + (p[1] - o[1]) * l[1]]);
@@ -392,9 +424,22 @@ for (const lot of lots) {
   if (lot.area < 110 || Dm < 10 || W < 7) continue;
   const inner = grow(lot.mp, -1.6);
   const dc = Math.max(5, Math.min(10, 0.3 * Dm)), od = Math.max(2.2, Math.min(4, 0.14 * Dm)), ow = Math.max(2.2, Math.min(4.5, 0.2 * W));
+  // One atrium, or two side by side in the grandest houses (the House of the Faun).
+  const nA = lot.cur?.atria ?? 1;
+  for (let ia = 0; ia < nA; ia++) {
+    const lc0 = l0 + (W * (ia + 0.5)) / nA, owA = nA > 1 ? Math.max(2.2, Math.min(4.5, (0.2 * W) / nA)) : ow;
+    // Where the outline is skewed, a little deeper in or nearer the middle until it fits (a second atrium only).
+    const tries = ia === 0 ? [[0, 0]] : [0, 2, 4, 6].flatMap((dd) => [0, 1.5, 3].map((dl) => [dd, dl]));
+    for (const [dd, dl] of tries) {
+      const dcA = dc + dd, lc = lc0 + Math.sign((l0 + l1) / 2 - lc0) * dl;
+      const comp = [rect(o, f, l, dcA - od / 2, dcA + od / 2, lc - owA / 2, lc + owA / 2)];
+      if (mpArea(inter(comp, inner)) > 0.95 * mpArea(comp) && !inter(comp, union(...lot.courts.map((c) => c.mp).concat([[]]))).length) {
+        lot.courts.push({ mp: comp, kind: 'compluvium', src: 'rule', cols: [], basin: { o, f, l, d0: dcA - od / 2, d1: dcA + od / 2, l0: lc - owA / 2, l1: lc + owA / 2 } });
+        break;
+      }
+    }
+  }
   const lc = (l0 + l1) / 2;
-  const comp = [rect(o, f, l, dc - od / 2, dc + od / 2, lc - ow / 2, lc + ow / 2)];
-  if (mpArea(inter(comp, inner)) > 0.95 * mpArea(comp) && !inter(comp, union(...lot.courts.map((c) => c.mp).concat([[]]))).length) lot.courts.push({ mp: comp, kind: 'compluvium', src: 'rule', cols: [], basin: { o, f, l, d0: dc - od / 2, d1: dc + od / 2, l0: lc - ow / 2, l1: lc + ow / 2 } });
   if (Dm > 21 && W > 10 && !lot.courts.some((c) => c.src === 'osm')) {
     const g0 = Math.max(dc + od / 2 + 5, 0.55 * Dm), g1 = Math.min(Dm - 1.5, g0 + Math.min(18, 0.4 * Dm));
     const gl0 = l0 + 0.14 * W + 1.6, gl1 = l1 - 0.14 * W - 1.6;
@@ -408,7 +453,7 @@ for (const lot of lots) {
         addLine(P(g0 + 2.2, gl0 + 2.2), P(g0 + 2.2, gl1 - 2.2));
         addLine(P(g0 + 2.2 + 2.8, gl0 + 2.2), P(g1 - 1.2, gl0 + 2.2));
         addLine(P(g0 + 2.2 + 2.8, gl1 - 2.2), P(g1 - 1.2, gl1 - 2.2));
-        lot.courts.push({ mp, kind: 'peristyle', src: 'rule', cols });
+        lot.courts.push({ mp, kind: 'peristyle', src: 'rule', cols, frame: { g0, g1, gl0, gl1 } });
       }
     }
   }
@@ -457,6 +502,279 @@ const nearBlockEdge = (a, b) => {
   return L1 > 1.5 && Math.abs((b[0] - a[0]) * (q[0] - p[0]) + (b[1] - a[1]) * (q[1] - p[1])) / (L1 * L2 || 1) > 0.94;
 };
 const colProfile = (h) => [[0.24, 0], [0.24, h - 0.3], [0.34, h - 0.05], [0.34, h]];
+// ---- Houses to walk into (v0.85.0) -------------------------------------------------------------------------------------
+// In the dug-out part the bigger houses with an atrium are drawn inside too, laid out as Roman houses were: from the
+// street door the entrance passage (fauces); the atrium round its opening to the sky (compluvium) with the rain basin
+// (impluvium) under it; bedrooms (cubicula) down its sides and two open bays (alae) at its far end; the tablinum facing
+// the door, dining rooms (triclinia) beside it; behind, the peristyle's garden in its colonnade with rooms off its walks,
+// or a small garden (hortus). OpenStreetMap maps the walls of the ruins only in part, so the rooms are laid out by rule
+// (as sure as "like other buildings of the time"); its gardens and columns are kept where it maps them.
+const TI = 0.3; // an inner wall's thickness
+const ROOM_KINDS = ['fauces', 'atrium', 'ala', 'cubiculum', 'tablinum', 'triclinium', 'peristyle', 'exedra', 'hortus', 'garden'];
+const roomsOut = []; // the rooms, for their cards
+const DM = { houses: 0, skipped: 0, rooms: 0, walls: 0, doors: 0, peristyles: 0, horti: 0 };
+for (const lot of lots) {
+  if (lot.place && lot.place.kind !== 'house') continue;
+  if (!lot.dug || lot.area < 150) continue;
+  const comps = lot.courts.filter((c) => c.kind === 'compluvium').sort((a, b) => a.basin.l0 - b.basin.l0);
+  if (!comps.length) continue;
+  const { o, f, l } = lot;
+  const P = (d, q) => [o[0] + f[0] * d + l[0] * q, o[1] + f[1] * d + l[1] * q];
+  const DQ = (p) => [(p[0] - o[0]) * f[0] + (p[1] - o[1]) * f[1], (p[0] - o[0]) * l[0] + (p[1] - o[1]) * l[1]];
+  const pr = lot.mp[0][0].map(DQ);
+  const Dm = Math.max(...pr.map((p) => p[0])), L0 = Math.min(...pr.map((p) => p[1])), L1 = Math.max(...pr.map((p) => p[1]));
+  // Where the plot's outline is along a line into it (the front wall stands on it).
+  const frontAt = (q) => { for (let d = -4; d < 14; d += 0.1) if (inMP(P(d, q), lot.mp)) return d; return null; };
+  const inside = (d, q) => inMP(P(d, q), lot.mp);
+  const hC = Math.min(lot.eave - 0.3, FLOOR + 4.1), hA = lot.eave - 0.3;
+  const W_ = []; // walls: { a: [d, q], b: [d, q], ops: [[from, to, head]] } (from and to: metres along the wall from a)
+  const R_ = []; // rooms: { k, d0, d1, q0, q1 } or { k, mp }
+  const doors = []; // the street doors, on the outline: [d, q]
+  const atria = [];
+  const horti = [];
+  const peri = lot.courts.find((c) => c.kind === 'peristyle' && c.frame);
+  const osmC = lot.courts.filter((c) => c.src === 'osm');
+  // How deep the front part (atrium, tablinum) may reach: to the peristyle, or to OpenStreetMap's gardens.
+  const Dback = peri ? peri.frame.g0 : osmC.length ? Math.min(...osmC.flatMap((c) => c.mp[0][0].map((p) => DQ(p)[0]))) - 2.6 : Infinity;
+  const cuts = [L0, ...comps.slice(1).map((c, i) => (comps[i].basin.l1 + c.basin.l0) / 2), L1];
+  let ok = true;
+  const door = (at, w = 1.05, head = FLOOR + 2.45) => [at - w / 2, at + w / 2, head];
+  // A strip of rooms from d0 to d1 between q = s0 and s1, its doors in the wall at q = wq (one of its edges); a wide
+  // strip is two or more rows of rooms, the outer ones opening into the inner. kindOf(d middle, depth, first): the room.
+  const strip = (s0, s1, wq, d0, d1, wa, kindOf, deep, ala, wb = d1) => {
+    const nc = Math.max(1, Math.ceil((s1 - s0) / 5.5)), cw = (s1 - s0) / nc, out = wq === s1 ? -1 : 1;
+    const n = Math.max(1, Math.round((d1 - d0) / deep)), dd = (d1 - d0) / n;
+    for (let j = 1; j < n; j++) W_.push({ a: [d0 + j * dd, s0 === L0 ? s0 - 1 : s0], b: [d0 + j * dd, s1 === L1 ? s1 + 1 : s1], ops: [] });
+    for (let ci = 0; ci < nc; ci++) {
+      const qa = wq + out * ci * cw, qb = qa + out * cw, ops = [];
+      for (let j = n - 1; j >= 0; j--) {
+        const r0 = d0 + j * dd, r1 = r0 + dd, dm = (r0 + r1) / 2;
+        const k = ci === 0 ? kindOf(dm, dd, j === 0) : 'cubiculum';
+        R_.push({ k, d0: r0, d1: r1, q0: Math.min(qa, qb), q1: Math.max(qa, qb) });
+        ops.push(k === 'ala' && ala ? [r0 + 0.3 - wa, r1 - 0.3 - wa, Math.min(hC, FLOOR + 3.6)] : door(dm - wa));
+      }
+      W_.push({ a: [wa, qa], b: [wb, qa], ops });
+    }
+  };
+  for (const [k, c] of comps.entries()) {
+    const b = c.basin, uL0 = cuts[k], uL1 = cuts[k + 1], lc = (b.l0 + b.l1) / 2;
+    const fr0 = frontAt(lc);
+    if (fr0 === null) { ok = false; break; }
+    const front = fr0 + 0.225; // the front wall's inner face
+    const aw = Math.max(6.5, Math.min(14, b.l1 - b.l0 + 6.4));
+    let aL0 = Math.max(uL0, lc - aw / 2), aL1 = Math.min(uL1, lc + aw / 2);
+    if (aL0 - uL0 < 2.6) aL0 = uL0;
+    if (uL1 - aL1 < 2.6) aL1 = uL1;
+    let aD0 = Math.max(front + 3.2, b.d0 - 2.8);
+    if (aD0 > b.d0 - 0.8) aD0 = b.d0 - 0.8;
+    let aD1 = b.d1 + 2.8;
+    if (aD0 - front < 1.6 || aD1 > Dm - 0.6) { ok = false; break; }
+    // The atrium must lie in the plot: where the outline cuts a corner off (a shop in the front, the House of the
+    // Faun's second atrium), the atrium is made smaller on that side, down to a walk of 1.2 m round its basin;
+    // past that, the house stays shut.
+    const corners = () => [[aD0, aL0 + 0.2], [aD0, aL1 - 0.2], [aD1, aL0 + 0.2], [aD1, aL1 - 0.2]].map(([d, q]) => inside(d, q));
+    for (let it = 0, cs = corners(); it < 40 && !cs.every(Boolean); it++, cs = corners()) {
+      const [a, bq, c2, d2] = cs;
+      let moved = false;
+      if ((!bq || !d2) && aL1 - 0.4 >= b.l1 + 1.2) { aL1 -= 0.4; moved = true; }
+      if ((!a || !c2) && aL0 + 0.4 <= b.l0 - 1.2) { aL0 += 0.4; moved = true; }
+      if (!moved && (!a || !bq) && aD0 + 0.4 <= b.d0 - 1.2) { aD0 += 0.4; moved = true; }
+      if (!moved && (!c2 || !d2) && aD1 - 0.4 >= b.d1 + 1.2) { aD1 -= 0.4; moved = true; }
+      if (!moved) break;
+    }
+    if (!corners().every(Boolean)) { ok = false; break; }
+    // The back of the front part: the tablinum's band, then the peristyle or OpenStreetMap's garden, or a garden here.
+    const back = Math.min(Dback, Dm);
+    // (The House of the Vettii has none: its atrium opens straight on to the peristyle.)
+    let tB = back - aD1 >= 2.6 && lot.cur?.tablinum !== false ? Math.min(back, aD1 + 5.5) : aD1;
+    if (!Number.isFinite(Dback) && Dm - tB > 4 && tB > aD1) horti.push({ d0: tB + TI / 2, d1: Dm, q0: uL0, q1: uL1 });
+    const behind = Number.isFinite(Dback) || horti.length > 0 || tB < Dm - 2;
+    atria.push({ b, c, aD0, aD1, aL0, aL1, lc, k });
+    // The entrance passage, from the street door to the atrium; a room either side of it where there is room.
+    const fqL = lc - 1.0 - aL0 >= 2.2 ? lc - 1.0 : aL0, fqR = aL1 - (lc + 1.0) >= 2.2 ? lc + 1.0 : aL1;
+    doors.push([fr0, lc]);
+    R_.push({ k: 'fauces', d0: front, d1: aD0, q0: fqL, q1: fqR });
+    if (fqL > aL0) { W_.push({ a: [fr0, fqL], b: [aD0, fqL], ops: [] }); R_.push({ k: 'cubiculum', d0: front, d1: aD0, q0: aL0, q1: fqL }); }
+    if (fqR < aL1) { W_.push({ a: [fr0, fqR], b: [aD0, fqR], ops: [] }); R_.push({ k: 'cubiculum', d0: front, d1: aD0, q0: fqR, q1: aL1 }); }
+    // The atrium's front wall: the passage opens into it; the front rooms' doors.
+    {
+      const ops = [[fqL - aL0, fqR - aL0, Math.min(hC, FLOOR + 3.3)]];
+      if (fqL > aL0) ops.push(door((aL0 + fqL) / 2 - aL0));
+      if (fqR < aL1) ops.push(door((fqR + aL1) / 2 - aL0));
+      W_.push({ a: [aD0, aL0], b: [aD0, aL1], ops });
+    }
+    R_.push({ k: 'atrium', d0: aD0, d1: aD1, q0: aL0, q1: aL1 });
+    // The rooms down the atrium's sides (and on beside the front rooms and the tablinum), each with its door on the
+    // atrium's side; the last on each side in the atrium's length is an ala, open across.
+    for (const [s0, s1, wq] of [[uL0, aL0, aL0], [aL1, uL1, aL1]]) {
+      if (s1 - s0 < 2.6) continue;
+      let alaDone = false;
+      strip(s0, s1, wq, front, tB, fr0, (dm, dd) => {
+        if (dm > aD0 && dm < aD1 && !alaDone && dd > 2.4) { alaDone = true; return 'ala'; }
+        return dm < aD1 ? 'cubiculum' : 'triclinium';
+      }, 3.8, true);
+    }
+    // Between two atria's houses (the House of the Faun): a wall down the cut.
+    if (k > 0) W_.push({ a: [fr0, uL0], b: [tB, uL0], ops: [] });
+    // The tablinum facing the door, a dining room either side of it where there is room.
+    if (tB > aD1) {
+      const Wc = aL1 - aL0, tw = Wc >= 8.6 ? Math.min(5.2, Wc - 4.6) : Wc;
+      const t0 = lc - tw / 2, t1 = lc + tw / 2;
+      const ops = [[Math.max(t0, aL0) + 0.35 - aL0, Math.min(t1, aL1) - 0.35 - aL0, Math.min(hC, FLOOR + 3.6)]];
+      const backOps = [];
+      R_.push({ k: 'tablinum', d0: aD1, d1: tB, q0: Math.max(t0, aL0), q1: Math.min(t1, aL1) });
+      if (tw < Wc) {
+        for (const [q0, q1] of [[aL0, t0], [t1, aL1]]) {
+          R_.push({ k: 'triclinium', d0: aD1, d1: tB, q0, q1 });
+          ops.push(door((q0 + q1) / 2 - aL0, 1.2));
+          backOps.push(door((q0 + q1) / 2 - uL0, 1.2));
+        }
+        W_.push({ a: [aD1, t0], b: [tB, t0], ops: [] }, { a: [aD1, t1], b: [tB, t1], ops: [] });
+      }
+      W_.push({ a: [aD1, aL0], b: [aD1, aL1], ops });
+      // Its back: open on to the garden behind (a wide opening), or a wall.
+      if (behind) {
+        backOps.push(tw > 3 ? [Math.max(t0, aL0) + 0.5 - uL0, Math.min(t1, aL1) - 0.5 - uL0, Math.min(hC, FLOOR + 3.4)] : door(lc - uL0, 1.4));
+        // The side strips' last rooms open on to it too.
+        if (aL0 - uL0 >= 2.6) backOps.push(door((uL0 + aL0) / 2 - uL0));
+        if (uL1 - aL1 >= 2.6) backOps.push(door((aL1 + uL1) / 2 - uL0));
+        W_.push({ a: [tB, uL0 - (k === 0 ? 1 : 0)], b: [tB, uL1 + (k === comps.length - 1 ? 1 : 0)], ops: backOps.map(([a, b2, h]) => [a + (k === 0 ? 1 : 0), b2 + (k === 0 ? 1 : 0), h]) });
+      }
+    } else if (behind) {
+      // No room for a tablinum: the atrium's back wall, with a door through to the garden behind.
+      const adj = k === 0 ? 1 : 0, wide = lot.cur?.tablinum === false && aL1 - aL0 > 5;
+      W_.push({ a: [aD1, uL0 - adj], b: [aD1, uL1 + (k === comps.length - 1 ? 1 : 0)], ops: [wide ? [aL0 + 1.2 - uL0 + adj, aL1 - 1.2 - uL0 + adj, Math.min(hC, FLOOR + 3.6)] : door(lc - uL0 + adj, 1.4)] });
+    }
+  }
+  if (!ok) { DM.skipped++; continue; }
+  // The peristyle laid out by rule: rooms down both sides off its walks, a room across the back of the garden.
+  if (peri) {
+    const { g0, g1, gl0, gl1 } = peri.frame;
+    for (const [s0, s1, wq] of [[L0, gl0, gl0], [gl1, L1, gl1]]) {
+      if (s1 - s0 < 2.4) continue;
+      strip(s0, s1, wq, g0, Dm, g0, (dm, dd, first) => (first && dd > 3.5 ? 'triclinium' : 'cubiculum'), 4.2, false, Dm + 1);
+    }
+    R_.push({ k: 'peristyle', d0: g0, d1: g1, q0: gl0, q1: gl1 });
+    if (Dm - g1 >= 2.8) R_.push({ k: 'exedra', d0: g1, d1: Dm, q0: gl0, q1: gl1 });
+    DM.peristyles++;
+  }
+  // OpenStreetMap's gardens: a colonnade round them where it maps the columns (the peristyles of the House of the
+  // Faun); the walks round them open, under the roof.
+  for (const c of osmC) {
+    let near = (D.columns ?? []).map((q) => q.at).filter((p) => inMP(p, lot.mp) && (inMP(p, c.mp) || edges(c.mp).some(([a, b]) => segDist(p, a, b).d < 3.5)));
+    // Where OpenStreetMap maps no columns round a garden known to have had them (the House of the Vettii): a column
+    // at each corner and about every 2.8 m along its edges.
+    if (near.length < 4 && lot.cur?.peristyle) {
+      near = [];
+      for (const [a, b] of edges(c.mp)) { const L = Math.hypot(b[0] - a[0], b[1] - a[1]), n = Math.max(1, Math.round(L / 2.8)); for (let i = 0; i < n; i++) near.push([a[0] + ((b[0] - a[0]) * i) / n, a[1] + ((b[1] - a[1]) * i) / n]); }
+    }
+    if (near.length >= 4) {
+      const hp = hull(near);
+      c.mp = inter(union(c.mp, [[[...hp, hp[0]]]]), lot.mp);
+      c.cols = near;
+      c.kind = 'peristyle';
+      DM.peristyles++;
+    }
+    R_.push({ k: c.kind === 'peristyle' ? 'peristyle' : 'garden', mp: inter(grow(c.mp, 2.6), lot.mp), osm: true });
+  }
+  // A small garden at the back of the houses without a peristyle: open to the sky.
+  for (const h of horti) {
+    const mp = inter([[[P(h.d0, h.q0 - 1), P(h.d0, h.q1 + 1), P(h.d1 + 1, h.q1 + 1), P(h.d1 + 1, h.q0 - 1), P(h.d0, h.q0 - 1)]]], lot.mp);
+    if (mpArea(mp) < 12) continue;
+    lot.courts.push({ mp, kind: 'garden', src: 'rule', hortus: true, cols: [] });
+    R_.push({ k: 'hortus', mp });
+    DM.horti++;
+  }
+  lot.domus = { W: W_, R: R_, doors: doors.map(([d, q]) => P(d, q)), atria, hC, hA, P, DQ, fr: doors.map(([d]) => d) };
+  lot.doorDone = true;
+  DM.houses++;
+  DM.walls += W_.length;
+  DM.doors += W_.reduce((s, w) => s + w.ops.length, 0);
+  for (const r of R_) {
+    const mp = r.mp ?? inter([[[P(r.d0, r.q0), P(r.d0, r.q1), P(r.d1, r.q1), P(r.d1, r.q0), P(r.d0, r.q0)]]], lot.mp);
+    if (!mp.length) continue;
+    const big = mp.reduce((a, p) => (mpArea([p]) > mpArea([a]) ? p : a));
+    if (mpArea([big]) < 2) continue;
+    roomsOut.push({ k: r.k, poly: big[0].map((x) => x.map(r2)), lot });
+    DM.rooms++;
+  }
+}
+console.log('houses to walk into', DM);
+// Drawing a house to walk into: its inner walls with their doorways, the ceilings, the atrium's roof sloping in to its
+// opening and the basin under it, the colonnade round the peristyle's garden.
+function drawDomus(lot) {
+  const M = MI.at(...lot.at);
+  const { W, P, hC, hA, atria } = lot.domus;
+  const ec = [lot.seed, 2, SURE.similar, 0];
+  for (const w of W) {
+    const a = P(...w.a), b = P(...w.b);
+    if (Math.hypot(b[0] - a[0], b[1] - a[1]) < 0.3) continue;
+    for (const piece of clipLine([a, b], lot.mp)) {
+      const p0 = piece[0], p1 = piece.at(-1), s0 = Math.hypot(p0[0] - a[0], p0[1] - a[1]), L = Math.hypot(p1[0] - p0[0], p1[1] - p0[1]);
+      if (L < 0.4) continue;
+      const openings = w.ops.map(([t0, t1, head]) => ({ t0: t0 - s0, t1: t1 - s0, sill: FLOOR, head }))
+        .filter((q) => q.t1 > 0.25 && q.t0 < L - 0.25).map((q) => ({ ...q, t0: Math.max(0.15, q.t0), t1: Math.min(L - 0.15, q.t1) }));
+      wall(M, p0, p1, { t: TI, base: FLOOR, top: () => hA, mats: ['plaster-in', 'plaster-in'], faces: [1, 1], seed: Math.floor(hash(p0[0], p0[1]) * 255), cert: SURE.similar, layer: 'then', openings, step: 4, noTop: true, reveal: 'plaster-in', lintel: 'wood' });
+    }
+  }
+  // The ceilings: flat under the rooms and the walks; in the atrium, sloping down to the opening.
+  const courtsMP = union(...lot.courts.map((c) => c.mp));
+  const atriumMP = union(...atria.map((t) => [[[P(t.aD0, t.aL0), P(t.aD0, t.aL1), P(t.aD1, t.aL1), P(t.aD1, t.aL0), P(t.aD0, t.aL0)]]]));
+  const ceil = diff(diff(lot.mp, courtsMP), atriumMP);
+  floor(M, ceil, hC, 'wood', 'then', ec, undefined, true);
+  for (const t of atria) {
+    const { b, c } = t, h2 = hA - 0.7;
+    const A = [[t.aD0, t.aL0], [t.aD0, t.aL1], [t.aD1, t.aL1], [t.aD1, t.aL0]], C = [[b.d0, b.l0], [b.d0, b.l1], [b.d1, b.l1], [b.d1, b.l0]];
+    for (let i = 0; i < 4; i++) {
+      const j = (i + 1) % 4, pts = [[...P(...A[i]), hA], [...P(...A[j]), hA], [...P(...C[j]), h2], [...P(...C[i]), h2]];
+      const Lq = Math.hypot(pts[1][0] - pts[0][0], pts[1][1] - pts[0][1]);
+      quad(M, 'wood', 'then', pts, nrmOf(pts[0], pts[1], pts[2]).map((v) => -v), [[0, 0], [Lq, 0], [Lq, 2], [0, 2]], ec);
+    }
+    // The opening's edge, up from the sloping ceiling to the roof; the basin under it: a kerb of marble round the water.
+    rim(M, c.mp, h2, lot.eave + 0.05, 'plaster-out', 'then', [lot.seed, 0, lot.cert, 0], false);
+    const inner = grow(c.mp, -0.3);
+    rim(M, c.mp, FLOOR, FLOOR + 0.2, 'marble', 'then', ec, true);
+    if (inner.length) {
+      floor(M, diff(c.mp, inner), FLOOR + 0.2, 'marble', 'then', ec);
+      rim(M, inner, FLOOR + 0.05, FLOOR + 0.2, 'marble', 'then', ec, false);
+      floor(M, inner, FLOOR + 0.06, 'water', 'then', [0, 2, lot.cert, 0]);
+    }
+  }
+  // The House of the Faun: its bronze dancing faun on a little base in the basin of the main atrium.
+  if (lot.cur?.statue === 'faun' && atria.length) {
+    const t = atria.reduce((x, y) => (P(x.b.d0, x.lc)[0] < P(y.b.d0, y.lc)[0] ? x : y)); // the western one, the Tuscan atrium
+    const ctr = P((t.b.d0 + t.b.d1) / 2, t.lc), ang = Math.atan2(lot.l[1], lot.l[0]), eb = [lot.seed, 2, SURE.recorded, 0];
+    box(M, 'marble', 'then', ctr, FLOOR, 0.62, 0.62, 0.62, ang, eb);
+    const s = 0.62, h0 = FLOOR + 0.62;
+    lathe(M, 'bronze', 'then', ctr, h0, [[0.001, 0], [0.13, 0], [0.12, 0.72], [0.17, 0.95], [0.2, 1.25], [0.15, 1.42], [0.07, 1.48], [0.1, 1.56], [0.1, 1.72], [0.001, 1.8]].map(([r, h]) => [r * s, h * s]), 8, eb);
+    for (const sg of [-1, 1]) box(M, 'bronze', 'then', [ctr[0] + lot.l[0] * sg * 0.15, ctr[1] + lot.l[1] * sg * 0.15], h0 + 1.3 * s, 0.06, 0.06, 0.5, ang, eb);
+  }
+  // Its second atrium (the eastern one) is tetrastyle: four columns at the corners of the opening hold up its roof.
+  if (lot.cur?.tetrastyle && atria.length > 1) {
+    const t = atria.reduce((x, y) => (P(x.b.d0, x.lc)[0] > P(y.b.d0, y.lc)[0] ? x : y)), b = t.b, h2 = hA - 0.7;
+    for (const [d, q] of [[b.d0 + 0.25, b.l0 + 0.25], [b.d0 + 0.25, b.l1 - 0.25], [b.d1 - 0.25, b.l0 + 0.25], [b.d1 - 0.25, b.l1 - 0.25]]) lathe(M, 'column', 'then', P(d, q), FLOOR + 0.2, colProfile(h2 - FLOOR - 0.2).map(([r, h]) => [r * 1.25, h]), 8, [lot.seed, 2, SURE.recorded, 0]);
+  }
+  // The gardens: a colonnade round the peristyle, the beam and the upper wall over it; the sides without columns walled
+  // (a wide opening into the room behind); a garden without columns walled round with a door in each side.
+  for (const c of lot.courts) {
+    if (c.kind === 'compluvium') continue;
+    const cc = c.src === 'osm' ? SURE.recorded : SURE.similar;
+    floor(M, c.mp, FLOOR, 'garden', 'then', [lot.seed, 2, cc, 0]);
+    if (c.hortus) continue;
+    const top = c.cols.length ? hC : lot.eave;
+    for (const p of c.cols) lathe(M, 'column', 'then', p, FLOOR, colProfile(hC - FLOOR), 6, [lot.seed, 2, cc, 0]);
+    if (c.cols.length) rim(M, c.mp, hC, lot.eave, 'plaster-out', 'then', [lot.seed, 0, lot.cert, 1], false);
+    for (const [a, b] of edges(c.mp)) {
+      const Le = Math.hypot(b[0] - a[0], b[1] - a[1]);
+      if (Le < 0.5) continue;
+      if (c.cols.filter((p) => segDist(p, a, b).d < 0.7).length >= 2) continue;
+      const half = c.cols.length ? Math.min(2, Le / 2 - 0.8) : Math.min(0.6, Le / 2 - 0.6);
+      const openings = Le > 2.5 && half > 0.4 ? [{ t0: Le / 2 - half, t1: Le / 2 + half, sill: FLOOR, head: Math.min(top - 0.3, FLOOR + (c.cols.length ? 3.2 : 2.45)) }] : [];
+      const n = [-(b[1] - a[1]) / Le, (b[0] - a[0]) / Le], leftIn = inMP([(a[0] + b[0]) / 2 + n[0] * 0.3, (a[1] + b[1]) / 2 + n[1] * 0.3], c.mp);
+      wall(M, a, b, { t: TI, base: FLOOR, top: () => top, mats: leftIn ? ['plaster-out', 'plaster-in'] : ['plaster-in', 'plaster-out'], faces: leftIn ? [0, 1] : [1, 0], seed: lot.seed, cert: cc, layer: 'then', openings, step: 4, noTop: !c.cols.length, reveal: 'plaster-in', lintel: 'wood' });
+    }
+  }
+}
 // ---- The street level (v0.84.0): where the streets meet, and the street shrines at some of those corners -------------
 // A street's end on another street: a junction. Each end keeps the street it meets (for the stepping stones).
 const junctions = [];
@@ -535,6 +853,9 @@ function frontage(lot, kind, a, b, L, d, n, leftIn, mats, faces, e) {
   const rooms = [];
   let doorU = -1;
   if (!SHOPS.has(kind) && !lot.doorDone && L > 3) { doorU = Math.floor(nU / 2); lot.doorDone = true; }
+  // A house to walk into (v0.85.0): its street doors where its entrance passages begin, open; no shops (the rooms
+  // behind are the house's).
+  const dDoors = lot.domus ? lot.domus.doors.filter((p) => segDist(p, a, b).d < 0.8).map((p) => (p[0] - a[0]) * d[0] + (p[1] - a[1]) * d[1]) : [];
   // A balcony over the pavement along a two-storey front on a main street; its windows are doors.
   const balcony = two && main && L > 5 && walk > 1.2 && rand() < 0.22;
   const m = P(L / 2, 0);
@@ -542,7 +863,10 @@ function frontage(lot, kind, a, b, L, d, n, leftIn, mats, faces, e) {
     const s0 = k * w, s1 = s0 + w, c = (s0 + s1) / 2;
     let use;
     const shrine = shrineSpots.find((sp) => !sp.used && Math.abs((sp.p[0] - a[0]) * n[0] + (sp.p[1] - a[1]) * n[1]) < 1.8 && (() => { const t = (sp.p[0] - a[0]) * d[0] + (sp.p[1] - a[1]) * d[1]; return t > s0 + 0.6 && t < s1 - 0.6; })());
-    if (shrine && w > 2.2) { shrine.used = true; use = 'shrine'; }
+    const dHere = lot.domus ? dDoors.find((sd) => sd >= s0 - 0.01 && sd < s1 + 0.01) : undefined;
+    if (dHere !== undefined) use = 'door';
+    else if (shrine && w > 2.2) { shrine.used = true; use = 'shrine'; }
+    else if (lot.domus) use = 'blank';
     else if (SHOPS.has(kind)) use = k === 0 && kind !== 'shop' ? kind : 'shop';
     else if (k === doorU) use = 'door';
     else { const x = rand(); use = main ? (x < 0.62 ? 'shop' : x < 0.7 ? 'door2' : 'blank') : lane ? (x < 0.12 ? 'shop' : x < 0.3 ? 'door2' : 'blank') : (x < 0.32 ? 'shop' : x < 0.47 ? 'door2' : 'blank'); }
@@ -557,7 +881,7 @@ function frontage(lot, kind, a, b, L, d, n, leftIn, mats, faces, e) {
       shrinesOut.push({ at: P(c, T + 0.6).map(r2), poly: [P(c - 1, T), P(c + 1, T), P(c + 1, T + 0.9), P(c - 1, T + 0.9), P(c - 1, T)].map((x) => x.map(r2)) });
       FR.shrines++;
     }
-    if (w < 2.4 && use !== 'door' && use !== 'door2') use = w < 1.6 ? 'blank' : 'door2';
+    if (w < 2.4 && use !== 'door' && use !== 'door2') use = w < 1.6 || lot.domus ? 'blank' : 'door2';
     FR.units++;
     if (use === 'shop' || use === 'bar' || use === 'bakery' || use === 'fullery') {
       const head = FLOOR + 2.8 + rand() * 0.3;
@@ -572,8 +896,9 @@ function frontage(lot, kind, a, b, L, d, n, leftIn, mats, faces, e) {
       if (depth == null || rand() < 0.12) { q.shut = true; FR.shut++; continue; }
       rooms.push({ s0: s0 + 0.2, s1: s1 - 0.2, depth, q, use });
     } else if (use === 'door' || use === 'door2') {
-      const dw = use === 'door2' ? 1.1 : big ? 2.1 : 1.5, head = use === 'door2' ? FLOOR + 2.4 : big ? FLOOR + 3.5 : FLOOR + 2.8;
-      ops.push({ t0: c - dw / 2, t1: c + dw / 2, sill: FLOOR, head, kind: 'door', use, frame: use === 'door' && (big || rand() < 0.2), bench: use === 'door' && big && walk > 1.05 && rand() < 0.6 });
+      const dw = dHere !== undefined ? 1.5 : use === 'door2' ? 1.1 : big ? 2.1 : 1.5, head = use === 'door2' ? FLOOR + 2.4 : big ? FLOOR + 3.5 : FLOOR + 2.8;
+      const cd = dHere ?? c;
+      ops.push({ t0: cd - dw / 2, t1: cd + dw / 2, sill: FLOOR, head, kind: 'door', use, open: dHere !== undefined, frame: use === 'door' && (big || rand() < 0.2), bench: use === 'door' && big && walk > 1.05 && rand() < 0.6 });
       FR.doors++;
     } else if (!two && kind === 'house' && rand() < 0.45) {
       // A small window high up in a bare wall.
@@ -599,7 +924,10 @@ function frontage(lot, kind, a, b, L, d, n, leftIn, mats, faces, e) {
       FR.notices++;
     }
   }
-  wall(M, a, b, { t: 0.45, base: FLOOR, top: () => lot.eave, mats, faces, one: leftIn ? 1 : 0, seed: lot.seed, cert: lot.cert, layer: 'then', aux: e[3], openings: ops, step: 4, caps: false, noTop: true, reveal: 'plaster-out', lintel: 'wood' });
+  const wo = { t: 0.45, base: FLOOR, top: () => lot.eave, mats, faces, seed: lot.seed, cert: lot.cert, layer: 'then', aux: e[3], openings: ops, step: 4, caps: false, noTop: true, reveal: 'plaster-out', lintel: 'wood' };
+  wall(M, a, b, { ...wo, one: leftIn ? 1 : 0 });
+  // Its inner face only in a house to walk into (elsewhere nobody sees it), with the insides.
+  if (lot.domus) wall(MI.at(...lot.at), a, b, { ...wo, one: leftIn ? 0 : 1, facesOnly: true });
   // What fills the openings: shutters on the closed shops, the door leaves, a threshold of lava; the dark beyond the
   // small windows.
   for (const q of ops) {
@@ -607,7 +935,9 @@ function frontage(lot, kind, a, b, L, d, n, leftIn, mats, faces, e) {
     const face = (t, mat, h0 = q.sill, h1 = q.head, cert = lot.cert) => { const p0 = P(q.t0, t), p1 = P(q.t1, t); quad(M, mat, 'then', [[...p0, h0], [...p1, h0], [...p1, h1], [...p0, h1]], [n[0], n[1], 0], [[0, 0], [W, 0], [W, h1 - h0], [0, h1 - h0]], [lot.seed, 0, cert, 0]); };
     if (q.kind === 'shop' && q.shut) face(0.05, 'wood');
     else if (q.kind === 'door') {
-      face(-0.05, 'wood', q.sill, q.head);
+      // An open door (a house to walk into): its two leaves turned in against the passage's walls.
+      if (q.open) for (const [s, sg] of [[q.t0, 1], [q.t1, -1]]) box(M, 'wood', 'then', P(s + sg * 0.05, -T - 0.4), q.sill, 0.06, (q.t1 - q.t0) / 2, q.head - q.sill - 0.05, ang, [lot.seed, 2, lot.cert, 0]);
+      else face(-0.05, 'wood', q.sill, q.head);
       { const p0 = P(q.t0 - 0.05, T + 0.02), p1 = P(q.t1 + 0.05, T + 0.02), p2 = P(q.t1 + 0.05, -T), p3 = P(q.t0 - 0.05, -T); quad(M, 'stone', 'then', [[...p0, FLOOR + 0.015], [...p1, FLOOR + 0.015], [...p2, FLOOR + 0.015], [...p3, FLOOR + 0.015]], [0, 0, 1], [[0, 0], [W, 0], [W, 0.5], [0, 0.5]], [lot.seed, 2, lot.cert, 0]); }
       if (q.frame) {
         for (const s of [q.t0 - 0.24, q.t1 + 0.24]) {
@@ -709,6 +1039,13 @@ for (const lot of lots) {
       const nb = lotAt(probe);
       if (!nb && nearBlockEdge(a, b)) { frontage(lot, kind, a, b, L, d, n, leftIn, mats, faces, e); tri3.walls++; tri3.setBack = (tri3.setBack ?? 0) + 1; continue; }
       if (nb === lot) continue;
+      // Inside a house to walk into: the inner face of the wall it shares with its neighbours (painted, or the plain
+      // plaster of a garden wall).
+      if (lot.domus) {
+        const ia = [a[0] - n[0] * 0.2, a[1] - n[1] * 0.2], ib = [b[0] - n[0] * 0.2, b[1] - n[1] * 0.2], hA = lot.domus.hA;
+        const yard = lot.courts.some((c) => inMP([m[0] - n[0] * 0.8, m[1] - n[1] * 0.8], c.mp));
+        quad(MI.at(...lot.at), yard ? 'plaster-out' : 'plaster-in', 'then', [[...ia, FLOOR], [...ib, FLOOR], [...ib, hA], [...ia, hA]], [-n[0], -n[1], 0], [[0, FLOOR], [L, FLOOR], [L, hA], [0, hA]], [Math.floor(hash(a[0], a[1]) * 255), yard ? 0 : 1, SURE.similar, 0]);
+      }
       if (nb) {
         if (nb.eave < lot.eave - 0.1) {
           quad(M, 'plaster-out', 'then', [[...a, nb.eave - 0.3], [...b, nb.eave - 0.3], [...b, lot.eave], [...a, lot.eave]], [n[0], n[1], 0], [[0, nb.eave], [L, nb.eave], [L, lot.eave], [0, lot.eave]], [lot.seed, 0, lot.cert, e[3]]);
@@ -720,6 +1057,7 @@ for (const lot of lots) {
       quad(M, 'plaster-out', 'then', [[...a, FLOOR], [...b, FLOOR], [...b, lot.eave], [...a, lot.eave]], [n[0], n[1], 0], [[0, FLOOR], [L, FLOOR], [L, lot.eave], [0, lot.eave]], [lot.seed, 0, lot.cert, e[3]]);
     }
   }
+  if (lot.domus) { drawDomus(lot); continue; }
   // The courtyards: the walls round them, the basin under the atrium's opening, the garden and its columns.
   for (const c of lot.courts) {
     const ce = [lot.seed, 0, c.src === 'osm' ? SURE.recorded : lot.cert, e[3]];
@@ -1680,18 +2018,35 @@ const plan = {
   walks: [...streets, ...porticoWalks].map((s) => ({ w: r2((s.c + s.f) / 2), line: ring2(simplifyLine(s.pts, 0.4)) })),
   streets: Object.values(streets.filter((s) => s.name && s.src === 'osm').reduce((a, s) => { (a[s.name] ??= { name: s.name, cls: s.cls, c: s.c, f: s.f, lines: [] }).lines.push(ring2(s.pts)); return a; }, {})),
   places: cards, kinds, labels, spots,
+  // The houses to walk into (v0.85.0): each in its own frame (o: on its front, f: inwards, l: along the front), its
+  // street doors (along l) and its rooms as [kind, d0, d1, q0, q1, 1 if OpenStreetMap maps it] (kinds: ROOM_KINDS),
+  // for the rooms' cards.
+  rooms: ROOM_KINDS,
+  houses: lots.filter((lot) => lot.domus).map((lot) => {
+    const { R, DQ, doors } = lot.domus, r1 = (v) => Math.round(v * 10) / 10;
+    const rows = R.map((r) => {
+      if (!r.mp) return [ROOM_KINDS.indexOf(r.k), r1(r.d0), r1(r.d1), r1(r.q0), r1(r.q1)];
+      const pts = r.mp.flatMap((poly) => poly[0]).map(DQ);
+      return [ROOM_KINDS.indexOf(r.k), r1(Math.min(...pts.map((x) => x[0]))), r1(Math.max(...pts.map((x) => x[0]))), r1(Math.min(...pts.map((x) => x[1]))), r1(Math.max(...pts.map((x) => x[1]))), ...(r.osm ? [1] : [])];
+    });
+    return { ...(lot.place ? { h: `o${lot.place.id}` } : {}), o: lot.o.map(r2), f: lot.f.map((v) => Math.round(v * 1e4) / 1e4), l: lot.l.map((v) => Math.round(v * 1e4) / 1e4), doors: doors.map((p) => p.map(r2)), r: rows };
+  }),
   dug: DUG.map((poly) => ring2(simplify(poly[0], 1))),
   meshes: null, bin: 'city.bin',
 };
-const { buf, index } = pack(M, new Set(['roof', 'floor', 'garden', 'marble', 'ruinfloor', 'sidewalk', 'meadow', 'water', 'tree', 'slabs', 'sand']));
+const NO_UV = new Set(['roof', 'floor', 'garden', 'marble', 'ruinfloor', 'sidewalk', 'meadow', 'water', 'tree', 'slabs', 'sand']);
+const { buf, index } = pack(M, NO_UV);
 plan.meshes = index;
+const inside = pack(MI, NO_UV);
+plan.inside = { meshes: inside.index, bin: 'city-in.bin' };
 mkdirSync(OUT, { recursive: true });
-const gz = gzipSync(buf, { level: 9 });
+const gz = gzipSync(buf, { level: 9 }), gzIn = gzipSync(inside.buf, { level: 9 });
 writeFileSync(`${OUT}/city.bin`, gz);
+writeFileSync(`${OUT}/city-in.bin`, gzIn);
 writeFileSync(`${OUT}/city.json`, JSON.stringify(plan) + '\n');
 const tris = index.reduce((s, m) => s + m.ni / 3, 0), verts = index.reduce((s, m) => s + m.n, 0);
 const byMat = {}; for (const m of index) byMat[`${m.mat}|${m.layer}`] = (byMat[`${m.mat}|${m.layer}`] ?? 0) + m.ni / 3;
-console.log(`meshes ${index.length}, vertices ${verts}, triangles ${Math.round(tris)}; bin ${(buf.byteLength / 1e6).toFixed(2)} MB, gzipped ${(gz.byteLength / 1e6).toFixed(2)} MB; plan ${(JSON.stringify(plan).length / 1e3).toFixed(0)} kB`);
+console.log(`meshes ${index.length}, vertices ${verts}, triangles ${Math.round(tris)}; bin ${(buf.byteLength / 1e6).toFixed(2)} MB, gzipped ${(gz.byteLength / 1e6).toFixed(2)} MB; the houses' insides ${inside.index.reduce((s, m) => s + m.ni / 3, 0)} triangles, gzipped ${(gzIn.byteLength / 1e6).toFixed(2)} MB; plan ${(JSON.stringify(plan).length / 1e3).toFixed(0)} kB`);
 console.log(Object.entries(byMat).map(([k, v]) => `${k} ${Math.round(v)}`).join('  '));
 if (process.argv.includes('--svg2')) {
   const S = 2.2, ox = 610, oy = 490;
