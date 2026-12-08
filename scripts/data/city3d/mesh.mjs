@@ -251,8 +251,9 @@ export function roof(M, zone, o) {
   return field;
 }
 
-/** A flat floor over a MultiPolygon at height h (texture coordinates: x and y in metres, or uvOf(x, y)). */
-export function floor(M, mp, h, mat, layer, e, uvOf) {
+/** A flat floor over a MultiPolygon at height h (texture coordinates: x and y in metres, or uvOf(x, y)); down: a
+ * ceiling, facing down (v0.84.0: the porches, the porticoes' upper floors, the halls). */
+export function floor(M, mp, h, mat, layer, e, uvOf, down = false) {
   for (const poly of mp) {
     const contour = poly[0].slice(0, -1).map(([x, y]) => new Vector2(x, y));
     const holes = poly.slice(1).map((r) => r.slice(0, -1).map(([x, y]) => new Vector2(x, y)));
@@ -261,10 +262,10 @@ export function floor(M, mp, h, mat, layer, e, uvOf) {
     const tris = ShapeUtils.triangulateShape(contour, holes);
     let b = M.buf(mat, layer, all.length);
     if (all.length > MAXV - 10) throw new Error('floor polygon too big');
-    const ids = all.map((p) => { const uv = uvOf ? uvOf(p.x, p.y) : [p.x - b.ox, p.y - b.oy]; return v3(b, p.x, p.y, h, [0, 0, 1], uv[0], uv[1], e); });
+    const ids = all.map((p) => { const uv = uvOf ? uvOf(p.x, p.y) : [p.x - b.ox, p.y - b.oy]; return v3(b, p.x, p.y, h, [0, 0, down ? -1 : 1], uv[0], uv[1], e); });
     for (const [p, q, r] of tris) {
       const A = all[p], B = all[q], C = all[r];
-      const up = (B.x - A.x) * (C.y - A.y) - (B.y - A.y) * (C.x - A.x) > 0;
+      const up = ((B.x - A.x) * (C.y - A.y) - (B.y - A.y) * (C.x - A.x) > 0) !== down;
       b.idx.push(...(up ? [ids[p], ids[q], ids[r]] : [ids[p], ids[r], ids[q]]));
     }
   }

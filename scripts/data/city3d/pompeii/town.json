@@ -1,5 +1,5 @@
 {
- "about": "Card texts for the whole town of Pompeii in 3D (v0.83.0): kinds of place, the landmarks, the gates and famous houses, matched by build-city.mjs to OpenStreetMap names. Written for Atlas from published descriptions; en, es, pt, fr, de.",
+ "about": "Card texts for the whole town of Pompeii in 3D (v0.83.0; the street level v0.84.0): kinds of place, the landmarks, the gates and famous houses, matched by build-city.mjs to OpenStreetMap names. Written for Atlas from published descriptions; en, es, pt, fr, de.",
  "kinds": {
   "wall": {
    "name": {
@@ -229,6 +229,98 @@
     "pt": "Suas paredes em ruínas.",
     "fr": "Ses murs en ruine.",
     "de": "Seine Mauerreste."
+   }
+  },
+  "fountain": {
+   "name": {
+    "en": "Public fountain",
+    "es": "Fuente pública",
+    "pt": "Fonte pública",
+    "fr": "Fontaine publique",
+    "de": "Öffentlicher Brunnen"
+   },
+   "text": {
+    "en": "Pompeii had about forty fountains like this on its street corners, so that hardly anyone lived more than a short walk from one. Under Augustus an aqueduct brought water from the hills; it reached a water tower by the Vesuvius Gate and ran in lead pipes to smaller towers and on to the fountains, the baths and the richest houses. The basin is four slabs of lava; the water poured from a face carved on the pillar and ran on over the rim, washing the street.",
+    "es": "Pompeya tenía unas cuarenta fuentes como esta en las esquinas, de modo que casi nadie vivía a más de un corto paseo de una. Bajo Augusto un acueducto trajo agua de los montes; llegaba a un depósito junto a la Puerta del Vesubio y corría por tuberías de plomo hasta torres más pequeñas y de allí a las fuentes, las termas y las casas más ricas. La pila es de cuatro losas de lava; el agua salía de un rostro tallado en el pilar y se desbordaba por el borde, lavando la calle.",
+    "pt": "Pompeia tinha cerca de quarenta fontes como esta nas esquinas, de modo que quase ninguém morava a mais de uma curta caminhada de uma. Sob Augusto um aqueduto trouxe água das montanhas; chegava a um reservatório junto à Porta do Vesúvio e corria por canos de chumbo até torres menores e daí às fontes, às termas e às casas mais ricas. A bacia é feita de quatro lajes de lava; a água saía de um rosto esculpido no pilar e transbordava pela borda, lavando a rua.",
+    "fr": "Pompéi avait une quarantaine de fontaines comme celle-ci au coin des rues, si bien que presque personne n’habitait à plus de quelques pas de l’une d’elles. Sous Auguste, un aqueduc amenait l’eau des collines ; elle arrivait à un château d’eau près de la porte du Vésuve et courait dans des tuyaux de plomb jusqu’à de petites tours, puis aux fontaines, aux thermes et aux maisons les plus riches. Le bassin est fait de quatre dalles de lave ; l’eau sortait d’un visage sculpté sur le pilier et débordait, lavant la rue.",
+    "de": "Pompeji hatte etwa vierzig solcher Brunnen an seinen Straßenecken, sodass kaum jemand mehr als ein paar Schritte von einem entfernt wohnte. Unter Augustus brachte eine Wasserleitung Wasser aus den Bergen; es kam in einem Wasserturm am Vesuvtor an und lief in Bleirohren zu kleineren Türmen und weiter zu den Brunnen, den Thermen und den reichsten Häusern. Das Becken besteht aus vier Lavaplatten; das Wasser floss aus einem in den Pfeiler gehauenen Gesicht und lief über den Rand, wobei es die Straße spülte."
+   },
+   "today": {
+    "en": "Many of the fountains survive. On some basins the rim is worn smooth where people leaned on one hand to drink from the spout.",
+    "es": "Muchas fuentes se conservan. En algunas pilas el borde está pulido donde la gente se apoyaba con una mano para beber del caño.",
+    "pt": "Muitas fontes se conservam. Em algumas bacias a borda está gasta onde as pessoas se apoiavam com uma mão para beber da bica.",
+    "fr": "Beaucoup de fontaines sont conservées. Sur certains bassins, le rebord est poli là où l’on s’appuyait d’une main pour boire au jet.",
+    "de": "Viele Brunnen sind erhalten. An manchen Becken ist der Rand glatt gewetzt, wo man sich mit einer Hand aufstützte, um aus dem Wasserspeier zu trinken."
+   }
+  },
+  "shrine": {
+   "name": {
+    "en": "Shrine of the crossroads gods",
+    "es": "Altar de los dioses del cruce",
+    "pt": "Altar dos deuses da encruzilhada",
+    "fr": "Autel des dieux du carrefour",
+    "de": "Altar der Kreuzungsgötter"
+   },
+   "text": {
+    "en": "At many crossings a shrine was painted on the corner house with an altar before it: the Lares of the crossroads, who watched over the neighbourhood, with snakes below, the spirits of the place. The neighbours kept it, often freedmen and slaves, and at the festival of the Compitalia, at the turn of the year, they made offerings there together.",
+    "es": "En muchos cruces había un altar pintado en la casa de la esquina, con un ara delante: los Lares del cruce, que velaban por el barrio, con serpientes debajo, los espíritus del lugar. Lo cuidaban los vecinos, a menudo libertos y esclavos, y en la fiesta de las Compitalia, con el cambio de año, hacían allí ofrendas juntos.",
+    "pt": "Em muitos cruzamentos havia um altar pintado na casa da esquina, com uma ara diante dele: os Lares da encruzilhada, que velavam pelo bairro, com serpentes embaixo, os espíritos do lugar. Os vizinhos cuidavam dele, muitas vezes libertos e escravos, e na festa das Compitália, na virada do ano, faziam ali oferendas juntos.",
+    "fr": "À beaucoup de carrefours, un autel était peint sur la maison d’angle, avec une table d’offrande devant : les Lares du carrefour, qui veillaient sur le quartier, avec en dessous des serpents, les esprits du lieu. Les voisins l’entretenaient, souvent des affranchis et des esclaves, et à la fête des Compitalia, au tournant de l’année, ils y faisaient ensemble des offrandes.",
+    "de": "An vielen Kreuzungen war an das Eckhaus ein Heiligtum gemalt, mit einem Altar davor: die Laren der Kreuzung, die über das Viertel wachten, darunter Schlangen, die Geister des Ortes. Die Nachbarn pflegten es, oft Freigelassene und Sklaven, und am Fest der Compitalia, zur Jahreswende, brachten sie dort gemeinsam Opfer dar."
+   },
+   "today": {
+    "en": "Some of these paintings survive on the corners of the excavated streets, faded, a few still with their altar. Where each one stood in the town still buried is not known: here one is placed at about one main crossing in three.",
+    "es": "Algunas de estas pinturas se conservan en las esquinas de las calles excavadas, desvaídas, unas pocas aún con su ara. Dónde estaba cada una en la parte todavía enterrada no se sabe: aquí se pone una en más o menos uno de cada tres cruces principales.",
+    "pt": "Algumas dessas pinturas se conservam nas esquinas das ruas escavadas, desbotadas, umas poucas ainda com sua ara. Onde ficava cada uma na parte ainda soterrada não se sabe: aqui se coloca uma em mais ou menos um de cada três cruzamentos principais.",
+    "fr": "Certaines de ces peintures subsistent aux angles des rues fouillées, pâlies, quelques-unes encore avec leur autel. On ne sait pas où se trouvait chacune dans la partie encore enfouie : ici, il y en a une à peu près à un grand carrefour sur trois.",
+    "de": "Einige dieser Malereien sind an den Ecken der ausgegrabenen Straßen erhalten, verblasst, ein paar noch mit ihrem Altar. Wo jedes im noch verschütteten Teil stand, weiß man nicht: Hier steht eines an etwa jeder dritten Hauptkreuzung."
+   }
+  },
+  "notice": {
+   "name": {
+    "en": "Painted notice",
+    "es": "Letrero pintado",
+    "pt": "Aviso pintado",
+    "fr": "Affiche peinte",
+    "de": "Aufgemalte Inschrift"
+   },
+   "text": {
+    "en": "Pompeii’s walls were its newspaper. Professional sign painters worked by night on whitewashed panels in red and black: \"I ask you to elect Gaius Julius Polybius aedile, he brings good bread\", written with set abbreviations such as OVF, oro vos faciatis, \"I ask you to elect\". Others announced gladiator shows, flats to let or a lost bronze pot. More than 2,500 election notices are known from the town.",
+    "es": "Las paredes de Pompeya eran su periódico. Rotulistas de oficio trabajaban de noche sobre paneles encalados, en rojo y negro: \"Os pido que elijáis edil a Cayo Julio Polibio, trae buen pan\", con abreviaturas fijas como OVF, oro vos faciatis, \"os pido que elijáis\". Otros anunciaban luchas de gladiadores, pisos en alquiler o una olla de bronce perdida. Se conocen más de 2500 letreros electorales de la ciudad.",
+    "pt": "As paredes de Pompeia eram seu jornal. Pintores de letreiros profissionais trabalhavam à noite sobre painéis caiados, em vermelho e preto: \"Peço que vocês elejam edil Caio Júlio Políbio, ele traz pão bom\", com abreviações fixas como OVF, oro vos faciatis, \"peço que vocês elejam\". Outros anunciavam lutas de gladiadores, apartamentos para alugar ou uma panela de bronze perdida. Conhecem-se mais de 2.500 avisos eleitorais da cidade.",
+    "fr": "Les murs de Pompéi étaient son journal. Des peintres d’enseignes de métier travaillaient la nuit sur des panneaux blanchis à la chaux, en rouge et en noir : « Je vous demande d’élire Caius Julius Polybius édile, il apporte du bon pain », avec des abréviations fixes comme OVF, oro vos faciatis, « je vous demande d’élire ». D’autres annonçaient des combats de gladiateurs, des logements à louer ou une marmite de bronze perdue. On connaît plus de 2 500 affiches électorales de la ville.",
+    "de": "Pompejis Wände waren seine Zeitung. Berufsmäßige Schildermaler arbeiteten nachts auf weiß getünchten Feldern, in Rot und Schwarz: „Ich bitte euch, Gaius Julius Polybius zum Ädil zu wählen, er bringt gutes Brot“, mit festen Abkürzungen wie OVF, oro vos faciatis, „ich bitte euch zu wählen“. Andere kündigten Gladiatorenkämpfe an, Wohnungen zur Miete oder einen verlorenen Bronzetopf. Aus der Stadt kennt man mehr als 2.500 Wahlaufrufe."
+   },
+   "today": {
+    "en": "Many notices were found on the fronts along Via dell’Abbondanza, excavated from 1911 with the walls kept standing; most have faded since. The letters drawn here are made up, so they read as writing from the street without saying anything.",
+    "es": "Muchos letreros aparecieron en las fachadas de la Via dell’Abbondanza, excavada desde 1911 manteniendo los muros en pie; la mayoría se han desvaído desde entonces. Las letras dibujadas aquí son inventadas: desde la calle parecen escritura, pero no dicen nada.",
+    "pt": "Muitos avisos foram encontrados nas fachadas da Via dell’Abbondanza, escavada a partir de 1911 mantendo os muros de pé; a maioria desbotou desde então. As letras desenhadas aqui são inventadas: da rua parecem escrita, mas não dizem nada.",
+    "fr": "Beaucoup d’affiches ont été trouvées sur les façades de la Via dell’Abbondanza, fouillée à partir de 1911 en gardant les murs debout ; la plupart ont pâli depuis. Les lettres dessinées ici sont inventées : de la rue, elles ont l’air d’écriture, mais ne disent rien.",
+    "de": "Viele Inschriften fand man an den Fassaden der Via dell’Abbondanza, die ab 1911 ausgegraben wurde, wobei man die Mauern stehen ließ; die meisten sind seitdem verblasst. Die hier gezeichneten Buchstaben sind erfunden: Von der Straße aus wirken sie wie Schrift, sagen aber nichts."
+   }
+  },
+  "stones": {
+   "name": {
+    "en": "Stepping stones",
+    "es": "Piedras pasaderas",
+    "pt": "Pedras de passagem",
+    "fr": "Pierres de passage",
+    "de": "Trittsteine"
+   },
+   "text": {
+    "en": "Blocks of lava set across the street at the height of the pavements let people cross dry-shod: the streets ran with rainwater, the overflow of the fountains and what was thrown out of the houses. Carts and their mules passed between the blocks, which is why the ruts in the paving line up with the gaps.",
+    "es": "Bloques de lava puestos de lado a lado de la calle a la altura de las aceras dejaban cruzar sin mojarse los pies: por las calles corría el agua de lluvia, el sobrante de las fuentes y lo que se tiraba de las casas. Los carros y sus mulas pasaban entre los bloques, y por eso los surcos del empedrado coinciden con los huecos.",
+    "pt": "Blocos de lava postos de um lado a outro da rua à altura das calçadas deixavam atravessar sem molhar os pés: pelas ruas corria a água da chuva, o excesso das fontes e o que se jogava das casas. As carroças e suas mulas passavam entre os blocos, e por isso os sulcos do calçamento coincidem com os vãos.",
+    "fr": "Des blocs de lave posés en travers de la rue, à la hauteur des trottoirs, permettaient de traverser à pied sec : dans les rues coulaient l’eau de pluie, le trop-plein des fontaines et ce qu’on jetait des maisons. Les chariots et leurs mules passaient entre les blocs, c’est pourquoi les ornières du pavé tombent dans les intervalles.",
+    "de": "Lavablöcke, quer über die Straße auf Höhe der Gehsteige gesetzt, ließen die Leute trockenen Fußes hinüber: In den Straßen floss Regenwasser, der Überlauf der Brunnen und was aus den Häusern geworfen wurde. Karren und ihre Maultiere fuhren zwischen den Blöcken hindurch, deshalb liegen die Spurrillen im Pflaster genau in den Lücken."
+   },
+   "today": {
+    "en": "They are still there at most crossings of the excavated town. Where exactly they stand in the parts still buried is not known: here they are placed a few metres into each street, as at the excavated crossings.",
+    "es": "Siguen ahí en casi todos los cruces de la ciudad excavada. Dónde están exactamente en la parte todavía enterrada no se sabe: aquí se ponen a pocos metros de cada cruce, como en los cruces excavados.",
+    "pt": "Ainda estão lá na maioria dos cruzamentos da cidade escavada. Onde ficam exatamente na parte ainda soterrada não se sabe: aqui são colocadas a poucos metros de cada cruzamento, como nos cruzamentos escavados.",
+    "fr": "Elles sont toujours là à la plupart des carrefours de la ville fouillée. On ne sait pas où elles se trouvent exactement dans la partie encore enfouie : ici, elles sont placées à quelques mètres de chaque carrefour, comme aux carrefours fouillés.",
+    "de": "Sie liegen noch an den meisten Kreuzungen der ausgegrabenen Stadt. Wo genau sie im noch verschütteten Teil liegen, weiß man nicht: Hier liegen sie ein paar Meter von jeder Kreuzung entfernt, wie an den ausgegrabenen Kreuzungen."
    }
   }
  },

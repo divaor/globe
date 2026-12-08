@@ -10844,7 +10844,9 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
 // tap on a house opens its card (what it was in AD 79 and what is left), Walk puts the eye on the street and a tap on
 // the ground walks there; back closes it. The search finds "Pompeii in 3D". v0.83.0: the whole town round the crossroads
 // (every block, the wall and its gates, the landmarks) loads with it; its Go to list flies to the forum, a tap there gives
-// the forum's card, and the part never dug says it is still buried.
+// the forum's card, and the part never dug says it is still buried. v0.84.0: the street level across the town (public
+// fountains, street shrines, painted notices, people in every street) and the first landmarks in detail: the forum's
+// porticoes belong to its card.
 {
   const { page, errors } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=14.485,40.749,8&lang=en');
   const F = (fn, arg) => page.evaluate(fn, arg);
@@ -10880,6 +10882,17 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   const bur = await F(() => { window.atlas.city3d.view.showCard([300, 300], 'then'); return document.querySelector('.c3d-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? ''; });
   check(/^Still buried/.test(bur) && /never been dug/.test(bur), `the part never dug: ${bur.slice(0, 120)}`);
   await F(() => window.atlas.city3d.view.hideCard());
+  const lv = await F(() => {
+    const v = window.atlas.city3d.view, P = v.town.places;
+    const fo = P.find((p) => p.kind === 'fountain'), sh = P.find((p) => p.kind === 'shrine');
+    const txt = (at, mat) => { v.showCard(at, 'then', mat); return document.querySelector('.c3d-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? ''; };
+    const out = { fountains: P.filter((p) => p.kind === 'fountain').length, shrines: P.filter((p) => p.kind === 'shrine').length, walks: v.town.walks.length,
+      fountain: fo ? txt(fo.at) : '', shrine: sh ? txt(sh.at) : '', notice: txt([0, 0], 'notice'), portico: txt([-292.3, -76.2]) };
+    v.hideCard();
+    return out;
+  });
+  check(lv.fountains >= 15 && lv.shrines >= 3 && lv.walks > 100 && /^Public fountain/.test(lv.fountain) && /^Shrine of the crossroads gods/.test(lv.shrine) && /^Painted notice/.test(lv.notice) && /^Forum/.test(lv.portico) && i0.triangles > 750000 && i0.people > 150,
+    `the street level: ${lv.fountains} fountains, ${lv.shrines} shrines, ${lv.walks} streets to walk, ${i0.people} people; cards "${lv.fountain.slice(0, 40)}…", "${lv.shrine.slice(0, 40)}…", "${lv.notice.slice(0, 30)}…"; the forum's portico: "${lv.portico.slice(0, 20)}…"`);
   await seg('Today'); await wait(800);
   const i1 = await info(), t1 = await F(() => document.querySelector('.c3d-title strong')?.textContent ?? '');
   check(i1.epoch === 'now' && /Pompeii today/.test(t1), `Today: ${i1.epoch}, "${t1}"`);
