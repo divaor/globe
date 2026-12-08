@@ -30,6 +30,8 @@ const SURE = { survives: 0, recorded: 1, similar: 2, imagined: 3 };
 
 // ---- The town and the crossroads left out -----------------------------------------------------------------------------
 const close = (r) => (r[0][0] === r.at(-1)[0] && r[0][1] === r.at(-1)[1] ? r : [...r, r[0]]);
+const r2 = (v) => Math.round(v * 100) / 100;
+const nrmOf = (A, B, C) => { const u = [B[0] - A[0], B[1] - A[1], B[2] - A[2]], v = [C[0] - A[0], C[1] - A[1], C[2] - A[2]]; const n = [u[1] * v[2] - u[2] * v[1], u[2] * v[0] - u[0] * v[2], u[0] * v[1] - u[1] * v[0]]; const l = Math.hypot(...n) || 1; return n[2] < 0 ? n.map((x) => -x / l) : n.map((x) => x / l); };
 const RING = close(D.ring);
 const TOWN = [[RING]];
 const WALL_W = 5.5; // the town wall: stone faces with an earth bank between
@@ -149,6 +151,37 @@ for (const poly of diff(INSIDE, union(...streets.map((s) => bufferLine(s.pts, s.
   if (mpArea([poly]) <= 40) continue;
   if (share(poly) < 0.6) blocksAll.push(...cutBlock(poly)); else blocksAll.push(poly);
 }
+// The forum's porticoes (v0.84.0): OpenStreetMap maps a way round the square under its colonnades. It parts the blocks
+// as a street does, but no cart went there: no carriageway, kerbs or stepping stones; the porticoes' floor instead, and
+// people walking.
+const FORUM_P = D.places.find((p) => p.kind === 'forum' && /^Foro/.test(p.name ?? '') && !/Triangolare/.test(p.name));
+const FORUM_MP = FORUM_P ? [[close(Array.isArray(FORUM_P.poly[0][0]) ? FORUM_P.poly[0] : FORUM_P.poly)]] : [];
+const porticoWalks = [];
+if (FORUM_MP.length) {
+  const zone = grow(FORUM_MP, 4.5);
+  const kept = [];
+  for (const s of streets) {
+    // Every 2 metres, then cut into runs in the forum's porticoes and runs outside them.
+    const pts = [s.pts[0]];
+    for (let i = 1; i < s.pts.length; i++) {
+      const a = s.pts[i - 1], b = s.pts[i], n = Math.max(1, Math.ceil(Math.hypot(b[0] - a[0], b[1] - a[1]) / 2));
+      for (let k = 1; k <= n; k++) pts.push([a[0] + ((b[0] - a[0]) * k) / n, a[1] + ((b[1] - a[1]) * k) / n]);
+    }
+    const flag = (i) => inMP([(pts[i - 1][0] + pts[i][0]) / 2, (pts[i - 1][1] + pts[i][1]) / 2], zone);
+    if (!pts.some((_, i) => i && flag(i))) { kept.push(s); continue; }
+    let run = [pts[0]], cur = flag(1);
+    const flush = () => { if (run.length > 1 && len(run) > 3) (cur ? porticoWalks : kept).push({ ...s, pts: run, ...(cur ? { cls: 'portico', c: 0 } : {}) }); };
+    for (let i = 1; i < pts.length; i++) {
+      const f = flag(i);
+      if (f !== cur) { flush(); run = [pts[i - 1]]; cur = f; }
+      run.push(pts[i]);
+    }
+    flush();
+  }
+  streets.length = 0;
+  streets.push(...kept);
+  console.log(`forum porticoes: ${porticoWalks.length} runs, ${porticoWalks.reduce((s, w) => s + len(w.pts), 0).toFixed(0)} m`);
+}
 const facadeBuf = union(...streets.map((s) => bufferLine(s.pts, s.f)));
 const carriage = inter(union(...streets.map((s) => bufferLine(s.pts, s.c))), INSIDE);
 blocksAll = blocksAll.flatMap((p) => diff([p], facadeBuf)).filter((p) => mpArea([p]) > 40);
@@ -250,10 +283,22 @@ for (const l of landmarks) if (l.kind === 'amphitheatre') l.mp = [[l.mp[0][0]]];
   if (qp) lawn(qp.at, 'quadriporticus', qp.name, 6.5);
   if (pool) landmarks.find((l) => l.kind === 'palaestra-large').pool = pool;
 }
-const landmarkMP = union(...landmarks.map((p) => p.mp));
+// The forum's north end (v0.84.0): open paving between the square and the Temple of Jupiter and along its sides, out
+// to the streets (no houses there).
+const FORUM_OPEN = (() => {
+  const jup = landmarks.find((l) => /Giove/.test(l.name));
+  if (!FORUM_MP.length || !jup) return [];
+  const fr = FORUM_MP[0][0], jc = jup.at;
+  // The forum's edge nearest the temple, and the temple's outline: the ground they span.
+  let best = null;
+  for (let i = 1; i < fr.length; i++) { const d = Math.hypot((fr[i - 1][0] + fr[i][0]) / 2 - jc[0], (fr[i - 1][1] + fr[i][1]) / 2 - jc[1]); if (!best || d < best.d) best = { d, a: fr[i - 1], b: fr[i] }; }
+  return diff([[hull([best.a, best.b, ...jup.rings[0].slice(0, -1)])]], union(facadeBuf, FORUM_MP));
+})();
+const landmarkMP = union(...landmarks.map((p) => p.mp), FORUM_OPEN);
 
 // ---- Plots: OpenStreetMap's houses and shops, then plots cut by rule along the streets -------------------------------
 const lots = []; // {mp, place?, o, f (inward), l (along), dug, eave, courts}
+let strips = 0; // thin strips left out
 const cores = []; // the middles of big blocks: gardens, orchards, vineyards
 const blocks = blockInfo.map((b) => ({ ...b, mp: inter([b.poly], AREA) })).filter((b) => b.mp.length && mpArea(b.mp) > 30);
 const bboxOf = (mp) => { let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity; for (const poly of mp) for (const [x, y] of poly[0]) { x0 = Math.min(x0, x); y0 = Math.min(y0, y); x1 = Math.max(x1, x); y1 = Math.max(y1, y); } return [x0, y0, x1, y1]; };
@@ -280,7 +325,11 @@ for (const b of blocks) {
   const take = (mp, extra) => {
     const part = taken.length ? diff(mp, taken) : mp;
     for (const poly of part) {
-      if (mpArea([poly]) < 12) continue;
+      const A = mpArea([poly]);
+      if (A < 12) continue;
+      // A thin strip left between a mapped house and the street is no plot (v0.84.0): it is paved, and the house
+      // behind it has the front.
+      if (!extra.place) { let per = 0; for (let i = 1; i < poly[0].length; i++) per += Math.hypot(poly[0][i][0] - poly[0][i - 1][0], poly[0][i][1] - poly[0][i - 1][1]); if (A / (per / 2) < 2.2) { strips++; continue; } }
       lots.push({ mp: [poly], block: b, ...extra });
     }
     taken = taken.length ? union(taken, mp) : mp;
@@ -364,6 +413,7 @@ for (const lot of lots) {
     }
   }
 }
+console.log(`thin strips left out ${strips}`);
 console.log(`lots ${lots.length} (${lots.filter((l) => l.place).length} OpenStreetMap's, ${lots.filter((l) => l.dug).length} dug out), cores ${cores.length}, courts ${lots.reduce((s, l) => s + l.courts.length, 0)}`);
 
 // ---- Meshes: the streets --------------------------------------------------------------------------------------------
@@ -385,7 +435,8 @@ for (const [a, b] of edges(road)) {
   if (!inMP([m[0] + out[0] * 0.3, m[1] + out[1] * 0.3], sidewalks)) continue;
   M.at(...m);
   const layer = dugAt(m) ? 'both' : 'then';
-  quad(M, 'kerb', layer, [[...a, 0], [...b, 0], [...b, FLOOR], [...a, FLOOR]], [out[0], out[1], 0], [[0, 0], [L, 0], [L, FLOOR], [0, FLOOR]], [0, 2, layer === 'both' ? SURE.survives : SURE.imagined, 0]);
+  // Its face to the carriageway (v0.84.0: it faced the pavement, and the ground showed through under its edge).
+  quad(M, 'kerb', layer, [[...a, 0], [...b, 0], [...b, FLOOR], [...a, FLOOR]], [-out[0], -out[1], 0], [[0, 0], [L, 0], [L, FLOOR], [0, FLOOR]], [0, 2, layer === 'both' ? SURE.survives : SURE.imagined, 0]);
 }
 // The strip inside the town wall.
 perTile(diff(diff(INSIDE, facadeBuf), union(...blocks.map((b) => b.mp))).filter((p) => mpArea([p]) > 1), (part) => floor(M, inter(part, AREA), FLOOR, 'sidewalk', 'then', [0, 2, SURE.similar, 0]));
@@ -396,7 +447,237 @@ for (const [k, lot] of lots.entries()) { const [x0, y0, x1, y1] = bboxOf(lot.mp)
 const lotAt = (p) => { for (const k of lotIdx.get(`${Math.floor(p[0] / 20)},${Math.floor(p[1] / 20)}`) ?? []) if (inMP(p, lots[k].mp)) return lots[k]; return null; };
 const blockEdgeIdx = new SegIndex(edges(blocks.flatMap((b) => b.mp)), 8);
 const onBlockEdge = (p) => { const n = blockEdgeIdx.near(p, 0.3); return !!n; };
+// A plot's edge set back a little from the block's (an outline OpenStreetMap draws inside the street front), and along
+// it: a front too, with the strip before it paved (v0.84.0).
+const nearBlockEdge = (a, b) => {
+  const m = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2], k = blockEdgeIdx.near(m, 2.8);
+  if (!k) return false;
+  if (k.d < 0.3) return true;
+  const [p, q] = blockEdgeIdx.segs[k.i], L1 = Math.hypot(b[0] - a[0], b[1] - a[1]), L2 = Math.hypot(q[0] - p[0], q[1] - p[1]);
+  return L1 > 1.5 && Math.abs((b[0] - a[0]) * (q[0] - p[0]) + (b[1] - a[1]) * (q[1] - p[1])) / (L1 * L2 || 1) > 0.94;
+};
 const colProfile = (h) => [[0.24, 0], [0.24, h - 0.3], [0.34, h - 0.05], [0.34, h]];
+// ---- The street level (v0.84.0): where the streets meet, and the street shrines at some of those corners -------------
+// A street's end on another street: a junction. Each end keeps the street it meets (for the stepping stones).
+const junctions = [];
+const ends = [];
+for (const st of streets) for (const [E, F] of [[st.pts[0], st.pts[1]], [st.pts.at(-1), st.pts.at(-2)]]) {
+  let other = null, best = 1.6;
+  for (const x of SS) { if (x.st === st) continue; const sd = segDist(E, x.a, x.b); if (sd.d < best) { best = sd.d; other = x.st; } }
+  if (!other) continue;
+  const L = Math.hypot(F[0] - E[0], F[1] - E[1]) || 1;
+  ends.push({ st, E, dir: [(F[0] - E[0]) / L, (F[1] - E[1]) / L], other });
+  if (!junctions.some((j) => Math.hypot(j.p[0] - E[0], j.p[1] - E[1]) < 6)) junctions.push({ p: E, main: st.cls === 'main' || other.cls === 'main' });
+}
+// Where two streets cross and both go on: four ends, one into each arm.
+{
+  const X = (p1, p2, p3, p4) => { const d = (p2[0] - p1[0]) * (p4[1] - p3[1]) - (p2[1] - p1[1]) * (p4[0] - p3[0]); if (Math.abs(d) < 1e-9) return null; const t = ((p3[0] - p1[0]) * (p4[1] - p3[1]) - (p3[1] - p1[1]) * (p4[0] - p3[0])) / d, u = ((p3[0] - p1[0]) * (p2[1] - p1[1]) - (p3[1] - p1[1]) * (p2[0] - p1[0])) / d; return t > 0.02 && t < 0.98 && u > 0.02 && u < 0.98 ? [p1[0] + (p2[0] - p1[0]) * t, p1[1] + (p2[1] - p1[1]) * t] : null; };
+  const bb = SS.map((x) => [Math.min(x.a[0], x.b[0]), Math.min(x.a[1], x.b[1]), Math.max(x.a[0], x.b[0]), Math.max(x.a[1], x.b[1])]);
+  let n = 0;
+  for (let i = 0; i < SS.length; i++) for (let j = i + 1; j < SS.length; j++) {
+    const A = SS[i], B = SS[j];
+    if (A.st === B.st || bb[i][0] > bb[j][2] || bb[j][0] > bb[i][2] || bb[i][1] > bb[j][3] || bb[j][1] > bb[i][3]) continue;
+    const p = X(A.a, A.b, B.a, B.b);
+    if (!p) continue;
+    // Not where one of them ends anyway (that is a junction already).
+    if (ends.some((e) => Math.hypot(e.E[0] - p[0], e.E[1] - p[1]) < 3)) continue;
+    for (const [S, O] of [[A, B], [B, A]]) {
+      const L = Math.hypot(S.b[0] - S.a[0], S.b[1] - S.a[1]) || 1, d = [(S.b[0] - S.a[0]) / L, (S.b[1] - S.a[1]) / L];
+      ends.push({ st: S.st, E: p, dir: d, other: O.st, cross: true }, { st: S.st, E: p, dir: [-d[0], -d[1]], other: O.st, cross: true });
+    }
+    if (!junctions.some((q) => Math.hypot(q.p[0] - p[0], q.p[1] - p[1]) < 6)) junctions.push({ p, main: A.st.cls === 'main' || B.st.cls === 'main' });
+    n++;
+  }
+  console.log(`street crossings ${n}`);
+}
+// The shrines of the crossroads' gods: an altar and a painting on the corner house, at about one main crossing in
+// three (Pompeii has dozens; where each stood is known only in the excavated part, and not to this map).
+const shrineSpots = [];
+for (const j of junctions) {
+  if (!j.main || !inMP(j.p, AREA) || rand() > 0.33) continue;
+  const k = blockEdgeIdx.near(j.p, 9);
+  if (!k) continue;
+  const [p, q] = blockEdgeIdx.segs[k.i], L = Math.hypot(q[0] - p[0], q[1] - p[1]);
+  if (L < 5) continue;
+  const d = [(q[0] - p[0]) / L, (q[1] - p[1]) / L];
+  // From the corner nearest the crossing, two metres along the front.
+  const s = k.t * L < L / 2 ? 2.2 : L - 2.2;
+  shrineSpots.push({ p: [p[0] + d[0] * s, p[1] + d[1] * s], at: j.p, used: false });
+}
+// The street fronts (v0.84.0, the street level): each plot's front cut into units of four to five metres, each a shop
+// open to the street, a house door, a back door or a bare wall; small windows upstairs on the two-storey fronts, a
+// wooden balcony on some along the main streets, painted notices on the bare walls, the big houses' doors between
+// stone pilasters with benches beside them. The shops are rooms of their own (the plots behind are not divided yet),
+// with their counters, jars, ovens and goods.
+const streetOf = (p) => { const k = sIdx.near(p, 14); return k ? SS[k.i].st : null; };
+const SHOPS = new Set(['shop', 'bar', 'bakery', 'fullery']);
+const FR = { units: 0, shops: 0, shut: 0, noRoom: 0, shrines: 0, doors: 0, open: 0, windows: 0, balconies: 0, notices: 0, benches: 0, frames: 0, counters: 0, ovens: 0, amphorae: 0 };
+const shopsOut = []; // where people stop: in front of an open shop (for people.ts)
+const shrinesOut = []; // the street shrines, for their cards
+const amph = [[0.001, 0], [0.17, 0.3], [0.2, 0.6], [0.06, 0.95], [0.05, 1.08], [0.001, 1.1]];
+function frontage(lot, kind, a, b, L, d, n, leftIn, mats, faces, e) {
+  // n points out of the plot, to the street; t > 0 is outside the wall's middle line.
+  const P = (s, t) => [a[0] + d[0] * s + n[0] * t, a[1] + d[1] * s + n[1] * t];
+  const ang = Math.atan2(d[1], d[0]);
+  // A shelf against a room's back wall: its top and its edge.
+  const shelf = (c, h, wd, ce) => { const p0 = [c[0] - d[0] * wd / 2, c[1] - d[1] * wd / 2], p1 = [c[0] + d[0] * wd / 2, c[1] + d[1] * wd / 2], o = [n[0] * 0.32, n[1] * 0.32];
+    quad(M, 'wood', 'then', [[p0[0], p0[1], h], [p1[0], p1[1], h], [p1[0] + o[0], p1[1] + o[1], h], [p0[0] + o[0], p0[1] + o[1], h]], [0, 0, 1], [[0, 0], [wd, 0], [wd, 0.3], [0, 0.3]], ce);
+    quad(M, 'wood', 'then', [[p0[0] + o[0], p0[1] + o[1], h - 0.05], [p1[0] + o[0], p1[1] + o[1], h - 0.05], [p1[0] + o[0], p1[1] + o[1], h], [p0[0] + o[0], p0[1] + o[1], h]], [n[0], n[1], 0], [[0, 0], [wd, 0], [wd, 0.05], [0, 0.05]], ce); };
+  const st = streetOf(P(L / 2, 2));
+  const main = st?.cls === 'main', lane = !st || st.cls === 'lane';
+  const walk = st ? Math.max(0.6, st.f - st.c - 0.25) : 1; // the pavement's width in front
+  const two = lot.eave > 6;
+  const big = kind === 'house' && lot.area > 380;
+  const nU = L < 3.4 ? 1 : Math.max(1, Math.round(L / (main ? 4.4 : 5.2)));
+  const w = L / nU;
+  const T = 0.225; // half the wall
+  const ops = [];
+  const rooms = [];
+  let doorU = -1;
+  if (!SHOPS.has(kind) && !lot.doorDone && L > 3) { doorU = Math.floor(nU / 2); lot.doorDone = true; }
+  // A balcony over the pavement along a two-storey front on a main street; its windows are doors.
+  const balcony = two && main && L > 5 && walk > 1.2 && rand() < 0.22;
+  const m = P(L / 2, 0);
+  for (let k = 0; k < nU; k++) {
+    const s0 = k * w, s1 = s0 + w, c = (s0 + s1) / 2;
+    let use;
+    const shrine = shrineSpots.find((sp) => !sp.used && Math.abs((sp.p[0] - a[0]) * n[0] + (sp.p[1] - a[1]) * n[1]) < 1.8 && (() => { const t = (sp.p[0] - a[0]) * d[0] + (sp.p[1] - a[1]) * d[1]; return t > s0 + 0.6 && t < s1 - 0.6; })());
+    if (shrine && w > 2.2) { shrine.used = true; use = 'shrine'; }
+    else if (SHOPS.has(kind)) use = k === 0 && kind !== 'shop' ? kind : 'shop';
+    else if (k === doorU) use = 'door';
+    else { const x = rand(); use = main ? (x < 0.62 ? 'shop' : x < 0.7 ? 'door2' : 'blank') : lane ? (x < 0.12 ? 'shop' : x < 0.3 ? 'door2' : 'blank') : (x < 0.32 ? 'shop' : x < 0.47 ? 'door2' : 'blank'); }
+    if (use === 'shop' && main && !lot.place && rand() < 0.12) use = 'bar';
+    if (use === 'shrine') {
+      // The painting on the wall, the altar on the pavement before it, a little roof of tiles over the painting.
+      const p0 = P(c - 0.85, T + 0.015), p1 = P(c + 0.85, T + 0.015), lr = d[0] * -n[1] + d[1] * n[0] > 0;
+      const [qa, qb] = lr ? [p0, p1] : [p1, p0];
+      quad(M, 'fresco', 'then', [[...qa, FLOOR + 1.25], [...qb, FLOOR + 1.25], [...qb, FLOOR + 2.85], [...qa, FLOOR + 2.85]], [n[0], n[1], 0], [[0, 0], [1, 0], [1, 1], [0, 1]], [lot.seed, 0, SURE.similar, 0]);
+      box(M, 'counter', 'then', P(c, T + 0.32), FLOOR, 1.1, 0.6, 1.0, ang, [lot.seed, 2, SURE.similar, 0]);
+      box(M, 'roof', 'then', P(c, T + 0.2), FLOOR + 2.95, 2.0, 0.42, 0.1, ang, [lot.seed, 2, SURE.similar, 0]);
+      shrinesOut.push({ at: P(c, T + 0.6).map(r2), poly: [P(c - 1, T), P(c + 1, T), P(c + 1, T + 0.9), P(c - 1, T + 0.9), P(c - 1, T)].map((x) => x.map(r2)) });
+      FR.shrines++;
+    }
+    if (w < 2.4 && use !== 'door' && use !== 'door2') use = w < 1.6 ? 'blank' : 'door2';
+    FR.units++;
+    if (use === 'shop' || use === 'bar' || use === 'bakery' || use === 'fullery') {
+      const head = FLOOR + 2.8 + rand() * 0.3;
+      const q = { t0: s0 + 0.4, t1: s1 - 0.4, sill: FLOOR, head, kind: 'shop', use };
+      ops.push(q);
+      FR.shops++;
+      // How deep the shop's room can go inside the plot.
+      // (Its back corners may reach into the next plot: those are hollow for now, and the room hides them.)
+      const blk = lot.block.mp;
+      const depth = [use === 'bakery' ? 7.5 : 5.2, 4.4, 3.6, 2.8, 2.2].find((dd) => inMP(P(c, -dd - 0.5), lot.mp) && inMP(P(s0 + 0.35, -dd - 0.4), blk) && inMP(P(s1 - 0.35, -dd - 0.4), blk));
+      if (depth == null && !inMP(P(c, -2.8), lot.mp)) { ops.pop(); FR.shops--; FR.noRoom++; continue; }
+      if (depth == null || rand() < 0.12) { q.shut = true; FR.shut++; continue; }
+      rooms.push({ s0: s0 + 0.2, s1: s1 - 0.2, depth, q, use });
+    } else if (use === 'door' || use === 'door2') {
+      const dw = use === 'door2' ? 1.1 : big ? 2.1 : 1.5, head = use === 'door2' ? FLOOR + 2.4 : big ? FLOOR + 3.5 : FLOOR + 2.8;
+      ops.push({ t0: c - dw / 2, t1: c + dw / 2, sill: FLOOR, head, kind: 'door', use, frame: use === 'door' && (big || rand() < 0.2), bench: use === 'door' && big && walk > 1.05 && rand() < 0.6 });
+      FR.doors++;
+    } else if (!two && kind === 'house' && rand() < 0.45) {
+      // A small window high up in a bare wall.
+      ops.push({ t0: c - 0.25, t1: c + 0.25, sill: FLOOR + 2.35, head: FLOOR + 2.85, kind: 'slit' });
+    }
+    // Upstairs: small windows; behind a balcony, doors onto it.
+    if (two) {
+      const nW = w > 3.8 ? 2 : 1;
+      for (let j = 0; j < nW; j++) {
+        const cc = s0 + (w * (j + 0.5)) / nW;
+        if (balcony && cc > 0.9 && cc < L - 0.9) ops.push({ t0: cc - 0.45, t1: cc + 0.45, sill: FLOOR + 4.05, head: FLOOR + 6.0, kind: 'updoor' });
+        else ops.push({ t0: cc - 0.32, t1: cc + 0.32, sill: FLOOR + 4.4, head: FLOOR + 5.2, kind: 'window' });
+        FR.windows++;
+      }
+    }
+    // A painted notice on a bare stretch.
+    if (use === 'blank' && w > 2.2 && rand() < (main ? 0.5 : lane ? 0.08 : 0.25)) {
+      const W = Math.min(w - 0.7, 1.6 + rand() * 1.3), H = 0.9 + rand() * 0.45, h0 = FLOOR + 1.6 + rand() * 0.25;
+      // Left to right as seen from the street.
+      const lr = d[0] * -n[1] + d[1] * n[0] > 0 ? 1 : -1;
+      const pa = P(c - (lr * W) / 2, T + 0.012), pb = P(c + (lr * W) / 2, T + 0.012);
+      quad(M, 'notice', 'then', [[...pa, h0], [...pb, h0], [...pb, h0 + H], [...pa, h0 + H]], [n[0], n[1], 0], [[0, H], [W, H], [W, 0], [0, 0]], [lot.seed, 0, SURE.similar, Math.min(255, Math.round(W * 10))]);
+      FR.notices++;
+    }
+  }
+  wall(M, a, b, { t: 0.45, base: FLOOR, top: () => lot.eave, mats, faces, one: leftIn ? 1 : 0, seed: lot.seed, cert: lot.cert, layer: 'then', aux: e[3], openings: ops, step: 4, caps: false, noTop: true, reveal: 'plaster-out', lintel: 'wood' });
+  // What fills the openings: shutters on the closed shops, the door leaves, a threshold of lava; the dark beyond the
+  // small windows.
+  for (const q of ops) {
+    const W = q.t1 - q.t0, H = q.head - q.sill;
+    const face = (t, mat, h0 = q.sill, h1 = q.head, cert = lot.cert) => { const p0 = P(q.t0, t), p1 = P(q.t1, t); quad(M, mat, 'then', [[...p0, h0], [...p1, h0], [...p1, h1], [...p0, h1]], [n[0], n[1], 0], [[0, 0], [W, 0], [W, h1 - h0], [0, h1 - h0]], [lot.seed, 0, cert, 0]); };
+    if (q.kind === 'shop' && q.shut) face(0.05, 'wood');
+    else if (q.kind === 'door') {
+      face(-0.05, 'wood', q.sill, q.head);
+      { const p0 = P(q.t0 - 0.05, T + 0.02), p1 = P(q.t1 + 0.05, T + 0.02), p2 = P(q.t1 + 0.05, -T), p3 = P(q.t0 - 0.05, -T); quad(M, 'stone', 'then', [[...p0, FLOOR + 0.015], [...p1, FLOOR + 0.015], [...p2, FLOOR + 0.015], [...p3, FLOOR + 0.015]], [0, 0, 1], [[0, 0], [W, 0], [W, 0.5], [0, 0.5]], [lot.seed, 2, lot.cert, 0]); }
+      if (q.frame) {
+        for (const s of [q.t0 - 0.24, q.t1 + 0.24]) {
+          box(M, 'ashlar', 'then', P(s, T + 0.08), FLOOR, 0.46, 0.16, q.head - FLOOR + 0.12, ang, [lot.seed, 2, lot.cert, 0]);
+          box(M, 'ashlar', 'then', P(s, T + 0.11), q.head + 0.12, 0.62, 0.22, 0.24, ang, [lot.seed, 2, lot.cert, 0]);
+        }
+        FR.frames++;
+      }
+      if (q.bench) for (const s of [q.t0 - 1.5, q.t1 + 1.5]) {
+        if (s < 0.9 || s > L - 0.9) continue;
+        box(M, 'ashlar', 'then', P(s, T + 0.24), FLOOR, 1.7, 0.44, 0.45, ang, [lot.seed, 2, SURE.similar, 0]);
+        FR.benches++;
+      }
+    } else if (q.kind === 'window' || q.kind === 'slit') face(-0.15, 'wood');
+    else if (q.kind === 'updoor') face(-0.1, 'wood');
+  }
+  // The balcony: a floor of planks on beams out from the wall, a parapet, a roof of tiles over it.
+  if (balcony) {
+    const dB = Math.min(1.15, walk - 0.1), s0 = 0.5, s1 = L - 0.5, hB = FLOOR + 3.9;
+    const C = P((s0 + s1) / 2, T + dB / 2), Lb = s1 - s0;
+    box(M, 'wood', 'then', C, hB, Lb, dB, 0.14, ang, [lot.seed, 2, SURE.similar, 0]);
+    box(M, 'wood', 'then', P((s0 + s1) / 2, T + dB - 0.04), hB + 0.14, Lb, 0.07, 0.9, ang, [lot.seed, 2, SURE.similar, 0]);
+    for (let s = s0 + 0.1; s <= s1 - 0.05; s += 1.2) box(M, 'wood', 'then', P(s, T + dB / 2), hB - 0.18, 0.14, dB, 0.18, ang, [lot.seed, 2, SURE.similar, 0]);
+    // The pent roof, from just under the eaves down over the parapet.
+    const r0 = lot.eave - 0.35, r1 = hB + 2.25;
+    const A0 = P(s0 - 0.1, T), A1 = P(s1 + 0.1, T), B0 = P(s0 - 0.1, T + dB + 0.25), B1 = P(s1 + 0.1, T + dB + 0.25);
+    const nr = nrmOf([...A0, r0], [...A1, r0], [...B1, r1]);
+    quad(M, 'roof', 'then', [[...B0, r1], [...B1, r1], [...A1, r0], [...A0, r0]], nr, [[0, 0], [Lb, 0], [Lb, 1], [0, 1]], [lot.seed, 2, SURE.similar, 0]);
+    quad(M, 'wood', 'then', [[...A0, r0 - 0.02], [...A1, r0 - 0.02], [...B1, r1 - 0.02], [...B0, r1 - 0.02]], [-nr[0], -nr[1], -nr[2]], [[0, 0], [Lb, 0], [Lb, 1], [0, 1]], [lot.seed, 2, SURE.similar, 0]);
+    FR.balconies++;
+  }
+  // The open shops: a room behind the opening (walls, a wooden ceiling with the mezzanine above) and what it held.
+  for (const r of rooms) {
+    const { s0, s1, depth, q, use } = r;
+    const ce = [lot.seed, 2, lot.cert, 0];
+    const room = [[P(s0, -T), P(s1, -T), P(s1, -T - depth), P(s0, -T - depth), P(s0, -T)]];
+    rim(M, [room], FLOOR, FLOOR + 3.4, 'plaster-in', 'then', [Math.floor(rand() * 255), 0, lot.cert, 0], false);
+    const c0 = P(s0, -T), c1 = P(s1, -T), c2 = P(s1, -T - depth), c3 = P(s0, -T - depth);
+    quad(M, 'wood', 'then', [[...c0, FLOOR + 3.4], [...c3, FLOOR + 3.4], [...c2, FLOOR + 3.4], [...c1, FLOOR + 3.4]], [0, 0, -1], [[0, 0], [0, depth], [s1 - s0, depth], [s1 - s0, 0]], ce);
+    const ow = q.t1 - q.t0, mid = (q.t0 + q.t1) / 2;
+    const at = (along, dd) => P(mid + along, -T - dd);
+    shopsOut.push({ at: P(mid, T + 0.9).map(r2), face: Math.round(Math.atan2(-n[1], -n[0]) * 100) / 100, kind: use, w: Math.round(ow * 10) / 10 });
+    if (use === 'bar' && ow > 1.8) {
+      const cl = ow - 1.1;
+      box(M, 'counter', 'then', at(-0.25, 0.75), FLOOR, cl, 0.6, 0.95, ang, ce);
+      box(M, 'counter', 'then', at(-0.25 + cl / 2 - 0.3, 1.6), FLOOR, 0.6, 1.1, 0.95, ang, ce);
+      const nj = Math.max(2, Math.floor(cl / 0.9));
+      for (let k = 0; k < nj; k++) lathe(M, 'jar', 'then', at(-0.25 - cl / 2 + (cl * (k + 0.5)) / nj, 0.75), FLOOR + 0.951, [[0.22, 0], [0.22, 0.01]], 10, ce);
+      // Shelves of jugs and cups against the back wall.
+      shelf(at(0, depth - 0.01), FLOOR + 1.5, Math.min(ow, 2.4), ce);
+      FR.counters++;
+    } else if (use === 'bakery') {
+      box(M, 'oven', 'then', at(0.4, depth - 1.3), FLOOR, 2.3, 2.1, 1.0, ang, ce);
+      lathe(M, 'oven', 'then', at(0.4, depth - 1.3), FLOOR + 1.0, [[1.0, 0], [0.95, 0.35], [0.8, 0.7], [0.5, 0.98], [0.001, 1.1]], 12, ce);
+      const mp = at(-ow / 2 + 0.9, 2.2);
+      lathe(M, 'mill', 'then', mp, FLOOR, [[0.55, 0], [0.55, 0.35], [0.42, 0.45], [0.2, 1.05], [0.001, 1.15]], 12, ce);
+      lathe(M, 'mill', 'then', mp, FLOOR + 0.7, [[0.5, 0], [0.28, 0.45], [0.5, 0.95], [0.46, 1.0], [0.26, 0.5], [0.0, 0.5]], 12, ce);
+      FR.ovens++;
+    } else if (use === 'fullery') {
+      for (let k = -1; k <= 1; k++) box(M, 'counter', 'then', at(k * 1.05, 2.2), FLOOR, 0.95, 0.95, 0.75, ang, [lot.seed, 2, lot.cert, 1]);
+    } else {
+      if (rand() < 0.45 && ow > 1.8) { box(M, 'counter', 'then', at(-ow / 2 + 0.55, 1.0), FLOOR, 0.6, 1.5, 0.9, ang + Math.PI / 2, ce); FR.counters++; }
+      // Goods: amphorae along the back wall, a shelf above them.
+      const na = rand() < 0.35 ? 1 + Math.floor(rand() * 2) : 0;
+      for (let k = 0; k < na; k++) lathe(M, 'amphora', 'then', at(-ow / 2 + 0.45 + k * 0.42, depth - 0.35 - (k % 2) * 0.25), FLOOR, amph, 5, [lot.seed, 2, SURE.imagined, 0]);
+      FR.amphorae += na;
+      if (rand() < 0.5) shelf(at(0, depth - 0.01), FLOOR + 1.7, Math.min(ow, 2.6), ce);
+    }
+  }
+}
 const tri3 = { walls: 0, openings: 0, steps: 0 };
 for (const lot of lots) {
   M.at(...lot.at);
@@ -412,8 +693,6 @@ for (const lot of lots) {
   // The walls round the plot: the street front with its door or shop, a bare wall to a garden or a square, the step
   // up to a taller neighbour's roof.
   const kind = lot.place?.kind ?? (lot.area < 70 ? 'shop' : 'house');
-  const open = kind === 'shop' || kind === 'bar' || kind === 'bakery' || kind === 'fullery';
-  let doorDone = false;
   for (const ring of lot.mp[0]) {
     const ccw = ringArea(ring) > 0;
     for (let i = 1; i < ring.length; i++) {
@@ -426,24 +705,9 @@ for (const lot of lots) {
       const leftIn = !(n[0] === d[1] && n[1] === -d[0]) ? false : true; // left of a→b is inside the plot
       const mats = leftIn ? ['plaster-in', 'plaster-out'] : ['plaster-out', 'plaster-in'], faces = leftIn ? [1, 0] : [0, 1];
       const probe = [m[0] + n[0] * 0.45, m[1] + n[1] * 0.45];
-      if (onBlockEdge(m)) {
-        const openings = [];
-        if (L > 2.2 && (open || (!doorDone && L > 3))) {
-          const w = open ? Math.min(L - 0.8, 2.9) : 1.4, c = L / 2;
-          openings.push({ t0: c - w / 2, t1: c + w / 2, sill: FLOOR, head: FLOOR + (open ? 2.9 : 2.7) });
-          if (!open) doorDone = true;
-        }
-        wall(M, a, b, { t: 0.45, base: FLOOR, top: () => lot.eave, mats, faces, one: leftIn ? 1 : 0, seed: lot.seed, cert: lot.cert, layer: 'then', aux: e[3], openings, step: 4, caps: false, noTop: true, reveal: 'plaster-out' });
-        // Wooden boards closing the opening, set back in it.
-        for (const q of openings) {
-          const P = (s, t) => [a[0] + d[0] * s + n[0] * t, a[1] + d[1] * s + n[1] * t];
-          quad(M, 'wood', 'then', [[...P(q.t0, 0.05), q.sill], [...P(q.t1, 0.05), q.sill], [...P(q.t1, 0.05), q.head], [...P(q.t0, 0.05), q.head]], [n[0], n[1], 0], [[0, 0], [q.t1 - q.t0, 0], [q.t1 - q.t0, q.head - q.sill], [0, q.head - q.sill]], [lot.seed, 0, lot.cert, 0]);
-          tri3.openings++;
-        }
-        tri3.walls++;
-        continue;
-      }
+      if (onBlockEdge(m)) { frontage(lot, kind, a, b, L, d, n, leftIn, mats, faces, e); tri3.walls++; continue; }
       const nb = lotAt(probe);
+      if (!nb && nearBlockEdge(a, b)) { frontage(lot, kind, a, b, L, d, n, leftIn, mats, faces, e); tri3.walls++; tri3.setBack = (tri3.setBack ?? 0) + 1; continue; }
       if (nb === lot) continue;
       if (nb) {
         if (nb.eave < lot.eave - 0.1) {
@@ -468,7 +732,83 @@ for (const lot of lots) {
     for (const p of c.cols) lathe(M, 'column', 'then', p, FLOOR, colProfile(lot.eave - FLOOR - 0.05), 6, [lot.seed, 2, lot.cert, 0]);
   }
 }
-console.log('fronts', tri3);
+console.log('fronts', tri3, FR);
+
+// ---- The street level (v0.84.0): the public fountains and the stepping stones ---------------------------------------
+// The fountains: a basin of four slabs of lava and a pillar with the spout, on the corner of the street. OpenStreetMap
+// maps fifteen in the excavated part (they survive); in the parts still buried, one at each crossing more than 70
+// metres from another, as they are spaced in the excavated part (imagined).
+const fountainsOut = [];
+function fountain(p, layer, cert, id) {
+  const k = sIdx.near(p, 25), seg = k ? SS[k.i] : null;
+  const dd = seg ? [seg.b[0] - seg.a[0], seg.b[1] - seg.a[1]] : [1, 0];
+  const ang = Math.atan2(dd[1], dd[0]);
+  const h0 = inMP(p, road) ? 0 : FLOOR;
+  const W = 1.9, Dp = 1.35, H = 0.8, t = 0.2;
+  const cu = Math.cos(ang), su = Math.sin(ang);
+  const P = (u, v) => [p[0] + u * cu - v * su, p[1] + u * su + v * cu];
+  // The pillar on the side away from the middle of the street.
+  const side = seg ? Math.sign((seg.b[0] - seg.a[0]) * (p[1] - seg.a[1]) - (seg.b[1] - seg.a[1]) * (p[0] - seg.a[0])) || 1 : 1;
+  M.at(...p);
+  const e = [Math.floor(rand() * 255), 2, cert, 0];
+  box(M, 'stone', layer, P(0, -Dp / 2 + t / 2), h0, W, t, H, ang, e);
+  box(M, 'stone', layer, P(0, Dp / 2 - t / 2), h0, W, t, H, ang, e);
+  box(M, 'stone', layer, P(-W / 2 + t / 2, 0), h0, t, Dp - 2 * t, H, ang, e);
+  box(M, 'stone', layer, P(W / 2 - t / 2, 0), h0, t, Dp - 2 * t, H, ang, e);
+  box(M, 'stone', layer, P(0, side * (Dp / 2 + 0.17)), h0, 0.5, 0.34, 1.4, ang, e);
+  const inner = [P(-W / 2 + t, -Dp / 2 + t), P(W / 2 - t, -Dp / 2 + t), P(W / 2 - t, Dp / 2 - t), P(-W / 2 + t, Dp / 2 - t)];
+  if (layer !== 'now') {
+    quad(M, 'water', 'then', inner.map((q) => [...q, h0 + H - 0.12]), [0, 0, 1], [[0, 0], [1, 0], [1, 1], [0, 1]], e);
+    // The water falling from the spout.
+    const s0 = P(-0.04, side * (Dp / 2 - 0.02)), s1 = P(0.04, side * (Dp / 2 - 0.02)), f0 = P(-0.04, side * (Dp / 2 - 0.3)), f1 = P(0.04, side * (Dp / 2 - 0.3));
+    quad(M, 'water', 'then', [[...f0, h0 + H - 0.12], [...f1, h0 + H - 0.12], [...s1, h0 + 1.15], [...s0, h0 + 1.15]], [-su * side, cu * side, 0.5], [[0, 0], [1, 0], [1, 1], [0, 1]], e);
+  }
+  if (layer !== 'then') quad(M, 'stone', 'now', inner.map((q) => [...q, h0 + 0.15]), [0, 0, 1], [[0, 0], [1, 0], [1, 1], [0, 1]], [e[0], 2, SURE.survives, 0]);
+  const v0 = -Dp / 2 - (side < 0 ? 0.34 : 0), v1 = Dp / 2 + (side > 0 ? 0.34 : 0);
+  fountainsOut.push({ id, at: p.map(r2), layer, poly: [P(-W / 2, v0), P(W / 2, v0), P(W / 2, v1), P(-W / 2, v1), P(-W / 2, v0)].map((x) => x.map(r2)) });
+}
+const FU = { mapped: 0, imagined: 0, stones: 0 };
+for (const f of D.fountains ?? []) {
+  if (!inMP(f.at, AREA)) continue;
+  fountain(f.at, 'both', SURE.survives, f.id);
+  FU.mapped++;
+}
+for (const j of junctions) {
+  if (dugAt(j.p) || !inMP(j.p, AREA)) continue;
+  if (fountainsOut.some((f) => Math.hypot(f.at[0] - j.p[0], f.at[1] - j.p[1]) < 70)) continue;
+  // On the corner: off the nearest block's corner, into the street.
+  const k = blockEdgeIdx.near(j.p, 12);
+  if (!k) continue;
+  const [p, q] = blockEdgeIdx.segs[k.i];
+  const B = [p[0] + (q[0] - p[0]) * k.t, p[1] + (q[1] - p[1]) * k.t];
+  const L = Math.hypot(j.p[0] - B[0], j.p[1] - B[1]) || 1;
+  const at = [B[0] + ((j.p[0] - B[0]) / L) * 1.4, B[1] + ((j.p[1] - B[1]) / L) * 1.4];
+  if (!inMP(at, AREA)) continue;
+  fountain(at, 'then', SURE.imagined, `f${FU.imagined}`);
+  FU.imagined++;
+}
+// Stepping stones across the carriageway, a few metres into each street from where it meets another: one in the
+// lanes, two in the streets, three in the main streets; carts passed between them.
+const stoneProf = [[0.001, 0], [1, 0], [1, FLOOR], [0.8, FLOOR + 0.03], [0.001, FLOOR + 0.04]];
+for (const en of ends) {
+  const { st, E, dir, other } = en;
+  const sAt = other.f + 0.9;
+  if (!en.cross && len(st.pts) < sAt + 3) continue;
+  const c = [E[0] + dir[0] * sAt, E[1] + dir[1] * sAt];
+  if (!inMP(c, AREA) || !inMP(c, road)) continue;
+  const nS = st.cls === 'main' ? 3 : st.cls === 'street' ? 2 : 1;
+  const nrm = [-dir[1], dir[0]], ang = Math.atan2(dir[1], dir[0]);
+  const dug = dugAt(c), layer = dug ? 'both' : 'then', cert = dug ? SURE.similar : SURE.imagined;
+  M.at(...c);
+  for (let k = 0; k < nS; k++) {
+    const q = (k - (nS - 1) / 2) * ((st.c * 2) / nS);
+    const p = [c[0] + nrm[0] * q, c[1] + nrm[1] * q];
+    if (!inMP(p, road)) continue;
+    lathe(M, 'stone', layer, p, 0, stoneProf, 7, [Math.floor(rand() * 255), 2, cert, 0], 0.46, 0.3, ang);
+    FU.stones++;
+  }
+}
+console.log('street level', FU, `junctions ${junctions.length}, shrines ${FR.shrines} of ${shrineSpots.length} spots`);
 
 // ---- Trees -----------------------------------------------------------------------------------------------------------
 function tree(p, h0, layer, cert, kind = rand() < 0.3 ? 'cypress' : 'round') {
@@ -481,6 +821,14 @@ function tree(p, h0, layer, cert, kind = rand() < 0.3 ? 'cypress' : 'round') {
 }
 
 // ---- The gardens in the middle of the big blocks -----------------------------------------------------------------------
+// What is left of the blocks between the plots, the gardens and the landmarks (strips before set-back fronts): paved
+// like the pavements, so the ground below never shows (v0.84.0).
+{
+  const filled = union(...lots.map((l) => l.mp), ...cores.map((c) => c.mp), landmarkMP);
+  const left = diff(union(...blocks.map((b) => b.mp)), filled).filter((p) => mpArea([p]) > 0.05);
+  perTile(left, (part) => floor(M, part, FLOOR, 'sidewalk', 'then', [0, 2, SURE.imagined, 0]));
+  console.log(`block strips paved ${Math.round(mpArea(left))} m²`);
+}
 for (const c of cores) {
   const dugC = dugAt(centroid(c.mp[0][0]));
   perTile(c.mp, (part) => floor(M, part, FLOOR, 'garden', dugC ? 'both' : 'then', [0, 2, dugC ? SURE.similar : SURE.imagined, 0]));
@@ -511,7 +859,6 @@ function mbr(ring) {
 // A frame on a rectangle: a along U (towards the front), b across.
 const frameOf = (R, front = 1) => { const U = [R.u[0] * front, R.u[1] * front], V = [-U[1], U[0]]; return { U, V, P: (a, b) => [R.c[0] + U[0] * a + V[0] * b, R.c[1] + U[1] * a + V[1] * b] }; };
 const rectMP = (P, a0, a1, b0, b1) => [[[P(a0, b0), P(a1, b0), P(a1, b1), P(a0, b1), P(a0, b0)]]];
-const nrmOf = (A, B, C) => { const u = [B[0] - A[0], B[1] - A[1], B[2] - A[2]], v = [C[0] - A[0], C[1] - A[1], C[2] - A[2]]; const n = [u[1] * v[2] - u[2] * v[1], u[2] * v[0] - u[0] * v[2], u[0] * v[1] - u[1] * v[0]]; const l = Math.hypot(...n) || 1; return n[2] < 0 ? n.map((x) => -x / l) : n.map((x) => x / l); };
 /** A gabled roof along a (the ridge at b = 0), from a0 to a1, b from -hw to hw, with its two pediments. */
 function gable(P, a0, a1, hw, eave, rise, layer, e, over = 0.6) {
   const drop = (rise * over) / hw;
@@ -530,51 +877,177 @@ const colLathe = (h, r = 0.42) => [[r * 1.15, 0], [r, 0.35], [r * 0.86, h - 0.55
 function column(p, h0, h, layer, cert, r = 0.42, seed = 0) { lathe(M, 'column', layer, p, h0, colLathe(h, r), 8, [seed, 2, cert, 0]); }
 function stump(p, h0, r = 0.42, seed = 0) { const h = 0.6 + rand() * 3.4; lathe(M, 'column', 'now', p, h0, [[r * 1.15, 0], [r, 0.35], [r * 0.9, h]], 7, [seed, 2, SURE.survives, 0]); }
 const along = (a, b, step, inset = 0) => { const L = Math.hypot(b[0] - a[0], b[1] - a[1]); const n = Math.max(1, Math.round((L - 2 * inset) / step)); const out = []; for (let k = 0; k <= n; k++) { const t = (inset + ((L - 2 * inset) * k) / n) / L; out.push([a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t]); } return out; };
-/** A building round an open court: a roofed colonnade, its columns at the court's edge; the court paved or planted. */
-function porticus(lm, court, { eave = FLOOR + 6.5, courtMat = 'slabs', step = 3.2, cert = SURE.recorded, nowCourt = null, stumps = 0.5, colR = 0.38, outerH = null } = {}) {
-  const e = [Math.floor(rand() * 255), 2, cert, 0];
+// OpenStreetMap's columns (v0.84.0): the forum's, the basilica's, the Temple of Apollo's, the Samnite Palaestra's.
+const COLS = (D.columns ?? []).map((c) => c.at);
+const colsIn = (mp) => COLS.filter((p) => inMP(p, mp));
+/** The convex hull of some points, as a closed ring. */
+function hull(pts) {
+  const S = [...pts].sort((a, b) => a[0] - b[0] || a[1] - b[1]);
+  const cr = (o, a, b) => (a[0] - o[0]) * (b[1] - o[1]) - (a[1] - o[1]) * (b[0] - o[0]);
+  const lo = [], up = [];
+  for (const p of S) { while (lo.length >= 2 && cr(lo.at(-2), lo.at(-1), p) <= 0) lo.pop(); lo.push(p); }
+  for (const p of [...S].reverse()) { while (up.length >= 2 && cr(up.at(-2), up.at(-1), p) <= 0) up.pop(); up.push(p); }
+  const h = [...lo.slice(0, -1), ...up.slice(0, -1)];
+  return [...h, h[0]];
+}
+/** A row of columns from a to b: OpenStreetMap's where it maps them (within tol of the line), the gaps between them
+ * filled evenly, and on beyond them at the same spacing; where it maps none, every `step` metres. [{p, mapped}] */
+function colRow(a, b, step, { tol = 2.2, margin = 0.6, pool = COLS } = {}) {
+  const L = Math.hypot(b[0] - a[0], b[1] - a[1]);
+  const d = [(b[0] - a[0]) / L, (b[1] - a[1]) / L], n = [-d[1], d[0]];
+  const got = [];
+  for (const p of pool) {
+    const v = [p[0] - a[0], p[1] - a[1]], t = v[0] * d[0] + v[1] * d[1], o = v[0] * n[0] + v[1] * n[1];
+    if (t > -0.8 && t < L + 0.8 && Math.abs(o) < tol) got.push({ t, o, p });
+  }
+  got.sort((x, y) => x.t - y.t);
+  const g = got.filter((x, i) => i === 0 || x.t - got[i - 1].t > 1.2);
+  if (g.length < 2) return along(a, b, step).slice(0, -1).map((p) => ({ p, mapped: false }));
+  // The spacing: the gaps over one, two or three spaces, each brought to one; their middle value.
+  const df = g.slice(1).map((x, i) => x.t - g[i].t).sort((x, y) => x - y);
+  const s0 = Math.max(1.6, df[Math.floor(df.length / 4)]);
+  const est = df.map((x) => x / Math.max(1, Math.round(x / s0))).sort((x, y) => x - y);
+  const s = est[Math.floor(est.length / 2)];
+  const at = (t, o) => [a[0] + d[0] * t + n[0] * o, a[1] + d[1] * t + n[1] * o];
+  const out = [];
+  for (let t = g[0].t - s; t > margin; t -= s) out.unshift({ p: at(t, g[0].o), mapped: false });
+  for (let i = 0; i < g.length; i++) {
+    out.push({ p: g[i].p, mapped: true });
+    if (i === g.length - 1) break;
+    const gap = g[i + 1].t - g[i].t, k = Math.max(1, Math.round(gap / s));
+    for (let j = 1; j < k; j++) out.push({ p: at(g[i].t + (gap * j) / k, g[i].o + ((g[i + 1].o - g[i].o) * j) / k), mapped: false });
+  }
+  for (let t = g.at(-1).t + s; t < L - margin; t += s) out.push({ p: at(t, g.at(-1).o), mapped: false });
+  return out;
+}
+/** A beam from a to b over a row of columns (the architrave and the frieze): a box `d` deep and `h` high. */
+function beam(a, b, h0, h, d, layer, e, mat = 'marble') {
+  const L = Math.hypot(b[0] - a[0], b[1] - a[1]);
+  if (L < 0.3) return;
+  box(M, mat, layer, [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2], h0, L, d, h, Math.atan2(b[1] - a[1], b[0] - a[0]), e);
+}
+/** A line from a to b made longer by `ext` at both ends. */
+const stretch = (a, b, ext) => { const L = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1, d = [(b[0] - a[0]) / L, (b[1] - a[1]) / L]; return [[a[0] - d[0] * ext, a[1] - d[1] * ext], [b[0] + d[0] * ext, b[1] + d[1] * ext]]; };
+/** A building round an open court: a roofed colonnade, its columns at the court's edge (OpenStreetMap's where it maps
+ * them: osm), a beam along each row; the court paved or planted. v0.84.0: a ceiling under the roof; band: the roofed
+ * part when it is not the outline less the court; walls: false where the fronts behind are other buildings'; skip(a, b):
+ * an edge with no colonnade; mappedOnly: only the rows OpenStreetMap maps; upper: {at, r}, a gallery over the lower
+ * colonnade, its floor at `at`. Returns how many of OpenStreetMap's columns it stood. */
+function porticus(lm, court, { eave = FLOOR + 6.5, courtMat = 'slabs', step = 3.2, cert = SURE.recorded, nowCourt = null, stumps = 0.5, colR = 0.38, outerH = null, band = null, walls = true, osm = false, skip = null, mappedOnly = false, upper = null } = {}) {
+  const e = [Math.floor(rand() * 255), 2, cert, 0], es = [e[0], 2, SURE.similar, 0];
   M.at(...lm.at);
-  const band = diff(lm.mp, court);
+  band ??= diff(lm.mp, court);
+  const low = upper ? upper.at : eave; // the lower columns carry their beam up to here
   if (band.length) {
     roof(M, band, { eave, slope: 0.32, cap: 5, cell: 2, over: 0.4, mat: 'roof', layer: 'then', seed: e[0], cert: SURE.similar });
+    floor(M, band, eave - 0.03, 'wood', 'then', es, undefined, true);
     floor(M, band, FLOOR, 'floor', 'then', e);
-    rim(M, lm.mp, FLOOR, outerH ?? eave, 'plaster-out', 'then', [e[0], 0, cert, 0], true);
-    rim(M, lm.mp, FLOOR, eave, 'plaster-in', 'then', [e[0], 1, cert, 0], false);
+    if (walls) {
+      rim(M, lm.mp, FLOOR, outerH ?? eave, 'plaster-out', 'then', [e[0], 0, cert, 0], true);
+      rim(M, lm.mp, FLOOR, eave, 'plaster-in', 'then', [e[0], 1, cert, 0], false);
+    }
+    if (upper) { floor(M, band, low - 0.05, 'wood', 'then', es, undefined, true); floor(M, band, low, 'floor', 'then', es); }
   }
   floor(M, court, FLOOR + 0.01, courtMat, 'then', e);
   if (nowCourt) { floor(M, court, FLOOR + 0.01, nowCourt, 'now', [e[0], 2, SURE.survives, 0]); nowOwn.push(court); }
-  for (const [a, b] of edges(court)) for (const p of along(a, b, step).slice(0, -1)) {
-    column(p, FLOOR, eave - FLOOR - 0.1, 'then', cert, colR, e[0]);
-    if (rand() < stumps) stump(p, FLOOR, colR, e[0]);
+  const placed = [];
+  let mapped = 0;
+  const bh = Math.min(0.85, colR * 2.1), bd = colR * 2 + 0.3;
+  for (const [a, b] of edges(court)) {
+    if (skip?.(a, b)) continue;
+    const all = osm ? colRow(a, b, step) : along(a, b, step).slice(0, -1).map((p) => ({ p, mapped: false }));
+    if (mappedOnly && !all.some((x) => x.mapped)) continue;
+    const row = all.filter(({ p }) => !placed.some((q) => Math.hypot(q[0] - p[0], q[1] - p[1]) < 1.2));
+    for (const { p, mapped: m } of row) {
+      placed.push(p);
+      column(p, FLOOR, low - FLOOR - bh, 'then', m ? SURE.recorded : cert, colR, e[0]);
+      if (m) { mapped++; if (rand() < 0.5) column(p, FLOOR, low - FLOOR - bh, 'now', SURE.survives, colR, e[0]); else stump(p, FLOOR, colR, e[0]); } else if (rand() < stumps) stump(p, FLOOR, colR, e[0]);
+      if (upper) lathe(M, 'column', 'then', p, low, colLathe(eave - low - 0.5, upper.r), 6, es);
+    }
+    if (!all.length) continue;
+    // The beams, from the first column of the row to the last (or the corner), a little past them.
+    const [p0, p1] = stretch(all[0].p, all.some((x) => x.mapped) ? all.at(-1).p : b, colR + 0.25);
+    beam(p0, p1, low - bh, bh, bd, 'then', es);
+    if (upper) {
+      beam(p0, p1, low, 0.95, 0.18, 'then', es, 'plaster-in'); // the gallery's parapet
+      beam(p0, p1, eave - 0.5, 0.5, upper.r * 2 + 0.25, 'then', es);
+    }
   }
+  return mapped;
 }
-/** A temple on its podium: steps up to a porch of columns, the cella behind, a gabled roof. front: +1 or -1 along the
- * long axis. */
-function temple(R, front, { podium = 2.6, colH = 8.5, cert = SURE.recorded, nFront = 6, peripteral = false, now = 'stumps' } = {}) {
-  const { P } = frameOf(R, front);
+/** A temple on its podium (v0.84.0 in detail): a moulded podium, steps up to the porch, columns across the front and
+ * down the sides of the porch (or all round: peripteral), the cella behind with its door, the beam and the cornice
+ * over the columns, a gabled roof with its pediments. front: +1 or -1 along the long axis. mapped: OpenStreetMap's
+ * columns; the nearest columns stand on them. porch: how many spaces deep the porch is. */
+function temple(R, front, { podium = 2.6, colH = 8.5, cert = SURE.recorded, nFront = 6, peripteral = false, now = 'stumps', mapped = [], porch = 0, stairW = 0.8, colR = 0.45 } = {}) {
+  const { P, U, V } = frameOf(R, front);
   const hl = R.L / 2, hw = R.W / 2, top = FLOOR + podium;
-  const e = [Math.floor(rand() * 255), 2, cert, 0];
+  const e = [Math.floor(rand() * 255), 2, cert, 0], es = [e[0], 2, SURE.similar, 0], ev = [e[0], 2, SURE.survives, 0];
   M.at(...R.c);
-  const pod = rectMP(P, -hl, hl - 2.4, -hw, hw);
-  rim(M, pod, 0, top, 'ashlar', 'both', [e[0], 0, SURE.survives, 0], true);
-  floor(M, pod, top, 'ashlar', 'both', [e[0], 2, SURE.survives, 0]);
-  // The steps up to the porch, as a slope.
-  const s0 = P(hl - 2.4, -hw * 0.75), s1 = P(hl - 2.4, hw * 0.75), s2 = P(hl, hw * 0.75), s3 = P(hl, -hw * 0.75);
-  quad(M, 'ashlar', 'both', [[...s0, top], [...s1, top], [...s2, FLOOR], [...s3, FLOOR]], nrmOf([...s0, top], [...s1, top], [...s2, FLOOR]), [[0, 0], [1, 0], [1, 1], [0, 1]], [e[0], 2, SURE.survives, 0]);
-  // The cella: the back of the podium, behind the porch.
-  const ca = -hl + 1.1, cb = peripteral ? hl - 0.45 * R.L : hl - 2.4 - 0.42 * R.L, cw = peripteral ? hw - 2.4 : hw - 1.1;
-  const cella = rectMP(P, ca, cb, -cw, cw);
-  rim(M, cella, top, top + colH, 'plaster-out', 'then', [e[0], 0, SURE.similar, 0], true);
-  rim(M, cella, top, top + 1.2 + rand() * 1.5, 'ruin', 'now', [e[0], 0, SURE.survives, 0], true);
-  // The columns: across the front, down the sides of the porch (or all round).
+  // The steps: risers of about 0.24 m, treads of 0.34 m.
+  const nSt = Math.max(4, Math.round(podium / 0.24)), rise = podium / nSt, tread = 0.34;
+  const aP = hl - nSt * tread; // the podium's front
+  // The podium: a moulded base, the die, a crowning moulding; faced in stucco in AD 79, bare stone today.
+  const pod = rectMP(P, -hl, aP, -hw, hw), podX = rectMP(P, -hl - 0.2, aP + 0.2, -hw - 0.2, hw + 0.2);
+  rim(M, podX, 0, FLOOR + 0.45, 'ashlar', 'both', [e[0], 0, SURE.survives, 0], true);
+  floor(M, podX, FLOOR + 0.45, 'ashlar', 'both', ev);
+  for (const [mat, layer, ce] of [['marble', 'then', SURE.similar], ['ashlar', 'now', SURE.survives]]) {
+    rim(M, pod, FLOOR + 0.45, top - 0.4, mat, layer, [e[0], 0, ce, 0], true);
+    rim(M, podX, top - 0.4, top, mat, layer, [e[0], 0, ce, 0], true);
+  }
+  floor(M, podX, top - 0.4, 'ashlar', 'both', ev, undefined, true);
+  floor(M, podX, top, 'ashlar', 'both', ev);
+  // The steps, with their sides.
+  const sw = hw * stairW;
+  for (let k = 1; k <= nSt; k++) {
+    const af = aP + (nSt - k + 1) * tread, ab = af - tread, h = FLOOR + k * rise, hp = FLOOR + (k - 1) * rise;
+    quad(M, 'ashlar', 'both', [[...P(af, -sw), hp], [...P(af, sw), hp], [...P(af, sw), h], [...P(af, -sw), h]], [U[0], U[1], 0], [[0, hp], [2 * sw, hp], [2 * sw, h], [0, h]], ev);
+    quad(M, 'ashlar', 'both', [[...P(ab, -sw), h], [...P(af, -sw), h], [...P(af, sw), h], [...P(ab, sw), h]], [0, 0, 1], [[0, 0], [tread, 0], [tread, 2 * sw], [0, 2 * sw]], ev);
+    for (const sg of [-1, 1]) quad(M, 'ashlar', 'both', [[...P(ab, sg * sw), FLOOR], [...P(af, sg * sw), FLOOR], [...P(af, sg * sw), h], [...P(ab, sg * sw), h]], [V[0] * sg, V[1] * sg, 0], [[0, FLOOR], [tread, FLOOR], [tread, h], [0, h]], ev);
+  }
+  // The columns: across the front; down the sides of the porch, or all round.
+  const m = 1.1, aF = aP - m, aB = -hl + m, bw = hw - m, s = (2 * bw) / (nFront - 1);
+  const nPorch = porch || Math.max(2, Math.round((0.42 * R.L) / s));
+  const cb = peripteral ? aF - 2 * s : aF - nPorch * s; // the front of the cella
   const cols = [];
-  const fa = hl - 2.4 - 0.6, bw = hw - 0.7;
-  for (const b of along([0, -bw], [0, bw], (2 * bw) / (nFront - 1)).map((q) => q[1])) cols.push(P(fa, b));
-  const sideTo = peripteral ? -hl + 0.7 : cb + 0.5;
-  for (const sgn of [-1, 1]) for (const q of along(P(fa, sgn * bw), P(sideTo, sgn * bw), (2 * bw) / (nFront - 1)).slice(1)) cols.push(q);
-  if (peripteral) for (const b of along([0, -bw], [0, bw], (2 * bw) / (nFront - 1)).map((q) => q[1]).slice(1, -1)) cols.push(P(-hl + 0.7, b));
-  for (const c of cols) { column(c, top, colH, 'then', SURE.similar, 0.45, e[0]); if (now === 'stumps' && rand() < 0.7) stump(c, top, 0.45, e[0]); }
-  gable(P, -hl + 0.2, hl - 2.6, hw - 0.2, top + colH, Math.min(3.6, hw * 0.42), 'then', [e[0], 2, SURE.similar, 0]);
+  for (let i = 0; i < nFront; i++) cols.push(P(aF, -bw + i * s));
+  if (peripteral) {
+    const nS = Math.max(1, Math.round((aF - aB) / s));
+    for (const sg of [-1, 1]) for (let i = 1; i <= nS; i++) cols.push(P(aF - ((aF - aB) * i) / nS, sg * bw));
+    for (let i = 1; i < nFront - 1; i++) cols.push(P(aB, -bw + i * s));
+  } else for (const sg of [-1, 1]) for (let i = 1; i < nPorch; i++) cols.push(P(aF - i * s, sg * bw));
+  const used = new Set();
+  let nm = 0;
+  for (const c0 of cols) {
+    let bi = -1, best = 0.45 * s;
+    mapped.forEach((q, i) => { const dd = Math.hypot(q[0] - c0[0], q[1] - c0[1]); if (dd < best && !used.has(i)) { best = dd; bi = i; } });
+    const c = bi >= 0 ? mapped[bi] : c0;
+    if (bi >= 0) { used.add(bi); nm++; }
+    column(c, top, colH, 'then', bi >= 0 ? cert : SURE.similar, colR, e[0]);
+    if (bi >= 0 || (now === 'stumps' && rand() < 0.6)) stump(c, top, colR, e[0]);
+  }
+  // The cella: its walls, stuccoed, a tall door in the front one; low ruins today.
+  const ca = peripteral ? aB + 0.9 * s : -hl + 0.6, cw = peripteral ? bw - 0.9 * s : bw;
+  const cTop = top + colH;
+  const cr = [P(ca, -cw), P(cb, -cw), P(cb, cw), P(ca, cw)];
+  const dw = Math.min(3.2, cw * 0.55);
+  for (let i = 0; i < 4; i++) {
+    const [a, b] = stretch(cr[i], cr[(i + 1) % 4], 0.3);
+    const ops = i === 1 ? [{ t0: 0.3 + cw - dw / 2, t1: 0.3 + cw + dw / 2, sill: top, head: top + Math.min(colH * 0.62, 6.5) }] : [];
+    wall(M, a, b, { t: 0.6, base: top, top: () => cTop, openings: ops, mats: ['plaster-in', 'plaster-out'], faces: [1, 0], seed: e[0], cert: SURE.similar, layer: 'then', caps: false, noTop: true, step: 4 });
+  }
+  const dh = Math.min(colH * 0.62, 6.5), d0 = P(cb, -dw / 2), d1 = P(cb, dw / 2);
+  quad(M, 'wood', 'then', [[...d0, top], [...d1, top], [...d1, top + dh], [...d0, top + dh]], [U[0], U[1], 0], [[0, 0], [dw, 0], [dw, dh], [0, dh]], es);
+  rim(M, rectMP(P, ca, cb, -cw, cw), top, top + 1.2 + rand() * 1.5, 'ruin', 'now', [e[0], 0, SURE.survives, 0], true);
+  // Over the columns: the beam (architrave and frieze), the cornice, the roof and its pediments.
+  const fa0 = (peripteral ? aB : ca - 0.3) - colR - 0.25, fa1 = aF + colR + 0.25, fb = bw + colR + 0.25;
+  const frz = rectMP(P, fa0, fa1, -fb, fb), cor = rectMP(P, fa0 - 0.35, fa1 + 0.35, -fb - 0.35, fb + 0.35);
+  rim(M, frz, cTop, cTop + 1.2, 'marble', 'then', [e[0], 0, SURE.similar, 0], true);
+  floor(M, frz, cTop, 'marble', 'then', es, undefined, true);
+  rim(M, cor, cTop + 1.2, cTop + 1.5, 'marble', 'then', [e[0], 0, SURE.similar, 0], true);
+  floor(M, cor, cTop + 1.2, 'marble', 'then', es, undefined, true);
+  gable(P, fa0 - 0.35, fa1 + 0.35, fb + 0.35, cTop + 1.5, Math.min(3.8, (fb + 0.35) * 0.4), 'then', es, 0.25);
+  return nm;
 }
 /** A roofed hall over an outline (the basilica, the market, the granaries): walls, a hipped roof. */
 function hall(lm, { eave = FLOOR + 9, cert = SURE.recorded, slope = 0.32, courts = [] } = {}) {
@@ -587,8 +1060,9 @@ function hall(lm, { eave = FLOOR + 9, cert = SURE.recorded, slope = 0.32, courts
   floor(M, lm.mp, FLOOR, 'floor', 'then', e);
   for (const c of courts) { rim(M, c, FLOOR, eave, 'plaster-out', 'then', [e[0], 0, cert, 0], false); floor(M, c, FLOOR + 0.01, 'garden', 'then', e); }
 }
-/** Rows of seats rising round a middle: a theatre's half circle or an amphitheatre's ellipse. */
-function seats({ c, U, V, a0, b0, a1, b1, from, to, steps, h0, h1, layer, cert, m = 40, outer = 'ashlar' }) {
+/** Rows of seats rising round a middle: a theatre's half circle or an amphitheatre's ellipse. v0.84.0: aisles, the
+ * stairs up through the seats (a half step on every row); parapet: a wall round the top. */
+function seats({ c, U, V, a0, b0, a1, b1, from, to, steps, h0, h1, layer, cert, m = 40, outer = 'ashlar', aisles = 0, parapet = 0 }) {
   const e = [Math.floor(rand() * 255), 2, cert, 0];
   M.at(...c);
   const pt = (k, j) => { const t = k / steps, th = from + ((to - from) * j) / m; const A = a0 + (a1 - a0) * t, B = b0 + (b1 - b0) * t; return [c[0] + U[0] * Math.cos(th) * A + V[0] * Math.sin(th) * B, c[1] + U[1] * Math.cos(th) * A + V[1] * Math.sin(th) * B]; };
@@ -597,15 +1071,32 @@ function seats({ c, U, V, a0, b0, a1, b1, from, to, steps, h0, h1, layer, cert, 
     const p00 = pt(k, j), p01 = pt(k, j + 1), p10 = pt(k + 1, j), p11 = pt(k + 1, j + 1);
     const hr = hk(k + 1), hb = k === 0 ? FLOOR : hk(k);
     // The riser, facing the middle, and the tread above it.
-    quad(M, 'ashlar', layer, [[...p00, hb], [...p01, hb], [...p01, hr], [...p00, hr]], nrmOf([...p00, hb], [...p01, hb], [...p01, hr]).map((x, i) => (i === 2 ? 0 : x)), [[0, 0], [1, 0], [1, 1], [0, 1]], e);
-    quad(M, 'ashlar', layer, [[...p00, hr], [...p01, hr], [...p11, hr], [...p10, hr]], [0, 0, 1], [[0, 0], [1, 0], [1, 1], [0, 1]], e);
+    // v0.84.0: laid in courses of blocks, each row of seats one course seen from above (its joints at the edges).
+    const Lj = Math.hypot(p01[0] - p00[0], p01[1] - p00[1]), u0 = j * Lj, v0 = 0.62 * k + 0.34, ec = [e[0], 0, cert, 0];
+    quad(M, 'ashlar', layer, [[...p00, hb], [...p01, hb], [...p01, hr], [...p00, hr]], nrmOf([...p00, hb], [...p01, hb], [...p01, hr]).map((x, i) => (i === 2 ? 0 : x)), [[u0, hb], [u0 + Lj, hb], [u0 + Lj, hr], [u0, hr]], ec);
+    quad(M, 'ashlar', layer, [[...p00, hr], [...p01, hr], [...p11, hr], [...p10, hr]], [0, 0, 1], [[u0, v0], [u0 + Lj, v0], [u0 + Lj, v0 + 0.56], [u0, v0 + 0.56]], ec);
   }
-  // The outer wall.
+  // The stairs: on each row, a half step against the next riser.
+  for (let i = 0; i < aisles; i++) {
+    const js = (m * (i + 0.5)) / aisles;
+    for (let k = 0; k < steps - 1; k++) {
+      const q0 = pt(k, js), q1 = pt(k + 1, js), dir = [q1[0] - q0[0], q1[1] - q0[1]], dep = Math.hypot(dir[0], dir[1]);
+      box(M, 'ashlar', layer, pt(k + 0.75, js), hk(k + 1), dep / 2, 1.1, (hk(k + 2) - hk(k + 1)) / 2, Math.atan2(dir[1], dir[0]), e, 'top');
+    }
+  }
+  // The outer wall (up to the parapet's top).
+  const hTop = h1 + parapet;
   for (let j = 0; j < m; j++) {
     const p0 = pt(steps, j), p1 = pt(steps, j + 1), mid = pt(steps, j + 0.5), q = pt(steps - 1, j + 0.5);
     const o = [mid[0] - q[0], mid[1] - q[1]];
     const L = Math.hypot(p1[0] - p0[0], p1[1] - p0[1]);
-    quad(M, outer, layer, [[...p0, FLOOR - 0.3], [...p1, FLOOR - 0.3], [...p1, h1], [...p0, h1]], [o[0], o[1], 0], [[j * L, FLOOR - 0.3], [(j + 1) * L, FLOOR - 0.3], [(j + 1) * L, h1], [j * L, h1]], [e[0], 0, cert, 0]);
+    quad(M, outer, layer, [[...p0, FLOOR - 0.3], [...p1, FLOOR - 0.3], [...p1, hTop], [...p0, hTop]], [o[0], o[1], 0], [[j * L, FLOOR - 0.3], [(j + 1) * L, FLOOR - 0.3], [(j + 1) * L, hTop], [j * L, hTop]], [e[0], 0, cert, 0]);
+    if (parapet) {
+      // Its inner face, half a row in, and its top.
+      const i0 = pt(steps - 0.5, j), i1 = pt(steps - 0.5, j + 1);
+      quad(M, outer, layer, [[...i0, h1], [...i1, h1], [...i1, hTop], [...i0, hTop]], [-o[0], -o[1], 0], [[0, h1], [L, h1], [L, hTop], [0, hTop]], [e[0], 1, cert, 0]);
+      quad(M, outer, layer, [[...i0, hTop], [...i1, hTop], [...p1, hTop], [...p0, hTop]], [0, 0, 1], [[0, 0], [L, 0], [L, 0.5], [0, 0.5]], [e[0], 2, cert, 0]);
+    }
   }
   // The ends of a half circle: the stepped side walls.
   if (Math.abs(to - from - Math.PI * 2) > 1e-6) for (const j of [0, m]) for (let k = 0; k < steps; k++) {
@@ -619,14 +1110,41 @@ const nowOwn = [];
 const lmBy = (re) => landmarks.find((l) => re.test(l.name));
 const lmDone = new Set();
 const lmLog = [];
-// The forum: travertine paving, a two-storey colonnade on three sides; the Temple of Jupiter closes the north end.
+// The forum: travertine paving; on three sides a colonnade in two storeys, Doric below and a gallery above, on
+// OpenStreetMap's outline of the square (its columns where it maps them, the rest at their spacing), the porticoes
+// out to the fronts behind; the Temple of Jupiter closes the north end. The Triangular Forum: a colonnade round a lawn.
 for (const lm of landmarks.filter((l) => l.kind === 'forum')) {
   lmDone.add(lm);
   const R = mbr(lm.rings[0]);
-  const tri3 = /Triangolare/.test(lm.name);
-  const court = grow(lm.mp, tri3 ? -6 : -5.5);
-  if (!court.length) continue;
-  porticus(lm, court, { eave: FLOOR + (tri3 ? 5.5 : 8.5), courtMat: tri3 ? 'garden' : 'slabs', nowCourt: tri3 ? 'garden' : 'slabs', step: tri3 ? 3 : 3.4, stumps: tri3 ? 0.35 : 0.6, colR: tri3 ? 0.34 : 0.4 });
+  if (/Triangolare/.test(lm.name)) {
+    const court = grow(lm.mp, -6);
+    if (!court.length) continue;
+    porticus(lm, court, { eave: FLOOR + 5.5, courtMat: 'garden', nowCourt: 'garden', step: 3, stumps: 0.35, colR: 0.34 });
+  } else {
+    const others = union(...landmarks.filter((l) => l.kind !== 'forum').map((l) => l.mp));
+    const walksBuf = union(...porticoWalks.map((s) => bufferLine(s.pts, s.f)));
+    const jup = lmBy(/Giove/);
+    const dJ = (a, b) => (jup ? Math.hypot((a[0] + b[0]) / 2 - jup.at[0], (a[1] + b[1]) / 2 - jup.at[1]) : Infinity);
+    const E = edges(lm.mp), north = Math.min(...E.map(([a, b]) => dJ(a, b)));
+    const coln = E.map(([a, b]) => !(north < 30 && dJ(a, b) === north));
+    // The porticoes: out from the colonnaded edges only (round the corners between two of them).
+    const outward = union(...E.flatMap(([a, b], i) => {
+      if (!coln[i]) return [];
+      const [p, q] = [stretch(a, b, coln[(i + E.length - 1) % E.length] ? 9 : 0)[0], stretch(a, b, coln[(i + 1) % E.length] ? 9 : 0)[1]];
+      const L = Math.hypot(q[0] - p[0], q[1] - p[1]), n = [-(q[1] - p[1]) / L, (q[0] - p[0]) / L];
+      const m = [(p[0] + q[0]) / 2, (p[1] + q[1]) / 2], o = inMP([m[0] + n[0] * 0.5, m[1] + n[1] * 0.5], lm.mp) ? -9 : 9;
+      return [[[[p, q, [q[0] + n[0] * o, q[1] + n[1] * o], [p[0] + n[0] * o, p[1] + n[1] * o], p]]]];
+    }));
+    const band = walksBuf.length ? diff(inter(walksBuf, outward), union(lm.mp, others, carriage)).filter((p) => mpArea([p]) > 4) : [];
+    const n = porticus(lm, lm.mp, { band, walls: false, osm: true, eave: FLOOR + 10, upper: { at: FLOOR + 6, r: 0.27 }, step: 2.9, colR: 0.36, courtMat: 'slabs', nowCourt: 'slabs', stumps: 0.3, skip: (a, b) => north < 30 && dJ(a, b) === north });
+    if (band.length) { floor(M, band, FLOOR, 'ruinfloor', 'now', [0, 2, SURE.survives, 0]); nowOwn.push(band); }
+    // The open paving round the Temple of Jupiter.
+    const open = diff(FORUM_OPEN, others);
+    if (open.length) { floor(M, open, FLOOR + 0.01, 'slabs', 'then', [0, 2, SURE.recorded, 0]); floor(M, open, FLOOR + 0.01, 'slabs', 'now', [0, 2, SURE.survives, 0]); nowOwn.push(open); }
+    // The forum's card takes in its porticoes and the paving round the temple.
+    lm.cardMP = union(lm.mp, band, open);
+    lmLog.push(`forum porticoes ${mpArea(band).toFixed(0)} m², ${n} of OpenStreetMap's columns`);
+  }
   lmLog.push(`${lm.name} ${R.L.toFixed(0)}×${R.W.toFixed(0)}`);
 }
 // Temples: on the outline (a small temple), or in the middle of its walled court (a sanctuary). Fronts: south for
@@ -647,6 +1165,27 @@ for (const lm of landmarks.filter((l) => l.kind === 'temple')) {
   const R = mbr(lm.rings[0]);
   const f = frontOf(R, lm.name);
   if (lm.area > 420) {
+    const inCols = colsIn(lm.mp);
+    if (inCols.length >= 12) {
+      // OpenStreetMap maps its columns (the Temple of Apollo): the colonnade round the court is the outermost of them,
+      // the temple's stand within.
+      const Rc = mbr(hull(inCols));
+      const fr = frameOf(Rc, frontOf(Rc, lm.name));
+      const court = rectMP(fr.P, -Rc.L / 2, Rc.L / 2, -Rc.W / 2, Rc.W / 2);
+      const edgeD = (p) => Math.min(...edges(court).map(([a, b]) => segDist(p, a, b).d));
+      const tCols = inCols.filter((p) => edgeD(p) > 2.4);
+      const n = porticus(lm, court, { eave: FLOOR + 5.8, courtMat: 'slabs', nowCourt: 'ruinfloor', step: 2.9, stumps: 0.45, colR: 0.3, osm: true });
+      let nt = 0;
+      if (tCols.length >= 4) {
+        const A = tCols.map((p) => (p[0] - Rc.c[0]) * fr.U[0] + (p[1] - Rc.c[1]) * fr.U[1]), B = tCols.map((p) => (p[0] - Rc.c[0]) * fr.V[0] + (p[1] - Rc.c[1]) * fr.V[1]);
+        const qa0 = Math.min(...A), qa1 = Math.max(...A), qb0 = Math.min(...B), qb1 = Math.max(...B);
+        const podium = 2.4, run = Math.max(4, Math.round(podium / 0.24)) * 0.34, mg = 1.1;
+        const nF = Math.max(4, Math.min(8, tCols.filter((_, i) => A[i] > qa1 - 1).length));
+        nt = temple({ c: fr.P((qa0 - mg + qa1 + mg + run) / 2, (qb0 + qb1) / 2), u: fr.U, v: fr.V, L: qa1 - qa0 + 2 * mg + run, W: qb1 - qb0 + 2 * mg }, 1, { podium, colH: 8, nFront: nF, peripteral: true, mapped: tCols, colR: 0.4 });
+      }
+      lmLog.push(`${lm.name}: colonnade ${n}, temple ${nt} of OpenStreetMap's ${inCols.length} columns`);
+      continue;
+    }
     // A sanctuary: a walled court with a colonnade; the temple in it, towards the back.
     const court = grow(lm.mp, -4.5);
     porticus(lm, court, { eave: FLOOR + 5.5, courtMat: 'slabs', nowCourt: 'ruinfloor', step: 2.9, stumps: 0.45, colR: 0.3 });
@@ -658,7 +1197,7 @@ for (const lm of landmarks.filter((l) => l.kind === 'temple')) {
     const cT = fr.P(back, 0);
     temple({ c: cT, u: fr.U, v: fr.V, L: Lt, W: Wt }, 1, { podium: /Apollo/.test(lm.name) ? 2.4 : 2, colH: /Apollo/.test(lm.name) ? 8 : 6.5, nFront: /Apollo/.test(lm.name) ? 6 : 4, peripteral: /Apollo/.test(lm.name) });
     void k;
-  } else temple(R, f, { podium: /Giove/.test(lm.name) ? 3 : 2.2, colH: /Giove/.test(lm.name) ? 9.5 : 7, nFront: R.W > 12 ? 6 : 4, peripteral: /Dorico/.test(lm.name) });
+  } else temple(R, f, { podium: /Giove/.test(lm.name) ? 3 : 2.2, colH: /Giove/.test(lm.name) ? 10 : 7, nFront: R.W > 12 ? 6 : 4, peripteral: /Dorico/.test(lm.name), porch: /Giove/.test(lm.name) ? 4 : 0, stairW: /Giove/.test(lm.name) ? 0.85 : 0.7 });
   lmLog.push(`${lm.name} ${R.L.toFixed(0)}×${R.W.toFixed(0)} front ${f}`);
 }
 // The theatres: the Large Theatre's seats in a half circle open to the south, its stage building; the Small Theatre
@@ -671,7 +1210,7 @@ const theatre = (lm, { c, R, r0, face, hTop, roofed }) => {
   // In the seats' frame: angle 0 is the back (U turned round).
   const Ub = [-U[0], -U[1]], Vb = [-V[0], -V[1]];
   const layer = 'both';
-  seats({ c, U: Ub, V: Vb, a0: r0, b0: r0, a1: R, b1: R, from: -span, to: span, steps: Math.round((R - r0) / 0.8), h0: FLOOR + 0.9, h1: FLOOR + hTop, layer, cert: SURE.recorded, m: 30 });
+  seats({ c, U: Ub, V: Vb, a0: r0, b0: r0, a1: R, b1: R, from: -span, to: span, steps: Math.round((R - r0) / 0.8), h0: FLOOR + 0.9, h1: FLOOR + hTop, layer, cert: SURE.recorded, m: 30, aisles: roofed ? 4 : 6, parapet: roofed ? 0 : 1.1 });
   void back;
   M.at(...c);
   // The orchestra and the stage.
@@ -689,6 +1228,22 @@ const theatre = (lm, { c, R, r0, face, hTop, roofed }) => {
   floor(M, scaena, FLOOR + hTop + 1.5, 'ashlar', 'then', [3, 2, SURE.similar, 0]);
   rim(M, scaena, FLOOR, FLOOR + 3.5, 'ruin', 'now', [3, 0, SURE.survives, 0], true);
   floor(M, scaena, FLOOR + 3.5, 'ruin', 'now', [3, 2, SURE.survives, 0]);
+  if (!roofed) {
+    // v0.84.0: the stage front (scaenae frons) faced in marble, its three doors (the middle one the largest), two
+    // storeys of columns before it with their beams.
+    const B = R * 0.88, st = FLOOR + 1.4, hS = FLOOR + hTop + 1.5, es = [3, 2, SURE.similar, 0];
+    const doors = [[0, 3.2, 5.6], [-0.36 * R, 2.4, 4.4], [0.36 * R, 2.4, 4.4]]; // across, width, height
+    wall(M, P(6.65, -B), P(6.65, B), { t: 0.7, base: FLOOR, top: () => hS, openings: doors.map(([b, w, h]) => ({ t0: B + b - w / 2, t1: B + b + w / 2, sill: st, head: st + h })), mats: ['marble', 'plaster-in'], faces: [0, 1], seed: 3, cert: SURE.similar, layer: 'then', caps: false, noTop: true, step: 4 });
+    for (const [b, w, h] of doors) quad(M, 'wood', 'then', [[...P(6.99, b - w / 2), st], [...P(6.99, b + w / 2), st], [...P(6.99, b + w / 2), st + h], [...P(6.99, b - w / 2), st + h]], [-U[0], -U[1], 0], [[0, 0], [w, 0], [w, h], [0, h]], es);
+    const lo = 5, up = 4;
+    for (let b = -B + 1.4; b <= B - 1.4 + 1e-6; b += (2 * B - 2.8) / 14) {
+      if (doors.some(([db, w]) => Math.abs(b - db) < w / 2 + 0.5)) continue;
+      column(P(5.4, b), st, lo, 'then', SURE.similar, 0.36, 3);
+      lathe(M, 'column', 'then', P(5.4, b), st + lo + 0.75, colLathe(up, 0.28), 6, es);
+    }
+    beam(P(5.55, -B + 0.6), P(5.55, B - 0.6), st + lo, 0.75, 1.5, 'then', es);
+    beam(P(5.65, -B + 0.6), P(5.65, B - 0.6), st + lo + 0.75 + up, 0.55, 1.3, 'then', es);
+  }
   if (roofed) {
     // The Small Theatre had a roof: walls round the half circle and the stage, a hipped roof over all.
     const box_ = rectMP(P, -R - 0.6, 10, -R - 0.6, R + 0.6);
@@ -716,12 +1271,87 @@ const theatre = (lm, { c, R, r0, face, hTop, roofed }) => {
     const Ri = inner ? mbr(close(inner)) : { L: R.L * 0.5, W: R.W * 0.34 };
     // The arena is about 67 by 35 metres (OpenStreetMap's ring takes in the entrances).
     const a1 = R.L / 2, b1 = R.W / 2, a0 = Math.min(Ri.L / 2, 34), b0 = Math.min(Ri.W / 2, 18);
-    seats({ c: R.c, U: R.u, V: R.v, a0, b0, a1, b1, from: 0, to: Math.PI * 2, steps: 26, h0: FLOOR + 2.2, h1: FLOOR + 13, layer: 'both', cert: SURE.recorded, m: 56 });
+    seats({ c: R.c, U: R.u, V: R.v, a0, b0, a1, b1, from: 0, to: Math.PI * 2, steps: 26, h0: FLOOR + 2.2, h1: FLOOR + 13, layer: 'both', cert: SURE.recorded, m: 56, aisles: 20, parapet: 1.1 });
     const ell = (A, B) => [[Array.from({ length: 49 }, (_, j) => { const th = (Math.PI * 2 * j) / 48; return [R.c[0] + R.u[0] * Math.cos(th) * A + R.v[0] * Math.sin(th) * B, R.c[1] + R.u[1] * Math.cos(th) * A + R.v[1] * Math.sin(th) * B]; })]];
     M.at(...R.c);
     floor(M, ell(a0, b0), FLOOR, 'sand', 'then', [0, 2, SURE.recorded, 0]);
     floor(M, ell(a0, b0), FLOOR, 'sand', 'now', [0, 2, SURE.survives, 0]);
     nowOwn.push(ell(a1, b1));
+    // Outside (v0.84.0): blind arches round the outer wall with a cornice over them, a parapet round the top, two
+    // double stairs on the side towards the town up to the top, the gates at the ends of the long axis.
+    {
+      const ev = [0, 2, SURE.survives, 0], ER = [0, 0, SURE.recorded, 0];
+      const NM = 56, hs = FLOOR + 4.6, ht = FLOOR + 8.3, h1 = FLOOR + 13;
+      const ON = (th, off) => {
+        const x = Math.cos(th), y = Math.sin(th), nu = x / a1, nv = y / b1, l = Math.hypot(nu, nv);
+        const n = [(R.u[0] * nu + R.v[0] * nv) / l, (R.u[1] * nu + R.v[1] * nv) / l];
+        return [R.c[0] + R.u[0] * x * a1 + R.v[0] * y * b1 + n[0] * off, R.c[1] + R.u[1] * x * a1 + R.v[1] * y * b1 + n[1] * off];
+      };
+      // Arc length round the outer wall, to place the stairs along it.
+      const TAB = [0];
+      for (let i = 1; i <= 2000; i++) { const p = ON((Math.PI * 2 * (i - 1)) / 2000, 0), q = ON((Math.PI * 2 * i) / 2000, 0); TAB.push(TAB[i - 1] + Math.hypot(q[0] - p[0], q[1] - p[1])); }
+      const PER = TAB[2000];
+      const thOf = (s) => { s = ((s % PER) + PER) % PER; let lo = 0, hi = 2000; while (hi - lo > 1) { const mi = (lo + hi) >> 1; if (TAB[mi] <= s) lo = mi; else hi = mi; } return ((lo + (s - TAB[lo]) / (TAB[hi] - TAB[lo] || 1)) / 2000) * Math.PI * 2; };
+      const sOf = (th) => TAB[Math.round((((th / (Math.PI * 2)) % 1 + 1) % 1) * 2000)];
+      // The stairs: where the wall faces most to the west, 22 m either side of it.
+      let thW = 0, best = -2;
+      for (let i = 0; i < 360; i++) { const th = (Math.PI * 2 * i) / 360, p = ON(th, 1), q = ON(th, 0); const w = q[0] - p[0]; if (w > best) { best = w; thW = th; } }
+      const rise = 0.28, tread = 0.34, nSt = Math.round((h1 - FLOOR) / rise), run = nSt * tread, land = 1.6;
+      const stairC = [-22, 22].map((ds) => sOf(thW) + ds);
+      const onStair = (s) => stairC.some((c) => { const d = Math.abs(((s - c + PER / 2) % PER + PER) % PER - PER / 2); return d < land + run + 0.8; });
+      for (let j = 0; j < NM; j++) {
+        const t0 = (Math.PI * 2 * j) / NM, t1 = (Math.PI * 2 * (j + 1)) / NM;
+        const P0 = ON(t0, 0), P1 = ON(t1, 0), L = Math.hypot(P1[0] - P0[0], P1[1] - P0[1]);
+        const d = [(P1[0] - P0[0]) / L, (P1[1] - P0[1]) / L];
+        const mid = [(P0[0] + P1[0]) / 2, (P0[1] + P1[1]) / 2];
+        let no = [d[1], -d[0]];
+        if (no[0] * (mid[0] - R.c[0]) + no[1] * (mid[1] - R.c[1]) < 0) no = [-no[0], -no[1]];
+        const at = (s, off) => [P0[0] + d[0] * s + no[0] * off, P0[1] + d[1] * s + no[1] * off];
+        if (onStair(sOf((t0 + t1) / 2))) continue;
+        // The cornice and its underside, except behind the stairs.
+        quad(M, 'ashlar', 'both', [[...at(0, 1.2), ht], [...at(L, 1.2), ht], [...at(L, 1.2), ht + 0.5], [...at(0, 1.2), ht + 0.5]], [no[0], no[1], 0], [[0, 0], [L, 0], [L, 0.5], [0, 0.5]], ER);
+        quad(M, 'ashlar', 'both', [[...at(0, 0), ht], [...at(L, 0), ht], [...at(L, 1.2), ht], [...at(0, 1.2), ht]], [0, 0, -1], [[0, 0], [L, 0], [L, 1.2], [0, 1.2]], ER);
+        quad(M, 'ashlar', 'both', [[...at(0, 0), ht + 0.5], [...at(L, 0), ht + 0.5], [...at(L, 1.2), ht + 0.5], [...at(0, 1.2), ht + 0.5]], [0, 0, 1], [[0, 0], [L, 0], [L, 1.2], [0, 1.2]], ER);
+        // A pier at the bay's start, the arch over the bay: the face round it flush with the piers, its underside.
+        box(M, 'ashlar', 'both', at(0, 0.5), FLOOR - 0.3, 1.5, 1.0, ht - FLOOR + 0.3, Math.atan2(d[1], d[0]), ER, 'top');
+        const w = L - 1.5, sc = L / 2, K = 6;
+        const arc = (i) => { const ph = (Math.PI * i) / K; return [sc - (w / 2) * Math.cos(ph), hs + (w / 2) * Math.sin(ph)]; };
+        for (let i = 0; i < K; i++) {
+          const [x0, z0] = arc(i), [x1, z1] = arc(i + 1);
+          quad(M, 'ashlar', 'both', [[...at(x0, 1), z0], [...at(x1, 1), z1], [...at(x1, 1), ht], [...at(x0, 1), ht]], [no[0], no[1], 0], [[x0, z0], [x1, z1], [x1, ht], [x0, ht]], ER);
+          const mx = (x0 + x1) / 2 - sc, mz = (z0 + z1) / 2 - hs, ml = Math.hypot(mx, mz) || 1;
+          quad(M, 'stone', 'both', [[...at(x0, 0), z0], [...at(x1, 0), z1], [...at(x1, 1), z1], [...at(x0, 1), z0]], [(-d[0] * mx) / ml, (-d[1] * mx) / ml, -mz / ml], [[x0, 0], [x1, 0], [x1, 1], [x0, 1]], ER);
+        }
+        // The gates at the two ends of the long axis: the way in, dark, under the arch.
+        if (j === 0 || j === NM / 2) quad(M, 'wood', 'both', [[...at(sc - w / 2 + 0.2, 0.03), FLOOR], [...at(sc + w / 2 - 0.2, 0.03), FLOOR], [...at(sc + w / 2 - 0.2, 0.03), hs + 0.8], [...at(sc - w / 2 + 0.2, 0.03), hs + 0.8]], [no[0], no[1], 0], [[0, 0], [w, 0], [w, 5], [0, 5]], ev);
+      }
+      // The arena's gates, at the same ends.
+      for (const th of [Math.PI / NM, Math.PI + Math.PI / NM]) {
+        const x = Math.cos(th), y = Math.sin(th), q = [R.c[0] + R.u[0] * x * a0 + R.v[0] * y * b0, R.c[1] + R.u[1] * x * a0 + R.v[1] * y * b0];
+        const tg = [-R.u[0] * y * a0 + R.v[0] * x * b0, -R.u[1] * y * a0 + R.v[1] * x * b0], tl = Math.hypot(...tg), t = [tg[0] / tl, tg[1] / tl];
+        const inw = [R.c[0] - q[0], R.c[1] - q[1]], il = Math.hypot(...inw), iw = [(inw[0] / il) * 0.15, (inw[1] / il) * 0.15];
+        const g0 = [q[0] - t[0] * 1.8 + iw[0], q[1] - t[1] * 1.8 + iw[1]], g1 = [q[0] + t[0] * 1.8 + iw[0], q[1] + t[1] * 1.8 + iw[1]];
+        quad(M, 'wood', 'both', [[...g0, FLOOR], [...g1, FLOOR], [...g1, FLOOR + 2.6], [...g0, FLOOR + 2.6]], [inw[0] / il, inw[1] / il, 0], [[0, 0], [3.6, 0], [3.6, 2.6], [0, 2.6]], ev);
+      }
+      // The double stairs: two flights rising towards each other along the wall to a landing at the top.
+      for (const c of stairC) {
+        for (const sg of [-1, 1]) for (let k = 1; k <= nSt; k++) {
+          const sa = c + sg * (land + (nSt - k) * tread), sb = c + sg * (land + (nSt - k + 1) * tread);
+          const h = FLOOR + k * rise, hp = h - rise;
+          const A0 = ON(thOf(sa), 0.05), B0 = ON(thOf(sb), 0.05), A1 = ON(thOf(sa), 2.6), B1 = ON(thOf(sb), 2.6);
+          const tg = [B0[0] - A0[0], B0[1] - A0[1]], tl = Math.hypot(...tg) || 1;
+          quad(M, 'ashlar', 'both', [[...A0, h], [...B0, h], [...B1, h], [...A1, h]], [0, 0, 1], [[0, 0], [tread, 0], [tread, 2.4], [0, 2.4]], ev);
+          quad(M, 'ashlar', 'both', [[...B0, hp], [...B1, hp], [...B1, h], [...B0, h]], [tg[0] / tl, tg[1] / tl, 0], [[0, hp], [2.4, hp], [2.4, h], [0, h]], ev);
+          const on = ON(thOf((sa + sb) / 2), 1), oo = ON(thOf((sa + sb) / 2), 0);
+          quad(M, 'ashlar', 'both', [[...A1, FLOOR - 0.3], [...B1, FLOOR - 0.3], [...B1, h], [...A1, h]], [on[0] - oo[0], on[1] - oo[1], 0], [[0, FLOOR], [tread, FLOOR], [tread, h], [0, h]], ev);
+        }
+        // The landing between them.
+        const L0 = ON(thOf(c - land), 0.05), L1 = ON(thOf(c + land), 0.05), L2 = ON(thOf(c + land), 2.4), L3 = ON(thOf(c - land), 2.4);
+        const on = ON(thOf(c), 1), oo = ON(thOf(c), 0);
+        quad(M, 'ashlar', 'both', [[...L0, h1], [...L1, h1], [...L2, h1], [...L3, h1]], [0, 0, 1], [[0, 0], [2 * land, 0], [2 * land, 2.4], [0, 2.4]], ev);
+        quad(M, 'ashlar', 'both', [[...L3, FLOOR - 0.3], [...L2, FLOOR - 0.3], [...L2, h1], [...L3, h1]], [on[0] - oo[0], on[1] - oo[1], 0], [[0, FLOOR], [2 * land, FLOOR], [2 * land, h1], [0, h1]], ev);
+      }
+    }
     lmLog.push(`amphitheatre ${R.L.toFixed(0)}×${R.W.toFixed(0)}, arena ${Ri.L.toFixed(0)}×${Ri.W.toFixed(0)}`);
   }
 }
@@ -744,21 +1374,86 @@ for (const lm of landmarks.filter((l) => !lmDone.has(l))) {
   if (lm.kind === 'arch') {
     const R = mbr(lm.rings[0]);
     M.at(...R.c);
-    box(M, 'marble', 'then', R.c, FLOOR, R.L, R.W, 8.5, Math.atan2(R.u[1], R.u[0]), [0, 2, SURE.similar, 0], 'top');
-    box(M, 'ruin', 'now', R.c, FLOOR, R.L, R.W, 4.5, Math.atan2(R.u[1], R.u[0]), [0, 2, SURE.survives, 0], 'top');
+    // v0.84.0: a passage through it, a round arch over the passage, an attic on top; its two piers today.
+    const { P, U, V } = frameOf(R, 1), ang = Math.atan2(U[1], U[0]), es = [0, 2, SURE.similar, 0];
+    const w = Math.min(3.6, R.L * 0.5), pl = (R.L - w) / 2, hs = FLOOR + Math.min(4.6, 1.2 * w + 0.4), zc = hs + w / 2, K = 6;
+    for (const sg of [-1, 1]) {
+      box(M, 'marble', 'then', P(sg * (w / 2 + pl / 2), 0), FLOOR, pl, R.W, zc - FLOOR, ang, es, 'top');
+      box(M, 'ruin', 'now', P(sg * (w / 2 + pl / 2), 0), FLOOR, pl, R.W, 3.5 + rand() * 1.5, ang, [0, 2, SURE.survives, 0], 'top');
+    }
+    box(M, 'marble', 'then', R.c, zc, R.L + 0.3, R.W + 0.3, 8.5 - zc + FLOOR + 1.4, ang, es);
+    for (let i = 0; i < K; i++) {
+      const ph0 = (Math.PI * i) / K, ph1 = (Math.PI * (i + 1)) / K;
+      const x0 = -(w / 2) * Math.cos(ph0), z0 = hs + (w / 2) * Math.sin(ph0), x1 = -(w / 2) * Math.cos(ph1), z1 = hs + (w / 2) * Math.sin(ph1);
+      const mx = (x0 + x1) / 2, mz = (z0 + z1) / 2 - hs, ml = Math.hypot(mx, mz) || 1;
+      quad(M, 'marble', 'then', [[...P(x0, -R.W / 2), z0], [...P(x1, -R.W / 2), z1], [...P(x1, R.W / 2), z1], [...P(x0, R.W / 2), z0]], [(-U[0] * mx) / ml, (-U[1] * mx) / ml, -mz / ml], [[0, 0], [1, 0], [1, 1], [0, 1]], es);
+      for (const sg of [-1, 1]) quad(M, 'marble', 'then', [[...P(x0, (sg * R.W) / 2), z0], [...P(x1, (sg * R.W) / 2), z1], [...P(x1, (sg * R.W) / 2), zc], [...P(x0, (sg * R.W) / 2), zc]], [V[0] * sg, V[1] * sg, 0], [[0, 0], [1, 0], [1, 1], [0, 1]], es);
+    }
     continue;
   }
   const opens = D.opens.filter((o) => inPoly(centroid(close(o.poly)), lm.mp[0])).map((o) => inter([[close(o.poly)]], grow(lm.mp, -2))).filter((m) => m.length && mpArea(m) > 60);
   if (lm.kind === 'basilica') {
+    // v0.84.0: the walls inside and out, five doors at the end towards the forum and one in each long side; inside,
+    // the ring of great columns (OpenStreetMap's), half columns in two storeys along the long walls, the judges'
+    // platform (tribunal) at the far end; a coffered ceiling under the gabled roof.
     const R = mbr(lm.rings[0]);
-    const { P } = frameOf(R, 1);
+    const fc = FORUM_MP.length ? centroid(FORUM_MP[0][0]) : R.c;
+    const { P, U, V } = frameOf(R, (fc[0] - R.c[0]) * R.u[0] + (fc[1] - R.c[1]) * R.u[1] >= 0 ? 1 : -1);
+    const hl = R.L / 2, hw = R.W / 2, H = FLOOR + 11, es = [7, 2, SURE.similar, 0], er = [7, 2, SURE.recorded, 0];
     M.at(...R.c);
-    rim(M, lm.mp, FLOOR, FLOOR + 11, 'plaster-out', 'then', [7, 0, SURE.recorded, 0], true);
-    gable(P, -R.L / 2, R.L / 2, R.W / 2, FLOOR + 11, 4.2, 'then', [7, 2, SURE.similar, 0], 0.4);
-    floor(M, lm.mp, FLOOR, 'marble', 'both', [7, 2, SURE.recorded, 0]);
+    const cr = [P(-hl, -hw), P(hl, -hw), P(hl, hw), P(-hl, hw)];
+    for (let i = 0; i < 4; i++) {
+      const [a, b] = stretch(cr[i], cr[(i + 1) % 4], 0.35);
+      const L = Math.hypot(b[0] - a[0], b[1] - a[1]);
+      const door = (c, w, h) => ({ t0: c - w / 2, t1: c + w / 2, sill: 0, head: FLOOR + h });
+      const ops = i === 1 ? [0, 1, 2, 3, 4].map((k) => door(0.35 + ((L - 0.7) * (k + 0.5)) / 5, 2.8, 5.2)) : i === 0 ? [door(L - 12, 2.6, 4.6)] : i === 2 ? [door(12, 2.6, 4.6)] : [];
+      wall(M, a, b, { t: 0.7, base: 0, top: () => H, openings: ops, mats: ['plaster-in', 'plaster-out'], faces: [1, 0], seed: 7, cert: SURE.recorded, layer: 'then', caps: false, noTop: true, step: 4 });
+    }
+    gable(P, -hl - 0.35, hl + 0.35, hw + 0.35, H, 4.2, 'then', es, 0.4);
+    floor(M, rectMP(P, -hl, hl, -hw, hw), H - 0.05, 'wood', 'then', es, undefined, true);
+    floor(M, lm.mp, FLOOR, 'marble', 'both', er);
     nowOwn.push(lm.mp);
-    // Its 28 great columns, standing today as stumps.
-    for (const [a, b] of edges(rectMP(P, -R.L / 2 + 6, R.L / 2 - 6, -R.W / 2 + 6, R.W / 2 - 6))) for (const q of along(a, b, 4.1).slice(0, -1)) { column(q, FLOOR, 10.5, 'then', SURE.recorded, 0.55); stump(q, FLOOR, 0.55); }
+    // The great columns, standing today as stumps of brick; a beam over each row.
+    const pil = colsIn(lm.mp);
+    const Rp = pil.length >= 8 ? mbr(hull(pil)) : null;
+    const ring = Rp ? (() => { const f = frameOf(Rp, 1); return rectMP(f.P, -Rp.L / 2, Rp.L / 2, -Rp.W / 2, Rp.W / 2); })() : rectMP(P, -hl + 6, hl - 6, -hw + 6, hw - 6);
+    let nm = 0;
+    const placed = [];
+    for (const [a, b] of edges(ring)) {
+      const row = Rp ? colRow(a, b, 4.1, { pool: pil, tol: 1.5 }) : along(a, b, 4.1).slice(0, -1).map((p) => ({ p, mapped: false }));
+      for (const { p, mapped } of row) {
+        if (placed.some((q) => Math.hypot(q[0] - p[0], q[1] - p[1]) < 1.5)) continue;
+        placed.push(p);
+        column(p, FLOOR, H - FLOOR - 0.75, 'then', mapped ? SURE.recorded : SURE.similar, 0.55, 7);
+        stump(p, FLOOR, 0.55, 7);
+        if (mapped) nm++;
+      }
+      const [p0, p1] = stretch(a, b, 0.8);
+      beam(p0, p1, H - 0.75, 0.7, 1.4, 'then', es);
+    }
+    // Half columns along the long walls, in two storeys, a string course between them.
+    for (const sg of [-1, 1]) {
+      const b = sg * (hw - 0.35);
+      for (let a = -hl + 3; a <= hl - 2.5; a += 4.1) {
+        if (Math.abs(a - (hl - 12)) < 2) continue; // the side doors
+        column(P(a, b), FLOOR, 5.9, 'then', SURE.recorded, 0.42, 7);
+        lathe(M, 'column', 'then', P(a, b), FLOOR + 6.3, colLathe(H - FLOOR - 6.4, 0.3), 6, es);
+      }
+      beam(P(-hl, sg * (hw - 0.45)), P(hl, sg * (hw - 0.45)), FLOOR + 5.9, 0.4, 0.5, 'then', es);
+    }
+    // The tribunal: a platform 2.2 m high across the far end, a row of columns along its front.
+    const tb = Math.min(7.5, hw - 2.5);
+    box(M, 'ashlar', 'both', P(-hl + 3.35, 0), FLOOR, 6, 2 * tb, 2.2, Math.atan2(U[1], U[0]), er, 'top');
+    for (let k = 0; k < 6; k++) column(P(-hl + 6, -tb + 0.6 + ((2 * tb - 1.2) * k) / 5), FLOOR + 2.2, 5.6, 'then', SURE.recorded, 0.4, 7);
+    beam(P(-hl + 6, -tb), P(-hl + 6, tb), FLOOR + 7.8, 0.7, 1.1, 'then', es);
+    void V;
+    lmLog.push(`basilica: ${nm} of OpenStreetMap's ${pil.length} columns`);
+  } else if (lm.kind === 'palaestra' && colsIn(lm.mp).length >= 8) {
+    // The Samnite Palaestra (v0.84.0): a sanded court with a colonnade on the sides OpenStreetMap maps columns on.
+    const pc = colsIn(lm.mp), Rp = mbr(hull(pc)), f = frameOf(Rp, 1);
+    const court = rectMP(f.P, -Rp.L / 2, Rp.L / 2, -Rp.W / 2, Rp.W / 2);
+    const n = porticus(lm, court, { eave: FLOOR + 5, courtMat: 'sand', nowCourt: 'ruinfloor', step: 2.6, colR: 0.24, stumps: 0.3, osm: true, mappedOnly: true });
+    lmLog.push(`${lm.name}: ${n} of OpenStreetMap's ${pc.length} columns`);
   } else if (lm.kind === 'public' && lm.area > 1400) {
     const court = grow(lm.mp, -7);
     porticus(lm, court, { eave: FLOOR + 7, courtMat: /Macellum/.test(lm.name) ? 'slabs' : 'marble', nowCourt: 'ruinfloor', step: 3, stumps: 0.3 });
@@ -904,7 +1599,6 @@ perTile(mound, (part) => roof(M, part, { field: moundField, mat: 'meadow', layer
 // ---- Cards, names on the model and places to fly to -------------------------------------------------------------------
 // town.json: what kinds of place say, and the cards of the landmarks, gates and famous houses, matched to OpenStreetMap's
 // names; places.json (the crossroads') adds the kinds of house and shop, and its own famous places by address.
-const r2 = (v) => Math.round(v * 100) / 100;
 const ring2 = (r) => r.map(([x, y]) => [r2(x), r2(y)]);
 const TT = JSON.parse(readFileSync(`${SRC}/town.json`, 'utf8'));
 const P0 = JSON.parse(readFileSync(`${SRC}/places.json`, 'utf8'));
@@ -937,7 +1631,7 @@ function addCard(id, kind, name, rings, at, c) {
 for (const p of places) {
   if (p.kind === 'pool') continue;
   const lm = landmarks.find((l) => l === p);
-  addCard(`o${p.id}`, p.kind === 'gate' ? 'gate' : p.kind, p.name, lm && lm.kind === 'amphitheatre' ? [p.rings[0]] : p.rings, p.at, p.kind === 'gate' ? TT.gates[p.name] : curatedFor(p.name, p.kind));
+  addCard(`o${p.id}`, p.kind === 'gate' ? 'gate' : p.kind, p.name, lm?.cardMP ? lm.cardMP.map((q) => q[0]) : lm && lm.kind === 'amphitheatre' ? [p.rings[0]] : p.rings, p.at, p.kind === 'gate' ? TT.gates[p.name] : curatedFor(p.name, p.kind));
 }
 for (const l of landmarks.filter((q) => q.court)) addCard(l.id, l.kind, l.name, l.rings, l.at, curatedFor(l.name, l.kind));
 // OpenStreetMap's points: the card takes the plot the point falls in (unless an outline already has it).
@@ -961,6 +1655,13 @@ for (const t of D.towers) {
   const name = /Mercurio/.test(t.name) ? TT.tower.mercury : Object.fromEntries(LG.map((k) => [k, TT.tower.name[k].replace('{0}', num)]));
   cards.push({ id: `t${t.id ?? cards.length}`, kind: 'tower', name, at: centroid(close(t.poly)).map(r2), poly: [cardRing(t.poly)] });
 }
+// The street level (v0.84.0): the fountains and the street shrines, each with its card.
+const FOUNTAIN_NAMES = { 'Fountain of Mercury': { en: 'Fountain of Mercury', es: 'Fuente de Mercurio', pt: 'Fonte de Mercúrio', fr: 'Fontaine de Mercure', de: 'Merkurbrunnen' } };
+for (const f of fountainsOut) {
+  const osm = (D.fountains ?? []).find((q) => q.id === f.id);
+  cards.push({ id: osm ? `f${f.id}` : `fi${cards.length}`, kind: 'fountain', name: (osm?.name && FOUNTAIN_NAMES[osm.name]) || loc(TT.kinds.fountain.name), at: f.at, poly: [f.poly] });
+}
+for (const [i, sh] of shrinesOut.entries()) cards.push({ id: `s${i}`, kind: 'shrine', name: loc(TT.kinds.shrine.name), at: sh.at, poly: [sh.poly] });
 // In town.json's order (the forum first, the houses last), the crossroads' detailed model before them all.
 spots.sort((a, b) => a.rank - b.rank);
 for (const sp of spots) delete sp.rank;
@@ -975,6 +1676,8 @@ const plan = {
   origin: XR.origin, floor: FLOOR,
   bounds: bboxOf(TOWN).map(r2),
   ring: ring2(RING),
+  // Every street, named or not, for the people walking the town (v0.84.0): its line and the middle of its pavements.
+  walks: [...streets, ...porticoWalks].map((s) => ({ w: r2((s.c + s.f) / 2), line: ring2(simplifyLine(s.pts, 0.4)) })),
   streets: Object.values(streets.filter((s) => s.name && s.src === 'osm').reduce((a, s) => { (a[s.name] ??= { name: s.name, cls: s.cls, c: s.c, f: s.f, lines: [] }).lines.push(ring2(s.pts)); return a; }, {})),
   places: cards, kinds, labels, spots,
   dug: DUG.map((poly) => ring2(simplify(poly[0], 1))),

@@ -347,6 +347,18 @@ A backup made as Atlas Globe still opens.
     own story: the landmarks, the gates and famous houses such as the Faun's and the Vettii's; the rest say what kind
     of place they were, or that they are still buried), names float over the landmarks, and **Go to…** flies to them.
     The crossroads keeps its detailed model and its people.
+    **The street level and the first landmarks in detail (v0.84.0):** every street of the town now has its life: open
+    shop fronts with counters, jars and amphorae (bakeries with their ovens and mills, fulleries with their vats),
+    doors, upper windows and balconies, painted notices on the whitewashed walls, the public fountains on the corners
+    (fifteen where OpenStreetMap maps them, more at the crossings of the part still buried), shrines to the crossroads
+    gods, stepping stones across the carriageways, and people walking in every street, the busier the closer you are.
+    The forum has its two-storey colonnade on three sides (its columns where OpenStreetMap maps them) and the open
+    paving round the Temple of Jupiter between its two arches; the temples have moulded podiums, steps, columns, a
+    beam and cornice and pediments, the Temple of Apollo standing peripteral in its colonnaded court; the basilica
+    has its doors, its ring of great columns, half columns along its walls and the judges' platform; the Large
+    Theatre its stage front with three doors and two storeys of columns, and stairs up through the seats; the
+    amphitheatre its blind arches, a parapet round the top and the two double stairs up its west side. Tap a
+    fountain, a shrine, a notice or the stepping stones for their story.
   - **Today's cities at past dates (v0.69.0):** today's big cities that already existed then appear too, in their
     own colour, with their names of the time (New Amsterdam before 1664, York before 1834, Edo before 1868, Bombay,
     Leningrad): the app's cities of 300,000 people or more and its capitals, each with the year it began as a town
@@ -1631,6 +1643,12 @@ places) and the part still buried, the landmarks from their outlines (temples on
 colonnaded courts, stepped seats for the theatres and the amphitheatre), the wall, towers and gates, and the cards
 from `town.json` (texts in five languages, matched to OpenStreetMap's names). The meshes come in tiles, each with its
 own origin, so the far side of the town stays steady on a phone's graphics.
+The street level and the landmarks in detail (v0.84.0): `extract-city.mjs` also keeps OpenStreetMap's fountains and
+columns, and `build-city.mjs` gives every plot's street front its use (shops with rooms, counters and amphorae, doors,
+windows, balconies, notices), finds where the streets meet (fountains at the buried crossings, shrines on some
+corners, stepping stones), turns the way OpenStreetMap maps round the forum into its porticoes, and builds the
+landmarks from OpenStreetMap's columns where it maps them (the forum, the basilica, the Temple of Apollo, the Samnite
+Palaestra), the rest at their spacing; `city.bin` is now about 9.4 MB gzipped.
 
 **Today's cities at past dates** (`scripts/data/cities/build-modern.mjs` builds `public/data/cities/modern.json`,
 v0.69.0; the format in `scripts/data/cities/modern/README.md`): the cities of `modern-pick.mjs` (the app's cities of

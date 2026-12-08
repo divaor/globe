@@ -34,6 +34,8 @@ export interface Plan {
 export interface Town {
   origin: XY; floor: number; bounds: [number, number, number, number]; ring: XY[];
   streets: { name: string; cls: string; lines: XY[][] }[];
+  /** Every street's line and the middle of its pavements, for the people (v0.84.0). */
+  walks: { w: number; line: XY[] }[];
   places: Place[]; kinds: Record<string, { name: T5; text: T5; today: T5 }>;
   /** Names on the map: what, where, how high, from how far. */
   labels: { text: T5; at: XY; h: number; far: number }[];
@@ -570,7 +572,7 @@ export class City3DView {
   }
 
   /** Inside the crossroads' square, which has its own, more detailed model and cards. */
-  private inCrossroads(p: XY) {
+  inCrossroads(p: XY) {
     const plan = this.plan!, a = (plan.angle * Math.PI) / 180, c = Math.cos(a), s = Math.sin(a);
     return Math.max(Math.abs(p[0] * c + p[1] * s), Math.abs(-p[0] * s + p[1] * c)) <= plan.half;
   }
@@ -586,7 +588,12 @@ export class City3DView {
     for (let i = 1; i < ring.length; i++) wallD = Math.min(wallD, segDist(p, ring[i - 1], ring[i]).d);
     const inside = inRing(p, ring);
     let kind = '', name = '', sub = '';
-    if (place) kind = place.kind;
+    // The street level (v0.84.0): a painted notice, a street shrine, the stepping stones say what they are.
+    const streetD = (q: XY) => { let d = Infinity; for (const st of town.streets) for (const l of st.lines) for (let i = 1; i < l.length; i++) d = Math.min(d, segDist(q, l[i - 1], l[i]).d); return d; };
+    const own = place?.kind === 'fountain' || place?.kind === 'shrine';
+    const matKind = own ? '' : mat === 'notice' ? 'notice' : mat === 'fresco' ? 'shrine' : mat === 'stone' && streetD(p) < 2.2 ? 'stones' : '';
+    if (matKind) { kind = matKind; place = null; }
+    else if (place) kind = place.kind;
     else if (STREET_MATS.has(mat)) {
       kind = 'street';
       let best = 9;
@@ -602,7 +609,9 @@ export class City3DView {
     else name = t5(k?.name);
     const text = t5(place?.text) || t5(k?.text) || t5(town.kinds.lot?.text), today = t5(place?.today) || t5(k?.today) || t5(town.kinds.lot?.today);
     // How the building is drawn: from OpenStreetMap's outline, or by rule.
-    const note = kind === 'wall' || kind === 'gate' || kind === 'tower' ? L('The wall’s line is from OpenStreetMap; its height, towers and battlements follow what survives of it.', 'El trazado de la muralla viene de OpenStreetMap; su altura, sus torres y sus almenas siguen lo que se conserva de ella.')
+    const note = kind === 'fountain' ? (place?.id.startsWith('fi') ? L('Imagined: in the part still buried, a fountain stands at the crossings, spaced as they are in the excavated part.', 'Imaginada: en la parte todavía enterrada hay una fuente en los cruces, separadas como en la parte excavada.') : L('Where it stands is from OpenStreetMap; its form follows the town’s other fountains.', 'Dónde está viene de OpenStreetMap; su forma sigue la de las demás fuentes de la ciudad.'))
+      : kind === 'shrine' || kind === 'notice' || kind === 'stones' ? ''
+      : kind === 'wall' || kind === 'gate' || kind === 'tower' ? L('The wall’s line is from OpenStreetMap; its height, towers and battlements follow what survives of it.', 'El trazado de la muralla viene de OpenStreetMap; su altura, sus torres y sus almenas siguen lo que se conserva de ella.')
       : kind === 'street' || kind === 'buried' ? ''
       : place?.id.startsWith('o') && LANDMARK_KINDS.has(kind) ? L('Its outline is from the excavations, as OpenStreetMap maps them; its walls, roofs and columns are drawn in simple forms.', 'Su contorno viene de las excavaciones, tal como las recoge OpenStreetMap; sus muros, tejados y columnas están dibujados en formas simples.')
       : place?.id.startsWith('o') ? L('Its outline is from the excavations, as OpenStreetMap maps them; the rooms, roofs and upper floors are reconstructed.', 'Su contorno viene de las excavaciones, tal como las recoge OpenStreetMap; las habitaciones, los tejados y los pisos altos están reconstruidos.')
@@ -625,6 +634,14 @@ export class City3DView {
   }
 
   hideCard() { this.cardEl.hidden = true; this.info.card = null; }
+
+  /** Where the eye is on the ground: where we walk, or where the camera looks (v0.84.0, for the people), and how far
+   * the camera is from it. */
+  focus(): { x: number; z: number; dist: number } {
+    if (this.info.view === 'walk') return { x: this.walk.pos.x, z: this.walk.pos.z, dist: 0 };
+    const t = this.controls?.target ?? new THREE.Vector3();
+    return { x: t.x, z: t.z, dist: this.camera.position.distanceTo(t) };
+  }
 
   /** The ground's height under a point (in the layers of `epoch`), or null off the model. */
   groundAt(x: number, z: number, epoch: 'then' | 'now'): number | null {

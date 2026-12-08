@@ -83,6 +83,9 @@ const out = {
   licence: '© OpenStreetMap contributors, Open Database Licence (ODbL) 1.0, https://www.openstreetmap.org/copyright',
   origin: [lon0, lat0], ring,
   gates: [], towers: [], streets: [], kerbs: [], walls: [], places: [], points: [], opens: [], green: [], regiones: [], insulae: [],
+  // v0.84.0, the street level: the public fountains, and the columns and pillars OpenStreetMap maps one by one (the
+  // House of the Faun's peristyles, the Forum's colonnade, the Basilica, the Temple of Apollo, the Quadriporticus).
+  fountains: [], columns: [],
 };
 const MODERN = /^Via (Plinio|Roma|Minutella|Colle|Tenente|Sant|Villa|Provinciale|Masseria|Vicinale|Antonio|Vittorio|Bartolo|San |Diego|Monsignor|Nolana|G\. |delle Tombe|Diomede)/;
 const seenPlace = new Set();
@@ -123,6 +126,8 @@ for (const n of nodes.values()) {
   const t = n.tags;
   const p = P.xy(n.lon, n.lat).map(r2);
   if (t.historic === 'city_gate' && inside(p, 30)) { out.gates.push({ id: `n${n.id}`, ...nameOf(t), at: p }); continue; }
+  if ((t.historic === 'fountain' || t.amenity === 'fountain') && inside(p)) { out.fountains.push({ id: `n${n.id}`, ...(t.name ? { name: t.name } : {}), at: p }); continue; }
+  if ((t.man_made === 'column' || t.historic === 'pillar') && inside(p)) { out.columns.push({ at: p, kind: t.man_made === 'column' ? 'column' : 'pillar' }); continue; }
   if (!t.name || !(t.historic || t.archaeological_site || t.ruins || t.tourism === 'attraction') || !inside(p)) continue;
   if (t.tourism === 'artwork' || t.tourism === 'information') continue;
   out.points.push({ id: `n${n.id}`, ...nameOf(t), kind: kindOf(t), addr: addrOf(t.name), at: p });
@@ -131,5 +136,5 @@ mkdirSync('scripts/data/city3d/pompeii', { recursive: true });
 writeFileSync('scripts/data/city3d/pompeii/osm-city.json', JSON.stringify(out) + '\n');
 const kinds = {};
 for (const p of [...out.places, ...out.points]) kinds[p.kind] = (kinds[p.kind] ?? 0) + 1;
-console.log(`ring ${ring.length} points; gates ${out.gates.length}, towers ${out.towers.length}, streets ${out.streets.length}, kerbs ${out.kerbs.length}, walls ${out.walls.length}, places ${out.places.length}, points ${out.points.length}, opens ${out.opens.length}, green ${out.green.length}, regiones ${out.regiones.length}, insulae ${out.insulae.length}`);
+console.log(`ring ${ring.length} points; gates ${out.gates.length}, towers ${out.towers.length}, streets ${out.streets.length}, kerbs ${out.kerbs.length}, walls ${out.walls.length}, places ${out.places.length}, points ${out.points.length}, opens ${out.opens.length}, green ${out.green.length}, regiones ${out.regiones.length}, insulae ${out.insulae.length}, fountains ${out.fountains.length}, columns ${out.columns.length}`);
 console.log(Object.entries(kinds).map(([k, v]) => `${k} ${v}`).join(', '));

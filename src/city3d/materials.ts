@@ -9,7 +9,9 @@ import * as THREE from 'three';
 export const MATS = ['plaster-out', 'plaster-in', 'ruin', 'roof', 'paving', 'sidewalk', 'kerb', 'floor', 'garden', 'marble', 'ruinfloor',
   'plinth', 'stone', 'amphora', 'counter', 'oven', 'mill', 'fresco', 'jar', 'water', 'column', 'wood',
   // v0.83.0, the whole town: the fields over the buried parts, trees, the town wall's stone, the arena's sand, the forum's slabs.
-  'meadow', 'tree', 'ashlar', 'sand', 'slabs'] as const;
+  'meadow', 'tree', 'ashlar', 'sand', 'slabs',
+  // v0.84.0, the street level: the notices painted on the walls.
+  'notice'] as const;
 
 /** How sure we are, as colours for the "How sure are we?" view: survives, excavated and recorded, like other
  * buildings of the time, imagined. */
@@ -37,6 +39,7 @@ vec2 voro(vec2 p) {
 }
 // A line of width w at 0 in x, smoothed over a pixel.
 float line(float x, float w) { float f = fwidth(x) + 1e-4; return 1. - smoothstep(w - f, w + f, abs(x)); }
+float lineW(float x, float w, float fw) { return 1. - smoothstep(w - fw, w + fw, abs(x)); }
 float band(float x, float a, float b) { float f = fwidth(x) + 1e-4; return smoothstep(a - f, a + f, x) * (1. - smoothstep(b - f, b + f, x)); }
 vec3 srgb(vec3 c) { return pow(c, vec3(2.2)); }
 vec3 pick4(float s, vec3 a, vec3 b, vec3 c, vec3 d) { return s < .25 ? a : s < .5 ? b : s < .75 ? c : d; }
@@ -256,6 +259,41 @@ vec3 cityColor() {
 #ifdef NOW
   c = mix(c * .92, vec3(.5, .55, .35), step(.72, fbm(xz * .4)) * .5);
 #endif
+#elif MAT == 27
+  // Painted notices (v0.84.0): election appeals and shows announced in red and black letters on whitewash. The letters
+  // are made up, strokes chosen at random in each cell, so they read as writing from the street without saying anything.
+  vec2 q = uv;
+  float Wn = vExt.w / 10.;
+  c = vec3(.94, .92, .86) * (.93 + .08 * fbm(q * 4. + seed * 9.));
+  float r0 = .1 + .06 * fract(seed * 13.);
+  float ink = 0., black = 0.;
+  for (int i = 0; i < 3; i++) {
+    float fi = float(i);
+    float h = i == 0 ? .24 : .14;
+    float top = r0 + (i == 0 ? 0. : i == 1 ? .36 : .58);
+    float yy = (q.y - top) / h;
+    float cw = h * .72;
+    float ind = .1 + .3 * h12(vec2(seed * 7., fi));
+    float xx = (q.x - ind) / cw;
+    float rowEnd = floor((Wn - .1 - ind) / cw * (i == 0 ? 1. : .7 + .3 * h12(vec2(fi, seed))));
+    float inRow = step(0., yy) * step(yy, 1.) * step(0., xx) * step(xx, rowEnd);
+    float id = floor(xx);
+    vec2 f = vec2(fract(xx), yy);
+    float fx = fwidth(xx) + 1e-4, fy = fwidth(yy) + 1e-4, sw = .075;
+    float g = h12(vec2(id + seed * 31., fi * 7. + 1.));
+    float b1 = h12(vec2(id, fi + 3.)), b2 = h12(vec2(id + 5., fi)), b3 = h12(vec2(id + 9., fi + 2.));
+    float s = step(.25, b1) * lineW(f.x - .22, sw, fx) * band(f.y, .08, .92);
+    s = max(s, step(.55, b2) * lineW(f.x - .76, sw, fx) * band(f.y, .08, .92));
+    s = max(s, step(.6, b3) * lineW(f.y - .12, sw, fy) * band(f.x, .2, .8));
+    s = max(s, step(.62, b1 * .6 + b2 * .5) * lineW(f.y - .5, sw, fy) * band(f.x, .2, .8));
+    s = max(s, step(.55, b3 * .8 + b2 * .3) * lineW(f.y - .88, sw, fy) * band(f.x, .2, .8));
+    s = max(s, step(.78, g) * lineW((f.x - .22) - (f.y - .08) * .6, sw, fx) * band(f.y, .08, .92));
+    s *= inRow * step(.14, g);
+    ink = max(ink, s);
+    black = max(black, s * step(1.5, fi));
+  }
+  vec3 inkC = black > .5 ? vec3(.13, .11, .1) : vec3(.62, .12, .08);
+  c = mix(c, inkC, ink * (1. - far * .55));
 #endif
   if (uSure > .5) {
     int k = int(vExt.z + .5);

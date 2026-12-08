@@ -161,7 +161,8 @@ export function addPeople(view: City3DView) {
   const nWalk = 72, standing = plan.shops.filter((s) => s.kind !== 'shrine');
   const nStand = Math.min(26, standing.length), nKeep = Math.min(18, standing.length);
   const then = new Crowd(geo, nWalk + nStand + nKeep, THEN);
-  const dressThen = (i: number) => {
+  const dressThen = (i: number, crowd = then) => {
+    const then = crowd;
     const roll = r(), skin = pick(r, SKIN);
     let scale = 0.94 + r() * 0.12;
     if (roll < 0.36) then.dress(i, pick(r, CLOTH), skin, skin, false); // a man in a tunic
@@ -197,7 +198,8 @@ export function addPeople(view: City3DView) {
   const nGroups = 4, groupSize = 6, nSolo = 10;
   const now = new Crowd(geo, nGroups * (groupSize + 1) + nSolo, NOW);
   let idx = 0;
-  const dressNow = (i: number, guide = false) => {
+  const dressNow = (i: number, guide = false, crowd = now) => {
+    const now = crowd;
     const skin = pick(r, SKIN), shorts = r() < 0.4;
     if (guide) now.dress(i, [0.12, 0.3, 0.55], skin, [0.15, 0.15, 0.17], false);
     else now.dress(i, pick(r, TSHIRT), skin, shorts ? skin : pick(r, LEGS), r() < 0.3);
@@ -244,10 +246,80 @@ export function addPeople(view: City3DView) {
   then.flush(true); now.flush(true);
   view.scene.add(then.mesh, now.mesh);
   view.info.people = nWalk + nStand + nKeep;
+  const town = townPeople(view, geo, r, dressThen, dressNow, step);
   view.tickers.push((dt, t) => {
     then.time.value = t; now.time.value = t;
     const e = view.info.epoch;
     if (e !== 'now') { step(then, walkers, dt); then.flush(); }
     if (e !== 'then') { step(now, nowWalkers, dt); now.flush(); }
+    town?.(dt, t);
   });
+}
+
+/** The whole town's people (v0.84.0): a few hundred walkers on its pavements, always around where you look or walk;
+ * one who falls far behind comes back on a street near you. In AD 79 every street; today the excavated ones only. */
+function townPeople(view: City3DView, geo: THREE.BufferGeometry, r: () => number, dressThen: (i: number, c?: Crowd) => number,
+  dressNow: (i: number, guide?: boolean, c?: Crowd) => number, step: (crowd: Crowd, ws: Walker[], dt: number) => void) {
+  const town = view.town;
+  if (!town?.walks?.length) return null;
+  const FLOOR = town.floor;
+  const inDug = (p: XY) => town.dug.some((ring) => { let inside = false; for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) { const [xi, yi] = ring[i], [xj, yj] = ring[j]; if ((yi > p[1]) !== (yj > p[1]) && p[0] < ((xj - xi) * (p[1] - yi)) / (yj - yi) + xi) inside = !inside; } return inside; });
+  const lanes: { lane: Lane; dug: boolean }[] = [];
+  for (const w of town.walks) {
+    if (w.line.length < 2) continue;
+    const mid = w.line[Math.floor(w.line.length / 2)];
+    const dug = inDug(mid);
+    for (const d of [w.w, -w.w]) { const ln = new Lane(offset(w.line, d), FLOOR); if (ln.len > 6) lanes.push({ lane: ln, dug }); }
+  }
+  // Places to start from, every 7 metres along every lane, by 40-metre cells.
+  const CELL = 40, cells = new Map<string, { l: number; s: number }[]>();
+  const key = (x: number, z: number) => `${Math.floor(x / CELL)},${Math.floor(z / CELL)}`;
+  lanes.forEach((L, l) => { for (let s = 2; s < L.lane.len - 2; s += 7) { const q = L.lane.at(s); if (view.inCrossroads([q.x, -q.z])) continue; const k = key(q.x, q.z); let a = cells.get(k); if (!a) cells.set(k, (a = [])); a.push({ l, s }); } });
+  const place = (w: Walker, cx: number, cz: number, R: number, dugOnly: boolean, near = 0.3) => {
+    for (let tries = 0; tries < 16; tries++) {
+      const a = r() * Math.PI * 2, d = R * (near + (1 - near) * r());
+      const list = cells.get(key(cx + Math.cos(a) * d, cz + Math.sin(a) * d));
+      if (!list?.length) continue;
+      const sm = list[Math.floor(r() * list.length)];
+      if (dugOnly && !lanes[sm.l].dug) continue;
+      w.lane = lanes[sm.l].lane; w.s = sm.s; w.dir = r() < 0.5 ? 1 : -1; w.stop = 0;
+      return true;
+    }
+    return false;
+  };
+  const make = (n: number, layer: number, dress: (i: number, c: Crowd) => number, dugOnly: boolean) => {
+    const crowd = new Crowd(geo, n, layer);
+    const ws: Walker[] = [];
+    const f = view.focus();
+    for (let i = 0; i < n; i++) {
+      const w: Walker = { lane: lanes[0].lane, s: 0, dir: 1, speed: 0.95 + r() * 0.5, phase: r() * 6.28, scale: dress(i, crowd), stop: 0, stops: [], done: new Set() };
+      place(w, f.x, f.z, 160, dugOnly, 0);
+      ws.push(w);
+    }
+    step(crowd, ws, 0);
+    crowd.flush(true);
+    view.scene.add(crowd.mesh);
+    return { crowd, ws, dugOnly };
+  };
+  const then = make(150, THEN, (i, c) => dressThen(i, c), false);
+  const now = make(45, NOW, (i, c) => dressNow(i, false, c), true);
+  view.info.people += then.ws.length;
+  return (dt: number, t: number) => {
+    const e = view.info.epoch, f = view.focus();
+    // Around where you are: nearer when walking, wider from high up.
+    const R = f.dist ? Math.max(70, Math.min(240, f.dist * 0.55)) : 75;
+    for (const g of [then, now]) {
+      if ((g === then && e === 'now') || (g === now && e === 'then')) continue;
+      g.crowd.time.value = t;
+      // A few each frame: those far behind come back near you, out of the way ahead.
+      let moved = 0;
+      for (const w of g.ws) {
+        if (moved > 6) break;
+        const q = w.lane.at(w.s);
+        if (Math.hypot(q.x - f.x, q.z - f.z) > R * 1.3) { place(w, f.x, f.z, R, g.dugOnly, 0.45); moved++; }
+      }
+      step(g.crowd, g.ws, dt);
+      g.crowd.flush();
+    }
+  };
 }
