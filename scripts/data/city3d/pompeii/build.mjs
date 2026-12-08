@@ -15,7 +15,7 @@
 // - Roofs: tiled roofs over everything but the courtyards and gardens, two storeys along the main streets.
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { gzipSync } from 'node:zlib';
-import { union, diff, inter, square, bufferLine, grow, mpArea, inMP, inPoly, segDist, edges, SegIndex, clipLine, len, rng, hash, noise1 } from '../geom.mjs';
+import { union, diff, inter, square, bufferLine, grow, mpArea, inMP, inPoly, segDist, edges, SegIndex, clipLine, len, rng, hash, noise1, natatio } from '../geom.mjs';
 import { Meshes, wall, roof, roofField, floor, rim, box, lathe, quad, pack } from '../mesh.mjs';
 
 const SRC = 'scripts/data/city3d/pompeii';
@@ -177,14 +177,14 @@ for (const u of units) {
 }
 
 // ---- Courtyards and gardens: open to the sky ------------------------------------------------------------------------
-const courts = []; // {mp, kind: 'compluvium' | 'peristyle' | 'garden', cols: [[x, y]], basin?}
+const courts = []; // {mp, kind: 'compluvium' | 'peristyle' | 'garden' | 'pool', cols: [[x, y]], basin?, palaestra?, nat?}
 const rect = (o, f, l, d0, d1, l0, l1) => [[[0, 0], [1, 0], [1, 1], [0, 1], [0, 0]].map(([a, b]) => { const d = d0 + (d1 - d0) * b, q = l0 + (l1 - l0) * a; return [o[0] + f[0] * d + l[0] * q, o[1] + f[1] * d + l[1] * q]; })];
 // OpenStreetMap's grass and gardens inside the ruins: the baths' exercise court, gardens.
 for (const o of D.opens) {
   const mp = inter([[o.poly]], blocks);
   if (!mp.length || mpArea(mp) < 20) continue;
   const inBaths = bathsPlace && inPoly(centroid(o.poly), [bathsPlace.poly]);
-  courts.push({ mp, kind: inBaths ? 'peristyle' : 'garden', src: 'osm', cols: [] });
+  courts.push({ mp, kind: inBaths ? 'peristyle' : 'garden', src: 'osm', cols: [], palaestra: inBaths });
 }
 // An atrium (its opening in the roof) and, in large houses, a garden with columns, placed by rule.
 for (const pl of places.filter((p) => p.kind === 'house' && p.poly && p.area > 140)) {
@@ -226,9 +226,13 @@ for (const pl of places.filter((p) => p.kind === 'house' && p.poly && p.area > 1
     }
   }
 }
-// The palaestra's colonnade: columns along its edges.
+// The palaestra's colonnade: columns along its edges. v0.85.0: the baths' exercise court is sanded, and along its west
+// side, where the building goes on beyond it, the swimming pool (natatio) lies open to the sky, with no columns.
+let natatioOf = null;
 for (const c of courts.filter((x) => x.kind === 'peristyle' && x.src === 'osm')) {
-  for (const [a, b] of edges(c.mp)) { const L = Math.hypot(b[0] - a[0], b[1] - a[1]); const n = Math.max(1, Math.round(L / 3)); for (let k = 0; k < n; k++) c.cols.push([a[0] + ((b[0] - a[0]) * k) / n, a[1] + ((b[1] - a[1]) * k) / n]); }
+  const pool = c.palaestra ? natatio(c.mp, inter(grow([[bathsPlace.poly]], -0.6), blocks)) : null;
+  if (pool) { natatioOf = pool; courts.push({ mp: pool.zone, kind: 'pool', src: 'rule', cols: [], nat: pool.nat }); }
+  for (const [a, b] of edges(c.mp)) { if (pool && a === pool.side[0] && b === pool.side[1]) continue; const L = Math.hypot(b[0] - a[0], b[1] - a[1]); const n = Math.max(1, Math.round(L / 3)); for (let k = 0; k < n; k++) c.cols.push([a[0] + ((b[0] - a[0]) * k) / n, a[1] + ((b[1] - a[1]) * k) / n]); }
 }
 // Deep inside the blocks, far from any street and outside the houses we know: gardens (about a tenth of the town was
 // gardens and small vineyards).
@@ -376,6 +380,29 @@ for (const F of fields) roofEdgeWalls(F.z, F.k);
 
 // ---- Roofs -------------------------------------------------------------------------------------------------------------
 for (const F of fields) roof(M, F.z, { field: F.f, eave: EAVE[F.k], slope: SLOPE, cap: CAP[F.k], mat: 'roof', layer: 'then', cert: SURE.similar, seed: F.k.charCodeAt(0) });
+// The baths' round cold room (v0.85.0): where their halls are widest, its drum up through the roof, a cone of tiles
+// with an opening at the top.
+let roundRoom = 0;
+if (zoneC.length) {
+  const zE = edges(zoneC), xs = zoneC.flatMap((p) => p[0].map((v) => v[0])), ys = zoneC.flatMap((p) => p[0].map((v) => v[1]));
+  let rc = null, rd = 0;
+  for (let x = Math.min(...xs) + 2; x < Math.max(...xs); x += 1.5) for (let y = Math.min(...ys) + 2; y < Math.max(...ys); y += 1.5) {
+    if (!inMP([x, y], zoneC)) continue;
+    const dd = Math.min(...zE.map(([a, b]) => segDist([x, y], a, b).d));
+    if (dd > rd) { rd = dd; rc = [x, y]; }
+  }
+  if (rc && rd > 4) {
+    const r = Math.min(5.5, rd - 1.5), seed = Math.floor(rand() * 255);
+    // (Over the roof round it, wherever that is highest.)
+    let hr = EAVE.C;
+    for (let k = 0; k < 16; k++) { const th = (Math.PI * k) / 8; hr = Math.max(hr, roofAt([rc[0] + Math.cos(th) * (r + 0.4), rc[1] + Math.sin(th) * (r + 0.4)]) ?? EAVE.C); }
+    const top = hr + 1.6, rise = (r - 0.4) * 0.42;
+    lathe(M, 'plaster-out', 'then', rc, EAVE.C - 1, [[r, 0], [r, top - EAVE.C + 1]], 16, [seed, 0, SURE.similar, 0]);
+    lathe(M, 'roof', 'then', rc, top, [[r + 0.35, 0], [0.75, rise]], 16, [seed, 2, SURE.similar, 0]);
+    lathe(M, 'plaster-out', 'then', rc, top + rise, [[0.75, 0], [0.75, 0.25]], 10, [seed, 2, SURE.similar, 0]);
+    roundRoom = r;
+  }
+}
 
 // ---- Ground ------------------------------------------------------------------------------------------------------------
 // The carriageway: its texture coordinates are the distance from the street's middle (for the ruts) and along it.
@@ -396,8 +423,14 @@ for (const [a, b] of edges(carriage)) {
 // Floors: in AD 79 beaten floors under the roofs, earth and plants in the gardens, a basin under each atrium's opening;
 // today gravel and grass.
 floor(M, covered, FLOOR, 'floor', 'then', [0, 2, SURE.similar, 0]);
-for (const c of courts) floor(M, c.mp, FLOOR, c.kind === 'compluvium' ? 'marble' : 'garden', 'then', [0, 2, c.src === 'osm' ? SURE.recorded : SURE.imagined, 0]);
-floor(M, blocks, FLOOR, 'ruinfloor', 'now', [0, 2, SURE.survives, 0]);
+for (const c of courts) floor(M, c.nat ? diff(c.mp, c.nat) : c.mp, FLOOR, c.kind === 'compluvium' || c.kind === 'pool' ? 'marble' : c.palaestra ? 'sand' : 'garden', 'then', [0, 2, c.src === 'osm' ? SURE.recorded : SURE.imagined, 0]);
+floor(M, natatioOf ? diff(blocks, natatioOf.nat) : blocks, FLOOR, 'ruinfloor', 'now', [0, 2, SURE.survives, 0]);
+// The baths' pool (v0.85.0): marble sides 1.4 m deep and, in AD 79, the water; today its empty floor.
+if (natatioOf) {
+  rim(M, natatioOf.nat, FLOOR - 1.4, FLOOR, 'marble', 'both', [0, 1, SURE.recorded, 0], false);
+  floor(M, natatioOf.nat, FLOOR - 0.35, 'water', 'then', [0, 2, SURE.recorded, 0]);
+  floor(M, natatioOf.nat, FLOOR - 1.4, 'ruinfloor', 'now', [0, 2, SURE.survives, 0]);
+}
 // The edge of the model: its sides, down into the ground.
 rim(M, AREA, -3, 0, 'plinth', 'both', [0, 2, SURE.survives, 0]);
 for (const [a, b] of edges(AREA)) for (const l of clipLine([a, b], union(sidewalks, blocks))) {
@@ -539,7 +572,7 @@ const plan = {
   places: planPlaces,
   kinds: Object.fromEntries(Object.entries(TXT.kinds).map(([k, v]) => [k, { name: loc(v.name), text: loc(v.text), today: loc(v.today) }])),
   shops,
-  gardens: courts.filter((c) => c.kind !== 'compluvium').map((c) => ({ kind: c.kind, rings: c.mp.map((p) => ring2(p[0])) })),
+  gardens: courts.filter((c) => c.kind !== 'compluvium' && c.kind !== 'pool').map((c) => ({ kind: c.kind, rings: c.mp.map((p) => ring2(p[0])) })),
   blocks: blocks.map((p) => ring2(p[0])),
   meshes: null, bin: 'crossroads.bin',
 };
@@ -553,5 +586,6 @@ const tris = index.reduce((s, m) => s + m.ni / 3, 0), verts = index.reduce((s, m
 const byMat = {}; for (const m of index) byMat[`${m.mat}|${m.layer}`] = (byMat[`${m.mat}|${m.layer}`] ?? 0) + m.ni / 3;
 console.log(`blocks ${blocks.length}, runs ${runs.length} (${runs.filter((r) => r.k === 'front').length} fronts), units ${units.length}, OSM walls ${osmWalls.length}, rule party walls ${genWalls.length}, courts ${courts.length} (${courts.map((c) => c.kind[0]).join('')}), places ${planPlaces.length}, shops ${shops.length}`);
 console.log(`props`, props);
+console.log(`baths: ${natatioOf ? `pool ${mpArea(natatioOf.nat).toFixed(0)} m²` : "no pool"}, ${roundRoom ? `round room r ${roundRoom.toFixed(1)}` : "no round room"}`);
 console.log(`meshes ${index.length}, vertices ${verts}, triangles ${Math.round(tris)}; bin ${(buf.byteLength / 1e6).toFixed(2)} MB, gzipped ${(gz.byteLength / 1e6).toFixed(2)} MB; plan ${(JSON.stringify(plan).length / 1e3).toFixed(0)} kB`);
 console.log(Object.entries(byMat).map(([k, v]) => `${k} ${Math.round(v)}`).join('  '));

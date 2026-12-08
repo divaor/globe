@@ -156,3 +156,30 @@ export function rng(seed) { let a = seed >>> 0; return () => { a = (a + 0x6d2b79
 export function hash(...v) { let h = 2166136261; for (const x of v) { h ^= Math.floor(x * 1000) | 0; h = Math.imul(h, 16777619); } h ^= h >>> 13; h = Math.imul(h, 0x5bd1e995); h ^= h >>> 15; return (h >>> 0) / 4294967296; }
 /** Smooth 1D value noise along a wall, in [0, 1). */
 export function noise1(x, seed) { const i = Math.floor(x), f = x - i, u = f * f * (3 - 2 * f); return hash(i, seed) * (1 - u) + hash(i + 1, seed) * u; }
+/** The way out of a MultiPolygon across its edge a→b (a unit vector). */
+export function outOf(mp, a, b) {
+  const L = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1, m = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
+  const n = [-(b[1] - a[1]) / L, (b[0] - a[0]) / L];
+  return inMP([m[0] + n[0] * 0.3, m[1] + n[1] * 0.3], mp) ? [-n[0], -n[1]] : n;
+}
+/** A baths' swimming pool (natatio, v0.85.0): beside its exercise court C, along the court's most westerly side (the
+ * longer the better, at least 10 m), out into the building (inner: where it may go) as far as it goes on, up to 8 m wide
+ * and 20 m long. nat: the water; zone: it and the marble round it, open to the sky; side: the court's edge it is on. */
+export function natatio(C, inner) {
+  let best = null;
+  for (const [a, b] of edges(C)) {
+    const L = Math.hypot(b[0] - a[0], b[1] - a[1]);
+    if (L < 10) continue;
+    const n = outOf(C, a, b);
+    if (n[0] < -0.5 && (!best || -n[0] * L > -best.n[0] * best.L)) best = { a, b, n, L };
+  }
+  if (!best) return null;
+  const { a, b, n, L } = best, m = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2], d = [(b[0] - a[0]) / L, (b[1] - a[1]) / L];
+  let depth = 0;
+  for (let t = 0.5; t < 20 && inMP([m[0] + n[0] * t, m[1] + n[1] * t], inner); t += 0.5) depth = t;
+  if (depth <= 5) return null;
+  const w = Math.min(depth - 2.2, 8), len = Math.min(L * 0.6, 20);
+  const Q = (u, v) => [m[0] + d[0] * u + n[0] * v, m[1] + d[1] * u + n[1] * v];
+  const rq = (u0, u1, v0, v1) => [[[Q(u0, v0), Q(u1, v0), Q(u1, v1), Q(u0, v1), Q(u0, v0)]]];
+  return { nat: rq(-len / 2, len / 2, 1, 1 + w), zone: diff(inter(rq(-len / 2 - 1.6, len / 2 + 1.6, -0.2, 2 + w), inner), C), side: [a, b] };
+}

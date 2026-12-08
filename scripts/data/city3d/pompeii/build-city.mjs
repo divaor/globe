@@ -1269,9 +1269,10 @@ const stretch = (a, b, ext) => { const L = Math.hypot(b[0] - a[0], b[1] - a[1]) 
 /** A building round an open court: a roofed colonnade, its columns at the court's edge (OpenStreetMap's where it maps
  * them: osm), a beam along each row; the court paved or planted. v0.84.0: a ceiling under the roof; band: the roofed
  * part when it is not the outline less the court; walls: false where the fronts behind are other buildings'; skip(a, b):
- * an edge with no colonnade; mappedOnly: only the rows OpenStreetMap maps; upper: {at, r}, a gallery over the lower
+ * an edge with no colonnade; mappedOnly: only the rows OpenStreetMap maps; hole: a pool in the court (v0.85.0);
+ * upper: {at, r}, a gallery over the lower
  * colonnade, its floor at `at`. Returns how many of OpenStreetMap's columns it stood. */
-function porticus(lm, court, { eave = FLOOR + 6.5, courtMat = 'slabs', step = 3.2, cert = SURE.recorded, nowCourt = null, stumps = 0.5, colR = 0.38, outerH = null, band = null, walls = true, osm = false, skip = null, mappedOnly = false, upper = null } = {}) {
+function porticus(lm, court, { eave = FLOOR + 6.5, courtMat = 'slabs', step = 3.2, cert = SURE.recorded, nowCourt = null, stumps = 0.5, colR = 0.38, outerH = null, band = null, walls = true, osm = false, skip = null, mappedOnly = false, upper = null, hole = null } = {}) {
   const e = [Math.floor(rand() * 255), 2, cert, 0], es = [e[0], 2, SURE.similar, 0];
   M.at(...lm.at);
   band ??= diff(lm.mp, court);
@@ -1286,8 +1287,10 @@ function porticus(lm, court, { eave = FLOOR + 6.5, courtMat = 'slabs', step = 3.
     }
     if (upper) { floor(M, band, low - 0.05, 'wood', 'then', es, undefined, true); floor(M, band, low, 'floor', 'then', es); }
   }
-  floor(M, court, FLOOR + 0.01, courtMat, 'then', e);
-  if (nowCourt) { floor(M, court, FLOOR + 0.01, nowCourt, 'now', [e[0], 2, SURE.survives, 0]); nowOwn.push(court); }
+  // (hole: a pool in the court, v0.85.0; its floor is the pool's.)
+  const cf = hole ? diff(court, hole) : court;
+  floor(M, cf, FLOOR + 0.01, courtMat, 'then', e);
+  if (nowCourt) { floor(M, cf, FLOOR + 0.01, nowCourt, 'now', [e[0], 2, SURE.survives, 0]); nowOwn.push(court); }
   const placed = [];
   let mapped = 0;
   const bh = Math.min(0.85, colR * 2.1), bd = colR * 2 + 0.3;
@@ -1388,7 +1391,7 @@ function temple(R, front, { podium = 2.6, colH = 8.5, cert = SURE.recorded, nFro
   return nm;
 }
 /** A roofed hall over an outline (the basilica, the market, the granaries): walls, a hipped roof. */
-function hall(lm, { eave = FLOOR + 9, cert = SURE.recorded, slope = 0.32, courts = [] } = {}) {
+function hall(lm, { eave = FLOOR + 9, cert = SURE.recorded, slope = 0.32, courts = [], courtMat = 'garden' } = {}) {
   const e = [Math.floor(rand() * 255), 2, cert, 0];
   M.at(...lm.at);
   const cmp = courts.length ? union(...courts) : [];
@@ -1396,7 +1399,96 @@ function hall(lm, { eave = FLOOR + 9, cert = SURE.recorded, slope = 0.32, courts
   roof(M, zone, { eave, slope, cap: 9, cell: 2, over: 0.5, mat: 'roof', layer: 'then', seed: e[0], cert: SURE.similar });
   rim(M, lm.mp, FLOOR, eave, 'plaster-out', 'then', [e[0], 0, cert, 0], true);
   floor(M, lm.mp, FLOOR, 'floor', 'then', e);
-  for (const c of courts) { rim(M, c, FLOOR, eave, 'plaster-out', 'then', [e[0], 0, cert, 0], false); floor(M, c, FLOOR + 0.01, 'garden', 'then', e); }
+  for (const c of courts) { rim(M, c, FLOOR, eave, 'plaster-out', 'then', [e[0], 0, cert, 0], false); if (courtMat) floor(M, c, FLOOR + 0.01, courtMat, 'then', e); }
+  return zone;
+}
+/** The Macellum, the market (v0.85.0): round its court a colonnade; at the end away from the forum three rooms behind
+ * it: in the middle the shrine of the emperors (sacellum) up its steps, with their statues; to the south the room where
+ * fish and meat were sold over marble counters; to the north a hall. Shops along the south side open on to the
+ * colonnade; in the court's middle the round kiosk over a basin. */
+function macellum(lm) {
+  const R = mbr(lm.rings[0]);
+  // Its front is towards the forum: the way along or across it nearest to the way to the forum's nearest edge.
+  let fp = R.c, fd = Infinity;
+  for (const [a, b] of edges(FORUM_MP)) { const sd = segDist(R.c, a, b); if (sd.d < fd) { fd = sd.d; fp = [a[0] + (b[0] - a[0]) * sd.t, a[1] + (b[1] - a[1]) * sd.t]; } }
+  const toF = [fp[0] - R.c[0], fp[1] - R.c[1]];
+  const axes = [[R.u, R.L / 2, R.W / 2], [[-R.u[0], -R.u[1]], R.L / 2, R.W / 2], [R.v, R.W / 2, R.L / 2], [[-R.v[0], -R.v[1]], R.W / 2, R.L / 2]];
+  const [U, hA, hB] = axes.reduce((x, y) => (y[0][0] * toF[0] + y[0][1] * toF[1] > x[0][0] * toF[0] + x[0][1] * toF[1] ? y : x));
+  const V = [-U[1], U[0]], P = (a, b) => [R.c[0] + U[0] * a + V[0] * b, R.c[1] + U[1] * a + V[1] * b];
+  const sb = V[1] < 0 ? 1 : -1; // b's sign towards the south
+  const ang = Math.atan2(U[1], U[0]), es = [13, 2, SURE.similar, 0], er = [13, 2, SURE.recorded, 0], hW = FLOOR + 6.9;
+  const aE = -hA + 8, aC0 = -hA + 12, aC1 = hA - 7, bS = sb * (hB - 6), bN = -sb * (hB - 7), bCS = sb * (hB - 9.5);
+  const court = rectMP(P, aC0, aC1, Math.min(bN, bCS), Math.max(bN, bCS));
+  porticus(lm, court, { eave: FLOOR + 7, courtMat: 'slabs', nowCourt: 'ruinfloor', step: 3, stumps: 0.3 });
+  M.at(...R.c);
+  const iw = (a, b, ops = []) => wall(M, a, b, { t: 0.45, base: FLOOR, top: () => hW, openings: ops, mats: ['plaster-in', 'plaster-in'], faces: [1, 1], seed: 13, cert: SURE.similar, layer: 'then', reveal: 'plaster-in', lintel: 'wood', noTop: true, step: 4 });
+  // The three rooms at the east end: their front, the walls between them.
+  const t3 = hB / 3, wide = (b0, b1, m) => ({ t0: b0 + hB + m, t1: b1 + hB - m, sill: FLOOR, head: FLOOR + 5 });
+  iw(P(aE, -hB), P(aE, hB), [wide(-t3, t3, 0.6), { t0: hB - 2 * t3 - 1.6, t1: hB - 2 * t3 + 1.6, sill: FLOOR, head: FLOOR + 3.4 }, { t0: hB + 2 * t3 - 1.6, t1: hB + 2 * t3 + 1.6, sill: FLOOR, head: FLOOR + 3.4 }]);
+  for (const sg of [-1, 1]) iw(P(-hA, sg * t3), P(aE, sg * t3));
+  // The sacellum: a floor 1.1 m up, steps across its front, the statues of the emperors' family on their bases.
+  box(M, 'ashlar', 'then', P((-hA + aE - 1.9) / 2, 0), FLOOR, aE - 1.9 + hA, 2 * t3 - 0.45, 1.1, ang, es, 'top');
+  for (let k = 0; k < 5; k++) box(M, 'marble', 'then', P(aE - 1.9 + 0.19 + k * 0.38, 0), FLOOR, 0.38, 2 * t3 - 1.2, 1.1 - k * 0.22, ang, es, 'top');
+  for (const b of [-t3 * 0.5, 0, t3 * 0.5]) {
+    box(M, 'marble', 'then', P(-hA + 1.2, b), FLOOR + 1.1, 1.0, 1.2, 1.1, ang, er);
+    lathe(M, 'marble', 'then', P(-hA + 1.2, b), FLOOR + 2.2, [[0.001, 0], [0.26, 0], [0.24, 0.9], [0.3, 1.25], [0.32, 1.55], [0.2, 1.72], [0.12, 1.78], [0.14, 1.9], [0.13, 2.05], [0.001, 2.12]], 10, es);
+  }
+  // The fish and meat room: marble counters round its walls.
+  const bf0 = sb > 0 ? t3 : -hB, bf1 = sb > 0 ? hB : -t3;
+  box(M, 'marble', 'then', P(-hA + 0.8, (bf0 + bf1) / 2), FLOOR, 0.9, bf1 - bf0 - 0.6, 0.85, ang, es);
+  for (const b of [bf0 + 0.75, bf1 - 0.75]) box(M, 'marble', 'then', P((-hA + aE) / 2 - 0.4, b), FLOOR, aE + hA - 3.4, 0.8, 0.85, ang, es);
+  // The shops along the south side, open on to the colonnade.
+  const bF = bS, nSh = Math.max(1, Math.round((aC1 - aC0) / 4)), sw = (aC1 - aC0) / nSh;
+  iw(P(aC0, bF), P(aC1, bF), Array.from({ length: nSh }, (_, k) => ({ t0: k * sw + 0.6, t1: (k + 1) * sw - 0.6, sill: FLOOR, head: FLOOR + 3 })));
+  for (let k = 0; k <= nSh; k++) iw(P(aC0 + k * sw, bF), P(aC0 + k * sw, sb * hB));
+  // The round kiosk in the court's middle, over its basin.
+  const c = centroid(court[0][0]);
+  for (let k = 0; k < 12; k++) { const th = (Math.PI * 2 * k) / 12; column([c[0] + Math.cos(th) * 4.2, c[1] + Math.sin(th) * 4.2], FLOOR + 0.6, 4.5, 'then', SURE.similar, 0.3); }
+  lathe(M, 'ashlar', 'both', c, FLOOR, [[4.8, 0], [4.8, 0.6], [0.01, 0.6]], 12, [0, 2, SURE.survives, 0]);
+  lathe(M, 'roof', 'then', c, FLOOR + 5.1, [[5.4, 0], [0.01, 2.6]], 12, [0, 2, SURE.similar, 0]);
+  lmLog.push(`Macellum: rooms at the end ${(Math.atan2(-U[1], -U[0]) * 180 / Math.PI).toFixed(0)}° from east, ${nSh} shops`);
+}
+/** The way out of a polygon from its edge a→b. */
+const outOf = (mp, a, b) => {
+  const L = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1, m = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
+  const n = [-(b[1] - a[1]) / L, (b[0] - a[0]) / L];
+  return inMP([m[0] + n[0] * 0.3, m[1] + n[1] * 0.3], mp) ? [-n[0], -n[1]] : n;
+};
+/** The round cold room of a bath: where the halls are widest, its drum over the roofs (which rise 0.32 m a metre in
+ * from the eaves, up to 9 m in), a cone of tiles with an opening. Returns its radius, or 0 if no room fits. */
+function roundRoom(zone, eave, e, es) {
+  let rc = null, rd = 0;
+  const [x0, y0, x1, y1] = bboxOf(zone);
+  const zE = edges(zone);
+  for (let x = x0 + 2; x < x1; x += 1.5) for (let y = y0 + 2; y < y1; y += 1.5) {
+    if (!inMP([x, y], zone)) continue;
+    const dd = Math.min(...zE.map(([a, b]) => segDist([x, y], a, b).d));
+    if (dd > rd) { rd = dd; rc = [x, y]; }
+  }
+  if (!rc || rd <= 4) return 0;
+  const r = Math.min(5.5, rd - 1.5), top = eave + Math.min(rd - r, 9) * 0.32 + 1.8, rise = (r - 0.4) * 0.42;
+  lathe(M, 'plaster-out', 'then', rc, eave - 1, [[r, 0], [r, top - eave + 1]], 16, [e[0], 0, SURE.similar, 0]);
+  lathe(M, 'roof', 'then', rc, top, [[r + 0.35, 0], [0.75, rise]], 16, es);
+  lathe(M, 'plaster-out', 'then', rc, top + rise, [[0.75, 0], [0.75, 0.25]], 10, es);
+  return r;
+}
+/** Baths (v0.85.0): the exercise yard (palaestra) sanded, a colonnade round it where the building goes on beyond it;
+ * the bath halls round it under their roofs, and over them the round cold room (frigidarium) with its conical roof and
+ * the opening at its top. (The Stabian Baths, with their pool, are the crossroads' model's: build.mjs.) */
+function thermae(lm, opens) {
+  const e = [Math.floor(rand() * 255), 2, SURE.recorded, 0], es = [e[0], 2, SURE.similar, 0];
+  M.at(...lm.at);
+  const C = opens.length ? union(...opens) : grow(lm.mp, -13);
+  if (!C.length) { hall(lm, { eave: FLOOR + 8.5 }); return; }
+  // The colonnade's walk: 4 m round the yard, inside the building.
+  const walk = diff(inter(grow(C, 4.2), grow(lm.mp, -0.6)), C);
+  const zone = hall(lm, { eave: FLOOR + 8.5, courts: [union(C, walk)], courtMat: null });
+  porticus(lm, C, {
+    band: walk, walls: false, eave: FLOOR + 5.2, courtMat: 'sand', nowCourt: 'ruinfloor', step: 3.1, colR: 0.3, stumps: 0.4, cert: SURE.similar,
+    skip: (a, b) => { const n = outOf(C, a, b), m = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2]; return !inMP([m[0] + n[0] * 2, m[1] + n[1] * 2], walk); },
+  });
+  const rr = roundRoom(zone, FLOOR + 8.5, e, es);
+  lmLog.push(`${lm.name}: yard ${mpArea(C).toFixed(0)} m²${rr ? `, round room r ${rr.toFixed(1)}` : ''}`);
 }
 /** Rows of seats rising round a middle: a theatre's half circle or an amphitheatre's ellipse. v0.84.0: aisles, the
  * stairs up through the seats (a half step on every row); parapet: a wall round the top. */
@@ -1445,6 +1537,8 @@ function seats({ c, U, V, a0, b0, a1, b1, from, to, steps, h0, h1, layer, cert, 
 }
 // The landmarks' own floors today: the ruins' bare ground is left out under them.
 const nowOwn = [];
+// Pools and basins sunk in a landmark's floor (v0.85.0): the floor under the landmarks leaves them out.
+const POOLS = [], inCross = [];
 const lmBy = (re) => landmarks.find((l) => re.test(l.name));
 const lmDone = new Set();
 const lmLog = [];
@@ -1526,15 +1620,43 @@ for (const lm of landmarks.filter((l) => l.kind === 'temple')) {
     }
     // A sanctuary: a walled court with a colonnade; the temple in it, towards the back.
     const court = grow(lm.mp, -4.5);
-    porticus(lm, court, { eave: FLOOR + 5.5, courtMat: 'slabs', nowCourt: 'ruinfloor', step: 2.9, stumps: 0.45, colR: 0.3 });
     const Rc = mbr(court[0]?.[0] ?? lm.rings[0]);
-    const k = Math.min(0.55, 13 / Math.max(Rc.W, 1));
     const fr = frameOf(Rc, frontOf(Rc, lm.name));
+    const isis = /Iside/.test(lm.name);
+    // The Temple of Isis (v0.85.0): in the court's corner towards the front, the purgatorium, a little roofless
+    // shrine with a gabled front over the steps down to its basin of Nile water; the great altar before the temple.
+    const pu = isis ? { a0: Rc.L / 2 - 5.6, a1: Rc.L / 2 - 1.4, b0: -Rc.W / 2 + 1.4, b1: -Rc.W / 2 + 5 } : null;
+    const basin = pu ? rectMP(fr.P, pu.a0 + 0.9, pu.a1 - 1.5, pu.b0 + 0.8, pu.b1 - 0.8) : null;
+    porticus(lm, court, { eave: FLOOR + 5.5, courtMat: 'slabs', nowCourt: 'ruinfloor', step: 2.9, stumps: 0.45, colR: 0.3, hole: basin });
     const Lt = Math.min(Rc.L * 0.62, 30), Wt = Math.min(Rc.W * 0.5, 17);
     const back = -Rc.L / 2 + Lt / 2 + Rc.L * 0.12;
     const cT = fr.P(back, 0);
     temple({ c: cT, u: fr.U, v: fr.V, L: Lt, W: Wt }, 1, { podium: /Apollo/.test(lm.name) ? 2.4 : 2, colH: /Apollo/.test(lm.name) ? 8 : 6.5, nFront: /Apollo/.test(lm.name) ? 6 : 4, peripteral: /Apollo/.test(lm.name) });
-    void k;
+    if (pu) {
+      const ang = Math.atan2(fr.U[1], fr.U[0]), er = [11, 2, SURE.recorded, 0], es = [11, 2, SURE.similar, 0];
+      M.at(...Rc.c);
+      // The altar, halfway from the temple's steps to the court's front.
+      box(M, 'marble', 'both', fr.P((back + Lt / 2 + Rc.L / 2) / 2, 0), FLOOR, 1.5, 2.6, 1.05, ang, er);
+      // The purgatorium: four walls 3.4 m high, the door in the side facing the temple's axis, a pediment over it.
+      const hP = FLOOR + 3.4, cr = [fr.P(pu.a0, pu.b0), fr.P(pu.a1, pu.b0), fr.P(pu.a1, pu.b1), fr.P(pu.a0, pu.b1)];
+      const ccw = ringArea([...cr, cr[0]]) > 0;
+      for (let i = 0; i < 4; i++) {
+        const a = cr[i], b = cr[(i + 1) % 4], L = Math.hypot(b[0] - a[0], b[1] - a[1]);
+        const door = i === 2 ? [{ t0: L / 2 - 0.65, t1: L / 2 + 0.65, sill: FLOOR, head: FLOOR + 2.3 }] : [];
+        wall(M, a, b, { t: 0.35, base: FLOOR, top: () => hP, openings: door, mats: ccw ? ['plaster-in', 'plaster-out'] : ['plaster-out', 'plaster-in'], faces: ccw ? [1, 0] : [0, 1], seed: 11, cert: SURE.recorded, layer: 'then', reveal: 'plaster-out', step: 4 });
+      }
+      const am = (pu.a0 + pu.a1) / 2, hw = (pu.a1 - pu.a0) / 2;
+      tri(M, 'marble', 'then', [[...fr.P(am - hw, pu.b1 + 0.18), hP], [...fr.P(am + hw, pu.b1 + 0.18), hP], [...fr.P(am, pu.b1 + 0.18), hP + 1.3]], [fr.V[0], fr.V[1], 0], [[0, 0], [1, 0], [0.5, 1]], es);
+      box(M, 'marble', 'then', fr.P(am, pu.b1 + 0.1), hP - 0.05, pu.a1 - pu.a0 + 0.3, 0.45, 0.2, ang, es);
+      // Inside: a marble floor and the stair down to the basin (its water under the floor of the court).
+      floor(M, diff(rectMP(fr.P, pu.a0 + 0.18, pu.a1 - 0.18, pu.b0 + 0.18, pu.b1 - 0.18), basin), FLOOR + 0.03, 'marble', 'then', es);
+      rim(M, basin, FLOOR - 2.2, FLOOR + 0.03, 'marble', 'both', [11, 1, SURE.survives, 0], false);
+      floor(M, basin, FLOOR - 1.6, 'water', 'then', [0, 2, SURE.similar, 0]);
+      floor(M, basin, FLOOR - 2.2, 'ruinfloor', 'now', [0, 2, SURE.survives, 0]);
+      for (let k = 0; k < 6; k++) box(M, 'marble', 'both', fr.P(pu.a1 - 1.5 - 0.22 - k * 0.3, (pu.b0 + pu.b1) / 2), FLOOR - 0.3 * (k + 1), 0.3, pu.b1 - pu.b0 - 1.6, 0.3, ang, er, 'top');
+      POOLS.push(basin);
+      lmLog.push('Isis: altar and purgatorium');
+    }
   } else temple(R, f, { podium: /Giove/.test(lm.name) ? 3 : 2.2, colH: /Giove/.test(lm.name) ? 10 : 7, nFront: R.W > 12 ? 6 : 4, peripteral: /Dorico/.test(lm.name), porch: /Giove/.test(lm.name) ? 4 : 0, stairW: /Giove/.test(lm.name) ? 0.85 : 0.7 });
   lmLog.push(`${lm.name} ${R.L.toFixed(0)}×${R.W.toFixed(0)} front ${f}`);
 }
@@ -1583,10 +1705,29 @@ const theatre = (lm, { c, R, r0, face, hTop, roofed }) => {
     beam(P(5.65, -B + 0.6), P(5.65, B - 0.6), st + lo + 0.75 + up, 0.55, 1.3, 'then', es);
   }
   if (roofed) {
-    // The Small Theatre had a roof: walls round the half circle and the stage, a hipped roof over all.
-    const box_ = rectMP(P, -R - 0.6, 10, -R - 0.6, R + 0.6);
-    roof(M, box_, { eave: FLOOR + hTop + 2.5, slope: 0.3, cap: 12, cell: 2.5, over: 0.5, mat: 'roof', layer: 'then', seed: 5, cert: SURE.similar });
-    rim(M, box_, FLOOR, FLOOR + hTop + 2.5, 'plaster-out', 'then', [5, 0, SURE.recorded, 0], true);
+    // The Small Theatre had a roof: walls round the half circle and the stage, a hipped roof over all. v0.85.0: the
+    // walls painted inside, a wooden ceiling, the two side entrances on to the orchestra (the parodoi), windows high
+    // in the walls; the stage building's front with its three doors.
+    const box_ = rectMP(P, -R - 0.6, 10, -R - 0.6, R + 0.6), eave = FLOOR + hTop + 2.5, es = [5, 2, SURE.similar, 0];
+    roof(M, box_, { eave, slope: 0.3, cap: 12, cell: 2.5, over: 0.5, mat: 'roof', layer: 'then', seed: 5, cert: SURE.similar });
+    floor(M, box_, eave - 0.05, 'wood', 'then', es, undefined, true);
+    const cr = box_[0][0].slice(0, 4), ccw = ringArea(box_[0][0]) > 0;
+    for (let i = 0; i < 4; i++) {
+      const a = cr[i], b = cr[(i + 1) % 4], L = Math.hypot(b[0] - a[0], b[1] - a[1]);
+      // Along U (the sides): the entrance just in front of the stage, windows above the top seats; across (the back
+      // and the stage end): windows only at the back.
+      const alongU = Math.abs((b[0] - a[0]) * U[0] + (b[1] - a[1]) * U[1]) > L * 0.7;
+      const ops = [];
+      if (alongU) {
+        const t = (q) => Math.abs((q[0] - a[0]) * (b[0] - a[0]) + (q[1] - a[1]) * (b[1] - a[1])) / L; // how far from a
+        const tD = t(P(-1.2, 0)), tS = t(P(0.5, 0));
+        ops.push({ t0: Math.min(tD, tS) - 0.4, t1: Math.max(tD, tS) + 0.6, sill: FLOOR, head: FLOOR + 3.2 });
+        for (let k = 1; k * 3.6 < L - 1; k++) { const tw = k * 3.6; if (tw < ops[0].t0 - 1.2 || tw > ops[0].t1 + 1.2) ops.push({ t0: tw - 0.5, t1: tw + 0.5, sill: eave - 2.0, head: eave - 0.8 }); }
+      } else if ((a[0] - c[0]) * U[0] + (a[1] - c[1]) * U[1] < 0) for (let k = 1; k * 3.6 < L - 1; k++) ops.push({ t0: k * 3.6 - 0.5, t1: k * 3.6 + 0.5, sill: eave - 2.0, head: eave - 0.8 });
+      wall(M, a, b, { t: 0.6, base: FLOOR, top: () => eave, openings: ops, mats: ccw ? ['plaster-in', 'plaster-out'] : ['plaster-out', 'plaster-in'], faces: ccw ? [1, 0] : [0, 1], seed: 5, cert: SURE.recorded, layer: 'then', reveal: 'plaster-out', lintel: 'wood', caps: false, noTop: true, step: 4 });
+    }
+    const st = FLOOR + 1.4;
+    for (const [b, w, h] of [[0, 2.2, 3.4], [-0.4 * R, 1.6, 2.8], [0.4 * R, 1.6, 2.8]]) quad(M, 'wood', 'then', [[...P(6.98, b - w / 2), st], [...P(6.98, b + w / 2), st], [...P(6.98, b + w / 2), st + h], [...P(6.98, b - w / 2), st + h]], [-U[0], -U[1], 0], [[0, 0], [w, 0], [w, h], [0, h]], es);
   }
   lmLog.push(`${lm.name} R ${R}`);
 };
@@ -1696,10 +1837,15 @@ const theatre = (lm, { c, R, r0, face, hTop, roofed }) => {
 // The Large Palaestra and the Quadriporticus: lawns inside colonnades; the palaestra's pool and its plane trees.
 for (const lm of landmarks.filter((l) => l.court)) {
   lmDone.add(lm);
-  porticus(lm, lm.court, { eave: FLOOR + 6, courtMat: 'garden', nowCourt: 'garden', step: 3.6, stumps: 0.8, colR: 0.36, outerH: lm.kind === 'palaestra-large' ? FLOOR + 6.5 : null });
+  // v0.85.0: the pool sunk in the lawn (the lawn was drawn over it), a marble kerb round it.
+  const kerb = lm.pool ? inter(grow(lm.pool.mp, 0.6), lm.court) : null;
+  porticus(lm, lm.court, { eave: FLOOR + 6, courtMat: 'garden', nowCourt: 'garden', step: 3.6, stumps: 0.8, colR: 0.36, outerH: lm.kind === 'palaestra-large' ? FLOOR + 6.5 : null, hole: kerb });
   if (lm.pool) {
     M.at(...lm.pool.at);
+    POOLS.push(lm.pool.mp);
     rim(M, lm.pool.mp, FLOOR - 1.2, FLOOR + 0.2, 'marble', 'both', [0, 1, SURE.survives, 0], false);
+    floor(M, diff(kerb, lm.pool.mp), FLOOR + 0.2, 'marble', 'both', [0, 2, SURE.survives, 0]);
+    rim(M, kerb, FLOOR, FLOOR + 0.2, 'marble', 'both', [0, 1, SURE.survives, 0], true);
     floor(M, lm.pool.mp, FLOOR - 0.4, 'water', 'then', [0, 2, SURE.recorded, 0]);
     floor(M, lm.pool.mp, FLOOR - 1.2, 'ruinfloor', 'now', [0, 2, SURE.survives, 0]);
     // Two rows of plane trees round the lawn.
@@ -1709,6 +1855,9 @@ for (const lm of landmarks.filter((l) => l.court)) {
 // Baths, the basilica, the market, the granaries, the Eumachia building and the rest: halls, with a court where the
 // building is big (the baths' exercise yard, the market's court with its round kiosk).
 for (const lm of landmarks.filter((l) => !lmDone.has(l))) {
+  // Wholly inside the crossroads' square, the Stabian Baths are its model's (build.mjs), in detail: there is nothing
+  // to add here, or it would stand over that model (v0.85.0).
+  if (mpArea(inter(lm.mp, CROSS)) > 0.95 * lm.area) { inCross.push(lm.mp); lmDone.add(lm); continue; }
   if (lm.kind === 'arch') {
     const R = mbr(lm.rings[0]);
     M.at(...R.c);
@@ -1792,6 +1941,8 @@ for (const lm of landmarks.filter((l) => !lmDone.has(l))) {
     const court = rectMP(f.P, -Rp.L / 2, Rp.L / 2, -Rp.W / 2, Rp.W / 2);
     const n = porticus(lm, court, { eave: FLOOR + 5, courtMat: 'sand', nowCourt: 'ruinfloor', step: 2.6, colR: 0.24, stumps: 0.3, osm: true, mappedOnly: true });
     lmLog.push(`${lm.name}: ${n} of OpenStreetMap's ${pc.length} columns`);
+  } else if (lm.kind === 'public' && lm.area > 1400 && /Macellum/.test(lm.name)) {
+    macellum(lm);
   } else if (lm.kind === 'public' && lm.area > 1400) {
     const court = grow(lm.mp, -7);
     porticus(lm, court, { eave: FLOOR + 7, courtMat: /Macellum/.test(lm.name) ? 'slabs' : 'marble', nowCourt: 'ruinfloor', step: 3, stumps: 0.3 });
@@ -1802,15 +1953,20 @@ for (const lm of landmarks.filter((l) => !lmDone.has(l))) {
       lathe(M, 'ashlar', 'both', c, FLOOR, [[4.8, 0], [4.8, 0.6], [0.01, 0.6]], 12, [0, 2, SURE.survives, 0]);
       lathe(M, 'roof', 'then', c, FLOOR + 5.1, [[5.4, 0], [0.01, 2.6]], 12, [0, 2, SURE.similar, 0]);
     }
-  } else if (lm.kind === 'baths' && lm.area > 1500) {
-    const court = opens.length ? opens.flat() : grow(lm.mp, -13);
-    hall(lm, { eave: FLOOR + 8.5, courts: court.length ? [court] : [] });
-  } else hall(lm, { eave: FLOOR + (lm.kind === 'water' ? 5 : lm.kind === 'palaestra' ? 6 : 8), courts: opens });
+  } else if (lm.kind === 'baths' && lm.area > 1000) thermae(lm, opens);
+  else {
+    const zone = hall(lm, { eave: FLOOR + (lm.kind === 'water' ? 5 : lm.kind === 'palaestra' ? 6 : 8), courts: opens });
+    if (lm.kind === 'baths') {
+      // Smaller baths (the Forum Baths are only partly mapped): the round cold room still shows over the roofs.
+      const e = [Math.floor(rand() * 255), 2, SURE.recorded, 0], r = roundRoom(zone, FLOOR + 8, e, [e[0], 2, SURE.similar, 0]);
+      if (r) lmLog.push(`${lm.name}: round room r ${r.toFixed(1)}`);
+    }
+  }
   lmDone.add(lm);
 }
 console.log(`landmarks ${lmDone.size}: ${lmLog.join('; ')}`);
 // Under the landmarks in AD 79: their floors (the forum's are made with it).
-perTile(diff(landmarkMP, union(...landmarks.filter((l) => l.kind === 'forum').map((l) => l.mp))), (part) => floor(M, part, FLOOR - 0.02, 'floor', 'then', [0, 2, SURE.similar, 0]));
+perTile(diff(landmarkMP, union(...landmarks.filter((l) => l.kind === 'forum').map((l) => l.mp), ...POOLS, ...inCross)), (part) => floor(M, part, FLOOR - 0.02, 'floor', 'then', [0, 2, SURE.similar, 0]));
 
 // ---- The town wall, its towers and gates --------------------------------------------------------------------------------
 // In AD 79 an unbroken wall of big squared blocks, 8.5 metres high with a walk and battlements along the top, the gates

@@ -10846,7 +10846,9 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
 // (every block, the wall and its gates, the landmarks) loads with it; its Go to list flies to the forum, a tap there gives
 // the forum's card, and the part never dug says it is still buried. v0.84.0: the street level across the town (public
 // fountains, street shrines, painted notices, people in every street) and the first landmarks in detail: the forum's
-// porticoes belong to its card.
+// porticoes belong to its card. v0.85.0: houses to walk into, their rooms loaded once the town shows (the House of the
+// Faun with its two atria; a room's card says what it was and whose), and more landmarks in detail (the Temple of
+// Isis's card tells of its purgatorium).
 {
   const { page, errors } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=14.485,40.749,8&lang=en');
   const F = (fn, arg) => page.evaluate(fn, arg);
@@ -10895,6 +10897,20 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   });
   check(lv.fountains >= 15 && lv.shrines >= 3 && lv.walks > 100 && /^Public fountain/.test(lv.fountain) && /^Shrine of the crossroads gods/.test(lv.shrine) && /^Painted notice/.test(lv.notice) && /^Forum/.test(lv.portico) && i0.triangles > 750000 && i0.people > 150,
     `the street level: ${lv.fountains} fountains, ${lv.shrines} shrines, ${lv.walks} streets to walk, ${i0.people} people; cards "${lv.fountain.slice(0, 40)}…", "${lv.shrine.slice(0, 40)}…", "${lv.notice.slice(0, 30)}…"; the forum's portico: "${lv.portico.slice(0, 20)}…"`);
+  await page.waitForFunction(() => window.atlas.city3d.info?.inside !== 'loading', null, { timeout: 60000 }).catch(() => {});
+  const hi = await F(() => {
+    const v = window.atlas.city3d.view, T = v.town;
+    const faun = T.places.find((p) => p.name.en === 'House of the Faun'), h = T.houses?.find((x) => x.h === faun?.id);
+    const atria = h ? h.r.filter((r) => T.rooms[r[0]] === 'atrium') : [];
+    const txt = (at, mat) => { v.showCard(at, 'then', mat); return document.querySelector('.c3d-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? ''; };
+    const a = atria[0], d = a ? (a[1] + a[2]) / 2 : 0, q = a ? (a[3] + a[4]) / 2 : 0;
+    const isis = T.places.find((p) => p.name.en === 'Temple of Isis');
+    const out = { inside: v.info.inside, houses: T.houses?.length ?? 0, atria: atria.length, room: a ? txt([h.o[0] + h.f[0] * d + h.l[0] * q, h.o[1] + h.f[1] * d + h.l[1] * q], 'floor') : '', isis: isis ? txt(isis.at) : '' };
+    v.hideCard();
+    return out;
+  });
+  check(hi.inside === 'ready' && hi.houses >= 300 && hi.atria >= 2 && /^Atrium/.test(hi.room) && /Part of: House of the Faun/.test(hi.room) && /purgatorium/.test(hi.isis),
+    `houses to walk into: ${hi.houses}, their insides ${hi.inside}; the House of the Faun has ${hi.atria} atria; a room's card: "${hi.room.slice(0, 60)}…"; Isis: "${(hi.isis.match(/[^.]*purgatorium[^.]*/) ?? [''])[0].trim().slice(0, 70)}…"`);
   await seg('Today'); await wait(800);
   const i1 = await info(), t1 = await F(() => document.querySelector('.c3d-title strong')?.textContent ?? '');
   check(i1.epoch === 'now' && /Pompeii today/.test(t1), `Today: ${i1.epoch}, "${t1}"`);
