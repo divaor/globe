@@ -1107,7 +1107,7 @@ html.t3d-open .zoombar, html.t3d-open .dock, html.t3d-open .chips, html.t3d-open
 .c3d-head { position: absolute; top: calc(10px + var(--safe-t)); left: 12px; right: 12px; display: flex; align-items: center; gap: 10px; padding: 8px 8px 8px 14px; border-radius: var(--r-md); }
 .c3d-title { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 8px; min-width: 0; flex: 1; }
 .c3d-area { flex-basis: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.c3d-pre { font-size: var(--fs-xs, 11px); font-weight: 800; text-transform: uppercase; letter-spacing: .04em; padding: 1px 6px; border-radius: 99px; background: var(--accent); color: #fff; }
+.c3d-pre { font-size: var(--fs-xs, 11px); font-weight: 800; text-transform: uppercase; letter-spacing: .04em; padding: 1px 6px; border-radius: var(--r-pill); background: var(--accent); color: #fff; }
 .c3d-close { margin-left: auto; flex: none; }
 .c3d-bar { position: absolute; top: calc(74px + var(--safe-t)); left: 12px; right: 12px; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; pointer-events: none; }
 .c3d-bar .seg { pointer-events: auto; background: var(--glass-strong); box-shadow: var(--shadow); }
@@ -1121,7 +1121,7 @@ html.t3d-open .zoombar, html.t3d-open .dock, html.t3d-open .chips, html.t3d-open
 .c3d-legend { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: var(--fs-sm); }
 .c3d-legend[hidden] { display: none; }
 .c3d-key { display: inline-flex; align-items: center; gap: 5px; }
-.c3d-key i { width: 11px; height: 11px; border-radius: 3px; display: inline-block; }
+.c3d-key i { width: 11px; height: 11px; border-radius: var(--r-xs); display: inline-block; }
 .c3d-labels { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
 .c3d-label { position: absolute; left: 0; top: 0; font-size: var(--fs-sm); font-weight: 800; color: #fff; text-shadow: 0 0 3px rgba(0,0,0,.9), 0 0 6px rgba(0,0,0,.6); white-space: nowrap; transform-origin: 0 0; margin: -8px 0 0 -40px; width: 80px; text-align: center; overflow: visible; display: flex; justify-content: center; }
 .c3d-card { position: absolute; left: 12px; right: 12px; bottom: calc(150px + var(--safe-b, 0px)); max-width: 560px; max-height: 42vh; overflow: auto; margin: 0 auto; padding: 10px 14px; border-radius: var(--r-md); }
@@ -1134,7 +1134,7 @@ html.t3d-open .zoombar, html.t3d-open .dock, html.t3d-open .chips, html.t3d-open
 .c3d-split[hidden] { display: none; }
 .c3d-split-line { position: absolute; left: 21px; top: 0; bottom: 0; width: 2px; background: #fff; box-shadow: 0 0 4px rgba(0,0,0,.5); }
 .c3d-split-knob { position: absolute; left: 4px; top: 50%; width: 36px; height: 36px; margin-top: -18px; border-radius: 50%; background: #fff; color: #222; display: grid; place-items: center; font-weight: 900; box-shadow: var(--shadow); }
-.c3d-side { position: absolute; top: calc(122px + var(--safe-t)); padding: 2px 8px; border-radius: 99px; background: rgba(0,0,0,.55); color: #fff; font-size: var(--fs-sm); font-weight: 800; white-space: nowrap; }
+.c3d-side { position: absolute; top: calc(122px + var(--safe-t)); padding: 2px 8px; border-radius: var(--r-pill); background: rgba(0,0,0,.55); color: #fff; font-size: var(--fs-sm); font-weight: 800; white-space: nowrap; }
 .c3d-side-l { right: 30px; }
 .c3d-side-r { left: 30px; }
 .terrain-name { font-weight: 800; font-size: var(--fs-lg); margin: 2px 0 4px; }
