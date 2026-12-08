@@ -10885,9 +10885,11 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   const lv = await F(() => {
     const v = window.atlas.city3d.view, P = v.town.places;
     const fo = P.find((p) => p.kind === 'fountain'), sh = P.find((p) => p.kind === 'shrine');
+    // Painted notices are on the town's walls, outside the crossroads' square (which keeps its own model).
+    const ns = v.town.streets.flatMap((st) => st.lines.flat()).find((q) => !v.inCrossroads(q)) ?? [0, 0];
     const txt = (at, mat) => { v.showCard(at, 'then', mat); return document.querySelector('.c3d-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? ''; };
     const out = { fountains: P.filter((p) => p.kind === 'fountain').length, shrines: P.filter((p) => p.kind === 'shrine').length, walks: v.town.walks.length,
-      fountain: fo ? txt(fo.at) : '', shrine: sh ? txt(sh.at) : '', notice: txt([0, 0], 'notice'), portico: txt([-292.3, -76.2]) };
+      fountain: fo ? txt(fo.at) : '', shrine: sh ? txt(sh.at) : '', notice: txt(ns, 'notice'), portico: txt([-292.3, -76.2]) };
     v.hideCard();
     return out;
   });
