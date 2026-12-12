@@ -10992,7 +10992,7 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   counts.hard = +((await text('[data-fill="world"]')).match(/of (\d+)/)?.[1] ?? 0);
   const hardDesc = await text('[data-fill="level-desc"]');
   const lists = ['art', 'books', 'music', 'inventions', 'buildings', 'dishes'];
-  const WHERE_MIN = { art: 40, books: 40, music: 40, inventions: 30, buildings: 100, dishes: 150 };
+  const WHERE_MIN = { art: 55, books: 110, music: 120, inventions: 50, buildings: 170, dishes: 130 };
   check(counts.breeds >= 90 && counts.people >= 180 && lists.every((c) => counts[c] >= WHERE_MIN[c]) && counts.mixed >= Math.max(...Object.values(counts).slice(0, 8)) && counts.hard > 100 && counts.hard < counts.mixed && /less known/.test(hardDesc),
     `countries in each map: ${Object.entries(counts).map(([k, v]) => `${k} ${v}`).join(', ')} ("${hardDesc}")`);
   // Animal breeds in Central America, Easy: Mexico's is the Chihuahua.
