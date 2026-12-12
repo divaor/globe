@@ -131,9 +131,11 @@ export async function startFeatures(app: App, shell: Shell, shared: URLSearchPar
   const onmap = new PutOnMap(app, shell, play.host);
   play.extraToday.push(async () => ((await fill.states.ready()) ? fill.states.dailyCard() : null));
   play.extraToday.push(async () => ((await onmap.ready()) ? onmap.dailyCard() : null));
-  // Both are games too, in the Map games panel's list (v0.37.0), with their own panels.
+  // Both are games too, in the Map games panel's list (v0.37.0), with their own panels; and Fill the map's Where is it
+  // from? (v0.86.0), which opens its panel at those maps.
   play.extraGames.push(
     { id: 'fill', icon: 'fill', title: () => L('Fill the map', 'Llena el mapa'), desc: () => L('Colour in the world, country by country', 'Colorea el mundo, país por país'), open: () => void fill.openPanel() },
+    { id: 'where', icon: 'where', title: () => L('Where is it from?', '¿De dónde es?'), desc: () => L('Breeds, paintings, books, dishes and more: tap the country each one comes from', 'Razas, pinturas, libros, platos y más: toca el país de donde viene cada uno'), open: () => void fill.openWhere() },
     { id: 'onmap', icon: 'onmap', title: () => L('Put it on the map', 'Ponlo en el mapa'), desc: () => L('Six places of a country to put on the map, Wordle style', 'Seis lugares de un país para poner en el mapa, al estilo Wordle'), open: () => void onmap.openPanel() },
   );
   // Today (v0.37.0): every daily in one place, from the bottom bar; each game adds itself.
