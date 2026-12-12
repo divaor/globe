@@ -40,9 +40,12 @@ export function giveaways(id) {
   for (const l of LANGS) for (const x of demonyms[id]?.[l] ?? []) if (fold(x).length >= 3) out.add(fold(x));
   return [...out];
 }
+/** Words that begin like a country's give-away but are not one: Berners-Lee, the Bernoullis and the St Bernard (named
+ *  after a mountain pass, not after Bern). */
+const NOT_GIVEAWAY = { CHE: ['berners', 'bernoulli', 'bernard', 'bernardo', 'bernhard', 'bernhardiner'] };
 /** The first give-away word a text holds (at the start of a word), or null. */
 export function givesAway(id, text, words = giveaways(id)) {
-  const t = fold(text);
+  const t = fold(text).replace(new RegExp(`(^|[^a-z])(${(NOT_GIVEAWAY[id] ?? ['$^']).join('|')})(?![a-z])`, 'g'), '$1');
   return words.find((w) => new RegExp(`(^|[^a-z])${w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`).test(t)) ?? null;
 }
 
