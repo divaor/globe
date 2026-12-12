@@ -52,6 +52,22 @@ function rank(items) {
   return items;
 }
 
+// The country whose shape holds a point today (people's birthplaces, the art guide's buildings).
+const topo = J('public/data/base/countries-50m.json');
+const shapes = feature(topo, topo.objects.countries).features.map((f) => {
+  let w = 180, s = 90, e = -180, n = -90;
+  const walk = (c) => (typeof c[0] === 'number' ? ((w = Math.min(w, c[0])), (e = Math.max(e, c[0])), (s = Math.min(s, c[1])), (n = Math.max(n, c[1]))) : c.forEach(walk));
+  walk(f.geometry?.coordinates ?? []);
+  return { f, id: f.id, b: [w, s, e, n] };
+});
+const find = (lon, lat) => {
+  for (const x of shapes) {
+    if (lon < x.b[0] || lon > x.b[2] || lat < x.b[1] || lat > x.b[3]) continue;
+    if (x.f.geometry && geoContains(x.f, [lon, lat])) return x.id;
+  }
+  return null;
+};
+
 // ---- Breeds
 {
   const BN = path.join(HERE, 'where/breed-names.json');
@@ -93,13 +109,6 @@ function rank(items) {
 
 // ---- People: where they were born
 {
-  const topo = J('public/data/base/countries-50m.json');
-  const shapes = feature(topo, topo.objects.countries).features.map((f) => {
-    let w = 180, s = 90, e = -180, n = -90;
-    const walk = (c) => (typeof c[0] === 'number' ? ((w = Math.min(w, c[0])), (e = Math.max(e, c[0])), (s = Math.min(s, c[1])), (n = Math.max(n, c[1]))) : c.forEach(walk));
-    walk(f.geometry?.coordinates ?? []);
-    return { f, id: f.id, b: [w, s, e, n] };
-  });
   // Birthplaces whose country is disputed are left out rather than given to one side: Jerusalem, Crimea and the Golan.
   const DISPUTED = [[35.12, 31.72, 35.3, 31.88], [32.4, 44.35, 36.7, 46.15], [35.6, 32.6, 35.95, 33.35]];
   const memo = new Map();
@@ -108,13 +117,6 @@ function rank(items) {
     const k = `${lon},${lat}`;
     if (!memo.has(k)) memo.set(k, find(lon, lat));
     return memo.get(k);
-  };
-  const find = (lon, lat) => {
-    for (const x of shapes) {
-      if (lon < x.b[0] || lon > x.b[2] || lat < x.b[1] || lat > x.b[3]) continue;
-      if (x.f.geometry && geoContains(x.f, [lon, lat])) return x.id;
-    }
-    return null;
   };
   // A game of famous people asks about people worth knowing: not living politicians and royals (whose names change
   // with each election and say little), nor those known above all for atrocities, terror or dictatorship.
@@ -173,20 +175,34 @@ function rank(items) {
 // ---- The lists written by hand, with the art guide's pictures
 {
   const works = J('public/data/artguide/collections.json').works, buildings = J('public/data/artguide/architecture.json').buildings;
+  const artists = J('public/data/artguide/collections.json').artists;
   const key = (s) => fold(s).replace(/^(the|la|el|le|les|il|der|die|das) /, '').replace(/[^a-z0-9]+/g, ' ').trim();
-  const pics = (rows, nameAt, imgAt, slAt) => {
+  const words = (s) => new Set(fold(s ?? '').split(/[^a-z]+/).filter((w) => w.length >= 4));
+  // A title is not enough (Rublev's Trinity is not Masaccio's): a work's picture is the art guide's only when its artist
+  // is the one the list names (or neither names one); a building's only when it stands in the country the list gives.
+  const pics = (rows, nameAt, imgAt, slAt, ok) => {
     const m = new Map();
     for (const r of rows) {
       if (!r[imgAt]) continue;
       for (const n of [r[nameAt], r[nameAt + 1]]) {
         if (!n) continue;
-        const k = key(n), was = m.get(k);
-        if (!was || r[slAt] > was.sl) m.set(k, { file: r[imgAt], q: r[0], sl: r[slAt] });
+        const k = key(n);
+        if (!m.has(k)) m.set(k, []);
+        m.get(k).push(r);
       }
     }
-    return m;
+    return (it) => {
+      const rs = [...(m.get(key(it.n.en)) ?? []), ...(m.get(key(it.n.es)) ?? [])].filter((r) => ok(r, it)).sort((a, b) => b[slAt] - a[slAt]);
+      return rs.length ? { file: rs[0][imgAt], q: rs[0][0] } : null;
+    };
   };
-  const PICS = { art: pics(works, 1, 7, 8), buildings: pics(buildings, 1, 9, 10) };
+  const byOk = (r, it) => {
+    const a = artists[r[5]];
+    if (!it.by) return !a;
+    const w = words(a?.[1]);
+    return [...words(it.by)].some((x) => w.has(x));
+  };
+  const PICS = { art: pics(works, 1, 7, 8, byOk), buildings: pics(buildings, 1, 9, 10, (r, it) => find(r[3], r[4]) === it.c) };
   for (const cat of LISTS) {
     const files = fs.readdirSync(path.join(HERE, 'where')).filter((f) => f === `${cat}.json` || f.startsWith(`${cat}-`)).sort();
     const items = [];
@@ -196,7 +212,7 @@ function rank(items) {
       if (bad.length) { problems.push(`${f}: ${bad.length} problems (node scripts/data/fill/where/check.mjs scripts/data/fill/where/${f})`); continue; }
       for (const it of list.items) {
         const x = { c: it.c, r: it.r, id: it.id, k: it.k, n: Object.fromEntries(LANGS.filter((l) => it.n[l]).map((l) => [l, it.n[l]])), ...(it.by ? { by: it.by } : {}), ...(it.y != null ? { y: it.y } : {}), ...(it.cl ? { cl: it.cl } : {}), ...(it.no ? { no: it.no } : {}) };
-        const p = PICS[cat]?.get(key(it.n.en)) ?? PICS[cat]?.get(key(it.n.es));
+        const p = PICS[cat]?.(it);
         if (p) { x.i = p.file; x.q = p.q; }
         items.push(x);
       }
