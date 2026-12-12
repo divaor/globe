@@ -5,7 +5,9 @@
 // clue); after three it is shown in orange. Every answer counts toward Master the world's daily goal, and for
 // countries, capitals and flags in its decks too. A region of the day, the same for everyone, is in the Map games
 // panel. Add-ons' sets (v0.58.0, marked Custom) are played the same way: each target asked with its picture, sound
-// and clues (fill/packs.ts).
+// and clues (fill/packs.ts). Where is it from? (v0.86.0) fills the map with things from each country — breeds,
+// paintings, books, music, famous people, inventions, buildings, dishes, or a bit of everything — each at two levels:
+// Easy asks a country's best-known one, Hard something less known (fill/where-logic.ts).
 import { PaintBucket, Share2, SkipForward, ChevronRight, RotateCcw, Play } from 'lucide';
 import { geoEqualEarth, geoPath } from 'd3-geo';
 import type { App } from '../app/app';
@@ -25,7 +27,11 @@ import type { Master } from '../master/master';
 import type { DeckId } from '../master/srs';
 import type { Country } from '../master/decks';
 import { CATS, CONTS, TRIES, THEMES, continentOf, dailyPick, hash, inScope, ladder, langPrompt, nextRegion, order, regionsOf, rng, shuffle, starsFor, type Clue, type FillCat, type Region, type Theme, type Unit } from './logic';
-import { fillState, saveFill, resetFill, resetFillMap } from './store';
+import { fillState, saveFill, resetFill, resetFillMap, fillMap, type AnyCat } from './store';
+import { WCATS, WLEVELS, isWKey, splitW, listsOf, whereIds, pickItem, type WCat, type WData, type WItem, type WKey, type WLevel, type WList } from './where-logic';
+import { WCAT_TEXT, levelName, levelDesc, wherePrompt, kindIcon, kindName, whereName, whereClues, whereAfter } from './where-text';
+import { commons, commonsPage, commonsCredit } from '../artguide/data';
+import { portrait, portraitFile } from '../lives/born';
 import { pickCountry, isTiny } from '../play/pick';
 import { bell } from '../today/reminders';
 import { FillStates } from './states';
@@ -60,13 +66,15 @@ interface Cur {
   misses: number; clues: Clue[];
   /** An add-on's target (v0.58.0). */
   t?: PackTarget;
+  /** Where is it from? (v0.86.0): the thing asked. */
+  w?: WItem;
 }
 interface Answer { ok: boolean; id: string; given?: string; stars: number; at: number }
 /** The region of the day as far as it went: the countries filled (and their stars), where it was, the misses on the
  * country asked. */
 interface FillRun { scope: string; cat: FillCat; got: [string, number][]; stats: Session['stats']; i: number; cur: string | null; misses: number }
 interface Session {
-  cat: FillCat; scope: string; theme: Theme; daily: string | null;
+  cat: AnyCat; scope: string; theme: Theme; daily: string | null;
   ids: string[]; queue: string[]; i: number;
   /** The countries filled in this session (the region of the day keeps its own, apart from the saved map). */
   got: Map<string, number>;
@@ -124,6 +132,9 @@ export class FillMap implements HostGame {
   private addons: Addons | null = null;
   private clip: Clip | null = null;
   private panelOn: { root: HTMLElement; draw: () => void } | null = null;
+  /** Where is it from? (v0.86.0): each list, loaded the first time one of its maps is opened. */
+  private wdata: WData = {};
+  private wloads = new Map<WList, Promise<boolean>>();
 
   constructor(private app: App, private shell: Shell, private host: PlayHost, private mw: Master) {
     this.states = new FillStates(app, shell, host, mw);
@@ -162,7 +173,8 @@ export class FillMap implements HostGame {
     this.regions = regionsOf(this.units);
   }
   /** The countries a category can ask (a capital, a size, a language to ask about). */
-  private eligible(cat: FillCat): Unit[] {
+  private eligible(cat: AnyCat): Unit[] {
+    if (isWKey(cat)) { const ids = new Set(whereIds(this.wdata, cat)); return this.units.filter((u) => ids.has(u.id)); }
     return this.units.filter((u) => {
       if (cat === 'capitals') { const c = this.deck.get(u.id); return !!c?.cap && c.skip !== 'capitals'; }
       if (cat === 'people') return u.pop > 0;
@@ -172,16 +184,35 @@ export class FillMap implements HostGame {
       return true;
     });
   }
-  private scopeIds(cat: FillCat, scope: string) { return inScope(this.eligible(cat), scope); }
+  private scopeIds(cat: AnyCat, scope: string) { return inScope(this.eligible(cat), scope); }
   private name(id: string) { return this.app.data.name(id, dataLang()); }
   private scopeName(scope: string) {
     if (scope === 'world') return L('the world', 'el mundo');
     if (scope.startsWith('r:')) return subregion(scope.slice(2));
     return t(`cont.${scope}`);
   }
-  private catName(cat: FillCat) { return tx(CAT_TEXT[cat]); }
+  private catName(cat: AnyCat) {
+    if (!isWKey(cat)) return tx(CAT_TEXT[cat]);
+    const { cat: c, level } = splitW(cat);
+    return `${WCAT_TEXT[c].name()} (${levelName(level)})`;
+  }
+  private catIcon(cat: AnyCat) { return isWKey(cat) ? WCAT_TEXT[splitW(cat).cat].icon : CAT_TEXT[cat].icon; }
   private flag(id: string) { const a2 = this.deck.get(id)?.a2 ?? this.app.data.meta[id]?.a2 ?? ''; return dataUrl(`../flags/${a2.toLowerCase()}.svg`); }
-  private map(cat: FillCat) { return fillState().maps[cat]; }
+  private map(cat: AnyCat) { return fillMap(cat); }
+
+  /** Where is it from?: a category's lists (all of them for a bit of everything), each fetched once. */
+  private loadWhere(cat: WCat): Promise<boolean> {
+    return Promise.all(listsOf(cat).map((l) => {
+      let p = this.wloads.get(l);
+      if (!p) {
+        p = loadJSON<{ items: WItem[] }>(`fill/where-${l}.json`)
+          .then((d) => { for (const it of d.items) it.cat = l; this.wdata[l] = d.items; return true; })
+          .catch(() => { this.wloads.delete(l); return false; });
+        this.wloads.set(l, p);
+      }
+      return p;
+    })).then((ok) => ok.every(Boolean));
+  }
 
   /** What the tests read. */
   get info() {
@@ -192,12 +223,13 @@ export class FillMap implements HostGame {
       cur: s.cur ? { id: s.cur.id, ids: s.cur.ids ?? null, lang: s.cur.lang ?? null, misses: s.cur.misses, clues: s.cur.clues.map((c) => c.en) } : null,
       ans: s.ans ? { ...s.ans } : null, got: Object.fromEntries(s.got), stats: { ...s.stats, shown: [...s.stats.shown] }, note: s.note,
       pack: s.pk ? { pack: s.pk.live.id, set: s.pk.set.id, target: s.cur?.t?.key ?? null } : null,
+      item: s.cur?.w ? { id: s.cur.w.id, cat: s.cur.w.cat ?? null, r: s.cur.w.r, name: s.cur.w.n.en } : null,
     };
   }
 
   // ---- Starting and stopping
   /** Fills a scope (the one in the settings unless given); `retry` asks again the ones shown after three misses. */
-  async start(o: { cat?: FillCat; scope?: string; theme?: Theme; retry?: boolean; daily?: boolean } = {}) {
+  async start(o: { cat?: AnyCat; scope?: string; theme?: Theme; retry?: boolean; daily?: boolean } = {}) {
     if (!(await this.load())) { this.shell.toast(L('Fill the map needs its data; check your connection.', 'Llena el mapa necesita sus datos; revisa tu conexión.')); return; }
     this.refreshUnits();
     const st = fillState(), set = st.settings;
@@ -209,6 +241,7 @@ export class FillMap implements HostGame {
       if (!pick) return;
       ({ cat, scope } = pick);
     } else { set.cat = cat; set.scope = scope; set.theme = theme; saveFill(); }
+    if (isWKey(cat) && !(await this.loadWhere(splitW(cat).cat))) { this.shell.toast(L('Fill the map needs its data; check your connection.', 'Llena el mapa necesita sus datos; revisa tu conexión.')); return; }
     const ids = this.scopeIds(cat, scope);
     const r = rng(day ? hash(`fill:${day}:order`) : (Date.now() ^ Math.floor(Math.random() * 1e9)) >>> 0);
     const map = this.map(cat);
@@ -218,7 +251,7 @@ export class FillMap implements HostGame {
     const r0 = this.app.renderer;
     if (this.regionsLabels == null) { this.regionsLabels = r0.regionLabels; r0.regionLabels = false; }
     this.s = {
-      cat, scope, theme, daily: day, ids, queue: order(cat, todo, this.unitBy, r), i: 0, got: new Map(),
+      cat, scope, theme, daily: day, ids, queue: isWKey(cat) ? shuffle(todo, r) : order(cat, todo, this.unitBy, r), i: 0, got: new Map(),
       cur: null, ans: null, flash: null, note: '', stats: { stars: 0, firsts: 0, asked: 0, shown: [] },
       done: false, fold: false, timer: 0, r, again: new Set(o.retry && !day ? todo : []), pk: null,
     };
@@ -278,7 +311,7 @@ export class FillMap implements HostGame {
   private keep() {
     const s = this.s;
     if (!s?.daily || s.done) return;
-    saveRun('fill', s.daily, { scope: s.scope, cat: s.cat, got: [...s.got], stats: s.stats, i: s.i, cur: s.ans ? null : s.cur?.id ?? null, misses: s.ans ? 0 : s.cur?.misses ?? 0 } satisfies FillRun);
+    saveRun('fill', s.daily, { scope: s.scope, cat: s.cat as FillCat, got: [...s.got], stats: s.stats, i: s.i, cur: s.ans ? null : s.cur?.id ?? null, misses: s.ans ? 0 : s.cur?.misses ?? 0 } satisfies FillRun);
   }
 
   async stop() {
@@ -336,6 +369,8 @@ export class FillMap implements HostGame {
       if (s.i >= s.queue.length) { this.finish(); return; }
       const id = s.queue[s.i];
       s.cur = { id, misses: 0, clues: s.cat === 'clues' ? ladder(this.clues[id] ?? [], s.theme, s.r) : [] };
+      // Where is it from?: the thing from this country asked (in Hard, one of its less known at random).
+      if (isWKey(s.cat)) s.cur.w = pickItem(this.wdata, s.cat, id, s.r) ?? undefined;
     }
     s.stats.asked++;
     this.render();
@@ -410,7 +445,7 @@ export class FillMap implements HostGame {
     if (stars > 0) s.flash = null;
     saveFill();
     const badges = this.feats(s.cat);
-    void this.mw.external(DECK_OF[s.cat] ?? null, id, first).then((b) => this.toastBadges([...badges, ...b]));
+    void this.mw.external(isWKey(s.cat) ? null : DECK_OF[s.cat] ?? null, id, first).then((b) => this.toastBadges([...badges, ...b]));
     if (s.cat !== 'languages') s.i++;
     this.keep();
     this.schedule(stars > 0 ? 1300 : 3200);
@@ -440,7 +475,7 @@ export class FillMap implements HostGame {
   private toastBadges(b: Badge[]) { if (b.length) this.shell.toast(`${b[0].icon} ${L('New badge', 'Nueva insignia')}: ${tx(b[0])}`, 4000); }
 
   /** A continent, the world, a perfect continent, every category: the badges. */
-  private feats(cat: FillCat): Badge[] {
+  private feats(cat: AnyCat): Badge[] {
     const got: Badge[] = [];
     const map = this.map(cat);
     const all = this.eligible(cat);
@@ -471,7 +506,7 @@ export class FillMap implements HostGame {
     if (s.daily) {
       const st = fillState();
       if (!st.dailies[s.daily]) {
-        st.dailies[s.daily] = { s: s.stats.stars, n: s.ids.length * 3, m: s.ids.map((id) => String(s.got.get(id) ?? 0)).join(''), scope: s.scope, cat: s.cat };
+        st.dailies[s.daily] = { s: s.stats.stars, n: s.ids.length * 3, m: s.ids.map((id) => String(s.got.get(id) ?? 0)).join(''), scope: s.scope, cat: s.cat as FillCat };
         saveFill();
       }
     }
@@ -487,7 +522,7 @@ export class FillMap implements HostGame {
     clear(card);
     if (!s) return;
     const title = s.pk ? `${s.pk.set.icon ?? s.pk.live.pack.icon ?? '🧩'} ${ptx(s.pk.set.name)}`
-      : `${s.daily ? '🗓️' : CAT_TEXT[s.cat].icon} ${s.daily ? L('Region of the day', 'Región del día') : this.catName(s.cat)} · ${this.scopeName(s.scope)}`;
+      : `${s.daily ? '🗓️' : this.catIcon(s.cat)} ${s.daily ? L('Region of the day', 'Región del día') : this.catName(s.cat)} · ${this.scopeName(s.scope)}`;
     const head = this.host.head(title, { fold: s.fold, onFold: () => { s.fold = !s.fold; this.render(); }, onClose: () => void this.stop() });
     if (s.pk) head.querySelector('strong')?.append(' ', customTag(ptx(s.pk.live.pack.name)));
     card.append(head);
@@ -499,6 +534,7 @@ export class FillMap implements HostGame {
     if (s.fold) return;
     if (s.cat === 'flags') card.append(h('img', { class: 'quiz-flag fill-flag', src: this.flag(cur.id), alt: L('A flag', 'Una bandera') }));
     if (cur.t) this.packMedia(cur.t, !!s.ans);
+    if (cur.w) this.whereMedia(cur.w, cur.misses, !!s.ans);
     if (s.cat === 'clues') {
       const shown = s.ans ? cur.clues : cur.clues.slice(0, Math.min(cur.clues.length, cur.misses + 1));
       card.append(h('ul', { class: 'fill-clues', 'data-fill': 'clues' }, ...shown.map((c) => h('li', null, `${c.i} ${this.clueText(c)}`))));
@@ -515,6 +551,7 @@ export class FillMap implements HostGame {
       }
       const note = ptx(cur.t?.note);
       if (note) card.append(h('div', { class: 'mw-note', 'data-fill': 'note' }, `ℹ️ ${note}`));
+      if (cur.w) for (const x of whereAfter(cur.w)) card.append(h('div', { class: 'mw-note', 'data-fill': 'note' }, `ℹ️ ${x}`));
       const next = h('button', { type: 'button', class: 'pill sm primary', 'data-fill': 'next' }, L('Next', 'Siguiente'), icon(ChevronRight, 15));
       next.addEventListener('click', () => this.next());
       card.append(h('div', { class: 'hop-actions' }, next));
@@ -554,6 +591,38 @@ export class FillMap implements HostGame {
     if (shown.length) card.append(h('ul', { class: 'fill-clues', 'data-fill': 'clues' }, ...shown.map((c) => h('li', null, `🔎 ${ptx(c)}`))));
   }
 
+  /** Where is it from?: the thing asked — its picture (a breed's, a portrait, a painting, a building), its name and
+   *  kind, its clue after the first miss (all of it once answered) and the picture's credit once answered. */
+  private whereMedia(it: WItem, misses: number, answered: boolean) {
+    const card = this.host.card;
+    const file = it.cat === 'people' ? null : it.i ?? null;
+    if (file || (it.cat === 'people' && it.q)) {
+      const img = h('img', { class: 'mw-photo where-photo', alt: whereName(it), loading: 'eager', 'data-fill': 'photo' }) as HTMLImageElement;
+      img.addEventListener('error', () => img.classList.add('mw-photo-none'));
+      const fig = h('figure', { class: 'mw-photo-fig' }, img);
+      card.append(fig);
+      const shown = (f: string | null) => {
+        if (!f || !answered) return;
+        const cap = h('figcaption', { class: 'mw-credit' }, h('a', { href: commonsPage(f), target: '_blank', rel: 'noopener' }, L('Picture: Wikimedia Commons', 'Imagen: Wikimedia Commons')));
+        fig.append(cap);
+        void commonsCredit(f).then((c) => { if (c) cap.firstElementChild!.textContent = `${c.author ? `${c.author} · ` : ''}${c.licence} · Wikimedia Commons`; });
+      };
+      if (file) { img.src = commons(file, 480); shown(file); }
+      else void portrait(it.q!, 480).then((u) => {
+        if (!u) { fig.remove(); return; }
+        img.src = u;
+        void portraitFile(it.q!).then(shown);
+      });
+    }
+    const kind = kindName(it);
+    card.append(h('div', { class: 'where-item', 'data-fill': 'item' },
+      h('span', { class: 'where-icon', 'aria-hidden': 'true' }, kindIcon(it)),
+      h('span', { class: 'where-text' }, h('strong', { class: 'where-name' }, whereName(it)), kind ? h('span', { class: 'where-kind' }, kind) : null)));
+    const clues = whereClues(it);
+    const show = answered ? clues : misses >= 1 ? clues : [];
+    if (show.length) card.append(h('ul', { class: 'fill-clues', 'data-fill': 'clues' }, ...show.map((c) => h('li', null, `🔎 ${c}`))));
+  }
+
   private status(): string {
     const s = this.s!;
     if (s.pk) { const x = packTally(s.pk); return `${Lc('an add-on’s Fill the map set: how many of its questions are answered', 'Found', 'Encontrados')} ${x.n}/${x.total} · ★ ${x.stars}/${x.total * 3}`; }
@@ -567,6 +636,7 @@ export class FillMap implements HostGame {
   private prompt(cur: Cur): string {
     const s = this.s!, n = this.name(cur.id);
     if (s.pk && cur.t) { const name = ptx(cur.t.name); return s.pk.set.prompt ? pfill(s.pk.set.prompt, { name }) : L('Where is {0}?', '¿Dónde está {0}?', name); }
+    if (isWKey(s.cat)) return cur.w?.cat ? wherePrompt(cur.w.cat) : '';
     switch (s.cat) {
       case 'countries': return L('Tap {0}', 'Toca {0}', n);
       case 'capitals': { const c = this.deck.get(cur.id)!.cap!; return L('Tap the country whose capital is {0}', 'Toca el país cuya capital es {0}', tx(c)); }
@@ -586,6 +656,8 @@ export class FillMap implements HostGame {
     if (!cur.misses) return '';
     // An add-on's clue for this miss is the hint (and the circle after two); without one, the app's own hints.
     if (s.cat === 'clues' || (cur.t && cur.t.clues.length >= cur.misses)) return cur.misses >= 2 ? L('Look inside the circle.', 'Mira dentro del círculo.') : '';
+    // Where is it from?: its clue (who made it, when) is the first hint when it has one.
+    if (cur.w && cur.misses === 1 && whereClues(cur.w).length) return '';
     if (cur.misses >= 2) return L('It is inside the circle.', 'Está dentro del círculo.');
     if (s.cat === 'languages') { const u = this.unitBy.get(cur.id); return u ? L('One of them is in {0}.', 'Uno de ellos está en {0}.', t(`cont.${continentOf(u)}`)) : ''; }
     const all = (this.deck.get(cur.id)?.land ?? []).filter((x) => this.app.data.meta[x])
@@ -738,6 +810,8 @@ export class FillMap implements HostGame {
     if (!(await this.load())) { this.shell.toast(L('Fill the map needs its data; check your connection.', 'Llena el mapa necesita sus datos; revisa tu conexión.')); return; }
     this.refreshUnits();
     if (fillState().settings.mode === 'states') await this.states.prepare(fillState().settings.a3);
+    const sc = fillState().settings.cat;
+    if (isWKey(sc)) await this.loadWhere(splitW(sc).cat);
     const root = h('div', { class: 'fill-panel' });
     const draw = () => { clear(root); root.append(...this.panel(draw)); };
     draw();
@@ -746,7 +820,7 @@ export class FillMap implements HostGame {
   }
 
   /** How full a set of countries is in a category: filled, stars, right first time. */
-  private tally(cat: FillCat, ids: string[]) {
+  private tally(cat: AnyCat, ids: string[]) {
     const map = this.map(cat);
     let n = 0, stars = 0, three = 0, zero = 0;
     for (const id of ids) { const v = map[id]; if (v == null) continue; n++; stars += v; if (v === 3) three++; if (v === 0) zero++; }
@@ -797,6 +871,7 @@ export class FillMap implements HostGame {
       }
       out.push(th);
     }
+    out.push(...this.wherePanel(redraw));
     // The world, then each continent with its regions: tap one to fill it.
     const world = this.tally(cat, this.scopeIds(cat, 'world'));
     const first = world.n ? Math.round((100 * world.three) / world.n) : 0;
@@ -833,6 +908,39 @@ export class FillMap implements HostGame {
     out.push(h('div', { class: 'hop-actions mw-foot' }, share, reset, ...(this.openMaster ? [mw] : [])),
       h('p', { class: 'tool-hint' }, L('Each country you find is painted in with its name: right at the first try ★★★, the second ★★, the third ★; after three misses it is shown in orange. Every answer counts toward Master the world\'s daily goal.', 'Cada país que encuentras se colorea con su nombre: a la primera ★★★, a la segunda ★★, a la tercera ★; tras tres fallos se muestra en naranja. Cada respuesta cuenta para la meta diaria de Domina el mundo.')));
     return out;
+  }
+
+  /** Where is it from? (v0.86.0): its categories, and Easy or Hard for the one chosen. */
+  private wherePanel(redraw: () => void): HTMLElement[] {
+    const set = fillState().settings, cur = isWKey(set.cat) ? splitW(set.cat) : null;
+    const chips = h('div', { class: 'chip-row', 'data-fill': 'where' });
+    for (const c of WCATS) {
+      const b = h('button', { type: 'button', class: `chip${cur?.cat === c ? ' on' : ''}`, 'data-where': c }, `${WCAT_TEXT[c].icon} ${WCAT_TEXT[c].name()}`);
+      b.addEventListener('click', () => {
+        set.cat = `${c}:${set.wlevel ?? 'easy'}` as WKey; saveFill();
+        void this.loadWhere(c).then((ok) => { if (!ok) this.shell.toast(L('Fill the map needs its data; check your connection.', 'Llena el mapa necesita sus datos; revisa tu conexión.')); redraw(); });
+      });
+      chips.append(b);
+    }
+    const out: HTMLElement[] = [h('h3', { class: 'sec-title' }, L('Where is it from?', '¿De dónde es?')),
+      h('p', { class: 'tool-hint' }, L('Breeds, paintings, books, music, famous people, inventions, buildings and dishes: tap the country each one comes from.', 'Razas, pinturas, libros, música, personas famosas, inventos, edificios y platos: toca el país de donde viene cada uno.')), chips];
+    if (cur) {
+      const lv = segmented<WLevel>(cur.level, WLEVELS.map((l) => ({ value: l, label: levelName(l) })), (v) => {
+        set.wlevel = v; set.cat = `${cur.cat}:${v}` as WKey; saveFill(); redraw();
+      });
+      lv.dataset.fill = 'level';
+      out.push(lv, h('p', { class: 'tool-hint', 'data-fill': 'level-desc' }, levelDesc(cur.level)));
+    }
+    return out;
+  }
+
+  /** Opens the panel at Where is it from? (the Map games list has it as a game of its own). */
+  async openWhere() {
+    const set = fillState().settings;
+    if (!isWKey(set.cat)) { set.cat = `mixed:${set.wlevel ?? 'easy'}` as WKey; saveFill(); }
+    set.mode = 'world';
+    await this.openPanel();
+    this.panelOn?.root.querySelector('[data-fill="where"]')?.scrollIntoView({ block: 'start' });
   }
 
   /** The add-ons' sets (v0.58.0): each pack's in a group of its own (v0.63.0), each set with how far it is. */
@@ -890,13 +998,14 @@ export class FillMap implements HostGame {
   ready() { return this.load(); }
 
   // ---- Sharing: a picture of the map
-  async share(cat: FillCat) {
+  async share(cat: AnyCat) {
     await this.load();
     this.refreshUnits();
+    if (isWKey(cat)) await this.loadWhere(splitW(cat).cat);
     const ids = this.scopeIds(cat, 'world');
     const x = this.tally(cat, ids);
     const first = x.n ? Math.round((100 * x.three) / x.n) : 0;
-    const text = `🖍️ ${L('Fill the map', 'Llena el mapa')} · ${CAT_TEXT[cat].icon} ${this.catName(cat)}: ${x.n}/${x.total} · ★ ${x.stars} · ${L('{0}% first time', '{0} % a la primera', first)}\n${location.origin}${location.pathname}`;
+    const text = `🖍️ ${L('Fill the map', 'Llena el mapa')} · ${this.catIcon(cat)} ${this.catName(cat)}: ${x.n}/${x.total} · ★ ${x.stars} · ${L('{0}% first time', '{0} % a la primera', first)}\n${location.origin}${location.pathname}`;
     const blob = await this.picture(cat, x, first).catch(() => null);
     const file = blob ? new File([blob], 'fill-the-map.png', { type: 'image/png' }) : null;
     try { if (file && navigator.canShare?.({ files: [file] })) { await navigator.share({ files: [file], text }); return; } } catch (e) { if ((e as Error).name === 'AbortError') return; }
@@ -916,7 +1025,7 @@ export class FillMap implements HostGame {
     await shareText(this.shell, text);
   }
 
-  private async picture(cat: FillCat, x: { n: number; total: number; stars: number }, first: number): Promise<Blob | null> {
+  private async picture(cat: AnyCat, x: { n: number; total: number; stars: number }, first: number): Promise<Blob | null> {
     const map = this.map(cat);
     const colour = (v: number | undefined, inPlay: boolean) => (!inPlay ? '#26303d' : v == null ? '#4a5262' : v === 3 ? '#27ae60' : v === 0 ? '#f2994a' : '#8fd19e');
     const playing = new Set(this.scopeIds(cat, 'world'));

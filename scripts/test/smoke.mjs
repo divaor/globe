@@ -2283,7 +2283,7 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
   await page.evaluate(() => window.atlas.play.openMenu());
   await page.waitForSelector('[data-daily]', { timeout: 15000 }).catch(() => {});
   const panel = await page.evaluate(() => ({ daily: [...document.querySelectorAll('[data-daily]')].map((b) => b.dataset.daily), games: [...document.querySelectorAll('[data-game-open]')].map((b) => b.dataset.gameOpen), head: [...document.querySelectorAll('.sheet .sec-title')].map((x) => x.textContent).join(' | ') }));
-  check(panel.daily.length === 13 && panel.games.join() === 'hop,pin,hilo,tour,names,chain,outline,museum,climate,explorer,sunrise,lives,when,fill,onmap' && /Today · 0\/13/.test(panel.head) && /Games · 15/.test(panel.head), `Map games: ${panel.head}; ${panel.games.join(', ')}`);
+  check(panel.daily.length === 13 && panel.games.join() === 'hop,pin,hilo,tour,names,chain,outline,museum,climate,explorer,sunrise,lives,when,fill,where,onmap' && /Today · 0\/13/.test(panel.head) && /Games · 16/.test(panel.head), `Map games: ${panel.head}; ${panel.games.join(', ')}`);
 
   // Pin it: its own panel, then a real tap and four pins on the spot.
   await page.click('[data-game-open="pin"]');
@@ -2310,7 +2310,7 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
   }
   await page.evaluate(() => window.atlas.play.pin.next());
   const pd = await info('pin');
-  check(pinPanel.packs === 12 && pinPanel.back && !pinMap.names && pinMap.game && pinMap.card && tapped.pin && r1.results?.[0]?.km < 400 && /\d+ km/.test(pinCard) && pd.done && pd.done.score > 20000 && pd.done.stars === 3 && pd.done.badges.includes('play-sharp'),
+  check(pinPanel.packs === 16 && pinPanel.back && !pinMap.names && pinMap.game && pinMap.card && tapped.pin && r1.results?.[0]?.km < 400 && /\d+ km/.test(pinCard) && pd.done && pd.done.score > 20000 && pd.done.stars === 3 && pd.done.badges.includes('play-sharp'),
     `Pin it: ${pinPanel.packs} packs; names hidden; a tap on ${p0.place[0]} lands ${Math.round(r1.results?.[0]?.km)} km off; five rounds ${pd.done?.score} ${'★'.repeat(pd.done?.stars ?? 0)}; badges ${pd.done?.badges.join(', ')}`);
   await page.evaluate(() => window.atlas.play.pin.start({ pack: 'heritage', hard: true }));
   await page.waitForTimeout(600);
@@ -2461,7 +2461,7 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
   await page.evaluate(() => window.atlas.play.openMenu());
   await page.waitForTimeout(500);
   const esPanel = await page.evaluate(() => ({ title: document.querySelector('.sheet .sheet-title, .sheet h2')?.textContent ?? '', games: [...document.querySelectorAll('[data-game-open] .mode-title')].map((x) => x.textContent) }));
-  check(/Juegos en el mapa/.test(esPanel.title) && esPanel.games.join() === 'Salto de fronteras,Pon el pin,Más o menos,Gran vuelta,Nómbralos todos,Cadena de fronteras,Silueta,De museo en museo,Detective del clima,Bitácora del explorador,Carrera del amanecer,¿De quién es esta vida?,Adivina la fecha,Llena el mapa,Ponlo en el mapa', `en español: ${esPanel.games.join(', ')}`);
+  check(/Juegos en el mapa/.test(esPanel.title) && esPanel.games.join() === 'Salto de fronteras,Pon el pin,Más o menos,Gran vuelta,Nómbralos todos,Cadena de fronteras,Silueta,De museo en museo,Detective del clima,Bitácora del explorador,Carrera del amanecer,¿De quién es esta vida?,Adivina la fecha,Llena el mapa,¿De dónde es?,Ponlo en el mapa', `en español: ${esPanel.games.join(', ')}`);
   await page.evaluate(() => window.atlas.app.setLang('en'));
   await page.evaluate(() => window.atlas.shell.sheet.close());
 
@@ -5423,7 +5423,7 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
 // country of the day), the Daily
 // challenge, Master the world's goal, Fill the map's region of the day, Put it on the map's puzzle of the day, the 12
 // map games' puzzles as tiles, On this day. A map game's puzzle played from its tile and the region of the day filled
-// from its line are marked done; Share my day puts them in one message. The Map games panel lists all 14 games. In
+// from its line are marked done; Share my day puts them in one message. The Map games panel lists all 16 games. In
 // Spanish.
 {
   const { page, errors, ctx } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=20,30,1.4&lang=en');
@@ -5486,11 +5486,11 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
   await page.tap('[data-today="progress"]');
   await page.waitForTimeout(800);
   const prog = await F(() => window.atlas.shell.sheet.isOpen('progress'));
-  // The Map games panel: all 14 games.
+  // The Map games panel: all 16 games.
   await F(() => window.atlas.play.openMenu());
   await page.waitForTimeout(1500);
   const games = await F(() => [...document.querySelectorAll('[data-game-open]')].map((x) => x.dataset.gameOpen));
-  check(otd && prog && games.length === 15 && games.includes('fill') && games.includes('onmap'), `On this day and Your progress open from Today; the Map games panel lists all ${games.length} games (with Fill the map and Put it on the map)`);
+  check(otd && prog && games.length === 16 && games.includes('fill') && games.includes('where') && games.includes('onmap'), `On this day and Your progress open from Today; the Map games panel lists all ${games.length} games (with Fill the map and Put it on the map)`);
   check(!errors.length, `no page errors in Today's checks${errors.length ? ': ' + errors.join(' | ') : ''}`);
   // In Spanish.
   await page.goto(url + '?r=40#p=globe&l=political&lang=es', { waitUntil: 'networkidle', timeout: 45000 }).catch(() => {});
@@ -10955,6 +10955,86 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   check(hits.includes('Pompeii in 3D'), `the search finds it: ${hits.join(', ')}`);
   check(errors.length === 0, `no console errors (${errors.slice(0, 3).join(' | ')})`);
   await page.context().close();
+}
+
+// 93. Where is it from? (v0.86.0), on a phone. The Map games list has it as a game of its own: it opens Fill the map at
+// its nine categories, A bit of everything in Easy. Each category's map holds only the countries that have one. Animal
+// breeds in Central America: Mexico's best known is the Chihuahua, with its picture and its kind; a miss gives the
+// neighbours, the right answer its stars (kept in the map of its own), what the breed is for and the picture's credit.
+// Famous people in Hard: someone less known than Germany's best known; the years after a miss, where they were born once
+// answered. The pictures (Wikimedia Commons, and Wikidata for the portraits) are stand-ins here. In Spanish.
+{
+  const { page, errors, ctx } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=20,30,1.4&lang=en');
+  const pic = Buffer.from('/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/wAALCAABAAEBAREA/8QAFAABAAAAAAAAAAAAAAAAAAAACf/EABQQAQAAAAAAAAAAAAAAAAAAAAD/2gAIAQEAAD8AKp//2Q==', 'base64');
+  await ctx.route(/^https:\/\/commons\.wikimedia\.org\/w\/api\.php/, (r) => r.fulfill({ status: 200, contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: '{}' }));
+  await ctx.route(/^https:\/\/(upload|commons)\.wikimedia\.org\/(?!w\/api)/, (r) => r.fulfill({ status: 200, body: pic, contentType: 'image/jpeg' }));
+  await ctx.route(/^https:\/\/www\.wikidata\.org\//, (r) => r.fulfill({ status: 200, contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: JSON.stringify({ claims: { P18: [{ mainsnak: { datavalue: { value: 'Stand-in.jpg' } } }] } }) }));
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const info = () => F(() => window.atlas.fill.info);
+  const text = (sel) => F((sel) => document.querySelector(sel)?.textContent ?? '', sel);
+  await F(() => window.atlas.play.openMenu());
+  await page.waitForTimeout(1200);
+  const tile = await text('[data-game-open="where"]');
+  await page.tap('[data-game-open="where"]');
+  await page.waitForTimeout(1800);
+  const panel = await F(() => ({ chips: [...document.querySelectorAll('[data-fill="where"] [data-where]')].map((b) => b.dataset.where).join(), on: document.querySelector('[data-fill="where"] .chip.on')?.dataset.where, level: [...document.querySelectorAll('[data-fill="level"] .seg-btn')].map((b) => b.textContent + (b.classList.contains('on') ? '*' : '')).join('/'), desc: document.querySelector('[data-fill="level-desc"]')?.textContent ?? '' }));
+  check(/Where is it from\?/.test(tile) && panel.chips === 'breeds,art,books,music,people,inventions,buildings,dishes,mixed' && panel.on === 'mixed' && panel.level === 'Easy*/Hard' && /best-known/.test(panel.desc),
+    `Where is it from? from the Map games list: ${panel.chips}, ${panel.on} on, ${panel.level} ("${panel.desc}")`);
+  // Each category's map counts its own countries, and Hard only those with something less known.
+  const counts = {};
+  for (const c of ['breeds', 'art', 'books', 'music', 'people', 'inventions', 'buildings', 'dishes', 'mixed']) {
+    await page.tap(`[data-where="${c}"]`);
+    await page.waitForTimeout(700);
+    counts[c] = +((await text('[data-fill="world"]')).match(/of (\d+)/)?.[1] ?? 0);
+  }
+  await page.tap('[data-fill="level"] .seg-btn:nth-child(2)');
+  await page.waitForTimeout(500);
+  counts.hard = +((await text('[data-fill="world"]')).match(/of (\d+)/)?.[1] ?? 0);
+  const hardDesc = await text('[data-fill="level-desc"]');
+  const lists = ['art', 'books', 'music', 'inventions', 'buildings', 'dishes'];
+  const WHERE_MIN = { art: 55, books: 110, music: 120, inventions: 50, buildings: 170, dishes: 130 };
+  check(counts.breeds >= 90 && counts.people >= 180 && lists.every((c) => counts[c] >= WHERE_MIN[c]) && counts.mixed >= Math.max(...Object.values(counts).slice(0, 8)) && counts.hard > 100 && counts.hard < counts.mixed && /less known/.test(hardDesc),
+    `countries in each map: ${Object.entries(counts).map(([k, v]) => `${k} ${v}`).join(', ')} ("${hardDesc}")`);
+  // Animal breeds in Central America, Easy: Mexico's is the Chihuahua.
+  await F(() => window.atlas.fill.start({ cat: 'breeds:easy', scope: 'r:Central America' }));
+  await page.waitForTimeout(2600);
+  let i = await info();
+  for (let k = 0; k < 12 && i.cur?.id !== 'MEX'; k++) { await F(() => { const f = window.atlas.fill; f.answer(f.info.cur.id); f.next(); }); await page.waitForTimeout(150); i = await info(); }
+  const card = await F(() => ({ prompt: document.querySelector('[data-fill="prompt"]')?.textContent ?? '', item: document.querySelector('[data-fill="item"]')?.textContent ?? '', photo: document.querySelector('[data-fill="photo"]')?.getAttribute('src') ?? '', credit: !!document.querySelector('.mw-credit') }));
+  await F((id) => window.atlas.fill.answer(id), i.ids.find((x) => x !== 'MEX'));
+  const miss = await text('[data-fill="hint"]');
+  await F(() => window.atlas.fill.answer('MEX'));
+  await page.waitForTimeout(400);
+  const after = await F(() => ({ fb: document.querySelector('[data-fill="feedback"]')?.textContent ?? '', all: document.querySelector('[data-fill="item"]')?.parentElement?.textContent ?? '', credit: document.querySelector('.mw-credit')?.textContent ?? '', map: JSON.parse(localStorage.getItem('atlas-globe:fill')).maps['breeds:easy'] }));
+  check(i.cur?.id === 'MEX' && i.item?.name === 'Chihuahua' && i.item.r === 1 && card.prompt === 'Where does this breed come from?' && /Chihuahua/.test(card.item) && /Dog breed/.test(card.item) && /Special:FilePath/.test(card.photo) && !card.credit
+    && /borders/.test(miss) && /Mexico ★★/.test(after.fb) && /Wikimedia Commons/.test(after.credit) && after.map?.MEX === 2,
+    `breeds: "${card.prompt}" ${card.item} (a picture, its credit once answered: "${after.credit}"); a miss: "${miss}"; then "${after.fb}", kept (${after.map?.MEX} stars)`);
+  // Famous people in Western Europe, Hard: Germany's is someone less known than Albert Einstein.
+  await F(() => window.atlas.fill.start({ cat: 'people:hard', scope: 'r:Western Europe' }));
+  await page.waitForTimeout(2600);
+  i = await info();
+  for (let k = 0; k < 12 && i.cur?.id !== 'DEU'; k++) { await F(() => { const f = window.atlas.fill; f.answer(f.info.cur.id); f.next(); }); await page.waitForTimeout(150); i = await info(); }
+  const pPrompt = await text('[data-fill="prompt"]');
+  const c0 = await F(() => document.querySelectorAll('[data-fill="clues"] li').length);
+  await F(() => window.atlas.fill.answer('POL'));
+  const years = await text('[data-fill="clues"]');
+  await F(() => window.atlas.fill.answer('DEU'));
+  await page.waitForTimeout(300);
+  const born = await F(() => document.querySelector('[data-fill="item"]')?.parentElement?.textContent ?? '');
+  check(i.cur?.id === 'DEU' && i.item?.cat === 'people' && i.item.r >= 2 && i.item.name !== 'Albert Einstein' && pPrompt === 'Where was this person born?' && c0 === 0 && /\d{3,4}/.test(years) && /Born in /.test(born),
+    `people, Hard: ${i.item?.name} (rank ${i.item?.r}) for Germany; "${pPrompt}", the years after a miss ("${years}"), then where they were born`);
+  // In Spanish.
+  await F(() => { window.atlas.fill.stop(); window.atlas.app.setLang('es'); });
+  await F(() => window.atlas.fill.openWhere());
+  await page.waitForTimeout(1500);
+  const es = await F(() => ({ chips: [...document.querySelectorAll('[data-fill="where"] [data-where]')].map((b) => b.textContent).join(' / '), level: [...document.querySelectorAll('[data-fill="level"] .seg-btn')].map((b) => b.textContent).join('/') }));
+  await F(() => window.atlas.fill.start({ cat: 'breeds:easy', scope: 'r:South America' }));
+  await page.waitForTimeout(1500);
+  const esQ = await text('[data-fill="prompt"]');
+  check(/Razas de animales/.test(es.chips) && /Un poco de todo/.test(es.chips) && es.level === 'Fácil/Difícil' && esQ === '¿De dónde es esta raza?', `en español: ${es.chips}; ${es.level}; "${esQ}"`);
+  await F(() => { window.atlas.fill.stop(); window.atlas.app.setLang('en'); });
+  check(!errors.length, `no page errors in Where is it from?${errors.length ? ': ' + errors.join(' | ') : ''}`);
+  await ctx.close();
 }
 
 await browser.close();

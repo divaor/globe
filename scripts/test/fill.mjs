@@ -104,5 +104,45 @@ check(JSON.stringify(d1) === JSON.stringify(d2) && ['countries', 'capitals', 'fl
   check(S.nextCountry(['MEX', 'USA', 'BRA'], 'MEX', (a3) => a3 === 'USA') === 'BRA' && S.nextCountry(['MEX', 'USA'], 'MEX', () => true) === null, 'the next country: the first after it not full; none when all are');
 }
 
+// Where is it from? (v0.86.0): the maps of each category at its two levels, and the thing asked for each country.
+{
+  const wb = await rolldown({ input: path.join(ROOT, 'src/fill/where-logic.ts'), platform: 'neutral', logLevel: 'silent' });
+  const W = await import(`data:text/javascript;base64,${Buffer.from((await wb.generate({ format: 'esm' })).output[0].code).toString('base64')}`);
+  const data = {};
+  for (const l of W.WLISTS) { data[l] = J(`public/data/fill/where-${l}.json`).items; for (const it of data[l]) it.cat = l; }
+  const ids = new Set(J('public/data/master/deck.json').countries.map((c) => c.id));
+  check(W.isWKey('books:hard') && W.isWKey('mixed:easy') && !W.isWKey('books') && !W.isWKey('countries') && !W.isWKey('books:hard:x') && W.splitW('art:easy').cat === 'art',
+    'a map of Where is it from? is a category and a level ("books:hard")');
+  let bad = [];
+  for (const l of W.WLISTS) {
+    const ranks = new Map();
+    for (const it of data[l]) {
+      if (!ids.has(it.c) || !it.n?.en || !it.n?.es || !it.k) bad.push(`${l} ${it.id}`);
+      if (!ranks.has(it.c)) ranks.set(it.c, []);
+      ranks.get(it.c).push(it.r);
+    }
+    for (const [c, rs] of ranks) if (rs.slice().sort((a, b) => a - b).some((r, i) => r !== i + 1)) bad.push(`${l} ${c} ranks ${rs}`);
+  }
+  check(!bad.length, `every thing has a country of the map, names in English and Spanish and a kind; each country's ranks are 1, 2, 3…${bad.length ? `: ${bad.slice(0, 5).join(', ')}` : ''}`);
+  const easy = (l) => new Set(W.whereIds(data, `${l}:easy`)), hard = (l) => new Set(W.whereIds(data, `${l}:hard`));
+  const sizes = W.WCATS.map((c) => `${c} ${easy(c).size}/${hard(c).size}`);
+  check(W.WCATS.every((c) => easy(c).size > 0 && [...hard(c)].every((id) => easy(c).has(id))),
+    `each map has countries, and Hard only countries Easy has (Easy/Hard: ${sizes.join(', ')})`);
+  check(easy('mixed').size >= Math.max(...W.WLISTS.map((l) => easy(l).size)) && easy('people').size >= 150,
+    `a bit of everything has every country any list has (${easy('mixed').size}); famous people almost all (${easy('people').size})`);
+  const r = F.rng(7);
+  bad = [];
+  for (const l of W.WLISTS) for (const c of easy(l)) { const it = W.pickItem(data, `${l}:easy`, c, r); if (!it || it.r !== 1 || it.c !== c || it.cat !== l) bad.push(`${l} ${c}`); }
+  for (const l of W.WLISTS) for (const c of hard(l)) { const it = W.pickItem(data, `${l}:hard`, c, r); if (!it || it.r < 2 || it.c !== c) bad.push(`${l} ${c} hard`); }
+  check(!bad.length, `Easy asks each country's best known, Hard one of its less known${bad.length ? `: ${bad.slice(0, 5).join(', ')}` : ''}`);
+  const cats = new Set(Array.from({ length: 60 }, () => W.pickItem(data, 'mixed:easy', 'FRA', r)?.cat));
+  const people = new Set(Array.from({ length: 40 }, () => W.pickItem(data, 'people:hard', 'GBR', r)?.id));
+  check(cats.size >= 4 && people.size >= 3 && W.pickItem(data, 'books:easy', 'XXX', r) === null,
+    `a bit of everything mixes the lists (France: ${[...cats].join(', ')}); Hard varies (${people.size} people for Britain); nothing for a country with none`);
+  const first = (l, c) => data[l].find((x) => x.c === c && x.r === 1)?.n.en;
+  check(first('breeds', 'MEX') === 'Chihuahua' && first('people', 'DEU') === 'Albert Einstein' && !data.people.some((x) => /Hitler|Stalin|Pol Pot/.test(x.n.en)),
+    `the best known: the Chihuahua for Mexico, Albert Einstein for Germany; no dictators or mass murderers among the people`);
+}
+
 console.log(failed ? `\n${failed} check(s) failed` : '\nfill checks passed');
 process.exit(failed ? 1 : 0);

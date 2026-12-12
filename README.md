@@ -514,7 +514,7 @@ A backup made as Atlas Globe still opens.
 - **The More menu:** Ambient mode, Your data, Settings and About sit at the top, with five groups that open in
   place, each row saying what is inside it in small type: **Explore** (Travel guide, Art and architecture, Nature,
   Inside the Earth, Into the deep, The sky above, The rocks below), **Learn** (Master the world, Quiz, Guided tours, On this day), **Play** (Map games,
-  Fill the map, Put it on the map; the Map games panel lists all 14 games), **Tools**
+  Fill the map, Put it on the map; the Map games panel lists all 16 games), **Tools**
   (Measure distance, Compare countries, True size of countries, Compare two filters) and **Save and share** (Save
   image, the 4K and phone wallpapers, Share view). A row at the top of a group (or Escape) goes back, and the menu
   scrolls on a short screen.
@@ -1231,6 +1231,17 @@ A backup made as Atlas Globe still opens.
   are Wikidata's: the item GeoNames points to, else (v0.38.1) the municipality of the same name it lies in (Londrina,
   Joinville), else a place of its name within 10 km, each only within three times GeoNames' own count (a district of
   the same name is not the town); a city with no sure count has 0 in the file, so no game says which is biggest.
+- **Where is it from?** (Play → Map games → Where is it from?, or in Fill the map's panel, v0.86.0): fill the map with
+  things that come from each country: **animal breeds** (the breed atlases' dogs, cats, horses, cattle, sheep, birds…),
+  **paintings and art**, **books**, **music** (kinds of music, dances, songs, operas, instruments), **famous people**
+  (where they were born), **inventions and discoveries**, **famous buildings**, **dishes**, or **a bit of everything**.
+  The card shows the thing asked: its picture when there is one, its name and its kind ("Dog breed", "Novel",
+  "Cathedral"). A miss brings its clues (who made it and when, what it is like, a person's years), then the neighbours
+  and the circle as in Fill the map; the answer says more about it, with the picture's credit. **Easy** asks each
+  country's best-known one; **Hard** something less known, in the countries that have one. A country with nothing in a
+  category is left out of its map (nothing is made up to fill it), and nothing whose name gives its country away is
+  asked (no German Shepherd for Germany). Each category and level keeps a map of its own, with the stars, the regions
+  and the picture to share of Fill the map.
 - **Put it on the map** (Play → Put it on the map): a Wordle-style puzzle. Six things from a country
   or a region (a river, a lake, a mountain range, a desert, a peak or volcano, a city, a heritage site or famous
   building, a national park) to put where they are: tap a name, then one of the grey places of its kind (the rivers
@@ -1790,6 +1801,22 @@ country (Who was born here?, Wikidata, CC0, with their field rather than their d
 nationality). A clue that names its country is left out. Clues for the 16 countries the data says too little about are
 written by hand in `curated-clues.json` (Vatican City, Tuvalu, Monaco, Palau…). `npm run test:fill` checks that every
 country has three clues or more, the ladders, the scopes, the orders, the next region and the region of the day.
+
+**Where is it from?** (`scripts/data/fill/build-where.mjs` builds `public/data/fill/where-<category>.json`; its
+`--check` is in `npm run check:data`). Rank 1 is a country's best known (asked in Easy), 2 and on less known (Hard).
+Breeds come from the breed atlases, by how many Wikipedias write about each, weighed by the kind of animal (a country's
+best-known dog or horse before an aquarium fish), without lost breeds, wild or feral animals, crosses (the mule) or the
+domestic form of a species (the ferret, the domestic yak); a name that points to another country (the Labrador
+Retriever, British) waits for Hard. Famous people come from Who was born here? (Wikidata, CC0): the country whose shape
+holds the birthplace today, none for a birthplace in Jerusalem, Crimea or the Golan, whose country is disputed;
+without living politicians and royals, or people known above all for atrocities, terror or dictatorship; people known
+above all for another country than their birthplace's are never its best known. Paintings and art, books, music,
+inventions, buildings and dishes are written by hand in `scripts/data/fill/where/` (each with its clues in the five
+languages and a note for after the answer) and checked by `where/check.mjs`: the fields, the ranks, the kinds, the
+languages' punctuation, and that no name, maker or clue names its country, its capital or its people in any of the
+five languages (`where/demonyms.json`). Works and buildings the art guide knows lend it their Wikimedia Commons
+picture. `where/breed-names.json` gives the breeds' names in Portuguese, French and German, and marks the ones whose
+name gives their country away. `npm run test:fill` checks the levels, a bit of everything, and the best known.
 
 **Put it on the map's places** (`scripts/data/onmap/build-onmap.mjs` builds `public/data/onmap/places.json` and
 `shapes.json`): rivers, lakes, mountain ranges, deserts and peaks from Natural Earth (public domain), the river pieces

@@ -1704,6 +1704,13 @@ button.geo-chip { cursor: pointer; }
 .fill-flag { width: 150px; height: 112px; }
 .fill-tries { font-size: var(--fs-sm); color: var(--muted); align-self: center; letter-spacing: .1em; }
 .fill-hint { margin-top: 6px; }
+/* Where is it from? (v0.86.0): the thing asked, with its kind under its name. */
+.where-item { display: flex; align-items: center; gap: 10px; margin: 8px 0 2px; padding: 8px 10px; border-radius: var(--r-md); background: var(--chip); }
+.where-icon { font-size: var(--icon-lg); line-height: 1; flex: none; }
+.where-text { display: flex; flex-direction: column; min-width: 0; }
+.where-name { font-size: var(--fs-lg); line-height: 1.25; overflow-wrap: anywhere; }
+.where-kind { font-size: var(--fs-sm); color: var(--muted); }
+.where-photo { object-fit: contain; }
 
 /* Put it on the map (v0.36.0): the six names, coloured by the last check. */
 .onmap-items { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-top: 8px; }

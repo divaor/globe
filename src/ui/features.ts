@@ -5,7 +5,7 @@ import {
   Luggage, Palette, PawPrint, Pickaxe, Waves, MonitorPlay, History, Orbit, Earth, CircleHelp, Compass, CalendarDays,
   Zap, Medal, Route, PaintBucket, MapPinned, Crosshair, Wind, Ruler, Scale, Scaling, ChartScatter, Upload, ImageDown, Monitor, Smartphone,
   Link, Settings, Info, Layers, Layers2, Globe, CalendarCheck, Telescope, GraduationCap, Gamepad2, Wrench, Share2, Bell, Sparkles,
-  Map as MapIcon, Mountain, Search, HardDriveDownload, Maximize, Landmark, Hourglass, MoonStar, Heart, Puzzle,
+  Map as MapIcon, Mountain, Search, HardDriveDownload, Maximize, Landmark, Hourglass, MoonStar, Heart, Puzzle, Shapes,
   type IconNode,
 } from 'lucide';
 import { h, icon } from './dom';
@@ -28,6 +28,8 @@ export const FEATURES: Record<string, Feature> = {
   play: { icon: Gamepad2, hue: 'play' },
   games: { icon: Route, hue: 'play' },
   fill: { icon: PaintBucket, hue: 'play' },
+  // Where is it from? (v0.86.0): Fill the map's things from each country, listed as a game of its own.
+  where: { icon: Shapes, hue: 'play' },
   onmap: { icon: MapPinned, hue: 'play' },
   // Explore
   explore: { icon: Telescope, hue: 'explore' },
