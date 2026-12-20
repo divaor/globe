@@ -335,7 +335,17 @@ town and about 20 MB to the first view instead of 15. They are not yet checked o
   frames for the people's shadows (never two on one frame); the first follows the camera every frame, as before.
   Walking 64 frames: the cascades drawn 64, 16, 8 and 4 times (turning as well: 64, 23, 15, 11). On the desktop, all
   four drawn every frame 17 to 20 ms a frame, held 12 to 15 ms; the pictures held and drawn afresh are the same.
-- Left in Look 1: the speed of this build on the phone (both tiers) and on a desktop's full tier.
+- The same phone with this build (WebGPU over the local network, the readout, 9:45):
+
+  | Tier | Walking the streets | Flying over the town | Compare, flying |
+  |---|---|---|---|
+  | Full | 59 to 65 fps, slowest 5% 18.5 to 24.0 ms | 57 to 67 fps, 24.0 to 27.4 ms | |
+  | Light | 61 fps, 17.0 ms | 92 fps, 16.8 ms | 60 fps, 16.9 ms |
+
+  Walking on the full tier went from 12 to 16 fps to about 60, and both tiers keep every frame well under 33 ms. So
+  the light tier for phones is no longer forced by speed on a phone this fast; a mid-range phone is still to be tried
+  (Look 4), and whether phones that keep up get the full tier is open (question 21).
+- Left in Look 1: a desktop's speed on the full tier.
 - The viewer's code grows from about 157 KB to 262 KB gzipped (measured once today's renderer was dropped, with the
   shade and the finish; 355 KB while it carried both), still loaded only when the view opens.
 
@@ -690,6 +700,7 @@ the House of the Faun, see the Stabian pool) are open on the tracker.
 | 18 | If the new renderer's WebGL 2 path is too slow on phones, keep today's renderer for the light tier? Answered: it isn't, on Diego's phone (60 fps; see Look 1), so both tiers use the new renderer; a mid-range phone is checked in Look 4 | Look 1 |
 | 19 | The generated files in git: each rebuild of the town adds about 20 MB to the repository's history (257 MB now). Keep them in git, move them to Git LFS, or build them during deployment? | Look 2 |
 | 20 | Where the people's animations come from: a CC0 set (such as Quaternius's), or posed in Blender on MakeHuman's game rig? | 3 |
+| 21 | Phones that keep up with the full tier (a flagship holds about 60 fps walking since the ray fix): give it to them, chosen by measured frame times, or keep every phone on the light tier? | Look 1 |
 
 ## Where the code lives
 
