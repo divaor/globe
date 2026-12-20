@@ -315,8 +315,12 @@ town and about 20 MB to the first view instead of 15. They are not yet checked o
   and the light tier: plain http offers no WebGPU): walking the crossroads 57 to 80 fps, the slowest 5% of frames 17.3
   to 19.5 ms; flying over the town 65 fps, 16.9 ms. It holds the screen's rate with room to spare. WebGPU on the same
   phone held 60 fps in the renderer test (question 18).
-- Left in Look 1: settling the tiers (whether a phone this fast can take the full tier), and a desktop's speed on the
-  full tier.
+- The full tier on the same phone (WebGPU, `?r3dtier=full`): flying over the town 52 fps (slowest 5% 25.6 ms);
+  walking, standing still 30 fps (33.7 ms), moving 12 to 16 fps (83 to 122 ms). Standing still, the shade pipeline
+  (contact shadows, glow, halo, fringe) alone takes the frame past 16.7 ms; moving, all four shadow cascades are drawn
+  again every frame. So phones keep the light tier (settled). The cascades' cost while walking will hit weaker
+  desktops and laptops too: draw the far cascades less often, or fewer of them, before Look 1 ships.
+- Left in Look 1: the full tier's cost while walking (above), and a desktop's speed on the full tier.
 - The viewer's code grows from about 157 KB to 262 KB gzipped (measured once today's renderer was dropped, with the
   shade and the finish; 355 KB while it carried both), still loaded only when the view opens.
 
