@@ -311,7 +311,12 @@ town and about 20 MB to the first view instead of 15. They are not yet checked o
   under the bar, the frames a second, the middle and the slowest 5% of the times between frames (33 ms or less holds
   30 fps), the backend (webgpu or webgl2) and the tier, written once a second from the real frame times. Nothing is
   shown or measured without it.
-- Left in Look 1: settling the tiers, and the speed check on Diego's phone (and a desktop, for the full tier).
+- The speed check on Diego's phone (2026-12-20, Adreno 840, the production build over the local network, so WebGL 2
+  and the light tier: plain http offers no WebGPU): walking the crossroads 57 to 80 fps, the slowest 5% of frames 17.3
+  to 19.5 ms; flying over the town 65 fps, 16.9 ms. It holds the screen's rate with room to spare. WebGPU on the same
+  phone held 60 fps in the renderer test (question 18).
+- Left in Look 1: settling the tiers (whether a phone this fast can take the full tier), and a desktop's speed on the
+  full tier.
 - The viewer's code grows from about 157 KB to 262 KB gzipped (measured once today's renderer was dropped, with the
   shade and the finish; 355 KB while it carried both), still loaded only when the view opens.
 
