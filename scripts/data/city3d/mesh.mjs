@@ -311,6 +311,83 @@ export function box(M, mat, layer, c, h0, w, d, h, ang, e, faces = 'all') {
   }
 }
 
+/** A paving stone (v0.87.0): an upright-sided block on the plan polygon `ring` (open: no repeated first point), its
+ * sides from h0 up to hEdge, its top domed `crown` metres higher in the middle, smooth-shaded. uvOf(x, y): its texture
+ * coordinates (default: x and y in metres). */
+export function stone(M, mat, layer, ring, h0, hEdge, crown, uvOf, e, at) {
+  const k = ring.length;
+  if (k < 3) return;
+  const b = M.buf(mat, layer, 4 * k + 1);
+  let cx = 0, cy = 0, A = 0;
+  for (let i = 0; i < k; i++) { const p = ring[i], q = ring[(i + 1) % k]; cx += p[0]; cy += p[1]; A += p[0] * q[1] - q[0] * p[1]; }
+  cx /= k; cy /= k;
+  // The dome's top: the vertices' middle, or a given point from which the whole outline is seen (a stone not convex).
+  if (at) [cx, cy] = at;
+  const uv = (x, y) => (uvOf ? uvOf(x, y) : [x - M.o[0], y - M.o[1]]);
+  const c = v3(b, cx, cy, hEdge + crown, [0, 0, 1], ...uv(cx, cy), e);
+  // The dome: z = crown * (1 - t^2) out to the edge (t = 1); a ring of vertices at t = 0.55 and at the edge.
+  const inner = [], outer = [];
+  const ri = (x, y) => Math.max(0.05, Math.hypot(x - cx, y - cy));
+  for (const [x, y] of ring) {
+    const dx = x - cx, dy = y - cy, r = ri(x, y), ux = dx / r, uy = dy / r;
+    const xi = cx + dx * 0.55, yi = cy + dy * 0.55;
+    inner.push(v3(b, xi, yi, hEdge + crown * (1 - 0.3025), norm([ux * 1.1 * crown / r, uy * 1.1 * crown / r, 1]), ...uv(xi, yi), e));
+    outer.push(v3(b, x, y, hEdge, norm([ux * 2 * crown / r, uy * 2 * crown / r, 1]), ...uv(x, y), e));
+  }
+  const up = A > 0; // counter-clockwise in plan faces up
+  const t3 = (p, q, r) => (up ? b.idx.push(p, q, r) : b.idx.push(p, r, q));
+  for (let i = 0; i < k; i++) {
+    const j = (i + 1) % k;
+    t3(c, inner[i], inner[j]);
+    t3(inner[i], outer[i], outer[j]);
+    t3(inner[i], outer[j], inner[j]);
+  }
+  // The sides, each flat.
+  for (let i = 0; i < k; i++) {
+    const p = ring[i], q = ring[(i + 1) % k];
+    const L = Math.hypot(q[0] - p[0], q[1] - p[1]);
+    if (L < 0.005) continue;
+    let n = [(q[1] - p[1]) / L, -(q[0] - p[0]) / L, 0];
+    if (!up) n = [-n[0], -n[1], 0];
+    quad(M, mat, layer, [[...p, h0], [...q, h0], [...q, hEdge], [...p, hEdge]], n, [uv(p[0], p[1]), uv(q[0], q[1]), uv(q[0], q[1]), uv(p[0], p[1])], e);
+  }
+}
+
+/** A beam (v0.87.0) from p0 to p1 (x, y, z), w wide and h deep, its four sides (no ends): poles, shafts, rails. */
+export function beam(M, mat, layer, p0, p1, w, h, e) {
+  const d = sub(p1, p0), L = Math.hypot(...d);
+  if (L < 1e-4) return;
+  const t = [d[0] / L, d[1] / L, d[2] / L];
+  // Two directions across it: one level (or x, for an upright beam), one perpendicular to both.
+  let a = Math.abs(t[2]) > 0.95 ? [1, 0, 0] : norm([-t[1], t[0], 0]);
+  const c = cross(t, a);
+  a = cross(c, t);
+  const corner = (p, sa, sc) => [p[0] + a[0] * sa * w / 2 + c[0] * sc * h / 2, p[1] + a[1] * sa * w / 2 + c[1] * sc * h / 2, p[2] + a[2] * sa * w / 2 + c[2] * sc * h / 2];
+  for (const [sa, sc, n] of [[1, 0, a], [-1, 0, a.map((v) => -v)], [0, 1, c], [0, -1, c.map((v) => -v)]]) {
+    const q1 = sa ? [sa, -1] : [-1, sc], q2 = sa ? [sa, 1] : [1, sc];
+    quad(M, mat, layer, [corner(p0, ...q1), corner(p1, ...q1), corner(p1, ...q2), corner(p0, ...q2)], n, [[0, 0], [L, 0], [L, w], [0, w]], e);
+  }
+}
+
+/** A wheel or drum (v0.87.0): a cylinder of radius r and length len about a level axis through c (x, y, z) pointing
+ * along `axis` (x, y), with both faces. */
+export function drum(M, mat, layer, c, axis, r, len, seg, e) {
+  const al = Math.hypot(axis[0], axis[1]), ax = [axis[0] / al, axis[1] / al, 0], u = [-ax[1], ax[0], 0];
+  const ring = (s) => Array.from({ length: seg }, (_, k) => {
+    const f = (k / seg) * Math.PI * 2, cf = Math.cos(f), sf = Math.sin(f);
+    return [c[0] + u[0] * cf * r + ax[0] * s * len / 2, c[1] + u[1] * cf * r + ax[1] * s * len / 2, c[2] + sf * r];
+  });
+  const A = ring(-1), B = ring(1);
+  for (let k = 0; k < seg; k++) {
+    const j = (k + 1) % seg, f = ((k + 0.5) / seg) * Math.PI * 2;
+    quad(M, mat, layer, [A[k], A[j], B[j], B[k]], [u[0] * Math.cos(f), u[1] * Math.cos(f), Math.sin(f)], [[k * 0.1, 0], [k * 0.1 + 0.1, 0], [k * 0.1 + 0.1, len], [k * 0.1, len]], e);
+    for (const [R, s] of [[A, -1], [B, 1]]) {
+      const cc = [c[0] + ax[0] * s * len / 2, c[1] + ax[1] * s * len / 2, c[2]];
+      tri(M, mat, layer, [cc, R[k], R[j]], [ax[0] * s, ax[1] * s, 0], [[0, 0], [(R[k][0] - cc[0]) + (R[k][1] - cc[1]), R[k][2] - cc[2]], [(R[j][0] - cc[0]) + (R[j][1] - cc[1]), R[j][2] - cc[2]]], e, [[ax[0] * s, ax[1] * s, 0], [ax[0] * s, ax[1] * s, 0], [ax[0] * s, ax[1] * s, 0]]);
+    }
+  }
+}
+
 /** A solid of revolution: profile [[radius, height], ...] from the bottom up, around a plan point, `seg` sides;
  * sx and sy stretch it (ellipses). */
 export function lathe(M, mat, layer, c, h0, profile, seg, e, sx = 1, sy = 1, ang = 0) {

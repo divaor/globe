@@ -10848,7 +10848,8 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
 // fountains, street shrines, painted notices, people in every street) and the first landmarks in detail: the forum's
 // porticoes belong to its card. v0.85.0: houses to walk into, their rooms loaded once the town shows (the House of the
 // Faun with its two atria; a room's card says what it was and whose), and more landmarks in detail (the Temple of
-// Isis's card tells of its purgatorium).
+// Isis's card tells of its purgatorium). v0.87.0: the facade detail and street life: the crossroads' paving laid stone
+// by stone, awnings over its shops and their goods out, and the town's woodwork (door leaves, shutters, the eaves).
 {
   const { page, errors } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=14.485,40.749,8&lang=en');
   const F = (fn, arg) => page.evaluate(fn, arg);
@@ -10911,6 +10912,13 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   });
   check(hi.inside === 'ready' && hi.houses >= 300 && hi.atria >= 2 && /^Atrium/.test(hi.room) && /Part of: House of the Faun/.test(hi.room) && /purgatorium/.test(hi.isis),
     `houses to walk into: ${hi.houses}, their insides ${hi.inside}; the House of the Faun has ${hi.atria} atria; a room's card: "${hi.room.slice(0, 60)}…"; Isis: "${(hi.isis.match(/[^.]*purgatorium[^.]*/) ?? [''])[0].trim().slice(0, 70)}…"`);
+  const fd = await F(() => {
+    // Triangles drawn in a material, in the crossroads' model (town false) or the whole town's (true).
+    const tri = (mat, town) => window.atlas.city3d.view.meshes.filter((m) => m.userData.mat === mat && m.userData.town === town).reduce((s, m) => s + (m.geometry.index?.count ?? 0) / 3, 0);
+    return { basalt: tri('basalt', false), cloth: tri('cloth', false), basket: tri('basket', false), produce: tri('produce', false), wood: tri('wood', true) };
+  });
+  check(fd.basalt > 100000 && fd.cloth > 1000 && fd.basket > 5000 && fd.produce > 5000 && fd.wood > 150000,
+    `the facade detail and street life: the crossroads' paving stones ${fd.basalt} triangles, its awnings ${fd.cloth}, baskets ${fd.basket} and what they hold ${fd.produce}; the town's woodwork ${fd.wood}`);
   await seg('Today'); await wait(800);
   const i1 = await info(), t1 = await F(() => document.querySelector('.c3d-title strong')?.textContent ?? '');
   check(i1.epoch === 'now' && /Pompeii today/.test(t1), `Today: ${i1.epoch}, "${t1}"`);

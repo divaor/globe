@@ -6,7 +6,10 @@ farming. The first city is Pompeii in AD 79. It opens from Pompeii's card in Cit
 3D") or by searching "Pompeii in 3D".
 
 This document covers every phase, the ones that shipped and the ones still planned, with what each covers, the
-decisions behind it and the questions still open. It was written on 2026-12-20, after v0.86.0.
+decisions behind it and the questions still open. It was written on 2026-12-20, after v0.86.0. The same day Diego
+set a new direction, a photoreal look like that of the 1519 Tenochtitlan project. [The photoreal look](#the-photoreal-look)
+records that decision, the look target built in Blender and the four phases (Look 1 to Look 4) that bring it into
+the app before Phase 3.
 
 ## At a glance
 
@@ -15,7 +18,12 @@ decisions behind it and the questions still open. It was written on 2026-12-20, 
 | 0. Prototype | One crossroads in detail, AD 79 and today, the real Sun, people walking, How sure | Shipped | v0.82.0, fixes in v0.82.1 |
 | 1. The whole city from the air | Every block, the wall and gates, the landmarks in simple form, a card for every building | Shipped | v0.83.0 |
 | 2. Street level | Street life, the landmarks in detail, houses to walk into | Shipped in two parts; a few items carried over | v0.84.0 and v0.85.0 |
-| 3. People and their day | Better-looking people with daily plans, animals, carts, sound, follow a person | Planned, next | |
+| Facade detail and street life | Eaves, doors, shutters, balconies, the crossroads' paving stone by stone, awnings, goods, carts; built for the look target | Shipped | v0.87.0 |
+| Look 1. The new renderer | three.js's WebGPU renderer with its WebGL 2 fallback, two quality tiers, the light and colour of the look target | Planned, next | |
+| Look 2. Real materials | Scanned CC0 textures, weathering and wear, the ruins too | Planned | |
+| Look 3. Light and air | Sky light and bounced light, clouds, haze, sunbeams, the camera's finish | Planned | |
+| Look 4. Trees and the far town | The grown trees near and far, the far blocks simplified, the whole town at speed on a phone | Planned | |
+| 3. People and their day | Better-looking people (now MakeHuman's CC0 bodies) with daily plans, animals, carts, sound, follow a person | Planned, after Look 4 | |
 | 4. Countryside and farming | Vineyards, olive groves, gardens, farm villas, the river port, the farming year | Planned | |
 | 5. Tours and finishing | Guided tours, quizzes, How sure polished, the eruption question | Planned | |
 | 6. The second city | The same tools for a new city and a new style of building | Planned | |
@@ -38,7 +46,7 @@ Phase 0, yes for the permission and no, Mundora doesn't and won't earn money or 
 | Question | Decision | Why |
 |---|---|---|
 | First city | **Pompeii in AD 79** | Its peak is a real day, and the ruins match that moment. It is small (about 66 hectares and 11,000 people), its daily life is the best recorded of any ancient town, its colours survive in the wall paintings, and it was already in the app's data. The AD 62 earthquake gives a true detail: buildings still being repaired in 79. |
-| Look | **Stylised but accurate**, a "museum model come to life" | Accurate in shape and colour, not photorealistic. It runs on phones, ages well and keeps imagined detail visibly apart from evidence. |
+| Look | **Stylised but accurate**, a "museum model come to life". Replaced on 2026-12-20 by [the photoreal look](#the-photoreal-look). | Accurate in shape and colour, not photorealistic. It runs on phones, ages well and keeps imagined detail visibly apart from evidence. |
 | Engine | **three.js, loaded only when the 3D view opens** | The app's own WebGL code (the globe, `src/ui/terrain3d.ts`) could do it, but would take months to match what three.js already does: models, animation, shadows, level of detail. Unity or Unreal web exports are tens of MB and fit badly in the web and phone apps. |
 | Permission for the best plans | **Draft letters for Diego to send** | See [Data and permission](#data-and-permission). |
 | Does the app earn money? | **No, and it never will** | No price, no ads, no in-app purchases. So material licensed for non-commercial use, such as the CyArk scan (CC BY-NC), can be used under its terms. |
@@ -55,7 +63,8 @@ These principles came with the design and still hold:
   reconstruction to show where evidence ends and hypothesis begins. It is what makes this a teaching tool rather
   than a game.
 - **Limits:** under about 30 MB for the first visit, and 30 frames a second on a mid-range phone, with the crowd
-  sized to the phone.
+  sized to the phone. Since the photoreal look they hold for each of its two tiers (see
+  [Limits and where they stand](#limits-and-where-they-stand)).
 
 ## Decisions made while building
 
@@ -66,6 +75,7 @@ These principles came with the design and still hold:
   autumn. The Sun is placed by astronomy-engine for that day, with a clock in modern and Roman hours.
 - **The people are built in code.** The design suggested CC0 character packs (Quaternius, KayKit). The figures are
   instead simple shapes made in code, drawn all at once (one instanced mesh per time) and walked by the shader.
+  The photoreal look replaces them with MakeHuman's CC0 bodies (see [Phase 3](#phase-3-people-and-their-day-planned-after-look-4)).
 - **The town comes in tiles, each with its own origin** (v0.83.0), so the far side stays steady on a phone's graphics.
 - **The crossroads keeps its own detailed model** inside the town (v0.83.0). Since v0.85.0 the town leaves the
   Stabian Baths, which lie wholly inside the crossroads, to that model, instead of drawing them twice.
@@ -76,14 +86,206 @@ These principles came with the design and still hold:
 - **Every release ships in all five languages** (English, Spanish, Portuguese, French, German), instead of leaving
   translations for Phase 5.
 
+## The photoreal look
+
+### The decision
+
+On 2026-12-20 Diego asked for "a very photorealistic setting with much more detail for the 3d past cities including
+pompeii", with the look and feel of a reconstruction of Tenochtitlan in 1519 (cdmx-eagle, a public repository). Two
+questions settled how:
+
+| Question | Decision |
+|---|---|
+| Phones | **Two tiers.** Desktops get the full look. Phones get the same textures and baked light, without the expensive screen effects. |
+| First step | **A look target in Blender first:** the town exactly as the generator builds it, rendered in Cycles with real materials, to agree on the look before the app changes. The CC0 textures and skies from Poly Haven, about 140 MB, stay in `.cache/`, out of the repository. |
+
+What changes and what stays:
+
+- **Replaced:** the stylised look ([Decisions made at the start](#decisions-made-at-the-start)) and the people built
+  in code.
+- **Still holds:** accurate before beautiful, How sure are we?, built from rules, three.js loaded only when the view
+  opens, every release in five languages, and the phone limits, now for each tier.
+- **A new risk to the teaching:** a photoreal picture looks certain even where it is imagined, and the stylised look
+  was chosen partly to keep that visible. How sure are we? now carries that alone (question 16).
+
+### What Tenochtitlan does, and what Pompeii takes from it
+
+| | Tenochtitlan 1519 | Pompeii, as planned |
+|---|---|---|
+| Engine | Its own WebGPU engine, about 280 modules; desktop Chrome only | three.js's WebGPU renderer, which falls back to WebGL 2 by itself: desktops, phones and the apps |
+| Light | Sky and bounced light worked out on the graphics card, for two settings of the Sun (low and high) | The Sun moves with the time slider, so the sky light is baked into the town and the bounced light is worked out on screen (desktops) or estimated (phones) |
+| Textures | CC0 scans | CC0 scans from Poly Haven, compressed for the graphics card (KTX2) |
+| People | MakeHuman's CC0 bodies on its game rig | The same data, copied from that repository (Phase 3) |
+| Download | About 305 MB before the first view | Under about 30 MB to the first view on both tiers; desktops stream more afterwards |
+| Method | Studies in Blender before code | The same: the look target below |
+
+### The look target in Blender
+
+Six rounds, each one judged by Diego from full renders before the next:
+
+| Round | What it added | In the app too? |
+|---|---|---|
+| Light and materials | The Sun of 15 October AD 79, a clear sky, haze in the streets and over the plain, AgX colour; plaster with weathering and splashed street dirt, tiles, basalt paving with ruts; fields on the Roman land grid and about 35,000 trees | No |
+| Facade detail | Eaves with rafters and roof-edge tiles, wooden doors, shop shutters, sills, window shutters and bars, balconies, painted notices; the crossroads' paving as about 4,500 separate stones | Yes, in the generator |
+| Street life | 31 awnings, goods on tables and in baskets, jars on the bar counters, two carts; 156 townspeople from 20 MakeHuman bodies in Roman dress | The awnings, goods and carts |
+| Refining | Garden trees and shrubs grown by script; cracks and waviness in the plaster; chips in the pavements; 32 bodies; the camera's finish (bloom, a slight colour fringe, vignette, a warm grade) | No |
+| Sky and air | Cumulus 2 to 3 km up with their shadows on the plain and Vesuvius; the Sun's disc; dust thicker near the ground; a view into the Sun at 8:45 | No |
+| The gaps | A third of the paving cells merged into longer stones; plaster knocked off low on the walls and at corners, showing the rubble; slightly uneven walls; the countryside's trees grown like the gardens'; whiter clouds | The paving |
+
+**Tried and dropped:** smoke from the bakeries (it spread over the roofs as a veil; `--smoke` brings it back), sun
+rays added after rendering (rings and a grey veil), and the walls' unevenness on the roofs (the tiles shaded in
+swirls).
+
+**Still short, and carried into the phases:** seen low, the paving still looks a little like a honeycomb; from the
+air the countryside's trees read as dark specks; the clothes are fitted shells, stiff up close; faces are dark at
+street distance; light through gaps shows only as a glow in the haze, not as separate beams; there are no animals.
+
+**The five views** are the reference every Look release is checked against, side by side with the app from the same
+camera (Look 1 adds the bookmarks). `scene.py` defines them in `VIEWS`; copies at 1280 × 720 are in
+`docs/pompeii-3d/`.
+
+| View | Where and when |
+|---|---|
+| [`street`](pompeii-3d/look-street.jpg) | Via dell'Abbondanza at eye height, west of the crossing, looking east; 9:45 |
+| [`backlit`](pompeii-3d/look-backlit.jpg) | Via Stabiana at eye height, north of the crossing, looking south-east into the Sun; 8:45 |
+| [`stabiana`](pompeii-3d/look-stabiana.jpg) | Via Stabiana at eye height, south of the crossing, looking north-west; 16:00 |
+| [`rooftops`](pompeii-3d/look-rooftops.jpg) | Over the crossroads at 24 m, looking north-west toward Vesuvius; 16:00 |
+| [`aerial`](pompeii-3d/look-aerial.jpg) | The whole town from 520 m up, Vesuvius behind; 9:45 |
+
+![Via Stabiana into the morning Sun, from the look target](pompeii-3d/look-backlit.jpg)
+
+**Rendering it again.** It needs Blender 5.2 and an NVIDIA graphics card (OptiX), the textures fetched once, and
+MakeHuman's data copied from the Tenochtitlan repository's `art/mh` into `.cache/lookdev/mh`:
+
+```
+node scripts/data/city3d/lookdev/polyhaven.mjs
+blender --background --factory-startup --python scripts/data/city3d/lookdev/scene.py -- --views street,backlit --samples 256 --save
+```
+
+`--fast` renders at half size in 10 to 20 seconds a view; full size takes 3 to 4 minutes a view on an RTX 4070 SUPER.
+`--nopeople`, `--noplants`, `--noclouds` and `--nopost` leave parts out; `--border` renders a crop.
+
+### The two tiers
+
+| | Desktops: the full look | Phones and the apps: the light look |
+|---|---|---|
+| Chosen when | WebGPU and a desktop graphics card | Everything else; a switch in the viewer overrides it |
+| Textures | 512 px first, then 1024 px, and 2048 px for plaster, paving and roofs, streamed after the first view | 512 px |
+| Sun shadows | Cascades over the whole view, with soft edges | One map around the camera, as now |
+| Sky light | Baked into the town | Baked into the town |
+| Bounced light and contact shadows | Worked out on screen (three's SSGI and GTAO) | Estimated from the sunlit ground |
+| Air | Haze thicker near the ground and glowing toward the Sun, clouds with their shadows, sunbeams | The same haze, clouds painted on the sky |
+| Finish | AgX, temporal anti-aliasing, bloom, a slight colour fringe, vignette, grade | AgX, FXAA or temporal upscaling, vignette, grade |
+| Frame rate | 60 fps at 1440p on a mid-range desktop card (to be confirmed in Look 1) | 30 fps on a mid-range phone |
+
+### Before Look 1: v0.87.0
+
+The facade detail and street life were built in the generator for the look target, so today's renderer already
+draws them. They ship on their own as v0.87.0, before Look 1 starts (question 13): about 500,000 more vertices in the
+town and about 20 MB to the first view instead of 15. They are not yet checked on a phone.
+
+### Look 1: The new renderer (planned, next)
+
+**What it covers.**
+
+- **three.js's WebGPU renderer** (`three/webgpu`, in the three.js the app already uses, r187). It draws with WebGPU
+  where the device has it and with WebGL 2 elsewhere, so one code serves both tiers.
+- **The materials in TSL,** three's shader language for that renderer, with physically based shading. The colour
+  rules, How sure, the epochs and the data of each vertex stay as they are. Today they are GLSL patched into Lambert
+  materials (`onBeforeCompile`), which the new renderer can't use; the people's and the sky's shaders move too.
+- **The look target's light and colour:** AgX, an exposure for each hour, a physical sky with the Sun's disc (three's
+  `SkyMesh`), haze thicker near the ground.
+- **Shadows over the whole view** on desktops (cascaded maps, `CSMShadowNode`) and contact shadows (`GTAONode`).
+- **The tiers,** chosen by the device, with a switch in the viewer.
+- **Bookmarks for the five views,** by a parameter in the address, so the app and the look target can be put side by
+  side.
+- **Unchanged:** Compare's split, How sure, Fly and Walk, the cards, the labels and Go to.
+
+**How.**
+
+- First a short test, before anything is moved: the crossroads alone in the new renderer, forced to WebGL 2, on
+  Diego's phone. The new renderer's WebGL 2 path can be slower than the renderer used now; if it is too slow, the
+  light tier stays on today's renderer, at the cost of keeping two sets of shaders (question 18).
+- Then the port, one material at a time, checked against today's pictures and the look target.
+- The viewer's code grows from about 157 KB to perhaps 300 KB gzipped (to be measured), still loaded only when the
+  view opens.
+
+**Done when** the five bookmarks match the look target's light, colour and shadows (the materials come in Look 2),
+Diego's phone holds 30 fps at the crossroads and over the town, and the browser checks (`scripts/test/smoke.mjs`,
+section 92) pass.
+
+### Look 2: Real materials (planned)
+
+**What it covers.**
+
+- **Texture sets from the CC0 scans** already used in the look target: four plasters, the rubble walls, tuff and
+  limestone blocks, roof tiles, the basalt paving, the pavements' crushed tile, marble, wood, terracotta, linen and
+  sacking, leather, earth and gravel, grass.
+- **Pompeii's colours stay the app's.** The scans are made neutral and tinted by the colour rules of
+  `src/city3d/materials.ts`, as in the look target, so the colours stay an argued choice and not a photograph's.
+- **Weathering and wear,** as in the look target: street dirt splashed up the walls, rain streaks under the eaves,
+  plaster knocked off low and at corners showing the rubble, cracks, polished wheel ruts, dust by the kerbs.
+- **The ruins in the same textures:** bare rubble, scraps of plaster, faded painting, grass and gravel paths.
+
+**How.**
+
+- A build script makes each scan tile, packs its maps (colour; surface relief; shade, roughness and a mask) and
+  compresses them to KTX2 (Basis Universal), as texture arrays, so that one material still draws a whole tile of the
+  town.
+- The generator gives every material texture coordinates at a real scale; some have none today.
+- Phones load the 512 px sets; desktops load them first, then the larger ones in the background. The apps carry only
+  the light tier (question 14).
+- Sizes, estimated: about 5 MB for the 512 px sets, about 20 MB more at 1024 px and about 20 MB more at 2048 px
+  (question 15).
+- It needs a KTX2 encoder. Khronos's KTX-Software (Apache 2.0) is a download that needs Diego's OK (question 17).
+
+**Done when** the materials match the look target's, close up and in the five views, and the first view stays under
+about 30 MB on both tiers.
+
+### Look 3: Light and air (planned)
+
+**What it covers.**
+
+- **Sky light baked into the town:** how much of the sky each point sees, which is what darkens the foot of a wall in
+  a narrow street. The generator works it out by casting rays from every vertex (with a ray-casting index such as
+  three-mesh-bvh, MIT), splitting large walls and streets so there are enough vertices. It doesn't depend on the
+  Sun, so it holds at every hour, on both tiers. About 2 to 3 MB.
+- **Bounced light,** sunlight thrown back off the street onto the walls in shade: worked out on screen on desktops
+  (`SSGINode`), and on phones estimated from how much of the ground in view is sunlit.
+- **Clouds** 2 to 3 km up, with their shadows crossing the plain and Vesuvius, on desktops; clouds painted on the
+  sky on phones.
+- **Haze that glows toward the Sun,** so a low Sun lights up the far end of a street, and **sunbeams** through gaps
+  (`GodraysNode`) on desktops, which the look target itself still lacks.
+- **The camera's finish** as in the look target: bloom, a slight colour fringe, vignette, a warm grade.
+
+**Done when** the backlit and street bookmarks match the look target's light and the phone still holds 30 fps.
+
+### Look 4: Trees and the far town (planned)
+
+**What it covers.**
+
+- **The grown trees and shrubs** of the look target (`plants.py`) in the gardens and the countryside, each in three
+  versions: whole near the camera, simplified in the middle distance, and a picture on a card far away. This also
+  answers the dark specks seen from the air.
+- **The far blocks simplified:** merged, with their textures baked, so the whole town draws fast from the air.
+- **A phone pass over the whole town:** frame rate, memory and heat on Diego's phone along a fixed route.
+
+**Done when** the rooftops and aerial bookmarks match the look target and Diego's phone holds 30 fps over the whole
+town.
+
 ## Limits and where they stand
 
-| Limit | Target | Now (v0.86.0) |
+| Limit | Target | Now (v0.87.0) |
 |---|---|---|
-| First visit download | Under about 30 MB | About 14.8 MB: `city.bin` 9.0 MB, `city-in.bin` 3.2 MB, `crossroads.bin` 1.9 MB, the two JSON files 0.7 MB |
+| First visit download | Under about 30 MB | About 20.3 MB: `city.bin` 12.1 MB, `city-in.bin` 3.2 MB, `crossroads.bin` 4.3 MB, the two JSON files 0.7 MB (14.8 MB in v0.86.0) |
 | The 3D viewer's code | Loaded only when the view opens | About 157 KB gzipped, three.js included |
-| Speed | 30 fps on a mid-range phone | Not measured on a real phone. Diego found Phase 1 "very smooth"; the phone checks of v0.84.0 and v0.85.0 are still open. |
+| Speed | 30 fps on a mid-range phone | Not measured on a real phone. Diego found Phase 1 "very smooth"; the phone checks of v0.84.0, v0.85.0 and v0.87.0 are still open. |
 | Offline | Saved for offline use, like the map tiles | Partly: the files are kept by the app's data cache after the first visit, but there is no way to download them ahead. |
+| Photoreal download (planned) | Under about 30 MB to the first view on both tiers; desktops then stream about 40 MB more | Not started |
+| Photoreal speed (planned) | 30 fps on a mid-range phone; 60 fps at 1440p on a mid-range desktop card | Not started |
+
+The apps carry the whole website with all of its data (`public/data`, 198 MB in all), so everything the 3D city
+adds also adds to the apps' download from the stores.
 
 ## Phase 0: Prototype (v0.82.0, v0.82.1)
 
@@ -214,11 +416,14 @@ the Large Palaestra are also in detail.
 **Still to check.** Diego's phone checks for v0.84.0 (walk the forum and the street level) and v0.85.0 (walk into
 the House of the Faun, see the Stabian pool) are open on the tracker.
 
-## Phase 3: People and their day (planned, next)
+## Phase 3: People and their day (planned, after Look 4)
 
 **What it covers.**
 
-- **Better-looking people**, the main point of Diego's Phase 0 feedback.
+- **Better-looking people**, the main point of Diego's Phase 0 feedback. With the photoreal look they are the look
+  target's (`people.py`): MakeHuman's CC0 bodies dressed by rule in tunics, the stola and palla, and the toga. In the
+  app they need levels of detail (whole near the camera, simplified further off, cards far away) and their
+  animation, baked into textures or skinned.
 - **Daily plans:** people go from home to work, the market and, in the afternoon, the baths; shops open and close
   with the time slider, and the streets empty at night.
 - **Clothing by role**, built on what exists (tunics, the stola with a mantle, the white toga, workers' short tunics,
@@ -233,9 +438,8 @@ the House of the Faun, see the Stabian pool) are open on the tracker.
 
 **Open questions.**
 
-1. **How to make the people look better:** improve the figures built in code, or use rigged CC0 characters
-   (Quaternius, KayKit) with their animations packed into a texture? The packs look better but add download and
-   code.
+1. **How to make the people look better:** answered by the photoreal look: MakeHuman's CC0 bodies, as in the look
+   target. Still open: where their animations come from (question 20), and their download size, to be measured.
 2. **Sound:** where would CC0 sounds come from, how much would they add to the download, and should they be on or
    off by default?
 3. **The people to follow:** should they be invented but typical, or tied to real people the town records, such as
@@ -253,6 +457,8 @@ the House of the Faun, see the Stabian pool) are open on the tracker.
 - **The gardens inside the walls:** garden studies (Jashemski's root casts) found that almost 10% of the town was food
   gardens and small vineyards.
 - **The farming year:** with a date slider, the grape harvest comes in autumn.
+- **The trees** arrive first, in Look 4: the look target's grown olives, stone pines, cypresses, figs and laurels.
+  This phase adds the vineyards, crops, villas and the port around them.
 
 **Open questions.**
 
@@ -322,6 +528,9 @@ the House of the Faun, see the Stabian pool) are open on the tracker.
 - **About 200 house floors with thin slivers** where the floor shape is split into triangles. Planned for Phase 3.
 - **Phone speed is unmeasured** since v0.84.0 and v0.85.0 added the street level and the houses. Diego's phone checks
   for both are open.
+- **v0.87.0's facade detail and street life aren't checked on a phone:** they add about 500,000 vertices to the town.
+- **The look target can't be rebuilt from the repository alone:** it needs the Poly Haven downloads (`polyhaven.mjs`)
+  and MakeHuman's data copied from the Tenochtitlan repository.
 - **iOS:** the v0.84.0 and v0.85.0 iOS builds were cancelled for lack of a macOS runner. In v0.86.0 the iOS build ran
   and passed, but the TestFlight upload is skipped until the App Store Connect secrets are set. This affects the whole
   app, not only the 3D city.
@@ -330,7 +539,7 @@ the House of the Faun, see the Stabian pool) are open on the tracker.
 
 | # | Question | Phase |
 |---|---|---|
-| 1 | Better people: improve the code-built figures, or use rigged CC0 characters? | 3 |
+| 1 | Better people: answered, MakeHuman's CC0 bodies from the look target (their animation is question 20) | 3 |
 | 2 | Sound: which sources, how big, on or off by default? | 3 |
 | 3 | People to follow: invented but typical, or real people the town records? | 3 |
 | 4 | How to show enslaved people truthfully and with respect | 3 |
@@ -342,12 +551,23 @@ the House of the Faun, see the Stabian pool) are open on the tracker.
 | 10 | Which second city, and the data for it | 6 |
 | 11 | Were the permission letters sent, and was there a reply? | Data |
 | 12 | Use the CyArk scan to check heights? | Data |
+| 13 | Ship the facade detail and street life before Look 1: answered, yes, as v0.87.0 in today's renderer | Before Look 1 |
+| 14 | Should the apps carry only the light tier? | Look 2 |
+| 15 | May desktops stream about 40 MB more after the first view, beyond the 30 MB limit? | Look 2 |
+| 16 | How sure are we? in a photoreal town: is the colour view enough, or should imagined parts be marked in the normal view too? | Look 1 |
+| 17 | Download Khronos's KTX-Software (Apache 2.0) to compress the textures? | Look 2 |
+| 18 | If the new renderer's WebGL 2 path is too slow on phones, keep today's renderer for the light tier? | Look 1 |
+| 19 | The generated files in git: each rebuild of the town adds about 20 MB to the repository's history (257 MB now). Keep them in git, move them to Git LFS, or build them during deployment? | Look 2 |
+| 20 | Where the people's animations come from: a CC0 set (such as Quaternius's), or posed in Blender on MakeHuman's game rig? | 3 |
 
 ## Where the code lives
 
 | Path | What |
 |---|---|
 | `scripts/data/city3d/osm.mjs`, `geom.mjs`, `mesh.mjs` | Shared: reading OpenStreetMap, 2D geometry, meshes in tiles |
+| `scripts/data/city3d/facade.mjs` | Shared: the facade detail of both builds (eaves and rafters, doors, shutters, balconies, notices) |
+| `scripts/data/city3d/lookdev/` | The look target in Blender: `scene.py` (the scene, its materials, sky and renders), `people.py`, `plants.py`, `polyhaven.mjs` (fetches the CC0 textures into `.cache/lookdev/polyhaven`) |
+| `docs/pompeii-3d/` | The look target's five views |
 | `scripts/data/city3d/pompeii/extract.mjs`, `build.mjs` | The crossroads in detail (v0.82.0) |
 | `scripts/data/city3d/pompeii/extract-city.mjs`, `build-city.mjs` | The whole town (v0.83.0 on): blocks, plots, landmarks, street level, house rooms |
 | `scripts/data/city3d/pompeii/places.json`, `town.json` | The cards' texts in five languages, and options for named houses |
@@ -369,3 +589,6 @@ the House of the Faun, see the Stabian pool) are open on the tracker.
 - [The Seville Principles](https://vwhl.luddy.indiana.edu/sevillePrinciples/index.html)
 - [GPU Gems 3: animated crowd rendering](https://developer.nvidia.com/gpugems/GPUGems3/gpugems3_ch02.html)
 - [Quaternius CC0 assets](https://quaternius.itch.io/) and [KayKit animations](https://kaylousberg.itch.io/kaykit-animations)
+- [Poly Haven's licence (CC0)](https://polyhaven.com/license), for the textures and skies of the photoreal look
+- [The MakeHuman community's licence for its assets (CC0)](https://www.makehumancommunity.org/about/license.html)
+- [KTX-Software, Khronos's tools for KTX2 textures](https://github.com/KhronosGroup/KTX-Software)
