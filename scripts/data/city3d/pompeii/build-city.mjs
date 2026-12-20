@@ -300,7 +300,36 @@ const FORUM_OPEN = (() => {
   for (let i = 1; i < fr.length; i++) { const d = Math.hypot((fr[i - 1][0] + fr[i][0]) / 2 - jc[0], (fr[i - 1][1] + fr[i][1]) / 2 - jc[1]); if (!best || d < best.d) best = { d, a: fr[i - 1], b: fr[i] }; }
   return diff([[hull([best.a, best.b, ...jup.rings[0].slice(0, -1)])]], union(facadeBuf, FORUM_MP));
 })();
+// The landmarks stop at the street fronts, as the houses do: the streets are drawn to the rules' widths, not to
+// OpenStreetMap's outlines, which reach into them by up to a few metres (the Central Baths 2 m into Via Stabiana: a
+// wall across the pavement, the floor and the yard's sand over the carriageway). The arches stand over the street,
+// and the forum's square is where the streets end. Their mapped rings (lm.rings) stay as they are: the builders that
+// square a building on them keep its size; and so does the mapped outline (lm.osmMP), which the forum's porticoes
+// stop at, so they keep out of the strips given up.
+const keepsOutline = (l) => l.kind === 'arch' || (l.kind === 'forum' && !/Triangolare/.test(l.name));
+{
+  // The cut follows the streets' buffer, which bends at every point of their lines: it is made half a metre wider
+  // and then straightened by as much, so the walls and the courts drawn in from them run straight (not a saw of short
+  // beams) and still keep out of the street. The strip it leaves is paved, with the block's other strips.
+  const cutBuf = union(...streets.map((s) => bufferLine(s.pts, s.f + 0.5)));
+  for (const l of landmarks) {
+    l.osmMP = l.mp;
+    if (keepsOutline(l) || mpArea(inter(l.mp, facadeBuf)) <= 1) continue;
+    const cut = diff(l.mp, cutBuf).filter((p) => mpArea([p]) > 10).sort((p, q) => mpArea([q]) - mpArea([p]));
+    if (!cut.length) continue;
+    l.mp = cut.map((poly) => poly.map((r) => { const t = simplifyLine(r, 0.5); return t.length >= 4 ? t : r; }));
+    if (l.court) l.court = inter(l.court, l.mp);
+  }
+}
 const landmarkMP = union(...landmarks.map((p) => p.mp), FORUM_OPEN);
+const plotMP = union(...landmarks.map((p) => p.osmMP), FORUM_OPEN);
+/** A landmark's outline drawn in by d metres, for its court: the pieces big enough to be one, the largest first. (Drawing
+ * an outline in leaves slivers at its inner corners, which would each have their colonnade.) */
+const inset = (mp, d) => grow(mp, -d).filter((p) => mpArea([p]) > 20).sort((p, q) => mpArea([q]) - mpArea([p]));
+{
+  const inStreets = landmarks.filter((l) => !keepsOutline(l) && mpArea(inter(l.mp, facadeBuf)) > 1);
+  if (inStreets.length) throw new Error(`landmarks reaching into the streets: ${inStreets.map((l) => l.name).join(', ')}`);
+}
 
 // ---- Plots: OpenStreetMap's houses and shops, then plots cut by rule along the streets -------------------------------
 const lots = []; // {mp, place?, o, f (inward), l (along), dug, eave, courts}
@@ -340,8 +369,9 @@ for (const b of blocks) {
     }
     taken = taken.length ? union(taken, mp) : mp;
   };
-  // Landmarks are made apart; they take their ground first.
-  const lm = inter(b.mp, landmarkMP);
+  // Landmarks are made apart; they take their ground first: by their mapped outlines, so the plots (and all the
+  // houses' chances after them) stay as they were; the strip a landmark gives up to the street is paved.
+  const lm = inter(b.mp, plotMP);
   if (lm.length) taken = lm;
   // OpenStreetMap's houses, shops and bars, the smallest first (a shop inside a house's outline stays a shop).
   for (const p of places.filter((q) => !LANDMARK.has(q.kind) && !['arch', 'pool', 'gate'].includes(q.kind) && overlaps(q.bb, bb)).sort((x, y) => x.area - y.area)) {
@@ -1452,7 +1482,7 @@ function roundRoom(zone, eave, e, es) {
 function thermae(lm, opens) {
   const e = [Math.floor(rand() * 255), 2, SURE.recorded, 0], es = [e[0], 2, SURE.similar, 0];
   M.at(...lm.at);
-  const C = opens.length ? union(...opens) : grow(lm.mp, -13);
+  const C = opens.length ? union(...opens) : inset(lm.mp, 13);
   if (!C.length) { hall(lm, { eave: FLOOR + 8.5 }); return; }
   // The colonnade's walk: 4 m round the yard, inside the building.
   const walk = diff(inter(grow(C, 4.2), grow(lm.mp, -0.6)), C);
@@ -1523,11 +1553,11 @@ for (const lm of landmarks.filter((l) => l.kind === 'forum')) {
   lmDone.add(lm);
   const R = mbr(lm.rings[0]);
   if (/Triangolare/.test(lm.name)) {
-    const court = grow(lm.mp, -6);
+    const court = inset(lm.mp, 6);
     if (!court.length) continue;
     porticus(lm, court, { eave: FLOOR + 5.5, courtMat: 'garden', nowCourt: 'garden', step: 3, stumps: 0.35, colR: 0.34 });
   } else {
-    const others = union(...landmarks.filter((l) => l.kind !== 'forum').map((l) => l.mp));
+    const others = union(...landmarks.filter((l) => l.kind !== 'forum').map((l) => l.osmMP));
     const walksBuf = union(...porticoWalks.map((s) => bufferLine(s.pts, s.f)));
     const jup = lmBy(/Giove/);
     const dJ = (a, b) => (jup ? Math.hypot((a[0] + b[0]) / 2 - jup.at[0], (a[1] + b[1]) / 2 - jup.at[1]) : Infinity);
@@ -1560,7 +1590,7 @@ const frontOf = (R, name) => { const k = Object.keys(FRONT).find((x) => name.inc
 for (const lm of landmarks.filter((l) => l.kind === 'temple')) {
   lmDone.add(lm);
   if (/Lari/.test(lm.name)) { // the Sanctuary of the Public Lares: an open court with a great niche, no temple
-    const court = grow(lm.mp, -2.5);
+    const court = inset(lm.mp, 2.5);
     M.at(...lm.at);
     rim(M, lm.mp, FLOOR, FLOOR + 7, 'plaster-out', 'then', [9, 0, SURE.recorded, 0], true);
     rim(M, court, FLOOR, FLOOR + 7, 'plaster-in', 'then', [9, 1, SURE.recorded, 0], false);
@@ -1593,7 +1623,7 @@ for (const lm of landmarks.filter((l) => l.kind === 'temple')) {
       continue;
     }
     // A sanctuary: a walled court with a colonnade; the temple in it, towards the back.
-    const court = grow(lm.mp, -4.5);
+    const court = inset(lm.mp, 4.5);
     const Rc = mbr(court[0]?.[0] ?? lm.rings[0]);
     const fr = frameOf(Rc, frontOf(Rc, lm.name));
     const isis = /Iside/.test(lm.name);
@@ -1918,7 +1948,7 @@ for (const lm of landmarks.filter((l) => !lmDone.has(l))) {
   } else if (lm.kind === 'public' && lm.area > 1400 && /Macellum/.test(lm.name)) {
     macellum(lm);
   } else if (lm.kind === 'public' && lm.area > 1400) {
-    const court = grow(lm.mp, -7);
+    const court = inset(lm.mp, 7);
     porticus(lm, court, { eave: FLOOR + 7, courtMat: /Macellum/.test(lm.name) ? 'slabs' : 'marble', nowCourt: 'ruinfloor', step: 3, stumps: 0.3 });
     if (/Macellum/.test(lm.name)) {
       // The round kiosk in the market's middle, with its pool for the fish.
