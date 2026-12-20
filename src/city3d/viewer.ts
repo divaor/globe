@@ -55,12 +55,12 @@ export type Epoch = 'then' | 'now' | 'compare';
 export type View = 'fly' | 'walk';
 /** three.js layers: AD 79 and today. A mesh on both is on both. */
 export const THEN = 1, NOW = 2;
-const STREET_MATS = new Set(['paving', 'sidewalk', 'kerb']);
+const STREET_MATS = new Set(['paving', 'basalt', 'sidewalk', 'kerb']);
 /** What a house shows outside: a tap on it is the house's card, not a room's (v0.85.0). */
 const OUTSIDE_MATS = new Set(['roof', 'plaster-out', 'ruin', 'ruinfloor', 'meadow', 'tree']);
 /** The kinds of the town's landmarks, drawn in simple forms (v0.83.0). */
 const LANDMARK_KINDS = new Set(['forum', 'temple', 'basilica', 'theatre', 'amphitheatre', 'baths', 'palaestra', 'public', 'water', 'arch', 'quadriporticus', 'palaestra-large', 'gate', 'tower']);
-const GROUND_MATS = new Set(['paving', 'sidewalk', 'stone', 'floor', 'ruinfloor', 'garden', 'marble', 'kerb', 'meadow', 'sand', 'slabs']);
+const GROUND_MATS = new Set(['paving', 'basalt', 'sidewalk', 'stone', 'floor', 'ruinfloor', 'garden', 'marble', 'kerb', 'meadow', 'sand', 'slabs']);
 export const t5 = (t: T5 | undefined) => (t ? t[lang() as Lang5] ?? t.en : '');
 const EYE = 1.6;
 

@@ -13,7 +13,9 @@ export const MATS = ['plaster-out', 'plaster-in', 'ruin', 'roof', 'paving', 'sid
   // v0.84.0, the street level: the notices painted on the walls.
   'notice',
   // v0.85.0, the houses to walk into: their statues' bronze.
-  'bronze'] as const;
+  'bronze',
+  // v0.87.0, the crossroads' paving laid stone by stone; street life: awnings and sacks, baskets, what they held.
+  'basalt', 'cloth', 'basket', 'produce'] as const;
 
 /** How sure we are, as colours for the "How sure are we?" view: survives, excavated and recorded, like other
  * buildings of the time, imagined. */
@@ -300,6 +302,40 @@ vec3 cityColor() {
   // Bronze (v0.85.0): the statues in the houses; dark brown, brighter where it faces the sky.
   c = mix(vec3(.3, .21, .11), vec3(.52, .38, .2), fbm(uv * 6. + seed * 3.));
   c *= .85 + .35 * smoothstep(.2, 1., vWNrm.y);
+#elif MAT == 29
+  // Paving stones (v0.87.0, the crossroads): each block of lava its own, a tone of its own; worn smooth in the middle of
+  // the street and grooved by the carts' wheels; their sides, down in the joints, dark.
+  c = vec3(.26, .27, .29) * (.78 + .44 * seed);
+  c *= .9 + .18 * fbm(xz * 3. + seed * 7.);
+  float a = abs(uv.x);
+  c = mix(c, c * 1.18 + .02, band(a, .45, 1.) * .5);
+  c = mix(c, vec3(.11, .11, .12), line(a - .72, .07) * .8 * (1. - far * .6));
+  c *= mix(.55, 1., smoothstep(.3, .8, vWNrm.y));
+#elif MAT == 30
+  // Cloth (v0.87.0): awnings of linen, plain, striped red or brown, or dyed ochre; sacks of undyed hemp.
+  int k = int(vExt.w + .5);
+  vec3 linen = vec3(.86, .82, .72);
+  float st = band(fract(uv.x / .6), 0., .3) * (1. - far);
+  c = k == 0 ? linen : k == 1 ? mix(linen, vec3(.58, .2, .13), st) : k == 2 ? vec3(.8, .6, .3) : mix(linen, vec3(.45, .32, .2), st);
+  c *= .9 + .12 * fbm(uv * 3. + seed * 5.);
+#elif MAT == 31
+  // Baskets of willow: a weave of light and dark strands.
+  float wv = step(.5, fract(uv.x * 36.)) * step(.5, fract(uv.y * 22.)) + step(fract(uv.x * 36.), .5) * step(fract(uv.y * 22.), .5);
+  c = vec3(.6, .46, .28) * (.8 + .25 * mix(.5, wv, 1. - far)) * (.9 + .2 * seed);
+#elif MAT == 32
+  // What the baskets held, heaped: apples, pomegranates, figs, onions, olives or eggs; or a loaf (6), scored into eight.
+  int k = int(vExt.w + .5);
+  vec3 b = k == 0 ? vec3(.66, .18, .08) : k == 1 ? vec3(.62, .14, .1) : k == 2 ? vec3(.3, .15, .26) : k == 3 ? vec3(.74, .52, .3) : k == 4 ? vec3(.2, .22, .12) : k == 5 ? vec3(.9, .86, .76) : vec3(.72, .46, .22);
+  if (k == 6) {
+    c = b * (.85 + .2 * fbm(xz * 20.));
+    vec2 q = uv; // around (0-1) and up (m)
+    c = mix(c, b * .55, line(fract(q.x * 8.) - .5, .03) * step(.03, q.y) * (1. - far));
+  } else {
+    vec2 v = voro(xz * 17. + seed * 7.);
+    c = b * (.75 + .45 * v.y);
+    if (k == 0) c = mix(c, vec3(.75, .55, .18), step(.6, v.y) * .7);
+    c = mix(c, b * .3, (1. - smoothstep(.02, .1, v.x)) * (1. - far));
+  }
 #endif
   if (uSure > .5) {
     int k = int(vExt.z + .5);
@@ -321,7 +357,7 @@ export const sureUniforms = {
 /** The material for one of the plan's materials in one layer ('then', 'now' or 'both'). */
 export function cityMaterial(mat: string, layer: string): THREE.MeshLambertMaterial {
   const n = Math.max(0, MATS.indexOf(mat as (typeof MATS)[number]));
-  const m = new THREE.MeshLambertMaterial({ color: 0xffffff, side: mat === 'jar' || mat === 'water' ? THREE.DoubleSide : THREE.FrontSide });
+  const m = new THREE.MeshLambertMaterial({ color: 0xffffff, side: mat === 'jar' || mat === 'water' || mat === 'cloth' ? THREE.DoubleSide : THREE.FrontSide });
   m.defines = { MAT: n, ...(layer === 'now' ? { NOW: 1 } : {}) };
   m.onBeforeCompile = (sh) => {
     sh.uniforms.uSure = sureUniforms.uSure;

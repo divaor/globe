@@ -19,6 +19,7 @@ import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { gzipSync } from 'node:zlib';
 import { union, diff, inter, square, bufferLine, grow, mpArea, ringArea, inMP, inPoly, inRing, segDist, edges, SegIndex, clipLine, len, rng, hash, noise1 } from '../geom.mjs';
 import { Meshes, wall, roof, roofField, floor, rim, box, lathe, quad, tri, pack } from '../mesh.mjs';
+import { frontFrame, fillOpenings, eaves, balcony as drawBalcony, notice } from '../facade.mjs';
 
 const SRC = 'scripts/data/city3d/pompeii';
 const OUT = 'public/data/city3d/pompeii';
@@ -255,6 +256,9 @@ const centroid = (r) => { let x = 0, y = 0, a = 0; for (let i = 1; i < r.length;
 const FLOOR = 0.3;
 const EAVE1 = FLOOR + 4.5, EAVE2 = FLOOR + 6.9; // one storey, two storeys (as at the crossroads)
 const SLOPE = 0.3;
+// The roofs' overhang past the walls' middle lines (v0.87.0: 0.6, from 0.35, so the eaves over the street read as eaves),
+// and whether every street's fronts get the solid boards, leaves, shutters and rafters (false: the main streets only).
+const OVER = 0.6, FULL_FRONTS = false;
 
 // ---- Places: OpenStreetMap's outlines --------------------------------------------------------------------------------
 const LANDMARK = new Set(['amphitheatre', 'theatre', 'quadriporticus', 'temple', 'basilica', 'forum', 'baths', 'palaestra', 'public', 'water']);
@@ -917,10 +921,7 @@ function frontage(lot, kind, a, b, L, d, n, leftIn, mats, faces, e) {
     // A painted notice on a bare stretch.
     if (use === 'blank' && w > 2.2 && rand() < (main ? 0.5 : lane ? 0.08 : 0.25)) {
       const W = Math.min(w - 0.7, 1.6 + rand() * 1.3), H = 0.9 + rand() * 0.45, h0 = FLOOR + 1.6 + rand() * 0.25;
-      // Left to right as seen from the street.
-      const lr = d[0] * -n[1] + d[1] * n[0] > 0 ? 1 : -1;
-      const pa = P(c - (lr * W) / 2, T + 0.012), pb = P(c + (lr * W) / 2, T + 0.012);
-      quad(M, 'notice', 'then', [[...pa, h0], [...pb, h0], [...pb, h0 + H], [...pa, h0 + H]], [n[0], n[1], 0], [[0, H], [W, H], [W, 0], [0, 0]], [lot.seed, 0, SURE.similar, Math.min(255, Math.round(W * 10))]);
+      notice(M, frontFrame(a, d, n, T), c, W, H, h0, { seed: lot.seed, cert: SURE.similar });
       FR.notices++;
     }
   }
@@ -928,45 +929,18 @@ function frontage(lot, kind, a, b, L, d, n, leftIn, mats, faces, e) {
   wall(M, a, b, { ...wo, one: leftIn ? 1 : 0 });
   // Its inner face only in a house to walk into (elsewhere nobody sees it), with the insides.
   if (lot.domus) wall(MI.at(...lot.at), a, b, { ...wo, one: leftIn ? 0 : 1, facesOnly: true });
-  // What fills the openings: shutters on the closed shops, the door leaves, a threshold of lava; the dark beyond the
-  // small windows.
-  for (const q of ops) {
-    const W = q.t1 - q.t0, H = q.head - q.sill;
-    const face = (t, mat, h0 = q.sill, h1 = q.head, cert = lot.cert) => { const p0 = P(q.t0, t), p1 = P(q.t1, t); quad(M, mat, 'then', [[...p0, h0], [...p1, h0], [...p1, h1], [...p0, h1]], [n[0], n[1], 0], [[0, 0], [W, 0], [W, h1 - h0], [0, h1 - h0]], [lot.seed, 0, cert, 0]); };
-    if (q.kind === 'shop' && q.shut) face(0.05, 'wood');
-    else if (q.kind === 'door') {
-      // An open door (a house to walk into): its two leaves turned in against the passage's walls.
-      if (q.open) for (const [s, sg] of [[q.t0, 1], [q.t1, -1]]) box(M, 'wood', 'then', P(s + sg * 0.05, -T - 0.4), q.sill, 0.06, (q.t1 - q.t0) / 2, q.head - q.sill - 0.05, ang, [lot.seed, 2, lot.cert, 0]);
-      else face(-0.05, 'wood', q.sill, q.head);
-      { const p0 = P(q.t0 - 0.05, T + 0.02), p1 = P(q.t1 + 0.05, T + 0.02), p2 = P(q.t1 + 0.05, -T), p3 = P(q.t0 - 0.05, -T); quad(M, 'stone', 'then', [[...p0, FLOOR + 0.015], [...p1, FLOOR + 0.015], [...p2, FLOOR + 0.015], [...p3, FLOOR + 0.015]], [0, 0, 1], [[0, 0], [W, 0], [W, 0.5], [0, 0.5]], [lot.seed, 2, lot.cert, 0]); }
-      if (q.frame) {
-        for (const s of [q.t0 - 0.24, q.t1 + 0.24]) {
-          box(M, 'ashlar', 'then', P(s, T + 0.08), FLOOR, 0.46, 0.16, q.head - FLOOR + 0.12, ang, [lot.seed, 2, lot.cert, 0]);
-          box(M, 'ashlar', 'then', P(s, T + 0.11), q.head + 0.12, 0.62, 0.22, 0.24, ang, [lot.seed, 2, lot.cert, 0]);
-        }
-        FR.frames++;
-      }
-      if (q.bench) for (const s of [q.t0 - 1.5, q.t1 + 1.5]) {
-        if (s < 0.9 || s > L - 0.9) continue;
-        box(M, 'ashlar', 'then', P(s, T + 0.24), FLOOR, 1.7, 0.44, 0.45, ang, [lot.seed, 2, SURE.similar, 0]);
-        FR.benches++;
-      }
-    } else if (q.kind === 'window' || q.kind === 'slit') face(-0.15, 'wood');
-    else if (q.kind === 'updoor') face(-0.1, 'wood');
-  }
-  // The balcony: a floor of planks on beams out from the wall, a parapet, a roof of tiles over it.
+  // What fills the openings (../facade.mjs): the boards of the closed shops, the door leaves, the lava thresholds, the
+  // window sills and shutters; the eaves over the street; the balcony.
+  const F = frontFrame(a, d, n, T);
+  // (Every board, leaf and rafter as a solid along the main streets, where people walk and look up; flat fills and the
+  // eaves' boards alone along the rest, to keep the town's download small.)
+  const full = main || FULL_FRONTS;
+  const fs = fillOpenings(M, F, ops, { floor: FLOOR, seed: lot.seed, cert: lot.cert, layer: 'then', L, benchCert: SURE.similar, full });
+  for (const k in fs) FR[k] = (FR[k] ?? 0) + fs[k];
+  const ev = eaves(M, F, 0, L, { h: lot.eave, tEdge: 0, over: OVER, slope: SLOPE, seed: lot.seed, cert: lot.cert === SURE.recorded ? SURE.similar : lot.cert, antefixes: full, rafters: full });
+  FR.rafters = (FR.rafters ?? 0) + ev.rafters; FR.antefixes = (FR.antefixes ?? 0) + ev.antefixes;
   if (balcony) {
-    const dB = Math.min(1.15, walk - 0.1), s0 = 0.5, s1 = L - 0.5, hB = FLOOR + 3.9;
-    const C = P((s0 + s1) / 2, T + dB / 2), Lb = s1 - s0;
-    box(M, 'wood', 'then', C, hB, Lb, dB, 0.14, ang, [lot.seed, 2, SURE.similar, 0]);
-    box(M, 'wood', 'then', P((s0 + s1) / 2, T + dB - 0.04), hB + 0.14, Lb, 0.07, 0.9, ang, [lot.seed, 2, SURE.similar, 0]);
-    for (let s = s0 + 0.1; s <= s1 - 0.05; s += 1.2) box(M, 'wood', 'then', P(s, T + dB / 2), hB - 0.18, 0.14, dB, 0.18, ang, [lot.seed, 2, SURE.similar, 0]);
-    // The pent roof, from just under the eaves down over the parapet.
-    const r0 = lot.eave - 0.35, r1 = hB + 2.25;
-    const A0 = P(s0 - 0.1, T), A1 = P(s1 + 0.1, T), B0 = P(s0 - 0.1, T + dB + 0.25), B1 = P(s1 + 0.1, T + dB + 0.25);
-    const nr = nrmOf([...A0, r0], [...A1, r0], [...B1, r1]);
-    quad(M, 'roof', 'then', [[...B0, r1], [...B1, r1], [...A1, r0], [...A0, r0]], nr, [[0, 0], [Lb, 0], [Lb, 1], [0, 1]], [lot.seed, 2, SURE.similar, 0]);
-    quad(M, 'wood', 'then', [[...A0, r0 - 0.02], [...A1, r0 - 0.02], [...B1, r1 - 0.02], [...B0, r1 - 0.02]], [-nr[0], -nr[1], -nr[2]], [[0, 0], [Lb, 0], [Lb, 1], [0, 1]], [lot.seed, 2, SURE.similar, 0]);
+    drawBalcony(M, F, 0.5, L - 0.5, { hB: FLOOR + 3.9, depth: Math.min(1.15, walk - 0.1), eave: lot.eave, seed: lot.seed, cert: SURE.similar });
     FR.balconies++;
   }
   // The open shops: a room behind the opening (walls, a wooden ceiling with the mezzanine above) and what it held.
@@ -1018,7 +992,7 @@ for (const lot of lots) {
   const pl = lot.mp[0][0].map((p) => [(p[0] - lot.o[0]) * lot.l[0] + (p[1] - lot.o[1]) * lot.l[1], (p[0] - lot.o[0]) * lot.f[0] + (p[1] - lot.o[1]) * lot.f[1]]);
   const W = Math.max(...pl.map((q) => q[0])) - Math.min(...pl.map((q) => q[0])), Dp = Math.max(...pl.map((q) => q[1])) - Math.min(...pl.map((q) => q[1]));
   const frame = { o: lot.o, u: lot.l, cu: W / (2 * Math.max(1, Math.round(W / 5))), cv: Dp / (2 * Math.max(1, Math.round(Dp / 5))) };
-  if (zone.length) roof(M, zone, { frame, eave: lot.eave, slope: SLOPE, cap: 6, over: 0.35, mat: 'roof', layer: 'then', seed: lot.seed, cert: lot.cert === SURE.recorded ? SURE.similar : lot.cert });
+  if (zone.length) roof(M, zone, { frame, eave: lot.eave, slope: SLOPE, cap: 6, over: OVER, mat: 'roof', layer: 'then', seed: lot.seed, cert: lot.cert === SURE.recorded ? SURE.similar : lot.cert });
   floor(M, zone, FLOOR, 'floor', 'then', [lot.seed, 2, lot.cert, 0]);
   // The walls round the plot: the street front with its door or shop, a bare wall to a garden or a square, the step
   // up to a taller neighbour's roof.
@@ -2197,6 +2171,8 @@ const inside = pack(MI, NO_UV);
 plan.inside = { meshes: inside.index, bin: 'city-in.bin' };
 mkdirSync(OUT, { recursive: true });
 const gz = gzipSync(buf, { level: 9 }), gzIn = gzipSync(inside.buf, { level: 9 });
+// The header's OS byte as on Unix, so a build on Windows writes the same files as one on Linux (v0.87.0).
+gz[9] = gzIn[9] = 3;
 writeFileSync(`${OUT}/city.bin`, gz);
 writeFileSync(`${OUT}/city-in.bin`, gzIn);
 writeFileSync(`${OUT}/city.json`, JSON.stringify(plan) + '\n');
