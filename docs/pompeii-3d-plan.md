@@ -316,11 +316,26 @@ town and about 20 MB to the first view instead of 15. They are not yet checked o
   to 19.5 ms; flying over the town 65 fps, 16.9 ms. It holds the screen's rate with room to spare. WebGPU on the same
   phone held 60 fps in the renderer test (question 18).
 - The full tier on the same phone (WebGPU, `?r3dtier=full`): flying over the town 52 fps (slowest 5% 25.6 ms);
-  walking, standing still 30 fps (33.7 ms), moving 12 to 16 fps (83 to 122 ms). Standing still, the shade pipeline
-  (contact shadows, glow, halo, fringe) alone takes the frame past 16.7 ms; moving, all four shadow cascades are drawn
-  again every frame. So phones keep the light tier (settled). The cascades' cost while walking will hit weaker
-  desktops and laptops too: draw the far cascades less often, or fewer of them, before Look 1 ships.
-- Left in Look 1: the full tier's cost while walking (above), and a desktop's speed on the full tier.
+  walking, standing still 30 fps (33.7 ms), moving 12 to 16 fps (83 to 122 ms). So phones keep the light tier
+  (settled). The cost of moving was taken at first for the shadow cascades; it was the ray tests (next).
+- **Walking, fixed** (2026-12-20, `src/city3d/rays.ts`): the slowdown while moving was the processor, on both tiers.
+  Each frame on foot asks what is underfoot and what is ahead at knee height, and three tests a ray against every
+  triangle of each mesh whose box it crosses: the town's meshes are a tile (200 m) of one material each, so that was
+  150,000 triangles for the ground and 470,000 for the walls, 15 and 37 ms a frame on a desktop (an RTX 4070 SUPER
+  machine), two or three times that on the phone. Each mesh's triangles are now sorted once into squares of 4 m (a
+  triangle only into the squares it crosses), a mesh or two a frame round the walker, ahead of time; a ray tests only
+  the squares it passes, nearest first, and stops at the first hit: 0.2 and 0.1 ms. On 2,200 test rays (the ground,
+  walls at knee height, taps from the eye) the hits are exactly three's. A long ray (a tap) through a mesh not sorted
+  yet is tested as three does, so the first tap from the air does not sort half the town.
+- **The far cascades** (`shade.ts`): three's cascades took their depth from the Sun's own shadow camera (500 m), and a
+  far slice of the view reaches up into the sky, so from 400 m above its top the light never got down to the town:
+  the two far cascades drew nothing, and on foot the shadows stopped at about 80 m. Each cascade now reaches through
+  its whole slice. The three after the first hold still until their slice drifts by a tenth of its width (their maps
+  are drawn 20% wider to keep it in them), and are drawn again then, when the hour changes, and every 4, 8 and 16
+  frames for the people's shadows (never two on one frame); the first follows the camera every frame, as before.
+  Walking 64 frames: the cascades drawn 64, 16, 8 and 4 times (turning as well: 64, 23, 15, 11). On the desktop, all
+  four drawn every frame 17 to 20 ms a frame, held 12 to 15 ms; the pictures held and drawn afresh are the same.
+- Left in Look 1: the speed of this build on the phone (both tiers) and on a desktop's full tier.
 - The viewer's code grows from about 157 KB to 262 KB gzipped (measured once today's renderer was dropped, with the
   shade and the finish; 355 KB while it carried both), still loaded only when the view opens.
 

@@ -16,6 +16,7 @@ import { cityNodeMaterial, setSure, streetSky, SURE_COLOURS } from './materials'
 import { SunDay } from './sun';
 import { PhotoLight, useAgX } from './look';
 import { Shade, tierChoice } from './shade';
+import { fastRays, warmRays } from './rays';
 import { scenery } from './scenery';
 import type { City3DDef } from './cities';
 
@@ -413,6 +414,7 @@ export class City3DView {
       mesh.receiveShadow = true;
       mesh.userData.mat = m.mat;
       mesh.userData.town = inTown;
+      fastRays(mesh);
       this.scene.add(mesh);
       this.meshes.push(mesh);
       if (GROUND_MATS.has(m.mat)) this.ground.push(mesh);
@@ -923,8 +925,10 @@ export class City3DView {
     if (this.fpsEl) this.timeFrame(now);
     const dt = Math.min(0.1, (now - this.last) / 1000);
     this.last = now;
-    if (this.info.view === 'walk') this.stepWalk(dt);
-    else if (this.flight && this.controls) {
+    if (this.info.view === 'walk') {
+      this.stepWalk(dt);
+      warmRays(this.meshes, this.walk.pos.x, this.walk.pos.z, 60, 2);
+    } else if (this.flight && this.controls) {
       const f = this.flight, t = Math.min(1, (now - f.at) / (f.dur * 1000)), e = t * t * (3 - 2 * t);
       this.camera.position.lerpVectors(f.p0, f.p1, e);
       // Up and over on the way: the path rises with the distance flown.

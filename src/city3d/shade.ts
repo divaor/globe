@@ -15,6 +15,7 @@ import { ao } from 'three/examples/jsm/tsl/display/GTAONode.js';
 import { bloom } from 'three/examples/jsm/tsl/display/BloomNode.js';
 import { denoise } from 'three/examples/jsm/tsl/display/DenoiseNode.js';
 import { CSMShadowNode } from 'three/examples/jsm/csm/CSMShadowNode.js';
+import { CSMFrustum } from 'three/examples/jsm/csm/CSMFrustum.js';
 
 export type Tier = 'full' | 'light';
 
@@ -29,9 +30,85 @@ export function tierChoice(): Tier {
 }
 
 const CASCADES = 4;
+/** The cascades after the first hold still while the slice of the view each covers drifts by less than this share of
+ * its width (their maps are drawn that much wider, to keep the slice in them), so that walking, or people walking,
+ * draws the far ones again only now and then: they are most of the town. The first follows the camera. */
+const SLACK = 0.1;
+/** Every how many frames the people's shadows are brought up to date in each cascade, and on which frame of the round
+ * (no two on the same frame): in the far ones a person is a texel or two, and a few frames late is not seen. */
+const PEOPLE_EVERY = [1, 4, 8, 16], PEOPLE_ON = [0, 0, 2, 6];
+
+const _dir = new THREE.Vector3(), _up = new THREE.Vector3(0, 1, 0), _c = new THREE.Vector3(), _box = new THREE.Box3();
+const _orient = new THREE.Matrix4(), _orientInv = new THREE.Matrix4(), _toLight = new THREE.Matrix4();
+const _slice = new CSMFrustum();
+
+/**
+ * three's cascades, held still. three moves every cascade with the camera each frame, so each must be drawn again
+ * whenever the camera moves; and it takes their depth from the Sun's own shadow camera (500 m), which does not reach
+ * down to the town from above a far slice of the view (its top is the sky over the town): the far cascades drew
+ * nothing. Here each cascade reaches through its whole slice, and those after the first move (and are drawn again) only
+ * when their slice has drifted out of the room their wider maps leave, or the Sun has moved.
+ */
+class SteadyCSM extends CSMShadowNode {
+  /** Where each cascade was last put, in the Sun's frame, and the Sun's direction then. */
+  private at: (THREE.Vector3 | null)[] = [];
+  private readonly sunWas = new THREE.Vector3();
+  /** Set to have every cascade put again and drawn (the hour or the reach changed). */
+  again = true;
+
+  updateFrustums() {
+    super.updateFrustums();
+    for (let i = 0; i < this.lights.length; i++) {
+      const c = this.lights[i].shadow!.camera as THREE.OrthographicCamera;
+      const w = c.right - c.left, k = i > 0 ? 1 + 2 * SLACK : 1;
+      c.left *= k; c.right *= k; c.top *= k; c.bottom *= k;
+      // From the light, set the margin beyond the slice, through all of the slice (as deep as it is wide at most).
+      c.near = 0.5;
+      c.far = this.lightMargin + w * k + 1;
+      c.updateProjectionMatrix();
+    }
+    this.again = true;
+  }
+
+  updateBefore(): undefined {
+    const light = this.light as THREE.DirectionalLight, parent = light.parent!, camera = this.camera!;
+    for (const l of this.lights) if (l.parent === null) { parent.add(l.target); parent.add(l); }
+    _dir.subVectors(light.target.position, light.position).normalize();
+    const all = this.again || !_dir.equals(this.sunWas);
+    this.again = false;
+    this.sunWas.copy(_dir);
+    _orient.lookAt(light.position, light.target.position, _up);
+    _orientInv.copy(_orient).invert();
+    _toLight.multiplyMatrices(_orientInv, camera.matrixWorld);
+    for (let i = 0; i < this.frustums.length; i++) {
+      const lw = this.lights[i], shadow = lw.shadow!, c = shadow.camera as THREE.OrthographicCamera;
+      const tw = (c.right - c.left) / shadow.mapSize.width, th = (c.top - c.bottom) / shadow.mapSize.height;
+      this.frustums[i].toSpace(_toLight, _slice);
+      _box.makeEmpty();
+      for (let j = 0; j < 4; j++) { _box.expandByPoint(_slice.vertices.near[j]); _box.expandByPoint(_slice.vertices.far[j]); }
+      _box.getCenter(_c);
+      _c.z = _box.max.z + this.lightMargin;
+      _c.x = Math.floor(_c.x / tw) * tw;
+      _c.y = Math.floor(_c.y / th) * th;
+      if (i > 0) {
+        const was = this.at[i], room = (SLACK * (c.right - c.left)) / (1 + 2 * SLACK);
+        if (!all && was && Math.abs(_c.x - was.x) <= room && Math.abs(_c.y - was.y) <= room && Math.abs(_c.z - was.z) <= room) continue;
+        this.at[i] = _c.clone();
+        shadow.needsUpdate = true;
+      } else if (all) shadow.needsUpdate = true;
+      _c.applyMatrix4(_orient);
+      lw.position.copy(_c);
+      lw.target.position.copy(_c).add(_dir);
+      lw.updateMatrixWorld();
+      lw.target.updateMatrixWorld();
+    }
+    return undefined;
+  }
+}
 
 export class Shade {
-  private readonly csm: CSMShadowNode;
+  private readonly csm: SteadyCSM;
+  private frame = 0;
   private readonly pipeline: RenderPipeline;
   /** The contact shadows' settings, in metres: how far round a point they look, and how thick a wall is taken to be. */
   readonly ao: ReturnType<typeof ao>;
@@ -50,7 +127,7 @@ export class Shade {
 
   constructor(renderer: WebGPURenderer, scene: THREE.Scene, private readonly camera: THREE.PerspectiveCamera, private readonly sun: THREE.DirectionalLight) {
     // The cascades: each is a copy of the Sun's shadow, drawn when asked (update), as the single map is.
-    this.csm = new CSMShadowNode(sun, {
+    this.csm = new SteadyCSM(sun, {
       cascades: CASCADES, maxFar: this.far, mode: 'custom', lightMargin: 400,
       // Spaced evenly in proportion, from the first cascade's end to the last's: each covers a few times the one before.
       customSplitsCallback: (n, _near, far, breaks) => {
@@ -98,33 +175,33 @@ export class Shade {
   }
 
   /**
-   * Each frame, before drawing: the cascades' reach from how far off the camera looks (`dist`, metres), and the shadows
-   * drawn again when the camera, the Sun (`force`) or the people (`moving`) moved.
+   * Each frame, before drawing: the cascades' reach from how far off the camera looks (`dist`, metres), and which are
+   * drawn again: all when the Sun moved (`force`); the first when the camera or the people (`people`) moved; the others
+   * when they move with the camera (SteadyCSM), and now and then for the people.
    */
-  update(dist: number, force: boolean, moving: boolean) {
+  update(dist: number, force: boolean, people: boolean) {
     const first = Math.min(600, Math.max(12, dist * 0.3)), far = Math.min(8000, Math.max(1500, dist * 4));
-    let redraw = force || moving;
+    const csm = this.csm, n = this.frame++;
+    let near = force || people;
     if (Math.abs(first - this.first) > this.first * 0.15 || Math.abs(far - this.far) > this.far * 0.15) {
-      this.first = first; this.far = far; this.csm.maxFar = far;
-      if (this.csm.lights.length) this.csm.updateFrustums();
-      redraw = true;
+      this.first = first; this.far = far; csm.maxFar = far;
+      if (csm.lights.length) csm.updateFrustums();
     }
     this.camera.updateMatrixWorld();
     if (!this.seen.equals(this.camera.matrixWorld) || !this.proj.equals(this.camera.projectionMatrix)) {
-      if (!this.proj.equals(this.camera.projectionMatrix) && this.csm.lights.length) this.csm.updateFrustums();
+      if (!this.proj.equals(this.camera.projectionMatrix) && csm.lights.length) csm.updateFrustums();
       this.seen.copy(this.camera.matrixWorld); this.proj.copy(this.camera.projectionMatrix);
-      redraw = true;
+      near = true;
     }
-    if (!redraw) return;
-    // Each cascade's offset along the surface, as wide as one and a half of its texels: the far ones' texels are a metre
-    // or more, and a fixed offset would leave them speckled.
-    for (const { shadow } of this.csm.lights) {
-      if (!shadow) continue;
+    if (force) csm.again = true;
+    csm.lights.forEach(({ shadow }, i) => {
+      if (!shadow) return;
+      // Each cascade's offset along the surface, as wide as one and a half of its texels: the far ones' texels are a
+      // metre or more, and a fixed offset would leave them speckled.
       const c = shadow.camera as THREE.OrthographicCamera;
       shadow.normalBias = (1.5 * (c.right - c.left)) / shadow.mapSize.width;
-      shadow.needsUpdate = true;
-    }
-    this.sun.shadow.needsUpdate = true;
+      if (i === 0 ? near : people && n % PEOPLE_EVERY[i] === PEOPLE_ON[i]) shadow.needsUpdate = true;
+    });
   }
 
   render() {
