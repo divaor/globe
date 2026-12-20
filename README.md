@@ -370,6 +370,15 @@ A backup made as Atlas Globe still opens.
     up its steps, the fish counters and the shops along its side; the baths with their sanded exercise yards and
     colonnades and the round cold room rising over their roofs, the Stabian Baths with their swimming pool beside the
     yard; and the marble kerb round the Large Palaestra's pool.
+    **Facade detail and street life (v0.87.0):** the street fronts have what filled their openings: a lava threshold
+    at every door and shop, doors of two wooden leaves (some left ajar onto the passage), shops shut with their boards
+    or open with the boards stood inside, and windows with stone sills and shutters, closed or folded back, or bars.
+    The eaves reach further over the street, with the rafters' ends and a row of antefixes along the tiles. At the
+    crossroads the paving is laid stone by stone, some 4,100 blocks of lava, each of its own size and tone, worn smooth
+    and grooved by the carts' wheels; linen awnings on poles shade 31 shop fronts, the shops have their goods out
+    (baskets of apples, pomegranates, figs, onions, olives or eggs, loaves, sacks and amphorae, and jugs on the bar
+    counters), two carts stand by the kerb, and the houses have painted notices and wooden balconies like the rest of
+    the town. Along the main streets every board, leaf and rafter is drawn in full, along the others more simply.
   - **Today's cities at past dates (v0.69.0):** today's big cities that already existed then appear too, in their
     own colour, with their names of the time (New Amsterdam before 1664, York before 1834, Edo before 1868, Bombay,
     Leningrad): the app's cities of 300,000 people or more and its capitals, each with the year it began as a town
@@ -1681,6 +1690,21 @@ Macellum's shrine, fish counters and shops, the baths' yards, colonnades and rou
 Palaestra's pool. The Stabian Baths stand wholly inside the crossroads' square, so `build.mjs` now draws their sanded
 yard, their pool (along the yard's west side) and their round room, and the whole town leaves them to it; `city.bin` is
 about 9.0 MB gzipped.
+Facade detail and street life (v0.87.0): `scripts/data/city3d/facade.mjs`, shared by `build.mjs` and `build-city.mjs`,
+fills a street front's openings (lava thresholds, door leaves, the boards of a shut shop or those stood inside an open
+one, sills, shutters and bars) and draws the eaves over the street (the boards under an overhang now 0.6 m deep, the
+rafters' ends, the antefixes), the balconies and the painted notices. Its choices come from a hash of the place, so a
+new detail does not reshuffle the town. Along the main streets every board, leaf and rafter is a solid, elsewhere a
+flat fill; `city.bin` is about 12.1 MB gzipped. `build.mjs` lays the crossroads' paving stone by stone: points 45 to
+85 cm apart, each cell weighted by its stone's size (a power diagram), about a third of the cells joined in pairs into
+longer stones, each stone domed (`stone()` in `mesh.mjs`) in the new basalt material, worn in the middle of the street
+and grooved where the wheels ran. It also puts up the awnings on their poles and sets out the goods (baskets, loaves,
+sacks, amphorae, jugs) and two carts (`beam()` and `drum()` in `mesh.mjs`), in three more materials (cloth, basket,
+produce); `crossroads.bin` is about 4.3 MB gzipped, and the first visit about 20 MB (from 14.8). The gzip header's OS
+byte is now fixed, so a build on Windows writes the same files as one on Linux. The look target of the photoreal plan
+(`docs/pompeii-3d-plan.md`) is in `scripts/data/city3d/lookdev/`: Blender scripts that render the crossroads from these
+builds with Poly Haven's CC0 textures (`polyhaven.mjs` downloads them) and MakeHuman's CC0 bodies, both kept in
+`.cache/` and not in the repository.
 
 **Today's cities at past dates** (`scripts/data/cities/build-modern.mjs` builds `public/data/cities/modern.json`,
 v0.69.0; the format in `scripts/data/cities/modern/README.md`): the cities of `modern-pick.mjs` (the app's cities of
