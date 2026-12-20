@@ -4,8 +4,12 @@
 // the south and the Bay of Naples to the west, nearer the town then than now. Heights and coasts are sketched by hand
 // from a map, enough to see where one is, not to measure.
 import * as THREE from 'three';
+import { SkyMesh } from 'three/examples/jsm/objects/SkyMesh.js';
+import { luminance, mix, vec3, vec4 } from 'three/tsl';
+import { MeshPhysicalNodeMaterial, MeshStandardNodeMaterial } from 'three/webgpu';
 import { L } from '../app/i18n';
 import type { Plan } from './viewer';
+import { DOME, SKY, type PhotoLight } from './look';
 
 const THEN = 1, NOW = 2;
 type Epoch = 'then' | 'now';
@@ -116,62 +120,56 @@ function terrain(epoch: Epoch, half: number, ring?: P2[]) {
   g.setAttribute('color', new THREE.BufferAttribute(col, 3));
   g.setIndex(new THREE.BufferAttribute(nx * nz > 65535 ? new Uint32Array(idx) : new Uint16Array(idx), 1));
   g.computeVertexNormals();
-  const m = new THREE.Mesh(g, new THREE.MeshLambertMaterial({ vertexColors: true }));
+  // Fields, orchards and scrub barely shine, even seen edge on: without its shine turned down a rough surface reflects
+  // the bright sky at the horizon across the whole plain, and it reads as water.
+  const m = new THREE.Mesh(g, new MeshPhysicalNodeMaterial({ vertexColors: true, roughness: 1, specularIntensity: 0.12 }));
   m.receiveShadow = true;
   m.layers.set(epoch === 'then' ? THEN : NOW);
   return { mesh: m, labels: site.labels };
 }
 
-/** The sky: a dome coloured from the zenith to the horizon, brighter round the Sun, warmer when it is low. */
-function sky(fog: THREE.FogExp2) {
-  const u = { uZen: { value: new THREE.Vector3() }, uHor: { value: new THREE.Vector3() }, uSun: { value: new THREE.Vector3(0, 1, 0) }, uGlow: { value: new THREE.Vector3() } };
-  const mat = new THREE.ShaderMaterial({
-    uniforms: u, side: THREE.BackSide, depthWrite: false, fog: false,
-    vertexShader: 'varying vec3 vDir; void main() { vDir = position; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
-    fragmentShader: `uniform vec3 uZen, uHor, uSun, uGlow; varying vec3 vDir;
-      void main() {
-        vec3 d = normalize(vDir);
-        float t = clamp(d.y, 0., 1.);
-        vec3 c = mix(uHor, uZen, pow(t, .5));
-        float s = max(dot(d, normalize(uSun)), 0.);
-        c += uGlow * (pow(s, 6.) * .35 + pow(s, 64.) * .4) + vec3(1., .95, .85) * smoothstep(.9994, .9997, s);
-        if (d.y < 0.) c = uHor;
-        gl_FragColor = vec4(c, 1.);
-      }`,
-  });
-  const mesh = new THREE.Mesh(new THREE.SphereGeometry(30000, 32, 16), mat);
+/** The sky (Look 1): three's SkyMesh, Preetham's daylight with its drifting clouds, in the light's units; the light
+ * works out the same sky for what it casts, and the haze takes its horizon. */
+function sky(light: PhotoLight) {
+  const mesh = new SkyMesh();
+  mesh.cloudCoverage.value = 0.45;
+  mesh.cloudDensity.value = 0.5;
+  mesh.cloudElevation.value = 0.55;
+  const m = mesh.material;
+  // Seen through the day's haze, which comes in Look 3, the sky is paler and brighter than the clear air's model:
+  // the dome alone (not its light) is lightened and greyed that much.
+  const c = (m.colorNode as ReturnType<typeof vec4>).rgb;
+  m.colorNode = vec4(mix(vec3(luminance(c)), c, light.domeSaturation).mul(light.skyScale).mul(light.domeGain).add(light.skyGlow()), 1);
+  mesh.scale.setScalar(20000);
   mesh.layers.enableAll();
   mesh.renderOrder = -1;
   mesh.frustumCulled = false;
-  const mix3 = (a: number[], b: number[], t: number) => a.map((v, i) => v + (b[i] - v) * t);
   return {
-    mesh,
+    mesh: mesh as THREE.Mesh,
     update(dir: THREE.Vector3, alt: number) {
-      const day = smooth(-1, 22, alt), dusk = smooth(-6, 2, alt);
-      const zen = mix3([0.1, 0.13, 0.25], mix3([0.27, 0.38, 0.62], [0.33, 0.56, 0.86], day), dusk);
-      const hor = mix3([0.2, 0.18, 0.25], mix3([0.96, 0.7, 0.5], [0.8, 0.86, 0.92], day), dusk);
-      u.uZen.value.set(zen[0], zen[1], zen[2]);
-      u.uHor.value.set(hor[0], hor[1], hor[2]);
-      u.uSun.value.copy(dir);
-      const g = mix3([1, 0.55, 0.3], [1, 0.95, 0.85], day);
-      u.uGlow.value.set(g[0], g[1], g[2]);
-      fog.color.setRGB(hor[0], hor[1], hor[2], THREE.SRGBColorSpace);
+      mesh.sunPosition.value.copy(dir);
+      mesh.turbidity.value = SKY.turbidity;
+      mesh.rayleigh.value = SKY.rayleigh;
+      mesh.mieCoefficient.value = DOME.mieCoefficient;
+      mesh.mieDirectionalG.value = DOME.mieDirectionalG;
+      light.update(dir, alt);
     },
   };
 }
 
-export function scenery(_city: string, plan: Plan, ring?: P2[]) {
-  const fog = new THREE.FogExp2(0xc9dcec, 0.000125);
+export function scenery(plan: Plan, ring: P2[] | undefined, light: PhotoLight) {
   const then = terrain('then', plan.half, ring), now = terrain('now', plan.half, ring);
-  const sea = new THREE.Mesh(new THREE.PlaneGeometry(90000, 90000).rotateX(-Math.PI / 2), new THREE.MeshLambertMaterial({ color: new THREE.Color().setRGB(0.2, 0.38, 0.5, THREE.SRGBColorSpace) }));
+  // Smooth enough to show the sky.
+  const seaColour = new THREE.Color().setRGB(0.2, 0.38, 0.5, THREE.SRGBColorSpace).multiplyScalar(0.35);
+  const sea = new THREE.Mesh(new THREE.PlaneGeometry(90000, 90000).rotateX(-Math.PI / 2), new MeshStandardNodeMaterial({ color: seaColour, roughness: 0.18 }));
   sea.position.y = -6;
   sea.layers.enableAll();
-  const s = sky(fog);
+  const s = sky(light);
   const labels = [
     ...then.labels.map((l) => ({ ...l, far: 40000, epoch: 'then' as const })),
     ...now.labels.map((l) => ({ ...l, far: 40000, epoch: 'now' as const })),
     { text: L('Bay of Naples', 'Golfo de Nápoles'), at: new THREE.Vector3(-9000, 0, 4500), far: 40000, epoch: undefined },
     { text: L('Lattari mountains', 'Montes Lattari'), at: new THREE.Vector3(-2500, 1300, 10200), far: 40000, epoch: undefined },
   ];
-  return { objects: [then.mesh, now.mesh, sea, s.mesh] as THREE.Object3D[], fog, sky: s, labels };
+  return { objects: [then.mesh, now.mesh, sea, s.mesh] as THREE.Object3D[], sky: s, labels };
 }

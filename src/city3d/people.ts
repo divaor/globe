@@ -5,6 +5,9 @@
 // citizens in the white toga; workers in short brown tunics; children.
 import * as THREE from 'three';
 import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
+import { MeshStandardNodeMaterial } from 'three/webgpu';
+import { skyShare } from './materials';
+import { Fn, abs, attribute, buffer, cos, float, instanceIndex, instancedDynamicBufferAttribute, mat4, positionGeometry, select, sin, uniform, varying, vec3, vec4 } from 'three/tsl';
 import { THEN, NOW, type City3DView, type XY } from './viewer';
 
 type RGB = [number, number, number];
@@ -30,27 +33,42 @@ function figure(): THREE.BufferGeometry {
   return mergeGeometries(parts)!;
 }
 
-const VERT_HEAD = /* glsl */ `
-attribute float part;
-attribute float pivot;
-attribute vec3 iCol;
-attribute vec3 iSkin;
-attribute vec3 iLeg;
-attribute vec4 iAnim; // phase, how much it walks (0-1), steps per second (radians), hair (1) or a hat (2)
-uniform float uTime;
-varying vec3 vPCol;
-float pAngle() {
-  float s = sin(uTime * iAnim.z + iAnim.x) * iAnim.y;
-  return part == 2. ? s * .42 : part == 3. ? -s * .42 : part == 4. ? -s * .32 : part == 5. ? s * .32 : 0.;
+/** The figures' material (Look 1): the limbs' swing and the bob in TSL (each swings from its pivot by a sine of the
+ * time, with the figure's phase, stride and pace in iAnim), the clothes' colours from the instances. Its position is worked out whole (the instance's matrix applied here), since the material's position is
+ * set after the instancing; the normals turn with the instance but not with the swing of a limb. WebGPU allows 8
+ * vertex buffers: the part and the pivot share one (pp), and the matrices are read from a uniform buffer, as three
+ * does, while a crowd's fit in 16 KB (256 figures). */
+const clock = () => uniform(0);
+function crowdNodeMaterial(mesh: THREE.InstancedMesh, t: ReturnType<typeof clock>) {
+  const pp = attribute('pp', 'vec2'), part = pp.x, pivot = pp.y;
+  const iCol = attribute('iCol', 'vec3'), iSkin = attribute('iSkin', 'vec3'), iLeg = attribute('iLeg', 'vec3'), iAnim = attribute('iAnim', 'vec4');
+  const im = mesh.instanceMatrix as unknown as THREE.InterleavedBuffer;
+  const n = mesh.instanceMatrix.count;
+  const iM = n <= 256 ? (buffer(mesh.instanceMatrix.array, 'mat4', Math.max(n, 1)) as unknown as { element(i: typeof instanceIndex): ReturnType<typeof mat4> }).element(instanceIndex)
+    : mat4(...([0, 4, 8, 12].map((o) => instancedDynamicBufferAttribute(new THREE.InterleavedBufferAttribute(im, 4, o))) as [never, never, never, never]));
+  const m = new MeshStandardNodeMaterial({ color: 0xffffff, roughness: 0.85 });
+  m.aoNode = skyShare('then');
+  m.positionNode = Fn(() => {
+    const ph = t.mul(iAnim.z).add(iAnim.x);
+    const s = sin(ph).mul(iAnim.y);
+    const a = select(part.equal(2), s.mul(0.42), select(part.equal(3), s.mul(-0.42), select(part.equal(4), s.mul(-0.32), select(part.equal(5), s.mul(0.32), float(0)))));
+    const y = positionGeometry.y.sub(pivot), z = positionGeometry.z;
+    const p = vec3(positionGeometry.x, cos(a).mul(y).sub(sin(a).mul(z)).add(pivot), sin(a).mul(y).add(cos(a).mul(z)));
+    const bob = abs(cos(ph)).mul(0.03).mul(iAnim.y);
+    return iM.mul(vec4(p.add(vec3(0, bob, 0)), 1)).xyz;
+  })();
+  const py = positionGeometry.y, pz = positionGeometry.z;
+  const head = py.greaterThan(1.565).or(pz.lessThan(-0.03).and(py.greaterThan(1.47)));
+  const hair = select(iAnim.w.greaterThan(1.5), vec3(0.86, 0.82, 0.7), vec3(0.05, 0.035, 0.03));
+  m.colorNode = varying(select(part.equal(0), iCol, select(part.equal(1), select(head, hair, iSkin), select(part.lessThan(3.5), iLeg, iSkin))));
+  return m;
 }
-vec3 swing(vec3 p, float a) { p.y -= pivot; float c = cos(a), s = sin(a); p = vec3(p.x, c * p.y - s * p.z, s * p.y + c * p.z); p.y += pivot; return p; }
-`;
 
 /** The figures of one time, as one instanced mesh, and how to move them. */
 class Crowd {
   readonly mesh: THREE.InstancedMesh;
   private col: THREE.InstancedBufferAttribute; private skin: THREE.InstancedBufferAttribute; private leg: THREE.InstancedBufferAttribute; private anim: THREE.InstancedBufferAttribute;
-  readonly time = { value: 0 };
+  readonly time = clock();
   private m = new THREE.Matrix4(); private q = new THREE.Quaternion(); private up = new THREE.Vector3(0, 1, 0); private v = new THREE.Vector3(); private s = new THREE.Vector3();
   constructor(geo: THREE.BufferGeometry, n: number, layer: number) {
     const g = geo.clone();
@@ -59,23 +77,13 @@ class Crowd {
     this.leg = new THREE.InstancedBufferAttribute(new Float32Array(n * 3), 3);
     this.anim = new THREE.InstancedBufferAttribute(new Float32Array(n * 4), 4);
     g.setAttribute('iCol', this.col); g.setAttribute('iSkin', this.skin); g.setAttribute('iLeg', this.leg); g.setAttribute('iAnim', this.anim);
-    const mat = new THREE.MeshLambertMaterial({ color: 0xffffff });
-    mat.onBeforeCompile = (sh) => {
-      sh.uniforms.uTime = this.time;
-      sh.vertexShader = sh.vertexShader
-        .replace('#include <common>', `#include <common>\n${VERT_HEAD}`)
-        .replace('#include <beginnormal_vertex>', `#include <beginnormal_vertex>\nfloat pA = pAngle();\nobjectNormal = swing(objectNormal + vec3(0., pivot, 0.), pA) - vec3(0., pivot, 0.);`)
-        .replace('#include <begin_vertex>', `#include <begin_vertex>
-          transformed = swing(transformed, pA);
-          transformed.y += abs(cos(uTime * iAnim.z + iAnim.x)) * .03 * iAnim.y;
-          vPCol = part == 0. ? iCol : part == 1. ? (position.y > 1.565 || (position.z < -0.03 && position.y > 1.47) ? (iAnim.w > 1.5 ? vec3(.86, .82, .7) : vec3(.05, .035, .03)) : iSkin) : part < 3.5 ? iLeg : iSkin;`);
-      sh.fragmentShader = sh.fragmentShader
-        .replace('#include <common>', '#include <common>\nvarying vec3 vPCol;')
-        .replace('#include <color_fragment>', '#include <color_fragment>\ndiffuseColor.rgb = vPCol;');
-    };
-    mat.customProgramCacheKey = () => 'city3d-people';
-    this.mesh = new THREE.InstancedMesh(g, mat, n);
+    // The part and the pivot in one buffer (WebGPU allows 8).
+    const part = g.getAttribute('part'), pivot = g.getAttribute('pivot'), pp = new Float32Array(part.count * 2);
+    for (let i = 0; i < part.count; i++) { pp[i * 2] = part.getX(i); pp[i * 2 + 1] = pivot.getX(i); }
+    g.setAttribute('pp', new THREE.BufferAttribute(pp, 2)); g.deleteAttribute('part'); g.deleteAttribute('pivot');
+    this.mesh = new THREE.InstancedMesh(g, undefined, n);
     this.mesh.instanceMatrix.setUsage(THREE.DynamicDrawUsage);
+    this.mesh.material = crowdNodeMaterial(this.mesh, this.time);
     this.mesh.layers.set(layer);
     this.mesh.castShadow = true;
     this.mesh.frustumCulled = false;
