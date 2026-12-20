@@ -88,6 +88,13 @@ function forceWebGL() {
   return v === 'gl2';
 }
 
+/** A frame-rate readout for the speed checks (Look 1): ?c3dfps=1 in the address, or city3d.fps = 1 in localStorage. */
+function fpsShown() {
+  let v: string | null = null;
+  try { v = new URLSearchParams(location.search).get('c3dfps') ?? localStorage.getItem('city3d.fps'); } catch { /* storage refused */ }
+  return v === '1';
+}
+
 function inRing(p: XY, r: XY[]) {
   let inside = false;
   for (let i = 0, j = r.length - 1; i < r.length; j = i++) {
@@ -171,6 +178,10 @@ export class City3DView {
   private ray = new THREE.Raycaster();
   private last = performance.now();
   private fpsT = 0; private fpsN = 0;
+  /** The readout (fpsShown), the times between the frames drawn since it was last written (ms), and when it was. */
+  private fpsEl: HTMLElement | null = null;
+  private frameMs: number[] = [];
+  private fpsAt = 0;
   /** Things that move each frame (the people, v0.82.0). */
   readonly tickers: ((dt: number, t: number) => void)[] = [];
 
@@ -219,6 +230,7 @@ export class City3DView {
         // made the slider wider and narrower under the finger, so the time jumped back and forth near the end.
         h('label', { class: 'c3d-time' }, h('span', { class: 'c3d-row' }, this.sunIconEl, this.clockEl), time),
         h('div', { class: 'c3d-row c3d-row2' }, sure), this.legendEl, this.status, this.hintEl));
+    if (fpsShown()) this.el.append((this.fpsEl = h('div', { class: 'c3d-fps', 'aria-hidden': 'true' })));
     document.documentElement.classList.add('t3d-open', 'c3d-open');
     this.app.root.append(this.el);
     const onKey = (e: KeyboardEvent) => {
@@ -908,6 +920,7 @@ export class City3DView {
     this.raf = requestAnimationFrame(this.loop);
     if (document.hidden || !this.renderer) return;
     const now = performance.now();
+    if (this.fpsEl) this.timeFrame(now);
     const dt = Math.min(0.1, (now - this.last) / 1000);
     this.last = now;
     if (this.info.view === 'walk') this.stepWalk(dt);
@@ -950,6 +963,18 @@ export class City3DView {
     this.fpsN++; this.fpsT += dt;
     if (this.fpsT >= 1) { this.info.fps = Math.round(this.fpsN / this.fpsT); this.fpsN = 0; this.fpsT = 0; }
   };
+
+  /** The readout, about once a second, from the real times between frames (info.fps caps each at 100 ms): the frames
+   * a second, the middle and the slowest 5% of those times (33 ms or less holds 30 fps), what draws them and the tier. */
+  private timeFrame(now: number) {
+    if (!this.fpsAt) { this.fpsAt = now; return; }
+    this.frameMs.push(now - this.last);
+    if (now - this.fpsAt < 1000 || !this.fpsEl) return;
+    const t = this.frameMs.sort((a, b) => a - b), fps = (1000 * t.length) / (now - this.fpsAt);
+    const at = (q: number) => t[Math.min(t.length - 1, Math.floor(q * t.length))].toFixed(1);
+    this.fpsEl.textContent = `${fps.toFixed(fps < 10 ? 1 : 0)} fps · p50 ${at(0.5)} ms · p95 ${at(0.95)} ms · ${this.info.renderer} · ${this.tier}`;
+    this.frameMs = []; this.fpsAt = now;
+  }
 
   close() {
     if (this.closed) return;

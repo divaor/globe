@@ -307,6 +307,10 @@ town and about 20 MB to the first view instead of 15. They are not yet checked o
   below replaces it. Checked in the production build: with no switch the view opens on WebGPU (full tier on a
   desktop, light at phone size), and `?r3d=gl2` on WebGL 2; AD 79, Today, Compare, How sure and Walk, with the people
   walking, draw with no errors.
+- The speed check's readout (2026-12-20): `?c3dfps=1` in the address (or `city3d.fps` = `1` in local storage) shows,
+  under the bar, the frames a second, the middle and the slowest 5% of the times between frames (33 ms or less holds
+  30 fps), the backend (webgpu or webgl2) and the tier, written once a second from the real frame times. Nothing is
+  shown or measured without it.
 - Left in Look 1: settling the tiers, and the speed check on Diego's phone (and a desktop, for the full tier).
 - The viewer's code grows from about 157 KB to 262 KB gzipped (measured once today's renderer was dropped, with the
   shade and the finish; 355 KB while it carried both), still loaded only when the view opens.
