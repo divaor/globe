@@ -251,9 +251,10 @@ town and about 20 MB to the first view instead of 15. They are not yet checked o
   - **Checked:** the type check and the build pass; Compare, How sure (its colours are a little softer under AgX than
     the legend's dots), the ruins today and the WebGL 2 path draw with no errors; today's renderer is unchanged.
 - Then the shade, on the full tier (2026-12-20, `src/city3d/shade.ts`):
-  - **The tiers, for now:** the full one on devices with a fine pointer and a screen at least 600 px across, the light
+  - **The tiers, at first:** the full one on devices with a fine pointer and a screen at least 600 px across, the light
     one on phones and tablets; `?r3dtier=full|light` (or `city3d.tier` in local storage) overrides it. The light tier
-    keeps the single shadow map round the point looked at and no contact shadows.
+    keeps the single shadow map round the point looked at and no contact shadows. Since the walking fix, chosen by the
+    device's frames (below, question 21).
   - **The Sun's shadows over the whole view:** four cascades (three's `CSMShadowNode`), 2048 px each, from the eye to
     four times the distance looked at (1.5 to 8 km), each a few times deeper than the one before; the first ends at
     a third of that distance (12 m at least, so about 18 m on foot). Each cascade's offset along the surface is one and
@@ -344,8 +345,18 @@ town and about 20 MB to the first view instead of 15. They are not yet checked o
 
   Walking on the full tier went from 12 to 16 fps to about 60, and both tiers keep every frame well under 33 ms. So
   the light tier for phones is no longer forced by speed on a phone this fast; a mid-range phone is still to be tried
-  (Look 4), and whether phones that keep up get the full tier is open (question 21).
-- Left in Look 1: a desktop's speed on the full tier.
+  (Look 4).
+- A desktop (RTX 4070 SUPER, Chrome, WebGPU, the full tier) holds the screen's 60 fps, the slowest 5% of frames 16.8
+  to 16.9 ms, walking the town and flying over it.
+- **The tier by the frames** (question 21, `TierWatch` in `shade.ts`): a device starts on the tier measured on it in
+  the last month, else on its guess (above). The view times its frames three seconds at a time once it has settled.
+  On the full tier, two slow stretches in a row (the middle of the frames over 40 ms, under 25 fps, or the slowest 5%
+  over 50 ms, under 20) drop it to the light tier, remembered for a month. On the light tier, two stretches at the screen's rate with room to spare (the
+  slowest 5% within 18 ms, the middle within 17.5) try the full tier, kept and remembered if it holds up. Frames over a
+  quarter of a second, and the first seconds after opening or changing, aren't counted. The change happens while the
+  view is open: three builds a light's shadow into the materials once, so a new Sun, the same in all else, has them
+  built again (a pause of a second or so while the shaders build). `?r3dtier` or `city3d.tier` still pins a tier.
+- Left in Look 1: the tier by the frames on the phone (it should start light, then move to full).
 - The viewer's code grows from about 157 KB to 262 KB gzipped (measured once today's renderer was dropped, with the
   shade and the finish; 355 KB while it carried both), still loaded only when the view opens.
 
@@ -700,7 +711,7 @@ the House of the Faun, see the Stabian pool) are open on the tracker.
 | 18 | If the new renderer's WebGL 2 path is too slow on phones, keep today's renderer for the light tier? Answered: it isn't, on Diego's phone (60 fps; see Look 1), so both tiers use the new renderer; a mid-range phone is checked in Look 4 | Look 1 |
 | 19 | The generated files in git: each rebuild of the town adds about 20 MB to the repository's history (257 MB now). Keep them in git, move them to Git LFS, or build them during deployment? | Look 2 |
 | 20 | Where the people's animations come from: a CC0 set (such as Quaternius's), or posed in Blender on MakeHuman's game rig? | 3 |
-| 21 | Phones that keep up with the full tier (a flagship holds about 60 fps walking since the ray fix): give it to them, chosen by measured frame times, or keep every phone on the light tier? | Look 1 |
+| 21 | Phones that keep up with the full tier (a flagship holds about 60 fps walking since the ray fix): give it to them, or keep every phone on the light tier? Answered: chosen by each device's measured frame times (`TierWatch`, see Look 1) | Look 1 |
 
 ## Where the code lives
 

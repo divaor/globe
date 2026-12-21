@@ -19,14 +19,89 @@ import { CSMFrustum } from 'three/examples/jsm/csm/CSMFrustum.js';
 
 export type Tier = 'full' | 'light';
 
-/** Which tier draws the view: `?r3dtier=full|light` or `city3d.tier` in local storage, else the light one on phones
- * and tablets (a coarse pointer or a small screen), the full one elsewhere. Until the tiers are settled (Look 1). */
-export function tierChoice(): Tier {
-  let v: string | null = null;
-  try { v = new URLSearchParams(location.search).get('r3dtier') ?? localStorage.getItem('city3d.tier'); } catch { /* storage refused */ }
-  if (v === 'full' || v === 'light') return v;
+/** How the tier was chosen: asked for (`pinned`: the address or local storage), measured on this device before
+ * (`seen`), or guessed from the device. */
+export interface TierPick { tier: Tier; pinned: boolean; seen: boolean }
+
+const SEEN_KEY = 'city3d.tierSeen';
+/** How long a device keeps the tier measured on it before trying again (a phone that was hot, a new browser). */
+const SEEN_DAYS = 30;
+
+/** Which tier draws the view: `?r3dtier=full|light` or `city3d.tier` in local storage; else the one measured on this
+ * device in the last month (TierWatch); else the light one on phones and tablets (a coarse pointer or a small screen),
+ * the full one elsewhere, until the frames say otherwise. */
+export function tierChoice(): TierPick {
+  let v: string | null = null, seen: string | null = null;
+  try {
+    v = new URLSearchParams(location.search).get('r3dtier') ?? localStorage.getItem('city3d.tier');
+    seen = localStorage.getItem(SEEN_KEY);
+  } catch { /* storage refused */ }
+  if (v === 'full' || v === 'light') return { tier: v, pinned: true, seen: false };
+  const [t, at] = (seen ?? '').split(':');
+  if ((t === 'full' || t === 'light') && Date.now() - Number(at) < SEEN_DAYS * 864e5) return { tier: t, pinned: false, seen: true };
   const coarse = typeof matchMedia === 'function' && matchMedia('(pointer: coarse)').matches;
-  return coarse || Math.min(screen.width, screen.height) < 600 ? 'light' : 'full';
+  return { tier: coarse || Math.min(screen.width, screen.height) < 600 ? 'light' : 'full', pinned: false, seen: false };
+}
+
+/**
+ * The tier by the frames (Look 1): the times between frames, three seconds at a time, once the view has settled. On
+ * the full tier, two slow stretches in a row (the middle of the frames over 40 ms, under 25 frames a second, or the
+ * slowest 5% over 50 ms, under 20) and the view drops to the light tier, for good on this device (for a month). On the
+ * light tier, two stretches at the screen's rate with room to spare (the slowest 5% within 18 ms and the middle within
+ * 17.5) and it tries the full one, which is kept if it holds up and remembered. A tier measured before is only left if
+ * it slows.
+ * Frames over a quarter of a second (a hidden page, a load, the shaders built after a change) are not counted, nor are
+ * the first seconds after the view opens or changes tier.
+ */
+export class TierWatch {
+  private ms: number[] = [];
+  private from = 0;
+  private quietUntil = 0;
+  private slow = 0;
+  private quick = 0;
+  /** No trying the full tier again: it was too slow here, or a slow light tier was measured before. */
+  private noUp: boolean;
+
+  constructor(private tier: Tier, seen: boolean) {
+    this.noUp = seen && tier === 'light';
+  }
+
+  /** After the view opens or changes tier: nothing counted for this long (ms). */
+  quiet(now: number, ms = 3000) {
+    this.quietUntil = now + ms;
+    this.ms = []; this.from = 0; this.slow = 0; this.quick = 0;
+  }
+
+  /** Each frame: the time since the last (ms). Returns the tier to change to, if any. */
+  frame(now: number, dt: number): Tier | null {
+    if (now < this.quietUntil || dt > 250 || (typeof document !== 'undefined' && document.visibilityState !== 'visible')) return null;
+    if (!this.from) this.from = now;
+    this.ms.push(dt);
+    if (now - this.from < 3000) return null;
+    const t = this.ms.sort((a, b) => a - b), p50 = t[Math.floor(t.length * 0.5)], p95 = t[Math.min(t.length - 1, Math.floor(t.length * 0.95))];
+    this.ms = []; this.from = 0;
+    if (this.tier === 'full') {
+      this.slow = p50 > 40 || p95 > 50 ? this.slow + 1 : 0;
+      this.quick = this.slow ? 0 : this.quick + 1;
+      if (this.slow >= 2) { this.noUp = true; return this.change('light', now); }
+      if (this.quick === 2) remember('full');
+      return null;
+    }
+    if (this.noUp) return null;
+    this.quick = p95 <= 18 && p50 <= 17.5 ? this.quick + 1 : 0;
+    return this.quick >= 2 ? this.change('full', now) : null;
+  }
+
+  private change(t: Tier, now: number): Tier {
+    this.tier = t;
+    if (t === 'light') remember('light');
+    this.quiet(now);
+    return t;
+  }
+}
+
+function remember(t: Tier) {
+  try { localStorage.setItem(SEEN_KEY, `${t}:${Date.now()}`); } catch { /* storage refused */ }
 }
 
 const CASCADES = 4;

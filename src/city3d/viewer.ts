@@ -15,7 +15,7 @@ import { WebGPURenderer } from 'three/webgpu';
 import { cityNodeMaterial, setSure, streetSky, SURE_COLOURS } from './materials';
 import { SunDay } from './sun';
 import { PhotoLight, useAgX } from './look';
-import { Shade, tierChoice } from './shade';
+import { Shade, TierWatch, tierChoice, type Tier } from './shade';
 import { fastRays, warmRays } from './rays';
 import { scenery } from './scenery';
 import type { City3DDef } from './cities';
@@ -147,8 +147,11 @@ export class City3DView {
   private legendEl: HTMLElement;
   private titleEl!: HTMLElement;
   private renderer: WebGPURenderer | null = null;
-  /** The photoreal look's tier (shade.ts): the full one adds shadows over the whole view and contact shadows. */
-  readonly tier = tierChoice();
+  /** The photoreal look's tier (shade.ts): the full one adds shadows over the whole view and contact shadows. Chosen
+   * by the device's frames unless asked for (TierWatch). */
+  private readonly pick = tierChoice();
+  tier: Tier = this.pick.tier;
+  private readonly tierWatch = this.pick.pinned ? null : new TierWatch(this.pick.tier, this.pick.seen);
   /** Those, when drawn (the full tier). */
   shade: Shade | null = null;
   readonly scene = new THREE.Scene();
@@ -366,6 +369,7 @@ export class City3DView {
     try { mark = new URLSearchParams(location.search).get('c3dview'); } catch { /* no address */ }
     if (mark) this.bookmark(mark);
     this.info.loadMs = Math.round(performance.now() - t0);
+    this.tierWatch?.quiet(performance.now(), 4000);
     this.info.state = 'ready';
     this.status.textContent = '';
     const people = await import('./people').catch(() => null);
@@ -463,6 +467,28 @@ export class City3DView {
 
   private sunDir = new THREE.Vector3(0, 1, 0);
   private shadowAt = { x: NaN, z: NaN, r: NaN };
+  /** To the other tier while the view is open (TierWatch). three builds a light's shadow into the materials' shaders
+   * once and keeps it: a new Sun, the same in all else, has them built again with the cascades or with the one map. */
+  private setTier(t: Tier) {
+    if (t === this.tier || !this.renderer) return;
+    this.tier = t;
+    const old = this.sunLight, sun = new THREE.DirectionalLight(old.color.clone(), old.intensity);
+    sun.layers.mask = old.layers.mask;
+    sun.castShadow = true;
+    sun.shadow.mapSize.copy(old.shadow.mapSize);
+    sun.shadow.autoUpdate = false;
+    sun.shadow.bias = old.shadow.bias;
+    sun.shadow.normalBias = old.shadow.normalBias;
+    sun.position.copy(old.position);
+    sun.target = old.target;
+    this.scene.remove(old);
+    this.shade?.dispose();
+    old.dispose();
+    this.scene.add(sun);
+    this.sunLight = sun;
+    this.shade = t === 'full' ? new Shade(this.renderer, this.scene, this.camera, sun) : null;
+    this.shadowAt = { x: NaN, z: NaN, r: NaN };
+  }
   /** The Sun's shadows over what is in view (v0.83.0): around the point looked at, as wide as the camera is far (from
    * 80 metres across, close up, to the whole town), drawn again when that changes, the Sun moves or people are near. */
   private placeShadow(force = false) {
@@ -923,6 +949,10 @@ export class City3DView {
     if (document.hidden || !this.renderer) return;
     const now = performance.now();
     if (this.fpsEl) this.timeFrame(now);
+    if (this.tierWatch && this.info.state === 'ready') {
+      const t = this.tierWatch.frame(now, now - this.last);
+      if (t) this.setTier(t);
+    }
     const dt = Math.min(0.1, (now - this.last) / 1000);
     this.last = now;
     if (this.info.view === 'walk') {
