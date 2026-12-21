@@ -1,0 +1,245 @@
+// How the people of the 3D cities move (Phase 3, docs/pompeii-3d-plan.md): walking, standing, talking, working at a
+// counter, taking a picture. Each movement is a loop of the turns of 22 bones, written here from how people walk (the hip,
+// the knee and the ankle through a step, as gait studies chart them; the hips and shoulders turning against each other;
+// the arms against the legs), so there is nothing to download, and it fits every body: only the turns are shared, the
+// bones' lengths are each person's own (scripts/data/city3d/townsfolk.py). `bake` works them out for everyone into one
+// picture, three texels for a bone and a row for a moment, which the graphics card reads (folk-look.ts).
+//
+// A person faces +z, y is up and +x is their left; a turn is from how everyone stands in the file, arms hanging.
+import * as THREE from 'three';
+
+export const BONES = ['pelvis', 'spine_01', 'spine_02', 'spine_03', 'neck_01', 'head',
+  'clavicle_l', 'upperarm_l', 'lowerarm_l', 'hand_l', 'thigh_l', 'calf_l', 'foot_l', 'ball_l',
+  'clavicle_r', 'upperarm_r', 'lowerarm_r', 'hand_r', 'thigh_r', 'calf_r', 'foot_r', 'ball_r'];
+const PARENT = [-1, 0, 1, 2, 3, 4, 3, 6, 7, 8, 0, 10, 11, 12, 3, 14, 15, 16, 0, 18, 19, 20];
+
+/** A loop: how many moments it is kept in, and how long it lasts (a walk's length goes by the ground covered). */
+export const CLIPS = {
+  walk: { rows: 32, seconds: 1 },
+  stand: { rows: 16, seconds: 7 },
+  look: { rows: 16, seconds: 9 },
+  talk: { rows: 32, seconds: 5.5 },
+  listen: { rows: 16, seconds: 8 },
+  counter: { rows: 24, seconds: 4 },
+  photo: { rows: 16, seconds: 6 },
+} as const;
+export type Clip = keyof typeof CLIPS;
+const NAMES = Object.keys(CLIPS) as Clip[];
+/** Each loop's first row; every loop has its first moment once more at its end, to blend into. */
+export const START = Object.fromEntries(NAMES.map((c, i) => [c, NAMES.slice(0, i).reduce((a, n) => a + CLIPS[n].rows + 1, 0)])) as Record<Clip, number>;
+export const ROWS = NAMES.reduce((a, n) => a + CLIPS[n].rows + 1, 0);
+
+const RAD = Math.PI / 180, TAU = Math.PI * 2;
+/** A turn, in degrees: `f` swings a leg or an arm ahead (and bends the trunk back), `y` turns to their left, `r` swings a
+ * hanging limb to their left (and tips the trunk to their right). */
+const q = (f: number, y = 0, r = 0) => new THREE.Quaternion().setFromEuler(new THREE.Euler(-f * RAD, y * RAD, r * RAD, 'YZX'));
+
+/** A curve through a step from its marks ([share of the step, value], from 0 to 1), smooth, meeting itself. */
+function curve(marks: [number, number][]) {
+  const n = marks.length - 1;
+  const at = (i: number): [number, number] => i < 0 ? [marks[n + i][0] - 1, marks[n + i][1]] : i > n ? [marks[i - n][0] + 1, marks[i - n][1]] : marks[i];
+  return (p: number) => {
+    p -= Math.floor(p);
+    let i = 0;
+    while (i < n - 1 && marks[i + 1][0] <= p) i++;
+    const [a, b, c, d] = [at(i - 1), at(i), at(i + 1), at(i + 2)], h = c[0] - b[0], t = (p - b[0]) / h;
+    const m0 = ((c[1] - a[1]) / (c[0] - a[0])) * h, m1 = ((d[1] - b[1]) / (d[0] - b[0])) * h, t2 = t * t, t3 = t2 * t;
+    return b[1] * (2 * t3 - 3 * t2 + 1) + m0 * (t3 - 2 * t2 + t) + c[1] * (3 * t2 - 2 * t3) + m1 * (t3 - t2);
+  };
+}
+// Through a step, from one touch of a heel to its next: the thigh ahead, the knee and the toes bent, the foot raised.
+const HIP = curve([[0, 27], [0.1, 24], [0.3, 5], [0.5, -11], [0.6, -5], [0.72, 14], [0.86, 29], [0.95, 29], [1, 27]]);
+const KNEE = curve([[0, 4], [0.14, 15], [0.38, 5], [0.5, 10], [0.62, 38], [0.73, 58], [0.86, 27], [0.96, 4], [1, 4]]);
+const ANKLE = curve([[0, 1], [0.07, -5], [0.2, 3], [0.44, 9], [0.55, 2], [0.63, -16], [0.74, -4], [0.86, 2], [1, 1]]);
+const TOES = curve([[0, 0], [0.36, 0], [0.5, 14], [0.6, 26], [0.7, 4], [0.85, 0], [1, 0]]);
+
+/** How someone carries themselves: how far they step and swing their arms, how bent they walk. */
+export interface Manner { stride: number; arms: number; stoop: number }
+
+type Pose = Partial<Record<string, THREE.Quaternion>>;
+/** A pose at a moment (`p`, 0 to 1): turns from the bone before, but for the thighs and upper arms, whose are from
+ * upright, so that the hips and the shoulders can turn without them; and how far the hips move aside. */
+interface Moment { turn: Pose; free: Pose; aside: number }
+
+function walk(p: number, m: Manner): Moment {
+  const turn: Pose = {}, free: Pose = {}, w = p * TAU;
+  for (const [s, o, sx] of [['l', 0, 1], ['r', 0.5, -1]] as const) {
+    const k = m.stride;
+    free[`thigh_${s}`] = q(HIP(p + o) * k + m.stoop * 0.3, 0, -1.1 * Math.sin(w));
+    turn[`calf_${s}`] = q(-(KNEE(p + o) * (0.45 + 0.55 * k) + m.stoop * 0.5));
+    turn[`foot_${s}`] = q(ANKLE(p + o) * k);
+    turn[`ball_${s}`] = q(TOES(p + o) * k);
+    const swing = -Math.cos((p + o) * TAU + 0.25) * m.arms;
+    free[`upperarm_${s}`] = q(-1 + 17 * swing, 0, -3 * sx);
+    turn[`lowerarm_${s}`] = q(2 + 11 * m.arms * (0.5 + 0.5 * swing), 0, 0);
+    turn[`hand_${s}`] = q(-3 + 3 * swing);
+  }
+  turn.pelvis = q(-2, -5 * Math.cos(w) * m.stride, 3.2 * Math.sin(w));
+  turn.spine_01 = q(-1 - m.stoop * 0.4, 2 * Math.cos(w) * m.stride, -1.5 * Math.sin(w));
+  turn.spine_02 = q(-m.stoop * 0.5, 5 * Math.cos(w) * m.stride, -1.6 * Math.sin(w));
+  turn.spine_03 = q(-m.stoop * 0.5, 4 * Math.cos(w) * m.stride, -0.8 * Math.sin(w));
+  turn.neck_01 = q(1 + m.stoop * 0.6, -3 * Math.cos(w) * m.stride, 0);
+  turn.head = q(2 + m.stoop * 0.7, -3 * Math.cos(w) * m.stride, 0.7 * Math.sin(w));
+  return { turn, free, aside: 0.016 * Math.sin(w) };
+}
+
+/** Standing on one leg more than the other (`on`: +1 the left), breathing, shifting a little. */
+function standing(p: number, m: Manner, on: number, sway = 1): Moment {
+  const turn: Pose = {}, free: Pose = {}, w = p * TAU, s = Math.sin(w) * sway, b = Math.sin(w * 2 + 0.6);
+  const lean = 2.6 + 0.7 * s;
+  turn.pelvis = q(0.5, -on * 3, on * lean);
+  turn.spine_01 = q(-0.5 - m.stoop * 0.5, on * 1, -on * lean * 0.7);
+  turn.spine_02 = q(0.5 * b - m.stoop * 0.5, on * 1, -on * lean * 0.7);
+  turn.spine_03 = q(0.6 * b - m.stoop * 0.4, on * 1, on * 0.6);
+  turn.neck_01 = q(m.stoop * 0.6);
+  turn.head = q(m.stoop * 0.7, 0, 0);
+  for (const [a, sx] of [['l', 1], ['r', -1]] as const) {
+    const rest = sx !== on;
+    free[`thigh_${a}`] = q(rest ? 9 : 0, 0, sx * (rest ? 2.5 : -1.8) - on * 0.6);
+    turn[`calf_${a}`] = q(rest ? -15 : -1);
+    turn[`foot_${a}`] = q(rest ? 5 : 1, rest ? sx * 14 : sx * 5);
+    free[`upperarm_${a}`] = q(1 + 1.2 * s, 0, -3 * sx - on * 0.8);
+    turn[`lowerarm_${a}`] = q(4 + 2 * s);
+  }
+  return { turn, free, aside: on * 0.026 };
+}
+
+const bump = (p: number, at: number, wide: number) => { const d = Math.abs(((p - at + 1.5) % 1) - 0.5) / wide; return d < 1 ? (1 + Math.cos(d * Math.PI)) / 2 : 0; };
+
+const POSES: Record<Clip, (p: number, m: Manner) => Moment> = {
+  walk,
+  stand: (p, m) => {
+    const o = standing(p, m, 1);
+    o.turn.head = q(m.stoop * 0.7 - 2, 14 * Math.sin(p * TAU) + 5 * Math.sin(p * TAU * 2 + 1), 1.5 * Math.sin(p * TAU));
+    return o;
+  },
+  // Looking at something on show: a hand to the chin, or to the belt under a mantle.
+  look: (p, m) => {
+    const o = standing(p, m, -1, 0.6), k = Math.min(1, m.arms * 1.1);
+    o.turn.spine_03 = q(-5);
+    o.turn.head = q(-9 + 4 * Math.sin(p * TAU * 2), 11 * Math.sin(p * TAU), 0);
+    o.free.upperarm_r = q(3 + 27 * k, 0, 3 + 5 * k);
+    o.turn.lowerarm_r = q(10 + (99 + 4 * Math.sin(p * TAU)) * k, 36 * k, -10 * k);
+    o.turn.hand_r = q(14 * k);
+    o.free.upperarm_l = q(3 + 10 * k, 0, -3);
+    o.turn.lowerarm_l = q(8 + 70 * k, -46 * k, 0);
+    return o;
+  },
+  talk: (p, m) => {
+    const o = standing(p, m, 1), k = m.arms, beat = bump(p, 0.12, 0.13) + bump(p, 0.31, 0.12) * 0.8 + bump(p, 0.68, 0.16), up = bump(p, 0.4, 0.42);
+    o.free.upperarm_r = q((8 + 26 * up) * k, 0, 3 - 14 * up * k);
+    o.turn.lowerarm_r = q(12 + (48 + 34 * up + 15 * beat) * k, 16 * up * k, 0);
+    o.turn.hand_r = q(-14 * beat * k, 0, 0);
+    o.free.upperarm_l = q((5 + 12 * bump(p, 0.68, 0.2)) * k, 0, -2);
+    o.turn.lowerarm_l = q(10 + (26 + 44 * bump(p, 0.68, 0.24)) * k);
+    o.turn.spine_03 = q(-1 - 2.5 * beat, 3 * Math.sin(p * TAU));
+    o.turn.head = q(-1 - 4 * beat, 7 * Math.sin(p * TAU + 0.5), 2 * Math.sin(p * TAU * 2));
+    return o;
+  },
+  // Hands held before them, nodding now and then.
+  listen: (p, m) => {
+    const o = standing(p, m, -1, 0.7), k = m.arms, nod = bump(p, 0.3, 0.05) + bump(p, 0.4, 0.05) + bump(p, 0.82, 0.06);
+    for (const [a, sx] of [['l', 1], ['r', -1]] as const) {
+      o.free[`upperarm_${a}`] = q(4 + 6 * k, 0, -2 * sx);
+      o.turn[`lowerarm_${a}`] = q(8 + 52 * k, -40 * sx * k, -8 * sx * k);
+      o.turn[`hand_${a}`] = q(0, -8 * sx * k);
+    }
+    o.turn.head = q(-2 - 7 * nod, 4 * Math.sin(p * TAU), 2.5);
+    return o;
+  },
+  counter: (p, m) => {
+    const o = standing(p, m, 1, 0.5), s = Math.sin(p * TAU), c = Math.cos(p * TAU);
+    o.turn.spine_01 = q(-6 - m.stoop * 0.4);
+    o.turn.spine_02 = q(-5);
+    o.turn.spine_03 = q(-3, 4 * s);
+    o.free.upperarm_l = q(20 + 5 * s, 0, -2);
+    o.turn.lowerarm_l = q(56 - 7 * s, -14, 0);
+    o.free.upperarm_r = q(24 - 9 * s, 0, 1 - 4 * c);
+    o.turn.lowerarm_r = q(54 + 10 * c, 16 + 9 * s, 0);
+    o.turn.head = q(-13 + 12 * bump(p, 0.75, 0.25), 9 * bump(p, 0.75, 0.25) - 3 * s);
+    return o;
+  },
+  photo: (p, m) => {
+    const o = standing(p, m, -1, 0.6);
+    for (const [a, sx] of [['l', 1], ['r', -1]] as const) {
+      o.free[`upperarm_${a}`] = q(48 + 2 * Math.sin(p * TAU), 0, -4 * sx);
+      o.turn[`lowerarm_${a}`] = q(58, -24 * sx, 0);
+      o.turn[`hand_${a}`] = q(8, -10 * sx);
+    }
+    o.turn.head = q(3, 5 * Math.sin(p * TAU));
+    return o;
+  },
+};
+
+const FREE = new Set(['thigh_l', 'thigh_r', 'upperarm_l', 'upperarm_r']);
+/** The place everyone's bones are measured from, in the picture: nearer than the ground, so that half precision holds. */
+export const MIDDLE = 0.9;
+
+/** One body in one moment: each bone's turn and where it is. */
+function bones(joints: number[][], o: Moment, R: THREE.Quaternion[], at: THREE.Vector3[], hipsAt: number) {
+  const v = new THREE.Vector3();
+  for (let i = 0; i < BONES.length; i++) {
+    const b = BONES[i], up = PARENT[i];
+    if (up < 0) at[i].set(joints[i][0] + o.aside, hipsAt, joints[i][2]);
+    else at[i].copy(v.set(joints[i][0] - joints[up][0], joints[i][1] - joints[up][1], joints[i][2] - joints[up][2]).applyQuaternion(R[up])).add(at[up]);
+    if (FREE.has(b)) R[i].copy(o.free[b] ?? R[up]);
+    else {
+      if (up < 0) R[i].identity(); else R[i].copy(R[up]);
+      const t = o.turn[b];
+      if (t) R[i].multiply(t);
+    }
+  }
+}
+
+const IDX = Object.fromEntries(BONES.map((b, i) => [b, i]));
+/** The soles: under the heel, under the ball of the foot and at the toes' end, from their bones (metres for a grown person). */
+const SOLES: [string, number, number][] = [['foot', 0, -0.055], ['ball', 1, 0], ['ball', 1, 0.055]];
+
+/** Everyone's movements, as a picture of half-precision numbers; and how far each goes in one whole walk (both feet). */
+export function bake(people: { joints: number[][]; manner: Manner }[]): { map: THREE.DataTexture; stride: number[] } {
+  const N = BONES.length, w = N * 3 * people.length, data = new Uint16Array(w * ROWS * 4), half = THREE.DataUtils.toHalfFloat;
+  const R = BONES.map(() => new THREE.Quaternion()), at = BONES.map(() => new THREE.Vector3()), v = new THREE.Vector3(), M = new THREE.Matrix4();
+  const stride: number[] = [];
+  people.forEach(({ joints, manner }, k) => {
+    /** How high the lowest sole is with the hips where they stand in the file. */
+    const lowest = () => {
+      let y = Infinity;
+      for (const s of ['l', 'r']) for (const [b, , dz] of SOLES) {
+        const i = IDX[`${b}_${s}`], j = joints[i];
+        y = Math.min(y, v.set(0, -j[1] + 0.004, dz * (joints[0][1] / 0.9)).applyQuaternion(R[i]).add(at[i]).y);
+      }
+      return y;
+    };
+    for (const clip of NAMES) {
+      const { rows } = CLIPS[clip];
+      let first = 0;
+      for (let r = 0; r <= rows; r++) {
+        const o = POSES[clip]((r % rows) / rows, manner);
+        bones(joints, o, R, at, joints[0][1]);
+        const y = joints[0][1] - lowest() + 0.004;
+        bones(joints, o, R, at, y);
+        if (clip === 'walk') {
+          // How far the foot on the ground goes back between its heel's touch and the other's: half of a whole walk.
+          if (r === 0) first = at[IDX.foot_l].z;
+          if (r === rows / 2) stride[k] = 2 * (first - at[IDX.foot_l].z) * 1.04;
+        }
+        const row = (START[clip] + r) * w * 4 + k * N * 3 * 4;
+        for (let i = 0; i < N; i++) {
+          M.makeRotationFromQuaternion(R[i]);
+          const e = M.elements, j = joints[i], x = j[0], jy = j[1] - MIDDLE, z = j[2];
+          for (let c = 0; c < 3; c++) {
+            const a = e[c], b = e[4 + c], d = e[8 + c], p = (c === 0 ? at[i].x : c === 1 ? at[i].y - MIDDLE : at[i].z) - (a * x + b * jy + d * z), o4 = row + (i * 3 + c) * 4;
+            data[o4] = half(a); data[o4 + 1] = half(b); data[o4 + 2] = half(d); data[o4 + 3] = half(p);
+          }
+        }
+      }
+    }
+  });
+  const map = new THREE.DataTexture(data, w, ROWS, THREE.RGBAFormat, THREE.HalfFloatType);
+  // Between two rows the card blends them by itself.
+  map.magFilter = map.minFilter = THREE.LinearFilter;
+  map.generateMipmaps = false;
+  map.colorSpace = THREE.NoColorSpace;
+  map.needsUpdate = true;
+  return { map, stride };
+}

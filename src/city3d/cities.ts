@@ -17,6 +17,12 @@ export interface City3DDef {
   town?: string;
   /** Where the model's 0, 0 is (the crossing of the two main streets). */
   lat: number; lon: number;
+  /** Where a walker stands who goes to a place in the Go to list, and what they look at: plan metres, x east and y
+   * north. In a place without one they stand as near its middle as they can. */
+  stands?: Record<string, { at: [number, number]; look: [number, number] }>;
+  /** Open squares where people walk across and stand about: along the middle from one end to the other, and how far to
+   * each side it is clear. */
+  squares?: { from: [number, number]; to: [number, number]; half: number }[];
   /** The day the Sun is worked out for: year (AD), month, day of the proleptic Gregorian calendar. */
   day: [number, number, number];
   /** That day in words. */
@@ -37,6 +43,23 @@ export const CITIES_3D: City3DDef[] = [{
   day: [79, 10, 15],
   dayName: () => L('a day in October, AD 79', 'un día de octubre del 79 d. C.'),
   then: () => L('AD 79', '79 d. C.'),
+  squares: [{ from: [-256, -110], to: [-295, -18], half: 17 }], // the forum
+  stands: {
+    crossroads: { at: [2.5, -6], look: [-6, 15] }, // up Via Stabiana, to Vesuvius
+    ow395802069: { at: [-268, -82], look: [-303, 0] }, // the forum, before the Temple of Jupiter
+    ow240573968: { at: [-300, -100], look: [-314, -86] }, // the Temple of Apollo, from its court
+    ow240573966: { at: [-281, -122], look: [-336, -146] }, // the basilica, down its nave
+    ow240639210: { at: [-42, -6], look: [-67, 2] }, // the Stabian Baths' exercise court and pool
+    ow1363332206: { at: [-26, -158], look: [-10, -182] }, // the Triangular Forum, before the Doric temple
+    ow1101753181: { at: [21.5, -81.5], look: [12, -92] }, // the Temple of Isis, by its altar
+    or14673806: { at: [27, -127], look: [18, -105] }, // the Large Theatre, from the orchestra up to the seats
+    or57304: { at: [597, 146], look: [601, 155.5] }, // the amphitheatre's arena
+    lw28929970: { at: [466, 83], look: [597, 130] }, // the Large Palaestra, over the pool to the amphitheatre
+    ow240573967: { at: [-99, 34.5], look: [-107, 41] }, // the Lupanar, on the left at its corner
+    ow240715554: { at: [-289.5, 119.2], look: [-297, 132] }, // the atrium of the House of the Faun
+    or3247807: { at: [-288, 241.5], look: [-302.8, 231] }, // the atrium of the House of the Vettii
+    or14481353: { at: [168.5, -14.4], look: [154, -27] }, // the atrium of the House of Menander
+  },
 }];
 
 export const city3dOf = (id: string) => CITIES_3D.find((c) => c.id === id) ?? null;

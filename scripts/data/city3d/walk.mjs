@@ -1,11 +1,14 @@
 // Where a walker can go in a 3D city: the ground that can be reached on foot from its streets, through its doors, in
-// AD 79 and today. The app (src/city3d/walkmap.ts) finds the way to a tapped place on it, and the way out of a house.
+// AD 79 and today; and the open ground no street leads to in the model (a temple's court, the amphitheatre's arena, a
+// walled garden), where a walker can still be set down. The app (src/city3d/walkmap.ts) finds the way to a tapped place
+// on it, the way out of a house, and the nearest place to stand to where the camera is.
 //   node scripts/data/city3d/walk.mjs            (after build.mjs and build-city.mjs; a few seconds)
 //   node scripts/data/city3d/walk.mjs --check    (is the map the one of the meshes as they are now?)
 // Reads public/data/city3d/pompeii/{crossroads,city}.{json,bin} and the houses' insides; writes walk.bin beside them,
 // gzipped: a head of 32 bytes (the version, how many squares across and down, the west and north edges and a square's
-// side in cm, the print of the meshes it was made from), then a bit for each square, AD 79's and then today's, row
-// after row from the north, each row as its difference from the one above (which packs smaller).
+// side in cm, the print of the meshes it was made from), then a bit for each square: AD 79's streets and all they lead
+// to, today's, AD 79's walled-in open ground, today's; row after row from the north, each row as its difference from the
+// one above (which packs smaller).
 import { readFileSync, writeFileSync } from 'node:fs';
 import { gunzipSync, gzipSync } from 'node:zlib';
 import { createHash } from 'node:crypto';
@@ -15,6 +18,8 @@ import { dirname, join } from 'node:path';
 const DIR = join(dirname(fileURLToPath(import.meta.url)), '../../..', 'public/data/city3d/pompeii');
 /** A square's side, how near a walker comes to a wall (the eye must stay clear of it), the highest step up (m). */
 const CELL = 0.2, CLEAR = 0.27, STEP = 0.45;
+/** The smallest walled-in ground worth standing in (m²). */
+const COURT = 25;
 /** The heights over the ground at which something in the way stops a walker: the knees and the eyes. */
 const BODY = [0.6, 1.5];
 /** What can be walked on (src/city3d/viewer.ts has the same list). */
@@ -56,9 +61,8 @@ function triangles(epoch, each) {
 
 function reachable(epoch) {
   // The ground: the highest within a man's height of the streets, else the lowest above (a bank of ash, a terrace).
-  const g = new Float32Array(w * h).fill(NONE);
+  const g = new Float32Array(w * h).fill(NONE), top = new Float32Array(w * h).fill(NONE);
   triangles(epoch, (t, ground) => {
-    if (!ground) return;
     const ax = t[0], az = t[2], ux = t[3] - ax, uz = t[5] - az, vx = t[6] - ax, vz = t[8] - az, det = ux * vz - vx * uz;
     if (Math.abs(det) < 1e-7) return;
     const i0 = Math.max(0, col(Math.min(ax, t[3], t[6]))), i1 = Math.min(w - 1, col(Math.max(ax, t[3], t[6])));
@@ -67,6 +71,8 @@ function reachable(epoch) {
       const px = x0 + (i + 0.5) * CELL - ax, pz = z0 + (j + 0.5) * CELL - az, u = (px * vz - vx * pz) / det, v = (ux * pz - px * uz) / det;
       if (u < -1e-6 || v < -1e-6 || u + v > 1 + 1e-6) continue;
       const y = t[1] + u * (t[4] - t[1]) + v * (t[7] - t[1]), k = j * w + i, was = g[k];
+      if (y > top[k]) top[k] = y;
+      if (!ground) continue;
       if (y < 1.6 ? was > 1.6 || y > was : was === NONE || (was > 1.6 && y < was)) g[k] = y;
     }
   });
@@ -109,37 +115,54 @@ function reachable(epoch) {
       seen[k] = 1; next[n++] = k;
     }
   }
-  for (let e = 0; e < n; e++) {
-    const k = next[e], i = k % w;
-    for (const o of [i > 0 ? k - 1 : -1, i < w - 1 ? k + 1 : -1, k - w, k + w]) {
-      if (o < 0 || o >= w * h || seen[o] || shut[o] || g[o] === NONE || Math.abs(g[o] - g[k]) > STEP) continue;
-      seen[o] = 1; next[n++] = o;
+  const spread = (e, mark) => {
+    for (; e < n; e++) {
+      const k = next[e], i = k % w;
+      for (const o of [i > 0 ? k - 1 : -1, i < w - 1 ? k + 1 : -1, k - w, k + w]) {
+        if (o < 0 || o >= w * h || seen[o] || shut[o] || g[o] === NONE || Math.abs(g[o] - g[k]) > STEP) continue;
+        seen[o] = mark; next[n++] = o;
+      }
     }
+  };
+  spread(0, 1);
+  const streets = n;
+  // Then from under the open sky wherever no street leads: a court or a garden is kept, a nook between walls is not.
+  let courts = 0;
+  for (let k = 0; k < w * h; k++) {
+    if (seen[k] || shut[k] || g[k] === NONE || top[k] > g[k] + 0.6) continue;
+    const e = n;
+    seen[k] = 2; next[n++] = k;
+    spread(e, 2);
+    if ((n - e) * CELL * CELL >= COURT) courts++;
+    else { for (let a = e; a < n; a++) seen[next[a]] = 3; n = e; }
   }
-  return { seen, n };
+  return { seen, n: streets, courts, inCourts: n - streets };
 }
 
-const stride = Math.ceil(w / 8), out = Buffer.alloc(32 + 2 * stride * h);
-[1, w, h, x0 * 100, z0 * 100, CELL * 100].forEach((v, i) => out.writeInt32LE(Math.round(v), i * 4));
+const stride = Math.ceil(w / 8), out = Buffer.alloc(32 + 4 * stride * h);
+[2, w, h, x0 * 100, z0 * 100, CELL * 100].forEach((v, i) => out.writeInt32LE(Math.round(v), i * 4));
 from.copy(out, 24);
 EPOCHS.forEach((epoch, e) => {
-  const { seen, n } = reachable(epoch), at = 32 + e * stride * h;
-  for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) if (seen[j * w + i]) out[at + j * stride + (i >> 3)] |= 1 << (i & 7);
-  for (let j = h - 1; j > 0; j--) for (let b = 0; b < stride; b++) out[at + j * stride + b] ^= out[at + (j - 1) * stride + b];
+  const { seen, n, courts, inCourts } = reachable(epoch);
+  for (const mark of [1, 2]) {
+    const at = 32 + (e + 2 * (mark - 1)) * stride * h;
+    for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) if (seen[j * w + i] === mark) out[at + j * stride + (i >> 3)] |= 1 << (i & 7);
+    for (let j = h - 1; j > 0; j--) for (let b = 0; b < stride; b++) out[at + j * stride + b] ^= out[at + (j - 1) * stride + b];
+  }
   // How many of the houses to walk into can be: their entrance passages' floors.
   if (epoch === 'then') {
     const lost = {};
     for (const hs of C.houses) for (const r of hs.r) {
       let ok = false;
       for (let d = r[1] + 0.5; d < r[2] - 0.4 && !ok; d += 0.3) for (let l = r[3] + 0.5; l < r[4] - 0.4 && !ok; l += 0.3) {
-        ok = !!seen[row(-(hs.o[1] + d * hs.f[1] + l * hs.l[1])) * w + col(hs.o[0] + d * hs.f[0] + l * hs.l[0])];
+        ok = seen[row(-(hs.o[1] + d * hs.f[1] + l * hs.l[1])) * w + col(hs.o[0] + d * hs.f[0] + l * hs.l[0])] === 1;
       }
       const kind = (lost[C.rooms[r[0]]] ??= [0, 0]);
       kind[0]++; if (ok) kind[1]++;
     }
     console.log('rooms, and those that can be walked into:', Object.entries(lost).map(([k, v]) => `${k} ${v.join('/')}`).join(', '));
   }
-  console.log(`${epoch}: ${(n * CELL * CELL / 1e4).toFixed(1)} ha within reach of the streets`);
+  console.log(`${epoch}: ${(n * CELL * CELL / 1e4).toFixed(1)} ha within reach of the streets, ${(inCourts * CELL * CELL / 1e4).toFixed(1)} ha in ${courts} courts and gardens walled in`);
 });
 const gz = gzipSync(out, { level: 9 });
 gz[9] = 3; // the same bytes from every system

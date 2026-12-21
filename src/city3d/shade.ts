@@ -111,9 +111,12 @@ const CASCADES = 4;
  * its width (their maps are drawn that much wider, to keep the slice in them), so that walking, or people walking,
  * draws the far ones again only now and then: they are most of the town. The first follows the camera. */
 const SLACK = 0.1;
-/** Every how many frames the people's shadows are brought up to date in each cascade, and on which frame of the round
- * (no two on the same frame): in the far ones a person is a texel or two, and a few frames late is not seen. */
-const PEOPLE_EVERY = [1, 4, 8, 16], PEOPLE_ON = [0, 0, 2, 6];
+/** Every how many frames the people's shadows are brought up to date in each cascade. In the far two, from some 80 m on, a
+ * person is a texel or two: they are left out of those, which then need not be drawn again for them (it is most of the
+ * town, and made every eighth frame a long one). */
+const PEOPLE_EVERY = [1, 4];
+/** The layers people are on (viewer.ts: THEN and NOW, PEOPLE further on). */
+const PEOPLE_LAYERS = (1 << 3) | (1 << 4);
 
 const _dir = new THREE.Vector3(), _up = new THREE.Vector3(0, 1, 0), _c = new THREE.Vector3(), _box = new THREE.Box3();
 const _orient = new THREE.Matrix4(), _orientInv = new THREE.Matrix4(), _toLight = new THREE.Matrix4();
@@ -289,15 +292,20 @@ export class Shade {
       const c = shadow.camera as THREE.OrthographicCamera, texel = (c.right - c.left) / shadow.mapSize.width;
       shadow.normalBias = 1.5 * texel;
       shadow.bias = depthBias(c, texel);
-      if (i === 0 ? near : people && n % PEOPLE_EVERY[i] === PEOPLE_ON[i]) shadow.needsUpdate = true;
+      if (i === 0 ? near : people && n % (PEOPLE_EVERY[i] ?? Infinity) === 0) shadow.needsUpdate = true;
     });
   }
 
   /** Draws the view (`meshes`: the town's, for the air's own shadows). */
   render(meshes: THREE.Mesh[]) {
+    const seen = this.camera.layers.mask;
+    this.csm.lights.forEach(({ shadow }, i) => { if (shadow) shadow.camera.layers.mask = i < PEOPLE_EVERY.length ? seen : seen & ~PEOPLE_LAYERS; });
     this.beams.update(meshes);
     this.pipeline.render();
   }
+
+  /** Every shadow of all the camera sees again, as three has it: Compare draws the two times one after the other. */
+  everyone() { for (const { shadow } of this.csm.lights) if (shadow) shadow.camera.layers.mask = 1; }
 
   dispose() {
     this.pipeline.dispose();

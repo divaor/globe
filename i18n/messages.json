@@ -603,7 +603,7 @@
    "en": "3D (preview)",
    "es": "3D (avance)",
    "where": [
-    "src/city3d/cities.ts:55"
+    "src/city3d/cities.ts:78"
    ]
   },
   {
@@ -921,7 +921,7 @@
    "en": "A Roman town in 3D",
    "es": "Una ciudad romana en 3D",
    "where": [
-    "src/city3d/cities.ts:52"
+    "src/city3d/cities.ts:75"
    ]
   },
   {
@@ -2420,7 +2420,7 @@
    "en": "AD 79",
    "es": "79 d. C.",
    "where": [
-    "src/city3d/cities.ts:39"
+    "src/city3d/cities.ts:45"
    ]
   },
   {
@@ -5830,7 +5830,7 @@
    "en": "Back to the street",
    "es": "Volver a la calle",
    "where": [
-    "src/city3d/viewer.ts:248"
+    "src/city3d/viewer.ts:258"
    ]
   },
   {
@@ -8964,7 +8964,7 @@
    "es": "Cerrar",
    "where": [
     "src/app/i18n.ts:82",
-    "src/city3d/viewer.ts:977",
+    "src/city3d/viewer.ts:1062",
     "src/guide/guide.ts:353",
     "src/guide/guide.ts:353",
     "src/space/around.ts:1189"
@@ -8988,7 +8988,7 @@
    "en": "Close the 3D view",
    "es": "Cerrar la vista 3D",
    "where": [
-    "src/city3d/viewer.ts:235",
+    "src/city3d/viewer.ts:244",
     "src/ui/terrain3d.ts:158"
    ]
   },
@@ -9438,7 +9438,7 @@
    "es": "Comparar",
    "where": [
     "src/app/i18n.ts:126",
-    "src/city3d/viewer.ts:237",
+    "src/city3d/viewer.ts:246",
     "src/tools/tools.ts:52",
     "src/tools/tools.ts:150"
    ]
@@ -11893,7 +11893,7 @@
    "en": "Drag to move · two fingers or right-drag to turn · pinch or scroll to zoom · tap a building to read about it",
    "es": "Arrastra para moverte · dos dedos o arrastre derecho para girar · pellizca o usa la rueda para acercar · toca un edificio para saber qué era",
    "where": [
-    "src/city3d/viewer.ts:868"
+    "src/city3d/viewer.ts:953"
    ]
   },
   {
@@ -13434,7 +13434,7 @@
    "en": "Excavated and recorded",
    "es": "Excavado y documentado",
    "where": [
-    "src/city3d/viewer.ts:229"
+    "src/city3d/viewer.ts:238"
    ]
   },
   {
@@ -14635,7 +14635,7 @@
    "en": "Fly",
    "es": "Volar",
    "where": [
-    "src/city3d/viewer.ts:238"
+    "src/city3d/viewer.ts:247"
    ]
   },
   {
@@ -16175,7 +16175,7 @@
    "en": "Go to a place",
    "es": "Ir a un lugar",
    "where": [
-    "src/city3d/viewer.ts:240"
+    "src/city3d/viewer.ts:249"
    ]
   },
   {
@@ -16205,7 +16205,7 @@
    "en": "Go to…",
    "es": "Ir a…",
    "where": [
-    "src/city3d/viewer.ts:373"
+    "src/city3d/viewer.ts:383"
    ]
   },
   {
@@ -18001,7 +18001,7 @@
    "en": "How sure are we?",
    "es": "¿Qué tan seguros estamos?",
    "where": [
-    "src/city3d/viewer.ts:253"
+    "src/city3d/viewer.ts:263"
    ]
   },
   {
@@ -18479,14 +18479,14 @@
    "en": "Imagined",
    "es": "Imaginado",
    "where": [
-    "src/city3d/viewer.ts:229"
+    "src/city3d/viewer.ts:238"
    ]
   },
   {
    "en": "Imagined: in the part still buried, a fountain stands at the crossings, spaced as they are in the excavated part.",
    "es": "Imaginada: en la parte todavía enterrada hay una fuente en los cruces, separadas como en la parte excavada.",
    "where": [
-    "src/city3d/viewer.ts:1043"
+    "src/city3d/viewer.ts:1128"
    ]
   },
   {
@@ -20300,15 +20300,15 @@
    "en": "Its outline is from the excavations, as OpenStreetMap maps them; its walls, roofs and columns are drawn in simple forms.",
    "es": "Su contorno viene de las excavaciones, tal como las recoge OpenStreetMap; sus muros, tejados y columnas están dibujados en formas simples.",
    "where": [
-    "src/city3d/viewer.ts:1047"
+    "src/city3d/viewer.ts:1132"
    ]
   },
   {
    "en": "Its outline is from the excavations, as OpenStreetMap maps them; the rooms, roofs and upper floors are reconstructed.",
    "es": "Su contorno viene de las excavaciones, tal como las recoge OpenStreetMap; las habitaciones, los tejados y los pisos altos están reconstruidos.",
    "where": [
-    "src/city3d/viewer.ts:971",
-    "src/city3d/viewer.ts:1048"
+    "src/city3d/viewer.ts:1056",
+    "src/city3d/viewer.ts:1133"
    ]
   },
   {
@@ -22058,7 +22058,7 @@
    "en": "Like other buildings of the time",
    "es": "Como otros edificios de la época",
    "where": [
-    "src/city3d/viewer.ts:229"
+    "src/city3d/viewer.ts:238"
    ]
   },
   {
@@ -22470,7 +22470,7 @@
    "en": "Loading the town…",
    "es": "Cargando la ciudad…",
    "where": [
-    "src/city3d/viewer.ts:222"
+    "src/city3d/viewer.ts:231"
    ]
   },
   {
@@ -25138,7 +25138,7 @@
    "en": "Move the line between AD 79 and today",
    "es": "Mueve la línea entre el 79 d. C. y hoy",
    "where": [
-    "src/city3d/viewer.ts:233"
+    "src/city3d/viewer.ts:242"
    ]
   },
   {
@@ -29581,8 +29581,8 @@
    "en": "Part of: {0}",
    "es": "Parte de: {0}",
    "where": [
-    "src/city3d/viewer.ts:968",
-    "src/city3d/viewer.ts:1017"
+    "src/city3d/viewer.ts:1053",
+    "src/city3d/viewer.ts:1102"
    ]
   },
   {
@@ -30991,7 +30991,7 @@
    "en": "Pompeii",
    "es": "Pompeya",
    "where": [
-    "src/city3d/cities.ts:30"
+    "src/city3d/cities.ts:36"
    ]
   },
   {
@@ -31194,7 +31194,7 @@
    "en": "Preview",
    "es": "Avance",
    "where": [
-    "src/city3d/viewer.ts:256"
+    "src/city3d/viewer.ts:266"
    ]
   },
   {
@@ -36899,7 +36899,7 @@
    "en": "Survives today",
    "es": "Se conserva hoy",
    "where": [
-    "src/city3d/viewer.ts:229"
+    "src/city3d/viewer.ts:238"
    ]
   },
   {
@@ -37479,7 +37479,7 @@
    "en": "Tap the ground to walk there · drag to look around · tap a building to read about it",
    "es": "Toca el suelo para caminar hasta allí · arrastra para mirar alrededor · toca un edificio para saber qué era",
    "where": [
-    "src/city3d/viewer.ts:867"
+    "src/city3d/viewer.ts:952"
    ]
   },
   {
@@ -38050,7 +38050,7 @@
    "en": "The 3D view could not be loaded; check the connection and try again.",
    "es": "No se pudo cargar la vista 3D; revisa la conexión y vuelve a intentarlo.",
    "where": [
-    "src/city3d/cities.ts:70"
+    "src/city3d/cities.ts:93"
    ]
   },
   {
@@ -41213,7 +41213,7 @@
    "en": "The garden is from the excavations, as OpenStreetMap maps it; the rooms round it are laid out by rule.",
    "es": "El jardín viene de las excavaciones, tal como lo recoge OpenStreetMap; las salas de alrededor están dispuestas según la regla.",
    "where": [
-    "src/city3d/viewer.ts:1019"
+    "src/city3d/viewer.ts:1104"
    ]
   },
   {
@@ -42360,7 +42360,7 @@
    "en": "The rooms are laid out the way Roman houses usually were: the atrium behind the street door, bedrooms round it, the tablinum facing the door, a garden behind. Where they were in this house exactly is reconstructed.",
    "es": "Las salas están dispuestas como solían estarlo las casas romanas: el atrio tras la puerta de la calle, los dormitorios alrededor, el tablinum frente a la puerta y un jardín detrás. Dónde estaban exactamente en esta casa está reconstruido.",
    "where": [
-    "src/city3d/viewer.ts:1020"
+    "src/city3d/viewer.ts:1105"
    ]
   },
   {
@@ -42927,7 +42927,7 @@
    "en": "The town could not be loaded; check the connection and try again.",
    "es": "No se pudo cargar la ciudad; revisa la conexión y vuelve a intentarlo.",
    "where": [
-    "src/city3d/viewer.ts:305"
+    "src/city3d/viewer.ts:315"
    ]
   },
   {
@@ -43089,7 +43089,7 @@
    "en": "The wall’s line is from OpenStreetMap; its height, towers and battlements follow what survives of it.",
    "es": "El trazado de la muralla viene de OpenStreetMap; su altura, sus torres y sus almenas siguen lo que se conserva de ella.",
    "where": [
-    "src/city3d/viewer.ts:1045"
+    "src/city3d/viewer.ts:1130"
    ]
   },
   {
@@ -43146,7 +43146,7 @@
    "en": "The whole town inside its walls, and the crossroads of Via dell’Abbondanza and Via Stabiana in detail",
    "es": "Toda la ciudad dentro de sus murallas, y el cruce de la Via dell’Abbondanza y la Via Stabiana en detalle",
    "where": [
-    "src/city3d/cities.ts:31"
+    "src/city3d/cities.ts:37"
    ]
   },
   {
@@ -43615,7 +43615,7 @@
    "en": "This device cannot draw 3D (WebGL 2 is needed).",
    "es": "Este dispositivo no puede dibujar en 3D (hace falta WebGL 2).",
    "where": [
-    "src/city3d/viewer.ts:290",
+    "src/city3d/viewer.ts:300",
     "src/ui/terrain3d.ts:178"
    ]
   },
@@ -44222,7 +44222,7 @@
    "en": "Time of day",
    "es": "Hora del día",
    "where": [
-    "src/city3d/viewer.ts:250"
+    "src/city3d/viewer.ts:260"
    ]
   },
   {
@@ -44443,9 +44443,9 @@
    "where": [
     "src/app/i18n.ts:276",
     "src/app/i18n.ts:344",
-    "src/city3d/viewer.ts:232",
-    "src/city3d/viewer.ts:237",
-    "src/city3d/viewer.ts:983"
+    "src/city3d/viewer.ts:241",
+    "src/city3d/viewer.ts:246",
+    "src/city3d/viewer.ts:1068"
    ]
   },
   {
@@ -46531,14 +46531,14 @@
    "en": "Walk",
    "es": "Caminar",
    "where": [
-    "src/city3d/viewer.ts:238"
+    "src/city3d/viewer.ts:247"
    ]
   },
   {
    "en": "Walk through {0}",
    "es": "Recorrer {0}",
    "where": [
-    "src/city3d/cities.ts:52"
+    "src/city3d/cities.ts:75"
    ]
   },
   {
@@ -47742,8 +47742,8 @@
    "en": "Where exactly its walls and rooms were is reconstructed from other buildings of the time.",
    "es": "Dónde estaban exactamente sus paredes y habitaciones está reconstruido a partir de otros edificios de la época.",
    "where": [
-    "src/city3d/viewer.ts:972",
-    "src/city3d/viewer.ts:1049"
+    "src/city3d/viewer.ts:1057",
+    "src/city3d/viewer.ts:1134"
    ]
   },
   {
@@ -47977,7 +47977,7 @@
    "en": "Where it stands is from OpenStreetMap; its form follows the town’s other fountains.",
    "es": "Dónde está viene de OpenStreetMap; su forma sigue la de las demás fuentes de la ciudad.",
    "where": [
-    "src/city3d/viewer.ts:1043"
+    "src/city3d/viewer.ts:1128"
    ]
   },
   {
@@ -50697,7 +50697,7 @@
    "en": "a day in October, AD 79",
    "es": "un día de octubre del 79 d. C.",
    "where": [
-    "src/city3d/cities.ts:38"
+    "src/city3d/cities.ts:44"
    ]
   },
   {
@@ -54942,9 +54942,9 @@
    "en": "{0} in 3D",
    "es": "{0} en 3D",
    "where": [
-    "src/city3d/cities.ts:52",
-    "src/city3d/cities.ts:55",
-    "src/city3d/viewer.ts:254"
+    "src/city3d/cities.ts:75",
+    "src/city3d/cities.ts:78",
+    "src/city3d/viewer.ts:264"
    ]
   },
   {
@@ -55881,7 +55881,7 @@
    "en": "{0} today",
    "es": "{0} hoy",
    "where": [
-    "src/city3d/viewer.ts:633"
+    "src/city3d/viewer.ts:644"
    ]
   },
   {
@@ -56046,21 +56046,21 @@
    "en": "{0} · Roman hour {1} of 12",
    "es": "{0} · hora romana {1} de 12",
    "where": [
-    "src/city3d/viewer.ts:560"
+    "src/city3d/viewer.ts:571"
    ]
   },
   {
    "en": "{0} · after sunset",
    "es": "{0} · después de la puesta del sol",
    "where": [
-    "src/city3d/viewer.ts:561"
+    "src/city3d/viewer.ts:572"
    ]
   },
   {
    "en": "{0} · before sunrise",
    "es": "{0} · antes de la salida del sol",
    "where": [
-    "src/city3d/viewer.ts:561"
+    "src/city3d/viewer.ts:572"
    ]
   },
   {
@@ -56145,7 +56145,7 @@
    "en": "{0}, {1} and today",
    "es": "{0}, {1} y hoy",
    "where": [
-    "src/city3d/viewer.ts:633"
+    "src/city3d/viewer.ts:644"
    ]
   },
   {
@@ -56166,8 +56166,8 @@
    "en": "{0}:",
    "es": "{0}:",
    "where": [
-    "src/city3d/viewer.ts:982",
-    "src/city3d/viewer.ts:983"
+    "src/city3d/viewer.ts:1067",
+    "src/city3d/viewer.ts:1068"
    ]
   },
   {

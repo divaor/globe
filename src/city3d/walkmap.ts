@@ -1,7 +1,8 @@
 // Where a walker can go: the ground within reach of the streets, through the doors, worked out ahead of time from the
 // town's meshes (scripts/data/city3d/walk.mjs, which describes the file). A tap on the ground walked straight at it and
 // stopped at the first wall, so whoever had gone into a house could only leave by lining up its doors one by one; now
-// the way there is found on this map, and so is the way out to the street. Loaded when somebody first walks.
+// the way there is found on this map, and so is the way out to the street. It also knows the open ground no street leads
+// to (a temple's court, the amphitheatre's arena), so that a walker can be set down where the camera is.
 import type { Time } from './townlight';
 
 /** A place on the ground: x and z in metres, as the scene has them. */
@@ -11,30 +12,42 @@ export type Spot = [number, number];
 const ROOM = 45, MOST = 1_500_000;
 
 export class WalkMap {
-  private constructor(private readonly bits: Record<Time, Uint8Array>, readonly w: number, readonly h: number, private readonly x0: number, private readonly z0: number, private readonly cell: number, private readonly stride: number) {}
+  /** Of each time: the streets and all they lead to, and the walled-in ground, where a way never crosses from one to the
+   * other. */
+  private constructor(private readonly bits: Record<Time, [Uint8Array, Uint8Array]>, readonly w: number, readonly h: number, private readonly x0: number, private readonly z0: number, private readonly cell: number, private readonly stride: number) {}
 
   static read(buf: ArrayBuffer): WalkMap {
     const [version, w, h, x0, z0, cell] = new Int32Array(buf, 0, 6), stride = Math.ceil(w / 8), n = stride * h;
-    if (version !== 1 || buf.byteLength !== 32 + 2 * n) throw new Error('not a walkers’ map');
-    const [then, now] = [0, 1].map((k) => {
+    if (version !== 2 || buf.byteLength !== 32 + 4 * n) throw new Error('not a walkers’ map');
+    const [then, now, thenIn, nowIn] = [0, 1, 2, 3].map((k) => {
       const b = new Uint8Array(buf, 32 + k * n, n);
       for (let i = stride; i < n; i++) b[i] ^= b[i - stride];
       return b;
     });
-    return new WalkMap({ then, now }, w, h, x0 / 100, z0 / 100, cell / 100, stride);
+    return new WalkMap({ then: [then, thenIn], now: [now, nowIn] }, w, h, x0 / 100, z0 / 100, cell / 100, stride);
   }
 
   private open(b: Uint8Array, i: number, j: number) {
     return i >= 0 && j >= 0 && i < this.w && j < this.h && (b[j * this.stride + (i >> 3)] >> (i & 7) & 1) === 1;
   }
 
-  /** The nearest place to one that a walker can reach from the streets, `reach` metres off at most. */
-  near(time: Time, [x, z]: Spot, reach: number): Spot | null {
-    const b = this.bits[time], { cell, x0, z0 } = this, ci = Math.floor((x - x0) / cell), cj = Math.floor((z - z0) / cell);
-    if (this.open(b, ci, cj)) return [x, z];
+  /** The ground a place is on: what the streets lead to, or else the walled-in. */
+  private ground(time: Time, [x, z]: Spot) {
+    const [streets, courts] = this.bits[time], i = Math.floor((x - this.x0) / this.cell), j = Math.floor((z - this.z0) / this.cell);
+    return this.open(streets, i, j) ? streets : this.open(courts, i, j) ? courts : null;
+  }
+
+  /** Whether the streets lead to a place. */
+  fromStreet(time: Time, p: Spot) { return this.ground(time, p) === this.bits[time][0]; }
+
+  /** The nearest place to one that a walker can stand at, `reach` metres off at most; `on`: on the ground that this
+   * other place is on. */
+  near(time: Time, [x, z]: Spot, reach: number, on?: Spot | null): Spot | null {
+    const only = on && this.ground(time, on), [streets, courts] = only ? [only, only] : this.bits[time], { cell, x0, z0 } = this, ci = Math.floor((x - x0) / cell), cj = Math.floor((z - z0) / cell);
+    if (this.open(streets, ci, cj) || this.open(courts, ci, cj)) return [x, z];
     let best: Spot | null = null, bd = reach;
     for (let r = 1; r * cell <= bd + cell; r++) for (let j = -r; j <= r; j++) for (let i = -r; i <= r; i += Math.abs(j) === r ? 1 : 2 * r) {
-      if (!this.open(b, ci + i, cj + j)) continue;
+      if (!this.open(streets, ci + i, cj + j) && !this.open(courts, ci + i, cj + j)) continue;
       const q: Spot = [x0 + (ci + i + 0.5) * cell, z0 + (cj + j + 0.5) * cell], d = Math.hypot(q[0] - x, q[1] - z);
       if (d < bd) { bd = d; best = q; }
     }
@@ -49,7 +62,8 @@ export class WalkMap {
   /** Whether one can walk straight from (just about) one place to another. */
   clear(time: Time, p: Spot, q: Spot) {
     const a = this.near(time, p, 0.8), c = this.near(time, q, 0.8);
-    return !!a && !!c && this.straight(this.bits[time], a, c);
+    const b = a && this.ground(time, a);
+    return !!b && !!c && this.straight(b, a, c);
   }
 
   private straight(b: Uint8Array, p: Spot, q: Spot) {
@@ -63,8 +77,9 @@ export class WalkMap {
   /** The shortest way on foot from one place to the nearest of others, as the corners to walk by (the last is where it
    * ends); null if there is none near enough. */
   way(time: Time, from: Spot, to: Spot[]): Spot[] | null {
-    const b = this.bits[time], { cell, x0, z0 } = this, start = this.near(time, from, 1.2);
-    if (!start || !to.length) return null;
+    const { cell, x0, z0 } = this, start = this.near(time, from, 1.2), b = start && this.ground(time, start);
+    if (b) to = to.filter((t) => this.ground(time, t) === b);
+    if (!start || !b || !to.length) return null;
     if (to.length === 1 && this.straight(b, start, to[0])) return [to[0]];
     // The squares looked at: a box round both ends, with room to go round about.
     const xs = [from[0], ...to.map((t) => t[0])], zs = [from[1], ...to.map((t) => t[1])];

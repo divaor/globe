@@ -486,7 +486,7 @@ A backup made as Atlas Globe still opens.
   deep time's impacts. A screen reader hears what the map shows: the projection, the place in the middle, how close,
   the filters, the chosen country and, in time travel, the year; a move with the arrow keys or a new filter is read
   out. Offline, what needs an outside service says so at once instead of waiting; iNaturalist is asked at most 60
-  times a minute, and Wikimedia's sites hear the app's name and version. **About and credits** lists all 75 sources
+  times a minute, and Wikimedia's sites hear the app's name and version. **About and credits** lists all 95 sources
   in nine groups (maps, nature, the Earth, space, history, words, pictures, what is read live, the code), each with
   what it gives the app in plain words, who made it and its licence, in the app's language.
 - **Languages (v0.42.0):** English, Spanish (Latin America's or Spain's), Portuguese (Brazil), French and German,
@@ -1722,6 +1722,12 @@ Trees and fields (Look 4): `scripts/data/city3d/land.mjs` draws the fields round
 out some 28,000 plants for each time, in the gardens and outside (15 seconds; run it after the two builds too; 1.2 MB).
 `src/city3d/grow.ts` grows ten kinds of trees and shrubs in the app, `plants.ts` picks how each is drawn: whole near by,
 simplified farther off, and a picture of it far away.
+The people (Phase 3): `scripts/data/city3d/townsfolk.py` dresses ten kinds of townspeople and six of visitors in Blender
+(5.2; about three minutes for all of them, side by side). The bodies are MakeHuman's (CC0, in `.cache/` like the look
+target's), the clothes are cut and sewn as the real ones were and fall by cloth simulation. It then packs them for the app
+in three versions each (`public/data/city3d/people/`, 2.1 MB). `src/city3d/gait.ts` works out how they walk, stand, talk
+and serve from the turns of their joints, `folk.ts` picks whom to draw and in which version, `folk-look.ts` draws them, and
+`people.ts` says where they go and what they wear.
 
 **Today's cities at past dates** (`scripts/data/cities/build-modern.mjs` builds `public/data/cities/modern.json`,
 v0.69.0; the format in `scripts/data/cities/modern/README.md`): the cities of `modern-pick.mjs` (the app's cities of
