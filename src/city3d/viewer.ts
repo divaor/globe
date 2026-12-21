@@ -275,6 +275,7 @@ export class City3DView {
     this.cleanup.push(() => ro.disconnect());
 
     let plan: Plan, buf: ArrayBuffer, town: Town | null, tbuf: ArrayBuffer | null;
+    const noTown = (e: unknown) => this.fail(L('The town could not be loaded; check the connection and try again.', 'No se pudo cargar la ciudad; revisa la conexión y vuelve a intentarlo.'), String(e));
     try {
       const get = <T>(f: string) => fetch(dataUrl(`${f}.json`)).then((r) => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json() as Promise<T>; });
       [plan, buf, town, tbuf] = await Promise.all([
@@ -283,7 +284,7 @@ export class City3DView {
         this.def.town ? loadBin(dataUrl(`${this.def.town}.bin`)) : Promise.resolve(null),
       ]);
     } catch (e) {
-      return this.fail(L('The town could not be loaded; check the connection and try again.', 'No se pudo cargar la ciudad; revisa la conexión y vuelve a intentarlo.'), String(e));
+      return noTown(e);
     }
     if (this.closed) return;
     this.plan = plan;
@@ -292,8 +293,12 @@ export class City3DView {
 
     // ---- the town: the crossroads in detail and (v0.83.0) the rest of it, in tiles
     const mats = this.mats;
-    this.addMeshes(plan.meshes, buf, mats, false);
-    if (town && tbuf) this.addMeshes(town.meshes, tbuf, mats, true);
+    try {
+      this.addMeshes(plan.meshes, buf, mats, false);
+      if (town && tbuf) this.addMeshes(town.meshes, tbuf, mats, true);
+    } catch (e) {
+      return noTown(e); // a file cut short, or not the one its list describes
+    }
     this.info.meshes = this.meshes.length;
 
     // ---- the light, the sky and the land around
