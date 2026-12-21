@@ -151,7 +151,7 @@ export const pick4 = /*@__PURE__*/ Fn( ( [ s, a, b, c, d ] ) => {
 
 }, { s: 'float', a: 'vec3', b: 'vec3', c: 'vec3', d: 'vec3', return: 'vec3' } );
 
-const colour0 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, uSureC0, uSureC1, uSureC2, uSureC3 ] ) => {
+const colour0 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 
 	const seed = vExt.x.div( 255. );
 	const face = vExt.y;
@@ -176,8 +176,6 @@ const colour0 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, u
 
 	} );
 
-	c.mulAssign( add( .9, mul( .12, fbm( uv.mul( vec2( 1.5, 3. ) ) ) ) ) );
-	c.mulAssign( mix( .78, 1., smoothstep( .3, 1.2, y ) ) );
 
 	If( face.greaterThan( 1.5 ).and( face.lessThan( 2.5 ) ), () => {
 
@@ -185,20 +183,11 @@ const colour0 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, u
 
 	} );
 
-	If( uSure.greaterThan( .5 ), () => {
-
-		const k = int( vExt.z.add( .5 ) );
-		const s = select( k.equal( 0 ), uSureC0, select( k.equal( 1 ), uSureC1, select( k.equal( 2 ), uSureC2, uSureC3 ) ) );
-		const l = dot( c, vec3( .3, .55, .15 ) );
-		c.assign( s.mul( add( .78, mul( .35, l ) ) ) );
-
-	} );
-
 	return srgb( clamp( c, 0., 1. ) );
 
-}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', uSure: 'float', uSureC0: 'vec3', uSureC1: 'vec3', uSureC2: 'vec3', uSureC3: 'vec3', return: 'vec3' } );
+}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
 
-const colour1 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, uSureC0, uSureC1, uSureC2, uSureC3 ] ) => {
+const colour1 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 
 	const seed = vExt.x.div( 255. );
 	const face = vExt.y;
@@ -238,7 +227,6 @@ const colour1 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, u
 	} );
 
 	c.assign( mix( c, vec3( .15, .1, .08 ), line( y.sub( 1.25 ), .02 ).mul( sub( 1., far ) ).mul( sub( 1., plain ) ) ) );
-	c.mulAssign( add( .92, mul( .1, fbm( uv.mul( 2. ) ) ) ) );
 
 	If( face.greaterThan( 1.5 ).and( face.lessThan( 2.5 ) ), () => {
 
@@ -252,20 +240,11 @@ const colour1 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, u
 
 	} );
 
-	If( uSure.greaterThan( .5 ), () => {
-
-		const k = int( vExt.z.add( .5 ) );
-		const s = select( k.equal( 0 ), uSureC0, select( k.equal( 1 ), uSureC1, select( k.equal( 2 ), uSureC2, uSureC3 ) ) );
-		const l = dot( c, vec3( .3, .55, .15 ) );
-		c.assign( s.mul( add( .78, mul( .35, l ) ) ) );
-
-	} );
-
 	return srgb( clamp( c, 0., 1. ) );
 
-}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', uSure: 'float', uSureC0: 'vec3', uSureC1: 'vec3', uSureC2: 'vec3', uSureC3: 'vec3', return: 'vec3' } );
+}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
 
-const colour2 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, uSureC0, uSureC1, uSureC2, uSureC3 ] ) => {
+const colour2 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 
 	const seed = vExt.x.div( 255. );
 	const face = vExt.y;
@@ -275,38 +254,15 @@ const colour2 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, u
 	const far = smoothstep( 25., 140., distance( camPos, vWPos ) );
 	const c = vec3( .8 ).toVar();
 
-	// The ruins: rough stonework (lava, tuff and limestone) in grey mortar, the odd patch of old plaster low down.
+	// The ruins: the old plaster still on them here and there, faded; the rubble it covered is a scan (surface.ts).
 
-	const p = uv.mul( vec2( 4.2, 4.8 ) ).add( seed.mul( 13. ) );
-	const v = voro( p );
-	const st = select( v.y.lessThan( .35 ), vec3( .36, .34, .33 ), select( v.y.lessThan( .7 ), vec3( .7, .6, .44 ), vec3( .76, .72, .62 ) ) ).toVar();
-	st.mulAssign( add( .85, mul( .3, h12( vec2( v.y.mul( 99. ) ) ) ) ) );
-	const mortar = sub( 1., smoothstep( .04, add( .09, mul( .06, far ) ), v.x ) );
-	c.assign( mix( st, vec3( .62, .6, .56 ), mortar ) );
-	const pch = step( .62, fbm( uv.mul( 1.3 ).add( seed.mul( 5. ) ) ) ).mul( step( y, 1.4 ) );
-	c.assign( mix( c, select( face.lessThan( .5 ), vec3( .62, .25, .18 ), vec3( .66, .2, .14 ) ), pch.mul( .85 ) ) );
-	c.mulAssign( mix( .72, 1., smoothstep( .3, 1.4, y ) ) );
-
-	If( face.greaterThan( 1.5 ).and( face.lessThan( 2.5 ) ), () => {
-
-		c.assign( mix( vec3( .5, .47, .42 ), vec3( .42, .5, .3 ), step( .55, fbm( xz.mul( 2. ) ) ) ) );
-
-	} );
-
-	If( uSure.greaterThan( .5 ), () => {
-
-		const k = int( vExt.z.add( .5 ) );
-		const s = select( k.equal( 0 ), uSureC0, select( k.equal( 1 ), uSureC1, select( k.equal( 2 ), uSureC2, uSureC3 ) ) );
-		const l = dot( c, vec3( .3, .55, .15 ) );
-		c.assign( s.mul( add( .78, mul( .35, l ) ) ) );
-
-	} );
+	c.assign( select( face.lessThan( .5 ), vec3( .62, .25, .18 ), vec3( .66, .2, .14 ) ) );
 
 	return srgb( clamp( c, 0., 1. ) );
 
-}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', uSure: 'float', uSureC0: 'vec3', uSureC1: 'vec3', uSureC2: 'vec3', uSureC3: 'vec3', return: 'vec3' } );
+}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
 
-const colour3 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, uSureC0, uSureC1, uSureC2, uSureC3 ] ) => {
+const colour3 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 
 	const seed = vExt.x.div( 255. );
 	const face = vExt.y;
@@ -316,36 +272,20 @@ const colour3 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, u
 	const far = smoothstep( 25., 140., distance( camPos, vWPos ) );
 	const c = vec3( .8 ).toVar();
 
-	// Roof tiles: flat tiles in rows down the slope, round tiles over their joints.
+	// Roof tiles: each a tone of its own; their shapes are in the scans' relief (surface.ts).
 
 	const n = vWNrm.xz;
 	const d = select( length( n ).greaterThan( .05 ), normalize( n ), vec2( 1, 0 ) );
 	const across = dot( xz, vec2( d.y.negate(), d.x ) );
 	const along = dot( xz, d );
-	const t = fract( across.div( .42 ) ).sub( .5 );
-	const row = floor( along.div( .62 ) );
-	const id = h12( vec2( floor( across.div( .42 ) ), row ) );
-	const base = mix( vec3( .7, .34, .2 ), vec3( .8, .47, .29 ), id );
-	const imb = sub( 1., smoothstep( .1, .16, abs( t ) ) );
-	c.assign( base.mul( add( .82, mul( .1, h12( vec2( row, floor( across.div( .42 ) ).add( 3. ) ) ) ) ) ) );
-	c.assign( mix( c, base.mul( add( 1.05, mul( .1, cos( t.mul( 18. ) ) ) ) ), imb.mul( sub( 1., far.mul( .7 ) ) ) ) );
-	c.mulAssign( sub( 1., mul( .25, line( fract( along.div( .62 ) ).sub( .02 ), .03 ) ).mul( sub( 1., imb ) ).mul( sub( 1., far ) ) ) );
-	c.mulAssign( add( .9, mul( .15, fbm( xz.mul( .4 ) ) ) ) );
-
-	If( uSure.greaterThan( .5 ), () => {
-
-		const k = int( vExt.z.add( .5 ) );
-		const s = select( k.equal( 0 ), uSureC0, select( k.equal( 1 ), uSureC1, select( k.equal( 2 ), uSureC2, uSureC3 ) ) );
-		const l = dot( c, vec3( .3, .55, .15 ) );
-		c.assign( s.mul( add( .78, mul( .35, l ) ) ) );
-
-	} );
+	const id = h12( vec2( floor( across.div( .21 ).add( .5 ) ), floor( along.div( .62 ) ) ) );
+	c.assign( mix( vec3( .66, .31, .18 ), vec3( .82, .49, .31 ), mix( id, .5, far ) ) );
 
 	return srgb( clamp( c, 0., 1. ) );
 
-}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', uSure: 'float', uSureC0: 'vec3', uSureC1: 'vec3', uSureC2: 'vec3', uSureC3: 'vec3', return: 'vec3' } );
+}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
 
-const colour4 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, uSureC0, uSureC1, uSureC2, uSureC3 ] ) => {
+const colour4 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 
 	const seed = vExt.x.div( 255. );
 	const face = vExt.y;
@@ -355,30 +295,15 @@ const colour4 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, u
 	const far = smoothstep( 25., 140., distance( camPos, vWPos ) );
 	const c = vec3( .8 ).toVar();
 
-	// Basalt paving: big polygonal blocks, worn smooth in the middle and grooved by the carts' wheels.
+	// Basalt paving: the lava's colour; the blocks, their joints, wear and ruts are in surface.ts.
 
-	const v = voro( xz.mul( 1.55 ) );
-	c.assign( vec3( .26, .27, .29 ).mul( add( .8, mul( .4, v.y ) ) ) );
-	c.assign( mix( c, vec3( .14, .14, .15 ), sub( 1., smoothstep( .02, add( .06, mul( .06, far ) ), v.x ) ) ) );
-	const a = abs( uv.x );
-	const rut = line( a.sub( .72 ), .07 );
-	c.assign( mix( c, c.mul( 1.18 ).add( .02 ), worn( a ).mul( .5 ) ) );
-	c.assign( mix( c, vec3( .11, .11, .12 ), rut.mul( .8 ).mul( sub( 1., far.mul( .6 ) ) ) ) );
-
-	If( uSure.greaterThan( .5 ), () => {
-
-		const k = int( vExt.z.add( .5 ) );
-		const s = select( k.equal( 0 ), uSureC0, select( k.equal( 1 ), uSureC1, select( k.equal( 2 ), uSureC2, uSureC3 ) ) );
-		const l = dot( c, vec3( .3, .55, .15 ) );
-		c.assign( s.mul( add( .78, mul( .35, l ) ) ) );
-
-	} );
+	c.assign( vec3( .26, .27, .29 ) );
 
 	return srgb( clamp( c, 0., 1. ) );
 
-}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', uSure: 'float', uSureC0: 'vec3', uSureC1: 'vec3', uSureC2: 'vec3', uSureC3: 'vec3', return: 'vec3' } );
+}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
 
-const colour5 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, uSureC0, uSureC1, uSureC2, uSureC3 ] ) => {
+const colour5 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 
 	const seed = vExt.x.div( 255. );
 	const face = vExt.y;
@@ -388,28 +313,22 @@ const colour5 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, u
 	const far = smoothstep( 25., 140., distance( camPos, vWPos ) );
 	const c = vec3( .8 ).toVar();
 
-	// Pavements: beaten earth and broken pottery, with white stones set in.
+	// Pavements: beaten earth and broken pottery, with chips of white limestone and red tile set in, scattered, of all
+	// sizes, worn to its level (as the look target has them).
 
-	c.assign( mix( vec3( .6, .47, .36 ), vec3( .66, .55, .43 ), fbm( xz.mul( .8 ) ) ) );
-	const g = xz.mul( 6. );
-	const dot_ = step( .82, h12( floor( g ) ) ).mul( sub( 1., smoothstep( .15, .3, length( fract( g ).sub( .5 ) ) ) ) );
-	c.assign( mix( c, vec3( .9, .88, .82 ), dot_.mul( sub( 1., far ) ) ) );
-	c.mulAssign( add( .9, mul( .15, vnoise( xz.mul( 3. ) ) ) ) );
-
-	If( uSure.greaterThan( .5 ), () => {
-
-		const k = int( vExt.z.add( .5 ) );
-		const s = select( k.equal( 0 ), uSureC0, select( k.equal( 1 ), uSureC1, select( k.equal( 2 ), uSureC2, uSureC3 ) ) );
-		const l = dot( c, vec3( .3, .55, .15 ) );
-		c.assign( s.mul( add( .78, mul( .35, l ) ) ) );
-
-	} );
+	c.assign( mix( vec3( .62, .5, .39 ), vec3( .68, .57, .45 ), vnoise( xz.mul( .8 ) ) ) );
+	const g = xz.mul( 7. );
+	const id = floor( g );
+	const r = h12( id );
+	const size = add( .08, mul( .17, fract( r.mul( 377. ) ) ) );
+	const chip = step( .88, r ).mul( sub( 1., smoothstep( size.mul( .7 ), size, length( fract( g ).sub( .5 ).sub( h22( id ).sub( .5 ).mul( .5 ) ) ) ) ) );
+	c.assign( mix( c, select( fract( r.mul( 913. ) ).greaterThan( .4 ), vec3( .86, .84, .78 ), vec3( .62, .3, .2 ) ), chip.mul( sub( 1., far ) ).mul( .85 ) ) );
 
 	return srgb( clamp( c, 0., 1. ) );
 
-}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', uSure: 'float', uSureC0: 'vec3', uSureC1: 'vec3', uSureC2: 'vec3', uSureC3: 'vec3', return: 'vec3' } );
+}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
 
-const colour6 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, uSureC0, uSureC1, uSureC2, uSureC3 ] ) => {
+const colour6 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 
 	const seed = vExt.x.div( 255. );
 	const face = vExt.y;
@@ -425,22 +344,12 @@ const colour6 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, u
 	const k = floor( u );
 	c.assign( vec3( .48, .46, .43 ).mul( add( .85, mul( .25, h12( vec2( k, 3. ) ) ) ) ) );
 	c.mulAssign( sub( 1., mul( .5, line( fract( u ).sub( .01 ), .012 ) ).mul( sub( 1., far ) ) ) );
-	c.mulAssign( add( .88, mul( .2, fbm( uv.mul( 4. ) ) ) ) );
-
-	If( uSure.greaterThan( .5 ), () => {
-
-		const k = int( vExt.z.add( .5 ) );
-		const s = select( k.equal( 0 ), uSureC0, select( k.equal( 1 ), uSureC1, select( k.equal( 2 ), uSureC2, uSureC3 ) ) );
-		const l = dot( c, vec3( .3, .55, .15 ) );
-		c.assign( s.mul( add( .78, mul( .35, l ) ) ) );
-
-	} );
 
 	return srgb( clamp( c, 0., 1. ) );
 
-}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', uSure: 'float', uSureC0: 'vec3', uSureC1: 'vec3', uSureC2: 'vec3', uSureC3: 'vec3', return: 'vec3' } );
+}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
 
-const colour7 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, uSureC0, uSureC1, uSureC2, uSureC3 ] ) => {
+const colour7 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 
 	const seed = vExt.x.div( 255. );
 	const face = vExt.y;
@@ -459,20 +368,11 @@ const colour7 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, u
 	const dot_ = sub( 1., smoothstep( .08, .14, length( fract( g ).sub( .5 ) ) ) );
 	c.assign( mix( c, vec3( .92, .9, .85 ), dot_.mul( sub( 1., far ) ).mul( .9 ) ) );
 
-	If( uSure.greaterThan( .5 ), () => {
-
-		const k = int( vExt.z.add( .5 ) );
-		const s = select( k.equal( 0 ), uSureC0, select( k.equal( 1 ), uSureC1, select( k.equal( 2 ), uSureC2, uSureC3 ) ) );
-		const l = dot( c, vec3( .3, .55, .15 ) );
-		c.assign( s.mul( add( .78, mul( .35, l ) ) ) );
-
-	} );
-
 	return srgb( clamp( c, 0., 1. ) );
 
-}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', uSure: 'float', uSureC0: 'vec3', uSureC1: 'vec3', uSureC2: 'vec3', uSureC3: 'vec3', return: 'vec3' } );
+}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
 
-const colour8 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, uSureC0, uSureC1, uSureC2, uSureC3 ] ) => {
+const colour8 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 
 	const seed = vExt.x.div( 255. );
 	const face = vExt.y;
@@ -489,20 +389,11 @@ const colour8 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, u
 	c.assign( mix( c, vec3( .2, .33, .14 ), step( .68, fbm( xz.mul( 1.6 ).add( 4. ) ) ) ) );
 	c.mulAssign( add( .9, mul( .15, vnoise( xz.mul( 6. ) ) ) ) );
 
-	If( uSure.greaterThan( .5 ), () => {
-
-		const k = int( vExt.z.add( .5 ) );
-		const s = select( k.equal( 0 ), uSureC0, select( k.equal( 1 ), uSureC1, select( k.equal( 2 ), uSureC2, uSureC3 ) ) );
-		const l = dot( c, vec3( .3, .55, .15 ) );
-		c.assign( s.mul( add( .78, mul( .35, l ) ) ) );
-
-	} );
-
 	return srgb( clamp( c, 0., 1. ) );
 
-}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', uSure: 'float', uSureC0: 'vec3', uSureC1: 'vec3', uSureC2: 'vec3', uSureC3: 'vec3', return: 'vec3' } );
+}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
 
-const colour9 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, uSureC0, uSureC1, uSureC2, uSureC3 ] ) => {
+const colour9 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 
 	const seed = vExt.x.div( 255. );
 	const face = vExt.y;
@@ -517,20 +408,11 @@ const colour9 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, u
 	const v = abs( sin( xz.x.mul( 2.1 ).add( xz.y.mul( 1.3 ) ).add( fbm( xz.mul( 1.5 ) ).mul( 7. ) ) ) );
 	c.assign( vec3( .91, .9, .87 ).sub( vec3( .25 ).mul( sub( 1., smoothstep( 0., .08, v ) ) ) ) );
 
-	If( uSure.greaterThan( .5 ), () => {
-
-		const k = int( vExt.z.add( .5 ) );
-		const s = select( k.equal( 0 ), uSureC0, select( k.equal( 1 ), uSureC1, select( k.equal( 2 ), uSureC2, uSureC3 ) ) );
-		const l = dot( c, vec3( .3, .55, .15 ) );
-		c.assign( s.mul( add( .78, mul( .35, l ) ) ) );
-
-	} );
-
 	return srgb( clamp( c, 0., 1. ) );
 
-}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', uSure: 'float', uSureC0: 'vec3', uSureC1: 'vec3', uSureC2: 'vec3', uSureC3: 'vec3', return: 'vec3' } );
+}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
 
-const colour9Now = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, uSureC0, uSureC1, uSureC2, uSureC3 ] ) => {
+const colour9Now = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 
 	const seed = vExt.x.div( 255. );
 	const face = vExt.y;
@@ -546,20 +428,11 @@ const colour9Now = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure
 	c.assign( vec3( .91, .9, .87 ).sub( vec3( .25 ).mul( sub( 1., smoothstep( 0., .08, v ) ) ) ) );
 	c.assign( mix( c.mul( vec3( .86, .84, .8 ) ), vec3( .55, .52, .47 ), mul( .25, fbm( xz.mul( 3. ) ) ) ) );
 
-	If( uSure.greaterThan( .5 ), () => {
-
-		const k = int( vExt.z.add( .5 ) );
-		const s = select( k.equal( 0 ), uSureC0, select( k.equal( 1 ), uSureC1, select( k.equal( 2 ), uSureC2, uSureC3 ) ) );
-		const l = dot( c, vec3( .3, .55, .15 ) );
-		c.assign( s.mul( add( .78, mul( .35, l ) ) ) );
-
-	} );
-
 	return srgb( clamp( c, 0., 1. ) );
 
-}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', uSure: 'float', uSureC0: 'vec3', uSureC1: 'vec3', uSureC2: 'vec3', uSureC3: 'vec3', return: 'vec3' } );
+}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
 
-const colour10 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, uSureC0, uSureC1, uSureC2, uSureC3 ] ) => {
+const colour10 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 
 	const seed = vExt.x.div( 255. );
 	const face = vExt.y;
@@ -573,23 +446,14 @@ const colour10 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, 
 
 	const f = fbm( xz.mul( .6 ) );
 	c.assign( mix( vec3( .64, .58, .5 ), vec3( .56, .5, .43 ), vnoise( xz.mul( 4. ) ) ) );
-	c.assign( mix( c, vec3( .45, .52, .3 ), smoothstep( .58, .68, f ) ) );
-	c.assign( mix( c, vec3( .6, .38, .3 ), step( .66, fbm( xz.mul( .35 ).add( 9. ) ) ) ) );
-
-	If( uSure.greaterThan( .5 ), () => {
-
-		const k = int( vExt.z.add( .5 ) );
-		const s = select( k.equal( 0 ), uSureC0, select( k.equal( 1 ), uSureC1, select( k.equal( 2 ), uSureC2, uSureC3 ) ) );
-		const l = dot( c, vec3( .3, .55, .15 ) );
-		c.assign( s.mul( add( .78, mul( .35, l ) ) ) );
-
-	} );
+	c.assign( mix( c, vec3( .47, .5, .33 ), smoothstep( .5, .7, f ) ) );
+	c.assign( mix( c, vec3( .6, .45, .37 ), smoothstep( .6, .72, fbm( xz.mul( .35 ).add( 9. ) ) ).mul( .8 ) ) );
 
 	return srgb( clamp( c, 0., 1. ) );
 
-}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', uSure: 'float', uSureC0: 'vec3', uSureC1: 'vec3', uSureC2: 'vec3', uSureC3: 'vec3', return: 'vec3' } );
+}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
 
-const colour11 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, uSureC0, uSureC1, uSureC2, uSureC3 ] ) => {
+const colour11 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 
 	const seed = vExt.x.div( 255. );
 	const face = vExt.y;
@@ -605,20 +469,11 @@ const colour11 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, 
 	c.assign( select( l.greaterThan( - .4 ), vec3( .42, .33, .25 ), select( l.greaterThan( - 1.4 ), vec3( .33, .3, .28 ), select( l.greaterThan( - 2.2 ), vec3( .47, .39, .3 ), vec3( .36, .29, .23 ) ) ) ) );
 	c.mulAssign( add( .9, mul( .12, vnoise( vec2( xz.x.add( xz.y ), y ).mul( 3. ) ) ) ) );
 
-	If( uSure.greaterThan( .5 ), () => {
-
-		const k = int( vExt.z.add( .5 ) );
-		const s = select( k.equal( 0 ), uSureC0, select( k.equal( 1 ), uSureC1, select( k.equal( 2 ), uSureC2, uSureC3 ) ) );
-		const l = dot( c, vec3( .3, .55, .15 ) );
-		c.assign( s.mul( add( .78, mul( .35, l ) ) ) );
-
-	} );
-
 	return srgb( clamp( c, 0., 1. ) );
 
-}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', uSure: 'float', uSureC0: 'vec3', uSureC1: 'vec3', uSureC2: 'vec3', uSureC3: 'vec3', return: 'vec3' } );
+}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
 
-const colour12 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, uSureC0, uSureC1, uSureC2, uSureC3 ] ) => {
+const colour12 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 
 	const seed = vExt.x.div( 255. );
 	const face = vExt.y;
@@ -629,20 +484,11 @@ const colour12 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, 
 	const c = vec3( .8 ).toVar();
 	c.assign( vec3( .4, .39, .38 ).mul( add( .85, mul( .2, vnoise( xz.mul( 9. ) ) ) ) ) );
 
-	If( uSure.greaterThan( .5 ), () => {
-
-		const k = int( vExt.z.add( .5 ) );
-		const s = select( k.equal( 0 ), uSureC0, select( k.equal( 1 ), uSureC1, select( k.equal( 2 ), uSureC2, uSureC3 ) ) );
-		const l = dot( c, vec3( .3, .55, .15 ) );
-		c.assign( s.mul( add( .78, mul( .35, l ) ) ) );
-
-	} );
-
 	return srgb( clamp( c, 0., 1. ) );
 
-}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', uSure: 'float', uSureC0: 'vec3', uSureC1: 'vec3', uSureC2: 'vec3', uSureC3: 'vec3', return: 'vec3' } );
+}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
 
-const colour13 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, uSureC0, uSureC1, uSureC2, uSureC3 ] ) => {
+const colour13 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 
 	const seed = vExt.x.div( 255. );
 	const face = vExt.y;
@@ -651,22 +497,13 @@ const colour13 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, 
 	const y = vWPos.y;
 	const far = smoothstep( 25., 140., distance( camPos, vWPos ) );
 	const c = vec3( .8 ).toVar();
-	c.assign( mix( vec3( .74, .44, .29 ), vec3( .82, .58, .4 ), seed ).mul( add( .9, mul( .1, sin( y.mul( 40. ) ) ) ) ) );
-
-	If( uSure.greaterThan( .5 ), () => {
-
-		const k = int( vExt.z.add( .5 ) );
-		const s = select( k.equal( 0 ), uSureC0, select( k.equal( 1 ), uSureC1, select( k.equal( 2 ), uSureC2, uSureC3 ) ) );
-		const l = dot( c, vec3( .3, .55, .15 ) );
-		c.assign( s.mul( add( .78, mul( .35, l ) ) ) );
-
-	} );
+	c.assign( mix( vec3( .74, .44, .29 ), vec3( .82, .58, .4 ), seed ).mul( add( .95, mul( .035, sin( y.mul( 40. ) ) ) ) ) );
 
 	return srgb( clamp( c, 0., 1. ) );
 
-}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', uSure: 'float', uSureC0: 'vec3', uSureC1: 'vec3', uSureC2: 'vec3', uSureC3: 'vec3', return: 'vec3' } );
+}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
 
-const colour14 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, uSureC0, uSureC1, uSureC2, uSureC3 ] ) => {
+const colour14 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 
 	const seed = vExt.x.div( 255. );
 	const face = vExt.y;
@@ -690,20 +527,11 @@ const colour14 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, 
 
 	} );
 
-	If( uSure.greaterThan( .5 ), () => {
-
-		const k = int( vExt.z.add( .5 ) );
-		const s = select( k.equal( 0 ), uSureC0, select( k.equal( 1 ), uSureC1, select( k.equal( 2 ), uSureC2, uSureC3 ) ) );
-		const l = dot( c, vec3( .3, .55, .15 ) );
-		c.assign( s.mul( add( .78, mul( .35, l ) ) ) );
-
-	} );
-
 	return srgb( clamp( c, 0., 1. ) );
 
-}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', uSure: 'float', uSureC0: 'vec3', uSureC1: 'vec3', uSureC2: 'vec3', uSureC3: 'vec3', return: 'vec3' } );
+}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
 
-const colour15 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, uSureC0, uSureC1, uSureC2, uSureC3 ] ) => {
+const colour15 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 
 	const seed = vExt.x.div( 255. );
 	const face = vExt.y;
@@ -714,20 +542,11 @@ const colour15 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, 
 	const c = vec3( .8 ).toVar();
 	c.assign( mix( vec3( .56, .42, .33 ), vec3( .25, .22, .2 ), smoothstep( 1.6, 2.4, y ) ).mul( add( .85, mul( .2, fbm( xz.mul( 5. ).add( y ) ) ) ) ) );
 
-	If( uSure.greaterThan( .5 ), () => {
-
-		const k = int( vExt.z.add( .5 ) );
-		const s = select( k.equal( 0 ), uSureC0, select( k.equal( 1 ), uSureC1, select( k.equal( 2 ), uSureC2, uSureC3 ) ) );
-		const l = dot( c, vec3( .3, .55, .15 ) );
-		c.assign( s.mul( add( .78, mul( .35, l ) ) ) );
-
-	} );
-
 	return srgb( clamp( c, 0., 1. ) );
 
-}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', uSure: 'float', uSureC0: 'vec3', uSureC1: 'vec3', uSureC2: 'vec3', uSureC3: 'vec3', return: 'vec3' } );
+}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
 
-const colour16 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, uSureC0, uSureC1, uSureC2, uSureC3 ] ) => {
+const colour16 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 
 	const seed = vExt.x.div( 255. );
 	const face = vExt.y;
@@ -738,20 +557,11 @@ const colour16 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, 
 	const c = vec3( .8 ).toVar();
 	c.assign( vec3( .34, .33, .33 ).mul( add( .8, mul( .35, vnoise( vec2( xz.x.add( xz.y ), y ).mul( 14. ) ) ) ) ) );
 
-	If( uSure.greaterThan( .5 ), () => {
-
-		const k = int( vExt.z.add( .5 ) );
-		const s = select( k.equal( 0 ), uSureC0, select( k.equal( 1 ), uSureC1, select( k.equal( 2 ), uSureC2, uSureC3 ) ) );
-		const l = dot( c, vec3( .3, .55, .15 ) );
-		c.assign( s.mul( add( .78, mul( .35, l ) ) ) );
-
-	} );
-
 	return srgb( clamp( c, 0., 1. ) );
 
-}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', uSure: 'float', uSureC0: 'vec3', uSureC1: 'vec3', uSureC2: 'vec3', uSureC3: 'vec3', return: 'vec3' } );
+}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
 
-const colour17 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, uSureC0, uSureC1, uSureC2, uSureC3 ] ) => {
+const colour17 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 
 	const seed = vExt.x.div( 255. );
 	const face = vExt.y;
@@ -783,20 +593,11 @@ const colour17 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, 
 
 	c.assign( mix( c, vec3( .75, .65, .5 ), sub( 1., smoothstep( .95, 1., length( q.sub( vec2( .5, .34 ) ).div( vec2( .08, .1 ) ) ) ) ) ) );
 
-	If( uSure.greaterThan( .5 ), () => {
-
-		const k = int( vExt.z.add( .5 ) );
-		const s = select( k.equal( 0 ), uSureC0, select( k.equal( 1 ), uSureC1, select( k.equal( 2 ), uSureC2, uSureC3 ) ) );
-		const l = dot( c, vec3( .3, .55, .15 ) );
-		c.assign( s.mul( add( .78, mul( .35, l ) ) ) );
-
-	} );
-
 	return srgb( clamp( c, 0., 1. ) );
 
-}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', uSure: 'float', uSureC0: 'vec3', uSureC1: 'vec3', uSureC2: 'vec3', uSureC3: 'vec3', return: 'vec3' } );
+}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
 
-const colour17Now = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, uSureC0, uSureC1, uSureC2, uSureC3 ] ) => {
+const colour17Now = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 
 	const seed = vExt.x.div( 255. );
 	const face = vExt.y;
@@ -829,20 +630,11 @@ const colour17Now = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSur
 	c.assign( mix( c, vec3( .75, .65, .5 ), sub( 1., smoothstep( .95, 1., length( q.sub( vec2( .5, .34 ) ).div( vec2( .08, .1 ) ) ) ) ) ) );
 	c.assign( mix( c, vec3( .78, .72, .62 ), add( .45, mul( .4, step( .55, fbm( q.mul( 6. ) ) ) ) ) ) );
 
-	If( uSure.greaterThan( .5 ), () => {
-
-		const k = int( vExt.z.add( .5 ) );
-		const s = select( k.equal( 0 ), uSureC0, select( k.equal( 1 ), uSureC1, select( k.equal( 2 ), uSureC2, uSureC3 ) ) );
-		const l = dot( c, vec3( .3, .55, .15 ) );
-		c.assign( s.mul( add( .78, mul( .35, l ) ) ) );
-
-	} );
-
 	return srgb( clamp( c, 0., 1. ) );
 
-}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', uSure: 'float', uSureC0: 'vec3', uSureC1: 'vec3', uSureC2: 'vec3', uSureC3: 'vec3', return: 'vec3' } );
+}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
 
-const colour18 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, uSureC0, uSureC1, uSureC2, uSureC3 ] ) => {
+const colour18 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 
 	const seed = vExt.x.div( 255. );
 	const face = vExt.y;
@@ -853,20 +645,11 @@ const colour18 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, 
 	const c = vec3( .8 ).toVar();
 	c.assign( vec3( .66, .38, .25 ) );
 
-	If( uSure.greaterThan( .5 ), () => {
-
-		const k = int( vExt.z.add( .5 ) );
-		const s = select( k.equal( 0 ), uSureC0, select( k.equal( 1 ), uSureC1, select( k.equal( 2 ), uSureC2, uSureC3 ) ) );
-		const l = dot( c, vec3( .3, .55, .15 ) );
-		c.assign( s.mul( add( .78, mul( .35, l ) ) ) );
-
-	} );
-
 	return srgb( clamp( c, 0., 1. ) );
 
-}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', uSure: 'float', uSureC0: 'vec3', uSureC1: 'vec3', uSureC2: 'vec3', uSureC3: 'vec3', return: 'vec3' } );
+}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
 
-const colour19 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, uSureC0, uSureC1, uSureC2, uSureC3 ] ) => {
+const colour19 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 
 	const seed = vExt.x.div( 255. );
 	const face = vExt.y;
@@ -882,20 +665,11 @@ const colour19 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, 
 	const fres = pow( sub( 1., max( V.y, 0. ) ), 3. );
 	c.assign( mix( vec3( .16, .3, .32 ), vec3( .62, .75, .85 ), add( .35, mul( .55, fres ) ) ).mul( add( .92, mul( .1, vnoise( xz.mul( 5. ) ) ) ) ) );
 
-	If( uSure.greaterThan( .5 ), () => {
-
-		const k = int( vExt.z.add( .5 ) );
-		const s = select( k.equal( 0 ), uSureC0, select( k.equal( 1 ), uSureC1, select( k.equal( 2 ), uSureC2, uSureC3 ) ) );
-		const l = dot( c, vec3( .3, .55, .15 ) );
-		c.assign( s.mul( add( .78, mul( .35, l ) ) ) );
-
-	} );
-
 	return srgb( clamp( c, 0., 1. ) );
 
-}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', uSure: 'float', uSureC0: 'vec3', uSureC1: 'vec3', uSureC2: 'vec3', uSureC3: 'vec3', return: 'vec3' } );
+}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
 
-const colour20 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, uSureC0, uSureC1, uSureC2, uSureC3 ] ) => {
+const colour20 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 
 	const seed = vExt.x.div( 255. );
 	const face = vExt.y;
@@ -910,20 +684,11 @@ const colour20 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, 
 	const fl = add( .88, mul( .12, cos( uv.x.mul( 6.2832 ).mul( 18. ) ) ) );
 	c.assign( select( y.lessThan( 1.6 ), vec3( .64, .16, .11 ), vec3( .93, .91, .86 ).mul( mix( 1., fl, sub( 1., far ) ) ) ) );
 
-	If( uSure.greaterThan( .5 ), () => {
-
-		const k = int( vExt.z.add( .5 ) );
-		const s = select( k.equal( 0 ), uSureC0, select( k.equal( 1 ), uSureC1, select( k.equal( 2 ), uSureC2, uSureC3 ) ) );
-		const l = dot( c, vec3( .3, .55, .15 ) );
-		c.assign( s.mul( add( .78, mul( .35, l ) ) ) );
-
-	} );
-
 	return srgb( clamp( c, 0., 1. ) );
 
-}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', uSure: 'float', uSureC0: 'vec3', uSureC1: 'vec3', uSureC2: 'vec3', uSureC3: 'vec3', return: 'vec3' } );
+}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
 
-const colour20Now = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, uSureC0, uSureC1, uSureC2, uSureC3 ] ) => {
+const colour20Now = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 
 	const seed = vExt.x.div( 255. );
 	const face = vExt.y;
@@ -938,20 +703,11 @@ const colour20Now = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSur
 	c.assign( vec3( .66, .62, .55 ).mul( add( .8, mul( .3, fbm( vec2( uv.x.mul( 10. ), y.mul( 3. ) ) ) ) ) ) );
 	c.assign( mix( c, vec3( .88, .86, .8 ), step( .7, fbm( vec2( uv.x.mul( 6. ), y.mul( 2. ) ) ) ).mul( step( y, 2. ) ) ) );
 
-	If( uSure.greaterThan( .5 ), () => {
-
-		const k = int( vExt.z.add( .5 ) );
-		const s = select( k.equal( 0 ), uSureC0, select( k.equal( 1 ), uSureC1, select( k.equal( 2 ), uSureC2, uSureC3 ) ) );
-		const l = dot( c, vec3( .3, .55, .15 ) );
-		c.assign( s.mul( add( .78, mul( .35, l ) ) ) );
-
-	} );
-
 	return srgb( clamp( c, 0., 1. ) );
 
-}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', uSure: 'float', uSureC0: 'vec3', uSureC1: 'vec3', uSureC2: 'vec3', uSureC3: 'vec3', return: 'vec3' } );
+}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
 
-const colour21 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, uSureC0, uSureC1, uSureC2, uSureC3 ] ) => {
+const colour21 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 
 	const seed = vExt.x.div( 255. );
 	const face = vExt.y;
@@ -960,22 +716,13 @@ const colour21 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, 
 	const y = vWPos.y;
 	const far = smoothstep( 25., 140., distance( camPos, vWPos ) );
 	const c = vec3( .8 ).toVar();
-	c.assign( vec3( .45, .3, .18 ).mul( add( .8, mul( .25, vnoise( vec2( uv.x.mul( 2. ), uv.y.mul( 30. ) ) ) ) ) ) );
-
-	If( uSure.greaterThan( .5 ), () => {
-
-		const k = int( vExt.z.add( .5 ) );
-		const s = select( k.equal( 0 ), uSureC0, select( k.equal( 1 ), uSureC1, select( k.equal( 2 ), uSureC2, uSureC3 ) ) );
-		const l = dot( c, vec3( .3, .55, .15 ) );
-		c.assign( s.mul( add( .78, mul( .35, l ) ) ) );
-
-	} );
+	c.assign( vec3( .4, .29, .19 ) );
 
 	return srgb( clamp( c, 0., 1. ) );
 
-}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', uSure: 'float', uSureC0: 'vec3', uSureC1: 'vec3', uSureC2: 'vec3', uSureC3: 'vec3', return: 'vec3' } );
+}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
 
-const colour22 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, uSureC0, uSureC1, uSureC2, uSureC3 ] ) => {
+const colour22 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 
 	const seed = vExt.x.div( 255. );
 	const face = vExt.y;
@@ -993,20 +740,11 @@ const colour22 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, 
 	c.assign( mix( c, vec3( .5, .45, .4 ), sub( 1., smoothstep( .72, .93, vWNrm.y ) ).mul( .85 ) ) );
 	c.mulAssign( add( .9, mul( .15, vnoise( xz.mul( 2. ) ) ) ) );
 
-	If( uSure.greaterThan( .5 ), () => {
-
-		const k = int( vExt.z.add( .5 ) );
-		const s = select( k.equal( 0 ), uSureC0, select( k.equal( 1 ), uSureC1, select( k.equal( 2 ), uSureC2, uSureC3 ) ) );
-		const l = dot( c, vec3( .3, .55, .15 ) );
-		c.assign( s.mul( add( .78, mul( .35, l ) ) ) );
-
-	} );
-
 	return srgb( clamp( c, 0., 1. ) );
 
-}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', uSure: 'float', uSureC0: 'vec3', uSureC1: 'vec3', uSureC2: 'vec3', uSureC3: 'vec3', return: 'vec3' } );
+}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
 
-const colour23 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, uSureC0, uSureC1, uSureC2, uSureC3 ] ) => {
+const colour23 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 
 	const seed = vExt.x.div( 255. );
 	const face = vExt.y;
@@ -1029,20 +767,11 @@ const colour23 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, 
 	c.mulAssign( add( .78, mul( .3, vnoise( xz.mul( 3. ).add( y.mul( 2. ) ) ) ) ) );
 	c.mulAssign( add( .72, mul( .38, smoothstep( - .4, 1., vWNrm.y ) ) ) );
 
-	If( uSure.greaterThan( .5 ), () => {
-
-		const k = int( vExt.z.add( .5 ) );
-		const s = select( k.equal( 0 ), uSureC0, select( k.equal( 1 ), uSureC1, select( k.equal( 2 ), uSureC2, uSureC3 ) ) );
-		const l = dot( c, vec3( .3, .55, .15 ) );
-		c.assign( s.mul( add( .78, mul( .35, l ) ) ) );
-
-	} );
-
 	return srgb( clamp( c, 0., 1. ) );
 
-}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', uSure: 'float', uSureC0: 'vec3', uSureC1: 'vec3', uSureC2: 'vec3', uSureC3: 'vec3', return: 'vec3' } );
+}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
 
-const colour24 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, uSureC0, uSureC1, uSureC2, uSureC3 ] ) => {
+const colour24 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 
 	const seed = vExt.x.div( 255. );
 	const face = vExt.y;
@@ -1058,9 +787,6 @@ const colour24 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, 
 	const u = uv.x.add( mod( row, 2. ).mul( .6 ) );
 	const id = vec2( floor( u.div( 1.25 ) ), row );
 	c.assign( mix( vec3( .74, .68, .55 ), vec3( .63, .61, .56 ), h12( id ) ) );
-	const j = max( line( fract( y.div( .62 ) ).sub( .5 ), .03 ), line( fract( u.div( 1.25 ) ).sub( .5 ), .015 ) );
-	c.assign( mix( c, vec3( .47, .44, .4 ), j.mul( sub( 1., far ) ) ) );
-	c.mulAssign( add( .88, mul( .2, fbm( vec2( u, y ).mul( 2. ) ) ) ) );
 
 	If( face.greaterThan( 1.5 ).and( face.lessThan( 2.5 ) ), () => {
 
@@ -1068,20 +794,11 @@ const colour24 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, 
 
 	} );
 
-	If( uSure.greaterThan( .5 ), () => {
-
-		const k = int( vExt.z.add( .5 ) );
-		const s = select( k.equal( 0 ), uSureC0, select( k.equal( 1 ), uSureC1, select( k.equal( 2 ), uSureC2, uSureC3 ) ) );
-		const l = dot( c, vec3( .3, .55, .15 ) );
-		c.assign( s.mul( add( .78, mul( .35, l ) ) ) );
-
-	} );
-
 	return srgb( clamp( c, 0., 1. ) );
 
-}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', uSure: 'float', uSureC0: 'vec3', uSureC1: 'vec3', uSureC2: 'vec3', uSureC3: 'vec3', return: 'vec3' } );
+}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
 
-const colour24Now = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, uSureC0, uSureC1, uSureC2, uSureC3 ] ) => {
+const colour24Now = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 
 	const seed = vExt.x.div( 255. );
 	const face = vExt.y;
@@ -1097,9 +814,6 @@ const colour24Now = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSur
 	const u = uv.x.add( mod( row, 2. ).mul( .6 ) );
 	const id = vec2( floor( u.div( 1.25 ) ), row );
 	c.assign( mix( vec3( .74, .68, .55 ), vec3( .63, .61, .56 ), h12( id ) ) );
-	const j = max( line( fract( y.div( .62 ) ).sub( .5 ), .03 ), line( fract( u.div( 1.25 ) ).sub( .5 ), .015 ) );
-	c.assign( mix( c, vec3( .47, .44, .4 ), j.mul( sub( 1., far ) ) ) );
-	c.mulAssign( add( .88, mul( .2, fbm( vec2( u, y ).mul( 2. ) ) ) ) );
 
 	If( face.greaterThan( 1.5 ).and( face.lessThan( 2.5 ) ), () => {
 
@@ -1109,20 +823,11 @@ const colour24Now = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSur
 
 	c.assign( mix( c, c.mul( vec3( .82, .84, .78 ) ), mul( .6, fbm( vec2( u, y ).mul( .7 ) ) ) ) );
 
-	If( uSure.greaterThan( .5 ), () => {
-
-		const k = int( vExt.z.add( .5 ) );
-		const s = select( k.equal( 0 ), uSureC0, select( k.equal( 1 ), uSureC1, select( k.equal( 2 ), uSureC2, uSureC3 ) ) );
-		const l = dot( c, vec3( .3, .55, .15 ) );
-		c.assign( s.mul( add( .78, mul( .35, l ) ) ) );
-
-	} );
-
 	return srgb( clamp( c, 0., 1. ) );
 
-}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', uSure: 'float', uSureC0: 'vec3', uSureC1: 'vec3', uSureC2: 'vec3', uSureC3: 'vec3', return: 'vec3' } );
+}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
 
-const colour25 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, uSureC0, uSureC1, uSureC2, uSureC3 ] ) => {
+const colour25 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 
 	const seed = vExt.x.div( 255. );
 	const face = vExt.y;
@@ -1136,20 +841,11 @@ const colour25 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, 
 
 	c.assign( mix( vec3( .84, .74, .56 ), vec3( .77, .67, .5 ), fbm( xz.mul( .6 ) ) ).mul( add( .92, mul( .1, vnoise( xz.mul( 8. ) ) ) ) ) );
 
-	If( uSure.greaterThan( .5 ), () => {
-
-		const k = int( vExt.z.add( .5 ) );
-		const s = select( k.equal( 0 ), uSureC0, select( k.equal( 1 ), uSureC1, select( k.equal( 2 ), uSureC2, uSureC3 ) ) );
-		const l = dot( c, vec3( .3, .55, .15 ) );
-		c.assign( s.mul( add( .78, mul( .35, l ) ) ) );
-
-	} );
-
 	return srgb( clamp( c, 0., 1. ) );
 
-}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', uSure: 'float', uSureC0: 'vec3', uSureC1: 'vec3', uSureC2: 'vec3', uSureC3: 'vec3', return: 'vec3' } );
+}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
 
-const colour25Now = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, uSureC0, uSureC1, uSureC2, uSureC3 ] ) => {
+const colour25Now = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 
 	const seed = vExt.x.div( 255. );
 	const face = vExt.y;
@@ -1164,20 +860,11 @@ const colour25Now = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSur
 	c.assign( mix( vec3( .84, .74, .56 ), vec3( .77, .67, .5 ), fbm( xz.mul( .6 ) ) ).mul( add( .92, mul( .1, vnoise( xz.mul( 8. ) ) ) ) ) );
 	c.assign( mix( vec3( .55, .5, .4 ), vec3( .45, .52, .3 ), smoothstep( .4, .65, fbm( xz.mul( .3 ) ) ) ) );
 
-	If( uSure.greaterThan( .5 ), () => {
-
-		const k = int( vExt.z.add( .5 ) );
-		const s = select( k.equal( 0 ), uSureC0, select( k.equal( 1 ), uSureC1, select( k.equal( 2 ), uSureC2, uSureC3 ) ) );
-		const l = dot( c, vec3( .3, .55, .15 ) );
-		c.assign( s.mul( add( .78, mul( .35, l ) ) ) );
-
-	} );
-
 	return srgb( clamp( c, 0., 1. ) );
 
-}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', uSure: 'float', uSureC0: 'vec3', uSureC1: 'vec3', uSureC2: 'vec3', uSureC3: 'vec3', return: 'vec3' } );
+}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
 
-const colour26 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, uSureC0, uSureC1, uSureC2, uSureC3 ] ) => {
+const colour26 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 
 	const seed = vExt.x.div( 255. );
 	const face = vExt.y;
@@ -1196,20 +883,11 @@ const colour26 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, 
 	c.assign( mix( vec3( .87, .84, .76 ), vec3( .78, .75, .68 ), h12( id ) ) );
 	c.assign( mix( c, vec3( .55, .52, .46 ), max( line( f.x, .02 ), line( f.y, .035 ) ).mul( sub( 1., far ) ) ) );
 
-	If( uSure.greaterThan( .5 ), () => {
-
-		const k = int( vExt.z.add( .5 ) );
-		const s = select( k.equal( 0 ), uSureC0, select( k.equal( 1 ), uSureC1, select( k.equal( 2 ), uSureC2, uSureC3 ) ) );
-		const l = dot( c, vec3( .3, .55, .15 ) );
-		c.assign( s.mul( add( .78, mul( .35, l ) ) ) );
-
-	} );
-
 	return srgb( clamp( c, 0., 1. ) );
 
-}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', uSure: 'float', uSureC0: 'vec3', uSureC1: 'vec3', uSureC2: 'vec3', uSureC3: 'vec3', return: 'vec3' } );
+}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
 
-const colour26Now = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, uSureC0, uSureC1, uSureC2, uSureC3 ] ) => {
+const colour26Now = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 
 	const seed = vExt.x.div( 255. );
 	const face = vExt.y;
@@ -1229,20 +907,11 @@ const colour26Now = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSur
 	c.assign( mix( c, vec3( .55, .52, .46 ), max( line( f.x, .02 ), line( f.y, .035 ) ).mul( sub( 1., far ) ) ) );
 	c.assign( mix( c.mul( .92 ), vec3( .5, .55, .35 ), step( .72, fbm( xz.mul( .4 ) ) ).mul( .5 ) ) );
 
-	If( uSure.greaterThan( .5 ), () => {
-
-		const k = int( vExt.z.add( .5 ) );
-		const s = select( k.equal( 0 ), uSureC0, select( k.equal( 1 ), uSureC1, select( k.equal( 2 ), uSureC2, uSureC3 ) ) );
-		const l = dot( c, vec3( .3, .55, .15 ) );
-		c.assign( s.mul( add( .78, mul( .35, l ) ) ) );
-
-	} );
-
 	return srgb( clamp( c, 0., 1. ) );
 
-}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', uSure: 'float', uSureC0: 'vec3', uSureC1: 'vec3', uSureC2: 'vec3', uSureC3: 'vec3', return: 'vec3' } );
+}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
 
-const colour27 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, uSureC0, uSureC1, uSureC2, uSureC3 ] ) => {
+const colour27 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 
 	const seed = vExt.x.div( 255. );
 	const face = vExt.y;
@@ -1297,20 +966,11 @@ const colour27 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, 
 	const inkC = select( black.greaterThan( .5 ), vec3( .13, .11, .1 ), vec3( .62, .12, .08 ) );
 	c.assign( mix( c, inkC, ink.mul( sub( 1., far.mul( .55 ) ) ) ) );
 
-	If( uSure.greaterThan( .5 ), () => {
-
-		const k = int( vExt.z.add( .5 ) );
-		const s = select( k.equal( 0 ), uSureC0, select( k.equal( 1 ), uSureC1, select( k.equal( 2 ), uSureC2, uSureC3 ) ) ).toVar();
-		const l = dot( c, vec3( .3, .55, .15 ) );
-		c.assign( s.mul( add( .78, mul( .35, l ) ) ) );
-
-	} );
-
 	return srgb( clamp( c, 0., 1. ) );
 
-}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', uSure: 'float', uSureC0: 'vec3', uSureC1: 'vec3', uSureC2: 'vec3', uSureC3: 'vec3', return: 'vec3' } );
+}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
 
-const colour28 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, uSureC0, uSureC1, uSureC2, uSureC3 ] ) => {
+const colour28 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 
 	const seed = vExt.x.div( 255. );
 	const face = vExt.y;
@@ -1325,20 +985,11 @@ const colour28 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, 
 	c.assign( mix( vec3( .3, .21, .11 ), vec3( .52, .38, .2 ), fbm( uv.mul( 6. ).add( seed.mul( 3. ) ) ) ) );
 	c.mulAssign( add( .85, mul( .35, smoothstep( .2, 1., vWNrm.y ) ) ) );
 
-	If( uSure.greaterThan( .5 ), () => {
-
-		const k = int( vExt.z.add( .5 ) );
-		const s = select( k.equal( 0 ), uSureC0, select( k.equal( 1 ), uSureC1, select( k.equal( 2 ), uSureC2, uSureC3 ) ) );
-		const l = dot( c, vec3( .3, .55, .15 ) );
-		c.assign( s.mul( add( .78, mul( .35, l ) ) ) );
-
-	} );
-
 	return srgb( clamp( c, 0., 1. ) );
 
-}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', uSure: 'float', uSureC0: 'vec3', uSureC1: 'vec3', uSureC2: 'vec3', uSureC3: 'vec3', return: 'vec3' } );
+}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
 
-const colour29 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, uSureC0, uSureC1, uSureC2, uSureC3 ] ) => {
+const colour29 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 
 	const seed = vExt.x.div( 255. );
 	const face = vExt.y;
@@ -1348,30 +999,16 @@ const colour29 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, 
 	const far = smoothstep( 25., 140., distance( camPos, vWPos ) );
 	const c = vec3( .8 ).toVar();
 
-	// Paving stones (v0.87.0, the crossroads): each block of lava its own, a tone of its own; worn smooth in the middle of
-	// the street and grooved by the carts' wheels; their sides, down in the joints, dark.
+	// Paving stones (v0.87.0, the crossroads): each block of lava its own, a tone of its own; worn and grooved in
+	// surface.ts, as the streets are.
 
 	c.assign( vec3( .26, .27, .29 ).mul( add( .78, mul( .44, seed ) ) ) );
-	c.mulAssign( add( .9, mul( .18, fbm( xz.mul( 3. ).add( seed.mul( 7. ) ) ) ) ) );
-	const a = abs( uv.x );
-	c.assign( mix( c, c.mul( 1.18 ).add( .02 ), worn( a ).mul( .5 ) ) );
-	c.assign( mix( c, vec3( .11, .11, .12 ), line( a.sub( .72 ), .07 ).mul( .8 ).mul( sub( 1., far.mul( .6 ) ) ) ) );
-	c.mulAssign( mix( .55, 1., smoothstep( .3, .8, vWNrm.y ) ) );
-
-	If( uSure.greaterThan( .5 ), () => {
-
-		const k = int( vExt.z.add( .5 ) );
-		const s = select( k.equal( 0 ), uSureC0, select( k.equal( 1 ), uSureC1, select( k.equal( 2 ), uSureC2, uSureC3 ) ) );
-		const l = dot( c, vec3( .3, .55, .15 ) );
-		c.assign( s.mul( add( .78, mul( .35, l ) ) ) );
-
-	} );
 
 	return srgb( clamp( c, 0., 1. ) );
 
-}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', uSure: 'float', uSureC0: 'vec3', uSureC1: 'vec3', uSureC2: 'vec3', uSureC3: 'vec3', return: 'vec3' } );
+}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
 
-const colour30 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, uSureC0, uSureC1, uSureC2, uSureC3 ] ) => {
+const colour30 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 
 	const seed = vExt.x.div( 255. );
 	const face = vExt.y;
@@ -1389,20 +1026,11 @@ const colour30 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, 
 	c.assign( select( k.equal( 0 ), linen, select( k.equal( 1 ), mix( linen, vec3( .58, .2, .13 ), st ), select( k.equal( 2 ), vec3( .8, .6, .3 ), mix( linen, vec3( .45, .32, .2 ), st ) ) ) ) );
 	c.mulAssign( add( .9, mul( .12, fbm( uv.mul( 3. ).add( seed.mul( 5. ) ) ) ) ) );
 
-	If( uSure.greaterThan( .5 ), () => {
-
-		const k = int( vExt.z.add( .5 ) );
-		const s = select( k.equal( 0 ), uSureC0, select( k.equal( 1 ), uSureC1, select( k.equal( 2 ), uSureC2, uSureC3 ) ) );
-		const l = dot( c, vec3( .3, .55, .15 ) );
-		c.assign( s.mul( add( .78, mul( .35, l ) ) ) );
-
-	} );
-
 	return srgb( clamp( c, 0., 1. ) );
 
-}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', uSure: 'float', uSureC0: 'vec3', uSureC1: 'vec3', uSureC2: 'vec3', uSureC3: 'vec3', return: 'vec3' } );
+}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
 
-const colour31 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, uSureC0, uSureC1, uSureC2, uSureC3 ] ) => {
+const colour31 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 
 	const seed = vExt.x.div( 255. );
 	const face = vExt.y;
@@ -1417,20 +1045,11 @@ const colour31 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, 
 	const wv = step( .5, fract( uv.x.mul( 36. ) ) ).mul( step( .5, fract( uv.y.mul( 22. ) ) ) ).add( step( fract( uv.x.mul( 36. ) ), .5 ).mul( step( fract( uv.y.mul( 22. ) ), .5 ) ) );
 	c.assign( vec3( .6, .46, .28 ).mul( add( .8, mul( .25, mix( .5, wv, sub( 1., far ) ) ) ) ).mul( add( .9, mul( .2, seed ) ) ) );
 
-	If( uSure.greaterThan( .5 ), () => {
-
-		const k = int( vExt.z.add( .5 ) );
-		const s = select( k.equal( 0 ), uSureC0, select( k.equal( 1 ), uSureC1, select( k.equal( 2 ), uSureC2, uSureC3 ) ) );
-		const l = dot( c, vec3( .3, .55, .15 ) );
-		c.assign( s.mul( add( .78, mul( .35, l ) ) ) );
-
-	} );
-
 	return srgb( clamp( c, 0., 1. ) );
 
-}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', uSure: 'float', uSureC0: 'vec3', uSureC1: 'vec3', uSureC2: 'vec3', uSureC3: 'vec3', return: 'vec3' } );
+}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
 
-const colour32 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, uSureC0, uSureC1, uSureC2, uSureC3 ] ) => {
+const colour32 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 
 	const seed = vExt.x.div( 255. );
 	const face = vExt.y;
@@ -1469,18 +1088,9 @@ const colour32 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, 
 
 	} );
 
-	If( uSure.greaterThan( .5 ), () => {
-
-		const k = int( vExt.z.add( .5 ) );
-		const s = select( k.equal( 0 ), uSureC0, select( k.equal( 1 ), uSureC1, select( k.equal( 2 ), uSureC2, uSureC3 ) ) );
-		const l = dot( c, vec3( .3, .55, .15 ) );
-		c.assign( s.mul( add( .78, mul( .35, l ) ) ) );
-
-	} );
-
 	return srgb( clamp( c, 0., 1. ) );
 
-}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', uSure: 'float', uSureC0: 'vec3', uSureC1: 'vec3', uSureC2: 'vec3', uSureC3: 'vec3', return: 'vec3' } );
+}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
 
 /** Each material's colour, by its number in MATS: AD 79's and, where it differs, today's. */
 export const COLOURS: Record<number, { then: any; now: any }> = {

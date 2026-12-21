@@ -20,7 +20,7 @@ the app before Phase 3.
 | 2. Street level | Street life, the landmarks in detail, houses to walk into | Shipped in two parts; a few items carried over | v0.84.0 and v0.85.0 |
 | Facade detail and street life | Eaves, doors, shutters, balconies, the crossroads' paving stone by stone, awnings, goods, carts; built for the look target | Shipped | v0.87.0 |
 | Look 1. The new renderer | three.js's WebGPU renderer with its WebGL 2 fallback, two quality tiers, the light and colour of the look target | On the website; the browser checks still to run | After v0.87.0, no version yet |
-| Look 2. Real materials | Scanned CC0 textures, weathering and wear, the ruins too | Planned | |
+| Look 2. Real materials | Scanned CC0 textures, weathering and wear, the ruins too | Built; the phone test and publishing still to do | |
 | Look 3. Light and air | Sky light and bounced light, clouds, haze, sunbeams, the camera's finish | Planned | |
 | Look 4. Trees and the far town | The grown trees near and far, the far blocks simplified, the whole town at speed on a phone | Planned | |
 | 3. People and their day | Better-looking people (now MakeHuman's CC0 bodies) with daily plans, animals, carts, sound, follow a person | Planned, after Look 4 | |
@@ -114,7 +114,7 @@ What changes and what stays:
 |---|---|---|
 | Engine | Its own WebGPU engine, about 280 modules; desktop Chrome only | three.js's WebGPU renderer, which falls back to WebGL 2 by itself: desktops, phones and the apps |
 | Light | Sky and bounced light worked out on the graphics card, for two settings of the Sun (low and high) | The Sun moves with the time slider, so the sky light is baked into the town and the bounced light is worked out on screen (desktops) or estimated (phones) |
-| Textures | CC0 scans | CC0 scans from Poly Haven, compressed for the graphics card (KTX2) |
+| Textures | CC0 scans | CC0 scans from Poly Haven, as ordinary pictures (Look 2) |
 | People | MakeHuman's CC0 bodies on its game rig | The same data, copied from that repository (Phase 3) |
 | Download | About 305 MB before the first view | Under about 30 MB to the first view on both tiers; desktops stream more afterwards |
 | Method | Studies in Blender before code | The same: the look target below |
@@ -171,7 +171,7 @@ blender --background --factory-startup --python scripts/data/city3d/lookdev/scen
 | | Desktops: the full look | Phones and the apps: the light look |
 |---|---|---|
 | Chosen when | WebGPU and a desktop graphics card | Everything else; a switch in the viewer overrides it |
-| Textures | 512 px first, then 1024 px, and 2048 px for plaster, paving and roofs, streamed after the first view | 512 px |
+| Textures | 512 px first, then 1024 px on a computer, streamed after the first view | The same: the size goes by the device (phones and tablets 512 px), not by the tier |
 | Sun shadows | Cascades over the whole view, with soft edges | One map around the camera, as now |
 | Sky light | Baked into the town | Baked into the town |
 | Bounced light and contact shadows | Worked out on screen (three's SSGI and GTAO) | Estimated from the sunlit ground |
@@ -361,8 +361,8 @@ town and about 20 MB to the first view instead of 15. They are not yet checked o
   60 fps walking (slowest 5% 16.8 to 17.8 ms). Merged with that (2026-12-21).
 - **The streets facing the Sun** (2026-12-21): at 9:45 the Sun stands over Via Stabiana, and the whole street towards
   it was nearly white. Not the haze (without it the paving is the same) but the Sun's glare on the stones: all of them
-  had one middling polish (roughness 0.55 and 0.6). They now have the look target's rules (`streetRoughness` in
-  `materials.ts`): matt, each stone its own, rough in the joints and in the dust by the kerbs, polished where feet and
+  had one middling polish (roughness 0.55 and 0.6). They now have the look target's rules (now `street()` in
+  `surface.ts`): matt, each stone its own, rough in the joints and in the dust by the kerbs, polished where feet and
   wheels wore them and most in the ruts, so only the wheel tracks flash. The worn strips' edges are soft, as the
   target's. A sixth view, `sunward`, in `scene.py` and in the app, checks it: four patches of the paving, from near to
   far, average 147, 183, 199 and 143 of 255 against the target's 153, 184, 199 and 143 (before: 180, 206, 222 and
@@ -376,33 +376,60 @@ Diego's phone holds 30 fps at the crossroads and over the town, and the browser 
 section 92) pass. The phone's speed is met and the views are close (what still differs, noted above, belongs to Looks 2
 to 4); the browser checks have not run on the new renderer yet (they need Playwright, and no CI workflow runs them).
 
-### Look 2: Real materials (planned)
+### Look 2: Real materials (built 2026-12-20, not published yet)
 
-**What it covers.**
+**What it covers.** Every surface of the town, in AD 79 and today, drawn from scans of real ones: plasters, rubble,
+squared blocks, roof tiles, the basalt paving, the pavements' crushed tile, marble, wood, terracotta, linen, earth and
+grass, with the look target's wear and weather.
 
-- **Texture sets from the CC0 scans** already used in the look target: four plasters, the rubble walls, tuff and
-  limestone blocks, roof tiles, the basalt paving, the pavements' crushed tile, marble, wood, terracotta, linen and
-  sacking, leather, earth and gravel, grass.
-- **Pompeii's colours stay the app's.** The scans are made neutral and tinted by the colour rules of
-  `src/city3d/materials.ts`, as in the look target, so the colours stay an argued choice and not a photograph's.
-- **Weathering and wear,** as in the look target: street dirt splashed up the walls, rain streaks under the eaves,
-  plaster knocked off low and at corners showing the rubble, cracks, polished wheel ruts, dust by the kerbs.
-- **The ruins in the same textures:** bare rubble, scraps of plaster, faded painting, grass and gravel paths.
+**How it is built.**
 
-**How.**
+- **Sixteen layers from twelve of Poly Haven's scans** (`scripts/data/city3d/textures.mjs`, about 25 seconds; it needs
+  the downloads of `polyhaven.mjs`): `src/city3d/scans.json` lists them with their sizes in metres. Each scan is evened
+  out, so that its light and dark average 1 and its slopes 0.
+- **Pompeii's colours stay the app's:** the paint of `colours.ts` is multiplied by the scan's light and dark, so the
+  colours are still an argued choice and not a photograph's.
+- **Four surfaces are composed at Pompeii's measures** out of the scans' grain, because the scans are of modern ones:
+  the rubble (opus incertum: mostly lava, some tuff and limestone, in wide mortar; the look target's scan was modern
+  blockwork), the streets' polygonal blocks, the squared blocks in courses of 62 cm, and the roofs' flat and round
+  tiles. A fifth layer holds the weather: rain streaks, cracks and scratched letters.
+- **Ordinary JPEG pictures, not KTX2** (question 17): one strip of layers for the light and dark, one for the slopes and
+  the roughness, read into two texture arrays, so one material still draws a whole tile of the town. No encoder to
+  download and no decoder to ship. The price is graphics memory: by calculation about 45 MB for the 512 px set and
+  180 MB for the 1024 px one.
+- **No 2048 px set:** the scans cover about 2 m, so at 1024 px a dot is 2 mm, as fine as a screen's from 1.5 to 3 m.
+- **The town's meshes didn't change** (question 19): `surface.ts` lays each surface out in metres in the shader, along
+  the wall and up it, by the plan on the ground, and down each roof's slope.
+- **Wear and weather** (`surface.ts`): rain streaks from the eaves, dirt splashed up from the street, cracks, words
+  scratched at the height of the eye, plaster knocked off along the foot and now and then higher up, showing the rubble,
+  polished wheel ruts, dust by the kerbs, soot and lichen on the roofs. **The ruins** are the same rubble with scraps of
+  plaster, faded paint, mortar on the tops, grass and gravel.
+- **Loading:** every device gets the 512 px set with the town (2.0 MB). Computers then load the 1024 px one (8.3 MB)
+  after the houses' insides and swap it in with no new shaders. Without the pictures the town is drawn in plain paint.
 
-- A build script makes each scan tile, packs its maps (colour; surface relief; shade, roughness and a mask) and
-  compresses them to KTX2 (Basis Universal), as texture arrays, so that one material still draws a whole tile of the
-  town.
-- The generator gives every material texture coordinates at a real scale; some have none today.
-- Phones load the 512 px sets; desktops load them first, then the larger ones in the background. The apps carry only
-  the light tier (question 14).
-- Sizes, estimated: about 5 MB for the 512 px sets, about 20 MB more at 1024 px and about 20 MB more at 2048 px
-  (question 15).
-- It needs a KTX2 encoder. Khronos's KTX-Software (Apache 2.0) is a download that needs Diego's OK (question 17).
+**What was measured.**
+
+- **Download:** the data to the first view is 18.7 MB, 2.0 MB more than before; with the houses' insides 21.8 MB, and
+  30.1 MB on a computer with the larger set. The viewer's code is 267 KB gzipped (262 KB before).
+- **Speed** (RTX 4070 SUPER, WebGPU, against the published version): at 2560 × 1440 no difference that can be measured
+  (4 to 8 ms a frame, most of it the processor's). At 6400 × 3600, where the graphics card is the limit:
+
+  | View | Full tier, before | Full tier, now | Light tier, before | Light tier, now |
+  |---|---|---|---|---|
+  | Street | 34.9 ms | 39.7 ms | 8.1 ms | 8.7 ms |
+  | Via Stabiana | 29.3 ms | 31.5 ms | 6.5 ms | 7.4 ms |
+  | Rooftops | 19.7 ms | 22.0 ms | 6.0 ms | 6.9 ms |
+
+  So the scans cost 7 to 15% more on the graphics card. **Diego's phone hasn't tried them yet.**
+- **Checked** in the production build: the six views, the Forum, the Large Theatre, the amphitheatre, a house's rooms,
+  Today, Compare and How sure on the full tier; the light tier on WebGL 2; and the light tier at phone size, which
+  loads only the 512 px set. No errors.
+
+**What still differs from the look target:** the sky's clouds and the haze over the rooftops and Vesuvius (Look 3), the
+trees and the plain (Look 4), the people (Phase 3). The app's walls are more worn than the target's.
 
 **Done when** the materials match the look target's, close up and in the five views, and the first view stays under
-about 30 MB on both tiers.
+about 30 MB on both tiers. Both are met; the phone's speed is still to be tried.
 
 ### Look 3: Light and air (planned)
 
@@ -716,12 +743,12 @@ the House of the Faun, see the Stabian pool) are open on the tracker.
 | 11 | Were the permission letters sent, and was there a reply? | Data |
 | 12 | Use the CyArk scan to check heights? | Data |
 | 13 | Ship the facade detail and street life before Look 1: answered, yes, as v0.87.0 in today's renderer | Before Look 1 |
-| 14 | Should the apps carry only the light tier? | Look 2 |
-| 15 | May desktops stream about 40 MB more after the first view, beyond the 30 MB limit? | Look 2 |
+| 14 | Should the apps carry only the light tier? Answered: no, a fast phone takes the full tier (question 21). Phones never load the 1024 px pictures, so the apps carry 8.3 MB they don't use, of about 215 MB; leaving them out is a possible saving | Look 2 |
+| 15 | May desktops stream about 40 MB more after the first view, beyond the 30 MB limit? Answered: not needed, they stream 8.3 MB | Look 2 |
 | 16 | How sure are we? in a photoreal town: is the colour view enough, or should imagined parts be marked in the normal view too? | Look 1 |
-| 17 | Download Khronos's KTX-Software (Apache 2.0) to compress the textures? | Look 2 |
+| 17 | Download Khronos's KTX-Software (Apache 2.0) to compress the textures? Answered: no, ordinary JPEG pictures do (see Look 2) | Look 2 |
 | 18 | If the new renderer's WebGL 2 path is too slow on phones, keep today's renderer for the light tier? Answered: it isn't, on Diego's phone (60 fps; see Look 1), so both tiers use the new renderer; a mid-range phone is checked in Look 4 | Look 1 |
-| 19 | The generated files in git: each rebuild of the town adds about 20 MB to the repository's history (257 MB now). Keep them in git, move them to Git LFS, or build them during deployment? | Look 2 |
+| 19 | The generated files in git: each rebuild of the town adds about 20 MB to the repository's history (257 MB now). Keep them in git, move them to Git LFS, or build them during deployment? Look 2 didn't need a rebuild and adds 10 MB of pictures; still open for the next rebuild | Look 3 |
 | 20 | Where the people's animations come from: a CC0 set (such as Quaternius's), or posed in Blender on MakeHuman's game rig? | 3 |
 | 21 | Phones that keep up with the full tier (a flagship holds about 60 fps walking since the ray fix): give it to them, or keep every phone on the light tier? Answered: chosen by each device's measured frame times (`TierWatch`, see Look 1) | Look 1 |
 
@@ -740,6 +767,8 @@ the House of the Faun, see the Stabian pool) are open on the tracker.
 | `public/data/city3d/pompeii/` | The built plans (`crossroads.json`, `city.json`) and meshes (`crossroads.bin`, `city.bin`, `city-in.bin`) |
 | `src/city3d/viewer.ts` | The viewer: loading, Fly and Walk, Compare, How sure, cards, labels, Go to |
 | `src/city3d/people.ts` | The people |
+| `src/city3d/surface.ts`, `colours.ts`, `scans.ts`, `scans.json` | The surfaces: the scans with their wear and weather, the paint, the pictures' loading, the list of layers |
+| `scripts/data/city3d/textures.mjs`, `public/data/city3d/scans/` | The script that makes the scanned surfaces' pictures, and the pictures |
 | `src/city3d/materials.ts`, `scenery.ts`, `sun.ts`, `cities.ts` | Materials and colours, the land and Vesuvius, the Sun, the list of cities |
 | `scripts/test/smoke.mjs`, section 92 | The browser checks of the 3D city |
 

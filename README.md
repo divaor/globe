@@ -1705,6 +1705,12 @@ byte is now fixed, so a build on Windows writes the same files as one on Linux. 
 (`docs/pompeii-3d-plan.md`) is in `scripts/data/city3d/lookdev/`: Blender scripts that render the crossroads from these
 builds with Poly Haven's CC0 textures (`polyhaven.mjs` downloads them) and MakeHuman's CC0 bodies, both kept in
 `.cache/` and not in the repository.
+Real materials (Look 2 of that plan): `scripts/data/city3d/textures.mjs` makes the town's surfaces out of twelve of
+those scans, as sixteen layers in ordinary JPEG pictures (`public/data/city3d/scans/`, 2.0 MB at 512 px and 8.3 MB at
+1024 px). It evens out each scan's own colour, so that the town keeps the app's, and composes the rubble, the paving, the
+squared blocks and the roof tiles at Pompeii's measures. `src/city3d/scans.ts` loads them (512 px everywhere, then
+1024 px on computers) and `src/city3d/surface.ts` lays them on in metres, with the wear and the weather: rain streaks,
+street dirt, cracks, scratched words, plaster knocked off to the rubble. The meshes are the same as before.
 
 **Today's cities at past dates** (`scripts/data/cities/build-modern.mjs` builds `public/data/cities/modern.json`,
 v0.69.0; the format in `scripts/data/cities/modern/README.md`): the cities of `modern-pick.mjs` (the app's cities of
