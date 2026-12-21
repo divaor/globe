@@ -1395,6 +1395,9 @@ VIEWS = {
     'street': dict(cam=(-27.9, -19.8, 1.65), at=(8.0, 3.6, 2.6), lens=22, hour=9.75, air=0.0015, exposure=0.0),
     # Down Via Stabiana to the south-east, into the morning Sun, which at 9:45 stands right over the street.
     'backlit': dict(cam=(-9.0, 10.6, 1.65), at=(45.0, -52.0, 14.0), lens=22, hour=8.75, air=0.004, exposure=-0.3),
+    # Further down Via Stabiana at 9:45, looking along it towards the Sun, which stands above the picture: how the
+    # paving takes the Sun's glare (the app's first light made the whole street white here).
+    'sunward': dict(cam=(60.0, -69.0, 1.65), at=(92.8, -106.75, 1.5), lens=22, hour=9.75, air=0.0015, exposure=0.0),
     # At the crossing, up Via Stabiana to the north-west and Vesuvius, late afternoon.
     'stabiana': dict(cam=(9.6, -11.2, 1.65), at=(-46.0, 52.0, 5.0), lens=26, hour=16.0, air=0.0015, exposure=0.0),
     # Over the roofs from the south-east, the crossing below, Vesuvius beyond.

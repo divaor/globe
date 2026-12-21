@@ -19,7 +19,7 @@ the app before Phase 3.
 | 1. The whole city from the air | Every block, the wall and gates, the landmarks in simple form, a card for every building | Shipped | v0.83.0 |
 | 2. Street level | Street life, the landmarks in detail, houses to walk into | Shipped in two parts; a few items carried over | v0.84.0 and v0.85.0 |
 | Facade detail and street life | Eaves, doors, shutters, balconies, the crossroads' paving stone by stone, awnings, goods, carts; built for the look target | Shipped | v0.87.0 |
-| Look 1. The new renderer | three.js's WebGPU renderer with its WebGL 2 fallback, two quality tiers, the light and colour of the look target | In progress | |
+| Look 1. The new renderer | three.js's WebGPU renderer with its WebGL 2 fallback, two quality tiers, the light and colour of the look target | On the website; the browser checks still to run | After v0.87.0, no version yet |
 | Look 2. Real materials | Scanned CC0 textures, weathering and wear, the ruins too | Planned | |
 | Look 3. Light and air | Sky light and bounced light, clouds, haze, sunbeams, the camera's finish | Planned | |
 | Look 4. Trees and the far town | The grown trees near and far, the far blocks simplified, the whole town at speed on a phone | Planned | |
@@ -142,7 +142,8 @@ street distance; light through gaps shows only as a glow in the haze, not as sep
 
 **The five views** are the reference every Look release is checked against, side by side with the app from the same
 camera (Look 1 adds the bookmarks). `scene.py` defines them in `VIEWS`; copies at 1280 × 720 are in
-`docs/pompeii-3d/`.
+`docs/pompeii-3d/`. A sixth, `sunward` (down Via Stabiana into the morning Sun, for the paving's glare), came with
+Look 1; it has no copy there.
 
 | View | Where and when |
 |---|---|
@@ -184,7 +185,7 @@ The facade detail and street life were built in the generator for the look targe
 draws them. They ship on their own as v0.87.0, before Look 1 starts (question 13): about 500,000 more vertices in the
 town and about 20 MB to the first view instead of 15. They are not yet checked on a phone.
 
-### Look 1: The new renderer (in progress)
+### Look 1: The new renderer (on the website since 2026-12-21)
 
 **What it covers.**
 
@@ -351,18 +352,29 @@ town and about 20 MB to the first view instead of 15. They are not yet checked o
 - **The tier by the frames** (question 21, `TierWatch` in `shade.ts`): a device starts on the tier measured on it in
   the last month, else on its guess (above). The view times its frames three seconds at a time once it has settled.
   On the full tier, two slow stretches in a row (the middle of the frames over 40 ms, under 25 fps, or the slowest 5%
-  over 50 ms, under 20) drop it to the light tier, remembered for a month. On the light tier, two stretches at the screen's rate with room to spare (the
-  slowest 5% within 18 ms, the middle within 17.5) try the full tier, kept and remembered if it holds up. Frames over a
-  quarter of a second, and the first seconds after opening or changing, aren't counted. The change happens while the
-  view is open: three builds a light's shadow into the materials once, so a new Sun, the same in all else, has them
-  built again (a pause of a second or so while the shaders build). `?r3dtier` or `city3d.tier` still pins a tier.
-- Left in Look 1: the tier by the frames on the phone (it should start light, then move to full).
+  over 50 ms, under 20) drop it to the light tier, remembered for a month. On the light tier, two stretches at the
+  screen's rate with room to spare (the slowest 5% within 18 ms, the middle within 17.5) try the full tier, kept and
+  remembered if it holds up. Frames over a quarter of a second, and the first seconds after opening or changing,
+  aren't counted. The change happens while the view is open: three builds a light's shadow into the materials once, so
+  a new Sun, the same in all else, has them built again (a pause of a second or so while the shaders build).
+  `?r3dtier` or `city3d.tier` still pins a tier. On the phone it moved to the full tier by itself and held 59 to
+  60 fps walking (slowest 5% 16.8 to 17.8 ms). Merged with that (2026-12-21).
+- **The streets facing the Sun** (2026-12-21): at 9:45 the Sun stands over Via Stabiana, and the whole street towards
+  it was nearly white. Not the haze (without it the paving is the same) but the Sun's glare on the stones: all of them
+  had one middling polish (roughness 0.55 and 0.6). They now have the look target's rules (`streetRoughness` in
+  `materials.ts`): matt, each stone its own, rough in the joints and in the dust by the kerbs, polished where feet and
+  wheels wore them and most in the ruts, so only the wheel tracks flash. The worn strips' edges are soft, as the
+  target's. A sixth view, `sunward`, in `scene.py` and in the app, checks it: four patches of the paving, from near to
+  far, average 147, 183, 199 and 143 of 255 against the target's 153, 184, 199 and 143 (before: 180, 206, 222 and
+  152). No measurable cost on a desktop. The forum's slabs are as bright facing the Sun as away from it: that is
+  their pale stone, not glare.
 - The viewer's code grows from about 157 KB to 262 KB gzipped (measured once today's renderer was dropped, with the
   shade and the finish; 355 KB while it carried both), still loaded only when the view opens.
 
 **Done when** the five bookmarks match the look target's light, colour and shadows (the materials come in Look 2),
 Diego's phone holds 30 fps at the crossroads and over the town, and the browser checks (`scripts/test/smoke.mjs`,
-section 92) pass.
+section 92) pass. The phone's speed is met and the views are close (what still differs, noted above, belongs to Looks 2
+to 4); the browser checks have not run on the new renderer yet (they need Playwright, and no CI workflow runs them).
 
 ### Look 2: Real materials (planned)
 

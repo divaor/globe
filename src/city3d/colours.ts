@@ -131,6 +131,14 @@ export const band = /*@__PURE__*/ Fn( ( [ x, a, b ] ) => {
 
 }, { x: 'float', a: 'float', b: 'float', return: 'float' } );
 
+// Where feet and wheels wore a street's stones smooth: a strip each side of its middle, fading out at its edges (as the
+// look target's; hard edges showed as stripes once the worn stones shone more, materials.ts).
+export const worn = /*@__PURE__*/ Fn( ( [ a ] ) => {
+
+	return smoothstep( .35, .65, a ).mul( sub( 1., smoothstep( .8, 1.1, a ) ) );
+
+}, { a: 'float', return: 'float' } );
+
 export const srgb = /*@__PURE__*/ Fn( ( [ c ] ) => {
 
 	return pow( c, vec3( 2.2 ) );
@@ -354,7 +362,7 @@ const colour4 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, u
 	c.assign( mix( c, vec3( .14, .14, .15 ), sub( 1., smoothstep( .02, add( .06, mul( .06, far ) ), v.x ) ) ) );
 	const a = abs( uv.x );
 	const rut = line( a.sub( .72 ), .07 );
-	c.assign( mix( c, c.mul( 1.18 ).add( .02 ), band( a, .45, 1. ).mul( .5 ) ) );
+	c.assign( mix( c, c.mul( 1.18 ).add( .02 ), worn( a ).mul( .5 ) ) );
 	c.assign( mix( c, vec3( .11, .11, .12 ), rut.mul( .8 ).mul( sub( 1., far.mul( .6 ) ) ) ) );
 
 	If( uSure.greaterThan( .5 ), () => {
@@ -1346,7 +1354,7 @@ const colour29 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos, uSure, 
 	c.assign( vec3( .26, .27, .29 ).mul( add( .78, mul( .44, seed ) ) ) );
 	c.mulAssign( add( .9, mul( .18, fbm( xz.mul( 3. ).add( seed.mul( 7. ) ) ) ) ) );
 	const a = abs( uv.x );
-	c.assign( mix( c, c.mul( 1.18 ).add( .02 ), band( a, .45, 1. ).mul( .5 ) ) );
+	c.assign( mix( c, c.mul( 1.18 ).add( .02 ), worn( a ).mul( .5 ) ) );
 	c.assign( mix( c, vec3( .11, .11, .12 ), line( a.sub( .72 ), .07 ).mul( .8 ).mul( sub( 1., far.mul( .6 ) ) ) ) );
 	c.mulAssign( mix( .55, 1., smoothstep( .3, .8, vWNrm.y ) ) );
 
