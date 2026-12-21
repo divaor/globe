@@ -11,8 +11,12 @@ import { h, icon, segmented, toggle } from '../ui/dom';
 import { L, lang } from '../app/i18n';
 import { dataUrl } from '../data/store';
 import type { App } from '../app/app';
-import { cityMaterial, sureUniforms, SURE_COLOURS } from './materials';
+import { WebGPURenderer } from 'three/webgpu';
+import { cityNodeMaterial, setSure, streetSky, SURE_COLOURS } from './materials';
 import { SunDay } from './sun';
+import { PhotoLight, useAgX } from './look';
+import { Shade, TierWatch, tierChoice, type Tier } from './shade';
+import { fastRays, warmRays } from './rays';
 import { scenery } from './scenery';
 import type { City3DDef } from './cities';
 
@@ -64,6 +68,34 @@ const GROUND_MATS = new Set(['paving', 'basalt', 'sidewalk', 'stone', 'floor', '
 export const t5 = (t: T5 | undefined) => (t ? t[lang() as Lang5] ?? t.en : '');
 const EYE = 1.6;
 
+/** The look target's five views (scripts/data/city3d/lookdev/scene.py), to put the app beside its renders with
+ * ?c3dview=street (or backlit, stabiana, rooftops, aerial) in the address: where the camera stands and what it looks
+ * at (Blender's metres: x east, y north, z up), its lens (mm on 36 mm film, across), the hour and an exposure bias. */
+const VIEWS: Record<string, { cam: [number, number, number]; at: [number, number, number]; lens: number; hour: number; ev: number; air: number }> = {
+  street: { cam: [-27.9, -19.8, 1.65], at: [8.0, 3.6, 2.6], lens: 22, hour: 9.75, ev: 0, air: 0.0015 },
+  backlit: { cam: [-9.0, 10.6, 1.65], at: [45.0, -52.0, 14.0], lens: 22, hour: 8.75, ev: -0.3, air: 0.004 },
+  stabiana: { cam: [9.6, -11.2, 1.65], at: [-46.0, 52.0, 5.0], lens: 26, hour: 16.0, ev: 0, air: 0.0015 },
+  rooftops: { cam: [62.0, -58.0, 24.0], at: [-12.0, 14.0, 4.0], lens: 28, hour: 16.0, ev: 0, air: 0.0008 },
+  aerial: { cam: [900.0, -1500.0, 520.0], at: [-1735.0, 2715.0, 0.0], lens: 30, hour: 9.75, ev: 0, air: 0 },
+};
+/** The streets' air when no view sets it. */
+const AIR = 0.0012;
+
+/** Three's renderer draws the city (Look 1, docs/pompeii-3d-plan.md) on WebGPU where the device has it, else on
+ * WebGL 2; ?r3d=gl2 in the address, or city3d.renderer = gl2 in localStorage, keeps it on WebGL 2, to check that. */
+function forceWebGL() {
+  let v: string | null = null;
+  try { v = new URLSearchParams(location.search).get('r3d') ?? localStorage.getItem('city3d.renderer'); } catch { /* storage refused */ }
+  return v === 'gl2';
+}
+
+/** A frame-rate readout for the speed checks (Look 1): ?c3dfps=1 in the address, or city3d.fps = 1 in localStorage. */
+function fpsShown() {
+  let v: string | null = null;
+  try { v = new URLSearchParams(location.search).get('c3dfps') ?? localStorage.getItem('city3d.fps'); } catch { /* storage refused */ }
+  return v === '1';
+}
+
 function inRing(p: XY, r: XY[]) {
   let inside = false;
   for (let i = 0, j = r.length - 1; i < r.length; j = i++) {
@@ -95,6 +127,8 @@ export class City3DView {
   readonly info = {
     state: 'loading' as 'loading' | 'ready' | 'error', error: '', epoch: 'then' as Epoch, view: 'fly' as View, sure: false, hour: 10.5,
     meshes: 0, triangles: 0, fps: 0, frames: 0, card: null as string | null, labels: 0, people: 0, split: 0.5, bytes: 0, loadMs: 0,
+    /** What draws it (Look 1): three's renderer on 'webgpu' or on 'webgl2'. */
+    renderer: '' as '' | 'webgpu' | 'webgl2',
     /** The houses' insides (v0.85.0): 'none' (no such file), 'loading', 'ready' or 'error'. */
     inside: 'none' as 'none' | 'loading' | 'ready' | 'error',
   };
@@ -112,13 +146,28 @@ export class City3DView {
   private splitEl: HTMLElement;
   private legendEl: HTMLElement;
   private titleEl!: HTMLElement;
-  private renderer: THREE.WebGLRenderer | null = null;
+  private renderer: WebGPURenderer | null = null;
+  /** The photoreal look's tier (shade.ts): the full one adds shadows over the whole view and contact shadows. Chosen
+   * by the device's frames unless asked for (TierWatch). */
+  private readonly pick = tierChoice();
+  tier: Tier = this.pick.tier;
+  private readonly tierWatch = this.pick.pinned ? null : new TierWatch(this.pick.tier, this.pick.seen);
+  /** Those, when drawn (the full tier). */
+  shade: Shade | null = null;
   readonly scene = new THREE.Scene();
   readonly camera = new THREE.PerspectiveCamera(55, 1, 0.3, 45000);
   private controls: MapControls | null = null;
   private sunLight = new THREE.DirectionalLight(0xffffff, 2.4);
-  private hemi = new THREE.HemisphereLight(0xcfe0f5, 0x8a7458, 1.0);
   private sky: { update: (sunDir: THREE.Vector3, alt: number) => void; mesh: THREE.Mesh } | null = null;
+  /** The photoreal look's light (Look 1): the Sun's strength and colour, the sky's light, the haze, the exposure. */
+  private light: PhotoLight | null = null;
+  /** An exposure bias, in stops, from a bookmarked view. */
+  private evBias = 0;
+  /** Held at a bookmarked view (in Fly), until the next touch. */
+  private posed = false;
+  private timeEl!: HTMLInputElement;
+  /** For tuning the light against the look target, from the console. */
+  readonly streetSky = streetSky;
   private sun: SunDay;
   private meshes: THREE.Mesh[] = [];
   private ground: THREE.Mesh[] = [];
@@ -133,6 +182,10 @@ export class City3DView {
   private ray = new THREE.Raycaster();
   private last = performance.now();
   private fpsT = 0; private fpsN = 0;
+  /** The readout (fpsShown), the times between the frames drawn since it was last written (ms), and when it was. */
+  private fpsEl: HTMLElement | null = null;
+  private frameMs: number[] = [];
+  private fpsAt = 0;
   /** Things that move each frame (the people, v0.82.0). */
   readonly tickers: ((dt: number, t: number) => void)[] = [];
 
@@ -168,7 +221,8 @@ export class City3DView {
     });
     const time = h('input', { type: 'range', class: 'c3d-slider', min: String(Math.floor((this.sun.rise - 0.25) * 4) / 4), max: String(Math.ceil((this.sun.set + 0.25) * 4) / 4), step: '0.05', value: String(this.info.hour), 'aria-label': L('Time of day', 'Hora del día') }) as HTMLInputElement;
     time.addEventListener('input', () => { this.info.hour = Number(time.value); this.placeSun(); });
-    const sure = toggle(false, (v) => { this.info.sure = v; sureUniforms.uSure.value = v ? 1 : 0; this.legendEl.hidden = !v; }, L('How sure are we?', '¿Qué tan seguros estamos?'));
+    this.timeEl = time;
+    const sure = toggle(false, (v) => { this.info.sure = v; setSure(v); this.legendEl.hidden = !v; }, L('How sure are we?', '¿Qué tan seguros estamos?'));
     this.el = h('div', { class: 'c3d', role: 'dialog', 'aria-label': L('{0} in 3D', '{0} en 3D', def.name()) }, this.canvas, this.labelsEl, this.splitEl,
       h('div', { class: 'c3d-head glass' },
         h('div', { class: 'c3d-title' }, (this.titleEl = h('strong', null, `🏛️ ${def.name()}, ${def.then()}`)), h('span', { class: 'c3d-pre' }, L('Preview', 'Avance')), h('span', { class: 'c3d-area muted small' }, def.area())),
@@ -180,6 +234,7 @@ export class City3DView {
         // made the slider wider and narrower under the finger, so the time jumped back and forth near the end.
         h('label', { class: 'c3d-time' }, h('span', { class: 'c3d-row' }, this.sunIconEl, this.clockEl), time),
         h('div', { class: 'c3d-row c3d-row2' }, sure), this.legendEl, this.status, this.hintEl));
+    if (fpsShown()) this.el.append((this.fpsEl = h('div', { class: 'c3d-fps', 'aria-hidden': 'true' })));
     document.documentElement.classList.add('t3d-open', 'c3d-open');
     this.app.root.append(this.el);
     const onKey = (e: KeyboardEvent) => {
@@ -197,12 +252,16 @@ export class City3DView {
 
   private async start() {
     const t0 = performance.now();
-    let renderer: THREE.WebGLRenderer;
+    let renderer: WebGPURenderer;
     try {
-      renderer = new THREE.WebGLRenderer({ canvas: this.canvas, antialias: true, powerPreference: 'high-performance' });
+      renderer = new WebGPURenderer({ canvas: this.canvas, antialias: true, powerPreference: 'high-performance', forceWebGL: forceWebGL() });
+      await renderer.init();
+      useAgX(renderer);
+      this.info.renderer = (renderer.backend as { isWebGPUBackend?: boolean }).isWebGPUBackend ? 'webgpu' : 'webgl2';
     } catch {
       return this.fail(L('This device cannot draw 3D (WebGL 2 is needed).', 'Este dispositivo no puede dibujar en 3D (hace falta WebGL 2).'));
     }
+    if (this.closed) { renderer.dispose(); return; }
     this.renderer = renderer;
     const small = Math.min(screen.width, screen.height) < 600;
     renderer.setPixelRatio(Math.min(devicePixelRatio || 1, small ? 1.5 : 2));
@@ -238,19 +297,24 @@ export class City3DView {
 
     // ---- the light, the sky and the land around
     this.sunLight.layers.enableAll();
-    this.hemi.layers.enableAll();
     this.sunLight.castShadow = true;
     const sz = small ? 1024 : 2048;
     this.sunLight.shadow.mapSize.set(sz, sz);
-    // The shadows cover what is in view: the camera's distance sets how much (placeShadow).
-    this.renderer.shadowMap.autoUpdate = false;
+    // The shadows cover what is in view: the camera's distance sets how much (placeShadow); drawn again only when
+    // asked (the light's own switch). On the full tier the cascades (shade.ts) take over.
+    this.sunLight.shadow.autoUpdate = false;
     this.sunLight.shadow.bias = -0.0004;
     this.sunLight.shadow.normalBias = 0.04;
-    this.scene.add(this.sunLight, this.sunLight.target, this.hemi);
-    const land = scenery(this.def.id, plan, town?.ring);
+    // The photoreal look: the sky lights everything (and shows in what is smooth), the haze is the scene's fogNode
+    // (not an old-style fog as well: that would be drawn instead of it on whatever three makes node materials of).
+    const light = (this.light = new PhotoLight());
+    this.scene.environment = light.env;
+    (this.scene as unknown as { fogNode: unknown }).fogNode = light.hazeNode();
+    this.scene.add(this.sunLight, this.sunLight.target);
+    if (this.tier === 'full') this.shade = new Shade(renderer, this.scene, this.camera, this.sunLight);
+    const land = scenery(plan, town?.ring, light);
     this.sky = land.sky;
     this.scene.add(...land.objects);
-    this.scene.fog = land.fog;
     for (const l of land.labels) this.addLabel(l.text, l.at, l.far, l.epoch);
 
     // ---- names on the map: the two main streets, the known buildings
@@ -301,7 +365,11 @@ export class City3DView {
 
     this.bindPointer();
     this.placeSun();
+    let mark: string | null = null;
+    try { mark = new URLSearchParams(location.search).get('c3dview'); } catch { /* no address */ }
+    if (mark) this.bookmark(mark);
     this.info.loadMs = Math.round(performance.now() - t0);
+    this.tierWatch?.quiet(performance.now(), 4000);
     this.info.state = 'ready';
     this.status.textContent = '';
     const people = await import('./people').catch(() => null);
@@ -319,7 +387,7 @@ export class City3DView {
       this.addMeshes(inside.meshes, buf, this.mats, true);
       this.info.meshes = this.meshes.length;
       this.info.bytes += buf.byteLength;
-      if (this.renderer) this.renderer.shadowMap.needsUpdate = true;
+      this.sunLight.shadow.needsUpdate = true;
       this.info.inside = 'ready';
     } catch {
       // The town is whole without them: its houses stay shut.
@@ -340,7 +408,7 @@ export class City3DView {
       g.computeBoundingSphere();
       const key = `${m.mat}|${m.layer}`;
       let mat = mats.get(key);
-      if (!mat) mats.set(key, (mat = cityMaterial(m.mat, m.layer)));
+      if (!mat) mats.set(key, (mat = cityNodeMaterial(m.mat, m.layer)));
       const mesh = new THREE.Mesh(g, mat);
       mesh.scale.setScalar(0.01); // centimetres to metres
       if (m.o) mesh.position.set(m.o[0], 0, -m.o[1]); // the tile's middle
@@ -350,6 +418,7 @@ export class City3DView {
       mesh.receiveShadow = true;
       mesh.userData.mat = m.mat;
       mesh.userData.town = inTown;
+      fastRays(mesh);
       this.scene.add(mesh);
       this.meshes.push(mesh);
       if (GROUND_MATS.has(m.mat)) this.ground.push(mesh);
@@ -377,14 +446,16 @@ export class City3DView {
     const { alt, az } = this.sun.at(this.info.hour);
     const a = THREE.MathUtils.degToRad(alt), z = THREE.MathUtils.degToRad(az);
     const dir = new THREE.Vector3(Math.sin(z) * Math.cos(a), Math.sin(a), -Math.cos(z) * Math.cos(a));
-    const up = Math.max(0, Math.min(1, (alt + 2) / 14));
-    const warm = Math.max(0, Math.min(1, alt / 30));
-    this.sunLight.color.setRGB(1, 0.6 + 0.36 * warm, 0.38 + 0.52 * warm, THREE.SRGBColorSpace);
-    this.sunLight.intensity = 2.5 * up;
-    this.hemi.intensity = 0.35 + 0.75 * Math.max(0, Math.min(1, (alt + 6) / 20));
     this.sunDir.copy(dir);
+    if (this.light) {
+      // The sky's update sets the hour's light; the Sun as in the look target, redder when low.
+      this.sky?.update(dir, alt);
+      const f = Math.max(0, Math.min(1, (alt - 2) / 30));
+      this.sunLight.color.setRGB(1, 0.62 + 0.36 * f, 0.35 + 0.58 * f, THREE.LinearSRGBColorSpace);
+      this.sunLight.intensity = this.light.sun;
+      if (this.renderer) this.renderer.toneMappingExposure = this.light.exposure * 2 ** this.evBias;
+    }
     this.placeShadow(true);
-    this.sky?.update(dir, alt);
     const mins = Math.round(this.info.hour * 60), hh = Math.floor(mins / 60), mm = mins % 60;
     const clock = `${hh}:${String(mm).padStart(2, '0')}`;
     const rh = this.sun.romanHour(this.info.hour);
@@ -396,6 +467,28 @@ export class City3DView {
 
   private sunDir = new THREE.Vector3(0, 1, 0);
   private shadowAt = { x: NaN, z: NaN, r: NaN };
+  /** To the other tier while the view is open (TierWatch). three builds a light's shadow into the materials' shaders
+   * once and keeps it: a new Sun, the same in all else, has them built again with the cascades or with the one map. */
+  private setTier(t: Tier) {
+    if (t === this.tier || !this.renderer) return;
+    this.tier = t;
+    const old = this.sunLight, sun = new THREE.DirectionalLight(old.color.clone(), old.intensity);
+    sun.layers.mask = old.layers.mask;
+    sun.castShadow = true;
+    sun.shadow.mapSize.copy(old.shadow.mapSize);
+    sun.shadow.autoUpdate = false;
+    sun.shadow.bias = old.shadow.bias;
+    sun.shadow.normalBias = old.shadow.normalBias;
+    sun.position.copy(old.position);
+    sun.target = old.target;
+    this.scene.remove(old);
+    this.shade?.dispose();
+    old.dispose();
+    this.scene.add(sun);
+    this.sunLight = sun;
+    this.shade = t === 'full' ? new Shade(this.renderer, this.scene, this.camera, sun) : null;
+    this.shadowAt = { x: NaN, z: NaN, r: NaN };
+  }
   /** The Sun's shadows over what is in view (v0.83.0): around the point looked at, as wide as the camera is far (from
    * 80 metres across, close up, to the whole town), drawn again when that changes, the Sun moves or people are near. */
   private placeShadow(force = false) {
@@ -405,6 +498,17 @@ export class City3DView {
     const R = Math.max(40, Math.min(this.town ? 900 : this.plan ? this.plan.half * 1.45 : 100, dist * 0.75));
     const s = this.shadowAt;
     const moved = Math.hypot(t.x - s.x, t.z - s.z) > R * 0.08 || Math.abs(R - s.r) > R * 0.08;
+    if (this.shade) {
+      // The cascades follow the camera by themselves: only the Sun's direction is set here.
+      if (force || moved || !(s.r === s.r)) {
+        this.shadowAt = { x: t.x, z: t.z, r: R };
+        this.sunLight.position.set(t.x, 0, t.z).addScaledVector(this.sunDir, 1000);
+        this.sunLight.target.position.set(t.x, 0, t.z);
+        this.sunLight.target.updateMatrixWorld();
+      }
+      this.shade.update(dist, force, R < 260 && !!this.info.people);
+      return;
+    }
     if (force || moved || !(s.r === s.r)) {
       this.shadowAt = { x: t.x, z: t.z, r: R };
       const sc = this.sunLight.shadow.camera;
@@ -413,8 +517,8 @@ export class City3DView {
       this.sunLight.position.set(t.x, 0, t.z).addScaledVector(this.sunDir, R + 450);
       this.sunLight.target.position.set(t.x, 0, t.z);
       this.sunLight.target.updateMatrixWorld();
-      if (this.renderer) this.renderer.shadowMap.needsUpdate = true;
-    } else if (this.renderer && R < 260 && this.info.people) this.renderer.shadowMap.needsUpdate = true; // people walking
+      this.sunLight.shadow.needsUpdate = true;
+    } else if (R < 260 && this.info.people) this.sunLight.shadow.needsUpdate = true; // people walking
   }
 
   private addLabel(text: string, at: THREE.Vector3, far: number, epoch?: 'then' | 'now') {
@@ -430,7 +534,62 @@ export class City3DView {
     this.hideCard();
   }
 
+  /** One of the look target's views (VIEWS): Walk at street level, Fly held still above; the hour and the exposure
+   * too. The first touch lets go of a Fly view. */
+  bookmark(name: string) {
+    const b = VIEWS[name];
+    if (!b || !this.controls) return false;
+    const cam = new THREE.Vector3(b.cam[0], b.cam[2], -b.cam[1]), at = new THREE.Vector3(b.at[0], b.at[2], -b.at[1]);
+    this.info.hour = b.hour;
+    this.timeEl.value = String(b.hour);
+    const aspect = this.camera.aspect || 16 / 9;
+    const fov = THREE.MathUtils.radToDeg(2 * Math.atan(Math.tan(Math.atan(18 / b.lens)) / aspect));
+    if (cam.y < 3) {
+      this.setView('walk');
+      const d = at.clone().sub(cam);
+      this.walk.pos.set(cam.x, 0, cam.z);
+      this.walk.yaw = Math.atan2(-d.x, -d.z);
+      this.walk.pitch = Math.atan2(d.y - (EYE - cam.y), Math.hypot(d.x, d.z));
+      this.walk.goal = null;
+    } else {
+      this.setView('fly');
+      this.flight = null;
+      this.posed = true;
+      this.controls.enabled = false;
+      this.camera.position.copy(cam);
+      this.camera.up.set(0, 1, 0);
+      this.camera.lookAt(at);
+      // What the shadows and the near plane go by: the point looked at, or the town's middle if that is outside it.
+      const bx = this.town?.bounds;
+      const inside = !bx || (at.x >= bx[0] && at.x <= bx[2] && -at.z >= bx[1] && -at.z <= bx[3]);
+      this.controls.target.copy(inside ? at : new THREE.Vector3(40, 0, -140));
+    }
+    this.camera.fov = fov;
+    this.camera.updateProjectionMatrix();
+    this.evBias = b.ev;
+    if (this.light) this.light.air.value = b.air;
+    this.placeSun();
+    return true;
+  }
+
+  /** Lets go of a held view: the controls take over again, round a point in the town. */
+  private unpose() {
+    if (!this.posed || !this.controls) return;
+    this.posed = false;
+    this.evBias = 0;
+    if (this.light) this.light.air.value = AIR;
+    const c = this.controls, bx = this.town?.bounds;
+    if (bx) { c.target.x = Math.max(bx[0], Math.min(bx[2], c.target.x)); c.target.z = Math.max(-bx[3], Math.min(-bx[1], c.target.z)); }
+    c.target.y = 0;
+    c.enabled = true;
+    this.camera.fov = 55;
+    this.camera.updateProjectionMatrix();
+    c.update();
+    this.placeSun();
+  }
+
   setView(v: View) {
+    if (this.posed) this.unpose();
     if (v === this.info.view) return;
     this.info.view = v;
     this.hideCard();
@@ -495,6 +654,7 @@ export class City3DView {
     const cv = this.canvas;
     let down: { x: number; y: number; t: number; yaw: number; pitch: number; id: number } | null = null;
     const onDown = (e: PointerEvent) => {
+      if (this.posed) this.unpose();
       if (down && e.pointerId !== down.id) { down = null; return; } // a second finger: a pinch, not a tap
       down = { x: e.clientX, y: e.clientY, t: performance.now(), yaw: this.walk.yaw, pitch: this.walk.pitch, id: e.pointerId };
       if (this.info.view === 'walk') cv.setPointerCapture(e.pointerId);
@@ -788,10 +948,17 @@ export class City3DView {
     this.raf = requestAnimationFrame(this.loop);
     if (document.hidden || !this.renderer) return;
     const now = performance.now();
+    if (this.fpsEl) this.timeFrame(now);
+    if (this.tierWatch && this.info.state === 'ready') {
+      const t = this.tierWatch.frame(now, now - this.last);
+      if (t) this.setTier(t);
+    }
     const dt = Math.min(0.1, (now - this.last) / 1000);
     this.last = now;
-    if (this.info.view === 'walk') this.stepWalk(dt);
-    else if (this.flight && this.controls) {
+    if (this.info.view === 'walk') {
+      this.stepWalk(dt);
+      warmRays(this.meshes, this.walk.pos.x, this.walk.pos.z, 60, 2);
+    } else if (this.flight && this.controls) {
       const f = this.flight, t = Math.min(1, (now - f.at) / (f.dur * 1000)), e = t * t * (3 - 2 * t);
       this.camera.position.lerpVectors(f.p0, f.p1, e);
       // Up and over on the way: the path rises with the distance flown.
@@ -799,7 +966,7 @@ export class City3DView {
       this.controls.target.lerpVectors(f.t0, f.t1, e);
       this.camera.lookAt(this.controls.target);
       if (t >= 1) { this.flight = null; this.controls.update(); }
-    } else this.controls?.update();
+    } else if (!this.posed) this.controls?.update();
     // The near plane moves out with the camera, so the far-off town's floors and roofs don't flicker into each other.
     const near = this.info.view === 'walk' ? 0.3 : Math.max(0.3, Math.min(12, this.camera.position.distanceTo(this.controls!.target) / 150));
     if (Math.abs(near - this.camera.near) > this.camera.near * 0.1) { this.camera.near = near; this.camera.updateProjectionMatrix(); }
@@ -810,21 +977,38 @@ export class City3DView {
     const W = this.el.clientWidth, H = this.el.clientHeight;
     if (this.info.epoch === 'compare') {
       const sx = Math.round(W * this.info.split);
+      // Cleared once for both halves: on WebGPU the renderer clears the whole picture, not the scissor's part.
+      r.autoClear = false;
+      r.clear();
       r.setScissorTest(true);
       this.camera.layers.set(THEN);
       r.setScissor(0, 0, sx, H); r.setViewport(0, 0, W, H); r.render(this.scene, this.camera);
       this.camera.layers.set(NOW);
       r.setScissor(sx, 0, W - sx, H); r.render(this.scene, this.camera);
       r.setScissorTest(false);
+      r.autoClear = true;
     } else {
       this.camera.layers.set(this.info.epoch === 'then' ? THEN : NOW);
-      r.render(this.scene, this.camera);
+      if (this.shade) this.shade.render();
+      else r.render(this.scene, this.camera);
     }
     this.placeLabels();
     this.info.frames++;
     this.fpsN++; this.fpsT += dt;
     if (this.fpsT >= 1) { this.info.fps = Math.round(this.fpsN / this.fpsT); this.fpsN = 0; this.fpsT = 0; }
   };
+
+  /** The readout, about once a second, from the real times between frames (info.fps caps each at 100 ms): the frames
+   * a second, the middle and the slowest 5% of those times (33 ms or less holds 30 fps), what draws them and the tier. */
+  private timeFrame(now: number) {
+    if (!this.fpsAt) { this.fpsAt = now; return; }
+    this.frameMs.push(now - this.last);
+    if (now - this.fpsAt < 1000 || !this.fpsEl) return;
+    const t = this.frameMs.sort((a, b) => a - b), fps = (1000 * t.length) / (now - this.fpsAt);
+    const at = (q: number) => t[Math.min(t.length - 1, Math.floor(q * t.length))].toFixed(1);
+    this.fpsEl.textContent = `${fps.toFixed(fps < 10 ? 1 : 0)} fps · p50 ${at(0.5)} ms · p95 ${at(0.95)} ms · ${this.info.renderer} · ${this.tier}`;
+    this.frameMs = []; this.fpsAt = now;
+  }
 
   close() {
     if (this.closed) return;
@@ -840,8 +1024,9 @@ export class City3DView {
     });
     for (const m of mats) m.dispose();
     this.sunLight.shadow.map?.dispose();
+    this.light?.dispose();
+    this.shade?.dispose();
     this.renderer?.dispose();
-    this.renderer?.forceContextLoss();
     this.el.remove();
     document.documentElement.classList.remove('t3d-open', 'c3d-open');
     this.onClosed();

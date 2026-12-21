@@ -1118,6 +1118,9 @@ html.t3d-open .zoombar, html.t3d-open .dock, html.t3d-open .chips, html.t3d-open
 .c3d-time { display: flex; flex-direction: column; gap: 2px; }
 .c3d-slider { flex: 1; min-width: 0; width: 100%; margin: 0; accent-color: var(--accent); }
 .c3d-clock { flex: none; font-variant-numeric: tabular-nums; font-weight: 800; font-size: var(--fs-sm); }
+/* The frame-rate readout for speed checks (?c3dfps=1), below the bar (two rows of it on a phone). */
+.c3d-fps { position: absolute; top: calc(176px + var(--safe-t)); left: 12px; padding: 3px 8px; border-radius: var(--r-sm); background: rgba(0, 0, 0, 0.6); color: #fff; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: var(--fs-xs); font-weight: 600; line-height: 1.3; pointer-events: none; white-space: nowrap; }
+.c3d-fps:empty { display: none; }
 .c3d-status:empty { display: none; }
 .c3d-status { font-size: var(--fs-sm); font-weight: 650; }
 .c3d-legend { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: var(--fs-sm); }

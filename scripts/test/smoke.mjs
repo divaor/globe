@@ -10850,6 +10850,7 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
 // Faun with its two atria; a room's card says what it was and whose), and more landmarks in detail (the Temple of
 // Isis's card tells of its purgatorium). v0.87.0: the facade detail and street life: the crossroads' paving laid stone
 // by stone, awnings over its shops and their goods out, and the town's woodwork (door leaves, shutters, the eaves).
+// Look 1: three's renderer draws it, on WebGPU or else on WebGL 2, with the photoreal light (the phone's light tier).
 {
   const { page, errors } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=14.485,40.749,8&lang=en');
   const F = (fn, arg) => page.evaluate(fn, arg);
@@ -10870,6 +10871,7 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   const i0 = await info(), title = await F(() => document.querySelector('.c3d-title strong')?.textContent ?? '');
   check(i0?.state === 'ready' && i0.meshes >= 20 && i0.triangles > 100000 && i0.people > 50 && i0.labels > 0 && /Pompeii, AD 79/.test(title) && i0.bytes > 3e6,
     `the 3D view opens: "${title}", ${i0?.meshes} meshes, ${Math.round(i0?.triangles ?? 0)} triangles, ${i0?.people} people, ${i0?.labels} names, ${Math.round((i0?.bytes ?? 0) / 1e6 * 10) / 10} MB unzipped in ${i0?.loadMs} ms, ${i0?.fps} fps here ${i0?.error ?? ''}`);
+  check(i0?.renderer === 'webgpu' || i0?.renderer === 'webgl2', `three's renderer draws it (on ${i0?.renderer || 'nothing'})`);
   const town = await F(() => { const v = window.atlas.city3d.view; return { places: v.town?.places.length ?? 0, spots: [...document.querySelectorAll('.c3d-goto option')].map((o) => o.textContent) }; });
   check(i0.meshes > 250 && i0.triangles > 500000 && town.places > 300 && town.spots.length >= 10 && town.spots.includes('Forum') && town.spots.includes('Amphitheatre'),
     `the whole town: ${town.places} places to tap; Go to: ${town.spots.slice(1, 6).join(', ')}…`);

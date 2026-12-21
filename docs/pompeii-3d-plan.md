@@ -19,7 +19,7 @@ the app before Phase 3.
 | 1. The whole city from the air | Every block, the wall and gates, the landmarks in simple form, a card for every building | Shipped | v0.83.0 |
 | 2. Street level | Street life, the landmarks in detail, houses to walk into | Shipped in two parts; a few items carried over | v0.84.0 and v0.85.0 |
 | Facade detail and street life | Eaves, doors, shutters, balconies, the crossroads' paving stone by stone, awnings, goods, carts; built for the look target | Shipped | v0.87.0 |
-| Look 1. The new renderer | three.js's WebGPU renderer with its WebGL 2 fallback, two quality tiers, the light and colour of the look target | Planned, next | |
+| Look 1. The new renderer | three.js's WebGPU renderer with its WebGL 2 fallback, two quality tiers, the light and colour of the look target | In progress | |
 | Look 2. Real materials | Scanned CC0 textures, weathering and wear, the ruins too | Planned | |
 | Look 3. Light and air | Sky light and bounced light, clouds, haze, sunbeams, the camera's finish | Planned | |
 | Look 4. Trees and the far town | The grown trees near and far, the far blocks simplified, the whole town at speed on a phone | Planned | |
@@ -184,7 +184,7 @@ The facade detail and street life were built in the generator for the look targe
 draws them. They ship on their own as v0.87.0, before Look 1 starts (question 13): about 500,000 more vertices in the
 town and about 20 MB to the first view instead of 15. They are not yet checked on a phone.
 
-### Look 1: The new renderer (planned, next)
+### Look 1: The new renderer (in progress)
 
 **What it covers.**
 
@@ -203,12 +203,162 @@ town and about 20 MB to the first view instead of 15. They are not yet checked o
 
 **How.**
 
-- First a short test, before anything is moved: the crossroads alone in the new renderer, forced to WebGL 2, on
-  Diego's phone. The new renderer's WebGL 2 path can be slower than the renderer used now; if it is too slow, the
-  light tier stays on today's renderer, at the cost of keeping two sets of shaders (question 18).
-- Then the port, one material at a time, checked against today's pictures and the look target.
-- The viewer's code grows from about 157 KB to perhaps 300 KB gzipped (to be measured), still loaded only when the
-  view opens.
+- First a short test, before anything is moved (done 2026-12-20): `scripts/test/renderer/` draws the whole town and
+  the crossroads in both renderers and times a walk down Via dell'Abbondanza (the Sun's shadows drawn every frame, as
+  the viewer does when people are about) and a flight round the town. On Diego's phone (Adreno 840, Opera, drawn at a
+  pixel ratio of 1.5) every setup held the screen's 60 fps on both paths, the new renderer on WebGL 2 included, with
+  a physically based stand-in for the materials and AgX. Today's renderer with the app's own materials dropped to 49
+  at street level once, from a single long frame. What the new renderer costs is time on the processor: for each
+  frame, 4.2 and 5.4 ms (street, town) against today's 2.7 and 4.0 with the same plain colours, and 7.3 and 10.3 ms
+  physically based. The shaders took 3.5 s to get ready, against 1.5 s. So the light tier moves to the new renderer
+  too (question 18). That phone is a fast one: a mid-range phone, about half as fast on the processor, would spend
+  about 20 ms a frame over the town, still inside 30 fps, so Look 4's phone pass checks one too. Fewer draw calls
+  (311 over the town) are the first thing to cut if it falls short. On WebGPU, run inside the Claude app's Android
+  web view, the same phone also held 60 fps on both paths, with less time on the processor than WebGL 2 (5.7 and
+  5.9 ms) and the shaders ready sooner (2.0 s): a phone with WebGPU can take it, and an Android web view offers it.
+- Then the port, checked against today's pictures and the look target. Begun 2026-12-20, behind a switch (today's
+  renderer stays the default; `?r3d=next` in the address, or `city3d.renderer` = `next` in local storage, takes the
+  new one, on WebGPU where the device has it; `gl2` forces WebGL 2). The colour rules of all 33 materials, with
+  today's versions of six of them, were ported to TSL by three.js's own transpiler (`src/city3d/colours.ts`, edited
+  by hand from now on); the people's walk and the sky have TSL versions too. Still on Lambert shading, the new
+  renderer draws the same pictures as today's, on WebGPU and on WebGL 2, with Compare, How sure, the people and the
+  houses' insides. WebGPU allows eight vertex buffers, so the people's part and pivot share one.
+- Then the look target's light and colour, in the new renderer only (2026-12-20, `src/city3d/look.ts`):
+  - **Physically based shading:** a roughness for each material (marble and bronze smooth, bronze a metal); How sure
+    makes everything matte.
+  - **Blender's AgX** with its "Medium High Contrast" look, as three's custom tone mapping: three's AgX structure with
+    a curve fitted to Blender's (measured with OpenColorIO in Blender 5.2). Greys land within 0.02 of Blender's
+    display values; colours differ by 0.02 at the median and 0.17 at worst (strong reds come out a little paler).
+  - **The look target's units and exposure:** the Sun's strength and the sky's share by the Sun's height, and an
+    exposure for each hour from the light on level ground, as `scene.py` works them out.
+  - **The sky:** three's `SkyMesh` (Preetham's daylight, drifting clouds, the Sun's disc). The light it casts is the
+    same sky, worked out in the viewer into a small environment map each time the hour changes.
+  - **The haze** as the look target's two volumes: thin over the whole plain, and the streets' air in a box 420 m
+    across and 26 m high, kept round the camera; brighter towards the Sun.
+  - **Stand-ins until Look 3,** set against the renders: how much sky a point sees comes from its height (85% at
+    street level), the sky's light is paler and warmer than the sky (it stands in for the light thrown back by sunlit
+    walls), and the dome is paler than Preetham's (it stands in for the haze in front of it).
+  - **Bookmarks:** `?c3dview=street`, `backlit`, `stabiana`, `rooftops` or `aerial` puts the camera, the hour and the
+    exposure of a look-target view.
+  - **Against the target** (a sheet of all five, today's renderer, the new one and the target, is in
+    `.cache/lookdev/renders/look1-light-vs-target.jpg`): in the street views the sunlit walls and the shade are within
+    a few levels of the renders, and from the air the roofs are the same colour. The land is paler and flat (fields
+    and trees are Look 2 and Look 4), the shade is flatter (no contact shadows or bounced light yet), and the haze
+    towards the Sun is whiter than the target's warm glow.
+  - **Fixed along the way:** the land and the sea are node materials, and the haze's values go to every material once
+    a frame. three refreshes a plain material's values only when the material changes, so the land kept the first
+    frame's haze. The old fog isn't set in the new renderer.
+  - **Checked:** the type check and the build pass; Compare, How sure (its colours are a little softer under AgX than
+    the legend's dots), the ruins today and the WebGL 2 path draw with no errors; today's renderer is unchanged.
+- Then the shade, on the full tier (2026-12-20, `src/city3d/shade.ts`):
+  - **The tiers, at first:** the full one on devices with a fine pointer and a screen at least 600 px across, the light
+    one on phones and tablets; `?r3dtier=full|light` (or `city3d.tier` in local storage) overrides it. The light tier
+    keeps the single shadow map round the point looked at and no contact shadows. Since the walking fix, chosen by the
+    device's frames (below, question 21).
+  - **The Sun's shadows over the whole view:** four cascades (three's `CSMShadowNode`), 2048 px each, from the eye to
+    four times the distance looked at (1.5 to 8 km), each a few times deeper than the one before; the first ends at
+    a third of that distance (12 m at least, so about 18 m on foot). Each cascade's offset along the surface is one and
+    a half of its texels. They are drawn again only when the camera, the hour or the people move.
+  - **Contact shadows** on the sky's light (three's `GTAONode`, at half the screen's size, 2.5 m round each point,
+    smoothed by three's `DenoiseNode`), where walls meet the ground, under the eaves, in doorways and round the goods.
+    They multiply the height stand-in, not the Sun's light, which has its own shadows. Drawn through a
+    `RenderPipeline`; Compare's split draws straight, with the cascades but without contact shadows.
+  - **Indoors:** the inner faces of walls, the floors and the frescoes see a third of the sky low down and about half
+    higher up, instead of the street's 85%. The open shops now read dark inside, close to the renders'. Courtyards'
+    walls are inner faces too and come out a little dark, until Look 3.
+  - **Against the target** (`.cache/lookdev/renders/look1-shade-vs-target.jpg`: the last step, this one and the
+    target): the far ends of the streets are in shadow now (the single map reached only about 45 m on foot), the
+    shops and the shaded pavements are within a few levels of the renders, and the roofs and courtyards from above
+    have crisp shadows. Still flatter than the renders: no light thrown back from the sunlit walls, and the contact
+    shadows are fainter than Cycles'. The soft dark patches on the roofs are the roof's colour rule (its weathering
+    noise), not shade; Look 2's tiles replace it.
+  - **Checked:** the type check and the build pass; on WebGPU and on WebGL 2 the five bookmarks, Compare, How sure,
+    the ruins today and Walk draw with no errors; the light tier and today's renderer are unchanged. Not checked:
+    speed. Drawing four cascades whenever the camera moves costs most when walking; if a desktop falls short, the far
+    cascades can be drawn every few frames.
+- **The glow round the Sun and the camera finish** (`look.ts`, `shade.ts`, `scenery.ts`):
+  - **The haze's light towards the Sun:** the air of the streets and the haze over the plain now scatter the Sun's
+    light as the target's two volumes do (the same boxes, their Henyey–Greenstein forward scattering, 0.75 and 0.6),
+    on the town and on the sky's dome alike, in a warm tint fitted to the renders. The haze's share is held at 0.8 of
+    the target's, so that the sky away from the Sun keeps its blue; the air's at 0.3, because this light takes no
+    account of shadows (the target's does) and in a street's shade the near walls washed out. Look 3's sunbeams bring
+    the shadows in.
+  - **The sky's own haze round the Sun** is cut back on the dome only (`DOME`: less Mie haze, spread wider; the light
+    keeps `SKY`): the sky model's own glow made the sky round the Sun a white flood, far brighter than the target's.
+  - **Glow and halo** (desktops only, in the shade pipeline): as the target's compositor, on the light after the
+    exposure and spreading only what is over the threshold. A glow from what will show as white (1.2, held at 40),
+    and a wide halo from the Sun's disc alone (25). Three's bloom on its own would spread all of a bright pixel.
+  - **The lens's colour fringe** (desktops): red and blue drawn a quarter of a percent apart towards the edges.
+  - **The grade and the vignette** (both tiers and Compare, in the tone mapping): the target's slope, offset and power
+    (a touch warmer), and its darkening towards the corners (to 78%, fitted to its blur within 2.4%).
+  - **Against the target** (`.cache/lookdev/renders/look1-finish-vs-target.jpg`): the street against the Sun now has
+    the disc with its halo, the warm haze down the street and a warm sky round the Sun, close to the render; the
+    other views change little (the grade and the vignette are slight). Still behind: the sky away from the Sun is
+    greyer than the render's, the near walls in the shade are a little hazier, and the far haze on Vesuvius over the
+    rooftops is a flat beige (the plain's trees and fields come in Look 4).
+  - **Checked:** the type check and the build pass; Compare, How sure, the light tier and WebGL 2 draw with no
+    errors. On WebGL 2 the browser pane's screenshots came out as a magnified corner of the view while the canvas
+    held the whole picture (read back from it), so the pane's capture, not the view. Not checked: speed.
+- **The new renderer is the default** (2026-12-20): three's `WebGPURenderer` draws the city on WebGPU where the
+  device offers it, else on WebGL 2; `?r3d=gl2` (or `city3d.renderer` = `gl2` in local storage) keeps it on WebGL 2,
+  to check that path. Today's `WebGLRenderer`, the GLSL colour rules and their Lambert materials, the GLSL sky and the
+  people's GLSL walk are gone, and with them the old two-colour light and fog: every device gets the photoreal light,
+  the phones' tier without the shade pipeline. The smoke test (section 92) checks that three's renderer draws it.
+  The renderer test page (`scripts/test/renderer/`) compared the two renderers and no longer builds; the speed check
+  below replaces it. Checked in the production build: with no switch the view opens on WebGPU (full tier on a
+  desktop, light at phone size), and `?r3d=gl2` on WebGL 2; AD 79, Today, Compare, How sure and Walk, with the people
+  walking, draw with no errors.
+- The speed check's readout (2026-12-20): `?c3dfps=1` in the address (or `city3d.fps` = `1` in local storage) shows,
+  under the bar, the frames a second, the middle and the slowest 5% of the times between frames (33 ms or less holds
+  30 fps), the backend (webgpu or webgl2) and the tier, written once a second from the real frame times. Nothing is
+  shown or measured without it.
+- The speed check on Diego's phone (2026-12-20, Adreno 840, the production build over the local network, so WebGL 2
+  and the light tier: plain http offers no WebGPU): walking the crossroads 57 to 80 fps, the slowest 5% of frames 17.3
+  to 19.5 ms; flying over the town 65 fps, 16.9 ms. It holds the screen's rate with room to spare. WebGPU on the same
+  phone held 60 fps in the renderer test (question 18).
+- The full tier on the same phone (WebGPU, `?r3dtier=full`): flying over the town 52 fps (slowest 5% 25.6 ms);
+  walking, standing still 30 fps (33.7 ms), moving 12 to 16 fps (83 to 122 ms). So phones keep the light tier
+  (settled). The cost of moving was taken at first for the shadow cascades; it was the ray tests (next).
+- **Walking, fixed** (2026-12-20, `src/city3d/rays.ts`): the slowdown while moving was the processor, on both tiers.
+  Each frame on foot asks what is underfoot and what is ahead at knee height, and three tests a ray against every
+  triangle of each mesh whose box it crosses: the town's meshes are a tile (200 m) of one material each, so that was
+  150,000 triangles for the ground and 470,000 for the walls, 15 and 37 ms a frame on a desktop (an RTX 4070 SUPER
+  machine), two or three times that on the phone. Each mesh's triangles are now sorted once into squares of 4 m (a
+  triangle only into the squares it crosses), a mesh or two a frame round the walker, ahead of time; a ray tests only
+  the squares it passes, nearest first, and stops at the first hit: 0.2 and 0.1 ms. On 2,200 test rays (the ground,
+  walls at knee height, taps from the eye) the hits are exactly three's. A long ray (a tap) through a mesh not sorted
+  yet is tested as three does, so the first tap from the air does not sort half the town.
+- **The far cascades** (`shade.ts`): three's cascades took their depth from the Sun's own shadow camera (500 m), and a
+  far slice of the view reaches up into the sky, so from 400 m above its top the light never got down to the town:
+  the two far cascades drew nothing, and on foot the shadows stopped at about 80 m. Each cascade now reaches through
+  its whole slice. The three after the first hold still until their slice drifts by a tenth of its width (their maps
+  are drawn 20% wider to keep it in them), and are drawn again then, when the hour changes, and every 4, 8 and 16
+  frames for the people's shadows (never two on one frame); the first follows the camera every frame, as before.
+  Walking 64 frames: the cascades drawn 64, 16, 8 and 4 times (turning as well: 64, 23, 15, 11). On the desktop, all
+  four drawn every frame 17 to 20 ms a frame, held 12 to 15 ms; the pictures held and drawn afresh are the same.
+- The same phone with this build (WebGPU over the local network, the readout, 9:45):
+
+  | Tier | Walking the streets | Flying over the town | Compare, flying |
+  |---|---|---|---|
+  | Full | 59 to 65 fps, slowest 5% 18.5 to 24.0 ms | 57 to 67 fps, 24.0 to 27.4 ms | |
+  | Light | 61 fps, 17.0 ms | 92 fps, 16.8 ms | 60 fps, 16.9 ms |
+
+  Walking on the full tier went from 12 to 16 fps to about 60, and both tiers keep every frame well under 33 ms. So
+  the light tier for phones is no longer forced by speed on a phone this fast; a mid-range phone is still to be tried
+  (Look 4).
+- A desktop (RTX 4070 SUPER, Chrome, WebGPU, the full tier) holds the screen's 60 fps, the slowest 5% of frames 16.8
+  to 16.9 ms, walking the town and flying over it.
+- **The tier by the frames** (question 21, `TierWatch` in `shade.ts`): a device starts on the tier measured on it in
+  the last month, else on its guess (above). The view times its frames three seconds at a time once it has settled.
+  On the full tier, two slow stretches in a row (the middle of the frames over 40 ms, under 25 fps, or the slowest 5%
+  over 50 ms, under 20) drop it to the light tier, remembered for a month. On the light tier, two stretches at the screen's rate with room to spare (the
+  slowest 5% within 18 ms, the middle within 17.5) try the full tier, kept and remembered if it holds up. Frames over a
+  quarter of a second, and the first seconds after opening or changing, aren't counted. The change happens while the
+  view is open: three builds a light's shadow into the materials once, so a new Sun, the same in all else, has them
+  built again (a pause of a second or so while the shaders build). `?r3dtier` or `city3d.tier` still pins a tier.
+- Left in Look 1: the tier by the frames on the phone (it should start light, then move to full).
+- The viewer's code grows from about 157 KB to 262 KB gzipped (measured once today's renderer was dropped, with the
+  shade and the finish; 355 KB while it carried both), still loaded only when the view opens.
 
 **Done when** the five bookmarks match the look target's light, colour and shadows (the materials come in Look 2),
 Diego's phone holds 30 fps at the crossroads and over the town, and the browser checks (`scripts/test/smoke.mjs`,
@@ -528,7 +678,9 @@ the House of the Faun, see the Stabian pool) are open on the tracker.
 - **About 200 house floors with thin slivers** where the floor shape is split into triangles. Planned for Phase 3.
 - **Phone speed is unmeasured** since v0.84.0 and v0.85.0 added the street level and the houses. Diego's phone checks
   for both are open.
-- **v0.87.0's facade detail and street life aren't checked on a phone:** they add about 500,000 vertices to the town.
+- **v0.87.0's facade detail and street life aren't checked on a phone in the app:** they add about 500,000 vertices to
+  the town. The renderer test drew the same town and crossroads at 49 to 60 fps on Diego's phone, without the people,
+  the sky, the labels and the houses' insides.
 - **The look target can't be rebuilt from the repository alone:** it needs the Poly Haven downloads (`polyhaven.mjs`)
   and MakeHuman's data copied from the Tenochtitlan repository.
 - **iOS:** the v0.84.0 and v0.85.0 iOS builds were cancelled for lack of a macOS runner. In v0.86.0 the iOS build ran
@@ -556,9 +708,10 @@ the House of the Faun, see the Stabian pool) are open on the tracker.
 | 15 | May desktops stream about 40 MB more after the first view, beyond the 30 MB limit? | Look 2 |
 | 16 | How sure are we? in a photoreal town: is the colour view enough, or should imagined parts be marked in the normal view too? | Look 1 |
 | 17 | Download Khronos's KTX-Software (Apache 2.0) to compress the textures? | Look 2 |
-| 18 | If the new renderer's WebGL 2 path is too slow on phones, keep today's renderer for the light tier? | Look 1 |
+| 18 | If the new renderer's WebGL 2 path is too slow on phones, keep today's renderer for the light tier? Answered: it isn't, on Diego's phone (60 fps; see Look 1), so both tiers use the new renderer; a mid-range phone is checked in Look 4 | Look 1 |
 | 19 | The generated files in git: each rebuild of the town adds about 20 MB to the repository's history (257 MB now). Keep them in git, move them to Git LFS, or build them during deployment? | Look 2 |
 | 20 | Where the people's animations come from: a CC0 set (such as Quaternius's), or posed in Blender on MakeHuman's game rig? | 3 |
+| 21 | Phones that keep up with the full tier (a flagship holds about 60 fps walking since the ray fix): give it to them, or keep every phone on the light tier? Answered: chosen by each device's measured frame times (`TierWatch`, see Look 1) | Look 1 |
 
 ## Where the code lives
 
