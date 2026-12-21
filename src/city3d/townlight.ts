@@ -22,7 +22,7 @@ const EVEN = 90, EVEN_SUN = 0.05;
 const KEEP = 4;
 /** Even the darkest room gets this much of the sky's light: some always finds its way in, more often than the rays
  * followed here can. */
-const LEAST = 0.018;
+const LEAST = 0.026;
 /** The bounced light's strength against what the rays bring, fitted to the look target's streets in shade: its walls
  * are paler than the tracer's plain colours for them, and light goes on bouncing after the two turns followed here. */
 const BOUNCED = 1.7;

@@ -62,6 +62,10 @@ export function lightUp(m: MeshStandardNodeMaterial, share: Node<'float'>, bounc
   Object.assign(m, { bounceNode: node, setupLightMap: () => new IrradianceNode(node) });
 }
 
+/** Which ground is on top where two lie at the same height (a dug-out garden on the bare ground of the ruins round it):
+ * without it now one was in front and now the other, and the place flickered as the camera flew over. */
+const ON_TOP: Partial<Record<(typeof MATS)[number], number>> = { sidewalk: 1, garden: 2, sand: 2, slabs: 3, marble: 4, stone: 5, water: 6 };
+
 /** The material for one of the plan's materials in one layer ('then', 'now' or 'both') as it is lit at one time: its
  * paint (colours.ts) on its scanned surface (surface.ts), physically shaded. How sure's colours are drawn matt. */
 export function cityNodeMaterial(mat: string, layer: string, time: Time, scans: Scans, town: TownLight): MeshStandardNodeMaterial {
@@ -70,6 +74,8 @@ export function cityNodeMaterial(mat: string, layer: string, time: Time, scans: 
   // Surfaces cast shadows by their backs only, which leaves a slit of sunlight along the tops of the walls indoors;
   // the tiles above, casting by both, close it.
   if (mat === 'roof') m.shadowSide = THREE.DoubleSide;
+  const top = (ON_TOP[mat as (typeof MATS)[number]] ?? 0) * 2 + (layer === 'both' ? 1 : 0);
+  if (top) { m.polygonOffset = true; m.polygonOffsetFactor = -0.05 * top; m.polygonOffsetUnits = -3 * top; }
   const f = COLOURS[n][layer === 'now' ? 'now' : 'then'];
   // In linear light: the rules end with their own srgb().
   const paint = f(attribute('ext', 'vec4'), uv().div(64), positionWorld, mat === 'roof' ? roofNormal : normalWorldGeometry.normalize(), cameraPosition) as Node<'vec3'>;

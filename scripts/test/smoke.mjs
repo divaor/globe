@@ -10959,6 +10959,15 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   const w1 = await F(() => { const c = window.atlas.city3d.view.camera.position; return [c.x, c.y, c.z]; });
   const moved = Math.hypot(w1[0] - w0[0], w1[2] - w0[2]);
   check((await info()).view === 'walk' && w0[1] > 1.4 && w0[1] < 2.2 && moved > 1, `Walk: the eye at ${w0[1].toFixed(2)} m; a tap on the street walks ${moved.toFixed(1)} m`);
+  // Out of a house: into a room of the House of the Citharist, and back by the button.
+  await page.waitForFunction(() => window.atlas.city3d.view.walkMap, null, { timeout: 20000 }).catch(() => {});
+  const inn = await F(() => { const v = window.atlas.city3d.view, q = v.walkMap?.near('then', [-303, -228], 6); if (!q) return false; v.walk.pos.set(q[0], 0.3, q[1]); v.walk.way = []; return true; });
+  await wait(900);
+  const outShown = await F(() => !document.querySelector('.c3d-out').hidden);
+  if (outShown) await page.click('.c3d-out');
+  await page.waitForFunction(() => document.querySelector('.c3d-out').hidden && !window.atlas.city3d.view.walk.way.length, null, { timeout: 30000 }).catch(() => {});
+  const outside = await F(() => document.querySelector('.c3d-out').hidden);
+  check(inn && outShown && outside, `Walk: inside a house the way back is offered (${outShown}), and leads to the street (${outside})`);
   await F(() => window.atlas.shell.back());
   await wait(500);
   const closed = await F(() => ({ open: window.atlas.city3d.isOpen, el: !!document.querySelector('.c3d'), cls: document.documentElement.classList.contains('c3d-open') }));

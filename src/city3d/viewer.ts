@@ -6,7 +6,7 @@
 // houses: data/city3d/<city>/<area>.json (the plan: streets, places, shops) and .bin (the meshes, gzipped).
 import * as THREE from 'three';
 import { MapControls } from 'three/examples/jsm/controls/MapControls.js';
-import { X } from 'lucide';
+import { DoorOpen, X } from 'lucide';
 import { h, icon, segmented, toggle } from '../ui/dom';
 import { L, lang } from '../app/i18n';
 import { dataUrl } from '../data/store';
@@ -21,6 +21,7 @@ import { fastRays, warmRays } from './rays';
 import { scenery } from './scenery';
 import { Clouds } from './clouds';
 import { TownLight, type VertexLight } from './townlight';
+import { WalkMap, type Spot } from './walkmap';
 import type { City3DDef } from './cities';
 
 type Lang5 = 'en' | 'es' | 'pt' | 'fr' | 'de';
@@ -191,7 +192,13 @@ export class City3DView {
   private gotoEl: HTMLSelectElement;
   /** A flight to a place chosen in the Go to list: from, to, start time (ms), length (s). */
   private flight: { p0: THREE.Vector3; t0: THREE.Vector3; p1: THREE.Vector3; t1: THREE.Vector3; at: number; dur: number } | null = null;
-  private walk = { yaw: 0, pitch: -0.05, pos: new THREE.Vector3(), goal: null as THREE.Vector3 | null, keys: new Set<string>(), fly: null as { pos: THREE.Vector3; target: THREE.Vector3 } | null };
+  private walk = { yaw: 0, pitch: -0.05, pos: new THREE.Vector3(), goal: null as THREE.Vector3 | null, /** The corners still to walk by, how fast, and whether the eye turns that way (not once the finger turned it). */ way: [] as Spot[], speed: 3.2, turn: true, /** Where the eye turns to at the way's end. */ look: null as number | null, keys: new Set<string>(), fly: null as { pos: THREE.Vector3; target: THREE.Vector3 } | null };
+  /** Where one can walk (walkmap.ts): null until it has loaded, or without its file. */
+  private walkMap: WalkMap | null = null;
+  private walkMapAsked = false;
+  /** The button that leads back to the street, shown to a walker who has none in front. */
+  private outEl: HTMLButtonElement;
+  private outAt = 0;
   private ray = new THREE.Raycaster();
   private last = performance.now();
   private fpsT = 0; private fpsN = 0;
@@ -232,6 +239,8 @@ export class City3DView {
       if (this.info.view === 'walk') (viewSeg.querySelector('.seg-btn') as HTMLButtonElement | null)?.click();
       this.flyTo(spot.at, spot.dist);
     });
+    this.outEl = h('button', { type: 'button', class: 'c3d-out', hidden: true }, icon(DoorOpen, 16), L('Back to the street', 'Volver a la calle')) as HTMLButtonElement;
+    this.outEl.addEventListener('click', () => this.walkOut());
     const time = h('input', { type: 'range', class: 'c3d-slider', min: String(Math.floor((this.sun.rise - 0.25) * 4) / 4), max: String(Math.ceil((this.sun.set + 0.25) * 4) / 4), step: '0.05', value: String(this.info.hour), 'aria-label': L('Time of day', 'Hora del día') }) as HTMLInputElement;
     time.addEventListener('input', () => { this.info.hour = Number(time.value); this.placeSun(); });
     this.timeEl = time;
@@ -240,7 +249,7 @@ export class City3DView {
       h('div', { class: 'c3d-head glass' },
         h('div', { class: 'c3d-title' }, (this.titleEl = h('strong', null, `🏛️ ${def.name()}, ${def.then()}`)), h('span', { class: 'c3d-pre' }, L('Preview', 'Avance')), h('span', { class: 'c3d-area muted small' }, def.area())),
         close),
-      h('div', { class: 'c3d-bar' }, epochSeg, viewSeg, this.gotoEl),
+      h('div', { class: 'c3d-bar' }, epochSeg, viewSeg, this.gotoEl, this.outEl),
       this.cardEl,
       h('div', { class: 'c3d-foot glass' },
         // The time on its own line: its text changes length (no Roman hour after sunset), and beside the slider that
@@ -588,25 +597,35 @@ export class City3DView {
     this.titleEl.textContent = `🏛️ ${e === 'now' ? L('{0} today', '{0} hoy', this.def.name()) : e === 'compare' ? L('{0}, {1} and today', '{0}, {1} y hoy', this.def.name(), this.def.then()) : `${this.def.name()}, ${this.def.then()}`}`;
     this.splitEl.hidden = e !== 'compare';
     this.hideCard();
+    // The other time's walls may stand where the walker does: back to the street then.
+    const { pos } = this.walk;
+    this.walk.way = []; this.walk.goal = null;
+    if (this.info.view === 'walk' && this.walkMap?.holds([pos.x, pos.z]) && !this.walkMap.near(this.time, [pos.x, pos.z], 0.8)) this.startOnStreet([pos.x, -pos.z]);
   }
 
   private expose() {
     if (this.light && this.renderer) this.renderer.toneMappingExposure = this.light.exposure * 2 ** (this.evBias + this.evEye);
   }
 
-  /** The eye gets used to the light about it: walking indoors, the picture brightens by up to nearly three stops,
-   * by how much of the sky's light reaches the floor here and just ahead. In the streets nothing changes. */
+  /** The eye gets used to the light about it: walking indoors, the picture brightens by up to 3.6 stops, by how
+   * much of the sky's light reaches the floor here and just ahead. The places ahead that one can walk straight to are
+   * also counted by themselves, and the darker answer holds: a closed room next to a bright court was left in the dark.
+   * In the streets nothing changes. */
   private adapt(dt: number) {
     let ev = 0;
     if (this.info.view === 'walk' && this.townLight) {
-      const { pos, yaw } = this.walk, time = this.info.epoch === 'now' ? 'now' : 'then';
-      let s = 0, n = 0;
+      const { pos, yaw } = this.walk, { time } = this, here: Spot = [pos.x, pos.z];
+      let s = 0, n = 0, open = 0, seen = true;
       for (const d of [0.5, 3, 6]) {
-        const a = this.townLight.at(time, pos.x - Math.sin(yaw) * d, pos.z - Math.cos(yaw) * d);
-        if (a !== null) { s += Math.log2(a + 0.012); n++; }
+        const q: Spot = [pos.x - Math.sin(yaw) * d, pos.z - Math.cos(yaw) * d];
+        const a = this.townLight.at(time, ...q);
+        if (a === null) continue;
+        s += Math.log2(a + 0.012); n++;
+        seen &&= d < 1 || !!this.walkMap?.clear(time, here, q);
+        if (seen) open = Math.min(Math.log2(DAYLIGHT) - s / n, 3.6);
       }
-      if (n) ev = THREE.MathUtils.clamp((Math.log2(DAYLIGHT) - s / n) * 0.85, 0, 2.8);
-      if (this.light) this.light.nearAir.value = 2 ** -(this.evEye / 0.85);
+      if (n) ev = Math.max(0, open, Math.min((Math.log2(DAYLIGHT) - s / n) * 0.85, 2.8));
+      if (this.light) this.light.nearAir.value = 2 ** -this.evEye;
     } else if (this.light) this.light.nearAir.value = 1;
     if (Math.abs(ev - this.evEye) < 0.002) return;
     this.evEye += (ev - this.evEye) * (1 - Math.exp(-dt / 0.45));
@@ -676,38 +695,12 @@ export class City3DView {
     if (v === 'walk') {
       this.walk.fly = { pos: this.camera.position.clone(), target: c.target.clone() };
       c.enabled = false;
-      // Start on the street nearest to the middle of the screen (not at its very end), looking along its longer part.
-      const p: XY = [c.target.x, -c.target.z];
-      let best = { d: Infinity, line: null as XY[] | null, s: 0 };
-      for (const st of [...(this.plan?.streets ?? []), ...(this.town?.streets ?? [])]) for (const l of st.lines) {
-        let acc = 0;
-        for (let i = 1; i < l.length; i++) {
-          const r = segDist(p, l[i - 1], l[i]), L_ = Math.hypot(l[i][0] - l[i - 1][0], l[i][1] - l[i - 1][1]);
-          if (r.d < best.d) best = { d: r.d, line: l, s: acc + Math.hypot(r.q[0] - l[i - 1][0], r.q[1] - l[i - 1][1]) };
-          acc += L_;
-        }
-      }
-      const line = best.line ?? [[0, 0], [1, 0]] as XY[];
-      const cum = [0];
-      for (let i = 1; i < line.length; i++) cum.push(cum[i - 1] + Math.hypot(line[i][0] - line[i - 1][0], line[i][1] - line[i - 1][1]));
-      const total = cum[cum.length - 1];
-      const s0 = total > 14 ? Math.max(6, Math.min(total - 6, best.s)) : total / 2;
-      const along = (s: number) => {
-        let i = 1;
-        while (i < line.length - 1 && cum[i] < s) i++;
-        const a = line[i - 1], b = line[i], t = (s - cum[i - 1]) / ((cum[i] - cum[i - 1]) || 1);
-        return { x: a[0] + (b[0] - a[0]) * t, y: a[1] + (b[1] - a[1]) * t, dir: Math.atan2(b[1] - a[1], b[0] - a[0]) };
-      };
-      const q = along(s0), forward = total - s0 >= s0;
-      this.walk.pos.set(q.x, 0, -q.y);
-      // Plan direction (x east, y north) to the camera's yaw (0 looks north, along -z; turning left is positive).
-      const dir = forward ? q.dir : q.dir + Math.PI;
-      this.walk.yaw = dir - Math.PI / 2;
-      this.walk.pitch = -0.04;
-      this.walk.goal = null;
+      void this.loadWalkMap();
+      this.startOnStreet([c.target.x, -c.target.z]);
       this.camera.fov = 68;
     } else {
       c.enabled = true;
+      this.outEl.hidden = true;
       if (this.walk.fly) { this.camera.position.copy(this.walk.fly.pos); c.target.copy(this.walk.fly.target); }
       this.camera.fov = 55;
       this.camera.up.set(0, 1, 0);
@@ -715,6 +708,122 @@ export class City3DView {
     }
     this.camera.updateProjectionMatrix();
     this.setHint();
+  }
+
+  /** Puts the walker on the street nearest to a place (not at its very end), looking along its longer part. */
+  private startOnStreet(p: XY) {
+    let best = { d: Infinity, line: null as XY[] | null, s: 0 };
+    for (const st of [...(this.plan?.streets ?? []), ...(this.town?.streets ?? [])]) for (const l of st.lines) {
+      let acc = 0;
+      for (let i = 1; i < l.length; i++) {
+        const r = segDist(p, l[i - 1], l[i]), L_ = Math.hypot(l[i][0] - l[i - 1][0], l[i][1] - l[i - 1][1]);
+        if (r.d < best.d) best = { d: r.d, line: l, s: acc + Math.hypot(r.q[0] - l[i - 1][0], r.q[1] - l[i - 1][1]) };
+        acc += L_;
+      }
+    }
+    const line = best.line ?? [[0, 0], [1, 0]] as XY[];
+    const cum = [0];
+    for (let i = 1; i < line.length; i++) cum.push(cum[i - 1] + Math.hypot(line[i][0] - line[i - 1][0], line[i][1] - line[i - 1][1]));
+    const total = cum[cum.length - 1];
+    const s0 = total > 14 ? Math.max(6, Math.min(total - 6, best.s)) : total / 2;
+    const along = (s: number) => {
+      let i = 1;
+      while (i < line.length - 1 && cum[i] < s) i++;
+      const a = line[i - 1], b = line[i], t = (s - cum[i - 1]) / ((cum[i] - cum[i - 1]) || 1);
+      return { x: a[0] + (b[0] - a[0]) * t, y: a[1] + (b[1] - a[1]) * t, dir: Math.atan2(b[1] - a[1], b[0] - a[0]) };
+    };
+    const q = along(s0), forward = total - s0 >= s0;
+    this.walk.pos.set(q.x, 0, -q.y);
+    // Plan direction (x east, y north) to the camera's yaw (0 looks north, along -z; turning left is positive).
+    const dir = forward ? q.dir : q.dir + Math.PI;
+    this.walk.yaw = dir - Math.PI / 2;
+    this.walk.pitch = -0.04;
+    this.walk.goal = null;
+    this.walk.way = [];
+    this.walk.look = null;
+  }
+
+  /** The time whose walls stand: today's only when it is shown alone. */
+  private get time(): 'then' | 'now' { return this.info.epoch === 'now' ? 'now' : 'then'; }
+
+  private async loadWalkMap() {
+    if (this.walkMapAsked) return;
+    this.walkMapAsked = true;
+    try { this.walkMap = WalkMap.read(await loadBin(dataUrl(`${this.folder}walk.bin`))); } catch { /* without it: straight ahead, as far as the first wall */ }
+  }
+
+  /** Walks to a place on the ground: round the corners and through the doors where the map knows the way, else straight
+   * ahead as far as the first wall. */
+  walkTo(x: number, z: number) {
+    const w = this.walk, from: Spot = [w.pos.x, w.pos.z], to = this.walkMap?.near(this.time, [x, z], 2);
+    const way = to ? this.walkMap!.way(this.time, from, [to]) : null;
+    w.goal = way ? null : new THREE.Vector3(x, 0, z);
+    this.follow(way ?? []);
+  }
+
+  private follow(way: Spot[]) {
+    const w = this.walk;
+    let long = 0, a: Spot = [w.pos.x, w.pos.z];
+    for (const b of way) { long += Math.hypot(b[0] - a[0], b[1] - a[1]); a = b; }
+    // A long way is walked faster: across the town in seconds, not minutes.
+    w.way = way; w.turn = true; w.look = null; w.speed = Math.min(7, Math.max(3.2, long / 7));
+  }
+
+  /** Every place in the middle of the streets within so many metres of the walker. */
+  private streetSpots(reach: number): Spot[] {
+    const { x, z } = this.walk.pos, out: Spot[] = [];
+    for (const st of [...(this.plan?.streets ?? []), ...(this.town?.streets ?? [])]) for (const l of st.lines) for (let i = 1; i < l.length; i++) {
+      const [a, b] = [l[i - 1], l[i]];
+      if (segDist([x, -z], a, b).d > reach) continue;
+      const n = Math.ceil(Math.hypot(b[0] - a[0], b[1] - a[1]) / 0.5) || 1;
+      for (let k = 0; k <= n; k++) {
+        const q: Spot = [a[0] + ((b[0] - a[0]) * k) / n, -(a[1] + ((b[1] - a[1]) * k) / n)];
+        if (Math.hypot(q[0] - x, q[1] - z) <= reach) out.push(q);
+      }
+    }
+    return out;
+  }
+
+  /** Back to the street on foot, by the doors; or straight there, where walls close the walker in. */
+  walkOut() {
+    const { pos } = this.walk, map = this.walkMap;
+    this.hideCard();
+    this.walk.goal = null;
+    for (const reach of [40, 120]) {
+      const way = map?.way(this.time, [pos.x, pos.z], this.streetSpots(reach).filter((q) => map.near(this.time, q, 0)));
+      if (!way) continue;
+      this.follow(way);
+      this.walk.look = this.alongStreet(way[way.length - 1]);
+      return;
+    }
+    this.startOnStreet([pos.x, -pos.z]);
+  }
+
+  /** The way to look from a place on a street: along it, where the view is longest (not at the wall opposite). */
+  private alongStreet(q: Spot): number | null {
+    let best = { d: 1, dir: null as number | null };
+    for (const st of [...(this.plan?.streets ?? []), ...(this.town?.streets ?? [])]) for (const l of st.lines) for (let i = 1; i < l.length; i++) {
+      const { d } = segDist([q[0], -q[1]], l[i - 1], l[i]);
+      if (d < best.d) best = { d, dir: Math.atan2(l[i][1] - l[i - 1][1], l[i][0] - l[i - 1][0]) };
+    }
+    if (best.dir === null) return null;
+    const free = (dir: number) => {
+      let m = 0;
+      while (m < 40 && this.walkMap?.clear(this.time, q, [q[0] + Math.cos(dir) * (m + 4), q[1] - Math.sin(dir) * (m + 4)])) m += 4;
+      return m;
+    };
+    const dir = free(best.dir) >= free(best.dir + Math.PI) ? best.dir : best.dir + Math.PI;
+    return dir - Math.PI / 2;
+  }
+
+  /** Whether a street lies in front of the walker, nothing between: if not, the way back to one is offered. */
+  private offerOut(now: number) {
+    if (now - this.outAt < 300) return;
+    this.outAt = now;
+    const p: Spot = [this.walk.pos.x, this.walk.pos.z], map = this.walkMap;
+    let near: Spot | null = null, d = 25;
+    for (const q of this.streetSpots(25)) { const e = Math.hypot(q[0] - p[0], q[1] - p[1]); if (e < d) { d = e; near = q; } }
+    this.outEl.hidden = !!near && (map ? map.clear(this.time, p, near) : d < 5);
   }
 
   private setHint() {
@@ -741,6 +850,7 @@ export class City3DView {
     const onMove = (e: PointerEvent) => {
       if (!down || e.pointerId !== down.id || this.info.view !== 'walk') return;
       const k = 3.2 / Math.max(300, cv.clientHeight);
+      if (Math.hypot(e.clientX - down.x, e.clientY - down.y) > 8) this.walk.turn = false;
       this.walk.yaw = down.yaw + (e.clientX - down.x) * k;
       this.walk.pitch = Math.max(-1.2, Math.min(1.2, down.pitch + (e.clientY - down.y) * k));
     };
@@ -788,7 +898,7 @@ export class City3DView {
     const mat = (hit.object as THREE.Mesh).userData.mat as string;
     const n = hit.face ? hit.face.normal.clone().transformDirection(hit.object.matrixWorld) : new THREE.Vector3(0, 1, 0);
     if (this.info.view === 'walk' && GROUND_MATS.has(mat) && n.y > 0.7 && mat !== 'kerb') {
-      this.walk.goal = hit.point.clone();
+      this.walkTo(hit.point.x, hit.point.z);
       this.hideCard();
       return;
     }
@@ -958,7 +1068,7 @@ export class City3DView {
   }
 
   private stepWalk(dt: number) {
-    const w = this.walk, epoch = this.info.epoch === 'now' ? 'now' : 'then';
+    const w = this.walk, epoch = this.time;
     const fwd = new THREE.Vector3(-Math.sin(w.yaw), 0, -Math.cos(w.yaw)), right = new THREE.Vector3(-fwd.z, 0, fwd.x);
     const move = new THREE.Vector3();
     const k = w.keys;
@@ -969,7 +1079,28 @@ export class City3DView {
     if (k.has('arrowleft')) w.yaw += dt * 1.6;
     if (k.has('arrowright')) w.yaw -= dt * 1.6;
     const speed = 3.2;
-    if (move.lengthSq() > 0) { w.goal = null; move.normalize().multiplyScalar(speed * dt); }
+    if (move.lengthSq() > 0) { w.goal = null; w.way = []; w.look = null; move.normalize().multiplyScalar(speed * dt); }
+    else if (w.way.length) {
+      // On the way found on the map, which keeps clear of the walls: from corner to corner.
+      let left = w.speed * dt;
+      while (left > 0 && w.way.length) {
+        const [gx, gz] = w.way[0], d = Math.hypot(gx - w.pos.x, gz - w.pos.z);
+        if (d <= left) { w.pos.x = gx; w.pos.z = gz; w.way.shift(); left -= d; }
+        else { w.pos.x += ((gx - w.pos.x) * left) / d; w.pos.z += ((gz - w.pos.z) * left) / d; left = 0; }
+      }
+      if (w.turn && w.way.length) {
+        // The eye goes to a place a little way on, round the next corner if that is near.
+        let [ax, az] = [w.pos.x, w.pos.z], on = 1.6;
+        for (const [bx, bz] of w.way) { const d = Math.hypot(bx - ax, bz - az), k = d ? Math.min(1, on / d) : 1; ax += (bx - ax) * k; az += (bz - az) * k; on -= d; if (on <= 0) break; }
+        const want = Math.atan2(w.pos.x - ax, w.pos.z - az), dy = want - w.yaw;
+        if (Math.hypot(ax - w.pos.x, az - w.pos.z) > 0.3) w.yaw += Math.atan2(Math.sin(dy), Math.cos(dy)) * Math.min(1, dt * 4);
+      }
+    } else if (w.look !== null) {
+      const dy = Math.atan2(Math.sin(w.look - w.yaw), Math.cos(w.look - w.yaw));
+      w.yaw += dy * Math.min(1, dt * 4);
+      w.pitch += (-0.04 - w.pitch) * Math.min(1, dt * 4);
+      if (!w.turn || Math.abs(dy) < 0.01) w.look = null;
+    }
     else if (w.goal) {
       const d = new THREE.Vector3(w.goal.x - w.pos.x, 0, w.goal.z - w.pos.z);
       const L_ = d.length();
@@ -1036,6 +1167,7 @@ export class City3DView {
     this.last = now;
     if (this.info.view === 'walk') {
       this.stepWalk(dt);
+      this.offerOut(now);
       warmRays(this.meshes, this.walk.pos.x, this.walk.pos.z, 60, 2);
     } else if (this.flight && this.controls) {
       const f = this.flight, t = Math.min(1, (now - f.at) / (f.dur * 1000)), e = t * t * (3 - 2 * t);
