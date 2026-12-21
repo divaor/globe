@@ -5,12 +5,13 @@
 // scans.ts), and three's physically based material does the light, the shadows and the haze (Look 1,
 // docs/pompeii-3d-plan.md).
 import * as THREE from 'three';
-import { MeshStandardNodeMaterial } from 'three/webgpu';
+import { IrradianceNode, MeshStandardNodeMaterial } from 'three/webgpu';
 import type { Node } from 'three/webgpu';
-import { attribute, cameraPosition, clamp, dot, float, int, mix, normalWorldGeometry, positionWorld, pow, select, smoothstep, uniform, uv, vec3 } from 'three/tsl';
+import { attribute, cameraPosition, clamp, dot, float, int, mix, normalWorldGeometry, positionWorld, pow, select, uniform, uv, varying, vec3 } from 'three/tsl';
 import { COLOURS } from './colours';
 import type { Scans } from './scans';
 import { roofNormal, surface } from './surface';
+import type { Time, TownLight } from './townlight';
 
 /** The materials of the plan's meshes, numbered for the shader. */
 export const MATS = ['plaster-out', 'plaster-in', 'ruin', 'roof', 'paving', 'sidewalk', 'kerb', 'floor', 'garden', 'marble', 'ruinfloor',
@@ -47,29 +48,28 @@ function sureColour(colour: Node<'vec3'>): Node<'vec3'> {
   return pow(clamp(s.mul(l.mul(0.35).add(0.78)), 0, 1), vec3(2.2)) as Node<'vec3'>;
 }
 
-/** Open to the whole sky: roofs, the fields, the arena's sand, the forum's paving, the trees. */
-const OPEN = new Set(['roof', 'meadow', 'sand', 'slabs', 'tree']);
+/** Small things and thin ones: the Sun's bounced light is read right where they are, since the place a little way in
+ * front of them may be the other side of a wall. */
+const SMALL = new Set(['amphora', 'basket', 'produce', 'jar', 'counter', 'oven', 'mill', 'bronze', 'cloth', 'wood', 'tree', 'notice', 'column', 'marble', 'stone']);
 
-/** How much of the sky lights a point, until the sky's light is worked out for each vertex (Look 3): the town is
- * flat, so its height stands in. A street about as wide as its houses are high sees about half the sky from its
- * paving and all of it at the roofs (7 m); today's ruins are lower and open. Roofs and open ground see it all. */
-export const streetSky = { then: uniform(0.85), now: uniform(0.9), indoor: uniform(0.3) };
-export function skyShare(layer: string) {
-  return layer === 'now' ? mix(streetSky.now, float(1), smoothstep(0, 4, positionWorld.y)) : mix(streetSky.then, float(1), smoothstep(0, 7, positionWorld.y));
-}
-/** The same for the inner faces of walls and the floors, most of which are under a roof (rooms, shops) and see little
- * of the sky: a third of it low down, half higher up. Courtyards' walls are inner faces too, so they come out a little
- * dark in the shade, until Look 3 works the sky's light out for each vertex. */
-const INDOOR = new Set(['plaster-in', 'floor', 'fresco']);
-function indoorShare() {
-  return mix(streetSky.indoor, streetSky.indoor.mul(1.8), smoothstep(0, 6, positionWorld.y));
+/** The town's light on a material (townlight.ts): its share of the sky's light, and the Sun's light thrown back on to
+ * it by the walls and the ground around. */
+export function lightUp(m: MeshStandardNodeMaterial, share: Node<'float'>, bounced: Node<'vec3'>) {
+  m.aoNode = share;
+  // three darkens all the light that isn't the Sun's own by the sky's share: the bounced light, which has its own
+  // measure already, goes in with that taken out. (Kept on the material as a node, so that three sees it is there.)
+  const node = bounced.div(share);
+  Object.assign(m, { bounceNode: node, setupLightMap: () => new IrradianceNode(node) });
 }
 
-/** The material for one of the plan's materials in one layer ('then', 'now' or 'both'): its paint (colours.ts) on its
- * scanned surface (surface.ts), physically shaded. How sure's colours are drawn matt. */
-export function cityNodeMaterial(mat: string, layer: string, scans: Scans): MeshStandardNodeMaterial {
+/** The material for one of the plan's materials in one layer ('then', 'now' or 'both') as it is lit at one time: its
+ * paint (colours.ts) on its scanned surface (surface.ts), physically shaded. How sure's colours are drawn matt. */
+export function cityNodeMaterial(mat: string, layer: string, time: Time, scans: Scans, town: TownLight): MeshStandardNodeMaterial {
   const n = Math.max(0, MATS.indexOf(mat as (typeof MATS)[number]));
   const m = new MeshStandardNodeMaterial({ color: 0xffffff, side: mat === 'jar' || mat === 'water' || mat === 'cloth' ? THREE.DoubleSide : THREE.FrontSide });
+  // Surfaces cast shadows by their backs only, which leaves a slit of sunlight along the tops of the walls indoors;
+  // the tiles above, casting by both, close it.
+  if (mat === 'roof') m.shadowSide = THREE.DoubleSide;
   const f = COLOURS[n][layer === 'now' ? 'now' : 'then'];
   // In linear light: the rules end with their own srgb().
   const paint = f(attribute('ext', 'vec4'), uv().div(64), positionWorld, mat === 'roof' ? roofNormal : normalWorldGeometry.normalize(), cameraPosition) as Node<'vec3'>;
@@ -79,6 +79,6 @@ export function cityNodeMaterial(mat: string, layer: string, scans: Scans): Mesh
   m.roughnessNode = mix(s.rough, float(1), sureNode);
   if (s.normal) m.normalNode = s.normal;
   m.metalnessNode = float(mat === 'bronze' ? 1 : 0).mul(float(1).sub(sureNode));
-  if (!OPEN.has(mat)) m.aoNode = layer === 'then' && INDOOR.has(mat) ? indoorShare() : skyShare(layer);
+  lightUp(m, town.onMap(mat) ? town.groundSky(time) : town.vertexSky(varying(attribute<'vec4'>('light', 'vec4').w)), town.bounced(time, !SMALL.has(mat)));
   return m;
 }

@@ -16,6 +16,8 @@ import { bloom } from 'three/examples/jsm/tsl/display/BloomNode.js';
 import { denoise } from 'three/examples/jsm/tsl/display/DenoiseNode.js';
 import { CSMShadowNode } from 'three/examples/jsm/csm/CSMShadowNode.js';
 import { CSMFrustum } from 'three/examples/jsm/csm/CSMFrustum.js';
+import { Beams } from './beams';
+import type { PhotoLight } from './look';
 
 export type Tier = 'full' | 'light';
 
@@ -199,6 +201,8 @@ export class Shade {
   readonly glow: ReturnType<typeof bloom>;
   readonly halo: ReturnType<typeof bloom>;
   readonly fringe = uniform(0.0025);
+  /** The sunbeams in the streets' air. */
+  readonly beams: Beams;
   /** The scene drawn, before the finish (for reading its light back while tuning). */
   readonly main: ReturnType<typeof pass>;
   private readonly seen = new THREE.Matrix4();
@@ -207,7 +211,7 @@ export class Shade {
   private first = 20;
   private far = 1500;
 
-  constructor(renderer: WebGPURenderer, scene: THREE.Scene, private readonly camera: THREE.PerspectiveCamera, private readonly sun: THREE.DirectionalLight) {
+  constructor(renderer: WebGPURenderer, scene: THREE.Scene, private readonly camera: THREE.PerspectiveCamera, private readonly sun: THREE.DirectionalLight, light: PhotoLight) {
     // The cascades: each is a copy of the Sun's shadow, drawn when asked (update), as the single map is.
     this.csm = new SteadyCSM(sun, {
       cascades: CASCADES, maxFar: this.far, mode: 'custom', lightMargin: 400,
@@ -228,8 +232,9 @@ export class Shade {
     const depth = pre.getTextureNode('depth'), normal = pre.getTextureNode();
     this.ao = ao(depth, normal, camera);
     this.ao.resolutionScale = 0.5;
-    this.ao.radius.value = 2.5;
-    this.ao.scale.value = 1.5;
+    // Only what stands close: the shade of streets, eaves and rooms is in the town's own light (townlight.ts).
+    this.ao.radius.value = 0.8;
+    this.ao.scale.value = 0.6;
     this.ao.thickness.value = 1.5;
     this.ao.distanceExponent.value = 1.5;
     // GTAO's few samples a pixel leave it grainy: smoothed, keeping to edges in depth and in the normals, into a picture
@@ -244,6 +249,7 @@ export class Shade {
     // from what will show as white (1.2), held at 40 so that the Sun's disc glows without flooding the picture; the
     // halo from the Sun's disc alone (25), wide. Both go back in before the exposure, which the tone mapping applies.
     const picture = main.getTextureNode('output');
+    this.beams = new Beams(renderer, camera, light, depth);
     const exposure = toneMappingExposure as unknown as Node<'float'>;
     const lit = picture.rgb.mul(exposure);
     const over = (from: number, cap: number) => vec4(max(min(lit, vec3(cap)).sub(from), vec3(0)), 1);
@@ -253,7 +259,7 @@ export class Shade {
     const seen = vec3(picture.sample(screenUV.add(d.mul(this.fringe))).r, picture.sample(screenUV).g, picture.sample(screenUV.sub(d.mul(this.fringe))).b);
     const glows = this.glow.rgb.add(this.halo.rgb).div(exposure);
     this.pipeline = new RenderPipeline(renderer);
-    this.pipeline.outputNode = vec4(seen.add(glows), 1);
+    this.pipeline.outputNode = vec4(seen.add(this.beams.light).add(glows), 1);
   }
 
   /**
@@ -287,12 +293,15 @@ export class Shade {
     });
   }
 
-  render() {
+  /** Draws the view (`meshes`: the town's, for the air's own shadows). */
+  render(meshes: THREE.Mesh[]) {
+    this.beams.update(meshes);
     this.pipeline.render();
   }
 
   dispose() {
     this.pipeline.dispose();
+    this.beams.dispose();
     this.csm.dispose();
   }
 }

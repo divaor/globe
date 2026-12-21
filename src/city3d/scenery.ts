@@ -5,10 +5,11 @@
 // from a map, enough to see where one is, not to measure.
 import * as THREE from 'three';
 import { SkyMesh } from 'three/examples/jsm/objects/SkyMesh.js';
-import { luminance, mix, vec3, vec4 } from 'three/tsl';
+import { cameraPosition, luminance, mix, positionWorld, vec3, vec4, vertexColor } from 'three/tsl';
 import { MeshPhysicalNodeMaterial, MeshStandardNodeMaterial } from 'three/webgpu';
 import { L } from '../app/i18n';
 import type { Plan } from './viewer';
+import type { Clouds } from './clouds';
 import { DOME, SKY, type PhotoLight } from './look';
 
 const THEN = 1, NOW = 2;
@@ -96,7 +97,7 @@ function pompeii(epoch: Epoch, half: number, ring?: P2[]) {
   return { height, colour, labels };
 }
 
-function terrain(epoch: Epoch, half: number, ring?: P2[]) {
+function terrain(epoch: Epoch, half: number, ring: P2[] | undefined, clouds: Clouds) {
   const site = pompeii(epoch, half, ring);
   const X0 = -27000, X1 = 17000, Z0 = -27000, Z1 = 24000;
   // Finer near the town than far away: the grid's lines are spaced along a curve.
@@ -122,24 +123,26 @@ function terrain(epoch: Epoch, half: number, ring?: P2[]) {
   g.computeVertexNormals();
   // Fields, orchards and scrub barely shine, even seen edge on: without its shine turned down a rough surface reflects
   // the bright sky at the horizon across the whole plain, and it reads as water.
-  const m = new THREE.Mesh(g, new MeshPhysicalNodeMaterial({ vertexColors: true, roughness: 1, specularIntensity: 0.12 }));
+  const mat = new MeshPhysicalNodeMaterial({ roughness: 1, specularIntensity: 0.12 });
+  // The clouds' shadows cross the land (the town is kept clear of them, so its materials do without).
+  mat.colorNode = vertexColor().rgb.mul(clouds.shadow(positionWorld));
+  const m = new THREE.Mesh(g, mat);
   m.receiveShadow = true;
   m.layers.set(epoch === 'then' ? THEN : NOW);
   return { mesh: m, labels: site.labels };
 }
 
-/** The sky (Look 1): three's SkyMesh, Preetham's daylight with its drifting clouds, in the light's units; the light
- * works out the same sky for what it casts, and the haze takes its horizon. */
-function sky(light: PhotoLight) {
+/** The sky (Look 1): three's SkyMesh, Preetham's daylight, in the light's units; the light works out the same sky for
+ * what it casts, and the haze takes its colour. The clouds in front of it are our own (clouds.ts, Look 3). */
+function sky(light: PhotoLight, clouds: Clouds) {
   const mesh = new SkyMesh();
-  mesh.cloudCoverage.value = 0.45;
-  mesh.cloudDensity.value = 0.5;
-  mesh.cloudElevation.value = 0.55;
+  mesh.cloudCoverage.value = 0;
   const m = mesh.material;
-  // Seen through the day's haze, which comes in Look 3, the sky is paler and brighter than the clear air's model:
-  // the dome alone (not its light) is lightened and greyed that much.
+  // Seen through the day's haze the sky is paler and brighter than the clear air's model: the dome alone (not its light)
+  // is lightened and greyed that much.
   const c = (m.colorNode as ReturnType<typeof vec4>).rgb;
-  m.colorNode = vec4(mix(vec3(luminance(c)), c, light.domeSaturation).mul(light.skyScale).mul(light.domeGain).add(light.skyGlow()), 1);
+  const cloud = clouds.seen(positionWorld.sub(cameraPosition));
+  m.colorNode = vec4(mix(vec3(luminance(c)), c, light.domeSaturation).mul(light.skyScale).mul(light.domeGain).mul(cloud.a).add(cloud.rgb).add(light.skyGlow()), 1);
   mesh.scale.setScalar(20000);
   mesh.layers.enableAll();
   mesh.renderOrder = -1;
@@ -153,18 +156,19 @@ function sky(light: PhotoLight) {
       mesh.mieCoefficient.value = DOME.mieCoefficient;
       mesh.mieDirectionalG.value = DOME.mieDirectionalG;
       light.update(dir, alt);
+      clouds.hour();
     },
   };
 }
 
-export function scenery(plan: Plan, ring: P2[] | undefined, light: PhotoLight) {
-  const then = terrain('then', plan.half, ring), now = terrain('now', plan.half, ring);
+export function scenery(plan: Plan, ring: P2[] | undefined, light: PhotoLight, clouds: Clouds) {
+  const then = terrain('then', plan.half, ring, clouds), now = terrain('now', plan.half, ring, clouds);
   // Smooth enough to show the sky.
   const seaColour = new THREE.Color().setRGB(0.2, 0.38, 0.5, THREE.SRGBColorSpace).multiplyScalar(0.35);
   const sea = new THREE.Mesh(new THREE.PlaneGeometry(90000, 90000).rotateX(-Math.PI / 2), new MeshStandardNodeMaterial({ color: seaColour, roughness: 0.18 }));
   sea.position.y = -6;
   sea.layers.enableAll();
-  const s = sky(light);
+  const s = sky(light, clouds);
   const labels = [
     ...then.labels.map((l) => ({ ...l, far: 40000, epoch: 'then' as const })),
     ...now.labels.map((l) => ({ ...l, far: 40000, epoch: 'now' as const })),

@@ -6,7 +6,8 @@
 import * as THREE from 'three';
 import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
 import { MeshStandardNodeMaterial } from 'three/webgpu';
-import { skyShare } from './materials';
+import { lightUp } from './materials';
+import type { TownLight } from './townlight';
 import { Fn, abs, attribute, buffer, cos, float, instanceIndex, instancedDynamicBufferAttribute, mat4, positionGeometry, select, sin, uniform, varying, vec3, vec4 } from 'three/tsl';
 import { THEN, NOW, type City3DView, type XY } from './viewer';
 
@@ -39,7 +40,7 @@ function figure(): THREE.BufferGeometry {
  * vertex buffers: the part and the pivot share one (pp), and the matrices are read from a uniform buffer, as three
  * does, while a crowd's fit in 16 KB (256 figures). */
 const clock = () => uniform(0);
-function crowdNodeMaterial(mesh: THREE.InstancedMesh, t: ReturnType<typeof clock>) {
+function crowdNodeMaterial(mesh: THREE.InstancedMesh, t: ReturnType<typeof clock>, town: TownLight, time: 'then' | 'now') {
   const pp = attribute('pp', 'vec2'), part = pp.x, pivot = pp.y;
   const iCol = attribute('iCol', 'vec3'), iSkin = attribute('iSkin', 'vec3'), iLeg = attribute('iLeg', 'vec3'), iAnim = attribute('iAnim', 'vec4');
   const im = mesh.instanceMatrix as unknown as THREE.InterleavedBuffer;
@@ -47,7 +48,8 @@ function crowdNodeMaterial(mesh: THREE.InstancedMesh, t: ReturnType<typeof clock
   const iM = n <= 256 ? (buffer(mesh.instanceMatrix.array, 'mat4', Math.max(n, 1)) as unknown as { element(i: typeof instanceIndex): ReturnType<typeof mat4> }).element(instanceIndex)
     : mat4(...([0, 4, 8, 12].map((o) => instancedDynamicBufferAttribute(new THREE.InterleavedBufferAttribute(im, 4, o))) as [never, never, never, never]));
   const m = new MeshStandardNodeMaterial({ color: 0xffffff, roughness: 0.85 });
-  m.aoNode = skyShare('then');
+  // Someone in a street gets the light its paving gets.
+  lightUp(m, town.groundSky(time), town.bounced(time, false));
   m.positionNode = Fn(() => {
     const ph = t.mul(iAnim.z).add(iAnim.x);
     const s = sin(ph).mul(iAnim.y);
@@ -70,7 +72,7 @@ class Crowd {
   private col: THREE.InstancedBufferAttribute; private skin: THREE.InstancedBufferAttribute; private leg: THREE.InstancedBufferAttribute; private anim: THREE.InstancedBufferAttribute;
   readonly time = clock();
   private m = new THREE.Matrix4(); private q = new THREE.Quaternion(); private up = new THREE.Vector3(0, 1, 0); private v = new THREE.Vector3(); private s = new THREE.Vector3();
-  constructor(geo: THREE.BufferGeometry, n: number, layer: number) {
+  constructor(geo: THREE.BufferGeometry, n: number, layer: number, town: TownLight) {
     const g = geo.clone();
     this.col = new THREE.InstancedBufferAttribute(new Float32Array(n * 3), 3);
     this.skin = new THREE.InstancedBufferAttribute(new Float32Array(n * 3), 3);
@@ -83,7 +85,7 @@ class Crowd {
     g.setAttribute('pp', new THREE.BufferAttribute(pp, 2)); g.deleteAttribute('part'); g.deleteAttribute('pivot');
     this.mesh = new THREE.InstancedMesh(g, undefined, n);
     this.mesh.instanceMatrix.setUsage(THREE.DynamicDrawUsage);
-    this.mesh.material = crowdNodeMaterial(this.mesh, this.time);
+    this.mesh.material = crowdNodeMaterial(this.mesh, this.time, town, layer === THEN ? 'then' : 'now');
     this.mesh.layers.set(layer);
     this.mesh.castShadow = true;
     this.mesh.frustumCulled = false;
@@ -168,7 +170,7 @@ export function addPeople(view: City3DView) {
   const SKIN: RGB[] = [[0.8, 0.62, 0.47], [0.7, 0.52, 0.38], [0.58, 0.41, 0.29], [0.86, 0.7, 0.55], [0.45, 0.31, 0.22]];
   const nWalk = 72, standing = plan.shops.filter((s) => s.kind !== 'shrine');
   const nStand = Math.min(26, standing.length), nKeep = Math.min(18, standing.length);
-  const then = new Crowd(geo, nWalk + nStand + nKeep, THEN);
+  const then = new Crowd(geo, nWalk + nStand + nKeep, THEN, view.townLight!);
   const dressThen = (i: number, crowd = then) => {
     const then = crowd;
     const roll = r(), skin = pick(r, SKIN);
@@ -204,7 +206,7 @@ export function addPeople(view: City3DView) {
   const LEGS: RGB[] = [[0.25, 0.32, 0.47], [0.72, 0.64, 0.47], [0.15, 0.15, 0.17], [0.3, 0.38, 0.55]];
   const nowWalkers: Walker[] = [];
   const nGroups = 4, groupSize = 6, nSolo = 10;
-  const now = new Crowd(geo, nGroups * (groupSize + 1) + nSolo, NOW);
+  const now = new Crowd(geo, nGroups * (groupSize + 1) + nSolo, NOW, view.townLight!);
   let idx = 0;
   const dressNow = (i: number, guide = false, crowd = now) => {
     const now = crowd;
@@ -296,7 +298,7 @@ function townPeople(view: City3DView, geo: THREE.BufferGeometry, r: () => number
     return false;
   };
   const make = (n: number, layer: number, dress: (i: number, c: Crowd) => number, dugOnly: boolean) => {
-    const crowd = new Crowd(geo, n, layer);
+    const crowd = new Crowd(geo, n, layer, view.townLight!);
     const ws: Walker[] = [];
     const f = view.focus();
     for (let i = 0; i < n; i++) {

@@ -12,13 +12,15 @@ import { L, lang } from '../app/i18n';
 import { dataUrl } from '../data/store';
 import type { App } from '../app/app';
 import { WebGPURenderer } from 'three/webgpu';
-import { cityNodeMaterial, setSure, streetSky, SURE_COLOURS } from './materials';
+import { cityNodeMaterial, setSure, SURE_COLOURS } from './materials';
 import { Scans } from './scans';
 import { SunDay } from './sun';
-import { PhotoLight, useAgX } from './look';
+import { AIR_GLOW, PhotoLight, useAgX } from './look';
 import { Shade, TierWatch, tierChoice, type Tier, depthBias } from './shade';
 import { fastRays, warmRays } from './rays';
 import { scenery } from './scenery';
+import { Clouds } from './clouds';
+import { TownLight, type VertexLight } from './townlight';
 import type { City3DDef } from './cities';
 
 type Lang5 = 'en' | 'es' | 'pt' | 'fr' | 'de';
@@ -68,6 +70,8 @@ const LANDMARK_KINDS = new Set(['forum', 'temple', 'basilica', 'theatre', 'amphi
 const GROUND_MATS = new Set(['paving', 'basalt', 'sidewalk', 'stone', 'floor', 'ruinfloor', 'garden', 'marble', 'kerb', 'meadow', 'sand', 'slabs']);
 export const t5 = (t: T5 | undefined) => (t ? t[lang() as Lang5] ?? t.en : '');
 const EYE = 1.6;
+/** The sky's share on the ground below which the eye starts to get used to the dark: less than any street has. */
+const DAYLIGHT = 0.17;
 
 /** The look target's views (scripts/data/city3d/lookdev/scene.py), to put the app beside its renders with
  * ?c3dview=street (or backlit, sunward, stabiana, rooftops, aerial) in the address: where the camera stands and what it looks
@@ -167,13 +171,16 @@ export class City3DView {
   private sky: { update: (sunDir: THREE.Vector3, alt: number) => void; mesh: THREE.Mesh } | null = null;
   /** The photoreal look's light (Look 1): the Sun's strength and colour, the sky's light, the haze, the exposure. */
   private light: PhotoLight | null = null;
-  /** An exposure bias, in stops, from a bookmarked view. */
+  /** The clouds and their shadows on the land (clouds.ts). */
+  private clouds: Clouds | null = null;
+  /** An exposure bias, in stops, from a bookmarked view; and the eye's own, used to the dark of a room (adapt). */
   private evBias = 0;
+  private evEye = 0;
   /** Held at a bookmarked view (in Fly), until the next touch. */
   private posed = false;
   private timeEl!: HTMLInputElement;
-  /** For tuning the light against the look target, from the console. */
-  readonly streetSky = streetSky;
+  /** The town's light worked out ahead of time: the sky's on every point, the Sun's bounced light. */
+  townLight: TownLight | null = null;
   private sun: SunDay;
   private meshes: THREE.Mesh[] = [];
   private ground: THREE.Mesh[] = [];
@@ -279,21 +286,23 @@ export class City3DView {
     ro.observe(this.el);
     this.cleanup.push(() => ro.disconnect());
 
-    let plan: Plan, buf: ArrayBuffer, town: Town | null, tbuf: ArrayBuffer | null;
+    let plan: Plan, buf: ArrayBuffer, town: Town | null, tbuf: ArrayBuffer | null, townLight: TownLight;
     const noTown = (e: unknown) => this.fail(L('The town could not be loaded; check the connection and try again.', 'No se pudo cargar la ciudad; revisa la conexión y vuelve a intentarlo.'), String(e));
     try {
       const get = <T>(f: string) => fetch(dataUrl(`${f}.json`)).then((r) => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json() as Promise<T>; });
-      [plan, buf, town, tbuf] = await Promise.all([
+      [plan, buf, town, tbuf, townLight] = await Promise.all([
         get<Plan>(this.def.file), loadBin(dataUrl(`${this.def.file}.bin`)),
         this.def.town ? get<Town>(this.def.town) : Promise.resolve(null),
         this.def.town ? loadBin(dataUrl(`${this.def.town}.bin`)) : Promise.resolve(null),
+        TownLight.load(this.folder, renderer, loadBin, this.info.hour),
         // The scanned surfaces, small ones first; without them the town is drawn plain.
         this.scans.load(512, small ? 4 : 8).then(() => { this.info.scans = this.scans.size; }),
       ]);
     } catch (e) {
       return noTown(e);
     }
-    if (this.closed) return;
+    if (this.closed) { townLight.dispose(); return; }
+    this.townLight = townLight;
     this.plan = plan;
     this.town = town;
     this.info.bytes = buf.byteLength + (tbuf?.byteLength ?? 0);
@@ -301,8 +310,8 @@ export class City3DView {
     // ---- the town: the crossroads in detail and (v0.83.0) the rest of it, in tiles
     const mats = this.mats;
     try {
-      this.addMeshes(plan.meshes, buf, mats, false);
-      if (town && tbuf) this.addMeshes(town.meshes, tbuf, mats, true);
+      this.addMeshes(plan.meshes, buf, mats, false, townLight.verts);
+      if (town && tbuf) this.addMeshes(town.meshes, tbuf, mats, true, townLight.verts);
     } catch (e) {
       return noTown(e); // a file cut short, or not the one its list describes
     }
@@ -324,8 +333,9 @@ export class City3DView {
     this.scene.environment = light.env;
     (this.scene as unknown as { fogNode: unknown }).fogNode = light.hazeNode();
     this.scene.add(this.sunLight, this.sunLight.target);
-    if (this.tier === 'full') this.shade = new Shade(renderer, this.scene, this.camera, this.sunLight);
-    const land = scenery(plan, town?.ring, light);
+    if (this.tier === 'full') this.shade = new Shade(renderer, this.scene, this.camera, this.sunLight, light);
+    this.clouds = new Clouds(renderer, light, small || this.tier === 'light');
+    const land = scenery(plan, town?.ring, light, this.clouds);
     this.sky = land.sky;
     this.scene.add(...land.objects);
     for (const l of land.labels) this.addLabel(l.text, l.at, l.far, l.epoch);
@@ -388,6 +398,7 @@ export class City3DView {
     const people = await import('./people').catch(() => null);
     if (people && !this.closed) people.addPeople(this);
     this.loop();
+    void townLight.today(this.info.hour);
     if (town?.inside && this.def.town) await this.loadInside(this.def.town, town.inside);
     // Then, on computers, the scans at twice the size: a phone's screen would not show the difference.
     if (!small && !matchMedia('(pointer: coarse)').matches && !this.closed) await this.scans.load(1024, 8);
@@ -398,9 +409,9 @@ export class City3DView {
   private async loadInside(townFile: string, inside: { meshes: MeshIdx[]; bin: string }) {
     this.info.inside = 'loading';
     try {
-      const buf = await loadBin(dataUrl(townFile.slice(0, townFile.lastIndexOf('/') + 1) + inside.bin));
+      const [buf, light] = await Promise.all([loadBin(dataUrl(townFile.slice(0, townFile.lastIndexOf('/') + 1) + inside.bin)), this.townLight!.inside(this.folder, loadBin)]);
       if (this.closed) return;
-      this.addMeshes(inside.meshes, buf, this.mats, true);
+      this.addMeshes(inside.meshes, buf, this.mats, true, light);
       this.info.meshes = this.meshes.length;
       this.info.bytes += buf.byteLength;
       this.sunLight.shadow.needsUpdate = true;
@@ -411,34 +422,58 @@ export class City3DView {
     }
   }
 
-  private addMeshes(list: MeshIdx[], buf: ArrayBuffer, mats: Map<string, THREE.Material>, inTown: boolean) {
+  /** The folder of the city's files. */
+  private get folder() { return this.def.file.slice(0, this.def.file.lastIndexOf('/') + 1); }
+
+  /** The meshes of a file, with their light (`light`: a byte for each vertex, in the files' order). What stands in both
+   * times is two meshes on the same vertices: today it is lit differently. */
+  private addMeshes(list: MeshIdx[], buf: ArrayBuffer, mats: Map<string, THREE.Material>, inTown: boolean, light: VertexLight) {
+    const town = this.townLight!;
     for (const m of list) {
       // The crossroads' cut sides are for when it stands alone; in the whole town the streets go on.
       if (!inTown && this.town && m.mat === 'plinth') continue;
-      const g = new THREE.BufferGeometry();
+      const g = new THREE.BufferGeometry(), normals = new Int8Array(buf, m.nrm, m.n * 4), mapped = town.onMap(m.mat);
       g.setAttribute('position', new THREE.BufferAttribute(new Int16Array(buf, m.pos, m.n * 3), 3));
-      g.setAttribute('normal', new THREE.InterleavedBufferAttribute(new THREE.InterleavedBuffer(new Int8Array(buf, m.nrm, m.n * 4), 4), 3, 0, true));
       if (m.uv !== undefined) g.setAttribute('uv', new THREE.BufferAttribute(new Int16Array(buf, m.uv, m.n * 2), 2));
       g.setAttribute('ext', new THREE.BufferAttribute(new Uint8Array(buf, m.ext, m.n * 4), 4));
       g.setIndex(new THREE.BufferAttribute(new Uint16Array(buf, m.idx, m.ni), 1));
       g.computeBoundingSphere();
-      const key = `${m.mat}|${m.layer}`;
-      let mat = mats.get(key);
-      if (!mat) mats.set(key, (mat = cityNodeMaterial(m.mat, m.layer, this.scans)));
-      const mesh = new THREE.Mesh(g, mat);
-      mesh.scale.setScalar(0.01); // centimetres to metres
-      if (m.o) mesh.position.set(m.o[0], 0, -m.o[1]); // the tile's middle
-      mesh.matrixAutoUpdate = false; mesh.updateMatrix();
-      mesh.layers.mask = m.layer === 'then' ? 1 << THEN : m.layer === 'now' ? 1 << NOW : (1 << THEN) | (1 << NOW);
-      mesh.castShadow = !GROUND_MATS.has(m.mat) && m.mat !== 'water' && m.mat !== 'plinth';
-      mesh.receiveShadow = true;
-      mesh.userData.mat = m.mat;
-      mesh.userData.town = inTown;
-      fastRays(mesh);
-      this.scene.add(mesh);
-      this.meshes.push(mesh);
-      if (GROUND_MATS.has(m.mat)) this.ground.push(mesh);
       this.info.triangles += m.ni / 3;
+      const times = m.layer === 'both' ? (['then', 'now'] as const) : [m.layer];
+      for (const [i, time] of times.entries()) {
+        // The normals' spare fourth byte is the vertex's share of the sky's light. (The ground's is in a map: the same
+        // vertices serve both times.)
+        let geo = g;
+        if (i && !mapped) {
+          geo = new THREE.BufferGeometry();
+          for (const a of ['position', 'uv', 'ext']) if (g.hasAttribute(a)) geo.setAttribute(a, g.getAttribute(a));
+          geo.setIndex(g.index);
+          geo.boundingSphere = g.boundingSphere;
+        }
+        if (geo !== g || !i) {
+          const nl = i ? normals.slice() : normals;
+          if (!mapped) { const s = light.next(m.n); for (let k = 0; k < m.n; k++) nl[k * 4 + 3] = s[k]; }
+          const ib = new THREE.InterleavedBuffer(nl, 4);
+          geo.setAttribute('normal', new THREE.InterleavedBufferAttribute(ib, 3, 0, true));
+          if (!mapped) geo.setAttribute('light', new THREE.InterleavedBufferAttribute(ib, 4, 0, true));
+        }
+        const key = `${m.mat}|${m.layer}|${time}`;
+        let mat = mats.get(key);
+        if (!mat) mats.set(key, (mat = cityNodeMaterial(m.mat, m.layer, time, this.scans, town)));
+        const mesh = new THREE.Mesh(geo, mat);
+        mesh.scale.setScalar(0.01); // centimetres to metres
+        if (m.o) mesh.position.set(m.o[0], 0, -m.o[1]); // the tile's middle
+        mesh.matrixAutoUpdate = false; mesh.updateMatrix();
+        mesh.layers.set(time === 'then' ? THEN : NOW);
+        mesh.castShadow = !GROUND_MATS.has(m.mat) && m.mat !== 'water' && m.mat !== 'plinth';
+        mesh.receiveShadow = true;
+        mesh.userData.mat = m.mat;
+        mesh.userData.town = inTown;
+        fastRays(mesh);
+        this.scene.add(mesh);
+        this.meshes.push(mesh);
+        if (GROUND_MATS.has(m.mat)) this.ground.push(mesh);
+      }
     }
   }
 
@@ -469,7 +504,9 @@ export class City3DView {
       const f = Math.max(0, Math.min(1, (alt - 2) / 30));
       this.sunLight.color.setRGB(1, 0.62 + 0.36 * f, 0.35 + 0.58 * f, THREE.LinearSRGBColorSpace);
       this.sunLight.intensity = this.light.sun;
-      if (this.renderer) this.renderer.toneMappingExposure = this.light.exposure * 2 ** this.evBias;
+      this.townLight?.sun.value.copy(this.light.sunHaze.value);
+      this.townLight?.hour(this.info.hour);
+      this.expose();
     }
     this.placeShadow(true);
     const mins = Math.round(this.info.hour * 60), hh = Math.floor(mins / 60), mm = mins % 60;
@@ -502,7 +539,7 @@ export class City3DView {
     old.dispose();
     this.scene.add(sun);
     this.sunLight = sun;
-    this.shade = t === 'full' ? new Shade(this.renderer, this.scene, this.camera, sun) : null;
+    this.shade = t === 'full' ? new Shade(this.renderer, this.scene, this.camera, sun, this.light!) : null;
     this.shadowAt = { x: NaN, z: NaN, r: NaN };
   }
   /** The Sun's shadows over what is in view (v0.83.0): around the point looked at, as wide as the camera is far (from
@@ -551,6 +588,29 @@ export class City3DView {
     this.titleEl.textContent = `🏛️ ${e === 'now' ? L('{0} today', '{0} hoy', this.def.name()) : e === 'compare' ? L('{0}, {1} and today', '{0}, {1} y hoy', this.def.name(), this.def.then()) : `${this.def.name()}, ${this.def.then()}`}`;
     this.splitEl.hidden = e !== 'compare';
     this.hideCard();
+  }
+
+  private expose() {
+    if (this.light && this.renderer) this.renderer.toneMappingExposure = this.light.exposure * 2 ** (this.evBias + this.evEye);
+  }
+
+  /** The eye gets used to the light about it: walking indoors, the picture brightens by up to nearly three stops,
+   * by how much of the sky's light reaches the floor here and just ahead. In the streets nothing changes. */
+  private adapt(dt: number) {
+    let ev = 0;
+    if (this.info.view === 'walk' && this.townLight) {
+      const { pos, yaw } = this.walk, time = this.info.epoch === 'now' ? 'now' : 'then';
+      let s = 0, n = 0;
+      for (const d of [0.5, 3, 6]) {
+        const a = this.townLight.at(time, pos.x - Math.sin(yaw) * d, pos.z - Math.cos(yaw) * d);
+        if (a !== null) { s += Math.log2(a + 0.012); n++; }
+      }
+      if (n) ev = THREE.MathUtils.clamp((Math.log2(DAYLIGHT) - s / n) * 0.85, 0, 2.8);
+      if (this.light) this.light.nearAir.value = 2 ** -(this.evEye / 0.85);
+    } else if (this.light) this.light.nearAir.value = 1;
+    if (Math.abs(ev - this.evEye) < 0.002) return;
+    this.evEye += (ev - this.evEye) * (1 - Math.exp(-dt / 0.45));
+    this.expose();
   }
 
   /** One of the look target's views (VIEWS): Walk at street level, Fly held still above; the hour and the exposure
@@ -992,6 +1052,14 @@ export class City3DView {
     this.placeShadow();
     for (const f of this.tickers) f(dt, now / 1000);
     this.sky?.mesh.position.copy(this.camera.position);
+    this.clouds?.update(dt, this.tier === 'full');
+    this.adapt(dt);
+    // The full tier works the Sun's light in the streets' air out with its shadows (beams.ts); Compare is drawn plain.
+    if (this.light) {
+      const finished = this.shade && this.info.epoch !== 'compare';
+      this.light.airGlow.value = finished ? 0 : AIR_GLOW * this.light.nearAir.value ** 2; // (squared: the eye makes up for one)
+      this.light.aureole.value = finished ? 0 : 1;
+    }
     const r = this.renderer;
     const W = this.el.clientWidth, H = this.el.clientHeight;
     if (this.info.epoch === 'compare') {
@@ -1008,7 +1076,7 @@ export class City3DView {
       r.autoClear = true;
     } else {
       this.camera.layers.set(this.info.epoch === 'then' ? THEN : NOW);
-      if (this.shade) this.shade.render();
+      if (this.shade) this.shade.render(this.meshes);
       else r.render(this.scene, this.camera);
     }
     this.placeLabels();
@@ -1044,6 +1112,8 @@ export class City3DView {
     for (const m of mats) m.dispose();
     this.sunLight.shadow.map?.dispose();
     this.light?.dispose();
+    this.townLight?.dispose();
+    this.clouds?.dispose();
     this.shade?.dispose();
     this.scans.dispose();
     this.renderer?.dispose();

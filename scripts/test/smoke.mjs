@@ -10921,6 +10921,8 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   });
   check(fd.basalt > 100000 && fd.cloth > 1000 && fd.basket > 5000 && fd.produce > 5000 && fd.wood > 150000,
     `the facade detail and street life: the crossroads' paving stones ${fd.basalt} triangles, its awnings ${fd.cloth}, baskets ${fd.basket} and what they hold ${fd.produce}; the town's woodwork ${fd.wood}`);
+  const tl = await F(() => { const t = window.atlas.city3d.view.townLight; return { found: !!t?.found, street: t?.at('then', 0, 0) ?? 0, room: t?.at('then', -294, -228) ?? 1 }; });
+  check(tl.found && tl.street > 0.4 && tl.room < 0.1, `the town's light worked out ahead of time: the sky's share at the crossroads ${tl.street.toFixed(2)}, in the House of the Vettii ${tl.room.toFixed(3)}`);
   await seg('Today'); await wait(800);
   const i1 = await info(), t1 = await F(() => document.querySelector('.c3d-title strong')?.textContent ?? '');
   check(i1.epoch === 'now' && /Pompeii today/.test(t1), `Today: ${i1.epoch}, "${t1}"`);
