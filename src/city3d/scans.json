@@ -1,0 +1,22 @@
+{
+  "about": "The scanned surfaces of the 3D cities (Look 2, docs/pompeii-3d-plan.md): the layers of the two texture arrays, in order, read by scripts/data/city3d/textures.mjs (which builds the pictures in public/data/city3d/scans) and by src/city3d/scans.ts (which draws with them). size: how many metres one tile covers, across and up. scan: the Poly Haven scan (CC0) it comes from; layers without one are composed by the script out of the scans named in its code.",
+  "range": 2,
+  "layers": [
+    { "name": "weather", "size": [1, 1] },
+    { "name": "plaster", "size": [2, 2], "scan": "painted_plaster_wall", "ao": 0.6 },
+    { "name": "fresco", "size": [2, 2], "scan": "yellow_plaster", "ao": 0.6 },
+    { "name": "rubble", "size": [2.4, 2.4] },
+    { "name": "basalt", "size": [4.8, 4.8] },
+    { "name": "rock", "size": [1.5, 1.5], "scan": "rock_08", "ao": 0.7 },
+    { "name": "ashlar", "size": [2.5, 2.48] },
+    { "name": "beaten", "size": [2.1, 2.1], "scan": "gravel_concrete_02", "ao": 0.7, "chroma": 0.4 },
+    { "name": "rooftile", "size": [2.52, 2.48] },
+    { "name": "marble", "size": [1.5, 1.5], "scan": "marble_01", "ao": 0.7, "chroma": 0.6 },
+    { "name": "planks", "size": [2, 2], "scan": "weathered_planks", "ao": 0.8, "chroma": 0.5 },
+    { "name": "clay", "size": [2, 2], "scan": "clay_plaster", "ao": 0.6 },
+    { "name": "floor", "size": [2, 2], "scan": "clay_floor_001", "ao": 0.6 },
+    { "name": "earth", "size": [2.07, 2.07], "scan": "dirt_floor", "ao": 0.7, "chroma": 0.2 },
+    { "name": "linen", "size": [0.27, 0.27], "scan": "rough_linen", "ao": 0.7 },
+    { "name": "grass", "size": [2, 2], "scan": "withered_grass", "ao": 0.8, "chroma": 0.4 }
+  ]
+}

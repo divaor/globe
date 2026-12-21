@@ -10,7 +10,7 @@ const pkg = JSON.parse(readFileSync(new URL('./package.json', import.meta.url), 
 // copy of one with the other: the town then stayed at "Loading the town…".
 const data = new URL('./public/data/', import.meta.url);
 const marks = Object.fromEntries(readdirSync(new URL('city3d/', data), { recursive: true, encoding: 'utf8' })
-  .filter((f) => /\.(json|bin)$/.test(f)).sort().map((f) => {
+  .filter((f) => /\.(json|bin|jpg)$/.test(f)).sort().map((f) => {
     const path = `city3d/${f.replaceAll('\\', '/')}`;
     return [path, createHash('sha256').update(readFileSync(new URL(path, data))).digest('hex').slice(0, 10)];
   }));

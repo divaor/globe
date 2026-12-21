@@ -32,6 +32,8 @@ export const TEXTURES = {
   clay_floor_001: { res: '1k', maps: MAPS },
   dirt_floor: { res: '1k', maps: MAPS },
   clay_plaster: { res: '1k', maps: MAPS },
+  // Look 2: the fields and gardens, dry Mediterranean grass.
+  withered_grass: { res: '1k', maps: MAPS },
   // v0.87.0, street life: clothes, awnings and sacks; sandals and belts.
   rough_linen: { res: '1k', maps: MAPS },
   hessian_230: { res: '1k', maps: MAPS },

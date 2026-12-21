@@ -120,7 +120,7 @@ const KNOWN = [
   'kartverket', 'environment agency', 'sentinel 2 cloudless', 'eox', 'gibs', 'worldview', 'eosdis', 'modis', 'viirs', 'amsr2', 'omps',
   'factbook', 'mledoze', 'world bank', 'datahub', 'our world in data|owid', 'global carbon project', 'ember', 'energy institute',
   'undp', 'world happiness report', 'wellbeing research centre', 'gallup', 'ncd risc', 'country coder', 'openstreetmap',
-  'iana|tz database', 'countries ruby gem|countries gem', 'samayo|country json', 'olympedia', 'keithgalli|keith galli',
+  'iana|tz database', 'poly haven|polyhaven', 'countries ruby gem|countries gem', 'samayo|country json', 'olympedia', 'keithgalli|keith galli',
   'mineral commodity summaries', 'world nuclear association', 'kimberley process',
   // Nature.
   'gbif', 'resolve', 'dinerstein', 'gebco', 'iho', 'wallace', 'olson', 'conservation international',

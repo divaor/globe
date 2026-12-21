@@ -13,6 +13,7 @@ import { dataUrl } from '../data/store';
 import type { App } from '../app/app';
 import { WebGPURenderer } from 'three/webgpu';
 import { cityNodeMaterial, setSure, streetSky, SURE_COLOURS } from './materials';
+import { Scans } from './scans';
 import { SunDay } from './sun';
 import { PhotoLight, useAgX } from './look';
 import { Shade, TierWatch, tierChoice, type Tier, depthBias } from './shade';
@@ -132,10 +133,14 @@ export class City3DView {
     renderer: '' as '' | 'webgpu' | 'webgl2',
     /** The houses' insides (v0.85.0): 'none' (no such file), 'loading', 'ready' or 'error'. */
     inside: 'none' as 'none' | 'loading' | 'ready' | 'error',
+    /** The scanned surfaces' pictures in use: 512 or 1024 px, 0 none. */
+    scans: 0,
   };
   plan: Plan | null = null;
   town: Town | null = null;
   private mats = new Map<string, THREE.Material>();
+  /** The scanned surfaces the materials are drawn with (scans.ts). */
+  private scans = new Scans();
   private el: HTMLElement;
   private canvas: HTMLCanvasElement;
   private status: HTMLElement;
@@ -282,6 +287,8 @@ export class City3DView {
         get<Plan>(this.def.file), loadBin(dataUrl(`${this.def.file}.bin`)),
         this.def.town ? get<Town>(this.def.town) : Promise.resolve(null),
         this.def.town ? loadBin(dataUrl(`${this.def.town}.bin`)) : Promise.resolve(null),
+        // The scanned surfaces, small ones first; without them the town is drawn plain.
+        this.scans.load(512, small ? 4 : 8).then(() => { this.info.scans = this.scans.size; }),
       ]);
     } catch (e) {
       return noTown(e);
@@ -381,7 +388,10 @@ export class City3DView {
     const people = await import('./people').catch(() => null);
     if (people && !this.closed) people.addPeople(this);
     this.loop();
-    if (town?.inside && this.def.town) void this.loadInside(this.def.town, town.inside);
+    if (town?.inside && this.def.town) await this.loadInside(this.def.town, town.inside);
+    // Then, on computers, the scans at twice the size: a phone's screen would not show the difference.
+    if (!small && !matchMedia('(pointer: coarse)').matches && !this.closed) await this.scans.load(1024, 8);
+    this.info.scans = this.scans.size;
   }
 
   /** The insides of the houses to walk into: after the town is on the screen, so it shows sooner. */
@@ -414,7 +424,7 @@ export class City3DView {
       g.computeBoundingSphere();
       const key = `${m.mat}|${m.layer}`;
       let mat = mats.get(key);
-      if (!mat) mats.set(key, (mat = cityNodeMaterial(m.mat, m.layer)));
+      if (!mat) mats.set(key, (mat = cityNodeMaterial(m.mat, m.layer, this.scans)));
       const mesh = new THREE.Mesh(g, mat);
       mesh.scale.setScalar(0.01); // centimetres to metres
       if (m.o) mesh.position.set(m.o[0], 0, -m.o[1]); // the tile's middle
@@ -1035,6 +1045,7 @@ export class City3DView {
     this.sunLight.shadow.map?.dispose();
     this.light?.dispose();
     this.shade?.dispose();
+    this.scans.dispose();
     this.renderer?.dispose();
     this.el.remove();
     document.documentElement.classList.remove('t3d-open', 'c3d-open');
