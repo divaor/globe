@@ -38,12 +38,16 @@ export interface City {
 
 const BASE_URL = new URL(/* @vite-ignore */ './', document.baseURI).href;
 declare const __APP_VERSION__: string;
+/** The marks of the files that can change without a new version (vite.config.ts): the 3D cities'. */
+declare const __DATA_MARKS__: Record<string, string> | undefined;
 /** A data file's address. Its app version (?v=0.15.0) keeps the offline cache from answering a new version of
  * the app with an older copy of a file: a phone once got last version's country facts, without the language
  * families a new quiz needed. Flags never change, so they stay unversioned. */
 export const dataUrl = (path: string) => {
   const u = new URL(`data/${path}`, BASE_URL);
   if (!path.startsWith('../')) u.searchParams.set('v', __APP_VERSION__);
+  const mark = typeof __DATA_MARKS__ === 'undefined' ? undefined : __DATA_MARKS__[path];
+  if (mark) u.searchParams.set('d', mark);
   return u.href;
 };
 
