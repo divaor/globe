@@ -1711,6 +1711,10 @@ those scans, as sixteen layers in ordinary JPEG pictures (`public/data/city3d/sc
 squared blocks and the roof tiles at Pompeii's measures. `src/city3d/scans.ts` loads them (512 px everywhere, then
 1024 px on computers) and `src/city3d/surface.ts` lays them on in metres, with the wear and the weather: rain streaks,
 street dirt, cracks, scratched words, plaster knocked off to the rubble. The meshes are the same as before.
+Light and air (Look 3): `scripts/data/city3d/light.mjs` traces the sky's light and the Sun's bounced light through the
+town's meshes, hour by hour (about 3 minutes; run it after `build.mjs` and `build-city.mjs`, as `--check` reminds), and
+`src/city3d/townlight.ts` looks them up (3 MB with the first view, more as the hours are visited). `clouds.ts` draws the
+clouds and their shadows on the land, and `beams.ts` the sunbeams in the streets on computers.
 
 **Today's cities at past dates** (`scripts/data/cities/build-modern.mjs` builds `public/data/cities/modern.json`,
 v0.69.0; the format in `scripts/data/cities/modern/README.md`): the cities of `modern-pick.mjs` (the app's cities of

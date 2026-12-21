@@ -3,7 +3,7 @@
 // exposure for each hour, and Blender's AgX with its "Medium High Contrast" look. The numbers are the look target's
 // (scripts/data/city3d/lookdev/scene.py), so that the app and its renders can be put side by side.
 import * as THREE from 'three';
-import { Fn, cameraPosition, clamp, dot, exp, float, fog, length, log2, mat3, max, min, mix, positionWorld, pow, renderGroup, screenUV, smoothstep, uniform, vec3 } from 'three/tsl';
+import { Fn, cameraPosition, clamp, dot, exp, float, fog, length, log2, mat3, max, min, mix, positionWorld, pow, renderGroup, screenUV, smoothstep, sqrt, uniform, vec3 } from 'three/tsl';
 import type { Node, WebGPURenderer } from 'three/webgpu';
 
 const rad = THREE.MathUtils.degToRad;
@@ -77,19 +77,27 @@ export const SKY = { turbidity: 4, rayleigh: 1.2, mieCoefficient: 0.006, mieDire
  * the haze in front of it (hazeNode), as in the look target; the sky's model alone made it a white flood. */
 export const DOME = { mieCoefficient: 0.0015, mieDirectionalG: 0.55 };
 
-/** How much of the sky's own colour its light keeps: in the streets much of it comes off walls and paving, so it is
- * paler than the blue overhead (until Look 3 works out the light bounced between them). */
-export const LIGHT_TUNE = { saturation: 0.3, warm: 1 };
-/** The streets' air (as the look target's box): how far it reaches round the eye, and how high. */
-const AIR_HALF = 210, AIR_TOP = 26;
+/** How much of the sky's own colour its light keeps, the warmth added to it and how much stronger it is than the clear
+ * sky's (the clouds' white, and what comes off warm walls and paving first: fitted to the look target's streets in
+ * shade); and how bright the haze is against the light all round it. */
+export const LIGHT_TUNE = { saturation: 0.25, warm: 0.5, sky: 1.1, haze: 1 };
+/** The streets' air (as the look target's box): how far it reaches round the eye, and how high; dustier near the
+ * ground (1.6 times as thick there, 0.6 from 12 m up, over its own drifts, which average 0.92). */
+export const AIR_HALF = 210, AIR_TOP = 16;
+export const dusty = (y: Node<'float'>) => clamp(float(1.6).sub(y.div(12)), 0.6, 1.6).mul(0.92);
 /** The haze over the plain, as the look target's box (36 km across, west and south of the town, 2.2 km high): where
  * it is matters only for the light it scatters from the Sun (hazeNode). */
 const HAZE_LO = [-20000, 0, -21000], HAZE_HI = [16000, 2200, 15000];
 /** How strongly the two volumes scatter forwards (Henyey–Greenstein), as the look target's; and the colour of the
  * Sun's light they scatter, fitted to the renders (warmer than the volumes' own colours: the target's sky near the Sun
  * is warm, and its morning light comes through more of the haze). */
-const AIR_G = 0.75, HAZE_G = 0.6, SCATTER_TINT = [1, 0.86, 0.7];
-/** How much of the horizon's blue the haze keeps. */
+export const AIR_G = 0.75, SCATTER_TINT = [1, 0.86, 0.7];
+const HAZE_G = 0.6;
+/** The light tier's share of the Sun's light in the streets' air (airGlow below). */
+export const AIR_GLOW = 0.3;
+/** Light thrown forwards by fine dust, for the cosine of its turn from the Sun's way (Henyey–Greenstein). */
+export const phase = (g: number, cos: Node<'float'>) => float((1 - g * g) / (4 * Math.PI)).div(pow(float(1 + g * g).sub(cos.mul(2 * g)), 1.5));
+/** How much of the sky's blue the haze keeps. */
 const HAZE_SATURATION = 0.35;
 
 /** Preetham's sky (as three's SkyMesh draws it, at its own scale) in direction (x, y, z), the Sun towards s. */
@@ -126,15 +134,15 @@ function preetham(x: number, y: number, z: number, s: THREE.Vector3, out: number
 export class PhotoLight {
   /** The dome's scale: three's SkyMesh's colours times this, in this light's units. */
   readonly skyScale = uniform(1);
-  /** The dome as seen through the haze (until Look 3 draws the haze): how much of its colour it keeps, how bright. */
+  /** The dome as seen through the haze: how much of its colour it keeps, how bright. */
   readonly domeSaturation = uniform(0.4);
   readonly domeGain = uniform(1.5);
   /** The sky's settings, shared with the dome (scenery.ts sets its uniforms from them at each hour). */
   readonly sky = SKY;
   readonly tune = LIGHT_TUNE;
   readonly env: THREE.DataTexture;
-  /** The haze (as the look target's two volumes): thin over the whole plain, thicker in the streets' air, below 26 m
-   * and within 420 m; its colour, the horizon's; brighter towards the Sun. */
+  /** The haze (as the look target's two volumes): thin over the whole plain, thicker in the streets' air, close to the
+   * ground and within 210 m; its colour, the light's all round; brighter towards the Sun. */
   // In the render's group, sent once a frame for everything drawn: three refreshes a material's own uniforms only
   // when the material changes, so a plain one (the land, the sea) would keep the haze of the first frame.
   readonly haze = uniform(4e-5).setGroup(renderGroup);
@@ -143,12 +151,17 @@ export class PhotoLight {
   readonly sunHaze = uniform(new THREE.Vector3()).setGroup(renderGroup);
   readonly sunDir = uniform(new THREE.Vector3(0, 1, 0)).setGroup(renderGroup);
   /** How much of the Sun's light the streets' air and the haze scatter towards the eye, against the look target's (1).
-   * The air's is held low: its light here takes no account of shadows (the target's does), so in the shade of a
-   * street the near walls would wash out. The sunbeams of Look 3 bring the shadows in. The haze's is held a little
-   * low too: much of the target's glow round the Sun comes from its compositor (the halo in shade.ts), and more haze
-   * would grey the sky away from the Sun. */
-  readonly airGlow = uniform(0.3).setGroup(renderGroup);
+   * On the full tier the air's is worked out with the shadows in it (beams.ts: the sunbeams), and this is 0; on the
+   * light tier it takes no account of them, and is held low so that the near walls of a street in shade don't wash
+   * out. The haze's is held a little low too: much of the target's glow round the Sun comes from its compositor (the
+   * halo in shade.ts), and more haze would grey the sky away from the Sun. */
+  readonly airGlow = uniform(AIR_GLOW).setGroup(renderGroup);
   readonly hazeGlow = uniform(0.8).setGroup(renderGroup);
+  /** The soft light round the Sun's disc, painted on the dome where there is no halo from the finish (shade.ts): on
+   * the light tier and in Compare. */
+  readonly aureole = uniform(0).setGroup(renderGroup);
+  /** Under a roof the air near the eye is in the dark too: how much of the light all round it gets there. */
+  readonly nearAir = uniform(1).setGroup(renderGroup);
   sun = 6;
   /** Light on level ground, the Sun's and the sky's together. */
   level = 1;
@@ -185,19 +198,21 @@ export class PhotoLight {
     this.skyScale.value = scale;
     this.hor = hor.map((v) => (v / nh) * scale);
     this.level = this.sun * Math.max(0, Math.sin(rad(alt))) + skyLevel;
-    // The haze is dust as much as air, so greyer than the sky's horizon: it keeps as much of its blue as the dome does.
-    const hl = 0.2126 * this.hor[0] + 0.7152 * this.hor[1] + 0.0722 * this.hor[2], hs = HAZE_SATURATION;
-    this.hazeColour.value.set(hl + (this.hor[0] - hl) * hs, hl + (this.hor[1] - hl) * hs, hl + (this.hor[2] - hl) * hs);
+    // What the air and the haze throw towards the eye of the light all round them, but for the Sun's own: the mean of
+    // the sky's above and the ground's below. The haze is dust as much as air, so greyer than the sky.
+    const hl = 0.2126 * this.hor[0] + 0.7152 * this.hor[1] + 0.0722 * this.hor[2], hs = HAZE_SATURATION, amb = (skyLevel / Math.PI + (0.2 * this.level) / Math.PI) / 2 / Math.max(hl, 1e-6);
+    this.hazeColour.value.set(hl + (this.hor[0] - hl) * hs, hl + (this.hor[1] - hl) * hs, hl + (this.hor[2] - hl) * hs).multiplyScalar(amb * LIGHT_TUNE.haze);
     const f = clamp01((alt - 2) / 30);
     this.sunHaze.value.set(1, 0.62 + 0.36 * f, 0.35 + 0.58 * f).multiplyScalar(this.sun);
     this.sunDir.value.copy(dir);
-    // The ground below the horizon: a fifth of the light on it thrown back, a little warm.
-    const back = (0.2 * this.level) / Math.PI;
+    // The ground below the horizon: a fifth of the sky's light on it thrown back, a little warm. (The Sun's light that
+    // the ground throws back is the town's own, townlight.ts.)
+    const back = (0.2 * skyLevel) / Math.PI;
     const tint = [1.05, 0.97, 0.85];
     for (let j = 0; j < H; j++) for (let i = 0; i < W; i++) {
       const o = (j * W + i) * 3, q = (j * W + i) * 4, below = j < H / 2;
       const l = px[o] * LUM[0] + px[o + 1] * LUM[1] + px[o + 2] * LUM[2];
-      for (let k = 0; k < 3; k++) this.data[q + k] = THREE.DataUtils.toHalfFloat(below ? back * tint[k] : (l + (px[o + k] - l) * LIGHT_TUNE.saturation) * scale * (1 + LIGHT_TUNE.warm * [0.25, 0.05, -0.2][k]));
+      for (let k = 0; k < 3; k++) this.data[q + k] = THREE.DataUtils.toHalfFloat(below ? back * tint[k] : (l + (px[o + k] - l) * LIGHT_TUNE.saturation) * scale * LIGHT_TUNE.sky * (1 + LIGHT_TUNE.warm * [0.25, 0.05, -0.2][k]));
       this.data[q + 3] = THREE.DataUtils.toHalfFloat(1);
     }
     this.env.needsUpdate = true;
@@ -209,34 +224,37 @@ export class PhotoLight {
   /** The haze, for the scene's fogNode: what of the light from a point is lost on its way to the eye, and what the
    * air there adds, lit by the sky and the Sun (most towards it, as fine dust scatters forward). */
   hazeNode() {
-    const { amount, glow } = this.air_();
-    return fog(this.hazeColour.add(glow.div(max(amount, 1e-4))), amount);
+    const { amount, glow } = this.air_(), d = positionWorld.sub(cameraPosition).length();
+    return fog(this.hazeColour.mul(mix(this.nearAir, float(1), smoothstep(8, 60, d))).add(glow.div(max(amount, 1e-4))), amount);
   }
 
   /** The Sun's light the air and the haze scatter towards the eye on the way to the sky's dome (which the haze's fade
    * doesn't cover: the dome's own colour stands in for it). */
   skyGlow() {
-    return this.air_().glow;
+    const off = sqrt(max(float(1).sub(dot(positionWorld.sub(cameraPosition).normalize(), this.sunDir)).mul(2), 0));
+    return this.air_().glow.add(this.sunHaze.mul(exp(off.div(-0.035)).mul(0.5).add(exp(off.div(-0.12)).mul(0.08))).mul(this.aureole));
   }
 
   /** Along the way from the eye to the point drawn: how much the haze fades it, and the Sun's light scattered in. */
   private air_() {
     // From the world's positions, not the view's: the sky's dome draws itself at the far plane.
     const d = positionWorld.sub(cameraPosition).length();
-    // The streets' air, as the look target's box (420 m across, up to 26 m) but kept round the camera: how much of the
+    // The streets' air, as the look target's box (420 m across) but kept round the camera: how much of the
     // way from the eye to the point lies in it, as a share of the way (where the ray enters and leaves the box).
     const ray = positionWorld.sub(cameraPosition);
     const inv = vec3(1).div(ray.add(vec3(1e-4)));
-    const share = (lo: Node<'vec3'>, hi: Node<'vec3'>) => {
+    const cross = (lo: Node<'vec3'>, hi: Node<'vec3'>) => {
       const t0 = lo.sub(cameraPosition).mul(inv), t1 = hi.sub(cameraPosition).mul(inv);
       const tn = min(t0, t1), tf = max(t0, t1);
-      const enter = clamp(max(max(tn.x, tn.y), tn.z), 0, 1), leave = clamp(min(min(tf.x, tf.y), tf.z), 0, 1);
-      return max(leave.sub(enter), 0);
+      return [clamp(max(max(tn.x, tn.y), tn.z), 0, 1), clamp(min(min(tf.x, tf.y), tf.z), 0, 1)] as const;
     };
-    const inAir = share(
-      vec3(cameraPosition.x.sub(AIR_HALF), 0, cameraPosition.z.sub(AIR_HALF)),
+    const share = (lo: Node<'vec3'>, hi: Node<'vec3'>) => { const [enter, leave] = cross(lo, hi); return max(leave.sub(enter), 0); };
+    const [in0, in1] = cross(
+      vec3(cameraPosition.x.sub(AIR_HALF), -4, cameraPosition.z.sub(AIR_HALF)),
       vec3(cameraPosition.x.add(AIR_HALF), AIR_TOP, cameraPosition.z.add(AIR_HALF)),
-    ).mul(d);
+    );
+    // (As thick as halfway between where the way enters it and where it leaves it.)
+    const inAir = max(in1.sub(in0), 0).mul(d).mul(dusty(cameraPosition.y.add(ray.y.mul(in0.add(in1).mul(0.5)))));
     const depth = d.mul(this.haze).add(inAir.mul(this.air));
     const amount = float(1).sub(exp(depth.negate()));
     // The Sun's light the air and the haze scatter towards the eye, once, as the look target's volumes do: so much of
@@ -244,9 +262,8 @@ export class PhotoLight {
     // box is the target's, so towards the sky it is thin; the fade above stays as it was tuned against the renders.
     const inHaze = share(vec3(...HAZE_LO), vec3(...HAZE_HI)).mul(d);
     const cos = dot(ray.normalize(), this.sunDir);
-    const phase = (g: number) => float((1 - g * g) / (4 * Math.PI)).div(pow(float(1 + g * g).sub(cos.mul(2 * g)), 1.5));
-    const scattered = phase(AIR_G).mul(float(1).sub(exp(inAir.mul(this.air).negate()))).mul(this.airGlow)
-      .add(phase(HAZE_G).mul(float(1).sub(exp(inHaze.mul(this.haze).negate()))).mul(this.hazeGlow));
+    const scattered = phase(AIR_G, cos).mul(float(1).sub(exp(inAir.mul(this.air).negate()))).mul(this.airGlow)
+      .add(phase(HAZE_G, cos).mul(float(1).sub(exp(inHaze.mul(this.haze).negate()))).mul(this.hazeGlow));
     const glow = this.sunHaze.mul(vec3(...SCATTER_TINT)).mul(scattered);
     return { amount, glow };
   }

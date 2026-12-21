@@ -20,8 +20,8 @@ the app before Phase 3.
 | 2. Street level | Street life, the landmarks in detail, houses to walk into | Shipped in two parts; a few items carried over | v0.84.0 and v0.85.0 |
 | Facade detail and street life | Eaves, doors, shutters, balconies, the crossroads' paving stone by stone, awnings, goods, carts; built for the look target | Shipped | v0.87.0 |
 | Look 1. The new renderer | three.js's WebGPU renderer with its WebGL 2 fallback, two quality tiers, the light and colour of the look target | On the website; the browser checks still to run | After v0.87.0, no version yet |
-| Look 2. Real materials | Scanned CC0 textures, weathering and wear, the ruins too | Built; the phone test and publishing still to do | |
-| Look 3. Light and air | Sky light and bounced light, clouds, haze, sunbeams, the camera's finish | Planned | |
+| Look 2. Real materials | Scanned CC0 textures, weathering and wear, the ruins too | On the website (PR #137); the phone test still to do | After v0.87.0, no version yet |
+| Look 3. Light and air | Sky light and bounced light, clouds, haze, sunbeams, an eye that adapts indoors | Built; the phone test and publishing still to do | |
 | Look 4. Trees and the far town | The grown trees near and far, the far blocks simplified, the whole town at speed on a phone | Planned | |
 | 3. People and their day | Better-looking people (now MakeHuman's CC0 bodies) with daily plans, animals, carts, sound, follow a person | Planned, after Look 4 | |
 | 4. Countryside and farming | Vineyards, olive groves, gardens, farm villas, the river port, the farming year | Planned | |
@@ -236,7 +236,7 @@ town and about 20 MB to the first view instead of 15. They are not yet checked o
     same sky, worked out in the viewer into a small environment map each time the hour changes.
   - **The haze** as the look target's two volumes: thin over the whole plain, and the streets' air in a box 420 m
     across and 26 m high, kept round the camera; brighter towards the Sun.
-  - **Stand-ins until Look 3,** set against the renders: how much sky a point sees comes from its height (85% at
+  - **Stand-ins until Look 3** (which replaced them), set against the renders: how much sky a point sees comes from its height (85% at
     street level), the sky's light is paler and warmer than the sky (it stands in for the light thrown back by sunlit
     walls), and the dome is paler than Preetham's (it stands in for the haze in front of it).
   - **Bookmarks:** `?c3dview=street`, `backlit`, `stabiana`, `rooftops` or `aerial` puts the camera, the hour and the
@@ -376,7 +376,7 @@ Diego's phone holds 30 fps at the crossroads and over the town, and the browser 
 section 92) pass. The phone's speed is met and the views are close (what still differs, noted above, belongs to Looks 2
 to 4); the browser checks have not run on the new renderer yet (they need Playwright, and no CI workflow runs them).
 
-### Look 2: Real materials (built 2026-12-20, not published yet)
+### Look 2: Real materials (on the website since 2026-12-20)
 
 **What it covers.** Every surface of the town, in AD 79 and today, drawn from scans of real ones: plasters, rubble,
 squared blocks, roof tiles, the basalt paving, the pavements' crushed tile, marble, wood, terracotta, linen, earth and
@@ -431,23 +431,66 @@ trees and the plain (Look 4), the people (Phase 3). The app's walls are more wor
 **Done when** the materials match the look target's, close up and in the five views, and the first view stays under
 about 30 MB on both tiers. Both are met; the phone's speed is still to be tried.
 
-### Look 3: Light and air (planned)
+### Look 3: Light and air (built 2026-12-20, not published yet)
 
-**What it covers.**
+**What it covers.** The light of the sky and the light thrown back by streets and walls, clouds with their shadows, air
+that glows where the Sun gets through, and an eye that gets used to the dark of a house.
 
-- **Sky light baked into the town:** how much of the sky each point sees, which is what darkens the foot of a wall in
-  a narrow street. The generator works it out by casting rays from every vertex (with a ray-casting index such as
-  three-mesh-bvh, MIT), splitting large walls and streets so there are enough vertices. It doesn't depend on the
-  Sun, so it holds at every hour, on both tiers. About 2 to 3 MB.
-- **Bounced light,** sunlight thrown back off the street onto the walls in shade: worked out on screen on desktops
-  (`SSGINode`), and on phones estimated from how much of the ground in view is sunlit.
-- **Clouds** 2 to 3 km up, with their shadows crossing the plain and Vesuvius, on desktops; clouds painted on the
-  sky on phones.
-- **Haze that glows toward the Sun,** so a low Sun lights up the far end of a street, and **sunbeams** through gaps
-  (`GodraysNode`) on desktops, which the look target itself still lacks.
-- **The camera's finish** as in the look target: bloom, a slight colour fringe, vignette, a warm grade.
+**How it is built.**
 
-**Done when** the backlit and street bookmarks match the look target's light and the phone still holds 30 fps.
+- **Both lights are worked out ahead of time, for both tiers** (`scripts/data/city3d/light.mjs`, about 3 minutes, no new
+  package). The city's day is always the same one (15 October AD 79), so the Sun's path is known and its bounced light
+  can be traced in full as well as the sky's. This replaces the plan's `SSGINode` on desktops and the estimate on
+  phones: it knows what is off the screen, has no noise, costs only a look-up, and phones get the same light.
+  - *The sky's share:* a byte for each vertex, in the normals' spare fourth one; for the ground, whose triangles are too
+    large for that, a map of half a metre.
+  - *The Sun's bounced light:* two bounces, on a grid of 1 m at two heights with the direction it comes from, one picture
+    for each hour from 7 to 17, for AD 79 and for today. The app blends the two nearest hours.
+- **In files of their own** (question 19): the town's meshes are not rebuilt. `light.mjs --check`, part of `check:data`,
+  fails if the meshes change and the light isn't worked out again. Without the files the town gets an even light.
+- **Clouds** (`src/city3d/clouds.ts`) on both tiers: the look target's rule for them (2.1 to 3.3 km up, clear towards the
+  Sun), followed ray by ray into a picture of the sky, an eighth of it a frame, and averaged over the rounds. On
+  desktops they drift; on phones they are drawn a few times for each hour and stand still. Their shadows cross the
+  plain and Vesuvius on both.
+- **Sunbeams** (`src/city3d/beams.ts`), full tier: the streets' dusty air lit only where the Sun reaches it, looked up at
+  14 points a line of sight in a shadow map of its own, at half the picture's size. Our own instead of `GodraysNode`,
+  which needs a light with a single shadow map; ours has four. The light tier and Compare keep a weaker glow without
+  shadows.
+- **The haze** takes the mean of the light all round it and not the horizon's, which had veiled the shade and the roofs.
+- **The eye** (`adapt()` in `viewer.ts`): walking into a house, the picture brightens by up to nearly three stops, by the
+  sky's light on the floor ahead. In the streets nothing changes.
+- **The contact shadows** now cover only what stands close (0.8 m instead of 2.5), the rest being in the town's light.
+- **Fixed along the way:** the bright line where ceilings meet walls. It was sunlight let in by the shadows' safety
+  margin; the roofs now cast shadows from both sides.
+
+**What was tuned by eye against the renders:** the bounced light is 1.7 times what the rays bring, and the sky's light is
+paler, warmer and a tenth stronger than the clear sky's. So the light is right in where it falls and fitted in how
+strong it is.
+
+**What was measured.**
+
+- **Download:** about 21.7 MB to the first view (18.7 before), 26.0 MB with the houses' insides and today's light, 34.3 MB
+  on a computer with the larger scans. The new files are 11.2 MB in all, in the repository and in the apps; a visit
+  loads only the hours it looks at. The viewer's code is 273 KB gzipped (267 KB before).
+- **Speed** (RTX 4070 SUPER, WebGPU, 6400 × 3600, the lowest of several runs: others took up to 187 ms, probably
+  because the card was short of memory with three towns open at once):
+
+  | View | Full tier, Look 2 | Full tier, now | Light tier, Look 2 | Light tier, now |
+  |---|---|---|---|---|
+  | Street | 39.7 ms | 31.6 ms | 8.7 ms | 8.2 ms |
+  | Via Stabiana | 31.5 ms | 25.4 ms | 7.4 ms | 6.6 ms |
+  | Rooftops | 22.0 ms | 22.5 ms | 6.9 ms | 7.1 ms |
+
+  The full tier is faster in the streets because its contact shadows look less far. **Diego's phone hasn't tried it yet.**
+- **Checked** in the production build: the six views on the full tier, WebGPU; two of them on WebGL 2; five on the light
+  tier, and the light tier at phone size on WebGL 2; two houses' rooms, the Forum, Today, Compare, How sure, early and
+  late hours and dragging the hour. The browser test (`smoke.mjs`) hasn't run here.
+
+**What still differs from the look target:** walls in shade are a sixth to a half darker in most of the patches
+measured (partly the app's stains and wear), the plain and Vesuvius are smooth and too green (Look 4), and the people (Phase 3).
+
+**Done when** the backlit and street bookmarks match the look target's light and the phone still holds 30 fps. The light
+is close, but for the walls above; the phone is still to be tried.
 
 ### Look 4: Trees and the far town (planned)
 
@@ -748,7 +791,7 @@ the House of the Faun, see the Stabian pool) are open on the tracker.
 | 16 | How sure are we? in a photoreal town: is the colour view enough, or should imagined parts be marked in the normal view too? | Look 1 |
 | 17 | Download Khronos's KTX-Software (Apache 2.0) to compress the textures? Answered: no, ordinary JPEG pictures do (see Look 2) | Look 2 |
 | 18 | If the new renderer's WebGL 2 path is too slow on phones, keep today's renderer for the light tier? Answered: it isn't, on Diego's phone (60 fps; see Look 1), so both tiers use the new renderer; a mid-range phone is checked in Look 4 | Look 1 |
-| 19 | The generated files in git: each rebuild of the town adds about 20 MB to the repository's history (257 MB now). Keep them in git, move them to Git LFS, or build them during deployment? Look 2 didn't need a rebuild and adds 10 MB of pictures; still open for the next rebuild | Look 3 |
+| 19 | The generated files in git: each rebuild of the town adds about 20 MB to the repository's history (257 MB now). Keep them in git, move them to Git LFS, or build them during deployment? Look 2 didn't need a rebuild and adds 10 MB of pictures; nor did Look 3, whose light is in files of its own (11 MB, again at each change of the meshes); still open for the next rebuild | Look 4 |
 | 20 | Where the people's animations come from: a CC0 set (such as Quaternius's), or posed in Blender on MakeHuman's game rig? | 3 |
 | 21 | Phones that keep up with the full tier (a flagship holds about 60 fps walking since the ray fix): give it to them, or keep every phone on the light tier? Answered: chosen by each device's measured frame times (`TierWatch`, see Look 1) | Look 1 |
 
@@ -769,6 +812,8 @@ the House of the Faun, see the Stabian pool) are open on the tracker.
 | `src/city3d/people.ts` | The people |
 | `src/city3d/surface.ts`, `colours.ts`, `scans.ts`, `scans.json` | The surfaces: the scans with their wear and weather, the paint, the pictures' loading, the list of layers |
 | `scripts/data/city3d/textures.mjs`, `public/data/city3d/scans/` | The script that makes the scanned surfaces' pictures, and the pictures |
+| `scripts/data/city3d/light.mjs`, `src/city3d/townlight.ts` | The town's light worked out ahead of time (after the two builds), and the app's look-up of it; its files are `light.*`, `sky-*` and `sun-*` beside the meshes |
+| `src/city3d/look.ts`, `shade.ts`, `beams.ts`, `clouds.ts` | The Sun's and the sky's light, the haze and the colours; the full tier's shadows and finish, and the choice of tier; the sunbeams; the clouds |
 | `src/city3d/materials.ts`, `scenery.ts`, `sun.ts`, `cities.ts` | Materials and colours, the land and Vesuvius, the Sun, the list of cities |
 | `scripts/test/smoke.mjs`, section 92 | The browser checks of the 3D city |
 
