@@ -68,12 +68,13 @@ const GROUND_MATS = new Set(['paving', 'basalt', 'sidewalk', 'stone', 'floor', '
 export const t5 = (t: T5 | undefined) => (t ? t[lang() as Lang5] ?? t.en : '');
 const EYE = 1.6;
 
-/** The look target's five views (scripts/data/city3d/lookdev/scene.py), to put the app beside its renders with
- * ?c3dview=street (or backlit, stabiana, rooftops, aerial) in the address: where the camera stands and what it looks
+/** The look target's views (scripts/data/city3d/lookdev/scene.py), to put the app beside its renders with
+ * ?c3dview=street (or backlit, sunward, stabiana, rooftops, aerial) in the address: where the camera stands and what it looks
  * at (Blender's metres: x east, y north, z up), its lens (mm on 36 mm film, across), the hour and an exposure bias. */
 const VIEWS: Record<string, { cam: [number, number, number]; at: [number, number, number]; lens: number; hour: number; ev: number; air: number }> = {
   street: { cam: [-27.9, -19.8, 1.65], at: [8.0, 3.6, 2.6], lens: 22, hour: 9.75, ev: 0, air: 0.0015 },
   backlit: { cam: [-9.0, 10.6, 1.65], at: [45.0, -52.0, 14.0], lens: 22, hour: 8.75, ev: -0.3, air: 0.004 },
+  sunward: { cam: [60.0, -69.0, 1.65], at: [92.8, -106.75, 1.5], lens: 22, hour: 9.75, ev: 0, air: 0.0015 },
   stabiana: { cam: [9.6, -11.2, 1.65], at: [-46.0, 52.0, 5.0], lens: 26, hour: 16.0, ev: 0, air: 0.0015 },
   rooftops: { cam: [62.0, -58.0, 24.0], at: [-12.0, 14.0, 4.0], lens: 28, hour: 16.0, ev: 0, air: 0.0008 },
   aerial: { cam: [900.0, -1500.0, 520.0], at: [-1735.0, 2715.0, 0.0], lens: 30, hour: 9.75, ev: 0, air: 0 },
