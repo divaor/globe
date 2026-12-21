@@ -1718,6 +1718,10 @@ clouds and their shadows on the land, and `beams.ts` the sunbeams in the streets
 Walking: `scripts/data/city3d/walk.mjs` works out where one can go on foot from the streets through the doors, in AD 79
 and today, on squares of 20 cm (a few seconds; run it after the two builds too), and `src/city3d/walkmap.ts` finds the
 way on that map to a tapped place, or out to the street (0.6 MB, loaded the first time somebody walks).
+Trees and fields (Look 4): `scripts/data/city3d/land.mjs` draws the fields round the town, in AD 79 and today, and sets
+out some 28,000 plants for each time, in the gardens and outside (15 seconds; run it after the two builds too; 1.2 MB).
+`src/city3d/grow.ts` grows ten kinds of trees and shrubs in the app, `plants.ts` picks how each is drawn: whole near by,
+simplified farther off, and a picture of it far away.
 
 **Today's cities at past dates** (`scripts/data/cities/build-modern.mjs` builds `public/data/cities/modern.json`,
 v0.69.0; the format in `scripts/data/cities/modern/README.md`): the cities of `modern-pick.mjs` (the app's cities of

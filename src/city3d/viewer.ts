@@ -18,7 +18,8 @@ import { SunDay } from './sun';
 import { AIR_GLOW, PhotoLight, useAgX } from './look';
 import { Shade, TierWatch, tierChoice, type Tier, depthBias } from './shade';
 import { fastRays, warmRays } from './rays';
-import { scenery } from './scenery';
+import { Plants } from './plants';
+import { fieldsMap, scenery } from './scenery';
 import { Clouds } from './clouds';
 import { TownLight, type VertexLight } from './townlight';
 import { WalkMap, type Spot } from './walkmap';
@@ -71,6 +72,8 @@ const LANDMARK_KINDS = new Set(['forum', 'temple', 'basilica', 'theatre', 'amphi
 const GROUND_MATS = new Set(['paving', 'basalt', 'sidewalk', 'stone', 'floor', 'ruinfloor', 'garden', 'marble', 'kerb', 'meadow', 'sand', 'slabs']);
 export const t5 = (t: T5 | undefined) => (t ? t[lang() as Lang5] ?? t.en : '');
 const EYE = 1.6;
+/** How far away the small things are still drawn (m), Look 4: a pot a metre high is some two pixels there. */
+const SEEN_TO: Record<string, number> = { amphora: 380, counter: 380, oven: 380, mill: 380, jar: 260, notice: 260, basket: 220, produce: 220, bronze: 220, cloth: 320 };
 /** The sky's share on the ground below which the eye starts to get used to the dark: less than any street has. */
 const DAYLIGHT = 0.17;
 
@@ -196,6 +199,9 @@ export class City3DView {
   /** Where one can walk (walkmap.ts): null until it has loaded, or without its file. */
   private walkMap: WalkMap | null = null;
   private walkMapAsked = false;
+  /** The trees and shrubs (plants.ts): null until they have loaded; until then, or without their file, the simple ones of the
+   * town's meshes stand. */
+  private plants: Plants | null = null;
   /** The button that leads back to the street, shown to a walker who has none in front. */
   private outEl: HTMLButtonElement;
   private outAt = 0;
@@ -344,7 +350,7 @@ export class City3DView {
     this.scene.add(this.sunLight, this.sunLight.target);
     if (this.tier === 'full') this.shade = new Shade(renderer, this.scene, this.camera, this.sunLight, light);
     this.clouds = new Clouds(renderer, light, small || this.tier === 'light');
-    const land = scenery(plan, town?.ring, light, this.clouds);
+    const land = scenery(plan, town?.ring, light, this.clouds, this.scans);
     this.sky = land.sky;
     this.scene.add(...land.objects);
     for (const l of land.labels) this.addLabel(l.text, l.at, l.far, l.epoch);
@@ -407,11 +413,40 @@ export class City3DView {
     const people = await import('./people').catch(() => null);
     if (people && !this.closed) people.addPeople(this);
     this.loop();
+    if (town) void this.plant(land.land);
     void townLight.today(this.info.hour);
     if (town?.inside && this.def.town) await this.loadInside(this.def.town, town.inside);
     // Then, on computers, the scans at twice the size: a phone's screen would not show the difference.
     if (!small && !matchMedia('(pointer: coarse)').matches && !this.closed) await this.scans.load(1024, 8);
     this.info.scans = this.scans.size;
+  }
+
+  /** From the air the shops' small things, less than a pixel each, are left out, from the shadows too. */
+  private thinned = new THREE.Vector3(NaN, 0, 0);
+  private thin() {
+    const p = this.camera.position;
+    if (Math.hypot(p.x - this.thinned.x, p.y - this.thinned.y, p.z - this.thinned.z) < 8) return;
+    this.thinned.copy(p);
+    for (const m of this.meshes) {
+      const to = SEEN_TO[m.userData.mat as string];
+      if (to) m.visible = p.distanceTo((m.userData.ball as THREE.Sphere).center) - (m.userData.ball as THREE.Sphere).radius < to;
+    }
+  }
+
+  /** The fields and everything that grows, after the town is on the screen. */
+  private async plant(land: ReturnType<typeof scenery>['land']) {
+    for (const time of ['then', 'now'] as const) void fieldsMap(dataUrl(`${this.folder}land-${time}.jpg`)).then((t) => { if (this.closed) t.dispose(); else land[time].fields(t); }).catch(() => { /* the plain's own colours */ });
+    try {
+      const file = await loadBin(dataUrl(`${this.folder}plants.bin`));
+      if (this.closed || !this.renderer || !this.townLight) return;
+      const plants = await Plants.load(file, this.renderer, this.townLight, { then: land.then.at, now: land.now.at }, { then: THEN, now: NOW }, innerWidth < 900);
+      if (this.closed) { plants.dispose(); return; }
+      this.scene.add(...plants.objects);
+      this.plants = plants;
+      // The simple trees make room: neither drawn nor tapped any more.
+      for (const m of this.meshes) if (m.userData.mat === 'tree') m.layers.disableAll();
+      this.placeShadow(true);
+    } catch { /* the simple trees stay */ }
   }
 
   /** The insides of the houses to walk into: after the town is on the screen, so it shows sooner. */
@@ -477,6 +512,7 @@ export class City3DView {
         mesh.castShadow = !GROUND_MATS.has(m.mat) && m.mat !== 'water' && m.mat !== 'plinth';
         mesh.receiveShadow = true;
         mesh.userData.mat = m.mat;
+        if (SEEN_TO[m.mat]) mesh.userData.ball = geo.boundingSphere!.clone().applyMatrix4(mesh.matrix);
         mesh.userData.town = inTown;
         fastRays(mesh);
         this.scene.add(mesh);
@@ -1185,6 +1221,8 @@ export class City3DView {
     for (const f of this.tickers) f(dt, now / 1000);
     this.sky?.mesh.position.copy(this.camera.position);
     this.clouds?.update(dt, this.tier === 'full');
+    this.thin();
+    this.plants?.update(now / 1000, this.camera.position, this.sunDir, this.info.epoch, this.tier === 'light');
     this.adapt(dt);
     // The full tier works the Sun's light in the streets' air out with its shadows (beams.ts); Compare is drawn plain.
     if (this.light) {
@@ -1246,6 +1284,7 @@ export class City3DView {
     this.light?.dispose();
     this.townLight?.dispose();
     this.clouds?.dispose();
+    this.plants?.dispose();
     this.shade?.dispose();
     this.scans.dispose();
     this.renderer?.dispose();
