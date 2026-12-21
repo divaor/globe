@@ -140,7 +140,7 @@ export function fillOpenings(M, F, ops, o) {
  * the boards, the rafters' ends every `every` metres; along the edge, a row of antefixes (o.antefixes).
  */
 export function eaves(M, F, s0, s1, o) {
-  const { h, tEdge, over, slope, seed, cert, layer = 'then', every = 0.55, antefixes = true, rafters = true } = o;
+  const { h, tEdge, over, slope, seed, cert, layer = 'then', every = 0.55, antefixes = true, rafters = true, ends } = o;
   const { T, P } = F;
   const L = s1 - s0;
   const out = tEdge + over; // the tiles' outer edge
@@ -149,7 +149,10 @@ export function eaves(M, F, s0, s1, o) {
   const hAt = (t) => h - slope * (t - tEdge);
   // The boards under the tiles, from the wall's face to the edge.
   const th = 0.05;
-  const A0 = P(s0, T), A1 = P(s1, T), B0 = P(s0, out), B1 = P(s1, out);
+  // Past the front's ends (v0.87.1), to meet the next front's eaves: `in` at the wall, `out` at the tiles' edge (a
+  // mitre at a corner or a bend); square ended, the sky showed between them.
+  const [E0, E1] = ends ?? [{ in: 0, out: 0 }, { in: 0, out: 0 }];
+  const A0 = P(s0 - E0.in, T), A1 = P(s1 + E1.in, T), B0 = P(s0 - E0.out, out), B1 = P(s1 + E1.out, out);
   const hA = hAt(T) - th, hB = hAt(out) - th;
   const nr = nrmOf([...A0, hA], [...A1, hA], [...B1, hB]);
   quad(M, 'wood', layer, [[...A1, hA], [...A0, hA], [...B0, hB], [...B1, hB]], [-nr[0], -nr[1], -nr[2]], [[L, 0], [0, 0], [0, out - T], [L, out - T]], e);
@@ -169,7 +172,7 @@ export function eaves(M, F, s0, s1, o) {
   // Antefixes: a little upright tile at the end of each row of cover tiles, a palmette pressed in its face.
   let nA = 0;
   if (antefixes) {
-    const step = 0.42, n0 = Math.ceil((s0 + 0.15) / step), n1 = Math.floor((s1 - 0.15) / step);
+    const step = 0.42, n0 = Math.ceil((s0 - E0.out + 0.15) / step), n1 = Math.floor((s1 + E1.out - 0.15) / step);
     const hb = hAt(out) + 0.03;
     for (let k = n0; k <= n1; k++) {
       const s = k * step, w = 0.085;

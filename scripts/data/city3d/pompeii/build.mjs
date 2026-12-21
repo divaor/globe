@@ -107,7 +107,16 @@ for (const poly of blocks) {
   }
 }
 // Arc length along a run, and the nearest point of it.
-function runGeom(r) { const S = [0]; for (let i = 1; i < r.pts.length; i++) S.push(S[i - 1] + Math.hypot(r.pts[i][0] - r.pts[i - 1][0], r.pts[i][1] - r.pts[i - 1][1])); r.S = S; r.L = S.at(-1); }
+// The front walls' line (v0.87.1, as in build-city.mjs): the run without its steps of a few centimetres, each of which
+// was a sliver of wall turned to the light, a bright line up the front. Its ends and its true corners stay, and so do
+// the distances along it that place the shops and doors: only the walls are straight.
+function straightRun(pts, tol = 0.2) {
+  const keep = pts.map((_, i) => i === 0 || i === pts.length - 1);
+  const far = (i0, i1) => { let best = tol, bi = -1; for (let i = i0 + 1; i < i1; i++) { const d = segDist(pts[i], pts[i0], pts[i1]).d; if (d > best) { best = d; bi = i; } } if (bi > 0) { keep[bi] = true; far(i0, bi); far(bi, i1); } };
+  far(0, pts.length - 1);
+  return pts.map((_, i) => i).filter((i) => keep[i]);
+}
+function runGeom(r) { const S = [0]; for (let i = 1; i < r.pts.length; i++) S.push(S[i - 1] + Math.hypot(r.pts[i][0] - r.pts[i - 1][0], r.pts[i][1] - r.pts[i - 1][1])); r.S = S; r.L = S.at(-1); r.K = straightRun(r.pts); }
 function project(r, p) { let best = null; for (let i = 1; i < r.pts.length; i++) { const sd = segDist(p, r.pts[i - 1], r.pts[i]); if (!best || sd.d < best.d) best = { d: sd.d, s: r.S[i - 1] + sd.t * (r.S[i] - r.S[i - 1]), i }; } return best; }
 function pointAt(r, s) { for (let i = 1; i < r.pts.length; i++) if (s <= r.S[i] + 1e-9 || i === r.pts.length - 1) { const t = (s - r.S[i - 1]) / ((r.S[i] - r.S[i - 1]) || 1); const a = r.pts[i - 1], b = r.pts[i]; const d = [(b[0] - a[0]) / ((r.S[i] - r.S[i - 1]) || 1), (b[1] - a[1]) / ((r.S[i] - r.S[i - 1]) || 1)]; return { p: [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t], d, i }; } }
 function inwardAt(r, s) { const { p, d } = pointAt(r, s); const n = [-d[1], d[0]]; const probe = [p[0] + n[0] * 0.8, p[1] + n[1] * 0.8]; return inMP(probe, [r.poly]) ? n : [-n[0], -n[1]]; }
@@ -293,7 +302,7 @@ for (const w of osmWalls) {
     }
     const surv = survives(w.seed + i, front);
     const sv = (s) => surv(u0 + s);
-    wall(M, a, b, { t: 0.45, base: FLOOR, top: wallTop(a, b), survive: sv, certLow: SURE.survives, certHigh: SURE.similar, mats, faces, seed: w.seed, layer: 'then', u0 });
+    wall(M, a, b, { t: 0.45, base: FLOOR, top: wallTop(a, b), survive: sv, certLow: SURE.survives, certHigh: SURE.similar, mats, faces, seed: w.seed, layer: 'then', u0, tuck: 0.03 });
     wall(M, a, b, { t: 0.45, base: FLOOR, top: sv, cert: SURE.survives, mats: ['ruin', 'ruin'], faces: [1, 1], seed: w.seed, layer: 'now', u0, aux: front ? 1 : 0 });
     u0 += L;
   }
@@ -332,22 +341,24 @@ function frontWall(u) {
   let longest = null;
   // Along the run's segments between s0 and s1.
   const seed = Math.floor(hash(u.mp[0], u.mp[1]) * 255);
-  for (let i = 1; i < r.pts.length; i++) {
-    const a0 = Math.max(u.s0, r.S[i - 1]), a1 = Math.min(u.s1, r.S[i]);
+  for (let i = 1; i < r.K.length; i++) {
+    const k0 = r.K[i - 1], k1 = r.K[i];
+    const a0 = Math.max(u.s0, r.S[k0]), a1 = Math.min(u.s1, r.S[k1]);
     if (a1 - a0 < 0.05) continue;
-    const A = pointAt(r, a0 + 1e-6).p, B = pointAt(r, a1 - 1e-6).p;
-    const L = a1 - a0;
+    const on = (s) => { const t = (s - r.S[k0]) / (r.S[k1] - r.S[k0]); return [0, 1].map((c) => r.pts[k0][c] + (r.pts[k1][c] - r.pts[k0][c]) * t); };
+    const A = on(a0), B = on(a1);
+    const L = Math.hypot(B[0] - A[0], B[1] - A[1]), sc = L / (a1 - a0); // a little shorter than along the steps
     const d = [(B[0] - A[0]) / L, (B[1] - A[1]) / L], n = [-d[1], d[0]];
     const m = [(A[0] + B[0]) / 2, (A[1] + B[1]) / 2];
     const leftIn = inMP([m[0] + n[0] * 0.6, m[1] + n[1] * 0.6], blocks);
     // The wall stands just inside the block: its outer face on the front line.
     const off = leftIn ? 0.25 : -0.25;
     const a = [A[0] + n[0] * off, A[1] + n[1] * off], b = [B[0] + n[0] * off, B[1] + n[1] * off];
-    const local = ops.map((q) => ({ ...q, t0: q.t0 + u.s0 - a0, t1: q.t1 + u.s0 - a0 })).filter((q) => q.t1 > 0 && q.t0 < L).map((q) => ({ ...q, t0: Math.max(0, q.t0), t1: Math.min(L, q.t1) }));
+    const local = ops.map((q) => ({ ...q, t0: (q.t0 + u.s0 - a0) * sc, t1: (q.t1 + u.s0 - a0) * sc })).filter((q) => q.t1 > 0 && q.t0 < L).map((q) => ({ ...q, t0: Math.max(0, q.t0), t1: Math.min(L, q.t1) }));
     const mats = leftIn ? ['plaster-in', 'plaster-out'] : ['plaster-out', 'plaster-in'], faces = leftIn ? [1, 0] : [0, 1];
     const top = wallTop(a, b);
     const surv = survives(seed, true);
-    wall(M, a, b, { t: 0.5, base: FLOOR, top, openings: local, mats, faces, seed, layer: 'then', cert: SURE.imagined, u0: a0, lintel: 'wood', aux: two ? 1 : 0 });
+    wall(M, a, b, { t: 0.5, base: FLOOR, top, openings: local, mats, faces, seed, layer: 'then', cert: SURE.imagined, u0: a0, lintel: 'wood', aux: two ? 1 : 0, tuck: 0.03, trim: leftIn ? [0.03, 0] : [0, 0.03] });
     // (v0.87.0, ../facade.mjs) What fills the openings, and the eaves over the street. The thresholds survive: both views.
     const F = frontFrame(a, d, leftIn ? [-n[0], -n[1]] : n, 0.25);
     const fs = fillOpenings(M, F, local, { floor: FLOOR, seed, cert: SURE.imagined, layer: 'then', thresholdLayer: 'both', L, benchCert: SURE.similar });
@@ -394,7 +405,7 @@ for (const g of genWalls) {
   const k = `${g.a[0].toFixed(1)},${g.a[1].toFixed(1)}`;
   if (doneParty.has(k)) continue;
   doneParty.add(k);
-  wall(M, g.a, g.b, { t: 0.4, base: FLOOR, top: wallTop(g.a, g.b), mats: ['plaster-in', 'plaster-in'], faces: [1, 1], seed: g.seed, layer: 'then', cert: SURE.imagined });
+  wall(M, g.a, g.b, { t: 0.4, base: FLOOR, top: wallTop(g.a, g.b), mats: ['plaster-in', 'plaster-in'], faces: [1, 1], seed: g.seed, layer: 'then', cert: SURE.imagined, tuck: 0.03 });
   wall(M, g.a, g.b, { t: 0.4, base: FLOOR, top: () => FLOOR + 0.5, mats: ['ruin', 'ruin'], faces: [1, 1], seed: g.seed, layer: 'now', cert: SURE.imagined });
 }
 // Walls under the roofs' edges inside the blocks: where the two-storey fronts meet lower roofs, around gardens, and

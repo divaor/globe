@@ -181,6 +181,13 @@ class SteadyCSM extends CSMShadowNode {
   }
 }
 
+/**
+ * How far towards the Sun a shadow starts, in the units three wants: 2 cm and half a texel, over the shadow camera's
+ * depth. A plain number (it was 0.0004) is a share of that depth, 17 cm to over a metre here, and a strip of ground
+ * that wide was lit along the foot of every wall in the shade.
+ */
+export const depthBias = (c: THREE.OrthographicCamera, texel: number) => -(0.02 + 0.5 * texel) / (c.far - c.near);
+
 export class Shade {
   private readonly csm: SteadyCSM;
   private frame = 0;
@@ -273,8 +280,9 @@ export class Shade {
       if (!shadow) return;
       // Each cascade's offset along the surface, as wide as one and a half of its texels: the far ones' texels are a
       // metre or more, and a fixed offset would leave them speckled.
-      const c = shadow.camera as THREE.OrthographicCamera;
-      shadow.normalBias = (1.5 * (c.right - c.left)) / shadow.mapSize.width;
+      const c = shadow.camera as THREE.OrthographicCamera, texel = (c.right - c.left) / shadow.mapSize.width;
+      shadow.normalBias = 1.5 * texel;
+      shadow.bias = depthBias(c, texel);
       if (i === 0 ? near : people && n % PEOPLE_EVERY[i] === PEOPLE_ON[i]) shadow.needsUpdate = true;
     });
   }

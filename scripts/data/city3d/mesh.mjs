@@ -109,6 +109,10 @@ export function wall(M, a, b, o) {
     if (T[0] > cur + 0.01 || T[1] > cur + 0.01) ranges.push([[cur, cur], [Math.max(cur, T[0]), Math.max(cur, T[1])]]);
     const op = cov.length ? { head: cur } : null;
     for (const [lo, hi] of ranges) for (const [l0, l1, h0, h1, cert] of certOf(lo, hi, m)) for (const [side, si] of sides) {
+      // A face that stops short of the wall's ends (trim, metres, per face; for level tops): an inner face as long as
+      // the outer one ends on the next wall's outer face, a hairline up the corner (v0.87.1).
+      const tr = o.trim?.[si] ?? 0, s0 = Math.max(S[k - 1], tr), s1 = Math.min(S[k], L - tr);
+      if (s1 - s0 < 1e-4) continue;
       const p0 = at(s0, side), p1 = at(s1, side);
       quad(M, o.mats[si], layer, [[...p0, l0], [...p1, l1], [...p1, h1], [...p0, h0]], [n[0] * side, n[1] * side, 0],
         [[u0 + s0, l0], [u0 + s1, l1], [u0 + s1, h1], [u0 + s0, h0]], [o.seed ?? 0, o.faces?.[si] ?? 1, cert, o.aux ?? 0]);
@@ -123,11 +127,13 @@ export function wall(M, a, b, o) {
   // The ends.
   // (facesOnly: the faces alone, the rest drawn with the other face, v0.85.0.)
   if (o.facesOnly) return;
-  if (o.caps !== false) for (const [s, dir, k] of [[0, -1, 0], [L, 1, 1]]) {
+  if (o.caps !== false) for (const [end, dir, k] of [[0, -1, 0], [L, 1, 1]]) {
     if (Array.isArray(o.caps) && !o.caps[k]) continue;
-    if (ops.some((q) => s >= q.t0 - 1e-3 && s <= q.t1 + 1e-3)) continue;
-    const h = top(s);
-    quad(M, o.mats[0], layer, [[...at(s, 1), base], [...at(s, -1), base], [...at(s, -1), h], [...at(s, 1), h]], [d[0] * dir, d[1] * dir, 0],
+    if (ops.some((q) => end >= q.t0 - 1e-3 && end <= q.t1 + 1e-3)) continue;
+    // (tuck: a little inside the end and both faces, so that at a corner or a joint it doesn't show through the next
+    // wall's face or its own, v0.87.1.)
+    const tk = o.tuck ?? 0, s = end - dir * Math.min(tk, L / 4), h = top(s) - tk, e1 = 1 - tk / t2;
+    quad(M, o.mats[0], layer, [[...at(s, e1), base], [...at(s, -e1), base], [...at(s, -e1), h], [...at(s, e1), h]], [d[0] * dir, d[1] * dir, 0],
       [[0, base], [t2 * 2, base], [t2 * 2, h], [0, h]], [o.seed ?? 0, 2, o.cert ?? 2, o.aux ?? 0]);
   }
   // The sides of the openings: jambs, the underside of the lintel, the sill.
@@ -232,20 +238,35 @@ export function roof(M, zone, o) {
       }
     }
   }
-  // The eaves: a strip along every edge, reaching `over` metres out and falling with the roof.
+  // The eaves: a strip along every edge, reaching `over` metres out and falling with the roof. With o.corner the
+  // strips meet in a mitre at the roof's corners (v0.87.1), where o.corner(v, n, n2) says the corner is free: square
+  // ended, every outer corner lacked the piece between its two strips.
+  const outN = (a, b2) => {
+    const L = Math.hypot(b2[0] - a[0], b2[1] - a[1]), n = [-(b2[1] - a[1]) / L, (b2[0] - a[0]) / L], m = [(a[0] + b2[0]) / 2, (a[1] + b2[1]) / 2], q = Math.min(0.05, L);
+    return inMP([m[0] + n[0] * q, m[1] + n[1] * q], zone) ? [-n[0], -n[1]] : n;
+  };
   if (over > 0) for (const poly of zone) for (const ring of poly) for (let i = 1; i < ring.length; i++) {
     const a = ring[i - 1], b2 = ring[i];
     const L = Math.hypot(b2[0] - a[0], b2[1] - a[1]);
     if (L < 0.05) continue;
-    let n = [-(b2[1] - a[1]) / L, (b2[0] - a[0]) / L];
-    const m = [(a[0] + b2[0]) / 2, (a[1] + b2[1]) / 2];
-    if (inMP([m[0] + n[0] * 0.05, m[1] + n[1] * 0.05], zone)) n = [-n[0], -n[1]];
+    const n = outN(a, b2);
     const ha = field.at([a[0] - n[0] * 0.02, a[1] - n[1] * 0.02]).h, hb = field.at([b2[0] - n[0] * 0.02, b2[1] - n[1] * 0.02]).h;
     // Ends pulled in a little at the corners so neighbouring strips meet rather than cross.
     const k = Math.min(over, L / 2);
     const d = [(b2[0] - a[0]) / L, (b2[1] - a[1]) / L];
     const ao = [a[0] + n[0] * over - d[0] * 0, a[1] + n[1] * over - d[1] * 0], bo = [b2[0] + n[0] * over, b2[1] + n[1] * over];
     void k;
+    if (o.corner) {
+      const dirs = [[ao, a, -1, i === 1 ? ring.length - 1 : i - 1], [bo, b2, 1, i === ring.length - 1 ? 1 : i + 1]];
+      for (const [q, v, sg, j] of dirs) {
+        const p0 = ring[j - 1], p1 = ring[j];
+        if (Math.hypot(p1[0] - p0[0], p1[1] - p0[1]) < 0.05) continue;
+        const n2 = outN(p0, p1), c = n[0] * n2[0] + n[1] * n2[1], s = (n2[0] * d[0] + n2[1] * d[1]) * sg;
+        if (c < -0.2 || Math.abs(s) < 1e-3 || (s > 0 && !o.corner(v, n, n2))) continue;
+        const x = Math.max(-L / 2, (over * s) / (1 + c)) * sg;
+        q[0] += d[0] * x; q[1] += d[1] * x;
+      }
+    }
     const nrm = norm([n[0] * o.slope, n[1] * o.slope, 1]);
     quad(M, mat, layer, [[...a, ha], [...b2, hb], [...bo, hb - o.slope * over], [...ao, ha - o.slope * over]], nrm,
       [a, b2, bo, ao].map((p) => [p[0] - M.o[0], p[1] - M.o[1]]), e);
