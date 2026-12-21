@@ -15,7 +15,7 @@ import { WebGPURenderer } from 'three/webgpu';
 import { cityNodeMaterial, setSure, streetSky, SURE_COLOURS } from './materials';
 import { SunDay } from './sun';
 import { PhotoLight, useAgX } from './look';
-import { Shade, TierWatch, tierChoice, type Tier } from './shade';
+import { Shade, TierWatch, tierChoice, type Tier, depthBias } from './shade';
 import { fastRays, warmRays } from './rays';
 import { scenery } from './scenery';
 import type { City3DDef } from './cities';
@@ -515,6 +515,9 @@ export class City3DView {
       const sc = this.sunLight.shadow.camera;
       sc.left = -R; sc.right = R; sc.top = R; sc.bottom = -R; sc.near = 1; sc.far = 2 * R + 900;
       sc.updateProjectionMatrix();
+      const texel = (2 * R) / this.sunLight.shadow.mapSize.width;
+      this.sunLight.shadow.bias = depthBias(sc, texel);
+      this.sunLight.shadow.normalBias = 1.5 * texel;
       this.sunLight.position.set(t.x, 0, t.z).addScaledVector(this.sunDir, R + 450);
       this.sunLight.target.position.set(t.x, 0, t.z);
       this.sunLight.target.updateMatrixWorld();
