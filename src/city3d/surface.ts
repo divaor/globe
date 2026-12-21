@@ -30,9 +30,11 @@ export interface Surface { colour: Node<'vec3'>; rough: Node<'float'>; normal: N
  * and reading them everywhere cost a tenth of the frame. (Inside a condition the graphics card can't work out how fine
  * a copy it needs, so it is told.) */
 const readWhere = (when, tex, st, i: number) => {
-  const dx = dFdx(st).toVar(), dy = dFdy(st).toVar();
   return Fn(() => {
-    const c = vec4(0).toVar();
+    const dx = vec2(0).toVar(), dy = vec2(0).toVar(), c = vec4(0).toVar();
+    // (Assigned, which stays put: three works a plain value out where it is first used, so inside the condition, and
+    // there phones' graphics cards gave nonsense, which showed as grainy patches of rubble.)
+    dx.assign(dFdx(st)); dy.assign(dFdy(st));
     If(when, () => { c.assign(tex.sample(st).depth(int(i)).grad(dx, dy)); });
     return c;
   })().toVar();

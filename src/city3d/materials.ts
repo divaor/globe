@@ -40,13 +40,16 @@ export function setSure(on: boolean) {
  * alone is a metal. */
 const ROUGH: Partial<Record<(typeof MATS)[number], number>> = { water: 0.06, bronze: 0.42, basket: 0.9, produce: 0.6 };
 
-/** How sure's colours in place of the surface's own, by the vertex's number, its light and dark kept: in linear light. */
-function sureColour(colour: Node<'vec3'>): Node<'vec3'> {
-  const k = int(attribute<'vec4'>('ext', 'vec4').z.add(0.5));
+/** How sure's colours in place of the surface's own, by how sure we are (0 to 3), its light and dark kept: in linear light. */
+function sureColour(colour: Node<'vec3'>, sure: Node<'float'>): Node<'vec3'> {
+  const k = int(sure.add(0.5));
   const s = select(k.equal(0), sureC[0], select(k.equal(1), sureC[1], select(k.equal(2), sureC[2], sureC[3]))) as Node<'vec3'>;
   const l = dot(pow(colour, vec3(1 / 2.2)), vec3(0.3, 0.55, 0.15));
   return pow(clamp(s.mul(l.mul(0.35).add(0.78)), 0, 1), vec3(2.2)) as Node<'vec3'>;
 }
+
+/** A surface's colour, or how sure we are of it when that is asked for. */
+export const sureMix = (colour: Node<'vec3'>, sure: Node<'float'>) => mix(colour, sureColour(colour, sure), sureNode) as Node<'vec3'>;
 
 /** Small things and thin ones: the Sun's bounced light is read right where they are, since the place a little way in
  * front of them may be the other side of a wall. */
@@ -62,6 +65,10 @@ export function lightUp(m: MeshStandardNodeMaterial, share: Node<'float'>, bounc
   Object.assign(m, { bounceNode: node, setupLightMap: () => new IrradianceNode(node) });
 }
 
+/** Which ground is on top where two lie at the same height (a dug-out garden on the bare ground of the ruins round it):
+ * without it now one was in front and now the other, and the place flickered as the camera flew over. */
+const ON_TOP: Partial<Record<(typeof MATS)[number], number>> = { sidewalk: 1, garden: 2, sand: 2, slabs: 3, marble: 4, stone: 5, water: 6 };
+
 /** The material for one of the plan's materials in one layer ('then', 'now' or 'both') as it is lit at one time: its
  * paint (colours.ts) on its scanned surface (surface.ts), physically shaded. How sure's colours are drawn matt. */
 export function cityNodeMaterial(mat: string, layer: string, time: Time, scans: Scans, town: TownLight): MeshStandardNodeMaterial {
@@ -70,12 +77,14 @@ export function cityNodeMaterial(mat: string, layer: string, time: Time, scans: 
   // Surfaces cast shadows by their backs only, which leaves a slit of sunlight along the tops of the walls indoors;
   // the tiles above, casting by both, close it.
   if (mat === 'roof') m.shadowSide = THREE.DoubleSide;
+  const top = (ON_TOP[mat as (typeof MATS)[number]] ?? 0) * 2 + (layer === 'both' ? 1 : 0);
+  if (top) { m.polygonOffset = true; m.polygonOffsetFactor = -0.05 * top; m.polygonOffsetUnits = -3 * top; }
   const f = COLOURS[n][layer === 'now' ? 'now' : 'then'];
   // In linear light: the rules end with their own srgb().
   const paint = f(attribute('ext', 'vec4'), uv().div(64), positionWorld, mat === 'roof' ? roofNormal : normalWorldGeometry.normalize(), cameraPosition) as Node<'vec3'>;
   const s = surface(mat, layer, paint, float(ROUGH[mat as (typeof MATS)[number]] ?? 0.85), scans);
   const colour = s.colour.toVar() as unknown as Node<'vec3'>;
-  m.colorNode = mix(colour, sureColour(colour), sureNode);
+  m.colorNode = sureMix(colour, attribute<'vec4'>('ext', 'vec4').z);
   m.roughnessNode = mix(s.rough, float(1), sureNode);
   if (s.normal) m.normalNode = s.normal;
   m.metalnessNode = float(mat === 'bronze' ? 1 : 0).mul(float(1).sub(sureNode));

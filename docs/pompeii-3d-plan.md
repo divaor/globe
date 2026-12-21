@@ -20,9 +20,9 @@ the app before Phase 3.
 | 2. Street level | Street life, the landmarks in detail, houses to walk into | Shipped in two parts; a few items carried over | v0.84.0 and v0.85.0 |
 | Facade detail and street life | Eaves, doors, shutters, balconies, the crossroads' paving stone by stone, awnings, goods, carts; built for the look target | Shipped | v0.87.0 |
 | Look 1. The new renderer | three.js's WebGPU renderer with its WebGL 2 fallback, two quality tiers, the light and colour of the look target | On the website; the browser checks still to run | After v0.87.0, no version yet |
-| Look 2. Real materials | Scanned CC0 textures, weathering and wear, the ruins too | On the website (PR #137); the phone test still to do | After v0.87.0, no version yet |
-| Look 3. Light and air | Sky light and bounced light, clouds, haze, sunbeams, an eye that adapts indoors | Built; the phone test and publishing still to do | |
-| Look 4. Trees and the far town | The grown trees near and far, the far blocks simplified, the whole town at speed on a phone | Planned | |
+| Look 2. Real materials | Scanned CC0 textures, weathering and wear, the ruins too | On the website (PR #137) | After v0.87.0, no version yet |
+| Look 3. Light and air | Sky light and bounced light, clouds, haze, sunbeams, an eye that adapts indoors | On the website (PR #138); 60 fps on Diego's phone | After v0.87.0, no version yet |
+| Look 4. Trees and the far town | The grown trees near and far, the fields and Vesuvius, small things left out from the air | Built; the phone test is open | After v0.87.0, no version yet |
 | 3. People and their day | Better-looking people (now MakeHuman's CC0 bodies) with daily plans, animals, carts, sound, follow a person | Planned, after Look 4 | |
 | 4. Countryside and farming | Vineyards, olive groves, gardens, farm villas, the river port, the farming year | Planned | |
 | 5. Tours and finishing | Guided tours, quizzes, How sure polished, the eruption question | Planned | |
@@ -420,7 +420,7 @@ grass, with the look target's wear and weather.
   | Via Stabiana | 29.3 ms | 31.5 ms | 6.5 ms | 7.4 ms |
   | Rooftops | 19.7 ms | 22.0 ms | 6.0 ms | 6.9 ms |
 
-  So the scans cost 7 to 15% more on the graphics card. **Diego's phone hasn't tried them yet.**
+  So the scans cost 7 to 15% more on the graphics card. Diego's phone tried them together with Look 3 (below).
 - **Checked** in the production build: the six views, the Forum, the Large Theatre, the amphitheatre, a house's rooms,
   Today, Compare and How sure on the full tier; the light tier on WebGL 2; and the light tier at phone size, which
   loads only the 512 px set. No errors.
@@ -429,9 +429,9 @@ grass, with the look target's wear and weather.
 trees and the plain (Look 4), the people (Phase 3). The app's walls are more worn than the target's.
 
 **Done when** the materials match the look target's, close up and in the five views, and the first view stays under
-about 30 MB on both tiers. Both are met; the phone's speed is still to be tried.
+about 30 MB on both tiers. All are met; the phone was tried together with Look 3 (below).
 
-### Look 3: Light and air (built 2026-12-20, not published yet)
+### Look 3: Light and air (on the website since 2026-12-21)
 
 **What it covers.** The light of the sky and the light thrown back by streets and walls, clouds with their shadows, air
 that glows where the Sun gets through, and an eye that gets used to the dark of a house.
@@ -481,7 +481,8 @@ strong it is.
   | Via Stabiana | 31.5 ms | 25.4 ms | 7.4 ms | 6.6 ms |
   | Rooftops | 22.0 ms | 22.5 ms | 6.9 ms | 7.1 ms |
 
-  The full tier is faster in the streets because its contact shadows look less far. **Diego's phone hasn't tried it yet.**
+  The full tier is faster in the streets because its contact shadows look less far. On Diego's phone (2026-12-21, the website,
+  WebGPU, full tier) it held 60 fps walking, flying and in Today: 95 of 100 frames took 16.8 to 17.4 ms.
 - **Checked** in the production build: the six views on the full tier, WebGPU; two of them on WebGL 2; five on the light
   tier, and the light tier at phone size on WebGL 2; two houses' rooms, the Forum, Today, Compare, How sure, early and
   late hours and dragging the hour. The browser test (`smoke.mjs`) hasn't run here.
@@ -490,20 +491,61 @@ strong it is.
 measured (partly the app's stains and wear), the plain and Vesuvius are smooth and too green (Look 4), and the people (Phase 3).
 
 **Done when** the backlit and street bookmarks match the look target's light and the phone still holds 30 fps. The light
-is close, but for the walls above; the phone is still to be tried.
+is close, but for the walls above; the phone holds 60 fps.
 
-### Look 4: Trees and the far town (planned)
+**After the phone test** (2026-12-21), four fixes:
 
-**What it covers.**
+- **The way out of a house.** A tap walked straight at the ground and stopped at the first wall, so there was no way back
+  to the street. Now a tap finds its way through the doors, on a map of where one can go (`scripts/data/city3d/walk.mjs`,
+  `src/city3d/walkmap.ts`), and a button, "Back to the street", leads out whenever no street lies in front. About 50 of
+  the 484 houses have doors on to a closed place; from those, and when the other time has a wall where the walker stands,
+  the walker is put on the nearest street.
+- **The ground that flickered in Today:** gardens and the bare ground of the ruins lay at exactly the same height (8,000
+  m²). The materials now have an order (`ON_TOP` in `materials.ts`); the meshes are the same.
+- **Grainy patches** where plaster is knocked off: a value that phones' graphics cards must work out before a condition was
+  worked out inside it (`readWhere` in `surface.ts`).
+- **Closed rooms** were nearly black: the eye now adapts to the room itself, and by up to 3.6 stops instead of 2.8.
 
-- **The grown trees and shrubs** of the look target (`plants.py`) in the gardens and the countryside, each in three
-  versions: whole near the camera, simplified in the middle distance, and a picture on a card far away. This also
-  answers the dark specks seen from the air.
-- **The far blocks simplified:** merged, with their textures baked, so the whole town draws fast from the air.
-- **A phone pass over the whole town:** frame rate, memory and heat on Diego's phone along a fixed route.
+### Look 4: Trees and the far town (built, not on the website yet)
 
-**Done when** the rooftops and aerial bookmarks match the look target and Diego's phone holds 30 fps over the whole
-town.
+**What it brings.**
+
+- **Grown trees and shrubs** instead of balls and cones: figs, laurels, olives, cypresses, stone pines, planes and
+  evergreen oaks; box, myrtle and oleander. `src/city3d/grow.ts` grows them in the app by the look target's own rules
+  (`plants.py`: a trunk, branches that fork, clusters of leaves cut out of a picture, a dark mass inside), so there is
+  nothing to download but where they stand (`plants.bin`, 0.4 MB). The town's 957 simple trees keep their places.
+- **Three versions of each** (`plants.ts`, `leaves.ts`): whole to about 39 m (1,800 to 4,000 triangles a tree),
+  simplified to 130 m (400 to 530), and beyond that a picture on a card, taken in the app from the grown plant when the
+  town opens, from two sides at four heights, with its directions, so that the card takes the Sun like the plant. The
+  light tier changes over at 60% of those distances. The change was checked with every plant drawn both ways: the
+  brightness differs by about 2%.
+- **Light through the leaves**, and a light air that moves them.
+- **The land round the town** (`scripts/data/city3d/land.mjs`, a map for each time over 4.8 km): in AD 79 vineyards,
+  olive groves, grain, ploughed fields, orchards and the roads from the gates; today's smaller fields, greenhouses and
+  the built-up edges. Today's buried third of the town has its umbrella pines and scrub. Beyond the map the fields go on
+  up the lower slopes, and Vesuvius has gullies, woods and bare ash. Some 28,000 plants stand in each time, half of
+  them outside the walls. The fields and their trees are imagined, by rule, and "How sure are we?" says so.
+- **The far town:** pots, jars, shop counters, notices and baskets are left out beyond 220 to 380 m, where they are under
+  about two pixels, from the shadows too: 67 of the 414 pieces from the air.
+
+**Decided along the way.**
+
+- **The far blocks are not merged and baked.** Diego's phone already holds 60 fps from the air, and it would have meant
+  rebuilding the town (about 20 MB more history) for a second set of meshes and pictures to download. Leaving out the
+  small things is enough: with the plants and the land in, the view from the air is a quarter faster than in Look 3.
+- **Middle-distance plants cast their cards' shadows,** not their leaves': the same outline for two triangles.
+
+**Measured** on Diego's computer, a frame with its shadows drawn anew, without any plants or thinning and with both:
+aerial 65 and 49 ms, rooftops 53 and 55, street 73 and 69, inside the Large Palaestra's garden (the most plants there
+are near the eye) 21 and 25. (The renderer's own time to send the drawings is nearly all of it, and the browser was in
+the background: only the comparison counts.)
+
+- **Download:** 1.2 MB more (`plants.bin` 0.4, the two maps 0.8), after the town is on the screen.
+- **Building the plants** takes about 0.16 s on that computer, a kind at a time so that a phone doesn't stand still.
+
+**Against "done when":** the rooftops and the aerial view are close to the look target (its roofs are a deeper orange),
+and the land goes beyond it (the target's plain is plain grass). Diego's phone has not been tried with it yet: the frame rate, memory and heat over the
+whole town are open.
 
 ## Limits and where they stand
 
@@ -812,7 +854,10 @@ the House of the Faun, see the Stabian pool) are open on the tracker.
 | `src/city3d/people.ts` | The people |
 | `src/city3d/surface.ts`, `colours.ts`, `scans.ts`, `scans.json` | The surfaces: the scans with their wear and weather, the paint, the pictures' loading, the list of layers |
 | `scripts/data/city3d/textures.mjs`, `public/data/city3d/scans/` | The script that makes the scanned surfaces' pictures, and the pictures |
+| `scripts/data/city3d/walk.mjs`, `src/city3d/walkmap.ts` | Where one can walk, worked out from the meshes (after the two builds), and the app's search for the way; its file is `walk.bin` |
 | `scripts/data/city3d/light.mjs`, `src/city3d/townlight.ts` | The town's light worked out ahead of time (after the two builds), and the app's look-up of it; its files are `light.*`, `sky-*` and `sun-*` beside the meshes |
+| `src/city3d/plants.ts`, `grow.ts`, `leaves.ts` | The trees and shrubs: which version of each is drawn, how they are grown, how they are drawn |
+| `scripts/data/city3d/land.mjs`, `src/city3d/site.ts` | The fields round the town and where every plant stands (after the two builds), and the land's shape, which both the script and the app use; its files are `land-*.jpg` and `plants.bin` |
 | `src/city3d/look.ts`, `shade.ts`, `beams.ts`, `clouds.ts` | The Sun's and the sky's light, the haze and the colours; the full tier's shadows and finish, and the choice of tier; the sunbeams; the clouds |
 | `src/city3d/materials.ts`, `scenery.ts`, `sun.ts`, `cities.ts` | Materials and colours, the land and Vesuvius, the Sun, the list of cities |
 | `scripts/test/smoke.mjs`, section 92 | The browser checks of the 3D city |

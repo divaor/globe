@@ -10923,6 +10923,22 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
     `the facade detail and street life: the crossroads' paving stones ${fd.basalt} triangles, its awnings ${fd.cloth}, baskets ${fd.basket} and what they hold ${fd.produce}; the town's woodwork ${fd.wood}`);
   const tl = await F(() => { const t = window.atlas.city3d.view.townLight; return { found: !!t?.found, street: t?.at('then', 0, 0) ?? 0, room: t?.at('then', -294, -228) ?? 1 }; });
   check(tl.found && tl.street > 0.4 && tl.room < 0.1, `the town's light worked out ahead of time: the sky's share at the crossroads ${tl.street.toFixed(2)}, in the House of the Vettii ${tl.room.toFixed(3)}`);
+  // Look 4: the grown plants stand in for the town's simple trees, the nearest whole; from the air the shops' pots are left out.
+  await page.waitForFunction(() => window.atlas.city3d.view.plants, null, { timeout: 60000 }).catch(() => {});
+  const pl = await F(async () => {
+    const v = window.atlas.city3d.view, P = v.plants, was = [v.camera.position.clone(), v.controls.target.clone()];
+    if (!P) return null;
+    const next = () => new Promise((r) => { const n = v.info.frames; const t = setInterval(() => { if (v.info.frames > n + 2) { clearInterval(t); r(); } }, 50); });
+    const pots = () => v.meshes.filter((m) => m.userData.mat === 'amphora' && m.visible).length;
+    v.flight = null; v.controls.target.set(520, 3.4, -128); v.camera.position.set(486, 1.8, -130); await next();
+    const T = P.times.then, sum = (l) => l.reduce((n, f) => n + f.n, 0), near = sum(T.near), mid = sum(T.mid), low = pots();
+    v.controls.target.set(0, 0, 0); v.camera.position.set(900, 900, 900); await next();
+    const out = { counts: P.counts, near, mid, up: sum(T.near) + sum(T.mid), old: v.meshes.filter((m) => m.userData.mat === 'tree' && m.layers.mask).length, low, high: pots() };
+    v.camera.position.copy(was[0]); v.controls.target.copy(was[1]);
+    return out;
+  });
+  check(pl && pl.counts.then > 25000 && pl.counts.now > 25000 && pl.near > 20 && pl.mid > 200 && pl.up === 0 && pl.old === 0 && pl.high < pl.low,
+    `the grown plants: ${JSON.stringify(pl)}`);
   await seg('Today'); await wait(800);
   const i1 = await info(), t1 = await F(() => document.querySelector('.c3d-title strong')?.textContent ?? '');
   check(i1.epoch === 'now' && /Pompeii today/.test(t1), `Today: ${i1.epoch}, "${t1}"`);
@@ -10959,6 +10975,15 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   const w1 = await F(() => { const c = window.atlas.city3d.view.camera.position; return [c.x, c.y, c.z]; });
   const moved = Math.hypot(w1[0] - w0[0], w1[2] - w0[2]);
   check((await info()).view === 'walk' && w0[1] > 1.4 && w0[1] < 2.2 && moved > 1, `Walk: the eye at ${w0[1].toFixed(2)} m; a tap on the street walks ${moved.toFixed(1)} m`);
+  // Out of a house: into a room of the House of the Citharist, and back by the button.
+  await page.waitForFunction(() => window.atlas.city3d.view.walkMap, null, { timeout: 20000 }).catch(() => {});
+  const inn = await F(() => { const v = window.atlas.city3d.view, q = v.walkMap?.near('then', [-303, -228], 6); if (!q) return false; v.walk.pos.set(q[0], 0.3, q[1]); v.walk.way = []; return true; });
+  await wait(900);
+  const outShown = await F(() => !document.querySelector('.c3d-out').hidden);
+  if (outShown) await page.click('.c3d-out');
+  await page.waitForFunction(() => document.querySelector('.c3d-out').hidden && !window.atlas.city3d.view.walk.way.length, null, { timeout: 30000 }).catch(() => {});
+  const outside = await F(() => document.querySelector('.c3d-out').hidden);
+  check(inn && outShown && outside, `Walk: inside a house the way back is offered (${outShown}), and leads to the street (${outside})`);
   await F(() => window.atlas.shell.back());
   await wait(500);
   const closed = await F(() => ({ open: window.atlas.city3d.isOpen, el: !!document.querySelector('.c3d'), cls: document.documentElement.classList.contains('c3d-open') }));
