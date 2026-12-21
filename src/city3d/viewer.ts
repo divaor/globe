@@ -21,7 +21,8 @@ import { fastRays, warmRays } from './rays';
 import { Plants } from './plants';
 import { fieldsMap, scenery } from './scenery';
 import { Clouds } from './clouds';
-import { TownLight, type VertexLight } from './townlight';
+import { TownLight, type Time, type VertexLight } from './townlight';
+import type { Folk } from './folk';
 import { WalkMap, type Spot } from './walkmap';
 import type { City3DDef } from './cities';
 
@@ -64,6 +65,8 @@ export type Epoch = 'then' | 'now' | 'compare';
 export type View = 'fly' | 'walk';
 /** three.js layers: AD 79 and today. A mesh on both is on both. */
 export const THEN = 1, NOW = 2;
+/** The people of each are on a layer of their own, this many further on: they are left out of the far shadows (shade.ts). */
+export const PEOPLE = 2;
 const STREET_MATS = new Set(['paving', 'basalt', 'sidewalk', 'kerb']);
 /** What a house shows outside: a tap on it is the house's card, not a room's (v0.85.0). */
 const OUTSIDE_MATS = new Set(['roof', 'plaster-out', 'ruin', 'ruinfloor', 'meadow', 'tree']);
@@ -122,7 +125,7 @@ function segDist(p: XY, a: XY, b: XY) {
 }
 
 /** The bytes of the model: gzipped as stored, unless the server already unzipped them. */
-async function loadBin(url: string): Promise<ArrayBuffer> {
+export async function loadBin(url: string): Promise<ArrayBuffer> {
   const r = await fetch(url);
   if (!r.ok) throw new Error(`HTTP ${r.status}`);
   const raw = await r.arrayBuffer();
@@ -148,7 +151,7 @@ export class City3DView {
   town: Town | null = null;
   private mats = new Map<string, THREE.Material>();
   /** The scanned surfaces the materials are drawn with (scans.ts). */
-  private scans = new Scans();
+  readonly scans = new Scans();
   private el: HTMLElement;
   private canvas: HTMLCanvasElement;
   private status: HTMLElement;
@@ -191,14 +194,18 @@ export class City3DView {
   private labels: { el: HTMLElement; at: THREE.Vector3; far: number; epoch?: 'then' | 'now' }[] = [];
   private raf = 0;
   private cleanup: (() => void)[] = [];
-  private closed = false;
+  closed = false;
   private gotoEl: HTMLSelectElement;
   /** A flight to a place chosen in the Go to list: from, to, start time (ms), length (s). */
   private flight: { p0: THREE.Vector3; t0: THREE.Vector3; p1: THREE.Vector3; t1: THREE.Vector3; at: number; dur: number } | null = null;
-  private walk = { yaw: 0, pitch: -0.05, pos: new THREE.Vector3(), goal: null as THREE.Vector3 | null, /** The corners still to walk by, how fast, and whether the eye turns that way (not once the finger turned it). */ way: [] as Spot[], speed: 3.2, turn: true, /** Where the eye turns to at the way's end. */ look: null as number | null, keys: new Set<string>(), fly: null as { pos: THREE.Vector3; target: THREE.Vector3 } | null };
+  /** Whether the walker has just been set down somewhere: the eye is used to the light there at once. */
+  private landed = false;
+  /** The place last flown to in the Go to list: Walk stands there, unless the camera has moved on. */
+  private goneTo: { id: string; at: XY } | null = null;
+  private walk = { yaw: 0, pitch: -0.05, pos: new THREE.Vector3(), goal: null as THREE.Vector3 | null, /** The corners still to walk by, how fast, and whether the eye turns that way (not once the finger turned it). */ way: [] as Spot[], speed: 3.2, turn: true, /** Where the eye turns to at the way's end. */ look: null as number | null, keys: new Set<string>(), /** Where the camera flew before the walk, and where the walk began. */ fly: null as { pos: THREE.Vector3; target: THREE.Vector3; from: THREE.Vector3 } | null };
   /** Where one can walk (walkmap.ts): null until it has loaded, or without its file. */
   private walkMap: WalkMap | null = null;
-  private walkMapAsked = false;
+  private walkMapAsked: Promise<void> | null = null;
   /** The trees and shrubs (plants.ts): null until they have loaded; until then, or without their file, the simple ones of the
    * town's meshes stand. */
   private plants: Plants | null = null;
@@ -214,6 +221,8 @@ export class City3DView {
   private fpsAt = 0;
   /** Things that move each frame (the people, v0.82.0). */
   readonly tickers: ((dt: number, t: number) => void)[] = [];
+  /** The people of each time, once they are here (people.ts). */
+  readonly folk: Partial<Record<Time, Folk>> = {};
 
   constructor(private app: App, readonly def: City3DDef, private onClosed: () => void) {
     this.sun = new SunDay(def.lat, def.lon, ...def.day);
@@ -242,8 +251,9 @@ export class City3DView {
       const spot = this.town?.spots.find((x) => x.id === this.gotoEl.value);
       this.gotoEl.value = '';
       if (!spot) return;
-      if (this.info.view === 'walk') (viewSeg.querySelector('.seg-btn') as HTMLButtonElement | null)?.click();
-      this.flyTo(spot.at, spot.dist);
+      // A walker is taken there on foot; from the air, the camera flies there.
+      if (this.info.view === 'walk') { this.hideCard(); this.standAt(spot); }
+      else { this.flyTo(spot.at, spot.dist); this.goneTo = spot; }
     });
     this.outEl = h('button', { type: 'button', class: 'c3d-out', hidden: true }, icon(DoorOpen, 16), L('Back to the street', 'Volver a la calle')) as HTMLButtonElement;
     this.outEl.addEventListener('click', () => this.walkOut());
@@ -411,11 +421,12 @@ export class City3DView {
     this.info.state = 'ready';
     this.status.textContent = '';
     const people = await import('./people').catch(() => null);
-    if (people && !this.closed) people.addPeople(this);
+    if (people && !this.closed) void people.addPeople(this);
     this.loop();
     if (town) void this.plant(land.land);
     void townLight.today(this.info.hour);
     if (town?.inside && this.def.town) await this.loadInside(this.def.town, town.inside);
+    if (town) await this.loadWalkMap(); // so that Walk stands where the camera is at once
     // Then, on computers, the scans at twice the size: a phone's screen would not show the difference.
     if (!small && !matchMedia('(pointer: coarse)').matches && !this.closed) await this.scans.load(1024, 8);
     this.info.scans = this.scans.size;
@@ -619,7 +630,7 @@ export class City3DView {
       this.sunLight.target.position.set(t.x, 0, t.z);
       this.sunLight.target.updateMatrixWorld();
       this.sunLight.shadow.needsUpdate = true;
-    } else if (R < 260 && this.info.people) this.sunLight.shadow.needsUpdate = true; // people walking
+    } else if (R < 260 && this.info.people && this.info.frames & 1) this.sunLight.shadow.needsUpdate = true; // people walking: every other frame does
   }
 
   private addLabel(text: string, at: THREE.Vector3, far: number, epoch?: 'then' | 'now') {
@@ -633,10 +644,13 @@ export class City3DView {
     this.titleEl.textContent = `🏛️ ${e === 'now' ? L('{0} today', '{0} hoy', this.def.name()) : e === 'compare' ? L('{0}, {1} and today', '{0}, {1} y hoy', this.def.name(), this.def.then()) : `${this.def.name()}, ${this.def.then()}`}`;
     this.splitEl.hidden = e !== 'compare';
     this.hideCard();
-    // The other time's walls may stand where the walker does: back to the street then.
-    const { pos } = this.walk;
+    // The other time's walls may stand where the walker does: to the nearest place clear of them then.
+    const { pos, yaw } = this.walk;
     this.walk.way = []; this.walk.goal = null;
-    if (this.info.view === 'walk' && this.walkMap?.holds([pos.x, pos.z]) && !this.walkMap.near(this.time, [pos.x, pos.z], 0.8)) this.startOnStreet([pos.x, -pos.z]);
+    if (this.info.view === 'walk' && this.walkMap?.holds([pos.x, pos.z])) {
+      if (!this.walkMap.near(this.time, [pos.x, pos.z], 0.8)) this.stand([pos.x, pos.z], yaw);
+      else pos.y = this.footing(pos.x, pos.z);
+    }
   }
 
   private expose() {
@@ -655,7 +669,8 @@ export class City3DView {
       for (const d of [0.5, 3, 6]) {
         const q: Spot = [pos.x - Math.sin(yaw) * d, pos.z - Math.cos(yaw) * d];
         const a = this.townLight.at(time, ...q);
-        if (a === null) continue;
+        // Today's ruins have no roofs: where the map is black, it is of the ground under a floor of marble or a podium.
+        if (a === null || (time === 'now' && a < 0.02)) continue;
         s += Math.log2(a + 0.012); n++;
         seen &&= d < 1 || !!this.walkMap?.clear(time, here, q);
         if (seen) open = Math.min(Math.log2(DAYLIGHT) - s / n, 3.6);
@@ -664,7 +679,9 @@ export class City3DView {
       if (this.light) this.light.nearAir.value = 2 ** -this.evEye;
     } else if (this.light) this.light.nearAir.value = 1;
     if (Math.abs(ev - this.evEye) < 0.002) return;
-    this.evEye += (ev - this.evEye) * (1 - Math.exp(-dt / 0.45));
+    // Slowly on foot; at once for somebody just set down somewhere else.
+    this.evEye += (ev - this.evEye) * (this.landed ? 1 : 1 - Math.exp(-dt / 0.45));
+    this.landed = false;
     this.expose();
   }
 
@@ -729,21 +746,90 @@ export class City3DView {
     this.hideCard();
     const c = this.controls!;
     if (v === 'walk') {
-      this.walk.fly = { pos: this.camera.position.clone(), target: c.target.clone() };
+      const f = this.flight, fly = { pos: (f?.p1 ?? this.camera.position).clone(), target: (f?.t1 ?? c.target).clone() };
       c.enabled = false;
-      void this.loadWalkMap();
-      this.startOnStreet([c.target.x, -c.target.z]);
+      this.standHere();
+      this.walk.fly = { ...fly, from: this.walk.pos.clone() };
       this.camera.fov = 68;
     } else {
       c.enabled = true;
       this.outEl.hidden = true;
-      if (this.walk.fly) { this.camera.position.copy(this.walk.fly.pos); c.target.copy(this.walk.fly.target); }
+      // Up again over where the walk ended, as high as before and looking the same way.
+      if (this.walk.fly) {
+        const { pos, target, from } = this.walk.fly, at = this.walk.pos.clone().setY(target.y);
+        if (at.distanceTo(from.setY(target.y)) > 2) { pos.sub(target).add(at); target.copy(at); }
+        this.camera.position.copy(pos); c.target.copy(target);
+      }
       this.camera.fov = 55;
       this.camera.up.set(0, 1, 0);
       c.update();
     }
     this.camera.updateProjectionMatrix();
     this.setHint();
+  }
+
+  /** From the air to the ground: at the place just flown to in the Go to list, else where the camera is looking. */
+  private standHere() {
+    const { target } = this.controls!, dir = target.clone().sub(this.camera.position).setY(0), spot = this.goneTo, end = this.flight?.t1 ?? target;
+    this.flight = null;
+    if (spot && Math.hypot(end.x - spot.at[0], end.z + spot.at[1]) < 3) return this.standAt(spot);
+    // A little back from the middle of the picture, so what was in it lies ahead: under the camera if it is low.
+    const back = Math.min(dir.length(), 8);
+    if (dir.lengthSq() > 1e-6) dir.normalize();
+    this.stand([target.x - dir.x * back, target.z - dir.z * back], Math.atan2(-dir.x, -dir.z));
+  }
+
+  /** Stands the walker at a place of the Go to list: where it is seen best, or as near its middle as one can. */
+  private standAt(spot: { id: string; at: XY }) {
+    const p = this.def.stands?.[spot.id];
+    if (!p) return this.stand([spot.at[0], -spot.at[1]], null);
+    this.stand([p.at[0], -p.at[1]], Math.atan2(p.at[0] - p.look[0], p.look[1] - p.at[1]));
+  }
+
+  /** Puts the walker on the ground nearest to a place, looking a way (null: along the longest view); on the nearest
+   * street where the map doesn't say, or has nothing near. */
+  private stand(p: Spot, yaw: number | null) {
+    const map = this.walkMap, q = map?.near(this.time, p, 60), w = this.walk;
+    if (!map || !q) {
+      this.startOnStreet([p[0], -p[1]]);
+      // The map is still on its way: there as soon as it comes, unless the walker has gone on.
+      if (!map) {
+        const { x, z } = w.pos;
+        void this.loadWalkMap().then(() => {
+          if (!this.walkMap || this.closed || this.info.view !== 'walk' || w.pos.x !== x || w.pos.z !== z) return;
+          this.stand(p, yaw);
+          this.walk.fly?.from.copy(w.pos);
+        });
+      }
+      return;
+    }
+    w.pos.set(q[0], this.footing(q[0], q[1]), q[1]);
+    this.landed = true;
+    w.yaw = yaw ?? this.longestView(q);
+    w.pitch = -0.04;
+    w.goal = null; w.way = []; w.look = null;
+  }
+
+  /** The height of the ground the map means at a place (scripts/data/city3d/walk.mjs): the highest within a man's height
+   * of the streets, else the lowest above. */
+  private footing(x: number, z: number) {
+    const low = this.groundAt(x, z, this.time, 1.6);
+    if (low !== null) return low;
+    let y = 30, g: number | null = null;
+    for (let k = 0; k < 12; k++) { const at = this.groundAt(x, z, this.time, y); if (at === null) break; g = at; y = at - 0.01; }
+    return g ?? 0;
+  }
+
+  /** The way one sees furthest along the ground from a place. */
+  private longestView(q: Spot) {
+    let best = { m: -1, yaw: 0 };
+    for (let k = 0; k < 16; k++) {
+      const yaw = (k / 8) * Math.PI;
+      let m = 0;
+      while (m < 60 && this.walkMap?.clear(this.time, q, [q[0] - Math.sin(yaw) * (m + 3), q[1] - Math.cos(yaw) * (m + 3)])) m += 3;
+      if (m > best.m) best = { m, yaw };
+    }
+    return best.yaw;
   }
 
   /** Puts the walker on the street nearest to a place (not at its very end), looking along its longer part. */
@@ -782,16 +868,15 @@ export class City3DView {
   /** The time whose walls stand: today's only when it is shown alone. */
   private get time(): 'then' | 'now' { return this.info.epoch === 'now' ? 'now' : 'then'; }
 
-  private async loadWalkMap() {
-    if (this.walkMapAsked) return;
-    this.walkMapAsked = true;
-    try { this.walkMap = WalkMap.read(await loadBin(dataUrl(`${this.folder}walk.bin`))); } catch { /* without it: straight ahead, as far as the first wall */ }
+  private loadWalkMap() {
+    return (this.walkMapAsked ??= loadBin(dataUrl(`${this.folder}walk.bin`)).then((b) => { this.walkMap = WalkMap.read(b); })
+      .catch(() => { /* without it: straight ahead, as far as the first wall */ }));
   }
 
   /** Walks to a place on the ground: round the corners and through the doors where the map knows the way, else straight
    * ahead as far as the first wall. */
   walkTo(x: number, z: number) {
-    const w = this.walk, from: Spot = [w.pos.x, w.pos.z], to = this.walkMap?.near(this.time, [x, z], 2);
+    const w = this.walk, from: Spot = [w.pos.x, w.pos.z], to = this.walkMap?.near(this.time, [x, z], 2, this.walkMap.near(this.time, from, 1.2));
     const way = to ? this.walkMap!.way(this.time, from, [to]) : null;
     w.goal = way ? null : new THREE.Vector3(x, 0, z);
     this.follow(way ?? []);
@@ -1189,6 +1274,9 @@ export class City3DView {
     this.info.labels = n;
   }
 
+  /** Has the camera see one of the two times, and its people. */
+  private seeing(time: number) { this.camera.layers.set(time); this.camera.layers.enable(time + PEOPLE); }
+
   private loop = () => {
     if (this.closed) return;
     this.raf = requestAnimationFrame(this.loop);
@@ -1238,14 +1326,15 @@ export class City3DView {
       r.autoClear = false;
       r.clear();
       r.setScissorTest(true);
-      this.camera.layers.set(THEN);
+      this.shade?.everyone();
+      this.seeing(THEN);
       r.setScissor(0, 0, sx, H); r.setViewport(0, 0, W, H); r.render(this.scene, this.camera);
-      this.camera.layers.set(NOW);
+      this.seeing(NOW);
       r.setScissor(sx, 0, W - sx, H); r.render(this.scene, this.camera);
       r.setScissorTest(false);
       r.autoClear = true;
     } else {
-      this.camera.layers.set(this.info.epoch === 'then' ? THEN : NOW);
+      this.seeing(this.info.epoch === 'then' ? THEN : NOW);
       if (this.shade) this.shade.render(this.meshes);
       else r.render(this.scene, this.camera);
     }

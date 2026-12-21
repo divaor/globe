@@ -10984,6 +10984,32 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await page.waitForFunction(() => document.querySelector('.c3d-out').hidden && !window.atlas.city3d.view.walk.way.length, null, { timeout: 30000 }).catch(() => {});
   const outside = await F(() => document.querySelector('.c3d-out').hidden);
   check(inn && outShown && outside, `Walk: inside a house the way back is offered (${outShown}), and leads to the street (${outside})`);
+  // The people of both times: they come after the town, are drawn near and far, and go about their day.
+  const folk = await F(async () => {
+    const v = window.atlas.city3d.view, nap = (ms) => new Promise((r) => setTimeout(r, ms));
+    for (let i = 0; i < 80 && !(v.folk.then && v.folk.now); i++) await nap(250);
+    const f = v.folk.then; if (!f || !v.folk.now) return null;
+    v.walk.pos.set(2.5, 0.3, 6); await nap(900);
+    const at = f.people.map((w) => [w.x, w.z]), drawn = f.drawn.reduce((a, b) => a + b, 0);
+    await nap(900);
+    return { then: f.people.length, now: v.folk.now.people.length, drawn, moved: f.people.filter((w, i) => Math.hypot(w.x - at[i][0], w.z - at[i][1]) > 0.1).length,
+      doing: [...new Set(f.people.map((w) => w.clip))].length };
+  });
+  check(folk && folk.then > 200 && folk.now > 60 && folk.drawn > 5 && folk.moved > 80 && folk.doing > 4, `the people of AD 79 and today are there and move (${JSON.stringify(folk)})`);
+  // Go to while walking: set down there on foot, though no street leads in; and from low over a place, Walk starts there.
+  const stood = await F(async () => {
+    const v = window.atlas.city3d.view, sel = document.querySelector('.c3d-goto'), nap = (ms) => new Promise((r) => setTimeout(r, ms));
+    const go = async (en) => { sel.value = v.town.spots.find((s) => s.name.en === en).id; sel.dispatchEvent(new Event('change')); await nap(700); return [v.info.view, Math.round(v.walk.pos.x), Math.round(-v.walk.pos.z), +v.camera.position.y.toFixed(1)]; };
+    const seg = async (t) => { [...document.querySelectorAll('.c3d .seg-btn')].find((b) => b.textContent === t).click(); await nap(700); };
+    const isis = await go('Temple of Isis'), arena = await go('Amphitheatre');
+    await seg('Fly');
+    const over = [Math.round(v.controls.target.x), Math.round(-v.controls.target.z)];
+    v.flight = null; v.controls.target.set(-42, 0, 6); v.camera.position.set(-30, 16, 18); v.controls.update();
+    await seg('Walk');
+    return { isis, arena, over, baths: Math.round(Math.hypot(v.walk.pos.x + 42, v.walk.pos.z - 6)) };
+  });
+  check(/^walk,2[0-3],-8[0-3],/.test(stood.isis.join()) && /^walk,597,146,/.test(stood.arena.join()) && /^597,146$/.test(stood.over.join()) && stood.baths < 12,
+    `Go to on foot, and Walk where the camera is: ${JSON.stringify(stood)}`);
   await F(() => window.atlas.shell.back());
   await wait(500);
   const closed = await F(() => ({ open: window.atlas.city3d.isOpen, el: !!document.querySelector('.c3d'), cls: document.documentElement.classList.contains('c3d-open') }));

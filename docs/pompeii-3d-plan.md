@@ -22,8 +22,8 @@ the app before Phase 3.
 | Look 1. The new renderer | three.js's WebGPU renderer with its WebGL 2 fallback, two quality tiers, the light and colour of the look target | On the website; the browser checks still to run | After v0.87.0, no version yet |
 | Look 2. Real materials | Scanned CC0 textures, weathering and wear, the ruins too | On the website (PR #137) | After v0.87.0, no version yet |
 | Look 3. Light and air | Sky light and bounced light, clouds, haze, sunbeams, an eye that adapts indoors | On the website (PR #138); 60 fps on Diego's phone | After v0.87.0, no version yet |
-| Look 4. Trees and the far town | The grown trees near and far, the fields and Vesuvius, small things left out from the air | Built; the phone test is open | After v0.87.0, no version yet |
-| 3. People and their day | Better-looking people (now MakeHuman's CC0 bodies) with daily plans, animals, carts, sound, follow a person | Planned, after Look 4 | |
+| Look 4. Trees and the far town | The grown trees near and far, the fields and Vesuvius, small things left out from the air | On the website (PR #139); 55 to 60 fps on Diego's phone, 24 to 44 in the forum | After v0.87.0, no version yet |
+| 3. People and their day | Better-looking people (now MakeHuman's CC0 bodies) with daily plans, animals, carts, sound, follow a person | In four steps; the first, the people themselves, is built | After v0.87.0, no version yet |
 | 4. Countryside and farming | Vineyards, olive groves, gardens, farm villas, the river port, the farming year | Planned | |
 | 5. Tours and finishing | Guided tours, quizzes, How sure polished, the eruption question | Planned | |
 | 6. The second city | The same tools for a new city and a new style of building | Planned | |
@@ -75,7 +75,8 @@ These principles came with the design and still hold:
   autumn. The Sun is placed by astronomy-engine for that day, with a clock in modern and Roman hours.
 - **The people are built in code.** The design suggested CC0 character packs (Quaternius, KayKit). The figures are
   instead simple shapes made in code, drawn all at once (one instanced mesh per time) and walked by the shader.
-  The photoreal look replaces them with MakeHuman's CC0 bodies (see [Phase 3](#phase-3-people-and-their-day-planned-after-look-4)).
+  Phase 3 replaced them with MakeHuman's CC0 bodies (see [its first step](#step-1-the-people-built)); the simple
+  figures are gone.
 - **The town comes in tiles, each with its own origin** (v0.83.0), so the far side stays steady on a phone's graphics.
 - **The crossroads keeps its own detailed model** inside the town (v0.83.0). Since v0.85.0 the town leaves the
   Stabian Baths, which lie wholly inside the crossroads, to that model, instead of drawing them twice.
@@ -334,7 +335,7 @@ town and about 20 MB to the first view instead of 15. They are not yet checked o
   the two far cascades drew nothing, and on foot the shadows stopped at about 80 m. Each cascade now reaches through
   its whole slice. The three after the first hold still until their slice drifts by a tenth of its width (their maps
   are drawn 20% wider to keep it in them), and are drawn again then, when the hour changes, and every 4, 8 and 16
-  frames for the people's shadows (never two on one frame); the first follows the camera every frame, as before.
+  frames for the people's shadows (never two on one frame; since Phase 3 only the second one, every 4 frames); the first follows the camera every frame, as before.
   Walking 64 frames: the cascades drawn 64, 16, 8 and 4 times (turning as well: 64, 23, 15, 11). On the desktop, all
   four drawn every frame 17 to 20 ms a frame, held 12 to 15 ms; the pictures held and drawn afresh are the same.
 - The same phone with this build (WebGPU over the local network, the readout, 9:45):
@@ -506,7 +507,7 @@ is close, but for the walls above; the phone holds 60 fps.
   worked out inside it (`readWhere` in `surface.ts`).
 - **Closed rooms** were nearly black: the eye now adapts to the room itself, and by up to 3.6 stops instead of 2.8.
 
-### Look 4: Trees and the far town (built, not on the website yet)
+### Look 4: Trees and the far town (on the website)
 
 **What it brings.**
 
@@ -544,8 +545,19 @@ the background: only the comparison counts.)
 - **Building the plants** takes about 0.16 s on that computer, a kind at a time so that a phone doesn't stand still.
 
 **Against "done when":** the rooftops and the aerial view are close to the look target (its roofs are a deeper orange),
-and the land goes beyond it (the target's plain is plain grass). Diego's phone has not been tried with it yet: the frame rate, memory and heat over the
-whole town are open.
+and the land goes beyond it (the target's plain is plain grass).
+
+**Diego's phone test** (2026-12-21, the full tier on WebGPU): "It's working great". 55 to 60 fps nearly everywhere; the
+forum is the slowest place, 24 to 44 fps while walking, with single frames of over 100 ms. He asked for one addition:
+
+- **Go to and Walk start where you are.** Go to, while walking, now puts you on foot at the place; pressing Walk from the
+  air puts you on the ground nearest the middle of the view, not back at the crossroads. Fourteen places have a spot
+  picked by hand (`stands` in `cities.ts`: before the temple, in the arena, in the baths' court); everywhere else the
+  walking map finds the nearest free ground. For that `walk.mjs` also maps walled-in open ground which no street leads to,
+  such as the amphitheatre's arena, in the same file (`walk.bin`, version 2). Back in the air, the view rises over where
+  you walked to.
+- **Roofs from below.** Standing in the roofed rooms showed the sky through the roof: tiles were drawn from above only.
+  They now have boards on rafters underneath.
 
 ## Limits and where they stand
 
@@ -690,18 +702,70 @@ the Large Palaestra are also in detail.
 **Still to check.** Diego's phone checks for v0.84.0 (walk the forum and the street level) and v0.85.0 (walk into
 the House of the Faun, see the Stabian pool) are open on the tracker.
 
-## Phase 3: People and their day (planned, after Look 4)
+## Phase 3: People and their day (in four steps)
 
-**What it covers.**
+**What it covers, step by step.**
 
-- **Better-looking people**, the main point of Diego's Phase 0 feedback. With the photoreal look they are the look
-  target's (`people.py`): MakeHuman's CC0 bodies dressed by rule in tunics, the stola and palla, and the toga. In the
-  app they need levels of detail (whole near the camera, simplified further off, cards far away) and their
-  animation, baked into textures or skinned.
+| Step | What | Status |
+|---|---|---|
+| 1. The people | MakeHuman's CC0 bodies in clothes that hang like cloth, walking, standing, talking and working like people | Built |
+| 2. Their day | Where each one goes by the hour; shops that open and close; empty streets at night; children at play | Planned |
+| 3. Animals and carts | Donkeys at the mills, mules, dogs; carts in the ruts | Planned |
+| 4. Sound, and following someone | The street, the market, the fountains; a day with a baker, a fuller, a girl fetching water, a candidate | Planned; needs Diego's answers to questions 2 to 4 below |
+
+### Step 1: The people (built)
+
+**What it brings.** Diego's first remark about the 3D city was that "the people could look much better".
+
+- **Sixteen kinds of people**, ten for AD 79 (a worker, a porter, a citizen, an old man, a man in the toga, a boy, a
+  woman, a married woman in the stola, a woman with her mantle over her head, a girl) and six visitors of today. Bodies,
+  faces and skins are MakeHuman's (CC0), shaped by age and build. Nobody is anyone real.
+- **Clothes that hang.** `townsfolk.py` cuts and sews them as the real ones were and lets them fall by Blender's cloth
+  simulation: a tunic is two rectangles sewn at the shoulders and sides, belted and pulled up a little over the belt; the
+  mantle is one long piece laid over the head; the toga goes round the body and over the left shoulder with its rolled
+  fold.
+- **Each one different:** four skins under five tones, hair, cloth and dyes picked for each person, so one body stands
+  for many. Undyed wool above all, then red, ochre, blue-green and purple-grey; narrow stripes down some tunics; borders on
+  mantles.
+- **They move like people.** `gait.ts` works out seven movements (walking, standing, looking, talking, listening, serving
+  at a counter, taking a picture) from the turns of 22 bones, for each body's own proportions, with the old man's stoop
+  and the short steps of a long gown. Feet stay put on the ground, and they step down from the pavement into the street.
+- **What they do:** they walk the pavements, stop to look into shops, meet and talk; shopkeepers work at their counters;
+  the forum, empty until now, has people crossing it and standing in groups. Today's visitors go round behind a guide,
+  listen when the group stops, and take pictures.
+- **Three versions of each** (`folk.ts`): within 7.5 m about 6,200 to 7,700 triangles with the drawn skin and the
+  cloth's weave; to 24 m about 1,200 to 1,500; to 170 m, 220 to 345. The light tier changes over at 60% of those
+  distances.
+
+**Decided along the way.**
+
+- **No animations downloaded** (question 20): the turns of the hip, knee and ankle through a step are well known from gait
+  studies, and written as curves they fit every body.
+- **The movements are kept in one picture** which the graphics card reads by itself, so hundreds of people cost the
+  processor almost nothing.
+- **A cloth's stripes, borders and sleeves are drawn by the shader** from where a point is on the flat cloth, not by the
+  mesh, whose triangles would make their edges ragged.
+
+**Measured** (desktop, full tier, WebGPU; 303 people in AD 79 and 111 visitors today):
+
+- The files are 2.1 MB in all, loaded after the town.
+- In the forum, with some 70 people in view, a frame takes about 520 drawing calls and 2.3 million triangles, against 475
+  and 2.2 million with nobody drawn; at the crossroads about 690 against 630. The time for a frame, 11 to 16 ms, differs
+  less between the two than between two tries.
+- **People are left out of the far shadows** (`shade.ts`): in the two far cascades a person is a texel or two, yet the
+  whole town was drawn into them again every 8 and 16 frames for the people's sake. That made the drawing calls 620 to
+  650 in the forum, and some frames long ones.
+- Not yet measured on a phone, where the forum was the slowest place before.
+
+**Still short:** in Compare, today's half is drawn with AD 79's shadows, the buildings' and now the people's (older than
+this step: three draws the shadows once a frame); the hair is one solid shape; the hem of a long gown follows the legs
+rather than swinging; people can walk through one another and through goods on the pavement.
+
+### Steps 2 to 4 (planned)
+
 - **Daily plans:** people go from home to work, the market and, in the afternoon, the baths; shops open and close
   with the time slider, and the streets empty at night.
-- **Clothing by role**, built on what exists (tunics, the stola with a mantle, the white toga, workers' short tunics,
-  children): married women's stola and palla draped properly, enslaved people, children at play.
+- **Children at play**, and enslaved people shown as what they were (question 4 below).
 - **Animals:** donkeys turning the bakery mills, mules, dogs.
 - **Carts** on the stepping stones and in the ruts.
 - **Background sound:** the street, the market, the fountains.
@@ -712,14 +776,13 @@ the House of the Faun, see the Stabian pool) are open on the tracker.
 
 **Open questions.**
 
-1. **How to make the people look better:** answered by the photoreal look: MakeHuman's CC0 bodies, as in the look
-   target. Still open: where their animations come from (question 20), and their download size, to be measured.
+1. **How to make the people look better:** answered, by step 1.
 2. **Sound:** where would CC0 sounds come from, how much would they add to the download, and should they be on or
    off by default?
 3. **The people to follow:** should they be invented but typical, or tied to real people the town records, such as
    the candidates in the painted election notices?
 4. **How to show enslaved people,** about a third of the town, truthfully and with respect.
-5. **One release or two:** for example the crowd's day first, then follow-a-person.
+5. **One release or two:** answered: four steps, each on the website when it is ready.
 
 ## Phase 4: Countryside and farming (planned)
 
@@ -815,7 +878,7 @@ the House of the Faun, see the Stabian pool) are open on the tracker.
 
 | # | Question | Phase |
 |---|---|---|
-| 1 | Better people: answered, MakeHuman's CC0 bodies from the look target (their animation is question 20) | 3 |
+| 1 | Better people: answered, MakeHuman's CC0 bodies (Phase 3, step 1) | 3 |
 | 2 | Sound: which sources, how big, on or off by default? | 3 |
 | 3 | People to follow: invented but typical, or real people the town records? | 3 |
 | 4 | How to show enslaved people truthfully and with respect | 3 |
@@ -834,7 +897,7 @@ the House of the Faun, see the Stabian pool) are open on the tracker.
 | 17 | Download Khronos's KTX-Software (Apache 2.0) to compress the textures? Answered: no, ordinary JPEG pictures do (see Look 2) | Look 2 |
 | 18 | If the new renderer's WebGL 2 path is too slow on phones, keep today's renderer for the light tier? Answered: it isn't, on Diego's phone (60 fps; see Look 1), so both tiers use the new renderer; a mid-range phone is checked in Look 4 | Look 1 |
 | 19 | The generated files in git: each rebuild of the town adds about 20 MB to the repository's history (257 MB now). Keep them in git, move them to Git LFS, or build them during deployment? Look 2 didn't need a rebuild and adds 10 MB of pictures; nor did Look 3, whose light is in files of its own (11 MB, again at each change of the meshes); still open for the next rebuild | Look 4 |
-| 20 | Where the people's animations come from: a CC0 set (such as Quaternius's), or posed in Blender on MakeHuman's game rig? | 3 |
+| 20 | Where the people's animations come from: a CC0 set (such as Quaternius's), or posed in Blender on MakeHuman's game rig? Answered: neither; `gait.ts` works them out in the app from how the joints turn through a step, so there is nothing to download and every body walks in its own proportions | 3 |
 | 21 | Phones that keep up with the full tier (a flagship holds about 60 fps walking since the ray fix): give it to them, or keep every phone on the light tier? Answered: chosen by each device's measured frame times (`TierWatch`, see Look 1) | Look 1 |
 
 ## Where the code lives
@@ -851,7 +914,8 @@ the House of the Faun, see the Stabian pool) are open on the tracker.
 | `scripts/data/city3d/pompeii/osm-crossroads.json`, `osm-city.json` | The kept OpenStreetMap extracts |
 | `public/data/city3d/pompeii/` | The built plans (`crossroads.json`, `city.json`) and meshes (`crossroads.bin`, `city.bin`, `city-in.bin`) |
 | `src/city3d/viewer.ts` | The viewer: loading, Fly and Walk, Compare, How sure, cards, labels, Go to |
-| `src/city3d/people.ts` | The people |
+| `src/city3d/people.ts`, `folk.ts`, `folk-look.ts`, `gait.ts` | The people: where they go and what they wear; who is drawn, near to far; how they are drawn; how they move |
+| `scripts/data/city3d/townsfolk.py`, `public/data/city3d/people/` | The script that dresses the people in Blender (cloth simulation) and packs them for the app, and its files |
 | `src/city3d/surface.ts`, `colours.ts`, `scans.ts`, `scans.json` | The surfaces: the scans with their wear and weather, the paint, the pictures' loading, the list of layers |
 | `scripts/data/city3d/textures.mjs`, `public/data/city3d/scans/` | The script that makes the scanned surfaces' pictures, and the pictures |
 | `scripts/data/city3d/walk.mjs`, `src/city3d/walkmap.ts` | Where one can walk, worked out from the meshes (after the two builds), and the app's search for the way; its file is `walk.bin` |

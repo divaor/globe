@@ -7,7 +7,7 @@
 import * as THREE from 'three';
 import { IrradianceNode, MeshStandardNodeMaterial } from 'three/webgpu';
 import type { Node } from 'three/webgpu';
-import { attribute, cameraPosition, clamp, dot, float, int, mix, normalWorldGeometry, positionWorld, pow, select, uniform, uv, varying, vec3 } from 'three/tsl';
+import { attribute, cameraPosition, clamp, dot, float, fract, frontFacing, int, mix, normalWorldGeometry, positionWorld, pow, select, smoothstep, uniform, uv, varying, vec3 } from 'three/tsl';
 import { COLOURS } from './colours';
 import type { Scans } from './scans';
 import { roofNormal, surface } from './surface';
@@ -69,11 +69,19 @@ export function lightUp(m: MeshStandardNodeMaterial, share: Node<'float'>, bounc
  * without it now one was in front and now the other, and the place flickered as the camera flew over. */
 const ON_TOP: Partial<Record<(typeof MATS)[number], number>> = { sidewalk: 1, garden: 2, sand: 2, slabs: 3, marble: 4, stone: 5, water: 6 };
 
+/** A roof from below, where a house has no ceiling of its own (the crossroads', and under any eaves): boards on rafters
+ * half a metre apart, laid down the slope. */
+const underRoof = () => {
+  const across = positionWorld.z.mul(roofNormal.x).sub(positionWorld.x.mul(roofNormal.z)).div(roofNormal.xz.length().max(0.05));
+  const at = fract(across.div(0.5)), rafter = smoothstep(0.1, 0.13, at).mul(smoothstep(0.34, 0.31, at)), board = fract(across.div(0.25)).sub(0.5).abs();
+  return mix(vec3(0.1, 0.062, 0.036), vec3(0.2, 0.125, 0.07), rafter).mul(smoothstep(0.5, 0.46, board).mul(0.4).add(0.6)) as unknown as Node<'vec3'>;
+};
+
 /** The material for one of the plan's materials in one layer ('then', 'now' or 'both') as it is lit at one time: its
  * paint (colours.ts) on its scanned surface (surface.ts), physically shaded. How sure's colours are drawn matt. */
 export function cityNodeMaterial(mat: string, layer: string, time: Time, scans: Scans, town: TownLight): MeshStandardNodeMaterial {
   const n = Math.max(0, MATS.indexOf(mat as (typeof MATS)[number]));
-  const m = new MeshStandardNodeMaterial({ color: 0xffffff, side: mat === 'jar' || mat === 'water' || mat === 'cloth' ? THREE.DoubleSide : THREE.FrontSide });
+  const m = new MeshStandardNodeMaterial({ color: 0xffffff, side: mat === 'jar' || mat === 'water' || mat === 'cloth' || mat === 'roof' ? THREE.DoubleSide : THREE.FrontSide });
   // Surfaces cast shadows by their backs only, which leaves a slit of sunlight along the tops of the walls indoors;
   // the tiles above, casting by both, close it.
   if (mat === 'roof') m.shadowSide = THREE.DoubleSide;
@@ -83,11 +91,13 @@ export function cityNodeMaterial(mat: string, layer: string, time: Time, scans: 
   // In linear light: the rules end with their own srgb().
   const paint = f(attribute('ext', 'vec4'), uv().div(64), positionWorld, mat === 'roof' ? roofNormal : normalWorldGeometry.normalize(), cameraPosition) as Node<'vec3'>;
   const s = surface(mat, layer, paint, float(ROUGH[mat as (typeof MATS)[number]] ?? 0.85), scans);
-  const colour = s.colour.toVar() as unknown as Node<'vec3'>;
+  const colour = (mat === 'roof' ? select(frontFacing, s.colour, underRoof()) : s.colour).toVar() as unknown as Node<'vec3'>;
   m.colorNode = sureMix(colour, attribute<'vec4'>('ext', 'vec4').z);
   m.roughnessNode = mix(s.rough, float(1), sureNode);
   if (s.normal) m.normalNode = s.normal;
   m.metalnessNode = float(mat === 'bronze' ? 1 : 0).mul(float(1).sub(sureNode));
-  lightUp(m, town.onMap(mat) ? town.groundSky(time) : town.vertexSky(varying(attribute<'vec4'>('light', 'vec4').w)), town.bounced(time, !SMALL.has(mat)));
+  const sky = town.onMap(mat) ? town.groundSky(time) : town.vertexSky(varying(attribute<'vec4'>('light', 'vec4').w));
+  // The tiles see the sky; the boards under them, only what comes in below.
+  lightUp(m, mat === 'roof' ? select(frontFacing, sky, sky.mul(0.12)) as unknown as Node<'float'> : sky, town.bounced(time, !SMALL.has(mat)));
   return m;
 }
