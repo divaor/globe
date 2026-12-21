@@ -16,7 +16,7 @@
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { gzipSync } from 'node:zlib';
 import { union, diff, inter, square, bufferLine, grow, mpArea, inMP, inPoly, segDist, edges, SegIndex, clipLine, len, rng, hash, noise1, natatio } from '../geom.mjs';
-import { Meshes, wall, roof, roofField, floor, rim, box, lathe, quad, stone, beam, drum, pack } from '../mesh.mjs';
+import { Meshes, wall, halfTurn, roof, roofField, floor, rim, box, lathe, quad, stone, beam, drum, pack } from '../mesh.mjs';
 import { frontFrame, fillOpenings, eaves, balcony as drawBalcony, notice } from '../facade.mjs';
 
 const SRC = 'scripts/data/city3d/pompeii';
@@ -287,6 +287,9 @@ const wallTop = (a, b) => (s) => {
 // OpenStreetMap's walls.
 for (const w of osmWalls) {
   let u0 = hash(w.seed, 3) * 30;
+  // The bends (v0.87.1): the next piece each way long enough to be drawn.
+  const P = w.pts, dirs = P.slice(1).map((q, i) => { const l = Math.hypot(q[0] - P[i][0], q[1] - P[i][1]); return l < 0.05 ? null : [(q[0] - P[i][0]) / l, (q[1] - P[i][1]) / l]; });
+  const round = Math.hypot(P[0][0] - P.at(-1)[0], P[0][1] - P.at(-1)[1]) < 0.01 ? dirs.filter(Boolean) : [];
   for (let i = 1; i < w.pts.length; i++) {
     const a = w.pts[i - 1], b = w.pts[i];
     const L = Math.hypot(b[0] - a[0], b[1] - a[1]);
@@ -300,10 +303,12 @@ for (const w of osmWalls) {
       const leftOut = !inMP([m[0] + n[0] * 0.6, m[1] + n[1] * 0.6], blocks);
       mats = leftOut ? ['plaster-out', 'plaster-in'] : ['plaster-in', 'plaster-out']; faces = leftOut ? [0, 1] : [1, 0];
     }
+    const D0 = dirs[i - 1], before = dirs.slice(0, i - 1).filter(Boolean).at(-1) ?? round.at(-1), after = dirs.slice(i).find(Boolean) ?? round[0];
+    const mitre = D0 ? [before ? halfTurn(before, D0) : 0, after ? halfTurn(D0, after) : 0, 0] : undefined;
     const surv = survives(w.seed + i, front);
     const sv = (s) => surv(u0 + s);
-    wall(M, a, b, { t: 0.45, base: FLOOR, top: wallTop(a, b), survive: sv, certLow: SURE.survives, certHigh: SURE.similar, mats, faces, seed: w.seed, layer: 'then', u0, tuck: 0.03 });
-    wall(M, a, b, { t: 0.45, base: FLOOR, top: sv, cert: SURE.survives, mats: ['ruin', 'ruin'], faces: [1, 1], seed: w.seed, layer: 'now', u0, aux: front ? 1 : 0 });
+    wall(M, a, b, { t: 0.45, base: FLOOR, top: wallTop(a, b), survive: sv, certLow: SURE.survives, certHigh: SURE.similar, mats, faces, seed: w.seed, layer: 'then', u0, tuck: 0.03, mitre });
+    wall(M, a, b, { t: 0.45, base: FLOOR, top: sv, cert: SURE.survives, mats: ['ruin', 'ruin'], faces: [1, 1], seed: w.seed, layer: 'now', u0, aux: front ? 1 : 0, mitre });
     u0 += L;
   }
 }
@@ -411,6 +416,7 @@ for (const g of genWalls) {
 // Walls under the roofs' edges inside the blocks: where the two-storey fronts meet lower roofs, around gardens, and
 // along the edge of the model.
 const roofEdgeWalls = (z, eaveKey) => {
+  const drawn = []; // first which of them stand, then each with its bends to the next (v0.87.1)
   for (const [a, b] of edges(z)) {
     const L = Math.hypot(b[0] - a[0], b[1] - a[1]);
     if (L < 0.3) continue;
@@ -427,8 +433,13 @@ const roofEdgeWalls = (z, eaveKey) => {
     if (hOut !== null && hOut >= EAVE[eaveKey] - 0.01) continue;
     const off = zin === pIn ? 0.2 : -0.2;
     const aa = [a[0] + n[0] * off, a[1] + n[1] * off], bb = [b[0] + n[0] * off, b[1] + n[1] * off];
-    const seed = Math.floor(hash(m[0], m[1]) * 255);
-    wall(M, aa, bb, { t: 0.4, base: FLOOR, top: wallTop(aa, bb), mats: ['plaster-in', 'plaster-in'], faces: [1, 1], seed, layer: 'then', cert: SURE.imagined, caps: false });
+    drawn.push({ a, b, d, aa, bb, off, seed: Math.floor(hash(m[0], m[1]) * 255) });
+  }
+  const at = (p) => `${p[0].toFixed(3)},${p[1].toFixed(3)}`, from = new Map(drawn.map((w) => [at(w.a), w])), to = new Map(drawn.map((w) => [at(w.b), w]));
+  for (const w of drawn) {
+    const p = to.get(at(w.a)), q = from.get(at(w.b));
+    const mitre = [p && p.off === w.off ? halfTurn(p.d, w.d) : 0, q && q.off === w.off ? halfTurn(w.d, q.d) : 0, w.off];
+    wall(M, w.aa, w.bb, { t: 0.4, base: FLOOR, top: wallTop(w.aa, w.bb), mats: ['plaster-in', 'plaster-in'], faces: [1, 1], seed: w.seed, layer: 'then', cert: SURE.imagined, caps: false, mitre });
   }
 };
 for (const F of fields) roofEdgeWalls(F.z, F.k);

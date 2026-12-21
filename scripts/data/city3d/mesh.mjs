@@ -61,6 +61,9 @@ export function tri(M, mat, layer, P, n, uvs, e, ns) {
   if (!flip) b.idx.push(i[0], i[1], i[2]); else b.idx.push(i[0], i[2], i[1]);
 }
 
+/** How two pieces of a wall meet where it bends, for wall()'s mitre: the tangent of half the turn from direction d to
+ * direction e, to the left positive (v0.87.1). */
+export const halfTurn = (d, e) => Math.max(-2, Math.min(2, (d[0] * e[1] - d[1] * e[0]) / Math.max(1e-6, 1 + d[0] * e[0] + d[1] * e[1])));
 /**
  * A wall from plan point a to b. o: {t thickness, base, top(s) its height at s metres from a, openings [{t0, t1, sill,
  * head}], survive(s) the height that survives today (splits the faces: below it 'certLow', above 'certHigh'), mats
@@ -72,6 +75,11 @@ export function wall(M, a, b, o) {
   const d = [(b[0] - a[0]) / L, (b[1] - a[1]) / L], n = [-d[1], d[0]];
   const t2 = (o.t ?? 0.45) / 2, base = o.base ?? 0.3, layer = o.layer ?? 'then', u0 = o.u0 ?? 0;
   const at = (s, side) => [a[0] + d[0] * s + n[0] * t2 * side, a[1] + d[1] * s + n[1] * t2 * side];
+  // How far a face reaches past the wall's end k, or stops short of it (negative). mitre: [halfTurn at the start, at the
+  // end, how far left of the bending line this wall's middle runs]: cut square, two pieces of a wall left an open wedge
+  // on the outside of every bend, and the sun shone through it (v0.87.1). trim: metres, per face, for level tops: an
+  // inner face as long as the outer one ends on the next wall's outer face, a hairline up the corner (v0.87.1).
+  const reach = (side, k) => -((o.mitre?.[2] ?? 0) + side * t2) * (o.mitre?.[k] ?? 0) - (o.trim?.[side > 0 ? 0 : 1] ?? 0);
   const ops = (o.openings ?? []).filter((q) => q.t1 > q.t0 + 0.05).sort((p, q) => p.t0 - q.t0);
   const br = new Set([0, L]);
   // Cut every metre (or every `step` metres): the surviving height changes along a wall, and so does the light.
@@ -93,6 +101,10 @@ export function wall(M, a, b, o) {
   };
   // Both faces, or only the left (one: 0) or the right (one: 1) one when the other is never seen (v0.83.0).
   const sides = [[1, 0], [-1, 1]].filter(([, si]) => o.one === undefined || o.one === si);
+  const span = (side, k) => {
+    const r0 = reach(side, 0), r1 = reach(side, 1);
+    return [k === 1 && r0 > 0 ? -r0 : Math.max(S[k - 1], -r0), k === S.length - 1 && r1 > 0 ? L + r1 : Math.min(S[k], L + r1)];
+  };
   for (let k = 1; k < S.length; k++) {
     const s0 = S[k - 1], s1 = S[k];
     if (s1 - s0 < 1e-4) continue;
@@ -109,9 +121,7 @@ export function wall(M, a, b, o) {
     if (T[0] > cur + 0.01 || T[1] > cur + 0.01) ranges.push([[cur, cur], [Math.max(cur, T[0]), Math.max(cur, T[1])]]);
     const op = cov.length ? { head: cur } : null;
     for (const [lo, hi] of ranges) for (const [l0, l1, h0, h1, cert] of certOf(lo, hi, m)) for (const [side, si] of sides) {
-      // A face that stops short of the wall's ends (trim, metres, per face; for level tops): an inner face as long as
-      // the outer one ends on the next wall's outer face, a hairline up the corner (v0.87.1).
-      const tr = o.trim?.[si] ?? 0, s0 = Math.max(S[k - 1], tr), s1 = Math.min(S[k], L - tr);
+      const [s0, s1] = span(side, k);
       if (s1 - s0 < 1e-4) continue;
       const p0 = at(s0, side), p1 = at(s1, side);
       quad(M, o.mats[si], layer, [[...p0, l0], [...p1, l1], [...p1, h1], [...p0, h0]], [n[0] * side, n[1] * side, 0],
@@ -120,7 +130,8 @@ export function wall(M, a, b, o) {
     // The top of the wall, where the wall reaches up to it (none when a roof hides it: noTop).
     if (!o.noTop && !o.facesOnly && (!op || T[0] > op.head + 0.01)) {
       const tc = o.survive ? (o.certHigh ?? 2) : (o.cert ?? 2);
-      quad(M, o.mats[0], layer, [[...at(s0, 1), T[0]], [...at(s1, 1), T[1]], [...at(s1, -1), T[1]], [...at(s0, -1), T[0]]], [0, 0, 1],
+      const [l0, l1] = o.mitre ? span(1, k) : [s0, s1], [r0, r1] = o.mitre ? span(-1, k) : [s0, s1];
+      if (l1 > l0 && r1 > r0) quad(M, o.mats[0], layer, [[...at(l0, 1), T[0]], [...at(l1, 1), T[1]], [...at(r1, -1), T[1]], [...at(r0, -1), T[0]]], [0, 0, 1],
         [[u0 + s0, 0], [u0 + s1, 0], [u0 + s1, t2 * 2], [u0 + s0, t2 * 2]], [o.seed ?? 0, 2, tc, o.aux ?? 0]);
     }
   }
