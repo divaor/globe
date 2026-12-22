@@ -173,6 +173,11 @@ export class City3DView {
   shade: Shade | null = null;
   readonly scene = new THREE.Scene();
   readonly camera = new THREE.PerspectiveCamera(55, 1, 0.3, 45000);
+  /** Compare's second half is drawn through a copy of the camera: three draws a shadow at most once a frame for each
+   * camera, and each half needs its own time's. */
+  private readonly camera2 = new THREE.PerspectiveCamera();
+  /** The time whose shadows the shadow maps hold (one set serves both): a view of the other has them drawn again. */
+  private shadowsOf = THEN;
   private controls: MapControls | null = null;
   private sunLight = new THREE.DirectionalLight(0xffffff, 2.4);
   private sky: { update: (sunDir: THREE.Vector3, alt: number) => void; mesh: THREE.Mesh } | null = null;
@@ -1275,7 +1280,7 @@ export class City3DView {
   }
 
   /** Has the camera see one of the two times, and its people. */
-  private seeing(time: number) { this.camera.layers.set(time); this.camera.layers.enable(time + PEOPLE); }
+  private seeing(time: number, cam = this.camera) { cam.layers.set(time); cam.layers.enable(time + PEOPLE); }
 
   private loop = () => {
     if (this.closed) return;
@@ -1320,21 +1325,35 @@ export class City3DView {
     }
     const r = this.renderer;
     const W = this.el.clientWidth, H = this.el.clientHeight;
+    const shadowsFor = (time: number) => {
+      if (time === this.shadowsOf) return;
+      this.shadowsOf = time;
+      if (this.shade) this.shade.again();
+      else this.sunLight.shadow.needsUpdate = true;
+    };
     if (this.info.epoch === 'compare') {
       const sx = Math.round(W * this.info.split);
       // Cleared once for both halves: on WebGPU the renderer clears the whole picture, not the scissor's part.
       r.autoClear = false;
       r.clear();
       r.setScissorTest(true);
-      this.shade?.everyone();
-      this.seeing(THEN);
-      r.setScissor(0, 0, sx, H); r.setViewport(0, 0, W, H); r.render(this.scene, this.camera);
-      this.seeing(NOW);
-      r.setScissor(sx, 0, W - sx, H); r.render(this.scene, this.camera);
+      r.setViewport(0, 0, W, H);
+      // First the half whose time's shadows the maps hold, then the other's, with them drawn again: once a frame.
+      const first = this.shadowsOf, second = first === THEN ? NOW : THEN;
+      for (const [cam, time] of [[this.camera, first], [this.camera2.copy(this.camera, false), second]] as const) {
+        this.seeing(time, cam);
+        shadowsFor(time);
+        this.shade?.see(cam.layers.mask);
+        if (time === THEN) r.setScissor(0, 0, sx, H);
+        else r.setScissor(sx, 0, W - sx, H);
+        r.render(this.scene, cam);
+      }
       r.setScissorTest(false);
       r.autoClear = true;
     } else {
-      this.seeing(this.info.epoch === 'then' ? THEN : NOW);
+      const time = this.info.epoch === 'then' ? THEN : NOW;
+      this.seeing(time);
+      shadowsFor(time);
       if (this.shade) this.shade.render(this.meshes);
       else r.render(this.scene, this.camera);
     }
