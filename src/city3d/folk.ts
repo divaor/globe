@@ -33,18 +33,18 @@ const MANNER: Record<string, Manner> = {
 };
 const PLAIN: Manner = { stride: 0.95, arms: 0.9, stoop: 1 };
 
-/** The people of one kind in one version. */
-class Few {
+/** The people of one kind in one version (and the animals, beasts.ts); `each`: what comes with every one, in fours. */
+export class Few {
   readonly mesh: THREE.Mesh;
   private readonly g = new THREE.InstancedBufferGeometry();
   readonly each: THREE.InstancedInterleavedBuffer;
   n = 0;
-  constructor(from: THREE.BufferGeometry, material: THREE.Material, readonly room: number, layer: number) {
+  constructor(from: THREE.BufferGeometry, material: THREE.Material, readonly room: number, layer: number, each: readonly string[] = EACH) {
     for (const a of Object.keys(from.attributes)) this.g.setAttribute(a, from.getAttribute(a));
     this.g.setIndex(from.index);
-    this.each = new THREE.InstancedInterleavedBuffer(new Float32Array(room * FLOATS), FLOATS);
+    this.each = new THREE.InstancedInterleavedBuffer(new Float32Array(room * each.length * 4), each.length * 4);
     this.each.setUsage(THREE.DynamicDrawUsage);
-    EACH.forEach((name, i) => this.g.setAttribute(name, new THREE.InterleavedBufferAttribute(this.each, 4, i * 4)));
+    each.forEach((name, i) => this.g.setAttribute(name, new THREE.InterleavedBufferAttribute(this.each, 4, i * 4)));
     this.g.instanceCount = 0;
     this.mesh = new THREE.Mesh(this.g, material);
     this.mesh.frustumCulled = false;
@@ -58,7 +58,7 @@ class Few {
     this.mesh.visible = this.n > 0;
     if (!this.n) return;
     this.each.clearUpdateRanges();
-    this.each.addUpdateRange(0, this.n * FLOATS);
+    this.each.addUpdateRange(0, this.n * this.each.stride);
     this.each.needsUpdate = true;
   }
 }
@@ -141,12 +141,12 @@ export class Folk {
     if (w.clip === clip) return;
     w.was = w.clip; w.wasAt = w.at; w.fade = 1;
     w.clip = clip;
-    if (clip === 'walk' || clip === 'run') w.at = 0.12; // a foot already under them
+    if (clip === 'walk' || clip === 'run' || clip === 'push') w.at = 0.12; // a foot already under them
   }
 
   /** Someone's movement goes on: `speed` (m/s) for a walk or a run, whose steps go with the ground covered. */
   go(w: Who, dt: number, speed: number) {
-    w.at += w.clip === 'walk' || w.clip === 'run' ? (speed * dt) / ((w.clip === 'walk' ? this.strides : this.bounds)[w.kind] * w.scale) : dt / CLIPS[w.clip].seconds;
+    w.at += w.clip === 'walk' || w.clip === 'run' || w.clip === 'push' ? (speed * dt) / ((w.clip === 'run' ? this.bounds[w.kind] : this.strides[w.kind] * (w.clip === 'push' ? 0.74 : 1)) * w.scale) : dt / CLIPS[w.clip].seconds;
     if (w.fade > 0) w.fade = Math.max(0, w.fade - dt / 0.45);
   }
 

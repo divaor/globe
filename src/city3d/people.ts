@@ -2,6 +2,7 @@
 // small groups behind a guide and on their own, while the site is open. Who they are, what they wear and how they move are
 // folk.ts, wear.ts and gait.ts (Phase 3; simple figures from v0.82.0 to v0.87.0); this file brings them in and says where
 // today's go.
+import { addAnimals } from './animals';
 import { townOf79, townsDay } from './crowd';
 import { SPEED } from './day';
 import { Folk, type Look, type Who } from './folk';
@@ -45,7 +46,12 @@ export async function addPeople(view: City3DView) {
     if (view.closed) return;
     if (of === 'now') { settle(folk, visitors(view, folk, rng(1979)), of); return; }
     const day = (view.day = await townsDay(view));
-    if (!view.closed) settle(folk, townOf79(view, folk, day), of);
+    if (view.closed) return;
+    // The animals, when they are here, before the people: a leader's place is then this frame's own.
+    let beasts: ((dt: number) => void) | null = null;
+    const crowd = townOf79(view, folk, day);
+    settle(folk, (dt) => { beasts?.(dt); crowd(dt); }, of);
+    addAnimals(view, folk, day).then((f) => { beasts = f; }, (e) => console.warn('no animals:', e));
   };
   // Those of the time on show, then the others.
   const first = view.info.epoch === 'now' ? 'now' : 'then';

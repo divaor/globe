@@ -17,8 +17,8 @@
 //   the amphitheatre, the half-circle of the theatre), placed on OpenStreetMap's outlines.
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { gzipSync } from 'node:zlib';
-import { union, diff, inter, square, bufferLine, grow, mpArea, ringArea, inMP, inPoly, inRing, segDist, edges, SegIndex, clipLine, len, rng, hash, noise1 } from '../geom.mjs';
-import { Meshes, wall, roof, roofField, floor, rim, box, lathe, quad, tri, pack } from '../mesh.mjs';
+import { union, diff, inter, square, bufferLine, grow, mpArea, ringArea, inMP, inPoly, inRing, segDist, edges, SegIndex, clipLine, len, rng, hash, noise1, onward } from '../geom.mjs';
+import { MILL, Meshes, wall, roof, roofField, floor, rim, box, lathe, quad, tri, pack } from '../mesh.mjs';
 import { frontFrame, fillOpenings, eaves, balcony as drawBalcony, notice } from '../facade.mjs';
 import { hoursOf } from '../hours.mjs';
 
@@ -898,6 +898,8 @@ for (const j of junctions) {
 const streetOf = (p) => { const k = sIdx.near(p, 14); return k ? SS[k.i].st : null; };
 const SHOPS = new Set(['shop', 'bar', 'bakery', 'fullery']);
 const FR = { units: 0, shops: 0, shut: 0, noRoom: 0, shrines: 0, doors: 0, open: 0, windows: 0, balconies: 0, notices: 0, benches: 0, frames: 0, counters: 0, ovens: 0, amphorae: 0 };
+const millsOut = []; // the mills with room for a beast to walk round them (src/city3d/animals.ts)
+const ringsOut = [], roomsSoFar = []; // the rings beasts walk in; every shop's room, to keep the two apart
 const shopsOut = []; // where people stop: in front of an open shop (for people.ts)
 const doorsOut = []; // the street doors people come and go by
 const shrinesOut = []; // the street shrines, for their cards
@@ -966,7 +968,9 @@ function frontage(lot, kind, a, b, L, d, n, leftIn, mats, faces, e, ends) {
       const blk = lot.block.mp;
       const depth = [use === 'bakery' ? 7.5 : 5.2, 4.4, 3.6, 2.8, 2.2].find((dd) => inMP(P(c, -dd - 0.5), lot.mp) && inMP(P(s0 + 0.35, -dd - 0.4), blk) && inMP(P(s1 - 0.35, -dd - 0.4), blk));
       if (depth == null && !inMP(P(c, -2.8), lot.mp)) { ops.pop(); FR.shops--; FR.noRoom++; continue; }
-      if (depth == null || rand() < 0.12) { q.shut = true; FR.shut++; continue; }
+      // (A corner house's other shop, whose room would lie across the ring of a mill, stays shut.)
+      const over = depth != null && ringsOut.some((ring) => ring.some((p) => inPoly(p, [[P(s0, 0), P(s1, 0), P(s1, -T - depth), P(s0, -T - depth), P(s0, 0)]])));
+      if (depth == null || rand() < 0.12 || over) { q.shut = true; FR.shut++; continue; }
       rooms.push({ s0: s0 + 0.2, s1: s1 - 0.2, depth, q, use });
     } else if (use === 'door' || use === 'door2') {
       const dw = dHere !== undefined ? 1.5 : use === 'door2' ? 1.1 : big ? 2.1 : 1.5, head = use === 'door2' ? FLOOR + 2.4 : big ? FLOOR + 3.5 : FLOOR + 2.8;
@@ -1020,6 +1024,7 @@ function frontage(lot, kind, a, b, L, d, n, leftIn, mats, faces, e, ends) {
     // (Its side walls and its back: the front is the opening. A wall there too, seen only from inside, kept the street's
     // light out of every shop, and whoever had walked into one could not see out: Phase 3, step 2.)
     const room = [[P(s1, -T), P(s1, -T - depth), P(s0, -T - depth), P(s0, -T)]];
+    roomsSoFar.push(room);
     rim(M, [room], FLOOR, FLOOR + 3.4, 'plaster-in', 'then', [Math.floor(rand() * 255), 0, lot.cert, 0], false);
     const c0 = P(s0, -T), c1 = P(s1, -T), c2 = P(s1, -T - depth), c3 = P(s0, -T - depth);
     quad(M, 'wood', 'then', [[...c0, FLOOR + 3.4], [...c3, FLOOR + 3.4], [...c2, FLOOR + 3.4], [...c1, FLOOR + 3.4]], [0, 0, -1], [[0, 0], [0, depth], [s1 - s0, depth], [s1 - s0, 0]], ce);
@@ -1041,9 +1046,18 @@ function frontage(lot, kind, a, b, L, d, n, leftIn, mats, faces, e, ends) {
     } else if (use === 'bakery') {
       box(M, 'oven', 'then', at(0.4, depth - 1.3), FLOOR, 2.3, 2.1, 1.0, ang, ce);
       lathe(M, 'oven', 'then', at(0.4, depth - 1.3), FLOOR + 1.0, [[1.0, 0], [0.95, 0.35], [0.8, 0.7], [0.5, 0.98], [0.001, 1.1]], 12, ce);
-      const mp = at(-ow / 2 + 0.9, 2.2);
-      lathe(M, 'mill', 'then', mp, FLOOR, [[0.55, 0], [0.55, 0.35], [0.42, 0.45], [0.2, 1.05], [0.001, 1.15]], 12, ce);
-      lathe(M, 'mill', 'then', mp, FLOOR + 0.7, [[0.5, 0], [0.28, 0.45], [0.5, 0.95], [0.46, 1.0], [0.26, 0.5], [0.0, 0.5]], 12, ce);
+      // In a deep room a beast turns the mill (Phase 3, step 3), 1.5 m clear all round it: only its lower stone is here.
+      // (And only where the whole ring is this house's own: some back rooms reach into the neighbour's.)
+      const ring = Array.from({ length: 12 }, (_, i) => { const a = (i / 12) * Math.PI * 2; return at(Math.cos(a) * 1.5, 2.3 + Math.sin(a) * 1.5); });
+      const round = depth >= 7.5 && ow > 2.5 && ring.every((q) => inMP(q, lot.mp) && !roomsSoFar.some((p) => p !== room && inPoly(q, p))), mp = round ? at(0, 2.3) : at(-ow / 2 + 0.9, 2.2);
+      if (round) {
+        lathe(M, 'mill', 'then', mp, FLOOR, MILL.lower, 14, ce);
+        const shop = shopsOut[shopsOut.length - 1];
+        shop.post = at(ow / 2 - 0.45, 0.6).map(r2);
+        millsOut.push({ at: mp.map(r2), hours: shop.hours });
+        ringsOut.push(ring);
+      } else lathe(M, 'mill', 'then', mp, FLOOR, [[0.55, 0], [0.55, 0.35], [0.42, 0.45], [0.2, 1.05], [0.001, 1.15]], 12, ce);
+      if (!round) lathe(M, 'mill', 'then', mp, FLOOR + 0.7, [[0.5, 0], [0.28, 0.45], [0.5, 0.95], [0.46, 1.0], [0.26, 0.5], [0.0, 0.5]], 12, ce);
       FR.ovens++;
     } else if (use === 'fullery') {
       for (let k = -1; k <= 1; k++) box(M, 'counter', 'then', at(k * 1.05, 2.2), FLOOR, 0.95, 0.95, 0.75, ang, [lot.seed, 2, lot.cert, 1]);
@@ -1265,17 +1279,20 @@ for (const j of junctions) {
   fountain(at, 'then', SURE.imagined, `f${FU.imagined}`);
   FU.imagined++;
 }
-// Stepping stones across the carriageway, a few metres into each street from where it meets another: one in the
-// lanes, two in the streets, three in the main streets; carts passed between them.
+// Stepping stones across the carriageway, a few metres into each street from where it meets another: one in the middle
+// of the lanes, three in the streets; the wheels, 1.44 m apart, passed on both sides of the middle one, in the ruts, and
+// the animals between the stones (three also in the middling streets since Phase 3, step 3: two stood in the ruts).
+const stonesOut = [];
 const stoneProf = [[0.001, 0], [1, 0], [1, FLOOR], [0.8, FLOOR + 0.03], [0.001, FLOOR + 0.04]];
 for (const en of ends) {
   const { st, E, dir, other } = en;
   const sAt = other.f + 0.9;
   if (!en.cross && len(st.pts) < sAt + 3) continue;
-  const c = [E[0] + dir[0] * sAt, E[1] + dir[1] * sAt];
+  // (Along the street as it bends, from where the two streets' middles meet.)
+  const { p: c, d: on } = onward(st.pts, E, dir, sAt);
   if (!inMP(c, AREA) || !inMP(c, road)) continue;
-  const nS = st.cls === 'main' ? 3 : st.cls === 'street' ? 2 : 1;
-  const nrm = [-dir[1], dir[0]], ang = Math.atan2(dir[1], dir[0]);
+  const nS = st.cls === 'lane' ? 1 : 3;
+  const nrm = [-on[1], on[0]], ang = Math.atan2(on[1], on[0]);
   const dug = dugAt(c), layer = dug ? 'both' : 'then', cert = dug ? SURE.similar : SURE.imagined;
   M.at(...c);
   for (let k = 0; k < nS; k++) {
@@ -1283,6 +1300,7 @@ for (const en of ends) {
     const p = [c[0] + nrm[0] * q, c[1] + nrm[1] * q];
     if (!inMP(p, road)) continue;
     lathe(M, 'stone', layer, p, 0, stoneProf, 7, [Math.floor(rand() * 255), 2, cert, 0], 0.46, 0.3, ang);
+    stonesOut.push([...p, ang].map(r2));
     FU.stones++;
   }
 }
@@ -2359,7 +2377,7 @@ const plan = {
   dug: DUG.map((poly) => ring2(simplify(poly[0], 1))),
   // The open shops and the doors of the houses that stay shut (Phase 3, step 2), for the people and their day: where one
   // stands before each, which way is in; a shop's opening (w, h), how far in its boards stood, when it opens and closes.
-  shops: shopsOpen, doors: doorsOut,
+  shops: shopsOpen, mills: millsOut, stones: stonesOut, doors: doorsOut,
   meshes: null, bin: 'city.bin',
 };
 const NO_UV = new Set(['roof', 'floor', 'garden', 'marble', 'ruinfloor', 'sidewalk', 'meadow', 'water', 'tree', 'slabs', 'sand']);

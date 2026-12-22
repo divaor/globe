@@ -22,7 +22,7 @@ interface Body {
   who: Who; soul: Soul | null; /** the stay they are at, or on the way to */ i: number;
   lane: Lane | null; s: number; pace: number; /** a word with someone they met (s left) */ pause: number; to: Body | null; met: Body | null;
   /** how far they step aside for those who come towards them (m) */ dodge: number;
-  going: boolean;
+  going: boolean; /** at the kerb, for a cart to pass */ waits: boolean;
 }
 
 /** The day's making, from the plan, the town and the city's own places. */
@@ -48,7 +48,7 @@ export function townOf79(view: City3DView, folk: Folk, day: Day): (dt: number) =
   for (let i = 0; i < BODIES.full; i++) {
     const who = folk.add('worker', wearThen(r, 'worker'), 1, r());
     who.on = false; who.here = 0;
-    const b: Body = { who, soul: null, i: 0, lane: null, s: 0, pace: 1, pause: 0, to: null, met: null, dodge: 0, going: false };
+    const b: Body = { who, soul: null, i: 0, lane: null, s: 0, pace: 1, pause: 0, to: null, met: null, dodge: 0, going: false, waits: false };
     bodies.push(b); spare.push(b);
   }
   const ground = feet(view, 'then'), lanes = new Map<number, Lane>(), play = new Play(view, folk, day.games);
@@ -86,7 +86,7 @@ export function townOf79(view: City3DView, folk: Folk, day: Day): (dt: number) =
       w.at = q(); w.fade = 0; w.lod = 2;
     }
     w.on = true; w.here = here;
-    b.i = i; b.pause = 0; b.to = b.met = null; b.dodge = 0; b.going = false; b.pace = 1; b.s = Math.max(0, s);
+    b.i = i; b.pause = 0; b.to = b.met = null; b.dodge = 0; b.going = b.waits = false; b.pace = 1; b.s = Math.max(0, s);
     b.lane = s >= 0 ? laneOf(soul, i) : null;
     w.fade = 0;
     if (b.lane) { const q = b.lane.at(s); w.clip = 'walk'; w.x = q.x; w.z = q.z; w.yaw = Math.atan2(q.dx, q.dz); } else { w.clip = SHOWN[st.do]; w.x = st.p[0]; w.z = st.p[1]; w.yaw = st.yaw; }
@@ -140,6 +140,12 @@ export function townOf79(view: City3DView, folk: Folk, day: Day): (dt: number) =
       folk.go(w, dt, 0);
       return;
     }
+    // A cart or a loaded animal goes first.
+    if (w.lod < 2 && view.animals) {
+      const a = l.at(b.s + 0.05), stop = view.animals.traffic.inWay(w.x, w.z, a.dx, a.dz, soul.speed);
+      if (stop !== b.waits) { b.waits = stop; folk.doing(w, stop ? 'stand' : 'walk'); if (!stop) b.pace = 0.2; }
+      if (stop) { folk.go(w, dt, 0); return; }
+    } else if (b.waits) { b.waits = false; folk.doing(w, 'walk'); }
     b.pace = Math.min(1, b.pace + dt * 1.6);
     const v = soul.speed * b.pace, q = l.at((b.s += v * dt));
     // Aside for whoever comes the other way, each to their own right, and for whoever is slower ahead; near by only.

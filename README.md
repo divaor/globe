@@ -1734,6 +1734,12 @@ near the camera, and `people.ts` brings in today's visitors while the site is op
 each shop opens and closes (both builds use it), `shops.ts` puts its boards up, and `night.ts` draws the stars, the Moon and
 the oil lamps, whose light `light.mjs --lamps` works out (seven seconds; run it after a change to the hours).
 `scripts/test/day.mjs` checks all of it on the real town (`npm run test:day`; part of `npm run check:data`).
+The animals and carts (Phase 3, step 3): `scripts/data/city3d/beasts.py` builds donkeys, mules, dogs, a cart and a mill's
+turning stone in Blender from nothing but their measures (`make`, about a minute with the kinds side by side, then `pack`;
+`shots` renders them to look at). `src/city3d/beast-day.ts` times every cart and pack animal so that none meets another head on,
+`beast-gait.ts` works out their steps, `beasts.ts` and `beast-look.ts` draw them, and `animals.ts` brings those near the camera
+to life. `scripts/test/beasts.mjs` checks it on the real town (`npm run test:beasts`; part of `npm run check:data`). After a
+change to the streets, the stepping stones or the bakeries, run both builds, then `light.mjs`, `walk.mjs` and `land.mjs`.
 
 **Today's cities at past dates** (`scripts/data/cities/build-modern.mjs` builds `public/data/cities/modern.json`,
 v0.69.0; the format in `scripts/data/cities/modern/README.md`): the cities of `modern-pick.mjs` (the app's cities of

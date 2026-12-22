@@ -24,7 +24,7 @@ export function playerAt(g: Game, turn: number, inwards = 0): Spot {
   const dx = Math.sin(g.yaw), dz = Math.cos(g.yaw);
   return [g.p[0] + dx * f + dz * s, g.p[1] + dz * f - dx * s];
 }
-export interface Shop { at: [number, number]; face: number; kind: string; w: number; h?: number; in?: number; hours?: [number, number] }
+export interface Shop { at: [number, number]; face: number; kind: string; w: number; h?: number; in?: number; hours?: [number, number]; /** where its keeper stands, if the middle is taken (a mill) */ post?: [number, number] }
 
 /** What the day is made from; the city's own places are in cities.ts. All in plan metres, x east and y north. */
 export interface TownPlan {
@@ -129,7 +129,7 @@ export class Day {
       });
       // Two of a bar's customers talk to each other.
       if (n === 4) { slots[1].yaw = Math.atan2(slots[2].p[0] - slots[1].p[0], slots[2].p[1] - slots[1].p[1]); slots[2].yaw = slots[1].yaw + Math.PI; }
-      const f: Shopfront = { ...q, shop: s, behind: [q.p[0] + nx * back, q.p[1] + nz * back], slots };
+      const f: Shopfront = { ...q, shop: s, behind: s.post ? [s.post[0], -s.post[1]] : [q.p[0] + nx * back, q.p[1] + nz * back], slots };
       this.fronts.push(f);
       if (s.kind === 'bar') this.bars.push(f);
     }
