@@ -75,12 +75,12 @@ export async function addAnimals(view: City3DView, folk: Folk, day: Day): Promis
 
 function life(view: City3DView, folk: Folk, A: Animals, day: Day): (dt: number) => void {
   const { beasts, road } = A, { boxes } = A.traffic, floor = view.plan!.floor, ground = feet(view, 'then'), r = rng(1748), tail = rng(77);
-  const someone = (kinds: string[]) => { const k = pick(r, kinds), w = folk.add(k, wearThen(r, k), 0.96 + r() * 0.08, r()); w.on = false; w.here = 0; return w; };
+  const someone = (part: NonNullable<Who['part']>, kinds: string[]) => { const k = pick(r, kinds), w = folk.add(k, wearThen(r, k), 0.96 + r() * 0.08, r()); w.on = false; w.here = 0; w.part = part; return w; };
   const gear = (...g: Gear[]): [number, number] => [GEAR[g[0] ?? 'none'], GEAR[g[1] ?? 'none']];
 
   // ---- The roads.
-  const cart = (): Rig => ({ trip: null, all: [beasts.add('cart'), beasts.add('mule'), beasts.add('mule')], who: someone(['worker', 'porter', 'old']), rides: false, late: 0 });
-  const pack = (): Rig => ({ trip: null, all: [beasts.add('ass'), beasts.add('mule')], who: someone(['porter', 'worker', 'worker', 'old']), rides: false, late: 0 });
+  const cart = (): Rig => ({ trip: null, all: [beasts.add('cart'), beasts.add('mule'), beasts.add('mule')], who: someone('driver', ['worker', 'porter', 'old']), rides: false, late: 0 });
+  const pack = (): Rig => ({ trip: null, all: [beasts.add('ass'), beasts.add('mule')], who: someone('leader', ['porter', 'worker', 'worker', 'old']), rides: false, late: 0 });
   const carts = Array.from({ length: ROOM.full[0] }, cart), packs = Array.from({ length: ROOM.full[1] }, pack), rigs = [...carts, ...packs];
   for (const g of rigs) for (const b of g.all) b.on = false;
   const ropes = new Ropes(view), hand = new THREE.Vector3(), bit = new THREE.Vector3();
@@ -162,7 +162,7 @@ function life(view: City3DView, folk: Folk, A: Animals, day: Day): (dt: number) 
   const before = (b: Box, x: number, z: number, far: number, wide: number) => { const ex = x - b.x, ez = z - b.z, a = ex * b.dx + ez * b.dz - b.ahead, c = ex * b.dz - ez * b.dx; return a > -1.2 && a < far && Math.abs(c) < wide; };
 
   // ---- The mills.
-  const turning = A.mills.map((m) => ({ m, stone: beasts.add('mill', undefined, { on: false }), ass: beasts.add('ass', pick(r, COATS.ass), { on: false, card: 'mill', pattern: r() < 0.7 ? 1 : 0, scale: 0.97 }), man: someone(['worker', 'porter']), way: r() * 6, at: [m.at[0], -m.at[1]] as [number, number], hours: milling(m.hours) }));
+  const turning = A.mills.map((m) => ({ m, stone: beasts.add('mill', undefined, { on: false }), ass: beasts.add('ass', pick(r, COATS.ass), { on: false, card: 'mill', pattern: r() < 0.7 ? 1 : 0, scale: 0.97 }), man: someone('miller', ['worker', 'porter']), way: r() * 6, at: [m.at[0], -m.at[1]] as [number, number], hours: milling(m.hours) }));
   const grind = (dt: number, hour: number, x: number, z: number) => {
     for (const t of turning) {
       const near = Math.hypot(t.at[0] - x, t.at[1] - z) < 110, open = hour > t.hours[0] - 0.3 && hour < t.m.hours[1] + 0.3, works = near && hour > t.hours[0] && hour < t.hours[1];

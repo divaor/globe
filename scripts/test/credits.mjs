@@ -144,7 +144,7 @@ const KNOWN = [
   // Code and fonts that the README and the credit lines name.
   'flag icons|lipiridis', 'noto', 'jigmo',
   // Words, pictures and what is read live.
-  'wikidata', 'qlever', 'cldr', 'wikisource', 'idescat', 'istat', 'citypopulation', 'wikipedia', 'wikimedia commons', 'wikivoyage',
+  'wikidata', 'qlever', 'cldr', 'wikisource', 'idescat', 'istat', 'citypopulation', 'wikipedia', 'wikimedia commons', 'wikivoyage', 'radio aporee', 'national park service',
   'usgs|u s geological survey', 'open meteo', 'wheretheiss|where the iss', 'inaturalist', 'obis', 'macrostrat', 'nasa', 'noaa', 'ncei',
 ].map((k) => ({ k, alts: k.split('|').map(norm) }));
 const found = (text, n) => n.alts.some((a) => text.includes(a));

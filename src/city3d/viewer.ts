@@ -6,7 +6,7 @@
 // houses: data/city3d/<city>/<area>.json (the plan: streets, places, shops) and .bin (the meshes, gzipped).
 import * as THREE from 'three';
 import { MapControls } from 'three/examples/jsm/controls/MapControls.js';
-import { DoorOpen, X } from 'lucide';
+import { DoorOpen, Footprints, Volume2, VolumeX, X } from 'lucide';
 import { h, icon, segmented, toggle } from '../ui/dom';
 import { L, lang } from '../app/i18n';
 import { dataUrl } from '../data/store';
@@ -22,10 +22,16 @@ import { Plants } from './plants';
 import { fieldsMap, scenery } from './scenery';
 import { Clouds } from './clouds';
 import { TownLight, type Time, type VertexLight } from './townlight';
-import type { Day } from './day';
+import { Day, type Soul } from './day';
 import type { Animals } from './animals';
 import { beastCard } from './beast-cards';
-import type { Folk } from './folk';
+import { folkCard, nowLine } from './folk-cards';
+import { Follow } from './follow';
+import { lifeText } from './life-texts';
+import { Sound, hasSound } from './sound';
+import { statusOf } from './roles';
+import type { Crowd } from './crowd';
+import type { Folk, Who } from './folk';
 import { WalkMap, type Spot } from './walkmap';
 import { Shutters } from './shops';
 import { Night } from './night';
@@ -159,7 +165,7 @@ export class City3DView {
   /** For tests (scripts/smoke): what the view is showing. */
   readonly info = {
     state: 'loading' as 'loading' | 'ready' | 'error', error: '', epoch: 'then' as Epoch, view: 'fly' as View, sure: false, hour: 10.5,
-    meshes: 0, triangles: 0, fps: 0, frames: 0, card: null as string | null, labels: 0, people: 0, animals: 0, split: 0.5, bytes: 0, loadMs: 0,
+    meshes: 0, triangles: 0, fps: 0, frames: 0, card: null as string | null, labels: 0, people: 0, animals: 0, /** whom the camera follows: one of the lives, or a role */ following: '', split: 0.5, bytes: 0, loadMs: 0,
     /** What draws it (Look 1): three's renderer on 'webgpu' or on 'webgl2'. */
     renderer: '' as '' | 'webgpu' | 'webgl2',
     /** The houses' insides (v0.85.0): 'none' (no such file), 'loading', 'ready' or 'error'. */
@@ -223,6 +229,11 @@ export class City3DView {
   private cleanup: (() => void)[] = [];
   closed = false;
   private gotoEl: HTMLSelectElement;
+  /** The people whose day can be followed (lives.ts), once they are here; and the choices of time and of Fly or Walk. */
+  private followEl: HTMLSelectElement;
+  private epochSeg: HTMLElement;
+  private soundEl: HTMLButtonElement;
+  private viewSeg: HTMLElement;
   /** A flight to a place chosen in the Go to list: from, to, start time (ms), length (s). */
   private flight: { p0: THREE.Vector3; t0: THREE.Vector3; p1: THREE.Vector3; t1: THREE.Vector3; at: number; dur: number } | null = null;
   /** Whether the walker has just been set down somewhere: the eye is used to the light there at once. */
@@ -271,29 +282,39 @@ export class City3DView {
       h('div', { class: 'c3d-split-line' }), h('div', { class: 'c3d-split-knob' }, '⇆'), thenLabel, nowLabel);
     const close = h('button', { type: 'button', class: 'icon-btn c3d-close', 'aria-label': L('Close the 3D view', 'Cerrar la vista 3D') }, icon(X, 20));
     close.addEventListener('click', () => this.close());
-    const epochSeg = segmented<Epoch>('then', [{ value: 'then', label: def.then() }, { value: 'now', label: L('Today', 'Hoy') }, { value: 'compare', label: L('Compare', 'Comparar') }], (v) => this.setEpoch(v));
-    const viewSeg = segmented<View>('fly', [{ value: 'fly', label: L('Fly', 'Volar') }, { value: 'walk', label: L('Walk', 'Caminar') }], (v) => this.setView(v));
+    this.soundEl = h('button', { type: 'button', class: 'icon-btn c3d-sound', hidden: !hasSound() }) as HTMLButtonElement;
+    this.soundEl.addEventListener('click', () => this.sound.toggle());
+    this.showSound();
+    const epochSeg = this.epochSeg = segmented<Epoch>('then', [{ value: 'then', label: def.then() }, { value: 'now', label: L('Today', 'Hoy') }, { value: 'compare', label: L('Compare', 'Comparar') }], (v) => this.setEpoch(v));
+    const viewSeg = this.viewSeg = segmented<View>('fly', [{ value: 'fly', label: L('Fly', 'Volar') }, { value: 'walk', label: L('Walk', 'Caminar') }], (v) => this.setView(v));
     // The whole town's landmarks, to fly to (v0.83.0); filled once the town has loaded.
     this.gotoEl = h('select', { class: 'c3d-goto', hidden: true, 'aria-label': L('Go to a place', 'Ir a un lugar') }) as HTMLSelectElement;
     this.gotoEl.addEventListener('change', () => {
       const spot = this.town?.spots.find((x) => x.id === this.gotoEl.value);
       this.gotoEl.value = '';
       if (!spot) return;
+      this.unfollow();
       // A walker is taken there on foot; from the air, the camera flies there.
       if (this.info.view === 'walk') { this.hideCard(); this.standAt(spot); }
       else { this.flyTo(spot.at, spot.dist); this.goneTo = spot; }
     });
+    this.followEl = h('select', { class: 'c3d-goto', hidden: true, 'aria-label': L('Follow someone through their day', 'Seguir a alguien durante su día') }) as HTMLSelectElement;
+    this.followEl.addEventListener('change', () => {
+      const soul = this.day?.lives.find((s) => s.life!.id === this.followEl.value);
+      this.followEl.value = '';
+      if (soul) { this.followPerson(soul); this.following?.begin(); }
+    });
     this.outEl = h('button', { type: 'button', class: 'c3d-out', hidden: true }, icon(DoorOpen, 16), L('Back to the street', 'Volver a la calle')) as HTMLButtonElement;
     this.outEl.addEventListener('click', () => this.walkOut());
     const time = h('input', { type: 'range', class: 'c3d-slider', min: String(FIRST_HOUR), max: String(LAST_HOUR), step: '0.05', value: String(this.info.hour), 'aria-label': L('Time of day', 'Hora del día') }) as HTMLInputElement;
-    time.addEventListener('input', () => { this.info.hour = Number(time.value); this.placeSun(); });
+    time.addEventListener('input', () => { this.info.hour = Number(time.value); this.placeSun(); this.following?.land(); });
     this.timeEl = time;
     const sure = toggle(false, (v) => { this.info.sure = v; setSure(v); this.legendEl.hidden = !v; }, L('How sure are we?', '¿Qué tan seguros estamos?'));
     this.el = h('div', { class: 'c3d', role: 'dialog', 'aria-label': L('{0} in 3D', '{0} en 3D', def.name()) }, this.canvas, this.labelsEl, this.splitEl,
       h('div', { class: 'c3d-head glass' },
         h('div', { class: 'c3d-title' }, (this.titleEl = h('strong', null, `🏛️ ${def.name()}, ${def.then()}`)), h('span', { class: 'c3d-pre' }, L('Preview', 'Avance')), h('span', { class: 'c3d-area muted small' }, def.area())),
-        close),
-      h('div', { class: 'c3d-bar' }, epochSeg, viewSeg, this.gotoEl, this.outEl),
+        this.soundEl, close),
+      h('div', { class: 'c3d-bar' }, epochSeg, viewSeg, this.gotoEl, this.followEl, this.outEl),
       this.cardEl,
       h('div', { class: 'c3d-foot glass' },
         // The time on its own line: its text changes length (no Roman hour after sunset), and beside the slider that
@@ -304,8 +325,10 @@ export class City3DView {
     document.documentElement.classList.add('t3d-open', 'c3d-open');
     this.app.root.append(this.el);
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') { if (!this.cardEl.hidden) this.hideCard(); else this.close(); return; }
-      if ((e.target as HTMLElement)?.closest?.('input,textarea')) return;
+      if (e.key === 'Escape') { if (!this.cardEl.hidden) this.hideCard(); else if (this.following) this.unfollow(); else this.close(); return; }
+      if ((e.target as HTMLElement)?.closest?.('input,textarea,select')) return;
+      // Walking off on one's own.
+      if (this.following && /^([wasd]|arrow\w+)$/i.test(e.key)) this.unfollow();
       if (this.info.view === 'walk') this.walk.keys.add(e.key.toLowerCase());
     };
     const onKeyUp = (e: KeyboardEvent) => this.walk.keys.delete(e.key.toLowerCase());
@@ -709,6 +732,8 @@ export class City3DView {
     this.splitEl.hidden = e !== 'compare';
     this.doingEl.textContent = this.doing();
     this.hideCard();
+    // Nobody of AD 79 to follow in today's ruins.
+    if (e === 'now') this.unfollow();
     // The other time's walls may stand where the walker does: to the nearest place clear of them then.
     const { pos, yaw } = this.walk;
     this.walk.way = []; this.walk.goal = null;
@@ -806,6 +831,7 @@ export class City3DView {
 
   setView(v: View) {
     if (this.posed) this.unpose();
+    if (v === 'fly') this.unfollow();
     if (v === this.info.view) return;
     this.info.view = v;
     this.hideCard();
@@ -1002,6 +1028,74 @@ export class City3DView {
     return dir - Math.PI / 2;
   }
 
+  /** The streets' sound (sound.ts), off until its button is tapped. */
+  readonly sound = new Sound(this, () => this.showSound());
+  private showSound() {
+    const { on, state } = this.sound, words = state === 'error' ? L('The sound could not be loaded', 'No se pudo cargar el sonido') : on ? L('Turn the sound off', 'Quitar el sonido') : L('Turn the sound on', 'Poner el sonido');
+    this.soundEl.replaceChildren(icon(on ? Volume2 : VolumeX, 20));
+    this.soundEl.setAttribute('aria-label', words); this.soundEl.title = words;
+    this.soundEl.setAttribute('aria-pressed', String(on));
+    this.soundEl.classList.toggle('c3d-loading', state === 'loading');
+  }
+  /** Whom the camera follows through their day (follow.ts). */
+  following: Follow | null = null;
+  /** AD 79's people as they are on the screen (crowd.ts). */
+  crowd: Crowd | null = null;
+  /** Where one stands on foot: with someone followed, where they are. */
+  get onFoot() { return this.walk.pos; }
+  /** The one followed is somewhere else all at once: the eye is used to the light there. */
+  moved() { this.landed = true; }
+  /** The clock is turned to an hour. */
+  setHour(hour: number) {
+    this.info.hour = Math.max(FIRST_HOUR, Math.min(LAST_HOUR, hour));
+    this.timeEl.value = String(this.info.hour);
+    this.placeSun();
+    this.following?.land();
+  }
+  /** Follows someone of AD 79 from now on. */
+  followPerson(soul: Soul) {
+    if (!this.day) return;
+    this.unfollow();
+    const press = (seg: HTMLElement, k: number) => { const b = seg.querySelectorAll<HTMLButtonElement>('.seg-btn')[k]; if (b && !b.classList.contains('on')) b.click(); };
+    if (this.info.epoch === 'now') press(this.epochSeg, 0);
+    press(this.viewSeg, 1);
+    this.hideCard();
+    this.walk.way = []; this.walk.goal = null; this.walk.look = null;
+    this.following = new Follow(this, soul, () => this.unfollow());
+    this.cardEl.after(this.following.panel);
+    this.el.classList.add('c3d-following');
+    this.outEl.hidden = true;
+    this.following.land();
+    this.hourSet++; // (everyone is at once where this hour finds them, there)
+    this.info.following = soul.life?.id ?? soul.role;
+  }
+  /** On one's own again, where the camera is. */
+  unfollow() {
+    const f = this.following;
+    if (!f) return;
+    this.following = null;
+    f.panel.remove();
+    this.el.classList.remove('c3d-following');
+    this.info.following = '';
+    if (this.info.view === 'walk') { const { x, z } = this.camera.position; this.stand([x, z], this.walk.yaw); this.walk.fly?.from.copy(this.walk.pos); }
+  }
+  /** How far below somebody's head the camera has to look for them to stand between the buttons above and a panel below. */
+  roomAbove(panel: HTMLElement, camera: THREE.PerspectiveCamera) {
+    const H = this.el.clientHeight, top0 = this.el.getBoundingClientRect().top, card = this.cardEl.hidden ? panel : this.cardEl;
+    const high = this.viewSeg.getBoundingClientRect().bottom - top0, low = card.getBoundingClientRect().top - top0, half = H / 2;
+    if (!H || low <= high) return 0;
+    return Math.max(0, Math.atan(((half - (high + (low - high) * 0.3)) / half) * Math.tan(THREE.MathUtils.degToRad(camera.fov / 2))));
+  }
+  /** How far it is from a place to the first thing in a direction (m), `far` at most. */
+  clearance(from: THREE.Vector3, dir: THREE.Vector3, far: number) {
+    this.ray.set(from, dir);
+    this.ray.layers.set(THEN);
+    this.ray.far = far;
+    return this.ray.intersectObjects(this.meshes, false)[0]?.distance ?? far;
+  }
+  /** The height of the ground where someone of AD 79 is. */
+  groundUnder(x: number, z: number) { return this.groundAt(x, z, 'then', 1.6) ?? this.plan?.floor ?? 0; }
+
   /** Whether a street lies in front of the walker, nothing between: if not, the way back to one is offered. */
   private offerOut(now: number) {
     if (now - this.outAt < 300) return;
@@ -1010,6 +1104,13 @@ export class City3DView {
     let near: Spot | null = null, d = 25;
     for (const q of this.streetSpots(25)) { const e = Math.hypot(q[0] - p[0], q[1] - p[1]); if (e < d) { d = e; near = q; } }
     this.outEl.hidden = !!near && (map ? map.clear(this.time, p, near) : d < 5);
+  }
+
+  /** The four of lives.ts in their list, once their day is made. */
+  offerLives() {
+    const lives = this.day?.lives ?? [];
+    this.followEl.replaceChildren(h('option', { value: '' }, L('Follow…', 'Seguir a…')), ...lives.map((s) => h('option', { value: s.life!.id }, lifeText(s.life!.id)?.name ?? s.life!.id)));
+    this.followEl.hidden = !lives.length;
   }
 
   private setHint() {
@@ -1027,13 +1128,24 @@ export class City3DView {
   private bindPointer() {
     const cv = this.canvas;
     let down: { x: number; y: number; t: number; yaw: number; pitch: number; id: number } | null = null;
+    // Following someone, one finger turns the camera round them, two (or the wheel) bring it nearer.
+    const fingers = new Map<number, { x: number; y: number }>(), apart = () => { const [a, b] = [...fingers.values()]; return Math.hypot(a.x - b.x, a.y - b.y); };
     const onDown = (e: PointerEvent) => {
+      fingers.set(e.pointerId, { x: e.clientX, y: e.clientY });
       if (this.posed) this.unpose();
       if (down && e.pointerId !== down.id) { down = null; return; } // a second finger: a pinch, not a tap
       down = { x: e.clientX, y: e.clientY, t: performance.now(), yaw: this.walk.yaw, pitch: this.walk.pitch, id: e.pointerId };
       if (this.info.view === 'walk') cv.setPointerCapture(e.pointerId);
     };
     const onMove = (e: PointerEvent) => {
+      const f = fingers.get(e.pointerId);
+      if (f && this.following) {
+        const was = fingers.size === 2 ? apart() : 0, k = 3.2 / Math.max(300, cv.clientHeight), dx = e.clientX - f.x, dy = e.clientY - f.y;
+        f.x = e.clientX; f.y = e.clientY;
+        if (was) this.following.zoom(was / Math.max(20, apart()));
+        else if (down && Math.hypot(e.clientX - down.x, e.clientY - down.y) > 6) this.following.drag(-dx * k, -dy * k);
+        return;
+      }
       if (!down || e.pointerId !== down.id || this.info.view !== 'walk') return;
       const k = 3.2 / Math.max(300, cv.clientHeight);
       if (Math.hypot(e.clientX - down.x, e.clientY - down.y) > 8) this.walk.turn = false;
@@ -1041,6 +1153,7 @@ export class City3DView {
       this.walk.pitch = Math.max(-1.2, Math.min(1.2, down.pitch + (e.clientY - down.y) * k));
     };
     const onUp = (e: PointerEvent) => {
+      fingers.delete(e.pointerId);
       if (!down || e.pointerId !== down.id) return;
       const moved = Math.hypot(e.clientX - down.x, e.clientY - down.y), dt = performance.now() - down.t;
       down = null;
@@ -1049,7 +1162,8 @@ export class City3DView {
     cv.addEventListener('pointerdown', onDown);
     cv.addEventListener('pointermove', onMove);
     cv.addEventListener('pointerup', onUp);
-    cv.addEventListener('pointercancel', () => { down = null; });
+    cv.addEventListener('pointercancel', (e) => { down = null; fingers.delete(e.pointerId); });
+    cv.addEventListener('wheel', (e) => { if (!this.following) return; e.preventDefault(); this.following.zoom(Math.exp(e.deltaY * 0.001)); }, { passive: false });
     // The line between AD 79 and today: drag it (or the arrow keys).
     const sp = this.splitEl;
     let dragging = false;
@@ -1081,11 +1195,15 @@ export class City3DView {
   private tap(x: number, y: number) {
     const hit = this.hit(x, y), epoch = this.epochAt(x - this.canvas.getBoundingClientRect().left);
     // An animal or a cart in front of it.
-    const beast = epoch === 'then' ? this.animals?.beasts.hit(this.ray.ray, hit?.distance ?? 400) : null;
+    const ray = this.ray.ray.clone(), beast = epoch === 'then' ? this.animals?.beasts.hit(ray, hit?.distance ?? 400) : null;
+    // Someone, unless the animal is nearer.
+    const one = epoch === 'then' ? this.folk.then?.hit(ray, Math.min(hit?.distance ?? 120, 120)) : null;
+    if (one && !(beast && Math.hypot(beast.x - ray.origin.x, beast.z - ray.origin.z) < one.d - 0.4)) { this.personCard(one.who); return; }
     if (beast) { this.renderCard({ ...beastCard(beast.card), sub: [] }, epoch); return; }
     if (!hit) { this.hideCard(); return; }
     const mat = (hit.object as THREE.Mesh).userData.mat as string;
     const n = hit.face ? hit.face.normal.clone().transformDirection(hit.object.matrixWorld) : new THREE.Vector3(0, 1, 0);
+    if (this.following && GROUND_MATS.has(mat)) { this.hideCard(); return; }
     if (this.info.view === 'walk' && GROUND_MATS.has(mat) && n.y > 0.7 && mat !== 'kerb') {
       this.walkTo(hit.point.x, hit.point.z);
       this.hideCard();
@@ -1094,6 +1212,17 @@ export class City3DView {
     // A wall's face: the building is on the far side of it.
     const p: XY = [hit.point.x - n.x * 0.3, -(hit.point.z - n.z * 0.3)];
     this.showCard(p, epoch, mat);
+  }
+
+  /** The card of someone in the street, with a way to follow them. */
+  private personCard(who: Who) {
+    const soul = this.crowd?.soul(who);
+    if (!soul) { if (who.part) this.renderCard(folkCard(who.part, statusOf(who.part, Math.round(who.look[0] * 997 + who.look[8] * 991)))); return; }
+    // (One of the four: their own story.)
+    if (soul.life) { if (this.following?.soul !== soul) this.followPerson(soul); return; }
+    const { i, on } = Day.at(soul, this.clock), b = h('button', { type: 'button', class: 'c3d-out c3d-follow' }, icon(Footprints, 16), L('Follow', 'Seguir'));
+    b.addEventListener('click', () => this.followPerson(soul));
+    this.renderCard(folkCard(soul.role, soul.status, soul, nowLine(soul.stays[i], on >= 0)), 'then', this.following?.soul === soul ? undefined : b);
   }
 
   /** The card of what is at a plan point: a known place (a house, the baths, a bakery), else the shop or workshop
@@ -1126,7 +1255,7 @@ export class City3DView {
     this.renderCard({ name, sub: [[own, addr].filter(Boolean).join(' · '), kindName], text, today, note: sureNote }, epoch);
   }
 
-  private renderCard(c: { name: string; sub: string[]; text: string; today: string; note: string }, epoch: 'then' | 'now') {
+  private renderCard(c: { name: string; sub: string[]; text: string; today: string; note: string }, epoch: 'then' | 'now' = 'then', more?: HTMLElement) {
     const x = h('button', { type: 'button', class: 'icon-btn c3d-card-x', 'aria-label': L('Close', 'Cerrar') }, icon(X, 18));
     x.addEventListener('click', () => this.hideCard());
     this.cardEl.replaceChildren(
@@ -1134,7 +1263,7 @@ export class City3DView {
       // "AD 79:" and "Today:" (French puts a space before the colon).
       h('p', { class: epoch === 'then' ? 'c3d-now' : '' }, h('strong', null, `${L('{0}:', '{0}:', this.def.then())} `), c.text),
       h('p', { class: epoch === 'now' ? 'c3d-now' : '' }, h('strong', null, `${L('{0}:', '{0}:', L('Today', 'Hoy'))} `), c.today),
-      ...(c.note ? [h('p', { class: 'muted small' }, c.note)] : []));
+      ...(more ? [h('p', { class: 'c3d-now' }, more)] : []), ...(c.note ? [h('p', { class: 'muted small' }, c.note)] : []));
     this.cardEl.hidden = false;
     this.info.card = c.name;
   }
@@ -1258,6 +1387,7 @@ export class City3DView {
 
   private stepWalk(dt: number) {
     const w = this.walk, epoch = this.time;
+    if (this.following) { w.yaw = this.following.step(dt, this.camera); return; }
     const fwd = new THREE.Vector3(-Math.sin(w.yaw), 0, -Math.cos(w.yaw)), right = new THREE.Vector3(-fwd.z, 0, fwd.x);
     const move = new THREE.Vector3();
     const k = w.keys;
@@ -1383,7 +1513,7 @@ export class City3DView {
     this.last = now;
     if (this.info.view === 'walk') {
       this.stepWalk(dt);
-      this.offerOut(now);
+      if (!this.following) this.offerOut(now);
       warmRays(this.meshes, this.walk.pos.x, this.walk.pos.z, 60, 2);
     } else if (this.flight && this.controls) {
       const f = this.flight, t = Math.min(1, (now - f.at) / (f.dur * 1000)), e = t * t * (3 - 2 * t);
@@ -1401,6 +1531,7 @@ export class City3DView {
     this.tick(dt);
     if (this.shutters && this.info.epoch !== 'now') { const f = this.focus(); if (this.shutters.update(this.clock, f.x, f.z)) this.placeShadow(true); }
     for (const f of this.tickers) f(dt, now / 1000);
+    this.sound.frame(dt);
     this.sky?.mesh.position.copy(this.camera.position);
     this.clouds?.update(dt, this.tier === 'full');
     this.thin();
@@ -1470,6 +1601,7 @@ export class City3DView {
     this.closed = true;
     cancelAnimationFrame(this.raf);
     for (const f of this.cleanup) f();
+    this.sound.close();
     this.controls?.dispose();
     const mats = new Set<THREE.Material>();
     this.scene.traverse((o) => {

@@ -1114,11 +1114,11 @@
           "name": "Wikimedia Commons",
           "by": "The photographers, artists and recordists who share their work there",
           "what": {
-            "en": "Pictures of art, buildings, people, animals and plants, and animal calls and music clips, each with its author and licence.",
-            "es": "Imágenes de arte, edificios, personas, animales y plantas, y sonidos de animales y fragmentos musicales, cada uno con su autor y licencia.",
-            "pt": "Imagens de arte, edifícios, pessoas, animais e plantas, e sons de animais e trechos de música, cada um com seu autor e licença.",
-            "fr": "Des images d’œuvres, de bâtiments, de gens, d’animaux et de plantes, des cris d’animaux et des extraits musicaux, avec auteur et licence.",
-            "de": "Bilder von Kunst, Gebäuden, Menschen, Tieren und Pflanzen sowie Tierstimmen und Musikausschnitte, jeweils mit Urheber und Lizenz."
+            "en": "Pictures of art, buildings, people, animals and plants, and animal calls, music clips and street sounds, each with its author and licence.",
+            "es": "Imágenes de arte, edificios, personas, animales y plantas, y sonidos de animales, de calles y fragmentos musicales, cada uno con su autor y licencia.",
+            "pt": "Imagens de arte, edifícios, pessoas, animais e plantas, e sons de animais, de ruas e trechos de música, cada um com seu autor e licença.",
+            "fr": "Des images d’œuvres, de bâtiments, de gens, d’animaux et de plantes, des cris d’animaux, des bruits et des extraits musicaux, avec auteur et licence.",
+            "de": "Bilder von Kunst, Gebäuden, Menschen, Tieren und Pflanzen sowie Tierstimmen, Geräusche und Musikausschnitte, jeweils mit Urheber und Lizenz."
           },
           "licence": "Each file’s own licence",
           "licenceUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
@@ -1153,6 +1153,34 @@
           "licence": "CC0",
           "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
           "url": "https://www.makehumancommunity.org/"
+        },
+        {
+          "id": "radio-aporee",
+          "name": "radio aporee",
+          "by": "Its recordists, who share the sounds of places on the Internet Archive",
+          "what": {
+            "en": "A fountain, children playing and a night full of crickets, heard in the streets of Pompeii in 3D.",
+            "es": "Una fuente, niños que juegan y una noche llena de grillos, que se oyen en las calles de Pompeya en 3D.",
+            "pt": "Uma fonte, crianças brincando e uma noite cheia de grilos, que se ouvem nas ruas de Pompeia em 3D.",
+            "fr": "Une fontaine, des enfants qui jouent et une nuit pleine de grillons, à entendre dans les rues de Pompéi en 3D.",
+            "de": "Ein Brunnen, spielende Kinder und eine Nacht voller Grillen, zu hören in den Straßen von Pompeji in 3D."
+          },
+          "licence": "Public domain",
+          "url": "https://archive.org/details/radio-aporee-maps"
+        },
+        {
+          "id": "national-park-service",
+          "name": "National Park Service",
+          "by": "Yellowstone’s Sound Library, with the MSU Acoustic Atlas (Jennifer Jerrett)",
+          "what": {
+            "en": "A horse-drawn wagon, heard as the carts in the streets of Pompeii in 3D.",
+            "es": "Un carro tirado por caballos, que se oye como los carros en las calles de Pompeya en 3D.",
+            "pt": "Uma carroça puxada por cavalos, que se ouve como as carroças nas ruas de Pompeia em 3D.",
+            "fr": "Un chariot tiré par des chevaux, que l’on entend comme les charrettes dans les rues de Pompéi en 3D.",
+            "de": "Ein Pferdewagen, zu hören als die Karren in den Straßen von Pompeji in 3D."
+          },
+          "licence": "Public domain",
+          "url": "https://www.nps.gov/yell/learn/photosmultimedia/soundlibrary.htm"
         }
       ]
     },

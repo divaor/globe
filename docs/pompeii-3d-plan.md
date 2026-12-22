@@ -23,7 +23,7 @@ the app before Phase 3.
 | Look 2. Real materials | Scanned CC0 textures, weathering and wear, the ruins too | On the website (PR #137) | After v0.87.0, no version yet |
 | Look 3. Light and air | Sky light and bounced light, clouds, haze, sunbeams, an eye that adapts indoors | On the website (PR #138); 60 fps on Diego's phone | After v0.87.0, no version yet |
 | Look 4. Trees and the far town | The grown trees near and far, the fields and Vesuvius, small things left out from the air | On the website (PR #139); 55 to 60 fps on Diego's phone, 24 to 44 in the forum | After v0.87.0, no version yet |
-| 3. People and their day | Better-looking people (now MakeHuman's CC0 bodies) with daily plans, animals, carts, sound, follow a person | In four steps; the people (PR #140) and their day (PR #142) are on the website, the animals and carts are built | After v0.87.0, no version yet |
+| 3. People and their day | Better-looking people (now MakeHuman's CC0 bodies) with daily plans, animals, carts, sound, follow a person | In four steps; the people (PR #140), their day (PR #142) and the animals and carts (PR #143) are on the website; following someone and the sound are built | After v0.87.0, no version yet |
 | 4. Countryside and farming | Vineyards, olive groves, gardens, farm villas, the river port, the farming year | Planned | |
 | 5. Tours and finishing | Guided tours, quizzes, How sure polished, the eruption question | Planned | |
 | 6. The second city | The same tools for a new city and a new style of building | Planned | |
@@ -710,8 +710,8 @@ the House of the Faun, see the Stabian pool) are open on the tracker.
 |---|---|---|
 | 1. The people | MakeHuman's CC0 bodies in clothes that hang like cloth, walking, standing, talking and working like people | On the website (PR #140) |
 | 2. Their day | Where each one goes by the hour; shops that open and close; empty streets at night; children at play | On the website (PR #142) |
-| 3. Animals and carts | Donkeys at the mills, mules, dogs; carts in the ruts | Built |
-| 4. Sound, and following someone | The street, the market, the fountains; a day with a baker, a fuller, a girl fetching water, a candidate | Planned; needs Diego's answers to questions 2 to 4 below |
+| 3. Animals and carts | Donkeys at the mills, mules, dogs; carts in the ruts | On the website (PR #143) |
+| 4. Sound, and following someone | The street, the market, the fountains; a day with a baker, a fuller, a girl fetching water, a candidate | Built |
 
 ### Step 1: The people (on the website since 2026-12-21)
 
@@ -837,7 +837,7 @@ only at dusk; the plan file is 100 KB larger. Not yet tried on a phone.
 lantern; about 85 corner shops' back rooms overlap a neighbour's, which shows only from inside; and the steps' leftovers of
 step 1.
 
-### Step 3: Animals and carts (built)
+### Step 3: Animals and carts (on the website since 2026-12-22)
 
 **What it brings.**
 
@@ -904,23 +904,82 @@ animals on the full tier, 325 against 319 on the light tier; the time for a fram
 **Still short:** the carts keep to the main streets and always to the same routes; nobody loads or unloads them; a yoke's
 reins are not drawn; in the bakeries too small for a beast the mill still stands unused.
 
-### Step 4 (planned)
+### Step 4: Following someone, and sound (built)
 
-- **Enslaved people** shown as what they were (question 4 below).
-- **Background sound:** the street, the market, the fountains.
-- **Follow someone through their day:** a baker, a fuller, an enslaved girl fetching water, a man running for office.
-- **The crowd sized to the phone**, a believable crowd near the camera rather than all 11,000 people.
-- **A carried-over fix:** about 200 house floors have thin slivers where the floor shape is split into triangles.
-  The problem predates v0.85.0.
+**What it brings.**
+
+- **Four people to follow through their day,** from a list beside Go to: Faustus, a baker who was once enslaved; Hilarus, a
+  fuller; Elpis, a girl of about twelve who is enslaved and fetches the water; and Gaius Lucilius, who is running for
+  office. The camera goes along behind them, and a panel tells what each stop is about: 35 stops in all. Arrows go to the next
+  stop, the slider works as ever, a finger turns the camera round them.
+- **Anyone can be followed.** A tap on somebody in the street opens their card: what their day is about, whether they are
+  enslaved, freed or free, what they are doing, what has been found of people like them, and a button to follow them.
+- **They carry things:** water jugs on the shoulder, set down on the fountain's rim; loaves; folded cloth. The girl sweeps the
+  hall of the House of the Tragic Poet, the fuller treads cloth in a stall, and those who work with the candidate go about with
+  him: one of them, enslaved, whispers the names.
+- **The candidate's notice** can be read on a wall between the forum and the fullery, worded as the real ones were.
+- **The House of the Tragic Poet** is in the Go to list: its guard dog stands up behind the door.
+- **The sound button,** beside the others at the top: off until it is tapped. See "Sound" below.
+
+**Enslaved people (question 4, answered).** Said plainly, and shown at their work, with no scenes of violence.
+
+- Of the 7,100 people with a day of their own about 36% are enslaved and 21% freed (`roles.ts`). Nobody counted them; guesses for
+  the town go from a fifth to over a third.
+- Nothing in how they look tells who is enslaved, because nothing did: the cards say so, with Seneca's story of the dress
+  the Senate decided against. The toga and the stola, a citizen's dress, are the exceptions.
+- The man at the mill is named as enslaved, on the mill's card and on his own.
+
+**Whom to follow (question 3, answered).** Invented but typical people, so nothing false is said of anyone real. The houses, shops
+and fountains they go to are the town's own; the panel says that the person is invented.
+
+**How it is made.**
+
+- `lives.ts` has their stops as plain data: where, when, what they do there. `day.ts` works these four out before everyone else, so
+  the places they need are free, and the children are at their game when the girl stops to watch.
+- `follow.ts` places the camera: of several places round them the one with the clearest view, nearer where a wall is in the
+  way, and high enough for them to stand clear of the panel on a phone.
+- `crowd.ts` always has a body for whoever is followed. Carts and passers-by do not make room for the camera.
+- `scripts/test/pompeii-lives.mjs` tries all of it on the real town: everyone on time, on open ground, nobody else in their
+  place, every stop with its story.
+
+**Sound (question 2, answered).** Off until its button is tapped, and only then is anything fetched: 1.9 MB.
+
+- `hear.ts` works out what can be heard from where one stands: the people about, the fountains, carts, hooves, mills, workshops and
+  games, each on the side it is on; birds by day, crickets by night, the wind higher up. `sound.ts` plays it.
+- **Eight recordings,** CC0 or in the public domain: a crowd, a fountain in Provence, children in a square in Venice, crickets
+  in Languedoc, a rebuilt Roman mill, a horse-drawn wagon, a donkey and a cock. `scripts/data/city3d/sounds.mjs` cuts them out
+  of the originals and makes them equally loud; `SOURCES.md` says who made them. They were chosen and cut by their
+  measurements and their spectrograms, then Diego listened to them (2026-12-22): all eight stay; the children, the mill and the
+  cock were made about 4 dB louder, the fountain and the crickets 4 dB softer (`gain` in `sounds.ts`).
+- **Known gaps:** hooves, hammers, sparrows, the wind, one's own steps and a dog near by are worked out but silent, for want of
+  a recording. The crowd was recorded in a hall, the mill with a phone.
+
+**What it rests on.**
+
+- The bakery dug in Regio IX in 2023: no way out from the mills but through the owner's house, and barred windows (the park's
+  own report).
+- The loaf from Herculaneum stamped by "Celer, slave of Quintus Granius Verus".
+- The painted pillar from the fullery at VI 8, 20, now in Naples (inv. 9774): treading, brushing, the screw press. That urine's part
+  has been exaggerated, and that small fulleries probably rinsed at the street fountains, is Miko Flohr's view.
+- The inscription of the Temple of Isis (CIL X 846): Numerius Popidius Celsinus, six years old, a freedman's son.
+- Matthew Notarian's study of the fountains (2023): water was carried above all by women, children and the enslaved.
+- The painted notices, some 2,500 of them, from trades such as the mule drivers and the sack carriers (CIL IV 274); elections in
+  March or April, and office from 1 July; aediles born free and at least 25.
+- Seneca, On Clemency 1.24, for the Senate and the slaves' dress.
+
+**Still short:** the baker's bread is not seen being baked; the candidate's dinner is only a talk in the hall; the fullery's blocks
+are drawn like bar counters; nobody else treads or sweeps; the men at the mills do not go home. Not yet tried on a phone.
+
+**Carried over:** the crowd sized to the phone, and about 200 house floors with thin slivers where the floor shape is split into
+triangles (from before v0.85.0). The slivers need the town's files built again, some 30 MB more in the repository, so they wait
+for the next change that does so.
 
 **Open questions.**
 
 1. **How to make the people look better:** answered, by step 1.
-2. **Sound:** where would CC0 sounds come from, how much would they add to the download, and should they be on or
-   off by default?
-3. **The people to follow:** should they be invented but typical, or tied to real people the town records, such as
-   the candidates in the painted election notices?
-4. **How to show enslaved people,** about a third of the town, truthfully and with respect.
+2. **Sound:** answered: off until tapped; eight recordings, CC0 or public domain.
+3. **The people to follow:** answered: invented but typical.
+4. **How to show enslaved people:** answered, above.
 5. **One release or two:** answered: four steps, each on the website when it is ready.
 
 ## Phase 4: Countryside and farming (planned)
@@ -1001,7 +1060,8 @@ reins are not drawn; in the bakeries too small for a beast the mill still stands
 
 ## Known issues
 
-- **About 200 house floors with thin slivers** where the floor shape is split into triangles. Planned for Phase 3.
+- **About 200 house floors with thin slivers** where the floor shape is split into triangles. Waits for the next change that
+  builds the town's files again.
 - **Phone speed is unmeasured** since v0.84.0 and v0.85.0 added the street level and the houses. Diego's phone checks
   for both are open.
 - **v0.87.0's facade detail and street life aren't checked on a phone in the app:** they add about 500,000 vertices to
@@ -1018,9 +1078,9 @@ reins are not drawn; in the bakeries too small for a beast the mill still stands
 | # | Question | Phase |
 |---|---|---|
 | 1 | Better people: answered, MakeHuman's CC0 bodies (Phase 3, step 1) | 3 |
-| 2 | Sound: which sources, how big, on or off by default? | 3 |
-| 3 | People to follow: invented but typical, or real people the town records? | 3 |
-| 4 | How to show enslaved people truthfully and with respect | 3 |
+| 2 | Sound: answered, eight recordings, CC0 or public domain, off until tapped (Phase 3, step 4) | 3 |
+| 3 | People to follow: answered, invented but typical (Phase 3, step 4) | 3 |
+| 4 | How to show enslaved people: answered (Phase 3, step 4) | 3 |
 | 5 | Phase 3 in one release or two? | 3 |
 | 6 | A date slider for the farming year, and the default day | 4 |
 | 7 | How far outside the walls to build, and the data for the ancient landscape | 4 |
@@ -1057,6 +1117,9 @@ reins are not drawn; in the bakeries too small for a beast the mill still stands
 | `src/city3d/people.ts`, `walkers.ts`, `wear.ts`, `folk.ts`, `folk-look.ts`, `gait.ts` | Today's visitors; what all walkers share; what everyone wears; who is drawn, near to far; how they are drawn; how they move |
 | `scripts/data/city3d/hours.mjs`, `src/city3d/shops.ts`, `night.ts` | When each shop opens and closes; the shops' boards; the stars, the Moon and the lamps |
 | `src/city3d/beast-day.ts`, `animals.ts` | The animals and carts: their trips and their day; those near you, on their way |
+| `src/city3d/lives.ts`, `life-texts.ts`, `follow.ts` | The four people to follow: their stops, their stories, the camera and the panel |
+| `src/city3d/roles.ts`, `folk-cards.ts` | Who is enslaved, freed or free; what a tap on somebody tells |
+| `src/city3d/hear.ts`, `sound.ts`, `sounds.ts` | What can be heard from where one stands, how it is played, the recordings |
 | `src/city3d/beasts.ts`, `beast-look.ts`, `beast-gait.ts`, `beast-cards.ts` | How they are drawn, how they move, what a tap on one tells |
 | `scripts/data/city3d/beasts.py`, `public/data/city3d/beasts/` | The Blender script that builds the animals, the cart and the mill, and its file |
 | `scripts/data/city3d/townsfolk.py`, `public/data/city3d/people/` | The script that dresses the people in Blender (cloth simulation) and packs them for the app, and its files |
@@ -1087,4 +1150,10 @@ reins are not drawn; in the bakeries too small for a beast the mill still stands
 - [The site's opening hours](https://pompeiisites.org/en/visiting-info/timetables-and-tickets/)
 - [Pompeii's painted notices (World History Encyclopedia)](https://www.worldhistory.org/article/467/pompeii-graffiti-signs--electoral-notices), for the late drinkers
 - [Sir William Gell, Pompeiana (1832)](https://digi.ub.uni-heidelberg.de/diglit/gell1832bd1/0144), for the lamps found in the Forum Baths
+- [Pompeii's park on the bakery dug in 2023](https://pompeiisites.org/en/?p=50244)
+- [Miko Flohr on the fulleries of Roman Italy](https://books.openedition.org/pcjb/5127), and [the painted pillar of the fullery at VI 8, 20](https://imss.fi.it/pompei/natura/ena7.html)
+- [Matthew Notarian on Pompeii's street fountains (AJA 127, 2023)](https://www.journals.uchicago.edu/doi/10.1086/722233)
+- [Seneca, On Clemency 1.24](https://en.wikisource.org/wiki/Of_Clemency/Book_I); [the loaf stamped by Celer](https://en.wikipedia.org/wiki/Herculaneum_loaf); [the inscription of the Temple of Isis](https://pages.uoregon.edu/klio/im/re/Pompeii/pompeii.iseum.inscr)
+- [Elections in Pompeii (Naples museum)](https://artsandculture.google.com/story/elections-in-pompeii-national-archaeological-museum-of-naples/tgUBNHEcEscIJg?hl=en), [when they were held](https://www.antiquitatem.com/en/pompeii-electoral-graffiti-aedile-iivir/)
+- [Children's drawings found in 2024](https://www.smithsonianmag.com/smart-news/the-children-of-pompeii-saw-gladiators-fight-to-the-death-and-they-drew-graffiti-about-it-180984432/)
 - [KTX-Software, Khronos's tools for KTX2 textures](https://github.com/KhronosGroup/KTX-Software)
