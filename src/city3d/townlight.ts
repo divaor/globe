@@ -12,7 +12,10 @@ import { NodeMaterial, QuadMesh, type Node, type WebGPURenderer } from 'three/we
 import { dataUrl } from '../data/store';
 
 export type Time = 'then' | 'now';
-interface Info { at: [number, number]; size: [number, number]; cell: number; heights: [number, number]; off: number; max: number; faint: number; hours: number[]; ground: string[] }
+interface Info { at: [number, number]; size: [number, number]; cell: number; heights: [number, number]; off: number; max: number; faint: number; hours: number[]; ground: string[];
+  /** AD 79's oil lamps (Phase 3, step 2): the hours of the night their light is worked out for and its pictures, how many
+   * times more than the Sun's these hold, and every lamp: x, z, y, lit from, till. */
+  lamps?: { hours: number[]; files: string[]; times: number; at: [number, number, number, number, number][] } }
 
 /** What stands in until the files come, or if they don't. */
 const NONE: Info = { at: [-1, -1], size: [2, 2], cell: 1, heights: [1.5, 5], off: 0.9, max: 0.3, faint: 0.02, hours: [], ground: [] };
@@ -66,13 +69,15 @@ class Epoch {
   /** The ground's share of the sky's light, and the hour's bounced light. */
   readonly sky = texture(plate(1, 1, new Uint8Array([Math.round((EVEN / 127) * 255)]), THREE.RedFormat));
   readonly sun: THREE.RenderTarget;
-  private readonly pictures = new Map<number, THREE.DataTexture>();
-  private readonly coming = new Map<number, Promise<void>>();
+  private readonly pictures = new Map<string, THREE.DataTexture>();
+  private readonly coming = new Map<string, Promise<void>>();
   private readonly a = texture(new THREE.DataTexture(new Uint8Array(4), 1, 1));
   private readonly b = texture(new THREE.DataTexture(new Uint8Array(4), 1, 1));
   private readonly t = uniform(0);
   private readonly quad: QuadMesh;
-  private want: [number, number, number] | null = null;
+  /** Nothing at all, for today's ruins at night. */
+  private readonly gain = uniform(1);
+  private want: [string, string, number] | null = null;
   private drawn = '';
   asked = false;
   /** The ground's map as it came, for the eye (TownLight.at). */
@@ -92,16 +97,16 @@ class Epoch {
         const mean = s.r.mul(s.r).mul(info.max);
         return vec4(mean, share(s.g, mean), share(s.b, mean), share(select(high, up.g, up.r), mean));
       };
-      const v = mix(read(this.a), read(this.b), this.t).toVar(), d = v.x.mul(2).add(info.faint);
+      const v = mix(read(this.a), read(this.b), this.t).mul(this.gain).toVar(), d = v.x.mul(2).add(info.faint);
       return vec4(sqrt(v.x.div(info.max)), clamp(v.yzw.div(d).mul(0.5).add(0.5), 0, 1));
     })();
     this.quad = new QuadMesh(m);
   }
 
   /** The ground's map and the hour's pictures. */
-  async load(hour: number) {
+  async load(hour: number, night: boolean) {
     this.asked = true;
-    this.hour(hour);
+    this.hour(hour, night);
     const sky = pixels(dataUrl(`${this.base}sky-${this.name}.jpg`)).then((p) => {
       const one = new Uint8Array(p.width * p.height);
       for (let i = 0; i < one.length; i++) one[i] = p.data[i * 4];
@@ -115,16 +120,21 @@ class Epoch {
   }
 
   /** The hour asked for: its two nearest pictures fetched if need be, and blended once they are here. */
-  hour(hour: number) {
-    const H = this.info.hours;
+  hour(hour: number, night = false) {
+    const lamps = night ? this.info.lamps : null, H = lamps ? lamps.hours : this.info.hours;
     if (!this.asked || !H.length) return;
+    this.gain.value = night && (this.name === 'now' || !lamps) ? 0 : 1;
+    if (!this.gain.value) { this.draw(); return; }
+    const file = (i: number) => (lamps ? lamps.files[i] : `sun-${this.name}-${String(H[i]).padStart(2, '0')}.jpg`);
     let i = 0;
     while (i < H.length - 2 && hour > H[i + 1]) i++;
-    const f = Math.max(0, Math.min(1, (hour - H[i]) / (H[i + 1] - H[i])));
-    this.want = [H[i], H[i + 1], f];
-    for (const x of f <= 0 ? [H[i]] : f >= 1 ? [H[i + 1]] : [H[i], H[i + 1]]) {
+    let f = Math.max(0, Math.min(1, (hour - H[i]) / (H[i + 1] - H[i])));
+    // (From before dawn to the evening there is no in-between.)
+    if (lamps && i === 0) f = hour < 12 ? 0 : 1;
+    this.want = [file(i), file(i + 1), f];
+    for (const x of f <= 0 ? [file(i)] : f >= 1 ? [file(i + 1)] : [file(i), file(i + 1)]) {
       if (this.pictures.has(x) || this.coming.has(x)) continue;
-      this.coming.set(x, pixels(dataUrl(`${this.base}sun-${this.name}-${String(x).padStart(2, '0')}.jpg`)).then((p) => {
+      this.coming.set(x, pixels(dataUrl(`${this.base}${x}`)).then((p) => {
         this.pictures.set(x, plate(p.width, p.height, p.data));
         this.draw();
       }).catch(() => { /* the hour before stays */ }).finally(() => this.coming.delete(x)));
@@ -137,7 +147,7 @@ class Epoch {
     const [h0, h1, f] = this.want, p0 = this.pictures.get(h0), p1 = this.pictures.get(h1), a = p0 ?? p1, b = p1 ?? p0;
     // One of the two still on its way: the other alone, if it is the one that counts most.
     if (!a || !b) return;
-    const t = p0 && p1 ? f : 0, key = `${a.id} ${b.id} ${t}`;
+    const t = p0 && p1 ? f : 0, key = `${a.id} ${b.id} ${t} ${this.gain.value}`;
     if (key === this.drawn) return;
     this.drawn = key;
     this.a.value = a; this.b.value = b; this.t.value = t;
@@ -173,14 +183,14 @@ export class TownLight {
   }
 
   /** The files beside the city's (`base`: their folder). `unzip`: reads one of the city's gzipped files. */
-  static async load(base: string, renderer: WebGPURenderer, unzip: (url: string) => Promise<ArrayBuffer>, hour: number): Promise<TownLight> {
+  static async load(base: string, renderer: WebGPURenderer, unzip: (url: string) => Promise<ArrayBuffer>, hour: number, night = false): Promise<TownLight> {
     try {
       const [info, bytes] = await Promise.all([
         fetch(dataUrl(`${base}light.json`)).then((r) => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json() as Promise<Info>; }),
         unzip(dataUrl(`${base}light.bin`)),
       ]);
       const t = new TownLight(info, base, renderer, new VertexLight(new Uint8Array(bytes)), true);
-      await t.times.then.load(hour);
+      await t.times.then.load(hour, night);
       return t;
     } catch {
       return new TownLight(NONE, base, renderer, new VertexLight(null), false);
@@ -192,8 +202,12 @@ export class TownLight {
     return new VertexLight(b && new Uint8Array(b));
   }
   /** Today's light, once AD 79 is on the screen. */
-  async today(hour: number) { if (this.found && !this.times.now.asked) await this.times.now.load(hour); }
-  hour(hour: number) { this.times.then.hour(hour); this.times.now.hour(hour); }
+  async today(hour: number, night = false) { if (this.found && !this.times.now.asked) await this.times.now.load(hour, night); }
+  /** `night`: the lamps' light in place of the Sun's. */
+  hour(hour: number, night = false) { this.times.then.hour(hour, night); this.times.now.hour(hour, night); }
+  get lamps() { return this.info.lamps?.at ?? []; }
+  /** The lamps' light, in the units of the pictures: how much stronger than the Sun's scale they are kept at. */
+  get lampTimes() { return this.info.lamps?.times ?? 1; }
 
   /** The share of the sky's light on the ground about a place (metres east and south), or null where there is no map. */
   at(time: Time, x: number, z: number): number | null {

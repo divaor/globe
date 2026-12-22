@@ -20,6 +20,7 @@ import { gzipSync } from 'node:zlib';
 import { union, diff, inter, square, bufferLine, grow, mpArea, ringArea, inMP, inPoly, inRing, segDist, edges, SegIndex, clipLine, len, rng, hash, noise1 } from '../geom.mjs';
 import { Meshes, wall, roof, roofField, floor, rim, box, lathe, quad, tri, pack } from '../mesh.mjs';
 import { frontFrame, fillOpenings, eaves, balcony as drawBalcony, notice } from '../facade.mjs';
+import { hoursOf } from '../hours.mjs';
 
 const SRC = 'scripts/data/city3d/pompeii';
 const OUT = 'public/data/city3d/pompeii';
@@ -898,6 +899,7 @@ const streetOf = (p) => { const k = sIdx.near(p, 14); return k ? SS[k.i].st : nu
 const SHOPS = new Set(['shop', 'bar', 'bakery', 'fullery']);
 const FR = { units: 0, shops: 0, shut: 0, noRoom: 0, shrines: 0, doors: 0, open: 0, windows: 0, balconies: 0, notices: 0, benches: 0, frames: 0, counters: 0, ovens: 0, amphorae: 0 };
 const shopsOut = []; // where people stop: in front of an open shop (for people.ts)
+const doorsOut = []; // the street doors people come and go by
 const shrinesOut = []; // the street shrines, for their cards
 const amph = [[0.001, 0], [0.17, 0.3], [0.2, 0.6], [0.06, 0.95], [0.05, 1.08], [0.001, 1.1]];
 function frontage(lot, kind, a, b, L, d, n, leftIn, mats, faces, e, ends) {
@@ -970,6 +972,7 @@ function frontage(lot, kind, a, b, L, d, n, leftIn, mats, faces, e, ends) {
       const dw = dHere !== undefined ? 1.5 : use === 'door2' ? 1.1 : big ? 2.1 : 1.5, head = use === 'door2' ? FLOOR + 2.4 : big ? FLOOR + 3.5 : FLOOR + 2.8;
       const cd = dHere ?? c;
       ops.push({ t0: cd - dw / 2, t1: cd + dw / 2, sill: FLOOR, head, kind: 'door', use, open: dHere !== undefined, frame: use === 'door' && (big || rand() < 0.2), bench: use === 'door' && big && walk > 1.05 && rand() < 0.6 });
+      if (dHere === undefined) doorsOut.push([...P(cd, T + 0.5), Math.atan2(-n[1], -n[0])].map(r2));
       FR.doors++;
     } else if (!two && kind === 'house' && rand() < 0.45) {
       // A small window high up in a bare wall.
@@ -1014,13 +1017,18 @@ function frontage(lot, kind, a, b, L, d, n, leftIn, mats, faces, e, ends) {
   for (const r of rooms) {
     const { s0, s1, depth, q, use } = r;
     const ce = [lot.seed, 2, lot.cert, 0];
-    const room = [[P(s0, -T), P(s1, -T), P(s1, -T - depth), P(s0, -T - depth), P(s0, -T)]];
+    // (Its side walls and its back: the front is the opening. A wall there too, seen only from inside, kept the street's
+    // light out of every shop, and whoever had walked into one could not see out: Phase 3, step 2.)
+    const room = [[P(s1, -T), P(s1, -T - depth), P(s0, -T - depth), P(s0, -T)]];
     rim(M, [room], FLOOR, FLOOR + 3.4, 'plaster-in', 'then', [Math.floor(rand() * 255), 0, lot.cert, 0], false);
     const c0 = P(s0, -T), c1 = P(s1, -T), c2 = P(s1, -T - depth), c3 = P(s0, -T - depth);
     quad(M, 'wood', 'then', [[...c0, FLOOR + 3.4], [...c3, FLOOR + 3.4], [...c2, FLOOR + 3.4], [...c1, FLOOR + 3.4]], [0, 0, -1], [[0, 0], [0, depth], [s1 - s0, depth], [s1 - s0, 0]], ce);
+    // Where a garden comes up to the street, the room is taken out of it (with its courtyard's walls, below).
+    if (lot.courts.length) (lot.shopRooms ??= []).push([[P(s0, T + 0.2), P(s1, T + 0.2), P(s1, -T - depth), P(s0, -T - depth), P(s0, T + 0.2)]]);
     const ow = q.t1 - q.t0, mid = (q.t0 + q.t1) / 2;
     const at = (along, dd) => P(mid + along, -T - dd);
-    shopsOut.push({ at: P(mid, T + 0.9).map(r2), face: Math.round(Math.atan2(-n[1], -n[0]) * 100) / 100, kind: use, w: Math.round(ow * 10) / 10 });
+    const front = P(mid, T + 0.9).map(r2);
+    shopsOut.push({ at: front, face: Math.round(Math.atan2(-n[1], -n[0]) * 100) / 100, kind: use, w: Math.round(ow * 10) / 10, h: r2(q.head - q.sill), in: 1.02, hours: hoursOf(use, front) });
     if (use === 'bar' && ow > 1.8) {
       const cl = ow - 1.1;
       box(M, 'counter', 'then', at(-0.25, 0.75), FLOOR, cl, 0.6, 0.95, ang, ce);
@@ -1172,12 +1180,16 @@ for (const lot of lots) {
   // The courtyards: the walls round them, the basin under the atrium's opening, the garden and its columns.
   for (const c of lot.courts) {
     const ce = [lot.seed, 0, c.src === 'osm' ? SURE.recorded : lot.cert, e[3]];
-    rim(M, c.mp, FLOOR, lot.eave, 'plaster-out', 'then', ce, false);
+    // Round the shops that stand in it, which get a floor of their own there.
+    const shops = (lot.shopRooms ?? []).filter((r) => inter([r], c.mp).length);
+    const ground = shops.length ? diff(c.mp, ...shops.map((r) => [r])) : c.mp;
+    for (const r of shops) floor(M, inter([r], c.mp), FLOOR, 'floor', 'then', [lot.seed, 2, lot.cert, 0]);
+    rim(M, ground, FLOOR, lot.eave, 'plaster-out', 'then', ce, false);
     if (c.kind === 'compluvium') {
       floor(M, c.mp, FLOOR, 'marble', 'then', [lot.seed, 2, lot.cert, 0]);
       const g = grow(c.mp, -0.35);
       if (g.length) floor(M, g, FLOOR + 0.04, 'water', 'then', [0, 2, lot.cert, 0]);
-    } else floor(M, c.mp, FLOOR, 'garden', 'then', [lot.seed, 2, c.src === 'osm' ? SURE.recorded : lot.cert, 0]);
+    } else floor(M, ground, FLOOR, 'garden', 'then', [lot.seed, 2, c.src === 'osm' ? SURE.recorded : lot.cert, 0]);
     for (const p of c.cols) lathe(M, 'column', 'then', p, FLOOR, colProfile(lot.eave - FLOOR - 0.05), 6, [lot.seed, 2, lot.cert, 0]);
   }
 }
@@ -2295,6 +2307,31 @@ spots.unshift({ id: 'crossroads', name: TT.crossroads, at: [0, 0], dist: 110 });
 const kinds = Object.fromEntries([...Object.entries(P0.kinds), ...Object.entries(TT.kinds)].map(([k, v]) => [k, { name: loc(v.name), text: loc(v.text), today: loc(v.today) }]));
 console.log(`cards ${cards.length} (${cards.filter((c) => c.text).length} with their own text), labels ${labels.length}, spots ${spots.length}`);
 
+// Some fronts have a neighbour's wall or the town's right across them, where the outlines overlap: no shop there for
+// anyone to go to (Phase 3, step 2). Looked for along a line from where a customer stands to the boards' groove.
+function walledUp(s) {
+  const dx = Math.cos(s.face), dy = Math.sin(s.face), h = FLOOR + 1.3;
+  for (const list of M.parts.values()) for (const b of list) {
+    if (b.layer === 'now' || (b.mat !== 'plaster-out' && b.mat !== 'ashlar') || Math.abs(b.ox - s.at[0]) > 200 || Math.abs(b.oy - s.at[1]) > 200) continue;
+    const P = (i) => [b.pos[i * 3] + b.ox - s.at[0], b.oy - b.pos[i * 3 + 2] - s.at[1], b.pos[i * 3 + 1] - h];
+    for (let t = 0; t < b.idx.length; t += 3) {
+      const A = P(b.idx[t]), B = P(b.idx[t + 1]), C = P(b.idx[t + 2]);
+      if (Math.min(A[2], B[2], C[2]) > 0 || Math.max(A[2], B[2], C[2]) < 0 || Math.min(A[0], B[0], C[0]) > 1.5 || Math.max(A[0], B[0], C[0]) < -1.5 || Math.min(A[1], B[1], C[1]) > 1.5 || Math.max(A[1], B[1], C[1]) < -1.5) continue;
+      // Where the wall's plane is met along the way in, and whether that is on the triangle.
+      const u = [B[0] - A[0], B[1] - A[1], B[2] - A[2]], v = [C[0] - A[0], C[1] - A[1], C[2] - A[2]], n = [u[1] * v[2] - u[2] * v[1], u[2] * v[0] - u[0] * v[2], u[0] * v[1] - u[1] * v[0]], k = n[0] * dx + n[1] * dy;
+      if (Math.abs(k) < 1e-9) continue;
+      const far = (n[0] * A[0] + n[1] * A[1] + n[2] * A[2]) / k;
+      if (far < 0 || far > s.in + 0.05) continue;
+      const Q = [dx * far, dy * far, 0], on = (p, q) => ((q[0] - p[0]) * n[1] - (q[1] - p[1]) * n[0]) * (Q[2] - p[2]) + ((q[1] - p[1]) * n[2] - (q[2] - p[2]) * n[1]) * (Q[0] - p[0]) + ((q[2] - p[2]) * n[0] - (q[0] - p[0]) * n[2]) * (Q[1] - p[1]);
+      const a = on(A, B), c = on(B, C), e = on(C, A);
+      if ((a >= 0 && c >= 0 && e >= 0) || (a <= 0 && c <= 0 && e <= 0)) return true;
+    }
+  }
+  return false;
+}
+const shopsOpen = shopsOut.filter((s) => !walledUp(s));
+console.log(`shops ${shopsOpen.length} (${shopsOut.length - shopsOpen.length} walled up)`);
+
 // ---- The plan and the meshes ------------------------------------------------------------------------------------------
 const plan = {
   about: "Pompeii inside its walls in AD 79 and today, made by scripts/data/city3d/pompeii/build-city.mjs from OpenStreetMap (© OpenStreetMap contributors, ODbL) and rules. Metres east (x) and north (y) of the crossroads of Via dell'Abbondanza and Via Stabiana, which build.mjs makes apart.",
@@ -2320,6 +2357,9 @@ const plan = {
     return { ...(lot.place ? { h: `o${lot.place.id}` } : {}), o: lot.o.map(r2), f: lot.f.map((v) => Math.round(v * 1e4) / 1e4), l: lot.l.map((v) => Math.round(v * 1e4) / 1e4), doors: doors.map((p) => p.map(r2)), r: rows };
   }),
   dug: DUG.map((poly) => ring2(simplify(poly[0], 1))),
+  // The open shops and the doors of the houses that stay shut (Phase 3, step 2), for the people and their day: where one
+  // stands before each, which way is in; a shop's opening (w, h), how far in its boards stood, when it opens and closes.
+  shops: shopsOpen, doors: doorsOut,
   meshes: null, bin: 'city.bin',
 };
 const NO_UV = new Set(['roof', 'floor', 'garden', 'marble', 'ruinfloor', 'sidewalk', 'meadow', 'water', 'tree', 'slabs', 'sand']);

@@ -21,8 +21,11 @@ export interface City3DDef {
    * north. In a place without one they stand as near its middle as they can. */
   stands?: Record<string, { at: [number, number]; look: [number, number] }>;
   /** Open squares where people walk across and stand about: along the middle from one end to the other, and how far to
-   * each side it is clear. */
-  squares?: { from: [number, number]; to: [number, number]; half: number }[];
+   * each side it is clear; `ways`: how one comes in from the streets round it; `school`: where a teacher has his class,
+   * under the colonnade. */
+  squares?: { from: [number, number]; to: [number, number]; half: number; ways?: [number, number][][]; school?: [number, number] }[];
+  /** The public baths that were open: their street doors, and how many of ten bathers went to each. */
+  baths?: { at: [number, number]; share: number }[];
   /** The day the Sun is worked out for: year (AD), month, day of the proleptic Gregorian calendar. */
   day: [number, number, number];
   /** That day in words. */
@@ -43,7 +46,13 @@ export const CITIES_3D: City3DDef[] = [{
   day: [79, 10, 15],
   dayName: () => L('a day in October, AD 79', 'un día de octubre del 79 d. C.'),
   then: () => L('AD 79', '79 d. C.'),
-  squares: [{ from: [-256, -110], to: [-295, -18], half: 17 }], // the forum
+  squares: [{ // the forum
+    from: [-256, -110], to: [-295, -18], half: 17, school: [-254.9, -60.7],
+    ways: [[[-282.9, -15.6], [-292.5, -24]], [[-314.2, -22.8], [-292.5, -24]], [[-317.4, 1.7], [-303.1, -15.7], [-292.5, -24]], [[-297.8, 18.3], [-293.1, -7.9], [-292.5, -24]],
+      [[-240, -93.2], [-251.3, -98.7], [-257.9, -105.4]], [[-281.2, -105.1], [-257.9, -105.4]], [[-266.6, -129.9], [-257.9, -105.4]], [[-225.7, -41.5], [-248.1, -48.9], [-255.5, -51.3], [-281.4, -50.2]]],
+  }],
+  // The Forum Baths, by the men's door, and the Stabian Baths, partly under repair since the earthquake.
+  baths: [{ at: [-352.4, 31.1], share: 7 }, { at: [-34.08, -18.72], share: 3 }],
   stands: {
     crossroads: { at: [2.5, -6], look: [-6, 15] }, // up Via Stabiana, to Vesuvius
     ow395802069: { at: [-268, -82], look: [-303, 0] }, // the forum, before the Temple of Jupiter

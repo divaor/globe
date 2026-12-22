@@ -6,7 +6,7 @@
 import * as THREE from 'three';
 import { MeshPhysicalNodeMaterial, PhysicalLightingModel } from 'three/webgpu';
 import {
-  Fn, If, abs, attribute, clamp, cos, dot, float, floor, frontFacing, fwidth, int, max, min, mix, normalView, normalize, pow, select, sin, smoothstep, texture, transformNormalToView, varying, vec2, vec3, vec4,
+  Fn, If, abs, attribute, clamp, cos, dot, float, floor, frontFacing, fwidth, int, interleavedGradientNoise, max, min, mix, normalView, normalize, pow, screenCoordinate, select, sin, smoothstep, texture, transformNormalToView, varying, vec2, vec3, vec4,
 } from 'three/tsl';
 import { BONES, MIDDLE, ROWS } from './gait';
 import { lightUp } from './materials';
@@ -79,8 +79,10 @@ export function folkMaterial(near: boolean, picture: THREE.Texture, moves: THREE
   const stripe = line(abs(abs(uv.x).sub(0.115)), 0.0085).mul(first);
   const border = line(min(min(float(BORDER[0] / 2).sub(abs(uv.x)), uv.y), float(BORDER[1]).sub(uv.y)), EDGE).mul(laid.z);
   const sleeve = line(min(abs(uv.x).sub(SLEEVE[0]), float(SLEEVE[1]).sub(uv.y)).negate(), 0).mul(laid.w);
-  const other = max(max(stripe, border), sleeve), second = varying(select(is(SLEEVED), cloth2.rgb, trim.rgb));
-  const dyed = mix(tint, second, other);
+  const other = max(max(stripe, border), sleeve), second = varying(vec4(select(is(SLEEVED), cloth2.rgb, trim.rgb), skin.w));
+  const dyed = mix(tint, second.rgb, other);
+  // Coming out of a door, or gone in: point by point (what comes with the skin is how much of them is not there).
+  m.maskNode = second.w.lessThan(interleavedGradientNoise(screenCoordinate.xy).mul(0.998).add(0.001));
   let paint;
   if (near) {
     const i = LAYERS.findIndex((l) => l.name === 'linen'), [w, h] = LAYERS[i].size;

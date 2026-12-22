@@ -18,6 +18,7 @@ import { gzipSync } from 'node:zlib';
 import { union, diff, inter, square, bufferLine, grow, mpArea, inMP, inPoly, segDist, edges, SegIndex, clipLine, len, rng, hash, noise1, natatio } from '../geom.mjs';
 import { Meshes, wall, halfTurn, roof, roofField, floor, rim, box, lathe, quad, stone, beam, drum, pack } from '../mesh.mjs';
 import { frontFrame, fillOpenings, eaves, balcony as drawBalcony, notice } from '../facade.mjs';
+import { hoursOf } from '../hours.mjs';
 
 const SRC = 'scripts/data/city3d/pompeii';
 const OUT = 'public/data/city3d/pompeii';
@@ -697,7 +698,9 @@ for (const u of units) {
   const op = u.ops.find((q) => q.kind === 'shop');
   const ow = op ? op.t1 - op.t0 : 0;
   // In front of the opening: where people stop.
-  shops.push({ at: at(0, -1.1).map((v) => Math.round(v * 100) / 100), face: Math.round(Math.atan2(n[1], n[0]) * 100) / 100, kind: u.use, w: Math.round(ow * 10) / 10 });
+  const front = at(0, -1.1).map((v) => Math.round(v * 100) / 100), hours = hoursOf(u.use, front);
+  // (With how high the opening is, how far in from there its boards stood, and when it opens and closes.)
+  shops.push({ at: front, face: Math.round(Math.atan2(n[1], n[0]) * 100) / 100, kind: u.use, w: Math.round(ow * 10) / 10, ...(hours && ow ? { h: Math.round((op.head - op.sill) * 100) / 100, in: 0.97, hours } : {}) });
   if (u.use === 'bar' && ow > 1.8) {
     const cl = ow - 1.2;
     if (!inside(at(-0.3, 1.75))) continue;
@@ -909,6 +912,8 @@ const plan = {
   places: planPlaces,
   kinds: Object.fromEntries(Object.entries(TXT.kinds).map(([k, v]) => [k, { name: loc(v.name), text: loc(v.text), today: loc(v.today) }])),
   shops,
+  // The street doors, for the people who live behind them: where they step out (x, y), and which way is in.
+  doors: units.filter((u) => u.use === 'door' || u.use === 'bathsdoor').map((u) => { const { p } = pointAt(u.r, u.mid), n = u.nin; return [p[0] - n[0] * 0.75, p[1] - n[1] * 0.75, Math.atan2(n[1], n[0])].map(r2); }),
   gardens: courts.filter((c) => c.kind !== 'compluvium' && c.kind !== 'pool').map((c) => ({ kind: c.kind, rings: c.mp.map((p) => ring2(p[0])) })),
   blocks: blocks.map((p) => ring2(p[0])),
   meshes: null, bin: 'crossroads.bin',

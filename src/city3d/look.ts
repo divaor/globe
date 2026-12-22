@@ -40,15 +40,19 @@ const mv = (m: Node<'mat3'>, v: Node<'vec3'>) => m.mul(v) as unknown as Node<'ve
 // 95% of the frame across, blurred: fitted within 0.03 of Blender's). Both in the light before the exposure, where
 // Blender's compositor works. The glow and the lens's colour fringe need the whole picture: shade.ts, full tier.
 const SLOPE = vec3(1.03, 1.0, 0.95), OFFSET = vec3(0.004, 0.003, 0.002), POWER = vec3(1, 1, 1.02);
-export const FINISH = { grade: uniform(1), vignette: uniform(0.78) };
-const finish = (colour: Node<'vec3'>) => {
-  const graded = mix(colour, pow(max(colour.mul(SLOPE).add(OFFSET), 0), POWER), FINISH.grade);
+export const FINISH = { grade: uniform(1), vignette: uniform(0.78), night: uniform(0) };
+// (The lift is a fixed amount of light: at night, opened up two hundredfold, it would veil the whole picture, so it goes as the
+// eye opens further than for the darkest room by day.)
+const finish = (colour: Node<'vec3'>, exposure: Node<'float'>) => {
+  const graded = mix(colour, pow(max(colour.mul(SLOPE).add(OFFSET.div(pow(max(exposure.div(12), 1), 2))), 0), POWER), FINISH.grade);
   const r = length(screenUV.sub(0.5).div(0.475));
-  return graded.mul(mix(float(1), FINISH.vignette, smoothstep(0.45, 1.45, r)));
+  // In the dark the eye sees little colour, and what there is bluer; by a lamp's light it sees it all again.
+  const l = dot(graded, vec3(0.2126, 0.7152, 0.0722)), rods = float(1).sub(smoothstep(0.012, 0.11, l.mul(exposure))).mul(FINISH.night).mul(0.78);
+  return mix(graded, vec3(0.78, 0.97, 1.36).mul(l), rods).mul(mix(float(1), FINISH.vignette, smoothstep(0.45, 1.45, r)));
 };
 
 export const agxBlender = Fn(([colour, exposure]: [Node<'vec3'>, Node<'float'>]) => {
-  const c = mv(INSET, mv(SRGB_TO_2020, finish(colour).mul(exposure)));
+  const c = mv(INSET, mv(SRGB_TO_2020, finish(colour, exposure).mul(exposure)));
   const t = clamp(log2(max(c, 1e-10)).sub(MIN_EV).div(MAX_EV - MIN_EV), 0, 1).toVar();
   let y: Node<'vec3'> = vec3(CURVE[0]);
   for (let i = 1; i < CURVE.length; i++) y = y.mul(t).add(CURVE[i]);
@@ -95,6 +99,11 @@ export const AIR_G = 0.75, SCATTER_TINT = [1, 0.86, 0.7];
 const HAZE_G = 0.6;
 /** The light tier's share of the Sun's light in the streets' air (airGlow below). */
 export const AIR_GLOW = 0.3;
+/** The night: its light on open ground, in the Sun's units; its colours low down and overhead; and how much of the way the
+ * eye goes in getting used to it. */
+const NIGHT = 0.001, NIGHT_LOW = [0.62, 0.78, 1.12], NIGHT_HIGH = [0.2, 0.31, 0.62], NIGHT_EYE = 0.72, NIGHT_DOME = 0.4;
+/** What a sky of those colours gives level ground: its brightness over the half sphere, by the cosine. */
+const NIGHT_SUM = (() => { const l = (c: number[]) => 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]; let s = 0; for (let i = 0; i < 64; i++) { const y = (i + 0.5) / 64, f = Math.sqrt(y); s += ((l(NIGHT_LOW) * (1 - f) + l(NIGHT_HIGH) * f) * y * 2 * Math.PI) / 64; } return s; })();
 /** Light thrown forwards by fine dust, for the cosine of its turn from the Sun's way (Henyey–Greenstein). */
 export const phase = (g: number, cos: Node<'float'>) => float((1 - g * g) / (4 * Math.PI)).div(pow(float(1 + g * g).sub(cos.mul(2 * g)), 1.5));
 /** How much of the sky's blue the haze keeps. */
@@ -150,6 +159,9 @@ export class PhotoLight {
   readonly hazeColour = uniform(new THREE.Vector3()).setGroup(renderGroup);
   readonly sunHaze = uniform(new THREE.Vector3()).setGroup(renderGroup);
   readonly sunDir = uniform(new THREE.Vector3(0, 1, 0)).setGroup(renderGroup);
+  /** The night's own sky, from dusk to dark (0 to 1): a deep blue, paler low down, with next to no light of its own. */
+  readonly night = uniform(0).setGroup(renderGroup);
+  readonly nightScale = uniform(0).setGroup(renderGroup);
   /** How much of the Sun's light the streets' air and the haze scatter towards the eye, against the look target's (1).
    * On the full tier the air's is worked out with the shadows in it (beams.ts: the sunbeams), and this is 0; on the
    * light tier it takes no account of them, and is held low so that the near walls of a street in shade don't wash
@@ -176,11 +188,17 @@ export class PhotoLight {
     this.env.colorSpace = THREE.LinearSRGBColorSpace;
   }
 
+  /** The night sky's colour at a height (the sine of it), for the dome: darker than its light would have it, or a street
+   * dark enough for night would lie under a sky as pale as dusk. */
+  nightAt(y: Node<'float'>) { return mix(vec3(...NIGHT_LOW), vec3(...NIGHT_HIGH), pow(clamp(y, 0, 1), 0.5)).mul(this.nightScale).mul(NIGHT_DOME) as unknown as Node<'vec3'>; }
+
   /** The hour's light from the Sun's direction and height. Twilight fades the sky towards night after sunset. */
   update(dir: THREE.Vector3, alt: number) {
     const fade = clamp01((alt + 2) / 3);
     this.sun = sunStrength(alt) * fade;
-    const skyLevel = (sunStrength(alt) * Math.sin(rad(Math.max(alt, 1)))) / sunOverSky(alt) * (0.04 + 0.96 * clamp01((alt + 6) / 7));
+    let skyLevel = (sunStrength(alt) * Math.sin(rad(Math.max(alt, 1)))) / sunOverSky(alt) * (0.04 + 0.96 * clamp01((alt + 6) / 7));
+    const n = clamp01((-alt - 4) / 8), dark = n * n * (3 - 2 * n);
+    this.night.value = FINISH.night.value = dark;
     const px = new Float32Array(W * H * 3), c = [0, 0, 0], hor = [0, 0, 0];
     let unit = 0, nh = 0;
     for (let j = H / 2; j < H; j++) {
@@ -197,6 +215,17 @@ export class PhotoLight {
     const scale = skyLevel / Math.max(unit, 1e-9);
     this.skyScale.value = scale;
     this.hor = hor.map((v) => (v / nh) * scale);
+    if (dark > 0) {
+      // Night comes in as the day goes: the picture all round, and the horizon's colour for the haze.
+      const s = NIGHT / NIGHT_SUM;
+      this.nightScale.value = s;
+      for (let j = H / 2; j < H; j++) {
+        const f = Math.sqrt(Math.sin(((j + 0.5) / H - 0.5) * Math.PI)), c = NIGHT_LOW.map((v, k) => (v + (NIGHT_HIGH[k] - v) * f) * s);
+        for (let i = 0; i < W; i++) for (let k = 0; k < 3; k++) { const o = (j * W + i) * 3 + k; px[o] = px[o] * (1 - dark) + (c[k] / scale) * dark; }
+      }
+      this.hor = this.hor.map((v, k) => v * (1 - dark) + NIGHT_LOW[k] * s * dark);
+      skyLevel = skyLevel * (1 - dark) + NIGHT * dark;
+    }
     this.level = this.sun * Math.max(0, Math.sin(rad(alt))) + skyLevel;
     // What the air and the haze throw towards the eye of the light all round them, but for the Sun's own: the mean of
     // the sky's above and the ground's below. The haze is dust as much as air, so greyer than the sky.
@@ -208,17 +237,18 @@ export class PhotoLight {
     // The ground below the horizon: a fifth of the sky's light on it thrown back, a little warm. (The Sun's light that
     // the ground throws back is the town's own, townlight.ts.)
     const back = (0.2 * skyLevel) / Math.PI;
-    const tint = [1.05, 0.97, 0.85];
+    const tint = [1.05, 0.97, 0.85], keeps = LIGHT_TUNE.saturation + (0.6 - LIGHT_TUNE.saturation) * dark, warm = LIGHT_TUNE.warm * (1 - dark);
     for (let j = 0; j < H; j++) for (let i = 0; i < W; i++) {
       const o = (j * W + i) * 3, q = (j * W + i) * 4, below = j < H / 2;
       const l = px[o] * LUM[0] + px[o + 1] * LUM[1] + px[o + 2] * LUM[2];
-      for (let k = 0; k < 3; k++) this.data[q + k] = THREE.DataUtils.toHalfFloat(below ? back * tint[k] : (l + (px[o + k] - l) * LIGHT_TUNE.saturation) * scale * LIGHT_TUNE.sky * (1 + LIGHT_TUNE.warm * [0.25, 0.05, -0.2][k]));
+      for (let k = 0; k < 3; k++) this.data[q + k] = THREE.DataUtils.toHalfFloat(below ? back * tint[k] : (l + (px[o + k] - l) * keeps) * scale * LIGHT_TUNE.sky * (1 + warm * [0.25, 0.05, -0.2][k]));
       this.data[q + 3] = THREE.DataUtils.toHalfFloat(1);
     }
     this.env.needsUpdate = true;
     this.env.needsPMREMUpdate = true;
     // As in the look target: three quarters of the way to a fixed brightness, as an eye adapts.
-    this.exposure = Math.pow(4 / Math.max(this.level, 1e-3), 0.75);
+    // At night it gives up part of the way: a dark street should look dark.
+    this.exposure = Math.pow(4 / Math.max(this.level, 1e-4), 0.75) * (1 - (1 - NIGHT_EYE) * dark);
   }
 
   /** The haze, for the scene's fogNode: what of the light from a point is lost on its way to the eye, and what the

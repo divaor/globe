@@ -23,7 +23,7 @@ the app before Phase 3.
 | Look 2. Real materials | Scanned CC0 textures, weathering and wear, the ruins too | On the website (PR #137) | After v0.87.0, no version yet |
 | Look 3. Light and air | Sky light and bounced light, clouds, haze, sunbeams, an eye that adapts indoors | On the website (PR #138); 60 fps on Diego's phone | After v0.87.0, no version yet |
 | Look 4. Trees and the far town | The grown trees near and far, the fields and Vesuvius, small things left out from the air | On the website (PR #139); 55 to 60 fps on Diego's phone, 24 to 44 in the forum | After v0.87.0, no version yet |
-| 3. People and their day | Better-looking people (now MakeHuman's CC0 bodies) with daily plans, animals, carts, sound, follow a person | In four steps; the first, the people themselves, is on the website (PR #140) | After v0.87.0, no version yet |
+| 3. People and their day | Better-looking people (now MakeHuman's CC0 bodies) with daily plans, animals, carts, sound, follow a person | In four steps; the people themselves are on the website (PR #140), their day is built | After v0.87.0, no version yet |
 | 4. Countryside and farming | Vineyards, olive groves, gardens, farm villas, the river port, the farming year | Planned | |
 | 5. Tours and finishing | Guided tours, quizzes, How sure polished, the eruption question | Planned | |
 | 6. The second city | The same tools for a new city and a new style of building | Planned | |
@@ -709,7 +709,7 @@ the House of the Faun, see the Stabian pool) are open on the tracker.
 | Step | What | Status |
 |---|---|---|
 | 1. The people | MakeHuman's CC0 bodies in clothes that hang like cloth, walking, standing, talking and working like people | On the website (PR #140) |
-| 2. Their day | Where each one goes by the hour; shops that open and close; empty streets at night; children at play | Planned |
+| 2. Their day | Where each one goes by the hour; shops that open and close; empty streets at night; children at play | Built |
 | 3. Animals and carts | Donkeys at the mills, mules, dogs; carts in the ruts | Planned |
 | 4. Sound, and following someone | The street, the market, the fountains; a day with a baker, a fuller, a girl fetching water, a candidate | Planned; needs Diego's answers to questions 2 to 4 below |
 
@@ -773,11 +773,73 @@ hold, then the other through a copy of the camera, with the maps drawn again for
   against 10 to 11 (drawing the maps again for both halves would have been 955 calls); on the light tier 9 ms, as
   before. Not yet tried on a phone.
 
-### Steps 2 to 4 (planned)
+### Step 2: Their day (built)
 
-- **Daily plans:** people go from home to work, the market and, in the afternoon, the baths; shops open and close
-  with the time slider, and the streets empty at night.
-- **Children at play**, and enslaved people shown as what they were (question 4 below).
+**What it brings.** The time slider now runs from 4:00 to midnight, and the town lives by it.
+
+- **Everyone has a day of their own** (`day.ts`): some 7,100 of the town's 11,000 people, those who are out and about,
+  each with a home behind a real door, a trade and a timetable; the rest are taken to be indoors. Shopkeepers stand at
+  their counters while their shop is open. Working men go to work at sunrise, eat at a bar about the fifth hour, stop in
+  the eighth or ninth and go to the baths. Clients in the toga call at the great houses at dawn, then talk in the forum.
+  Women fetch water, shop, go to the baths in the morning and visit in the afternoon. A teacher has his class under the
+  forum's colonnade. Bakers' men are up at four; drinkers go home when the last bars close.
+- **They really go there** (`streets.ts`): along the pavements of a network of all 16.7 km of streets, round the corners
+  and over the road where they change sides, and in at the door. They step aside for one another, and for you.
+- **The clock alone says where each one is**, so the slider can jump to any hour. The 300 nearest to you (230 on the light
+  tier) have bodies; the clock goes on by itself, at the pace of a real one.
+- **873 shops open and close** (`shops.ts`), each at its own time (`hours.mjs`): the boards come down one by one in the
+  morning and go up before dark, bakeries first, bars last. The baskets of goods are out only by day.
+- **Children play** in the quiet lanes, most of them after the heat of the day: nuts, stacked three and one; a ball game
+  for three; and chasing one another. Three new movements in `gait.ts`: running, squatting, throwing and catching.
+- **A real night** (`night.ts`). The stars and planets stand where they stood on 15 October AD 79, turned about the pole
+  hour by hour. The Moon was a crescent, 15% lit, that set at 19:53, so the night is dark. 194 oil lamps burn in the bars,
+  at the bakers' before dawn, by the baths, the brothels, the neighbourhood shrines and the great houses' doors; their
+  light is traced through the town's walls like the Sun's (`light.mjs --lamps`) and fades as the bars close.
+- **A line under the time** says what the town is doing ("Dark: only the bars are still open"), in five languages.
+- **Today**, visitors come and go with the site's opening hours, 9:00 to 17:00 from 15 October; then the ruins are empty.
+
+**What it rests on.**
+
+- Martial (Epigrams 4.8) tells off the Roman day hour by hour: calls on patrons in the first two, lawyers in the third,
+  work to the end of the fifth, rest in the sixth, an end to work in the seventh, the baths in the eighth, dinner in the
+  ninth. He also has the bakers selling boys their breakfast before dawn (14.223).
+- The rules of the baths at Vipasca, a mining town in Portugal (CIL II 5181): women in the morning, men from the eighth hour
+  into the night. (From memory: still to be checked against the text before a card says it.) In the Forum
+  Baths well over 1,000 lamps were found, more than 500 of them by one entrance.
+- Juvenal (3.302-304): at night every shop is shut and chained. In Pompeii itself, a painted notice from "all the late
+  drinkers" backs a man for office.
+- The frieze from the house of Julia Felix, which probably shows Pompeii's forum: people reading a notice, buying and
+  selling, and a schoolboy being punished.
+- Imagined within that: who does what exactly when, every shop's own minutes, and where each lamp hung.
+
+**Mended on the way.**
+
+- **Every one of the town's shops had a wall across its front that could be seen only from inside.** It kept the street's
+  light out of the shop, and whoever had walked in could not see out. The same in 100 or so shops at the edge of a garden,
+  whose wall ran across the opening; those rooms are now taken out of the garden, with a floor of their own. 17 shops
+  really are walled in by a neighbour's outline: nobody goes to those. The light, the walking map and the plants were
+  worked out again; the town's file is as large as before (11.8 MB).
+- **The grade's lift of the shadows** is a fixed amount of light, which the night's exposure turned into a brown veil: it
+  now goes as the eye opens further than for the darkest room by day.
+
+**Checked.** `scripts/test/day.mjs` (in `check:data`) tries the day on the town's own files: 14 checks, among them that 482
+km of people's ways keep to open ground (0.5% do not), that nobody has to run to be on time, that no two stand in the same
+place at once, and that the stars turn about the pole. In the page: WebGPU on both tiers and WebGL 2, by day, at dusk and
+at night; Compare and How sure; a phone's size. Seven minutes of the crowd run fast: nobody jumped or got stuck. The browser
+test's new check (the town by the hour) and the changed one (the people) were run by hand (no Playwright here).
+
+**Measured** (desktop): 669 drawing calls at the crossroads at 9:45 and 503 in the forum on the full tier (about 690 and 520
+before), 12 to 14 ms a frame; on the light tier 306 and 229, 7 to 8 ms; the crowd's own work 0.2 to 0.3 ms. At night fewer.
+New downloads: four pictures of the lamps' light, 120 KB in all, and the stars (250 KB, which Tonight's sky uses too), both
+only at dusk; the plan file is 100 KB larger. Not yet tried on a phone.
+
+**Still short:** you can walk through a shop's boards; the shops' awnings and big jars stay out at night; nobody carries a
+lantern; about 85 corner shops' back rooms overlap a neighbour's, which shows only from inside; and the steps' leftovers of
+step 1.
+
+### Steps 3 and 4 (planned)
+
+- **Enslaved people** shown as what they were (question 4 below).
 - **Animals:** donkeys turning the bakery mills, mules, dogs.
 - **Carts** on the stepping stones and in the ruts.
 - **Background sound:** the street, the market, the fountains.
@@ -926,17 +988,19 @@ hold, then the other through a copy of the camera, with the maps drawn again for
 | `scripts/data/city3d/pompeii/osm-crossroads.json`, `osm-city.json` | The kept OpenStreetMap extracts |
 | `public/data/city3d/pompeii/` | The built plans (`crossroads.json`, `city.json`) and meshes (`crossroads.bin`, `city.bin`, `city-in.bin`) |
 | `src/city3d/viewer.ts` | The viewer: loading, Fly and Walk, Compare, How sure, cards, labels, Go to |
-| `src/city3d/people.ts`, `folk.ts`, `folk-look.ts`, `gait.ts` | The people: where they go and what they wear; who is drawn, near to far; how they are drawn; how they move |
+| `src/city3d/day.ts`, `streets.ts`, `crowd.ts` | AD 79's people: everyone's day; the streets as a network and the ways along them; those near you, going about it, and the children's games |
+| `src/city3d/people.ts`, `walkers.ts`, `wear.ts`, `folk.ts`, `folk-look.ts`, `gait.ts` | Today's visitors; what all walkers share; what everyone wears; who is drawn, near to far; how they are drawn; how they move |
+| `scripts/data/city3d/hours.mjs`, `src/city3d/shops.ts`, `night.ts` | When each shop opens and closes; the shops' boards; the stars, the Moon and the lamps |
 | `scripts/data/city3d/townsfolk.py`, `public/data/city3d/people/` | The script that dresses the people in Blender (cloth simulation) and packs them for the app, and its files |
 | `src/city3d/surface.ts`, `colours.ts`, `scans.ts`, `scans.json` | The surfaces: the scans with their wear and weather, the paint, the pictures' loading, the list of layers |
 | `scripts/data/city3d/textures.mjs`, `public/data/city3d/scans/` | The script that makes the scanned surfaces' pictures, and the pictures |
 | `scripts/data/city3d/walk.mjs`, `src/city3d/walkmap.ts` | Where one can walk, worked out from the meshes (after the two builds), and the app's search for the way; its file is `walk.bin` |
-| `scripts/data/city3d/light.mjs`, `src/city3d/townlight.ts` | The town's light worked out ahead of time (after the two builds), and the app's look-up of it; its files are `light.*`, `sky-*` and `sun-*` beside the meshes |
+| `scripts/data/city3d/light.mjs`, `src/city3d/townlight.ts` | The town's light worked out ahead of time (after the two builds), and the app's look-up of it; its files are `light.*`, `sky-*`, `sun-*` and `lamps-*` beside the meshes |
 | `src/city3d/plants.ts`, `grow.ts`, `leaves.ts` | The trees and shrubs: which version of each is drawn, how they are grown, how they are drawn |
 | `scripts/data/city3d/land.mjs`, `src/city3d/site.ts` | The fields round the town and where every plant stands (after the two builds), and the land's shape, which both the script and the app use; its files are `land-*.jpg` and `plants.bin` |
 | `src/city3d/look.ts`, `shade.ts`, `beams.ts`, `clouds.ts` | The Sun's and the sky's light, the haze and the colours; the full tier's shadows and finish, and the choice of tier; the sunbeams; the clouds |
 | `src/city3d/materials.ts`, `scenery.ts`, `sun.ts`, `cities.ts` | Materials and colours, the land and Vesuvius, the Sun, the list of cities |
-| `scripts/test/smoke.mjs`, section 92 | The browser checks of the 3D city |
+| `scripts/test/smoke.mjs`, section 92; `scripts/test/day.mjs` | The browser checks of the 3D city; the checks of the people's day, without a browser |
 
 ## Sources
 
@@ -951,4 +1015,8 @@ hold, then the other through a copy of the camera, with the maps drawn again for
 - [Quaternius CC0 assets](https://quaternius.itch.io/) and [KayKit animations](https://kaylousberg.itch.io/kaykit-animations)
 - [Poly Haven's licence (CC0)](https://polyhaven.com/license), for the textures and skies of the photoreal look
 - [The MakeHuman community's licence for its assets (CC0)](https://www.makehumancommunity.org/about/license.html)
+- [Martial, Epigrams 4.8](https://www.thelatinlibrary.com/martial/mart4.shtml) and [14.223](https://www.thelatinlibrary.com/martial/mart14.shtml), and [Juvenal, Satire 3](https://www.thelatinlibrary.com/juvenal/3.shtml), for the hours of the day and the night
+- [The site's opening hours](https://pompeiisites.org/en/visiting-info/timetables-and-tickets/)
+- [Pompeii's painted notices (World History Encyclopedia)](https://www.worldhistory.org/article/467/pompeii-graffiti-signs--electoral-notices), for the late drinkers
+- [Sir William Gell, Pompeiana (1832)](https://digi.ub.uni-heidelberg.de/diglit/gell1832bd1/0144), for the lamps found in the Forum Baths
 - [KTX-Software, Khronos's tools for KTX2 textures](https://github.com/KhronosGroup/KTX-Software)
