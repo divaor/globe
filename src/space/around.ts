@@ -613,7 +613,9 @@ export class Around {
       this.orbits(ctx, g, true);
       this.members(ctx, g, true);
       ctx.restore();
-      if (!this.wasOn) { this.wasOn = true; this.info.closed = false; this.hint(); }
+      if (!this.wasOn) { this.wasOn = true; this.info.closed = false; }
+      // Not while the globe is only passing by, turning from one far place to another.
+      if (!this.app.renderer.view.animating) this.hint();
     }
     this.info.frames++;
   }

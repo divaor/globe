@@ -11131,6 +11131,118 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await ctx.close();
 }
 
+// 94. Religions through history (v0.88.0), on a phone. From the Explore menu: the panel with the filter on, today's
+// largest religion Christianity with about 2.3 billion. At 750 it is Hinduism, and 1600 is too close or Chinese religion;
+// dragging, stepping and playing move the Time machine's date. A tap on Egypt gives what its people followed then and
+// when that changed, by religion and by branch on the map. A page (Islam): how it began twice told, the books with who
+// wrote them, the people (no picture of Muhammad), the branches, the steps that take the map to their date and place, and
+// a tie that opens another page. Closed, a tap on land opens the place's card. The filter alone, with one religion's
+// part of the people, before 3000 BC and where nobody lived; the link and the search; in Spanish.
+{
+  const { page, errors } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=20,25,1.2&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const wait = (ms) => page.waitForTimeout(ms);
+  const info = () => F(() => JSON.parse(JSON.stringify(window.atlas.religions.info)));
+  const text = (sel) => F((sel) => document.querySelector(sel)?.textContent ?? '', sel);
+  const click = (sel) => F((sel) => document.querySelector(sel)?.click(), sel);
+  const when = (y) => F((y) => window.atlas.app.setWhen(y), y);
+  const cells = (ids) => F((ids) => { const i = window.atlas.app.instance('religions'), l = i.def.legend(i); return { title: l.title, items: (l.items ?? []).map((x) => x.label), note: l.note, ids }; }, ids);
+
+  await F(() => window.__menu('Religions through history'));
+  await page.waitForFunction(() => window.atlas.religions.info.top.length, null, { timeout: 30000 }).catch(() => {});
+  await wait(800);
+  const t0 = await info(), lead0 = await text('.religions [data-rel="lead"]');
+  check(t0.open && t0.year === 2020 && t0.top[0]?.c === 'chr' && t0.top[0].millions > 2200 && t0.top[0].millions < 2350 && t0.top[1]?.c === 'isl' && /Christianity/.test(lead0) && /2\.3 billion people, 29% of everyone/.test(lead0),
+    `today: "${lead0}"`);
+  const rows = await F(() => [...document.querySelectorAll('.religions [data-rel="rank"] [data-rel-row]')].map((r) => r.dataset.relRow));
+  const spans = await F(() => document.querySelectorAll('.religions [data-rel="spans"] > *').length);
+  check(rows.slice(0, 4).join() === 'chr,isl,hin,bud' && rows.includes('non') && rows.length > 15 && spans > 10, `the ranking (${rows.length}: ${rows.slice(0, 6).join(', ')}…) and the largest age by age (${spans} spans)`);
+
+  await click('[data-rel-year="750"]'); await wait(700);
+  const t1 = await info(), lead1 = await text('.religions [data-rel="lead"]');
+  check(t1.year === 750 && t1.top[0].c === 'hin' && /^The largest in 750: Hinduism/.test(lead1) && (await F(() => window.atlas.app.when)) === 750, `750: "${lead1}"`);
+  await when(-3000); await wait(400);
+  await click('.religions [data-rel="play"]'); await wait(2500);
+  const p1 = await info();
+  await click('.religions [data-rel="play"]'); await wait(300);
+  const p2 = await info(); await wait(900);
+  const p3 = await info();
+  check(p1.playing && p1.year > -3000 && !p2.playing && p3.year === p2.year, `Play goes through the dates (${p1.year} after 2.5 s) and pauses at ${p3.year}`);
+
+  // A tap on Egypt.
+  await when(750); await wait(500);
+  const spot = await F(() => { const p = window.atlas.app.renderer.view.project(29.5, 26.5); return p && [p[0], p[1]]; });
+  await page.touchscreen.tap(spot[0], spot[1]); await wait(900);
+  const eg = await info(), box = await text('.religions [data-rel="place"]');
+  check(eg.place === 'EGY' && eg.mix?.[0]?.[0] === 'chr' && eg.mix.some(([c]) => c === 'isl') && /Egypt/.test(box) && /Oriental Orthodox/.test(box) && /at first: Gods of ancient Egypt/.test(box) && /from \d+: Islam/.test(box), `a tap on Egypt in 750: ${(eg.mix ?? []).map(([c, v]) => `${c} ${Math.round(v)}`).join(', ')}`);
+  await when(1600); await wait(300);
+  await F(() => document.querySelectorAll('.religions [data-rel="by"] .seg-btn')[1].click()); await wait(700);
+  const br = await cells();
+  check(/Main branch of religion, 1600/.test(br.title) && br.items.some((x) => /Catholic/.test(x)) && br.items.some((x) => /Sunni/.test(x)) && br.items.some((x) => /Protestant/.test(x)), `by branch: ${br.items.slice(0, 6).join(' / ')}`);
+
+  // A page.
+  await F(() => window.atlas.religions.open('islam'));
+  await page.waitForSelector('[data-rel-page="islam"]', { timeout: 15000 }).catch(() => {});
+  await wait(800);
+  const pg = await F(() => {
+    const el = document.querySelector('[data-rel-page="islam"]'), sec = (id) => el.querySelector(`[data-rel-sec="${id}"]`);
+    return { secs: [...el.querySelectorAll('[data-rel-sec]')].map((s) => s.dataset.relSec), began: sec('began').textContent, books: sec('books').textContent, people: sec('people').textContent, muhammad: !!sec('people').querySelector('.rel-item img'), branches: sec('branches').querySelectorAll('[data-branch]').length, steps: el.querySelectorAll('[data-step]').length, ties: el.querySelectorAll('[data-rel-tie]').length, src: sec('sources').textContent.length };
+  });
+  check(['began', 'beliefs', 'life', 'books', 'people', 'branches', 'grew', 'places', 'today', 'ties', 'sources'].every((s) => pg.secs.includes(s)) && /As its followers tell it/.test(pg.began) && /What historians say/.test(pg.began) && /Who wrote it/.test(pg.books) && /its followers say/.test(pg.books) && /Muhammad/.test(pg.people) && !pg.muhammad && pg.branches > 5 && pg.steps > 6 && pg.ties > 2,
+    `Islam's page: ${pg.secs.length} sections, ${pg.branches} branches, ${pg.steps} steps, ${pg.ties} ties`);
+  await click('[data-step="1"]'); await wait(1900);
+  const st = await F(() => { const v = window.atlas.app.renderer.view, c = v.center(); return { step: window.atlas.religions.info.step, when: window.atlas.app.when, show: window.atlas.app.instance('religions').options.show, lon: Math.round(c[0]), lat: Math.round(c[1]) }; });
+  check(st.step === 1 && st.when === 622 && st.show === 'of:isl' && Math.abs(st.lon - 40) < 8 && Math.abs(st.lat - 23) < 8, `a step takes the map to its date and place: ${st.when} at ${st.lon}, ${st.lat}`);
+  const tie = await F(() => { const b = document.querySelector('[data-rel-tie]'); b.click(); return b.dataset.relTie; });
+  await page.waitForSelector(`[data-rel-page="${tie}"]`, { timeout: 15000 }).catch(() => {});
+  await wait(300);
+  const tied = (await info()).page;
+  await click('.religions [data-rel="back"]'); await wait(500);
+  const list = await F(() => [...document.querySelectorAll('.religions [data-rel-open]')].map((b) => b.dataset.relOpen));
+  check(tied === tie && list.length === 53 && new Set(list).size === 53 && list[0] === 'christianity', `a tie opens ${tie}; All religions lists ${list.length}`);
+  // Every page opens and says how its religion began.
+  const bad = await F(async (ids) => {
+    const out = [];
+    for (const id of ids) {
+      await window.atlas.religions.open(id);
+      for (let k = 0; k < 40 && !document.querySelector(`[data-rel-page="${id}"]`); k++) await new Promise((r) => setTimeout(r, 25));
+      const el = document.querySelector(`[data-rel-page="${id}"]`);
+      if (!el || !el.querySelector('[data-rel-sec="began"]') || /undefined|NaN|\[object/.test(el.textContent)) out.push(id);
+    }
+    return out;
+  }, list);
+  check(!bad.length, `all 53 pages open${bad.length ? ': not ' + bad.join(', ') : ''}`);
+
+  // Closed: the card of a place.
+  await F(() => window.atlas.religions.close()); await wait(500);
+  await when(1500); await F(() => { window.atlas.app.setOption('religions', 'show', 'main'); window.atlas.then.close(); window.atlas.app.renderer.view.flyTo({ lon: 45, lat: 24, zoom: 1.6 }, 1); }); await wait(1200);
+  const at = await F(() => { const p = window.atlas.app.renderer.view.project(47, 21); return [p[0], p[1]]; });
+  await page.touchscreen.tap(at[0], at[1]); await wait(900);
+  const card = await text('[data-rel="card"]'), sub = await F(() => document.querySelector('[data-rel="card"]')?.closest('.country-card')?.textContent ?? '');
+  check(!(await info()).open && /Islam/.test(card) && /Sunni/.test(card) && /Religion, 1500/.test(sub), `a tap on Arabia in 1500: "${sub.slice(0, 90)}"`);
+  await F(() => window.atlas.app.setOption('religions', 'show', 'of:bud')); await wait(300);
+  const only = await cells();
+  await F(() => window.atlas.app.setOption('religions', 'show', 'main')); await when(-1000); await wait(300);
+  const old = await cells();
+  await when(-5000); await wait(300);
+  const early = await cells();
+  check(/Buddhism: part of the people, 1500/.test(only.title) && /million people/.test(only.note) && old.items.some((x) => /Nobody lived there yet/.test(x)) && /starts in 3000 BC/.test(early.note), `one religion: "${only.title}", ${only.note}; before 3000 BC: "${early.note.slice(0, 40)}…"`);
+  await when(null);
+  const hits = await F(() => window.atlas.shell.search.extra.flatMap((f) => f('sikhism', (s) => (/sikhism/i.test(s) ? 80 : 0))).map((h) => h.label));
+  check(hits.includes('Sikhism'), `the search finds a religion: ${hits.join(', ')}`);
+  // In Spanish, from a link.
+  await F(() => { window.atlas.app.setLang('es'); location.hash = '#religion=judaism'; }); await wait(300);
+  await F(() => window.atlas.religions.open('judaism')); await wait(900);
+  const es = await text('[data-rel-page="judaism"]');
+  await click('.religions [data-rel="back"]'); await F(() => document.querySelector('.religions .seg-btn').click()); await wait(700);
+  await when(1000); await wait(300);
+  const esLead = await text('.religions [data-rel="lead"]');
+  check(/Cómo empezó/.test(es) && /Quién lo escribió/.test(es) && /millones de personas/.test(esLead), `en español: "${esLead}"`);
+  await F(() => window.atlas.app.setLang('en'));
+  check(!errors.length, `no page errors in Religions through history${errors.length ? ': ' + errors.slice(0, 3).join(' | ') : ''}`);
+  await page.context().close();
+}
+
 await browser.close();
 console.log(failures.length ? `\n${failures.length} check(s) failed` : '\nall checks passed');
 process.exit(failures.length ? 1 : 0);

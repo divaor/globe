@@ -2,6 +2,7 @@
 // so languages without national status show on the map: Catalan, Basque, Cantonese, Maya, Quechua...
 // Countries with no regional entries are coloured by their main language. Data:
 // public/data/attributes/regional-languages.json (see SOURCES.md), regions from base/admin1.json.
+import { stripes } from '../stripes';
 import { geoArea, geoBounds, geoContains } from 'd3-geo';
 import { mesh } from 'topojson-client';
 import type { Topology, GeometryCollection } from 'topojson-specification';
@@ -61,26 +62,6 @@ function colourOf(code: string) {
 }
 /** A regional language also widely spoken in a region (not its first, not the national language). */
 const alsoLang = (langs: string[], main: string | undefined) => langs.slice(1).find((l) => l !== main && l !== langs[0]) ?? null;
-
-/** Diagonal stripes in a language's colour, drawn at device resolution. */
-const patterns = new Map<string, CanvasPattern | null>();
-function stripes(ctx: CanvasRenderingContext2D, colour: string, scale: number): CanvasPattern | null {
-  const key = `${colour}@${scale}`;
-  if (patterns.has(key)) return patterns.get(key)!;
-  const n = Math.max(4, Math.round(8 * scale));
-  const c = document.createElement('canvas');
-  c.width = c.height = n;
-  const g = c.getContext('2d')!;
-  g.strokeStyle = colour;
-  g.lineWidth = Math.max(1.5, 2.6 * scale);
-  g.beginPath();
-  for (const o of [-n, 0, n]) { g.moveTo(o, n); g.lineTo(o + n, 0); }
-  g.stroke();
-  const p = ctx.createPattern(c, 'repeat');
-  p?.setTransform(new DOMMatrix().scale(1 / scale));
-  patterns.set(key, p);
-  return p;
-}
 
 async function load() {
   if (regions.length) return;
