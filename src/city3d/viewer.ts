@@ -1086,12 +1086,23 @@ export class City3DView {
     if (!H || low <= high) return 0;
     return Math.max(0, Math.atan(((half - (high + (low - high) * 0.3)) / half) * Math.tan(THREE.MathUtils.degToRad(camera.fov / 2))));
   }
-  /** How far it is from a place to the first thing in a direction (m), `far` at most. */
+  /** How far one can see from a place in a direction (m), `far` at most, and be seen from there: many walls have one side
+   *  only, so that one looks through them from behind; what is met on the way back counts as well. */
   clearance(from: THREE.Vector3, dir: THREE.Vector3, far: number) {
-    this.ray.set(from, dir);
-    this.ray.layers.set(THEN);
-    this.ray.far = far;
-    return this.ray.intersectObjects(this.meshes, false)[0]?.distance ?? far;
+    const { ray, meshes } = this;
+    ray.layers.set(THEN);
+    ray.set(from, dir);
+    ray.far = far;
+    let d = ray.intersectObjects(meshes, false)[0]?.distance ?? far;
+    for (let i = 0; i < 6 && d > 0.05; i++) {
+      ray.ray.origin.copy(from).addScaledVector(dir, d - 0.02);
+      ray.ray.direction.copy(dir).negate();
+      ray.far = d - 0.02;
+      const back = ray.intersectObjects(meshes, false)[0];
+      if (!back) break;
+      d = Math.max(0, d - 0.02 - back.distance);
+    }
+    return d;
   }
   /** The height of the ground where someone of AD 79 is. */
   groundUnder(x: number, z: number) { return this.groundAt(x, z, 'then', 1.6) ?? this.plan?.floor ?? 0; }
