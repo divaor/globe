@@ -16,6 +16,9 @@ import type { City3DView } from './viewer';
 const LEAD = 20;
 /** Where the camera may stand, as turns from right behind them, best first: on their way, where they stay, at a door. */
 const WALKING = [0.35, -0.35, 0, 0.9, -0.9], STAYING = [2.15, -2.15, 1.45, -1.45, 2.8, -2.8, 0.75, -0.75, 0], INDOORS = [0.3, -0.3, 0, 0.8, -0.8], PAST = [0.6, -0.6, 0.95, -0.95, 0.3, -0.3, 1.45, -1.45];
+/** Nearer than this (m) to a wall or a door the view counts as blocked; how near will do where nothing better is to be had;
+ *  so many ways round them are tried for a clear one; how long before they get there a wall is seen coming (s). */
+const TIGHT = 1.2, LEAST = 0.9, ROUND = 16, AHEAD = 0.4;
 const turn = (a: number) => Math.atan2(Math.sin(a), Math.cos(a));
 const clockOf = (hour: number) => { const m = Math.round(hour * 60); return `${Math.floor(m / 60)}:${String(m % 60).padStart(2, '0')}`; };
 
@@ -28,6 +31,10 @@ export class Follow {
   private yaw = 0; private off = 0.35; private dist = 3.4; private far = 3.4;
   private turned = 0; private pitch = -0.2;
   private landed = true; private looked = 0;
+  /** How long until a blocked view may be left for another (s); how long ago a finger last turned the camera (s). */
+  private held = 0; private touched = 9;
+  /** Which way it looks while they go through a door, whichever way they turn there. */
+  private pinned: number | null = null; private quick = 0;
   /** How far the camera looks below them, so that they stand in the part of the screen above the panel (radians). */
   private below = 0; private measured = 0;
   private readonly head = new THREE.Vector3();
@@ -73,12 +80,12 @@ export class Follow {
   land() {
     const p = placeOf(this.view.day!, this.soul, this.view.clock), at = this.view.onFoot;
     at.set(p.x, at.y, p.z);
-    this.landed = true; this.turned = 0; this.at = -1;
+    this.landed = true; this.turned = 0; this.at = -1; this.pinned = null; this.looked = 0;
     this.view.moved();
   }
 
   /** A finger turns the camera round them, or brings it nearer. */
-  drag(dx: number, dy: number) { this.turned = turn(this.turned + dx); this.pitch = Math.max(-1.1, Math.min(0.35, this.pitch + dy)); }
+  drag(dx: number, dy: number) { this.touched = 0; this.turned = turn(this.turned + dx); this.pitch = Math.max(-1.1, Math.min(0.35, this.pitch + dy)); }
   zoom(k: number) { this.far = Math.max(1.7, Math.min(12, this.far * k)); }
 
   /** Where someone is now: their body's own place, else where their day has them. */
@@ -89,13 +96,38 @@ export class Follow {
       : { x: p.x, y: null, z: p.z, yaw: p.yaw, i: p.i, walking: p.walking, indoors: !p.walking && st.do === 'in', tall: 1.5 };
   }
 
+  /** How much of the room it wants the camera has in a direction from a place (0 to 1), a hand's breadth off the wall. */
+  private room(at: THREE.Vector3, yaw: number, pitch = this.pitch) { return Math.max(0, Math.min(this.far, this.view.clearance(at, this.away(yaw, pitch), this.far + 0.4) - 0.3)) / this.far; }
+  /** Whether the camera can turn to there from where it is without going through a wall. */
+  private free(to: number) {
+    const by = turn(to - this.yaw), n = Math.floor(Math.abs(by) / 0.4);
+    for (let i = 1; i <= n; i++) if (this.room(this.head, this.yaw + (by * i) / (n + 1)) * this.far < TIGHT) return false;
+    return true;
+  }
   /** The best of some places round them for the camera: with a clear view, the first ones rather. */
   private best(offs: number[], yaw: number) {
     let best = offs[0], most = -Infinity;
     offs.forEach((o, k) => {
-      const clear = Math.min(this.far, this.view.clearance(this.head, this.away(yaw + Math.PI + o, -0.15), this.far + 0.3) - 0.25) / this.far - k * 0.045;
+      const to = yaw + Math.PI + o;
+      let clear = this.room(this.head, to, -0.15) - k * 0.045;
+      if (clear > most && !this.landed && !this.free(to)) clear -= 0.5;
       if (clear > most) { most = clear; best = o; }
     });
+    return best;
+  }
+  /** Where they will be in so many seconds. */
+  private soon(t: number) { const p = placeOf(this.view.day!, this.soul, this.view.clock + t / 3600); return new THREE.Vector3(p.x, this.head.y, p.z); }
+  /** The clearest way round them, wherever they face, for when something is in the way: near the one it has rather, and clear
+   *  over their next steps as well, as they are often just going through a door. */
+  private clearest(yaw: number, walking: boolean) {
+    const soon = walking ? [AHEAD, 2 * AHEAD, 3.5 * AHEAD].map((t) => this.soon(t)) : [];
+    let best: number | null = null, most = -Infinity;
+    for (let i = 0; i < ROUND; i++) {
+      const by = ((i % 2 ? -1 : 1) * Math.ceil(i / 2) * 2 * Math.PI) / ROUND, a = yaw + by, clear = this.room(this.head, a);
+      if (clear * this.far < Math.min(LEAST, this.far * 0.6)) continue;
+      const v = clear + soon.reduce((n, at) => n + Math.min(0.6, this.room(at, a)), 0) - 0.35 * Math.abs(by) - (Math.abs(by) > 1 ? 0.6 : 0);
+      if (v > most) { most = v; best = a; }
+    }
     return best;
   }
   /** From them to a camera that is turned so. */
@@ -105,15 +137,29 @@ export class Follow {
   step(dt: number, camera: THREE.PerspectiveCamera): number {
     const { view } = this, p = this.where(), now = this.landed, y = p.y ?? view.groundUnder(p.x, p.z);
     view.onFoot.set(p.x, y, p.z);
-    if (p.i !== this.at || p.walking !== this.walking) { this.at = p.i; this.walking = p.walking; this.looked = 0; this.tell(p.walking); }
+    if (p.i !== this.at || p.walking !== this.walking) { this.at = p.i; this.walking = p.walking; if (this.pinned === null) this.looked = 0; this.tell(p.walking); }
     // The eye is on their head, with a little give, so that steps and kerbs do not shake it.
     const tall = p.indoors ? 1.7 : p.tall, k = now ? 1 : Math.min(1, dt * 7);
     this.head.set(p.x, now ? y + tall : this.head.y + (y + tall - this.head.y) * k, p.z);
     this.looked -= dt;
-    if (this.looked <= 0) { this.looked = p.walking ? 0.9 : 2.5; this.off = this.best(p.indoors ? INDOORS : p.walking ? WALKING : this.soul.stays[p.i].past ? PAST : STAYING, p.yaw); }
-    const want = p.yaw + Math.PI + this.off;
-    this.yaw = now ? want : this.yaw + turn(want - this.yaw) * Math.min(1, dt * 1.8);
-    const yaw = this.yaw + this.turned, free = view.clearance(this.head, this.away(yaw, this.pitch), this.far + 0.4) - 0.3, d = Math.max(0.7, Math.min(this.far, free));
+    if (this.looked <= 0) { this.looked = p.walking ? 0.9 : 2.5; this.pinned = null; this.off = this.best(p.indoors ? INDOORS : p.walking ? WALKING : this.soul.stays[p.i].past ? PAST : STAYING, p.yaw); }
+    const want = this.pinned ?? p.yaw + Math.PI + this.off, tight = Math.min(TIGHT, this.far * 0.7);
+    this.quick -= dt; this.held -= dt; this.touched += dt;
+    this.yaw = now ? want : this.yaw + turn(want - this.yaw) * Math.min(1, dt * (this.quick > 0 ? 7 : 1.8));
+    let yaw = this.yaw + this.turned, free = this.room(this.head, yaw) * this.far;
+    // Something is in the way or will be in a moment, as when they go through a door and the camera would go through the wall
+    // beside it: a little round them while there is time, else at once to where they can be seen. (Not while a finger turns
+    // it: that may look at a wall.)
+    if (!now && this.held <= 0 && this.touched > 1.5 && (free < tight || (p.walking && this.room(this.soon(AHEAD), yaw) * this.far < tight))) {
+      const to = this.clearest(yaw, p.walking), by = to === null ? 0 : Math.abs(turn(to - yaw));
+      this.held = 0.2;
+      if (to !== null && by > 0.05) {
+        this.yaw = yaw; this.turned = 0; this.pinned = to; this.looked = 2.4;
+        if (free >= tight && by < 1 && this.free(to)) this.quick = 0.5;
+        else { this.yaw = yaw = to; this.dist = free = this.room(this.head, yaw) * this.far; }
+      }
+    }
+    const d = Math.max(0.5, Math.min(this.far, free));
     this.dist = now || d < this.dist ? d : this.dist + (d - this.dist) * Math.min(1, dt * 2);
     camera.position.copy(this.head).addScaledVector(this.away(yaw, this.pitch), this.dist);
     if ((this.measured -= dt) <= 0) { this.measured = 0.4; this.below = this.view.roomAbove(this.panel, camera); }

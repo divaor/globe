@@ -11054,6 +11054,26 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
     return { names: names.length, first, next, later, near: +near.toFixed(1), jug, free, card: /nslaved|orn free/.test(card), them };
   });
   check(led.names === 4 && /First light/.test(led.first) && /first jug/.test(led.next) && led.later && led.near < 6 && led.free && led.card && !!led.them, `someone's day can be followed (${JSON.stringify(led)})`);
+  // Through the door of the House of the Tragic Poet and into its hall: the camera keeps its eye on her, whatever is in the way.
+  const door = await F(async () => {
+    const v = window.atlas.city3d.view, soul = v.day.lives.find((s) => s.life.id === 'water');
+    v.followPerson(soul);
+    const f = v.following, dt = 1 / 15;
+    f.to(soul.stays.findIndex((t) => t.stop === 'jars'));
+    let lost = 0, jumps = 0, was = null;
+    for (let k = 0; k < 30 / dt; k++) {
+      f.step(dt, v.camera); v.tick(dt); for (const g of v.tickers) g(dt, k * dt);
+      const c = v.camera.position, way = f.head.clone().sub(c), far = way.length() - 0.03, yaw = f.yaw + f.turned;
+      v.ray.set(c.clone(), way.normalize()); v.ray.layers.set(1); v.ray.far = far;
+      if (v.ray.intersectObjects(v.meshes, false).length) lost += dt;
+      if (was !== null && Math.abs(Math.atan2(Math.sin(yaw - was), Math.cos(yaw - was))) > 0.4) jumps++;
+      was = yaw;
+      if (k % 45 === 44) await new Promise((r) => setTimeout(r, 0));
+    }
+    const at = soul.stays[f.at].stop; v.unfollow();
+    return { at, lost: +lost.toFixed(2), jumps };
+  });
+  check(door.at === 'jars' && door.lost < 0.5 && door.jumps < 4, `whoever is followed stays in sight through a door (${JSON.stringify(door)})`);
   await hourAt(10); await wait(300);
   // Go to while walking: set down there on foot, though no street leads in; and from low over a place, Walk starts there.
   const stood = await F(async () => {

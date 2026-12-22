@@ -23,7 +23,7 @@ the app before Phase 3.
 | Look 2. Real materials | Scanned CC0 textures, weathering and wear, the ruins too | On the website (PR #137) | After v0.87.0, no version yet |
 | Look 3. Light and air | Sky light and bounced light, clouds, haze, sunbeams, an eye that adapts indoors | On the website (PR #138); 60 fps on Diego's phone | After v0.87.0, no version yet |
 | Look 4. Trees and the far town | The grown trees near and far, the fields and Vesuvius, small things left out from the air | On the website (PR #139); 55 to 60 fps on Diego's phone, 24 to 44 in the forum | After v0.87.0, no version yet |
-| 3. People and their day | Better-looking people (now MakeHuman's CC0 bodies) with daily plans, animals, carts, sound, follow a person | In four steps; the people (PR #140), their day (PR #142) and the animals and carts (PR #143) are on the website; following someone and the sound are built | After v0.87.0, no version yet |
+| 3. People and their day | Better-looking people (now MakeHuman's CC0 bodies) with daily plans, animals, carts, sound, follow a person | In four steps, all on the website: the people (PR #140), their day (PR #142), the animals and carts (PR #143), following someone and the sound (PR #146) | After v0.87.0, no version yet |
 | 4. Countryside and farming | Vineyards, olive groves, gardens, farm villas, the river port, the farming year | Planned | |
 | 5. Tours and finishing | Guided tours, quizzes, How sure polished, the eruption question | Planned | |
 | 6. The second city | The same tools for a new city and a new style of building | Planned | |
@@ -711,7 +711,7 @@ the House of the Faun, see the Stabian pool) are open on the tracker.
 | 1. The people | MakeHuman's CC0 bodies in clothes that hang like cloth, walking, standing, talking and working like people | On the website (PR #140) |
 | 2. Their day | Where each one goes by the hour; shops that open and close; empty streets at night; children at play | On the website (PR #142) |
 | 3. Animals and carts | Donkeys at the mills, mules, dogs; carts in the ruts | On the website (PR #143) |
-| 4. Sound, and following someone | The street, the market, the fountains; a day with a baker, a fuller, a girl fetching water, a candidate | Built |
+| 4. Sound, and following someone | The street, the market, the fountains; a day with a baker, a fuller, a girl fetching water, a candidate | On the website (PR #146) |
 
 ### Step 1: The people (on the website since 2026-12-21)
 
@@ -904,7 +904,7 @@ animals on the full tier, 325 against 319 on the light tier; the time for a fram
 **Still short:** the carts keep to the main streets and always to the same routes; nobody loads or unloads them; a yoke's
 reins are not drawn; in the bakeries too small for a beast the mill still stands unused.
 
-### Step 4: Following someone, and sound (built)
+### Step 4: Following someone, and sound (on the website since 2026-12-22)
 
 **What it brings.**
 
@@ -938,6 +938,9 @@ and fountains they go to are the town's own; the panel says that the person is i
   the places they need are free, and the children are at their game when the girl stops to watch.
 - `follow.ts` places the camera: of several places round them the one with the clearest view, nearer where a wall is in the
   way, and high enough for them to stand clear of the panel on a phone.
+- **Through doors:** a wall that will be in the way in 0.4 s has the camera glide round them in time; if that is too late or too
+  far round, it jumps to the clearest of 16 directions. (At first it swung through the wall, and an open door hid Elpis for
+  up to 3 s.) Of 60 passers-by followed for 26 s each, it lost sight of them for 0.2 s in all, against 14.7 s before.
 - `crowd.ts` always has a body for whoever is followed. Carts and passers-by do not make room for the camera.
 - `scripts/test/pompeii-lives.mjs` tries all of it on the real town: everyone on time, on open ground, nobody else in their
   place, every stop with its story.
