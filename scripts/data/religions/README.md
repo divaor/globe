@@ -37,7 +37,7 @@ Limits are characters in English; Spanish may be 20% longer. `manichaeism.json` 
 | `id`, `name`, `icon` | `icon`: one emoji |
 | `kind` | `living`, `ancient` (no longer followed as it was), or `many` (many local religions told together) |
 | `codes` | the codes of `faiths.json` it covers (may be empty) |
-| `wiki` | exact Wikipedia titles, `{en, es}` (`es` may be `""` when there is none) |
+| `wiki` | exact Wikipedia titles, `{en, es}` as the article is named today, not a redirect (one may be `""` when that language has none; leave `wiki` out when neither has) |
 | `short` | one line: what it is (≤ 160) |
 | `began` | `{ "y": -500, "about": true, "at": [lon, lat], "place": {…}, "text": {…} }`: when and where; `about` for a rough date; `text` ≤ 260 |
 | `how` | how it came about, twice: `{ "believers": {…}, "historians": {…} }`, each ≤ 750. For an ancient religion `believers` is what its people told |
