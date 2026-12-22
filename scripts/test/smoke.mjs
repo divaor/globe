@@ -9121,7 +9121,15 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   const esp = await F(() => window.atlas.app.instance('fact-population').state.cache?.vals?.ESP ?? 0);
   const popChip = (await chips()).find((c) => /Population/.test(c)) ?? '';
   check(/Population · 1492/.test(pop.title) && /HYDE/.test(pop.note) && esp > 4e6 && esp < 12e6 && !/today|not yet/i.test(popChip), `Population in 1492: "${pop.title}", Spain ${Math.round(esp / 1e5) / 10} million; chip "${popChip}"`);
-  const sp2 = await F(() => { const r = window.atlas.app.renderer, p = r.view.project(-4, 40), rect = r.canvasRect(); return p && { x: rect.left + p[0], y: rect.top + p[1] }; });
+  // In Castile, where no city's mark is under the finger (Toledo's is at -4, 40 since v0.68.0).
+  const sp2 = await F(() => {
+    const r = window.atlas.app.renderer, rect = r.canvasRect();
+    for (const [lon, lat] of [[-4, 40], [-6, 41], [-7, 42], [-6.5, 42.5], [-5.5, 42.5], [-3, 42.5], [-6, 39], [-3, 39]]) {
+      const p = r.view.project(lon, lat);
+      if (p && r.countryAt(lon, lat) === 'ESP' && !window.atlas.then.hasCityAt(p[0], p[1])) return { x: rect.left + p[0], y: rect.top + p[1], at: [lon, lat] };
+    }
+    return null;
+  });
   if (sp2) await page.touchscreen.tap(sp2.x, sp2.y);
   await page.waitForSelector('.country-card:not([hidden])', { timeout: 8000 }).catch(() => {});
   await wait(500);
@@ -9185,7 +9193,8 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await setWhen(1815);
   await page.waitForFunction(() => { const l = window.atlas.app.instance('volcanoes'); return !!l && /erupting/.test(l.def.legend(l)?.title ?? ''); }, null, { timeout: 20000 }).catch(() => {});
   const vol = await leg('volcanoes');
-  const tambora = await F(() => [...document.querySelectorAll('.legend select')].length);
+  // Its own picker; the political map's "At a past date" stays.
+  const tambora = await F(() => [...document.querySelectorAll('.legend select')].filter((s) => s.getAttribute('aria-label') !== 'At a past date').length);
   check(/^\d+ volcanoes erupting around 1815/.test(vol.title) && tambora === 0, `Volcanoes in 1815: "${vol.title}" (no "Show" picker at a date)`);
   await F(() => window.atlas.app.deactivate('volcanoes'));
   await F(() => window.atlas.app.activate('heritage'));
