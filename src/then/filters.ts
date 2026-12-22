@@ -12,7 +12,7 @@ export function dateText(y: number | null): string {
   switch (p.k) {
     case 'today': return L('Today', 'Hoy');
     case 'ad': return p.n < 100 ? L('AD {0}', '{0} d. C.', p.n) : String(p.n);
-    case 'bc': return L('{0} BC', '{0} a. C.', fmtNumber(p.n));
+    case 'bc': return L('{0} BC', '{0} a. C.', p.n < 10000 ? String(p.n) : fmtNumber(p.n)); // years have no thousands mark: 1500 BC
     case 'ka': return L('{0} years ago', 'hace {0} años', fmtNumber(p.n));
     case 'ma': return Lc('in a sentence', '{0} million years ago', 'hace {0} millones de años', fmtNumber(p.n, p.n < 10 ? 1 : 0));
     case 'ga': return Lc('in a sentence', '{0} billion years ago', 'hace {0} mil millones de años', fmtNumber(p.n, Number.isInteger(p.n * 10) ? 1 : 2));

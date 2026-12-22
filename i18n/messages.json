@@ -1,6 +1,6 @@
 {
  "about": "The app's texts, by their English (scripts/i18n/extract.mjs). A language file, public/data/i18n/<lang>.json, maps each \"en\" (or \"key\", for a text with a context: the same English with another meaning) to its translation; \"es\" is the Spanish, for reference.",
- "count": 7944,
+ "count": 8254,
  "messages": [
   {
    "en": " (below sea level)",
@@ -186,7 +186,7 @@
    "en": "1 full orbit since today",
    "es": "1 vuelta completa desde hoy",
    "where": [
-    "src/space/around.ts:1315"
+    "src/space/around.ts:1317"
    ]
   },
   {
@@ -1745,7 +1745,7 @@
    "en": "A new region to fill in today",
    "es": "Una nueva región para colorear hoy",
    "where": [
-    "src/features.ts:203"
+    "src/features.ts:206"
    ]
   },
   {
@@ -2518,6 +2518,13 @@
    ]
   },
   {
+   "en": "Aboriginal and Torres Strait Islander readers: this page names people who have died.",
+   "es": "Para lectores aborígenes e isleños del estrecho de Torres: esta página nombra a personas que han muerto.",
+   "where": [
+    "src/religions/page.ts:165"
+   ]
+  },
+  {
    "en": "Aboriginal peoples of Arnhem Land play the yidaki, or didgeridoo, a wooden trumpet hollowed out by termites. Rock paintings suggest it has been played for at least 1,000 years.",
    "es": "Los pueblos aborígenes de la Tierra de Arnhem tocan el yidaki, o didgeridoo, una trompeta de madera ahuecada por las termitas. Las pinturas rupestres sugieren que se toca desde hace al menos 1000 años.",
    "where": [
@@ -2735,6 +2742,13 @@
    ]
   },
   {
+   "en": "About it",
+   "es": "Más sobre ella",
+   "where": [
+    "src/religions/layer.ts:185"
+   ]
+  },
+  {
    "en": "About this world",
    "es": "Sobre este mundo",
    "where": [
@@ -2825,6 +2839,13 @@
    "es": "Cerca del {0} % de la gente",
    "where": [
     "src/then/lifepast.ts:270"
+   ]
+  },
+  {
+   "en": "About: {0}",
+   "es": "Más sobre: {0}",
+   "where": [
+    "src/religions/panel.ts:362"
    ]
   },
   {
@@ -3058,8 +3079,8 @@
    "es": "Complementos",
    "where": [
     "src/addons/panel.ts:68",
-    "src/features.ts:275",
-    "src/features.ts:276",
+    "src/features.ts:278",
+    "src/features.ts:279",
     "src/ui/filters.ts:19"
    ]
   },
@@ -3131,6 +3152,14 @@
    ]
   },
   {
+   "en": "African traditional religions",
+   "es": "Religiones tradicionales africanas",
+   "where": [
+    "src/religions/names.ts:30",
+    "src/religions/names.ts:67"
+   ]
+  },
+  {
    "en": "Africa’s donkeys were being killed for their skins, sold to make ejiao in China, faster than they could breed. The leaders of the African Union agreed a 15-year ban.",
    "es": "Los burros de África eran sacrificados por su piel, vendida para hacer ejiao en China, más rápido de lo que podían reproducirse. Los líderes de la Unión Africana acordaron una prohibición de 15 años.",
    "where": [
@@ -3142,6 +3171,13 @@
    "es": "El parque nacional más antiguo de África, hogar de gorilas de montaña, está en la lista en peligro desde 1994. Sus guardaparques lo cuidan en medio de la guerra, y muchos han muerto en el intento.",
    "where": [
     "src/learn/tours.ts:760"
+   ]
+  },
+  {
+   "en": "Afro-American religions",
+   "es": "Religiones afroamericanas",
+   "where": [
+    "src/religions/names.ts:35"
    ]
   },
   {
@@ -3402,6 +3438,13 @@
    ]
   },
   {
+   "en": "Alaska",
+   "es": "Alaska",
+   "where": [
+    "src/religions/names.ts:222"
+   ]
+  },
+  {
    "en": "Alaska, 1964",
    "es": "Alaska, 1964",
    "where": [
@@ -3643,7 +3686,7 @@
    "en": "All of time since the Big Bang in one year: where today falls",
    "es": "Todo el tiempo desde el Big Bang en un año: dónde cae hoy",
    "where": [
-    "src/features.ts:252"
+    "src/features.ts:255"
    ]
   },
   {
@@ -3666,6 +3709,13 @@
    "where": [
     "src/layers/packs/green.ts:231",
     "src/layers/packs/green.ts:264"
+   ]
+  },
+  {
+   "en": "All religions",
+   "es": "Todas las religiones",
+   "where": [
+    "src/religions/page.ts:153"
    ]
   },
   {
@@ -3845,6 +3895,13 @@
    "es": "Casi todo el clima ocurre debajo de la tropopausa; las cimas de las grandes tormentas se aplastan contra ella como un yunque.",
    "where": [
     "src/air/model.ts:130"
+   ]
+  },
+  {
+   "en": "Almost nobody",
+   "es": "Casi nadie",
+   "where": [
+    "src/religions/layer.ts:183"
    ]
   },
   {
@@ -4222,6 +4279,13 @@
    "es": "Soles antiguos",
    "where": [
     "src/learn/progress.ts:160"
+   ]
+  },
+  {
+   "en": "Andalusia and Murcia",
+   "es": "Andalucía y Murcia",
+   "where": [
+    "src/religions/names.ts:232"
    ]
   },
   {
@@ -5085,6 +5149,13 @@
    ]
   },
   {
+   "en": "As its followers tell it",
+   "es": "Como lo cuentan sus fieles",
+   "where": [
+    "src/religions/page.ts:78"
+   ]
+  },
+  {
    "en": "As on screen",
    "es": "Como en pantalla",
    "where": [
@@ -5103,6 +5174,20 @@
    "es": "Con el deshielo, la mayor pradera alpina de Europa, el Alpe di Siusi, se llena de gencianas, orquídeas y rosas alpinas.",
    "where": [
     "src/learn/tours.ts:1098"
+   ]
+  },
+  {
+   "en": "As they told it",
+   "es": "Como lo contaban",
+   "where": [
+    "src/religions/page.ts:78"
+   ]
+  },
+  {
+   "en": "As those without a religion tell it",
+   "es": "Como lo cuentan quienes no tienen religión",
+   "where": [
+    "src/religions/page.ts:78"
    ]
   },
   {
@@ -5171,6 +5256,13 @@
    ]
   },
   {
+   "en": "Assam and Tripura",
+   "es": "Assam y Tripura",
+   "where": [
+    "src/religions/names.ts:128"
+   ]
+  },
+  {
    "en": "Associate member",
    "es": "Miembro asociado",
    "where": [
@@ -5209,7 +5301,7 @@
    "en": "Asteroids",
    "es": "Asteroides",
    "where": [
-    "src/space/around.ts:1187"
+    "src/space/around.ts:1189"
    ]
   },
   {
@@ -5219,7 +5311,7 @@
     "src/sky/tonight.ts:289",
     "src/sky/tonight.ts:306",
     "src/space/around.ts:296",
-    "src/space/around.ts:1187"
+    "src/space/around.ts:1189"
    ]
   },
   {
@@ -5771,6 +5863,13 @@
    ]
   },
   {
+   "en": "Aztec religion",
+   "es": "Religión mexica",
+   "where": [
+    "src/religions/names.ts:71"
+   ]
+  },
+  {
    "en": "B ↑",
    "es": "B ↑",
    "where": [
@@ -5807,8 +5906,8 @@
     "src/app/i18n.ts:37",
     "src/deeptime/deeptime.ts:1199",
     "src/legacy/legacy.ts:231",
-    "src/seasons/panel.ts:236",
-    "src/ui/welcome.ts:83"
+    "src/religions/page.ts:124",
+    "src/seasons/panel.ts:236"
    ]
   },
   {
@@ -5965,6 +6064,14 @@
    ]
   },
   {
+   "en": "Baháʼí Faith",
+   "es": "Fe baháʼí",
+   "where": [
+    "src/religions/names.ts:38",
+    "src/religions/names.ts:72"
+   ]
+  },
+  {
    "en": "Baikonur, 1957",
    "es": "Baikonur, 1957",
    "where": [
@@ -5976,6 +6083,28 @@
    "es": "Equilibrado: los más conocidos primero, uno menos conocido cada cuatro",
    "where": [
     "src/master/master.ts:77"
+   ]
+  },
+  {
+   "en": "Bali",
+   "es": "Bali",
+   "where": [
+    "src/religions/names.ts:206"
+   ]
+  },
+  {
+   "en": "Balochistan (Pakistan)",
+   "es": "Baluchistán (Pakistán)",
+   "where": [
+    "src/religions/names.ts:139"
+   ]
+  },
+  {
+   "en": "Baltic and Finnic gods",
+   "es": "Dioses bálticos y fínicos",
+   "where": [
+    "src/religions/names.ts:26",
+    "src/religions/names.ts:73"
    ]
   },
   {
@@ -6949,6 +7078,14 @@
    ]
   },
   {
+   "en": "Bon",
+   "es": "Bon",
+   "where": [
+    "src/religions/names.ts:16",
+    "src/religions/names.ts:74"
+   ]
+  },
+  {
    "en": "Books",
    "es": "Libros",
    "where": [
@@ -6960,6 +7097,13 @@
    "es": "Libros y estudios",
    "where": [
     "src/layers/packs/breeds.ts:286"
+   ]
+  },
+  {
+   "en": "Books and who wrote them",
+   "es": "Libros y quién los escribió",
+   "where": [
+    "src/religions/page.ts:85"
    ]
   },
   {
@@ -7345,7 +7489,7 @@
    "en": "Breeds, paintings, books, dishes and more: tap the country each one comes from",
    "es": "Razas, pinturas, libros, platos y más: toca el país de donde viene cada uno",
    "where": [
-    "src/features.ts:138"
+    "src/features.ts:141"
    ]
   },
   {
@@ -7488,6 +7632,14 @@
    "es": "Bubastis, hacia 450 a. C.",
    "where": [
     "src/learn/tours.ts:961"
+   ]
+  },
+  {
+   "en": "Buddhism",
+   "es": "Budismo",
+   "where": [
+    "src/religions/names.ts:8",
+    "src/religions/names.ts:75"
    ]
   },
   {
@@ -7662,6 +7814,13 @@
    ]
   },
   {
+   "en": "Buryatia and Tuva",
+   "es": "Buriatia y Tuvá",
+   "where": [
+    "src/religions/names.ts:155"
+   ]
+  },
+  {
    "en": "Business services",
    "es": "Servicios a empresas",
    "where": [
@@ -7728,6 +7887,13 @@
    ]
   },
   {
+   "en": "By branch",
+   "es": "Por rama",
+   "where": [
+    "src/religions/panel.ts:227"
+   ]
+  },
+  {
    "en": "By depth",
    "es": "Por profundidad",
    "where": [
@@ -7753,6 +7919,13 @@
    "es": "Por posición (partes iguales de lugares)",
    "where": [
     "src/mydata/panel.ts:111"
+   ]
+  },
+  {
+   "en": "By religion",
+   "es": "Por religión",
+   "where": [
+    "src/religions/panel.ts:227"
    ]
   },
   {
@@ -7998,6 +8171,13 @@
    ]
   },
   {
+   "en": "Canada but Quebec and the north",
+   "es": "Canadá sin Quebec ni el norte",
+   "where": [
+    "src/religions/names.ts:226"
+   ]
+  },
+  {
    "en": "Canada, without gold at the two Games it had hosted before, won a record 14, the last in overtime of the men’s hockey final.",
    "es": "Canadá, sin oros en los dos Juegos que había organizado antes, ganó un récord de 14, el último en el tiempo extra de la final de hockey masculino.",
    "where": [
@@ -8051,10 +8231,24 @@
    ]
   },
   {
+   "en": "Candomblé and Umbanda",
+   "es": "Candomblé y umbanda",
+   "where": [
+    "src/religions/names.ts:77"
+   ]
+  },
+  {
    "en": "Canyon",
    "es": "Cañón",
    "where": [
     "src/space/worlds.ts:217"
+   ]
+  },
+  {
+   "en": "Caodaism",
+   "es": "Caodaísmo",
+   "where": [
+    "src/religions/names.ts:78"
    ]
   },
   {
@@ -8283,6 +8477,13 @@
    ]
   },
   {
+   "en": "Catholic",
+   "es": "Católicos",
+   "where": [
+    "src/religions/names.ts:46"
+   ]
+  },
+  {
    "en": "Catholics believe the Virgin Mary appeared to Juan Diego, a Nahua man, at Tepeyac in 1531. Some 20 million pilgrims visit her image in Mexico City each year.",
    "es": "Los católicos creen que la Virgen María se le apareció a Juan Diego, un hombre nahua, en el Tepeyac en 1531. Unos 20 millones de peregrinos visitan su imagen en Ciudad de México cada año.",
    "where": [
@@ -8367,6 +8568,14 @@
    ]
   },
   {
+   "en": "Celtic gods",
+   "es": "Dioses celtas",
+   "where": [
+    "src/religions/names.ts:23",
+    "src/religions/names.ts:79"
+   ]
+  },
+  {
    "en": "Cenozoic",
    "es": "Cenozoico",
    "where": [
@@ -8388,10 +8597,87 @@
    ]
   },
   {
+   "en": "Central Anatolia",
+   "es": "Anatolia central",
+   "where": [
+    "src/religions/names.ts:158"
+   ]
+  },
+  {
+   "en": "Central Arabia",
+   "es": "Arabia central",
+   "where": [
+    "src/religions/names.ts:164"
+   ]
+  },
+  {
    "en": "Central City, 1962",
    "es": "Central City, 1962",
    "where": [
     "src/learn/tours.ts:933"
+   ]
+  },
+  {
+   "en": "Central India and Odisha",
+   "es": "India central y Odisha",
+   "where": [
+    "src/religions/names.ts:131"
+   ]
+  },
+  {
+   "en": "Central Iraq",
+   "es": "Centro de Irak",
+   "where": [
+    "src/religions/names.ts:161"
+   ]
+  },
+  {
+   "en": "Central Mexico",
+   "es": "Centro de México",
+   "where": [
+    "src/religions/names.ts:229"
+   ]
+  },
+  {
+   "en": "Central Myanmar",
+   "es": "Centro de Birmania",
+   "where": [
+    "src/religions/names.ts:197"
+   ]
+  },
+  {
+   "en": "Central and eastern Spain",
+   "es": "Centro y este de España",
+   "where": [
+    "src/religions/names.ts:234"
+   ]
+  },
+  {
+   "en": "Central and northern Ukraine",
+   "es": "Centro y norte de Ucrania",
+   "where": [
+    "src/religions/names.ts:246"
+   ]
+  },
+  {
+   "en": "Central and southern Mozambique",
+   "es": "Centro y sur de Mozambique",
+   "where": [
+    "src/religions/names.ts:192"
+   ]
+  },
+  {
+   "en": "Central and southern Sri Lanka",
+   "es": "Centro y sur de Sri Lanka",
+   "where": [
+    "src/religions/names.ts:194"
+   ]
+  },
+  {
+   "en": "Central and southern Vietnam",
+   "es": "Centro y sur de Vietnam",
+   "where": [
+    "src/religions/names.ts:201"
    ]
   },
   {
@@ -8710,6 +8996,14 @@
    ]
   },
   {
+   "en": "Chinese religion",
+   "es": "Religión china",
+   "where": [
+    "src/religions/names.ts:9",
+    "src/religions/names.ts:80"
+   ]
+  },
+  {
    "en": "Cholera left the Ganges delta seven times. The third pandemic was the deadliest: it killed over a million people in Russia, swept Europe and crossed the Atlantic.",
    "es": "El cólera salió siete veces del delta del Ganges. La tercera pandemia fue la más mortífera: mató a más de un millón de personas en Rusia, barrió Europa y cruzó el Atlántico.",
    "where": [
@@ -8780,6 +9074,14 @@
    ]
   },
   {
+   "en": "Christianity",
+   "es": "Cristianismo",
+   "where": [
+    "src/religions/names.ts:5",
+    "src/religions/names.ts:81"
+   ]
+  },
+  {
    "en": "Chromium",
    "es": "Cromo",
    "where": [
@@ -8798,6 +9100,13 @@
    "es": "Iglesia",
    "where": [
     "src/fill/where-text.ts:74"
+   ]
+  },
+  {
+   "en": "Church of the East",
+   "es": "Iglesia del Oriente",
+   "where": [
+    "src/religions/names.ts:49"
    ]
   },
   {
@@ -9030,7 +9339,7 @@
     "src/city3d/viewer.ts:1130",
     "src/guide/guide.ts:353",
     "src/guide/guide.ts:353",
-    "src/space/around.ts:1189"
+    "src/space/around.ts:1191"
    ]
   },
   {
@@ -9329,7 +9638,7 @@
    "en": "Colour in the world, country by country",
    "es": "Colorea el mundo, país por país",
    "where": [
-    "src/features.ts:137"
+    "src/features.ts:140"
    ]
   },
   {
@@ -9343,7 +9652,7 @@
    "en": "Colour: the language most people speak at home in each region; stripes: another regional language widely spoken there. Tap a region to see its languages.",
    "es": "Color: la lengua que más se habla en casa en cada región; rayas: otra lengua regional muy hablada. Toca una región para ver sus lenguas.",
    "where": [
-    "src/layers/packs/regional.ts:225"
+    "src/layers/packs/regional.ts:206"
    ]
   },
   {
@@ -9584,6 +9893,13 @@
    "es": "Vista conforme desde el lado opuesto de la Tierra.",
    "where": [
     "src/app/i18n.ts:155"
+   ]
+  },
+  {
+   "en": "Confucianism",
+   "es": "Confucianismo",
+   "where": [
+    "src/religions/names.ts:82"
    ]
   },
   {
@@ -10164,8 +10480,8 @@
    "en": "Country of the day",
    "es": "País del día",
    "where": [
-    "src/features.ts:167",
-    "src/features.ts:206",
+    "src/features.ts:170",
+    "src/features.ts:209",
     "src/fill/states.ts:313",
     "src/fill/states.ts:553"
    ]
@@ -10331,6 +10647,13 @@
    "es": "El críquet creció en el sureste de Inglaterra. En 1787 Thomas Lord abrió un campo en Marylebone para el club que se convirtió en el MCC, el guardián de las Leyes del críquet. Lord’s, su tercer campo, sigue siendo su casa.",
    "where": [
     "src/learn/tours.ts:831"
+   ]
+  },
+  {
+   "en": "Crimea",
+   "es": "Crimea",
+   "where": [
+    "src/religions/names.ts:247"
    ]
   },
   {
@@ -10707,8 +11030,8 @@
    "en": "Daily challenge",
    "es": "Reto del día",
    "where": [
-    "src/features.ts:191",
-    "src/features.ts:193",
+    "src/features.ts:194",
+    "src/features.ts:196",
     "src/learn/learn.ts:569",
     "src/learn/learn.ts:592",
     "src/learn/learn.ts:594"
@@ -10815,6 +11138,20 @@
    ]
   },
   {
+   "en": "Daoism",
+   "es": "Taoísmo",
+   "where": [
+    "src/religions/names.ts:83"
+   ]
+  },
+  {
+   "en": "Darfur and Kordofan",
+   "es": "Darfur y Kordofán",
+   "where": [
+    "src/religions/names.ts:175"
+   ]
+  },
+  {
    "en": "Darius I’s ceremonial capital, where delegates of 23 peoples climb the stairs of the Apadana. Alexander burned it in 330 BC.",
    "es": "La capital ceremonial de Darío I, donde delegados de 23 pueblos suben las escaleras de la Apadana. Alejandro la incendió en el 330 a. C.",
    "where": [
@@ -10910,6 +11247,7 @@
    "es": "Fecha",
    "where": [
     "src/app/i18n.ts:204",
+    "src/religions/panel.ts:223",
     "src/space/orrery.ts:98"
    ]
   },
@@ -10981,7 +11319,7 @@
    "en": "Day {0} of {1} since today · {2} to go",
    "es": "Día {0} de {1} desde hoy · faltan {2}",
    "where": [
-    "src/space/around.ts:1313"
+    "src/space/around.ts:1315"
    ]
   },
   {
@@ -11274,6 +11612,13 @@
    "es": "Delhi a través del tiempo",
    "where": [
     "src/learn/tours.ts:287"
+   ]
+  },
+  {
+   "en": "Delhi, Haryana and the hills",
+   "es": "Delhi, Haryana y las montañas",
+   "where": [
+    "src/religions/names.ts:125"
    ]
   },
   {
@@ -12058,6 +12403,14 @@
    ]
   },
   {
+   "en": "Druze faith",
+   "es": "Religión drusa",
+   "where": [
+    "src/religions/names.ts:36",
+    "src/religions/names.ts:84"
+   ]
+  },
+  {
    "en": "Dry",
    "es": "Seco",
    "where": [
@@ -12258,6 +12611,27 @@
    ]
   },
   {
+   "en": "Each hangs from the one it came out of. Tap one for why they parted.",
+   "es": "Cada una cuelga de aquella de la que salió. Toca una para ver por qué se separaron.",
+   "where": [
+    "src/religions/page.ts:111"
+   ]
+  },
+  {
+   "en": "Each page tells how a religion began, what it teaches, its sacred books and who wrote them, its people, its branches, and how it grew on the map.",
+   "es": "Cada página cuenta cómo empezó una religión, qué enseña, sus libros sagrados y quién los escribió, sus personas, sus ramas y cómo creció en el mapa.",
+   "where": [
+    "src/religions/panel.ts:382"
+   ]
+  },
+  {
+   "en": "Each people had its own. A page each for what they share.",
+   "es": "Cada pueblo tenía la suya. Una página para lo que comparten.",
+   "where": [
+    "src/religions/panel.ts:386"
+   ]
+  },
+  {
    "en": "Each photo’s own licence",
    "es": "La licencia de cada foto",
    "where": [
@@ -12269,6 +12643,13 @@
    "es": "Cada planta donde se ha visto creciendo silvestre. De lejos, la más conocida de cada zona; acerca el mapa para ver más. A partir de avistamientos de GBIF compartidos con licencias abiertas.",
    "where": [
     "src/layers/packs/green.ts:282"
+   ]
+  },
+  {
+   "en": "Each religion’s part of the world’s people through time",
+   "es": "La parte de la población mundial de cada religión a lo largo del tiempo",
+   "where": [
+    "src/religions/panel.ts:234"
    ]
   },
   {
@@ -12318,7 +12699,8 @@
    "es": "Antes",
    "where": [
     "src/guide/guide.ts:262",
-    "src/guide/guide.ts:488"
+    "src/guide/guide.ts:488",
+    "src/religions/panel.ts:245"
    ]
   },
   {
@@ -12341,6 +12723,27 @@
    "es": "Más antiguo",
    "where": [
     "src/addons/player.ts:114"
+   ]
+  },
+  {
+   "en": "Early Buddhist schools",
+   "es": "Primeras escuelas budistas",
+   "where": [
+    "src/religions/names.ts:59"
+   ]
+  },
+  {
+   "en": "Early Christians",
+   "es": "Primeros cristianos",
+   "where": [
+    "src/religions/names.ts:45"
+   ]
+  },
+  {
+   "en": "Early Muslims",
+   "es": "Primeros musulmanes",
+   "where": [
+    "src/religions/names.ts:52"
    ]
   },
   {
@@ -12498,6 +12901,41 @@
    "es": "Al este del norte verdadero",
    "where": [
     "src/layers/packs/inside.ts:411"
+   ]
+  },
+  {
+   "en": "Eastern Anatolia",
+   "es": "Anatolia oriental",
+   "where": [
+    "src/religions/names.ts:159"
+   ]
+  },
+  {
+   "en": "Eastern Arabia",
+   "es": "Arabia oriental",
+   "where": [
+    "src/religions/names.ts:165"
+   ]
+  },
+  {
+   "en": "Eastern Ethiopia",
+   "es": "Este de Etiopía",
+   "where": [
+    "src/religions/names.ts:173"
+   ]
+  },
+  {
+   "en": "Eastern Orthodox",
+   "es": "Ortodoxos",
+   "where": [
+    "src/religions/names.ts:47"
+   ]
+  },
+  {
+   "en": "Eastern Siberia and the Far East",
+   "es": "Siberia oriental y el Lejano Oriente",
+   "where": [
+    "src/religions/names.ts:156"
    ]
   },
   {
@@ -12668,7 +13106,7 @@
    "en": "Eight questions, the same for everyone today",
    "es": "Ocho preguntas, las mismas para todos hoy",
    "where": [
-    "src/features.ts:193",
+    "src/features.ts:196",
     "src/learn/learn.ts:572",
     "src/learn/learn.ts:593"
    ]
@@ -12861,6 +13299,13 @@
    "es": "Energía y minería",
    "where": [
     "src/companies/companies.ts:22"
+   ]
+  },
+  {
+   "en": "England",
+   "es": "Inglaterra",
+   "where": [
+    "src/religions/names.ts:240"
    ]
   },
   {
@@ -13172,6 +13617,13 @@
     "src/master/master.ts:73",
     "src/play/hop.ts:32",
     "src/play/names.ts:23"
+   ]
+  },
+  {
+   "en": "European Russia",
+   "es": "Rusia europea",
+   "where": [
+    "src/religions/names.ts:148"
    ]
   },
   {
@@ -14164,7 +14616,7 @@
    "es": "Llena el mapa",
    "where": [
     "src/addons/panel.ts:218",
-    "src/features.ts:137",
+    "src/features.ts:140",
     "src/fill/fill.ts:142",
     "src/fill/fill.ts:819",
     "src/fill/fill.ts:1008"
@@ -14185,7 +14637,7 @@
    "en": "Fill the map: the region of the day",
    "es": "Llena el mapa: la región del día",
    "where": [
-    "src/features.ts:203"
+    "src/features.ts:206"
    ]
   },
   {
@@ -14214,7 +14666,7 @@
    "en": "Fill the states: the country of the day",
    "es": "Llena los estados: el país del día",
    "where": [
-    "src/features.ts:208"
+    "src/features.ts:211"
    ]
   },
   {
@@ -14695,6 +15147,13 @@
    ]
   },
   {
+   "en": "Flores, Sumba and West Timor",
+   "es": "Flores, Sumba y Timor Occidental",
+   "where": [
+    "src/religions/names.ts:208"
+   ]
+  },
+  {
    "en": "Flowering by month",
    "es": "Floración por mes",
    "where": [
@@ -14825,14 +15284,14 @@
    "en": "Follow the Earth",
    "es": "Seguir a la Tierra",
    "where": [
-    "src/space/around.ts:1223"
+    "src/space/around.ts:1225"
    ]
   },
   {
    "en": "Follow the Sun",
    "es": "Seguir al Sol",
    "where": [
-    "src/space/around.ts:1224"
+    "src/space/around.ts:1226"
    ]
   },
   {
@@ -14854,7 +15313,28 @@
    "en": "Follow {0}",
    "es": "Seguir a {0}",
    "where": [
-    "src/space/around.ts:1223"
+    "src/space/around.ts:1225"
+   ]
+  },
+  {
+   "en": "Followers at this date",
+   "es": "Seguidores en esta fecha",
+   "where": [
+    "src/religions/panel.ts:247"
+   ]
+  },
+  {
+   "en": "Followers in the world, most first. Estimates, on today’s borders and provinces. Tap a place for its religions.",
+   "es": "Seguidores en el mundo, de más a menos. Son estimaciones, sobre las fronteras y provincias de hoy. Toca un lugar para ver sus religiones.",
+   "where": [
+    "src/religions/layer.ts:195"
+   ]
+  },
+  {
+   "en": "Followers through time",
+   "es": "Seguidores a lo largo del tiempo",
+   "where": [
+    "src/religions/page.ts:127"
    ]
   },
   {
@@ -14913,6 +15393,13 @@
    "es": "Huellas en la Luna",
    "where": [
     "src/learn/tours.ts:1017"
+   ]
+  },
+  {
+   "en": "For 2010 and 2020 the figures are the Pew Research Center’s, by the religion people say is theirs. It counts about nine in ten Chinese people as having no religion, though many of them honour their ancestors or visit temples.",
+   "es": "Para 2010 y 2020 las cifras son del Pew Research Center, según la religión que cada persona dice tener. Cuenta a unos nueve de cada diez chinos como personas sin religión, aunque muchos honran a sus antepasados o van a templos.",
+   "where": [
+    "src/religions/panel.ts:261"
    ]
   },
   {
@@ -15512,7 +15999,7 @@
    "en": "From the Sun, follow:",
    "es": "Desde el Sol, seguir a:",
    "where": [
-    "src/space/around.ts:1214"
+    "src/space/around.ts:1216"
    ]
   },
   {
@@ -15786,6 +16273,13 @@
    ]
   },
   {
+   "en": "Galicia and Transcarpathia",
+   "es": "Galitzia y Transcarpatia",
+   "where": [
+    "src/religions/names.ts:244"
+   ]
+  },
+  {
    "en": "Galileo at Arcetri, 1634",
    "es": "Galileo en Arcetri, 1634",
    "where": [
@@ -15920,6 +16414,13 @@
    "es": "Ganj Dareh, hacia 8000 a. C.",
    "where": [
     "src/learn/tours.ts:921"
+   ]
+  },
+  {
+   "en": "Gansu and Ningxia",
+   "es": "Gansu y Ningxia",
+   "where": [
+    "src/religions/names.ts:143"
    ]
   },
   {
@@ -16076,6 +16577,14 @@
    "es": "Emigrantes y marineros alemanes e italianos llevaron al Río de la Plata el bandoneón, una concertina hecha para la iglesia y la música popular. Allí se convirtió en la voz del tango.",
    "where": [
     "src/learn/tours.ts:729"
+   ]
+  },
+  {
+   "en": "Germanic and Norse gods",
+   "es": "Dioses germánicos y nórdicos",
+   "where": [
+    "src/religions/names.ts:24",
+    "src/religions/names.ts:102"
    ]
   },
   {
@@ -16251,7 +16760,8 @@
    "es": "Ir",
    "where": [
     "src/geology/rocks.ts:243",
-    "src/geology/rocks.ts:264"
+    "src/geology/rocks.ts:264",
+    "src/religions/page.ts:142"
    ]
   },
   {
@@ -16332,6 +16842,53 @@
    "es": "Raza de cabra",
    "where": [
     "src/fill/where-text.ts:43"
+   ]
+  },
+  {
+   "en": "Gods of Canaan and Phoenicia",
+   "es": "Dioses de Canaán y Fenicia",
+   "where": [
+    "src/religions/names.ts:20",
+    "src/religions/names.ts:76"
+   ]
+  },
+  {
+   "en": "Gods of Mesoamerica",
+   "es": "Dioses de Mesoamérica",
+   "where": [
+    "src/religions/names.ts:28"
+   ]
+  },
+  {
+   "en": "Gods of Mesopotamia",
+   "es": "Dioses de Mesopotamia",
+   "where": [
+    "src/religions/names.ts:18",
+    "src/religions/names.ts:96"
+   ]
+  },
+  {
+   "en": "Gods of ancient Anatolia",
+   "es": "Dioses de la antigua Anatolia",
+   "where": [
+    "src/religions/names.ts:21",
+    "src/religions/names.ts:68"
+   ]
+  },
+  {
+   "en": "Gods of ancient Arabia",
+   "es": "Dioses de la antigua Arabia",
+   "where": [
+    "src/religions/names.ts:27",
+    "src/religions/names.ts:70"
+   ]
+  },
+  {
+   "en": "Gods of ancient Egypt",
+   "es": "Dioses del antiguo Egipto",
+   "where": [
+    "src/religions/names.ts:19",
+    "src/religions/names.ts:85"
    ]
   },
   {
@@ -16621,6 +17178,20 @@
    ]
   },
   {
+   "en": "Greek and Roman gods",
+   "es": "Dioses griegos y romanos",
+   "where": [
+    "src/religions/names.ts:22"
+   ]
+  },
+  {
+   "en": "Greek gods",
+   "es": "Dioses griegos",
+   "where": [
+    "src/religions/names.ts:86"
+   ]
+  },
+  {
    "en": "Greek settlers in Italy passed their letters to the Etruscans, and the Romans took them in turn. Carried by Rome, the Church and later empires, Latin letters are now used by about 3 billion people.",
    "es": "Los colonos griegos de Italia pasaron sus letras a los etruscos, y los romanos las tomaron a su vez. Llevadas por Roma, la Iglesia y más tarde los imperios, hoy usan las letras latinas unos 3000 millones de personas.",
    "where": [
@@ -16723,6 +17294,13 @@
    "es": "Crecen",
    "where": [
     "src/modes/history.ts:395"
+   ]
+  },
+  {
+   "en": "Grew out of this one",
+   "es": "Nació de esta",
+   "where": [
+    "src/religions/page.ts:149"
    ]
   },
   {
@@ -17167,6 +17745,13 @@
    ]
   },
   {
+   "en": "Hawaii",
+   "es": "Hawái",
+   "where": [
+    "src/religions/names.ts:223"
+   ]
+  },
+  {
    "en": "Hawaiʻi, 1778",
    "es": "Hawái, 1778",
    "where": [
@@ -17567,6 +18152,15 @@
    ]
   },
   {
+   "en": "Hinduism",
+   "es": "Hinduismo",
+   "where": [
+    "src/religions/names.ts:7",
+    "src/religions/names.ts:58",
+    "src/religions/names.ts:87"
+   ]
+  },
+  {
    "en": "Hindus hold Kashi, on the Ganges, sacred to Shiva. Pilgrims bathe from its ghats, and many hope to die and be cremated here.",
    "es": "Para los hindúes, Kashi, junto al Ganges, es sagrada para Shiva. Los peregrinos se bañan desde sus ghats, y muchos desean morir y ser cremados aquí.",
    "where": [
@@ -17680,6 +18274,13 @@
    ]
   },
   {
+   "en": "Hokkaidō",
+   "es": "Hokkaidō",
+   "where": [
+    "src/religions/names.ts:215"
+   ]
+  },
+  {
    "en": "Hokusai was born in 1760 in Edo, probably on the east bank of the Sumida River, and took the name Katsushika from his home district. A museum of his work opened there in 2016.",
    "es": "Hokusai nació en 1760 en Edo, probablemente en la orilla este del río Sumida, y tomó el nombre de Katsushika de su barrio natal. Allí abrió en 2016 un museo dedicado a su obra.",
    "where": [
@@ -17725,7 +18326,8 @@
    "en": "Holy places",
    "es": "Lugares sagrados",
    "where": [
-    "src/learn/tours.ts:569"
+    "src/learn/tours.ts:569",
+    "src/religions/page.ts:140"
    ]
   },
   {
@@ -17775,6 +18377,13 @@
    "es": "Homo erectus fue el primero en salir de África: hace 1,8 millones de años ya vivía gente en Dmanisi, en Georgia.",
    "where": [
     "src/learn/tours.ts:406"
+   ]
+  },
+  {
+   "en": "Honshū, Shikoku, Kyūshū and Okinawa",
+   "es": "Honshū, Shikoku, Kyūshū y Okinawa",
+   "where": [
+    "src/religions/names.ts:216"
    ]
   },
   {
@@ -18011,6 +18620,20 @@
    ]
   },
   {
+   "en": "How it began",
+   "es": "Cómo empezó",
+   "where": [
+    "src/religions/page.ts:75"
+   ]
+  },
+  {
+   "en": "How it began, its books, people and branches",
+   "es": "Cómo empezó, sus libros, personas y ramas",
+   "where": [
+    "src/religions/panel.ts:60"
+   ]
+  },
+  {
    "en": "How it changed: {0}",
    "es": "Cómo cambió: {0}",
    "where": [
@@ -18032,6 +18655,27 @@
    ]
   },
   {
+   "en": "How it grew",
+   "es": "Cómo creció",
+   "where": [
+    "src/religions/page.ts:134"
+   ]
+  },
+  {
+   "en": "How it grew and ended",
+   "es": "Cómo creció y terminó",
+   "where": [
+    "src/religions/page.ts:134"
+   ]
+  },
+  {
+   "en": "How it is lived",
+   "es": "Cómo se vive",
+   "where": [
+    "src/religions/page.ts:83"
+   ]
+  },
+  {
    "en": "How it travelled",
    "es": "Cómo viajó",
    "where": [
@@ -18043,6 +18687,13 @@
    "es": "Su forma está reconstruida: del carro de la Casa de Menandro solo quedaron las piezas de hierro y algunos trozos de madera.",
    "where": [
     "src/city3d/beast-cards.ts:12"
+   ]
+  },
+  {
+   "en": "How it was lived",
+   "es": "Cómo se vivía",
+   "where": [
+    "src/religions/page.ts:83"
    ]
   },
   {
@@ -18107,6 +18758,13 @@
    "es": "Cuánto está protegida",
    "where": [
     "src/layers/packs/green.ts:528"
+   ]
+  },
+  {
+   "en": "How sure are these numbers?",
+   "es": "¿Qué tan seguras son estas cifras?",
+   "where": [
+    "src/religions/panel.ts:258"
    ]
   },
   {
@@ -18367,6 +19025,13 @@
    ]
   },
   {
+   "en": "Ibadi",
+   "es": "Ibadíes",
+   "where": [
+    "src/religions/names.ts:55"
+   ]
+  },
+  {
    "en": "Iberian and baroque horses",
    "es": "Caballos ibéricos y barrocos",
    "where": [
@@ -18620,6 +19285,13 @@
    "es": "En peligro",
    "where": [
     "src/green/data.ts:175"
+   ]
+  },
+  {
+   "en": "Important people",
+   "es": "Personas importantes",
+   "where": [
+    "src/religions/page.ts:93"
    ]
   },
   {
@@ -19418,6 +20090,13 @@
    ]
   },
   {
+   "en": "In the world: {0}.",
+   "es": "En el mundo: {0}.",
+   "where": [
+    "src/religions/layer.ts:184"
+   ]
+  },
+  {
    "en": "In these snowy hills, rice farmers kept carp in ponds to eat in winter. They began to breed the odd red and pale ones: the first koi.",
    "es": "En estas colinas nevadas, los cultivadores de arroz criaban carpas en estanques para comerlas en invierno. Empezaron a criar las que salían rojas o pálidas: los primeros koi.",
    "where": [
@@ -19507,7 +20186,7 @@
    "en": "In {0} days: {1} of {2}",
    "es": "En días de {0}: {1} de {2}",
    "where": [
-    "src/space/around.ts:1314"
+    "src/space/around.ts:1316"
    ]
   },
   {
@@ -19669,6 +20348,20 @@
    "es": "Habitadas",
    "where": [
     "src/layers/packs/ancient.ts:55"
+   ]
+  },
+  {
+   "en": "Inland Tanzania",
+   "es": "Interior de Tanzania",
+   "where": [
+    "src/religions/names.ts:188"
+   ]
+  },
+  {
+   "en": "Inner Mongolia",
+   "es": "Mongolia Interior",
+   "where": [
+    "src/religions/names.ts:146"
    ]
   },
   {
@@ -19982,6 +20675,14 @@
    ]
   },
   {
+   "en": "Islam",
+   "es": "Islam",
+   "where": [
+    "src/religions/names.ts:6",
+    "src/religions/names.ts:88"
+   ]
+  },
+  {
    "en": "Island",
    "es": "Isla",
    "where": [
@@ -20066,6 +20767,13 @@
    ]
   },
   {
+   "en": "It could not load. Check the connection and try again.",
+   "es": "No se pudo cargar. Revisa la conexión e inténtalo de nuevo.",
+   "where": [
+    "src/religions/panel.ts:92"
+   ]
+  },
+  {
    "en": "It doesn’t get dark enough tonight for the sky’s darkness to count.",
    "es": "Esta noche no oscurece lo suficiente para que cuente la oscuridad del cielo.",
    "where": [
@@ -20077,6 +20785,13 @@
    "es": "Vuela de un mundo a otro, siguiendo a cada uno en su camino alrededor del Sol o de su planeta mientras pasa el tiempo, y se acerca o se aleja mientras se queda.",
    "where": [
     "src/space/tour.ts:182"
+   ]
+  },
+  {
+   "en": "It grew out of it",
+   "es": "Nació de ella",
+   "where": [
+    "src/religions/page.ts:148"
    ]
   },
   {
@@ -20258,6 +20973,13 @@
    ]
   },
   {
+   "en": "It was shaped by it",
+   "es": "Recibió su influencia",
+   "where": [
+    "src/religions/page.ts:148"
+   ]
+  },
+  {
    "en": "It was {0}.",
    "es": "Era {0}.",
    "where": [
@@ -20303,6 +21025,13 @@
    "es": "Su arquitecto, Fariborz Sahba, visitó más de 100 templos de la India y eligió el loto, sagrado para hindúes y budistas. Recibe varios millones de visitantes al año.",
    "where": [
     "src/learn/tours.ts:298"
+   ]
+  },
+  {
+   "en": "Its branches",
+   "es": "Sus ramas",
+   "where": [
+    "src/religions/page.ts:110"
    ]
   },
   {
@@ -20462,10 +21191,24 @@
    ]
   },
   {
+   "en": "Its story on the map",
+   "es": "Su historia en el mapa",
+   "where": [
+    "src/religions/page.ts:167"
+   ]
+  },
+  {
    "en": "Its surface changes by the hour: this map shows how it looks (granules of rising gas, sunspots), not a real day’s. Zoom out to see the planets go round it.",
    "es": "Su superficie cambia hora a hora: este mapa muestra cómo se ve (gránulos de gas que sube, manchas solares), no un día real. Aléjate para ver los planetas girar a su alrededor.",
    "where": [
     "src/space/worlds.ts:67"
+   ]
+  },
+  {
+   "en": "Its ties with others",
+   "es": "Sus lazos con otras",
+   "where": [
+    "src/religions/page.ts:147"
    ]
   },
   {
@@ -20525,6 +21268,14 @@
    ]
   },
   {
+   "en": "Jainism",
+   "es": "Jainismo",
+   "where": [
+    "src/religions/names.ts:12",
+    "src/religions/names.ts:89"
+   ]
+  },
+  {
    "en": "Jaktorów, 1627",
    "es": "Jaktorów, 1627",
    "where": [
@@ -20543,6 +21294,13 @@
    "es": "James Naismith, un profesor canadiense de la Escuela de Entrenamiento de la YMCA, clavó dos canastas de duraznos en el balcón de un gimnasio y le dio a una clase inquieta un nuevo juego bajo techo.",
    "where": [
     "src/learn/tours.ts:856"
+   ]
+  },
+  {
+   "en": "Jammu and Kashmir",
+   "es": "Jammu y Cachemira",
+   "where": [
+    "src/religions/names.ts:122"
    ]
   },
   {
@@ -20578,6 +21336,13 @@
    "es": "El santuario sintoísta más sagrado de Japón es la casa de la diosa del sol Amaterasu. Construido en ciprés sin clavos, se reconstruye cada 20 años desde el 692.",
    "where": [
     "src/learn/tours.ts:578"
+   ]
+  },
+  {
+   "en": "Java",
+   "es": "Java",
+   "where": [
+    "src/religions/names.ts:205"
    ]
   },
   {
@@ -20688,6 +21453,14 @@
    ]
   },
   {
+   "en": "Judaism",
+   "es": "Judaísmo",
+   "where": [
+    "src/religions/names.ts:10",
+    "src/religions/names.ts:90"
+   ]
+  },
+  {
    "en": "Judo",
    "es": "Judo",
    "where": [
@@ -20793,6 +21566,27 @@
    ]
   },
   {
+   "en": "Kalimantan (Borneo)",
+   "es": "Kalimantan (Borneo)",
+   "where": [
+    "src/religions/names.ts:209"
+   ]
+  },
+  {
+   "en": "Kaliningrad (old East Prussia)",
+   "es": "Kaliningrado (la antigua Prusia Oriental)",
+   "where": [
+    "src/religions/names.ts:153"
+   ]
+  },
+  {
+   "en": "Kalmykia",
+   "es": "Kalmukia",
+   "where": [
+    "src/religions/names.ts:152"
+   ]
+  },
+  {
    "en": "Kanō Jigorō, a 21-year-old scholar, opened a dojo of twelve mats in a Buddhist temple. He called his art judo, “the gentle way”, and his school the Kodokan.",
    "es": "Kanō Jigorō, un académico de 21 años, abrió un dojo de doce tatamis en un templo budista. Llamó a su arte judo, «el camino suave», y a su escuela, el Kodokan.",
    "where": [
@@ -20889,14 +21683,14 @@
    "en": "Keep zooming out to see the moons on their real orbits; tap one to go there.",
    "es": "Sigue alejándote para ver las lunas en sus órbitas reales; toca una para ir allí.",
    "where": [
-    "src/space/around.ts:627"
+    "src/space/around.ts:629"
    ]
   },
   {
    "en": "Keep zooming out to see the planets on their real orbits; tap one to go there.",
    "es": "Sigue alejándote para ver los planetas en sus órbitas reales; toca uno para ir allí.",
    "where": [
-    "src/space/around.ts:626"
+    "src/space/around.ts:628"
    ]
   },
   {
@@ -20970,10 +21764,24 @@
    ]
   },
   {
+   "en": "Kerala",
+   "es": "Kerala",
+   "where": [
+    "src/religions/names.ts:135"
+   ]
+  },
+  {
    "en": "Khanbaliq",
    "es": "Janbalic",
    "where": [
     "src/learn/tours.ts:163"
+   ]
+  },
+  {
+   "en": "Khyber and the northern mountains",
+   "es": "Jáiber y las montañas del norte",
+   "where": [
+    "src/religions/names.ts:138"
    ]
   },
   {
@@ -21104,6 +21912,13 @@
    "es": "Koi",
    "where": [
     "src/layers/breeds-data.ts:130"
+   ]
+  },
+  {
+   "en": "Korean shamanism and Cheondogyo",
+   "es": "Chamanismo coreano y Cheondogyo",
+   "where": [
+    "src/religions/names.ts:91"
    ]
   },
   {
@@ -21245,6 +22060,13 @@
    "es": "Lacus (un pequeño «lago» de lava)",
    "where": [
     "src/space/worlds.ts:212"
+   ]
+  },
+  {
+   "en": "Ladakh and Sikkim",
+   "es": "Ladakh y Sikkim",
+   "where": [
+    "src/religions/names.ts:123"
    ]
   },
   {
@@ -21442,7 +22264,7 @@
    "en": "Language of each region",
    "es": "Lengua de cada región",
    "where": [
-    "src/layers/packs/regional.ts:224"
+    "src/layers/packs/regional.ts:205"
    ]
   },
   {
@@ -21460,14 +22282,14 @@
    "en": "Languages (most spoken first)",
    "es": "Lenguas (la más hablada primero)",
    "where": [
-    "src/layers/packs/regional.ts:235"
+    "src/layers/packs/regional.ts:216"
    ]
   },
   {
    "en": "Languages by region, not by country: Catalan, Basque, Cantonese, Maya, Quechua, Kurdish, Tamil, Javanese and many more, where they are spoken.",
    "es": "Lenguas por región, no por país: catalán, euskera, cantonés, maya, quechua, kurdo, tamil, javanés y muchas más, donde se hablan.",
    "where": [
-    "src/layers/packs/regional.ts:148"
+    "src/layers/packs/regional.ts:129"
    ]
   },
   {
@@ -21604,7 +22426,8 @@
    "es": "Después",
    "where": [
     "src/guide/guide.ts:262",
-    "src/guide/guide.ts:488"
+    "src/guide/guide.ts:488",
+    "src/religions/panel.ts:245"
    ]
   },
   {
@@ -21677,6 +22500,13 @@
    "es": "Montes Lattari",
    "where": [
     "src/city3d/scenery.ts:160"
+   ]
+  },
+  {
+   "en": "Latter-day Saints",
+   "es": "Santos de los Últimos Días",
+   "where": [
+    "src/religions/names.ts:92"
    ]
   },
   {
@@ -21854,7 +22684,7 @@
    "en": "Legacy of the day",
    "es": "Legado del día",
    "where": [
-    "src/features.ts:260"
+    "src/features.ts:263"
    ]
   },
   {
@@ -22522,6 +23352,13 @@
    ]
   },
   {
+   "en": "Living religions",
+   "es": "Religiones vivas",
+   "where": [
+    "src/religions/panel.ts:385"
+   ]
+  },
+  {
    "en": "Living stromatolites in water twice as salty as the sea: what the oldest fossils looked like when alive.",
    "es": "Estromatolitos vivos en agua el doble de salada que el mar: así eran los fósiles más antiguos cuando estaban vivos.",
    "where": [
@@ -22613,8 +23450,8 @@
     "src/addons/panel.ts:211",
     "src/guide/guide.ts:452",
     "src/layers/packs/lifepast.ts:236",
-    "src/sky/scope-guide.ts:49",
-    "src/sky/scope-neoview.ts:69"
+    "src/religions/layer.ts:176",
+    "src/religions/panel.ts:86"
    ]
   },
   {
@@ -22639,6 +23476,14 @@
    ]
   },
   {
+   "en": "Local religions of Asia",
+   "es": "Religiones locales de Asia",
+   "where": [
+    "src/religions/names.ts:32",
+    "src/religions/names.ts:109"
+   ]
+  },
+  {
    "en": "Local time",
    "es": "Hora local",
    "where": [
@@ -22651,15 +23496,15 @@
    "en": "Lock the view",
    "es": "Fijar la vista",
    "where": [
-    "src/space/around.ts:1173",
-    "src/space/around.ts:1173"
+    "src/space/around.ts:1175",
+    "src/space/around.ts:1175"
    ]
   },
   {
    "en": "Lock to the orbit",
    "es": "Fijar a la órbita",
    "where": [
-    "src/space/around.ts:1222"
+    "src/space/around.ts:1224"
    ]
   },
   {
@@ -22688,6 +23533,13 @@
    "es": "Logarítmica (para números muy desiguales)",
    "where": [
     "src/mydata/panel.ts:111"
+   ]
+  },
+  {
+   "en": "Lombok and Sumbawa",
+   "es": "Lombok y Sumbawa",
+   "where": [
+    "src/religions/names.ts:207"
    ]
   },
   {
@@ -23154,6 +24006,13 @@
    ]
   },
   {
+   "en": "Luzon, the Visayas and eastern Mindanao",
+   "es": "Luzón, las Bisayas y el este de Mindanao",
+   "where": [
+    "src/religions/names.ts:214"
+   ]
+  },
+  {
    "en": "M2.5+, past day",
    "es": "M2.5+, último día",
    "where": [
@@ -23375,6 +24234,20 @@
    ]
   },
   {
+   "en": "Maharashtra and Goa",
+   "es": "Maharashtra y Goa",
+   "where": [
+    "src/religions/names.ts:132"
+   ]
+  },
+  {
+   "en": "Mahayana",
+   "es": "Mahayana",
+   "where": [
+    "src/religions/names.ts:61"
+   ]
+  },
+  {
    "en": "Mai Khao beach, Thailand",
    "es": "Playa de Mai Khao, Tailandia",
    "where": [
@@ -23396,6 +24269,20 @@
    ]
   },
   {
+   "en": "Main branch (Catholic, Sunni…)",
+   "es": "Rama principal (católicos, suníes…)",
+   "where": [
+    "src/religions/layer.ts:218"
+   ]
+  },
+  {
+   "en": "Main branch of religion, {0}",
+   "es": "Rama religiosa principal, {0}",
+   "where": [
+    "src/religions/layer.ts:194"
+   ]
+  },
+  {
    "en": "Main export",
    "es": "Principal exportación",
    "where": [
@@ -23407,7 +24294,7 @@
    "es": "Lengua principal",
    "where": [
     "src/layers/packs/facts.ts:90",
-    "src/layers/packs/regional.ts:240"
+    "src/layers/packs/regional.ts:221"
    ]
   },
   {
@@ -23415,6 +24302,27 @@
    "es": "Lengua principal, familias y ramas lingüísticas de cada país.",
    "where": [
     "src/layers/packs/facts.ts:86"
+   ]
+  },
+  {
+   "en": "Main religion",
+   "es": "Religión principal",
+   "where": [
+    "src/religions/layer.ts:217"
+   ]
+  },
+  {
+   "en": "Main religion, {0}",
+   "es": "Religión principal, {0}",
+   "where": [
+    "src/religions/layer.ts:194"
+   ]
+  },
+  {
+   "en": "Mainland Italy and Sardinia",
+   "es": "Italia continental y Cerdeña",
+   "where": [
+    "src/religions/names.ts:237"
    ]
   },
   {
@@ -23485,10 +24393,24 @@
    ]
   },
   {
+   "en": "Manchuria",
+   "es": "Manchuria",
+   "where": [
+    "src/religions/names.ts:147"
+   ]
+  },
+  {
    "en": "Manco Inca’s siege, 1536",
    "es": "El sitio de Manco Inca, 1536",
    "where": [
     "src/learn/tours.ts:320"
+   ]
+  },
+  {
+   "en": "Mandaeism",
+   "es": "Mandeísmo",
+   "where": [
+    "src/religions/names.ts:93"
    ]
   },
   {
@@ -23525,6 +24447,14 @@
    "es": "Manglares · {0} ecorregiones",
    "where": [
     "src/layers/packs/ocean.ts:635"
+   ]
+  },
+  {
+   "en": "Manichaeism",
+   "es": "Maniqueísmo",
+   "where": [
+    "src/religions/names.ts:14",
+    "src/religions/names.ts:94"
    ]
   },
   {
@@ -23585,6 +24515,13 @@
    ]
   },
   {
+   "en": "Many people followed more than one: in China ancestors, Daoist gods and the Buddha together; in Japan Shinto and Buddhism. Each person is counted once, under the one that shaped most of their life.",
+   "es": "Mucha gente seguía más de una: en China, los antepasados, los dioses taoístas y Buda a la vez; en Japón, el sintoísmo y el budismo. Cada persona se cuenta una vez, en la que más marcaba su vida.",
+   "where": [
+    "src/religions/panel.ts:260"
+   ]
+  },
+  {
    "en": "Many sightings",
    "es": "Muchos avistamientos",
    "where": [
@@ -23607,8 +24544,8 @@
    "en": "Map games",
    "es": "Juegos en el mapa",
    "where": [
-    "src/features.ts:216",
-    "src/features.ts:218",
+    "src/features.ts:219",
+    "src/features.ts:221",
     "src/learn/progress.ts:379",
     "src/play/hop.ts:88",
     "src/play/menu.ts:86"
@@ -23864,8 +24801,8 @@
    "es": "Domina el mundo",
    "where": [
     "src/addons/panel.ts:219",
-    "src/features.ts:153",
     "src/features.ts:156",
+    "src/features.ts:159",
     "src/fill/fill.ts:906",
     "src/learn/learn.ts:580"
    ]
@@ -23997,6 +24934,13 @@
    "es": "Mayo · la corona del saguaro",
    "where": [
     "src/learn/tours.ts:1097"
+   ]
+  },
+  {
+   "en": "Maya religion",
+   "es": "Religión maya",
+   "where": [
+    "src/religions/names.ts:95"
    ]
   },
   {
@@ -24744,6 +25688,13 @@
    "where": [
     "src/modes/history.ts:38",
     "src/then/when.ts:195"
+   ]
+  },
+  {
+   "en": "Modern Paganism",
+   "es": "Paganismo moderno",
+   "where": [
+    "src/religions/names.ts:97"
    ]
   },
   {
@@ -25553,6 +26504,13 @@
     "src/guide/export.ts:35",
     "src/guide/guide.ts:410",
     "src/guide/guide.ts:725"
+   ]
+  },
+  {
+   "en": "Mystery religions: Isis, Mithras, Eleusis",
+   "es": "Religiones de misterios: Isis, Mitra, Eleusis",
+   "where": [
+    "src/religions/names.ts:98"
    ]
   },
   {
@@ -26385,7 +27343,7 @@
    "en": "New achievement",
    "es": "Nuevo logro",
    "where": [
-    "src/features.ts:274"
+    "src/features.ts:277"
    ]
   },
   {
@@ -26438,6 +27396,14 @@
    "where": [
     "src/addons/player.ts:446",
     "src/learn/learn.ts:2324"
+   ]
+  },
+  {
+   "en": "New religions",
+   "es": "Nuevas religiones",
+   "where": [
+    "src/religions/names.ts:39",
+    "src/religions/names.ts:100"
    ]
   },
   {
@@ -26942,6 +27908,15 @@
    ]
   },
   {
+   "en": "No religion",
+   "es": "Sin religión",
+   "where": [
+    "src/religions/names.ts:41",
+    "src/religions/names.ts:101",
+    "src/religions/panel.ts:297"
+   ]
+  },
+  {
    "en": "No reminders left: remove the daily reminder from your calendar too.",
    "es": "Ya no quedan recordatorios: quita también el recordatorio diario de tu calendario.",
    "where": [
@@ -27041,10 +28016,52 @@
    ]
   },
   {
+   "en": "Nobody any more",
+   "es": "Ya nadie",
+   "where": [
+    "src/religions/page.ts:184"
+   ]
+  },
+  {
+   "en": "Nobody counted believers before about 1850. The figures before then are estimates made for Mundora from historians’ books: what part of the people of each place followed what, times how many lived there. They give the shape of the story, not exact counts.",
+   "es": "Nadie contaba creyentes antes de 1850, más o menos. Las cifras anteriores son estimaciones hechas para Mundora a partir de libros de historiadores: qué parte de la gente de cada lugar seguía qué, por cuánta gente vivía allí. Dan la forma de la historia, no recuentos exactos.",
+   "where": [
+    "src/religions/panel.ts:259"
+   ]
+  },
+  {
+   "en": "Nobody followed it then.",
+   "es": "Nadie la seguía entonces.",
+   "where": [
+    "src/religions/layer.ts:184"
+   ]
+  },
+  {
    "en": "Nobody knew how to vault a space more than 40 metres wide. Brunelleschi built the dome as two shells, with bricks laid in a herringbone pattern and no wooden frame to hold it up.",
    "es": "Nadie sabía cubrir un espacio de más de 40 metros. Brunelleschi levantó la cúpula como dos cáscaras, con ladrillos en espiga y sin cimbra de madera que la sostuviera.",
    "where": [
     "src/learn/tours.ts:366"
+   ]
+  },
+  {
+   "en": "Nobody lived here yet, as far as is known.",
+   "es": "Que se sepa, aquí todavía no vivía nadie.",
+   "where": [
+    "src/religions/panel.ts:328"
+   ]
+  },
+  {
+   "en": "Nobody lived there yet",
+   "es": "Todavía no vivía nadie",
+   "where": [
+    "src/religions/layer.ts:192"
+   ]
+  },
+  {
+   "en": "Nobody yet",
+   "es": "Nadie todavía",
+   "where": [
+    "src/religions/page.ts:183"
    ]
   },
   {
@@ -27073,7 +28090,7 @@
    "es": "Ninguna",
    "where": [
     "src/layers/packs/facts.ts:170",
-    "src/layers/packs/regional.ts:247"
+    "src/layers/packs/regional.ts:228"
    ]
   },
   {
@@ -27246,6 +28263,13 @@
    ]
   },
   {
+   "en": "North China",
+   "es": "Norte de China",
+   "where": [
+    "src/religions/names.ts:140"
+   ]
+  },
+  {
    "en": "North and Central America",
    "es": "Norte y Centroamérica",
    "where": [
@@ -27290,10 +28314,101 @@
    ]
   },
   {
+   "en": "Northern Benin",
+   "es": "Norte de Benín",
+   "where": [
+    "src/religions/names.ts:185"
+   ]
+  },
+  {
+   "en": "Northern Cameroon",
+   "es": "Norte de Camerún",
+   "where": [
+    "src/religions/names.ts:179"
+   ]
+  },
+  {
+   "en": "Northern Chad",
+   "es": "Norte de Chad",
+   "where": [
+    "src/religions/names.ts:177"
+   ]
+  },
+  {
+   "en": "Northern Côte d’Ivoire",
+   "es": "Norte de Costa de Marfil",
+   "where": [
+    "src/religions/names.ts:181"
+   ]
+  },
+  {
+   "en": "Northern Ghana",
+   "es": "Norte de Ghana",
+   "where": [
+    "src/religions/names.ts:183"
+   ]
+  },
+  {
+   "en": "Northern Iraq",
+   "es": "Norte de Irak",
+   "where": [
+    "src/religions/names.ts:160"
+   ]
+  },
+  {
+   "en": "Northern Ireland",
+   "es": "Irlanda del Norte",
+   "where": [
+    "src/religions/names.ts:242"
+   ]
+  },
+  {
+   "en": "Northern Mozambique",
+   "es": "Norte de Mozambique",
+   "where": [
+    "src/religions/names.ts:191"
+   ]
+  },
+  {
+   "en": "Northern Nigeria",
+   "es": "Norte de Nigeria",
+   "where": [
+    "src/religions/names.ts:168"
+   ]
+  },
+  {
    "en": "Northern Norway, about 890",
    "es": "Norte de Noruega, hacia 890",
    "where": [
     "src/learn/tours.ts:909"
+   ]
+  },
+  {
+   "en": "Northern Spain",
+   "es": "Norte de España",
+   "where": [
+    "src/religions/names.ts:233"
+   ]
+  },
+  {
+   "en": "Northern Vietnam",
+   "es": "Norte de Vietnam",
+   "where": [
+    "src/religions/names.ts:200"
+   ]
+  },
+  {
+   "en": "Northern and eastern Germany",
+   "es": "Norte y este de Alemania",
+   "where": [
+    "src/religions/names.ts:238"
+   ]
+  },
+  {
+   "en": "Northern and eastern Sri Lanka",
+   "es": "Norte y este de Sri Lanka",
+   "where": [
+    "src/religions/names.ts:193"
    ]
   },
   {
@@ -27433,6 +28548,13 @@
    ]
   },
   {
+   "en": "Not one religion but thousands of local ones",
+   "es": "No una religión, sino miles de religiones locales",
+   "where": [
+    "src/religions/panel.ts:296"
+   ]
+  },
+  {
    "en": "Not quite. ",
    "es": "No exactamente. ",
    "where": [
@@ -27544,8 +28666,8 @@
     "src/app/i18n.ts:209",
     "src/guide/export.ts:45",
     "src/guide/export.ts:128",
-    "src/layers/packs/regional.ts:236",
-    "src/layers/packs/regional.ts:249"
+    "src/layers/packs/regional.ts:217",
+    "src/layers/packs/regional.ts:230"
    ]
   },
   {
@@ -27724,7 +28846,7 @@
     "src/sky/sky.ts:714",
     "src/sky/tonight.ts:360",
     "src/sky/tonight.ts:551",
-    "src/space/around.ts:1185"
+    "src/space/around.ts:1187"
    ]
   },
   {
@@ -27972,6 +29094,14 @@
    "es": "Old Tjikko · raíces más viejas",
    "where": [
     "src/learn/tours.ts:1084"
+   ]
+  },
+  {
+   "en": "Old local religions of Europe",
+   "es": "Antiguas religiones locales de Europa",
+   "where": [
+    "src/religions/names.ts:34",
+    "src/religions/names.ts:104"
    ]
   },
   {
@@ -28496,7 +29626,7 @@
    "es": "Tal día como hoy",
    "where": [
     "src/addons/learn.ts:140",
-    "src/features.ts:184",
+    "src/features.ts:187",
     "src/learn/learn.ts:361",
     "src/learn/learn.ts:3113"
    ]
@@ -28513,6 +29643,13 @@
    "es": "En este dispositivo",
    "where": [
     "src/mydata/panel.ts:140"
+   ]
+  },
+  {
+   "en": "On this page",
+   "es": "En esta página",
+   "where": [
+    "src/religions/page.ts:160"
    ]
   },
   {
@@ -28583,6 +29720,13 @@
    "es": "Una órbita",
    "where": [
     "src/space/space.ts:367"
+   ]
+  },
+  {
+   "en": "One religion: its part of the people",
+   "es": "Una religión: su parte de la población",
+   "where": [
+    "src/religions/layer.ts:219"
    ]
   },
   {
@@ -28962,6 +30106,13 @@
    ]
   },
   {
+   "en": "Oriental Orthodox",
+   "es": "Ortodoxos orientales",
+   "where": [
+    "src/religions/names.ts:48"
+   ]
+  },
+  {
    "en": "Origin",
    "es": "Origen",
    "where": [
@@ -28973,6 +30124,13 @@
    "es": "Gallinas ornamentales y enanas",
    "where": [
     "src/layers/breeds-data.ts:91"
+   ]
+  },
+  {
+   "en": "Oromia and southern Ethiopia",
+   "es": "Oromia y el sur de Etiopía",
+   "where": [
+    "src/religions/names.ts:174"
    ]
   },
   {
@@ -29000,6 +30158,20 @@
    ]
   },
   {
+   "en": "Other Christians",
+   "es": "Otros cristianos",
+   "where": [
+    "src/religions/names.ts:51"
+   ]
+  },
+  {
+   "en": "Other Muslims (Alevis, Ahmadis)",
+   "es": "Otros musulmanes (alevíes, ahmadíes)",
+   "where": [
+    "src/religions/names.ts:56"
+   ]
+  },
+  {
    "en": "Other combinations",
    "es": "Otras combinaciones",
    "where": [
@@ -29019,6 +30191,14 @@
    "es": "Las demás plantas necesitan internet.",
    "where": [
     "src/green/finder.ts:115"
+   ]
+  },
+  {
+   "en": "Other religions",
+   "es": "Otras religiones",
+   "where": [
+    "src/religions/chart.ts:67",
+    "src/religions/names.ts:40"
    ]
   },
   {
@@ -29711,6 +30891,13 @@
    ]
   },
   {
+   "en": "Part of all people, in per cent. Drag along it to go to a date. The last centuries have more room than the first ones.",
+   "es": "Parte de toda la gente, en porcentaje. Arrastra para ir a una fecha. Los últimos siglos tienen más espacio que los primeros.",
+   "where": [
+    "src/religions/panel.ts:249"
+   ]
+  },
+  {
    "en": "Part of {0}",
    "es": "Parte de {0}",
    "where": [
@@ -29782,8 +30969,8 @@
     "src/addons/player.ts:590",
     "src/learn/learn.ts:2929",
     "src/master/master.ts:920",
-    "src/seasons/panel.ts:268",
-    "src/space/around.ts:1261"
+    "src/religions/page.ts:175",
+    "src/religions/panel.ts:131"
    ]
   },
   {
@@ -29855,6 +31042,13 @@
    "es": "El Hombre de Pekín, Homo erectus, que vivió en estas cuevas hace unos 750 000 años. Patrimonio Mundial.",
    "where": [
     "src/geology/data.ts:361"
+   ]
+  },
+  {
+   "en": "Peninsular Malaysia",
+   "es": "Malasia peninsular",
+   "where": [
+    "src/religions/names.ts:202"
    ]
   },
   {
@@ -31436,6 +32630,13 @@
    ]
   },
   {
+   "en": "Protestant and Anglican",
+   "es": "Protestantes y anglicanos",
+   "where": [
+    "src/religions/names.ts:50"
+   ]
+  },
+  {
    "en": "Protons, neutrons, electrons and light",
    "es": "Protones, neutrones, electrones y luz",
    "where": [
@@ -31464,6 +32665,20 @@
    ]
   },
   {
+   "en": "Punjab (India)",
+   "es": "Punyab (India)",
+   "where": [
+    "src/religions/names.ts:124"
+   ]
+  },
+  {
+   "en": "Punjab (Pakistan)",
+   "es": "Punyab (Pakistán)",
+   "where": [
+    "src/religions/names.ts:136"
+   ]
+  },
+  {
    "en": "Put all six on the map at the first check",
    "es": "Coloca los seis en el mapa a la primera",
    "where": [
@@ -31488,9 +32703,9 @@
    "en": "Put it on the map",
    "es": "Ponlo en el mapa",
    "where": [
-    "src/features.ts:139",
-    "src/features.ts:172",
-    "src/features.ts:211",
+    "src/features.ts:142",
+    "src/features.ts:175",
+    "src/features.ts:214",
     "src/onmap/onmap.ts:82",
     "src/onmap/onmap.ts:382"
    ]
@@ -31507,7 +32722,7 @@
    "en": "Put it on the map: today",
    "es": "Ponlo en el mapa: hoy",
    "where": [
-    "src/features.ts:213",
+    "src/features.ts:216",
     "src/onmap/onmap.ts:649"
    ]
   },
@@ -31593,6 +32808,13 @@
    "es": "Cuaternario",
    "where": [
     "src/geology/data.ts:181"
+   ]
+  },
+  {
+   "en": "Quebec",
+   "es": "Quebec",
+   "where": [
+    "src/religions/names.ts:224"
    ]
   },
   {
@@ -31712,6 +32934,20 @@
    ]
   },
   {
+   "en": "Rajasthan and Gujarat",
+   "es": "Rajastán y Guyarat",
+   "where": [
+    "src/religions/names.ts:130"
+   ]
+  },
+  {
+   "en": "Rakhine (Arakan)",
+   "es": "Rakáin (Arakán)",
+   "where": [
+    "src/religions/names.ts:196"
+   ]
+  },
+  {
    "en": "Ramesses II of Egypt and Muwatalli II of the Hittites met here in perhaps the largest chariot battle ever fought, with some 5,000 chariots. It ended in a draw and, years later, in one of the oldest known peace treaties.",
    "es": "Ramsés II de Egipto y Muwatalli II de los hititas se enfrentaron aquí en quizá la mayor batalla de carros de la historia, con unos 5000 carros. Terminó en empate y, años después, en uno de los tratados de paz más antiguos que se conocen.",
    "where": [
@@ -31774,6 +33010,13 @@
    "es": "Escasas, y salvadas de desaparecer",
    "where": [
     "src/layers/packs/breeds.ts:31"
+   ]
+  },
+  {
+   "en": "Rastafari",
+   "es": "Rastafari",
+   "where": [
+    "src/religions/names.ts:105"
    ]
   },
   {
@@ -32054,7 +33297,7 @@
    "es": "Región",
    "where": [
     "src/app/i18n.ts:88",
-    "src/layers/packs/regional.ts:234",
+    "src/layers/packs/regional.ts:215",
     "src/learn/learn.ts:552",
     "src/master/master.ts:1260",
     "src/mydata/mydata.ts:264"
@@ -32064,8 +33307,8 @@
    "en": "Region of the day",
    "es": "Región del día",
    "where": [
-    "src/features.ts:161",
-    "src/features.ts:201",
+    "src/features.ts:164",
+    "src/features.ts:204",
     "src/fill/fill.ts:525",
     "src/fill/fill.ts:991"
    ]
@@ -32081,8 +33324,8 @@
    "en": "Regional languages",
    "es": "Lenguas regionales",
    "where": [
-    "src/layers/packs/regional.ts:147",
-    "src/layers/packs/regional.ts:247"
+    "src/layers/packs/regional.ts:128",
+    "src/layers/packs/regional.ts:228"
    ]
   },
   {
@@ -32136,12 +33379,90 @@
    ]
   },
   {
+   "en": "Religion of the Andes",
+   "es": "Religión andina",
+   "where": [
+    "src/religions/names.ts:29",
+    "src/religions/names.ts:69"
+   ]
+  },
+  {
+   "en": "Religion, {0}",
+   "es": "Religión, {0}",
+   "where": [
+    "src/religions/panel.ts:366"
+   ]
+  },
+  {
+   "en": "Religions",
+   "es": "Religiones",
+   "where": [
+    "src/religions/panel.ts:56",
+    "src/religions/panel.ts:57",
+    "src/religions/panel.ts:60"
+   ]
+  },
+  {
    "en": "Religions and philosophies",
    "es": "Religiones y filosofías",
    "where": [
     "src/app/i18n.ts:244",
     "src/learn/learn.ts:2811",
     "src/modes/stories.ts:209"
+   ]
+  },
+  {
+   "en": "Religions of Aboriginal Australia",
+   "es": "Religiones de los aborígenes de Australia",
+   "where": [
+    "src/religions/names.ts:66"
+   ]
+  },
+  {
+   "en": "Religions of Australia and Oceania",
+   "es": "Religiones de Australia y Oceanía",
+   "where": [
+    "src/religions/names.ts:33"
+   ]
+  },
+  {
+   "en": "Religions of Oceania",
+   "es": "Religiones de Oceanía",
+   "where": [
+    "src/religions/names.ts:103"
+   ]
+  },
+  {
+   "en": "Religions of the first peoples of the Americas",
+   "es": "Religiones de los pueblos originarios de América",
+   "where": [
+    "src/religions/names.ts:31",
+    "src/religions/names.ts:99"
+   ]
+  },
+  {
+   "en": "Religions of the past",
+   "es": "Religiones del pasado",
+   "where": [
+    "src/religions/panel.ts:387"
+   ]
+  },
+  {
+   "en": "Religions through history",
+   "es": "Religiones en la historia",
+   "where": [
+    "src/religions/layer.ts:175",
+    "src/religions/panel.ts:46",
+    "src/religions/panel.ts:51",
+    "src/religions/panel.ts:56",
+    "src/religions/panel.ts:57"
+   ]
+  },
+  {
+   "en": "Religions through time",
+   "es": "Religiones a lo largo del tiempo",
+   "where": [
+    "src/religions/layer.ts:210"
    ]
   },
   {
@@ -32170,42 +33491,42 @@
    "en": "Remind me of Put it on the map’s puzzle",
    "es": "Recuérdame el reto de Ponlo en el mapa",
    "where": [
-    "src/features.ts:212"
+    "src/features.ts:215"
    ]
   },
   {
    "en": "Remind me of the Daily challenge",
    "es": "Recuérdame el Reto del día",
    "where": [
-    "src/features.ts:192"
+    "src/features.ts:195"
    ]
   },
   {
    "en": "Remind me of the country of the day",
    "es": "Recuérdame el país del día",
    "where": [
-    "src/features.ts:207"
+    "src/features.ts:210"
    ]
   },
   {
    "en": "Remind me of the map games’ puzzles",
    "es": "Recuérdame los retos de los juegos en el mapa",
    "where": [
-    "src/features.ts:217"
+    "src/features.ts:220"
    ]
   },
   {
    "en": "Remind me of the region of the day",
    "es": "Recuérdame la región del día",
    "where": [
-    "src/features.ts:202"
+    "src/features.ts:205"
    ]
   },
   {
    "en": "Remind me to practise {0}",
    "es": "Recuérdame practicar {0}",
    "where": [
-    "src/features.ts:197"
+    "src/features.ts:200"
    ]
   },
   {
@@ -32221,7 +33542,7 @@
    "en": "Reminders",
    "es": "Recordatorios",
    "where": [
-    "src/features.ts:189",
+    "src/features.ts:192",
     "src/today/reminders.ts:375"
    ]
   },
@@ -32478,21 +33799,21 @@
    "en": "Ride along, the Earth ahead",
    "es": "Ir detrás, con la Tierra adelante",
    "where": [
-    "src/space/around.ts:1225"
+    "src/space/around.ts:1227"
    ]
   },
   {
    "en": "Ride along, the Sun ahead",
    "es": "Ir detrás, con el Sol adelante",
    "where": [
-    "src/space/around.ts:1225"
+    "src/space/around.ts:1227"
    ]
   },
   {
    "en": "Ride along, {0} ahead",
    "es": "Ir detrás, con {0} adelante",
    "where": [
-    "src/space/around.ts:1225"
+    "src/space/around.ts:1227"
    ]
   },
   {
@@ -32798,6 +34119,13 @@
    ]
   },
   {
+   "en": "Roman gods",
+   "es": "Dioses romanos",
+   "where": [
+    "src/religions/names.ts:106"
+   ]
+  },
+  {
    "en": "Romans bred dogs to guard, herd, hunt and sit on laps. Pompeii’s houses warned visitors with mosaics of chained dogs and the words CAVE CANEM, “Beware of the dog”.",
    "es": "Los romanos criaban perros para vigilar, pastorear, cazar y estar en el regazo. Las casas de Pompeya advertían a las visitas con mosaicos de perros encadenados y las palabras CAVE CANEM, «Cuidado con el perro».",
    "where": [
@@ -33088,6 +34416,13 @@
    ]
   },
   {
+   "en": "Sabah and Sarawak",
+   "es": "Sabah y Sarawak",
+   "where": [
+    "src/religions/names.ts:203"
+   ]
+  },
+  {
    "en": "Sabastian Sawe ran 1:59:30, the first marathon under two hours in a race that counts for records.",
    "es": "Sabastian Sawe corrió en 1:59:30, el primer maratón en menos de dos horas en una carrera válida para récords.",
    "where": [
@@ -33099,6 +34434,20 @@
    "es": "Tigres dientes de sable, lobos gigantes y mamuts atrapados en asfalto pegajoso en medio de Los Ángeles, de hace 50 000 a 11 000 años.",
    "where": [
     "src/geology/data.ts:363"
+   ]
+  },
+  {
+   "en": "Sacred books",
+   "es": "Libros sagrados",
+   "where": [
+    "src/religions/panel.ts:56"
+   ]
+  },
+  {
+   "en": "Sacred books and who wrote them",
+   "es": "Libros sagrados y quién los escribió",
+   "where": [
+    "src/religions/page.ts:85"
    ]
   },
   {
@@ -33184,6 +34533,13 @@
    "where": [
     "src/geology/data.ts:274",
     "src/layers/packs/geology.ts:524"
+   ]
+  },
+  {
+   "en": "Samaritanism",
+   "es": "Samaritanismo",
+   "where": [
+    "src/religions/names.ts:107"
    ]
   },
   {
@@ -33276,6 +34632,13 @@
    "es": "Sanssouci, 1747",
    "where": [
     "src/learn/tours.ts:236"
+   ]
+  },
+  {
+   "en": "Santería (Regla de Ocha)",
+   "es": "Santería (Regla de Ocha)",
+   "where": [
+    "src/religions/names.ts:108"
    ]
   },
   {
@@ -33624,6 +34987,13 @@
    "es": "Escorpio sube alto sobre Atacama en las noches de junio. Antares, su corazón rojo, es una supergigante tan grande que, en lugar del Sol, llegaría más allá de la órbita de Marte.",
    "where": [
     "src/learn/tours.ts:1047"
+   ]
+  },
+  {
+   "en": "Scotland",
+   "es": "Escocia",
+   "where": [
+    "src/religions/names.ts:243"
    ]
   },
   {
@@ -34142,6 +35512,13 @@
    ]
   },
   {
+   "en": "See where on the map",
+   "es": "Ver dónde en el mapa",
+   "where": [
+    "src/religions/page.ts:77"
+   ]
+  },
+  {
    "en": "Seed shrimps",
    "es": "Ostrácodos",
    "where": [
@@ -34556,6 +35933,13 @@
    ]
   },
   {
+   "en": "Shia",
+   "es": "Chiíes",
+   "where": [
+    "src/religions/names.ts:54"
+   ]
+  },
+  {
    "en": "Shia pilgrims crowd the shrine of Husayn, Muhammad’s grandson, above all at Ashura and 40 days later.",
    "es": "Peregrinos chiíes llenan el santuario de Husáin, nieto de Mahoma, sobre todo en la Ashura y 40 días después.",
    "where": [
@@ -34574,6 +35958,14 @@
    "es": "Shillourokambos, hacia 7500 a. C.",
    "where": [
     "src/learn/tours.ts:958"
+   ]
+  },
+  {
+   "en": "Shinto",
+   "es": "Sintoísmo",
+   "where": [
+    "src/religions/names.ts:15",
+    "src/religions/names.ts:110"
    ]
   },
   {
@@ -34929,6 +36321,13 @@
    ]
   },
   {
+   "en": "Sicily",
+   "es": "Sicilia",
+   "where": [
+    "src/religions/names.ts:236"
+   ]
+  },
+  {
    "en": "Sight",
    "es": "Lugar",
    "where": [
@@ -34962,6 +36361,14 @@
    "es": "Importantes, último mes",
    "where": [
     "src/layers/packs/live.ts:70"
+   ]
+  },
+  {
+   "en": "Sikhism",
+   "es": "Sijismo",
+   "where": [
+    "src/religions/names.ts:11",
+    "src/religions/names.ts:111"
    ]
   },
   {
@@ -35145,6 +36552,13 @@
    ]
   },
   {
+   "en": "Sindh",
+   "es": "Sind",
+   "where": [
+    "src/religions/names.ts:137"
+   ]
+  },
+  {
    "en": "Singapore",
    "es": "Singapur",
    "where": [
@@ -35197,21 +36611,21 @@
    "en": "Six places in {0} to put on the map",
    "es": "Seis lugares de {0} para poner en el mapa",
    "where": [
-    "src/features.ts:213"
+    "src/features.ts:216"
    ]
   },
   {
    "en": "Six places of a country to put on the map, Wordle style",
    "es": "Seis lugares de un país para poner en el mapa, al estilo Wordle",
    "where": [
-    "src/features.ts:139"
+    "src/features.ts:142"
    ]
   },
   {
    "en": "Six places to put on the map",
    "es": "Seis lugares para poner en el mapa",
    "where": [
-    "src/features.ts:213"
+    "src/features.ts:216"
    ]
   },
   {
@@ -35322,6 +36736,14 @@
    "es": "Rascacielos",
    "where": [
     "src/fill/where-text.ts:77"
+   ]
+  },
+  {
+   "en": "Slavic gods",
+   "es": "Dioses eslavos",
+   "where": [
+    "src/religions/names.ts:25",
+    "src/religions/names.ts:112"
    ]
   },
   {
@@ -35639,7 +37061,7 @@
    "en": "Something from the past that we still use today",
    "es": "Algo del pasado que todavía usamos hoy",
    "where": [
-    "src/features.ts:260"
+    "src/features.ts:263"
    ]
   },
   {
@@ -35747,7 +37169,8 @@
    "es": "Fuentes",
    "where": [
     "src/app/i18n.ts:203",
-    "src/legacy/legacy.ts:545"
+    "src/legacy/legacy.ts:545",
+    "src/religions/page.ts:150"
    ]
   },
   {
@@ -35798,10 +37221,59 @@
    ]
   },
   {
+   "en": "Southeastern Nigeria",
+   "es": "Sureste de Nigeria",
+   "where": [
+    "src/religions/names.ts:171"
+   ]
+  },
+  {
+   "en": "Southern Benin",
+   "es": "Sur de Benín",
+   "where": [
+    "src/religions/names.ts:186"
+   ]
+  },
+  {
+   "en": "Southern Cameroon",
+   "es": "Sur de Camerún",
+   "where": [
+    "src/religions/names.ts:180"
+   ]
+  },
+  {
+   "en": "Southern Chad",
+   "es": "Sur de Chad",
+   "where": [
+    "src/religions/names.ts:178"
+   ]
+  },
+  {
+   "en": "Southern Côte d’Ivoire",
+   "es": "Sur de Costa de Marfil",
+   "where": [
+    "src/religions/names.ts:182"
+   ]
+  },
+  {
    "en": "Southern France, about 1500",
    "es": "Sur de Francia, hacia 1500",
    "where": [
     "src/learn/tours.ts:964"
+   ]
+  },
+  {
+   "en": "Southern Ghana",
+   "es": "Sur de Ghana",
+   "where": [
+    "src/religions/names.ts:184"
+   ]
+  },
+  {
+   "en": "Southern Iraq",
+   "es": "Sur de Irak",
+   "where": [
+    "src/religions/names.ts:162"
    ]
   },
   {
@@ -36734,10 +38206,17 @@
    ]
   },
   {
+   "en": "Stripes: a second one, followed by a quarter or more",
+   "es": "Rayas: una segunda, seguida por una cuarta parte o más",
+   "where": [
+    "src/religions/layer.ts:191"
+   ]
+  },
+  {
    "en": "Stripes: another language widely spoken there",
    "es": "Rayas: otra lengua muy hablada allí",
    "where": [
-    "src/layers/packs/regional.ts:222"
+    "src/layers/packs/regional.ts:203"
    ]
   },
   {
@@ -36830,7 +38309,8 @@
    "en": "Sulawesi",
    "es": "Sulawesi",
    "where": [
-    "src/learn/tours.ts:411"
+    "src/learn/tours.ts:411",
+    "src/religions/names.ts:210"
    ]
   },
   {
@@ -36852,6 +38332,20 @@
    "es": "El ejército romano de Sila saqueó Atenas en el 86 a. C., pero la ciudad se recuperó. Su torre reloj de mármol sigue casi intacta: probablemente fue iglesia, y luego rezaron en ella derviches musulmanes.",
    "where": [
     "src/learn/tours.ts:203"
+   ]
+  },
+  {
+   "en": "Sulu and western Mindanao",
+   "es": "Sulu y el oeste de Mindanao",
+   "where": [
+    "src/religions/names.ts:213"
+   ]
+  },
+  {
+   "en": "Sumatra",
+   "es": "Sumatra",
+   "where": [
+    "src/religions/names.ts:204"
    ]
   },
   {
@@ -36931,6 +38425,13 @@
    "es": "Zona iluminada (0–200 m)",
    "where": [
     "src/learn/learn.ts:1659"
+   ]
+  },
+  {
+   "en": "Sunni",
+   "es": "Suníes",
+   "where": [
+    "src/religions/names.ts:53"
    ]
   },
   {
@@ -37209,6 +38710,13 @@
    ]
   },
   {
+   "en": "Tamil Nadu",
+   "es": "Tamil Nadu",
+   "where": [
+    "src/religions/names.ts:134"
+   ]
+  },
+  {
    "en": "Tang Chang’an",
    "es": "La Chang’an de los Tang",
    "where": [
@@ -37358,6 +38866,13 @@
    ]
   },
   {
+   "en": "Tap a place on the map to see what its people followed, and when that changed.",
+   "es": "Toca un lugar del mapa para ver qué seguía su gente y cuándo cambió.",
+   "where": [
+    "src/religions/panel.ts:314"
+   ]
+  },
+  {
    "en": "Tap a place on the map, or search for coordinates.",
    "es": "Toca un lugar del mapa o busca unas coordenadas.",
    "where": [
@@ -37383,6 +38898,13 @@
    "es": "Toca un sitio para ver dónde está; una construcción abre su historia.",
    "where": [
     "src/guide/guide.ts:580"
+   ]
+  },
+  {
+   "en": "Tap a step: the map goes to its date and place.",
+   "es": "Toca un paso: el mapa va a su fecha y su lugar.",
+   "where": [
+    "src/religions/page.ts:136"
    ]
   },
   {
@@ -37994,6 +39516,14 @@
    ]
   },
   {
+   "en": "Tengri and the shamans of the steppe",
+   "es": "Tengri y los chamanes de la estepa",
+   "where": [
+    "src/religions/names.ts:17",
+    "src/religions/names.ts:113"
+   ]
+  },
+  {
    "en": "Tennis",
    "es": "Tenis",
    "where": [
@@ -38020,6 +39550,13 @@
    "es": "Tenochtitlan, 1520",
    "where": [
     "src/learn/tours.ts:636"
+   ]
+  },
+  {
+   "en": "Tenrikyo",
+   "es": "Tenrikyō",
+   "where": [
+    "src/religions/names.ts:114"
    ]
   },
   {
@@ -38070,6 +39607,13 @@
    "where": [
     "src/addons/player.ts:631",
     "src/legacy/legacy.ts:313"
+   ]
+  },
+  {
+   "en": "Thailand but its far south",
+   "es": "Tailandia sin su extremo sur",
+   "where": [
+    "src/religions/names.ts:199"
    ]
   },
   {
@@ -38261,6 +39805,13 @@
    "es": "La Amazonía (Af)",
    "where": [
     "src/learn/tours.ts:84"
+   ]
+  },
+  {
+   "en": "The Amazon and the west of Brazil",
+   "es": "La Amazonia y el oeste de Brasil",
+   "where": [
+    "src/religions/names.ts:230"
    ]
   },
   {
@@ -38612,6 +40163,13 @@
    ]
   },
   {
+   "en": "The Canary Islands",
+   "es": "Las islas Canarias",
+   "where": [
+    "src/religions/names.ts:235"
+   ]
+  },
+  {
    "en": "The Canary Islands, about 1500",
    "es": "Islas Canarias, hacia 1500",
    "where": [
@@ -38717,6 +40275,13 @@
    ]
   },
   {
+   "en": "The Deccan: Karnataka, Andhra and Telangana",
+   "es": "El Decán: Karnataka, Andhra y Telangana",
+   "where": [
+    "src/religions/names.ts:133"
+   ]
+  },
+  {
    "en": "The Diamond Sutra, 868",
    "es": "El sutra del diamante, 868",
    "where": [
@@ -38725,11 +40290,18 @@
    ]
   },
   {
+   "en": "The Don, Kuban and lower Volga",
+   "es": "El Don, el Kubán y el bajo Volga",
+   "where": [
+    "src/religions/names.ts:151"
+   ]
+  },
+  {
    "en": "The Earth",
    "es": "La Tierra",
    "where": [
     "src/deeptime/deeptime.ts:504",
-    "src/space/around.ts:1073",
+    "src/space/around.ts:1075",
     "src/space/tour.ts:90",
     "src/space/tour.ts:162"
    ]
@@ -38924,6 +40496,13 @@
    ]
   },
   {
+   "en": "The Ganges plain",
+   "es": "La llanura del Ganges",
+   "where": [
+    "src/religions/names.ts:126"
+   ]
+  },
+  {
    "en": "The Ganges plain is one of the most densely populated places on Earth.",
    "es": "La llanura del Ganges es uno de los lugares más poblados de la Tierra.",
    "where": [
@@ -39041,6 +40620,13 @@
    "es": "El Harmandir Sahib, el gurdwara más sagrado de los sijs, se alza en medio de su estanque en Amritsar. Gurú Arjan colocó dentro la escritura sij en 1604, y sus cuatro puertas acogen a personas de toda casta y religión.",
    "where": [
     "src/learn/tours.ts:577"
+   ]
+  },
+  {
+   "en": "The Hejaz and Asir",
+   "es": "El Hiyaz y Asir",
+   "where": [
+    "src/religions/names.ts:163"
    ]
   },
   {
@@ -39396,6 +40982,20 @@
    ]
   },
   {
+   "en": "The Middle Belt of Nigeria",
+   "es": "El cinturón central de Nigeria",
+   "where": [
+    "src/religions/names.ts:169"
+   ]
+  },
+  {
+   "en": "The Midwest",
+   "es": "El Medio Oeste",
+   "where": [
+    "src/religions/names.ts:219"
+   ]
+  },
+  {
    "en": "The Milky Way",
    "es": "La Vía Láctea",
    "where": [
@@ -39423,6 +41023,13 @@
    "es": "Se ve la Vía Láctea",
    "where": [
     "src/sky/scope-yoursky.ts:49"
+   ]
+  },
+  {
+   "en": "The Moluccas",
+   "es": "Las Molucas",
+   "where": [
+    "src/religions/names.ts:211"
    ]
   },
   {
@@ -39546,6 +41153,20 @@
    "es": "El Nilo",
    "where": [
     "src/learn/tours.ts:92"
+   ]
+  },
+  {
+   "en": "The Nile and the east of Sudan",
+   "es": "El Nilo y el este de Sudán",
+   "where": [
+    "src/religions/names.ts:176"
+   ]
+  },
+  {
+   "en": "The North Caucasus",
+   "es": "El Cáucaso Norte",
+   "where": [
+    "src/religions/names.ts:150"
    ]
   },
   {
@@ -39881,8 +41502,8 @@
    "where": [
     "src/deeptime/deeptime.ts:672",
     "src/seasons/panel.ts:218",
-    "src/space/around.ts:795",
-    "src/space/around.ts:936",
+    "src/space/around.ts:797",
+    "src/space/around.ts:938",
     "src/space/tour.ts:188"
    ]
   },
@@ -40035,6 +41656,20 @@
    ]
   },
   {
+   "en": "The Urals and western Siberia",
+   "es": "Los Urales y Siberia occidental",
+   "where": [
+    "src/religions/names.ts:154"
+   ]
+  },
+  {
+   "en": "The Volga and the southern Urals",
+   "es": "El Volga y el sur de los Urales",
+   "where": [
+    "src/religions/names.ts:149"
+   ]
+  },
+  {
    "en": "The Wall falls, 1989",
    "es": "Cae el Muro, 1989",
    "where": [
@@ -40095,6 +41730,13 @@
    "es": "La estela de Xi’an, 781",
    "where": [
     "src/learn/tours.ts:282"
+   ]
+  },
+  {
+   "en": "The Yangtze and the south of China",
+   "es": "El Yangtsé y el sur de China",
+   "where": [
+    "src/religions/names.ts:141"
    ]
   },
   {
@@ -40379,6 +42021,13 @@
    ]
   },
   {
+   "en": "The branches on the map",
+   "es": "Las ramas en el mapa",
+   "where": [
+    "src/religions/page.ts:114"
+   ]
+  },
+  {
    "en": "The breathing planet",
    "es": "El planeta que respira",
    "where": [
@@ -40584,6 +42233,34 @@
    ]
   },
   {
+   "en": "The coast and northeast of Kenya",
+   "es": "La costa y el noreste de Kenia",
+   "where": [
+    "src/religions/names.ts:189"
+   ]
+  },
+  {
+   "en": "The coast and south of Brazil",
+   "es": "La costa y el sur de Brasil",
+   "where": [
+    "src/religions/names.ts:231"
+   ]
+  },
+  {
+   "en": "The coast and south of Yemen",
+   "es": "La costa y el sur de Yemen",
+   "where": [
+    "src/religions/names.ts:167"
+   ]
+  },
+  {
+   "en": "The coast of Tanzania and Zanzibar",
+   "es": "La costa de Tanzania y Zanzíbar",
+   "where": [
+    "src/religions/names.ts:187"
+   ]
+  },
+  {
    "en": "The code and fonts it is built with",
    "es": "El código y las tipografías con que está hecha",
    "where": [
@@ -40658,6 +42335,13 @@
    "es": "El médico rural Edward Jenner le pasó a James Phipps, de 8 años, viruela bovina de la mano de una ordeñadora. Semanas después la viruela no pudo enfermarlo: la primera vacuna.",
    "where": [
     "src/learn/tours.ts:644"
+   ]
+  },
+  {
+   "en": "The country’s card",
+   "es": "La ficha del país",
+   "where": [
+    "src/religions/panel.ts:363"
    ]
   },
   {
@@ -40996,6 +42680,13 @@
    "es": "La cara oculta: Chang’e 4",
    "where": [
     "src/learn/tours.ts:1025"
+   ]
+  },
+  {
+   "en": "The far south of Thailand",
+   "es": "El extremo sur de Tailandia",
+   "where": [
+    "src/religions/names.ts:198"
    ]
   },
   {
@@ -41602,6 +43293,27 @@
    ]
   },
   {
+   "en": "The highlands and west of Kenya",
+   "es": "Las tierras altas y el oeste de Kenia",
+   "where": [
+    "src/religions/names.ts:190"
+   ]
+  },
+  {
+   "en": "The highlands of Yemen",
+   "es": "Las tierras altas de Yemen",
+   "where": [
+    "src/religions/names.ts:166"
+   ]
+  },
+  {
+   "en": "The hill states of Myanmar",
+   "es": "Los estados montañosos de Birmania",
+   "where": [
+    "src/religions/names.ts:195"
+   ]
+  },
+  {
    "en": "The historian Sima Qian wrote that 700,000 conscripted workers built the tomb. The soldiers were once brightly painted, but in Xi’an’s dry air the paint can curl seconds after they are dug up.",
    "es": "El historiador Sima Qian escribió que 700 000 trabajadores forzados construyeron la tumba. Los soldados estaban pintados de colores vivos, pero en el aire seco de Xi’an la pintura se riza en segundos al desenterrarlos.",
    "where": [
@@ -41715,10 +43427,38 @@
    ]
   },
   {
+   "en": "The largest in {0}: {1}, {2}, {3} of everyone.",
+   "es": "La más grande en {0}: {1}, {2}, el {3} de toda la gente.",
+   "where": [
+    "src/religions/panel.ts:281"
+   ]
+  },
+  {
+   "en": "The largest in {0}: {1}. Too close to call.",
+   "es": "Las más grandes en {0}: {1}. Demasiado parejas para saberlo.",
+   "where": [
+    "src/religions/panel.ts:279"
+   ]
+  },
+  {
+   "en": "The largest religion, age by age",
+   "es": "La religión más grande, época por época",
+   "where": [
+    "src/religions/panel.ts:250"
+   ]
+  },
+  {
    "en": "The largest salt flat, 10,582 km², left by a dried lake; its brine holds much of the world’s lithium.",
    "es": "El salar más grande, 10 582 km², dejado por un lago seco; su salmuera guarda buena parte del litio del mundo.",
    "where": [
     "src/geology/data.ts:377"
+   ]
+  },
+  {
+   "en": "The largest today: {0}, {1}, {2} of everyone.",
+   "es": "La más grande hoy: {0}, {1}, el {2} de toda la gente.",
+   "where": [
+    "src/religions/panel.ts:280"
    ]
   },
   {
@@ -42021,6 +43761,13 @@
    ]
   },
   {
+   "en": "The map uses today’s borders and provinces at every date, because the people are counted by them.",
+   "es": "El mapa usa las fronteras y provincias de hoy en todas las fechas, porque la población se cuenta según ellas.",
+   "where": [
+    "src/religions/panel.ts:262"
+   ]
+  },
+  {
    "en": "The microprocessor, 1971",
    "es": "El microprocesador, 1971",
    "where": [
@@ -42138,6 +43885,48 @@
    "where": [
     "src/sky/sky.ts:283",
     "src/space/space.ts:154"
+   ]
+  },
+  {
+   "en": "The north of Canada",
+   "es": "El norte de Canadá",
+   "where": [
+    "src/religions/names.ts:225"
+   ]
+  },
+  {
+   "en": "The north of Mexico",
+   "es": "El norte de México",
+   "where": [
+    "src/religions/names.ts:228"
+   ]
+  },
+  {
+   "en": "The northeast of the USA",
+   "es": "El noreste de Estados Unidos",
+   "where": [
+    "src/religions/names.ts:217"
+   ]
+  },
+  {
+   "en": "The northeastern hills of India",
+   "es": "Las montañas del noreste de la India",
+   "where": [
+    "src/religions/names.ts:129"
+   ]
+  },
+  {
+   "en": "The northern highlands of Ethiopia",
+   "es": "Las tierras altas del norte de Etiopía",
+   "where": [
+    "src/religions/names.ts:172"
+   ]
+  },
+  {
+   "en": "The numbers are mostly the branches’ own counts or older estimates: they need not add up to the total.",
+   "es": "Las cifras son sobre todo las que da cada rama o estimaciones más antiguas: no tienen por qué sumar el total.",
+   "where": [
+    "src/religions/page.ts:113"
    ]
   },
   {
@@ -42459,6 +44248,27 @@
    "es": "Se derrumban los arrecifes",
    "where": [
     "src/learn/tours.ts:448"
+   ]
+  },
+  {
+   "en": "The religions",
+   "es": "Las religiones",
+   "where": [
+    "src/religions/panel.ts:204"
+   ]
+  },
+  {
+   "en": "The religions of the date",
+   "es": "Las religiones de la fecha",
+   "where": [
+    "src/religions/layer.ts:214"
+   ]
+  },
+  {
+   "en": "The religions of {0} through time",
+   "es": "Las religiones de {0} a lo largo del tiempo",
+   "where": [
+    "src/religions/panel.ts:337"
    ]
   },
   {
@@ -42889,6 +44699,13 @@
    ]
   },
   {
+   "en": "The south of the USA",
+   "es": "El sur de Estados Unidos",
+   "where": [
+    "src/religions/names.ts:218"
+   ]
+  },
+  {
    "en": "The south pole",
    "es": "El polo sur",
    "where": [
@@ -42914,6 +44731,13 @@
    "es": "El entramado de acero del Estadio Nacional se construyó para los Juegos Olímpicos de 2008. En 2022, Pekín fue la primera ciudad en acoger los Juegos de verano y los de invierno.",
    "where": [
     "src/learn/tours.ts:168"
+   ]
+  },
+  {
+   "en": "The steppe of southern Ukraine",
+   "es": "La estepa del sur de Ucrania",
+   "where": [
+    "src/religions/names.ts:245"
    ]
   },
   {
@@ -43303,6 +45127,13 @@
    ]
   },
   {
+   "en": "The west of the USA",
+   "es": "El oeste de Estados Unidos",
+   "where": [
+    "src/religions/names.ts:220"
+   ]
+  },
+  {
    "en": "The whole Caldwell catalogue",
    "es": "Todo el catálogo Caldwell",
    "where": [
@@ -43367,6 +45198,13 @@
    ]
   },
   {
+   "en": "The whole world through time",
+   "es": "El mundo entero a lo largo del tiempo",
+   "where": [
+    "src/religions/panel.ts:248"
+   ]
+  },
+  {
    "en": "The wine cart",
    "es": "El carro del vino",
    "where": [
@@ -43399,6 +45237,20 @@
    "es": "Las palabras",
    "where": [
     "src/legacy/legacy.ts:430"
+   ]
+  },
+  {
+   "en": "The world by religion at any date from 3000 BC to today: which one most people followed in each place, how each spread and shrank, where it began and which had the most followers. Go back in time, or tap a place.",
+   "es": "El mundo por religión en cualquier fecha, de 3000 a. C. a hoy: cuál seguía la mayoría en cada lugar, cómo creció y se redujo cada una, dónde empezó y cuál tenía más seguidores. Retrocede en el tiempo o toca un lugar.",
+   "where": [
+    "src/religions/layer.ts:211"
+   ]
+  },
+  {
+   "en": "The world by religion at any date, and a page about each",
+   "es": "El mundo por religión en cualquier fecha, y una página sobre cada una",
+   "where": [
+    "src/religions/panel.ts:57"
    ]
   },
   {
@@ -43653,6 +45505,13 @@
    ]
   },
   {
+   "en": "Theravada",
+   "es": "Theravada",
+   "where": [
+    "src/religions/names.ts:60"
+   ]
+  },
+  {
    "en": "There is almost no oxygen: you would pass out in a minute.",
    "es": "Casi no hay oxígeno: te desmayarías en un minuto.",
    "where": [
@@ -43685,6 +45544,13 @@
    "es": "Termosfera",
    "where": [
     "src/air/model.ts:67"
+   ]
+  },
+  {
+   "en": "These maps start in 3000 BC.",
+   "es": "Estos mapas empiezan en 3000 a. C.",
+   "where": [
+    "src/religions/panel.ts:278"
    ]
   },
   {
@@ -43912,6 +45778,13 @@
    "es": "Este filtro muestra el presente, no la fecha",
    "where": [
     "src/ui/filters.ts:40"
+   ]
+  },
+  {
+   "en": "This filter starts in 3000 BC. Of what people believed before there is only what they left: graves, figures, painted caves.",
+   "es": "Este filtro empieza en 3000 a. C. De lo que la gente creía antes solo queda lo que dejaron: tumbas, figuras, cuevas pintadas.",
+   "where": [
+    "src/religions/layer.ts:177"
    ]
   },
   {
@@ -44240,6 +46113,13 @@
    ]
   },
   {
+   "en": "Thousands of local religions",
+   "es": "Miles de religiones locales",
+   "where": [
+    "src/religions/panel.ts:386"
+   ]
+  },
+  {
    "en": "Threatened (vulnerable, endangered, critically)",
    "es": "Amenazadas (vulnerables, en peligro, en peligro crítico)",
    "where": [
@@ -44303,6 +46183,13 @@
    ]
   },
   {
+   "en": "Through time",
+   "es": "En el tiempo",
+   "where": [
+    "src/religions/panel.ts:204"
+   ]
+  },
+  {
    "en": "Thurles, 1884",
    "es": "Thurles, 1884",
    "where": [
@@ -44324,6 +46211,13 @@
     "src/layers/packs/geology.ts:64",
     "src/layers/packs/geology.ts:65",
     "src/layers/packs/geology.ts:66"
+   ]
+  },
+  {
+   "en": "Tibet and Qinghai",
+   "es": "Tíbet y Qinghai",
+   "where": [
+    "src/religions/names.ts:145"
    ]
   },
   {
@@ -44662,7 +46556,7 @@
    "en": "Today in deep time",
    "es": "Hoy en el tiempo profundo",
    "where": [
-    "src/features.ts:252"
+    "src/features.ts:255"
    ]
   },
   {
@@ -44788,7 +46682,7 @@
    "en": "Today’s goal: {0} of {1} answers",
    "es": "Meta de hoy: {0} de {1} respuestas",
    "where": [
-    "src/features.ts:154"
+    "src/features.ts:157"
    ]
   },
   {
@@ -44874,7 +46768,7 @@
    "es": "El cielo de esta noche",
    "where": [
     "src/air/sky.ts:75",
-    "src/features.ts:256",
+    "src/features.ts:259",
     "src/sky/sky.ts:364",
     "src/sky/tonight.ts:115",
     "src/sky/tonight.ts:122"
@@ -45454,8 +47348,8 @@
    "en": "Turn freely",
    "es": "Girar libremente",
    "where": [
-    "src/space/around.ts:1214",
-    "src/space/around.ts:1221"
+    "src/space/around.ts:1216",
+    "src/space/around.ts:1223"
    ]
   },
   {
@@ -45677,6 +47571,13 @@
    "es": "Dos vidas lado a lado",
    "where": [
     "src/app/i18n.ts:282"
+   ]
+  },
+  {
+   "en": "Two or three together: too close to call. The thousands of local religions are left out: together they had more people than any other until about 1500, but they were never one religion.",
+   "es": "Dos o tres juntas: demasiado parejas para saberlo. Los miles de religiones locales quedan fuera: juntas reunían a más gente que cualquier otra hasta hacia 1500, pero nunca fueron una sola religión.",
+   "where": [
+    "src/religions/panel.ts:251"
    ]
   },
   {
@@ -46081,6 +47982,13 @@
    ]
   },
   {
+   "en": "Under {0}%",
+   "es": "Menos del {0} %",
+   "where": [
+    "src/religions/layer.ts:180"
+   ]
+  },
+  {
    "en": "Underground wonders",
    "es": "Maravillas subterráneas",
    "where": [
@@ -46317,10 +48225,24 @@
    ]
   },
   {
+   "en": "Utah",
+   "es": "Utah",
+   "where": [
+    "src/religions/names.ts:221"
+   ]
+  },
+  {
    "en": "Utility pigeons, bred for the table",
    "es": "Palomas de carne",
    "where": [
     "src/layers/breeds-data.ts:122"
+   ]
+  },
+  {
+   "en": "Vajrayana (Tibetan)",
+   "es": "Vajrayana (tibetano)",
+   "where": [
+    "src/religions/names.ts:62"
    ]
   },
   {
@@ -46364,6 +48286,13 @@
    "es": "Benarés",
    "where": [
     "src/learn/tours.ts:571"
+   ]
+  },
+  {
+   "en": "Vedic religion",
+   "es": "Religión védica",
+   "where": [
+    "src/religions/names.ts:57"
    ]
   },
   {
@@ -46631,6 +48560,13 @@
    ]
   },
   {
+   "en": "Vodun and Vodou",
+   "es": "Vudú (vodun y vodou)",
+   "where": [
+    "src/religions/names.ts:115"
+   ]
+  },
+  {
    "en": "Voice",
    "es": "Voz",
    "where": [
@@ -46742,6 +48678,13 @@
     "src/earth/inside.ts:263",
     "src/geology/data.ts:383",
     "src/geology/rocks.ts:218"
+   ]
+  },
+  {
+   "en": "Wales",
+   "es": "Gales",
+   "where": [
+    "src/religions/names.ts:241"
    ]
   },
   {
@@ -46901,6 +48844,13 @@
    ]
   },
   {
+   "en": "Was shaped by this one",
+   "es": "Recibió la influencia de esta",
+   "where": [
+    "src/religions/page.ts:149"
+   ]
+  },
+  {
    "en": "Washington to Baltimore, 1844",
    "es": "De Washington a Baltimore, 1844",
    "where": [
@@ -46919,6 +48869,13 @@
    "es": "Mira toda la historia del tiempo profundo",
    "where": [
     "src/learn/progress.ts:145"
+   ]
+  },
+  {
+   "en": "Watch it grow",
+   "es": "Ver cómo crece",
+   "where": [
+    "src/religions/page.ts:175"
    ]
   },
   {
@@ -47104,6 +49061,13 @@
    ]
   },
   {
+   "en": "West Bengal",
+   "es": "Bengala Occidental",
+   "where": [
+    "src/religions/names.ts:127"
+   ]
+  },
+  {
    "en": "West Germany beat Johan Cruyff’s Netherlands 2–1 and were the first to lift the new trophy.",
    "es": "Alemania Occidental venció 2-1 a los Países Bajos de Johan Cruyff y fue la primera en alzar la nueva copa.",
    "where": [
@@ -47115,6 +49079,27 @@
    "es": "Al oeste del norte verdadero",
    "where": [
     "src/layers/packs/inside.ts:412"
+   ]
+  },
+  {
+   "en": "Western Anatolia and Thrace",
+   "es": "Anatolia occidental y Tracia",
+   "where": [
+    "src/religions/names.ts:157"
+   ]
+  },
+  {
+   "en": "Western New Guinea",
+   "es": "Nueva Guinea Occidental",
+   "where": [
+    "src/religions/names.ts:212"
+   ]
+  },
+  {
+   "en": "Western and southern Germany",
+   "es": "Oeste y sur de Alemania",
+   "where": [
+    "src/religions/names.ts:239"
    ]
   },
   {
@@ -47203,7 +49188,21 @@
    "en": "What happened on this day: events, births and deaths",
    "es": "Lo que pasó un día como hoy: hechos, nacimientos y muertes",
    "where": [
-    "src/features.ts:184"
+    "src/features.ts:187"
+   ]
+  },
+  {
+   "en": "What historians say",
+   "es": "Lo que dicen los historiadores",
+   "where": [
+    "src/religions/page.ts:79"
+   ]
+  },
+  {
+   "en": "What is left today",
+   "es": "Qué queda hoy",
+   "where": [
+    "src/religions/page.ts:144"
    ]
   },
   {
@@ -47257,6 +49256,13 @@
    "es": "Qué es: ",
    "where": [
     "src/earth/inside.ts:194"
+   ]
+  },
+  {
+   "en": "What it teaches",
+   "es": "Qué enseña",
+   "where": [
+    "src/religions/page.ts:82"
    ]
   },
   {
@@ -47397,6 +49403,13 @@
    "es": "Lo que nos dieron: {0}",
    "where": [
     "src/legacy/legacy.ts:560"
+   ]
+  },
+  {
+   "en": "What they hold",
+   "es": "Qué piensan",
+   "where": [
+    "src/religions/page.ts:82"
    ]
   },
   {
@@ -47872,6 +49885,13 @@
    ]
   },
   {
+   "en": "Where each began",
+   "es": "Dónde empezó cada una",
+   "where": [
+    "src/religions/layer.ts:221"
+   ]
+  },
+  {
    "en": "Where each breed of cat took shape, when and how: the wildcats house cats come from, the natural breeds of a land, the longhairs and shorthairs of the cat shows, the Siamese and Oriental cats, the curly, hairless, folded and tailless mutations, and the wild hybrids.",
    "es": "Dónde tomó forma cada raza de gato, cuándo y cómo: los gatos monteses de los que vienen los domésticos, las razas naturales de una tierra, los gatos de pelo largo y de pelo corto de las exposiciones, los siameses y orientales, las mutaciones rizadas, sin pelo, de orejas plegadas y sin cola, y los híbridos con felinos salvajes.",
    "where": [
@@ -48010,7 +50030,7 @@
    "en": "Where is it from?",
    "es": "¿De dónde es?",
    "where": [
-    "src/features.ts:138",
+    "src/features.ts:141",
     "src/fill/fill.ts:925",
     "src/learn/learn.ts:474"
    ]
@@ -49521,6 +51541,13 @@
    ]
   },
   {
+   "en": "Who wrote it",
+   "es": "Quién lo escribió",
+   "where": [
+    "src/religions/page.ts:88"
+   ]
+  },
+  {
    "en": "Whole sea-floor communities of strange frond-like creatures, 565 million years old: the oldest large, complex life. World Heritage.",
    "es": "Comunidades enteras del fondo marino de extrañas criaturas en forma de fronda, de 565 millones de años: la vida grande y compleja más antigua. Patrimonio Mundial.",
    "where": [
@@ -50228,6 +52255,13 @@
    ]
   },
   {
+   "en": "Xinjiang",
+   "es": "Xinjiang",
+   "where": [
+    "src/religions/names.ts:144"
+   ]
+  },
+  {
    "en": "Xi’an through time",
    "es": "Xi’an a través del tiempo",
    "where": [
@@ -50274,6 +52308,14 @@
    "es": "Yakutsk",
    "where": [
     "src/seasons/steps.ts:72"
+   ]
+  },
+  {
+   "en": "Yazidism",
+   "es": "Yazidismo",
+   "where": [
+    "src/religions/names.ts:37",
+    "src/religions/names.ts:116"
    ]
   },
   {
@@ -50329,6 +52371,20 @@
    "es": "Yorkshire, 1704",
    "where": [
     "src/learn/tours.ts:893"
+   ]
+  },
+  {
+   "en": "Yoruba religion",
+   "es": "Religión yoruba",
+   "where": [
+    "src/religions/names.ts:117"
+   ]
+  },
+  {
+   "en": "Yorubaland and Edo",
+   "es": "Yorubalandia y Edo",
+   "where": [
+    "src/religions/names.ts:170"
    ]
   },
   {
@@ -50643,6 +52699,20 @@
    ]
   },
   {
+   "en": "Yucatán and Chiapas",
+   "es": "Yucatán y Chiapas",
+   "where": [
+    "src/religions/names.ts:227"
+   ]
+  },
+  {
+   "en": "Yunnan, Guizhou and Guangxi",
+   "es": "Yunnan, Guizhou y Guangxi",
+   "where": [
+    "src/religions/names.ts:142"
+   ]
+  },
+  {
    "en": "Zebu, the humped cattle",
    "es": "Cebúes, el ganado con giba",
    "where": [
@@ -50794,6 +52864,14 @@
    "es": "Zoológicos y safaris",
    "where": [
     "src/layers/packs/wild.ts:353"
+   ]
+  },
+  {
+   "en": "Zoroastrianism",
+   "es": "Zoroastrismo",
+   "where": [
+    "src/religions/names.ts:13",
+    "src/religions/names.ts:118"
    ]
   },
   {
@@ -51011,6 +53089,7 @@
    "en": "about {0}",
    "es": "unos {0}",
    "where": [
+    "src/religions/data.ts:196",
     "src/then/population.ts:25"
    ]
   },
@@ -51140,7 +53219,18 @@
    "es": "hacia {0}",
    "where": [
     "src/artguide/journeys.ts:119",
+    "src/religions/page.ts:27",
+    "src/religions/page.ts:34",
     "src/then/cities.ts:84"
+   ]
+  },
+  {
+   "ctx": "a year",
+   "key": "a year\u0004in {0}",
+   "en": "in {0}",
+   "es": "en {0}",
+   "where": [
+    "src/religions/page.ts:185"
    ]
   },
   {
@@ -51458,6 +53548,13 @@
    ]
   },
   {
+   "en": "at first",
+   "es": "al principio",
+   "where": [
+    "src/religions/panel.ts:350"
+   ]
+  },
+  {
    "en": "at its best",
    "es": "en su mejor momento",
    "where": [
@@ -51553,6 +53650,20 @@
    ]
   },
   {
+   "en": "began",
+   "es": "empezó",
+   "where": [
+    "src/religions/page.ts:157"
+   ]
+  },
+  {
+   "en": "began here",
+   "es": "empezó aquí",
+   "where": [
+    "src/religions/layer.ts:161"
+   ]
+  },
+  {
    "en": "below the horizon",
    "es": "bajo el horizonte",
    "where": [
@@ -51605,10 +53716,18 @@
    ]
   },
   {
+   "en": "born about {0}",
+   "es": "nació hacia {0}",
+   "where": [
+    "src/religions/page.ts:33"
+   ]
+  },
+  {
    "en": "born {0}",
    "es": "nació en {0}",
    "where": [
-    "src/fill/where-text.ts:103"
+    "src/fill/where-text.ts:103",
+    "src/religions/page.ts:33"
    ]
   },
   {
@@ -51660,6 +53779,13 @@
    "es": "a simple vista bajo un cielo {0}",
    "where": [
     "src/sky/scope-guide.ts:98"
+   ]
+  },
+  {
+   "en": "by the map’s count",
+   "es": "según el mapa",
+   "where": [
+    "src/religions/page.ts:185"
    ]
   },
   {
@@ -51798,6 +53924,15 @@
    ]
   },
   {
+   "ctx": "counted",
+   "key": "counted\u0004{0} people",
+   "en": "{0} people",
+   "es": "{0} personas",
+   "where": [
+    "src/religions/data.ts:201"
+   ]
+  },
+  {
    "en": "countries",
    "es": "países",
    "where": [
@@ -51926,6 +54061,20 @@
    ]
   },
   {
+   "en": "died about {0}",
+   "es": "murió hacia {0}",
+   "where": [
+    "src/religions/page.ts:32"
+   ]
+  },
+  {
+   "en": "died {0}",
+   "es": "murió en {0}",
+   "where": [
+    "src/religions/page.ts:32"
+   ]
+  },
+  {
    "ctx": "direction: to the east",
    "key": "direction: to the east\u0004east",
    "en": "east",
@@ -52035,6 +54184,13 @@
    ]
   },
   {
+   "en": "fewer than a thousand",
+   "es": "menos de mil",
+   "where": [
+    "src/religions/data.ts:194"
+   ]
+  },
+  {
    "en": "finder",
    "es": "buscador",
    "where": [
@@ -52056,6 +54212,13 @@
    "es": "seguidas hasta el final",
    "where": [
     "src/learn/progress.ts:386"
+   ]
+  },
+  {
+   "en": "followers today",
+   "es": "seguidores hoy",
+   "where": [
+    "src/religions/page.ts:158"
    ]
   },
   {
@@ -52114,6 +54277,7 @@
    "en": "from {0}",
    "es": "desde {0}",
    "where": [
+    "src/religions/panel.ts:350",
     "src/ui/filters.ts:43"
    ]
   },
@@ -52167,6 +54331,13 @@
    "es": "muy alto, a unos {0}° (dos tercios del camino hacia el cenit o más)",
    "where": [
     "src/sky/scope-guide.ts:43"
+   ]
+  },
+  {
+   "en": "historians say",
+   "es": "según los historiadores",
+   "where": [
+    "src/religions/page.ts:89"
    ]
   },
   {
@@ -52349,6 +54520,13 @@
    "es": "vive en los cuadros naranjas",
    "where": [
     "src/learn/learn.ts:1992"
+   ]
+  },
+  {
+   "en": "its followers say",
+   "es": "según sus fieles",
+   "where": [
+    "src/religions/page.ts:89"
    ]
   },
   {
@@ -52888,6 +55066,15 @@
     "src/layers/packs/inside.ts:306",
     "src/layers/packs/inside.ts:314",
     "src/layers/packs/inside.ts:553"
+   ]
+  },
+  {
+   "ctx": "millions of",
+   "key": "millions of\u0004{0} people",
+   "en": "{0} people",
+   "es": "{0} de personas",
+   "where": [
+    "src/religions/data.ts:201"
    ]
   },
   {
@@ -53493,7 +55680,8 @@
    "where": [
     "src/layers/packs/heritage.ts:352",
     "src/layers/packs/sports.ts:140",
-    "src/layers/packs/sports.ts:197"
+    "src/layers/packs/sports.ts:197",
+    "src/religions/page.ts:102"
    ]
   },
   {
@@ -53904,7 +56092,8 @@
    "where": [
     "src/addons/player.ts:590",
     "src/learn/learn.ts:2929",
-    "src/space/around.ts:1261",
+    "src/religions/panel.ts:131",
+    "src/space/around.ts:1263",
     "src/ui/legend.ts:145"
    ]
   },
@@ -53937,7 +56126,7 @@
     "src/deeptime/deeptime.ts:341",
     "src/layers/packs/lifepast.ts:274",
     "src/master/master.ts:968",
-    "src/ui/filters.ts:40"
+    "src/religions/panel.ts:239"
    ]
   },
   {
@@ -54002,6 +56191,13 @@
    "where": [
     "src/guide/guide.ts:609",
     "src/layers/packs/facts.ts:232"
+   ]
+  },
+  {
+   "en": "under {0}%",
+   "es": "menos del {0} %",
+   "where": [
+    "src/religions/data.ts:203"
    ]
   },
   {
@@ -55060,7 +57256,7 @@
    "en": "{0} full orbits since today",
    "es": "{0} vueltas completas desde hoy",
    "where": [
-    "src/space/around.ts:1315"
+    "src/space/around.ts:1317"
    ]
   },
   {
@@ -55287,7 +57483,7 @@
     "src/sky/neo-words.ts:28",
     "src/sky/neo-words.ts:40",
     "src/sky/sky.ts:771",
-    "src/space/around.ts:1075"
+    "src/space/around.ts:1077"
    ]
   },
   {
@@ -55482,8 +57678,8 @@
    "es": "{0} millones de km",
    "where": [
     "src/sky/neo-words.ts:28",
-    "src/space/around.ts:1075",
-    "src/space/around.ts:1075"
+    "src/space/around.ts:1077",
+    "src/space/around.ts:1077"
    ]
   },
   {
@@ -55872,7 +58068,7 @@
    "en": "{0} puzzles today: {1}…",
    "es": "{0} retos hoy: {1}…",
    "where": [
-    "src/features.ts:218"
+    "src/features.ts:221"
    ]
   },
   {
@@ -55914,21 +58110,21 @@
    "en": "{0} round the Earth: {1}",
    "es": "{0} alrededor de la Tierra: {1}",
    "where": [
-    "src/space/around.ts:1311"
+    "src/space/around.ts:1313"
    ]
   },
   {
    "en": "{0} round the Sun: {1}",
    "es": "{0} alrededor del Sol: {1}",
    "where": [
-    "src/space/around.ts:1312"
+    "src/space/around.ts:1314"
    ]
   },
   {
    "en": "{0} round {1}: {2}",
    "es": "{0} alrededor de {1}: {2}",
    "where": [
-    "src/space/around.ts:1312"
+    "src/space/around.ts:1314"
    ]
   },
   {
@@ -55979,6 +58175,13 @@
    "es": "{0} saltados (bien {1} veces seguidas)",
    "where": [
     "src/master/master.ts:1286"
+   ]
+  },
+  {
+   "en": "{0} smaller ones",
+   "es": "{0} más pequeñas",
+   "where": [
+    "src/religions/panel.ts:295"
    ]
   },
   {
@@ -56077,7 +58280,7 @@
    "en": "{0} to review",
    "es": "{0} por repasar",
    "where": [
-    "src/features.ts:154"
+    "src/features.ts:157"
    ]
   },
   {
@@ -56105,7 +58308,8 @@
    "en": "{0} today",
    "es": "{0} hoy",
    "where": [
-    "src/city3d/viewer.ts:708"
+    "src/city3d/viewer.ts:708",
+    "src/religions/panel.ts:376"
    ]
   },
   {
@@ -56302,6 +58506,13 @@
    ]
   },
   {
+   "en": "{0}%",
+   "es": "{0} %",
+   "where": [
+    "src/religions/data.ts:203"
+   ]
+  },
+  {
    "en": "{0}% as bright as today",
    "es": "{0}% del brillo actual",
    "where": [
@@ -56328,6 +58539,13 @@
    "es": "{0}% del actual",
    "where": [
     "src/deeptime/deeptime.ts:628"
+   ]
+  },
+  {
+   "en": "{0}% or more",
+   "es": "{0} % o más",
+   "where": [
+    "src/religions/layer.ts:180"
    ]
   },
   {
@@ -56445,6 +58663,13 @@
    ]
   },
   {
+   "en": "{0}: part of the people, {1}",
+   "es": "{0}: parte de la población, {1}",
+   "where": [
+    "src/religions/layer.ts:182"
+   ]
+  },
+  {
    "en": "{0}: the guide",
    "es": "{0}: la guía",
    "where": [
@@ -56477,7 +58702,7 @@
    "en": "{0}: {1} km away ({2}× the Moon’s distance)",
    "es": "{0}: a {1} km ({2} veces la distancia a la Luna)",
    "where": [
-    "src/space/around.ts:1161"
+    "src/space/around.ts:1163"
    ]
   },
   {
@@ -56620,6 +58845,13 @@
    "es": "hace {0}–{1} millones de años",
    "where": [
     "src/learn/learn.ts:1888"
+   ]
+  },
+  {
+   "en": "{0}–{1}%",
+   "es": "{0}–{1} %",
+   "where": [
+    "src/religions/layer.ts:180"
    ]
   },
   {

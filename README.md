@@ -820,6 +820,25 @@ A backup made as Atlas Globe still opens.
   why the tropics barely change (Singapore's day goes from 12 h 3 min to 12 h 12 min), far from the sea, bigger swings
   (Yakutsk, −39 °C to +19 °C), months of day and night near the poles (Longyearbyen) and no tilt, no seasons (Uranus,
   tipped over at 98°). The globe's colours are also a filter, **Seasons** (Climate), with its own player.
+- **Religions through history (Explore → Religions through history, v0.88.0):** the world by religion at any date from
+  3000 BC to today, and a page about each religion.
+  - Through time: drag through 5,000 years, step from date to date or play them, and the globe shows the religion most
+    people followed in each country (and in the regions of 36 countries whose parts had different histories, such as
+    India, Nigeria, Indonesia or the USA), striped where a quarter or more followed a second one, with a dot where each
+    religion began. The panel says which had the most followers then, how many and what part of everyone (or that it is
+    too close to call), ranks them all, by religion or by branch (Catholic, Orthodox, Sunni, Shia, Theravada…), and
+    draws the whole world's religions through time and the largest one age by age. Tap a place for what its people
+    followed at that date, through time, and when its main religion changed.
+  - The religions: 53 pages, living (Christianity, Islam, Hinduism, Buddhism, Judaism, Sikhism, Daoism, Shinto…), of the
+    past (Mesopotamia, Egypt, Greece, Rome, the Maya, the Aztecs, Manichaeism…), and for the thousands of local ones.
+    Each tells when and where it began, how it came about as its followers tell it and as historians do, what it
+    teaches and how it is lived, its sacred books and who wrote them (by tradition and by scholars), its important
+    people, its branches as a tree with why they parted, how it grew step by step (each step takes the map to its date
+    and place), its holy places, how it stands today and its ties with the others. The pages' texts are in English and
+    Spanish. No religion is told as better or truer than another, and what is believed is told apart from what
+    historians say.
+  - Also a filter, **Religions through time** (People): the main religion, the main branch, or one religion's part of the
+    people, at the Time machine's date. Followers before about 1850 are estimates, and the panel says how sure they are.
 - **Deep time (Explore → Deep time, v0.45.0):** the Earth from its first days to today on one animated, interactive
   timeline, joined with the plate tectonics of Pangea to today. The continents move (the plate model back to a
   billion years ago, an impression before that), and the planet's look changes with time: a magma ocean, an orange
@@ -1754,6 +1773,13 @@ profile), matched to the polities of the border maps by name or by place; the ch
 texts too long, names not on the maps and overlapping profiles. From 1800, Gapminder's life expectancy, income and
 child mortality (CC BY 4.0) and V-Dem's Regimes of the World (CC BY-SA 4.0, through Our World in Data) by today's countries,
 each country under a polity weighted by its people then (Our World in Data's population, `then/population.json`).
+
+**Religions through history** (`scripts/data/religions/build-religions.mjs` builds `public/data/religions/`, v0.88.0; the format
+and the rules for its tone in `scripts/data/religions/README.md`; its `--check` is in `npm run check:data`): what part of each
+country's or region's people followed what, at the dates when it changed, written by hand from historians' estimates and
+censuses; 2010 and 2020 are the Pew Research Center's figures (through Our World in Data, CC BY 4.0). Followers are those parts
+times the people living there then (`then/population.json`: HYDE, Gapminder and the UN), with China and India scaled to the
+Maddison Project Database 2023 (CC BY 4.0). The pages are written by hand from the works each one lists.
 
 **Lives on the map** (`scripts/data/lives/`, one file per person in the format of `scripts/data/lives/README.md`,
 built by `scripts/data/build-conflicts.mjs --kind lives`): written from Wikipedia and the sources each life lists,
