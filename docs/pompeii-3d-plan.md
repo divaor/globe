@@ -23,7 +23,7 @@ the app before Phase 3.
 | Look 2. Real materials | Scanned CC0 textures, weathering and wear, the ruins too | On the website (PR #137) | After v0.87.0, no version yet |
 | Look 3. Light and air | Sky light and bounced light, clouds, haze, sunbeams, an eye that adapts indoors | On the website (PR #138); 60 fps on Diego's phone | After v0.87.0, no version yet |
 | Look 4. Trees and the far town | The grown trees near and far, the fields and Vesuvius, small things left out from the air | On the website (PR #139); 55 to 60 fps on Diego's phone, 24 to 44 in the forum | After v0.87.0, no version yet |
-| 3. People and their day | Better-looking people (now MakeHuman's CC0 bodies) with daily plans, animals, carts, sound, follow a person | In four steps; the people themselves are on the website (PR #140), their day is built | After v0.87.0, no version yet |
+| 3. People and their day | Better-looking people (now MakeHuman's CC0 bodies) with daily plans, animals, carts, sound, follow a person | In four steps; the people (PR #140) and their day (PR #142) are on the website, the animals and carts are built | After v0.87.0, no version yet |
 | 4. Countryside and farming | Vineyards, olive groves, gardens, farm villas, the river port, the farming year | Planned | |
 | 5. Tours and finishing | Guided tours, quizzes, How sure polished, the eruption question | Planned | |
 | 6. The second city | The same tools for a new city and a new style of building | Planned | |
@@ -684,7 +684,7 @@ shop signs and graffiti. Walking itself was already in Phase 0.
 | Stabian Baths | Court in v0.82.0; yard, pool and round room in v0.85.0 |
 | House of the Faun | In detail, v0.85.0 |
 | House of the Vettii | In detail, v0.85.0 |
-| A bakery | Bakeries with ovens and mills everywhere, but no single bakery in detail |
+| A bakery | Bakeries with ovens and mills everywhere; in six a donkey turns the mill (Phase 3, step 3) |
 | A food bar | Food bars with counters and jars, but no single bar in detail |
 | Villa of the Mysteries | Not built: it is outside the walls, so it moves to Phase 4 |
 
@@ -709,8 +709,8 @@ the House of the Faun, see the Stabian pool) are open on the tracker.
 | Step | What | Status |
 |---|---|---|
 | 1. The people | MakeHuman's CC0 bodies in clothes that hang like cloth, walking, standing, talking and working like people | On the website (PR #140) |
-| 2. Their day | Where each one goes by the hour; shops that open and close; empty streets at night; children at play | Built |
-| 3. Animals and carts | Donkeys at the mills, mules, dogs; carts in the ruts | Planned |
+| 2. Their day | Where each one goes by the hour; shops that open and close; empty streets at night; children at play | On the website (PR #142) |
+| 3. Animals and carts | Donkeys at the mills, mules, dogs; carts in the ruts | Built |
 | 4. Sound, and following someone | The street, the market, the fountains; a day with a baker, a fuller, a girl fetching water, a candidate | Planned; needs Diego's answers to questions 2 to 4 below |
 
 ### Step 1: The people (on the website since 2026-12-21)
@@ -773,7 +773,7 @@ hold, then the other through a copy of the camera, with the maps drawn again for
   against 10 to 11 (drawing the maps again for both halves would have been 955 calls); on the light tier 9 ms, as
   before. Not yet tried on a phone.
 
-### Step 2: Their day (built)
+### Step 2: Their day (on the website since 2026-12-22)
 
 **What it brings.** The time slider now runs from 4:00 to midnight, and the town lives by it.
 
@@ -837,11 +837,76 @@ only at dusk; the plan file is 100 KB larger. Not yet tried on a phone.
 lantern; about 85 corner shops' back rooms overlap a neighbour's, which shows only from inside; and the steps' leftovers of
 step 1.
 
-### Steps 3 and 4 (planned)
+### Step 3: Animals and carts (built)
+
+**What it brings.**
+
+- **Carts in the ruts.** 245 a day, each behind a pair of yoked mules, with its carter on the front board or walking at the
+  mules' heads, loaded with wine jars, sacks, baskets or timber. Their wheels are 1.44 m apart and pass on both sides of the
+  middle stepping stone. They come down from the five country gates to the harbour side till noon and go back up in the
+  afternoon, and some pull over before a shop for a few minutes.
+- **Pack animals:** some 290 a day, donkeys and mules led by the halter, with baskets, jars or sacks; before sunrise they
+  carry the bread from the bakeries.
+- **Mills that turn:** in six bakeries, four of them near the crossroads, a blindfolded donkey and a man push the upper stone
+  round from before dawn till early afternoon.
+- **Dogs:** 46 about the streets, each round its own corners, asleep at noon; and 11 guard dogs on a chain inside the doors of
+  the great houses, up on their feet when you come near.
+- **The wine cart** by the tavern on Via di Mercurio whose painting showed one, its mules resting unyoked.
+- **They mind you, and each other.** A cart stops for you if you stand in its way, and those behind it stop too; people on foot
+  wait at the kerb for it to pass.
+- **A card for each:** tap a cart, a mill, a loaded animal or a dog.
+- **Today** has none: the last stray of the ruins died in January 2024.
+
+**How it is made.**
+
+- `beasts.py` builds the bodies in Blender from their bones out: some 60 rounded volumes for the ribs, muscles and joints that
+  run into each other, measured from the living animal, with their straps laid on the skin. Nothing is downloaded. Donkeys,
+  mules, two kinds of dog, the cart and the mill's upper stone come in three versions, near to far, in one file (1.06 MB).
+- `beast-gait.ts` works out how they walk: each foot is given its place on the ground, and the leg above it is found from its
+  bones' lengths, so feet do not slide, not even on the ring round a mill, 1.05 m from its middle.
+- `beast-day.ts` times every trip so that nobody meets anybody head on: it tries a time, sees who would be in the way, and
+  pulls out round them or sets off earlier or later (about half a second's work, done a little at a time).
+
+**What it rests on.**
+
+- Ruts mostly 1.2 to 1.5 m apart (4 to 5 Roman feet), 316 stepping stones of about 90 by 65 cm, a forum closed to traffic
+  and driving on the right: [Poehler's *The Traffic Systems of Pompeii*, as reviewed in the AJA](https://ajaonline.org/?p=4839).
+- Via dell'Abbondanza closed to carts from the crossroads towards the forum: it lies 0.4 m higher than Via Stabiana there
+  ([Dobbins](https://pompeiiperspectives.org/index.php/prof-john-j-dobbins/page-2)).
+- Animals that worked blindfolded, in rings cut into the basalt, a man at the same mill:
+  [the archaeological park, on the bakery dug in 2023](https://pompeiisites.org/en/?p=50244).
+- 60 to 85 cm between mill and wall, and animals 1.40 to 1.50 m high, in the bakery of the Chaste Lovers
+  ([Nuviala](https://journals.openedition.org/cefr/1245)). Whether they turned the mills or carried its goods is debated: the
+  earlier study took them for [pack animals, four donkeys and a mule](https://sciencepress.mnhn.fr/en/periodiques/anthropozoologica/31/l-organisation-d-une-ecurie-pompei).
+- The wine cart with its mules unyoked: [the tavern VI.10.1](https://pompeii.pictures/R6/6%2010%2001%20p2.htm). The dog that died on
+  its chain in 1874's dig: [the house of Vesonius Primus](https://pompeiiinpictures.com/pompeiiinpictures/R6/6%2014%2020.htm).
+  [Argo](https://en.wikipedia.org/wiki/Argo_(dog)), the last stray.
+- Imagined within that: how many carts, which way they went at what hour (one direction in the morning, the other in the
+  afternoon, stands in for Pompeii's one-way streets), what each carried, and the dogs.
+
+**Mended on the way.**
+
+- **The stepping stones stood off the street's middle where it bends** near a crossing, by up to a metre at the crossroads
+  itself: they now follow the street. The four middling streets had two stones each, right in the ruts: now three.
+- **The two parked carts** by the crossroads stood in the way and are gone; the moving ones stop there instead.
+- The oven of a bakery whose mill turns stands further back, and its keeper to one side.
+
+**Checked.** `scripts/test/beasts.mjs` (in `check:data`) tries it all on the town's own files: wheels never nearer than 25 cm to a
+stepping stone; 353,000 places on the ways, 5 of them not clear; 7,850 pairs on the road at the same time that never touch;
+the mills' rings clear; feet that stay put (3 mm at most from one moment to the next). In the page: WebGPU on both tiers and
+WebGL 2, Compare, Today, a phone's size. Eighteen minutes of the streets run fast: nobody walked through a cart but for two
+steps of one person. The browser test's new check was run by hand (no Playwright here).
+
+**Measured** (desktop, 2048 by 1536): beside a cart at the crossroads, 747 to 751 drawing calls against 726 to 729 without the
+animals on the full tier, 325 against 319 on the light tier; the time for a frame is the same within what it varies by itself
+(17 to 21 ms and 7 to 8 ms). New download: one file of 1.06 MB. Not yet tried on a phone.
+
+**Still short:** the carts keep to the main streets and always to the same routes; nobody loads or unloads them; a yoke's
+reins are not drawn; in the bakeries too small for a beast the mill still stands unused.
+
+### Step 4 (planned)
 
 - **Enslaved people** shown as what they were (question 4 below).
-- **Animals:** donkeys turning the bakery mills, mules, dogs.
-- **Carts** on the stepping stones and in the ruts.
 - **Background sound:** the street, the market, the fountains.
 - **Follow someone through their day:** a baker, a fuller, an enslaved girl fetching water, a man running for office.
 - **The crowd sized to the phone**, a believable crowd near the camera rather than all 11,000 people.
@@ -991,6 +1056,9 @@ step 1.
 | `src/city3d/day.ts`, `streets.ts`, `crowd.ts` | AD 79's people: everyone's day; the streets as a network and the ways along them; those near you, going about it, and the children's games |
 | `src/city3d/people.ts`, `walkers.ts`, `wear.ts`, `folk.ts`, `folk-look.ts`, `gait.ts` | Today's visitors; what all walkers share; what everyone wears; who is drawn, near to far; how they are drawn; how they move |
 | `scripts/data/city3d/hours.mjs`, `src/city3d/shops.ts`, `night.ts` | When each shop opens and closes; the shops' boards; the stars, the Moon and the lamps |
+| `src/city3d/beast-day.ts`, `animals.ts` | The animals and carts: their trips and their day; those near you, on their way |
+| `src/city3d/beasts.ts`, `beast-look.ts`, `beast-gait.ts`, `beast-cards.ts` | How they are drawn, how they move, what a tap on one tells |
+| `scripts/data/city3d/beasts.py`, `public/data/city3d/beasts/` | The Blender script that builds the animals, the cart and the mill, and its file |
 | `scripts/data/city3d/townsfolk.py`, `public/data/city3d/people/` | The script that dresses the people in Blender (cloth simulation) and packs them for the app, and its files |
 | `src/city3d/surface.ts`, `colours.ts`, `scans.ts`, `scans.json` | The surfaces: the scans with their wear and weather, the paint, the pictures' loading, the list of layers |
 | `scripts/data/city3d/textures.mjs`, `public/data/city3d/scans/` | The script that makes the scanned surfaces' pictures, and the pictures |
@@ -1000,7 +1068,7 @@ step 1.
 | `scripts/data/city3d/land.mjs`, `src/city3d/site.ts` | The fields round the town and where every plant stands (after the two builds), and the land's shape, which both the script and the app use; its files are `land-*.jpg` and `plants.bin` |
 | `src/city3d/look.ts`, `shade.ts`, `beams.ts`, `clouds.ts` | The Sun's and the sky's light, the haze and the colours; the full tier's shadows and finish, and the choice of tier; the sunbeams; the clouds |
 | `src/city3d/materials.ts`, `scenery.ts`, `sun.ts`, `cities.ts` | Materials and colours, the land and Vesuvius, the Sun, the list of cities |
-| `scripts/test/smoke.mjs`, section 92; `scripts/test/day.mjs` | The browser checks of the 3D city; the checks of the people's day, without a browser |
+| `scripts/test/smoke.mjs`, section 92; `scripts/test/day.mjs`, `beasts.mjs` | The browser checks of the 3D city; the checks of the people's day and of the animals', without a browser |
 
 ## Sources
 

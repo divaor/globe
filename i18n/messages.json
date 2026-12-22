@@ -1,6 +1,6 @@
 {
  "about": "The app's texts, by their English (scripts/i18n/extract.mjs). A language file, public/data/i18n/<lang>.json, maps each \"en\" (or \"key\", for a text with a context: the same English with another meaning) to its translation; \"es\" is the Spanish, for reference.",
- "count": 7924,
+ "count": 7944,
  "messages": [
   {
    "en": " (below sea level)",
@@ -603,7 +603,7 @@
    "en": "3D (preview)",
    "es": "3D (avance)",
    "where": [
-    "src/city3d/cities.ts:87"
+    "src/city3d/cities.ts:102"
    ]
   },
   {
@@ -921,7 +921,7 @@
    "en": "A Roman town in 3D",
    "es": "Una ciudad romana en 3D",
    "where": [
-    "src/city3d/cities.ts:84"
+    "src/city3d/cities.ts:99"
    ]
   },
   {
@@ -982,6 +982,13 @@
    ]
   },
   {
+   "en": "A blindfolded donkey and a man push the upper stone round; the grain runs down between the two stones and comes out below as flour. There was hardly room to walk: in one bakery 60 to 85 cm between mill and wall.",
+   "es": "Un burro con los ojos vendados y un hombre hacen girar la piedra de arriba; el grano baja entre las dos piedras y sale por debajo hecho harina. Apenas había sitio para andar: en una panadería, entre 60 y 85 cm del molino a la pared.",
+   "where": [
+    "src/city3d/beast-cards.ts:28"
+   ]
+  },
+  {
    "en": "A bright Moon is up all through the dark hours: keep faint galaxies for the nights around the new moon ({0}).",
    "es": "Una Luna brillante está arriba durante todas las horas oscuras: deja las galaxias tenues para las noches cercanas a la luna nueva ({0}).",
    "where": [
@@ -1000,6 +1007,13 @@
    "es": "Un sistema de cañones de unos 4000 km de largo y hasta 7 km de profundidad: cruzaría Estados Unidos de costa a costa.",
    "where": [
     "src/learn/tours.ts:1003"
+   ]
+  },
+  {
+   "en": "A cart",
+   "es": "Un carro",
+   "where": [
+    "src/city3d/beast-cards.ts:9"
    ]
   },
   {
@@ -1262,6 +1276,13 @@
    ]
   },
   {
+   "en": "A dog",
+   "es": "Un perro",
+   "where": [
+    "src/city3d/beast-cards.ts:33"
+   ]
+  },
+  {
    "en": "A dot is a place, in the colour of its best-known person; bigger, more people. Zoom in for more places, and tap one for its people. The world’s best known (articles in 48 Wikipedias or more), each country’s own (8 or more) and everyone the app features elsewhere.",
    "es": "Un punto es un lugar, del color de su persona más conocida; más grande, más personas. Acerca el mapa para ver más lugares, y toca uno para ver a su gente. Las más conocidas del mundo (con artículos en 48 Wikipedias o más), las de cada país (8 o más) y todas las que la app presenta en otras partes.",
    "where": [
@@ -1390,6 +1411,13 @@
    ]
   },
   {
+   "en": "A flour mill",
+   "es": "Un molino de harina",
+   "where": [
+    "src/city3d/beast-cards.ts:27"
+   ]
+  },
+  {
    "en": "A fossil is what is left of a living thing in rock: a bone, a shell, a leaf, a footprint. Most living things rot away; a few are buried fast in mud or sand, and over millions of years minerals in the water fill or replace them, turning them to stone.",
    "es": "Un fósil es lo que queda de un ser vivo en la roca: un hueso, una concha, una hoja, una huella. Casi todos los seres vivos se pudren; unos pocos quedan enterrados rápido en barro o arena, y durante millones de años los minerales del agua los rellenan o sustituyen, convirtiéndolos en piedra.",
    "where": [
@@ -1457,6 +1485,13 @@
    "es": "Un grupo de estrellas de distinto brillo, algunas en cadenas y parejas; aumento bajo a medio.",
    "where": [
     "src/sky/scope-data.ts:166"
+   ]
+  },
+  {
+   "en": "A guard dog",
+   "es": "Un perro guardián",
+   "where": [
+    "src/city3d/beast-cards.ts:39"
    ]
   },
   {
@@ -1725,6 +1760,20 @@
    "es": "Una noche bajo el cielo del sur",
    "where": [
     "src/learn/tours.ts:1041"
+   ]
+  },
+  {
+   "en": "A pack animal",
+   "es": "Un animal de carga",
+   "where": [
+    "src/city3d/beast-cards.ts:21"
+   ]
+  },
+  {
+   "en": "A painting in this tavern showed a cart bringing wine, its mules resting unyoked. Here it stands by the door.",
+   "es": "Una pintura de esta taberna mostraba un carro que traía vino, con las mulas descansando desuncidas. Aquí está, junto a la puerta.",
+   "where": [
+    "src/city3d/beast-cards.ts:16"
    ]
   },
   {
@@ -2420,7 +2469,7 @@
    "en": "AD 79",
    "es": "79 d. C.",
    "where": [
-    "src/city3d/cities.ts:48"
+    "src/city3d/cities.ts:54"
    ]
   },
   {
@@ -5830,7 +5879,7 @@
    "en": "Back to the street",
    "es": "Volver a la calle",
    "where": [
-    "src/city3d/viewer.ts:283"
+    "src/city3d/viewer.ts:286"
    ]
   },
   {
@@ -8147,6 +8196,13 @@
    ]
   },
   {
+   "en": "Carts brought goods in from the country, here behind a pair of mules. Their iron tyres cut ruts into the paving, and the wheels passed on both sides of the stepping stones.",
+   "es": "Los carros traían mercancías del campo, aquí tirados por un par de mulas. Sus llantas de hierro abrieron rodadas en el pavimento, y las ruedas pasaban a ambos lados de las piedras del paso.",
+   "where": [
+    "src/city3d/beast-cards.ts:10"
+   ]
+  },
+  {
    "en": "Carving",
    "es": "Talla",
    "where": [
@@ -8380,6 +8436,13 @@
    "es": "Cervantes fue enterrado en 1616 en el convento de las Trinitarias Descalzas de Madrid, la orden que había pagado su rescate en Argel. Sus huesos se perdieron en unas obras en 1673 y fueron hallados allí en 2015.",
    "where": [
     "src/learn/tours.ts:224"
+   ]
+  },
+  {
+   "en": "Chained inside the door of a big house, to watch who came in.",
+   "es": "Encadenado tras la puerta de una casa grande, para vigilar quién entraba.",
+   "where": [
+    "src/city3d/beast-cards.ts:40"
    ]
   },
   {
@@ -8964,7 +9027,7 @@
    "es": "Cerrar",
    "where": [
     "src/app/i18n.ts:82",
-    "src/city3d/viewer.ts:1124",
+    "src/city3d/viewer.ts:1130",
     "src/guide/guide.ts:353",
     "src/guide/guide.ts:353",
     "src/space/around.ts:1189"
@@ -8988,7 +9051,7 @@
    "en": "Close the 3D view",
    "es": "Cerrar la vista 3D",
    "where": [
-    "src/city3d/viewer.ts:269",
+    "src/city3d/viewer.ts:272",
     "src/ui/terrain3d.ts:158"
    ]
   },
@@ -9438,7 +9501,7 @@
    "es": "Comparar",
    "where": [
     "src/app/i18n.ts:126",
-    "src/city3d/viewer.ts:271",
+    "src/city3d/viewer.ts:274",
     "src/tools/tools.ts:52",
     "src/tools/tools.ts:150"
    ]
@@ -10804,7 +10867,7 @@
    "en": "Dark: only the bars are still open",
    "es": "De noche: solo siguen abiertas las tabernas",
    "where": [
-    "src/city3d/viewer.ts:632"
+    "src/city3d/viewer.ts:635"
    ]
   },
   {
@@ -11458,7 +11521,7 @@
    "en": "Dinner time, and the last errands of the day",
    "es": "Hora de cenar y últimos recados del día",
    "where": [
-    "src/city3d/viewer.ts:630"
+    "src/city3d/viewer.ts:633"
    ]
   },
   {
@@ -11694,6 +11757,13 @@
    ]
   },
   {
+   "en": "Dogs were part of the town. The House of the Tragic Poet has one in mosaic at its entrance, with the words CAVE CANEM, “beware of the dog”.",
+   "es": "Los perros eran parte de la ciudad. La Casa del Poeta Trágico tiene uno en mosaico a la entrada, con las palabras CAVE CANEM, «cuidado con el perro».",
+   "where": [
+    "src/city3d/beast-cards.ts:34"
+   ]
+  },
+  {
    "en": "Dolly the sheep was born at the Roslin Institute, cloned from a cell of an adult ewe. Cats, cattle, horses and dogs followed.",
    "es": "La oveja Dolly nació en el Instituto Roslin, clonada a partir de una célula de una oveja adulta. Después vinieron gatos, vacas, caballos y perros.",
    "where": [
@@ -11766,6 +11836,13 @@
    "es": "Burros",
    "where": [
     "src/layers/breeds-data.ts:48"
+   ]
+  },
+  {
+   "en": "Donkeys and mules carried wine, grain and bread, also through the lanes too narrow for a cart.",
+   "es": "Burros y mulas llevaban vino, grano y pan, también por los callejones demasiado estrechos para un carro.",
+   "where": [
+    "src/city3d/beast-cards.ts:22"
    ]
   },
   {
@@ -11907,7 +11984,7 @@
    "en": "Drag to move · two fingers or right-drag to turn · pinch or scroll to zoom · tap a building to read about it",
    "es": "Arrastra para moverte · dos dedos o arrastre derecho para girar · pellizca o usa la rueda para acercar · toca un edificio para saber qué era",
    "where": [
-    "src/city3d/viewer.ts:1015"
+    "src/city3d/viewer.ts:1018"
    ]
   },
   {
@@ -13448,7 +13525,7 @@
    "en": "Excavated and recorded",
    "es": "Excavado y documentado",
    "where": [
-    "src/city3d/viewer.ts:263"
+    "src/city3d/viewer.ts:266"
    ]
   },
   {
@@ -14392,7 +14469,7 @@
    "en": "First light: warm bread, and the first shutters come down",
    "es": "Primera luz: pan caliente y las primeras tiendas que abren",
    "where": [
-    "src/city3d/viewer.ts:625"
+    "src/city3d/viewer.ts:628"
    ]
   },
   {
@@ -14500,6 +14577,13 @@
    "es": "Cinco barcos y unos 270 hombres zarparon de España para llegar a las islas de las Especias por el oeste, al mando de Fernando de Magallanes.",
    "where": [
     "src/learn/tours.ts:533"
+   ]
+  },
+  {
+   "en": "Five such animals were found in the stable of the bakery of the Chaste Lovers. Whether they carried its bread or turned its mills is still debated.",
+   "es": "En el establo de la panadería de los Amantes Castos se hallaron cinco animales así. Aún se discute si llevaban el pan o movían los molinos.",
+   "where": [
+    "src/city3d/beast-cards.ts:23"
    ]
   },
   {
@@ -14656,7 +14740,7 @@
    "en": "Fly",
    "es": "Volar",
    "where": [
-    "src/city3d/viewer.ts:272"
+    "src/city3d/viewer.ts:275"
    ]
   },
   {
@@ -16196,7 +16280,7 @@
    "en": "Go to a place",
    "es": "Ir a un lugar",
    "where": [
-    "src/city3d/viewer.ts:274"
+    "src/city3d/viewer.ts:277"
    ]
   },
   {
@@ -16226,7 +16310,7 @@
    "en": "Go to…",
    "es": "Ir a…",
    "where": [
-    "src/city3d/viewer.ts:408"
+    "src/city3d/viewer.ts:411"
    ]
   },
   {
@@ -17955,6 +18039,13 @@
    ]
   },
   {
+   "en": "How it was built is reconstructed: of the cart in the House of Menander only iron parts and a few pieces of the wood survived.",
+   "es": "Su forma está reconstruida: del carro de la Casa de Menandro solo quedaron las piezas de hierro y algunos trozos de madera.",
+   "where": [
+    "src/city3d/beast-cards.ts:12"
+   ]
+  },
+  {
    "en": "How much of each ecoregion is protected",
    "es": "Cuánto de cada ecorregión está protegido",
    "where": [
@@ -18022,7 +18113,7 @@
    "en": "How sure are we?",
    "es": "¿Qué tan seguros estamos?",
    "where": [
-    "src/city3d/viewer.ts:288"
+    "src/city3d/viewer.ts:291"
    ]
   },
   {
@@ -18500,14 +18591,14 @@
    "en": "Imagined",
    "es": "Imaginado",
    "where": [
-    "src/city3d/viewer.ts:263"
+    "src/city3d/viewer.ts:266"
    ]
   },
   {
    "en": "Imagined: in the part still buried, a fountain stands at the crossings, spaced as they are in the excavated part.",
    "es": "Imaginada: en la parte todavía enterrada hay una fuente en los cruces, separadas como en la parte excavada.",
    "where": [
-    "src/city3d/viewer.ts:1190"
+    "src/city3d/viewer.ts:1196"
    ]
   },
   {
@@ -18620,6 +18711,13 @@
    "es": "En 1845 Sir John Franklin entró en el Ártico canadiense con el HMS Erebus y el HMS Terror para encontrar el paso del Noroeste. Los dos barcos quedaron atrapados en el hielo y fueron abandonados en 1848, y murieron los 129 hombres. Durante más de 160 años las búsquedas fracasaron, pero la historia oral inuit había conservado detalles de dónde se vieron los barcos por última vez. Guiada en parte por ese conocimiento, Parks Canada encontró el Erebus en 2014 a solo 11 m de profundidad, y el Terror dos años después.",
    "where": [
     "src/learn/tours.ts:77"
+   ]
+  },
+  {
+   "en": "In 1874 one was found in the House of Vesonius Primus. It had died at the entrance, on its chain; the plaster cast shows its collar with two bronze rings.",
+   "es": "En 1874 se halló uno en la Casa de Vesonio Primo. Había muerto a la entrada, encadenado; el vaciado de yeso muestra su collar con dos anillas de bronce.",
+   "where": [
+    "src/city3d/beast-cards.ts:41"
    ]
   },
   {
@@ -20321,15 +20419,15 @@
    "en": "Its outline is from the excavations, as OpenStreetMap maps them; its walls, roofs and columns are drawn in simple forms.",
    "es": "Su contorno viene de las excavaciones, tal como las recoge OpenStreetMap; sus muros, tejados y columnas están dibujados en formas simples.",
    "where": [
-    "src/city3d/viewer.ts:1194"
+    "src/city3d/viewer.ts:1200"
    ]
   },
   {
    "en": "Its outline is from the excavations, as OpenStreetMap maps them; the rooms, roofs and upper floors are reconstructed.",
    "es": "Su contorno viene de las excavaciones, tal como las recoge OpenStreetMap; las habitaciones, los tejados y los pisos altos están reconstruidos.",
    "where": [
-    "src/city3d/viewer.ts:1118",
-    "src/city3d/viewer.ts:1195"
+    "src/city3d/viewer.ts:1124",
+    "src/city3d/viewer.ts:1201"
    ]
   },
   {
@@ -21498,7 +21596,7 @@
    "en": "Late: the last customers go home",
    "es": "Tarde: los últimos clientes vuelven a casa",
    "where": [
-    "src/city3d/viewer.ts:633"
+    "src/city3d/viewer.ts:636"
    ]
   },
   {
@@ -22086,7 +22184,7 @@
    "en": "Like other buildings of the time",
    "es": "Como otros edificios de la época",
    "where": [
-    "src/city3d/viewer.ts:263"
+    "src/city3d/viewer.ts:266"
    ]
   },
   {
@@ -22498,7 +22596,7 @@
    "en": "Loading the town…",
    "es": "Cargando la ciudad…",
    "where": [
-    "src/city3d/viewer.ts:255"
+    "src/city3d/viewer.ts:258"
    ]
   },
   {
@@ -23477,6 +23575,13 @@
    "es": "Muchos naufragios famosos están mucho más hondo de lo que puede llegar un buzo. El Titanic se hundió el 15 de abril de 1912 con más de 1 500 personas y quedó a unos 3 800 m, en total oscuridad. El 1 de septiembre de 1985 Robert Ballard y Jean-Louis Michel remolcaron sobre el fondo un trineo con cámaras llamado Argo y lo encontraron, partido en dos. Su trabajo abrió una nueva era de exploración del mar profundo con cámaras y robots.",
    "where": [
     "src/learn/tours.ts:78"
+   ]
+  },
+  {
+   "en": "Many of the stones still stand in the bakeries. In one, dug in 2023, the ring the animals walked is cut into the basalt floor.",
+   "es": "Muchas de las piedras siguen en pie en las panaderías. En una, excavada en 2023, el círculo que recorrían los animales está tallado en el suelo de basalto.",
+   "where": [
+    "src/city3d/beast-cards.ts:29"
    ]
   },
   {
@@ -25166,7 +25271,7 @@
    "en": "Move the line between AD 79 and today",
    "es": "Mueve la línea entre el 79 d. C. y hoy",
    "where": [
-    "src/city3d/viewer.ts:267"
+    "src/city3d/viewer.ts:270"
    ]
   },
   {
@@ -26480,7 +26585,7 @@
    "en": "Night: only the bakers are at work",
    "es": "Noche: solo trabajan los panaderos",
    "where": [
-    "src/city3d/viewer.ts:624"
+    "src/city3d/viewer.ts:627"
    ]
   },
   {
@@ -29616,8 +29721,8 @@
    "en": "Part of: {0}",
    "es": "Parte de: {0}",
    "where": [
-    "src/city3d/viewer.ts:1115",
-    "src/city3d/viewer.ts:1164"
+    "src/city3d/viewer.ts:1121",
+    "src/city3d/viewer.ts:1170"
    ]
   },
   {
@@ -31026,7 +31131,7 @@
    "en": "Pompeii",
    "es": "Pompeya",
    "where": [
-    "src/city3d/cities.ts:39"
+    "src/city3d/cities.ts:45"
    ]
   },
   {
@@ -31229,7 +31334,7 @@
    "en": "Preview",
    "es": "Avance",
    "where": [
-    "src/city3d/viewer.ts:291"
+    "src/city3d/viewer.ts:294"
    ]
   },
   {
@@ -36608,6 +36713,13 @@
    ]
   },
   {
+   "en": "Strays lived among the ruins until a few years ago; the last of them, Argo, died in January 2024.",
+   "es": "Hasta hace pocos años vivían perros callejeros entre las ruinas; el último, Argo, murió en enero de 2024.",
+   "where": [
+    "src/city3d/beast-cards.ts:35"
+   ]
+  },
+  {
    "en": "Streak",
    "es": "Racha",
    "where": [
@@ -36934,7 +37046,7 @@
    "en": "Survives today",
    "es": "Se conserva hoy",
    "where": [
-    "src/city3d/viewer.ts:263"
+    "src/city3d/viewer.ts:266"
    ]
   },
   {
@@ -37514,7 +37626,7 @@
    "en": "Tap the ground to walk there · drag to look around · tap a building to read about it",
    "es": "Toca el suelo para caminar hasta allí · arrastra para mirar alrededor · toca un edificio para saber qué era",
    "where": [
-    "src/city3d/viewer.ts:1014"
+    "src/city3d/viewer.ts:1017"
    ]
   },
   {
@@ -38085,7 +38197,7 @@
    "en": "The 3D view could not be loaded; check the connection and try again.",
    "es": "No se pudo cargar la vista 3D; revisa la conexión y vuelve a intentarlo.",
    "where": [
-    "src/city3d/cities.ts:102"
+    "src/city3d/cities.ts:117"
    ]
   },
   {
@@ -40312,7 +40424,7 @@
    "en": "The busiest hours: shopping, work, and talk in the forum",
    "es": "Las horas de más movimiento: compras, trabajo y charla en el foro",
    "where": [
-    "src/city3d/viewer.ts:627"
+    "src/city3d/viewer.ts:630"
    ]
   },
   {
@@ -41255,7 +41367,7 @@
    "en": "The garden is from the excavations, as OpenStreetMap maps it; the rooms round it are laid out by rule.",
    "es": "El jardín viene de las excavaciones, tal como lo recoge OpenStreetMap; las salas de alrededor están dispuestas según la regla.",
    "where": [
-    "src/city3d/viewer.ts:1166"
+    "src/city3d/viewer.ts:1172"
    ]
   },
   {
@@ -42210,6 +42322,13 @@
    ]
   },
   {
+   "en": "The painting can no longer be made out; drawings from the 1820s show what it was.",
+   "es": "La pintura ya no se distingue; unos dibujos de la década de 1820 muestran cómo era.",
+   "where": [
+    "src/city3d/beast-cards.ts:17"
+   ]
+  },
+  {
    "en": "The palace dogs of China’s emperors had been bred for centuries, out of foreigners’ reach. When British and French troops looted the Summer Palace, officers took five; one, Looty, was given to Queen Victoria.",
    "es": "Los perros de palacio de los emperadores chinos se habían criado durante siglos lejos de los extranjeros. Cuando las tropas británicas y francesas saquearon el Palacio de Verano, unos oficiales se llevaron cinco; una, Looty, fue regalada a la reina Victoria.",
    "where": [
@@ -42402,7 +42521,14 @@
    "en": "The rooms are laid out the way Roman houses usually were: the atrium behind the street door, bedrooms round it, the tablinum facing the door, a garden behind. Where they were in this house exactly is reconstructed.",
    "es": "Las salas están dispuestas como solían estarlo las casas romanas: el atrio tras la puerta de la calle, los dormitorios alrededor, el tablinum frente a la puerta y un jardín detrás. Dónde estaban exactamente en esta casa está reconstruido.",
    "where": [
-    "src/city3d/viewer.ts:1167"
+    "src/city3d/viewer.ts:1173"
+   ]
+  },
+  {
+   "en": "The ruts are still there, most of them 1.2 to 1.5 m apart.",
+   "es": "Las rodadas siguen ahí, casi todas separadas entre 1,2 y 1,5 m.",
+   "where": [
+    "src/city3d/beast-cards.ts:11"
    ]
   },
   {
@@ -42628,7 +42754,7 @@
    "en": "The shops open; people call on their patrons",
    "es": "Abren las tiendas; la gente visita a sus patronos",
    "where": [
-    "src/city3d/viewer.ts:626"
+    "src/city3d/viewer.ts:629"
    ]
   },
   {
@@ -42649,7 +42775,7 @@
    "en": "The shutters go up; people head home",
    "es": "Cierran las tiendas; la gente vuelve a casa",
    "where": [
-    "src/city3d/viewer.ts:631"
+    "src/city3d/viewer.ts:634"
    ]
   },
   {
@@ -42663,14 +42789,14 @@
    "en": "The site is closed: nobody about",
    "es": "El sitio está cerrado: no hay nadie",
    "where": [
-    "src/city3d/viewer.ts:623"
+    "src/city3d/viewer.ts:626"
    ]
   },
   {
    "en": "The site is open to visitors, from 9:00 to 17:00",
    "es": "El sitio está abierto a las visitas, de 9:00 a 17:00",
    "where": [
-    "src/city3d/viewer.ts:623"
+    "src/city3d/viewer.ts:626"
    ]
   },
   {
@@ -42997,7 +43123,7 @@
    "en": "The town could not be loaded; check the connection and try again.",
    "es": "No se pudo cargar la ciudad; revisa la conexión y vuelve a intentarlo.",
    "where": [
-    "src/city3d/viewer.ts:340"
+    "src/city3d/viewer.ts:343"
    ]
   },
   {
@@ -43159,7 +43285,7 @@
    "en": "The wall’s line is from OpenStreetMap; its height, towers and battlements follow what survives of it.",
    "es": "El trazado de la muralla viene de OpenStreetMap; su altura, sus torres y sus almenas siguen lo que se conserva de ella.",
    "where": [
-    "src/city3d/viewer.ts:1192"
+    "src/city3d/viewer.ts:1198"
    ]
   },
   {
@@ -43216,7 +43342,7 @@
    "en": "The whole town inside its walls, and the crossroads of Via dell’Abbondanza and Via Stabiana in detail",
    "es": "Toda la ciudad dentro de sus murallas, y el cruce de la Via dell’Abbondanza y la Via Stabiana en detalle",
    "where": [
-    "src/city3d/cities.ts:40"
+    "src/city3d/cities.ts:46"
    ]
   },
   {
@@ -43238,6 +43364,20 @@
    "es": "El mundo entero en un maratón, sin un error",
    "where": [
     "src/learn/progress.ts:189"
+   ]
+  },
+  {
+   "en": "The wine cart",
+   "es": "El carro del vino",
+   "where": [
+    "src/city3d/beast-cards.ts:15"
+   ]
+  },
+  {
+   "en": "The wooden frame is reconstructed; only the stones survived.",
+   "es": "El armazón de madera está reconstruido; solo se conservaron las piedras.",
+   "where": [
+    "src/city3d/beast-cards.ts:30"
    ]
   },
   {
@@ -43685,7 +43825,7 @@
    "en": "This device cannot draw 3D (WebGL 2 is needed).",
    "es": "Este dispositivo no puede dibujar en 3D (hace falta WebGL 2).",
    "where": [
-    "src/city3d/viewer.ts:325",
+    "src/city3d/viewer.ts:328",
     "src/ui/terrain3d.ts:178"
    ]
   },
@@ -44292,7 +44432,7 @@
    "en": "Time of day",
    "es": "Hora del día",
    "where": [
-    "src/city3d/viewer.ts:285"
+    "src/city3d/viewer.ts:288"
    ]
   },
   {
@@ -44513,9 +44653,9 @@
    "where": [
     "src/app/i18n.ts:276",
     "src/app/i18n.ts:344",
-    "src/city3d/viewer.ts:266",
-    "src/city3d/viewer.ts:271",
-    "src/city3d/viewer.ts:1130"
+    "src/city3d/viewer.ts:269",
+    "src/city3d/viewer.ts:274",
+    "src/city3d/viewer.ts:1136"
    ]
   },
   {
@@ -44914,7 +45054,7 @@
    "en": "Towards noon: a bite to eat, then a rest indoors",
    "es": "Hacia el mediodía: algo de comer y un descanso en casa",
    "where": [
-    "src/city3d/viewer.ts:628"
+    "src/city3d/viewer.ts:631"
    ]
   },
   {
@@ -46608,14 +46748,14 @@
    "en": "Walk",
    "es": "Caminar",
    "where": [
-    "src/city3d/viewer.ts:272"
+    "src/city3d/viewer.ts:275"
    ]
   },
   {
    "en": "Walk through {0}",
    "es": "Recorrer {0}",
    "where": [
-    "src/city3d/cities.ts:84"
+    "src/city3d/cities.ts:99"
    ]
   },
   {
@@ -47819,8 +47959,8 @@
    "en": "Where exactly its walls and rooms were is reconstructed from other buildings of the time.",
    "es": "Dónde estaban exactamente sus paredes y habitaciones está reconstruido a partir de otros edificios de la época.",
    "where": [
-    "src/city3d/viewer.ts:1119",
-    "src/city3d/viewer.ts:1196"
+    "src/city3d/viewer.ts:1125",
+    "src/city3d/viewer.ts:1202"
    ]
   },
   {
@@ -48054,7 +48194,7 @@
    "en": "Where it stands is from OpenStreetMap; its form follows the town’s other fountains.",
    "es": "Dónde está viene de OpenStreetMap; su forma sigue la de las demás fuentes de la ciudad.",
    "where": [
-    "src/city3d/viewer.ts:1190"
+    "src/city3d/viewer.ts:1196"
    ]
   },
   {
@@ -49856,7 +49996,7 @@
    "en": "Work is over: the baths fill, and children play",
    "es": "Termina el trabajo: se llenan las termas y juegan los niños",
    "where": [
-    "src/city3d/viewer.ts:629"
+    "src/city3d/viewer.ts:632"
    ]
   },
   {
@@ -50781,7 +50921,7 @@
    "en": "a day in October, AD 79",
    "es": "un día de octubre del 79 d. C.",
    "where": [
-    "src/city3d/cities.ts:47"
+    "src/city3d/cities.ts:53"
    ]
   },
   {
@@ -55026,9 +55166,9 @@
    "en": "{0} in 3D",
    "es": "{0} en 3D",
    "where": [
-    "src/city3d/cities.ts:84",
-    "src/city3d/cities.ts:87",
-    "src/city3d/viewer.ts:289"
+    "src/city3d/cities.ts:99",
+    "src/city3d/cities.ts:102",
+    "src/city3d/viewer.ts:292"
    ]
   },
   {
@@ -55965,7 +56105,7 @@
    "en": "{0} today",
    "es": "{0} hoy",
    "where": [
-    "src/city3d/viewer.ts:705"
+    "src/city3d/viewer.ts:708"
    ]
   },
   {
@@ -56130,21 +56270,21 @@
    "en": "{0} · Roman hour {1} of 12",
    "es": "{0} · hora romana {1} de 12",
    "where": [
-    "src/city3d/viewer.ts:612"
+    "src/city3d/viewer.ts:615"
    ]
   },
   {
    "en": "{0} · after sunset",
    "es": "{0} · después de la puesta del sol",
    "where": [
-    "src/city3d/viewer.ts:613"
+    "src/city3d/viewer.ts:616"
    ]
   },
   {
    "en": "{0} · before sunrise",
    "es": "{0} · antes de la salida del sol",
    "where": [
-    "src/city3d/viewer.ts:613"
+    "src/city3d/viewer.ts:616"
    ]
   },
   {
@@ -56229,7 +56369,7 @@
    "en": "{0}, {1} and today",
    "es": "{0}, {1} y hoy",
    "where": [
-    "src/city3d/viewer.ts:705"
+    "src/city3d/viewer.ts:708"
    ]
   },
   {
@@ -56250,8 +56390,8 @@
    "en": "{0}:",
    "es": "{0}:",
    "where": [
-    "src/city3d/viewer.ts:1129",
-    "src/city3d/viewer.ts:1130"
+    "src/city3d/viewer.ts:1135",
+    "src/city3d/viewer.ts:1136"
    ]
   },
   {

@@ -471,3 +471,10 @@ export function pack(M, noUV = new Set()) {
   for (const c of chunks) { buf.set(c, o); o += c.byteLength; }
   return { buf, index };
 }
+
+/** A Pompeian mill as (radius, height), for `lathe`: the lower stone, a cone on a round base with a ledge for the flour; and
+ * the hollow upper one that turns on it, from 0.6 m up (beasts.py has the same, with its frame). */
+export const MILL = {
+  lower: [[0.62, 0], [0.62, 0.5], [0.6, 0.52], [0.47, 0.52], [0.44, 0.58], [0.2, 1.1], [0.001, 1.2]],
+  upper: [[0.43, 0], [0.43, 0.02], [0.405, 0.1], [0.285, 0.345], [0.262, 0.42], [0.285, 0.495], [0.405, 0.74], [0.43, 0.82], [0.385, 0.82], [0.33, 0.72], [0.19, 0.46], [0.001, 0.43]],
+};

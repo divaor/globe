@@ -26,6 +26,12 @@ export interface City3DDef {
   squares?: { from: [number, number]; to: [number, number]; half: number; ways?: [number, number][][]; school?: [number, number] }[];
   /** The public baths that were open: their street doors, and how many of ten bathers went to each. */
   baths?: { at: [number, number]; share: number }[];
+  /** The roads (Phase 3, step 3): streets no wheels went into, by name; streets open to them on one side of a point only
+   * (x, y, and the way that stays open); streets kept clear of beasts too; the gates carts came in by from the country,
+   * and the one on the harbour side. */
+  roads?: { closed: string[]; ends: Record<string, [number, number, number, number]>; quiet: string[]; country: [number, number][]; harbour: [number, number] };
+  /** A cart standing unyoked before a tavern, its mules beside it: where its axle is, and which way it points. */
+  tavern?: { at: [number, number]; to: [number, number] };
   /** The day the Sun is worked out for: year (AD), month, day of the proleptic Gregorian calendar. */
   day: [number, number, number];
   /** That day in words. */
@@ -53,6 +59,15 @@ export const CITIES_3D: City3DDef[] = [{
   }],
   // The Forum Baths, by the men's door, and the Stabian Baths, partly under repair since the earthquake.
   baths: [{ at: [-352.4, 31.1], share: 7 }, { at: [-34.08, -18.72], share: 3 }],
+  // The forum was closed to carts, and so was Via dell'Abbondanza up to it from the crossroads, where it lies 0.4 m higher
+  // than Via Stabiana; the steep Marina Gate was for people and beasts.
+  roads: {
+    closed: ['Via del Foro', 'Via Marina', 'Via dei Teatri', 'Via di Mercurio'], quiet: ['Via del Foro', 'Via Marina'],
+    ends: { "Via dell'Abbondanza": [0, 0, 1, 0.53] },
+    country: [[-335.91, 376.7], [225.21, 415.4], [-586.96, 206.15], [530.56, 315.1], [449.11, -46.4]], harbour: [155.73, -176.67],
+  },
+  // By the tavern on Via di Mercurio whose painting shows wine being brought by cart, the mules resting unyoked.
+  tavern: { at: [-371.9, 175.8], to: [-374.1, 180.3] },
   stands: {
     crossroads: { at: [2.5, -6], look: [-6, 15] }, // up Via Stabiana, to Vesuvius
     ow395802069: { at: [-268, -82], look: [-303, 0] }, // the forum, before the Temple of Jupiter
