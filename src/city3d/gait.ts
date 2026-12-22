@@ -22,6 +22,9 @@ export const CLIPS = {
   listen: { rows: 16, seconds: 8 },
   counter: { rows: 24, seconds: 4 },
   photo: { rows: 16, seconds: 6 },
+  run: { rows: 32, seconds: 1 },
+  nuts: { rows: 32, seconds: 5 },
+  ball: { rows: 48, seconds: 4.8 },
 } as const;
 export type Clip = keyof typeof CLIPS;
 const NAMES = Object.keys(CLIPS) as Clip[];
@@ -53,13 +56,16 @@ const KNEE = curve([[0, 4], [0.14, 15], [0.38, 5], [0.5, 10], [0.62, 38], [0.73,
 const ANKLE = curve([[0, 1], [0.07, -5], [0.2, 3], [0.44, 9], [0.55, 2], [0.63, -16], [0.74, -4], [0.86, 2], [1, 1]]);
 const TOES = curve([[0, 0], [0.36, 0], [0.5, 14], [0.6, 26], [0.7, 4], [0.85, 0], [1, 0]]);
 
+const RUN_HIP = curve([[0, 38], [0.12, 26], [0.3, -4], [0.42, -20], [0.55, -4], [0.7, 32], [0.84, 52], [0.94, 46], [1, 38]]);
+const RUN_KNEE = curve([[0, 16], [0.12, 34], [0.3, 18], [0.42, 22], [0.55, 70], [0.68, 104], [0.82, 76], [0.94, 24], [1, 16]]);
+
 /** How someone carries themselves: how far they step and swing their arms, how bent they walk. */
 export interface Manner { stride: number; arms: number; stoop: number }
 
 type Pose = Partial<Record<string, THREE.Quaternion>>;
 /** A pose at a moment (`p`, 0 to 1): turns from the bone before, but for the thighs and upper arms, whose are from
  * upright, so that the hips and the shoulders can turn without them; and how far the hips move aside. */
-interface Moment { turn: Pose; free: Pose; aside: number }
+interface Moment { turn: Pose; free: Pose; aside: number; /** off the ground, for a moment of a run (m) */ up?: number }
 
 function walk(p: number, m: Manner): Moment {
   const turn: Pose = {}, free: Pose = {}, w = p * TAU;
@@ -81,6 +87,27 @@ function walk(p: number, m: Manner): Moment {
   turn.neck_01 = q(1 + m.stoop * 0.6, -3 * Math.cos(w) * m.stride, 0);
   turn.head = q(2 + m.stoop * 0.7, -3 * Math.cos(w) * m.stride, 0.7 * Math.sin(w));
   return { turn, free, aside: 0.016 * Math.sin(w) };
+}
+
+/** A child's run: a higher knee, a longer stride, a moment in the air between two steps, arms bent and pumping. */
+function run(p: number, m: Manner): Moment {
+  const turn: Pose = {}, free: Pose = {}, w = p * TAU;
+  for (const [s, o, sx] of [['l', 0, 1], ['r', 0.5, -1]] as const) {
+    free[`thigh_${s}`] = q(RUN_HIP(p + o), 0, -1.5 * Math.sin(w));
+    turn[`calf_${s}`] = q(-RUN_KNEE(p + o));
+    turn[`foot_${s}`] = q(ANKLE(p + o) * 1.3 - 4);
+    turn[`ball_${s}`] = q(TOES(p + o));
+    const swing = -Math.cos((p + o) * TAU + 0.2) * m.arms;
+    free[`upperarm_${s}`] = q(-6 + 34 * swing, 0, -7 * sx);
+    turn[`lowerarm_${s}`] = q(72 + 16 * swing, -14 * sx, 0);
+  }
+  turn.pelvis = q(-6, -8 * Math.cos(w), 3 * Math.sin(w));
+  turn.spine_01 = q(-3, 4 * Math.cos(w), -1.5 * Math.sin(w));
+  turn.spine_02 = q(-3, 7 * Math.cos(w), -1.5 * Math.sin(w));
+  turn.spine_03 = q(-1, 5 * Math.cos(w), 0);
+  turn.neck_01 = q(4, -4 * Math.cos(w), 0);
+  turn.head = q(5, -4 * Math.cos(w), 0);
+  return { turn, free, aside: 0.01 * Math.sin(w), up: 0.045 * Math.max(0, Math.sin(w * 2 + 2.6)) };
 }
 
 /** Standing on one leg more than the other (`on`: +1 the left), breathing, shifting a little. */
@@ -108,6 +135,35 @@ const bump = (p: number, at: number, wide: number) => { const d = Math.abs(((p -
 
 const POSES: Record<Clip, (p: number, m: Manner) => Moment> = {
   walk,
+  run,
+  // Down on their heels over a game of nuts: reaching out for a throw, then back, a hand on the knee.
+  nuts: (p) => {
+    const turn: Pose = {}, free: Pose = {}, s = Math.sin(p * TAU), throws = bump(p, 0.22, 0.13), back = bump(p, 0.1, 0.09);
+    turn.pelvis = q(-14 + 1.5 * s, 0, 0);
+    turn.spine_01 = q(-12 - 5 * throws); turn.spine_02 = q(-12 - 5 * throws, 4 * throws); turn.spine_03 = q(-7, 6 * throws);
+    turn.neck_01 = q(6); turn.head = q(2 - 8 * throws, 10 * Math.sin(p * TAU + 2), 0);
+    for (const [a, sx] of [['l', 1], ['r', -1]] as const) {
+      free[`thigh_${a}`] = q(103 + sx * 5, 0, sx * 14);
+      turn[`calf_${a}`] = q(-137 - sx * 3);
+      turn[`foot_${a}`] = q(34, sx * 10); turn[`ball_${a}`] = q(22);
+      free[`upperarm_${a}`] = q(48, 0, sx * 6); turn[`lowerarm_${a}`] = q(48, -30 * sx, 0);
+    }
+    free.upperarm_r = q(46 + 30 * throws - 22 * back, 0, -4); turn.lowerarm_r = q(52 - 34 * throws + 30 * back, 14, 0); turn.hand_r = q(20 * throws - 25 * back);
+    return { turn, free, aside: 0 };
+  },
+  // The ball game for three (trigon): thrown at the start of the round, caught just before its end.
+  ball: (p, m) => {
+    const o = standing(p, m, 1, 1.5), wind = bump(p, 0.965, 0.05), out = bump(p, 0.03, 0.07), ready = bump(p, 0.83, 0.2), take = bump(p, 0.9, 0.06);
+    const hop = 0.5 + 0.5 * Math.sin(p * TAU * 4);
+    for (const [a, sx] of [['l', 1], ['r', -1]] as const) {
+      o.free[`thigh_${a}`] = q(12 + 7 * hop + sx * 5 * out, 0, sx * 5); o.turn[`calf_${a}`] = q(-24 - 13 * hop); o.turn[`foot_${a}`] = q(12 + 6 * hop, sx * 6);
+      o.free[`upperarm_${a}`] = q(18 + 34 * ready + 8 * take, 0, -5 * sx); o.turn[`lowerarm_${a}`] = q(38 + 30 * ready + 14 * take, -18 * sx, 0);
+    }
+    o.free.upperarm_r = q(18 + 34 * ready - 78 * wind + 62 * out, 0, 4); o.turn.lowerarm_r = q(38 + 30 * ready + 26 * wind - 14 * out, 12, 0);
+    o.turn.spine_02 = q(-5 + 4 * wind - 9 * out, -14 * wind + 12 * out); o.turn.spine_03 = q(-4, -10 * wind + 9 * out);
+    o.turn.head = q(2 + 5 * ready, 16 * Math.sin(p * TAU + 0.9), 0);
+    return o;
+  },
   stand: (p, m) => {
     const o = standing(p, m, 1);
     o.turn.head = q(m.stoop * 0.7 - 2, 14 * Math.sin(p * TAU) + 5 * Math.sin(p * TAU * 2 + 1), 1.5 * Math.sin(p * TAU));
@@ -195,11 +251,12 @@ const IDX = Object.fromEntries(BONES.map((b, i) => [b, i]));
 /** The soles: under the heel, under the ball of the foot and at the toes' end, from their bones (metres for a grown person). */
 const SOLES: [string, number, number][] = [['foot', 0, -0.055], ['ball', 1, 0], ['ball', 1, 0.055]];
 
-/** Everyone's movements, as a picture of half-precision numbers; and how far each goes in one whole walk (both feet). */
-export function bake(people: { joints: number[][]; manner: Manner }[]): { map: THREE.DataTexture; stride: number[] } {
+/** Everyone's movements, as a picture of half-precision numbers; and how far each goes in one whole walk (both feet), and
+ * in one whole run. */
+export function bake(people: { joints: number[][]; manner: Manner }[]): { map: THREE.DataTexture; stride: number[]; bound: number[] } {
   const N = BONES.length, w = N * 3 * people.length, data = new Uint16Array(w * ROWS * 4), half = THREE.DataUtils.toHalfFloat;
   const R = BONES.map(() => new THREE.Quaternion()), at = BONES.map(() => new THREE.Vector3()), v = new THREE.Vector3(), M = new THREE.Matrix4();
-  const stride: number[] = [];
+  const stride: number[] = [], bound: number[] = [];
   people.forEach(({ joints, manner }, k) => {
     /** How high the lowest sole is with the hips where they stand in the file. */
     const lowest = () => {
@@ -216,12 +273,13 @@ export function bake(people: { joints: number[][]; manner: Manner }[]): { map: T
       for (let r = 0; r <= rows; r++) {
         const o = POSES[clip]((r % rows) / rows, manner);
         bones(joints, o, R, at, joints[0][1]);
-        const y = joints[0][1] - lowest() + 0.004;
+        const y = joints[0][1] - lowest() + 0.004 + (o.up ?? 0);
         bones(joints, o, R, at, y);
-        if (clip === 'walk') {
-          // How far the foot on the ground goes back between its heel's touch and the other's: half of a whole walk.
+        if (clip === 'walk' || clip === 'run') {
+          // How far the foot on the ground goes back between its heel's touch and the other's: half of a whole walk; in a
+          // run, whose feet leave the ground, some way further.
           if (r === 0) first = at[IDX.foot_l].z;
-          if (r === rows / 2) stride[k] = 2 * (first - at[IDX.foot_l].z) * 1.04;
+          if (r === rows / 2) (clip === 'walk' ? stride : bound)[k] = 2 * (first - at[IDX.foot_l].z) * (clip === 'walk' ? 1.04 : 1.35);
         }
         const row = (START[clip] + r) * w * 4 + k * N * 3 * 4;
         for (let i = 0; i < N; i++) {
@@ -241,5 +299,5 @@ export function bake(people: { joints: number[][]; manner: Manner }[]): { map: T
   map.generateMipmaps = false;
   map.colorSpace = THREE.NoColorSpace;
   map.needsUpdate = true;
-  return { map, stride };
+  return { map, stride, bound };
 }

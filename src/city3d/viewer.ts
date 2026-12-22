@@ -22,22 +22,29 @@ import { Plants } from './plants';
 import { fieldsMap, scenery } from './scenery';
 import { Clouds } from './clouds';
 import { TownLight, type Time, type VertexLight } from './townlight';
+import type { Day } from './day';
 import type { Folk } from './folk';
 import { WalkMap, type Spot } from './walkmap';
+import { Shutters } from './shops';
+import { Night } from './night';
 import type { City3DDef } from './cities';
 
 type Lang5 = 'en' | 'es' | 'pt' | 'fr' | 'de';
 export type T5 = Record<Lang5, string>;
 export type XY = [number, number];
 export interface Place { id: string; kind: string; name: T5; own?: string; addr?: string; q?: string; text?: T5; today?: T5; at: XY; poly?: XY[][] }
-export interface Shop { at: XY; face: number; kind: string; w: number }
+/** A shop: where one stands before it, which way is in, how wide it opens; how high, how far in its boards stood, and when
+ * it opens and closes (Phase 3, step 2). */
+export interface Shop { at: XY; face: number; kind: string; w: number; h?: number; in?: number; hours?: [number, number] }
+/** A street door that stays shut: where one steps out, and which way is in. */
+export type Door = [number, number, number];
 interface MeshIdx { mat: string; layer: 'then' | 'now' | 'both'; /** The tile's middle (v0.83.0). */ o?: XY; n: number; ni: number; pos: number; nrm: number; uv?: number; ext: number; idx: number }
 export interface Plan {
   origin: XY; angle: number; half: number; floor: number;
   streets: { name: string; cls: string; c: number; f: number; lines: XY[][] }[];
   crossings: { a: XY; b: XY }[];
   places: Place[]; kinds: Record<string, { name: T5; text: T5; today: T5 }>;
-  shops: Shop[]; gardens: { kind: string; rings: XY[][] }[]; blocks: XY[][];
+  shops: Shop[]; doors?: Door[]; gardens: { kind: string; rings: XY[][] }[]; blocks: XY[][];
   meshes: MeshIdx[]; bin: string;
 }
 /** The whole town (v0.83.0): every block, the town wall, the landmarks, from the air; the crossroads apart. */
@@ -53,6 +60,7 @@ export interface Town {
   spots: { id: string; name: T5; at: XY; dist: number }[];
   /** The dug-out part of the town (outer rings). */
   dug: XY[][];
+  shops?: Shop[]; doors?: Door[];
   meshes: MeshIdx[]; bin: string;
   /** The insides of the houses to walk into (v0.85.0): a file of their own, loaded once the town is on the screen. */
   inside?: { meshes: MeshIdx[]; bin: string };
@@ -77,6 +85,8 @@ export const t5 = (t: T5 | undefined) => (t ? t[lang() as Lang5] ?? t.en : '');
 const EYE = 1.6;
 /** How far away the small things are still drawn (m), Look 4: a pot a metre high is some two pixels there. */
 const SEEN_TO: Record<string, number> = { amphora: 380, counter: 380, oven: 380, mill: 380, jar: 260, notice: 260, basket: 220, produce: 220, bronze: 220, cloth: 320 };
+/** What stands out before the shops only while they are open. */
+const GOODS = new Set(['basket', 'produce']);
 /** The sky's share on the ground below which the eye starts to get used to the dark: less than any street has. */
 const DAYLIGHT = 0.17;
 
@@ -93,6 +103,13 @@ const VIEWS: Record<string, { cam: [number, number, number]; at: [number, number
 };
 /** The streets' air when no view sets it. */
 const AIR = 0.0012;
+
+/** The slider's hours: from the bakers' first fires to the last bar's closing (scripts/data/city3d/hours.mjs). */
+const FIRST_HOUR = 4, LAST_HOUR = 23.95;
+
+/** An oil lamp's light at a metre, in the Sun's units: far more than a lamp gives against the Sun, but the eye is used to the
+ * dark by then (look.ts, NIGHT). */
+const LAMP: [number, number, number] = [0.0125, 0.0068, 0.0027];
 
 /** Three's renderer draws the city (Look 1, docs/pompeii-3d-plan.md) on WebGPU where the device has it, else on
  * WebGL 2; ?r3d=gl2 in the address, or city3d.renderer = gl2 in localStorage, keeps it on WebGL 2, to check that. */
@@ -158,6 +175,8 @@ export class City3DView {
   private labelsEl: HTMLElement;
   private cardEl: HTMLElement;
   private clockEl: HTMLElement;
+  /** What the town is doing at this hour. */
+  private doingEl: HTMLElement;
   private sunIconEl: HTMLElement;
   private hintEl: HTMLElement;
   private splitEl: HTMLElement;
@@ -193,7 +212,7 @@ export class City3DView {
   private timeEl!: HTMLInputElement;
   /** The town's light worked out ahead of time: the sky's on every point, the Sun's bounced light. */
   townLight: TownLight | null = null;
-  private sun: SunDay;
+  readonly sun: SunDay;
   private meshes: THREE.Mesh[] = [];
   private ground: THREE.Mesh[] = [];
   private labels: { el: HTMLElement; at: THREE.Vector3; far: number; epoch?: 'then' | 'now' }[] = [];
@@ -237,6 +256,7 @@ export class City3DView {
     this.labelsEl = h('div', { class: 'c3d-labels' });
     this.cardEl = h('div', { class: 'c3d-card glass', hidden: true });
     this.clockEl = h('span', { class: 'c3d-clock' });
+    this.doingEl = h('span', { class: 'c3d-doing muted small' });
     this.sunIconEl = h('span', { 'aria-hidden': 'true' }, '☀️');
     this.hintEl = h('div', { class: 'muted small c3d-hint' });
     this.legendEl = h('div', { class: 'c3d-legend', hidden: true },
@@ -262,7 +282,7 @@ export class City3DView {
     });
     this.outEl = h('button', { type: 'button', class: 'c3d-out', hidden: true }, icon(DoorOpen, 16), L('Back to the street', 'Volver a la calle')) as HTMLButtonElement;
     this.outEl.addEventListener('click', () => this.walkOut());
-    const time = h('input', { type: 'range', class: 'c3d-slider', min: String(Math.floor((this.sun.rise - 0.25) * 4) / 4), max: String(Math.ceil((this.sun.set + 0.25) * 4) / 4), step: '0.05', value: String(this.info.hour), 'aria-label': L('Time of day', 'Hora del día') }) as HTMLInputElement;
+    const time = h('input', { type: 'range', class: 'c3d-slider', min: String(FIRST_HOUR), max: String(LAST_HOUR), step: '0.05', value: String(this.info.hour), 'aria-label': L('Time of day', 'Hora del día') }) as HTMLInputElement;
     time.addEventListener('input', () => { this.info.hour = Number(time.value); this.placeSun(); });
     this.timeEl = time;
     const sure = toggle(false, (v) => { this.info.sure = v; setSure(v); this.legendEl.hidden = !v; }, L('How sure are we?', '¿Qué tan seguros estamos?'));
@@ -275,7 +295,7 @@ export class City3DView {
       h('div', { class: 'c3d-foot glass' },
         // The time on its own line: its text changes length (no Roman hour after sunset), and beside the slider that
         // made the slider wider and narrower under the finger, so the time jumped back and forth near the end.
-        h('label', { class: 'c3d-time' }, h('span', { class: 'c3d-row' }, this.sunIconEl, this.clockEl), time),
+        h('label', { class: 'c3d-time' }, h('span', { class: 'c3d-row' }, this.sunIconEl, this.clockEl), this.doingEl, time),
         h('div', { class: 'c3d-row c3d-row2' }, sure), this.legendEl, this.status, this.hintEl));
     if (fpsShown()) this.el.append((this.fpsEl = h('div', { class: 'c3d-fps', 'aria-hidden': 'true' })));
     document.documentElement.classList.add('t3d-open', 'c3d-open');
@@ -425,11 +445,15 @@ export class City3DView {
     this.tierWatch?.quiet(performance.now(), 4000);
     this.info.state = 'ready';
     this.status.textContent = '';
+    this.night = new Night(light, this.clouds, this.sun, townLight, this.scene, THEN);
+    this.shutters = new Shutters([...plan.shops, ...(town?.shops ?? [])], plan.floor, this.scans, townLight, THEN);
+    this.scene.add(this.shutters.mesh);
     const people = await import('./people').catch(() => null);
     if (people && !this.closed) void people.addPeople(this);
     this.loop();
     if (town) void this.plant(land.land);
-    void townLight.today(this.info.hour);
+    void townLight.today(this.info.hour, light.sun <= 0);
+    this.placeSun();
     if (town?.inside && this.def.town) await this.loadInside(this.def.town, town.inside);
     if (town) await this.loadWalkMap(); // so that Walk stands where the camera is at once
     // Then, on computers, the scans at twice the size: a phone's screen would not show the difference.
@@ -439,13 +463,15 @@ export class City3DView {
 
   /** From the air the shops' small things, less than a pixel each, are left out, from the shadows too. */
   private thinned = new THREE.Vector3(NaN, 0, 0);
+  private goodsOut = true;
   private thin() {
-    const p = this.camera.position;
-    if (Math.hypot(p.x - this.thinned.x, p.y - this.thinned.y, p.z - this.thinned.z) < 8) return;
-    this.thinned.copy(p);
+    const p = this.camera.position, out = this.info.hour > 6.8 && this.info.hour < 16.7;
+    if (Math.hypot(p.x - this.thinned.x, p.y - this.thinned.y, p.z - this.thinned.z) < 8 && out === this.goodsOut) return;
+    this.thinned.copy(p); this.goodsOut = out;
     for (const m of this.meshes) {
       const to = SEEN_TO[m.userData.mat as string];
-      if (to) m.visible = p.distanceTo((m.userData.ball as THREE.Sphere).center) - (m.userData.ball as THREE.Sphere).radius < to;
+      // (The baskets before the shops are taken in for the night.)
+      if (to) m.visible = (out || !GOODS.has(m.userData.mat as string)) && p.distanceTo((m.userData.ball as THREE.Sphere).center) - (m.userData.ball as THREE.Sphere).radius < to;
     }
   }
 
@@ -555,6 +581,7 @@ export class City3DView {
 
   /** The Sun at the slider's hour: its direction, its colour (warmer when low), the sky's colours. */
   private placeSun() {
+    this.hourSet++; this.passed = 0;
     const { alt, az } = this.sun.at(this.info.hour);
     const a = THREE.MathUtils.degToRad(alt), z = THREE.MathUtils.degToRad(az);
     const dir = new THREE.Vector3(Math.sin(z) * Math.cos(a), Math.sin(a), -Math.cos(z) * Math.cos(a));
@@ -565,18 +592,45 @@ export class City3DView {
       const f = Math.max(0, Math.min(1, (alt - 2) / 30));
       this.sunLight.color.setRGB(1, 0.62 + 0.36 * f, 0.35 + 0.58 * f, THREE.LinearSRGBColorSpace);
       this.sunLight.intensity = this.light.sun;
-      this.townLight?.sun.value.copy(this.light.sunHaze.value);
-      this.townLight?.hour(this.info.hour);
+      // With the Sun well down, the lamps' light takes the place of its own thrown back by the town.
+      const night = this.light.sun <= 0, town = this.townLight;
+      if (town) {
+        if (night) town.sun.value.set(...LAMP).multiplyScalar(town.lampTimes * Math.max(0, Math.min(1, (-1.9 - alt) / 3)));
+        else town.sun.value.copy(this.light.sunHaze.value);
+        town.hour(this.info.hour, night);
+      }
+      this.night?.hour(this.info.hour, alt, dir);
       this.expose();
     }
     this.placeShadow(true);
+    this.showClock();
+  }
+  private showClock() {
     const mins = Math.round(this.info.hour * 60), hh = Math.floor(mins / 60), mm = mins % 60;
     const clock = `${hh}:${String(mm).padStart(2, '0')}`;
     const rh = this.sun.romanHour(this.info.hour);
     this.clockEl.textContent = rh ? L('{0} · Roman hour {1} of 12', '{0} · hora romana {1} de 12', clock, rh)
       : this.info.hour < this.sun.rise ? L('{0} · before sunrise', '{0} · antes de la salida del sol', clock) : L('{0} · after sunset', '{0} · después de la puesta del sol', clock);
-    this.sunIconEl.textContent = rh ? '☀️' : '🌅';
+    this.sunIconEl.textContent = rh ? '☀️' : this.info.hour > this.sun.rise - 1 && this.info.hour < this.sun.set + 1 ? '🌅' : '🌙';
+    this.doingEl.textContent = this.doing();
     this.clockEl.title = this.def.dayName();
+  }
+
+  /** What the town is doing at this hour, in a few words (day.ts has the reasons). */
+  private doing() {
+    const h = this.info.hour, { rise, set } = this.sun, R = (roman: number) => rise + ((set - rise) * roman) / 12;
+    // Today the ruins are a site to visit: 9 to 17 from 15 October, the day the Sun is worked out for, to 15 March.
+    if (this.info.epoch === 'now') return h >= 9 && h < 17 ? L('The site is open to visitors, from 9:00 to 17:00', 'El sitio está abierto a las visitas, de 9:00 a 17:00') : L('The site is closed: nobody about', 'El sitio está cerrado: no hay nadie');
+    if (h < rise - 1) return L('Night: only the bakers are at work', 'Noche: solo trabajan los panaderos');
+    if (h < R(0.4)) return L('First light: warm bread, and the first shutters come down', 'Primera luz: pan caliente y las primeras tiendas que abren');
+    if (h < R(2)) return L('The shops open; people call on their patrons', 'Abren las tiendas; la gente visita a sus patronos');
+    if (h < R(5)) return L('The busiest hours: shopping, work, and talk in the forum', 'Las horas de más movimiento: compras, trabajo y charla en el foro');
+    if (h < R(7)) return L('Towards noon: a bite to eat, then a rest indoors', 'Hacia el mediodía: algo de comer y un descanso en casa');
+    if (h < R(9)) return L('Work is over: the baths fill, and children play', 'Termina el trabajo: se llenan las termas y juegan los niños');
+    if (h < R(10.6)) return L('Dinner time, and the last errands of the day', 'Hora de cenar y últimos recados del día');
+    if (h < set + 0.4) return L('The shutters go up; people head home', 'Cierran las tiendas; la gente vuelve a casa');
+    if (h < 22) return L('Dark: only the bars are still open', 'De noche: solo siguen abiertas las tabernas');
+    return L('Late: the last customers go home', 'Tarde: los últimos clientes vuelven a casa');
   }
 
   private sunDir = new THREE.Vector3(0, 1, 0);
@@ -606,6 +660,8 @@ export class City3DView {
   /** The Sun's shadows over what is in view (v0.83.0): around the point looked at, as wide as the camera is far (from
    * 80 metres across, close up, to the whole town), drawn again when that changes, the Sun moves or people are near. */
   private placeShadow(force = false) {
+    // No Sun, no shadows to draw: they are all due again when it is back.
+    if (this.light && this.light.sun <= 0) { this.shadowAt.r = NaN; return; }
     const c = this.controls;
     const t = this.info.view === 'walk' ? this.walk.pos : c ? c.target : new THREE.Vector3();
     const dist = this.info.view === 'walk' ? 60 : this.camera.position.distanceTo(t);
@@ -648,6 +704,7 @@ export class City3DView {
     this.info.epoch = e;
     this.titleEl.textContent = `🏛️ ${e === 'now' ? L('{0} today', '{0} hoy', this.def.name()) : e === 'compare' ? L('{0}, {1} and today', '{0}, {1} y hoy', this.def.name(), this.def.then()) : `${this.def.name()}, ${this.def.then()}`}`;
     this.splitEl.hidden = e !== 'compare';
+    this.doingEl.textContent = this.doing();
     this.hideCard();
     // The other time's walls may stand where the walker does: to the nearest place clear of them then.
     const { pos, yaw } = this.walk;
@@ -1279,6 +1336,28 @@ export class City3DView {
     this.info.labels = n;
   }
 
+  /** The stars, the Moon and the lamps (night.ts). */
+  night: Night | null = null;
+  /** AD 79's shops, boarded up while they are closed (shops.ts). */
+  shutters: Shutters | null = null;
+  /** AD 79's people and their day (day.ts). */
+  day: Day | null = null;
+  /** Seconds gone by since the clock last showed a new minute: the day goes on by itself, as slowly as a real one. */
+  private passed = 0;
+  /** How often the hour has been set by hand: whoever follows the clock then has to jump. */
+  hourSet = 0;
+  /** The hour of the day, to the second. */
+  get clock() { return this.info.hour + this.passed / 3600; }
+  private tick(dt: number) {
+    if (this.posed || this.info.hour >= LAST_HOUR) return;
+    this.passed += dt;
+    if (this.passed < 60) return;
+    this.passed -= 60;
+    this.info.hour = Math.min(LAST_HOUR, this.info.hour + 1 / 60);
+    this.timeEl.value = String(this.info.hour);
+    this.showClock();
+  }
+
   /** Has the camera see one of the two times, and its people. */
   private seeing(time: number, cam = this.camera) { cam.layers.set(time); cam.layers.enable(time + PEOPLE); }
 
@@ -1311,10 +1390,13 @@ export class City3DView {
     const near = this.info.view === 'walk' ? 0.3 : Math.max(0.3, Math.min(12, this.camera.position.distanceTo(this.controls!.target) / 150));
     if (Math.abs(near - this.camera.near) > this.camera.near * 0.1) { this.camera.near = near; this.camera.updateProjectionMatrix(); }
     this.placeShadow();
+    this.tick(dt);
+    if (this.shutters && this.info.epoch !== 'now') { const f = this.focus(); if (this.shutters.update(this.clock, f.x, f.z)) this.placeShadow(true); }
     for (const f of this.tickers) f(dt, now / 1000);
     this.sky?.mesh.position.copy(this.camera.position);
     this.clouds?.update(dt, this.tier === 'full');
     this.thin();
+    this.night?.frame(now / 1000, this.renderer.toneMappingExposure);
     this.plants?.update(now / 1000, this.camera.position, this.sunDir, this.info.epoch, this.tier === 'light');
     this.adapt(dt);
     // The full tier works the Sun's light in the streets' air out with its shadows (beams.ts); Compare is drawn plain.
@@ -1393,6 +1475,8 @@ export class City3DView {
     this.townLight?.dispose();
     this.clouds?.dispose();
     this.plants?.dispose();
+    this.shutters?.dispose();
+    this.night?.dispose();
     this.shade?.dispose();
     this.scans.dispose();
     this.renderer?.dispose();

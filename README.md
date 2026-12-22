@@ -1727,7 +1727,13 @@ The people (Phase 3): `scripts/data/city3d/townsfolk.py` dresses ten kinds of to
 target's), the clothes are cut and sewn as the real ones were and fall by cloth simulation. It then packs them for the app
 in three versions each (`public/data/city3d/people/`, 2.1 MB). `src/city3d/gait.ts` works out how they walk, stand, talk
 and serve from the turns of their joints, `folk.ts` picks whom to draw and in which version, `folk-look.ts` draws them, and
-`people.ts` says where they go and what they wear.
+`wear.ts` says what they wear.
+Their day (Phase 3, step 2): `src/city3d/day.ts` gives some 7,100 people a home, a trade and a timetable by the Roman hours,
+from the town's own doors and shops, and `streets.ts` finds their ways along the pavements; `crowd.ts` gives bodies to those
+near the camera, and `people.ts` brings in today's visitors while the site is open. `scripts/data/city3d/hours.mjs` sets when
+each shop opens and closes (both builds use it), `shops.ts` puts its boards up, and `night.ts` draws the stars, the Moon and
+the oil lamps, whose light `light.mjs --lamps` works out (seven seconds; run it after a change to the hours).
+`scripts/test/day.mjs` checks all of it on the real town (`npm run test:day`; part of `npm run check:data`).
 
 **Today's cities at past dates** (`scripts/data/cities/build-modern.mjs` builds `public/data/cities/modern.json`,
 v0.69.0; the format in `scripts/data/cities/modern/README.md`): the cities of `modern-pick.mjs` (the app's cities of

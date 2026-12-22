@@ -125,7 +125,8 @@ function sky(light: PhotoLight, clouds: Clouds) {
   // is lightened and greyed that much.
   const c = (m.colorNode as ReturnType<typeof vec4>).rgb;
   const cloud = clouds.seen(positionWorld.sub(cameraPosition));
-  m.colorNode = vec4(mix(vec3(luminance(c)), c, light.domeSaturation).mul(light.skyScale).mul(light.domeGain).mul(cloud.a).add(cloud.rgb).add(light.skyGlow()), 1);
+  const up = positionWorld.sub(cameraPosition).normalize().y;
+  m.colorNode = vec4(mix(mix(vec3(luminance(c)), c, light.domeSaturation).mul(light.skyScale).mul(light.domeGain), light.nightAt(up), light.night).mul(cloud.a).add(cloud.rgb).add(light.skyGlow()), 1);
   mesh.scale.setScalar(20000);
   mesh.layers.enableAll();
   mesh.renderOrder = -1;

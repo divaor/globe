@@ -13,7 +13,7 @@ export type RGB = [number, number, number];
 /** What someone wears, in linear light: their first cloth and second, skin, hair, a border or stripes, shoes and belt. */
 export interface Look { cloth: RGB; cloth2: RGB; skin: RGB; hair: RGB; trim: RGB; leather: RGB; /** the tunic's stripes */ stripes?: boolean }
 /** One person: where, which way (0: facing +z), what they are doing. */
-export interface Who { kind: number; x: number; y: number; z: number; yaw: number; scale: number; look: Float32Array; clip: Clip; /** how far through it, 0 to 1 */ at: number; was: Clip; wasAt: number; /** 1 to 0 while changing from one to the other */ fade: number; lod: number; on: boolean }
+export interface Who { /** 0 (not there) to 1: coming and going at a door */ here: number; kind: number; x: number; y: number; z: number; yaw: number; scale: number; look: Float32Array; clip: Clip; /** how far through it, 0 to 1 */ at: number; was: Clip; wasAt: number; /** 1 to 0 while changing from one to the other */ fade: number; lod: number; on: boolean }
 
 interface File { bones: string[]; people: { name: string; height: number; child: boolean; joints: number[][]; lods: { v: number; i: number; at: number[] }[] }[] }
 
@@ -72,6 +72,7 @@ export class Folk {
   readonly people: Who[] = [];
   /** How far each kind goes in one whole walk, for a person of the file's own size. */
   private readonly strides: number[];
+  private readonly bounds: number[];
   private readonly few: Few[][];
   private readonly sphere = new THREE.Sphere(new THREE.Vector3(), 1.25);
   private readonly frustum = new THREE.Frustum();
@@ -102,8 +103,8 @@ export class Folk {
     const file = JSON.parse(new TextDecoder().decode(new Uint8Array(buf, 16, head[2]))) as File, from = 16 + head[2];
     if (file.bones.some((b, i) => b !== BONES[i])) throw new Error('other bones');
     this.names = file.people.map((p) => p.name);
-    const { map, stride } = bake(file.people.map((p) => ({ joints: p.joints, manner: MANNER[p.name] ?? PLAIN })));
-    this.strides = stride;
+    const { map, stride, bound } = bake(file.people.map((p) => ({ joints: p.joints, manner: MANNER[p.name] ?? PLAIN })));
+    this.strides = stride; this.bounds = bound;
     const near = folkMaterial(true, skins, map, scans, town, time) as THREE.Material, far = folkMaterial(false, skins, map, scans, town, time) as THREE.Material;
     this.few = file.people.map((p, k) => p.lods.map((l, i) => {
       const g = new THREE.BufferGeometry(), [a, b, c, d, e, f] = l.at.map((o) => o + from);
@@ -124,11 +125,15 @@ export class Folk {
 
   /** Someone new: which kind, dressed how, how tall against the file's own. */
   add(name: string, look: Look, scale: number, at: number): Who {
-    const v = new Float32Array(20), l = look;
-    v.set([...l.cloth, l.stripes ? 1 : 0, ...l.cloth2, l.leather[0], ...l.skin, 0, ...l.hair, l.leather[1], ...l.trim, l.leather[2]]);
-    const w: Who = { kind: Math.max(0, this.names.indexOf(name)), x: 0, y: 0, z: 0, yaw: 0, scale, look: v, clip: 'stand', at, was: 'stand', wasAt: 0, fade: 0, lod: 2, on: true };
+    const w: Who = { here: 1, kind: 0, x: 0, y: 0, z: 0, yaw: 0, scale, look: new Float32Array(20), clip: 'stand', at, was: 'stand', wasAt: 0, fade: 0, lod: 2, on: true };
+    this.dress(w, name, look, scale);
     this.people.push(w);
     return w;
+  }
+  /** Makes someone someone else. */
+  dress(w: Who, name: string, l: Look, scale: number) {
+    w.kind = Math.max(0, this.names.indexOf(name)); w.scale = scale;
+    w.look.set([...l.cloth, l.stripes ? 1 : 0, ...l.cloth2, l.leather[0], ...l.skin, 0, ...l.hair, l.leather[1], ...l.trim, l.leather[2]]);
   }
 
   /** What they do from now on, blending from what they did. */
@@ -136,12 +141,12 @@ export class Folk {
     if (w.clip === clip) return;
     w.was = w.clip; w.wasAt = w.at; w.fade = 1;
     w.clip = clip;
-    if (clip === 'walk') w.at = 0.12; // a foot already under them
+    if (clip === 'walk' || clip === 'run') w.at = 0.12; // a foot already under them
   }
 
-  /** Someone's movement goes on: `speed` (m/s) for a walk, whose steps go with the ground covered. */
+  /** Someone's movement goes on: `speed` (m/s) for a walk or a run, whose steps go with the ground covered. */
   go(w: Who, dt: number, speed: number) {
-    w.at += w.clip === 'walk' ? (speed * dt) / (this.strides[w.kind] * w.scale) : dt / CLIPS[w.clip].seconds;
+    w.at += w.clip === 'walk' || w.clip === 'run' ? (speed * dt) / ((w.clip === 'walk' ? this.strides : this.bounds)[w.kind] * w.scale) : dt / CLIPS[w.clip].seconds;
     if (w.fade > 0) w.fade = Math.max(0, w.fade - dt / 0.45);
   }
 
@@ -154,7 +159,7 @@ export class Folk {
     for (const f of this.few) for (const v of f) v.n = 0;
     this.drawn.fill(0);
     for (const w of this.people) {
-      if (!w.on) continue;
+      if (!w.on || w.here <= 0) continue;
       const true_ = Math.hypot(w.x - eye.x, w.y + 0.9 - eye.y, w.z - eye.z), d = true_ * k;
       if (d > reach[2]) continue;
       this.sphere.center.set(w.x, w.y + 0.9 * w.scale, w.z);
@@ -171,6 +176,7 @@ export class Folk {
       a[o] = w.x; a[o + 1] = w.y; a[o + 2] = w.z; a[o + 3] = w.yaw;
       a[o + 4] = w.scale; a[o + 5] = rowOf(w.clip, w.at); a[o + 6] = rowOf(w.was, w.wasAt); a[o + 7] = w.fade * w.fade * (3 - 2 * w.fade);
       a.set(w.look, o + 8);
+      a[o + 19] = 1 - w.here;
       this.drawn[i]++;
     }
     for (const f of this.few) for (const v of f) v.end();

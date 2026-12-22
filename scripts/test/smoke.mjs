@@ -10958,7 +10958,18 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   // v0.82.1: past sunset the time says so, and the slider keeps its width (beside it, the shorter text made it jump).
   const dusk = await F(() => { const r = document.querySelector('.c3d-slider'); const w0 = r.getBoundingClientRect().width; r.value = r.max; r.dispatchEvent(new Event('input', { bubbles: true })); return { w0, w1: r.getBoundingClientRect().width, text: document.querySelector('.c3d-clock')?.textContent ?? '' }; });
   check(/after sunset$/.test(dusk.text) && Math.abs(dusk.w1 - dusk.w0) < 0.5, `at the end of the day: "${dusk.text}", the slider ${Math.round(dusk.w0)} → ${Math.round(dusk.w1)} px`);
+  // The day (Phase 3, step 2): at night the shops are boarded up, a few people are at the bars and the stars are out; what
+  // the town is doing is said under the time.
   await seg('AD 79'); await wait(600);
+  const hourAt = (h) => F((h) => { const r = document.querySelector('.c3d-slider'); r.value = String(h); r.dispatchEvent(new Event('input', { bubbles: true })); }, h);
+  await page.waitForFunction(() => window.atlas.city3d.view.folk.then && window.atlas.city3d.view.folk.now, null, { timeout: 60000 }).catch(() => {});
+  const byHour = {};
+  for (const h of [9.75, 19.5, 23.5]) {
+    await hourAt(h); await wait(1200);
+    byHour[h] = await F(() => { const v = window.atlas.city3d.view; return { out: v.folk.then.people.filter((w) => w.on).length, boards: v.shutters.mesh.count, lamps: v.night.flames.visible ? v.night.flames.geometry.instanceCount : 0, stars: !!v.night.stars?.visible, says: document.querySelector('.c3d-doing').textContent }; });
+  }
+  check(byHour[9.75].out > byHour[19.5].out * 1.5 && byHour[23.5].out < 12 && byHour[9.75].boards < 50 && byHour[19.5].boards > 600 && !byHour[9.75].lamps && byHour[19.5].lamps > 100 && byHour[23.5].lamps < byHour[19.5].lamps && byHour[19.5].stars && !byHour[9.75].stars && /bars/.test(byHour[19.5].says), `the town by the hour: ${JSON.stringify(byHour)}`);
+  await hourAt(10); await wait(300);
   // A tap on the House of the Citharist's roof, the camera turned to look down on it.
   await F(() => { const v = window.atlas.city3d.view; const p = v.plan.places.find((x) => x.name.en === 'House of the Citharist'); v.controls.target.set(p.at[0], 0, -p.at[1]); v.camera.position.set(p.at[0] + 10, 70, -p.at[1] + 30); v.controls.update(); });
   await wait(600);
@@ -10995,7 +11006,7 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
     return { then: f.people.length, now: v.folk.now.people.length, drawn, moved: f.people.filter((w, i) => Math.hypot(w.x - at[i][0], w.z - at[i][1]) > 0.1).length,
       doing: [...new Set(f.people.map((w) => w.clip))].length };
   });
-  check(folk && folk.then > 200 && folk.now > 60 && folk.drawn > 5 && folk.moved > 80 && folk.doing > 4, `the people of AD 79 and today are there and move (${JSON.stringify(folk)})`);
+  check(folk && folk.then > 200 && folk.now > 60 && folk.drawn > 5 && folk.moved > 40 && folk.doing > 4, `the people of AD 79 and today are there and move (${JSON.stringify(folk)})`);
   // Go to while walking: set down there on foot, though no street leads in; and from low over a place, Walk starts there.
   const stood = await F(async () => {
     const v = window.atlas.city3d.view, sel = document.querySelector('.c3d-goto'), nap = (ms) => new Promise((r) => setTimeout(r, ms));

@@ -1,6 +1,7 @@
 // The light of a 3D city worked out ahead of time (Look 3, docs/pompeii-3d-plan.md), by tracing rays through the
 // meshes the builders wrote:
 //   node scripts/data/city3d/light.mjs [--fast]   (after build.mjs and build-city.mjs; about 3 minutes, --fast 1.5)
+//   node scripts/data/city3d/light.mjs --lamps    (the lamplight alone, half a minute: after a change to the shops' hours)
 //   node scripts/data/city3d/light.mjs --check    (is the light the one of the meshes as they are now?)
 // Reads public/data/city3d/pompeii/{crossroads,city}.{json,bin} and the houses' insides; writes beside them:
 //   light.json      what is where, and the scales
@@ -9,6 +10,7 @@
 //   sky-*.jpg       the same for the ground, as a map (its triangles are too large to hold it), AD 79 and today
 //   sun-*-HH.jpg    the Sun's light thrown back by what it falls on, for each hour of the city's day: its strength and
 //                   where it comes from, on a grid of 1 m at two heights
+//   lamps-HH.jpg    AD 79's lamplight (Phase 3, step 2), the same way, for four hours of the night
 // The sky's light doesn't depend on the hour; the Sun's path does, but the city's day is always the same one, so both
 // can be worked out here in full, light that has bounced twice included, and the app only looks them up, on phones too.
 // All of it is relative: 1 is what open, level ground gets of the sky, or a surface square to the Sun of the Sun.
@@ -116,6 +118,47 @@ function buildTree(tri, n) {
     stack.push([left, from, i], [left + 1, i, to]);
   }
   return { node, order };
+}
+
+// ================================================================== the lamps of AD 79
+/** The hours of the night the lamplight is worked out for: before dawn, and as the bars close one after another. */
+const LAMP_HOURS = [5, 19, 21.5, 23.25], NIGHT = 17.4, DAWN = 6.3;
+/** How far a lamp's light is followed (m), and the strongest the pictures hold (the light of one lamp at 1 m is 1). */
+const LAMP_REACH = 15, LAMP_MAX = 1.2;
+/** Every oil lamp out of doors or in an open front: [x, z, y, lit from, till]. The streets themselves had none. In the
+ * bars they hung in the opening (bronze ones with several flames were found there); bakers worked by them before dawn; the
+ * Forum Baths alone gave over a thousand, so people probably bathed after dark; the brothels, the neighbourhood shrines and the great
+ * houses' doors when guests went home are likely places. */
+function lampsOf(X, C) {
+  const out = [], r2 = (v) => Math.round(v * 100) / 100, add = (x, y, h, a, b) => out.push([r2(x), r2(-y), r2(h), r2(a), r2(b)]), F = C.floor;
+  for (const s of [...X.shops, ...C.shops]) {
+    if (!s.hours || (s.kind !== 'bar' && s.kind !== 'bakery')) continue;
+    const nx = Math.cos(s.face), ny = Math.sin(s.face), deep = s.in + 0.55, n = s.w > 3.2 ? 2 : 1;
+    for (let i = 0; i < n; i++) { const a = n === 1 ? 0 : (i - 0.5) * s.w * 0.5; add(s.at[0] + nx * deep - ny * a, s.at[1] + ny * deep + nx * a, F + 2.2, ...(s.kind === 'bar' ? [NIGHT, s.hours[1]] : [s.hours[0] - 0.7, DAWN])); }
+  }
+  // Beside a door: on the wall to its right, at a man's height; the door's step is half a metre and a bit out from the wall.
+  const door = ([x, y, f], a, b) => add(x + Math.cos(f) * 0.12 + Math.sin(f) * 1.15, y + Math.sin(f) * 0.12 - Math.cos(f) * 1.15, F + 1.95, a, b);
+  const domus = C.houses.filter((h) => h.h).sort((a, b) => b.r.length - a.r.length).slice(0, 24);
+  domus.forEach((h, i) => door([h.doors[0][0] - h.f[0] * 0.5, h.doors[0][1] - h.f[1] * 0.5, Math.atan2(h.f[1], h.f[0])], NIGHT + 0.1, 20.6 + (i % 7) * 0.25));
+  for (const p of C.places) {
+    if (p.kind === 'shrine') add(p.at[0], p.at[1], F + 1.35, NIGHT + 0.2, 22.5);
+    // On the street's side of the brothels, found from the street nearest to them.
+    if (p.kind === 'brothel') { const q = streetBy(C, p.at); if (q) add(q[0], q[1], F + 2.1, NIGHT + 0.2, 23.9); }
+  }
+  // The Forum Baths and the Stabian Baths, by the doors people go in at (cities.ts).
+  for (const p of [[-341, 42], [-34.08, -18.72]]) { const q = streetBy(C, p, 30); add(q[0], q[1], F + 2.2, NIGHT, 19.8); }
+  return out;
+}
+/** Just out from the wall of the pavement nearest to a place. */
+function streetBy(C, p, reach = 14) {
+  let best = null, bd = reach;
+  for (const w of C.walks) for (let i = 1; i < w.line.length; i++) {
+    const a = w.line[i - 1], b = w.line[i], dx = b[0] - a[0], dy = b[1] - a[1], L = Math.hypot(dx, dy) || 1, t = Math.max(0, Math.min(1, ((p[0] - a[0]) * dx + (p[1] - a[1]) * dy) / L ** 2)), q = [a[0] + dx * t, a[1] + dy * t], d = Math.hypot(p[0] - q[0], p[1] - q[1]);
+    if (d >= bd) continue;
+    const side = dx * (p[1] - a[1]) - dy * (p[0] - a[0]) >= 0 ? 1 : -1;
+    bd = d; best = [q[0] - (dy / L) * side * (w.w + 0.45), q[1] + (dx / L) * side * (w.w + 0.45)];
+  }
+  return best;
 }
 
 let S = null; // the epoch at hand: its tree, triangles, shadows and grids
@@ -310,6 +353,50 @@ const TASKS = {
       }
     }
   },
+  /** A few rows of the grid by lamplight: straight from each lamp in sight, and once thrown back; as its mean and its slope,
+   * like the Sun's. */
+  lamps({ from, to }) {
+    const K = LAMP_HOURS.length, n = 48, sum = new Float32Array(K * 4), near = [];
+    /** The light of the lamps near a point: f(which lamp, its direction, how strong). */
+    const lampsAt = (x, y, z, f) => {
+      for (const l of near) {
+        const dx = l[0] - x, dy = l[2] - y, dz = l[1] - z, d = Math.hypot(dx, dy, dz);
+        if (d > LAMP_REACH || d < 0.05) continue;
+        if (trace(x, y, z, dx / d, dy / d, dz / d) && hit.t < d - 0.04) continue;
+        f(l, dx / d, dy / d, dz / d, 1 / Math.max(d * d, 0.12));
+      }
+    };
+    for (let r = from; r < to; r++) for (let i = 0; i < G.w; i++) {
+      const level = (r / G.h) | 0, j = r % G.h, c = r * G.w + i, y = level ? HIGH : LOW, cx = G.x0 + (i + 0.5) * CELL, cz = G.z0 + (j + 0.5) * CELL;
+      near.length = 0;
+      for (const l of G.lamps) if (Math.abs(l[0] - cx) < LAMP_REACH && Math.abs(l[1] - cz) < LAMP_REACH) near.push(l);
+      if (!near.length) { S.ok[c] = 1; continue; }
+      let bestBack = Infinity;
+      for (let t = 0; t <= 4; t++) {
+        const x = cx + TRY[t][0] * CELL, z = cz + TRY[t][1] * CELL;
+        sum.fill(0);
+        let back = 0;
+        for (let q = 0; q < n && back <= n * 0.12; q++) {
+          const o = (((q + 0.5) * DIRS.length) / 3 / n | 0) * 3, dx = DIRS[o], dy = DIRS[o + 1], dz = DIRS[o + 2];
+          if (!trace(x, y, z, dx, dy, dz)) continue;
+          if (hit.back && !S.two[hit.mat]) { back++; continue; }
+          const rho = RHO[hit.mat], nx = hit.nx, ny = hit.ny, nz = hit.nz, px = x + dx * hit.t + nx * 0.03, py = y + dy * hit.t + ny * 0.03, pz = z + dz * hit.t + nz * 0.03;
+          lampsAt(px, py, pz, (l, lx, ly, lz, e) => {
+            const v = (rho * e * Math.max(0, nx * lx + ny * ly + nz * lz)) / n;
+            if (v > 0) for (let k = 0; k < K; k++) if (LAMP_HOURS[k] >= l[3] && LAMP_HOURS[k] < l[4]) { const p = k * 4; sum[p] += v; sum[p + 1] += 2 * v * dx; sum[p + 2] += 2 * v * dy; sum[p + 3] += 2 * v * dz; }
+          });
+        }
+        if (back > n * 0.12 || back >= bestBack) continue;
+        bestBack = back;
+        // Straight from the lamps: what a surface gets of a light from one side, as a mean and a slope.
+        lampsAt(x, y, z, (l, lx, ly, lz, e) => { for (let k = 0; k < K; k++) if (LAMP_HOURS[k] >= l[3] && LAMP_HOURS[k] < l[4]) { const p = k * 4; sum[p] += e / 4; sum[p + 1] += (e / 2) * lx; sum[p + 2] += (e / 2) * ly; sum[p + 3] += (e / 2) * lz; } });
+        S.ok[c] = 1;
+        S.lamplight.set(sum, c * K * 4);
+        if (!level) S.under[c] = trace(x, y, z, 0, 1, 0) && hit.t > 1 && y + hit.t < HIGH && NAMES[hit.mat] !== 'cloth' ? 1 : 0;
+        if (!back) break;
+      }
+    }
+  },
   /** A few rows of the ground's map: the sky's light on the ground there. */
   ground({ from, to }) {
     for (let j = from; j < to; j++) for (let i = 0; i < G.fw; i++) {
@@ -382,8 +469,8 @@ if (!isMainThread) {
 
 // ================================================================== the whole
 /** The grid's cells inside walls take the mean of their neighbours'; the upper height under a low roof, the lower's. */
-function fillGrid(grid, ok, under, w, h) {
-  const N = CH * 4, n = w * h;
+function fillGrid(grid, ok, under, w, h, N = CH * 4) {
+  const n = w * h;
   for (let c = 0; c < n; c++) if (under[c] && ok[c]) grid.copyWithin((n + c) * N, c * N, (c + 1) * N);
   const has = Uint8Array.from(ok, (v, c) => (v || (c >= n && under[c - n]) ? 1 : 0));
   for (let round = 0; round < 3; round++) {
@@ -448,6 +535,8 @@ if (isMainThread && process.argv.includes('--check')) {
     const n = gunzipSync(readFileSync(join(DIR, f))).length;
     if (n !== want(l)) bad.push(`${f} holds ${n} vertices' light, the meshes have ${want(l)}`);
   }
+  if (JSON.stringify(info.lamps?.at) !== JSON.stringify(lampsOf(X, C))) bad.push('the lamps are not where the shops are now (--lamps)');
+  for (const f of info.lamps?.files ?? []) if (!files.has(f)) bad.push(`${f} is missing`);
   for (const e of EPOCHS) for (const f of [`sky-${e}.jpg`, ...info.hours.map((h) => `sun-${e}-${String(h).padStart(2, '0')}.jpg`)]) if (!files.has(f)) bad.push(`${f} is missing`);
   if (bad.length) { console.error(`the town's light: ${bad.join('; ')}. Run node scripts/data/city3d/light.mjs`); process.exit(1); }
   console.log("the town's light: ok");
@@ -461,8 +550,8 @@ if (isMainThread && process.argv.includes('--check')) {
   const meshes = [[X.meshes, 0], [C.meshes, 1], [C.inside.meshes, 2]].flatMap(([l, set]) => l.map((m) => ({ ...m, set })));
 
   // ---- the triangles of each epoch
-  const epochs = {};
-  for (const e of EPOCHS) {
+  const epochs = {}, only = process.argv.includes('--lamps');
+  for (const e of only ? ['then'] : EPOCHS) {
     const mine = meshes.filter((m) => (m.layer === e || m.layer === 'both') && m.mat !== 'plinth');
     const count = mine.reduce((s, m) => s + m.ni / 3, 0);
     const raw = new Float32Array(new SharedArrayBuffer(count * 36)), rawMat = new Uint8Array(new SharedArrayBuffer(count));
@@ -475,7 +564,7 @@ if (isMainThread && process.argv.includes('--check')) {
     }
     epochs[e] = { raw, rawMat, count };
   }
-  say(EPOCHS.map((e) => `${e} ${epochs[e].count} triangles`).join(', '));
+  say(Object.keys(epochs).map((e) => `${e} ${epochs[e].count} triangles`).join(', '));
 
   // ---- the Sun's hours (the direction to it: x east, y up, z south; and the shadows' slack, mm)
   const obs = new Observer(LAT, LON, 0), d0 = new Date(Date.UTC(2000, DAY[1] - 1, DAY[2]));
@@ -487,7 +576,7 @@ if (isMainThread && process.argv.includes('--check')) {
   });
   const [bx0, by0, bx1, by1] = C.bounds, M = 8, F = CELL / FINE;
   const x0 = Math.floor(bx0 - M), z0 = Math.floor(-by1 - M), w = Math.ceil(bx1 + M - x0), h = Math.ceil(-by0 + M - z0), fw = w * F, fh = h * F;
-  G = { epochs, suns, bins, meshes, x0, z0, w, h, fw, fh, sx: x0 - 40, sz: z0 - 40, sw: Math.ceil((w + 80) / SHADE), sh: Math.ceil((h + 80) / SHADE) };
+  G = { epochs, suns, bins, meshes, lamps: lampsOf(X, C), x0, z0, w, h, fw, fh, sx: x0 - 40, sz: z0 - 40, sw: Math.ceil((w + 80) / SHADE), sh: Math.ceil((h + 80) / SHADE) };
 
   // ---- the workers: jobs handed out one at a time
   const pool = Array.from({ length: Math.max(1, availableParallelism() - 2) }, () => new Worker(fileURLToPath(import.meta.url), { workerData: G, argv: process.argv.slice(2) }));
@@ -503,16 +592,47 @@ if (isMainThread && process.argv.includes('--check')) {
       go();
     }
   });
-  const trees = await run(EPOCHS.map((epoch) => ({ job: 'tree', epoch })));
+  const trees = await run(Object.keys(epochs).map((epoch) => ({ job: 'tree', epoch })));
   say('trees built');
+  const float = (n) => new Float32Array(new SharedArrayBuffer(n * 4)), bytes = (n) => new Uint8Array(new SharedArrayBuffer(n));
+  const sizes = {}, write = (f, b) => { writeFileSync(join(DIR, f), b); sizes[f] = b.length; };
+  const rows = (n, step, f) => Array.from({ length: Math.ceil(n / step) }, (_, i) => f(i * step, Math.min(n, (i + 1) * step)));
+  /** A picture of the grid's light (three tiles, one under the other): low and high, the light's mean (red: its square
+   * root, 0 to `max`), its slope east (green) and south (blue), as a share of twice the mean, from -1 to 1; then the
+   * slope up, low (red) and high (green). Where there is hardly any light its direction is left out (FAINT): it would be
+   * noise, and most of the picture's bytes. `of`: the four numbers of a cell. */
+  const picture = (of) => {
+    const n = w * h, px = Buffer.alloc(n * 3 * 3, 128), share = (s, a) => Math.max(0, Math.min(255, Math.round(127.5 + (127.5 * s) / (2 * a + FAINT))));
+    for (let c = 0; c < n; c++) for (const l of [0, 1]) {
+      const [a, east, up, south] = of(l * n + c), q = (l * n + c) * 3;
+      px[q] = Math.round(Math.sqrt(Math.max(0, Math.min(1, a / MAX))) * 255);
+      px[q + 1] = share(east, a); px[q + 2] = share(south, a);
+      px[(2 * n + c) * 3 + l] = share(up, a);
+    }
+    return sharp(px, { raw: { width: w, height: h * 3, channels: 3 } }).jpeg({ quality: 72, chromaSubsampling: '4:4:4', mozjpeg: true }).toBuffer();
+  };
+  /** The lamps' pictures: scaled into the Sun's range, which the app undoes. */
+  const byLamplight = async (tree) => {
+    const K = LAMP_HOURS.length, n = w * h, lamplight = float(n * 2 * K * 4), ok = bytes(n * 2), under = bytes(n), files = LAMP_HOURS.map((t) => `lamps-${String(Math.floor(t)).padStart(2, '0')}.jpg`), s = MAX / LAMP_MAX;
+    for (const wk of pool) wk.postMessage({ scene: { ...tree, lamplight, ok, under } });
+    await run(rows(h * 2, 4, (from, to) => ({ job: 'lamps', from, to })));
+    fillGrid(lamplight, ok, under, w, h, K * 4);
+    for (const [k, f] of files.entries()) write(f, await picture((c) => { const o = (c * K + k) * 4; return [lamplight[o] * s, lamplight[o + 1] * s, lamplight[o + 2] * s, lamplight[o + 3] * s]; }));
+    say(`lamplight: ${G.lamps.length} lamps, ${files.map((f) => `${f} ${Math.round(sizes[f] / 1024)} KB`).join(', ')}`);
+    return { hours: LAMP_HOURS, files, times: LAMP_MAX / MAX, at: G.lamps };
+  };
+  if (only) {
+    const info = JSON.parse(readFileSync(join(DIR, 'light.json')));
+    info.lamps = await byLamplight(trees[0]);
+    write('light.json', Buffer.from(JSON.stringify(info)));
+    for (const wk of pool) wk.terminate();
+    process.exit(0);
+  }
   const shades = await run(EPOCHS.flatMap((epoch) => HOURS.map((_, k) => ({ job: 'shade', epoch, k }))));
   say('shadows laid');
 
-  const float = (n) => new Float32Array(new SharedArrayBuffer(n * 4)), bytes = (n) => new Uint8Array(new SharedArrayBuffer(n));
-  const ground = new Set(GROUND), sizes = {}, verts = {};
-  const write = (f, b) => { writeFileSync(join(DIR, f), b); sizes[f] = b.length; };
-  const old = readdirSync(DIR).filter((f) => /^(light|sky-|sun-)/.test(f));
-  const rows = (n, step, f) => Array.from({ length: Math.ceil(n / step) }, (_, i) => f(i * step, Math.min(n, (i + 1) * step)));
+  const ground = new Set(GROUND), verts = {};
+  const old = readdirSync(DIR).filter((f) => /^(light|sky-|sun-|lamps-)/.test(f));
   const cells = w * h * 2, first = float(cells * CH * 4), grid = float(cells * CH * 4);
   for (const [ei, epoch] of EPOCHS.entries()) {
     // ---- the ground's height, and where walls stand (a cell a wall touches is left to its darker side)
@@ -565,24 +685,12 @@ if (isMainThread && process.argv.includes('--check')) {
     jobs.forEach(({ id }, i) => { (verts[id] ??= {})[epoch] = res[i]; });
     say(`${epoch}: ${jobs.length} meshes' vertices`);
 
-    // ---- the hours' pictures: three tiles, one under the other. Low and high: the light's mean (red: its square root,
-    // 0 to `max`), its slope east (green) and south (blue), as a share of twice the mean, from -1 to 1; then the slope
-    // up, low (red) and high (green). Where there is hardly any light its direction is left out (FAINT): it would be
-    // noise, and most of the picture's bytes.
-    const n = w * h, share = (s, a) => Math.max(0, Math.min(255, Math.round(127.5 + (127.5 * s) / (2 * a + FAINT))));
+    // ---- the hours' pictures
     smooth(grid, w, h);
-    for (const [k, hour] of HOURS.entries()) {
-      const px = Buffer.alloc(n * 3 * 3, 128);
-      for (let c = 0; c < n; c++) for (const l of [0, 1]) {
-        const o = ((l * n + c) * CH + k) * 4, a = grid[o], q = (l * n + c) * 3;
-        px[q] = Math.round(Math.sqrt(Math.max(0, Math.min(1, a / MAX))) * 255);
-        px[q + 1] = share(grid[o + 1], a); px[q + 2] = share(grid[o + 3], a);
-        px[(2 * n + c) * 3 + l] = share(grid[o + 2], a);
-      }
-      write(`sun-${epoch}-${String(hour).padStart(2, '0')}.jpg`, await sharp(px, { raw: { width: w, height: h * 3, channels: 3 } }).jpeg({ quality: 72, chromaSubsampling: '4:4:4', mozjpeg: true }).toBuffer());
-    }
+    for (const [k, hour] of HOURS.entries()) write(`sun-${epoch}-${String(hour).padStart(2, '0')}.jpg`, await picture((c) => { const o = (c * CH + k) * 4; return [grid[o], grid[o + 1], grid[o + 2], grid[o + 3]]; }));
     say(`${epoch}: the hours' pictures`);
   }
+  const lamps = await byLamplight(trees[EPOCHS.indexOf('then')]);
   for (const wk of pool) wk.terminate();
 
   // ---- the vertices' file: mesh after mesh in the index's order, AD 79's bytes then today's; each byte as its
@@ -596,7 +704,7 @@ if (isMainThread && process.argv.includes('--check')) {
   };
   write('light.bin', pack([0, 1]));
   write('light-in.bin', pack([2]));
-  write('light.json', Buffer.from(JSON.stringify({ about: 'The light worked out ahead of time by scripts/data/city3d/light.mjs from the meshes beside it (ODbL, as they are).', from: meshesNow(), at: [x0, z0], size: [w, h], cell: CELL, heights: [LOW, HIGH], off: OFF, max: MAX, faint: FAINT, hours: HOURS, ground: GROUND })));
+  write('light.json', Buffer.from(JSON.stringify({ about: 'The light worked out ahead of time by scripts/data/city3d/light.mjs from the meshes beside it (ODbL, as they are).', from: meshesNow(), at: [x0, z0], size: [w, h], cell: CELL, heights: [LOW, HIGH], off: OFF, max: MAX, faint: FAINT, hours: HOURS, ground: GROUND, lamps })));
   for (const f of old) if (!(f in sizes)) unlinkSync(join(DIR, f));
   const kb = (f) => Math.round(sizes[f] / 1024), of = (e) => Object.keys(sizes).filter((f) => f.startsWith(`sun-${e}`)).map(kb);
   say(`written: ${Object.keys(sizes).filter((f) => !f.startsWith('sun-')).map((f) => `${f} ${kb(f)} KB`).join(', ')}; the hours, ${EPOCHS.map((e) => `${e} ${of(e).join(' ')} KB`).join(', ')}`);
