@@ -25,6 +25,8 @@ export const CLIPS = {
   run: { rows: 32, seconds: 1 },
   nuts: { rows: 32, seconds: 5 },
   ball: { rows: 48, seconds: 4.8 },
+  push: { rows: 32, seconds: 1 },
+  drive: { rows: 16, seconds: 6 },
 } as const;
 export type Clip = keyof typeof CLIPS;
 const NAMES = Object.keys(CLIPS) as Clip[];
@@ -136,6 +138,25 @@ const bump = (p: number, at: number, wide: number) => { const d = Math.abs(((p -
 const POSES: Record<Clip, (p: number, m: Manner) => Moment> = {
   walk,
   run,
+  // Round a mill, leaning on the bar before them.
+  push: (p, m) => {
+    const o = walk(p, { ...m, stride: 0.72, stoop: 22 }), s = Math.sin(p * TAU);
+    for (const [a, sx] of [['l', 1], ['r', -1]] as const) { o.free[`upperarm_${a}`] = q(47 + sx * 2 * s, 0, 3 * sx); o.turn[`lowerarm_${a}`] = q(34 - sx * 3 * s, -16 * sx, 0); o.turn[`hand_${a}`] = q(-28); }
+    o.turn.head = q(9 + 2 * Math.sin(p * TAU * 2));
+    return o;
+  },
+  // On the front board of a cart, the reins in both hands.
+  drive: (p, m) => {
+    const o = standing(p, m, 1, 0.4), s = Math.sin(p * TAU);
+    o.aside = 0;
+    o.turn.pelvis = q(-3); o.turn.spine_01 = q(-7 - m.stoop * 0.5); o.turn.spine_02 = q(-6 + 0.8 * s); o.turn.spine_03 = q(-3);
+    o.turn.head = q(6, 9 * Math.sin(p * TAU + 1), 0);
+    for (const [a, sx] of [['l', 1], ['r', -1]] as const) {
+      o.free[`thigh_${a}`] = q(80 + 3 * sx, 0, sx * 11); o.turn[`calf_${a}`] = q(-66 - 5 * sx); o.turn[`foot_${a}`] = q(-6, sx * 8);
+      o.free[`upperarm_${a}`] = q(26 + 2 * s, 0, -4 * sx); o.turn[`lowerarm_${a}`] = q(58 - 3 * s, -26 * sx, 0);
+    }
+    return o;
+  },
   // Down on their heels over a game of nuts: reaching out for a throw, then back, a hand on the knee.
   nuts: (p) => {
     const turn: Pose = {}, free: Pose = {}, s = Math.sin(p * TAU), throws = bump(p, 0.22, 0.13), back = bump(p, 0.1, 0.09);

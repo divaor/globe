@@ -1,6 +1,5 @@
 // What everyone who walks in the 3D cities shares (people.ts, crowd.ts): a line to walk along, the ground under it, and
 // how they turn.
-import type { Who } from './folk';
 import type { City3DView } from './viewer';
 
 export type Rand = () => number;
@@ -44,7 +43,7 @@ export function feet(view: City3DView, of: 'then' | 'now') {
     /** Where you stand, on foot. */
     you: () => { const f = view.focus(); return f.dist ? null : f; },
     /** The ground's height where someone is; (dx, dz): the way they go, to look a step ahead. */
-    at(w: Who, y: number, dx = 0, dz = 0) {
+    at(w: { x: number; z: number; lod: number }, y: number, dx = 0, dz = 0) {
       if (w.lod < 2) { look(w.x, w.z, y); look(w.x + dx * STEP, w.z + dz * STEP, y); }
       return known.get(key(w.x, w.z)) ?? y;
     },
@@ -53,7 +52,7 @@ export function feet(view: City3DView, of: 'then' | 'now') {
 export type Feet = ReturnType<typeof feet>;
 
 /** Turned a little at a time, the shorter way round. */
-export function turnTo(w: Who, yaw: number, dt: number) {
+export function turnTo(w: { yaw: number }, yaw: number, dt: number) {
   let d = (yaw - w.yaw) % (Math.PI * 2);
   if (d > Math.PI) d -= Math.PI * 2; else if (d < -Math.PI) d += Math.PI * 2;
   w.yaw += dt > 0 ? d * Math.min(1, dt * 5) : d;

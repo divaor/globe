@@ -11007,6 +11007,26 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
       doing: [...new Set(f.people.map((w) => w.clip))].length };
   });
   check(folk && folk.then > 200 && folk.now > 60 && folk.drawn > 5 && folk.moved > 40 && folk.doing > 4, `the people of AD 79 and today are there and move (${JSON.stringify(folk)})`);
+  // The animals (Phase 3, step 3): carts and pack animals on the roads in the morning, a mill turning, dogs; a cart
+  // drives on, and stops before whoever stands in its way; a tap on it tells what it is.
+  await page.waitForFunction(() => window.atlas.city3d.view.animals, null, { timeout: 60000 }).catch(() => {});
+  await hourAt(9.25); await wait(800);
+  const farm = await F(async () => {
+    const v = window.atlas.city3d.view, A = v.animals;
+    // (So many frames, however long they take here: time in the town goes on by a tenth of a second a frame at most.)
+    const frames = async (n) => { const till = v.info.frames + n; for (let k = 0; k < 400 && v.info.frames < till; k++) await new Promise((r) => setTimeout(r, 50)); };
+    if (!A) return null;
+    v.setView('walk'); v.walk.pos.set(2.5, v.footing(2.5, 6), 6); await frames(6);
+    const carts = () => A.traffic.boxes.filter((b) => b.ahead > 3), all = A.beasts.beasts, mill = all.find((b) => b.on && A.beasts.names[b.kind] === 'mill'), turned = mill?.yaw, kinds = [...new Set(all.filter((b) => b.on).map((b) => A.beasts.names[b.kind]))].sort().join(' ');
+    const at = carts().map((b) => [b.x, b.z]); await frames(12);
+    const moved = carts().some((b, i) => at[i] && Math.hypot(b.x - at[i][0], b.z - at[i][1]) > 0.02), turns = !!mill && Math.abs(mill.yaw - turned) > 0.01;
+    // In the road, two metres before one that is driving.
+    const c = carts().find((b) => b.v > 0.8); let stopped = false;
+    if (c) { v.walk.pos.set(c.x + c.dx * 5, 0.02, c.z + c.dz * 5); const you = [v.walk.pos.x, v.walk.pos.z]; await frames(12); stopped = carts().some((b) => b.late && b.v === 0 && Math.hypot(b.x - you[0], b.z - you[1]) < 8); }
+    return { trips: A.road.trips.length, dogs: A.dogs.length, onRoad: A.traffic.boxes.length, moved, turns, stopped, kinds };
+  });
+  check(farm && farm.trips > 400 && farm.dogs > 40 && farm.onRoad > 0 && farm.moved && farm.turns && farm.stopped && /cart/.test(farm.kinds) && /mill/.test(farm.kinds), `the animals and carts of AD 79 are about (${JSON.stringify(farm)})`);
+  await hourAt(10); await wait(300);
   // Go to while walking: set down there on foot, though no street leads in; and from low over a place, Walk starts there.
   const stood = await F(async () => {
     const v = window.atlas.city3d.view, sel = document.querySelector('.c3d-goto'), nap = (ms) => new Promise((r) => setTimeout(r, ms));

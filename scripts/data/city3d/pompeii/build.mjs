@@ -15,8 +15,8 @@
 // - Roofs: tiled roofs over everything but the courtyards and gardens, two storeys along the main streets.
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { gzipSync } from 'node:zlib';
-import { union, diff, inter, square, bufferLine, grow, mpArea, inMP, inPoly, segDist, edges, SegIndex, clipLine, len, rng, hash, noise1, natatio } from '../geom.mjs';
-import { Meshes, wall, halfTurn, roof, roofField, floor, rim, box, lathe, quad, stone, beam, drum, pack } from '../mesh.mjs';
+import { union, diff, inter, square, bufferLine, grow, mpArea, inMP, inPoly, segDist, edges, SegIndex, clipLine, len, rng, hash, noise1, natatio, onward } from '../geom.mjs';
+import { MILL, Meshes, wall, halfTurn, roof, roofField, floor, rim, box, lathe, quad, stone, beam, pack } from '../mesh.mjs';
 import { frontFrame, fillOpenings, eaves, balcony as drawBalcony, notice } from '../facade.mjs';
 import { hoursOf } from '../hours.mjs';
 
@@ -656,6 +656,8 @@ for (const [a, b] of edges(AREA)) for (const l of clipLine([a, b], union(sidewal
 
 // ---- Things in and around the buildings ----------------------------------------------------------------------------------
 const crossings = [];
+// Each stone (x, y, the street's direction), for the carts that drive between them (Phase 3, step 3).
+const stones = [];
 // Stepping stones across the two main streets, on each side of the crossroads: carts passed between them.
 {
   const main = streets.filter((s) => s.cls === 'main');
@@ -666,14 +668,16 @@ const crossings = [];
     for (let i = 1; i < s.pts.length; i++) { const sd = segDist([0, 0], s.pts[i - 1], s.pts[i]); if (!best || sd.d < best.d) best = { ...sd, i }; }
     if (!best || best.d > 2) continue;
     const a = s.pts[best.i - 1], b = s.pts[best.i];
-    const L = Math.hypot(b[0] - a[0], b[1] - a[1]), d = [(b[0] - a[0]) / L, (b[1] - a[1]) / L], n = [-d[1], d[0]];
+    const L = Math.hypot(b[0] - a[0], b[1] - a[1]), d0 = [(b[0] - a[0]) / L, (b[1] - a[1]) / L];
     for (const dir of [1, -1]) {
-      const c = [d[0] * dir * (other.f + 1.0), d[1] * dir * (other.f + 1.0)];
+      // (Along the street as it bends: laid straight on from the crossing they stood up to a metre off its middle.)
+      const { p: c, d } = onward(s.pts, [0, 0], [d0[0] * dir, d0[1] * dir], other.f + 1.0), n = [-d[1], d[0]];
       const nS = s.c > 2 ? 3 : 2;
       for (let k = 0; k < nS; k++) {
         const q = (k - (nS - 1) / 2) * (s.c * 2 / nS);
         const p = [c[0] + n[0] * q, c[1] + n[1] * q];
         lathe(M, 'stone', 'both', p, 0, [[0.001, 0], [1, 0], [1, FLOOR], [0.85, FLOOR + 0.02], [0.001, FLOOR + 0.03]], 14, [Math.floor(rand() * 255), 2, SURE.survives, 0], 0.48, 0.3, Math.atan2(d[1], d[0]));
+        stones.push([...p, Math.atan2(d[1], d[0])]);
       }
       crossings.push({ a: [c[0] + n[0] * (s.c + 0.9), c[1] + n[1] * (s.c + 0.9)], b: [c[0] - n[0] * (s.c + 0.9), c[1] - n[1] * (s.c + 0.9)] });
     }
@@ -681,6 +685,9 @@ const crossings = [];
 }
 // What the shops held: counters, jars, mills and ovens, tubs, goods for sale; the crossroads altar.
 const props = { counters: 0, mills: 0, ovens: 0, amphorae: 0 };
+// The mills with room for a beast to walk round them (Phase 3, step 3): there the upper stone, its frame and the donkey
+// are the app's (src/city3d/animals.ts), and only the lower stone stands here.
+const mills = [];
 for (const u of units) {
   if (!u.ops?.length || !['shop', 'bar', 'bakery', 'fullery', 'workshop', 'shrine'].includes(u.use)) continue;
   // A closed shop (v0.87.0): its boards are up, nothing to see.
@@ -710,11 +717,23 @@ for (const u of units) {
     for (let k = 0; k < nj; k++) lathe(M, 'jar', 'both', at(-0.3 - cl / 2 + (cl * (k + 0.5)) / nj, 0.85), FLOOR + 0.951, [[0.24, 0], [0.24, 0.01]], 12, [seed, 2, cert, 0]);
     props.counters++;
   } else if (u.use === 'bakery') {
-    const ov = at(Math.min(1, ow / 4), 4.0);
-    if (!inside(at(Math.min(1, ow / 4), 5.2))) continue;
+    // The oven at the back, if that leaves 1.5 m all round the mill before it; else beside a mill turned by hand.
+    const deep = ow > 2.5 ? [5.2, 5.0, 4.85].find((dd) => inside(at(0, dd + 1.15)) && inside(at(1.15, dd + 1.1)) && inside(at(-1.15, dd + 1.1))) : null;
+    const ov = deep ? at(0, deep) : at(Math.min(1, ow / 4), 4.0);
+    if (!deep && !inside(at(Math.min(1, ow / 4), 5.2))) continue;
     box(M, 'oven', 'both', ov, FLOOR, 2.4, 2.2, 1.0, ang, [seed, 2, cert, 0]);
     lathe(M, 'oven', 'both', ov, FLOOR + 1.0, [[1.05, 0], [1.0, 0.35], [0.85, 0.7], [0.55, 1.0], [0.001, 1.15]], 16, [seed, 2, cert, 0]);
     props.ovens++;
+    if (deep) {
+      const mp = at(0, 2.2);
+      lathe(M, 'mill', 'both', mp, FLOOR, MILL.lower, 18, [seed, 2, cert, 0]);
+      lathe(M, 'mill', 'now', mp, FLOOR + 0.6, MILL.upper, 18, [seed, 2, cert, 0]);
+      const shop = shops[shops.length - 1];
+      shop.post = at(ow / 2 - 0.45, 0.7).map((v) => Math.round(v * 100) / 100);
+      mills.push({ at: mp.map((v) => Math.round(v * 100) / 100), hours: shop.hours });
+      props.mills++;
+      continue;
+    }
     const nm = ow > 3.2 ? 2 : 1;
     for (let k = 0; k < nm; k++) {
       const mp = at(nm === 2 ? (k ? 1 : -1) * 1.1 : 0, 2.2);
@@ -767,7 +786,7 @@ for (const c of courts) for (const p of c.cols) {
 // awnings over some shop fronts on poles at the kerb (holes for such poles survive in some kerbs), baskets of fruit and
 // vegetables, loaves outside the bakeries, amphorae of wine and oil by the doors, sacks of grain at the workshops, jugs
 // on the bars' counters; carts left in the side streets. Chosen by a hash of the place, so nothing else moves.
-const LIFE = { awnings: 0, baskets: 0, loaves: 0, amphorae: 0, sacks: 0, jugs: 0, carts: 0 };
+const LIFE = { awnings: 0, baskets: 0, loaves: 0, amphorae: 0, sacks: 0, jugs: 0 };
 const AMPH = [[0.001, 0], [0.06, 0.05], [0.17, 0.35], [0.2, 0.6], [0.16, 0.8], [0.06, 0.95], [0.05, 1.08], [0.001, 1.1]];
 const SACK = [[0.001, 0], [0.2, 0], [0.25, 0.12], [0.24, 0.4], [0.17, 0.56], [0.07, 0.63], [0.001, 0.64]];
 const JUG = [[0.001, 0], [0.05, 0], [0.075, 0.07], [0.07, 0.15], [0.035, 0.21], [0.04, 0.26], [0.001, 0.26]];
@@ -851,39 +870,6 @@ for (const u of units) {
     for (let k = 0; k < nj - 1; k++) { lathe(M, 'amphora', 'then', at(-0.3 - cl / 2 + (cl * (k + 1)) / nj, 0.72), FLOOR + 0.95, JUG, 8, E(25 + k)); LIFE.jugs++; }
   }
 }
-// Carts left by the kerb, one in each main street (the lanes here are too narrow to leave one in): a box on two solid
-// wheels, its shafts down on the paving.
-for (const s of streets.filter((x) => x.cls === 'main')) {
-  const line = clipLine(s.pts, grow(AREA, -6))[0];
-  if (!line || line.length < 2) continue;
-  // About 30 metres from the crossing, by the street's left kerb.
-  let at = null;
-  for (let i = 1; i < line.length && !at; i++) {
-    const a = line[i - 1], b = line[i], L = Math.hypot(b[0] - a[0], b[1] - a[1]);
-    const d = [(b[0] - a[0]) / L, (b[1] - a[1]) / L], n = [-d[1], d[0]];
-    for (let t = 0; t <= L && !at; t += 0.5) {
-      const p = [a[0] + d[0] * t, a[1] + d[1] * t];
-      const c = [p[0] + n[0] * (s.c - 0.72), p[1] + n[1] * (s.c - 0.72)];
-      if (Math.hypot(...p) > 28 && Math.hypot(...p) < 45 && inMP(c, carriage) && inMP([c[0] + d[0] * 2.8, c[1] + d[1] * 2.8], carriage) && inMP([c[0] - d[0] * 1.2, c[1] - d[1] * 1.2], carriage)) at = { c, d, n };
-    }
-  }
-  if (!at) continue;
-  const { c, d, n } = at;
-  const e = [Math.floor(hash(c[0], c[1], 1) * 255), 2, SURE.imagined, 0], ang = Math.atan2(d[1], d[0]);
-  const P = (al, ac, z) => [c[0] + d[0] * al + n[0] * ac, c[1] + d[1] * al + n[1] * ac, z];
-  box(M, 'wood', 'then', c, 0.74, 2.1, 1.1, 0.07, ang, e);
-  for (const [al, ac, w, dd] of [[0, 0.52, 2.1, 0.06], [0, -0.52, 2.1, 0.06], [1.02, 0, 0.06, 1.1], [-1.02, 0, 0.06, 1.1]]) {
-    const q = P(al, ac, 0);
-    box(M, 'wood', 'then', [q[0], q[1]], 0.81, w, dd, 0.34, ang, e);
-  }
-  drum(M, 'wood', 'then', P(0, 0, 0.58), n, 0.045, 1.5, 8, e);
-  for (const s2 of [-1, 1]) drum(M, 'wood', 'then', P(0, s2 * 0.68, 0.58), n, 0.58, 0.11, 18, e);
-  // The shafts, from under the box to the ground two metres ahead.
-  for (const s2 of [-0.36, 0.36]) beam(M, 'wood', 'then', P(-0.9, s2, 0.76), P(2.6, s2 * 0.75, 0.04), 0.08, 0.09, e);
-  // A load: sacks and two amphorae lying down.
-  for (let k = 0; k < 3; k++) { const q = P(-0.55 + k * 0.42, -0.2, 0); lathe(M, 'cloth', 'then', [q[0], q[1]], 0.81, SACK, 9, [e[0], 2, SURE.imagined, 0], 1, 0.8, ang); }
-  LIFE.carts++;
-}
 console.log('street life', LIFE);
 // ---- The plan and the meshes ------------------------------------------------------------------------------------------
 const r2 = (v) => Math.round(v * 100) / 100;
@@ -911,7 +897,7 @@ const plan = {
   crossings: crossings.map((c) => ({ a: c.a.map(r2), b: c.b.map(r2) })),
   places: planPlaces,
   kinds: Object.fromEntries(Object.entries(TXT.kinds).map(([k, v]) => [k, { name: loc(v.name), text: loc(v.text), today: loc(v.today) }])),
-  shops,
+  shops, mills, stones: stones.map((q) => q.map(r2)),
   // The street doors, for the people who live behind them: where they step out (x, y), and which way is in.
   doors: units.filter((u) => u.use === 'door' || u.use === 'bathsdoor').map((u) => { const { p } = pointAt(u.r, u.mid), n = u.nin; return [p[0] - n[0] * 0.75, p[1] - n[1] * 0.75, Math.atan2(n[1], n[0])].map(r2); }),
   gardens: courts.filter((c) => c.kind !== 'compluvium' && c.kind !== 'pool').map((c) => ({ kind: c.kind, rings: c.mp.map((p) => ring2(p[0])) })),

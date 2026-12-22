@@ -115,6 +115,14 @@ export class Streets {
     this.edges.push({ a, b, pts, cum, len, w, open });
   }
 
+  /** Closes the stretch of street a place is on, from corner to corner: no way goes through it any more. */
+  shut(p: Spot, reach: number) {
+    const on = this.by(p, reach);
+    if (!on) return;
+    for (const l of this.next) for (let i = l.length - 1; i >= 0; i--) if (l[i][0] === on.e) l.splice(i, 1);
+    this.trees.clear();
+  }
+
   /** The street a place is by, `reach` metres off at most; `open`: the open square it is in, not a street beside it. */
   by(p: Spot, reach = 7, open = false): On | null {
     let best: On | null = null, bd = reach;
@@ -180,6 +188,16 @@ export class Streets {
     for (let n = out; n !== inn; ) { const e = this.edges[by[n]], back = e.b === n; legs.push({ e: by[n], from: back ? e.len : 0, to: back ? 0 : e.len }); n = back ? e.a : e.b; }
     legs.push({ e: q.e, from: inn === b.a ? 0 : b.len, to: q.s });
     return legs.filter((l) => Math.abs(l.from - l.to) > 0.02);
+  }
+
+  /** The middle of the road from one place to another, corner by corner, for the carts and the pack animals. */
+  road(p: On, q: On): Spot[] {
+    const line: Spot[] = [];
+    for (const l of this.legs(p, q)) {
+      const e = this.edges[l.e], pts = piece(e.pts, e.cum, l.from, l.to);
+      for (const x of pts) if (!line.length || dist(line[line.length - 1], x) > 0.25) line.push(x);
+    }
+    return line;
   }
 
   /** The line someone walks from one place to another: along the pavement they set out on, over the road on the way if

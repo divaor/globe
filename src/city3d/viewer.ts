@@ -23,6 +23,8 @@ import { fieldsMap, scenery } from './scenery';
 import { Clouds } from './clouds';
 import { TownLight, type Time, type VertexLight } from './townlight';
 import type { Day } from './day';
+import type { Animals } from './animals';
+import { beastCard } from './beast-cards';
 import type { Folk } from './folk';
 import { WalkMap, type Spot } from './walkmap';
 import { Shutters } from './shops';
@@ -38,19 +40,20 @@ export interface Place { id: string; kind: string; name: T5; own?: string; addr?
 export interface Shop { at: XY; face: number; kind: string; w: number; h?: number; in?: number; hours?: [number, number] }
 /** A street door that stays shut: where one steps out, and which way is in. */
 export type Door = [number, number, number];
+export interface Mill { at: XY; hours: [number, number] }
 interface MeshIdx { mat: string; layer: 'then' | 'now' | 'both'; /** The tile's middle (v0.83.0). */ o?: XY; n: number; ni: number; pos: number; nrm: number; uv?: number; ext: number; idx: number }
 export interface Plan {
   origin: XY; angle: number; half: number; floor: number;
   streets: { name: string; cls: string; c: number; f: number; lines: XY[][] }[];
   crossings: { a: XY; b: XY }[];
   places: Place[]; kinds: Record<string, { name: T5; text: T5; today: T5 }>;
-  shops: Shop[]; doors?: Door[]; gardens: { kind: string; rings: XY[][] }[]; blocks: XY[][];
+  shops: Shop[]; /** The mills a beast turns: where, and when their bakery is open. */ mills?: Mill[]; /** The stepping stones: x, y, the street's direction. */ stones?: Door[]; doors?: Door[]; gardens: { kind: string; rings: XY[][] }[]; blocks: XY[][];
   meshes: MeshIdx[]; bin: string;
 }
 /** The whole town (v0.83.0): every block, the town wall, the landmarks, from the air; the crossroads apart. */
 export interface Town {
   origin: XY; floor: number; bounds: [number, number, number, number]; ring: XY[];
-  streets: { name: string; cls: string; lines: XY[][] }[];
+  streets: { name: string; cls: string; /** half the carriageway */ c?: number; lines: XY[][] }[];
   /** Every street's line and the middle of its pavements, for the people (v0.84.0). */
   walks: { w: number; line: XY[] }[];
   places: Place[]; kinds: Record<string, { name: T5; text: T5; today: T5 }>;
@@ -60,7 +63,7 @@ export interface Town {
   spots: { id: string; name: T5; at: XY; dist: number }[];
   /** The dug-out part of the town (outer rings). */
   dug: XY[][];
-  shops?: Shop[]; doors?: Door[];
+  shops?: Shop[]; mills?: Mill[]; stones?: Door[]; doors?: Door[];
   meshes: MeshIdx[]; bin: string;
   /** The insides of the houses to walk into (v0.85.0): a file of their own, loaded once the town is on the screen. */
   inside?: { meshes: MeshIdx[]; bin: string };
@@ -156,7 +159,7 @@ export class City3DView {
   /** For tests (scripts/smoke): what the view is showing. */
   readonly info = {
     state: 'loading' as 'loading' | 'ready' | 'error', error: '', epoch: 'then' as Epoch, view: 'fly' as View, sure: false, hour: 10.5,
-    meshes: 0, triangles: 0, fps: 0, frames: 0, card: null as string | null, labels: 0, people: 0, split: 0.5, bytes: 0, loadMs: 0,
+    meshes: 0, triangles: 0, fps: 0, frames: 0, card: null as string | null, labels: 0, people: 0, animals: 0, split: 0.5, bytes: 0, loadMs: 0,
     /** What draws it (Look 1): three's renderer on 'webgpu' or on 'webgl2'. */
     renderer: '' as '' | 'webgpu' | 'webgl2',
     /** The houses' insides (v0.85.0): 'none' (no such file), 'loading', 'ready' or 'error'. */
@@ -228,7 +231,7 @@ export class City3DView {
   private goneTo: { id: string; at: XY } | null = null;
   private walk = { yaw: 0, pitch: -0.05, pos: new THREE.Vector3(), goal: null as THREE.Vector3 | null, /** The corners still to walk by, how fast, and whether the eye turns that way (not once the finger turned it). */ way: [] as Spot[], speed: 3.2, turn: true, /** Where the eye turns to at the way's end. */ look: null as number | null, keys: new Set<string>(), /** Where the camera flew before the walk, and where the walk began. */ fly: null as { pos: THREE.Vector3; target: THREE.Vector3; from: THREE.Vector3 } | null };
   /** Where one can walk (walkmap.ts): null until it has loaded, or without its file. */
-  private walkMap: WalkMap | null = null;
+  walkMap: WalkMap | null = null;
   private walkMapAsked: Promise<void> | null = null;
   /** The trees and shrubs (plants.ts): null until they have loaded; until then, or without their file, the simple ones of the
    * town's meshes stand. */
@@ -1076,7 +1079,10 @@ export class City3DView {
   }
 
   private tap(x: number, y: number) {
-    const hit = this.hit(x, y);
+    const hit = this.hit(x, y), epoch = this.epochAt(x - this.canvas.getBoundingClientRect().left);
+    // An animal or a cart in front of it.
+    const beast = epoch === 'then' ? this.animals?.beasts.hit(this.ray.ray, hit?.distance ?? 400) : null;
+    if (beast) { this.renderCard({ ...beastCard(beast.card), sub: [] }, epoch); return; }
     if (!hit) { this.hideCard(); return; }
     const mat = (hit.object as THREE.Mesh).userData.mat as string;
     const n = hit.face ? hit.face.normal.clone().transformDirection(hit.object.matrixWorld) : new THREE.Vector3(0, 1, 0);
@@ -1087,7 +1093,7 @@ export class City3DView {
     }
     // A wall's face: the building is on the far side of it.
     const p: XY = [hit.point.x - n.x * 0.3, -(hit.point.z - n.z * 0.3)];
-    this.showCard(p, this.epochAt(x - this.canvas.getBoundingClientRect().left), mat);
+    this.showCard(p, epoch, mat);
   }
 
   /** The card of what is at a plan point: a known place (a house, the baths, a bakery), else the shop or workshop
@@ -1342,6 +1348,8 @@ export class City3DView {
   shutters: Shutters | null = null;
   /** AD 79's people and their day (day.ts). */
   day: Day | null = null;
+  /** The carts, the pack animals, the mills' donkeys and the dogs, once they are here (animals.ts). */
+  animals: Animals | null = null;
   /** Seconds gone by since the clock last showed a new minute: the day goes on by itself, as slowly as a real one. */
   private passed = 0;
   /** How often the hour has been set by hand: whoever follows the clock then has to jump. */

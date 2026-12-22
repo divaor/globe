@@ -100,6 +100,23 @@ export class SegIndex {
   }
 }
 
+/** The place `far` metres along a line from a point on it, towards `dir`, and which way the line goes there. */
+export function onward(pts, from, dir, far) {
+  let best = null;
+  for (let i = 1; i < pts.length; i++) { const sd = segDist(from, pts[i - 1], pts[i]); if (!best || sd.d < best.d) best = { d: sd.d, i }; }
+  const a = pts[best.i - 1], b = pts[best.i], ahead = (b[0] - a[0]) * dir[0] + (b[1] - a[1]) * dir[1] >= 0;
+  const way = [from, ...(ahead ? pts.slice(best.i) : pts.slice(0, best.i).reverse())];
+  let left = far, d = dir;
+  for (let i = 1; i < way.length; i++) {
+    const [p, q] = [way[i - 1], way[i]], L = Math.hypot(q[0] - p[0], q[1] - p[1]);
+    if (L < 1e-6) continue;
+    d = [(q[0] - p[0]) / L, (q[1] - p[1]) / L];
+    if (left <= L) return { p: [p[0] + d[0] * left, p[1] + d[1] * left], d };
+    left -= L;
+  }
+  const e = way.at(-1);
+  return { p: [e[0] + d[0] * left, e[1] + d[1] * left], d };
+}
 /** The parts of a line inside a MultiPolygon, as lines. */
 export function clipLine(pts, mp) {
   const E = edges(mp), out = [];
