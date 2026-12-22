@@ -1759,6 +1759,11 @@ turning stone in Blender from nothing but their measures (`make`, about a minute
 `beast-gait.ts` works out their steps, `beasts.ts` and `beast-look.ts` draw them, and `animals.ts` brings those near the camera
 to life. `scripts/test/beasts.mjs` checks it on the real town (`npm run test:beasts`; part of `npm run check:data`). After a
 change to the streets, the stepping stones or the bakeries, run both builds, then `light.mjs`, `walk.mjs` and `land.mjs`.
+Following someone (Phase 3, step 4): `src/city3d/lives.ts` has the stops of four invented people as plain data, `life-texts.ts`
+their stories, and `follow.ts` the camera behind them and the panel; anyone else can be followed from the card a tap on them
+opens (`folk-cards.ts`). `roles.ts` says who is enslaved, freed or free. `scripts/test/pompeii-lives.mjs` tries the four days on the
+real town (`npm run test:pompeii-lives`; part of `npm run check:data`). Sound: `hear.ts` works out what can be heard from where one
+stands and `sound.ts` plays it; the recordings, cut by `scripts/data/city3d/sounds.mjs`, are listed in `sounds.ts` (`npm run test:sound`).
 
 **Today's cities at past dates** (`scripts/data/cities/build-modern.mjs` builds `public/data/cities/modern.json`,
 v0.69.0; the format in `scripts/data/cities/modern/README.md`): the cities of `modern-pick.mjs` (the app's cities of

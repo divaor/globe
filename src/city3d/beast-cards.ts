@@ -25,7 +25,7 @@ export function beastCard(of: BeastCard): { name: string; text: string; today: s
     };
     case 'mill': return {
       name: L('A flour mill', 'Un molino de harina'),
-      text: L('A blindfolded donkey and a man push the upper stone round; the grain runs down between the two stones and comes out below as flour. There was hardly room to walk: in one bakery 60 to 85 cm between mill and wall.', 'Un burro con los ojos vendados y un hombre hacen girar la piedra de arriba; el grano baja entre las dos piedras y sale por debajo hecho harina. Apenas había sitio para andar: en una panadería, entre 60 y 85 cm del molino a la pared.'),
+      text: L('A blindfolded donkey and a man, enslaved, push the upper stone round; the grain runs down between the two stones and comes out below as flour. There was hardly room to walk: in one bakery 60 to 85 cm between mill and wall.', 'Un burro con los ojos vendados y un hombre esclavizado hacen girar la piedra de arriba; el grano baja entre las dos piedras y sale por debajo hecho harina. Apenas había sitio para andar: en una panadería, entre 60 y 85 cm del molino a la pared.'),
       today: L('Many of the stones still stand in the bakeries. In one, dug in 2023, the ring the animals walked is cut into the basalt floor.', 'Muchas de las piedras siguen en pie en las panaderías. En una, excavada en 2023, el círculo que recorrían los animales está tallado en el suelo de basalto.'),
       note: L('The wooden frame is reconstructed; only the stones survived.', 'El armazón de madera está reconstruido; solo se conservaron las piedras.'),
     };

@@ -11035,6 +11035,25 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
     return { trips: A.road.trips.length, dogs: A.dogs.length, onRoad: A.traffic.boxes.length, moved, turns, stopped, kinds };
   });
   check(farm && farm.trips > 400 && farm.dogs > 40 && farm.onRoad > 0 && farm.moved && farm.turns && farm.stopped && /cart/.test(farm.kinds) && /mill/.test(farm.kinds), `the animals and carts of AD 79 are about (${JSON.stringify(farm)})`);
+  // Following someone (Phase 3, step 4): one of the four from the list, their next stop by the arrow, their story told; then
+  // whoever is tapped in the street, with their card; and on one's own again.
+  const led = await F(async () => {
+    const v = window.atlas.city3d.view, sel = document.querySelectorAll('.c3d-goto')[1], nap = (ms) => new Promise((r) => setTimeout(r, ms));
+    const names = [...sel.options].slice(1).map((o) => o.textContent), title = () => document.querySelector('.c3d-life-title')?.textContent ?? '';
+    sel.value = 'water'; sel.dispatchEvent(new Event('change')); await nap(900);
+    const first = title(), at = v.clock;
+    document.querySelector('.c3d-life-nav .icon-btn:last-child').click(); await nap(1500);
+    const w = v.crowd.body(v.following.soul), near = w ? Math.hypot(w.x - v.camera.position.x, w.z - v.camera.position.z) : 99, jug = w?.clip, next = title(), later = v.clock > at;
+    document.querySelector('.c3d-life .c3d-card-x').click(); await nap(300);
+    const free = !v.following && !document.querySelector('.c3d-life') && v.info.view === 'walk';
+    const other = v.folk.then.people.find((p) => p.on && p.here > 0.9 && v.crowd.soul(p) && !v.crowd.soul(p).life);
+    if (other) v.personCard(other);
+    const card = document.querySelector('.c3d-card')?.textContent ?? '';
+    document.querySelector('.c3d-follow')?.click(); await nap(500);
+    const them = v.info.following; v.unfollow();
+    return { names: names.length, first, next, later, near: +near.toFixed(1), jug, free, card: /nslaved|orn free/.test(card), them };
+  });
+  check(led.names === 4 && /First light/.test(led.first) && /first jug/.test(led.next) && led.later && led.near < 6 && led.free && led.card && !!led.them, `someone's day can be followed (${JSON.stringify(led)})`);
   await hourAt(10); await wait(300);
   // Go to while walking: set down there on foot, though no street leads in; and from low over a place, Walk starts there.
   const stood = await F(async () => {

@@ -13,7 +13,7 @@ export type RGB = [number, number, number];
 /** What someone wears, in linear light: their first cloth and second, skin, hair, a border or stripes, shoes and belt. */
 export interface Look { cloth: RGB; cloth2: RGB; skin: RGB; hair: RGB; trim: RGB; leather: RGB; /** the tunic's stripes */ stripes?: boolean }
 /** One person: where, which way (0: facing +z), what they are doing. */
-export interface Who { /** 0 (not there) to 1: coming and going at a door */ here: number; kind: number; x: number; y: number; z: number; yaw: number; scale: number; look: Float32Array; clip: Clip; /** how far through it, 0 to 1 */ at: number; was: Clip; wasAt: number; /** 1 to 0 while changing from one to the other */ fade: number; lod: number; on: boolean }
+export interface Who { /** 0 (not there) to 1: coming and going at a door */ here: number; kind: number; x: number; y: number; z: number; yaw: number; scale: number; look: Float32Array; clip: Clip; /** how far through it, 0 to 1 */ at: number; was: Clip; wasAt: number; /** 1 to 0 while changing from one to the other */ fade: number; lod: number; on: boolean; /** what they do with the animals (animals.ts), who have no day of their own */ part?: 'miller' | 'leader' | 'driver' }
 
 interface File { bones: string[]; people: { name: string; height: number; child: boolean; joints: number[][]; lods: { v: number; i: number; at: number[] }[] }[] }
 
@@ -63,6 +63,8 @@ export class Few {
   }
 }
 
+/** The movements that go by the ground covered. */
+const STEPS = new Set<Clip>(['walk', 'run', 'push', 'carry', 'hold']);
 /** The row of the movements' picture for a moment of a movement. */
 const rowOf = (c: Clip, at: number) => START[c] + (at - Math.floor(at)) * CLIPS[c].rows;
 
@@ -72,6 +74,8 @@ export class Folk {
   readonly people: Who[] = [];
   /** How far each kind goes in one whole walk, for a person of the file's own size. */
   private readonly strides: number[];
+  /** Each kind's right shoulder, where a jug is carried, from where they stand (m, for a person of the file's own size). */
+  readonly shoulders: number[][];
   private readonly bounds: number[];
   private readonly few: Few[][];
   private readonly sphere = new THREE.Sphere(new THREE.Vector3(), 1.25);
@@ -103,6 +107,7 @@ export class Folk {
     const file = JSON.parse(new TextDecoder().decode(new Uint8Array(buf, 16, head[2]))) as File, from = 16 + head[2];
     if (file.bones.some((b, i) => b !== BONES[i])) throw new Error('other bones');
     this.names = file.people.map((p) => p.name);
+    this.shoulders = file.people.map((p) => p.joints[BONES.indexOf('upperarm_r')]);
     const { map, stride, bound } = bake(file.people.map((p) => ({ joints: p.joints, manner: MANNER[p.name] ?? PLAIN })));
     this.strides = stride; this.bounds = bound;
     const near = folkMaterial(true, skins, map, scans, town, time) as THREE.Material, far = folkMaterial(false, skins, map, scans, town, time) as THREE.Material;
@@ -141,13 +146,27 @@ export class Folk {
     if (w.clip === clip) return;
     w.was = w.clip; w.wasAt = w.at; w.fade = 1;
     w.clip = clip;
-    if (clip === 'walk' || clip === 'run' || clip === 'push') w.at = 0.12; // a foot already under them
+    if (STEPS.has(clip)) w.at = 0.12; // a foot already under them
   }
 
   /** Someone's movement goes on: `speed` (m/s) for a walk or a run, whose steps go with the ground covered. */
   go(w: Who, dt: number, speed: number) {
-    w.at += w.clip === 'walk' || w.clip === 'run' || w.clip === 'push' ? (speed * dt) / ((w.clip === 'run' ? this.bounds[w.kind] : this.strides[w.kind] * (w.clip === 'push' ? 0.74 : 1)) * w.scale) : dt / CLIPS[w.clip].seconds;
+    w.at += STEPS.has(w.clip) ? (speed * dt) / ((w.clip === 'run' ? this.bounds[w.kind] : this.strides[w.kind] * (w.clip === 'push' ? 0.74 : 1)) * w.scale) : dt / CLIPS[w.clip].seconds;
     if (w.fade > 0) w.fade = Math.max(0, w.fade - dt / 0.45);
+  }
+
+  /** Whoever a ray (a tap) meets first, nearer than `far`: a post a little wider than they are, wider still far off. */
+  hit(ray: THREE.Ray, far: number): { who: Who; d: number } | null {
+    let best: { who: Who; d: number } | null = null;
+    const o = ray.origin, r = ray.direction, a = r.x * r.x + r.z * r.z;
+    for (const w of this.people) {
+      if (!w.on || w.here < 0.5) continue;
+      const x = w.x - o.x, z = w.z - o.z, t = a > 1e-6 ? (x * r.x + z * r.z) / a : 0;
+      if (t <= 0.3 || t > (best?.d ?? far)) continue;
+      const wide = 0.27 + t * 0.006, y = o.y + r.y * t - w.y;
+      if (Math.hypot(x - r.x * t, z - r.z * t) < wide && y > -0.05 && y < 1.75 * w.scale + t * 0.004) best = { who: w, d: t };
+    }
+    return best;
   }
 
   /** Those in view, in the versions their distances ask for. */

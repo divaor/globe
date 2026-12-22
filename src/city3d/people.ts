@@ -47,6 +47,7 @@ export async function addPeople(view: City3DView) {
     if (of === 'now') { settle(folk, visitors(view, folk, rng(1979)), of); return; }
     const day = (view.day = await townsDay(view));
     if (view.closed) return;
+    view.offerLives();
     // The animals, when they are here, before the people: a leader's place is then this frame's own.
     let beasts: ((dt: number) => void) | null = null;
     const crowd = townOf79(view, folk, day);

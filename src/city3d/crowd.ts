@@ -4,24 +4,28 @@
 // goes on by itself; when the slider jumps, everyone is at once where that hour finds them.
 import * as THREE from 'three';
 import { MeshStandardNodeMaterial } from 'three/webgpu';
-import { Day, playerAt, type Do, type Game, type Soul } from './day';
+import { Day, playerAt, type Do, type Game, type Load, type Soul } from './day';
 import type { Folk, Who } from './folk';
+import type { Clip } from './gait';
+import { NOTICE, STALL } from './lives';
 import { lightUp } from './materials';
 import { THEN, PEOPLE, type City3DView } from './viewer';
 import { Lane, feet, rng, turnTo } from './walkers';
-import { wearThen } from './wear';
+import { wearLife, wearThen } from './wear';
 
 /** How many bodies there are, on the full and the light tier; and how far off a shopkeeper at the back of a shop is
  * still worth one (m). */
 const BODIES = { full: 300, light: 230 }, KEEPER = 45;
-const SHOWN: Record<Do, 'counter' | 'look' | 'stand' | 'talk' | 'listen' | 'nuts'> = { in: 'stand', counter: 'counter', look: 'look', stand: 'stand', talk: 'talk', listen: 'listen', nuts: 'nuts', ball: 'stand', tag: 'stand' };
+const SHOWN: Record<Do, 'counter' | 'look' | 'stand' | 'talk' | 'listen' | 'nuts' | 'tread' | 'sweep'> = { in: 'stand', counter: 'counter', look: 'look', stand: 'stand', talk: 'talk', listen: 'listen', nuts: 'nuts', ball: 'stand', tag: 'stand', tread: 'tread', sweep: 'sweep' };
+/** How they walk with something to carry. */
+const LADEN: Record<Load, Clip> = { jug: 'carry', bread: 'hold', cloth: 'hold' };
 /** The ball game: how long each has the ball (s), and how much of that it flies. */
 const TURN = 1.6, FLIES = 1.22;
 
 interface Body {
   who: Who; soul: Soul | null; /** the stay they are at, or on the way to */ i: number;
   lane: Lane | null; s: number; pace: number; /** a word with someone they met (s left) */ pause: number; to: Body | null; met: Body | null;
-  /** how far they step aside for those who come towards them (m) */ dodge: number;
+  /** how far they step aside for those who come towards them (m), and that as it is now: round a corner it turns with them */ dodge: number; ox: number; oz: number;
   going: boolean; /** at the kerb, for a cart to pass */ waits: boolean;
 }
 
@@ -39,8 +43,19 @@ export async function townsDay(view: City3DView): Promise<Day> {
     fountains: (town?.places ?? []).filter((p) => p.kind === 'fountain').map((p) => p.at),
     gates: (town?.places ?? []).filter((p) => p.kind === 'gate').map((p) => p.at),
     square: sq && town ? { from: sq.from, to: sq.to, half: sq.half, school: sq.school, clear: Object.values(def.stands ?? {}).map((s) => s.at) } : null,
-    rise: view.sun.rise, set: view.sun.set,
+    lives: town ? def.lives : undefined, rise: view.sun.rise, set: view.sun.set,
   }).makeSlowly(() => new Promise((r) => { setTimeout(r); }));
+}
+
+/** The crowd as the rest of the view asks about it: whose body is whose, for a tap and for following someone. */
+export interface Crowd { body(soul: Soul): Who | null; soul(who: Who): Soul | null }
+
+/** Where someone is at an hour, by their day alone: for the camera that follows them, wherever they are. */
+export function placeOf(day: Day, s: Soul, hour: number): { x: number; z: number; yaw: number; i: number; walking: boolean } {
+  const { i, on } = Day.at(s, hour), st = s.stays[i];
+  if (on < 0) { const p = st.do === 'in' && st.via ? st.via : st.p; return { x: p[0], z: p[1], yaw: st.yaw, i, walking: false }; }
+  const l = new Lane(day.way(s, i), 0), q = l.at(Math.min(1, on / Math.max(1e-6, st.from - s.stays[i - 1].till)) * l.len);
+  return { x: q.x, z: q.z, yaw: Math.atan2(q.dx, q.dz), i, walking: true };
 }
 
 export function townOf79(view: City3DView, folk: Folk, day: Day): (dt: number) => void {
@@ -48,10 +63,14 @@ export function townOf79(view: City3DView, folk: Folk, day: Day): (dt: number) =
   for (let i = 0; i < BODIES.full; i++) {
     const who = folk.add('worker', wearThen(r, 'worker'), 1, r());
     who.on = false; who.here = 0;
-    const b: Body = { who, soul: null, i: 0, lane: null, s: 0, pace: 1, pause: 0, to: null, met: null, dodge: 0, going: false, waits: false };
+    const b: Body = { who, soul: null, i: 0, lane: null, s: 0, pace: 1, pause: 0, to: null, met: null, dodge: 0, ox: 0, oz: 0, going: false, waits: false };
     bodies.push(b); spare.push(b);
   }
-  const ground = feet(view, 'then'), lanes = new Map<number, Lane>(), play = new Play(view, folk, day.games);
+  const ground = feet(view, 'then'), lanes = new Map<number, Lane>(), play = new Play(view, folk, day.games), things = new Things(view, folk);
+  const people = new Map(bodies.map((b) => [b.who, b]));
+  view.crowd = { body: (s) => by.get(s)?.who ?? null, soul: (w) => people.get(w)?.soul ?? null };
+  /** How they walk: with what they carry on this way, if anything. */
+  const gait = (b: Body): Clip => { const load = b.lane && b.soul!.stays[b.i].with; return load ? LADEN[load] : 'walk'; };
   const laneOf = (s: Soul, i: number) => {
     const k = s.id * 64 + i;
     let l = lanes.get(k);
@@ -80,16 +99,16 @@ export function townOf79(view: City3DView, folk: Folk, day: Day): (dt: number) =
   const put = (b: Body, soul: Soul, i: number, s: number, here: number) => {
     const w = b.who, st = soul.stays[i];
     if (b.soul !== soul) {
-      const q = rng(soul.id * 7919 + 11), kid = soul.kind === 'boy' || soul.kind === 'girl';
-      folk.dress(w, soul.kind, wearThen(q, soul.kind), kid ? 0.86 + q() * 0.3 : 0.95 + q() * 0.1);
+      const q = rng(soul.id * 7919 + 11), kid = soul.kind === 'boy' || soul.kind === 'girl', L = soul.life;
+      folk.dress(w, soul.kind, L ? wearLife(q, L.kind, L.wear) : wearThen(q, soul.kind), L ? L.scale : kid ? 0.86 + q() * 0.3 : 0.95 + q() * 0.1);
       b.soul = soul; by.set(soul, b);
       w.at = q(); w.fade = 0; w.lod = 2;
     }
     w.on = true; w.here = here;
-    b.i = i; b.pause = 0; b.to = b.met = null; b.dodge = 0; b.going = b.waits = false; b.pace = 1; b.s = Math.max(0, s);
+    b.i = i; b.pause = 0; b.to = b.met = null; b.dodge = b.ox = b.oz = 0; b.going = b.waits = false; b.pace = 1; b.s = Math.max(0, s);
     b.lane = s >= 0 ? laneOf(soul, i) : null;
     w.fade = 0;
-    if (b.lane) { const q = b.lane.at(s); w.clip = 'walk'; w.x = q.x; w.z = q.z; w.yaw = Math.atan2(q.dx, q.dz); } else { w.clip = SHOWN[st.do]; w.x = st.p[0]; w.z = st.p[1]; w.yaw = st.yaw; }
+    if (b.lane) { const q = b.lane.at(s); w.clip = gait(b); w.x = q.x; w.z = q.z; w.yaw = Math.atan2(q.dx, q.dz); } else { w.clip = SHOWN[st.do]; w.x = st.p[0]; w.z = st.p[1]; w.yaw = st.yaw; }
     w.y = floor;
     w.y = ground.at(w, floor);
   };
@@ -99,9 +118,12 @@ export function townOf79(view: City3DView, folk: Folk, day: Day): (dt: number) =
   /** Gives bodies to those near who have none, a part of the town at a time (`all`: the whole town now). */
   const gather = (hour: number, all: boolean) => {
     const { x, z, R, most } = reach(), found: { soul: Soul; i: number; s: number; d: number }[] = [];
+    // Whoever is being followed, before all others.
+    const star = view.following?.soul;
+    if (star && !by.has(star)) { const at = near(star, hour, x, z, R); if (at) found.push({ soul: star, ...at, d: 0 }); }
     for (let n = all ? day.souls.length : Math.ceil(day.souls.length / 9); n > 0; n--) {
       const soul = day.souls[next++ % day.souls.length];
-      if (by.has(soul)) continue;
+      if (by.has(soul) || soul === star) continue;
       const at = near(soul, hour, x, z, R);
       if (at) found.push({ soul, ...at });
     }
@@ -136,16 +158,16 @@ export function townOf79(view: City3DView, folk: Folk, day: Day): (dt: number) =
     if (b.pause > 0) {
       b.pause -= dt;
       if (b.to) turnTo(w, Math.atan2(b.to.who.x - w.x, b.to.who.z - w.z), dt);
-      if (b.pause <= 0) { folk.doing(w, 'walk'); b.pace = 0.2; b.to = null; }
+      if (b.pause <= 0) { folk.doing(w, gait(b)); b.pace = 0.2; b.to = null; }
       folk.go(w, dt, 0);
       return;
     }
     // A cart or a loaded animal goes first.
     if (w.lod < 2 && view.animals) {
       const a = l.at(b.s + 0.05), stop = view.animals.traffic.inWay(w.x, w.z, a.dx, a.dz, soul.speed);
-      if (stop !== b.waits) { b.waits = stop; folk.doing(w, stop ? 'stand' : 'walk'); if (!stop) b.pace = 0.2; }
+      if (stop !== b.waits) { b.waits = stop; folk.doing(w, stop ? 'stand' : gait(b)); if (!stop) b.pace = 0.2; }
       if (stop) { folk.go(w, dt, 0); return; }
-    } else if (b.waits) { b.waits = false; folk.doing(w, 'walk'); }
+    } else if (b.waits) { b.waits = false; folk.doing(w, gait(b)); }
     b.pace = Math.min(1, b.pace + dt * 1.6);
     const v = soul.speed * b.pace, q = l.at((b.s += v * dt));
     // Aside for whoever comes the other way, each to their own right, and for whoever is slower ahead; near by only.
@@ -161,7 +183,10 @@ export function townOf79(view: City3DView, folk: Folk, day: Day): (dt: number) =
       // (Side: + to their right, as they walk.)
     }
     b.dodge += (Math.max(-0.7, Math.min(0.7, aside)) - b.dodge) * Math.min(1, dt * 3.2);
-    let x = q.x - q.dz * b.dodge, z = q.z + q.dx * b.dodge;
+    // (No faster than a quick step sideways, also where the way turns.)
+    const ax = -q.dz * b.dodge - b.ox, az = q.dx * b.dodge - b.oz, off = Math.hypot(ax, az), by = off > 0 ? Math.min(1, (dt * 1.3) / off) : 0;
+    b.ox += ax * by; b.oz += az * by;
+    let x = q.x + b.ox, z = q.z + b.oz;
     if (you) {
       const ex = you.x - x, ez = you.z - z, along = Math.abs(ex * q.dx + ez * q.dz), side = ez * q.dx - ex * q.dz;
       if (along < 3.2 && Math.abs(side) < 0.95) { const k = (side > 0 ? -1 : 1) * (0.95 - Math.abs(side)) * Math.min(1, (3.2 - along) / 2); x -= q.dz * k; z += q.dx * k; }
@@ -175,7 +200,7 @@ export function townOf79(view: City3DView, folk: Folk, day: Day): (dt: number) =
     // There.
     const st = soul.stays[b.i];
     if (st.do === 'in') { b.going = true; return; }
-    b.lane = null; b.dodge = 0;
+    b.lane = null; b.dodge = b.ox = b.oz = 0;
     folk.doing(w, SHOWN[st.do]);
   };
   const stay = (b: Body, dt: number, hour: number) => {
@@ -183,7 +208,7 @@ export function townOf79(view: City3DView, folk: Folk, day: Day): (dt: number) =
     if (hour >= st.till) {
       if (b.i + 1 >= soul.stays.length) { b.going = true; return; }
       b.i++; b.lane = laneOf(soul, b.i); b.s = 0; b.pace = 0.2; b.met = null;
-      folk.doing(w, 'walk');
+      folk.doing(w, gait(b));
       return;
     }
     if (st.game !== undefined && play.on(b.who, st.game, st.turn ?? 0, time, dt)) return;
@@ -197,12 +222,13 @@ export function townOf79(view: City3DView, folk: Folk, day: Day): (dt: number) =
   };
   /** Two who meet and are both walking stop now and then for a word. */
   let turn = 0;
+  const busy = (s: Soul) => !!s.life || !!s.with || s === view.following?.soul; // (their day is told by the minute)
   const meetings = () => {
     for (let n = 0; n < 12; n++) {
       const a = bodies[turn++ % bodies.length];
-      if (!a.soul || !a.lane || a.pause > 0 || a.pace < 1 || a.going || a.s < 4 || a.s > a.lane.len - 4) continue;
+      if (!a.soul || busy(a.soul) || !a.lane || a.pause > 0 || a.pace < 1 || a.going || a.s < 4 || a.s > a.lane.len - 4) continue;
       for (const b of bodies) {
-        if (b === a || !b.soul || !b.lane || b.pause > 0 || b.pace < 1 || b.going || a.met === b) continue;
+        if (b === a || !b.soul || busy(b.soul) || !b.lane || b.pause > 0 || b.pace < 1 || b.going || a.met === b) continue;
         const d = Math.hypot(a.who.x - b.who.x, a.who.z - b.who.z);
         if (d > 1.7 || d < 0.7 || Math.cos(a.who.yaw - b.who.yaw) > -0.7) continue;
         a.met = b; b.met = a;
@@ -234,7 +260,120 @@ export function townOf79(view: City3DView, folk: Folk, day: Day): (dt: number) =
     }
     meetings();
     play.end(time);
+    things.begin();
+    for (const b of bodies) if (b.soul && b.who.lod < 2) { const st = b.soul.stays[b.i]; if (b.who.here <= 0.5) continue; if (st.with) things.put(b.who, st.with, !!b.lane && b.pause <= 0, !!st.rim); if (!b.lane && b.who.clip === 'sweep') things.sweep(b.who); }
+    things.end();
   };
+}
+
+/** What people carry: water jugs on the shoulder, set down on the fountain's rim while they fill; round loaves; folded
+ * cloth. And the stall one of the fullers treads in: a tub between two low walls. */
+class Things {
+  private readonly of: Record<Load | 'broom', THREE.InstancedMesh>;
+  /** How far before someone at a fountain its rim is, and how high (m), by where they stand. */
+  private readonly rims = new Map<string, [number, number]>();
+  private readonly a = new THREE.Vector3(); private readonly up = new THREE.Vector3(); private readonly quat = new THREE.Quaternion(); private readonly one = new THREE.Vector3(1, 1, 1);
+  private readonly m = new THREE.Matrix4();
+  private readonly turn = new THREE.Matrix4();
+  constructor(private readonly view: City3DView, private readonly folk: Folk) {
+    const town = view.townLight!, thing = (g: THREE.BufferGeometry, colour: number, n: number, rough = 0.85, map: THREE.Texture | null = null) => {
+      const m = new MeshStandardNodeMaterial({ color: colour, roughness: rough, side: THREE.DoubleSide, map });
+      lightUp(m, town.groundSky('then'), town.bounced('then', false));
+      const o = new THREE.InstancedMesh(g, m, n);
+      o.frustumCulled = false; o.castShadow = o.receiveShadow = true; o.count = 0; o.visible = false;
+      o.layers.set(THEN + PEOPLE);
+      view.scene.add(o);
+      return o;
+    };
+    const lathe = (p: [number, number][], n: number) => new THREE.LatheGeometry(p.map(([r, y]) => new THREE.Vector2(r, y)), n);
+    // A clay water jug some 37 cm high, with its handle; a loaf like those found in the ovens; a pile of folded wool.
+    const jug = merged([lathe([[0.001, 0], [0.055, 0], [0.1, 0.07], [0.125, 0.15], [0.11, 0.22], [0.06, 0.28], [0.045, 0.31], [0.058, 0.36], [0.062, 0.37], [0.05, 0.365], [0.036, 0.31]], 18), new THREE.TorusGeometry(0.062, 0.011, 6, 12, Math.PI * 1.05).rotateZ(-Math.PI / 2).translate(0.075, 0.27, 0)]);
+    this.of = { jug: thing(jug, 0xa8653f, 40), bread: thing(lathe([[0.001, 0], [0.09, 0], [0.105, 0.025], [0.1, 0.052], [0.085, 0.06], [0.06, 0.075], [0.001, 0.082]], 16), 0x8d5a2c, 24), cloth: thing(new THREE.BoxGeometry(0.38, 0.13, 0.26, 3, 3, 3), 0xe9e4d4, 6, 0.95),
+      // A stick with a bundle of twigs, 1.3 m long, standing on its end.
+      broom: thing(merged([new THREE.CylinderGeometry(0.012, 0.012, 1.1, 6).translate(0, 0.75, 0), new THREE.CylinderGeometry(0.02, 0.085, 0.34, 9).translate(0, 0.17, 0)]), 0x8a6b41, 4) };
+    this.stall(view, thing);
+    if (view.def.lives?.length) this.notice(thing);
+  }
+  /** The candidate's notice, over one of the made-up ones: red letters on fresh whitewash, tall and narrow as the painters'
+   * brushes made them. */
+  private notice(thing: (g: THREE.BufferGeometry, colour: number, n: number, rough?: number, map?: THREE.Texture | null) => THREE.InstancedMesh) {
+    const [w, h] = NOTICE.size, c = document.createElement('canvas'), g = c.getContext('2d');
+    if (!g) return;
+    c.width = 900; c.height = Math.round((900 * h) / w);
+    g.fillStyle = '#efeade'; g.fillRect(0, 0, c.width, c.height);
+    g.textBaseline = 'alphabetic'; g.textAlign = 'center';
+    [[0.47, 0.5, '#a8271b'], [0.7, 0.2, '#a8271b'], [0.9, 0.16, '#2c2622']].forEach(([y, size, ink], i) => {
+      const px = (size as number) * c.height, line = NOTICE.lines[i];
+      g.save();
+      g.font = `${px}px Georgia, 'Times New Roman', serif`;
+      g.translate(c.width / 2, (y as number) * c.height);
+      g.scale(Math.min(0.62, (c.width * 0.9) / g.measureText(line).width), 1);
+      g.fillStyle = ink as string; g.fillText(line, 0, 0);
+      g.restore();
+    });
+    const map = new THREE.CanvasTexture(c);
+    map.colorSpace = THREE.SRGBColorSpace; map.anisotropy = 8;
+    const nx = Math.cos(NOTICE.face), nz = -Math.sin(NOTICE.face), o = thing(new THREE.PlaneGeometry(w, h), 0xffffff, 1, 0.9, map);
+    o.setMatrixAt(0, new THREE.Matrix4().makeRotationY(Math.atan2(nx, nz)).setPosition(NOTICE.at[0] + nx * 0.012, NOTICE.high, -NOTICE.at[1] + nz * 0.012));
+    o.count = 1; o.visible = true; o.castShadow = false;
+    o.layers.set(THEN);
+  }
+  private stall(view: City3DView, thing: (g: THREE.BufferGeometry, colour: number, n: number, rough?: number) => THREE.InstancedMesh) {
+    if (!view.def.lives?.length) return;
+    const [x, y] = STALL.at, walls = merged([-1, 1].map((s) => new THREE.BoxGeometry(0.16, 0.86, 0.9).translate(s * 0.5, 0.43, 0))), tub = new THREE.LatheGeometry([[0.29, 0.02], [0.36, 0.02], [0.41, 0.3], [0.44, 0.32], [0.43, 0.34], [0.38, 0.33], [0.33, 0.1]].map(([r, h]) => new THREE.Vector2(r, h)), 24);
+    const water = new THREE.CircleGeometry(0.37, 20).rotateX(-Math.PI / 2).translate(0, 0.2, 0), at = new THREE.Matrix4().makeRotationY(Math.atan2(Math.cos(STALL.face), -Math.sin(STALL.face))).setPosition(x, view.plan!.floor, -y);
+    for (const [g, c, r] of [[walls, 0xb9ad98, 0.95], [tub, 0x9b5f42, 0.8], [water, 0xbdb8a6, 0.35]] as const) { const o = thing(g, c, 1, r); o.setMatrixAt(0, at); o.count = 1; o.visible = true; }
+  }
+  begin() { for (const o of Object.values(this.of)) o.count = 0; }
+  /** `rim`: set down before them, on the fountain's rim. */
+  put(w: Who, load: Load, walking: boolean, rim: boolean) {
+    const o = this.of[load], s = Math.sin(w.yaw), c = Math.cos(w.yaw);
+    if (o.count >= o.instanceMatrix.count || (!walking && !(rim && load === 'jug'))) return;
+    // From their feet: to their left, up, ahead (m).
+    const [sx, sy, sz] = this.folk.shoulders[w.kind], bob = walking ? 0.012 * Math.cos(w.at * Math.PI * 4) : 0;
+    const [l, u, f] = load === 'jug' ? (walking ? [sx - 0.03, sy + 0.045 + bob, sz + 0.02] : this.rim(w)) : [0, sy - 0.4 + bob, 0.27];
+    const k = w.scale, x = w.x + (c * l + s * f) * k, z = w.z + (-s * l + c * f) * k;
+    this.turn.makeRotationY(w.yaw);
+    if (load === 'jug' && walking) this.turn.multiply(this.m.makeRotationZ(0.22));
+    o.setMatrixAt(o.count++, this.m.copy(this.turn).setPosition(x, w.y + u * k, z));
+  }
+  /** The middle of the fountain's rim before someone: to their left, up, ahead (for a person of scale 1). */
+  private rim(w: Who): [number, number, number] {
+    const key = `${w.x.toFixed(1)},${w.z.toFixed(1)}`;
+    let r = this.rims.get(key);
+    if (!r) {
+      const s = Math.sin(w.yaw), c = Math.cos(w.yaw);
+      let from = NaN, to = NaN, top = 0.8;
+      for (let d = 0.3; d < 1.4; d += 0.05) {
+        const y = (this.view.groundAt(w.x + s * d, w.z + c * d, 'then', w.y + 1.3) ?? -9) - w.y;
+        if (y > 0.4 && y < 1.2) { if (!(from === from)) { from = d; top = y; } to = d; } else if (from === from) break;
+      }
+      this.rims.set(key, (r = from === from ? [(from + to) / 2, top] : [0.72, 0.8]));
+    }
+    return [0, r[1] / w.scale, r[0] / w.scale];
+  }
+  /** The broom of someone sweeping: from between their hands to the floor before them, from side to side with them. */
+  sweep(w: Who) {
+    const o = this.of.broom, k = w.scale * (this.folk.shoulders[w.kind][1] / 1.4), s = Math.sin(w.yaw), c = Math.cos(w.yaw), side = Math.sin(w.at * Math.PI * 2);
+    if (o.count >= o.instanceMatrix.count) return;
+    const at = (l: number, u: number, f: number, v: THREE.Vector3) => v.set(w.x + (c * l + s * f) * k, w.y + u * k, w.z + (-s * l + c * f) * k);
+    at(0.34 * side, 0.02, 0.78, this.a); at(-0.1 + 0.05 * side, 1.08, 0.3, this.up).sub(this.a).normalize();
+    this.quat.setFromUnitVectors(UP, this.up);
+    o.setMatrixAt(o.count++, this.m.compose(this.a, this.quat, this.one));
+  }
+  end() { for (const o of Object.values(this.of)) { o.visible = o.count > 0; if (o.count) o.instanceMatrix.needsUpdate = true; } }
+}
+const UP = new THREE.Vector3(0, 1, 0);
+/** Several shapes as one. */
+function merged(list: THREE.BufferGeometry[]): THREE.BufferGeometry {
+  const parts = list.map((g) => (g.index ? g.toNonIndexed() : g)), n = parts.reduce((a, g) => a + g.getAttribute('position').count, 0), out = new THREE.BufferGeometry();
+  for (const name of ['position', 'normal', 'uv']) {
+    const size = name === 'uv' ? 2 : 3, a = new Float32Array(n * size);
+    let at = 0;
+    for (const g of parts) { a.set(g.getAttribute(name).array as Float32Array, at); at += g.getAttribute(name).count * size; }
+    out.setAttribute(name, new THREE.BufferAttribute(a, size));
+  }
+  return out;
 }
 
 /** The children's games: who stands or runs where, the ball in the air, the nuts on the ground. */

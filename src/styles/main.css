@@ -1109,6 +1109,11 @@ html.t3d-open .zoombar, html.t3d-open .dock, html.t3d-open .chips, html.t3d-open
 .c3d-area { flex-basis: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .c3d-pre { font-size: var(--fs-xs, 11px); font-weight: 800; text-transform: uppercase; letter-spacing: .04em; padding: 1px 6px; border-radius: var(--r-pill); background: var(--accent); color: #fff; }
 .c3d-close { margin-left: auto; flex: none; }
+.c3d-sound { margin-left: auto; flex: none; }
+.c3d-sound[hidden] { display: none; }
+.c3d-sound:not([hidden]) + .c3d-close { margin-left: 0; }
+.c3d-sound[aria-pressed='true'] { color: var(--accent); }
+.c3d-sound.c3d-loading { opacity: .6; }
 .c3d-bar { position: absolute; top: calc(74px + var(--safe-t)); left: 12px; right: 12px; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; pointer-events: none; }
 .c3d-bar .seg { pointer-events: auto; background: var(--glass-strong); box-shadow: var(--shadow); }
 .c3d-bar .seg-btn { white-space: nowrap; }
@@ -2295,4 +2300,15 @@ button.rel-row { cursor: pointer; }
 .c3d-goto[hidden] { display: none; }
 .c3d-out { pointer-events: auto; display: inline-flex; align-items: center; gap: 6px; height: 36px; padding: 0 14px; border: 0; border-radius: var(--r-pill); background: var(--accent); color: #fff; box-shadow: var(--shadow); font: inherit; font-size: var(--fs-sm); font-weight: 600; cursor: pointer; }
 .c3d-out[hidden] { display: none; }
+/* Following someone through their day (v0.89.0): their panel stands where the cards do, and gives way to one. */
+.c3d-life p.c3d-life-title { margin-top: 8px; font-size: var(--fs-md); }
+.c3d-card:not([hidden]) + .c3d-life { display: none; }
+.c3d-following .c3d-hint { display: none; }
+.c3d-following .c3d-card { bottom: calc(128px + var(--safe-b, 0px)); }
+@media (max-width: 640px) { .c3d-goto { max-width: 44vw; } }
+.c3d-life-nav { justify-content: space-between; margin-top: 6px; }
+.c3d-life-nav .icon-btn:disabled { opacity: .35; }
+.c3d-dots { display: flex; gap: 7px; }
+.c3d-dots i { width: 7px; height: 7px; border-radius: 50%; background: currentColor; opacity: .3; }
+.c3d-dots i.on { opacity: 1; background: var(--accent); }
 .c3d-out:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
