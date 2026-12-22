@@ -298,14 +298,19 @@ export class Shade {
 
   /** Draws the view (`meshes`: the town's, for the air's own shadows). */
   render(meshes: THREE.Mesh[]) {
-    const seen = this.camera.layers.mask;
-    this.csm.lights.forEach(({ shadow }, i) => { if (shadow) shadow.camera.layers.mask = i < PEOPLE_EVERY.length ? seen : seen & ~PEOPLE_LAYERS; });
+    this.see(this.camera.layers.mask);
     this.beams.update(meshes);
     this.pipeline.render();
   }
 
-  /** Every shadow of all the camera sees again, as three has it: Compare draws the two times one after the other. */
-  everyone() { for (const { shadow } of this.csm.lights) if (shadow) shadow.camera.layers.mask = 1; }
+  /** Every cascade drawn again: they hold the other time's shadows (viewer.ts, shadowsOf). */
+  again() { for (const { shadow } of this.csm.lights) if (shadow) shadow.needsUpdate = true; }
+
+  /** The cascades show what the camera does (`seen`, its layers: Compare's two halves have a camera each), the far
+   * ones without the people. */
+  see(seen: number) {
+    this.csm.lights.forEach(({ shadow }, i) => { if (shadow) shadow.camera.layers.mask = i < PEOPLE_EVERY.length ? seen : seen & ~PEOPLE_LAYERS; });
+  }
 
   dispose() {
     this.pipeline.dispose();

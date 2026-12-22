@@ -23,7 +23,7 @@ the app before Phase 3.
 | Look 2. Real materials | Scanned CC0 textures, weathering and wear, the ruins too | On the website (PR #137) | After v0.87.0, no version yet |
 | Look 3. Light and air | Sky light and bounced light, clouds, haze, sunbeams, an eye that adapts indoors | On the website (PR #138); 60 fps on Diego's phone | After v0.87.0, no version yet |
 | Look 4. Trees and the far town | The grown trees near and far, the fields and Vesuvius, small things left out from the air | On the website (PR #139); 55 to 60 fps on Diego's phone, 24 to 44 in the forum | After v0.87.0, no version yet |
-| 3. People and their day | Better-looking people (now MakeHuman's CC0 bodies) with daily plans, animals, carts, sound, follow a person | In four steps; the first, the people themselves, is built | After v0.87.0, no version yet |
+| 3. People and their day | Better-looking people (now MakeHuman's CC0 bodies) with daily plans, animals, carts, sound, follow a person | In four steps; the first, the people themselves, is on the website (PR #140) | After v0.87.0, no version yet |
 | 4. Countryside and farming | Vineyards, olive groves, gardens, farm villas, the river port, the farming year | Planned | |
 | 5. Tours and finishing | Guided tours, quizzes, How sure polished, the eruption question | Planned | |
 | 6. The second city | The same tools for a new city and a new style of building | Planned | |
@@ -708,12 +708,12 @@ the House of the Faun, see the Stabian pool) are open on the tracker.
 
 | Step | What | Status |
 |---|---|---|
-| 1. The people | MakeHuman's CC0 bodies in clothes that hang like cloth, walking, standing, talking and working like people | Built |
+| 1. The people | MakeHuman's CC0 bodies in clothes that hang like cloth, walking, standing, talking and working like people | On the website (PR #140) |
 | 2. Their day | Where each one goes by the hour; shops that open and close; empty streets at night; children at play | Planned |
 | 3. Animals and carts | Donkeys at the mills, mules, dogs; carts in the ruts | Planned |
 | 4. Sound, and following someone | The street, the market, the fountains; a day with a baker, a fuller, a girl fetching water, a candidate | Planned; needs Diego's answers to questions 2 to 4 below |
 
-### Step 1: The people (built)
+### Step 1: The people (on the website since 2026-12-21)
 
 **What it brings.** Diego's first remark about the 3D city was that "the people could look much better".
 
@@ -757,9 +757,21 @@ the House of the Faun, see the Stabian pool) are open on the tracker.
   650 in the forum, and some frames long ones.
 - Not yet measured on a phone, where the forum was the slowest place before.
 
-**Still short:** in Compare, today's half is drawn with AD 79's shadows, the buildings' and now the people's (older than
-this step: three draws the shadows once a frame); the hair is one solid shape; the hem of a long gown follows the legs
-rather than swinging; people can walk through one another and through goods on the pavement.
+**Still short:** the hair is one solid shape; the hem of a long gown follows the legs rather than swinging; people can
+walk through one another and through goods on the pavement.
+
+**Mended after this step: each time with its own shadows.** One set of shadow maps serves AD 79 and today, and three
+draws a shadow at most once a frame for each camera. So in Compare, today's half was drawn with AD 79's shadows, the
+buildings' and the people's; and from the air, where the far shadows are drawn again only when the view moves, going from
+AD 79 to Today kept AD 79's shadows on the ruins until it did. Now the viewer keeps track of whose shadows the maps hold
+(`shadowsOf`) and has them drawn again when the other time is shown. Compare draws first the half whose shadows the maps
+hold, then the other through a copy of the camera, with the maps drawn again for it: once a frame, not twice.
+
+- **Checked:** on WebGPU (full and light tiers) and on WebGL 2, in the forum and from the air: each half of Compare has
+  the shadows of its time alone and holds still from frame to frame, and going back to one time shows its own.
+- **Measured** (desktop, the forum, Compare): on the full tier 715 drawing calls against 385, and 12 to 13 ms a frame
+  against 10 to 11 (drawing the maps again for both halves would have been 955 calls); on the light tier 9 ms, as
+  before. Not yet tried on a phone.
 
 ### Steps 2 to 4 (planned)
 
