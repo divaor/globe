@@ -19,6 +19,8 @@ import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { gzipSync } from 'node:zlib';
 import { union, diff, inter, square, bufferLine, grow, mpArea, ringArea, inMP, inPoly, inRing, segDist, edges, SegIndex, clipLine, len, rng, hash, noise1 } from '../geom.mjs';
 import { Meshes, wall, roof, roofField, floor, rim, box, lathe, quad, tri, pack } from '../mesh.mjs';
+import { frontFrame, fillOpenings, eaves, balcony as drawBalcony, notice } from '../facade.mjs';
+import { hoursOf } from '../hours.mjs';
 
 const SRC = 'scripts/data/city3d/pompeii';
 const OUT = 'public/data/city3d/pompeii';
@@ -255,6 +257,10 @@ const centroid = (r) => { let x = 0, y = 0, a = 0; for (let i = 1; i < r.length;
 const FLOOR = 0.3;
 const EAVE1 = FLOOR + 4.5, EAVE2 = FLOOR + 6.9; // one storey, two storeys (as at the crossroads)
 const SLOPE = 0.3;
+// The roofs' overhang past the plots' edges (v0.87.0: 0.6, from 0.35, so the eaves over the street read as eaves; the
+// fronts' outer faces stand on the edges since v0.87.1, their middle lines before),
+// and whether every street's fronts get the solid boards, leaves, shutters and rafters (false: the main streets only).
+const OVER = 0.6, FULL_FRONTS = false;
 
 // ---- Places: OpenStreetMap's outlines --------------------------------------------------------------------------------
 const LANDMARK = new Set(['amphitheatre', 'theatre', 'quadriporticus', 'temple', 'basilica', 'forum', 'baths', 'palaestra', 'public', 'water']);
@@ -296,7 +302,36 @@ const FORUM_OPEN = (() => {
   for (let i = 1; i < fr.length; i++) { const d = Math.hypot((fr[i - 1][0] + fr[i][0]) / 2 - jc[0], (fr[i - 1][1] + fr[i][1]) / 2 - jc[1]); if (!best || d < best.d) best = { d, a: fr[i - 1], b: fr[i] }; }
   return diff([[hull([best.a, best.b, ...jup.rings[0].slice(0, -1)])]], union(facadeBuf, FORUM_MP));
 })();
+// The landmarks stop at the street fronts, as the houses do: the streets are drawn to the rules' widths, not to
+// OpenStreetMap's outlines, which reach into them by up to a few metres (the Central Baths 2 m into Via Stabiana: a
+// wall across the pavement, the floor and the yard's sand over the carriageway). The arches stand over the street,
+// and the forum's square is where the streets end. Their mapped rings (lm.rings) stay as they are: the builders that
+// square a building on them keep its size; and so does the mapped outline (lm.osmMP), which the forum's porticoes
+// stop at, so they keep out of the strips given up.
+const keepsOutline = (l) => l.kind === 'arch' || (l.kind === 'forum' && !/Triangolare/.test(l.name));
+{
+  // The cut follows the streets' buffer, which bends at every point of their lines: it is made half a metre wider
+  // and then straightened by as much, so the walls and the courts drawn in from them run straight (not a saw of short
+  // beams) and still keep out of the street. The strip it leaves is paved, with the block's other strips.
+  const cutBuf = union(...streets.map((s) => bufferLine(s.pts, s.f + 0.5)));
+  for (const l of landmarks) {
+    l.osmMP = l.mp;
+    if (keepsOutline(l) || mpArea(inter(l.mp, facadeBuf)) <= 1) continue;
+    const cut = diff(l.mp, cutBuf).filter((p) => mpArea([p]) > 10).sort((p, q) => mpArea([q]) - mpArea([p]));
+    if (!cut.length) continue;
+    l.mp = cut.map((poly) => poly.map((r) => { const t = simplifyLine(r, 0.5); return t.length >= 4 ? t : r; }));
+    if (l.court) l.court = inter(l.court, l.mp);
+  }
+}
 const landmarkMP = union(...landmarks.map((p) => p.mp), FORUM_OPEN);
+const plotMP = union(...landmarks.map((p) => p.osmMP), FORUM_OPEN);
+/** A landmark's outline drawn in by d metres, for its court: the pieces big enough to be one, the largest first. (Drawing
+ * an outline in leaves slivers at its inner corners, which would each have their colonnade.) */
+const inset = (mp, d) => grow(mp, -d).filter((p) => mpArea([p]) > 20).sort((p, q) => mpArea([q]) - mpArea([p]));
+{
+  const inStreets = landmarks.filter((l) => !keepsOutline(l) && mpArea(inter(l.mp, facadeBuf)) > 1);
+  if (inStreets.length) throw new Error(`landmarks reaching into the streets: ${inStreets.map((l) => l.name).join(', ')}`);
+}
 
 // ---- Plots: OpenStreetMap's houses and shops, then plots cut by rule along the streets -------------------------------
 const lots = []; // {mp, place?, o, f (inward), l (along), dug, eave, courts}
@@ -336,8 +371,9 @@ for (const b of blocks) {
     }
     taken = taken.length ? union(taken, mp) : mp;
   };
-  // Landmarks are made apart; they take their ground first.
-  const lm = inter(b.mp, landmarkMP);
+  // Landmarks are made apart; they take their ground first: by their mapped outlines, so the plots (and all the
+  // houses' chances after them) stay as they were; the strip a landmark gives up to the street is paved.
+  const lm = inter(b.mp, plotMP);
   if (lm.length) taken = lm;
   // OpenStreetMap's houses, shops and bars, the smallest first (a shop inside a house's outline stays a shop).
   for (const p of places.filter((q) => !LANDMARK.has(q.kind) && !['arch', 'pool', 'gate'].includes(q.kind) && overlaps(q.bb, bb)).sort((x, y) => x.area - y.area)) {
@@ -492,6 +528,35 @@ for (const [k, lot] of lots.entries()) { const [x0, y0, x1, y1] = bboxOf(lot.mp)
 const lotAt = (p) => { for (const k of lotIdx.get(`${Math.floor(p[0] / 20)},${Math.floor(p[1] / 20)}`) ?? []) if (inMP(p, lots[k].mp)) return lots[k]; return null; };
 const blockEdgeIdx = new SegIndex(edges(blocks.flatMap((b) => b.mp)), 8);
 const onBlockEdge = (p) => { const n = blockEdgeIdx.near(p, 0.3); return !!n; };
+let straightened = 0;
+/** A plot's ring with its street fronts straightened (v0.87.1): along the block's edge the outlines carry steps of a
+ * few centimetres (OpenStreetMap's and the streets' clipping), and each became a front of its own, with a slot at
+ * every step. Points on a run of front edges within 0.25 m of a straight line go; the run's ends stay, where the
+ * neighbours' walls meet it. */
+function straightFronts(ring) {
+  const n = ring.length, keep = ring.map(() => true);
+  const front = [];
+  for (let i = 1; i < n; i++) front.push(onBlockEdge([(ring[i - 1][0] + ring[i][0]) / 2, (ring[i - 1][1] + ring[i][1]) / 2]));
+  const dp = (i0, i1) => {
+    let far = -1, fd = 0.25;
+    for (let k = i0 + 1; k < i1; k++) { const dk = segDist(ring[k], ring[i0], ring[i1]).d; if (dk > fd) { fd = dk; far = k; } }
+    if (far < 0) { for (let k = i0 + 1; k < i1; k++) keep[k] = false; return; }
+    dp(i0, far); dp(far, i1);
+  };
+  for (let i = 0; i < front.length; ) {
+    if (!front[i]) { i++; continue; }
+    let j = i;
+    while (j + 1 < front.length && front[j + 1]) j++;
+    if (j > i) dp(i, j + 1);
+    i = j + 1;
+  }
+  if (keep.every(Boolean)) return ring;
+  straightened += keep.filter((k) => !k).length;
+  return ring.filter((_, k) => keep[k]);
+}
+// Every plot, once, before anything is laid out in it: with the walls alone straight, the ceilings and roofs still
+// followed the steps and came through them as a dark line under the eaves.
+for (const lot of lots) lot.mp = lot.mp.map((poly) => [straightFronts(poly[0]), ...poly.slice(1)]);
 // A plot's edge set back a little from the block's (an outline OpenStreetMap draws inside the street front), and along
 // it: a front too, with the strip before it paved (v0.84.0).
 const nearBlockEdge = (a, b) => {
@@ -706,10 +771,13 @@ function drawDomus(lot) {
   const M = MI.at(...lot.at);
   const { W, P, hC, hA, atria } = lot.domus;
   const ec = [lot.seed, 2, SURE.similar, 0];
+  // Inside the outer walls' faces (v0.87.1): on the plot's edge, the inside walls' ends and the ceilings' edges showed
+  // on the street fronts as thin lines.
+  const within = grow(lot.mp, -0.12);
   for (const w of W) {
     const a = P(...w.a), b = P(...w.b);
     if (Math.hypot(b[0] - a[0], b[1] - a[1]) < 0.3) continue;
-    for (const piece of clipLine([a, b], lot.mp)) {
+    for (const piece of clipLine([a, b], within)) {
       const p0 = piece[0], p1 = piece.at(-1), s0 = Math.hypot(p0[0] - a[0], p0[1] - a[1]), L = Math.hypot(p1[0] - p0[0], p1[1] - p0[1]);
       if (L < 0.4) continue;
       const openings = w.ops.map(([t0, t1, head]) => ({ t0: t0 - s0, t1: t1 - s0, sill: FLOOR, head }))
@@ -720,7 +788,7 @@ function drawDomus(lot) {
   // The ceilings: flat under the rooms and the walks; in the atrium, sloping down to the opening.
   const courtsMP = union(...lot.courts.map((c) => c.mp));
   const atriumMP = union(...atria.map((t) => [[[P(t.aD0, t.aL0), P(t.aD0, t.aL1), P(t.aD1, t.aL1), P(t.aD1, t.aL0), P(t.aD0, t.aL0)]]]));
-  const ceil = diff(diff(lot.mp, courtsMP), atriumMP);
+  const ceil = diff(diff(within, courtsMP), atriumMP);
   floor(M, ceil, hC, 'wood', 'then', ec, undefined, true);
   for (const t of atria) {
     const { b, c } = t, h2 = hA - 0.7;
@@ -831,10 +899,15 @@ const streetOf = (p) => { const k = sIdx.near(p, 14); return k ? SS[k.i].st : nu
 const SHOPS = new Set(['shop', 'bar', 'bakery', 'fullery']);
 const FR = { units: 0, shops: 0, shut: 0, noRoom: 0, shrines: 0, doors: 0, open: 0, windows: 0, balconies: 0, notices: 0, benches: 0, frames: 0, counters: 0, ovens: 0, amphorae: 0 };
 const shopsOut = []; // where people stop: in front of an open shop (for people.ts)
+const doorsOut = []; // the street doors people come and go by
 const shrinesOut = []; // the street shrines, for their cards
 const amph = [[0.001, 0], [0.17, 0.3], [0.2, 0.6], [0.06, 0.95], [0.05, 1.08], [0.001, 1.1]];
-function frontage(lot, kind, a, b, L, d, n, leftIn, mats, faces, e) {
-  // n points out of the plot, to the street; t > 0 is outside the wall's middle line.
+function frontage(lot, kind, a, b, L, d, n, leftIn, mats, faces, e, ends) {
+  // n points out of the plot, to the street; t > 0 is outside the wall's middle line. The wall stands inside the plot,
+  // its outer face on the edge (v0.87.1): the walls beside it (a corner, the step up from a lower neighbour) stand on
+  // the edges too, and the corners close; half a wall out over the pavement, every corner had a slot in it.
+  a = [a[0] - n[0] * 0.225, a[1] - n[1] * 0.225];
+  b = [b[0] - n[0] * 0.225, b[1] - n[1] * 0.225];
   const P = (s, t) => [a[0] + d[0] * s + n[0] * t, a[1] + d[1] * s + n[1] * t];
   const ang = Math.atan2(d[1], d[0]);
   // A shelf against a room's back wall: its top and its edge.
@@ -899,6 +972,7 @@ function frontage(lot, kind, a, b, L, d, n, leftIn, mats, faces, e) {
       const dw = dHere !== undefined ? 1.5 : use === 'door2' ? 1.1 : big ? 2.1 : 1.5, head = use === 'door2' ? FLOOR + 2.4 : big ? FLOOR + 3.5 : FLOOR + 2.8;
       const cd = dHere ?? c;
       ops.push({ t0: cd - dw / 2, t1: cd + dw / 2, sill: FLOOR, head, kind: 'door', use, open: dHere !== undefined, frame: use === 'door' && (big || rand() < 0.2), bench: use === 'door' && big && walk > 1.05 && rand() < 0.6 });
+      if (dHere === undefined) doorsOut.push([...P(cd, T + 0.5), Math.atan2(-n[1], -n[0])].map(r2));
       FR.doors++;
     } else if (!two && kind === 'house' && rand() < 0.45) {
       // A small window high up in a bare wall.
@@ -917,10 +991,7 @@ function frontage(lot, kind, a, b, L, d, n, leftIn, mats, faces, e) {
     // A painted notice on a bare stretch.
     if (use === 'blank' && w > 2.2 && rand() < (main ? 0.5 : lane ? 0.08 : 0.25)) {
       const W = Math.min(w - 0.7, 1.6 + rand() * 1.3), H = 0.9 + rand() * 0.45, h0 = FLOOR + 1.6 + rand() * 0.25;
-      // Left to right as seen from the street.
-      const lr = d[0] * -n[1] + d[1] * n[0] > 0 ? 1 : -1;
-      const pa = P(c - (lr * W) / 2, T + 0.012), pb = P(c + (lr * W) / 2, T + 0.012);
-      quad(M, 'notice', 'then', [[...pa, h0], [...pb, h0], [...pb, h0 + H], [...pa, h0 + H]], [n[0], n[1], 0], [[0, H], [W, H], [W, 0], [0, 0]], [lot.seed, 0, SURE.similar, Math.min(255, Math.round(W * 10))]);
+      notice(M, frontFrame(a, d, n, T), c, W, H, h0, { seed: lot.seed, cert: SURE.similar });
       FR.notices++;
     }
   }
@@ -928,58 +999,36 @@ function frontage(lot, kind, a, b, L, d, n, leftIn, mats, faces, e) {
   wall(M, a, b, { ...wo, one: leftIn ? 1 : 0 });
   // Its inner face only in a house to walk into (elsewhere nobody sees it), with the insides.
   if (lot.domus) wall(MI.at(...lot.at), a, b, { ...wo, one: leftIn ? 0 : 1, facesOnly: true });
-  // What fills the openings: shutters on the closed shops, the door leaves, a threshold of lava; the dark beyond the
-  // small windows.
-  for (const q of ops) {
-    const W = q.t1 - q.t0, H = q.head - q.sill;
-    const face = (t, mat, h0 = q.sill, h1 = q.head, cert = lot.cert) => { const p0 = P(q.t0, t), p1 = P(q.t1, t); quad(M, mat, 'then', [[...p0, h0], [...p1, h0], [...p1, h1], [...p0, h1]], [n[0], n[1], 0], [[0, 0], [W, 0], [W, h1 - h0], [0, h1 - h0]], [lot.seed, 0, cert, 0]); };
-    if (q.kind === 'shop' && q.shut) face(0.05, 'wood');
-    else if (q.kind === 'door') {
-      // An open door (a house to walk into): its two leaves turned in against the passage's walls.
-      if (q.open) for (const [s, sg] of [[q.t0, 1], [q.t1, -1]]) box(M, 'wood', 'then', P(s + sg * 0.05, -T - 0.4), q.sill, 0.06, (q.t1 - q.t0) / 2, q.head - q.sill - 0.05, ang, [lot.seed, 2, lot.cert, 0]);
-      else face(-0.05, 'wood', q.sill, q.head);
-      { const p0 = P(q.t0 - 0.05, T + 0.02), p1 = P(q.t1 + 0.05, T + 0.02), p2 = P(q.t1 + 0.05, -T), p3 = P(q.t0 - 0.05, -T); quad(M, 'stone', 'then', [[...p0, FLOOR + 0.015], [...p1, FLOOR + 0.015], [...p2, FLOOR + 0.015], [...p3, FLOOR + 0.015]], [0, 0, 1], [[0, 0], [W, 0], [W, 0.5], [0, 0.5]], [lot.seed, 2, lot.cert, 0]); }
-      if (q.frame) {
-        for (const s of [q.t0 - 0.24, q.t1 + 0.24]) {
-          box(M, 'ashlar', 'then', P(s, T + 0.08), FLOOR, 0.46, 0.16, q.head - FLOOR + 0.12, ang, [lot.seed, 2, lot.cert, 0]);
-          box(M, 'ashlar', 'then', P(s, T + 0.11), q.head + 0.12, 0.62, 0.22, 0.24, ang, [lot.seed, 2, lot.cert, 0]);
-        }
-        FR.frames++;
-      }
-      if (q.bench) for (const s of [q.t0 - 1.5, q.t1 + 1.5]) {
-        if (s < 0.9 || s > L - 0.9) continue;
-        box(M, 'ashlar', 'then', P(s, T + 0.24), FLOOR, 1.7, 0.44, 0.45, ang, [lot.seed, 2, SURE.similar, 0]);
-        FR.benches++;
-      }
-    } else if (q.kind === 'window' || q.kind === 'slit') face(-0.15, 'wood');
-    else if (q.kind === 'updoor') face(-0.1, 'wood');
-  }
-  // The balcony: a floor of planks on beams out from the wall, a parapet, a roof of tiles over it.
+  // What fills the openings (../facade.mjs): the boards of the closed shops, the door leaves, the lava thresholds, the
+  // window sills and shutters; the eaves over the street; the balcony.
+  const F = frontFrame(a, d, n, T);
+  // (Every board, leaf and rafter as a solid along the main streets, where people walk and look up; flat fills and the
+  // eaves' boards alone along the rest, to keep the town's download small.)
+  const full = main || FULL_FRONTS;
+  const fs = fillOpenings(M, F, ops, { floor: FLOOR, seed: lot.seed, cert: lot.cert, layer: 'then', L, benchCert: SURE.similar, full });
+  for (const k in fs) FR[k] = (FR[k] ?? 0) + fs[k];
+  const ev = eaves(M, F, 0, L, { h: lot.eave, tEdge: T, over: OVER, slope: SLOPE, seed: lot.seed, cert: lot.cert === SURE.recorded ? SURE.similar : lot.cert, antefixes: full, rafters: full, ends });
+  FR.rafters = (FR.rafters ?? 0) + ev.rafters; FR.antefixes = (FR.antefixes ?? 0) + ev.antefixes;
   if (balcony) {
-    const dB = Math.min(1.15, walk - 0.1), s0 = 0.5, s1 = L - 0.5, hB = FLOOR + 3.9;
-    const C = P((s0 + s1) / 2, T + dB / 2), Lb = s1 - s0;
-    box(M, 'wood', 'then', C, hB, Lb, dB, 0.14, ang, [lot.seed, 2, SURE.similar, 0]);
-    box(M, 'wood', 'then', P((s0 + s1) / 2, T + dB - 0.04), hB + 0.14, Lb, 0.07, 0.9, ang, [lot.seed, 2, SURE.similar, 0]);
-    for (let s = s0 + 0.1; s <= s1 - 0.05; s += 1.2) box(M, 'wood', 'then', P(s, T + dB / 2), hB - 0.18, 0.14, dB, 0.18, ang, [lot.seed, 2, SURE.similar, 0]);
-    // The pent roof, from just under the eaves down over the parapet.
-    const r0 = lot.eave - 0.35, r1 = hB + 2.25;
-    const A0 = P(s0 - 0.1, T), A1 = P(s1 + 0.1, T), B0 = P(s0 - 0.1, T + dB + 0.25), B1 = P(s1 + 0.1, T + dB + 0.25);
-    const nr = nrmOf([...A0, r0], [...A1, r0], [...B1, r1]);
-    quad(M, 'roof', 'then', [[...B0, r1], [...B1, r1], [...A1, r0], [...A0, r0]], nr, [[0, 0], [Lb, 0], [Lb, 1], [0, 1]], [lot.seed, 2, SURE.similar, 0]);
-    quad(M, 'wood', 'then', [[...A0, r0 - 0.02], [...A1, r0 - 0.02], [...B1, r1 - 0.02], [...B0, r1 - 0.02]], [-nr[0], -nr[1], -nr[2]], [[0, 0], [Lb, 0], [Lb, 1], [0, 1]], [lot.seed, 2, SURE.similar, 0]);
+    drawBalcony(M, F, 0.5, L - 0.5, { hB: FLOOR + 3.9, depth: Math.min(1.15, walk - 0.1), eave: lot.eave, seed: lot.seed, cert: SURE.similar });
     FR.balconies++;
   }
   // The open shops: a room behind the opening (walls, a wooden ceiling with the mezzanine above) and what it held.
   for (const r of rooms) {
     const { s0, s1, depth, q, use } = r;
     const ce = [lot.seed, 2, lot.cert, 0];
-    const room = [[P(s0, -T), P(s1, -T), P(s1, -T - depth), P(s0, -T - depth), P(s0, -T)]];
+    // (Its side walls and its back: the front is the opening. A wall there too, seen only from inside, kept the street's
+    // light out of every shop, and whoever had walked into one could not see out: Phase 3, step 2.)
+    const room = [[P(s1, -T), P(s1, -T - depth), P(s0, -T - depth), P(s0, -T)]];
     rim(M, [room], FLOOR, FLOOR + 3.4, 'plaster-in', 'then', [Math.floor(rand() * 255), 0, lot.cert, 0], false);
     const c0 = P(s0, -T), c1 = P(s1, -T), c2 = P(s1, -T - depth), c3 = P(s0, -T - depth);
     quad(M, 'wood', 'then', [[...c0, FLOOR + 3.4], [...c3, FLOOR + 3.4], [...c2, FLOOR + 3.4], [...c1, FLOOR + 3.4]], [0, 0, -1], [[0, 0], [0, depth], [s1 - s0, depth], [s1 - s0, 0]], ce);
+    // Where a garden comes up to the street, the room is taken out of it (with its courtyard's walls, below).
+    if (lot.courts.length) (lot.shopRooms ??= []).push([[P(s0, T + 0.2), P(s1, T + 0.2), P(s1, -T - depth), P(s0, -T - depth), P(s0, T + 0.2)]]);
     const ow = q.t1 - q.t0, mid = (q.t0 + q.t1) / 2;
     const at = (along, dd) => P(mid + along, -T - dd);
-    shopsOut.push({ at: P(mid, T + 0.9).map(r2), face: Math.round(Math.atan2(-n[1], -n[0]) * 100) / 100, kind: use, w: Math.round(ow * 10) / 10 });
+    const front = P(mid, T + 0.9).map(r2);
+    shopsOut.push({ at: front, face: Math.round(Math.atan2(-n[1], -n[0]) * 100) / 100, kind: use, w: Math.round(ow * 10) / 10, h: r2(q.head - q.sill), in: 1.02, hours: hoursOf(use, front) });
     if (use === 'bar' && ow > 1.8) {
       const cl = ow - 1.1;
       box(M, 'counter', 'then', at(-0.25, 0.75), FLOOR, cl, 0.6, 0.95, ang, ce);
@@ -1009,6 +1058,58 @@ function frontage(lot, kind, a, b, L, d, n, leftIn, mats, faces, e) {
   }
 }
 const tri3 = { walls: 0, openings: 0, steps: 0 };
+// Every plot's walls as they will stand, before any is drawn (v0.87.1), so that each knows what it meets at its ends.
+const wallsOf = new Map(), frontEnds = new Map();
+const cell2 = (p) => `${Math.floor(p[0])},${Math.floor(p[1])}`;
+const nearCells = (map, p) => { const o = []; for (let i = -1; i <= 1; i++) for (let j = -1; j <= 1; j++) { const l = map.get(`${Math.floor(p[0]) + i},${Math.floor(p[1]) + j}`); if (l) o.push(...l); } return o; };
+for (const lot of lots) {
+  const ws = [];
+  for (const ring of lot.mp[0]) {
+    for (let i = 1; i < ring.length; i++) {
+      const a = ring[i - 1], b = ring[i], L = Math.hypot(b[0] - a[0], b[1] - a[1]);
+      if (L < 0.005) continue;
+      const d = [(b[0] - a[0]) / L, (b[1] - a[1]) / L], m = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
+      let n = [d[1], -d[0]]; // to the right of a→b: outside for a counter-clockwise outer ring
+      const q = L < 0.3 ? 0.02 : 0.3; // a short step's other side is close by
+      if (inMP([m[0] + n[0] * q, m[1] + n[1] * q], lot.mp)) n = [-n[0], -n[1]];
+      const nb = lotAt([m[0] + n[0] * 0.45, m[1] + n[1] * 0.45]);
+      const onEdge = L >= 0.3 && onBlockEdge(m), front = onEdge || (L >= 0.3 && !nb && nearBlockEdge(a, b));
+      const w = { lot, a, b, L, d, m, n, nb, front, setBack: front && !onEdge, ring };
+      ws.push(w);
+      if (front) for (const [p, sg] of [[a, -1], [b, 1]]) { const k = cell2(p); if (!frontEnds.has(k)) frontEnds.set(k, []); frontEnds.get(k).push({ p, sg, w }); }
+    }
+  }
+  wallsOf.set(lot, ws);
+}
+/** How far a front's eaves reach past its ends to meet the next front's: half of what lies between the two walls, and
+ * the mitre of their bend at the tiles' edge. */
+function eavesEnds(w) {
+  return [[w.a, -1], [w.b, 1]].map(([p, sg]) => {
+    let best = null, bd = 0.35;
+    for (const x of nearCells(frontEnds, p)) {
+      if (x.w === w || Math.abs(x.w.lot.eave - w.lot.eave) > 0.1) continue;
+      const g = Math.hypot(x.p[0] - p[0], x.p[1] - p[1]);
+      if (g < bd) { bd = g; best = x; }
+    }
+    if (!best) return { in: 0, out: 0 };
+    const n2 = best.w.n, c = w.n[0] * n2[0] + w.n[1] * n2[1], s = (n2[0] * w.d[0] + n2[1] * w.d[1]) * sg;
+    const gap = Math.max(0, ((best.p[0] - p[0]) * w.d[0] + (best.p[1] - p[1]) * w.d[1]) * sg) / 2 + 0.01;
+    return { in: gap, out: gap + (c < -0.2 ? 0 : Math.max(-w.L / 2, (OVER * s) / (1 + c))) };
+  });
+}
+// The outside walls drawn from the ground up, in plan and as the file rounds them (whole centimetres), to find the ends nothing meets.
+const drawn = new Map(), cm = (p) => [Math.round(p[0] * 100) / 100, Math.round(p[1] * 100) / 100];
+function drew(a, b) {
+  const s = { a: cm(a), b: cm(b) }, n = Math.ceil(Math.hypot(b[0] - a[0], b[1] - a[1]) / 0.5) + 1, seen = new Set();
+  for (let k = 0; k <= n; k++) { const q = cell2([a[0] + ((b[0] - a[0]) * k) / n, a[1] + ((b[1] - a[1]) * k) / n]); if (!seen.has(q)) { seen.add(q); if (!drawn.has(q)) drawn.set(q, []); drawn.get(q).push(s); } }
+  return s;
+}
+const openWalls = []; // the walls on a street, a garden or a square, with the ends that stand at a plot's corner
+/** Whether a roof's corner at v, between the edges facing n and n2, is free: no other plot beside either edge. */
+const freeCorner = (lot) => (v, n, n2) => {
+  for (const [p, q] of [[n, n2], [n2, n]]) { const o = lotAt([v[0] + p[0] * 0.3 - q[0] * 0.3, v[1] + p[1] * 0.3 - q[1] * 0.3]); if (o && o !== lot) return false; }
+  return true;
+};
 for (const lot of lots) {
   M.at(...lot.at);
   const e = [lot.seed, 2, lot.cert, lot.eave > 6 ? 1 : 0];
@@ -1018,59 +1119,98 @@ for (const lot of lots) {
   const pl = lot.mp[0][0].map((p) => [(p[0] - lot.o[0]) * lot.l[0] + (p[1] - lot.o[1]) * lot.l[1], (p[0] - lot.o[0]) * lot.f[0] + (p[1] - lot.o[1]) * lot.f[1]]);
   const W = Math.max(...pl.map((q) => q[0])) - Math.min(...pl.map((q) => q[0])), Dp = Math.max(...pl.map((q) => q[1])) - Math.min(...pl.map((q) => q[1]));
   const frame = { o: lot.o, u: lot.l, cu: W / (2 * Math.max(1, Math.round(W / 5))), cv: Dp / (2 * Math.max(1, Math.round(Dp / 5))) };
-  if (zone.length) roof(M, zone, { frame, eave: lot.eave, slope: SLOPE, cap: 6, over: 0.35, mat: 'roof', layer: 'then', seed: lot.seed, cert: lot.cert === SURE.recorded ? SURE.similar : lot.cert });
+  if (zone.length) roof(M, zone, { frame, eave: lot.eave, slope: SLOPE, cap: 6, over: OVER, mat: 'roof', layer: 'then', seed: lot.seed, cert: lot.cert === SURE.recorded ? SURE.similar : lot.cert, corner: freeCorner(lot) });
   floor(M, zone, FLOOR, 'floor', 'then', [lot.seed, 2, lot.cert, 0]);
   // The walls round the plot: the street front with its door or shop, a bare wall to a garden or a square, the step
   // up to a taller neighbour's roof.
   const kind = lot.place?.kind ?? (lot.area < 70 ? 'shop' : 'house');
-  for (const ring of lot.mp[0]) {
-    const ccw = ringArea(ring) > 0;
-    for (let i = 1; i < ring.length; i++) {
-      const a = ring[i - 1], b = ring[i], L = Math.hypot(b[0] - a[0], b[1] - a[1]);
-      if (L < 0.3) continue;
-      const d = [(b[0] - a[0]) / L, (b[1] - a[1]) / L];
-      let n = [d[1], -d[0]]; // to the right of a→b: outside for a counter-clockwise outer ring
-      const m = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
-      if (inMP([m[0] + n[0] * 0.3, m[1] + n[1] * 0.3], lot.mp)) n = [-n[0], -n[1]];
+  {
+    for (const wl of wallsOf.get(lot)) {
+      const { a, b, L, d, m, n, nb } = wl;
       const leftIn = !(n[0] === d[1] && n[1] === -d[0]) ? false : true; // left of a→b is inside the plot
       const mats = leftIn ? ['plaster-in', 'plaster-out'] : ['plaster-out', 'plaster-in'], faces = leftIn ? [1, 0] : [0, 1];
-      const probe = [m[0] + n[0] * 0.45, m[1] + n[1] * 0.45];
-      if (onBlockEdge(m)) { frontage(lot, kind, a, b, L, d, n, leftIn, mats, faces, e); tri3.walls++; continue; }
-      const nb = lotAt(probe);
-      if (!nb && nearBlockEdge(a, b)) { frontage(lot, kind, a, b, L, d, n, leftIn, mats, faces, e); tri3.walls++; tri3.setBack = (tri3.setBack ?? 0) + 1; continue; }
+      if (wl.front) {
+        frontage(lot, kind, a, b, L, d, n, leftIn, mats, faces, e, eavesEnds(wl));
+        const dr = drew(a, b);
+        openWalls.push({ ...dr, lot, ends: [dr.a, dr.b] });
+        tri3.walls++;
+        if (wl.setBack) tri3.setBack = (tri3.setBack ?? 0) + 1;
+        continue;
+      }
       if (nb === lot) continue;
       // Inside a house to walk into: the inner face of the wall it shares with its neighbours (painted, or the plain
       // plaster of a garden wall).
       if (lot.domus) {
-        const ia = [a[0] - n[0] * 0.2, a[1] - n[1] * 0.2], ib = [b[0] - n[0] * 0.2, b[1] - n[1] * 0.2], hA = lot.domus.hA;
+        // It ends where the next wall's inner face begins (v0.87.1): as long as the edge, it came out through the
+        // street front as a thin upright strip.
+        const next = (p, sg) => { const x = wallsOf.get(lot).find((q) => q !== wl && q.ring === wl.ring && Math.hypot((sg < 0 ? q.b : q.a)[0] - p[0], (sg < 0 ? q.b : q.a)[1] - p[1]) < 0.01); if (!x) return 0.2;
+          const c = n[0] * x.n[0] + n[1] * x.n[1], s = (x.n[0] * d[0] + x.n[1] * d[1]) * sg; return c < -0.8 ? 0.2 : Math.max(-0.4, Math.min(L * 0.45, (0.2 * s) / (1 + c))); };
+        const ta = next(a, -1), tb = next(b, 1);
+        const ia = [a[0] - n[0] * 0.2 + d[0] * ta, a[1] - n[1] * 0.2 + d[1] * ta], ib = [b[0] - n[0] * 0.2 - d[0] * tb, b[1] - n[1] * 0.2 - d[1] * tb], hA = lot.domus.hA;
         const yard = lot.courts.some((c) => inMP([m[0] - n[0] * 0.8, m[1] - n[1] * 0.8], c.mp));
         quad(MI.at(...lot.at), yard ? 'plaster-out' : 'plaster-in', 'then', [[...ia, FLOOR], [...ib, FLOOR], [...ib, hA], [...ia, hA]], [-n[0], -n[1], 0], [[0, FLOOR], [L, FLOOR], [L, hA], [0, hA]], [Math.floor(hash(a[0], a[1]) * 255), yard ? 0 : 1, SURE.similar, 0]);
       }
-      if (nb) {
-        if (nb.eave < lot.eave - 0.1) {
-          quad(M, 'plaster-out', 'then', [[...a, nb.eave - 0.3], [...b, nb.eave - 0.3], [...b, lot.eave], [...a, lot.eave]], [n[0], n[1], 0], [[0, nb.eave], [L, nb.eave], [L, lot.eave], [0, lot.eave]], [lot.seed, 0, lot.cert, e[3]]);
-          tri3.steps++;
-        }
-        continue;
+      // Along the edge, whoever is on the other side, piece by piece (v0.87.1: an edge can run along two neighbours,
+      // or past the end of one set back from the street, and the one at its middle used to decide for all of it).
+      // A lower neighbour: the step up to this roof. None: a garden, a square, a temple's court, the street beside a
+      // neighbour set back; a plain outside wall.
+      const nS = Math.max(1, Math.round(L / 0.5)), pcs = [];
+      for (let k = 0; k < nS; k++) {
+        const s = (L * (k + 0.5)) / nS, q = lotAt([a[0] + d[0] * s + n[0] * 0.45, a[1] + d[1] * s + n[1] * 0.45]);
+        if (pcs.length && pcs[pcs.length - 1].nb === q) pcs[pcs.length - 1].s1 = (L * (k + 1)) / nS;
+        else pcs.push({ nb: q, s0: (L * k) / nS, s1: (L * (k + 1)) / nS });
       }
-      // Nothing there: a garden, a square, a temple's court. A plain outside wall.
-      quad(M, 'plaster-out', 'then', [[...a, FLOOR], [...b, FLOOR], [...b, lot.eave], [...a, lot.eave]], [n[0], n[1], 0], [[0, FLOOR], [L, FLOOR], [L, lot.eave], [0, lot.eave]], [lot.seed, 0, lot.cert, e[3]]);
+      if (pcs.length > 1) tri3.split = (tri3.split ?? 0) + 1;
+      for (const { nb: q, s0, s1 } of pcs) {
+        if (q === lot || (q && q.eave >= lot.eave - 0.1)) continue;
+        // Half a probe further each way: where the neighbour changes is only known to that, and past it the wall is
+        // hidden inside a taller neighbour or lies on its own next piece.
+        const t0 = Math.max(0, s0 - L / nS / 2), t1 = Math.min(L, s1 + L / nS / 2);
+        const pa = [a[0] + d[0] * t0, a[1] + d[1] * t0], pb = [a[0] + d[0] * t1, a[1] + d[1] * t1], h0 = q ? q.eave - 0.3 : FLOOR;
+        quad(M, 'plaster-out', 'then', [[...pa, h0], [...pb, h0], [...pb, lot.eave], [...pa, lot.eave]], [n[0], n[1], 0], [[t0, h0], [t1, h0], [t1, lot.eave], [t0, lot.eave]], [lot.seed, 0, lot.cert, e[3]]);
+        if (!q) {
+          const dr = drew(pa, pb);
+          if (t0 === 0 || t1 === L) openWalls.push({ ...dr, lot, ends: [...(t0 === 0 ? [dr.a] : []), ...(t1 === L ? [dr.b] : [])] });
+        }
+        if (q) tri3.steps++; else if (L < 0.3) tri3.short = (tri3.short ?? 0) + 1;
+      }
     }
   }
   if (lot.domus) { drawDomus(lot); continue; }
   // The courtyards: the walls round them, the basin under the atrium's opening, the garden and its columns.
   for (const c of lot.courts) {
     const ce = [lot.seed, 0, c.src === 'osm' ? SURE.recorded : lot.cert, e[3]];
-    rim(M, c.mp, FLOOR, lot.eave, 'plaster-out', 'then', ce, false);
+    // Round the shops that stand in it, which get a floor of their own there.
+    const shops = (lot.shopRooms ?? []).filter((r) => inter([r], c.mp).length);
+    const ground = shops.length ? diff(c.mp, ...shops.map((r) => [r])) : c.mp;
+    for (const r of shops) floor(M, inter([r], c.mp), FLOOR, 'floor', 'then', [lot.seed, 2, lot.cert, 0]);
+    rim(M, ground, FLOOR, lot.eave, 'plaster-out', 'then', ce, false);
     if (c.kind === 'compluvium') {
       floor(M, c.mp, FLOOR, 'marble', 'then', [lot.seed, 2, lot.cert, 0]);
       const g = grow(c.mp, -0.35);
       if (g.length) floor(M, g, FLOOR + 0.04, 'water', 'then', [0, 2, lot.cert, 0]);
-    } else floor(M, c.mp, FLOOR, 'garden', 'then', [lot.seed, 2, c.src === 'osm' ? SURE.recorded : lot.cert, 0]);
+    } else floor(M, ground, FLOOR, 'garden', 'then', [lot.seed, 2, c.src === 'osm' ? SURE.recorded : lot.cert, 0]);
     for (const p of c.cols) lathe(M, 'column', 'then', p, FLOOR, colProfile(lot.eave - FLOOR - 0.05), 6, [lot.seed, 2, lot.cert, 0]);
   }
 }
-console.log('fronts', tri3, FR);
+// The slots left where two plots don't quite touch (their outlines are a few centimetres apart, up to 50): a strip of
+// wall from the end of an outside wall to the nearest wall, seen from both sides (v0.87.1).
+for (const w of openWalls) for (const p of w.ends) {
+  let best = 0.5, c = null;
+  for (const s of new Set(nearCells(drawn, p))) {
+    if (s.a[0] === w.a[0] && s.a[1] === w.a[1] && s.b[0] === w.b[0] && s.b[1] === w.b[1]) continue;
+    const k = segDist(p, s.a, s.b);
+    if (k.d < best) { best = k.d; c = [s.a[0] + (s.b[0] - s.a[0]) * k.t, s.a[1] + (s.b[1] - s.a[1]) * k.t, k.t]; }
+  }
+  if (!c || best < 0.004) continue;
+  const u = [(c[0] - p[0]) / best, (c[1] - p[1]) / best], g = c[2] > 0.001 && c[2] < 0.999 ? best + 0.02 : best; // into a wall met midway
+  const q = [p[0] + u[0] * g, p[1] + u[1] * g], lot = w.lot;
+  M.at(...lot.at);
+  for (const sg of [1, -1]) quad(M, 'plaster-out', 'then', [[...p, FLOOR], [...q, FLOOR], [...q, lot.eave], [...p, lot.eave]], [u[1] * sg, -u[0] * sg, 0], [[0, FLOOR], [g, FLOOR], [g, lot.eave], [0, lot.eave]], [lot.seed, 0, lot.cert, lot.eave > 6 ? 1 : 0]);
+  drew(p, q);
+  tri3.sealed = (tri3.sealed ?? 0) + 1;
+}
+console.log('fronts', { ...tri3, straightened }, FR);
 
 // ---- The street level (v0.84.0): the public fountains and the stepping stones ---------------------------------------
 // The fountains: a basin of four slabs of lava and a pillar with the spout, on the corner of the street. OpenStreetMap
@@ -1375,7 +1515,7 @@ function temple(R, front, { podium = 2.6, colH = 8.5, cert = SURE.recorded, nFro
   for (let i = 0; i < 4; i++) {
     const [a, b] = stretch(cr[i], cr[(i + 1) % 4], 0.3);
     const ops = i === 1 ? [{ t0: 0.3 + cw - dw / 2, t1: 0.3 + cw + dw / 2, sill: top, head: top + Math.min(colH * 0.62, 6.5) }] : [];
-    wall(M, a, b, { t: 0.6, base: top, top: () => cTop, openings: ops, mats: ['plaster-in', 'plaster-out'], faces: [1, 0], seed: e[0], cert: SURE.similar, layer: 'then', caps: false, noTop: true, step: 4 });
+    wall(M, a, b, { t: 0.6, base: top, top: () => cTop, openings: ops, mats: ['plaster-in', 'plaster-out'], faces: [1, 0], seed: e[0], cert: SURE.similar, layer: 'then', caps: false, noTop: true, step: 4, trim: [0.1, 0] });
   }
   const dh = Math.min(colH * 0.62, 6.5), d0 = P(cb, -dw / 2), d1 = P(cb, dw / 2);
   quad(M, 'wood', 'then', [[...d0, top], [...d1, top], [...d1, top + dh], [...d0, top + dh]], [U[0], U[1], 0], [[0, 0], [dw, 0], [dw, dh], [0, dh]], es);
@@ -1478,7 +1618,7 @@ function roundRoom(zone, eave, e, es) {
 function thermae(lm, opens) {
   const e = [Math.floor(rand() * 255), 2, SURE.recorded, 0], es = [e[0], 2, SURE.similar, 0];
   M.at(...lm.at);
-  const C = opens.length ? union(...opens) : grow(lm.mp, -13);
+  const C = opens.length ? union(...opens) : inset(lm.mp, 13);
   if (!C.length) { hall(lm, { eave: FLOOR + 8.5 }); return; }
   // The colonnade's walk: 4 m round the yard, inside the building.
   const walk = diff(inter(grow(C, 4.2), grow(lm.mp, -0.6)), C);
@@ -1503,7 +1643,11 @@ function seats({ c, U, V, a0, b0, a1, b1, from, to, steps, h0, h1, layer, cert, 
     // The riser, facing the middle, and the tread above it.
     // v0.84.0: laid in courses of blocks, each row of seats one course seen from above (its joints at the edges).
     const Lj = Math.hypot(p01[0] - p00[0], p01[1] - p00[1]), u0 = j * Lj, v0 = 0.62 * k + 0.34, ec = [e[0], 0, cert, 0];
-    quad(M, 'ashlar', layer, [[...p00, hb], [...p01, hb], [...p01, hr], [...p00, hr]], nrmOf([...p00, hb], [...p01, hb], [...p01, hr]).map((x, i) => (i === 2 ? 0 : x)), [[u0, hb], [u0 + Lj, hb], [u0 + Lj, hr], [u0, hr]], ec);
+    // (Facing the middle, v0.87.1: worked out from the corners, it faced outwards on one way round the bowl, was not
+    // drawn from the seats across it, and the rows looked hollow.)
+    const rn = nrmOf([...p00, hb], [...p01, hb], [...p01, hr]).map((x, i) => (i === 2 ? 0 : x));
+    const rin = (c[0] - (p00[0] + p01[0]) / 2) * rn[0] + (c[1] - (p00[1] + p01[1]) / 2) * rn[1] < 0 ? rn.map((x) => -x) : rn;
+    quad(M, 'ashlar', layer, [[...p00, hb], [...p01, hb], [...p01, hr], [...p00, hr]], rin, [[u0, hb], [u0 + Lj, hb], [u0 + Lj, hr], [u0, hr]], ec);
     quad(M, 'ashlar', layer, [[...p00, hr], [...p01, hr], [...p11, hr], [...p10, hr]], [0, 0, 1], [[u0, v0], [u0 + Lj, v0], [u0 + Lj, v0 + 0.56], [u0, v0 + 0.56]], ec);
   }
   // The stairs: on each row, a half step against the next riser.
@@ -1549,11 +1693,11 @@ for (const lm of landmarks.filter((l) => l.kind === 'forum')) {
   lmDone.add(lm);
   const R = mbr(lm.rings[0]);
   if (/Triangolare/.test(lm.name)) {
-    const court = grow(lm.mp, -6);
+    const court = inset(lm.mp, 6);
     if (!court.length) continue;
     porticus(lm, court, { eave: FLOOR + 5.5, courtMat: 'garden', nowCourt: 'garden', step: 3, stumps: 0.35, colR: 0.34 });
   } else {
-    const others = union(...landmarks.filter((l) => l.kind !== 'forum').map((l) => l.mp));
+    const others = union(...landmarks.filter((l) => l.kind !== 'forum').map((l) => l.osmMP));
     const walksBuf = union(...porticoWalks.map((s) => bufferLine(s.pts, s.f)));
     const jup = lmBy(/Giove/);
     const dJ = (a, b) => (jup ? Math.hypot((a[0] + b[0]) / 2 - jup.at[0], (a[1] + b[1]) / 2 - jup.at[1]) : Infinity);
@@ -1586,7 +1730,7 @@ const frontOf = (R, name) => { const k = Object.keys(FRONT).find((x) => name.inc
 for (const lm of landmarks.filter((l) => l.kind === 'temple')) {
   lmDone.add(lm);
   if (/Lari/.test(lm.name)) { // the Sanctuary of the Public Lares: an open court with a great niche, no temple
-    const court = grow(lm.mp, -2.5);
+    const court = inset(lm.mp, 2.5);
     M.at(...lm.at);
     rim(M, lm.mp, FLOOR, FLOOR + 7, 'plaster-out', 'then', [9, 0, SURE.recorded, 0], true);
     rim(M, court, FLOOR, FLOOR + 7, 'plaster-in', 'then', [9, 1, SURE.recorded, 0], false);
@@ -1619,7 +1763,7 @@ for (const lm of landmarks.filter((l) => l.kind === 'temple')) {
       continue;
     }
     // A sanctuary: a walled court with a colonnade; the temple in it, towards the back.
-    const court = grow(lm.mp, -4.5);
+    const court = inset(lm.mp, 4.5);
     const Rc = mbr(court[0]?.[0] ?? lm.rings[0]);
     const fr = frameOf(Rc, frontOf(Rc, lm.name));
     const isis = /Iside/.test(lm.name);
@@ -1641,9 +1785,9 @@ for (const lm of landmarks.filter((l) => l.kind === 'temple')) {
       const hP = FLOOR + 3.4, cr = [fr.P(pu.a0, pu.b0), fr.P(pu.a1, pu.b0), fr.P(pu.a1, pu.b1), fr.P(pu.a0, pu.b1)];
       const ccw = ringArea([...cr, cr[0]]) > 0;
       for (let i = 0; i < 4; i++) {
-        const a = cr[i], b = cr[(i + 1) % 4], L = Math.hypot(b[0] - a[0], b[1] - a[1]);
+        const [a, b] = stretch(cr[i], cr[(i + 1) % 4], 0.17), L = Math.hypot(b[0] - a[0], b[1] - a[1]); // to the outer corner (v0.87.1)
         const door = i === 2 ? [{ t0: L / 2 - 0.65, t1: L / 2 + 0.65, sill: FLOOR, head: FLOOR + 2.3 }] : [];
-        wall(M, a, b, { t: 0.35, base: FLOOR, top: () => hP, openings: door, mats: ccw ? ['plaster-in', 'plaster-out'] : ['plaster-out', 'plaster-in'], faces: ccw ? [1, 0] : [0, 1], seed: 11, cert: SURE.recorded, layer: 'then', reveal: 'plaster-out', step: 4 });
+        wall(M, a, b, { t: 0.35, base: FLOOR, top: () => hP, openings: door, mats: ccw ? ['plaster-in', 'plaster-out'] : ['plaster-out', 'plaster-in'], faces: ccw ? [1, 0] : [0, 1], seed: 11, cert: SURE.recorded, layer: 'then', reveal: 'plaster-out', step: 4, trim: ccw ? [0.05, 0] : [0, 0.05] });
       }
       const am = (pu.a0 + pu.a1) / 2, hw = (pu.a1 - pu.a0) / 2;
       tri(M, 'marble', 'then', [[...fr.P(am - hw, pu.b1 + 0.18), hP], [...fr.P(am + hw, pu.b1 + 0.18), hP], [...fr.P(am, pu.b1 + 0.18), hP + 1.3]], [fr.V[0], fr.V[1], 0], [[0, 0], [1, 0], [0.5, 1]], es);
@@ -1713,7 +1857,7 @@ const theatre = (lm, { c, R, r0, face, hTop, roofed }) => {
     floor(M, box_, eave - 0.05, 'wood', 'then', es, undefined, true);
     const cr = box_[0][0].slice(0, 4), ccw = ringArea(box_[0][0]) > 0;
     for (let i = 0; i < 4; i++) {
-      const a = cr[i], b = cr[(i + 1) % 4], L = Math.hypot(b[0] - a[0], b[1] - a[1]);
+      const [a, b] = stretch(cr[i], cr[(i + 1) % 4], 0.3), L = Math.hypot(b[0] - a[0], b[1] - a[1]); // to the outer corner (v0.87.1)
       // Along U (the sides): the entrance just in front of the stage, windows above the top seats; across (the back
       // and the stage end): windows only at the back.
       const alongU = Math.abs((b[0] - a[0]) * U[0] + (b[1] - a[1]) * U[1]) > L * 0.7;
@@ -1724,7 +1868,7 @@ const theatre = (lm, { c, R, r0, face, hTop, roofed }) => {
         ops.push({ t0: Math.min(tD, tS) - 0.4, t1: Math.max(tD, tS) + 0.6, sill: FLOOR, head: FLOOR + 3.2 });
         for (let k = 1; k * 3.6 < L - 1; k++) { const tw = k * 3.6; if (tw < ops[0].t0 - 1.2 || tw > ops[0].t1 + 1.2) ops.push({ t0: tw - 0.5, t1: tw + 0.5, sill: eave - 2.0, head: eave - 0.8 }); }
       } else if ((a[0] - c[0]) * U[0] + (a[1] - c[1]) * U[1] < 0) for (let k = 1; k * 3.6 < L - 1; k++) ops.push({ t0: k * 3.6 - 0.5, t1: k * 3.6 + 0.5, sill: eave - 2.0, head: eave - 0.8 });
-      wall(M, a, b, { t: 0.6, base: FLOOR, top: () => eave, openings: ops, mats: ccw ? ['plaster-in', 'plaster-out'] : ['plaster-out', 'plaster-in'], faces: ccw ? [1, 0] : [0, 1], seed: 5, cert: SURE.recorded, layer: 'then', reveal: 'plaster-out', lintel: 'wood', caps: false, noTop: true, step: 4 });
+      wall(M, a, b, { t: 0.6, base: FLOOR, top: () => eave, openings: ops, mats: ccw ? ['plaster-in', 'plaster-out'] : ['plaster-out', 'plaster-in'], faces: ccw ? [1, 0] : [0, 1], seed: 5, cert: SURE.recorded, layer: 'then', reveal: 'plaster-out', lintel: 'wood', caps: false, noTop: true, step: 4, trim: ccw ? [0.1, 0] : [0, 0.1] });
     }
     const st = FLOOR + 1.4;
     for (const [b, w, h] of [[0, 2.2, 3.4], [-0.4 * R, 1.6, 2.8], [0.4 * R, 1.6, 2.8]]) quad(M, 'wood', 'then', [[...P(6.98, b - w / 2), st], [...P(6.98, b + w / 2), st], [...P(6.98, b + w / 2), st + h], [...P(6.98, b - w / 2), st + h]], [-U[0], -U[1], 0], [[0, 0], [w, 0], [w, h], [0, h]], es);
@@ -1894,7 +2038,7 @@ for (const lm of landmarks.filter((l) => !lmDone.has(l))) {
       const L = Math.hypot(b[0] - a[0], b[1] - a[1]);
       const door = (c, w, h) => ({ t0: c - w / 2, t1: c + w / 2, sill: 0, head: FLOOR + h });
       const ops = i === 1 ? [0, 1, 2, 3, 4].map((k) => door(0.35 + ((L - 0.7) * (k + 0.5)) / 5, 2.8, 5.2)) : i === 0 ? [door(L - 12, 2.6, 4.6)] : i === 2 ? [door(12, 2.6, 4.6)] : [];
-      wall(M, a, b, { t: 0.7, base: 0, top: () => H, openings: ops, mats: ['plaster-in', 'plaster-out'], faces: [1, 0], seed: 7, cert: SURE.recorded, layer: 'then', caps: false, noTop: true, step: 4 });
+      wall(M, a, b, { t: 0.7, base: 0, top: () => H, openings: ops, mats: ['plaster-in', 'plaster-out'], faces: [1, 0], seed: 7, cert: SURE.recorded, layer: 'then', caps: false, noTop: true, step: 4, trim: [0.1, 0] });
     }
     gable(P, -hl - 0.35, hl + 0.35, hw + 0.35, H, 4.2, 'then', es, 0.4);
     floor(M, rectMP(P, -hl, hl, -hw, hw), H - 0.05, 'wood', 'then', es, undefined, true);
@@ -1944,7 +2088,7 @@ for (const lm of landmarks.filter((l) => !lmDone.has(l))) {
   } else if (lm.kind === 'public' && lm.area > 1400 && /Macellum/.test(lm.name)) {
     macellum(lm);
   } else if (lm.kind === 'public' && lm.area > 1400) {
-    const court = grow(lm.mp, -7);
+    const court = inset(lm.mp, 7);
     porticus(lm, court, { eave: FLOOR + 7, courtMat: /Macellum/.test(lm.name) ? 'slabs' : 'marble', nowCourt: 'ruinfloor', step: 3, stumps: 0.3 });
     if (/Macellum/.test(lm.name)) {
       // The round kiosk in the market's middle, with its pool for the fish.
@@ -2163,6 +2307,31 @@ spots.unshift({ id: 'crossroads', name: TT.crossroads, at: [0, 0], dist: 110 });
 const kinds = Object.fromEntries([...Object.entries(P0.kinds), ...Object.entries(TT.kinds)].map(([k, v]) => [k, { name: loc(v.name), text: loc(v.text), today: loc(v.today) }]));
 console.log(`cards ${cards.length} (${cards.filter((c) => c.text).length} with their own text), labels ${labels.length}, spots ${spots.length}`);
 
+// Some fronts have a neighbour's wall or the town's right across them, where the outlines overlap: no shop there for
+// anyone to go to (Phase 3, step 2). Looked for along a line from where a customer stands to the boards' groove.
+function walledUp(s) {
+  const dx = Math.cos(s.face), dy = Math.sin(s.face), h = FLOOR + 1.3;
+  for (const list of M.parts.values()) for (const b of list) {
+    if (b.layer === 'now' || (b.mat !== 'plaster-out' && b.mat !== 'ashlar') || Math.abs(b.ox - s.at[0]) > 200 || Math.abs(b.oy - s.at[1]) > 200) continue;
+    const P = (i) => [b.pos[i * 3] + b.ox - s.at[0], b.oy - b.pos[i * 3 + 2] - s.at[1], b.pos[i * 3 + 1] - h];
+    for (let t = 0; t < b.idx.length; t += 3) {
+      const A = P(b.idx[t]), B = P(b.idx[t + 1]), C = P(b.idx[t + 2]);
+      if (Math.min(A[2], B[2], C[2]) > 0 || Math.max(A[2], B[2], C[2]) < 0 || Math.min(A[0], B[0], C[0]) > 1.5 || Math.max(A[0], B[0], C[0]) < -1.5 || Math.min(A[1], B[1], C[1]) > 1.5 || Math.max(A[1], B[1], C[1]) < -1.5) continue;
+      // Where the wall's plane is met along the way in, and whether that is on the triangle.
+      const u = [B[0] - A[0], B[1] - A[1], B[2] - A[2]], v = [C[0] - A[0], C[1] - A[1], C[2] - A[2]], n = [u[1] * v[2] - u[2] * v[1], u[2] * v[0] - u[0] * v[2], u[0] * v[1] - u[1] * v[0]], k = n[0] * dx + n[1] * dy;
+      if (Math.abs(k) < 1e-9) continue;
+      const far = (n[0] * A[0] + n[1] * A[1] + n[2] * A[2]) / k;
+      if (far < 0 || far > s.in + 0.05) continue;
+      const Q = [dx * far, dy * far, 0], on = (p, q) => ((q[0] - p[0]) * n[1] - (q[1] - p[1]) * n[0]) * (Q[2] - p[2]) + ((q[1] - p[1]) * n[2] - (q[2] - p[2]) * n[1]) * (Q[0] - p[0]) + ((q[2] - p[2]) * n[0] - (q[0] - p[0]) * n[2]) * (Q[1] - p[1]);
+      const a = on(A, B), c = on(B, C), e = on(C, A);
+      if ((a >= 0 && c >= 0 && e >= 0) || (a <= 0 && c <= 0 && e <= 0)) return true;
+    }
+  }
+  return false;
+}
+const shopsOpen = shopsOut.filter((s) => !walledUp(s));
+console.log(`shops ${shopsOpen.length} (${shopsOut.length - shopsOpen.length} walled up)`);
+
 // ---- The plan and the meshes ------------------------------------------------------------------------------------------
 const plan = {
   about: "Pompeii inside its walls in AD 79 and today, made by scripts/data/city3d/pompeii/build-city.mjs from OpenStreetMap (© OpenStreetMap contributors, ODbL) and rules. Metres east (x) and north (y) of the crossroads of Via dell'Abbondanza and Via Stabiana, which build.mjs makes apart.",
@@ -2188,6 +2357,9 @@ const plan = {
     return { ...(lot.place ? { h: `o${lot.place.id}` } : {}), o: lot.o.map(r2), f: lot.f.map((v) => Math.round(v * 1e4) / 1e4), l: lot.l.map((v) => Math.round(v * 1e4) / 1e4), doors: doors.map((p) => p.map(r2)), r: rows };
   }),
   dug: DUG.map((poly) => ring2(simplify(poly[0], 1))),
+  // The open shops and the doors of the houses that stay shut (Phase 3, step 2), for the people and their day: where one
+  // stands before each, which way is in; a shop's opening (w, h), how far in its boards stood, when it opens and closes.
+  shops: shopsOpen, doors: doorsOut,
   meshes: null, bin: 'city.bin',
 };
 const NO_UV = new Set(['roof', 'floor', 'garden', 'marble', 'ruinfloor', 'sidewalk', 'meadow', 'water', 'tree', 'slabs', 'sand']);
@@ -2197,6 +2369,8 @@ const inside = pack(MI, NO_UV);
 plan.inside = { meshes: inside.index, bin: 'city-in.bin' };
 mkdirSync(OUT, { recursive: true });
 const gz = gzipSync(buf, { level: 9 }), gzIn = gzipSync(inside.buf, { level: 9 });
+// The header's OS byte as on Unix, so a build on Windows writes the same files as one on Linux (v0.87.0).
+gz[9] = gzIn[9] = 3;
 writeFileSync(`${OUT}/city.bin`, gz);
 writeFileSync(`${OUT}/city-in.bin`, gzIn);
 writeFileSync(`${OUT}/city.json`, JSON.stringify(plan) + '\n');

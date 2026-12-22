@@ -1,0 +1,261 @@
+// The town's light, worked out ahead of time (Look 3, docs/pompeii-3d-plan.md; scripts/data/city3d/light.mjs traces it
+// through the town's own meshes): how much of the sky each point sees, light thrown on from wall to wall included, and
+// the Sun's light thrown back by the streets and walls it falls on, hour by hour. Both tiers only look it up:
+//   - the sky's share: a byte in each vertex (the normals' spare fourth one), and for the ground, whose triangles are
+//     too large for that, a map of half a metre;
+//   - the Sun's bounced light: a grid of 1 m at two heights, with the direction it comes from, one picture an hour; the
+//     two nearest hours are blended into one small texture when the hour changes.
+// Without these files (offline, never opened before) every point gets an even share, and the town still opens.
+import * as THREE from 'three';
+import { Fn, clamp, float, max, mix, normalWorld, normalWorldGeometry, positionWorld, renderGroup, select, smoothstep, sqrt, texture, uniform, uv, vec2, vec3, vec4 } from 'three/tsl';
+import { NodeMaterial, QuadMesh, type Node, type WebGPURenderer } from 'three/webgpu';
+import { dataUrl } from '../data/store';
+
+export type Time = 'then' | 'now';
+interface Info { at: [number, number]; size: [number, number]; cell: number; heights: [number, number]; off: number; max: number; faint: number; hours: number[]; ground: string[];
+  /** AD 79's oil lamps (Phase 3, step 2): the hours of the night their light is worked out for and its pictures, how many
+   * times more than the Sun's these hold, and every lamp: x, z, y, lit from, till. */
+  lamps?: { hours: number[]; files: string[]; times: number; at: [number, number, number, number, number][] } }
+
+/** What stands in until the files come, or if they don't. */
+const NONE: Info = { at: [-1, -1], size: [2, 2], cell: 1, heights: [1.5, 5], off: 0.9, max: 0.3, faint: 0.02, hours: [], ground: [] };
+/** The share of the sky's light every point gets then (its square root in 127ths), and the Sun's bounced light. */
+const EVEN = 90, EVEN_SUN = 0.05;
+/** How many hours' pictures are kept for each time (11 MB each on the graphics card). */
+const KEEP = 4;
+/** Even the darkest room gets this much of the sky's light: some always finds its way in, more often than the rays
+ * followed here can. */
+const LEAST = 0.026;
+/** The bounced light's strength against what the rays bring, fitted to the look target's streets in shade: its walls
+ * are paler than the tracer's plain colours for them, and light goes on bouncing after the two turns followed here. */
+const BOUNCED = 1.7;
+
+/** A picture as numbers, not colours, in rows from the north. */
+async function pixels(url: string) {
+  const r = await fetch(url);
+  if (!r.ok) throw new Error(`HTTP ${r.status}`);
+  const b = await createImageBitmap(await r.blob(), { colorSpaceConversion: 'none', premultiplyAlpha: 'none' });
+  const cv = document.createElement('canvas');
+  cv.width = b.width; cv.height = b.height;
+  const g = cv.getContext('2d', { willReadFrequently: true })!;
+  g.drawImage(b, 0, 0);
+  b.close();
+  return g.getImageData(0, 0, cv.width, cv.height);
+}
+function plate(w: number, h: number, data: Uint8Array | Uint8ClampedArray, format: THREE.PixelFormat = THREE.RGBAFormat) {
+  const t = new THREE.DataTexture(new Uint8Array(data.buffer as ArrayBuffer, data.byteOffset, data.byteLength), w, h, format, THREE.UnsignedByteType);
+  t.magFilter = t.minFilter = THREE.LinearFilter;
+  t.colorSpace = THREE.NoColorSpace;
+  t.needsUpdate = true;
+  return t;
+}
+
+/** The vertices' bytes, handed out mesh after mesh in the order of the index. */
+export class VertexLight {
+  private at = 0;
+  constructor(private readonly bytes: Uint8Array | null) {}
+  /** The next `n` vertices': their share of the sky's light, as its square root in 127ths. */
+  next(n: number): Uint8Array {
+    const out = new Uint8Array(n);
+    if (!this.bytes || this.at + n > this.bytes.length) return out.fill(EVEN);
+    // Written as differences from the one four before.
+    for (let i = 0; i < n; i++) out[i] = (this.bytes[this.at + i] + (i > 3 ? out[i - 4] : 0)) & 255;
+    this.at += n;
+    return out;
+  }
+}
+
+class Epoch {
+  /** The ground's share of the sky's light, and the hour's bounced light. */
+  readonly sky = texture(plate(1, 1, new Uint8Array([Math.round((EVEN / 127) * 255)]), THREE.RedFormat));
+  readonly sun: THREE.RenderTarget;
+  private readonly pictures = new Map<string, THREE.DataTexture>();
+  private readonly coming = new Map<string, Promise<void>>();
+  private readonly a = texture(new THREE.DataTexture(new Uint8Array(4), 1, 1));
+  private readonly b = texture(new THREE.DataTexture(new Uint8Array(4), 1, 1));
+  private readonly t = uniform(0);
+  private readonly quad: QuadMesh;
+  /** Nothing at all, for today's ruins at night. */
+  private readonly gain = uniform(1);
+  private want: [string, string, number] | null = null;
+  private drawn = '';
+  asked = false;
+  /** The ground's map as it came, for the eye (TownLight.at). */
+  map: { w: number; h: number; data: Uint8Array } | null = null;
+
+  constructor(readonly name: Time, private readonly info: Info, private readonly base: string, private readonly renderer: WebGPURenderer) {
+    const [w, h] = info.size, share = (c: Node<'float'>, a: Node<'float'>) => c.sub(0.5).mul(2).mul(a.mul(2).add(info.faint));
+    this.sun = new THREE.RenderTarget(w, h * 2, { depthBuffer: false, generateMipmaps: false, minFilter: THREE.LinearFilter, magFilter: THREE.LinearFilter, colorSpace: THREE.NoColorSpace });
+    // The hours' pictures have three tiles (light.mjs): the light low down and high up, its mean and its slopes east
+    // and south, then the slopes up of both. Here two, with everything in one: read once for each height.
+    const m = new NodeMaterial();
+    m.depthTest = m.depthWrite = false;
+    m.fragmentNode = Fn(() => {
+      const at = uv().toVar(), high = at.y.greaterThanEqual(0.5), y = at.y.mul(2).fract();
+      const read = (p: typeof this.a) => {
+        const s = p.sample(vec2(at.x, y.add(select(high, float(1), float(0))).div(3))), up = p.sample(vec2(at.x, y.add(2).div(3)));
+        const mean = s.r.mul(s.r).mul(info.max);
+        return vec4(mean, share(s.g, mean), share(s.b, mean), share(select(high, up.g, up.r), mean));
+      };
+      const v = mix(read(this.a), read(this.b), this.t).mul(this.gain).toVar(), d = v.x.mul(2).add(info.faint);
+      return vec4(sqrt(v.x.div(info.max)), clamp(v.yzw.div(d).mul(0.5).add(0.5), 0, 1));
+    })();
+    this.quad = new QuadMesh(m);
+  }
+
+  /** The ground's map and the hour's pictures. */
+  async load(hour: number, night: boolean) {
+    this.asked = true;
+    this.hour(hour, night);
+    const sky = pixels(dataUrl(`${this.base}sky-${this.name}.jpg`)).then((p) => {
+      const one = new Uint8Array(p.width * p.height);
+      for (let i = 0; i < one.length; i++) one[i] = p.data[i * 4];
+      const t = plate(p.width, p.height, one, THREE.RedFormat), was = this.sky.value;
+      t.unpackAlignment = 1;
+      this.sky.value = t;
+      this.map = { w: p.width, h: p.height, data: one };
+      was.dispose();
+    });
+    await Promise.allSettled([sky, ...this.coming.values()]);
+  }
+
+  /** The hour asked for: its two nearest pictures fetched if need be, and blended once they are here. */
+  hour(hour: number, night = false) {
+    const lamps = night ? this.info.lamps : null, H = lamps ? lamps.hours : this.info.hours;
+    if (!this.asked || !H.length) return;
+    this.gain.value = night && (this.name === 'now' || !lamps) ? 0 : 1;
+    if (!this.gain.value) { this.draw(); return; }
+    const file = (i: number) => (lamps ? lamps.files[i] : `sun-${this.name}-${String(H[i]).padStart(2, '0')}.jpg`);
+    let i = 0;
+    while (i < H.length - 2 && hour > H[i + 1]) i++;
+    let f = Math.max(0, Math.min(1, (hour - H[i]) / (H[i + 1] - H[i])));
+    // (From before dawn to the evening there is no in-between.)
+    if (lamps && i === 0) f = hour < 12 ? 0 : 1;
+    this.want = [file(i), file(i + 1), f];
+    for (const x of f <= 0 ? [file(i)] : f >= 1 ? [file(i + 1)] : [file(i), file(i + 1)]) {
+      if (this.pictures.has(x) || this.coming.has(x)) continue;
+      this.coming.set(x, pixels(dataUrl(`${this.base}${x}`)).then((p) => {
+        this.pictures.set(x, plate(p.width, p.height, p.data));
+        this.draw();
+      }).catch(() => { /* the hour before stays */ }).finally(() => this.coming.delete(x)));
+    }
+    this.draw();
+  }
+
+  private draw() {
+    if (!this.want) return;
+    const [h0, h1, f] = this.want, p0 = this.pictures.get(h0), p1 = this.pictures.get(h1), a = p0 ?? p1, b = p1 ?? p0;
+    // One of the two still on its way: the other alone, if it is the one that counts most.
+    if (!a || !b) return;
+    const t = p0 && p1 ? f : 0, key = `${a.id} ${b.id} ${t} ${this.gain.value}`;
+    if (key === this.drawn) return;
+    this.drawn = key;
+    this.a.value = a; this.b.value = b; this.t.value = t;
+    const r = this.renderer, was = r.getRenderTarget();
+    r.setRenderTarget(this.sun);
+    this.quad.render(r);
+    r.setRenderTarget(was);
+    // The hours least lately used go.
+    for (const [h, p] of [[h0, p0], [h1, p1]] as const) if (p) { this.pictures.delete(h); this.pictures.set(h, p); }
+    for (const [h, p] of this.pictures) { if (this.pictures.size <= KEEP) break; this.pictures.delete(h); p.dispose(); }
+  }
+
+  dispose() {
+    this.sky.value.dispose(); this.sun.dispose();
+    for (const p of this.pictures.values()) p.dispose();
+    (this.quad.material as THREE.Material).dispose();
+    this.asked = false;
+  }
+}
+
+export class TownLight {
+  /** The Sun's light as it falls on the town (its strength and colour), and how the town's walls and streets tint it as
+   * they throw it back: warm, for they are plaster, earth and brick. */
+  readonly sun = uniform(new THREE.Vector3()).setGroup(renderGroup);
+  readonly tint = uniform(new THREE.Vector3(1.12, 0.98, 0.8)).setGroup(renderGroup);
+  /** How strong both are, for tuning against the look target. */
+  readonly tune = { sun: uniform(BOUNCED).setGroup(renderGroup), least: uniform(LEAST).setGroup(renderGroup) };
+  private readonly ground: Set<string>;
+  private readonly times: Record<Time, Epoch>;
+  private constructor(readonly info: Info, base: string, renderer: WebGPURenderer, readonly verts: VertexLight, readonly found: boolean) {
+    this.ground = new Set(info.ground);
+    this.times = { then: new Epoch('then', info, base, renderer), now: new Epoch('now', info, base, renderer) };
+  }
+
+  /** The files beside the city's (`base`: their folder). `unzip`: reads one of the city's gzipped files. */
+  static async load(base: string, renderer: WebGPURenderer, unzip: (url: string) => Promise<ArrayBuffer>, hour: number, night = false): Promise<TownLight> {
+    try {
+      const [info, bytes] = await Promise.all([
+        fetch(dataUrl(`${base}light.json`)).then((r) => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json() as Promise<Info>; }),
+        unzip(dataUrl(`${base}light.bin`)),
+      ]);
+      const t = new TownLight(info, base, renderer, new VertexLight(new Uint8Array(bytes)), true);
+      await t.times.then.load(hour, night);
+      return t;
+    } catch {
+      return new TownLight(NONE, base, renderer, new VertexLight(null), false);
+    }
+  }
+  /** The houses' insides' vertices, with their meshes. */
+  async inside(base: string, unzip: (url: string) => Promise<ArrayBuffer>) {
+    const b = this.found ? await unzip(dataUrl(`${base}light-in.bin`)).catch(() => null) : null;
+    return new VertexLight(b && new Uint8Array(b));
+  }
+  /** Today's light, once AD 79 is on the screen. */
+  async today(hour: number, night = false) { if (this.found && !this.times.now.asked) await this.times.now.load(hour, night); }
+  /** `night`: the lamps' light in place of the Sun's. */
+  hour(hour: number, night = false) { this.times.then.hour(hour, night); this.times.now.hour(hour, night); }
+  get lamps() { return this.info.lamps?.at ?? []; }
+  /** The lamps' light, in the units of the pictures: how much stronger than the Sun's scale they are kept at. */
+  get lampTimes() { return this.info.lamps?.times ?? 1; }
+
+  /** The share of the sky's light on the ground about a place (metres east and south), or null where there is no map. */
+  at(time: Time, x: number, z: number): number | null {
+    const m = this.times[time].map, { at, size, cell } = this.info;
+    if (!m) return null;
+    const i = Math.floor(((x - at[0]) / (size[0] * cell)) * m.w), j = Math.floor(((z - at[1]) / (size[1] * cell)) * m.h);
+    if (i < 1 || j < 1 || i >= m.w - 1 || j >= m.h - 1) return null;
+    let s = 0;
+    for (let b = -1; b <= 1; b++) for (let a = -1; a <= 1; a++) s += (m.data[(j + b) * m.w + i + a] / 255) ** 2;
+    return s / 9;
+  }
+
+  /** Is this material's share of the sky's light in the ground's map (and not in its vertices)? */
+  onMap(mat: string) { return !this.found || this.ground.has(mat); }
+
+  private place(): Node<'vec2'> {
+    const { at, size, cell } = this.info;
+    return positionWorld.xz.sub(vec2(at[0], at[1])).div(vec2(size[0] * cell, size[1] * cell));
+  }
+  /** The ground's share of the sky's light, under the point drawn. */
+  groundSky(time: Time): Node<'float'> {
+    const s = this.times[time].sky.sample(this.place()).r;
+    return max(s.mul(s), this.tune.least);
+  }
+  /** A share kept in the vertices (`v`: its square root). */
+  vertexSky(v: Node<'float'>): Node<'float'> {
+    const s = max(v, 0);
+    return max(s.mul(s), this.tune.least);
+  }
+  /** The Sun's light thrown back on to the point drawn. `wall`: read from a little way out in front of it, so that no
+   * light comes through a wall from its other side; not for small things, which might stand against one. */
+  bounced(time: Time, wall: boolean): Node<'vec3'> {
+    const { info } = this, [w, h] = info.size, n = normalWorld;
+    let p = this.place();
+    if (wall) p = p.add(normalWorldGeometry.xz.mul(vec2(info.off / (w * info.cell), info.off / (h * info.cell))));
+    // Half a cell in from the tiles' edges, so that neither height reads the other's.
+    const u = clamp(p.x, 0, 1), v = clamp(p.y, 0.5 / h, 1 - 0.5 / h).mul(0.5);
+    const up = clamp(positionWorld.y.sub(info.heights[0]).div(info.heights[1] - info.heights[0]), 0, 1);
+    const at = (s: Node<'vec4'>) => {
+      const mean = this.found ? s.r.mul(s.r).mul(info.max) : float(EVEN_SUN);
+      const slope = this.found ? s.gba.sub(0.5).mul(2).mul(mean.mul(2).add(info.faint)) : vec3(0);
+      return max(mean.add(slope.x.mul(n.x)).add(slope.y.mul(n.z)).add(slope.z.mul(n.y)), 0);
+    };
+    const t = texture(this.times[time].sun.texture);
+    const e = mix(at(t.sample(vec2(u, v))), at(t.sample(vec2(u, v.add(0.5)))), up);
+    // Above the roofs there is nothing to throw it but the roofs themselves: it fades out by 14 m.
+    return this.sun.mul(this.tint).mul(e).mul(this.tune.sun).mul(smoothstep(16, 9, positionWorld.y)) as Node<'vec3'>;
+  }
+
+  dispose() { this.times.then.dispose(); this.times.now.dispose(); }
+}

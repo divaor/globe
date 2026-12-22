@@ -2,7 +2,7 @@
 // city's own day in the past: the tilt of the Earth, the calendar and the slowing of the Earth's turning since then
 // are all taken into account, so the shadows fall as they did. Times are the city's local solar time (noon when the
 // Sun is highest), and the Romans' hours: twelve from sunrise to sunset, longer in summer than in winter.
-import { Body, Equator, Horizon, Observer, MakeTime, SearchRiseSet, type AstroTime } from 'astronomy-engine';
+import { Body, Equator, Horizon, Illumination, Observer, MakeTime, Rotation_EQJ_HOR, SearchRiseSet, type AstroTime } from 'astronomy-engine';
 
 export interface SunAt { alt: number; az: number }
 
@@ -30,6 +30,20 @@ export class SunDay {
     const eq = Equator(Body.Sun, t, this.obs, true, true);
     const hz = Horizon(t, this.obs, eq.ra, eq.dec, 'normal');
     return { alt: hz.altitude, az: hz.azimuth };
+  }
+  /** The night sky at an hour, in the scene's directions (x east, y up, z south): how the star catalogue's directions (for
+   * the year 2000) are turned, the slow turning of the Earth's axis since AD 79 taken into account, as three rows of
+   * three; where the Moon is; and the planets the eye can see, with their brightness. */
+  sky(hour: number): { turn: number[]; moon: [number, number, number]; planets: { dir: [number, number, number]; mag: number; warm: boolean }[] } {
+    const t = moment(this.year, this.month, this.day, hour, this.lon), R = Rotation_EQJ_HOR(t, this.obs).rot;
+    // (astronomy-engine's horizon has x north, y west, z up; its matrices' first index is the vector's.)
+    const row = (k: number, s: number) => [R[0][k] * s, R[1][k] * s, R[2][k] * s];
+    const at = (b: Body): [number, number, number] => {
+      const eq = Equator(b, t, this.obs, true, true), h = Horizon(t, this.obs, eq.ra, eq.dec, 'normal'), a = (h.altitude * Math.PI) / 180, z = (h.azimuth * Math.PI) / 180;
+      return [Math.sin(z) * Math.cos(a), Math.sin(a), -Math.cos(z) * Math.cos(a)];
+    };
+    return { turn: [...row(1, -1), ...row(2, 1), ...row(0, -1)], moon: at(Body.Moon),
+      planets: [Body.Mercury, Body.Venus, Body.Mars, Body.Jupiter, Body.Saturn].map((b) => ({ dir: at(b), mag: Illumination(b, t).mag, warm: b === Body.Mars })) };
   }
   /** The Roman hour (1-12 by day; 0 before sunrise or after sunset). */
   romanHour(hour: number): number {

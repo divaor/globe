@@ -61,6 +61,9 @@ export function tri(M, mat, layer, P, n, uvs, e, ns) {
   if (!flip) b.idx.push(i[0], i[1], i[2]); else b.idx.push(i[0], i[2], i[1]);
 }
 
+/** How two pieces of a wall meet where it bends, for wall()'s mitre: the tangent of half the turn from direction d to
+ * direction e, to the left positive (v0.87.1). */
+export const halfTurn = (d, e) => Math.max(-2, Math.min(2, (d[0] * e[1] - d[1] * e[0]) / Math.max(1e-6, 1 + d[0] * e[0] + d[1] * e[1])));
 /**
  * A wall from plan point a to b. o: {t thickness, base, top(s) its height at s metres from a, openings [{t0, t1, sill,
  * head}], survive(s) the height that survives today (splits the faces: below it 'certLow', above 'certHigh'), mats
@@ -72,6 +75,11 @@ export function wall(M, a, b, o) {
   const d = [(b[0] - a[0]) / L, (b[1] - a[1]) / L], n = [-d[1], d[0]];
   const t2 = (o.t ?? 0.45) / 2, base = o.base ?? 0.3, layer = o.layer ?? 'then', u0 = o.u0 ?? 0;
   const at = (s, side) => [a[0] + d[0] * s + n[0] * t2 * side, a[1] + d[1] * s + n[1] * t2 * side];
+  // How far a face reaches past the wall's end k, or stops short of it (negative). mitre: [halfTurn at the start, at the
+  // end, how far left of the bending line this wall's middle runs]: cut square, two pieces of a wall left an open wedge
+  // on the outside of every bend, and the sun shone through it (v0.87.1). trim: metres, per face, for level tops: an
+  // inner face as long as the outer one ends on the next wall's outer face, a hairline up the corner (v0.87.1).
+  const reach = (side, k) => -((o.mitre?.[2] ?? 0) + side * t2) * (o.mitre?.[k] ?? 0) - (o.trim?.[side > 0 ? 0 : 1] ?? 0);
   const ops = (o.openings ?? []).filter((q) => q.t1 > q.t0 + 0.05).sort((p, q) => p.t0 - q.t0);
   const br = new Set([0, L]);
   // Cut every metre (or every `step` metres): the surviving height changes along a wall, and so does the light.
@@ -93,6 +101,10 @@ export function wall(M, a, b, o) {
   };
   // Both faces, or only the left (one: 0) or the right (one: 1) one when the other is never seen (v0.83.0).
   const sides = [[1, 0], [-1, 1]].filter(([, si]) => o.one === undefined || o.one === si);
+  const span = (side, k) => {
+    const r0 = reach(side, 0), r1 = reach(side, 1);
+    return [k === 1 && r0 > 0 ? -r0 : Math.max(S[k - 1], -r0), k === S.length - 1 && r1 > 0 ? L + r1 : Math.min(S[k], L + r1)];
+  };
   for (let k = 1; k < S.length; k++) {
     const s0 = S[k - 1], s1 = S[k];
     if (s1 - s0 < 1e-4) continue;
@@ -109,6 +121,8 @@ export function wall(M, a, b, o) {
     if (T[0] > cur + 0.01 || T[1] > cur + 0.01) ranges.push([[cur, cur], [Math.max(cur, T[0]), Math.max(cur, T[1])]]);
     const op = cov.length ? { head: cur } : null;
     for (const [lo, hi] of ranges) for (const [l0, l1, h0, h1, cert] of certOf(lo, hi, m)) for (const [side, si] of sides) {
+      const [s0, s1] = span(side, k);
+      if (s1 - s0 < 1e-4) continue;
       const p0 = at(s0, side), p1 = at(s1, side);
       quad(M, o.mats[si], layer, [[...p0, l0], [...p1, l1], [...p1, h1], [...p0, h0]], [n[0] * side, n[1] * side, 0],
         [[u0 + s0, l0], [u0 + s1, l1], [u0 + s1, h1], [u0 + s0, h0]], [o.seed ?? 0, o.faces?.[si] ?? 1, cert, o.aux ?? 0]);
@@ -116,18 +130,21 @@ export function wall(M, a, b, o) {
     // The top of the wall, where the wall reaches up to it (none when a roof hides it: noTop).
     if (!o.noTop && !o.facesOnly && (!op || T[0] > op.head + 0.01)) {
       const tc = o.survive ? (o.certHigh ?? 2) : (o.cert ?? 2);
-      quad(M, o.mats[0], layer, [[...at(s0, 1), T[0]], [...at(s1, 1), T[1]], [...at(s1, -1), T[1]], [...at(s0, -1), T[0]]], [0, 0, 1],
+      const [l0, l1] = o.mitre ? span(1, k) : [s0, s1], [r0, r1] = o.mitre ? span(-1, k) : [s0, s1];
+      if (l1 > l0 && r1 > r0) quad(M, o.mats[0], layer, [[...at(l0, 1), T[0]], [...at(l1, 1), T[1]], [...at(r1, -1), T[1]], [...at(r0, -1), T[0]]], [0, 0, 1],
         [[u0 + s0, 0], [u0 + s1, 0], [u0 + s1, t2 * 2], [u0 + s0, t2 * 2]], [o.seed ?? 0, 2, tc, o.aux ?? 0]);
     }
   }
   // The ends.
   // (facesOnly: the faces alone, the rest drawn with the other face, v0.85.0.)
   if (o.facesOnly) return;
-  if (o.caps !== false) for (const [s, dir, k] of [[0, -1, 0], [L, 1, 1]]) {
+  if (o.caps !== false) for (const [end, dir, k] of [[0, -1, 0], [L, 1, 1]]) {
     if (Array.isArray(o.caps) && !o.caps[k]) continue;
-    if (ops.some((q) => s >= q.t0 - 1e-3 && s <= q.t1 + 1e-3)) continue;
-    const h = top(s);
-    quad(M, o.mats[0], layer, [[...at(s, 1), base], [...at(s, -1), base], [...at(s, -1), h], [...at(s, 1), h]], [d[0] * dir, d[1] * dir, 0],
+    if (ops.some((q) => end >= q.t0 - 1e-3 && end <= q.t1 + 1e-3)) continue;
+    // (tuck: a little inside the end and both faces, so that at a corner or a joint it doesn't show through the next
+    // wall's face or its own, v0.87.1.)
+    const tk = o.tuck ?? 0, s = end - dir * Math.min(tk, L / 4), h = top(s) - tk, e1 = 1 - tk / t2;
+    quad(M, o.mats[0], layer, [[...at(s, e1), base], [...at(s, -e1), base], [...at(s, -e1), h], [...at(s, e1), h]], [d[0] * dir, d[1] * dir, 0],
       [[0, base], [t2 * 2, base], [t2 * 2, h], [0, h]], [o.seed ?? 0, 2, o.cert ?? 2, o.aux ?? 0]);
   }
   // The sides of the openings: jambs, the underside of the lintel, the sill.
@@ -232,20 +249,35 @@ export function roof(M, zone, o) {
       }
     }
   }
-  // The eaves: a strip along every edge, reaching `over` metres out and falling with the roof.
+  // The eaves: a strip along every edge, reaching `over` metres out and falling with the roof. With o.corner the
+  // strips meet in a mitre at the roof's corners (v0.87.1), where o.corner(v, n, n2) says the corner is free: square
+  // ended, every outer corner lacked the piece between its two strips.
+  const outN = (a, b2) => {
+    const L = Math.hypot(b2[0] - a[0], b2[1] - a[1]), n = [-(b2[1] - a[1]) / L, (b2[0] - a[0]) / L], m = [(a[0] + b2[0]) / 2, (a[1] + b2[1]) / 2], q = Math.min(0.05, L);
+    return inMP([m[0] + n[0] * q, m[1] + n[1] * q], zone) ? [-n[0], -n[1]] : n;
+  };
   if (over > 0) for (const poly of zone) for (const ring of poly) for (let i = 1; i < ring.length; i++) {
     const a = ring[i - 1], b2 = ring[i];
     const L = Math.hypot(b2[0] - a[0], b2[1] - a[1]);
     if (L < 0.05) continue;
-    let n = [-(b2[1] - a[1]) / L, (b2[0] - a[0]) / L];
-    const m = [(a[0] + b2[0]) / 2, (a[1] + b2[1]) / 2];
-    if (inMP([m[0] + n[0] * 0.05, m[1] + n[1] * 0.05], zone)) n = [-n[0], -n[1]];
+    const n = outN(a, b2);
     const ha = field.at([a[0] - n[0] * 0.02, a[1] - n[1] * 0.02]).h, hb = field.at([b2[0] - n[0] * 0.02, b2[1] - n[1] * 0.02]).h;
     // Ends pulled in a little at the corners so neighbouring strips meet rather than cross.
     const k = Math.min(over, L / 2);
     const d = [(b2[0] - a[0]) / L, (b2[1] - a[1]) / L];
     const ao = [a[0] + n[0] * over - d[0] * 0, a[1] + n[1] * over - d[1] * 0], bo = [b2[0] + n[0] * over, b2[1] + n[1] * over];
     void k;
+    if (o.corner) {
+      const dirs = [[ao, a, -1, i === 1 ? ring.length - 1 : i - 1], [bo, b2, 1, i === ring.length - 1 ? 1 : i + 1]];
+      for (const [q, v, sg, j] of dirs) {
+        const p0 = ring[j - 1], p1 = ring[j];
+        if (Math.hypot(p1[0] - p0[0], p1[1] - p0[1]) < 0.05) continue;
+        const n2 = outN(p0, p1), c = n[0] * n2[0] + n[1] * n2[1], s = (n2[0] * d[0] + n2[1] * d[1]) * sg;
+        if (c < -0.2 || Math.abs(s) < 1e-3 || (s > 0 && !o.corner(v, n, n2))) continue;
+        const x = Math.max(-L / 2, (over * s) / (1 + c)) * sg;
+        q[0] += d[0] * x; q[1] += d[1] * x;
+      }
+    }
     const nrm = norm([n[0] * o.slope, n[1] * o.slope, 1]);
     quad(M, mat, layer, [[...a, ha], [...b2, hb], [...bo, hb - o.slope * over], [...ao, ha - o.slope * over]], nrm,
       [a, b2, bo, ao].map((p) => [p[0] - M.o[0], p[1] - M.o[1]]), e);
@@ -308,6 +340,83 @@ export function box(M, mat, layer, c, h0, w, d, h, ang, e, faces = 'all') {
   for (const [i, j, n] of sides) {
     const L = i % 2 === 0 ? w : d;
     q([[...c4[i], h0], [...c4[j], h0], [...c4[j], top], [...c4[i], top]], [n[0], n[1], 0], [[0, h0], [L, h0], [L, top], [0, top]]);
+  }
+}
+
+/** A paving stone (v0.87.0): an upright-sided block on the plan polygon `ring` (open: no repeated first point), its
+ * sides from h0 up to hEdge, its top domed `crown` metres higher in the middle, smooth-shaded. uvOf(x, y): its texture
+ * coordinates (default: x and y in metres). */
+export function stone(M, mat, layer, ring, h0, hEdge, crown, uvOf, e, at) {
+  const k = ring.length;
+  if (k < 3) return;
+  const b = M.buf(mat, layer, 4 * k + 1);
+  let cx = 0, cy = 0, A = 0;
+  for (let i = 0; i < k; i++) { const p = ring[i], q = ring[(i + 1) % k]; cx += p[0]; cy += p[1]; A += p[0] * q[1] - q[0] * p[1]; }
+  cx /= k; cy /= k;
+  // The dome's top: the vertices' middle, or a given point from which the whole outline is seen (a stone not convex).
+  if (at) [cx, cy] = at;
+  const uv = (x, y) => (uvOf ? uvOf(x, y) : [x - M.o[0], y - M.o[1]]);
+  const c = v3(b, cx, cy, hEdge + crown, [0, 0, 1], ...uv(cx, cy), e);
+  // The dome: z = crown * (1 - t^2) out to the edge (t = 1); a ring of vertices at t = 0.55 and at the edge.
+  const inner = [], outer = [];
+  const ri = (x, y) => Math.max(0.05, Math.hypot(x - cx, y - cy));
+  for (const [x, y] of ring) {
+    const dx = x - cx, dy = y - cy, r = ri(x, y), ux = dx / r, uy = dy / r;
+    const xi = cx + dx * 0.55, yi = cy + dy * 0.55;
+    inner.push(v3(b, xi, yi, hEdge + crown * (1 - 0.3025), norm([ux * 1.1 * crown / r, uy * 1.1 * crown / r, 1]), ...uv(xi, yi), e));
+    outer.push(v3(b, x, y, hEdge, norm([ux * 2 * crown / r, uy * 2 * crown / r, 1]), ...uv(x, y), e));
+  }
+  const up = A > 0; // counter-clockwise in plan faces up
+  const t3 = (p, q, r) => (up ? b.idx.push(p, q, r) : b.idx.push(p, r, q));
+  for (let i = 0; i < k; i++) {
+    const j = (i + 1) % k;
+    t3(c, inner[i], inner[j]);
+    t3(inner[i], outer[i], outer[j]);
+    t3(inner[i], outer[j], inner[j]);
+  }
+  // The sides, each flat.
+  for (let i = 0; i < k; i++) {
+    const p = ring[i], q = ring[(i + 1) % k];
+    const L = Math.hypot(q[0] - p[0], q[1] - p[1]);
+    if (L < 0.005) continue;
+    let n = [(q[1] - p[1]) / L, -(q[0] - p[0]) / L, 0];
+    if (!up) n = [-n[0], -n[1], 0];
+    quad(M, mat, layer, [[...p, h0], [...q, h0], [...q, hEdge], [...p, hEdge]], n, [uv(p[0], p[1]), uv(q[0], q[1]), uv(q[0], q[1]), uv(p[0], p[1])], e);
+  }
+}
+
+/** A beam (v0.87.0) from p0 to p1 (x, y, z), w wide and h deep, its four sides (no ends): poles, shafts, rails. */
+export function beam(M, mat, layer, p0, p1, w, h, e) {
+  const d = sub(p1, p0), L = Math.hypot(...d);
+  if (L < 1e-4) return;
+  const t = [d[0] / L, d[1] / L, d[2] / L];
+  // Two directions across it: one level (or x, for an upright beam), one perpendicular to both.
+  let a = Math.abs(t[2]) > 0.95 ? [1, 0, 0] : norm([-t[1], t[0], 0]);
+  const c = cross(t, a);
+  a = cross(c, t);
+  const corner = (p, sa, sc) => [p[0] + a[0] * sa * w / 2 + c[0] * sc * h / 2, p[1] + a[1] * sa * w / 2 + c[1] * sc * h / 2, p[2] + a[2] * sa * w / 2 + c[2] * sc * h / 2];
+  for (const [sa, sc, n] of [[1, 0, a], [-1, 0, a.map((v) => -v)], [0, 1, c], [0, -1, c.map((v) => -v)]]) {
+    const q1 = sa ? [sa, -1] : [-1, sc], q2 = sa ? [sa, 1] : [1, sc];
+    quad(M, mat, layer, [corner(p0, ...q1), corner(p1, ...q1), corner(p1, ...q2), corner(p0, ...q2)], n, [[0, 0], [L, 0], [L, w], [0, w]], e);
+  }
+}
+
+/** A wheel or drum (v0.87.0): a cylinder of radius r and length len about a level axis through c (x, y, z) pointing
+ * along `axis` (x, y), with both faces. */
+export function drum(M, mat, layer, c, axis, r, len, seg, e) {
+  const al = Math.hypot(axis[0], axis[1]), ax = [axis[0] / al, axis[1] / al, 0], u = [-ax[1], ax[0], 0];
+  const ring = (s) => Array.from({ length: seg }, (_, k) => {
+    const f = (k / seg) * Math.PI * 2, cf = Math.cos(f), sf = Math.sin(f);
+    return [c[0] + u[0] * cf * r + ax[0] * s * len / 2, c[1] + u[1] * cf * r + ax[1] * s * len / 2, c[2] + sf * r];
+  });
+  const A = ring(-1), B = ring(1);
+  for (let k = 0; k < seg; k++) {
+    const j = (k + 1) % seg, f = ((k + 0.5) / seg) * Math.PI * 2;
+    quad(M, mat, layer, [A[k], A[j], B[j], B[k]], [u[0] * Math.cos(f), u[1] * Math.cos(f), Math.sin(f)], [[k * 0.1, 0], [k * 0.1 + 0.1, 0], [k * 0.1 + 0.1, len], [k * 0.1, len]], e);
+    for (const [R, s] of [[A, -1], [B, 1]]) {
+      const cc = [c[0] + ax[0] * s * len / 2, c[1] + ax[1] * s * len / 2, c[2]];
+      tri(M, mat, layer, [cc, R[k], R[j]], [ax[0] * s, ax[1] * s, 0], [[0, 0], [(R[k][0] - cc[0]) + (R[k][1] - cc[1]), R[k][2] - cc[2]], [(R[j][0] - cc[0]) + (R[j][1] - cc[1]), R[j][2] - cc[2]]], e, [[ax[0] * s, ax[1] * s, 0], [ax[0] * s, ax[1] * s, 0], [ax[0] * s, ax[1] * s, 0]]);
+    }
   }
 }
 

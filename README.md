@@ -370,6 +370,15 @@ A backup made as Atlas Globe still opens.
     up its steps, the fish counters and the shops along its side; the baths with their sanded exercise yards and
     colonnades and the round cold room rising over their roofs, the Stabian Baths with their swimming pool beside the
     yard; and the marble kerb round the Large Palaestra's pool.
+    **Facade detail and street life (v0.87.0):** the street fronts have what filled their openings: a lava threshold
+    at every door and shop, doors of two wooden leaves (some left ajar onto the passage), shops shut with their boards
+    or open with the boards stood inside, and windows with stone sills and shutters, closed or folded back, or bars.
+    The eaves reach further over the street, with the rafters' ends and a row of antefixes along the tiles. At the
+    crossroads the paving is laid stone by stone, some 4,100 blocks of lava, each of its own size and tone, worn smooth
+    and grooved by the carts' wheels; linen awnings on poles shade 31 shop fronts, the shops have their goods out
+    (baskets of apples, pomegranates, figs, onions, olives or eggs, loaves, sacks and amphorae, and jugs on the bar
+    counters), two carts stand by the kerb, and the houses have painted notices and wooden balconies like the rest of
+    the town. Along the main streets every board, leaf and rafter is drawn in full, along the others more simply.
   - **Today's cities at past dates (v0.69.0):** today's big cities that already existed then appear too, in their
     own colour, with their names of the time (New Amsterdam before 1664, York before 1834, Edo before 1868, Bombay,
     Leningrad): the app's cities of 300,000 people or more and its capitals, each with the year it began as a town
@@ -477,7 +486,7 @@ A backup made as Atlas Globe still opens.
   deep time's impacts. A screen reader hears what the map shows: the projection, the place in the middle, how close,
   the filters, the chosen country and, in time travel, the year; a move with the arrow keys or a new filter is read
   out. Offline, what needs an outside service says so at once instead of waiting; iNaturalist is asked at most 60
-  times a minute, and Wikimedia's sites hear the app's name and version. **About and credits** lists all 75 sources
+  times a minute, and Wikimedia's sites hear the app's name and version. **About and credits** lists all 95 sources
   in nine groups (maps, nature, the Earth, space, history, words, pictures, what is read live, the code), each with
   what it gives the app in plain words, who made it and its licence, in the app's language.
 - **Languages (v0.42.0):** English, Spanish (Latin America's or Spain's), Portuguese (Brazil), French and German,
@@ -1681,6 +1690,50 @@ Macellum's shrine, fish counters and shops, the baths' yards, colonnades and rou
 Palaestra's pool. The Stabian Baths stand wholly inside the crossroads' square, so `build.mjs` now draws their sanded
 yard, their pool (along the yard's west side) and their round room, and the whole town leaves them to it; `city.bin` is
 about 9.0 MB gzipped.
+Facade detail and street life (v0.87.0): `scripts/data/city3d/facade.mjs`, shared by `build.mjs` and `build-city.mjs`,
+fills a street front's openings (lava thresholds, door leaves, the boards of a shut shop or those stood inside an open
+one, sills, shutters and bars) and draws the eaves over the street (the boards under an overhang now 0.6 m deep, the
+rafters' ends, the antefixes), the balconies and the painted notices. Its choices come from a hash of the place, so a
+new detail does not reshuffle the town. Along the main streets every board, leaf and rafter is a solid, elsewhere a
+flat fill; `city.bin` is about 12.1 MB gzipped. `build.mjs` lays the crossroads' paving stone by stone: points 45 to
+85 cm apart, each cell weighted by its stone's size (a power diagram), about a third of the cells joined in pairs into
+longer stones, each stone domed (`stone()` in `mesh.mjs`) in the new basalt material, worn in the middle of the street
+and grooved where the wheels ran. It also puts up the awnings on their poles and sets out the goods (baskets, loaves,
+sacks, amphorae, jugs) and two carts (`beam()` and `drum()` in `mesh.mjs`), in three more materials (cloth, basket,
+produce); `crossroads.bin` is about 4.3 MB gzipped, and the first visit about 20 MB (from 14.8). The gzip header's OS
+byte is now fixed, so a build on Windows writes the same files as one on Linux. The look target of the photoreal plan
+(`docs/pompeii-3d-plan.md`) is in `scripts/data/city3d/lookdev/`: Blender scripts that render the crossroads from these
+builds with Poly Haven's CC0 textures (`polyhaven.mjs` downloads them) and MakeHuman's CC0 bodies, both kept in
+`.cache/` and not in the repository.
+Real materials (Look 2 of that plan): `scripts/data/city3d/textures.mjs` makes the town's surfaces out of twelve of
+those scans, as sixteen layers in ordinary JPEG pictures (`public/data/city3d/scans/`, 2.0 MB at 512 px and 8.3 MB at
+1024 px). It evens out each scan's own colour, so that the town keeps the app's, and composes the rubble, the paving, the
+squared blocks and the roof tiles at Pompeii's measures. `src/city3d/scans.ts` loads them (512 px everywhere, then
+1024 px on computers) and `src/city3d/surface.ts` lays them on in metres, with the wear and the weather: rain streaks,
+street dirt, cracks, scratched words, plaster knocked off to the rubble. The meshes are the same as before.
+Light and air (Look 3): `scripts/data/city3d/light.mjs` traces the sky's light and the Sun's bounced light through the
+town's meshes, hour by hour (about 3 minutes; run it after `build.mjs` and `build-city.mjs`, as `--check` reminds), and
+`src/city3d/townlight.ts` looks them up (3 MB with the first view, more as the hours are visited). `clouds.ts` draws the
+clouds and their shadows on the land, and `beams.ts` the sunbeams in the streets on computers.
+Walking: `scripts/data/city3d/walk.mjs` works out where one can go on foot from the streets through the doors, in AD 79
+and today, on squares of 20 cm (a few seconds; run it after the two builds too), and `src/city3d/walkmap.ts` finds the
+way on that map to a tapped place, or out to the street (0.6 MB, loaded the first time somebody walks).
+Trees and fields (Look 4): `scripts/data/city3d/land.mjs` draws the fields round the town, in AD 79 and today, and sets
+out some 28,000 plants for each time, in the gardens and outside (15 seconds; run it after the two builds too; 1.2 MB).
+`src/city3d/grow.ts` grows ten kinds of trees and shrubs in the app, `plants.ts` picks how each is drawn: whole near by,
+simplified farther off, and a picture of it far away.
+The people (Phase 3): `scripts/data/city3d/townsfolk.py` dresses ten kinds of townspeople and six of visitors in Blender
+(5.2; about three minutes for all of them, side by side). The bodies are MakeHuman's (CC0, in `.cache/` like the look
+target's), the clothes are cut and sewn as the real ones were and fall by cloth simulation. It then packs them for the app
+in three versions each (`public/data/city3d/people/`, 2.1 MB). `src/city3d/gait.ts` works out how they walk, stand, talk
+and serve from the turns of their joints, `folk.ts` picks whom to draw and in which version, `folk-look.ts` draws them, and
+`wear.ts` says what they wear.
+Their day (Phase 3, step 2): `src/city3d/day.ts` gives some 7,100 people a home, a trade and a timetable by the Roman hours,
+from the town's own doors and shops, and `streets.ts` finds their ways along the pavements; `crowd.ts` gives bodies to those
+near the camera, and `people.ts` brings in today's visitors while the site is open. `scripts/data/city3d/hours.mjs` sets when
+each shop opens and closes (both builds use it), `shops.ts` puts its boards up, and `night.ts` draws the stars, the Moon and
+the oil lamps, whose light `light.mjs --lamps` works out (seven seconds; run it after a change to the hours).
+`scripts/test/day.mjs` checks all of it on the real town (`npm run test:day`; part of `npm run check:data`).
 
 **Today's cities at past dates** (`scripts/data/cities/build-modern.mjs` builds `public/data/cities/modern.json`,
 v0.69.0; the format in `scripts/data/cities/modern/README.md`): the cities of `modern-pick.mjs` (the app's cities of

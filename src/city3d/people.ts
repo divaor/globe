@@ -1,116 +1,15 @@
-// People in the 3D city (v0.82.0): in AD 79 townspeople walking the pavements, stopping at shops and bars, shopkeepers
-// at their counters; today tourists in small groups behind a guide. Simple figures, all drawn at once (one instanced
-// mesh per time), their legs and arms swung by the shader. Their clothes follow what Roman paintings and writers
-// show: tunics of undyed wool, brown, red, ochre or blue-green; women in long dresses (stola) with a mantle; a few
-// citizens in the white toga; workers in short brown tunics; children.
-import * as THREE from 'three';
-import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
-import { THEN, NOW, type City3DView, type XY } from './viewer';
+// People in the 3D city: in AD 79 the townspeople, each with a day of their own (day.ts, crowd.ts); today visitors, in
+// small groups behind a guide and on their own, while the site is open. Who they are, what they wear and how they move are
+// folk.ts, wear.ts and gait.ts (Phase 3; simple figures from v0.82.0 to v0.87.0); this file brings them in and says where
+// today's go.
+import { townOf79, townsDay } from './crowd';
+import { SPEED } from './day';
+import { Folk, type Look, type Who } from './folk';
+import type { Clip } from './gait';
+import { THEN, NOW, PEOPLE, loadBin, type City3DView, type XY } from './viewer';
+import { Lane, feet, pick, rng, turnTo, weighted, type Feet, type Rand } from './walkers';
+import { PEOPLE_NOW, wearNow } from './wear';
 
-type RGB = [number, number, number];
-const lin = (c: RGB): RGB => c.map((v) => Math.pow(v, 2.2)) as RGB;
-const pick = <T>(r: () => number, a: T[]) => a[Math.floor(r() * a.length)];
-function rng(seed: number) { let a = seed >>> 0; return () => { a = (a + 0x6d2b79f5) >>> 0; let t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
-
-// A figure 1.66 m tall facing +z: legs, a garment from the knees to the shoulders, arms and a head. Each vertex knows
-// its part (0 garment, 1 head, 2 and 3 the legs, 4 and 5 the arms) and the height its part swings from.
-function figure(): THREE.BufferGeometry {
-  const parts: THREE.BufferGeometry[] = [];
-  const add = (g: THREE.BufferGeometry, part: number, pivot: number) => {
-    const n = g.getAttribute('position').count;
-    g.setAttribute('part', new THREE.Float32BufferAttribute(new Array(n).fill(part), 1));
-    g.setAttribute('pivot', new THREE.Float32BufferAttribute(new Array(n).fill(pivot), 1));
-    g.deleteAttribute('uv');
-    parts.push(g);
-  };
-  for (const s of [-1, 1]) add(new THREE.CylinderGeometry(0.06, 0.05, 0.86, 6).translate(s * 0.085, 0.43, 0), s < 0 ? 2 : 3, 0.86);
-  add(new THREE.CylinderGeometry(0.16, 0.22, 0.86, 9).scale(1, 1, 0.72).translate(0, 0.98, 0), 0, 0);
-  add(new THREE.SphereGeometry(0.105, 9, 7).scale(0.92, 1.05, 1).translate(0, 1.54, 0.01), 1, 0);
-  for (const s of [-1, 1]) add(new THREE.CylinderGeometry(0.045, 0.038, 0.62, 5).translate(s * 0.21, 1.08, 0), s < 0 ? 4 : 5, 1.38);
-  return mergeGeometries(parts)!;
-}
-
-const VERT_HEAD = /* glsl */ `
-attribute float part;
-attribute float pivot;
-attribute vec3 iCol;
-attribute vec3 iSkin;
-attribute vec3 iLeg;
-attribute vec4 iAnim; // phase, how much it walks (0-1), steps per second (radians), hair (1) or a hat (2)
-uniform float uTime;
-varying vec3 vPCol;
-float pAngle() {
-  float s = sin(uTime * iAnim.z + iAnim.x) * iAnim.y;
-  return part == 2. ? s * .42 : part == 3. ? -s * .42 : part == 4. ? -s * .32 : part == 5. ? s * .32 : 0.;
-}
-vec3 swing(vec3 p, float a) { p.y -= pivot; float c = cos(a), s = sin(a); p = vec3(p.x, c * p.y - s * p.z, s * p.y + c * p.z); p.y += pivot; return p; }
-`;
-
-/** The figures of one time, as one instanced mesh, and how to move them. */
-class Crowd {
-  readonly mesh: THREE.InstancedMesh;
-  private col: THREE.InstancedBufferAttribute; private skin: THREE.InstancedBufferAttribute; private leg: THREE.InstancedBufferAttribute; private anim: THREE.InstancedBufferAttribute;
-  readonly time = { value: 0 };
-  private m = new THREE.Matrix4(); private q = new THREE.Quaternion(); private up = new THREE.Vector3(0, 1, 0); private v = new THREE.Vector3(); private s = new THREE.Vector3();
-  constructor(geo: THREE.BufferGeometry, n: number, layer: number) {
-    const g = geo.clone();
-    this.col = new THREE.InstancedBufferAttribute(new Float32Array(n * 3), 3);
-    this.skin = new THREE.InstancedBufferAttribute(new Float32Array(n * 3), 3);
-    this.leg = new THREE.InstancedBufferAttribute(new Float32Array(n * 3), 3);
-    this.anim = new THREE.InstancedBufferAttribute(new Float32Array(n * 4), 4);
-    g.setAttribute('iCol', this.col); g.setAttribute('iSkin', this.skin); g.setAttribute('iLeg', this.leg); g.setAttribute('iAnim', this.anim);
-    const mat = new THREE.MeshLambertMaterial({ color: 0xffffff });
-    mat.onBeforeCompile = (sh) => {
-      sh.uniforms.uTime = this.time;
-      sh.vertexShader = sh.vertexShader
-        .replace('#include <common>', `#include <common>\n${VERT_HEAD}`)
-        .replace('#include <beginnormal_vertex>', `#include <beginnormal_vertex>\nfloat pA = pAngle();\nobjectNormal = swing(objectNormal + vec3(0., pivot, 0.), pA) - vec3(0., pivot, 0.);`)
-        .replace('#include <begin_vertex>', `#include <begin_vertex>
-          transformed = swing(transformed, pA);
-          transformed.y += abs(cos(uTime * iAnim.z + iAnim.x)) * .03 * iAnim.y;
-          vPCol = part == 0. ? iCol : part == 1. ? (position.y > 1.565 || (position.z < -0.03 && position.y > 1.47) ? (iAnim.w > 1.5 ? vec3(.86, .82, .7) : vec3(.05, .035, .03)) : iSkin) : part < 3.5 ? iLeg : iSkin;`);
-      sh.fragmentShader = sh.fragmentShader
-        .replace('#include <common>', '#include <common>\nvarying vec3 vPCol;')
-        .replace('#include <color_fragment>', '#include <color_fragment>\ndiffuseColor.rgb = vPCol;');
-    };
-    mat.customProgramCacheKey = () => 'city3d-people';
-    this.mesh = new THREE.InstancedMesh(g, mat, n);
-    this.mesh.instanceMatrix.setUsage(THREE.DynamicDrawUsage);
-    this.mesh.layers.set(layer);
-    this.mesh.castShadow = true;
-    this.mesh.frustumCulled = false;
-  }
-  dress(i: number, cloth: RGB, skin: RGB, leg: RGB, hat: boolean) {
-    this.col.setXYZ(i, ...lin(cloth)); this.skin.setXYZ(i, ...lin(skin)); this.leg.setXYZ(i, ...lin(leg));
-    this.anim.setW(i, hat ? 2 : 1);
-  }
-  pose(i: number, x: number, y: number, z: number, yaw: number, scale: number, walk: number, phase: number, speed: number) {
-    this.q.setFromAxisAngle(this.up, yaw);
-    this.m.compose(this.v.set(x, y, z), this.q, this.s.set(scale, scale, scale));
-    this.mesh.setMatrixAt(i, this.m);
-    this.anim.setX(i, phase); this.anim.setY(i, walk); this.anim.setZ(i, (Math.PI * 2 * speed) / (1.35 * scale));
-  }
-  flush(all = false) {
-    this.mesh.instanceMatrix.needsUpdate = true; this.anim.needsUpdate = true;
-    if (all) { this.col.needsUpdate = true; this.skin.needsUpdate = true; this.leg.needsUpdate = true; }
-  }
-}
-
-/** A path along a street, in three.js coordinates (x, z), with its length. */
-class Lane {
-  readonly cum: number[] = [0];
-  constructor(readonly pts: [number, number][], readonly y: number) {
-    for (let i = 1; i < pts.length; i++) this.cum.push(this.cum[i - 1] + Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]));
-  }
-  get len() { return this.cum[this.cum.length - 1]; }
-  at(s: number): { x: number; z: number; dx: number; dz: number } {
-    s = Math.max(0, Math.min(this.len, s));
-    let i = 1;
-    while (i < this.cum.length - 1 && this.cum[i] < s) i++;
-    const a = this.pts[i - 1], b = this.pts[i], L = this.cum[i] - this.cum[i - 1] || 1, t = (s - this.cum[i - 1]) / L;
-    return { x: a[0] + (b[0] - a[0]) * t, z: a[1] + (b[1] - a[1]) * t, dx: (b[0] - a[0]) / L, dz: (b[1] - a[1]) / L };
-  }
-}
 /** A plan line moved sideways by `d` metres (left of its direction for d > 0), as three.js points. */
 function offset(line: XY[], d: number): [number, number][] {
   return line.map((p, i) => {
@@ -121,205 +20,207 @@ function offset(line: XY[], d: number): [number, number][] {
   });
 }
 
-interface Walker { lane: Lane; s: number; dir: number; speed: number; phase: number; scale: number; stop: number; stops: { s: number; yaw: number }[]; done: Set<number>; group?: { lead: Walker; off: number; side: number } }
+/** Someone on their way along the pavements. */
+interface Walker { who: Who; lane: Lane; s: number; dir: number; speed: number; pace: number; stop: number; /** out from this share of the day's fullest on (0 to 1) */ from: number;
+  /** a step to one side of the lane's middle, so that they don't all walk in one file */ aside: number;
+  group?: { lead: Walker; off: number; side: number } }
 
-export function addPeople(view: City3DView) {
-  const plan = view.plan;
-  if (!plan) return;
-  const r = rng(79);
-  const geo = figure();
-  const FLOOR = plan.floor;
-  // Lanes: both pavements of every street, and the middle of the main streets (for today's groups).
-  const walks: Lane[] = [], middles: Lane[] = [];
+export async function addPeople(view: City3DView) {
+  if (!view.plan) return;
+  const picture = Folk.picture(4), light = view.townLight!;
+  picture.catch(() => { /* said below */ });
+  const settle = (folk: Folk, tick: (dt: number) => void, of: 'then' | 'now') => {
+    for (const o of folk.objects) view.scene.add(o);
+    view.folk[of] = folk;
+    view.info.people += folk.people.length;
+    view.tickers.push((dt) => {
+      const e = view.info.epoch;
+      if (e !== 'compare' && e !== of) return;
+      tick(Math.min(dt, 0.1));
+      folk.draw(view.camera, view.tier === 'light');
+    });
+  };
+  const some = async (of: 'then' | 'now') => {
+    const folk = await Folk.load(of, loadBin, picture, view.scans, light, (of === 'then' ? THEN : NOW) + PEOPLE);
+    if (view.closed) return;
+    if (of === 'now') { settle(folk, visitors(view, folk, rng(1979)), of); return; }
+    const day = (view.day = await townsDay(view));
+    if (!view.closed) settle(folk, townOf79(view, folk, day), of);
+  };
+  // Those of the time on show, then the others.
+  const first = view.info.epoch === 'now' ? 'now' : 'then';
+  try { await some(first); await some(first === 'then' ? 'now' : 'then'); } catch (e) { console.warn('no people:', e); }
+}
+
+/** Both pavements of every street of the crossroads, and the middle of its main ones, for today's groups. */
+function crossroads(view: City3DView) {
+  const plan = view.plan!, walks: Lane[] = [], middles: Lane[] = [];
   for (const s of plan.streets) for (const l of s.lines) {
     if (l.length < 2) continue;
     const side = (s.c + s.f) / 2;
-    for (const d of [side, -side]) { const ln = new Lane(offset(l, d), FLOOR); if (ln.len > 8) walks.push(ln); }
+    for (const d of [side, -side]) { const ln = new Lane(offset(l, d), plan.floor); if (ln.len > 8) walks.push(ln); }
     if (s.cls === 'main') { const ln = new Lane(offset(l, 0), 0.02); if (ln.len > 8) middles.push(ln); }
   }
-  if (!walks.length) return;
-  // Where a lane passes a shop's front: a place to stop and look in.
-  const stopsOf = (ln: Lane) => {
-    const out: { s: number; yaw: number }[] = [];
-    for (const sh of plan.shops) {
-      const p = [sh.at[0], -sh.at[1]];
-      let best = { d: Infinity, s: 0 };
-      for (let s = 0; s <= ln.len; s += 0.5) { const q = ln.at(s); const d = Math.hypot(q.x - p[0], q.z - p[1]); if (d < best.d) best = { d, s }; }
-      // Face the shop: `face` points from the pavement into it.
-      if (best.d < 1.6) out.push({ s: best.s, yaw: Math.atan2(Math.cos(sh.face), -Math.sin(sh.face)) });
-    }
-    return out;
-  };
-  const laneStops = new Map(walks.map((l) => [l, stopsOf(l)]));
-  const lenSum = walks.reduce((a, l) => a + l.len, 0);
-  const randomLane = () => { let x = r() * lenSum; for (const l of walks) { if ((x -= l.len) <= 0) return l; } return walks[0]; };
-
-  // ---- AD 79
-  const CLOTH: RGB[] = [[0.86, 0.82, 0.72], [0.8, 0.75, 0.62], [0.55, 0.42, 0.3], [0.66, 0.22, 0.16], [0.84, 0.65, 0.3], [0.38, 0.52, 0.56], [0.32, 0.29, 0.27], [0.72, 0.5, 0.4]];
-  const RICH: RGB[] = [[0.44, 0.2, 0.36], [0.66, 0.22, 0.16], [0.38, 0.52, 0.56], [0.84, 0.65, 0.3]];
-  const SKIN: RGB[] = [[0.8, 0.62, 0.47], [0.7, 0.52, 0.38], [0.58, 0.41, 0.29], [0.86, 0.7, 0.55], [0.45, 0.31, 0.22]];
-  const nWalk = 72, standing = plan.shops.filter((s) => s.kind !== 'shrine');
-  const nStand = Math.min(26, standing.length), nKeep = Math.min(18, standing.length);
-  const then = new Crowd(geo, nWalk + nStand + nKeep, THEN);
-  const dressThen = (i: number, crowd = then) => {
-    const then = crowd;
-    const roll = r(), skin = pick(r, SKIN);
-    let scale = 0.94 + r() * 0.12;
-    if (roll < 0.36) then.dress(i, pick(r, CLOTH), skin, skin, false); // a man in a tunic
-    else if (roll < 0.66) { const c = pick(r, r() < 0.3 ? RICH : CLOTH); then.dress(i, c, skin, c, false); scale *= 0.94; } // a woman in a long dress
-    else if (roll < 0.72) then.dress(i, [0.93, 0.92, 0.87], skin, [0.93, 0.92, 0.87], false); // a citizen in a toga
-    else if (roll < 0.88) then.dress(i, pick(r, [[0.5, 0.38, 0.27], [0.45, 0.4, 0.33], [0.58, 0.47, 0.34]] as RGB[]), skin, skin, r() < 0.3); // a worker, some in a felt cap
-    else { then.dress(i, pick(r, CLOTH), skin, skin, false); scale = 0.58 + r() * 0.14; } // a child
-    return scale;
-  };
-  const walkers: Walker[] = [];
-  for (let i = 0; i < nWalk; i++) {
-    const lane = randomLane();
-    walkers.push({ lane, s: r() * lane.len, dir: r() < 0.5 ? 1 : -1, speed: 1.0 + r() * 0.5, phase: r() * 6.28, scale: dressThen(i), stop: 0, stops: laneStops.get(lane) ?? [], done: new Set() });
-  }
-  // People at the shops: customers on the pavement facing in (`face` points from the pavement into the shop), the
-  // shopkeeper inside behind the counter, facing out.
-  const shuffled = [...standing].sort(() => r() - 0.5);
-  for (let k = 0; k < nStand; k++) {
-    const sh = shuffled[k], i = nWalk + k, sc = dressThen(i);
-    const nx = Math.cos(sh.face), ny = Math.sin(sh.face), side = (r() - 0.5) * Math.min(1.6, sh.w * 0.6);
-    then.pose(i, sh.at[0] - ny * side, FLOOR, -(sh.at[1] + nx * side), Math.atan2(nx, -ny), sc, 0, r() * 6, 0);
-  }
-  for (let k = 0; k < nKeep; k++) {
-    const sh = shuffled[k], i = nWalk + nStand + k, sc = dressThen(i);
-    const nx = Math.cos(sh.face), ny = Math.sin(sh.face), back = sh.kind === 'bar' ? 2.9 : 2.6;
-    then.pose(i, sh.at[0] + nx * back, FLOOR, -(sh.at[1] + ny * back), Math.atan2(-nx, ny), sc, 0, r() * 6, 0);
-  }
-
-  // ---- today: groups behind a guide, and a few on their own
-  const TSHIRT: RGB[] = [[0.95, 0.95, 0.95], [0.85, 0.2, 0.22], [0.2, 0.4, 0.75], [0.95, 0.8, 0.25], [0.3, 0.6, 0.35], [0.95, 0.55, 0.7], [0.12, 0.12, 0.14], [0.55, 0.75, 0.9], [0.95, 0.5, 0.2]];
-  const LEGS: RGB[] = [[0.25, 0.32, 0.47], [0.72, 0.64, 0.47], [0.15, 0.15, 0.17], [0.3, 0.38, 0.55]];
-  const nowWalkers: Walker[] = [];
-  const nGroups = 4, groupSize = 6, nSolo = 10;
-  const now = new Crowd(geo, nGroups * (groupSize + 1) + nSolo, NOW);
-  let idx = 0;
-  const dressNow = (i: number, guide = false, crowd = now) => {
-    const now = crowd;
-    const skin = pick(r, SKIN), shorts = r() < 0.4;
-    if (guide) now.dress(i, [0.12, 0.3, 0.55], skin, [0.15, 0.15, 0.17], false);
-    else now.dress(i, pick(r, TSHIRT), skin, shorts ? skin : pick(r, LEGS), r() < 0.3);
-    return (0.92 + r() * 0.14) * (r() < 0.1 ? 0.7 : 1);
-  };
-  const groupLanes = middles.length ? middles : walks;
-  for (let g = 0; g < nGroups; g++) {
-    const lane = groupLanes[g % groupLanes.length];
-    const lead: Walker = { lane, s: r() * lane.len, dir: r() < 0.5 ? 1 : -1, speed: 0.75, phase: r() * 6.28, scale: dressNow(idx++, true), stop: 0, stops: [], done: new Set() };
-    nowWalkers.push(lead);
-    for (let k = 0; k < groupSize; k++) nowWalkers.push({ ...lead, phase: r() * 6.28, scale: dressNow(idx++), speed: 0.75, stops: [], done: new Set(), group: { lead, off: 1.2 + k * 0.55 + r() * 0.4, side: (k % 3 - 1) * 0.65 + (r() - 0.5) * 0.3 } });
-  }
-  for (let k = 0; k < nSolo; k++) { const lane = randomLane(); nowWalkers.push({ lane, s: r() * lane.len, dir: r() < 0.5 ? 1 : -1, speed: 0.9 + r() * 0.4, phase: r() * 6.28, scale: dressNow(idx++), stop: 0, stops: [], done: new Set() }); }
-
-  const step = (crowd: Crowd, ws: Walker[], dt: number, first = 0) => {
-    ws.forEach((w, k) => {
-      if (w.group) {
-        const L = w.group.lead, q = L.lane.at(L.s - L.dir * w.group.off);
-        const nx = -q.dz, nz = q.dx;
-        crowd.pose(first + k, q.x + nx * w.group.side, L.lane.y, q.z + nz * w.group.side, Math.atan2(q.dx * L.dir, q.dz * L.dir), w.scale, L.stop > 0 ? 0 : 1, w.phase, L.speed);
-        return;
-      }
-      if (w.stop > 0) { w.stop -= dt; return; }
-      const before = w.s;
-      w.s += w.dir * w.speed * dt;
-      if (w.s < 0 || w.s > w.lane.len) { w.dir = -w.dir; w.s = Math.max(0, Math.min(w.lane.len, w.s)); w.done.clear(); }
-      for (let j = 0; j < w.stops.length; j++) {
-        const st = w.stops[j];
-        if (!w.done.has(j) && (before - st.s) * (w.s - st.s) <= 0) {
-          w.done.add(j);
-          if (r() < 0.2) {
-            w.stop = 3 + r() * 6;
-            const q = w.lane.at(w.s);
-            crowd.pose(first + k, q.x, w.lane.y, q.z, st.yaw, w.scale, 0, w.phase, 0);
-            return;
-          }
-        }
-      }
-      const q = w.lane.at(w.s);
-      crowd.pose(first + k, q.x, w.lane.y, q.z, Math.atan2(q.dx * w.dir, q.dz * w.dir), w.scale, 1, w.phase, w.speed);
-    });
-  };
-  step(then, walkers, 0); step(now, nowWalkers, 0);
-  then.flush(true); now.flush(true);
-  view.scene.add(then.mesh, now.mesh);
-  view.info.people = nWalk + nStand + nKeep;
-  const town = townPeople(view, geo, r, dressThen, dressNow, step);
-  view.tickers.push((dt, t) => {
-    then.time.value = t; now.time.value = t;
-    const e = view.info.epoch;
-    if (e !== 'now') { step(then, walkers, dt); then.flush(); }
-    if (e !== 'then') { step(now, nowWalkers, dt); now.flush(); }
-    town?.(dt, t);
-  });
+  const sum = walks.reduce((a, l) => a + l.len, 0);
+  return { walks, middles, any: (r: Rand) => { let x = r() * sum; for (const l of walks) if ((x -= l.len) <= 0) return l; return walks[0]; } };
 }
 
-/** The whole town's people (v0.84.0): a few hundred walkers on its pavements, always around where you look or walk;
- * one who falls far behind comes back on a street near you. In AD 79 every street; today the excavated ones only. */
-function townPeople(view: City3DView, geo: THREE.BufferGeometry, r: () => number, dressThen: (i: number, c?: Crowd) => number,
-  dressNow: (i: number, guide?: boolean, c?: Crowd) => number, step: (crowd: Crowd, ws: Walker[], dt: number) => void) {
-  const town = view.town;
-  if (!town?.walks?.length) return null;
-  const FLOOR = town.floor;
-  const inDug = (p: XY) => town.dug.some((ring) => { let inside = false; for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) { const [xi, yi] = ring[i], [xj, yj] = ring[j]; if ((yi > p[1]) !== (yj > p[1]) && p[0] < ((xj - xi) * (p[1] - yi)) / (yj - yi) + xi) inside = !inside; } return inside; });
-  const lanes: { lane: Lane; dug: boolean }[] = [];
-  for (const w of town.walks) {
-    if (w.line.length < 2) continue;
-    const mid = w.line[Math.floor(w.line.length / 2)];
-    const dug = inDug(mid);
-    for (const d of [w.w, -w.w]) { const ln = new Lane(offset(w.line, d), FLOOR); if (ln.len > 6) lanes.push({ lane: ln, dug }); }
+/** A city's open squares: ways across them, and places to stand about. */
+function squares(view: City3DView, r: Rand) {
+  const all = view.def.squares ?? [], y = view.town?.floor ?? 0.3;
+  const spot = () => {
+    const q = pick(r, all), dx = q.to[0] - q.from[0], dy = q.to[1] - q.from[1], L = Math.hypot(dx, dy), s = r(), t = (r() * 2 - 1) * q.half;
+    return [q.from[0] + dx * s + (dy / L) * t, -(q.from[1] + dy * s - (dx / L) * t)] as [number, number];
+  };
+  return { any: all.length > 0, spot, y, way: () => {
+    let a = spot(), b = spot();
+    for (let k = 0; k < 20 && Math.hypot(a[0] - b[0], a[1] - b[1]) < 30; k++) { a = spot(); b = spot(); }
+    return new Lane([a, b], y);
+  } };
+}
+
+const child = (kind: string) => kind === 'boy' || kind === 'girl' || kind === 'kid';
+
+function walker(folk: Folk, r: Rand, kind: string, look: Look, lane: Lane): Walker {
+  const who = folk.add(kind, look, child(kind) ? 0.86 + r() * 0.3 : 0.95 + r() * 0.1, r());
+  who.clip = 'walk';
+  return { who, lane, s: r() * lane.len, dir: r() < 0.5 ? 1 : -1, speed: (SPEED[kind] ?? 1) * (1 + r() * 0.35), pace: 1, stop: 0, from: r(), aside: (r() - 0.5) * 0.5 };
+}
+
+/** Everyone who walks, a step further. */
+function step(folk: Folk, ws: Walker[], r: Rand, dt: number, ground: Feet) {
+  ground.frame();
+  const you = ground.you();
+  for (const w of ws) {
+    const o = w.who;
+    if (!o.on) continue;
+    if (w.group) {
+      // Today's groups: round their guide while she tells them something, else after her.
+      const L = w.group.lead, q = L.lane.at(L.s - L.dir * w.group.off), x = q.x - q.dz * w.group.side, z = q.z + q.dx * w.group.side;
+      const dx = x - o.x, dz = z - o.z, far = Math.hypot(dx, dz), go = Math.min(far, L.speed * 1.25 * dt);
+      if (dt === 0 || far > 25) { o.x = x; o.z = z; o.yaw = Math.atan2(q.dx * L.dir, q.dz * L.dir); o.y = L.lane.y; } else if (far > 0.02) { o.x += (dx / far) * go; o.z += (dz / far) * go; }
+      if (far > (L.stop > 0 ? 0.05 : 0.35) && dt > 0) { folk.doing(o, 'walk'); turnTo(o, Math.atan2(dx, dz), dt); } else if (L.stop > 0) {
+        if (o.clip === 'walk') folk.doing(o, pick(r, ['stand', 'listen', 'look', 'photo', 'listen'] as Clip[]));
+        turnTo(o, Math.atan2(L.who.x - o.x, L.who.z - o.z), dt);
+      }
+      folk.go(o, dt, dt > 0 ? go / dt : L.speed);
+      continue;
+    }
+    if (w.stop > 0) {
+      w.stop -= dt;
+      if (w.stop <= 0) { folk.doing(o, 'walk'); w.pace = 0.2; }
+      folk.go(o, dt, 0);
+      continue;
+    }
+    w.pace = Math.min(1, w.pace + dt * 1.6);
+    const v = w.speed * w.pace;
+    w.s += w.dir * v * dt;
+    if (w.s < 0 || w.s > w.lane.len) { w.dir = -w.dir; w.s = Math.max(0, Math.min(w.lane.len, w.s)); }
+    const q = w.lane.at(w.s);
+    let x = q.x - q.dz * w.aside * w.dir, z = q.z + q.dx * w.aside * w.dir;
+    // Round you, if you stand in their way.
+    if (you) {
+      const ex = you.x - x, ez = you.z - z, along = Math.abs(ex * q.dx + ez * q.dz), side = ez * q.dx - ex * q.dz;
+      if (along < 3.2 && Math.abs(side) < 0.95) {
+        const by = (side > 0 ? -1 : 1) * (0.95 - Math.abs(side)) * Math.min(1, (3.2 - along) / 2);
+        x -= q.dz * by; z += q.dx * by;
+      }
+    }
+    o.x = x; o.z = z;
+    const y = ground.at(o, w.lane.y, q.dx * w.dir, q.dz * w.dir);
+    o.y = dt > 0 && Math.abs(y - o.y) < 1 ? o.y + (y - o.y) * Math.min(1, dt * 9) : y;
+    turnTo(o, Math.atan2(q.dx * w.dir, q.dz * w.dir), dt);
+    folk.go(o, dt, v);
   }
+}
+
+/** How full the site is at an hour, against its fullest: open from 9 to 17 from 15 October on, the last let in at 15:30. */
+const FULL: [number, number][] = [[9, 0], [9.25, 0.3], [10.5, 1], [14.75, 1], [15.75, 0.7], [16.6, 0.25], [16.95, 0]];
+function fullness(h: number) {
+  if (h <= FULL[0][0] || h >= FULL[FULL.length - 1][0]) return 0;
+  const i = FULL.findIndex((q) => q[0] > h), [a, u] = FULL[i - 1], [b, v] = FULL[i];
+  return u + ((v - u) * (h - a)) / (b - a);
+}
+
+/** Today: groups behind a guide in the main streets, stopping to be told things, and others on their own; nobody while the
+ * site is closed. */
+function visitors(view: City3DView, folk: Folk, r: Rand): (dt: number) => void {
+  const X = crossroads(view), ws: Walker[] = [], leads: Walker[] = [], lanes = X.middles.length ? X.middles : X.walks, Q = squares(view, r);
+  const one = () => { const k = weighted(r, PEOPLE_NOW); return [k, wearNow(r, k)] as const; };
+  if (lanes.length) for (let g = 0; g < (Q.any ? 6 : 4); g++) {
+    const lead = walker(folk, r, 'guide', wearNow(r, 'guide'), g < 4 ? lanes[g % lanes.length] : Q.way());
+    lead.speed = 0.75; lead.aside = 0; lead.from = 0.05 + (0.9 * g) / 6;
+    ws.push(lead); leads.push(lead);
+    for (let k = 0; k < 6; k++) {
+      const [n, l] = one(), w = walker(folk, r, n, l, lead.lane);
+      w.from = lead.from;
+      w.group = { lead, off: 1.3 + k * 0.5 + r() * 0.4, side: ((k % 3) - 1) * 0.75 + (r() - 0.5) * 0.3 };
+      ws.push(w);
+    }
+  }
+  if (X.walks.length) for (let k = 0; k < 10; k++) { const [n, l] = one(); ws.push(walker(folk, r, n, l, X.any(r))); }
+  if (Q.any) for (let k = 0; k < 14; k++) { const [n, l] = one(); ws.push(walker(folk, r, n, l, Q.way())); }
+  const town = around(view, folk, r, 45, () => one()), all = [...ws, ...town.ws], alone = all.filter((w) => !w.group && !leads.includes(w));
+  const ground = feet(view, 'now');
+  let seen = view.hourSet, first = true;
+  /** Those who are there at this hour: at once when the slider jumps, else coming and going one by one. */
+  const open = (dt: number) => {
+    const full = fullness(view.clock), now = first || view.hourSet !== seen;
+    seen = view.hourSet; first = false;
+    for (const w of all) {
+      const o = w.who, there = w.from < full;
+      o.here = now ? Number(there) : Math.max(0, Math.min(1, o.here + (there ? dt : -dt) / 0.8));
+      o.on = o.here > 0;
+    }
+  };
+  step(folk, all, r, 0, ground);
+  return (dt) => {
+    open(dt);
+    town.gather();
+    for (const l of leads) if (l.stop <= 0 && r() < dt / 14) { l.stop = 9 + r() * 12; folk.doing(l.who, 'talk'); }
+    for (const l of leads) if (l.stop > 0) turnTo(l.who, Math.atan2(-l.lane.at(l.s).dx * l.dir, -l.lane.at(l.s).dz * l.dir), dt);
+    for (const w of alone) if (w.stop <= 0 && w.pace >= 1 && r() < dt / 40) { w.stop = 4 + r() * 8; folk.doing(w.who, pick(r, ['photo', 'stand', 'photo'] as Clip[])); }
+    step(folk, all, r, dt, ground);
+  };
+}
+
+/** Today's walkers on the whole town's pavements (v0.84.0), the excavated ones, always around where you look or walk; one
+ * who falls far behind comes back on a street near you. */
+function around(view: City3DView, folk: Folk, r: Rand, n: number, one: () => readonly [string, Look]): { ws: Walker[]; gather: () => void } {
+  const town = view.town;
+  if (!town?.walks?.length) return { ws: [], gather: () => { /* no one */ } };
+  const inDug = (p: XY) => town.dug.some((ring) => { let inside = false; for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) { const [xi, yi] = ring[i], [xj, yj] = ring[j]; if ((yi > p[1]) !== (yj > p[1]) && p[0] < ((xj - xi) * (p[1] - yi)) / (yj - yi) + xi) inside = !inside; } return inside; });
+  const lanes: Lane[] = [];
+  for (const w of town.walks) {
+    if (w.line.length < 2 || !inDug(w.line[Math.floor(w.line.length / 2)])) continue;
+    for (const d of [w.w, -w.w]) { const ln = new Lane(offset(w.line, d), town.floor); if (ln.len > 6) lanes.push(ln); }
+  }
+  if (!lanes.length) return { ws: [], gather: () => { /* no one */ } };
   // Places to start from, every 7 metres along every lane, by 40-metre cells.
   const CELL = 40, cells = new Map<string, { l: number; s: number }[]>();
   const key = (x: number, z: number) => `${Math.floor(x / CELL)},${Math.floor(z / CELL)}`;
-  lanes.forEach((L, l) => { for (let s = 2; s < L.lane.len - 2; s += 7) { const q = L.lane.at(s); if (view.inCrossroads([q.x, -q.z])) continue; const k = key(q.x, q.z); let a = cells.get(k); if (!a) cells.set(k, (a = [])); a.push({ l, s }); } });
-  const place = (w: Walker, cx: number, cz: number, R: number, dugOnly: boolean, near = 0.3) => {
+  lanes.forEach((L, l) => { for (let s = 2; s < L.len - 2; s += 7) { const q = L.at(s); if (view.inCrossroads([q.x, -q.z])) continue; const k = key(q.x, q.z); let a = cells.get(k); if (!a) cells.set(k, (a = [])); a.push({ l, s }); } });
+  const place = (w: Walker, cx: number, cz: number, R: number, near = 0.3) => {
     for (let tries = 0; tries < 16; tries++) {
-      const a = r() * Math.PI * 2, d = R * (near + (1 - near) * r());
-      const list = cells.get(key(cx + Math.cos(a) * d, cz + Math.sin(a) * d));
+      const a = r() * Math.PI * 2, d = R * (near + (1 - near) * r()), list = cells.get(key(cx + Math.cos(a) * d, cz + Math.sin(a) * d));
       if (!list?.length) continue;
       const sm = list[Math.floor(r() * list.length)];
-      if (dugOnly && !lanes[sm.l].dug) continue;
-      w.lane = lanes[sm.l].lane; w.s = sm.s; w.dir = r() < 0.5 ? 1 : -1; w.stop = 0;
-      return true;
-    }
-    return false;
-  };
-  const make = (n: number, layer: number, dress: (i: number, c: Crowd) => number, dugOnly: boolean) => {
-    const crowd = new Crowd(geo, n, layer);
-    const ws: Walker[] = [];
-    const f = view.focus();
-    for (let i = 0; i < n; i++) {
-      const w: Walker = { lane: lanes[0].lane, s: 0, dir: 1, speed: 0.95 + r() * 0.5, phase: r() * 6.28, scale: dress(i, crowd), stop: 0, stops: [], done: new Set() };
-      place(w, f.x, f.z, 160, dugOnly, 0);
-      ws.push(w);
-    }
-    step(crowd, ws, 0);
-    crowd.flush(true);
-    view.scene.add(crowd.mesh);
-    return { crowd, ws, dugOnly };
-  };
-  const then = make(150, THEN, (i, c) => dressThen(i, c), false);
-  const now = make(45, NOW, (i, c) => dressNow(i, false, c), true);
-  view.info.people += then.ws.length;
-  return (dt: number, t: number) => {
-    const e = view.info.epoch, f = view.focus();
-    // Around where you are: nearer when walking, wider from high up.
-    const R = f.dist ? Math.max(70, Math.min(240, f.dist * 0.55)) : 75;
-    for (const g of [then, now]) {
-      if ((g === then && e === 'now') || (g === now && e === 'then')) continue;
-      g.crowd.time.value = t;
-      // A few each frame: those far behind come back near you, out of the way ahead.
-      let moved = 0;
-      for (const w of g.ws) {
-        if (moved > 6) break;
-        const q = w.lane.at(w.s);
-        if (Math.hypot(q.x - f.x, q.z - f.z) > R * 1.3) { place(w, f.x, f.z, R, g.dugOnly, 0.45); moved++; }
-      }
-      step(g.crowd, g.ws, dt);
-      g.crowd.flush();
+      w.lane = lanes[sm.l]; w.s = sm.s; w.dir = r() < 0.5 ? 1 : -1; w.stop = 0; w.who.clip = 'walk'; w.who.fade = 0;
+      const q = w.lane.at(w.s);
+      w.who.yaw = Math.atan2(q.dx * w.dir, q.dz * w.dir);
+      return;
     }
   };
+  const ws: Walker[] = [], f = view.focus();
+  for (let i = 0; i < n; i++) { const [k, l] = one(), w = walker(folk, r, k, l, lanes[0]); place(w, f.x, f.z, 160, 0); ws.push(w); }
+  let next = 0;
+  return { ws, gather() {
+    // Around where you are: nearer when walking, wider from high up. A few looked at each frame: those far behind come
+    // back near you, out of the way ahead.
+    const p = view.focus(), R = p.dist ? Math.max(70, Math.min(240, p.dist * 0.55)) : 75;
+    for (let k = 0, moved = 0; k < 40 && moved < 5; k++) {
+      const w = ws[next++ % ws.length];
+      if (Math.hypot(w.who.x - p.x, w.who.z - p.z) > R * 1.3) { place(w, p.x, p.z, R, 0.45); moved++; }
+    }
+  } };
 }

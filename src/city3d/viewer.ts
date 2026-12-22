@@ -6,28 +6,45 @@
 // houses: data/city3d/<city>/<area>.json (the plan: streets, places, shops) and .bin (the meshes, gzipped).
 import * as THREE from 'three';
 import { MapControls } from 'three/examples/jsm/controls/MapControls.js';
-import { X } from 'lucide';
+import { DoorOpen, X } from 'lucide';
 import { h, icon, segmented, toggle } from '../ui/dom';
 import { L, lang } from '../app/i18n';
 import { dataUrl } from '../data/store';
 import type { App } from '../app/app';
-import { cityMaterial, sureUniforms, SURE_COLOURS } from './materials';
+import { WebGPURenderer } from 'three/webgpu';
+import { cityNodeMaterial, setSure, SURE_COLOURS } from './materials';
+import { Scans } from './scans';
 import { SunDay } from './sun';
-import { scenery } from './scenery';
+import { AIR_GLOW, PhotoLight, useAgX } from './look';
+import { Shade, TierWatch, tierChoice, type Tier, depthBias } from './shade';
+import { fastRays, warmRays } from './rays';
+import { Plants } from './plants';
+import { fieldsMap, scenery } from './scenery';
+import { Clouds } from './clouds';
+import { TownLight, type Time, type VertexLight } from './townlight';
+import type { Day } from './day';
+import type { Folk } from './folk';
+import { WalkMap, type Spot } from './walkmap';
+import { Shutters } from './shops';
+import { Night } from './night';
 import type { City3DDef } from './cities';
 
 type Lang5 = 'en' | 'es' | 'pt' | 'fr' | 'de';
 export type T5 = Record<Lang5, string>;
 export type XY = [number, number];
 export interface Place { id: string; kind: string; name: T5; own?: string; addr?: string; q?: string; text?: T5; today?: T5; at: XY; poly?: XY[][] }
-export interface Shop { at: XY; face: number; kind: string; w: number }
+/** A shop: where one stands before it, which way is in, how wide it opens; how high, how far in its boards stood, and when
+ * it opens and closes (Phase 3, step 2). */
+export interface Shop { at: XY; face: number; kind: string; w: number; h?: number; in?: number; hours?: [number, number] }
+/** A street door that stays shut: where one steps out, and which way is in. */
+export type Door = [number, number, number];
 interface MeshIdx { mat: string; layer: 'then' | 'now' | 'both'; /** The tile's middle (v0.83.0). */ o?: XY; n: number; ni: number; pos: number; nrm: number; uv?: number; ext: number; idx: number }
 export interface Plan {
   origin: XY; angle: number; half: number; floor: number;
   streets: { name: string; cls: string; c: number; f: number; lines: XY[][] }[];
   crossings: { a: XY; b: XY }[];
   places: Place[]; kinds: Record<string, { name: T5; text: T5; today: T5 }>;
-  shops: Shop[]; gardens: { kind: string; rings: XY[][] }[]; blocks: XY[][];
+  shops: Shop[]; doors?: Door[]; gardens: { kind: string; rings: XY[][] }[]; blocks: XY[][];
   meshes: MeshIdx[]; bin: string;
 }
 /** The whole town (v0.83.0): every block, the town wall, the landmarks, from the air; the crossroads apart. */
@@ -43,6 +60,7 @@ export interface Town {
   spots: { id: string; name: T5; at: XY; dist: number }[];
   /** The dug-out part of the town (outer rings). */
   dug: XY[][];
+  shops?: Shop[]; doors?: Door[];
   meshes: MeshIdx[]; bin: string;
   /** The insides of the houses to walk into (v0.85.0): a file of their own, loaded once the town is on the screen. */
   inside?: { meshes: MeshIdx[]; bin: string };
@@ -55,14 +73,58 @@ export type Epoch = 'then' | 'now' | 'compare';
 export type View = 'fly' | 'walk';
 /** three.js layers: AD 79 and today. A mesh on both is on both. */
 export const THEN = 1, NOW = 2;
-const STREET_MATS = new Set(['paving', 'sidewalk', 'kerb']);
+/** The people of each are on a layer of their own, this many further on: they are left out of the far shadows (shade.ts). */
+export const PEOPLE = 2;
+const STREET_MATS = new Set(['paving', 'basalt', 'sidewalk', 'kerb']);
 /** What a house shows outside: a tap on it is the house's card, not a room's (v0.85.0). */
 const OUTSIDE_MATS = new Set(['roof', 'plaster-out', 'ruin', 'ruinfloor', 'meadow', 'tree']);
 /** The kinds of the town's landmarks, drawn in simple forms (v0.83.0). */
 const LANDMARK_KINDS = new Set(['forum', 'temple', 'basilica', 'theatre', 'amphitheatre', 'baths', 'palaestra', 'public', 'water', 'arch', 'quadriporticus', 'palaestra-large', 'gate', 'tower']);
-const GROUND_MATS = new Set(['paving', 'sidewalk', 'stone', 'floor', 'ruinfloor', 'garden', 'marble', 'kerb', 'meadow', 'sand', 'slabs']);
+const GROUND_MATS = new Set(['paving', 'basalt', 'sidewalk', 'stone', 'floor', 'ruinfloor', 'garden', 'marble', 'kerb', 'meadow', 'sand', 'slabs']);
 export const t5 = (t: T5 | undefined) => (t ? t[lang() as Lang5] ?? t.en : '');
 const EYE = 1.6;
+/** How far away the small things are still drawn (m), Look 4: a pot a metre high is some two pixels there. */
+const SEEN_TO: Record<string, number> = { amphora: 380, counter: 380, oven: 380, mill: 380, jar: 260, notice: 260, basket: 220, produce: 220, bronze: 220, cloth: 320 };
+/** What stands out before the shops only while they are open. */
+const GOODS = new Set(['basket', 'produce']);
+/** The sky's share on the ground below which the eye starts to get used to the dark: less than any street has. */
+const DAYLIGHT = 0.17;
+
+/** The look target's views (scripts/data/city3d/lookdev/scene.py), to put the app beside its renders with
+ * ?c3dview=street (or backlit, sunward, stabiana, rooftops, aerial) in the address: where the camera stands and what it looks
+ * at (Blender's metres: x east, y north, z up), its lens (mm on 36 mm film, across), the hour and an exposure bias. */
+const VIEWS: Record<string, { cam: [number, number, number]; at: [number, number, number]; lens: number; hour: number; ev: number; air: number }> = {
+  street: { cam: [-27.9, -19.8, 1.65], at: [8.0, 3.6, 2.6], lens: 22, hour: 9.75, ev: 0, air: 0.0015 },
+  backlit: { cam: [-9.0, 10.6, 1.65], at: [45.0, -52.0, 14.0], lens: 22, hour: 8.75, ev: -0.3, air: 0.004 },
+  sunward: { cam: [60.0, -69.0, 1.65], at: [92.8, -106.75, 1.5], lens: 22, hour: 9.75, ev: 0, air: 0.0015 },
+  stabiana: { cam: [9.6, -11.2, 1.65], at: [-46.0, 52.0, 5.0], lens: 26, hour: 16.0, ev: 0, air: 0.0015 },
+  rooftops: { cam: [62.0, -58.0, 24.0], at: [-12.0, 14.0, 4.0], lens: 28, hour: 16.0, ev: 0, air: 0.0008 },
+  aerial: { cam: [900.0, -1500.0, 520.0], at: [-1735.0, 2715.0, 0.0], lens: 30, hour: 9.75, ev: 0, air: 0 },
+};
+/** The streets' air when no view sets it. */
+const AIR = 0.0012;
+
+/** The slider's hours: from the bakers' first fires to the last bar's closing (scripts/data/city3d/hours.mjs). */
+const FIRST_HOUR = 4, LAST_HOUR = 23.95;
+
+/** An oil lamp's light at a metre, in the Sun's units: far more than a lamp gives against the Sun, but the eye is used to the
+ * dark by then (look.ts, NIGHT). */
+const LAMP: [number, number, number] = [0.0125, 0.0068, 0.0027];
+
+/** Three's renderer draws the city (Look 1, docs/pompeii-3d-plan.md) on WebGPU where the device has it, else on
+ * WebGL 2; ?r3d=gl2 in the address, or city3d.renderer = gl2 in localStorage, keeps it on WebGL 2, to check that. */
+function forceWebGL() {
+  let v: string | null = null;
+  try { v = new URLSearchParams(location.search).get('r3d') ?? localStorage.getItem('city3d.renderer'); } catch { /* storage refused */ }
+  return v === 'gl2';
+}
+
+/** A frame-rate readout for the speed checks (Look 1): ?c3dfps=1 in the address, or city3d.fps = 1 in localStorage. */
+function fpsShown() {
+  let v: string | null = null;
+  try { v = new URLSearchParams(location.search).get('c3dfps') ?? localStorage.getItem('city3d.fps'); } catch { /* storage refused */ }
+  return v === '1';
+}
 
 function inRing(p: XY, r: XY[]) {
   let inside = false;
@@ -80,7 +142,7 @@ function segDist(p: XY, a: XY, b: XY) {
 }
 
 /** The bytes of the model: gzipped as stored, unless the server already unzipped them. */
-async function loadBin(url: string): Promise<ArrayBuffer> {
+export async function loadBin(url: string): Promise<ArrayBuffer> {
   const r = await fetch(url);
   if (!r.ok) throw new Error(`HTTP ${r.status}`);
   const raw = await r.arrayBuffer();
@@ -95,46 +157,96 @@ export class City3DView {
   readonly info = {
     state: 'loading' as 'loading' | 'ready' | 'error', error: '', epoch: 'then' as Epoch, view: 'fly' as View, sure: false, hour: 10.5,
     meshes: 0, triangles: 0, fps: 0, frames: 0, card: null as string | null, labels: 0, people: 0, split: 0.5, bytes: 0, loadMs: 0,
+    /** What draws it (Look 1): three's renderer on 'webgpu' or on 'webgl2'. */
+    renderer: '' as '' | 'webgpu' | 'webgl2',
     /** The houses' insides (v0.85.0): 'none' (no such file), 'loading', 'ready' or 'error'. */
     inside: 'none' as 'none' | 'loading' | 'ready' | 'error',
+    /** The scanned surfaces' pictures in use: 512 or 1024 px, 0 none. */
+    scans: 0,
   };
   plan: Plan | null = null;
   town: Town | null = null;
   private mats = new Map<string, THREE.Material>();
+  /** The scanned surfaces the materials are drawn with (scans.ts). */
+  readonly scans = new Scans();
   private el: HTMLElement;
   private canvas: HTMLCanvasElement;
   private status: HTMLElement;
   private labelsEl: HTMLElement;
   private cardEl: HTMLElement;
   private clockEl: HTMLElement;
+  /** What the town is doing at this hour. */
+  private doingEl: HTMLElement;
   private sunIconEl: HTMLElement;
   private hintEl: HTMLElement;
   private splitEl: HTMLElement;
   private legendEl: HTMLElement;
   private titleEl!: HTMLElement;
-  private renderer: THREE.WebGLRenderer | null = null;
+  private renderer: WebGPURenderer | null = null;
+  /** The photoreal look's tier (shade.ts): the full one adds shadows over the whole view and contact shadows. Chosen
+   * by the device's frames unless asked for (TierWatch). */
+  private readonly pick = tierChoice();
+  tier: Tier = this.pick.tier;
+  private readonly tierWatch = this.pick.pinned ? null : new TierWatch(this.pick.tier, this.pick.seen);
+  /** Those, when drawn (the full tier). */
+  shade: Shade | null = null;
   readonly scene = new THREE.Scene();
   readonly camera = new THREE.PerspectiveCamera(55, 1, 0.3, 45000);
+  /** Compare's second half is drawn through a copy of the camera: three draws a shadow at most once a frame for each
+   * camera, and each half needs its own time's. */
+  private readonly camera2 = new THREE.PerspectiveCamera();
+  /** The time whose shadows the shadow maps hold (one set serves both): a view of the other has them drawn again. */
+  private shadowsOf = THEN;
   private controls: MapControls | null = null;
   private sunLight = new THREE.DirectionalLight(0xffffff, 2.4);
-  private hemi = new THREE.HemisphereLight(0xcfe0f5, 0x8a7458, 1.0);
   private sky: { update: (sunDir: THREE.Vector3, alt: number) => void; mesh: THREE.Mesh } | null = null;
-  private sun: SunDay;
+  /** The photoreal look's light (Look 1): the Sun's strength and colour, the sky's light, the haze, the exposure. */
+  private light: PhotoLight | null = null;
+  /** The clouds and their shadows on the land (clouds.ts). */
+  private clouds: Clouds | null = null;
+  /** An exposure bias, in stops, from a bookmarked view; and the eye's own, used to the dark of a room (adapt). */
+  private evBias = 0;
+  private evEye = 0;
+  /** Held at a bookmarked view (in Fly), until the next touch. */
+  private posed = false;
+  private timeEl!: HTMLInputElement;
+  /** The town's light worked out ahead of time: the sky's on every point, the Sun's bounced light. */
+  townLight: TownLight | null = null;
+  readonly sun: SunDay;
   private meshes: THREE.Mesh[] = [];
   private ground: THREE.Mesh[] = [];
   private labels: { el: HTMLElement; at: THREE.Vector3; far: number; epoch?: 'then' | 'now' }[] = [];
   private raf = 0;
   private cleanup: (() => void)[] = [];
-  private closed = false;
+  closed = false;
   private gotoEl: HTMLSelectElement;
   /** A flight to a place chosen in the Go to list: from, to, start time (ms), length (s). */
   private flight: { p0: THREE.Vector3; t0: THREE.Vector3; p1: THREE.Vector3; t1: THREE.Vector3; at: number; dur: number } | null = null;
-  private walk = { yaw: 0, pitch: -0.05, pos: new THREE.Vector3(), goal: null as THREE.Vector3 | null, keys: new Set<string>(), fly: null as { pos: THREE.Vector3; target: THREE.Vector3 } | null };
+  /** Whether the walker has just been set down somewhere: the eye is used to the light there at once. */
+  private landed = false;
+  /** The place last flown to in the Go to list: Walk stands there, unless the camera has moved on. */
+  private goneTo: { id: string; at: XY } | null = null;
+  private walk = { yaw: 0, pitch: -0.05, pos: new THREE.Vector3(), goal: null as THREE.Vector3 | null, /** The corners still to walk by, how fast, and whether the eye turns that way (not once the finger turned it). */ way: [] as Spot[], speed: 3.2, turn: true, /** Where the eye turns to at the way's end. */ look: null as number | null, keys: new Set<string>(), /** Where the camera flew before the walk, and where the walk began. */ fly: null as { pos: THREE.Vector3; target: THREE.Vector3; from: THREE.Vector3 } | null };
+  /** Where one can walk (walkmap.ts): null until it has loaded, or without its file. */
+  private walkMap: WalkMap | null = null;
+  private walkMapAsked: Promise<void> | null = null;
+  /** The trees and shrubs (plants.ts): null until they have loaded; until then, or without their file, the simple ones of the
+   * town's meshes stand. */
+  private plants: Plants | null = null;
+  /** The button that leads back to the street, shown to a walker who has none in front. */
+  private outEl: HTMLButtonElement;
+  private outAt = 0;
   private ray = new THREE.Raycaster();
   private last = performance.now();
   private fpsT = 0; private fpsN = 0;
+  /** The readout (fpsShown), the times between the frames drawn since it was last written (ms), and when it was. */
+  private fpsEl: HTMLElement | null = null;
+  private frameMs: number[] = [];
+  private fpsAt = 0;
   /** Things that move each frame (the people, v0.82.0). */
   readonly tickers: ((dt: number, t: number) => void)[] = [];
+  /** The people of each time, once they are here (people.ts). */
+  readonly folk: Partial<Record<Time, Folk>> = {};
 
   constructor(private app: App, readonly def: City3DDef, private onClosed: () => void) {
     this.sun = new SunDay(def.lat, def.lon, ...def.day);
@@ -144,6 +256,7 @@ export class City3DView {
     this.labelsEl = h('div', { class: 'c3d-labels' });
     this.cardEl = h('div', { class: 'c3d-card glass', hidden: true });
     this.clockEl = h('span', { class: 'c3d-clock' });
+    this.doingEl = h('span', { class: 'c3d-doing muted small' });
     this.sunIconEl = h('span', { 'aria-hidden': 'true' }, '☀️');
     this.hintEl = h('div', { class: 'muted small c3d-hint' });
     this.legendEl = h('div', { class: 'c3d-legend', hidden: true },
@@ -163,23 +276,28 @@ export class City3DView {
       const spot = this.town?.spots.find((x) => x.id === this.gotoEl.value);
       this.gotoEl.value = '';
       if (!spot) return;
-      if (this.info.view === 'walk') (viewSeg.querySelector('.seg-btn') as HTMLButtonElement | null)?.click();
-      this.flyTo(spot.at, spot.dist);
+      // A walker is taken there on foot; from the air, the camera flies there.
+      if (this.info.view === 'walk') { this.hideCard(); this.standAt(spot); }
+      else { this.flyTo(spot.at, spot.dist); this.goneTo = spot; }
     });
-    const time = h('input', { type: 'range', class: 'c3d-slider', min: String(Math.floor((this.sun.rise - 0.25) * 4) / 4), max: String(Math.ceil((this.sun.set + 0.25) * 4) / 4), step: '0.05', value: String(this.info.hour), 'aria-label': L('Time of day', 'Hora del día') }) as HTMLInputElement;
+    this.outEl = h('button', { type: 'button', class: 'c3d-out', hidden: true }, icon(DoorOpen, 16), L('Back to the street', 'Volver a la calle')) as HTMLButtonElement;
+    this.outEl.addEventListener('click', () => this.walkOut());
+    const time = h('input', { type: 'range', class: 'c3d-slider', min: String(FIRST_HOUR), max: String(LAST_HOUR), step: '0.05', value: String(this.info.hour), 'aria-label': L('Time of day', 'Hora del día') }) as HTMLInputElement;
     time.addEventListener('input', () => { this.info.hour = Number(time.value); this.placeSun(); });
-    const sure = toggle(false, (v) => { this.info.sure = v; sureUniforms.uSure.value = v ? 1 : 0; this.legendEl.hidden = !v; }, L('How sure are we?', '¿Qué tan seguros estamos?'));
+    this.timeEl = time;
+    const sure = toggle(false, (v) => { this.info.sure = v; setSure(v); this.legendEl.hidden = !v; }, L('How sure are we?', '¿Qué tan seguros estamos?'));
     this.el = h('div', { class: 'c3d', role: 'dialog', 'aria-label': L('{0} in 3D', '{0} en 3D', def.name()) }, this.canvas, this.labelsEl, this.splitEl,
       h('div', { class: 'c3d-head glass' },
         h('div', { class: 'c3d-title' }, (this.titleEl = h('strong', null, `🏛️ ${def.name()}, ${def.then()}`)), h('span', { class: 'c3d-pre' }, L('Preview', 'Avance')), h('span', { class: 'c3d-area muted small' }, def.area())),
         close),
-      h('div', { class: 'c3d-bar' }, epochSeg, viewSeg, this.gotoEl),
+      h('div', { class: 'c3d-bar' }, epochSeg, viewSeg, this.gotoEl, this.outEl),
       this.cardEl,
       h('div', { class: 'c3d-foot glass' },
         // The time on its own line: its text changes length (no Roman hour after sunset), and beside the slider that
         // made the slider wider and narrower under the finger, so the time jumped back and forth near the end.
-        h('label', { class: 'c3d-time' }, h('span', { class: 'c3d-row' }, this.sunIconEl, this.clockEl), time),
+        h('label', { class: 'c3d-time' }, h('span', { class: 'c3d-row' }, this.sunIconEl, this.clockEl), this.doingEl, time),
         h('div', { class: 'c3d-row c3d-row2' }, sure), this.legendEl, this.status, this.hintEl));
+    if (fpsShown()) this.el.append((this.fpsEl = h('div', { class: 'c3d-fps', 'aria-hidden': 'true' })));
     document.documentElement.classList.add('t3d-open', 'c3d-open');
     this.app.root.append(this.el);
     const onKey = (e: KeyboardEvent) => {
@@ -197,12 +315,16 @@ export class City3DView {
 
   private async start() {
     const t0 = performance.now();
-    let renderer: THREE.WebGLRenderer;
+    let renderer: WebGPURenderer;
     try {
-      renderer = new THREE.WebGLRenderer({ canvas: this.canvas, antialias: true, powerPreference: 'high-performance' });
+      renderer = new WebGPURenderer({ canvas: this.canvas, antialias: true, powerPreference: 'high-performance', forceWebGL: forceWebGL() });
+      await renderer.init();
+      useAgX(renderer);
+      this.info.renderer = (renderer.backend as { isWebGPUBackend?: boolean }).isWebGPUBackend ? 'webgpu' : 'webgl2';
     } catch {
       return this.fail(L('This device cannot draw 3D (WebGL 2 is needed).', 'Este dispositivo no puede dibujar en 3D (hace falta WebGL 2).'));
     }
+    if (this.closed) { renderer.dispose(); return; }
     this.renderer = renderer;
     const small = Math.min(screen.width, screen.height) < 600;
     renderer.setPixelRatio(Math.min(devicePixelRatio || 1, small ? 1.5 : 2));
@@ -214,43 +336,58 @@ export class City3DView {
     ro.observe(this.el);
     this.cleanup.push(() => ro.disconnect());
 
-    let plan: Plan, buf: ArrayBuffer, town: Town | null, tbuf: ArrayBuffer | null;
+    let plan: Plan, buf: ArrayBuffer, town: Town | null, tbuf: ArrayBuffer | null, townLight: TownLight;
+    const noTown = (e: unknown) => this.fail(L('The town could not be loaded; check the connection and try again.', 'No se pudo cargar la ciudad; revisa la conexión y vuelve a intentarlo.'), String(e));
     try {
       const get = <T>(f: string) => fetch(dataUrl(`${f}.json`)).then((r) => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json() as Promise<T>; });
-      [plan, buf, town, tbuf] = await Promise.all([
+      [plan, buf, town, tbuf, townLight] = await Promise.all([
         get<Plan>(this.def.file), loadBin(dataUrl(`${this.def.file}.bin`)),
         this.def.town ? get<Town>(this.def.town) : Promise.resolve(null),
         this.def.town ? loadBin(dataUrl(`${this.def.town}.bin`)) : Promise.resolve(null),
+        TownLight.load(this.folder, renderer, loadBin, this.info.hour),
+        // The scanned surfaces, small ones first; without them the town is drawn plain.
+        this.scans.load(512, small ? 4 : 8).then(() => { this.info.scans = this.scans.size; }),
       ]);
     } catch (e) {
-      return this.fail(L('The town could not be loaded; check the connection and try again.', 'No se pudo cargar la ciudad; revisa la conexión y vuelve a intentarlo.'), String(e));
+      return noTown(e);
     }
-    if (this.closed) return;
+    if (this.closed) { townLight.dispose(); return; }
+    this.townLight = townLight;
     this.plan = plan;
     this.town = town;
     this.info.bytes = buf.byteLength + (tbuf?.byteLength ?? 0);
 
     // ---- the town: the crossroads in detail and (v0.83.0) the rest of it, in tiles
     const mats = this.mats;
-    this.addMeshes(plan.meshes, buf, mats, false);
-    if (town && tbuf) this.addMeshes(town.meshes, tbuf, mats, true);
+    try {
+      this.addMeshes(plan.meshes, buf, mats, false, townLight.verts);
+      if (town && tbuf) this.addMeshes(town.meshes, tbuf, mats, true, townLight.verts);
+    } catch (e) {
+      return noTown(e); // a file cut short, or not the one its list describes
+    }
     this.info.meshes = this.meshes.length;
 
     // ---- the light, the sky and the land around
     this.sunLight.layers.enableAll();
-    this.hemi.layers.enableAll();
     this.sunLight.castShadow = true;
     const sz = small ? 1024 : 2048;
     this.sunLight.shadow.mapSize.set(sz, sz);
-    // The shadows cover what is in view: the camera's distance sets how much (placeShadow).
-    this.renderer.shadowMap.autoUpdate = false;
+    // The shadows cover what is in view: the camera's distance sets how much (placeShadow); drawn again only when
+    // asked (the light's own switch). On the full tier the cascades (shade.ts) take over.
+    this.sunLight.shadow.autoUpdate = false;
     this.sunLight.shadow.bias = -0.0004;
     this.sunLight.shadow.normalBias = 0.04;
-    this.scene.add(this.sunLight, this.sunLight.target, this.hemi);
-    const land = scenery(this.def.id, plan, town?.ring);
+    // The photoreal look: the sky lights everything (and shows in what is smooth), the haze is the scene's fogNode
+    // (not an old-style fog as well: that would be drawn instead of it on whatever three makes node materials of).
+    const light = (this.light = new PhotoLight());
+    this.scene.environment = light.env;
+    (this.scene as unknown as { fogNode: unknown }).fogNode = light.hazeNode();
+    this.scene.add(this.sunLight, this.sunLight.target);
+    if (this.tier === 'full') this.shade = new Shade(renderer, this.scene, this.camera, this.sunLight, light);
+    this.clouds = new Clouds(renderer, light, small || this.tier === 'light');
+    const land = scenery(plan, town?.ring, light, this.clouds, this.scans);
     this.sky = land.sky;
     this.scene.add(...land.objects);
-    this.scene.fog = land.fog;
     for (const l of land.labels) this.addLabel(l.text, l.at, l.far, l.epoch);
 
     // ---- names on the map: the two main streets, the known buildings
@@ -301,25 +438,69 @@ export class City3DView {
 
     this.bindPointer();
     this.placeSun();
+    let mark: string | null = null;
+    try { mark = new URLSearchParams(location.search).get('c3dview'); } catch { /* no address */ }
+    if (mark) this.bookmark(mark);
     this.info.loadMs = Math.round(performance.now() - t0);
+    this.tierWatch?.quiet(performance.now(), 4000);
     this.info.state = 'ready';
     this.status.textContent = '';
+    this.night = new Night(light, this.clouds, this.sun, townLight, this.scene, THEN);
+    this.shutters = new Shutters([...plan.shops, ...(town?.shops ?? [])], plan.floor, this.scans, townLight, THEN);
+    this.scene.add(this.shutters.mesh);
     const people = await import('./people').catch(() => null);
-    if (people && !this.closed) people.addPeople(this);
+    if (people && !this.closed) void people.addPeople(this);
     this.loop();
-    if (town?.inside && this.def.town) void this.loadInside(this.def.town, town.inside);
+    if (town) void this.plant(land.land);
+    void townLight.today(this.info.hour, light.sun <= 0);
+    this.placeSun();
+    if (town?.inside && this.def.town) await this.loadInside(this.def.town, town.inside);
+    if (town) await this.loadWalkMap(); // so that Walk stands where the camera is at once
+    // Then, on computers, the scans at twice the size: a phone's screen would not show the difference.
+    if (!small && !matchMedia('(pointer: coarse)').matches && !this.closed) await this.scans.load(1024, 8);
+    this.info.scans = this.scans.size;
+  }
+
+  /** From the air the shops' small things, less than a pixel each, are left out, from the shadows too. */
+  private thinned = new THREE.Vector3(NaN, 0, 0);
+  private goodsOut = true;
+  private thin() {
+    const p = this.camera.position, out = this.info.hour > 6.8 && this.info.hour < 16.7;
+    if (Math.hypot(p.x - this.thinned.x, p.y - this.thinned.y, p.z - this.thinned.z) < 8 && out === this.goodsOut) return;
+    this.thinned.copy(p); this.goodsOut = out;
+    for (const m of this.meshes) {
+      const to = SEEN_TO[m.userData.mat as string];
+      // (The baskets before the shops are taken in for the night.)
+      if (to) m.visible = (out || !GOODS.has(m.userData.mat as string)) && p.distanceTo((m.userData.ball as THREE.Sphere).center) - (m.userData.ball as THREE.Sphere).radius < to;
+    }
+  }
+
+  /** The fields and everything that grows, after the town is on the screen. */
+  private async plant(land: ReturnType<typeof scenery>['land']) {
+    for (const time of ['then', 'now'] as const) void fieldsMap(dataUrl(`${this.folder}land-${time}.jpg`)).then((t) => { if (this.closed) t.dispose(); else land[time].fields(t); }).catch(() => { /* the plain's own colours */ });
+    try {
+      const file = await loadBin(dataUrl(`${this.folder}plants.bin`));
+      if (this.closed || !this.renderer || !this.townLight) return;
+      const plants = await Plants.load(file, this.renderer, this.townLight, { then: land.then.at, now: land.now.at }, { then: THEN, now: NOW }, innerWidth < 900);
+      if (this.closed) { plants.dispose(); return; }
+      this.scene.add(...plants.objects);
+      this.plants = plants;
+      // The simple trees make room: neither drawn nor tapped any more.
+      for (const m of this.meshes) if (m.userData.mat === 'tree') m.layers.disableAll();
+      this.placeShadow(true);
+    } catch { /* the simple trees stay */ }
   }
 
   /** The insides of the houses to walk into: after the town is on the screen, so it shows sooner. */
   private async loadInside(townFile: string, inside: { meshes: MeshIdx[]; bin: string }) {
     this.info.inside = 'loading';
     try {
-      const buf = await loadBin(dataUrl(townFile.slice(0, townFile.lastIndexOf('/') + 1) + inside.bin));
+      const [buf, light] = await Promise.all([loadBin(dataUrl(townFile.slice(0, townFile.lastIndexOf('/') + 1) + inside.bin)), this.townLight!.inside(this.folder, loadBin)]);
       if (this.closed) return;
-      this.addMeshes(inside.meshes, buf, this.mats, true);
+      this.addMeshes(inside.meshes, buf, this.mats, true, light);
       this.info.meshes = this.meshes.length;
       this.info.bytes += buf.byteLength;
-      if (this.renderer) this.renderer.shadowMap.needsUpdate = true;
+      this.sunLight.shadow.needsUpdate = true;
       this.info.inside = 'ready';
     } catch {
       // The town is whole without them: its houses stay shut.
@@ -327,33 +508,59 @@ export class City3DView {
     }
   }
 
-  private addMeshes(list: MeshIdx[], buf: ArrayBuffer, mats: Map<string, THREE.Material>, inTown: boolean) {
+  /** The folder of the city's files. */
+  private get folder() { return this.def.file.slice(0, this.def.file.lastIndexOf('/') + 1); }
+
+  /** The meshes of a file, with their light (`light`: a byte for each vertex, in the files' order). What stands in both
+   * times is two meshes on the same vertices: today it is lit differently. */
+  private addMeshes(list: MeshIdx[], buf: ArrayBuffer, mats: Map<string, THREE.Material>, inTown: boolean, light: VertexLight) {
+    const town = this.townLight!;
     for (const m of list) {
       // The crossroads' cut sides are for when it stands alone; in the whole town the streets go on.
       if (!inTown && this.town && m.mat === 'plinth') continue;
-      const g = new THREE.BufferGeometry();
+      const g = new THREE.BufferGeometry(), normals = new Int8Array(buf, m.nrm, m.n * 4), mapped = town.onMap(m.mat);
       g.setAttribute('position', new THREE.BufferAttribute(new Int16Array(buf, m.pos, m.n * 3), 3));
-      g.setAttribute('normal', new THREE.InterleavedBufferAttribute(new THREE.InterleavedBuffer(new Int8Array(buf, m.nrm, m.n * 4), 4), 3, 0, true));
       if (m.uv !== undefined) g.setAttribute('uv', new THREE.BufferAttribute(new Int16Array(buf, m.uv, m.n * 2), 2));
       g.setAttribute('ext', new THREE.BufferAttribute(new Uint8Array(buf, m.ext, m.n * 4), 4));
       g.setIndex(new THREE.BufferAttribute(new Uint16Array(buf, m.idx, m.ni), 1));
       g.computeBoundingSphere();
-      const key = `${m.mat}|${m.layer}`;
-      let mat = mats.get(key);
-      if (!mat) mats.set(key, (mat = cityMaterial(m.mat, m.layer)));
-      const mesh = new THREE.Mesh(g, mat);
-      mesh.scale.setScalar(0.01); // centimetres to metres
-      if (m.o) mesh.position.set(m.o[0], 0, -m.o[1]); // the tile's middle
-      mesh.matrixAutoUpdate = false; mesh.updateMatrix();
-      mesh.layers.mask = m.layer === 'then' ? 1 << THEN : m.layer === 'now' ? 1 << NOW : (1 << THEN) | (1 << NOW);
-      mesh.castShadow = !GROUND_MATS.has(m.mat) && m.mat !== 'water' && m.mat !== 'plinth';
-      mesh.receiveShadow = true;
-      mesh.userData.mat = m.mat;
-      mesh.userData.town = inTown;
-      this.scene.add(mesh);
-      this.meshes.push(mesh);
-      if (GROUND_MATS.has(m.mat)) this.ground.push(mesh);
       this.info.triangles += m.ni / 3;
+      const times = m.layer === 'both' ? (['then', 'now'] as const) : [m.layer];
+      for (const [i, time] of times.entries()) {
+        // The normals' spare fourth byte is the vertex's share of the sky's light. (The ground's is in a map: the same
+        // vertices serve both times.)
+        let geo = g;
+        if (i && !mapped) {
+          geo = new THREE.BufferGeometry();
+          for (const a of ['position', 'uv', 'ext']) if (g.hasAttribute(a)) geo.setAttribute(a, g.getAttribute(a));
+          geo.setIndex(g.index);
+          geo.boundingSphere = g.boundingSphere;
+        }
+        if (geo !== g || !i) {
+          const nl = i ? normals.slice() : normals;
+          if (!mapped) { const s = light.next(m.n); for (let k = 0; k < m.n; k++) nl[k * 4 + 3] = s[k]; }
+          const ib = new THREE.InterleavedBuffer(nl, 4);
+          geo.setAttribute('normal', new THREE.InterleavedBufferAttribute(ib, 3, 0, true));
+          if (!mapped) geo.setAttribute('light', new THREE.InterleavedBufferAttribute(ib, 4, 0, true));
+        }
+        const key = `${m.mat}|${m.layer}|${time}`;
+        let mat = mats.get(key);
+        if (!mat) mats.set(key, (mat = cityNodeMaterial(m.mat, m.layer, time, this.scans, town)));
+        const mesh = new THREE.Mesh(geo, mat);
+        mesh.scale.setScalar(0.01); // centimetres to metres
+        if (m.o) mesh.position.set(m.o[0], 0, -m.o[1]); // the tile's middle
+        mesh.matrixAutoUpdate = false; mesh.updateMatrix();
+        mesh.layers.set(time === 'then' ? THEN : NOW);
+        mesh.castShadow = !GROUND_MATS.has(m.mat) && m.mat !== 'water' && m.mat !== 'plinth';
+        mesh.receiveShadow = true;
+        mesh.userData.mat = m.mat;
+        if (SEEN_TO[m.mat]) mesh.userData.ball = geo.boundingSphere!.clone().applyMatrix4(mesh.matrix);
+        mesh.userData.town = inTown;
+        fastRays(mesh);
+        this.scene.add(mesh);
+        this.meshes.push(mesh);
+        if (GROUND_MATS.has(m.mat)) this.ground.push(mesh);
+      }
     }
   }
 
@@ -374,47 +581,117 @@ export class City3DView {
 
   /** The Sun at the slider's hour: its direction, its colour (warmer when low), the sky's colours. */
   private placeSun() {
+    this.hourSet++; this.passed = 0;
     const { alt, az } = this.sun.at(this.info.hour);
     const a = THREE.MathUtils.degToRad(alt), z = THREE.MathUtils.degToRad(az);
     const dir = new THREE.Vector3(Math.sin(z) * Math.cos(a), Math.sin(a), -Math.cos(z) * Math.cos(a));
-    const up = Math.max(0, Math.min(1, (alt + 2) / 14));
-    const warm = Math.max(0, Math.min(1, alt / 30));
-    this.sunLight.color.setRGB(1, 0.6 + 0.36 * warm, 0.38 + 0.52 * warm, THREE.SRGBColorSpace);
-    this.sunLight.intensity = 2.5 * up;
-    this.hemi.intensity = 0.35 + 0.75 * Math.max(0, Math.min(1, (alt + 6) / 20));
     this.sunDir.copy(dir);
+    if (this.light) {
+      // The sky's update sets the hour's light; the Sun as in the look target, redder when low.
+      this.sky?.update(dir, alt);
+      const f = Math.max(0, Math.min(1, (alt - 2) / 30));
+      this.sunLight.color.setRGB(1, 0.62 + 0.36 * f, 0.35 + 0.58 * f, THREE.LinearSRGBColorSpace);
+      this.sunLight.intensity = this.light.sun;
+      // With the Sun well down, the lamps' light takes the place of its own thrown back by the town.
+      const night = this.light.sun <= 0, town = this.townLight;
+      if (town) {
+        if (night) town.sun.value.set(...LAMP).multiplyScalar(town.lampTimes * Math.max(0, Math.min(1, (-1.9 - alt) / 3)));
+        else town.sun.value.copy(this.light.sunHaze.value);
+        town.hour(this.info.hour, night);
+      }
+      this.night?.hour(this.info.hour, alt, dir);
+      this.expose();
+    }
     this.placeShadow(true);
-    this.sky?.update(dir, alt);
+    this.showClock();
+  }
+  private showClock() {
     const mins = Math.round(this.info.hour * 60), hh = Math.floor(mins / 60), mm = mins % 60;
     const clock = `${hh}:${String(mm).padStart(2, '0')}`;
     const rh = this.sun.romanHour(this.info.hour);
     this.clockEl.textContent = rh ? L('{0} · Roman hour {1} of 12', '{0} · hora romana {1} de 12', clock, rh)
       : this.info.hour < this.sun.rise ? L('{0} · before sunrise', '{0} · antes de la salida del sol', clock) : L('{0} · after sunset', '{0} · después de la puesta del sol', clock);
-    this.sunIconEl.textContent = rh ? '☀️' : '🌅';
+    this.sunIconEl.textContent = rh ? '☀️' : this.info.hour > this.sun.rise - 1 && this.info.hour < this.sun.set + 1 ? '🌅' : '🌙';
+    this.doingEl.textContent = this.doing();
     this.clockEl.title = this.def.dayName();
+  }
+
+  /** What the town is doing at this hour, in a few words (day.ts has the reasons). */
+  private doing() {
+    const h = this.info.hour, { rise, set } = this.sun, R = (roman: number) => rise + ((set - rise) * roman) / 12;
+    // Today the ruins are a site to visit: 9 to 17 from 15 October, the day the Sun is worked out for, to 15 March.
+    if (this.info.epoch === 'now') return h >= 9 && h < 17 ? L('The site is open to visitors, from 9:00 to 17:00', 'El sitio está abierto a las visitas, de 9:00 a 17:00') : L('The site is closed: nobody about', 'El sitio está cerrado: no hay nadie');
+    if (h < rise - 1) return L('Night: only the bakers are at work', 'Noche: solo trabajan los panaderos');
+    if (h < R(0.4)) return L('First light: warm bread, and the first shutters come down', 'Primera luz: pan caliente y las primeras tiendas que abren');
+    if (h < R(2)) return L('The shops open; people call on their patrons', 'Abren las tiendas; la gente visita a sus patronos');
+    if (h < R(5)) return L('The busiest hours: shopping, work, and talk in the forum', 'Las horas de más movimiento: compras, trabajo y charla en el foro');
+    if (h < R(7)) return L('Towards noon: a bite to eat, then a rest indoors', 'Hacia el mediodía: algo de comer y un descanso en casa');
+    if (h < R(9)) return L('Work is over: the baths fill, and children play', 'Termina el trabajo: se llenan las termas y juegan los niños');
+    if (h < R(10.6)) return L('Dinner time, and the last errands of the day', 'Hora de cenar y últimos recados del día');
+    if (h < set + 0.4) return L('The shutters go up; people head home', 'Cierran las tiendas; la gente vuelve a casa');
+    if (h < 22) return L('Dark: only the bars are still open', 'De noche: solo siguen abiertas las tabernas');
+    return L('Late: the last customers go home', 'Tarde: los últimos clientes vuelven a casa');
   }
 
   private sunDir = new THREE.Vector3(0, 1, 0);
   private shadowAt = { x: NaN, z: NaN, r: NaN };
+  /** To the other tier while the view is open (TierWatch). three builds a light's shadow into the materials' shaders
+   * once and keeps it: a new Sun, the same in all else, has them built again with the cascades or with the one map. */
+  private setTier(t: Tier) {
+    if (t === this.tier || !this.renderer) return;
+    this.tier = t;
+    const old = this.sunLight, sun = new THREE.DirectionalLight(old.color.clone(), old.intensity);
+    sun.layers.mask = old.layers.mask;
+    sun.castShadow = true;
+    sun.shadow.mapSize.copy(old.shadow.mapSize);
+    sun.shadow.autoUpdate = false;
+    sun.shadow.bias = old.shadow.bias;
+    sun.shadow.normalBias = old.shadow.normalBias;
+    sun.position.copy(old.position);
+    sun.target = old.target;
+    this.scene.remove(old);
+    this.shade?.dispose();
+    old.dispose();
+    this.scene.add(sun);
+    this.sunLight = sun;
+    this.shade = t === 'full' ? new Shade(this.renderer, this.scene, this.camera, sun, this.light!) : null;
+    this.shadowAt = { x: NaN, z: NaN, r: NaN };
+  }
   /** The Sun's shadows over what is in view (v0.83.0): around the point looked at, as wide as the camera is far (from
    * 80 metres across, close up, to the whole town), drawn again when that changes, the Sun moves or people are near. */
   private placeShadow(force = false) {
+    // No Sun, no shadows to draw: they are all due again when it is back.
+    if (this.light && this.light.sun <= 0) { this.shadowAt.r = NaN; return; }
     const c = this.controls;
     const t = this.info.view === 'walk' ? this.walk.pos : c ? c.target : new THREE.Vector3();
     const dist = this.info.view === 'walk' ? 60 : this.camera.position.distanceTo(t);
     const R = Math.max(40, Math.min(this.town ? 900 : this.plan ? this.plan.half * 1.45 : 100, dist * 0.75));
     const s = this.shadowAt;
     const moved = Math.hypot(t.x - s.x, t.z - s.z) > R * 0.08 || Math.abs(R - s.r) > R * 0.08;
+    if (this.shade) {
+      // The cascades follow the camera by themselves: only the Sun's direction is set here.
+      if (force || moved || !(s.r === s.r)) {
+        this.shadowAt = { x: t.x, z: t.z, r: R };
+        this.sunLight.position.set(t.x, 0, t.z).addScaledVector(this.sunDir, 1000);
+        this.sunLight.target.position.set(t.x, 0, t.z);
+        this.sunLight.target.updateMatrixWorld();
+      }
+      this.shade.update(dist, force, R < 260 && !!this.info.people);
+      return;
+    }
     if (force || moved || !(s.r === s.r)) {
       this.shadowAt = { x: t.x, z: t.z, r: R };
       const sc = this.sunLight.shadow.camera;
       sc.left = -R; sc.right = R; sc.top = R; sc.bottom = -R; sc.near = 1; sc.far = 2 * R + 900;
       sc.updateProjectionMatrix();
+      const texel = (2 * R) / this.sunLight.shadow.mapSize.width;
+      this.sunLight.shadow.bias = depthBias(sc, texel);
+      this.sunLight.shadow.normalBias = 1.5 * texel;
       this.sunLight.position.set(t.x, 0, t.z).addScaledVector(this.sunDir, R + 450);
       this.sunLight.target.position.set(t.x, 0, t.z);
       this.sunLight.target.updateMatrixWorld();
-      if (this.renderer) this.renderer.shadowMap.needsUpdate = true;
-    } else if (this.renderer && R < 260 && this.info.people) this.renderer.shadowMap.needsUpdate = true; // people walking
+      this.sunLight.shadow.needsUpdate = true;
+    } else if (R < 260 && this.info.people && this.info.frames & 1) this.sunLight.shadow.needsUpdate = true; // people walking: every other frame does
   }
 
   private addLabel(text: string, at: THREE.Vector3, far: number, epoch?: 'then' | 'now') {
@@ -427,56 +704,309 @@ export class City3DView {
     this.info.epoch = e;
     this.titleEl.textContent = `🏛️ ${e === 'now' ? L('{0} today', '{0} hoy', this.def.name()) : e === 'compare' ? L('{0}, {1} and today', '{0}, {1} y hoy', this.def.name(), this.def.then()) : `${this.def.name()}, ${this.def.then()}`}`;
     this.splitEl.hidden = e !== 'compare';
+    this.doingEl.textContent = this.doing();
     this.hideCard();
+    // The other time's walls may stand where the walker does: to the nearest place clear of them then.
+    const { pos, yaw } = this.walk;
+    this.walk.way = []; this.walk.goal = null;
+    if (this.info.view === 'walk' && this.walkMap?.holds([pos.x, pos.z])) {
+      if (!this.walkMap.near(this.time, [pos.x, pos.z], 0.8)) this.stand([pos.x, pos.z], yaw);
+      else pos.y = this.footing(pos.x, pos.z);
+    }
+  }
+
+  private expose() {
+    if (this.light && this.renderer) this.renderer.toneMappingExposure = this.light.exposure * 2 ** (this.evBias + this.evEye);
+  }
+
+  /** The eye gets used to the light about it: walking indoors, the picture brightens by up to 3.6 stops, by how
+   * much of the sky's light reaches the floor here and just ahead. The places ahead that one can walk straight to are
+   * also counted by themselves, and the darker answer holds: a closed room next to a bright court was left in the dark.
+   * In the streets nothing changes. */
+  private adapt(dt: number) {
+    let ev = 0;
+    if (this.info.view === 'walk' && this.townLight) {
+      const { pos, yaw } = this.walk, { time } = this, here: Spot = [pos.x, pos.z];
+      let s = 0, n = 0, open = 0, seen = true;
+      for (const d of [0.5, 3, 6]) {
+        const q: Spot = [pos.x - Math.sin(yaw) * d, pos.z - Math.cos(yaw) * d];
+        const a = this.townLight.at(time, ...q);
+        // Today's ruins have no roofs: where the map is black, it is of the ground under a floor of marble or a podium.
+        if (a === null || (time === 'now' && a < 0.02)) continue;
+        s += Math.log2(a + 0.012); n++;
+        seen &&= d < 1 || !!this.walkMap?.clear(time, here, q);
+        if (seen) open = Math.min(Math.log2(DAYLIGHT) - s / n, 3.6);
+      }
+      if (n) ev = Math.max(0, open, Math.min((Math.log2(DAYLIGHT) - s / n) * 0.85, 2.8));
+      if (this.light) this.light.nearAir.value = 2 ** -this.evEye;
+    } else if (this.light) this.light.nearAir.value = 1;
+    if (Math.abs(ev - this.evEye) < 0.002) return;
+    // Slowly on foot; at once for somebody just set down somewhere else.
+    this.evEye += (ev - this.evEye) * (this.landed ? 1 : 1 - Math.exp(-dt / 0.45));
+    this.landed = false;
+    this.expose();
+  }
+
+  /** One of the look target's views (VIEWS): Walk at street level, Fly held still above; the hour and the exposure
+   * too. The first touch lets go of a Fly view. */
+  bookmark(name: string) {
+    const b = VIEWS[name];
+    if (!b || !this.controls) return false;
+    const cam = new THREE.Vector3(b.cam[0], b.cam[2], -b.cam[1]), at = new THREE.Vector3(b.at[0], b.at[2], -b.at[1]);
+    this.info.hour = b.hour;
+    this.timeEl.value = String(b.hour);
+    const aspect = this.camera.aspect || 16 / 9;
+    const fov = THREE.MathUtils.radToDeg(2 * Math.atan(Math.tan(Math.atan(18 / b.lens)) / aspect));
+    if (cam.y < 3) {
+      this.setView('walk');
+      const d = at.clone().sub(cam);
+      this.walk.pos.set(cam.x, 0, cam.z);
+      this.walk.yaw = Math.atan2(-d.x, -d.z);
+      this.walk.pitch = Math.atan2(d.y - (EYE - cam.y), Math.hypot(d.x, d.z));
+      this.walk.goal = null;
+    } else {
+      this.setView('fly');
+      this.flight = null;
+      this.posed = true;
+      this.controls.enabled = false;
+      this.camera.position.copy(cam);
+      this.camera.up.set(0, 1, 0);
+      this.camera.lookAt(at);
+      // What the shadows and the near plane go by: the point looked at, or the town's middle if that is outside it.
+      const bx = this.town?.bounds;
+      const inside = !bx || (at.x >= bx[0] && at.x <= bx[2] && -at.z >= bx[1] && -at.z <= bx[3]);
+      this.controls.target.copy(inside ? at : new THREE.Vector3(40, 0, -140));
+    }
+    this.camera.fov = fov;
+    this.camera.updateProjectionMatrix();
+    this.evBias = b.ev;
+    if (this.light) this.light.air.value = b.air;
+    this.placeSun();
+    return true;
+  }
+
+  /** Lets go of a held view: the controls take over again, round a point in the town. */
+  private unpose() {
+    if (!this.posed || !this.controls) return;
+    this.posed = false;
+    this.evBias = 0;
+    if (this.light) this.light.air.value = AIR;
+    const c = this.controls, bx = this.town?.bounds;
+    if (bx) { c.target.x = Math.max(bx[0], Math.min(bx[2], c.target.x)); c.target.z = Math.max(-bx[3], Math.min(-bx[1], c.target.z)); }
+    c.target.y = 0;
+    c.enabled = true;
+    this.camera.fov = 55;
+    this.camera.updateProjectionMatrix();
+    c.update();
+    this.placeSun();
   }
 
   setView(v: View) {
+    if (this.posed) this.unpose();
     if (v === this.info.view) return;
     this.info.view = v;
     this.hideCard();
     const c = this.controls!;
     if (v === 'walk') {
-      this.walk.fly = { pos: this.camera.position.clone(), target: c.target.clone() };
+      const f = this.flight, fly = { pos: (f?.p1 ?? this.camera.position).clone(), target: (f?.t1 ?? c.target).clone() };
       c.enabled = false;
-      // Start on the street nearest to the middle of the screen (not at its very end), looking along its longer part.
-      const p: XY = [c.target.x, -c.target.z];
-      let best = { d: Infinity, line: null as XY[] | null, s: 0 };
-      for (const st of [...(this.plan?.streets ?? []), ...(this.town?.streets ?? [])]) for (const l of st.lines) {
-        let acc = 0;
-        for (let i = 1; i < l.length; i++) {
-          const r = segDist(p, l[i - 1], l[i]), L_ = Math.hypot(l[i][0] - l[i - 1][0], l[i][1] - l[i - 1][1]);
-          if (r.d < best.d) best = { d: r.d, line: l, s: acc + Math.hypot(r.q[0] - l[i - 1][0], r.q[1] - l[i - 1][1]) };
-          acc += L_;
-        }
-      }
-      const line = best.line ?? [[0, 0], [1, 0]] as XY[];
-      const cum = [0];
-      for (let i = 1; i < line.length; i++) cum.push(cum[i - 1] + Math.hypot(line[i][0] - line[i - 1][0], line[i][1] - line[i - 1][1]));
-      const total = cum[cum.length - 1];
-      const s0 = total > 14 ? Math.max(6, Math.min(total - 6, best.s)) : total / 2;
-      const along = (s: number) => {
-        let i = 1;
-        while (i < line.length - 1 && cum[i] < s) i++;
-        const a = line[i - 1], b = line[i], t = (s - cum[i - 1]) / ((cum[i] - cum[i - 1]) || 1);
-        return { x: a[0] + (b[0] - a[0]) * t, y: a[1] + (b[1] - a[1]) * t, dir: Math.atan2(b[1] - a[1], b[0] - a[0]) };
-      };
-      const q = along(s0), forward = total - s0 >= s0;
-      this.walk.pos.set(q.x, 0, -q.y);
-      // Plan direction (x east, y north) to the camera's yaw (0 looks north, along -z; turning left is positive).
-      const dir = forward ? q.dir : q.dir + Math.PI;
-      this.walk.yaw = dir - Math.PI / 2;
-      this.walk.pitch = -0.04;
-      this.walk.goal = null;
+      this.standHere();
+      this.walk.fly = { ...fly, from: this.walk.pos.clone() };
       this.camera.fov = 68;
     } else {
       c.enabled = true;
-      if (this.walk.fly) { this.camera.position.copy(this.walk.fly.pos); c.target.copy(this.walk.fly.target); }
+      this.outEl.hidden = true;
+      // Up again over where the walk ended, as high as before and looking the same way.
+      if (this.walk.fly) {
+        const { pos, target, from } = this.walk.fly, at = this.walk.pos.clone().setY(target.y);
+        if (at.distanceTo(from.setY(target.y)) > 2) { pos.sub(target).add(at); target.copy(at); }
+        this.camera.position.copy(pos); c.target.copy(target);
+      }
       this.camera.fov = 55;
       this.camera.up.set(0, 1, 0);
       c.update();
     }
     this.camera.updateProjectionMatrix();
     this.setHint();
+  }
+
+  /** From the air to the ground: at the place just flown to in the Go to list, else where the camera is looking. */
+  private standHere() {
+    const { target } = this.controls!, dir = target.clone().sub(this.camera.position).setY(0), spot = this.goneTo, end = this.flight?.t1 ?? target;
+    this.flight = null;
+    if (spot && Math.hypot(end.x - spot.at[0], end.z + spot.at[1]) < 3) return this.standAt(spot);
+    // A little back from the middle of the picture, so what was in it lies ahead: under the camera if it is low.
+    const back = Math.min(dir.length(), 8);
+    if (dir.lengthSq() > 1e-6) dir.normalize();
+    this.stand([target.x - dir.x * back, target.z - dir.z * back], Math.atan2(-dir.x, -dir.z));
+  }
+
+  /** Stands the walker at a place of the Go to list: where it is seen best, or as near its middle as one can. */
+  private standAt(spot: { id: string; at: XY }) {
+    const p = this.def.stands?.[spot.id];
+    if (!p) return this.stand([spot.at[0], -spot.at[1]], null);
+    this.stand([p.at[0], -p.at[1]], Math.atan2(p.at[0] - p.look[0], p.look[1] - p.at[1]));
+  }
+
+  /** Puts the walker on the ground nearest to a place, looking a way (null: along the longest view); on the nearest
+   * street where the map doesn't say, or has nothing near. */
+  private stand(p: Spot, yaw: number | null) {
+    const map = this.walkMap, q = map?.near(this.time, p, 60), w = this.walk;
+    if (!map || !q) {
+      this.startOnStreet([p[0], -p[1]]);
+      // The map is still on its way: there as soon as it comes, unless the walker has gone on.
+      if (!map) {
+        const { x, z } = w.pos;
+        void this.loadWalkMap().then(() => {
+          if (!this.walkMap || this.closed || this.info.view !== 'walk' || w.pos.x !== x || w.pos.z !== z) return;
+          this.stand(p, yaw);
+          this.walk.fly?.from.copy(w.pos);
+        });
+      }
+      return;
+    }
+    w.pos.set(q[0], this.footing(q[0], q[1]), q[1]);
+    this.landed = true;
+    w.yaw = yaw ?? this.longestView(q);
+    w.pitch = -0.04;
+    w.goal = null; w.way = []; w.look = null;
+  }
+
+  /** The height of the ground the map means at a place (scripts/data/city3d/walk.mjs): the highest within a man's height
+   * of the streets, else the lowest above. */
+  private footing(x: number, z: number) {
+    const low = this.groundAt(x, z, this.time, 1.6);
+    if (low !== null) return low;
+    let y = 30, g: number | null = null;
+    for (let k = 0; k < 12; k++) { const at = this.groundAt(x, z, this.time, y); if (at === null) break; g = at; y = at - 0.01; }
+    return g ?? 0;
+  }
+
+  /** The way one sees furthest along the ground from a place. */
+  private longestView(q: Spot) {
+    let best = { m: -1, yaw: 0 };
+    for (let k = 0; k < 16; k++) {
+      const yaw = (k / 8) * Math.PI;
+      let m = 0;
+      while (m < 60 && this.walkMap?.clear(this.time, q, [q[0] - Math.sin(yaw) * (m + 3), q[1] - Math.cos(yaw) * (m + 3)])) m += 3;
+      if (m > best.m) best = { m, yaw };
+    }
+    return best.yaw;
+  }
+
+  /** Puts the walker on the street nearest to a place (not at its very end), looking along its longer part. */
+  private startOnStreet(p: XY) {
+    let best = { d: Infinity, line: null as XY[] | null, s: 0 };
+    for (const st of [...(this.plan?.streets ?? []), ...(this.town?.streets ?? [])]) for (const l of st.lines) {
+      let acc = 0;
+      for (let i = 1; i < l.length; i++) {
+        const r = segDist(p, l[i - 1], l[i]), L_ = Math.hypot(l[i][0] - l[i - 1][0], l[i][1] - l[i - 1][1]);
+        if (r.d < best.d) best = { d: r.d, line: l, s: acc + Math.hypot(r.q[0] - l[i - 1][0], r.q[1] - l[i - 1][1]) };
+        acc += L_;
+      }
+    }
+    const line = best.line ?? [[0, 0], [1, 0]] as XY[];
+    const cum = [0];
+    for (let i = 1; i < line.length; i++) cum.push(cum[i - 1] + Math.hypot(line[i][0] - line[i - 1][0], line[i][1] - line[i - 1][1]));
+    const total = cum[cum.length - 1];
+    const s0 = total > 14 ? Math.max(6, Math.min(total - 6, best.s)) : total / 2;
+    const along = (s: number) => {
+      let i = 1;
+      while (i < line.length - 1 && cum[i] < s) i++;
+      const a = line[i - 1], b = line[i], t = (s - cum[i - 1]) / ((cum[i] - cum[i - 1]) || 1);
+      return { x: a[0] + (b[0] - a[0]) * t, y: a[1] + (b[1] - a[1]) * t, dir: Math.atan2(b[1] - a[1], b[0] - a[0]) };
+    };
+    const q = along(s0), forward = total - s0 >= s0;
+    this.walk.pos.set(q.x, 0, -q.y);
+    // Plan direction (x east, y north) to the camera's yaw (0 looks north, along -z; turning left is positive).
+    const dir = forward ? q.dir : q.dir + Math.PI;
+    this.walk.yaw = dir - Math.PI / 2;
+    this.walk.pitch = -0.04;
+    this.walk.goal = null;
+    this.walk.way = [];
+    this.walk.look = null;
+  }
+
+  /** The time whose walls stand: today's only when it is shown alone. */
+  private get time(): 'then' | 'now' { return this.info.epoch === 'now' ? 'now' : 'then'; }
+
+  private loadWalkMap() {
+    return (this.walkMapAsked ??= loadBin(dataUrl(`${this.folder}walk.bin`)).then((b) => { this.walkMap = WalkMap.read(b); })
+      .catch(() => { /* without it: straight ahead, as far as the first wall */ }));
+  }
+
+  /** Walks to a place on the ground: round the corners and through the doors where the map knows the way, else straight
+   * ahead as far as the first wall. */
+  walkTo(x: number, z: number) {
+    const w = this.walk, from: Spot = [w.pos.x, w.pos.z], to = this.walkMap?.near(this.time, [x, z], 2, this.walkMap.near(this.time, from, 1.2));
+    const way = to ? this.walkMap!.way(this.time, from, [to]) : null;
+    w.goal = way ? null : new THREE.Vector3(x, 0, z);
+    this.follow(way ?? []);
+  }
+
+  private follow(way: Spot[]) {
+    const w = this.walk;
+    let long = 0, a: Spot = [w.pos.x, w.pos.z];
+    for (const b of way) { long += Math.hypot(b[0] - a[0], b[1] - a[1]); a = b; }
+    // A long way is walked faster: across the town in seconds, not minutes.
+    w.way = way; w.turn = true; w.look = null; w.speed = Math.min(7, Math.max(3.2, long / 7));
+  }
+
+  /** Every place in the middle of the streets within so many metres of the walker. */
+  private streetSpots(reach: number): Spot[] {
+    const { x, z } = this.walk.pos, out: Spot[] = [];
+    for (const st of [...(this.plan?.streets ?? []), ...(this.town?.streets ?? [])]) for (const l of st.lines) for (let i = 1; i < l.length; i++) {
+      const [a, b] = [l[i - 1], l[i]];
+      if (segDist([x, -z], a, b).d > reach) continue;
+      const n = Math.ceil(Math.hypot(b[0] - a[0], b[1] - a[1]) / 0.5) || 1;
+      for (let k = 0; k <= n; k++) {
+        const q: Spot = [a[0] + ((b[0] - a[0]) * k) / n, -(a[1] + ((b[1] - a[1]) * k) / n)];
+        if (Math.hypot(q[0] - x, q[1] - z) <= reach) out.push(q);
+      }
+    }
+    return out;
+  }
+
+  /** Back to the street on foot, by the doors; or straight there, where walls close the walker in. */
+  walkOut() {
+    const { pos } = this.walk, map = this.walkMap;
+    this.hideCard();
+    this.walk.goal = null;
+    for (const reach of [40, 120]) {
+      const way = map?.way(this.time, [pos.x, pos.z], this.streetSpots(reach).filter((q) => map.near(this.time, q, 0)));
+      if (!way) continue;
+      this.follow(way);
+      this.walk.look = this.alongStreet(way[way.length - 1]);
+      return;
+    }
+    this.startOnStreet([pos.x, -pos.z]);
+  }
+
+  /** The way to look from a place on a street: along it, where the view is longest (not at the wall opposite). */
+  private alongStreet(q: Spot): number | null {
+    let best = { d: 1, dir: null as number | null };
+    for (const st of [...(this.plan?.streets ?? []), ...(this.town?.streets ?? [])]) for (const l of st.lines) for (let i = 1; i < l.length; i++) {
+      const { d } = segDist([q[0], -q[1]], l[i - 1], l[i]);
+      if (d < best.d) best = { d, dir: Math.atan2(l[i][1] - l[i - 1][1], l[i][0] - l[i - 1][0]) };
+    }
+    if (best.dir === null) return null;
+    const free = (dir: number) => {
+      let m = 0;
+      while (m < 40 && this.walkMap?.clear(this.time, q, [q[0] + Math.cos(dir) * (m + 4), q[1] - Math.sin(dir) * (m + 4)])) m += 4;
+      return m;
+    };
+    const dir = free(best.dir) >= free(best.dir + Math.PI) ? best.dir : best.dir + Math.PI;
+    return dir - Math.PI / 2;
+  }
+
+  /** Whether a street lies in front of the walker, nothing between: if not, the way back to one is offered. */
+  private offerOut(now: number) {
+    if (now - this.outAt < 300) return;
+    this.outAt = now;
+    const p: Spot = [this.walk.pos.x, this.walk.pos.z], map = this.walkMap;
+    let near: Spot | null = null, d = 25;
+    for (const q of this.streetSpots(25)) { const e = Math.hypot(q[0] - p[0], q[1] - p[1]); if (e < d) { d = e; near = q; } }
+    this.outEl.hidden = !!near && (map ? map.clear(this.time, p, near) : d < 5);
   }
 
   private setHint() {
@@ -495,6 +1025,7 @@ export class City3DView {
     const cv = this.canvas;
     let down: { x: number; y: number; t: number; yaw: number; pitch: number; id: number } | null = null;
     const onDown = (e: PointerEvent) => {
+      if (this.posed) this.unpose();
       if (down && e.pointerId !== down.id) { down = null; return; } // a second finger: a pinch, not a tap
       down = { x: e.clientX, y: e.clientY, t: performance.now(), yaw: this.walk.yaw, pitch: this.walk.pitch, id: e.pointerId };
       if (this.info.view === 'walk') cv.setPointerCapture(e.pointerId);
@@ -502,6 +1033,7 @@ export class City3DView {
     const onMove = (e: PointerEvent) => {
       if (!down || e.pointerId !== down.id || this.info.view !== 'walk') return;
       const k = 3.2 / Math.max(300, cv.clientHeight);
+      if (Math.hypot(e.clientX - down.x, e.clientY - down.y) > 8) this.walk.turn = false;
       this.walk.yaw = down.yaw + (e.clientX - down.x) * k;
       this.walk.pitch = Math.max(-1.2, Math.min(1.2, down.pitch + (e.clientY - down.y) * k));
     };
@@ -549,7 +1081,7 @@ export class City3DView {
     const mat = (hit.object as THREE.Mesh).userData.mat as string;
     const n = hit.face ? hit.face.normal.clone().transformDirection(hit.object.matrixWorld) : new THREE.Vector3(0, 1, 0);
     if (this.info.view === 'walk' && GROUND_MATS.has(mat) && n.y > 0.7 && mat !== 'kerb') {
-      this.walk.goal = hit.point.clone();
+      this.walkTo(hit.point.x, hit.point.z);
       this.hideCard();
       return;
     }
@@ -719,7 +1251,7 @@ export class City3DView {
   }
 
   private stepWalk(dt: number) {
-    const w = this.walk, epoch = this.info.epoch === 'now' ? 'now' : 'then';
+    const w = this.walk, epoch = this.time;
     const fwd = new THREE.Vector3(-Math.sin(w.yaw), 0, -Math.cos(w.yaw)), right = new THREE.Vector3(-fwd.z, 0, fwd.x);
     const move = new THREE.Vector3();
     const k = w.keys;
@@ -730,7 +1262,28 @@ export class City3DView {
     if (k.has('arrowleft')) w.yaw += dt * 1.6;
     if (k.has('arrowright')) w.yaw -= dt * 1.6;
     const speed = 3.2;
-    if (move.lengthSq() > 0) { w.goal = null; move.normalize().multiplyScalar(speed * dt); }
+    if (move.lengthSq() > 0) { w.goal = null; w.way = []; w.look = null; move.normalize().multiplyScalar(speed * dt); }
+    else if (w.way.length) {
+      // On the way found on the map, which keeps clear of the walls: from corner to corner.
+      let left = w.speed * dt;
+      while (left > 0 && w.way.length) {
+        const [gx, gz] = w.way[0], d = Math.hypot(gx - w.pos.x, gz - w.pos.z);
+        if (d <= left) { w.pos.x = gx; w.pos.z = gz; w.way.shift(); left -= d; }
+        else { w.pos.x += ((gx - w.pos.x) * left) / d; w.pos.z += ((gz - w.pos.z) * left) / d; left = 0; }
+      }
+      if (w.turn && w.way.length) {
+        // The eye goes to a place a little way on, round the next corner if that is near.
+        let [ax, az] = [w.pos.x, w.pos.z], on = 1.6;
+        for (const [bx, bz] of w.way) { const d = Math.hypot(bx - ax, bz - az), k = d ? Math.min(1, on / d) : 1; ax += (bx - ax) * k; az += (bz - az) * k; on -= d; if (on <= 0) break; }
+        const want = Math.atan2(w.pos.x - ax, w.pos.z - az), dy = want - w.yaw;
+        if (Math.hypot(ax - w.pos.x, az - w.pos.z) > 0.3) w.yaw += Math.atan2(Math.sin(dy), Math.cos(dy)) * Math.min(1, dt * 4);
+      }
+    } else if (w.look !== null) {
+      const dy = Math.atan2(Math.sin(w.look - w.yaw), Math.cos(w.look - w.yaw));
+      w.yaw += dy * Math.min(1, dt * 4);
+      w.pitch += (-0.04 - w.pitch) * Math.min(1, dt * 4);
+      if (!w.turn || Math.abs(dy) < 0.01) w.look = null;
+    }
     else if (w.goal) {
       const d = new THREE.Vector3(w.goal.x - w.pos.x, 0, w.goal.z - w.pos.z);
       const L_ = d.length();
@@ -783,15 +1336,48 @@ export class City3DView {
     this.info.labels = n;
   }
 
+  /** The stars, the Moon and the lamps (night.ts). */
+  night: Night | null = null;
+  /** AD 79's shops, boarded up while they are closed (shops.ts). */
+  shutters: Shutters | null = null;
+  /** AD 79's people and their day (day.ts). */
+  day: Day | null = null;
+  /** Seconds gone by since the clock last showed a new minute: the day goes on by itself, as slowly as a real one. */
+  private passed = 0;
+  /** How often the hour has been set by hand: whoever follows the clock then has to jump. */
+  hourSet = 0;
+  /** The hour of the day, to the second. */
+  get clock() { return this.info.hour + this.passed / 3600; }
+  private tick(dt: number) {
+    if (this.posed || this.info.hour >= LAST_HOUR) return;
+    this.passed += dt;
+    if (this.passed < 60) return;
+    this.passed -= 60;
+    this.info.hour = Math.min(LAST_HOUR, this.info.hour + 1 / 60);
+    this.timeEl.value = String(this.info.hour);
+    this.showClock();
+  }
+
+  /** Has the camera see one of the two times, and its people. */
+  private seeing(time: number, cam = this.camera) { cam.layers.set(time); cam.layers.enable(time + PEOPLE); }
+
   private loop = () => {
     if (this.closed) return;
     this.raf = requestAnimationFrame(this.loop);
     if (document.hidden || !this.renderer) return;
     const now = performance.now();
+    if (this.fpsEl) this.timeFrame(now);
+    if (this.tierWatch && this.info.state === 'ready') {
+      const t = this.tierWatch.frame(now, now - this.last);
+      if (t) this.setTier(t);
+    }
     const dt = Math.min(0.1, (now - this.last) / 1000);
     this.last = now;
-    if (this.info.view === 'walk') this.stepWalk(dt);
-    else if (this.flight && this.controls) {
+    if (this.info.view === 'walk') {
+      this.stepWalk(dt);
+      this.offerOut(now);
+      warmRays(this.meshes, this.walk.pos.x, this.walk.pos.z, 60, 2);
+    } else if (this.flight && this.controls) {
       const f = this.flight, t = Math.min(1, (now - f.at) / (f.dur * 1000)), e = t * t * (3 - 2 * t);
       this.camera.position.lerpVectors(f.p0, f.p1, e);
       // Up and over on the way: the path rises with the distance flown.
@@ -799,32 +1385,77 @@ export class City3DView {
       this.controls.target.lerpVectors(f.t0, f.t1, e);
       this.camera.lookAt(this.controls.target);
       if (t >= 1) { this.flight = null; this.controls.update(); }
-    } else this.controls?.update();
+    } else if (!this.posed) this.controls?.update();
     // The near plane moves out with the camera, so the far-off town's floors and roofs don't flicker into each other.
     const near = this.info.view === 'walk' ? 0.3 : Math.max(0.3, Math.min(12, this.camera.position.distanceTo(this.controls!.target) / 150));
     if (Math.abs(near - this.camera.near) > this.camera.near * 0.1) { this.camera.near = near; this.camera.updateProjectionMatrix(); }
     this.placeShadow();
+    this.tick(dt);
+    if (this.shutters && this.info.epoch !== 'now') { const f = this.focus(); if (this.shutters.update(this.clock, f.x, f.z)) this.placeShadow(true); }
     for (const f of this.tickers) f(dt, now / 1000);
     this.sky?.mesh.position.copy(this.camera.position);
+    this.clouds?.update(dt, this.tier === 'full');
+    this.thin();
+    this.night?.frame(now / 1000, this.renderer.toneMappingExposure);
+    this.plants?.update(now / 1000, this.camera.position, this.sunDir, this.info.epoch, this.tier === 'light');
+    this.adapt(dt);
+    // The full tier works the Sun's light in the streets' air out with its shadows (beams.ts); Compare is drawn plain.
+    if (this.light) {
+      const finished = this.shade && this.info.epoch !== 'compare';
+      this.light.airGlow.value = finished ? 0 : AIR_GLOW * this.light.nearAir.value ** 2; // (squared: the eye makes up for one)
+      this.light.aureole.value = finished ? 0 : 1;
+    }
     const r = this.renderer;
     const W = this.el.clientWidth, H = this.el.clientHeight;
+    const shadowsFor = (time: number) => {
+      if (time === this.shadowsOf) return;
+      this.shadowsOf = time;
+      if (this.shade) this.shade.again();
+      else this.sunLight.shadow.needsUpdate = true;
+    };
     if (this.info.epoch === 'compare') {
       const sx = Math.round(W * this.info.split);
+      // Cleared once for both halves: on WebGPU the renderer clears the whole picture, not the scissor's part.
+      r.autoClear = false;
+      r.clear();
       r.setScissorTest(true);
-      this.camera.layers.set(THEN);
-      r.setScissor(0, 0, sx, H); r.setViewport(0, 0, W, H); r.render(this.scene, this.camera);
-      this.camera.layers.set(NOW);
-      r.setScissor(sx, 0, W - sx, H); r.render(this.scene, this.camera);
+      r.setViewport(0, 0, W, H);
+      // First the half whose time's shadows the maps hold, then the other's, with them drawn again: once a frame.
+      const first = this.shadowsOf, second = first === THEN ? NOW : THEN;
+      for (const [cam, time] of [[this.camera, first], [this.camera2.copy(this.camera, false), second]] as const) {
+        this.seeing(time, cam);
+        shadowsFor(time);
+        this.shade?.see(cam.layers.mask);
+        if (time === THEN) r.setScissor(0, 0, sx, H);
+        else r.setScissor(sx, 0, W - sx, H);
+        r.render(this.scene, cam);
+      }
       r.setScissorTest(false);
+      r.autoClear = true;
     } else {
-      this.camera.layers.set(this.info.epoch === 'then' ? THEN : NOW);
-      r.render(this.scene, this.camera);
+      const time = this.info.epoch === 'then' ? THEN : NOW;
+      this.seeing(time);
+      shadowsFor(time);
+      if (this.shade) this.shade.render(this.meshes);
+      else r.render(this.scene, this.camera);
     }
     this.placeLabels();
     this.info.frames++;
     this.fpsN++; this.fpsT += dt;
     if (this.fpsT >= 1) { this.info.fps = Math.round(this.fpsN / this.fpsT); this.fpsN = 0; this.fpsT = 0; }
   };
+
+  /** The readout, about once a second, from the real times between frames (info.fps caps each at 100 ms): the frames
+   * a second, the middle and the slowest 5% of those times (33 ms or less holds 30 fps), what draws them and the tier. */
+  private timeFrame(now: number) {
+    if (!this.fpsAt) { this.fpsAt = now; return; }
+    this.frameMs.push(now - this.last);
+    if (now - this.fpsAt < 1000 || !this.fpsEl) return;
+    const t = this.frameMs.sort((a, b) => a - b), fps = (1000 * t.length) / (now - this.fpsAt);
+    const at = (q: number) => t[Math.min(t.length - 1, Math.floor(q * t.length))].toFixed(1);
+    this.fpsEl.textContent = `${fps.toFixed(fps < 10 ? 1 : 0)} fps · p50 ${at(0.5)} ms · p95 ${at(0.95)} ms · ${this.info.renderer} · ${this.tier}`;
+    this.frameMs = []; this.fpsAt = now;
+  }
 
   close() {
     if (this.closed) return;
@@ -840,8 +1471,15 @@ export class City3DView {
     });
     for (const m of mats) m.dispose();
     this.sunLight.shadow.map?.dispose();
+    this.light?.dispose();
+    this.townLight?.dispose();
+    this.clouds?.dispose();
+    this.plants?.dispose();
+    this.shutters?.dispose();
+    this.night?.dispose();
+    this.shade?.dispose();
+    this.scans.dispose();
     this.renderer?.dispose();
-    this.renderer?.forceContextLoss();
     this.el.remove();
     document.documentElement.classList.remove('t3d-open', 'c3d-open');
     this.onClosed();
