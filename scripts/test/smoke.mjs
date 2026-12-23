@@ -11035,6 +11035,45 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
     return { trips: A.road.trips.length, dogs: A.dogs.length, onRoad: A.traffic.boxes.length, moved, turns, stopped, kinds };
   });
   check(farm && farm.trips > 400 && farm.dogs > 40 && farm.onRoad > 0 && farm.moved && farm.turns && farm.stopped && /cart/.test(farm.kinds) && /mill/.test(farm.kinds), `the animals and carts of AD 79 are about (${JSON.stringify(farm)})`);
+  // Following someone (Phase 3, step 4): one of the four from the list, their next stop by the arrow, their story told; then
+  // whoever is tapped in the street, with their card; and on one's own again.
+  const led = await F(async () => {
+    const v = window.atlas.city3d.view, sel = document.querySelectorAll('.c3d-goto')[1], nap = (ms) => new Promise((r) => setTimeout(r, ms));
+    const names = [...sel.options].slice(1).map((o) => o.textContent), title = () => document.querySelector('.c3d-life-title')?.textContent ?? '';
+    sel.value = 'water'; sel.dispatchEvent(new Event('change')); await nap(900);
+    const first = title(), at = v.clock;
+    document.querySelector('.c3d-life-nav .icon-btn:last-child').click(); await nap(1500);
+    const w = v.crowd.body(v.following.soul), near = w ? Math.hypot(w.x - v.camera.position.x, w.z - v.camera.position.z) : 99, jug = w?.clip, next = title(), later = v.clock > at;
+    document.querySelector('.c3d-life .c3d-card-x').click(); await nap(300);
+    const free = !v.following && !document.querySelector('.c3d-life') && v.info.view === 'walk';
+    const other = v.folk.then.people.find((p) => p.on && p.here > 0.9 && v.crowd.soul(p) && !v.crowd.soul(p).life);
+    if (other) v.personCard(other);
+    const card = document.querySelector('.c3d-card')?.textContent ?? '';
+    document.querySelector('.c3d-follow')?.click(); await nap(500);
+    const them = v.info.following; v.unfollow();
+    return { names: names.length, first, next, later, near: +near.toFixed(1), jug, free, card: /nslaved|orn free/.test(card), them };
+  });
+  check(led.names === 4 && /First light/.test(led.first) && /first jug/.test(led.next) && led.later && led.near < 6 && led.free && led.card && !!led.them, `someone's day can be followed (${JSON.stringify(led)})`);
+  // Through the door of the House of the Tragic Poet and into its hall: the camera keeps its eye on her, whatever is in the way.
+  const door = await F(async () => {
+    const v = window.atlas.city3d.view, soul = v.day.lives.find((s) => s.life.id === 'water');
+    v.followPerson(soul);
+    const f = v.following, dt = 1 / 15;
+    f.to(soul.stays.findIndex((t) => t.stop === 'jars'));
+    let lost = 0, jumps = 0, was = null;
+    for (let k = 0; k < 30 / dt; k++) {
+      f.step(dt, v.camera); v.tick(dt); for (const g of v.tickers) g(dt, k * dt);
+      const c = v.camera.position, way = f.head.clone().sub(c), far = way.length() - 0.03, yaw = f.yaw + f.turned;
+      v.ray.set(c.clone(), way.normalize()); v.ray.layers.set(1); v.ray.far = far;
+      if (v.ray.intersectObjects(v.meshes, false).length) lost += dt;
+      if (was !== null && Math.abs(Math.atan2(Math.sin(yaw - was), Math.cos(yaw - was))) > 0.4) jumps++;
+      was = yaw;
+      if (k % 45 === 44) await new Promise((r) => setTimeout(r, 0));
+    }
+    const at = soul.stays[f.at].stop; v.unfollow();
+    return { at, lost: +lost.toFixed(2), jumps };
+  });
+  check(door.at === 'jars' && door.lost < 0.5 && door.jumps < 4, `whoever is followed stays in sight through a door (${JSON.stringify(door)})`);
   await hourAt(10); await wait(300);
   // Go to while walking: set down there on foot, though no street leads in; and from low over a place, Walk starts there.
   const stood = await F(async () => {
@@ -11050,6 +11089,27 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   });
   check(/^walk,2[0-3],-8[0-3],/.test(stood.isis.join()) && /^walk,597,146,/.test(stood.arena.join()) && /^597,146$/.test(stood.over.join()) && stood.baths < 12,
     `Go to on foot, and Walk where the camera is: ${JSON.stringify(stood)}`);
+  // Outside the walls (Phase 4): on foot at the harbour, whose quay is there to stand on; from there back into the town by a
+  // gate; the lagoon's card says how we know; today there is dry land.
+  const country = await F(async () => {
+    const v = window.atlas.city3d.view, w = v.walk, nap = (ms) => new Promise((r) => setTimeout(r, ms));
+    for (let k = 0; k < 100 && !v.info.port; k++) await nap(200);
+    await nap(500);
+    const at = () => [Math.round(w.pos.x), Math.round(-w.pos.z), +w.pos.y.toFixed(1)], walk = () => { for (let k = 0; k < 4000 && (w.way.length || w.goal || w.after); k++) v.stepWalk(0.05); return at(); };
+    v.standAt(v.town.spots.find((s) => s.id === 'port'));
+    v.stepWalk(0.05);
+    const quay = at();
+    v.walkTo(2.5, 6);
+    const town = walk();
+    v.walkTo(-905, 712);
+    const beach = walk();
+    v.showCard([-100, -560], 'then', 'water');
+    const card = v.info.card, note = document.querySelector('.c3d-card').textContent.includes('Imagined');
+    v.hideCard();
+    return { port: v.info.port, quay, town, beach, card, note, lagoon: [v.land.then, v.land.now].map((l) => +(l.at(-100, 560) - l.sea).toFixed(1)) };
+  });
+  check(country.port && country.quay.join() === '-118,-480,-12.5' && country.town.slice(0, 2).join() === '3,-6' && country.beach.slice(0, 2).join() === '-905,-712' && country.card === 'The harbour' && country.note && country.lagoon[0] < -1.5 && country.lagoon[1] > 3,
+    `the harbour, the way there and back, and the shore (${JSON.stringify(country)})`);
   await F(() => window.atlas.shell.back());
   await wait(500);
   const closed = await F(() => ({ open: window.atlas.city3d.isOpen, el: !!document.querySelector('.c3d'), cls: document.documentElement.classList.contains('c3d-open') }));

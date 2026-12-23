@@ -40,8 +40,8 @@ export function feet(view: City3DView, of: 'then' | 'now') {
   };
   return {
     frame() { left = 5; if (known.size > 60000) known.clear(); },
-    /** Where you stand, on foot. */
-    you: () => { const f = view.focus(); return f.dist ? null : f; },
+    /** Where you stand, on foot (not while you only look on, following someone). */
+    you: () => { const f = view.focus(); return f.dist || view.following ? null : f; },
     /** The ground's height where someone is; (dx, dz): the way they go, to look a step ahead. */
     at(w: { x: number; z: number; lod: number }, y: number, dx = 0, dz = 0) {
       if (w.lod < 2) { look(w.x, w.z, y); look(w.x + dx * STEP, w.z + dz * STEP, y); }

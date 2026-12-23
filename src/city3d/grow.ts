@@ -5,9 +5,9 @@
 import * as THREE from 'three';
 
 /** The kinds, numbered as scripts/data/city3d/land.mjs has them. */
-export const KINDS = ['fig', 'laurel', 'olive', 'cypress', 'pine', 'plane', 'box', 'myrtle', 'oleander', 'oak'] as const;
+export const KINDS = ['fig', 'laurel', 'olive', 'cypress', 'pine', 'plane', 'box', 'myrtle', 'oleander', 'oak', 'reed'] as const;
 export type Kind = (typeof KINDS)[number];
-export const isShrub = (k: number) => k >= 6 && k <= 8;
+export const isShrub = (k: number) => (k >= 6 && k <= 8) || k === 10;
 
 type RGB = [number, number, number];
 interface Broad { trunk: number; r: number; levels: number; fork: [number, number]; angle: [number, number]; ratio: [number, number]; length: number; up: number; cards: number; spread: number; leaf: number }
@@ -36,6 +36,7 @@ const LOOKS: Record<Kind, { leaf: [RGB, RGB]; bark: RGB; cut: number }> = {
   myrtle: { leaf: [[0.13, 0.22, 0.08], [0.24, 0.33, 0.12]], bark: [0.3, 0.25, 0.2], cut: 1 },
   oleander: { leaf: [[0.16, 0.25, 0.11], [0.27, 0.36, 0.17]], bark: [0.3, 0.25, 0.2], cut: 1 },
   oak: { leaf: [[0.14, 0.21, 0.08], [0.25, 0.31, 0.13]], bark: [0.34, 0.3, 0.25], cut: 3 },
+  reed: { leaf: [[0.25, 0.3, 0.12], [0.43, 0.42, 0.2]], bark: [0.5, 0.46, 0.27], cut: 1 },
 };
 
 /** Numbers by chance, the same for the same seed (mulberry32). */
@@ -117,9 +118,22 @@ class Grower {
     }
   }
 
+  /** A narrow leaf or a cane: a strip from `p` along `d`, bending down by `droop` of its length, widest near its foot. */
+  blade(p: Vec, d: Vec, long: number, wide: number, droop: number, c: RGB, sway: number) {
+    const side = across(d).applyAxisAngle(d, this.between(0, 6.28)), n = d.clone().cross(side).normalize().add(new V(0, 0.6, 0)).normalize(), parts = this.near ? 3 : 2;
+    let was: [number, number] | null = null;
+    for (let i = 0; i <= parts; i++) {
+      const t = i / parts, q = p.clone().addScaledVector(d, long * t).add(new V(0, -droop * long * t * t, 0)), w = (wide / 2) * (i === parts ? 0.12 : 1 - 0.35 * t), shade = c.map((x) => x * (0.82 + 0.25 * t)) as RGB, open = 0.55 + 0.45 * Math.min(1, q.y / 1.6);
+      const now: [number, number] = [this.vert(q.clone().addScaledVector(side, -w), n, 0, 0, shade, 0, open, sway * Math.min(1, q.y / 2)), this.vert(q.clone().addScaledVector(side, w), n, 0, 0, shade, 0, open, sway * Math.min(1, q.y / 2))];
+      if (was) this.idx.push(was[0], was[1], now[1], was[0], now[1], now[0]);
+      was = now;
+    }
+  }
+
   /** The leaves set out, and the dark mass inside them: from afar a crown of cut-out cards alone is mostly holes. The
    * leaves' directions are the crown's own there, so that it is lit as one round thing. */
   done(core: number): Plant {
+    if (!this.cards.length) return this.made(0);
     core *= this.detail === 'near' ? 0.66 : this.detail === 'mid' ? 0.74 : 0.95;
     const { leaf, cut } = LOOKS[this.kind], q = (f: (c: Vec) => number, t: number) => { const s = this.cards.map((c) => f(c.c)).sort((a, b) => a - b); return s[Math.floor(t * (s.length - 1))]; };
     const lo = new V(q((c) => c.x, 0.04), q((c) => c.y, 0.04), q((c) => c.z, 0.04)), hi = new V(q((c) => c.x, 0.96), q((c) => c.y, 0.96), q((c) => c.z, 0.96));
@@ -151,6 +165,11 @@ class Grower {
       }
     }
     ball.dispose();
+    return this.made(tall);
+  }
+
+  /** The plant as it is: `tall`, how high it stands at least. */
+  private made(tall: number): Plant {
     const g = new THREE.BufferGeometry(), n = this.pos.length / 3;
     g.setAttribute('position', new THREE.BufferAttribute(new Float32Array(this.pos), 3));
     // The rest in one block, four bytes each: the direction, the colour with what it is, the way open and the sway.
@@ -202,6 +221,21 @@ export function grow(kind: Kind, detail: Detail, seed = 7): Plant {
       g.card(new V(top.x + Math.cos(a) * r, y, top.z + Math.sin(a) * r), 0.9 * g.between(0.7, 1.2), new V(g.between(-0.5, 0.5), 1, g.between(-0.5, 0.5)).normalize());
     }
     return g.done(0.8);
+  }
+  if (kind === 'reed') {
+    // Reeds, a stand of them some 1.6 m across: canes, their long leaves, a plume on top (Phase 4: the marshes).
+    const [lo, hi] = LOOKS.reed.leaf, thick = g.near ? 1 : 2, tone = (k: number, up = 1) => lo.map((x, i) => (x + (hi[i] - x) * k) * 1.7 * up) as RGB;
+    for (let i = 0; i < (g.near ? 44 : 20); i++) {
+      const a = g.between(0, 6.28), r = 0.85 * Math.sqrt(g.r()), H = g.between(1.5, 2.6), foot = new V(Math.cos(a) * r, 0, Math.sin(a) * r), d = new V(Math.cos(a) * 0.1 * r + g.between(-0.08, 0.08), 1, Math.sin(a) * 0.1 * r + g.between(-0.08, 0.08)).normalize(), dry = g.r();
+      g.blade(foot, d, H, 0.018 * thick, 0, tone(0.4 + 0.6 * dry), 0.7);
+      for (let k = 0; k < (g.near ? 6 : 4); k++) {
+        const t = 0.18 + 0.72 * ((k + g.r()) / 6), f = g.between(0, 6.28);
+        g.blade(foot.clone().addScaledVector(d, H * t), new V(Math.cos(f) * 0.62, 1, Math.sin(f) * 0.62).normalize(), g.between(0.45, 0.8), 0.034 * thick, g.between(0.15, 0.5), tone(g.r() * 0.6 + 0.4 * dry), 0.9);
+      }
+      // The plume, brown and a little to one side.
+      if (g.r() < 0.6) for (let k = 0; k < 3; k++) g.blade(foot.clone().addScaledVector(d, H * 0.97), new V(d.x * 3 + g.between(-0.12, 0.2), 1, d.z * 3 + g.between(-0.12, 0.2)).normalize(), g.between(0.24, 0.36), 0.05 * thick, 0.25, [0.5, 0.42, 0.31], 1);
+    }
+    return g.done(0);
   }
   // The shrubs: box, clipped round; myrtle, looser; oleander, taller, in flower here and there.
   const R = kind === 'box' ? 0.55 : 0.62, tall = kind === 'oleander' ? 1.7 : kind === 'myrtle' ? 1.25 : 1.05;

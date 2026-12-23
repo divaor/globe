@@ -30,6 +30,10 @@ export function wearThen(r: Rand, kind: string): Look {
   return { cloth: lin(cloth), cloth2: lin(cloth2), skin: lin(skin), hair: lin(old || (kind === 'toga' && r() < 0.5) ? pick(r, GREY) : weighted(r, HAIRS)), trim: lin(trim), leather: lin(pick(r, LEATHER)),
     stripes: kind === 'toga' || (kind === 'citizen' && r() < 0.6) || (kind === 'boy' && r() < 0.4) || ((kind === 'worker' || old) && r() < 0.2) };
 }
+/** One of the four to follow (lives.ts): always in the same clothes. */
+export function wearLife(r: Rand, kind: string, wear: { cloth: RGB; cloth2?: RGB; stripes?: boolean }): Look {
+  return { ...wearThen(r, kind), cloth: lin(wear.cloth), ...(wear.cloth2 ? { cloth2: lin(wear.cloth2), trim: lin(wear.cloth2) } : {}), stripes: wear.stripes ?? false };
+}
 const SHIRT: RGB[] = [[0.93, 0.93, 0.92], [0.66, 0.24, 0.22], [0.27, 0.39, 0.58], [0.84, 0.72, 0.38], [0.3, 0.5, 0.36], [0.85, 0.58, 0.62], [0.16, 0.17, 0.2], [0.58, 0.72, 0.84], [0.84, 0.5, 0.28]];
 const LEGS: RGB[] = [[0.24, 0.31, 0.45], [0.7, 0.62, 0.48], [0.17, 0.17, 0.19], [0.32, 0.39, 0.53], [0.5, 0.47, 0.42]];
 const STRAW: RGB = [0.86, 0.76, 0.55];

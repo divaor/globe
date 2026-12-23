@@ -23,8 +23,8 @@ the app before Phase 3.
 | Look 2. Real materials | Scanned CC0 textures, weathering and wear, the ruins too | On the website (PR #137) | After v0.87.0, no version yet |
 | Look 3. Light and air | Sky light and bounced light, clouds, haze, sunbeams, an eye that adapts indoors | On the website (PR #138); 60 fps on Diego's phone | After v0.87.0, no version yet |
 | Look 4. Trees and the far town | The grown trees near and far, the fields and Vesuvius, small things left out from the air | On the website (PR #139); 55 to 60 fps on Diego's phone, 24 to 44 in the forum | After v0.87.0, no version yet |
-| 3. People and their day | Better-looking people (now MakeHuman's CC0 bodies) with daily plans, animals, carts, sound, follow a person | In four steps; the people (PR #140) and their day (PR #142) are on the website, the animals and carts are built | After v0.87.0, no version yet |
-| 4. Countryside and farming | Vineyards, olive groves, gardens, farm villas, the river port, the farming year | Planned | |
+| 3. People and their day | Better-looking people (now MakeHuman's CC0 bodies) with daily plans, animals, carts, sound, follow a person | In four steps, all on the website: the people (PR #140), their day (PR #142), the animals and carts (PR #143), following someone and the sound (PR #146) | After v0.87.0, no version yet |
+| 4. Countryside and farming | Vineyards, olive groves, gardens, farm villas, the river port, the farming year | In four steps; the first (the shore, the river and the harbour) is built | |
 | 5. Tours and finishing | Guided tours, quizzes, How sure polished, the eruption question | Planned | |
 | 6. The second city | The same tools for a new city and a new style of building | Planned | |
 
@@ -633,8 +633,8 @@ before.
 
 **Diego's feedback.** "Phase 1 feels very smooth."
 
-**Carried over.** The old coastline is still the hand-drawn sketch from Phase 0, enough to see where one is but not
-to measure. It belongs with the countryside in Phase 4.
+**Carried over.** The old coastline was still the hand-drawn sketch from Phase 0, enough to see where one is but not
+to measure. Phase 4, step 1 replaced it.
 
 ## Phase 2: Street level (v0.84.0, v0.85.0)
 
@@ -710,8 +710,8 @@ the House of the Faun, see the Stabian pool) are open on the tracker.
 |---|---|---|
 | 1. The people | MakeHuman's CC0 bodies in clothes that hang like cloth, walking, standing, talking and working like people | On the website (PR #140) |
 | 2. Their day | Where each one goes by the hour; shops that open and close; empty streets at night; children at play | On the website (PR #142) |
-| 3. Animals and carts | Donkeys at the mills, mules, dogs; carts in the ruts | Built |
-| 4. Sound, and following someone | The street, the market, the fountains; a day with a baker, a fuller, a girl fetching water, a candidate | Planned; needs Diego's answers to questions 2 to 4 below |
+| 3. Animals and carts | Donkeys at the mills, mules, dogs; carts in the ruts | On the website (PR #143) |
+| 4. Sound, and following someone | The street, the market, the fountains; a day with a baker, a fuller, a girl fetching water, a candidate | On the website (PR #146) |
 
 ### Step 1: The people (on the website since 2026-12-21)
 
@@ -837,7 +837,7 @@ only at dusk; the plan file is 100 KB larger. Not yet tried on a phone.
 lantern; about 85 corner shops' back rooms overlap a neighbour's, which shows only from inside; and the steps' leftovers of
 step 1.
 
-### Step 3: Animals and carts (built)
+### Step 3: Animals and carts (on the website since 2026-12-22)
 
 **What it brings.**
 
@@ -904,31 +904,151 @@ animals on the full tier, 325 against 319 on the light tier; the time for a fram
 **Still short:** the carts keep to the main streets and always to the same routes; nobody loads or unloads them; a yoke's
 reins are not drawn; in the bakeries too small for a beast the mill still stands unused.
 
-### Step 4 (planned)
+### Step 4: Following someone, and sound (on the website since 2026-12-22)
 
-- **Enslaved people** shown as what they were (question 4 below).
-- **Background sound:** the street, the market, the fountains.
-- **Follow someone through their day:** a baker, a fuller, an enslaved girl fetching water, a man running for office.
-- **The crowd sized to the phone**, a believable crowd near the camera rather than all 11,000 people.
-- **A carried-over fix:** about 200 house floors have thin slivers where the floor shape is split into triangles.
-  The problem predates v0.85.0.
+**What it brings.**
+
+- **Four people to follow through their day,** from a list beside Go to: Faustus, a baker who was once enslaved; Hilarus, a
+  fuller; Elpis, a girl of about twelve who is enslaved and fetches the water; and Gaius Lucilius, who is running for
+  office. The camera goes along behind them, and a panel tells what each stop is about: 35 stops in all. Arrows go to the next
+  stop, the slider works as ever, a finger turns the camera round them.
+- **Anyone can be followed.** A tap on somebody in the street opens their card: what their day is about, whether they are
+  enslaved, freed or free, what they are doing, what has been found of people like them, and a button to follow them.
+- **They carry things:** water jugs on the shoulder, set down on the fountain's rim; loaves; folded cloth. The girl sweeps the
+  hall of the House of the Tragic Poet, the fuller treads cloth in a stall, and those who work with the candidate go about with
+  him: one of them, enslaved, whispers the names.
+- **The candidate's notice** can be read on a wall between the forum and the fullery, worded as the real ones were.
+- **The House of the Tragic Poet** is in the Go to list: its guard dog stands up behind the door.
+- **The sound button,** beside the others at the top: off until it is tapped. See "Sound" below.
+
+**Enslaved people (question 4, answered).** Said plainly, and shown at their work, with no scenes of violence.
+
+- Of the 7,100 people with a day of their own about 36% are enslaved and 21% freed (`roles.ts`). Nobody counted them; guesses for
+  the town go from a fifth to over a third.
+- Nothing in how they look tells who is enslaved, because nothing did: the cards say so, with Seneca's story of the dress
+  the Senate decided against. The toga and the stola, a citizen's dress, are the exceptions.
+- The man at the mill is named as enslaved, on the mill's card and on his own.
+
+**Whom to follow (question 3, answered).** Invented but typical people, so nothing false is said of anyone real. The houses, shops
+and fountains they go to are the town's own; the panel says that the person is invented.
+
+**How it is made.**
+
+- `lives.ts` has their stops as plain data: where, when, what they do there. `day.ts` works these four out before everyone else, so
+  the places they need are free, and the children are at their game when the girl stops to watch.
+- `follow.ts` places the camera: of several places round them the one with the clearest view, nearer where a wall is in the
+  way, and high enough for them to stand clear of the panel on a phone.
+- **Through doors:** a wall that will be in the way in 0.4 s has the camera glide round them in time; if that is too late or too
+  far round, it jumps to the clearest of 16 directions. (At first it swung through the wall, and an open door hid Elpis for
+  up to 3 s.) Of 60 passers-by followed for 26 s each, it lost sight of them for 0.2 s in all, against 14.7 s before.
+- `crowd.ts` always has a body for whoever is followed. Carts and passers-by do not make room for the camera.
+- `scripts/test/pompeii-lives.mjs` tries all of it on the real town: everyone on time, on open ground, nobody else in their
+  place, every stop with its story.
+
+**Sound (question 2, answered).** Off until its button is tapped, and only then is anything fetched: 1.9 MB.
+
+- `hear.ts` works out what can be heard from where one stands: the people about, the fountains, carts, hooves, mills, workshops and
+  games, each on the side it is on; birds by day, crickets by night, the wind higher up. `sound.ts` plays it.
+- **Eight recordings,** CC0 or in the public domain: a crowd, a fountain in Provence, children in a square in Venice, crickets
+  in Languedoc, a rebuilt Roman mill, a horse-drawn wagon, a donkey and a cock. `scripts/data/city3d/sounds.mjs` cuts them out
+  of the originals and makes them equally loud; `SOURCES.md` says who made them. They were chosen and cut by their
+  measurements and their spectrograms, then Diego listened to them (2026-12-22): all eight stay; the children, the mill and the
+  cock were made about 4 dB louder, the fountain and the crickets 4 dB softer (`gain` in `sounds.ts`).
+- **Known gaps:** hooves, hammers, sparrows, the wind, one's own steps and a dog near by are worked out but silent, for want of
+  a recording. The crowd was recorded in a hall, the mill with a phone.
+
+**What it rests on.**
+
+- The bakery dug in Regio IX in 2023: no way out from the mills but through the owner's house, and barred windows (the park's
+  own report).
+- The loaf from Herculaneum stamped by "Celer, slave of Quintus Granius Verus".
+- The painted pillar from the fullery at VI 8, 20, now in Naples (inv. 9774): treading, brushing, the screw press. That urine's part
+  has been exaggerated, and that small fulleries probably rinsed at the street fountains, is Miko Flohr's view.
+- The inscription of the Temple of Isis (CIL X 846): Numerius Popidius Celsinus, six years old, a freedman's son.
+- Matthew Notarian's study of the fountains (2023): water was carried above all by women, children and the enslaved.
+- The painted notices, some 2,500 of them, from trades such as the mule drivers and the sack carriers (CIL IV 274); elections in
+  March or April, and office from 1 July; aediles born free and at least 25.
+- Seneca, On Clemency 1.24, for the Senate and the slaves' dress.
+
+**Still short:** the baker's bread is not seen being baked; the candidate's dinner is only a talk in the hall; the fullery's blocks
+are drawn like bar counters; nobody else treads or sweeps; the men at the mills do not go home. Not yet tried on a phone.
+
+**Carried over:** the crowd sized to the phone, and about 200 house floors with thin slivers where the floor shape is split into
+triangles (from before v0.85.0). The slivers need the town's files built again, some 30 MB more in the repository, so they wait
+for the next change that does so.
 
 **Open questions.**
 
 1. **How to make the people look better:** answered, by step 1.
-2. **Sound:** where would CC0 sounds come from, how much would they add to the download, and should they be on or
-   off by default?
-3. **The people to follow:** should they be invented but typical, or tied to real people the town records, such as
-   the candidates in the painted election notices?
-4. **How to show enslaved people,** about a third of the town, truthfully and with respect.
+2. **Sound:** answered: off until tapped; eight recordings, CC0 or public domain.
+3. **The people to follow:** answered: invented but typical.
+4. **How to show enslaved people:** answered, above.
 5. **One release or two:** answered: four steps, each on the website when it is ready.
 
-## Phase 4: Countryside and farming (planned)
+## Phase 4: Countryside and farming (in four steps)
 
-**What it covers.**
+| Step | What it brings | Status |
+|---|---|---|
+| 1. The shore, the river and the harbour | The coast of AD 79 as geologists mapped it; the lagoon with its quay and ships; walking out of the gates | Built |
+| 2. The fields | Vines on their stakes, olives, orchards, grain, kitchen gardens; the vineyards and food gardens inside the walls | Planned |
+| 3. Farm villas and tombs | The Villa of the Mysteries in detail, the Villa of Diomedes, the road of tombs, a farm with its press and cellar | Planned |
+| 4. People at work, and the farming year | Dockers, boatmen and farmhands; the date slider, October by default | Planned |
 
-- **Outside the walls:** vineyards, olive and fruit trees, market gardens, the river port on the Sarno, and the
-  shore as it was in AD 79, drawn properly instead of sketched.
+**Decided** (2026-12-22): about a kilometre round the walls is drawn in detail, and the fields stay simple beyond it; the day
+stays 15 October AD 79, and the date slider comes last, because the town's light is worked out for that one day and each new
+date needs its own.
+
+### Step 1: The shore, the river and the harbour (built)
+
+**What it brings.**
+
+- **The coast of AD 79,** some 600 m from the Marina Gate, with its beach of dark sand and its dunes; the cliff under the town's
+  south and west walls; the lagoon behind the dunes; the Sarno in its old bends; marshes with reeds. Compare shows the sea
+  where there are fields and greenhouses today.
+- **The harbour,** in the lagoon: a quay of 500 m with storehouses, taverns, cranes, jars, sacks and timber; six merchant ships and
+  a seventh coming in from the sea; fishing boats on the water and on the beaches.
+- **What stood by the water:** the Temple of Neptune, the hamlet on the dunes (Pagus Maritimus), two villas, and the building with
+  the dining rooms at Moregine, whose door stands open.
+- **The sea moves:** waves, shallows with the bed showing through, surf along the open shore.
+- **Walking out of the gates.** A tap on the land or a road finds the way there on foot, out by the nearest gate and round the
+  water, the cliff and the houses, and back in again. Three places outside are in the Go to list, and a tap on the water, a
+  ship or a marsh tells what it is.
+
+**What it rests on.** Aiello and others, "Marine Environments in Front of the Ancient City of Pompeii (Southern Italy) at 79 CE",
+Land 2024, 13(8), 1198 (CC BY 4.0): 83 boreholes, and a map of the coast in AD 79 (figure 8a). Its lines were traced and laid on
+the town wall as OpenStreetMap has it; the two agree to 9 m. The heights are from its cross-sections. So nothing had to be
+downloaded, and the paper is credited on the cards, in `SOURCES.md` and in the app's credits.
+
+**How sure.** The shore, the river and the places of the temple, the hamlet, the villas and Moregine: from the paper. That the
+harbour was in this lagoon is its authors' proposal: no quay has been found, and other places by the Sarno have been put forward.
+The quay, the storehouses and the ships are imagined, after other Roman harbours, and the cards say so.
+
+**How it is made.**
+
+- `site.ts` has the traced lines and the land's shape in both times. The town is drawn level, though its streets fall by some
+  30 m from north to south; the land outside goes down 14 m from the walls to the sea, which stands for all of it. Today the
+  sea is 3 m lower still, for the land has risen.
+- `scenery.ts` draws the ground in squares of about 5 m where it turns (cliff, banks, shore), 42 m elsewhere, and the water.
+- `build-port.mjs` builds what stands outside (`port.json`, `port.bin`), each group at its own height, with the sky's light worked
+  out for every corner; `port-texts.mjs` has the cards.
+- `land.mjs` paints the beach, dunes, marshes and roads, and plants 12,000 stands of reeds, a new kind of plant (`grow.ts`).
+- `viewer.ts` works out a map of the open country the first time somebody walks there (about 0.1 s on a desktop).
+- `scripts/test/country.mjs` (in `check:data`) checks it all: the ground meets the wall, the roads are dry and no steeper than
+  14%, nothing grows in the water or in a house, the ships float, every card is there in five languages.
+
+**Measured** (desktop, WebGPU): the time for a frame is the same as before within what it varies by itself, on both tiers (light
+tier: 6 ms at the crossroads and in the forum, 8 ms from the air; 4 to 7 ms at the harbour, on the beach and in the marsh). 170,000
+to 270,000 more triangles in view, and up to 37 more drawing calls. Opening the town takes no longer. New download: 1.2 MB, after
+the town is on the screen. Not yet tried on a phone.
+
+**Still short:** nobody is there yet: no dockers, no boatmen (step 4); the carts still turn back at the gates; the fields are still
+flat colours (step 2); no recording of waves or gulls; the ships lie still; the river has no bridge; ships and houses are not
+mirrored in the water.
+
+### What the phase covers
+
+
+- **Outside the walls:** vineyards, olive and fruit trees, market gardens; the port and the shore as it was in AD 79 (step 1).
 - **Farm villas,** with the Villa of the Mysteries in detail (carried over from Phase 2).
 - **The gardens inside the walls:** garden studies (Jashemski's root casts) found that almost 10% of the town was food
   gardens and small vineyards.
@@ -938,10 +1058,10 @@ reins are not drawn; in the bakeries too small for a beast the mill still stands
 
 **Open questions.**
 
-1. **A date slider changes the reconstruction's fixed day.** The Sun, the crops and the people's day would all follow
-   it. Should the day stay in October AD 79 by default?
-2. **How far out to build,** and at what detail. Almost all of it would be marked reconstructed or imagined.
-3. **What data to use for the ancient landscape:** the old shore, the Sarno's course, and where the villas stood.
+1. **The date slider and the default day:** answered: October by default, the slider in the last step.
+2. **How far out to build:** answered: about a kilometre.
+3. **What data to use for the ancient landscape:** answered for the shore and the river (step 1). For step 3 the villas' walls
+   are on OpenStreetMap, west of what is kept in `osm-city.json`: a few small downloads, to be agreed first.
 
 ## Phase 5: Tours and finishing (planned)
 
@@ -1001,7 +1121,8 @@ reins are not drawn; in the bakeries too small for a beast the mill still stands
 
 ## Known issues
 
-- **About 200 house floors with thin slivers** where the floor shape is split into triangles. Planned for Phase 3.
+- **About 200 house floors with thin slivers** where the floor shape is split into triangles. Waits for the next change that
+  builds the town's files again.
 - **Phone speed is unmeasured** since v0.84.0 and v0.85.0 added the street level and the houses. Diego's phone checks
   for both are open.
 - **v0.87.0's facade detail and street life aren't checked on a phone in the app:** they add about 500,000 vertices to
@@ -1018,12 +1139,12 @@ reins are not drawn; in the bakeries too small for a beast the mill still stands
 | # | Question | Phase |
 |---|---|---|
 | 1 | Better people: answered, MakeHuman's CC0 bodies (Phase 3, step 1) | 3 |
-| 2 | Sound: which sources, how big, on or off by default? | 3 |
-| 3 | People to follow: invented but typical, or real people the town records? | 3 |
-| 4 | How to show enslaved people truthfully and with respect | 3 |
+| 2 | Sound: answered, eight recordings, CC0 or public domain, off until tapped (Phase 3, step 4) | 3 |
+| 3 | People to follow: answered, invented but typical (Phase 3, step 4) | 3 |
+| 4 | How to show enslaved people: answered (Phase 3, step 4) | 3 |
 | 5 | Phase 3 in one release or two? | 3 |
-| 6 | A date slider for the farming year, and the default day | 4 |
-| 7 | How far outside the walls to build, and the data for the ancient landscape | 4 |
+| 6 | A date slider for the farming year, and the default day: answered, 15 October by default, the slider as the phase's last step | 4 |
+| 7 | How far outside the walls to build, and the data for the ancient landscape: answered, about a kilometre, traced from Aiello and others 2024 | 4 |
 | 8 | Show the eruption or not (Diego's call; restrained, never the victims) | 5 |
 | 9 | Is the fade between AD 79 and today still wanted? | 5 |
 | 10 | Which second city, and the data for it | 6 |
@@ -1057,6 +1178,9 @@ reins are not drawn; in the bakeries too small for a beast the mill still stands
 | `src/city3d/people.ts`, `walkers.ts`, `wear.ts`, `folk.ts`, `folk-look.ts`, `gait.ts` | Today's visitors; what all walkers share; what everyone wears; who is drawn, near to far; how they are drawn; how they move |
 | `scripts/data/city3d/hours.mjs`, `src/city3d/shops.ts`, `night.ts` | When each shop opens and closes; the shops' boards; the stars, the Moon and the lamps |
 | `src/city3d/beast-day.ts`, `animals.ts` | The animals and carts: their trips and their day; those near you, on their way |
+| `src/city3d/lives.ts`, `life-texts.ts`, `follow.ts` | The four people to follow: their stops, their stories, the camera and the panel |
+| `src/city3d/roles.ts`, `folk-cards.ts` | Who is enslaved, freed or free; what a tap on somebody tells |
+| `src/city3d/hear.ts`, `sound.ts`, `sounds.ts` | What can be heard from where one stands, how it is played, the recordings |
 | `src/city3d/beasts.ts`, `beast-look.ts`, `beast-gait.ts`, `beast-cards.ts` | How they are drawn, how they move, what a tap on one tells |
 | `scripts/data/city3d/beasts.py`, `public/data/city3d/beasts/` | The Blender script that builds the animals, the cart and the mill, and its file |
 | `scripts/data/city3d/townsfolk.py`, `public/data/city3d/people/` | The script that dresses the people in Blender (cloth simulation) and packs them for the app, and its files |
@@ -1065,10 +1189,11 @@ reins are not drawn; in the bakeries too small for a beast the mill still stands
 | `scripts/data/city3d/walk.mjs`, `src/city3d/walkmap.ts` | Where one can walk, worked out from the meshes (after the two builds), and the app's search for the way; its file is `walk.bin` |
 | `scripts/data/city3d/light.mjs`, `src/city3d/townlight.ts` | The town's light worked out ahead of time (after the two builds), and the app's look-up of it; its files are `light.*`, `sky-*`, `sun-*` and `lamps-*` beside the meshes |
 | `src/city3d/plants.ts`, `grow.ts`, `leaves.ts` | The trees and shrubs: which version of each is drawn, how they are grown, how they are drawn |
-| `scripts/data/city3d/land.mjs`, `src/city3d/site.ts` | The fields round the town and where every plant stands (after the two builds), and the land's shape, which both the script and the app use; its files are `land-*.jpg` and `plants.bin` |
+| `scripts/data/city3d/pompeii/build-port.mjs`, `port-texts.mjs` | What stands outside the walls, and its cards (Phase 4); its files are `port.json` and `port.bin` |
+| `scripts/data/city3d/land.mjs`, `src/city3d/site.ts` | The fields round the town and where every plant stands (after the builds), and the land's shape, which both the script and the app use; its files are `land-*.jpg` and `plants.bin` |
 | `src/city3d/look.ts`, `shade.ts`, `beams.ts`, `clouds.ts` | The Sun's and the sky's light, the haze and the colours; the full tier's shadows and finish, and the choice of tier; the sunbeams; the clouds |
 | `src/city3d/materials.ts`, `scenery.ts`, `sun.ts`, `cities.ts` | Materials and colours, the land and Vesuvius, the Sun, the list of cities |
-| `scripts/test/smoke.mjs`, section 92; `scripts/test/day.mjs`, `beasts.mjs` | The browser checks of the 3D city; the checks of the people's day and of the animals', without a browser |
+| `scripts/test/smoke.mjs`, section 92; `scripts/test/day.mjs`, `beasts.mjs`, `country.mjs` | The browser checks of the 3D city; the checks of the people's day, of the animals' and of the land outside, without a browser |
 
 ## Sources
 
@@ -1087,4 +1212,12 @@ reins are not drawn; in the bakeries too small for a beast the mill still stands
 - [The site's opening hours](https://pompeiisites.org/en/visiting-info/timetables-and-tickets/)
 - [Pompeii's painted notices (World History Encyclopedia)](https://www.worldhistory.org/article/467/pompeii-graffiti-signs--electoral-notices), for the late drinkers
 - [Sir William Gell, Pompeiana (1832)](https://digi.ub.uni-heidelberg.de/diglit/gell1832bd1/0144), for the lamps found in the Forum Baths
+- [Pompeii's park on the bakery dug in 2023](https://pompeiisites.org/en/?p=50244)
+- [Miko Flohr on the fulleries of Roman Italy](https://books.openedition.org/pcjb/5127), and [the painted pillar of the fullery at VI 8, 20](https://imss.fi.it/pompei/natura/ena7.html)
+- [Matthew Notarian on Pompeii's street fountains (AJA 127, 2023)](https://www.journals.uchicago.edu/doi/10.1086/722233)
+- [Seneca, On Clemency 1.24](https://en.wikisource.org/wiki/Of_Clemency/Book_I); [the loaf stamped by Celer](https://en.wikipedia.org/wiki/Herculaneum_loaf); [the inscription of the Temple of Isis](https://pages.uoregon.edu/klio/im/re/Pompeii/pompeii.iseum.inscr)
+- [Elections in Pompeii (Naples museum)](https://artsandculture.google.com/story/elections-in-pompeii-national-archaeological-museum-of-naples/tgUBNHEcEscIJg?hl=en), [when they were held](https://www.antiquitatem.com/en/pompeii-electoral-graffiti-aedile-iivir/)
+- [Children's drawings found in 2024](https://www.smithsonianmag.com/smart-news/the-children-of-pompeii-saw-gladiators-fight-to-the-death-and-they-drew-graffiti-about-it-180984432/)
+- [Aiello and others on Pompeii's coast in AD 79 (Land 13(8), 2024)](https://doi.org/10.3390/land13081198), and [Strabo, Geography 5.4](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/5D*.html), for the harbour
+- [Moregine (pompeii.pictures)](https://pompeii.pictures/VF/Villa_050%20Scafati%20Contrada%20Murecine,%20Fondo%20Cascone%20p1.htm) and [the sanctuary at Bottaro](https://www.pompeii.pictures/Temples/SancALocCBottaro.htm)
 - [KTX-Software, Khronos's tools for KTX2 textures](https://github.com/KhronosGroup/KTX-Software)

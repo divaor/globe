@@ -3,6 +3,7 @@
 import { L } from '../app/i18n';
 import type { App } from '../app/app';
 import type { Shell } from '../ui/shell';
+import { POMPEII_LIVES, type LifePlan } from './lives';
 import type { City3DView } from './viewer';
 
 export interface City3DDef {
@@ -15,6 +16,8 @@ export interface City3DDef {
   file: string;
   /** The whole town around it, from the air (v0.83.0): data/<town>.json and .bin. */
   town?: string;
+  /** What stands outside its walls (Phase 4): data/<port>.json (cards, names, places to go to) and .bin (the meshes). */
+  port?: string;
   /** Where the model's 0, 0 is (the crossing of the two main streets). */
   lat: number; lon: number;
   /** Where a walker stands who goes to a place in the Go to list, and what they look at: plan metres, x east and y
@@ -32,6 +35,8 @@ export interface City3DDef {
   roads?: { closed: string[]; ends: Record<string, [number, number, number, number]>; quiet: string[]; country: [number, number][]; harbour: [number, number] };
   /** A cart standing unyoked before a tavern, its mules beside it: where its axle is, and which way it points. */
   tavern?: { at: [number, number]; to: [number, number] };
+  /** People whose day can be followed (lives.ts). */
+  lives?: LifePlan[];
   /** The day the Sun is worked out for: year (AD), month, day of the proleptic Gregorian calendar. */
   day: [number, number, number];
   /** That day in words. */
@@ -43,9 +48,10 @@ export interface City3DDef {
 export const CITIES_3D: City3DDef[] = [{
   id: 'pompeii',
   name: () => L('Pompeii', 'Pompeya'),
-  area: () => L('The whole town inside its walls, and the crossroads of Via dell’Abbondanza and Via Stabiana in detail', 'Toda la ciudad dentro de sus murallas, y el cruce de la Via dell’Abbondanza y la Via Stabiana en detalle'),
+  area: () => L('The whole town, and its harbour, river and shore outside the walls', 'Toda la ciudad y, fuera de las murallas, su puerto, su río y su costa'),
   file: 'city3d/pompeii/crossroads',
   town: 'city3d/pompeii/city',
+  port: 'city3d/pompeii/port',
   lat: 40.7499502, lon: 14.4880982,
   // A day in mid-October AD 79 (17 October in the Romans' own calendar): a charcoal note found in 2018 suggests the
   // eruption came a week later, in the autumn, not in August.
@@ -68,6 +74,7 @@ export const CITIES_3D: City3DDef[] = [{
   },
   // By the tavern on Via di Mercurio whose painting shows wine being brought by cart, the mules resting unyoked.
   tavern: { at: [-371.9, 175.8], to: [-374.1, 180.3] },
+  lives: POMPEII_LIVES,
   stands: {
     crossroads: { at: [2.5, -6], look: [-6, 15] }, // up Via Stabiana, to Vesuvius
     ow395802069: { at: [-268, -82], look: [-303, 0] }, // the forum, before the Temple of Jupiter
@@ -82,6 +89,7 @@ export const CITIES_3D: City3DDef[] = [{
     ow240573967: { at: [-99, 34.5], look: [-107, 41] }, // the Lupanar, on the left at its corner
     ow240715554: { at: [-289.5, 119.2], look: [-297, 132] }, // the atrium of the House of the Faun
     or3247807: { at: [-288, 241.5], look: [-302.8, 231] }, // the atrium of the House of the Vettii
+    or4192268: { at: [-371, 82.8], look: [-364, 85.9] }, // the House of the Tragic Poet, before its door: the dog inside it
     or14481353: { at: [168.5, -14.4], look: [154, -27] }, // the atrium of the House of Menander
   },
 }];

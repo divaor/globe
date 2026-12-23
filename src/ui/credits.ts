@@ -17,7 +17,7 @@ const GROUPS: Record<string, () => string> = {
   space: () => L('Space and the sky', 'El espacio y el cielo'),
   history: () => L('History', 'Historia'),
   words: () => L('Names, languages and people', 'Nombres, idiomas y población'),
-  pictures: () => L('Pictures', 'Imágenes'),
+  pictures: () => L('Pictures and sounds', 'Imágenes y sonidos'),
   live: () => L('Read live while you use it', 'Se consulta en vivo mientras la usas'),
   code: () => L('The code and fonts it is built with', 'El código y las tipografías con que está hecha'),
 };

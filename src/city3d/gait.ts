@@ -27,6 +27,10 @@ export const CLIPS = {
   ball: { rows: 48, seconds: 4.8 },
   push: { rows: 32, seconds: 1 },
   drive: { rows: 16, seconds: 6 },
+  carry: { rows: 32, seconds: 1 },
+  hold: { rows: 32, seconds: 1 },
+  tread: { rows: 32, seconds: 1.5 },
+  sweep: { rows: 32, seconds: 1.9 },
 } as const;
 export type Clip = keyof typeof CLIPS;
 const NAMES = Object.keys(CLIPS) as Clip[];
@@ -143,6 +147,43 @@ const POSES: Record<Clip, (p: number, m: Manner) => Moment> = {
     const o = walk(p, { ...m, stride: 0.72, stoop: 22 }), s = Math.sin(p * TAU);
     for (const [a, sx] of [['l', 1], ['r', -1]] as const) { o.free[`upperarm_${a}`] = q(47 + sx * 2 * s, 0, 3 * sx); o.turn[`lowerarm_${a}`] = q(34 - sx * 3 * s, -16 * sx, 0); o.turn[`hand_${a}`] = q(-28); }
     o.turn.head = q(9 + 2 * Math.sin(p * TAU * 2));
+    return o;
+  },
+  // A jug on the right shoulder, the hand up to steady it, the other arm out a little for balance.
+  carry: (p, m) => {
+    const o = walk(p, { ...m, stride: m.stride * 0.95, arms: m.arms * 0.6 }), s = Math.sin(p * TAU);
+    o.free.upperarm_r = q(118 + 1.5 * s, 0, -24); o.turn.lowerarm_r = q(112, 20, 0); o.turn.hand_r = q(-18);
+    o.free.upperarm_l = q(2 + 7 * s * m.arms, 0, 13); o.turn.lowerarm_l = q(16, 0, 0);
+    o.turn.spine_02 = q(-m.stoop * 0.4, 0, 2.5); o.turn.spine_03 = q(-m.stoop * 0.4, 0, 2.5);
+    o.turn.head = q(1 + m.stoop * 0.5, 7, -3);
+    return o;
+  },
+  // Something in both arms, before the belt: a loaf, folded cloth.
+  hold: (p, m) => {
+    const o = walk(p, { ...m, stride: m.stride * 0.95, arms: 0 }), s = Math.sin(p * TAU);
+    for (const [a, sx] of [['l', 1], ['r', -1]] as const) { o.free[`upperarm_${a}`] = q(9 + s, 0, 3 * sx); o.turn[`lowerarm_${a}`] = q(80, -34 * sx, 0); o.turn[`hand_${a}`] = q(4, -12 * sx, 0); }
+    return o;
+  },
+  // Sweeping: both hands on the broom before them, the trunk turning with it (crowd.ts holds the broom to match).
+  sweep: (p, m) => {
+    const o = standing(p, m, 1, 0.6), s = Math.sin(p * TAU);
+    o.turn.spine_01 = q(-9, 6 * s); o.turn.spine_02 = q(-9, 9 * s); o.turn.spine_03 = q(-6, 7 * s);
+    o.turn.head = q(-6, -8 * s, 0);
+    o.free.upperarm_r = q(30 + 5 * s, 0, 14); o.turn.lowerarm_r = q(66, 30, 0); o.turn.hand_r = q(8);
+    o.free.upperarm_l = q(24 - 6 * s, 0, 6 - 8 * s); o.turn.lowerarm_l = q(26, -26, 0); o.turn.hand_l = q(6);
+    return o;
+  },
+  // Treading cloth in a tub: from one foot to the other, the knees up in turn, a hand on each of the stall's low walls.
+  tread: (p, m) => {
+    const o = standing(p, m, 1, 0), w = p * TAU, s = Math.sin(w);
+    for (const [a, sx] of [['l', 1], ['r', -1]] as const) {
+      const up = Math.max(0, sx * s) ** 0.8;
+      o.free[`thigh_${a}`] = q(4 + 40 * up, 0, sx * 4); o.turn[`calf_${a}`] = q(-6 - 62 * up); o.turn[`foot_${a}`] = q(3 - 10 * up, sx * 6); o.turn[`ball_${a}`] = q(0);
+      o.free[`upperarm_${a}`] = q(10 + 3 * s * sx, 0, sx * 25); o.turn[`lowerarm_${a}`] = q(22, 0, sx * 3); o.turn[`hand_${a}`] = q(-34);
+    }
+    o.turn.pelvis = q(1, 5 * s, -4 * s); o.turn.spine_01 = q(-7, -2 * s, 2 * s); o.turn.spine_02 = q(-6, -4 * s, 2 * s); o.turn.spine_03 = q(-4, -3 * s, 1.5 * s);
+    o.turn.head = q(-7 + 3 * Math.sin(w * 2), 0, 0);
+    o.aside = -0.03 * s;
     return o;
   },
   // On the front board of a cart, the reins in both hands.
