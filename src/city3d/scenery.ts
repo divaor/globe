@@ -12,6 +12,8 @@ import type { Clouds } from './clouds';
 import { DOME, SKY, type PhotoLight } from './look';
 import { LAYERS, RANGE, type Scans } from './scans';
 import { SEA, inRing, pompeii, type Epoch, type P2 } from './site';
+import { PX, REACH } from './fields';
+import { rowsOnGround } from './strips';
 
 const THEN = 1, NOW = 2;
 const lin = (c: number) => Math.pow(c, 2.2);
@@ -22,8 +24,6 @@ const LABELS = {
   now: () => [{ text: L('Vesuvius', 'Vesubio'), at: new THREE.Vector3(-5220, 1330, -7930) }, { text: 'Monte Somma', at: new THREE.Vector3(-4300, 1180, -10400) }],
 };
 
-/** Half the side of the fields' map (m): scripts/data/city3d/land.mjs draws them. */
-const REACH = 2400;
 /** The land's grid lines along an axis, from `from` to `to`: close together round the town, less so over the plain the map
  * of the fields covers, and again on the side where Vesuvius stands (`peak`: from and to), coarse beyond. */
 function lines(from: number, to: number, peak: P2) {
@@ -44,8 +44,8 @@ export interface Land {
   mesh: THREE.Mesh;
   /** The land's height at a place, as it is drawn (under water, the bed's), and the sea's. */
   at(x: number, z: number): number; sea: number;
-  /** Lays the map of the fields on it. */
-  fields(map: THREE.Texture): void;
+  /** Lays the map of the fields on it (land.mjs draws it); and the map of what is grown in them, whose rows then show. */
+  fields(map: THREE.Texture): void; rows(crops: Uint8Array): void;
   /** Whether a place is inside the town wall, where the town's own floors lie on it; whether it is out in the open sea. */
   town(x: number, z: number): boolean; open(x: number, z: number): boolean;
 }
@@ -116,10 +116,14 @@ function terrain(epoch: Epoch, half: number, ring: P2[] | undefined, clouds: Clo
   const rock = scans.colour.sample(face.div(4.6)).depth(int(rockAt)).rgb.mul(RANGE).mul(mix(vec3(0.045, 0.042, 0.042), vec3(0.135, 0.118, 0.1), bands));
   const base = mix(mix(hills, mix(beyond, inside, own), there.mul(max(own, flat))), rock, steep);
   // Close by, earth and grass (the scans), so that a field isn't a flat colour to whoever stands in it.
+  // The rows of the vines and the beds, and the furrows (AD 79 only).
+  const crops = epoch === 'then' ? texture(none()) : null, rows = crops && rowsOnGround(base, crops, shaken.div(2 * REACH).add(0.5), xz, distance(cameraPosition, positionWorld));
+  const tilled = rows ? mix(base, rows.colour, own) : base;
+  if (rows) mat.normalNode = transformNormalToView(normalWorldGeometry.add(rows.tilt.mul(own)).normalize());
   const grain = (name: string) => { const i = LAYERS.findIndex((l) => l.name === name), [w, h] = LAYERS[i].size; return scans.colour.sample(xz.div(vec2(w * 1.7, h * 1.7))).depth(int(i)).rgb.mul(RANGE); };
-  const green = smoothstep(0.98, 1.2, base.g.div(max(base.r, 0.001)));
+  const green = smoothstep(0.98, 1.2, base.g.div(max(base.r, 0.001))).mul(rows ? rows.bare.mul(own).oneMinus() : 1);
   // The clouds' shadows cross the land (the town is kept clear of them, so its materials do without).
-  mat.colorNode = base.mul(mix(vec3(1), mix(grain('earth'), grain('grass'), green), close)).mul(clouds.shadow(positionWorld));
+  mat.colorNode = tilled.mul(mix(vec3(1), mix(grain('earth'), grain('grass'), green), close)).mul(clouds.shadow(positionWorld));
   const m = new THREE.Mesh(g, mat);
   m.receiveShadow = true;
   m.layers.set(epoch === 'then' ? THEN : NOW);
@@ -143,10 +147,20 @@ function terrain(epoch: Epoch, half: number, ring: P2[] | undefined, clouds: Clo
       return u + v <= 1 ? y00 + u * (y10 - y00) + v * (y01 - y00) : y11 + (1 - u) * (y01 - y11) + (1 - v) * (y10 - y11);
     },
     fields(t) { const was = map.value; map.value = t; there.value = 1; was.dispose(); },
+    rows(bytes) {
+      if (!crops) return;
+      const t = new THREE.DataTexture(bytes, PX, PX, THREE.RedFormat, THREE.UnsignedByteType), was = crops.value;
+      t.needsUpdate = true;
+      crops.value = t;
+      was.dispose();
+    },
   };
 }
 /** What stands for the fields' map until it is here. */
 const blank = () => { const t = new THREE.DataTexture(new Uint8Array([128, 128, 128, 255]), 1, 1); t.colorSpace = THREE.SRGBColorSpace; t.needsUpdate = true; return t; };
+
+/** And for the map of the crops. */
+const none = () => { const t = new THREE.DataTexture(new Uint8Array(1), 1, 1, THREE.RedFormat, THREE.UnsignedByteType); t.needsUpdate = true; return t; };
 
 /** One of the fields' maps (`url`): north up, so its first row is the north. */
 export async function fieldsMap(url: string): Promise<THREE.Texture> {

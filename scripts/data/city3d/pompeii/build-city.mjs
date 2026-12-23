@@ -21,6 +21,7 @@ import { union, diff, inter, square, bufferLine, grow, mpArea, ringArea, inMP, i
 import { MILL, Meshes, wall, roof, roofField, floor, rim, box, lathe, quad, tri, pack } from '../mesh.mjs';
 import { frontFrame, fillOpenings, eaves, balcony as drawBalcony, notice } from '../facade.mjs';
 import { hoursOf } from '../hours.mjs';
+import { PLOTS, coreCrop, KINDS as FARMED, CORE_NOTE, FIELD_NOTE } from './plots.mjs';
 
 const SRC = 'scripts/data/city3d/pompeii';
 const OUT = 'public/data/city3d/pompeii';
@@ -69,6 +70,9 @@ for (let j = 0; j < GH; j++) for (let i = 0; i < GW; i++) {
   const p = [gx0 + (i + 0.5) * G, gy0 + (j + 0.5) * G];
   if (wallIdx.near(p, 12) || inMP(p, knownMP) || inMP(p, opensMP)) dug[j * GW + i] = 1;
 }
+// (The plots replanted with vines today are dug out too, though no wall runs there: `vines`. The streets, the blocks and the
+// houses are laid out without them, so that they stay as they are.)
+const VINES = union(...D.green.filter((g) => g.kind === 'vineyard').map((g) => [[close(g.poly)]]));
 const isDug = (p) => { const i = Math.floor((p[0] - gx0) / G), j = Math.floor((p[1] - gy0) / G); return i >= 0 && j >= 0 && i < GW && j < GH && dug[j * GW + i] === 1; };
 
 // ---- The street grid carried on under the buried parts ------------------------------------------------------------------
@@ -223,8 +227,7 @@ const simplifyLine = (l, tol) => {
   far(0, l.length - 1);
   return l.filter((_, i) => keep[i]);
 };
-let DUG;
-{
+const dugShape = (dug) => {
   const rects = [];
   for (let j = 0; j < GH; j++) {
     let i = 0;
@@ -236,17 +239,19 @@ let DUG;
     }
   }
   const u = union(...rects);
-  DUG = inter(union(...u.map((poly) => [poly.map((r) => { const q = simplify(r, 3.5); return q.length >= 4 ? q : r; })]).filter((p) => mpArea(p) > 200)), INSIDE);
-  DUG = union(DUG, CROSS);
-}
+  return union(inter(union(...u.map((poly) => [poly.map((r) => { const q = simplify(r, 3.5); return q.length >= 4 ? q : r; })]).filter((p) => mpArea(p) > 200)), INSIDE), CROSS);
+};
+const DUG0 = dugShape(dug), DUG = union(DUG0, inter(grow(VINES, 2.5), INSIDE));
 const BURIED = diff(INSIDE, DUG);
 const dugAt = (p) => inMP(p, DUG);
 
 // ---- Tiles -------------------------------------------------------------------------------------------------------------
 const GRID = { x0: -600, y0: -240, w: 320, h: 240 };
-const M = new Meshes(GRID);
+const TOWN_M = new Meshes(GRID), SCRAP = new Meshes(GRID);
+let M = TOWN_M;
 // The insides of the houses to walk into (v0.85.0): a file of their own, loaded after the town is on the screen.
-const MI = new Meshes(GRID);
+const TOWN_IN = new Meshes(GRID);
+let MI = TOWN_IN;
 const TILES = [];
 for (let j = 0; j < 3; j++) for (let i = 0; i < 4; i++) { const x0 = GRID.x0 + i * GRID.w, y0 = GRID.y0 + j * GRID.h; TILES.push({ c: [x0 + GRID.w / 2, y0 + GRID.h / 2], box: [[[x0, y0], [x0 + GRID.w, y0], [x0 + GRID.w, y0 + GRID.h], [x0, y0 + GRID.h], [x0, y0]]] }); }
 /** A big shape cut by the tiles, each piece made in its own tile. */
@@ -405,7 +410,7 @@ for (const lot of lots) {
   const t = (lot.at[0] - fr.a[0]) * fr.d[0] + (lot.at[1] - fr.a[1]) * fr.d[1];
   lot.o = [fr.a[0] + fr.d[0] * t, fr.a[1] + fr.d[1] * t];
   lot.f = fr.n; lot.l = fr.d;
-  lot.dug = dugAt(lot.at);
+  lot.dug = inMP(lot.at, DUG0);
   const main = streets.some((st) => st.cls === 'main' && st.pts.some((p, i) => i && segDist(lot.o, st.pts[i - 1], p).d < st.f + 2));
   const kind = lot.place?.kind;
   lot.eave = kind === 'shop' || kind === 'bar' ? (main && rand() < 0.6 ? EAVE2 : EAVE1) : rand() < (main ? 0.55 : 0.25) ? EAVE2 : EAVE1;
@@ -436,6 +441,37 @@ for (const lot of lots) {
   const fr = best.fr, t = (lot.at[0] - fr.a[0]) * fr.d[0] + (lot.at[1] - fr.a[1]) * fr.d[1];
   lot.fr = fr; lot.o = [fr.a[0] + fr.d[0] * t, fr.a[1] + fr.d[1] * t]; lot.f = fr.n; lot.l = fr.d;
 }
+// ---- The ground farmed inside the walls (Phase 4, step 2; plots.mjs) ----------------------------------------------------
+// The vineyards, orchards and gardens the excavators found take the place of the houses imagined there. Those houses are
+// gone, but still drawn, to nowhere (SCRAP), so that chance falls for all the others as it did before.
+const plots = [];
+/** A round building's outline, `d` metres further out. */
+const around = (ring, d) => { const h = simplify(close(hull(ring)), 1), c = centroid(h); return h.slice(0, -1).map((p) => { const L = Math.hypot(p[0] - c[0], p[1] - c[1]); return [p[0] + ((p[0] - c[0]) / L) * d, p[1] + ((p[1] - c[1]) / L) * d]; }); };
+for (const def of PLOTS) {
+  const own = def.vines ? inter(grow(def.vines.map((at) => D.green.find((g) => g.kind === 'vineyard' && inRing(at, close(g.poly)))).map((g) => [close(g.poly)]), def.grow ?? 2), INSIDE)
+    : def.open ? def.open.flatMap((at) => D.opens.filter((o) => inRing(at, close(o.poly)))).map((o) => [close(o.poly)])
+    : inter([[close(def.round ? around(landmarks.find((l) => l.kind === def.round[0]).mp[0][0], def.round[1]) : def.ring)]], INSIDE);
+  // (An OpenStreetMap garden is there already: only what grows in it is new.)
+  if (def.open && !def.clear) { plots.push({ def, mp: own, gone: [], old: true }); continue; }
+  let zone = diff(own, union(facadeBuf, landmarkMP, ...plots.map((p) => p.mp)));
+  const gone = [];
+  for (const lot of lots) {
+    if (lot.gone) continue;
+    const s = mpArea(inter(lot.mp, zone));
+    if (s < 1) continue;
+    if (!lot.place && s > (def.clear ?? def.take ?? 0.35) * lot.area) { lot.gone = true; gone.push(lot); }
+  }
+  const kept = lots.filter((l) => !l.gone && overlaps(bboxOf(l.mp), bboxOf([...zone, ...gone.flatMap((g) => g.mp)])));
+  zone = diff(inter(union(zone, ...gone.map((l) => l.mp)), union(...blocks.map((b) => b.mp))), union(...kept.map((l) => l.mp), ...plots.map((p) => p.mp))).filter((p) => mpArea([p]) > 12);
+  plots.push({ def, mp: zone, gone });
+}
+for (const c of cores) {
+  c.all = c.mp;
+  c.mp = diff(c.mp, union(...plots.filter((p) => !p.old).map((p) => p.mp))).filter((p) => mpArea([p]) > 12);
+  // (Beside a garden with a card of its own nothing is made up.)
+  c.crop = plots.some((p) => p.old && mpArea(inter(c.mp, p.mp)) > 20) ? null : coreCrop(c.all);
+}
+console.log(`plots ${plots.map((p) => `${p.def.id} ${Math.round(mpArea(p.mp))} m² (${p.gone.length} houses out)`).join(', ')}`);
 // ---- Courtyards: an atrium open to the sky, a garden behind in the deeper plots ------------------------------------------
 const rect = (o, f, l, d0, d1, l0, l1) => [[[0, 0], [1, 0], [1, 1], [0, 1], [0, 0]].map(([a, b]) => { const d = d0 + (d1 - d0) * b, q = l0 + (l1 - l0) * a; return [o[0] + f[0] * d + l[0] * q, o[1] + f[1] * d + l[1] * q]; })];
 const gardenOpens = union(...D.opens.filter((o) => o.kind === 'garden' || o.kind === 'grass').map((o) => [[close(o.poly)]]));
@@ -525,7 +561,8 @@ perTile(diff(diff(INSIDE, facadeBuf), union(...blocks.map((b) => b.mp))).filter(
 // ---- Meshes: the houses and shops in AD 79 ------------------------------------------------------------------------------
 const lotIdx = new Map(); // a 20 m grid of plots, to find the neighbour across an edge
 for (const [k, lot] of lots.entries()) { const [x0, y0, x1, y1] = bboxOf(lot.mp); for (let gy = Math.floor(y0 / 20); gy <= Math.floor(y1 / 20); gy++) for (let gx = Math.floor(x0 / 20); gx <= Math.floor(x1 / 20); gx++) { const key = `${gx},${gy}`; if (!lotIdx.has(key)) lotIdx.set(key, []); lotIdx.get(key).push(k); } }
-const lotAt = (p) => { for (const k of lotIdx.get(`${Math.floor(p[0] / 20)},${Math.floor(p[1] / 20)}`) ?? []) if (inMP(p, lots[k].mp)) return lots[k]; return null; };
+let withGone = true;
+const lotAt = (p) => { for (const k of lotIdx.get(`${Math.floor(p[0] / 20)},${Math.floor(p[1] / 20)}`) ?? []) if ((withGone || !lots[k].gone) && inMP(p, lots[k].mp)) return lots[k]; return null; };
 const blockEdgeIdx = new SegIndex(edges(blocks.flatMap((b) => b.mp)), 8);
 const onBlockEdge = (p) => { const n = blockEdgeIdx.near(p, 0.3); return !!n; };
 let straightened = 0;
@@ -1078,6 +1115,8 @@ const cell2 = (p) => `${Math.floor(p[0])},${Math.floor(p[1])}`;
 const nearCells = (map, p) => { const o = []; for (let i = -1; i <= 1; i++) for (let j = -1; j <= 1; j++) { const l = map.get(`${Math.floor(p[0]) + i},${Math.floor(p[1]) + j}`); if (l) o.push(...l); } return o; };
 for (const lot of lots) {
   const ws = [];
+  // (A house beside a plot has nobody there any more; the ones that are gone still have all their neighbours.)
+  withGone = !!lot.gone;
   for (const ring of lot.mp[0]) {
     for (let i = 1; i < ring.length; i++) {
       const a = ring[i - 1], b = ring[i], L = Math.hypot(b[0] - a[0], b[1] - a[1]);
@@ -1124,7 +1163,13 @@ const freeCorner = (lot) => (v, n, n2) => {
   for (const [p, q] of [[n, n2], [n2, n]]) { const o = lotAt([v[0] + p[0] * 0.3 - q[0] * 0.3, v[1] + p[1] * 0.3 - q[1] * 0.3]); if (o && o !== lot) return false; }
   return true;
 };
+const LISTS = [shopsOut, doorsOut, millsOut, ringsOut, roomsSoFar, shrinesOut, openWalls];
+let upTo = null;
+const onlyKept = () => { if (upTo) LISTS.forEach((l, i) => { l.length = upTo[i]; }); upTo = null; M = TOWN_M; MI = TOWN_IN; };
 for (const lot of lots) {
+  onlyKept();
+  withGone = !!lot.gone;
+  if (lot.gone) { upTo = LISTS.map((l) => l.length); M = SCRAP; MI = SCRAP; }
   M.at(...lot.at);
   const e = [lot.seed, 2, lot.cert, lot.eave > 6 ? 1 : 0];
   const courtsMP = lot.courts.length ? union(...lot.courts.map((c) => c.mp)) : [];
@@ -1207,6 +1252,8 @@ for (const lot of lots) {
     for (const p of c.cols) lathe(M, 'column', 'then', p, FLOOR, colProfile(lot.eave - FLOOR - 0.05), 6, [lot.seed, 2, lot.cert, 0]);
   }
 }
+onlyKept();
+withGone = false;
 // The slots left where two plots don't quite touch (their outlines are a few centimetres apart, up to 50): a strip of
 // wall from the end of an outside wall to the nearest wall, seen from both sides (v0.87.1).
 for (const w of openWalls) for (const p of w.ends) {
@@ -1320,20 +1367,113 @@ function tree(p, h0, layer, cert, kind = rand() < 0.3 ? 'cypress' : 'round') {
 // What is left of the blocks between the plots, the gardens and the landmarks (strips before set-back fronts): paved
 // like the pavements, so the ground below never shows (v0.84.0).
 {
-  const filled = union(...lots.map((l) => l.mp), ...cores.map((c) => c.mp), landmarkMP);
+  const filled = union(...lots.filter((l) => !l.gone).map((l) => l.mp), ...cores.map((c) => c.mp), ...plots.map((p) => p.mp), landmarkMP);
   const left = diff(union(...blocks.map((b) => b.mp)), filled).filter((p) => mpArea([p]) > 0.05);
   perTile(left, (part) => floor(M, part, FLOOR, 'sidewalk', 'then', [0, 2, SURE.imagined, 0]));
   console.log(`block strips paved ${Math.round(mpArea(left))} m²`);
 }
 for (const c of cores) {
-  const dugC = dugAt(centroid(c.mp[0][0]));
-  perTile(c.mp, (part) => floor(M, part, FLOOR, 'garden', dugC ? 'both' : 'then', [0, 2, dugC ? SURE.similar : SURE.imagined, 0]));
-  const [x0, y0, x1, y1] = bboxOf(c.mp);
+  const dugC = inMP(centroid(c.all[0][0]), DUG0);
+  if (c.mp.length) perTile(c.mp, (part) => floor(M, part, FLOOR, 'garden', dugC ? 'both' : 'then', [0, 2, dugC ? SURE.similar : SURE.imagined, 0]));
+  const [x0, y0, x1, y1] = bboxOf(c.all);
   for (let y = y0 + 4; y < y1; y += 9) for (let x = x0 + 4; x < x1; x += 9) {
     const p = [x + (rand() - 0.5) * 5, y + (rand() - 0.5) * 5];
-    if (!inMP(p, grow(c.mp, -2.5)) || rand() < 0.55) continue;
+    if (!inMP(p, grow(c.all, -2.5)) || rand() < 0.55) continue;
+    // (What is grown there now is set out by land.mjs: only the odd tree of old stands among it.)
+    M = inMP(p, c.mp) && !c.crop ? TOWN_M : SCRAP;
     tree(p, FLOOR, dugAt(p) ? 'both' : 'then', dugAt(p) ? SURE.similar : SURE.imagined);
+    M = TOWN_M;
   }
+}
+
+// ---- The ground farmed inside the walls: its paths, walls and gates, the couches to dine on, the wine press's house -------
+// (What grows there: land.mjs.)
+const rad = (a) => (a * Math.PI) / 180;
+const plotWalls = [];
+{
+  /** Couches for dining (a triclinium): three masonry beds round a small table, open towards `face`. */
+  const couches = (c, face, layer, cert, mat = 'plaster-out') => {
+    const a = rad(face), u = [Math.cos(a), Math.sin(a)], v = [-u[1], u[0]], P = (s, t) => [c[0] + u[0] * s + v[0] * t, c[1] + u[1] * s + v[1] * t], e = (k) => [90 + k * 40, 2, cert, 0];
+    M.at(...c);
+    box(M, mat, layer, P(-1.35, 0), FLOOR, 1.25, 4.1, 0.55, a, e(0), 'all');
+    for (const s of [-1, 1]) box(M, mat, layer, P(0.95, s * 1.45), FLOOR, 3.35, 1.2, 0.55, a, e(1 + s), 'all');
+    lathe(M, 'stone', layer, P(0.55, 0), FLOOR, [[0.16, 0], [0.14, 0.5], [0.42, 0.52], [0.42, 0.6], [0.001, 0.6]], 12, e(3));
+    // (The mattresses and cushions laid on them for a meal.)
+    if (layer !== 'now') { box(M, 'cloth', 'then', P(-1.32, 0), FLOOR + 0.55, 1.1, 3.9, 0.1, a, [40, 2, SURE.imagined, 0], 'top'); for (const s of [-1, 1]) box(M, 'cloth', 'then', P(0.95, s * 1.45), FLOOR + 0.55, 3.1, 1.05, 0.1, a, [120 + s * 50, 2, SURE.imagined, 0], 'top'); }
+  };
+  /** A big jar let into the ground up to its shoulders. */
+  const jar = (p, layer, cert) => { M.at(...p); lathe(M, 'jar', layer, p, FLOOR - 0.02, [[0.55, 0], [0.5, 0.14], [0.36, 0.26], [0.3, 0.3], [0.36, 0.36], [0.36, 0.41], [0.24, 0.41], [0.22, 0.05], [0.001, 0.05]], 14, [Math.round(p[0] * 7) & 127, 2, cert, 0]); };
+  /** A garden wall along an edge of a plot, standing in it, with a coping of tiles; `gap`: where one goes in (m along it). */
+  const gardenWall = (a, b, n, cert, gap, seed) => {
+    const T2 = 0.2, L = Math.hypot(b[0] - a[0], b[1] - a[1]), d = [(b[0] - a[0]) / L, (b[1] - a[1]) / L], top = FLOOR + 2.35, q = (s, t, h) => [a[0] + d[0] * s + n[0] * (t - T2), a[1] + d[1] * s + n[1] * (t - T2), h];
+    M.at((a[0] + b[0]) / 2, (a[1] + b[1]) / 2);
+    const runs = gap === undefined ? [[-T2, L + T2]] : [[-T2, gap - 0.8], [gap + 0.8, L + T2]];
+    for (const [s0, s1] of runs) {
+      if (s1 - s0 < 0.25) continue;
+      const p0 = q(s0, 0, 0), p1 = q(s1, 0, 0);
+      wall(M, p0.slice(0, 2), p1.slice(0, 2), { t: T2 * 2, base: FLOOR - 0.3, top: () => top, mats: ['plaster-out', 'plaster-out'], faces: [0, 0], seed, cert, layer: 'then', u0: s0, step: 5, noTop: true });
+      for (const sg of [1, -1]) quad(M, 'roof', 'then', [q(s0, sg * 0.32, top - 0.04), q(s1, sg * 0.32, top - 0.04), q(s1, 0, top + 0.16), q(s0, 0, top + 0.16)], [n[0] * sg * 0.5, n[1] * sg * 0.5, 0.86], [[0, 0], [0, 0], [0, 0], [0, 0]], [seed, 2, cert, 0]);
+      for (const s of [s0, s1]) tri(M, 'plaster-out', 'then', [q(s, 0.32, top - 0.04), q(s, -0.32, top - 0.04), q(s, 0, top + 0.16)], [d[0] * (s === s0 ? -1 : 1), d[1] * (s === s0 ? -1 : 1), 0], [[0, 0], [0.6, 0], [0.3, 0.2]], [seed, 2, cert, 0]);
+    }
+  };
+  /** The house of a wine press: one room under a tiled roof, open on one side. */
+  const shed = ({ at: c, long, face, L, W }, seed, cert) => {
+    const u = [Math.cos(rad(long)), Math.sin(rad(long))], f = [Math.cos(rad(face)), Math.sin(rad(face))], P = (s, t) => [c[0] + u[0] * s + f[0] * t, c[1] + u[1] * s + f[1] * t], eave = FLOOR + 3.1;
+    const r = [P(-L / 2, -W / 2), P(L / 2, -W / 2), P(L / 2, W / 2), P(-L / 2, W / 2)], ring = ringArea([...r, r[0]]) < 0 ? [...r].reverse() : r, mp = [[[...ring, ring[0]]]];
+    M.at(...c);
+    for (let i = 0; i < 4; i++) {
+      const a = ring[i], b = ring[(i + 1) % 4], l = Math.hypot(b[0] - a[0], b[1] - a[1]), n = [(b[1] - a[1]) / l, -(b[0] - a[0]) / l], open = n[0] * f[0] + n[1] * f[1] > 0.9;
+      wall(M, [a[0] - n[0] * 0.2, a[1] - n[1] * 0.2], [b[0] - n[0] * 0.2, b[1] - n[1] * 0.2], { t: 0.4, base: FLOOR, top: () => eave, mats: ['plaster-out', 'plaster-out'], faces: [0, 0], seed, cert, layer: 'then', step: 4, noTop: true, reveal: 'plaster-out', lintel: 'wood', openings: open ? [{ t0: l / 2 - 1.7, t1: l / 2 + 1.7, sill: FLOOR, head: FLOOR + 2.6 }] : [] });
+    }
+    floor(M, mp, FLOOR, 'floor', 'then', [seed, 2, cert, 0]);
+    roof(M, mp, { frame: { o: ring[0], u, cu: L / 4, cv: W / 2 }, eave, slope: SLOPE, cap: 6, over: 0.45, mat: 'roof', layer: 'then', seed, cert });
+    // The press: two uprights, the long beam between them and the windlass that pulls it down; the treading floor beside it.
+    const a = rad(long), e = [seed, 2, cert, 0];
+    box(M, 'stone', 'then', P(-L * 0.24, -0.6), FLOOR, L * 0.36, W * 0.55, 0.45, a, e, 'all');
+    for (const t of [-1.1, -0.1]) box(M, 'wood', 'then', P(L * 0.42, t), FLOOR, 0.3, 0.25, 2.5, a, e, 'all');
+    box(M, 'wood', 'then', P(L * 0.12, -0.6), FLOOR + 1.35, L * 0.66, 0.34, 0.36, a, e, 'all');
+    box(M, 'stone', 'then', P(L * 0.16, -0.6), FLOOR, 1.5, 1.5, 0.35, a, e, 'all');
+    for (const t of [-1.2, 0]) box(M, 'wood', 'then', P(-L * 0.17, t), FLOOR + 0.45, 0.2, 0.2, 1.35, a, e, 'all');
+    return mp;
+  };
+  let metres = 0, gaps = 0;
+  for (const [k, plot] of plots.entries()) {
+    const { def } = plot, cert = def.crop === 'square' ? SURE.similar : SURE.recorded, seed = 30 + k * 23;
+    plot.sheds = [];
+    if (def.shed) plot.sheds.push(...shed(def.shed, seed, SURE.similar));
+    // (Plastered then; bare masonry today, where they are still there.)
+    for (const c of def.couches ?? []) { couches(c.at, c.face, 'then', c.now ? SURE.recorded : SURE.similar); if (c.now) couches(c.at, c.face, 'now', SURE.survives, 'ruin'); }
+    for (const p of def.jars ?? []) jar(p, 'then', SURE.recorded);
+    if (plot.old) continue;
+    const free = plot.sheds.length ? diff(plot.mp, plot.sheds) : plot.mp;
+    const paths = (def.paths ?? []).length ? inter(free, union(...def.paths.map((p) => bufferLine(p.line, p.half)))) : [];
+    perTile(paths.length ? diff(free, paths) : free, (part) => floor(M, part, FLOOR, def.crop === 'square' ? 'sand' : 'garden', 'then', [seed, 2, cert, 0]));
+    if (paths.length) perTile(paths, (part) => floor(M, part, FLOOR, 'sand', 'then', [seed, 2, cert, 0]));
+    if (!def.wall) continue;
+    const walls = [];
+    for (const poly of plot.mp) {
+      const ring = simplify(poly[0], 0.35);
+      for (let i = 1; i < ring.length; i++) {
+        const a = ring[i - 1], b = ring[i], L = Math.hypot(b[0] - a[0], b[1] - a[1]);
+        if (L < 0.4) continue;
+        const d = [(b[0] - a[0]) / L, (b[1] - a[1]) / L], m = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
+        let n = [-d[1], d[0]];
+        if (inPoly([m[0] + n[0] * 0.15, m[1] + n[1] * 0.15], poly)) n = [-n[0], -n[1]];
+        // Not where a house stands along it: piece by piece of a metre or so.
+        const N = Math.max(1, Math.round(L / 1.2)), open = Array.from({ length: N }, (_, j) => { const s = ((j + 0.5) / N) * L, p = [a[0] + d[0] * s + n[0] * 0.6, a[1] + d[1] * s + n[1] * 0.6]; return !lotAt(p) && !inMP(p, landmarkMP); });
+        for (let j = 0; j < N; ) { if (!open[j]) { j++; continue; } let j1 = j; while (j1 < N && open[j1]) j1++; const s0 = (j / N) * L, s1 = (j1 / N) * L; walls.push({ a: [a[0] + d[0] * s0, a[1] + d[1] * s0], b: [a[0] + d[0] * s1, a[1] + d[1] * s1], n, L: s1 - s0 }); j = j1; }
+      }
+    }
+    for (const g of def.gates ?? []) {
+      const best = walls.filter((w) => w.L > 2.4 && w.gap === undefined).map((w) => ({ w, ...segDist(g, w.a, w.b) })).sort((p, q) => p.d - q.d)[0];
+      if (!best || best.d > 14) { console.warn(`no wall for the gate of ${def.id} near ${g}`); continue; }
+      best.w.gap = Math.max(1.2, Math.min(best.w.L - 1.2, best.t * best.w.L));
+      gaps++;
+    }
+    for (const w of walls) { gardenWall(w.a, w.b, w.n, cert, w.gap, seed); metres += w.L; plotWalls.push([w.a, w.b]); }
+  }
+  M.at(0, 0);
+  console.log(`garden walls ${Math.round(metres)} m, ${gaps} gates`);
 }
 
 // ---- Landmarks, in simple forms ---------------------------------------------------------------------------------------
@@ -2213,7 +2353,8 @@ for (const t of D.towers) {
 // ---- Today: the ruins (OpenStreetMap's walls at the height they survive to), the buried parts under fields and trees ----
 const blocksMP = union(...blocks.map((b) => b.mp));
 const ruinGround = diff(inter(blocksMP, DUG), nowOwn.length ? union(...nowOwn) : []);
-const ogToday = inter(gardenOpens, ruinGround);
+// (The replanted vineyards are gardens too.)
+const ogToday = inter(union(gardenOpens, VINES), ruinGround);
 perTile(diff(ruinGround, ogToday), (part) => floor(M, part, FLOOR, 'ruinfloor', 'now', [0, 2, SURE.survives, 0]));
 perTile(ogToday, (part) => floor(M, part, FLOOR, 'garden', 'now', [0, 2, SURE.survives, 0]));
 const survives = (seed, front) => (s) => FLOOR + (front ? 2.2 : 0.8) + noise1(s / 2.7, seed) * (front ? 2.4 : 2.4) + (noise1(s * 1.7, seed + 9) - 0.5) * 0.35;
@@ -2295,7 +2436,7 @@ for (const q of D.points) {
   if (q.kind === 'quadriporticus') continue;
   const c = curatedFor(q.name, q.kind);
   if (cards.some((k) => k.poly.some((r) => inRing(q.at, r)))) continue;
-  const lot = lots.find((l) => inMP(q.at, l.mp));
+  const lot = lots.find((l) => !l.gone && inMP(q.at, l.mp));
   const ring = lot ? lot.mp[0][0] : square(q.at[0], q.at[1], 6, 0);
   addCard(`p${cards.length}`, q.kind === 'arch' ? 'house' : q.kind, q.name, [ring], q.at, c);
 }
@@ -2318,11 +2459,32 @@ for (const f of fountainsOut) {
   cards.push({ id: osm ? `f${f.id}` : `fi${cards.length}`, kind: 'fountain', name: (osm?.name && FOUNTAIN_NAMES[osm.name]) || loc(TT.kinds.fountain.name), at: f.at, poly: [f.poly] });
 }
 for (const [i, sh] of shrinesOut.entries()) cards.push({ id: `s${i}`, kind: 'shrine', name: loc(TT.kinds.shrine.name), at: sh.at, poly: [sh.poly] });
+// The ground farmed inside the walls (Phase 4, step 2), and how it is planted, for land.mjs: the direction of its rows (degrees,
+// anticlockwise from east), how far apart they stand and the plants in them.
+const farmed = [];
+{
+  const along = (ring) => { let best = 0, a = 0; const r = simplify(ring, 0.5); for (let i = 1; i < r.length; i++) { const L = Math.hypot(r[i][0] - r[i - 1][0], r[i][1] - r[i - 1][1]); if (L > best) { best = L; a = Math.atan2(r[i][1] - r[i - 1][1], r[i][0] - r[i - 1][0]); } } return Math.round((a * 180) / Math.PI); };
+  for (const { def, mp } of plots) {
+    const rings = mp.map((p) => cardRing(p[0])), at = centroid([...mp].sort((a, b) => mpArea([b]) - mpArea([a]))[0][0]).map(r2);
+    cards.push({ id: `plot-${def.id}`, kind: def.crop, name: def.name, ...(/^[IVX]+\./.test(def.id) ? { addr: def.id } : {}), text: def.text, today: def.today, note: def.note, at, poly: rings });
+    if (def.label) labels.push({ text: def.name, at, h: 6, far: def.label });
+    if (def.spot) spots.push({ id: `plot-${def.id}`, name: def.name, at, dist: def.spot.dist, stand: def.spot.stand, rank: TT.places.length + farmed.length });
+    farmed.push({ id: def.id, crop: def.crop, ang: def.ang ?? along(rings[0]), gap: def.gap ?? 0, step: def.step ?? 0, ...(def.trees ? { trees: def.trees } : {}), ...(def.beds ? { beds: def.beds } : {}), ...(def.vines ? { now: 1 } : {}),
+      ...(def.paths ? { arbours: def.paths.filter((p) => p.arbour).map((p) => ({ line: p.line, half: p.half })) } : {}), ...(def.couches ? { couches: def.couches.map(({ at: p, face, pergola, shade }) => ({ at: p, face, ...(pergola ? { pergola: 1 } : {}), ...(shade ? { shade: 1 } : {}) })) } : {}), poly: rings });
+  }
+  for (const c of cores) {
+    const { crop } = c;
+    if (!crop || !c.mp.length) continue;
+    const rings = c.mp.map((p) => cardRing(p[0])), at = centroid(c.mp[0][0]).map(r2);
+    cards.push({ id: `core${farmed.length}`, kind: crop, name: FARMED[crop].name, note: CORE_NOTE, at, poly: rings });
+    farmed.push({ id: `core${farmed.length}`, crop, ang: along(rings[0]), gap: crop === 'vines' ? 1.5 : crop === 'orchard' ? 4.2 : 1.7, step: crop === 'vines' ? 1.3 : crop === 'orchard' ? 4 : 2.4, poly: rings });
+  }
+}
 // In town.json's order (the forum first, the houses last), the crossroads' detailed model before them all.
 spots.sort((a, b) => a.rank - b.rank);
 for (const sp of spots) delete sp.rank;
 spots.unshift({ id: 'crossroads', name: TT.crossroads, at: [0, 0], dist: 110 });
-const kinds = Object.fromEntries([...Object.entries(P0.kinds), ...Object.entries(TT.kinds)].map(([k, v]) => [k, { name: loc(v.name), text: loc(v.text), today: loc(v.today) }]));
+const kinds = Object.fromEntries([...Object.entries(P0.kinds), ...Object.entries(TT.kinds), ...Object.entries(FARMED)].map(([k, v]) => [k, { name: loc(v.name), text: loc(v.text), today: loc(v.today) }]));
 console.log(`cards ${cards.length} (${cards.filter((c) => c.text).length} with their own text), labels ${labels.length}, spots ${spots.length}`);
 
 // Some fronts have a neighbour's wall or the town's right across them, where the outlines overlap: no shop there for
@@ -2361,11 +2523,14 @@ const plan = {
   walks: [...streets, ...porticoWalks].map((s) => ({ w: r2((s.c + s.f) / 2), line: ring2(simplifyLine(s.pts, 0.4)) })),
   streets: Object.values(streets.filter((s) => s.name && s.src === 'osm').reduce((a, s) => { (a[s.name] ??= { name: s.name, cls: s.cls, c: s.c, f: s.f, lines: [] }).lines.push(ring2(s.pts)); return a; }, {})),
   places: cards, kinds, labels, spots,
+  // The plots farmed inside the walls, for land.mjs; what the cards of the open fields say of how sure they are.
+  // And the vineyards replanted today.
+  plots: farmed, fieldNote: FIELD_NOTE, replanted: D.green.filter((g) => g.kind === 'vineyard').map((g) => { const r = close(g.poly), e = edges([[r]]).map(([a, b]) => [Math.hypot(b[0] - a[0], b[1] - a[1]), a, b]).sort((p, q) => q[0] - p[0])[0]; return { ang: Math.round((Math.atan2(e[2][1] - e[1][1], e[2][0] - e[1][0]) * 180) / Math.PI), poly: [ring2(r)] }; }),
   // The houses to walk into (v0.85.0): each in its own frame (o: on its front, f: inwards, l: along the front), its
   // street doors (along l) and its rooms as [kind, d0, d1, q0, q1, 1 if OpenStreetMap maps it] (kinds: ROOM_KINDS),
   // for the rooms' cards.
   rooms: ROOM_KINDS,
-  houses: lots.filter((lot) => lot.domus).map((lot) => {
+  houses: lots.filter((lot) => lot.domus && !lot.gone).map((lot) => {
     const { R, DQ, doors } = lot.domus, r1 = (v) => Math.round(v * 10) / 10;
     const rows = R.map((r) => {
       if (!r.mp) return [ROOM_KINDS.indexOf(r.k), r1(r.d0), r1(r.d1), r1(r.q0), r1(r.q1)];
