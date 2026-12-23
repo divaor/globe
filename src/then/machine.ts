@@ -507,13 +507,15 @@ export class TimeMachine {
    */
   openPlace(lon: number, lat: number): boolean {
     let open = false;
-    return this.shell.card.dated(() => {
+    const shown = this.shell.card.dated(() => {
       const again = open;
       open = true;
       if (this.app.when == null) { this.app.select(this.app.renderer.countryAt(lon, lat)); return true; }
       if (this.app.selection) this.app.select(null);
       return placeCards.some((f) => f(lon, lat)) || this.placeCard(lon, lat, again);
     }, true);
+    if (shown && this.app.when != null && !this.eraHere()) this.redrawWhenHere();
+    return shown;
   }
   /**
    * The open card at the new date: at once, or if it tells something of a border map still loading, when that is here.
@@ -524,7 +526,12 @@ export class TimeMachine {
     const when = this.app.when, card = this.shell.card, here = when == null || this.eraHere();
     if (here || !card.ofMap) this.redrawCard();
     else this.cardWait ||= window.setTimeout(() => this.redrawCard(), 250);
-    if (!here) void this.eraReady().then(() => { if (this.app.when === when && card.ofMap) this.redrawCard(); });
+    if (!here) this.redrawWhenHere();
+  }
+  /** Draws the open card again once what it tells of the date has loaded, if the date is still the same. */
+  private redrawWhenHere() {
+    const when = this.app.when;
+    void this.eraReady().then(() => { if (this.app.when === when && this.shell.card.ofMap) this.redrawCard(); });
   }
   private redrawCard() {
     clearTimeout(this.cardWait);
@@ -533,27 +540,30 @@ export class TimeMachine {
     if (this.app.mode || (this.app.when != null && (!this.on() || this.secret))) return;
     this.shell.card.redraw();
   }
-  /** Whether what the Earth of the date shows has loaded: its border map, or Deep time's planet. */
+  /** Whether what the Earth of the date shows has loaded: its border map and, with a lower sea, the sea floor; or Deep time's planet. */
   private eraHere(): boolean {
     if (this.age === 'deep') return this.time.deep.prepared;
-    return this.mapYears.length > 0 && (this.mapYear() == null || !!this.map());
+    return this.mapYears.length > 0 && (this.mapYear() == null || !!this.map()) && (!this.lowSea() || !!depths);
   }
+  private lowSea(): boolean { return (this.sea() ?? 0) <= -1; }
   private async eraReady(): Promise<void> {
     await this.prepare();
     const y = this.mapYear();
     if (this.age === 'deep') await this.time.deep.prepare().catch(() => {});
-    else if (y != null) await this.time.history.mapReady(y);
+    else await Promise.all([y != null ? this.time.history.mapReady(y) : null, this.lowSea() ? loadDepths().catch(() => null) : null]);
   }
 
   /** What a place was at the date, on the Earth and the border map of the time. `always`: even with nothing known of it. */
   private placeCard(lon: number, lat: number, always: boolean): boolean {
     const card = (ic: string, title: string, sub: string, rows: InfoRow[]) => { this.shell.card.showCustom(ic, title, sub, rows); };
     const when = this.app.when!;
+    // Nothing found of a place says it was sea only once the data of the date is here.
+    const loading: InfoRow | null = this.eraHere() ? null : { icon: '⏳', label: L('Then', 'Entonces'), value: L('Loading…', 'Cargando…') };
     if (this.age === 'deep') {
       const deep = this.time.deep;
       const rows = deep.placeRows(lon, lat, this.ma);
       const none = this.ma <= PALEO_MAX_MA ? L('Sea', 'Mar') : L('No one knows where the land was this long ago', 'Nadie sabe dónde estaba la tierra hace tanto tiempo');
-      card('🌋', dateTitle(when), deep.captionOfMa(this.ma), rows ?? [{ icon: '🌊', label: L('Then', 'Entonces'), value: none }]);
+      card('🌋', dateTitle(when), deep.captionOfMa(this.ma), rows ?? [loading ?? { icon: '🌊', label: L('Then', 'Entonces'), value: none }]);
       return true;
     }
     const map = this.map();
@@ -577,7 +587,7 @@ export class TimeMachine {
     if (sea != null && Math.abs(sea) >= 1) rows.push({ icon: '📏', label: L('Sea level', 'Nivel del mar'), value: L('{0} m against today', '{0} m respecto de hoy', `${sea > 0 ? '+' : '−'}${fmtNumber(Math.abs(sea))}`) });
     if (!rows.length && !today.length) {
       if (!always) return false;
-      rows.push({ icon: '🌊', label: L('Then', 'Entonces'), value: L('Sea', 'Mar') });
+      rows.push(loading ?? { icon: '🌊', label: L('Then', 'Entonces'), value: L('Sea', 'Mar') });
     }
     card('🕰️', dateTitle(when), L('This place, then', 'Este lugar, entonces'), [...rows, ...today]);
     return true;

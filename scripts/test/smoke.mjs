@@ -11382,7 +11382,7 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   const tapFree = async () => { const p = await free(); if (p) await page.touchscreen.tap(p.x, p.y); await wait(700); return card(); };
   const said = {};
   said[1500] = await tapFree();
-  for (const [y, re] of [[1000, /Borders as of 1000/], [100, /Borders as of AD 100/], [-20000, /22,000 years ago/], [-66000000, /66 million years ago/], [1700, /Borders as of 1700/]]) said[y] = await at(y, re);
+  for (const [y, re] of [[1000, /Borders as of 1000/], [100, /Borders as of AD 100/], [-20000, /22,000 years ago/], [-66000000, /66 million years ago Cretaceous/], [1700, /Borders as of 1700/]]) said[y] = await at(y, re);
   said.today = await at(null, /Capital Madrid/);
   const chosen = await F(() => window.atlas.app.selection);
   said.back = await at(1000, /Borders as of 1000/);
@@ -11489,6 +11489,21 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   const after = await card();
   check(asked === 1 && /Borders as of 1500/.test(before) && /1300/.test(waiting) && !/Borders as of|1500|Castil/.test(waiting) && /Castile Borders as of 1300/.test(after) && !errors.length,
     `with a slow border map (asked ${asked}): "${before.slice(0, 40)}", then "${waiting.slice(0, 60)}", then "${after.slice(0, 40)}"`);
+  // Deep time's planet held back: a place that was land is not called sea meanwhile, neither when the date changes nor
+  // when it is tapped at that date.
+  let let66 = () => {};
+  const held66 = new Promise((r) => { let66 = r; });
+  await page.route(/\/data\/(paleo|deeptime)\//, async (r) => { await held66; await r.continue(); });
+  await F(() => { window.atlas.then.openPlace(-50, -10); window.atlas.app.setWhen(-66000000); });
+  await page.waitForTimeout(500);
+  const moved = await card();
+  await F(() => window.atlas.then.openPlace(-50, -10));
+  const tapped = await card();
+  let66();
+  await page.waitForFunction(() => /Cretaceous/.test(document.querySelector('.country-card').innerText), null, { timeout: 8000 }).catch(() => {});
+  const planet = await card();
+  check([moved, tapped].every((t) => /^🌋 66 million years ago/.test(t) && /Loading/.test(t) && !/Sea/.test(t)) && /Cretaceous .*Today it is Brazil/.test(planet) && !errors.length,
+    `with deep time slow to load: "${moved.slice(0, 50)}", tapped "${tapped.slice(0, 50)}", then "${planet.slice(0, 90)}"`);
   await ctx.close();
 }
 
