@@ -11205,7 +11205,8 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
 // dragging, stepping and playing move the Time machine's date. A tap on Egypt gives what its people followed then and
 // when that changed, by religion and by branch on the map. A page (Islam): how it began twice told, the books with who
 // wrote them, the people (no picture of Muhammad), the branches, the steps that take the map to their date and place, and
-// a tie that opens another page. Closed, a tap on land opens the place's card. The filter alone, with one religion's
+// a tie that opens another page. Closed, a tap on land opens the place's card, which follows the date (v0.88.2): moved in
+// the Time machine, and dragging a finger along its chart, as along the panel's own. The filter alone, with one religion's
 // part of the people, before 3000 BC and where nobody lived; the link and the search; in Spanish.
 {
   const { page, errors } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=20,25,1.2&lang=en');
@@ -11215,6 +11216,22 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   const text = (sel) => F((sel) => document.querySelector(sel)?.textContent ?? '', sel);
   const click = (sel) => F((sel) => document.querySelector(sel)?.click(), sel);
   const when = (y) => F((y) => window.atlas.app.setWhen(y), y);
+  // A place's figures as they stand: the date and the text over the chart, its white line (per cent of the way) and the
+  // line of text under it.
+  const place = (sel) => F((sel) => { const b = document.querySelector(sel), x = b?.querySelector('.rel-cross')?.getAttribute('x1'); return b && { when: window.atlas.app.when, sub: b.closest('.country-card')?.querySelector('.card-sub')?.textContent ?? '', rows: [...b.querySelectorAll('.rel-row')].map((r) => r.querySelector('.rel-row-n').textContent + ' ' + r.querySelector('.rel-row-v').textContent), line: Math.round((x / 340) * 100), read: b.querySelector('.rel-read').textContent, y: Math.round(b.querySelector('.rel-areas').getBoundingClientRect().top), links: [...(b.closest('.country-card')?.querySelectorAll('.card-actions .pill') ?? [])].map((l) => l.textContent) }; }, sel);
+  // A finger along a chart, from one part of its width to another; what it showed at each stop.
+  const cdp = await page.context().newCDPSession(page);
+  const drag = async (sel, from, to, stops = 6) => {
+    await F((sel) => document.querySelector(sel).querySelector('.rel-areas').scrollIntoView({ block: 'center' }), sel); await wait(400);
+    const r = await F((sel) => { const b = document.querySelector(sel).querySelector('.rel-areas').getBoundingClientRect(); return { x: b.x, y: b.y + b.height / 2, w: b.width }; }, sel), seen = [];
+    const at = (k) => [{ x: r.x + r.w * (from + (to - from) * k), y: r.y }];
+    await cdp.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: at(0) });
+    for (let k = 0; k <= stops; k++) { await cdp.send('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: at(k / stops) }); await wait(120); seen.push(await place(sel)); }
+    await cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] }); await wait(200);
+    return seen;
+  };
+  /** The figures are of the date the map shows, at every stop: the text under the chart, and its line where the finger is. */
+  const follows = (seen, from, to) => new Set(seen.map((s) => s.when)).size > 4 && seen.every((s, k) => Math.abs(s.line - 100 * (from + ((to - from) * k) / (seen.length - 1))) <= 3 && s.read.startsWith(s.when == null ? 'Today' : s.when < 0 ? `${-s.when} BC` : s.when < 100 ? `AD ${s.when}` : String(s.when)));
   const cells = (ids) => F((ids) => { const i = window.atlas.app.instance('religions'), l = i.def.legend(i); return { title: l.title, items: (l.items ?? []).map((x) => x.label), note: l.note, ids }; }, ids);
 
   await F(() => window.__menu('Religions through history'));
@@ -11244,6 +11261,8 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await page.touchscreen.tap(spot[0], spot[1]); await wait(900);
   const eg = await info(), box = await text('.religions [data-rel="place"]');
   check(eg.place === 'EGY' && eg.mix?.[0]?.[0] === 'chr' && eg.mix.some(([c]) => c === 'isl') && /Egypt/.test(box) && /Oriental Orthodox/.test(box) && /at first: Gods of ancient Egypt/.test(box) && /from \d+: Islam/.test(box), `a tap on Egypt in 750: ${(eg.mix ?? []).map(([c, v]) => `${c} ${Math.round(v)}`).join(', ')}`);
+  const pd = await drag('.religions [data-rel="place"]', 0.15, 0.85);
+  check(follows(pd, 0.15, 0.85) && /Gods of ancient Egypt/.test(pd[0].rows[0]) && /Islam/.test(pd.at(-1).rows[0]), `a finger along Egypt's chart in the panel: ${pd.map((s) => `${s.when} (${s.rows[0]})`).join(', ')}`);
   await when(1600); await wait(300);
   await F(() => document.querySelectorAll('.religions [data-rel="by"] .seg-btn')[1].click()); await wait(700);
   const br = await cells();
@@ -11289,6 +11308,19 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await page.touchscreen.tap(at[0], at[1]); await wait(900);
   const card = await text('[data-rel="card"]'), sub = await F(() => document.querySelector('[data-rel="card"]')?.closest('.country-card')?.textContent ?? '');
   check(!(await info()).open && /Islam/.test(card) && /Sunni/.test(card) && /Religion, 1500/.test(sub), `a tap on Arabia in 1500: "${sub.slice(0, 90)}"`);
+  // The card follows the date: the Time machine's, and its own chart's.
+  await when(500); await wait(300);
+  const c5 = await place('[data-rel="card"]');
+  await when(-5000); await wait(300);
+  const c0 = await F(() => { const c = document.querySelector('[data-rel="card"]'); return `${c.closest('.country-card').querySelector('.card-sub').textContent} / ${c.firstElementChild.textContent}`; });
+  await when(1234); await wait(300);
+  const c12 = await place('[data-rel="card"]');
+  check(/^Religion, 500 · about/.test(c5.sub) && !c5.rows.some((r) => /Islam/.test(r)) && c5.read.startsWith('500: ') && !c5.links.some((l) => /Islam/.test(l)) && c0 === 'Religion, 5000 BC / These maps start in 3000 BC.'
+    && /^Religion, 1234 · about/.test(c12.sub) && /Islam/.test(c12.rows[0]) && c12.read.startsWith('1234: Islam') && c12.links.some((l) => /About: Islam/.test(l)) && c12.line > c5.line,
+    `the card follows the Time machine: "${c5.sub}" (${c5.rows[0]}, line at ${c5.line}%), "${c0}", "${c12.sub}" (${c12.rows[0]}, line at ${c12.line}%)`);
+  const cd = await drag('[data-rel="card"]', 0.3, 0.9), back = await drag('[data-rel="card"]', 0.9, 0.3);
+  check(follows(cd, 0.3, 0.9) && follows(back, 0.9, 0.3) && new Set(back.map((s) => s.y)).size === 1 && cd.every((s) => s.sub.startsWith(`Religion, ${s.read.split(':')[0].replace('Today', 'today')}`)) && !/Islam/.test(cd[0].rows[0]) && /Islam/.test(cd.at(-1).rows[0]), `a finger along the card's chart, and back with the chart staying at its height: ${cd.map((s) => `${s.when} (${s.rows[0]})`).join(', ')}`);
+  await when(1500);
   await F(() => window.atlas.app.setOption('religions', 'show', 'of:bud')); await wait(300);
   const only = await cells();
   await F(() => window.atlas.app.setOption('religions', 'show', 'main')); await when(-1000); await wait(300);

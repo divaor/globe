@@ -2992,7 +2992,7 @@
    "en": "About: {0}",
    "es": "Más sobre: {0}",
    "where": [
-    "src/religions/panel.ts:362"
+    "src/religions/panel.ts:399"
    ]
   },
   {
@@ -8198,7 +8198,7 @@
    "en": "By branch",
    "es": "Por rama",
    "where": [
-    "src/religions/panel.ts:227"
+    "src/religions/panel.ts:232"
    ]
   },
   {
@@ -8240,7 +8240,7 @@
    "en": "By religion",
    "es": "Por religión",
    "where": [
-    "src/religions/panel.ts:227"
+    "src/religions/panel.ts:232"
    ]
   },
   {
@@ -11604,7 +11604,7 @@
    "es": "Fecha",
    "where": [
     "src/app/i18n.ts:204",
-    "src/religions/panel.ts:223",
+    "src/religions/panel.ts:228",
     "src/space/orrery.ts:98"
    ]
   },
@@ -12978,14 +12978,14 @@
    "en": "Each page tells how a religion began, what it teaches, its sacred books and who wrote them, its people, its branches, and how it grew on the map.",
    "es": "Cada página cuenta cómo empezó una religión, qué enseña, sus libros sagrados y quién los escribió, sus personas, sus ramas y cómo creció en el mapa.",
    "where": [
-    "src/religions/panel.ts:382"
+    "src/religions/panel.ts:416"
    ]
   },
   {
    "en": "Each people had its own. A page each for what they share.",
    "es": "Cada pueblo tenía la suya. Una página para lo que comparten.",
    "where": [
-    "src/religions/panel.ts:386"
+    "src/religions/panel.ts:420"
    ]
   },
   {
@@ -13006,7 +13006,7 @@
    "en": "Each religion’s part of the world’s people through time",
    "es": "La parte de la población mundial de cada religión a lo largo del tiempo",
    "where": [
-    "src/religions/panel.ts:234"
+    "src/religions/panel.ts:239"
    ]
   },
   {
@@ -13057,7 +13057,7 @@
    "where": [
     "src/guide/guide.ts:262",
     "src/guide/guide.ts:488",
-    "src/religions/panel.ts:245"
+    "src/religions/panel.ts:250"
    ]
   },
   {
@@ -15756,7 +15756,7 @@
    "en": "Followers at this date",
    "es": "Seguidores en esta fecha",
    "where": [
-    "src/religions/panel.ts:247"
+    "src/religions/panel.ts:252"
    ]
   },
   {
@@ -15849,7 +15849,7 @@
    "en": "For 2010 and 2020 the figures are the Pew Research Center’s, by the religion people say is theirs. It counts about nine in ten Chinese people as having no religion, though many of them honour their ancestors or visit temples.",
    "es": "Para 2010 y 2020 las cifras son del Pew Research Center, según la religión que cada persona dice tener. Cuenta a unos nueve de cada diez chinos como personas sin religión, aunque muchos honran a sus antepasados o van a templos.",
    "where": [
-    "src/religions/panel.ts:261"
+    "src/religions/panel.ts:266"
    ]
   },
   {
@@ -19150,7 +19150,7 @@
    "en": "How it began, its books, people and branches",
    "es": "Cómo empezó, sus libros, personas y ramas",
    "where": [
-    "src/religions/panel.ts:60"
+    "src/religions/panel.ts:65"
    ]
   },
   {
@@ -19284,7 +19284,7 @@
    "en": "How sure are these numbers?",
    "es": "¿Qué tan seguras son estas cifras?",
    "where": [
-    "src/religions/panel.ts:258"
+    "src/religions/panel.ts:263"
    ]
   },
   {
@@ -21325,7 +21325,7 @@
    "en": "It could not load. Check the connection and try again.",
    "es": "No se pudo cargar. Revisa la conexión e inténtalo de nuevo.",
    "where": [
-    "src/religions/panel.ts:92"
+    "src/religions/panel.ts:97"
    ]
   },
   {
@@ -22996,7 +22996,7 @@
    "where": [
     "src/guide/guide.ts:262",
     "src/guide/guide.ts:488",
-    "src/religions/panel.ts:245"
+    "src/religions/panel.ts:250"
    ]
   },
   {
@@ -23938,7 +23938,7 @@
    "en": "Living religions",
    "es": "Religiones vivas",
    "where": [
-    "src/religions/panel.ts:385"
+    "src/religions/panel.ts:419"
    ]
   },
   {
@@ -24034,7 +24034,7 @@
     "src/guide/guide.ts:452",
     "src/layers/packs/lifepast.ts:236",
     "src/religions/layer.ts:176",
-    "src/religions/panel.ts:86"
+    "src/religions/panel.ts:91"
    ]
   },
   {
@@ -25115,7 +25115,7 @@
    "en": "Many people followed more than one: in China ancestors, Daoist gods and the Buddha together; in Japan Shinto and Buddhism. Each person is counted once, under the one that shaped most of their life.",
    "es": "Mucha gente seguía más de una: en China, los antepasados, los dioses taoístas y Buda a la vez; en Japón, el sintoísmo y el budismo. Cada persona se cuenta una vez, en la que más marcaba su vida.",
    "where": [
-    "src/religions/panel.ts:260"
+    "src/religions/panel.ts:265"
    ]
   },
   {
@@ -28524,7 +28524,7 @@
    "where": [
     "src/religions/names.ts:41",
     "src/religions/names.ts:101",
-    "src/religions/panel.ts:297"
+    "src/religions/panel.ts:302"
    ]
   },
   {
@@ -28637,7 +28637,7 @@
    "en": "Nobody counted believers before about 1850. The figures before then are estimates made for Mundora from historians’ books: what part of the people of each place followed what, times how many lived there. They give the shape of the story, not exact counts.",
    "es": "Nadie contaba creyentes antes de 1850, más o menos. Las cifras anteriores son estimaciones hechas para Mundora a partir de libros de historiadores: qué parte de la gente de cada lugar seguía qué, por cuánta gente vivía allí. Dan la forma de la historia, no recuentos exactos.",
    "where": [
-    "src/religions/panel.ts:259"
+    "src/religions/panel.ts:264"
    ]
   },
   {
@@ -28665,7 +28665,7 @@
    "en": "Nobody lived here yet, as far as is known.",
    "es": "Que se sepa, aquí todavía no vivía nadie.",
    "where": [
-    "src/religions/panel.ts:328"
+    "src/religions/panel.ts:350"
    ]
   },
   {
@@ -29169,7 +29169,7 @@
    "en": "Not one religion but thousands of local ones",
    "es": "No una religión, sino miles de religiones locales",
    "where": [
-    "src/religions/panel.ts:296"
+    "src/religions/panel.ts:301"
    ]
   },
   {
@@ -31632,7 +31632,7 @@
    "en": "Part of all people, in per cent. Drag along it to go to a date. The last centuries have more room than the first ones.",
    "es": "Parte de toda la gente, en porcentaje. Arrastra para ir a una fecha. Los últimos siglos tienen más espacio que los primeros.",
    "where": [
-    "src/religions/panel.ts:249"
+    "src/religions/panel.ts:254"
    ]
   },
   {
@@ -31715,7 +31715,7 @@
     "src/learn/learn.ts:2929",
     "src/master/master.ts:920",
     "src/religions/page.ts:175",
-    "src/religions/panel.ts:131"
+    "src/religions/panel.ts:136"
    ]
   },
   {
@@ -34184,16 +34184,16 @@
    "en": "Religion, {0}",
    "es": "Religión, {0}",
    "where": [
-    "src/religions/panel.ts:366"
+    "src/religions/panel.ts:393"
    ]
   },
   {
    "en": "Religions",
    "es": "Religiones",
    "where": [
-    "src/religions/panel.ts:56",
-    "src/religions/panel.ts:57",
-    "src/religions/panel.ts:60"
+    "src/religions/panel.ts:61",
+    "src/religions/panel.ts:62",
+    "src/religions/panel.ts:65"
    ]
   },
   {
@@ -34238,7 +34238,7 @@
    "en": "Religions of the past",
    "es": "Religiones del pasado",
    "where": [
-    "src/religions/panel.ts:387"
+    "src/religions/panel.ts:421"
    ]
   },
   {
@@ -34246,10 +34246,10 @@
    "es": "Religiones en la historia",
    "where": [
     "src/religions/layer.ts:175",
-    "src/religions/panel.ts:46",
     "src/religions/panel.ts:51",
     "src/religions/panel.ts:56",
-    "src/religions/panel.ts:57"
+    "src/religions/panel.ts:61",
+    "src/religions/panel.ts:62"
    ]
   },
   {
@@ -35248,7 +35248,7 @@
    "en": "Sacred books",
    "es": "Libros sagrados",
    "where": [
-    "src/religions/panel.ts:56"
+    "src/religions/panel.ts:61"
    ]
   },
   {
@@ -39782,7 +39782,7 @@
    "en": "Tap a place on the map to see what its people followed, and when that changed.",
    "es": "Toca un lugar del mapa para ver qué seguía su gente y cuándo cambió.",
    "where": [
-    "src/religions/panel.ts:314"
+    "src/religions/panel.ts:319"
    ]
   },
   {
@@ -43289,7 +43289,7 @@
    "en": "The country’s card",
    "es": "La ficha del país",
    "where": [
-    "src/religions/panel.ts:363"
+    "src/religions/panel.ts:400"
    ]
   },
   {
@@ -44427,21 +44427,21 @@
    "en": "The largest in {0}: {1}, {2}, {3} of everyone.",
    "es": "La más grande en {0}: {1}, {2}, el {3} de toda la gente.",
    "where": [
-    "src/religions/panel.ts:281"
+    "src/religions/panel.ts:286"
    ]
   },
   {
    "en": "The largest in {0}: {1}. Too close to call.",
    "es": "Las más grandes en {0}: {1}. Demasiado parejas para saberlo.",
    "where": [
-    "src/religions/panel.ts:279"
+    "src/religions/panel.ts:284"
    ]
   },
   {
    "en": "The largest religion, age by age",
    "es": "La religión más grande, época por época",
    "where": [
-    "src/religions/panel.ts:250"
+    "src/religions/panel.ts:255"
    ]
   },
   {
@@ -44455,7 +44455,7 @@
    "en": "The largest today: {0}, {1}, {2} of everyone.",
    "es": "La más grande hoy: {0}, {1}, el {2} de toda la gente.",
    "where": [
-    "src/religions/panel.ts:280"
+    "src/religions/panel.ts:285"
    ]
   },
   {
@@ -44782,7 +44782,7 @@
    "en": "The map uses today’s borders and provinces at every date, because the people are counted by them.",
    "es": "El mapa usa las fronteras y provincias de hoy en todas las fechas, porque la población se cuenta según ellas.",
    "where": [
-    "src/religions/panel.ts:262"
+    "src/religions/panel.ts:267"
    ]
   },
   {
@@ -45293,7 +45293,7 @@
    "en": "The religions",
    "es": "Las religiones",
    "where": [
-    "src/religions/panel.ts:204"
+    "src/religions/panel.ts:209"
    ]
   },
   {
@@ -45307,7 +45307,7 @@
    "en": "The religions of {0} through time",
    "es": "Las religiones de {0} a lo largo del tiempo",
    "where": [
-    "src/religions/panel.ts:337"
+    "src/religions/panel.ts:359"
    ]
   },
   {
@@ -46310,7 +46310,7 @@
    "en": "The whole world through time",
    "es": "El mundo entero a lo largo del tiempo",
    "where": [
-    "src/religions/panel.ts:248"
+    "src/religions/panel.ts:253"
    ]
   },
   {
@@ -46359,7 +46359,7 @@
    "en": "The world by religion at any date, and a page about each",
    "es": "El mundo por religión en cualquier fecha, y una página sobre cada una",
    "where": [
-    "src/religions/panel.ts:57"
+    "src/religions/panel.ts:62"
    ]
   },
   {
@@ -46666,7 +46666,8 @@
    "en": "These maps start in 3000 BC.",
    "es": "Estos mapas empiezan en 3000 a. C.",
    "where": [
-    "src/religions/panel.ts:278"
+    "src/religions/panel.ts:283",
+    "src/religions/panel.ts:349"
    ]
   },
   {
@@ -47239,7 +47240,7 @@
    "en": "Thousands of local religions",
    "es": "Miles de religiones locales",
    "where": [
-    "src/religions/panel.ts:386"
+    "src/religions/panel.ts:420"
    ]
   },
   {
@@ -47309,7 +47310,7 @@
    "en": "Through time",
    "es": "En el tiempo",
    "where": [
-    "src/religions/panel.ts:204"
+    "src/religions/panel.ts:209"
    ]
   },
   {
@@ -48722,7 +48723,7 @@
    "en": "Two or three together: too close to call. The thousands of local religions are left out: together they had more people than any other until about 1500, but they were never one religion.",
    "es": "Dos o tres juntas: demasiado parejas para saberlo. Los miles de religiones locales quedan fuera: juntas reunían a más gente que cualquier otra hasta hacia 1500, pero nunca fueron una sola religión.",
    "where": [
-    "src/religions/panel.ts:251"
+    "src/religions/panel.ts:256"
    ]
   },
   {
@@ -54794,7 +54795,7 @@
    "en": "at first",
    "es": "al principio",
    "where": [
-    "src/religions/panel.ts:350"
+    "src/religions/panel.ts:372"
    ]
   },
   {
@@ -55520,7 +55521,7 @@
    "en": "from {0}",
    "es": "desde {0}",
    "where": [
-    "src/religions/panel.ts:350",
+    "src/religions/panel.ts:372",
     "src/ui/filters.ts:43"
    ]
   },
@@ -57335,7 +57336,7 @@
    "where": [
     "src/addons/player.ts:590",
     "src/learn/learn.ts:2929",
-    "src/religions/panel.ts:131",
+    "src/religions/panel.ts:136",
     "src/space/around.ts:1263",
     "src/ui/legend.ts:145"
    ]
@@ -57369,7 +57370,7 @@
     "src/deeptime/deeptime.ts:341",
     "src/layers/packs/lifepast.ts:274",
     "src/master/master.ts:968",
-    "src/religions/panel.ts:239"
+    "src/religions/panel.ts:244"
    ]
   },
   {
@@ -59424,7 +59425,7 @@
    "en": "{0} smaller ones",
    "es": "{0} más pequeñas",
    "where": [
-    "src/religions/panel.ts:295"
+    "src/religions/panel.ts:300"
    ]
   },
   {
@@ -59552,7 +59553,7 @@
    "es": "{0} hoy",
    "where": [
     "src/city3d/viewer.ts:762",
-    "src/religions/panel.ts:376"
+    "src/religions/panel.ts:410"
    ]
   },
   {

@@ -9,6 +9,10 @@ import type { InfoRow } from '../layers/types';
 import { dataUrl } from '../data/store';
 import { zoomable } from './zoom';
 
+export type CardLink = { label: string; href?: string; onClick?: () => void };
+/** A card on screen (showCustom), to change where it stands: what is being dragged in it keeps hold of the finger. */
+export interface CardHandle { readonly shown: boolean; set: (sub: string, links: CardLink[]) => void }
+
 export class CountryCard {
   readonly el: HTMLElement;
   private body: HTMLElement;
@@ -48,7 +52,7 @@ export class CountryCard {
   }
 
   /** Shows arbitrary content (historical polities, battles, quiz feedback...) in the card; `notes` are paragraphs under the rows. */
-  showCustom(iconText: string, title: string, sub: string, rows: InfoRow[], links: { label: string; href?: string; onClick?: () => void }[] = [], notes: string[] = [], image?: Promise<string | null>, extra?: HTMLElement | null) {
+  showCustom(iconText: string, title: string, sub: string, rows: InfoRow[], links: CardLink[] = [], notes: string[] = [], image?: Promise<string | null>, extra?: HTMLElement | null): CardHandle {
     clear(this.body);
     // A picture (from Wikipedia) appears on top once it has loaded, if the card is still open.
     const img = image ? (h('img', { class: 'card-img', alt: '', hidden: true }) as HTMLImageElement) : null;
@@ -56,22 +60,35 @@ export class CountryCard {
       img.addEventListener('load', () => { img.hidden = false; });
       void image!.then((src) => { if (src && img.isConnected) img.src = src; });
     }
-    const actions = h('div', { class: 'card-actions' });
-    for (const l of links) {
-      const el = l.href ? h('a', { class: 'pill', href: l.href, target: '_blank', rel: 'noopener' }, icon(ExternalLink, 16), l.label)
-        : h('button', { type: 'button', class: 'pill' }, l.label);
-      if (l.onClick) el.addEventListener('click', l.onClick);
-      actions.append(el);
-    }
+    const subEl = h('div', { class: 'card-sub' }, sub), actions = h('div', { class: 'card-actions' });
+    let labels = '';
+    const fill = (list: CardLink[]) => {
+      const now = list.map((l) => l.label).join('\n');
+      actions.hidden = !list.length;
+      if (now === labels) return;
+      labels = now;
+      actions.replaceChildren(...list.map((l) => {
+        const el = l.href ? h('a', { class: 'pill', href: l.href, target: '_blank', rel: 'noopener' }, icon(ExternalLink, 16), l.label)
+          : h('button', { type: 'button', class: 'pill' }, l.label);
+        if (l.onClick) el.addEventListener('click', l.onClick);
+        return el;
+      }));
+    };
+    fill(links);
     add(this.body,
       img ? zoomable(img) : null,
-      h('div', { class: 'card-head' }, h('span', { class: 'flag-emoji' }, iconText), h('div', null, h('div', { class: 'card-title' }, title), h('div', { class: 'card-sub' }, sub))),
+      h('div', { class: 'card-head' }, h('span', { class: 'flag-emoji' }, iconText), h('div', null, h('div', { class: 'card-title' }, title), subEl)),
       h('div', { class: 'rows' }, rows.map(rowEl)),
       extra ?? null,
       ...notes.map((n) => h('p', { class: 'card-note' }, n)),
-      links.length ? actions : null);
+      actions);
     this.el.hidden = false;
     this.setCompact(false);
+    const card = this.el;
+    return {
+      get shown() { return subEl.isConnected && !card.hidden; },
+      set(text, list) { if (subEl.textContent !== text) subEl.textContent = text; fill(list); },
+    };
   }
 
   render() {
