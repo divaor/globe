@@ -1092,6 +1092,82 @@ const colour32 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 
 }, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
 
+const colour33 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
+
+	const uv = vTuv;
+	const y = vWPos.y;
+	const far = smoothstep( 25., 140., distance( camPos, vWPos ) );
+	const c = vec3( .8 ).toVar();
+
+	// The room of the Mysteries: a ledge as if of green stone, cinnabar red between dark bands behind the figures (which are a
+	// picture of their own, frieze.ts), a key pattern, slabs of painted marble above.
+
+	const k = fract( uv.x.div( 1.72 ) ).mul( 1.72 );
+	const vein = fbm( vec2( uv.x.mul( 1.3 ), y.mul( 2.6 ) ).add( fbm( vec2( uv.x, y ).mul( 2.1 ) ).mul( 2.4 ) ) );
+	c.assign( vec3( .66, .13, .08 ).mul( add( .9, mul( .16, fbm( vec2( uv.x, y ).mul( 3.1 ) ) ) ) ) );
+	c.assign( mix( c, vec3( .2, .09, .12 ), band( k, 0., .16 ) ) );
+	c.assign( mix( c, vec3( .86, .7, .42 ), max( line( k.sub( .17 ), .008 ), line( k.sub( 1.715 ), .008 ) ).mul( sub( 1., far ) ) ) );
+
+	If( y.lessThan( .82 ), () => {
+
+		c.assign( mix( vec3( .33, .4, .3 ), vec3( .52, .55, .4 ), vein ) );
+		c.assign( mix( c, vec3( .2, .24, .18 ), max( band( y, 0., .1 ), line( fract( uv.x.div( .86 ) ).sub( .5 ), .008 ) ).mul( .7 ) ) );
+		c.assign( mix( c, vec3( .72, .7, .56 ), band( y, .72, .82 ) ) );
+
+	} );
+
+	If( y.greaterThan( 2.52 ), () => {
+
+		// The key pattern, in squares of 12 cm; then the marble, in upright slabs under a moulding.
+		const g = fract( vec2( uv.x.div( .24 ), y.sub( 2.54 ).div( .12 ) ) );
+		const key = max( band( g.y, .0, .2 ), max( band( g.x, .0, .1 ), max( band( g.x, .28, .38 ).mul( band( g.y, .2, .8 ) ), band( g.x, .55, .65 ) ) ) );
+		c.assign( select( y.lessThan( 2.66 ), mix( vec3( .82, .66, .36 ), vec3( .25, .3, .2 ), key ), mix( vec3( .74, .62, .4 ), vec3( .52, .3, .2 ), vein ) ) );
+
+		If( y.greaterThan( 2.7 ), () => {
+
+			const slab = floor( uv.x.div( .62 ) );
+			const tone = h12( vec2( slab, 5. ) );
+			c.assign( mix( select( tone.lessThan( .4 ), vec3( .7, .56, .3 ), select( tone.lessThan( .7 ), vec3( .5, .2, .17 ), vec3( .36, .42, .32 ) ) ), vec3( .8, .74, .6 ), vein.mul( .7 ) ) );
+			c.assign( mix( c, vec3( .2, .14, .1 ), line( fract( uv.x.div( .62 ) ).sub( .01 ), .012 ).mul( sub( 1., far ) ) ) );
+
+		} );
+
+		c.assign( mix( c, vec3( .84, .78, .62 ), band( y, 2.66, 2.72 ) ) );
+
+	} );
+
+	If( y.greaterThan( 3.62 ), () => {
+
+		c.assign( vec3( .86, .82, .7 ) );
+
+	} );
+
+	return srgb( clamp( c, 0., 1. ) );
+
+}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
+
+const colour34 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
+
+	const seed = vExt.x.div( 255. );
+	const uv = vTuv;
+	const near = sub( 1., smoothstep( 3., 11., distance( camPos, vWPos ) ) );
+	const c = vec3( .8 ).toVar();
+
+	// The villas' floors, by their seed: white mosaic; black; red mortar with rows of white chips; white with black lozenges.
+	const stone = h12( floor( uv.div( .017 ) ) );
+	const g = uv.div( .24 );
+	const chips = sub( 1., smoothstep( .07, .12, length( fract( g ).sub( .5 ) ) ) ).mul( sub( 1., smoothstep( 25., 90., distance( camPos, vWPos ) ) ) );
+	const q = abs( fract( uv.div( .62 ) ).sub( .5 ) );
+	const lozenge = sub( 1., smoothstep( .15, .17, q.x.add( q.y ) ) );
+	const white = vec3( .86, .83, .75 );
+	const black = vec3( .15, .14, .14 );
+	c.assign( select( seed.lessThan( .25 ), white, select( seed.lessThan( .5 ), black, select( seed.lessThan( .75 ), mix( vec3( .6, .34, .26 ), white, chips.mul( .85 ) ), mix( white, black, lozenge ) ) ) ) );
+	c.mulAssign( mix( .97, add( .84, mul( .24, stone ) ), near.mul( select( seed.greaterThan( .5 ).and( seed.lessThan( .75 ) ), .3, 1. ) ) ) );
+
+	return srgb( clamp( c, 0., 1. ) );
+
+}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
+
 /** Each material's colour, by its number in MATS: AD 79's and, where it differs, today's. */
 export const COLOURS: Record<number, { then: any; now: any }> = {
   0: { then: colour0, now: colour0 },
@@ -1127,4 +1203,6 @@ export const COLOURS: Record<number, { then: any; now: any }> = {
   30: { then: colour30, now: colour30 },
   31: { then: colour31, now: colour31 },
   32: { then: colour32, now: colour32 },
+  33: { then: colour33, now: colour33 },
+  34: { then: colour34, now: colour34 },
 };

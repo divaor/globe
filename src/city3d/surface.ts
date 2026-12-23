@@ -227,6 +227,10 @@ const MAKE: Record<string, Make> = {
     const t = g.scan('floor', g.xz), big = g.blotches(g.xz, 6).toVar();
     return { c: stain(paint.mul(mix(vec3(1), t.g, 0.9)), ramp(0.5, 0.95, big.x).mul(0.35), col(0.62, 0.56, 0.5)), r: mix(0.42, 0.62, t.r).add(big.y.mul(0.12)), at: g.xz, s: t.s };
   },
+  mosaic: (g, paint) => {
+    const t = g.scan('floor', g.own), big = g.blotches(g.xz, 6).toVar();
+    return { c: stain(paint.mul(mix(vec3(1), t.g, 0.6)), ramp(0.5, 0.95, big.x).mul(0.3), col(0.66, 0.6, 0.53)), r: mix(0.34, 0.55, t.r).add(big.y.mul(0.12)), at: g.own, s: t.s.mul(0.7) };
+  },
   garden: (g, paint) => {
     const green = ramp(0.35, 0.6, g.blotches(g.xz, 6).x).toVar(), a = g.scan('earth', g.xz), b = g.scan('grass', g.xz);
     return { c: paint.mul(mix(a.g, b.g, green)), r: float(0.95), at: g.xz, s: mix(a.s, b.s.mul(1.5), green) };
@@ -254,6 +258,7 @@ const MAKE: Record<string, Make> = {
   oven: simple('clay', { rough: [0.85, 1], times: 0.6 }),
   notice: simple('plaster', { rough: [0.8, 0.95], grain: 0.9 }),
   fresco: simple('fresco', { rough: [0.4, 0.62], grain: 0.6, slope: 0.6 }),
+  frieze: simple('fresco', { rough: [0.34, 0.55], grain: 0.7, slope: 0.6 }),
   plinth: simple('earth', { at: solid, rough: [0.9, 1] }),
   cloth: simple('linen', { rough: [0.85, 1], times: 1.5 }),
 };

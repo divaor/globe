@@ -20,6 +20,7 @@ import { Shade, TierWatch, tierChoice, type Tier, depthBias } from './shade';
 import { fastRays, warmRays } from './rays';
 import { Plants } from './plants';
 import { Crops } from './crops';
+import { loadFrieze } from './frieze';
 import { cardOf } from './fields';
 import { fieldsMap, scenery, type Land } from './scenery';
 import { Clouds } from './clouds';
@@ -85,7 +86,14 @@ export interface Town {
 }
 /** Outside the walls (Phase 4): what the town has inside them, and the sky's light on the meshes' vertices from byte `light` of
  * their file on. */
-type Port = Pick<Town, 'places' | 'kinds' | 'labels' | 'spots' | 'meshes' | 'bin'> & { light: number; /** What is in a walker's way, and what is paved over the water: rings, x east, z south. */ solid: XY[][]; decks: XY[][] };
+type Outside = Pick<Town, 'places' | 'kinds' | 'spots' | 'meshes' | 'bin'> & {
+  /** Their names: AD 79's alone, or of `both` times. */
+  labels: (Town['labels'][number] & { both?: boolean })[]; light: number;
+  /** What is in a walker's way (`solidNow`: today), and what is paved over the water: rings, x east, z south. */
+  solid: XY[][]; solidNow?: XY[][]; decks: XY[][];
+  /** Its own roads, and the maps for walkers of the ground round it (scripts/data/city3d/walk.mjs). */
+  streets?: { lines: XY[][] }[]; walks?: string[];
+};
 export type Epoch = 'then' | 'now' | 'compare';
 export type View = 'fly' | 'walk';
 /** three.js layers: AD 79 and today. A mesh on both is on both. */
@@ -97,13 +105,15 @@ const STREET_MATS = new Set(['paving', 'basalt', 'sidewalk', 'kerb']);
 const OUTSIDE_MATS = new Set(['roof', 'plaster-out', 'ruin', 'ruinfloor', 'meadow', 'tree']);
 /** The kinds of the town's landmarks, drawn in simple forms (v0.83.0). */
 const LANDMARK_KINDS = new Set(['forum', 'temple', 'basilica', 'theatre', 'amphitheatre', 'baths', 'palaestra', 'public', 'water', 'arch', 'quadriporticus', 'palaestra-large', 'gate', 'tower']);
-const GROUND_MATS = new Set(['paving', 'basalt', 'sidewalk', 'stone', 'floor', 'ruinfloor', 'garden', 'marble', 'kerb', 'meadow', 'sand', 'slabs']);
+const GROUND_MATS = new Set(['paving', 'basalt', 'sidewalk', 'stone', 'floor', 'ruinfloor', 'garden', 'marble', 'kerb', 'meadow', 'sand', 'slabs', 'mosaic']);
 export const t5 = (t: T5 | undefined) => (t ? t[lang() as Lang5] ?? t.en : '');
 const EYE = 1.6;
 /** How far away the small things are still drawn (m), Look 4: a pot a metre high is some two pixels there. */
 const SEEN_TO: Record<string, number> = { amphora: 380, counter: 380, oven: 380, mill: 380, jar: 260, notice: 260, basket: 220, produce: 220, bronze: 220, cloth: 320 };
 /** What stands out before the shops only while they are open. */
 const GOODS = new Set(['basket', 'produce']);
+/** And how near the insides of the villas are drawn: what is seen of them through a door or over a court. */
+const INSIDE_TO: Record<string, number> = { frieze: 90, mosaic: 260, 'plaster-in': 420, wood: 320, column: 420, oven: 160, bronze: 90, water: 420, stone: 500 };
 /** The sky's share on the ground below which the eye starts to get used to the dark: less than any street has. */
 const DAYLIGHT = 0.17;
 
@@ -122,7 +132,7 @@ const VIEWS: Record<string, { cam: [number, number, number]; at: [number, number
 const AIR = 0.0012;
 
 /** The country round the town that can be looked at and walked in: west, south, east and north of the crossroads (m). */
-const OUT: [number, number, number, number] = [-1250, -1500, 1250, 1050];
+const OUT: [number, number, number, number] = [-1520, -1500, 1250, 1360];
 
 /** The slider's hours: from the bakers' first fires to the last bar's closing (scripts/data/city3d/hours.mjs). */
 const FIRST_HOUR = 4, LAST_HOUR = 23.95;
@@ -174,7 +184,7 @@ export class City3DView {
     /** The houses' insides (v0.85.0): 'none' (no such file), 'loading', 'ready' or 'error'. */
     inside: 'none' as 'none' | 'loading' | 'ready' | 'error',
     /** Whether the harbour is there. */
-    port: false,
+    outside: 0,
     /** The scanned surfaces' pictures in use: 512 or 1024 px, 0 none. */
     scans: 0,
   };
@@ -372,17 +382,17 @@ export class City3DView {
     ro.observe(this.el);
     this.cleanup.push(() => ro.disconnect());
 
-    let plan: Plan, buf: ArrayBuffer, town: Town | null, tbuf: ArrayBuffer | null, townLight: TownLight, port: Port | null;
+    let plan: Plan, buf: ArrayBuffer, town: Town | null, tbuf: ArrayBuffer | null, townLight: TownLight, outside: Outside[];
     const noTown = (e: unknown) => this.fail(L('The town could not be loaded; check the connection and try again.', 'No se pudo cargar la ciudad; revisa la conexión y vuelve a intentarlo.'), String(e));
     try {
       const get = <T>(f: string) => fetch(dataUrl(`${f}.json`)).then((r) => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json() as Promise<T>; });
-      [plan, buf, town, tbuf, townLight, port] = await Promise.all([
+      [plan, buf, town, tbuf, townLight, outside] = await Promise.all([
         get<Plan>(this.def.file), loadBin(dataUrl(`${this.def.file}.bin`)),
         this.def.town ? get<Town>(this.def.town) : Promise.resolve(null),
         this.def.town ? loadBin(dataUrl(`${this.def.town}.bin`)) : Promise.resolve(null),
         TownLight.load(this.folder, renderer, loadBin, this.info.hour),
-        // (Without it the town ends at its walls.)
-        this.def.port ? get<Port>(this.def.port).catch(() => null) : Promise.resolve(null),
+        // (Without them the town ends at its walls.)
+        Promise.all((this.def.outside ?? []).map((f) => get<Outside>(f).catch(() => null))).then((l) => l.filter((o) => o !== null)),
         // The scanned surfaces, small ones first; without them the town is drawn plain.
         this.scans.load(512, small ? 4 : 8).then(() => { this.info.scans = this.scans.size; }),
       ]);
@@ -390,9 +400,9 @@ export class City3DView {
       return noTown(e);
     }
     if (this.closed) { townLight.dispose(); return; }
-    if (town && port) {
-      town.places.push(...port.places); town.labels.push(...port.labels.map((l) => ({ ...l, epoch: 'then' as const }))); town.spots.push(...port.spots);
-      Object.assign(town.kinds, port.kinds);
+    if (town) for (const o of outside) {
+      town.places.push(...o.places); town.labels.push(...o.labels.map((l) => (l.both ? l : { ...l, epoch: 'then' as const }))); town.spots.push(...o.spots);
+      Object.assign(town.kinds, o.kinds);
     }
     this.townLight = townLight;
     this.plan = plan;
@@ -463,7 +473,7 @@ export class City3DView {
     controls.maxDistance = town ? 2600 : 420;
     controls.zoomToCursor = true;
     // The target stays over the town: the crossroads, the whole town inside its walls, or the country a kilometre round it.
-    this.reach = town ? (port ? OUT : town.bounds) : [-plan.half - 20, -plan.half - 20, plan.half + 20, plan.half + 20];
+    this.reach = town ? (outside.length ? OUT : town.bounds) : [-plan.half - 20, -plan.half - 20, plan.half + 20, plan.half + 20];
     controls.addEventListener('change', () => this.within(controls.target));
     this.controls = controls;
     if (town) {
@@ -497,7 +507,7 @@ export class City3DView {
     this.placeSun();
     if (town?.inside && this.def.town) await this.loadInside(this.def.town, town.inside);
     if (town) await this.loadWalkMap(); // so that Walk stands where the camera is at once
-    if (port) await this.loadPort(port);
+    for (const o of outside) await this.loadOutside(o);
     // Then, on computers, the scans at twice the size: a phone's screen would not show the difference.
     if (!small && !matchMedia('(pointer: coarse)').matches && !this.closed) await this.scans.load(1024, 8);
     this.info.scans = this.scans.size;
@@ -512,8 +522,8 @@ export class City3DView {
     this.thinned.copy(p); this.goodsOut = out;
     for (const m of this.meshes) {
       // (What stands outside the walls throws no shadow that shows from the town.)
-      if (m.userData.shades) m.castShadow = p.distanceTo((m.userData.ball as THREE.Sphere).center) - (m.userData.ball as THREE.Sphere).radius < 450;
-      const to = SEEN_TO[m.userData.mat as string];
+      if (m.userData.shades) m.castShadow = p.distanceTo((m.userData.ball as THREE.Sphere).center) - (m.userData.ball as THREE.Sphere).radius < 300;
+      const to = SEEN_TO[m.userData.mat as string] ?? (m.userData.outside ? INSIDE_TO[m.userData.mat as string] : undefined);
       // (The baskets before the shops are taken in for the night.)
       if (to) m.visible = (out || !GOODS.has(m.userData.mat as string)) && p.distanceTo((m.userData.ball as THREE.Sphere).center) - (m.userData.ball as THREE.Sphere).radius < to;
     }
@@ -548,20 +558,23 @@ export class City3DView {
   }
 
   /** What stands outside the walls, once it is there. */
-  private port: Port | null = null;
-  /** The harbour, the ships and what else stands outside the walls: after the town. */
-  private async loadPort(port: Port) {
+  private readonly outskirts: Outside[] = [];
+  /** The harbour and the ships, the villas and the tombs: after the town. */
+  private async loadOutside(o: Outside) {
     try {
-      const buf = await loadBin(dataUrl(this.folder + port.bin));
+      const [buf, ...maps] = await Promise.all([o.bin, ...(o.walks ?? [])].map((f) => loadBin(dataUrl(this.folder + f))));
       if (this.closed) return;
-      this.addMeshes(port.meshes, buf, this.mats, true, new VertexLight(new Uint8Array(buf, port.light)), true);
+      this.addMeshes(o.meshes, buf, this.mats, true, new VertexLight(new Uint8Array(buf, o.light)), true);
       this.info.meshes = this.meshes.length;
       this.info.bytes += buf.byteLength;
-      this.info.port = true;
-      this.port = port;
-      delete this.country.then;
+      this.outskirts.push(o);
+      this.thinned.x = NaN; // (what of it is seen from here)
+      if (o.meshes.some((m) => m.mat === 'frieze')) void loadFrieze(dataUrl(`${this.folder}frieze.jpg`), this.renderer!.getMaxAnisotropy()).then(() => { if (!this.closed) this.placeShadow(true); }).catch(() => { /* the walls stay red */ });
+      this.near.push(...maps.map((b) => WalkMap.read(b)));
+      this.info.outside = this.outskirts.length;
+      delete this.country.then; delete this.country.now;
       this.placeShadow(true);
-    } catch { /* the shore stays empty */ }
+    } catch { /* the land there stays empty */ }
   }
 
   /** The insides of the houses to walk into: after the town is on the screen, so it shows sooner. */
@@ -629,7 +642,7 @@ export class City3DView {
         mesh.userData.mat = m.mat;
         mesh.userData.shades = outside && mesh.castShadow;
         if (SEEN_TO[m.mat] || outside) mesh.userData.ball = geo.boundingSphere!.clone().applyMatrix4(mesh.matrix);
-        mesh.userData.town = inTown;
+        mesh.userData.town = inTown; mesh.userData.outside = outside;
         fastRays(mesh);
         this.scene.add(mesh);
         this.meshes.push(mesh);
@@ -945,6 +958,14 @@ export class City3DView {
    * street where the map doesn't say, or has nothing near. */
   private stand(p: Spot, yaw: number | null) {
     if (this.outside(...p)) {
+      // Where a finer map reaches (the villas, the road of tombs), at the nearest place clear of the walls.
+      const fine = this.near.find((m) => m.holds(p))?.near(this.time, p, 12);
+      if (fine) {
+        this.walk.pos.set(fine[0], this.footing(...fine), fine[1]);
+        Object.assign(this.walk, { yaw: yaw ?? this.longestView(fine), pitch: -0.04, goal: null, way: [], look: null, after: null });
+        this.landed = true;
+        return;
+      }
       // On the open land; on its bank, if the place is in the water.
       const land = this.land![this.time], under = () => this.groundAt(x, z, this.time, Math.max(land.at(x, z), land.sea) + 3);
       let [x, z] = p, y = under();
@@ -991,7 +1012,7 @@ export class City3DView {
     for (let k = 0; k < 16; k++) {
       const yaw = (k / 8) * Math.PI;
       let m = 0;
-      while (m < 60 && this.walkMap?.clear(this.time, q, [q[0] - Math.sin(yaw) * (m + 3), q[1] - Math.cos(yaw) * (m + 3)])) m += 3;
+      while (m < 60 && this.mapAt(q)?.clear(this.time, q, [q[0] - Math.sin(yaw) * (m + 3), q[1] - Math.cos(yaw) * (m + 3)])) m += 3;
       if (m > best.m) best = { m, yaw };
     }
     return best.yaw;
@@ -1000,7 +1021,7 @@ export class City3DView {
   /** Puts the walker on the street nearest to a place (not at its very end), looking along its longer part. */
   private startOnStreet(p: XY) {
     let best = { d: Infinity, line: null as XY[] | null, s: 0 };
-    for (const st of [...(this.plan?.streets ?? []), ...(this.town?.streets ?? [])]) for (const l of st.lines) {
+    for (const st of this.streets()) for (const l of st.lines) {
       let acc = 0;
       for (let i = 1; i < l.length; i++) {
         const r = segDist(p, l[i - 1], l[i]), L_ = Math.hypot(l[i][0] - l[i - 1][0], l[i][1] - l[i - 1][1]);
@@ -1071,11 +1092,13 @@ export class City3DView {
   /** Where one can walk outside the walls (Phase 4), in squares of 2.5 m: not in the water, up a cliff or through a house. Worked
    * out the first time somebody goes there. */
   private readonly country: Partial<Record<Time, WalkMap>> = {};
+  /** Finer maps of the ground round what one can walk into out there. */
+  private readonly near: WalkMap[] = [];
   private countryMap(): WalkMap {
     const time = this.time, had = this.country[time];
     if (had) return had;
     const land = this.land![time], cell = 2.5, [x0, y0, x1, y1] = OUT, X = x0 - 50, Z = -y1 - 50, w = Math.ceil((x1 - x0 + 100) / cell), h = Math.ceil((y1 - y0 + 100) / cell), at = (i: number, j: number): Spot => [X + (i + 0.5) * cell, Z + (j + 0.5) * cell];
-    const y = new Float32Array(w * h), shut = new Uint8Array(w * h), port = time === 'then' ? this.port : null;
+    const y = new Float32Array(w * h), shut = new Uint8Array(w * h);
     for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) y[j * w + i] = land.at(...at(i, j));
     /** Marks the squares whose middle is in a ring, or `grown` metres off its sides. */
     const over = (l: XY[], grown: number, each: (p: Spot, k: number) => void) => {
@@ -1087,42 +1110,53 @@ export class City3DView {
       if (grown) for (let n = 1; n < ring.length; n++) over([ring[n - 1], ring[n]], grown, (p, k) => { if (segDist(p, ring[n - 1], ring[n]).d < grown) shut[k] = v; });
     };
     for (let j = 1; j < h - 1; j++) for (let i = 1; i < w - 1; i++) { const k = j * w + i; if (y[k] < land.sea - 0.15 || Math.hypot(y[k + 1] - y[k - 1], y[k + w] - y[k - w]) > 0.95 * 2 * cell) shut[k] = 1; }
-    for (const r of port?.decks ?? []) fill(r, 0);
-    for (const r of port?.solid ?? []) fill(r, 1, 0.9);
+    if (time === 'then') for (const o of this.outskirts) for (const r of o.decks) fill(r, 0);
+    for (const o of this.outskirts) for (const r of (time === 'then' ? o.solid : o.solidNow) ?? []) fill(r, 1, 0.9);
     fill(this.town!.ring.map(([a, b]) => [a, -b]), 1, 2.6);
     return (this.country[time] = WalkMap.country(time, [w, h], [X, Z], cell, (i, j) => i > 0 && j > 0 && i < w - 1 && j < h - 1 && !shut[j * w + i]));
+  }
+  /** The finer map of a place, inside the walls or out. */
+  private mapAt(p: Spot) { return this.near.find((m) => m.holds(p)) ?? (this.outside(...p) ? null : this.walkMap); }
+  /** The way over the open land from one place outside the walls to another: on the finer maps where they reach, across the
+   * country between. */
+  private across(from: Spot, to: Spot): Spot[] | null {
+    const { time } = this, country = this.countryMap(), [a, b] = [from, to].map((p) => this.near.find((m) => m.holds(p)) ?? null);
+    const dist = (p: Spot, q: Spot) => Math.hypot(p[0] - q[0], p[1] - q[1]), reach = 30;
+    if (a && a === b) { const end = a.near(time, to, 4, from) ?? a.near(time, to, 4), way = end && a.way(time, from, [end], 500); if (way) return way; }
+    /** From a place on a finer map to its edge, on the side that a goal lies on. */
+    const leave = (m: WalkMap, p: Spot, goal: Spot) => m.way(time, p, m.edge(time).filter((q) => country.near(time, q, 0)).sort((q, r) => dist(q, goal) - dist(r, goal)).slice(0, 12), 500);
+    const out = a ? leave(a, from, to) : [], back = b ? leave(b, b.near(time, to, 4) ?? to, from) : [];
+    if (!out || !back) return null;
+    const p = out[out.length - 1] ?? from, q = back[back.length - 1] ?? country.near(time, to, reach), way = q && country.way(time, p, [q], 700);
+    return way ? [...out, ...way, ...back.slice(0, -1).reverse(), ...(b ? [b.near(time, to, 4) ?? to] : [])] : null;
   }
   /** Walks to a place outside the walls, or in from there: across the country round what is in the way, and through the gate
    * that is nearest on foot. False: no way was found. */
   private walkOutside(from: Spot, to: Spot): boolean {
-    const w = this.walk, here = this.outside(...from), there = this.outside(...to), map = this.countryMap(), { time } = this, reach = 30;
+    const w = this.walk, here = this.outside(...from), there = this.outside(...to), map = this.countryMap(), { time } = this;
+    const long = (p: Spot, way: Spot[]) => way.reduce((s, q, i) => s + Math.hypot(q[0] - (way[i - 1] ?? p)[0], q[1] - (way[i - 1] ?? p)[1]), 0);
     /** On from the last corner straight to the place itself, as far as the first wall: into a house, say. */
     const last = (end: Spot) => { w.after = () => { if (Math.hypot(end[0] - to[0], end[1] - to[1]) > 0.5) w.goal = new THREE.Vector3(to[0], 0, to[1]); }; };
     if (here && there) {
-      const end = map.near(time, to, reach), way = end && map.way(time, from, [end], 500);
-      if (!way) return false;
-      this.follow(way, 16); last(end);
+      const way = this.across(from, to);
+      if (!way?.length) return false;
+      this.follow(way, 16); last(way[way.length - 1]);
       return true;
     }
-    // From the place outside to the nearest gate, whichever way it is walked.
-    const gates = this.gateways(), far = map.near(time, there ? to : from, reach), outs = gates.flatMap((g) => { const q = map.near(time, g.out, 8); return q ? [{ g, q }] : []; });
-    const line = far && map.way(time, far, outs.map((o) => o.q), 700), gate = line && outs.find((o) => Math.hypot(o.q[0] - line[line.length - 1][0], o.q[1] - line[line.length - 1][1]) < 4)?.g;
-    if (!gate) return false;
-    if (there) {
-      // By that gate, or by the next one that a way through the town is found to.
-      for (const o of [outs.find((q) => q.g === gate)!, ...outs.filter((q) => q.g !== gate).sort((a, b) => Math.hypot(a.q[0] - from[0], a.q[1] - from[1]) - Math.hypot(b.q[0] - from[0], b.q[1] - from[1])).slice(0, 3)]) {
-        const town = this.walkMap!.way(time, from, [o.g.in], 90);
-        if (!town) continue;
-        const across = o.g === gate ? line : map.way(time, far, [o.q], 900);
-        if (!across) continue;
-        this.follow([...town, o.g.out, ...across.slice(0, -1).reverse(), far], 16); last(far);
-        return true;
-      }
-      return false;
-    } else {
-      this.follow([far, ...line, gate.out, gate.in], 16);
-      w.after = () => this.walkTo(...to);
+    // By whichever of the nearest gates the way is shortest.
+    const place = there ? to : from, inner = there ? from : to, gates = this.gateways().map((g) => ({ g, d: Math.hypot(g.out[0] - place[0], g.out[1] - place[1]) + 0.5 * Math.hypot(g.in[0] - inner[0], g.in[1] - inner[1]) })).sort((a, b) => a.d - b.d);
+    let best: { long: number; way: Spot[]; end: Spot } | null = null;
+    for (const { g } of gates.slice(0, 3)) {
+      const q = map.near(time, g.out, 8), way = q && (there ? this.across(q, to) : this.across(from, q));
+      if (!q || !way?.length) continue;
+      const town = there ? this.walkMap!.way(time, from, [g.in], 90) : [];
+      if (!town) continue;
+      const all = there ? [...town, g.out, ...way] : [...way, g.out, g.in], l = long(from, all) + (there ? 0 : Math.hypot(g.in[0] - to[0], g.in[1] - to[1]));
+      if (!best || l < best.long) best = { long: l, way: all, end: way[way.length - 1] };
     }
+    if (!best) return false;
+    this.follow(best.way, 16);
+    if (there) last(best.end); else w.after = () => this.walkTo(...to);
     return true;
   }
 
@@ -1134,10 +1168,12 @@ export class City3DView {
     w.way = way; w.turn = true; w.look = null; w.speed = Math.min(most, Math.max(3.2, long / 7));
   }
 
+  /** The streets of the town, and the roads outside it that have their own maps. */
+  private streets(): { lines: XY[][] }[] { return [...(this.plan?.streets ?? []), ...(this.town?.streets ?? []), ...this.outskirts.flatMap((o) => o.streets ?? [])]; }
   /** Every place in the middle of the streets within so many metres of the walker. */
   private streetSpots(reach: number): Spot[] {
     const { x, z } = this.walk.pos, out: Spot[] = [];
-    for (const st of [...(this.plan?.streets ?? []), ...(this.town?.streets ?? [])]) for (const l of st.lines) for (let i = 1; i < l.length; i++) {
+    for (const st of this.streets()) for (const l of st.lines) for (let i = 1; i < l.length; i++) {
       const [a, b] = [l[i - 1], l[i]];
       if (segDist([x, -z], a, b).d > reach) continue;
       const n = Math.ceil(Math.hypot(b[0] - a[0], b[1] - a[1]) / 0.5) || 1;
@@ -1151,7 +1187,7 @@ export class City3DView {
 
   /** Back to the street on foot, by the doors; or straight there, where walls close the walker in. */
   walkOut() {
-    const { pos } = this.walk, map = this.walkMap;
+    const { pos } = this.walk, map = this.mapAt([pos.x, pos.z]);
     this.hideCard();
     this.walk.goal = null; this.walk.after = null;
     for (const reach of [40, 120]) {
@@ -1167,14 +1203,15 @@ export class City3DView {
   /** The way to look from a place on a street: along it, where the view is longest (not at the wall opposite). */
   private alongStreet(q: Spot): number | null {
     let best = { d: 1, dir: null as number | null };
-    for (const st of [...(this.plan?.streets ?? []), ...(this.town?.streets ?? [])]) for (const l of st.lines) for (let i = 1; i < l.length; i++) {
+    const map = this.mapAt(q);
+    for (const st of this.streets()) for (const l of st.lines) for (let i = 1; i < l.length; i++) {
       const { d } = segDist([q[0], -q[1]], l[i - 1], l[i]);
       if (d < best.d) best = { d, dir: Math.atan2(l[i][1] - l[i - 1][1], l[i][0] - l[i - 1][0]) };
     }
     if (best.dir === null) return null;
     const free = (dir: number) => {
       let m = 0;
-      while (m < 40 && this.walkMap?.clear(this.time, q, [q[0] + Math.cos(dir) * (m + 4), q[1] - Math.sin(dir) * (m + 4)])) m += 4;
+      while (m < 40 && map?.clear(this.time, q, [q[0] + Math.cos(dir) * (m + 4), q[1] - Math.sin(dir) * (m + 4)])) m += 4;
       return m;
     };
     const dir = free(best.dir) >= free(best.dir + Math.PI) ? best.dir : best.dir + Math.PI;
@@ -1264,7 +1301,7 @@ export class City3DView {
   private offerOut(now: number) {
     if (now - this.outAt < 300) return;
     this.outAt = now;
-    const p: Spot = [this.walk.pos.x, this.walk.pos.z], map = this.walkMap;
+    const p: Spot = [this.walk.pos.x, this.walk.pos.z], map = this.mapAt(p);
     let near: Spot | null = null, d = 25;
     for (const q of this.streetSpots(25)) { const e = Math.hypot(q[0] - p[0], q[1] - p[1]); if (e < d) { d = e; near = q; } }
     this.outEl.hidden = !!near && (map ? map.clear(this.time, p, near) : d < 5);

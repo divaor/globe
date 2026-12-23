@@ -988,8 +988,8 @@ are drawn like bar counters; nobody else treads or sweeps; the men at the mills 
 | Step | What it brings | Status |
 |---|---|---|
 | 1. The shore, the river and the harbour | The coast of AD 79 as geologists mapped it; the lagoon with its quay and ships; walking out of the gates | On the website (PR #148) |
-| 2. The fields | Vines on their stakes, olives, orchards, grain, kitchen gardens; the vineyards and food gardens inside the walls | Built |
-| 3. Farm villas and tombs | The Villa of the Mysteries in detail, the Villa of Diomedes, the road of tombs, a farm with its press and cellar | Planned |
+| 2. The fields | Vines on their stakes, olives, orchards, grain, kitchen gardens; the vineyards and food gardens inside the walls | On the website (PR #149) |
+| 3. Farm villas and tombs | The Villa of the Mysteries in detail, the Villa of Diomedes, the road of tombs, a farm with its press and cellar | Built |
 | 4. People at work, and the farming year | Dockers, boatmen and farmhands; the date slider, October by default | Planned |
 
 **Decided** (2026-12-22): about a kilometre round the walls is drawn in detail, and the fields stay simple beyond it; the day
@@ -1042,7 +1042,7 @@ the town is on the screen. Not yet tried on a phone.
 **Still short:** nobody is there yet: no dockers, no boatmen (step 4); the carts still turn back at the gates; no recording of waves or gulls; the ships lie still; the river has no bridge; ships and houses are not
 mirrored in the water.
 
-### Step 2: The fields (built)
+### Step 2: The fields (on the website since 2026-12-23)
 
 **What it brings.**
 
@@ -1093,6 +1093,58 @@ under 1 ms. The town's files are 0.1 MB more in all. Not yet tried on a phone.
 drawn as broad leaves, not lobed; the vines in the fields bear no grapes, all picked; hazel, walnut and poplar are missing; the
 gardens at the Inn of Euxinus and in Regions III and IX, whose plans OpenStreetMap does not have, are not marked out.
 
+### Step 3: Farm villas and tombs (built)
+
+**What it brings,** in AD 79 and as it stands today:
+
+- **The road of tombs,** 230 m of it from the Herculaneum Gate: its lava paving with footways, some thirty tombs and walled plots
+  (the benches of Mamia and Veius, the temple of the Istacidii, the round tomb, the altars of Calventius Quietus and Naevoleia
+  Tyche, the open-air dining room), two rows of shops behind arcades, the Villa of the Mosaic Columns and the Villa of Cicero.
+- **The Villa of Diomedes** on its two levels: the court one steps into from the road, the baths, the bedroom with the bow window,
+  the terrace, steps down to the great garden with its pond, its arbour and the walk of pillars round it.
+- **The Villa of the Mysteries,** room by room, on its terrace of arches: the bow window to the sea, the atrium, the peristyle,
+  the baths, the kitchen yard, the wine press with its ram's head, the cellar of sunken jars; and the painted room.
+- **A farm:** Villa Regina at Boscoreale, where it was found, 1.3 km beyond the gate: the yard, the press, eighteen jars under the
+  open sky, the threshing floor, vines all round. Today it lies in its pit.
+- **On foot** one can walk from the town through the gate and into nearly every room. Five more places in Go to, 24 cards in five
+  languages, names that show in both times.
+
+**What it rests on.** Where everything stands, and the outlines of the tombs: OpenStreetMap (seven small squares of its map, 4 MB,
+fetched on 2026-12-23; `osm-villas.json` keeps 16 kB of them). The rooms are measured on the excavators' plans: Maiuri's of the
+Mysteries (1931) and De Caro's of Villa Regina (1994), as pompeii.pictures shows them, and La Vega's of Diomedes (1774). Laid on
+OpenStreetMap's outlines they agree to 0.7 m (Mysteries) and 0.4 m (Regina); La Vega's street wall is 1 m off. The tombs' shapes
+and stories: August Mau, *Pompeii, Its Life and Art* (1902), chapter 50.
+
+**How sure.** Walls, floors and tombs: surviving or recorded. Roofs, windows, paints and the tombs' upper parts: reconstructed. The
+Villa of Cicero was covered again in 1763; its place is known, its shape here is drawn after others. The figures of the painted
+room are an impression, not a copy: the town's own people, posed in the painting's order, drawn flat, all of them clothed. A
+photograph of the frieze itself would need a download, which has not been asked for.
+
+**How it is made.**
+
+- `extract-villas.mjs` keeps what OpenStreetMap maps out there; `villa-plans.mjs` has the three plans: each wall with its doors and
+  windows, each room with its paint, floor and ceiling, each roof.
+- `build-villas.mjs` builds it all for both times (`villas.json`, `villas.bin`): a wall's two sides are painted as the rooms they
+  look into. What it shares with the harbour's builder moved to `outside.mjs`; the harbour's file came out the same to the byte.
+- `frieze.py` (Blender) poses 29 figures and makes them look painted (`frieze.jpg`, 0.4 MB); `frieze.ts` lays them on the walls.
+- `site.ts` has the ground levelled under the villas and their terraces (`PADS`), the road of tombs as OpenStreetMap has it, and
+  the road that leaves it for the Mysteries and Vesuvius.
+- `walk.mjs` makes three more walking maps, for the ground round the tombs, the Mysteries and the farm; `viewer.ts` joins them to
+  the map of the open country.
+- `scripts/test/villas.mjs` (in `check:data`): the plans on their outlines, level ground, 13 ways on foot in each time, nothing
+  growing in the rooms, the painted room, the cards.
+
+**Measured** (headless Edge on a desktop with an RTX 4070 SUPER, 1280 × 900, WebGPU, frames counted with no limit on their rate). The
+computer was slower than the day before, so the build of step 2 was timed again beside this one, on the full tier: from the air
+18.0 ms then and 19.4 now, the forum 13.8 and 14.6, the crossroads 17.1 and 15.4. The new places take 8 to 12 ms on the full tier and
+3 to 4 on the light one; on WebGL 2 at a phone's size 3 ms. New download: 2.2 MB, after the town is on the screen. Not yet tried on
+a phone.
+
+**Still short:** nobody is there: no travellers, no mourners, no farmhands (step 4). The house of the Mosaic Columns is closed, for its
+rooms were never fully dug, and so is the Villa of Cicero. The vaults under the Mysteries and the wine cellar of Diomedes can't be
+entered. The other roads of tombs, before the Nuceria, Stabiae, Vesuvius and Nola Gates, are not there yet. At Villa Regina the vines
+planted again today are missing. Rooms far from a window are dark, as they were; there are no lamps in them at night.
+
 ### What the phase covers
 
 - **Outside the walls:** vineyards, olive and fruit trees, market gardens; the port and the shore as it was in AD 79 (step 1).
@@ -1107,8 +1159,7 @@ gardens at the Inn of Euxinus and in Regions III and IX, whose plans OpenStreetM
 
 1. **The date slider and the default day:** answered: October by default, the slider in the last step.
 2. **How far out to build:** answered: about a kilometre.
-3. **What data to use for the ancient landscape:** answered for the shore and the river (step 1). For step 3 the villas' walls
-   are on OpenStreetMap, west of what is kept in `osm-city.json`: a few small downloads, to be agreed first.
+3. **What data to use for the ancient landscape:** answered: the shore and the river (step 1), the villas and tombs (step 3).
 
 ## Phase 5: Tours and finishing (planned)
 
@@ -1231,10 +1282,12 @@ gardens at the Inn of Euxinus and in Regions III and IX, whose plans OpenStreetM
 | `scripts/data/city3d/townsfolk.py`, `public/data/city3d/people/` | The script that dresses the people in Blender (cloth simulation) and packs them for the app, and its files |
 | `src/city3d/surface.ts`, `colours.ts`, `scans.ts`, `scans.json` | The surfaces: the scans with their wear and weather, the paint, the pictures' loading, the list of layers |
 | `scripts/data/city3d/textures.mjs`, `public/data/city3d/scans/` | The script that makes the scanned surfaces' pictures, and the pictures |
-| `scripts/data/city3d/walk.mjs`, `src/city3d/walkmap.ts` | Where one can walk, worked out from the meshes (after the two builds), and the app's search for the way; its file is `walk.bin` |
+| `scripts/data/city3d/walk.mjs`, `src/city3d/walkmap.ts` | Where one can walk, worked out from the meshes (after the two builds), and the app's search for the way; its files are `walk.bin` and, outside the walls, `walk-tombs.bin`, `walk-misteri.bin` and `walk-farm.bin` |
 | `scripts/data/city3d/light.mjs`, `src/city3d/townlight.ts` | The town's light worked out ahead of time (after the two builds), and the app's look-up of it; its files are `light.*`, `sky-*`, `sun-*` and `lamps-*` beside the meshes |
 | `src/city3d/plants.ts`, `grow.ts`, `leaves.ts` | The trees and shrubs: which version of each is drawn, how they are grown, how they are drawn |
 | `scripts/data/city3d/pompeii/build-port.mjs`, `port-texts.mjs` | What stands outside the walls, and its cards (Phase 4); its files are `port.json` and `port.bin` |
+| `scripts/data/city3d/pompeii/build-villas.mjs`, `villa-plans.mjs`, `villa-texts.mjs`, `extract-villas.mjs`, `frieze.py` | The road of tombs, the villas and the farm (Phase 4, step 3): the builder, the plans, the cards, the map's extract, the painted room's figures; the files are `villas.json`, `villas.bin` and `frieze.jpg` |
+| `scripts/data/city3d/pompeii/outside.mjs` | What the two builders outside the walls share |
 | `scripts/data/city3d/land.mjs`, `src/city3d/site.ts`, `fields.ts` | The fields round the town and where every plant stands (after the builds); the land's shape and the fields' layout, which both the script and the app use; its files are `land-*.jpg`, `plants.bin` and `crops.bin` |
 | `scripts/data/city3d/pompeii/plots.mjs` | The ground farmed inside the walls: where, what grew there, the cards (and those of the fields outside) |
 | `src/city3d/crops.ts`, `strips.ts` | What is grown in rows: which plants stand near the walker, how the rows are drawn further off |
