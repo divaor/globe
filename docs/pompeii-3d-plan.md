@@ -24,7 +24,7 @@ the app before Phase 3.
 | Look 3. Light and air | Sky light and bounced light, clouds, haze, sunbeams, an eye that adapts indoors | On the website (PR #138); 60 fps on Diego's phone | After v0.87.0, no version yet |
 | Look 4. Trees and the far town | The grown trees near and far, the fields and Vesuvius, small things left out from the air | On the website (PR #139); 55 to 60 fps on Diego's phone, 24 to 44 in the forum | After v0.87.0, no version yet |
 | 3. People and their day | Better-looking people (now MakeHuman's CC0 bodies) with daily plans, animals, carts, sound, follow a person | In four steps, all on the website: the people (PR #140), their day (PR #142), the animals and carts (PR #143), following someone and the sound (PR #146) | After v0.87.0, no version yet |
-| 4. Countryside and farming | Vineyards, olive groves, gardens, farm villas, the river port, the farming year | Planned | |
+| 4. Countryside and farming | Vineyards, olive groves, gardens, farm villas, the river port, the farming year | In four steps; the first (the shore, the river and the harbour) is built | |
 | 5. Tours and finishing | Guided tours, quizzes, How sure polished, the eruption question | Planned | |
 | 6. The second city | The same tools for a new city and a new style of building | Planned | |
 
@@ -633,8 +633,8 @@ before.
 
 **Diego's feedback.** "Phase 1 feels very smooth."
 
-**Carried over.** The old coastline is still the hand-drawn sketch from Phase 0, enough to see where one is but not
-to measure. It belongs with the countryside in Phase 4.
+**Carried over.** The old coastline was still the hand-drawn sketch from Phase 0, enough to see where one is but not
+to measure. Phase 4, step 1 replaced it.
 
 ## Phase 2: Street level (v0.84.0, v0.85.0)
 
@@ -985,12 +985,70 @@ for the next change that does so.
 4. **How to show enslaved people:** answered, above.
 5. **One release or two:** answered: four steps, each on the website when it is ready.
 
-## Phase 4: Countryside and farming (planned)
+## Phase 4: Countryside and farming (in four steps)
 
-**What it covers.**
+| Step | What it brings | Status |
+|---|---|---|
+| 1. The shore, the river and the harbour | The coast of AD 79 as geologists mapped it; the lagoon with its quay and ships; walking out of the gates | Built |
+| 2. The fields | Vines on their stakes, olives, orchards, grain, kitchen gardens; the vineyards and food gardens inside the walls | Planned |
+| 3. Farm villas and tombs | The Villa of the Mysteries in detail, the Villa of Diomedes, the road of tombs, a farm with its press and cellar | Planned |
+| 4. People at work, and the farming year | Dockers, boatmen and farmhands; the date slider, October by default | Planned |
 
-- **Outside the walls:** vineyards, olive and fruit trees, market gardens, the river port on the Sarno, and the
-  shore as it was in AD 79, drawn properly instead of sketched.
+**Decided** (2026-12-22): about a kilometre round the walls is drawn in detail, and the fields stay simple beyond it; the day
+stays 15 October AD 79, and the date slider comes last, because the town's light is worked out for that one day and each new
+date needs its own.
+
+### Step 1: The shore, the river and the harbour (built)
+
+**What it brings.**
+
+- **The coast of AD 79,** some 600 m from the Marina Gate, with its beach of dark sand and its dunes; the cliff under the town's
+  south and west walls; the lagoon behind the dunes; the Sarno in its old bends; marshes with reeds. Compare shows the sea
+  where there are fields and greenhouses today.
+- **The harbour,** in the lagoon: a quay of 500 m with storehouses, taverns, cranes, jars, sacks and timber; six merchant ships and
+  a seventh coming in from the sea; fishing boats on the water and on the beaches.
+- **What stood by the water:** the Temple of Neptune, the hamlet on the dunes (Pagus Maritimus), two villas, and the building with
+  the dining rooms at Moregine, whose door stands open.
+- **The sea moves:** waves, shallows with the bed showing through, surf along the open shore.
+- **Walking out of the gates.** A tap on the land or a road finds the way there on foot, out by the nearest gate and round the
+  water, the cliff and the houses, and back in again. Three places outside are in the Go to list, and a tap on the water, a
+  ship or a marsh tells what it is.
+
+**What it rests on.** Aiello and others, "Marine Environments in Front of the Ancient City of Pompeii (Southern Italy) at 79 CE",
+Land 2024, 13(8), 1198 (CC BY 4.0): 83 boreholes, and a map of the coast in AD 79 (figure 8a). Its lines were traced and laid on
+the town wall as OpenStreetMap has it; the two agree to 9 m. The heights are from its cross-sections. So nothing had to be
+downloaded, and the paper is credited on the cards, in `SOURCES.md` and in the app's credits.
+
+**How sure.** The shore, the river and the places of the temple, the hamlet, the villas and Moregine: from the paper. That the
+harbour was in this lagoon is its authors' proposal: no quay has been found, and other places by the Sarno have been put forward.
+The quay, the storehouses and the ships are imagined, after other Roman harbours, and the cards say so.
+
+**How it is made.**
+
+- `site.ts` has the traced lines and the land's shape in both times. The town is drawn level, though its streets fall by some
+  30 m from north to south; the land outside goes down 14 m from the walls to the sea, which stands for all of it. Today the
+  sea is 3 m lower still, for the land has risen.
+- `scenery.ts` draws the ground in squares of about 5 m where it turns (cliff, banks, shore), 42 m elsewhere, and the water.
+- `build-port.mjs` builds what stands outside (`port.json`, `port.bin`), each group at its own height, with the sky's light worked
+  out for every corner; `port-texts.mjs` has the cards.
+- `land.mjs` paints the beach, dunes, marshes and roads, and plants 12,000 stands of reeds, a new kind of plant (`grow.ts`).
+- `viewer.ts` works out a map of the open country the first time somebody walks there (about 0.1 s on a desktop).
+- `scripts/test/country.mjs` (in `check:data`) checks it all: the ground meets the wall, the roads are dry and no steeper than
+  14%, nothing grows in the water or in a house, the ships float, every card is there in five languages.
+
+**Measured** (desktop, WebGPU): the time for a frame is the same as before within what it varies by itself, on both tiers (light
+tier: 6 ms at the crossroads and in the forum, 8 ms from the air; 4 to 7 ms at the harbour, on the beach and in the marsh). 170,000
+to 270,000 more triangles in view, and up to 37 more drawing calls. Opening the town takes no longer. New download: 1.2 MB, after
+the town is on the screen. Not yet tried on a phone.
+
+**Still short:** nobody is there yet: no dockers, no boatmen (step 4); the carts still turn back at the gates; the fields are still
+flat colours (step 2); no recording of waves or gulls; the ships lie still; the river has no bridge; ships and houses are not
+mirrored in the water.
+
+### What the phase covers
+
+
+- **Outside the walls:** vineyards, olive and fruit trees, market gardens; the port and the shore as it was in AD 79 (step 1).
 - **Farm villas,** with the Villa of the Mysteries in detail (carried over from Phase 2).
 - **The gardens inside the walls:** garden studies (Jashemski's root casts) found that almost 10% of the town was food
   gardens and small vineyards.
@@ -1000,10 +1058,10 @@ for the next change that does so.
 
 **Open questions.**
 
-1. **A date slider changes the reconstruction's fixed day.** The Sun, the crops and the people's day would all follow
-   it. Should the day stay in October AD 79 by default?
-2. **How far out to build,** and at what detail. Almost all of it would be marked reconstructed or imagined.
-3. **What data to use for the ancient landscape:** the old shore, the Sarno's course, and where the villas stood.
+1. **The date slider and the default day:** answered: October by default, the slider in the last step.
+2. **How far out to build:** answered: about a kilometre.
+3. **What data to use for the ancient landscape:** answered for the shore and the river (step 1). For step 3 the villas' walls
+   are on OpenStreetMap, west of what is kept in `osm-city.json`: a few small downloads, to be agreed first.
 
 ## Phase 5: Tours and finishing (planned)
 
@@ -1085,8 +1143,8 @@ for the next change that does so.
 | 3 | People to follow: answered, invented but typical (Phase 3, step 4) | 3 |
 | 4 | How to show enslaved people: answered (Phase 3, step 4) | 3 |
 | 5 | Phase 3 in one release or two? | 3 |
-| 6 | A date slider for the farming year, and the default day | 4 |
-| 7 | How far outside the walls to build, and the data for the ancient landscape | 4 |
+| 6 | A date slider for the farming year, and the default day: answered, 15 October by default, the slider as the phase's last step | 4 |
+| 7 | How far outside the walls to build, and the data for the ancient landscape: answered, about a kilometre, traced from Aiello and others 2024 | 4 |
 | 8 | Show the eruption or not (Diego's call; restrained, never the victims) | 5 |
 | 9 | Is the fade between AD 79 and today still wanted? | 5 |
 | 10 | Which second city, and the data for it | 6 |
@@ -1131,10 +1189,11 @@ for the next change that does so.
 | `scripts/data/city3d/walk.mjs`, `src/city3d/walkmap.ts` | Where one can walk, worked out from the meshes (after the two builds), and the app's search for the way; its file is `walk.bin` |
 | `scripts/data/city3d/light.mjs`, `src/city3d/townlight.ts` | The town's light worked out ahead of time (after the two builds), and the app's look-up of it; its files are `light.*`, `sky-*`, `sun-*` and `lamps-*` beside the meshes |
 | `src/city3d/plants.ts`, `grow.ts`, `leaves.ts` | The trees and shrubs: which version of each is drawn, how they are grown, how they are drawn |
-| `scripts/data/city3d/land.mjs`, `src/city3d/site.ts` | The fields round the town and where every plant stands (after the two builds), and the land's shape, which both the script and the app use; its files are `land-*.jpg` and `plants.bin` |
+| `scripts/data/city3d/pompeii/build-port.mjs`, `port-texts.mjs` | What stands outside the walls, and its cards (Phase 4); its files are `port.json` and `port.bin` |
+| `scripts/data/city3d/land.mjs`, `src/city3d/site.ts` | The fields round the town and where every plant stands (after the builds), and the land's shape, which both the script and the app use; its files are `land-*.jpg` and `plants.bin` |
 | `src/city3d/look.ts`, `shade.ts`, `beams.ts`, `clouds.ts` | The Sun's and the sky's light, the haze and the colours; the full tier's shadows and finish, and the choice of tier; the sunbeams; the clouds |
 | `src/city3d/materials.ts`, `scenery.ts`, `sun.ts`, `cities.ts` | Materials and colours, the land and Vesuvius, the Sun, the list of cities |
-| `scripts/test/smoke.mjs`, section 92; `scripts/test/day.mjs`, `beasts.mjs` | The browser checks of the 3D city; the checks of the people's day and of the animals', without a browser |
+| `scripts/test/smoke.mjs`, section 92; `scripts/test/day.mjs`, `beasts.mjs`, `country.mjs` | The browser checks of the 3D city; the checks of the people's day, of the animals' and of the land outside, without a browser |
 
 ## Sources
 
@@ -1159,4 +1218,6 @@ for the next change that does so.
 - [Seneca, On Clemency 1.24](https://en.wikisource.org/wiki/Of_Clemency/Book_I); [the loaf stamped by Celer](https://en.wikipedia.org/wiki/Herculaneum_loaf); [the inscription of the Temple of Isis](https://pages.uoregon.edu/klio/im/re/Pompeii/pompeii.iseum.inscr)
 - [Elections in Pompeii (Naples museum)](https://artsandculture.google.com/story/elections-in-pompeii-national-archaeological-museum-of-naples/tgUBNHEcEscIJg?hl=en), [when they were held](https://www.antiquitatem.com/en/pompeii-electoral-graffiti-aedile-iivir/)
 - [Children's drawings found in 2024](https://www.smithsonianmag.com/smart-news/the-children-of-pompeii-saw-gladiators-fight-to-the-death-and-they-drew-graffiti-about-it-180984432/)
+- [Aiello and others on Pompeii's coast in AD 79 (Land 13(8), 2024)](https://doi.org/10.3390/land13081198), and [Strabo, Geography 5.4](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/5D*.html), for the harbour
+- [Moregine (pompeii.pictures)](https://pompeii.pictures/VF/Villa_050%20Scafati%20Contrada%20Murecine,%20Fondo%20Cascone%20p1.htm) and [the sanctuary at Bottaro](https://www.pompeii.pictures/Temples/SancALocCBottaro.htm)
 - [KTX-Software, Khronos's tools for KTX2 textures](https://github.com/KhronosGroup/KTX-Software)

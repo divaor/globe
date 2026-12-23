@@ -14,7 +14,10 @@ const MAXV = 65000;
 
 export class Meshes {
   /** grid: {x0, y0, w, h}, tiles of w by h metres from x0, y0 (v0.83.0); none for one small model. */
-  constructor(grid = null) { this.parts = new Map(); this.grid = grid; this.tile = ''; this.o = [0, 0]; }
+  constructor(grid = null) { this.parts = new Map(); this.grid = grid; this.tile = ''; this.o = [0, 0]; this.h = 0; }
+  /** What is made next stands by itself round a plan point, its heights counted from `h` (Phase 4: outside the walls the
+   * ground lies lower than the town's streets). */
+  group(name, x, y, h) { this.tile = name; this.o = [x, y]; this.h = h; return this; }
   /** The tile of a plan point: what is made next goes into it, relative to its middle. */
   at(x, y) {
     const g = this.grid;
@@ -30,7 +33,7 @@ export class Meshes {
     let l = this.parts.get(key);
     if (!l) this.parts.set(key, (l = []));
     let b = l.at(-1);
-    if (!b || b.n + need > MAXV) l.push((b = { mat, layer, n: 0, ox: this.o[0], oy: this.o[1], pos: [], nrm: [], uv: [], ext: [], idx: [] }));
+    if (!b || b.n + need > MAXV) l.push((b = { mat, layer, n: 0, ox: this.o[0], oy: this.o[1], oh: this.h, pos: [], nrm: [], uv: [], ext: [], idx: [] }));
     return b;
   }
 }
@@ -464,7 +467,7 @@ export function pack(M, noUV = new Set()) {
     const uv = noUV.has(p.mat) ? null : Int16Array.from(p.uv, (v) => clampI(v * 64, -32767, 32767));
     const ext = Uint8Array.from(p.ext, (v) => clampI(v, 0, 255));
     const idx = Uint16Array.from(p.idx);
-    index.push({ mat: p.mat, layer: p.layer, ...(p.ox || p.oy ? { o: [p.ox, p.oy] } : {}), n: p.n, ni: p.idx.length, pos: put(pos), nrm: put(nrm), ...(uv ? { uv: put(uv) } : {}), ext: put(ext), idx: put(idx) });
+    index.push({ mat: p.mat, layer: p.layer, ...(p.ox || p.oy ? { o: [p.ox, p.oy] } : {}), ...(p.oh ? { h: p.oh } : {}), n: p.n, ni: p.idx.length, pos: put(pos), nrm: put(nrm), ...(uv ? { uv: put(uv) } : {}), ext: put(ext), idx: put(idx) });
   }
   const buf = new Uint8Array(off);
   let o = 0;

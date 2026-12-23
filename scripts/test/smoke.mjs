@@ -11089,6 +11089,27 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   });
   check(/^walk,2[0-3],-8[0-3],/.test(stood.isis.join()) && /^walk,597,146,/.test(stood.arena.join()) && /^597,146$/.test(stood.over.join()) && stood.baths < 12,
     `Go to on foot, and Walk where the camera is: ${JSON.stringify(stood)}`);
+  // Outside the walls (Phase 4): on foot at the harbour, whose quay is there to stand on; from there back into the town by a
+  // gate; the lagoon's card says how we know; today there is dry land.
+  const country = await F(async () => {
+    const v = window.atlas.city3d.view, w = v.walk, nap = (ms) => new Promise((r) => setTimeout(r, ms));
+    for (let k = 0; k < 100 && !v.info.port; k++) await nap(200);
+    await nap(500);
+    const at = () => [Math.round(w.pos.x), Math.round(-w.pos.z), +w.pos.y.toFixed(1)], walk = () => { for (let k = 0; k < 4000 && (w.way.length || w.goal || w.after); k++) v.stepWalk(0.05); return at(); };
+    v.standAt(v.town.spots.find((s) => s.id === 'port'));
+    v.stepWalk(0.05);
+    const quay = at();
+    v.walkTo(2.5, 6);
+    const town = walk();
+    v.walkTo(-905, 712);
+    const beach = walk();
+    v.showCard([-100, -560], 'then', 'water');
+    const card = v.info.card, note = document.querySelector('.c3d-card').textContent.includes('Imagined');
+    v.hideCard();
+    return { port: v.info.port, quay, town, beach, card, note, lagoon: [v.land.then, v.land.now].map((l) => +(l.at(-100, 560) - l.sea).toFixed(1)) };
+  });
+  check(country.port && country.quay.join() === '-118,-480,-12.5' && country.town.slice(0, 2).join() === '3,-6' && country.beach.slice(0, 2).join() === '-905,-712' && country.card === 'The harbour' && country.note && country.lagoon[0] < -1.5 && country.lagoon[1] > 3,
+    `the harbour, the way there and back, and the shore (${JSON.stringify(country)})`);
   await F(() => window.atlas.shell.back());
   await wait(500);
   const closed = await F(() => ({ open: window.atlas.city3d.isOpen, el: !!document.querySelector('.c3d'), cls: document.documentElement.classList.contains('c3d-open') }));

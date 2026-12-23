@@ -7,7 +7,7 @@
 //
 // A surface is laid out in metres (`at`): the mesh's own texture coordinates along a wall and up it; a plan's x and z on
 // the ground; across and down the slope on a roof. So no material needs coordinates the meshes don't have.
-import { Fn, If, abs, attribute, cameraPosition, clamp, cross, dFdx, dFdy, distance, dot, float, int, inverseSqrt, length, max, mix, normalView, normalWorldGeometry, normalize, positionView, positionWorld, select, sign, smoothstep, sqrt, step, sub, uv, varying, vec2, vec3, vec4 } from 'three/tsl';
+import { Fn, If, abs, attribute, cameraPosition, clamp, cross, dFdx, dFdy, distance, dot, float, int, inverseSqrt, length, max, mix, modelPosition, normalView, normalWorldGeometry, normalize, positionView, positionWorld, select, sign, smoothstep, sqrt, step, sub, uv, varying, vec2, vec3, vec4 } from 'three/tsl';
 import type { Node } from 'three/webgpu';
 import { worn } from './colours';
 import { LAYERS, RANGE, type Scans } from './scans';
@@ -50,7 +50,8 @@ function setting(scans: Scans, layer: string) {
   const index = (name: string) => { const i = LAYERS.findIndex((l) => l.name === name); if (i < 0) throw new Error(name); return i; };
   return {
     now: layer === 'now', n, xz, own,
-    seed: ext.x.div(255), face: ext.y, aux: ext.w, y: positionWorld.y,
+    seed: ext.x.div(255), face: ext.y, aux: ext.w, /** Over the street, or over the ground a group outside the walls stands on. */
+    y: positionWorld.y.sub(modelPosition.y),
     /** The plan's for faces that lie, along the nearer of its two directions and up for those that stand: for meshes
      * without coordinates, curved ones too. */
     solid: select(abs(n.y).greaterThan(0.6), xz, vec2(select(abs(n.x).greaterThan(abs(n.z)), positionWorld.z, positionWorld.x), positionWorld.y)),
