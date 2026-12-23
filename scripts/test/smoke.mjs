@@ -11110,6 +11110,23 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   });
   check(country.port && country.quay.join() === '-118,-480,-12.5' && country.town.slice(0, 2).join() === '3,-6' && country.beach.slice(0, 2).join() === '-905,-712' && country.card === 'The harbour' && country.note && country.lagoon[0] < -1.5 && country.lagoon[1] > 3,
     `the harbour, the way there and back, and the shore (${JSON.stringify(country)})`);
+  // What is grown (Phase 4, step 2): vines stand round a walker sent to the vineyards; a field's card and a plot's say how we
+  // know; today's vines are only the replanted ones; and the names outside the walls are AD 79's alone.
+  const grown = await F(async () => {
+    const v = window.atlas.city3d.view, nap = (ms) => new Promise((r) => setTimeout(r, ms));
+    for (let k = 0; k < 100 && !v.crops; k++) await nap(200);
+    if (!v.crops) return {};
+    const spot = v.town.spots.find((s) => s.id === 'vineyards'), eye = v.camera.position.clone().set(spot.stand.at[0], 2.4, -spot.stand.at[1]);
+    v.crops.pick('then', eye, 1);
+    const vines = v.crops.near[0].vine.n + v.crops.mid[0].vine.n;
+    const card = (p, mat) => { v.showCard(p, 'then', mat); const r = [v.info.card, /Imagined/.test(document.querySelector('.c3d-card').textContent)]; v.hideCard(); return r.join(); };
+    const at = [spot.stand.look[0], spot.stand.look[1]];
+    const out = { vines, crop: v.crops.at(at[0], -at[1]), field: card(at, 'land'), plot: card([520, 250], 'garden'), today: v.crops.counts.now, names: v.labels.filter((l) => l.epoch === 'then').length };
+    v.crops.pick('then', v.camera.position, 1);
+    return out;
+  });
+  check(grown.vines > 500 && grown.crop === 'vines' && grown.field === 'Vineyard,true' && grown.plot === 'The vineyard by the amphitheatre,false' && grown.today > 2000 && grown.names === 6,
+    `vines round the walker, the fields' cards and the plots' (${JSON.stringify(grown)})`);
   await F(() => window.atlas.shell.back());
   await wait(500);
   const closed = await F(() => ({ open: window.atlas.city3d.isOpen, el: !!document.querySelector('.c3d'), cls: document.documentElement.classList.contains('c3d-open') }));

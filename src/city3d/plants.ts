@@ -6,7 +6,7 @@ import * as THREE from 'three';
 import { renderGroup, uniform } from 'three/tsl';
 import type { WebGPURenderer } from 'three/webgpu';
 import { KINDS, grow, isShrub, leafPicture, type Plant } from './grow';
-import { SHEET, WHOLE, cardMaterial, plantMaterial, studioMaterial } from './leaves';
+import { SHEET, SMALL, WHOLE, cardMaterial, plantMaterial, studioMaterial } from './leaves';
 import type { Time, TownLight } from './townlight';
 
 /** How far away a plant is drawn grown (m; whole in the first WHOLE of it, then simplified): trees, shrubs; and how far
@@ -14,10 +14,12 @@ import type { Time, TownLight } from './townlight';
 const MID = { tree: 130, shrub: 52 }, SHRUBS_TO = 750;
 /** How many grown plants of a kind there is room for. */
 const ROOM = 1500;
+/** The share of those distances a plant of a size has. */
+const sooner = (size: number) => Math.min(1, size * SMALL);
 /** The walker, or the camera, moves this far before the nearest are picked again (m). */
 const AGAIN = 1.5;
 
-interface Spots { n: number; /** x, y, z, size */ at: Float32Array; /** leaves.ts's traits */ traits: Uint8Array; kind: Uint8Array }
+export interface Spots { n: number; /** x, y, z, size */ at: Float32Array; /** leaves.ts's traits */ traits: Uint8Array; kind: Uint8Array }
 
 /** Every plant of one time, from the file's block of 8 bytes for each. */
 function read(view: DataView, from: number, n: number, light: (x: number, z: number) => number | null, land: (x: number, z: number) => number): Spots {
@@ -31,14 +33,16 @@ function read(view: DataView, from: number, n: number, light: (x: number, z: num
   return { n, at, traits, kind };
 }
 
-/** One kind grown one way, for the plants of one time that are near enough. */
-class Few {
+/** One kind grown one way, for the plants of one time that are near enough: `room` for so many. */
+export class Few {
   readonly mesh: THREE.Mesh;
   private readonly g = new THREE.InstancedBufferGeometry();
-  private readonly at = new THREE.InstancedBufferAttribute(new Float32Array(ROOM * 4), 4);
-  private readonly traits = new THREE.InstancedBufferAttribute(new Uint8Array(ROOM * 4), 4, true);
+  private readonly at: THREE.InstancedBufferAttribute;
+  private readonly traits: THREE.InstancedBufferAttribute;
   private n = 0;
-  constructor(plant: Plant, material: THREE.Material) {
+  constructor(plant: Plant, material: THREE.Material, private readonly room = ROOM) {
+    this.at = new THREE.InstancedBufferAttribute(new Float32Array(room * 4), 4);
+    this.traits = new THREE.InstancedBufferAttribute(new Uint8Array(room * 4), 4, true);
     for (const a of ['position', 'normal', 'tint', 'leaf']) this.g.setAttribute(a, plant.geometry.getAttribute(a));
     this.g.setIndex(plant.geometry.index);
     this.at.setUsage(THREE.DynamicDrawUsage); this.traits.setUsage(THREE.DynamicDrawUsage);
@@ -48,7 +52,7 @@ class Few {
   }
   start() { this.n = 0; }
   add(s: Spots, i: number) {
-    if (this.n >= ROOM) return;
+    if (this.n >= this.room) return;
     const a = this.at.array as Float32Array, t = this.traits.array as Uint8Array;
     for (let k = 0; k < 4; k++) { a[this.n * 4 + k] = s.at[i * 4 + k]; t[this.n * 4 + k] = s.traits[i * 4 + k]; }
     this.n++;
@@ -66,7 +70,7 @@ export class Plants {
   /** Everything to add to the scene. */
   readonly objects: THREE.Mesh[] = [];
   readonly counts: Record<Time, number>;
-  private readonly u = {
+  readonly u = {
     time: uniform(0).setGroup(renderGroup), wind: uniform(1).setGroup(renderGroup), sun: uniform(new THREE.Vector3(0, 1, 0)).setGroup(renderGroup),
     /** Where the nearest were last picked from, and the light tier's shorter reach. */
     eye: uniform(new THREE.Vector3(NaN, 0, 0)).setGroup(renderGroup), mid: uniform(1).setGroup(renderGroup),
@@ -74,7 +78,9 @@ export class Plants {
   private readonly sheet: { colour: THREE.Texture; way: THREE.Texture };
   private readonly studio: THREE.RenderTarget[] = [];
   private readonly leaves: THREE.Texture;
-  private readonly times: Record<Time, { spots: Spots; near: Few[]; mid: Few[] }>;
+  private readonly times: Record<Time, { spots: Spots; near: Few[]; mid: Few[]; grown: THREE.Material }>;
+  /** What draws the grown ones of a time (crops.ts's are drawn with it too). */
+  material(time: Time) { return this.times[time].grown; }
   private readonly picked = new THREE.Vector3(NaN, 0, 0);
 
   /** Grown a kind at a time, with a pause for a frame in between: a phone would stand still for half a second. */
@@ -105,7 +111,7 @@ export class Plants {
       far.setAttribute('traits', new THREE.InstancedBufferAttribute(spots.traits, 4, true));
       far.instanceCount = spots.n;
       const cards = new THREE.Mesh(far, cardMaterial(this.sheet, balls, this.u, town, time) as THREE.Material);
-      const t = { spots, near: near.map((p) => new Few(p, grown)), mid: mid.map((p) => new Few(p, grown)) };
+      const t = { spots, grown, near: near.map((p) => new Few(p, grown)), mid: mid.map((p) => new Few(p, grown)) };
       for (const m of [cards, ...t.near.map((f) => f.mesh), ...t.mid.map((f) => f.mesh)]) {
         m.layers.set(layers[time]);
         m.castShadow = m.receiveShadow = true;
@@ -170,6 +176,8 @@ export class Plants {
     return true;
   }
   private shown: Time | 'compare' | null = null;
+  /** Picks them all again at the next frame, though nobody has moved. */
+  again() { this.shown = null; }
 
   /** Which plants of a time are drawn grown. */
   private pick(time: Time, eye: THREE.Vector3, k: number) {
@@ -179,9 +187,10 @@ export class Plants {
     if (eye.y < MID.tree * k + 60) for (let i = 0; i < n; i++) {
       const dx = at[i * 4] - eye.x, dz = at[i * 4 + 2] - eye.z;
       if (Math.abs(dx) > MID.tree || Math.abs(dz) > MID.tree) continue;
-      const shrub = isShrub(kind[i]), d = Math.hypot(dx, at[i * 4 + 1] - eye.y, dz);
-      if (d > (shrub ? MID.shrub : MID.tree) * k) continue;
-      (d < (shrub ? MID.shrub : MID.tree) * WHOLE * k ? near : mid)[kind[i]].add(spots, i);
+      // (A small one, a card sooner: leaves.ts reckons the same.)
+      const reach = (isShrub(kind[i]) ? MID.shrub : MID.tree) * k * sooner(at[i * 4 + 3]), d = Math.hypot(dx, at[i * 4 + 1] - eye.y, dz);
+      if (d > reach) continue;
+      (d < reach * WHOLE ? near : mid)[kind[i]].add(spots, i);
     }
     for (const f of near) f.end();
     for (const f of mid) f.end();

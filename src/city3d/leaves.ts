@@ -5,7 +5,7 @@
 import * as THREE from 'three';
 import { MeshBasicNodeMaterial, MeshPhysicalNodeMaterial, PhysicalLightingModel } from 'three/webgpu';
 import {
-  Fn, asin, atan, attribute, cameraPosition, cameraProjectionMatrix, cameraViewMatrix, clamp, cos, cross, distance, float, floor, fract, max, mix, mod, normalLocal, normalView, normalize, positionGeometry,
+  Fn, asin, atan, attribute, cameraPosition, cameraProjectionMatrix, cameraViewMatrix, clamp, cos, cross, distance, float, floor, fract, max, min, mix, mod, normalLocal, normalView, normalize, positionGeometry,
   positionWorld, select, sin, smoothstep, step, texture, uv, varying, vec2, vec3, vec4,
 } from 'three/tsl';
 import { lightUp, sureMix } from './materials';
@@ -17,7 +17,7 @@ const THROUGH = 0.42, THROUGH_TINT = [1.1, 1.12, 0.55];
 const SHINE = 0.3;
 
 /** three's light, and what shines through the leaves (`leafy`: 1 leaves, 0 bark). */
-class LeafLight extends PhysicalLightingModel {
+export class LeafLight extends PhysicalLightingModel {
   constructor(private leafy, private paint) { super(); }
   direct(input, builder) {
     super.direct(input, builder);
@@ -88,6 +88,8 @@ export const SHEET = { sides: 2, heights: [6, 30, 55, 82], margin: 0.94 };
 
 /** Plants are drawn whole up to this share of the distance to which they are drawn grown at all. */
 export const WHOLE = 0.3;
+/** One smaller than usual turns into a card sooner: its share of the distance is its size times this, up to the whole. */
+export const SMALL = 1.1;
 
 /** The cards: each turns to whoever looks, the camera or the Sun, and shows the picture nearest to that view. The ones near
  * enough to be drawn grown are folded away (`u.eye`, `u.mid`: where that was last worked out from, and how far). For the Sun,
@@ -103,7 +105,7 @@ export function cardMaterial(sheet, balls, u, town, time) {
   const to = normalize(select(flat, back, cameraPosition.sub(middle))).toVar();
   const right = normalize(cross(vec3(0, 1, 0), to).add(vec3(1e-5, 0, 0))).toVar(), up = cross(to, right).toVar();
   const c = chance(s), away = distance(u.eye, s.xyz);
-  const drawn = away.greaterThan(ball.z.mul(u.mid).mul(select(flat, WHOLE, 1))).and(away.lessThan(ball.w));
+  const drawn = away.greaterThan(ball.z.mul(u.mid).mul(min(1, s.w.mul(SMALL))).mul(select(flat, WHOLE, 1))).and(away.lessThan(ball.w));
   const half = ball.y.mul(s.w).mul(select(drawn, 1, 0));
   m.positionNode = middle.add(right.mul(positionGeometry.x.mul(half))).add(up.mul(positionGeometry.y.mul(half)));
   // Which picture: how high the view is (not all plants changing at once), and which side: the back is the front mirrored.

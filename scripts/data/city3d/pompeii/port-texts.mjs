@@ -188,4 +188,6 @@ export const SPOTS = () => [
   { id: 'port', name: HARBOUR, at: [-30, -500], dist: 330, stand: { at: [-118, -480], look: [40, -500] } },
   { id: 'neptune', name: T('The shore and the Temple of Neptune', 'La costa y el Templo de Neptuno', 'A costa e o Templo de Netuno', 'Le rivage et le temple de Neptune', 'Die Küste und der Neptuntempel'), at: [-880, -740], dist: 260, stand: { at: [-905, -712], look: [-869, -741] } },
   { id: 'moregine', name: T('The river and Moregine', 'El río y Moregine', 'O rio e Moregine', 'Le fleuve et Moregine', 'Der Fluss und Moregine'), at: [386, -800], dist: 240, stand: { at: [394, -799], look: [386, -776] } },
+  // (On the way left across a vineyard to turn the plough on, looking up between two rows at the mountain: src/city3d/fields.ts.)
+  { id: 'vineyards', name: T('The vineyards under Vesuvius', 'Los viñedos al pie del Vesubio', 'Os vinhedos ao pé do Vesúvio', 'Les vignobles au pied du Vésuve', 'Die Weinberge am Vesuv'), at: [350, 700], dist: 260, stand: { at: [372, 667], look: [303.6, 855] } },
 ];

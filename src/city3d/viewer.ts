@@ -19,6 +19,8 @@ import { AIR_GLOW, PhotoLight, useAgX } from './look';
 import { Shade, TierWatch, tierChoice, type Tier, depthBias } from './shade';
 import { fastRays, warmRays } from './rays';
 import { Plants } from './plants';
+import { Crops } from './crops';
+import { cardOf } from './fields';
 import { fieldsMap, scenery, type Land } from './scenery';
 import { Clouds } from './clouds';
 import { TownLight, VertexLight, type Time } from './townlight';
@@ -65,11 +67,13 @@ export interface Town {
   walks: { w: number; line: XY[] }[];
   places: Place[]; kinds: Record<string, { name: T5; text: T5; today: T5 }>;
   /** Names on the map: what, where, how high, from how far. */
-  labels: { text: T5; at: XY; h: number; far: number }[];
+  labels: { text: T5; at: XY; h: number; far: number; /** only then (what stood outside the walls), or only now */ epoch?: 'then' | 'now' }[];
   /** Places to fly to: the landmarks. */
   spots: { id: string; name: T5; at: XY; dist: number; /** where a walker stands there, and looks */ stand?: { at: XY; look: XY } }[];
   /** The dug-out part of the town (outer rings). */
   dug: XY[][];
+  /** What the cards of the open fields say of how sure they are (Phase 4, step 2). */
+  fieldNote?: T5;
   shops?: Shop[]; mills?: Mill[]; stones?: Door[]; doors?: Door[];
   meshes: MeshIdx[]; bin: string;
   /** The insides of the houses to walk into (v0.85.0): a file of their own, loaded once the town is on the screen. */
@@ -251,6 +255,8 @@ export class City3DView {
   /** The trees and shrubs (plants.ts): null until they have loaded; until then, or without their file, the simple ones of the
    * town's meshes stand. */
   private plants: Plants | null = null;
+  /** What is grown in rows (crops.ts), after them. */
+  private crops: Crops | null = null;
   /** The button that leads back to the street, shown to a walker who has none in front. */
   private outEl: HTMLButtonElement;
   private outAt = 0;
@@ -385,7 +391,7 @@ export class City3DView {
     }
     if (this.closed) { townLight.dispose(); return; }
     if (town && port) {
-      town.places.push(...port.places); town.labels.push(...port.labels); town.spots.push(...port.spots);
+      town.places.push(...port.places); town.labels.push(...port.labels.map((l) => ({ ...l, epoch: 'then' as const }))); town.spots.push(...port.spots);
       Object.assign(town.kinds, port.kinds);
     }
     this.townLight = townLight;
@@ -441,7 +447,7 @@ export class City3DView {
     const townNames = new Set((town?.labels ?? []).map((l) => l.text.en));
     for (const p of plan.places) if (p.addr && !p.name.en.includes('(') && !townNames.has(p.name.en)) this.addLabel(t5(p.name), new THREE.Vector3(p.at[0], p.poly ? 10 : 3.5, -p.at[1]), 260);
     // The whole town's names: the landmarks, the gates, the main streets, the famous houses (v0.83.0).
-    for (const l of town?.labels ?? []) this.addLabel(t5(l.text), new THREE.Vector3(l.at[0], l.h, -l.at[1]), l.far);
+    for (const l of town?.labels ?? []) this.addLabel(t5(l.text), new THREE.Vector3(l.at[0], l.h, -l.at[1]), l.far, l.epoch);
     if (town?.spots.length) {
       this.gotoEl.replaceChildren(h('option', { value: '' }, L('Go to…', 'Ir a…')), ...town.spots.map((sp) => h('option', { value: sp.id }, t5(sp.name))));
       this.gotoEl.hidden = false;
@@ -527,7 +533,18 @@ export class City3DView {
       // The simple trees make room: neither drawn nor tapped any more.
       for (const m of this.meshes) if (m.userData.mat === 'tree') m.layers.disableAll();
       this.placeShadow(true);
-    } catch { /* the simple trees stay */ }
+    } catch { return; /* the simple trees stay */ }
+    try {
+      const file = await loadBin(dataUrl(`${this.folder}crops.bin`));
+      if (this.closed || !this.townLight) return;
+      const crops = await Crops.load(file, this.plants, this.townLight, land.then.at, this.scans, { then: THEN, now: NOW });
+      if (this.closed) return;
+      land.then.rows(crops.map);
+      this.scene.add(...crops.objects);
+      this.crops = crops;
+      this.plants.again();
+      this.placeShadow(true);
+    } catch { /* the fields stay flat colours */ }
   }
 
   /** What stands outside the walls, once it is there. */
@@ -1474,6 +1491,9 @@ export class City3DView {
         return;
       }
     }
+    // The open fields (Phase 4, step 2): what stood there in AD 79.
+    const field = !place && !inside && mat === 'land' ? cardOf(this.crops?.at(p[0], -p[1]) ?? 'none') : '';
+    if (field) { const f = town.kinds[field]; this.renderCard({ name: t5(f?.name), sub: [], text: t5(f?.text), today: t5(f?.today), note: t5(town.fieldNote) }, epoch); return; }
     if (matKind) { kind = matKind; place = null; }
     else if (place) kind = place.kind;
     else if (STREET_MATS.has(mat)) {
@@ -1636,14 +1656,15 @@ export class City3DView {
 
   private placeLabels() {
     const W = this.el.clientWidth, H = this.el.clientHeight;
-    const v = new THREE.Vector3();
+    const v = new THREE.Vector3(), both = this.info.epoch === 'compare';
     let n = 0;
     for (const l of this.labels) {
       v.copy(l.at);
       const d = v.distanceTo(this.camera.position);
-      const shown = (!l.epoch || this.info.epoch === 'compare' || l.epoch === this.info.epoch) && d < (this.info.view === 'walk' ? Math.min(l.far, 90) : l.far);
+      const shown = (!l.epoch || both || l.epoch === this.info.epoch) && d < (this.info.view === 'walk' ? Math.min(l.far, 90) : l.far);
       v.project(this.camera);
-      const vis = shown && v.z < 1 && Math.abs(v.x) < 1.1 && Math.abs(v.y) < 1.1;
+      // (In Compare a name of one time stays on that time's half.)
+      const vis = shown && (!both || !l.epoch || (l.epoch === 'then') === ((v.x + 1) / 2 < this.info.split)) && v.z < 1 && Math.abs(v.x) < 1.1 && Math.abs(v.y) < 1.1;
       l.el.style.display = vis ? '' : 'none';
       if (!vis) continue;
       n++;
@@ -1722,7 +1743,7 @@ export class City3DView {
     this.waves?.(now / 1000);
     this.thin();
     this.night?.frame(now / 1000, this.renderer.toneMappingExposure);
-    this.plants?.update(now / 1000, this.camera.position, this.sunDir, this.info.epoch, this.tier === 'light');
+    if (this.plants?.update(now / 1000, this.camera.position, this.sunDir, this.info.epoch, this.tier === 'light')) this.crops?.pick(this.info.epoch, this.camera.position, this.plants.u.mid.value);
     this.adapt(dt);
     // The full tier works the Sun's light in the streets' air out with its shadows (beams.ts); Compare is drawn plain.
     if (this.light) {

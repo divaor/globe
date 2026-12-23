@@ -10,9 +10,18 @@
 //                                79's first: east and south in decimetres (Int16), the ground's height above -2 m in steps
 //                                of 5 cm (255: on the land outside the walls), the kind (KINDS), the size in hundredths, and
 //                                a turn (6 bits) with how sure we are of it (2 bits).
+//   crops.bin (gzipped)          what is grown in rows (Phase 4, step 2), for src/city3d/crops.ts and scenery.ts: a head of 32
+//                                bytes (Int32: the version, the map's side, how many plants inside the walls in AD 79 and
+//                                today, how many rows of vines in each; from byte 24 the print); the map of AD 79's fields, a
+//                                byte for each square of 2.3 m (CROPS in src/city3d/fields.ts; 0 where no crop stands: paths,
+//                                roads, edges, wet or steep ground); the plants inside the walls, 8 bytes each: east and south
+//                                in steps of 2.5 cm (Int16), the ground's height above -2 m in steps of 5 cm, the kind (PIECES),
+//                                the turn in 256ths, the size in hundredths; the rows, 12 bytes each: their two ends (Int16 as
+//                                above), the ground's height, the kind and two bytes left empty.
 // The trees that build-city.mjs stood in the gardens, the palaestra and on the buried parts keep their places; the rest
 // are put in by rule: shrubs in beds along the gardens' walls, as Jashemski found their roots, more trees where there is
-// room; outside, a patchwork of fields along the lines of the Roman land division (about 20 degrees off north), with
+// room; the vineyards, orchards and gardens the excavators found (scripts/data/city3d/pompeii/plots.mjs) planted as they
+// were; outside, a patchwork of fields along the lines of the Roman land division (src/city3d/fields.ts), with orchards and
 // olive groves, trees along the fields' edges and the roads out of the gates; since Phase 4 the beach, the dunes, the
 // marshes with their reeds, the cliff, and the roads whose lines are known (src/city3d/site.ts, traced from Aiello and others
 // 2024). Imagined, all but those, the gates and what the excavations found.
@@ -26,9 +35,9 @@ import { Worker, isMainThread, parentPort, workerData } from 'node:worker_thread
 
 const DIR = join(dirname(fileURLToPath(import.meta.url)), '../../..', 'public/data/city3d/pompeii');
 /** The kinds of plant, numbered as src/city3d/plants.ts has them. */
-const KINDS = ['fig', 'laurel', 'olive', 'cypress', 'pine', 'plane', 'box', 'myrtle', 'oleander', 'oak', 'reed'];
-/** Half the side of the fields' map (m), and its side in pixels. */
-const REACH = 2400, PX = 2048;
+const KINDS = ['fig', 'laurel', 'olive', 'cypress', 'pine', 'plane', 'box', 'myrtle', 'oleander', 'oak', 'reed', 'apple', 'pomegranate', 'rick'];
+/** What is grown in rows inside the walls, numbered as src/city3d/crops.ts has them. */
+const PIECES = ['vine', 'pergola', 'cabbage', 'onions', 'salad', 'flowers'];
 const EPOCHS = ['then', 'now'];
 
 const read = (f) => JSON.parse(readFileSync(join(DIR, f)));
@@ -38,8 +47,9 @@ const print = createHash('sha256');
 for (const b of bytes) print.update(b);
 // And from the land's shape: site.ts, however its lines end.
 print.update(readFileSync(new URL('../../../src/city3d/site.ts', import.meta.url), 'utf8').replace(/\r/g, ''));
+print.update(readFileSync(new URL('../../../src/city3d/fields.ts', import.meta.url), 'utf8').replace(/\r/g, ''));
 const PORT = read('port.json');
-print.update(JSON.stringify(PORT.clear));
+print.update(JSON.stringify([PORT.clear, C.plots, C.replanted]));
 const from = print.digest().subarray(0, 8);
 if (process.argv.includes('--check')) {
   const was = gunzipSync(readFileSync(join(DIR, 'plants.bin')));
@@ -48,6 +58,7 @@ if (process.argv.includes('--check')) {
   process.exit(0);
 }
 const { pompeii, ROADS, chance, blotch, blotches, smooth, inRing, edgeDist } = await import('../../../src/city3d/site.ts');
+const { REACH, PX, TURN, across, back, field, cropIn, cropCode, vegetable, onWay, ROWS } = await import('../../../src/city3d/fields.ts');
 
 const RING = C.ring.map(([x, y]) => [x, -y]);
 const GATES = C.places.filter((p) => p.kind === 'gate').map((p) => [p.at[0], -p.at[1]]);
@@ -136,9 +147,10 @@ function stood(epoch) {
   return out;
 }
 
-/** Everything that grows inside the walls. */
+/** Everything that grows inside the walls: trees and shrubs, and (`rows`) what stands in rows. */
 function gardens(epoch) {
-  const now = epoch === 'now', { top, open } = above(epoch), d = inland(open), out = [], r = dice(now ? 11 : 7);
+  const now = epoch === 'now', { top, open } = above(epoch), d = inland(open), out = [], r = dice(now ? 11 : 7), rows = { pieces: [], runs: [] };
+  const own = new Uint8Array(W * H); // the ground that is farmed: nothing grows there by chance
   const taken = new Map(), key = (x, z) => `${Math.floor(x / 6)},${Math.floor(z / 6)}`;
   const free = (x, z, room) => {
     for (let a = -1; a <= 1; a++) for (let b = -1; b <= 1; b++) for (const t of taken.get(key(x + a * 6, z + b * 6)) ?? []) if (Math.hypot(t[0] - x, t[1] - z) < Math.max(room, t[2])) return false;
@@ -150,7 +162,90 @@ function gardens(epoch) {
     if (!taken.has(k)) taken.set(k, []);
     taken.get(k).push([x, z, room]);
   };
+  // ---- the ground farmed inside the walls
+  const cellOf = (x, z) => { const i = Math.floor((x - x0) / CELL), j = Math.floor((z - z0) / CELL); return i < 0 || j < 0 || i >= W || j >= H ? -1 : j * W + i; };
+  const claim = (rings, id) => {
+    for (const ring of rings) {
+      const xs = ring.map((p) => p[0]), zs = ring.map((p) => -p[1]);
+      for (let j = Math.floor((Math.min(...zs) - z0) / CELL); j <= (Math.max(...zs) - z0) / CELL; j++) for (let i = Math.floor((Math.min(...xs) - x0) / CELL); i <= (Math.max(...xs) - x0) / CELL; i++) {
+        const q = j * W + i;
+        if (q >= 0 && q < own.length && open[q] && inRing([x0 + (i + 0.5) * CELL, -(z0 + (j + 0.5) * CELL)], ring)) own[q] = id;
+      }
+    }
+  };
+  /** Plants a plot: `ang` the way its rows run (degrees, anticlockwise from east). */
+  const plant = (plot, id) => {
+    const a = (plot.ang * Math.PI) / 180, ex = Math.cos(a), ez = -Math.sin(a), at = (s, t) => [s * ex - t * ez, s * ez + t * ex], pts = plot.poly.flat().map(([x, y]) => [x * ex - y * ez, -x * ez - y * ex]);
+    const s0 = Math.min(...pts.map((p) => p[0])), s1 = Math.max(...pts.map((p) => p[0])), t0 = Math.min(...pts.map((p) => p[1])), t1 = Math.max(...pts.map((p) => p[1])), { gap, step } = plot;
+    const turn = Math.atan2(ex, ez), sure = plot.id?.startsWith('core') ? 3 : 1;
+    const on = (x, z, room) => { const q = cellOf(x, z); return q >= 0 && own[q] === id && d[q] > room ? q : -1; };
+    const piece = (kind, x, z, y, size, way = turn) => rows.pieces.push({ kind: PIECES.indexOf(kind), x, z, y, size, turn: way });
+    const inBed = (x, z) => (plot.beds ?? []).some(([bx, by]) => { const dx = x - bx, dz = z + by; return Math.abs(dx * ex + dz * ez) < 5.4 && Math.abs(-dx * ez + dz * ex) < 4.3; });
+    const fruit = () => pick(r(), [['apple', 0.34], ['fig', 0.24], ['pomegranate', 0.22], ['olive', 0.12], ['laurel', 0.08]]);
+    const beds = (only, kinds) => {
+      for (let t = Math.floor(t0 / ROWS.beds.gap); t * ROWS.beds.gap < t1; t++) for (let s = Math.floor(s0 / ROWS.beds.step); s * ROWS.beds.step < s1; s++) {
+        const [x, z] = at((s + 0.5) * ROWS.beds.step, (t + 0.5) * ROWS.beds.gap), q = on(x, z, 0.75), l = at(1.05, 0);
+        if (q < 0 || (only && !inBed(x, z)) || on(x + l[0], z + l[1], 0.3) < 0 || on(x - l[0], z - l[1], 0.3) < 0) continue;
+        piece(kinds[Math.floor(chance(Math.floor(t / 3), id, 61) * kinds.length)], x, z, top[q], 0.94 + 0.12 * r());
+      }
+    };
+    // An arbour over a path or over the couches: a frame of poles every 2.4 m, vines up it and across.
+    const arbour = (x, z, way, wide) => { const q = cellOf(x, z); piece('pergola', x, z, q < 0 ? 0.3 : Math.min(0.35, top[q]), wide / 1.1, way); };
+    for (const { line: [p, q], half } of now ? [] : plot.arbours ?? []) {
+      const L = Math.hypot(q[0] - p[0], q[1] - p[1]), n = Math.floor(L / (2.4 * (half / 1.1))), dx = (q[0] - p[0]) / L, dz = -(q[1] - p[1]) / L, l = L / n;
+      for (let i = 0; i < n; i++) { const x = p[0] + dx * (i + 0.5) * l, z = -p[1] + dz * (i + 0.5) * l, c = cellOf(x, z); if (c >= 0 && top[c] < 0.5 && plot.poly.some((g) => inRing([x, -z], g) && edgeDist([x, -z], g) > 1.4)) { arbour(x, z, Math.atan2(dx, dz), half); rows.runs.push({ kind: 1, x0: x - dx * l * 0.5, z0: z - dz * l * 0.5, x1: x + dx * l * 0.5, z1: z + dz * l * 0.5, y: 0.3 }); } }
+    }
+    for (const c of now ? [] : plot.couches ?? []) {
+      const f = (c.face * Math.PI) / 180, fx = Math.cos(f), fz = -Math.sin(f), P = (s, t) => [c.at[0] + fx * s - fz * t, -c.at[1] + fz * s + fx * t];
+      if (c.pergola) for (const s of [-0.95, 1.45]) for (const t of [-1.15, 1.15]) { const [x, z] = P(s, t); arbour(x, z, Math.atan2(fx, fz), 1.1); rows.runs.push({ kind: 1, x0: x - fx * 1.2, z0: z - fz * 1.2, x1: x + fx * 1.2, z1: z + fz * 1.2, y: 0.3 }); }
+      if (c.shade) [['olive', 1.15, -3.1, 0.3], ['fig', 1.05, 0.2, 3.2], ['apple', 1.1, 0.4, -3.2]].forEach(([k, size, s, t]) => { const [x, z] = P(s, t); put(x, z, 0.3, kindOf(k), size, 1, 2); });
+    }
+    const byCouch = (x, z, room) => (plot.couches ?? []).some((c) => Math.hypot(c.at[0] - x, -c.at[1] - z) < room);
+    if (plot.crop === 'vegetables' || plot.crop === 'flowers') beds(false, plot.crop === 'flowers' ? ['flowers'] : ['cabbage', 'onions', 'salad']);
+    else if (plot.beds) beds(true, ['cabbage', 'onions', 'salad']);
+    if (plot.crop === 'square') {
+      // Trees for shade, wide apart.
+      for (let n = 0; n < 700; n++) { const x = Math.min(...plot.poly.flat().map((p) => p[0])) + r() * 200, z = -Math.max(...plot.poly.flat().map((p) => p[1])) + r() * 200, q = cellOf(x, z); if (q >= 0 && top[q] < 0.4 && plot.poly.some((g) => inRing([x, -z], g) && edgeDist([x, -z], g) > 4.5) && free(x, z, 13)) put(x, z, top[q], pick(r(), [['plane', 0.7], ['pine', 0.3]]), 0.8 + 0.3 * r(), 2, 9); }
+    }
+    if (plot.crop === 'orchard') {
+      const small = smooth(2, 5, gap);
+      for (let t = Math.floor(t0 / gap); t * gap < t1; t++) for (let s = Math.floor(s0 / step); s * step < s1; s++) {
+        const [x, z] = at((s + 0.5) * step + (r() - 0.5) * 0.5, (t + 0.5) * gap + (r() - 0.5) * 0.5), q = on(x, z, 1.1), odd = r();
+        if (q < 0 || odd < 0.07 || byCouch(x, z, 3.6) || !free(x, z, 1.8)) continue;
+        put(x, z, top[q], fruit(), (0.5 + 0.28 * small) * (0.85 + 0.35 * r()), sure, 1.6);
+      }
+    }
+    if (plot.crop === 'vines' || plot.crop === 'mixed') for (let t = Math.floor(t0 / gap); t * gap < t1; t++) {
+      let run = null;
+      const end = () => { if (run && run.n > 2) rows.runs.push({ kind: 0, x0: run.a[0], z0: run.a[1], x1: run.b[0], z1: run.b[1], y: run.y }); run = null; };
+      for (let s = Math.floor(s0 / step); s * step < s1; s++) {
+        const [x, z] = at((s + 0.5) * step, (t + 0.5) * gap), q = on(x, z, 0.5);
+        if (q < 0 || inBed(x, z) || byCouch(x, z, 3.1)) { end(); continue; }
+        run ??= { a: [x, z], y: top[q], n: 0 };
+        run.b = [x, z]; run.n++;
+        const tree = plot.crop === 'mixed' ? t % 2 === 0 && s % 3 === 0 : r() < (plot.trees ?? 0.015);
+        if (tree && d[q] > 1.1 && free(x, z, 2.2)) { put(x, z, top[q], fruit(), 0.5 + 0.25 * r(), sure, 2); continue; }
+        if (r() < 0.03) continue; // one that died
+        piece('vine', x + (r() - 0.5) * 0.14, z + (r() - 0.5) * 0.14, top[q], (0.8 + 0.2 * r()) * Math.min(1, 0.62 + gap * 0.17), r() * 6.28);
+      }
+      end();
+    }
+  };
+  (now ? C.replanted.map((p) => ({ ...p, crop: 'vines', gap: 1.5, step: 1.2 })) : C.plots).forEach((plot, k) => claim(plot.poly, k + 1));
+  // The little gardens behind the houses: herbs and vegetables in some.
+  const HORTUS = C.rooms.indexOf('hortus'), small = [];
+  if (!now) for (const h of C.houses) for (const [k, d0, d1, q0, q1] of h.r) {
+    if (k !== HORTUS || (d1 - d0) * (q1 - q0) < 26 || chance(Math.round(h.o[0]), Math.round(h.o[1]), 62) > 0.6) continue;
+    const P = (dd, q) => [h.o[0] + h.f[0] * dd + h.l[0] * q, h.o[1] + h.f[1] * dd + h.l[1] * q], c = [P(d0, q0), P(d0, q1), P(d1, q1), P(d1, q0), P(d0, q0)], long = q1 - q0 > d1 - d0 ? h.l : h.f;
+    small.push({ id: 'hortus', crop: 'vegetables', ang: (Math.atan2(long[1], long[0]) * 180) / Math.PI, poly: [c] });
+  }
+  small.forEach((p) => claim(p.poly, 255));
+  (now ? C.replanted.map((p) => ({ ...p, crop: 'vines', gap: 1.5, step: 1.2 })) : C.plots).forEach((plot, k) => plant(plot, k + 1));
+  for (const p of small) plant(p, 255);
+  // ---- what grows elsewhere
   for (const t of stood(epoch)) {
+    const q0 = cellOf(t.x, t.z);
+    if (q0 >= 0 && own[q0]) continue;
     const kind = t.slim ? kindOf('cypress') : t.sure === 1 ? kindOf('plane')
       : now ? pick(r(), [['pine', 0.24], ['oak', 0.3], ['olive', 0.2], ['laurel', 0.26]]) : pick(r(), [['fig', 0.36], ['laurel', 0.24], ['olive', 0.4]]);
     put(t.x, t.z, t.y, kind, t.s * (kind === kindOf('pine') ? 0.85 : 1), t.sure, 2.2);
@@ -160,25 +255,25 @@ function gardens(epoch) {
   for (let q = 0; q < open.length; q++) if (open[q]) order.push(q);
   for (let i = order.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [order[i], order[j]] = [order[j], order[i]]; }
   const at = (q) => [x0 + ((q % W) + 0.2 + 0.6 * r()) * CELL, z0 + (Math.floor(q / W) + 0.2 + 0.6 * r()) * CELL];
-  const field = (q) => now && top[q] > 1.2; // on the buried parts' bank
+  const bank = (q) => now && top[q] > 1.2; // over the buried parts
   for (const q of order) {
-    if (r() > (field(q) ? 0.0015 : 0.008) || d[q] < 1.7) continue;
+    if (r() > (bank(q) ? 0.0015 : 0.008) || d[q] < 1.7 || own[q]) continue;
     const [x, z] = at(q);
-    if (!free(x, z, field(q) ? 5 : 4.2)) continue;
-    const kind = field(q) ? pick(r(), [['oak', 0.5], ['laurel', 0.3], ['fig', 0.2]]) : now ? pick(r(), [['olive', 0.3], ['laurel', 0.3], ['fig', 0.2], ['cypress', 0.2]]) : pick(r(), [['fig', 0.35], ['laurel', 0.27], ['olive', 0.23], ['cypress', 0.15]]);
+    if (!free(x, z, bank(q) ? 5 : 4.2)) continue;
+    const kind = bank(q) ? pick(r(), [['oak', 0.5], ['laurel', 0.3], ['fig', 0.2]]) : now ? pick(r(), [['olive', 0.3], ['laurel', 0.3], ['fig', 0.2], ['cypress', 0.2]]) : pick(r(), [['fig', 0.35], ['laurel', 0.27], ['olive', 0.23], ['cypress', 0.15]]);
     // In a small court a small tree.
     put(x, z, top[q], kind, (0.6 + 0.35 * r()) * smooth(0.8, 3.4, d[q]) ** 0.5, open[q] - 1, 2);
   }
   for (const q of order) {
     // Beds along the walls, not in every garden, and here and there one in the middle.
     const bed = d[q] > 0.35 && d[q] < 1.5 && blotch((q % W) / 26, Math.floor(q / W) / 26, 3) > 0.36;
-    if (field(q) ? r() > 0.004 : r() > (bed ? 0.28 : 0.006) || d[q] < 0.45) continue;
+    if (own[q] || (bank(q) ? r() > 0.004 : r() > (bed ? 0.28 : 0.006) || d[q] < 0.45)) continue;
     const [x, z] = at(q);
-    if (!free(x, z, field(q) ? 2 : 1.15)) continue;
-    const kind = field(q) ? pick(r(), [['myrtle', 0.7], ['box', 0.3]]) : pick(blotch((q % W) / 9, Math.floor(q / W) / 9, 8) * 0.8 + 0.2 * r(), [['box', 0.42], ['myrtle', 0.3], ['oleander', 0.28]]);
+    if (!free(x, z, bank(q) ? 2 : 1.15)) continue;
+    const kind = bank(q) ? pick(r(), [['myrtle', 0.7], ['box', 0.3]]) : pick(blotch((q % W) / 9, Math.floor(q / W) / 9, 8) * 0.8 + 0.2 * r(), [['box', 0.42], ['myrtle', 0.3], ['oleander', 0.28]]);
     put(x, z, top[q], kind, (kind === kindOf('box') ? 0.6 : 0.75) + 0.5 * r(), open[q] - 1, 1.1);
   }
-  return out;
+  return { plants: out, rows };
 }
 
 // ================================================================== the country round it
@@ -206,15 +301,6 @@ function roads(site, now) {
   })];
 }
 
-/** The field a place lies in: its kind and tone by chance, how far to its edges, and the place along and across it. */
-const TURN = (-20 * Math.PI) / 180;
-function field(x, z, now) {
-  const u = x * Math.cos(TURN) + z * Math.sin(TURN), v = -x * Math.sin(TURN) + z * Math.cos(TURN);
-  const long = now ? 130 : 210, row = Math.floor(v / long), w = now ? 24 + 46 * chance(row, 3, 1) : 45 + 80 * chance(row, 3, 1);
-  const u2 = u + 300 * chance(row, 7, 1), col = Math.floor(u2 / w);
-  const eu = Math.min(u2 - col * w, (col + 1) * w - u2), ev = Math.min(v - row * long, (row + 1) * long - v);
-  return { kind: chance(col, row, now ? 12 : 11), tone: chance(col, row, 13), id: [col, row], u: u2, v, iu: u2 - col * w, iv: v - row * long, w, long, edge: Math.min(eu, ev), side: eu };
-}
 /** How far a place is from the town wall and from the sea, looked up on a grid of 12 m (both are slow to work out). */
 function distances(site) {
   const S = 12, N = Math.ceil((2 * REACH) / S) + 3, wall = new Float32Array(N * N), sea = new Float32Array(N * N);
@@ -241,19 +327,35 @@ function country(epoch) {
     const k = site.upHill(x, z);
     return k > 0.01 && k < 0.99 ? Math.hypot(site.height(x + 3, z) - site.height(x - 3, z), site.height(x, z + 3) - site.height(x, z - 3)) / 6 : 0;
   };
+  // What each field of AD 79 has: by its own chance and by where its middle lies.
+  const known = new Map();
+  const cropOf = (f) => {
+    const key = f.id[0] * 4099 + f.id[1];
+    let c = known.get(key);
+    if (c === undefined) {
+      const [x, z] = f.mid, hill = site.upHill(x, z) > 0.5;
+      known.set(key, (c = cropIn(f.kind, !hill && site.fresh(x, z, 90) < 70 ? 'damp' : edgeDist([x, z], RING) < 230 ? 'close' : hill ? 'hill' : 'plain')));
+    }
+    return c;
+  };
+  const crops = now ? null : new Uint8Array(PX * PX);
+  /** A crop's colour from afar, the ground between the plants with it: October. (Close by, scenery.ts parts the two.) */
+  const COLOUR = {
+    vines: (f, n, fine) => mix(mix([0.44, 0.4, 0.23], [0.47, 0.37, 0.22], f.tone), [0.39, 0.4, 0.2], 0.55 * n + 0.2 * fine),
+    stubble: (f, n, fine) => mix([0.66, 0.58, 0.38], [0.57, 0.51, 0.32], 0.6 * n + 0.4 * fine),
+    ploughed: (f, n, fine) => mix([0.42, 0.33, 0.24], [0.36, 0.29, 0.21], 0.5 * n + 0.5 * fine),
+    pasture: (f, n, fine) => mix([0.42, 0.46, 0.24], [0.52, 0.51, 0.3], 0.7 * n + 0.3 * fine),
+    olives: (f, n, fine) => mix([0.49, 0.46, 0.29], [0.42, 0.43, 0.25], 0.6 * n + 0.4 * fine),
+    orchard: (f, n, fine) => mix([0.42, 0.45, 0.24], [0.48, 0.46, 0.28], 0.6 * n + 0.4 * fine),
+    cabbage: (f, n, fine) => mix([0.35, 0.38, 0.25], [0.4, 0.37, 0.26], fine), onions: (f, n, fine) => mix([0.38, 0.4, 0.22], [0.43, 0.38, 0.26], fine), salad: (f, n, fine) => mix([0.37, 0.43, 0.2], [0.42, 0.38, 0.25], fine),
+  };
   const paint = (x, z) => {
     const f = field(x, z, now), n = blotches(x / 34, z / 34, 31), fine = blotch(x / 4.5, z / 4.5, 32), t = 0.88 + 0.2 * f.tone;
     let c;
     if (!now) {
-      // October: vines after the harvest, stubble, ploughed earth, grazing, olive groves, kitchen gardens.
-      if (f.kind < 0.3) c = mix([0.5, 0.45, 0.3], [0.27, 0.33, 0.14], 0.72 * smooth(0.15, 0.6, Math.abs(Math.sin((f.u * Math.PI) / 7))) * (0.75 + 0.5 * fine));
-      else if (f.kind < 0.5) c = mix([0.62, 0.55, 0.36], [0.55, 0.5, 0.33], fine);
-      else if (f.kind < 0.65) c = mix([0.46, 0.37, 0.27], [0.4, 0.32, 0.23], smooth(0.2, 0.8, Math.abs(Math.sin((f.u * Math.PI) / 5))) * 0.7 + 0.3 * fine);
-      else if (f.kind < 0.86) c = mix([0.44, 0.46, 0.25], [0.52, 0.5, 0.3], n);
-      else if (f.kind < 0.93) c = mix([0.47, 0.45, 0.28], [0.41, 0.42, 0.24], n);
-      else c = mix([0.42, 0.35, 0.24], [0.3, 0.38, 0.17], chance(Math.floor(f.u / 8), f.id[1], 14) * (0.7 + 0.6 * fine));
-      c = c.map((v) => v * t);
-      c = mix(c, [0.45, 0.45, 0.27], 0.35 * n);
+      const crop = cropOf(f), [u] = across(x, z);
+      c = COLOUR[crop === 'vegetables' ? vegetable(u, f.id) : crop](f, n, fine).map((v) => v * t);
+      if (crop === 'vines' && onWay(f.v)) c = mix(c, [0.5, 0.49, 0.3], 0.6);
     } else {
       const town = built(x, z);
       if (town > 0.42 + 0.3 * f.tone) {
@@ -299,6 +401,31 @@ function country(epoch) {
     const a = paint(-REACH + (i + 0.25) * M, -REACH + (j + 0.25) * M), b = paint(-REACH + (i + 0.75) * M, -REACH + (j + 0.75) * M);
     for (let k = 0; k < 3; k++) px[(j * PX + i) * 3 + k] = (a[k] + b[k]) / 2;
   }
+  // The map of the crops: where one stands, clear of the edges, the roads, wet or steep ground, the harbour and the walls.
+  if (crops) {
+    const kept = new Uint8Array(PX * PX), R = Math.ceil(5.2 / M);
+    for (const line of ways) for (let i = 1; i < line.length; i++) for (let t = 0; t < 1; t += 0.2) {
+      const a = Math.floor((line[i - 1][0] + (line[i][0] - line[i - 1][0]) * t + REACH) / M), b = Math.floor((line[i - 1][1] + (line[i][1] - line[i - 1][1]) * t + REACH) / M);
+      for (let y = Math.max(0, b - R); y <= Math.min(PX - 1, b + R); y++) for (let x = Math.max(0, a - R); x <= Math.min(PX - 1, a + R); x++) if (Math.hypot(x - a, y - b) * M < 5.2) kept[y * PX + x] = 1;
+    }
+    for (let j = 0; j < PX; j++) for (let i = 0; i < PX; i++) {
+      const x = -REACH + (i + 0.5) * M, z = -REACH + (j + 0.5) * M;
+      if (kept[j * PX + i]) continue;
+      const f = field(x, z);
+      if (f.edge < 2.6 || far.sea(x, z) < 92) continue;
+      const wall = far.wall(x, z);
+      if (wall < 17 || (Math.hypot(x, z) < 1000 && inRing([x, z], RING))) continue;
+      // (On the very edge of the cliff too, where the hill's own share is already whole.)
+      // (The cliff goes on to the north-west, further than the land is drawn finely.)
+      if ((site.sharp(x, z, 4) || site.dune(x, z) > 0 || (x > 380 && z > 1080) || (z < -880 && x < -800 && x > -1700)) && Math.hypot(site.height(x + 3, z) - site.height(x - 3, z), site.height(x, z + 3) - site.height(x, z - 3)) / 6 > 0.2) continue;
+      if (steep(x, z) > 0.17 || site.fresh(x, z, 20) < 11 || site.marsh(x, z) > 0.12 || site.dune(x, z) > 0.16) continue;
+      if (PORT.clear.some(([cx, cz, cr]) => Math.hypot(cx - x, cz - z) < cr + 6) || (z > 230 && edgeDist([x, z], quay) < 44)) continue;
+      const crop = cropOf(f), [u, v] = across(x, z);
+      if (crop === 'vines' && onWay(v)) continue;
+      crops[j * PX + i] = cropCode(crop === 'vegetables' ? vegetable(u, f.id) : crop);
+    }
+  }
+  const cropAt = (x, z) => (crops ? crops[Math.floor((z + REACH) / M) * PX + Math.floor((x + REACH) / M)] ?? 0 : 0);
   /** Lays a colour round a place (m), soft at its rim. */
   const dab = (x, z, rad, c, share, mul = false) => {
     const i = (x + REACH) / M, j = (z + REACH) / M, R = rad / M + 1;
@@ -333,6 +460,27 @@ function country(epoch) {
     const [x, z] = line[i], [px_, pz] = line[i - 1], a = Math.atan2(z - pz, x - px_) + (r() < 0.5 ? 1 : -1) * Math.PI / 2, o = 6 + 2 * r();
     put(x + Math.cos(a) * o, z + Math.sin(a) * o, pick(r(), [['cypress', 0.55], ['pine', 0.45]]), 0.8 + 0.4 * r());
   }
+  // The olive groves and the orchards, in rows; ricks of straw on the stubble.
+  if (!now) {
+    const rowsOf = (crop, gap, plant) => {
+      const N = Math.ceil((REACH * 1.42) / gap), code = cropCode(crop);
+      for (let j = -N; j <= N; j++) for (let i = -N; i <= N; i++) {
+        const [x, z] = back((i + 0.5) * gap + (r() - 0.5) * 0.7, (j + 0.5) * gap + (r() - 0.5) * 0.7);
+        if (Math.max(Math.abs(x), Math.abs(z)) < REACH - 3 && cropAt(x, z) === code) plant(x, z, field(x, z), i);
+      }
+    };
+    rowsOf('olives', 9.2, (x, z) => { if (r() < 0.93) put(x, z, kindOf('olive'), 0.75 + 0.4 * r()); });
+    // (Three rows of a kind; closer together, and of more kinds, near the town.)
+    rowsOf('orchard', 6.6, (x, z, f, i) => { if (r() < 0.94) put(x, z, pick(chance(Math.floor(i / 3), f.id[0] * 31 + f.id[1], 63), [['apple', 0.4], ['fig', 0.22], ['pomegranate', 0.22], ['laurel', 0.08], ['olive', 0.08]]), 0.62 + 0.3 * r()); });
+    const seen = new Set();
+    for (let z = -REACH + 60; z < REACH; z += 40) for (let x = -REACH + 60; x < REACH; x += 40) {
+      const f = field(x, z), key = f.id.join();
+      if (seen.has(key) || cropOf(f) !== 'stubble') continue;
+      seen.add(key);
+      if (f.tone > 0.55) continue;
+      for (let k = 0; k < 1 + Math.floor(f.tone * 5.4); k++) { const [px_, pz] = [f.mid[0], f.mid[1]], [cu, cv] = across(px_, pz), [a, b] = back(cu - f.w / 2 + 7.5 + k * 5.6, cv - f.long / 2 + 9 + 2 * r()); if (cropAt(a, b)) put(a, b, kindOf('rick'), 0.8 + 0.3 * r()); }
+    }
+  }
   // Over the fields, square by square of 9.5 m: groves in rows, trees along the edges, clumps on the grazing.
   const S = 9.5, N = Math.floor(REACH / S);
   for (let j = -N; j <= N; j++) for (let i = -N; i <= N; i++) {
@@ -341,10 +489,11 @@ function country(epoch) {
     const cu = u + (r() - 0.5) * 2.2, cv = v + (r() - 0.5) * 2.2;
     const x = cu * Math.cos(TURN) - cv * Math.sin(TURN), z = cu * Math.sin(TURN) + cv * Math.cos(TURN);
     if (Math.max(Math.abs(x), Math.abs(z)) > REACH) continue;
-    const f = field(x, z, now), town = now ? built(x, z) : 0, grove = now ? f.kind > 0.84 : f.kind >= 0.86 && f.kind < 0.93, graze = now ? f.kind > 0.66 && f.kind <= 0.84 : f.kind >= 0.65 && f.kind < 0.86;
+    const f = field(x, z, now), town = now ? built(x, z) : 0, crop = now ? '' : cropOf(f), grove = now && f.kind > 0.84, graze = now ? f.kind > 0.66 && f.kind <= 0.84 : crop === 'pasture';
+    if ((crop === 'olives' || crop === 'orchard') && f.edge > 5) continue; // planted above
     if (near(x, z)) continue;
     if (town > 0.42 + 0.3 * f.tone) { if (r() < 0.09) put(x, z, pick(r(), [['pine', 0.4], ['oak', 0.3], ['laurel', 0.3]]), 0.7 + 0.4 * r()); continue; }
-    if (grove && f.edge > 5) { if (r() < 0.88) put(x, z, now && f.tone < 0.6 ? kindOf('laurel') : kindOf('olive'), now ? 0.7 + 0.25 * r() : 0.8 + 0.4 * r()); continue; }
+    if (grove && f.edge > 5) { if (r() < 0.88) put(x, z, f.tone < 0.6 ? kindOf('laurel') : kindOf('olive'), 0.7 + 0.25 * r()); continue; }
     const hedge = f.edge < 9 && chance(f.id[0], f.id[1], 18) < (now ? 0.35 : 0.5);
     if (hedge) {
       if (r() > 0.42) continue;
@@ -369,33 +518,35 @@ function country(epoch) {
   }
   // What the harbour's builder planted in its courts.
   if (!now) for (const [x, z, kind, size] of PORT.plants) trees.push({ x, z, y: null, kind: kindOf(kind), size, sure: 3 });
-  const REACHES = { reed: 1, fig: 2.6, laurel: 2, olive: 2.6, cypress: 1.1, pine: 4.2, plane: 4, oak: 3.8 };
+  const REACHES = { reed: 1, apple: 2, pomegranate: 1.5, rick: 2, fig: 2.6, laurel: 2, olive: 2.6, cypress: 1.1, pine: 4.2, plane: 4, oak: 3.8 };
   for (const t of trees) dab(t.x, t.z, (REACHES[KINDS[t.kind]] ?? 1) * t.size * 1.1, [0.5, 0.52, 0.46], 0.8, true);
-  return { trees, px };
+  return { trees, px, crops };
 }
 
 // ================================================================== out
 /** One epoch's plants, and its fields written. */
 async function make(epoch) {
-  const inTown = gardens(epoch), { trees, px } = country(epoch);
+  const { plants: inTown, rows } = gardens(epoch), { trees, px, crops } = country(epoch);
   const img = Buffer.alloc(PX * PX * 3);
   for (let i = 0; i < img.length; i++) img[i] = Math.max(0, Math.min(255, Math.round(px[i] * 255)));
   const jpg = await sharp(img, { raw: { width: PX, height: PX, channels: 3 } }).jpeg({ quality: 74, mozjpeg: true, chromaSubsampling: '4:2:0' }).toBuffer();
   writeFileSync(join(DIR, `land-${epoch}.jpg`), jpg);
   const count = (l) => KINDS.map((k, i) => [k, l.filter((t) => t.kind === i).length]).filter((k) => k[1]).map((k) => k.join(' ')).join(', ');
   console.log(`${epoch}: ${inTown.length} in the town (${count(inTown)}); ${trees.length} outside (${count(trees)}); the fields ${(jpg.length / 1e6).toFixed(2)} MB`);
-  return [...inTown, ...trees];
+  console.log(`${epoch}: in rows inside the walls ${PIECES.map((k, i) => `${k} ${rows.pieces.filter((p) => p.kind === i).length}`).join(', ')}; rows ${rows.runs.length}`);
+  return { plants: [...inTown, ...trees], rows, crops };
 }
 if (!isMainThread) {
   parentPort.postMessage(await make(workerData));
   process.exit(0);
 }
 const all = await Promise.all(EPOCHS.map((epoch) => new Promise((ok, no) => new Worker(fileURLToPath(import.meta.url), { workerData: epoch }).once('message', ok).once('error', no))));
-const out = Buffer.alloc(32 + 8 * (all[0].length + all[1].length));
-[1, all[0].length, all[1].length].forEach((v, i) => out.writeInt32LE(v, i * 4));
+const [then, today] = all;
+const out = Buffer.alloc(32 + 8 * (then.plants.length + today.plants.length));
+[1, then.plants.length, today.plants.length].forEach((v, i) => out.writeInt32LE(v, i * 4));
 from.copy(out, 24);
 let o = 32;
-for (const list of all) for (const t of list) {
+for (const { plants } of all) for (const t of plants) {
   const turn = Math.floor(chance(Math.round(t.x * 10), Math.round(t.z * 10), 90) * 64);
   out.writeInt16LE(Math.round(t.x * 10), o); out.writeInt16LE(Math.round(t.z * 10), o + 2);
   out[o + 4] = t.y === null ? 255 : Math.max(0, Math.min(254, Math.round((t.y + 2) / 0.05)));
@@ -406,3 +557,28 @@ const gz = gzipSync(out, { level: 9 });
 gz[9] = 255; // the same on every system
 writeFileSync(join(DIR, 'plants.bin'), gz);
 console.log(`plants.bin ${(gz.length / 1e3).toFixed(0)} kB`);
+
+// ---- what stands in rows
+{
+  const counts = [1, PX, then.rows.pieces.length, today.rows.pieces.length, then.rows.runs.length, today.rows.runs.length];
+  const b = Buffer.alloc(32 + PX * PX + 8 * (counts[2] + counts[3]) + 12 * (counts[4] + counts[5]));
+  counts.forEach((v, i) => b.writeInt32LE(v, i * 4));
+  from.copy(b, 24);
+  Buffer.from(then.crops.buffer ?? then.crops).copy(b, 32);
+  const high = (y) => Math.max(0, Math.min(255, Math.round((y + 2) / 0.05))), place = (v) => Math.round(v * 40);
+  let o = 32 + PX * PX;
+  for (const { rows } of all) for (const p of rows.pieces) {
+    b.writeInt16LE(place(p.x), o); b.writeInt16LE(place(p.z), o + 2);
+    b[o + 4] = high(p.y); b[o + 5] = p.kind; b[o + 6] = ((Math.round((p.turn / (2 * Math.PI)) * 256) % 256) + 256) % 256; b[o + 7] = Math.min(255, Math.round(p.size * 100));
+    o += 8;
+  }
+  for (const { rows } of all) for (const p of rows.runs) {
+    [p.x0, p.z0, p.x1, p.z1].forEach((v, i) => b.writeInt16LE(place(v), o + i * 2));
+    b[o + 8] = high(p.y); b[o + 9] = p.kind;
+    o += 12;
+  }
+  const z = gzipSync(b, { level: 9 });
+  z[9] = 255;
+  writeFileSync(join(DIR, 'crops.bin'), z);
+  console.log(`crops.bin ${(z.length / 1e3).toFixed(0)} kB`);
+}

@@ -8,7 +8,7 @@
 // A big model (the whole town, v0.83.0) is cut into tiles: `M.at(x, y)` picks the tile a building is in, and the tile's
 // meshes hold positions relative to its middle (written in the index as `o`), so centimetres in 16 bits still reach.
 import { ShapeUtils, Vector2 } from 'three';
-import { inter, grow, inMP, edges, SegIndex, mpArea } from './geom.mjs';
+import { inter, union, grow, inMP, edges, SegIndex, mpArea } from './geom.mjs';
 
 const MAXV = 65000;
 
@@ -237,18 +237,10 @@ export function roof(M, zone, o) {
         continue;
       }
       for (const poly of part) {
-        const contour = poly[0].slice(0, -1).map(([x, y]) => new Vector2(x, y));
-        const holes = poly.slice(1).map((h) => h.slice(0, -1).map(([x, y]) => new Vector2(x, y)));
-        if (contour.length < 3) continue;
-        const all = [...contour, ...holes.flat()];
-        const tris = ShapeUtils.triangulateShape(contour, holes);
-        const ids = all.map((p) => vert(b, p.x, p.y));
-        for (const [p, q, r] of tris) {
-          // Facing up: counter-clockwise in plan (x east, y north) is up; the file's z is south, so check in plan.
-          const A = all[p], B = all[q], C = all[r];
-          const up = (B.x - A.x) * (C.y - A.y) - (B.y - A.y) * (C.x - A.x) > 0;
-          b.idx.push(...(up ? [ids[p], ids[q], ids[r]] : [ids[p], ids[r], ids[q]]));
-        }
+        // (In the plan's own directions, where the file's whole centimetres are. Anticlockwise there is up.)
+        const { pts, tris } = triangles(fr ? poly.map((r) => r.map(([x, y]) => toW(x, y))) : poly);
+        const ids = pts.map((p) => { const f = field.at([p.x, p.y]); return v3(b, p.x, p.y, f.h, f.n, p.x - b.ox, p.y - b.oy, e); });
+        for (const [p, q, r] of tris) b.idx.push(ids[p], ids[q], ids[r]);
       }
     }
   }
@@ -288,23 +280,49 @@ export function roof(M, zone, o) {
   return field;
 }
 
+/** A shape cut into triangles, all of them turned the same way (anticlockwise from above): its corners, and three of them for
+ * each. The corners are rounded first, to the whole centimetres the file keeps: rounded afterwards, long thin triangles came
+ * out upside down or empty, and the ground showed through a floor as a slit (Phase 4, step 2). A corner that then lies on the
+ * one before goes, and so does a spike of no width. */
+export function triangles(poly) {
+  const c = (v) => Math.round(v * 100) / 100, turn = (a, b, d) => (b.x - a.x) * (d.y - a.y) - (b.y - a.y) * (d.x - a.x);
+  const clean = (ring) => {
+    let r = ring.slice(0, -1).map(([x, y]) => new Vector2(c(x), c(y)));
+    for (let was = 0; was !== r.length && r.length > 2; ) {
+      was = r.length;
+      r = r.filter((p, i) => { const q = r[(i + r.length - 1) % r.length]; return p.x !== q.x || p.y !== q.y; });
+      const i = r.findIndex((p, k) => { const a = r[(k + r.length - 1) % r.length], b = r[(k + 1) % r.length]; return Math.abs(turn(a, p, b)) < 1e-9 && (a.x - p.x) * (b.x - p.x) + (a.y - p.y) * (b.y - p.y) > 0; });
+      if (i >= 0) r.splice(i, 1);
+    }
+    return r;
+  };
+  const area = (r) => { let a = 0; for (let i = 0; i < r.length; i++) { const p = r[i], q = r[(i + 1) % r.length]; a += p.x * q.y - q.x * p.y; } return Math.abs(a / 2); };
+  const cut = (rings) => {
+    const [contour, ...holes] = rings.map(clean);
+    if (contour.length < 3) return { pts: [], tris: [], off: 0 };
+    const inner = holes.filter((h) => h.length > 2 && area(h) > 1e-4), pts = [...contour, ...inner.flat()], tris = [];
+    let got = 0;
+    for (const [p, q, r] of ShapeUtils.triangulateShape(contour, inner)) { const t = turn(pts[p], pts[q], pts[r]); if (Math.abs(t) < 1e-9) continue; got += Math.abs(t) / 2; tris.push(t > 0 ? [p, q, r] : [p, r, q]); }
+    return { pts, tris, off: Math.abs(got - area(contour) + inner.reduce((s, h) => s + area(h), 0)) };
+  };
+  const one = cut(poly);
+  if (one.off < 0.02) return one;
+  // An outline that crosses itself: untangled first.
+  const parts = union([poly.map((r) => r.map(([x, y]) => [c(x), c(y)]))]).map(cut), pts = [], tris = [];
+  for (const k of parts) { const n = pts.length; pts.push(...k.pts); tris.push(...k.tris.map((t) => t.map((i) => i + n))); }
+  return { pts, tris };
+}
+
 /** A flat floor over a MultiPolygon at height h (texture coordinates: x and y in metres, or uvOf(x, y)); down: a
  * ceiling, facing down (v0.84.0: the porches, the porticoes' upper floors, the halls). */
 export function floor(M, mp, h, mat, layer, e, uvOf, down = false) {
   for (const poly of mp) {
-    const contour = poly[0].slice(0, -1).map(([x, y]) => new Vector2(x, y));
-    const holes = poly.slice(1).map((r) => r.slice(0, -1).map(([x, y]) => new Vector2(x, y)));
-    if (contour.length < 3) continue;
-    const all = [...contour, ...holes.flat()];
-    const tris = ShapeUtils.triangulateShape(contour, holes);
+    const { pts: all, tris } = triangles(poly);
+    if (!tris.length) continue;
     let b = M.buf(mat, layer, all.length);
     if (all.length > MAXV - 10) throw new Error('floor polygon too big');
     const ids = all.map((p) => { const uv = uvOf ? uvOf(p.x, p.y) : [p.x - b.ox, p.y - b.oy]; return v3(b, p.x, p.y, h, [0, 0, down ? -1 : 1], uv[0], uv[1], e); });
-    for (const [p, q, r] of tris) {
-      const A = all[p], B = all[q], C = all[r];
-      const up = ((B.x - A.x) * (C.y - A.y) - (B.y - A.y) * (C.x - A.x) > 0) !== down;
-      b.idx.push(...(up ? [ids[p], ids[q], ids[r]] : [ids[p], ids[r], ids[q]]));
-    }
+    for (const [p, q, r] of tris) b.idx.push(...(down ? [ids[p], ids[r], ids[q]] : [ids[p], ids[q], ids[r]]));
   }
 }
 

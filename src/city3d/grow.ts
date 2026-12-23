@@ -5,8 +5,12 @@
 import * as THREE from 'three';
 
 /** The kinds, numbered as scripts/data/city3d/land.mjs has them. */
-export const KINDS = ['fig', 'laurel', 'olive', 'cypress', 'pine', 'plane', 'box', 'myrtle', 'oleander', 'oak', 'reed'] as const;
+export const KINDS = ['fig', 'laurel', 'olive', 'cypress', 'pine', 'plane', 'box', 'myrtle', 'oleander', 'oak', 'reed', 'apple', 'pomegranate', 'rick'] as const;
 export type Kind = (typeof KINDS)[number];
+/** What is grown in rows and beds (Phase 4, step 2; crops.ts): the first six are numbered as land.mjs has them, the last two
+ * are strewn round the walker. A bed, an arbour's bay or a patch of stubble is one piece, its rows along z. */
+export const ROWED = ['vine', 'pergola', 'cabbage', 'onions', 'salad', 'flowers', 'stubble', 'grass'] as const;
+export type Rowed = (typeof ROWED)[number];
 export const isShrub = (k: number) => (k >= 6 && k <= 8) || k === 10;
 
 type RGB = [number, number, number];
@@ -20,12 +24,16 @@ const BROAD: Partial<Record<Kind, Broad>> = {
   olive: { trunk: 1.2, r: 0.2, levels: 3, fork: [2, 3], angle: [30, 55], ratio: [0.6, 0.8], length: 2, up: 0.1, cards: 26, spread: 0.44, leaf: 0.52 },
   // A plane tree, for shade: tall, on a clear trunk.
   plane: { trunk: 3, r: 0.3, levels: 3, fork: [3, 3], angle: [25, 48], ratio: [0.65, 0.85], length: 3, up: 0.16, cards: 27, spread: 0.62, leaf: 0.78 },
+  // An apple, a pear or a plum: small, round, kept low for picking.
+  apple: { trunk: 1, r: 0.12, levels: 3, fork: [2, 3], angle: [28, 52], ratio: [0.6, 0.8], length: 1.55, up: 0.14, cards: 19, spread: 0.34, leaf: 0.46 },
+  // A pomegranate: many-stemmed, thin and twiggy.
+  pomegranate: { trunk: 0.35, r: 0.09, levels: 3, fork: [2, 3], angle: [20, 42], ratio: [0.65, 0.85], length: 1.25, up: 0.2, cards: 17, spread: 0.3, leaf: 0.4 },
   // An evergreen oak: broad and round.
   oak: { trunk: 1.8, r: 0.26, levels: 3, fork: [2, 4], angle: [28, 52], ratio: [0.65, 0.82], length: 2.7, up: 0.12, cards: 23, spread: 0.52, leaf: 0.68 },
 };
 /** The leaves' two colours (sRGB; each card somewhere between them), the bark's, and which quarter of the picture of
  * leaves they are cut from: broad, narrow, needles, small. */
-const LOOKS: Record<Kind, { leaf: [RGB, RGB]; bark: RGB; cut: number }> = {
+const LOOKS: Record<Kind | Rowed, { leaf: [RGB, RGB]; bark: RGB; cut: number }> = {
   fig: { leaf: [[0.2, 0.32, 0.1], [0.33, 0.45, 0.14]], bark: [0.55, 0.52, 0.46], cut: 0 },
   laurel: { leaf: [[0.1, 0.19, 0.07], [0.19, 0.28, 0.1]], bark: [0.36, 0.32, 0.27], cut: 1 },
   olive: { leaf: [[0.24, 0.29, 0.19], [0.36, 0.4, 0.28]], bark: [0.36, 0.32, 0.27], cut: 1 },
@@ -37,7 +45,22 @@ const LOOKS: Record<Kind, { leaf: [RGB, RGB]; bark: RGB; cut: number }> = {
   oleander: { leaf: [[0.16, 0.25, 0.11], [0.27, 0.36, 0.17]], bark: [0.3, 0.25, 0.2], cut: 1 },
   oak: { leaf: [[0.14, 0.21, 0.08], [0.25, 0.31, 0.13]], bark: [0.34, 0.3, 0.25], cut: 3 },
   reed: { leaf: [[0.25, 0.3, 0.12], [0.43, 0.42, 0.2]], bark: [0.5, 0.46, 0.27], cut: 1 },
+  // (October: the fruit trees and the vines begin to turn.)
+  apple: { leaf: [[0.21, 0.29, 0.1], [0.37, 0.38, 0.14]], bark: [0.38, 0.34, 0.29], cut: 3 },
+  pomegranate: { leaf: [[0.25, 0.32, 0.1], [0.47, 0.43, 0.13]], bark: [0.42, 0.37, 0.3], cut: 1 },
+  rick: { leaf: [[0.62, 0.53, 0.32], [0.72, 0.63, 0.4]], bark: [0.68, 0.58, 0.36], cut: 1 },
+  vine: { leaf: [[0.2, 0.28, 0.08], [0.46, 0.39, 0.12]], bark: [0.33, 0.27, 0.21], cut: 0 },
+  pergola: { leaf: [[0.2, 0.29, 0.08], [0.43, 0.39, 0.12]], bark: [0.42, 0.34, 0.25], cut: 0 },
+  cabbage: { leaf: [[0.27, 0.37, 0.26], [0.42, 0.5, 0.35]], bark: [0.4, 0.45, 0.3], cut: 0 },
+  onions: { leaf: [[0.26, 0.38, 0.16], [0.42, 0.5, 0.24]], bark: [0.5, 0.45, 0.3], cut: 1 },
+  salad: { leaf: [[0.33, 0.45, 0.15], [0.5, 0.58, 0.24]], bark: [0.4, 0.45, 0.25], cut: 0 },
+  flowers: { leaf: [[0.16, 0.26, 0.1], [0.28, 0.37, 0.14]], bark: [0.3, 0.25, 0.2], cut: 3 },
+  stubble: { leaf: [[0.6, 0.51, 0.3], [0.78, 0.69, 0.45]], bark: [0.7, 0.6, 0.38], cut: 1 },
+  grass: { leaf: [[0.26, 0.33, 0.12], [0.52, 0.5, 0.26]], bark: [0.4, 0.4, 0.2], cut: 1 },
 };
+/** What is in flower (a share of the leaves' cards), and what bears fruit in October: how many, how big, in which colours. */
+const FLOWERS: Partial<Record<Kind | Rowed, { share: number; of: RGB[] }>> = { oleander: { share: 0.14, of: [[0.62, 0.3, 0.36]] }, flowers: { share: 0.3, of: [[0.74, 0.2, 0.22], [0.86, 0.76, 0.68], [0.82, 0.42, 0.44]] } };
+const FRUIT: Partial<Record<Kind | Rowed, { n: number; r: number; of: [RGB, RGB] }>> = { apple: { n: 46, r: 0.043, of: [[0.62, 0.2, 0.1], [0.66, 0.56, 0.16]] }, pomegranate: { n: 34, r: 0.052, of: [[0.6, 0.15, 0.08], [0.68, 0.33, 0.14]] } };
 
 /** Numbers by chance, the same for the same seed (mulberry32). */
 function dice(seed: number) {
@@ -62,15 +85,16 @@ class Grower {
   private cards: { c: Vec; size: number; n: Vec }[] = [];
   readonly r: () => number;
   readonly near: boolean;
-  constructor(readonly kind: Kind, seed: number, readonly detail: Detail) { this.r = dice(seed); this.near = detail !== 'mid'; }
+  constructor(readonly kind: Kind | Rowed, seed: number, readonly detail: Detail) { this.r = dice(seed); this.near = detail !== 'mid'; }
   between = (a: number, b: number) => a + (b - a) * this.r();
-  gauss = () => Math.sqrt(-2 * Math.log(1 - this.r())) * Math.cos(2 * Math.PI * this.r());
+  /** (No further than two and a bit, or a tuft of leaves hangs in the air by itself.) */
+  gauss = () => Math.max(-2.1, Math.min(2.1, Math.sqrt(-2 * Math.log(1 - this.r())) * Math.cos(2 * Math.PI * this.r())));
 
   /** A corner: aux is what it is (0 bark, 0.5 the mass inside the crown, 1 leaves), how open to the sky (0 to 1) and how much it sways. Colours are kept as
    * square roots of light, three times it, so that dark leaves have steps enough. */
   private vert(p: Vec, n: Vec, u: number, v: number, c: RGB, what: number, open: number, sway: number) {
     this.pos.push(p.x, p.y, p.z); this.nrm.push(n.x, n.y, n.z); this.uv.push(u, v);
-    this.col.push(...c.map((x) => Math.round(255 * Math.sqrt(Math.min(1, 3 * (what ? (isShrub(KINDS.indexOf(this.kind)) ? 1.2 : LEAFY) : 1) * Math.pow(x, 2.2))))));
+    this.col.push(...c.map((x) => Math.round(255 * Math.sqrt(Math.min(1, 3 * (what ? (isShrub(KINDS.indexOf(this.kind as Kind)) ? 1.2 : LEAFY) : 1) * Math.pow(x, 2.2))))));
     this.aux.push(Math.round(what * 255), Math.round(open * 255), Math.round(sway * 255), 0);
     return this.pos.length / 3 - 1;
   }
@@ -118,9 +142,20 @@ class Grower {
     }
   }
 
+  /** A skin through rings of points, one above the other (a rick's). */
+  shell(rings: Vec[][]) {
+    const n = rings[0].length;
+    let was: number[] = [];
+    rings.forEach((ring, j) => {
+      const now = Array.from({ length: n + 1 }, (_, i) => { const p = ring[i % n], a = rings[Math.max(0, j - 1)][i % n], b = rings[Math.min(rings.length - 1, j + 1)][i % n], up = b.clone().sub(a).normalize(), out = new V(p.x, 0, p.z).normalize(), nrm = out.addScaledVector(up, -out.dot(up)).normalize(); return this.vert(p, nrm, 0, 0, LOOKS[this.kind].bark.map((x) => x * (0.78 + 0.28 * this.r())) as RGB, 0, 0.6 + 0.35 * Math.min(1, p.y / 1.4), 0); });
+      if (was.length) for (let i = 0; i < n; i++) this.idx.push(was[i], now[i + 1], was[i + 1], was[i], now[i], now[i + 1]);
+      was = now;
+    });
+  }
+
   /** A narrow leaf or a cane: a strip from `p` along `d`, bending down by `droop` of its length, widest near its foot. */
   blade(p: Vec, d: Vec, long: number, wide: number, droop: number, c: RGB, sway: number) {
-    const side = across(d).applyAxisAngle(d, this.between(0, 6.28)), n = d.clone().cross(side).normalize().add(new V(0, 0.6, 0)).normalize(), parts = this.near ? 3 : 2;
+    const side = across(d).applyAxisAngle(d, this.between(0, 6.28)), face = d.clone().cross(side).normalize(), n = (face.y < 0 ? face.negate() : face).add(new V(0, 0.6, 0)).normalize(), parts = this.near ? 3 : 2;
     let was: [number, number] | null = null;
     for (let i = 0; i <= parts; i++) {
       const t = i / parts, q = p.clone().addScaledVector(d, long * t).add(new V(0, -droop * long * t * t, 0)), w = (wide / 2) * (i === parts ? 0.12 : 1 - 0.35 * t), shade = c.map((x) => x * (0.82 + 0.25 * t)) as RGB, open = 0.55 + 0.45 * Math.min(1, q.y / 1.6);
@@ -130,6 +165,27 @@ class Grower {
     }
   }
 
+  /** A straight pole; from further off, a flat strip that faces two ways. */
+  pole(a: Vec, b: Vec, r: number, c: RGB) {
+    const d = b.clone().sub(a).normalize(), u = across(d), v = d.clone().cross(u), sides = this.near ? 4 : 2;
+    const ring = (p: Vec) => Array.from({ length: sides }, (_, k) => { const n = u.clone().multiplyScalar(Math.cos((k * 2 * Math.PI) / sides + 0.6)).addScaledVector(v, Math.sin((k * 2 * Math.PI) / sides + 0.6)); return this.vert(p.clone().addScaledVector(n, this.near ? r : r * 1.3), n, 0, 0, c.map((x) => x * (0.8 + 0.3 * this.r())) as RGB, 0, 0.8, 0); });
+    const p = ring(a), q = ring(b);
+    for (let k = 0; k < (this.near ? sides : 1); k++) { const l = (k + 1) % sides; this.idx.push(p[k], p[l], q[l], p[k], q[l], q[k]); }
+  }
+  /** One stalk: a thin upright triangle, lit as the ground it stands on, dark at its foot among the others. */
+  stalk(p: Vec, tip: Vec, wide: number, c: RGB, sway: number) {
+    const f = this.between(0, 6.28), s = new V(Math.cos(f) * wide, 0, Math.sin(f) * wide), up = new V(0.25 * Math.cos(f + 1.57), 1, 0.25 * Math.sin(f + 1.57)).normalize(), dark = c.map((x) => x * 0.6) as RGB;
+    this.idx.push(this.vert(p.clone().sub(s), up, 0, 0, dark, 0, 0.6, 0), this.vert(p.clone().add(s), up, 0, 0, dark, 0, 0.6, 0), this.vert(tip, up, 0, 0, c, 0, 1, sway));
+  }
+  /** A small ball: an apple, the heart of a cabbage. */
+  ball(p: Vec, r: number, c: RGB, open = 0.85, detail = 0) {
+    const g = new THREE.IcosahedronGeometry(1, detail), at = g.getAttribute('position');
+    for (let i = 0; i < at.count; i += 3) this.idx.push(...[0, 1, 2].map((e) => { const n = new V().fromBufferAttribute(at, i + e); return this.vert(p.clone().addScaledVector(n, r), n, 0, 0, c.map((x) => x * (0.82 + 0.2 * n.y)) as RGB, 0, open, 0); }));
+    g.dispose();
+  }
+  /** Any colour between the two its leaves have. */
+  tone = (k = this.r(), up = 1) => LOOKS[this.kind].leaf[0].map((x, i) => (x + (LOOKS[this.kind].leaf[1][i] - x) * k) * up) as RGB;
+
   /** The leaves set out, and the dark mass inside them: from afar a crown of cut-out cards alone is mostly holes. The
    * leaves' directions are the crown's own there, so that it is lit as one round thing. */
   done(core: number): Plant {
@@ -138,7 +194,7 @@ class Grower {
     const { leaf, cut } = LOOKS[this.kind], q = (f: (c: Vec) => number, t: number) => { const s = this.cards.map((c) => f(c.c)).sort((a, b) => a - b); return s[Math.floor(t * (s.length - 1))]; };
     const lo = new V(q((c) => c.x, 0.04), q((c) => c.y, 0.04), q((c) => c.z, 0.04)), hi = new V(q((c) => c.x, 0.96), q((c) => c.y, 0.96), q((c) => c.z, 0.96));
     const mid = lo.clone().add(hi).multiplyScalar(0.5), half = hi.clone().sub(lo).multiplyScalar(0.5);
-    const tall = Math.max(hi.y, 0.1), flowers: RGB | null = this.kind === 'oleander' ? [0.62, 0.3, 0.36] : null;
+    const tall = Math.max(hi.y, 0.1), flowers = FLOWERS[this.kind], fruit = FRUIT[this.kind];
     // In the middle distance a few big cards stand for many.
     const every = this.near ? 1 : 5, grown = this.near ? 1 : Math.sqrt(every) * 0.8;
     this.cards.forEach(({ c, size, n }, i) => {
@@ -147,15 +203,22 @@ class Grower {
       const lit = out.clone().multiplyScalar(0.8).addScaledVector(n.dot(out) < 0 ? n.clone().negate() : n, 0.35).normalize();
       const u = across(n).applyAxisAngle(n, this.between(0, 6.28)), v = n.clone().cross(u), h = (size * grown) / 2, t = this.r();
       const open = (0.5 + 0.5 * THREE.MathUtils.smoothstep(deep, 0.35, 1.05)) * (0.78 + 0.22 * THREE.MathUtils.clamp(0.5 + 0.7 * from.y, 0, 1));
-      const base = flowers && this.r() < 0.14 ? flowers : (leaf[0].map((x, k) => x + (leaf[1][k] - x) * t) as RGB), sway = Math.min(1, Math.max(0, c.y / 12) + 0.12 * deep);
+      const base = flowers && this.r() < flowers.share ? flowers.of[Math.floor(this.r() * flowers.of.length)] : (leaf[0].map((x, k) => x + (leaf[1][k] - x) * t) as RGB), sway = Math.min(1, Math.max(0, c.y / 12) + 0.12 * deep);
       const at = ([[-1, -1], [1, -1], [1, 1], [-1, 1]] as const).map(([a, b]) => this.vert(c.clone().addScaledVector(u, a * h).addScaledVector(v, b * h), lit,
         ((cut % 2) + 0.5 + a * 0.492) / 2, (Math.floor(cut / 2) + 0.5 + b * 0.492) / 2, base, 1, open, sway));
       this.idx.push(at[0], at[1], at[2], at[0], at[2], at[3]);
     });
+    // The fruit, on the outside of the crown, most of it low; from further off, fewer and bigger.
+    if (fruit) for (let i = 0; i < (this.near ? fruit.n : 7); i++) {
+      const a = this.between(0, 6.28), y = this.between(-0.75, 0.55), s = Math.sqrt(1 - y * y) * this.between(0.84, 1.04), k = this.r();
+      this.ball(new V(mid.x + Math.cos(a) * s * half.x, mid.y + y * half.y, mid.z + Math.sin(a) * s * half.z), fruit.r * (this.near ? 1 : 2), fruit.of[0].map((x, e) => x + (fruit.of[1][e] - x) * k) as RGB);
+    }
+    // (None in a vine or a rose: one sees through them.)
+    if (!core) return this.made(tall);
     // The mass inside: every face of it a scrap of the same leaves, or it shows as a smooth ball.
     const ball = new THREE.IcosahedronGeometry(1, this.near ? 2 : 1), p = ball.getAttribute('position'), k0 = this.r() * 6;
     // (Under a broad crown it would show from below, so there it is flatter.)
-    const flat = new V(1, !BROAD[this.kind] || this.detail === 'picture' ? 1 : this.near ? 0.6 : 0.7, 1);
+    const flat = new V(1, !BROAD[this.kind as Kind] || this.detail === 'picture' ? 1 : this.near ? 0.6 : 0.7, 1);
     for (let f = 0; f < p.count; f += 3) {
       const turn = this.r() * 6.28, cu = ((cut % 2) + 0.5) / 2, cv = (Math.floor(cut / 2) + 0.5) / 2, shade = 0.5 + 0.4 * this.r();
       for (let e = 0; e < 3; e++) {
@@ -237,6 +300,17 @@ export function grow(kind: Kind, detail: Detail, seed = 7): Plant {
     }
     return g.done(0);
   }
+  if (kind === 'rick') {
+    // A rick of straw, piled round a pole, its top drawn in to shed the rain.
+    const sides = g.near ? 14 : 8, PROFILE = [[1.5, 0], [1.78, 0.5], [1.82, 1.2], [1.5, 1.9], [0.8, 2.6], [0.12, 3.1]], seam = PROFILE.map(([r, y]) => Array.from({ length: sides }, (_, i) => { const a = (i / sides) * 6.283, w = r * (1 + 0.05 * Math.sin(a * 3 + y * 2)); return new V(Math.cos(a) * w, y, Math.sin(a) * w); }));
+    g.shell(seam);
+    for (let i = 0; i < (g.near ? 420 : 60); i++) {
+      const t = g.r() * (PROFILE.length - 1.01), j = Math.floor(t), r = PROFILE[j][0] + (PROFILE[j + 1][0] - PROFILE[j][0]) * (t - j), y = PROFILE[j][1] + (PROFILE[j + 1][1] - PROFILE[j][1]) * (t - j), a = g.between(0, 6.28), foot = new V(Math.cos(a) * r, y + 0.1, Math.sin(a) * r);
+      g.stalk(foot, foot.clone().add(new V(Math.cos(a) * g.between(0.05, 0.14) + g.between(-0.12, 0.12), -g.between(0.1, 0.34), Math.sin(a) * g.between(0.05, 0.14) + g.between(-0.12, 0.12))), g.near ? 0.014 : 0.04, g.tone(g.r(), 1.1), 0);
+    }
+    g.pole(new V(0, 2.9, 0), new V(0.04, 3.7, 0), 0.045, [0.36, 0.3, 0.23]);
+    return g.done(0);
+  }
   // The shrubs: box, clipped round; myrtle, looser; oleander, taller, in flower here and there.
   const R = kind === 'box' ? 0.55 : 0.62, tall = kind === 'oleander' ? 1.7 : kind === 'myrtle' ? 1.25 : 1.05;
   for (let i = 0; i < 150; i++) {
@@ -244,6 +318,79 @@ export function grow(kind: Kind, detail: Detail, seed = 7): Plant {
     g.card(new V(v.x, Math.abs(v.y) * tall + 0.05, v.z), (kind === 'box' ? 0.28 : 0.36) * g.between(0.7, 1.2));
   }
   return g.done(kind === 'box' ? 0.82 : 0.66);
+}
+
+/** One of what is grown in rows (ROWED), whole or simplified. */
+export function growRow(kind: Rowed, detail: 'near' | 'mid', seed = 3): Plant {
+  const g = new Grower(kind, seed + ROWED.indexOf(kind) * 17, detail), near = g.near, STAKE: RGB = [0.44, 0.38, 0.3];
+  const soft = (r: number) => new V(g.gauss() * r, g.gauss() * r, g.gauss() * r);
+  if (kind === 'vine') {
+    // A vine tied to its stake: a crooked trunk to the knee, its canes led up and let hang.
+    g.pole(new V(0.05, 0, 0), new V(0.07, 1.72, 0.03), 0.021, STAKE);
+    const { pts } = g.limb(new V(-0.03, 0, 0), new V(0.12, 1, 0.1), 0.62, 0.036, 0.024, near ? 3 : 1, 0.15), top = pts[pts.length - 1];
+    if (near) for (let i = 0; i < 4; i++) { const a = i * 1.57 + g.between(-0.4, 0.4); g.blade(top, new V(Math.cos(a) * 0.32, 1, Math.sin(a) * 0.32).normalize(), g.between(0.7, 1.05), 0.016, 0.22, [0.4, 0.3, 0.2], 0.4); }
+    for (let i = 0; i < 34; i++) { const y = 0.5 + 1.2 * g.r() ** 0.85, w = 0.17 + 0.1 * Math.sin((y - 0.4) * 2.4); g.card(new V(0.05 + g.gauss() * w, y, g.gauss() * w * 1.25), g.between(0.24, 0.42)); }
+    return g.done(0);
+  }
+  if (kind === 'pergola') {
+    // A bay of an arbour, 2.4 m long and 2.2 m wide: two posts and the bar across them, poles on to the next bay, vines over all.
+    const H = 2.12, W = 1.1, L = 1.2;
+    for (const s of [-1, 1]) {
+      g.pole(new V(s * W, 0, -L), new V(s * W, H + 0.08, -L), 0.055, STAKE);
+      g.limb(new V(s * (W + 0.1), 0, -L + 0.12), new V(-s * 0.03, 1, 0), H, 0.04, 0.022, near ? 3 : 1, 0.05);
+    }
+    g.pole(new V(-W - 0.15, H, -L), new V(W + 0.15, H, -L), 0.045, STAKE);
+    for (const x of near ? [-1, -0.5, 0, 0.5, 1] : [-1, 0, 1]) g.pole(new V(x * W, H + 0.08, -L - 0.08), new V(x * W, H + 0.08, L + 0.08), 0.028, STAKE);
+    for (let i = 0; i < 170; i++) {
+      const side = g.r() < 0.16, x = side ? (g.r() < 0.5 ? -1 : 1) * (W + 0.05) : g.between(-W - 0.15, W + 0.15);
+      g.card(new V(x, side ? H - g.between(0, 0.55) : H + 0.12 + 0.1 * g.gauss(), g.between(-L, L)), g.between(0.3, 0.52), side ? undefined : new V(g.between(-0.45, 0.45), 1, g.between(-0.45, 0.45)).normalize());
+    }
+    return g.done(0);
+  }
+  if (kind === 'cabbage') {
+    // Loose-leaved and tall: heads as tight as a ball came long after. Pliny has Pompeii's as the tall, tender kind.
+    for (const x of [-0.29, 0.29]) for (let i = 0; i < 4; i++) {
+      const c = new V(x + g.between(-0.04, 0.04), 0, -0.9 + i * 0.6 + g.between(-0.05, 0.05)), s = g.between(0.8, 1.15), n = near ? 15 : 4;
+      if (near) g.pole(c, new V(c.x, 0.3 * s, c.z), 0.018, g.tone(0.8, 0.9));
+      for (let k = 0; k < n; k++) {
+        // From the big drooping leaves at the foot to the small upright ones of the heart.
+        const t = k / (n - 1), a = k * 2.4 + g.between(-0.3, 0.3), up = 0.25 + 2.1 * t * t;
+        g.blade(new V(c.x, (0.08 + 0.24 * t) * s, c.z), new V(Math.cos(a), up, Math.sin(a)).normalize(), (0.34 - 0.13 * t) * s * (near ? 1 : 1.15), (0.17 - 0.05 * t) * s * (near ? 1 : 1.8), 0.42 - 0.25 * t, g.tone(0.15 + 0.7 * t + g.between(-0.12, 0.12)), 0.3);
+      }
+    }
+    return g.done(0);
+  }
+  if (kind === 'onions') {
+    for (const x of [-0.36, 0, 0.36]) for (let i = 0; i < (near ? 11 : 4); i++) {
+      const c = new V(x + g.between(-0.03, 0.03), 0, -1.1 + i * (near ? 0.22 : 0.62) + g.between(-0.03, 0.03));
+      for (let k = 0; k < (near ? 4 : 2); k++) { const a = g.between(0, 6.28); g.blade(c, new V(Math.cos(a) * 0.32, 1, Math.sin(a) * 0.32).normalize(), g.between(0.24, 0.42), near ? 0.016 : 0.07, 0.18, g.tone(), 0.8); }
+    }
+    return g.done(0);
+  }
+  if (kind === 'salad') {
+    for (const x of [-0.36, 0, 0.36]) for (let i = 0; i < 6; i++) {
+      const c = new V(x + g.between(-0.03, 0.03), 0, -1 + i * 0.4 + g.between(-0.04, 0.04)), s = g.between(0.75, 1.2), red = g.r() < 0.2;
+      for (let k = 0; k < (near ? 8 : 2); k++) { const a = k * 2.4 + g.r(), t = g.tone(0.12 * k); g.blade(new V(c.x, 0.01, c.z), new V(Math.cos(a), 0.4 + 0.12 * k, Math.sin(a)).normalize(), (near ? 0.17 : 0.2) * s, (near ? 0.11 : 0.24) * s, 0.25, red ? [t[0] * 1.05, t[1] * 0.62, t[2] * 0.8] : t, 0.15); }
+    }
+    return g.done(0);
+  }
+  if (kind === 'flowers') {
+    // Roses, and lilies' and irises' leaves between them.
+    for (let i = 0; i < 4; i++) { const c = new V(g.between(-0.2, 0.2), 0.34, -0.9 + i * 0.6); for (let k = 0; k < 13; k++) g.card(c.clone().add(soft(0.15)), g.between(0.2, 0.34)); }
+    if (near) for (let i = 0; i < 14; i++) { const c = new V((g.r() < 0.5 ? -1 : 1) * g.between(0.3, 0.45), 0, g.between(-1.1, 1.1)); for (let k = 0; k < 4; k++) { const a = g.between(0, 6.28); g.blade(c, new V(Math.cos(a) * 0.3, 1, Math.sin(a) * 0.3).normalize(), g.between(0.25, 0.45), 0.026, 0.2, g.tone(0.6), 0.5); } }
+    return g.done(0);
+  }
+  // Stubble, 3 m square, cut to a hand's length, several stalks to a plant; or tufts of grass, with last summer's dry stalks.
+  const cut = kind === 'stubble', half = cut ? 1.5 : 1.3;
+  for (let i = 0; i < (cut ? 210 : 150); i++) {
+    const foot = new V(g.between(-half, half), 0, g.between(-half, half)), dry = g.r(), tall = g.between(0.7, 1.25), n = cut ? 4 : 6;
+    if (cut) foot.x = Math.round(foot.x / 0.24) * 0.24 + g.gauss() * 0.04;
+    for (let k = 0; k < n; k++) {
+      const p = foot.clone().add(new V(g.gauss() * (cut ? 0.02 : 0.035), 0, g.gauss() * (cut ? 0.02 : 0.035))), old = !cut && dry > 0.9, h = cut ? 0.15 * tall : (old ? 0.34 : 0.13) * tall * g.between(0.7, 1.2), lean = cut ? 0.025 : 0.06;
+      g.stalk(p, p.clone().add(new V((p.x - foot.x) * 1.5 + g.gauss() * lean, h, (p.z - foot.z) * 1.5 + g.gauss() * lean)), cut ? 0.005 : 0.0075, cut ? g.tone(undefined, 1.12) : g.tone(old ? 1 : dry * 0.6 + 0.2 * g.r(), 1.08), cut ? 0 : 0.5);
+    }
+  }
+  return g.done(0);
 }
 
 /** The picture the leaves are cut from, in four quarters: broad leaves, narrow ones, needles, small round ones. How light
