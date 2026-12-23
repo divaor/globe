@@ -7,6 +7,7 @@ import { geoDistance, geoInterpolate } from 'd3-geo';
 import type { App } from '../app/app';
 import type { Shell } from '../ui/shell';
 import type { TimeMachine } from '../then/machine';
+import type { CardHandle, CardLink } from '../ui/card';
 import { h, icon, segmented, englishNote, add } from '../ui/dom';
 import { L, Lc, tx } from '../app/i18n';
 import { dateText, dateTitle } from '../then/filters';
@@ -22,6 +23,8 @@ import {
 const SHEET = 'religions';
 type Tab = 'time' | 'pages';
 const TICK = 300;
+/** A place's religions at the date (the rows, the chart, when the main one changed): `update` moves them to a new date. */
+interface PlaceView { id: string; parts: () => HTMLElement[]; update: () => void }
 
 export class Religions {
   private body: HTMLElement | null = null;
@@ -31,7 +34,9 @@ export class Religions {
   private step: number | null = null;
   private timer = 0;
   private insetSet = false;
-  private ui: { date?: HTMLElement; range?: HTMLInputElement; play?: HTMLElement; lead?: HTMLElement; rank?: HTMLElement; chart?: Areas; place?: HTMLElement; placeChart?: Areas; spans?: HTMLElement } = {};
+  private ui: { date?: HTMLElement; range?: HTMLInputElement; play?: HTMLElement; lead?: HTMLElement; rank?: HTMLElement; chart?: Areas; place?: HTMLElement; placeView?: PlaceView; spans?: HTMLElement } = {};
+  /** The place's card over the map, while it is open: it follows the date. */
+  private placeCard: { view: PlaceView; handle: CardHandle } | null = null;
   /** Tests read this. */
   get info() {
     const y = yearNow(), r = ready() ? rankingAt(y).filter(([c]) => !family(c).many && !family(c).none) : [];
@@ -47,7 +52,7 @@ export class Religions {
     // While the panel is open a tap on the map is a place to look at.
     shell.tapHandlers.unshift((_x, _y, g) => this.isOpen && !app.mode && !!g && app.isActive(LAYER) && tapPlace(g[0], g[1]));
     app.renderer.overlays.add((rc) => this.arrow(rc));
-    app.on('when', () => this.update());
+    app.on('when', () => { this.followCard(); this.update(); });
     app.on('lang', () => { if (this.isOpen) { shell.sheet.setTitle(L('Religions through history', 'Religiones en la historia')); this.render(); } });
     app.on('mode', (m) => { if (m) { this.stop(); this.close(); } });
     document.addEventListener('sheet-resized', () => { if (this.shell.sheet.isOpen(SHEET)) this.inset(true); });
@@ -311,20 +316,37 @@ export class Religions {
   private placeBox(fresh = false) {
     const box = this.ui.place;
     if (!box) return;
-    if (!this.place) { box.replaceChildren(h('p', { class: 'muted small' }, L('Tap a place on the map to see what its people followed, and when that changed.', 'Toca un lugar del mapa para ver qué seguía su gente y cuándo cambió.'))); return; }
-    if (fresh || box.dataset.place !== this.place) { this.ui.placeChart = undefined; box.dataset.place = this.place; }
-    const head = h('div', { class: 'rel-place-head' }, h('b', null, `📍 ${placeName(this.place)}`), h('span', { class: 'muted small' }, this.peopleText(this.place)));
-    if (!this.ui.placeChart) this.ui.placeChart = this.placeAreas(this.place);
-    box.replaceChildren(head, this.placeRows(this.place), this.ui.placeChart.el, this.turns(this.place));
-    this.ui.placeChart.at(Math.max(FIRST, yearNow()));
+    if (!this.place) { this.ui.placeView = undefined; box.replaceChildren(h('p', { class: 'muted small' }, L('Tap a place on the map to see what its people followed, and when that changed.', 'Toca un lugar del mapa para ver qué seguía su gente y cuándo cambió.'))); return; }
+    if (!fresh && this.ui.placeView?.id === this.place) { this.ui.placeView.update(); return; }
+    const id = this.place, view = this.placeView(id), people = h('span', { class: 'muted small' });
+    this.ui.placeView = { ...view, update: () => { people.textContent = this.peopleText(id); view.update(); } };
+    box.replaceChildren(h('div', { class: 'rel-place-head' }, h('b', null, `📍 ${placeName(id)}`), people), ...view.parts());
+    this.ui.placeView.update();
+  }
+  /** Only the rows are made again for a new date: the chart stays where it is, for the finger dragging along it. Their room
+   * grows with them but does not shrink, or the chart would go up and down as religions come and go. */
+  private placeView(id: string): PlaceView {
+    const chart = this.placeAreas(id), turns = this.turns(id);
+    let rows = this.placeRows(id);
+    return {
+      id, parts: () => [rows, chart.el, turns],
+      update: () => {
+        const next = this.placeRows(id), room = rows.offsetHeight;
+        if (room) next.style.minHeight = `${room}px`;
+        rows.replaceWith(next);
+        rows = next;
+        chart.at(Math.max(FIRST, yearNow()));
+      },
+    };
   }
   private peopleText(id: string): string {
-    const n = peopleIn(id, Math.max(FIRST, yearNow()));
+    const y = yearNow(), n = y < FIRST ? 0 : peopleIn(id, y);
     return n < 1 ? '' : peopleText(n / 1e6);
   }
   /** What the people of a place followed at the date, with the branches of each. */
   private placeRows(id: string): HTMLElement {
-    const y = Math.max(FIRST, yearNow()), m = mixAt(id, y);
+    const y = yearNow(), m = mixAt(id, y);
+    if (y < FIRST) return h('p', { class: 'small' }, L('These maps start in 3000 BC.', 'Estos mapas empiezan en 3000 a. C.'));
     if (!settled(m)) return h('p', { class: 'small' }, L('Nobody lived here yet, as far as is known.', 'Que se sepa, aquí todavía no vivía nadie.'));
     return h('div', { class: 'rel-rank' }, ...ranked(byFamily(m)).filter(([, v]) => v >= 0.05).slice(0, 8).map(([c, v]) => {
       const br = ranked(m).filter(([k]) => famCode(k) === c), f = family(c);
@@ -354,17 +376,29 @@ export class Religions {
     return box;
   }
 
-  /** A place's card, when the panel is closed (or shows a page). */
+  /** A place's card, when the panel is closed (or shows a page). It follows the date while it is open. */
   private card(id: string) {
-    const iso = id.slice(0, 3), y = yearNow();
-    const top = ranked(byFamily(mixAt(id, Math.max(FIRST, y)) ?? {}))[0], pg = top && family(top[0]).profile;
-    const links: { label: string; onClick: () => void }[] = [];
+    const view = this.placeView(id), extra = h('div', { class: 'religions rel-card', 'data-rel': 'card', 'aria-live': 'off' }, ...view.parts());
+    this.placeCard = { view, handle: this.shell.card.showCustom('🛐', placeName(id), this.cardSub(id), [], this.cardLinks(id), [], undefined, extra) };
+    view.update();
+  }
+  private followCard() {
+    const c = this.placeCard;
+    if (!c) return;
+    if (!c.handle.shown) { this.placeCard = null; return; }
+    c.view.update();
+    c.handle.set(this.cardSub(c.view.id), this.cardLinks(c.view.id));
+  }
+  private cardSub(id: string): string {
+    return [L('Religion, {0}', 'Religión, {0}', dateText(this.app.when)), this.peopleText(id)].filter(Boolean).join(' · ');
+  }
+  private cardLinks(id: string): CardLink[] {
+    const iso = id.slice(0, 3), m = mixAt(id, yearNow());
+    const top = settled(m) ? ranked(byFamily(m))[0] : undefined, pg = top && family(top[0]).profile;
+    const links: CardLink[] = [];
     if (top && pg && this.page?.p.id !== pg) links.push({ label: `${family(top[0]).icon} ${L('About: {0}', 'Más sobre: {0}', codeName(top[0]))}`, onClick: () => void this.open(pg) });
     if (this.app.when == null) links.push({ label: L('The country’s card', 'La ficha del país'), onClick: () => this.app.select(iso) });
-    const chart = this.placeAreas(id);
-    chart.at(Math.max(FIRST, y));
-    this.shell.card.showCustom('🛐', placeName(id), [L('Religion, {0}', 'Religión, {0}', dateText(this.app.when)), this.peopleText(id)].filter(Boolean).join(' · '), [], links, [], undefined,
-      h('div', { class: 'religions rel-card', 'data-rel': 'card' }, this.placeRows(id), chart.el, this.turns(id)));
+    return links;
   }
 
   // ---- The religions ---------------------------------------------------------------------------------------------------

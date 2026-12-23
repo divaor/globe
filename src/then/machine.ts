@@ -29,7 +29,7 @@ import type { HShape } from '../modes/history';
 import type { InfoRow, LayerInstance, Legend, LegendAction, LegendItem, RenderCtx } from '../layers/types';
 import { politicalThen } from '../layers/political';
 import type { RasterTexture } from '../engine/gl';
-import { dateText, dateTitle, dateStatus, thenPlace } from './filters';
+import { dateText, dateTitle, dateStatus, placeCards, thenPlace } from './filters';
 import { lifeThen, LIFE_THEN } from './life';
 import { bornYear, keepBorn, skyReaches, nightOf, poleText, poleStar } from './extras';
 import { cities, loadCities, livedAt, nameAt, cityCard, LIVED, MODERN, type City } from './cities';
@@ -102,6 +102,7 @@ export class TimeMachine {
       // A date set from elsewhere (a legend's button, a card's "Go to its time"): the bar shows where in time we are.
       if (this.app.when != null) { void this.prepare(); if (!this.bar && !this.blocked() && !this.quiet() && !this.secret) this.open(); }
       this.render();
+      void this.followCard();
     });
     app.on('lang', () => { if (this.bar) this.build(); });
     // A mode takes the whole map: the bar steps aside and comes back after.
@@ -491,16 +492,47 @@ export class TimeMachine {
 
   private tap(x: number, y: number, lon: number, lat: number): boolean {
     if (!this.on() || this.secret) return false;
-    const card = (ic: string, title: string, sub: string, rows: InfoRow[], links: { label: string; onClick: () => void }[] = []) => {
-      this.app.select(null);
-      this.shell.card.showCustom(ic, title, sub, rows, links);
-    };
-    const when = this.app.when!;
     const city = this.age === 'deep' ? null : this.cityAt(x, y);
     if (city) {
       cityCard({ card: (...a) => { this.app.select(null); this.shell.card.showCustom(...a); } }, city, (yy) => this.set(yy));
       return true;
     }
+    return this.openPlace(lon, lat);
+  }
+
+  /**
+   * Opens the card of a place at the date, which stays with the place as the date changes (v0.88.2): whoever was there at
+   * the new one, a filter's own card of it (placeCards), or today's country. False when there is nothing to tell.
+   */
+  openPlace(lon: number, lat: number): boolean {
+    let open = false;
+    return this.shell.card.dated(() => {
+      const again = open;
+      open = true;
+      if (this.app.when == null) { this.app.select(this.app.renderer.countryAt(lon, lat)); return true; }
+      if (this.app.selection) this.app.select(null);
+      return placeCards.some((f) => f(lon, lat)) || this.placeCard(lon, lat, again);
+    });
+  }
+  /** The open card of a place or a city, drawn again at the new date once what that date needs is here (its border map). */
+  private async followCard() {
+    const when = this.app.when;
+    if (when != null) {
+      await this.prepare();
+      if (this.app.when !== when) return;
+      const y = this.mapYear();
+      if (this.age === 'deep') await this.time.deep.prepare().catch(() => {});
+      else if (y != null) await this.time.history.mapReady(y);
+      // Moved on meanwhile; or the date is hidden (Guess the date), or a game or a mode has the map.
+      if (this.app.when !== when || !this.on() || this.secret) return;
+    } else if (this.app.mode) return;
+    this.shell.card.redraw();
+  }
+
+  /** What a place was at the date, on the Earth and the border map of the time. `always`: even with nothing known of it. */
+  private placeCard(lon: number, lat: number, always: boolean): boolean {
+    const card = (ic: string, title: string, sub: string, rows: InfoRow[]) => { this.shell.card.showCustom(ic, title, sub, rows); };
+    const when = this.app.when!;
     if (this.age === 'deep') {
       const deep = this.time.deep;
       const rows = deep.placeRows(lon, lat, this.ma);
@@ -527,7 +559,10 @@ export class TimeMachine {
       else if (m < sea) rows.push({ icon: '🌊', label: L('Then', 'Entonces'), value: L('Sea', 'Mar') });
     }
     if (sea != null && Math.abs(sea) >= 1) rows.push({ icon: '📏', label: L('Sea level', 'Nivel del mar'), value: L('{0} m against today', '{0} m respecto de hoy', `${sea > 0 ? '+' : '−'}${fmtNumber(Math.abs(sea))}`) });
-    if (!rows.length && !today.length) return false;
+    if (!rows.length && !today.length) {
+      if (!always) return false;
+      rows.push({ icon: '🌊', label: L('Then', 'Entonces'), value: L('Sea', 'Mar') });
+    }
     card('🕰️', dateTitle(when), L('This place, then', 'Este lugar, entonces'), [...rows, ...today]);
     return true;
   }
