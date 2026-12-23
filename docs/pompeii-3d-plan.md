@@ -24,7 +24,7 @@ the app before Phase 3.
 | Look 3. Light and air | Sky light and bounced light, clouds, haze, sunbeams, an eye that adapts indoors | On the website (PR #138); 60 fps on Diego's phone | After v0.87.0, no version yet |
 | Look 4. Trees and the far town | The grown trees near and far, the fields and Vesuvius, small things left out from the air | On the website (PR #139); 55 to 60 fps on Diego's phone, 24 to 44 in the forum | After v0.87.0, no version yet |
 | 3. People and their day | Better-looking people (now MakeHuman's CC0 bodies) with daily plans, animals, carts, sound, follow a person | In four steps, all on the website: the people (PR #140), their day (PR #142), the animals and carts (PR #143), following someone and the sound (PR #146) | After v0.87.0, no version yet |
-| 4. Countryside and farming | Vineyards, olive groves, gardens, farm villas, the river port, the farming year | In four steps; the first (the shore, the river and the harbour) is built | |
+| 4. Countryside and farming | Vineyards, olive groves, gardens, farm villas, the river port, the farming year | In four steps: the shore, the river and the harbour are on the website (PR #148); the fields are built | |
 | 5. Tours and finishing | Guided tours, quizzes, How sure polished, the eruption question | Planned | |
 | 6. The second city | The same tools for a new city and a new style of building | Planned | |
 
@@ -973,9 +973,7 @@ and fountains they go to are the town's own; the panel says that the person is i
 **Still short:** the baker's bread is not seen being baked; the candidate's dinner is only a talk in the hall; the fullery's blocks
 are drawn like bar counters; nobody else treads or sweeps; the men at the mills do not go home. Not yet tried on a phone.
 
-**Carried over:** the crowd sized to the phone, and about 200 house floors with thin slivers where the floor shape is split into
-triangles (from before v0.85.0). The slivers need the town's files built again, some 30 MB more in the repository, so they wait
-for the next change that does so.
+**Carried over:** the crowd sized to the phone. (The house floors with thin slivers were mended in Phase 4, step 2.)
 
 **Open questions.**
 
@@ -989,8 +987,8 @@ for the next change that does so.
 
 | Step | What it brings | Status |
 |---|---|---|
-| 1. The shore, the river and the harbour | The coast of AD 79 as geologists mapped it; the lagoon with its quay and ships; walking out of the gates | Built |
-| 2. The fields | Vines on their stakes, olives, orchards, grain, kitchen gardens; the vineyards and food gardens inside the walls | Planned |
+| 1. The shore, the river and the harbour | The coast of AD 79 as geologists mapped it; the lagoon with its quay and ships; walking out of the gates | On the website (PR #148) |
+| 2. The fields | Vines on their stakes, olives, orchards, grain, kitchen gardens; the vineyards and food gardens inside the walls | Built |
 | 3. Farm villas and tombs | The Villa of the Mysteries in detail, the Villa of Diomedes, the road of tombs, a farm with its press and cellar | Planned |
 | 4. People at work, and the farming year | Dockers, boatmen and farmhands; the date slider, October by default | Planned |
 
@@ -998,7 +996,7 @@ for the next change that does so.
 stays 15 October AD 79, and the date slider comes last, because the town's light is worked out for that one day and each new
 date needs its own.
 
-### Step 1: The shore, the river and the harbour (built)
+### Step 1: The shore, the river and the harbour (on the website since 2026-12-23)
 
 **What it brings.**
 
@@ -1041,12 +1039,61 @@ tier: 6 ms at the crossroads and in the forum, 8 ms from the air; 4 to 7 ms at t
 to 270,000 more triangles in view, and up to 37 more drawing calls. Opening the town takes no longer. New download: 1.2 MB, after
 the town is on the screen. Not yet tried on a phone.
 
-**Still short:** nobody is there yet: no dockers, no boatmen (step 4); the carts still turn back at the gates; the fields are still
-flat colours (step 2); no recording of waves or gulls; the ships lie still; the river has no bridge; ships and houses are not
+**Still short:** nobody is there yet: no dockers, no boatmen (step 4); the carts still turn back at the gates; no recording of waves or gulls; the ships lie still; the river has no bridge; ships and houses are not
 mirrored in the water.
 
-### What the phase covers
+### Step 2: The fields (built)
 
+**What it brings.**
+
+- **The fields outside the walls:** vines on their stakes, olive groves, orchards of apples, figs and pomegranates, market
+  gardens with beds of cabbages, onions and salad, stubble with its ricks of straw, ploughed land, pasture. Market gardens and
+  orchards lie close to the walls, vineyards up the slope, grain and pasture on the plain.
+- **The ground farmed inside the walls,** where imagined houses stood until now: the vineyard by the amphitheatre (II.5), with its
+  two paths under arbours, its press and its couches for dining; the garden of the Ship Europa (I.15), the large orchard (I.22),
+  the Garden of the Fugitives (I.21.6), the vines of the gladiators' inn (I.20), the Garden of Hercules (II.8.6) and Julia
+  Felix's orchard (II.4). The gardens left in the middle of the big blocks have vines, fruit or vegetables too, and so have some of
+  the little gardens behind the houses.
+- **The square round the amphitheatre** is open ground with trees, as the wall painting of the brawl of AD 59 shows it.
+- **Today** the vines the park has replanted grow in the ruins.
+- **Cards** for the seven kinds of field and for eight plots, in five languages; four more places in the Go to list.
+- **The town's floors are whole:** some 2,600 pieces of floor, paving and roof were upside down, 31 m² of slits in all. Their
+  corners were rounded to the file's whole centimetres after the floor had been cut into triangles; now they are rounded first.
+- **The names outside the walls** (the harbour, the Sarno and three more) no longer show over today's fields.
+
+**What it rests on.** Jessica Venner, "Rise and vine" (Journal of Roman Archaeology 38, 2025, CC BY 4.0), for what grew on the plots of
+Regions I and II and how much of it was counted; Wilhelmina Jashemski, "Produce Gardens" (2017), for the vineyard by the
+amphitheatre: 2,014 vines four Roman feet apart, each with its stake, 58 trees, two crossing paths with post holes beside them.
+Where the plots lie is OpenStreetMap's: it maps the vineyards replanted today. Columella has the wheat sown about 24 October, so
+on 15 October the grain land lies in stubble or freshly ploughed; Pliny describes Pompeii's cabbage.
+
+**How sure.** The plots with a card of their own: from the excavations, though where each plant, the press and the couches stood is
+drawn by rule. The plots in the middle of the blocks, and every field outside the walls: imagined, and the cards say so.
+
+**How it is made.**
+
+- `plots.mjs` says where the plots lie, how they are planted and what their cards tell. `build-city.mjs` takes the imagined houses off
+  them and builds their walls, gates, couches and shed. The houses that go are still worked out, to nowhere, so that chance falls
+  for all the others as before: no other house, shop or door changed.
+- `fields.ts` has the fields' layout and rows, and is read by both `land.mjs` and the app. `land.mjs` decides each field's crop and
+  writes `crops.bin`: a map of the crops, and every vine and bed inside the walls.
+- `crops.ts` stands the plants near the walker, found again from the layout, for half a million vines are too many to keep: whole to
+  17 m, simplified to 62 m, then a strip of leaves for each row to 520 m, and beyond that the ground alone shows the rows
+  (`strips.ts`). The light tier changes over at 60% of those distances.
+- A small tree turns into a card sooner than a big one now, in gardens and orchards alike (`plants.ts`).
+- `scripts/test/fields.mjs` (in `check:data`) checks the crops' map, the plots' counts, the cards and the floors.
+
+**Measured** (headless Edge on a desktop with an RTX 4070 SUPER, 1280 × 900, WebGPU, frames counted with no limit on their rate; the
+time for one frame on the full and on the light tier): the crossroads 9 and 4 ms and the town from the air 9 and 2 ms, on the
+full tier within 0.3 ms of the same views without the crops; the forum 7 and 2 ms; the vineyards outside 6 and 3 ms; an orchard outside 9 and 3 ms; under the arbour of the vineyard by
+the amphitheatre and in Julia Felix's orchard 14 and 5 ms, the heaviest views of all. Working out which plants stand near takes
+under 1 ms. The town's files are 0.1 MB more in all. Not yet tried on a phone.
+
+**Still short:** nobody works in the fields, no oxen or flocks (step 4); one walks through the vines, not round them; vine leaves are
+drawn as broad leaves, not lobed; the vines in the fields bear no grapes, all picked; hazel, walnut and poplar are missing; the
+gardens at the Inn of Euxinus and in Regions III and IX, whose plans OpenStreetMap does not have, are not marked out.
+
+### What the phase covers
 
 - **Outside the walls:** vineyards, olive and fruit trees, market gardens; the port and the shore as it was in AD 79 (step 1).
 - **Farm villas,** with the Villa of the Mysteries in detail (carried over from Phase 2).
@@ -1121,8 +1168,6 @@ mirrored in the water.
 
 ## Known issues
 
-- **About 200 house floors with thin slivers** where the floor shape is split into triangles. Waits for the next change that
-  builds the town's files again.
 - **Phone speed is unmeasured** since v0.84.0 and v0.85.0 added the street level and the houses. Diego's phone checks
   for both are open.
 - **v0.87.0's facade detail and street life aren't checked on a phone in the app:** they add about 500,000 vertices to
@@ -1190,10 +1235,12 @@ mirrored in the water.
 | `scripts/data/city3d/light.mjs`, `src/city3d/townlight.ts` | The town's light worked out ahead of time (after the two builds), and the app's look-up of it; its files are `light.*`, `sky-*`, `sun-*` and `lamps-*` beside the meshes |
 | `src/city3d/plants.ts`, `grow.ts`, `leaves.ts` | The trees and shrubs: which version of each is drawn, how they are grown, how they are drawn |
 | `scripts/data/city3d/pompeii/build-port.mjs`, `port-texts.mjs` | What stands outside the walls, and its cards (Phase 4); its files are `port.json` and `port.bin` |
-| `scripts/data/city3d/land.mjs`, `src/city3d/site.ts` | The fields round the town and where every plant stands (after the builds), and the land's shape, which both the script and the app use; its files are `land-*.jpg` and `plants.bin` |
+| `scripts/data/city3d/land.mjs`, `src/city3d/site.ts`, `fields.ts` | The fields round the town and where every plant stands (after the builds); the land's shape and the fields' layout, which both the script and the app use; its files are `land-*.jpg`, `plants.bin` and `crops.bin` |
+| `scripts/data/city3d/pompeii/plots.mjs` | The ground farmed inside the walls: where, what grew there, the cards (and those of the fields outside) |
+| `src/city3d/crops.ts`, `strips.ts` | What is grown in rows: which plants stand near the walker, how the rows are drawn further off |
 | `src/city3d/look.ts`, `shade.ts`, `beams.ts`, `clouds.ts` | The Sun's and the sky's light, the haze and the colours; the full tier's shadows and finish, and the choice of tier; the sunbeams; the clouds |
 | `src/city3d/materials.ts`, `scenery.ts`, `sun.ts`, `cities.ts` | Materials and colours, the land and Vesuvius, the Sun, the list of cities |
-| `scripts/test/smoke.mjs`, section 92; `scripts/test/day.mjs`, `beasts.mjs`, `country.mjs` | The browser checks of the 3D city; the checks of the people's day, of the animals' and of the land outside, without a browser |
+| `scripts/test/smoke.mjs`, section 92; `scripts/test/day.mjs`, `beasts.mjs`, `country.mjs`, `fields.mjs` | The browser checks of the 3D city; the checks of the people's day, of the animals', of the land outside and of what is grown, without a browser |
 
 ## Sources
 
@@ -1219,5 +1266,7 @@ mirrored in the water.
 - [Elections in Pompeii (Naples museum)](https://artsandculture.google.com/story/elections-in-pompeii-national-archaeological-museum-of-naples/tgUBNHEcEscIJg?hl=en), [when they were held](https://www.antiquitatem.com/en/pompeii-electoral-graffiti-aedile-iivir/)
 - [Children's drawings found in 2024](https://www.smithsonianmag.com/smart-news/the-children-of-pompeii-saw-gladiators-fight-to-the-death-and-they-drew-graffiti-about-it-180984432/)
 - [Aiello and others on Pompeii's coast in AD 79 (Land 13(8), 2024)](https://doi.org/10.3390/land13081198), and [Strabo, Geography 5.4](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/5D*.html), for the harbour
+- [Jessica Venner on the farmed plots inside Pompeii (Journal of Roman Archaeology 38, 2025)](https://doi.org/10.1017/S1047759425100573), [Jashemski's "Produce Gardens"](https://doi.org/10.1017/9781139033022.005), and [the vineyard by the amphitheatre (pompeii.pictures)](https://pompeii.pictures/R2/2%2005%2005%20p2.htm)
+- [Columella, On Agriculture](https://archive.org/details/onagriculturewit01coluuoft) and [Pliny, Natural History 19](https://www.gutenberg.org/ebooks/61113), for the sowing and the cabbage of Pompeii; [the replanted vineyards (WineNews)](https://winenews.it/?p=402527)
 - [Moregine (pompeii.pictures)](https://pompeii.pictures/VF/Villa_050%20Scafati%20Contrada%20Murecine,%20Fondo%20Cascone%20p1.htm) and [the sanctuary at Bottaro](https://www.pompeii.pictures/Temples/SancALocCBottaro.htm)
 - [KTX-Software, Khronos's tools for KTX2 textures](https://github.com/KhronosGroup/KTX-Software)
