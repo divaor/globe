@@ -67,6 +67,15 @@ export class WalkMap {
     return x > this.x0 && z > this.z0 && x < this.x0 + this.w * this.cell && z < this.z0 + this.h * this.cell;
   }
 
+  /** Places along the map's edge, five metres apart, that one can stand at. */
+  edge(time: Time): Spot[] {
+    const { cell, x0, z0, w, h } = this, [streets, courts] = this.bits[time], step = Math.max(1, Math.round(5 / cell)), out: Spot[] = [];
+    const add = (i: number, j: number) => { if (this.open(streets, i, j) || this.open(courts, i, j)) out.push([x0 + (i + 0.5) * cell, z0 + (j + 0.5) * cell]); };
+    for (let i = 1; i < w; i += step) { add(i, 1); add(i, h - 2); }
+    for (let j = 1; j < h; j += step) { add(1, j); add(w - 2, j); }
+    return out;
+  }
+
   /** Whether one can walk straight from (just about) one place to another. */
   clear(time: Time, p: Spot, q: Spot) {
     const a = this.near(time, p, 0.8), c = this.near(time, q, 0.8);

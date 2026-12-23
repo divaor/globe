@@ -1,6 +1,6 @@
 // The country round a 3D city and everything that grows there and in its gardens (Look 4), worked out ahead of time.
-//   node scripts/data/city3d/land.mjs            (after build.mjs, build-city.mjs and build-port.mjs; needs Node 24; about
-//                                                half a minute)
+//   node scripts/data/city3d/land.mjs            (after build.mjs, build-city.mjs, build-port.mjs and build-villas.mjs; needs
+//                                                Node 24; about half a minute)
 //   node scripts/data/city3d/land.mjs --check    (was it made from the meshes and the land as they are now?)
 // Writes, beside the meshes in public/data/city3d/pompeii/:
 //   land-then.jpg, land-now.jpg  the fields, seen from above: 2 REACH metres a side, north up. src/city3d/scenery.ts lays
@@ -48,8 +48,8 @@ for (const b of bytes) print.update(b);
 // And from the land's shape: site.ts, however its lines end.
 print.update(readFileSync(new URL('../../../src/city3d/site.ts', import.meta.url), 'utf8').replace(/\r/g, ''));
 print.update(readFileSync(new URL('../../../src/city3d/fields.ts', import.meta.url), 'utf8').replace(/\r/g, ''));
-const PORT = read('port.json');
-print.update(JSON.stringify([PORT.clear, C.plots, C.replanted]));
+const PORT = read('port.json'), VILLAS = read('villas.json');
+print.update(JSON.stringify([PORT.clear, C.plots, C.replanted, VILLAS.clear, VILLAS.plants]));
 const from = print.digest().subarray(0, 8);
 if (process.argv.includes('--check')) {
   const was = gunzipSync(readFileSync(join(DIR, 'plants.bin')));
@@ -327,6 +327,10 @@ function country(epoch) {
     const k = site.upHill(x, z);
     return k > 0.01 && k < 0.99 ? Math.hypot(site.height(x + 3, z) - site.height(x - 3, z), site.height(x, z + 3) - site.height(x, z - 3)) / 6 : 0;
   };
+  // The ground the harbour's houses, the villas and the tombs stand on, and `m` metres round it.
+  const own = VILLAS.clear.filter((c) => !c.time || c.time === epoch).map(({ ring }) => { const xs = ring.map((p) => p[0]), zs = ring.map((p) => p[1]); return { ring, box: [Math.min(...xs), Math.max(...xs), Math.min(...zs), Math.max(...zs)] }; });
+  const plot = (x, z, m) => own.some(({ ring, box }) => x > box[0] - m && x < box[1] + m && z > box[2] - m && z < box[3] + m && (inRing([x, z], ring) || edgeDist([x, z], ring) < m));
+  const held = (x, z, m) => (!now && PORT.clear.some(([cx, cz, cr]) => Math.hypot(cx - x, cz - z) < cr + m)) || plot(x, z, m);
   // What each field of AD 79 has: by its own chance and by where its middle lies.
   const known = new Map();
   const cropOf = (f) => {
@@ -334,7 +338,8 @@ function country(epoch) {
     let c = known.get(key);
     if (c === undefined) {
       const [x, z] = f.mid, hill = site.upHill(x, z) > 0.5;
-      known.set(key, (c = cropIn(f.kind, !hill && site.fresh(x, z, 90) < 70 ? 'damp' : edgeDist([x, z], RING) < 230 ? 'close' : hill ? 'hill' : 'plain')));
+      // (Round the farm at Villa Regina, vines: the excavators cast their roots.)
+      known.set(key, (c = Math.hypot(x + 1412, z + 1279) < 130 ? 'vines' : cropIn(f.kind, !hill && site.fresh(x, z, 90) < 70 ? 'damp' : edgeDist([x, z], RING) < 230 ? 'close' : hill ? 'hill' : 'plain')));
     }
     return c;
   };
@@ -380,6 +385,8 @@ function country(epoch) {
     // Trodden ground below the walls, and the beach.
     const wall = far.wall(x, z), sea = far.sea(x, z);
     if (wall < 60) c = mix(c, mix([0.55, 0.49, 0.36], [0.45, 0.45, 0.27], n), smooth(46, 14, wall + 14 * (n - 0.5)));
+    // Round the villas and the tombs, grass and trodden earth.
+    if (x < -560 && z < -120 && plot(x, z, 9)) c = mix(c, mix([0.5, 0.45, 0.33], [0.38, 0.41, 0.23], smooth(0.35, 0.65, n)), plot(x, z, 3) ? 0.9 : 0.5);
     // The hill's sides: thin grass and scrub.
     const st = steep(x, z);
     if (st > 0.16) c = mix(c, mix([0.44, 0.41, 0.28], [0.33, 0.36, 0.2], n), smooth(0.16, 0.34, st) * 0.85);
@@ -419,7 +426,7 @@ function country(epoch) {
       // (The cliff goes on to the north-west, further than the land is drawn finely.)
       if ((site.sharp(x, z, 4) || site.dune(x, z) > 0 || (x > 380 && z > 1080) || (z < -880 && x < -800 && x > -1700)) && Math.hypot(site.height(x + 3, z) - site.height(x - 3, z), site.height(x, z + 3) - site.height(x, z - 3)) / 6 > 0.2) continue;
       if (steep(x, z) > 0.17 || site.fresh(x, z, 20) < 11 || site.marsh(x, z) > 0.12 || site.dune(x, z) > 0.16) continue;
-      if (PORT.clear.some(([cx, cz, cr]) => Math.hypot(cx - x, cz - z) < cr + 6) || (z > 230 && edgeDist([x, z], quay) < 44)) continue;
+      if (held(x, z, 6) || (z > 230 && edgeDist([x, z], quay) < 44)) continue;
       const crop = cropOf(f), [u, v] = across(x, z);
       if (crop === 'vines' && onWay(v)) continue;
       crops[j * PX + i] = cropCode(crop === 'vegetables' ? vegetable(u, f.id) : crop);
@@ -446,7 +453,7 @@ function country(epoch) {
   const put = (x, z, kind, size) => {
     if (Math.max(Math.abs(x), Math.abs(z)) > REACH || r() > thin(x, z) || far.sea(x, z) < (now ? 110 : 62)) return;
     if (site.fresh(x, z, 20) < 7 || site.marsh(x, z) > 0.25) return;
-    if (!now && (PORT.clear.some(([cx, cz, cr]) => Math.hypot(cx - x, cz - z) < cr + 4) || edgeDist([x, z], quay) < 16)) return;
+    if (held(x, z, 4) || (!now && edgeDist([x, z], quay) < 16)) return;
     // The dunes are too dry and windy for most: stone pines, here and there.
     if (site.dune(x, z) > 0.3) { if (r() > 0.16) return; kind = kindOf('pine'); size *= 0.75; }
     // Nothing tall on the face of the cliff.
@@ -510,14 +517,16 @@ function country(epoch) {
     if (m > 0.35) {
       const deep = site.fresh(x, z, 20), b = blotches(x / 22, z / 22, 52);
       if (b < 0.47 || r() > smooth(0.35, 0.8, m) * 0.75 || (deep < -5 && site.height(x, z) < site.sea - 0.75) || edgeDist([x, z], quay) < 40 || far.sea(x, z) < 40) continue;
-      if (PORT.clear.some(([cx, cz, cr]) => Math.hypot(cx - x, cz - z) < cr + 3)) continue;
+      if (held(x, z, 3)) continue;
       trees.push({ x, z, y: null, kind: kindOf('reed'), size: 0.7 + 0.5 * r(), sure: 3 });
     } else if (site.dune(x, z) > 0.2 ? r() < 0.05 : false) {
-      if (far.sea(x, z) > 48 && blotches(x / 13, z / 13, 34) > 0.5 && !PORT.clear.some(([cx, cz, cr]) => Math.hypot(cx - x, cz - z) < cr + 3) && !near(x, z)) trees.push({ x, z, y: null, kind: pick(r(), [['myrtle', 0.75], ['box', 0.25]]), size: 0.6 + 0.6 * r(), sure: 3 });
+      if (far.sea(x, z) > 48 && blotches(x / 13, z / 13, 34) > 0.5 && !held(x, z, 3) && !near(x, z)) trees.push({ x, z, y: null, kind: pick(r(), [['myrtle', 0.75], ['box', 0.25]]), size: 0.6 + 0.6 * r(), sure: 3 });
     }
   }
   // What the harbour's builder planted in its courts.
   if (!now) for (const [x, z, kind, size] of PORT.plants) trees.push({ x, z, y: null, kind: kindOf(kind), size, sure: 3 });
+  // And in the villas' gardens, on their terraces; those below the town's level stand on the land itself.
+  for (const p of VILLAS.plants) if (p.time === epoch) trees.push({ x: p.at[0], z: p.at[1], y: p.h === undefined || p.h < -1.9 ? null : p.h, kind: kindOf(p.kind), size: p.size, sure: now ? 0 : 2 });
   const REACHES = { reed: 1, apple: 2, pomegranate: 1.5, rick: 2, fig: 2.6, laurel: 2, olive: 2.6, cypress: 1.1, pine: 4.2, plane: 4, oak: 3.8 };
   for (const t of trees) dab(t.x, t.z, (REACHES[KINDS[t.kind]] ?? 1) * t.size * 1.1, [0.5, 0.52, 0.46], 0.8, true);
   return { trees, px, crops };

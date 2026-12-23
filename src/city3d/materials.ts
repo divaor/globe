@@ -10,6 +10,7 @@ import type { Node } from 'three/webgpu';
 import { attribute, cameraPosition, clamp, dot, float, fract, frontFacing, int, mix, modelPosition, normalWorldGeometry, positionWorld, pow, select, smoothstep, uniform, uv, varying, vec3 } from 'three/tsl';
 import { COLOURS } from './colours';
 import type { Scans } from './scans';
+import { painted } from './frieze';
 import { roofNormal, surface } from './surface';
 import type { Time, TownLight } from './townlight';
 
@@ -23,7 +24,9 @@ export const MATS = ['plaster-out', 'plaster-in', 'ruin', 'roof', 'paving', 'sid
   // v0.85.0, the houses to walk into: their statues' bronze.
   'bronze',
   // v0.87.0, the crossroads' paving laid stone by stone; street life: awnings and sacks, baskets, what they held.
-  'basalt', 'cloth', 'basket', 'produce'] as const;
+  'basalt', 'cloth', 'basket', 'produce',
+  // Phase 4, step 3: the painted room of the Villa of the Mysteries; the villas' floors.
+  'frieze', 'mosaic'] as const;
 
 /** How sure we are, as colours for the "How sure are we?" view: survives, excavated and recorded, like other
  * buildings of the time, imagined. */
@@ -90,7 +93,8 @@ export function cityNodeMaterial(mat: string, layer: string, time: Time, scans: 
   if (top) { m.polygonOffset = true; m.polygonOffsetFactor = -0.05 * top; m.polygonOffsetUnits = -3 * top; }
   const f = COLOURS[n][layer === 'now' ? 'now' : 'then'];
   // In linear light: the rules end with their own srgb().
-  const paint = f(attribute('ext', 'vec4'), uv().div(64), positionWorld.sub(vec3(0, modelPosition.y, 0)), mat === 'roof' ? roofNormal : normalWorldGeometry.normalize(), cameraPosition) as Node<'vec3'>;
+  const plain = f(attribute('ext', 'vec4'), uv().div(64), positionWorld.sub(vec3(0, modelPosition.y, 0)), mat === 'roof' ? roofNormal : normalWorldGeometry.normalize(), cameraPosition) as Node<'vec3'>;
+  const paint = mat === 'frieze' ? painted(plain) : plain;
   const s = surface(mat, layer, paint, float(ROUGH[mat as (typeof MATS)[number]] ?? 0.85), scans);
   const colour = (mat === 'roof' ? select(frontFacing, s.colour, underRoof()) : s.colour).toVar() as unknown as Node<'vec3'>;
   m.colorNode = sureMix(colour, attribute<'vec4'>('ext', 'vec4').z);
