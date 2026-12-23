@@ -24,6 +24,11 @@ export class CountryCard {
   actions: ((id: string) => HTMLElement | null)[] = [];
   /** The full panel was asked for (from the compact strip); a new country starts compact again. */
   private expanded = false;
+  /** How to draw the open card again at another date (dated), until another card takes its place. */
+  private again: (() => boolean) | null = null;
+  private drawing = false;
+  /** The open card's picture, kept when the card is drawn again: loading it anew would make it blink. */
+  private picture: { el: HTMLElement; img: HTMLImageElement } | null = null;
 
   constructor(private app: App, root: HTMLElement) {
     this.body = h('div', { class: 'card-body' });
@@ -32,7 +37,7 @@ export class CountryCard {
     close.addEventListener('click', () => { this.hide(); app.select(null); });
     this.el = h('aside', { class: 'country-card glass', hidden: true, 'aria-live': 'polite' }, close, this.body);
     root.append(this.el);
-    app.on('select', () => { this.expanded = false; this.render(); });
+    app.on('select', () => { this.expanded = false; if (!this.drawing) this.again = null; this.render(); });
     app.on('layers', () => this.render());
     app.on('lang', () => this.render());
   }
@@ -41,6 +46,7 @@ export class CountryCard {
 
   hide() {
     // A clip started from the card goes on (music, an animal's call): the small player in the top bar stops it.
+    if (!this.drawing) this.again = null;
     this.el.hidden = true;
     this.setCompact(false);
   }
@@ -51,14 +57,50 @@ export class CountryCard {
     if (on) requestAnimationFrame(() => document.documentElement.style.setProperty('--cc-h', `${this.el.offsetHeight}px`));
   }
 
+  /**
+   * A card that depends on the Time machine's date (v0.88.2): `draw` opens it (false: there is nothing to show), and is
+   * called again at each new date while the card is open (then/machine.ts).
+   */
+  dated(draw: () => boolean): boolean {
+    this.picture = null;
+    this.again = this.paint(draw) ? draw : null;
+    return !!this.again;
+  }
+  /** Draws a card of the date again, scrolled where it was; false when the open card is not one. */
+  redraw(): boolean {
+    if (!this.again) return false;
+    const top = this.el.scrollTop;
+    // Said once, when it opened: the time bar says the dates as they go by.
+    this.el.setAttribute('aria-live', 'off');
+    this.paint(this.again);
+    this.el.scrollTop = top;
+    return true;
+  }
+  private paint(draw: () => boolean): boolean {
+    this.drawing = true;
+    try { return draw(); } finally { this.drawing = false; }
+  }
+  /** Another card takes the place of the open one. */
+  private fresh() {
+    if (this.drawing) return;
+    this.again = this.picture = null;
+    this.el.setAttribute('aria-live', 'polite');
+  }
+
   /** Shows arbitrary content (historical polities, battles, quiz feedback...) in the card; `notes` are paragraphs under the rows. */
   showCustom(iconText: string, title: string, sub: string, rows: InfoRow[], links: CardLink[] = [], notes: string[] = [], image?: Promise<string | null>, extra?: HTMLElement | null): CardHandle {
+    this.fresh();
     clear(this.body);
     // A picture (from Wikipedia) appears on top once it has loaded, if the card is still open.
-    const img = image ? (h('img', { class: 'card-img', alt: '', hidden: true }) as HTMLImageElement) : null;
-    if (img) {
-      img.addEventListener('load', () => { img.hidden = false; });
-      void image!.then((src) => { if (src && img.isConnected) img.src = src; });
+    if (!image) this.picture = null;
+    else {
+      if (!this.picture) {
+        const img = h('img', { class: 'card-img', alt: '', hidden: true }) as HTMLImageElement;
+        img.addEventListener('load', () => { img.hidden = false; });
+        this.picture = { img, el: zoomable(img) };
+      }
+      const { img } = this.picture;
+      void image.then((src) => { if (src && img.isConnected && img.getAttribute('src') !== src) img.src = src; });
     }
     const subEl = h('div', { class: 'card-sub' }, sub), actions = h('div', { class: 'card-actions' });
     let labels = '';
@@ -76,7 +118,7 @@ export class CountryCard {
     };
     fill(links);
     add(this.body,
-      img ? zoomable(img) : null,
+      this.picture?.el ?? null,
       h('div', { class: 'card-head' }, h('span', { class: 'flag-emoji' }, iconText), h('div', null, h('div', { class: 'card-title' }, title), subEl)),
       h('div', { class: 'rows' }, rows.map(rowEl)),
       extra ?? null,
@@ -166,6 +208,7 @@ export class CountryCard {
 
   /** A strip at the bottom: its sign and title, up to three rows; a tap on any of them calls `open` (the full card). */
   showStrip(lead: HTMLElement, name: string, rows: InfoRow[], open: () => void) {
+    this.fresh();
     clear(this.body);
     const label = `${t('showAll')}: ${name}`;
     const flagBtn = h('button', { type: 'button', class: 'cc-flag', title: label, 'aria-label': label }, lead);

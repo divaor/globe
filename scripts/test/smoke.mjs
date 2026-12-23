@@ -11361,6 +11361,88 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await page.context().close();
 }
 
+// 95. The cards of a place, a city and Life in the past follow the date (v0.88.2), on a phone. A tap near Madrid in 1500
+// opens Castile; at other dates the card tells who held that place then, up to the ice age, the dinosaurs and today's
+// Spain, and back; also with a finger along the time bar. Closed, it stays closed. Life in the past does the same with
+// its own card, also from its list of the best places. A city's card goes from not founded to its height and its ruins,
+// with the same picture and scrolled where it was. In Guess the date nothing is told.
+{
+  const { page, errors, ctx } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&when=1500&c=-3,40,9&lang=en');
+  await page.route(/wikimedia|wikipedia/, (r) => r.abort());
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const wait = (ms) => page.waitForTimeout(ms);
+  const card = () => F(() => { const c = document.querySelector('.country-card'); return c.hidden ? '' : c.innerText.replace(/\s+/g, ' '); });
+  /** The date set, and the card once its border map has loaded: what `re` waits for, or whatever it says after 5 s. */
+  const at = async (y, re) => { await F((y) => window.atlas.app.setWhen(y), y); await page.waitForFunction((re) => { const c = document.querySelector('.country-card'); return !c.hidden && new RegExp(re).test(c.innerText.replace(/\s+/g, ' ')); }, re.source, { timeout: 5000 }).catch(() => {}); return card(); };
+  await page.waitForFunction(() => window.atlas.then.info?.loaded && window.atlas.then.polityAt(-4, 40), null, { timeout: 20000 }).catch(() => {});
+  await wait(1200);
+  // Away from the cities the Time machine names (their tap opens the city).
+  const free = () => F(() => { const r = window.atlas.app.renderer, rect = r.canvasRect(); for (let i = 0; i < 40; i++) { const lon = -3.4 + (i % 8) * 0.25, lat = 41 - Math.floor(i / 8) * 0.4, p = r.view.project(lon, lat); if (p && !window.atlas.then.hasCityAt(p[0], p[1])) return { x: rect.left + p[0], y: rect.top + p[1] }; } return null; });
+  const tapFree = async () => { const p = await free(); if (p) await page.touchscreen.tap(p.x, p.y); await wait(700); return card(); };
+  const said = {};
+  said[1500] = await tapFree();
+  for (const [y, re] of [[1000, /Borders as of 1000/], [100, /Borders as of AD 100/], [-20000, /22,000 years ago/], [-66000000, /66 million years ago/], [1700, /Borders as of 1700/]]) said[y] = await at(y, re);
+  said.today = await at(null, /Capital Madrid/);
+  const chosen = await F(() => window.atlas.app.selection);
+  said.back = await at(1000, /Borders as of 1000/);
+  const left = await F(() => window.atlas.app.selection);
+  check(/Castil+e Borders as of 1500/.test(said[1500]) && /Caliphate of Córdoba Borders as of 1000/.test(said[1000]) && /Roman Empire Borders as of AD 100/.test(said[100]) && /22,000 years ago This place, then/.test(said[-20000]) && /Sea level −/.test(said[-20000])
+    && /66 million years ago Cretaceous/.test(said[-66000000]) && /Spain Borders as of 1700/.test(said[1700]) && /^Spain Europe/.test(said.today) && chosen === 'ESP' && said.back === said[1000] && left == null,
+    `the card of a place follows the date: ${Object.entries(said).map(([y, t]) => `${y} "${t.slice(0, 44)}"`).join('; ')}`);
+
+  // A finger along the time bar: at every stop the card is of the date the map shows, as a new tap there would say.
+  const track = await F(() => { const b = document.querySelector('.tm-track').getBoundingClientRect(); return { x: b.x, y: b.y + b.height / 2, w: b.width }; });
+  const cdp = await ctx.newCDPSession(page), drag = [];
+  const pt = (k) => [{ x: track.x + track.w * k, y: track.y }];
+  await cdp.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: pt(0.72) });
+  for (let k = 0.72; k < 0.93; k += 0.04) {
+    await cdp.send('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: pt(k) });
+    await wait(500);
+    drag.push(await F(() => { const c = document.querySelector('.country-card'), t = window.atlas.then, y = window.atlas.app.when; return { y, title: c.querySelector('.card-title')?.textContent, sub: c.querySelector('.card-sub')?.textContent, who: y == null ? null : t.polityAt(-3.4, 41), map: y == null ? null : t.borderLabel(y) }; }));
+  }
+  await cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
+  check(new Set(drag.map((d) => d.y)).size > 4 && new Set(drag.map((d) => d.title)).size > 2 && drag.every((d) => (d.who ? d.title === d.who && d.sub.includes(d.map) : /This place, then/.test(d.sub))),
+    `a finger along the time bar: ${drag.map((d) => `${d.y} ${d.title} (${d.sub})`).join(', ')}`);
+  await page.tap('.country-card .card-close');
+  await at(1500, /never/);
+  check((await card()) === '', 'closed, the card stays closed at another date');
+
+  // Life in the past.
+  await F(() => window.atlas.app.activate('life-past'));
+  await page.waitForFunction(() => window.atlas.app.instance('life-past')?.ready, null, { timeout: 15000 }).catch(() => {});
+  await wait(800);
+  const l1 = await tapFree(), l2 = await at(100, /Life in 100 /), l3 = await at(1850, /Life in 1850/), l4 = await at(null, /Capital Madrid/), l5 = await at(100, /Life in 100 /);
+  await F(() => { const l = window.atlas.app.instance('life-past'); l.def.legend(l).actions[0].onClick(); });
+  await wait(900);
+  const best = await card(), best2 = await at(800, /Life in 800/);
+  check(/^\S+ Castil+e .*Life in 1500 .*places in 1500/.test(l1) && /^\S+ Roman Empire .*Life in 100 .*places in 100 /.test(l2) && /^\S+ Spain Life in 1850 .*places in 1850/.test(l3) && /^Spain Europe/.test(l4) && l5 === l2 && /Life in 100 .*number 1 of \d+ places in 100 /.test(best) && /Life in 800 .*number \d+ of \d+ places in 800 /.test(best2),
+    `Life in the past follows the date: "${l1.slice(0, 110)}"; "${l2.slice(0, 100)}"; "${l3.slice(0, 80)}"; today "${l4.slice(0, 20)}"; from the list "${best.slice(0, 90)}", then "${best2.slice(0, 90)}"`);
+  await F(() => { window.atlas.shell.card.hide(); window.atlas.app.deactivate('life-past'); });
+
+  // A city: Teotihuacan. The pictures are blocked here: the element is what has to stay.
+  await F(() => { window.atlas.app.setWhen(400); window.atlas.app.renderer.view.flyTo({ lon: -98.84, lat: 19.69, zoom: 7 }, 10); });
+  await page.waitForFunction(() => window.atlas.then.cityDots?.some((d) => d.c.id === 'teotihuacan'), null, { timeout: 15000 }).catch(() => {});
+  await wait(800);
+  const spot = await F(() => { const r = window.atlas.app.renderer, p = r.view.project(-98.8436, 19.6925), rect = r.canvasRect(); return { x: rect.left + p[0], y: rect.top + p[1] }; });
+  await page.touchscreen.tap(spot.x, spot.y); await wait(700);
+  const t1 = await card();
+  await F(() => { const c = document.querySelector('.country-card'); c.scrollTop = 60; window.__pic = c.querySelector('.card-img'); });
+  const t2 = await at(-1000, /Not founded yet/), t3 = await at(900, /Ruins: left/), t4 = await at(100, /100 .*People then/);
+  const kept = await F(() => { const c = document.querySelector('.country-card'); return { pic: !!window.__pic && c.querySelector('.card-img') === window.__pic, top: Math.round(c.scrollTop) }; });
+  const people = (t) => Number(/People then About ([\d,]+)/.exec(t)?.[1].replaceAll(',', '') ?? 0);
+  check(/Teotihuac/.test(t1) && people(t1) > people(t4) && people(t4) > 0 && /1000 BC .*Not founded yet/.test(t2) && /^\S+ Teotihuac\S+ Ruins · 900/.test(t3) && kept.pic && kept.top === 60,
+    `a city's card follows the date: ${people(t4)} people in 100, ${people(t1)} in 400; "${t2.slice(0, 90)}"; "${t3.slice(0, 60)}"; its picture stays (${kept.pic}), scrolled at ${kept.top}`);
+
+  // Guess the date hides its date everywhere: a card left open must not follow it there.
+  await F(() => { window.atlas.then.hide({ names: false }); window.atlas.app.setWhen(1800); });
+  await wait(900);
+  const secret = await card();
+  await F(() => window.atlas.then.hide(null));
+  check(!/1800/.test(secret), `while a date is hidden the card does not tell it ("${secret.slice(0, 40)}")`);
+  check(!errors.length, `no page errors in the cards that follow the date${errors.length ? ': ' + errors.slice(0, 3).join(' | ') : ''}`);
+  await ctx.close();
+}
+
 await browser.close();
 console.log(failures.length ? `\n${failures.length} check(s) failed` : '\nall checks passed');
 process.exit(failures.length ? 1 : 0);
