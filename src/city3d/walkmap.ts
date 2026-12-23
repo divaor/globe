@@ -27,6 +27,14 @@ export class WalkMap {
     return new WalkMap({ then: [then, thenIn], now: [now, nowIn] }, w, h, x0 / 100, z0 / 100, cell / 100, stride);
   }
 
+  /** A coarse map of open country, one time's: `n` squares each way of `cell` metres from (x0, z0), as `free` says. */
+  static country(time: Time, n: [number, number], [x0, z0]: Spot, cell: number, free: (i: number, j: number) => boolean): WalkMap {
+    const [w, h] = n, stride = Math.ceil(w / 8), bits = new Uint8Array(stride * h), none = new Uint8Array(stride * h);
+    for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) if (free(i, j)) bits[j * stride + (i >> 3)] |= 1 << (i & 7);
+    const both: [Uint8Array, Uint8Array] = [bits, none], no: [Uint8Array, Uint8Array] = [none, none];
+    return new WalkMap(time === 'then' ? { then: both, now: no } : { then: no, now: both }, w, h, x0, z0, cell, stride);
+  }
+
   private open(b: Uint8Array, i: number, j: number) {
     return i >= 0 && j >= 0 && i < this.w && j < this.h && (b[j * this.stride + (i >> 3)] >> (i & 7) & 1) === 1;
   }
@@ -75,16 +83,16 @@ export class WalkMap {
   }
 
   /** The shortest way on foot from one place to the nearest of others, as the corners to walk by (the last is where it
-   * ends); null if there is none near enough. */
-  way(time: Time, from: Spot, to: Spot[]): Spot[] | null {
-    const { cell, x0, z0 } = this, start = this.near(time, from, 1.2), b = start && this.ground(time, start);
+   * ends); null if there is none near enough. `room`: how far round about it may go (m). */
+  way(time: Time, from: Spot, to: Spot[], room = ROOM): Spot[] | null {
+    const { cell, x0, z0 } = this, start = this.near(time, from, Math.max(1.2, cell * 1.5)), b = start && this.ground(time, start);
     if (b) to = to.filter((t) => this.ground(time, t) === b);
     if (!start || !b || !to.length) return null;
     if (to.length === 1 && this.straight(b, start, to[0])) return [to[0]];
     // The squares looked at: a box round both ends, with room to go round about.
     const xs = [from[0], ...to.map((t) => t[0])], zs = [from[1], ...to.map((t) => t[1])];
-    const i0 = Math.max(0, Math.floor((Math.min(...xs) - ROOM - x0) / cell)), i1 = Math.min(this.w - 1, Math.ceil((Math.max(...xs) + ROOM - x0) / cell));
-    const j0 = Math.max(0, Math.floor((Math.min(...zs) - ROOM - z0) / cell)), j1 = Math.min(this.h - 1, Math.ceil((Math.max(...zs) + ROOM - z0) / cell));
+    const i0 = Math.max(0, Math.floor((Math.min(...xs) - room - x0) / cell)), i1 = Math.min(this.w - 1, Math.ceil((Math.max(...xs) + room - x0) / cell));
+    const j0 = Math.max(0, Math.floor((Math.min(...zs) - room - z0) / cell)), j1 = Math.min(this.h - 1, Math.ceil((Math.max(...zs) + room - z0) / cell));
     const w = i1 - i0 + 1, h = j1 - j0 + 1, n = w * h;
     if (w < 1 || h < 1 || n > MOST * 4) return null;
     const at = ([x, z]: Spot) => (Math.floor((z - z0) / cell) - j0) * w + Math.floor((x - x0) / cell) - i0;

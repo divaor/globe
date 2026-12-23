@@ -16,6 +16,8 @@ export interface City3DDef {
   file: string;
   /** The whole town around it, from the air (v0.83.0): data/<town>.json and .bin. */
   town?: string;
+  /** What stands outside its walls (Phase 4): data/<port>.json (cards, names, places to go to) and .bin (the meshes). */
+  port?: string;
   /** Where the model's 0, 0 is (the crossing of the two main streets). */
   lat: number; lon: number;
   /** Where a walker stands who goes to a place in the Go to list, and what they look at: plan metres, x east and y
@@ -46,9 +48,10 @@ export interface City3DDef {
 export const CITIES_3D: City3DDef[] = [{
   id: 'pompeii',
   name: () => L('Pompeii', 'Pompeya'),
-  area: () => L('The whole town inside its walls, and the crossroads of Via dell’Abbondanza and Via Stabiana in detail', 'Toda la ciudad dentro de sus murallas, y el cruce de la Via dell’Abbondanza y la Via Stabiana en detalle'),
+  area: () => L('The whole town, and its harbour, river and shore outside the walls', 'Toda la ciudad y, fuera de las murallas, su puerto, su río y su costa'),
   file: 'city3d/pompeii/crossroads',
   town: 'city3d/pompeii/city',
+  port: 'city3d/pompeii/port',
   lat: 40.7499502, lon: 14.4880982,
   // A day in mid-October AD 79 (17 October in the Romans' own calendar): a charcoal note found in 2018 suggests the
   // eruption came a week later, in the autumn, not in August.

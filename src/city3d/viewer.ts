@@ -19,9 +19,9 @@ import { AIR_GLOW, PhotoLight, useAgX } from './look';
 import { Shade, TierWatch, tierChoice, type Tier, depthBias } from './shade';
 import { fastRays, warmRays } from './rays';
 import { Plants } from './plants';
-import { fieldsMap, scenery } from './scenery';
+import { fieldsMap, scenery, type Land } from './scenery';
 import { Clouds } from './clouds';
-import { TownLight, type Time, type VertexLight } from './townlight';
+import { TownLight, VertexLight, type Time } from './townlight';
 import { Day, type Soul } from './day';
 import type { Animals } from './animals';
 import { beastCard } from './beast-cards';
@@ -33,6 +33,7 @@ import { statusOf } from './roles';
 import type { Crowd } from './crowd';
 import type { Folk, Who } from './folk';
 import { WalkMap, type Spot } from './walkmap';
+import { inRing } from './site';
 import { Shutters } from './shops';
 import { Night } from './night';
 import type { City3DDef } from './cities';
@@ -40,14 +41,14 @@ import type { City3DDef } from './cities';
 type Lang5 = 'en' | 'es' | 'pt' | 'fr' | 'de';
 export type T5 = Record<Lang5, string>;
 export type XY = [number, number];
-export interface Place { id: string; kind: string; name: T5; own?: string; addr?: string; q?: string; text?: T5; today?: T5; at: XY; poly?: XY[][] }
+export interface Place { id: string; kind: string; name: T5; own?: string; addr?: string; q?: string; text?: T5; today?: T5; /** How we know (Phase 4). */ note?: T5; at: XY; poly?: XY[][] }
 /** A shop: where one stands before it, which way is in, how wide it opens; how high, how far in its boards stood, and when
  * it opens and closes (Phase 3, step 2). */
 export interface Shop { at: XY; face: number; kind: string; w: number; h?: number; in?: number; hours?: [number, number] }
 /** A street door that stays shut: where one steps out, and which way is in. */
 export type Door = [number, number, number];
 export interface Mill { at: XY; hours: [number, number] }
-interface MeshIdx { mat: string; layer: 'then' | 'now' | 'both'; /** The tile's middle (v0.83.0). */ o?: XY; n: number; ni: number; pos: number; nrm: number; uv?: number; ext: number; idx: number }
+interface MeshIdx { mat: string; layer: 'then' | 'now' | 'both'; /** The tile's middle (v0.83.0), and the height its own are counted from (Phase 4). */ o?: XY; h?: number; n: number; ni: number; pos: number; nrm: number; uv?: number; ext: number; idx: number }
 export interface Plan {
   origin: XY; angle: number; half: number; floor: number;
   streets: { name: string; cls: string; c: number; f: number; lines: XY[][] }[];
@@ -66,7 +67,7 @@ export interface Town {
   /** Names on the map: what, where, how high, from how far. */
   labels: { text: T5; at: XY; h: number; far: number }[];
   /** Places to fly to: the landmarks. */
-  spots: { id: string; name: T5; at: XY; dist: number }[];
+  spots: { id: string; name: T5; at: XY; dist: number; /** where a walker stands there, and looks */ stand?: { at: XY; look: XY } }[];
   /** The dug-out part of the town (outer rings). */
   dug: XY[][];
   shops?: Shop[]; mills?: Mill[]; stones?: Door[]; doors?: Door[];
@@ -78,6 +79,9 @@ export interface Town {
   rooms?: string[];
   houses?: { h?: string; o: XY; f: XY; l: XY; doors: XY[]; r: number[][] }[];
 }
+/** Outside the walls (Phase 4): what the town has inside them, and the sky's light on the meshes' vertices from byte `light` of
+ * their file on. */
+type Port = Pick<Town, 'places' | 'kinds' | 'labels' | 'spots' | 'meshes' | 'bin'> & { light: number; /** What is in a walker's way, and what is paved over the water: rings, x east, z south. */ solid: XY[][]; decks: XY[][] };
 export type Epoch = 'then' | 'now' | 'compare';
 export type View = 'fly' | 'walk';
 /** three.js layers: AD 79 and today. A mesh on both is on both. */
@@ -113,6 +117,9 @@ const VIEWS: Record<string, { cam: [number, number, number]; at: [number, number
 /** The streets' air when no view sets it. */
 const AIR = 0.0012;
 
+/** The country round the town that can be looked at and walked in: west, south, east and north of the crossroads (m). */
+const OUT: [number, number, number, number] = [-1250, -1500, 1250, 1050];
+
 /** The slider's hours: from the bakers' first fires to the last bar's closing (scripts/data/city3d/hours.mjs). */
 const FIRST_HOUR = 4, LAST_HOUR = 23.95;
 
@@ -135,14 +142,6 @@ function fpsShown() {
   return v === '1';
 }
 
-function inRing(p: XY, r: XY[]) {
-  let inside = false;
-  for (let i = 0, j = r.length - 1; i < r.length; j = i++) {
-    const [xi, yi] = r[i], [xj, yj] = r[j];
-    if ((yi > p[1]) !== (yj > p[1]) && p[0] < ((xj - xi) * (p[1] - yi)) / (yj - yi) + xi) inside = !inside;
-  }
-  return inside;
-}
 function ringArea(r: XY[]) { let a = 0; for (let i = 1; i < r.length; i++) a += r[i - 1][0] * r[i][1] - r[i][0] * r[i - 1][1]; return Math.abs(a / 2); }
 function segDist(p: XY, a: XY, b: XY) {
   const dx = b[0] - a[0], dy = b[1] - a[1], L2 = dx * dx + dy * dy;
@@ -170,6 +169,8 @@ export class City3DView {
     renderer: '' as '' | 'webgpu' | 'webgl2',
     /** The houses' insides (v0.85.0): 'none' (no such file), 'loading', 'ready' or 'error'. */
     inside: 'none' as 'none' | 'loading' | 'ready' | 'error',
+    /** Whether the harbour is there. */
+    port: false,
     /** The scanned surfaces' pictures in use: 512 or 1024 px, 0 none. */
     scans: 0,
   };
@@ -213,6 +214,9 @@ export class City3DView {
   private light: PhotoLight | null = null;
   /** The clouds and their shadows on the land (clouds.ts). */
   private clouds: Clouds | null = null;
+  /** The land around, in each time (scenery.ts), and what moves the sea's waves. */
+  private land: Record<Time, Land> | null = null;
+  private waves: ((t: number) => void) | null = null;
   /** An exposure bias, in stops, from a bookmarked view; and the eye's own, used to the dark of a room (adapt). */
   private evBias = 0;
   private evEye = 0;
@@ -240,7 +244,7 @@ export class City3DView {
   private landed = false;
   /** The place last flown to in the Go to list: Walk stands there, unless the camera has moved on. */
   private goneTo: { id: string; at: XY } | null = null;
-  private walk = { yaw: 0, pitch: -0.05, pos: new THREE.Vector3(), goal: null as THREE.Vector3 | null, /** The corners still to walk by, how fast, and whether the eye turns that way (not once the finger turned it). */ way: [] as Spot[], speed: 3.2, turn: true, /** Where the eye turns to at the way's end. */ look: null as number | null, keys: new Set<string>(), /** Where the camera flew before the walk, and where the walk began. */ fly: null as { pos: THREE.Vector3; target: THREE.Vector3; from: THREE.Vector3 } | null };
+  private walk = { yaw: 0, pitch: -0.05, pos: new THREE.Vector3(), goal: null as THREE.Vector3 | null, /** The corners still to walk by, how fast, and whether the eye turns that way (not once the finger turned it). */ way: [] as Spot[], /** What to do once there: go on, through a gate say. */ after: null as (() => void) | null, speed: 3.2, turn: true, /** Where the eye turns to at the way's end. */ look: null as number | null, keys: new Set<string>(), /** Where the camera flew before the walk, and where the walk began. */ fly: null as { pos: THREE.Vector3; target: THREE.Vector3; from: THREE.Vector3 } | null };
   /** Where one can walk (walkmap.ts): null until it has loaded, or without its file. */
   walkMap: WalkMap | null = null;
   private walkMapAsked: Promise<void> | null = null;
@@ -362,15 +366,17 @@ export class City3DView {
     ro.observe(this.el);
     this.cleanup.push(() => ro.disconnect());
 
-    let plan: Plan, buf: ArrayBuffer, town: Town | null, tbuf: ArrayBuffer | null, townLight: TownLight;
+    let plan: Plan, buf: ArrayBuffer, town: Town | null, tbuf: ArrayBuffer | null, townLight: TownLight, port: Port | null;
     const noTown = (e: unknown) => this.fail(L('The town could not be loaded; check the connection and try again.', 'No se pudo cargar la ciudad; revisa la conexión y vuelve a intentarlo.'), String(e));
     try {
       const get = <T>(f: string) => fetch(dataUrl(`${f}.json`)).then((r) => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json() as Promise<T>; });
-      [plan, buf, town, tbuf, townLight] = await Promise.all([
+      [plan, buf, town, tbuf, townLight, port] = await Promise.all([
         get<Plan>(this.def.file), loadBin(dataUrl(`${this.def.file}.bin`)),
         this.def.town ? get<Town>(this.def.town) : Promise.resolve(null),
         this.def.town ? loadBin(dataUrl(`${this.def.town}.bin`)) : Promise.resolve(null),
         TownLight.load(this.folder, renderer, loadBin, this.info.hour),
+        // (Without it the town ends at its walls.)
+        this.def.port ? get<Port>(this.def.port).catch(() => null) : Promise.resolve(null),
         // The scanned surfaces, small ones first; without them the town is drawn plain.
         this.scans.load(512, small ? 4 : 8).then(() => { this.info.scans = this.scans.size; }),
       ]);
@@ -378,6 +384,10 @@ export class City3DView {
       return noTown(e);
     }
     if (this.closed) { townLight.dispose(); return; }
+    if (town && port) {
+      town.places.push(...port.places); town.labels.push(...port.labels); town.spots.push(...port.spots);
+      Object.assign(town.kinds, port.kinds);
+    }
     this.townLight = townLight;
     this.plan = plan;
     this.town = town;
@@ -413,6 +423,8 @@ export class City3DView {
     this.clouds = new Clouds(renderer, light, small || this.tier === 'light');
     const land = scenery(plan, town?.ring, light, this.clouds, this.scans);
     this.sky = land.sky;
+    this.land = land.land;
+    this.waves = land.waves;
     this.scene.add(...land.objects);
     for (const l of land.labels) this.addLabel(l.text, l.at, l.far, l.epoch);
 
@@ -444,12 +456,9 @@ export class City3DView {
     controls.minDistance = 6;
     controls.maxDistance = town ? 2600 : 420;
     controls.zoomToCursor = true;
-    // The target stays over the town: the crossroads, or the whole town inside its walls.
-    const [bx0, by0, bx1, by1] = town ? town.bounds : [-plan.half - 20, -plan.half - 20, plan.half + 20, plan.half + 20];
-    controls.addEventListener('change', () => {
-      const t = controls.target;
-      t.x = Math.max(bx0, Math.min(bx1, t.x)); t.z = Math.max(-by1, Math.min(-by0, t.z)); t.y = 0;
-    });
+    // The target stays over the town: the crossroads, the whole town inside its walls, or the country a kilometre round it.
+    this.reach = town ? (port ? OUT : town.bounds) : [-plan.half - 20, -plan.half - 20, plan.half + 20, plan.half + 20];
+    controls.addEventListener('change', () => this.within(controls.target));
     this.controls = controls;
     if (town) {
       // The whole town from the south-east, Vesuvius beyond it; nearer on a phone held upright, where less of it fits.
@@ -477,11 +486,12 @@ export class City3DView {
     const people = await import('./people').catch(() => null);
     if (people && !this.closed) void people.addPeople(this);
     this.loop();
-    if (town) void this.plant(land.land);
+    if (town) void this.plant();
     void townLight.today(this.info.hour, light.sun <= 0);
     this.placeSun();
     if (town?.inside && this.def.town) await this.loadInside(this.def.town, town.inside);
     if (town) await this.loadWalkMap(); // so that Walk stands where the camera is at once
+    if (port) await this.loadPort(port);
     // Then, on computers, the scans at twice the size: a phone's screen would not show the difference.
     if (!small && !matchMedia('(pointer: coarse)').matches && !this.closed) await this.scans.load(1024, 8);
     this.info.scans = this.scans.size;
@@ -495,6 +505,8 @@ export class City3DView {
     if (Math.hypot(p.x - this.thinned.x, p.y - this.thinned.y, p.z - this.thinned.z) < 8 && out === this.goodsOut) return;
     this.thinned.copy(p); this.goodsOut = out;
     for (const m of this.meshes) {
+      // (What stands outside the walls throws no shadow that shows from the town.)
+      if (m.userData.shades) m.castShadow = p.distanceTo((m.userData.ball as THREE.Sphere).center) - (m.userData.ball as THREE.Sphere).radius < 450;
       const to = SEEN_TO[m.userData.mat as string];
       // (The baskets before the shops are taken in for the night.)
       if (to) m.visible = (out || !GOODS.has(m.userData.mat as string)) && p.distanceTo((m.userData.ball as THREE.Sphere).center) - (m.userData.ball as THREE.Sphere).radius < to;
@@ -502,7 +514,8 @@ export class City3DView {
   }
 
   /** The fields and everything that grows, after the town is on the screen. */
-  private async plant(land: ReturnType<typeof scenery>['land']) {
+  private async plant() {
+    const land = this.land!;
     for (const time of ['then', 'now'] as const) void fieldsMap(dataUrl(`${this.folder}land-${time}.jpg`)).then((t) => { if (this.closed) t.dispose(); else land[time].fields(t); }).catch(() => { /* the plain's own colours */ });
     try {
       const file = await loadBin(dataUrl(`${this.folder}plants.bin`));
@@ -515,6 +528,23 @@ export class City3DView {
       for (const m of this.meshes) if (m.userData.mat === 'tree') m.layers.disableAll();
       this.placeShadow(true);
     } catch { /* the simple trees stay */ }
+  }
+
+  /** What stands outside the walls, once it is there. */
+  private port: Port | null = null;
+  /** The harbour, the ships and what else stands outside the walls: after the town. */
+  private async loadPort(port: Port) {
+    try {
+      const buf = await loadBin(dataUrl(this.folder + port.bin));
+      if (this.closed) return;
+      this.addMeshes(port.meshes, buf, this.mats, true, new VertexLight(new Uint8Array(buf, port.light)), true);
+      this.info.meshes = this.meshes.length;
+      this.info.bytes += buf.byteLength;
+      this.info.port = true;
+      this.port = port;
+      delete this.country.then;
+      this.placeShadow(true);
+    } catch { /* the shore stays empty */ }
   }
 
   /** The insides of the houses to walk into: after the town is on the screen, so it shows sooner. */
@@ -539,12 +569,12 @@ export class City3DView {
 
   /** The meshes of a file, with their light (`light`: a byte for each vertex, in the files' order). What stands in both
    * times is two meshes on the same vertices: today it is lit differently. */
-  private addMeshes(list: MeshIdx[], buf: ArrayBuffer, mats: Map<string, THREE.Material>, inTown: boolean, light: VertexLight) {
+  private addMeshes(list: MeshIdx[], buf: ArrayBuffer, mats: Map<string, THREE.Material>, inTown: boolean, light: VertexLight, outside = false) {
     const town = this.townLight!;
     for (const m of list) {
       // The crossroads' cut sides are for when it stands alone; in the whole town the streets go on.
       if (!inTown && this.town && m.mat === 'plinth') continue;
-      const g = new THREE.BufferGeometry(), normals = new Int8Array(buf, m.nrm, m.n * 4), mapped = town.onMap(m.mat);
+      const g = new THREE.BufferGeometry(), normals = new Int8Array(buf, m.nrm, m.n * 4), mapped = !outside && town.onMap(m.mat);
       g.setAttribute('position', new THREE.BufferAttribute(new Int16Array(buf, m.pos, m.n * 3), 3));
       if (m.uv !== undefined) g.setAttribute('uv', new THREE.BufferAttribute(new Int16Array(buf, m.uv, m.n * 2), 2));
       g.setAttribute('ext', new THREE.BufferAttribute(new Uint8Array(buf, m.ext, m.n * 4), 4));
@@ -569,18 +599,19 @@ export class City3DView {
           geo.setAttribute('normal', new THREE.InterleavedBufferAttribute(ib, 3, 0, true));
           if (!mapped) geo.setAttribute('light', new THREE.InterleavedBufferAttribute(ib, 4, 0, true));
         }
-        const key = `${m.mat}|${m.layer}|${time}`;
+        const key = `${m.mat}|${m.layer}|${time}${outside ? '|out' : ''}`;
         let mat = mats.get(key);
-        if (!mat) mats.set(key, (mat = cityNodeMaterial(m.mat, m.layer, time, this.scans, town)));
+        if (!mat) mats.set(key, (mat = cityNodeMaterial(m.mat, m.layer, time, this.scans, town, outside)));
         const mesh = new THREE.Mesh(geo, mat);
         mesh.scale.setScalar(0.01); // centimetres to metres
-        if (m.o) mesh.position.set(m.o[0], 0, -m.o[1]); // the tile's middle
-        mesh.matrixAutoUpdate = false; mesh.updateMatrix();
+        if (m.o) mesh.position.set(m.o[0], m.h ?? 0, -m.o[1]); // the tile's middle
+        mesh.matrixAutoUpdate = false; mesh.updateMatrix(); mesh.updateMatrixWorld(true);
         mesh.layers.set(time === 'then' ? THEN : NOW);
         mesh.castShadow = !GROUND_MATS.has(m.mat) && m.mat !== 'water' && m.mat !== 'plinth';
         mesh.receiveShadow = true;
         mesh.userData.mat = m.mat;
-        if (SEEN_TO[m.mat]) mesh.userData.ball = geo.boundingSphere!.clone().applyMatrix4(mesh.matrix);
+        mesh.userData.shades = outside && mesh.castShadow;
+        if (SEEN_TO[m.mat] || outside) mesh.userData.ball = geo.boundingSphere!.clone().applyMatrix4(mesh.matrix);
         mesh.userData.town = inTown;
         fastRays(mesh);
         this.scene.add(mesh);
@@ -736,7 +767,8 @@ export class City3DView {
     if (e === 'now') this.unfollow();
     // The other time's walls may stand where the walker does: to the nearest place clear of them then.
     const { pos, yaw } = this.walk;
-    this.walk.way = []; this.walk.goal = null;
+    this.walk.way = []; this.walk.goal = null; this.walk.after = null;
+    if (this.info.view === 'walk' && this.outside(pos.x, pos.z)) { this.stand([pos.x, pos.z], yaw); return; }
     if (this.info.view === 'walk' && this.walkMap?.holds([pos.x, pos.z])) {
       if (!this.walkMap.near(this.time, [pos.x, pos.z], 0.8)) this.stand([pos.x, pos.z], yaw);
       else pos.y = this.footing(pos.x, pos.z);
@@ -801,8 +833,7 @@ export class City3DView {
       this.camera.up.set(0, 1, 0);
       this.camera.lookAt(at);
       // What the shadows and the near plane go by: the point looked at, or the town's middle if that is outside it.
-      const bx = this.town?.bounds;
-      const inside = !bx || (at.x >= bx[0] && at.x <= bx[2] && -at.z >= bx[1] && -at.z <= bx[3]);
+      const bx = this.reach, inside = at.x >= bx[0] && at.x <= bx[2] && -at.z >= bx[1] && -at.z <= bx[3];
       this.controls.target.copy(inside ? at : new THREE.Vector3(40, 0, -140));
     }
     this.camera.fov = fov;
@@ -813,15 +844,31 @@ export class City3DView {
     return true;
   }
 
+  /** How far out the point looked at may go: west, south, east and north of the crossroads. */
+  private reach: [number, number, number, number] = [-100, -100, 100, 100];
+  /** Keeps a point looked at within reach, on the ground. */
+  private within(t: THREE.Vector3) {
+    const [x0, y0, x1, y1] = this.reach;
+    t.x = Math.max(x0, Math.min(x1, t.x)); t.z = Math.max(-y1, Math.min(-y0, t.z)); t.y = this.lie(t.x, t.z);
+  }
+  /** How high the ground lies that a town or a harbour stands on: 0 inside the walls and round them, the land's outside, and
+   * the sea's where that is under water. */
+  private lie(x: number, z: number) {
+    const land = this.land?.[this.time];
+    if (!land || !this.town || land.town(x, z)) return 0;
+    return Math.min(0, Math.max(land.sea, land.at(x, z)));
+  }
+  /** Outside the walls, where one walks on the open land. */
+  private outside(x: number, z: number) { const land = this.land?.[this.time]; return !!land && !!this.town && !land.town(x, z); }
+
   /** Lets go of a held view: the controls take over again, round a point in the town. */
   private unpose() {
     if (!this.posed || !this.controls) return;
     this.posed = false;
     this.evBias = 0;
     if (this.light) this.light.air.value = AIR;
-    const c = this.controls, bx = this.town?.bounds;
-    if (bx) { c.target.x = Math.max(bx[0], Math.min(bx[2], c.target.x)); c.target.z = Math.max(-bx[3], Math.min(-bx[1], c.target.z)); }
-    c.target.y = 0;
+    const c = this.controls;
+    this.within(c.target);
     c.enabled = true;
     this.camera.fov = 55;
     this.camera.updateProjectionMatrix();
@@ -872,7 +919,7 @@ export class City3DView {
 
   /** Stands the walker at a place of the Go to list: where it is seen best, or as near its middle as one can. */
   private standAt(spot: { id: string; at: XY }) {
-    const p = this.def.stands?.[spot.id];
+    const p = this.def.stands?.[spot.id] ?? this.town?.spots.find((s) => s.id === spot.id)?.stand;
     if (!p) return this.stand([spot.at[0], -spot.at[1]], null);
     this.stand([p.at[0], -p.at[1]], Math.atan2(p.at[0] - p.look[0], p.look[1] - p.at[1]));
   }
@@ -880,6 +927,16 @@ export class City3DView {
   /** Puts the walker on the ground nearest to a place, looking a way (null: along the longest view); on the nearest
    * street where the map doesn't say, or has nothing near. */
   private stand(p: Spot, yaw: number | null) {
+    if (this.outside(...p)) {
+      // On the open land; on its bank, if the place is in the water.
+      const land = this.land![this.time], under = () => this.groundAt(x, z, this.time, Math.max(land.at(x, z), land.sea) + 3);
+      let [x, z] = p, y = under();
+      for (let r = 2, a = 0; y === null && r < 400; a += 0.7, r += 0.35) { x = p[0] + Math.cos(a) * r; z = p[1] + Math.sin(a) * r; y = under(); }
+      this.walk.pos.set(x, y ?? this.lie(x, z), z);
+      Object.assign(this.walk, { yaw: yaw ?? Math.atan2(x + 40, z), pitch: -0.04, goal: null, way: [], look: null, after: null });
+      this.landed = true;
+      return;
+    }
     const map = this.walkMap, q = map?.near(this.time, p, 60), w = this.walk;
     if (!map || !q) {
       this.startOnStreet([p[0], -p[1]]);
@@ -967,18 +1024,97 @@ export class City3DView {
   /** Walks to a place on the ground: round the corners and through the doors where the map knows the way, else straight
    * ahead as far as the first wall. */
   walkTo(x: number, z: number) {
-    const w = this.walk, from: Spot = [w.pos.x, w.pos.z], to = this.walkMap?.near(this.time, [x, z], 2, this.walkMap.near(this.time, from, 1.2));
+    const w = this.walk, from: Spot = [w.pos.x, w.pos.z];
+    w.after = null;
+    if (this.walkMap && this.reach === OUT && (this.outside(...from) || this.outside(x, z))) {
+      w.goal = null;
+      if (!this.walkOutside(from, [x, z])) { w.way = []; w.look = null; w.turn = true; w.goal = new THREE.Vector3(x, 0, z); }
+      return;
+    }
+    const to = this.walkMap?.near(this.time, [x, z], 2, this.walkMap.near(this.time, from, 1.2));
     const way = to ? this.walkMap!.way(this.time, from, [to]) : null;
     w.goal = way ? null : new THREE.Vector3(x, 0, z);
     this.follow(way ?? []);
   }
 
-  private follow(way: Spot[]) {
+  /** The town's gates: a place inside each and one before it. */
+  private gates: { in: Spot; out: Spot }[] | null = null;
+  private gateways() {
+    const town = this.town!, map = this.walkMap!;
+    return (this.gates ??= town.places.filter((p) => p.kind === 'gate').flatMap((p) => {
+      // Out is the way that leads furthest from the wall.
+      const at = (a: number, s: number): Spot => [p.at[0] + Math.cos(a) * s, -(p.at[1] + Math.sin(a) * s)], off = ([x, z]: Spot) => (inRing([x, -z], town.ring) ? -1 : 1) * Math.min(...town.ring.slice(1).map((b, i) => segDist([x, -z], town.ring[i], b).d));
+      let way = 0, best = -Infinity;
+      for (let k = 0; k < 24; k++) { const a = (k / 12) * Math.PI, d = off(at(a, 10)) - off(at(a, -10)); if (d > best) { best = d; way = a; } }
+      // (Some gates lie back between two arms of the wall: on until clear of them.)
+      const inner = map.near('then', at(way, -9), 6), clear = [8, 11, 14, 17, 20, 24].find((s) => off(at(way, s)) > 5) ?? 24;
+      return inner ? [{ in: inner, out: at(way, clear) }] : [];
+    }));
+  }
+  /** Where one can walk outside the walls (Phase 4), in squares of 2.5 m: not in the water, up a cliff or through a house. Worked
+   * out the first time somebody goes there. */
+  private readonly country: Partial<Record<Time, WalkMap>> = {};
+  private countryMap(): WalkMap {
+    const time = this.time, had = this.country[time];
+    if (had) return had;
+    const land = this.land![time], cell = 2.5, [x0, y0, x1, y1] = OUT, X = x0 - 50, Z = -y1 - 50, w = Math.ceil((x1 - x0 + 100) / cell), h = Math.ceil((y1 - y0 + 100) / cell), at = (i: number, j: number): Spot => [X + (i + 0.5) * cell, Z + (j + 0.5) * cell];
+    const y = new Float32Array(w * h), shut = new Uint8Array(w * h), port = time === 'then' ? this.port : null;
+    for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) y[j * w + i] = land.at(...at(i, j));
+    /** Marks the squares whose middle is in a ring, or `grown` metres off its sides. */
+    const over = (l: XY[], grown: number, each: (p: Spot, k: number) => void) => {
+      const xs = l.map((p) => p[0]), zs = l.map((p) => p[1]), i0 = Math.max(0, Math.floor((Math.min(...xs) - grown - X) / cell)), i1 = Math.min(w - 1, (Math.max(...xs) + grown - X) / cell), j0 = Math.max(0, Math.floor((Math.min(...zs) - grown - Z) / cell)), j1 = Math.min(h - 1, (Math.max(...zs) + grown - Z) / cell);
+      for (let j = j0; j <= j1; j++) for (let i = i0; i <= i1; i++) each(at(i, j), j * w + i);
+    };
+    const fill = (ring: XY[], v: number, grown = 0) => {
+      over(ring, 0, (p, k) => { if (shut[k] !== v && inRing(p, ring)) shut[k] = v; });
+      if (grown) for (let n = 1; n < ring.length; n++) over([ring[n - 1], ring[n]], grown, (p, k) => { if (segDist(p, ring[n - 1], ring[n]).d < grown) shut[k] = v; });
+    };
+    for (let j = 1; j < h - 1; j++) for (let i = 1; i < w - 1; i++) { const k = j * w + i; if (y[k] < land.sea - 0.15 || Math.hypot(y[k + 1] - y[k - 1], y[k + w] - y[k - w]) > 0.95 * 2 * cell) shut[k] = 1; }
+    for (const r of port?.decks ?? []) fill(r, 0);
+    for (const r of port?.solid ?? []) fill(r, 1, 0.9);
+    fill(this.town!.ring.map(([a, b]) => [a, -b]), 1, 2.6);
+    return (this.country[time] = WalkMap.country(time, [w, h], [X, Z], cell, (i, j) => i > 0 && j > 0 && i < w - 1 && j < h - 1 && !shut[j * w + i]));
+  }
+  /** Walks to a place outside the walls, or in from there: across the country round what is in the way, and through the gate
+   * that is nearest on foot. False: no way was found. */
+  private walkOutside(from: Spot, to: Spot): boolean {
+    const w = this.walk, here = this.outside(...from), there = this.outside(...to), map = this.countryMap(), { time } = this, reach = 30;
+    /** On from the last corner straight to the place itself, as far as the first wall: into a house, say. */
+    const last = (end: Spot) => { w.after = () => { if (Math.hypot(end[0] - to[0], end[1] - to[1]) > 0.5) w.goal = new THREE.Vector3(to[0], 0, to[1]); }; };
+    if (here && there) {
+      const end = map.near(time, to, reach), way = end && map.way(time, from, [end], 500);
+      if (!way) return false;
+      this.follow(way, 16); last(end);
+      return true;
+    }
+    // From the place outside to the nearest gate, whichever way it is walked.
+    const gates = this.gateways(), far = map.near(time, there ? to : from, reach), outs = gates.flatMap((g) => { const q = map.near(time, g.out, 8); return q ? [{ g, q }] : []; });
+    const line = far && map.way(time, far, outs.map((o) => o.q), 700), gate = line && outs.find((o) => Math.hypot(o.q[0] - line[line.length - 1][0], o.q[1] - line[line.length - 1][1]) < 4)?.g;
+    if (!gate) return false;
+    if (there) {
+      // By that gate, or by the next one that a way through the town is found to.
+      for (const o of [outs.find((q) => q.g === gate)!, ...outs.filter((q) => q.g !== gate).sort((a, b) => Math.hypot(a.q[0] - from[0], a.q[1] - from[1]) - Math.hypot(b.q[0] - from[0], b.q[1] - from[1])).slice(0, 3)]) {
+        const town = this.walkMap!.way(time, from, [o.g.in], 90);
+        if (!town) continue;
+        const across = o.g === gate ? line : map.way(time, far, [o.q], 900);
+        if (!across) continue;
+        this.follow([...town, o.g.out, ...across.slice(0, -1).reverse(), far], 16); last(far);
+        return true;
+      }
+      return false;
+    } else {
+      this.follow([far, ...line, gate.out, gate.in], 16);
+      w.after = () => this.walkTo(...to);
+    }
+    return true;
+  }
+
+  private follow(way: Spot[], most = 7) {
     const w = this.walk;
     let long = 0, a: Spot = [w.pos.x, w.pos.z];
     for (const b of way) { long += Math.hypot(b[0] - a[0], b[1] - a[1]); a = b; }
     // A long way is walked faster: across the town in seconds, not minutes.
-    w.way = way; w.turn = true; w.look = null; w.speed = Math.min(7, Math.max(3.2, long / 7));
+    w.way = way; w.turn = true; w.look = null; w.speed = Math.min(most, Math.max(3.2, long / 7));
   }
 
   /** Every place in the middle of the streets within so many metres of the walker. */
@@ -1000,7 +1136,7 @@ export class City3DView {
   walkOut() {
     const { pos } = this.walk, map = this.walkMap;
     this.hideCard();
-    this.walk.goal = null;
+    this.walk.goal = null; this.walk.after = null;
     for (const reach of [40, 120]) {
       const way = map?.way(this.time, [pos.x, pos.z], this.streetSpots(reach).filter((q) => map.near(this.time, q, 0)));
       if (!way) continue;
@@ -1193,6 +1329,22 @@ export class City3DView {
     this.splitEl.setAttribute('aria-valuenow', String(Math.round(this.info.split * 100)));
   }
 
+  /** Where a ray meets the open land or the water outside the walls, if nearer than `near`. */
+  private landHit(ray: THREE.Ray, epoch: Time, near: number): THREE.Vector3 | null {
+    const land = this.land?.[epoch], { origin: o, direction: d } = ray;
+    if (!land || !this.town) return null;
+    const over = (t: number) => { const x = o.x + d.x * t, z = o.z + d.z * t; return o.y + d.y * t - Math.max(land.at(x, z), land.sea); };
+    let a = 0;
+    for (let t = 0.5; t < near; t += Math.max(0.5, Math.min(25, over(t) * 0.6))) {
+      if (over(t) > 0) { a = t; continue; }
+      let b = t;
+      for (let k = 0; k < 18; k++) { const m = (a + b) / 2; if (over(m) > 0) a = m; else b = m; }
+      const p = o.clone().addScaledVector(d, b);
+      return land.town(p.x, p.z) ? null : p;
+    }
+    return null;
+  }
+
   /** What is under a point of the screen, in the layers shown there. */
   private hit(x: number, y: number, only?: THREE.Object3D[]) {
     const r = this.canvas.getBoundingClientRect();
@@ -1204,13 +1356,19 @@ export class City3DView {
   }
 
   private tap(x: number, y: number) {
-    const hit = this.hit(x, y), epoch = this.epochAt(x - this.canvas.getBoundingClientRect().left);
+    const epoch = this.epochAt(x - this.canvas.getBoundingClientRect().left), first = this.hit(x, y), open = this.landHit(this.ray.ray, epoch, first?.distance ?? 4000), hit = open ? null : first;
     // An animal or a cart in front of it.
     const ray = this.ray.ray.clone(), beast = epoch === 'then' ? this.animals?.beasts.hit(ray, hit?.distance ?? 400) : null;
     // Someone, unless the animal is nearer.
     const one = epoch === 'then' ? this.folk.then?.hit(ray, Math.min(hit?.distance ?? 120, 120)) : null;
     if (one && !(beast && Math.hypot(beast.x - ray.origin.x, beast.z - ray.origin.z) < one.d - 0.4)) { this.personCard(one.who); return; }
     if (beast) { this.renderCard({ ...beastCard(beast.card), sub: [] }, epoch); return; }
+    if (open) {
+      // The open land, or the water: on foot, there; from the air, what it is.
+      const p: XY = [open.x, -open.z], wet = open.y < this.land![epoch].sea + 0.02;
+      if (this.info.view === 'walk' && !this.following && !wet) { this.walkTo(open.x, open.z); this.hideCard(); } else this.showCard(p, epoch, wet ? 'water' : 'land');
+      return;
+    }
     if (!hit) { this.hideCard(); return; }
     const mat = (hit.object as THREE.Mesh).userData.mat as string;
     const n = hit.face ? hit.face.normal.clone().transformDirection(hit.object.matrixWorld) : new THREE.Vector3(0, 1, 0);
@@ -1333,7 +1491,8 @@ export class City3DView {
     else name = t5(k?.name);
     const text = t5(place?.text) || t5(k?.text) || t5(town.kinds.lot?.text), today = t5(place?.today) || t5(k?.today) || t5(town.kinds.lot?.today);
     // How the building is drawn: from OpenStreetMap's outline, or by rule.
-    const note = kind === 'fountain' ? (place?.id.startsWith('fi') ? L('Imagined: in the part still buried, a fountain stands at the crossings, spaced as they are in the excavated part.', 'Imaginada: en la parte todavía enterrada hay una fuente en los cruces, separadas como en la parte excavada.') : L('Where it stands is from OpenStreetMap; its form follows the town’s other fountains.', 'Dónde está viene de OpenStreetMap; su forma sigue la de las demás fuentes de la ciudad.'))
+    const note = place?.note ? t5(place.note)
+      : kind === 'fountain' ? (place?.id.startsWith('fi') ? L('Imagined: in the part still buried, a fountain stands at the crossings, spaced as they are in the excavated part.', 'Imaginada: en la parte todavía enterrada hay una fuente en los cruces, separadas como en la parte excavada.') : L('Where it stands is from OpenStreetMap; its form follows the town’s other fountains.', 'Dónde está viene de OpenStreetMap; su forma sigue la de las demás fuentes de la ciudad.'))
       : kind === 'shrine' || kind === 'notice' || kind === 'stones' ? ''
       : kind === 'wall' || kind === 'gate' || kind === 'tower' ? L('The wall’s line is from OpenStreetMap; its height, towers and battlements follow what survives of it.', 'El trazado de la muralla viene de OpenStreetMap; su altura, sus torres y sus almenas siguen lo que se conserva de ella.')
       : kind === 'street' || kind === 'buried' ? ''
@@ -1366,11 +1525,11 @@ export class City3DView {
   flyTo(at: XY, dist: number) {
     const c = this.controls;
     if (!c) return;
-    const t1 = new THREE.Vector3(at[0], 0, -at[1]);
+    const t1 = new THREE.Vector3(at[0], this.lie(at[0], -at[1]), -at[1]);
     const dir = this.camera.position.clone().sub(c.target).setY(0);
     if (dir.lengthSq() < 1e-6) dir.set(1, 0, 1);
     dir.normalize();
-    const p1 = t1.clone().addScaledVector(dir, dist * 0.8).setY(dist * 0.55);
+    const p1 = t1.clone().addScaledVector(dir, dist * 0.8).setY(t1.y + dist * 0.55);
     const far = this.camera.position.distanceTo(p1);
     this.flight = { p0: this.camera.position.clone(), t0: c.target.clone(), p1, t1, at: performance.now(), dur: Math.min(3, 1 + far / 900) };
     this.hideCard();
@@ -1392,9 +1551,17 @@ export class City3DView {
     this.ray.set(new THREE.Vector3(x, from, z), new THREE.Vector3(0, -1, 0));
     this.ray.layers.set(epoch === 'then' ? THEN : NOW);
     this.ray.far = 30;
-    const g = this.ray.intersectObjects(this.ground, false)[0];
+    const g = this.ray.intersectObjects(this.ground, false)[0], land = this.land?.[epoch];
+    // Outside the walls the open land, where nothing is laid on it: not where it lies under water.
+    if (land && this.town && !land.town(x, z)) {
+      const y = land.at(x, z);
+      if (y <= from && (!g || y > g.point.y)) return y > land.sea - 0.45 ? y : null;
+    }
     return g ? g.point.y : null;
   }
+
+  /** At the end of a way, or at its goal: on, if there is more to it. */
+  private arrived() { const { after } = this.walk; this.walk.after = null; after?.(); }
 
   private stepWalk(dt: number) {
     const w = this.walk, epoch = this.time;
@@ -1409,13 +1576,13 @@ export class City3DView {
     if (k.has('arrowleft')) w.yaw += dt * 1.6;
     if (k.has('arrowright')) w.yaw -= dt * 1.6;
     const speed = 3.2;
-    if (move.lengthSq() > 0) { w.goal = null; w.way = []; w.look = null; move.normalize().multiplyScalar(speed * dt); }
+    if (move.lengthSq() > 0) { w.goal = null; w.after = null; w.way = []; w.look = null; move.normalize().multiplyScalar(speed * dt); }
     else if (w.way.length) {
       // On the way found on the map, which keeps clear of the walls: from corner to corner.
       let left = w.speed * dt;
       while (left > 0 && w.way.length) {
         const [gx, gz] = w.way[0], d = Math.hypot(gx - w.pos.x, gz - w.pos.z);
-        if (d <= left) { w.pos.x = gx; w.pos.z = gz; w.way.shift(); left -= d; }
+        if (d <= left) { w.pos.x = gx; w.pos.z = gz; w.way.shift(); left -= d; if (!w.way.length) this.arrived(); }
         else { w.pos.x += ((gx - w.pos.x) * left) / d; w.pos.z += ((gz - w.pos.z) * left) / d; left = 0; }
       }
       if (w.turn && w.way.length) {
@@ -1434,7 +1601,7 @@ export class City3DView {
     else if (w.goal) {
       const d = new THREE.Vector3(w.goal.x - w.pos.x, 0, w.goal.z - w.pos.z);
       const L_ = d.length();
-      if (L_ < 0.15) w.goal = null;
+      if (L_ < 0.15) { w.goal = null; this.arrived(); }
       else {
         move.copy(d).multiplyScalar(Math.min(1, (speed * dt) / L_));
         // Turn gently towards where we are going.
@@ -1450,12 +1617,14 @@ export class City3DView {
       this.ray.layers.set(epoch === 'then' ? THEN : NOW);
       this.ray.far = L_ + 0.35;
       const block = this.ray.intersectObjects(this.meshes.filter((m) => !GROUND_MATS.has(m.userData.mat as string)), false)[0];
-      if (block) w.goal = null;
+      if (block) { w.goal = null; w.after = null; }
       else {
         const nx = w.pos.x + move.x, nz = w.pos.z + move.z;
-        const g = this.groundAt(nx, nz, epoch, w.pos.y + 1.5);
-        if (g !== null && g - w.pos.y < 0.45) w.pos.set(nx, g, nz);
-        else w.goal = null;
+        const g = this.groundAt(nx, nz, epoch, w.pos.y + 1.5), land = this.land?.[epoch];
+        // Not up or down a cliff.
+        const steep = !!land && this.outside(nx, nz) && Math.abs(land.at(nx, nz) - land.at(w.pos.x, w.pos.z)) > L_ && g === land.at(nx, nz);
+        if (g !== null && g - w.pos.y < 0.45 && !steep) w.pos.set(nx, g, nz);
+        else { w.goal = null; w.after = null; }
       }
     } else {
       const g = this.groundAt(w.pos.x, w.pos.z, epoch, w.pos.y + 1.5);
@@ -1534,7 +1703,12 @@ export class City3DView {
       this.controls.target.lerpVectors(f.t0, f.t1, e);
       this.camera.lookAt(this.controls.target);
       if (t >= 1) { this.flight = null; this.controls.update(); }
-    } else if (!this.posed) this.controls?.update();
+    } else if (!this.posed && this.controls) {
+      this.controls.update();
+      // Not under a hill, or a cliff behind the camera.
+      const { position: p } = this.camera, land = this.land?.[this.time];
+      if (land && p.y < 40) p.y = Math.max(p.y, Math.max(land.sea, land.at(p.x, p.z)) + 1.5);
+    }
     // The near plane moves out with the camera, so the far-off town's floors and roofs don't flicker into each other.
     const near = this.info.view === 'walk' ? 0.3 : Math.max(0.3, Math.min(12, this.camera.position.distanceTo(this.controls!.target) / 150));
     if (Math.abs(near - this.camera.near) > this.camera.near * 0.1) { this.camera.near = near; this.camera.updateProjectionMatrix(); }
@@ -1545,6 +1719,7 @@ export class City3DView {
     this.sound.frame(dt);
     this.sky?.mesh.position.copy(this.camera.position);
     this.clouds?.update(dt, this.tier === 'full');
+    this.waves?.(now / 1000);
     this.thin();
     this.night?.frame(now / 1000, this.renderer.toneMappingExposure);
     this.plants?.update(now / 1000, this.camera.position, this.sunDir, this.info.epoch, this.tier === 'light');
