@@ -13,6 +13,7 @@ import { loadArt, loadArch, nm, yearText, KINDS, PERIODS, type ArtData, type Arc
 import { museumCard, buildingCard, workCard, worksList } from '../../artguide/cards';
 import { loadJourneys, journeysLoaded, journeyOf, startOf, whereAt, placeOf, stepYear, setFocus } from '../../artguide/journeys';
 import { begunBy, dateText, dateTitle, thenKey, thenYear } from '../../then/filters';
+import { datedCard } from '../../ui/card';
 import { h } from '../../ui/dom';
 
 let APP: App | null = null;
@@ -136,8 +137,23 @@ function spotSub(sp: Spot, when: number | null) {
     return when == null ? (w.year != null ? yearText(w.year) : '') : now;
   };
 }
-/** A place's card: its works (each opens with its journey), and lines from the place to where they are now. */
-function spotCard(ui: LayerTapUi, sp: Spot) {
+const spotMuseum = (ui: LayerTapUi, card: LayerTapUi['card'], sp: Spot, m: Museum) => museumCard(card, m, art?.byMuseum.get(m.id) ?? sp.works, cityName(m.city), openCity('art'), undefined, openWork(ui));
+/** A place's card, with the works there at the date: drawn again at another one (v0.88.3), there may be others, or none. */
+function spotCard(ui: LayerTapUi, inst: LayerInstance, sp: Spot) {
+  const here = (x: Spot) => Math.abs(x.at[0] - sp.at[0]) < 0.01 && Math.abs(x.at[1] - sp.at[1]) < 0.01;
+  datedCard(ui.card, (card) => {
+    // Works there, some still in the ground and some last known there are different dots of the map: the kind tapped first.
+    const all = shownWorks(inst).spots.filter(here), now = all.find((x) => x.state === sp.state) ?? all.sort((a, b) => b.works.length - a.works.length)[0];
+    // Back to today: the museum that is there now, or else today's country, as a tap there would.
+    if (thenYear() == null && inst.options.show !== 'origin') {
+      if (now?.museum) spotMuseum(ui, card, now, now.museum); else window.atlas?.app.select(window.atlas.app.renderer.countryAt(sp.at[0], sp.at[1]));
+      return;
+    }
+    drawSpot({ ...ui, card }, now ?? { ...sp, state: sp.state === 'origin' ? 'origin' : 'there', works: [] });
+  });
+}
+/** A place's works (each opens with its journey), and lines from the place to where they are now. */
+function drawSpot(ui: LayerTapUi, sp: Spot) {
   const when = thenYear();
   const title = sp.state === 'origin' ? L('Made or found here', 'Hechas o halladas aquí') : sp.state === 'lost' ? L('In the ground here, not yet found', 'Bajo tierra aquí, aún sin encontrar') : sp.state === 'unsure' ? L('Last known here', 'Vistas aquí por última vez') : L('Here then', 'Aquí entonces');
   const extra = h('div', { class: 'art-museum-extra' }, worksList(sp.works.slice(0, 20), openWork(ui), spotSub(sp, when)));
@@ -215,8 +231,8 @@ export const masterpieces: LayerDef = {
   tap(_lon, _lat, inst, ui) {
     const sp = crowdOf<Spot>(inst, MUSEUMS_APART).pick(ui);
     if (!sp) return false;
-    if (sp.museum && thenYear() == null && inst.options.show !== 'origin') museumCard(ui.card, sp.museum, art?.byMuseum.get(sp.museum.id) ?? sp.works, cityName(sp.museum.city), openCity('art'), undefined, openWork(ui));
-    else spotCard(ui, sp);
+    if (sp.museum && thenYear() == null && inst.options.show !== 'origin') spotMuseum(ui, ui.card, sp, sp.museum);
+    else spotCard(ui, inst, sp);
     return true;
   },
   // Works by their title ("Las Meninas", "girl pearl earring") and artists ("Velázquez": their trail).

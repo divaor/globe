@@ -8,6 +8,7 @@ import type { InfoRow } from '../layers/types';
 import { nm, yearText, commons, commonsPage, commonsCredit, wikiOf, kindIcon, KINDS, museumPlace, workWhy, buildingPlace, type Work, type Building, type Museum } from './data';
 import { planLink } from '../guide/plan';
 import { LC } from '../layers/context';
+import { datedCard } from '../ui/card';
 import { loadJourneys, journeysLoaded, journeyOf, journeyEl, whereAt, whereText, beginning, placeOf, setFocus, stepYear, probably, type Journey } from './journeys';
 
 export type CardFn = (icon: string, title: string, sub: string, rows: InfoRow[], links?: { label: string; href?: string; onClick?: () => void }[], notes?: string[], image?: Promise<string | null>, extra?: HTMLElement | null) => void;
@@ -30,10 +31,16 @@ function madeYear(w: Work, j: Journey | null): string {
   return m?.what === 'made' && m.y != null ? stepYear(m) : yearText(w.year);
 }
 
+/** A work's card: what it is, where it is now, and its journey; at a date, where it was then, and it follows the date. */
 export function workCard(card: CardFn, w: Work, cityName: string | null, openCity: ((city: string) => void) | null, showOnMap?: () => void) {
   // Each masterpiece opened counts once for the Curator badge.
   const got = recordSeen('works', w.id);
   if (got.length) window.atlas?.shell.toast(`${got[0].icon} ${L('New badge: {0}', 'Nueva insignia: {0}', tx(got[0]))}`, 4000);
+  let extra: HTMLElement | null = null;
+  datedCard(card, (show) => { extra = drawWork(show, w, cityName, openCity, showOnMap); });
+  if (!journeysLoaded()) void loadJourneys().then((all) => { if (all.has(w.id) && extra?.isConnected) window.atlas?.shell.card.redraw(); });
+}
+function drawWork(card: CardFn, w: Work, cityName: string | null, openCity: ((city: string) => void) | null, showOnMap?: () => void): HTMLElement {
   const kind = KINDS.find((k) => k[0] === w.kind)?.[1];
   // Its journey (v0.67.0): drawn on the map while the card is open; the card opens again once it is loaded.
   const j = journeyOf(w.id);
@@ -54,7 +61,7 @@ export function workCard(card: CardFn, w: Work, cityName: string | null, openCit
   const extra = h('div', { class: 'art-work-extra' }, journeyEl(w, j, when, (at) => window.atlas?.app.flyTo(at[0], at[1], Math.max(4, window.atlas.app.renderer.view.zoom))), creditEl(w.img));
   card(kindIcon(w.kind), nm(w), [w.artist ? nm(w.artist) : '', madeYear(w, j)].filter(Boolean).join(' · '), rows, links, [], w.img ? Promise.resolve(commons(w.img, 480)) : undefined, extra);
   setFocus(j ? { kind: 'work', w, el: extra } : null);
-  if (!journeysLoaded()) void loadJourneys().then((all) => { if (all.has(w.id) && extra.isConnected) workCard(card, w, cityName, openCity, showOnMap); });
+  return extra;
 }
 
 export function museumCard(card: CardFn, m: Museum, works: Work[], cityName: string | null, openCity: ((city: string) => void) | null, showOnMap?: () => void, openWork?: (w: Work) => void) {

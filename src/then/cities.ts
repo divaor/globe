@@ -8,6 +8,7 @@ import { loadJSON } from '../data/store';
 import { h } from '../ui/dom';
 import type { InfoRow, LayerTapUi } from '../layers/types';
 import { dateText, thenYear } from './filters';
+import { datedCard } from '../ui/card';
 import { commons, wikiOf } from '../artguide/data';
 import { creditEl } from '../artguide/cards';
 import { city3dOf } from '../city3d/cities';
@@ -195,10 +196,7 @@ function modernCard(ui: CardUi, c: City) {
 /** The city's card at the date the map shows, drawn again as the date changes; `go` takes the Time machine to a year
  * (its height). */
 export function cityCard(ui: CardUi, c: City, go?: (y: number) => void) {
-  const card = window.atlas?.shell.card;
-  if (!card) { drawCity(ui, c, go); return; }
-  let to = ui;
-  card.dated(() => { drawCity(to, c, go); to = { card: (...a) => { card.showCustom(...a); } }; return true; });
+  datedCard(ui.card, (card) => drawCity({ card }, c, go), true);
 }
 function drawCity(ui: CardUi, c: City, go?: (y: number) => void) {
   if (c.m) return modernCard(ui, c);

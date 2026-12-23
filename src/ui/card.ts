@@ -12,6 +12,19 @@ import { zoomable } from './zoom';
 export type CardLink = { label: string; href?: string; onClick?: () => void };
 /** A card on screen (showCustom), to change where it stands: what is being dragged in it keeps hold of the finger. */
 export interface CardHandle { readonly shown: boolean; set: (sub: string, links: CardLink[]) => void }
+/** Opens a card, with what showCustom takes: a tap's or a search hit's `card`. */
+export type ShowCard = (...a: Parameters<CountryCard['showCustom']>) => void;
+
+/**
+ * Opens a card whose content depends on the Time machine's date through `open`, and draws it again at each new date.
+ * `map`: it tells something of the date's border map (who ruled), which may still have to load.
+ */
+export function datedCard(open: ShowCard, draw: (show: ShowCard) => void, map = false) {
+  const card = window.atlas?.shell.card;
+  if (!card) { draw(open); return; }
+  let show = open;
+  card.dated(() => { draw(show); show = (...a) => card.showAgain(...a); return true; }, map);
+}
 
 export class CountryCard {
   readonly el: HTMLElement;
@@ -25,7 +38,7 @@ export class CountryCard {
   /** The full panel was asked for (from the compact strip); a new country starts compact again. */
   private expanded = false;
   /** How to draw the open card again at another date (dated), until another card takes its place. */
-  private again: (() => boolean) | null = null;
+  private again: { draw: () => boolean; map: boolean } | null = null;
   private drawing = false;
   /** The open card's picture, kept when the card is drawn again: loading it anew would make it blink. */
   private picture: { el: HTMLElement; img: HTMLImageElement } | null = null;
@@ -59,22 +72,29 @@ export class CountryCard {
 
   /**
    * A card that depends on the Time machine's date (v0.88.2): `draw` opens it (false: there is nothing to show), and is
-   * called again at each new date while the card is open (then/machine.ts).
+   * called again at each new date while the card is open (then/machine.ts). `map`: it needs the date's border map.
    */
-  dated(draw: () => boolean): boolean {
+  dated(draw: () => boolean, map: boolean): boolean {
     this.picture = null;
-    this.again = this.paint(draw) ? draw : null;
+    this.again = this.paint(draw) ? { draw, map } : null;
     return !!this.again;
   }
+  /** Whether the open card tells something of the date's border map. */
+  get ofMap(): boolean { return !!this.again?.map; }
   /** Draws a card of the date again, scrolled where it was; false when the open card is not one. */
   redraw(): boolean {
     if (!this.again) return false;
     const top = this.el.scrollTop;
     // Said once, when it opened: the time bar says the dates as they go by.
     this.el.setAttribute('aria-live', 'off');
-    this.paint(this.again);
+    this.paint(this.again.draw);
     this.el.scrollTop = top;
     return true;
+  }
+  /** Shows a card in place of the one drawn at the date before (which may have been today's country). */
+  showAgain(...a: Parameters<CountryCard['showCustom']>) {
+    if (this.app.selection) this.app.select(null);
+    this.showCustom(...a);
   }
   private paint(draw: () => boolean): boolean {
     this.drawing = true;
