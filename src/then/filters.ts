@@ -33,6 +33,12 @@ export function dateTitle(y: number | null): string {
 export const thenPlace: { at: (lon: number, lat: number) => [number, number] | null } = { at: (lon, lat) => [lon, lat] };
 
 /**
+ * Filters with a card of their own for a place at the date (Life in the past): each opens it and returns true, or false
+ * when it is off or knows nothing of that place then. The Time machine asks them before showing its own (openPlace).
+ */
+export const placeCards: ((lon: number, lat: number) => boolean)[] = [];
+
+/**
  * What a filter shows at the date the map shows (v0.66.0), for the marks in the Filters panel and the chips: its data
  * of the date ('then'), today's ('today'), or nothing, because its data starts later ('early') or because before the
  * ice ages a filter that knows no dates is not drawn ('none'). Null today, and for tools (Compare two filters).

@@ -5,12 +5,12 @@ import { L, fmtNumber, nm, wikiSearch } from '../../app/i18n';
 import { LC } from '../context';
 import { h } from '../../ui/dom';
 import { hereCountry, regionCountry, locateCountry } from '../../app/here';
-import { dateText, thenKey, thenYear } from '../../then/filters';
+import { dateText, placeCards, thenKey, thenYear } from '../../then/filters';
 import {
   loadLife, lifeReady, lifeOf, todayOf, scoreOf, lifeRows, sourcesOf, two, govName, foodName, familyName, money,
   GOV, FOOD, FAMILY, type LifeThen, profileOf, namePartly,
 } from '../../then/lifepast';
-import { geoArea, geoCentroid, geoContains } from 'd3-geo';
+import { geoArea, geoCentroid, geoContains, geoDistance } from 'd3-geo';
 import type { Feature, MultiPolygon, Polygon, Position } from 'geojson';
 import { bboxOf } from '../../data/store';
 import type { App } from '../../app/app';
@@ -123,6 +123,33 @@ function home(): { iso: string; name: string; v: ReturnType<typeof todayOf> } | 
 }
 
 // ---- The card ----------------------------------------------------------------------------------------------------
+/** The place of the date's map under a point, when something is known of life there. */
+function placeUnder(lon: number, lat: number): { p: Place; places: Place[] } | null {
+  const hit = tm()?.polityHit(lon, lat), now = hit && placesNow();
+  if (!hit || !now) return null;
+  const mine = now.places.filter((x) => x.src === hit);
+  const p = mine.length > 1 ? mine.find((x) => geoContains(x.s.feature as never, [lon, lat])) ?? mine[0] : mine[0];
+  return p?.t ? { p, places: now.places } : null;
+}
+/** The Time machine's cards ask for ours first: with the filter on, a place's card tells how life was there then. */
+placeCards.push((lon, lat) => {
+  const y = thenYear(), at = y != null && APP?.instance('life-past')?.ready ? placeUnder(lon, lat) : null;
+  if (!at) return false;
+  placeCard(at.p, y!, at.places);
+  return true;
+});
+/** A point inside a place, as near its middle as there is one (the middle of a crescent, or of a ring, is not in it). */
+function pointIn(p: Place): [number, number] | null {
+  const inside = (at: [number, number]) => geoContains(p.s.feature as never, at) && placeUnder(at[0], at[1])?.p === p;
+  if (inside(p.s.lp)) return p.s.lp;
+  const [w, s, e0, n] = p.s.bbox, e = e0 < w ? e0 + 360 : e0, N = 14, grid: { at: [number, number]; d: number }[] = [];
+  for (let i = 1; i < N; i++) for (let j = 1; j < N; j++) {
+    const lon = w + ((e - w) * i) / N, at: [number, number] = [lon > 180 ? lon - 360 : lon, s + ((n - s) * j) / N];
+    grid.push({ at, d: geoDistance(at, p.s.lp) });
+  }
+  return grid.sort((a, b) => a.d - b.d).find((g) => inside(g.at))?.at ?? null;
+}
+
 function placeCard(p: Place, y: number, all: Place[]) {
   const shell = window.atlas?.shell;
   if (!shell || !p.t) return;
@@ -137,7 +164,7 @@ function placeCard(p: Place, y: number, all: Place[]) {
   const notes = t.v.daily ? [two(t.v.daily)] : [];
   const links: { label: string; href?: string; onClick?: () => void }[] = [];
   if (!hereCountry() && navigator.geolocation && APP) {
-    links.push({ label: `📍 ${L('Compare with where I am', 'Comparar con dónde estoy')}`, onClick: () => { void locateCountry(APP!, true).then(() => placeCard(p, y, all)); } });
+    links.push({ label: `📍 ${L('Compare with where I am', 'Comparar con dónde estoy')}`, onClick: () => { void locateCountry(APP!, true).then(() => { if (!shell.card.redraw()) placeCard(p, y, all); }); } });
   }
   links.push({ label: 'Wikipedia', href: wikiSearch(t.p ? two(t.p.n) : p.name) });
   const src = sourcesOf(t, y);
@@ -151,7 +178,9 @@ function placeCard(p: Place, y: number, all: Place[]) {
 function goTo(p: Place, y: number, all: Place[]) {
   const span = Math.sqrt(p.s.area) * 57.3;
   APP?.flyTo(p.s.lp[0], p.s.lp[1], Math.max(1, Math.min(7, 60 / Math.max(5, span))));
-  placeCard(p, y, all);
+  // Its card stays with the place at other dates, as one opened by a tap does.
+  const at = pointIn(p);
+  if (!at || !tm()?.openPlace(at[0], at[1])) placeCard(p, y, all);
 }
 
 // ---- The filter --------------------------------------------------------------------------------------------------
@@ -257,15 +286,8 @@ export const lifePast: LayerDef = {
     return lg;
   },
   tap(lon, lat, _inst, ui) {
-    const y = thenYear();
-    if (y == null || !lifeReady() || tm()?.hasCityAt(ui.x, ui.y)) return false;
-    const hit = tm()?.polityHit(lon, lat), now = placesNow();
-    if (!hit || !now) return false;
-    const mine = now.places.filter((x) => x.src === hit);
-    const p = mine.length > 1 ? mine.find((x) => geoContains(x.s.feature as never, [lon, lat])) ?? mine[0] : mine[0];
-    if (!p?.t) return false;
-    placeCard(p, y, now.places);
-    return true;
+    if (thenYear() == null || !lifeReady() || tm()?.hasCityAt(ui.x, ui.y) || !placeUnder(lon, lat)) return false;
+    return tm()!.openPlace(lon, lat);
   },
 };
 

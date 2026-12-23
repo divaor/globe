@@ -8,6 +8,7 @@ import { loadJSON } from '../data/store';
 import { h } from '../ui/dom';
 import type { InfoRow, LayerTapUi } from '../layers/types';
 import { dateText, thenYear } from './filters';
+import { datedCard } from '../ui/card';
 import { commons, wikiOf } from '../artguide/data';
 import { creditEl } from '../artguide/cards';
 import { city3dOf } from '../city3d/cities';
@@ -169,7 +170,8 @@ function modernPeople(c: City, y: number): string {
   return L('About {0} (the count of {1})', 'Unos {0} (el conteo de {1})', fmtNumber(roundPeople(c, y, n)), dateText(p[p.length - 1][0]));
 }
 /** The card of one of today's cities at a past date: its name then, its people then, who ruled it, how it began. */
-function modernCard(ui: Pick<LayerTapUi, 'card'>, c: City) {
+type CardUi = Pick<LayerTapUi, 'card'>;
+function modernCard(ui: CardUi, c: City) {
   const y = thenYear(), st = stateAt(c, y), rows: InfoRow[] = [], m = c.m!;
   const name = nameAt(c, y), now = two(c.n);
   if (y != null && st === 'future') rows.push({ icon: '🌱', label: L('Then', 'Entonces'), value: L('Not founded yet: it began {0}', 'Aún no fundada: comenzó {0}', about(c.from, c.c)) });
@@ -191,9 +193,12 @@ function modernCard(ui: Pick<LayerTapUi, 'card'>, c: City) {
   ui.card('🏙️', name, sub, rows, links, notes, undefined, extra);
 }
 
-/** The city's card at the date the map shows; `go` takes the Time machine to a year (its height), and the card is
- * drawn again at that year. */
-export function cityCard(ui: Pick<LayerTapUi, 'card'>, c: City, go?: (y: number) => void) {
+/** The city's card at the date the map shows, drawn again as the date changes; `go` takes the Time machine to a year
+ * (its height). */
+export function cityCard(ui: CardUi, c: City, go?: (y: number) => void) {
+  datedCard(ui.card, (card) => drawCity({ card }, c, go), true);
+}
+function drawCity(ui: CardUi, c: City, go?: (y: number) => void) {
   if (c.m) return modernCard(ui, c);
   const y = thenYear(), st = stateAt(c, y), rows: InfoRow[] = [];
   const name = nameAt(c, y);
@@ -234,7 +239,7 @@ export function cityCard(ui: Pick<LayerTapUi, 'card'>, c: City, go?: (y: number)
   }
   const links: { label: string; href?: string; onClick?: () => void }[] = [];
   if (city3dOf(c.id)) links.push({ label: L('🏛️ Walk through it in 3D (preview)', '🏛️ Recórrela en 3D (avance)'), onClick: () => void window.atlas?.city3d.open(c.id) });
-  if (go && py !== y) links.push({ label: L('See it at its height ({0})', 'Verla en su apogeo ({0})', dateText(py)), onClick: () => { go(py); cityCard(ui, c, go); } });
+  if (go && py !== y) links.push({ label: L('See it at its height ({0})', 'Verla en su apogeo ({0})', dateText(py)), onClick: () => go(py) });
   if (c.q) links.push({ label: 'Wikipedia', href: wikiOf(c.q) });
   const extra = h('div', null, chart(c, y), creditEl(c.img ?? null) ?? '', h('div', { class: 'city-src' }, L('Estimates from: {0}', 'Estimaciones de: {0}', c.src.join('; '))));
   const sub = [st === 'left' ? L('Ruins', 'Ruinas') : two(c.cu), y == null ? '' : dateText(y)].filter(Boolean).join(' · ');

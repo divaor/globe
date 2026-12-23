@@ -286,6 +286,11 @@ A backup made as Atlas Globe still opens.
     place and what it is today); in the ice ages the ice sheets of North America and Europe, the land the lower sea
     left dry, with Beringia, Doggerland, Sundaland and Sahul named and today's coast dashed; before 2.6 million years
     ago Deep time's planet, its continents where they were. The political legend says what the colours mean.
+  - **Cards follow the date (v0.88.2):** the open card of a place stays with that spot as the date changes (who held it
+    then, the ice, the continents, today's country), and so do a city's (not founded, its height, ruins), Life in the
+    past's and Religions through history's. Since v0.88.3 also a masterpiece's (where it was then, that step of its
+    journey marked), that of a place's masterpieces and a magnetic pole's. A border map still loading is not waited for:
+    the card says the new date at once, and who held the place when the map is there.
   - **The world then** (🌍 in the bar): people, CO₂, temperature, sea level and ice sheets at the date.
   - **Filters that follow the date** (their chip says what they show then; one with nothing that far back says "not
     yet" and its legend from when it has anything; one with no dates says "today" and, before the ice ages, is not

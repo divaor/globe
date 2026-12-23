@@ -12,6 +12,7 @@ import { geoDistance, geoInterpolate } from 'd3-geo';
 import { declination, type WMM } from '../../earth/wmm';
 import { appLocale } from '../../app/i18n';
 import { begunBy, dateText, dateTitle, happeningAt, thenPlace, thenYear } from '../../then/filters';
+import { datedCard, type ShowCard } from '../../ui/card';
 import { ageOf, yearOfMa } from '../../then/when';
 
 const T = (o: { en: string; es: string } | undefined) => (o ? (tx(o)) : '');
@@ -340,6 +341,14 @@ function trackTo(track: Track, y: number | null): [number, number][] {
 }
 const coordText = (lon: number, lat: number) => `${fmtNumber(Math.abs(lat), 1)}°${lat >= 0 ? 'N' : 'S'}, ${fmtNumber(Math.abs(lon), 1)}°${lon >= 0 ? 'E' : L('W', 'O')}`;
 const poleNames = (m: Magnetic) => [[m.north, L('North magnetic pole', 'Polo norte magnético')], [m.south, L('South magnetic pole', 'Polo sur magnético')]] as const;
+/** A magnetic pole's card: where it was at the date, before its records start or today, and how far it has moved. */
+function poleCard(card: ShowCard, track: Track, name: string) {
+  const y = thenYear(), at = y == null ? null : poleAt(track, y), now = track[track.length - 1];
+  const rows = [{ label: L('Where it is today', 'Dónde está hoy'), value: coordText(now[1], now[2]), icon: '📍' }];
+  if (y != null) rows.unshift({ label: L('Where it was', 'Dónde estaba'), value: at ? coordText(at[0], at[1]) : L('Not known before {0}', 'No se sabe antes de {0}', track[0][0]), icon: '📍' });
+  if (at) rows.push({ label: L('How far it has moved since', 'Cuánto se ha movido desde entonces'), value: `${fmtNumber(Math.round(geoDistance(at, [now[1], now[2]]) * 6371))} km`, icon: '↔️' });
+  card('🧭', name, dateTitle(y), rows, [], [L('The magnetic poles wander as the molten iron of the outer core flows.', 'Los polos magnéticos se desplazan a medida que fluye el hierro fundido del núcleo externo.')]);
+}
 export const magneticLayer: LayerDef = {
   id: 'magnetic', category: 'earth', icon: '🧭', kind: 'overlay', stackOrder: 6,
   name: { en: 'The magnetic Earth', es: 'La Tierra magnética' },
@@ -424,12 +433,7 @@ export const magneticLayer: LayerDef = {
       const poles = poleNames(mag).map(([track, n]) => ({ track, n, at: poleAt(track, when) }));
       const p = nearest(poles.filter((x) => x.at), (x) => x.at!, ui, 20);
       if (!p) return false;
-      const now = p.track[p.track.length - 1];
-      ui.card('🧭', p.n, dateTitle(when), [
-        { label: L('Where it was', 'Dónde estaba'), value: coordText(p.at![0], p.at![1]), icon: '📍' },
-        { label: L('Where it is today', 'Dónde está hoy'), value: coordText(now[1], now[2]), icon: '📍' },
-        { label: L('How far it has moved since', 'Cuánto se ha movido desde entonces'), value: `${fmtNumber(Math.round(geoDistance(p.at!, [now[1], now[2]]) * 6371))} km`, icon: '↔️' },
-      ], [], [L('The magnetic poles wander as the molten iron of the outer core flows.', 'Los polos magnéticos se desplazan a medida que fluye el hierro fundido del núcleo externo.')]);
+      datedCard(ui.card, (card) => poleCard(card, p.track, p.n));
       return true;
     }
     const year = new Date().getUTCFullYear() + new Date().getUTCMonth() / 12;

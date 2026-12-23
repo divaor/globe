@@ -329,6 +329,11 @@ export class HistoryMode {
     if (!l) void this.load(i).catch(() => {});
     return l ?? null;
   }
+  /** Once a year's map is loaded (or cannot be). */
+  async mapReady(year: number): Promise<void> {
+    const i = this.snaps.findIndex((s) => s.year === year);
+    if (i >= 0) await this.load(i).catch(() => {});
+  }
   /** The map's label ("1492", "123,000 BC"). */
   mapLabel(year: number): string { const i = this.snaps.findIndex((s) => s.year === year); return i < 0 ? String(year) : this.label(i); }
   /** The polity at a place on a map (null on the sea or land no one held). */

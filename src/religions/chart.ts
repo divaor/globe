@@ -90,22 +90,29 @@ export function areas(mix: Record<string, number>[], label: string, pick: (y: nu
   const el = h('div', { class: 'rel-chart' });
   el.append(svg, read);
   const idx = (e: PointerEvent) => { const r = svg.getBoundingClientRect(); return Math.max(0, Math.min(n - 1, Math.round(((e.clientX - r.left) / r.width) * (n - 1)))); };
-  const tell = (i: number) => {
-    const top = Object.entries(mix[i]).sort((a, b) => b[1] - a[1]).slice(0, 3).filter(([, v]) => v >= 1);
-    read.textContent = pair(Y[i] === LAST ? L('Today', 'Hoy') : dateText(Y[i]), top.map(([c, v]) => `${codeName(c)} ${percent(v)}`).join(' · '));
+  /** The shares where the chart is cut at a year: between two of the data's dates, on the way from one to the other. */
+  const cut = (y: number): Record<string, number> => {
+    const i = indexOf(y), a = Math.floor(i), t = i - a, u = mix[a], w = mix[Math.min(n - 1, a + 1)];
+    return t ? Object.fromEntries([...new Set([...Object.keys(u), ...Object.keys(w)])].map((c) => [c, (u[c] ?? 0) * (1 - t) + (w[c] ?? 0) * t])) : u;
   };
-  let down = false, now = 0;
+  const tell = (y: number) => {
+    const m = cut(y), date = y >= LAST ? L('Today', 'Hoy') : dateText(y);
+    // Under half of the people: the first settlers are on their way, and nobody lives there yet (data.ts, settled).
+    const top = Object.values(m).reduce((a, b) => a + b, 0) < 50 ? [] : Object.entries(m).sort((a, b) => b[1] - a[1]).slice(0, 3).filter(([, v]) => v >= 1);
+    read.textContent = top.length ? pair(date, top.map(([c, v]) => `${codeName(c)} ${percent(v)}`).join(' · ')) : date;
+  };
+  let down = false, now = Y[0];
   svg.addEventListener('pointerdown', (e) => { down = true; svg.setPointerCapture(e.pointerId); pick(Y[idx(e)]); });
-  svg.addEventListener('pointermove', (e) => { const i = idx(e); tell(i); if (down) pick(Y[i]); });
+  svg.addEventListener('pointermove', (e) => { const y = Y[idx(e)]; tell(y); if (down) pick(y); });
   svg.addEventListener('pointerup', () => { down = false; });
   svg.addEventListener('pointercancel', () => { down = false; });
   svg.addEventListener('pointerleave', () => { if (!down) tell(now); });
   return {
     el,
     at(y) {
-      const i = indexOf(y), x = X(i).toFixed(1);
+      const x = X(indexOf(y)).toFixed(1);
       for (const l of [cross, cross0]) { l.setAttribute('x1', x); l.setAttribute('x2', x); }
-      now = Math.round(i); tell(now);
+      now = Math.max(Y[0], y); tell(now);
     },
   };
 }
