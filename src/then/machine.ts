@@ -68,6 +68,7 @@ export class TimeMachine {
   private shelfTex: RasterTexture | null = null;
   private shelfKey = '';
   private playTimer = 0;
+  private cardWait = 0;
   private dragging = false;
   /** Guess the date (v0.67.0): while a round plays the date shows nowhere (bar, chip, legend, the names of the time,
    *  the places' cards); `names` once the player has asked for the names. */
@@ -102,7 +103,7 @@ export class TimeMachine {
       // A date set from elsewhere (a legend's button, a card's "Go to its time"): the bar shows where in time we are.
       if (this.app.when != null) { void this.prepare(); if (!this.bar && !this.blocked() && !this.quiet() && !this.secret) this.open(); }
       this.render();
-      void this.followCard();
+      this.followCard();
     });
     app.on('lang', () => { if (this.bar) this.build(); });
     // A mode takes the whole map: the bar steps aside and comes back after.
@@ -512,21 +513,36 @@ export class TimeMachine {
       if (this.app.when == null) { this.app.select(this.app.renderer.countryAt(lon, lat)); return true; }
       if (this.app.selection) this.app.select(null);
       return placeCards.some((f) => f(lon, lat)) || this.placeCard(lon, lat, again);
-    });
+    }, true);
   }
-  /** The open card of a place or a city, drawn again at the new date once what that date needs is here (its border map). */
-  private async followCard() {
-    const when = this.app.when;
-    if (when != null) {
-      await this.prepare();
-      if (this.app.when !== when) return;
-      const y = this.mapYear();
-      if (this.age === 'deep') await this.time.deep.prepare().catch(() => {});
-      else if (y != null) await this.time.history.mapReady(y);
-      // Moved on meanwhile; or the date is hidden (Guess the date), or a game or a mode has the map.
-      if (this.app.when !== when || !this.on() || this.secret) return;
-    } else if (this.app.mode) return;
+  /**
+   * The open card at the new date: at once, or if it tells something of a border map still loading, when that is here.
+   * It does not wait for long, not even while a finger goes through one map after another: it says what is known, and
+   * the rest once the map has loaded.
+   */
+  private followCard() {
+    const when = this.app.when, card = this.shell.card, here = when == null || this.eraHere();
+    if (here || !card.ofMap) this.redrawCard();
+    else this.cardWait ||= window.setTimeout(() => this.redrawCard(), 250);
+    if (!here) void this.eraReady().then(() => { if (this.app.when === when && card.ofMap) this.redrawCard(); });
+  }
+  private redrawCard() {
+    clearTimeout(this.cardWait);
+    this.cardWait = 0;
+    // Not while the date is hidden (Guess the date), nor in a game or a mode that has the map.
+    if (this.app.mode || (this.app.when != null && (!this.on() || this.secret))) return;
     this.shell.card.redraw();
+  }
+  /** Whether what the Earth of the date shows has loaded: its border map, or Deep time's planet. */
+  private eraHere(): boolean {
+    if (this.age === 'deep') return this.time.deep.prepared;
+    return this.mapYears.length > 0 && (this.mapYear() == null || !!this.map());
+  }
+  private async eraReady(): Promise<void> {
+    await this.prepare();
+    const y = this.mapYear();
+    if (this.age === 'deep') await this.time.deep.prepare().catch(() => {});
+    else if (y != null) await this.time.history.mapReady(y);
   }
 
   /** What a place was at the date, on the Earth and the border map of the time. `always`: even with nothing known of it. */

@@ -11365,7 +11365,8 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
 // opens Castile; at other dates the card tells who held that place then, up to the ice age, the dinosaurs and today's
 // Spain, and back; also with a finger along the time bar. Closed, it stays closed. Life in the past does the same with
 // its own card, also from its list of the best places. A city's card goes from not founded to its height and its ruins,
-// with the same picture and scrolled where it was. In Guess the date nothing is told.
+// with the same picture and scrolled where it was. A masterpiece's, the place's where
+// it lay and a magnetic pole's follow at once (v0.88.3). A slow border map is not waited for. In Guess the date nothing is told.
 {
   const { page, errors, ctx } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&when=1500&c=-3,40,9&lang=en');
   await page.route(/wikimedia|wikipedia/, (r) => r.abort());
@@ -11433,6 +11434,30 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   check(/Teotihuac/.test(t1) && people(t1) > people(t4) && people(t4) > 0 && /1000 BC .*Not founded yet/.test(t2) && /^\S+ Teotihuac\S+ Ruins · 900/.test(t3) && kept.pic && kept.top === 60,
     `a city's card follows the date: ${people(t4)} people in 100, ${people(t1)} in 400; "${t2.slice(0, 90)}"; "${t3.slice(0, 60)}"; its picture stays (${kept.pic}), scrolled at ${kept.top}`);
 
+  // A masterpiece (v0.88.3): the Rosetta Stone's card and that of the place near Sais where it lay, then the magnetic poles'.
+  // They need no border map, so they follow at once: read in the same moment the date is set.
+  const now = (y) => F((y) => { window.atlas.app.setWhen(y); const c = document.querySelector('.country-card'); return { text: c.hidden ? '' : c.innerText.replace(/\s+/g, ' '), step: [...c.querySelectorAll('.art-journey-step.now')].map((x) => x.innerText.replace(/\s+/g, ' ')).join() }; }, y);
+  const tapAt = async (lon, lat) => { const p = await F(([lon, lat]) => { const r = window.atlas.app.renderer, p = r.view.project(lon, lat), rect = r.canvasRect(); return p && { x: rect.left + p[0], y: rect.top + p[1] }; }, [lon, lat]); if (p) await page.touchscreen.tap(p.x, p.y); await wait(700); return card(); };
+  await F(() => { window.atlas.shell.card.hide(); window.atlas.app.setWhen(1000); void window.atlas.app.activate('masterpieces'); window.atlas.app.renderer.view.flyTo({ lon: 30, lat: 31, zoom: 3 }, 10); });
+  await page.waitForFunction(() => window.atlas.app.instance('masterpieces')?.ready, null, { timeout: 15000 }).catch(() => {});
+  await wait(1800);
+  const s0 = await tapAt(30.77, 30.96), s1 = await now(-100), s2 = await now(1850), s3 = await now(1000);
+  await F(() => document.querySelector('.country-card .art-works-item')?.click());
+  await page.waitForFunction(() => window.atlas.art.info.focus?.kind === 'work', null, { timeout: 8000 }).catch(() => {});
+  await wait(500);
+  const w0 = await card(), w1 = await now(-1000), w2 = await now(1801), w3 = await now(1900), w4 = await now(null), w5 = await now(1000);
+  const drawn = await F(() => window.atlas.art.info.focus);
+  check(/In the ground here, not yet found 1 .*Rosetta Stone/.test(s0) && /100 BC .*Here then 1 .*Rosetta Stone/.test(s1.text) && /1850 .*Here then 0/.test(s2.text) && s3.text === s0
+    && /In 1000: not yet found/.test(w0) && /In 1000 BC: not made yet/.test(w1.text) && !w1.step && /Then In 1801: /.test(w2.text) && /In 1900: British Museum/.test(w3.text) && /1802 · In the museum: British Museum/.test(w3.step) && !/ Then In /.test(w4.text) && /Rosetta Stone/.test(w4.text) && w5.text === w0 && drawn?.id === 'Q48584',
+    `a masterpiece follows the date: its place "${s1.text.slice(0, 60)}", "${s2.text.slice(0, 80)}"; the Rosetta Stone ${[w1, w2, w3, w5].map((w) => `"${/Then (In .{0,48})/.exec(w.text)?.[1]}"`).join(', ')}, its step in 1900 "${w3.step.slice(0, 40)}"`);
+  await F(() => { window.atlas.shell.card.hide(); window.atlas.app.deactivate('masterpieces'); window.atlas.app.setWhen(1900); void window.atlas.app.activate('magnetic'); window.atlas.app.renderer.view.flyTo({ lon: -97, lat: 70, zoom: 3 }, 10); });
+  await page.waitForFunction(() => window.atlas.app.instance('magnetic')?.ready, null, { timeout: 15000 }).catch(() => {});
+  await wait(1500);
+  const p0 = await tapAt(-96.2, 70.46), p1700 = await now(1700), p1500 = await now(1500), pNow = await now(null);
+  check(/North magnetic pole 1900 .*Where it was 70\.5°N/.test(p0) && /pole 1700 .*Where it was 74\.6°N/.test(p1700.text) && /pole 1500 .*Not known before 1590/.test(p1500.text) && /pole Today .*Where it is today/.test(pNow.text) && !/Where it was/.test(pNow.text),
+    `the magnetic pole follows the date: "${p0.slice(0, 70)}"; "${p1700.text.slice(0, 70)}"; "${p1500.text.slice(0, 74)}"; "${pNow.text.slice(0, 60)}"`);
+  await F(() => window.atlas.app.deactivate('magnetic'));
+
   // Guess the date hides its date everywhere: a card left open must not follow it there.
   await F(() => { window.atlas.then.hide({ names: false }); window.atlas.app.setWhen(1800); });
   await wait(900);
@@ -11440,6 +11465,30 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await F(() => window.atlas.then.hide(null));
   check(!/1800/.test(secret), `while a date is hidden the card does not tell it ("${secret.slice(0, 40)}")`);
   check(!errors.length, `no page errors in the cards that follow the date${errors.length ? ': ' + errors.slice(0, 3).join(' | ') : ''}`);
+  await ctx.close();
+}
+{
+  // A border map that is slow to load, held back here on a fresh page: a place's card says the new date within half a
+  // second all the same, without the old date's ruler, and who held it once the map is there. (The service worker would
+  // answer for the file, out of the hold's reach.)
+  const { page, errors, ctx } = await open({ ...devices['Pixel 7'], serviceWorkers: 'block' }, '#p=globe&l=political&when=1500&c=-3,40,9&lang=en');
+  let release = () => {};
+  const held = new Promise((r) => { release = r; });
+  let asked = 0;
+  await page.route(/history\/world_1300/, async (r) => { asked++; await held; await r.continue(); });
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const card = () => F(() => { const c = document.querySelector('.country-card'); return c.hidden ? '' : c.innerText.replace(/\s+/g, ' '); });
+  await page.waitForFunction(() => window.atlas.then.info?.loaded && window.atlas.then.polityAt(-4, 40), null, { timeout: 20000 }).catch(() => {});
+  await F(() => window.atlas.then.openPlace(-3.4, 40.2));
+  const before = await card();
+  await F(() => window.atlas.app.setWhen(1300));
+  await page.waitForTimeout(500);
+  const waiting = await card();
+  release();
+  await page.waitForFunction(() => /Borders as of 1300/.test(document.querySelector('.country-card').innerText), null, { timeout: 8000 }).catch(() => {});
+  const after = await card();
+  check(asked === 1 && /Borders as of 1500/.test(before) && /1300/.test(waiting) && !/Borders as of|1500|Castil/.test(waiting) && /Castile Borders as of 1300/.test(after) && !errors.length,
+    `with a slow border map (asked ${asked}): "${before.slice(0, 40)}", then "${waiting.slice(0, 60)}", then "${after.slice(0, 40)}"`);
   await ctx.close();
 }
 
