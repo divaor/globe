@@ -1,7 +1,9 @@
 // Checks the search box's matching (src/ui/match.ts, v0.29.0) with Node: a name found in any word order, by the start
 // of its words, with a typo or two, without accents; the order of the scores (whole name, its start, the words
-// together, every word, typos, inside); no far-fetched matches; and coordinates typed in several ways.
+// together, every word, typos, inside); no far-fetched matches; the everyday names (src/search/aliases.ts, v0.89.0): each names something in
+// the data and finds it; and coordinates typed in several ways.
 // Usage: node scripts/test/search.mjs
+import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -18,7 +20,7 @@ const s = (q, name) => M.matcher(q)(name);
 // Found, however it is typed.
 for (const [q, name] of [['Rafael Nadal', 'Rafael Nadal'], ['rafa nadal', 'Rafael Nadal'], ['Nadal Rafael', 'Rafael Nadal'], ['rafael nadl', 'Rafael Nadal'],
   ['nadal', 'Rafael Nadal'], ['pikaso', 'Pablo Picasso'], ['velazquez', 'Diego Velázquez'], ['sao paulo', 'São Paulo'], ['mexico', 'México'],
-  ['frida', 'Frida Kahlo'], ['amadeus', 'Wolfgang Amadeus Mozart'], ['sagrada familia', 'Templo Expiatorio de la Sagrada Familia'], ['MOZART', 'Mozart']]) {
+  ['frida', 'Frida Kahlo'], ['amadeus', 'Wolfgang Amadeus Mozart'], ['sagrada familia', 'Templo Expiatorio de la Sagrada Familia'], ['MOZART', 'Mozart'], ['lodz', 'Łódź'], ["cote d'ivoire", 'Côte d’Ivoire'], ['tromso', 'Tromsø']]) {
   check(s(q, name) > 0, `"${q}" finds ${name} (${s(q, name)})`);
 }
 // Not found: far-fetched.
@@ -33,6 +35,46 @@ check(sc.every((v, i) => i === 0 || v < sc[i - 1]) && sc[0] === 100 && sc[1] ===
 check(s('nadal', 'Rafael Nadal') > s('nadal', 'Natal'), `the name itself before a typo away: Rafael Nadal ${s('nadal', 'Rafael Nadal')}, Natal ${s('nadal', 'Natal')}`);
 check(M.editDistance('nadl', 'nadal', 2) === 1 && M.editDistance('pikaso', 'picasso', 2) === 2 && M.editDistance('form', 'from', 2) === 1 && M.editDistance('abc', 'xyzw', 2) === 3,
   'edits: a letter dropped, two changed, two swapped, too many');
+
+// The names people use (v0.89.0, src/search/aliases.ts): each names something that is in the data, and finds it.
+const bundled = async (file) => {
+  const b = await rolldown({ input: path.join(ROOT, file), platform: 'neutral', logLevel: 'silent' });
+  const { output: o } = await b.generate({ format: 'esm' });
+  return import(`data:text/javascript;base64,${Buffer.from(o[0].code).toString('base64')}`);
+};
+const { ALIASES, findAliases } = await bundled('src/search/aliases.ts');
+const read = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, 'public/data', f), 'utf8'));
+{
+  const facts = read('attributes/countries.json').fields, cities = read('base/cities.json').rows;
+  const strings = new Set();
+  const walk = (x) => { if (typeof x === 'string') strings.add(x); else if (x && typeof x === 'object') Object.values(x).forEach(walk); };
+  for (const f of ['religions/index.json', 'artguide/architecture.json', 'artguide/collections.json', 'layers/heritage.json', 'wild/animals.json', 'breeds/items.json', 'born/people.json', ...fs.readdirSync(path.join(ROOT, 'public/data/breeds-atlas')).map((x) => `breeds-atlas/${x}`)]) walk(read(f));
+  const has = {
+    country: new Set(Object.keys(read('base/countries-meta.json'))), city: new Set(cities.map((r) => `${r[2]}|${r[8]}`)),
+    lang: new Set([...Object.keys(read('attributes/regional-languages.json').languages), ...Object.keys(facts.languages.categories)]),
+    money: new Set(Object.keys(facts.currency.categories)), org: new Set(Object.keys(facts.organizations.categories)), name: strings,
+  };
+  const lost = Object.entries(ALIASES).flatMap(([kind, t]) => Object.keys(t).filter((k) => !has[kind].has(k)).map((k) => `${kind} ${k}`));
+  const n = Object.values(ALIASES).flatMap((t) => Object.values(t)).reduce((sum, l) => sum + l.split('|').length, 0);
+  check(!lost.length, `${n} everyday names, each of something in the data${lost.length ? ': not ' + lost.join(', ') : ''}`);
+  const odd = Object.entries(ALIASES).flatMap(([kind, t]) => Object.entries(t).flatMap(([k, l]) => { const p = l.split('|'); return p.filter((a, i) => !a.trim() || a !== a.trim() || p.indexOf(a) !== i || /[*+]./.test(a.slice(1))).map((a) => `${kind} ${k}: "${a}"`); }));
+  check(!odd.length, `none empty, twice or badly written${odd.length ? ': ' + odd.join(', ') : ''}`);
+  // The best match of each kind for what is typed.
+  const best = (q, kind) => [...findAliases(q)[kind]].sort((a, b) => b[1].score - a[1].score)[0];
+  const says = (q, kind, id, how = 'same') => { const b = best(q, kind); return b?.[0] === id && b[1].score === 100 && b[1].how === how; };
+  const wrong = (list) => list.filter((a) => !says(...a)).map(([q, kind, id]) => `${q} (${kind} ${id}): ${JSON.stringify(best(q, kind))}`);
+  for (const [what, list] of [
+    ['countries', [['UK', 'country', 'GBR'], ['u.k.', 'country', 'GBR'], ['america', 'country', 'USA'], ['EEUU', 'country', 'USA'], ['ee. uu.', 'country', 'USA'], ['Holland', 'country', 'NLD'], ['UAE', 'country', 'ARE'], ['Deutschland', 'country', 'DEU'], ['cote d\'ivoire', 'country', 'CIV'], ['Turkiye', 'country', 'TUR'], ['EUA', 'country', 'USA'], ['Hollande', 'country', 'NLD'], ['Großbritannien', 'country', 'GBR']]],
+    ['former names of countries', [['Burma', 'country', 'MMR', 'old'], ['Persia', 'country', 'IRN', 'old'], ['Ceylon', 'country', 'LKA', 'old'], ['Zaire', 'country', 'COD', 'old'], ['Swaziland', 'country', 'SWZ', 'old']]],
+    ['cities', [['NYC', 'city', 'New York City|USA'], ['LA', 'city', 'Los Angeles|USA'], ['cdmx', 'city', 'Mexico City|MEX'], ['Köln', 'city', 'Cologne|DEU'], ['koln', 'city', 'Cologne|DEU'], ['Peking', 'city', 'Beijing|CHN'], ['Saigon', 'city', 'Ho Chi Minh City|VNM'], ['Constantinople', 'city', 'Istanbul|TUR', 'old'], ['Leningrad', 'city', 'Saint Petersburg|RUS', 'old']]],
+    ['languages', [['Tagalog', 'lang', 'fil'], ['tagalo', 'lang', 'fil'], ['Farsi', 'lang', 'fas'], ['Mandarin', 'lang', 'zho'], ['mandarim', 'lang', 'zho'], ['Euskera', 'lang', 'eus'], ['Castellano', 'lang', 'spa'], ['Kiswahili', 'lang', 'swa'], ['Valenciano', 'lang', 'cat'], ['Flemish', 'lang', 'nld'], ['Shanghainese', 'lang', 'wuu']]],
+    ['money and organisations', [['Dollar', 'money', 'USD'], ['quid', 'money', 'GBP'], ['RMB', 'money', 'CNY'], ['Rupee', 'money', 'INR'], ['EU', 'org', 'eu'], ['OTAN', 'org', 'nato'], ['ONU', 'org', 'un'], ['NAFTA', 'org', 'usmca', 'old']]],
+    ['other things', [['Muslim', 'name', 'Islam'], ['judío', 'name', 'Judaism'], ['católico', 'name', 'Christianity', 'part'], ['Mormon', 'name', 'Latter-day Saints'], ['Catholicism', 'name', 'Christianity', 'part'], ['Alsatian', 'name', 'German Shepherd Dog'], ['sausage dog', 'name', 'Dachshund'], ['Killer whale', 'name', 'Orca'], ['Sagrada Familia', 'name', 'Basilica and Expiatory Church of the Holy Family']]],
+  ]) { const bad = wrong(list); check(!bad.length, `${what}: ${list.map(([q]) => q).join(', ')}${bad.length ? ' — not ' + bad.join('; ') : ''}`); }
+  // Short ones only whole; a former name from its start; nothing from the middle of a name.
+  check(!best('u', 'country') && !best('ny', 'city') && !best('la p', 'city') && best('Holland', 'country')[0] === 'NLD' && !findAliases('Holland').country.has('AUS') && best('constantin', 'city')?.[0] === 'Istanbul|TUR' && !findAliases('tinople').city.size,
+    '"u", "ny" and "la p" are nobody\'s short name; "Holland" is not New Holland; "constantin" is on its way to Istanbul');
+}
 
 // Coordinates.
 const c = (q) => M.parseCoords(q);

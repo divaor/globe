@@ -10,7 +10,7 @@ import { categoricalLayer, numericLayer, type CategoryInfo } from '../choropleth
 import { LC } from '../context';
 import type { App } from '../../app/app';
 import type { Shell } from '../../ui/shell';
-import type { CategoryId, I18nText, InfoRow, LayerDef, LayerInstance, RenderCtx } from '../types';
+import type { CategoryId, I18nText, InfoRow, LayerDef, LayerHit, LayerInstance, RenderCtx } from '../types';
 
 interface Field {
   label_en: string; label_es: string; group: string; type: 'number' | 'category' | 'list' | 'boolean' | 'text';
@@ -22,6 +22,7 @@ interface Mineral { en: string; es: string; emoji: string; unit: string; unit_es
 
 let DS: Dataset = { fields: {}, data: {} };
 let MINERALS: Record<string, Mineral> = {};
+let APP: App | null = null;
 
 const GROUP_CAT: Record<string, CategoryId> = {
   people: 'people', economy: 'economy', culture: 'culture', geography: 'political', politics: 'political',
@@ -34,7 +35,25 @@ const values = (key: string) => () => Object.fromEntries(Object.entries(DS.data)
 
 function fieldLayer(key: string, f: Field): LayerDef | null {
   const l = fieldLayerDef(key, f);
-  return l ? { ...l, compareKey: key } : null;
+  return l ? { ...l, compareKey: key, ...(key === 'currency' ? currencySearch(l, f) : {}) } : null;
+}
+
+/** Currencies in the search box, by name, code or what people call them (dollar, quid, RMB): their countries lit up. */
+function currencySearch(l: LayerDef, f: Field): Partial<LayerDef> {
+  const cats = f.categories ?? {}, users = new Map<string, string[]>();
+  for (const [id, d] of Object.entries(DS.data)) for (const k of (d.currency as string[] | undefined) ?? []) { let u = users.get(k); if (!u) users.set(k, (u = [])); u.push(id); }
+  return {
+    searchLoad: async () => {},
+    search: (match, inst) => [...users].flatMap(([k, ids]): LayerHit[] => {
+      const n = cats[k];
+      if (!n) return [];
+      const own = Math.max(match(n.en), match(n.es), match(tx(n)), match(k)), also = match.also?.('money', k), s = Math.max(own, also?.score ?? 0);
+      if (s < 60) return [];
+      const first = ids.find((id) => (DS.data[id].currency as string[])[0] === k) ?? ids[0], label = tx(n);
+      return [{ label, icon: '💱', sub: `${k} · ${ids.length > 3 ? L('{0, plural, one {# country} other {# countries}}', '{0, plural, one {# país} other {# países}}', ids.length) : ids.map((id) => { const m = LC.data.meta[id]; return m ? nm(m.n, m.es) : id; }).join(', ')}`,
+        lon: 0, lat: 0, ids, item: { color: l.countryColor?.(first, inst, undefined as never) ?? '#fab005', label, ids }, score: s + Math.min(10, 2 * Math.log2(1 + ids.length)), also: also && also.score > own ? also.name : undefined }];
+    }).sort((x, y) => y.score - x.score).slice(0, 4),
+  };
 }
 
 function fieldLayerDef(key: string, f: Field): LayerDef | null {
@@ -162,6 +181,16 @@ function pickerLayer(o: PickerSpec): LayerDef {
   });
   return {
     ...base,
+    // Each can be found by the search box, also by its short names (EU, OTAN): the map then shows its countries.
+    searchLoad: async () => {}, searchShort: true,
+    search: (match) => keys.flatMap((k): LayerHit[] => {
+      const n = cats[k], own = Math.max(match(n.en), match(n.es), match(tx(n))), also = match.also?.('org', k);
+      const s = Math.max(own, match(k), also?.score ?? 0);
+      if (s < 45) return [];
+      const ids = Object.keys(DS.data).filter((id) => has(DS.data[id], k));
+      return [{ label: tx(n), icon: o.icon, sub: L('{0, plural, one {# country} other {# countries}} on the map', '{0, plural, one {# país} other {# países}} en el mapa', ids.length), lon: 0, lat: 0, ids, item: { color: o.colors[0], label: tx(n), ids }, score: s + 8, also: also && also.score > own ? also.name : undefined,
+        prepare: () => { APP?.setOption(o.id, 'vs', ''); APP?.setOption(o.id, 'pick', k); } }];
+    }).sort((x, y) => y.score - x.score).slice(0, 5),
     valueLabel: undefined, // membership is yes/no: the colour already says it
     info(id) {
       const iso = LC.data.meta[id]?.iso;
@@ -431,6 +460,7 @@ function cardRows(id: string): InfoRow[] {
 }
 
 export default async function register(app: App, shell: Shell) {
+  APP = app;
   try {
     [DS, MINERALS] = await Promise.all([
       loadJSON<Dataset>('attributes/countries.json'),

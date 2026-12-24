@@ -6,9 +6,17 @@
 
 import { parsePlace } from '../tools/coords';
 
-/** Lower case, without accents. */
-export const fold = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
-const SPLIT = /[\s,.;:/\-–—'’()"&]+/;
+/** What scores a name, with other names a thing goes by where the search box gives them (search/aliases.ts). */
+export interface NameMatch {
+  (name: string | null | undefined): number;
+  /** Another name of a language, a currency or an organisation (by code) that matches what was typed. */
+  also?(kind: 'lang' | 'money' | 'org', target: string): { score: number; name: string } | undefined;
+}
+
+const PLAIN: Record<string, string> = { ł: 'l', ø: 'o', đ: 'd', ð: 'd', ı: 'i', ß: 'ss', æ: 'ae', œ: 'oe', þ: 'th', '’': "'", '‘': "'", '`': "'", '´': "'", ʼ: "'", ʻ: '' };
+/** Lower case, without accents, with plain letters and apostrophes ("Łódź" is "lodz", "Côte d’Ivoire" "cote d'ivoire"). */
+export const fold = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[łøđðıßæœþ’‘`´ʼʻ]/g, (c) => PLAIN[c]);
+const SPLIT = /[\s,.;:/\-–—'()"&]+/;
 
 const cache = new Map<string, { n: string; w: string[] }>();
 function prep(name: string) {

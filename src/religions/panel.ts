@@ -61,7 +61,7 @@ export class Religions {
       const s0 = Math.max(...[L('Religions through history', 'Religiones en la historia'), L('Religions', 'Religiones'), L('Sacred books', 'Libros sagrados')].map(score));
       if (s0 > 0) out.push({ kind: 'place' as const, lon, lat, label: L('Religions through history', 'Religiones en la historia'), sub: L('The world by religion at any date, and a page about each', 'El mundo por religión en cualquier fecha, y una página sobre cada una'), icon: '🛐', score: s0 + 8, tag: `🛐 ${L('Religions', 'Religiones')}`, pick: () => void this.open() });
       for (const p of PAGES) {
-        const s = score(tx(p.name));
+        const s = Math.max(score(p.name.en), score(p.name.es), score(tx(p.name)));
         if (s > 0) out.push({ kind: 'place' as const, lon, lat, label: tx(p.name), sub: L('How it began, its books, people and branches', 'Cómo empezó, sus libros, personas y ramas'), icon: p.icon, score: s + 6, tag: `🛐 ${L('Religions', 'Religiones')}`, pick: () => void this.open(p.id) });
       }
       return out;
