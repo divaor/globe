@@ -908,8 +908,8 @@ A backup made as Atlas Globe still opens.
   filter needs to be on for. The names are in `src/search/aliases.ts`, the places in `public/data/search/places.json`
   (`scripts/data/search/`).
   It also finds the filters themselves (v0.90.0), by name or by what people call them ("richest countries", "northern
-  lights", "DST"): choosing one turns it on. It finds the stories, 53 famous subjects told inside them (the French
-  Revolution, the Berlin Wall, the Moon landing) and almost 6,000 battles, works, events and people: choosing one opens
+  lights", "DST"): choosing one turns it on. It finds the stories, 65 famous subjects told inside them (the French
+  Revolution, the Berlin Wall, the Moon landing) and over 6,200 battles, works, events and people: choosing one opens
   the story at that step. And 307 countries, empires and civilisations that no longer exist (the Soviet Union, the Ottoman
   Empire, New Spain): choosing one opens Borders through time at a map that has it, outlined, with its years, its capital
   and the countries that are there today; the few on none of the maps show today's regions in their place. An empty box
@@ -1045,9 +1045,13 @@ A backup made as Atlas Globe still opens.
   the geological time scale.
   Researched stories play step by step on the map, with territory, routes, markers and a card with a Wikipedia
   picture for every person, work, place, dish or building:
-  - Wars and conquests: 26 conflicts, from Alexander and Rome to the World Wars, with battles and aftermath.
-  - Eras and ideas: 11 stories, from classical Athens and the Islamic Golden Age to the Renaissance, the
-    Enlightenment, the Industrial Revolution, modern art, rights and freedom, the Space Age and computing.
+  - Wars and conquests: 35 conflicts, from Alexander and Rome to the World Wars, with battles and aftermath. v0.91.0
+    added nine: the Scramble for Africa, the Boxer Rebellion, the Cuban Missile Crisis, the Six-Day War, the Iran-Iraq
+    War, the Falklands War, the September 11 attacks, and the wars in Afghanistan and Iraq. Contested places keep both
+    names, each side's position is given as its own, and counts of the dead are ranges with their sources.
+  - Eras and ideas: 14 stories, from classical Athens and the Islamic Golden Age to the Renaissance, the
+    Enlightenment, the Industrial Revolution, modern art, rights and freedom, the Space Age and computing; and, since
+    v0.91.0, Magna Carta, the Arab Spring, and how the spies of Iga and Kōka became the ninja of legend.
   - Food through time: 10 stories (the dawn of farming, maize, wheat, rice, the potato, the Columbian Exchange,
     spices, sugar, coffee, tea and chocolate) and 248 dishes of the world, with where and when they were born.
   - Great structures: about 220 structures from Göbekli Tepe to the Burj Khalifa (why, how and by whom), the
@@ -1098,11 +1102,12 @@ A backup made as Atlas Globe still opens.
     the first philosophers of Greece, India and China, Confucius, the Dao and the kami, Christianity, Islam,
     Sikhism, and the African faiths carried to the Americas; and a time tour of the world's faiths from Göbekli
     Tepe to today, with today's numbers of believers from the Pew Research Center (2020).
-  - Writing and languages: 9 stories, 139 steps and 357 items. The separate inventions of writing in
+  - Writing and languages: 11 stories, 167 steps and 447 items. The separate inventions of writing in
     Mesopotamia, Egypt, China and Mesoamerica, the alphabet's journey from Egyptian pictures to Unicode, the
     characters of East Asia, scripts made by one person (Hangul, Cherokee, N'Ko…), the code breakers and the
     scripts still unread, the world's language families, the Indo-European languages, the Bantu expansion, and
-    Spanish from Latin to the world. 161 cards show a sample in its own script (cuneiform, hieroglyphs,
+    Spanish from Latin to the world; and, since v0.91.0, Esperanto and other invented languages, and the sign
+    languages of the world. 173 cards show a sample in its own script (cuneiform, hieroglyphs,
     Phoenician, Brahmi, Mongolian in columns…), drawn with small font files that are fetched only for the
     letters on screen.
   - Plagues and cures: 11 stories, 177 steps and 498 items. How epidemics spread and how people learned to
