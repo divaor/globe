@@ -36,6 +36,8 @@ const site = pompeii('then', 120, C.ring.map(([x, y]) => [x, -y]));
 /** The ground at a plan point (x east, y north). */
 const ground = (x, y) => site.height(x, -y);
 const M = new Meshes(), clear = [], plants = [], solid = [], decks = [];
+/** Where the nets hang to dry, for those who mend them (src/city3d/work.ts). */
+const nets = [];
 const { block, tiles, lift, walls, gable, amphorae, sacks, timber } = kit(M, solid);
 
 // ================================================================== ships
@@ -299,6 +301,7 @@ court([-496, -447], 0.1, 32, 26, 12, 8, { h: above(-496, -447, 10), name: 'villa
     clear.push([cx, -cy, Math.hypot(L, W) / 2 + 2]);
   }
   // Boats drawn up on the sand, below it and by the end of the Marina road and the temple; nets on their poles.
+  const r1 = (v) => Math.round(v * 10) / 10;
   const beach = (name, x0, y0, x1, y1, n) => {
     M.group(name, (x0 + x1) / 2, (y0 + y1) / 2, SEA.then);
     for (let k = 0; k < n; k++) {
@@ -309,6 +312,7 @@ court([-496, -447], 0.1, 32, 26, 12, 8, { h: above(-496, -447, 10), name: 'villa
       boat(x, y, 0.35 + 0.5 * (hash(x, y) - 0.5) + (hash(y, x) < 0.3 ? Math.PI : 0), 7 + 2.2 * hash(k, x), ground(x, y) - SEA.then - 0.14);
       if (k % 2 === 0) continue;
       const g = ground(x + 11, y + 6) - SEA.then, nx = x + 11, e = [60, 2, LIKE, 0];
+      nets.push([r1(nx), r1(y + 6.2)]);
       for (const s of [0, 3.2, 6.4]) beam(M, 'wood', 'then', [nx, y + 3 + s, g - 0.4], [nx, y + 3 + s, g + 1.7], 0.07, 0.07, e);
       for (const s of [0, 3.2]) quad(M, 'cloth', 'then', [[nx, y + 3 + s, g + 1.6], [nx, y + 6.2 + s, g + 1.6], [nx + 0.3, y + 6 + s, g + 0.35], [nx + 0.3, y + 3.2 + s, g + 0.35]], [1, 0, 0], [[0, 0], [3.2, 0], [3.2, 1.2], [0, 1.2]], [60, 2, LIKE, 2]);
     }
@@ -325,7 +329,7 @@ const r1 = (v) => Math.round(v * 10) / 10;
 writeFileSync(`${OUT}/port.bin`, gz);
 writeFileSync(`${OUT}/port.json`, JSON.stringify({
   about: 'Outside the walls of Pompeii in AD 79: the harbour, the shore and the river; made by scripts/data/city3d/pompeii/build-port.mjs. The coast, lagoon, dunes and river: traced from Aiello and others, Land 2024, 13(8), 1198, figure 8a (CC BY 4.0), laid on the town wall of OpenStreetMap.',
-  from, places: PLACES(site, [...SHIPS, COMING]), kinds: KINDS, labels: LABELS(ground), spots: SPOTS(), clear: clear.map((c) => c.map(r1)), plants, solid, decks, meshes: index, light: buf.byteLength, bin: 'port.bin',
+  from, places: PLACES(site, [...SHIPS, COMING]), kinds: KINDS, labels: LABELS(ground), spots: SPOTS(), clear: clear.map((c) => c.map(r1)), plants, solid, decks, ships: SHIPS.map((s) => s.map((v) => Math.round(v * 1000) / 1000)), nets, meshes: index, light: buf.byteLength, bin: 'port.bin',
 }) + '\n');
 const by = {};
 for (const m of index) by[m.mat] = (by[m.mat] ?? 0) + m.ni / 3;

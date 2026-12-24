@@ -7,6 +7,7 @@ import { renderGroup, uniform } from 'three/tsl';
 import type { WebGPURenderer } from 'three/webgpu';
 import { KINDS, grow, isShrub, leafPicture, type Plant } from './grow';
 import { SHEET, SMALL, WHOLE, cardMaterial, plantMaterial, studioMaterial } from './leaves';
+import type { DateId } from './seasons';
 import type { Time, TownLight } from './townlight';
 
 /** How far away a plant is drawn grown (m; whole in the first WHOLE of it, then simplified): trees, shrubs; and how far
@@ -84,11 +85,11 @@ export class Plants {
   private readonly picked = new THREE.Vector3(NaN, 0, 0);
 
   /** Grown a kind at a time, with a pause for a frame in between: a phone would stand still for half a second. */
-  static async load(file: ArrayBuffer, ...rest: Rest): Promise<Plants> {
+  static async load(file: ArrayBuffer, date: DateId, ...rest: Rest): Promise<Plants> {
     const all: Plant[][] = [];
     for (const detail of ['near', 'mid', 'picture'] as const) {
       const row: Plant[] = [];
-      for (const k of KINDS) { row.push(grow(k, detail)); await new Promise((r) => setTimeout(r)); }
+      for (const k of KINDS) { row.push(grow(k, detail, date)); await new Promise((r) => setTimeout(r)); }
       all.push(row);
     }
     return new Plants(all, file, ...rest);
@@ -199,5 +200,6 @@ export class Plants {
   dispose() {
     for (const rt of this.studio) rt.dispose();
     this.leaves.dispose();
+    for (const m of this.objects) { m.geometry.dispose(); (m.material as THREE.Material).dispose(); }
   }
 }

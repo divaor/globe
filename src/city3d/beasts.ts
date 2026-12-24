@@ -11,7 +11,7 @@ import type { Scans } from './scans';
 import type { TownLight } from './townlight';
 import type { BeastCard } from './beast-cards';
 
-export type Kind = 'ass' | 'mule' | 'hound' | 'mastiff' | 'cart' | 'mill';
+export type Kind = 'ass' | 'mule' | 'hound' | 'mastiff' | 'cart' | 'mill' | 'ox' | 'ewe';
 /** What a beast wears or a cart carries (scripts/data/city3d/beasts.py). */
 export const GEAR = { none: 0, mill: 1, yoke: 2, pack: 3, baskets: 4, jars: 5, sacks: 6, collar: 7, timber: 8, pole: 9 } as const;
 export type Gear = keyof typeof GEAR;
@@ -29,10 +29,10 @@ const REACH = { full: [9, 30, 260], light: [5, 18, 170] };
 /** How many of one kind there is room for in each version. */
 const ROOM = [6, 16, 48], SHADOWS = 9;
 /** Round what a beast or a cart takes up, to see whether it is in view (m, from the ground point it stands on). */
-const SIZE: Record<Kind, [number, number]> = { ass: [0.7, 1.3], mule: [0.8, 1.4], hound: [0.4, 0.8], mastiff: [0.4, 0.9], cart: [0.9, 2.8], mill: [1.1, 1.5] };
+const SIZE: Record<Kind, [number, number]> = { ass: [0.7, 1.3], mule: [0.8, 1.4], hound: [0.4, 0.8], mastiff: [0.4, 0.9], cart: [0.9, 2.8], mill: [1.1, 1.5], ox: [0.8, 1.4], ewe: [0.4, 0.8] };
 
 /** Rounds that fill each one, for a tap: how high, how large, how far ahead of its middle. */
-const HIT: Record<Kind, [number, number, number[]]> = { ass: [0.85, 0.42, [-0.4, 0, 0.4, 0.85]], mule: [1.0, 0.46, [-0.45, 0, 0.45, 0.95]], hound: [0.35, 0.26, [-0.15, 0.15, 0.35]], mastiff: [0.42, 0.32, [-0.18, 0.18, 0.4]], cart: [0.85, 0.6, [-0.7, 0, 0.7]], mill: [1.1, 0.6, [0]] };
+const HIT: Record<Kind, [number, number, number[]]> = { ass: [0.85, 0.42, [-0.4, 0, 0.4, 0.85]], mule: [1.0, 0.46, [-0.45, 0, 0.45, 0.95]], hound: [0.35, 0.26, [-0.15, 0.15, 0.35]], mastiff: [0.42, 0.32, [-0.18, 0.18, 0.4]], cart: [0.85, 0.6, [-0.7, 0, 0.7]], mill: [1.1, 0.6, [0]], ox: [0.95, 0.5, [-0.45, 0, 0.45, 0.95]], ewe: [0.42, 0.28, [-0.15, 0.12, 0.38]] };
 
 const rowOf = (c: Clip, at: number) => START[c] + (at - Math.floor(at)) * CLIPS[c].rows;
 

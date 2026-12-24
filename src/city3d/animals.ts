@@ -5,7 +5,7 @@
 // behind it stop too; people on foot wait for it to pass (crowd.ts).
 import * as THREE from 'three';
 import { MeshStandardNodeMaterial } from 'three/webgpu';
-import { LEADER, MULES, Road, along, dogAt, dogWay, dogs, milling, type Dog, type Load, type Trip } from './beast-day';
+import { LEADER, MULES, Road, along, countryTrips, dogAt, dogWay, dogs, milling, type Dog, type Load, type Trip } from './beast-day';
 import { ROUND } from './beast-gait';
 import { Beasts, GEAR, type Beast, type Gear } from './beasts';
 import type { Day } from './day';
@@ -14,6 +14,7 @@ import { lightUp } from './materials';
 import { PEOPLE, THEN, loadBin, type City3DView } from './viewer';
 import { Lane, feet, pick, rng, turnTo } from './walkers';
 import { wearThen } from './wear';
+import { upRoad } from './work';
 
 /** How many carts and pack animals are shown at once, on the full and the light tier. */
 const ROOM = { full: [10, 18], light: [6, 10] };
@@ -83,6 +84,15 @@ function life(view: City3DView, folk: Folk, A: Animals, day: Day): (dt: number) 
   const pack = (): Rig => ({ trip: null, all: [beasts.add('ass'), beasts.add('mule')], who: someone('leader', ['porter', 'worker', 'worker', 'old']), rides: false, late: 0 });
   const carts = Array.from({ length: ROOM.full[0] }, cart), packs = Array.from({ length: ROOM.full[1] }, pack), rigs = [...carts, ...packs];
   for (const g of rigs) for (const b of g.all) b.on = false;
+  // On the town's streets, and on the road that leads out past the tombs, whose height is the land's or that of its paving.
+  const trips = [...road.trips, ...(view.def.outside && view.town ? countryTrips(upRoad()) : [])], heights = new Map<number, number>();
+  const lie = (t: Trip, x: number, z: number) => {
+    if (!t.hilly) return 0;
+    const k = (Math.round(x / 0.8) + 4096) * 8192 + Math.round(z / 0.8) + 4096;
+    let y = heights.get(k);
+    if (y === undefined) { const land = view.landAt(x, z); y = view.info.outside ? view.groundAt(x, z, 'then', land + 1.2) ?? land : land; if (view.info.outside) heights.set(k, y); }
+    return y;
+  };
   const ropes = new Ropes(view), hand = new THREE.Vector3(), bit = new THREE.Vector3();
   /** A rope from a beast's halter to somebody's hand. */
   const lead = (m: Beast, w: Who, near: number) => {
@@ -124,20 +134,20 @@ function life(view: City3DView, folk: Folk, A: Animals, day: Day): (dt: number) 
       t.way.at(s, p); t.way.at(s + 2.36, q);
       const dx = q.x - p.x, dz = q.z - p.z, L = Math.hypot(dx, dz) || 1, ux = dx / L, uz = dz / L;
       // (At the very ends of its way the cart follows straight behind.)
-      c.x = q.x - ux * 2.36; c.z = q.z - uz * 2.36; c.y = 0.015; c.yaw = Math.atan2(ux, uz); c.at = s / beasts.stride(c, 'roll'); c.here = here; c.on = true;
+      c.x = q.x - ux * 2.36; c.z = q.z - uz * 2.36; c.y = 0.015 + lie(t, c.x, c.z); c.yaw = Math.atan2(ux, uz); c.at = s / beasts.stride(c, 'roll'); c.here = here; c.on = true;
       t.way.at(s + MULES, p);
       const hx = (p.dx + ux) / 2, hz = (p.dz + uz) / 2;
       for (const [m, side, off] of [[a, -1, 0], [b, 1, 0.41]] as const) {
-        m.x = c.x + ux * MULES - uz * 0.46 * side; m.z = c.z + uz * MULES + ux * 0.46 * side; m.y = 0.015; m.yaw = Math.atan2(hx, hz); m.here = here; m.on = true;
+        m.x = c.x + ux * MULES - uz * 0.46 * side; m.z = c.z + uz * MULES + ux * 0.46 * side; m.y = 0.015 + lie(t, m.x, m.z); m.yaw = Math.atan2(hx, hz); m.here = here; m.on = true;
         beasts.doing(m, going ? 'walk' : 'stand');
         if (going) m.at = s / beasts.stride(m, 'walk') + off;
         beasts.pass(m, dt);
       }
-      if (g.rides) { w.x = c.x + ux * 0.92 + uz * 0.12; w.z = c.z + uz * 0.92 - ux * 0.12; w.y = 0.715; w.yaw = c.yaw; folk.doing(w, 'drive'); folk.go(w, dt, 0); } else {
+      if (g.rides) { w.x = c.x + ux * 0.92 + uz * 0.12; w.z = c.z + uz * 0.92 - ux * 0.12; w.y = c.y + 0.7; w.yaw = c.yaw; folk.doing(w, 'drive'); folk.go(w, dt, 0); } else {
         // At the left-hand mule's head, a hand on its bridle.
         w.x = c.x + ux * 2.85 + uz * 1.12; w.z = c.z + uz * 2.85 - ux * 1.12;
         w.yaw = Math.atan2(hx, hz); folk.doing(w, going ? 'walk' : 'stand'); folk.go(w, dt, v);
-        const y = ground.at(w, 0.02, hx, hz); w.y = Math.abs(y - w.y) > 1 || dt === 0 ? y : w.y + (y - w.y) * Math.min(1, dt * 7);
+        const y = t.hilly ? lie(t, w.x, w.z) : ground.at(w, 0.02, hx, hz); w.y = Math.abs(y - w.y) > 1 || dt === 0 ? y : w.y + (y - w.y) * Math.min(1, dt * 7);
       }
       w.here = here;
       if (!g.rides) lead(a, w, -1);
@@ -145,7 +155,7 @@ function life(view: City3DView, folk: Folk, A: Animals, day: Day): (dt: number) 
     } else {
       const m = g.all[0].on ? g.all[0] : g.all[1];
       t.way.at(s, p); t.way.at(s + 0.5, q);
-      m.x = p.x; m.z = p.z; m.y = 0.02; m.yaw = Math.atan2(p.dx + q.dx, p.dz + q.dz); m.here = here;
+      m.x = p.x; m.z = p.z; m.y = 0.02 + lie(t, p.x, p.z); m.yaw = Math.atan2(p.dx + q.dx, p.dz + q.dz); m.here = here;
       beasts.doing(m, going ? 'walk' : 'stand');
       if (going) m.at = s / beasts.stride(m, 'walk') + t.seed;
       beasts.pass(m, dt);
@@ -153,7 +163,7 @@ function life(view: City3DView, folk: Folk, A: Animals, day: Day): (dt: number) 
       w.x = q.x; w.z = q.z; w.yaw = Math.atan2(q.dx, q.dz); w.here = here;
       if (going) folk.doing(w, 'walk'); else { folk.doing(w, 'stand'); }
       folk.go(w, dt, v);
-      const y = ground.at(w, 0.02, q.dx, q.dz); w.y = Math.abs(y - w.y) > 1 || dt === 0 ? y : w.y + (y - w.y) * Math.min(1, dt * 7);
+      const y = t.hilly ? lie(t, w.x, w.z) : ground.at(w, 0.02, q.dx, q.dz); w.y = Math.abs(y - w.y) > 1 || dt === 0 ? y : w.y + (y - w.y) * Math.min(1, dt * 7);
       lead(m, w, 1);
       boxes.push({ x: p.x, z: p.z, dx: p.dx, dz: p.dz, v, ahead: 1.8, behind: 0.8, half: 0.5, late: g.late > 0 });
     }
@@ -241,7 +251,7 @@ function life(view: City3DView, folk: Folk, A: Animals, day: Day): (dt: number) 
     const R = f.dist ? Math.max(120, Math.min(300, f.dist * 0.7)) : light ? 130 : 200;
     ground.frame();
     const you = ground.you();
-    if (now || Math.abs(hour - checked) > 0.002) { checked = hour; active = road.trips.filter((t) => t.from <= hour + 0.003 && t.till + 0.05 > hour); }
+    if (now || Math.abs(hour - checked) > 0.002) { checked = hour; active = trips.filter((t) => t.from <= hour + 0.003 && t.till + 0.05 > hour); }
     if (now) { seen = view.hourSet; for (const g of rigs) g.late = 0; }
     // Who is near enough: the nearest first, for as many as there is room.
     const near: { t: Trip; d: number }[] = [];

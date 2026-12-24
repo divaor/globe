@@ -21,7 +21,9 @@ import { fastRays, warmRays } from './rays';
 import { Plants } from './plants';
 import { Crops } from './crops';
 import { loadFrieze } from './frieze';
-import { cardOf } from './fields';
+import { cardOf, type Crop } from './fields';
+import type { Port } from './work';
+import { DATES, USUAL, dayHour, townHour, type DateId } from './seasons';
 import { fieldsMap, scenery, type Land } from './scenery';
 import { Clouds } from './clouds';
 import { TownLight, VertexLight, type Time } from './townlight';
@@ -93,6 +95,8 @@ type Outside = Pick<Town, 'places' | 'kinds' | 'spots' | 'meshes' | 'bin'> & {
   solid: XY[][]; solidNow?: XY[][]; decks: XY[][];
   /** Its own roads, and the maps for walkers of the ground round it (scripts/data/city3d/walk.mjs). */
   streets?: { lines: XY[][] }[]; walks?: string[];
+  /** The ships at the quay and where nets hang, for those who work there (work.ts). */
+  ships?: [number, number, number, number][]; nets?: XY[];
 };
 export type Epoch = 'then' | 'now' | 'compare';
 export type View = 'fly' | 'walk';
@@ -108,6 +112,8 @@ const LANDMARK_KINDS = new Set(['forum', 'temple', 'basilica', 'theatre', 'amphi
 const GROUND_MATS = new Set(['paving', 'basalt', 'sidewalk', 'stone', 'floor', 'ruinfloor', 'garden', 'marble', 'kerb', 'meadow', 'sand', 'slabs', 'mosaic']);
 export const t5 = (t: T5 | undefined) => (t ? t[lang() as Lang5] ?? t.en : '');
 const EYE = 1.6;
+/** When the ruins close to visitors on a date. */
+export const closesAt = (date: DateId) => (date === 'october' || date === 'january' ? 17 : 19);
 /** How far away the small things are still drawn (m), Look 4: a pot a metre high is some two pixels there. */
 const SEEN_TO: Record<string, number> = { amphora: 380, counter: 380, oven: 380, mill: 380, jar: 260, notice: 260, basket: 220, produce: 220, bronze: 220, cloth: 320 };
 /** What stands out before the shops only while they are open. */
@@ -177,7 +183,7 @@ export async function loadBin(url: string): Promise<ArrayBuffer> {
 export class City3DView {
   /** For tests (scripts/smoke): what the view is showing. */
   readonly info = {
-    state: 'loading' as 'loading' | 'ready' | 'error', error: '', epoch: 'then' as Epoch, view: 'fly' as View, sure: false, hour: 10.5,
+    state: 'loading' as 'loading' | 'ready' | 'error', error: '', epoch: 'then' as Epoch, view: 'fly' as View, sure: false, hour: 10.5, /** the day of the farming year, and the one whose plants stand there */ date: USUAL as DateId, grown: '' as '' | DateId,
     meshes: 0, triangles: 0, fps: 0, frames: 0, card: null as string | null, labels: 0, people: 0, animals: 0, /** whom the camera follows: one of the lives, or a role */ following: '', split: 0.5, bytes: 0, loadMs: 0,
     /** What draws it (Look 1): three's renderer on 'webgpu' or on 'webgl2'. */
     renderer: '' as '' | 'webgpu' | 'webgl2',
@@ -239,7 +245,10 @@ export class City3DView {
   private timeEl!: HTMLInputElement;
   /** The town's light worked out ahead of time: the sky's on every point, the Sun's bounced light. */
   townLight: TownLight | null = null;
-  readonly sun: SunDay;
+  sun: SunDay;
+  /** The Sun of the day the town's people, shops and lamps are worked out for (cities.ts); the other dates' shares of daylight
+   * are the same, shorter or longer (seasons.ts). */
+  readonly usual: SunDay;
   private meshes: THREE.Mesh[] = [];
   private ground: THREE.Mesh[] = [];
   private labels: { el: HTMLElement; at: THREE.Vector3; far: number; epoch?: 'then' | 'now' }[] = [];
@@ -250,6 +259,8 @@ export class City3DView {
   /** The people whose day can be followed (lives.ts), once they are here; and the choices of time and of Fly or Walk. */
   private followEl: HTMLSelectElement;
   private epochSeg: HTMLElement;
+  /** The day of the farming year. */
+  private dateEl: HTMLSelectElement;
   private soundEl: HTMLButtonElement;
   private viewSeg: HTMLElement;
   /** A flight to a place chosen in the Go to list: from, to, start time (ms), length (s). */
@@ -283,7 +294,7 @@ export class City3DView {
   readonly folk: Partial<Record<Time, Folk>> = {};
 
   constructor(private app: App, readonly def: City3DDef, private onClosed: () => void) {
-    this.sun = new SunDay(def.lat, def.lon, ...def.day);
+    this.sun = this.usual = new SunDay(def.lat, def.lon, ...def.day);
     this.info.hour = Math.round((this.sun.rise + 3.5) * 4) / 4;
     this.canvas = h('canvas', { class: 'c3d-canvas' });
     this.status = h('div', { class: 'c3d-status' }, L('Loading the town…', 'Cargando la ciudad…'));
@@ -327,8 +338,11 @@ export class City3DView {
     this.outEl = h('button', { type: 'button', class: 'c3d-out', hidden: true }, icon(DoorOpen, 16), L('Back to the street', 'Volver a la calle')) as HTMLButtonElement;
     this.outEl.addEventListener('click', () => this.walkOut());
     const time = h('input', { type: 'range', class: 'c3d-slider', min: String(FIRST_HOUR), max: String(LAST_HOUR), step: '0.05', value: String(this.info.hour), 'aria-label': L('Time of day', 'Hora del día') }) as HTMLInputElement;
-    time.addEventListener('input', () => { this.info.hour = Number(time.value); this.placeSun(); this.following?.land(); });
+    time.addEventListener('input', () => { this.info.hour = Number(time.value); this.toFields = 0; this.placeSun(); this.following?.land(); });
     this.timeEl = time;
+    this.dateEl = h('select', { class: 'c3d-goto c3d-date', hidden: true, 'aria-label': L('Day of the year', 'Día del año') }, ...DATES.map((d) => h('option', { value: d.id }, this.dateName(d.id)))) as HTMLSelectElement;
+    this.dateEl.value = this.info.date;
+    this.dateEl.addEventListener('change', () => this.setDate(this.dateEl.value as DateId));
     const sure = toggle(false, (v) => { this.info.sure = v; setSure(v); this.legendEl.hidden = !v; }, L('How sure are we?', '¿Qué tan seguros estamos?'));
     this.el = h('div', { class: 'c3d', role: 'dialog', 'aria-label': L('{0} in 3D', '{0} en 3D', def.name()) }, this.canvas, this.labelsEl, this.splitEl,
       h('div', { class: 'c3d-head glass' },
@@ -339,7 +353,7 @@ export class City3DView {
       h('div', { class: 'c3d-foot glass' },
         // The time on its own line: its text changes length (no Roman hour after sunset), and beside the slider that
         // made the slider wider and narrower under the finger, so the time jumped back and forth near the end.
-        h('label', { class: 'c3d-time' }, h('span', { class: 'c3d-row' }, this.sunIconEl, this.clockEl), this.doingEl, time),
+        h('div', { class: 'c3d-time' }, h('div', { class: 'c3d-row' }, this.sunIconEl, this.clockEl, this.dateEl), this.doingEl, time),
         h('div', { class: 'c3d-row c3d-row2' }, sure), this.legendEl, this.status, this.hintEl));
     if (fpsShown()) this.el.append((this.fpsEl = h('div', { class: 'c3d-fps', 'aria-hidden': 'true' })));
     document.documentElement.classList.add('t3d-open', 'c3d-open');
@@ -381,6 +395,7 @@ export class City3DView {
     const ro = new ResizeObserver(() => this.resize());
     ro.observe(this.el);
     this.cleanup.push(() => ro.disconnect());
+    this.cleanup.push(() => { this.plants?.dispose(); });
 
     let plan: Plan, buf: ArrayBuffer, town: Town | null, tbuf: ArrayBuffer | null, townLight: TownLight, outside: Outside[];
     const noTown = (e: unknown) => this.fail(L('The town could not be loaded; check the connection and try again.', 'No se pudo cargar la ciudad; revisa la conexión y vuelve a intentarlo.'), String(e));
@@ -403,8 +418,10 @@ export class City3DView {
     if (town) for (const o of outside) {
       town.places.push(...o.places); town.labels.push(...o.labels.map((l) => (l.both ? l : { ...l, epoch: 'then' as const }))); town.spots.push(...o.spots);
       Object.assign(town.kinds, o.kinds);
+      if (o.ships) this.port = { ships: o.ships, nets: o.nets };
     }
     this.townLight = townLight;
+    this.dateEl.hidden = !townLight.info.dates;
     this.plan = plan;
     this.town = town;
     this.info.bytes = buf.byteLength + (tbuf?.byteLength ?? 0);
@@ -517,7 +534,7 @@ export class City3DView {
   private thinned = new THREE.Vector3(NaN, 0, 0);
   private goodsOut = true;
   private thin() {
-    const p = this.camera.position, out = this.info.hour > 6.8 && this.info.hour < 16.7;
+    const p = this.camera.position, hour = this.clock, out = hour > 6.8 && hour < 16.7;
     if (Math.hypot(p.x - this.thinned.x, p.y - this.thinned.y, p.z - this.thinned.z) < 8 && out === this.goodsOut) return;
     this.thinned.copy(p); this.goodsOut = out;
     for (const m of this.meshes) {
@@ -533,30 +550,74 @@ export class City3DView {
   private async plant() {
     const land = this.land!;
     for (const time of ['then', 'now'] as const) void fieldsMap(dataUrl(`${this.folder}land-${time}.jpg`)).then((t) => { if (this.closed) t.dispose(); else land[time].fields(t); }).catch(() => { /* the plain's own colours */ });
-    try {
-      const file = await loadBin(dataUrl(`${this.folder}plants.bin`));
-      if (this.closed || !this.renderer || !this.townLight) return;
-      const plants = await Plants.load(file, this.renderer, this.townLight, { then: land.then.at, now: land.now.at }, { then: THEN, now: NOW }, innerWidth < 900);
-      if (this.closed) { plants.dispose(); return; }
-      this.scene.add(...plants.objects);
-      this.plants = plants;
-      // The simple trees make room: neither drawn nor tapped any more.
-      for (const m of this.meshes) if (m.userData.mat === 'tree') m.layers.disableAll();
-      this.placeShadow(true);
-    } catch { return; /* the simple trees stay */ }
-    try {
-      const file = await loadBin(dataUrl(`${this.folder}crops.bin`));
-      if (this.closed || !this.townLight) return;
-      const crops = await Crops.load(file, this.plants, this.townLight, land.then.at, this.scans, { then: THEN, now: NOW });
-      if (this.closed) return;
-      land.then.rows(crops.map);
-      this.scene.add(...crops.objects);
-      this.crops = crops;
-      this.plants.again();
-      this.placeShadow(true);
-    } catch { /* the fields stay flat colours */ }
+    await this.grow();
   }
 
+  /** The files of what grows, and the making of it: one date after the other, if the date is changed meanwhile. */
+  private seeds: { plants?: ArrayBuffer; crops?: ArrayBuffer } = {};
+  private growing: Promise<void> = Promise.resolve();
+  private grow() { return (this.growing = this.growing.then(() => this.growAll())); }
+  /** Everything that grows, as it is on the date: made beside what stands there, then put in its place. */
+  private async growAll() {
+    const { date } = this.info, land = this.land!, stale = () => this.closed || this.info.date !== date, first = !this.plants;
+    if (this.closed || this.info.grown === date || !this.renderer || !this.townLight) return;
+    let plants: Plants;
+    const stand = () => {
+      const was = this.plants;
+      this.scene.add(...plants.objects);
+      this.plants = plants;
+      if (was) { this.scene.remove(...was.objects); was.dispose(); }
+    };
+    try {
+      this.seeds.plants ??= await loadBin(dataUrl(`${this.folder}plants.bin`));
+      if (stale()) return;
+      plants = await Plants.load(this.seeds.plants, date, this.renderer, this.townLight, { then: land.then.at, now: land.now.at }, { then: THEN, now: NOW }, innerWidth < 900);
+      if (stale()) { plants.dispose(); return; }
+      if (first) {
+        stand();
+        // The simple trees make room: neither drawn nor tapped any more.
+        for (const m of this.meshes) if (m.userData.mat === 'tree') m.layers.disableAll();
+        this.placeShadow(true);
+      }
+    } catch { return; /* the simple trees stay */ }
+    let crops: Crops | null = null;
+    try {
+      this.seeds.crops ??= await loadBin(dataUrl(`${this.folder}crops.bin`));
+      crops = await Crops.load(this.seeds.crops, date, plants, this.townLight, land.then.at, this.scans, { then: THEN, now: NOW });
+    } catch { /* the fields stay flat colours */ }
+    if (stale()) { crops?.dispose(); if (!first && !this.closed) plants.dispose(); return; }
+    if (!first) stand();
+    if (this.crops) { this.scene.remove(...this.crops.objects); this.crops.dispose(); }
+    this.crops = crops;
+    if (crops) { land.then.rows(crops.map); this.scene.add(...crops.objects); }
+    for (const l of [land.then, land.now]) l.season(date);
+    this.info.grown = date;
+    this.plants!.again();
+    this.placeShadow(true);
+  }
+
+  /** To another day of the farming year: its Sun and its light at once, and what grows a moment later. */
+  setDate(id: DateId) {
+    const d = DATES.find((x) => x.id === id);
+    if (!d || id === this.info.date) return;
+    this.info.date = this.dateEl.value = id;
+    this.sun = id === USUAL ? this.usual : new SunDay(this.def.lat, this.def.lon, this.def.day[0], d.month, d.day);
+    this.night?.day(this.sun);
+    if (this.townLight) this.townLight.date = id;
+    this.toFields = 2;
+    this.hideCard();
+    this.placeSun();
+    this.following?.land();
+    void this.grow();
+  }
+  private dateName(id: DateId) {
+    return id === 'january' ? L('15 January', '15 de enero') : id === 'april' ? L('15 April', '15 de abril') : id === 'july' ? L('5 July', '5 de julio') : id === 'september' ? L('25 September', '25 de septiembre') : L('15 October', '15 de octubre');
+  }
+
+  /** What the people outside the walls need to know of the place (country.ts): the ships, the land's height, what grows where. */
+  port: Port = {};
+  landAt(x: number, z: number) { return this.land!.then.at(x, z); }
+  cropAt(x: number, z: number): Crop { return this.crops?.at(x, z) ?? 'none'; }
   /** What stands outside the walls, once it is there. */
   private readonly outskirts: Outside[] = [];
   /** The harbour and the ships, the villas and the tombs: after the town. */
@@ -684,9 +745,9 @@ export class City3DView {
       if (town) {
         if (night) town.sun.value.set(...LAMP).multiplyScalar(town.lampTimes * Math.max(0, Math.min(1, (-1.9 - alt) / 3)));
         else town.sun.value.copy(this.light.sunHaze.value);
-        town.hour(this.info.hour, night);
+        town.hour(night ? this.clock : this.info.hour, night);
       }
-      this.night?.hour(this.info.hour, alt, dir);
+      this.night?.hour(this.info.hour, alt, dir, this.clock);
       this.expose();
     }
     this.placeShadow(true);
@@ -700,13 +761,30 @@ export class City3DView {
       : this.info.hour < this.sun.rise ? L('{0} · before sunrise', '{0} · antes de la salida del sol', clock) : L('{0} · after sunset', '{0} · después de la puesta del sol', clock);
     this.sunIconEl.textContent = rh ? '☀️' : this.info.hour > this.sun.rise - 1 && this.info.hour < this.sun.set + 1 ? '🌅' : '🌙';
     this.doingEl.textContent = this.doing();
-    this.clockEl.title = this.def.dayName();
+    this.clockEl.title = L('{0}, {1}', '{0}, {1}', this.dateName(this.info.date), this.def.then());
+  }
+  /** Whether the line below the clock tells of the fields: outside the walls, and for a minute or two after the date is changed. */
+  private toFields = 0;
+  private inFields = false;
+  /** What is being done in the fields on this date. */
+  private farming() {
+    const { hour, date } = this.info;
+    if (hour < this.sun.rise || hour > this.sun.set) return L('In the fields: nobody, it is dark', 'En los campos: nadie, es de noche');
+    switch (date) {
+      case 'january': return L('In the fields: vines are pruned, and the last olives picked', 'En los campos: se podan las vides y se recogen las últimas aceitunas');
+      case 'april': return L('In the fields: vines in new leaf, apples in flower, the first ploughing', 'En los campos: brotan las vides, florecen los manzanos y empieza a ararse');
+      case 'july': return L('In the fields: the wheat is being cut', 'En los campos: se siega el trigo');
+      case 'september': return L('In the fields: the grape harvest', 'En los campos: la vendimia');
+      default: return L('In the fields: the last grapes are in, and the oxen plough', 'En los campos: se recoge la última uva y los bueyes aran');
+    }
   }
 
   /** What the town is doing at this hour, in a few words (day.ts has the reasons). */
   private doing() {
     const h = this.info.hour, { rise, set } = this.sun, R = (roman: number) => rise + ((set - rise) * roman) / 12;
-    // Today the ruins are a site to visit: 9 to 17 from 15 October, the day the Sun is worked out for, to 15 March.
+    // Today the ruins are a site to visit: 9 to 17 from 15 October to 15 March, 9 to 19 the rest of the year.
+    if (this.info.epoch === 'now' && closesAt(this.info.date) === 19) return h >= 9 && h < 19 ? L('The site is open to visitors, from 9:00 to 19:00', 'El sitio está abierto a las visitas, de 9:00 a 19:00') : L('The site is closed: nobody about', 'El sitio está cerrado: no hay nadie');
+    if (this.info.epoch !== 'now' && (this.inFields || this.toFields > 0)) return this.farming();
     if (this.info.epoch === 'now') return h >= 9 && h < 17 ? L('The site is open to visitors, from 9:00 to 17:00', 'El sitio está abierto a las visitas, de 9:00 a 17:00') : L('The site is closed: nobody about', 'El sitio está cerrado: no hay nadie');
     if (h < rise - 1) return L('Night: only the bakers are at work', 'Noche: solo trabajan los panaderos');
     if (h < R(0.4)) return L('First light: warm bread, and the first shutters come down', 'Primera luz: pan caliente y las primeras tiendas que abren');
@@ -1235,6 +1313,10 @@ export class City3DView {
   get onFoot() { return this.walk.pos; }
   /** The one followed is somewhere else all at once: the eye is used to the light there. */
   moved() { this.landed = true; }
+  /** The clock is turned to an hour of the town's people (`clock`). */
+  setClock(hour: number) { this.setHour(this.hourOf(hour)); }
+  /** Their hour, by the clock on this date. */
+  hourOf(hour: number) { return dayHour(hour, this.sun, this.usual); }
   /** The clock is turned to an hour. */
   setHour(hour: number) {
     this.info.hour = Math.max(FIRST_HOUR, Math.min(LAST_HOUR, hour));
@@ -1530,7 +1612,7 @@ export class City3DView {
     }
     // The open fields (Phase 4, step 2): what stood there in AD 79.
     const field = !place && !inside && mat === 'land' ? cardOf(this.crops?.at(p[0], -p[1]) ?? 'none') : '';
-    if (field) { const f = town.kinds[field]; this.renderCard({ name: t5(f?.name), sub: [], text: t5(f?.text), today: t5(f?.today), note: t5(town.fieldNote) }, epoch); return; }
+    if (field) { const f = town.kinds[`${field}-${this.info.grown}`] ?? town.kinds[field]; this.renderCard({ name: t5(f?.name), sub: [], text: t5(f?.text), today: t5(f?.today), note: t5(town.fieldNote) }, epoch); return; }
     if (matKind) { kind = matKind; place = null; }
     else if (place) kind = place.kind;
     else if (STREET_MATS.has(mat)) {
@@ -1723,13 +1805,16 @@ export class City3DView {
   /** How often the hour has been set by hand: whoever follows the clock then has to jump. */
   hourSet = 0;
   /** The hour of the day, to the second. */
-  get clock() { return this.info.hour + this.passed / 3600; }
+  get hourNow() { return this.info.hour + this.passed / 3600; }
+  /** The same as AD 79's people have it, whose day goes by the daylight: as it would be on the usual day (seasons.ts). */
+  get clock() { return townHour(this.hourNow, this.sun, this.usual); }
   private tick(dt: number) {
     if (this.posed || this.info.hour >= LAST_HOUR) return;
     this.passed += dt;
     if (this.passed < 60) return;
     this.passed -= 60;
     this.info.hour = Math.min(LAST_HOUR, this.info.hour + 1 / 60);
+    if (this.toFields) this.toFields--;
     this.timeEl.value = String(this.info.hour);
     this.showClock();
   }
@@ -1753,6 +1838,8 @@ export class City3DView {
       this.stepWalk(dt);
       if (!this.following) this.offerOut(now);
       warmRays(this.meshes, this.walk.pos.x, this.walk.pos.z, 60, 2);
+      // (The line below the clock, as one goes out at a gate or comes in.)
+      if (this.info.frames % 40 === 0 && this.outside(this.walk.pos.x, this.walk.pos.z) !== this.inFields) { this.inFields = !this.inFields; this.toFields = 0; this.showClock(); }
     } else if (this.flight && this.controls) {
       const f = this.flight, t = Math.min(1, (now - f.at) / (f.dur * 1000)), e = t * t * (3 - 2 * t);
       this.camera.position.lerpVectors(f.p0, f.p1, e);
@@ -1858,7 +1945,6 @@ export class City3DView {
     this.light?.dispose();
     this.townLight?.dispose();
     this.clouds?.dispose();
-    this.plants?.dispose();
     this.shutters?.dispose();
     this.night?.dispose();
     this.shade?.dispose();

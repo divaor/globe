@@ -39,7 +39,7 @@ export class Night {
   private readonly lamps: [number, number, number, number, number][];
   private asked = false;
 
-  constructor(private readonly light: PhotoLight, private readonly clouds: Clouds, private readonly sun: SunDay, private readonly town: TownLight, private readonly scene: THREE.Scene, layer: number) {
+  constructor(private readonly light: PhotoLight, private readonly clouds: Clouds, private sun: SunDay, private readonly town: TownLight, private readonly scene: THREE.Scene, layer: number) {
     this.lamps = town.lamps;
     this.moon = this.makeMoon();
     this.flames = this.makeFlames(layer);
@@ -143,11 +143,14 @@ export class Night {
     return mesh;
   }
 
-  /** A new hour: the sky turned to it, the lamps that burn then lit. `alt`: the Sun's height (degrees). */
-  hour(hour: number, alt: number, sunDir: THREE.Vector3) {
+  /** Another day of the year has other stars at dusk, and its own Moon. */
+  day(sun: SunDay) { this.sun = sun; }
+  /** A new hour: the sky turned to it, the lamps that burn then lit. `alt`: the Sun's height (degrees); `town`: the same hour as
+   * the town's people count it, who light the lamps by the daylight (seasons.ts). */
+  hour(hour: number, alt: number, sunDir: THREE.Vector3, town = hour) {
     this.dark.value = Math.max(0, Math.min(1, (-alt - 3) / 9));
     this.sunAt.value.copy(sunDir);
-    if (alt < -1 && !this.asked) { this.asked = true; void this.makeStars().then(() => this.hour(hour, alt, sunDir)).catch(() => { this.asked = false; }); }
+    if (alt < -1 && !this.asked) { this.asked = true; void this.makeStars().then(() => this.hour(hour, alt, sunDir, town)).catch(() => { this.asked = false; }); }
     if (this.stars) this.stars.visible = alt < -3;
     const lit = alt < 0.5;
     if (alt < 4) {
@@ -168,7 +171,7 @@ export class Night {
     this.moon.visible = alt < 4 && this.moonAt.value.y > -0.01;
     const g = this.flames.geometry as THREE.InstancedBufferGeometry, f = g.getAttribute('fAt') as THREE.InstancedBufferAttribute;
     let n = 0;
-    if (lit) this.lamps.forEach(([x, z, y, from, till], i) => { if (hour >= from && hour < till) f.setXYZW(n++, x + 0.1 * Math.cos(i * 2.4), y, z - 0.1 * Math.sin(i * 2.4), (i * 0.618) % 1); });
+    if (lit) this.lamps.forEach(([x, z, y, from, till], i) => { if (town >= from && town < till) f.setXYZW(n++, x + 0.1 * Math.cos(i * 2.4), y, z - 0.1 * Math.sin(i * 2.4), (i * 0.618) % 1); });
     g.instanceCount = n; this.flames.visible = n > 0;
     f.needsUpdate = true;
   }

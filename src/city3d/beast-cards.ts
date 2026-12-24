@@ -1,7 +1,7 @@
 // What a tap on an animal or a cart of AD 79 tells (Phase 3, step 3, docs/pompeii-3d-plan.md, where the sources are).
 import { L } from '../app/i18n';
 
-export type BeastCard = 'cart' | 'tavern' | 'pack' | 'mill' | 'dog' | 'guard';
+export type BeastCard = 'cart' | 'tavern' | 'pack' | 'mill' | 'dog' | 'guard' | 'ox' | 'sheep';
 
 export function beastCard(of: BeastCard): { name: string; text: string; today: string; note: string } {
   switch (of) {
@@ -33,6 +33,18 @@ export function beastCard(of: BeastCard): { name: string; text: string; today: s
       name: L('A dog', 'Un perro'),
       text: L('Dogs were part of the town. The House of the Tragic Poet has one in mosaic at its entrance, with the words CAVE CANEM, “beware of the dog”.', 'Los perros eran parte de la ciudad. La Casa del Poeta Trágico tiene uno en mosaico a la entrada, con las palabras CAVE CANEM, «cuidado con el perro».'),
       today: L('Strays lived among the ruins until a few years ago; the last of them, Argo, died in January 2024.', 'Hasta hace pocos años vivían perros callejeros entre las ruinas; el último, Argo, murió en enero de 2024.'),
+      note: '',
+    };
+    case 'ox': return {
+      name: L('Oxen', 'Bueyes'),
+      text: L('They worked in pairs that knew each other, under one yoke. Columella has Campania’s as mostly small and white, and good for the work and the soil there.', 'Trabajaban en parejas que se conocían, bajo un mismo yugo. Según Columela, los de Campania eran casi todos pequeños y blancos, y buenos para el trabajo y la tierra de allí.'),
+      today: L('Large grey-white oxen are still bred in Italy, but few of them plough.', 'En Italia todavía se crían grandes bueyes de color blanco grisáceo, pero pocos aran.'),
+      note: L('The plough is an ard, which scores the ground and does not turn it over. Its shape follows Roman pictures and models.', 'El arado es de tipo simple: abre la tierra sin voltearla. Su forma sigue imágenes y modelos romanos.'),
+    };
+    case 'sheep': return {
+      name: L('Sheep', 'Ovejas'),
+      text: L('Small ones, white, brown and black. Wool was often woven in its own colours, undyed.', 'Pequeñas, blancas, pardas y negras. La lana se tejía a menudo en sus propios colores, sin teñir.'),
+      today: L('In the great earthquake before the eruption a flock of 600 sheep died in the country round Pompeii, writes Seneca.', 'En el gran terremoto anterior a la erupción murió un rebaño de 600 ovejas en la comarca de Pompeya, escribe Séneca.'),
       note: '',
     };
     case 'guard': return {

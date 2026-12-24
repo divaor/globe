@@ -6,7 +6,9 @@ import type { Status } from './lives';
 
 /** What someone's day is about; what their card says (folk-cards.ts). */
 export type Role = 'keeper' | 'baker' | 'bread' | 'worker' | 'carrier' | 'caller' | 'townsman' | 'old' | 'water' | 'woman' | 'matron' | 'drinker' | 'teacher' | 'pupil' | 'errand' | 'player'
-  | 'names' | 'friend' | 'dealer' | 'doorman' | 'miller' | 'leader' | 'driver' | 'life';
+  | 'names' | 'friend' | 'dealer' | 'doorman' | 'miller' | 'leader' | 'driver' | 'life' | WorkRole;
+/** Those at work outside the walls (work.ts; Phase 4, step 4). */
+export type WorkRole = 'docker' | 'clerk' | 'sailor' | 'boatman' | 'netmender' | 'traveller' | 'mourner' | 'pruner' | 'digger' | 'weeder' | 'reaper' | 'binder' | 'vintager' | 'grapes' | 'treader' | 'plucker' | 'olives' | 'ploughman' | 'shepherd' | 'gardener' | 'steward' | 'farmhand';
 
 /** Of a hundred: how many are enslaved, and how many were once. */
 const SHARES: Record<Role, [number, number]> = {
@@ -15,6 +17,9 @@ const SHARES: Record<Role, [number, number]> = {
   caller: [0, 25], townsman: [6, 38], matron: [0, 22],
   old: [18, 36], water: [65, 10], woman: [38, 20], drinker: [30, 28], teacher: [35, 40], pupil: [0, 0], errand: [55, 2], player: [28, 0],
   names: [100, 0], friend: [0, 40], dealer: [10, 45], doorman: [100, 0], miller: [100, 0], leader: [60, 15], driver: [50, 20], life: [0, 0],
+  // On the farms: gangs of the enslaved, and poor free people hired by the day for the harvests (Varro, On Agriculture 1.17).
+  docker: [40, 25], clerk: [50, 30], sailor: [25, 20], boatman: [20, 25], netmender: [5, 10], traveller: [25, 25], mourner: [15, 45],
+  pruner: [75, 8], digger: [85, 5], weeder: [70, 5], reaper: [40, 8], binder: [40, 8], vintager: [45, 8], grapes: [60, 8], treader: [70, 8], plucker: [60, 8], olives: [60, 8], ploughman: [80, 6], shepherd: [85, 5], gardener: [50, 15], steward: [85, 10], farmhand: [85, 5],
 };
 
 export function statusOf(role: Role, id: number): Status {

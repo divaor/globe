@@ -14,8 +14,9 @@ const C = Math.cos(TURN), S = Math.sin(TURN);
 export const across = (x: number, z: number): [number, number] => [x * C + z * S, -x * S + z * C];
 export const back = (u: number, v: number): [number, number] => [u * C - v * S, u * S + v * C];
 
-/** What the map of the crops says of a square: its number here. */
-export const CROPS = ['none', 'vines', 'stubble', 'ploughed', 'pasture', 'olives', 'orchard', 'cabbage', 'onions', 'salad'] as const;
+/** What the map of the crops says of a square: its number here. (The last two are never in the file, which is October's: the
+ * standing grain and the resting land of the other dates, seasons.ts.) */
+export const CROPS = ['none', 'vines', 'stubble', 'ploughed', 'pasture', 'olives', 'orchard', 'cabbage', 'onions', 'salad', 'wheat', 'fallow'] as const;
 export type Crop = (typeof CROPS)[number];
 export const cropCode = (c: Crop) => CROPS.indexOf(c);
 /** Which card a crop has (scripts/data/city3d/pompeii/plots.mjs). */
