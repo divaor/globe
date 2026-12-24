@@ -2314,3 +2314,18 @@ button.rel-row { cursor: pointer; }
 .c3d-dots i { width: 7px; height: 7px; border-radius: 50%; background: currentColor; opacity: .3; }
 .c3d-dots i.on { opacity: 1; background: var(--accent); }
 .c3d-out:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
+/* A guided tour of the 3D city (Phase 5): its panel like the one above, and the lists above as wide as what they show, not as
+   their longest choice, where the browser can do that (three of them share a phone's width). */
+.c3d-tour .c3d-row { gap: 2px; }
+.c3d-tour .c3d-dots { gap: 5px; }
+.c3d-next { padding: 0 14px; gap: 2px; }
+.c3d-next:has(svg) { padding-right: 8px; }
+.c3d-goto { field-sizing: content; }
+/* On a phone a tour leaves the picture what room there is: the lists are back when it ends. The names of Compare's two sides
+   stand below the bar's second row, and its long title without the badge. */
+@media (max-width: 640px) {
+  .c3d-touring .c3d-bar .c3d-goto, .c3d-touring .c3d-bar .c3d-out { display: none; }
+  .c3d-side { top: calc(172px + var(--safe-t)); }
+  .c3d-touring .c3d-side { top: calc(122px + var(--safe-t)); }
+  .c3d-split:not([hidden]) ~ .c3d-head .c3d-pre { display: none; }
+}

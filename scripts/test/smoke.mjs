@@ -11169,6 +11169,30 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   });
   check(!year.hidden && year.dates.length === 5 && year.dates[4] === '15 October' && year.grown === 'july' && year.higher > 28 && year.higher < 35 && Math.abs(year.clock - 9.9) < 0.15 && /wheat/.test(year.says) && /sun-then-july-0?9/.test(year.light) && year.field && year.harbour >= 5 && year.card === 'A docker' && year.back === 'october',
     `another date: its Sun, its crops, and the dockers at the harbour (${JSON.stringify(year)})`);
+  // The guided tours (Phase 5): from the air to the first street, each stop with its story; the last one stands among today's ruins, tells
+  // the eruption and counts for the badges; then the town is one's own again.
+  const tour = await F(async () => {
+    const v = window.atlas.city3d.view, nap = (ms) => new Promise((r) => setTimeout(r, ms)), next = () => document.querySelector('.c3d-next').click(), out = {};
+    for (let k = 0; k < 200 && v.tourEl.hidden; k++) await nap(100);
+    const at = async () => { for (let k = 0; k < 300 && v.info.moving; k++) await nap(100); return [document.querySelector('.c3d-tour h3').textContent, v.info.view, v.info.epoch, v.info.hour]; };
+    out.names = [...v.tourEl.options].slice(1).map((o) => o.textContent);
+    v.tourEl.value = 'town'; v.tourEl.dispatchEvent(new Event('change'));
+    out.first = await at();
+    next();
+    out.second = await at();
+    out.near = Math.round(Math.hypot(v.camera.position.x - 10, v.camera.position.z - 12.5));
+    let counted = ''; const was = v.toured; v.toured = (t) => { counted = t; was?.(t); };
+    v.touring.to(8);
+    out.last = await at();
+    out.told = /cloud shaped like a pine tree/.test(document.querySelector('.c3d-tour p').textContent);
+    out.counted = counted;
+    next();
+    out.over = !v.touring && !document.querySelector('.c3d-tour') && !v.info.tour;
+    v.setEpoch('then'); v.setView('fly');
+    return out;
+  });
+  check(tour.names.length === 3 && tour.first[1] === 'fly' && /Crossing the street/.test(tour.second[0]) && tour.second[1] === 'walk' && tour.near < 2 && tour.last[2] === 'now' && tour.told && tour.counted === 'town' && tour.over,
+    `a guided tour, from the air to what happened (${JSON.stringify(tour)})`);
   await F(() => window.atlas.shell.back());
   await wait(500);
   const closed = await F(() => ({ open: window.atlas.city3d.isOpen, el: !!document.querySelector('.c3d'), cls: document.documentElement.classList.contains('c3d-open') }));

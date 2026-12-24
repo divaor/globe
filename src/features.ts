@@ -81,6 +81,8 @@ export async function startFeatures(app: App, shell: Shell, shared: URLSearchPar
   const terrain3d = new Terrain3D(app, shell, terrain);
   // Cities of the past in 3D (v0.82.0): Pompeii's crossroads in AD 79 and today; three.js loads only when opened.
   const city3d = new Cities3D(app, shell);
+  learn.cityTours = () => city3d.tours();
+  city3d.toured = (name) => learn.toured(name);
   const space = new Space(app, shell, time);
   const orrery = new Orrery(app, shell, space);
   const sky = new Sky(app, shell, space);

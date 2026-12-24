@@ -4,7 +4,8 @@
 // projects' settings (ids, permissions, the privacy manifest, the version from package.json).
 import path from 'node:path';
 import fs from 'node:fs';
-import { fileURLToPath } from 'node:url';
+import os from 'node:os';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const { rolldown } = await import('rolldown');
@@ -52,6 +53,24 @@ check(U.hashOf('https://divaor.github.io/globe/#war=ww2&step=3') === '#war=ww2&s
 check(U.safeName('My trip: Lima/Cusco?.md') === 'My trip- Lima-Cusco-.md' && U.safeName('..') === 'atlas', `file names the phone accepts (${U.safeName('My trip: Lima/Cusco?.md')})`);
 const a = U.tileFile('https://tiles.example/10/512/300.jpg'), b = U.tileFile('https://tiles.example/10/512/301.jpg');
 check(/^tiles\/[0-9a-f]{16}\.bin$/.test(a) && a !== b && a === U.tileFile('https://tiles.example/10/512/300.jpg'), `saved tiles: one stable file each (${a})`);
+
+// ---- What the apps leave to the website (scripts/app/lean.mjs): the same files by both rules, and taken out of a copy only.
+{
+  const L = await import(pathToFileURL(path.join(ROOT, 'scripts/app/lean.mjs')).href);
+  const data = path.join(ROOT, 'public/data'), all = L.files(data, 'city3d/'), out = all.filter((f) => L.LEFT_OUT.test(f));
+  const light = JSON.parse(fs.readFileSync(path.join(data, 'city3d/pompeii/light.json'), 'utf8')), due = Object.values(light.dates).reduce((n, d) => n + d.hours.length, 0) * 2;
+  const mb = out.reduce((n, f) => n + fs.statSync(path.join(data, f)).size, 0) / 1e6;
+  check(out.length === due && due > 0 && all.every((f) => L.LEFT_OUT.test(f) === U.onSite(f)) && !U.onSite('city3d/pompeii/sun-then-10.jpg'),
+    `left to the website: Pompeii's light on its four other dates, by the same rule on both sides (${out.length} files, ${mb.toFixed(1)} MB)`);
+  check(U.siteUrl(out[0], `https://localhost/data/${out[0]}?v=1.2.3&d=abc`) === `https://divaor.github.io/globe/data/${out[0]}?v=1.2.3&d=abc`, 'and read from there by the same address and mark');
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'lean-')), dir = path.join(tmp, 'data/city3d/pompeii');
+  fs.mkdirSync(dir, { recursive: true });
+  for (const f of ['sun-then-10.jpg', 'sun-then-july-0900.jpg', 'sun-now-april-1050.jpg', 'city.json']) fs.writeFileSync(path.join(dir, f), 'x');
+  const { n } = L.lean(tmp), left = fs.readdirSync(dir).sort().join(' ');
+  fs.rmSync(tmp, { recursive: true });
+  check(n === 2 && left === 'city.json sun-then-10.jpg', `a copy without them keeps the rest (${left})`);
+  check(JSON.parse(fs.readFileSync(path.join(ROOT, 'package.json'), 'utf8')).scripts['capacitor:copy:after'] === 'node scripts/app/lean.mjs', 'Capacitor takes them out whenever it copies the website into an app');
+}
 
 // ---- The native projects
 const pkg = JSON.parse(fs.readFileSync(path.join(ROOT, 'package.json'), 'utf8'));

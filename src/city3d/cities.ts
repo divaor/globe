@@ -4,6 +4,7 @@ import { L } from '../app/i18n';
 import type { App } from '../app/app';
 import type { Shell } from '../ui/shell';
 import { POMPEII_LIVES, type LifePlan } from './lives';
+import { POMPEII_TOURS, type TourPlan } from './tour-stops';
 import type { City3DView } from './viewer';
 
 export interface City3DDef {
@@ -37,6 +38,8 @@ export interface City3DDef {
   tavern?: { at: [number, number]; to: [number, number] };
   /** People whose day can be followed (lives.ts). */
   lives?: LifePlan[];
+  /** The guided tours (tour-stops.ts). */
+  tours?: TourPlan[];
   /** The day the Sun is worked out for: year (AD), month, day of the proleptic Gregorian calendar. */
   day: [number, number, number];
   /** The year of the reconstruction, in words ("AD 79"). */
@@ -73,6 +76,7 @@ export const CITIES_3D: City3DDef[] = [{
   // By the tavern on Via di Mercurio whose painting shows wine being brought by cart, the mules resting unyoked.
   tavern: { at: [-371.9, 175.8], to: [-374.1, 180.3] },
   lives: POMPEII_LIVES,
+  tours: POMPEII_TOURS,
   stands: {
     crossroads: { at: [2.5, -6], look: [-6, 15] }, // up Via Stabiana, to Vesuvius
     ow395802069: { at: [-268, -82], look: [-303, 0] }, // the forum, before the Temple of Jupiter
@@ -92,6 +96,10 @@ export const CITIES_3D: City3DDef[] = [{
   },
 }];
 
+/** The tours' names (their stories are in tour-texts.ts, which comes with the 3D view). */
+export const tourName = (id: string) => id === 'town' ? L('A walk through the town', 'Un paseo por la ciudad')
+  : id === 'table' ? L('Water, bread and wine', 'Agua, pan y vino') : L('Out of the Herculaneum Gate', 'Por la puerta de Herculano');
+
 export const city3dOf = (id: string) => CITIES_3D.find((c) => c.id === id) ?? null;
 
 /** The 3D view as tests and the rest of the app see it. */
@@ -110,8 +118,12 @@ export class Cities3D {
   }
   get isOpen() { return !!this.view; }
   get info() { return this.view?.info ?? null; }
-  /** Opens a city's 3D view; false when there is none for it. */
-  async open(id: string): Promise<boolean> {
+  /** Told of a tour followed to its last stop, by the name it is counted under. */
+  toured: ((name: string) => void) | null = null;
+  /** The guided tours in the 3D cities, for the app's list of tours. */
+  tours() { return CITIES_3D.flatMap((c) => (c.tours ?? []).map((t) => ({ city: L('{0} in 3D', '{0} en 3D', c.name()), id: t.id, icon: t.icon, name: tourName(t.id), stops: t.stops.length, open: () => void this.open(c.id, t.id) }))); }
+  /** Opens a city's 3D view, and starts one of its tours if asked to; false when there is none for it. */
+  async open(id: string, tour = ''): Promise<boolean> {
     const def = city3dOf(id);
     if (!def) return false;
     this.close();
@@ -125,6 +137,8 @@ export class Cities3D {
     }
     if (this.view) return true;
     this.view = new m.City3DView(this.app, def, () => { this.view = null; });
+    this.view.toured = (t) => this.toured?.(`${id} 3D: ${t}`);
+    if (tour) this.view.startTour(tour);
     return true;
   }
   close() { this.view?.close(); this.view = null; }

@@ -24,8 +24,8 @@ the app before Phase 3.
 | Look 3. Light and air | Sky light and bounced light, clouds, haze, sunbeams, an eye that adapts indoors | On the website (PR #138); 60 fps on Diego's phone | After v0.87.0, no version yet |
 | Look 4. Trees and the far town | The grown trees near and far, the fields and Vesuvius, small things left out from the air | On the website (PR #139); 55 to 60 fps on Diego's phone, 24 to 44 in the forum | After v0.87.0, no version yet |
 | 3. People and their day | Better-looking people (now MakeHuman's CC0 bodies) with daily plans, animals, carts, sound, follow a person | In four steps, all on the website: the people (PR #140), their day (PR #142), the animals and carts (PR #143), following someone and the sound (PR #146) | After v0.87.0, no version yet |
-| 4. Countryside and farming | Vineyards, olive groves, gardens, farm villas, the river port, the farming year | In four steps: the shore, the river and the harbour are on the website (PR #148); the fields are built | |
-| 5. Tours and finishing | Guided tours, quizzes, How sure polished, the eruption question | Planned | |
+| 4. Countryside and farming | Vineyards, olive groves, gardens, farm villas, the river port, the farming year | In four steps, all on the website: the shore, the river and the harbour (PR #148), the fields (PR #149), the villas and tombs (PR #153), people at work and the farming year (PR #155) | After v0.87.0 |
+| 5. Tours and finishing | Guided tours, a quiz, How sure polished, smaller phone apps | In two steps: the tours and the smaller apps are built | |
 | 6. The second city | The same tools for a new city and a new style of building | Planned | |
 
 Every shipped release went out on 2026-12-08:
@@ -990,7 +990,7 @@ are drawn like bar counters; nobody else treads or sweeps; the men at the mills 
 | 1. The shore, the river and the harbour | The coast of AD 79 as geologists mapped it; the lagoon with its quay and ships; walking out of the gates | On the website (PR #148) |
 | 2. The fields | Vines on their stakes, olives, orchards, grain, kitchen gardens; the vineyards and food gardens inside the walls | On the website (PR #149) |
 | 3. Farm villas and tombs | The Villa of the Mysteries in detail, the Villa of Diomedes, the road of tombs, a farm with its press and cellar | On the website (PR #153) |
-| 4. People at work, and the farming year | Dockers, boatmen, farmhands, ploughs and flocks; five dates to choose from, October by default | Built |
+| 4. People at work, and the farming year | Dockers, boatmen, farmhands, ploughs and flocks; five dates to choose from, October by default | On the website (PR #155) |
 
 **Decided** (2026-12-22): about a kilometre round the walls is drawn in detail, and the fields stay simple beyond it; the day
 stays 15 October AD 79, and the date slider comes last, because the town's light is worked out for that one day and each new
@@ -1146,7 +1146,7 @@ entered. The other roads of tombs, before the Nuceria, Stabiae, Vesuvius and Nol
 planted again today are missing. Rooms far from a window are dark, as they were; there are no lamps in them at night. (The seam of
 daylight in the Mysteries' colonnade today was mended with step 4.)
 
-### Step 4: People at work, and the farming year (built)
+### Step 4: People at work, and the farming year (on the website since 2026-12-24)
 
 **What it brings.**
 
@@ -1216,22 +1216,67 @@ same all year; those at work can't be followed.
 2. **How far out to build:** answered: about a kilometre.
 3. **What data to use for the ancient landscape:** answered: the shore and the river (step 1), the villas and tombs (step 3).
 
-## Phase 5: Tours and finishing (planned)
+## Phase 5: Tours and finishing (in two steps)
 
-**What it covers.**
+| Step | What it brings | Status |
+|---|---|---|
+| 1. Guided tours, and smaller apps | Three tours of the town, the last stop of one telling the eruption; the phone apps without the four extra dates' light | Built |
+| 2. A quiz, and How sure are we? | Questions about Pompeii in the app's quizzes; a clearer legend, and what the evidence is for each building; a last look at the translations | Planned |
 
-- **Guided tours** of the town, using the app's tours.
-- **Quizzes** about Pompeii, using the app's quizzes.
+**Decided** (2026-12-24): the eruption is told in words, as the last stop of a tour, with no scene of it and no victims; no fade
+between AD 79 and today, because Compare already does that job; the phone apps fetch the light of the four extra dates when somebody picks
+one, and without a connection those dates open with October's light thrown back in the streets.
+
+### Step 1: Guided tours, and smaller apps (built)
+
+**What it brings.**
+
+- **Three tours,** in the list Tours beside Go to, and among the app's own guided tours, which open the town and start them:
+  A walk through the town (9 stops, from the air to the forum, the baths and the amphitheatre), Water, bread and wine (8 stops, from the
+  water tower to the harbour), and Out of the Herculaneum Gate (8 stops: the tombs, the two villas, Vesuvius, the old shore).
+- **At each stop** the town goes to its hour, and to its date or to today's ruins where the story needs that. The camera walks to the next stop if it
+  is within 75 m, and else flies there over the roofs. Then one is free to look round, walk about and tap things; Next goes on from
+  wherever that led. The text can be read aloud, as in the app's other tours, and a tour followed to its end counts for the badges.
+- **The eruption** is the last stop of the first tour: today's forum, with Vesuvius behind it, and a few sentences.
+- **Smaller phone apps:** 34 MB less, the 88 pictures of the Sun's light on the four extra dates.
+- **Mended:** the line below the clock went on saying "In the fields" after a walk outside the walls.
+
+**What it rests on.** Pliny the Younger, *Letters* 6.16 and 6.20 (the cloud like a pine, early in the afternoon); the park's pages on the pumice
+(some 18 hours, about 2.8 m) and on the morning after; the park's paper of December 2024 on the date (August can't be ruled out). Pliny the Elder
+14.70 (Pompeii's wine), Strabo 5.4.8 (the burnt rocks on Vesuvius), Tacitus, *Annals* 14.17 (the brawl). August Mau, *Pompeii: Its Life and Art*
+(the forum's upright stones, the stonecutters in the Temple of Jupiter, the writing on the basilica's walls); the park's pages on each
+building; pompeii.pictures (the bakery with 81 loaves, Naevoleia Tyche's tomb); World Archaeology (316 stepping stones); Jashemski (2,014 vines);
+Aiello and others 2024 (the shore and the harbour).
+
+**What is said to be unsure:** the month of the eruption, how many got away, whether the water tower worked in AD 79, how many bars there
+were, what the painted room shows and what the ship on the tomb means, and that the harbour has not been found.
+
+**How it is made.**
+
+- `tour-stops.ts`: where each stop is, as plain data. `tour-texts.ts`: what is told there. `tour.ts`: the panel. The viewer's `visit` and
+  `goTo` set the time and take the camera there.
+- `scripts/app/lean.mjs` takes the 88 pictures out of the copy of the website that Capacitor puts in each app (it runs by itself after every
+  copy); `src/native/sitefile.ts` reads one from the website when it is asked for and keeps it in the phone's cache; `townlight.ts` puts October's in
+  its place if that fails. The privacy page says so, because until now the apps read nothing from the website.
+- `scripts/test/pompeii-tours.mjs` (in `check:data`): one can stand at every stop and has room in front; the bar is open, the mill
+  turns and Elpis is at her fountain when one gets there; every stop has its story in both languages, short enough for a phone.
+  `native.mjs`: both sides agree on which files the apps leave out.
+
+**Measured** (headless Edge on a desktop with an RTX 4070 SUPER, WebGPU): a stop is reached in 2.5 to 11 s, at 5 to 12 ms a frame on the
+full tier and 1 to 3 ms on the light tier at a phone's size; the first time today's ruins or Compare are shown the picture stands still for 0.6 to 2 s
+before the camera sets off. The usual views are as fast as before. `npx cap copy android` left 88 files (33.8 MB) out: 240 MB of data in the
+app's copy, 272 MB on the website. The apps' way of fetching a date was tried in a browser made to look like an app, with and without a
+connection. Not yet tried on a phone, nor in a real app.
+
+**Still short:** the tours do not play by themselves; the water tower by the Vesuvius Gate is drawn as an ordinary house, so that its stop is seen from the air,
+and the Herculaneum Gate has one arch in place of three (both need a new build of the town); a tour cannot be shared as a link.
+
+### What step 2 covers
+
+- **A quiz** about Pompeii, using the app's quizzes.
 - **How sure are we? polished:** a clearer legend, and what the evidence is for each building.
 - **Translations:** already done release by release in five languages, so this is a final check.
-- **The fade between AD 79 and today**, if it is still wanted beside Compare.
 - **Downloading the city ahead** for offline use, if wanted.
-
-**Open questions.**
-
-1. **The eruption.** Whether to show it is Diego's call. If it is shown, the design keeps it restrained and never
-   shows the victims.
-2. **The fade:** is it still wanted, now that Compare's split works?
 
 ## Phase 6: The second city (planned)
 
@@ -1296,13 +1341,13 @@ same all year; those at work can't be followed.
 | 5 | Phase 3 in one release or two? | 3 |
 | 6 | A date slider for the farming year, and the default day: answered, 15 October by default, the slider as the phase's last step | 4 |
 | 7 | How far outside the walls to build, and the data for the ancient landscape: answered, about a kilometre, traced from Aiello and others 2024 | 4 |
-| 8 | Show the eruption or not (Diego's call; restrained, never the victims) | 5 |
-| 9 | Is the fade between AD 79 and today still wanted? | 5 |
+| 8 | Show the eruption or not: answered, only in words, as the last stop of a tour, with no scene of it and no victims (Phase 5, step 1) | 5 |
+| 9 | Is the fade between AD 79 and today still wanted? Answered: no, Compare does that job | 5 |
 | 10 | Which second city, and the data for it | 6 |
 | 11 | Were the permission letters sent, and was there a reply? | Data |
 | 12 | Use the CyArk scan to check heights? | Data |
 | 13 | Ship the facade detail and street life before Look 1: answered, yes, as v0.87.0 in today's renderer | Before Look 1 |
-| 14 | Should the apps carry only the light tier? Answered: no, a fast phone takes the full tier (question 21). Phones never load the 1024 px pictures, so the apps carry 8.3 MB they don't use, of about 215 MB; leaving them out is a possible saving | Look 2 |
+| 14 | Should the apps carry only the light tier? Answered: no, a fast phone takes the full tier (question 21). Phones never load the 1024 px pictures, so the apps carry 8.3 MB they don't use; leaving them out is a possible saving (Phase 5's `lean.mjs` could do it) | Look 2 |
 | 15 | May desktops stream about 40 MB more after the first view, beyond the 30 MB limit? Answered: not needed, they stream 8.3 MB | Look 2 |
 | 16 | How sure are we? in a photoreal town: is the colour view enough, or should imagined parts be marked in the normal view too? | Look 1 |
 | 17 | Download Khronos's KTX-Software (Apache 2.0) to compress the textures? Answered: no, ordinary JPEG pictures do (see Look 2) | Look 2 |
@@ -1330,6 +1375,8 @@ same all year; those at work can't be followed.
 | `scripts/data/city3d/hours.mjs`, `src/city3d/shops.ts`, `night.ts` | When each shop opens and closes; the shops' boards; the stars, the Moon and the lamps |
 | `src/city3d/beast-day.ts`, `animals.ts` | The animals and carts: their trips and their day; those near you, on their way |
 | `src/city3d/lives.ts`, `life-texts.ts`, `follow.ts` | The four people to follow: their stops, their stories, the camera and the panel |
+| `src/city3d/tour-stops.ts`, `tour-texts.ts`, `tour.ts` | The guided tours: their stops, what is told there, the panel (Phase 5) |
+| `scripts/app/lean.mjs`, `src/native/sitefile.ts` | What the phone apps leave out and read from the website when it is asked for |
 | `src/city3d/roles.ts`, `folk-cards.ts` | Who is enslaved, freed or free; what a tap on somebody tells |
 | `src/city3d/hear.ts`, `sound.ts`, `sounds.ts` | What can be heard from where one stands, how it is played, the recordings |
 | `src/city3d/beasts.ts`, `beast-look.ts`, `beast-gait.ts`, `beast-cards.ts` | How they are drawn, how they move, what a tap on one tells |

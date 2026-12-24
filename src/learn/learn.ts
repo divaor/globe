@@ -328,6 +328,10 @@ export class Learn {
   /** The add-ons' quizzes and tours (v0.58.0): each pack's group (v0.63.0). */
   extraQuizzes: (() => HTMLElement[]) | null = null;
   extraTours: (() => HTMLElement[]) | null = null;
+  /** The guided tours in the 3D cities (city3d/cities.ts), which play there. */
+  cityTours: (() => { city: string; id: string; icon: string; name: string; stops: number; open: () => void }[]) | null = null;
+  /** One of them followed to its last stop counts like any other. */
+  toured(name: string) { this.badgeToast(recordTour(name)); }
   /** Closes the quiz or tour on screen (a map game is starting). */
   async closeAll() { this.stopTour(); await this.stopQuiz(); }
   /** A quiz or a tour is on screen (the back button closes it). */
@@ -2820,6 +2824,16 @@ export class Learn {
         list.append(c);
       }
       body.append(h('h3', { class: 'sec-title' }, title), list);
+      if (group !== 'cities') continue;
+      const walks = this.cityTours?.() ?? [];
+      for (const city of new Set(walks.map((x) => x.city))) {
+        body.append(h('h3', { class: 'sec-title' }, city), h('div', { class: 'mode-list' }, ...walks.filter((x) => x.city === city).map((x) => {
+          const c = h('button', { type: 'button', class: 'mode-card', 'data-tour': `3d-${x.id}` }, h('span', { class: 'mode-icon' }, x.icon),
+            h('span', { class: 'mode-text' }, h('span', { class: 'mode-title' }, x.name), h('span', { class: 'mode-desc' }, `${x.stops} ${L('stops', 'paradas')}`)));
+          c.addEventListener('click', x.open);
+          return c;
+        })));
+      }
     }
     this.shell.openPanel('tours', L('Guided tours', 'Visitas guiadas'), packs.length ? h('div', null, mundoraFold('tours', [body], L('{0, plural, one {# tour} other {# tours}}', '{0, plural, one {# visita} other {# visitas}}', TOURS.length)), ...packs) : body);
   }
