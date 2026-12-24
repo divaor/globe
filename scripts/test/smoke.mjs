@@ -11683,6 +11683,17 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
     `"WW2": ${ww2?.label} (${ww2?.sub}); "French Revolution": step ${s2.step} of ${s2.story}, paused`);
   check(s3.mode === 'wars' && s3.story === 'ww2' && s3.title === 'Battle of Stalingrad' && Math.abs(s3.at[0] - 44.5) < 2 && Math.abs(s3.at[1] - 48.7) < 2, `"battle of stalingrad" (${st?.sub}): its story with its card, at ${s3.at.map((x) => x.toFixed(1))}`);
 
+  // The stories of v0.91.0: a crisis by its short name, one step of a war by its own name, an era and a language.
+  const nine = await tap('9/11', () => window.atlas.time.stories.wars.story?.id === 'september-11'), n1 = await state();
+  const pigs = await tap('Bay of Pigs', () => window.atlas.time.stories.wars.story?.id === 'cuban-missile-crisis'), n2 = await state();
+  const zulu = await tap('Boer War', () => window.atlas.time.stories.wars.story?.id === 'scramble-for-africa'), n3 = await state();
+  const espe = await tap('Esperanto', () => window.atlas.time.stories.writing.story?.id === 'esperanto'), n4 = await state();
+  const news = { malvinas: (await find('Malvinas war'))[0], arab: (await find('Arab Spring'))[0], carta: (await find('Magna Carta'))[0], ninja: (await find('ninjas'))[0], sign: (await find('sign language'))[0], syria: (await find('Syrian civil war'))[0] };
+  check(n1.story === 'september-11' && n1.step === 0 && n2.story === 'cuban-missile-crisis' && n2.step === 0 && /Bay of Pigs/.test(pigs?.label ?? '') && n3.story === 'scramble-for-africa' && n3.step === 9 && n4.mode === 'writing' && n4.story === 'esperanto',
+    `the new stories open from the search: ${[nine, pigs, zulu, espe].map((x) => x?.label).join(', ')}`);
+  check(/Falklands/.test(news.malvinas?.label ?? '') && /Arab Spring/.test(news.arab?.label ?? '') && /Magna Carta/.test(news.carta?.label ?? '') && /ninja/i.test(news.ninja?.label ?? '') && /sign language/i.test(news.sign?.label ?? '') && /Syrian civil war/.test(news.syria?.label ?? ''),
+    `and by the names people use: ${Object.values(news).map((x) => x?.label).join(', ')}`);
+
   // Countries that no longer exist: from a story to the old maps, then to another year, then to today's map.
   const su = await tap('USSR', cardIs, 'Soviet Union');
   await page.waitForTimeout(1800);
