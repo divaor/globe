@@ -22,7 +22,10 @@ import { mapView } from '../engine/style';
 import { regionAt, regionType, regionName } from '../engine/regions';
 import { regionView } from './search';
 import { ring } from './ring';
-import type { LayerDef, LayerHit, LayerInstance } from '../layers/types';
+import { geoArea } from 'd3-geo';
+import { spread } from '../data/spread';
+import { reducedMotion } from '../engine/motion';
+import type { LayerDef, LayerHit, LayerInstance, LayerTapUi } from '../layers/types';
 import type { App } from '../app/app';
 import type { IconNode } from 'lucide';
 import { closeZoom, zoomOpen } from './zoom';
@@ -420,8 +423,20 @@ export class Shell {
       if (!inst?.ready) return;
     }
     hit.prepare?.(inst);
+    if (hit.ids) {
+      if (hit.item) this.legend.highlightItem(inst, hit.item, true); else this.legend.clearHighlight();
+      app.select(null);
+      this.flyToCountries(hit.ids);
+      return;
+    }
     const v = app.renderer.view;
     const flat = v.current.kind === 'flat';
+    const card = (px: [number, number]): LayerTapUi => ({ card: (...a) => { app.select(null); this.card.showCustom(...a); }, project: (lon, lat) => v.project(lon, lat), x: px[0], y: px[1] });
+    if (hit.span) {
+      hit.open?.(card([innerWidth / 2, innerHeight / 2]));
+      this.frame(hit.lon, hit.lat, hit.span);
+      return;
+    }
     const zoom = v.zoom * Math.pow(2, (hit.wz ?? 9) - v.webZoom) * (flat ? 0.8 : 1);
     v.flyTo({ lon: hit.lon, lat: hit.lat, zoom: Math.min(v.maxZoom, zoom) });
     app.renderer.requestRender();
@@ -437,25 +452,46 @@ export class Shell {
     });
     if (hit.open) {
       const p = v.project(hit.lon, hit.lat) ?? [0, 0];
-      hit.open({ card: (...a: Parameters<CountryCard['showCustom']>) => { app.select(null); this.card.showCustom(...a); }, project: (lon, lat) => v.project(lon, lat), x: p[0], y: p[1] });
+      hit.open(card([p[0], p[1]]));
     }
   }
 
-  /** Flies to show a set of countries (a legend entry found by the search). */
+  /** Flies to show a set of countries (a legend entry found by the search, a currency's, an organisation's). */
   private flyToCountries(ids: string[]) {
     if (ids.length === 1) { this.app.flyToCountry(ids[0], false); return; }
     const level = this.app.data.best('50m');
-    let w = 180, s = 90, e = -180, n = -90, x = 0, y = 0, k = 0;
-    for (const id of ids) {
-      const sh = level.byId.get(id);
-      const m = this.app.data.meta[id];
-      if (!sh || !m) continue;
-      w = Math.min(w, sh.bbox[0]); s = Math.min(s, sh.bbox[1]); e = Math.max(e, sh.bbox[2]); n = Math.max(n, sh.bbox[3]);
-      x += m.lx; y += m.ly; k++;
-    }
-    if (!k) return;
-    const span = Math.max(e - w, (n - s) * 1.4);
-    this.app.flyTo(x / k, y / k, Math.max(1, Math.min(30, 140 / Math.max(2, span))));
+    const mid = spread(ids.flatMap((id) => { const s = level.byId.get(id), m = this.app.data.meta[id]; return s && m ? [{ lon: m.lx, lat: m.ly, area: geoArea(s.feature as never) }] : []; }));
+    if (mid) this.frame(mid.lon, mid.lat, mid.span);
+  }
+
+  /** Flies to show an area so many degrees wide whole, in the part of the map that the open card leaves free (on a phone). */
+  frame(lon: number, lat: number, span: number) {
+    const v = this.app.renderer.view, el = this.card.el, r = el.hidden ? null : el.getBoundingClientRect();
+    if (r && !this.app.mode && r.width > innerWidth * 0.7 && r.top > 80) this.clearOfCard(Math.round(innerHeight - r.top));
+    this.app.flyTo(lon, lat, Math.max(1, Math.min(v.maxZoom, 200, v.fitZoom(span, span, 0.9))));
+  }
+  private cardGone: MutationObserver | null = null;
+  /** The map's free area ends where the card begins, until it closes. */
+  private clearOfCard(height: number) {
+    const v = this.app.renderer.view;
+    v.insetBottom = height;
+    this.cardGone?.disconnect();
+    this.cardGone = new MutationObserver(() => {
+      if (!this.card.el.hidden) return;
+      this.cardGone?.disconnect();
+      const t0 = performance.now();
+      const back = () => {
+        // Something else (a panel, a game) has set its own since.
+        if (v.insetBottom !== height || this.app.mode) return;
+        const k = reducedMotion() ? 1 : Math.min(1, (performance.now() - t0) / 260);
+        height = Math.round(height * (1 - k * k));
+        v.insetBottom = height;
+        this.app.renderer.requestRender();
+        if (height > 0) requestAnimationFrame(back);
+      };
+      back();
+    });
+    this.cardGone.observe(this.card.el, { attributes: true, attributeFilter: ['hidden'] });
   }
 
   /** Tools (ruler, true size...) can claim taps; return true to stop the default selection. */
