@@ -133,15 +133,38 @@ const DUNES: [P2[], number, number][] = [
   [[[-55, 1410], [-46, 1541]], 1.2, 60],
   [[[461, 1756], [638, 1493], [807, 1661], [1079, 1614], [1229, 1445], [1313, 1314], [1397, 1585], [1454, 1900]], 1.8, 130],
 ];
-/** The roads whose lines are known: from the Marina Gate to the sea, from the Stabiae Gate to the river, and the road of tombs
- * to Oplontis from the Herculaneum Gate; and one that is only likely, from below the Marina Gate to the quay. How steep the
- * first two go down the hill (m a metre). */
-export const ROADS: { id: string; line: P2[]; fall?: number; sure: number }[] = [
+/** The roads whose lines are known: from the Marina Gate to the sea, from the Stabiae Gate to the river, the road of tombs from
+ * the Herculaneum Gate (as OpenStreetMap has it to the Villa of Diomedes, from there on to Oplontis only likely) and the one that
+ * leaves it for the Villa of the Mysteries and Vesuvius (Via Superior; likely beyond the villa); and one that is only likely, from
+ * below the Marina Gate to the quay. How steep some of them go down the hill (m a metre), and how far on they begin to (`level`). */
+export const ROADS: { id: string; line: P2[]; fall?: number; level?: number; sure: number }[] = [
   { id: 'marina', line: [[-424, 157], [-440, 161], [-520, 186], [-720, 253], [-1004, 347]], fall: 0.115, sure: 1 },
   { id: 'stabiae', line: [[156, 176], [160, 192], [236, 262], [284, 392], [340, 540], [438, 806]], fall: 0.072, sure: 1 },
-  { id: 'tombs', line: [[-590, -207], [-650, -240], [-740, -288], [-790, -328], [-850, -410], [-905, -520], [-950, -700], [-1010, -860], [-1130, -1000], [-1350, -1080], [-1700, -1120], [-2400, -1140], [-3000, -960]], sure: 1 },
+  { id: 'tombs', line: [[-589.4, -207.5], [-602.1, -213.3], [-619.3, -217.4], [-669.9, -238.2], [-685.5, -245.4], [-735.9, -266.6], [-780.5, -286.2], [-818.6, -302.7], [-880, -326], [-950, -350], [-1040, -376], [-1200, -455], [-1500, -640], [-1900, -790], [-2400, -900], [-3000, -960]], fall: 0.085, level: 236, sure: 1 },
+  { id: 'superior', line: [[-689, -248.5], [-716, -273], [-745, -300], [-780, -334], [-815, -371], [-845, -404], [-866.5, -431], [-880, -446.5], [-907, -482], [-932, -545], [-955, -700], [-1010, -860], [-1130, -1010], [-1350, -1200], [-1700, -1500]], sure: 1 },
   { id: 'quay', line: [[-566, 201], [-520, 278], [-420, 372], [-310, 426], [-150, 426], [-128, 468], [180, 468], [308, 456]], sure: 3 },
 ];
+/** The villas outside the walls that were dug (Phase 4, step 3): where each one's own plan begins (x east, y north) and which
+ * way it runs (radians from east): a along it, b across it to the left. As OpenStreetMap has their walls. */
+export const VILLAS = {
+  misteri: { at: [-906.71, 388.46] as P2, turn: (27.9 * Math.PI) / 180 }, diomede: { at: [-827.8, 229.4] as P2, turn: (25.8 * Math.PI) / 180 }, regina: { at: [-1418.6, 1261.2] as P2, turn: (25 * Math.PI) / 180 },
+  cicero: { at: [-620.9, 213.5] as P2, turn: (157.5 * Math.PI) / 180 },
+};
+/** A place (x east, z south) in a villa's own plan. */
+export const inVilla = (v: keyof typeof VILLAS, x: number, z: number): P2 => { const { at, turn } = VILLAS[v], c = Math.cos(turn), s = Math.sin(turn), dx = x - at[0], dy = -z - at[1]; return [dx * c + dy * s, -dx * s + dy * c]; };
+/** The ground laid level under them, one after the other: from a, from b, to a, to b in the villa's plan, how high, and over how
+ * many metres it goes back to the hill as it is. The Villas of Diomedes and of the Mysteries stand on the hill's edge, with
+ * gardens and terraces below; the farm lies in the pit it was dug out of today. (The last: the villa they call Cicero's.) */
+export const PADS: { of: keyof typeof VILLAS; box: [number, number, number, number]; h: number; soft: number; now?: { h: number; soft: number } }[] = [
+  { of: 'diomede', box: [44, -14, 82, 50], h: -0.25, soft: 12 }, { of: 'diomede', box: [-15, -5, 37, 35], h: -4.4, soft: 8 },
+  { of: 'misteri', box: [-24, -24, 1, 44], h: -4.4, soft: 12 }, { of: 'misteri', box: [-24, -24, 17, -2], h: -4.4, soft: 12 },
+  { of: 'misteri', box: [2, 1, 62, 48], h: -0.25, soft: 4.5 }, { of: 'misteri', box: [22, -10, 62, 20], h: -0.25, soft: 4.5 },
+  { of: 'regina', box: [-9, -13, 36, 32], h: -8.15, soft: 14, now: { h: -15, soft: 9 } },
+  { of: 'cicero', box: [-18, -3, 88, 44], h: -0.25, soft: 12 },
+];
+/** How far a place is from the edge of a pad: less than 0 on it. */
+const offPad = ({ of, box }: (typeof PADS)[number], x: number, z: number) => { const [a, b] = inVilla(of, x, z), u = Math.max(box[0] - a, a - box[2]), v = Math.max(box[1] - b, b - box[3]); return u > 0 && v > 0 ? Math.hypot(u, v) : Math.max(u, v); };
+
 const TRACED = {
   cliff: new Line(CLIFF), flank: new Line(FLANK), hill: ring([...CLIFF, ...FLANK, [-1500, -2600]]), lagoon: ring(round(LAGOON, true)), marshes: MARSHES.map((m) => ring(round(m, true))), sarno: new Line(round(SARNO)), inlet: new Line(round(INLET)),
   sarnoNow: new Line(round(SARNO_NOW)), dunes: DUNES.map(([l, h, w]) => ({ line: new Line(l), h, w })), roads: ROADS.map((r) => ({ ...r, line: new Line(r.line) })),
@@ -257,9 +280,13 @@ export function pompeii(epoch: Epoch, half: number, ring?: P2[]) {
         const d = w.line.dist(x, z, 26);
         if (d >= 26) continue;
         // Down the hill on a bank of its own, as steep as it is let; else as the ground lies, a little smoothed.
-        const y = w.fall ? Math.max(low, -0.3 - w.fall * Math.max(0, w.line.along(x, z) - 2)) : h;
+        const y = w.fall ? Math.max(low, -0.3 - w.fall * Math.max(0, w.line.along(x, z) - 2 - (w.level ?? 0))) : h;
         const beach = Math.min(y, sea + 0.25 + s * 0.052);
         h = mix(h, beach, smooth(4.4 + 1.7 * Math.abs(beach - h), 4.2, d));
+      }
+      if (x < -560 && z < -120) for (const p of PADS) {
+        const { h: y, soft } = (!then && p.now) || p, d = offPad(p, x, z);
+        if (d < soft) h = mix(h, y, smooth(soft, 0, d));
       }
     }
     // The Lattari mountains, from Monte Faito west along the Sorrento peninsula.
@@ -272,10 +299,11 @@ export function pompeii(epoch: Epoch, half: number, ring?: P2[]) {
   const sharp = (x: number, z: number, near: number): boolean => {
     if (Math.abs(x) > 2600 || Math.abs(z) > 2600) return false;
     if (z > -900 && (cliff.dist(x, z, near + 14) < near + 14 || (wall && wall.dist(x, z, near + 14) < near + 14))) return true;
+    if (x < -540 && z < -100 && PADS.some((p) => Math.abs(offPad(p, x, z)) < near + p.soft)) return true;
     // (Less so far from the town: the river's banks there are seen from the air alone.)
     const f = Math.abs(fresh(x, z, near + 12));
     if (f < near + (Math.hypot(x, z) < 1500 ? 9 : 2)) return true;
-    return then && z > -300 && z < 1900 && (Math.abs(shore(x, z)) < near + 9 || roads.some((r) => !!r.fall && r.line.dist(x, z, near + 12) < near + 12));
+    return then && z > -480 && z < 1900 && (Math.abs(shore(x, z)) < near + 9 || roads.some((r) => !!r.fall && r.line.dist(x, z, near + 12) < near + 12));
   };
   /** The colour of the land where the map of the fields (land.mjs) doesn't reach: sRGB, 0 to 1. */
   const colour = (x: number, z: number, y: number): [number, number, number] => {

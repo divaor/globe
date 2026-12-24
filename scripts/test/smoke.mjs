@@ -11093,7 +11093,7 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   // gate; the lagoon's card says how we know; today there is dry land.
   const country = await F(async () => {
     const v = window.atlas.city3d.view, w = v.walk, nap = (ms) => new Promise((r) => setTimeout(r, ms));
-    for (let k = 0; k < 100 && !v.info.port; k++) await nap(200);
+    for (let k = 0; k < 100 && v.info.outside < 2; k++) await nap(200);
     await nap(500);
     const at = () => [Math.round(w.pos.x), Math.round(-w.pos.z), +w.pos.y.toFixed(1)], walk = () => { for (let k = 0; k < 4000 && (w.way.length || w.goal || w.after); k++) v.stepWalk(0.05); return at(); };
     v.standAt(v.town.spots.find((s) => s.id === 'port'));
@@ -11106,12 +11106,12 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
     v.showCard([-100, -560], 'then', 'water');
     const card = v.info.card, note = document.querySelector('.c3d-card').textContent.includes('Imagined');
     v.hideCard();
-    return { port: v.info.port, quay, town, beach, card, note, lagoon: [v.land.then, v.land.now].map((l) => +(l.at(-100, 560) - l.sea).toFixed(1)) };
+    return { outside: v.info.outside, quay, town, beach, card, note, lagoon: [v.land.then, v.land.now].map((l) => +(l.at(-100, 560) - l.sea).toFixed(1)) };
   });
-  check(country.port && country.quay.join() === '-118,-480,-12.5' && country.town.slice(0, 2).join() === '3,-6' && country.beach.slice(0, 2).join() === '-905,-712' && country.card === 'The harbour' && country.note && country.lagoon[0] < -1.5 && country.lagoon[1] > 3,
+  check(country.outside === 2 && country.quay.join() === '-118,-480,-12.5' && country.town.slice(0, 2).join() === '3,-6' && country.beach.slice(0, 2).join() === '-905,-712' && country.card === 'The harbour' && country.note && country.lagoon[0] < -1.5 && country.lagoon[1] > 3,
     `the harbour, the way there and back, and the shore (${JSON.stringify(country)})`);
   // What is grown (Phase 4, step 2): vines stand round a walker sent to the vineyards; a field's card and a plot's say how we
-  // know; today's vines are only the replanted ones; and the names outside the walls are AD 79's alone.
+  // know; today's vines are only the replanted ones; and the names outside the walls of what is gone are AD 79's alone.
   const grown = await F(async () => {
     const v = window.atlas.city3d.view, nap = (ms) => new Promise((r) => setTimeout(r, ms));
     for (let k = 0; k < 100 && !v.crops; k++) await nap(200);
@@ -11125,8 +11125,26 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
     v.crops.pick('then', v.camera.position, 1);
     return out;
   });
-  check(grown.vines > 500 && grown.crop === 'vines' && grown.field === 'Vineyard,true' && grown.plot === 'The vineyard by the amphitheatre,false' && grown.today > 2000 && grown.names === 6,
+  check(grown.vines > 500 && grown.crop === 'vines' && grown.field === 'Vineyard,true' && grown.plot === 'The vineyard by the amphitheatre,false' && grown.today > 2000 && grown.names === 7,
     `vines round the walker, the fields' cards and the plots' (${JSON.stringify(grown)})`);
+  // Beyond the Herculaneum Gate (Phase 4, step 3): from the crossroads there is a way on foot into the painted room of the Villa of the
+  // Mysteries; the Go to list stands a walker in it, in the garden court of Diomedes and at the farm, today too; the cards say so.
+  const villas = await F(() => {
+    const v = window.atlas.city3d.view, spot = (id) => v.town.spots.find((s) => s.id === id), foot = () => v.walk.pos.toArray().map((n) => Math.round(n)).join();
+    v.stand([3, 6], 0);
+    const p = spot('misteri-room').stand.at;
+    v.walkTo(p[0], -p[1]);
+    const way = v.walk.way, end = way.length ? Math.hypot(way[way.length - 1][0] - p[0], way[way.length - 1][1] + p[1]) : 99, corners = way.length;
+    v.walk.way = [];
+    const at = {};
+    for (const id of ['tombs', 'diomede', 'misteri', 'misteri-room', 'regina']) { v.standAt(spot(id)); at[id] = foot(); }
+    const card = (q, mat) => { v.showCard(q, 'then', mat); const r = v.info.card; v.hideCard(); return r; };
+    const out = { corners: corners > 5, end: Math.round(end), at, cards: [card([p[0], p[1]], 'frieze'), card([-690, 246.5], 'paving'), card([-749.8, 264], 'marble')], both: v.labels.filter((l) => !l.epoch).length > 5 };
+    v.stand([3, 6], 0);
+    return out;
+  });
+  check(villas.corners && villas.end === 0 && villas.at.regina.split(',')[1] === '-8' && villas.at.misteri.split(',')[1] === '0' && villas.cards.join('|') === 'The room of the Mysteries|The road of tombs|Tomb of Naevoleia Tyche' && villas.both,
+    `a way on foot to the painted room, and the villas' places and cards (${JSON.stringify(villas)})`);
   await F(() => window.atlas.shell.back());
   await wait(500);
   const closed = await F(() => ({ open: window.atlas.city3d.isOpen, el: !!document.querySelector('.c3d'), cls: document.documentElement.classList.contains('c3d-open') }));
