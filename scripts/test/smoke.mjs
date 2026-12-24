@@ -885,7 +885,7 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
     hash: decodeURIComponent(location.hash), sheet: document.querySelector('.sheet').hidden, sum: document.querySelector('.cmp-sum')?.textContent ?? '',
     stats: document.querySelector('.cmp-stats')?.textContent ?? '', exc: document.querySelectorAll('.cmp-exc .cmp-country').length, w: document.querySelector('.cmp-canvas')?.width ?? 0,
   }));
-  check(/o=compare:a=gdp_per_capita;b=life_expectancy/.test(c1.hash) && c1.sheet && /strong link/.test(c1.sum) && /ρ = 0\.\d\d/.test(c1.stats) && c1.exc === 3 && c1.w > 0, `Compare two filters opens from the Filters panel with its chart (${c1.stats.slice(0, 60)})`);
+  check(/[=|]compare:a=gdp_per_capita;b=life_expectancy/.test(c1.hash) && c1.sheet && /strong link/.test(c1.sum) && /ρ = 0\.\d\d/.test(c1.stats) && c1.exc === 3 && c1.w > 0, `Compare two filters opens from the Filters panel with its chart (${c1.stats.slice(0, 60)})`);
   // "Map" folds the chart away; the legend's nine squares count the countries, and a tap lights them.
   await page.evaluate(() => document.querySelector('.cmp-fold').click());
   await page.waitForTimeout(500);
@@ -11646,6 +11646,99 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
     && /Tagalog/.test(de[0]?.label ?? '') && /Vereinigte Staaten/.test(de[1]?.label ?? '') && de[2]?.label === 'Donau' && de[3]?.label === 'Niederlande' && /Anderer Name: Holland/.test(de[3].also) && de[4]?.label === 'Mittelmeer' && de[5]?.label === 'Eiffelturm' && de[6]?.label === 'Freiheitsstatue' && de[7]?.label === 'Schweizer Franken',
     `en español: ${es.map((x) => x?.label).join(', ')}; auf Deutsch: ${de.map((x) => x?.label).join(', ')} (${de[3]?.also})`);
   check(!errors.length, `no page errors in the search by everyday names${errors.length ? ': ' + errors.join(' | ') : ''}`);
+  await ctx.close();
+}
+
+// 97. The search finds the filters, the stories and the countries that no longer exist (v0.90.0), on a phone.
+// "Population" is first the filter, and turns it on; "WW2" opens its story; "French Revolution" opens a story at the
+// step that tells it; "Battle of Stalingrad", with its card. "USSR" opens Borders through time at its map, outlined, with its
+// card; from there "Yugoslavia" moves the map to its years; South Vietnam, on none of the maps, shows today's provinces.
+// "Vikings" opens what they gave the world. In Spanish and German too.
+{
+  const ctx = await browser.newContext({ ...devices['Pixel 7'], serviceWorkers: 'block' });
+  await ctx.addInitScript(() => { try { localStorage.setItem('atlas-globe:hinted', '1'); } catch {} });
+  await ctx.route(/wikidata\.org|wikimedia\.org|wikipedia\.org/, (route) => route.abort());
+  const page = await ctx.newPage();
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  const start = async (lang) => {
+    await page.goto('about:blank');
+    await page.goto(url + `#p=globe&l=political&c=0,30,1.4&lang=${lang}`, { waitUntil: 'load', timeout: 45000 }).catch(() => {});
+    await page.waitForFunction(() => window.atlas?.app?.data?.cities?.length && window.atlas.app.registry.has('organizations') && (document.getElementById('splash')?.classList.contains('hide') ?? true), null, { timeout: 60000 });
+    await page.evaluate(() => window.atlas.shell.search.open('madrid'));
+    await page.waitForFunction(() => { const s = window.atlas.shell.search; return s.places && s.loading.size === 0; }, null, { timeout: 60000 }).catch(() => {});
+  };
+  const find = async (text) => {
+    await page.evaluate(() => { if (!window.atlas.shell.search.isOpen) window.atlas.shell.search.open(); });
+    await page.fill('.search-field', text);
+    await page.waitForTimeout(250);
+    return page.evaluate(() => [...document.querySelectorAll('.search-item')].slice(0, 5).map((x) => ({ label: x.querySelector('.si-label')?.textContent ?? '', also: x.querySelector('.si-also')?.textContent ?? '', sub: x.querySelector('.si-sub')?.textContent ?? '', tag: x.querySelector('.si-tag')?.textContent ?? '' })));
+  };
+  /** Types it and taps the first result. */
+  const tap = async (text, until, arg = null) => {
+    const r = (await find(text))[0];
+    await page.locator('.search-item').first().click();
+    await page.waitForFunction(until, arg, { timeout: 30000 }).catch(() => {});
+    return r;
+  };
+  const state = () => page.evaluate(() => {
+    const { app, time } = window.atlas, c = document.querySelector('.country-card:not([hidden])'), s = app.mode && time.stories[app.mode], v = app.renderer.view;
+    return { mode: app.mode ?? null, story: s?.story?.id ?? null, step: s ? s.step : null, playing: s ? !!s.playing : null, year: document.querySelector('.timebar .tb-year')?.textContent ?? '', at: v.center(), title: c?.querySelector('.card-title')?.textContent ?? '', text: c?.innerText.replace(/\s+/g, ' ') ?? '' };
+  });
+  const cardIs = (t) => document.querySelector('.country-card:not([hidden]) .card-title')?.textContent === t;
+  await start('en');
+
+  // Filters.
+  const pop = await tap('population', () => window.atlas.app.instance('fact-population')?.ready);
+  const quakes = (await find('quakes'))[0], wealth = (await find('richest countries'))[0], again = (await find('population'))[0];
+  const popOn = await page.evaluate(() => window.atlas.app.isActive('fact-population'));
+  check(popOn && pop?.label === 'Population' && /Filter · People · turns it on/.test(pop.tag) && /it is on/.test(again?.tag ?? '') && quakes?.label === 'Earthquakes (live)' && /Quakes/.test(quakes.also) && wealth?.label === 'GDP per capita',
+    `"population" is the filter (${pop?.tag}), tapped it is on; "quakes": ${quakes?.label}; "richest countries": ${wealth?.label}`);
+
+  // Stories, a famous subject, a battle.
+  const ww2 = await tap('WW2', () => window.atlas.time.stories.wars.story?.id === 'ww2');
+  const s1 = await state();
+  const fr = await tap('French Revolution', () => window.atlas.time.stories.eras.story?.id === 'enlightenment');
+  const s2 = await state();
+  const st = await tap('battle of stalingrad', cardIs, 'Battle of Stalingrad');
+  await page.waitForTimeout(400);
+  const s3 = await state();
+  check(ww2?.label === 'World War II' && /1931–|1939–|1945/.test(ww2.sub) && s1.mode === 'wars' && s1.step === 0 && !s1.playing && fr?.label === 'The French Revolution' && s2.mode === 'eras' && s2.step === 14 && !s2.playing,
+    `"WW2": ${ww2?.label} (${ww2?.sub}); "French Revolution": step ${s2.step} of ${s2.story}, paused`);
+  check(s3.mode === 'wars' && s3.story === 'ww2' && s3.title === 'Battle of Stalingrad' && Math.abs(s3.at[0] - 44.5) < 2 && Math.abs(s3.at[1] - 48.7) < 2, `"battle of stalingrad" (${st?.sub}): its story with its card, at ${s3.at.map((x) => x.toFixed(1))}`);
+
+  // Countries that no longer exist: from a story to the old maps, then to another year, then to today's map.
+  const su = await tap('USSR', cardIs, 'Soviet Union');
+  await page.waitForTimeout(1800);
+  const p1 = await state();
+  const yu = await tap('Yugoslavia', cardIs, 'Yugoslavia');
+  await page.waitForTimeout(1800);
+  const p2 = await state();
+  const vn = await tap('South Vietnam', cardIs, 'South Vietnam');
+  await page.waitForTimeout(1800);
+  const p3 = await state();
+  check(su?.label === 'Soviet Union' && /USSR/.test(su.also) && /1922–1991/.test(su.sub) && p1.mode === 'history' && /1922–1991/.test(p1.text) && /Moscow/.test(p1.text) && /Russia, .*and \d+ more/.test(p1.text) && /km²/.test(p1.text) && p1.at[1] > 45,
+    `"USSR": ${su?.label} (${su?.also}); on the old map (${p1.year}): ${p1.text.slice(0, 190)}`);
+  check(yu?.label === 'Yugoslavia' && p2.mode === 'history' && /Belgrade/.test(p2.text) && Math.abs(p2.at[0] - 18) < 6 && Math.abs(p2.at[1] - 44) < 5 && vn && p3.mode === null && /Saigon/.test(p3.text) && /None of the old maps/.test(p3.text) && Math.abs(p3.at[0] - 107) < 4,
+    `then Yugoslavia (map ${p2.year}, capital ${/Belgrade/.exec(p2.text)?.[0]}) and South Vietnam, on none of the maps: today's provinces, back on today's map`);
+  const vik = await tap('Vikings', () => document.querySelector('.sheet:not([hidden])'));
+  await page.waitForTimeout(500);
+  const vikSheet = await page.evaluate(() => document.querySelector('.sheet:not([hidden])')?.innerText.slice(0, 400) ?? '');
+  check(vik?.label === 'Norse and Vikings' && /Vikings/.test(vikSheet), `"Vikings" opens what they gave the world: ${vikSheet.replace(/\s+/g, ' ').slice(0, 80)}`);
+  const maps = await tap('old maps', () => window.atlas.app.mode === 'history');
+  const m1 = await state();
+  check(/Borders through time/.test(maps?.label ?? '') && m1.mode === 'history', `"old maps" opens ${maps?.label}`);
+
+  // Spanish and German.
+  await start('es');
+  const es = [await find('población'), await find('segunda guerra mundial'), await find('revolución francesa'), await find('URSS'), await find('imperio otomano'), await find('vikingos')].map((x) => x[0]);
+  await start('de');
+  const de = [await find('Einwohner'), await find('Zweiter Weltkrieg'), await find('Mauerfall'), await find('DDR'), await find('Osmanisches Reich')].map((x) => x[0]);
+  const deCard = await tap('Osmanisches Reich', cardIs, 'Osmanisches Reich'), deText = (await state()).text;
+  check(es[0]?.label === 'Población' && es[1]?.label === 'Segunda Guerra Mundial' && es[2]?.label === 'La Revolución Francesa' && es[3]?.label === 'Unión Soviética' && es[4]?.label === 'Imperio otomano' && es[5]?.label === 'Nórdicos y vikingos'
+    && de[0]?.label === 'Bevölkerung' && de[1]?.label === 'Zweiter Weltkrieg' && de[2]?.label === 'Die Berliner Mauer' && de[3]?.label === 'DDR' && de[4]?.label === 'Osmanisches Reich' && deCard && /Konstantinopel/.test(deText) && /Türkei/.test(deText),
+    `en español: ${es.map((x) => x?.label).join(', ')}; auf Deutsch: ${de.map((x) => x?.label).join(', ')} (${deText.slice(0, 120)})`);
+  check(!errors.length, `no page errors in the search for filters, stories and former countries${errors.length ? ': ' + errors.join(' | ') : ''}`);
   await ctx.close();
 }
 

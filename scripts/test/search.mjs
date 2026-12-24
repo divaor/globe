@@ -1,7 +1,7 @@
 // Checks the search box's matching (src/ui/match.ts, v0.29.0) with Node: a name found in any word order, by the start
 // of its words, with a typo or two, without accents; the order of the scores (whole name, its start, the words
 // together, every word, typos, inside); no far-fetched matches; the everyday names (src/search/aliases.ts, v0.89.0): each names something in
-// the data and finds it; and coordinates typed in several ways.
+// the data and finds it; the stories, their subjects and the countries that no longer exist (v0.90.0); and coordinates typed in several ways.
 // Usage: node scripts/test/search.mjs
 import fs from 'node:fs';
 import path from 'node:path';
@@ -43,16 +43,20 @@ const bundled = async (file) => {
   return import(`data:text/javascript;base64,${Buffer.from(o[0].code).toString('base64')}`);
 };
 const { ALIASES, findAliases } = await bundled('src/search/aliases.ts');
+/** Every id written in the filters' code. */
+const filterIds = () => ['src/layers/packs', 'src/religions', 'src/then', 'src/seasons', 'src/compare', 'src/master', 'src/sky', 'src/layers', 'src/personal'].flatMap((d) => fs.readdirSync(path.join(ROOT, d)).filter((x) => x.endsWith('.ts')).flatMap((x) => fs.readFileSync(path.join(ROOT, d, x), 'utf8').match(/(?<=\bid: ')[\w-]+(?=')|(?<=(?:ID|LAYER|LIFE_THEN) = ')[\w-]+(?=')/g) ?? []));
 const read = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, 'public/data', f), 'utf8'));
 {
   const facts = read('attributes/countries.json').fields, cities = read('base/cities.json').rows;
   const strings = new Set();
   const walk = (x) => { if (typeof x === 'string') strings.add(x); else if (x && typeof x === 'object') Object.values(x).forEach(walk); };
-  for (const f of ['religions/index.json', 'artguide/architecture.json', 'artguide/collections.json', 'layers/heritage.json', 'wild/animals.json', 'breeds/items.json', 'born/people.json', ...fs.readdirSync(path.join(ROOT, 'public/data/breeds-atlas')).map((x) => `breeds-atlas/${x}`)]) walk(read(f));
+  for (const f of ['religions/index.json', 'artguide/architecture.json', 'artguide/collections.json', 'layers/heritage.json', 'wild/animals.json', 'breeds/items.json', 'born/people.json', 'legacies/index.json', ...fs.readdirSync(path.join(ROOT, 'public/data/breeds-atlas')).map((x) => `breeds-atlas/${x}`)]) walk(read(f));
   const has = {
     country: new Set(Object.keys(read('base/countries-meta.json'))), city: new Set(cities.map((r) => `${r[2]}|${r[8]}`)),
     lang: new Set([...Object.keys(read('attributes/regional-languages.json').languages), ...Object.keys(facts.languages.categories)]),
     money: new Set(Object.keys(facts.currency.categories)), org: new Set(Object.keys(facts.organizations.categories)), name: strings,
+    // The filters: those written in the code, and one for each country fact.
+    filter: new Set([...Object.keys(facts).map((k) => `fact-${k}`), ...filterIds()]),
   };
   const lost = Object.entries(ALIASES).flatMap(([kind, t]) => Object.keys(t).filter((k) => !has[kind].has(k)).map((k) => `${kind} ${k}`));
   const n = Object.values(ALIASES).flatMap((t) => Object.values(t)).reduce((sum, l) => sum + l.split('|').length, 0);
@@ -70,10 +74,29 @@ const read = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, 'public/data', f)
     ['languages', [['Tagalog', 'lang', 'fil'], ['tagalo', 'lang', 'fil'], ['Farsi', 'lang', 'fas'], ['Mandarin', 'lang', 'zho'], ['mandarim', 'lang', 'zho'], ['Euskera', 'lang', 'eus'], ['Castellano', 'lang', 'spa'], ['Kiswahili', 'lang', 'swa'], ['Valenciano', 'lang', 'cat'], ['Flemish', 'lang', 'nld'], ['Shanghainese', 'lang', 'wuu']]],
     ['money and organisations', [['Dollar', 'money', 'USD'], ['quid', 'money', 'GBP'], ['RMB', 'money', 'CNY'], ['Rupee', 'money', 'INR'], ['EU', 'org', 'eu'], ['OTAN', 'org', 'nato'], ['ONU', 'org', 'un'], ['NAFTA', 'org', 'usmca', 'old']]],
     ['other things', [['Muslim', 'name', 'Islam'], ['judío', 'name', 'Judaism'], ['católico', 'name', 'Christianity', 'part'], ['Mormon', 'name', 'Latter-day Saints'], ['Catholicism', 'name', 'Christianity', 'part'], ['Alsatian', 'name', 'German Shepherd Dog'], ['sausage dog', 'name', 'Dachshund'], ['Killer whale', 'name', 'Orca'], ['Sagrada Familia', 'name', 'Basilica and Expiatory Church of the Holy Family']]],
+    ['filters', [['wealth', 'filter', 'fact-gdp_per_capita'], ['riqueza', 'filter', 'fact-gdp_per_capita'], ['quakes', 'filter', 'quakes'], ['Einwohner', 'filter', 'fact-population'], ['HDI', 'filter', 'fact-hdi'], ['perros', 'filter', 'dog-breeds'], ['ISS', 'filter', 'iss'], ['drapeaux', 'filter', 'flags'], ['Brújula', 'filter', 'magnetic']]],
+    ['peoples', [['Vikings', 'name', 'Norse and Vikings'], ['aztecas', 'name', 'Mexica (Aztecs)'], ['Romans', 'name', 'Ancient Romans'], ['Gaulois', 'name', 'Ancient Celts'], ['Ägypter', 'name', 'Ancient Egyptians']]],
   ]) { const bad = wrong(list); check(!bad.length, `${what}: ${list.map(([q]) => q).join(', ')}${bad.length ? ' — not ' + bad.join('; ') : ''}`); }
   // Short ones only whole; a former name from its start; nothing from the middle of a name.
   check(!best('u', 'country') && !best('ny', 'city') && !best('la p', 'city') && best('Holland', 'country')[0] === 'NLD' && !findAliases('Holland').country.has('AUS') && best('constantin', 'city')?.[0] === 'Istanbul|TUR' && !findAliases('tinople').city.size,
     '"u", "ny" and "la p" are nobody\'s short name; "Holland" is not New Holland; "constantin" is on its way to Istanbul');
+}
+
+// The stories, their famous subjects and the countries that no longer exist (v0.90.0): each found by all its names.
+{
+  const { stories, topics, items } = read('search/stories.json'), past = read('search/past.json').rows;
+  const uniq = (l) => new Set(l).size === l.length, whole = (n) => s(n, n) === 100;
+  const words = [...stories.flatMap((r) => [r[3], r[4], ...r[7].split('|')]), ...topics.flatMap((r) => [...r.slice(4, 9), ...r[9].split('|')]), ...past.flatMap((r) => [...r.slice(6, 11), ...r[11].split('|')])].filter(Boolean);
+  const odd = words.filter((w) => !whole(w) || w !== w.trim() || /  /.test(w));
+  check(!odd.length, `${stories.length} stories, ${topics.length} famous subjects and ${past.length} former countries: ${words.length} names, each finds its own${odd.length ? ': not ' + odd.slice(0, 12).join(', ') : ''}`);
+  check(uniq(past.map((r) => r[0])) && uniq(items.map((r) => r[5].toLowerCase())) && items.length > 5000, `${items.length} battles, works, events and people in the stories, none twice`);
+  // The famous ones, by what people type.
+  const T = (q) => topics.find((r) => [...r.slice(4, 9), ...r[9].split('|')].some((n) => n && (s(q, n) === 100 || s(q, n) === 75)))?.[4], S = (q) => stories.find((r) => [r[3], r[4] || '', ...r[7].split('|')].some((n) => s(q, n) === 100))?.[1], P = (q) => past.find((r) => [...r.slice(6, 11), ...r[11].split('|')].some((n) => n && s(q, n) === 100))?.[0];
+  const said = [...[['French Revolution', 'The French Revolution'], ['muro de Berlín', 'The Berlin Wall'], ['Apollo 11', 'The first Moon landing'], ['Mauerfall', 'The Berlin Wall'], ['suffragettes', 'Votes for women']].map(([q, w]) => [q, w, T(q)]),
+    ...[['WW2', 'ww2'], ['Segunda Guerra Mundial', 'ww2'], ['Schwarzer Tod', 'black-death'], ['Spanish flu', 'flu-1918'], ['esclavitud', 'atlantic-slave-trade'], ['Route de la soie', 'silk-road']].map(([q, w]) => [q, w, S(q)]),
+    ...[['USSR', 'soviet-union'], ['URSS', 'soviet-union'], ['Sowjetunion', 'soviet-union'], ['DDR', 'east-germany'], ['Yugoslavia', 'yugoslavia'], ['Imperio otomano', 'ottoman-empire'], ['Byzantium', 'byzantine-empire'], ['HRE', 'holy-roman-empire']].map(([q, w]) => [q, w, P(q)])];
+  const not = said.filter(([, w, g]) => w !== g);
+  check(!not.length, `found by what people type: ${said.map(([q]) => q).join(', ')}${not.length ? ' — not ' + not.map(([q, w, g]) => `${q} (${w}): ${g}`).join('; ') : ''}`);
 }
 
 // Coordinates.

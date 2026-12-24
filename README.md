@@ -906,7 +906,14 @@ A backup made as Atlas Globe still opens.
   the result says which one it was. It finds every language, and shows where it is spoken; currencies and organisations,
   and lights up their countries; and 3,700 mountains, rivers, lakes, seas, islands, regions and famous buildings that no
   filter needs to be on for. The names are in `src/search/aliases.ts`, the places in `public/data/search/places.json`
-  (`scripts/data/search/`). An empty box shows your recent searches.
+  (`scripts/data/search/`).
+  It also finds the filters themselves (v0.90.0), by name or by what people call them ("richest countries", "northern
+  lights", "DST"): choosing one turns it on. It finds the stories, 53 famous subjects told inside them (the French
+  Revolution, the Berlin Wall, the Moon landing) and almost 6,000 battles, works, events and people: choosing one opens
+  the story at that step. And 307 countries, empires and civilisations that no longer exist (the Soviet Union, the Ottoman
+  Empire, New Spain): choosing one opens Borders through time at a map that has it, outlined, with its years, its capital
+  and the countries that are there today; the few on none of the maps show today's regions in their place. An empty box
+  shows your recent searches.
 - **14 projections, smooth morph:** Globe, Plate Carrée, Mercator, Miller, Robinson, Winkel Tripel, Equal Earth,
   Natural Earth, Mollweide, Gall–Peters, Eckert IV, azimuthal equidistant, Lambert azimuthal, stereographic.
   Every filter (vector and imagery) works in every projection.

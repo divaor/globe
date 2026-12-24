@@ -406,6 +406,9 @@ export class Shell {
     this.toastTimer = window.setTimeout(() => (this.toastEl.hidden = true), ms);
   }
 
+  /** Closes the story or timeline that is open, if any (modes/index.ts sets it). */
+  leaveMode: () => Promise<void> = async () => {};
+
   /** Takes a toast away before its time (what it asked for is done). */
   hideToast() { clearTimeout(this.toastTimer); this.toastEl.hidden = true; }
 
@@ -467,27 +470,31 @@ export class Shell {
   /** Flies to show an area so many degrees wide whole, in the part of the map that the open card leaves free (on a phone). */
   frame(lon: number, lat: number, span: number) {
     const v = this.app.renderer.view, el = this.card.el, r = el.hidden ? null : el.getBoundingClientRect();
-    if (r && !this.app.mode && r.width > innerWidth * 0.7 && r.top > 80) this.clearOfCard(Math.round(innerHeight - r.top));
+    if (r && (!this.app.mode || this.barInset) && r.width > innerWidth * 0.7 && r.top > 80) this.clearOfCard(Math.round(innerHeight - r.top));
     this.app.flyTo(lon, lat, Math.max(1, Math.min(v.maxZoom, 200, v.fitZoom(span, span, 0.9))));
   }
+  /** The height a bar that stays under the cards takes (Borders through time's dates): what a card gives back stops there. */
+  barInset = 0;
   private cardGone: MutationObserver | null = null;
+  private cardTurn = 0;
   /** The map's free area ends where the card begins, until it closes. */
   private clearOfCard(height: number) {
-    const v = this.app.renderer.view;
+    const v = this.app.renderer.view, mode = this.app.mode, full = height;
     v.insetBottom = height;
     this.cardGone?.disconnect();
+    const turn = ++this.cardTurn;
     this.cardGone = new MutationObserver(() => {
       if (!this.card.el.hidden) return;
       this.cardGone?.disconnect();
       const t0 = performance.now();
       const back = () => {
-        // Something else (a panel, a game) has set its own since.
-        if (v.insetBottom !== height || this.app.mode) return;
-        const k = reducedMotion() ? 1 : Math.min(1, (performance.now() - t0) / 260);
-        height = Math.round(height * (1 - k * k));
+        // Something else (a panel, a game, the next card) has set its own since.
+        if (turn !== this.cardTurn || v.insetBottom !== height || this.app.mode !== mode) return;
+        const k = reducedMotion() ? 1 : Math.min(1, (performance.now() - t0) / 260), rest = Math.min(this.barInset, full);
+        height = Math.round(full - (full - rest) * k * k);
         v.insetBottom = height;
         this.app.renderer.requestRender();
-        if (height > 0) requestAnimationFrame(back);
+        if (k < 1) requestAnimationFrame(back);
       };
       back();
     });
