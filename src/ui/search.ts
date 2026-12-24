@@ -8,7 +8,7 @@
 // your last searches.
 import { Search, X, History } from 'lucide';
 import { h, icon, clear } from './dom';
-import { t, tx, fmtCompact, flagEmoji, L, nm } from '../app/i18n';
+import { t, tx, fmtCompact, flagEmoji, L, nm, fileLang } from '../app/i18n';
 import { fold, matcher, type NameMatch } from './match';
 import type { Found, AliasHit } from '../search/aliases';
 import { parsePlace, fmtDecimal } from '../tools/coords';
@@ -176,7 +176,8 @@ export class SearchBox {
     // The names of what the filters show, with the other names of each.
     let used: { target: string; hit: AliasHit }[] = [];
     const namesFor = (sc: typeof score, k: Found | null): NameMatch => Object.assign((name: string | null | undefined) => {
-      const s = sc(name);
+      // In a language read from files, the name's translation too ("Freiheitsstatue", where the filter has two languages).
+      const there = name && fileLang() ? nm(name, name) : name, s = there === name ? sc(name) : Math.max(sc(name), sc(there));
       const a = k?.name.size && name ? better(k.name.get(name), s) : undefined;
       if (!a) return s;
       used.push({ target: name!, hit: a });

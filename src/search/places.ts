@@ -13,7 +13,7 @@ import type { InfoRow } from '../layers/types';
 import type { Hit } from '../ui/search';
 
 type Row = [lon: number, lat: number, kind: number, span: number, rank: number, countries: string, size: number, en: string, es: string | 0, pt: string | 0, fr: string | 0, de: string | 0, aka: string, ref: string];
-export interface Place { lon: number; lat: number; kind: string; span: number; rank: number; countries: string[]; size: number; n: Record<Lang, string>; aka: string[]; whole: string[]; ref: string }
+export interface Place { lon: number; lat: number; kind: string; span: number; rank: number; countries: string[]; size: number; n: Record<Lang, string>; /** Its other names: those the card shows, and with them those it is only found by (~: the same in another language). */ aka: string[]; found: string[]; whole: string[]; ref: string }
 
 let places: Place[] | null = null;
 let asked: Promise<void> | null = null;
@@ -40,8 +40,8 @@ function whole(kind: string, n: Record<Lang, string>): string[] {
 export function loadPlaces(): Promise<void> {
   asked ??= loadJSON<{ kinds: string[]; rows: Row[] }>('search/places.json').then((d) => {
     places = d.rows.map(([lon, lat, kind, span, rank, countries, size, en, es, pt, fr, de, aka, ref]) => {
-      const n = { en, es: es || en, pt: pt || en, fr: fr || en, de: de || en };
-      return { lon, lat, kind: d.kinds[kind], span, rank, countries: countries ? countries.split(',') : [], size, n, aka: aka ? aka.split('|') : [], whole: whole(d.kinds[kind], n), ref };
+      const n = { en, es: es || en, pt: pt || en, fr: fr || en, de: de || en }, names = aka ? aka.split('|') : [];
+      return { lon, lat, kind: d.kinds[kind], span, rank, countries: countries ? countries.split(',') : [], size, n, aka: names.filter((a) => a[0] !== '~'), found: names.map((a) => a.replace('~', '')), whole: whole(d.kinds[kind], n), ref };
     });
   }).catch(() => { asked = null; });
   return asked;
@@ -112,7 +112,7 @@ export function searchPlaces(app: App, shell: Shell, q: string, score: (name: st
     for (const w of p.whole) s = Math.max(s, sc(w) - (p.kind === 'sea' ? 8 : 0));
     const own = s;
     let also: string | undefined;
-    for (const a of p.aka) { const x = a.length <= 3 ? (fold(a) === typed ? 100 : 0) : sc(a); if (x > s && x >= 45) { s = x; also = a; } }
+    for (const a of p.found) { const x = a.length <= 3 ? (fold(a) === typed ? 100 : 0) : sc(a); if (x > s && x >= 45) { s = x; also = a; } }
     // Far-fetched matches only for what is well known.
     if (s < 45 || (s < 60 && p.rank > 3)) continue;
     const [icon, kind] = kinds[p.kind];

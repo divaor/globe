@@ -11592,11 +11592,11 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
 
   // Spanish and German.
   await start('es');
-  const es = [await find('tagalo'), await find('Reino Unido'), await find('Birmania'), await find('OTAN'), await find('Torre Eiffel'), await find('Isla de Pascua')].map((x) => x[0]);
+  const es = [await find('tagalo'), await find('Reino Unido'), await find('Birmania'), await find('OTAN'), await find('Torre Eiffel'), await find('Isla de Pascua'), await find('judío'), await find('Islas Canarias')].map((x) => x[0]);
   await start('de');
-  const de = [await find('Tagalog'), await find('Vereinigte Staaten'), await find('Donau'), await find('Holland'), await find('Mittelmeer')].map((x) => x[0]);
-  check(es[0]?.label === 'Filipino (tagalo)' && es[1]?.label === 'Reino Unido' && /Birmania/.test(es[2]?.label + es[2]?.also) && es[3]?.label === 'OTAN' && es[4]?.label === 'Torre Eiffel' && es[5]?.label === 'Isla de Pascua'
-    && /Tagalog/.test(de[0]?.label ?? '') && /Vereinigte Staaten/.test(de[1]?.label ?? '') && de[2]?.label === 'Donau' && de[3]?.label === 'Niederlande' && /Anderer Name: Holland/.test(de[3].also) && de[4]?.label === 'Mittelmeer',
+  const de = [await find('Tagalog'), await find('Vereinigte Staaten'), await find('Donau'), await find('Holland'), await find('Mittelmeer'), await find('Eiffelturm'), await find('Freiheitsstatue'), await find('Schweizer Franken')].map((x) => x[0]);
+  check(es[0]?.label === 'Filipino (tagalo)' && es[1]?.label === 'Reino Unido' && /Birmania/.test(es[2]?.label + es[2]?.also) && es[3]?.label === 'OTAN' && es[4]?.label === 'Torre Eiffel' && es[5]?.label === 'Isla de Pascua' && es[6]?.label === 'Judaísmo' && es[7]?.label === 'Canarias'
+    && /Tagalog/.test(de[0]?.label ?? '') && /Vereinigte Staaten/.test(de[1]?.label ?? '') && de[2]?.label === 'Donau' && de[3]?.label === 'Niederlande' && /Anderer Name: Holland/.test(de[3].also) && de[4]?.label === 'Mittelmeer' && de[5]?.label === 'Eiffelturm' && de[6]?.label === 'Freiheitsstatue' && de[7]?.label === 'Schweizer Franken',
     `en español: ${es.map((x) => x?.label).join(', ')}; auf Deutsch: ${de.map((x) => x?.label).join(', ')} (${de[3]?.also})`);
   check(!errors.length, `no page errors in the search by everyday names${errors.length ? ': ' + errors.join(' | ') : ''}`);
   await ctx.close();

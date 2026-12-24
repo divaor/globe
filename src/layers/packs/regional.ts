@@ -45,7 +45,7 @@ const nameOf = (code: string) => {
   if (!n) return code;
   const s = tx(n);
   // In a language read from files, the phone's own name for one that has no translation of ours.
-  if (!fileLang() || s !== n.en || s.includes('(')) return s;
+  if (!fileLang() || s !== n.en || code === 'fil') return s;
   try { const own = new Intl.DisplayNames([appLocale()], { type: 'language', fallback: 'none' }).of(code); return own ? own.charAt(0).toLocaleUpperCase(appLocale()) + own.slice(1) : s; } catch { return s; }
 };
 /** The one language the map shows, when the search asked for it (not a playlist's several). */

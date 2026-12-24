@@ -105,7 +105,7 @@ function add({ kind, at, span, rank, where = '', size = 0, n, aka = '', ref = ''
   if (WHERE[key]) where = WHERE[key];
   if (AT[key]) { at = AT[key]; span = AT[key][2]; }
   const same = new Set(n.filter(Boolean).map((x) => x.toLowerCase()));
-  const other = [...new Set([aka, more].filter(Boolean).join('|').split('|').filter(Boolean))].filter((x) => !same.has(x.toLowerCase()));
+  const other = [...new Set([aka, more].filter(Boolean).join('|').split('|').filter(Boolean))].filter((x) => !same.has(x.replace('~', '').toLowerCase()));
   if (FAMOUS.has(key)) rank = Math.min(rank, kind === 'building' ? 3 : 1);
   rows.push([+at[0].toFixed(2), +at[1].toFixed(2), KINDS.indexOf(kind), +Math.max(0.1, span).toFixed(span < 2 ? 1 : 0), Math.round(rank), where, size, n[0], ...n.slice(1).map((x) => (x && x !== n[0] ? x : 0)), other.join('|'), ref]);
 }
