@@ -162,7 +162,7 @@ export class Follow {
     const d = Math.max(0.5, Math.min(this.far, free));
     this.dist = now || d < this.dist ? d : this.dist + (d - this.dist) * Math.min(1, dt * 2);
     camera.position.copy(this.head).addScaledVector(this.away(yaw, this.pitch), this.dist);
-    if ((this.measured -= dt) <= 0) { this.measured = 0.4; this.below = this.view.roomAbove(this.panel, camera); }
+    if ((this.measured -= dt) <= 0) { this.measured = 0.4; this.below = this.view.roomAbove(this.panel, camera.fov); }
     camera.rotation.set(this.pitch - this.below, yaw, 0, 'YXZ');
     // (Someone indoors is waited for in the street: the eye is used to the light there.)
     if (p.indoors) view.onFoot.set(camera.position.x, y, camera.position.z);

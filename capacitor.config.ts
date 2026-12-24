@@ -1,5 +1,5 @@
-// The iOS and Android apps (v0.43.0): Capacitor wraps the same build as the website (dist/, with all of its data, so
-// the apps work offline from the first launch). The native projects are ios/ and android/; `npm run app:sync` copies
+// The iOS and Android apps (v0.43.0): Capacitor wraps the same build as the website (dist/, with all of its data but for a few
+// large pictures that scripts/app/lean.mjs takes out of the copy, so the apps work offline from the first launch). The native projects are ios/ and android/; `npm run app:sync` copies
 // a fresh build into both. src/native/ is the app's side: storage, notifications, share and save, read aloud, links,
 // the back button, haptics and the screen edges.
 import type { CapacitorConfig } from '@capacitor/cli';
