@@ -21,6 +21,7 @@ import { union, diff, inter, square, bufferLine, grow, mpArea, ringArea, inMP, i
 import { MILL, Meshes, wall, roof, roofField, floor, rim, box, lathe, quad, tri, pack } from '../mesh.mjs';
 import { frontFrame, fillOpenings, eaves, balcony as drawBalcony, notice } from '../facade.mjs';
 import { hoursOf } from '../hours.mjs';
+import { castellum, GATE, herculaneumGate } from './gate.mjs';
 import { PLOTS, coreCrop, KINDS as FARMED, CORE_NOTE, FIELD_NOTE } from './plots.mjs';
 
 const SRC = 'scripts/data/city3d/pompeii';
@@ -28,7 +29,8 @@ const OUT = 'public/data/city3d/pompeii';
 const D = JSON.parse(readFileSync(`${SRC}/osm-city.json`, 'utf8'));
 const XR = JSON.parse(readFileSync(`${SRC}/osm-crossroads.json`, 'utf8'));
 const SVG = process.argv.includes('--svg') ? process.argv[process.argv.indexOf('--svg') + 1] : null;
-const rand = rng(1079);
+let chance = rng(1079);
+const rand = () => chance();
 const SURE = { survives: 0, recorded: 1, similar: 2, imagined: 3 };
 
 // ---- The town and the crossroads left out -----------------------------------------------------------------------------
@@ -464,6 +466,40 @@ for (const def of PLOTS) {
   const kept = lots.filter((l) => !l.gone && overlaps(bboxOf(l.mp), bboxOf([...zone, ...gone.flatMap((g) => g.mp)])));
   zone = diff(inter(union(zone, ...gone.map((l) => l.mp)), union(...blocks.map((b) => b.mp))), union(...kept.map((l) => l.mp), ...plots.map((p) => p.mp))).filter((p) => mpArea([p]) > 12);
   plots.push({ def, mp: zone, gone });
+}
+// ---- The Herculaneum Gate's ground (Phase 5, step 2; gate.mjs) ------------------------------------------------------------
+// It is 14 metres wide and 18 deep: the houses imagined there give it up, and a way on to the pavements behind it. Each is
+// drawn anew without that ground after all the others, by a chance of its own, so that those stay as they are (as above).
+const ercolano = (() => {
+  const g = D.gates.find((q) => /Ercolano/.test(q.name));
+  let best = null;
+  for (let i = 1; i < RING.length; i++) { const d = segDist(g.at, RING[i - 1], RING[i]); if (!best || d.d < best.d) best = { ...d, i }; }
+  // Its outer front stands on the town wall's line: from one jog of it to the next, across the street's own way.
+  const a = RING[best.i - 1], b = RING[best.i], st = streets.flatMap((s) => (/Consolare/.test(s.name) ? [s.pts] : [])).map((l) => (Math.hypot(l[0][0] - g.at[0], l[0][1] - g.at[1]) < Math.hypot(l.at(-1)[0] - g.at[0], l.at(-1)[1] - g.at[1]) ? l : [...l].reverse())).sort((p, q) => Math.hypot(p[0][0] - g.at[0], p[0][1] - g.at[1]) - Math.hypot(q[0][0] - g.at[0], q[0][1] - g.at[1]))[0];
+  let far = st[1], acc = 0;
+  for (let i = 1; i < st.length && acc < GATE.deep; i++) { acc += Math.hypot(st[i][0] - st[i - 1][0], st[i][1] - st[i - 1][1]); far = st[i]; }
+  const L = Math.hypot(far[0] - st[0][0], far[1] - st[0][1]), n = [(far[0] - st[0][0]) / L, (far[1] - st[0][1]) / L], d = [-n[1], n[0]], q = [a[0] + (b[0] - a[0]) * best.t, a[1] + (b[1] - a[1]) * best.t];
+  const P = (s, u) => [q[0] + d[0] * s + n[0] * u, q[1] + d[1] * s + n[1] * u], ring = (l) => [[[...l, l[0]].map(([s, u]) => P(s, u))]], H = GATE.half + 0.35, E = GATE.deep + 0.3;
+  return { q, d, n, P, mp: ring([[-GATE.half, 0], [GATE.half, 0], [GATE.half, GATE.deep], [-GATE.half, GATE.deep]]), clear: ring([[-H, -4], [H, -4], [H, E], [5.7, E], [5.7, E + 1.6], [4.6, E + 3.2], [-4.6, E + 3.2], [-5.7, E + 1.6], [-5.7, E], [-H, E]]) };
+})();
+/** The water's house by the Vesuvius Gate, as wide as there is room for between the street and its neighbour. */
+const waterHouse = (() => {
+  const lm = landmarks.find((l) => l.kind === 'water'), r = lm.rings[0], [a, b] = edges([[r]]).map(([p, q]) => (p[0] < q[0] ? [p, q] : [q, p])).filter(([p, q]) => q[1] > p[1]).sort((x, y) => (x[0][1] + x[1][1]) - (y[0][1] + y[1][1]))[0];
+  const L = Math.hypot(b[0] - a[0], b[1] - a[1]), u = [(b[0] - a[0]) / L, (b[1] - a[1]) / L], v = [-u[1], u[0]], w = 7.2, d = 7, mid = L / 2 - 2.05, o = [a[0] + u[0] * mid, a[1] + u[1] * mid];
+  const P = (s, t) => [o[0] + u[0] * s + v[0] * t, o[1] + u[1] * s + v[1] * t], ring = (m) => [[[P(-w / 2 - m, -m), P(w / 2 + m, -m), P(w / 2 + m, d + m), P(-w / 2 - m, d + m), P(-w / 2 - m, -m)]]];
+  lm.cardMP = ring(0.1);
+  return { lm, w, d, P, mp: ring(0), clear: ring(0.15) };
+})();
+{
+  const said = [];
+  for (const zone of [ercolano.clear, union(waterHouse.clear, [[[waterHouse.P(-3.9, -9), waterHouse.P(9, -9), waterHouse.P(9, 0), waterHouse.P(-3.9, 0), waterHouse.P(-3.9, -9)]]])]) for (const lot of [...lots]) {
+    if (lot.gone || lot.place || mpArea(inter(lot.mp, zone)) < 0.3) continue;
+    const rest = diff(lot.mp, zone).filter((p) => mpArea([p]) > 60).sort((p, q) => mpArea([q]) - mpArea([p]))[0];
+    lot.gone = true;
+    if (rest) { const mp = [[rest[0]]]; lots.push({ ...lot, gone: false, late: true, mp, area: mpArea(mp), at: centroid(rest[0]) }); }
+    said.push(`${Math.round(lot.area)} → ${rest ? Math.round(mpArea([rest])) : 0} m²`);
+  }
+  console.log(`houses that make room for the gate and the water's house: ${said.join(', ')}`);
 }
 for (const c of cores) {
   c.all = c.mp;
@@ -1165,9 +1201,11 @@ const freeCorner = (lot) => (v, n, n2) => {
 };
 const LISTS = [shopsOut, doorsOut, millsOut, ringsOut, roomsSoFar, shrinesOut, openWalls];
 let upTo = null;
+let townsChance = null; // (chance as it stands for what comes after the houses, while those drawn anew have theirs)
 const onlyKept = () => { if (upTo) LISTS.forEach((l, i) => { l.length = upTo[i]; }); upTo = null; M = TOWN_M; MI = TOWN_IN; };
 for (const lot of lots) {
   onlyKept();
+  if (lot.late && !townsChance) { townsChance = chance; chance = rng(79); }
   withGone = !!lot.gone;
   if (lot.gone) { upTo = LISTS.map((l) => l.length); M = SCRAP; MI = SCRAP; }
   M.at(...lot.at);
@@ -1253,6 +1291,7 @@ for (const lot of lots) {
   }
 }
 onlyKept();
+if (townsChance) chance = townsChance;
 withGone = false;
 // The slots left where two plots don't quite touch (their outlines are a few centimetres apart, up to 50): a strip of
 // wall from the end of an outside wall to the nearest wall, seen from both sides (v0.87.1).
@@ -2257,12 +2296,15 @@ for (const lm of landmarks.filter((l) => !lmDone.has(l))) {
     }
   } else if (lm.kind === 'baths' && lm.area > 1000) thermae(lm, opens);
   else {
+    // (The water's house is a building of its own, gate.mjs; as a hall it is drawn to nowhere, for chance's sake.)
+    if (lm.kind === 'water') { M = SCRAP; castellum(TOWN_M, waterHouse.P, { SURE, w: waterHouse.w, d: waterHouse.d, base: FLOOR }); }
     const zone = hall(lm, { eave: FLOOR + (lm.kind === 'water' ? 5 : lm.kind === 'palaestra' ? 6 : 8), courts: opens });
     if (lm.kind === 'baths') {
       // Smaller baths (the Forum Baths are only partly mapped): the round cold room still shows over the roofs.
       const e = [Math.floor(rand() * 255), 2, SURE.recorded, 0], r = roundRoom(zone, FLOOR + 8, e, [e[0], 2, SURE.similar, 0]);
       if (r) lmLog.push(`${lm.name}: round room r ${r.toFixed(1)}`);
     }
+    M = TOWN_M;
   }
   lmDone.add(lm);
 }
@@ -2285,6 +2327,7 @@ for (const g of D.gates) {
   let n = [-d[1], d[0]];
   const q = [a[0] + (b[0] - a[0]) * best.t, a[1] + (b[1] - a[1]) * best.t];
   if (!inMP([q[0] + n[0] * 3, q[1] + n[1] * 3], TOWN)) n = [-n[0], -n[1]];
+  if (/Ercolano/.test(g.name)) { gateRects.push({ g, q: ercolano.q, d: ercolano.d, n: ercolano.n, w: GATE.half * 2, P: ercolano.P, mp: rectMP(ercolano.P, -GATE.half, GATE.half, -3, GATE.deep), own: true }); continue; }
   const w = /Marina/.test(g.name) ? 4.2 : 5.2;
   const P = (s, t) => [q[0] + d[0] * s + n[0] * t, q[1] + d[1] * s + n[1] * t];
   gateRects.push({ g, q, d, n, w, P, mp: rectMP(P, -w / 2, w / 2, -3, WALL_W + 4) });
@@ -2322,17 +2365,22 @@ for (const [a, b] of edges(band)) {
     const ca = [a[0] + n[0] * WALL_W / 2, a[1] + n[1] * WALL_W / 2], cb = [b[0] + n[0] * WALL_W / 2, b[1] + n[1] * WALL_W / 2];
     if (inGate(m)) { u0 += L; continue; }
     const seed = Math.floor(hash(i, 11) * 255);
-    wall(M, ca, cb, { t: WALL_W, base: -0.4, top: (s) => 1.5 + 5.5 * noise1((u0 + s) / 14, 5) + 0.6 * noise1((u0 + s) / 2.5, 6), cert: SURE.survives, mats: ['ashlar', 'ashlar'], faces: [0, 0], seed, layer: 'now', u0, step: 3, caps: false });
+    wall(M, ca, cb, { t: WALL_W, base: -0.4, top: (s) => 1.5 + 5.5 * noise1((u0 + s) / 14, 5) + 0.6 * noise1((u0 + s) / 2.5, 6), cert: SURE.survives, mats: ['ashlar', 'ashlar'], faces: [0, 0], seed, layer: 'now', u0: u0 % 200, step: 3, caps: false }); // (The texture's coordinates end at 512 m: past that the stones smeared.)
     u0 += L;
   }
 }
 // The gates: the vault over the passage, the paving through it.
 for (const r of gateRects) {
   M.at(...r.q);
+  if (r.own) {
+    herculaneumGate(M, r.P, { SURE, street: 0.02, walk: FLOOR, noise: noise1 });
+    floor(M, rectMP(r.P, -2.2, 2.2, -1, WALL_W + 3), 0.02, 'paving', 'both', [0, 2, SURE.survives, 0], streetUV);
+    continue;
+  }
   const ang = Math.atan2(r.d[1], r.d[0]);
   const c = r.P(0, WALL_W / 2);
   box(M, 'ashlar', 'then', c, 5.6, r.w + 0.2, WALL_W, WALL_TOP - 5.6, ang, [0, 2, SURE.similar, 0], 'all');
-  if (/Marina|Ercolano|Nola/.test(r.g.name)) box(M, 'ashlar', 'now', c, 4.6, r.w + 0.2, WALL_W, 2.2, ang, [0, 2, SURE.survives, 0], 'all');
+  if (/Marina|Nola/.test(r.g.name)) box(M, 'ashlar', 'now', c, 4.6, r.w + 0.2, WALL_W, 2.2, ang, [0, 2, SURE.survives, 0], 'all');
   floor(M, rectMP(r.P, -r.w / 2, r.w / 2, -1, WALL_W + 3), 0.02, 'paving', 'both', [0, 2, SURE.survives, 0], streetUV);
 }
 // The towers: three storeys on the wall, battlements round the top.
@@ -2359,6 +2407,8 @@ perTile(diff(ruinGround, ogToday), (part) => floor(M, part, FLOOR, 'ruinfloor', 
 perTile(ogToday, (part) => floor(M, part, FLOOR, 'garden', 'now', [0, 2, SURE.survives, 0]));
 const survives = (seed, front) => (s) => FLOOR + (front ? 2.2 : 0.8) + noise1(s / 2.7, seed) * (front ? 2.4 : 2.4) + (noise1(s * 1.7, seed + 9) - 0.5) * 0.35;
 let ruinLen = 0;
+// (The walls of the water's house, which stands whole; it had to be moved by a step or two.)
+const waterGround = union(waterHouse.clear, grow(waterHouse.lm.osmMP, 1.1));
 D.walls.forEach((w, k) => {
   const seed = Math.floor(hash(k, 7) * 255);
   for (const l0 of clipLine(w.pts, AREA)) {
@@ -2368,7 +2418,7 @@ D.walls.forEach((w, k) => {
       const a = l[i - 1], b = l[i], L = Math.hypot(b[0] - a[0], b[1] - a[1]);
       if (L < 0.2) continue;
       const m = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
-      if (inMP(m, road)) { u0 += L; continue; }
+      if (inMP(m, road) || inMP(m, waterGround)) { u0 += L; continue; }
       M.at(...m);
       const front = !!sIdx.near(m, 5.2);
       const sv = survives(seed + i, front), top = (s) => sv(u0 + s);
@@ -2416,6 +2466,7 @@ function addCard(id, kind, name, rings, at, c) {
     name: loc(c?.name) ?? loc(old?.name) ?? { en: nm || TT.kinds[kindOf(kind)]?.name.en || 'Building' },
     ...(addr ? { addr } : {}),
     ...(c?.text || old?.text ? { text: loc(c?.text ?? old.text), today: loc(c?.today ?? old.today) } : {}),
+    ...(c?.note ? { note: loc(c.note) } : {}),
     at: [r2(at[0]), r2(at[1])],
     poly: rings.map(cardRing),
   };
@@ -2444,7 +2495,7 @@ for (const q of D.points) {
 for (const r of gateRects) {
   if (cards.some((k) => k.kind === 'gate' && k.poly.some((ring) => inRing(r.q, ring)))) { const k = cards.find((x) => x.kind === 'gate' && x.poly.some((ring) => inRing(r.q, ring))); k.poly = [cardRing(r.mp[0][0])]; continue; }
   const g = TT.gates[r.g.name];
-  addCard(`g${cards.length}`, 'gate', r.g.name, [r.mp[0][0]], r.P(0, WALL_W / 2), g ? { ...g } : null);
+  addCard(`g${cards.length}`, 'gate', r.g.name, [r.own ? ercolano.mp[0][0] : r.mp[0][0]], r.P(0, r.own ? GATE.deep / 2 : WALL_W / 2), g ? { ...g } : null);
 }
 for (const c of cards.filter((k) => k.kind === 'gate')) labels.push({ text: c.name, at: c.at, h: 11, far: 1300 });
 for (const t of D.towers) {

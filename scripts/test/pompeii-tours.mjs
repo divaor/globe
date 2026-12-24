@@ -1,4 +1,5 @@
-// Checks the guided tours of Pompeii in 3D (src/city3d/tour-stops.ts, tour-texts.ts; Phase 5 of docs/pompeii-3d-plan.md) with
+// Checks the guided tours of Pompeii in 3D (src/city3d/tour-stops.ts, tour-texts.ts; Phase 5 of docs/pompeii-3d-plan.md), the quiz
+// about it (quiz.ts), what the cards say of how sure we are (sure.ts) and the Herculaneum Gate's three passages with
 // Node, on the town's own files: that one can stand at every stop and is not put with one's nose to a wall, that the camera
 // stays over the country that is there, that each stop shows what it tells of at its hour (the bar open, the mill turning, the
 // one who fetches the water at her fountain), and that every stop has its story, short enough for a phone.
@@ -16,7 +17,7 @@ async function load(file) {
   const { output } = await bundle.generate({ format: 'esm' });
   return import(`data:text/javascript;base64,${Buffer.from(output[0].code).toString('base64')}`);
 }
-const [{ POMPEII_TOURS }, { stopText }, { WalkMap }, { DATES }, { POMPEII_LIVES }] = await Promise.all(['tour-stops', 'tour-texts', 'walkmap', 'seasons', 'lives'].map((f) => load(`src/city3d/${f}.ts`)));
+const [{ POMPEII_TOURS }, { stopText }, { WalkMap }, { DATES }, { POMPEII_LIVES }, { pompeiiQuestions }, { sureClasses, evidence }] = await Promise.all(['tour-stops', 'tour-texts', 'walkmap', 'seasons', 'lives', 'quiz', 'sure'].map((f) => load(`src/city3d/${f}.ts`)));
 let failed = 0;
 const check = (ok, msg) => { console.log(`${ok ? 'ok  ' : 'FAIL'} ${msg}`); if (!ok) failed++; };
 const json = (f) => JSON.parse(fs.readFileSync(path.join(DIR, f), 'utf8')), C = json('city.json'), X = json('crossroads.json'), V = json('villas.json'), P = json('port.json');
@@ -68,6 +69,38 @@ check(!bad.length, `every stop has its story in both languages${bad.length ? `, 
 check(!long.length, `of 25 to 80 words, the eruption's up to 110${long.length ? `, but for ${long.join(', ')}` : ''}`);
 const told = [...fs.readFileSync(path.join(ROOT, 'src/city3d/tour-texts.ts'), 'utf8').matchAll(/case '([a-z]+\/[a-z]+)'/g)].map((m) => m[1]), spare = told.filter((t) => !stops.some((s) => s.name === t));
 check(!spare.length, `no story without a stop${spare.length ? `: ${spare}` : ''}`);
+
+// ---- The Herculaneum Gate: through the middle and through both sides, then and today
+{
+  const g = C.places.find((p) => p.kind === 'gate' && p.name.en === 'Herculaneum Gate'), r = g.poly[0], sides = r.slice(1).map((b, i) => [r[i], b, dist(r[i], b)]).sort((a, b) => b[2] - a[2]);
+  // (Its long sides run the way one goes through it.)
+  const [a, b, L] = sides[0], n = [(b[0] - a[0]) / L, (b[1] - a[1]) / L], d = [-n[1], n[0]], no = [];
+  for (const time of ['then', 'now']) for (const s of [0, -4.575, 4.575]) for (let t = -L / 2 + 1; t < L / 2 - 1; t += 0.5) { const p = [g.at[0] + n[0] * t + d[0] * s, -(g.at[1] + n[1] * t + d[1] * s)]; if (!town.near(time, p, s ? 0.45 : 0.3)) no.push(`${time} ${s} ${t.toFixed(1)}`); }
+  check(sides[0][2] > 17 && sides[2][2] > 13 && !no.length, `one can walk through all three passages of the Herculaneum Gate (${sides[2][2].toFixed(1)} by ${L.toFixed(1)} m)${no.length ? `, but for ${no.slice(0, 6)}` : ''}`);
+}
+
+// ---- The quiz
+{
+  const Q = pompeiiQuestions(), stands = new Set([...fs.readFileSync(path.join(ROOT, 'src/city3d/cities.ts'), 'utf8').matchAll(/^ {4}([a-z]+\d*): \{ at: \[/gm)].map((m) => m[1])), odd = [];
+  for (const q of Q) {
+    const all = [q.right, ...q.wrong];
+    for (const l of ['en', 'es']) {
+      if (!q.q[l] || !q.note[l] || all.some((x) => !x[l]) || new Set(all.map((x) => x[l])).size !== 4) odd.push(`${q.id} (${l}: texts)`);
+      if (!/\?$/.test(q.q[l]) || q.q[l].length > 95 || q.note[l].length > 200 || all.some((x) => x[l].length > 48)) odd.push(`${q.id} (${l}: too long)`);
+      // The right answer isn't given away by its length alone.
+      if (q.right[l].length > 2.2 * Math.max(...q.wrong.map((x) => x[l].length))) odd.push(`${q.id} (${l}: the right one stands out)`);
+    }
+    if (!(q.see.includes('/') ? stops.some((s) => s.name === q.see) : stands.has(q.see))) odd.push(`${q.id} (nothing to see at ${q.see})`);
+  }
+  check(Q.length >= 20 && new Set(Q.map((q) => q.id)).size === Q.length && !odd.length, `the quiz: ${Q.length} questions, each with four answers and a place to go and see${odd.length ? `, but for ${odd.join(', ')}` : ''}`);
+}
+
+// ---- How sure are we?
+{
+  const said = ['forum', 'basilica', 'temple', 'theatre', 'amphitheatre', 'baths', 'palaestra', 'quadriporticus', 'shop', 'bar', 'bakery', 'fullery'].filter((k) => !evidence(k)?.en), noted = C.places.filter((p) => p.note).map((p) => p.name.en);
+  check(sureClasses().length === 4 && sureClasses().every(([n, t]) => n.en && n.es && t.en && t.es) && !said.length, 'four ways of being sure, each explained, and what each kind of building rests on');
+  check(['Herculaneum Gate', 'Water tower'].every((n) => noted.includes(n)), 'the gate and the water tower say what is measured and what is imagined');
+}
 
 console.log(failed ? `\n${failed} check(s) of Pompeii's tours failed` : "\nPompeii's tours check out");
 process.exit(failed ? 1 : 0);

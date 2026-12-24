@@ -31,7 +31,7 @@ export const POMPEII_TOURS: TourPlan[] = [
     { id: 'end', epoch: 'now', hour: 10, stand: { at: [-268, -82], look: [-303, 0], up: 0.08 } },
   ] },
   { id: 'table', icon: '🍞', stops: [
-    { id: 'tower', hour: 8, over: { at: [-333, 370], from: [45, -80], high: 45 } },
+    { id: 'tower', hour: 9, stand: { at: [-325.8, 350.5], look: [-332, 357.2], up: 0.05 } },
     { id: 'fountain', hour: 9.66, stand: { at: [-400.7, 60.7], look: [-404, 57], up: -0.05 } },
     { id: 'mill', hour: 10, stand: { at: [-196.7, 104.9], look: [-195.12, 107.13], up: -0.05 } },
     { id: 'market', hour: 10.5, stand: { at: [-262, 8], look: [-251, 13] } },

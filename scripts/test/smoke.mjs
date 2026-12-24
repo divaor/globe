@@ -6845,6 +6845,16 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   check(q0?.n === 10 && q0.buttons === 4 && new Set(q0.opts).size === 4 && q0.opts.includes(q0.right) && !!q0.leg && /\S/.test(q0.item ?? '') && /It came from|Correct/.test(q1.fb) && !!q1.pin,
     `"Who gave us this?": ${q0?.n} questions, "${q0?.item}" from ${q0?.opts?.join('/')} → "${q1.fb}", pinned at ${q1.pin?.lon},${q1.pin?.lat}`);
   await F(() => window.atlas.learn.stopQuiz?.());
+  // How well do you know Pompeii? (Phase 5 of the 3D town): the answer's reason, and a way to go and see it.
+  await F(() => window.atlas.learn.startPompeiiQuiz());
+  await page.waitForFunction(() => window.atlas.learn.quiz?.kind === 'pompeii', null, { timeout: 15000 }).catch(() => {});
+  await page.waitForTimeout(800);
+  const p0 = await F(() => { const q = window.atlas.learn.quiz; return q && { n: q.qs.length, asked: document.querySelector('.quiz-q')?.textContent ?? '', note: q.qs[0].sea.note, buttons: document.querySelectorAll('.quiz-opts button').length }; });
+  await page.click('.quiz-opts button');
+  await page.waitForTimeout(800);
+  const p1 = await F(() => ({ fb: document.querySelector('.quiz-fb')?.textContent ?? '', see: [...document.querySelectorAll('.tool-actions button')].some((b) => b.textContent === 'See it in 3D') }));
+  check(p0?.n === 10 && p0.buttons === 4 && /\?$/.test(p0.asked) && /Correct|The answer:/.test(p1.fb) && p1.fb.includes(p0.note) && p1.see, `"How well do you know Pompeii?": "${p0?.asked}" → "${p1.fb}"${p1.see ? ', with a way to go and see' : ''}`);
+  await F(() => window.atlas.learn.stopQuiz?.());
   // Today: the legacy of the day.
   await F(() => window.atlas.today.openPanel());
   await page.waitForTimeout(1200);
@@ -10960,6 +10970,8 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await F(() => document.querySelector('.c3d .switch-input').click()); await wait(400);
   const keys = await F(() => [...document.querySelectorAll('.c3d-legend:not([hidden]) .c3d-key')].map((k) => k.textContent));
   check((await info()).sure && keys.length === 4 && /Survives today/.test(keys[0]) && /Imagined/.test(keys[3]), `How sure are we?: ${keys.join(', ')}`);
+  const only = await F(() => { const k = document.querySelectorAll('.c3d-key'); k[3].click(); const on = [...k].map((x) => x.getAttribute('aria-pressed')).join(), says = document.querySelector('.c3d-key-says').textContent; k[3].click(); return { on, says, back: [...k].every((x) => x.getAttribute('aria-pressed') === 'false') }; });
+  check(only.on === 'false,false,false,true' && /Nobody knows/.test(only.says) && only.back, `How sure are we?: one colour alone, with what it means ("${only.says}")`);
   await F(() => document.querySelector('.c3d .switch-input').click());
   await F(() => { const r = document.querySelector('.c3d-slider'); r.value = '15'; r.dispatchEvent(new Event('input', { bubbles: true })); });
   await wait(300);

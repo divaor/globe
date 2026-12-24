@@ -28,7 +28,9 @@ export const CLIPS = {
   push: { rows: 32, seconds: 1 },
   drive: { rows: 16, seconds: 6 },
   carry: { rows: 32, seconds: 1 },
+  bear: { rows: 12, seconds: 7 },
   hold: { rows: 32, seconds: 1 },
+  clasp: { rows: 12, seconds: 7 },
   tread: { rows: 32, seconds: 1.5 },
   sweep: { rows: 32, seconds: 1.9 },
   // Work outside the walls (Phase 4, step 4).
@@ -150,6 +152,20 @@ function seated(p: number, m: Manner): Moment {
 }
 const bump = (p: number, at: number, wide: number) => { const d = Math.abs(((p - at + 1.5) % 1) - 0.5) / wide; return d < 1 ? (1 + Math.cos(d * Math.PI)) / 2 : 0; };
 
+/** The right arm round a jug on the shoulder: the elbow ahead, the hand up on its side. crowd.ts puts the jug against that hand. */
+function jugArm(o: Moment, m: Manner, s: number) {
+  o.free.upperarm_r = q(88 + 1.2 * s, 13, 14); o.turn.lowerarm_r = q(122.5, -3, 0); o.turn.hand_r = q(-6.5, -18, 1);
+  // (Leaning away from it a little, the head more.)
+  o.turn.spine_02 = q(-m.stoop * 0.4, 0, -1.5); o.turn.spine_03 = q(-m.stoop * 0.4, 0, -1.5);
+  o.turn.neck_01 = q(m.stoop * 0.6, 0, -4); o.turn.head = q(1 + m.stoop * 0.5, 4, -5);
+  return o;
+}
+/** Both forearms out before the belt, the hands together under what lies on them. */
+function armsOut(o: Moment, s: number) {
+  for (const [a, sx] of [['l', 1], ['r', -1]] as const) { o.free[`upperarm_${a}`] = q(9 + s, 0, 3 * sx); o.turn[`lowerarm_${a}`] = q(80, -34 * sx, 0); o.turn[`hand_${a}`] = q(4, -12 * sx, 0); }
+  return o;
+}
+
 const POSES: Record<Clip, (p: number, m: Manner) => Moment> = {
   walk,
   run,
@@ -163,18 +179,14 @@ const POSES: Record<Clip, (p: number, m: Manner) => Moment> = {
   // A jug on the right shoulder, the hand up to steady it, the other arm out a little for balance.
   carry: (p, m) => {
     const o = walk(p, { ...m, stride: m.stride * 0.95, arms: m.arms * 0.6 }), s = Math.sin(p * TAU);
-    o.free.upperarm_r = q(118 + 1.5 * s, 0, -24); o.turn.lowerarm_r = q(112, 20, 0); o.turn.hand_r = q(-18);
-    o.free.upperarm_l = q(2 + 7 * s * m.arms, 0, 13); o.turn.lowerarm_l = q(16, 0, 0);
-    o.turn.spine_02 = q(-m.stoop * 0.4, 0, 2.5); o.turn.spine_03 = q(-m.stoop * 0.4, 0, 2.5);
-    o.turn.head = q(1 + m.stoop * 0.5, 7, -3);
-    return o;
+    o.free.upperarm_l = q(2 + 7 * s * m.arms, 0, 8); o.turn.lowerarm_l = q(12, 0, 0);
+    return jugArm(o, m, s);
   },
+  // The same, standing: a cart goes by.
+  bear: (p, m) => jugArm(standing(p, m, 1, 0.5), m, Math.sin(p * TAU)),
   // Something in both arms, before the belt: a loaf, folded cloth.
-  hold: (p, m) => {
-    const o = walk(p, { ...m, stride: m.stride * 0.95, arms: 0 }), s = Math.sin(p * TAU);
-    for (const [a, sx] of [['l', 1], ['r', -1]] as const) { o.free[`upperarm_${a}`] = q(9 + s, 0, 3 * sx); o.turn[`lowerarm_${a}`] = q(80, -34 * sx, 0); o.turn[`hand_${a}`] = q(4, -12 * sx, 0); }
-    return o;
-  },
+  hold: (p, m) => armsOut(walk(p, { ...m, stride: m.stride * 0.95, arms: 0 }), Math.sin(p * TAU)),
+  clasp: (p, m) => armsOut(standing(p, m, 1, 0.5), Math.sin(p * TAU)),
   // Sweeping: both hands on the broom before them, the trunk turning with it (crowd.ts holds the broom to match).
   sweep: (p, m) => {
     const o = standing(p, m, 1, 0.6), s = Math.sin(p * TAU);

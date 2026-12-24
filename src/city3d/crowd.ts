@@ -3,8 +3,9 @@
 // when they meet someone, stand at a shop or in the forum as long as their day has them there, and go in again. The clock
 // goes on by itself; when the slider jumps, everyone is at once where that hour finds them.
 import * as THREE from 'three';
+import { RoundedBoxGeometry } from 'three/examples/jsm/geometries/RoundedBoxGeometry.js';
 import { MeshStandardNodeMaterial } from 'three/webgpu';
-import { Day, playerAt, type Do, type Game, type Load, type Soul } from './day';
+import { Day, playerAt, type Do, type Game, type Load, type Soul, type Stay } from './day';
 import type { Folk, Who } from './folk';
 import type { Clip } from './gait';
 import { NOTICE, STALL } from './lives';
@@ -19,11 +20,15 @@ const BODIES = { full: 300, light: 230 }, KEEPER = 45;
 const SHOWN: Record<Do, 'counter' | 'look' | 'stand' | 'talk' | 'listen' | 'nuts' | 'tread' | 'sweep'> = { in: 'stand', counter: 'counter', look: 'look', stand: 'stand', talk: 'talk', listen: 'listen', nuts: 'nuts', ball: 'stand', tag: 'stand', tread: 'tread', sweep: 'sweep' };
 /** How they walk with something to carry. */
 const LADEN: Record<Load, Clip> = { jug: 'carry', bread: 'hold', cloth: 'hold' };
+/** And how they stand with it, while a cart passes. */
+const HALT: Record<Load, Clip> = { jug: 'bear', bread: 'clasp', cloth: 'clasp' };
+/** How far apart two people walk who go side by side or pass each other (m). */
+const ROOM = 0.68;
 /** The ball game: how long each has the ball (s), and how much of that it flies. */
 const TURN = 1.6, FLIES = 1.22;
 
 interface Body {
-  who: Who; soul: Soul | null; /** the stay they are at, or on the way to */ i: number;
+  who: Who; /** which of the bodies */ n: number; soul: Soul | null; /** the stay they are at, or on the way to */ i: number;
   lane: Lane | null; s: number; pace: number; /** a word with someone they met (s left) */ pause: number; to: Body | null; met: Body | null;
   /** how far they step aside for those who come towards them (m), and that as it is now: round a corner it turns with them */ dodge: number; ox: number; oz: number;
   going: boolean; /** at the kerb, for a cart to pass */ waits: boolean;
@@ -63,14 +68,15 @@ export function townOf79(view: City3DView, folk: Folk, day: Day): (dt: number) =
   for (let i = 0; i < BODIES.full; i++) {
     const who = folk.add('worker', wearThen(r, 'worker'), 1, r());
     who.on = false; who.here = 0;
-    const b: Body = { who, soul: null, i: 0, lane: null, s: 0, pace: 1, pause: 0, to: null, met: null, dodge: 0, ox: 0, oz: 0, going: false, waits: false };
+    const b: Body = { who, n: i, soul: null, i: 0, lane: null, s: 0, pace: 1, pause: 0, to: null, met: null, dodge: 0, ox: 0, oz: 0, going: false, waits: false };
     bodies.push(b); spare.push(b);
   }
   const ground = feet(view, 'then'), lanes = new Map<number, Lane>(), play = new Play(view, folk, day.games), things = new Things(view, folk);
   const people = new Map(bodies.map((b) => [b.who, b]));
   view.crowd = { body: (s) => by.get(s)?.who ?? null, soul: (w) => people.get(w)?.soul ?? null };
-  /** How they walk: with what they carry on this way, if anything. */
-  const gait = (b: Body): Clip => { const load = b.lane && b.soul!.stays[b.i].with; return load ? LADEN[load] : 'walk'; };
+  /** What they carry on this way, if anything; and how they walk with it. */
+  const load = (b: Body) => (b.lane ? b.soul!.stays[b.i].with : undefined);
+  const gait = (b: Body): Clip => { const l = load(b); return l ? LADEN[l] : 'walk'; };
   const laneOf = (s: Soul, i: number) => {
     const k = s.id * 64 + i;
     let l = lanes.get(k);
@@ -151,8 +157,36 @@ export function townOf79(view: City3DView, folk: Folk, day: Day): (dt: number) =
       else if (at.i !== b.i || at.s >= 0 || b.lane) put(b, b.soul, at.i, at.s, 1);
     }
     gather(hour, true);
+    // (Those side by side are so from the first.)
+    for (const b of bodies) if (b.soul && b.lane) { const q = b.lane.at(b.s); b.dodge = aside(b, q); b.ox = -q.dz * b.dodge; b.oz = q.dx * b.dodge; }
+    for (const b of bodies) if (b.soul && b.lane) { b.who.x += b.ox; b.who.z += b.oz; }
   };
 
+  /** How far somebody on their way (`q`: where that has them, and which way it goes) keeps to the side, + to their right, for those
+   * near by: for whoever comes towards them, each to their own right; for whoever is slower ahead; and for whoever walks beside
+   * them the same way, so that two people don't walk in one place. */
+  const aside = (b: Body, q: { x: number; z: number; dx: number; dz: number }) => {
+    let much = 0, beside = 0;
+    for (const o of bodies) {
+      if (o === b || !o.soul) continue;
+      const ex = o.who.x - b.who.x, ez = o.who.z - b.who.z;
+      if (ex > 3.6 || ex < -3.6 || ez > 3.6 || ez < -3.6) continue;
+      const ahead = ex * q.dx + ez * q.dz, side = ez * q.dx - ex * q.dz;
+      if (ahead < -0.6 || ahead > 3.5 || side > ROOM || side < -ROOM) continue;
+      const turned = Math.cos(o.who.yaw - b.who.yaw), going = !!o.lane && o.pause <= 0;
+      if (going && turned > 0.3 && ahead < 0.6) {
+        // From where their ways have them, not from where they are: or each would come back as soon as there is room.
+        const a = o.lane!.at(o.s), l = (a.z - q.z) * q.dx - (a.x - q.x) * q.dz, left = Math.abs(l) < 0.06 ? (o.n < b.n ? -1 : 1) : Math.sign(l);
+        beside += -left * Math.max(0, ROOM - Math.abs(l)) * 0.5;
+        continue;
+      }
+      // (Until they are past.)
+      if (ahead < -0.25) continue;
+      const towards = going && turned < -0.3;
+      if (!going || towards || o.soul.speed < b.soul!.speed) much += towards || side <= 0 ? ROOM + side : side - ROOM;
+    }
+    return Math.max(-0.8, Math.min(0.8, much + beside));
+  };
   const walk = (b: Body, dt: number, you: { x: number; z: number } | null) => {
     const w = b.who, l = b.lane!, soul = b.soul!;
     if (b.pause > 0) {
@@ -165,24 +199,12 @@ export function townOf79(view: City3DView, folk: Folk, day: Day): (dt: number) =
     // A cart or a loaded animal goes first.
     if (w.lod < 2 && view.animals) {
       const a = l.at(b.s + 0.05), stop = view.animals.traffic.inWay(w.x, w.z, a.dx, a.dz, soul.speed);
-      if (stop !== b.waits) { b.waits = stop; folk.doing(w, stop ? 'stand' : gait(b)); if (!stop) b.pace = 0.2; }
+      if (stop !== b.waits) { const l = load(b); b.waits = stop; folk.doing(w, stop ? (l ? HALT[l] : 'stand') : gait(b)); if (!stop) b.pace = 0.2; }
       if (stop) { folk.go(w, dt, 0); return; }
     } else if (b.waits) { b.waits = false; folk.doing(w, gait(b)); }
     b.pace = Math.min(1, b.pace + dt * 1.6);
     const v = soul.speed * b.pace, q = l.at((b.s += v * dt));
-    // Aside for whoever comes the other way, each to their own right, and for whoever is slower ahead; near by only.
-    let aside = 0;
-    if (w.lod < 2) for (const o of bodies) {
-      if (o === b || !o.soul) continue;
-      const ex = o.who.x - w.x, ez = o.who.z - w.z;
-      if (ex > 2.6 || ex < -2.6 || ez > 2.6 || ez < -2.6) continue;
-      const ahead = ex * q.dx + ez * q.dz, side = ez * q.dx - ex * q.dz;
-      if (ahead < 0.1 || ahead > 2.5 || side > 0.62 || side < -0.62) continue;
-      const towards = !!o.lane && o.pause <= 0 && Math.cos(o.who.yaw - w.yaw) < -0.3;
-      if (!o.lane || o.pause > 0 || towards || o.soul.speed < soul.speed) aside += towards || side <= 0 ? 0.62 + side : side - 0.62;
-      // (Side: + to their right, as they walk.)
-    }
-    b.dodge += (Math.max(-0.7, Math.min(0.7, aside)) - b.dodge) * Math.min(1, dt * 3.2);
+    if (w.lod < 2) b.dodge += (aside(b, q) - b.dodge) * Math.min(1, dt * 4.5);
     // (No faster than a quick step sideways, also where the way turns.)
     const ax = -q.dz * b.dodge - b.ox, az = q.dx * b.dodge - b.oz, off = Math.hypot(ax, az), by = off > 0 ? Math.min(1, (dt * 1.3) / off) : 0;
     b.ox += ax * by; b.oz += az * by;
@@ -222,13 +244,13 @@ export function townOf79(view: City3DView, folk: Folk, day: Day): (dt: number) =
   };
   /** Two who meet and are both walking stop now and then for a word. */
   let turn = 0;
-  const busy = (s: Soul) => !!s.life || !!s.with || s === view.following?.soul; // (their day is told by the minute)
+  const busy = (b: Body) => { const s = b.soul!; return !!s.life || !!s.with || s === view.following?.soul || !!load(b); }; // (their day is told by the minute, or their hands are full)
   const meetings = () => {
     for (let n = 0; n < 12; n++) {
       const a = bodies[turn++ % bodies.length];
-      if (!a.soul || busy(a.soul) || !a.lane || a.pause > 0 || a.pace < 1 || a.going || a.s < 4 || a.s > a.lane.len - 4) continue;
+      if (!a.soul || busy(a) || !a.lane || a.pause > 0 || a.pace < 1 || a.going || a.s < 4 || a.s > a.lane.len - 4) continue;
       for (const b of bodies) {
-        if (b === a || !b.soul || busy(b.soul) || !b.lane || b.pause > 0 || b.pace < 1 || b.going || a.met === b) continue;
+        if (b === a || !b.soul || busy(b) || !b.lane || b.pause > 0 || b.pace < 1 || b.going || a.met === b) continue;
         const d = Math.hypot(a.who.x - b.who.x, a.who.z - b.who.z);
         if (d > 1.7 || d < 0.7 || Math.cos(a.who.yaw - b.who.yaw) > -0.7) continue;
         a.met = b; b.met = a;
@@ -261,7 +283,7 @@ export function townOf79(view: City3DView, folk: Folk, day: Day): (dt: number) =
     meetings();
     play.end(time);
     things.begin();
-    for (const b of bodies) if (b.soul && b.who.lod < 2) { const st = b.soul.stays[b.i]; if (b.who.here <= 0.5) continue; if (st.with) things.put(b.who, st.with, !!b.lane && b.pause <= 0, !!st.rim); if (!b.lane && b.who.clip === 'sweep') things.sweep(b.who); }
+    for (const b of bodies) if (b.soul && b.who.lod < 2) { const st = b.soul.stays[b.i]; if (b.who.here <= 0.5) continue; if (st.with) things.put(b.who, st.with, b.lane ? null : st, b.lane && b.i ? b.soul.stays[b.i - 1] : null); if (!b.lane && b.who.clip === 'sweep') things.sweep(b.who); }
     things.end();
   };
 }
@@ -270,11 +292,12 @@ export function townOf79(view: City3DView, folk: Folk, day: Day): (dt: number) =
  * cloth. And the stall one of the fullers treads in: a tub between two low walls. */
 class Things {
   private readonly of: Record<Load | 'broom', THREE.InstancedMesh>;
-  /** How far before someone at a fountain its rim is, and how high (m), by where they stand. */
-  private readonly rims = new Map<string, [number, number]>();
+  /** Where on the fountain's rim someone sets their jug down, by their place at it. */
+  private readonly rims = new Map<Stay, THREE.Vector3>();
   private readonly a = new THREE.Vector3(); private readonly up = new THREE.Vector3(); private readonly quat = new THREE.Quaternion(); private readonly one = new THREE.Vector3(1, 1, 1);
   private readonly m = new THREE.Matrix4();
   private readonly turn = new THREE.Matrix4();
+  private readonly other = new THREE.Vector3();
   constructor(private readonly view: City3DView, private readonly folk: Folk) {
     const town = view.townLight!, thing = (g: THREE.BufferGeometry, colour: number, n: number, rough = 0.85, map: THREE.Texture | null = null) => {
       const m = new MeshStandardNodeMaterial({ color: colour, roughness: rough, side: THREE.DoubleSide, map });
@@ -288,7 +311,7 @@ class Things {
     const lathe = (p: [number, number][], n: number) => new THREE.LatheGeometry(p.map(([r, y]) => new THREE.Vector2(r, y)), n);
     // A clay water jug some 37 cm high, with its handle; a loaf like those found in the ovens; a pile of folded wool.
     const jug = merged([lathe([[0.001, 0], [0.055, 0], [0.1, 0.07], [0.125, 0.15], [0.11, 0.22], [0.06, 0.28], [0.045, 0.31], [0.058, 0.36], [0.062, 0.37], [0.05, 0.365], [0.036, 0.31]], 18), new THREE.TorusGeometry(0.062, 0.011, 6, 12, Math.PI * 1.05).rotateZ(-Math.PI / 2).translate(0.075, 0.27, 0)]);
-    this.of = { jug: thing(jug, 0xa8653f, 40), bread: thing(lathe([[0.001, 0], [0.09, 0], [0.105, 0.025], [0.1, 0.052], [0.085, 0.06], [0.06, 0.075], [0.001, 0.082]], 16), 0x8d5a2c, 24), cloth: thing(new THREE.BoxGeometry(0.38, 0.13, 0.26, 3, 3, 3), 0xe9e4d4, 6, 0.95),
+    this.of = { jug: thing(jug, 0xa8653f, 40), bread: thing(lathe([[0.001, 0], [0.09, 0], [0.105, 0.025], [0.1, 0.052], [0.085, 0.06], [0.06, 0.075], [0.001, 0.082]], 16), 0x8d5a2c, 24), cloth: thing(folded(), 0xe9e4d4, 6, 0.95),
       // A stick with a bundle of twigs, 1.3 m long, standing on its end.
       broom: thing(merged([new THREE.CylinderGeometry(0.012, 0.012, 1.1, 6).translate(0, 0.75, 0), new THREE.CylinderGeometry(0.02, 0.085, 0.34, 9).translate(0, 0.17, 0)]), 0x8a6b41, 4) };
     this.stall(view, thing);
@@ -325,32 +348,52 @@ class Things {
     for (const [g, c, r] of [[walls, 0xb9ad98, 0.95], [tub, 0x9b5f42, 0.8], [water, 0xbdb8a6, 0.35]] as const) { const o = thing(g, c, 1, r); o.setMatrixAt(0, at); o.count = 1; o.visible = true; }
   }
   begin() { for (const o of Object.values(this.of)) o.count = 0; }
-  /** `rim`: set down before them, on the fountain's rim. */
-  put(w: Who, load: Load, walking: boolean, rim: boolean) {
-    const o = this.of[load], s = Math.sin(w.yaw), c = Math.cos(w.yaw);
-    if (o.count >= o.instanceMatrix.count || (!walking && !(rim && load === 'jug'))) return;
-    // From their feet: to their left, up, ahead (m).
-    const [sx, sy, sz] = this.folk.shoulders[w.kind], bob = walking ? 0.012 * Math.cos(w.at * Math.PI * 4) : 0;
-    const [l, u, f] = load === 'jug' ? (walking ? [sx - 0.03, sy + 0.045 + bob, sz + 0.02] : this.rim(w)) : [0, sy - 0.4 + bob, 0.27];
-    const k = w.scale, x = w.x + (c * l + s * f) * k, z = w.z + (-s * l + c * f) * k;
-    this.turn.makeRotationY(w.yaw);
-    if (load === 'jug' && walking) this.turn.multiply(this.m.makeRotationZ(0.22));
-    o.setMatrixAt(o.count++, this.m.copy(this.turn).setPosition(x, w.y + u * k, z));
-  }
-  /** The middle of the fountain's rim before someone: to their left, up, ahead (for a person of scale 1). */
-  private rim(w: Who): [number, number, number] {
-    const key = `${w.x.toFixed(1)},${w.z.toFixed(1)}`;
-    let r = this.rims.get(key);
-    if (!r) {
+  /** What somebody carries: held as they go; or, at a fountain (`at`), its jug set down on the rim. Between the two (`from`: the
+   * stay they come from) it goes with the movement. */
+  put(w: Who, load: Load, at: Stay | null, from: Stay | null) {
+    const o = this.of[load], jug = load === 'jug';
+    if (o.count >= o.instanceMatrix.count || (at && !(at.rim && jug))) return;
+    const { a, other, turn, m } = this, size = jug ? 0.25 + 0.75 * ((this.folk.shoulders[w.kind][1] * w.scale) / 1.341) : 1;
+    // How far it is on its way: 1 in their hands, 0 on the rim.
+    const f = w.fade * w.fade * (3 - 2 * w.fade), held = at ? f : jug && from?.rim ? 1 - f : 1, rim = at ?? from;
+    let tilt = 0;
+    if (held > 0) {
       const s = Math.sin(w.yaw), c = Math.cos(w.yaw);
-      let from = NaN, to = NaN, top = 0.8;
-      for (let d = 0.3; d < 1.4; d += 0.05) {
-        const y = (this.view.groundAt(w.x + s * d, w.z + c * d, 'then', w.y + 1.3) ?? -9) - w.y;
-        if (y > 0.4 && y < 1.2) { if (!(from === from)) { from = d; top = y; } to = d; } else if (from === from) break;
+      this.folk.bone(w, 'hand_r', m); a.set(0, -0.09, 0).applyMatrix4(m);
+      if (jug) {
+        // On the shoulder, against the hand's palm: towards the neck from there, and a little back.
+        const d = 0.143 * size, l = 0.78 * d, back = -0.62 * d;
+        a.x += c * l + s * back; a.z += -s * l + c * back; a.y = Math.max(w.y + (this.folk.shoulders[w.kind][1] + 0.05) * w.scale, a.y - 0.14 * size);
+        tilt = 0.1;
+      } else {
+        // On both hands, and against the body.
+        this.folk.bone(w, 'hand_l', m); a.add(other.set(0, -0.09, 0).applyMatrix4(m)).multiplyScalar(0.5);
+        const back = load === 'cloth' ? -0.015 : -0.03;
+        a.x += s * back; a.z += c * back; a.y += 0.035;
       }
-      this.rims.set(key, (r = from === from ? [(from + to) / 2, top] : [0.72, 0.8]));
     }
-    return [0, r[1] / w.scale, r[0] / w.scale];
+    if (held < 1) { const r = this.rim(rim!, w.y); if (held > 0) a.lerp(r, 1 - held); else a.copy(r); }
+    turn.makeRotationY(w.yaw);
+    if (tilt) turn.multiply(m.makeRotationZ(tilt * held));
+    if (size !== 1) turn.scale(this.up.setScalar(size));
+    o.setMatrixAt(o.count++, m.copy(turn).setPosition(a));
+  }
+  /** The place on a fountain's rim before somebody at it: by their place, not by where they are just then, or which way they still
+   * turn (the jug was left in the air beside the basin). */
+  private rim(at: Stay, y: number): THREE.Vector3 {
+    let r = this.rims.get(at);
+    if (!r) {
+      const s = Math.sin(at.yaw), c = Math.cos(at.yaw), high = (d: number) => this.view.groundAt(at.p[0] + s * d, at.p[1] + c * d, 'then', y + 1.3) ?? -9;
+      let from = NaN, top = y + 0.8, wide = 0;
+      for (let d = 0.3; d < 1.6; d += 0.03) {
+        const h = high(d);
+        if (!(from === from)) { if (h > y + 0.4 && h < y + 1.2) { from = d; top = h; } } else if (Math.abs(h - top) < 0.04) wide = d - from; else break;
+      }
+      // (In the middle of a narrow rim, and on a broad one near its edge.)
+      const d = from === from ? from + Math.min(wide / 2, 0.14) : 0.72;
+      this.rims.set(at, (r = new THREE.Vector3(at.p[0] + s * d, top, at.p[1] + c * d)));
+    }
+    return r;
   }
   /** The broom of someone sweeping: from between their hands to the floor before them, from side to side with them. */
   sweep(w: Who) {
@@ -364,6 +407,29 @@ class Things {
   end() { for (const o of Object.values(this.of)) { o.visible = o.count > 0; if (o.count) o.instanceMatrix.needsUpdate = true; } }
 }
 const UP = new THREE.Vector3(0, 1, 0);
+/** A toga folded up to be carried over both arms: four folds, one on the other, each a soft slab of its own, and the last one's end
+ * hanging down before their hands. */
+function folded(): THREE.BufferGeometry {
+  const parts: THREE.BufferGeometry[] = [];
+  for (let i = 0; i < 4; i++) {
+    const g = new RoundedBoxGeometry(0.4 - i * 0.012, 0.03, 0.25 - (i % 2) * 0.016, 3, 0.0145), p = g.getAttribute('position');
+    for (let k = 0; k < p.count; k++) {
+      const x = p.getX(k), z = p.getZ(k);
+      // (It sags over the arms at its ends, and no fold lies quite flat.)
+      p.setXYZ(k, x + (i % 2 ? 0.006 : -0.005), p.getY(k) + 0.016 + i * 0.027 + 0.004 * Math.sin(x * 23 + i * 2) * Math.cos(z * 17 + i) - 0.55 * Math.max(0, Math.abs(x) - 0.13) ** 2, z + 0.007 * Math.sin(i * 2.3));
+    }
+    g.computeVertexNormals();
+    parts.push(g);
+  }
+  const hang = new THREE.PlaneGeometry(0.36, 0.3, 18, 10), p = hang.getAttribute('position');
+  for (let k = 0; k < p.count; k++) {
+    const x = p.getX(k), u = Math.max(0, (0.15 - p.getY(k)) / 0.3); // (0 at the top, 1 at the hem)
+    p.setXYZ(k, x * (1 - 0.1 * u), 0.105 - 0.3 * u * u ** 0.15, 0.115 + 0.02 * Math.sin(Math.min(1, u * 5) * 1.57) + (0.006 + 0.012 * u) * Math.sin(x * 46 + u));
+  }
+  hang.computeVertexNormals();
+  parts.push(hang);
+  return merged(parts);
+}
 /** Several shapes as one. */
 function merged(list: THREE.BufferGeometry[]): THREE.BufferGeometry {
   const parts = list.map((g) => (g.index ? g.toNonIndexed() : g)), n = parts.reduce((a, g) => a + g.getAttribute('position').count, 0), out = new THREE.BufferGeometry();

@@ -1130,13 +1130,19 @@ html.t3d-open .zoombar, html.t3d-open .dock, html.t3d-open .chips, html.t3d-open
 .c3d-fps:empty { display: none; }
 .c3d-status:empty { display: none; }
 .c3d-status { font-size: var(--fs-sm); font-weight: 650; }
-.c3d-legend { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: var(--fs-sm); }
+.c3d-legend { display: flex; flex-wrap: wrap; gap: 6px; font-size: var(--fs-sm); }
 .c3d-legend[hidden] { display: none; }
-.c3d-key { display: inline-flex; align-items: center; gap: 5px; }
-.c3d-key i { width: 11px; height: 11px; border-radius: var(--r-xs); display: inline-block; }
+.c3d-legend:not([hidden]) ~ .c3d-hint { display: none; }
+.c3d-key { display: inline-flex; align-items: center; gap: 6px; min-height: 32px; padding: 2px 10px; border: 1px solid var(--line-strong); border-radius: var(--r-pill); background: none; color: inherit; font: inherit; cursor: pointer; }
+.c3d-key[aria-pressed="true"] { border-color: currentColor; font-weight: 700; }
+.c3d-key.off { opacity: 0.6; }
+.c3d-key i, .c3d-sure i { width: 11px; height: 11px; border-radius: var(--r-xs); display: inline-block; }
+.c3d-sure i { margin-right: 6px; }
+.c3d-key-says { flex-basis: 100%; }
 .c3d-labels { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
 .c3d-label { position: absolute; left: 0; top: 0; font-size: var(--fs-sm); font-weight: 800; color: #fff; text-shadow: 0 0 3px rgba(0,0,0,.9), 0 0 6px rgba(0,0,0,.6); white-space: nowrap; transform-origin: 0 0; margin: -8px 0 0 -40px; width: 80px; text-align: center; overflow: visible; display: flex; justify-content: center; }
-.c3d-card { position: absolute; left: 12px; right: 12px; bottom: calc(168px + var(--safe-b, 0px)); max-width: 560px; max-height: 42vh; overflow: auto; margin: 0 auto; padding: 10px 14px; border-radius: var(--r-md); }
+/* (Over the lower panel, however high that is: viewer.ts measures it.) */
+.c3d-card { position: absolute; left: 12px; right: 12px; bottom: calc(var(--c3d-foot, 148px) + 20px + var(--safe-b, 0px)); max-width: 560px; max-height: 42vh; overflow: auto; margin: 0 auto; padding: 10px 14px; border-radius: var(--r-md); }
 .c3d-card[hidden] { display: none; }
 .c3d-card h3 { margin: 0; font-size: var(--fs-lg, 17px); }
 .c3d-card p { margin: 6px 0 0; font-size: var(--fs-sm); line-height: 1.45; opacity: .8; }
@@ -2308,7 +2314,6 @@ button.rel-row { cursor: pointer; }
 .c3d-life p.c3d-life-title { margin-top: 8px; font-size: var(--fs-md); }
 .c3d-card:not([hidden]) + .c3d-life { display: none; }
 .c3d-following .c3d-hint { display: none; }
-.c3d-following .c3d-card { bottom: calc(128px + var(--safe-b, 0px)); }
 @media (max-width: 640px) { .c3d-goto { max-width: 44vw; } }
 .c3d-life-nav { justify-content: space-between; margin-top: 6px; }
 .c3d-life-nav .icon-btn:disabled { opacity: .35; }

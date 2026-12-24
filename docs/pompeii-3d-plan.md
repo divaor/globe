@@ -1220,8 +1220,8 @@ same all year; those at work can't be followed.
 
 | Step | What it brings | Status |
 |---|---|---|
-| 1. Guided tours, and smaller apps | Three tours of the town, the last stop of one telling the eruption; the phone apps without the four extra dates' light | Built |
-| 2. A quiz, and How sure are we? | Questions about Pompeii in the app's quizzes; a clearer legend, and what the evidence is for each building; a last look at the translations | Planned |
+| 1. Guided tours, and smaller apps | Three tours of the town, the last stop of one telling the eruption; the phone apps without the four extra dates' light | Built (pull request 157) |
+| 2. A quiz, How sure are we?, and mending | Questions about Pompeii in the app's quizzes; a clearer legend, and what the evidence is for each building; no more standing still before today's ruins; the Herculaneum Gate and the water tower; jugs and people; a last look at the translations | Built |
 
 **Decided** (2026-12-24): the eruption is told in words, as the last stop of a tour, with no scene of it and no victims; no fade
 between AD 79 and today, because Compare already does that job; the phone apps fetch the light of the four extra dates when somebody picks
@@ -1263,20 +1263,53 @@ were, what the painted room shows and what the ship on the tomb means, and that 
   `native.mjs`: both sides agree on which files the apps leave out.
 
 **Measured** (headless Edge on a desktop with an RTX 4070 SUPER, WebGPU): a stop is reached in 2.5 to 11 s, at 5 to 12 ms a frame on the
-full tier and 1 to 3 ms on the light tier at a phone's size; the first time today's ruins or Compare are shown the picture stands still for 0.6 to 2 s
-before the camera sets off. The usual views are as fast as before. `npx cap copy android` left 88 files (33.8 MB) out: 240 MB of data in the
+full tier and 1 to 3 ms on the light tier at a phone's size. (The first time today's ruins or Compare were shown the picture stood still for 0.6 to
+2 s before the camera set off: mended in step 2.) The usual views are as fast as before. `npx cap copy android` left 88 files (33.8 MB) out: 240 MB of data in the
 app's copy, 272 MB on the website. The apps' way of fetching a date was tried in a browser made to look like an app, with and without a
 connection. Not yet tried on a phone, nor in a real app.
 
-**Still short:** the tours do not play by themselves; the water tower by the Vesuvius Gate is drawn as an ordinary house, so that its stop is seen from the air,
-and the Herculaneum Gate has one arch in place of three (both need a new build of the town); a tour cannot be shared as a link.
+**Still short:** the tours do not play by themselves; a tour cannot be shared as a link.
 
-### What step 2 covers
+### Step 2: A quiz, How sure are we?, and mending (built)
 
-- **A quiz** about Pompeii, using the app's quizzes.
-- **How sure are we? polished:** a clearer legend, and what the evidence is for each building.
-- **Translations:** already done release by release in five languages, so this is a final check.
-- **Downloading the city ahead** for offline use, if wanted.
+**What it brings.**
+
+- **How well do you know Pompeii?,** a quiz among the app's own: 23 questions, ten at a time. After each answer comes the reason, and See it in 3D opens the
+  town at the very place; closing it goes back to the quiz. It is in the town's list of tours too. What is debated is asked about as such: where the harbour
+  was, the month of the eruption.
+- **How sure are we?:** tap one of the four colours to see it alone, the rest in grey, with what it means. Every building's card says how sure we are of the
+  part that was tapped, and what the drawing of such a building rests on.
+- **The Herculaneum Gate** with its three passages and the open court between its vaults, 14 by 18 m, and as it stands today, the middle arch fallen. One can
+  walk through all three. **The water tower** by the Vesuvius Gate with its brick front, three blind arches and three pipes. The tour now stops before it.
+- **No more standing still** the first time today's ruins or Compare are shown.
+- **Jugs, bundles and people** (Diego's phone, 2026-12-24): a jug sits on the shoulder with the hand on it, and stands on the fountain's rim, not beside it;
+  a toga is folded cloth over both arms; two people going the same way walk side by side, not in one place.
+- **The translations** read through once more in all four: about 200 corrections, most of them European Portuguese in the farms' and villas' texts.
+
+**What it rests on.** The gate: Overbeck and Mau 1884 (14 m wide; 4.40 m for the road, 1.35 for each side; the court; the white stucco over a black foot),
+Breton and Dyer (its depth, the side vaults' heights), Mau's plan. The water tower: the plan of 1903 (Notizie degli Scavi), Olsson (the chamber, the pipes),
+OpenStreetMap's outline. **Imagined or estimated:** the gate above its side arches; the tower's height (5 m, from photographs) and its flat roof. The tower
+stands a step or two west of its true place, and is half a metre narrower: the model's street is wider there than the real one.
+
+**How it is made.**
+
+- `ahead.ts`: every surface is drawn by a program of its own, and today's ruins and Compare needed some 40 and 80 of them made at once. They are now made beside
+  the drawing, a few at a time, in the first half minute after the town is there (a sixth of the time at most). A thing whose program isn't ready yet is left
+  out of the picture for a few frames, and never holds it up.
+- `gate.mjs`: the two buildings. The imagined houses that stood where they do give way; two are drawn anew, smaller, after all the others and by a chance of their
+  own, so that no other house, shop or door changed.
+- `quiz.ts`, `sure.ts`: the questions; the four colours and the evidence, in words. A new surface, brick (`colours.ts`).
+- `pompeii-tours.mjs` also walks through the gate's three passages, then and today, and tries the quiz and the evidence.
+
+**Measured** (headless Edge on a desktop with an RTX 4070 SUPER): the first showing of today's ruins from 3.6 s of standing still to none on WebGPU and 0.1 s on
+WebGL 2; Compare from 3 to 5 s to 0.06. While that is being made ready a frame from the air takes 12.9 ms in place of 10.4. The usual views are as fast as before
+(air 10.4 ms, crossroads 10.9, forum 8.4, harbour 5.1, tombs 5.8, Mysteries 4.8). At the crossroads, people overlapped for 1.0 s in half a minute, 2.4 before.
+Not yet tried on a phone.
+
+**The town's files** had to be built again, with the light of all five dates: 67 MB of changed files in the repository's history, more than the 30 MB of
+earlier builds, which had one date.
+
+**Not done:** downloading the city ahead for offline use. The apps carry all of it but four dates' light.
 
 ## Phase 6: The second city (planned)
 
@@ -1376,6 +1409,9 @@ and the Herculaneum Gate has one arch in place of three (both need a new build o
 | `src/city3d/beast-day.ts`, `animals.ts` | The animals and carts: their trips and their day; those near you, on their way |
 | `src/city3d/lives.ts`, `life-texts.ts`, `follow.ts` | The four people to follow: their stops, their stories, the camera and the panel |
 | `src/city3d/tour-stops.ts`, `tour-texts.ts`, `tour.ts` | The guided tours: their stops, what is told there, the panel (Phase 5) |
+| `src/city3d/quiz.ts`, `sure.ts` | The quiz's questions; How sure are we? in words (Phase 5) |
+| `src/city3d/ahead.ts` | Today's ruins and Compare made ready while AD 79 is looked at (Phase 5) |
+| `scripts/data/city3d/pompeii/gate.mjs` | The Herculaneum Gate and the water tower (Phase 5) |
 | `scripts/app/lean.mjs`, `src/native/sitefile.ts` | What the phone apps leave out and read from the website when it is asked for |
 | `src/city3d/roles.ts`, `folk-cards.ts` | Who is enslaved, freed or free; what a tap on somebody tells |
 | `src/city3d/hear.ts`, `sound.ts`, `sounds.ts` | What can be heard from where one stands, how it is played, the recordings |

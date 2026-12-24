@@ -40,7 +40,7 @@ const EPOCHS = ['then', 'now'];
 const ALBEDO = {
   'plaster-out': 0.42, 'plaster-in': 0.4, fresco: 0.25, notice: 0.5, roof: 0.22, wood: 0.08, paving: 0.09, basalt: 0.09, sidewalk: 0.28, kerb: 0.2,
   floor: 0.22, garden: 0.12, meadow: 0.18, sand: 0.4, slabs: 0.5, marble: 0.6, stone: 0.35, ashlar: 0.38, ruin: 0.3, ruinfloor: 0.25, column: 0.5,
-  cloth: 0.45, amphora: 0.3, basket: 0.15, produce: 0.3, water: 0.05, tree: 0.08, counter: 0.4, oven: 0.3, mill: 0.15, jar: 0.3, bronze: 0.2, plinth: 0.2,
+  cloth: 0.45, amphora: 0.3, basket: 0.15, produce: 0.3, water: 0.05, tree: 0.08, counter: 0.4, oven: 0.3, brick: 0.3, mill: 0.15, jar: 0.3, bronze: 0.2, plinth: 0.2,
 };
 const NAMES = Object.keys(ALBEDO), RHO = Float32Array.from(NAMES, (n) => ALBEDO[n]);
 /** Lit from the map of the ground, not vertex by vertex. */
