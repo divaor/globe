@@ -3,11 +3,12 @@
 // folk.ts, wear.ts and gait.ts (Phase 3; simple figures from v0.82.0 to v0.87.0); this file brings them in and says where
 // today's go.
 import { addAnimals } from './animals';
+import { countryOf79 } from './country';
 import { townOf79, townsDay } from './crowd';
 import { SPEED } from './day';
 import { Folk, type Look, type Who } from './folk';
 import type { Clip } from './gait';
-import { THEN, NOW, PEOPLE, loadBin, type City3DView, type XY } from './viewer';
+import { THEN, NOW, PEOPLE, closesAt, loadBin, type City3DView, type XY } from './viewer';
 import { Lane, feet, pick, rng, turnTo, weighted, type Feet, type Rand } from './walkers';
 import { PEOPLE_NOW, wearNow } from './wear';
 
@@ -50,8 +51,8 @@ export async function addPeople(view: City3DView) {
     view.offerLives();
     // The animals, when they are here, before the people: a leader's place is then this frame's own.
     let beasts: ((dt: number) => void) | null = null;
-    const crowd = townOf79(view, folk, day);
-    settle(folk, (dt) => { beasts?.(dt); crowd(dt); }, of);
+    const crowd = townOf79(view, folk, day), country = view.town ? countryOf79(view, folk) : null;
+    settle(folk, (dt) => { beasts?.(dt); crowd(dt); country?.(dt); }, of);
     addAnimals(view, folk, day).then((f) => { beasts = f; }, (e) => console.warn('no animals:', e));
   };
   // Those of the time on show, then the others.
@@ -141,9 +142,11 @@ function step(folk: Folk, ws: Walker[], r: Rand, dt: number, ground: Feet) {
   }
 }
 
-/** How full the site is at an hour, against its fullest: open from 9 to 17 from 15 October on, the last let in at 15:30. */
+/** How full the site is at an hour, against its fullest: open from 9 to 17 from 15 October on, the last let in at 15:30; two hours
+ * longer from 16 March (`late`). */
 const FULL: [number, number][] = [[9, 0], [9.25, 0.3], [10.5, 1], [14.75, 1], [15.75, 0.7], [16.6, 0.25], [16.95, 0]];
-function fullness(h: number) {
+function fullness(at: number, late: number) {
+  const h = at > 12 ? Math.max(12, at - late) : at;
   if (h <= FULL[0][0] || h >= FULL[FULL.length - 1][0]) return 0;
   const i = FULL.findIndex((q) => q[0] > h), [a, u] = FULL[i - 1], [b, v] = FULL[i];
   return u + ((v - u) * (h - a)) / (b - a);
@@ -172,7 +175,7 @@ function visitors(view: City3DView, folk: Folk, r: Rand): (dt: number) => void {
   let seen = view.hourSet, first = true;
   /** Those who are there at this hour: at once when the slider jumps, else coming and going one by one. */
   const open = (dt: number) => {
-    const full = fullness(view.clock), now = first || view.hourSet !== seen;
+    const full = fullness(view.hourNow, closesAt(view.info.date) - 17), now = first || view.hourSet !== seen;
     seen = view.hourSet; first = false;
     for (const w of all) {
       const o = w.who, there = w.from < full;

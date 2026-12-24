@@ -10,6 +10,7 @@ import { Few, type Plants, type Spots } from './plants';
 import { CROPS, PX, REACH, ROWS, TURN, across, back, cropCode, onWay, type Crop } from './fields';
 import { chance, smooth } from './site';
 import type { Scans } from './scans';
+import { cropsOn, type DateId } from './seasons';
 import type { Time, TownLight } from './townlight';
 
 /** How far away each is drawn whole and simplified (m), and how many of it there is room for. */
@@ -17,12 +18,15 @@ const REACHES: Record<Rowed, { near: number; mid: number; room: [number, number]
   vine: { near: 17, mid: 62, room: [1400, 6500] }, pergola: { near: 30, mid: 230, room: [90, 140] },
   cabbage: { near: 15, mid: 56, room: [260, 2600] }, onions: { near: 15, mid: 50, room: [260, 2200] }, salad: { near: 15, mid: 50, room: [260, 2200] }, flowers: { near: 22, mid: 80, room: [180, 300] },
   stubble: { near: 22, mid: 0, room: [240, 0] }, grass: { near: 20, mid: 0, room: [260, 0] },
+  wheat: { near: 14, mid: 74, room: [110, 2200] }, sheaf: { near: 26, mid: 190, room: [60, 900] },
 };
+/** The dates on which there is standing corn; how far apart the sheaves are set up (m). */
+const CORN = new Set<DateId>(['january', 'april', 'july']), SHEAVES = 9;
 /** How far from the crossroads the rows of vines are made into strips (m), how long one is at most, and the side of the squares they are drawn in. */
 const STRIPS_TO = 1500, LONG = 18, TILE = 420;
 /** The plants along a row are turned so that their own length lies along it. */
 const ALONG = -TURN;
-const [VINES, STUBBLE, PASTURE, OLIVES, ORCHARD] = (['vines', 'stubble', 'pasture', 'olives', 'orchard'] as Crop[]).map(cropCode);
+const [VINES, STUBBLE, PASTURE, OLIVES, ORCHARD, WHEAT, FALLOW] = (['vines', 'stubble', 'pasture', 'olives', 'orchard', 'wheat', 'fallow'] as Crop[]).map(cropCode);
 const BEDS: [number, Rowed][] = [[cropCode('cabbage'), 'cabbage'], [cropCode('onions'), 'onions'], [cropCode('salad'), 'salad']];
 const byte = (turn: number) => Math.round(((turn / (2 * Math.PI)) % 1 + 1) * 256) % 256;
 
@@ -40,11 +44,15 @@ export class Crops {
   private readonly tiles: { mesh: THREE.Mesh; x: number; z: number; r: number }[] = [];
   private readonly one: Spots = { n: 1, at: new Float32Array(4), traits: new Uint8Array(4), kind: new Uint8Array(1) };
 
-  static async load(file: ArrayBuffer, plants: Plants, town: TownLight, land: (x: number, z: number) => number, scans: Scans, layers: Record<Time, number>): Promise<Crops> {
-    const c = new Crops(file, plants, town, land, layers);
+  static async load(file: ArrayBuffer, date: DateId, plants: Plants, town: TownLight, land: (x: number, z: number) => number, scans: Scans, layers: Record<Time, number>): Promise<Crops> {
+    // What stands in the fields on this date, a few rows of the map at a time.
+    const rows = cropsOn(date, new Uint8Array(file, 32, PX * PX));
+    let map = rows.next();
+    for (let t = performance.now(); !map.done; map = rows.next()) if (performance.now() - t > 7) { await new Promise((r) => setTimeout(r)); t = performance.now(); }
+    const c = new Crops(file, date, map.value, plants, town, land, layers);
     // The strips, a square at a time with a pause between: together they take some 50 ms on a desktop.
-    const mat = stripMaterial(plants.u, town, 'then', scans) as THREE.Material, runs = c.runs(file);
-    for (const time of ['then', 'now'] as const) if (runs[time].length) c.strips(runs[time], time === 'then' ? mat : stripMaterial(plants.u, town, 'now', scans) as THREE.Material, layers[time], null);
+    const mat = stripMaterial(plants.u, town, 'then', scans, date) as THREE.Material, runs = c.runs(file);
+    for (const time of ['then', 'now'] as const) if (runs[time].length) c.strips(runs[time], time === 'then' ? mat : stripMaterial(plants.u, town, 'now', scans, date) as THREE.Material, layers[time], null);
     for (let z = -STRIPS_TO; z < STRIPS_TO; z += TILE) for (let x = -STRIPS_TO; x < STRIPS_TO; x += TILE) {
       const list = c.rows(x, z);
       if (list.length) { c.strips(list, mat, layers.then, [x + TILE / 2, z + TILE / 2]); await new Promise((r) => setTimeout(r)); }
@@ -52,27 +60,28 @@ export class Crops {
     return c;
   }
 
-  private constructor(private readonly file: ArrayBuffer, private readonly plants: Plants, private readonly town: TownLight, private readonly land: (x: number, z: number) => number, layers: Record<Time, number>) {
+  private constructor(private readonly file: ArrayBuffer, readonly date: DateId, map: Uint8Array, private readonly plants: Plants, private readonly town: TownLight, private readonly land: (x: number, z: number) => number, layers: Record<Time, number>) {
     const head = new Int32Array(file, 0, 6);
     if (head[0] !== 1 || head[1] !== PX || file.byteLength !== 32 + PX * PX + 8 * (head[2] + head[3]) + 12 * (head[4] + head[5])) throw new Error('not the crops’ file');
-    this.map = new Uint8Array(file, 32, PX * PX);
+    this.map = map;
     this.counts = { then: head[2], now: head[3] };
     const view = new DataView(file), from = 32 + PX * PX;
     this.spots = { then: this.read(view, from, head[2], 'then'), now: this.read(view, from + 8 * head[2], head[3], 'now') };
-    const grown = ROWED.map((k) => [growRow(k, 'near'), REACHES[k].mid ? growRow(k, 'mid') : null] as const);
+    const here = ROWED.filter((k) => (k !== 'wheat' || CORN.has(date)) && (k !== 'sheaf' || date === 'july'));
+    const grown = new Map(here.map((k) => [k, [growRow(k, 'near', date), REACHES[k].mid ? growRow(k, 'mid', date) : null] as const]));
     for (const time of ['then', 'now'] as const) {
       const material = plants.material(time), near: Partial<Record<Rowed, Few>> = {}, mid: Partial<Record<Rowed, Few>> = {};
-      ROWED.forEach((k, i) => {
+      here.forEach((k) => {
         // (Today only vines are grown here.)
         if (time === 'now' && k !== 'vine') return;
-        const [a, b] = grown[i], { room } = REACHES[k];
+        const [a, b] = grown.get(k)!, { room } = REACHES[k];
         near[k] = new Few(a, material, room[0]);
         if (b) mid[k] = new Few(b, material, room[1]);
       });
       for (const [k, f] of [...Object.entries(near), ...Object.entries(mid)] as [Rowed, Few][]) {
         f.mesh.layers.set(layers[time]);
         f.mesh.receiveShadow = true;
-        f.mesh.castShadow = f === near[k] && k !== 'stubble' && k !== 'grass' && k !== 'onions' && k !== 'salad';
+        f.mesh.castShadow = f === near[k] && k !== 'stubble' && k !== 'grass' && k !== 'onions' && k !== 'salad' && k !== 'wheat';
         f.mesh.frustumCulled = false;
         f.mesh.matrixAutoUpdate = false;
         this.objects.push(f.mesh);
@@ -162,7 +171,17 @@ export class Crops {
       over(gap, gap, reach, (x, z, i, j, d, y) => { if (is(this.code(x, z))) put(near[kind]!, x, y - 0.01, z, high_ * (0.85 + 0.35 * chance(i, j, 85)) * (0.15 + 0.85 * smooth(reach, reach * 0.62, d)), kind === 'stubble' ? long : Math.floor(chance(i, j, 86) * 256)); });
     };
     strew('stubble', 3, (c) => c === STUBBLE);
-    strew('grass', 2.5, (c) => c === PASTURE || c === OLIVES || c === ORCHARD);
+    strew('grass', 2.5, (c) => c === PASTURE || c === OLIVES || c === ORCHARD || c === FALLOW);
+    const { wheat, sheaf } = REACHES, corn = wheat.mid * k;
+    if (near.wheat) over(3, 3, corn, (x, z, i, j, d, y) => {
+      if (this.code(x, z) !== WHEAT) return;
+      const up = 0.93 + 0.14 * chance(i, j, 87);
+      put(d < wheat.near * k ? near.wheat! : mid.wheat!, x, y - 0.01, z, up * (0.1 + 0.9 * smooth(corn, corn * 0.72, d)), (Math.floor(chance(i, j, 88) * 4) * 64 + long) & 255);
+    });
+    if (near.sheaf) over(SHEAVES, SHEAVES, sheaf.mid * k, (x, z, i, j, d, y) => {
+      if (this.code(x, z) !== STUBBLE || chance(i, j, 89) > 0.8) return;
+      put(d < sheaf.near * k ? near.sheaf! : mid.sheaf!, x + chance(i, j, 90) - 0.5, y - 0.02, z, 0.9 + 0.2 * chance(i, j, 91), Math.floor(chance(i, j, 92) * 256));
+    });
   }
 
   // ---------------------------------------------------------------- further off
@@ -229,4 +248,6 @@ export class Crops {
     } else m.frustumCulled = false;
     this.objects.push(m);
   }
+
+  dispose() { for (const m of this.objects) { m.geometry.dispose(); (m.material as THREE.Material).dispose(); } }
 }

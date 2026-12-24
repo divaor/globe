@@ -2299,6 +2299,7 @@ button.rel-row { cursor: pointer; }
 /* The whole town's Go to list (v0.83.0). */
 .c3d-goto { pointer-events: auto; background: var(--glass-strong); box-shadow: var(--shadow); border: 0; border-radius: var(--r-pill); padding: 0 12px; height: 36px; font: inherit; font-size: var(--fs-sm); font-weight: 600; color: inherit; max-width: 200px; }
 .c3d-goto[hidden] { display: none; }
+.c3d-date { margin-left: auto; height: 30px; box-shadow: none; }
 .c3d-out { pointer-events: auto; display: inline-flex; align-items: center; gap: 6px; height: 36px; padding: 0 14px; border: 0; border-radius: var(--r-pill); background: var(--accent); color: #fff; box-shadow: var(--shadow); font: inherit; font-size: var(--fs-sm); font-weight: 600; cursor: pointer; }
 .c3d-out[hidden] { display: none; }
 /* Following someone through their day (v0.89.0): their panel stands where the cards do, and gives way to one. */

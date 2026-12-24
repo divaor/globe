@@ -31,7 +31,7 @@ if (process.argv.includes('--check')) {
   console.log('the villas: ok');
   process.exit(0);
 }
-const { VILLAS, ROADS } = await import('../../../../src/city3d/site.ts'), { PLACES, KINDS, LABELS, SPOTS } = await import('./villa-texts.mjs');
+const { VILLAS, ROADS } = await import('../../../../src/city3d/site.ts'), { PLACES, KINDS, LABELS, SPOTS } = await import('./villa-texts.mjs'), { KINDS: FARMING } = await import('./farm-texts.mjs');
 const O = JSON.parse(readFileSync('scripts/data/city3d/pompeii/osm-villas.json'));
 const EPOCHS = ['then', 'now'];
 const M = new Meshes(), clear = [], plants = [], solid = { then: [], now: [] };
@@ -117,7 +117,7 @@ function house(id, plan, layer, h, { round = [], stand = 2.4 } = {}) {
   for (const z of roofs) {
     roof(M, z.zone, { eave: z.eave, slope: z.slope, cap: z.cap, over: 0, mat: 'roof', layer, seed, cert: LIKE, frame: { o: P(0, 0), u: F.u, cu: 1.2, cv: 1.2 } });
     // (Where it is seen from below, a second sheet under it, cut otherwise: no light through the seams of either.)
-    if (z.bare) roof(M, z.zone, { eave: z.eave - 0.05, slope: z.slope, cap: z.cap, over: 0, mat: 'roof', layer, seed, cert: LIKE, frame: { o: P(-0.7, -0.5), u: F.u, cu: 1.75, cv: 1.75 } });
+    if (z.bare || now) roof(M, z.zone, { eave: z.eave - 0.05, slope: z.slope, cap: z.cap, over: 0, mat: 'roof', layer, seed, cert: LIKE, frame: { o: P(-0.7, -0.5), u: F.u, cu: 1.75, cv: 1.75 } });
     eavesOf(z, roofs.filter((y) => y !== z), layer, [seed, 2, LIKE, 0]);
   }
   const inside = (a, b) => plan.rooms.find(({ r }) => a > r[0] && a < r[1] && b > r[2] && b < r[3]);
@@ -704,7 +704,7 @@ const r1 = (v) => Math.round(v * 10) / 10, away = ([x, y]) => [r1(x), r1(-y)];
 writeFileSync(`${OUT}/villas.bin`, gz);
 writeFileSync(`${OUT}/villas.json`, JSON.stringify({
   about: "The road of tombs, the villas of Diomedes and of the Mysteries and the farm at Villa Regina outside Pompeii, in AD 79 and today; made by scripts/data/city3d/pompeii/build-villas.mjs. Where they stand: © OpenStreetMap contributors, ODbL 1.0. The rooms: measured on the excavators' plans (Maiuri 1931, La Vega 1774, De Caro 1994).",
-  from, places: PLACES({ O, frame, of, along, stand, facing, NORTH, SOUTH }), kinds: KINDS, labels: LABELS, spots: SPOTS({ of, along }),
+  from, places: PLACES({ O, frame, of, along, stand, facing, NORTH, SOUTH }), kinds: { ...KINDS, ...FARMING }, labels: LABELS, spots: SPOTS({ of, along }),
   clear: clear.map((c) => (typeof c[0] === 'string' ? { time: c[0], ring: c.slice(1) } : { ring: c })).map(({ time, ring }) => ({ ...(time ? { time } : {}), ring: [...ring, ring[0]].map(away) })),
   plants: plants.map(([time, x, y, kind, size, h]) => ({ time, at: away([x, y]), kind, size, ...(h === null ? {} : { h }) })),
   walks: ['walk-tombs.bin', 'walk-misteri.bin', 'walk-farm.bin'], streets: [{ lines: [ROAD] }, { lines: [ROADS.find((r) => r.id === 'superior').line.slice(0, 12).map(([x, z]) => [x, -z])] }, { lines: [[of('regina').P(-14, 12.3), of('regina').P(1.5, 12.3)].map((p) => p.map(r1))] }], solid: solid.then, solidNow: solid.now, decks: [], meshes: index, light: buf.byteLength, bin: 'villas.bin',

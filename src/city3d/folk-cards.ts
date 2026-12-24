@@ -39,6 +39,29 @@ export function roleName(r: Role, s?: Soul): string {
     case 'miller': return L('The man at the mill', 'El hombre del molino');
     case 'leader': return L('Leading a pack animal', 'Con un animal de carga');
     case 'driver': return L('A carter', 'Un carretero');
+    // Outside the walls (work.ts).
+    case 'docker': return L('A docker', 'Un estibador');
+    case 'clerk': return L('Counting the cargo', 'Contando la carga');
+    case 'sailor': return L('Off a ship', 'De un barco');
+    case 'boatman': return L('A boatman', 'Un barquero');
+    case 'netmender': return L('Mending nets', 'Remendando redes');
+    case 'traveller': return L('On the road', 'De camino');
+    case 'mourner': return L('Visiting a tomb', 'De visita a una tumba');
+    case 'pruner': return L('Pruning', 'Podando');
+    case 'digger': return L('Breaking up the earth', 'Cavando la tierra');
+    case 'weeder': return L('Weeding the wheat', 'Escardando el trigo');
+    case 'reaper': return L('Reaping', 'Segando');
+    case 'binder': return L('Binding sheaves', 'Atando gavillas');
+    case 'vintager': return L('Picking grapes', 'Vendimiando');
+    case 'grapes': return L('Carrying the grapes', 'Llevando la uva');
+    case 'treader': return L('Treading grapes', 'Pisando la uva');
+    case 'plucker': return L('Picking fruit', 'Cogiendo fruta');
+    case 'olives': return L('Picking olives', 'Cogiendo aceitunas');
+    case 'ploughman': return L('Ploughing', 'Arando');
+    case 'shepherd': return L('A shepherd', 'Un pastor');
+    case 'gardener': return L('In the vegetable garden', 'En la huerta');
+    case 'steward': return L('The farm’s steward', 'El capataz de la granja');
+    case 'farmhand': return L('At work on the farm', 'Trabajando en la granja');
     case 'life': return '';
   }
 }
@@ -90,6 +113,50 @@ function about(r: Role): [string, string] {
       L('In a bakery dug in 2023 the only way out from the mills led through the owner’s house, and the few windows were barred: the people who worked there were not free to go.', 'En una panadería excavada en 2023, la única salida desde los molinos pasaba por la casa del dueño, y las pocas ventanas tenían rejas: quienes trabajaban allí no podían irse.')];
     case 'leader': return [L('Brings wine, grain or bread on the animal’s back, also where no cart gets through.', 'Trae vino, grano o pan a lomos del animal, también por donde no pasa un carro.'), L('One of the painted election notices is from the mule drivers.', 'Uno de los avisos electorales pintados es de los muleros.')];
     case 'driver': return [L('In from the country with a pair of mules, and out again when the cart is empty.', 'Viene del campo con un par de mulas y vuelve cuando el carro está vacío.'), L('One of the painted election notices is from the mule drivers.', 'Uno de los avisos electorales pintados es de los muleros.')];
+    case 'docker': return [L('Carries jars and sacks between ship and quay, one at a time, over the plank.', 'Lleva ánforas y sacos entre el barco y el muelle, de uno en uno, por la pasarela.'),
+      L('Two election notices painted in Pompeii are from the sack carriers. How the work was done is shown on harbour reliefs from Portus, near Rome, over a century later.', 'Dos avisos electorales pintados en Pompeya son de los cargadores de sacos. Cómo se hacía el trabajo se ve en unos relieves portuarios de Portus, cerca de Roma, más de un siglo posteriores.')];
+    case 'clerk': return [L('Notes down every jar and sack that crosses the plank, on a tablet covered with wax.', 'Anota cada ánfora y cada saco que cruza la pasarela, en una tablilla cubierta de cera.'),
+      L('On a relief from Portus porters file past three men who seem to be writing the cargo down.', 'En un relieve de Portus, los cargadores desfilan ante tres hombres que parecen anotar la carga.')];
+    case 'sailor': return [L('Crews waited in port for a cargo, or for the wind.', 'Las tripulaciones esperaban en el puerto una carga, o el viento.'),
+      L('A Roman handbook gives 27 May to 14 September as the safe time to sail, and has the sea closed from 11 November to 10 March.', 'Un manual romano da como época segura para navegar del 27 de mayo al 14 de septiembre, y el mar cerrado del 11 de noviembre al 10 de marzo.')];
+    case 'boatman': return [L('Rows people, ropes and small loads between the ships and the quay.', 'Lleva a remo personas, cabos y pequeñas cargas entre los barcos y el muelle.'),
+      L('A boat some 9 m long was found on the ancient beach of Herculaneum.', 'En la antigua playa de Herculano se halló una barca de unos 9 m de largo.')];
+    case 'netmender': return [L('Nets were hung on poles to dry, and mended on the beach.', 'Las redes se colgaban de unos postes para secarlas y se remendaban en la playa.'),
+      L('Fish hooks, net weights and needles for mending nets were found in the towns round Vesuvius.', 'En las ciudades del entorno del Vesubio se hallaron anzuelos, pesas de red y agujas para remendarlas.')];
+    case 'traveller': return [L('Into town with something to sell, or on the way home again.', 'Va a la ciudad con algo que vender, o ya de vuelta a casa.'),
+      L('A list scratched on a wall in Pompeii gives the market days of the towns around. Pompeii’s own was Saturday.', 'Una lista grabada en una pared de Pompeya da los días de mercado de las ciudades vecinas. El de Pompeya era el sábado.')];
+    case 'mourner': return [L('Families came to their dead with flowers, food and wine.', 'Las familias visitaban a sus muertos con flores, comida y vino.'),
+      L('Some of the tombs have a pipe that leads down to the urn, for the wine poured out for the dead.', 'Algunas tumbas tienen un tubo que baja hasta la urna, para el vino que se vertía por los muertos.')];
+    case 'pruner': return [L('Cuts back the wood of last year. In the early morning it is too cold for that: the work starts when the Sun is well up.', 'Corta la madera del año pasado. A primera hora hace demasiado frío: el trabajo empieza con el Sol ya alto.'),
+      L('Pruning knives were found on the farms round Vesuvius.', 'En las granjas del entorno del Vesubio se hallaron podaderas.')];
+    case 'digger': return [L('Turns the earth over with a hoe, to loosen it and to keep the weeds down.', 'Remueve la tierra con una azada, para soltarla y quitar las malas hierbas.'),
+      L('Iron hoes of several shapes were found on the farms round Vesuvius.', 'En las granjas del entorno del Vesubio se hallaron azadas de hierro de varias formas.')];
+    case 'weeder': return [L('Pulls the weeds out of the green wheat by hand.', 'Arranca a mano las malas hierbas del trigo verde.'),
+      L('Columella has the corn hoed in winter, and weeded before it flowers.', 'Columela manda cavar el cereal en invierno y escardarlo antes de que florezca.')];
+    case 'reaper': return [L('Holds the stalks in the left hand and cuts them half way up with the right. One person cuts about a quarter of a hectare a day.', 'Sujeta los tallos con la mano izquierda y los corta a media altura con la derecha. Una persona siega alrededor de un cuarto de hectárea al día.'),
+      L('Varro, a century earlier, describes three ways of reaping. This one was the custom round Rome.', 'Varrón, un siglo antes, describe tres maneras de segar. Esta era la costumbre en torno a Roma.')];
+    case 'binder': return [L('Behind the reapers the stalks are bound into sheaves and set up to dry.', 'Detrás de los segadores, los tallos se atan en gavillas y se dejan secar de pie.'),
+      L('Then animals trod out the grain on a round floor. One of these was found at the farm of Villa Regina.', 'Después los animales trillaban el grano en una era redonda. En la granja de Villa Regina se halló una.')];
+    case 'vintager': return [L('For the grape harvest farms took on extra hands: free people, paid for the job.', 'Para la vendimia, las granjas contrataban más manos: gente libre, pagada por ese trabajo.'),
+      L('Columella wants the bunches cut with small knives, not torn off by hand.', 'Columela quiere que los racimos se corten con cuchillos pequeños y no se arranquen a mano.')];
+    case 'grapes': return [L('Takes the full baskets to where the grapes are trodden.', 'Lleva las cestas llenas a donde se pisa la uva.'),
+      L('At the farm of Villa Regina the juice went into eighteen jars sunk into the ground of the yard.', 'En la granja de Villa Regina, el mosto iba a dieciocho tinajas hundidas en el suelo del patio.')];
+    case 'treader': return [L('First the grapes are trodden. What is left then goes under the press.', 'Primero se pisa la uva. Lo que queda va después a la prensa.'),
+      L('Roman reliefs and mosaics show men treading grapes side by side in a trough.', 'Relieves y mosaicos romanos muestran a hombres pisando la uva codo con codo en una pila.')];
+    case 'plucker': return [L('Fruit was sold fresh in town, or dried for the winter.', 'La fruta se vendía fresca en la ciudad, o se secaba para el invierno.'),
+      L('Figs, walnuts, almonds and dates, turned to charcoal, were found in the town.', 'En la ciudad se hallaron higos, nueces, almendras y dátiles carbonizados.')];
+    case 'olives': return [L('The last olives of the season. Those picked by hand are better than those beaten off the tree, says Varro.', 'Las últimas aceitunas de la temporada. Las cogidas a mano son mejores que las que se varean, dice Varrón.'),
+      L('A glass bottle in the museum in Naples still holds olive oil from the time of the eruption.', 'Una botella de vidrio del museo de Nápoles conserva todavía aceite de oliva de la época de la erupción.')];
+    case 'ploughman': return [L('Columella’s rules for him: never stop in the middle of a furrow, use the voice more than the whip, and let the oxen rest at the turn.', 'Las reglas de Columela para él: no parar nunca a mitad de surco, usar más la voz que el látigo y dejar descansar a los bueyes en la vuelta.'),
+      L('In Campania, where the soil is light, donkeys pulled the plough too, writes Varro.', 'En Campania, donde la tierra es ligera, también tiraban del arado los burros, escribe Varrón.')];
+    case 'shepherd': return [L('Sheep gave wool, milk and cheese, and dung for the fields.', 'Las ovejas daban lana, leche y queso, y estiércol para los campos.'),
+      L('In the great earthquake before the eruption a flock of 600 sheep died in the country round Pompeii, writes Seneca.', 'En el gran terremoto anterior a la erupción murió un rebaño de 600 ovejas en la comarca de Pompeya, escribe Séneca.')];
+    case 'gardener': return [L('Digs, plants and waters the beds, all year round.', 'Cava, planta y riega los bancales, todo el año.'),
+      L('Columella names the gardens of Stabiae and Vesuvius, and those in the marsh by Pompeii’s salt works.', 'Columela nombra las huertas de Estabia y del Vesubio, y las del pantano junto a las salinas de Pompeya.')];
+    case 'steward': return [L('Runs the farm for an owner who lives in town: shares out the work and keeps the accounts.', 'Lleva la granja para un dueño que vive en la ciudad: reparte el trabajo y hace las cuentas.'),
+      L('In the Villa of the Mysteries a seal was found with the name of Lucius Istacidius Zosimus, a freedman who may have run it.', 'En la Villa de los Misterios se halló un sello con el nombre de Lucio Istacidio Zósimo, un liberto que quizá la administraba.')];
+    case 'farmhand': return [L('There is always something to do: sweep the yard, draw water, see to the jars.', 'Siempre hay algo que hacer: barrer el patio, sacar agua, cuidar las tinajas.'),
+      L('In 2021 a room of 16 m² was found in a villa north of Pompeii, with three beds, a chest and stored jars: probably where enslaved people slept.', 'En 2021 se halló en una villa al norte de Pompeya un cuarto de 16 m² con tres camas, un arcón y ánforas guardadas: probablemente dormían allí personas esclavizadas.')];
     case 'life': return ['', ''];
   }
 }

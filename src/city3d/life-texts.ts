@@ -62,7 +62,7 @@ export function lifeText(id: string): LifeText | undefined {
         rest: { title: L('The heat of the day', 'Las horas de calor'), text: L('Lunch at home and a rest, for those who can afford one. The toga comes off at once: it is some five metres of wool.', 'Comida en casa y descanso, para quien se lo puede permitir. Lo primero es quitarse la toga: son unos cinco metros de lana.') },
         baths: { title: L('Seen at the baths', 'Dejarse ver en las termas'), text: L('After the forum there is no better place to be seen, and to hear what people say.', 'Después del foro no hay mejor sitio para dejarse ver y enterarse de lo que dice la gente.') },
         dinner: { title: L('Guests for dinner', 'Invitados a cenar'), text: L('Who is asked, and who lies on which couch, shows who matters. Others cook, serve and wait behind the couches: the enslaved people of his house.', 'A quién se invita, y en qué lecho se tiende cada uno, muestra quién importa. Otros cocinan, sirven y esperan detrás de los lechos: los esclavizados de su casa.') },
-        plans: { title: L('In spring', 'En primavera'), text: L('That vote was never held. If the eruption came on 24 October, as many now think, it was nine days after this one.', 'Aquella votación nunca se celebró. Si la erupción fue el 24 de octubre, como muchos creen hoy, llegó nueve días después de este.') },
+        plans: { title: L('In spring', 'En primavera'), text: L('That vote was never held: Vesuvius buried the town first, in August or, as many now think, in October.', 'Aquella votación nunca se celebró: antes, el Vesubio enterró la ciudad, en agosto o, como muchos creen hoy, en octubre.') },
       },
     };
   }

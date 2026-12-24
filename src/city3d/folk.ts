@@ -5,15 +5,16 @@
 import * as THREE from 'three';
 import { dataUrl } from '../data/store';
 import { EACH, folkMaterial } from './folk-look';
-import { BONES, CLIPS, START, bake, type Clip, type Manner } from './gait';
+import { BONES, CLIPS, MIDDLE, START, bake, type Clip, type Manner } from './gait';
 import type { Scans } from './scans';
 import type { Time, TownLight } from './townlight';
+import type { WorkRole } from './roles';
 
 export type RGB = [number, number, number];
 /** What someone wears, in linear light: their first cloth and second, skin, hair, a border or stripes, shoes and belt. */
 export interface Look { cloth: RGB; cloth2: RGB; skin: RGB; hair: RGB; trim: RGB; leather: RGB; /** the tunic's stripes */ stripes?: boolean }
 /** One person: where, which way (0: facing +z), what they are doing. */
-export interface Who { /** 0 (not there) to 1: coming and going at a door */ here: number; kind: number; x: number; y: number; z: number; yaw: number; scale: number; look: Float32Array; clip: Clip; /** how far through it, 0 to 1 */ at: number; was: Clip; wasAt: number; /** 1 to 0 while changing from one to the other */ fade: number; lod: number; on: boolean; /** what they do with the animals (animals.ts), who have no day of their own */ part?: 'miller' | 'leader' | 'driver' }
+export interface Who { /** 0 (not there) to 1: coming and going at a door */ here: number; kind: number; x: number; y: number; z: number; yaw: number; scale: number; look: Float32Array; clip: Clip; /** how far through it, 0 to 1 */ at: number; was: Clip; wasAt: number; /** 1 to 0 while changing from one to the other */ fade: number; lod: number; on: boolean; /** what they do with the animals (animals.ts), who have no day of their own */ part?: 'miller' | 'leader' | 'driver' | WorkRole }
 
 interface File { bones: string[]; people: { name: string; height: number; child: boolean; joints: number[][]; lods: { v: number; i: number; at: number[] }[] }[] }
 
@@ -64,7 +65,8 @@ export class Few {
 }
 
 /** The movements that go by the ground covered. */
-const STEPS = new Set<Clip>(['walk', 'run', 'push', 'carry', 'hold']);
+const STEPS = new Set<Clip>(['walk', 'run', 'push', 'carry', 'hold', 'plough']);
+const ROWS3 = new Float32Array(12);
 /** The row of the movements' picture for a moment of a movement. */
 const rowOf = (c: Clip, at: number) => START[c] + (at - Math.floor(at)) * CLIPS[c].rows;
 
@@ -77,6 +79,9 @@ export class Folk {
   /** Each kind's right shoulder, where a jug is carried, from where they stand (m, for a person of the file's own size). */
   readonly shoulders: number[][];
   private readonly bounds: number[];
+  /** Every kind's joints as they stand in the file, and all their movements as numbers (gait.ts): to put a tool in a hand. */
+  private readonly joints: number[][][];
+  private readonly moves: Uint16Array;
   private readonly few: Few[][];
   private readonly sphere = new THREE.Sphere(new THREE.Vector3(), 1.25);
   private readonly frustum = new THREE.Frustum();
@@ -110,6 +115,7 @@ export class Folk {
     this.shoulders = file.people.map((p) => p.joints[BONES.indexOf('upperarm_r')]);
     const { map, stride, bound } = bake(file.people.map((p) => ({ joints: p.joints, manner: MANNER[p.name] ?? PLAIN })));
     this.strides = stride; this.bounds = bound;
+    this.joints = file.people.map((p) => p.joints); this.moves = map.image.data as unknown as Uint16Array;
     const near = folkMaterial(true, skins, map, scans, town, time) as THREE.Material, far = folkMaterial(false, skins, map, scans, town, time) as THREE.Material;
     this.few = file.people.map((p, k) => p.lods.map((l, i) => {
       const g = new THREE.BufferGeometry(), [a, b, c, d, e, f] = l.at.map((o) => o + from);
@@ -154,6 +160,22 @@ export class Folk {
     w.at += STEPS.has(w.clip) ? (speed * dt) / ((w.clip === 'run' ? this.bounds[w.kind] : this.strides[w.kind] * (w.clip === 'push' ? 0.74 : 1)) * w.scale) : dt / CLIPS[w.clip].seconds;
     if (w.fade > 0) w.fade = Math.max(0, w.fade - dt / 0.45);
   }
+
+  /** One of somebody's bones just now, as a tool held by it needs it: its origin at the joint, its axes the ones they stand with in
+   * the file (x their left, y up, z ahead, the arms hanging). */
+  bone(w: Who, name: string, out: THREE.Matrix4): THREE.Matrix4 {
+    const i = BONES.indexOf(name), N = BONES.length, W = N * 3 * this.names.length * 4, d = this.moves, e = ROWS3.fill(0), real = THREE.DataUtils.fromHalfFloat, j = this.joints[w.kind][i];
+    const add = (row: number, k: number) => {
+      if (k <= 0) return;
+      const r = Math.floor(row), f = row - r;
+      for (let c = 0; c < 12; c++) { const o = r * W + (w.kind * N + i) * 12 + c; e[c] += k * ((1 - f) * real(d[o]) + f * real(d[o + W])); }
+    };
+    const was = w.fade * w.fade * (3 - 2 * w.fade), x = j[0], y = j[1] - MIDDLE, z = j[2], at = (c: number) => e[c] * x + e[c + 1] * y + e[c + 2] * z + e[c + 3];
+    add(rowOf(w.clip, w.at), 1 - was); add(rowOf(w.was, w.wasAt), was);
+    out.set(e[0], e[1], e[2], at(0), e[4], e[5], e[6], at(4) + MIDDLE, e[8], e[9], e[10], at(8), 0, 0, 0, 1);
+    return out.premultiply(this.m.makeRotationY(w.yaw).scale(this.scale.setScalar(w.scale)).setPosition(w.x, w.y, w.z));
+  }
+  private readonly scale = new THREE.Vector3();
 
   /** Whoever a ray (a tap) meets first, nearer than `far`: a post a little wider than they are, wider still far off. */
   hit(ray: THREE.Ray, far: number): { who: Who; d: number } | null {

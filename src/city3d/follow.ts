@@ -71,7 +71,7 @@ export class Follow {
     const { stays } = this.soul, way = this.view.day!.way(this.soul, i);
     let far = 0;
     for (let k = 1; k < way.length; k++) far += Math.hypot(way[k][0] - way[k - 1][0], way[k][1] - way[k - 1][1]);
-    this.view.setHour(far < 14 ? stays[i].from + 2 / 3600 : Math.max(stays[i - 1].till + 1 / 3600, stays[i].from - LEAD / 3600));
+    this.view.setClock(far < 14 ? stays[i].from + 2 / 3600 : Math.max(stays[i - 1].till + 1 / 3600, stays[i].from - LEAD / 3600));
   }
   /** The first stop of their day. */
   begin() { if (this.told.length) this.to(this.told[0]); }
@@ -172,7 +172,7 @@ export class Follow {
 
   private tell(walking: boolean) {
     const { soul } = this, st = soul.stays[this.at], stop = st.stop && soul.life ? lifeText(soul.life.id)?.stops[st.stop] : undefined;
-    this.title.textContent = stop ? `${clockOf(st.from)} · ${stop.title}` : nowLine(st, walking);
+    this.title.textContent = stop ? `${clockOf(this.view.hourOf(st.from))} · ${stop.title}` : nowLine(st, walking);
     this.text.textContent = stop?.text ?? '';
     this.text.hidden = !stop;
     const k = this.told.indexOf(this.at);

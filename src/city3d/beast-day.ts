@@ -17,7 +17,7 @@ export type Load = 'jars' | 'sacks' | 'baskets' | 'timber' | null;
 interface Turnout { /** where along the way */ s: number; /** how far to the right (m) */ by: number; /** how long the stretch is, to each side, and how long it takes to get over there */ long: number; ramp: number }
 /** A piece of a way in time: from one place to another, or standing at one. */
 interface Piece { t0: number; t1: number; s0: number; s1: number }
-export interface Trip { id: number; kind: 'cart' | 'pack'; /** when it sets out and is gone, in hours */ from: number; till: number; way: Way; pieces: Piece[]; load: Load; /** 0 to 1, its own */ seed: number }
+export interface Trip { id: number; kind: 'cart' | 'pack'; /** when it sets out and is gone, in hours */ from: number; till: number; way: Way; pieces: Piece[]; load: Load; /** 0 to 1, its own */ seed: number; /** outside the walls the road is not level */ hilly?: boolean }
 
 const V = 1.02, SPEED_UP = 0.55, STEP = 1.5;
 /** Pack animals go in the gap between the middle stone and the next, on their right. */
@@ -362,6 +362,17 @@ export function dogs(net: Streets, doors: { at: [number, number]; into: number }
   });
   return out;
 }
+/** Carts and pack animals on the road past the tombs (`line`, from the gate; Phase 4, step 4): into town till noon, home again in the
+ * afternoon, one behind the other at the same pace, so that none meets or overtakes another. */
+export function countryTrips(line: Spot[], seed = 23): Trip[] {
+  const r = rng(seed), into = new Way([...line].reverse(), 0, 3.4), home = new Way(line, 0, 3.4), out: Trip[] = [];
+  for (const [way, first, last, n] of [[into, 5.7, 11.6, 150], [home, 12.7, 16.9, 100]] as const) for (let i = 0; i < n; i++) {
+    const kind = r() < 0.4 ? 'cart' as const : 'pack' as const, from = first + ((last - first) * (i + 0.35 * r())) / n, long = way.len / V, load = way === into ? (['jars', 'sacks', 'baskets', 'baskets', 'timber'] as const)[Math.floor(r() * 5)] : r() < 0.6 ? null : ('sacks' as const);
+    out.push({ id: 100000 + out.length, kind, from, till: from + long / 3600, way, pieces: [{ t0: 0, t1: long, s0: 0, s1: way.len }], load: kind === 'pack' && load === 'timber' ? 'baskets' : load, seed: r(), hilly: true });
+  }
+  return out;
+}
+
 /** Where a dog is in its day: the stay it is at, or on the way to (`on`: how long since it set out, in hours; -1: there). */
 export function dogAt(d: Dog, hour: number): { i: number; on: number } {
   let i = 0;

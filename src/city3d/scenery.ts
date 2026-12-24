@@ -14,6 +14,7 @@ import { LAYERS, RANGE, type Scans } from './scans';
 import { SEA, inRing, pompeii, type Epoch, type P2 } from './site';
 import { PX, REACH } from './fields';
 import { rowsOnGround } from './strips';
+import { SOIL, type DateId } from './seasons';
 
 const THEN = 1, NOW = 2;
 const lin = (c: number) => Math.pow(c, 2.2);
@@ -46,6 +47,8 @@ export interface Land {
   at(x: number, z: number): number; sea: number;
   /** Lays the map of the fields on it (land.mjs draws it); and the map of what is grown in them, whose rows then show. */
   fields(map: THREE.Texture): void; rows(crops: Uint8Array): void;
+  /** The colours of another date of the farming year. */
+  season(date: DateId): void;
   /** Whether a place is inside the town wall, where the town's own floors lie on it; whether it is out in the open sea. */
   town(x: number, z: number): boolean; open(x: number, z: number): boolean;
 }
@@ -117,11 +120,14 @@ function terrain(epoch: Epoch, half: number, ring: P2[] | undefined, clouds: Clo
   const base = mix(mix(hills, mix(beyond, inside, own), there.mul(max(own, flat))), rock, steep);
   // Close by, earth and grass (the scans), so that a field isn't a flat colour to whoever stands in it.
   // The rows of the vines and the beds, and the furrows (AD 79 only).
-  const crops = epoch === 'then' ? texture(none()) : null, rows = crops && rowsOnGround(base, crops, shaken.div(2 * REACH).add(0.5), xz, distance(cameraPosition, positionWorld));
-  const tilled = rows ? mix(base, rows.colour, own) : base;
+  const v3 = () => uniform(new THREE.Vector3(1, 1, 1)), v4 = () => uniform(new THREE.Vector4()), year = { wheat: v4(), fallow: v4(), pasture: v4(), stubble: v4(), earth: v3(), vines: v3(), land: v3() };
+  const crops = epoch === 'then' ? texture(none()) : null, rows = crops && rowsOnGround(base, crops, shaken.div(2 * REACH).add(0.5), xz, distance(cameraPosition, positionWorld), year);
+  // Beyond the fields' map, and all over today's land, whatever is green (or was in October) goes with the year.
+  const grown = smoothstep(0.78, 0.98, base.g.div(max(base.r, 0.001))).mul(steep.oneMinus()), other = base.mul(mix(vec3(1), year.land, grown));
+  const tilled = rows ? mix(other, rows.colour, own) : other;
   if (rows) mat.normalNode = transformNormalToView(normalWorldGeometry.add(rows.tilt.mul(own)).normalize());
   const grain = (name: string) => { const i = LAYERS.findIndex((l) => l.name === name), [w, h] = LAYERS[i].size; return scans.colour.sample(xz.div(vec2(w * 1.7, h * 1.7))).depth(int(i)).rgb.mul(RANGE); };
-  const green = smoothstep(0.98, 1.2, base.g.div(max(base.r, 0.001))).mul(rows ? rows.bare.mul(own).oneMinus() : 1);
+  const seen = rows ? mix(other, rows.base, own) : other, green = smoothstep(0.98, 1.2, seen.g.div(max(seen.r, 0.001))).mul(rows ? rows.bare.mul(own).oneMinus() : 1);
   // The clouds' shadows cross the land (the town is kept clear of them, so its materials do without).
   mat.colorNode = tilled.mul(mix(vec3(1), mix(grain('earth'), grain('grass'), green), close)).mul(clouds.shadow(positionWorld));
   const m = new THREE.Mesh(g, mat);
@@ -145,6 +151,11 @@ function terrain(epoch: Epoch, half: number, ring: P2[] | undefined, clouds: Clo
       // On the two triangles of the square, parted from its north-east corner to its south-west one.
       const [y00, y10, y01, y11] = [h[a], h[a + 1], h[a + w], h[a + w + 1]];
       return u + v <= 1 ? y00 + u * (y10 - y00) + v * (y01 - y00) : y11 + (1 - u) * (y01 - y11) + (1 - v) * (y10 - y11);
+    },
+    season(date) {
+      const s = SOIL[date];
+      for (const k of ['wheat', 'fallow', 'pasture', 'stubble'] as const) year[k].value.set(...s[k]);
+      for (const k of ['earth', 'vines', 'land'] as const) year[k].value.set(...s[k]);
     },
     fields(t) { const was = map.value; map.value = t; there.value = 1; was.dispose(); },
     rows(bytes) {

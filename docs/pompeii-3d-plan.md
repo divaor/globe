@@ -989,12 +989,12 @@ are drawn like bar counters; nobody else treads or sweeps; the men at the mills 
 |---|---|---|
 | 1. The shore, the river and the harbour | The coast of AD 79 as geologists mapped it; the lagoon with its quay and ships; walking out of the gates | On the website (PR #148) |
 | 2. The fields | Vines on their stakes, olives, orchards, grain, kitchen gardens; the vineyards and food gardens inside the walls | On the website (PR #149) |
-| 3. Farm villas and tombs | The Villa of the Mysteries in detail, the Villa of Diomedes, the road of tombs, a farm with its press and cellar | Built |
-| 4. People at work, and the farming year | Dockers, boatmen and farmhands; the date slider, October by default | Planned |
+| 3. Farm villas and tombs | The Villa of the Mysteries in detail, the Villa of Diomedes, the road of tombs, a farm with its press and cellar | On the website (PR #153) |
+| 4. People at work, and the farming year | Dockers, boatmen, farmhands, ploughs and flocks; five dates to choose from, October by default | Built |
 
 **Decided** (2026-12-22): about a kilometre round the walls is drawn in detail, and the fields stay simple beyond it; the day
 stays 15 October AD 79, and the date slider comes last, because the town's light is worked out for that one day and each new
-date needs its own.
+date needs its own. (2026-12-23): five dates in place of a free slider: 15 January, 15 April, 5 July, 25 September, 15 October.
 
 ### Step 1: The shore, the river and the harbour (on the website since 2026-12-23)
 
@@ -1093,7 +1093,7 @@ under 1 ms. The town's files are 0.1 MB more in all. Not yet tried on a phone.
 drawn as broad leaves, not lobed; the vines in the fields bear no grapes, all picked; hazel, walnut and poplar are missing; the
 gardens at the Inn of Euxinus and in Regions III and IX, whose plans OpenStreetMap does not have, are not marked out.
 
-### Step 3: Farm villas and tombs (built)
+### Step 3: Farm villas and tombs (on the website since 2026-12-23)
 
 **What it brings,** in AD 79 and as it stands today:
 
@@ -1143,7 +1143,62 @@ a phone.
 **Still short:** nobody is there: no travellers, no mourners, no farmhands (step 4). The house of the Mosaic Columns is closed, for its
 rooms were never fully dug, and so is the Villa of Cicero. The vaults under the Mysteries and the wine cellar of Diomedes can't be
 entered. The other roads of tombs, before the Nuceria, Stabiae, Vesuvius and Nola Gates, are not there yet. At Villa Regina the vines
-planted again today are missing. Rooms far from a window are dark, as they were; there are no lamps in them at night.
+planted again today are missing. Rooms far from a window are dark, as they were; there are no lamps in them at night. (The seam of
+daylight in the Mysteries' colonnade today was mended with step 4.)
+
+### Step 4: People at work, and the farming year (built)
+
+**What it brings.**
+
+- **Five dates of one year,** beside the clock: each with its own Sun, its own length of day and its own light in the streets. The town
+  keeps the Romans' hours, twelve from sunrise to sunset, so that its shops, its people and its lamps go with the Sun: they are about
+  for fifteen hours in July and under ten in January. Today's ruins keep the site's own opening hours, longer from 16 March to 14 October.
+- **What grows, by the date.** January: bare trees and pruned vines, green corn a hand high, resting land. April: vines in new leaf, apples in
+  flower, corn to the knee, poppies in the grass. July: ripe wheat, half of it cut and standing in sheaves, dry grass. September: ripe
+  grapes and fruit. October: as before.
+- **Who works there:** pruners, diggers, weeders, reapers, binders, pickers of grapes, fruit and olives, gardeners, ploughmen with two
+  oxen, shepherds with their sheep and dogs. Some 200 to 700 people within 1.3 km of the crossroads, by the date.
+- **The harbour:** porters with sacks and jars over a plank to each ship, one at a time, a clerk who notes them down, sailors, three
+  rowing boats. In January, with the sea closed, one ship only. On the beaches people mend nets.
+- **The roads:** travellers on all four roads; carts and pack animals past the tombs and on towards Vesuvius, into town till noon and home
+  after it; a family at the tomb of Naevoleia Tyche.
+- **The farms:** at Villa Regina grapes are trodden in September; people see to the jars, sweep, mend; a steward at both villas.
+- **Cards** for 22 kinds of work, for oxen and sheep, and for each crop on each date, in five languages.
+
+**What it rests on.** The work of each half month: Columella, *On Agriculture* 11.2, with 2.2 and 2.4 (ploughing), 2.8 (sowing), 4.24 to 28
+(vines), 12.18 (the vintage); Varro, *On Agriculture* 1.17 (who worked the land), 1.44 and 1.50 to 55; Pliny 18.296 to 319. Vegetius 4.39 for
+the closed sea. The porters and the clerk: two harbour reliefs from Portus, over a century later. Pompeii's own sack carriers signed
+election notices (CIL IV 274, 497). The sheep: Seneca, *Natural Questions* 6.27. The site's hours: pompeiisites.org.
+
+**How sure.** What was done when is Columella's, who farmed near Rome at the time; "the last olives" in mid January and wheat still being cut on
+5 July are drawn from what he says, not stated for that day. Who works in which field, how many and where they stand: imagined. All five
+dates lie before 24 October AD 79. In 2024 the park's own archaeologists wrote that 24 August can't be ruled out: if it was August after
+all, the last two never came for this town.
+
+**How it is made.**
+
+- `seasons.ts`: the dates, the town's hours by the length of the day, what stands in a field on a date (`crops.bin` stays October's), the
+  ground's colours. `light.mjs --date=july` works out the Sun's bounced light for another date (100 s each, 44 hours in all).
+- `grow.ts` grows every plant for the date: `plants.ts` and `crops.ts` are made anew beside the old ones and put in their place.
+- `work.ts` says where everybody is at any second, from the clock alone; `country.ts` gives some 96 bodies (64 on the light tier) to those near
+  the camera; `tools.ts` makes what they hold and puts it in their hands (`folk.ts`, `bone`); `gait.ts` has eleven new movements.
+- `beasts.py` (Blender) has an ox and a ewe, built as the donkey was; nothing was downloaded.
+- `farm-texts.mjs`: the fields' cards by date, in `villas.json`. `port.json` says where the ships lie and the nets hang.
+- `scripts/test/work.mjs` (in `check:data`): the dates and their files, the town's hours, the crops by date, everyone in the right crop and
+  nobody in the water, a wall or each other's way, one man at a time on a plank, ploughs in their fields, boats afloat, carts apart.
+
+**Measured** (headless Edge on a desktop with an RTX 4070 SUPER, 1280 × 900, WebGPU, frames counted with no limit on their rate, against the
+website's build of step 3 on the same day), full tier: from the air 9.4 ms (9.0 before), the crossroads 10.8 (10.9), the forum 7.9 (7.6), the
+harbour 5.4 (4.6), the road of tombs 9.4 (7.7), the Villa of the Mysteries 10.7 (8.9); July is within 1 ms of October. The light tier is
+within 0.3 ms everywhere. To another date: 1 s on the desktop, during which one frame can take 0.6 s. New downloads: 0.3 MB for the
+animals; the light of another date only when it is chosen, about 0.4 MB for each hour looked at. In the repository: 34 MB more, and as much in the phone apps, which hold
+all of the data: the Android app goes from some 156 to some 190 MB. Not
+yet tried on a phone.
+
+**Still short:** nobody eats, rests or goes home at noon: they are simply not there; carts and sheaves are not loaded; the ships lie still, and
+in January they lie at the quay all the same, not hauled out; the reapers' line does not move forward; no threshing, no pressing of the
+grapes, no olive press at work; no poplars with vines; no recording of waves, sheep or oxen; the clouds and the people's clothes are the
+same all year; those at work can't be followed.
 
 ### What the phase covers
 
@@ -1151,13 +1206,13 @@ planted again today are missing. Rooms far from a window are dark, as they were;
 - **Farm villas,** with the Villa of the Mysteries in detail (carried over from Phase 2).
 - **The gardens inside the walls:** garden studies (Jashemski's root casts) found that almost 10% of the town was food
   gardens and small vineyards.
-- **The farming year:** with a date slider, the grape harvest comes in autumn.
+- **The farming year:** five dates, with the grape harvest in September.
 - **The trees** arrive first, in Look 4: the look target's grown olives, stone pines, cypresses, figs and laurels.
   This phase adds the vineyards, crops, villas and the port around them.
 
 **Open questions.**
 
-1. **The date slider and the default day:** answered: October by default, the slider in the last step.
+1. **The date slider and the default day:** answered: October by default; five dates in place of a slider (step 4).
 2. **How far out to build:** answered: about a kilometre.
 3. **What data to use for the ancient landscape:** answered: the shore and the river (step 1), the villas and tombs (step 3).
 

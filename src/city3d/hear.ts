@@ -17,6 +17,8 @@ export interface Around {
   hour: number; rise: number; set: number;
   /** Everyone out of doors near by (those who talk count for more), and what else sounds. */
   people: Source[]; fountains: Source[]; carts: Source[]; beasts: Source[]; mills: Source[]; hammers: Source[]; games: Source[];
+  /** How many crickets there are, against October. */
+  chirp?: number;
 }
 export interface Heard { /** 0 to 1 */ gain: number; /** −1 (left) to 1 (right) */ pan: number }
 
@@ -61,7 +63,7 @@ export function hear(at: Around): Record<Loop, Heard> {
     hammer: low(sum(at.hammers, REACH.hammer, at, 0.8), 0.8),
     children: sum(at.games, REACH.children, at, 1.1),
     birds: { gain: 0.5 * birds * full * (0.25 + 0.75 * ground), pan: 0 },
-    crickets: { gain: 0.42 * night * full * (0.15 + 0.85 * ground), pan: 0 },
+    crickets: { gain: 0.42 * (at.chirp ?? 1) * night * full * (0.15 + 0.85 * ground), pan: 0 },
     wind: { gain: 0.05 + 0.45 * ease(8, 160, at.up), pan: 0 },
   };
 }

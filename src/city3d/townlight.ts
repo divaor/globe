@@ -10,12 +10,15 @@ import * as THREE from 'three';
 import { Fn, clamp, float, max, mix, normalWorld, normalWorldGeometry, positionWorld, renderGroup, select, smoothstep, sqrt, texture, uniform, uv, vec2, vec3, vec4 } from 'three/tsl';
 import { NodeMaterial, QuadMesh, type Node, type WebGPURenderer } from 'three/webgpu';
 import { dataUrl } from '../data/store';
+import { USUAL, sunFile, type DateId } from './seasons';
 
 export type Time = 'then' | 'now';
 interface Info { at: [number, number]; size: [number, number]; cell: number; heights: [number, number]; off: number; max: number; faint: number; hours: number[]; ground: string[];
   /** AD 79's oil lamps (Phase 3, step 2): the hours of the night their light is worked out for and its pictures, how many
    * times more than the Sun's these hold, and every lamp: x, z, y, lit from, till. */
-  lamps?: { hours: number[]; files: string[]; times: number; at: [number, number, number, number, number][] } }
+  lamps?: { hours: number[]; files: string[]; times: number; at: [number, number, number, number, number][] };
+  /** The other dates of the farming year (Phase 4, step 4): the hours their Sun's light is worked out for. */
+  dates?: Partial<Record<DateId, { hours: number[] }>> }
 
 /** What stands in until the files come, or if they don't. */
 const NONE: Info = { at: [-1, -1], size: [2, 2], cell: 1, heights: [1.5, 5], off: 0.9, max: 0.3, faint: 0.02, hours: [], ground: [] };
@@ -119,13 +122,15 @@ class Epoch {
     await Promise.allSettled([sky, ...this.coming.values()]);
   }
 
+  /** The day the Sun's pictures are of. */
+  date: DateId = USUAL;
   /** The hour asked for: its two nearest pictures fetched if need be, and blended once they are here. */
   hour(hour: number, night = false) {
-    const lamps = night ? this.info.lamps : null, H = lamps ? lamps.hours : this.info.hours;
+    const other = this.info.dates?.[this.date], date = other ? this.date : USUAL, lamps = night ? this.info.lamps : null, H = lamps ? lamps.hours : (other ?? this.info).hours;
     if (!this.asked || !H.length) return;
     this.gain.value = night && (this.name === 'now' || !lamps) ? 0 : 1;
     if (!this.gain.value) { this.draw(); return; }
-    const file = (i: number) => (lamps ? lamps.files[i] : `sun-${this.name}-${String(H[i]).padStart(2, '0')}.jpg`);
+    const file = (i: number) => (lamps ? lamps.files[i] : sunFile(this.name, date, H[i]));
     let i = 0;
     while (i < H.length - 2 && hour > H[i + 1]) i++;
     let f = Math.max(0, Math.min(1, (hour - H[i]) / (H[i + 1] - H[i])));
@@ -203,7 +208,9 @@ export class TownLight {
   }
   /** Today's light, once AD 79 is on the screen. */
   async today(hour: number, night = false) { if (this.found && !this.times.now.asked) await this.times.now.load(hour, night); }
-  /** `night`: the lamps' light in place of the Sun's. */
+  /** To another day of the year: `hour` shows it. */
+  set date(d: DateId) { this.times.then.date = this.times.now.date = d; }
+  /** `night`: the lamps' light in place of the Sun's (their hours are the town's own, those of the usual day). */
   hour(hour: number, night = false) { this.times.then.hour(hour, night); this.times.now.hour(hour, night); }
   get lamps() { return this.info.lamps?.at ?? []; }
   /** The lamps' light, in the units of the pictures: how much stronger than the Sun's scale they are kept at. */
